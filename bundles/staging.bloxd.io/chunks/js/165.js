@@ -1,888 +1,888 @@
 export const id = 165;
 export const ids = [165];
 export const modules = {
-  37216: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ut,
-      d: () => bt
+  37238: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => KN,
+      f: () => uN
     });
-    var Lt = ht(900),
-      Rt = ht(776),
-      At = ht(37222);
+    var tN = eN(921),
+      ON = eN(812),
+      VN = eN(37240);
 
-    function bt() {
-      var tt, pt, ht;
-      return null !== (tt = (0, Lt.k)(null !== (pt = null === (ht = (0, Rt.n)()) || void 0 === ht ? void 0 : ht.renderer) && void 0 !== pt ? pt : null, (0, Rt.k)())) && void 0 !== tt ? tt : "unknown"
+    function uN() {
+      var NN, nN, eN;
+      return null !== (NN = (0, tN.o)(null !== (nN = null === (eN = (0, ON.m)()) || void 0 === eN ? void 0 : eN.renderer) && void 0 !== nN ? nN : null, (0, ON.k)())) && void 0 !== NN ? NN : "unknown"
     }
 
-    function Ut(tt, pt, ht, Lt, Rt) {
-      const bt = null === pt ? "untimed" : `${Math.round(pt)} ms`;
-      return `frames stalled, ${ht}, gpu ${(0,At.d)(Rt)}, blocking ${bt}, drawn ${Math.round(tt)} ms apart, timers ${Lt.timers}, timer gap ${Math.round(Lt.longestGapMs)} ms`
+    function KN(NN, nN, eN, tN, ON) {
+      const uN = null === nN ? "untimed" : `${Math.round(nN)} ms`;
+      return `frames stalled, ${eN}, gpu ${(0,VN.b)(ON)}, blocking ${uN}, drawn ${Math.round(NN)} ms apart, timers ${tN.timers}, timer gap ${Math.round(tN.longestGapMs)} ms`
     }
   },
-  40116: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt
+  40104: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => HN
     });
-    var Lt = ht(11613),
-      Rt = ht(8860),
-      At = ht(40122);
-    const bt = {
+    var tN = eN(11792),
+      ON = eN(8963),
+      VN = eN(40110);
+    const uN = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      Ut = {
+      KN = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function Gt(tt, pt) {
-      if (tt instanceof Rt.i) return {
-        at: bt[pt],
+    function HN(NN, nN) {
+      if (NN instanceof ON.f) return {
+        at: uN[nN],
         code: 0
       };
-      const ht = (0, Lt.f)(tt),
-        Gt = "number" === typeof ht ? ht : 0;
-      return null !== (0, At.e)(Gt).name ? {
+      const eN = (0, tN.j)(NN),
+        HN = "number" === typeof eN ? eN : 0;
+      return null !== (0, VN.i)(HN).name ? {
         at: "refused",
-        code: Gt
+        code: HN
       } : {
-        at: Ut[pt],
-        code: Gt
+        at: KN[nN],
+        code: HN
       }
     }
   },
-  11613: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      e: () => Gt,
-      f: () => bt,
-      i: () => kt,
-      j: () => mt,
-      m: () => Ot,
-      q: () => Tt
+  11792: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      g: () => HN,
+      j: () => uN,
+      m: () => fN,
+      q: () => rN,
+      s: () => LN,
+      u: () => dN
     });
-    var Lt = ht(864),
-      Rt = ht(6550);
+    var tN = eN(888),
+      ON = eN(6586);
 
-    function At(tt) {
-      return bt(tt) === Lt.c.gameOrPluginOnPlayerAuthRejected.code
+    function VN(NN) {
+      return uN(NN) === tN.b.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function bt(tt) {
-      return "object" === typeof tt && null !== tt ? tt.code : void 0
+    function uN(NN) {
+      return "object" === typeof NN && null !== NN ? NN.code : void 0
     }
-    const Ut = new Set([Lt.c.failedConnectionArgs.code, Lt.c.failedConnectionArgs2.code, Lt.c.failedConnectionArgs4.code, Lt.c.failedConnectionArgs5.code]);
+    const KN = new Set([tN.b.failedConnectionArgs.code, tN.b.failedConnectionArgs2.code, tN.b.failedConnectionArgs4.code, tN.b.failedConnectionArgs5.code]);
 
-    function Gt(tt) {
-      return "refused" === (null === tt || void 0 === tt ? void 0 : tt.at) && Ut.has(tt.code)
+    function HN(NN) {
+      return "refused" === (null === NN || void 0 === NN ? void 0 : NN.at) && KN.has(NN.code)
     }
-    let et = 0;
+    let FN = 0;
 
-    function kt() {
-      return et++, 1 === et ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function mt(tt) {
-      var pt;
-      return null !== (pt = Object.keys(Rt.c).find((pt => Rt.c[pt] === tt))) && void 0 !== pt ? pt : null
+    function fN() {
+      return FN++, 1 === FN ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function Tt(tt) {
-      return "notWhitelisted" === tt ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function rN(NN) {
+      var nN;
+      return null !== (nN = Object.keys(ON.c).find((nN => ON.c[nN] === NN))) && void 0 !== nN ? nN : null
     }
-    const Ot = {
+
+    function dN(NN) {
+      return "notWhitelisted" === NN ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const LN = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  37222: (tt, pt, ht) => {
-    function Lt(tt) {
-      return String(tt).replace(/\d/g, (tt => String.fromCharCode(97 + Number(tt))))
+  37240: (NN, nN, eN) => {
+    function tN(NN) {
+      return String(NN).replace(/\d/g, (NN => String.fromCharCode(97 + Number(NN))))
     }
-    ht.d(pt, {
-      d: () => Lt
+    eN.d(nN, {
+      b: () => tN
     })
   },
-  40085: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => bt
+  40077: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      f: () => uN
     });
-    var Lt = ht(40072);
-    const Rt = ["boot", "core_ready", "joined"];
-    class At {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.gap = tt, this.frames = pt, this.onOver = ht, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+    var tN = eN(40066);
+    const ON = ["boot", "core_ready", "joined"];
+    class VN {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = NN, this.frames = nN, this.onOver = eN, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
           this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
       }
       get open() {
         return null !== this.startMs && !this.over
       }
-      start(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
-        return null === this.startMs && !this.over && (this.startMs = tt, this.step = ht, this.stepAtMs = tt, pt || this.show(tt), !0)
+      start(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = NN, this.step = eN, this.stepAtMs = NN, nN || this.show(NN), !0)
       }
-      reach(tt, pt) {
-        !this.open || Rt.indexOf(tt) <= Rt.indexOf(this.step) || (this.step = tt, this.stepAtMs = pt, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(pt - this.visibleFromMs, 0), this.visibleFromMs = pt, this.gap.restart(pt)))
+      reach(NN, nN) {
+        !this.open || ON.indexOf(NN) <= ON.indexOf(this.step) || (this.step = NN, this.stepAtMs = nN, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(nN - this.visibleFromMs, 0), this.visibleFromMs = nN, this.gap.restart(nN)))
       }
-      pageShown(tt) {
-        this.open && null === this.visibleFromMs && this.show(tt)
+      pageShown(NN) {
+        this.open && null === this.visibleFromMs && this.show(NN)
       }
       done() {
         this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
       }
-      end(tt, pt) {
-        var ht, Lt, Rt, At;
-        const bt = this.startMs;
-        if (null === bt || this.over) return null;
-        const Ut = null === this.visibleFromMs ? 0 : Math.max(pt - this.visibleFromMs, 0);
-        if (this.visibleMs + Ut < 2e3) return "hidden" !== tt ? this.done() : null !== this.visibleFromMs && (this.hide(pt), this.hides++), null;
-        const Gt = null === this.visibleFromMs ? null : this.gap.seen(pt),
-          et = {
-            end: tt,
+      end(NN, nN) {
+        var eN, tN, ON, VN;
+        const uN = this.startMs;
+        if (null === uN || this.over) return null;
+        const KN = null === this.visibleFromMs ? 0 : Math.max(nN - this.visibleFromMs, 0);
+        if (this.visibleMs + KN < 2e3) return "hidden" !== NN ? this.done() : null !== this.visibleFromMs && (this.hide(nN), this.hides++), null;
+        const HN = null === this.visibleFromMs ? null : this.gap.seen(nN),
+          FN = {
+            end: NN,
             step: this.step,
-            stepVisibleMs: this.stepVisibleMs + Ut,
-            visibleMs: this.visibleMs + Ut,
-            waitedMs: Math.max(pt - bt, 0),
-            stepWaitedMs: Math.max(pt - this.stepAtMs, 0),
+            stepVisibleMs: this.stepVisibleMs + KN,
+            visibleMs: this.visibleMs + KN,
+            waitedMs: Math.max(nN - uN, 0),
+            stepWaitedMs: Math.max(nN - this.stepAtMs, 0),
             hides: this.hides,
-            page: null === Gt ? "" : this.gap.words(!1, pt),
-            seenMs: null !== (ht = null === Gt || void 0 === Gt ? void 0 : Gt.spanMs) && void 0 !== ht ? ht : 0,
-            rafs: null !== (Lt = null === Gt || void 0 === Gt ? void 0 : Gt.rafs) && void 0 !== Lt ? Lt : 0,
-            timers: null !== (Rt = null === Gt || void 0 === Gt ? void 0 : Gt.timers) && void 0 !== Rt ? Rt : 0,
-            timerGapMs: null !== (At = null === Gt || void 0 === Gt ? void 0 : Gt.longestGapMs) && void 0 !== At ? At : 0
+            page: null === HN ? "" : this.gap.words(!1, nN),
+            seenMs: null !== (eN = null === HN || void 0 === HN ? void 0 : HN.spanMs) && void 0 !== eN ? eN : 0,
+            rafs: null !== (tN = null === HN || void 0 === HN ? void 0 : HN.rafs) && void 0 !== tN ? tN : 0,
+            timers: null !== (ON = null === HN || void 0 === HN ? void 0 : HN.timers) && void 0 !== ON ? ON : 0,
+            timerGapMs: null !== (VN = null === HN || void 0 === HN ? void 0 : HN.longestGapMs) && void 0 !== VN ? VN : 0
           };
-        return this.done(), et
+        return this.done(), FN
       }
-      show(tt) {
-        this.visibleFromMs = tt, this.gap.restart(tt), this.frameId ??= this.frames.request(this.onFrame)
+      show(NN) {
+        this.visibleFromMs = NN, this.gap.restart(NN), this.frameId ??= this.frames.request(this.onFrame)
       }
-      hide(tt) {
+      hide(NN) {
         if (null === this.visibleFromMs) return;
-        const pt = Math.max(tt - this.visibleFromMs, 0);
-        this.visibleMs += pt, this.stepVisibleMs += pt, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+        const nN = Math.max(NN - this.visibleFromMs, 0);
+        this.visibleMs += nN, this.stepVisibleMs += nN, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
       }
       stopFrames() {
         null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
       }
     }
 
-    function bt(tt, pt) {
-      const ht = [
-        ["", `boot unshown, ${tt.step}, ended ${tt.end}`], ...pt.matchmaking ? [
+    function uN(NN, nN) {
+      const eN = [
+        ["", `boot unshown, ${NN.step}, ended ${NN.end}`], ...nN.matchmaking ? [
           [", ", "matchmaking"]
-        ] : [], ...pt.pack ? [
+        ] : [], ...nN.pack ? [
           [", ", "pack"]
-        ] : [], ..."none" === pt.videoAd ? [] : [
-          [", ", `ad:${pt.videoAd}`]
+        ] : [], ..."none" === nN.videoAd ? [] : [
+          [", ", `ad:${nN.videoAd}`]
         ],
-        [", ", `step visible ${(0,Lt.k)(tt.stepVisibleMs)}`],
-        [", ", `visible ${(0,Lt.k)(tt.visibleMs)}`], ...tt.page.split(" ").filter((tt => "" !== tt)).map(((tt, pt) => [0 === pt ? ", " : " ", tt])), [", ", `waited ${(0,Lt.k)(tt.waitedMs)}`], ...tt.hides > 0 ? [
+        [", ", `step visible ${(0,tN.k)(NN.stepVisibleMs)}`],
+        [", ", `visible ${(0,tN.k)(NN.visibleMs)}`], ...NN.page.split(" ").filter((NN => "" !== NN)).map(((NN, nN) => [0 === nN ? ", " : " ", NN])), [", ", `waited ${(0,tN.k)(NN.waitedMs)}`], ...NN.hides > 0 ? [
           [", ", "hid"]
         ] : []
       ];
-      return (0, Lt.g)(ht)
+      return (0, tN.i)(eN)
     }
   },
-  40122: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => bt,
-      e: () => et,
-      i: () => Ut,
-      m: () => At
+  40110: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => uN,
+      i: () => FN,
+      m: () => KN,
+      q: () => VN
     });
-    var Lt = ht(864),
-      Rt = ht(3120);
+    var tN = eN(888),
+      ON = eN(3207);
 
-    function At(tt) {
-      const pt = tt.endsWith(Lt.j);
+    function VN(NN) {
+      const nN = NN.endsWith(tN.f);
       return {
-        text: (pt ? tt.slice(0, -Lt.j.length) : tt) || null,
-        dropsCache: pt
+        text: (nN ? NN.slice(0, -tN.f.length) : NN) || null,
+        dropsCache: nN
       }
     }
-    const bt = "Either your internet isn't working or this is a bug.";
+    const uN = "Either your internet isn't working or this is a bug.";
 
-    function Ut(tt, pt) {
-      const ht = et(tt);
-      return null !== ht.name && "" === Lt.c[ht.name].text && null !== pt ? pt : ht.reason
+    function KN(NN, nN) {
+      const eN = FN(NN);
+      return null !== eN.name && "" === tN.b[eN.name].text && null !== nN ? nN : eN.reason
     }
-    const Gt = "You were removed from the game.";
+    const HN = "You were removed from the game.";
 
-    function et(tt) {
-      var pt;
-      let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const At = null !== (pt = Object.keys(Lt.c).find((pt => Lt.c[pt].code === tt))) && void 0 !== pt ? pt : null;
-      if (null === At) return {
-        code: tt,
-        name: At,
-        reason: null !== ht && void 0 !== ht ? ht : `${bt}\nCode: ${tt}`,
+    function FN(NN) {
+      var nN;
+      let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const VN = null !== (nN = Object.keys(tN.b).find((nN => tN.b[nN].code === NN))) && void 0 !== nN ? nN : null;
+      if (null === VN) return {
+        code: NN,
+        name: VN,
+        reason: null !== eN && void 0 !== eN ? eN : `${uN}\nCode: ${NN}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: Ut,
-        canReconnect: et = !1
-      } = Lt.c[At], kt = tt === Lt.c.outdatedVersion.code || tt === Lt.c.loadRecaptchaError.code;
+        text: KN,
+        canReconnect: FN = !1
+      } = tN.b[VN], fN = NN === tN.b.outdatedVersion.code || NN === tN.b.loadRecaptchaError.code;
       return {
-        code: tt,
-        name: At,
-        reason: "" !== Ut ? Ut : null !== ht && void 0 !== ht ? ht : tt === Lt.c.gameOrPluginKick.code ? Gt : `Code: ${tt}`,
-        canReconnect: et,
-        automaticallyReconnect: (0, Rt.q)(tt),
-        requiresRefresh: kt
+        code: NN,
+        name: VN,
+        reason: "" !== KN ? KN : null !== eN && void 0 !== eN ? eN : NN === tN.b.gameOrPluginKick.code ? HN : `Code: ${NN}`,
+        canReconnect: FN,
+        automaticallyReconnect: (0, ON.u)(NN),
+        requiresRefresh: fN
       }
     }
   },
-  40049: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt,
-      d: () => kt,
-      g: () => bt,
-      j: () => Rt,
-      m: () => Ut,
-      q: () => et
+  40038: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN,
+      e: () => fN,
+      f: () => uN,
+      h: () => ON,
+      i: () => KN,
+      j: () => FN
     });
-    class Lt extends Error {
+    class tN extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function Rt(tt) {
-      return tt instanceof RangeError && /call stack/i.test(tt.message) || tt instanceof Error && "InternalError" === tt.name && /recursion/i.test(tt.message)
+    function ON(NN) {
+      return NN instanceof RangeError && /call stack/i.test(NN.message) || NN instanceof Error && "InternalError" === NN.name && /recursion/i.test(NN.message)
     }
-    const At = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const VN = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function bt(tt) {
-      var pt;
-      return tt instanceof WebAssembly.RuntimeError || tt instanceof Lt || Rt(tt) && At.test(null !== (pt = tt.stack) && void 0 !== pt ? pt : "")
-    }
-
-    function Ut(tt, pt) {
-      if (bt(tt)) throw tt;
-      console.error(pt, tt)
+    function uN(NN) {
+      var nN;
+      return NN instanceof WebAssembly.RuntimeError || NN instanceof tN || ON(NN) && VN.test(null !== (nN = NN.stack) && void 0 !== nN ? nN : "")
     }
 
-    function Gt(tt, pt, ht, Rt, At) {
-      if (pt % Rt !== 0 || pt + ht > tt.byteLength) throw new Lt(`${At}: ${ht} bytes at ${pt}, ${Rt}-aligned, outside ${tt.byteLength} bytes of memory`)
+    function KN(NN, nN) {
+      if (uN(NN)) throw NN;
+      console.error(nN, NN)
     }
 
-    function et(tt, pt, ht, Lt, Rt) {
-      return 0 === ht ? null : (Gt(pt, ht, Lt * tt.BYTES_PER_ELEMENT, tt.BYTES_PER_ELEMENT, Rt), new tt(pt, ht, Lt))
+    function HN(NN, nN, eN, ON, VN) {
+      if (nN % ON !== 0 || nN + eN > NN.byteLength) throw new tN(`${VN}: ${eN} bytes at ${nN}, ${ON}-aligned, outside ${NN.byteLength} bytes of memory`)
     }
 
-    function kt(tt, pt, ht, Lt, Rt) {
-      return 0 === pt ? null : (Gt(tt, pt, ht, Lt, Rt), new DataView(tt, pt, ht))
+    function FN(NN, nN, eN, tN, ON) {
+      return 0 === eN ? null : (HN(nN, eN, tN * NN.BYTES_PER_ELEMENT, NN.BYTES_PER_ELEMENT, ON), new NN(nN, eN, tN))
+    }
+
+    function fN(NN, nN, eN, tN, ON) {
+      return 0 === nN ? null : (HN(NN, nN, eN, tN, ON), new DataView(NN, nN, eN))
     }
   },
-  39943: (tt, pt, ht) => {
-    ht.d(pt, {
-      B: () => mp,
-      F: () => Ap,
-      H: () => fp,
-      K: () => rp,
-      N: () => Tp,
-      R: () => ip,
-      S: () => qp,
-      U: () => Pp,
-      V: () => op,
-      X: () => Kp,
-      _: () => Op,
-      ab: () => Ip,
-      b: () => gp,
-      bb: () => Qp,
-      c: () => Zp,
-      e: () => lp,
-      fb: () => nt,
-      gb: () => Cp,
-      i: () => Wp,
-      jb: () => Xp,
-      kb: () => vt,
-      m: () => Dp,
-      ob: () => Zt,
-      q: () => Mp,
-      s: () => dp,
-      v: () => sp,
-      y: () => vp,
-      z: () => ep
+  39927: (NN, nN, eN) => {
+    eN.d(nN, {
+      $: () => Yn,
+      D: () => fn,
+      F: () => On,
+      H: () => Bn,
+      L: () => Ln,
+      M: () => rn,
+      Q: () => Tn,
+      R: () => hn,
+      S: () => Dn,
+      U: () => Rn,
+      V: () => jn,
+      X: () => dn,
+      _: () => Xn,
+      d: () => pn,
+      db: () => IN,
+      e: () => kn,
+      eb: () => bn,
+      f: () => sn,
+      hb: () => cn,
+      j: () => Mn,
+      l: () => wn,
+      lb: () => SN,
+      nb: () => kN,
+      o: () => Zn,
+      q: () => Cn,
+      u: () => yn,
+      x: () => Sn,
+      z: () => Hn
     });
-    var Lt = ht(424),
-      Rt = ht(893),
-      At = ht(900),
-      bt = ht(22),
-      Ut = ht(2792),
-      Gt = ht(1056),
-      et = ht(6420),
-      kt = ht(5181),
-      mt = ht(5213),
-      Tt = ht(97),
-      Ot = ht(781),
-      rt = ht(986),
-      ft = ht(39),
-      Kt = ht(983),
-      it = ht(766),
-      qt = ht(1015),
-      ot = ht(1088),
-      It = ht(959),
-      Qt = ht(969),
-      Yt = ht(776),
-      Bt = ht(768),
-      Dt = ht(7145),
-      Mt = ht(39949),
-      Ct = ht(1166),
-      jt = ht(39952),
-      lt = ht(39958),
-      Xt = ht(39962),
-      st = ht(39968),
-      dt = ht(37369),
-      Wt = ht(39977),
-      ut = ht(39979);
-    const Pt = "bloxd-webgpuOffAfterLoss",
-      gt = "context:webgl",
-      Ft = "probe:threw";
+    var tN = eN(435),
+      ON = eN(914),
+      VN = eN(921),
+      uN = eN(21),
+      KN = eN(2892),
+      HN = eN(1100),
+      FN = eN(6474),
+      fN = eN(5272),
+      rN = eN(5295),
+      dN = eN(125),
+      LN = eN(817),
+      BN = eN(1017),
+      jN = eN(40),
+      TN = eN(1010),
+      hN = eN(796),
+      RN = eN(1047),
+      XN = eN(1143),
+      YN = eN(984),
+      gN = eN(997),
+      JN = eN(812),
+      iN = eN(804),
+      wN = eN(7217),
+      ZN = eN(39935),
+      bN = eN(1211),
+      GN = eN(39941),
+      sN = eN(39948),
+      cN = eN(39953),
+      oN = eN(39959),
+      yN = eN(37339),
+      CN = eN(39961),
+      MN = eN(39963);
+    const DN = "bloxd-webgpuOffAfterLoss",
+      pN = "context:webgl",
+      vN = "probe:threw";
 
-    function nt(tt) {
-      return tt.includes("Web page caused context loss and was blocked")
+    function IN(NN) {
+      return NN.includes("Web page caused context loss and was blocked")
     }
 
-    function vt() {
-      const tt = document.createElement("canvas");
-      let pt = "";
-      tt.addEventListener("webglcontextcreationerror", (tt => {
-        pt = tt.statusMessage
+    function SN() {
+      const NN = document.createElement("canvas");
+      let nN = "";
+      NN.addEventListener("webglcontextcreationerror", (NN => {
+        nN = NN.statusMessage
       }));
       try {
-        var ht, Lt;
-        null === (ht = tt.getContext("webgl")) || void 0 === ht || null === (Lt = ht.getExtension("WEBGL_lose_context")) || void 0 === Lt || Lt.loseContext()
-      } catch (Rt) {
-        return String(Rt)
+        var eN, tN;
+        null === (eN = NN.getContext("webgl")) || void 0 === eN || null === (tN = eN.getExtension("WEBGL_lose_context")) || void 0 === tN || tN.loseContext()
+      } catch (ON) {
+        return String(ON)
       }
-      return pt
+      return nN
     }
 
-    function Zt(tt) {
-      let pt;
+    function kN(NN) {
+      let nN;
       try {
-        pt = tt.getContext("webgl", {
-          powerPreference: Yt.b
+        nN = NN.getContext("webgl", {
+          powerPreference: JN.d
         })
       } catch {
-        pt = null
+        nN = null
       }
-      if (null === pt) return null;
-      let ht = null;
+      if (null === nN) return null;
+      let eN = null;
       try {
-        const tt = pt.getParameter(pt.MAX_TEXTURE_SIZE);
-        ht = "number" === typeof tt && tt > 0 ? tt : null
+        const NN = nN.getParameter(nN.MAX_TEXTURE_SIZE);
+        eN = "number" === typeof NN && NN > 0 ? NN : null
       } catch {
-        ht = null
+        eN = null
       }
       try {
-        var Lt;
-        null === (Lt = pt.getExtension("WEBGL_lose_context")) || void 0 === Lt || Lt.loseContext()
+        var tN;
+        null === (tN = nN.getExtension("WEBGL_lose_context")) || void 0 === tN || tN.loseContext()
       } catch {}
-      return ht
+      return eN
     }
-    const yt = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
+    const UN = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
 
-    function Nt() {
-      return "ios" === (0, Tt.getOperatingSystem)() ? "ios" : "other"
+    function QN() {
+      return "ios" === (0, dN.getOperatingSystem)() ? "ios" : "other"
     }
-    const wt = "mali_valhall",
-      xt = "mali_bifrost",
-      Ht = "adreno_6",
-      Vt = new Map([
+    const lN = "mali_valhall",
+      xN = "mali_bifrost",
+      aN = "adreno_6",
+      PN = new Map([
         ["intel_gen11", "gen11_low_webgl2"],
         ["intel_xe_lp", "n100_webgl2"]
       ]);
-    const ct = new Set(["nvidia_pre_turing"]),
-      zt = new Set(["intel_gen7_8"]),
-      Et = new Set(["intel_gen11"]);
-    const St = new Set(["powervr_rogue"]);
+    const EN = new Set(["nvidia_pre_turing"]),
+      mN = new Set(["intel_gen7_8"]),
+      WN = new Set(["intel_gen11"]);
+    const zN = new Set(["powervr_rogue"]);
 
-    function Jt(tt, pt, ht) {
-      if ("android_qualcomm" === tt && pt === Ht && "mobileAndroid" === ht) return "adreno6_webgl2";
-      if (!yt.has(tt)) return null;
-      if ("android_arm" === tt && pt === xt) return "bifrost_webgl2";
-      const Lt = "windows_intel_low" === tt ? Vt.get(pt) : void 0;
-      return void 0 !== Lt ? Lt : "android_arm" === tt && pt === wt && "mobileAndroid" !== ht ? "webgpu_default" : "webgl_default"
+    function qN(NN, nN, eN) {
+      if ("android_qualcomm" === NN && nN === aN && "mobileAndroid" === eN) return "adreno6_webgl2";
+      if (!UN.has(NN)) return null;
+      if ("android_arm" === NN && nN === xN) return "bifrost_webgl2";
+      const tN = "windows_intel_low" === NN ? PN.get(nN) : void 0;
+      return void 0 !== tN ? tN : "android_arm" === NN && nN === lN && "mobileAndroid" !== eN ? "webgpu_default" : "webgl_default"
     }
 
-    function tp(tt) {
-      return function(tt) {
+    function AN(NN) {
+      return function(NN) {
         try {
-          return tt()
+          return NN()
         } catch {
           return null
         }
       }((() => {
-        var pt, ht, Lt, bt;
-        const Ut = null !== (pt = null === (ht = tt.info) || void 0 === ht ? void 0 : ht.vendor) && void 0 !== pt ? pt : "";
-        return "windows" === (0, Tt.getOperatingSystem)() && "" !== Ut && "intel" !== (0, Tt.normaliseGpuVendor)(Ut) ? null : ((0, Tt.seedGpuVendor)(Ut), (0, ot.e)() ? "webgl_default" : Jt((0, Rt.i)(), function(tt, pt, ht) {
-          return ht !== xt || "" !== tt && !(0, At.l)(tt, xt) ? (0, At.g)(tt, pt) : xt
-        }(Ut, null !== (Lt = null === (bt = tt.info) || void 0 === bt ? void 0 : bt.architecture) && void 0 !== Lt ? Lt : "", (0, At.o)()), Ot.siteUsed))
+        var nN, eN, tN, uN;
+        const KN = null !== (nN = null === (eN = NN.info) || void 0 === eN ? void 0 : eN.vendor) && void 0 !== nN ? nN : "";
+        return "windows" === (0, dN.getOperatingSystem)() && "" !== KN && "intel" !== (0, dN.normaliseGpuVendor)(KN) ? null : ((0, dN.seedGpuVendor)(KN), (0, XN.f)() ? "webgl_default" : qN((0, ON.h)(), function(NN, nN, eN) {
+          return eN !== xN || "" !== NN && !(0, VN.p)(NN, xN) ? (0, VN.k)(NN, nN) : xN
+        }(KN, null !== (tN = null === (uN = NN.info) || void 0 === uN ? void 0 : uN.architecture) && void 0 !== tN ? tN : "", (0, VN.q)()), LN.siteUsed))
       }))
     }
 
-    function pp() {
-      var tt;
+    function Nn() {
+      var NN;
       return {
-        gpu: null !== (tt = navigator.gpu) && void 0 !== tt ? tt : null,
-        webgl2: Wt.d,
-        webgl1: () => function(tt) {
-          let pt, ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Mt.b;
+        gpu: null !== (NN = navigator.gpu) && void 0 !== NN ? NN : null,
+        webgl2: CN.i,
+        webgl1: () => function(NN) {
+          let nN, eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZN.d;
           try {
-            pt = tt.getContext("webgl")
+            nN = NN.getContext("webgl")
           } catch {
-            pt = null
+            nN = null
           }
-          if (null === pt) return [gt];
-          const Lt = [];
+          if (null === nN) return [pN];
+          const tN = [];
           try {
-            for (const Rt of ht.extensions) null === pt.getExtension(Rt) && Lt.push(Rt);
-            for (const [Rt, At] of Object.entries(ht.limits)) {
-              const tt = pt[Rt],
-                ht = "number" === typeof tt ? pt.getParameter(tt) : null;
-              ("number" !== typeof ht || ht < At) && Lt.push(`limit:${Rt}`)
+            for (const ON of eN.extensions) null === nN.getExtension(ON) && tN.push(ON);
+            for (const [ON, VN] of Object.entries(eN.limits)) {
+              const NN = nN[ON],
+                eN = "number" === typeof NN ? nN.getParameter(NN) : null;
+              ("number" !== typeof eN || eN < VN) && tN.push(`limit:${ON}`)
             }
-            const tt = pt.getShaderPrecisionFormat(pt.VERTEX_SHADER, pt.HIGH_FLOAT);
-            (null === tt || tt.precision < ht.vertexHighFloatBits) && Lt.push("precision:vertex_high_float")
+            const NN = nN.getShaderPrecisionFormat(nN.VERTEX_SHADER, nN.HIGH_FLOAT);
+            (null === NN || NN.precision < eN.vertexHighFloatBits) && tN.push("precision:vertex_high_float")
           } catch {
-            Lt.push(Ft)
+            tN.push(vN)
           }
           try {
-            var Rt;
-            null === (Rt = pt.getExtension("WEBGL_lose_context")) || void 0 === Rt || Rt.loseContext()
+            var ON;
+            null === (ON = nN.getExtension("WEBGL_lose_context")) || void 0 === ON || ON.loseContext()
           } catch {}
-          return Lt
+          return tN
         }(document.createElement("canvas")),
-        webgl1First: () => Lp((() => function(tt, pt) {
-          if ("chrome_os" !== tt) return !1;
-          const ht = pt();
-          return null !== ht && St.has((0, At.j)(ht.vendor, ht.renderer))
-        }((0, Tt.getOperatingSystem)(), Yt.A))),
-        offAfterLoss: tt => Lp((() => tt ? (0, Kt.C)() : bt.b.isWebGpuOffAfterLoss())),
-        fewWasmMemories: Qt.e,
-        firefox148: It.c,
-        oldIntelDriver: tt => Lp((() => (0, it.m)(tt))),
-        intelGen9: tt => Lp((() => (0, it.C)(tt))),
-        storeIntelGen9Verdict: tt => {
-          ft.g.setItem(it.Z, tt)
+        webgl1First: () => en((() => function(NN, nN) {
+          if ("chrome_os" !== NN) return !1;
+          const eN = nN();
+          return null !== eN && zN.has((0, VN.n)(eN.vendor, eN.renderer))
+        }((0, dN.getOperatingSystem)(), JN.t))),
+        offAfterLoss: NN => en((() => NN ? (0, TN.I)() : uN.d.isWebGpuOffAfterLoss())),
+        fewWasmMemories: gN.h,
+        firefox148: YN.e,
+        oldIntelDriver: NN => en((() => (0, hN.i)(NN))),
+        intelGen9: NN => en((() => (0, hN.p)(NN))),
+        storeIntelGen9Verdict: NN => {
+          jN.h.setItem(hN.E, NN)
         },
-        gpuClassWebGlArm: tp,
-        storeGpuClassVerdict: tt => {
-          ft.g.setItem(it.X, tt)
+        gpuClassWebGlArm: AN,
+        storeGpuClassVerdict: NN => {
+          jN.h.setItem(hN.D, NN)
         },
-        gpuClassOnWebGl: tt => (0, qt.e)(tt),
-        webGlDefaultFamily: tt => {
-          var pt;
-          const ht = (0, At.g)(tt.vendor, tt.architecture);
-          return function(tt, pt) {
-            return zt.has(pt) || "chrome_os" === tt && Et.has(pt)
-          }(null !== (pt = (0, Tt.pageOperatingSystem)()) && void 0 !== pt ? pt : "other", ht)
+        gpuClassOnWebGl: NN => (0, RN.b)(NN),
+        webGlDefaultFamily: NN => {
+          var nN;
+          const eN = (0, VN.k)(NN.vendor, NN.architecture);
+          return function(NN, nN) {
+            return mN.has(nN) || "chrome_os" === NN && WN.has(nN)
+          }(null !== (nN = (0, dN.pageOperatingSystem)()) && void 0 !== nN ? nN : "other", eN)
         },
-        storeWebGlDefaultFamilyVerdict: tt => {
-          ft.g.setItem(it.db, tt)
+        storeWebGlDefaultFamilyVerdict: NN => {
+          jN.h.setItem(hN.J, NN)
         },
-        override: () => hp(),
+        override: () => nn(),
         claimed: () => {
-          const tt = Rp((0, Gt.g)());
-          return "webgpu" === tt && (0, ot.e)() ? null : tt
+          const NN = tn((0, HN.i)());
+          return "webgpu" === NN && (0, XN.f)() ? null : NN
         },
         webGpuSetting: () => {
-          if ((0, ot.e)()) return null;
-          const tt = ft.g.getItem(Lt.qc);
-          return "boolean" === typeof tt ? tt : null
+          if ((0, XN.f)()) return null;
+          const NN = jN.h.getItem(tN.nc);
+          return "boolean" === typeof NN ? NN : null
         },
-        heldBack: () => qt.g,
-        storeHoldbackSpared: tt => {
-          ft.g.setItem(it.Q, tt)
+        heldBack: () => RN.e,
+        storeHoldbackSpared: NN => {
+          jN.h.setItem(hN.B, NN)
         },
-        intelGen9OnWebGl: () => qt.h,
-        Dr: () => Lp((() => (0, mt.g)(Tt.featureFlags.settings.canUseShaderPacks))),
-        windows: () => Lp((() => "windows" === (0, Tt.getOperatingSystem)())),
-        defaultCompatibility: dt.c
+        intelGen9OnWebGl: () => RN.g,
+        cB: () => en((() => (0, rN.h)(dN.featureFlags.settings.canUseShaderPacks))),
+        windows: () => en((() => "windows" === (0, dN.getOperatingSystem)())),
+        defaultCompatibility: yN.e
       }
     }
 
-    function hp() {
-      let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if ((0, Ut.m)("render") && "webgl1" === (0, Ut.k)("renderer")) return "webgl1";
-      const pt = [() => new URLSearchParams(window.location.search).get(kt.b), () => ft.g.getItem(kt.f), () => {
-        const pt = localStorage.getItem(Pt);
-        return null !== pt && tt && localStorage.removeItem(Pt), "1" === pt ? "webgl2" : null
+    function nn() {
+      let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, KN.n)("render") && "webgl1" === (0, KN.m)("renderer")) return "webgl1";
+      const nN = [() => new URLSearchParams(window.location.search).get(fN.e), () => jN.h.getItem(fN.f), () => {
+        const nN = localStorage.getItem(DN);
+        return null !== nN && NN && localStorage.removeItem(DN), "1" === nN ? "webgl2" : null
       }];
-      for (const ht of pt) {
-        let tt = null;
+      for (const eN of nN) {
+        let NN = null;
         try {
-          tt = Rp(ht())
+          NN = tn(eN())
         } catch {}
-        if (null !== tt) return tt
+        if (null !== NN) return NN
       }
       return null
     }
 
-    function Lp(tt) {
+    function en(NN) {
       try {
-        return tt()
+        return NN()
       } catch {
         return !1
       }
     }
 
-    function Rp(tt) {
-      return "lite" === tt ? "webgpu" : "webgl2" === tt || "babylon" === tt ? "webgl" : null
+    function tn(NN) {
+      return "lite" === NN ? "webgpu" : "webgl2" === NN || "babylon" === NN ? "webgl" : null
     }
 
-    function Ap(tt) {
-      return "none" === tt || "compatibility_mode" === tt
+    function On(NN) {
+      return "none" === NN || "compatibility_mode" === NN
     }
-    async function bp() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pp();
-      const pt = await async function(tt) {
-        const pt = Gp(tt),
+    async function Vn() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Nn();
+      const nN = await async function(NN) {
+        const nN = Kn(NN),
           {
-            source: ht
-          } = pt,
-          Lt = !pt.asked,
-          Rt = "gpu" in pt && pt.heldBack,
-          bt = function(tt) {
-            let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            return Rt && !Ap(tt) ? {
+            source: eN
+          } = nN,
+          tN = !nN.asked,
+          ON = "gpu" in nN && nN.heldBack,
+          uN = function(NN) {
+            let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return ON && !On(NN) ? {
               reason: "webgl_holdback",
               adapter: null,
-              source: ht
+              source: eN
             } : {
-              reason: tt,
-              adapter: pt,
-              source: ht
+              reason: NN,
+              adapter: nN,
+              source: eN
             }
           };
-        if (!("gpu" in pt)) return bt(pt.refused);
-        let Ut;
+        if (!("gpu" in nN)) return uN(nN.refused);
+        let KN;
         try {
-          Ut = await (0, Ct.l)((0, Bt.l)(pt.gpu, {
-            compatibility: Up(tt, pt)
-          }), Fp, `requestAdapter didn't settle in ${Fp/1e3} s`)
+          KN = await (0, bN.k)((0, iN.m)(nN.gpu, {
+            compatibility: un(NN, nN)
+          }), vn, `requestAdapter didn't settle in ${vn/1e3} s`)
         } catch {
-          return bt("adapter_error")
+          return uN("adapter_error")
         }
-        if ("string" === typeof Ut) return bt(Ut);
+        if ("string" === typeof KN) return uN(KN);
         const {
-          adapter: Gt,
-          compatibility: et
-        } = Ut, kt = (0, Bt.b)(Gt);
-        if ((0, Bt.e)(Gt)) return bt("software_adapter", kt);
-        const mt = tt.windows() && function(tt) {
-          return ct.has((0, At.g)(tt.vendor, tt.architecture))
-        }(kt);
-        if (tt.storeHoldbackSpared(mt), Rt && !mt) return bt("webgl_holdback");
-        const Tt = tt.intelGen9(Gt);
-        tt.storeIntelGen9Verdict(Tt);
-        const Ot = Tt ? null : tt.gpuClassWebGlArm(Gt);
-        tt.storeGpuClassVerdict(null !== Ot && void 0 !== Ot && Ot);
-        const rt = tt.webGlDefaultFamily(kt);
-        if (tt.storeWebGlDefaultFamilyVerdict(rt), Lt && tt.oldIntelDriver(Gt)) return bt("old_intel_driver", kt);
-        if ("default" === ht && Tt && tt.intelGen9OnWebGl()) return bt("intel_gen9", kt);
-        if ("default" === ht && null !== Ot && tt.gpuClassOnWebGl(Ot)) return bt("gpu_class_webgl", kt);
-        if ("default" === ht && rt) return bt("gpu_wasm_arm", kt);
-        return bt(et ? "compatibility_mode" : "none", kt)
-      }(tt);
-      if (Ap(pt.reason)) return {
+          adapter: HN,
+          compatibility: FN
+        } = KN, fN = (0, iN.c)(HN);
+        if ((0, iN.j)(HN)) return uN("software_adapter", fN);
+        const rN = NN.windows() && function(NN) {
+          return EN.has((0, VN.k)(NN.vendor, NN.architecture))
+        }(fN);
+        if (NN.storeHoldbackSpared(rN), ON && !rN) return uN("webgl_holdback");
+        const dN = NN.intelGen9(HN);
+        NN.storeIntelGen9Verdict(dN);
+        const LN = dN ? null : NN.gpuClassWebGlArm(HN);
+        NN.storeGpuClassVerdict(null !== LN && void 0 !== LN && LN);
+        const BN = NN.webGlDefaultFamily(fN);
+        if (NN.storeWebGlDefaultFamilyVerdict(BN), tN && NN.oldIntelDriver(HN)) return uN("old_intel_driver", fN);
+        if ("default" === eN && dN && NN.intelGen9OnWebGl()) return uN("intel_gen9", fN);
+        if ("default" === eN && null !== LN && NN.gpuClassOnWebGl(LN)) return uN("gpu_class_webgl", fN);
+        if ("default" === eN && BN) return uN("gpu_wasm_arm", fN);
+        return uN(FN ? "compatibility_mode" : "none", fN)
+      }(NN);
+      if (On(nN.reason)) return {
         backend: "webgpu",
-        ...pt
+        ...nN
       };
-      const ht = "webgl1" === tt.override(),
-        Lt = "not_requested" === pt.reason && ("override" === pt.source || "claim" === pt.source),
-        Rt = !ht && !Lt && tt.webgl1First();
-      if (!ht && !Rt && tt.webgl2()) return {
+      const eN = "webgl1" === NN.override(),
+        tN = "not_requested" === nN.reason && ("override" === nN.source || "claim" === nN.source),
+        ON = !eN && !tN && NN.webgl1First();
+      if (!eN && !ON && NN.webgl2()) return {
         backend: "webgl",
-        ...pt
+        ...nN
       };
-      const bt = tt.webgl1();
-      return 0 === bt.length ? {
+      const uN = NN.webgl1();
+      return 0 === uN.length ? {
         backend: "webgl1",
-        ...pt
-      } : Rt && tt.webgl2() ? {
+        ...nN
+      } : ON && NN.webgl2() ? {
         backend: "webgl",
-        ...pt
+        ...nN
       } : {
-        missing: bt
+        missing: uN
       }
     }
 
-    function Up(tt, pt) {
+    function un(NN, nN) {
       let {
-        source: ht
-      } = pt;
-      return "pack" === ht || "claim" === ht ? void 0 : (0, dt.j)(ht, tt.defaultCompatibility)
+        source: eN
+      } = nN;
+      return "pack" === eN || "claim" === eN ? void 0 : (0, yN.h)(eN, NN.defaultCompatibility)
     }
 
-    function Gp(tt) {
-      const pt = tt.override(),
-        ht = tt.webGpuSetting(),
-        Lt = null === pt && !0 !== ht && tt.Dr(),
-        Rt = null !== pt || null !== ht || Lt ? null : tt.claimed(),
-        At = null !== pt ? "override" : !0 === ht ? "setting" : Lt ? "pack" : !1 === ht ? "setting" : null !== Rt ? "claim" : "default",
-        bt = function(tt) {
-          return "override" === tt || "setting" === tt
-        }(At);
-      if ("webgl" === pt || "webgl1" === pt || "webgl" === Rt || "setting" === At && !1 === ht) return {
-        source: At,
-        asked: bt,
+    function Kn(NN) {
+      const nN = NN.override(),
+        eN = NN.webGpuSetting(),
+        tN = null === nN && !0 !== eN && NN.cB(),
+        ON = null !== nN || null !== eN || tN ? null : NN.claimed(),
+        VN = null !== nN ? "override" : !0 === eN ? "setting" : tN ? "pack" : !1 === eN ? "setting" : null !== ON ? "claim" : "default",
+        uN = function(NN) {
+          return "override" === NN || "setting" === NN
+        }(VN);
+      if ("webgl" === nN || "webgl1" === nN || "webgl" === ON || "setting" === VN && !1 === eN) return {
+        source: VN,
+        asked: uN,
         refused: "not_requested"
       };
-      if (!tt.gpu) return {
-        source: At,
-        asked: bt,
+      if (!NN.gpu) return {
+        source: VN,
+        asked: uN,
         refused: "no_webgpu_api"
       };
-      const Ut = "default" === At && tt.heldBack();
-      if (Ut && !tt.windows()) return {
-        source: At,
-        asked: bt,
+      const KN = "default" === VN && NN.heldBack();
+      if (KN && !NN.windows()) return {
+        source: VN,
+        asked: uN,
         refused: "webgl_holdback"
       };
-      const Gt = bt ? null : function(tt, pt) {
-        if (tt.offAfterLoss(pt)) return "off_after_loss";
-        if (tt.fewWasmMemories()) return "few_wasm_memories";
-        return tt.firefox148() ? "firefox_148" : null
-      }(tt, "pack" === At);
-      return null !== Gt ? {
-        source: At,
-        asked: bt,
-        refused: Ut ? "webgl_holdback" : Gt
+      const HN = uN ? null : function(NN, nN) {
+        if (NN.offAfterLoss(nN)) return "off_after_loss";
+        if (NN.fewWasmMemories()) return "few_wasm_memories";
+        return NN.firefox148() ? "firefox_148" : null
+      }(NN, "pack" === VN);
+      return null !== HN ? {
+        source: VN,
+        asked: uN,
+        refused: KN ? "webgl_holdback" : HN
       } : {
-        source: At,
-        asked: bt,
-        heldBack: Ut,
-        gpu: tt.gpu
+        source: VN,
+        asked: uN,
+        heldBack: KN,
+        gpu: NN.gpu
       }
     }
 
-    function ep() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          ...pp(),
-          override: () => hp(!1)
+    function Hn() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...Nn(),
+          override: () => nn(!1)
         },
-        pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tt.isWebKit,
-        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Nt;
+        nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dN.isWebKit,
+        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : QN;
       try {
-        if (!pt()) return !1;
-        const Lt = Gp(tt);
-        if (!("gpu" in Lt) || Lt.heldBack) return !1;
-        const Rt = "default" === Lt.source ? Jt(ht(), "apple", Ot.siteUsed) : null;
-        return null === Rt || !tt.gpuClassOnWebGl(Rt)
-      } catch (Lt) {
-        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", Lt), !1
+        if (!nN()) return !1;
+        const tN = Kn(NN);
+        if (!("gpu" in tN) || tN.heldBack) return !1;
+        const ON = "default" === tN.source ? qN(eN(), "apple", LN.siteUsed) : null;
+        return null === ON || !NN.gpuClassOnWebGl(ON)
+      } catch (tN) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", tN), !1
       }
     }
-    let kp = !1;
-    async function mp(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp();
-      if (null === tt) return null;
-      const ht = await bp(pt);
-      return kp = !("missing" in ht) && "webgpu" === ht.backend && "claim" === ht.source, "missing" in ht ? ht : {
-        ...ht,
-        load: tt[ht.backend]
+    let Fn = !1;
+    async function fn(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nn();
+      if (null === NN) return null;
+      const eN = await Vn(nN);
+      return Fn = !("missing" in eN) && "webgpu" === eN.backend && "claim" === eN.source, "missing" in eN ? eN : {
+        ...eN,
+        load: NN[eN.backend]
       }
     }
-    async function Tp(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pp().gpu,
-        Lt = arguments.length > 3 ? arguments[3] : void 0;
-      if ("webgpu" !== tt.backend) return !1;
-      const Rt = Bp(tt, pt, "indirectDraws", "off", "on");
-      if (null !== Rt) return Rt;
-      if (null !== tt.adapter && (0, it.F)(tt.adapter, Lt)) return !0;
-      if (null === ht) return !1;
+    async function rn(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Nn().gpu,
+        tN = arguments.length > 3 ? arguments[3] : void 0;
+      if ("webgpu" !== NN.backend) return !1;
+      const ON = Jn(NN, nN, "indirectDraws", "off", "on");
+      if (null !== ON) return ON;
+      if (null !== NN.adapter && (0, hN.r)(NN.adapter, tN)) return !0;
+      if (null === eN) return !1;
       try {
-        var At;
-        const tt = await (0, Ct.l)(ht.requestAdapter({
+        var VN;
+        const NN = await (0, bN.k)(eN.requestAdapter({
           powerPreference: "low-power"
-        }).then((async tt => (null !== tt && await (0, Bt.c)(tt), tt))), Fp, `the low-power requestAdapter didn't settle in ${Fp/1e3} s`);
-        return (0, it.F)(null !== (At = null === tt || void 0 === tt ? void 0 : tt.info) && void 0 !== At ? At : {}, Lt)
-      } catch (bt) {
-        return bt instanceof Ct.g
+        }).then((async NN => (null !== NN && await (0, iN.f)(NN), NN))), vn, `the low-power requestAdapter didn't settle in ${vn/1e3} s`);
+        return (0, hN.r)(null !== (VN = null === NN || void 0 === NN ? void 0 : NN.info) && void 0 !== VN ? VN : {}, tN)
+      } catch (uN) {
+        return uN instanceof bN.d
       }
     }
 
-    function Op(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Tt.pageOperatingSystem)();
-      if ("webgpu" !== tt.backend) return !1;
-      const Rt = Bp(tt, pt, "terrainFetch", "texture", "storage");
-      return null !== Rt ? Rt : null !== tt.adapter && ((0, it.x)(tt.adapter, ht) || (0, it.t)(tt.adapter, Lt))
+    function dn(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dN.pageOperatingSystem)();
+      if ("webgpu" !== NN.backend) return !1;
+      const ON = Jn(NN, nN, "terrainFetch", "texture", "storage");
+      return null !== ON ? ON : null !== NN.adapter && ((0, hN.n)(NN.adapter, eN) || (0, hN.l)(NN.adapter, tN))
     }
 
-    function rp(tt, pt) {
-      if ("webgpu" !== tt.backend) return !1;
-      const ht = Bp(tt, pt, "skyOrder", "early", "last");
-      return null !== ht ? ht : null !== tt.adapter && (0, At.g)(tt.adapter.vendor, tt.adapter.architecture) === wt
+    function Ln(NN, nN) {
+      if ("webgpu" !== NN.backend) return !1;
+      const eN = Jn(NN, nN, "skyOrder", "early", "last");
+      return null !== eN ? eN : null !== NN.adapter && (0, VN.k)(NN.adapter.vendor, NN.adapter.architecture) === lN
     }
 
-    function fp(tt, pt) {
-      if ("webgpu" !== tt.backend) return !1;
-      const ht = Bp(tt, pt, "uploadCopies", "off", "on");
-      return null !== ht ? ht : null !== tt.adapter && "powervr_rogue" === (0, At.g)(tt.adapter.vendor, tt.adapter.architecture)
+    function Bn(NN, nN) {
+      if ("webgpu" !== NN.backend) return !1;
+      const eN = Jn(NN, nN, "uploadCopies", "off", "on");
+      return null !== eN ? eN : null !== NN.adapter && "powervr_rogue" === (0, VN.k)(NN.adapter.vendor, NN.adapter.architecture)
     }
 
-    function Kp(tt, pt, ht) {
-      if ("webgpu" !== tt.backend) return !1;
-      const Lt = Bp(tt, pt, "sceneDepth", "off", "on");
-      return null !== Lt ? Lt : null !== tt.adapter && (0, it.A)(tt.adapter, ht)
+    function jn(NN, nN, eN) {
+      if ("webgpu" !== NN.backend) return !1;
+      const tN = Jn(NN, nN, "sceneDepth", "off", "on");
+      return null !== tN ? tN : null !== NN.adapter && (0, hN.o)(NN.adapter, eN)
     }
 
-    function ip(tt, pt) {
-      return "webgl" === tt.backend ? Bp(tt, pt, "instancedTerrain", "1", "0") : null
+    function Tn(NN, nN) {
+      return "webgl" === NN.backend ? Jn(NN, nN, "instancedTerrain", "1", "0") : null
     }
 
-    function qp(tt, pt) {
-      return "webgl" === tt.backend ? Bp(tt, pt, "lifeformFold", "1", "0") : null
+    function hn(NN, nN) {
+      return "webgl" === NN.backend ? Jn(NN, nN, "lifeformFold", "1", "0") : null
     }
 
-    function op(tt, pt) {
-      if ("webgl" === tt.backend) {
-        const ht = !0 === Bp(tt, pt, "glFenceTrim", "on", "off"),
-          Lt = !0 === Bp(tt, pt, "constantArrays", "on", "off");
-        return (ht ? st.e : 0) | (Lt ? st.b : 0)
+    function Rn(NN, nN) {
+      if ("webgl" === NN.backend) {
+        const eN = !0 === Jn(NN, nN, "glFenceTrim", "on", "off"),
+          tN = !0 === Jn(NN, nN, "constantArrays", "on", "off");
+        return (eN ? oN.h : 0) | (tN ? oN.e : 0)
       }
-      return "webgpu" === tt.backend && !0 === Bp(tt, pt, "gpuWorkDoneTrim", "on", "off") ? st.i : 0
+      return "webgpu" === NN.backend && !0 === Jn(NN, nN, "gpuWorkDoneTrim", "on", "off") ? oN.j : 0
     }
 
-    function Ip(tt, pt) {
-      return "webgl" === tt.backend && !0 === Bp(tt, pt, "vaoPool", "1", "0") ? st.k : 0
+    function Xn(NN, nN) {
+      return "webgl" === NN.backend && !0 === Jn(NN, nN, "vaoPool", "1", "0") ? oN.n : 0
     }
 
-    function Qp(tt, pt) {
-      return "webgpu" !== tt.backend || pt && (null === tt.adapter || !(0, Kt.D)(tt.adapter))
+    function Yn(NN, nN) {
+      return "webgpu" !== NN.backend || nN && (null === NN.adapter || !(0, TN.K)(NN.adapter))
     }
 
-    function Yp(tt, pt, ht, Lt) {
-      const Rt = new URLSearchParams(pt).get(ht),
-        At = null !== Rt && void 0 !== Rt ? Rt : null === tt ? null : (0, Gt.f)(ht);
-      return null !== At && Lt(At) ? (kp ||= null === Rt && "webgpu" === (null === tt || void 0 === tt ? void 0 : tt.backend), At) : null
+    function gn(NN, nN, eN, tN) {
+      const ON = new URLSearchParams(nN).get(eN),
+        VN = null !== ON && void 0 !== ON ? ON : null === NN ? null : (0, HN.f)(eN);
+      return null !== VN && tN(VN) ? (Fn ||= null === ON && "webgpu" === (null === NN || void 0 === NN ? void 0 : NN.backend), VN) : null
     }
 
-    function Bp(tt, pt, ht, Lt, Rt) {
-      const At = Yp(tt, pt, ht, (tt => tt === Lt || tt === Rt));
-      return null === At ? null : At === Lt
+    function Jn(NN, nN, eN, tN, ON) {
+      const VN = gn(NN, nN, eN, (NN => NN === tN || NN === ON));
+      return null === VN ? null : VN === tN
     }
 
-    function Dp(tt) {
-      return null !== tt && "missing" in tt
+    function wn(NN) {
+      return null !== NN && "missing" in NN
     }
 
-    function Mp(tt) {
-      return 1 === tt.missing.length && tt.missing[0] === gt
+    function Zn(NN) {
+      return 1 === NN.missing.length && NN.missing[0] === pN
     }
 
-    function Cp(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !Xp(),
-        ht = arguments.length > 2 ? arguments[2] : void 0;
-      return pt ? function(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt.b,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
+    function bn(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !cn(),
+        eN = arguments.length > 2 ? arguments[2] : void 0;
+      return nN ? function(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN.d,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
         try {
-          const Lt = "start_failed" === tt || "pipeline_failed" === tt,
-            Rt = (0, ut.f)(tt, ht),
-            At = pt.turnOffWebGpuAfterDeviceLoss(Lt ? "visible" : (0, Kt.m)((0, rt.h)()), Lt, Rt);
-          return kp && (0, Gt.p)("webgpuLoss"), pt.isWebGpuOffAfterLoss() && "webgpu" === Rp(ft.g.getItem(kt.f)) && ft.g.removeItem(kt.f), (0, Ut.m)("webgpuloss") && (0, et.d)((pt => {
-            var ht;
-            pt.noteWebGpuLoss("wasm", At ? tt : `${tt}, which storage didn't keep`, null !== (ht = Rt.message) && void 0 !== ht ? ht : null)
-          })), At
+          const tN = "start_failed" === NN || "pipeline_failed" === NN,
+            ON = (0, MN.g)(NN, eN),
+            VN = nN.turnOffWebGpuAfterDeviceLoss(tN ? "visible" : (0, TN.o)((0, BN.j)()), tN, ON);
+          return Fn && (0, HN.r)("webgpuLoss"), nN.isWebGpuOffAfterLoss() && "webgpu" === tn(jN.h.getItem(fN.f)) && jN.h.removeItem(fN.f), (0, KN.n)("webgpuloss") && (0, FN.e)((nN => {
+            var eN;
+            nN.noteWebGpuLoss("wasm", VN ? NN : `${NN}, which storage didn't keep`, null !== (eN = ON.message) && void 0 !== eN ? eN : null)
+          })), VN
         } catch {
           return !1
         }
-      }(tt, bt.b, ht) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+      }(NN, uN.d, eN) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
     }
-    const jp = "framePacing";
+    const Gn = "framePacing";
 
-    function lp(tt, pt) {
-      const ht = Yp("webgpu" === (null === pt || void 0 === pt ? void 0 : pt.backend) ? pt : null, tt, jp, (tt => /^\d{1,9}$/.test(tt)));
-      return null === ht ? void 0 : Number(ht)
+    function sn(NN, nN) {
+      const eN = gn("webgpu" === (null === nN || void 0 === nN ? void 0 : nN.backend) ? nN : null, NN, Gn, (NN => /^\d{1,9}$/.test(NN)));
+      return null === eN ? void 0 : Number(eN)
     }
 
-    function Xp() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+    function cn() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
       try {
-        return "webgpu" === Rp(new URLSearchParams(tt).get(kt.b))
+        return "webgpu" === tn(new URLSearchParams(NN).get(fN.e))
       } catch {
         return !1
       }
     }
 
-    function sp(tt) {
-      return !!dp(tt) || tt instanceof Error && !(tt instanceof WebAssembly.RuntimeError) && tt.message.startsWith(`${Dt.m.RenderSurfaceUnusable}:`)
+    function yn(NN) {
+      return !!Cn(NN) || NN instanceof Error && !(NN instanceof WebAssembly.RuntimeError) && NN.message.startsWith(`${wN.k.RenderSurfaceUnusable}:`)
     }
 
-    function dp(tt) {
+    function Cn(NN) {
       const {
-        name: pt,
-        message: ht
-      } = null !== tt && void 0 !== tt ? tt : {};
-      return "InvalidStateError" === pt && "string" === typeof ht && ht.startsWith("GPUDevice.")
+        name: nN,
+        message: eN
+      } = null !== NN && void 0 !== NN ? NN : {};
+      return "InvalidStateError" === nN && "string" === typeof eN && eN.startsWith("GPUDevice.")
     }
 
-    function Wp(tt) {
-      const pt = tt;
-      return "function" === typeof pt.kUt && "function" === typeof pt.rUt ? pt : null
+    function Mn(NN) {
+      const nN = NN;
+      return "function" === typeof nN.AuN && "function" === typeof nN.eKN ? nN : null
     }
 
-    function Pp(tt) {
-      return "function" === typeof tt.Yi ? tt : null
+    function Dn(NN) {
+      return "function" === typeof NN.hh ? NN : null
     }
-    const gp = "openRenderer";
-    const Fp = 5e3,
-      np = 15e3;
-    async function vp(tt, pt, ht, Lt, Rt, At) {
-      const bt = () => (0, Ct.l)(function(tt, pt, ht, Lt, Rt, At) {
-          const bt = (0, jt.h)(tt, pt, (() => tt.Yi(ht, Lt, Rt, At.indirectHangs, At.storagePullBreaks, At.splitPassBreaks, At.earlySky, At.instancedTerrain, At.cellLight, At.framesAhead, At.webGpuRestores, At.bufferCopiesCrash, At.khrWarmLinks, At.heldFrames, At.lifeformFold, At.underwaterTwins, At.khrWarmGate, At.iosWebKit15))),
+    const pn = "openRenderer";
+    const vn = 5e3,
+      In = 15e3;
+    async function Sn(NN, nN, eN, tN, ON, VN) {
+      const uN = () => (0, bN.k)(function(NN, nN, eN, tN, ON, VN) {
+          const uN = (0, GN.g)(NN, nN, (() => NN.hh(eN, tN, ON, VN.indirectHangs, VN.storagePullBreaks, VN.splitPassBreaks, VN.earlySky, VN.instancedTerrain, VN.cellLight, VN.framesAhead, VN.webGpuRestores, VN.bufferCopiesCrash, VN.khrWarmLinks, VN.heldFrames, VN.lifeformFold, VN.underwaterTwins, VN.khrWarmGate, VN.iosWebKit15))),
             {
-              firstVertex: Ut
-            } = At;
-          return void 0 === Ut ? bt : bt.then((tt => ((0, Xt.d)(ht, Ut), tt)))
-        }(tt, pt, ht, Lt, Rt, At), np, `${Dt.m.RenderSurfaceUnusable}: the renderer didn't open in ${np/1e3} s`, yp),
-        Ut = new lt.g(ht);
+              firstVertex: KN
+            } = VN;
+          return void 0 === KN ? uN : uN.then((NN => ((0, cN.b)(eN, KN), NN)))
+        }(NN, nN, eN, tN, ON, VN), In, `${wN.k.RenderSurfaceUnusable}: the renderer didn't open in ${In/1e3} s`, Un),
+        KN = new sN.e(eN);
       try {
-        return await bt()
-      } catch (Gt) {
-        if (!(0, lt.i)(Gt)) throw Gt;
-        const tt = await Ut.waitForRestore();
-        if ("restored" !== tt) throw Gt.message += "not_restored" === tt ? `; not restored in ${lt.d/1e3} s` : "; no loss event", Gt;
-        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await bt()
+        return await uN()
+      } catch (HN) {
+        if (!(0, sN.f)(HN)) throw HN;
+        const NN = await KN.waitForRestore();
+        if ("restored" !== NN) throw HN.message += "not_restored" === NN ? `; not restored in ${sN.d/1e3} s` : "; no loss event", HN;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await uN()
       } finally {
-        Ut.stop()
+        KN.stop()
       }
     }
-    async function Zp(tt, pt, ht, Lt, Rt, At) {
-      if ("function" !== typeof tt.XGt) throw new Error("this core has no set_renderer");
-      const bt = await vp(pt, gp, ht, Rt, Lt, At);
+    async function kn(NN, nN, eN, tN, ON, VN) {
+      if ("function" !== typeof NN.hHN) throw new Error("this core has no set_renderer");
+      const uN = await Sn(nN, pn, eN, ON, tN, VN);
       try {
-        tt.XGt(bt)
-      } catch (Ut) {
-        throw yp(bt), Ut
+        NN.hHN(uN)
+      } catch (KN) {
+        throw Un(uN), KN
       }
     }
 
-    function yp(tt) {
+    function Un(NN) {
       try {
-        tt.free()
+        NN.free()
       } catch {}
     }
   },
-  40169: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt
+  40160: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN
     });
-    const Lt = {
+    const tN = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -895,297 +895,297 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  40022: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => rt,
-      g: () => ft,
-      i: () => Tt,
-      k: () => mt
+  40014: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => BN,
+      h: () => jN,
+      i: () => dN,
+      m: () => rN
     });
-    const Lt = 2e3,
-      Rt = "unavailable";
-    let At = () => Promise.resolve().then((() => ht(2222))),
-      bt = null,
-      Ut = null,
-      Gt = et();
+    const tN = 2e3,
+      ON = "unavailable";
+    let VN = () => Promise.resolve().then((() => eN(2205))),
+      uN = null,
+      KN = null,
+      HN = FN();
 
-    function et() {
-      let tt = () => {};
+    function FN() {
+      let NN = () => {};
       return {
-        promise: new Promise((pt => {
-          tt = () => {
-            pt(null)
+        promise: new Promise((nN => {
+          NN = () => {
+            nN(null)
           }
         })),
-        resolve: tt
+        resolve: NN
       }
     }
 
-    function kt() {
-      if (null === bt) {
-        const tt = At();
-        bt = tt, tt.then((pt => {
-          bt === tt && (Ut = pt)
+    function fN() {
+      if (null === uN) {
+        const NN = VN();
+        uN = NN, NN.then((nN => {
+          uN === NN && (KN = nN)
         }), (() => {
-          bt === tt && (bt = null)
+          uN === NN && (uN = null)
         }))
       }
-      return bt
+      return uN
     }
 
-    function mt() {
-      kt().catch((() => {}))
+    function rN() {
+      fN().catch((() => {}))
     }
 
-    function Tt() {
-      Gt.resolve()
+    function dN() {
+      HN.resolve()
     }
 
-    function Ot(tt, pt, ht, Lt) {
-      if (null === tt) return {
-        errorKind: pt,
-        fingerprint: Rt,
-        dedupe: `${pt}|${Lt}`
+    function LN(NN, nN, eN, tN) {
+      if (null === NN) return {
+        errorKind: nN,
+        fingerprint: ON,
+        dedupe: `${nN}|${tN}`
       };
       const {
-        fingerprint: At
-      } = tt.clientErrorKey(pt, ht, Lt);
+        fingerprint: VN
+      } = NN.clientErrorKey(nN, eN, tN);
       return {
-        errorKind: pt,
-        fingerprint: At,
-        dedupe: At
+        errorKind: nN,
+        fingerprint: VN,
+        dedupe: VN
       }
     }
 
-    function rt(tt, pt, ht, Lt) {
-      return null === Ut ? Lt ? (mt(), Ot(null, tt, pt, ht)) : null : Ot(Ut, tt, pt, ht)
+    function BN(NN, nN, eN, tN) {
+      return null === KN ? tN ? (rN(), LN(null, NN, nN, eN)) : null : LN(KN, NN, nN, eN)
     }
-    async function ft(tt, pt, ht) {
-      let Rt;
-      const At = new Promise((tt => {
-        Rt = setTimeout((() => {
-          tt(null)
-        }), Lt)
+    async function jN(NN, nN, eN) {
+      let ON;
+      const VN = new Promise((NN => {
+        ON = setTimeout((() => {
+          NN(null)
+        }), tN)
       }));
       try {
-        return Ot(await Promise.race([kt(), At, Gt.promise]), tt, pt, ht)
+        return LN(await Promise.race([fN(), VN, HN.promise]), NN, nN, eN)
       } catch {
-        return Ot(null, tt, pt, ht)
+        return LN(null, NN, nN, eN)
       } finally {
-        clearTimeout(Rt)
+        clearTimeout(ON)
       }
     }
   },
-  40017: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      BUILT_IN_ANIMATIONS_SITE: () => hp,
-      CAMERA_DIRECTOR_SITE: () => Gp,
-      CORE_ERRORS_SITE: () => xt,
-      EVENT_OVERFLOW_SITE: () => pp,
-      FIRST_VIEW_SITE: () => Ap,
-      GraphicsLostError: () => Uh,
-      JOIN_SITE: () => Vt,
-      LEAVE_SITE: () => ct,
-      MAIN_THREAD_SITE: () => bp,
-      MODEL_FEED_SITE: () => zt,
-      MODEL_POOL_SITE: () => Et,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => mp,
-      NON_FATAL_REPORTS_PER_SESSION: () => sp,
-      PREVIEW_ANIMATIONS_SITE: () => tp,
-      RENDER_RELOAD_SITE: () => Jt,
-      REQUEST_DEVICE_SITE: () => Up,
-      TEXTURE_NAMES_SITE: () => St,
-      TEXTURE_PACK_FEED_SITE: () => Lp,
-      TEXTURE_PACK_SWAP_SITE: () => Rp,
-      TurnstilePageError: () => oh,
-      WASM_LOAD_SITE: () => Ht,
-      countRenderLost: () => LL,
-      crashError: () => np,
-      crashReportsSettled: () => zp,
-      deviceLossFields: () => th,
-      deviceLossWords: () => Jh,
-      flushCrashReports: () => Vp,
-      joinFailureCode: () => Ih,
-      loadRecoveryCode: () => Th,
-      lokiTransport: () => rp,
-      modelFailureCode: () => jh,
-      readTrap: () => Lh,
-      renderLoss: () => hL,
-      renderReloadMessage: () => tL,
-      reportBootUnshown: () => xh,
-      reportCameraDirectorFault: () => zh,
-      reportCoreErrors: () => Sp,
-      reportCrash: () => vp,
-      reportDataLoadFailure: () => eL,
-      reportDisconnect: () => Mh,
-      reportDroppedRequiredLimits: () => rh,
-      reportEventOverflow: () => Ph,
-      reportFirstViewNoTerrain: () => Nh,
-      reportFirstViewUnshown: () => wh,
-      reportGlOpenReload: () => fh,
-      reportLightFault: () => nh,
-      reportLoadRecovery: () => Oh,
-      reportLoadReload: () => ih,
-      reportMainStall: () => Hh,
-      reportMemoryShed: () => Zh,
-      reportModelFailure: () => lh,
-      reportModelPoolFailure: () => Xh,
-      reportModelsModuleRetry: () => sh,
-      reportNoBackendRetry: () => kh,
-      reportPageJoinFailure: () => Yh,
-      reportReconnectGaveUp: () => Ch,
-      reportRenderRecovery: () => wp,
-      reportRenderReload: () => bL,
-      reportReplayFault: () => ch,
-      reportStaleBuildReload: () => mL,
-      reportStoppedCore: () => Ah,
-      reportTerrainTextureFailure: () => UL,
-      reportTexturePackFeedLoadFailure: () => Wh,
-      reportTexturePackKeptOut: () => uh,
-      reportUnstreamedCoreLoad: () => qh,
-      reportUnusedSeat: () => Dh,
-      reportWorkerLost: () => gh,
-      reportWorkerStartTimeout: () => Vh,
-      reportWorldgenGaveUp: () => vh,
-      reportWorldgenLoadFailure: () => dh,
-      reportWorldgenWorkerLost: () => Fh,
-      resetCrashReports: () => ap,
-      setCrashAdPreload: () => Bp,
-      setCrashBackend: () => Yp,
-      setCrashScreen: () => op,
-      setCrashTransport: () => ip,
-      showCrash: () => Rh,
-      showJoinFailure: () => Qh,
-      showUnsupported: () => Gh,
-      unknownSkyWords: () => Ep,
-      unsupportedCrashScreen: () => eh,
-      warmCrashCounts: () => yp
+  40010: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      BUILT_IN_ANIMATIONS_SITE: () => nn,
+      CAMERA_DIRECTOR_SITE: () => Kn,
+      CORE_ERRORS_SITE: () => xN,
+      EVENT_OVERFLOW_SITE: () => Nn,
+      FIRST_VIEW_SITE: () => On,
+      GraphicsLostError: () => He,
+      JOIN_SITE: () => PN,
+      LEAVE_SITE: () => EN,
+      MAIN_THREAD_SITE: () => Vn,
+      MODEL_FEED_SITE: () => mN,
+      MODEL_POOL_SITE: () => WN,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => fn,
+      NON_FATAL_REPORTS_PER_SESSION: () => yn,
+      PREVIEW_ANIMATIONS_SITE: () => AN,
+      RENDER_RELOAD_SITE: () => qN,
+      REQUEST_DEVICE_SITE: () => un,
+      TEXTURE_NAMES_SITE: () => zN,
+      TEXTURE_PACK_FEED_SITE: () => en,
+      TEXTURE_PACK_SWAP_SITE: () => tn,
+      TurnstilePageError: () => Ye,
+      WASM_LOAD_SITE: () => aN,
+      countRenderLost: () => Ot,
+      crashError: () => In,
+      crashReportsSettled: () => Wn,
+      deviceLossFields: () => ne,
+      deviceLossWords: () => Nt,
+      flushCrashReports: () => En,
+      joinFailureCode: () => ge,
+      loadRecoveryCode: () => Le,
+      lokiTransport: () => Ln,
+      modelFailureCode: () => se,
+      readTrap: () => Oe,
+      renderLoss: () => tt,
+      renderReloadMessage: () => nt,
+      reportBootUnshown: () => ae,
+      reportCameraDirectorFault: () => We,
+      reportCoreErrors: () => An,
+      reportCrash: () => Sn,
+      reportDataLoadFailure: () => ft,
+      reportDisconnect: () => be,
+      reportDroppedRequiredLimits: () => je,
+      reportEventOverflow: () => pe,
+      reportFirstViewNoTerrain: () => le,
+      reportFirstViewUnshown: () => xe,
+      reportGlOpenReload: () => Te,
+      reportLightFault: () => Se,
+      reportLoadRecovery: () => Be,
+      reportLoadReload: () => Re,
+      reportMainStall: () => Pe,
+      reportMemoryShed: () => Ue,
+      reportModelFailure: () => ce,
+      reportModelPoolFailure: () => oe,
+      reportModelsModuleRetry: () => ye,
+      reportNoBackendRetry: () => re,
+      reportPageJoinFailure: () => ie,
+      reportReconnectGaveUp: () => Ge,
+      reportRenderRecovery: () => xn,
+      reportRenderReload: () => Kt,
+      reportReplayFault: () => me,
+      reportStaleBuildReload: () => dt,
+      reportStoppedCore: () => ue,
+      reportTerrainTextureFailure: () => Ht,
+      reportTexturePackFeedLoadFailure: () => Me,
+      reportTexturePackKeptOut: () => De,
+      reportUnstreamedCoreLoad: () => Xe,
+      reportUnusedSeat: () => Ze,
+      reportWorkerLost: () => ve,
+      reportWorkerStartTimeout: () => Ee,
+      reportWorldgenGaveUp: () => ke,
+      reportWorldgenLoadFailure: () => Ce,
+      reportWorldgenWorkerLost: () => Ie,
+      resetCrashReports: () => zn,
+      setCrashAdPreload: () => Jn,
+      setCrashBackend: () => gn,
+      setCrashScreen: () => Rn,
+      setCrashTransport: () => Tn,
+      showCrash: () => Ve,
+      showJoinFailure: () => Je,
+      showUnsupported: () => Fe,
+      unknownSkyWords: () => qn,
+      unsupportedCrashScreen: () => fe,
+      warmCrashCounts: () => Un
     });
-    var Lt = ht(741),
-      Rt = ht(118),
-      At = ht(850),
-      bt = ht(1613),
-      Ut = ht(1532),
-      Gt = ht(2230),
-      et = ht(900),
-      kt = ht(2227),
-      mt = ht(6078),
-      Tt = ht(40022),
-      Ot = ht(7139),
-      rt = ht(40027),
-      ft = ht(37222),
-      Kt = ht(3120),
-      it = ht(37216),
-      qt = ht(6247),
-      ot = ht(781),
-      It = ht(776),
-      Qt = ht(3122),
-      Yt = ht(8860),
-      Bt = ht(1166),
-      Dt = ht(40044),
-      Mt = ht(40072),
-      Ct = ht(40085),
-      jt = ht(40094),
-      lt = ht(40102),
-      Xt = ht(40110),
-      st = ht(40002),
-      dt = ht(3042),
-      Wt = ht(3050),
-      ut = ht(40148),
-      Pt = ht(40076),
-      gt = ht(40167),
-      Ft = ht(40175),
-      nt = ht(5624),
-      vt = ht(39662),
-      Zt = ht(39952),
-      yt = ht(39677),
-      Nt = ht(40178);
-    const wt = "[bloxd-wasm-client]",
-      xt = "coreErrors",
-      Ht = "wasmLoad",
-      Vt = "join",
-      ct = "leave",
-      zt = "modelFeed",
-      Et = "modelWorkerPool",
-      St = "textureNames",
-      Jt = "renderReload",
-      tp = "previewAnimations",
-      pp = "eventOverflow",
-      hp = "builtInAnimations",
-      Lp = "texturePackFeed",
-      Rp = "texturePackSwap",
-      Ap = "firstView",
-      bp = "mainThread",
-      Up = "requestDevice",
-      Gp = "cameraDirector",
-      ep = 300,
-      kp = 64,
-      mp = 8;
-    let Tp = 0;
-    const Op = new Set,
-      rp = (tt, pt) => {
-        const ht = Dp[tt.kind],
-          Lt = {
-            backend: Ip,
-            adPreload: Qp
+    var tN = eN(757),
+      ON = eN(138),
+      VN = eN(878),
+      uN = eN(1650),
+      KN = eN(1546),
+      HN = eN(2228),
+      FN = eN(921),
+      fN = eN(2219),
+      rN = eN(6179),
+      dN = eN(40014),
+      LN = eN(7215),
+      BN = eN(40017),
+      jN = eN(37240),
+      TN = eN(3207),
+      hN = eN(37238),
+      RN = eN(6336),
+      XN = eN(817),
+      YN = eN(812),
+      gN = eN(3216),
+      JN = eN(8963),
+      iN = eN(1211),
+      wN = eN(40030),
+      ZN = eN(40066),
+      bN = eN(40077),
+      GN = eN(40084),
+      sN = eN(40088),
+      cN = eN(40095),
+      oN = eN(39989),
+      yN = eN(3143),
+      CN = eN(3145),
+      MN = eN(40136),
+      DN = eN(40071),
+      pN = eN(40154),
+      vN = eN(40165),
+      IN = eN(5702),
+      SN = eN(39641),
+      kN = eN(39941),
+      UN = eN(39653),
+      QN = eN(40174);
+    const lN = "[bloxd-wasm-client]",
+      xN = "coreErrors",
+      aN = "wasmLoad",
+      PN = "join",
+      EN = "leave",
+      mN = "modelFeed",
+      WN = "modelWorkerPool",
+      zN = "textureNames",
+      qN = "renderReload",
+      AN = "previewAnimations",
+      Nn = "eventOverflow",
+      nn = "builtInAnimations",
+      en = "texturePackFeed",
+      tn = "texturePackSwap",
+      On = "firstView",
+      Vn = "mainThread",
+      un = "requestDevice",
+      Kn = "cameraDirector",
+      Hn = 300,
+      Fn = 64,
+      fn = 8;
+    let rn = 0;
+    const dn = new Set,
+      Ln = (NN, nN) => {
+        const eN = wn[NN.kind],
+          tN = {
+            backend: Xn,
+            adPreload: Yn
           };
-        if (null === ht) return void fp(tt, pt, Lt, null);
-        const Rt = (0, Tt.d)(ht, tt.message, tt.code, tt.fatal);
-        null === Rt ? Hp("Loki", (async () => {
-          fp(tt, pt, Lt, await (0, Tt.g)(ht, tt.message, tt.code))
-        })) : fp(tt, pt, Lt, Rt)
+        if (null === eN) return void Bn(NN, nN, tN, null);
+        const ON = (0, dN.d)(eN, NN.message, NN.code, NN.fatal);
+        null === ON ? Pn("Loki", (async () => {
+          Bn(NN, nN, tN, await (0, dN.h)(eN, NN.message, NN.code))
+        })) : Bn(NN, nN, tN, ON)
       };
 
-    function fp(tt, pt, ht, Lt) {
+    function Bn(NN, nN, eN, tN) {
       let {
-        backend: Rt,
-        adPreload: At
-      } = ht;
+        backend: ON,
+        adPreload: VN
+      } = eN;
       const {
-        kind: bt,
-        code: Gt,
-        site: et,
-        fatal: mt,
-        details: Tt
-      } = tt;
-      if (!mt)
-        if (null === Lt || (0, kt.c)(Lt.errorKind) || Op.has(Lt.dedupe)) {
-          if (Tp >= mp) return;
-          Tp++
-        } else Op.add(Lt.dedupe);
-      const Ot = {
-        ...Tt,
-        kind: bt,
-        code: Gt,
-        site: et,
-        fatal: String(mt),
-        backend: Rt
+        kind: uN,
+        code: HN,
+        site: FN,
+        fatal: rN,
+        details: dN
+      } = NN;
+      if (!rN)
+        if (null === tN || (0, fN.e)(tN.errorKind) || dn.has(tN.dedupe)) {
+          if (rn >= fn) return;
+          rn++
+        } else dn.add(tN.dedupe);
+      const LN = {
+        ...dN,
+        kind: uN,
+        code: HN,
+        site: FN,
+        fatal: String(rN),
+        backend: ON
       };
-      At && (Ot.adPreload = "true"), null !== Lt && (Ot.errorKind = Lt.errorKind, Ot.fingerprint = Lt.fingerprint), pt instanceof Error && "string" === typeof pt.stack && (Ot.causeStack = pt.stack.slice(0, 2e3)), (0, Ut.Nf)(np(tt, pt), Ot)
+      VN && (LN.adPreload = "true"), null !== tN && (LN.errorKind = tN.errorKind, LN.fingerprint = tN.fingerprint), nN instanceof Error && "string" === typeof nN.stack && (LN.causeStack = nN.stack.slice(0, 2e3)), (0, KN.Qj)(In(NN, nN), LN)
     }
-    let Kp = rp;
+    let jn = Ln;
 
-    function ip(tt) {
-      const pt = Kp;
-      return Kp = tt, pt
+    function Tn(NN) {
+      const nN = jn;
+      return jn = NN, nN
     }
-    let qp = () => {};
+    let hn = () => {};
 
-    function op(tt) {
-      const pt = qp;
-      return qp = tt, pt
+    function Rn(NN) {
+      const nN = hn;
+      return hn = NN, nN
     }
-    let Ip = "unpicked",
-      Qp = !1;
+    let Xn = "unpicked",
+      Yn = !1;
 
-    function Yp(tt) {
-      Ip = tt
+    function gn(NN) {
+      Xn = NN
     }
 
-    function Bp(tt) {
-      Qp = tt
+    function Jn(NN) {
+      Yn = NN
     }
-    const Dp = {
+    const wn = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -1212,7 +1212,7 @@ export const modules = {
         linkCensus: "wasm_load",
         linksReadAfterView: "wasm_load"
       },
-      Mp = {
+      Zn = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -1222,502 +1222,502 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      Cp = new Set(["unstreamedLoad"]),
-      jp = new Set(["linkCensus", "linksReadAfterView"]);
+      bn = new Set(["unstreamedLoad"]),
+      Gn = new Set(["linkCensus", "linksReadAfterView"]);
 
-    function lp(tt) {
-      return jp.has(tt) || Cp.has(tt)
+    function sn(NN) {
+      return Gn.has(NN) || bn.has(NN)
     }
-    let Xp = !1;
-    const sp = 20,
-      dp = new Map;
-    let Wp = 0,
-      Pp = 0;
-    const gp = new Set,
-      Fp = new Set;
+    let cn = !1;
+    const yn = 20,
+      Cn = new Map;
+    let Mn = 0,
+      Dn = 0;
+    const pn = new Set,
+      vn = new Set;
 
-    function np(tt, pt) {
-      const ht = Object.assign(new Error(`${tt.code}: ${tt.message}`), {
+    function In(NN, nN) {
+      const eN = Object.assign(new Error(`${NN.code}: ${NN.message}`), {
         name: "WasmClientCrash",
-        cause: null !== pt && void 0 !== pt ? pt : void 0
+        cause: null !== nN && void 0 !== nN ? nN : void 0
       });
-      return pt instanceof Error && pt.stack && (ht.stack = pt.stack), ht
+      return nN instanceof Error && nN.stack && (eN.stack = nN.stack), eN
     }
 
-    function vp(tt) {
-      var pt, Lt;
+    function Sn(NN) {
+      var nN, tN;
       const {
-        kind: Rt,
-        code: At,
-        site: bt,
-        fatal: Ut,
-        message: et,
-        error: kt
-      } = tt, mt = !1 !== tt.toTransport && !Cp.has(Rt), Tt = !Ut && mt && !jp.has(Rt), Ot = {
-        kind: Rt,
-        code: At,
-        site: bt,
-        fatal: Ut,
-        message: et,
-        details: null !== (pt = tt.details) && void 0 !== pt ? pt : {}
-      }, rt = `${At}@${bt}${void 0===tt.instance?"":`#${tt.instance}`}${Ut?"!":""}`, ft = (null !== (Lt = dp.get(rt)) && void 0 !== Lt ? Lt : 0) + 1;
-      if (dp.set(rt, ft), 1 === ft && (lp(Rt) || xp((() => {
-          const pt = tt.countAs;
-          void 0 === pt || gp.has(pt.errorKind) ? (0, Gt.j)(Rt, At, et) : (0, Gt.g)(pt.errorKind, pt.code, `${pt.error.name}: ${pt.error.message}`)
-        }))), void 0 !== tt.countAs && 1 === ft && Np(tt.countAs), ft > 1 ? 0 === (ft & ft - 1) && xp((() => {
-          console.warn(`${wt} ${At} at ${bt} reported ${ft} times`)
-        })) : Tt && Wp >= sp ? xp((() => {
-          console.warn(`${wt} ${Rt} ${At} at ${bt}: ${et} (not sent: the session's ${sp} went)`, Ot.details, null !== kt && void 0 !== kt ? kt : "")
-        })) : (Tt && Wp++, function(tt, pt, Lt, Rt) {
-          var At, bt;
+        kind: ON,
+        code: VN,
+        site: uN,
+        fatal: KN,
+        message: FN,
+        error: fN
+      } = NN, rN = !1 !== NN.toTransport && !bn.has(ON), dN = !KN && rN && !Gn.has(ON), LN = {
+        kind: ON,
+        code: VN,
+        site: uN,
+        fatal: KN,
+        message: FN,
+        details: null !== (nN = NN.details) && void 0 !== nN ? nN : {}
+      }, BN = `${VN}@${uN}${void 0===NN.instance?"":`#${NN.instance}`}${KN?"!":""}`, jN = (null !== (tN = Cn.get(BN)) && void 0 !== tN ? tN : 0) + 1;
+      if (Cn.set(BN, jN), 1 === jN && (sn(ON) || an((() => {
+          const nN = NN.countAs;
+          void 0 === nN || pn.has(nN.errorKind) ? (0, HN.j)(ON, VN, FN) : (0, HN.h)(nN.errorKind, nN.code, `${nN.error.name}: ${nN.error.message}`)
+        }))), void 0 !== NN.countAs && 1 === jN && Qn(NN.countAs), jN > 1 ? 0 === (jN & jN - 1) && an((() => {
+          console.warn(`${lN} ${VN} at ${uN} reported ${jN} times`)
+        })) : dN && Mn >= yn ? an((() => {
+          console.warn(`${lN} ${ON} ${VN} at ${uN}: ${FN} (not sent: the session's ${yn} went)`, LN.details, null !== fN && void 0 !== fN ? fN : "")
+        })) : (dN && Mn++, function(NN, nN, tN, ON) {
+          var VN, uN;
           const {
-            kind: Ut,
-            code: et,
-            site: kt,
-            fatal: mt,
-            message: Tt,
-            details: Ot
-          } = tt;
-          xp((() => {
-            (mt ? console.error : console.warn)(`${wt} ${Ut} ${et} at ${kt}: ${Tt}`, Ot, null !== pt && void 0 !== pt ? pt : "")
+            kind: KN,
+            code: FN,
+            site: fN,
+            fatal: rN,
+            message: dN,
+            details: LN
+          } = NN;
+          an((() => {
+            (rN ? console.error : console.warn)(`${lN} ${KN} ${FN} at ${fN}: ${dN}`, LN, null !== nN && void 0 !== nN ? nN : "")
           }));
-          const rt = Mp[Ut],
-            ft = null !== (At = null !== (bt = Dp[Ut]) && void 0 !== bt ? bt : rt) && void 0 !== At ? At : null;
-          Rt || null === ft || Zp((async () => {
+          const BN = Zn[KN],
+            jN = null !== (VN = null !== (uN = wn[KN]) && void 0 !== uN ? uN : BN) && void 0 !== VN ? VN : null;
+          ON || null === jN || kn((async () => {
             const {
-              reportCappedWasmFailure: pt,
-              reportUncappedWasmFailure: Lt,
-              reportWasmFailure: Rt
-            } = await ht.e(245).then((() => ht(37208))), At = jp.has(Ut) ? Lt : void 0 === rt ? Rt : pt, bt = function(tt) {
+              reportCappedWasmFailure: nN,
+              reportUncappedWasmFailure: tN,
+              reportWasmFailure: ON
+            } = await eN.e(245).then((() => eN(37233))), VN = Gn.has(KN) ? tN : void 0 === BN ? ON : nN, uN = function(NN) {
               let {
-                kind: pt,
-                site: ht,
-                fatal: Lt,
-                details: Rt
-              } = tt;
-              if ("crash" !== pt) return;
+                kind: nN,
+                site: eN,
+                fatal: tN,
+                details: ON
+              } = NN;
+              if ("crash" !== nN) return;
               return {
-                ...Rt,
-                site: ht,
-                fatal: String(Lt)
+                ...ON,
+                site: eN,
+                fatal: String(tN)
               }
-            }(tt), kt = () => {
-              void 0 === bt ? At(ft, Tt, et) : At(ft, Tt, et, bt)
+            }(NN), fN = () => {
+              void 0 === uN ? VN(jN, dN, FN) : VN(jN, dN, FN, uN)
             };
-            lp(Ut) ? (0, Gt.b)(kt) : kt()
+            sn(KN) ? (0, HN.d)(fN) : fN()
           }));
-          Lt && xp((() => {
-            Kp(tt, pt)
+          tN && an((() => {
+            jn(NN, nN)
           }))
-        }(Ot, kt, mt, void 0 !== tt.countAs)), Ut) {
-        var Kt;
-        const pt = null !== (Kt = tt.screen) && void 0 !== Kt ? Kt : {
-          text: (0, Ft.i)(Ot, !0),
+        }(LN, fN, rN, void 0 !== NN.countAs)), KN) {
+        var TN;
+        const nN = null !== (TN = NN.screen) && void 0 !== TN ? TN : {
+          text: (0, vN.f)(LN, !0),
           reload: !0,
           stillBlocked: null
         };
-        xp((() => {
-          qp(pt)
+        an((() => {
+          hn(nN)
         }))
       }
-      return Ot
+      return LN
     }
 
-    function Zp(tt) {
-      Hp("counts", (async () => {
+    function kn(NN) {
+      Pn("counts", (async () => {
         const {
-          peekVisitSessionId: pt
-        } = await Promise.resolve().then((() => ht(1036)));
-        null !== pt() && (await tt(), Xp = !0)
+          peekVisitSessionId: nN
+        } = await Promise.resolve().then((() => eN(1079)));
+        null !== nN() && (await NN(), cn = !0)
       }))
     }
 
-    function yp() {
-      Promise.all([Promise.resolve().then((() => ht(1036))), ht.e(245).then((() => ht(37208)))]).catch((tt => {
-        console.warn(`${wt} the counts' modules didn't load ahead`, tt)
+    function Un() {
+      Promise.all([Promise.resolve().then((() => eN(1079))), eN.e(245).then((() => eN(37233)))]).catch((NN => {
+        console.warn(`${lN} the counts' modules didn't load ahead`, NN)
       }))
     }
 
-    function Np(tt) {
-      gp.has(tt.errorKind) || (gp.add(tt.errorKind), Zp((async () => {
+    function Qn(NN) {
+      pn.has(NN.errorKind) || (pn.add(NN.errorKind), kn((async () => {
         const {
-          reportClientError: pt
-        } = await Promise.resolve().then((() => ht(2215)));
-        pt(tt.errorKind, tt.error, tt.code, !0, void 0, tt.fields)
+          reportClientError: nN
+        } = await Promise.resolve().then((() => eN(2196)));
+        nN(NN.errorKind, NN.error, NN.code, !0, void 0, NN.fields)
       })))
     }
 
-    function wp(tt, pt) {
-      Hp("render_lost", (async () => {
+    function xn(NN, nN) {
+      Pn("render_lost", (async () => {
         const [{
-          reportClientError: Lt
+          reportClientError: tN
         }, {
-          CAPPED_COUNTS_VISIT_CAP: Rt
-        }] = await Promise.all([Promise.resolve().then((() => ht(2215))), ht.e(245).then((() => ht(37208)))]);
-        Lt("render_lost", pt, tt, !0, Rt)
+          CAPPED_COUNTS_VISIT_CAP: ON
+        }] = await Promise.all([Promise.resolve().then((() => eN(2196))), eN.e(245).then((() => eN(37233)))]);
+        tN("render_lost", nN, NN, !0, ON)
       }))
     }
 
-    function xp(tt) {
+    function an(NN) {
       try {
-        tt()
-      } catch (pt) {
+        NN()
+      } catch (nN) {
         try {
-          console.warn(`${wt} could not send a report`, pt)
+          console.warn(`${lN} could not send a report`, nN)
         } catch {}
       }
     }
 
-    function Hp(tt, pt) {
+    function Pn(NN, nN) {
       try {
-        const ht = pt().catch((pt => {
-          console.warn(`${wt} could not send the report to ${tt}`, pt)
+        const eN = nN().catch((nN => {
+          console.warn(`${lN} could not send the report to ${NN}`, nN)
         })).finally((() => {
-          Fp.delete(ht)
+          vn.delete(eN)
         }));
-        Fp.add(ht)
-      } catch (ht) {
-        console.warn(`${wt} could not send the report to ${tt}`, ht)
+        vn.add(eN)
+      } catch (eN) {
+        console.warn(`${lN} could not send the report to ${NN}`, eN)
       }
     }
-    async function Vp(tt) {
-      let pt;
-      (0, Tt.i)();
-      const ht = new Promise((ht => {
-        pt = setTimeout(ht, tt)
+    async function En(NN) {
+      let nN;
+      (0, dN.i)();
+      const eN = new Promise((eN => {
+        nN = setTimeout(eN, NN)
       }));
-      await Promise.race([cp(), ht]), clearTimeout(pt)
+      await Promise.race([mn(), eN]), clearTimeout(nN)
     }
-    async function cp() {
-      if (await Promise.allSettled([...Fp]), Xp) try {
+    async function mn() {
+      if (await Promise.allSettled([...vn]), cn) try {
         const {
-          flushClientAnalyticsEvents: tt
-        } = await Promise.resolve().then((() => ht(1815)));
-        await tt()
-      } catch (tt) {
-        console.warn(`${wt} could not send the counts`, tt)
+          flushClientAnalyticsEvents: NN
+        } = await Promise.resolve().then((() => eN(1855)));
+        await NN()
+      } catch (NN) {
+        console.warn(`${lN} could not send the counts`, NN)
       }
     }
-    async function zp() {
-      for (; Fp.size > 0;) await Promise.allSettled([...Fp])
+    async function Wn() {
+      for (; vn.size > 0;) await Promise.allSettled([...vn])
     }
 
-    function ap() {
-      dp.clear(), Wp = 0, Xp = !1, Tp = 0, Op.clear(), Pp = 0, gp.clear(), (0, rt.y)()
+    function zn() {
+      Cn.clear(), Mn = 0, cn = !1, rn = 0, dn.clear(), Dn = 0, pn.clear(), (0, BN.w)()
     }
 
-    function Ep(tt) {
-      const pt = "object" === typeof tt && null !== tt ? tt.type : tt;
-      return "string" !== typeof pt ? "sky not named" : `sky ${JSON.stringify(Array.from(pt).slice(0,kp).join(""))}`
+    function qn(NN) {
+      const nN = "object" === typeof NN && null !== NN ? NN.type : NN;
+      return "string" !== typeof nN ? "sky not named" : `sky ${JSON.stringify(Array.from(nN).slice(0,Fn).join(""))}`
     }
 
-    function Sp(tt, pt, ht, Lt) {
-      Pp += pt;
+    function An(NN, nN, eN, tN) {
+      Dn += nN;
       for (const {
-          code: Ut,
-          detail: Gt
+          code: KN,
+          detail: HN
         }
-        of tt) {
-        var Rt, At, bt;
-        const tt = (0, Ot.Zd)(Ut),
-          pt = (0, rt.i)(Ut, Gt),
-          et = (0, rt.p)(Ut, Gt),
-          kt = pt ? "CORE-RenderLinkPending" : null !== et ? (0, rt.o)(et) : `CORE-${tt}`,
-          mt = (0, rt.b)(Ut, Gt),
-          Tt = null === Lt || void 0 === Lt ? void 0 : Lt(Ut, Gt),
-          Kt = void 0 !== (null === mt || void 0 === mt ? void 0 : mt.gpuDetails),
-          it = Kt ? null === (Rt = (0, It.x)()) || void 0 === Rt ? void 0 : Rt.renderer : void 0,
-          qt = Kt ? ` ${(0,rt.q)()}` : "",
-          ot = Array.from([it && `gpu ${(0,ft.d)(it)}`, Tt].filter(Boolean).join("; ")).slice(0, ep).join(""),
-          Qt = `core error ${tt}${null!==(At=null===mt||void 0===mt?void 0:mt.words)&&void 0!==At?At:""}${qt}${ot?`: ${ot}`:""}`,
-          Yt = {
-            errorCode: String(Ut),
-            detail: String(Gt),
-            droppedBefore: String(Pp),
-            wasmBuild: ht.wasm,
-            clientVersion: ht.client,
-            ...null === mt || void 0 === mt ? void 0 : mt.gpuDetails,
-            ...th(Ut, Gt)
+        of NN) {
+        var ON, VN, uN;
+        const NN = (0, LN.me)(KN),
+          nN = (0, BN.i)(KN, HN),
+          FN = (0, BN.o)(KN, HN),
+          fN = nN ? "CORE-RenderLinkPending" : null !== FN ? (0, BN.n)(FN) : `CORE-${NN}`,
+          rN = (0, BN.d)(KN, HN),
+          dN = null === tN || void 0 === tN ? void 0 : tN(KN, HN),
+          TN = void 0 !== (null === rN || void 0 === rN ? void 0 : rN.gpuDetails),
+          hN = TN ? null === (ON = (0, YN.r)()) || void 0 === ON ? void 0 : ON.renderer : void 0,
+          RN = TN ? ` ${(0,BN.q)()}` : "",
+          XN = Array.from([hN && `gpu ${(0,jN.b)(hN)}`, dN].filter(Boolean).join("; ")).slice(0, Hn).join(""),
+          gN = `core error ${NN}${null!==(VN=null===rN||void 0===rN?void 0:rN.words)&&void 0!==VN?VN:""}${RN}${XN?`: ${XN}`:""}`,
+          JN = {
+            errorCode: String(KN),
+            detail: String(HN),
+            droppedBefore: String(Dn),
+            wasmBuild: eN.wasm,
+            clientVersion: eN.client,
+            ...null === rN || void 0 === rN ? void 0 : rN.gpuDetails,
+            ...ne(KN, HN)
           };
-        (0, rt.n)(Ut, Gt) ? xp((() => {
-          console.info(`${wt} coreError ${kt}: ${Qt} (not sent: a session's underwater twins note, no failure)`, Yt)
-        })): null !== mt && (0, rt.v)(mt) ? xp((() => {
-          console.warn(`${wt} coreError ${kt}: ${Qt} (not sent: the session's render warnings of its kind went)`, Yt)
-        })) : Jp(Ut) ? xp((() => {
-          console.warn(`${wt} coreError ${kt}: ${Qt} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, Yt)
-        })) : vp({
-          kind: pt || "recovered" === et ? "recovered" : hh(Ut, Gt),
-          code: kt,
-          site: xt,
+        (0, BN.k)(KN, HN) ? an((() => {
+          console.info(`${lN} coreError ${fN}: ${gN} (not sent: a session's underwater twins note, no failure)`, JN)
+        })): null !== rN && (0, BN.s)(rN) ? an((() => {
+          console.warn(`${lN} coreError ${fN}: ${gN} (not sent: the session's render warnings of its kind went)`, JN)
+        })) : Ne(KN) ? an((() => {
+          console.warn(`${lN} coreError ${fN}: ${gN} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, JN)
+        })) : Sn({
+          kind: nN || "recovered" === FN ? "recovered" : te(KN, HN),
+          code: fN,
+          site: xN,
           fatal: !1,
-          message: Qt,
-          details: Yt,
-          instance: null !== (bt = null === mt || void 0 === mt ? void 0 : mt.instance) && void 0 !== bt ? bt : ph(Ut, Gt)
+          message: gN,
+          details: JN,
+          instance: null !== (uN = null === rN || void 0 === rN ? void 0 : rN.instance) && void 0 !== uN ? uN : ee(KN, HN)
         })
       }
     }
 
-    function Jp(tt) {
-      if (tt !== Ot.F.AudioUnknownSound && tt !== Ot.F.PresentationClipUnplayable) return !1;
+    function Ne(NN) {
+      if (NN !== LN.H.AudioUnknownSound && NN !== LN.H.PresentationClipUnplayable) return !1;
       const {
-        gameNameWithVariation: pt,
-        lobbyName: ht
-      } = (0, bt.d)();
-      return null !== pt && (!!(0, Lt.j)(pt) || tt === Ot.F.AudioUnknownSound && (0, Rt.k)(pt, ht))
+        gameNameWithVariation: nN,
+        lobbyName: eN
+      } = (0, uN.b)();
+      return null !== nN && (!!(0, tN.k)(nN) || NN === LN.H.AudioUnknownSound && (0, ON.i)(nN, eN))
     }
 
-    function th(tt, pt) {
-      if (tt !== Ot.F.RenderDeviceLost) return;
-      const ht = pt >>> Ot.N.LINKS_IN_FLIGHT_SHIFT & Ot.N.LINKS_IN_FLIGHT_MAX,
-        Lt = pt >>> Ot.N.OLDEST_LINK_SHIFT & Ot.N.OLDEST_LINK_MAX;
+    function ne(NN, nN) {
+      if (NN !== LN.H.RenderDeviceLost) return;
+      const eN = nN >>> LN.O.LINKS_IN_FLIGHT_SHIFT & LN.O.LINKS_IN_FLIGHT_MAX,
+        tN = nN >>> LN.O.OLDEST_LINK_SHIFT & LN.O.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(ht),
-        oldestLinkMs: String(Lt * Ot.N.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(eN),
+        oldestLinkMs: String(tN * LN.O.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function ph(tt, pt) {
-      return tt === Ot.F.RenderDeviceLost && 0 !== (pt & Ot.N.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function ee(NN, nN) {
+      return NN === LN.H.RenderDeviceLost && 0 !== (nN & LN.O.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function hh(tt, pt) {
-      return tt === Ot.F.JobsHeapGaveUp ? "meshHeap" : (0, rt.j)(tt, pt) ? "linksReadAfterView" : (0, rt.e)(tt, pt) ? "linkCensus" : "coreError"
+    function te(NN, nN) {
+      return NN === LN.H.JobsHeapGaveUp ? "meshHeap" : (0, BN.j)(NN, nN) ? "linksReadAfterView" : (0, BN.g)(NN, nN) ? "linkCensus" : "coreError"
     }
 
-    function Lh(tt) {
-      return (0, vt.o)(tt instanceof Zt.d ? tt.trap : tt, dt.A, dt._)
+    function Oe(NN) {
+      return (0, SN.m)(NN instanceof kN.e ? NN.trap : NN, yN.B, yN.Z)
     }
 
-    function Rh(tt, pt, ht) {
-      return bh(tt, pt, ht, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function Ve(NN, nN, eN) {
+      return Ke(NN, nN, eN, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function Ah(tt, pt, ht) {
-      return bh(tt, pt, ht, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function ue(NN, nN, eN) {
+      return Ke(NN, nN, eN, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function bh(tt, pt, ht, Lt, Rt) {
+    function Ke(NN, nN, eN, tN, ON) {
       let {
-        memoryDetails: At = {},
-        memoryStep: bt
-      } = Lt;
+        memoryDetails: VN = {},
+        memoryStep: uN
+      } = tN;
       const {
-        code: Ut,
-        details: Gt,
-        message: et
-      } = (0, Dt.P)(tt, pt), kt = [];
-      Object.assign(Gt, (0, yt.c)(tt.error)), null !== ht && (Gt.trapKind = ht.kind, null !== ht.panic && (Gt.panic = (0, vt.l)(ht.panic)), ht.refusedBytes > 0 && (Gt.refusedAllocation = String(ht.refusedBytes)), kt.push((0, vt.q)(ht.kind, ht.refusedBytes))), void 0 !== bt && kt.push(`memory=${bt}`);
-      const mt = tt.error instanceof Uh;
-      return vp({
+        code: KN,
+        details: HN,
+        message: FN
+      } = (0, wN.V)(NN, nN), fN = [];
+      Object.assign(HN, (0, UN.h)(NN.error)), null !== eN && (HN.trapKind = eN.kind, null !== eN.panic && (HN.panic = (0, SN.j)(eN.panic)), eN.refusedBytes > 0 && (HN.refusedAllocation = String(eN.refusedBytes)), fN.push((0, SN.p)(eN.kind, eN.refusedBytes))), void 0 !== uN && fN.push(`memory=${uN}`);
+      const rN = NN.error instanceof He;
+      return Sn({
         kind: "crash",
-        code: Ut,
-        site: tt.site,
-        fatal: Rt,
-        message: [...kt, et].join("; "),
+        code: KN,
+        site: NN.site,
+        fatal: ON,
+        message: [...fN, FN].join("; "),
         details: {
-          ...Gt,
-          ...At,
-          ...void 0 === bt ? {} : {
-            memoryStep: bt
+          ...HN,
+          ...VN,
+          ...void 0 === uN ? {} : {
+            memoryStep: uN
           }
         },
-        error: tt.error,
-        screen: mt ? eh("graphicsLost") : void 0
+        error: NN.error,
+        screen: rN ? fe("graphicsLost") : void 0
       })
     }
-    class Uh extends Error {}
+    class He extends Error {}
 
-    function Gh(tt, pt, ht) {
-      return vp({
+    function Fe(NN, nN, eN) {
+      return Sn({
         kind: "unsupported",
-        code: pt,
-        site: Ht,
+        code: nN,
+        site: aN,
         fatal: !0,
-        message: ht,
+        message: eN,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          cause: tt,
-          status: pt
+          cause: NN,
+          status: nN
         },
-        screen: eh(tt)
+        screen: fe(NN)
       })
     }
 
-    function eh(tt) {
-      const pt = (0, At.t)(ot.siteUsed),
-        ht = (0, Ft.t)(tt, pt),
-        Lt = "noContext" === tt || "graphicsLost" === tt ? (0, Ft.n)(tt, pt) : null;
+    function fe(NN) {
+      const nN = (0, VN.y)(XN.siteUsed),
+        eN = (0, vN.u)(NN, nN),
+        tN = "noContext" === NN || "graphicsLost" === NN ? (0, vN.p)(NN, nN) : null;
       return {
-        text: ht,
-        reload: "general:tryAgain" === ht.confirm,
-        stillBlocked: Lt
+        text: eN,
+        reload: "general:tryAgain" === eN.confirm,
+        stillBlocked: tN
       }
     }
 
-    function kh(tt, pt, ht) {
-      return vp({
+    function re(NN, nN, eN) {
+      return Sn({
         kind: "recovered",
-        code: "reprobed" === tt ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: Ht,
+        code: "reprobed" === NN ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: aN,
         fatal: !1,
-        message: ht,
+        message: eN,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: pt,
-          step: tt
+          decline: nN,
+          step: NN
         }
       })
     }
-    const mh = 9;
+    const de = 9;
 
-    function Th(tt) {
-      const pt = "recovered" === tt.outcome ? "recovered" : "gave_up",
-        ht = "load" === tt.step ? `wasm_load_${pt}${tt.oom?"_oom":""}` : `no_context_${pt}`;
-      return "recovered" === tt.outcome ? `${ht}_t${Math.min(tt.tries,mh)}` : "load" === tt.step ? `${ht}_${tt.stage}` : ht
+    function Le(NN) {
+      const nN = "recovered" === NN.outcome ? "recovered" : "gave_up",
+        eN = "load" === NN.step ? `wasm_load_${nN}${NN.oom?"_oom":""}` : `no_context_${nN}`;
+      return "recovered" === NN.outcome ? `${eN}_t${Math.min(NN.tries,de)}` : "load" === NN.step ? `${eN}_${NN.stage}` : eN
     }
 
-    function Oh(tt) {
+    function Be(NN) {
       const {
-        step: pt,
-        outcome: ht,
-        tries: Lt,
-        detail: Rt,
-        details: At = {}
-      } = tt, bt = "load" === tt.step ? {
-        stage: tt.stage,
-        ...tt.oom ? {
+        step: nN,
+        outcome: eN,
+        tries: tN,
+        detail: ON,
+        details: VN = {}
+      } = NN, uN = "load" === NN.step ? {
+        stage: NN.stage,
+        ...NN.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return vp({
+      return Sn({
         kind: "recovered",
-        code: Th(tt),
-        site: Ht,
+        code: Le(NN),
+        site: aN,
         fatal: !1,
-        message: Rt,
+        message: ON,
         details: {
-          ...At,
-          step: pt,
-          outcome: ht,
-          tries: String(Lt),
-          ...bt
+          ...VN,
+          step: nN,
+          outcome: eN,
+          tries: String(tN),
+          ...uN
         }
       })
     }
 
-    function rh(tt) {
-      return vp({
+    function je(NN) {
+      return Sn({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: Up,
+        site: un,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: tt.join(",")
+          limits: NN.join(",")
         }
       })
     }
 
-    function fh(tt) {
-      return vp({
+    function Te(NN) {
+      return Sn({
         kind: "recovered",
         code: "gl_open_wasm_reload",
-        site: Ht,
+        site: aN,
         fatal: !1,
-        message: tt
+        message: NN
       })
     }
-    const Kh = "reload=wasm";
+    const he = "reload=wasm";
 
-    function ih(tt, pt, ht) {
-      return vp({
+    function Re(NN, nN, eN) {
+      return Sn({
         kind: "unsupported",
-        code: pt,
-        site: Ht,
+        code: nN,
+        site: aN,
         fatal: !1,
-        message: [Kh, ht].join("; "),
+        message: [he, eN].join("; "),
         details: {
-          cause: tt,
-          status: pt,
+          cause: NN,
+          status: nN,
           fallback: "wasmReload"
         }
       })
     }
 
-    function qh() {
+    function Xe() {
       const {
-        code: tt,
-        message: pt
-      } = nt.c;
-      return vp({
+        code: NN,
+        message: nN
+      } = IN.b;
+      return Sn({
         kind: "unstreamedLoad",
-        code: tt,
-        site: Ht,
+        code: NN,
+        site: aN,
         fatal: !1,
-        message: pt
+        message: nN
       })
     }
-    class oh extends Error {
+    class Ye extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function Ih(tt) {
-      return tt instanceof lt.m ? 0 === tt.code ? "JOIN-matchmake" : `JOIN-${tt.code}` : tt instanceof lt.e ? 0 === tt.code ? `JOIN-${tt.stage}` : `JOIN-${tt.stage}-${tt.code}` : tt instanceof jt.d ? "JOIN-gameCode" : tt instanceof oh ? "JOIN-turnstilePage" : tt instanceof lt.x ? "JOIN-trafficCheck" : tt instanceof Yt.i ? "JOIN-timeout" : "JOIN-network"
+    function ge(NN) {
+      return NN instanceof sN.l ? 0 === NN.code ? "JOIN-matchmake" : `JOIN-${NN.code}` : NN instanceof sN.b ? 0 === NN.code ? `JOIN-${NN.stage}` : `JOIN-${NN.stage}-${NN.code}` : NN instanceof GN.d ? "JOIN-gameCode" : NN instanceof Ye ? "JOIN-turnstilePage" : NN instanceof sN.v ? "JOIN-trafficCheck" : NN instanceof JN.f ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function Qh(tt, pt) {
-      const ht = (0, yt.i)(tt),
-        Lt = {
-          wasmBuild: pt.wasm,
-          clientVersion: pt.client
+    function Je(NN, nN) {
+      const eN = (0, UN.o)(NN),
+        tN = {
+          wasmBuild: nN.wasm,
+          clientVersion: nN.client
         },
-        Rt = tt instanceof oh ? {
-          text: (0, Ft.p)(),
+        ON = NN instanceof Ye ? {
+          text: (0, vN.s)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        At = (0, Xt.f)(tt),
-        bt = "expected" !== At;
-      return vp({
+        VN = (0, cN.e)(NN),
+        uN = "expected" !== VN;
+      return Sn({
         kind: "join",
-        code: Ih(tt),
-        site: Vt,
+        code: ge(NN),
+        site: PN,
         fatal: !0,
-        message: ht,
-        details: Lt,
-        error: tt,
-        screen: Rt,
-        toTransport: bt,
-        instance: At
+        message: eN,
+        details: tN,
+        error: NN,
+        screen: ON,
+        toTransport: uN,
+        instance: VN
       })
     }
 
-    function Yh(tt, pt, ht) {
-      var Lt;
-      const Rt = (0, Xt.f)(tt),
-        At = {
-          cause: (tt instanceof lt.e || tt instanceof lt.m) && null !== (Lt = tt.serverText) && void 0 !== Lt ? Lt : "",
-          sinceJoinStart: (0, Qt.e)(ht.sinceJoinStartMs),
-          game: ht.game,
-          ...(0, Qt.m)(),
-          wasmBuild: pt.wasm,
-          clientVersion: pt.client
+    function ie(NN, nN, eN) {
+      var tN;
+      const ON = (0, cN.e)(NN),
+        VN = {
+          cause: (NN instanceof sN.b || NN instanceof sN.l) && null !== (tN = NN.serverText) && void 0 !== tN ? tN : "",
+          sinceJoinStart: (0, gN.c)(eN.sinceJoinStartMs),
+          game: eN.game,
+          ...(0, gN.j)(),
+          wasmBuild: nN.wasm,
+          clientVersion: nN.client
         };
-      return vp({
+      return Sn({
         kind: "pageJoin",
-        code: Ih(tt),
-        site: Vt,
+        code: ge(NN),
+        site: PN,
         fatal: !1,
-        message: (0, yt.i)(tt),
-        details: At,
-        error: tt,
-        toTransport: "unrecognised" === Rt,
-        instance: Rt
+        message: (0, UN.o)(NN),
+        details: VN,
+        error: NN,
+        toTransport: "unrecognised" === ON,
+        instance: ON
       })
     }
-    const Bh = {
+    const we = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1736,710 +1736,710 @@ export const modules = {
       }
     };
 
-    function Dh(tt, pt) {
+    function Ze(NN, nN) {
       let {
-        unused: ht,
-        answered: Lt,
-        QV: Rt
-      } = tt;
+        unused: eN,
+        answered: tN,
+        uE: ON
+      } = NN;
       const {
-        code: At,
-        message: bt
-      } = Bh[ht], Ut = {
-        unused: ht,
-        answered: String(Lt),
-        QV: String(Rt),
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+        code: VN,
+        message: uN
+      } = we[eN], KN = {
+        unused: eN,
+        answered: String(tN),
+        uE: String(ON),
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "seat",
-        code: At,
-        site: Vt,
+        code: VN,
+        site: PN,
         fatal: !1,
-        message: bt,
-        details: Ut
+        message: uN,
+        details: KN
       })
     }
 
-    function Mh(tt, pt, ht) {
-      var Lt;
-      let Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (Lt = tt.name) && void 0 !== Lt ? Lt : String(tt.code);
-      const At = {
-          closeCode: String(tt.code),
-          recognised: String(null !== tt.name),
-          closeReason: ht.closeReason,
-          sinceJoined: (0, Qt.e)(ht.sinceJoinedMs),
-          game: ht.game,
-          ...(0, Qt.m)(),
-          wasmBuild: pt.wasm,
-          clientVersion: pt.client
+    function be(NN, nN, eN) {
+      var tN;
+      let ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (tN = NN.name) && void 0 !== tN ? tN : String(NN.code);
+      const VN = {
+          closeCode: String(NN.code),
+          recognised: String(null !== NN.name),
+          closeReason: eN.closeReason,
+          sinceJoined: (0, gN.c)(eN.sinceJoinedMs),
+          game: eN.game,
+          ...(0, gN.j)(),
+          wasmBuild: nN.wasm,
+          clientVersion: nN.client
         },
-        bt = null === tt.name && !(0, Qt.h)(tt.code);
-      return vp({
+        uN = null === NN.name && !(0, gN.d)(NN.code);
+      return Sn({
         kind: "disconnect",
-        code: Rt,
-        site: ct,
+        code: ON,
+        site: EN,
         fatal: !1,
         message: "Left room",
-        details: At,
-        toTransport: bt
+        details: VN,
+        toTransport: uN
       })
     }
 
-    function Ch(tt, pt) {
-      const ht = {
-        ...(0, Kt.s)(tt),
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+    function Ge(NN, nN) {
+      const eN = {
+        ...(0, TN.A)(NN),
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "disconnect",
-        code: `reconnect-${(0,Kt.r)(tt)}`,
-        site: Vt,
+        code: `reconnect-${(0,TN.w)(NN)}`,
+        site: PN,
         fatal: !1,
         message: "Reconnect failed",
-        details: ht
+        details: eN
       })
     }
 
-    function jh(tt) {
-      return tt.error instanceof Wt.h ? `MODEL-${tt.error.status}` : tt.error instanceof ut.q ? "MODEL-ring" : "MODEL-network"
+    function se(NN) {
+      return NN.error instanceof CN.g ? `MODEL-${NN.error.status}` : NN.error instanceof MN.m ? "MODEL-ring" : "MODEL-network"
     }
 
-    function lh(tt, pt) {
-      const ht = jh(tt),
-        Lt = `model file ${tt.file} ${tt.startup?"(startup) ":""}could not load`,
-        Rt = {
-          file: String(tt.file),
-          url: tt.url,
-          wasmBuild: pt.wasm,
-          clientVersion: pt.client
+    function ce(NN, nN) {
+      const eN = se(NN),
+        tN = `model file ${NN.file} ${NN.startup?"(startup) ":""}could not load`,
+        ON = {
+          file: String(NN.file),
+          url: NN.url,
+          wasmBuild: nN.wasm,
+          clientVersion: nN.client
         };
-      return vp({
-        kind: tt.startup ? "model" : "modelLate",
-        code: ht,
-        site: zt,
-        fatal: tt.startup,
-        message: Lt,
-        details: Rt,
-        error: tt.error
+      return Sn({
+        kind: NN.startup ? "model" : "modelLate",
+        code: eN,
+        site: mN,
+        fatal: NN.startup,
+        message: tN,
+        details: ON,
+        error: NN.error
       })
     }
 
-    function Xh(tt, pt) {
-      const ht = {
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+    function oe(NN, nN) {
+      const eN = {
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: Et,
+        site: WN,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: ht,
-        error: tt
+        details: eN,
+        error: NN
       })
     }
 
-    function sh(tt, pt, ht) {
-      const Lt = {
-        delayMs: String(pt),
-        wasmBuild: ht.wasm,
-        clientVersion: ht.client
+    function ye(NN, nN, eN) {
+      const tN = {
+        delayMs: String(nN),
+        wasmBuild: eN.wasm,
+        clientVersion: eN.client
       };
-      tt instanceof Wt.h && (Lt.status = String(tt.status));
-      return vp({
+      NN instanceof CN.g && (tN.status = String(NN.status));
+      return Sn({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: Et,
+        site: WN,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: Lt,
-        error: tt
+        details: tN,
+        error: NN
       })
     }
 
-    function dh(tt, pt) {
-      const ht = {
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+    function Ce(NN, nN) {
+      const eN = {
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: Dt.H,
+        site: wN.P,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: ht,
-        error: tt
+        details: eN,
+        error: NN
       })
     }
 
-    function Wh(tt, pt) {
-      const ht = {
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+    function Me(NN, nN) {
+      const eN = {
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: Lp,
+        site: en,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: ht,
-        error: tt
+        details: eN,
+        error: NN
       })
     }
 
-    function uh(tt, pt, ht, Lt) {
-      const Rt = {
-        wasmBuild: Lt.wasm,
-        clientVersion: Lt.client
+    function De(NN, nN, eN, tN) {
+      const ON = {
+        wasmBuild: tN.wasm,
+        clientVersion: tN.client
       };
-      return vp({
+      return Sn({
         kind: "texturePackKeptOut",
-        code: (0, mt.e)("wasm", tt, pt),
-        site: Rp,
+        code: (0, rN.c)("wasm", NN, nN),
+        site: tn,
         fatal: !1,
-        message: pt.detail,
-        details: Rt,
-        error: ht
+        message: nN.detail,
+        details: ON,
+        error: eN
       })
     }
 
-    function Ph(tt, pt) {
+    function pe(NN, nN) {
       const {
-        frames: ht,
-        acks: Lt,
-        mask: Rt,
-        outcome: At
-      } = tt, bt = {
-        frames: String(ht),
-        acks: String(Lt),
-        mask: String(Rt),
-        outcome: null !== At && void 0 !== At ? At : "resynced",
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+        frames: eN,
+        acks: tN,
+        mask: ON,
+        outcome: VN
+      } = NN, uN = {
+        frames: String(eN),
+        acks: String(tN),
+        mask: String(ON),
+        outcome: null !== VN && void 0 !== VN ? VN : "resynced",
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "recovered",
-        code: "rejoined" === At ? "CORE-eventOverflowRejoin" : "failed" === At ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: pp,
+        code: "rejoined" === VN ? "CORE-eventOverflowRejoin" : "failed" === VN ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: Nn,
         fatal: !1,
-        message: `the event buffer refused records in ${ht} frames`,
-        details: bt
+        message: `the event buffer refused records in ${eN} frames`,
+        details: uN
       })
     }
 
-    function gh(tt, pt, ht) {
-      return vp({
+    function ve(NN, nN, eN) {
+      return Sn({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: tt,
+        site: NN,
         fatal: !1,
-        message: `a ${tt} worker was lost`,
+        message: `a ${NN} worker was lost`,
         details: {
-          reason: pt,
-          wasmBuild: ht.wasm,
-          clientVersion: ht.client
+          reason: nN,
+          wasmBuild: eN.wasm,
+          clientVersion: eN.client
         }
       })
     }
 
-    function Fh(tt, pt, ht, Lt) {
-      const Rt = {
-          reason: tt,
-          pageBuild: Lt.build,
-          pageAgeMin: String(Math.floor(Lt.ageMs / 6e4)),
-          wasmBuild: ht.wasm,
-          clientVersion: ht.client
+    function Ie(NN, nN, eN, tN) {
+      const ON = {
+          reason: NN,
+          pageBuild: tN.build,
+          pageAgeMin: String(Math.floor(tN.ageMs / 6e4)),
+          wasmBuild: eN.wasm,
+          clientVersion: eN.client
         },
-        At = pt ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return vp({
+        VN = nN ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return Sn({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: Dt.H,
+        site: wN.P,
         fatal: !1,
-        message: At,
-        details: Rt
+        message: VN,
+        details: ON
       })
     }
 
-    function nh(tt, pt, ht) {
-      const Lt = {
-        wasmBuild: ht.wasm,
-        clientVersion: ht.client
+    function Se(NN, nN, eN) {
+      const tN = {
+        wasmBuild: eN.wasm,
+        clientVersion: eN.client
       };
-      return vp({
+      return Sn({
         kind: "recovered",
-        code: tt,
-        site: Dt.p,
+        code: NN,
+        site: wN.z,
         fatal: !1,
-        message: pt,
-        details: Lt
+        message: nN,
+        details: tN
       })
     }
 
-    function vh(tt, pt) {
-      const ht = {
-        lastReason: tt,
-        wasmBuild: pt.wasm,
-        clientVersion: pt.client
+    function ke(NN, nN) {
+      const eN = {
+        lastReason: NN,
+        wasmBuild: nN.wasm,
+        clientVersion: nN.client
       };
-      return vp({
+      return Sn({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: Dt.H,
+        site: wN.P,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: ht
+        details: eN
       })
     }
 
-    function Zh(tt, pt, ht) {
-      return vp({
+    function Ue(NN, nN, eN) {
+      return Sn({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: Dt.o,
+        site: wN.v,
         fatal: !1,
-        message: `${(0,st.s)(tt)}: the session shed load`,
+        message: `${(0,oN.q)(NN)}: the session shed load`,
         details: {
-          cause: tt,
-          ...pt,
-          wasmBuild: ht.wasm,
-          clientVersion: ht.client
+          cause: NN,
+          ...nN,
+          wasmBuild: eN.wasm,
+          clientVersion: eN.client
         }
       })
     }
 
-    function yh(tt, pt, ht, Lt) {
-      var Rt, At;
+    function Qe(NN, nN, eN, tN) {
+      var ON, VN;
       return {
-        game: tt,
-        cause: pt,
-        census: null === ht ? "none" : JSON.stringify(ht),
-        gpu: null !== (Rt = null === (At = (0, It.x)()) || void 0 === At ? void 0 : At.renderer) && void 0 !== Rt ? Rt : "",
-        browser: (0, rt.q)(),
-        wasmBuild: Lt.wasm,
-        clientVersion: Lt.client
+        game: NN,
+        cause: nN,
+        census: null === eN ? "none" : JSON.stringify(eN),
+        gpu: null !== (ON = null === (VN = (0, YN.r)()) || void 0 === VN ? void 0 : VN.renderer) && void 0 !== ON ? ON : "",
+        browser: (0, BN.q)(),
+        wasmBuild: tN.wasm,
+        clientVersion: tN.client
       }
     }
 
-    function Nh(tt, pt, ht, Lt) {
-      const Rt = (0, rt.t)(),
-        At = {
-          ...yh(tt, pt, ht, Lt),
-          renderWarned: String(Rt)
+    function le(NN, nN, eN, tN) {
+      const ON = (0, BN.r)(),
+        VN = {
+          ...Qe(NN, nN, eN, tN),
+          renderWarned: String(ON)
         },
-        bt = `first view drew no whole terrain in ${Pt.i/1e3} s, ${pt}${Rt?", render warned":""}`;
-      return vp({
+        uN = `first view drew no whole terrain in ${DN.h/1e3} s, ${nN}${ON?", render warned":""}`;
+      return Sn({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: Ap,
+        site: On,
         fatal: !1,
-        message: bt,
-        details: At
+        message: uN,
+        details: VN
       })
     }
 
-    function wh(tt, pt, ht, Lt, Rt) {
-      const At = {
-          ...yh(tt, ht.cause, Lt, Rt),
-          waitedMs: String(Math.round(pt.waitedMs)),
-          visibleMs: String(Math.round(pt.visibleMs)),
-          drawnMs: String(Math.round(pt.drawnMs)),
-          frames: String(pt.frames),
-          renderPending: String(ht.renderPending),
-          viewWait: null === ht.wait ? "none" : ht.wait.slice(0, 6).join(",")
+    function xe(NN, nN, eN, tN, ON) {
+      const VN = {
+          ...Qe(NN, eN.cause, tN, ON),
+          waitedMs: String(Math.round(nN.waitedMs)),
+          visibleMs: String(Math.round(nN.visibleMs)),
+          drawnMs: String(Math.round(nN.drawnMs)),
+          frames: String(nN.frames),
+          renderPending: String(eN.renderPending),
+          viewWait: null === eN.wait ? "none" : eN.wait.slice(0, 6).join(",")
         },
-        bt = (0, Mt.h)(pt, ht);
-      return vp({
+        uN = (0, ZN.j)(nN, eN);
+      return Sn({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: Ap,
+        site: On,
         fatal: !1,
-        message: bt,
-        details: At
+        message: uN,
+        details: VN
       })
     }
 
-    function xh(tt, pt, ht, Lt) {
-      var Rt, At;
-      const bt = {
-          game: tt,
-          step: pt.step,
-          end: pt.end,
-          matchmaking: String(ht.matchmaking),
-          pack: String(ht.pack),
-          videoAd: ht.videoAd,
-          stepVisibleMs: String(Math.round(pt.stepVisibleMs)),
-          visibleMs: String(Math.round(pt.visibleMs)),
-          stepWaitedMs: String(Math.round(pt.stepWaitedMs)),
-          waitedMs: String(Math.round(pt.waitedMs)),
-          hides: String(pt.hides),
-          seenMs: String(Math.round(pt.seenMs)),
-          rafs: String(pt.rafs),
-          timers: String(pt.timers),
-          timerGapMs: String(Math.round(pt.timerGapMs)),
-          gpu: null !== (Rt = null === (At = (0, It.x)()) || void 0 === At ? void 0 : At.renderer) && void 0 !== Rt ? Rt : "",
-          browser: (0, rt.q)(),
-          wasmBuild: Lt.wasm,
-          clientVersion: Lt.client
+    function ae(NN, nN, eN, tN) {
+      var ON, VN;
+      const uN = {
+          game: NN,
+          step: nN.step,
+          end: nN.end,
+          matchmaking: String(eN.matchmaking),
+          pack: String(eN.pack),
+          videoAd: eN.videoAd,
+          stepVisibleMs: String(Math.round(nN.stepVisibleMs)),
+          visibleMs: String(Math.round(nN.visibleMs)),
+          stepWaitedMs: String(Math.round(nN.stepWaitedMs)),
+          waitedMs: String(Math.round(nN.waitedMs)),
+          hides: String(nN.hides),
+          seenMs: String(Math.round(nN.seenMs)),
+          rafs: String(nN.rafs),
+          timers: String(nN.timers),
+          timerGapMs: String(Math.round(nN.timerGapMs)),
+          gpu: null !== (ON = null === (VN = (0, YN.r)()) || void 0 === VN ? void 0 : VN.renderer) && void 0 !== ON ? ON : "",
+          browser: (0, BN.q)(),
+          wasmBuild: tN.wasm,
+          clientVersion: tN.client
         },
-        Ut = (0, Ct.d)(pt, ht);
-      return vp({
+        KN = (0, bN.f)(nN, eN);
+      return Sn({
         kind: "bootUnshown",
         code: "CORE-bootUnshown",
-        site: Ap,
+        site: On,
         fatal: !1,
-        message: Ut,
-        details: bt
+        message: KN,
+        details: uN
       })
     }
 
-    function Hh(tt, pt, ht, Lt, Rt) {
-      const At = (0, it.d)(),
-        bt = (0, it.c)(tt, pt, ht, Lt, At),
-        Ut = {
-          gpuModel: At,
-          wasmBuild: Rt.wasm,
-          clientVersion: Rt.client
+    function Pe(NN, nN, eN, tN, ON) {
+      const VN = (0, hN.f)(),
+        uN = (0, hN.d)(NN, nN, eN, tN, VN),
+        KN = {
+          gpuModel: VN,
+          wasmBuild: ON.wasm,
+          clientVersion: ON.client
         };
-      return vp({
+      return Sn({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: bp,
+        site: Vn,
         fatal: !1,
-        message: bt,
-        details: Ut
+        message: uN,
+        details: KN
       })
     }
 
-    function Vh(tt, pt, ht) {
-      return vp({
+    function Ee(NN, nN, eN) {
+      return Sn({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: tt,
+        site: NN,
         fatal: !1,
-        message: `a ${tt} worker did not start`,
+        message: `a ${NN} worker did not start`,
         details: {
-          waitedMs: String(Math.round(pt)),
-          wasmBuild: ht.wasm,
-          clientVersion: ht.client
+          waitedMs: String(Math.round(nN)),
+          wasmBuild: eN.wasm,
+          clientVersion: eN.client
         }
       })
     }
 
-    function ch(tt, pt, ht) {
-      return vp({
+    function me(NN, nN, eN) {
+      return Sn({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: tt,
+        site: NN,
         fatal: !1,
-        message: `the replay's ${tt} failed`,
+        message: `the replay's ${NN} failed`,
         details: {
-          wasmBuild: ht.wasm,
-          clientVersion: ht.client
+          wasmBuild: eN.wasm,
+          clientVersion: eN.client
         },
-        error: pt
+        error: nN
       })
     }
 
-    function zh(tt, pt) {
-      const ht = {
-          wasmBuild: pt.wasm,
-          clientVersion: pt.client
+    function We(NN, nN) {
+      const eN = {
+          wasmBuild: nN.wasm,
+          clientVersion: nN.client
         },
-        Lt = tt instanceof Error ? tt.message : String(tt);
-      return vp({
+        tN = NN instanceof Error ? NN.message : String(NN);
+      return Sn({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: Gp,
+        site: Kn,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: ht,
-        instance: Lt,
-        error: tt
+        details: eN,
+        instance: tN,
+        error: NN
       })
     }
-    const ah = {
+    const ze = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function Eh(tt) {
-      if (0 === tt) return "none";
-      const pt = [60, 600, 3600].find((pt => tt < pt));
-      return void 0 === pt ? "ge3600" : `lt${pt}`
+    function qe(NN) {
+      if (0 === NN) return "none";
+      const nN = [60, 600, 3600].find((nN => NN < nN));
+      return void 0 === nN ? "ge3600" : `lt${nN}`
     }
 
-    function Sh(tt, pt) {
-      return null === tt ? "unbound" : (0, qt.g)(pt - tt)
+    function Ae(NN, nN) {
+      return null === NN ? "unbound" : (0, RN.i)(nN - NN)
     }
 
-    function Jh(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
-      return [0 !== (tt & Ot.N.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (tt & Ot.N.LINKS_RUNNING) ? "links running" : "", `frames ${(0,ft.d)(Eh(tt&Ot.N.FRAMES))}`, `up ${(0,ft.d)(Sh(pt,ht))}`].filter(Boolean).join(", ")
+    function Nt(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
+      return [0 !== (NN & LN.O.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (NN & LN.O.LINKS_RUNNING) ? "links running" : "", `frames ${(0,jN.b)(qe(NN&LN.O.FRAMES))}`, `up ${(0,jN.b)(Ae(nN,eN))}`].filter(Boolean).join(", ")
     }
 
-    function tL(tt, pt, ht) {
-      const Lt = "lost" === pt && void 0 !== ht ? ` (${ht})` : "";
-      return `the ${tt} ${ah[pt]}${Lt}`
+    function nt(NN, nN, eN) {
+      const tN = "lost" === nN && void 0 !== eN ? ` (${eN})` : "";
+      return `the ${NN} ${ze[nN]}${tN}`
     }
-    const pL = {
+    const et = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function hL(tt, pt, ht, Lt) {
-      var Rt;
+    function tt(NN, nN, eN, tN) {
+      var ON;
       let {
-        restoreLost: At = !1,
-        adapterRemembered: bt = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, Ut = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const Gt = null === ht || void 0 === ht ? void 0 : ht.message,
-        et = "pipeline_failed" === pt ? pt : ht instanceof Bt.g ? "timeout" : (0, qt.m)("frames_refused" === pt, "string" === typeof Gt ? Gt : ""),
-        kt = null === Lt.boundAtMs ? "unbound" : `up${(0,qt.f)(Ut-Lt.boundAtMs)}`,
-        mt = null === Lt.adapter ? "no adapter" : (0, qt.k)(Lt.adapter),
-        Tt = `${!0===Lt.indirectHangs?" ih":""}${!0===Lt.restoresSkipped?" nr":""}${At?" rl":""}${bt?" ar":""}`,
-        Ot = `${et} ${(0,Bt.h)()?"hidden":"visible"} ${kt}${Tt} ${mt}`;
-      if ("webgpu" !== tt || "lost" !== pt && "frames_refused" !== pt) return {
-        detail: Ot,
+        restoreLost: VN = !1,
+        adapterRemembered: uN = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, KN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const HN = null === eN || void 0 === eN ? void 0 : eN.message,
+        FN = "pipeline_failed" === nN ? nN : eN instanceof iN.d ? "timeout" : (0, RN.o)("frames_refused" === nN, "string" === typeof HN ? HN : ""),
+        fN = null === tN.boundAtMs ? "unbound" : `up${(0,RN.f)(KN-tN.boundAtMs)}`,
+        rN = null === tN.adapter ? "no adapter" : (0, RN.m)(tN.adapter),
+        dN = `${!0===tN.indirectHangs?" ih":""}${!0===tN.restoresSkipped?" nr":""}${VN?" rl":""}${uN?" ar":""}`,
+        LN = `${FN} ${(0,iN.g)()?"hidden":"visible"} ${fN}${dN} ${rN}`;
+      if ("webgpu" !== NN || "lost" !== nN && "frames_refused" !== nN) return {
+        detail: LN,
         count: void 0
       };
       return {
-        detail: Ot,
+        detail: LN,
         count: {
           errorKind: "render_lost",
-          error: new Error(Ot),
-          code: (0, qt.u)(et, null !== (Rt = Lt.boundAtMs) && void 0 !== Rt ? Rt : Ut, Ut).code,
+          error: new Error(LN),
+          code: (0, RN.x)(FN, null !== (ON = tN.boundAtMs) && void 0 !== ON ? ON : KN, KN).code,
           fields: {
-            renderBackend: Nt.d.webgpu
+            renderBackend: QN.e.webgpu
           }
         }
       }
     }
 
-    function LL(tt, pt, ht) {
+    function Ot(NN, nN, eN) {
       const {
-        count: Lt
-      } = hL("webgpu", tt, pt, ht);
-      void 0 !== Lt && Np(Lt)
+        count: tN
+      } = tt("webgpu", NN, nN, eN);
+      void 0 !== tN && Qn(tN)
     }
-    const RL = {
+    const Vt = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function AL(tt) {
-      var pt;
-      return null !== (pt = tt instanceof Error ? tt.reason : void 0) && void 0 !== pt ? pt : ""
+    function ut(NN) {
+      var nN;
+      return null !== (nN = NN instanceof Error ? NN.reason : void 0) && void 0 !== nN ? nN : ""
     }
 
-    function bL(tt, pt, Lt) {
-      var Rt, At, bt, Ut, Gt;
+    function Kt(NN, nN, tN) {
+      var ON, VN, uN, KN, HN;
       let {
-        from: kt,
-        cause: mt = "lost",
-        restoreLost: Tt = !1,
-        adapterRemembered: Ot = !1,
-        error: Kt,
-        context: it = pL,
-        session: It = RL
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: fN,
+        cause: rN = "lost",
+        restoreLost: dN = !1,
+        adapterRemembered: LN = !1,
+        error: TN,
+        context: hN = et,
+        session: YN = Vt
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, gN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: Yt,
-        count: Bt
-      } = hL(tt, mt, Kt, it, {
-        restoreLost: Tt,
-        adapterRemembered: Ot
-      }, Qt), Dt = {
-        reloadFrom: null !== kt && void 0 !== kt ? kt : "",
-        losses: String(pt),
-        cause: mt,
-        detail: Yt,
-        vendor: null !== (Rt = null === (At = it.adapter) || void 0 === At ? void 0 : At.vendor) && void 0 !== Rt ? Rt : "",
-        architecture: null !== (bt = null === (Ut = it.adapter) || void 0 === Ut ? void 0 : Ut.architecture) && void 0 !== bt ? bt : "",
-        indirectHangs: String(it.indirectHangs),
-        restoresSkipped: String(it.restoresSkipped),
-        restoreLost: String(Tt),
-        adapterRemembered: String(Ot),
-        lossReason: AL(Kt),
-        samples: String(It.samples),
-        sunShadows: String(It.sunShadows),
-        renderDistance: String(It.renderDistance),
-        gpuFamily: null !== (Gt = (0, et.c)()) && void 0 !== Gt ? Gt : "",
-        browser: (0, rt.q)(),
-        siteUsed: ot.siteUsed,
-        wasmBuild: Lt.wasm,
-        clientVersion: Lt.client
-      }, Mt = "webgpu" !== tt && void 0 !== kt ? function(tt, pt, ht, Lt) {
-        return `: ${tt}, ${pt?"restore lost":"not restored"}, up ${(0,ft.d)(Sh(ht,Lt))}`
-      }(kt, Tt, it.boundAtMs, Qt) : "", Ct = `${tL(tt,mt)}${Mt}`, jt = vp({
+        detail: JN,
+        count: iN
+      } = tt(NN, rN, TN, hN, {
+        restoreLost: dN,
+        adapterRemembered: LN
+      }, gN), wN = {
+        reloadFrom: null !== fN && void 0 !== fN ? fN : "",
+        losses: String(nN),
+        cause: rN,
+        detail: JN,
+        vendor: null !== (ON = null === (VN = hN.adapter) || void 0 === VN ? void 0 : VN.vendor) && void 0 !== ON ? ON : "",
+        architecture: null !== (uN = null === (KN = hN.adapter) || void 0 === KN ? void 0 : KN.architecture) && void 0 !== uN ? uN : "",
+        indirectHangs: String(hN.indirectHangs),
+        restoresSkipped: String(hN.restoresSkipped),
+        restoreLost: String(dN),
+        adapterRemembered: String(LN),
+        lossReason: ut(TN),
+        samples: String(YN.samples),
+        sunShadows: String(YN.sunShadows),
+        renderDistance: String(YN.renderDistance),
+        gpuFamily: null !== (HN = (0, FN.h)()) && void 0 !== HN ? HN : "",
+        browser: (0, BN.q)(),
+        siteUsed: XN.siteUsed,
+        wasmBuild: tN.wasm,
+        clientVersion: tN.client
+      }, ZN = "webgpu" !== NN && void 0 !== fN ? function(NN, nN, eN, tN) {
+        return `: ${NN}, ${nN?"restore lost":"not restored"}, up ${(0,jN.b)(Ae(eN,tN))}`
+      }(fN, dN, hN.boundAtMs, gN) : "", bN = `${nt(NN,rN)}${ZN}`, GN = Sn({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: Jt,
+        site: qN,
         fatal: !1,
-        message: Ct,
-        details: Dt,
-        error: Kt,
-        countAs: Bt
+        message: bN,
+        details: wN,
+        error: TN,
+        countAs: iN
       });
-      return Hp("ga", (async () => {
+      return Pn("ga", (async () => {
         const {
-          logError: pt
-        } = await Promise.resolve().then((() => ht(5349))), Lt = `${qt.e["webgpu"===tt?"WebGPU":"WebGL2"]}\n Error: ${Yt}`;
-        pt("warning", Lt), pt("error", Lt)
-      })), jt
+          logError: nN
+        } = await Promise.resolve().then((() => eN(5428))), tN = `${RN.b["webgpu"===NN?"WebGPU":"WebGL2"]}\n Error: ${JN}`;
+        nN("warning", tN), nN("error", tN)
+      })), GN
     }
 
-    function UL(tt, pt) {
-      var ht, Lt;
-      const Rt = null === tt.name ? "TEXTURE-sources" : null === tt.url ? "TEXTURE-nourl" : tt.error instanceof gt.e ? `TEXTURE-${tt.error.status}` : "TEXTURE-network",
-        At = null === tt.name ? "terrain textures could not load" : `terrain texture ${tt.name} could not load`,
-        bt = {
-          texture: null !== (ht = tt.name) && void 0 !== ht ? ht : "",
-          url: null !== (Lt = tt.url) && void 0 !== Lt ? Lt : "",
-          wasmBuild: pt.wasm,
-          clientVersion: pt.client
+    function Ht(NN, nN) {
+      var eN, tN;
+      const ON = null === NN.name ? "TEXTURE-sources" : null === NN.url ? "TEXTURE-nourl" : NN.error instanceof pN.b ? `TEXTURE-${NN.error.status}` : "TEXTURE-network",
+        VN = null === NN.name ? "terrain textures could not load" : `terrain texture ${NN.name} could not load`,
+        uN = {
+          texture: null !== (eN = NN.name) && void 0 !== eN ? eN : "",
+          url: null !== (tN = NN.url) && void 0 !== tN ? tN : "",
+          wasmBuild: nN.wasm,
+          clientVersion: nN.client
         };
-      return vp({
+      return Sn({
         kind: "terrainTexture",
-        code: Rt,
-        site: Dt.E,
+        code: ON,
+        site: wN.N,
         fatal: !1,
-        message: At,
-        details: bt,
-        error: tt.error
+        message: VN,
+        details: uN,
+        error: NN.error
       })
     }
-    const GL = {
+    const Ft = {
       previewAnimations: {
-        site: tp,
+        site: AN,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: hp,
+        site: nn,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function eL(tt, pt, ht, Lt) {
+    function ft(NN, nN, eN, tN) {
       const {
-        site: Rt,
-        prefix: At,
-        name: bt
-      } = GL[tt], {
-        stage: Ut,
-        error: Gt
-      } = ht;
-      return vp({
-        kind: tt,
-        code: "decode" === Ut ? null === Gt ? `${At}-decode` : `${At}-trap` : Gt instanceof Wt.h ? `${At}-${Gt.status}` : `${At}-network`,
-        site: Rt,
+        site: ON,
+        prefix: VN,
+        name: uN
+      } = Ft[NN], {
+        stage: KN,
+        error: HN
+      } = eN;
+      return Sn({
+        kind: NN,
+        code: "decode" === KN ? null === HN ? `${VN}-decode` : `${VN}-trap` : HN instanceof CN.g ? `${VN}-${HN.status}` : `${VN}-network`,
+        site: ON,
         fatal: !1,
-        message: "decode" === Ut ? `${bt} did not decode` : `${bt} could not load`,
+        message: "decode" === KN ? `${uN} did not decode` : `${uN} could not load`,
         details: {
-          url: pt,
-          wasmBuild: Lt.wasm,
-          clientVersion: Lt.client
+          url: nN,
+          wasmBuild: tN.wasm,
+          clientVersion: tN.client
         },
-        error: Gt
+        error: HN
       })
     }
-    const kL = "staleBuild";
+    const rt = "staleBuild";
 
-    function mL(tt, pt, ht) {
-      const Lt = {
-          failedSite: tt.site,
-          url: tt.url,
-          from: tt.from,
-          sameBuild: String(tt.from === pt),
-          reloadMs: String(Math.max(0, Date.now() - tt.at)),
-          wasmBuild: ht.wasm,
-          clientVersion: ht.client
+    function dt(NN, nN, eN) {
+      const tN = {
+          failedSite: NN.site,
+          url: NN.url,
+          from: NN.from,
+          sameBuild: String(NN.from === nN),
+          reloadMs: String(Math.max(0, Date.now() - NN.at)),
+          wasmBuild: eN.wasm,
+          clientVersion: eN.client
         },
-        Rt = `reloaded into a newer build after ${tt.site} failed to load: ${tt.error}`;
-      return vp({
+        ON = `reloaded into a newer build after ${NN.site} failed to load: ${NN.error}`;
+      return Sn({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: kL,
+        site: rt,
         fatal: !1,
-        message: Rt,
-        details: Lt
+        message: ON,
+        details: tN
       })
     }
   },
-  40076: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut,
-      i: () => Rt,
-      l: () => bt,
-      o: () => Gt
+  40071: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      h: () => ON,
+      i: () => uN,
+      l: () => HN
     });
-    var Lt = ht(7145);
-    const Rt = 3e4,
-      At = 900;
+    var tN = eN(7217);
+    const ON = 3e4,
+      VN = 900;
 
-    function bt(tt, pt) {
-      const ht = null === tt ? 0 : pt - tt;
-      return ht <= At ? ht : 0
+    function uN(NN, nN) {
+      const eN = null === NN ? 0 : nN - NN;
+      return eN <= VN ? eN : 0
     }
-    class Ut {
-      constructor(tt) {
-        this.Km = tt, this.waitedMs = 0, this.lastMs = null
+    class KN {
+      constructor(NN) {
+        this.Yr = NN, this.waitedMs = 0, this.lastMs = null
       }
-      frame(tt, pt) {
-        return !!pt || (this.waitedMs += bt(this.lastMs, tt), this.lastMs = tt, !(this.waitedMs < Rt) && (this.Km(), !0))
+      frame(NN, nN) {
+        return !!nN || (this.waitedMs += uN(this.lastMs, NN), this.lastMs = NN, !(this.waitedMs < ON) && (this.Yr(), !0))
       }
     }
 
-    function Gt(tt, pt) {
-      return 0 === (tt & Lt.Z.ChunkRequested) ? "no_chunk_request" : 0 === (tt & Lt.Z.ChunkStored) ? "chunk_not_stored" : 0 === (tt & Lt.Z.MeshLanded) ? "not_meshed" : null === pt ? "no_frame_drawn" : 0 === pt.terrainParts ? "no_terrain_parts" : pt.terrainCompiling > 0 ? "terrain_compiling" : pt.terrainOpaque + pt.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function HN(NN, nN) {
+      return 0 === (NN & tN.V.ChunkRequested) ? "no_chunk_request" : 0 === (NN & tN.V.ChunkStored) ? "chunk_not_stored" : 0 === (NN & tN.V.MeshLanded) ? "not_meshed" : null === nN ? "no_frame_drawn" : 0 === nN.terrainParts ? "no_terrain_parts" : nN.terrainCompiling > 0 ? "terrain_compiling" : nN.terrainOpaque + nN.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  40072: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Gt,
-      f: () => bt,
-      g: () => mt,
-      h: () => kt,
-      k: () => et
+  40066: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => HN,
+      e: () => uN,
+      i: () => rN,
+      j: () => fN,
+      k: () => FN
     });
-    var Lt = ht(856),
-      Rt = ht(40076);
-    const At = ["view", "startup", "skipped"];
+    var tN = eN(880),
+      ON = eN(40071);
+    const VN = ["view", "startup", "skipped"];
 
-    function bt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt;
-      return 0 === tt.clientWidth || 0 === tt.clientHeight || 0 === pt.width || 0 === pt.height
+    function uN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NN;
+      return 0 === NN.clientWidth || 0 === NN.clientHeight || 0 === nN.width || 0 === nN.height
     }
 
-    function Ut(tt) {
-      if (null === tt) return "none";
-      const [pt, ht, Lt, Rt] = tt, At = [
-        ["link", pt],
-        ["terrain", ht],
-        ["held", Lt],
-        ["other", Rt]
+    function KN(NN) {
+      if (null === NN) return "none";
+      const [nN, eN, tN, ON] = NN, VN = [
+        ["link", nN],
+        ["terrain", eN],
+        ["held", tN],
+        ["other", ON]
       ];
-      let bt = "none",
-        Ut = 0;
-      for (const [Gt, et] of At) et > Ut && (bt = Gt, Ut = et);
-      return bt
+      let uN = "none",
+        KN = 0;
+      for (const [HN, FN] of VN) FN > KN && (uN = HN, KN = FN);
+      return uN
     }
-    class Gt {
-      constructor(tt) {
-        this.gap = tt, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class HN {
+      constructor(NN) {
+        this.gap = NN, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2448,159 +2448,159 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(tt, pt) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = tt, pt || this.pageShown(tt))
+      playerChunk(NN, nN) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = NN, nN || this.pageShown(NN))
       }
-      pageShown(tt) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = tt, this.gap.restart(tt))
+      pageShown(NN) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = NN, this.gap.restart(NN))
       }
-      animationFrame(tt, pt, ht) {
-        !this.open || null === this.visibleFromMs || tt <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === pt ? this.gap.paced() : "skipped" === pt ? this.undrawn.skipped++ : "none" === pt && this.undrawn[ht ? "startup" : "view"]++)
+      animationFrame(NN, nN, eN) {
+        !this.open || null === this.visibleFromMs || NN <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === nN ? this.gap.paced() : "skipped" === nN ? this.undrawn.skipped++ : "none" === nN && this.undrawn[eN ? "startup" : "view"]++)
       }
-      frame(tt) {
-        this.open && (this.drawnMs += (0, Rt.l)(this.lastFrameMs, tt), this.lastFrameMs = tt, this.frames++)
+      frame(NN) {
+        this.open && (this.drawnMs += (0, ON.i)(this.lastFrameMs, NN), this.lastFrameMs = NN, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(tt, pt) {
+      end(NN, nN) {
         if (null === this.chunkAtMs || this.over) return null;
         this.over = !0;
-        const ht = null === this.visibleFromMs ? null : this.gap.words(!1, pt);
+        const eN = null === this.visibleFromMs ? null : this.gap.words(!1, nN);
         return this.gap.stop(), {
-          end: tt,
-          waitedMs: Math.max(pt - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(pt - this.visibleFromMs, 0),
+          end: NN,
+          waitedMs: Math.max(nN - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(nN - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: ht
+          page: eN
         }
       }
     }
 
-    function et(tt) {
-      return tt < 5e3 ? "brief" : tt < 15e3 ? "short" : tt < 6e4 ? "long" : "very_long"
+    function FN(NN) {
+      return NN < 5e3 ? "brief" : NN < 15e3 ? "short" : NN < 6e4 ? "long" : "very_long"
     }
 
-    function kt(tt, pt) {
-      var ht, Lt;
-      const Rt = [...null === tt.page ? [] : tt.page.split(" "), ...At.filter((pt => tt.undrawn[pt] > 0)).map((tt => `undrawn:${tt}`)), ...pt.canvasEmpty ? ["canvas:empty"] : []];
-      return mt([
-        ["", `first view unshown, ${pt.cause}, ended ${tt.end}`],
-        [", ", 0 === tt.visibleMs ? "visible none" : `visible ${et(tt.visibleMs)}`],
-        [", ", 0 === tt.frames ? "no frames" : `drew ${et(tt.drawnMs)}`], ...Rt.map(((tt, pt) => [0 === pt ? ", " : " ", tt])), [", ", `waited ${et(tt.waitedMs)}`],
-        [", ", pt.bound ? "bound" : "unbound"], ...pt.preload ? [
+    function fN(NN, nN) {
+      var eN, tN;
+      const ON = [...null === NN.page ? [] : NN.page.split(" "), ...VN.filter((nN => NN.undrawn[nN] > 0)).map((NN => `undrawn:${NN}`)), ...nN.canvasEmpty ? ["canvas:empty"] : []];
+      return rN([
+        ["", `first view unshown, ${nN.cause}, ended ${NN.end}`],
+        [", ", 0 === NN.visibleMs ? "visible none" : `visible ${FN(NN.visibleMs)}`],
+        [", ", 0 === NN.frames ? "no frames" : `drew ${FN(NN.drawnMs)}`], ...ON.map(((NN, nN) => [0 === nN ? ", " : " ", NN])), [", ", `waited ${FN(NN.waitedMs)}`],
+        [", ", nN.bound ? "bound" : "unbound"], ...nN.preload ? [
           [", ", "preload"]
         ] : [],
-        [", ", pt.startupLoaded ? "startup in" : "startup out"],
-        [", ", pt.renderPending > 0 ? "render pending" : "render resolved"],
-        [", ", `lacked ${Ut(pt.wait)}${(null!==(ht=null===(Lt=pt.wait)||void 0===Lt?void 0:Lt[4])&&void 0!==ht?ht:0)>0?" gapped":""}`]
+        [", ", nN.startupLoaded ? "startup in" : "startup out"],
+        [", ", nN.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${KN(nN.wait)}${(null!==(eN=null===(tN=nN.wait)||void 0===tN?void 0:tN[4])&&void 0!==eN?eN:0)>0?" gapped":""}`]
       ])
     }
 
-    function mt(tt) {
-      let pt = "";
-      for (const [ht, Rt] of tt) {
-        const tt = pt + ht + Rt;
-        if (tt.length > Lt.X) break;
-        pt = tt
+    function rN(NN) {
+      let nN = "";
+      for (const [eN, ON] of NN) {
+        const NN = nN + eN + ON;
+        if (NN.length > tN._) break;
+        nN = NN
       }
-      return pt
+      return nN
     }
   },
-  40094: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt,
-      h: () => it,
-      k: () => ft,
-      n: () => Kt,
-      o: () => Tt,
-      q: () => Ot,
-      t: () => kt,
-      v: () => mt,
-      w: () => rt
+  40084: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => tN,
+      e: () => hN,
+      i: () => jN,
+      j: () => TN,
+      n: () => dN,
+      o: () => LN,
+      s: () => fN,
+      v: () => rN,
+      x: () => BN
     });
-    class Lt extends Error {
-      constructor(tt) {
-        super(`the join's code did not load: ${tt instanceof Error?tt.message:String(tt)}`, {
-          cause: tt
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === tt || void 0 === tt ? void 0 : tt.request
+    class tN extends Error {
+      constructor(NN) {
+        super(`the join's code did not load: ${NN instanceof Error?NN.message:String(NN)}`, {
+          cause: NN
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === NN || void 0 === NN ? void 0 : NN.request
       }
     }
-    let Rt = null,
-      At = null,
-      bt = null;
-    const Ut = [];
-    let Gt = null;
+    let ON = null,
+      VN = null,
+      uN = null;
+    const KN = [];
+    let HN = null;
 
-    function et(tt, pt) {
+    function FN(NN, nN) {
       try {
-        tt(pt)
-      } catch (ht) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", ht)
+        NN(nN)
+      } catch (eN) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", eN)
       }
     }
 
-    function kt() {
-      return Gt
+    function fN() {
+      return HN
     }
 
-    function mt(tt) {
-      Ut.push(tt), null !== Gt && et(tt, Gt)
+    function rN(NN) {
+      KN.push(NN), null !== HN && FN(NN, HN)
     }
 
-    function Tt(tt) {
-      return Rt ??= Promise.all([ht.e(94), ht.e(127), ht.e(97), ht.e(180), ht.e(101), ht.e(251), ht.e(289), ht.e(280), ht.e(125), ht.e(105), ht.e(104), ht.e(146), ht.e(346), ht.e(275), ht.e(347), ht.e(250), ht.e(55), ht.e(188), ht.e(118), ht.e(232), ht.e(147), ht.e(348), ht.e(78)]).then((() => ht(46674))).then((pt => {
-        pt.loadAudio(tt), Gt = pt;
-        for (const tt of Ut) et(tt, pt);
-        return pt
-      })).catch((tt => {
-        throw Rt = null, tt
-      })), Rt
+    function dN(NN) {
+      return ON ??= Promise.all([eN.e(94), eN.e(127), eN.e(97), eN.e(180), eN.e(101), eN.e(251), eN.e(289), eN.e(280), eN.e(125), eN.e(105), eN.e(104), eN.e(146), eN.e(346), eN.e(275), eN.e(347), eN.e(250), eN.e(55), eN.e(188), eN.e(118), eN.e(232), eN.e(147), eN.e(348), eN.e(78)]).then((() => eN(46594))).then((nN => {
+        nN.loadAudio(NN), HN = nN;
+        for (const NN of KN) FN(NN, nN);
+        return nN
+      })).catch((NN => {
+        throw ON = null, NN
+      })), ON
     }
-    async function Ot(tt, pt) {
+    async function LN(NN, nN) {
       try {
-        const ht = await Tt(tt);
-        await ht.loadClientGame(pt)
-      } catch (ht) {
-        throw new Lt(ht)
+        const eN = await dN(NN);
+        await eN.loadClientGame(nN)
+      } catch (eN) {
+        throw new tN(eN)
       }
     }
 
-    function rt(tt, pt) {
-      At = {
-        running: tt,
-        shell: pt
+    function BN(NN, nN) {
+      VN = {
+        running: NN,
+        shell: nN
       }
     }
 
-    function ft() {
-      return bt
+    function jN() {
+      return uN
     }
-    async function Kt(tt) {
-      const pt = At;
-      if ((null === pt || void 0 === pt ? void 0 : pt.running) !== tt) throw new Error("the core's session has ended");
-      const ht = await Tt(pt.shell.audio).catch((tt => {
-        throw new Lt(tt)
+    async function TN(NN) {
+      const nN = VN;
+      if ((null === nN || void 0 === nN ? void 0 : nN.running) !== NN) throw new Error("the core's session has ended");
+      const eN = await dN(nN.shell.audio).catch((NN => {
+        throw new tN(NN)
       }));
-      if (null !== bt) return bt;
-      if (At !== pt || tt.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (bt = ht.startGameHost(tt, pt.shell), null === bt) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return bt
+      if (null !== uN) return uN;
+      if (VN !== nN || NN.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (uN = eN.startGameHost(NN, nN.shell), null === uN) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return uN
     }
 
-    function it() {
-      null !== bt && (null !== Gt ? Gt.endGameHost(bt) : bt.closeGame()), bt = null, At = null
+    function hN() {
+      null !== uN && (null !== HN ? HN.endGameHost(uN) : uN.closeGame()), uN = null, VN = null
     }
   },
-  39949: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Lt
+  39935: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => tN
     });
-    const Lt = {
+    const tN = {
       extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
       limits: {
         MAX_VERTEX_ATTRIBS: 16,
@@ -2613,274 +2613,274 @@ export const modules = {
       vertexHighFloatBits: 23
     }
   },
-  39958: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt,
-      g: () => bt,
-      i: () => Rt,
-      k: () => At
+  39948: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => tN,
+      e: () => uN,
+      f: () => ON,
+      i: () => VN
     });
-    const Lt = 1e4;
+    const tN = 1e4;
 
-    function Rt(tt) {
-      return tt instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(tt.message)
+    function ON(NN) {
+      return NN instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(NN.message)
     }
 
-    function At(tt) {
-      return tt instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(tt.message)
+    function VN(NN) {
+      return NN instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(NN.message)
     }
-    class bt {
-      constructor(tt) {
-        var pt, ht;
-        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = tt => {
-          var pt;
-          tt.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (pt = this.wake) || void 0 === pt || pt.call(this)
+    class uN {
+      constructor(NN) {
+        var nN, eN;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = NN => {
+          var nN;
+          NN.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (nN = this.wake) || void 0 === nN || nN.call(this)
         }, this.onRestored = () => {
-          var tt;
-          this.restoredSeen = !0, null === (tt = this.wake) || void 0 === tt || tt.call(this)
+          var NN;
+          this.restoredSeen = !0, null === (NN = this.wake) || void 0 === NN || NN.call(this)
         };
-        const Lt = tt;
-        this.target = "function" === typeof(null === Lt || void 0 === Lt ? void 0 : Lt.addEventListener) && "function" === typeof Lt.removeEventListener ? Lt : null, null === (pt = this.target) || void 0 === pt || pt.addEventListener("webglcontextlost", this.onLost), null === (ht = this.target) || void 0 === ht || ht.addEventListener("webglcontextrestored", this.onRestored)
+        const tN = NN;
+        this.target = "function" === typeof(null === tN || void 0 === tN ? void 0 : tN.addEventListener) && "function" === typeof tN.removeEventListener ? tN : null, null === (nN = this.target) || void 0 === nN || nN.addEventListener("webglcontextlost", this.onLost), null === (eN = this.target) || void 0 === eN || eN.addEventListener("webglcontextrestored", this.onRestored)
       }
       waitForRestore() {
         if (null === this.target) return Promise.resolve("no_loss_event");
-        const tt = Date.now();
-        return new Promise((pt => {
-          let ht = null;
-          const Rt = tt => {
-              this.wake = null, null !== ht && clearTimeout(ht), pt(tt)
+        const NN = Date.now();
+        return new Promise((nN => {
+          let eN = null;
+          const ON = NN => {
+              this.wake = null, null !== eN && clearTimeout(eN), nN(NN)
             },
-            At = () => {
-              if (this.restoredSeen) return void Rt("restored");
-              null !== ht && clearTimeout(ht);
-              const pt = Date.now() - tt,
-                bt = this.lossSeen ? Lt : 1e3;
-              pt >= bt ? Rt(this.lossSeen ? "not_restored" : "no_loss_event") : ht = setTimeout(At, bt - pt)
+            VN = () => {
+              if (this.restoredSeen) return void ON("restored");
+              null !== eN && clearTimeout(eN);
+              const nN = Date.now() - NN,
+                uN = this.lossSeen ? tN : 1e3;
+              nN >= uN ? ON(this.lossSeen ? "not_restored" : "no_loss_event") : eN = setTimeout(VN, uN - nN)
             };
-          this.wake = At, At()
+          this.wake = VN, VN()
         }))
       }
       stop() {
-        var tt, pt;
-        this.wake = null, null === (tt = this.target) || void 0 === tt || tt.removeEventListener("webglcontextlost", this.onLost), null === (pt = this.target) || void 0 === pt || pt.removeEventListener("webglcontextrestored", this.onRestored)
+        var NN, nN;
+        this.wake = null, null === (NN = this.target) || void 0 === NN || NN.removeEventListener("webglcontextlost", this.onLost), null === (nN = this.target) || void 0 === nN || nN.removeEventListener("webglcontextrestored", this.onRestored)
       }
     }
   },
-  39968: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      e: () => Gt,
-      i: () => et,
-      k: () => mt,
-      n: () => Ot,
-      p: () => Tt
+  39959: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => fN,
+      h: () => HN,
+      j: () => FN,
+      n: () => rN,
+      r: () => LN,
+      u: () => dN
     });
-    var Lt = ht(914),
-      Rt = ht(97);
-    const At = 1,
-      bt = 2,
-      Ut = 3,
-      Gt = 4,
-      et = 8,
-      kt = 16,
-      mt = 32;
+    var tN = eN(935),
+      ON = eN(125);
+    const VN = 1,
+      uN = 2,
+      KN = 3,
+      HN = 4,
+      FN = 8,
+      fN = 16,
+      rN = 32;
 
-    function Tt(tt, pt) {
-      return 0 === pt ? tt : (null !== tt && void 0 !== tt ? tt : 0) | pt
+    function dN(NN, nN) {
+      return 0 === nN ? NN : (null !== NN && void 0 !== NN ? NN : 0) | nN
     }
 
-    function Ot(tt) {
-      var pt;
-      const ht = (0, Rt.pageOperatingSystem)();
-      return null !== (pt = function(tt, pt, ht, Lt) {
-        if ("android" === pt && !ht) return "flush" === Lt ? "webgl" === tt ? At : void 0 : "pause_compiles" !== Lt || "webgl" !== tt && "webgpu" !== tt ? void 0 : bt
-      }(tt, ht, (0, Rt.isMobileApp)(), Lt.c.android_held_frames_v1)) && void 0 !== pt ? pt : function(tt, pt, ht) {
-        return "windows" !== pt || "webgl" !== tt && "webgpu" !== tt || "capped" !== ht ? void 0 : Ut
-      }(tt, ht, Lt.c.cpu_warm_links_v1)
+    function LN(NN) {
+      var nN;
+      const eN = (0, ON.pageOperatingSystem)();
+      return null !== (nN = function(NN, nN, eN, tN) {
+        if ("android" === nN && !eN) return "flush" === tN ? "webgl" === NN ? VN : void 0 : "pause_compiles" !== tN || "webgl" !== NN && "webgpu" !== NN ? void 0 : uN
+      }(NN, eN, (0, ON.isMobileApp)(), tN.c.android_held_frames_v1)) && void 0 !== nN ? nN : function(NN, nN, eN) {
+        return "windows" !== nN || "webgl" !== NN && "webgpu" !== NN || "capped" !== eN ? void 0 : KN
+      }(NN, eN, tN.c.cpu_warm_links_v1)
     }
   },
-  40102: (tt, pt, ht) => {
-    ht.d(pt, {
-      B: () => Ut,
-      e: () => et,
-      g: () => At,
-      j: () => bt,
-      l: () => Rt,
-      m: () => Ot,
-      p: () => kt,
-      r: () => Gt,
-      t: () => Tt,
-      x: () => mt
+  40088: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => FN,
+      d: () => VN,
+      f: () => uN,
+      i: () => ON,
+      l: () => LN,
+      o: () => fN,
+      q: () => HN,
+      s: () => dN,
+      v: () => rN,
+      z: () => KN
     });
-    var Lt = ht(2256);
-    const Rt = new Uint8Array([12]),
-      At = 2e3,
-      bt = 257;
+    var tN = eN(2267);
+    const ON = new Uint8Array([12]),
+      VN = 2e3,
+      uN = 257;
 
-    function Ut(tt) {
-      const pt = new Uint8Array(4);
-      return new DataView(pt.buffer).setUint32(0, tt, !0), pt
+    function KN(NN) {
+      const nN = new Uint8Array(4);
+      return new DataView(nN.buffer).setUint32(0, NN, !0), nN
     }
-    class Gt extends Error {
+    class HN extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class et extends Error {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(tt), this.stage = pt, this.code = ht, this.serverText = Lt, this.socketOpened = Rt, this.name = "JoinError"
+    class FN extends Error {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(NN), this.stage = nN, this.code = eN, this.serverText = tN, this.socketOpened = ON, this.name = "JoinError"
       }
     }
-    class kt extends Error {
-      constructor(tt) {
-        super(tt), this.final = !0, this.name = "ResumeRefusedError"
+    class fN extends Error {
+      constructor(NN) {
+        super(NN), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class mt extends Error {
-      constructor(tt) {
-        super((0, Lt.i)(tt), {
-          cause: tt
+    class rN extends Error {
+      constructor(NN) {
+        super((0, tN.e)(NN), {
+          cause: NN
         }), this.name = "TrafficCheckError"
       }
     }
-    class Tt extends Error {
-      constructor(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(tt, {
-          cause: ht
-        }), this.networkLost = pt, this.httpStatus = Lt, this.name = "SeatRequestError"
+    class dN extends Error {
+      constructor(NN, nN, eN) {
+        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(NN, {
+          cause: eN
+        }), this.networkLost = nN, this.httpStatus = tN, this.name = "SeatRequestError"
       }
     }
-    class Ot extends Error {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(tt), this.code = pt, this.serverText = ht, this.name = "MatchmakeError"
+    class LN extends Error {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(NN), this.code = nN, this.serverText = eN, this.name = "MatchmakeError"
       }
     }
   },
-  40110: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ot,
-      f: () => Tt,
-      j: () => rt
+  40095: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => LN,
+      e: () => dN,
+      f: () => BN
     });
-    var Lt = ht(4455),
-      Rt = ht(3122),
-      At = ht(40116),
-      bt = ht(8860),
-      Ut = ht(40122),
-      Gt = ht(40102),
-      et = ht(40127);
-    const kt = "seat reservation expired.",
-      mt = "early_leave";
+    var tN = eN(4543),
+      ON = eN(3216),
+      VN = eN(40104),
+      uN = eN(8963),
+      KN = eN(40110),
+      HN = eN(40088),
+      FN = eN(40116);
+    const fN = "seat reservation expired.",
+      rN = "early_leave";
 
-    function Tt(tt) {
-      if (tt instanceof bt.i) return "expected";
-      if (tt instanceof Gt.t) return tt.networkLost ? "expected" : "unrecognised";
-      if (tt instanceof Gt.e) {
-        if ("closed" === tt.stage && (0 === tt.code || (0, Rt.h)(tt.code))) return "expected";
-        if ("roomError" === tt.stage && (tt.serverText === kt || tt.serverText === mt)) return "expected"
+    function dN(NN) {
+      if (NN instanceof uN.f) return "expected";
+      if (NN instanceof HN.s) return NN.networkLost ? "expected" : "unrecognised";
+      if (NN instanceof HN.b) {
+        if ("closed" === NN.stage && (0 === NN.code || (0, ON.d)(NN.code))) return "expected";
+        if ("roomError" === NN.stage && (NN.serverText === fN || NN.serverText === rN)) return "expected"
       }
-      return tt instanceof Gt.e || tt instanceof Gt.m ? null === (0, Ut.e)(tt.code).name ? "unrecognised" : "known" : (0, Lt.f)(tt) ? "expected" : tt instanceof Gt.x || tt instanceof et.e ? "known" : "unrecognised"
+      return NN instanceof HN.b || NN instanceof HN.l ? null === (0, KN.i)(NN.code).name ? "unrecognised" : "known" : (0, tN.f)(NN) ? "expected" : NN instanceof HN.v || NN instanceof FN.e ? "known" : "unrecognised"
     }
 
-    function Ot(tt) {
-      return tt instanceof bt.i ? "timedOut" : "expected" !== Tt(tt) || (0, Lt.f)(tt) || tt instanceof Gt.e && 1001 === tt.code ? void 0 : "failed"
+    function LN(NN) {
+      return NN instanceof uN.f ? "timedOut" : "expected" !== dN(NN) || (0, tN.f)(NN) || NN instanceof HN.b && 1001 === NN.code ? void 0 : "failed"
     }
 
-    function rt(tt) {
-      return tt instanceof Gt.e && "attach" !== tt.stage ? (0, At.c)(tt, "closed" !== tt.stage || tt.socketOpened ? "socket" : "socket_unopened") : tt instanceof Gt.t ? {
+    function BN(NN) {
+      return NN instanceof HN.b && "attach" !== NN.stage ? (0, VN.d)(NN, "closed" !== NN.stage || NN.socketOpened ? "socket" : "socket_unopened") : NN instanceof HN.s ? {
         at: "seat_lost",
-        code: tt.httpStatus
-      } : tt instanceof Gt.m || tt instanceof bt.i ? (0, At.c)(tt, tt instanceof bt.i ? tt.leg : "seat") : void 0
+        code: NN.httpStatus
+      } : NN instanceof HN.l || NN instanceof uN.f ? (0, VN.d)(NN, NN instanceof uN.f ? NN.leg : "seat") : void 0
     }
   },
-  40134: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => kt,
-      g: () => Tt,
-      j: () => mt
+  40119: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => fN,
+      e: () => dN,
+      i: () => rN
     });
-    var Lt = ht(39);
-    const Rt = "wasmJoinWarm",
-      At = 8,
-      bt = 64;
+    var tN = eN(40);
+    const ON = "wasmJoinWarm",
+      VN = 8,
+      uN = 64;
 
-    function Ut(tt) {
-      return "number" === typeof tt && Number.isInteger(tt) && tt >= 0 && tt <= 4294967295
+    function KN(NN) {
+      return "number" === typeof NN && Number.isInteger(NN) && NN >= 0 && NN <= 4294967295
     }
 
-    function Gt(tt) {
-      if ("object" !== typeof tt || null === tt) return !1;
+    function HN(NN) {
+      if ("object" !== typeof NN || null === NN) return !1;
       const {
-        game: pt,
-        codes: ht
-      } = tt;
-      return "string" === typeof pt && "" !== pt && Array.isArray(ht) && ht.every(Ut)
+        game: nN,
+        codes: eN
+      } = NN;
+      return "string" === typeof nN && "" !== nN && Array.isArray(eN) && eN.every(KN)
     }
 
-    function et(tt) {
-      const pt = tt.getItem(Rt);
-      return Array.isArray(pt) ? pt.filter(Gt).slice(0, At) : []
+    function FN(NN) {
+      const nN = NN.getItem(ON);
+      return Array.isArray(nN) ? nN.filter(HN).slice(0, VN) : []
     }
 
-    function kt(tt) {
-      var pt;
-      const ht = et(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.g),
-        Rt = null === tt ? ht[0] : ht.find((pt => pt.game === tt));
-      return Uint32Array.from(null !== (pt = null === Rt || void 0 === Rt ? void 0 : Rt.codes.slice(0, bt)) && void 0 !== pt ? pt : [])
+    function fN(NN) {
+      var nN;
+      const eN = FN(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.h),
+        ON = null === NN ? eN[0] : eN.find((nN => nN.game === NN));
+      return Uint32Array.from(null !== (nN = null === ON || void 0 === ON ? void 0 : ON.codes.slice(0, uN)) && void 0 !== nN ? nN : [])
     }
 
-    function mt() {
-      var tt, pt;
-      return null !== (tt = null === (pt = et(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Lt.g)[0]) || void 0 === pt ? void 0 : pt.game) && void 0 !== tt ? tt : null
+    function rN() {
+      var NN, nN;
+      return null !== (NN = null === (nN = FN(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : tN.h)[0]) || void 0 === nN ? void 0 : nN.game) && void 0 !== NN ? NN : null
     }
 
-    function Tt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt.g;
-      const Gt = Array.from(pt).filter(Ut).slice(0, bt);
-      if ("" === tt || 0 === Gt.length) return;
-      const kt = et(ht).filter((pt => pt.game !== tt));
-      ht.setItem(Rt, [{
-        game: tt,
-        codes: Gt
-      }, ...kt].slice(0, At))
+    function dN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN.h;
+      const HN = Array.from(nN).filter(KN).slice(0, uN);
+      if ("" === NN || 0 === HN.length) return;
+      const fN = FN(eN).filter((nN => nN.game !== NN));
+      eN.setItem(ON, [{
+        game: NN,
+        codes: HN
+      }, ...fN].slice(0, VN))
     }
   },
-  40148: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt,
-      i: () => et,
-      m: () => Ot,
-      q: () => mt
+  40136: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => HN,
+      h: () => FN,
+      l: () => LN,
+      m: () => rN
     });
-    var Lt = ht(3050),
-      Rt = ht(7139),
-      At = ht(40156),
-      bt = ht(40161),
-      Ut = ht(39677);
-    const Gt = 395,
-      et = 2147483648,
-      kt = new Uint8Array(0);
-    class mt extends Error {
+    var tN = eN(3145),
+      ON = eN(7215),
+      VN = eN(40143),
+      uN = eN(40150),
+      KN = eN(39653);
+    const HN = 395,
+      FN = 2147483648,
+      fN = new Uint8Array(0);
+    class rN extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class Tt extends Error {
+    class dN extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class Ot {
-      constructor(tt, pt, ht) {
-        var Lt, Rt, bt, Ut;
-        let Gt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = tt, this.build = pt, this.onFailure = ht, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.km = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (Lt = Gt.fetchFile) && void 0 !== Lt ? Lt : tt => (0, At.g)(tt), this.onWritten = null !== (Rt = Gt.onWritten) && void 0 !== Rt ? Rt : null, this.onTaken = null !== (bt = Gt.onTaken) && void 0 !== bt ? bt : null, this.onPackFileFailed = null !== (Ut = Gt.onPackFileFailed) && void 0 !== Ut ? Ut : null, this.startupLeft = new Set(tt.startup);
-        for (const At of tt.startup) this.request(At)
+    class LN {
+      constructor(NN, nN, eN) {
+        var tN, ON, uN, KN;
+        let HN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = NN, this.build = nN, this.onFailure = eN, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.jr = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (tN = HN.fetchFile) && void 0 !== tN ? tN : NN => (0, VN.i)(NN), this.onWritten = null !== (ON = HN.onWritten) && void 0 !== ON ? ON : null, this.onTaken = null !== (uN = HN.onTaken) && void 0 !== uN ? uN : null, this.onPackFileFailed = null !== (KN = HN.onPackFileFailed) && void 0 !== KN ? KN : null, this.startupLeft = new Set(NN.startup);
+        for (const VN of NN.startup) this.request(VN)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2900,714 +2900,714 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(tt) {
-        return this.drawn.get(tt)
+      drawnUrl(NN) {
+        return this.drawn.get(NN)
       }
-      request(tt) {
-        const pt = this.pending.get(tt);
-        if (!0 === (null === pt || void 0 === pt ? void 0 : pt.ask)) return;
-        const ht = this.Mm(tt, !0);
-        ht.recheck = void 0 !== pt;
-        const Lt = this.drawn.get(tt);
-        if (void 0 !== Lt) return ht.held = !0, ht.recheck = !0, void this.fetch(tt, ht, Lt);
-        this.fetchWanted(tt, ht)
+      request(NN) {
+        const nN = this.pending.get(NN);
+        if (!0 === (null === nN || void 0 === nN ? void 0 : nN.ask)) return;
+        const eN = this.cr(NN, !0);
+        eN.recheck = void 0 !== nN;
+        const tN = this.drawn.get(NN);
+        if (void 0 !== tN) return eN.held = !0, eN.recheck = !0, void this.fetch(NN, eN, tN);
+        this.fetchWanted(NN, eN)
       }
       async refresh() {
-        const tt = ++this.refreshes,
-          pt = new Set;
-        for (const bt of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const tt of bt) 0 === (tt & At.f) && pt.add(tt);
-        const ht = [...pt];
-        let Lt;
+        const NN = ++this.refreshes,
+          nN = new Set;
+        for (const uN of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const NN of uN) 0 === (NN & VN.g) && nN.add(NN);
+        const eN = [...nN];
+        let tN;
         try {
-          Lt = await Promise.all(ht.map((tt => this.wanted(tt))))
+          tN = await Promise.all(eN.map((NN => this.wanted(NN))))
         } catch {
           return null
         }
-        if (tt !== this.refreshes) return null;
-        const Rt = {
+        if (NN !== this.refreshes) return null;
+        const ON = {
           resent: 0,
           refetched: 0,
-          delivered: ht.filter((tt => this.drawn.has(tt))).length
+          delivered: eN.filter((NN => this.drawn.has(NN))).length
         };
-        return ht.forEach(((tt, pt) => {
+        return eN.forEach(((NN, nN) => {
           const {
-            url: ht,
-            inPlaceOf: At
-          } = Lt[pt], bt = this.pending.get(tt);
-          if (void 0 !== bt) {
-            if (bt.held || void 0 === bt.url) return void(bt.recheck = !0);
-            if (bt.url === ht) return;
-            Rt.refetched++;
-            const pt = this.Mm(tt, bt.ask);
-            return pt.recheck = bt.recheck, void this.fetch(tt, pt, ht, At)
+            url: eN,
+            inPlaceOf: VN
+          } = tN[nN], uN = this.pending.get(NN);
+          if (void 0 !== uN) {
+            if (uN.held || void 0 === uN.url) return void(uN.recheck = !0);
+            if (uN.url === eN) return;
+            ON.refetched++;
+            const nN = this.cr(NN, uN.ask);
+            return nN.recheck = uN.recheck, void this.fetch(NN, nN, eN, VN)
           }
-          const Ut = this.written.get(tt);
-          void 0 === Ut ? this.drawn.get(tt) !== (null !== ht && void 0 !== ht ? ht : void 0) && (Rt.resent++, this.fetch(tt, this.Mm(tt, !1), ht, At)) : Ut.url !== (null !== ht && void 0 !== ht ? ht : "") && (Ut.attempt.recheck = !0)
-        })), Rt
+          const KN = this.written.get(NN);
+          void 0 === KN ? this.drawn.get(NN) !== (null !== eN && void 0 !== eN ? eN : void 0) && (ON.resent++, this.fetch(NN, this.cr(NN, !1), eN, VN)) : KN.url !== (null !== eN && void 0 !== eN ? eN : "") && (KN.attempt.recheck = !0)
+        })), ON
       }
-      taken(tt, pt) {
-        const ht = new Set,
-          Lt = new Set;
-        for (const Rt of Array.from(pt)) 0 === (Rt & et) ? ht.add(Rt) : Lt.add((Rt & ~et) >>> 0);
-        for (const [Rt, At] of this.written) At.seq > tt || (this.written.delete(Rt), ht.has(At.seq) ? this.refusedFile(Rt, At) : this.takenFile(Rt, At, !At.empty && !Lt.has(At.seq)))
+      taken(NN, nN) {
+        const eN = new Set,
+          tN = new Set;
+        for (const ON of Array.from(nN)) 0 === (ON & FN) ? eN.add(ON) : tN.add((ON & ~FN) >>> 0);
+        for (const [ON, VN] of this.written) VN.seq > NN || (this.written.delete(ON), eN.has(VN.seq) ? this.refusedFile(ON, VN) : this.takenFile(ON, VN, !VN.empty && !tN.has(VN.seq)))
       }
-      takenFile(tt, pt, ht) {
+      takenFile(NN, nN, eN) {
         const {
-          attempt: Lt
-        } = pt;
-        if (ht) {
-          var Rt;
-          this.drawn.set(tt, pt.url), this.undrawn.delete(tt), void 0 !== Lt.inPlaceOf ? this.refusedPack.set(tt, Lt.inPlaceOf) : Lt.held || this.refusedPack.delete(tt), null === (Rt = this.onTaken) || void 0 === Rt || Rt.call(this, tt, !0);
-          const ht = this.pending.get(tt);
-          if (!0 === (null === ht || void 0 === ht ? void 0 : ht.held) && ht.url !== pt.url) {
-            const ht = this.Mm(tt, !0);
-            ht.held = !0, ht.recheck = !0, this.fetch(tt, ht, pt.url)
+          attempt: tN
+        } = nN;
+        if (eN) {
+          var ON;
+          this.drawn.set(NN, nN.url), this.undrawn.delete(NN), void 0 !== tN.inPlaceOf ? this.refusedPack.set(NN, tN.inPlaceOf) : tN.held || this.refusedPack.delete(NN), null === (ON = this.onTaken) || void 0 === ON || ON.call(this, NN, !0);
+          const eN = this.pending.get(NN);
+          if (!0 === (null === eN || void 0 === eN ? void 0 : eN.held) && eN.url !== nN.url) {
+            const eN = this.cr(NN, !0);
+            eN.held = !0, eN.recheck = !0, this.fetch(NN, eN, nN.url)
           }
         } else {
-          var At;
-          this.drawn.has(tt) || this.undrawn.add(tt), null === (At = this.onTaken) || void 0 === At || At.call(this, tt, !1)
+          var VN;
+          this.drawn.has(NN) || this.undrawn.add(NN), null === (VN = this.onTaken) || void 0 === VN || VN.call(this, NN, !1)
         }
-        Lt.recheck && this.resendIfChanged(tt)
+        tN.recheck && this.resendIfChanged(NN)
       }
-      refusedFile(tt, pt) {
-        var ht, Lt;
-        if (null === (ht = this.onTaken) || void 0 === ht || ht.call(this, tt, !1), this.refusedPack.set(tt, pt.url), this.pending.has(tt)) return void(null === (Lt = this.onPackFileFailed) || void 0 === Lt || Lt.call(this, tt, rt(pt.url)));
-        const Rt = this.Mm(tt, pt.attempt.ask);
-        Rt.recheck = pt.attempt.recheck, this.afterRefusal(tt, Rt, pt.url)
+      refusedFile(NN, nN) {
+        var eN, tN;
+        if (null === (eN = this.onTaken) || void 0 === eN || eN.call(this, NN, !1), this.refusedPack.set(NN, nN.url), this.pending.has(NN)) return void(null === (tN = this.onPackFileFailed) || void 0 === tN || tN.call(this, NN, BN(nN.url)));
+        const ON = this.cr(NN, nN.attempt.ask);
+        ON.recheck = nN.attempt.recheck, this.afterRefusal(NN, ON, nN.url)
       }
-      async afterRefusal(tt, pt, ht) {
-        var Lt;
-        let Rt;
+      async afterRefusal(NN, nN, eN) {
+        var tN;
+        let ON;
         try {
-          Rt = await this.wanted(tt)
-        } catch (At) {
-          return void(this.pending.get(tt) === pt && this.giveUp(tt, pt, ht, At))
+          ON = await this.wanted(NN)
+        } catch (VN) {
+          return void(this.pending.get(NN) === nN && this.giveUp(NN, nN, eN, VN))
         }
-        this.pending.get(tt) === pt && (Rt.inPlaceOf !== ht ? pt.ask || (null !== (Lt = Rt.url) && void 0 !== Lt ? Lt : void 0) !== this.drawn.get(tt) ? this.fetch(tt, pt, Rt.url, Rt.inPlaceOf) : this.pending.delete(tt) : this.fallBack(tt, pt, ht, rt(ht)))
+        this.pending.get(NN) === nN && (ON.inPlaceOf !== eN ? nN.ask || (null !== (tN = ON.url) && void 0 !== tN ? tN : void 0) !== this.drawn.get(NN) ? this.fetch(NN, nN, ON.url, ON.inPlaceOf) : this.pending.delete(NN) : this.fallBack(NN, nN, eN, BN(eN)))
       }
-      Mm(tt, pt) {
-        const ht = {
+      cr(NN, nN) {
+        const eN = {
           url: void 0,
-          ask: pt,
+          ask: nN,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(tt, ht);
-        for (let Lt = this.ready.length - 1; Lt >= 0; Lt--) this.ready[Lt].file === tt && this.ready.splice(Lt, 1);
-        return ht
+        this.pending.set(NN, eN);
+        for (let tN = this.ready.length - 1; tN >= 0; tN--) this.ready[tN].file === NN && this.ready.splice(tN, 1);
+        return eN
       }
-      async wanted(tt) {
-        const pt = await this.files.url(tt);
-        return null !== pt && this.refusedPack.get(tt) === pt ? {
-          url: await this.files.shippedUrl(tt),
-          inPlaceOf: pt
+      async wanted(NN) {
+        const nN = await this.files.url(NN);
+        return null !== nN && this.refusedPack.get(NN) === nN ? {
+          url: await this.files.shippedUrl(NN),
+          inPlaceOf: nN
         } : {
-          url: pt,
+          url: nN,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(tt, pt) {
-        const ht = this.files.url(tt);
-        ht instanceof Promise ? ht.then((ht => {
-          this.fetchFound(tt, pt, ht)
-        }), (ht => {
-          this.pending.get(tt) === pt && this.giveUp(tt, pt, "", ht)
-        })) : this.fetchFound(tt, pt, ht)
+      fetchWanted(NN, nN) {
+        const eN = this.files.url(NN);
+        eN instanceof Promise ? eN.then((eN => {
+          this.fetchFound(NN, nN, eN)
+        }), (eN => {
+          this.pending.get(NN) === nN && this.giveUp(NN, nN, "", eN)
+        })) : this.fetchFound(NN, nN, eN)
       }
-      fetchFound(tt, pt, ht) {
-        null !== ht && this.refusedPack.get(tt) === ht ? Promise.resolve(this.files.shippedUrl(tt)).then((Lt => {
-          this.fetch(tt, pt, Lt, ht)
-        }), (Lt => {
-          this.pending.get(tt) === pt && this.giveUp(tt, pt, ht, Lt)
-        })) : this.fetch(tt, pt, ht)
+      fetchFound(NN, nN, eN) {
+        null !== eN && this.refusedPack.get(NN) === eN ? Promise.resolve(this.files.shippedUrl(NN)).then((tN => {
+          this.fetch(NN, nN, tN, eN)
+        }), (tN => {
+          this.pending.get(NN) === nN && this.giveUp(NN, nN, eN, tN)
+        })) : this.fetch(NN, nN, eN)
       }
-      fetch(tt, pt, ht, Lt) {
-        this.pending.get(tt) === pt && (pt.url = ht, pt.inPlaceOf = Lt, null !== ht ? this.load(tt, pt, ht) : this.buildFile(tt, pt, "", kt))
+      fetch(NN, nN, eN, tN) {
+        this.pending.get(NN) === nN && (nN.url = eN, nN.inPlaceOf = tN, null !== eN ? this.load(NN, nN, eN) : this.buildFile(NN, nN, "", fN))
       }
-      load(tt, pt, ht) {
-        const Lt = this.km.get(tt);
-        (null === Lt || void 0 === Lt ? void 0 : Lt.url) !== ht ? this.fetchFile(ht).then((Lt => {
-          var Rt, At;
-          this.pending.get(tt) === pt && (this.keptTotal += Lt.byteLength - (null !== (Rt = null === (At = this.km.get(tt)) || void 0 === At ? void 0 : At.glb.byteLength) && void 0 !== Rt ? Rt : 0), this.km.set(tt, {
-            url: ht,
-            glb: Lt
-          }), this.buildFile(tt, pt, ht, Lt))
-        }), (Lt => {
-          this.pending.get(tt) === pt && this.fallBack(tt, pt, ht, Lt)
-        })) : this.buildFile(tt, pt, ht, Lt.glb)
+      load(NN, nN, eN) {
+        const tN = this.jr.get(NN);
+        (null === tN || void 0 === tN ? void 0 : tN.url) !== eN ? this.fetchFile(eN).then((tN => {
+          var ON, VN;
+          this.pending.get(NN) === nN && (this.keptTotal += tN.byteLength - (null !== (ON = null === (VN = this.jr.get(NN)) || void 0 === VN ? void 0 : VN.glb.byteLength) && void 0 !== ON ? ON : 0), this.jr.set(NN, {
+            url: eN,
+            glb: tN
+          }), this.buildFile(NN, nN, eN, tN))
+        }), (tN => {
+          this.pending.get(NN) === nN && this.fallBack(NN, nN, eN, tN)
+        })) : this.buildFile(NN, nN, eN, tN.glb)
       }
-      buildFile(tt, pt, ht, Lt) {
-        let Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const bt = Lt.byteLength > 0 && (0, At.j)(ht) ? (tt | At.c) >>> 0 : tt;
-        this.queueRecord(tt, pt, ht, Lt, this.build(bt, Lt), Rt)
+      buildFile(NN, nN, eN, tN) {
+        let ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const uN = tN.byteLength > 0 && (0, VN.k)(eN) ? (NN | VN.e) >>> 0 : NN;
+        this.queueRecord(NN, nN, eN, tN, this.build(uN, tN), ON)
       }
-      queueRecord(tt, pt, ht, Lt, At, Ut) {
-        At.then((At => {
-          if (this.pending.get(tt) !== pt) return;
-          if (Rt.t + (0, Rt.oe)(At.byteLength) > Rt.Kc) return void this.ringRefused(tt, pt, ht, new mt(`${ft(ht)}'s record is ${At.byteLength-bt.e} bytes, past the cmd ring's ${Rt.Kc}`), Ut);
-          const Gt = {
-            file: tt,
-            url: ht,
-            payload: At,
-            glb: Lt,
-            attempt: pt
+      queueRecord(NN, nN, eN, tN, VN, KN) {
+        VN.then((VN => {
+          if (this.pending.get(NN) !== nN) return;
+          if (ON.p + (0, ON.He)(VN.byteLength) > ON.Pc) return void this.ringRefused(NN, nN, eN, new rN(`${jN(eN)}'s record is ${VN.byteLength-uN.c} bytes, past the cmd ring's ${ON.Pc}`), KN);
+          const HN = {
+            file: NN,
+            url: eN,
+            payload: VN,
+            glb: tN,
+            attempt: nN
           };
-          Ut ? this.ready.unshift(Gt) : this.ready.push(Gt)
+          KN ? this.ready.unshift(HN) : this.ready.push(HN)
         }))
       }
-      async fallBack(tt, pt, ht, Lt) {
-        var Rt;
-        let At = null,
-          bt = Lt;
+      async fallBack(NN, nN, eN, tN) {
+        var ON;
+        let VN = null,
+          uN = tN;
         try {
-          At = await this.files.shippedUrl(tt)
-        } catch (Ut) {
-          bt = Ut
+          VN = await this.files.shippedUrl(NN)
+        } catch (KN) {
+          uN = KN
         }
-        this.pending.get(tt) === pt && (null !== At && At !== ht ? (null === (Rt = this.onPackFileFailed) || void 0 === Rt || Rt.call(this, tt, Lt), pt.ask || this.drawn.get(tt) !== At ? (pt.url = At, pt.inPlaceOf = ht, this.load(tt, pt, At)) : this.pending.delete(tt)) : this.giveUp(tt, pt, ht, bt))
+        this.pending.get(NN) === nN && (null !== VN && VN !== eN ? (null === (ON = this.onPackFileFailed) || void 0 === ON || ON.call(this, NN, tN), nN.ask || this.drawn.get(NN) !== VN ? (nN.url = VN, nN.inPlaceOf = eN, this.load(NN, nN, VN)) : this.pending.delete(NN)) : this.giveUp(NN, nN, eN, uN))
       }
-      ringRefused(tt, pt, ht, Lt) {
-        let Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, At.j)(ht) ? this.fallBack(tt, pt, ht, Lt): this.giveUp(tt, pt, ht, Lt, Rt)
+      ringRefused(NN, nN, eN, tN) {
+        let ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, VN.k)(eN) ? this.fallBack(NN, nN, eN, tN): this.giveUp(NN, nN, eN, tN, ON)
       }
-      giveUp(tt, pt, ht, Rt) {
-        let At = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(NN, nN, eN, ON) {
+        let VN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
-          file: tt,
-          url: ft(ht),
-          error: Rt,
-          startup: this.startupLeft.has(tt)
-        }), pt.ask || !this.drawn.has(tt) ? (0, Lt.U)(Rt) ? this.queueRecord(tt, pt, ht, kt, Promise.resolve((0, bt.p)(tt, (0, Ut.i)(Rt))), At) : this.buildFile(tt, pt, ht, kt, At) : this.pending.delete(tt)
+          file: NN,
+          url: jN(eN),
+          error: ON,
+          startup: this.startupLeft.has(NN)
+        }), nN.ask || !this.drawn.has(NN) ? (0, tN.X)(ON) ? this.queueRecord(NN, nN, eN, fN, Promise.resolve((0, uN.i)(NN, (0, KN.o)(ON))), VN) : this.buildFile(NN, nN, eN, fN, VN) : this.pending.delete(NN)
       }
-      async resendIfChanged(tt) {
-        var pt;
-        if (0 !== (tt & At.f)) return;
-        let ht;
+      async resendIfChanged(NN) {
+        var nN;
+        if (0 !== (NN & VN.g)) return;
+        let eN;
         try {
-          ht = await this.wanted(tt)
+          eN = await this.wanted(NN)
         } catch {
           return
-        }(null !== (pt = ht.url) && void 0 !== pt ? pt : void 0) === this.drawn.get(tt) || this.pending.has(tt) || this.written.has(tt) || this.fetch(tt, this.Mm(tt, !1), ht.url, ht.inPlaceOf)
+        }(null !== (nN = eN.url) && void 0 !== nN ? nN : void 0) === this.drawn.get(NN) || this.pending.has(NN) || this.written.has(NN) || this.fetch(NN, this.cr(NN, !1), eN.url, eN.inPlaceOf)
       }
-      drain(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === tt) return;
-        let ht = 0,
-          Lt = 0;
-        for (; Lt < this.ready.length && ht < 262144;) {
-          const Ut = this.ready[Lt];
-          if (this.written.has(Ut.file)) {
-            Lt++;
+      drain(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === NN) return;
+        let eN = 0,
+          tN = 0;
+        for (; tN < this.ready.length && eN < 262144;) {
+          const KN = this.ready[tN];
+          if (this.written.has(KN.file)) {
+            tN++;
             continue
           }
-          const kt = this.nextSeq;
-          new DataView(Ut.payload.buffer, Ut.payload.byteOffset, Ut.payload.byteLength).setUint32(bt.i, kt, !0);
-          const Tt = Ut.attempt.held && Ut.glb.byteLength > 0 && this.drawn.get(Ut.file) === Ut.url;
-          if (tt(Gt, Tt ? 1 : 0, Ut.payload)) {
-            if (this.nextSeq = kt >= et - 1 ? 1 : kt + 1, this.ready.splice(Lt, 1), ht += Ut.payload.byteLength, this.pending.delete(Ut.file), this.startupLeft.delete(Ut.file), this.written.set(Ut.file, {
-                seq: kt,
-                url: Ut.url,
-                empty: 0 === Ut.glb.byteLength,
-                attempt: Ut.attempt
-              }), Ut.glb.byteLength > 0) try {
-              var Rt;
-              null === (Rt = this.onWritten) || void 0 === Rt || Rt.call(this, Ut.file, Ut.glb)
-            } catch (At) {
-              console.warn("ModelFeed: reading the file's images failed", At)
+          const fN = this.nextSeq;
+          new DataView(KN.payload.buffer, KN.payload.byteOffset, KN.payload.byteLength).setUint32(uN.e, fN, !0);
+          const dN = KN.attempt.held && KN.glb.byteLength > 0 && this.drawn.get(KN.file) === KN.url;
+          if (NN(HN, dN ? 1 : 0, KN.payload)) {
+            if (this.nextSeq = fN >= FN - 1 ? 1 : fN + 1, this.ready.splice(tN, 1), eN += KN.payload.byteLength, this.pending.delete(KN.file), this.startupLeft.delete(KN.file), this.written.set(KN.file, {
+                seq: fN,
+                url: KN.url,
+                empty: 0 === KN.glb.byteLength,
+                attempt: KN.attempt
+              }), KN.glb.byteLength > 0) try {
+              var ON;
+              null === (ON = this.onWritten) || void 0 === ON || ON.call(this, KN.file, KN.glb)
+            } catch (VN) {
+              console.warn("ModelFeed: reading the file's images failed", VN)
             }
           } else {
-            if (null === pt || 0 === Ut.glb.byteLength || pt(Ut.payload.byteLength)) return;
-            this.ready.splice(Lt, 1);
-            const tt = new mt(`${ft(Ut.url)}'s record is ${Ut.payload.byteLength-bt.e} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(Ut.file, Ut.attempt, Ut.url, tt, !0)
+            if (null === nN || 0 === KN.glb.byteLength || nN(KN.payload.byteLength)) return;
+            this.ready.splice(tN, 1);
+            const NN = new rN(`${jN(KN.url)}'s record is ${KN.payload.byteLength-uN.c} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(KN.file, KN.attempt, KN.url, NN, !0)
           }
         }
       }
     }
 
-    function rt(tt) {
-      return new Tt(`presentation refused ${ft(tt)}`)
+    function BN(NN) {
+      return new dN(`presentation refused ${jN(NN)}`)
     }
 
-    function ft(tt) {
-      return tt.startsWith("data:") ? `${tt.slice(0,Math.min(Math.max(tt.indexOf(","),5),64))},...` : tt
+    function jN(NN) {
+      return NN.startsWith("data:") ? `${NN.slice(0,Math.min(Math.max(NN.indexOf(","),5),64))},...` : NN
     }
   },
-  40156: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt,
-      f: () => At,
-      g: () => kt,
-      j: () => Ut,
-      n: () => et,
-      r: () => Gt
+  40143: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => uN,
+      g: () => VN,
+      i: () => fN,
+      k: () => KN,
+      m: () => FN,
+      n: () => HN
     });
-    var Lt = ht(3050),
-      Rt = ht(5600);
-    const At = 2147483648,
-      bt = 1073741824;
+    var tN = eN(3145),
+      ON = eN(5676);
+    const VN = 2147483648,
+      uN = 1073741824;
 
-    function Ut(tt) {
-      return tt.startsWith("data:")
+    function KN(NN) {
+      return NN.startsWith("data:")
     }
 
-    function Gt(tt) {
+    function HN(NN) {
       let {
-        onTableFailed: pt,
-        packUrl: ht
+        onTableFailed: nN,
+        packUrl: eN
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Lt = et();
-      Lt.catch((tt => {
-        null === pt || void 0 === pt || pt(tt)
+      const tN = FN();
+      tN.catch((NN => {
+        null === nN || void 0 === nN || nN(NN)
       }));
-      const Rt = async pt => (await Lt).fileUrl((pt & ~At) >>> 0, tt);
+      const ON = async nN => (await tN).fileUrl((nN & ~VN) >>> 0, NN);
       return {
         startup: [],
-        url: async tt => {
-          if (ht && 0 === (tt & At)) {
-            const pt = await Lt,
-              Rt = pt.filePackName(tt),
-              At = null === Rt || "lifeform" === pt.fileSource(tt) ? null : ht(Rt);
-            if (null !== At) return At
+        url: async NN => {
+          if (eN && 0 === (NN & VN)) {
+            const nN = await tN,
+              ON = nN.filePackName(NN),
+              VN = null === ON || "lifeform" === nN.fileSource(NN) ? null : eN(ON);
+            if (null !== VN) return VN
           }
-          return Rt(tt)
+          return ON(NN)
         },
-        shippedUrl: Rt
+        shippedUrl: ON
       }
     }
 
-    function et() {
-      return ht.e(55).then((() => ht(46676)))
+    function FN() {
+      return eN.e(55).then((() => eN(46601)))
     }
-    async function kt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return tt.startsWith("data:") ? (0, Rt.e)(tt.slice(tt.indexOf(",") + 1), pt) : (0, Lt.J)(tt, {
-        spare: pt
+    async function fN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return NN.startsWith("data:") ? (0, ON.b)(NN.slice(NN.indexOf(",") + 1), nN) : (0, tN.L)(NN, {
+        spare: nN
       })
     }
   },
-  40161: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt,
-      i: () => et,
-      l: () => rt,
-      p: () => Tt,
-      t: () => mt,
-      x: () => Ot
+  40150: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => HN,
+      e: () => FN,
+      g: () => BN,
+      i: () => dN,
+      l: () => rN,
+      m: () => LN
     });
-    const Lt = 826427981,
-      Rt = 1,
-      At = 2,
-      bt = 44,
-      Ut = 58,
-      Gt = 8,
-      et = 4;
+    const tN = 826427981,
+      ON = 1,
+      VN = 2,
+      uN = 44,
+      KN = 58,
+      HN = 8,
+      FN = 4;
 
-    function kt(tt, pt, ht) {
-      const Rt = (new TextEncoder).encode(ht),
-        At = Gt + 4 * (pt.length + 2),
-        bt = new Uint8Array(At + (Rt.byteLength + 3 & -4)),
-        Ut = new DataView(bt.buffer);
-      return Ut.setUint32(0, tt, !0), Ut.setUint32(Gt, Lt, !0), pt.forEach(((tt, pt) => {
-        Ut.setUint32(Gt + 4 * (pt + 1), tt, !0)
-      })), Ut.setUint32(At - 4, Rt.byteLength, !0), bt.set(Rt, At), bt
+    function fN(NN, nN, eN) {
+      const ON = (new TextEncoder).encode(eN),
+        VN = HN + 4 * (nN.length + 2),
+        uN = new Uint8Array(VN + (ON.byteLength + 3 & -4)),
+        KN = new DataView(uN.buffer);
+      return KN.setUint32(0, NN, !0), KN.setUint32(HN, tN, !0), nN.forEach(((NN, nN) => {
+        KN.setUint32(HN + 4 * (nN + 1), NN, !0)
+      })), KN.setUint32(VN - 4, ON.byteLength, !0), uN.set(ON, VN), uN
     }
 
-    function mt(tt, pt) {
-      return kt(tt, [At], pt)
+    function rN(NN, nN) {
+      return fN(NN, [VN], nN)
     }
 
-    function Tt(tt, pt) {
-      return kt(tt, [Rt, Ut], pt)
+    function dN(NN, nN) {
+      return fN(NN, [ON, KN], nN)
     }
 
-    function Ot(tt, pt) {
-      return kt(tt, [Rt, bt], pt)
+    function LN(NN, nN) {
+      return fN(NN, [ON, uN], nN)
     }
 
-    function rt(tt) {
-      const pt = Gt;
-      if (tt.byteLength < pt + 12) return !1;
-      const ht = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-      return ht.getUint32(pt, !0) === Lt && ht.getUint32(pt + 4, !0) === Rt && ht.getUint32(pt + 8, !0) === bt
+    function BN(NN) {
+      const nN = HN;
+      if (NN.byteLength < nN + 12) return !1;
+      const eN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
+      return eN.getUint32(nN, !0) === tN && eN.getUint32(nN + 4, !0) === ON && eN.getUint32(nN + 8, !0) === uN
     }
   },
-  39952: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      h: () => kt,
-      j: () => bt,
-      m: () => Gt
+  39941: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON,
+      g: () => fN,
+      h: () => uN,
+      l: () => HN
     });
-    var Lt = ht(39677);
-    class Rt extends Error {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${tt}: the module trapped${ht?" in an earlier call":""}: ${String(pt)}`, {
-          cause: pt
-        }), this.site = tt, this.trap = pt, this.earlier = ht, this.name = "ModuleTrapError", pt instanceof Error && void 0 !== pt.stack && (this.stack = `${this.name}: ${this.message}\n${pt.stack}`)
+    var tN = eN(39653);
+    class ON extends Error {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${NN}: the module trapped${eN?" in an earlier call":""}: ${String(nN)}`, {
+          cause: nN
+        }), this.site = NN, this.trap = nN, this.earlier = eN, this.name = "ModuleTrapError", nN instanceof Error && void 0 !== nN.stack && (this.stack = `${this.name}: ${this.message}\n${nN.stack}`)
       }
     }
-    const At = new WeakMap;
+    const VN = new WeakMap;
 
-    function bt(tt) {
-      return At.has(tt)
+    function uN(NN) {
+      return VN.has(NN)
     }
 
-    function Ut(tt, pt) {
-      At.has(tt) || At.set(tt, pt)
+    function KN(NN, nN) {
+      VN.has(NN) || VN.set(NN, nN)
     }
 
-    function Gt(tt, pt) {
-      return !!(0, Lt.f)(pt) && (Ut(tt, pt), !0)
+    function HN(NN, nN) {
+      return !!(0, tN.k)(nN) && (KN(NN, nN), !0)
     }
-    const et = [
-      ["error", tt => tt.error],
-      ["unhandledrejection", tt => tt.reason]
+    const FN = [
+      ["error", NN => NN.error],
+      ["unhandledrejection", NN => NN.reason]
     ];
 
-    function kt(tt, pt, ht) {
-      let bt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return At.has(tt) ? Promise.reject(new Rt(pt, At.get(tt), !0)) : new Promise(((At, Gt) => {
-        const kt = ht => {
-            Ut(tt, ht), Ot(), Gt(new Rt(pt, ht))
+    function fN(NN, nN, eN) {
+      let uN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return VN.has(NN) ? Promise.reject(new ON(nN, VN.get(NN), !0)) : new Promise(((VN, HN) => {
+        const fN = eN => {
+            KN(NN, eN), LN(), HN(new ON(nN, eN))
           },
-          mt = tt => {
-            tt instanceof WebAssembly.RuntimeError ? kt(tt) : (Ot(), Gt(tt))
+          rN = NN => {
+            NN instanceof WebAssembly.RuntimeError ? fN(NN) : (LN(), HN(NN))
           },
-          Tt = et.map((tt => {
-            let [pt, ht] = tt;
-            return [pt, tt => {
-              const pt = ht(tt);
-              (0, Lt.f)(pt) && kt(pt)
+          dN = FN.map((NN => {
+            let [nN, eN] = NN;
+            return [nN, NN => {
+              const nN = eN(NN);
+              (0, tN.k)(nN) && fN(nN)
             }]
           })),
-          Ot = () => {
-            for (const [tt, pt] of Tt) null === bt || void 0 === bt || bt.removeEventListener(tt, pt)
+          LN = () => {
+            for (const [NN, nN] of dN) null === uN || void 0 === uN || uN.removeEventListener(NN, nN)
           };
-        for (const [tt, pt] of Tt) null === bt || void 0 === bt || bt.addEventListener(tt, pt);
-        let rt;
+        for (const [NN, nN] of dN) null === uN || void 0 === uN || uN.addEventListener(NN, nN);
+        let BN;
         try {
-          rt = ht()
-        } catch (ft) {
-          return void mt(ft)
+          BN = eN()
+        } catch (jN) {
+          return void rN(jN)
         }
-        rt.then((tt => {
-          Ot(), At(tt)
-        }), mt)
+        BN.then((NN => {
+          LN(), VN(NN)
+        }), rN)
       }))
     }
   },
-  39934: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Zt,
-      h: () => Ft,
-      j: () => pp,
-      n: () => St,
-      o: () => gt,
-      q: () => vt,
-      r: () => ut,
-      s: () => wt,
-      t: () => Ht,
-      v: () => Up,
-      y: () => bp,
-      A: () => Et,
-      C: () => yt,
-      F: () => ct,
-      H: () => Gp,
-      I: () => zt,
-      M: () => hp,
-      Q: () => Jt,
-      U: () => Vt,
-      W: () => ep
+  39922: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => kN,
+      e: () => vN,
+      g: () => Nn,
+      j: () => zN,
+      k: () => pN,
+      l: () => SN,
+      o: () => MN,
+      q: () => lN,
+      t: () => aN,
+      v: () => un,
+      y: () => Vn,
+      A: () => WN,
+      B: () => UN,
+      F: () => EN,
+      G: () => Kn,
+      I: () => mN,
+      J: () => nn,
+      L: () => qN,
+      M: () => PN,
+      O: () => Hn
     });
-    var Lt = ht(131),
-      Rt = ht(22),
-      At = ht(5979),
-      bt = ht(776),
-      Ut = ht(1081),
-      Gt = ht(986),
-      et = ht(39),
-      kt = ht(1051),
-      mt = ht(969),
-      Tt = ht(39943),
-      Ot = ht(39962),
-      rt = ht(39987),
-      ft = ht(39968),
-      Kt = ht(914),
-      it = ht(97),
-      qt = ht(40011);
-    const ot = 1,
-      It = new Set(["intel_gen7_8", "intel_gen9"]),
-      Qt = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
-      Yt = It;
+    var tN = eN(145),
+      ON = eN(21),
+      VN = eN(6082),
+      uN = eN(812),
+      KN = eN(1131),
+      HN = eN(1017),
+      FN = eN(40),
+      fN = eN(1091),
+      rN = eN(997),
+      dN = eN(39927),
+      LN = eN(39953),
+      BN = eN(39967),
+      jN = eN(39959),
+      TN = eN(935),
+      hN = eN(125),
+      RN = eN(39998);
+    const XN = 1,
+      YN = new Set(["intel_gen7_8", "intel_gen9"]),
+      gN = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      JN = YN;
 
-    function Bt(tt) {
-      return function(tt, pt, ht, Lt) {
-        if ("webgl" !== tt || "windows" !== pt) return;
-        const Rt = Lt();
-        return null !== Rt && (It.has(Rt) || Qt.has(Rt) && "capped" === ht) ? ot : void 0
-      }(tt.backend, (0, it.pageOperatingSystem)(), Kt.c.khr_warm_links_v1, (() => (0, qt.e)(tt)))
+    function iN(NN) {
+      return function(NN, nN, eN, tN) {
+        if ("webgl" !== NN || "windows" !== nN) return;
+        const ON = tN();
+        return null !== ON && (YN.has(ON) || gN.has(ON) && "capped" === eN) ? XN : void 0
+      }(NN.backend, (0, hN.pageOperatingSystem)(), TN.c.khr_warm_links_v1, (() => (0, RN.c)(NN)))
     }
 
-    function Dt(tt) {
-      return function(tt, pt, ht) {
-        if ("android" === pt) return !1;
-        if ("webgl" !== tt || "windows" !== pt) return;
-        const Lt = ht();
-        return (null === Lt || !Yt.has(Lt)) && void 0
-      }(tt.backend, (0, it.pageOperatingSystem)(), (() => (0, qt.e)(tt)))
+    function wN(NN) {
+      return function(NN, nN, eN) {
+        if ("android" === nN) return !1;
+        if ("webgl" !== NN || "windows" !== nN) return;
+        const tN = eN();
+        return (null === tN || !JN.has(tN)) && void 0
+      }(NN.backend, (0, hN.pageOperatingSystem)(), (() => (0, RN.c)(NN)))
     }
-    var Mt = ht(40014),
-      Ct = (ht(40052), ht(40178)),
-      jt = ht(40036),
-      lt = ht(39977);
-    const Xt = "wasmJoinBuild";
-    let st = null,
-      dt = null,
-      Wt = null;
+    var ZN = eN(40003),
+      bN = (eN(40041), eN(40174)),
+      GN = eN(40021),
+      sN = eN(39961);
+    const cN = "wasmJoinBuild";
+    let oN = null,
+      yN = null,
+      CN = null;
 
-    function ut(tt) {
-      Wt = tt
+    function MN(NN) {
+      CN = NN
     }
-    let Pt = !1;
+    let DN = !1;
 
-    function gt() {
-      Pt = !0
-    }
-
-    function Ft() {
-      return Pt
-    }
-    let nt = !1;
-
-    function vt() {
-      nt = !0
+    function pN() {
+      DN = !0
     }
 
-    function Zt() {
-      return nt
+    function vN() {
+      return DN
+    }
+    let IN = !1;
+
+    function SN() {
+      IN = !0
     }
 
-    function yt() {
-      return Wt
-    }
-    let Nt = null;
-
-    function wt(tt) {
-      Nt = tt, (0, Gt.e)(tt), kt.c.noteOpened()
-    }
-    const xt = "wasmClientRenderLost";
-
-    function Ht() {
-      et.h.setItem(xt, !0)
+    function kN() {
+      return IN
     }
 
-    function Vt() {
-      return !0 === et.h.getItem(xt)
+    function UN() {
+      return CN
+    }
+    let QN = null;
+
+    function lN(NN) {
+      QN = NN, (0, HN.e)(NN), fN.e.noteOpened()
+    }
+    const xN = "wasmClientRenderLost";
+
+    function aN() {
+      FN.i.setItem(xN, !0)
     }
 
-    function ct() {
-      return Nt
+    function PN() {
+      return !0 === FN.i.getItem(xN)
     }
 
-    function zt() {
-      if (null === st) {
-        et.g.removeItem("wasmLastPick"), et.g.removeItem("wasmGuessVerdict");
+    function EN() {
+      return QN
+    }
+
+    function mN() {
+      if (null === oN) {
+        FN.h.removeItem("wasmLastPick"), FN.h.removeItem("wasmGuessVerdict");
         try {
           localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
-        } catch {}(0, Gt.i)(), st = (0, mt.j)().then((() => (0, Tt.B)(Mt.d))).then((tt => (kt.c.notePick(tt), null === tt || (0, Tt.m)(tt) || (dt = Ct.d[tt.backend], Rt.b.followGameGpu("webgpu" === tt.backend ? tt.adapter : null), "webgpu" === tt.backend && (0, jt.e)()), tt)))
+        } catch {}(0, HN.m)(), oN = (0, rN.o)().then((() => (0, dN.D)(ZN.g))).then((NN => (fN.e.notePick(NN), null === NN || (0, dN.l)(NN) || (yN = bN.e[NN.backend], ON.d.followGameGpu("webgpu" === NN.backend ? NN.adapter : null), "webgpu" === NN.backend && (0, GN.d)()), NN)))
       }
-      return st
+      return oN
     }
 
-    function Et() {
-      return dt
+    function WN() {
+      return yN
     }
 
-    function St(tt) {
-      return tt ? tt.load() : Promise.resolve().then((function() {
-        var tt = new Error("Cannot find module '@bloxd/wasm/client'");
-        throw tt.code = "MODULE_NOT_FOUND", tt
-      })).then((tt => tt.bloxdWasmClient))
+    function zN(NN) {
+      return NN ? NN.load() : Promise.resolve().then((function() {
+        var NN = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw NN.code = "MODULE_NOT_FOUND", NN
+      })).then((NN => NN.bloxdWasmClient))
     }
 
-    function Jt(tt) {
-      et.g.setItem(Xt, tt)
+    function qN(NN) {
+      FN.h.setItem(cN, NN)
     }
 
-    function tp(tt, pt) {
-      const ht = et.g.getItem(Xt);
-      return null === ht ? function(tt) {
-        if (void 0 !== (0, Lt.b)(tt, "webgpu") && (0, Tt.z)()) return "webgpu";
-        return !1 === (0, bt.r)() ? "webgl1" : "webgl"
-      }(tt) : "none" === ht ? null : "string" === typeof ht && void 0 !== (0, Lt.b)(tt, ht) ? ht : (pt && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(ht)}, is none of this client's: guessing WebGL2's`), "webgl")
+    function AN(NN, nN) {
+      const eN = FN.h.getItem(cN);
+      return null === eN ? function(NN) {
+        if (void 0 !== (0, tN.c)(NN, "webgpu") && (0, dN.z)()) return "webgpu";
+        return !1 === (0, uN.p)() ? "webgl1" : "webgl"
+      }(NN) : "none" === eN ? null : "string" === typeof eN && void 0 !== (0, tN.c)(NN, eN) ? eN : (nN && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(eN)}, is none of this client's: guessing WebGL2's`), "webgl")
     }
-    async function pp() {
-      if (null === Mt.d) return St(null);
-      const tt = tp(Mt.d, !0);
-      return null === tt ? null : Mt.d[tt]()
+    async function Nn() {
+      if (null === ZN.g) return zN(null);
+      const NN = AN(ZN.g, !0);
+      return null === NN ? null : ZN.g[NN]()
     }
 
-    function hp() {
-      null === st && null !== Mt.d && "webgl" === tp(Mt.d, !1) && (0, lt.c)()
+    function nn() {
+      null === oN && null !== ZN.g && "webgl" === AN(ZN.g, !1) && (0, sN.e)()
     }
-    let Lp = null,
-      Rp = null,
-      Ap = null;
+    let en = null,
+      tn = null,
+      On = null;
 
-    function bp() {
-      return Lp ??= zt().then((async tt => {
-        const pt = null !== tt && !(0, Tt.m)(tt),
-          ht = pt ? Bt(tt) : void 0,
-          Lt = {
-            indirectHangs: pt && await (0, Tt.N)(tt, window.location.search),
-            storagePullBreaks: pt && (0, Tt._)(tt, window.location.search),
-            splitPassBreaks: pt && (0, Tt.X)(tt, window.location.search),
-            earlySky: pt && (0, Tt.K)(tt, window.location.search),
-            instancedTerrain: pt ? (0, Tt.R)(tt, window.location.search) : null,
-            cellLight: pt && await (0, At.e)("cellLight"),
-            framesAhead: (0, Tt.e)(window.location.search, pt ? tt : null),
-            webGpuRestores: !pt || (0, Tt.bb)(tt, (0, rt.c)()),
-            bufferCopiesCrash: pt && (0, Tt.H)(tt, window.location.search),
-            firstVertex: pt ? (0, Ot.g)(tt.backend, window.location.search) : void 0,
-            khrWarmLinks: ht,
-            khrWarmGate: (Rt = ht, function(tt, pt) {
-              return (void 0 === tt || "gate_off" !== pt) && void 0
-            }(Rt, Kt.c.khr_warm_gate_v1)),
-            underwaterTwins: pt ? Dt(tt) : void 0,
-            heldFrames: pt ? (0, ft.p)((0, ft.n)(tt.backend), (0, Tt.V)(tt, window.location.search) | (0, Tt.ab)(tt, window.location.search)) : void 0,
-            lifeformFold: pt ? (0, Tt.S)(tt, window.location.search) : null,
-            iosWebKit15: pt ? (0, Ut.d)() : void 0
+    function Vn() {
+      return en ??= mN().then((async NN => {
+        const nN = null !== NN && !(0, dN.l)(NN),
+          eN = nN ? iN(NN) : void 0,
+          tN = {
+            indirectHangs: nN && await (0, dN.M)(NN, window.location.search),
+            storagePullBreaks: nN && (0, dN.X)(NN, window.location.search),
+            splitPassBreaks: nN && (0, dN.V)(NN, window.location.search),
+            earlySky: nN && (0, dN.L)(NN, window.location.search),
+            instancedTerrain: nN ? (0, dN.Q)(NN, window.location.search) : null,
+            cellLight: nN && await (0, VN.i)("cellLight"),
+            framesAhead: (0, dN.f)(window.location.search, nN ? NN : null),
+            webGpuRestores: !nN || (0, dN.$)(NN, (0, BN.e)()),
+            bufferCopiesCrash: nN && (0, dN.H)(NN, window.location.search),
+            firstVertex: nN ? (0, LN.f)(NN.backend, window.location.search) : void 0,
+            khrWarmLinks: eN,
+            khrWarmGate: (ON = eN, function(NN, nN) {
+              return (void 0 === NN || "gate_off" !== nN) && void 0
+            }(ON, TN.c.khr_warm_gate_v1)),
+            underwaterTwins: nN ? wN(NN) : void 0,
+            heldFrames: nN ? (0, jN.u)((0, jN.r)(NN.backend), (0, dN.U)(NN, window.location.search) | (0, dN._)(NN, window.location.search)) : void 0,
+            lifeformFold: nN ? (0, dN.R)(NN, window.location.search) : null,
+            iosWebKit15: nN ? (0, KN.b)() : void 0
           };
-        var Rt;
-        return Rp = Lt.indirectHangs, Ap = !Lt.webGpuRestores, Lt
-      })), Lp
+        var ON;
+        return tn = tN.indirectHangs, On = !tN.webGpuRestores, tN
+      })), en
     }
 
-    function Up() {
-      return Rp
+    function un() {
+      return tn
     }
 
-    function Gp() {
-      return Ap
+    function Kn() {
+      return On
     }
-    async function ep() {
-      const tt = null === st ? null : await st;
-      return null !== tt && (0, Tt.m)(tt) && (st = null, Lp = null, Rp = null, Ap = null), zt()
+    async function Hn() {
+      const NN = null === oN ? null : await oN;
+      return null !== NN && (0, dN.l)(NN) && (oN = null, en = null, tn = null, On = null), mN()
     }
   },
-  39962: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Ut,
-      g: () => At
+  39953: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => KN,
+      f: () => VN
     });
-    var Lt = ht(900);
-    const Rt = "provokingVertex";
+    var tN = eN(921);
+    const ON = "provokingVertex";
 
-    function At(tt, pt) {
-      if ("webgl" !== tt) return;
-      const ht = new URLSearchParams(pt).get(Rt);
-      return "first" === ht || "last" !== ht && null
+    function VN(NN, nN) {
+      if ("webgl" !== NN) return;
+      const eN = new URLSearchParams(nN).get(ON);
+      return "first" === eN || "last" !== eN && null
     }
-    const bt = new WeakSet;
+    const uN = new WeakSet;
 
-    function Ut(tt, pt) {
-      var ht, Rt;
-      let At = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (ht = null === (Rt = globalThis.navigator) || void 0 === Rt ? void 0 : Rt.userAgent) && void 0 !== ht ? ht : "";
+    function KN(NN, nN) {
+      var eN, ON;
+      let VN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (eN = null === (ON = globalThis.navigator) || void 0 === ON ? void 0 : ON.userAgent) && void 0 !== eN ? eN : "";
       try {
-        !1 === pt || bt.has(tt) || (bt.add(tt), tt.addEventListener("webglcontextrestored", (() => {
-          Ut(tt, pt, At)
+        !1 === nN || uN.has(NN) || (uN.add(NN), NN.addEventListener("webglcontextrestored", (() => {
+          KN(NN, nN, VN)
         })));
-        const ht = tt.getContext("webgl2");
-        if (null === ht || ht.isContextLost()) return !1;
-        if (!(null !== pt && void 0 !== pt ? pt : function(tt, pt) {
-            var ht, Rt;
-            const At = tt.getExtension("WEBGL_debug_renderer_info");
-            if (null === At) return !1;
-            return function(tt, pt, ht) {
-              return ht.includes("Windows") && "adreno_6" === (0, Lt.j)(tt, pt)
-            }(String(null !== (ht = tt.getParameter(At.UNMASKED_VENDOR_WEBGL)) && void 0 !== ht ? ht : ""), String(null !== (Rt = tt.getParameter(At.UNMASKED_RENDERER_WEBGL)) && void 0 !== Rt ? Rt : ""), pt)
-          }(ht, At))) return !1;
-        const Rt = ht.getExtension("WEBGL_provoking_vertex");
-        return null !== Rt && (Rt.provokingVertexWEBGL(Rt.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
-      } catch (Gt) {
-        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", Gt), !1
+        const eN = NN.getContext("webgl2");
+        if (null === eN || eN.isContextLost()) return !1;
+        if (!(null !== nN && void 0 !== nN ? nN : function(NN, nN) {
+            var eN, ON;
+            const VN = NN.getExtension("WEBGL_debug_renderer_info");
+            if (null === VN) return !1;
+            return function(NN, nN, eN) {
+              return eN.includes("Windows") && "adreno_6" === (0, tN.n)(NN, nN)
+            }(String(null !== (eN = NN.getParameter(VN.UNMASKED_VENDOR_WEBGL)) && void 0 !== eN ? eN : ""), String(null !== (ON = NN.getParameter(VN.UNMASKED_RENDERER_WEBGL)) && void 0 !== ON ? ON : ""), nN)
+          }(eN, VN))) return !1;
+        const ON = eN.getExtension("WEBGL_provoking_vertex");
+        return null !== ON && (ON.provokingVertexWEBGL(ON.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (HN) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", HN), !1
       }
     }
   },
-  39979: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => et,
-      e: () => Ut,
-      f: () => kt,
-      h: () => bt
+  39963: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => FN,
+      f: () => KN,
+      g: () => fN,
+      j: () => uN
     });
-    var Lt = ht(991),
-      Rt = ht(1007);
-    let At;
+    var tN = eN(1024),
+      ON = eN(1038);
+    let VN;
 
-    function bt(tt) {
-      var pt;
-      const ht = At;
-      return At = void 0, null !== (pt = Gt(tt)) && void 0 !== pt ? pt : ht
+    function uN(NN) {
+      var nN;
+      const eN = VN;
+      return VN = void 0, null !== (nN = HN(NN)) && void 0 !== nN ? nN : eN
     }
 
-    function Ut(tt) {
+    function KN(NN) {
       try {
-        const pt = Gt(tt);
-        void 0 !== pt && (At = pt, (0, Rt.c)((0, Lt.o)(pt.reason, pt.message)))
-      } catch (pt) {
-        console.warn("Couldn't keep the WebGPU loss's cause", pt)
+        const nN = HN(NN);
+        void 0 !== nN && (VN = nN, (0, ON.h)((0, tN.p)(nN.reason, nN.message)))
+      } catch (nN) {
+        console.warn("Couldn't keep the WebGPU loss's cause", nN)
       }
     }
 
-    function Gt(tt) {
-      var pt;
-      const ht = null === tt || void 0 === tt || null === (pt = tt.qUt) || void 0 === pt ? void 0 : pt.call(tt),
-        Lt = null === tt || void 0 === tt ? void 0 : tt.iUt();
-      if (void 0 === Lt) return;
-      const Rt = new Error(Lt);
-      return void 0 !== ht && (Rt.reason = ht), Rt
+    function HN(NN) {
+      var nN;
+      const eN = null === NN || void 0 === NN || null === (nN = NN.uKN) || void 0 === nN ? void 0 : nN.call(NN),
+        tN = null === NN || void 0 === NN ? void 0 : NN.VKN();
+      if (void 0 === tN) return;
+      const ON = new Error(tN);
+      return void 0 !== eN && (ON.reason = eN), ON
     }
 
-    function et(tt) {
-      return tt instanceof Error ? tt : void 0
+    function FN(NN) {
+      return NN instanceof Error ? NN : void 0
     }
 
-    function kt(tt, pt) {
-      return "lost" !== tt && "frames_refused" !== tt ? {} : (0, Lt.o)("frames_refused" === tt ? tt : null === pt || void 0 === pt ? void 0 : pt.reason, null === pt || void 0 === pt ? void 0 : pt.message)
+    function fN(NN, nN) {
+      return "lost" !== NN && "frames_refused" !== NN ? {} : (0, tN.p)("frames_refused" === NN ? NN : null === nN || void 0 === nN ? void 0 : nN.reason, null === nN || void 0 === nN ? void 0 : nN.message)
     }
   },
-  40027: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Pt,
-      e: () => st,
-      i: () => Xt,
-      j: () => lt,
-      n: () => Ct,
-      o: () => It,
-      p: () => ot,
-      q: () => ut,
-      t: () => vt,
-      v: () => nt,
-      y: () => Zt
+  40017: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => DN,
+      g: () => oN,
+      i: () => cN,
+      j: () => sN,
+      k: () => bN,
+      n: () => YN,
+      o: () => XN,
+      q: () => MN,
+      r: () => SN,
+      s: () => IN,
+      w: () => kN
     });
-    var Lt = ht(7145),
-      Rt = ht(40036),
-      At = ht(37222);
-    const bt = 1,
-      Ut = 18,
-      Gt = 19,
-      et = 20,
-      kt = 21,
-      mt = 22,
-      Tt = 23,
-      Ot = 24,
-      rt = {
-        [bt]: "link",
+    var tN = eN(7217),
+      ON = eN(40021),
+      VN = eN(37240);
+    const uN = 1,
+      KN = 18,
+      HN = 19,
+      FN = 20,
+      fN = 21,
+      rN = 22,
+      dN = 23,
+      LN = 24,
+      BN = {
+        [uN]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -3621,41 +3621,41 @@ export const modules = {
         15: "draw no zero buffer",
         16: "draw feedback loop",
         17: "draw range past end",
-        [Ut]: "retry linked",
-        [Gt]: "fallback linked",
-        [et]: "fallback failed",
-        [kt]: "link stalled",
-        [mt]: "link left pending",
-        [Tt]: "moved to general",
-        [Ot]: "moved to unlit",
+        [KN]: "retry linked",
+        [HN]: "fallback linked",
+        [FN]: "fallback failed",
+        [fN]: "link stalled",
+        [rN]: "link left pending",
+        [dN]: "moved to general",
+        [LN]: "moved to unlit",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function ft(tt, pt, ht) {
-      return tt === Ut ? "program retry" : tt === bt ? "program link" : tt === kt ? "program link stall" : tt === mt ? "program link pending" : tt === Gt || tt === et || tt === Tt || tt === Ot ? `program ${pt} ${ht}` : "program"
+    function jN(NN, nN, eN) {
+      return NN === KN ? "program retry" : NN === uN ? "program link" : NN === fN ? "program link stall" : NN === rN ? "program link pending" : NN === HN || NN === FN || NN === dN || NN === LN ? `program ${nN} ${eN}` : "program"
     }
-    const Kt = 6,
-      it = 7,
-      qt = {
+    const TN = 6,
+      hN = 7,
+      RN = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [Kt]: "meshes pack retry recovered",
-        [it]: "meshes pack retry failed"
+        [TN]: "meshes pack retry recovered",
+        [hN]: "meshes pack retry failed"
       };
 
-    function ot(tt, pt) {
-      return tt !== Lt.m.RenderInternal ? null : pt === Kt ? "recovered" : pt === it ? "failed" : null
+    function XN(NN, nN) {
+      return NN !== tN.k.RenderInternal ? null : nN === TN ? "recovered" : nN === hN ? "failed" : null
     }
 
-    function It(tt) {
-      return "recovered" === tt ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function YN(NN) {
+      return "recovered" === NN ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const Qt = {
+    const gN = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -3668,22 +3668,22 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      Yt = {
+      JN = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      Bt = {
+      iN = {
         13: "underwater twins path",
         15: "underwater twins built"
       },
-      Dt = {
+      wN = {
         11: "none read after view",
         12: "some read after view"
       },
-      Mt = {
+      ZN = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -3691,32 +3691,32 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...Dt,
-        ...Bt,
+        ...wN,
+        ...iN,
         14: "underwater twins tripped"
       };
 
-    function Ct(tt, pt) {
-      return tt === Lt.m.RenderSerialLinks && void 0 !== Bt[pt]
+    function bN(NN, nN) {
+      return NN === tN.k.RenderSerialLinks && void 0 !== iN[nN]
     }
-    const jt = {
+    const GN = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function lt(tt, pt) {
-      return tt === Lt.m.RenderSerialLinks && void 0 !== Dt[pt]
+    function sN(NN, nN) {
+      return NN === tN.k.RenderSerialLinks && void 0 !== wN[nN]
     }
 
-    function Xt(tt, pt) {
-      return tt === Lt.m.RenderInternal && (pt >>> 8 & 255) === mt
+    function cN(NN, nN) {
+      return NN === tN.k.RenderInternal && (nN >>> 8 & 255) === rN
     }
 
-    function st(tt, pt) {
-      return tt === Lt.m.RenderSerialLinks && void 0 !== jt[15 & pt]
+    function oN(NN, nN) {
+      return NN === tN.k.RenderSerialLinks && void 0 !== GN[15 & nN]
     }
-    const dt = {
+    const yN = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3725,99 +3725,99 @@ export const modules = {
       37442: "context lost"
     };
 
-    function Wt(tt, pt) {
-      var ht;
-      return null !== (ht = tt[pt]) && void 0 !== ht ? ht : (0, At.d)(pt)
+    function CN(NN, nN) {
+      var eN;
+      return null !== (eN = NN[nN]) && void 0 !== eN ? eN : (0, VN.b)(nN)
     }
 
-    function ut() {
-      return (0, At.d)((0, Rt.c)())
+    function MN() {
+      return (0, VN.b)((0, ON.b)())
     }
 
-    function Pt(tt, pt) {
-      switch (tt) {
-        case Lt.m.RenderSceneRowNotDrawn:
+    function DN(NN, nN) {
+      switch (NN) {
+        case tN.k.RenderSceneRowNotDrawn:
           return {
-            words: ` ${Wt(Qt,pt)}`, instance: String(pt), group: String(tt)
+            words: ` ${CN(gN,nN)}`, instance: String(nN), group: String(NN)
           };
-        case Lt.m.RenderChunkMeshNotDrawn: {
-          const ht = 0 === (128 & pt) ? "" : " shortage",
-            Lt = pt >>> 8;
+        case tN.k.RenderChunkMeshNotDrawn: {
+          const eN = 0 === (128 & nN) ? "" : " shortage",
+            tN = nN >>> 8;
           return {
-            words: ` ${Wt(Yt,127&pt)}${ht}${0===Lt?"":` kind ${(0,At.d)(Lt)}`}`,
-            instance: String(pt),
-            group: String(tt)
+            words: ` ${CN(JN,127&nN)}${eN}${0===tN?"":` kind ${(0,VN.b)(tN)}`}`,
+            instance: String(nN),
+            group: String(NN)
           }
         }
-        case Lt.m.RenderInternal: {
-          const ht = Wt(qt, 255 & pt),
-            Lt = pt >>> 8 & 255;
-          if (0 === Lt) {
-            const Lt = ot(tt, pt);
-            return null !== Lt ? {
-              words: ` ${ht}`,
-              instance: String(pt),
+        case tN.k.RenderInternal: {
+          const eN = CN(RN, 255 & nN),
+            tN = nN >>> 8 & 255;
+          if (0 === tN) {
+            const tN = XN(NN, nN);
+            return null !== tN ? {
+              words: ` ${eN}`,
+              instance: String(nN),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: Lt
+                modelPackRetry: tN
               }
             } : {
-              words: ` ${ht}`,
-              instance: String(pt),
-              group: String(tt)
+              words: ` ${eN}`,
+              instance: String(nN),
+              group: String(NN)
             }
           }
-          const Rt = Wt(rt, Lt),
-            bt = pt >>> 16;
+          const ON = CN(BN, tN),
+            uN = nN >>> 16;
           return {
-            words: ` ${ht} ${Rt} program ${(0,At.d)(bt)}`,
-            instance: `${ht} ${Rt} ${bt}`,
-            group: ft(Lt, Rt, ht),
+            words: ` ${eN} ${ON} program ${(0,VN.b)(uN)}`,
+            instance: `${eN} ${ON} ${uN}`,
+            group: jN(tN, ON, eN),
             gpuDetails: {
-              programFailure: Rt,
-              program: String(bt)
+              programFailure: ON,
+              program: String(uN)
             }
           }
         }
-        case Lt.m.RenderSerialLinks: {
-          if (st(tt, pt)) {
-            const tt = function(tt) {
-              const pt = (pt, ht) => (0, At.d)(tt >>> pt & (1 << ht) - 1),
-                ht = tt >>> 30 & 1 ? " restored" : "";
-              return `link census ${jt[15&tt]} linked ${pt(22,8)} failed ${pt(4,6)} retried ${pt(10,6)} fallback ${pt(16,6)}${ht}`
-            }(pt);
+        case tN.k.RenderSerialLinks: {
+          if (oN(NN, nN)) {
+            const NN = function(NN) {
+              const nN = (nN, eN) => (0, VN.b)(NN >>> nN & (1 << eN) - 1),
+                eN = NN >>> 30 & 1 ? " restored" : "";
+              return `link census ${GN[15&NN]} linked ${nN(22,8)} failed ${nN(4,6)} retried ${nN(10,6)} fallback ${nN(16,6)}${eN}`
+            }(nN);
             return {
-              words: ` ${tt}`,
-              instance: String(15 & pt),
+              words: ` ${NN}`,
+              instance: String(15 & nN),
               group: "link census",
               gpuDetails: {
-                linkCensus: tt
+                linkCensus: NN
               }
             }
           }
-          const ht = Wt(Mt, pt);
+          const eN = CN(ZN, nN);
           return {
-            words: ` ${ht}`,
-            instance: String(pt),
-            group: String(tt),
+            words: ` ${eN}`,
+            instance: String(nN),
+            group: String(NN),
             gpuDetails: {
-              serialLinks: ht
+              serialLinks: eN
             }
           }
         }
-        case Lt.m.RenderGlErrorAfterRestore: {
-          const ht = Wt(dt, 65535 & pt),
-            Lt = pt >>> 16,
-            Rt = 65535 !== Lt;
+        case tN.k.RenderGlErrorAfterRestore: {
+          const eN = CN(yN, 65535 & nN),
+            tN = nN >>> 16,
+            ON = 65535 !== tN;
           return {
-            words: ` ${ht}${Rt?` program ${(0,At.d)(Lt)}`:""}`,
-            instance: String(pt),
-            group: String(tt),
-            gpuDetails: Rt ? {
-              glError: ht,
-              program: String(Lt)
+            words: ` ${eN}${ON?` program ${(0,VN.b)(tN)}`:""}`,
+            instance: String(nN),
+            group: String(NN),
+            gpuDetails: ON ? {
+              glError: eN,
+              program: String(tN)
             } : {
-              glError: ht
+              glError: eN
             }
           }
         }
@@ -3825,190 +3825,190 @@ export const modules = {
           return null
       }
     }
-    const gt = 2,
-      Ft = new Map;
+    const pN = 2,
+      vN = new Map;
 
-    function nt(tt) {
+    function IN(NN) {
       let {
-        group: pt,
-        instance: ht
-      } = tt, Lt = Ft.get(pt);
-      return void 0 === Lt && (Lt = [], Ft.set(pt, Lt)), !Lt.includes(ht) && (Lt.length >= gt || (Lt.push(ht), !1))
+        group: nN,
+        instance: eN
+      } = NN, tN = vN.get(nN);
+      return void 0 === tN && (tN = [], vN.set(nN, tN)), !tN.includes(eN) && (tN.length >= pN || (tN.push(eN), !1))
     }
 
-    function vt() {
-      return Ft.size > 0
+    function SN() {
+      return vN.size > 0
     }
 
-    function Zt() {
-      Ft.clear()
+    function kN() {
+      vN.clear()
     }
   },
-  40014: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      d: () => At
+  40003: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => uN,
+      g: () => VN
     });
-    var Lt = ht(40017);
-    const Rt = new WeakSet;
-    const At = {
+    var tN = eN(40010);
+    const ON = new WeakSet;
+    const VN = {
         webgpu: async () => (function() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
-          if (void 0 === tt || Rt.has(tt.prototype)) return;
-          Rt.add(tt.prototype);
-          const pt = tt.prototype.requestDevice;
-          tt.prototype.requestDevice = function(tt) {
-            var ht;
-            const Rt = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.requiredLimits) && void 0 !== ht ? ht : {},
-              At = Object.keys(Rt).filter((tt => !(tt in this.limits)));
-            if (0 === At.length) return pt.call(this, tt);
-            const bt = Object.fromEntries(Object.entries(Rt).filter((tt => {
-              let [pt] = tt;
-              return pt in this.limits
+          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === NN || ON.has(NN.prototype)) return;
+          ON.add(NN.prototype);
+          const nN = NN.prototype.requestDevice;
+          NN.prototype.requestDevice = function(NN) {
+            var eN;
+            const ON = null !== (eN = null === NN || void 0 === NN ? void 0 : NN.requiredLimits) && void 0 !== eN ? eN : {},
+              VN = Object.keys(ON).filter((NN => !(NN in this.limits)));
+            if (0 === VN.length) return nN.call(this, NN);
+            const uN = Object.fromEntries(Object.entries(ON).filter((NN => {
+              let [nN] = NN;
+              return nN in this.limits
             })));
-            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${At.join(", ")}`), (0, Lt.reportDroppedRequiredLimits)(At), pt.call(this, {
-              ...tt,
-              requiredLimits: bt
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${VN.join(", ")}`), (0, tN.reportDroppedRequiredLimits)(VN), nN.call(this, {
+              ...NN,
+              requiredLimits: uN
             })
           }
-        }(), (await ht.e(8).then((() => ht(46632)))).bloxdWasmWebgpu),
-        webgl: async () => (await ht.e(6).then((() => ht(46644)))).bloxdWasmWebgl,
-        webgl1: async () => (await ht.e(7).then((() => ht(46659)))).bloxdWasmWebgl1
+        }(), (await eN.e(8).then((() => eN(46559)))).bloxdWasmWebgpu),
+        webgl: async () => (await eN.e(6).then((() => eN(46571)))).bloxdWasmWebgl,
+        webgl1: async () => (await eN.e(7).then((() => eN(46578)))).bloxdWasmWebgl1
       },
-      bt = async () => (await ht.e(5).then((() => ht(46668)))).compileAnimationPackInWasm
+      uN = async () => (await eN.e(5).then((() => eN(46588)))).compileAnimationPackInWasm
   },
-  40011: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et
+  39998: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => FN
     });
-    var Lt = ht(900),
-      Rt = ht(97),
-      At = ht(776);
-    const bt = new Set(["android", "ios"]);
-    let Ut = null;
+    var tN = eN(921),
+      ON = eN(125),
+      VN = eN(812);
+    const uN = new Set(["android", "ios"]);
+    let KN = null;
 
-    function Gt() {
-      return Ut ??= function() {
-        let tt = null;
+    function HN() {
+      return KN ??= function() {
+        let NN = null;
         try {
-          var pt, ht, Rt;
-          const bt = document.createElement("canvas"),
-            Ut = {
-              powerPreference: At.b
+          var nN, eN, ON;
+          const uN = document.createElement("canvas"),
+            KN = {
+              powerPreference: VN.d
             };
-          if (tt = null !== (pt = bt.getContext("webgl2", Ut)) && void 0 !== pt ? pt : bt.getContext("webgl", Ut), !tt) return null;
-          const Gt = tt.getExtension("WEBGL_debug_renderer_info");
-          if (!Gt) return "unknown";
-          const et = String(null !== (ht = tt.getParameter(Gt.UNMASKED_RENDERER_WEBGL)) && void 0 !== ht ? ht : "");
-          return "" === et ? "unknown" : (0, Lt.j)(String(null !== (Rt = tt.getParameter(Gt.UNMASKED_VENDOR_WEBGL)) && void 0 !== Rt ? Rt : ""), et)
+          if (NN = null !== (nN = uN.getContext("webgl2", KN)) && void 0 !== nN ? nN : uN.getContext("webgl", KN), !NN) return null;
+          const HN = NN.getExtension("WEBGL_debug_renderer_info");
+          if (!HN) return "unknown";
+          const FN = String(null !== (eN = NN.getParameter(HN.UNMASKED_RENDERER_WEBGL)) && void 0 !== eN ? eN : "");
+          return "" === FN ? "unknown" : (0, tN.n)(String(null !== (ON = NN.getParameter(HN.UNMASKED_VENDOR_WEBGL)) && void 0 !== ON ? ON : ""), FN)
         } catch {
           return null
         } finally {
           try {
-            var bt, Ut;
-            null === (bt = tt) || void 0 === bt || null === (Ut = bt.getExtension("WEBGL_lose_context")) || void 0 === Ut || Ut.loseContext()
+            var uN, KN;
+            null === (uN = NN) || void 0 === uN || null === (KN = uN.getExtension("WEBGL_lose_context")) || void 0 === KN || KN.loseContext()
           } catch {}
         }
-      }(), Ut
+      }(), KN
     }
 
-    function et(tt) {
-      const pt = (0, Rt.pageOperatingSystem)();
-      return null === pt ? null : function(tt, pt, ht) {
-        const Rt = "software_adapter" === tt.reason ? null : tt.adapter,
-          At = null === Rt || "" === Rt.vendor ? null : (0, Lt.g)(Rt.vendor, Rt.architecture);
-        return null !== At && "other_intel" !== At ? At : bt.has(pt) ? null : ht()
-      }(tt, pt, Gt)
+    function FN(NN) {
+      const nN = (0, ON.pageOperatingSystem)();
+      return null === nN ? null : function(NN, nN, eN) {
+        const ON = "software_adapter" === NN.reason ? null : NN.adapter,
+          VN = null === ON || "" === ON.vendor ? null : (0, tN.k)(ON.vendor, ON.architecture);
+        return null !== VN && "other_intel" !== VN ? VN : uN.has(nN) ? null : eN()
+      }(NN, nN, HN)
     }
   },
-  40127: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Kt,
-      h: () => Qt
+  40116: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => TN,
+      g: () => gN
     });
-    var Lt = ht(9011),
-      Rt = ht(26),
-      At = ht(6073),
-      bt = ht(7145),
-      Ut = ht(40134),
-      Gt = ht(9002),
-      et = ht(40143);
+    var tN = eN(9126),
+      ON = eN(27),
+      VN = eN(6169),
+      uN = eN(7217),
+      KN = eN(40119),
+      HN = eN(9117),
+      FN = eN(40128);
 
-    function kt(tt, pt) {
-      const ht = (0, Gt.e)(pt.variants);
-      return tt.setShaderPack(ht.variantFlags, ht.hooks, ht.moduleCodes, (0, et.J)(pt.layers), et.p[pt.policy], pt.keepCircleShadows)
+    function fN(NN, nN) {
+      const eN = (0, HN.e)(nN.variants);
+      return NN.setShaderPack(eN.variantFlags, eN.hooks, eN.moduleCodes, (0, FN.F)(nN.layers), FN.o[nN.policy], nN.keepCircleShadows)
     }
-    const mt = 0,
-      Tt = 1,
-      Ot = 2,
-      rt = 4,
-      ft = "shaderPack:failedToCompile";
-    class Kt extends Error {
-      constructor(tt) {
-        super(`the shader pack can't run in this game: ${tt}`), this.messageKey = tt, this.name = "ShaderPackJoinError"
+    const rN = 0,
+      dN = 1,
+      LN = 2,
+      BN = 4,
+      jN = "shaderPack:failedToCompile";
+    class TN extends Error {
+      constructor(NN) {
+        super(`the shader pack can't run in this game: ${NN}`), this.messageKey = NN, this.name = "ShaderPackJoinError"
       }
     }
-    const it = "strict";
+    const hN = "strict";
 
-    function qt(tt) {
-      var pt;
-      return null !== (pt = tt.harnessPolicy) && void 0 !== pt ? pt : it
+    function RN(NN) {
+      var nN;
+      return null !== (nN = NN.harnessPolicy) && void 0 !== nN ? nN : hN
     }
-    class ot {
-      constructor(tt) {
-        this.deps = tt, this.pagePack = void 0, this.loaded = null, this.policy = it, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = tt.load().catch((pt => (tt.warn("the shader pack could not load: the game draws without it", pt), {
+    class XN {
+      constructor(NN) {
+        this.deps = NN, this.pagePack = void 0, this.loaded = null, this.policy = hN, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = NN.load().catch((nN => (NN.warn("the shader pack could not load: the game draws without it", nN), {
           status: "none"
-        }))).then((async tt => (this.loaded = tt, "active" === tt.status && (this.handOverToPreviews(tt.pack, qt(tt)), this.policy = await this.homePolicy(tt), this.handOver()), tt)))
+        }))).then((async NN => (this.loaded = NN, "active" === NN.status && (this.handOverToPreviews(NN.pack, RN(NN)), this.policy = await this.homePolicy(NN), this.handOver()), NN)))
       }
-      async join(tt) {
+      async join(NN) {
         this.leave();
-        const pt = this.game,
-          [ht, Rt] = await Promise.all([this.pagePack, this.policyOf(tt)]);
-        if (pt !== this.game || "none" === ht.status) return null;
-        const At = "active" === ht.status ? ht.pack.variants : ht.variants,
-          bt = (0, Lt.o)(At, Rt);
-        if (bt && "active" === ht.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (bt) {
-          const tt = this.cantRun(ht, Rt);
-          if (null !== tt) return tt
-        } else if ("blocked" === ht.status || null === this.deps.core) return null;
-        return this.policy = Rt, this.handOver(), bt && this.refused ? ft : (this.joined = !0, this.offInThisGame = !bt, null)
+        const nN = this.game,
+          [eN, ON] = await Promise.all([this.pagePack, this.policyOf(NN)]);
+        if (nN !== this.game || "none" === eN.status) return null;
+        const VN = "active" === eN.status ? eN.pack.variants : eN.variants,
+          uN = (0, tN.p)(VN, ON);
+        if (uN && "active" === eN.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (uN) {
+          const NN = this.cantRun(eN, ON);
+          if (null !== NN) return NN
+        } else if ("blocked" === eN.status || null === this.deps.core) return null;
+        return this.policy = ON, this.handOver(), uN && this.refused ? jN : (this.joined = !0, this.offInThisGame = !uN, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const tt = await this.pagePack;
-        if ("active" !== tt.status) return;
-        const pt = qt(tt);
-        pt !== this.policy && (this.policy = pt, this.handOver())
+        const NN = await this.pagePack;
+        if ("active" !== NN.status) return;
+        const nN = RN(NN);
+        nN !== this.policy && (this.policy = nN, this.handOver())
       }
-      async replay(tt) {
-        const pt = this.join(tt);
+      async replay(NN) {
+        const nN = this.join(NN);
         this.replayGame = this.game;
-        const ht = await pt;
-        null === ht ? this.playable() : this.deps.failInGame(ht, !1)
+        const eN = await nN;
+        null === eN ? this.playable() : this.deps.failInGame(eN, !1)
       }
-      cantRun(tt, pt) {
+      cantRun(NN, nN) {
         const {
-          core: ht,
-          noWebGpu: Lt
+          core: eN,
+          noWebGpu: tN
         } = this.deps;
-        if ("blocked" === tt.status) {
-          return "shaderPack:failedUnchecked" === tt.messageKey && null === ht && Lt.noAdapter ? Lt.messageKey : tt.messageKey
+        if ("blocked" === NN.status) {
+          return "shaderPack:failedUnchecked" === NN.messageKey && null === eN && tN.noAdapter ? tN.messageKey : NN.messageKey
         }
-        return this.refused || this.failedPolicies.has(pt) ? ft : null
+        return this.refused || this.failedPolicies.has(nN) ? jN : null
       }
       runsInJoinedGame() {
         return this.joined && !this.offInThisGame
       }
       reachInJoinedGame() {
-        var tt;
-        return this.runsInJoinedGame() && "active" === (null === (tt = this.loaded) || void 0 === tt ? void 0 : tt.status) ? function(tt, pt) {
-          const ht = tt.filter((tt => (0, Lt.o)([tt], pt))),
-            Rt = tt => ht.some((pt => pt[tt]));
+        var NN;
+        return this.runsInJoinedGame() && "active" === (null === (NN = this.loaded) || void 0 === NN ? void 0 : NN.status) ? function(NN, nN) {
+          const eN = NN.filter((NN => (0, tN.p)([NN], nN))),
+            ON = NN => eN.some((nN => nN[NN]));
           return {
-            sceneDepth: Rt("sceneDepth"),
-            sunShadow: Rt("sunShadow"),
-            airShadow: Rt("airShadow")
+            sceneDepth: ON("sceneDepth"),
+            sunShadow: ON("sunShadow"),
+            airShadow: ON("airShadow")
           }
         }(this.loaded.pack.variants, this.policy) : null
       }
@@ -4017,752 +4017,752 @@ export const modules = {
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(ft);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(jN);
           else {
-            null !== this.couldntRun ? this.notify(At.d, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [tt, pt] of this.fallbackPolicies) pt.has(this.policy) && this.notifyFallback(tt)
+            null !== this.couldntRun ? this.notify(VN.d, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [NN, nN] of this.fallbackPolicies) nN.has(this.policy) && this.notifyFallback(NN)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(tt) {
+      coreErrors(NN) {
         for (const {
-            code: pt,
-            detail: ht
+            code: nN,
+            detail: eN
           }
-          of tt) {
-          if (pt !== bt.m.RenderShaderPackNotRun) continue;
-          const tt = 255 & ht;
-          switch (tt) {
-            case mt:
+          of NN) {
+          if (nN !== uN.k.RenderShaderPackNotRun) continue;
+          const NN = 255 & eN;
+          switch (NN) {
+            case rN:
               this.refused = !0, this.failed();
               break;
-            case Tt:
+            case dN:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case Ot:
-            case rt: {
-              const pt = tt === rt ? "sky" : "model";
-              let ht = this.fallbackPolicies.get(pt);
-              ht || (ht = new Set, this.fallbackPolicies.set(pt, ht)), ht.add(this.policy), this.playing && this.notifyFallback(pt);
+            case LN:
+            case BN: {
+              const nN = NN === BN ? "sky" : "model";
+              let eN = this.fallbackPolicies.get(nN);
+              eN || (eN = new Set, this.fallbackPolicies.set(nN, eN)), eN.add(this.policy), this.playing && this.notifyFallback(nN);
               break
             }
           }
         }
       }
       failed() {
-        this.joined && !this.offInThisGame && (this.playing ? this.fail(ft) : this.failedWhileJoining = !0)
+        this.joined && !this.offInThisGame && (this.playing ? this.fail(jN) : this.failedWhileJoining = !0)
       }
-      fail(tt) {
-        const pt = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(tt, pt)
+      fail(NN) {
+        const nN = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(NN, nN)
       }
-      notifyFallback(tt) {
-        this.notified.has(tt) || (this.notified.add(tt), this.notify(At.i[tt].notice))
+      notifyFallback(NN) {
+        this.notified.has(NN) || (this.notified.add(NN), this.notify(VN.j[NN].notice))
       }
-      notify(tt, pt) {
-        const ht = this.game;
-        this.deps.notify(tt, (() => ht === this.game && this.joined), pt)
+      notify(NN, nN) {
+        const eN = this.game;
+        this.deps.notify(NN, (() => eN === this.game && this.joined), nN)
       }
       handOver() {
-        var tt;
+        var NN;
         const {
-          core: pt
+          core: nN
         } = this.deps;
-        null !== pt && "active" === (null === (tt = this.loaded) || void 0 === tt ? void 0 : tt.status) && (kt(pt, {
+        null !== nN && "active" === (null === (NN = this.loaded) || void 0 === NN ? void 0 : NN.status) && (fN(nN, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(tt, pt) {
+      handOverToPreviews(NN, nN) {
         const {
-          previews: ht
+          previews: eN
         } = this.deps;
-        null !== ht && kt(ht, {
-          ...tt,
-          policy: pt
+        null !== eN && fN(eN, {
+          ...NN,
+          policy: nN
         })
       }
-      homePolicy(tt) {
-        const pt = this.deps.likelyGame();
-        return null !== tt.harnessPolicy || null === pt ? Promise.resolve(qt(tt)) : this.policyOf(pt)
+      homePolicy(NN) {
+        const nN = this.deps.likelyGame();
+        return null !== NN.harnessPolicy || null === nN ? Promise.resolve(RN(NN)) : this.policyOf(nN)
       }
-      policyOf(tt) {
-        return this.deps.policyOf(tt).catch((tt => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", tt), it)))
+      policyOf(NN) {
+        return this.deps.policyOf(NN).catch((NN => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", NN), hN)))
       }
     }
-    const It = "wasmShaderPackNotice";
+    const YN = "wasmShaderPackNotice";
 
-    function Qt(tt, pt, Lt, bt) {
-      return Promise.resolve().then((() => ht(5224))).then((pt => {
+    function gN(NN, nN, tN, uN) {
+      return Promise.resolve().then((() => eN(5303))).then((nN => {
         let {
-          noteShaderPackPresetRenderer: ht
-        } = pt;
-        ht((() => Promise.resolve(null !== tt)))
-      })).catch((tt => {
-        bt("the shader pack preset test could not load", tt)
-      })), Rt.m.subscribe(It, (tt => {
+          noteShaderPackPresetRenderer: eN
+        } = nN;
+        eN((() => Promise.resolve(null !== NN)))
+      })).catch((NN => {
+        uN("the shader pack preset test could not load", NN)
+      })), ON.k.subscribe(YN, (NN => {
         let {
-          translationKey: pt,
-          stillCurrent: ht,
-          reasonKey: Lt
-        } = tt;
-        ht() && Rt.m.bm("chat", (0, At.j)(pt, Lt))
-      })), new ot({
-        load: Yt,
-        policyOf: Bt,
-        likelyGame: Ut.j,
-        core: tt,
-        previews: pt,
-        noWebGpu: Lt,
-        notify: (tt, pt, ht) => {
-          const Lt = {
-            translationKey: tt,
-            stillCurrent: pt,
-            reasonKey: ht
+          translationKey: nN,
+          stillCurrent: eN,
+          reasonKey: tN
+        } = NN;
+        eN() && ON.k.dr("chat", (0, VN.n)(nN, tN))
+      })), new XN({
+        load: JN,
+        policyOf: iN,
+        likelyGame: KN.i,
+        core: NN,
+        previews: nN,
+        noWebGpu: tN,
+        notify: (NN, nN, eN) => {
+          const tN = {
+            translationKey: NN,
+            stillCurrent: nN,
+            reasonKey: eN
           };
-          Rt.m.bm(It, Lt, !0)
+          ON.k.dr(YN, tN, !0)
         },
-        failInGame: (tt, pt) => {
-          pt && ht.e(294).then((() => ht(43588))).then((tt => {
+        failInGame: (NN, nN) => {
+          nN && eN.e(294).then((() => eN(43585))).then((NN => {
             let {
-              reportShaderPackFailedInGame: pt
-            } = tt;
-            pt()
-          })).catch((tt => {
-            bt("the shader pack's failure could not be reported", tt)
-          })), Rt.m.bm(At.h, tt)
+              reportShaderPackFailedInGame: nN
+            } = NN;
+            nN()
+          })).catch((NN => {
+            uN("the shader pack's failure could not be reported", NN)
+          })), ON.k.dr(VN.g, NN)
         },
-        warn: bt
+        warn: uN
       })
     }
-    async function Yt() {
+    async function JN() {
       const [{
-        shaderPackPage: tt,
-        harnessShaderPackMode: pt
+        shaderPackPage: NN,
+        harnessShaderPackMode: nN
       }, {
-        shaderPackTextures: Lt
-      }] = await Promise.all([Promise.resolve().then((() => ht(5186))), Promise.resolve().then((() => ht(5227)))]), Rt = await tt.load();
-      return "active" !== Rt.status ? Rt : {
+        shaderPackTextures: tN
+      }] = await Promise.all([Promise.resolve().then((() => eN(5279))), Promise.resolve().then((() => eN(5307)))]), ON = await NN.load();
+      return "active" !== ON.status ? ON : {
         status: "active",
         pack: {
-          variants: Rt.pack.variants,
-          layers: Lt().layers,
-          keepCircleShadows: Rt.pack.keepCircleShadows
+          variants: ON.pack.variants,
+          layers: tN().layers,
+          keepCircleShadows: ON.pack.keepCircleShadows
         },
-        harnessPolicy: pt()
+        harnessPolicy: nN()
       }
     }
-    async function Bt(tt) {
-      var pt;
+    async function iN(NN) {
+      var nN;
       const [{
-        shaderPackPage: Lt,
-        harnessShaderPackMode: Rt
+        shaderPackPage: tN,
+        harnessShaderPackMode: ON
       }, {
-        getShaderPackPolicy: At
-      }] = await Promise.all([Promise.resolve().then((() => ht(5186))), ht.e(122).then((() => ht(55343)))]);
-      return await Lt.load(), null !== (pt = Rt()) && void 0 !== pt ? pt : At(tt)
+        getShaderPackPolicy: VN
+      }] = await Promise.all([Promise.resolve().then((() => eN(5279))), eN.e(122).then((() => eN(55351)))]);
+      return await tN.load(), null !== (nN = ON()) && void 0 !== nN ? nN : VN(NN)
     }
   },
-  40167: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut,
-      g: () => Kt,
-      h: () => Gt,
-      l: () => et,
-      p: () => kt,
-      r: () => Tt
+  40154: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => KN,
+      c: () => TN,
+      d: () => HN,
+      h: () => FN,
+      k: () => fN,
+      m: () => dN
     });
-    var Lt = ht(39804),
-      Rt = ht(40169);
-    const At = "atlas:",
-      bt = 3e4;
-    class Ut extends Error {
-      constructor(tt, pt) {
-        super(`fetching ${tt} answered HTTP ${pt}`), this.url = tt, this.status = pt, this.name = "TerrainTextureFetchError"
+    var tN = eN(39777),
+      ON = eN(40160);
+    const VN = "atlas:",
+      uN = 3e4;
+    class KN extends Error {
+      constructor(NN, nN) {
+        super(`fetching ${NN} answered HTTP ${nN}`), this.url = NN, this.status = nN, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function Gt(tt) {
-      if (!tt.startsWith(At)) return null;
-      const pt = Number(tt.slice(At.length));
-      return Number.isInteger(pt) && pt >= 0 ? pt : null
+    function HN(NN) {
+      if (!NN.startsWith(VN)) return null;
+      const nN = Number(NN.slice(VN.length));
+      return Number.isInteger(nN) && nN >= 0 ? nN : null
     }
-    async function et() {
-      const tt = await ht.e(268).then((() => ht(37657)));
+    async function FN() {
+      const NN = await eN.e(268).then((() => eN(37637)));
       return {
-        atlasSheets: tt.blockAtlasUrls,
-        texture: pt => {
-          var ht, Lt, At;
-          return null !== (ht = null !== (Lt = null !== (At = tt.animatedBlockTextures[pt]) && void 0 !== At ? At : tt.rotatedBlockTextures[pt]) && void 0 !== Lt ? Lt : Rt.e[pt]) && void 0 !== ht ? ht : null
+        atlasSheets: NN.blockAtlasUrls,
+        texture: nN => {
+          var eN, tN, VN;
+          return null !== (eN = null !== (tN = null !== (VN = NN.animatedBlockTextures[nN]) && void 0 !== VN ? VN : NN.rotatedBlockTextures[nN]) && void 0 !== tN ? tN : ON.b[nN]) && void 0 !== eN ? eN : null
         }
       }
     }
-    async function kt(tt) {
-      const pt = new AbortController,
-        ht = setTimeout((() => {
-          pt.abort(new DOMException(`${tt} took over ${bt} ms`, "TimeoutError"))
-        }), bt);
-      let Lt;
+    async function fN(NN) {
+      const nN = new AbortController,
+        eN = setTimeout((() => {
+          nN.abort(new DOMException(`${NN} took over ${uN} ms`, "TimeoutError"))
+        }), uN);
+      let tN;
       try {
-        const ht = await fetch(tt, {
-          signal: pt.signal
+        const eN = await fetch(NN, {
+          signal: nN.signal
         });
-        if (!ht.ok) throw new Ut(tt, ht.status);
-        Lt = await ht.blob()
+        if (!eN.ok) throw new KN(NN, eN.status);
+        tN = await eN.blob()
       } finally {
-        clearTimeout(ht)
+        clearTimeout(eN)
       }
-      const Rt = await createImageBitmap(Lt, {
+      const ON = await createImageBitmap(tN, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return Tt(Rt)
+        return dN(ON)
       } finally {
-        Rt.close()
+        ON.close()
       }
     }
-    const mt = 8192;
+    const rN = 8192;
 
-    function Tt(tt) {
+    function dN(NN) {
       const {
-        width: pt,
-        height: ht
-      } = tt, Rt = Math.max(1, Math.min(ht, mt)), At = (0, Lt.d)(pt, Rt, {
+        width: nN,
+        height: eN
+      } = NN, ON = Math.max(1, Math.min(eN, rN)), VN = (0, tN.c)(nN, ON, {
         willReadFrequently: !0
       });
-      if (!At) throw new Error("no 2D context to read the texture back");
-      At.globalCompositeOperation = "copy";
-      const bt = new Uint8Array(pt * ht * 4);
-      for (let Lt = 0; Lt < ht; Lt += Rt) {
-        const Ut = Math.min(Rt, ht - Lt);
-        At.drawImage(tt, 0, Lt, pt, Ut, 0, 0, pt, Ut), bt.set(At.getImageData(0, 0, pt, Ut).data, Lt * pt * 4)
+      if (!VN) throw new Error("no 2D context to read the texture back");
+      VN.globalCompositeOperation = "copy";
+      const uN = new Uint8Array(nN * eN * 4);
+      for (let tN = 0; tN < eN; tN += ON) {
+        const KN = Math.min(ON, eN - tN);
+        VN.drawImage(NN, 0, tN, nN, KN, 0, 0, nN, KN), uN.set(VN.getImageData(0, 0, nN, KN).data, tN * nN * 4)
       }
       return {
-        width: pt,
-        height: ht,
-        pixels: bt
+        width: nN,
+        height: eN,
+        pixels: uN
       }
     }
-    async function Ot(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kt;
-      const Lt = [],
-        Rt = await Promise.all(tt.map((async tt => {
-          var Rt, bt;
-          const Ut = null !== (Rt = null === (bt = pt.decoded) || void 0 === bt ? void 0 : bt.call(pt, tt)) && void 0 !== Rt ? Rt : null,
-            et = null === Ut ? function(tt, pt) {
-              if (tt.startsWith(At)) {
-                var ht;
-                const Lt = Gt(tt);
-                return null === Lt ? null : null !== (ht = pt.atlasSheets[Lt]) && void 0 !== ht ? ht : null
+    async function LN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fN;
+      const tN = [],
+        ON = await Promise.all(NN.map((async NN => {
+          var ON, uN;
+          const KN = null !== (ON = null === (uN = nN.decoded) || void 0 === uN ? void 0 : uN.call(nN, NN)) && void 0 !== ON ? ON : null,
+            FN = null === KN ? function(NN, nN) {
+              if (NN.startsWith(VN)) {
+                var eN;
+                const tN = HN(NN);
+                return null === tN ? null : null !== (eN = nN.atlasSheets[tN]) && void 0 !== eN ? eN : null
               }
-              return pt.texture(tt)
-            }(tt, pt) : null,
-            kt = null !== Ut && void 0 !== Ut ? Ut : null === et ? null : ht(et);
-          if (null === kt) return Lt.push({
-            name: tt,
-            url: et,
-            error: new Error(`no URL for terrain texture ${tt}`)
+              return nN.texture(NN)
+            }(NN, nN) : null,
+            fN = null !== KN && void 0 !== KN ? KN : null === FN ? null : eN(FN);
+          if (null === fN) return tN.push({
+            name: NN,
+            url: FN,
+            error: new Error(`no URL for terrain texture ${NN}`)
           }), null;
           try {
-            const pt = await kt;
-            if (pt.pixels.byteLength !== pt.width * pt.height * 4) throw new Error(`decoded ${pt.pixels.byteLength} bytes for ${pt.width}x${pt.height} texels`);
+            const nN = await fN;
+            if (nN.pixels.byteLength !== nN.width * nN.height * 4) throw new Error(`decoded ${nN.pixels.byteLength} bytes for ${nN.width}x${nN.height} texels`);
             return {
-              name: tt,
-              texture: pt
+              name: NN,
+              texture: nN
             }
-          } catch (mt) {
-            return Lt.push({
-              name: tt,
-              url: et,
-              error: mt
+          } catch (rN) {
+            return tN.push({
+              name: NN,
+              url: FN,
+              error: rN
             }), null
           }
         }))),
-        bt = Rt.filter((tt => null !== tt)),
-        Ut = new Uint32Array(2 * bt.length);
-      bt.forEach(((tt, pt) => {
+        uN = ON.filter((NN => null !== NN)),
+        KN = new Uint32Array(2 * uN.length);
+      uN.forEach(((NN, nN) => {
         let {
-          texture: ht
-        } = tt;
-        Ut[2 * pt] = ht.width, Ut[2 * pt + 1] = ht.height
+          texture: eN
+        } = NN;
+        KN[2 * nN] = eN.width, KN[2 * nN + 1] = eN.height
       }));
       return {
         handOver: {
-          names: bt.map((tt => {
+          names: uN.map((NN => {
             let {
-              name: pt
-            } = tt;
-            return pt
+              name: nN
+            } = NN;
+            return nN
           })),
-          textures: bt.map((tt => {
+          textures: uN.map((NN => {
             let {
-              texture: pt
-            } = tt;
-            return pt.pixels
+              texture: nN
+            } = NN;
+            return nN.pixels
           })),
-          sizes: Ut
+          sizes: KN
         },
-        failures: Lt
+        failures: tN
       }
     }
-    const rt = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const BN = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function ft() {}
-    class Kt {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rt,
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = tt, this.retryMs = pt, this.keepBelow = ht, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function jN() {}
+    class TN {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BN,
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = NN, this.retryMs = nN, this.keepBelow = eN, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : et,
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Lt = ++this.started,
-          Rt = {
-            decode: ht.decode,
-            wholeAtlas: ht.wholeAtlas
+      async swap(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FN,
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const tN = ++this.started,
+          ON = {
+            decode: eN.decode,
+            wholeAtlas: eN.wholeAtlas
           };
-        return this.loadAndHandOver(pt, Rt, tt, (() => {
-          var tt;
-          return Lt < this.landed || !1 === (null === (tt = ht.wanted) || void 0 === tt ? void 0 : tt.call(ht))
+        return this.loadAndHandOver(nN, ON, NN, (() => {
+          var NN;
+          return tN < this.landed || !1 === (null === (NN = eN.wanted) || void 0 === NN ? void 0 : NN.call(eN))
         }), {
-          onTaken: (tt, ht) => {
-            this.landed = Lt, this.current = {
-              mine: Lt,
-              sources: pt,
-              load: Rt,
-              km: tt,
-              failed: ht
+          onTaken: (NN, eN) => {
+            this.landed = tN, this.current = {
+              mine: tN,
+              sources: nN,
+              load: ON,
+              jr: NN,
+              failed: eN
             }
           }
         })
       }
-      restore(tt) {
-        var pt;
-        const ht = this.current;
-        if (null === ht) return Promise.resolve(null);
-        if ((null === (pt = this.restoring) || void 0 === pt ? void 0 : pt.mine) === ht.mine) return this.restoring.done;
-        const Lt = {
-          mine: ht.mine,
-          done: this.restoreLanded(ht, tt).finally((() => {
-            this.restoring === Lt && (this.restoring = null)
+      restore(NN) {
+        var nN;
+        const eN = this.current;
+        if (null === eN) return Promise.resolve(null);
+        if ((null === (nN = this.restoring) || void 0 === nN ? void 0 : nN.mine) === eN.mine) return this.restoring.done;
+        const tN = {
+          mine: eN.mine,
+          done: this.restoreLanded(eN, NN).finally((() => {
+            this.restoring === tN && (this.restoring = null)
           }))
         };
-        return this.restoring = Lt, Lt.done
+        return this.restoring = tN, tN.done
       }
-      async restoreLanded(tt, pt) {
-        const ht = () => this.landed !== tt.mine,
+      async restoreLanded(NN, nN) {
+        const eN = () => this.landed !== NN.mine,
           {
-            km: Lt
-          } = tt;
-        if (null !== Lt) return this.stopped() ? null : this.core.setTerrainTextures(Lt.names, Lt.textures, Lt.sizes);
-        let Rt = pt;
-        for (let At = 0;; At++) {
-          const pt = this.retryMs.at(At),
-            Lt = {
-              allOrNothingExcept: void 0 === pt ? void 0 : tt.failed
+            jr: tN
+          } = NN;
+        if (null !== tN) return this.stopped() ? null : this.core.setTerrainTextures(tN.names, tN.textures, tN.sizes);
+        let ON = nN;
+        for (let VN = 0;; VN++) {
+          const nN = this.retryMs.at(VN),
+            tN = {
+              allOrNothingExcept: void 0 === nN ? void 0 : NN.failed
             },
-            bt = await this.loadAndHandOver(tt.sources, tt.load, Rt, ht, Lt);
-          if (!1 !== bt || void 0 === pt || this.stopped()) return bt;
-          if (Rt = ft, await new Promise((tt => {
-              setTimeout(tt, pt)
-            })), ht()) return null
+            uN = await this.loadAndHandOver(NN.sources, NN.load, ON, eN, tN);
+          if (!1 !== uN || void 0 === nN || this.stopped()) return uN;
+          if (ON = jN, await new Promise((NN => {
+              setTimeout(NN, nN)
+            })), eN()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(tt, pt, ht, Lt) {
-        let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(NN, nN, eN, tN) {
+        let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const At = this.core.terrainTextureNames();
-        var bt;
-        if (0 === At.length) return null === (bt = Rt.onTaken) || void 0 === bt || bt.call(Rt, null, new Set), !0;
-        let Ut, et;
+        const VN = this.core.terrainTextureNames();
+        var uN;
+        if (0 === VN.length) return null === (uN = ON.onTaken) || void 0 === uN || uN.call(ON, null, new Set), !0;
+        let KN, FN;
         try {
-          Ut = await tt(), et = await Ot(At, Ut, pt.decode)
-        } catch (Kt) {
-          return Lt() ? null : (ht({
+          KN = await NN(), FN = await LN(VN, KN, nN.decode)
+        } catch (TN) {
+          return tN() ? null : (eN({
             name: null,
             url: null,
-            error: Kt
+            error: TN
           }), !1)
         }
-        if (Lt() || this.stopped()) return null;
-        for (const Gt of et.failures) ht(Gt);
-        const kt = Rt.allOrNothingExcept;
-        if (void 0 !== kt && et.failures.some((tt => {
+        if (tN() || this.stopped()) return null;
+        for (const HN of FN.failures) eN(HN);
+        const fN = ON.allOrNothingExcept;
+        if (void 0 !== fN && FN.failures.some((NN => {
             let {
-              name: pt
-            } = tt;
-            return null === pt || !kt.has(pt)
-          })) || !0 === pt.wholeAtlas && et.failures.some((tt => {
+              name: nN
+            } = NN;
+            return null === nN || !fN.has(nN)
+          })) || !0 === nN.wholeAtlas && FN.failures.some((NN => {
             let {
-              name: pt
-            } = tt;
-            return null === pt || null !== Gt(pt)
+              name: nN
+            } = NN;
+            return null === nN || null !== HN(nN)
           }))) return !1;
         const {
-          handOver: mt
-        } = et, Tt = function(tt) {
-          return tt.textures.reduce(((tt, pt) => tt + pt.byteLength), 0)
-        }(mt) < this.keepBelow, rt = this.core.setTerrainTextures(mt.names, mt.textures, mt.sizes, Tt ? void 0 : () => {
-          !async function(tt, pt) {
-            await pt;
+          handOver: rN
+        } = FN, dN = function(NN) {
+          return NN.textures.reduce(((NN, nN) => NN + nN.byteLength), 0)
+        }(rN) < this.keepBelow, BN = this.core.setTerrainTextures(rN.names, rN.textures, rN.sizes, dN ? void 0 : () => {
+          !async function(NN, nN) {
+            await nN;
             for (const {
-                buffer: Lt
+                buffer: tN
               }
-              of tt) {
-              const tt = Lt;
-              var ht;
-              if (!tt.detached) null === (ht = tt.transfer) || void 0 === ht || ht.call(tt, 0)
+              of NN) {
+              const NN = tN;
+              var eN;
+              if (!NN.detached) null === (eN = NN.transfer) || void 0 === eN || eN.call(NN, 0)
             }
-          }(mt.textures, Ut.heldUntil)
+          }(rN.textures, KN.heldUntil)
         });
-        if (rt) {
-          var ft;
-          const tt = new Set(et.failures.flatMap((tt => {
+        if (BN) {
+          var jN;
+          const NN = new Set(FN.failures.flatMap((NN => {
             let {
-              name: pt
-            } = tt;
-            return null === pt ? [] : [pt]
+              name: nN
+            } = NN;
+            return null === nN ? [] : [nN]
           })));
-          null === (ft = Rt.onTaken) || void 0 === ft || ft.call(Rt, Tt ? mt : null, tt)
+          null === (jN = ON.onTaken) || void 0 === jN || jN.call(ON, dN ? rN : null, NN)
         }
-        return rt
+        return BN
       }
     }
   },
-  37369: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => et,
-      f: () => Tt,
-      j: () => kt
+  37339: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN,
+      g: () => dN,
+      h: () => fN
     });
-    var Lt = ht(900),
-      Rt = ht(97),
-      At = ht(768),
-      bt = ht(1015);
-    const Ut = new Set(["mali_bifrost"]);
+    var tN = eN(921),
+      ON = eN(125),
+      VN = eN(804),
+      uN = eN(1047);
+    const KN = new Set(["mali_bifrost"]);
 
-    function Gt() {
+    function HN() {
       return !1
     }
 
-    function et() {
-      if (bt.g) return;
-      const tt = (0, Rt.pageOperatingSystem)();
-      if ("android" !== tt && "windows" !== tt) return;
-      if ("windows" === tt) {
-        if ((0, bt.e)("webgl_default")) return;
-        return tt => "qualcomm" === (0, Rt.normaliseGpuVendor)((0, At.b)(tt).vendor)
+    function FN() {
+      if (uN.e) return;
+      const NN = (0, ON.pageOperatingSystem)();
+      if ("android" !== NN && "windows" !== NN) return;
+      if ("windows" === NN) {
+        if ((0, uN.b)("webgl_default")) return;
+        return NN => "qualcomm" === (0, ON.normaliseGpuVendor)((0, VN.c)(NN).vendor)
       }
-      const pt = (0, Lt.o)();
-      return null !== pt && Ut.has(pt) ? (0, bt.e)("bifrost_webgl2") ? void 0 : tt => (0, Lt.l)((0, At.b)(tt).vendor, pt) : (0, bt.e)("webgl_default") ? void 0 : Gt
+      const nN = (0, tN.q)();
+      return null !== nN && KN.has(nN) ? (0, uN.b)("bifrost_webgl2") ? void 0 : NN => (0, tN.p)((0, VN.c)(NN).vendor, nN) : (0, uN.b)("webgl_default") ? void 0 : HN
     }
 
-    function kt(tt, pt) {
-      return "override" === tt ? () => !0 : "setting" === tt ? mt : pt()
+    function fN(NN, nN) {
+      return "override" === NN ? () => !0 : "setting" === NN ? rN : nN()
     }
 
-    function mt(tt) {
+    function rN(NN) {
       const {
-        vendor: pt,
-        architecture: ht
-      } = (0, At.b)(tt);
-      return "powervr_rogue" !== (0, Lt.g)(pt, ht) || "powervr_b_d" === (0, Lt.o)()
+        vendor: nN,
+        architecture: eN
+      } = (0, VN.c)(NN);
+      return "powervr_rogue" !== (0, tN.k)(nN, eN) || "powervr_b_d" === (0, tN.q)()
     }
-    async function Tt(tt) {
+    async function dN(NN) {
       try {
-        const pt = kt(tt ? "setting" : "default", et),
-          ht = navigator.gpu;
-        if (void 0 === pt || pt === Gt || void 0 === ht) return !1;
-        const Lt = await (0, At.l)(ht, {
+        const nN = fN(NN ? "setting" : "default", FN),
+          eN = navigator.gpu;
+        if (void 0 === nN || nN === HN || void 0 === eN) return !1;
+        const tN = await (0, VN.m)(eN, {
           seed: !1,
-          compatibility: pt
+          compatibility: nN
         });
-        return "string" !== typeof Lt && Lt.compatibility && !(0, At.e)(Lt.adapter)
-      } catch (pt) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", pt), !1
+        return "string" !== typeof tN && tN.compatibility && !(0, VN.j)(tN.adapter)
+      } catch (nN) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", nN), !1
       }
     }
   },
-  40036: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt,
-      e: () => et
+  40021: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => HN,
+      d: () => FN
     });
-    var Lt = ht(97),
-      Rt = ht(6247);
-    const At = "webgpuPipeline";
+    var tN = eN(125),
+      ON = eN(6336);
+    const VN = "webgpuPipeline";
 
-    function bt(tt) {
-      return tt.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function uN(NN) {
+      return NN.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let Ut = null;
+    let KN = null;
 
-    function Gt() {
-      if (null === Ut) try {
-        tt = (0, Lt.getBrowserName)(), pt = (0, Lt.getBrowserVersion)(), ht = (0, Lt.getOperatingSystem)(), Rt = (0, Lt.getOperatingSystemVersion)(), Ut = `${tt.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===pt?"unknown":bt(pt)}-${ht}${void 0===Rt?"":`_${bt(Rt)}`}`
-      } catch (At) {
-        console.warn("The user agent couldn't be read for its browser code", At), Ut = "unknown"
+    function HN() {
+      if (null === KN) try {
+        NN = (0, tN.getBrowserName)(), nN = (0, tN.getBrowserVersion)(), eN = (0, tN.getOperatingSystem)(), ON = (0, tN.getOperatingSystemVersion)(), KN = `${NN.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===nN?"unknown":uN(nN)}-${eN}${void 0===ON?"":`_${uN(ON)}`}`
+      } catch (VN) {
+        console.warn("The user agent couldn't be read for its browser code", VN), KN = "unknown"
       }
-      var tt, pt, ht, Rt;
-      return Ut
+      var NN, nN, eN, ON;
+      return KN
     }
 
-    function et() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const pt = `WGPU-${Gt()}`,
-        Lt = (tt, Lt) => {
+    function FN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const nN = `WGPU-${HN()}`,
+        tN = (NN, tN) => {
           const {
-            reason: bt,
-            message: Ut
-          } = Lt, Gt = String(Ut);
-          if ((0, Rt.t)(bt, Gt)) return;
-          const et = {
-            pipeline: null !== tt && void 0 !== tt ? tt : "",
-            reason: String(bt),
-            browserMessage: Gt
+            reason: uN,
+            message: KN
+          } = tN, HN = String(KN);
+          if ((0, ON.t)(uN, HN)) return;
+          const FN = {
+            pipeline: null !== NN && void 0 !== NN ? NN : "",
+            reason: String(uN),
+            browserMessage: HN
           };
-          Promise.resolve().then((() => ht(40017))).then((tt => {
+          Promise.resolve().then((() => eN(40010))).then((NN => {
             let {
-              reportCrash: ht
-            } = tt;
-            ht({
+              reportCrash: eN
+            } = NN;
+            eN({
               kind: "coreError",
-              code: pt,
-              site: At,
+              code: nN,
+              site: VN,
               fatal: !1,
-              message: `${et.pipeline} ${et.reason}: ${et.browserMessage}`,
-              details: et,
-              error: Lt
+              message: `${FN.pipeline} ${FN.reason}: ${FN.browserMessage}`,
+              details: FN,
+              error: tN
             })
-          })).catch((tt => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", tt)
+          })).catch((NN => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", NN)
           }))
         },
-        bt = tt.createRenderPipelineAsync;
-      tt.createRenderPipelineAsync = function(tt) {
-        return bt.call(this, tt).catch((pt => {
-          throw Lt(tt.label, pt), pt
+        uN = NN.createRenderPipelineAsync;
+      NN.createRenderPipelineAsync = function(NN) {
+        return uN.call(this, NN).catch((nN => {
+          throw tN(NN.label, nN), nN
         }))
       };
-      const Ut = tt.createComputePipelineAsync;
-      tt.createComputePipelineAsync = function(tt) {
-        return Ut.call(this, tt).catch((pt => {
-          throw Lt(tt.label, pt), pt
+      const KN = NN.createComputePipelineAsync;
+      NN.createComputePipelineAsync = function(NN) {
+        return KN.call(this, NN).catch((nN => {
+          throw tN(NN.label, nN), nN
         }))
       }
     }
   },
-  39977: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ut,
-      d: () => Gt
+  39961: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      i: () => HN
     });
-    var Lt = ht(776);
-    let Rt = !1;
+    var tN = eN(812);
+    let ON = !1;
 
-    function At() {
-      let tt = null;
+    function VN() {
+      let NN = null;
       try {
-        return tt = document.createElement("canvas").getContext("webgl2"), null !== tt
+        return NN = document.createElement("canvas").getContext("webgl2"), null !== NN
       } catch {
         return !1
       } finally {
         try {
-          var pt, ht;
-          null === (pt = tt) || void 0 === pt || null === (ht = pt.getExtension("WEBGL_lose_context")) || void 0 === ht || ht.loseContext()
+          var nN, eN;
+          null === (nN = NN) || void 0 === nN || null === (eN = nN.getExtension("WEBGL_lose_context")) || void 0 === eN || eN.loseContext()
         } catch {}
       }
     }
 
-    function bt() {
-      "hidden" === document.visibilityState && (Rt = !1, document.removeEventListener("visibilitychange", bt))
+    function uN() {
+      "hidden" === document.visibilityState && (ON = !1, document.removeEventListener("visibilitychange", uN))
     }
 
-    function Ut() {
-      Rt || "visible" !== document.visibilityState || !(0, Lt.q)() && !At() || (Rt = !0, document.addEventListener("visibilitychange", bt))
+    function KN() {
+      ON || "visible" !== document.visibilityState || !(0, tN.n)() && !VN() || (ON = !0, document.addEventListener("visibilitychange", uN))
     }
 
-    function Gt() {
-      return Rt || At()
+    function HN() {
+      return ON || VN()
     }
   },
-  9002: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => jt,
-      i: () => lt,
-      l: () => Dt,
-      o: () => Bt
+  9117: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => GN,
+      g: () => sN,
+      h: () => wN,
+      i: () => iN
     });
-    var Lt = ht(9011);
-    const Rt = 8,
-      At = 3,
-      bt = 1,
-      Ut = 2,
-      Gt = 4,
-      et = 8,
-      kt = 16,
-      mt = 32,
-      Tt = 64,
-      Ot = 128,
-      rt = 256,
-      ft = 512,
-      Kt = 1024,
-      it = 2048,
-      qt = 16384,
-      ot = 32768,
-      It = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Lt.j, Lt.g];
+    var tN = eN(9126);
+    const ON = 8,
+      VN = 3,
+      uN = 1,
+      KN = 2,
+      HN = 4,
+      FN = 8,
+      fN = 16,
+      rN = 32,
+      dN = 64,
+      LN = 128,
+      BN = 256,
+      jN = 512,
+      TN = 1024,
+      hN = 2048,
+      RN = 16384,
+      XN = 32768,
+      YN = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", tN.m, tN.j];
 
-    function Qt(tt) {
-      if (!tt) return 0;
-      const pt = It.indexOf(tt);
-      if (pt <= 0) throw new Error(`"${tt}" is not a shader pack hook function`);
-      return pt
+    function gN(NN) {
+      if (!NN) return 0;
+      const nN = YN.indexOf(NN);
+      if (nN <= 0) throw new Error(`"${NN}" is not a shader pack hook function`);
+      return nN
     }
 
-    function Yt(tt) {
-      if (0 === tt) return null;
-      const pt = It[tt];
-      if (void 0 === pt) throw new Error(`${tt} is not a shader pack hook function id`);
-      return pt
+    function JN(NN) {
+      if (0 === NN) return null;
+      const nN = YN[NN];
+      if (void 0 === nN) throw new Error(`${NN} is not a shader pack hook function id`);
+      return nN
     }
 
-    function Bt(tt) {
-      const pt = Lt.e.length;
+    function iN(NN) {
+      const nN = tN.c.length;
       return {
-        strict: tt >= pt,
-        program: Lt.e[tt % pt]
+        strict: NN >= nN,
+        program: tN.c[NN % nN]
       }
     }
 
-    function Dt(tt) {
-      return Number(tt.strict) * Lt.e.length + Lt.e.indexOf(tt.program)
+    function wN(NN) {
+      return Number(NN.strict) * tN.c.length + tN.c.indexOf(NN.program)
     }
 
-    function Mt(tt) {
-      return "" === tt ? [] : tt.split(" ")
+    function ZN(NN) {
+      return "" === NN ? [] : NN.split(" ")
     }
 
-    function Ct(tt) {
-      if (null === tt) return 0;
-      if (tt === Lt.j) return rt;
-      if (tt === Lt.g) return ft;
-      throw new Error(`"${tt}" is not what bloxdSky calls`)
+    function bN(NN) {
+      if (null === NN) return 0;
+      if (NN === tN.m) return BN;
+      if (NN === tN.j) return jN;
+      throw new Error(`"${NN}" is not what bloxdSky calls`)
     }
 
-    function jt(tt) {
-      const pt = {
-        variantFlags: new Uint16Array(Rt),
-        hooks: new Uint8Array(Rt * At),
-        moduleCodes: Array(Rt).fill(""),
-        reads: Array(2 * Rt).fill("")
+    function GN(NN) {
+      const nN = {
+        variantFlags: new Uint16Array(ON),
+        hooks: new Uint8Array(ON * VN),
+        moduleCodes: Array(ON).fill(""),
+        reads: Array(2 * ON).fill("")
       };
-      for (const ht of tt) {
-        const tt = Dt(ht.key),
-          Lt = (tt, pt) => null === ht.hooks.surface || ht.reads.fragment.includes(tt) ? 0 : pt;
-        pt.variantFlags[tt] = (ht.sceneDepth ? bt : 0) | (ht.movesVertices ? Ut : 0) | (ht.sunShadow ? Gt : 0) | (ht.airShadow ? et : 0) | (ht.discards ? kt : 0) | Lt("localPosition", mt) | Lt("enchantSpeed", Tt) | Lt("enchantTier", Ot) | Ct(ht.sky) | (ht.noise ? Kt : 0) | (ht.stars ? it : 0) | (ht.texel ? qt : 0) | (ht.skyCells ? ot : 0), pt.hooks[tt * At] = Qt(ht.hooks.vertex), pt.hooks[tt * At + 1] = Qt(ht.hooks.surface), pt.hooks[tt * At + 2] = Qt(ht.hooks.light), pt.moduleCodes[tt] = ht.moduleCode, pt.reads[2 * tt] = ht.reads.vertex.join(" "), pt.reads[2 * tt + 1] = ht.reads.fragment.join(" ")
+      for (const eN of NN) {
+        const NN = wN(eN.key),
+          tN = (NN, nN) => null === eN.hooks.surface || eN.reads.fragment.includes(NN) ? 0 : nN;
+        nN.variantFlags[NN] = (eN.sceneDepth ? uN : 0) | (eN.movesVertices ? KN : 0) | (eN.sunShadow ? HN : 0) | (eN.airShadow ? FN : 0) | (eN.discards ? fN : 0) | tN("localPosition", rN) | tN("enchantSpeed", dN) | tN("enchantTier", LN) | bN(eN.sky) | (eN.noise ? TN : 0) | (eN.stars ? hN : 0) | (eN.texel ? RN : 0) | (eN.skyCells ? XN : 0), nN.hooks[NN * VN] = gN(eN.hooks.vertex), nN.hooks[NN * VN + 1] = gN(eN.hooks.surface), nN.hooks[NN * VN + 2] = gN(eN.hooks.light), nN.moduleCodes[NN] = eN.moduleCode, nN.reads[2 * NN] = eN.reads.vertex.join(" "), nN.reads[2 * NN + 1] = eN.reads.fragment.join(" ")
       }
-      if (tt.some((tt => void 0 !== tt.retryModuleCode))) {
-        const ht = Array(Rt).fill("");
-        for (const pt of tt) ht[Dt(pt.key)] = pt.retryModuleCode ?? "";
-        pt.moduleCodes.push(...ht)
+      if (NN.some((NN => void 0 !== NN.retryModuleCode))) {
+        const eN = Array(ON).fill("");
+        for (const nN of NN) eN[wN(nN.key)] = nN.retryModuleCode ?? "";
+        nN.moduleCodes.push(...eN)
       }
-      return pt
+      return nN
     }
 
-    function lt(tt) {
+    function sN(NN) {
       const {
-        hooks: pt,
-        moduleCodes: ht,
-        reads: mt
-      } = tt;
-      return Array.from(tt.variantFlags, ((tt, Tt) => {
-        const Ot = Tt * At,
-          It = ht[Rt + Tt];
+        hooks: nN,
+        moduleCodes: eN,
+        reads: rN
+      } = NN;
+      return Array.from(NN.variantFlags, ((NN, dN) => {
+        const LN = dN * VN,
+          YN = eN[ON + dN];
         return {
-          key: Bt(Tt),
+          key: iN(dN),
           hooks: {
-            vertex: Yt(pt[Ot]),
-            surface: Yt(pt[Ot + 1]),
-            light: Yt(pt[Ot + 2])
+            vertex: JN(nN[LN]),
+            surface: JN(nN[LN + 1]),
+            light: JN(nN[LN + 2])
           },
-          moduleCode: ht[Tt],
-          sceneDepth: 0 !== (tt & bt),
-          sunShadow: 0 !== (tt & Gt),
-          airShadow: 0 !== (tt & et),
-          movesVertices: 0 !== (tt & Ut),
-          discards: 0 !== (tt & kt),
-          sky: 0 !== (tt & rt) ? Lt.j : 0 !== (tt & ft) ? Lt.g : null,
-          noise: 0 !== (tt & Kt),
-          stars: 0 !== (tt & it),
-          texel: 0 !== (tt & qt),
-          skyCells: 0 !== (tt & ot),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(ht[Tt]),
+          moduleCode: eN[dN],
+          sceneDepth: 0 !== (NN & uN),
+          sunShadow: 0 !== (NN & HN),
+          airShadow: 0 !== (NN & FN),
+          movesVertices: 0 !== (NN & KN),
+          discards: 0 !== (NN & fN),
+          sky: 0 !== (NN & BN) ? tN.m : 0 !== (NN & jN) ? tN.j : null,
+          noise: 0 !== (NN & TN),
+          stars: 0 !== (NN & hN),
+          texel: 0 !== (NN & RN),
+          skyCells: 0 !== (NN & XN),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(eN[dN]),
           reads: {
-            vertex: Mt(mt[2 * Tt]),
-            fragment: Mt(mt[2 * Tt + 1])
+            vertex: ZN(rN[2 * dN]),
+            fragment: ZN(rN[2 * dN + 1])
           },
-          ...It ? {
-            retryModuleCode: It
+          ...YN ? {
+            retryModuleCode: YN
           } : {}
         }
       }))
     }
   },
-  40143: (tt, pt, ht) => {
-    ht.d(pt, {
-      A: () => Ut,
-      D: () => Gt,
-      G: () => bt,
-      J: () => ot,
-      N: () => Kt,
-      O: () => it,
-      R: () => qt,
-      b: () => Rt,
-      d: () => Lt,
-      h: () => ft,
-      l: () => Ot,
-      p: () => It,
-      s: () => kt,
-      t: () => mt,
-      u: () => At,
-      x: () => et
+  40128: (NN, nN, eN) => {
+    eN.d(nN, {
+      A: () => HN,
+      C: () => uN,
+      F: () => XN,
+      H: () => TN,
+      I: () => hN,
+      M: () => RN,
+      e: () => ON,
+      g: () => tN,
+      k: () => jN,
+      m: () => LN,
+      o: () => YN,
+      p: () => fN,
+      q: () => rN,
+      u: () => VN,
+      v: () => FN,
+      w: () => KN
     });
-    const Lt = 3,
-      Rt = 0,
-      At = 1,
-      bt = 2,
-      Ut = {
+    const tN = 3,
+      ON = 0,
+      VN = 1,
+      uN = 2,
+      KN = {
         uniform: 3,
-        bO: 4,
+        dL: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      Gt = 10,
-      et = {
+      HN = 10,
+      FN = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      kt = {
+      fN = {
         texture: 14,
         sampler: 15
       },
-      mt = 256,
-      Tt = "BloxdPackInputs",
-      Ot = "bloxdPackInputs",
-      rt = [{
+      rN = 256,
+      dN = "BloxdPackInputs",
+      LN = "bloxdPackInputs",
+      BN = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4787,91 +4787,91 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      ft = 80;
+      jN = 80;
 
-    function Kt() {
-      const tt = rt.map((tt => {
+    function TN() {
+      const NN = BN.map((NN => {
           let {
-            name: pt,
-            type: ht
-          } = tt;
-          return `    ${pt}: ${ht},\n`
+            name: nN,
+            type: eN
+          } = NN;
+          return `    ${nN}: ${eN},\n`
         })).join(""),
-        pt = `@group(${Lt})`,
-        ht = kt;
-      return `struct ${Tt} {\n${tt}}\n${pt} @binding(${Rt}) var<uniform> ${Ot}: ${Tt};\n${pt} @binding(${ht.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${pt} @binding(${ht.sampler}) var bloxdNoiseSampler: sampler;\n`
+        nN = `@group(${tN})`,
+        eN = fN;
+      return `struct ${dN} {\n${NN}}\n${nN} @binding(${ON}) var<uniform> ${LN}: ${dN};\n${nN} @binding(${eN.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${nN} @binding(${eN.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function it() {
-      const tt = new Uint8Array(mt * mt * 4);
-      for (let pt = 0; pt < tt.length; pt++) {
-        let ht = pt ^ pt >>> 16;
-        ht = Math.imul(ht, 2146121005), ht ^= ht >>> 15, ht = Math.imul(ht, 2221713035), tt[pt] = (ht ^ ht >>> 16) >>> 24
+    function hN() {
+      const NN = new Uint8Array(rN * rN * 4);
+      for (let nN = 0; nN < NN.length; nN++) {
+        let eN = nN ^ nN >>> 16;
+        eN = Math.imul(eN, 2146121005), eN ^= eN >>> 15, eN = Math.imul(eN, 2221713035), NN[nN] = (eN ^ eN >>> 16) >>> 24
       }
-      return tt
+      return NN
     }
 
-    function qt(tt, pt) {
-      const ht = new DataView(tt, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, ft),
-        [Lt, Rt, At, bt, Ut, Gt] = rt;
-      ht.setFloat32(Lt.offset, pt.seconds, !0), ht.setUint32(Rt.offset, pt.lit ? 1 : 0, !0);
-      for (let et = 0; et < 3; et++) ht.setInt32(At.offset + 4 * et, pt.renderOffset[et], !0), ht.setFloat32(bt.offset + 4 * et, pt.sunDirection[et], !0), ht.setFloat32(Ut.offset + 4 * et, pt.eyePosition[et], !0), ht.setFloat32(Gt.offset + 4 * et, pt.shadowDirection[et], !0)
+    function RN(NN, nN) {
+      const eN = new DataView(NN, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, jN),
+        [tN, ON, VN, uN, KN, HN] = BN;
+      eN.setFloat32(tN.offset, nN.seconds, !0), eN.setUint32(ON.offset, nN.lit ? 1 : 0, !0);
+      for (let FN = 0; FN < 3; FN++) eN.setInt32(VN.offset + 4 * FN, nN.renderOffset[FN], !0), eN.setFloat32(uN.offset + 4 * FN, nN.sunDirection[FN], !0), eN.setFloat32(KN.offset + 4 * FN, nN.eyePosition[FN], !0), eN.setFloat32(HN.offset + 4 * FN, nN.shadowDirection[FN], !0)
     }
 
-    function ot(tt) {
-      const pt = new Uint32Array(Math.max(1, tt.length));
-      return tt.forEach(((tt, ht) => {
+    function XN(NN) {
+      const nN = new Uint32Array(Math.max(1, NN.length));
+      return NN.forEach(((NN, eN) => {
         let {
-          id: Lt,
-          rotation: Rt
-        } = tt;
-        pt[ht] = 65535 & Lt | (3 & Rt) << 16
-      })), pt
+          id: tN,
+          rotation: ON
+        } = NN;
+        nN[eN] = 65535 & tN | (3 & ON) << 16
+      })), nN
     }
-    const It = {
+    const YN = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  9011: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt,
-      f: () => At,
-      g: () => bt,
-      j: () => Rt,
-      l: () => et,
-      o: () => kt,
-      r: () => Ut,
-      t: () => Gt
+  9126: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN,
+      g: () => VN,
+      j: () => uN,
+      m: () => ON,
+      n: () => FN,
+      p: () => fN,
+      s: () => KN,
+      v: () => HN
     });
-    const Lt = ["terrain", "liquid", "model", "sky"],
-      Rt = "bloxdSkyLight",
-      At = "bloxdSky",
-      bt = "bloxdDefaultSkyLight";
+    const tN = ["terrain", "liquid", "model", "sky"],
+      ON = "bloxdSkyLight",
+      VN = "bloxdSky",
+      uN = "bloxdDefaultSkyLight";
 
-    function Ut() {
-      const tt = [];
-      for (const pt of [!1, !0])
-        for (const ht of Lt) tt.push({
-          strict: pt,
-          program: ht
+    function KN() {
+      const NN = [];
+      for (const nN of [!1, !0])
+        for (const eN of tN) NN.push({
+          strict: nN,
+          program: eN
         });
-      return tt
+      return NN
     }
 
-    function Gt(tt) {
-      return `${tt.strict?"strict":"allow"}.${tt.program}`
+    function HN(NN) {
+      return `${NN.strict?"strict":"allow"}.${NN.program}`
     }
 
-    function et(tt) {
-      return !tt.hooks.vertex && !tt.hooks.surface && !tt.hooks.light
+    function FN(NN) {
+      return !NN.hooks.vertex && !NN.hooks.surface && !NN.hooks.light
     }
 
-    function kt(tt, pt) {
-      return "off" !== pt && (null === tt || tt.some((tt => tt.key.strict === ("strict" === pt) && !et(tt))))
+    function fN(NN, nN) {
+      return "off" !== nN && (null === NN || NN.some((NN => NN.key.strict === ("strict" === nN) && !FN(NN))))
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

@@ -1,377 +1,377 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  40774: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Kt,
-      i: () => qt,
-      j: () => Ot,
-      k: () => It,
-      l: () => Tt,
-      m: () => ot,
-      q: () => it
+  40798: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => TN,
+      g: () => RN,
+      h: () => LN,
+      k: () => YN,
+      m: () => dN,
+      q: () => XN,
+      u: () => hN
     });
-    var Lt = ht(37430),
-      Rt = ht(3981),
-      At = ht(3986),
-      bt = ht(11320),
-      Ut = ht(1760),
-      Gt = ht(40267),
-      et = ht(64),
-      kt = ht(77),
-      mt = ht(1504);
+    var tN = eN(37406),
+      ON = eN(4036),
+      VN = eN(4044),
+      uN = eN(11504),
+      KN = eN(1791),
+      HN = eN(40279),
+      FN = eN(77),
+      fN = eN(99),
+      rN = eN(1521);
 
-    function Tt() {
-      var tt;
-      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
-        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
+    function dN() {
+      var NN;
+      return (0, KN.f)(ON.d, (0, ON.z)()), (0, rN.jsx)(rN.Fragment, {
+        children: null === (NN = (0, ON.z)()) || void 0 === NN ? void 0 : NN.content
       })
     }
 
-    function Ot(tt) {
-      var pt;
+    function LN(NN) {
+      var nN;
       let {
-        show: ht
-      } = tt;
-      (0, Ut.i)(Rt.e, (0, Rt.v)());
-      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
-      return (0, et.useEffect)((() => {
-        var tt;
-        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
-      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
-        showing: ht,
+        show: eN
+      } = NN;
+      (0, KN.f)(ON.d, (0, ON.z)());
+      const HN = null === (nN = (0, ON.z)()) || void 0 === nN ? void 0 : nN.menu;
+      return (0, FN.useEffect)((() => {
+        var NN;
+        eN || (null === HN || void 0 === HN || null === (NN = HN.onClose) || void 0 === NN || NN.call(HN), (0, VN.u)())
+      }), [eN, HN]), (0, FN.useEffect)((() => eN ? (0, uN.e)(VN.F, VN.i) : void 0), [eN]), (0, rN.jsx)(tN.e, {
+        showing: eN,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
+        children: null === HN || void 0 === HN ? void 0 : HN.content
       })
     }
-    const rt = new Map;
+    const BN = new Map;
 
-    function ft(tt) {
-      let pt = rt.get(tt);
-      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
+    function jN(NN) {
+      let nN = BN.get(NN);
+      return nN || (nN = new HN.e, BN.set(NN, nN)), nN
     }
 
-    function Kt(tt) {
+    function TN(NN) {
       let {
-        placement: pt = "bottom"
-      } = tt;
-      const ht = (0, et.useRef)(null);
-      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
-        ref: ht,
-        id: `clientGameHud-${pt}`,
+        placement: nN = "bottom"
+      } = NN;
+      const eN = (0, FN.useRef)(null);
+      return (0, FN.useLayoutEffect)((() => jN(nN).claim(eN.current)), [nN]), (0, rN.jsx)("div", {
+        ref: eN,
+        id: `clientGameHud-${nN}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function it(tt) {
-      return (0, Gt.h)(ft(tt))
+    function hN(NN) {
+      return (0, HN.g)(jN(NN))
     }
 
-    function qt(tt) {
+    function RN(NN) {
       let {
-        children: pt,
-        placement: ht = "bottom"
-      } = tt;
-      const Lt = it(ht);
-      return Lt ? (0, kt.createPortal)(pt, Lt) : null
+        children: nN,
+        placement: eN = "bottom"
+      } = NN;
+      const tN = hN(eN);
+      return tN ? (0, fN.createPortal)(nN, tN) : null
     }
-    const ot = new Gt.d;
+    const XN = new HN.e;
 
-    function It() {
-      const tt = (0, Gt.h)(ot);
-      return (0, mt.jsx)("div", {
+    function YN() {
+      const NN = (0, HN.g)(XN);
+      return (0, rN.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === tt ? void 0 : {
-          "--top-hud-floor": `${tt}px`
+        style: null === NN ? void 0 : {
+          "--top-hud-floor": `${NN}px`
         },
-        children: (0, mt.jsx)(Kt, {
+        children: (0, rN.jsx)(TN, {
           placement: "topCentre"
         })
       })
     }
   },
-  7235: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Tt
+  7313: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => dN
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(1679),
-      bt = ht(1771),
-      Ut = ht(4685),
-      Gt = ht(781),
-      et = ht(4649),
-      kt = ht(5950),
-      mt = ht(1504);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(1709),
+      uN = eN(1811),
+      KN = eN(4788),
+      HN = eN(817),
+      FN = eN(4752),
+      fN = eN(6051),
+      rN = eN(1521);
 
-    function Tt(tt) {
+    function dN(NN) {
       let {
-        game: pt
-      } = tt;
-      const ht = (0, Gt.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Lt = (0, et.h)(pt, ht),
-        Tt = (0, Ut.d)(Lt),
-        Ot = void 0 !== Tt.blurhash;
-      return (0, mt.jsxs)("div", {
+        game: nN
+      } = NN;
+      const eN = (0, HN.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        tN = (0, FN.i)(nN, eN),
+        dN = (0, KN.g)(tN),
+        LN = void 0 !== dN.blurhash;
+      return (0, rN.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Tt.isLoading && !Ot && (0, mt.jsx)(bt.b, {
+        children: [dN.isLoading && !LN && (0, rN.jsx)(uN.c, {
           loaderType: "Secondary"
-        }), !Tt.failed && (null !== Tt.src || Ot) && (0, mt.jsx)("div", {
-          className: Rt()("SchematicImage", kt.l, {
-            SchematicImageFadeIn: Tt.fadeIn && !Ot
+        }), !dN.failed && (null !== dN.src || LN) && (0, rN.jsx)("div", {
+          className: ON()("SchematicImage", fN.h, {
+            SchematicImageFadeIn: dN.fadeIn && !LN
           }),
-          style: (0, kt.h)(Tt),
-          children: (0, mt.jsx)(kt.e, {
-            image: Tt
+          style: (0, fN.f)(dN),
+          children: (0, rN.jsx)(fN.b, {
+            image: dN
           })
-        }), Tt.failed && (0, mt.jsx)("div", {
+        }), dN.failed && (0, rN.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, mt.jsx)(At.e, {
+          children: (0, rN.jsx)(VN.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7243: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ut
+  7320: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => KN
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(1504);
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(1521);
 
-    function Ut(tt) {
+    function KN(NN) {
       let {
-        columns: pt,
-        rows: ht,
-        getRowKey: Rt,
-        renderRow: Ut,
-        className: Gt
-      } = tt;
-      return (0, bt.jsxs)("table", {
-        className: At()("Table", Gt),
-        children: [(0, bt.jsx)("thead", {
-          children: (0, bt.jsx)("tr", {
-            children: pt.map((tt => (0, bt.jsx)("th", {
-              children: tt.header
-            }, tt.key)))
+        columns: nN,
+        rows: eN,
+        getRowKey: ON,
+        renderRow: KN,
+        className: HN
+      } = NN;
+      return (0, uN.jsxs)("table", {
+        className: VN()("Table", HN),
+        children: [(0, uN.jsx)("thead", {
+          children: (0, uN.jsx)("tr", {
+            children: nN.map((NN => (0, uN.jsx)("th", {
+              children: NN.header
+            }, NN.key)))
           })
-        }), (0, bt.jsx)("tbody", {
-          children: ht.map(((tt, pt) => (0, bt.jsx)(Lt.Fragment, {
-            children: Ut(tt, pt)
-          }, Rt(tt))))
+        }), (0, uN.jsx)("tbody", {
+          children: eN.map(((NN, nN) => (0, uN.jsx)(tN.Fragment, {
+            children: KN(NN, nN)
+          }, ON(NN))))
         })]
       })
     }
   },
-  40850: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt
+  40863: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN
     });
-    var Lt = ht(11334),
-      Rt = ht(2444),
-      At = ht(1760);
+    var tN = eN(11511),
+      ON = eN(2502),
+      VN = eN(1791);
 
-    function bt(tt) {
-      (0, Rt.b)("shotDamageToShow", tt);
-      const pt = (0, Lt.j)(tt);
-      (0, At.e)("yourAttackHit", pt), (0, At.e)("localGunHitmarker", tt), (0, At.e)("damagedByOtherPlayer", pt)
+    function uN(NN) {
+      (0, ON.c)("shotDamageToShow", NN);
+      const nN = (0, tN.e)(NN);
+      (0, VN.e)("yourAttackHit", nN), (0, VN.e)("localGunHitmarker", NN), (0, VN.e)("damagedByOtherPlayer", nN)
     }
   },
-  40803: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt,
-      i: () => Rt,
-      l: () => At
+  40824: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => uN,
+      h: () => ON,
+      l: () => VN
     });
-    var Lt = ht(64);
+    var tN = eN(77);
 
-    function Rt(tt) {
-      return Ut(tt, Gt)
+    function ON(NN) {
+      return KN(NN, HN)
     }
 
-    function At(tt) {
-      return Ut(tt, et)
+    function VN(NN) {
+      return KN(NN, FN)
     }
 
-    function bt(tt) {
-      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
+    function uN(NN) {
+      return `${Math.floor(NN/60)}:${String(NN%60).padStart(2,"0")}`
     }
 
-    function Ut(tt, pt) {
-      const [, ht] = (0, Lt.useState)(null);
-      return (0, Lt.useEffect)((() => {
-        if (0 === tt) return;
-        const Lt = window.setInterval((() => {
-          const Lt = pt(tt);
-          ht((pt => (null === pt || void 0 === pt ? void 0 : pt.endsAt) === tt && pt.value === Lt ? pt : {
-            endsAt: tt,
-            value: Lt
+    function KN(NN, nN) {
+      const [, eN] = (0, tN.useState)(null);
+      return (0, tN.useEffect)((() => {
+        if (0 === NN) return;
+        const tN = window.setInterval((() => {
+          const tN = nN(NN);
+          eN((nN => (null === nN || void 0 === nN ? void 0 : nN.endsAt) === NN && nN.value === tN ? nN : {
+            endsAt: NN,
+            value: tN
           }))
         }), 250);
         return () => {
-          window.clearInterval(Lt)
+          window.clearInterval(tN)
         }
-      }), [tt, pt]), pt(tt)
+      }), [NN, nN]), nN(NN)
     }
 
-    function Gt(tt) {
-      return (tt - performance.now()) / 1e3
+    function HN(NN) {
+      return (NN - performance.now()) / 1e3
     }
 
-    function et(tt) {
-      return Math.max(0, Math.ceil(Gt(tt)))
+    function FN(NN) {
+      return Math.max(0, Math.ceil(HN(NN)))
     }
   },
-  40782: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Gt
+  40804: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => HN
     });
-    var Lt = ht(118),
-      Rt = ht(22),
-      At = ht(2444),
-      bt = ht(1605),
-      Ut = ht(1847);
+    var tN = eN(138),
+      ON = eN(21),
+      VN = eN(2502),
+      uN = eN(1635),
+      KN = eN(1875);
 
-    function Gt() {
-      const tt = (0, Ut.useNavigatePreserveSearch)(),
+    function HN() {
+      const NN = (0, KN.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: pt,
-          review: ht
-        } = (0, At.i)("connectedGame");
+          gameNameWithVariation: nN,
+          review: eN
+        } = (0, VN.k)("connectedGame");
       return () => {
-        ht ? (0, Ut.navigateToHomePage)() : (0, bt.U)((() => {
-          (0, Rt.k)("inGameReplay"), tt((0, Lt.e)(pt))
+        eN ? (0, KN.navigateToHomePage)() : (0, uN.eb)((() => {
+          (0, ON.o)("inGameReplay"), NN((0, tN.d)(nN))
         }), "video_start")
       }
     }
   },
-  11320: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => Rt
+  11504: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN,
+      e: () => ON
     });
-    let Lt = null;
-    const Rt = function(tt) {
-        const pt = {
-          cycle: tt,
+    let tN = null;
+    const ON = function(NN) {
+        const nN = {
+          cycle: NN,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Lt = pt, () => {
-          Lt === pt && (Lt = null)
+        return tN = nN, () => {
+          tN === nN && (tN = null)
         }
       },
-      At = () => {
-        var tt;
-        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
+      VN = () => {
+        var NN;
+        return null !== (NN = tN) && void 0 !== NN && NN.canCycle() ? tN.cycle : null
       }
   },
-  40585: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      f: () => At,
-      i: () => Tt,
-      j: () => Ut,
-      k: () => Gt,
-      o: () => Ot,
-      r: () => et
+  40605: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN,
+      e: () => VN,
+      f: () => dN,
+      i: () => KN,
+      j: () => HN,
+      m: () => LN,
+      n: () => FN
     });
-    var Lt = ht(26),
-      Rt = ht(1613);
-    const At = "clientGameKillfeedChanged";
-    let bt = null;
+    var tN = eN(27),
+      ON = eN(1650);
+    const VN = "clientGameKillfeedChanged";
+    let uN = null;
 
-    function Ut() {
-      return (0, Rt.e)() ? null : bt
+    function KN() {
+      return (0, ON.c)() ? null : uN
     }
 
-    function Gt() {
-      Lt.m.bm(At)
+    function HN() {
+      tN.k.dr(VN)
     }
 
-    function et(tt) {
-      return bt = tt, Gt(), () => {
-        bt === tt && (bt = null, Gt())
+    function FN(NN) {
+      return uN = NN, HN(), () => {
+        uN === NN && (uN = null, HN())
       }
     }
-    const kt = "clientGameHeldItemLabelChanged";
-    let mt = null;
+    const fN = "clientGameHeldItemLabelChanged";
+    let rN = null;
 
-    function Tt() {
-      return (0, Rt.e)() ? null : mt
+    function dN() {
+      return (0, ON.c)() ? null : rN
     }
 
-    function Ot(tt) {
-      return mt = tt, Lt.m.bm(kt), () => {
-        mt === tt && (mt = null, Lt.m.bm(kt))
+    function LN(NN) {
+      return rN = NN, tN.k.dr(fN), () => {
+        rN === NN && (rN = null, tN.k.dr(fN))
       }
     }
   },
-  40267: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      h: () => At
+  40279: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON,
+      g: () => VN
     });
-    var Lt = ht(64);
-    class Rt {
+    var tN = eN(77);
+    class ON {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(tt) {
-        if (tt !== this.value) {
-          this.value = tt;
-          for (const tt of this.listeners) tt()
+      set(NN) {
+        if (NN !== this.value) {
+          this.value = NN;
+          for (const NN of this.listeners) NN()
         }
       }
-      claim(tt) {
-        return this.set(tt), () => {
-          this.value === tt && this.set(null)
+      claim(NN) {
+        return this.set(NN), () => {
+          this.value === NN && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      subscribe(NN) {
+        return this.listeners.add(NN), () => {
+          this.listeners.delete(NN)
         }
       }
     }
 
-    function At(tt) {
-      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
-      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
-        ht(tt.get())
-      })))), [tt]), pt
+    function VN(NN) {
+      const [nN, eN] = (0, tN.useState)((() => NN.get()));
+      return (0, tN.useEffect)((() => (eN(NN.get()), NN.subscribe((() => {
+        eN(NN.get())
+      })))), [NN]), nN
     }
   },
-  41070: (tt, pt, ht) => {
-    function Lt(tt) {
-      return tt.includes("Leaf Bed")
+  41098: (NN, nN, eN) => {
+    function tN(NN) {
+      return NN.includes("Leaf Bed")
     }
 
-    function Rt(tt) {
-      return / Bed(?: Head)?(?:\||$)/.test(tt) && !Lt(tt)
+    function ON(NN) {
+      return / Bed(?: Head)?(?:\||$)/.test(NN) && !tN(NN)
     }
 
-    function At(tt) {
-      return tt.includes(" Strongbed")
+    function VN(NN) {
+      return NN.includes(" Strongbed")
     }
 
-    function bt(tt) {
-      return Lt(tt) || Rt(tt) || At(tt)
+    function uN(NN) {
+      return tN(NN) || ON(NN) || VN(NN)
     }
-    ht.d(pt, {
-      d: () => bt,
-      h: () => Lt,
-      i: () => At,
-      j: () => Rt
+    eN.d(nN, {
+      b: () => uN,
+      c: () => tN,
+      e: () => VN,
+      i: () => ON
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

@@ -1,73 +1,73 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  40424: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      PartyStripFigures: () => Kt
+  40452: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      PartyStripFigures: () => TN
     });
-    var Lt = ht(64),
-      Rt = ht(6633),
-      At = ht(37499),
-      bt = ht(40430),
-      Ut = ht(40461),
-      Gt = ht(6619),
-      et = ht(1026),
-      kt = ht(39749),
-      mt = ht(39763),
-      Tt = ht(6631);
+    var tN = eN(77),
+      ON = eN(6664),
+      VN = eN(37488),
+      uN = eN(40459),
+      KN = eN(40489),
+      HN = eN(6655),
+      FN = eN(1060),
+      fN = eN(39726),
+      rN = eN(39736),
+      dN = eN(6662);
 
-    function Ot(tt) {
-      if (et.A) return (0, kt.d)(tt);
-      const pt = requestAnimationFrame(tt);
+    function LN(NN) {
+      if (FN.F) return (0, fN.b)(NN);
+      const nN = requestAnimationFrame(NN);
       return () => {
-        cancelAnimationFrame(pt)
+        cancelAnimationFrame(nN)
       }
     }
-    class rt {
-      constructor(tt, pt, ht) {
-        this.container = tt, this.onDone = ht, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.Pm = () => {
+    class BN {
+      constructor(NN, nN, eN) {
+        this.container = NN, this.onDone = eN, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.kr = () => {
           this.frame++;
-          let tt = !1,
-            pt = 0;
-          if (this.keys.forEach(((ht, Lt) => {
-              var Rt;
-              if (void 0 !== Tt.f.current().still(ht)) return;
-              pt++;
-              const At = function(tt, pt, ht) {
-                const Lt = tt.getBoundingClientRect(),
-                  Rt = Lt.left + pt * Lt.width / ht,
-                  At = Lt.left + (pt + 1) * Lt.width / ht,
-                  bt = (Rt + At) / 2;
-                let Ut = null;
-                for (const ft of tt.querySelectorAll("canvas")) {
-                  const tt = ft.getBoundingClientRect();
-                  "hidden" === ft.style.visibility || 0 === tt.width || bt < tt.left || bt >= tt.right || (null === Ut || Math.abs(tt.left + tt.width / 2 - bt) < Math.abs(Ut.rect.left + Ut.rect.width / 2 - bt)) && (Ut = {
-                    canvas: ft,
-                    rect: tt
+          let NN = !1,
+            nN = 0;
+          if (this.keys.forEach(((eN, tN) => {
+              var ON;
+              if (void 0 !== dN.f.current().still(eN)) return;
+              nN++;
+              const VN = function(NN, nN, eN) {
+                const tN = NN.getBoundingClientRect(),
+                  ON = tN.left + nN * tN.width / eN,
+                  VN = tN.left + (nN + 1) * tN.width / eN,
+                  uN = (ON + VN) / 2;
+                let KN = null;
+                for (const jN of NN.querySelectorAll("canvas")) {
+                  const NN = jN.getBoundingClientRect();
+                  "hidden" === jN.style.visibility || 0 === NN.width || uN < NN.left || uN >= NN.right || (null === KN || Math.abs(NN.left + NN.width / 2 - uN) < Math.abs(KN.rect.left + KN.rect.width / 2 - uN)) && (KN = {
+                    canvas: jN,
+                    rect: NN
                   })
                 }
-                if (null === Ut) return null;
+                if (null === KN) return null;
                 const {
-                  canvas: Gt,
-                  rect: et
-                } = Ut, kt = Gt.width / et.width, mt = Math.max(et.top, Lt.top), Tt = Math.min(et.bottom, Lt.bottom), Ot = Math.round((Math.max(et.left, Rt) - et.left) * kt), rt = Math.round((mt - et.top) * kt);
+                  canvas: HN,
+                  rect: FN
+                } = KN, fN = HN.width / FN.width, rN = Math.max(FN.top, tN.top), dN = Math.min(FN.bottom, tN.bottom), LN = Math.round((Math.max(FN.left, ON) - FN.left) * fN), BN = Math.round((rN - FN.top) * fN);
                 return {
-                  canvas: Gt,
-                  x: Ot,
-                  y: rt,
-                  width: Math.round((Math.min(et.right, At) - et.left) * kt) - Ot,
-                  height: Math.round((Tt - et.top) * kt) - rt
+                  canvas: HN,
+                  x: LN,
+                  y: BN,
+                  width: Math.round((Math.min(FN.right, VN) - FN.left) * fN) - LN,
+                  height: Math.round((dN - FN.top) * fN) - BN
                 }
-              }(this.container, Lt, this.keys.length);
-              if (null === At) return void this.shownSince.delete(Lt);
-              const bt = null !== (Rt = this.shownSince.get(Lt)) && void 0 !== Rt ? Rt : this.frame;
-              if (this.shownSince.set(Lt, bt), tt || this.frame - bt < 20) return;
-              tt = !0;
-              const Ut = (0, mt.h)(At);
-              null !== Ut ? (Tt.f.keep(ht, Ut), pt--) : this.shownSince.set(Lt, this.frame)
-            })), 0 === pt) return this.stop(), void this.onDone();
-          this.cancelFrame = Ot(this.Pm)
-        }, this.keys = (0, Tt.c)(pt), this.endAfter(6e4), this.cancelFrame = Ot(this.Pm)
+              }(this.container, tN, this.keys.length);
+              if (null === VN) return void this.shownSince.delete(tN);
+              const uN = null !== (ON = this.shownSince.get(tN)) && void 0 !== ON ? ON : this.frame;
+              if (this.shownSince.set(tN, uN), NN || this.frame - uN < 20) return;
+              NN = !0;
+              const KN = (0, rN.h)(VN);
+              null !== KN ? (dN.f.keep(eN, KN), nN--) : this.shownSince.set(tN, this.frame)
+            })), 0 === nN) return this.stop(), void this.onDone();
+          this.cancelFrame = LN(this.kr)
+        }, this.keys = (0, dN.e)(nN), this.endAfter(6e4), this.cancelFrame = LN(this.kr)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -75,160 +75,160 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(tt) {
+      endAfter(NN) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), tt))
+        }), NN))
       }
     }
-    var ft = ht(1504);
-    const Kt = (0, Lt.memo)((function(tt) {
+    var jN = eN(1521);
+    const TN = (0, tN.memo)((function(NN) {
       let {
-        people: pt,
-        onShown: ht,
-        onStills: et
-      } = tt;
-      const kt = (0, Lt.useRef)(null),
-        mt = (0, Lt.useRef)(ht);
-      mt.current = ht;
-      const Tt = (0, Lt.useRef)(!1),
-        Ot = (0, Lt.useRef)(null),
-        Kt = pt.map((tt => Object.entries((0, Rt.j)(tt.cosmetics)))),
-        it = JSON.stringify(Kt),
-        qt = (0, Lt.useMemo)((() => {
-          const tt = Kt.map(((tt, pt) => ({
-            cosmetics: tt,
-            size: 0 === pt ? Gt.d : Gt.e,
-            bC: null,
-            animation: bt.j,
-            lift: Gt.b
+        people: nN,
+        onShown: eN,
+        onStills: FN
+      } = NN;
+      const fN = (0, tN.useRef)(null),
+        rN = (0, tN.useRef)(eN);
+      rN.current = eN;
+      const dN = (0, tN.useRef)(!1),
+        LN = (0, tN.useRef)(null),
+        TN = nN.map((NN => Object.entries((0, ON.n)(NN.cosmetics)))),
+        hN = JSON.stringify(TN),
+        RN = (0, tN.useMemo)((() => {
+          const NN = TN.map(((NN, nN) => ({
+            cosmetics: NN,
+            size: 0 === nN ? HN.e : HN.i,
+            YG: null,
+            animation: uN.i,
+            lift: HN.d
           })));
           return {
-            figures: tt,
-            shown: tt.map((() => !0)),
+            figures: NN,
+            shown: NN.map((() => !0)),
             onDrawn: () => {
-              var tt, pt;
-              Tt.current = !0, null === (tt = Ot.current) || void 0 === tt || tt.drawn(), null === (pt = mt.current) || void 0 === pt || pt.call(mt, !0)
+              var NN, nN;
+              dN.current = !0, null === (NN = LN.current) || void 0 === NN || NN.drawn(), null === (nN = rN.current) || void 0 === nN || nN.call(rN, !0)
             }
           }
-        }), [it]);
-      (0, Ut.d)(kt, At.g, qt), (0, Lt.useEffect)((() => {
-        var tt;
-        Tt.current = !1, null === (tt = mt.current) || void 0 === tt || tt.call(mt, !1)
-      }), [qt]);
-      const ot = void 0 !== et;
-      return (0, Lt.useEffect)((() => {
-        if (!ot) return;
-        const tt = new rt(kt.current, pt, et);
-        return Tt.current && tt.drawn(), Ot.current = tt, () => {
-          tt.stop(), Ot.current = null
+        }), [hN]);
+      (0, KN.b)(fN, VN.c, RN), (0, tN.useEffect)((() => {
+        var NN;
+        dN.current = !1, null === (NN = rN.current) || void 0 === NN || NN.call(rN, !1)
+      }), [RN]);
+      const XN = void 0 !== FN;
+      return (0, tN.useEffect)((() => {
+        if (!XN) return;
+        const NN = new BN(fN.current, nN, FN);
+        return dN.current && NN.drawn(), LN.current = NN, () => {
+          NN.stop(), LN.current = null
         }
-      }), [ot, it]), (0, ft.jsx)("div", {
+      }), [XN, hN]), (0, jN.jsx)("div", {
         className: "PartyStripFigures",
-        ref: kt
+        ref: fN
       })
     }))
   },
-  40461: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At
+  40489: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN
     });
-    var Lt = ht(64),
-      Rt = ht(5143);
+    var tN = eN(77),
+      ON = eN(5229);
 
-    function At(tt, pt, ht) {
-      const At = (0, Lt.useRef)(null),
+    function VN(NN, nN, eN) {
+      const VN = (0, tN.useRef)(null),
         {
-          width: bt,
-          height: Ut
-        } = (0, Rt.e)(tt);
-      (0, Lt.useEffect)((() => {
-        const ht = pt(tt.current);
-        return At.current = ht, () => {
-          ht.close(), At.current = null
+          width: uN,
+          height: KN
+        } = (0, ON.e)(NN);
+      (0, tN.useEffect)((() => {
+        const eN = nN(NN.current);
+        return VN.current = eN, () => {
+          eN.close(), VN.current = null
         }
-      }), [tt, pt]), (0, Lt.useEffect)((() => {
-        bt <= 0 || Ut <= 0 || At.current.resize(bt, Ut)
-      }), [bt, Ut]), (0, Lt.useEffect)((() => {
-        At.current.show(ht)
-      }), [ht])
+      }), [NN, nN]), (0, tN.useEffect)((() => {
+        uN <= 0 || KN <= 0 || VN.current.resize(uN, KN)
+      }), [uN, KN]), (0, tN.useEffect)((() => {
+        VN.current.show(eN)
+      }), [eN])
     }
   },
-  40430: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Tt,
-      h: () => mt,
-      j: () => Gt
+  40459: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => dN,
+      f: () => rN,
+      i: () => HN
     });
-    var Lt = ht(40442),
-      Rt = ht(40437);
+    var tN = eN(40475),
+      ON = eN(40467);
 
-    function At(tt, pt) {
-      let [ht, Lt, Rt] = tt;
-      return [0, .5, 1].map((tt => ({
-        timeFraction: tt,
+    function VN(NN, nN) {
+      let [eN, tN, ON] = NN;
+      return [0, .5, 1].map((NN => ({
+        timeFraction: NN,
         rotation: {
-          LL: "catmull-rom-spline",
-          point: [ht, Lt, Rt + (.5 === tt ? pt : 0)]
+          Vt: "catmull-rom-spline",
+          point: [eN, tN, ON + (.5 === NN ? nN : 0)]
         }
       })))
     }
 
-    function bt(tt, pt, ht) {
+    function uN(NN, nN, eN) {
       return {
-        Sh: 3200,
+        Nt: 3200,
         loop: !0,
-        tL: {
+        et: {
           Root: {
-            timeline: [0, .5, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .5, 1].map((NN => ({
+              timeFraction: NN,
               position: {
-                LL: "catmull-rom-spline",
-                point: [0, .5 === tt ? .18 : 0, 0]
+                Vt: "catmull-rom-spline",
+                point: [0, .5 === NN ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .25, .75, 1].map((NN => ({
+              timeFraction: NN,
               rotation: {
-                LL: "catmull-rom-spline",
-                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
+                Vt: "catmull-rom-spline",
+                point: [0, .25 === NN ? .12 : .75 === NN ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: At(tt, ht)
+            timeline: VN(NN, eN)
           },
           ArmRightMesh: {
-            timeline: At(pt, -ht)
+            timeline: VN(nN, -eN)
           }
         }
       }
     }
-    const Ut = bt([0, 0, 0], [0, 0, 0], .07),
-      Gt = (0, Rt.c)((0, Lt.e)(Ut), "mobIdle"),
-      et = bt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      kt = bt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      mt = (0, Rt.c)((0, Lt.e)(et), "gunReady"),
-      Tt = (0, Rt.c)((0, Lt.e)(kt), "gunAimed")
+    const KN = uN([0, 0, 0], [0, 0, 0], .07),
+      HN = (0, ON.d)((0, tN.d)(KN), "mobIdle"),
+      FN = uN([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      fN = uN([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      rN = (0, ON.d)((0, tN.d)(FN), "gunReady"),
+      dN = (0, ON.d)((0, tN.d)(fN), "gunAimed")
   },
-  40437: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt,
-      d: () => At
+  40467: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      h: () => VN
     });
-    const Lt = new WeakMap;
+    const tN = new WeakMap;
 
-    function Rt(tt, pt) {
-      return Lt.set(tt, pt), tt
+    function ON(NN, nN) {
+      return tN.set(NN, nN), NN
     }
 
-    function At(tt) {
-      var pt;
-      return null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : null
+    function VN(NN) {
+      var nN;
+      return null !== (nN = tN.get(NN)) && void 0 !== nN ? nN : null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

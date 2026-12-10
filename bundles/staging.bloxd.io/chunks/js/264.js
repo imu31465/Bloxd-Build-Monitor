@@ -1,167 +1,167 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  37603: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      f: () => At,
-      i: () => Rt
+  37587: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => KN,
+      f: () => VN,
+      h: () => ON
     });
-    let Lt = "/";
+    let tN = "/";
 
-    function Rt(tt) {
-      Lt = tt
+    function ON(NN) {
+      tN = NN
     }
 
-    function At() {
-      return Lt
+    function VN() {
+      return tN
     }
-    let bt = !1;
-    async function Ut(tt, pt) {
-      if (!bt) {
-        bt = !0;
+    let uN = !1;
+    async function KN(NN, nN) {
+      if (!uN) {
+        uN = !0;
         try {
           const [{
-            reloadBloxd: Lt
+            reloadBloxd: tN
           }, {
-            NotificationProvider: Rt
-          }] = await Promise.all([Promise.resolve().then((() => ht(2169))), Promise.resolve().then((() => ht(1631)))]);
-          if (!tt || !0 === await Rt.showPromptPopup({
+            NotificationProvider: ON
+          }] = await Promise.all([Promise.resolve().then((() => eN(2152))), Promise.resolve().then((() => eN(1666)))]);
+          if (!NN || !0 === await ON.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Lt(pt)
-        } catch (Lt) {
-          console.error("Leaving the replay failed", Lt)
+            }).getResult()) return void tN(nN)
+        } catch (tN) {
+          console.error("Leaving the replay failed", tN)
         }
-        bt = !1
+        uN = !1
       }
     }
   },
-  45593: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => bt,
-      g: () => Gt,
-      h: () => At,
-      k: () => Ut,
-      l: () => et
+  45492: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => fN,
+      f: () => uN,
+      g: () => HN,
+      h: () => VN,
+      k: () => KN,
+      n: () => FN
     });
-    let Lt = null,
-      Rt = null;
+    let tN = null,
+      ON = null;
 
-    function At(tt, pt) {
-      return Lt = tt, Rt = null, Ut(pt), () => {
-        Lt === tt && (Lt = null, Rt = null)
+    function VN(NN, nN) {
+      return tN = NN, ON = null, KN(nN), () => {
+        tN === NN && (tN = null, ON = null)
       }
     }
 
-    function bt() {
-      return null === Rt ? null : {
-        ...Rt
+    function uN() {
+      return null === ON ? null : {
+        ...ON
       }
     }
 
-    function Ut(tt) {
-      var pt;
-      null !== (pt = Lt) && void 0 !== pt && pt(tt) && (Rt = {
-        ...tt
+    function KN(NN) {
+      var nN;
+      null !== (nN = tN) && void 0 !== nN && nN(NN) && (ON = {
+        ...NN
       })
     }
 
-    function Gt() {
-      return "undefined" === typeof location ? null : function(tt) {
-        const pt = new URLSearchParams(tt).get("renderDistanceMax");
-        if (null === pt || !/^\d{1,2}$/.test(pt)) return null;
-        const ht = Number(pt);
-        return ht >= 1 && ht <= 64 ? ht : null
+    function HN() {
+      return "undefined" === typeof location ? null : function(NN) {
+        const nN = new URLSearchParams(NN).get("renderDistanceMax");
+        if (null === nN || !/^\d{1,2}$/.test(nN)) return null;
+        const eN = Number(nN);
+        return eN >= 1 && eN <= 64 ? eN : null
       }(location.search)
     }
 
-    function et(tt, pt) {
-      return null === pt ? tt : {
-        horizontal: Math.min(tt.horizontal, pt),
-        vertical: tt.vertical
+    function FN(NN, nN) {
+      return null === nN ? NN : {
+        horizontal: Math.min(NN.horizontal, nN),
+        vertical: NN.vertical
       }
     }
 
-    function kt(tt, pt) {
-      return null === pt ? tt : et(null !== tt && void 0 !== tt ? tt : {
+    function fN(NN, nN) {
+      return null === nN ? NN : FN(null !== NN && void 0 !== NN ? NN : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, pt)
+      }, nN)
     }
   },
-  45606: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      e: () => At
+  45504: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => ON,
+      d: () => VN
     });
-    let Lt = null;
+    let tN = null;
 
-    function Rt(tt, pt) {
-      Lt = {
-        conn: tt,
-        reason: pt
+    function ON(NN, nN) {
+      tN = {
+        conn: NN,
+        reason: nN
       }
     }
 
-    function At(tt) {
-      var pt;
-      const ht = (null === (pt = Lt) || void 0 === pt ? void 0 : pt.conn) === tt ? Lt.reason : null;
-      return Lt = null, ht
+    function VN(NN) {
+      var nN;
+      const eN = (null === (nN = tN) || void 0 === nN ? void 0 : nN.conn) === NN ? tN.reason : null;
+      return tN = null, eN
     }
   },
-  39905: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => kt,
-      g: () => Gt,
-      j: () => Ut,
-      l: () => et
+  39889: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => fN,
+      h: () => HN,
+      j: () => KN,
+      m: () => FN
     });
-    var Lt = ht(2403);
-    let Rt = null,
-      At = 0;
-    const bt = new Set;
+    var tN = eN(2442);
+    let ON = null,
+      VN = 0;
+    const uN = new Set;
 
-    function Ut() {
-      return Rt
+    function KN() {
+      return ON
     }
 
-    function Gt() {
-      return At
+    function HN() {
+      return VN
     }
 
-    function et(tt) {
-      Rt = tt, At++, (0, Lt.b)();
-      for (const pt of bt) pt()
+    function FN(NN) {
+      ON = NN, VN++, (0, tN.e)();
+      for (const nN of uN) nN()
     }
 
-    function kt(tt) {
-      bt.add(tt)
+    function fN(NN) {
+      uN.add(NN)
     }
   },
-  45651: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      f: () => Rt
+  45559: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      f: () => ON
     });
-    let Lt = {
+    let tN = {
       fire: () => {},
       close: () => {}
     };
 
-    function Rt(tt) {
-      Lt = tt
+    function ON(NN) {
+      tN = NN
     }
 
-    function At() {
-      return Lt
+    function VN() {
+      return tN
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

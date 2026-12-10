@@ -1,17 +1,17 @@
 export const id = 15;
 export const ids = [15];
 export const modules = {
-  43755: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      f: () => bt,
-      i: () => Ut
+  43728: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => VN,
+      h: () => uN,
+      k: () => KN
     });
-    var Lt = ht(43762),
-      Rt = ht(26);
-    const At = "smp2OnboardingView",
-      bt = 5e3;
-    class Ut {
+    var tN = eN(43734),
+      ON = eN(27);
+    const VN = "smp2OnboardingView",
+      uN = 5e3;
+    class KN {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(tt) {
-        let [pt, ht, Rt] = tt;
-        const At = Lt.d[pt];
-        if (void 0 === At) return;
+      receivePath(NN) {
+        let [nN, eN, ON] = NN;
+        const VN = tN.f[nN];
+        if (void 0 === VN) return;
         const {
-          title: bt,
-          steps: Ut
-        } = Lt.c[At];
-        this.bm({
+          title: uN,
+          steps: KN
+        } = tN.d[VN];
+        this.dr({
           ...this.view,
-          path: ht < Ut.length ? {
-            title: bt,
-            steps: Ut,
-            step: ht,
-            progress: Rt
+          path: eN < KN.length ? {
+            title: uN,
+            steps: KN,
+            step: eN,
+            progress: ON
           } : null
         })
       }
-      receiveReward(tt) {
-        let [pt, ht] = tt;
-        const Rt = Lt.f[pt];
-        if (void 0 !== Rt && !this.seenRewardIds.has(ht)) {
-          var At;
-          if (this.seenRewardIds.add(ht), this.queued.push({
-              ...Rt,
-              id: ht
-            }), null === this.view.reward) this.bm({
+      receiveReward(NN) {
+        let [nN, eN] = NN;
+        const ON = tN.g[nN];
+        if (void 0 !== ON && !this.seenRewardIds.has(eN)) {
+          var VN;
+          if (this.seenRewardIds.add(eN), this.queued.push({
+              ...ON,
+              id: eN
+            }), null === this.view.reward) this.dr({
             ...this.view,
-            reward: null !== (At = this.queued.shift()) && void 0 !== At ? At : null
+            reward: null !== (VN = this.queued.shift()) && void 0 !== VN ? VN : null
           });
           this.runTimers()
         }
       }
-      setShowing(tt) {
-        this.showing = tt, this.runTimers()
+      setShowing(NN) {
+        this.showing = NN, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var tt;
-          this.rewardTimer = null, this.bm({
+          var NN;
+          this.rewardTimer = null, this.dr({
             ...this.view,
-            reward: null !== (tt = this.queued.shift()) && void 0 !== tt ? tt : null
+            reward: null !== (NN = this.queued.shift()) && void 0 !== NN ? NN : null
           }), this.runTimers()
-        }), bt)) : this.clearTimers()
+        }), uN)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      bm(tt) {
-        this.view = tt, Rt.m.bm(At, tt)
+      dr(NN) {
+        this.view = NN, ON.k.dr(VN, NN)
       }
     }
   },
-  43752: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      makeSmp2ClientGame: () => mt
+  43723: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      makeSmp2ClientGame: () => rN
     });
-    var Lt = ht(64);
-    const Rt = "smp2FirstSpawn",
-      At = "smp2Path",
-      bt = "smp2Reward";
-    var Ut = ht(2066),
-      Gt = ht(4455),
-      et = ht(3981),
-      kt = ht(43755);
+    var tN = eN(77);
+    const ON = "smp2FirstSpawn",
+      VN = "smp2Path",
+      uN = "smp2Reward";
+    var KN = eN(2080),
+      HN = eN(4543),
+      FN = eN(4036),
+      fN = eN(43728);
 
-    function mt() {
-      let tt = !1,
-        pt = !1,
-        mt = "loading",
-        Tt = !1;
-      const Ot = () => {
-          !tt || pt || Tt || "loading" === mt || (pt = !0, (0, Ut.g)({
+    function rN() {
+      let NN = !1,
+        nN = !1,
+        rN = "loading",
+        dN = !1;
+      const LN = () => {
+          !NN || nN || dN || "loading" === rN || (nN = !0, (0, KN.f)({
             id: "smp2.first_spawn",
-            value: mt
+            value: rN
           }))
         },
-        rt = new kt.i;
-      let ft = null;
+        BN = new fN.k;
+      let jN = null;
       return {
         onCreate: () => {
-          ht.e(187).then((() => ht(57923))).then((tt => {
+          eN.e(187).then((() => eN(58001))).then((NN => {
             let {
-              Smp2OnboardingUi: pt
-            } = tt;
-            Tt || (ft = (0, et.L)((0, Lt.createElement)(pt, {
-              store: rt
-            })), mt = "cards")
-          })).catch((tt => {
-            Tt || (mt = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Gt.f)(tt) ? " (chunk load failed)" : ""), tt))
-          })).finally(Ot)
+              Smp2OnboardingUi: nN
+            } = NN;
+            dN || (jN = (0, FN.R)((0, tN.createElement)(nN, {
+              store: BN
+            })), rN = "cards")
+          })).catch((NN => {
+            dN || (rN = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, HN.f)(NN) ? " (chunk load failed)" : ""), NN))
+          })).finally(LN)
         },
         onClose: () => {
-          var tt;
-          "loading" === mt && (mt = "no_cards"), Ot(), Tt = !0, null === (tt = ft) || void 0 === tt || tt(), rt.dispose()
+          var NN;
+          "loading" === rN && (rN = "no_cards"), LN(), dN = !0, null === (NN = jN) || void 0 === NN || NN(), BN.dispose()
         },
-        onReceivedMessageFromServer: (pt, ht) => {
-          pt === Rt ? (tt = !0, Ot()) : pt === At ? rt.receivePath(ht) : pt === bt && rt.receiveReward(ht)
+        onReceivedMessageFromServer: (nN, eN) => {
+          nN === ON ? (NN = !0, LN()) : nN === VN ? BN.receivePath(eN) : nN === uN && BN.receiveReward(eN)
         }
       }
     }
   },
-  43762: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      d: () => Lt,
-      f: () => Ut,
-      j: () => bt
+  43734: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN,
+      f: () => tN,
+      g: () => KN,
+      h: () => uN
     });
-    const Lt = ["starter_path", "portal_first"],
-      Rt = "Iron Pickaxe",
-      At = {
+    const tN = ["starter_path", "portal_first"],
+      ON = "Iron Pickaxe",
+      VN = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function bt(tt) {
-      return "logs" === tt.goal ? tt.amount : 1
+    function uN(NN) {
+      return "logs" === NN.goal ? NN.amount : 1
     }
-    const Ut = [{
+    const KN = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${Rt} is waiting for you`,
-      icon: Rt
+      text: `A free ${ON} is waiting for you`,
+      icon: ON
     }, {
       title: "Welcome back!",
-      text: `Here's your ${Rt}`,
-      icon: Rt
+      text: `Here's your ${ON}`,
+      icon: ON
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    Lt.flatMap((tt => [...At[tt].steps.map((pt => `${tt}:${pt.key}`)), `${tt}:done`]))
+    tN.flatMap((NN => [...VN[NN].steps.map((nN => `${NN}:${nN.key}`)), `${NN}:done`]))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

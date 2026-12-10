@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var tt = __webpack_require__.u,
-        pt = __webpack_require__.e,
-        ht = {},
-        Lt = {};
-      __webpack_require__.u = function(pt) {
-        return tt(pt) + (ht.hasOwnProperty(pt) ? "?" + ht[pt] : "")
-      }, __webpack_require__.e = function(Rt) {
-        return pt(Rt).catch((function(pt) {
-          var At = Lt.hasOwnProperty(Rt) ? Lt[Rt] : 4;
-          if (At < 1) {
-            var bt = tt(Rt);
-            if (pt.message = "Loading chunk " + Rt + " failed after 4 retries.\n(" + bt + ")", pt.request = bt, ht[Rt] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Lt[Rt]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === pt.code) {
-              var Ut = __webpack_require__.miniCssF(Rt);
-              pt.message = pt.message.replace("Loading chunk", "Loading CSS chunk").replace(bt, Ut), pt.request = Ut, "function" === typeof reportError ? reportError(pt) : console.error(pt);
-              var Gt = [];
-              return __webpack_require__.f.j(Rt, Gt), Promise.all(Gt)
+      var NN = __webpack_require__.u,
+        nN = __webpack_require__.e,
+        eN = {},
+        tN = {};
+      __webpack_require__.u = function(nN) {
+        return NN(nN) + (eN.hasOwnProperty(nN) ? "?" + eN[nN] : "")
+      }, __webpack_require__.e = function(ON) {
+        return nN(ON).catch((function(nN) {
+          var VN = tN.hasOwnProperty(ON) ? tN[ON] : 4;
+          if (VN < 1) {
+            var uN = NN(ON);
+            if (nN.message = "Loading chunk " + ON + " failed after 4 retries.\n(" + uN + ")", nN.request = uN, eN[ON] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete tN[ON]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === nN.code) {
+              var KN = __webpack_require__.miniCssF(ON);
+              nN.message = nN.message.replace("Loading chunk", "Loading CSS chunk").replace(uN, KN), nN.request = KN, "function" === typeof reportError ? reportError(nN) : console.error(nN);
+              var HN = [];
+              return __webpack_require__.f.j(ON, HN), Promise.all(HN)
             }
-            throw pt
+            throw nN
           }
-          return new Promise((function(tt) {
-            var pt = 4 - At + 1;
+          return new Promise((function(NN) {
+            var nN = 4 - VN + 1;
             setTimeout((function() {
-              var pt = "cache-bust=" + Date.now();
-              ht[Rt] = pt, Lt[Rt] = At - 1, tt(__webpack_require__.e(Rt))
-            }), function(tt) {
-              return 500 * Math.pow(2, tt)
-            }(pt))
+              var nN = "cache-bust=" + Date.now();
+              eN[ON] = nN, tN[ON] = VN - 1, NN(__webpack_require__.e(ON))
+            }), function(NN) {
+              return 500 * Math.pow(2, NN)
+            }(nN))
           }))
         }))
       }
     }
   })();
-  const tt = Math.SQRT1_2,
-    pt = Math.SQRT1_2 / 2,
-    ht = Math.sqrt(3) / 2,
-    Lt = 2 * tt,
-    Rt = 2 * pt + ht;
+  const NN = Math.SQRT1_2,
+    nN = Math.SQRT1_2 / 2,
+    eN = Math.sqrt(3) / 2,
+    tN = 2 * NN,
+    ON = 2 * nN + eN;
 
-  function At(pt, ht) {
-    const Lt = ht > 0 ? ht + 1 : 0,
-      At = .6 * pt - ht / tt;
-    return Math.max(0, Math.min(At, (pt - 2 * Lt) / Rt))
+  function VN(nN, eN) {
+    const tN = eN > 0 ? eN + 1 : 0,
+      VN = .6 * nN - eN / NN;
+    return Math.max(0, Math.min(VN, (nN - 2 * tN) / ON))
   }
-  const bt = [15, 15, 15],
-    Ut = {
+  const uN = [15, 15, 15],
+    KN = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function Gt(tt, pt, ht, bt) {
+  function HN(NN, nN, eN, uN) {
     const {
-      vertices: Ut,
-      uvs: Gt,
-      indices: et,
-      shades: kt
-    } = tt, Tt = function(tt, pt) {
-      const ht = At(tt, pt),
-        bt = Lt * ht,
-        Ut = Rt * ht;
+      vertices: KN,
+      uvs: HN,
+      indices: FN,
+      shades: fN
+    } = NN, dN = function(NN, nN) {
+      const eN = VN(NN, nN),
+        uN = tN * eN,
+        KN = ON * eN;
       return {
-        left: (tt - bt) / 2,
-        top: (tt - Ut) / 2,
-        width: bt,
-        height: Ut
+        left: (NN - uN) / 2,
+        top: (NN - KN) / 2,
+        width: uN,
+        height: KN
       }
-    }(ht, bt), Ot = new Float32Array(Ut.length);
-    for (let Lt = 0; Lt < Ut.length; Lt += 3) Ot[Lt] = Tt.left + Ut[Lt] * Tt.width, Ot[Lt + 1] = Tt.top + Ut[Lt + 1] * Tt.height, Ot[Lt + 2] = Ut[Lt + 2];
-    const rt = new Float32Array(ht * ht).fill(-1 / 0),
-      ft = new Uint8ClampedArray(ht * ht * 4),
-      Kt = 255 * tt.alphaCutoff;
-    for (let Lt = 0; Lt < et.length; Lt += 3) {
-      const [tt, Rt, At] = [et[Lt], et[Lt + 1], et[Lt + 2]], [bt, Ut, mt] = [3 * tt, 3 * Rt, 3 * At], [Tt, it, qt, ot, It, Qt] = [Ot[bt], Ot[bt + 1], Ot[Ut], Ot[Ut + 1], Ot[mt], Ot[mt + 1]], Yt = (qt - Tt) * (Qt - it) - (It - Tt) * (ot - it);
-      if (Math.abs(Yt) < 1e-9) continue;
-      const Bt = kt[Lt / 3],
-        [Dt, Mt, Ct, jt, lt, Xt] = [Gt[2 * tt], Gt[2 * tt + 1], Gt[2 * Rt], Gt[2 * Rt + 1], Gt[2 * At], Gt[2 * At + 1]],
-        st = Math.max(0, Math.floor(Math.min(Tt, qt, It))),
-        dt = Math.min(ht - 1, Math.ceil(Math.max(Tt, qt, It))),
-        Wt = Math.max(0, Math.floor(Math.min(it, ot, Qt))),
-        ut = Math.min(ht - 1, Math.ceil(Math.max(it, ot, Qt)));
-      for (let Lt = Wt; Lt <= ut; Lt++)
-        for (let tt = st; tt <= dt; tt++) {
-          const [Rt, At] = [tt + .5, Lt + .5], Gt = ((Rt - Tt) * (Qt - it) - (It - Tt) * (At - it)) / Yt, et = ((qt - Tt) * (At - it) - (Rt - Tt) * (ot - it)) / Yt, kt = 1 - Gt - et;
-          if (kt < 0 || Gt < 0 || et < 0) continue;
-          const st = kt * Ot[bt + 2] + Gt * Ot[Ut + 2] + et * Ot[mt + 2],
-            dt = Lt * ht + tt;
-          if (st <= rt[dt]) continue;
-          const Wt = Math.max(0, Math.min(pt.width - 1, Math.floor((kt * Dt + Gt * Ct + et * lt) * pt.width))),
-            ut = 4 * (Math.max(0, Math.min(pt.height - 1, Math.floor((kt * Mt + Gt * jt + et * Xt) * pt.height))) * pt.width + Wt);
-          pt.pixels[ut + 3] < Kt || (rt[dt] = st, ft[4 * dt] = pt.pixels[ut] * Bt, ft[4 * dt + 1] = pt.pixels[ut + 1] * Bt, ft[4 * dt + 2] = pt.pixels[ut + 2] * Bt, ft[4 * dt + 3] = 255)
+    }(eN, uN), LN = new Float32Array(KN.length);
+    for (let tN = 0; tN < KN.length; tN += 3) LN[tN] = dN.left + KN[tN] * dN.width, LN[tN + 1] = dN.top + KN[tN + 1] * dN.height, LN[tN + 2] = KN[tN + 2];
+    const BN = new Float32Array(eN * eN).fill(-1 / 0),
+      jN = new Uint8ClampedArray(eN * eN * 4),
+      TN = 255 * NN.alphaCutoff;
+    for (let tN = 0; tN < FN.length; tN += 3) {
+      const [NN, ON, VN] = [FN[tN], FN[tN + 1], FN[tN + 2]], [uN, KN, rN] = [3 * NN, 3 * ON, 3 * VN], [dN, hN, RN, XN, YN, gN] = [LN[uN], LN[uN + 1], LN[KN], LN[KN + 1], LN[rN], LN[rN + 1]], JN = (RN - dN) * (gN - hN) - (YN - dN) * (XN - hN);
+      if (Math.abs(JN) < 1e-9) continue;
+      const iN = fN[tN / 3],
+        [wN, ZN, bN, GN, sN, cN] = [HN[2 * NN], HN[2 * NN + 1], HN[2 * ON], HN[2 * ON + 1], HN[2 * VN], HN[2 * VN + 1]],
+        oN = Math.max(0, Math.floor(Math.min(dN, RN, YN))),
+        yN = Math.min(eN - 1, Math.ceil(Math.max(dN, RN, YN))),
+        CN = Math.max(0, Math.floor(Math.min(hN, XN, gN))),
+        MN = Math.min(eN - 1, Math.ceil(Math.max(hN, XN, gN)));
+      for (let tN = CN; tN <= MN; tN++)
+        for (let NN = oN; NN <= yN; NN++) {
+          const [ON, VN] = [NN + .5, tN + .5], HN = ((ON - dN) * (gN - hN) - (YN - dN) * (VN - hN)) / JN, FN = ((RN - dN) * (VN - hN) - (ON - dN) * (XN - hN)) / JN, fN = 1 - HN - FN;
+          if (fN < 0 || HN < 0 || FN < 0) continue;
+          const oN = fN * LN[uN + 2] + HN * LN[KN + 2] + FN * LN[rN + 2],
+            yN = tN * eN + NN;
+          if (oN <= BN[yN]) continue;
+          const CN = Math.max(0, Math.min(nN.width - 1, Math.floor((fN * wN + HN * bN + FN * sN) * nN.width))),
+            MN = 4 * (Math.max(0, Math.min(nN.height - 1, Math.floor((fN * ZN + HN * GN + FN * cN) * nN.height))) * nN.width + CN);
+          nN.pixels[MN + 3] < TN || (BN[yN] = oN, jN[4 * yN] = nN.pixels[MN] * iN, jN[4 * yN + 1] = nN.pixels[MN + 1] * iN, jN[4 * yN + 2] = nN.pixels[MN + 2] * iN, jN[4 * yN + 3] = 255)
         }
     }
-    return mt(ft, ht, bt), ft
+    return rN(jN, eN, uN), jN
   }
-  let et = NaN,
-    kt = new Int32Array(0);
+  let FN = NaN,
+    fN = new Int32Array(0);
 
-  function mt(tt, pt, ht) {
-    let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pt => 0 !== tt[4 * pt + 3];
-    const Rt = new Uint8Array(pt * pt);
-    for (let bt = 0; bt < pt * pt; bt++) Rt[bt] = Lt(bt) ? 1 : 0;
-    const At = (tt, ht) => tt >= 0 && ht >= 0 && tt < pt && ht < pt && 0 === Rt[ht * pt + tt],
-      Ut = new Float32Array(pt * pt).fill(1 / 0),
-      Gt = function(tt) {
-        if (tt !== et) {
-          const pt = Math.ceil(tt + 1),
-            ht = [];
-          for (let Lt = -pt; Lt <= pt; Lt++)
-            for (let Rt = -pt; Rt <= pt; Rt++) {
-              const pt = Rt * Rt + Lt * Lt;
-              pt > 0 && pt < (tt + 1) ** 2 && ht.push(Rt, Lt, pt)
+  function rN(NN, nN, eN) {
+    let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nN => 0 !== NN[4 * nN + 3];
+    const ON = new Uint8Array(nN * nN);
+    for (let uN = 0; uN < nN * nN; uN++) ON[uN] = tN(uN) ? 1 : 0;
+    const VN = (NN, eN) => NN >= 0 && eN >= 0 && NN < nN && eN < nN && 0 === ON[eN * nN + NN],
+      KN = new Float32Array(nN * nN).fill(1 / 0),
+      HN = function(NN) {
+        if (NN !== FN) {
+          const nN = Math.ceil(NN + 1),
+            eN = [];
+          for (let tN = -nN; tN <= nN; tN++)
+            for (let ON = -nN; ON <= nN; ON++) {
+              const nN = ON * ON + tN * tN;
+              nN > 0 && nN < (NN + 1) ** 2 && eN.push(ON, tN, nN)
             }
-          et = tt, kt = Int32Array.from(ht)
+          FN = NN, fN = Int32Array.from(eN)
         }
-        return kt
-      }(ht);
-    for (let bt = 0; bt < pt; bt++)
-      for (let tt = 0; tt < pt; tt++) {
-        if (1 === Rt[bt * pt + tt] && (At(tt - 1, bt) || At(tt + 1, bt) || At(tt, bt - 1) || At(tt, bt + 1)))
-          for (let ht = 0; ht < Gt.length; ht += 3) {
-            const Lt = tt + Gt[ht],
-              Rt = bt + Gt[ht + 1];
-            if (Lt >= 0 && Rt >= 0 && Lt < pt && Rt < pt) {
-              const tt = Rt * pt + Lt;
-              Ut[tt] = Math.min(Ut[tt], Gt[ht + 2])
+        return fN
+      }(eN);
+    for (let uN = 0; uN < nN; uN++)
+      for (let NN = 0; NN < nN; NN++) {
+        if (1 === ON[uN * nN + NN] && (VN(NN - 1, uN) || VN(NN + 1, uN) || VN(NN, uN - 1) || VN(NN, uN + 1)))
+          for (let eN = 0; eN < HN.length; eN += 3) {
+            const tN = NN + HN[eN],
+              ON = uN + HN[eN + 1];
+            if (tN >= 0 && ON >= 0 && tN < nN && ON < nN) {
+              const NN = ON * nN + tN;
+              KN[NN] = Math.min(KN[NN], HN[eN + 2])
             }
           }
       }
-    for (let et = 0; et < pt * pt; et++) 1 !== Rt[et] && Ut[et] !== 1 / 0 && (tt.set(bt, 4 * et), tt[4 * et + 3] = Math.round(255 * Math.min(1, ht + 1 - Math.sqrt(Ut[et]))))
+    for (let FN = 0; FN < nN * nN; FN++) 1 !== ON[FN] && KN[FN] !== 1 / 0 && (NN.set(uN, 4 * FN), NN[4 * FN + 3] = Math.round(255 * Math.min(1, eN + 1 - Math.sqrt(KN[FN]))))
   }
-  const Tt = {
+  const dN = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    Ot = {
+    LN = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    rt = {
+    BN = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const ft = 1e-6;
+  const jN = 1e-6;
 
-  function Kt(tt, pt, ht, Lt) {
+  function TN(NN, nN, eN, tN) {
     let {
-      origin: Rt,
-      across: At,
-      down: bt,
-      texture: Ut,
-      rect: [Gt, et, kt, mt],
-      shade: Tt
-    } = Lt;
-    const Ot = At.x * bt.y - At.y * bt.x;
-    if (Math.abs(Ot) < 1e-9) return;
-    const rt = [Rt.x, Rt.x + At.x, Rt.x + bt.x, Rt.x + At.x + bt.x],
-      Kt = [Rt.y, Rt.y + At.y, Rt.y + bt.y, Rt.y + At.y + bt.y],
-      it = Math.max(0, Math.floor(Math.min(...rt))),
-      qt = Math.min(ht - 1, Math.ceil(Math.max(...rt))),
-      ot = Math.max(0, Math.floor(Math.min(...Kt))),
-      It = Math.min(ht - 1, Math.ceil(Math.max(...Kt)));
-    for (let Qt = ot; Qt <= It; Qt++)
-      for (let Lt = it; Lt <= qt; Lt++) {
-        const rt = Lt + .5 - Rt.x,
-          Kt = Qt + .5 - Rt.y,
-          it = (rt * bt.y - Kt * bt.x) / Ot,
-          qt = (At.x * Kt - At.y * rt) / Ot;
-        if (it < -ft || it > 1 + ft || qt < -ft || qt > 1 + ft) continue;
-        const ot = Qt * ht + Lt;
-        pt[ot] = 1;
-        const It = Gt + Math.min(Math.max(it, 0), 1) * (kt - Gt),
-          Yt = et + Math.min(Math.max(qt, 0), 1) * (mt - et),
-          Bt = Math.min(Ut.width - 1, Math.floor(It * Ut.width)),
-          Dt = 4 * (Math.min(Ut.height - 1, Math.floor(Yt * Ut.height)) * Ut.width + Bt),
-          Mt = Ut.pixels[Dt + 3] / 255;
-        if (0 === Mt) continue;
-        const Ct = 4 * ot,
-          jt = tt[Ct + 3] / 255 * (1 - Mt),
-          lt = Mt + jt;
-        for (let pt = 0; pt < 3; pt++) tt[Ct + pt] = (Ut.pixels[Dt + pt] * Tt * Mt + tt[Ct + pt] * jt) / lt;
-        tt[Ct + 3] = 255 * lt
+      origin: ON,
+      across: VN,
+      down: uN,
+      texture: KN,
+      rect: [HN, FN, fN, rN],
+      shade: dN
+    } = tN;
+    const LN = VN.x * uN.y - VN.y * uN.x;
+    if (Math.abs(LN) < 1e-9) return;
+    const BN = [ON.x, ON.x + VN.x, ON.x + uN.x, ON.x + VN.x + uN.x],
+      TN = [ON.y, ON.y + VN.y, ON.y + uN.y, ON.y + VN.y + uN.y],
+      hN = Math.max(0, Math.floor(Math.min(...BN))),
+      RN = Math.min(eN - 1, Math.ceil(Math.max(...BN))),
+      XN = Math.max(0, Math.floor(Math.min(...TN))),
+      YN = Math.min(eN - 1, Math.ceil(Math.max(...TN)));
+    for (let gN = XN; gN <= YN; gN++)
+      for (let tN = hN; tN <= RN; tN++) {
+        const BN = tN + .5 - ON.x,
+          TN = gN + .5 - ON.y,
+          hN = (BN * uN.y - TN * uN.x) / LN,
+          RN = (VN.x * TN - VN.y * BN) / LN;
+        if (hN < -jN || hN > 1 + jN || RN < -jN || RN > 1 + jN) continue;
+        const XN = gN * eN + tN;
+        nN[XN] = 1;
+        const YN = HN + Math.min(Math.max(hN, 0), 1) * (fN - HN),
+          JN = FN + Math.min(Math.max(RN, 0), 1) * (rN - FN),
+          iN = Math.min(KN.width - 1, Math.floor(YN * KN.width)),
+          wN = 4 * (Math.min(KN.height - 1, Math.floor(JN * KN.height)) * KN.width + iN),
+          ZN = KN.pixels[wN + 3] / 255;
+        if (0 === ZN) continue;
+        const bN = 4 * XN,
+          GN = NN[bN + 3] / 255 * (1 - ZN),
+          sN = ZN + GN;
+        for (let nN = 0; nN < 3; nN++) NN[bN + nN] = (KN.pixels[wN + nN] * dN * ZN + NN[bN + nN] * GN) / sN;
+        NN[bN + 3] = 255 * sN
       }
   }
 
-  function it(tt, pt, ht) {
-    const Lt = tt.get(pt);
-    if (void 0 === Lt) throw new Error(`no ${ht} was sent for ${pt.slice(0,100)}`);
-    return Lt
+  function hN(NN, nN, eN) {
+    const tN = NN.get(nN);
+    if (void 0 === tN) throw new Error(`no ${eN} was sent for ${nN.slice(0,100)}`);
+    return tN
   }
-  const qt = {
-      pixelsOf(tt) {
-        const pt = new OffscreenCanvas(tt.width, tt.height),
-          ht = pt.getContext("2d");
-        if (!ht) throw new Error("no 2D context");
-        return ht.drawImage(tt, 0, 0), tt.close(), {
-          width: pt.width,
-          height: pt.height,
-          pixels: ht.getImageData(0, 0, pt.width, pt.height).data
+  const RN = {
+      pixelsOf(NN) {
+        const nN = new OffscreenCanvas(NN.width, NN.height),
+          eN = nN.getContext("2d");
+        if (!eN) throw new Error("no 2D context");
+        return eN.drawImage(NN, 0, 0), NN.close(), {
+          width: nN.width,
+          height: nN.height,
+          pixels: eN.getImageData(0, 0, nN.width, nN.height).data
         }
       },
-      async encode(tt, pt) {
-        const ht = new OffscreenCanvas(pt, pt),
-          Lt = ht.getContext("2d");
-        if (!Lt) throw new Error("no 2D context");
-        Lt.putImageData(new ImageData(tt, pt, pt), 0, 0);
-        const Rt = await ht.convertToBlob();
-        return new Promise(((tt, pt) => {
-          const ht = new FileReader;
-          ht.onload = () => {
-            tt(ht.result)
-          }, ht.onerror = () => {
-            var tt;
-            pt(null !== (tt = ht.error) && void 0 !== tt ? tt : new Error("the icon did not encode"))
-          }, ht.readAsDataURL(Rt)
+      async encode(NN, nN) {
+        const eN = new OffscreenCanvas(nN, nN),
+          tN = eN.getContext("2d");
+        if (!tN) throw new Error("no 2D context");
+        tN.putImageData(new ImageData(NN, nN, nN), 0, 0);
+        const ON = await eN.convertToBlob();
+        return new Promise(((NN, nN) => {
+          const eN = new FileReader;
+          eN.onload = () => {
+            NN(eN.result)
+          }, eN.onerror = () => {
+            var NN;
+            nN(null !== (NN = eN.error) && void 0 !== NN ? NN : new Error("the icon did not encode"))
+          }, eN.readAsDataURL(ON)
         }))
       }
     },
-    ot = globalThis.WorkerGlobalScope;
-  void 0 !== ot && globalThis instanceof ot && function(Lt, Rt) {
-    const bt = new Map,
-      et = new Map,
-      kt = (tt, pt, ht) => {
+    XN = globalThis.WorkerGlobalScope;
+  void 0 !== XN && globalThis instanceof XN && function(tN, ON) {
+    const uN = new Map,
+      FN = new Map,
+      fN = (NN, nN, eN) => {
         (async () => {
           try {
-            Lt.postMessage({
+            tN.postMessage({
               type: "drawn",
-              id: tt,
-              url: await Rt.encode(ht(), pt)
+              id: NN,
+              url: await ON.encode(eN(), nN)
             })
-          } catch (At) {
-            Lt.postMessage({
+          } catch (VN) {
+            tN.postMessage({
               type: "failed",
-              message: String(At)
+              message: String(VN)
             })
           }
         })()
       };
-    Lt.onmessage = Lt => {
+    tN.onmessage = tN => {
       let {
-        data: ft
-      } = Lt;
-      if ("texture" === ft.type) bt.set(ft.url, Rt.pixelsOf(ft.bitmap));
-      else if ("model" === ft.type) et.set(ft.name, {
-        geometry: ft.geometry,
-        texture: Rt.pixelsOf(ft.bitmap)
+        data: jN
+      } = tN;
+      if ("texture" === jN.type) uN.set(jN.url, ON.pixelsOf(jN.bitmap));
+      else if ("model" === jN.type) FN.set(jN.name, {
+        geometry: jN.geometry,
+        texture: ON.pixelsOf(jN.bitmap)
       });
-      else if ("draw" === ft.type) {
+      else if ("draw" === jN.type) {
         const {
-          id: Lt,
-          top: Rt,
-          left: Gt,
-          right: et,
-          itemType: qt,
-          size: ot,
-          outlineWidth: It
-        } = ft;
-        kt(Lt, ot, (() => function(Lt, Rt, bt, Gt) {
-          const et = At(bt, Gt),
-            kt = et * tt,
-            Tt = et * pt,
-            Ot = et * ht,
-            rt = Math.max(...Rt.boxes.map((tt => tt[4]))),
-            ft = bt / 2,
-            it = Tt + (bt - Tt - Tt - rt * Ot) / 2,
-            qt = (tt, pt, ht) => ({
-              x: ft + (tt - ht) * kt,
-              y: it - Tt + (tt + ht) * Tt + (rt - pt) * Ot
+          id: tN,
+          top: ON,
+          left: HN,
+          right: FN,
+          itemType: RN,
+          size: XN,
+          outlineWidth: YN
+        } = jN;
+        fN(tN, XN, (() => function(tN, ON, uN, HN) {
+          const FN = VN(uN, HN),
+            fN = FN * NN,
+            dN = FN * nN,
+            LN = FN * eN,
+            BN = Math.max(...ON.boxes.map((NN => NN[4]))),
+            jN = uN / 2,
+            hN = dN + (uN - dN - dN - BN * LN) / 2,
+            RN = (NN, nN, eN) => ({
+              x: jN + (NN - eN) * fN,
+              y: hN - dN + (NN + eN) * dN + (BN - nN) * LN
             }),
-            ot = (tt, pt, ht, Lt, At, bt) => ({
-              origin: tt,
+            XN = (NN, nN, eN, tN, VN, uN) => ({
+              origin: NN,
               across: {
-                x: pt.x - tt.x,
-                y: pt.y - tt.y
+                x: nN.x - NN.x,
+                y: nN.y - NN.y
               },
               down: {
-                x: ht.x - tt.x,
-                y: ht.y - tt.y
+                x: eN.x - NN.x,
+                y: eN.y - NN.y
               },
-              texture: Lt,
-              rect: Rt.cropFaces ? At : [0, 0, 1, 1],
-              shade: bt
+              texture: tN,
+              rect: ON.cropFaces ? VN : [0, 0, 1, 1],
+              shade: uN
             }),
-            It = new Uint8ClampedArray(bt * bt * 4),
-            Qt = new Uint8Array(bt * bt),
-            Yt = Ut;
-          for (const [tt, pt, ht, At, Ut, mt] of Rt.boxes) {
-            const Rt = ot(qt(At, Ut, mt), qt(At, Ut, ht), qt(At, pt, mt), Lt.right, [1 - mt, 1 - Ut, 1 - ht, 1 - pt], Yt.right),
-              Gt = ot(qt(tt, Ut, mt), qt(At, Ut, mt), qt(tt, pt, mt), Lt.left, [tt, 1 - Ut, At, 1 - pt], Yt.left),
-              et = ot(qt(tt, Ut, ht), qt(At, Ut, ht), qt(tt, Ut, mt), Lt.top, [tt, ht, At, mt], Yt.top);
-            for (const tt of [Rt, Gt, et]) Kt(It, Qt, bt, tt)
+            YN = new Uint8ClampedArray(uN * uN * 4),
+            gN = new Uint8Array(uN * uN),
+            JN = KN;
+          for (const [NN, nN, eN, VN, KN, rN] of ON.boxes) {
+            const ON = XN(RN(VN, KN, rN), RN(VN, KN, eN), RN(VN, nN, rN), tN.right, [1 - rN, 1 - KN, 1 - eN, 1 - nN], JN.right),
+              HN = XN(RN(NN, KN, rN), RN(VN, KN, rN), RN(NN, nN, rN), tN.left, [NN, 1 - KN, VN, 1 - nN], JN.left),
+              FN = XN(RN(NN, KN, eN), RN(VN, KN, eN), RN(NN, KN, rN), tN.top, [NN, eN, VN, rN], JN.top);
+            for (const NN of [ON, HN, FN]) TN(YN, gN, uN, NN)
           }
-          return mt(It, bt, Gt, (tt => 1 === Qt[tt])), It
+          return rN(YN, uN, HN, (NN => 1 === gN[NN])), YN
         }({
-          top: it(bt, Rt, "texture"),
-          left: it(bt, Gt, "texture"),
-          right: it(bt, et, "texture")
-        }, function(tt) {
-          return "SlabBlock" === tt ? Ot : "StairsBlock" === tt ? rt : Tt
-        }(qt), ot, It)))
+          top: hN(uN, ON, "texture"),
+          left: hN(uN, HN, "texture"),
+          right: hN(uN, FN, "texture")
+        }, function(NN) {
+          return "SlabBlock" === NN ? LN : "StairsBlock" === NN ? BN : dN
+        }(RN), XN, YN)))
       } else {
         const {
-          id: tt,
-          name: pt,
-          size: ht,
-          outlineWidth: Lt
-        } = ft;
-        kt(tt, ht, (() => {
+          id: NN,
+          name: nN,
+          size: eN,
+          outlineWidth: tN
+        } = jN;
+        fN(NN, eN, (() => {
           const {
-            geometry: tt,
-            texture: Rt
-          } = it(et, pt, "model");
-          return Gt(tt, Rt, ht, Lt)
+            geometry: NN,
+            texture: ON
+          } = hN(FN, nN, "model");
+          return HN(NN, ON, eN, tN)
         }))
       }
-    }, Lt.postMessage({
+    }, tN.postMessage({
       type: "started"
     })
-  }(globalThis, qt)
+  }(globalThis, RN)
 })();

@@ -1,183 +1,183 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  40774: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Kt,
-      i: () => qt,
-      j: () => Ot,
-      k: () => It,
-      l: () => Tt,
-      m: () => ot,
-      q: () => it
+  40798: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => TN,
+      g: () => RN,
+      h: () => LN,
+      k: () => YN,
+      m: () => dN,
+      q: () => XN,
+      u: () => hN
     });
-    var Lt = ht(37430),
-      Rt = ht(3981),
-      At = ht(3986),
-      bt = ht(11320),
-      Ut = ht(1760),
-      Gt = ht(40267),
-      et = ht(64),
-      kt = ht(77),
-      mt = ht(1504);
+    var tN = eN(37406),
+      ON = eN(4036),
+      VN = eN(4044),
+      uN = eN(11504),
+      KN = eN(1791),
+      HN = eN(40279),
+      FN = eN(77),
+      fN = eN(99),
+      rN = eN(1521);
 
-    function Tt() {
-      var tt;
-      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
-        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
+    function dN() {
+      var NN;
+      return (0, KN.f)(ON.d, (0, ON.z)()), (0, rN.jsx)(rN.Fragment, {
+        children: null === (NN = (0, ON.z)()) || void 0 === NN ? void 0 : NN.content
       })
     }
 
-    function Ot(tt) {
-      var pt;
+    function LN(NN) {
+      var nN;
       let {
-        show: ht
-      } = tt;
-      (0, Ut.i)(Rt.e, (0, Rt.v)());
-      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
-      return (0, et.useEffect)((() => {
-        var tt;
-        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
-      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
-        showing: ht,
+        show: eN
+      } = NN;
+      (0, KN.f)(ON.d, (0, ON.z)());
+      const HN = null === (nN = (0, ON.z)()) || void 0 === nN ? void 0 : nN.menu;
+      return (0, FN.useEffect)((() => {
+        var NN;
+        eN || (null === HN || void 0 === HN || null === (NN = HN.onClose) || void 0 === NN || NN.call(HN), (0, VN.u)())
+      }), [eN, HN]), (0, FN.useEffect)((() => eN ? (0, uN.e)(VN.F, VN.i) : void 0), [eN]), (0, rN.jsx)(tN.e, {
+        showing: eN,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
+        children: null === HN || void 0 === HN ? void 0 : HN.content
       })
     }
-    const rt = new Map;
+    const BN = new Map;
 
-    function ft(tt) {
-      let pt = rt.get(tt);
-      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
+    function jN(NN) {
+      let nN = BN.get(NN);
+      return nN || (nN = new HN.e, BN.set(NN, nN)), nN
     }
 
-    function Kt(tt) {
+    function TN(NN) {
       let {
-        placement: pt = "bottom"
-      } = tt;
-      const ht = (0, et.useRef)(null);
-      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
-        ref: ht,
-        id: `clientGameHud-${pt}`,
+        placement: nN = "bottom"
+      } = NN;
+      const eN = (0, FN.useRef)(null);
+      return (0, FN.useLayoutEffect)((() => jN(nN).claim(eN.current)), [nN]), (0, rN.jsx)("div", {
+        ref: eN,
+        id: `clientGameHud-${nN}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function it(tt) {
-      return (0, Gt.h)(ft(tt))
+    function hN(NN) {
+      return (0, HN.g)(jN(NN))
     }
 
-    function qt(tt) {
+    function RN(NN) {
       let {
-        children: pt,
-        placement: ht = "bottom"
-      } = tt;
-      const Lt = it(ht);
-      return Lt ? (0, kt.createPortal)(pt, Lt) : null
+        children: nN,
+        placement: eN = "bottom"
+      } = NN;
+      const tN = hN(eN);
+      return tN ? (0, fN.createPortal)(nN, tN) : null
     }
-    const ot = new Gt.d;
+    const XN = new HN.e;
 
-    function It() {
-      const tt = (0, Gt.h)(ot);
-      return (0, mt.jsx)("div", {
+    function YN() {
+      const NN = (0, HN.g)(XN);
+      return (0, rN.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === tt ? void 0 : {
-          "--top-hud-floor": `${tt}px`
+        style: null === NN ? void 0 : {
+          "--top-hud-floor": `${NN}px`
         },
-        children: (0, mt.jsx)(Kt, {
+        children: (0, rN.jsx)(TN, {
           placement: "topCentre"
         })
       })
     }
   },
-  37430: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At
+  37406: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => VN
     });
-    var Lt = ht(6443),
-      Rt = ht(6450);
+    var tN = eN(6491),
+      ON = eN(6499);
 
-    function At(tt) {
+    function VN(NN) {
       let {
-        children: pt,
-        showing: ht,
-        globallyUniqueKey: At,
-        alwaysMountChildren: bt = !1,
-        doGameplayStartStopOnShow: Ut = !0,
-        keepsMovement: Gt = !1
-      } = tt;
-      return (0, Rt.b)(!0, ht, At, Gt), (0, Lt.d)(Ut, ht), ht || bt ? pt : null
+        children: nN,
+        showing: eN,
+        globallyUniqueKey: VN,
+        alwaysMountChildren: uN = !1,
+        doGameplayStartStopOnShow: KN = !0,
+        keepsMovement: HN = !1
+      } = NN;
+      return (0, ON.e)(!0, eN, VN, HN), (0, tN.e)(KN, eN), eN || uN ? nN : null
     }
   },
-  11320: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => Rt
+  11504: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN,
+      e: () => ON
     });
-    let Lt = null;
-    const Rt = function(tt) {
-        const pt = {
-          cycle: tt,
+    let tN = null;
+    const ON = function(NN) {
+        const nN = {
+          cycle: NN,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Lt = pt, () => {
-          Lt === pt && (Lt = null)
+        return tN = nN, () => {
+          tN === nN && (tN = null)
         }
       },
-      At = () => {
-        var tt;
-        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
+      VN = () => {
+        var NN;
+        return null !== (NN = tN) && void 0 !== NN && NN.canCycle() ? tN.cycle : null
       }
   },
-  40933: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Rt,
-      f: () => At
+  40962: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => ON,
+      e: () => VN
     });
-    const Lt = new Map;
+    const tN = new Map;
 
-    function Rt(tt) {
-      var pt;
-      return null === tt ? null : null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : null
+    function ON(NN) {
+      var nN;
+      return null === NN ? null : null !== (nN = tN.get(NN)) && void 0 !== nN ? nN : null
     }
 
-    function At(tt, pt) {
-      return Lt.set(tt, pt), () => {
-        Lt.get(tt) === pt && Lt.delete(tt)
+    function VN(NN, nN) {
+      return tN.set(NN, nN), () => {
+        tN.get(NN) === nN && tN.delete(NN)
       }
     }
   },
-  42725: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt
+  42733: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN
     });
-    var Lt = ht(42727);
-    const Rt = [0, 0, 0];
-    class At {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt;
-        this.pool = tt, this.origin = pt, this.count = 0, this.free = []
+    var tN = eN(42738);
+    const ON = [0, 0, 0];
+    class VN {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON;
+        this.pool = NN, this.origin = nN, this.count = 0, this.free = []
       }
       take() {
-        var tt;
-        const pt = null !== (tt = this.free.pop()) && void 0 !== tt ? tt : this.count++;
-        return pt >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, pt + 1)), this.hide(pt), pt
+        var NN;
+        const nN = null !== (NN = this.free.pop()) && void 0 !== NN ? NN : this.count++;
+        return nN >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, nN + 1)), this.hide(nN), nN
       }
-      release(tt) {
-        this.hide(tt), this.free.push(tt)
+      release(NN) {
+        this.hide(NN), this.free.push(NN)
       }
-      write(tt, pt, ht, Rt) {
+      write(NN, nN, eN, ON) {
         const {
-          records: At
+          records: VN
         } = this.pool, {
-          origin: bt
-        } = this, Ut = tt * Lt.e;
-        At[Ut] = pt - bt[0], At[Ut + 1] = ht - bt[1], At[Ut + 2] = Rt - bt[2], At[Ut + Lt.g] = 0, this.pool.markDirty(tt)
+          origin: uN
+        } = this, KN = NN * tN.d;
+        VN[KN] = nN - uN[0], VN[KN + 1] = eN - uN[1], VN[KN + 2] = ON - uN[2], VN[KN + tN.g] = 0, this.pool.markDirty(NN)
       }
-      hide(tt) {
-        this.pool.records[tt * Lt.e + Lt.g] = 1, this.pool.markDirty(tt)
+      hide(NN) {
+        this.pool.records[NN * tN.d + tN.g] = 1, this.pool.markDirty(NN)
       }
       commit() {
         this.pool.commit(this.count)
@@ -186,86 +186,86 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class bt {
-      constructor(tt, pt, ht) {
-        this.api = tt, this.model = pt, this.initialCapacity = ht, this.kinds = new Map, this.origin = [0, 0, 0]
+    class uN {
+      constructor(NN, nN, eN) {
+        this.api = NN, this.model = nN, this.initialCapacity = eN, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(tt) {
-        let pt = this.kinds.get(tt);
-        if (void 0 === pt) {
-          const ht = this.api.createInstancePool({
+      kindOf(NN) {
+        let nN = this.kinds.get(NN);
+        if (void 0 === nN) {
+          const eN = this.api.createInstancePool({
             ...this.model,
-            item: tt
+            item: NN
           }, this.initialCapacity);
-          null === ht || void 0 === ht || ht.setOrigin(this.origin[0], this.origin[1], this.origin[2]), pt = ht && new At(ht, this.origin), this.kinds.set(tt, pt)
+          null === eN || void 0 === eN || eN.setOrigin(this.origin[0], this.origin[1], this.origin[2]), nN = eN && new VN(eN, this.origin), this.kinds.set(NN, nN)
         }
-        return pt
+        return nN
       }
-      follow(tt) {
+      follow(NN) {
         const {
-          origin: pt
+          origin: nN
         } = this;
-        if (Math.abs(tt[0] - pt[0]) <= 512 && Math.abs(tt[1] - pt[1]) <= 512 && Math.abs(tt[2] - pt[2]) <= 512) return !1;
-        pt[0] = Math.floor(tt[0]), pt[1] = Math.floor(tt[1]), pt[2] = Math.floor(tt[2]);
-        for (const ht of this.kinds.values()) null === ht || void 0 === ht || ht.pool.setOrigin(pt[0], pt[1], pt[2]);
+        if (Math.abs(NN[0] - nN[0]) <= 512 && Math.abs(NN[1] - nN[1]) <= 512 && Math.abs(NN[2] - nN[2]) <= 512) return !1;
+        nN[0] = Math.floor(NN[0]), nN[1] = Math.floor(NN[1]), nN[2] = Math.floor(NN[2]);
+        for (const eN of this.kinds.values()) null === eN || void 0 === eN || eN.pool.setOrigin(nN[0], nN[1], nN[2]);
         return !0
       }
       commit() {
-        for (const tt of this.kinds.values()) null === tt || void 0 === tt || tt.commit()
+        for (const NN of this.kinds.values()) null === NN || void 0 === NN || NN.commit()
       }
       dispose() {
-        for (const tt of this.kinds.values()) null === tt || void 0 === tt || tt.dispose();
+        for (const NN of this.kinds.values()) null === NN || void 0 === NN || NN.dispose();
         this.kinds.clear()
       }
     }
   },
-  40267: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      h: () => At
+  40279: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON,
+      g: () => VN
     });
-    var Lt = ht(64);
-    class Rt {
+    var tN = eN(77);
+    class ON {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(tt) {
-        if (tt !== this.value) {
-          this.value = tt;
-          for (const tt of this.listeners) tt()
+      set(NN) {
+        if (NN !== this.value) {
+          this.value = NN;
+          for (const NN of this.listeners) NN()
         }
       }
-      claim(tt) {
-        return this.set(tt), () => {
-          this.value === tt && this.set(null)
+      claim(NN) {
+        return this.set(NN), () => {
+          this.value === NN && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      subscribe(NN) {
+        return this.listeners.add(NN), () => {
+          this.listeners.delete(NN)
         }
       }
     }
 
-    function At(tt) {
-      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
-      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
-        ht(tt.get())
-      })))), [tt]), pt
+    function VN(NN) {
+      const [nN, eN] = (0, tN.useState)((() => NN.get()));
+      return (0, tN.useEffect)((() => (eN(NN.get()), NN.subscribe((() => {
+        eN(NN.get())
+      })))), [NN]), nN
     }
   },
-  42676: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At,
-      h: () => rt
+  42688: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      f: () => BN
     });
-    var Lt = ht(864),
-      Rt = ht(41846);
-    const At = 1.2,
-      bt = {
+    var tN = eN(888),
+      ON = eN(41842);
+    const VN = 1.2,
+      uN = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -277,10 +277,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        He: .5,
-        JRt: !1
+        aF: .5,
+        zON: !1
       },
-      Ut = {
+      KN = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -291,24 +291,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        He: .5,
-        JRt: !1
+        aF: .5,
+        zON: !1
       },
-      Gt = {
+      HN = {
         physicsBodyDimensions: {
-          width: Lt.e.Bi,
-          height: Lt.e.Di
+          width: tN.d.Rh,
+          height: tN.d.Xh
         },
         hitBoxDimensions: {
-          width: Lt.e.Bi + .4,
-          height: Lt.e.Di + .6
+          width: tN.d.Rh + .4,
+          height: tN.d.Xh + .6
         },
-        eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
-        rideHeight: Lt.e.Di - .3,
-        He: .5,
-        JRt: !1
+        eyeHeight: tN.d.Xh * tN.d.playerEyeToHeightRatio,
+        rideHeight: tN.d.Xh - .3,
+        aF: .5,
+        zON: !1
       },
-      et = {
+      FN = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -319,10 +319,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        He: .5,
-        JRt: !1
+        aF: .5,
+        zON: !1
       },
-      kt = {
+      fN = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -333,10 +333,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        He: .5,
-        JRt: !1
+        aF: .5,
+        zON: !1
       },
-      mt = {
+      rN = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -347,10 +347,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        He: .5,
-        JRt: !1
+        aF: .5,
+        zON: !1
       },
-      Tt = {
+      dN = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -361,24 +361,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        He: .5,
-        JRt: !1
+        aF: .5,
+        zON: !1
       },
-      Ot = {
+      LN = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: Lt.e.Bi,
-            height: Lt.e.Di
+            width: tN.d.Rh,
+            height: tN.d.Xh
           },
           hitBoxDimensions: {
-            width: Lt.e.Bi + .4,
-            height: Lt.e.Di + .6
+            width: tN.d.Rh + .4,
+            height: tN.d.Xh + .6
           },
-          eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
-          rideHeight: Lt.e.Di - .1,
-          He: Rt.f.He,
-          JRt: !0
+          eyeHeight: tN.d.Xh * tN.d.playerEyeToHeightRatio,
+          rideHeight: tN.d.Xh - .1,
+          aF: ON.g.aF,
+          zON: !0
         },
         Pig: {
           poseNameRise: {
@@ -394,8 +394,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -408,8 +408,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -422,8 +422,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -436,23 +436,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Camel: {
-          modelScale: At,
+          modelScale: VN,
           physicsBodyDimensions: {
-            width: .5 * At,
-            height: 2.1 * At
+            width: .5 * VN,
+            height: 2.1 * VN
           },
           hitBoxDimensions: {
-            width: 1.6 * At,
-            height: 2.3 * At
+            width: 1.6 * VN,
+            height: 2.3 * VN
           },
-          eyeHeight: 2.1 * At,
-          rideHeight: 1.5 * At,
-          He: .5,
-          JRt: !1
+          eyeHeight: 2.1 * VN,
+          rideHeight: 1.5 * VN,
+          aF: .5,
+          zON: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -465,37 +465,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
-        "Cave Golem": bt,
+        "Cave Golem": uN,
         "Draugr Zombie": {
-          ...Gt,
+          ...HN,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": Gt,
-        "Frost Golem": bt,
+        "Draugr Skeleton": HN,
+        "Frost Golem": uN,
         "Frost Zombie": {
-          ...Gt,
+          ...HN,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": Gt,
+        "Frost Skeleton": HN,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: Lt.e.Bi,
-            height: Lt.e.Di
+            width: tN.d.Rh,
+            height: tN.d.Xh
           },
           hitBoxDimensions: {
-            width: Lt.e.Bi + .4,
+            width: tN.d.Rh + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
-        Wolf: et,
-        Bear: kt,
+        Wolf: FN,
+        Bear: fN,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -507,10 +507,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
-        Stag: mt,
+        Stag: rN,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -522,10 +522,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
-        Gorilla: Tt,
+        Gorilla: dN,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -537,16 +537,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
-        "Draugr Huntress": Gt,
-        "Magma Golem": bt,
-        "Spirit Golem": bt,
-        "Spirit Wolf": et,
-        "Spirit Bear": kt,
-        "Spirit Stag": mt,
-        "Spirit Gorilla": Tt,
+        "Draugr Huntress": HN,
+        "Magma Golem": uN,
+        "Spirit Golem": uN,
+        "Spirit Wolf": FN,
+        "Spirit Bear": fN,
+        "Spirit Stag": rN,
+        "Spirit Gorilla": dN,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -558,8 +558,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -587,22 +587,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: Lt.e.Bi,
-            height: Lt.e.Di
+            width: tN.d.Rh,
+            height: tN.d.Xh
           },
           hitBoxDimensions: {
-            width: Lt.e.Bi + .4,
-            height: Lt.e.Di + .6
+            width: tN.d.Rh + .4,
+            height: tN.d.Xh + .6
           },
-          eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
-          rideHeight: Lt.e.Di - .1,
-          He: .5,
-          JRt: !1
+          eyeHeight: tN.d.Xh * tN.d.playerEyeToHeightRatio,
+          rideHeight: tN.d.Xh - .1,
+          aF: .5,
+          zON: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -615,22 +615,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: Lt.e.Bi,
-            height: Lt.e.Di
+            width: tN.d.Rh,
+            height: tN.d.Xh
           },
           hitBoxDimensions: {
-            width: Lt.e.Bi + .4,
-            height: Lt.e.Di + .6
+            width: tN.d.Rh + .4,
+            height: tN.d.Xh + .6
           },
-          eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
-          rideHeight: Lt.e.Di - .1,
-          He: .5,
-          JRt: !1
+          eyeHeight: tN.d.Xh * tN.d.playerEyeToHeightRatio,
+          rideHeight: tN.d.Xh - .1,
+          aF: .5,
+          zON: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -643,8 +643,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -657,8 +657,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -671,8 +671,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -685,8 +685,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -699,8 +699,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -713,8 +713,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -727,8 +727,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -741,16 +741,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Zombie: {
-          ...Gt,
+          ...HN,
           defaultPose: "zombie"
         },
-        Skeleton: Gt,
+        Skeleton: HN,
         Mummy: {
-          ...Gt,
+          ...HN,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -764,8 +764,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -778,8 +778,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -792,8 +792,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -806,8 +806,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -820,8 +820,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -835,17 +835,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         },
-        "Iron Guardian": Ut,
-        "Gold Guardian": Ut,
-        "Diamond Guardian": Ut,
-        "Moonstone Guardian": Ut,
-        "Iron Goofy Golem": Ut,
-        "Gold Goofy Golem": Ut,
-        "Diamond Goofy Golem": Ut,
-        "Moonstone Goofy Golem": Ut,
+        "Iron Guardian": KN,
+        "Gold Guardian": KN,
+        "Diamond Guardian": KN,
+        "Moonstone Guardian": KN,
+        "Iron Goofy Golem": KN,
+        "Gold Goofy Golem": KN,
+        "Diamond Goofy Golem": KN,
+        "Moonstone Goofy Golem": KN,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -858,52 +858,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          He: .5,
-          JRt: !1
+          aF: .5,
+          zON: !1
         }
       };
 
-    function rt(tt) {
-      return Ot[tt]
+    function BN(NN) {
+      return LN[NN]
     }
   },
-  42627: (tt, pt, ht) => {
-    ht.d(pt, {
-      C: () => Bt,
-      E: () => Qt,
-      G: () => It,
-      K: () => Tt,
-      L: () => ft,
-      M: () => it,
-      O: () => Rt,
-      b: () => kt,
-      c: () => Gt,
-      g: () => ot,
-      j: () => et,
-      n: () => Ut,
-      r: () => bt,
-      v: () => At,
-      y: () => Ot,
-      z: () => Yt
+  42648: (NN, nN, eN) => {
+    eN.d(nN, {
+      A: () => gN,
+      E: () => YN,
+      G: () => dN,
+      I: () => jN,
+      K: () => hN,
+      M: () => ON,
+      b: () => fN,
+      d: () => HN,
+      e: () => XN,
+      f: () => FN,
+      j: () => KN,
+      m: () => uN,
+      q: () => VN,
+      r: () => LN,
+      v: () => JN,
+      z: () => iN
     });
-    var Lt = ht(12013);
+    var tN = eN(12228);
 
-    function Rt(tt) {
-      return Math.floor(tt).toLocaleString("en-US")
+    function ON(NN) {
+      return Math.floor(NN).toLocaleString("en-US")
     }
-    const At = 2e3,
-      bt = .005,
-      Ut = .001,
-      Gt = 2,
-      et = "Fluid Tank",
-      kt = "Coolant Mixer",
-      mt = 144;
+    const VN = 2e3,
+      uN = .005,
+      KN = .001,
+      HN = 2,
+      FN = "Fluid Tank",
+      fN = "Coolant Mixer",
+      rN = 144;
 
-    function Tt(tt) {
-      const pt = tt.split("|")[0];
-      return (0, Lt.n)(pt) ? pt === Lt.d ? "cryo" : "water" : null
+    function dN(NN) {
+      const nN = NN.split("|")[0];
+      return (0, tN.k)(nN) ? nN === tN.b ? "cryo" : "water" : null
     }
-    const Ot = [
+    const LN = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -911,43 +911,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      rt = 63;
+      BN = 63;
 
-    function ft(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const ht = pt ? function(tt, pt, ht) {
-        const Lt = Ot.findIndex((Lt => {
-          let [Rt, At, bt] = Lt;
-          return Rt === tt && At === pt && bt === ht
+    function jN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const eN = nN ? function(NN, nN, eN) {
+        const tN = LN.findIndex((tN => {
+          let [ON, VN, uN] = tN;
+          return ON === NN && VN === nN && uN === eN
         }));
-        return Lt < 0 ? 0 : 1 << Lt
-      }(pt[0], pt[1], pt[2]) : 0;
-      return "maker" === tt ? {
-        kind: tt,
-        faces: ht
-      } : "user" === tt ? {
-        kind: tt,
-        faces: rt & ~ht
+        return tN < 0 ? 0 : 1 << tN
+      }(nN[0], nN[1], nN[2]) : 0;
+      return "maker" === NN ? {
+        kind: NN,
+        faces: eN
+      } : "user" === NN ? {
+        kind: NN,
+        faces: BN & ~eN
       } : {
-        kind: tt,
-        faces: rt
+        kind: NN,
+        faces: BN
       }
     }
 
-    function Kt(tt) {
-      return "pipe" === tt || "tank" === tt || "maker" === tt
+    function TN(NN) {
+      return "pipe" === NN || "tank" === NN || "maker" === NN
     }
 
-    function it(tt, pt, ht) {
-      return 0 !== (tt.faces & 1 << ht) && 0 !== (pt.faces & 1 << (1 ^ ht)) && (Kt(tt.kind) || Kt(pt.kind))
+    function hN(NN, nN, eN) {
+      return 0 !== (NN.faces & 1 << eN) && 0 !== (nN.faces & 1 << (1 ^ eN)) && (TN(NN.kind) || TN(nN.kind))
     }
-    const qt = (tt, pt, ht, Lt) => ({
-        input: tt,
-        inputAmount: Lt,
-        output: pt,
-        outputAmount: ht
+    const RN = (NN, nN, eN, tN) => ({
+        input: NN,
+        inputAmount: tN,
+        output: nN,
+        outputAmount: eN
       }),
-      ot = {
+      XN = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -966,7 +966,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [qt("Uranium Grit", "Uranium Pellet", 1, 12), qt("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [RN("Uranium Grit", "Uranium Pellet", 1, 12), RN("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -987,32 +987,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [qt("Biomass", "", 0, 1)],
+          recipes: [RN("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: mt,
+          cryoMade: rN,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function It(tt, pt) {
-      return 1e3 * (null !== pt && void 0 !== pt ? pt : 0) / tt.opMs
+    function YN(NN, nN) {
+      return 1e3 * (null !== nN && void 0 !== nN ? nN : 0) / NN.opMs
     }
 
-    function Qt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const ht = It(ot["Coolant Mixer"], mt) * pt;
-      return tt <= 0 ? 0 : Math.ceil(tt / ht - 1e-9)
+    function gN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const eN = YN(XN["Coolant Mixer"], rN) * nN;
+      return NN <= 0 ? 0 : Math.ceil(NN / eN - 1e-9)
     }
-    const Yt = "baf2Water",
-      Bt = "baf2WaterRequest"
+    const JN = "baf2Water",
+      iN = "baf2WaterRequest"
   },
-  41186: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
+  41224: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => tN
     });
-    const Lt = {
+    const tN = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1172,35 +1172,35 @@ export const modules = {
       }
     }
   },
-  42624: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Mt,
-      f: () => It,
-      h: () => ot
+  42639: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ZN,
+      h: () => YN,
+      l: () => XN
     });
-    var Lt = ht(11932),
-      Rt = ht(11959),
-      At = ht(12013),
-      bt = ht(42627),
-      Ut = ht(12010);
-    const Gt = (0, bt.L)("pipe"),
-      et = (0, bt.L)("tank"),
-      kt = (0, bt.L)("port"),
-      mt = "Reactor Port";
+    var tN = eN(12141),
+      ON = eN(12167),
+      VN = eN(12228),
+      uN = eN(42648),
+      KN = eN(12222);
+    const HN = (0, uN.I)("pipe"),
+      FN = (0, uN.I)("tank"),
+      fN = (0, uN.I)("port"),
+      rN = "Reactor Port";
 
-    function Tt(tt, pt, ht) {
-      const Lt = new Set([At.h, At.d, mt, ...pt, ...ht, ...tt ? [bt.j] : []]);
+    function dN(NN, nN, eN) {
+      const tN = new Set([VN.f, VN.b, rN, ...nN, ...eN, ...NN ? [uN.f] : []]);
       return {
-        makers: new Set(pt),
-        roots: Lt
+        makers: new Set(nN),
+        roots: tN
       }
     }
-    const Ot = {
-        water: Tt(!0, ["Condenser"], ["Centrifuge", "Synthesizer", bt.b]),
-        cryo: Tt(!1, [bt.b], [])
+    const LN = {
+        water: dN(!0, ["Condenser"], ["Centrifuge", "Synthesizer", uN.b]),
+        cryo: dN(!1, [uN.b], [])
       },
-      rt = new Set([...Ot.water.roots, ...Ot.cryo.roots]),
-      ft = {
+      BN = new Set([...LN.water.roots, ...LN.cryo.roots]),
+      jN = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1208,120 +1208,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Kt = Rt.h.map((tt => ft[tt])),
-      it = Kt.map((tt => {
-        let [pt, ht, Lt] = tt;
-        return bt.y.findIndex((tt => {
-          let [Rt, At, bt] = tt;
-          return Rt === pt && At === ht && bt === Lt
+      TN = ON.d.map((NN => jN[NN])),
+      hN = TN.map((NN => {
+        let [nN, eN, tN] = NN;
+        return uN.r.findIndex((NN => {
+          let [ON, VN, uN] = NN;
+          return ON === nN && VN === eN && uN === tN
         }))
       }));
 
-    function qt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const ht = Lt.g[tt],
-        Rt = null === ht || void 0 === ht ? void 0 : ht.meta.rootName,
-        Tt = Ot[pt];
-      if (!Rt || !Tt.roots.has(Rt)) return null;
-      if ((0, At.n)(Rt)) return (0, bt.K)(ht.name) === pt ? Gt : null;
-      if (Rt === bt.j) return et;
-      if (Rt === mt) return ht.name.endsWith("|Water") ? kt : null;
-      const [rt, ft] = Ut.d[(ht.meta.rot || 1) - 1];
-      return (0, bt.L)(Tt.makers.has(Rt) ? "maker" : "user", [-rt, 0, -ft])
+    function RN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const eN = tN.j[NN],
+        ON = null === eN || void 0 === eN ? void 0 : eN.meta.rootName,
+        dN = LN[nN];
+      if (!ON || !dN.roots.has(ON)) return null;
+      if ((0, VN.k)(ON)) return (0, uN.G)(eN.name) === nN ? HN : null;
+      if (ON === uN.f) return FN;
+      if (ON === rN) return eN.name.endsWith("|Water") ? fN : null;
+      const [BN, jN] = KN.i[(eN.meta.rot || 1) - 1];
+      return (0, uN.I)(dN.makers.has(ON) ? "maker" : "user", [-BN, 0, -jN])
     }
 
-    function ot(tt, pt, ht, Rt) {
-      let At = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function XN(NN, nN, eN, ON) {
+      let VN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Ut
-      } = Ot[At];
-      return Kt.some(((et, kt) => {
-        var mt, Tt;
-        let [Ot, rt, ft] = et;
-        const Kt = tt(pt + Ot, ht + rt, Rt + ft),
-          ot = qt(Kt, At);
-        return null !== ot && Ut.has(null !== (mt = null === (Tt = Lt.g[Kt]) || void 0 === Tt ? void 0 : Tt.meta.rootName) && void 0 !== mt ? mt : "") && !(0, bt.M)(Gt, ot, it[kt])
+        makers: KN
+      } = LN[VN];
+      return TN.some(((FN, fN) => {
+        var rN, dN;
+        let [LN, BN, jN] = FN;
+        const TN = NN(nN + LN, eN + BN, ON + jN),
+          XN = RN(TN, VN);
+        return null !== XN && KN.has(null !== (rN = null === (dN = tN.j[TN]) || void 0 === dN ? void 0 : dN.meta.rootName) && void 0 !== rN ? rN : "") && !(0, uN.K)(HN, XN, hN[fN])
       }))
     }
 
-    function It(tt) {
-      const pt = Lt.g[tt];
-      return pt ? (0, bt.K)(pt.name) : null
+    function YN(NN) {
+      const nN = tN.j[NN];
+      return nN ? (0, uN.G)(nN.name) : null
     }
-    let Qt = null;
+    let gN = null;
 
-    function Yt(tt) {
-      if (!Qt) {
-        Qt = new Map;
-        for (const tt of ["water", "cryo"])
-          for (let pt = 0; pt < 64; pt++)
-            for (const ht of [!1, !0]) Qt.set((0, At.o)(tt, pt, ht), {
-              sO: tt,
-              mask: pt,
-              full: ht
+    function JN(NN) {
+      if (!gN) {
+        gN = new Map;
+        for (const NN of ["water", "cryo"])
+          for (let nN = 0; nN < 64; nN++)
+            for (const eN of [!1, !0]) gN.set((0, VN.n)(NN, nN, eN), {
+              IL: NN,
+              mask: nN,
+              full: eN
             })
       }
-      return Qt.get(tt)
+      return gN.get(NN)
     }
-    const Bt = new Map(Array.from({
-      length: At.l + 1
-    }, ((tt, pt) => [(0, At.s)(pt), pt])));
+    const iN = new Map(Array.from({
+      length: VN.i + 1
+    }, ((NN, nN) => [(0, VN.q)(nN), nN])));
 
-    function Dt(tt, pt, ht, Rt, At, bt) {
-      return Kt.some(((Ut, Gt) => {
-        var et, kt, mt;
-        let [Tt, Ot, rt] = Ut;
-        if (0 === (bt >> Gt & 1)) return !1;
-        const ft = null !== (et = null === (kt = Lt.g[tt(pt + Tt, ht + Ot, Rt + rt)]) || void 0 === kt ? void 0 : kt.name) && void 0 !== et ? et : "",
-          Kt = Yt(ft);
-        return Kt ? Kt.sO === At && Kt.full : (null !== (mt = function(tt) {
-          var pt;
-          return null !== (pt = Bt.get(tt)) && void 0 !== pt ? pt : null
-        }(ft)) && void 0 !== mt ? mt : 0) > 0
+    function wN(NN, nN, eN, ON, VN, uN) {
+      return TN.some(((KN, HN) => {
+        var FN, fN, rN;
+        let [dN, LN, BN] = KN;
+        if (0 === (uN >> HN & 1)) return !1;
+        const jN = null !== (FN = null === (fN = tN.j[NN(nN + dN, eN + LN, ON + BN)]) || void 0 === fN ? void 0 : fN.name) && void 0 !== FN ? FN : "",
+          TN = JN(jN);
+        return TN ? TN.IL === VN && TN.full : (null !== (rN = function(NN) {
+          var nN;
+          return null !== (nN = iN.get(NN)) && void 0 !== nN ? nN : null
+        }(jN)) && void 0 !== rN ? rN : 0) > 0
       }))
     }
-    class Mt {
+    class ZN {
       constructor() {
-        this.reshapeOffsets = Kt
+        this.reshapeOffsets = TN
       }
-      handles(tt) {
-        return null !== It(tt)
+      handles(NN) {
+        return null !== YN(NN)
       }
-      affects(tt) {
-        var pt, ht;
-        return rt.has(null !== (pt = null === (ht = Lt.g[tt]) || void 0 === ht ? void 0 : ht.meta.rootName) && void 0 !== pt ? pt : "")
+      affects(NN) {
+        var nN, eN;
+        return BN.has(null !== (nN = null === (eN = tN.j[NN]) || void 0 === eN ? void 0 : eN.meta.rootName) && void 0 !== nN ? nN : "")
       }
-      placedBy(tt) {
-        var pt;
-        return (null === (pt = Lt.g[tt]) || void 0 === pt ? void 0 : pt.meta.rootName) === At.d ? At.h : null
+      placedBy(NN) {
+        var nN;
+        return (null === (nN = tN.j[NN]) || void 0 === nN ? void 0 : nN.meta.rootName) === VN.b ? VN.f : null
       }
-      shape(tt, pt, ht, Rt, Ut, et) {
-        var kt, mt, Tt;
-        const Ot = null !== (kt = null === (mt = Lt.g[Ut]) || void 0 === mt ? void 0 : mt.name) && void 0 !== kt ? kt : "",
-          rt = et || Ot !== At.h ? null !== (Tt = (0, bt.K)(Ot)) && void 0 !== Tt ? Tt : "water" : function(tt, pt, ht, Lt) {
-            return Kt.some(((Rt, At) => {
-              let [Ut, et, kt] = Rt;
-              const mt = qt(tt(pt + Ut, ht + et, Lt + kt), "cryo");
-              return null !== mt && "port" !== mt.kind && (0, bt.M)(Gt, mt, it[At])
+      shape(NN, nN, eN, ON, KN, FN) {
+        var fN, rN, dN;
+        const LN = null !== (fN = null === (rN = tN.j[KN]) || void 0 === rN ? void 0 : rN.name) && void 0 !== fN ? fN : "",
+          BN = FN || LN !== VN.f ? null !== (dN = (0, uN.G)(LN)) && void 0 !== dN ? dN : "water" : function(NN, nN, eN, tN) {
+            return TN.some(((ON, VN) => {
+              let [KN, FN, fN] = ON;
+              const rN = RN(NN(nN + KN, eN + FN, tN + fN), "cryo");
+              return null !== rN && "port" !== rN.kind && (0, uN.K)(HN, rN, hN[VN])
             })) ? "cryo" : "water"
-          }(tt, pt, ht, Rt),
-          ft = function(tt, pt, ht, Lt) {
-            let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              At = 0;
-            return Kt.forEach(((Ut, et) => {
-              let [kt, mt, Tt] = Ut;
-              const Ot = qt(tt(pt + kt, ht + mt, Lt + Tt), Rt);
-              Ot && (0, bt.M)(Gt, Ot, it[et]) && (At |= 1 << et)
-            })), At
-          }(tt, pt, ht, Rt, rt),
-          ot = et ? function(tt) {
-            var pt;
-            return !0 === (null === (pt = Yt(tt)) || void 0 === pt ? void 0 : pt.full)
-          }(Ot) : Dt(tt, pt, ht, Rt, rt, ft);
-        return (0, Lt.h)((0, At.o)(rt, ft, ot))
+          }(NN, nN, eN, ON),
+          jN = function(NN, nN, eN, tN) {
+            let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              VN = 0;
+            return TN.forEach(((KN, FN) => {
+              let [fN, rN, dN] = KN;
+              const LN = RN(NN(nN + fN, eN + rN, tN + dN), ON);
+              LN && (0, uN.K)(HN, LN, hN[FN]) && (VN |= 1 << FN)
+            })), VN
+          }(NN, nN, eN, ON, BN),
+          XN = FN ? function(NN) {
+            var nN;
+            return !0 === (null === (nN = JN(NN)) || void 0 === nN ? void 0 : nN.full)
+          }(LN) : wN(NN, nN, eN, ON, BN, jN);
+        return (0, tN.m)((0, VN.n)(BN, jN, XN))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

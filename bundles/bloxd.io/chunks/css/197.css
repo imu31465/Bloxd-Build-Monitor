@@ -7933,16 +7933,12 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
 }
 
 @media(min-width:600px)and (orientation:landscape) {
-  .SocialMenu {
-    overflow-y: hidden
-  }
-
   .SocialMenu .SocialMenuInner {
+    align-self: flex-start;
     flex-direction: row;
     gap: .8rem;
-    height: 100%;
     max-width: 70rem;
-    min-height: 0;
+    min-height: 100%;
     padding: 1.2rem 1.2rem calc(1.2rem + var(--notchBottom)) 1.2rem
   }
 
@@ -7952,7 +7948,6 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
     flex: 1 1;
     flex-direction: column;
     gap: .8rem;
-    min-height: 0;
     min-width: 0
   }
 
@@ -7964,13 +7959,20 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers,
   .SocialMenu .SocialMenuInner .SocialMenuRequests {
     flex: 1 1;
-    min-height: 0
+    min-height: 8rem
   }
 
   .SocialMenu .SocialMenuInner .SocialMenuFriends.SocialMenuBoxEmpty,
   .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers.SocialMenuBoxEmpty,
   .SocialMenu .SocialMenuInner .SocialMenuRequests.SocialMenuBoxEmpty {
-    flex: 0 0 auto
+    flex: 0 0 auto;
+    min-height: 0
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends.SocialMenuFriends,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers.SocialMenuFriends,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests.SocialMenuFriends {
+    min-height: 14rem
   }
 
   .SocialMenu .SocialMenuInner .SocialMenuFriends .PlayerRows,

@@ -1,188 +1,188 @@
 export const id = 84;
 export const ids = [84, 198];
 export const modules = {
-  40774: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Kt,
-      i: () => qt,
-      j: () => Ot,
-      k: () => It,
-      l: () => Tt,
-      m: () => ot,
-      q: () => it
+  40798: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => TN,
+      g: () => RN,
+      h: () => LN,
+      k: () => YN,
+      m: () => dN,
+      q: () => XN,
+      u: () => hN
     });
-    var Lt = ht(37430),
-      Rt = ht(3981),
-      At = ht(3986),
-      bt = ht(11320),
-      Ut = ht(1760),
-      Gt = ht(40267),
-      et = ht(64),
-      kt = ht(77),
-      mt = ht(1504);
+    var tN = eN(37406),
+      ON = eN(4036),
+      VN = eN(4044),
+      uN = eN(11504),
+      KN = eN(1791),
+      HN = eN(40279),
+      FN = eN(77),
+      fN = eN(99),
+      rN = eN(1521);
 
-    function Tt() {
-      var tt;
-      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
-        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
+    function dN() {
+      var NN;
+      return (0, KN.f)(ON.d, (0, ON.z)()), (0, rN.jsx)(rN.Fragment, {
+        children: null === (NN = (0, ON.z)()) || void 0 === NN ? void 0 : NN.content
       })
     }
 
-    function Ot(tt) {
-      var pt;
+    function LN(NN) {
+      var nN;
       let {
-        show: ht
-      } = tt;
-      (0, Ut.i)(Rt.e, (0, Rt.v)());
-      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
-      return (0, et.useEffect)((() => {
-        var tt;
-        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
-      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
-        showing: ht,
+        show: eN
+      } = NN;
+      (0, KN.f)(ON.d, (0, ON.z)());
+      const HN = null === (nN = (0, ON.z)()) || void 0 === nN ? void 0 : nN.menu;
+      return (0, FN.useEffect)((() => {
+        var NN;
+        eN || (null === HN || void 0 === HN || null === (NN = HN.onClose) || void 0 === NN || NN.call(HN), (0, VN.u)())
+      }), [eN, HN]), (0, FN.useEffect)((() => eN ? (0, uN.e)(VN.F, VN.i) : void 0), [eN]), (0, rN.jsx)(tN.e, {
+        showing: eN,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
+        children: null === HN || void 0 === HN ? void 0 : HN.content
       })
     }
-    const rt = new Map;
+    const BN = new Map;
 
-    function ft(tt) {
-      let pt = rt.get(tt);
-      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
+    function jN(NN) {
+      let nN = BN.get(NN);
+      return nN || (nN = new HN.e, BN.set(NN, nN)), nN
     }
 
-    function Kt(tt) {
+    function TN(NN) {
       let {
-        placement: pt = "bottom"
-      } = tt;
-      const ht = (0, et.useRef)(null);
-      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
-        ref: ht,
-        id: `clientGameHud-${pt}`,
+        placement: nN = "bottom"
+      } = NN;
+      const eN = (0, FN.useRef)(null);
+      return (0, FN.useLayoutEffect)((() => jN(nN).claim(eN.current)), [nN]), (0, rN.jsx)("div", {
+        ref: eN,
+        id: `clientGameHud-${nN}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function it(tt) {
-      return (0, Gt.h)(ft(tt))
+    function hN(NN) {
+      return (0, HN.g)(jN(NN))
     }
 
-    function qt(tt) {
+    function RN(NN) {
       let {
-        children: pt,
-        placement: ht = "bottom"
-      } = tt;
-      const Lt = it(ht);
-      return Lt ? (0, kt.createPortal)(pt, Lt) : null
+        children: nN,
+        placement: eN = "bottom"
+      } = NN;
+      const tN = hN(eN);
+      return tN ? (0, fN.createPortal)(nN, tN) : null
     }
-    const ot = new Gt.d;
+    const XN = new HN.e;
 
-    function It() {
-      const tt = (0, Gt.h)(ot);
-      return (0, mt.jsx)("div", {
+    function YN() {
+      const NN = (0, HN.g)(XN);
+      return (0, rN.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === tt ? void 0 : {
-          "--top-hud-floor": `${tt}px`
+        style: null === NN ? void 0 : {
+          "--top-hud-floor": `${NN}px`
         },
-        children: (0, mt.jsx)(Kt, {
+        children: (0, rN.jsx)(TN, {
           placement: "topCentre"
         })
       })
     }
   },
-  40809: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Kt,
-      d: () => Dt
+  40826: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => TN,
+      e: () => wN
     });
-    ht(37393);
-    var Lt = ht(64),
-      Rt = ht(1760),
-      At = ht(2391),
-      bt = ht(2444),
-      Ut = ht(22),
-      Gt = ht(3941),
-      et = ht(40813),
-      kt = ht(40822),
-      mt = ht(37375),
-      Tt = ht(37387),
-      Ot = ht(37403),
-      rt = ht(37401);
-    var ft = ht(1504);
-    const Kt = (0, Lt.memo)((function() {
-      var tt;
+    eN(37365);
+    var tN = eN(77),
+      ON = eN(1791),
+      VN = eN(2428),
+      uN = eN(2502),
+      KN = eN(21),
+      HN = eN(4004),
+      FN = eN(40830),
+      fN = eN(40834),
+      rN = eN(37347),
+      dN = eN(37359),
+      LN = eN(37375),
+      BN = eN(37372);
+    var jN = eN(1521);
+    const TN = (0, tN.memo)((function() {
+      var NN;
       const {
-        isTouchScreen: pt,
-        clientEscMenuOptions: ht,
-        scriptedCameraFacing: At,
-        crosshairShownOverride: Kt,
-        crosshairGameView: qt
-      } = (0, Ut.l)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), ot = (0, Gt.j)("gunshotOrigin"), It = (0, Lt.useRef)(null), Qt = (0, Lt.useRef)(!1), [Yt, Bt] = (0, Lt.useState)(it);
-      (0, Rt.e)("cameraZoomSet", Bt), (0, Lt.useEffect)((() => {
-        Bt(it())
+        isTouchScreen: nN,
+        clientEscMenuOptions: eN,
+        scriptedCameraFacing: VN,
+        crosshairShownOverride: TN,
+        crosshairGameView: RN
+      } = (0, KN.s)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), XN = (0, HN.k)("gunshotOrigin"), YN = (0, tN.useRef)(null), gN = (0, tN.useRef)(!1), [JN, iN] = (0, tN.useState)(hN);
+      (0, ON.e)("cameraZoomSet", iN), (0, tN.useEffect)((() => {
+        iN(hN())
       }), []);
-      const Mt = (0, bt.i)("heldItemAim"),
-        Ct = (0, Ot.i)(),
-        jt = (0, Gt.j)("_spectatorHud"),
-        Xt = null !== (tt = null === jt || void 0 === jt ? void 0 : jt.watchingId) && void 0 !== tt ? tt : null,
-        st = !0 === (null === jt || void 0 === jt ? void 0 : jt.close),
-        dt = null === jt || void 0 === jt ? void 0 : jt.viewedCrosshair,
-        Wt = null === jt || void 0 === jt ? void 0 : jt.holdsGun,
-        ut = (0, Lt.useMemo)((() => function(tt, pt) {
-          if (null === tt || void 0 === tt || null === tt.watchingId || !tt.close) return null;
-          const ht = void 0 === tt.viewedCrosshair ? null : (0, rt.h)(tt.viewedCrosshair);
+      const ZN = (0, uN.k)("heldItemAim"),
+        bN = (0, LN.l)(),
+        GN = (0, HN.k)("_spectatorHud"),
+        cN = null !== (NN = null === GN || void 0 === GN ? void 0 : GN.watchingId) && void 0 !== NN ? NN : null,
+        oN = !0 === (null === GN || void 0 === GN ? void 0 : GN.close),
+        yN = null === GN || void 0 === GN ? void 0 : GN.viewedCrosshair,
+        CN = null === GN || void 0 === GN ? void 0 : GN.holdsGun,
+        MN = (0, tN.useMemo)((() => function(NN, nN) {
+          if (null === NN || void 0 === NN || null === NN.watchingId || !NN.close) return null;
+          const eN = void 0 === NN.viewedCrosshair ? null : (0, BN.f)(NN.viewedCrosshair);
           return {
-            settings: null !== ht && void 0 !== ht ? ht : pt,
-            gun: !0 === tt.holdsGun
+            settings: null !== eN && void 0 !== eN ? eN : nN,
+            gun: !0 === NN.holdsGun
           }
         }({
-          watchingId: Xt,
-          close: st,
-          viewedCrosshair: dt,
-          holdsGun: Wt
-        }, Ct)), [Xt, st, dt, Wt, Ct]),
-        Pt = null === ut ? Mt.gun : ut.gun,
-        gt = null === ut ? Ct : ut.settings,
-        Ft = (0, Lt.useRef)(gt);
-      Ft.current = gt;
-      const nt = (0, Lt.useRef)(!0);
-      nt.current = null === ut;
-      const [vt, Zt] = (0, Lt.useState)(!1);
-      (0, Lt.useEffect)((() => (0, kt.h)("crosshairAccuracy", Dt)), []), (0, Rt.e)("mouseState", (tt => {
+          watchingId: cN,
+          close: oN,
+          viewedCrosshair: yN,
+          holdsGun: CN
+        }, bN)), [cN, oN, yN, CN, bN]),
+        DN = null === MN ? ZN.gun : MN.gun,
+        pN = null === MN ? bN : MN.settings,
+        vN = (0, tN.useRef)(pN);
+      vN.current = pN;
+      const IN = (0, tN.useRef)(!0);
+      IN.current = null === MN;
+      const [SN, kN] = (0, tN.useState)(!1);
+      (0, tN.useEffect)((() => (0, fN.i)("crosshairAccuracy", wN)), []), (0, ON.e)("mouseState", (NN => {
         let {
-          isDown: pt
-        } = tt;
-        const ht = pt && nt.current;
-        Qt.current = ht, It.current && (It.current.style.transform = (0, Tt.g)(ht, Ft.current.growOnClick)), "shapes" === Ft.current.style && Zt(ht)
+          isDown: nN
+        } = NN;
+        const eN = nN && IN.current;
+        gN.current = eN, YN.current && (YN.current.style.transform = (0, dN.g)(eN, vN.current.growOnClick)), "shapes" === vN.current.style && kN(eN)
       }));
-      const yt = (0, mt.f)(pt, ht.touchActionButtons),
-        Nt = (0, et.c)(qt, Kt);
-      if (null !== ut) {
-        if (!1 === Nt) return null
+      const UN = (0, rN.i)(nN, eN.touchActionButtons),
+        QN = (0, FN.c)(RN, TN);
+      if (null !== MN) {
+        if (!1 === QN) return null
       } else {
-        if (!(null !== Nt && void 0 !== Nt ? Nt : (0, et.j)(Mt, Yt > 1, yt, ot))) return null;
-        if ("movement" === At || "cursor" === At) return null
+        if (!(null !== QN && void 0 !== QN ? QN : (0, FN.i)(ZN, JN > 1, UN, XN))) return null;
+        if ("movement" === VN || "cursor" === VN) return null
       }
-      return (0, ft.jsxs)(ft.Fragment, {
-        children: [Pt && (0, ft.jsx)(lt, {
-          custom: gt.forGuns && "shapes" === gt.style ? gt : null,
-          touch: pt,
-          watched: null !== ut
-        }), !Pt && (0, ft.jsx)(Tt.d, {
-          settings: gt,
-          touch: pt,
-          pressRef: It,
-          pressed: "shapes" === gt.style ? vt : Qt.current
+      return (0, jN.jsxs)(jN.Fragment, {
+        children: [DN && (0, jN.jsx)(sN, {
+          custom: pN.forGuns && "shapes" === pN.style ? pN : null,
+          touch: nN,
+          watched: null !== MN
+        }), !DN && (0, jN.jsx)(dN.e, {
+          settings: pN,
+          touch: nN,
+          pressRef: YN,
+          pressed: "shapes" === pN.style ? SN : gN.current
         })]
       })
     }));
 
-    function it() {
-      return At.gameBridge.lookup("cameraZoom", null)
+    function hN() {
+      return VN.gameBridge.lookup("cameraZoom", null)
     }
-    const qt = [{
+    const RN = [{
         current: null
       }, {
         current: null
@@ -191,349 +191,349 @@ export const modules = {
       }, {
         current: null
       }],
-      ot = {
+      XN = {
         current: null
       },
-      It = {
+      YN = {
         current: null
       };
-    let Qt = 0,
-      Yt = 0,
-      Bt = !1;
+    let gN = 0,
+      JN = 0,
+      iN = !1;
 
-    function Dt(tt) {
-      Yt = tt, qt[0].current || ot.current || It.current ? jt(Mt()) : Qt = tt
+    function wN(NN) {
+      JN = NN, RN[0].current || XN.current || YN.current ? GN(ZN()) : gN = NN
     }
 
-    function Mt() {
-      return Bt ? 0 : Yt
+    function ZN() {
+      return iN ? 0 : JN
     }
 
-    function Ct(tt) {
-      return ((0, et.f)(tt) - (0, et.f)(0)) * window.innerHeight / 100
+    function bN(NN) {
+      return ((0, FN.f)(NN) - (0, FN.f)(0)) * window.innerHeight / 100
     }
 
-    function jt(tt) {
-      var pt;
-      if (null === (pt = It.current) || void 0 === pt || pt.call(It, Ct(tt)), qt[0].current) {
-        const pt = `${(0,et.f)(tt)}vh`;
-        qt[0].current.style.transform = `translateX(calc(0px - ${pt}))`, qt[1].current.style.transform = `translateX(calc(0px + ${pt}))`, qt[2].current.style.transform = `translateY(calc(0px - ${pt}))`, qt[3].current.style.transform = `translateY(calc(0px + ${pt}))`
+    function GN(NN) {
+      var nN;
+      if (null === (nN = YN.current) || void 0 === nN || nN.call(YN, bN(NN)), RN[0].current) {
+        const nN = `${(0,FN.f)(NN)}vh`;
+        RN[0].current.style.transform = `translateX(calc(0px - ${nN}))`, RN[1].current.style.transform = `translateX(calc(0px + ${nN}))`, RN[2].current.style.transform = `translateY(calc(0px - ${nN}))`, RN[3].current.style.transform = `translateY(calc(0px + ${nN}))`
       }
-      ot.current && (ot.current.style.filter = `blur(${Math.round(tt/10)}px)`)
+      XN.current && (XN.current.style.filter = `blur(${Math.round(NN/10)}px)`)
     }
 
-    function lt(tt) {
+    function sN(NN) {
       let {
-        custom: pt,
-        touch: ht,
-        watched: At
-      } = tt;
-      const bt = (0, Rt.i)("aimingOverlay", "none"),
-        Ut = "1.2vh",
-        Gt = "0.3vh";
-      (0, Lt.useEffect)((() => {
-        Qt && !Bt && jt(Qt)
+        custom: nN,
+        touch: eN,
+        watched: VN
+      } = NN;
+      const uN = (0, ON.f)("aimingOverlay", "none"),
+        KN = "1.2vh",
+        HN = "0.3vh";
+      (0, tN.useEffect)((() => {
+        gN && !iN && GN(gN)
       }), []);
-      const et = (0, Lt.useRef)(null !== pt),
-        kt = (0, Lt.useRef)(!1);
-      return (0, Lt.useLayoutEffect)((() => {
-        var tt;
-        (Bt = At, pt) ? null === (tt = It.current) || void 0 === tt || tt.call(It, Ct(Mt())): (et.current || At || kt.current) && jt(Mt());
-        et.current = null !== pt, kt.current = At
-      }), [pt, At]), (0, Lt.useLayoutEffect)((() => () => {
-        Bt = !1
-      }), []), (0, ft.jsxs)(ft.Fragment, {
-        children: ["sniper" === bt && (0, ft.jsxs)("div", {
-          ref: ot,
+      const FN = (0, tN.useRef)(null !== nN),
+        fN = (0, tN.useRef)(!1);
+      return (0, tN.useLayoutEffect)((() => {
+        var NN;
+        (iN = VN, nN) ? null === (NN = YN.current) || void 0 === NN || NN.call(YN, bN(ZN())): (FN.current || VN || fN.current) && GN(ZN());
+        FN.current = null !== nN, fN.current = VN
+      }), [nN, VN]), (0, tN.useLayoutEffect)((() => () => {
+        iN = !1
+      }), []), (0, jN.jsxs)(jN.Fragment, {
+        children: ["sniper" === uN && (0, jN.jsxs)("div", {
+          ref: XN,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, ft.jsx)("div", {
+          children: [(0, jN.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, ft.jsx)("div", {
+          }), (0, jN.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, ft.jsx)("div", {
+          }), (0, jN.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, ft.jsx)("div", {
+          }), (0, jN.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, ft.jsxs)("div", {
+        }), (0, jN.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === bt ? 0 : 1
+            opacity: "sniper" === uN ? 0 : 1
           },
-          children: [pt && (0, ft.jsx)(Tt.d, {
-            settings: pt,
-            touch: ht,
-            spreadRef: It
-          }), !pt && (0, ft.jsxs)(ft.Fragment, {
-            children: [(0, ft.jsx)("div", {
+          children: [nN && (0, jN.jsx)(dN.e, {
+            settings: nN,
+            touch: eN,
+            spreadRef: YN
+          }), !nN && (0, jN.jsxs)(jN.Fragment, {
+            children: [(0, jN.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Ut,
-                height: Gt,
+                width: KN,
+                height: HN,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: qt[0]
-            }), (0, ft.jsx)("div", {
+              ref: RN[0]
+            }), (0, jN.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Ut,
-                height: Gt,
+                width: KN,
+                height: HN,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: qt[1]
-            }), (0, ft.jsx)("div", {
+              ref: RN[1]
+            }), (0, jN.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Gt,
-                height: Ut,
+                width: HN,
+                height: KN,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: qt[2]
-            }), (0, ft.jsx)("div", {
+              ref: RN[2]
+            }), (0, jN.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Gt,
-                height: Ut,
+                width: HN,
+                height: KN,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: qt[3]
+              ref: RN[3]
             })]
           })]
         })]
       })
     }
   },
-  37387: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => ft,
-      g: () => rt
+  37359: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => jN,
+      g: () => BN
     });
-    ht(37393);
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(64),
-      bt = ht(37383);
+    eN(37365);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(77),
+      uN = eN(37350);
 
-    function Ut(tt, pt) {
-      return Math.max(1, Math.round(tt * pt))
+    function KN(NN, nN) {
+      return Math.max(1, Math.round(NN * nN))
     }
 
-    function Gt(tt, pt) {
-      const ht = pt * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Lt = function(tt, pt) {
-          if (tt.lines) return Ut(tt.lineThickness, pt) % 2;
-          if (tt.dot) return Ut(tt.dotSize, pt) % 2;
-          return et(tt, pt) % 2
-        }(tt, pt),
-        Rt = kt(tt.lineThickness * ht, Lt),
-        At = Ut(tt.lineLength, ht),
-        bt = Math.round(tt.gap * ht),
-        Gt = tt.outline > 0 ? Ut(tt.outline, ht) : 0,
-        Tt = [];
-      if (tt.lines && (Tt.push({
-          x: Rt + bt,
+    function HN(NN, nN) {
+      const eN = nN * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        tN = function(NN, nN) {
+          if (NN.lines) return KN(NN.lineThickness, nN) % 2;
+          if (NN.dot) return KN(NN.dotSize, nN) % 2;
+          return FN(NN, nN) % 2
+        }(NN, nN),
+        ON = fN(NN.lineThickness * eN, tN),
+        VN = KN(NN.lineLength, eN),
+        uN = Math.round(NN.gap * eN),
+        HN = NN.outline > 0 ? KN(NN.outline, eN) : 0,
+        dN = [];
+      if (NN.lines && (dN.push({
+          x: ON + uN,
           y: 0,
-          w: At,
-          h: Rt,
+          w: VN,
+          h: ON,
           arm: "right"
-        }), Tt.push({
-          x: -bt - At,
+        }), dN.push({
+          x: -uN - VN,
           y: 0,
-          w: At,
-          h: Rt,
+          w: VN,
+          h: ON,
           arm: "left"
-        }), Tt.push({
+        }), dN.push({
           x: 0,
-          y: Rt + bt,
-          w: Rt,
-          h: At,
+          y: ON + uN,
+          w: ON,
+          h: VN,
           arm: "down"
-        }), tt.tStyle || Tt.push({
+        }), NN.tStyle || dN.push({
           x: 0,
-          y: -bt - At,
-          w: Rt,
-          h: At,
+          y: -uN - VN,
+          w: ON,
+          h: VN,
           arm: "up"
-        }), 0 === bt && Tt.push({
+        }), 0 === uN && dN.push({
           x: 0,
           y: 0,
-          w: Rt,
-          h: Rt
-        })), tt.dot) {
-        const pt = kt(tt.dotSize * ht, Lt),
-          At = tt.lines && 0 === bt && tt.dotSize > tt.lineThickness ? Math.max(pt, Rt + 2) : pt,
-          Ut = (Rt - At) / 2;
-        Tt.push({
-          x: Ut,
-          y: Ut,
-          w: At,
-          h: At
+          w: ON,
+          h: ON
+        })), NN.dot) {
+        const nN = fN(NN.dotSize * eN, tN),
+          VN = NN.lines && 0 === uN && NN.dotSize > NN.lineThickness ? Math.max(nN, ON + 2) : nN,
+          KN = (ON - VN) / 2;
+        dN.push({
+          x: KN,
+          y: KN,
+          w: VN,
+          h: VN
         })
       }
-      const Ot = Tt.map((tt => ({
-        ...tt,
-        x: tt.x - Gt,
-        y: tt.y - Gt,
-        w: tt.w + 2 * Gt,
-        h: tt.h + 2 * Gt
+      const LN = dN.map((NN => ({
+        ...NN,
+        x: NN.x - HN,
+        y: NN.y - HN,
+        w: NN.w + 2 * HN,
+        h: NN.h + 2 * HN
       })));
-      let rt = null,
-        ft = null;
-      if (tt.circle) {
-        const pt = Ut(tt.circleThickness, ht),
-          At = function(tt, pt) {
-            return tt + (tt % 2 === pt ? 0 : 1)
-          }(et(tt, ht), Lt),
-          bt = (Rt - At) / 2;
-        rt = mt(bt, At, pt), Gt > 0 && (ft = mt(bt - Gt, At + 2 * Gt, pt + 2 * Gt))
+      let BN = null,
+        jN = null;
+      if (NN.circle) {
+        const nN = KN(NN.circleThickness, eN),
+          VN = function(NN, nN) {
+            return NN + (NN % 2 === nN ? 0 : 1)
+          }(FN(NN, eN), tN),
+          uN = (ON - VN) / 2;
+        BN = rN(uN, VN, nN), HN > 0 && (jN = rN(uN - HN, VN + 2 * HN, nN + 2 * HN))
       }
       return {
-        cell: Rt,
-        fills: Tt,
-        outlines: Gt > 0 ? Ot : [],
-        ring: rt,
-        ringOutline: ft
+        cell: ON,
+        fills: dN,
+        outlines: HN > 0 ? LN : [],
+        ring: BN,
+        ringOutline: jN
       }
     }
 
-    function et(tt, pt) {
-      return Math.round(tt.circleRadius * pt * 2 + Ut(tt.circleThickness, pt))
+    function FN(NN, nN) {
+      return Math.round(NN.circleRadius * nN * 2 + KN(NN.circleThickness, nN))
     }
 
-    function kt(tt, pt) {
-      return Math.max(2 - pt, 2 * Math.round((tt - pt) / 2) + pt)
+    function fN(NN, nN) {
+      return Math.max(2 - nN, 2 * Math.round((NN - nN) / 2) + nN)
     }
 
-    function mt(tt, pt, ht) {
-      const Lt = 2 * ht >= pt - 1;
+    function rN(NN, nN, eN) {
+      const tN = 2 * eN >= nN - 1;
       return {
-        x: tt,
-        y: tt,
-        size: pt,
-        border: Math.min(ht, Math.floor(pt / 2)),
-        filled: Lt
+        x: NN,
+        y: NN,
+        size: nN,
+        border: Math.min(eN, Math.floor(nN / 2)),
+        filled: tN
       }
     }
-    var Tt = ht(1504);
-    const Ot = 1.4;
+    var dN = eN(1521);
+    const LN = 1.4;
 
-    function rt(tt, pt) {
-      return tt && pt ? `scale(${Ot})` : "scale(1)"
+    function BN(NN, nN) {
+      return NN && nN ? `scale(${LN})` : "scale(1)"
     }
 
-    function ft(tt) {
-      return "classic" === tt.settings.style ? (0, Tt.jsx)(qt, {
-        ...tt
-      }) : (0, Tt.jsx)(Mt, {
-        ...tt
+    function jN(NN) {
+      return "classic" === NN.settings.style ? (0, dN.jsx)(RN, {
+        ...NN
+      }) : (0, dN.jsx)(ZN, {
+        ...NN
       })
     }
-    const Kt = .125;
+    const TN = .125;
 
-    function it(tt, pt) {
-      const ht = {};
-      if (tt.color !== bt.f.color && (ht.color = (0, bt.k)(tt.color)), tt.opacity !== bt.f.opacity && (ht.opacity = tt.opacity / 100), tt.outline !== bt.f.outline || tt.outlineColor !== bt.f.outlineColor) {
-        const pt = tt.outline,
-          Lt = (0, bt.k)(tt.outlineColor);
-        ht.textShadow = pt > 0 ? `-${pt}px 0 ${Lt}, 0 ${pt}px ${Lt}, ${pt}px 0 ${Lt}, 0 -${pt}px ${Lt}` : "none"
+    function hN(NN, nN) {
+      const eN = {};
+      if (NN.color !== uN.e.color && (eN.color = (0, uN.h)(NN.color)), NN.opacity !== uN.e.opacity && (eN.opacity = NN.opacity / 100), NN.outline !== uN.e.outline || NN.outlineColor !== uN.e.outlineColor) {
+        const nN = NN.outline,
+          tN = (0, uN.h)(NN.outlineColor);
+        eN.textShadow = nN > 0 ? `-${nN}px 0 ${tN}, 0 ${nN}px ${tN}, ${nN}px 0 ${tN}, 0 -${nN}px ${tN}` : "none"
       }
-      if (tt.size !== bt.f.size) {
-        const Lt = tt.size / 100;
-        ht.fontSize = pt ? `calc(max(1.3rem, 18px) * ${Lt})` : `calc(1.3rem * ${Lt})`, ht.marginTop = `-${Kt}em`, ht.transformOrigin = `50% calc(50% + ${Kt}em)`
+      if (NN.size !== uN.e.size) {
+        const tN = NN.size / 100;
+        eN.fontSize = nN ? `calc(max(1.3rem, 18px) * ${tN})` : `calc(1.3rem * ${tN})`, eN.marginTop = `-${TN}em`, eN.transformOrigin = `50% calc(50% + ${TN}em)`
       }
-      return ht
+      return eN
     }
 
-    function qt(tt) {
+    function RN(NN) {
       let {
-        settings: pt,
-        touch: ht,
-        inPreview: Lt,
-        inEditor: At,
-        pressed: bt = !1,
-        pressRef: Ut
-      } = tt;
-      return (0, Tt.jsx)("div", {
-        className: Rt()("Crosshair", {
-          Touch: ht,
-          CrosshairInPreview: Lt,
-          CrosshairInEditor: At || Lt
+        settings: nN,
+        touch: eN,
+        inPreview: tN,
+        inEditor: VN,
+        pressed: uN = !1,
+        pressRef: KN
+      } = NN;
+      return (0, dN.jsx)("div", {
+        className: ON()("Crosshair", {
+          Touch: eN,
+          CrosshairInPreview: tN,
+          CrosshairInEditor: VN || tN
         }),
-        ref: Ut,
+        ref: KN,
         style: {
-          transform: rt(bt, pt.growOnClick),
-          ...it(pt, ht)
+          transform: BN(uN, nN.growOnClick),
+          ...hN(nN, eN)
         },
         children: "+"
       })
     }
 
-    function ot(tt, pt) {
-      return tt / pt + "px"
+    function XN(NN, nN) {
+      return NN / nN + "px"
     }
 
-    function It(tt, pt, ht, Lt) {
+    function YN(NN, nN, eN, tN) {
       return {
-        ...Bt(tt, pt, ht),
-        width: ot(tt.w, ht),
-        height: ot(tt.h, ht),
-        background: Lt
+        ...iN(NN, nN, eN),
+        width: XN(NN.w, eN),
+        height: XN(NN.h, eN),
+        background: tN
       }
     }
 
-    function Qt(tt, pt, ht) {
+    function gN(NN, nN, eN) {
       return {
-        left: ot(tt.x, pt),
-        top: ot(tt.y, pt),
-        width: ot(tt.size, pt),
-        height: ot(tt.size, pt),
-        borderWidth: ot(tt.border, pt),
-        borderColor: ht,
-        background: tt.filled ? ht : void 0
+        left: XN(NN.x, nN),
+        top: XN(NN.y, nN),
+        width: XN(NN.size, nN),
+        height: XN(NN.size, nN),
+        borderWidth: XN(NN.border, nN),
+        borderColor: eN,
+        background: NN.filled ? eN : void 0
       }
     }
-    const Yt = {
+    const JN = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Bt(tt, pt, ht) {
-      const [Lt, Rt] = tt.arm ? Yt[tt.arm] : [0, 0], At = Math.round(pt * ht);
+    function iN(NN, nN, eN) {
+      const [tN, ON] = NN.arm ? JN[NN.arm] : [0, 0], VN = Math.round(nN * eN);
       return {
-        left: ot(tt.x + Lt * At, ht),
-        top: ot(tt.y + Rt * At, ht)
+        left: XN(NN.x + tN * VN, eN),
+        top: XN(NN.y + ON * VN, eN)
       }
     }
 
-    function Dt(tt) {
-      return tt.arm ? {
-        "data-arm": tt.arm,
-        "data-x": tt.x,
-        "data-y": tt.y
+    function wN(NN) {
+      return NN.arm ? {
+        "data-arm": NN.arm,
+        "data-x": NN.x,
+        "data-y": NN.y
       } : {}
     }
 
-    function Mt(tt) {
+    function ZN(NN) {
       let {
-        settings: pt,
-        inPreview: ht,
-        inEditor: Lt,
-        pressed: Ut = !1,
-        spread: et,
-        spreadRef: kt
-      } = tt;
-      const mt = (0, At.useRef)(null),
+        settings: nN,
+        inPreview: eN,
+        inEditor: tN,
+        pressed: KN = !1,
+        spread: FN,
+        spreadRef: fN
+      } = NN;
+      const rN = (0, VN.useRef)(null),
         {
-          box: rt,
-          dpr: ft
-        } = function(tt) {
-          const [pt, ht] = (0, At.useState)({
+          box: BN,
+          dpr: jN
+        } = function(NN) {
+          const [nN, eN] = (0, VN.useState)({
             box: {
               left: 0,
               top: 0,
@@ -542,200 +542,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, At.useLayoutEffect)((() => {
-            const pt = tt.current;
-            if (!pt) return;
-            const Lt = () => {
-              const tt = pt.getBoundingClientRect(),
-                Lt = window.devicePixelRatio || 1;
-              ht((pt => pt.dpr === Lt && pt.box.left === tt.left && pt.box.top === tt.top && pt.box.width === tt.width && pt.box.height === tt.height ? pt : {
+          return (0, VN.useLayoutEffect)((() => {
+            const nN = NN.current;
+            if (!nN) return;
+            const tN = () => {
+              const NN = nN.getBoundingClientRect(),
+                tN = window.devicePixelRatio || 1;
+              eN((nN => nN.dpr === tN && nN.box.left === NN.left && nN.box.top === NN.top && nN.box.width === NN.width && nN.box.height === NN.height ? nN : {
                 box: {
-                  left: tt.left,
-                  top: tt.top,
-                  width: tt.width,
-                  height: tt.height
+                  left: NN.left,
+                  top: NN.top,
+                  width: NN.width,
+                  height: NN.height
                 },
-                dpr: Lt
+                dpr: tN
               }))
             };
-            Lt();
-            const Rt = new ResizeObserver(Lt);
-            return Rt.observe(pt), window.addEventListener("resize", Lt), window.addEventListener("scroll", Lt, !0), () => {
-              Rt.disconnect(), window.removeEventListener("resize", Lt), window.removeEventListener("scroll", Lt, !0)
+            tN();
+            const ON = new ResizeObserver(tN);
+            return ON.observe(nN), window.addEventListener("resize", tN), window.addEventListener("scroll", tN, !0), () => {
+              ON.disconnect(), window.removeEventListener("resize", tN), window.removeEventListener("scroll", tN, !0)
             }
-          }), [tt]), pt
-        }(mt),
-        Kt = (0, At.useRef)(ft);
-      Kt.current = ft;
-      const it = Gt(pt, ft, Ut && pt.growOnClick ? Ot : 1),
-        qt = function(tt, pt, ht) {
-          const Lt = Math.round((tt.left + tt.width / 2) * ht - pt / 2),
-            Rt = Math.round((tt.top + tt.height / 2) * ht - pt / 2);
+          }), [NN]), nN
+        }(rN),
+        TN = (0, VN.useRef)(jN);
+      TN.current = jN;
+      const hN = HN(nN, jN, KN && nN.growOnClick ? LN : 1),
+        RN = function(NN, nN, eN) {
+          const tN = Math.round((NN.left + NN.width / 2) * eN - nN / 2),
+            ON = Math.round((NN.top + NN.height / 2) * eN - nN / 2);
           return {
-            x: Lt / ht - tt.left,
-            y: Rt / ht - tt.top
+            x: tN / eN - NN.left,
+            y: ON / eN - NN.top
           }
-        }(rt, it.cell, ft),
-        ot = (0, bt.k)(pt.color),
-        Yt = (0, bt.k)(pt.outlineColor),
-        Mt = (0, At.useRef)(0);
-      (0, At.useLayoutEffect)((() => {
-        if (kt) return kt.current = tt => {
-          var pt;
-          Mt.current = tt, null === (pt = mt.current) || void 0 === pt || pt.querySelectorAll("[data-arm]").forEach((pt => {
-            Object.assign(pt.style, Bt(function(tt) {
+        }(BN, hN.cell, jN),
+        XN = (0, uN.h)(nN.color),
+        JN = (0, uN.h)(nN.outlineColor),
+        ZN = (0, VN.useRef)(0);
+      (0, VN.useLayoutEffect)((() => {
+        if (fN) return fN.current = NN => {
+          var nN;
+          ZN.current = NN, null === (nN = rN.current) || void 0 === nN || nN.querySelectorAll("[data-arm]").forEach((nN => {
+            Object.assign(nN.style, iN(function(NN) {
               return {
-                x: Number(tt.dataset.x),
-                y: Number(tt.dataset.y),
-                arm: tt.dataset.arm
+                x: Number(NN.dataset.x),
+                y: Number(NN.dataset.y),
+                arm: NN.dataset.arm
               }
-            }(pt), tt, Kt.current))
+            }(nN), NN, TN.current))
           }))
         }, () => {
-          kt.current = null
+          fN.current = null
         }
-      }), [kt]);
-      const Ct = null !== et && void 0 !== et ? et : Mt.current;
-      return (0, Tt.jsx)("div", {
-        ref: mt,
-        className: Rt()("CrosshairShapes", {
-          CrosshairInPreview: ht,
-          CrosshairInEditor: Lt || ht,
-          CrosshairSpreads: void 0 !== kt
+      }), [fN]);
+      const bN = null !== FN && void 0 !== FN ? FN : ZN.current;
+      return (0, dN.jsx)("div", {
+        ref: rN,
+        className: ON()("CrosshairShapes", {
+          CrosshairInPreview: eN,
+          CrosshairInEditor: tN || eN,
+          CrosshairSpreads: void 0 !== fN
         }),
-        children: (0, Tt.jsx)("div", {
+        children: (0, dN.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: qt.x,
-            top: qt.y,
-            opacity: pt.opacity / 100
+            left: RN.x,
+            top: RN.y,
+            opacity: nN.opacity / 100
           },
-          children: (0, Tt.jsxs)("div", {
+          children: (0, dN.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [it.ringOutline && (0, Tt.jsx)("div", {
+            children: [hN.ringOutline && (0, dN.jsx)("div", {
               className: "CrosshairRing",
-              style: Qt(it.ringOutline, ft, Yt)
-            }), it.outlines.map(((tt, pt) => (0, Tt.jsx)("div", {
+              style: gN(hN.ringOutline, jN, JN)
+            }), hN.outlines.map(((NN, nN) => (0, dN.jsx)("div", {
               className: "CrosshairPart",
-              ...Dt(tt),
-              style: It(tt, Ct, ft, Yt)
-            }, `o${pt}`))), it.ring && (0, Tt.jsx)("div", {
+              ...wN(NN),
+              style: YN(NN, bN, jN, JN)
+            }, `o${nN}`))), hN.ring && (0, dN.jsx)("div", {
               className: "CrosshairRing",
-              style: Qt(it.ring, ft, ot)
-            }), it.fills.map(((tt, pt) => (0, Tt.jsx)("div", {
+              style: gN(hN.ring, jN, XN)
+            }), hN.fills.map(((NN, nN) => (0, dN.jsx)("div", {
               className: "CrosshairPart",
-              ...Dt(tt),
-              style: It(tt, Ct, ft, ot)
-            }, `f${pt}`)))]
+              ...wN(NN),
+              style: YN(NN, bN, jN, XN)
+            }, `f${nN}`)))]
           })
         })
       })
     }
   },
-  37401: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => kt,
-      h: () => Kt,
-      j: () => ft
+  37372: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN,
+      f: () => TN,
+      j: () => jN
     });
-    var Lt = ht(37383);
-    const Rt = "XH1-",
-      At = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      bt = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      Ut = ["color", "outlineColor"],
-      Gt = 1 + 3 * Ut.length + bt.length + 1,
-      et = Math.ceil(8 * Gt / Math.log2(62)),
-      kt = Rt.length + et;
+    var tN = eN(37350);
+    const ON = "XH1-",
+      VN = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      uN = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      KN = ["color", "outlineColor"],
+      HN = 1 + 3 * KN.length + uN.length + 1,
+      FN = Math.ceil(8 * HN / Math.log2(62)),
+      fN = ON.length + FN;
 
-    function mt(tt) {
-      let pt = 90;
-      for (const ht of tt) pt = 31 * pt + ht & 255;
-      return pt
+    function rN(NN) {
+      let nN = 90;
+      for (const eN of NN) nN = 31 * nN + eN & 255;
+      return nN
     }
-    const Tt = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Ot = BigInt(Tt.length);
+    const dN = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      LN = BigInt(dN.length);
 
-    function rt(tt, pt) {
-      let ht = 0n;
-      for (const Rt of tt) {
-        const tt = Tt.indexOf(Rt);
-        if (tt < 0) return null;
-        ht = ht * Ot + BigInt(tt)
+    function BN(NN, nN) {
+      let eN = 0n;
+      for (const ON of NN) {
+        const NN = dN.indexOf(ON);
+        if (NN < 0) return null;
+        eN = eN * LN + BigInt(NN)
       }
-      if (ht >> BigInt(8 * pt) !== 0n) return null;
-      const Lt = [];
-      for (let Rt = 0; Rt < pt; Rt++) Lt.unshift(Number(0xffn & ht)), ht >>= 8n;
-      return Lt
+      if (eN >> BigInt(8 * nN) !== 0n) return null;
+      const tN = [];
+      for (let ON = 0; ON < nN; ON++) tN.unshift(Number(0xffn & eN)), eN >>= 8n;
+      return tN
     }
 
-    function ft(tt) {
-      let pt = "shapes" === tt.style ? 1 : 0;
-      At.forEach(((ht, Lt) => {
-        tt[ht] && (pt |= 1 << Lt + 1)
+    function jN(NN) {
+      let nN = "shapes" === NN.style ? 1 : 0;
+      VN.forEach(((eN, tN) => {
+        NN[eN] && (nN |= 1 << tN + 1)
       }));
-      const ht = [pt];
-      for (const Rt of Ut) {
-        const pt = (0, Lt.j)(Rt, tt[Rt]);
-        ht.push(pt >> 16 & 255, pt >> 8 & 255, 255 & pt)
+      const eN = [nN];
+      for (const ON of KN) {
+        const nN = (0, tN.g)(ON, NN[ON]);
+        eN.push(nN >> 16 & 255, nN >> 8 & 255, 255 & nN)
       }
-      for (const Rt of bt) {
+      for (const ON of uN) {
         const {
-          min: pt,
-          step: At
-        } = Lt.e[Rt];
-        ht.push(Math.round(((0, Lt.j)(Rt, tt[Rt]) - pt) / At))
+          min: nN,
+          step: VN
+        } = tN.d[ON];
+        eN.push(Math.round(((0, tN.g)(ON, NN[ON]) - nN) / VN))
       }
-      return ht.push(mt(ht)), Rt + function(tt, pt) {
-        let ht = 0n;
-        for (const Rt of tt) ht = ht << 8n | BigInt(Rt);
-        let Lt = "";
-        for (let Rt = 0; Rt < pt; Rt++) Lt = Tt[Number(ht % Ot)] + Lt, ht /= Ot;
-        return Lt
-      }(ht, et)
+      return eN.push(rN(eN)), ON + function(NN, nN) {
+        let eN = 0n;
+        for (const ON of NN) eN = eN << 8n | BigInt(ON);
+        let tN = "";
+        for (let ON = 0; ON < nN; ON++) tN = dN[Number(eN % LN)] + tN, eN /= LN;
+        return tN
+      }(eN, FN)
     }
 
-    function Kt(tt) {
-      for (const pt of tt.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${et}})`, "gi"))) {
-        const tt = it(rt(pt[1], Gt));
-        if (tt) return tt
+    function TN(NN) {
+      for (const nN of NN.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${FN}})`, "gi"))) {
+        const NN = hN(BN(nN[1], HN));
+        if (NN) return NN
       }
       return null
     }
 
-    function it(tt) {
-      if (!tt || tt.length !== Gt || mt(tt.slice(0, -1)) !== tt[tt.length - 1]) return null;
-      const pt = tt[0],
-        ht = {
-          ...Lt.f,
-          style: 1 & pt ? "shapes" : "classic"
+    function hN(NN) {
+      if (!NN || NN.length !== HN || rN(NN.slice(0, -1)) !== NN[NN.length - 1]) return null;
+      const nN = NN[0],
+        eN = {
+          ...tN.e,
+          style: 1 & nN ? "shapes" : "classic"
         };
-      At.forEach(((tt, Lt) => {
-        ht[tt] = 0 !== (pt & 1 << Lt + 1)
+      VN.forEach(((NN, tN) => {
+        eN[NN] = 0 !== (nN & 1 << tN + 1)
       }));
-      let Rt = 1;
-      for (const Lt of Ut) ht[Lt] = tt[Rt] << 16 | tt[Rt + 1] << 8 | tt[Rt + 2], Rt += 3;
-      for (const At of bt) {
+      let ON = 1;
+      for (const tN of KN) eN[tN] = NN[ON] << 16 | NN[ON + 1] << 8 | NN[ON + 2], ON += 3;
+      for (const VN of uN) {
         const {
-          min: pt,
-          step: bt
-        } = Lt.e[At];
-        ht[At] = (0, Lt.j)(At, pt + tt[Rt] * bt), Rt++
+          min: nN,
+          step: uN
+        } = tN.d[VN];
+        eN[VN] = (0, tN.g)(VN, nN + NN[ON] * uN), ON++
       }
-      return ht
+      return eN
     }
   },
-  37383: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt,
-      f: () => Rt,
-      j: () => At,
-      k: () => et,
-      o: () => Gt,
-      p: () => kt,
-      s: () => Ut,
-      u: () => bt
+  37350: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => tN,
+      e: () => ON,
+      g: () => VN,
+      h: () => FN,
+      k: () => HN,
+      l: () => fN,
+      p: () => KN,
+      s: () => uN
     });
-    const Lt = {
+    const tN = {
         opacity: {
           min: 5,
           max: 100,
@@ -792,7 +792,7 @@ export const modules = {
           step: 1
         }
       },
-      Rt = Object.freeze({
+      ON = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -813,756 +813,756 @@ export const modules = {
         forGuns: !1
       });
 
-    function At(tt, pt) {
-      var ht;
+    function VN(NN, nN) {
+      var eN;
       const {
-        min: At,
-        max: bt,
-        step: Ut
-      } = Lt[tt];
-      if (!Number.isFinite(pt)) return Rt[tt];
-      const Gt = (null !== (ht = String(Ut).split(".")[1]) && void 0 !== ht ? ht : "").length,
-        et = Number((Math.round(pt / Ut) * Ut).toFixed(Gt));
-      return Math.min(bt, Math.max(At, et))
+        min: VN,
+        max: uN,
+        step: KN
+      } = tN[NN];
+      if (!Number.isFinite(nN)) return ON[NN];
+      const HN = (null !== (eN = String(KN).split(".")[1]) && void 0 !== eN ? eN : "").length,
+        FN = Number((Math.round(nN / KN) * KN).toFixed(HN));
+      return Math.min(uN, Math.max(VN, FN))
     }
 
-    function bt(tt, pt, ht) {
-      const Lt = "number" === typeof ht ? At(pt, ht) : ht;
+    function uN(NN, nN, eN) {
+      const tN = "number" === typeof eN ? VN(nN, eN) : eN;
       return {
-        ...tt,
-        [pt]: Lt
+        ...NN,
+        [nN]: tN
       }
     }
 
-    function Ut(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Rt).every((Lt => ht.includes(Lt) || tt[Lt] === pt[Lt]))
+    function KN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(ON).every((tN => eN.includes(tN) || NN[tN] === nN[tN]))
     }
 
-    function Gt(tt) {
-      return Ut(tt, Rt)
+    function HN(NN) {
+      return KN(NN, ON)
     }
 
-    function et(tt) {
-      return `#${tt.toString(16).padStart(6,"0")}`
+    function FN(NN) {
+      return `#${NN.toString(16).padStart(6,"0")}`
     }
 
-    function kt(tt) {
-      const pt = /^#?([0-9a-f]{6})$/i.exec(tt.trim());
-      return pt ? parseInt(pt[1], 16) : null
+    function fN(NN) {
+      const nN = /^#?([0-9a-f]{6})$/i.exec(NN.trim());
+      return nN ? parseInt(nN[1], 16) : null
     }
   },
-  37403: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => kt,
-      e: () => mt,
-      h: () => Tt,
-      i: () => Ot
+  37375: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN,
+      h: () => rN,
+      j: () => dN,
+      l: () => LN
     });
-    var Lt = ht(64),
-      Rt = ht(39),
-      At = ht(37401),
-      bt = ht(37383);
-    const Ut = "crosshairCode";
-    let Gt = null;
-    const et = new Set;
+    var tN = eN(77),
+      ON = eN(40),
+      VN = eN(37372),
+      uN = eN(37350);
+    const KN = "crosshairCode";
+    let HN = null;
+    const FN = new Set;
 
-    function kt() {
-      if (null === Gt) {
-        var tt;
-        const pt = Rt.g.getItem(Ut);
-        Gt = null !== (tt = "string" === typeof pt ? (0, At.h)(pt) : null) && void 0 !== tt ? tt : bt.f
+    function fN() {
+      if (null === HN) {
+        var NN;
+        const nN = ON.h.getItem(KN);
+        HN = null !== (NN = "string" === typeof nN ? (0, VN.f)(nN) : null) && void 0 !== NN ? NN : uN.e
       }
-      return Gt
+      return HN
     }
 
-    function mt(tt) {
-      Gt = tt, (0, bt.o)(tt) ? Rt.g.removeItem(Ut) : Rt.g.setItem(Ut, (0, At.j)(tt));
-      for (const pt of et) pt()
+    function rN(NN) {
+      HN = NN, (0, uN.k)(NN) ? ON.h.removeItem(KN) : ON.h.setItem(KN, (0, VN.j)(NN));
+      for (const nN of FN) nN()
     }
 
-    function Tt(tt) {
-      return et.add(tt), () => {
-        et.delete(tt)
+    function dN(NN) {
+      return FN.add(NN), () => {
+        FN.delete(NN)
       }
     }
 
-    function Ot() {
-      const [tt, pt] = (0, Lt.useState)(kt);
-      return (0, Lt.useEffect)((() => {
-        const tt = () => {
-          pt(kt())
+    function LN() {
+      const [NN, nN] = (0, tN.useState)(fN);
+      return (0, tN.useEffect)((() => {
+        const NN = () => {
+          nN(fN())
         };
-        return tt(), Tt(tt)
-      }), []), tt
+        return NN(), dN(NN)
+      }), []), NN
     }
   },
-  11632: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      f: () => Ut
+  11819: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      c: () => KN
     });
-    var Lt = ht(856),
-      Rt = ht(2054);
-    class At {
+    var tN = eN(880),
+      ON = eN(2070);
+    class VN {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(tt) || this.marks.set(tt, pt)
+      mark(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(NN) || this.marks.set(NN, nN)
       }
-      markAnswer(tt, pt) {
-        this.mark("ahead" === tt ? "phase_ahead_answered" : "phase_own_answered", pt.at);
-        const ht = "ahead" === tt ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === pt.askedAt || this.asks.has(ht) || this.asks.set(ht, {
-          sentAtMs: pt.askedAt,
-          readAtMs: pt.at
+      markAnswer(NN, nN) {
+        this.mark("ahead" === NN ? "phase_ahead_answered" : "phase_own_answered", nN.at);
+        const eN = "ahead" === NN ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === nN.askedAt || this.asks.has(eN) || this.asks.set(eN, {
+          sentAtMs: nN.askedAt,
+          readAtMs: nN.at
         })
       }
       arrivals() {
-        return Lt.L.flatMap((tt => {
-          const pt = this.asks.get(tt),
-            ht = void 0 === pt ? void 0 : (0, Rt.d)(pt.sentAtMs, pt.readAtMs);
-          return void 0 === ht ? [] : [
-            [tt, ht]
+        return tN.M.flatMap((NN => {
+          const nN = this.asks.get(NN),
+            eN = void 0 === nN ? void 0 : (0, ON.d)(nN.sentAtMs, nN.readAtMs);
+          return void 0 === eN ? [] : [
+            [NN, eN]
           ]
         }))
       }
       marked() {
-        return Lt.L.flatMap((tt => {
-          var pt;
-          const ht = null !== (pt = this.marks.get(tt)) && void 0 !== pt ? pt : bt.marks.get(tt);
-          return void 0 === ht ? [] : [
-            [tt, ht]
+        return tN.M.flatMap((NN => {
+          var nN;
+          const eN = null !== (nN = this.marks.get(NN)) && void 0 !== nN ? nN : uN.marks.get(NN);
+          return void 0 === eN ? [] : [
+            [NN, eN]
           ]
         }))
       }
     }
-    const bt = new At;
+    const uN = new VN;
 
-    function Ut(tt) {
-      bt.mark(tt)
+    function KN(NN) {
+      uN.mark(NN)
     }
   },
-  40813: (tt, pt, ht) => {
-    function Lt(tt, pt, ht, Lt) {
-      return !(ht && !tt.aimable) && (!pt || tt.gun && "head" !== Lt)
+  40830: (NN, nN, eN) => {
+    function tN(NN, nN, eN, tN) {
+      return !(eN && !NN.aimable) && (!nN || NN.gun && "head" !== tN)
     }
 
-    function Rt(tt) {
-      return Math.max(.1 * tt, 1)
+    function ON(NN) {
+      return Math.max(.1 * NN, 1)
     }
 
-    function At(tt, pt) {
-      return !tt && pt
+    function VN(NN, nN) {
+      return !NN && nN
     }
-    ht.d(pt, {
-      c: () => At,
-      f: () => Rt,
-      j: () => Lt
+    eN.d(nN, {
+      c: () => VN,
+      f: () => ON,
+      i: () => tN
     })
   },
-  40822: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut,
-      h: () => bt
+  40834: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      i: () => uN
     });
-    let Lt = null;
-    const Rt = {
+    let tN = null;
+    const ON = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      At = {
-        crosshairAccuracy: tt => {
-          const pt = Rt.crosshairAccuracy.at(-1);
-          pt ? pt.hook(tt) : Lt = tt
+      VN = {
+        crosshairAccuracy: NN => {
+          const nN = ON.crosshairAccuracy.at(-1);
+          nN ? nN.hook(NN) : tN = NN
         },
-        turnDamageIndicators: tt => {
-          var pt;
-          null === (pt = Rt.turnDamageIndicators.at(-1)) || void 0 === pt || pt.hook(tt)
+        turnDamageIndicators: NN => {
+          var nN;
+          null === (nN = ON.turnDamageIndicators.at(-1)) || void 0 === nN || nN.hook(NN)
         },
-        turnSoundCues: tt => {
-          var pt;
-          null === (pt = Rt.turnSoundCues.at(-1)) || void 0 === pt || pt.hook(tt)
+        turnSoundCues: NN => {
+          var nN;
+          null === (nN = ON.turnSoundCues.at(-1)) || void 0 === nN || nN.hook(NN)
         }
       };
 
-    function bt(tt, pt) {
-      const ht = {
-          hook: pt
+    function uN(NN, nN) {
+      const eN = {
+          hook: nN
         },
-        bt = Rt[tt];
-      if (bt.push(ht), "crosshairAccuracy" === tt && null !== Lt) {
-        const tt = Lt;
-        Lt = null, At.crosshairAccuracy(tt)
+        uN = ON[NN];
+      if (uN.push(eN), "crosshairAccuracy" === NN && null !== tN) {
+        const NN = tN;
+        tN = null, VN.crosshairAccuracy(NN)
       }
       return () => {
-        const tt = bt.indexOf(ht); - 1 !== tt && bt.splice(tt, 1)
+        const NN = uN.indexOf(eN); - 1 !== NN && uN.splice(NN, 1)
       }
     }
 
-    function Ut() {
-      return At
+    function KN() {
+      return VN
     }
   },
-  37375: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      f: () => Rt
+  37347: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => VN,
+      i: () => ON
     });
-    var Lt = ht(22);
+    var tN = eN(21);
 
-    function Rt(tt, pt) {
-      return tt && !pt
+    function ON(NN, nN) {
+      return NN && !nN
     }
 
-    function At() {
-      return Rt(Lt.b.get("isTouchScreen"), Lt.b.get("clientEscMenuOptions").touchActionButtons)
+    function VN() {
+      return ON(tN.d.get("isTouchScreen"), tN.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  11320: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => Rt
+  11504: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN,
+      e: () => ON
     });
-    let Lt = null;
-    const Rt = function(tt) {
-        const pt = {
-          cycle: tt,
+    let tN = null;
+    const ON = function(NN) {
+        const nN = {
+          cycle: NN,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Lt = pt, () => {
-          Lt === pt && (Lt = null)
+        return tN = nN, () => {
+          tN === nN && (tN = null)
         }
       },
-      At = () => {
-        var tt;
-        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
+      VN = () => {
+        var NN;
+        return null !== (NN = tN) && void 0 !== NN && NN.canCycle() ? tN.cycle : null
       }
   },
-  40324: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => et,
-      g: () => bt,
-      i: () => Ut
+  40340: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      e: () => FN,
+      h: () => uN,
+      j: () => KN
     });
-    var Lt = ht(723),
-      Rt = ht(3028);
+    var tN = eN(742),
+      ON = eN(3125);
 
-    function At(tt) {
-      return tt === (0, Rt.d)().fS ? (0, Rt.d)().LJ : tt
+    function VN(NN) {
+      return NN === (0, ON.g)().wW ? (0, ON.g)().cW : NN
     }
 
-    function bt(tt, pt) {
-      const ht = At(pt);
-      return String(ht) === String(tt.LJ) ? tt.LJ : ht
+    function uN(NN, nN) {
+      const eN = VN(nN);
+      return String(eN) === String(NN.cW) ? NN.cW : eN
     }
 
-    function Ut(tt) {
-      return !(0, Lt.I)(tt) && At(tt) === (0, Rt.d)().LJ
+    function KN(NN) {
+      return !(0, tN.G)(NN) && VN(NN) === (0, ON.g)().cW
     }
-    const Gt = "gravity";
+    const HN = "gravity";
 
-    function et() {
-      return (0, Rt.d)().physics[Gt][1]
+    function FN() {
+      return (0, ON.g)().physics[HN][1]
     }
   },
-  40482: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      InGameUi: () => Ct.e,
-      LobbyLeaderboard: () => dt.b,
-      loadCharacterCustomisationUI: () => Wt,
-      loadCharacterPreview: () => ut,
-      loadGameAheadOfCode: () => st,
-      matchmakeAndPlay: () => nt,
-      matchmakeForAhead: () => Gt.d,
-      setUpGame: () => Pt
+  40511: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      InGameUi: () => bN.d,
+      LobbyLeaderboard: () => yN.c,
+      loadCharacterCustomisationUI: () => CN,
+      loadCharacterPreview: () => MN,
+      loadGameAheadOfCode: () => oN,
+      matchmakeAndPlay: () => IN,
+      matchmakeForAhead: () => HN.h,
+      setUpGame: () => DN
     });
-    var Lt = ht(1452),
-      Rt = ht(707),
-      At = ht(22),
-      bt = ht(40489),
-      Ut = ht(40498),
-      Gt = ht(40500),
-      et = ht(2419),
-      kt = ht(40526);
+    var tN = eN(1478),
+      ON = eN(730),
+      VN = eN(21),
+      uN = eN(40515),
+      KN = eN(40523),
+      HN = eN(40529),
+      FN = eN(2468),
+      fN = eN(40553);
 
-    function mt() {
-      return !1 !== et.d.get("canCustomiseChar")
+    function rN() {
+      return !1 !== FN.e.get("canCustomiseChar")
     }
-    let Tt = !1;
-    var Ot = ht(1613),
-      rt = ht(6670),
-      ft = ht(1460),
-      Kt = ht(886),
-      it = ht(5959),
-      qt = ht(6668),
-      ot = ht(40496),
-      It = ht(11629);
+    let dN = !1;
+    var LN = eN(1650),
+      BN = eN(6710),
+      jN = eN(1485),
+      TN = eN(906),
+      hN = eN(6060),
+      RN = eN(6705),
+      XN = eN(40517),
+      YN = eN(11817);
 
-    function Qt() {
+    function gN() {
       return {
-        joinStarted: qt.e,
-        language: ft.f.get().getCurrentLanguageCode()
+        joinStarted: RN.e,
+        language: jN.f.get().getCurrentLanguageCode()
       }
     }
 
-    function Yt() {
-      return new Promise((tt => {
-        (0, rt.y)(tt)
+    function JN() {
+      return new Promise((NN => {
+        (0, BN.y)(NN)
       }))
     }
 
-    function Bt() {
-      (0, qt.e)() || (0, It.loadWasmPlayAhead)().catch((tt => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", tt)
+    function iN() {
+      (0, RN.e)() || (0, YN.loadWasmPlayAhead)().catch((NN => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", NN)
       }))
     }
-    var Dt = ht(5821),
-      Mt = ht(1233);
-    var Ct = ht(40539),
-      jt = ht(957),
-      lt = ht(1565);
-    let Xt = null;
+    var wN = eN(5911),
+      ZN = eN(1271);
+    var bN = eN(40569),
+      GN = eN(980),
+      sN = eN(1596);
+    let cN = null;
 
-    function st(tt, pt) {
-      (Xt ??= (0, lt.h)(jt.l).then((tt => !0 === tt), (() => !1)), Xt).then((async ht => {
-        if (!ht || !pt()) return;
-        const Lt = await (0, It.loadWasmPlay)();
-        pt() && Lt.loadGameAheadOfCode(tt, pt)
+    function oN(NN, nN) {
+      (cN ??= (0, sN.i)(GN.p).then((NN => !0 === NN), (() => !1)), cN).then((async eN => {
+        if (!eN || !nN()) return;
+        const tN = await (0, YN.loadWasmPlay)();
+        nN() && tN.loadGameAheadOfCode(NN, nN)
       })).catch((() => {}))
     }
-    var dt = ht(41133);
+    var yN = eN(41165);
 
-    function Wt() {
-      return ht.e(263).then((() => ht(57266)))
+    function CN() {
+      return eN.e(263).then((() => eN(57347)))
     }
 
-    function ut() {
-      return ht.e(658).then((() => ht(57269)))
+    function MN() {
+      return eN.e(658).then((() => eN(57356)))
     }
-    async function Pt() {
+    async function DN() {
       return await async function() {
-        if ((0, rt.g)()) {
-          if ((0, ot.f)()) try {
-            await (0, rt.u)("wasm loads ahead");
-            const tt = await (0, It.importClientLoad)();
-            await Promise.race([tt.startLoadAheadOfJoin(Qt()), Yt()]), await (0, rt.u)("wasm previews");
+        if ((0, BN.i)()) {
+          if ((0, XN.d)()) try {
+            await (0, BN.w)("wasm loads ahead");
+            const NN = await (0, YN.importClientLoad)();
+            await Promise.race([NN.startLoadAheadOfJoin(gN()), JN()]), await (0, BN.w)("wasm previews");
             const {
-              pagePreviews: pt
-            } = await Promise.all([ht.e(180), ht.e(101), ht.e(251), ht.e(280), ht.e(105), ht.e(104), ht.e(275), ht.e(164), ht.e(165), ht.e(250), ht.e(55), ht.e(313), ht.e(81)]).then((() => ht(57283)));
-            pt().prefetch((0, rt.g)() ? rt.u : void 0)
-          } catch (tt) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", tt)
+              pagePreviews: nN
+            } = await Promise.all([eN.e(180), eN.e(101), eN.e(251), eN.e(280), eN.e(105), eN.e(104), eN.e(275), eN.e(164), eN.e(165), eN.e(250), eN.e(55), eN.e(313), eN.e(81)]).then((() => eN(57366)));
+            nN().prefetch((0, BN.i)() ? BN.w : void 0)
+          } catch (NN) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", NN)
           }
-          await Yt()
+          await JN()
         }
-      }(), (0, It.loadWasmPreviews)()
+      }(), (0, YN.loadWasmPreviews)()
     }
-    Tt || (Tt = !0, document.addEventListener("keydown", (tt => {
-      (0, kt.b)(tt, mt)
-    }))), (0, ot.f)() && (0, it.g)((() => {
-      (0, qt.e)() || (0, It.importClientLoad)().then((async tt => {
-        if ((0, qt.e)()) return;
-        const pt = tt.startLoadAheadOfJoin(Qt());
-        (0, Kt.e)((() => {
-          (0, qt.e)() || tt.probeWebgl2AheadOfJoin()
-        })), await pt, (0, Kt.e)(Bt)
-      }), (tt => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", tt)
+    dN || (dN = !0, document.addEventListener("keydown", (NN => {
+      (0, fN.e)(NN, rN)
+    }))), (0, XN.d)() && (0, hN.c)((() => {
+      (0, RN.e)() || (0, YN.importClientLoad)().then((async NN => {
+        if ((0, RN.e)()) return;
+        const nN = NN.startLoadAheadOfJoin(gN());
+        (0, TN.b)((() => {
+          (0, RN.e)() || NN.probeWebgl2AheadOfJoin()
+        })), await nN, (0, TN.b)(iN)
+      }), (NN => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", NN)
       }))
     }));
-    const gt = At.b.get("router");
-    null === gt ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function tt(pt) {
-      if ((0, Mt.i)(pt.state.location.pathname)) return void(0, It.loadWasmPlay)().catch((() => {}));
-      const ht = pt.subscribe((Lt => {
-        (0, Mt.i)(Lt.location.pathname) && (ht(), (0, Dt.g)().then((() => {
-          tt(pt)
+    const pN = VN.d.get("router");
+    null === pN ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function NN(nN) {
+      if ((0, ZN.f)(nN.state.location.pathname)) return void(0, YN.loadWasmPlay)().catch((() => {}));
+      const eN = nN.subscribe((tN => {
+        (0, ZN.f)(tN.location.pathname) && (eN(), (0, wN.d)().then((() => {
+          NN(nN)
         })))
       }))
-    }(gt), (0, Ut.d)(), (0, bt.d)();
-    const Ft = (0, Gt.b)((async function(tt, pt) {
+    }(pN), (0, KN.e)(), (0, uN.e)();
+    const vN = (0, HN.e)((async function(NN, nN) {
       let {
-        place: ht,
-        userContext: At,
-        direct: bt,
-        matchedAt: Ut,
-        rematch: Gt
-      } = tt;
-      const et = bt ? 1 / 0 : Ut;
-      let kt;
+        place: eN,
+        userContext: VN,
+        direct: uN,
+        matchedAt: KN,
+        rematch: HN
+      } = NN;
+      const FN = uN ? 1 / 0 : KN;
+      let fN;
       try {
-        kt = await (0, It.loadWasmPlay)()
-      } catch (mt) {
-        return console.error("The wasm client did not load:", mt), (0, Ot.n)({
+        fN = await (0, YN.loadWasmPlay)()
+      } catch (rN) {
+        return console.error("The wasm client did not load:", rN), (0, LN.q)({
           websocketUrl: null
-        }), Lt.d.errorWithCode(String(mt), Rt.k.CONNECT_TO_GAME_SERVER, {
-          error: mt,
-          severity: pt.aborted ? "low" : "medium",
-          pA: pt.aborted
+        }), tN.c.errorWithCode(String(rN), ON.n.CONNECT_TO_GAME_SERVER, {
+          error: rN,
+          severity: nN.aborted ? "low" : "medium",
+          HV: nN.aborted
         })
       }
-      return kt.playWasmGame({
-        userContext: At,
-        place: ht,
-        matchedAt: et,
-        rematch: Gt
-      }, pt)
+      return fN.playWasmGame({
+        userContext: VN,
+        place: eN,
+        matchedAt: FN,
+        rematch: HN
+      }, nN)
     }));
 
-    function nt() {
-      return (0, It.loadWasmPlay)().catch((() => {})), Ft(...arguments)
+    function IN() {
+      return (0, YN.loadWasmPlay)().catch((() => {})), vN(...arguments)
     }
   },
-  11629: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      importClientLoad: () => mt,
-      loadWasmPlay: () => rt,
-      loadWasmPlayAhead: () => ft,
-      loadWasmPreviews: () => Kt
+  11817: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      importClientLoad: () => rN,
+      loadWasmPlay: () => BN,
+      loadWasmPlayAhead: () => jN,
+      loadWasmPreviews: () => TN
     });
-    var Lt = ht(5543),
-      Rt = ht(2908),
-      At = ht(2695),
-      bt = ht(6639),
-      Ut = ht(4685),
-      Gt = ht(6668),
-      et = ht(11632);
-    let kt = null;
+    var tN = eN(5629),
+      ON = eN(3015),
+      VN = eN(2768),
+      uN = eN(6673),
+      KN = eN(4788),
+      HN = eN(6705),
+      FN = eN(11819);
+    let fN = null;
 
-    function mt() {
-      return Promise.all([ht.e(101), ht.e(120), ht.e(148), ht.e(275), ht.e(164), ht.e(165), ht.e(281), ht.e(80)]).then((() => ht(45492)))
+    function rN() {
+      return Promise.all([eN.e(101), eN.e(120), eN.e(148), eN.e(275), eN.e(164), eN.e(165), eN.e(281), eN.e(80)]).then((() => eN(45411)))
     }
 
-    function Tt() {
-      return Promise.all([ht.e(97), ht.e(101), ht.e(120), ht.e(148), ht.e(275), ht.e(164), ht.e(165), ht.e(250), ht.e(194), ht.e(313), ht.e(119), ht.e(281), ht.e(264), ht.e(348), ht.e(85)]).then((() => ht(45527)))
+    function dN() {
+      return Promise.all([eN.e(97), eN.e(101), eN.e(120), eN.e(148), eN.e(275), eN.e(164), eN.e(165), eN.e(250), eN.e(194), eN.e(313), eN.e(119), eN.e(281), eN.e(264), eN.e(348), eN.e(85)]).then((() => eN(45442)))
     }
 
-    function Ot() {
-      Promise.all([ht.e(94), ht.e(98), ht.e(95), ht.e(99), ht.e(96), ht.e(97), ht.e(120), ht.e(346), ht.e(347), ht.e(116), ht.e(232), ht.e(282), ht.e(264), ht.e(60)]).then((() => ht(45658))).catch((() => {}))
+    function LN() {
+      Promise.all([eN.e(94), eN.e(98), eN.e(95), eN.e(99), eN.e(96), eN.e(97), eN.e(120), eN.e(346), eN.e(347), eN.e(116), eN.e(232), eN.e(282), eN.e(264), eN.e(60)]).then((() => eN(45579))).catch((() => {}))
     }
 
-    function rt() {
-      return bt.b.cancelDownloadForJoin(), (0, Ut.b)(), (0, Rt.g)(), (0, Gt.h)(), (0, At.j)(), Ot(), mt().then((tt => {
+    function BN() {
+      return uN.c.cancelDownloadForJoin(), (0, KN.e)(), (0, ON.e)(), (0, HN.i)(), (0, VN.g)(), LN(), rN().then((NN => {
         let {
-          startJoinLoad: pt
-        } = tt;
-        pt()
-      }), (() => {})), kt ??= Tt().then((tt => ((0, et.f)("phase_chunk"), tt.startWasmPlay(), (0, et.f)("phase_start"), tt.followPageUiPack((tt => {
-        Lt.b.showGamePack(tt)
-      })), tt)), (tt => {
-        throw kt = null, tt
-      })), kt
+          startJoinLoad: nN
+        } = NN;
+        nN()
+      }), (() => {})), fN ??= dN().then((NN => ((0, FN.c)("phase_chunk"), NN.startWasmPlay(), (0, FN.c)("phase_start"), NN.followPageUiPack((NN => {
+        tN.c.showGamePack(NN)
+      })), NN)), (NN => {
+        throw fN = null, NN
+      })), fN
     }
 
-    function ft() {
-      return Ot(), ht.e(140).then((() => ht(45709))).catch((() => {})), Tt().then((() => {
-        (0, et.f)("phase_chunk")
+    function jN() {
+      return LN(), eN.e(140).then((() => eN(45617))).catch((() => {})), dN().then((() => {
+        (0, FN.c)("phase_chunk")
       }))
     }
 
-    function Kt() {
-      return Tt().then((tt => {
-        tt.startWasmPreviews(), tt.prefetchWasmPreviews()
+    function TN() {
+      return dN().then((NN => {
+        NN.startWasmPreviews(), NN.prefetchWasmPreviews()
       }))
     }
   },
-  40267: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      h: () => At
+  40279: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON,
+      g: () => VN
     });
-    var Lt = ht(64);
-    class Rt {
+    var tN = eN(77);
+    class ON {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(tt) {
-        if (tt !== this.value) {
-          this.value = tt;
-          for (const tt of this.listeners) tt()
+      set(NN) {
+        if (NN !== this.value) {
+          this.value = NN;
+          for (const NN of this.listeners) NN()
         }
       }
-      claim(tt) {
-        return this.set(tt), () => {
-          this.value === tt && this.set(null)
+      claim(NN) {
+        return this.set(NN), () => {
+          this.value === NN && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      subscribe(NN) {
+        return this.listeners.add(NN), () => {
+          this.listeners.delete(NN)
         }
       }
     }
 
-    function At(tt) {
-      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
-      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
-        ht(tt.get())
-      })))), [tt]), pt
+    function VN(NN) {
+      const [nN, eN] = (0, tN.useState)((() => NN.get()));
+      return (0, tN.useEffect)((() => (eN(NN.get()), NN.subscribe((() => {
+        eN(NN.get())
+      })))), [NN]), nN
     }
   },
-  40510: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Tt,
-      f: () => kt,
-      j: () => Ot,
-      m: () => mt
+  40539: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => dN,
+      i: () => fN,
+      j: () => LN,
+      l: () => rN
     });
-    var Lt = ht(432),
-      Rt = ht(1033),
-      At = ht(1040),
-      bt = ht(39);
-    const Ut = {
+    var tN = eN(448),
+      ON = eN(1071),
+      VN = eN(1085),
+      uN = eN(40);
+    const KN = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Gt = "playSessionGameNameWithVariation",
-      et = "wasMatchmakePlayer";
+      HN = "playSessionGameNameWithVariation",
+      FN = "wasMatchmakePlayer";
 
-    function kt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h;
-      (0, At.l)(tt, Ut)
+    function fN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i;
+      (0, VN.k)(NN, KN)
     }
 
-    function mt() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).setItem(et, !0)
+    function rN() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).setItem(FN, !0)
     }
 
-    function Tt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h;
-      return (0, At.e)(tt, Ut)
+    function dN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i;
+      return (0, VN.e)(NN, KN)
     }
 
-    function Ot(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt.h;
-      const ht = (0, At.e)(pt, Ut),
-        kt = function(tt) {
-          const pt = tt.getItem(Gt);
-          return "string" !== typeof pt ? null : pt
-        }(pt),
-        mt = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).getItem(et)
-        }(pt);
-      let Tt;
-      return Tt = null !== ht && null !== kt && (0, At.h)(pt, Ut) && function(tt, pt, ht) {
-          const Rt = (0, Lt.gc)(tt),
-            At = (0, Lt.gc)(pt),
-            bt = (0, Lt._b)(tt),
-            Ut = (0, Lt._b)(pt);
-          return !(Rt !== At || !ht) || Rt === At && bt === Ut
-        }(kt, tt, mt) ? ht : (0, Rt.c)(), (0, At.p)(pt, Ut, Tt), pt.setItem(Gt, tt),
+    function LN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN.i;
+      const eN = (0, VN.e)(nN, KN),
+        fN = function(NN) {
+          const nN = NN.getItem(HN);
+          return "string" !== typeof nN ? null : nN
+        }(nN),
+        rN = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).getItem(FN)
+        }(nN);
+      let dN;
+      return dN = null !== eN && null !== fN && (0, VN.h)(nN, KN) && function(NN, nN, eN) {
+          const ON = (0, tN.sc)(NN),
+            VN = (0, tN.sc)(nN),
+            uN = (0, tN.mc)(NN),
+            KN = (0, tN.mc)(nN);
+          return !(ON !== VN || !eN) || ON === VN && uN === KN
+        }(fN, NN, rN) ? eN : (0, ON.g)(), (0, VN.n)(nN, KN, dN), nN.setItem(HN, NN),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).removeItem(et)
-        }(pt), Tt
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).removeItem(FN)
+        }(nN), dN
     }
   },
-  40506: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Bt,
-      e: () => Dt
+  40531: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => iN,
+      g: () => wN
     });
-    var Lt = ht(741),
-      Rt = ht(131),
-      At = ht(991),
-      bt = ht(732),
-      Ut = ht(3636),
-      Gt = ht(432),
-      et = ht(743),
-      kt = ht(1026),
-      mt = ht(1056),
-      Tt = ht(6429),
-      Ot = ht(97),
-      rt = ht(781),
-      ft = ht(2169),
-      Kt = ht(764),
-      it = ht(40510),
-      qt = ht(39),
-      ot = ht(1036),
-      It = ht(998),
-      Qt = ht(39987),
-      Yt = ht(1613);
+    var tN = eN(757),
+      ON = eN(145),
+      VN = eN(1024),
+      uN = eN(748),
+      KN = eN(3708),
+      HN = eN(448),
+      FN = eN(762),
+      fN = eN(1060),
+      rN = eN(1100),
+      dN = eN(6476),
+      LN = eN(125),
+      BN = eN(817),
+      jN = eN(2152),
+      TN = eN(787),
+      hN = eN(40539),
+      RN = eN(40),
+      XN = eN(1079),
+      YN = eN(1029),
+      gN = eN(39967),
+      JN = eN(1650);
 
-    function Bt() {
-      var tt, pt;
-      return [...null !== (tt = navigator.languages) && void 0 !== tt ? tt : [null !== (pt = navigator.language) && void 0 !== pt ? pt : "none"], "EN-gb"]
+    function iN() {
+      var NN, nN;
+      return [...null !== (NN = navigator.languages) && void 0 !== NN ? NN : [null !== (nN = navigator.language) && void 0 !== nN ? nN : "none"], "EN-gb"]
     }
 
-    function Dt(tt, pt, ht, Dt, Mt) {
-      const Ct = (0, Lt.j)(pt) ? (0, Lt.o)(pt) : null,
-        jt = tt.isLoggedIn() && void 0 !== (0, Rt.b)(At.l, rt.siteUsed) ? (0, It.f)() : null,
+    function wN(NN, nN, eN, wN, ZN) {
+      const bN = (0, tN.k)(nN) ? (0, tN.o)(nN) : null,
+        GN = NN.isLoggedIn() && void 0 !== (0, ON.c)(VN.l, BN.siteUsed) ? (0, YN.g)() : null,
         {
-          review: lt
-        } = (0, Yt.d)(),
-        Xt = {
-          cookies: (0, ft.getAllCookiesForGameNameWithVariation)(pt),
-          isMobile: (0, Ot.isMobile)(),
-          isUsingCustomGameTexturePack: null !== Ct && Mt(Ct),
+          review: sN
+        } = (0, JN.b)(),
+        cN = {
+          cookies: (0, jN.getAllCookiesForGameNameWithVariation)(nN),
+          isMobile: (0, LN.isMobile)(),
+          isUsingCustomGameTexturePack: null !== bN && ZN(bN),
           generalCookies: {
-            joinDiscord: !!qt.g.getItem("DiscordPressed"),
-            newGo: Tt.e,
-            ...tt.getMetricsCookies(),
-            trafficCode: Dt,
-            compliance: Ot.compliance
+            joinDiscord: !!RN.h.getItem("DiscordPressed"),
+            newGo: dN.d,
+            ...NN.getMetricsCookies(),
+            trafficCode: wN,
+            compliance: LN.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, Ot.getBrowserName)(),
-            version: (0, Ot.getBrowserVersion)(),
+            name: (0, LN.getBrowserName)(),
+            version: (0, LN.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, Ot.getPlatformType)(),
-            deviceType: (0, Kt.d)()
+            platformType: (0, LN.getPlatformType)(),
+            deviceType: (0, TN.b)()
           },
-          isLoggedIn: tt.isLoggedIn(),
-          lobbyName: ht,
-          languages: Bt(),
-          version: bt.b,
-          siteUsed: rt.siteUsed,
-          subsiteUsed: rt.subsiteUsed,
-          playSessionId: (0, it.j)(pt),
-          visitSessionId: (0, ot.getVisitSessionId)(),
-          clientReason: kt.p.reason,
-          budgetBasis: (0, Qt.j)(),
-          utcOffsetMinutes: (0, Ut.e)(),
-          ...null !== mt.j && {
-            diagClaim: mt.j.claimId
+          isLoggedIn: NN.isLoggedIn(),
+          lobbyName: eN,
+          languages: iN(),
+          version: uN.b,
+          siteUsed: BN.siteUsed,
+          subsiteUsed: BN.subsiteUsed,
+          playSessionId: (0, hN.j)(nN),
+          visitSessionId: (0, XN.getVisitSessionId)(),
+          clientReason: fN.q.reason,
+          budgetBasis: (0, gN.h)(),
+          utcOffsetMinutes: (0, KN.l)(),
+          ...null !== rN.k && {
+            diagClaim: rN.k.claimId
           },
-          ...null !== jt && {
-            webGpuLoss: jt
+          ...null !== GN && {
+            webGpuLoss: GN
           },
-          ...null !== lt && {
-            review: lt
+          ...null !== sN && {
+            review: sN
           }
         };
-      return null !== Ct && (0, Gt.Rc)(Ct) ? (Xt.lobbyName = (0, Lt.f)(Ct, (0, Lt.m)(pt), ht), {
-        roomName: `classic_${et.f}`,
-        joinOptions: Xt
+      return null !== bN && (0, HN.md)(bN) ? (cN.lobbyName = (0, tN.h)(bN, (0, tN.n)(nN), eN), {
+        roomName: `classic_${FN.d}`,
+        joinOptions: cN
       }) : {
-        roomName: pt,
-        joinOptions: Xt
+        roomName: nN,
+        joinOptions: cN
       }
     }
   },
-  40304: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ct
+  40316: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => bN
     });
-    var Lt = ht(40308),
-      Rt = ht(864),
-      At = ht(7199),
-      bt = ht(40312),
-      Ut = ht(40321),
-      Gt = ht(40366),
-      et = ht(40324),
-      kt = ht(441),
-      mt = ht.n(kt),
-      Tt = ht(3028),
-      Ot = ht(40363),
-      rt = ht(26),
-      ft = ht(22),
-      Kt = ht(40327),
-      it = ht(40332),
-      qt = ht(40334),
-      ot = ht(40338),
-      It = ht(40351),
-      Qt = ht(40354),
-      Yt = ht(40360);
-    const Bt = new Set(["note"]);
-    const Dt = {
-      stop: () => Dt,
-      fade: () => Dt,
-      rate: () => Dt,
+    var tN = eN(40324),
+      ON = eN(888),
+      VN = eN(7287),
+      uN = eN(40327),
+      KN = eN(40333),
+      HN = eN(40394),
+      FN = eN(40340),
+      fN = eN(456),
+      rN = eN.n(fN),
+      dN = eN(3125),
+      LN = eN(40391),
+      BN = eN(27),
+      jN = eN(21),
+      TN = eN(40342),
+      hN = eN(40344),
+      RN = eN(40352),
+      XN = eN(40355),
+      YN = eN(40369),
+      gN = eN(40378),
+      JN = eN(40387);
+    const iN = new Set(["note"]);
+    const wN = {
+      stop: () => wN,
+      fade: () => wN,
+      rate: () => wN,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Dt,
-      setPannerAttr: () => Dt,
-      setPosition: () => Dt,
-      setMuffle: () => Dt
+      setRelativeVolume: () => wN,
+      setPannerAttr: () => wN,
+      setPosition: () => wN,
+      setMuffle: () => wN
     };
-    class Mt {
-      constructor(tt) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new Gt.i, this._howl = (0, Ut.countDecodesAs)(new At.Howl({
-          src: [...(0, Lt.s)(tt).src],
+    class ZN {
+      constructor(NN) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new HN.h, this._howl = (0, KN.countDecodesAs)(new VN.Howl({
+          src: [...(0, tN.q)(NN).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const pt = this._howl.play(bt.e);
-        tt && this._howl.loop(!0, pt);
-        let ht = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), pt);
-        const Lt = {
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const nN = this._howl.play(uN.b);
+        NN && this._howl.loop(!0, nN);
+        let eN = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), nN);
+        const tN = {
           stop: () => {
-            var tt;
-            return null === (tt = this.liveHowl()) || void 0 === tt || tt.stop(pt), Lt
+            var NN;
+            return null === (NN = this.liveHowl()) || void 0 === NN || NN.stop(nN), tN
           },
-          fade: (tt, ht, Rt) => {
-            var At;
-            return null === (At = this.liveHowl()) || void 0 === At || At.fade(tt, ht, Rt, pt), Lt
+          fade: (NN, eN, ON) => {
+            var VN;
+            return null === (VN = this.liveHowl()) || void 0 === VN || VN.fade(NN, eN, ON, nN), tN
           },
-          rate: tt => {
-            var ht;
-            return null === (ht = this.liveHowl()) || void 0 === ht || ht.rate(tt, pt), Lt
+          rate: NN => {
+            var eN;
+            return null === (eN = this.liveHowl()) || void 0 === eN || eN.rate(NN, nN), tN
           },
-          stopsAtOnce: () => this._howl.playing(pt) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(nN) && !this._howl._playLock,
           isAlive: () => {
-            const tt = this._howl._soundById(pt);
-            return !this._loadFailed && !!tt && !tt._ended
+            const NN = this._howl._soundById(nN);
+            return !this._loadFailed && !!NN && !NN._ended
           },
-          getDurationMs: () => this._howl._soundById(pt) ? 1e3 * this._howl.duration(pt) / this._howl.rate(pt) : 0,
-          getVolume: () => ht * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => ht,
-          setRelativeVolume: tt => {
-            var Rt;
-            if (tt > 1) throw new Error("Volume should be <= 1");
-            return ht = ft.b.get("soundOnFromAd") ? tt : 0, null === (Rt = this.liveHowl()) || void 0 === Rt || Rt.volume(Math.min(1, ht * this._volumeMultiplier.getTotalMultipliedVal()), pt), Lt
+          getDurationMs: () => this._howl._soundById(nN) ? 1e3 * this._howl.duration(nN) / this._howl.rate(nN) : 0,
+          getVolume: () => eN * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => eN,
+          setRelativeVolume: NN => {
+            var ON;
+            if (NN > 1) throw new Error("Volume should be <= 1");
+            return eN = jN.d.get("soundOnFromAd") ? NN : 0, null === (ON = this.liveHowl()) || void 0 === ON || ON.volume(Math.min(1, eN * this._volumeMultiplier.getTotalMultipliedVal()), nN), tN
           },
-          setPannerAttr: tt => {
+          setPannerAttr: NN => {
             let {
-              coneInnerAngle: ht,
-              coneOuterAngle: Rt = 360,
-              coneOuterGain: At,
-              distanceModel: bt,
-              maxDistance: Ut,
-              panningModel: Gt,
-              refDistance: et,
-              rolloffFactor: kt
-            } = tt;
+              coneInnerAngle: eN,
+              coneOuterAngle: ON = 360,
+              coneOuterGain: VN,
+              distanceModel: uN,
+              maxDistance: KN,
+              panningModel: HN,
+              refDistance: FN,
+              rolloffFactor: fN
+            } = NN;
             return this._setPannerAttr({
-              id: pt,
-              coneInnerAngle: ht,
-              coneOuterAngle: Rt,
-              coneOuterGain: At,
-              distanceModel: bt,
-              maxDistance: Ut,
-              panningModel: Gt,
-              refDistance: et,
-              rolloffFactor: kt
-            }), Lt
+              id: nN,
+              coneInnerAngle: eN,
+              coneOuterAngle: ON,
+              coneOuterGain: VN,
+              distanceModel: uN,
+              maxDistance: KN,
+              panningModel: HN,
+              refDistance: FN,
+              rolloffFactor: fN
+            }), tN
           },
-          setPosition: tt => {
-            var ht;
-            return null === (ht = this.liveHowl()) || void 0 === ht || ht.pos(tt[2], tt[1], tt[0], pt), Lt
+          setPosition: NN => {
+            var eN;
+            return null === (eN = this.liveHowl()) || void 0 === eN || eN.pos(NN[2], NN[1], NN[0], nN), tN
           },
-          setMuffle: tt => {
-            const ht = this.liveHowl();
-            return ht && (0, Yt.e)(ht, pt, tt), Lt
+          setMuffle: NN => {
+            const eN = this.liveHowl();
+            return eN && (0, JN.e)(eN, nN, NN), tN
           }
         };
-        return Lt
+        return tN
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1571,173 +1571,173 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, bt.g)(this._howl, (() => {
+        (0, uN.c)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(tt) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", tt), this._howl.volume(tt)
+      setGlobalVolume(NN) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", NN), this._howl.volume(NN)
       }
-      _setPannerAttr(tt) {
+      _setPannerAttr(NN) {
         let {
-          id: pt,
-          coneInnerAngle: ht = 360,
-          coneOuterAngle: Lt = 360,
-          coneOuterGain: Rt = 0,
-          distanceModel: At = "inverse",
-          maxDistance: bt = 1e3,
-          panningModel: Ut = "HRTF",
-          refDistance: Gt = Ot.k,
-          rolloffFactor: et = 1
-        } = tt;
-        const kt = this.liveHowl();
-        if (null === kt) return;
-        kt.pannerAttr({
-          coneOuterAngle: Lt
-        }, pt);
-        const mt = {
-          coneInnerAngle: ht,
-          coneOuterAngle: Lt,
-          coneOuterGain: Rt,
-          distanceModel: At,
-          maxDistance: bt,
-          panningModel: Ut,
-          refDistance: Gt,
-          rolloffFactor: et
+          id: nN,
+          coneInnerAngle: eN = 360,
+          coneOuterAngle: tN = 360,
+          coneOuterGain: ON = 0,
+          distanceModel: VN = "inverse",
+          maxDistance: uN = 1e3,
+          panningModel: KN = "HRTF",
+          refDistance: HN = LN.g,
+          rolloffFactor: FN = 1
+        } = NN;
+        const fN = this.liveHowl();
+        if (null === fN) return;
+        fN.pannerAttr({
+          coneOuterAngle: tN
+        }, nN);
+        const rN = {
+          coneInnerAngle: eN,
+          coneOuterAngle: tN,
+          coneOuterGain: ON,
+          distanceModel: VN,
+          maxDistance: uN,
+          panningModel: KN,
+          refDistance: HN,
+          rolloffFactor: FN
         };
-        kt.pannerAttr(mt, pt)
+        fN.pannerAttr(rN, nN)
       }
     }
-    const Ct = new class {
+    const bN = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Kt.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, rt.m.subscribe("appManagerUpdated|soundVolume", (tt => {
-          const pt = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const ht of pt) ht.setGlobalVolume(tt)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new TN.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, BN.k.subscribe("appManagerUpdated|soundVolume", (NN => {
+          const nN = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const eN of nN) eN.setGlobalVolume(NN)
         }))
       }
-      play(tt, pt) {
-        var ht;
-        let At, bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (ht = (0, Tt.d)()) || void 0 === ht ? void 0 : ht.LJ,
-          Ut = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ot.i,
-          Gt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ot.k,
-          kt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var rt;
-        (0, Tt.d)() ? At = !!Array.isArray(bt) || (0, et.b)(bt) !== (null === (rt = (0, Tt.d)()) || void 0 === rt ? void 0 : rt.LJ): At = !1;
-        const ft = (0, Lt.i)(tt),
-          it = this.loadSound(At ? this.spatialSounds : this.stereoSounds, tt);
-        if (!At) {
-          const tt = it.play(kt);
-          return tt.setRelativeVolume(pt), tt
+      play(NN, nN) {
+        var eN;
+        let VN, uN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (eN = (0, dN.g)()) || void 0 === eN ? void 0 : eN.cW,
+          KN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LN.f,
+          HN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : LN.g,
+          fN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var BN;
+        (0, dN.g)() ? VN = !!Array.isArray(uN) || (0, FN.c)(uN) !== (null === (BN = (0, dN.g)()) || void 0 === BN ? void 0 : BN.cW): VN = !1;
+        const jN = (0, tN.i)(NN),
+          hN = this.loadSound(VN ? this.spatialSounds : this.stereoSounds, NN);
+        if (!VN) {
+          const NN = hN.play(fN);
+          return NN.setRelativeVolume(nN), NN
         }
-        const qt = (0, Tt.d)(),
-          ot = Array.isArray(bt) ? bt : qt.fC.EY(bt),
-          It = qt.fC.EY(qt.LJ);
-        if (!ot || mt().sqrDist(ot, It) > Ut * Ut) return Dt;
-        let Yt;
-        if (!kt) {
+        const RN = (0, dN.g)(),
+          XN = Array.isArray(uN) ? uN : RN.pG.EY(uN),
+          YN = RN.pG.EY(RN.cW);
+        if (!XN || rN().sqrDist(XN, YN) > KN * KN) return wN;
+        let JN;
+        if (!fN) {
           if (!this.spatialVoices.admit({
-              group: Bt.has(ft) ? null : (0, Kt.d)(tt),
-              loudness: (0, Kt.c)(pt, mt().ub(ot, It), Gt),
+              group: iN.has(jN) ? null : (0, TN.h)(NN),
+              loudness: (0, TN.g)(nN, rN().Uu(XN, YN), HN),
               startMs: performance.now(),
               getDurationMs: () => {
-                var tt, pt;
-                return null !== (tt = null === (pt = Yt) || void 0 === pt ? void 0 : pt.getDurationMs()) && void 0 !== tt ? tt : 0
+                var NN, nN;
+                return null !== (NN = null === (nN = JN) || void 0 === nN ? void 0 : nN.getDurationMs()) && void 0 !== NN ? NN : 0
               },
               isAlive: () => {
-                var tt, pt;
-                return null !== (tt = null === (pt = Yt) || void 0 === pt ? void 0 : pt.isAlive()) && void 0 !== tt && tt
+                var NN, nN;
+                return null !== (NN = null === (nN = JN) || void 0 === nN ? void 0 : nN.isAlive()) && void 0 !== NN && NN
               },
               canStop: () => {
-                var tt, pt;
-                return null !== (tt = null === (pt = Yt) || void 0 === pt ? void 0 : pt.stopsAtOnce()) && void 0 !== tt && tt
+                var NN, nN;
+                return null !== (NN = null === (nN = JN) || void 0 === nN ? void 0 : nN.stopsAtOnce()) && void 0 !== NN && NN
               },
               stop: () => {
-                var tt;
-                null === (tt = Yt) || void 0 === tt || tt.stop()
+                var NN;
+                null === (NN = JN) || void 0 === NN || NN.stop()
               }
-            })) return Dt
+            })) return wN
         }
-        return Yt = it.play(kt), Yt.setRelativeVolume(pt), Yt.setPannerAttr({
-          refDistance: Gt
-        }), Yt.setPosition([ot[0], ot[1] + Rt.e.Di * Rt.e.playerEyeToHeightRatio, ot[2]]), !kt && (0, Qt.i)() && (0, Qt.f)(ft, tt, ot[0] - It[0], ot[2] - It[2]), Yt
+        return JN = hN.play(fN), JN.setRelativeVolume(nN), JN.setPannerAttr({
+          refDistance: HN
+        }), JN.setPosition([XN[0], XN[1] + ON.d.Xh * ON.d.playerEyeToHeightRatio, XN[2]]), !fN && (0, gN.g)() && (0, gN.f)(jN, NN, XN[0] - YN[0], XN[2] - YN[2]), JN
       }
-      preload(tt) {
-        const pt = (0, Lt.o)(tt) ? [tt] : (0, Lt.u)(tt);
-        if (0 === pt.length) throw new Error(`Invalid sound name ${tt} (no sound has it or starts with it)`);
-        for (const ht of pt) this.loadSound(this.stereoSounds, ht)
+      preload(NN) {
+        const nN = (0, tN.l)(NN) ? [NN] : (0, tN.u)(NN);
+        if (0 === nN.length) throw new Error(`Invalid sound name ${NN} (no sound has it or starts with it)`);
+        for (const eN of nN) this.loadSound(this.stereoSounds, eN)
       }
-      preloadAtIdle(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ot.e;
-        const ht = tt.filter((tt => !this.idlePreloads.has(tt)));
-        for (const Rt of ht) this.idlePreloads.add(Rt);
-        const Lt = this.idlePreloadGeneration;
-        (0, qt.e)(ht, {
-          ...pt,
-          pA: () => Lt !== this.idlePreloadGeneration,
-          fetchFile: tt => {
-            this.idlePreloads.delete(tt);
+      preloadAtIdle(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XN.e;
+        const eN = NN.filter((NN => !this.idlePreloads.has(NN)));
+        for (const ON of eN) this.idlePreloads.add(ON);
+        const tN = this.idlePreloadGeneration;
+        (0, RN.c)(eN, {
+          ...nN,
+          HV: () => tN !== this.idlePreloadGeneration,
+          fetchFile: NN => {
+            this.idlePreloads.delete(NN);
             try {
-              return this.preload(tt), Promise.resolve()
-            } catch (pt) {
-              return Promise.reject(pt)
+              return this.preload(NN), Promise.resolve()
+            } catch (nN) {
+              return Promise.reject(nN)
             }
           }
         })
       }
-      loadSound(tt, pt) {
-        const ht = tt[pt];
-        if (ht) return ht;
-        const Rt = this.makeSound(tt, pt);
-        for (const bt of null !== (At = (0, Lt.p)(pt)) && void 0 !== At ? At : []) {
-          var At;
-          tt[bt] || this.makeSound(tt, bt)
+      loadSound(NN, nN) {
+        const eN = NN[nN];
+        if (eN) return eN;
+        const ON = this.makeSound(NN, nN);
+        for (const uN of null !== (VN = (0, tN.o)(nN)) && void 0 !== VN ? VN : []) {
+          var VN;
+          NN[uN] || this.makeSound(NN, uN)
         }
-        return Rt
+        return ON
       }
-      makeSound(tt, pt) {
-        (0, ot.f)(pt);
-        const ht = new Mt(pt);
-        return ht.setGlobalVolume(ft.b.get("soundVolume")), tt[pt] = ht, ht
+      makeSound(NN, nN) {
+        (0, XN.h)(nN);
+        const eN = new ZN(nN);
+        return eN.setGlobalVolume(jN.d.get("soundVolume")), NN[nN] = eN, eN
       }
       freeSoundsAfterGame() {
-        (0, It.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, YN.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const tt of [this.stereoSounds, this.spatialSounds])
-          for (const [pt, ht] of Object.entries(tt)) !it.b.has((0, Lt.i)(pt)) && ht.loaded() && (ht.unloadOnceIdle(), delete tt[pt])
+        for (const NN of [this.stereoSounds, this.spatialSounds])
+          for (const [nN, eN] of Object.entries(NN)) !hN.e.has((0, tN.i)(nN)) && eN.loaded() && (eN.unloadOnceIdle(), delete NN[nN])
       }
     }
   },
-  40945: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At
+  40982: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN
     });
-    var Lt = ht(131);
-    const Rt = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var tN = eN(145);
+    const ON = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
 
-    function At(tt) {
-      return (0, Lt.b)(Rt, tt)
+    function VN(NN) {
+      return (0, tN.c)(ON, NN)
     }
   },
-  39899: (tt, pt, ht) => {
-    ht.d(pt, {
-      A: () => ft,
-      B: () => Kt,
-      C: () => it,
-      G: () => ot,
-      b: () => Rt,
-      e: () => Ot,
-      f: () => bt,
-      i: () => rt,
-      m: () => qt,
-      q: () => Tt,
-      s: () => It,
-      u: () => At,
-      v: () => kt,
-      x: () => mt
+  39877: (NN, nN, eN) => {
+    eN.d(nN, {
+      A: () => TN,
+      E: () => hN,
+      F: () => XN,
+      b: () => ON,
+      d: () => LN,
+      e: () => uN,
+      i: () => BN,
+      j: () => RN,
+      m: () => dN,
+      p: () => YN,
+      q: () => VN,
+      r: () => fN,
+      t: () => rN,
+      x: () => jN
     });
-    var Lt = ht(2345);
-    const Rt = [{
+    var tN = eN(2378);
+    const ON = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1754,68 +1754,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function At(tt) {
-      return (0, Lt.o)(tt.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function VN(NN) {
+      return (0, tN.s)(NN.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function bt(tt, pt) {
+    function uN(NN, nN) {
       const {
-        numLines: ht,
-        charsPerLine: Lt
-      } = Rt[pt];
-      return Qt(tt, ht, Lt, !1)
+        numLines: eN,
+        charsPerLine: tN
+      } = ON[nN];
+      return gN(NN, eN, tN, !1)
     }
-    const Ut = 7 / 8,
-      Gt = .25,
-      et = 8;
+    const KN = 7 / 8,
+      HN = .25,
+      FN = 8;
 
-    function kt(tt, pt) {
+    function fN(NN, nN) {
       return {
-        width: Math.min(tt, et) - 2 * Gt,
-        height: Math.min(pt, et) - 2 * Gt
+        width: Math.min(NN, FN) - 2 * HN,
+        height: Math.min(nN, FN) - 2 * HN
       }
     }
 
-    function mt(tt, pt, ht) {
-      const Lt = kt(tt, pt),
+    function rN(NN, nN, eN) {
+      const tN = fN(NN, nN),
         {
-          numLines: At,
-          charsPerLine: bt
-        } = Rt[ht];
+          numLines: VN,
+          charsPerLine: uN
+        } = ON[eN];
       return {
-        numLines: Math.max(1, Math.floor(At / Ut * Lt.height)),
-        charsPerLine: Math.max(1, Math.floor(bt * Lt.width))
+        numLines: Math.max(1, Math.floor(VN / KN * tN.height)),
+        charsPerLine: Math.max(1, Math.floor(uN * tN.width))
       }
     }
 
-    function Tt(tt, pt, ht, Lt) {
+    function dN(NN, nN, eN, tN) {
       const {
-        numLines: Rt,
-        charsPerLine: At
-      } = mt(ht, Lt, pt);
-      return Qt(tt, Rt, At, !1)
+        numLines: ON,
+        charsPerLine: VN
+      } = rN(eN, tN, nN);
+      return gN(NN, ON, VN, !1)
     }
-    const Ot = 32e3;
+    const LN = 32e3;
 
-    function rt(tt) {
-      return tt.slice(0, Ot)
+    function BN(NN) {
+      return NN.slice(0, LN)
     }
-    const ft = 512e3,
-      Kt = 64,
-      it = ft;
+    const jN = 512e3,
+      TN = 64,
+      hN = jN;
 
-    function qt(tt, pt) {
-      const ht = Math.max(0, it - pt),
-        Lt = Math.min(ft, ht);
-      return tt.slice(0, Lt)
+    function RN(NN, nN) {
+      const eN = Math.max(0, hN - nN),
+        tN = Math.min(jN, eN);
+      return NN.slice(0, tN)
     }
-    const ot = {
+    const XN = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      Qb: {
+      cu: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1827,120 +1827,120 @@ export const modules = {
       }
     };
 
-    function It(tt, pt) {
+    function YN(NN, nN) {
       const {
-        numLines: ht,
-        charsPerLine: Lt
-      } = ot[pt];
-      return Qt(tt, ht, Lt, !1)
+        numLines: eN,
+        charsPerLine: tN
+      } = XN[nN];
+      return gN(NN, eN, tN, !1)
     }
 
-    function Qt(tt, pt, ht, Lt, Rt) {
-      (Rt || Lt) && (tt = tt.slice(0, null !== Rt && void 0 !== Rt ? Rt : pt * ht));
-      const At = tt.split("\n");
-      if (At.length > pt && At.splice(pt, At.length - pt), !Lt)
-        for (let bt = 0; bt < At.length; bt++) {
-          const tt = At[bt];
-          tt.length > ht && (At[bt] = tt.substring(0, ht), At.length < pt && At.splice(bt + 1, 0, tt.substring(ht)))
+    function gN(NN, nN, eN, tN, ON) {
+      (ON || tN) && (NN = NN.slice(0, null !== ON && void 0 !== ON ? ON : nN * eN));
+      const VN = NN.split("\n");
+      if (VN.length > nN && VN.splice(nN, VN.length - nN), !tN)
+        for (let uN = 0; uN < VN.length; uN++) {
+          const NN = VN[uN];
+          NN.length > eN && (VN[uN] = NN.substring(0, eN), VN.length < nN && VN.splice(uN + 1, 0, NN.substring(eN)))
         }
-      return At.join("\n")
+      return VN.join("\n")
     }
   },
-  40942: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      var ht, Lt, Rt, At, bt, Ut, Gt, et;
-      return tt.name === pt.name && ((null === (ht = tt.attributes) || void 0 === ht || null === (Lt = ht.customAttributes) || void 0 === Lt ? void 0 : Lt.stackKey) === (null === (Rt = pt.attributes) || void 0 === Rt || null === (At = Rt.customAttributes) || void 0 === At ? void 0 : At.stackKey) && (!0 !== (null === (bt = tt.attributes) || void 0 === bt || null === (Ut = bt.customAttributes) || void 0 === Ut ? void 0 : Ut.unstackable) && !0 !== (null === (Gt = pt.attributes) || void 0 === Gt || null === (et = Gt.customAttributes) || void 0 === et ? void 0 : et.unstackable)))
+  40975: (NN, nN, eN) => {
+    function tN(NN, nN) {
+      var eN, tN, ON, VN, uN, KN, HN, FN;
+      return NN.name === nN.name && ((null === (eN = NN.attributes) || void 0 === eN || null === (tN = eN.customAttributes) || void 0 === tN ? void 0 : tN.stackKey) === (null === (ON = nN.attributes) || void 0 === ON || null === (VN = ON.customAttributes) || void 0 === VN ? void 0 : VN.stackKey) && (!0 !== (null === (uN = NN.attributes) || void 0 === uN || null === (KN = uN.customAttributes) || void 0 === KN ? void 0 : KN.unstackable) && !0 !== (null === (HN = nN.attributes) || void 0 === HN || null === (FN = HN.customAttributes) || void 0 === FN ? void 0 : FN.unstackable)))
     }
-    ht.d(pt, {
-      d: () => Lt
+    eN.d(nN, {
+      b: () => tN
     })
   },
-  12051: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt,
-      c: () => At
+  12255: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      h: () => VN
     });
-    var Lt = ht(11984);
-    const Rt = "Air",
-      At = Object.freeze(new Lt.f(Rt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var tN = eN(12191);
+    const ON = "Air",
+      VN = Object.freeze(new tN.h(ON, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  41070: (tt, pt, ht) => {
-    function Lt(tt) {
-      return tt.includes("Leaf Bed")
+  41098: (NN, nN, eN) => {
+    function tN(NN) {
+      return NN.includes("Leaf Bed")
     }
 
-    function Rt(tt) {
-      return / Bed(?: Head)?(?:\||$)/.test(tt) && !Lt(tt)
+    function ON(NN) {
+      return / Bed(?: Head)?(?:\||$)/.test(NN) && !tN(NN)
     }
 
-    function At(tt) {
-      return tt.includes(" Strongbed")
+    function VN(NN) {
+      return NN.includes(" Strongbed")
     }
 
-    function bt(tt) {
-      return Lt(tt) || Rt(tt) || At(tt)
+    function uN(NN) {
+      return tN(NN) || ON(NN) || VN(NN)
     }
-    ht.d(pt, {
-      d: () => bt,
-      h: () => Lt,
-      i: () => At,
-      j: () => Rt
+    eN.d(nN, {
+      b: () => uN,
+      c: () => tN,
+      e: () => VN,
+      i: () => ON
     })
   },
-  41068: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et
+  41094: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN
     });
-    var Lt = ht(41070),
-      Rt = ht(11932);
-    const At = [],
-      bt = [],
-      Ut = [],
-      Gt = [];
-    for (const kt of Object.keys(Rt.l))(0, Lt.h)(kt) ? At.push(kt) : (0, Lt.j)(kt) && bt.push(kt), (0, Lt.i)(kt) && Ut.push(kt), (kt.includes(" Bed Head") || kt.includes(" Strongbed Head")) && Gt.push(kt);
-    const et = {
-      leafBeds: At,
-      woolBeds: bt,
-      strongBeds: Ut,
-      beds: [...At, ...bt, ...Ut],
-      bedHeads: Gt,
+    var tN = eN(41098),
+      ON = eN(12141);
+    const VN = [],
+      uN = [],
+      KN = [],
+      HN = [];
+    for (const fN of Object.keys(ON.q))(0, tN.c)(fN) ? VN.push(fN) : (0, tN.i)(fN) && uN.push(fN), (0, tN.e)(fN) && KN.push(fN), (fN.includes(" Bed Head") || fN.includes(" Strongbed Head")) && HN.push(fN);
+    const FN = {
+      leafBeds: VN,
+      woolBeds: uN,
+      strongBeds: KN,
+      beds: [...VN, ...uN, ...KN],
+      bedHeads: HN,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8831: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      e: () => Rt,
-      g: () => Gt,
-      h: () => At,
-      l: () => et,
-      o: () => Lt,
-      r: () => Ut
+  8931: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN,
+      f: () => ON,
+      h: () => HN,
+      k: () => VN,
+      m: () => FN,
+      p: () => tN,
+      r: () => KN
     });
-    let Lt = function(tt) {
-        return tt[tt.DEFAULT = 0] = "DEFAULT", tt[tt.BOAT = 1] = "BOAT", tt[tt.GLIDER = 2] = "GLIDER", tt[tt.BALLOON = 3] = "BALLOON", tt[tt.SLEEPING = 4] = "SLEEPING", tt[tt.RIDING_MOB = 5] = "RIDING_MOB", tt[tt.CAR = 6] = "CAR", tt[tt.HOVERCRAFT = 7] = "HOVERCRAFT", tt
+    let tN = function(NN) {
+        return NN[NN.DEFAULT = 0] = "DEFAULT", NN[NN.BOAT = 1] = "BOAT", NN[NN.GLIDER = 2] = "GLIDER", NN[NN.BALLOON = 3] = "BALLOON", NN[NN.SLEEPING = 4] = "SLEEPING", NN[NN.RIDING_MOB = 5] = "RIDING_MOB", NN[NN.CAR = 6] = "CAR", NN[NN.HOVERCRAFT = 7] = "HOVERCRAFT", NN
       }({}),
-      Rt = function(tt) {
-        return tt[tt.WOOD = 0] = "WOOD", tt[tt.OBSIDIAN = 1] = "OBSIDIAN", tt[tt.SPEED = 2] = "SPEED", tt
+      ON = function(NN) {
+        return NN[NN.WOOD = 0] = "WOOD", NN[NN.OBSIDIAN = 1] = "OBSIDIAN", NN[NN.SPEED = 2] = "SPEED", NN
       }({}),
-      At = function(tt) {
-        return tt[tt.WOOD = 0] = "WOOD", tt[tt.IRON = 1] = "IRON", tt[tt.GOLD = 2] = "GOLD", tt[tt.DIAMOND = 3] = "DIAMOND", tt
+      VN = function(NN) {
+        return NN[NN.WOOD = 0] = "WOOD", NN[NN.IRON = 1] = "IRON", NN[NN.GOLD = 2] = "GOLD", NN[NN.DIAMOND = 3] = "DIAMOND", NN
       }({}),
-      bt = function(tt) {
-        return tt[tt.YELLOW = 0] = "YELLOW", tt[tt.WHITE = 1] = "WHITE", tt[tt.RED = 2] = "RED", tt[tt.PURPLE = 3] = "PURPLE", tt[tt.PINK = 4] = "PINK", tt[tt.ORANGE = 5] = "ORANGE", tt[tt.MAGENTA = 6] = "MAGENTA", tt[tt.LIME = 7] = "LIME", tt[tt.LIGHT_GRAY = 8] = "LIGHT_GRAY", tt[tt.LIGHT_BLUE = 9] = "LIGHT_BLUE", tt[tt.GREEN = 10] = "GREEN", tt[tt.GRAY = 11] = "GRAY", tt[tt.CYAN = 12] = "CYAN", tt[tt.BROWN = 13] = "BROWN", tt[tt.BLUE = 14] = "BLUE", tt[tt.BLACK = 15] = "BLACK", tt
+      uN = function(NN) {
+        return NN[NN.YELLOW = 0] = "YELLOW", NN[NN.WHITE = 1] = "WHITE", NN[NN.RED = 2] = "RED", NN[NN.PURPLE = 3] = "PURPLE", NN[NN.PINK = 4] = "PINK", NN[NN.ORANGE = 5] = "ORANGE", NN[NN.MAGENTA = 6] = "MAGENTA", NN[NN.LIME = 7] = "LIME", NN[NN.LIGHT_GRAY = 8] = "LIGHT_GRAY", NN[NN.LIGHT_BLUE = 9] = "LIGHT_BLUE", NN[NN.GREEN = 10] = "GREEN", NN[NN.GRAY = 11] = "GRAY", NN[NN.CYAN = 12] = "CYAN", NN[NN.BROWN = 13] = "BROWN", NN[NN.BLUE = 14] = "BLUE", NN[NN.BLACK = 15] = "BLACK", NN
       }({}),
-      Ut = function(tt) {
-        return tt[tt.ROTATION_1 = 0] = "ROTATION_1", tt[tt.ROTATION_2 = 1] = "ROTATION_2", tt[tt.ROTATION_3 = 2] = "ROTATION_3", tt[tt.ROTATION_4 = 3] = "ROTATION_4", tt
+      KN = function(NN) {
+        return NN[NN.ROTATION_1 = 0] = "ROTATION_1", NN[NN.ROTATION_2 = 1] = "ROTATION_2", NN[NN.ROTATION_3 = 2] = "ROTATION_3", NN[NN.ROTATION_4 = 3] = "ROTATION_4", NN
       }({}),
-      Gt = function(tt) {
-        return tt[tt.KART = 0] = "KART", tt[tt.OFF_ROADER = 1] = "OFF_ROADER", tt[tt.CAR = 2] = "CAR", tt[tt.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", tt[tt.ARMORED_CAR = 4] = "ARMORED_CAR", tt[tt.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", tt[tt.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", tt[tt.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", tt
+      HN = function(NN) {
+        return NN[NN.KART = 0] = "KART", NN[NN.OFF_ROADER = 1] = "OFF_ROADER", NN[NN.CAR = 2] = "CAR", NN[NN.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", NN[NN.ARMORED_CAR = 4] = "ARMORED_CAR", NN[NN.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", NN[NN.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", NN[NN.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", NN
       }({});
-    Lt.DEFAULT, Lt.BOAT, Rt.SPEED, Lt.GLIDER, At.DIAMOND, Lt.BALLOON, bt.BLACK, Lt.SLEEPING, Ut.ROTATION_4, Lt.RIDING_MOB, Lt.CAR, Gt.MOONSTONE_MINING_DRILL, Lt.HOVERCRAFT;
-    let et = function(tt) {
-      return tt[tt.NORMAL = 0] = "NORMAL", tt[tt.GLIDING = 1] = "GLIDING", tt[tt.FLOATING = 2] = "FLOATING", tt
+    tN.DEFAULT, tN.BOAT, ON.SPEED, tN.GLIDER, VN.DIAMOND, tN.BALLOON, uN.BLACK, tN.SLEEPING, KN.ROTATION_4, tN.RIDING_MOB, tN.CAR, HN.MOONSTONE_MINING_DRILL, tN.HOVERCRAFT;
+    let FN = function(NN) {
+      return NN[NN.NORMAL = 0] = "NORMAL", NN[NN.GLIDING = 1] = "GLIDING", NN[NN.FLOATING = 2] = "FLOATING", NN
     }({})
   },
-  37393: () => {}
+  37365: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

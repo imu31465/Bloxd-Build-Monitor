@@ -1,51 +1,51 @@
 export const id = 288;
 export const ids = [288];
 export const modules = {
-  40289: (tt, pt, ht) => {
-    ht.d(pt, {
-      showInterestPopup: () => Gt
+  40301: (NN, nN, eN) => {
+    eN.d(nN, {
+      showInterestPopup: () => HN
     });
-    ht(6563);
-    var Lt = ht(64),
-      Rt = ht(1631),
-      At = ht(6569),
-      bt = ht(6115),
-      Ut = ht(1504);
+    eN(6603);
+    var tN = eN(77),
+      ON = eN(1666),
+      VN = eN(6610),
+      uN = eN(6213),
+      KN = eN(1521);
 
-    function Gt() {
-      const tt = {
+    function HN() {
+      const NN = {
         saved: !1
       };
-      return Rt.NotificationProvider.showCustomPopup({
-        body: pt => (0, Ut.jsx)(et, {
-          onSave: ht => {
-            tt.saved = !0, (0, bt.q)(ht), pt()
+      return ON.NotificationProvider.showCustomPopup({
+        body: nN => (0, KN.jsx)(FN, {
+          onSave: eN => {
+            NN.saved = !0, (0, uN.k)(eN), nN()
           },
-          onSkip: pt
+          onSkip: nN
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          tt.saved || (0, bt.u)("popup")
+          NN.saved || (0, uN.n)("popup")
         }
       })
     }
 
-    function et(tt) {
+    function FN(NN) {
       let {
-        onSave: pt,
-        onSkip: ht
-      } = tt;
-      return (0, Lt.useEffect)((() => {
-        (0, bt.m)()
-      }), []), (0, Ut.jsx)(At.b, {
-        onSave: pt,
-        onSkip: ht,
+        onSave: nN,
+        onSkip: eN
+      } = NN;
+      return (0, tN.useEffect)((() => {
+        (0, uN.j)()
+      }), []), (0, KN.jsx)(VN.d, {
+        onSave: nN,
+        onSkip: eN,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

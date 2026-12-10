@@ -1,308 +1,308 @@
 export const id = 254;
 export const ids = [254];
 export const modules = {
-  39763: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Bt,
-      e: () => Dt,
-      h: () => Ct,
-      k: () => Mt
+  39736: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => iN,
+      f: () => wN,
+      h: () => bN,
+      i: () => ZN
     });
-    var Lt = ht(39749),
-      Rt = ht(5860),
-      At = ht(39771),
-      bt = ht(5873);
-    const Ut = new(ht(39773).d)(new URL(ht.p + ht.u(43), ht.b), {
+    var tN = eN(39726),
+      ON = eN(5949),
+      VN = eN(39742),
+      uN = eN(5967);
+    const KN = new(eN(39745).c)(new URL(eN.p + eN.u(43), eN.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var Gt = ht(1166),
-      et = ht(97);
-    const kt = 3e4,
-      mt = 1e4;
-    let Tt = null,
-      Ot = !1,
-      rt = 0;
-    const ft = new Map;
-    const Kt = !1;
+    var HN = eN(1211),
+      FN = eN(125);
+    const fN = 3e4,
+      rN = 1e4;
+    let dN = null,
+      LN = !1,
+      BN = 0;
+    const jN = new Map;
+    const TN = !1;
 
-    function it() {
-      return !Ot && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, et.isWebKit)()
+    function hN() {
+      return !LN && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, FN.isWebKit)()
     }
 
-    function qt(tt) {
-      var pt;
-      Ot || console.warn(`[loading-character] pictures are taken on the page, as their worker ${tt}`), Ot = !0, null === (pt = Tt) || void 0 === pt || pt.then((tt => {
-        tt.terminate()
-      }), (() => {})), Tt = null;
-      for (const ht of ft.values()) ht("failed");
-      ft.clear()
+    function RN(NN) {
+      var nN;
+      LN || console.warn(`[loading-character] pictures are taken on the page, as their worker ${NN}`), LN = !0, null === (nN = dN) || void 0 === nN || nN.then((NN => {
+        NN.terminate()
+      }), (() => {})), dN = null;
+      for (const eN of jN.values()) eN("failed");
+      jN.clear()
     }
 
-    function ot() {
-      return Tt ??= (async () => {
-        const tt = await async function() {
-          return await Ut.ready(), Ut.start()
-        }(), pt = new Promise(((pt, ht) => {
-          tt.onmessage = ht => {
-            var Lt;
+    function XN() {
+      return dN ??= (async () => {
+        const NN = await async function() {
+          return await KN.ready(), KN.start()
+        }(), nN = new Promise(((nN, eN) => {
+          NN.onmessage = eN => {
+            var tN;
             let {
-              data: Rt
-            } = ht;
-            "started" !== Rt.type ? "failed" !== Rt.type ? (null === (Lt = ft.get(Rt.id)) || void 0 === Lt || Lt(Rt.url), ft.delete(Rt.id)) : qt(`failed a picture (${Rt.message})`) : pt(tt)
-          }, tt.onerror = tt => {
-            tt.preventDefault();
-            const pt = tt.message || "its script did not load or run";
-            qt(`stopped (${pt})`), ht(new Error(pt))
+              data: ON
+            } = eN;
+            "started" !== ON.type ? "failed" !== ON.type ? (null === (tN = jN.get(ON.id)) || void 0 === tN || tN(ON.url), jN.delete(ON.id)) : RN(`failed a picture (${ON.message})`) : nN(NN)
+          }, NN.onerror = NN => {
+            NN.preventDefault();
+            const nN = NN.message || "its script did not load or run";
+            RN(`stopped (${nN})`), eN(new Error(nN))
           }
         }));
-        return (0, Gt.l)(pt, kt, `did not start in ${kt/1e3} s`).catch((pt => {
-          throw tt.terminate(), pt
+        return (0, HN.k)(nN, fN, `did not start in ${fN/1e3} s`).catch((nN => {
+          throw NN.terminate(), nN
         }))
-      })(), Tt
+      })(), dN
     }
-    const It = 480,
-      Qt = {
+    const YN = 480,
+      gN = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function Yt(tt, pt) {
+    function JN(NN, nN) {
       try {
-        performance.measure(tt, {
-          start: pt,
+        performance.measure(NN, {
+          start: nN,
           end: performance.now()
         })
       } catch {}
     }
 
-    function Bt(tt) {
-      const pt = Math.min(tt.width, Math.round(tt.height * Rt.f));
+    function iN(NN) {
+      const nN = Math.min(NN.width, Math.round(NN.height * ON.e));
       return {
-        canvas: tt,
-        x: Math.round((tt.width - pt) / 2),
-        width: pt,
+        canvas: NN,
+        x: Math.round((NN.width - nN) / 2),
+        width: nN,
         y: 0,
-        height: tt.height
+        height: NN.height
       }
     }
 
-    function Dt(tt, pt, ht, Rt) {
-      return new Promise((At => {
-        let Ut = !1;
-        const kt = Rt => {
-          (0, Lt.d)((() => {
-            if (!pt() || !tt.isConnected) return void At();
-            const Lt = Bt(tt),
-              Tt = Mt(Lt);
-            if (null === Tt) return void At();
-            if ("km" === ht.wanted(Tt.height)) return ht.km(), void At();
-            const It = (0, bt.o)(),
-              Dt = () => {
-                Rt > 1 && pt() ? kt(Rt - 1) : At()
+    function wN(NN, nN, eN, ON) {
+      return new Promise((VN => {
+        let KN = !1;
+        const fN = ON => {
+          (0, tN.b)((() => {
+            if (!nN() || !NN.isConnected) return void VN();
+            const tN = iN(NN),
+              dN = ZN(tN);
+            if (null === dN) return void VN();
+            if ("jr" === eN.wanted(dN.height)) return eN.jr(), void VN();
+            const YN = (0, uN.o)(),
+              wN = () => {
+                ON > 1 && nN() ? fN(ON - 1) : VN()
               },
-              jt = tt => {
-                const pt = performance.now();
-                ht.taken(tt, Tt.height, It), Yt(Qt.keep, pt)
+              GN = NN => {
+                const nN = performance.now();
+                eN.taken(NN, dN.height, YN), JN(gN.keep, nN)
               },
-              lt = performance.now(),
-              Xt = !Ut && Kt && it() ? function(tt, pt) {
+              sN = performance.now(),
+              cN = !KN && TN && hN() ? function(NN, nN) {
                 const {
-                  canvas: ht,
-                  x: Lt,
-                  width: Rt
-                } = tt;
+                  canvas: eN,
+                  x: tN,
+                  width: ON
+                } = NN;
                 try {
-                  if ((0, et.isBlink)()) {
-                    const tt = {
-                      resizeWidth: pt.width,
-                      resizeHeight: pt.height,
+                  if ((0, FN.isBlink)()) {
+                    const NN = {
+                      resizeWidth: nN.width,
+                      resizeHeight: nN.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(ht, Lt, 0, Rt, ht.height, tt).then((tt => ({
-                      bitmap: tt,
+                    return createImageBitmap(eN, tN, 0, ON, eN.height, NN).then((NN => ({
+                      bitmap: NN,
                       crop: {
                         x: 0,
-                        width: tt.width
+                        width: NN.width
                       }
                     })))
                   }
-                  return createImageBitmap(ht).then((tt => ({
-                    bitmap: tt,
+                  return createImageBitmap(eN).then((NN => ({
+                    bitmap: NN,
                     crop: {
-                      x: Lt,
-                      width: Rt
+                      x: tN,
+                      width: ON
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(Lt, Tt) : null;
-            if (null === Xt) {
-              const tt = Ct(Lt);
-              return Yt(Qt.page, lt), null === tt ? void Dt() : (jt(tt), void At())
+              }(tN, dN) : null;
+            if (null === cN) {
+              const NN = bN(tN);
+              return JN(gN.page, sN), null === NN ? void wN() : (GN(NN), void VN())
             }
-            Yt(Qt.snapshot, lt);
+            JN(gN.snapshot, sN);
             (async () => {
-              let tt;
+              let NN;
               try {
-                tt = await Xt
+                NN = await cN
               } catch {
-                return Ut = !0, void Dt()
+                return KN = !0, void wN()
               }
-              const pt = await async function(tt, pt, ht, Lt) {
-                let Rt = null;
-                if (!Ot) try {
-                  Rt = await ot()
-                } catch (kt) {
-                  qt(`did not start (${String(kt)})`)
+              const nN = await async function(NN, nN, eN, tN) {
+                let ON = null;
+                if (!LN) try {
+                  ON = await XN()
+                } catch (fN) {
+                  RN(`did not start (${String(fN)})`)
                 }
-                if (null === Rt || Ot) return tt.close(), "failed";
-                const At = ++rt,
-                  bt = new Promise((tt => {
-                    ft.set(At, tt)
+                if (null === ON || LN) return NN.close(), "failed";
+                const VN = ++BN,
+                  uN = new Promise((NN => {
+                    jN.set(VN, NN)
                   })),
-                  Ut = {
+                  KN = {
                     type: "picture",
-                    id: At,
-                    bitmap: tt,
-                    crop: pt,
-                    width: ht,
-                    height: Lt
+                    id: VN,
+                    bitmap: NN,
+                    crop: nN,
+                    width: eN,
+                    height: tN
                   };
                 try {
-                  Rt.postMessage(Ut, [tt])
-                } catch (kt) {
-                  return ft.delete(At), tt.close(), qt(`refused a picture (${String(kt)})`), "failed"
+                  ON.postMessage(KN, [NN])
+                } catch (fN) {
+                  return jN.delete(VN), NN.close(), RN(`refused a picture (${String(fN)})`), "failed"
                 }
-                const et = `did not answer in ${mt/1e3} s`;
-                return (0, Gt.l)(bt, mt, et).catch((() => (qt(et), "failed")))
-              }(tt.bitmap, tt.crop, Tt.width, Tt.height).catch((() => "failed"));
-              Yt(Qt.worker, lt), null !== pt && "failed" !== pt ? (jt(pt), At()) : Dt()
+                const FN = `did not answer in ${rN/1e3} s`;
+                return (0, HN.k)(uN, rN, FN).catch((() => (RN(FN), "failed")))
+              }(NN.bitmap, NN.crop, dN.width, dN.height).catch((() => "failed"));
+              JN(gN.worker, sN), null !== nN && "failed" !== nN ? (GN(nN), VN()) : wN()
             })()
           }))
         };
-        kt(Rt)
+        fN(ON)
       }))
     }
 
-    function Mt(tt) {
+    function ZN(NN) {
       let {
-        width: pt,
-        height: ht
-      } = tt;
-      if (pt <= 0 || ht <= 0) return null;
-      const Lt = Math.min(1, It / ht);
+        width: nN,
+        height: eN
+      } = NN;
+      if (nN <= 0 || eN <= 0) return null;
+      const tN = Math.min(1, YN / eN);
       return {
-        width: Math.max(1, Math.round(pt * Lt)),
-        height: Math.max(1, Math.round(ht * Lt))
+        width: Math.max(1, Math.round(nN * tN)),
+        height: Math.max(1, Math.round(eN * tN))
       }
     }
 
-    function Ct(tt) {
-      const pt = Mt(tt);
-      if (null === pt) return null;
+    function bN(NN) {
+      const nN = ZN(NN);
+      if (null === nN) return null;
       const {
-        canvas: ht,
-        x: Lt,
-        width: Rt,
-        y: bt,
-        height: Ut
-      } = tt, Gt = document.createElement("canvas");
-      Gt.width = pt.width, Gt.height = pt.height;
-      const et = Gt.getContext("2d", {
+        canvas: eN,
+        x: tN,
+        width: ON,
+        y: uN,
+        height: KN
+      } = NN, HN = document.createElement("canvas");
+      HN.width = nN.width, HN.height = nN.height;
+      const FN = HN.getContext("2d", {
         willReadFrequently: !0
       });
-      return et ? (et.drawImage(ht, Lt, bt, Rt, Ut, 0, 0, Gt.width, Gt.height), (0, At.b)(et.getImageData(0, 0, Gt.width, Gt.height).data) ? Gt.toDataURL("image/webp", .85) : null) : null
+      return FN ? (FN.drawImage(eN, tN, uN, ON, KN, 0, 0, HN.width, HN.height), (0, VN.d)(FN.getImageData(0, 0, HN.width, HN.height).data) ? HN.toDataURL("image/webp", .85) : null) : null
     }
   },
-  39771: (tt, pt, ht) => {
-    function Lt(tt) {
-      for (let pt = 3; pt < tt.length; pt += 4)
-        if (0 !== tt[pt]) return !0;
+  39742: (NN, nN, eN) => {
+    function tN(NN) {
+      for (let nN = 3; nN < NN.length; nN += 4)
+        if (0 !== NN[nN]) return !0;
       return !1
     }
-    ht.d(pt, {
-      b: () => Lt
+    eN.d(nN, {
+      d: () => tN
     })
   },
-  37510: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At
+  37495: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => VN
     });
-    const Lt = {
+    const tN = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Rt = {
-        ...Lt,
+      ON = {
+        ...tN,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      At = {
-        player: Lt,
-        store: Rt,
+      VN = {
+        player: tN,
+        store: ON,
         showcase: {
-          ...Rt,
+          ...ON,
           target: [0, 1.9, 0]
         }
       }
   },
-  37503: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      g: () => et
+  37491: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN,
+      f: () => FN
     });
-    var Lt = ht(1901),
-      Rt = ht(37510);
+    var tN = eN(1918),
+      ON = eN(37495);
 
-    function At(tt) {
-      var pt;
+    function VN(NN) {
+      var nN;
       return {
-        ...Rt.e.store,
-        yaw: Rt.e.store.yaw + (null !== (pt = Lt.b[tt].previewYaw) && void 0 !== pt ? pt : 0)
+        ...ON.e.store,
+        yaw: ON.e.store.yaw + (null !== (nN = tN.c[NN].previewYaw) && void 0 !== nN ? nN : 0)
       }
     }
 
-    function bt(tt, pt) {
-      tt instanceof Promise ? tt.then(pt).catch((tt => {
-        console.error("Couldn't open the preview", tt)
-      })) : pt(tt)
+    function uN(NN, nN) {
+      NN instanceof Promise ? NN.then(nN).catch((NN => {
+        console.error("Couldn't open the preview", NN)
+      })) : nN(NN)
     }
-    class Ut {
-      constructor(tt) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, bt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+    class KN {
+      constructor(NN) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, uN(NN, (NN => {
+          this.closed ? NN.close() : (this.opened = NN, null !== this.size && NN.resize(this.size.width, this.size.height), null !== this.view && NN.show(this.view))
         }))
       }
-      show(tt) {
-        var pt;
-        this.view = tt, null === (pt = this.opened) || void 0 === pt || pt.show(tt)
+      show(NN) {
+        var nN;
+        this.view = NN, null === (nN = this.opened) || void 0 === nN || nN.show(NN)
       }
-      resize(tt, pt) {
-        var ht;
+      resize(NN, nN) {
+        var eN;
         this.size = {
-          width: tt,
-          height: pt
-        }, null === (ht = this.opened) || void 0 === ht || ht.resize(tt, pt)
+          width: NN,
+          height: nN
+        }, null === (eN = this.opened) || void 0 === eN || eN.resize(NN, nN)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var NN;
+        this.closed = !0, null === (NN = this.opened) || void 0 === NN || NN.close(), this.opened = null
       }
     }
-    class Gt {
-      constructor(tt) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), bt(tt, (tt => {
-          if (this.closed) tt.close();
+    class HN {
+      constructor(NN) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(NN).then((NN => NN.ready)), uN(NN, (NN => {
+          if (this.closed) NN.close();
           else {
-            this.opened = tt, null !== this.size && tt.resize(...this.size);
-            for (const [pt, ht] of this.cosmetics) tt.setCosmetic(pt, ht);
-            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.parked && tt.setParked(!0)
+            this.opened = NN, null !== this.size && NN.resize(...this.size);
+            for (const [nN, eN] of this.cosmetics) NN.setCosmetic(nN, eN);
+            null !== this.armour && NN.setArmour(this.armour), this.still && NN.setStill(!0), this.parked && NN.setParked(!0)
           }
         }))
       }
@@ -310,63 +310,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var tt, pt;
-        return null !== (tt = null === (pt = this.opened) || void 0 === pt ? void 0 : pt.isReady()) && void 0 !== tt && tt
+        var NN, nN;
+        return null !== (NN = null === (nN = this.opened) || void 0 === nN ? void 0 : nN.isReady()) && void 0 !== NN && NN
       }
-      setCosmetic(tt, pt) {
-        var ht;
-        this.cosmetics.set(tt, pt), null === (ht = this.opened) || void 0 === ht || ht.setCosmetic(tt, pt)
+      setCosmetic(NN, nN) {
+        var eN;
+        this.cosmetics.set(NN, nN), null === (eN = this.opened) || void 0 === eN || eN.setCosmetic(NN, nN)
       }
-      setNametag(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.setNametag(tt)
+      setNametag(NN) {
+        var nN;
+        null === (nN = this.opened) || void 0 === nN || nN.setNametag(NN)
       }
-      playEmote(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.playEmote(tt)
+      playEmote(NN) {
+        var nN;
+        null === (nN = this.opened) || void 0 === nN || nN.playEmote(NN)
       }
-      setArmour(tt) {
-        var pt;
-        this.armour = tt, null === (pt = this.opened) || void 0 === pt || pt.setArmour(tt)
+      setArmour(NN) {
+        var nN;
+        this.armour = NN, null === (nN = this.opened) || void 0 === nN || nN.setArmour(NN)
       }
-      setParked(tt) {
-        var pt;
-        this.parked = tt, null === (pt = this.opened) || void 0 === pt || pt.setParked(tt)
+      setParked(NN) {
+        var nN;
+        this.parked = NN, null === (nN = this.opened) || void 0 === nN || nN.setParked(NN)
       }
-      setStill(tt) {
-        var pt;
-        this.still = tt, null === (pt = this.opened) || void 0 === pt || pt.setStill(tt)
+      setStill(NN) {
+        var nN;
+        this.still = NN, null === (nN = this.opened) || void 0 === nN || nN.setStill(NN)
       }
-      setOrbit(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.setOrbit(tt)
+      setOrbit(NN) {
+        var nN;
+        null === (nN = this.opened) || void 0 === nN || nN.setOrbit(NN)
       }
       resetCamera() {
-        var tt;
-        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+        var NN;
+        null === (NN = this.opened) || void 0 === NN || NN.resetCamera()
       }
-      async untilDrawn(tt) {
-        var pt;
-        await this.ready, await (null === (pt = this.opened) || void 0 === pt ? void 0 : pt.untilDrawn(tt))
+      async untilDrawn(NN) {
+        var nN;
+        await this.ready, await (null === (nN = this.opened) || void 0 === nN ? void 0 : nN.untilDrawn(NN))
       }
       resize() {
-        for (var tt, pt = arguments.length, ht = new Array(pt), Lt = 0; Lt < pt; Lt++) ht[Lt] = arguments[Lt];
-        this.size = ht, null === (tt = this.opened) || void 0 === tt || tt.resize(...ht)
+        for (var NN, nN = arguments.length, eN = new Array(nN), tN = 0; tN < nN; tN++) eN[tN] = arguments[tN];
+        this.size = eN, null === (NN = this.opened) || void 0 === NN || NN.resize(...eN)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var NN;
+        this.closed = !0, null === (NN = this.opened) || void 0 === NN || NN.close(), this.opened = null
       }
     }
-    const et = new class {
+    const FN = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(tt) {
-        this.host = tt
+      setHost(NN) {
+        this.host = NN
       }
-      setDefaultHost(tt) {
-        this.makeDefault = tt
+      setDefaultHost(NN) {
+        this.makeDefault = NN
       }
       current() {
         if (null === this.host) {
@@ -375,14 +375,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(tt) {
-        return new Ut(this.current().openMob(tt))
+      openMob(NN) {
+        return new KN(this.current().openMob(NN))
       }
-      openPet(tt) {
-        return new Ut(this.current().openPet(tt))
+      openPet(NN) {
+        return new KN(this.current().openPet(NN))
       }
-      openMobLineup(tt) {
-        return new Ut(this.current().openMobLineup(tt))
+      openMobLineup(NN) {
+        return new KN(this.current().openMobLineup(NN))
       }
       client() {
         return this.current().client
@@ -390,151 +390,151 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(tt, pt) {
-        return new Gt(this.current().openCharacter(tt, pt))
+      openCharacter(NN, nN) {
+        return new HN(this.current().openCharacter(NN, nN))
       }
     }
   },
-  37499: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt.c,
-      g: () => bt,
-      j: () => Lt.g
+  37488: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN.d,
+      c: () => uN,
+      g: () => tN.f
     });
-    var Lt = ht(37503);
-    class Rt {
-      constructor(tt) {
-        this.load = tt, this.loaded = null, this.loading = null
+    var tN = eN(37491);
+    class ON {
+      constructor(NN) {
+        this.load = NN, this.loaded = null, this.loading = null
       }
-      run(tt) {
-        return null !== this.loaded ? tt(this.loaded) : (this.loading ??= this.load().then((tt => (this.loaded = tt, tt)), (tt => {
-          throw this.loading = null, tt
-        })), this.loading.then(tt))
+      run(NN) {
+        return null !== this.loaded ? NN(this.loaded) : (this.loading ??= this.load().then((NN => (this.loaded = NN, NN)), (NN => {
+          throw this.loading = null, NN
+        })), this.loading.then(NN))
       }
     }
-    class At {
+    class VN {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Rt((() => Promise.all([ht.e(94), ht.e(127), ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(98), ht.e(95), ht.e(99), ht.e(326), ht.e(96), ht.e(97), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(325), ht.e(354), ht.e(301), ht.e(316), ht.e(331), ht.e(334), ht.e(101), ht.e(289), ht.e(292), ht.e(125), ht.e(229), ht.e(146), ht.e(100), ht.e(191)]).then((() => ht(45871))))), this.characterScene = new Rt((() => Promise.all([ht.e(94), ht.e(127), ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(98), ht.e(95), ht.e(99), ht.e(326), ht.e(96), ht.e(97), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(180), ht.e(325), ht.e(354), ht.e(301), ht.e(316), ht.e(331), ht.e(334), ht.e(101), ht.e(251), ht.e(289), ht.e(292), ht.e(280), ht.e(125), ht.e(229), ht.e(146), ht.e(100), ht.e(317), ht.e(190)]).then((() => ht(45990)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new ON((() => Promise.all([eN.e(94), eN.e(127), eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(98), eN.e(95), eN.e(99), eN.e(326), eN.e(96), eN.e(97), eN.e(336), eN.e(330), eN.e(335), eN.e(333), eN.e(325), eN.e(354), eN.e(301), eN.e(316), eN.e(331), eN.e(334), eN.e(101), eN.e(289), eN.e(292), eN.e(125), eN.e(229), eN.e(146), eN.e(100), eN.e(191)]).then((() => eN(45799))))), this.characterScene = new ON((() => Promise.all([eN.e(94), eN.e(127), eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(98), eN.e(95), eN.e(99), eN.e(326), eN.e(96), eN.e(97), eN.e(336), eN.e(330), eN.e(335), eN.e(333), eN.e(180), eN.e(325), eN.e(354), eN.e(301), eN.e(316), eN.e(331), eN.e(334), eN.e(101), eN.e(251), eN.e(289), eN.e(292), eN.e(280), eN.e(125), eN.e(229), eN.e(146), eN.e(100), eN.e(317), eN.e(190)]).then((() => eN(45903)))))
       }
-      openMob(tt) {
-        return this.mobScene.run((pt => pt.openMobPreview(tt)))
+      openMob(NN) {
+        return this.mobScene.run((nN => nN.openMobPreview(NN)))
       }
-      openPet(tt) {
-        return this.mobScene.run((pt => pt.openPetPreview(tt)))
+      openPet(NN) {
+        return this.mobScene.run((nN => nN.openPetPreview(NN)))
       }
-      openMobLineup(tt) {
-        return this.mobScene.run((pt => pt.openMobLineupPreview(tt)))
+      openMobLineup(NN) {
+        return this.mobScene.run((nN => nN.openMobLineupPreview(NN)))
       }
-      openCharacter(tt, pt) {
-        return this.characterScene.run((ht => ht.openCharacterPreview(tt, pt)))
+      openCharacter(NN, nN) {
+        return this.characterScene.run((eN => eN.openCharacterPreview(NN, nN)))
       }
     }
 
-    function bt(tt) {
-      return Lt.g.openMobLineup(tt)
+    function uN(NN) {
+      return tN.f.openMobLineup(NN)
     }
-    Lt.g.setDefaultHost((() => new At))
+    tN.f.setDefaultHost((() => new VN))
   },
-  39749: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => qt,
-      g: () => mt,
-      j: () => ft,
-      m: () => Ot,
-      n: () => Tt,
-      q: () => ot,
-      s: () => Kt,
-      w: () => it,
-      x: () => rt
+  39726: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => RN,
+      d: () => rN,
+      f: () => jN,
+      j: () => LN,
+      m: () => dN,
+      n: () => XN,
+      o: () => TN,
+      q: () => hN,
+      t: () => BN
     });
-    const Lt = 30,
-      Rt = 4;
-    let At = 0,
-      bt = [],
-      Ut = !1,
-      Gt = !1,
-      et = Number.NEGATIVE_INFINITY,
-      kt = [];
+    const tN = 30,
+      ON = 4;
+    let VN = 0,
+      uN = [],
+      KN = !1,
+      HN = !1,
+      FN = Number.NEGATIVE_INFINITY,
+      fN = [];
 
-    function mt() {
-      0 === At && (Ut = !1, Gt = !1), At++;
-      let tt = !1;
+    function rN() {
+      0 === VN && (KN = !1, HN = !1), VN++;
+      let NN = !1;
       return () => {
-        tt || (tt = !0, At--)
+        NN || (NN = !0, VN--)
       }
     }
 
-    function Tt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Lt;
-      At + bt.length === 0 && (Ut = !1);
-      const pt = {
-        fps: tt
+    function dN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : tN;
+      VN + uN.length === 0 && (KN = !1);
+      const nN = {
+        fps: NN
       };
-      return bt.push(pt), () => {
-        const tt = bt.indexOf(pt);
-        tt >= 0 && bt.splice(tt, 1)
+      return uN.push(nN), () => {
+        const NN = uN.indexOf(nN);
+        NN >= 0 && uN.splice(NN, 1)
       }
     }
 
-    function Ot(tt) {
-      tt && (Gt = !0)
+    function LN(NN) {
+      NN && (HN = !0)
     }
 
-    function rt() {
-      return Gt
+    function BN() {
+      return HN
     }
 
-    function ft(tt) {
-      Ut = tt
+    function jN(NN) {
+      KN = NN
     }
 
-    function Kt() {
-      return At > 0
+    function TN() {
+      return VN > 0
     }
 
-    function it(tt) {
-      return !(At + bt.length > 0 && (Ut || tt - et < 1e3 / Math.min(At > 0 ? Lt : 1 / 0, ...bt.map((tt => tt.fps))) - Rt)) && (et = tt, !0)
+    function hN(NN) {
+      return !(VN + uN.length > 0 && (KN || NN - FN < 1e3 / Math.min(VN > 0 ? tN : 1 / 0, ...uN.map((NN => NN.fps))) - ON)) && (FN = NN, !0)
     }
 
-    function qt(tt) {
-      return kt.push(tt), () => {
-        kt = kt.filter((pt => pt !== tt))
+    function RN(NN) {
+      return fN.push(NN), () => {
+        fN = fN.filter((nN => nN !== NN))
       }
     }
 
-    function ot() {
-      if (0 === kt.length) return;
-      const tt = kt;
-      kt = [];
-      for (const ht of tt) try {
-        ht()
-      } catch (pt) {
-        console.warn("[bloxd-previews] an after-draw callback threw", pt)
+    function XN() {
+      if (0 === fN.length) return;
+      const NN = fN;
+      fN = [];
+      for (const eN of NN) try {
+        eN()
+      } catch (nN) {
+        console.warn("[bloxd-previews] an after-draw callback threw", nN)
       }
     }
   },
-  39773: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt
+  39745: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => ON
     });
-    const Lt = {
-      wait: function(tt) {
-        return new Promise((pt => {
-          setTimeout(pt, tt)
+    const tN = {
+      wait: function(NN) {
+        return new Promise((nN => {
+          setTimeout(nN, NN)
         }))
       },
       stallMs: 2e4
     };
-    class Rt {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt;
-        this.url = tt, this.options = pt, this.timing = ht, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = tt
+    class ON {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN;
+        this.url = NN, this.options = nN, this.timing = eN, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = NN
       }
       ready() {
         if (null === this.fetched) {
-          const tt = new AbortController;
-          this.fetchAbort = tt, this.fetched = this.fetchWithRetries(tt.signal).then((pt => (this.fetchAbort === tt && (this.fetchAbort = null), pt)))
+          const NN = new AbortController;
+          this.fetchAbort = NN, this.fetched = this.fetchWithRetries(NN.signal).then((nN => (this.fetchAbort === NN && (this.fetchAbort = null), nN)))
         }
         return this.fetched
       }
@@ -550,51 +550,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(tt) {
-        for (let pt = 0;; pt++) {
-          const ht = new URL(this.url);
-          if (pt > 0 && ht.searchParams.set("cache-bust", `${Date.now()}-${pt}`), await this.fetchWhole(ht, tt)) return this.scriptUrl = ht, !0;
-          if (pt >= 3 || tt.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** pt), tt.aborted) return !1
+      async fetchWithRetries(NN) {
+        for (let nN = 0;; nN++) {
+          const eN = new URL(this.url);
+          if (nN > 0 && eN.searchParams.set("cache-bust", `${Date.now()}-${nN}`), await this.fetchWhole(eN, NN)) return this.scriptUrl = eN, !0;
+          if (nN >= 3 || NN.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** nN), NN.aborted) return !1
         }
       }
-      async fetchWhole(tt, pt) {
-        const ht = new AbortController;
-        let Lt;
-        const Rt = () => {
-            clearTimeout(Lt), Lt = setTimeout((() => {
-              ht.abort()
+      async fetchWhole(NN, nN) {
+        const eN = new AbortController;
+        let tN;
+        const ON = () => {
+            clearTimeout(tN), tN = setTimeout((() => {
+              eN.abort()
             }), this.timing.stallMs)
           },
-          At = () => {
-            ht.abort()
+          VN = () => {
+            eN.abort()
           };
-        pt.addEventListener("abort", At, {
+        nN.addEventListener("abort", VN, {
           once: !0
-        }), Rt();
+        }), ON();
         try {
-          var bt;
-          const pt = await fetch(tt, {
-            signal: ht.signal
+          var uN;
+          const nN = await fetch(NN, {
+            signal: eN.signal
           });
-          if (!pt.ok) return !1;
-          const Lt = null === (bt = pt.body) || void 0 === bt ? void 0 : bt.getReader();
-          if (!Lt) return !1;
+          if (!nN.ok) return !1;
+          const tN = null === (uN = nN.body) || void 0 === uN ? void 0 : uN.getReader();
+          if (!tN) return !1;
           for (;;) {
             const {
-              done: tt
-            } = await Lt.read();
-            if (tt) return !0;
-            Rt()
+              done: NN
+            } = await tN.read();
+            if (NN) return !0;
+            ON()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Lt), pt.removeEventListener("abort", At)
+          clearTimeout(tN), nN.removeEventListener("abort", VN)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

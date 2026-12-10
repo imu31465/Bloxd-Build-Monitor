@@ -1,47 +1,47 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  45880: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Zt
+  45806: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => kN
     });
-    var Lt = ht(44827),
-      Rt = ht(44835),
-      At = ht(41258),
-      bt = ht(41225),
-      Ut = ht(41267),
-      Gt = ht(45047),
-      et = ht(45242),
-      kt = ht(45013),
-      mt = ht(44747),
-      Tt = ht(41232);
-    class Ot {
+    var tN = eN(44781),
+      ON = eN(44785),
+      VN = eN(41280),
+      uN = eN(41256),
+      KN = eN(41289),
+      HN = eN(44993),
+      FN = eN(45169),
+      fN = eN(44947),
+      rN = eN(44681),
+      dN = eN(41263);
+    class LN {
       constructor() {
         this._zoomStopsAnimation = !1, this._idleRotationSpeed = .05, this._idleRotationWaitTime = 2e3, this._idleRotationSpinupTime = 2e3, this.targetAlpha = null, this._attachedCamera = null, this._isPointerDown = !1, this._lastFrameTime = null, this._lastInteractionTime = -1 / 0, this._cameraRotationSpeed = 0, this._lastFrameRadius = 0
       }
       get name() {
         return "AutoRotation"
       }
-      set zoomStopsAnimation(tt) {
-        this._zoomStopsAnimation = tt
+      set zoomStopsAnimation(NN) {
+        this._zoomStopsAnimation = NN
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set idleRotationSpeed(tt) {
-        this._idleRotationSpeed = tt
+      set idleRotationSpeed(NN) {
+        this._idleRotationSpeed = NN
       }
       get idleRotationSpeed() {
         return this._idleRotationSpeed
       }
-      set idleRotationWaitTime(tt) {
-        this._idleRotationWaitTime = tt
+      set idleRotationWaitTime(NN) {
+        this._idleRotationWaitTime = NN
       }
       get idleRotationWaitTime() {
         return this._idleRotationWaitTime
       }
-      set idleRotationSpinupTime(tt) {
-        this._idleRotationSpinupTime = tt
+      set idleRotationSpinupTime(NN) {
+        this._idleRotationSpinupTime = NN
       }
       get idleRotationSpinupTime() {
         return this._idleRotationSpinupTime
@@ -53,75 +53,75 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(tt) {
-        this._attachedCamera = tt;
-        const pt = this._attachedCamera.bJ();
-        this._onPrePointerObservableObserver = pt.onPrePointerObservable.add((tt => {
-          tt.type !== kt.b.POINTERDOWN ? tt.type === kt.b.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onAfterCheckInputsObserver = tt.onAfterCheckInputsObservable.add((() => {
+      attach(NN) {
+        this._attachedCamera = NN;
+        const nN = this._attachedCamera.UW();
+        this._onPrePointerObservableObserver = nN.onPrePointerObservable.add((NN => {
+          NN.type !== fN.c.POINTERDOWN ? NN.type === fN.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onAfterCheckInputsObserver = NN.onAfterCheckInputsObservable.add((() => {
           if (this._reachTargetAlpha()) return;
-          const tt = mt.b.Now;
-          let pt = 0;
-          null != this._lastFrameTime && (pt = tt - this._lastFrameTime), this._lastFrameTime = tt, this._applyUserInteraction();
-          const ht = tt - this._lastInteractionTime - this._idleRotationWaitTime,
-            Lt = Math.max(Math.min(ht / this._idleRotationSpinupTime, 1), 0);
-          this._cameraRotationSpeed = this._idleRotationSpeed * Lt, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (pt / 1e3))
+          const NN = rN.b.Now;
+          let nN = 0;
+          null != this._lastFrameTime && (nN = NN - this._lastFrameTime), this._lastFrameTime = NN, this._applyUserInteraction();
+          const eN = NN - this._lastInteractionTime - this._idleRotationWaitTime,
+            tN = Math.max(Math.min(eN / this._idleRotationSpinupTime, 1), 0);
+          this._cameraRotationSpeed = this._idleRotationSpeed * tN, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (nN / 1e3))
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const tt = this._attachedCamera.bJ();
-        this._onPrePointerObservableObserver && tt.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
+        const NN = this._attachedCamera.UW();
+        this._onPrePointerObservableObserver && NN.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
       }
-      resetLastInteractionTime(tt) {
-        this._lastInteractionTime = tt ?? mt.b.Now
+      resetLastInteractionTime(NN) {
+        this._lastInteractionTime = NN ?? rN.b.Now
       }
       _reachTargetAlpha() {
-        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < Tt.d
+        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < dN.e
       }
       _userIsZooming() {
         return !!this._attachedCamera && 0 !== this._attachedCamera.inertialRadiusOffset
       }
       _shouldAnimationStopForInteraction() {
         if (!this._attachedCamera) return !1;
-        let tt = !1;
-        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (tt = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? tt : this._userIsZooming()
+        let NN = !1;
+        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (NN = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? NN : this._userIsZooming()
       }
       _applyUserInteraction() {
-        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = mt.b.Now)
+        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = rN.b.Now)
       }
       _userIsMoving() {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
     }
-    ht(45888);
-    class rt {
+    eN(45813);
+    class BN {
       constructor() {
-        this._easingMode = rt.EASINGMODE_EASEIN
+        this._easingMode = BN.EASINGMODE_EASEIN
       }
-      setEasingMode(tt) {
-        const pt = Math.min(Math.max(tt, 0), 2);
-        this._easingMode = pt
+      setEasingMode(NN) {
+        const nN = Math.min(Math.max(NN, 0), 2);
+        this._easingMode = nN
       }
       getEasingMode() {
         return this._easingMode
       }
-      easeInCore(tt) {
+      easeInCore(NN) {
         throw new Error("You must implement this method")
       }
-      ease(tt) {
+      ease(NN) {
         switch (this._easingMode) {
-          case rt.EASINGMODE_EASEIN:
-            return this.easeInCore(tt);
-          case rt.EASINGMODE_EASEOUT:
-            return 1 - this.easeInCore(1 - tt)
+          case BN.EASINGMODE_EASEIN:
+            return this.easeInCore(NN);
+          case BN.EASINGMODE_EASEOUT:
+            return 1 - this.easeInCore(1 - NN)
         }
-        return tt >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - tt))) + .5 : .5 * this.easeInCore(2 * tt)
+        return NN >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - NN))) + .5 : .5 * this.easeInCore(2 * NN)
       }
     }
-    rt.EASINGMODE_EASEIN = 0, rt.EASINGMODE_EASEOUT = 1, rt.EASINGMODE_EASEINOUT = 2;
-    var ft = ht(45890);
-    class Kt {
+    BN.EASINGMODE_EASEIN = 0, BN.EASINGMODE_EASEOUT = 1, BN.EASINGMODE_EASEINOUT = 2;
+    var jN = eN(45819);
+    class TN {
       constructor() {
         this.transitionDuration = 450, this.lowerRadiusTransitionRange = 2, this.upperRadiusTransitionRange = -2, this._autoTransitionRange = !1, this._attachedCamera = null, this._radiusIsAnimating = !1, this._radiusBounceTransition = null, this._animatables = new Array
       }
@@ -131,37 +131,37 @@ export const modules = {
       get autoTransitionRange() {
         return this._autoTransitionRange
       }
-      set autoTransitionRange(tt) {
-        if (this._autoTransitionRange === tt) return;
-        this._autoTransitionRange = tt;
-        const pt = this._attachedCamera;
-        pt && (tt ? this._onMeshTargetChangedObserver = pt.onMeshTargetChangedObservable.add((tt => {
-          if (tt && (tt.computeWorldMatrix(!0), tt.I6)) {
-            const pt = tt.I6().diagonalLength;
-            this.lowerRadiusTransitionRange = .05 * pt, this.upperRadiusTransitionRange = .05 * pt
+      set autoTransitionRange(NN) {
+        if (this._autoTransitionRange === NN) return;
+        this._autoTransitionRange = NN;
+        const nN = this._attachedCamera;
+        nN && (NN ? this._onMeshTargetChangedObserver = nN.onMeshTargetChangedObservable.add((NN => {
+          if (NN && (NN.computeWorldMatrix(!0), NN.L_)) {
+            const nN = NN.L_().diagonalLength;
+            this.lowerRadiusTransitionRange = .05 * nN, this.upperRadiusTransitionRange = .05 * nN
           }
-        })) : this._onMeshTargetChangedObserver && pt.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
+        })) : this._onMeshTargetChangedObserver && nN.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
       }
       get attachedNode() {
         return this._attachedCamera
       }
       init() {}
-      attach(tt) {
-        this._attachedCamera = tt, this._onAfterCheckInputsObserver = tt.onAfterCheckInputsObservable.add((() => {
+      attach(NN) {
+        this._attachedCamera = NN, this._onAfterCheckInputsObserver = NN.onAfterCheckInputsObservable.add((() => {
           this._attachedCamera && (this._isRadiusAtLimit(this._attachedCamera.lowerRadiusLimit) && this._applyBoundRadiusAnimation(this.lowerRadiusTransitionRange), this._isRadiusAtLimit(this._attachedCamera.upperRadiusLimit) && this._applyBoundRadiusAnimation(this.upperRadiusTransitionRange))
         }))
       }
       detach() {
         this._attachedCamera && (this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null)
       }
-      _isRadiusAtLimit(tt) {
-        return !!this._attachedCamera && (this._attachedCamera.radius === tt && !this._radiusIsAnimating)
+      _isRadiusAtLimit(NN) {
+        return !!this._attachedCamera && (this._attachedCamera.radius === NN && !this._radiusIsAnimating)
       }
-      _applyBoundRadiusAnimation(tt) {
+      _applyBoundRadiusAnimation(NN) {
         if (!this._attachedCamera) return;
-        this._radiusBounceTransition || (Kt.EasingFunction.setEasingMode(Kt.EasingMode), this._radiusBounceTransition = ft.b.CreateAnimation("radius", ft.b.ANIMATIONTYPE_FLOAT, 60, Kt.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
-        const pt = ft.b.TransitionTo("radius", this._attachedCamera.radius + tt, this._attachedCamera, this._attachedCamera.bJ(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
-        pt && this._animatables.push(pt)
+        this._radiusBounceTransition || (TN.EasingFunction.setEasingMode(TN.EasingMode), this._radiusBounceTransition = jN.c.CreateAnimation("radius", jN.c.ANIMATIONTYPE_FLOAT, 60, TN.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
+        const nN = jN.c.TransitionTo("radius", this._attachedCamera.radius + NN, this._attachedCamera, this._attachedCamera.UW(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
+        nN && this._animatables.push(nN)
       }
       _clearAnimationLocks() {
         this._radiusIsAnimating = !1, this._attachedCamera && (this._attachedCamera.wheelPrecision = this._cachedWheelPrecision)
@@ -170,67 +170,67 @@ export const modules = {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0].onAnimationEnd = null, this._animatables[0].stop(), this._animatables.shift()
       }
     }
-    Kt.EasingFunction = new class extends rt {
+    TN.EasingFunction = new class extends BN {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        super(), this.amplitude = tt
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        super(), this.amplitude = NN
       }
-      easeInCore(tt) {
-        const pt = Math.max(0, this.amplitude);
-        return Math.pow(tt, 3) - tt * pt * Math.sin(3.141592653589793 * tt)
+      easeInCore(NN) {
+        const nN = Math.max(0, this.amplitude);
+        return Math.pow(NN, 3) - NN * nN * Math.sin(3.141592653589793 * NN)
       }
-    }(.3), Kt.EasingMode = rt.EASINGMODE_EASEOUT;
-    class it {
+    }(.3), TN.EasingMode = BN.EASINGMODE_EASEOUT;
+    class hN {
       constructor() {
-        this.onTargetFramingAnimationEndObservable = new At.c, this._mode = it.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
+        this.onTargetFramingAnimationEndObservable = new VN.c, this._mode = hN.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
       }
       get name() {
         return "Framing"
       }
-      set mode(tt) {
-        this._mode = tt
+      set mode(NN) {
+        this._mode = NN
       }
       get mode() {
         return this._mode
       }
-      set radiusScale(tt) {
-        this._radiusScale = tt
+      set radiusScale(NN) {
+        this._radiusScale = NN
       }
       get radiusScale() {
         return this._radiusScale
       }
-      set positionScale(tt) {
-        this._positionScale = tt
+      set positionScale(NN) {
+        this._positionScale = NN
       }
       get positionScale() {
         return this._positionScale
       }
-      set defaultElevation(tt) {
-        this._defaultElevation = tt
+      set defaultElevation(NN) {
+        this._defaultElevation = NN
       }
       get defaultElevation() {
         return this._defaultElevation
       }
-      set elevationReturnTime(tt) {
-        this._elevationReturnTime = tt
+      set elevationReturnTime(NN) {
+        this._elevationReturnTime = NN
       }
       get elevationReturnTime() {
         return this._elevationReturnTime
       }
-      set elevationReturnWaitTime(tt) {
-        this._elevationReturnWaitTime = tt
+      set elevationReturnWaitTime(NN) {
+        this._elevationReturnWaitTime = NN
       }
       get elevationReturnWaitTime() {
         return this._elevationReturnWaitTime
       }
-      set zoomStopsAnimation(tt) {
-        this._zoomStopsAnimation = tt
+      set zoomStopsAnimation(NN) {
+        this._zoomStopsAnimation = NN
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set framingTime(tt) {
-        this._framingTime = tt
+      set framingTime(NN) {
+        this._framingTime = NN
       }
       get framingTime() {
         return this._framingTime
@@ -239,102 +239,102 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(tt) {
-        this._attachedCamera = tt;
-        const pt = this._attachedCamera.bJ();
-        it.EasingFunction.setEasingMode(it.EasingMode), this._onPrePointerObservableObserver = pt.onPrePointerObservable.add((tt => {
-          tt.type !== kt.b.POINTERDOWN ? tt.type === kt.b.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onMeshTargetChangedObserver = tt.onMeshTargetChangedObservable.add((tt => {
-          tt && tt.I6 && this.zoomOnMesh(tt, void 0, (() => {
+      attach(NN) {
+        this._attachedCamera = NN;
+        const nN = this._attachedCamera.UW();
+        hN.EasingFunction.setEasingMode(hN.EasingMode), this._onPrePointerObservableObserver = nN.onPrePointerObservable.add((NN => {
+          NN.type !== fN.c.POINTERDOWN ? NN.type === fN.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onMeshTargetChangedObserver = NN.onMeshTargetChangedObservable.add((NN => {
+          NN && NN.L_ && this.zoomOnMesh(NN, void 0, (() => {
             this.onTargetFramingAnimationEndObservable.notifyObservers()
           }))
-        })), this._onAfterCheckInputsObserver = tt.onAfterCheckInputsObservable.add((() => {
+        })), this._onAfterCheckInputsObserver = NN.onAfterCheckInputsObservable.add((() => {
           this._applyUserInteraction(), this._maintainCameraAboveGround()
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const tt = this._attachedCamera.bJ();
-        this._onPrePointerObservableObserver && tt.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
+        const NN = this._attachedCamera.UW();
+        this._onPrePointerObservableObserver && NN.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
       }
-      zoomOnMesh(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        tt.computeWorldMatrix(!0);
-        const Lt = tt.I6().boundingBox;
-        this.zoomOnBoundingInfo(Lt.minimumWorld, Lt.maximumWorld, pt, ht)
+      zoomOnMesh(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        NN.computeWorldMatrix(!0);
+        const tN = NN.L_().boundingBox;
+        this.zoomOnBoundingInfo(tN.minimumWorld, tN.maximumWorld, nN, eN)
       }
-      zoomOnMeshHierarchy(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        tt.computeWorldMatrix(!0);
-        const Lt = tt.getHierarchyBoundingVectors(!0);
-        this.zoomOnBoundingInfo(Lt.min, Lt.max, pt, ht)
+      zoomOnMeshHierarchy(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        NN.computeWorldMatrix(!0);
+        const tN = NN.getHierarchyBoundingVectors(!0);
+        this.zoomOnBoundingInfo(tN.min, tN.max, nN, eN)
       }
-      zoomOnMeshesHierarchy(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const Lt = new bt.s(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          Rt = new bt.s(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        for (let At = 0; At < tt.length; At++) {
-          const pt = tt[At].getHierarchyBoundingVectors(!0);
-          bt.s.CheckExtends(pt.min, Lt, Rt), bt.s.CheckExtends(pt.max, Lt, Rt)
+      zoomOnMeshesHierarchy(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const tN = new uN.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+          ON = new uN.q(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+        for (let VN = 0; VN < NN.length; VN++) {
+          const nN = NN[VN].getHierarchyBoundingVectors(!0);
+          uN.q.CheckExtends(nN.min, tN, ON), uN.q.CheckExtends(nN.max, tN, ON)
         }
-        this.zoomOnBoundingInfo(Lt, Rt, pt, ht)
+        this.zoomOnBoundingInfo(tN, ON, nN, eN)
       }
-      zoomOnBoundingInfo(tt, pt) {
-        let ht, Lt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      zoomOnBoundingInfo(NN, nN) {
+        let eN, tN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
         if (!this._attachedCamera) return !1;
-        const At = tt.y,
-          Ut = At + (pt.y - At) * this._positionScale,
-          Gt = pt.subtract(tt).scale(.5);
-        if (!isFinite(Ut)) return !1;
-        if (Lt) ht = new bt.s(0, Ut, 0);
+        const VN = NN.y,
+          KN = VN + (nN.y - VN) * this._positionScale,
+          HN = nN.subtract(NN).scale(.5);
+        if (!isFinite(KN)) return !1;
+        if (tN) eN = new uN.q(0, KN, 0);
         else {
-          const pt = tt.add(Gt);
-          ht = new bt.s(pt.x, Ut, pt.z)
+          const nN = NN.add(HN);
+          eN = new uN.q(nN.x, KN, nN.z)
         }
-        this._vectorTransition || (this._vectorTransition = ft.b.CreateAnimation("target", ft.b.ANIMATIONTYPE_VECTOR3, 60, it.EasingFunction)), this._betaIsAnimating = !0;
-        let et = ft.b.TransitionTo("target", ht, this._attachedCamera, this._attachedCamera.bJ(), 60, this._vectorTransition, this._framingTime);
-        et && this._animatables.push(et);
-        let kt = 0;
-        if (this._mode === it.FitFrustumSidesMode) {
-          const ht = this._calculateLowerRadiusFromModelBoundingSphere(tt, pt);
-          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = Gt.length() + this._attachedCamera.minZ), kt = ht
-        } else this._mode === it.IgnoreBoundsSizeMode && (kt = this._calculateLowerRadiusFromModelBoundingSphere(tt, pt), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
+        this._vectorTransition || (this._vectorTransition = jN.c.CreateAnimation("target", jN.c.ANIMATIONTYPE_VECTOR3, 60, hN.EasingFunction)), this._betaIsAnimating = !0;
+        let FN = jN.c.TransitionTo("target", eN, this._attachedCamera, this._attachedCamera.UW(), 60, this._vectorTransition, this._framingTime);
+        FN && this._animatables.push(FN);
+        let fN = 0;
+        if (this._mode === hN.FitFrustumSidesMode) {
+          const eN = this._calculateLowerRadiusFromModelBoundingSphere(NN, nN);
+          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = HN.length() + this._attachedCamera.minZ), fN = eN
+        } else this._mode === hN.IgnoreBoundsSizeMode && (fN = this._calculateLowerRadiusFromModelBoundingSphere(NN, nN), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
         if (this.autoCorrectCameraLimitsAndSensibility) {
-          const ht = pt.subtract(tt).length();
-          this._attachedCamera.panningSensibility = 5e3 / ht, this._attachedCamera.wheelPrecision = 100 / kt
+          const eN = nN.subtract(NN).length();
+          this._attachedCamera.panningSensibility = 5e3 / eN, this._attachedCamera.wheelPrecision = 100 / fN
         }
-        return this._radiusTransition || (this._radiusTransition = ft.b.CreateAnimation("radius", ft.b.ANIMATIONTYPE_FLOAT, 60, it.EasingFunction)), et = ft.b.TransitionTo("radius", kt, this._attachedCamera, this._attachedCamera.bJ(), 60, this._radiusTransition, this._framingTime, (() => {
-          this.stopAllAnimations(), Rt && Rt(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
-        })), et && this._animatables.push(et), !0
+        return this._radiusTransition || (this._radiusTransition = jN.c.CreateAnimation("radius", jN.c.ANIMATIONTYPE_FLOAT, 60, hN.EasingFunction)), FN = jN.c.TransitionTo("radius", fN, this._attachedCamera, this._attachedCamera.UW(), 60, this._radiusTransition, this._framingTime, (() => {
+          this.stopAllAnimations(), ON && ON(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
+        })), FN && this._animatables.push(FN), !0
       }
-      _calculateLowerRadiusFromModelBoundingSphere(tt, pt) {
-        const ht = this._attachedCamera;
-        if (!ht) return 0;
-        let Lt = ht._calculateLowerRadiusFromModelBoundingSphere(tt, pt, this._radiusScale);
-        return ht.lowerRadiusLimit && this._mode === it.IgnoreBoundsSizeMode && (Lt = Lt < ht.lowerRadiusLimit ? ht.lowerRadiusLimit : Lt), ht.upperRadiusLimit && (Lt = Lt > ht.upperRadiusLimit ? ht.upperRadiusLimit : Lt), Lt
+      _calculateLowerRadiusFromModelBoundingSphere(NN, nN) {
+        const eN = this._attachedCamera;
+        if (!eN) return 0;
+        let tN = eN._calculateLowerRadiusFromModelBoundingSphere(NN, nN, this._radiusScale);
+        return eN.lowerRadiusLimit && this._mode === hN.IgnoreBoundsSizeMode && (tN = tN < eN.lowerRadiusLimit ? eN.lowerRadiusLimit : tN), eN.upperRadiusLimit && (tN = tN > eN.upperRadiusLimit ? eN.upperRadiusLimit : tN), tN
       }
       _maintainCameraAboveGround() {
         if (this._elevationReturnTime < 0) return;
-        const tt = mt.b.Now - this._lastInteractionTime,
-          pt = .5 * Math.PI - this._defaultElevation,
-          ht = .5 * Math.PI;
-        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > ht && tt >= this._elevationReturnWaitTime) {
-          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = ft.b.CreateAnimation("beta", ft.b.ANIMATIONTYPE_FLOAT, 60, it.EasingFunction));
-          const tt = ft.b.TransitionTo("beta", pt, this._attachedCamera, this._attachedCamera.bJ(), 60, this._betaTransition, this._elevationReturnTime, (() => {
+        const NN = rN.b.Now - this._lastInteractionTime,
+          nN = .5 * Math.PI - this._defaultElevation,
+          eN = .5 * Math.PI;
+        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > eN && NN >= this._elevationReturnWaitTime) {
+          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = jN.c.CreateAnimation("beta", jN.c.ANIMATIONTYPE_FLOAT, 60, hN.EasingFunction));
+          const NN = jN.c.TransitionTo("beta", nN, this._attachedCamera, this._attachedCamera.UW(), 60, this._betaTransition, this._elevationReturnTime, (() => {
             this._clearAnimationLocks(), this.stopAllAnimations()
           }));
-          tt && this._animatables.push(tt)
+          NN && this._animatables.push(NN)
         }
       }
       _clearAnimationLocks() {
         this._betaIsAnimating = !1
       }
       _applyUserInteraction() {
-        this.isUserIsMoving && (this._lastInteractionTime = mt.b.Now, this.stopAllAnimations(), this._clearAnimationLocks())
+        this.isUserIsMoving && (this._lastInteractionTime = rN.b.Now, this.stopAllAnimations(), this._clearAnimationLocks())
       }
       stopAllAnimations() {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0] && (this._animatables[0].onAnimationEnd = null, this._animatables[0].stop()), this._animatables.shift()
@@ -343,115 +343,115 @@ export const modules = {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
     }
-    it.EasingFunction = new class extends rt {
+    hN.EasingFunction = new class extends BN {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
-        super(), this.exponent = tt
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
+        super(), this.exponent = NN
       }
-      easeInCore(tt) {
-        return this.exponent <= 0 ? tt : (Math.exp(this.exponent * tt) - 1) / (Math.exp(this.exponent) - 1)
+      easeInCore(NN) {
+        return this.exponent <= 0 ? NN : (Math.exp(this.exponent * NN) - 1) / (Math.exp(this.exponent) - 1)
       }
-    }, it.EasingMode = rt.EASINGMODE_EASEINOUT, it.IgnoreBoundsSizeMode = 0, it.FitFrustumSidesMode = 1;
-    var qt = ht(45044),
-      ot = ht(45036),
-      It = ht(45069),
-      Qt = ht(44928);
-    let Yt = (() => {
-        var tt;
-        let pt, ht = [],
-          At = [];
-        return tt = class {
+    }, hN.EasingMode = BN.EASINGMODE_EASEINOUT, hN.IgnoreBoundsSizeMode = 0, hN.FitFrustumSidesMode = 1;
+    var RN = eN(44986),
+      XN = eN(44979),
+      YN = eN(45016),
+      gN = eN(44874);
+    let JN = (() => {
+        var NN;
+        let nN, eN = [],
+          VN = [];
+        return NN = class {
           constructor() {
-            this._currentMousePointerIdDown = -1, this.buttons = (0, Lt.l)(this, ht, [0, 1, 2]), this._pointerInput = (0, Lt.l)(this, At)
+            this._currentMousePointerIdDown = -1, this.buttons = (0, tN.m)(this, eN, [0, 1, 2]), this._pointerInput = (0, tN.m)(this, VN)
           }
-          attachControl(tt) {
-            tt = Qt.j.BackCompatCameraNoPreventDefault(arguments);
-            const pt = this.camera.Vr(),
-              ht = pt.getInputElement();
-            let Lt = 0,
-              Rt = null;
-            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = At => {
-              const bt = At.event,
-                Ut = "touch" === bt.pointerType;
-              if (At.type !== kt.b.POINTERMOVE && -1 === this.buttons.indexOf(bt.button)) return;
-              const Gt = bt.target;
-              if (this._altKey = bt.altKey, this._ctrlKey = bt.ctrlKey, this._metaKey = bt.metaKey, this._shiftKey = bt.shiftKey, this._buttonsPressed = bt.buttons, pt.isPointerLock) {
-                const tt = bt.movementX,
-                  pt = bt.movementY;
-                this.onTouch(null, tt, pt), this._pointA = null, this._pointB = null
+          attachControl(NN) {
+            NN = gN.l.BackCompatCameraNoPreventDefault(arguments);
+            const nN = this.camera.zB(),
+              eN = nN.getInputElement();
+            let tN = 0,
+              ON = null;
+            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = VN => {
+              const uN = VN.event,
+                KN = "touch" === uN.pointerType;
+              if (VN.type !== fN.c.POINTERMOVE && -1 === this.buttons.indexOf(uN.button)) return;
+              const HN = uN.target;
+              if (this._altKey = uN.altKey, this._ctrlKey = uN.ctrlKey, this._metaKey = uN.metaKey, this._shiftKey = uN.shiftKey, this._buttonsPressed = uN.buttons, nN.isPointerLock) {
+                const NN = uN.movementX,
+                  nN = uN.movementY;
+                this.onTouch(null, NN, nN), this._pointA = null, this._pointB = null
               } else {
-                if (At.type !== kt.b.POINTERDOWN && At.type !== kt.b.POINTERDOUBLETAP && Ut && this._pointA?.pointerId !== bt.pointerId && this._pointB?.pointerId !== bt.pointerId) return;
-                if (At.type !== kt.b.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !Ut)
-                  if (At.type === kt.b.POINTERDOUBLETAP) this.onDoubleTap(bt.pointerType, bt);
-                  else if (At.type !== kt.b.POINTERUP || this._currentMousePointerIdDown !== bt.pointerId && !Ut) {
-                  if (At.type === kt.b.POINTERMOVE)
-                    if (tt || bt.preventDefault(), this._pointA && null === this._pointB) {
-                      const tt = bt.clientX - this._pointA.x,
-                        pt = bt.clientY - this._pointA.y;
-                      this._pointA.x = bt.clientX, this._pointA.y = bt.clientY, this.onTouch(this._pointA, tt, pt)
+                if (VN.type !== fN.c.POINTERDOWN && VN.type !== fN.c.POINTERDOUBLETAP && KN && this._pointA?.pointerId !== uN.pointerId && this._pointB?.pointerId !== uN.pointerId) return;
+                if (VN.type !== fN.c.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !KN)
+                  if (VN.type === fN.c.POINTERDOUBLETAP) this.onDoubleTap(uN.pointerType, uN);
+                  else if (VN.type !== fN.c.POINTERUP || this._currentMousePointerIdDown !== uN.pointerId && !KN) {
+                  if (VN.type === fN.c.POINTERMOVE)
+                    if (NN || uN.preventDefault(), this._pointA && null === this._pointB) {
+                      const NN = uN.clientX - this._pointA.x,
+                        nN = uN.clientY - this._pointA.y;
+                      this._pointA.x = uN.clientX, this._pointA.y = uN.clientY, this.onTouch(this._pointA, NN, nN)
                     } else if (this._pointA && this._pointB) {
-                    const tt = this._pointA.pointerId === bt.pointerId ? this._pointA : this._pointB;
-                    tt.x = bt.clientX, tt.y = bt.clientY;
-                    const pt = this._pointA.x - this._pointB.x,
-                      ht = this._pointA.y - this._pointB.y,
-                      Ut = pt * pt + ht * ht,
-                      Gt = {
+                    const NN = this._pointA.pointerId === uN.pointerId ? this._pointA : this._pointB;
+                    NN.x = uN.clientX, NN.y = uN.clientY;
+                    const nN = this._pointA.x - this._pointB.x,
+                      eN = this._pointA.y - this._pointB.y,
+                      KN = nN * nN + eN * eN,
+                      HN = {
                         x: (this._pointA.x + this._pointB.x) / 2,
                         y: (this._pointA.y + this._pointB.y) / 2,
-                        pointerId: bt.pointerId,
-                        type: At.type
+                        pointerId: uN.pointerId,
+                        type: VN.type
                       };
-                    this.onMultiTouch(this._pointA, this._pointB, Lt, Ut, Rt, Gt), Rt = Gt, Lt = Ut
+                    this.onMultiTouch(this._pointA, this._pointB, tN, KN, ON, HN), ON = HN, tN = KN
                   }
                 } else {
                   try {
-                    Gt?.releasePointerCapture(bt.pointerId)
-                  } catch (et) {}
-                  Ut || (this._pointB = null), pt._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == bt.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == bt.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== Lt || Rt) && (this.onMultiTouch(this._pointA, this._pointB, Lt, 0, Rt, null), Lt = 0, Rt = null), this._currentMousePointerIdDown = -1, this.onButtonUp(bt), tt || bt.preventDefault()
+                    HN?.releasePointerCapture(uN.pointerId)
+                  } catch (FN) {}
+                  KN || (this._pointB = null), nN._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == uN.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == uN.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== tN || ON) && (this.onMultiTouch(this._pointA, this._pointB, tN, 0, ON, null), tN = 0, ON = null), this._currentMousePointerIdDown = -1, this.onButtonUp(uN), NN || uN.preventDefault()
                 } else {
                   try {
-                    Gt?.setPointerCapture(bt.pointerId)
-                  } catch (et) {}
+                    HN?.setPointerCapture(uN.pointerId)
+                  } catch (FN) {}
                   if (null === this._pointA) this._pointA = {
-                    x: bt.clientX,
-                    y: bt.clientY,
-                    pointerId: bt.pointerId,
-                    type: bt.pointerType,
-                    button: bt.button
+                    x: uN.clientX,
+                    y: uN.clientY,
+                    pointerId: uN.pointerId,
+                    type: uN.pointerType,
+                    button: uN.button
                   };
                   else {
                     if (null !== this._pointB) return;
                     this._pointB = {
-                      x: bt.clientX,
-                      y: bt.clientY,
-                      pointerId: bt.pointerId,
-                      type: bt.pointerType,
-                      button: bt.button
+                      x: uN.clientX,
+                      y: uN.clientY,
+                      pointerId: uN.pointerId,
+                      type: uN.pointerType,
+                      button: uN.button
                     }
-                  } - 1 !== this._currentMousePointerIdDown || Ut || (this._currentMousePointerIdDown = bt.pointerId), this.onButtonDown(bt), tt || (bt.preventDefault(), ht && ht.focus())
+                  } - 1 !== this._currentMousePointerIdDown || KN || (this._currentMousePointerIdDown = uN.pointerId), this.onButtonDown(uN), NN || (uN.preventDefault(), eN && eN.focus())
                 }
               }
-            }, this._observer = this.camera.bJ()._inputManager._addCameraPointerObserver(this._pointerInput, kt.b.POINTERDOWN | kt.b.POINTERUP | kt.b.POINTERMOVE | kt.b.POINTERDOUBLETAP), this._onLostFocus = () => {
-              this._pointA = this._pointB = null, Lt = 0, Rt = null, this.onLostFocus()
-            }, this._contextMenuBind = tt => this.onContextMenu(tt), ht && ht.addEventListener("contextmenu", this._contextMenuBind, !1);
-            const At = this.camera.bJ().Vr().getHostWindow();
-            At && Qt.j.RegisterTopRootEvents(At, [{
+            }, this._observer = this.camera.UW()._inputManager._addCameraPointerObserver(this._pointerInput, fN.c.POINTERDOWN | fN.c.POINTERUP | fN.c.POINTERMOVE | fN.c.POINTERDOUBLETAP), this._onLostFocus = () => {
+              this._pointA = this._pointB = null, tN = 0, ON = null, this.onLostFocus()
+            }, this._contextMenuBind = NN => this.onContextMenu(NN), eN && eN.addEventListener("contextmenu", this._contextMenuBind, !1);
+            const VN = this.camera.UW().zB().getHostWindow();
+            VN && gN.l.RegisterTopRootEvents(VN, [{
               name: "blur",
               handler: this._onLostFocus
             }])
           }
           detachControl() {
             if (this._onLostFocus) {
-              const tt = this.camera.bJ().Vr().getHostWindow();
-              tt && Qt.j.UnregisterTopRootEvents(tt, [{
+              const NN = this.camera.UW().zB().getHostWindow();
+              NN && gN.l.UnregisterTopRootEvents(NN, [{
                 name: "blur",
                 handler: this._onLostFocus
               }])
             }
             if (this._observer) {
-              if (this.camera.bJ()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
-                const tt = this.camera.bJ().Vr().getInputElement();
-                tt && tt.removeEventListener("contextmenu", this._contextMenuBind)
+              if (this.camera.UW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
+                const NN = this.camera.UW().zB().getInputElement();
+                NN && NN.removeEventListener("contextmenu", this._contextMenuBind)
               }
               this._onLostFocus = null
             }
@@ -463,131 +463,131 @@ export const modules = {
           getSimpleName() {
             return "pointers"
           }
-          onDoubleTap(tt, pt) {}
-          onTouch(tt, pt, ht) {}
-          onMultiTouch(tt, pt, ht, Lt, Rt, At) {}
-          onContextMenu(tt) {
-            tt.preventDefault()
+          onDoubleTap(NN, nN) {}
+          onTouch(NN, nN, eN) {}
+          onMultiTouch(NN, nN, eN, tN, ON, VN) {}
+          onContextMenu(NN) {
+            NN.preventDefault()
           }
-          onButtonDown(tt) {}
-          onButtonUp(tt) {}
+          onButtonDown(NN) {}
+          onButtonUp(NN) {}
           onLostFocus() {}
         }, (() => {
-          const bt = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          pt = [(0, Rt.I)()], (0, Lt.h)(null, null, pt, {
+          const uN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          nN = [(0, ON.A)()], (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: tt => "buttons" in tt,
-              get: tt => tt.buttons,
-              set: (tt, pt) => {
-                tt.buttons = pt
+              has: NN => "buttons" in NN,
+              get: NN => NN.buttons,
+              set: (NN, nN) => {
+                NN.buttons = nN
               }
             },
-            metadata: bt
-          }, ht, At), bt && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: uN
+          }, eN, VN), uN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: bt
+            value: uN
           })
-        })(), tt
+        })(), NN
       })(),
-      Bt = (() => {
-        var tt;
-        let pt, ht, At, bt = Yt,
-          Ut = [],
-          Gt = [],
-          et = [],
-          kt = [],
-          mt = [],
-          Tt = [];
-        return tt = class extends bt {
+      iN = (() => {
+        var NN;
+        let nN, eN, VN, uN = JN,
+          KN = [],
+          HN = [],
+          FN = [],
+          fN = [],
+          rN = [],
+          dN = [];
+        return NN = class extends uN {
           constructor() {
-            super(...arguments), this.pinchZoom = (0, Lt.l)(this, Ut, !0), this.multiTouchPanning = ((0, Lt.l)(this, Gt), (0, Lt.l)(this, et, !0)), this.multiTouchPanAndZoom = ((0, Lt.l)(this, kt), (0, Lt.l)(this, mt, !0)), this._isPinching = ((0, Lt.l)(this, Tt), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
+            super(...arguments), this.pinchZoom = (0, tN.m)(this, KN, !0), this.multiTouchPanning = ((0, tN.m)(this, HN), (0, tN.m)(this, FN, !0)), this.multiTouchPanAndZoom = ((0, tN.m)(this, fN), (0, tN.m)(this, rN, !0)), this._isPinching = ((0, tN.m)(this, dN), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
           }
-          _computePinchZoom(tt, pt) {}
-          _computeMultiTouchPanning(tt, pt) {}
-          onMultiTouch(tt, pt, ht, Lt, Rt, At) {
-            0 === ht && null === Rt || 0 === Lt && null === At || (this.multiTouchPanAndZoom ? (this._computePinchZoom(ht, Lt), this._computeMultiTouchPanning(Rt, At)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(ht, Lt), this._isPinching = !0) : this._computeMultiTouchPanning(Rt, At)) : this.multiTouchPanning ? this._computeMultiTouchPanning(Rt, At) : this.pinchZoom && this._computePinchZoom(ht, Lt))
+          _computePinchZoom(NN, nN) {}
+          _computeMultiTouchPanning(NN, nN) {}
+          onMultiTouch(NN, nN, eN, tN, ON, VN) {
+            0 === eN && null === ON || 0 === tN && null === VN || (this.multiTouchPanAndZoom ? (this._computePinchZoom(eN, tN), this._computeMultiTouchPanning(ON, VN)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(eN, tN), this._isPinching = !0) : this._computeMultiTouchPanning(ON, VN)) : this.multiTouchPanning ? this._computeMultiTouchPanning(ON, VN) : this.pinchZoom && this._computePinchZoom(eN, tN))
           }
-          onButtonUp(tt) {
+          onButtonUp(NN) {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
           onLostFocus() {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
         }, (() => {
-          const Ot = "function" === typeof Symbol && Symbol.metadata ? Object.create(bt[Symbol.metadata] ?? null) : void 0;
-          pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], At = [(0, Rt.I)()], (0, Lt.h)(null, null, pt, {
+          const LN = "function" === typeof Symbol && Symbol.metadata ? Object.create(uN[Symbol.metadata] ?? null) : void 0;
+          nN = [(0, ON.A)()], eN = [(0, ON.A)()], VN = [(0, ON.A)()], (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "pinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: tt => "pinchZoom" in tt,
-              get: tt => tt.pinchZoom,
-              set: (tt, pt) => {
-                tt.pinchZoom = pt
+              has: NN => "pinchZoom" in NN,
+              get: NN => NN.pinchZoom,
+              set: (NN, nN) => {
+                NN.pinchZoom = nN
               }
             },
-            metadata: Ot
-          }, Ut, Gt), (0, Lt.h)(null, null, ht, {
+            metadata: LN
+          }, KN, HN), (0, tN.i)(null, null, eN, {
             kind: "field",
             name: "multiTouchPanning",
             static: !1,
             private: !1,
             access: {
-              has: tt => "multiTouchPanning" in tt,
-              get: tt => tt.multiTouchPanning,
-              set: (tt, pt) => {
-                tt.multiTouchPanning = pt
+              has: NN => "multiTouchPanning" in NN,
+              get: NN => NN.multiTouchPanning,
+              set: (NN, nN) => {
+                NN.multiTouchPanning = nN
               }
             },
-            metadata: Ot
-          }, et, kt), (0, Lt.h)(null, null, At, {
+            metadata: LN
+          }, FN, fN), (0, tN.i)(null, null, VN, {
             kind: "field",
             name: "multiTouchPanAndZoom",
             static: !1,
             private: !1,
             access: {
-              has: tt => "multiTouchPanAndZoom" in tt,
-              get: tt => tt.multiTouchPanAndZoom,
-              set: (tt, pt) => {
-                tt.multiTouchPanAndZoom = pt
+              has: NN => "multiTouchPanAndZoom" in NN,
+              get: NN => NN.multiTouchPanAndZoom,
+              set: (NN, nN) => {
+                NN.multiTouchPanAndZoom = nN
               }
             },
-            metadata: Ot
-          }, mt, Tt), Ot && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: LN
+          }, rN, dN), LN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Ot
+            value: LN
           })
-        })(), tt
+        })(), NN
       })(),
-      Dt = (() => {
-        var tt;
-        let pt, ht, At, bt, Ut, Gt, et, kt = Bt,
-          mt = [],
-          Tt = [],
-          Ot = [],
-          rt = [],
-          ft = [],
-          Kt = [],
-          it = [],
-          qt = [],
-          ot = [],
-          It = [],
-          Qt = [],
-          Yt = [],
-          Dt = [],
-          Mt = [];
-        return tt = class extends kt {
+      wN = (() => {
+        var NN;
+        let nN, eN, VN, uN, KN, HN, FN, fN = iN,
+          rN = [],
+          dN = [],
+          LN = [],
+          BN = [],
+          jN = [],
+          TN = [],
+          hN = [],
+          RN = [],
+          XN = [],
+          YN = [],
+          gN = [],
+          JN = [],
+          wN = [],
+          ZN = [];
+        return NN = class extends fN {
           constructor() {
-            super(...arguments), this.buttons = (0, Lt.l)(this, mt, [0, 1, 2]), this.angularSensibilityX = ((0, Lt.l)(this, Tt), (0, Lt.l)(this, Ot, 1e3)), this.angularSensibilityY = ((0, Lt.l)(this, rt), (0, Lt.l)(this, ft, 1e3)), this.pinchPrecision = ((0, Lt.l)(this, Kt), (0, Lt.l)(this, it, 12)), this.pinchDeltaPercentage = ((0, Lt.l)(this, qt), (0, Lt.l)(this, ot, 0)), this.useNaturalPinchZoom = ((0, Lt.l)(this, It), (0, Lt.l)(this, Qt, !1)), this.panningSensibility = ((0, Lt.l)(this, Yt), (0, Lt.l)(this, Dt, 1e3)), this.pinchInwards = ((0, Lt.l)(this, Mt), !0), this._activeEntry = null, this._pointerLockConditions = {
+            super(...arguments), this.buttons = (0, tN.m)(this, rN, [0, 1, 2]), this.angularSensibilityX = ((0, tN.m)(this, dN), (0, tN.m)(this, LN, 1e3)), this.angularSensibilityY = ((0, tN.m)(this, BN), (0, tN.m)(this, jN, 1e3)), this.pinchPrecision = ((0, tN.m)(this, TN), (0, tN.m)(this, hN, 12)), this.pinchDeltaPercentage = ((0, tN.m)(this, RN), (0, tN.m)(this, XN, 0)), this.useNaturalPinchZoom = ((0, tN.m)(this, YN), (0, tN.m)(this, gN, !1)), this.panningSensibility = ((0, tN.m)(this, JN), (0, tN.m)(this, wN, 1e3)), this.pinchInwards = ((0, tN.m)(this, ZN), !0), this._activeEntry = null, this._pointerLockConditions = {
               button: 0,
               modifiers: {}
             }, this._pointerModifiers = {
@@ -601,203 +601,203 @@ export const modules = {
           getClassName() {
             return "ArcRotateCameraPointersInput"
           }
-          _computeMultiTouchPanning(tt, pt) {
-            if (tt && pt) {
-              const ht = pt.x - tt.x,
-                Lt = pt.y - tt.y,
-                Rt = this.camera.movement.input.getEntry("pointer", "pan"),
-                At = Rt?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-              0 !== At && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -ht * At, this.camera.movement.panAccumulatedPixels.y += Lt * At)
+          _computeMultiTouchPanning(NN, nN) {
+            if (NN && nN) {
+              const eN = nN.x - NN.x,
+                tN = nN.y - NN.y,
+                ON = this.camera.movement.input.getEntry("pointer", "pan"),
+                VN = ON?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+              0 !== VN && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -eN * VN, this.camera.movement.panAccumulatedPixels.y += tN * VN)
             }
           }
-          _computePinchZoom(pt, ht) {
-            const Lt = this.camera.radius || tt.MinimumRadiusForPinch;
-            if (this.useNaturalPinchZoom) this.camera.radius = Lt * Math.sqrt(pt) / Math.sqrt(ht);
+          _computePinchZoom(nN, eN) {
+            const tN = this.camera.radius || NN.MinimumRadiusForPinch;
+            if (this.useNaturalPinchZoom) this.camera.radius = tN * Math.sqrt(nN) / Math.sqrt(eN);
             else if (this.pinchDeltaPercentage) {
-              const tt = .001 * (ht - pt) * Lt * this.pinchDeltaPercentage;
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += tt
+              const NN = .001 * (eN - nN) * tN * this.pinchDeltaPercentage;
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += NN
             } else {
-              const tt = (ht - pt) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += tt
+              const NN = (eN - nN) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += NN
             }
           }
-          onTouch(tt, pt, ht) {
-            const Lt = this._activeEntry ?? (this.camera.Vr().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
-            if (Lt)
-              if ("pan" === Lt.interaction) {
-                const tt = Lt.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-                0 !== tt && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -pt * tt, this.camera.movement.panAccumulatedPixels.y += ht * tt)
-              } else if ("rotate" === Lt.interaction) {
-              const tt = Lt.wtt ?? Lt.sensitivity ?? 1 / this.angularSensibilityX,
-                Rt = Lt.xtt ?? Lt.sensitivity ?? 1 / this.angularSensibilityY;
-              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -pt * tt, this.camera.movement.rotationAccumulatedPixels.y += -ht * Rt
+          onTouch(NN, nN, eN) {
+            const tN = this._activeEntry ?? (this.camera.zB().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
+            if (tN)
+              if ("pan" === tN.interaction) {
+                const NN = tN.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+                0 !== NN && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -nN * NN, this.camera.movement.panAccumulatedPixels.y += eN * NN)
+              } else if ("rotate" === tN.interaction) {
+              const NN = tN.kNN ?? tN.sensitivity ?? 1 / this.angularSensibilityX,
+                ON = tN.UNN ?? tN.sensitivity ?? 1 / this.angularSensibilityY;
+              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -nN * NN, this.camera.movement.rotationAccumulatedPixels.y += -eN * ON
             }
           }
           onDoubleTap() {
             this.camera.useInputToRestoreState && this.camera.restoreState()
           }
-          onMultiTouch(tt, pt, ht, Lt, Rt, At) {
-            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(Lt) - Math.sqrt(ht)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(tt, pt, ht, Lt, Rt, At)
+          onMultiTouch(NN, nN, eN, tN, ON, VN) {
+            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(tN) - Math.sqrt(eN)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(NN, nN, eN, tN, ON, VN)
           }
-          onButtonDown(tt) {
-            this._pointerConditions.button = tt.button, this._pointerModifiers.ctrl = tt.ctrlKey, this._pointerModifiers.alt = tt.altKey, this._pointerModifiers.shift = tt.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(tt)
+          onButtonDown(NN) {
+            this._pointerConditions.button = NN.button, this._pointerModifiers.ctrl = NN.ctrlKey, this._pointerModifiers.alt = NN.altKey, this._pointerModifiers.shift = NN.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(NN)
           }
-          onButtonUp(tt) {
-            this._activeEntry = null, super.onButtonUp(tt)
+          onButtonUp(NN) {
+            this._activeEntry = null, super.onButtonUp(NN)
           }
           onLostFocus() {
             this._activeEntry = null, super.onLostFocus()
           }
         }, (() => {
-          const Bt = "function" === typeof Symbol && Symbol.metadata ? Object.create(kt[Symbol.metadata] ?? null) : void 0;
-          pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], At = [(0, Rt.I)()], bt = [(0, Rt.I)()], Ut = [(0, Rt.I)()], Gt = [(0, Rt.I)()], et = [(0, Rt.I)()], (0, Lt.h)(null, null, pt, {
+          const iN = "function" === typeof Symbol && Symbol.metadata ? Object.create(fN[Symbol.metadata] ?? null) : void 0;
+          nN = [(0, ON.A)()], eN = [(0, ON.A)()], VN = [(0, ON.A)()], uN = [(0, ON.A)()], KN = [(0, ON.A)()], HN = [(0, ON.A)()], FN = [(0, ON.A)()], (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: tt => "buttons" in tt,
-              get: tt => tt.buttons,
-              set: (tt, pt) => {
-                tt.buttons = pt
+              has: NN => "buttons" in NN,
+              get: NN => NN.buttons,
+              set: (NN, nN) => {
+                NN.buttons = nN
               }
             },
-            metadata: Bt
-          }, mt, Tt), (0, Lt.h)(null, null, ht, {
+            metadata: iN
+          }, rN, dN), (0, tN.i)(null, null, eN, {
             kind: "field",
             name: "angularSensibilityX",
             static: !1,
             private: !1,
             access: {
-              has: tt => "angularSensibilityX" in tt,
-              get: tt => tt.angularSensibilityX,
-              set: (tt, pt) => {
-                tt.angularSensibilityX = pt
+              has: NN => "angularSensibilityX" in NN,
+              get: NN => NN.angularSensibilityX,
+              set: (NN, nN) => {
+                NN.angularSensibilityX = nN
               }
             },
-            metadata: Bt
-          }, Ot, rt), (0, Lt.h)(null, null, At, {
+            metadata: iN
+          }, LN, BN), (0, tN.i)(null, null, VN, {
             kind: "field",
             name: "angularSensibilityY",
             static: !1,
             private: !1,
             access: {
-              has: tt => "angularSensibilityY" in tt,
-              get: tt => tt.angularSensibilityY,
-              set: (tt, pt) => {
-                tt.angularSensibilityY = pt
+              has: NN => "angularSensibilityY" in NN,
+              get: NN => NN.angularSensibilityY,
+              set: (NN, nN) => {
+                NN.angularSensibilityY = nN
               }
             },
-            metadata: Bt
-          }, ft, Kt), (0, Lt.h)(null, null, bt, {
+            metadata: iN
+          }, jN, TN), (0, tN.i)(null, null, uN, {
             kind: "field",
             name: "pinchPrecision",
             static: !1,
             private: !1,
             access: {
-              has: tt => "pinchPrecision" in tt,
-              get: tt => tt.pinchPrecision,
-              set: (tt, pt) => {
-                tt.pinchPrecision = pt
+              has: NN => "pinchPrecision" in NN,
+              get: NN => NN.pinchPrecision,
+              set: (NN, nN) => {
+                NN.pinchPrecision = nN
               }
             },
-            metadata: Bt
-          }, it, qt), (0, Lt.h)(null, null, Ut, {
+            metadata: iN
+          }, hN, RN), (0, tN.i)(null, null, KN, {
             kind: "field",
             name: "pinchDeltaPercentage",
             static: !1,
             private: !1,
             access: {
-              has: tt => "pinchDeltaPercentage" in tt,
-              get: tt => tt.pinchDeltaPercentage,
-              set: (tt, pt) => {
-                tt.pinchDeltaPercentage = pt
+              has: NN => "pinchDeltaPercentage" in NN,
+              get: NN => NN.pinchDeltaPercentage,
+              set: (NN, nN) => {
+                NN.pinchDeltaPercentage = nN
               }
             },
-            metadata: Bt
-          }, ot, It), (0, Lt.h)(null, null, Gt, {
+            metadata: iN
+          }, XN, YN), (0, tN.i)(null, null, HN, {
             kind: "field",
             name: "useNaturalPinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: tt => "useNaturalPinchZoom" in tt,
-              get: tt => tt.useNaturalPinchZoom,
-              set: (tt, pt) => {
-                tt.useNaturalPinchZoom = pt
+              has: NN => "useNaturalPinchZoom" in NN,
+              get: NN => NN.useNaturalPinchZoom,
+              set: (NN, nN) => {
+                NN.useNaturalPinchZoom = nN
               }
             },
-            metadata: Bt
-          }, Qt, Yt), (0, Lt.h)(null, null, et, {
+            metadata: iN
+          }, gN, JN), (0, tN.i)(null, null, FN, {
             kind: "field",
             name: "panningSensibility",
             static: !1,
             private: !1,
             access: {
-              has: tt => "panningSensibility" in tt,
-              get: tt => tt.panningSensibility,
-              set: (tt, pt) => {
-                tt.panningSensibility = pt
+              has: NN => "panningSensibility" in NN,
+              get: NN => NN.panningSensibility,
+              set: (NN, nN) => {
+                NN.panningSensibility = nN
               }
             },
-            metadata: Bt
-          }, Dt, Mt), Bt && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: iN
+          }, wN, ZN), iN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Bt
+            value: iN
           })
-        })(), tt.MinimumRadiusForPinch = .001, tt
+        })(), NN.MinimumRadiusForPinch = .001, NN
       })();
-    It.e.ArcRotateCameraPointersInput = Dt;
-    var Mt = ht(45017);
-    let Ct = (() => {
-      var tt;
-      let pt, ht, At, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft = [],
-        Kt = [],
-        it = [],
-        qt = [],
-        ot = [],
-        It = [],
-        Yt = [],
-        Bt = [],
-        Dt = [],
-        Ct = [],
-        jt = [],
-        lt = [],
-        Xt = [],
-        st = [],
-        dt = [],
-        Wt = [],
-        ut = [],
-        Pt = [],
-        gt = [],
-        Ft = [],
-        nt = [];
-      return tt = class {
+    YN.c.ArcRotateCameraPointersInput = wN;
+    var ZN = eN(44952);
+    let bN = (() => {
+      var NN;
+      let nN, eN, VN, KN, HN, FN, fN, rN, dN, LN, BN, jN = [],
+        TN = [],
+        hN = [],
+        RN = [],
+        XN = [],
+        YN = [],
+        JN = [],
+        iN = [],
+        wN = [],
+        bN = [],
+        GN = [],
+        sN = [],
+        cN = [],
+        oN = [],
+        yN = [],
+        CN = [],
+        MN = [],
+        DN = [],
+        pN = [],
+        vN = [],
+        IN = [];
+      return NN = class {
         constructor() {
-          this.camera = (0, Lt.l)(this, ft), this.keysUp = (0, Lt.l)(this, Kt, [38]), this.keysDown = ((0, Lt.l)(this, it), (0, Lt.l)(this, qt, [40])), this.keysLeft = ((0, Lt.l)(this, ot), (0, Lt.l)(this, It, [37])), this.keysRight = ((0, Lt.l)(this, Yt), (0, Lt.l)(this, Bt, [39])), this.keysReset = ((0, Lt.l)(this, Dt), (0, Lt.l)(this, Ct, [220])), this.keysZoomIn = ((0, Lt.l)(this, jt), (0, Lt.l)(this, lt, [187, 107])), this.keysZoomOut = ((0, Lt.l)(this, Xt), (0, Lt.l)(this, st, [189, 109])), this.panningSensibility = ((0, Lt.l)(this, dt), (0, Lt.l)(this, Wt, 50)), this.zoomingSensibility = ((0, Lt.l)(this, ut), (0, Lt.l)(this, Pt, 25)), this.angularSpeed = ((0, Lt.l)(this, gt), (0, Lt.l)(this, Ft, .01)), this._useAltToZoom = ((0, Lt.l)(this, nt), !0), this._keys = new Array, this._keyboardModifiers = {
+          this.camera = (0, tN.m)(this, jN), this.keysUp = (0, tN.m)(this, TN, [38]), this.keysDown = ((0, tN.m)(this, hN), (0, tN.m)(this, RN, [40])), this.keysLeft = ((0, tN.m)(this, XN), (0, tN.m)(this, YN, [37])), this.keysRight = ((0, tN.m)(this, JN), (0, tN.m)(this, iN, [39])), this.keysReset = ((0, tN.m)(this, wN), (0, tN.m)(this, bN, [220])), this.keysZoomIn = ((0, tN.m)(this, GN), (0, tN.m)(this, sN, [187, 107])), this.keysZoomOut = ((0, tN.m)(this, cN), (0, tN.m)(this, oN, [189, 109])), this.panningSensibility = ((0, tN.m)(this, yN), (0, tN.m)(this, CN, 50)), this.zoomingSensibility = ((0, tN.m)(this, MN), (0, tN.m)(this, DN, 25)), this.angularSpeed = ((0, tN.m)(this, pN), (0, tN.m)(this, vN, .01)), this._useAltToZoom = ((0, tN.m)(this, IN), !0), this._keys = new Array, this._keyboardModifiers = {
             ctrl: !1,
             alt: !1
           }, this._keyboardConditions = {
             modifiers: this._keyboardModifiers
-          }, this._rotateDirection = new bt.p, this._panDirection = new bt.p
+          }, this._rotateDirection = new uN.p, this._panDirection = new uN.p
         }
         get useAltToZoom() {
           return this._useAltToZoom
         }
-        set useAltToZoom(tt) {
-          this._useAltToZoom = tt, this._applyUseAltToZoomToInputMap()
+        set useAltToZoom(NN) {
+          this._useAltToZoom = NN, this._applyUseAltToZoomToInputMap()
         }
         _applyUseAltToZoomToInputMap() {
           if (!this.camera?.movement) return;
-          const tt = this.camera.movement.input,
-            pt = tt.getEntry("keyboard", "zoom", {
+          const NN = this.camera.movement.input,
+            nN = NN.getEntry("keyboard", "zoom", {
               modifiers: {
                 alt: !0
               }
             });
-          !this._useAltToZoom && pt ? tt.inputMap.splice(tt.inputMap.indexOf(pt), 1) : this._useAltToZoom && !pt && tt.addEntry({
+          !this._useAltToZoom && nN ? NN.inputMap.splice(NN.inputMap.indexOf(nN), 1) : this._useAltToZoom && !nN && NN.addEntry({
             source: "keyboard",
             modifiers: {
               alt: !0
@@ -805,19 +805,19 @@ export const modules = {
             interaction: "zoom"
           })
         }
-        attachControl(tt) {
-          tt = Qt.j.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.bJ(), this._engine = this._scene.Vr(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(NN) {
+          NN = gN.l.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.UW(), this._engine = this._scene.zB(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((pt => {
-            const ht = pt.event;
-            if (!ht.metaKey)
-              if (pt.type === Mt.d.KEYDOWN) {
-                if (this._ctrlPressed = ht.ctrlKey, this._altPressed = ht.altKey, -1 !== this.keysUp.indexOf(ht.keyCode) || -1 !== this.keysDown.indexOf(ht.keyCode) || -1 !== this.keysLeft.indexOf(ht.keyCode) || -1 !== this.keysRight.indexOf(ht.keyCode) || -1 !== this.keysReset.indexOf(ht.keyCode) || -1 !== this.keysZoomIn.indexOf(ht.keyCode) || -1 !== this.keysZoomOut.indexOf(ht.keyCode)) {
-                  -1 === this._keys.indexOf(ht.keyCode) && this._keys.push(ht.keyCode), ht.preventDefault && (tt || ht.preventDefault())
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((nN => {
+            const eN = nN.event;
+            if (!eN.metaKey)
+              if (nN.type === ZN.e.KEYDOWN) {
+                if (this._ctrlPressed = eN.ctrlKey, this._altPressed = eN.altKey, -1 !== this.keysUp.indexOf(eN.keyCode) || -1 !== this.keysDown.indexOf(eN.keyCode) || -1 !== this.keysLeft.indexOf(eN.keyCode) || -1 !== this.keysRight.indexOf(eN.keyCode) || -1 !== this.keysReset.indexOf(eN.keyCode) || -1 !== this.keysZoomIn.indexOf(eN.keyCode) || -1 !== this.keysZoomOut.indexOf(eN.keyCode)) {
+                  -1 === this._keys.indexOf(eN.keyCode) && this._keys.push(eN.keyCode), eN.preventDefault && (NN || eN.preventDefault())
                 }
-              } else if (-1 !== this.keysUp.indexOf(ht.keyCode) || -1 !== this.keysDown.indexOf(ht.keyCode) || -1 !== this.keysLeft.indexOf(ht.keyCode) || -1 !== this.keysRight.indexOf(ht.keyCode) || -1 !== this.keysReset.indexOf(ht.keyCode) || -1 !== this.keysZoomIn.indexOf(ht.keyCode) || -1 !== this.keysZoomOut.indexOf(ht.keyCode)) {
-              const pt = this._keys.indexOf(ht.keyCode);
-              pt >= 0 && this._keys.splice(pt, 1), ht.preventDefault && (tt || ht.preventDefault())
+              } else if (-1 !== this.keysUp.indexOf(eN.keyCode) || -1 !== this.keysDown.indexOf(eN.keyCode) || -1 !== this.keysLeft.indexOf(eN.keyCode) || -1 !== this.keysRight.indexOf(eN.keyCode) || -1 !== this.keysReset.indexOf(eN.keyCode) || -1 !== this.keysZoomIn.indexOf(eN.keyCode) || -1 !== this.keysZoomOut.indexOf(eN.keyCode)) {
+              const nN = this._keys.indexOf(eN.keyCode);
+              nN >= 0 && this._keys.splice(nN, 1), eN.preventDefault && (NN || eN.preventDefault())
             }
           })))
         }
@@ -826,25 +826,25 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const tt = this.camera,
-              pt = tt.movement.input;
+            const NN = this.camera,
+              nN = NN.movement.input;
             this._keyboardModifiers.ctrl = this._ctrlPressed, this._keyboardModifiers.alt = this._altPressed;
-            const ht = this._rotateDirection.set(0, 0),
-              Lt = this._panDirection.set(0, 0);
-            let Rt = 0,
-              At = 0;
-            for (let bt = 0; bt < this._keys.length; bt++) {
-              const Ut = this._keys[bt];
-              if (this._keyboardConditions.key = Ut, -1 === this.keysReset.indexOf(Ut)) {
-                const tt = pt.resolveInteraction("keyboard", this._keyboardConditions);
-                if (tt)
-                  if ("pan" === tt.interaction) At = Math.max(At, tt.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(Ut) ? Lt.x -= 1 : -1 !== this.keysRight.indexOf(Ut) ? Lt.x += 1 : -1 !== this.keysUp.indexOf(Ut) ? Lt.y += 1 : -1 !== this.keysDown.indexOf(Ut) && (Lt.y -= 1);
-                  else if ("zoom" === tt.interaction) {
-                  const ht = tt.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(Ut) || -1 !== this.keysZoomIn.indexOf(Ut) ? pt.handlers.zoom(ht) : -1 === this.keysDown.indexOf(Ut) && -1 === this.keysZoomOut.indexOf(Ut) || pt.handlers.zoom(-ht)
-                } else "rotate" === tt.interaction && (Rt = Math.max(Rt, tt.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(Ut) ? ht.x -= 1 : -1 !== this.keysRight.indexOf(Ut) ? ht.x += 1 : -1 !== this.keysUp.indexOf(Ut) ? ht.y -= 1 : -1 !== this.keysDown.indexOf(Ut) && (ht.y += 1))
-              } - 1 !== this.keysReset.indexOf(Ut) && tt.useInputToRestoreState && tt.restoreState()
+            const eN = this._rotateDirection.set(0, 0),
+              tN = this._panDirection.set(0, 0);
+            let ON = 0,
+              VN = 0;
+            for (let uN = 0; uN < this._keys.length; uN++) {
+              const KN = this._keys[uN];
+              if (this._keyboardConditions.key = KN, -1 === this.keysReset.indexOf(KN)) {
+                const NN = nN.resolveInteraction("keyboard", this._keyboardConditions);
+                if (NN)
+                  if ("pan" === NN.interaction) VN = Math.max(VN, NN.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(KN) ? tN.x -= 1 : -1 !== this.keysRight.indexOf(KN) ? tN.x += 1 : -1 !== this.keysUp.indexOf(KN) ? tN.y += 1 : -1 !== this.keysDown.indexOf(KN) && (tN.y -= 1);
+                  else if ("zoom" === NN.interaction) {
+                  const eN = NN.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(KN) || -1 !== this.keysZoomIn.indexOf(KN) ? nN.handlers.zoom(eN) : -1 === this.keysDown.indexOf(KN) && -1 === this.keysZoomOut.indexOf(KN) || nN.handlers.zoom(-eN)
+                } else "rotate" === NN.interaction && (ON = Math.max(ON, NN.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(KN) ? eN.x -= 1 : -1 !== this.keysRight.indexOf(KN) ? eN.x += 1 : -1 !== this.keysUp.indexOf(KN) ? eN.y -= 1 : -1 !== this.keysDown.indexOf(KN) && (eN.y += 1))
+              } - 1 !== this.keysReset.indexOf(KN) && NN.useInputToRestoreState && NN.restoreState()
             }
-            0 === ht.x && 0 === ht.y || (ht.normalize().scaleInPlace(Rt), pt.handlers.rotate(ht.x, ht.y)), 0 === Lt.x && 0 === Lt.y || (Lt.normalize().scaleInPlace(At), pt.handlers.pan(Lt.x, Lt.y))
+            0 === eN.x && 0 === eN.y || (eN.normalize().scaleInPlace(ON), nN.handlers.rotate(eN.x, eN.y)), 0 === tN.x && 0 === tN.y || (tN.normalize().scaleInPlace(VN), nN.handlers.pan(tN.x, tN.y))
           }
         }
         getClassName() {
@@ -854,208 +854,208 @@ export const modules = {
           return "keyboard"
         }
       }, (() => {
-        const bt = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], At = [(0, Rt.I)()], Ut = [(0, Rt.I)()], Gt = [(0, Rt.I)()], et = [(0, Rt.I)()], kt = [(0, Rt.I)()], mt = [(0, Rt.I)()], Tt = [(0, Rt.I)()], Ot = [(0, Rt.I)()], rt = [(0, Rt.I)()], (0, Lt.h)(tt, null, rt, {
+        const uN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        nN = [(0, ON.A)()], eN = [(0, ON.A)()], VN = [(0, ON.A)()], KN = [(0, ON.A)()], HN = [(0, ON.A)()], FN = [(0, ON.A)()], fN = [(0, ON.A)()], rN = [(0, ON.A)()], dN = [(0, ON.A)()], LN = [(0, ON.A)()], BN = [(0, ON.A)()], (0, tN.i)(NN, null, BN, {
           kind: "getter",
           name: "useAltToZoom",
           static: !1,
           private: !1,
           access: {
-            has: tt => "useAltToZoom" in tt,
-            get: tt => tt.useAltToZoom
+            has: NN => "useAltToZoom" in NN,
+            get: NN => NN.useAltToZoom
           },
-          metadata: bt
-        }, null, ft), (0, Lt.h)(null, null, pt, {
+          metadata: uN
+        }, null, jN), (0, tN.i)(null, null, nN, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysUp" in tt,
-            get: tt => tt.keysUp,
-            set: (tt, pt) => {
-              tt.keysUp = pt
+            has: NN => "keysUp" in NN,
+            get: NN => NN.keysUp,
+            set: (NN, nN) => {
+              NN.keysUp = nN
             }
           },
-          metadata: bt
-        }, Kt, it), (0, Lt.h)(null, null, ht, {
+          metadata: uN
+        }, TN, hN), (0, tN.i)(null, null, eN, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysDown" in tt,
-            get: tt => tt.keysDown,
-            set: (tt, pt) => {
-              tt.keysDown = pt
+            has: NN => "keysDown" in NN,
+            get: NN => NN.keysDown,
+            set: (NN, nN) => {
+              NN.keysDown = nN
             }
           },
-          metadata: bt
-        }, qt, ot), (0, Lt.h)(null, null, At, {
+          metadata: uN
+        }, RN, XN), (0, tN.i)(null, null, VN, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysLeft" in tt,
-            get: tt => tt.keysLeft,
-            set: (tt, pt) => {
-              tt.keysLeft = pt
+            has: NN => "keysLeft" in NN,
+            get: NN => NN.keysLeft,
+            set: (NN, nN) => {
+              NN.keysLeft = nN
             }
           },
-          metadata: bt
-        }, It, Yt), (0, Lt.h)(null, null, Ut, {
+          metadata: uN
+        }, YN, JN), (0, tN.i)(null, null, KN, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysRight" in tt,
-            get: tt => tt.keysRight,
-            set: (tt, pt) => {
-              tt.keysRight = pt
+            has: NN => "keysRight" in NN,
+            get: NN => NN.keysRight,
+            set: (NN, nN) => {
+              NN.keysRight = nN
             }
           },
-          metadata: bt
-        }, Bt, Dt), (0, Lt.h)(null, null, Gt, {
+          metadata: uN
+        }, iN, wN), (0, tN.i)(null, null, HN, {
           kind: "field",
           name: "keysReset",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysReset" in tt,
-            get: tt => tt.keysReset,
-            set: (tt, pt) => {
-              tt.keysReset = pt
+            has: NN => "keysReset" in NN,
+            get: NN => NN.keysReset,
+            set: (NN, nN) => {
+              NN.keysReset = nN
             }
           },
-          metadata: bt
-        }, Ct, jt), (0, Lt.h)(null, null, et, {
+          metadata: uN
+        }, bN, GN), (0, tN.i)(null, null, FN, {
           kind: "field",
           name: "keysZoomIn",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysZoomIn" in tt,
-            get: tt => tt.keysZoomIn,
-            set: (tt, pt) => {
-              tt.keysZoomIn = pt
+            has: NN => "keysZoomIn" in NN,
+            get: NN => NN.keysZoomIn,
+            set: (NN, nN) => {
+              NN.keysZoomIn = nN
             }
           },
-          metadata: bt
-        }, lt, Xt), (0, Lt.h)(null, null, kt, {
+          metadata: uN
+        }, sN, cN), (0, tN.i)(null, null, fN, {
           kind: "field",
           name: "keysZoomOut",
           static: !1,
           private: !1,
           access: {
-            has: tt => "keysZoomOut" in tt,
-            get: tt => tt.keysZoomOut,
-            set: (tt, pt) => {
-              tt.keysZoomOut = pt
+            has: NN => "keysZoomOut" in NN,
+            get: NN => NN.keysZoomOut,
+            set: (NN, nN) => {
+              NN.keysZoomOut = nN
             }
           },
-          metadata: bt
-        }, st, dt), (0, Lt.h)(null, null, mt, {
+          metadata: uN
+        }, oN, yN), (0, tN.i)(null, null, rN, {
           kind: "field",
           name: "panningSensibility",
           static: !1,
           private: !1,
           access: {
-            has: tt => "panningSensibility" in tt,
-            get: tt => tt.panningSensibility,
-            set: (tt, pt) => {
-              tt.panningSensibility = pt
+            has: NN => "panningSensibility" in NN,
+            get: NN => NN.panningSensibility,
+            set: (NN, nN) => {
+              NN.panningSensibility = nN
             }
           },
-          metadata: bt
-        }, Wt, ut), (0, Lt.h)(null, null, Tt, {
+          metadata: uN
+        }, CN, MN), (0, tN.i)(null, null, dN, {
           kind: "field",
           name: "zoomingSensibility",
           static: !1,
           private: !1,
           access: {
-            has: tt => "zoomingSensibility" in tt,
-            get: tt => tt.zoomingSensibility,
-            set: (tt, pt) => {
-              tt.zoomingSensibility = pt
+            has: NN => "zoomingSensibility" in NN,
+            get: NN => NN.zoomingSensibility,
+            set: (NN, nN) => {
+              NN.zoomingSensibility = nN
             }
           },
-          metadata: bt
-        }, Pt, gt), (0, Lt.h)(null, null, Ot, {
+          metadata: uN
+        }, DN, pN), (0, tN.i)(null, null, LN, {
           kind: "field",
           name: "angularSpeed",
           static: !1,
           private: !1,
           access: {
-            has: tt => "angularSpeed" in tt,
-            get: tt => tt.angularSpeed,
-            set: (tt, pt) => {
-              tt.angularSpeed = pt
+            has: NN => "angularSpeed" in NN,
+            get: NN => NN.angularSpeed,
+            set: (NN, nN) => {
+              NN.angularSpeed = nN
             }
           },
-          metadata: bt
-        }, Ft, nt), bt && Object.defineProperty(tt, Symbol.metadata, {
+          metadata: uN
+        }, vN, IN), uN && Object.defineProperty(NN, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: bt
+          value: uN
         })
-      })(), tt
+      })(), NN
     })();
-    It.e.ArcRotateCameraKeyboardMoveInput = Ct;
-    var jt = ht(41957),
-      lt = ht(45023);
-    let Xt = (() => {
-      var tt;
-      let pt, ht, At, Gt = [],
-        et = [],
-        mt = [],
-        Ot = [],
-        rt = [],
-        ft = [];
-      return tt = class {
+    YN.c.ArcRotateCameraKeyboardMoveInput = bN;
+    var GN = eN(41965),
+      sN = eN(44959);
+    let cN = (() => {
+      var NN;
+      let nN, eN, VN, HN = [],
+        FN = [],
+        rN = [],
+        LN = [],
+        BN = [],
+        jN = [];
+      return NN = class {
         constructor() {
-          this.wheelPrecision = (0, Lt.l)(this, Gt, 3), this.zoomToMouseLocation = ((0, Lt.l)(this, et), (0, Lt.l)(this, mt, !1)), this.wheelDeltaPercentage = ((0, Lt.l)(this, Ot), (0, Lt.l)(this, rt, 0)), this.customComputeDeltaFromMouseWheel = ((0, Lt.l)(this, ft), null), this._viewOffset = new bt.s(0, 0, 0), this._globalOffset = new bt.s(0, 0, 0), this._inertialPanning = bt.s.Zero(), this._zoomToMouseRadiusOffset = 0
+          this.wheelPrecision = (0, tN.m)(this, HN, 3), this.zoomToMouseLocation = ((0, tN.m)(this, FN), (0, tN.m)(this, rN, !1)), this.wheelDeltaPercentage = ((0, tN.m)(this, LN), (0, tN.m)(this, BN, 0)), this.customComputeDeltaFromMouseWheel = ((0, tN.m)(this, jN), null), this._viewOffset = new uN.q(0, 0, 0), this._globalOffset = new uN.q(0, 0, 0), this._inertialPanning = uN.q.Zero(), this._zoomToMouseRadiusOffset = 0
         }
-        _computeDeltaFromMouseWheelLegacyEvent(tt, pt) {
-          let ht;
-          const Lt = .01 * tt * this.wheelDeltaPercentage * pt;
-          return ht = tt > 0 ? Lt / (1 + this.wheelDeltaPercentage) : Lt * (1 + this.wheelDeltaPercentage), ht
+        _computeDeltaFromMouseWheelLegacyEvent(NN, nN) {
+          let eN;
+          const tN = .01 * NN * this.wheelDeltaPercentage * nN;
+          return eN = NN > 0 ? tN / (1 + this.wheelDeltaPercentage) : tN * (1 + this.wheelDeltaPercentage), eN
         }
-        attachControl(tt) {
-          tt = Qt.j.BackCompatCameraNoPreventDefault(arguments), this._wheel = pt => {
-            if (pt.type !== kt.b.POINTERWHEEL) return;
-            const ht = pt.event;
-            let Lt;
-            const Rt = ht.deltaMode === lt.c.DOM_DELTA_LINE ? 40 : 1,
-              At = -ht.deltaY * Rt;
-            if (this.customComputeDeltaFromMouseWheel) Lt = this.customComputeDeltaFromMouseWheel(At, this, ht);
+        attachControl(NN) {
+          NN = gN.l.BackCompatCameraNoPreventDefault(arguments), this._wheel = nN => {
+            if (nN.type !== fN.c.POINTERWHEEL) return;
+            const eN = nN.event;
+            let tN;
+            const ON = eN.deltaMode === sN.b.DOM_DELTA_LINE ? 40 : 1,
+              VN = -eN.deltaY * ON;
+            if (this.customComputeDeltaFromMouseWheel) tN = this.customComputeDeltaFromMouseWheel(VN, this, eN);
             else if (this.wheelDeltaPercentage) {
-              if (Lt = this._computeDeltaFromMouseWheelLegacyEvent(At, this.camera.radius), Lt > 0) {
-                const tt = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
-                let pt = this.camera.radius,
-                  ht = tt + Lt;
-                for (let Lt = 0; Lt < 20 && !(pt <= ht) && !(Math.abs(ht * this.camera.inertia) < .001); Lt++) pt -= ht, ht *= this.camera.inertia;
-                pt = (0, Ut.Clamp)(pt, 0, Number.MAX_VALUE), Lt = this._computeDeltaFromMouseWheelLegacyEvent(At, pt)
+              if (tN = this._computeDeltaFromMouseWheelLegacyEvent(VN, this.camera.radius), tN > 0) {
+                const NN = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
+                let nN = this.camera.radius,
+                  eN = NN + tN;
+                for (let tN = 0; tN < 20 && !(nN <= eN) && !(Math.abs(eN * this.camera.inertia) < .001); tN++) nN -= eN, eN *= this.camera.inertia;
+                nN = (0, KN.Clamp)(nN, 0, Number.MAX_VALUE), tN = this._computeDeltaFromMouseWheelLegacyEvent(VN, nN)
               }
             } else {
-              const tt = this.camera.movement.input.getEntry("wheel", "zoom");
-              Lt = At * (tt?.sensitivity ?? 1 / (40 * this.wheelPrecision))
+              const NN = this.camera.movement.input.getEntry("wheel", "zoom");
+              tN = VN * (NN?.sensitivity ?? 1 / (40 * this.wheelPrecision))
             }
-            Lt && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(Lt)) : this.camera.movement.zoomAccumulatedPixels += Lt), ht.preventDefault && (tt || ht.preventDefault())
-          }, this._observer = this.camera.bJ()._inputManager._addCameraPointerObserver(this._wheel, kt.b.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.Eht(0)
+            tN && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(tN)) : this.camera.movement.zoomAccumulatedPixels += tN), eN.preventDefault && (NN || eN.preventDefault())
+          }, this._observer = this.camera.UW()._inputManager._addCameraPointerObserver(this._wheel, fN.c.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.QeN(0)
         }
         detachControl() {
-          this._observer && (this.camera.bJ()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
+          this._observer && (this.camera.UW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
         }
         checkInputs() {
           if (!this.zoomToMouseLocation) return;
-          const tt = this.camera;
-          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(tt.inertialAlphaOffset) + Math.abs(tt.inertialBetaOffset) + Math.abs(tt.inertialRadiusOffset)) {
-            this._updateHitPlane(), tt.target.addInPlace(this._inertialPanning), tt.radius -= this._zoomToMouseRadiusOffset;
-            const pt = tt.movement.getFrameIndependentDecay(tt.inertia);
-            this._inertialPanning.scaleInPlace(pt), this._zoomToMouseRadiusOffset *= pt, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < Tt.d && (this._zoomToMouseRadiusOffset = 0)
+          const NN = this.camera;
+          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(NN.inertialAlphaOffset) + Math.abs(NN.inertialBetaOffset) + Math.abs(NN.inertialRadiusOffset)) {
+            this._updateHitPlane(), NN.target.addInPlace(this._inertialPanning), NN.radius -= this._zoomToMouseRadiusOffset;
+            const nN = NN.movement.getFrameIndependentDecay(NN.inertia);
+            this._inertialPanning.scaleInPlace(nN), this._zoomToMouseRadiusOffset *= nN, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < dN.e && (this._zoomToMouseRadiusOffset = 0)
           }
         }
         getClassName() {
@@ -1065,117 +1065,117 @@ export const modules = {
           return "mousewheel"
         }
         _updateHitPlane() {
-          const tt = this.camera,
-            pt = tt.target.subtract(tt.position);
-          this._hitPlane = jt.d.FromPositionAndNormal(tt.target, pt)
+          const NN = this.camera,
+            nN = NN.target.subtract(NN.position);
+          this._hitPlane = GN.e.FromPositionAndNormal(NN.target, nN)
         }
         _getPosition() {
-          const tt = this.camera,
-            pt = tt.bJ(),
-            ht = pt.createPickingRay(pt.pointerX, pt.pointerY, bt.c.Identity(), tt, !1);
-          0 === tt.targetScreenOffset.x && 0 === tt.targetScreenOffset.y || (this._viewOffset.set(tt.targetScreenOffset.x, tt.targetScreenOffset.y, 0), tt.getViewMatrix().invertToRef(tt._cameraTransformMatrix), this._globalOffset = bt.s.TransformNormal(this._viewOffset, tt._cameraTransformMatrix), ht.origin.addInPlace(this._globalOffset));
-          let Lt = 0;
-          return this._hitPlane && (Lt = ht.intersectsPlane(this._hitPlane) ?? 0), ht.origin.addInPlace(ht.direction.scaleInPlace(Lt))
+          const NN = this.camera,
+            nN = NN.UW(),
+            eN = nN.createPickingRay(nN.pointerX, nN.pointerY, uN.d.Identity(), NN, !1);
+          0 === NN.targetScreenOffset.x && 0 === NN.targetScreenOffset.y || (this._viewOffset.set(NN.targetScreenOffset.x, NN.targetScreenOffset.y, 0), NN.getViewMatrix().invertToRef(NN._cameraTransformMatrix), this._globalOffset = uN.q.TransformNormal(this._viewOffset, NN._cameraTransformMatrix), eN.origin.addInPlace(this._globalOffset));
+          let tN = 0;
+          return this._hitPlane && (tN = eN.intersectsPlane(this._hitPlane) ?? 0), eN.origin.addInPlace(eN.direction.scaleInPlace(tN))
         }
-        _zoomToMouse(tt) {
-          const pt = this.camera,
-            ht = 1 - pt.inertia,
-            Lt = pt.movement.getFrameIndependentInputScale(pt.inertia);
-          if (pt.lowerRadiusLimit) {
-            const Rt = pt.lowerRadiusLimit ?? 0;
-            pt.radius - (this._zoomToMouseRadiusOffset + tt * Lt) / ht < Rt && (tt = ((pt.radius - Rt) * ht - this._zoomToMouseRadiusOffset) / Lt)
+        _zoomToMouse(NN) {
+          const nN = this.camera,
+            eN = 1 - nN.inertia,
+            tN = nN.movement.getFrameIndependentInputScale(nN.inertia);
+          if (nN.lowerRadiusLimit) {
+            const ON = nN.lowerRadiusLimit ?? 0;
+            nN.radius - (this._zoomToMouseRadiusOffset + NN * tN) / eN < ON && (NN = ((nN.radius - ON) * eN - this._zoomToMouseRadiusOffset) / tN)
           }
-          if (pt.upperRadiusLimit) {
-            const Rt = pt.upperRadiusLimit ?? 0;
-            pt.radius - (this._zoomToMouseRadiusOffset + tt * Lt) / ht > Rt && (tt = ((pt.radius - Rt) * ht - this._zoomToMouseRadiusOffset) / Lt)
+          if (nN.upperRadiusLimit) {
+            const ON = nN.upperRadiusLimit ?? 0;
+            nN.radius - (this._zoomToMouseRadiusOffset + NN * tN) / eN > ON && (NN = ((nN.radius - ON) * eN - this._zoomToMouseRadiusOffset) / tN)
           }
-          const Rt = tt / ht / pt.radius,
-            At = this._getPosition(),
-            Ut = bt.n.ar[6];
-          At.subtractToRef(pt.target, Ut), Ut.scaleInPlace(Rt), Ut.scaleInPlace(ht), Ut.scaleInPlace(Lt), this._inertialPanning.addInPlace(Ut), this._zoomToMouseRadiusOffset += tt * Lt
+          const ON = NN / eN / nN.radius,
+            VN = this._getPosition(),
+            KN = uN.m.AB[6];
+          VN.subtractToRef(nN.target, KN), KN.scaleInPlace(ON), KN.scaleInPlace(eN), KN.scaleInPlace(tN), this._inertialPanning.addInPlace(KN), this._zoomToMouseRadiusOffset += NN * tN
         }
-        _zeroIfClose(tt) {
-          Math.abs(tt.x) < Tt.d && (tt.x = 0), Math.abs(tt.y) < Tt.d && (tt.y = 0), Math.abs(tt.z) < Tt.d && (tt.z = 0)
+        _zeroIfClose(NN) {
+          Math.abs(NN.x) < dN.e && (NN.x = 0), Math.abs(NN.y) < dN.e && (NN.y = 0), Math.abs(NN.z) < dN.e && (NN.z = 0)
         }
       }, (() => {
-        const bt = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], At = [(0, Rt.I)()], (0, Lt.h)(null, null, pt, {
+        const uN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        nN = [(0, ON.A)()], eN = [(0, ON.A)()], VN = [(0, ON.A)()], (0, tN.i)(null, null, nN, {
           kind: "field",
           name: "wheelPrecision",
           static: !1,
           private: !1,
           access: {
-            has: tt => "wheelPrecision" in tt,
-            get: tt => tt.wheelPrecision,
-            set: (tt, pt) => {
-              tt.wheelPrecision = pt
+            has: NN => "wheelPrecision" in NN,
+            get: NN => NN.wheelPrecision,
+            set: (NN, nN) => {
+              NN.wheelPrecision = nN
             }
           },
-          metadata: bt
-        }, Gt, et), (0, Lt.h)(null, null, ht, {
+          metadata: uN
+        }, HN, FN), (0, tN.i)(null, null, eN, {
           kind: "field",
           name: "zoomToMouseLocation",
           static: !1,
           private: !1,
           access: {
-            has: tt => "zoomToMouseLocation" in tt,
-            get: tt => tt.zoomToMouseLocation,
-            set: (tt, pt) => {
-              tt.zoomToMouseLocation = pt
+            has: NN => "zoomToMouseLocation" in NN,
+            get: NN => NN.zoomToMouseLocation,
+            set: (NN, nN) => {
+              NN.zoomToMouseLocation = nN
             }
           },
-          metadata: bt
-        }, mt, Ot), (0, Lt.h)(null, null, At, {
+          metadata: uN
+        }, rN, LN), (0, tN.i)(null, null, VN, {
           kind: "field",
           name: "wheelDeltaPercentage",
           static: !1,
           private: !1,
           access: {
-            has: tt => "wheelDeltaPercentage" in tt,
-            get: tt => tt.wheelDeltaPercentage,
-            set: (tt, pt) => {
-              tt.wheelDeltaPercentage = pt
+            has: NN => "wheelDeltaPercentage" in NN,
+            get: NN => NN.wheelDeltaPercentage,
+            set: (NN, nN) => {
+              NN.wheelDeltaPercentage = nN
             }
           },
-          metadata: bt
-        }, rt, ft), bt && Object.defineProperty(tt, Symbol.metadata, {
+          metadata: uN
+        }, BN, jN), uN && Object.defineProperty(NN, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: bt
+          value: uN
         })
-      })(), tt
+      })(), NN
     })();
-    It.e.ArcRotateCameraMouseWheelInput = Xt;
-    var st, dt, Wt = ht(44716);
-    class ut extends It.g {
-      constructor(tt) {
-        super(tt)
+    YN.c.ArcRotateCameraMouseWheelInput = cN;
+    var oN, yN, CN = eN(44658);
+    class MN extends YN.f {
+      constructor(NN) {
+        super(NN)
       }
       addMouseWheel() {
-        return this.add(new Xt), this
+        return this.add(new cN), this
       }
       addPointers() {
-        return this.add(new Dt), this
+        return this.add(new wN), this
       }
       addKeyboard() {
-        return this.add(new Ct), this
+        return this.add(new bN), this
       }
-    }(st = ut.prototype).addVRDeviceOrientation ?? (st.addVRDeviceOrientation = (0, Wt.j)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (dt = ut.prototype).addGamepad ?? (dt.addGamepad = (0, Wt.j)("ArcRotateCameraInputsManager", "addGamepad"));
-    var Pt = ht(41278),
-      gt = ht(45057),
-      Ft = ht(45063);
-    class nt extends gt.e {
-      constructor(tt, pt, ht) {
-        super(tt, pt, ht), this.input = new Ft.e({
-          pan: (tt, pt) => {
-            this.panAccumulatedPixels.x += tt, this.panAccumulatedPixels.y += pt
+    }(oN = MN.prototype).addVRDeviceOrientation ?? (oN.addVRDeviceOrientation = (0, CN.i)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (yN = MN.prototype).addGamepad ?? (yN.addGamepad = (0, CN.i)("ArcRotateCameraInputsManager", "addGamepad"));
+    var DN = eN(41304),
+      pN = eN(45008),
+      vN = eN(45014);
+    class IN extends pN.b {
+      constructor(NN, nN, eN) {
+        super(NN, nN, eN), this.input = new vN.e({
+          pan: (NN, nN) => {
+            this.panAccumulatedPixels.x += NN, this.panAccumulatedPixels.y += nN
           },
-          rotate: (tt, pt) => {
-            this.rotationAccumulatedPixels.x += tt, this.rotationAccumulatedPixels.y += pt
+          rotate: (NN, nN) => {
+            this.rotationAccumulatedPixels.x += NN, this.rotationAccumulatedPixels.y += nN
           },
-          zoom: tt => {
-            this.zoomAccumulatedPixels += tt
+          zoom: NN => {
+            this.zoomAccumulatedPixels += NN
           }
         }, (() => this._createDefaultInputMap()))
       }
@@ -1221,71 +1221,71 @@ export const modules = {
       }
     }
 
-    function vt(tt, pt) {
-      return isNaN(tt) ? pt : tt
+    function SN(NN, nN) {
+      return isNaN(NN) ? nN : NN
     }
-    let Zt = (() => {
-        var tt;
-        let pt, ht, Gt, kt, mt, rt, ft, It, Yt, Bt, Dt, Mt, Ct, jt, lt, Xt, st, dt, Wt, Pt, gt, Ft, Zt, yt, Nt, wt, xt, Ht, Vt = ot.i,
-          ct = [],
-          zt = [],
-          Et = [],
-          St = [],
-          Jt = [],
-          tp = [],
-          pp = [],
-          hp = [],
-          Lp = [],
-          Rp = [],
-          Ap = [],
-          bp = [],
-          Up = [],
-          Gp = [],
-          ep = [],
-          kp = [],
-          mp = [],
-          Tp = [],
-          Op = [],
-          rp = [],
-          fp = [],
-          Kp = [],
-          ip = [],
-          qp = [],
-          op = [],
-          Ip = [],
-          Qp = [],
-          Yp = [],
-          Bp = [],
-          Dp = [],
-          Mp = [],
-          Cp = [],
-          jp = [],
-          lp = [],
-          Xp = [],
-          sp = [],
-          dp = [],
-          Wp = [],
-          Pp = [],
-          gp = [],
-          Fp = [],
-          np = [],
-          vp = [],
-          Zp = [],
-          yp = [],
-          Np = [],
-          wp = [];
-        return tt = class extends Vt {
+    let kN = (() => {
+        var NN;
+        let nN, eN, HN, fN, rN, BN, jN, YN, JN, iN, wN, ZN, bN, GN, sN, cN, oN, yN, CN, DN, pN, vN, kN, UN, QN, lN, xN, aN, PN = XN.f,
+          EN = [],
+          mN = [],
+          WN = [],
+          zN = [],
+          qN = [],
+          AN = [],
+          Nn = [],
+          nn = [],
+          en = [],
+          tn = [],
+          On = [],
+          Vn = [],
+          un = [],
+          Kn = [],
+          Hn = [],
+          Fn = [],
+          fn = [],
+          rn = [],
+          dn = [],
+          Ln = [],
+          Bn = [],
+          jn = [],
+          Tn = [],
+          hn = [],
+          Rn = [],
+          Xn = [],
+          Yn = [],
+          gn = [],
+          Jn = [],
+          wn = [],
+          Zn = [],
+          bn = [],
+          Gn = [],
+          sn = [],
+          cn = [],
+          yn = [],
+          Cn = [],
+          Mn = [],
+          Dn = [],
+          pn = [],
+          vn = [],
+          In = [],
+          Sn = [],
+          kn = [],
+          Un = [],
+          Qn = [],
+          xn = [];
+        return NN = class extends PN {
           get target() {
-            return this.gm
+            return this.Ur
           }
-          set target(tt) {
-            this.setTarget(tt)
+          set target(NN) {
+            this.setTarget(NN)
           }
           get targetHost() {
             return this._targetHost
           }
-          set targetHost(tt) {
-            tt && this.setTarget(tt)
+          set targetHost(NN) {
+            NN && this.setTarget(NN)
           }
           getTarget() {
             return this.target
@@ -1293,185 +1293,185 @@ export const modules = {
           get position() {
             return this._position
           }
-          set position(tt) {
-            this.setPosition(tt)
+          set position(NN) {
+            this.setPosition(NN)
           }
-          set upVector(tt) {
-            this._upToYMatrix || (this._yToUpMatrix = new bt.c, this._upToYMatrix = new bt.c, this._upVector = bt.s.Zero()), tt.normalize(), this._upVector.Jw(tt), this.setMatUp()
+          set upVector(NN) {
+            this._upToYMatrix || (this._yToUpMatrix = new uN.d, this._upToYMatrix = new uN.d, this._upVector = uN.q.Zero()), NN.normalize(), this._upVector.bS(NN), this.setMatUp()
           }
           get upVector() {
             return this._upVector
           }
           setMatUp() {
-            bt.c.RotationAlignToRef(bt.s.UpReadOnly, this._upVector, this._yToUpMatrix), bt.c.RotationAlignToRef(this._upVector, bt.s.UpReadOnly, this._upToYMatrix)
+            uN.d.RotationAlignToRef(uN.q.UpReadOnly, this._upVector, this._yToUpMatrix), uN.d.RotationAlignToRef(this._upVector, uN.q.UpReadOnly, this._upToYMatrix)
           }
           get inertialAlphaOffset() {
             if (0 !== this._inertialAlphaOffset) return this._inertialAlphaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.x) return this.movement.rotationAccumulatedPixels.x;
-            const tt = this.movement.rotationDeltaCurrentFrame.x;
-            return Math.abs(tt) < this._rotationEpsilon ? 0 : tt
+            const NN = this.movement.rotationDeltaCurrentFrame.x;
+            return Math.abs(NN) < this._rotationEpsilon ? 0 : NN
           }
-          set inertialAlphaOffset(tt) {
-            this._inertialAlphaOffset = tt, 0 === tt && this.movement.resetRotationVelocity()
+          set inertialAlphaOffset(NN) {
+            this._inertialAlphaOffset = NN, 0 === NN && this.movement.resetRotationVelocity()
           }
           get inertialBetaOffset() {
             if (0 !== this._inertialBetaOffset) return this._inertialBetaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.y) return this.movement.rotationAccumulatedPixels.y;
-            const tt = this.movement.rotationDeltaCurrentFrame.y;
-            return Math.abs(tt) < this._rotationEpsilon ? 0 : tt
+            const NN = this.movement.rotationDeltaCurrentFrame.y;
+            return Math.abs(NN) < this._rotationEpsilon ? 0 : NN
           }
-          set inertialBetaOffset(tt) {
-            this._inertialBetaOffset = tt, 0 === tt && this.movement.resetRotationVelocity()
+          set inertialBetaOffset(NN) {
+            this._inertialBetaOffset = NN, 0 === NN && this.movement.resetRotationVelocity()
           }
           get inertialRadiusOffset() {
             if (0 !== this._inertialRadiusOffset) return this._inertialRadiusOffset;
             if (0 !== this.movement.zoomAccumulatedPixels) return this.movement.zoomAccumulatedPixels;
-            const tt = this.movement.zoomDeltaCurrentFrame;
-            return Math.abs(tt) < this._rotationEpsilon ? 0 : tt
+            const NN = this.movement.zoomDeltaCurrentFrame;
+            return Math.abs(NN) < this._rotationEpsilon ? 0 : NN
           }
-          set inertialRadiusOffset(tt) {
-            this._inertialRadiusOffset = tt, 0 === tt && this.movement.resetZoomVelocity()
+          set inertialRadiusOffset(NN) {
+            this._inertialRadiusOffset = NN, 0 === NN && this.movement.resetZoomVelocity()
           }
           get panningInertia() {
             return this._panningInertia
           }
-          set panningInertia(tt) {
-            this._panningInertia = tt, this.movement && (this.movement.panInertia = tt)
+          set panningInertia(NN) {
+            this._panningInertia = NN, this.movement && (this.movement.panInertia = NN)
           }
           get inertia() {
             return this._inertia
           }
-          set inertia(tt) {
-            this._inertia = tt, this.movement && (this.movement.rotationInertia = tt, this.movement.zoomInertia = tt)
+          set inertia(NN) {
+            this._inertia = NN, this.movement && (this.movement.rotationInertia = NN, this.movement.zoomInertia = NN)
           }
           get angularSensibilityX() {
-            const tt = this.inputs.attached.pointers;
-            return tt ? tt.angularSensibilityX : 0
+            const NN = this.inputs.attached.pointers;
+            return NN ? NN.angularSensibilityX : 0
           }
-          set angularSensibilityX(tt) {
-            const pt = this.inputs.attached.pointers;
-            pt && (pt.angularSensibilityX = tt)
+          set angularSensibilityX(NN) {
+            const nN = this.inputs.attached.pointers;
+            nN && (nN.angularSensibilityX = NN)
           }
           get angularSensibilityY() {
-            const tt = this.inputs.attached.pointers;
-            return tt ? tt.angularSensibilityY : 0
+            const NN = this.inputs.attached.pointers;
+            return NN ? NN.angularSensibilityY : 0
           }
-          set angularSensibilityY(tt) {
-            const pt = this.inputs.attached.pointers;
-            pt && (pt.angularSensibilityY = tt)
+          set angularSensibilityY(NN) {
+            const nN = this.inputs.attached.pointers;
+            nN && (nN.angularSensibilityY = NN)
           }
           get pinchPrecision() {
-            const tt = this.inputs.attached.pointers;
-            return tt ? tt.pinchPrecision : 0
+            const NN = this.inputs.attached.pointers;
+            return NN ? NN.pinchPrecision : 0
           }
-          set pinchPrecision(tt) {
-            const pt = this.inputs.attached.pointers;
-            pt && (pt.pinchPrecision = tt)
+          set pinchPrecision(NN) {
+            const nN = this.inputs.attached.pointers;
+            nN && (nN.pinchPrecision = NN)
           }
           get pinchDeltaPercentage() {
-            const tt = this.inputs.attached.pointers;
-            return tt ? tt.pinchDeltaPercentage : 0
+            const NN = this.inputs.attached.pointers;
+            return NN ? NN.pinchDeltaPercentage : 0
           }
-          set pinchDeltaPercentage(tt) {
-            const pt = this.inputs.attached.pointers;
-            pt && (pt.pinchDeltaPercentage = tt)
+          set pinchDeltaPercentage(NN) {
+            const nN = this.inputs.attached.pointers;
+            nN && (nN.pinchDeltaPercentage = NN)
           }
           get useNaturalPinchZoom() {
-            const tt = this.inputs.attached.pointers;
-            return !!tt && tt.useNaturalPinchZoom
+            const NN = this.inputs.attached.pointers;
+            return !!NN && NN.useNaturalPinchZoom
           }
-          set useNaturalPinchZoom(tt) {
-            const pt = this.inputs.attached.pointers;
-            pt && (pt.useNaturalPinchZoom = tt)
+          set useNaturalPinchZoom(NN) {
+            const nN = this.inputs.attached.pointers;
+            nN && (nN.useNaturalPinchZoom = NN)
           }
           get panningSensibility() {
-            const tt = this.inputs.attached.pointers;
-            return tt ? tt.panningSensibility : 0
+            const NN = this.inputs.attached.pointers;
+            return NN ? NN.panningSensibility : 0
           }
-          set panningSensibility(tt) {
-            const pt = this.inputs.attached.pointers;
-            pt && (pt.panningSensibility = tt)
+          set panningSensibility(NN) {
+            const nN = this.inputs.attached.pointers;
+            nN && (nN.panningSensibility = NN)
           }
           get keysUp() {
-            const tt = this.inputs.attached.keyboard;
-            return tt ? tt.keysUp : []
+            const NN = this.inputs.attached.keyboard;
+            return NN ? NN.keysUp : []
           }
-          set keysUp(tt) {
-            const pt = this.inputs.attached.keyboard;
-            pt && (pt.keysUp = tt)
+          set keysUp(NN) {
+            const nN = this.inputs.attached.keyboard;
+            nN && (nN.keysUp = NN)
           }
           get keysDown() {
-            const tt = this.inputs.attached.keyboard;
-            return tt ? tt.keysDown : []
+            const NN = this.inputs.attached.keyboard;
+            return NN ? NN.keysDown : []
           }
-          set keysDown(tt) {
-            const pt = this.inputs.attached.keyboard;
-            pt && (pt.keysDown = tt)
+          set keysDown(NN) {
+            const nN = this.inputs.attached.keyboard;
+            nN && (nN.keysDown = NN)
           }
           get keysLeft() {
-            const tt = this.inputs.attached.keyboard;
-            return tt ? tt.keysLeft : []
+            const NN = this.inputs.attached.keyboard;
+            return NN ? NN.keysLeft : []
           }
-          set keysLeft(tt) {
-            const pt = this.inputs.attached.keyboard;
-            pt && (pt.keysLeft = tt)
+          set keysLeft(NN) {
+            const nN = this.inputs.attached.keyboard;
+            nN && (nN.keysLeft = NN)
           }
           get keysRight() {
-            const tt = this.inputs.attached.keyboard;
-            return tt ? tt.keysRight : []
+            const NN = this.inputs.attached.keyboard;
+            return NN ? NN.keysRight : []
           }
-          set keysRight(tt) {
-            const pt = this.inputs.attached.keyboard;
-            pt && (pt.keysRight = tt)
+          set keysRight(NN) {
+            const nN = this.inputs.attached.keyboard;
+            nN && (nN.keysRight = NN)
           }
           get wheelPrecision() {
-            const tt = this.inputs.attached.mousewheel;
-            return tt ? tt.wheelPrecision : 0
+            const NN = this.inputs.attached.mousewheel;
+            return NN ? NN.wheelPrecision : 0
           }
-          set wheelPrecision(tt) {
-            const pt = this.inputs.attached.mousewheel;
-            pt && (pt.wheelPrecision = tt)
+          set wheelPrecision(NN) {
+            const nN = this.inputs.attached.mousewheel;
+            nN && (nN.wheelPrecision = NN)
           }
           get zoomToMouseLocation() {
-            const tt = this.inputs.attached.mousewheel;
-            return !!tt && tt.zoomToMouseLocation
+            const NN = this.inputs.attached.mousewheel;
+            return !!NN && NN.zoomToMouseLocation
           }
-          set zoomToMouseLocation(tt) {
-            const pt = this.inputs.attached.mousewheel;
-            pt && (pt.zoomToMouseLocation = tt)
+          set zoomToMouseLocation(NN) {
+            const nN = this.inputs.attached.mousewheel;
+            nN && (nN.zoomToMouseLocation = NN)
           }
           get wheelDeltaPercentage() {
-            const tt = this.inputs.attached.mousewheel;
-            return tt ? tt.wheelDeltaPercentage : 0
+            const NN = this.inputs.attached.mousewheel;
+            return NN ? NN.wheelDeltaPercentage : 0
           }
-          set wheelDeltaPercentage(tt) {
-            const pt = this.inputs.attached.mousewheel;
-            pt && (pt.wheelDeltaPercentage = tt)
+          set wheelDeltaPercentage(NN) {
+            const nN = this.inputs.attached.mousewheel;
+            nN && (nN.wheelDeltaPercentage = NN)
           }
           get _useCtrlForPanning() {
             return this._useCtrlForPanningInternal
           }
-          set _useCtrlForPanning(tt) {
-            this._useCtrlForPanningInternal = tt;
-            const pt = this.movement.input,
-              ht = pt.getEntry("keyboard", "pan", {
+          set _useCtrlForPanning(NN) {
+            this._useCtrlForPanningInternal = NN;
+            const nN = this.movement.input,
+              eN = nN.getEntry("keyboard", "pan", {
                 modifiers: {
                   ctrl: !0
                 }
               });
-            !tt && ht ? pt.inputMap.splice(pt.inputMap.indexOf(ht), 1) : tt && !ht && pt.addEntry({
+            !NN && eN ? nN.inputMap.splice(nN.inputMap.indexOf(eN), 1) : NN && !eN && nN.addEntry({
               source: "keyboard",
               modifiers: {
                 ctrl: !0
               },
               interaction: "pan"
             });
-            const Lt = pt.getEntry("pointer", "pan", {
+            const tN = nN.getEntry("pointer", "pan", {
               modifiers: {
                 ctrl: !0
               }
             });
-            !tt && Lt ? pt.inputMap.splice(pt.inputMap.indexOf(Lt), 1) : tt && !Lt && pt.addEntry({
+            !NN && tN ? nN.inputMap.splice(nN.inputMap.indexOf(tN), 1) : NN && !tN && nN.addEntry({
               source: "pointer",
               button: 0,
               modifiers: {
@@ -1483,12 +1483,12 @@ export const modules = {
           get _panningMouseButton() {
             return this._panningMouseButtonInternal
           }
-          set _panningMouseButton(tt) {
-            this._panningMouseButtonInternal = tt;
-            const pt = this.movement.input.getEntry("pointer", "pan", {
+          set _panningMouseButton(NN) {
+            this._panningMouseButtonInternal = NN;
+            const nN = this.movement.input.getEntry("pointer", "pan", {
               modifiers: {}
             });
-            pt && (pt.button = tt)
+            nN && (nN.button = NN)
           }
           get isInterpolating() {
             return this._isInterpolating
@@ -1499,8 +1499,8 @@ export const modules = {
           get useBouncingBehavior() {
             return null != this._bouncingBehavior
           }
-          set useBouncingBehavior(tt) {
-            tt !== this.useBouncingBehavior && (tt ? (this._bouncingBehavior = new Kt, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
+          set useBouncingBehavior(NN) {
+            NN !== this.useBouncingBehavior && (NN ? (this._bouncingBehavior = new TN, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
           }
           get framingBehavior() {
             return this._framingBehavior
@@ -1508,8 +1508,8 @@ export const modules = {
           get useFramingBehavior() {
             return null != this._framingBehavior
           }
-          set useFramingBehavior(tt) {
-            tt !== this.useFramingBehavior && (tt ? (this._framingBehavior = new it, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
+          set useFramingBehavior(NN) {
+            NN !== this.useFramingBehavior && (NN ? (this._framingBehavior = new hN, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
           }
           get autoRotationBehavior() {
             return this._autoRotationBehavior
@@ -1517,136 +1517,136 @@ export const modules = {
           get useAutoRotationBehavior() {
             return null != this._autoRotationBehavior
           }
-          set useAutoRotationBehavior(tt) {
-            tt !== this.useAutoRotationBehavior && (tt ? (this._autoRotationBehavior = new Ot, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
+          set useAutoRotationBehavior(NN) {
+            NN !== this.useAutoRotationBehavior && (NN ? (this._autoRotationBehavior = new LN, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
           }
-          constructor(tt, pt, ht, Rt, Ut, Gt) {
-            var et;
-            let kt = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-            super(tt, bt.s.Zero(), Gt, kt), et = this, this.alpha = ((0, Lt.l)(this, ct), (0, Lt.l)(this, zt, void 0)), this.beta = ((0, Lt.l)(this, Et), (0, Lt.l)(this, St, void 0)), this.radius = ((0, Lt.l)(this, Jt), (0, Lt.l)(this, tp, void 0)), this.overrideCloneAlphaBetaRadius = ((0, Lt.l)(this, pp), (0, Lt.l)(this, hp, void 0)), this.gm = ((0, Lt.l)(this, Lp), (0, Lt.l)(this, Rp, void 0)), this._targetHost = ((0, Lt.l)(this, Ap), (0, Lt.l)(this, bp, void 0)), this._upToYMatrix = (0, Lt.l)(this, Up), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, Lt.l)(this, Gp, null), this.upperAlphaLimit = ((0, Lt.l)(this, ep), (0, Lt.l)(this, kp, null)), this.lowerBetaLimit = ((0, Lt.l)(this, mp), (0, Lt.l)(this, Tp, .01)), this.upperBetaLimit = ((0, Lt.l)(this, Op), (0, Lt.l)(this, rp, Math.PI - .01)), this.lowerRadiusLimit = ((0, Lt.l)(this, fp), (0, Lt.l)(this, Kp, null)), this.upperRadiusLimit = ((0, Lt.l)(this, ip), (0, Lt.l)(this, qp, null)), this.lowerTargetYLimit = ((0, Lt.l)(this, op), (0, Lt.l)(this, Ip, -1 / 0)), this.inertialPanningX = ((0, Lt.l)(this, Qp), (0, Lt.l)(this, Yp, 0)), this.inertialPanningY = ((0, Lt.l)(this, Bp), (0, Lt.l)(this, Dp, 0)), this.pinchToPanMaxDistance = ((0, Lt.l)(this, Mp), (0, Lt.l)(this, Cp, 20)), this.panningDistanceLimit = ((0, Lt.l)(this, jp), (0, Lt.l)(this, lp, null)), this.panningOriginTarget = ((0, Lt.l)(this, Xp), (0, Lt.l)(this, sp, bt.s.Zero())), this._panningInertia = ((0, Lt.l)(this, dp), .9), this._inertia = .9, this.zoomOnFactor = (0, Lt.l)(this, Wp, 1), this.targetScreenOffset = ((0, Lt.l)(this, Pp), (0, Lt.l)(this, gp, bt.p.Zero())), this.allowUpsideDown = ((0, Lt.l)(this, Fp), (0, Lt.l)(this, np, !0)), this.useInputToRestoreState = ((0, Lt.l)(this, vp), (0, Lt.l)(this, Zp, !0)), this.restoreStateInterpolationFactor = ((0, Lt.l)(this, yp), (0, Lt.l)(this, Np, 0)), this._currentInterpolationFactor = ((0, Lt.l)(this, wp), 0), this._viewMatrix = new bt.c, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new bt.s(1, 1, 0), this._transformedDirection = new bt.s, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new At.c, this.checkCollisions = !1, this.collisionRadius = new bt.s(.5, .5, .5), this._previousPosition = bt.s.Zero(), this._collisionVelocity = bt.s.Zero(), this._newPosition = bt.s.Zero(), this._computationVector = bt.s.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new bt.s(NaN, NaN, NaN), this._goalTargetScreenOffset = new bt.p(NaN, NaN), this._onCollisionPositionChange = function(tt, pt) {
-              let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              ht ? (et.setPosition(pt), et.NT && et.NT(ht)) : et._previousPosition.Jw(et._position);
-              const Lt = Math.cos(et.alpha),
-                Rt = Math.sin(et.alpha),
-                At = Math.cos(et.beta);
-              let bt = Math.sin(et.beta);
-              0 === bt && (bt = 1e-4);
-              const Ut = et._getTargetPosition();
-              et._computationVector.MLt(et.radius * Lt * bt, et.radius * At, et.radius * Rt * bt), Ut.addToRef(et._computationVector, et._newPosition), et._position.Jw(et._newPosition);
-              let Gt = et.upVector;
-              et.allowUpsideDown && et.beta < 0 && (Gt = Gt.clone(), Gt = Gt.Of()), et._computeViewMatrix(et._position, Ut, Gt), et._viewMatrix.addAtIndex(12, et.targetScreenOffset.x), et._viewMatrix.addAtIndex(13, et.targetScreenOffset.y), et._collisionTriggered = !1
-            }, this.gm = bt.s.Zero(), Ut && this.setTarget(Ut), this.alpha = pt, this.beta = ht, this.radius = Rt, this.getViewMatrix(), this.inputs = new ut(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new nt(this.bJ(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
+          constructor(NN, nN, eN, ON, KN, HN) {
+            var FN;
+            let fN = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+            super(NN, uN.q.Zero(), HN, fN), FN = this, this.alpha = ((0, tN.m)(this, EN), (0, tN.m)(this, mN, void 0)), this.beta = ((0, tN.m)(this, WN), (0, tN.m)(this, zN, void 0)), this.radius = ((0, tN.m)(this, qN), (0, tN.m)(this, AN, void 0)), this.overrideCloneAlphaBetaRadius = ((0, tN.m)(this, Nn), (0, tN.m)(this, nn, void 0)), this.Ur = ((0, tN.m)(this, en), (0, tN.m)(this, tn, void 0)), this._targetHost = ((0, tN.m)(this, On), (0, tN.m)(this, Vn, void 0)), this._upToYMatrix = (0, tN.m)(this, un), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, tN.m)(this, Kn, null), this.upperAlphaLimit = ((0, tN.m)(this, Hn), (0, tN.m)(this, Fn, null)), this.lowerBetaLimit = ((0, tN.m)(this, fn), (0, tN.m)(this, rn, .01)), this.upperBetaLimit = ((0, tN.m)(this, dn), (0, tN.m)(this, Ln, Math.PI - .01)), this.lowerRadiusLimit = ((0, tN.m)(this, Bn), (0, tN.m)(this, jn, null)), this.upperRadiusLimit = ((0, tN.m)(this, Tn), (0, tN.m)(this, hn, null)), this.lowerTargetYLimit = ((0, tN.m)(this, Rn), (0, tN.m)(this, Xn, -1 / 0)), this.inertialPanningX = ((0, tN.m)(this, Yn), (0, tN.m)(this, gn, 0)), this.inertialPanningY = ((0, tN.m)(this, Jn), (0, tN.m)(this, wn, 0)), this.pinchToPanMaxDistance = ((0, tN.m)(this, Zn), (0, tN.m)(this, bn, 20)), this.panningDistanceLimit = ((0, tN.m)(this, Gn), (0, tN.m)(this, sn, null)), this.panningOriginTarget = ((0, tN.m)(this, cn), (0, tN.m)(this, yn, uN.q.Zero())), this._panningInertia = ((0, tN.m)(this, Cn), .9), this._inertia = .9, this.zoomOnFactor = (0, tN.m)(this, Mn, 1), this.targetScreenOffset = ((0, tN.m)(this, Dn), (0, tN.m)(this, pn, uN.p.Zero())), this.allowUpsideDown = ((0, tN.m)(this, vn), (0, tN.m)(this, In, !0)), this.useInputToRestoreState = ((0, tN.m)(this, Sn), (0, tN.m)(this, kn, !0)), this.restoreStateInterpolationFactor = ((0, tN.m)(this, Un), (0, tN.m)(this, Qn, 0)), this._currentInterpolationFactor = ((0, tN.m)(this, xn), 0), this._viewMatrix = new uN.d, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new uN.q(1, 1, 0), this._transformedDirection = new uN.q, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new VN.c, this.checkCollisions = !1, this.collisionRadius = new uN.q(.5, .5, .5), this._previousPosition = uN.q.Zero(), this._collisionVelocity = uN.q.Zero(), this._newPosition = uN.q.Zero(), this._computationVector = uN.q.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new uN.q(NaN, NaN, NaN), this._goalTargetScreenOffset = new uN.p(NaN, NaN), this._onCollisionPositionChange = function(NN, nN) {
+              let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              eN ? (FN.setPosition(nN), FN.Wd && FN.Wd(eN)) : FN._previousPosition.bS(FN._position);
+              const tN = Math.cos(FN.alpha),
+                ON = Math.sin(FN.alpha),
+                VN = Math.cos(FN.beta);
+              let uN = Math.sin(FN.beta);
+              0 === uN && (uN = 1e-4);
+              const KN = FN._getTargetPosition();
+              FN._computationVector.RtN(FN.radius * tN * uN, FN.radius * VN, FN.radius * ON * uN), KN.addToRef(FN._computationVector, FN._newPosition), FN._position.bS(FN._newPosition);
+              let HN = FN.upVector;
+              FN.allowUpsideDown && FN.beta < 0 && (HN = HN.clone(), HN = HN.TT()), FN._computeViewMatrix(FN._position, KN, HN), FN._viewMatrix.addAtIndex(12, FN.targetScreenOffset.x), FN._viewMatrix.addAtIndex(13, FN.targetScreenOffset.y), FN._collisionTriggered = !1
+            }, this.Ur = uN.q.Zero(), KN && this.setTarget(KN), this.alpha = nN, this.beta = eN, this.radius = ON, this.getViewMatrix(), this.inputs = new MN(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new IN(this.UW(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
           }
           _initCache() {
-            super._initCache(), this._cache.gm = new bt.s(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = bt.p.Zero()
+            super._initCache(), this._cache.Ur = new uN.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = uN.p.Zero()
           }
-          _updateCache(tt) {
-            tt || super._updateCache(), this._cache.gm.Jw(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.Jw(this.targetScreenOffset)
+          _updateCache(NN) {
+            NN || super._updateCache(), this._cache.Ur.bS(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.bS(this.targetScreenOffset)
           }
           _getTargetPosition() {
             if (this._targetHost && this._targetHost.getAbsolutePosition) {
-              const tt = this._targetHost.getAbsolutePosition();
-              this._targetBoundingCenter ? tt.addToRef(this._targetBoundingCenter, this.gm) : this.gm.Jw(tt)
+              const NN = this._targetHost.getAbsolutePosition();
+              this._targetBoundingCenter ? NN.addToRef(this._targetBoundingCenter, this.Ur) : this.Ur.bS(NN)
             }
-            const tt = this._getLockedTargetPosition();
-            return tt || this.gm
+            const NN = this._getLockedTargetPosition();
+            return NN || this.Ur
           }
           storeState() {
             return this._storedAlpha = this.alpha, this._storedBeta = this.beta, this._storedRadius = this.radius, this._storedTarget = this._getTargetPosition().clone(), this._storedTargetScreenOffset = this.targetScreenOffset.clone(), super.storeState()
           }
           _restoreStateValues() {
-            return this.hasStateStored() && this.restoreStateInterpolationFactor > Tt.d && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
+            return this.hasStateStored() && this.restoreStateInterpolationFactor > dN.e && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
           }
           stopInterpolation() {
             this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget.set(NaN, NaN, NaN), this._goalTargetScreenOffset.set(NaN, NaN)
           }
           interpolateTo() {
-            let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
-              pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
-              ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
-              Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
-              Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
-              At = arguments.length > 5 ? arguments[5] : void 0;
-            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != At ? this._currentInterpolationFactor = At : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = vt(tt, this._goalAlpha), this._goalBeta = vt(pt, this._goalBeta), this._goalRadius = vt(ht, this._goalRadius), this._goalTarget.set(vt(Lt.x, this._goalTarget.x), vt(Lt.y, this._goalTarget.y), vt(Lt.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(vt(Rt.x, this._goalTargetScreenOffset.x), vt(Rt.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, Ut.Clamp)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, Ut.Clamp)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, Ut.Clamp)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, Ut.Clamp)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
+            let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
+              nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
+              eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
+              tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
+              ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
+              VN = arguments.length > 5 ? arguments[5] : void 0;
+            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != VN ? this._currentInterpolationFactor = VN : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = SN(NN, this._goalAlpha), this._goalBeta = SN(nN, this._goalBeta), this._goalRadius = SN(eN, this._goalRadius), this._goalTarget.set(SN(tN.x, this._goalTarget.x), SN(tN.y, this._goalTarget.y), SN(tN.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(SN(ON.x, this._goalTargetScreenOffset.x), SN(ON.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, KN.Clamp)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, KN.Clamp)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, KN.Clamp)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, KN.Clamp)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
           }
           _isSynchronizedViewMatrix() {
-            return !!super._isSynchronizedViewMatrix() && (this._cache.gm.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
+            return !!super._isSynchronizedViewMatrix() && (this._cache.Ur.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
           }
-          attachControl(tt, pt) {
-            let ht = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-              Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
-            const Rt = arguments;
-            pt = Qt.j.BackCompatCameraNoPreventDefault(Rt), this._useCtrlForPanning = ht, this._panningMouseButton = Lt, "boolean" === typeof Rt[0] && (Rt.length > 1 && (this._useCtrlForPanning = Rt[1]), Rt.length > 2 && (this._panningMouseButton = Rt[2])), this.inputs.attachElement(pt), this._reset = () => {
+          attachControl(NN, nN) {
+            let eN = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+              tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
+            const ON = arguments;
+            nN = gN.l.BackCompatCameraNoPreventDefault(ON), this._useCtrlForPanning = eN, this._panningMouseButton = tN, "boolean" === typeof ON[0] && (ON.length > 1 && (this._useCtrlForPanning = ON[1]), ON.length > 2 && (this._panningMouseButton = ON[2])), this.inputs.attachElement(nN), this._reset = () => {
               this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0
             }
           }
           detachControl() {
             this.inputs.detachElement(), this._reset && this._reset()
           }
-          _applyRotationAndZoomDelta(tt, pt, ht) {
-            const Lt = this.invertRotation ? -1 : 1;
-            let Rt = tt * this._calculateHandednessMultiplier();
-            this.beta < 0 && (Rt *= -1), this.alpha += Rt * Lt, this.beta += pt * Lt, this.radius -= ht
+          _applyRotationAndZoomDelta(NN, nN, eN) {
+            const tN = this.invertRotation ? -1 : 1;
+            let ON = NN * this._calculateHandednessMultiplier();
+            this.beta < 0 && (ON *= -1), this.alpha += ON * tN, this.beta += nN * tN, this.radius -= eN
           }
-          _applyPanDelta(tt, pt) {
-            const ht = bt.n.ar[0].MLt(tt, pt, pt);
-            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), ht.multiplyInPlace(this.panningAxis), bt.s.TransformNormalToRef(ht, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
-              const tt = this.upVector,
-                pt = bt.s.CrossToRef(this._transformedDirection, tt, this._transformedDirection);
-              bt.s.CrossToRef(tt, pt, this._transformedDirection)
+          _applyPanDelta(NN, nN) {
+            const eN = uN.m.AB[0].RtN(NN, nN, nN);
+            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), eN.multiplyInPlace(this.panningAxis), uN.q.TransformNormalToRef(eN, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
+              const NN = this.upVector,
+                nN = uN.q.CrossToRef(this._transformedDirection, NN, this._transformedDirection);
+              uN.q.CrossToRef(NN, nN, this._transformedDirection)
             } else this.panningAxis.y || (this._transformedDirection.y = 0);
             if (!this._targetHost)
               if (null !== this.panningDistanceLimit) {
-                this._transformedDirection.addInPlace(this.gm);
-                bt.s.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.gm.Jw(this._transformedDirection)
+                this._transformedDirection.addInPlace(this.Ur);
+                uN.q.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.Ur.bS(this._transformedDirection)
               } else {
                 if (this.parent) {
-                  const tt = bt.n.Matrix[0];
-                  this.parent.getWorldMatrix().getRotationMatrixToRef(tt), tt.transposeToRef(tt), bt.s.TransformCoordinatesToRef(this._transformedDirection, tt, this._transformedDirection)
+                  const NN = uN.m.Matrix[0];
+                  this.parent.getWorldMatrix().getRotationMatrixToRef(NN), NN.transposeToRef(NN), uN.q.TransformCoordinatesToRef(this._transformedDirection, NN, this._transformedDirection)
                 }
-                this.gm.addInPlace(this._transformedDirection)
+                this.Ur.addInPlace(this._transformedDirection)
               }
           }
           _checkInputs() {
             if (this._collisionTriggered) return;
             this.inputs.checkInputs();
-            let tt = !1;
+            let NN = !1;
             this.movement.computeCurrentFrameDeltas();
-            const pt = this.movement.rotationDeltaCurrentFrame,
-              ht = this.movement.zoomDeltaCurrentFrame,
-              Lt = this.movement.panDeltaCurrentFrame;
-            if (0 === pt.x && 0 === pt.y && 0 === ht && 0 === Lt.x && 0 === Lt.y || (tt = !0, 0 === pt.x && 0 === pt.y && 0 === ht || this._applyRotationAndZoomDelta(pt.x, pt.y, ht), 0 === Lt.x && 0 === Lt.y || this._applyPanDelta(Lt.x, Lt.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), tt = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
+            const nN = this.movement.rotationDeltaCurrentFrame,
+              eN = this.movement.zoomDeltaCurrentFrame,
+              tN = this.movement.panDeltaCurrentFrame;
+            if (0 === nN.x && 0 === nN.y && 0 === eN && 0 === tN.x && 0 === tN.y || (NN = !0, 0 === nN.x && 0 === nN.y && 0 === eN || this._applyRotationAndZoomDelta(nN.x, nN.y, eN), 0 === tN.x && 0 === tN.y || this._applyPanDelta(tN.x, tN.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), NN = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
               this._applyPanDelta(this.inertialPanningX, this.inertialPanningY), this.inertialPanningX *= this.panningInertia, this.inertialPanningY *= this.panningInertia;
-              const pt = this._panningEpsilon;
-              Math.abs(this.inertialPanningX) < pt && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < pt && (this.inertialPanningY = 0), tt = !0
+              const nN = this._panningEpsilon;
+              Math.abs(this.inertialPanningX) < nN && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < nN && (this.inertialPanningY = 0), NN = !0
             }
-            if (tt) this.stopInterpolation();
+            if (NN) this.stopInterpolation();
             else if (this._isInterpolating) {
-              let tt = !1;
-              const pt = this._scene.Vr().getDeltaTime() / 1e3,
-                ht = 1 - Math.pow(2, -pt / this._currentInterpolationFactor),
-                Lt = vt(this._goalRadius, this.radius);
+              let NN = !1;
+              const nN = this._scene.zB().getDeltaTime() / 1e3,
+                eN = 1 - Math.pow(2, -nN / this._currentInterpolationFactor),
+                tN = SN(this._goalRadius, this.radius);
               if (!isNaN(this._goalTarget.x) || !isNaN(this._goalTarget.y) || !isNaN(this._goalTarget.z)) {
-                const pt = bt.n.ar[0].set(vt(this._goalTarget.x, this.gm.x), vt(this._goalTarget.y, this.gm.y), vt(this._goalTarget.z, this.gm.z));
-                bt.s.LerpToRef(this.target, pt, ht, this.gm), 10 * bt.s.Distance(this.target, pt) / Lt < Tt.d ? (this._goalTarget.set(NaN, NaN, NaN), this.target.Jw(pt), this.setTarget(this.target, !1, !0, !0)) : tt = !0
+                const nN = uN.m.AB[0].set(SN(this._goalTarget.x, this.Ur.x), SN(this._goalTarget.y, this.Ur.y), SN(this._goalTarget.z, this.Ur.z));
+                uN.q.LerpToRef(this.target, nN, eN, this.Ur), 10 * uN.q.Distance(this.target, nN) / tN < dN.e ? (this._goalTarget.set(NaN, NaN, NaN), this.target.bS(nN), this.setTarget(this.target, !1, !0, !0)) : NN = !0
               }
               if (!isNaN(this._goalAlpha) || !isNaN(this._goalBeta)) {
-                const pt = bt.g.RotationAlphaBetaGammaToRef(vt(this._goalAlpha, this.alpha), vt(this._goalBeta, this.beta), 0, bt.n.Quaternion[0]),
-                  Lt = bt.g.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, bt.n.Quaternion[1]),
-                  Rt = bt.g.SlerpToRef(Lt, pt, ht, bt.n.Quaternion[2]);
-                Rt.normalize();
-                const At = Rt.toAlphaBetaGammaToRef(bt.n.ar[0]);
-                if (this.alpha = At.x, this.beta = At.y, Rt.isApprox(pt, Tt.d / 5)) {
+                const nN = uN.f.RotationAlphaBetaGammaToRef(SN(this._goalAlpha, this.alpha), SN(this._goalBeta, this.beta), 0, uN.m.Quaternion[0]),
+                  tN = uN.f.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, uN.m.Quaternion[1]),
+                  ON = uN.f.SlerpToRef(tN, nN, eN, uN.m.Quaternion[2]);
+                ON.normalize();
+                const VN = ON.toAlphaBetaGammaToRef(uN.m.AB[0]);
+                if (this.alpha = VN.x, this.beta = VN.y, ON.isApprox(nN, dN.e / 5)) {
                   this._goalAlpha = NaN, this._goalBeta = NaN;
-                  const tt = pt.toAlphaBetaGammaToRef(bt.n.ar[0]);
-                  this.alpha = tt.x, this.beta = tt.y
-                } else tt = !0
+                  const NN = nN.toAlphaBetaGammaToRef(uN.m.AB[0]);
+                  this.alpha = NN.x, this.beta = NN.y
+                } else NN = !0
               }
-              if (isNaN(this._goalRadius) || (this.radius += (Lt - this.radius) * ht, Math.abs(Lt / this.radius - 1) < Tt.d ? (this._goalRadius = NaN, this.radius = Lt) : tt = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
-                const pt = bt.n.Vector2[0].set(vt(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), vt(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
-                bt.p.LerpToRef(this.targetScreenOffset, pt, ht, this.targetScreenOffset), bt.p.Distance(this.targetScreenOffset, pt) < Tt.d ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.Jw(pt)) : tt = !0
+              if (isNaN(this._goalRadius) || (this.radius += (tN - this.radius) * eN, Math.abs(tN / this.radius - 1) < dN.e ? (this._goalRadius = NaN, this.radius = tN) : NN = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
+                const nN = uN.m.Vector2[0].set(SN(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), SN(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
+                uN.p.LerpToRef(this.targetScreenOffset, nN, eN, this.targetScreenOffset), uN.p.Distance(this.targetScreenOffset, nN) < dN.e ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.bS(nN)) : NN = !0
               }
-              this._isInterpolating = tt
+              this._isInterpolating = NN
             }
             this._checkLimits(), super._checkInputs()
           }
@@ -1654,117 +1654,117 @@ export const modules = {
             null === this.lowerBetaLimit || void 0 === this.lowerBetaLimit ? this.allowUpsideDown && this.beta > Math.PI && (this.beta = this.beta - 2 * Math.PI) : this.beta < this.lowerBetaLimit && (this.beta = this.lowerBetaLimit), null === this.upperBetaLimit || void 0 === this.upperBetaLimit ? this.allowUpsideDown && this.beta < -Math.PI && (this.beta = this.beta + 2 * Math.PI) : this.beta > this.upperBetaLimit && (this.beta = this.upperBetaLimit), null !== this.lowerAlphaLimit && this.alpha < this.lowerAlphaLimit && (this.alpha = this.lowerAlphaLimit), null !== this.upperAlphaLimit && this.alpha > this.upperAlphaLimit && (this.alpha = this.upperAlphaLimit), null !== this.lowerRadiusLimit && this.radius < this.lowerRadiusLimit && (this.radius = this.lowerRadiusLimit, this.inertialRadiusOffset = 0), null !== this.upperRadiusLimit && this.radius > this.upperRadiusLimit && (this.radius = this.upperRadiusLimit, this.inertialRadiusOffset = 0), this.target.y = Math.max(this.target.y, this.lowerTargetYLimit)
           }
           rebuildAnglesAndRadius() {
-            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || bt.s.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
-            const tt = this.alpha;
-            var pt, ht;
-            this.alpha = function(tt) {
-              let pt = Math.PI / 2;
-              return 0 === tt.x && 0 === tt.z || (pt = Math.acos(tt.x / Math.sqrt(Math.pow(tt.x, 2) + Math.pow(tt.z, 2)))), tt.z < 0 && (pt = 2 * Math.PI - pt), pt
-            }(this._computationVector), this.beta = (pt = this._computationVector.y, ht = this.radius, Math.acos(pt / ht));
-            const Lt = Math.round((tt - this.alpha) / (2 * Math.PI));
-            this.alpha += 2 * Lt * Math.PI, this._checkLimits()
+            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || uN.q.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
+            const NN = this.alpha;
+            var nN, eN;
+            this.alpha = function(NN) {
+              let nN = Math.PI / 2;
+              return 0 === NN.x && 0 === NN.z || (nN = Math.acos(NN.x / Math.sqrt(Math.pow(NN.x, 2) + Math.pow(NN.z, 2)))), NN.z < 0 && (nN = 2 * Math.PI - nN), nN
+            }(this._computationVector), this.beta = (nN = this._computationVector.y, eN = this.radius, Math.acos(nN / eN));
+            const tN = Math.round((NN - this.alpha) / (2 * Math.PI));
+            this.alpha += 2 * tN * Math.PI, this._checkLimits()
           }
-          setPosition(tt) {
-            this._position.equals(tt) || (this._position.Jw(tt), this.rebuildAnglesAndRadius())
+          setPosition(NN) {
+            this._position.equals(NN) || (this._position.bS(NN), this.rebuildAnglesAndRadius())
           }
-          setTarget(tt) {
-            let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-              Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (Lt = this.overrideCloneAlphaBetaRadius ?? Lt, tt.computeWorldMatrix) pt && tt.I6 ? this._targetBoundingCenter = tt.I6().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, tt.computeWorldMatrix(), this._targetHost = tt, this.gm = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
+          setTarget(NN) {
+            let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+              tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (tN = this.overrideCloneAlphaBetaRadius ?? tN, NN.computeWorldMatrix) nN && NN.L_ ? this._targetBoundingCenter = NN.L_().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, NN.computeWorldMatrix(), this._targetHost = NN, this.Ur = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
             else {
-              const pt = tt,
-                Lt = this._getTargetPosition();
-              if (Lt && !ht && Lt.equals(pt)) return;
-              this._targetHost = null, this.gm = pt, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
+              const nN = NN,
+                tN = this._getTargetPosition();
+              if (tN && !eN && tN.equals(nN)) return;
+              this._targetHost = null, this.Ur = nN, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
             }
-            Lt || this.rebuildAnglesAndRadius()
+            tN || this.rebuildAnglesAndRadius()
           }
           _getViewMatrix() {
-            const tt = Math.cos(this.alpha),
-              pt = Math.sin(this.alpha),
-              ht = Math.cos(this.beta);
-            let Lt = Math.sin(this.beta);
-            0 === Lt && (Lt = 1e-4), 0 === this.radius && (this.radius = 1e-4);
-            const Rt = this._getTargetPosition();
-            if (this._computationVector.MLt(this.radius * tt * Lt, this.radius * ht, this.radius * pt * Lt), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || bt.s.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), Rt.addToRef(this._computationVector, this._newPosition), this.bJ().collisionsEnabled && this.checkCollisions) {
-              const tt = this.bJ().collisionCoordinator;
-              this._collider || (this._collider = tt.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, tt.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+            const NN = Math.cos(this.alpha),
+              nN = Math.sin(this.alpha),
+              eN = Math.cos(this.beta);
+            let tN = Math.sin(this.beta);
+            0 === tN && (tN = 1e-4), 0 === this.radius && (this.radius = 1e-4);
+            const ON = this._getTargetPosition();
+            if (this._computationVector.RtN(this.radius * NN * tN, this.radius * eN, this.radius * nN * tN), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || uN.q.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), ON.addToRef(this._computationVector, this._newPosition), this.UW().collisionsEnabled && this.checkCollisions) {
+              const NN = this.UW().collisionCoordinator;
+              this._collider || (this._collider = NN.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, NN.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
             } else {
-              this._position.Jw(this._newPosition);
-              let tt = this.upVector;
-              this.allowUpsideDown && Lt < 0 && (tt = tt.Of()), this._computeViewMatrix(this._position, Rt, tt), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
+              this._position.bS(this._newPosition);
+              let NN = this.upVector;
+              this.allowUpsideDown && tN < 0 && (NN = NN.TT()), this._computeViewMatrix(this._position, ON, NN), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
             }
-            return this._currentTarget.Jw(Rt), this._viewMatrix
+            return this._currentTarget.bS(ON), this._viewMatrix
           }
-          zoomOn(tt) {
-            let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            tt = tt || this.bJ().meshes;
-            const ht = et.b.MinMax(tt);
-            let Lt = this._calculateLowerRadiusFromModelBoundingSphere(ht.min, ht.max);
-            if (Lt = Math.max(Math.min(Lt, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = Lt * this.zoomOnFactor, this.mode === qt.c.ORTHOGRAPHIC_CAMERA) {
-              const tt = this.bJ().Vr().getAspectRatio(this),
-                pt = Lt * this.zoomOnFactor / 2;
-              this.orthoLeft = -pt * tt, this.orthoRight = pt * tt, this.orthoBottom = -pt, this.orthoTop = pt
+          zoomOn(NN) {
+            let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            NN = NN || this.UW().meshes;
+            const eN = FN.c.MinMax(NN);
+            let tN = this._calculateLowerRadiusFromModelBoundingSphere(eN.min, eN.max);
+            if (tN = Math.max(Math.min(tN, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = tN * this.zoomOnFactor, this.mode === RN.d.ORTHOGRAPHIC_CAMERA) {
+              const NN = this.UW().zB().getAspectRatio(this),
+                nN = tN * this.zoomOnFactor / 2;
+              this.orthoLeft = -nN * NN, this.orthoRight = nN * NN, this.orthoBottom = -nN, this.orthoTop = nN
             }
             this.focusOn({
-              min: ht.min,
-              max: ht.max,
-              LO: Lt
-            }, pt)
+              min: eN.min,
+              max: eN.max,
+              fL: tN
+            }, nN)
           }
-          focusOn(tt) {
-            let pt, ht, Lt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (void 0 === tt.min) {
-              const Lt = tt || this.bJ().meshes;
-              pt = et.b.MinMax(Lt), ht = bt.s.Distance(pt.min, pt.max)
+          focusOn(NN) {
+            let nN, eN, tN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (void 0 === NN.min) {
+              const tN = NN || this.UW().meshes;
+              nN = FN.c.MinMax(tN), eN = uN.q.Distance(nN.min, nN.max)
             } else {
-              pt = tt, ht = tt.LO
+              nN = NN, eN = NN.fL
             }
-            this.gm = et.b.Center(pt), Lt || (this.maxZ = 2 * ht)
+            this.Ur = FN.c.Center(nN), tN || (this.maxZ = 2 * eN)
           }
-          createRigCamera(pt, ht) {
-            let Lt = 0;
+          createRigCamera(nN, eN) {
+            let tN = 0;
             switch (this.cameraRigMode) {
-              case qt.c.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case qt.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case qt.c.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case qt.c.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case qt.c.RIG_MODE_VR:
-                Lt = this._cameraRigParams.stereoHalfAngle * (0 === ht ? 1 : -1);
+              case RN.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case RN.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case RN.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case RN.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case RN.d.RIG_MODE_VR:
+                tN = this._cameraRigParams.stereoHalfAngle * (0 === eN ? 1 : -1);
                 break;
-              case qt.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                Lt = this._cameraRigParams.stereoHalfAngle * (0 === ht ? -1 : 1)
+              case RN.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                tN = this._cameraRigParams.stereoHalfAngle * (0 === eN ? -1 : 1)
             }
-            const Rt = new tt(pt, this.alpha + Lt, this.beta, this.radius, this.gm, this.bJ());
-            return Rt._cameraRigParams = {}, Rt.isRigCamera = !0, Rt.rigParent = this, Rt.upVector = this.upVector, Rt.mode = this.mode, Rt.orthoLeft = this.orthoLeft, Rt.orthoRight = this.orthoRight, Rt.orthoBottom = this.orthoBottom, Rt.orthoTop = this.orthoTop, Rt
+            const ON = new NN(nN, this.alpha + tN, this.beta, this.radius, this.Ur, this.UW());
+            return ON._cameraRigParams = {}, ON.isRigCamera = !0, ON.rigParent = this, ON.upVector = this.upVector, ON.mode = this.mode, ON.orthoLeft = this.orthoLeft, ON.orthoRight = this.orthoRight, ON.orthoBottom = this.orthoBottom, ON.orthoTop = this.orthoTop, ON
           }
           _updateRigCameras() {
-            const tt = this._rigCameras[0],
-              pt = this._rigCameras[1];
-            switch (tt.beta = pt.beta = this.beta, this.cameraRigMode) {
-              case qt.c.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case qt.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case qt.c.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case qt.c.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case qt.c.RIG_MODE_VR:
-                tt.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, pt.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
+            const NN = this._rigCameras[0],
+              nN = this._rigCameras[1];
+            switch (NN.beta = nN.beta = this.beta, this.cameraRigMode) {
+              case RN.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case RN.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case RN.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case RN.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case RN.d.RIG_MODE_VR:
+                NN.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, nN.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
                 break;
-              case qt.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                tt.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, pt.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
+              case RN.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                NN.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, nN.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
             }
             super._updateRigCameras()
           }
-          _calculateLowerRadiusFromModelBoundingSphere(tt, pt) {
-            let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            const Lt = bt.s.Distance(tt, pt),
-              Rt = this.bJ().Vr().getAspectRatio(this),
-              At = Math.tan(this.fov / 2),
-              Ut = At * Rt,
-              Gt = .5 * Lt * ht,
-              et = Gt * Math.sqrt(1 + 1 / (Ut * Ut)),
-              kt = Gt * Math.sqrt(1 + 1 / (At * At));
-            return Math.max(et, kt)
+          _calculateLowerRadiusFromModelBoundingSphere(NN, nN) {
+            let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            const tN = uN.q.Distance(NN, nN),
+              ON = this.UW().zB().getAspectRatio(this),
+              VN = Math.tan(this.fov / 2),
+              KN = VN * ON,
+              HN = .5 * tN * eN,
+              FN = HN * Math.sqrt(1 + 1 / (KN * KN)),
+              fN = HN * Math.sqrt(1 + 1 / (VN * VN));
+            return Math.max(FN, fN)
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -1773,396 +1773,396 @@ export const modules = {
             return "ArcRotateCamera"
           }
         }, (() => {
-          const At = "function" === typeof Symbol && Symbol.metadata ? Object.create(Vt[Symbol.metadata] ?? null) : void 0;
-          pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], Gt = [(0, Rt.I)()], kt = [(0, Rt.I)()], mt = [(0, Rt.H)("target")], rt = [(0, Rt.u)("targetHost")], ft = [(0, Rt.I)()], It = [(0, Rt.I)()], Yt = [(0, Rt.I)()], Bt = [(0, Rt.I)()], Dt = [(0, Rt.I)()], Mt = [(0, Rt.I)()], Ct = [(0, Rt.I)()], jt = [(0, Rt.I)()], lt = [(0, Rt.I)()], Xt = [(0, Rt.I)()], st = [(0, Rt.I)()], dt = [(0, Rt.I)()], Wt = [(0, Rt.I)()], Pt = [(0, Rt.I)()], gt = [(0, Rt.H)()], Ft = [(0, Rt.I)()], Zt = [(0, Rt.I)()], yt = [(0, Rt.I)()], Nt = [(0, Rt.D)()], wt = [(0, Rt.I)()], xt = [(0, Rt.I)()], Ht = [(0, Rt.I)()], (0, Lt.h)(tt, null, ft, {
+          const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(PN[Symbol.metadata] ?? null) : void 0;
+          nN = [(0, ON.A)()], eN = [(0, ON.A)()], HN = [(0, ON.A)()], fN = [(0, ON.A)()], rN = [(0, ON.w)("target")], BN = [(0, ON.n)("targetHost")], jN = [(0, ON.A)()], YN = [(0, ON.A)()], JN = [(0, ON.A)()], iN = [(0, ON.A)()], wN = [(0, ON.A)()], ZN = [(0, ON.A)()], bN = [(0, ON.A)()], GN = [(0, ON.A)()], sN = [(0, ON.A)()], cN = [(0, ON.A)()], oN = [(0, ON.A)()], yN = [(0, ON.A)()], CN = [(0, ON.A)()], DN = [(0, ON.A)()], pN = [(0, ON.w)()], vN = [(0, ON.A)()], kN = [(0, ON.A)()], UN = [(0, ON.A)()], QN = [(0, ON.v)()], lN = [(0, ON.A)()], xN = [(0, ON.A)()], aN = [(0, ON.A)()], (0, tN.i)(NN, null, jN, {
             kind: "getter",
             name: "inertialAlphaOffset",
             static: !1,
             private: !1,
             access: {
-              has: tt => "inertialAlphaOffset" in tt,
-              get: tt => tt.inertialAlphaOffset
+              has: NN => "inertialAlphaOffset" in NN,
+              get: NN => NN.inertialAlphaOffset
             },
-            metadata: At
-          }, null, ct), (0, Lt.h)(tt, null, It, {
+            metadata: VN
+          }, null, EN), (0, tN.i)(NN, null, YN, {
             kind: "getter",
             name: "inertialBetaOffset",
             static: !1,
             private: !1,
             access: {
-              has: tt => "inertialBetaOffset" in tt,
-              get: tt => tt.inertialBetaOffset
+              has: NN => "inertialBetaOffset" in NN,
+              get: NN => NN.inertialBetaOffset
             },
-            metadata: At
-          }, null, ct), (0, Lt.h)(tt, null, Yt, {
+            metadata: VN
+          }, null, EN), (0, tN.i)(NN, null, JN, {
             kind: "getter",
             name: "inertialRadiusOffset",
             static: !1,
             private: !1,
             access: {
-              has: tt => "inertialRadiusOffset" in tt,
-              get: tt => tt.inertialRadiusOffset
+              has: NN => "inertialRadiusOffset" in NN,
+              get: NN => NN.inertialRadiusOffset
             },
-            metadata: At
-          }, null, ct), (0, Lt.h)(tt, null, Ft, {
+            metadata: VN
+          }, null, EN), (0, tN.i)(NN, null, vN, {
             kind: "getter",
             name: "panningInertia",
             static: !1,
             private: !1,
             access: {
-              has: tt => "panningInertia" in tt,
-              get: tt => tt.panningInertia
+              has: NN => "panningInertia" in NN,
+              get: NN => NN.panningInertia
             },
-            metadata: At
-          }, null, ct), (0, Lt.h)(tt, null, Zt, {
+            metadata: VN
+          }, null, EN), (0, tN.i)(NN, null, kN, {
             kind: "getter",
             name: "zoomToMouseLocation",
             static: !1,
             private: !1,
             access: {
-              has: tt => "zoomToMouseLocation" in tt,
-              get: tt => tt.zoomToMouseLocation
+              has: NN => "zoomToMouseLocation" in NN,
+              get: NN => NN.zoomToMouseLocation
             },
-            metadata: At
-          }, null, ct), (0, Lt.h)(null, null, pt, {
+            metadata: VN
+          }, null, EN), (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "alpha",
             static: !1,
             private: !1,
             access: {
-              has: tt => "alpha" in tt,
-              get: tt => tt.alpha,
-              set: (tt, pt) => {
-                tt.alpha = pt
+              has: NN => "alpha" in NN,
+              get: NN => NN.alpha,
+              set: (NN, nN) => {
+                NN.alpha = nN
               }
             },
-            metadata: At
-          }, zt, Et), (0, Lt.h)(null, null, ht, {
+            metadata: VN
+          }, mN, WN), (0, tN.i)(null, null, eN, {
             kind: "field",
             name: "beta",
             static: !1,
             private: !1,
             access: {
-              has: tt => "beta" in tt,
-              get: tt => tt.beta,
-              set: (tt, pt) => {
-                tt.beta = pt
+              has: NN => "beta" in NN,
+              get: NN => NN.beta,
+              set: (NN, nN) => {
+                NN.beta = nN
               }
             },
-            metadata: At
-          }, St, Jt), (0, Lt.h)(null, null, Gt, {
+            metadata: VN
+          }, zN, qN), (0, tN.i)(null, null, HN, {
             kind: "field",
             name: "radius",
             static: !1,
             private: !1,
             access: {
-              has: tt => "radius" in tt,
-              get: tt => tt.radius,
-              set: (tt, pt) => {
-                tt.radius = pt
+              has: NN => "radius" in NN,
+              get: NN => NN.radius,
+              set: (NN, nN) => {
+                NN.radius = nN
               }
             },
-            metadata: At
-          }, tp, pp), (0, Lt.h)(null, null, kt, {
+            metadata: VN
+          }, AN, Nn), (0, tN.i)(null, null, fN, {
             kind: "field",
             name: "overrideCloneAlphaBetaRadius",
             static: !1,
             private: !1,
             access: {
-              has: tt => "overrideCloneAlphaBetaRadius" in tt,
-              get: tt => tt.overrideCloneAlphaBetaRadius,
-              set: (tt, pt) => {
-                tt.overrideCloneAlphaBetaRadius = pt
+              has: NN => "overrideCloneAlphaBetaRadius" in NN,
+              get: NN => NN.overrideCloneAlphaBetaRadius,
+              set: (NN, nN) => {
+                NN.overrideCloneAlphaBetaRadius = nN
               }
             },
-            metadata: At
-          }, hp, Lp), (0, Lt.h)(null, null, mt, {
+            metadata: VN
+          }, nn, en), (0, tN.i)(null, null, rN, {
             kind: "field",
-            name: "gm",
+            name: "Ur",
             static: !1,
             private: !1,
             access: {
-              has: tt => "gm" in tt,
-              get: tt => tt.gm,
-              set: (tt, pt) => {
-                tt.gm = pt
+              has: NN => "Ur" in NN,
+              get: NN => NN.Ur,
+              set: (NN, nN) => {
+                NN.Ur = nN
               }
             },
-            metadata: At
-          }, Rp, Ap), (0, Lt.h)(null, null, rt, {
+            metadata: VN
+          }, tn, On), (0, tN.i)(null, null, BN, {
             kind: "field",
             name: "_targetHost",
             static: !1,
             private: !1,
             access: {
-              has: tt => "_targetHost" in tt,
-              get: tt => tt._targetHost,
-              set: (tt, pt) => {
-                tt._targetHost = pt
+              has: NN => "_targetHost" in NN,
+              get: NN => NN._targetHost,
+              set: (NN, nN) => {
+                NN._targetHost = nN
               }
             },
-            metadata: At
-          }, bp, Up), (0, Lt.h)(null, null, Bt, {
+            metadata: VN
+          }, Vn, un), (0, tN.i)(null, null, iN, {
             kind: "field",
             name: "lowerAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "lowerAlphaLimit" in tt,
-              get: tt => tt.lowerAlphaLimit,
-              set: (tt, pt) => {
-                tt.lowerAlphaLimit = pt
+              has: NN => "lowerAlphaLimit" in NN,
+              get: NN => NN.lowerAlphaLimit,
+              set: (NN, nN) => {
+                NN.lowerAlphaLimit = nN
               }
             },
-            metadata: At
-          }, Gp, ep), (0, Lt.h)(null, null, Dt, {
+            metadata: VN
+          }, Kn, Hn), (0, tN.i)(null, null, wN, {
             kind: "field",
             name: "upperAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "upperAlphaLimit" in tt,
-              get: tt => tt.upperAlphaLimit,
-              set: (tt, pt) => {
-                tt.upperAlphaLimit = pt
+              has: NN => "upperAlphaLimit" in NN,
+              get: NN => NN.upperAlphaLimit,
+              set: (NN, nN) => {
+                NN.upperAlphaLimit = nN
               }
             },
-            metadata: At
-          }, kp, mp), (0, Lt.h)(null, null, Mt, {
+            metadata: VN
+          }, Fn, fn), (0, tN.i)(null, null, ZN, {
             kind: "field",
             name: "lowerBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "lowerBetaLimit" in tt,
-              get: tt => tt.lowerBetaLimit,
-              set: (tt, pt) => {
-                tt.lowerBetaLimit = pt
+              has: NN => "lowerBetaLimit" in NN,
+              get: NN => NN.lowerBetaLimit,
+              set: (NN, nN) => {
+                NN.lowerBetaLimit = nN
               }
             },
-            metadata: At
-          }, Tp, Op), (0, Lt.h)(null, null, Ct, {
+            metadata: VN
+          }, rn, dn), (0, tN.i)(null, null, bN, {
             kind: "field",
             name: "upperBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "upperBetaLimit" in tt,
-              get: tt => tt.upperBetaLimit,
-              set: (tt, pt) => {
-                tt.upperBetaLimit = pt
+              has: NN => "upperBetaLimit" in NN,
+              get: NN => NN.upperBetaLimit,
+              set: (NN, nN) => {
+                NN.upperBetaLimit = nN
               }
             },
-            metadata: At
-          }, rp, fp), (0, Lt.h)(null, null, jt, {
+            metadata: VN
+          }, Ln, Bn), (0, tN.i)(null, null, GN, {
             kind: "field",
             name: "lowerRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "lowerRadiusLimit" in tt,
-              get: tt => tt.lowerRadiusLimit,
-              set: (tt, pt) => {
-                tt.lowerRadiusLimit = pt
+              has: NN => "lowerRadiusLimit" in NN,
+              get: NN => NN.lowerRadiusLimit,
+              set: (NN, nN) => {
+                NN.lowerRadiusLimit = nN
               }
             },
-            metadata: At
-          }, Kp, ip), (0, Lt.h)(null, null, lt, {
+            metadata: VN
+          }, jn, Tn), (0, tN.i)(null, null, sN, {
             kind: "field",
             name: "upperRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "upperRadiusLimit" in tt,
-              get: tt => tt.upperRadiusLimit,
-              set: (tt, pt) => {
-                tt.upperRadiusLimit = pt
+              has: NN => "upperRadiusLimit" in NN,
+              get: NN => NN.upperRadiusLimit,
+              set: (NN, nN) => {
+                NN.upperRadiusLimit = nN
               }
             },
-            metadata: At
-          }, qp, op), (0, Lt.h)(null, null, Xt, {
+            metadata: VN
+          }, hn, Rn), (0, tN.i)(null, null, cN, {
             kind: "field",
             name: "lowerTargetYLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "lowerTargetYLimit" in tt,
-              get: tt => tt.lowerTargetYLimit,
-              set: (tt, pt) => {
-                tt.lowerTargetYLimit = pt
+              has: NN => "lowerTargetYLimit" in NN,
+              get: NN => NN.lowerTargetYLimit,
+              set: (NN, nN) => {
+                NN.lowerTargetYLimit = nN
               }
             },
-            metadata: At
-          }, Ip, Qp), (0, Lt.h)(null, null, st, {
+            metadata: VN
+          }, Xn, Yn), (0, tN.i)(null, null, oN, {
             kind: "field",
             name: "inertialPanningX",
             static: !1,
             private: !1,
             access: {
-              has: tt => "inertialPanningX" in tt,
-              get: tt => tt.inertialPanningX,
-              set: (tt, pt) => {
-                tt.inertialPanningX = pt
+              has: NN => "inertialPanningX" in NN,
+              get: NN => NN.inertialPanningX,
+              set: (NN, nN) => {
+                NN.inertialPanningX = nN
               }
             },
-            metadata: At
-          }, Yp, Bp), (0, Lt.h)(null, null, dt, {
+            metadata: VN
+          }, gn, Jn), (0, tN.i)(null, null, yN, {
             kind: "field",
             name: "inertialPanningY",
             static: !1,
             private: !1,
             access: {
-              has: tt => "inertialPanningY" in tt,
-              get: tt => tt.inertialPanningY,
-              set: (tt, pt) => {
-                tt.inertialPanningY = pt
+              has: NN => "inertialPanningY" in NN,
+              get: NN => NN.inertialPanningY,
+              set: (NN, nN) => {
+                NN.inertialPanningY = nN
               }
             },
-            metadata: At
-          }, Dp, Mp), (0, Lt.h)(null, null, Wt, {
+            metadata: VN
+          }, wn, Zn), (0, tN.i)(null, null, CN, {
             kind: "field",
             name: "pinchToPanMaxDistance",
             static: !1,
             private: !1,
             access: {
-              has: tt => "pinchToPanMaxDistance" in tt,
-              get: tt => tt.pinchToPanMaxDistance,
-              set: (tt, pt) => {
-                tt.pinchToPanMaxDistance = pt
+              has: NN => "pinchToPanMaxDistance" in NN,
+              get: NN => NN.pinchToPanMaxDistance,
+              set: (NN, nN) => {
+                NN.pinchToPanMaxDistance = nN
               }
             },
-            metadata: At
-          }, Cp, jp), (0, Lt.h)(null, null, Pt, {
+            metadata: VN
+          }, bn, Gn), (0, tN.i)(null, null, DN, {
             kind: "field",
             name: "panningDistanceLimit",
             static: !1,
             private: !1,
             access: {
-              has: tt => "panningDistanceLimit" in tt,
-              get: tt => tt.panningDistanceLimit,
-              set: (tt, pt) => {
-                tt.panningDistanceLimit = pt
+              has: NN => "panningDistanceLimit" in NN,
+              get: NN => NN.panningDistanceLimit,
+              set: (NN, nN) => {
+                NN.panningDistanceLimit = nN
               }
             },
-            metadata: At
-          }, lp, Xp), (0, Lt.h)(null, null, gt, {
+            metadata: VN
+          }, sn, cn), (0, tN.i)(null, null, pN, {
             kind: "field",
             name: "panningOriginTarget",
             static: !1,
             private: !1,
             access: {
-              has: tt => "panningOriginTarget" in tt,
-              get: tt => tt.panningOriginTarget,
-              set: (tt, pt) => {
-                tt.panningOriginTarget = pt
+              has: NN => "panningOriginTarget" in NN,
+              get: NN => NN.panningOriginTarget,
+              set: (NN, nN) => {
+                NN.panningOriginTarget = nN
               }
             },
-            metadata: At
-          }, sp, dp), (0, Lt.h)(null, null, yt, {
+            metadata: VN
+          }, yn, Cn), (0, tN.i)(null, null, UN, {
             kind: "field",
             name: "zoomOnFactor",
             static: !1,
             private: !1,
             access: {
-              has: tt => "zoomOnFactor" in tt,
-              get: tt => tt.zoomOnFactor,
-              set: (tt, pt) => {
-                tt.zoomOnFactor = pt
+              has: NN => "zoomOnFactor" in NN,
+              get: NN => NN.zoomOnFactor,
+              set: (NN, nN) => {
+                NN.zoomOnFactor = nN
               }
             },
-            metadata: At
-          }, Wp, Pp), (0, Lt.h)(null, null, Nt, {
+            metadata: VN
+          }, Mn, Dn), (0, tN.i)(null, null, QN, {
             kind: "field",
             name: "targetScreenOffset",
             static: !1,
             private: !1,
             access: {
-              has: tt => "targetScreenOffset" in tt,
-              get: tt => tt.targetScreenOffset,
-              set: (tt, pt) => {
-                tt.targetScreenOffset = pt
+              has: NN => "targetScreenOffset" in NN,
+              get: NN => NN.targetScreenOffset,
+              set: (NN, nN) => {
+                NN.targetScreenOffset = nN
               }
             },
-            metadata: At
-          }, gp, Fp), (0, Lt.h)(null, null, wt, {
+            metadata: VN
+          }, pn, vn), (0, tN.i)(null, null, lN, {
             kind: "field",
             name: "allowUpsideDown",
             static: !1,
             private: !1,
             access: {
-              has: tt => "allowUpsideDown" in tt,
-              get: tt => tt.allowUpsideDown,
-              set: (tt, pt) => {
-                tt.allowUpsideDown = pt
+              has: NN => "allowUpsideDown" in NN,
+              get: NN => NN.allowUpsideDown,
+              set: (NN, nN) => {
+                NN.allowUpsideDown = nN
               }
             },
-            metadata: At
-          }, np, vp), (0, Lt.h)(null, null, xt, {
+            metadata: VN
+          }, In, Sn), (0, tN.i)(null, null, xN, {
             kind: "field",
             name: "useInputToRestoreState",
             static: !1,
             private: !1,
             access: {
-              has: tt => "useInputToRestoreState" in tt,
-              get: tt => tt.useInputToRestoreState,
-              set: (tt, pt) => {
-                tt.useInputToRestoreState = pt
+              has: NN => "useInputToRestoreState" in NN,
+              get: NN => NN.useInputToRestoreState,
+              set: (NN, nN) => {
+                NN.useInputToRestoreState = nN
               }
             },
-            metadata: At
-          }, Zp, yp), (0, Lt.h)(null, null, Ht, {
+            metadata: VN
+          }, kn, Un), (0, tN.i)(null, null, aN, {
             kind: "field",
             name: "restoreStateInterpolationFactor",
             static: !1,
             private: !1,
             access: {
-              has: tt => "restoreStateInterpolationFactor" in tt,
-              get: tt => tt.restoreStateInterpolationFactor,
-              set: (tt, pt) => {
-                tt.restoreStateInterpolationFactor = pt
+              has: NN => "restoreStateInterpolationFactor" in NN,
+              get: NN => NN.restoreStateInterpolationFactor,
+              set: (NN, nN) => {
+                NN.restoreStateInterpolationFactor = nN
               }
             },
-            metadata: At
-          }, Np, wp), At && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: VN
+          }, Qn, xn), VN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: At
+            value: VN
           })
-        })(), tt
+        })(), NN
       })(),
-      yt = !1;
-    yt || (yt = !0, Gt.c.AddNodeConstructor("ArcRotateCamera", ((tt, pt) => () => new Zt(tt, 0, 0, 1, bt.s.Zero(), pt))), (0, Pt.e)("BABYLON.ArcRotateCamera", Zt))
+      UN = !1;
+    UN || (UN = !0, HN.e.AddNodeConstructor("ArcRotateCamera", ((NN, nN) => () => new kN(NN, 0, 0, 1, uN.q.Zero(), nN))), (0, DN.e)("BABYLON.ArcRotateCamera", kN))
   },
-  45076: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt.b
+  45022: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN.b
     });
-    var Lt = ht(45082);
-    (0, Lt.c)()
+    var tN = eN(45025);
+    (0, tN.c)()
   },
-  45082: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => Tt
+  45025: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => fN,
+      c: () => dN
     });
-    var Lt = ht(44827),
-      Rt = ht(44835),
-      At = ht(41225),
-      bt = ht(41329),
-      Ut = ht(45084),
-      Gt = ht(45047),
-      et = ht(41278);
-    let kt = (() => {
-        var tt;
-        let pt, ht, Gt = Ut.d,
-          et = [],
-          kt = [],
-          mt = [],
-          Tt = [];
-        return tt = class extends Gt {
-          constructor(tt, pt, ht, Rt) {
-            super(tt, ht, Rt), this.groundColor = (0, Lt.l)(this, et, new bt.c(0, 0, 0)), this.direction = ((0, Lt.l)(this, kt), (0, Lt.l)(this, mt, void 0)), (0, Lt.l)(this, Tt), this.direction = pt || At.s.Up()
+    var tN = eN(44781),
+      ON = eN(44785),
+      VN = eN(41256),
+      uN = eN(41365),
+      KN = eN(45031),
+      HN = eN(44993),
+      FN = eN(41304);
+    let fN = (() => {
+        var NN;
+        let nN, eN, HN = KN.e,
+          FN = [],
+          fN = [],
+          rN = [],
+          dN = [];
+        return NN = class extends HN {
+          constructor(NN, nN, eN, ON) {
+            super(NN, eN, ON), this.groundColor = (0, tN.m)(this, FN, new uN.d(0, 0, 0)), this.direction = ((0, tN.m)(this, fN), (0, tN.m)(this, rN, void 0)), (0, tN.m)(this, dN), this.direction = nN || VN.q.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -2170,71 +2170,71 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(tt) {
-            return this.direction = At.s.Normalize(tt.subtract(At.s.Zero())), this.direction
+          setDirectionToTarget(NN) {
+            return this.direction = VN.q.Normalize(NN.subtract(VN.q.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(tt, pt) {
-            const ht = At.s.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", ht.x, ht.y, ht.z, 0, pt), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), pt), this
+          transferToEffect(NN, nN) {
+            const eN = VN.q.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", eN.x, eN.y, eN.z, 0, nN), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), nN), this
           }
-          transferToNodeMaterialEffect(tt, pt) {
-            const ht = At.s.Normalize(this.direction);
-            return tt.setFloat3(pt, ht.x, ht.y, ht.z), this
+          transferToNodeMaterialEffect(NN, nN) {
+            const eN = VN.q.Normalize(this.direction);
+            return NN.setFloat3(nN, eN.x, eN.y, eN.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = At.c.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = VN.d.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return Ut.d.LIGHTTYPEID_HEMISPHERICLIGHT
+            return KN.e.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(tt, pt) {
-            tt["HEMILIGHT" + pt] = !0
+          prepareLightSpecificDefines(NN, nN) {
+            NN["HEMILIGHT" + nN] = !0
           }
         }, (() => {
-          const At = "function" === typeof Symbol && Symbol.metadata ? Object.create(Gt[Symbol.metadata] ?? null) : void 0;
-          pt = [(0, Rt.m)()], ht = [(0, Rt.H)()], (0, Lt.h)(null, null, pt, {
+          const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(HN[Symbol.metadata] ?? null) : void 0;
+          nN = [(0, ON.h)()], eN = [(0, ON.w)()], (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: tt => "groundColor" in tt,
-              get: tt => tt.groundColor,
-              set: (tt, pt) => {
-                tt.groundColor = pt
+              has: NN => "groundColor" in NN,
+              get: NN => NN.groundColor,
+              set: (NN, nN) => {
+                NN.groundColor = nN
               }
             },
-            metadata: At
-          }, et, kt), (0, Lt.h)(null, null, ht, {
+            metadata: VN
+          }, FN, fN), (0, tN.i)(null, null, eN, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: tt => "direction" in tt,
-              get: tt => tt.direction,
-              set: (tt, pt) => {
-                tt.direction = pt
+              has: NN => "direction" in NN,
+              get: NN => NN.direction,
+              set: (NN, nN) => {
+                NN.direction = nN
               }
             },
-            metadata: At
-          }, mt, Tt), At && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: VN
+          }, rN, dN), VN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: At
+            value: VN
           })
-        })(), tt
+        })(), NN
       })(),
-      mt = !1;
+      rN = !1;
 
-    function Tt() {
-      mt || (mt = !0, Gt.c.AddNodeConstructor("Light_Type_3", ((tt, pt) => () => new kt(tt, At.s.Zero(), pt))), (0, et.e)("BABYLON.HemisphericLight", kt))
+    function dN() {
+      rN || (rN = !0, HN.e.AddNodeConstructor("Light_Type_3", ((NN, nN) => () => new fN(NN, VN.q.Zero(), nN))), (0, FN.e)("BABYLON.HemisphericLight", fN))
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

@@ -1,57 +1,57 @@
 export const id = 281;
 export const ids = [281];
 export const modules = {
-  39804: (tt, pt, ht) => {
-    function Lt(tt, pt, ht) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(tt, pt).getContext("2d", ht);
-      const Lt = document.createElement("canvas");
-      return Lt.width = tt, Lt.height = pt, Lt.getContext("2d", ht)
+  39777: (NN, nN, eN) => {
+    function tN(NN, nN, eN) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(NN, nN).getContext("2d", eN);
+      const tN = document.createElement("canvas");
+      return tN.width = NN, tN.height = nN, tN.getContext("2d", eN)
     }
 
-    function Rt(tt, pt) {
-      return tt.getContext("2d", pt)
+    function ON(NN, nN) {
+      return NN.getContext("2d", nN)
     }
-    ht.d(pt, {
-      b: () => Rt,
-      d: () => Lt
+    eN.d(nN, {
+      b: () => ON,
+      c: () => tN
     })
   },
-  39913: (tt, pt, ht) => {
-    function Lt() {
-      return ht(39921)
+  39894: (NN, nN, eN) => {
+    function tN() {
+      return eN(39896)
     }
 
-    function Rt() {
-      return ht(39923)
+    function ON() {
+      return eN(39905)
     }
 
-    function At(tt) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(tt)
+    function VN(NN) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(NN)
     }
-    ht.d(pt, {
-      e: () => At,
-      g: () => Lt,
-      i: () => Rt
+    eN.d(nN, {
+      b: () => VN,
+      f: () => tN,
+      j: () => ON
     })
   },
-  40175: (tt, pt, ht) => {
-    function Lt(tt) {
-      return "fetch" === tt || "timeout" === tt || "integrity" === tt ? "download" : "browser"
+  40165: (NN, nN, eN) => {
+    function tN(NN) {
+      return "fetch" === NN || "timeout" === NN || "integrity" === NN ? "download" : "browser"
     }
-    ht.d(pt, {
-      e: () => Rt,
-      i: () => Gt,
-      k: () => kt,
-      l: () => Ut,
-      n: () => bt,
-      p: () => et,
-      q: () => Lt,
-      t: () => At
+    eN.d(nN, {
+      b: () => ON,
+      f: () => HN,
+      j: () => fN,
+      m: () => KN,
+      p: () => uN,
+      s: () => FN,
+      t: () => tN,
+      u: () => VN
     });
-    const Rt = "https://discord.gg/playbloxd";
+    const ON = "https://discord.gg/playbloxd";
 
-    function At(tt, pt) {
-      return "download" === tt ? {
+    function VN(NN, nN) {
+      return "download" === NN ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -59,18 +59,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === tt || "noContext" === tt || "graphicsLost" === tt ? {
+      } : "memory" === NN || "noContext" === NN || "graphicsLost" === NN ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${tt}Title`,
-        help: `wasmUnsupported:${tt}Help${pt?"App":""}`,
+        title: `wasmUnsupported:${NN}Title`,
+        help: `wasmUnsupported:${NN}Help${nN?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: pt ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: pt ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === tt ? "noWebAssemblyHelp" : "help"),
+        title: nN ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: nN ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === NN ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -78,17 +78,17 @@ export const modules = {
       }
     }
 
-    function bt(tt, pt) {
+    function uN(NN, nN) {
       return {
-        ...At(tt, pt),
-        help: pt ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${tt}StillHelp`
+        ...VN(NN, nN),
+        help: nN ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${NN}StillHelp`
       }
     }
 
-    function Ut(tt) {
+    function KN(NN) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${tt}Title`,
+        title: `wasmUnsupported:${NN}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -97,21 +97,21 @@ export const modules = {
       }
     }
 
-    function Gt(tt, pt) {
+    function HN(NN, nN) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: pt ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: nN ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: tt.code
+          code: NN.code
         },
-        discordLink: pt,
+        discordLink: nN,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function et() {
+    function FN() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -123,26 +123,26 @@ export const modules = {
       }
     }
 
-    function kt(tt, pt, ht) {
+    function fN(NN, nN, eN) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: ht ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: eN ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: tt.reason
+          reason: NN.reason
         },
-        discordLink: null === tt.name,
-        confirm: pt ? "general:reconnect" : tt.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === NN.name,
+        confirm: nN ? "general:reconnect" : NN.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  39921: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  39896: (NN, nN, eN) => {
+    NN.exports = eN.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  39923: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  39905: (NN, nN, eN) => {
+    NN.exports = eN.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

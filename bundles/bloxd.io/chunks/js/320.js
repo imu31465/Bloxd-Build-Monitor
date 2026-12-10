@@ -1,141 +1,141 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  45667: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ot,
-      c: () => et,
-      g: () => mt
+  45584: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => LN,
+      f: () => FN,
+      i: () => rN
     });
-    var Lt = ht(43344),
-      Rt = ht(2395),
-      At = ht(1518),
-      bt = ht(45445),
-      Ut = ht(45451),
-      Gt = ht(45463);
-    const et = new Lt.e;
-    let kt = {};
+    var tN = eN(43352),
+      ON = eN(2435),
+      VN = eN(1534),
+      uN = eN(45358),
+      KN = eN(45365),
+      HN = eN(45381);
+    const FN = new tN.e;
+    let fN = {};
 
-    function mt(tt) {
-      return kt[tt]
+    function rN(NN) {
+      return fN[NN]
     }
-    const Tt = new At.e;
+    const dN = new VN.d;
 
-    function Ot(tt) {
-      return Tt.add(tt)
+    function LN(NN) {
+      return dN.add(NN)
     }
 
-    function rt(tt) {
-      Tt.callEach(tt, "a roster listener")
-    }(0, Gt.m)(bt.W, (tt => {
-      const pt = (0, Ut.h)(bt.W, tt);
-      if (void 0 === pt) return;
-      const ht = pt.NA.some((tt => {
+    function BN(NN) {
+      dN.callEach(NN, "a roster listener")
+    }(0, HN.l)(uN.W, (NN => {
+      const nN = (0, KN.e)(uN.W, NN);
+      if (void 0 === nN) return;
+      const eN = nN.WV.some((NN => {
           let {
-            wA: pt,
-            xA: ht
-          } = tt;
-          return null !== ht && et.has(pt) && et.getName(pt) !== ht
+            zV: nN,
+            qV: eN
+          } = NN;
+          return null !== eN && FN.has(nN) && FN.getName(nN) !== eN
         })),
         {
-          added: Lt,
-          removed: At,
-          settingChanges: Gt
-        } = et.apply(pt),
-        kt = new Set;
-      for (const Rt of Gt)
-        for (const tt in Rt.settings) kt.add(tt);
-      const mt = ht || Lt.length > 0 || At.length > 0;
-      (mt || kt.has("hideNameSeed")) && function() {
-        const tt = new Map;
-        for (const pt of et.ids()) {
-          const ht = et.getName(pt),
-            Lt = et.getSetting(pt, "hideNameSeed");
-          void 0 !== ht && void 0 !== Lt && null !== Lt && tt.set(ht, Lt)
+          added: tN,
+          removed: VN,
+          settingChanges: HN
+        } = FN.apply(nN),
+        fN = new Set;
+      for (const ON of HN)
+        for (const NN in ON.settings) fN.add(NN);
+      const rN = eN || tN.length > 0 || VN.length > 0;
+      (rN || fN.has("hideNameSeed")) && function() {
+        const NN = new Map;
+        for (const nN of FN.ids()) {
+          const eN = FN.getName(nN),
+            tN = FN.getSetting(nN, "hideNameSeed");
+          void 0 !== eN && void 0 !== tN && null !== tN && NN.set(eN, tN)
         }
-        Rt.e.replaceAll(tt)
-      }(), rt({
+        ON.d.replaceAll(NN)
+      }(), BN({
         kind: "roster",
-        members: mt,
-        settings: kt
+        members: rN,
+        settings: fN
       })
-    })), (0, Gt.m)(bt.K, (tt => {
-      const pt = (0, Ut.h)(bt.K, tt);
-      if (void 0 !== pt) {
+    })), (0, HN.l)(uN.P, (NN => {
+      const nN = (0, KN.e)(uN.P, NN);
+      if (void 0 !== nN) {
         for (const {
-            xL: tt,
-            HL: ht,
-            VL: Lt
+            nO: NN,
+            eO: eN,
+            tO: tN
           }
-          of pt) kt[tt] = {
-          ...kt[tt],
-          [ht]: Lt
+          of nN) fN[NN] = {
+          ...fN[NN],
+          [eN]: tN
         };
-        rt({
+        BN({
           kind: "cosmetics",
-          updates: pt
+          updates: nN
         })
       }
-    })), (0, Gt.f)((() => {
-      et.clear(), kt = {}, Rt.e.clear(), rt({
+    })), (0, HN.f)((() => {
+      FN.clear(), fN = {}, ON.d.clear(), BN({
         kind: "reset",
         resume: !1
       })
-    })), (0, Gt.i)((() => {
-      et.clear(), rt({
+    })), (0, HN.h)((() => {
+      FN.clear(), BN({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  58763: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      packetTapSource: () => Tt
+  58827: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      packetTapSource: () => dN
     });
-    var Lt = ht(2419),
-      Rt = ht(45426),
-      At = ht(7131),
-      bt = ht(45667),
-      Ut = ht(40094),
-      Gt = ht(22),
-      et = ht(7139);
+    var tN = eN(2468),
+      ON = eN(45324),
+      VN = eN(7204),
+      uN = eN(45584),
+      KN = eN(40084),
+      HN = eN(21),
+      FN = eN(7215);
 
-    function kt(tt) {
-      const pt = tt.host(),
-        ht = [],
-        Lt = [NaN, NaN, NaN];
-      let At = Number.MAX_SAFE_INTEGER,
-        bt = !1;
-      if (null !== pt && void 0 !== pt && pt.isCoreRunning)
-        if (pt.api.readPosition(pt.api.localId, Lt)) {
-          bt = pt.chunks.isLoaded(Lt[0], Lt[1], Lt[2]);
-          const tt = pt.api.apiView;
-          At = Math.max(Math.abs(Rt.y.localVel(tt, 0, 0)), Math.abs(Rt.y.localVel(tt, 0, 1)), Math.abs(Rt.y.localVel(tt, 0, 2))), bt || ht.push("the player's chunk isn't stored")
-        } else ht.push("the local player hasn't spawned");
-      else ht.push("no game session");
-      const Ut = tt.header();
-      let kt = !0;
-      if (tt.rendererBound()) {
-        var mt, Tt;
-        const tt = null !== (mt = null === Ut || void 0 === Ut ? void 0 : Ut.firstView) && void 0 !== mt ? mt : et.X.NotYet,
-          pt = null !== (Tt = null === Ut || void 0 === Ut ? void 0 : Ut.renderPending) && void 0 !== Tt ? Tt : 0;
-        tt === et.X.NotYet && (kt = !1, ht.push("the first view hasn't drawn")), 0 !== pt && (kt = !1, ht.push(`${pt} renderer jobs pending`))
+    function fN(NN) {
+      const nN = NN.host(),
+        eN = [],
+        tN = [NaN, NaN, NaN];
+      let VN = Number.MAX_SAFE_INTEGER,
+        uN = !1;
+      if (null !== nN && void 0 !== nN && nN.isCoreRunning)
+        if (nN.api.readPosition(nN.api.localId, tN)) {
+          uN = nN.chunks.isLoaded(tN[0], tN[1], tN[2]);
+          const NN = nN.api.apiView;
+          VN = Math.max(Math.abs(ON.v.localVel(NN, 0, 0)), Math.abs(ON.v.localVel(NN, 0, 1)), Math.abs(ON.v.localVel(NN, 0, 2))), uN || eN.push("the player's chunk isn't stored")
+        } else eN.push("the local player hasn't spawned");
+      else eN.push("no game session");
+      const KN = NN.header();
+      let fN = !0;
+      if (NN.rendererBound()) {
+        var rN, dN;
+        const NN = null !== (rN = null === KN || void 0 === KN ? void 0 : KN.firstView) && void 0 !== rN ? rN : FN.Y.NotYet,
+          nN = null !== (dN = null === KN || void 0 === KN ? void 0 : KN.renderPending) && void 0 !== dN ? dN : 0;
+        NN === FN.Y.NotYet && (fN = !1, eN.push("the first view hasn't drawn")), 0 !== nN && (fN = !1, eN.push(`${nN} renderer jobs pending`))
       }
-      const Ot = bt ? 0 : 1;
+      const LN = uN ? 0 : 1;
       return {
-        gameState: Gt.b.get("gameState"),
-        playerChunkReady: bt,
-        pendingChunks: Ot,
+        gameState: HN.d.get("gameState"),
+        playerChunkReady: uN,
+        pendingChunks: LN,
         pendingByQueue: {
-          playerChunk: Ot
+          playerChunk: LN
         },
-        sceneReady: kt,
-        notReady: ht,
-        playerPosition: Lt,
-        playerSpeed: At
+        sceneReady: fN,
+        notReady: eN,
+        playerPosition: tN,
+        playerSpeed: VN
       }
     }
-    const mt = [
+    const rN = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -145,136 +145,136 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function Tt(tt) {
-      const pt = () => {
-          const tt = (0, Ut.k)();
-          return null !== tt && void 0 !== tt && tt.isCoreRunning ? tt : null
+    function dN(NN) {
+      const nN = () => {
+          const NN = (0, KN.i)();
+          return null !== NN && void 0 !== NN && NN.isCoreRunning ? NN : null
         },
-        ht = [0, 0, 0];
+        eN = [0, 0, 0];
       return {
         loadState: () => {
-          const ht = kt({
-              host: Ut.k,
-              ...tt
+          const eN = fN({
+              host: KN.i,
+              ...NN
             }),
-            Lt = pt(),
-            [At, bt, Gt] = ht.playerPosition;
-          let et = 0;
-          if (Lt && Number.isFinite(At) && Number.isFinite(bt) && Number.isFinite(Gt))
-            for (const [tt, pt, Ut] of mt) Lt.chunks.isLoaded(At + tt * Rt.L, bt + pt * Rt.L, Gt + Ut * Rt.L) || et++;
-          else et = 1;
+            tN = nN(),
+            [VN, uN, HN] = eN.playerPosition;
+          let FN = 0;
+          if (tN && Number.isFinite(VN) && Number.isFinite(uN) && Number.isFinite(HN))
+            for (const [NN, nN, KN] of rN) tN.chunks.isLoaded(VN + NN * ON.D, uN + nN * ON.D, HN + KN * ON.D) || FN++;
+          else FN = 1;
           return {
-            ...ht,
-            pendingChunks: et,
+            ...eN,
+            pendingChunks: FN,
             pendingByQueue: {
-              ...ht.pendingByQueue,
-              toRequest: et,
+              ...eN.pendingByQueue,
+              toRequest: FN,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var pt, ht;
-          return null !== (pt = null === (ht = tt.header()) || void 0 === ht ? void 0 : ht.tickIndex) && void 0 !== pt ? pt : null
+          var nN, eN;
+          return null !== (nN = null === (eN = NN.header()) || void 0 === eN ? void 0 : eN.tickIndex) && void 0 !== nN ? nN : null
         },
         pose: () => {
-          const tt = pt();
-          if (null === tt || void 0 === tt || !tt.api.readPosition(tt.api.localId, ht)) return null;
-          const Lt = tt.api.apiView;
+          const NN = nN();
+          if (null === NN || void 0 === NN || !NN.api.readPosition(NN.api.localId, eN)) return null;
+          const tN = NN.api.apiView;
           return {
-            p: [ht[0], ht[1], ht[2]],
-            h: Rt.y.heading(Lt, 0),
-            pi: Rt.y.pitch(Lt, 0)
+            p: [eN[0], eN[1], eN[2]],
+            h: ON.v.heading(tN, 0),
+            pi: ON.v.pitch(tN, 0)
           }
         },
         eye: () => {
-          const tt = pt();
-          if (!tt) return null;
-          const ht = tt.api.apiView;
-          return [Rt.y.rRt(ht, 0, 0), Rt.y.rRt(ht, 0, 1), Rt.y.rRt(ht, 0, 2)]
+          const NN = nN();
+          if (!NN) return null;
+          const eN = NN.api.apiView;
+          return [ON.v.FON(eN, 0, 0), ON.v.FON(eN, 0, 1), ON.v.FON(eN, 0, 2)]
         },
-        look: tt => {
-          const ht = pt();
-          return !!ht && (ht.clientApi.turnCamera([tt[0], tt[1], tt[2]], 0), !0)
+        look: NN => {
+          const eN = nN();
+          return !!eN && (eN.clientApi.turnCamera([NN[0], NN[1], NN[2]], 0), !0)
         },
-        move: tt => {
-          var ht;
-          const Lt = pt();
-          return null !== (ht = null === Lt || void 0 === Lt ? void 0 : Lt.padMove(tt.x, tt.y, tt.speed, tt.headingOffset, tt.padBits, 0)) && void 0 !== ht && ht
+        move: NN => {
+          var eN;
+          const tN = nN();
+          return null !== (eN = null === tN || void 0 === tN ? void 0 : tN.padMove(NN.x, NN.y, NN.speed, NN.headingOffset, NN.padBits, 0)) && void 0 !== eN && eN
         },
-        blockAt: (tt, ht, Lt) => {
-          const Rt = pt();
-          return Rt ? Rt.chunks.Vk(tt, ht, Lt) : null
+        blockAt: (NN, eN, tN) => {
+          const ON = nN();
+          return ON ? ON.chunks.zf(NN, eN, tN) : null
         },
-        roomPlayers: () => bt.c.ids().length,
+        roomPlayers: () => uN.f.ids().length,
         otherPlayerNames: () => {
-          var tt;
-          const ht = null === (tt = pt()) || void 0 === tt ? void 0 : tt.api.localId;
-          return bt.c.ids().filter((tt => +tt !== ht)).map((tt => bt.c.getName(tt))).filter((tt => !!tt))
+          var NN;
+          const eN = null === (NN = nN()) || void 0 === NN ? void 0 : NN.api.localId;
+          return uN.f.ids().filter((NN => +NN !== eN)).map((NN => uN.f.getName(NN))).filter((NN => !!NN))
         },
-        clientOption: tt => Lt.d.values[tt],
-        onTicks: tt => (0, At.B)((pt => {
-          pt > 0 && tt()
+        clientOption: NN => tN.e.values[NN],
+        onTicks: NN => (0, VN.w)((nN => {
+          nN > 0 && NN()
         }))
       }
     }
   },
-  43344: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt
+  43352: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => tN
     });
-    class Lt {
+    class tN {
       constructor() {
         this.members = new Map
       }
-      apply(tt) {
-        const pt = {
+      apply(NN) {
+        const nN = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Lt of tt.NA) {
-          let tt = this.members.get(Lt.wA);
-          if (tt || (tt = {
+        for (const tN of NN.WV) {
+          let NN = this.members.get(tN.zV);
+          if (NN || (NN = {
               name: null,
               settings: {}
-            }, this.members.set(Lt.wA, tt), pt.added.push(Lt.wA)), null !== Lt.xA && (tt.name = Lt.xA), null !== Lt.HA || Lt.VA.length > 0) {
-            const ht = null === Lt.HA ? {} : JSON.parse(Lt.HA);
-            Object.assign(tt.settings, ht);
-            for (const pt of Lt.VA) delete tt.settings[pt], ht[pt] = void 0;
-            pt.settingChanges.push({
-              playerId: Lt.wA,
-              settings: ht
+            }, this.members.set(tN.zV, NN), nN.added.push(tN.zV)), null !== tN.qV && (NN.name = tN.qV), null !== tN.AV || tN.nu.length > 0) {
+            const eN = null === tN.AV ? {} : JSON.parse(tN.AV);
+            Object.assign(NN.settings, eN);
+            for (const nN of tN.nu) delete NN.settings[nN], eN[nN] = void 0;
+            nN.settingChanges.push({
+              playerId: tN.zV,
+              settings: eN
             })
           }
         }
-        for (const Lt of tt.cA) {
-          const tt = this.members.get(Lt);
-          var ht;
-          if (tt) this.members.delete(Lt), pt.removed.push({
-            playerId: Lt,
-            name: null !== (ht = tt.name) && void 0 !== ht ? ht : void 0
+        for (const tN of NN.eu) {
+          const NN = this.members.get(tN);
+          var eN;
+          if (NN) this.members.delete(tN), nN.removed.push({
+            playerId: tN,
+            name: null !== (eN = NN.name) && void 0 !== eN ? eN : void 0
           })
         }
-        return pt
+        return nN
       }
-      has(tt) {
-        return this.members.has(tt)
+      has(NN) {
+        return this.members.has(NN)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(tt) {
-        var pt, ht;
-        return null !== (pt = null === (ht = this.members.get(tt)) || void 0 === ht ? void 0 : ht.name) && void 0 !== pt ? pt : void 0
+      getName(NN) {
+        var nN, eN;
+        return null !== (nN = null === (eN = this.members.get(NN)) || void 0 === eN ? void 0 : eN.name) && void 0 !== nN ? nN : void 0
       }
-      getSettings(tt) {
-        var pt;
-        return null === (pt = this.members.get(tt)) || void 0 === pt ? void 0 : pt.settings
+      getSettings(NN) {
+        var nN;
+        return null === (nN = this.members.get(NN)) || void 0 === nN ? void 0 : nN.settings
       }
-      getSetting(tt, pt) {
-        var ht;
-        return null === (ht = this.members.get(tt)) || void 0 === ht ? void 0 : ht.settings[pt]
+      getSetting(NN, nN) {
+        var eN;
+        return null === (eN = this.members.get(NN)) || void 0 === eN ? void 0 : eN.settings[nN]
       }
       clear() {
         this.members.clear()
@@ -283,4 +283,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

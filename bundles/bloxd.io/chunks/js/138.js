@@ -1,218 +1,218 @@
 export const id = 138;
 export const ids = [138, 198];
 export const modules = {
-  11601: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Sp
+  11781: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      default: () => An
     });
-    var Lt = ht(1857),
-      Rt = ht(22),
-      At = ht(6659),
-      bt = ht(64),
-      Ut = ht(1760);
-    var Gt = ht(2391),
-      et = ht(1847),
-      kt = ht(1631),
-      mt = ht(1418),
-      Tt = ht(11607),
-      Ot = ht(11613),
-      rt = ht(11615),
-      ft = ht(2755),
-      Kt = ht(707),
-      it = ht(1348),
-      qt = ht(1413),
-      ot = ht(26),
-      It = ht(1452),
-      Qt = ht(2169),
-      Yt = ht(97),
-      Bt = ht(781),
-      Dt = ht(2623),
-      Mt = ht(1605),
-      Ct = ht(1750),
-      jt = ht(5828),
-      lt = ht(6432),
-      Xt = ht(6168),
-      st = ht(6084),
-      dt = ht(5642),
-      Wt = ht(2767),
-      ut = ht(118),
-      Pt = ht(11618),
-      gt = ht(123),
-      Ft = ht(421),
-      nt = ht(741),
-      vt = ht(6115),
-      Zt = ht(417),
-      yt = ht(5687),
-      Nt = ht(2707),
-      wt = ht(5543),
-      xt = ht(1640),
-      Ht = ht(1771),
-      Vt = ht(7316),
-      ct = ht(1823),
-      zt = ht(11629),
-      Et = ht(5445),
-      St = ht(1504);
+    var tN = eN(1886),
+      ON = eN(21),
+      VN = eN(6700),
+      uN = eN(77),
+      KN = eN(1791);
+    var HN = eN(2428),
+      FN = eN(1875),
+      fN = eN(1666),
+      rN = eN(1441),
+      dN = eN(11784),
+      LN = eN(11792),
+      BN = eN(11794),
+      jN = eN(2840),
+      TN = eN(730),
+      hN = eN(1375),
+      RN = eN(1434),
+      XN = eN(27),
+      YN = eN(1478),
+      gN = eN(2152),
+      JN = eN(125),
+      iN = eN(817),
+      wN = eN(2707),
+      ZN = eN(1635),
+      bN = eN(1783),
+      GN = eN(5918),
+      sN = eN(6479),
+      cN = eN(6258),
+      oN = eN(6184),
+      yN = eN(5712),
+      CN = eN(2859),
+      MN = eN(138),
+      DN = eN(11803),
+      pN = eN(143),
+      vN = eN(429),
+      IN = eN(757),
+      SN = eN(6213),
+      kN = eN(423),
+      UN = eN(5762),
+      QN = eN(2788),
+      lN = eN(5629),
+      xN = eN(1670),
+      aN = eN(1811),
+      PN = eN(7408),
+      EN = eN(1862),
+      mN = eN(11817),
+      WN = eN(5523),
+      zN = eN(1521);
 
-    function Jt() {
-      (0, bt.useEffect)((() => {
-        Et.f.skipPlayWait()
+    function qN() {
+      (0, uN.useEffect)((() => {
+        WN.f.skipPlayWait()
       }), [])
     }
 
-    function tp(tt) {
+    function AN(NN) {
       let {
-        onApply: pt,
-        onSkip: ht
-      } = tt;
+        onApply: nN,
+        onSkip: eN
+      } = NN;
       const {
-        t: Lt
-      } = (0, mt.A)();
-      return Jt(), (0, St.jsx)(xt.k, {
+        t: tN
+      } = (0, rN.D)();
+      return qN(), (0, zN.jsx)(xN.i, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, St.jsxs)("div", {
+        subtitle: (0, zN.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [Lt("customTexturePack:downloadPrompt"), (0, St.jsx)("div", {
+          children: [tN("customTexturePack:downloadPrompt"), (0, zN.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: Lt("customTexturePack:authorWarning")
-          }), (0, St.jsx)("div", {
+            children: tN("customTexturePack:authorWarning")
+          }), (0, zN.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: Lt("customTexturePack:existingPackSaved")
+            children: tN("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: pt
+          onClick: nN
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: ht
+          onClick: eN
         }
       })
     }
 
-    function pp(tt) {
+    function Nn(NN) {
       let {
-        onRetry: pt,
-        onSkip: ht
-      } = tt;
-      return Jt(), (0, St.jsx)(xt.k, {
+        onRetry: nN,
+        onSkip: eN
+      } = NN;
+      return qN(), (0, zN.jsx)(xN.i, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: pt
+          onClick: nN
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: ht
+          onClick: eN
         }
       })
     }
-    async function hp(tt, pt) {
-      let ht = !1;
-      const Lt = kt.NotificationProvider.showCustomPopup({
-          body: pt => tt((() => {
-            ht = !0, pt()
-          }), pt),
+    async function nn(NN, nN) {
+      let eN = !1;
+      const tN = fN.NotificationProvider.showCustomPopup({
+          body: nN => NN((() => {
+            eN = !0, nN()
+          }), nN),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        Rt = () => {
-          Lt.tearDownNotification()
+        ON = () => {
+          tN.tearDownNotification()
         };
-      return null === pt || void 0 === pt || pt.addEventListener("abort", Rt, {
+      return null === nN || void 0 === nN || nN.addEventListener("abort", ON, {
         once: !0
-      }), await Lt.getResult(), null === pt || void 0 === pt || pt.removeEventListener("abort", Rt), ht && !(null !== pt && void 0 !== pt && pt.aborted)
+      }), await tN.getResult(), null === nN || void 0 === nN || nN.removeEventListener("abort", ON), eN && !(null !== nN && void 0 !== nN && nN.aborted)
     }
 
-    function Lp(tt) {
-      return hp(((tt, pt) => (0, St.jsx)(pp, {
-        onRetry: tt,
-        onSkip: pt
-      })), tt)
+    function en(NN) {
+      return nn(((NN, nN) => (0, zN.jsx)(Nn, {
+        onRetry: NN,
+        onSkip: nN
+      })), NN)
     }
 
-    function Rp() {
-      return hp(((tt, pt) => (0, St.jsx)(tp, {
-        onApply: tt,
-        onSkip: pt
+    function tn() {
+      return nn(((NN, nN) => (0, zN.jsx)(AN, {
+        onApply: NN,
+        onSkip: nN
       })))
     }
-    Rp.failed = (tt, pt) => (0, ct.g)(pt) ? Promise.resolve(!1) : Lp();
-    let Ap = {
+    tn.failed = (NN, nN) => (0, EN.h)(nN) ? Promise.resolve(!1) : en();
+    let On = {
       wanted: !1
     };
-    let bp = null;
+    let Vn = null;
 
-    function Up(tt) {
-      tt.setGamePackConfirm(Rp), bp = tt
+    function un(NN) {
+      NN.setGamePackConfirm(tn), Vn = NN
     }
-    var Gp = ht(2680),
-      ep = ht(39),
-      kp = ht(5653),
-      mp = ht(7374);
-    const Tp = 1e4;
-    async function Op(tt, pt) {
-      const ht = await (0, Vt.e)(pt);
-      if (ht) return {
-        pack: ht,
-        key: pt
+    var Kn = eN(2757),
+      Hn = eN(40),
+      Fn = eN(5726),
+      fn = eN(7475);
+    const rn = 1e4;
+    async function dn(NN, nN) {
+      const eN = await (0, PN.d)(nN);
+      if (eN) return {
+        pack: eN,
+        key: nN
       };
-      const Lt = await it.userContextManager.getCurrentUserContext(),
-        Rt = (await ct.d.getGame(Lt, tt, !0)).customTexturePackKey;
-      if (!Rt) return null;
-      const At = await (0, Vt.e)(Rt);
-      if (!At) throw new Error("The texture pack could not be found");
+      const tN = await hN.userContextManager.getCurrentUserContext(),
+        ON = (await EN.d.getGame(tN, NN, !0)).customTexturePackKey;
+      if (!ON) return null;
+      const VN = await (0, PN.d)(ON);
+      if (!VN) throw new Error("The texture pack could not be found");
       return {
-        pack: At,
-        key: Rt
+        pack: VN,
+        key: ON
       }
     }
 
-    function rp(tt) {
+    function Ln(NN) {
       let {
-        schematicId: pt,
-        texturePackKey: ht,
-        fetched: Lt,
-        onClose: Rt
-      } = tt;
-      const [At, Ut] = (0, bt.useState)("prompt"), [Gt, et] = (0, bt.useState)(null), kt = (0, Gp.d)();
+        schematicId: nN,
+        texturePackKey: eN,
+        fetched: tN,
+        onClose: ON
+      } = NN;
+      const [VN, KN] = (0, uN.useState)("prompt"), [HN, FN] = (0, uN.useState)(null), fN = (0, Kn.e)();
 
-      function mt() {
-        Rt()
+      function rN() {
+        ON()
       }
-      return "prompt" === At ? (0, St.jsx)(tp, {
+      return "prompt" === VN ? (0, zN.jsx)(AN, {
         onApply: async function() {
-          Ut("downloading");
+          KN("downloading");
           try {
-            const tt = null !== Lt && void 0 !== Lt ? Lt : await Op(pt, ht);
-            if (!kt.current) return;
-            if (!tt) return void Rt();
-            if ((0, yt.l)(tt.pack)) return void Ut("refused");
-            const At = wt.b.toJson(),
-              bt = wt.b.isUsingTemporaryTexturePack() ? "customGame" : "player";
-            if (wt.b.setFromJson(tt.pack, "customGame"), await wt.b.saveTemporaryTexturePack(tt.key), kt.current) return void(0, Qt.reloadBloxd)();
-            wt.b.setFromJson(At, bt), await (0, kp.r)(ep.f)
-          } catch (tt) {
-            et(tt instanceof Error ? tt.message : String(tt)), Ut("error")
+            const NN = null !== tN && void 0 !== tN ? tN : await dn(nN, eN);
+            if (!fN.current) return;
+            if (!NN) return void ON();
+            if ((0, UN.l)(NN.pack)) return void KN("refused");
+            const VN = lN.c.toJson(),
+              uN = lN.c.isUsingTemporaryTexturePack() ? "customGame" : "player";
+            if (lN.c.setFromJson(NN.pack, "customGame"), await lN.c.saveTemporaryTexturePack(NN.key), fN.current) return void(0, gN.reloadBloxd)();
+            lN.c.setFromJson(VN, uN), await (0, Fn.s)(Hn.e)
+          } catch (NN) {
+            FN(NN instanceof Error ? NN.message : String(NN)), KN("error")
           }
         },
-        onSkip: mt
-      }) : "downloading" === At ? (0, St.jsx)(xt.k, {
+        onSkip: rN
+      }) : "downloading" === VN ? (0, zN.jsx)(xN.i, {
         icon: "download",
         title: "customTexturePack:downloading",
-        subtitle: (0, St.jsx)("div", {
+        subtitle: (0, zN.jsx)("div", {
           className: "CustomTexturePackDownloaderLogoLoaderContainer",
-          children: (0, St.jsx)(Ht.b, {
+          children: (0, zN.jsx)(aN.c, {
             showFace: !0
           })
         })
-      }) : "error" === At ? (0, St.jsx)(xt.k, {
+      }) : "error" === VN ? (0, zN.jsx)(xN.i, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
-        subtitle: Gt,
+        subtitle: HN,
         confirm: {
           text: "customTexturePack:refreshPage",
           onClick: () => {
@@ -221,122 +221,122 @@ export const modules = {
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: mt
+          onClick: rN
         }
-      }) : "refused" === At ? (0, St.jsx)(xt.k, {
+      }) : "refused" === VN ? (0, zN.jsx)(xN.i, {
         icon: "face-worried",
         title: "customTexturePack:cantApplyTitle",
         subtitle: "customTexturePack:gamePackHasExternalUrls",
         confirm: {
           text: "general:continue",
-          onClick: mt
+          onClick: rN
         }
       }) : null
     }
-    async function fp(tt, pt) {
-      await wt.b.indexedDbValuesAreLoaded();
-      const ht = await it.userContextManager.getCurrentUserContext(),
-        Lt = (0, nt.o)(tt);
-      let Rt;
+    async function Bn(NN, nN) {
+      await lN.c.indexedDbValuesAreLoaded();
+      const eN = await hN.userContextManager.getCurrentUserContext(),
+        tN = (0, IN.o)(NN);
+      let ON;
       try {
-        Rt = await (0, Vt.f)(ht, Lt)
-      } catch (et) {
-        return console.error("Failed to get game", et), void(null !== pt && void 0 !== pt && pt.aborted || (0, ct.g)(et) || wt.b.isUsingCustomGameTexturePack(Lt) || !await Lp(pt) || await fp(tt, pt))
+        ON = await (0, PN.e)(eN, tN)
+      } catch (FN) {
+        return console.error("Failed to get game", FN), void(null !== nN && void 0 !== nN && nN.aborted || (0, EN.h)(FN) || lN.c.isUsingCustomGameTexturePack(tN) || !await en(nN) || await Bn(NN, nN))
       }
-      if (null !== pt && void 0 !== pt && pt.aborted) return;
-      const At = Rt.customTexturePackKey;
-      if (!At) return void(wt.b.isUsingTemporaryTexturePack() && ((0, Qt.reloadBloxd)(), await new Promise((() => {}))));
-      if (wt.b.isUsingTemporaryTexturePack() && wt.b.getTemporaryTexturePackSource() === At) return;
-      let bt;
-      if (!wt.b.isUsingTemporaryTexturePack() && wt.b.getId() === Nt.s.CUSTOM) {
-        let tt, ht;
+      if (null !== nN && void 0 !== nN && nN.aborted) return;
+      const VN = ON.customTexturePackKey;
+      if (!VN) return void(lN.c.isUsingTemporaryTexturePack() && ((0, gN.reloadBloxd)(), await new Promise((() => {}))));
+      if (lN.c.isUsingTemporaryTexturePack() && lN.c.getTemporaryTexturePackSource() === VN) return;
+      let uN;
+      if (!lN.c.isUsingTemporaryTexturePack() && lN.c.getId() === QN.s.CUSTOM) {
+        let NN, eN;
         try {
-          tt = await Promise.race([Op(Lt, At), new Promise((tt => {
-            ht = window.setTimeout(tt, Tp)
+          NN = await Promise.race([dn(tN, VN), new Promise((NN => {
+            eN = window.setTimeout(NN, rn)
           }))])
-        } catch (et) {
-          console.error("Failed to fetch the game's texture pack to compare", et)
+        } catch (FN) {
+          console.error("Failed to fetch the game's texture pack to compare", FN)
         } finally {
-          window.clearTimeout(ht)
+          window.clearTimeout(eN)
         }
-        if (null !== pt && void 0 !== pt && pt.aborted || null === tt) return;
-        if (void 0 !== tt && !(0, yt.l)(tt.pack) && (0, mp.b)(tt.pack, wt.b.toJson())) return void wt.b.noteOwnPackIsGamePack(tt.key);
-        bt = tt
+        if (null !== nN && void 0 !== nN && nN.aborted || null === NN) return;
+        if (void 0 !== NN && !(0, UN.l)(NN.pack) && (0, fn.d)(NN.pack, lN.c.toJson())) return void lN.c.noteOwnPackIsGamePack(NN.key);
+        uN = NN
       }
-      const Ut = kt.NotificationProvider.showCustomPopup({
-          body: tt => (0, St.jsx)(rp, {
-            schematicId: Lt,
-            texturePackKey: At,
-            fetched: bt,
-            onClose: tt
+      const KN = fN.NotificationProvider.showCustomPopup({
+          body: NN => (0, zN.jsx)(Ln, {
+            schematicId: tN,
+            texturePackKey: VN,
+            fetched: uN,
+            onClose: NN
           }),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        Gt = () => {
-          Ut.tearDownNotification()
+        HN = () => {
+          KN.tearDownNotification()
         };
-      null === pt || void 0 === pt || pt.addEventListener("abort", Gt, {
+      null === nN || void 0 === nN || nN.addEventListener("abort", HN, {
         once: !0
-      }), await Ut.getResult(), null === pt || void 0 === pt || pt.removeEventListener("abort", Gt)
+      }), await KN.getResult(), null === nN || void 0 === nN || nN.removeEventListener("abort", HN)
     }
-    var Kp = ht(4293),
-      ip = ht(6097),
-      qp = ht(6076),
-      op = ht(2232),
-      Ip = ht(11632),
-      Qp = ht(2215),
-      Yp = ht(11634),
-      Bp = ht(2689),
-      Dp = ht(11642),
-      Mp = ht(5890);
-    class Cp extends Error {
+    var jn = eN(4364),
+      Tn = eN(6204),
+      hn = eN(6171),
+      Rn = eN(2236),
+      Xn = eN(11819),
+      Yn = eN(2196),
+      gn = eN(11823),
+      Jn = eN(2761),
+      wn = eN(11825),
+      Zn = eN(5991);
+    class bn extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var jp = ht(6712),
-      lp = ht(11648),
-      Xp = ht(1526),
-      sp = ht(2165),
-      dp = ht(1026),
-      Wp = ht(11651),
-      Pp = ht(1180),
-      gp = ht(11653),
-      Fp = ht(1815),
-      np = ht(1194),
-      vp = ht(2984),
-      Zp = ht(914);
+    var Gn = eN(6759),
+      sn = eN(11833),
+      cn = eN(1542),
+      yn = eN(2146),
+      Cn = eN(1060),
+      Mn = eN(11840),
+      Dn = eN(1224),
+      pn = eN(11846),
+      vn = eN(1855),
+      In = eN(1241),
+      Sn = eN(3096),
+      kn = eN(935);
 
-    function yp() {
-      !(0, Zp.i)("portrait_fov_v1") && (0, np.g)() && ((0, Zp.p)("portrait_fov_v1"), (0, vp.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Fp.flushClientAnalyticsEvents)())
+    function Un() {
+      !(0, kn.k)("portrait_fov_v1") && (0, In.e)() && ((0, kn.o)("portrait_fov_v1"), (0, Sn.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, vn.flushClientAnalyticsEvents)())
     }
-    var Np = ht(1166);
+    var Qn = eN(1211);
 
-    function wp(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Pt.g)();
-      const Rt = (0, Pt.e)((0, ut.e)(tt, pt), Lt);
-      return void 0 === ht ? Rt : (0, ut.r)(Rt, ht)
+    function xn(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, DN.k)();
+      const ON = (0, DN.h)((0, MN.d)(NN, nN), tN);
+      return void 0 === eN ? ON : (0, MN.r)(ON, eN)
     }
 
-    function xp() {
-      Gt.gameBridge.send("setLookSensitivity", (0, gp.c)())
+    function an() {
+      HN.gameBridge.send("setLookSensitivity", (0, pn.c)())
     }
-    const Hp = 45e3;
+    const Pn = 45e3;
 
-    function Vp(tt) {
-      return ft.c.setupDiscordLobby(tt, "classic").then((() => ({
+    function En(NN) {
+      return jN.d.setupDiscordLobby(NN, "classic").then((() => ({
         next: "matchmake",
-        discordContext: tt
-      }))).catch((tt => (console.error("Failed to setup discord lobby", tt), {
+        discordContext: NN
+      }))).catch((NN => (console.error("Failed to setup discord lobby", NN), {
         next: "back"
       })))
     }
 
-    function cp(tt) {
-      switch (tt.next) {
+    function mn(NN) {
+      switch (NN.next) {
         case "joinWithContext":
-          return Vp(tt.discordContext);
+          return En(NN.discordContext);
         case "discordLogin":
           return {
             next: "discordLogin"
@@ -348,619 +348,619 @@ export const modules = {
       }
     }
 
-    function zp(tt) {
-      if (null === tt || void 0 === tt || !tt.isError()) return !1;
-      const pt = tt.asError();
-      return pt.code === Kt.k.REQUEST_TO_MATCHMAKING && !(0, sp.d)(pt.debugResult.error)
+    function Wn(NN) {
+      if (null === NN || void 0 === NN || !NN.isError()) return !1;
+      const nN = NN.asError();
+      return nN.code === TN.n.REQUEST_TO_MATCHMAKING && !(0, yn.d)(nN.debugResult.error)
     }
 
-    function ap(tt) {
-      return !0 === (null === tt || void 0 === tt ? void 0 : tt.isError()) && !0 === tt.asError().debugResult.serverWaitEnded
+    function zn(NN) {
+      return !0 === (null === NN || void 0 === NN ? void 0 : NN.isError()) && !0 === NN.asError().debugResult.serverWaitEnded
     }
-    async function Ep(tt, pt, ht, Lt) {
-      const bt = (0, jp.I)(pt);
-      async function Ut(tt, pt, ht, Ut) {
-        if (Ut.aborted) return null;
-        null === Rt.b.get("gameEntrySource") && (0, Rt.k)("directPlayUrl"), dp.A && (0, zt.loadWasmPlay)().catch((() => {})), Rt.b.set({
+    async function qn(NN, nN, eN, tN) {
+      const uN = (0, Gn.E)(nN);
+      async function KN(NN, nN, eN, KN) {
+        if (KN.aborted) return null;
+        null === ON.d.get("gameEntrySource") && (0, ON.o)("directPlayUrl"), Cn.F && (0, mN.loadWasmPlay)().catch((() => {})), ON.d.set({
           gameState: "findingLobby"
-        }), ot.m.bm("loadingScreenState", "loadingPage:findingLobby");
-        const et = await it.userContextManager.getCurrentUserContext();
-        et.playerHasRank("admin") || Gt.gameBridge.send("setRequestedReview", null), Gt.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: pt,
-          discordContext: tt instanceof Ft.f ? tt.getSerialisableParams() : null
+        }), XN.k.dr("loadingScreenState", "loadingPage:findingLobby");
+        const FN = await hN.userContextManager.getCurrentUserContext();
+        FN.playerHasRank("admin") || HN.gameBridge.send("setRequestedReview", null), HN.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: nN,
+          discordContext: NN instanceof vN.i ? NN.getSerialisableParams() : null
         });
-        const kt = Et.f.playInputAt();
-        (0, op.h)(null !== kt && void 0 !== kt ? kt : performance.now()), Lt.fromTap = null !== kt, Lt.mark("phase_join_started");
-        const mt = await async function(tt, pt, ht, Lt, Rt, bt, Ut) {
+        const fN = WN.f.playInputAt();
+        (0, Rn.j)(null !== fN && void 0 !== fN ? fN : performance.now()), tN.fromTap = null !== fN, tN.mark("phase_join_started");
+        const rN = await async function(NN, nN, eN, tN, ON, uN, KN) {
           try {
-            await (0, Np.l)(At.reqLibsLoadedPromise, Hp, "Required libraries timed out")
-          } catch (Gt) {
-            const tt = Gt instanceof Np.g ? `Required libraries still loading after ${Hp/1e3} s: ${(0,At.requiredLibsPending)().join(", ")}` : Gt.toString();
-            return It.d.errorWithCode(tt, Kt.k.LOAD_REQUIRED_LIBS, {
-              error: Gt,
+            await (0, Qn.k)(VN.reqLibsLoadedPromise, Pn, "Required libraries timed out")
+          } catch (HN) {
+            const NN = HN instanceof Qn.d ? `Required libraries still loading after ${Pn/1e3} s: ${(0,VN.requiredLibsPending)().join(", ")}` : HN.toString();
+            return YN.c.errorWithCode(NN, TN.n.LOAD_REQUIRED_LIBS, {
+              error: HN,
               severity: "medium"
             })
           }
-          return ot.m.bm("matchmakeAndPlayStepCompleted", {
-            step: Kt.k.LOAD_REQUIRED_LIBS,
+          return XN.k.dr("matchmakeAndPlayStepCompleted", {
+            step: TN.n.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), Ut.mark("phase_libs"), (0, At.matchmakeAndPlayMaybeUnloaded)(tt, pt, ht, Lt, Rt, bt, Ut)
-        }(tt, pt, ht, et, Ut, bt, Lt), Tt = mt.isError() ? mt.asError() : null;
-        if (Ut.aborted) return Tt && (0, Yp.d)(mt), Gt.gameBridge.send("leaveGame", {
+          }), KN.mark("phase_libs"), (0, VN.matchmakeAndPlayMaybeUnloaded)(NN, nN, eN, tN, ON, uN, KN)
+        }(NN, nN, eN, FN, KN, uN, tN), dN = rN.isError() ? rN.asError() : null;
+        if (KN.aborted) return dN && (0, gn.f)(rN), HN.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== Tt && void 0 !== Tt && Tt.debugResult.pA) return console.log("Join cancelled:", Tt.message), null;
-        if (Tt) return mt;
+        if (null !== dN && void 0 !== dN && dN.debugResult.HV) return console.log("Join cancelled:", dN.message), null;
+        if (dN) return rN;
         const {
-          gameNameWithVariation: Ot,
-          lobbyName: rt
-        } = mt.getValue();
-        return xp(), (0, Xp.O)().setGameViewShown(!0), et.recordJoin(Ot, rt), (0, vt.f)(Ot), (0, Mt.G)(), mt
+          gameNameWithVariation: LN,
+          lobbyName: BN
+        } = rN.getValue();
+        return an(), (0, cn.W)().setGameViewShown(!0), FN.recordJoin(LN, BN), (0, SN.d)(LN), (0, ZN.L)(), rN
       }
-      return bt && (0, Rt.k)("updateRejoin"), (0, Bp.h)((async Rt => {
-        Lt.mark("phase_prepared");
-        const At = qt.h.waitOnCheckFromPlay();
+      return uN && (0, ON.o)("updateRejoin"), (0, Jn.l)((async ON => {
+        tN.mark("phase_prepared");
+        const VN = RN.j.waitOnCheckFromPlay();
         try {
-          var et;
-          let Lt = tt,
-            At = await Ut(Lt, pt, ht, Rt);
-          for (let tt = 0; bt && tt < jp.j; tt++) {
-            if (ap(At)) {
-              if ("string" !== typeof Lt || !(0, Zt.H)(Lt)) break;
-              tt = jp.j - 1, (0, lp.k)(Rt)
+          var FN;
+          let tN = NN,
+            VN = await KN(tN, nN, eN, ON);
+          for (let NN = 0; uN && NN < Gn.k; NN++) {
+            if (zn(VN)) {
+              if ("string" !== typeof tN || !(0, kN.E)(tN)) break;
+              NN = Gn.k - 1, (0, sn.i)(ON)
             }
-            if (!zp(At) || !await (0, jp.L)((0, jp.q)(tt), Rt)) break;
-            Lt = (0, jp.s)(Lt, tt + 1, "string" === typeof Lt && (0, Zt.H)(Lt)), At = await Ut(Lt, pt, ht, Rt)
+            if (!Wn(VN) || !await (0, Gn.F)((0, Gn.q)(NN), ON)) break;
+            tN = (0, Gn.r)(tN, NN + 1, "string" === typeof tN && (0, kN.E)(tN)), VN = await KN(tN, nN, eN, ON)
           }
-          return null !== (et = At) && void 0 !== et && et.isError() && (0, Yp.d)(At), At
-        } catch (kt) {
-          if ((0, Qp.reportClientError)("matchmake_failed", kt, "unexpected"), Gt.gameBridge.send("leaveGame", {
-              reloadPath: Rt.aborted ? null : "/"
-            }), Rt.aborted) return null;
-          throw kt
+          return null !== (FN = VN) && void 0 !== FN && FN.isError() && (0, gn.f)(VN), VN
+        } catch (fN) {
+          if ((0, Yn.reportClientError)("matchmake_failed", fN, "unexpected"), HN.gameBridge.send("leaveGame", {
+              reloadPath: ON.aborted ? null : "/"
+            }), ON.aborted) return null;
+          throw fN
         } finally {
-          At()
+          VN()
         }
-      }), (async tt => {
-        var ht;
-        if (bt) return;
-        const Lt = (0, Mt.A)();
-        null !== Lt && (await Lt, tt.aborted) || (null !== (ht = gt.d[pt]) && void 0 !== ht && ht.playAdBeforeMatchmaking ? (Et.f.skipPlayWait(), await new Promise((tt => {
-          (0, Mt.U)((() => {
-            tt(!0)
+      }), (async NN => {
+        var eN;
+        if (uN) return;
+        const tN = (0, ZN.D)();
+        null !== tN && (await tN, NN.aborted) || (null !== (eN = pN.b[nN]) && void 0 !== eN && eN.playAdBeforeMatchmaking ? (WN.f.skipPlayWait(), await new Promise((NN => {
+          (0, ZN.eb)((() => {
+            NN(!0)
           }), "video_start")
-        }))) : (0, Mt.U)((() => {}), "video_start"))
+        }))) : (0, ZN.eb)((() => {}), "video_start"))
       }))
     }
 
-    function Sp() {
+    function An() {
       const {
-        t: tt
-      } = (0, mt.A)(), pt = (0, et.useNavigatePreserveSearch)(), ht = (0, Lt.p)(), ft = (0, Lt.w)(), qt = (0, bt.useRef)({
-        t: tt,
-        navigate: pt
+        t: NN
+      } = (0, rN.D)(), nN = (0, FN.useNavigatePreserveSearch)(), eN = (0, tN.w)(), jN = (0, tN.I)(), RN = (0, uN.useRef)({
+        t: NN,
+        navigate: nN
       });
-      qt.current = {
-        t: tt,
-        navigate: pt
+      RN.current = {
+        t: NN,
+        navigate: nN
       };
-      const ut = (0, bt.useRef)("");
-      ut.current = ht.pathname + ht.search;
+      const MN = (0, uN.useRef)("");
+      MN.current = eN.pathname + eN.search;
       const {
-        gameState: Ft,
-        clientEscMenuOptions: vt
-      } = (0, Rt.l)(["gameState", "clientEscMenuOptions"]), yt = (0, bt.useRef)(null), Nt = (0, bt.useRef)(!1), wt = (0, bt.useRef)(!1), [xt, Ht] = (0, bt.useState)(0);
-      var Vt;
-      (0, Ut.e)(Xp.c, (() => {
-        wt.current = !0, Ht((tt => tt + 1))
-      })), (0, bt.useEffect)((() => () => {
-        ot.m.bm("leftPlayPage")
-      }), []), (0, Bp.j)(), (0, Bp.l)(), Vt = dp.A, (0, bt.useEffect)((() => {
-        if (!Vt) return;
-        let tt = !0;
-        return (0, zt.loadWasmPlay)().then((pt => {
-          tt && Up(pt)
+        gameState: vN,
+        clientEscMenuOptions: SN
+      } = (0, ON.s)(["gameState", "clientEscMenuOptions"]), UN = (0, uN.useRef)(null), QN = (0, uN.useRef)(!1), lN = (0, uN.useRef)(!1), [xN, aN] = (0, uN.useState)(0);
+      var PN;
+      (0, KN.e)(cn.d, (() => {
+        lN.current = !0, aN((NN => NN + 1))
+      })), (0, uN.useEffect)((() => () => {
+        XN.k.dr("leftPlayPage")
+      }), []), (0, Jn.p)(), (0, Jn.s)(), PN = Cn.F, (0, uN.useEffect)((() => {
+        if (!PN) return;
+        let NN = !0;
+        return (0, mN.loadWasmPlay)().then((nN => {
+          NN && un(nN)
         })).catch((() => {})), () => {
-          var pt;
-          tt = !1, Ap.wanted = !1, null === (pt = bp) || void 0 === pt || pt.setGamePackConfirm(null), bp = null
+          var nN;
+          NN = !1, On.wanted = !1, null === (nN = Vn) || void 0 === nN || nN.setGamePackConfirm(null), Vn = null
         }
-      }), [Vt]), (0, bt.useEffect)((() => {
-        var tt, pt, Lt, bt;
-        (0, At.needGameClientNow)();
-        const Ut = wt.current;
-        wt.current = !1;
+      }), [PN]), (0, uN.useEffect)((() => {
+        var NN, nN, tN, uN;
+        (0, VN.needGameClientNow)();
+        const KN = lN.current;
+        lN.current = !1;
         const {
-          t: mt,
-          navigate: Ct
-        } = qt.current, jt = (0, Kp.q)(ft, ht.search);
-        if (ft.lobbyName && !new URLSearchParams(ht.search).has("lobby")) return void Ct(wp(jt.gameNameWithVariation, jt.lobbyName, jt.review), {
+          t: rN,
+          navigate: bN
+        } = RN.current, GN = (0, jn.m)(jN, eN.search);
+        if (jN.lobbyName && !new URLSearchParams(eN.search).has("lobby")) return void bN(xn(GN.gameNameWithVariation, GN.lobbyName, GN.review), {
           replace: !0
         });
-        let Ft = Promise.resolve({
+        let vN = Promise.resolve({
           next: "matchmake"
         });
-        const vt = new AbortController,
-          xt = (0, Kp.g)(ht.pathname, jt.lobbyName, Rt.b.get("discordContext"));
-        if (ht.pathname === Kp.c) {
-          if (null === xt) return void Ct("/")
-        } else if (!jt.gameNameWithVariation || !(0, Zt.G)(jt.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${jt.gameNameWithVariation}`), void Ct(-1);
-        const Ht = yt.current;
-        if (!Ut && null !== Ht && jt.gameNameWithVariation === Ht.gameNameWithVariation && jt.lobbyName === Ht.lobbyName) return;
-        if (Gt.gameBridge.latest("connectedGame").replay) return void(0, Bp.g)(null);
-        if ("releaseCountdown" === (null === (tt = (0, Wt.k)(jt.gameNameWithVariation)) || void 0 === tt ? void 0 : tt.type)) return console.error(`Game hasn't been released yet: ${jt.gameNameWithVariation}`), void Ct(-1);
-        null !== xt ? Ft = Vp(xt) : (0, Bt.isDiscordClient)() && (0, Kp.k)(jt.lobbyName) && (Ft = (0, Kp.m)(jt.lobbyName, {
-          getActivitySdk: () => Mt.bloxdSdkManager.discordActivity(),
-          getUserContext: () => it.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: ip.b
-        }).then(cp, (() => ({
+        const SN = new AbortController,
+          xN = (0, jn.i)(eN.pathname, GN.lobbyName, ON.d.get("discordContext"));
+        if (eN.pathname === jn.e) {
+          if (null === xN) return void bN("/")
+        } else if (!GN.gameNameWithVariation || !(0, kN.D)(GN.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${GN.gameNameWithVariation}`), void bN(-1);
+        const aN = UN.current;
+        if (!KN && null !== aN && GN.gameNameWithVariation === aN.gameNameWithVariation && GN.lobbyName === aN.lobbyName) return;
+        if (HN.gameBridge.latest("connectedGame").replay) return void(0, Jn.j)(null);
+        if ("releaseCountdown" === (null === (NN = (0, CN.h)(GN.gameNameWithVariation)) || void 0 === NN ? void 0 : NN.type)) return console.error(`Game hasn't been released yet: ${GN.gameNameWithVariation}`), void bN(-1);
+        null !== xN ? vN = En(xN) : (0, iN.isDiscordClient)() && (0, jn.j)(GN.lobbyName) && (vN = (0, jn.l)(GN.lobbyName, {
+          getActivitySdk: () => ZN.bloxdSdkManager.discordActivity(),
+          getUserContext: () => hN.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: Tn.c
+        }).then(mn, (() => ({
           next: "matchmake"
         }))));
-        const Vt = Nt.current;
-        Nt.current = !1, (0, Mt.C)(), Gt.gameBridge.send("setRequestedReview", null !== (pt = jt.review) && void 0 !== pt ? pt : null), Rt.b.set({
+        const PN = QN.current;
+        QN.current = !1, (0, ZN.F)(), HN.gameBridge.send("setRequestedReview", null !== (nN = GN.review) && void 0 !== nN ? nN : null), ON.d.set({
           gameState: "loadingScreen"
         });
-        const ct = function() {
-            Ap.wanted = !1;
-            const tt = {
+        const EN = function() {
+            On.wanted = !1;
+            const NN = {
               wanted: !0
             };
-            return Ap = tt, () => tt.wanted
+            return On = NN, () => NN.wanted
           }(),
-          Jt = new Ip.d,
-          tp = jt.gameNameWithVariation,
-          pp = void 0 !== tp && (0, nt.j)(tp);
-        let hp = Promise.resolve();
-        if (tp && (dp.A || pp)) {
-          const tt = (dp.A ? Promise.all([(0, zt.loadWasmPlay)(), it.userContextManager.getCurrentUserContext()]).then((tt => {
-            let [pt, ht] = tt;
-            if (Jt.mark("phase_pack_begin"), ct()) return (0, Wp.g)(), Up(pt), pt.packForGame(tp, ht, ct)
-          })) : fp(tp, vt.signal)).catch((tt => {
-            console.error("Failed to check for custom texture pack", tt)
+          qN = new Xn.b,
+          AN = GN.gameNameWithVariation,
+          Nn = void 0 !== AN && (0, IN.k)(AN);
+        let nn = Promise.resolve();
+        if (AN && (Cn.F || Nn)) {
+          const NN = (Cn.F ? Promise.all([(0, mN.loadWasmPlay)(), hN.userContextManager.getCurrentUserContext()]).then((NN => {
+            let [nN, eN] = NN;
+            if (qN.mark("phase_pack_begin"), EN()) return (0, Mn.i)(), un(nN), nN.packForGame(AN, eN, EN)
+          })) : Bn(AN, SN.signal)).catch((NN => {
+            console.error("Failed to check for custom texture pack", NN)
           })).then((() => {
-            Jt.mark("phase_pack")
+            qN.mark("phase_pack")
           }));
-          hp = tt;
-          const pt = dp.A && !pp ? (0, zt.loadWasmPlay)().catch((() => {})) : tt,
-            ht = Ft;
-          Ft = pt.then((() => ht))
+          nn = NN;
+          const nN = Cn.F && !Nn ? (0, mN.loadWasmPlay)().catch((() => {})) : NN,
+            eN = vN;
+          vN = nN.then((() => eN))
         }
-        dp.A && (0, Wp.i)(hp);
-        const Lp = {
-          wasm: dp.A,
-          game: jt.gameNameWithVariation,
-          custom: pp,
-          lobbyName: null !== (Lt = jt.lobbyName) && void 0 !== Lt ? Lt : null,
-          direct: null !== jt.directJoinVmUrl && void 0 !== jt.directJoinVmUrl,
-          discord: null !== xt || (0, Kp.k)(jt.lobbyName),
-          adBeforeMatchmaking: void 0 !== tp && !0 === (null === (bt = gt.d[tp]) || void 0 === bt ? void 0 : bt.playAdBeforeMatchmaking),
-          afterAnother: null !== yt.current || (0, Bp.d)()
+        Cn.F && (0, Mn.m)(nn);
+        const en = {
+          wasm: Cn.F,
+          game: GN.gameNameWithVariation,
+          custom: Nn,
+          lobbyName: null !== (tN = GN.lobbyName) && void 0 !== tN ? tN : null,
+          direct: null !== GN.directJoinVmUrl && void 0 !== GN.directJoinVmUrl,
+          discord: null !== xN || (0, jn.j)(GN.lobbyName),
+          adBeforeMatchmaking: void 0 !== AN && !0 === (null === (uN = pN.b[AN]) || void 0 === uN ? void 0 : uN.playAdBeforeMatchmaking),
+          afterAnother: null !== UN.current || (0, Jn.c)()
         };
-        (0, Dp.k)(null), (0, Mp.c)();
-        const Rp = !(bp = Lp).wasm || void 0 === bp.game || bp.custom || bp.direct || bp.discord || bp.adBeforeMatchmaking || bp.afterAnother ? null : () => {
-          (0, op.g)(function() {
-            var tt;
-            return null !== (tt = Et.f.playInputAt()) && void 0 !== tt ? tt : performance.now()
+        (0, wn.n)(null), (0, Zn.d)();
+        const tn = !(Vn = en).wasm || void 0 === Vn.game || Vn.custom || Vn.direct || Vn.discord || Vn.adBeforeMatchmaking || Vn.afterAnother ? null : () => {
+          (0, Rn.g)(function() {
+            var NN;
+            return null !== (NN = WN.f.playInputAt()) && void 0 !== NN ? NN : performance.now()
           }()),
-          function(tt, pt, ht, Lt) {
-            const Rt = (0, Dp.i)();
-            At.matchmakingLibrariesPromise.then((tt => {
-              var ht;
-              null === (ht = tt.loadGameAheadOfCode) || void 0 === ht || ht.call(tt, pt, Lt)
-            })).catch((() => {})), (0, Dp.k)({
-              key: (0, Dp.e)(tt, pt),
-              settled: Promise.all([At.matchmakingLibrariesPromise, it.userContextManager.getCurrentUserContext()]).then((Lt => {
-                let [At, bt] = Lt;
-                if ((0, Dp.i)() !== Rt) throw new Cp;
-                if (void 0 === At.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
-                return ht.mark("phase_ahead_sent"), At.matchmakeForAhead(tt, pt, bt).then((tt => (ht.markAnswer("ahead", tt), tt)))
-              })).catch((tt => ({
-                result: tt instanceof Cp ? It.d.errorWithCode(tt.message, Kt.k.REQUEST_TO_MATCHMAKING, {
+          function(NN, nN, eN, tN) {
+            const ON = (0, wn.k)();
+            VN.matchmakingLibrariesPromise.then((NN => {
+              var eN;
+              null === (eN = NN.loadGameAheadOfCode) || void 0 === eN || eN.call(NN, nN, tN)
+            })).catch((() => {})), (0, wn.n)({
+              key: (0, wn.g)(NN, nN),
+              settled: Promise.all([VN.matchmakingLibrariesPromise, hN.userContextManager.getCurrentUserContext()]).then((tN => {
+                let [VN, uN] = tN;
+                if ((0, wn.k)() !== ON) throw new bn;
+                if (void 0 === VN.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
+                return eN.mark("phase_ahead_sent"), VN.matchmakeForAhead(NN, nN, uN).then((NN => (eN.markAnswer("ahead", NN), NN)))
+              })).catch((NN => ({
+                result: NN instanceof bn ? YN.c.errorWithCode(NN.message, TN.n.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  pA: !0
-                }) : It.d.errorWithCode(String(tt), Kt.k.REQUEST_TO_MATCHMAKING, {
-                  error: tt,
+                  HV: !0
+                }) : YN.c.errorWithCode(String(NN), TN.n.REQUEST_TO_MATCHMAKING, {
+                  error: NN,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(Lp.lobbyName, Lp.game, Jt, Tp)
+          }(en.lobbyName, en.game, qN, rn)
         };
-        var bp;
-        const Gp = null !== yt.current;
-        yt.current = null, (0, Bp.g)(null);
-        const ep = () => {
-          Vt || Gt.gameBridge.latest("connectedGame").review ? (0, et.navigateToHomePage)() : (Nt.current = Gp, Ct(-1))
+        var Vn;
+        const Kn = null !== UN.current;
+        UN.current = null, (0, Jn.j)(null);
+        const Hn = () => {
+          PN || HN.gameBridge.latest("connectedGame").review ? (0, FN.navigateToHomePage)() : (QN.current = Kn, bN(-1))
         };
-        let kp = !1;
-        const mp = ht.pathname + ht.search,
-          Tp = () => !kp && ut.current === mp;
-        return (0, Dp.b)(Ft, Rp, (tt => {
+        let Fn = !1;
+        const fn = eN.pathname + eN.search,
+          rn = () => !Fn && MN.current === fn;
+        return (0, wn.c)(vN, tn, (NN => {
           let {
-            next: pt,
-            discordContext: ht
-          } = tt;
-          Tp() && (Jt.mark("phase_gate"), "matchmake" === pt ? Ep(null !== ht && void 0 !== ht ? ht : jt.lobbyName, ht ? "classic" : jt.gameNameWithVariation, jt.directJoinVmUrl, Jt).then((tt => {
-            if (null !== tt && Tp())
-              if (tt.isError()) {
-                var pt, ht;
-                const Lt = tt.asError(),
-                  At = null !== (pt = Lt.debugResult.severity) && void 0 !== pt ? pt : "high";
-                if (ot.m.bm("joinFailed", {
-                    step: null !== (ht = Lt.code) && void 0 !== ht ? ht : null,
-                    severity: At
-                  }), (0, sp.d)(Lt.debugResult.error)) return void sp.f.reload();
-                if (Lt.code === Kt.k.SHADER_PACK) return void(0, qp.b)(Lt.message, Ct);
-                const bt = Rt.b.get("gameEntrySource"),
-                  Ut = (0, Pt.g)(),
-                  et = Lt.code === Kt.k.INITIALISE_WEBGL ? (0, Xt.c)() : null,
+            next: nN,
+            discordContext: eN
+          } = NN;
+          rn() && (qN.mark("phase_gate"), "matchmake" === nN ? qn(null !== eN && void 0 !== eN ? eN : GN.lobbyName, eN ? "classic" : GN.gameNameWithVariation, GN.directJoinVmUrl, qN).then((NN => {
+            if (null !== NN && rn())
+              if (NN.isError()) {
+                var nN, eN;
+                const tN = NN.asError(),
+                  VN = null !== (nN = tN.debugResult.severity) && void 0 !== nN ? nN : "high";
+                if (XN.k.dr("joinFailed", {
+                    step: null !== (eN = tN.code) && void 0 !== eN ? eN : null,
+                    severity: VN
+                  }), (0, yn.d)(tN.debugResult.error)) return void yn.f.reload();
+                if (tN.code === TN.n.SHADER_PACK) return void(0, hn.e)(tN.message, bN);
+                const uN = ON.d.get("gameEntrySource"),
+                  KN = (0, DN.k)(),
+                  FN = tN.code === TN.n.INITIALISE_WEBGL ? (0, cN.c)() : null,
                   {
-                    error: ft
-                  } = Lt.debugResult;
-                let it;
-                if ((0, rt.e)(mt, Lt)) it = Promise.resolve(!1);
-                else if (null !== et) it = (0, Xt.k)(et);
-                else if (ft instanceof dt.s) it = (0, st.c)(ft);
+                    error: jN
+                  } = tN.debugResult;
+                let hN;
+                if ((0, BN.d)(rN, tN)) hN = Promise.resolve(!1);
+                else if (null !== FN) hN = (0, cN.o)(FN);
+                else if (jN instanceof yN.l) hN = (0, oN.g)(jN);
                 else {
-                  let tt;
-                  switch (At) {
+                  let NN;
+                  switch (VN) {
                     case "low":
-                      tt = "face-diagonal-mouth";
+                      NN = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      tt = "face-worried";
+                      NN = "face-worried";
                       break;
                     case "high":
-                      tt = "face-dizzy"
+                      NN = "face-dizzy"
                   }
-                  const pt = ft instanceof Np.g;
-                  let ht = (0, Tt.e)(Lt.message);
-                  pt ? ht = mt("general:gameFilesStalled") : Lt.debugResult.gameServerUnreachable ? ht = mt((0, Yt.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Ot.e)(Lt.debugResult.joinFailure) && (ht = mt((0, Ot.i)()));
-                  it = kt.NotificationProvider.showPromptPopup({
-                    icon: tt,
-                    title: Kt.z[Lt.code],
-                    subtitle: (0, St.jsxs)(St.Fragment, {
-                      children: [ht, ft instanceof Error && !pt && (0, St.jsx)("div", {
+                  const nN = jN instanceof Qn.d;
+                  let eN = (0, dN.h)(tN.message);
+                  nN ? eN = rN("general:gameFilesStalled") : tN.debugResult.gameServerUnreachable ? eN = rN((0, JN.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, LN.g)(tN.debugResult.joinFailure) && (eN = rN((0, LN.m)()));
+                  hN = fN.NotificationProvider.showPromptPopup({
+                    icon: NN,
+                    title: TN.H[tN.code],
+                    subtitle: (0, zN.jsxs)(zN.Fragment, {
+                      children: [eN, jN instanceof Error && !nN && (0, zN.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, St.jsx)(lt.e, {
-                          errorString: ft.stack
+                        children: (0, zN.jsx)(sN.c, {
+                          errorString: jN.stack
                         })
                       })]
                     }),
-                    confirmText: mt("general:tryAgain"),
-                    cancelText: mt("general:cancel")
-                  }).getResult().then((tt => !0 === tt))
+                    confirmText: rN("general:tryAgain"),
+                    cancelText: rN("general:cancel")
+                  }).getResult().then((NN => !0 === NN))
                 }
-                it.then((tt => {
-                  if (tt) {
-                    (0, Rt.k)(bt);
-                    const tt = wp(jt.gameNameWithVariation, jt.lobbyName, jt.review, Ut);
-                    "low" === At ? Ct(tt) : (0, Qt.reloadBloxd)(tt)
+                hN.then((NN => {
+                  if (NN) {
+                    (0, ON.o)(uN);
+                    const NN = xn(GN.gameNameWithVariation, GN.lobbyName, GN.review, KN);
+                    "low" === VN ? bN(NN) : (0, gN.reloadBloxd)(NN)
                   }
-                })), Gt.gameBridge.send("leaveGame", {
+                })), HN.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), ep()
+                }), Hn()
               } else {
                 const {
-                  gameNameWithVariation: pt,
-                  lobbyName: ht
-                } = tt.getValue();
-                yt.current = {
-                  gameNameWithVariation: pt,
-                  lobbyName: ht
+                  gameNameWithVariation: nN,
+                  lobbyName: eN
+                } = NN.getValue();
+                UN.current = {
+                  gameNameWithVariation: nN,
+                  lobbyName: eN
                 };
-                const Lt = wp(pt, ht, jt.review);
-                Ct(Lt, {
+                const tN = xn(nN, eN, GN.review);
+                bN(tN, {
                   replace: !0
                 })
               }
-          })).catch((tt => {
-            if (!Tp()) return;
-            ot.m.bm("joinFailed", {
+          })).catch((NN => {
+            if (!rn()) return;
+            XN.k.dr("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const pt = (0, Pt.g)();
-            kt.NotificationProvider.showPromptPopup({
+            const nN = (0, DN.k)();
+            fN.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, St.jsxs)(St.Fragment, {
-                children: [mt("homePage:pleaseCopyError"), (0, St.jsx)("div", {
+              subtitle: (0, zN.jsxs)(zN.Fragment, {
+                children: [rN("homePage:pleaseCopyError"), (0, zN.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, St.jsx)(lt.e, {
-                    errorString: tt.stack
+                  children: (0, zN.jsx)(sN.c, {
+                    errorString: NN.stack
                   })
                 })]
               }),
-              confirmText: mt("general:tryAgain"),
-              cancelText: mt("general:cancel")
-            }).getResult().then((tt => {
-              !0 === tt && (0, Qt.reloadBloxd)(wp(jt.gameNameWithVariation, jt.lobbyName, jt.review, pt))
-            })), ep()
-          })) : "discordLogin" === pt ? ((0, Dt.e)(), (0, et.navigateToHomePage)()) : Ct(-1))
-        }), Tp), () => {
-          kp = !0, vt.abort()
+              confirmText: rN("general:tryAgain"),
+              cancelText: rN("general:cancel")
+            }).getResult().then((NN => {
+              !0 === NN && (0, gN.reloadBloxd)(xn(GN.gameNameWithVariation, GN.lobbyName, GN.review, nN))
+            })), Hn()
+          })) : "discordLogin" === nN ? ((0, wN.c)(), (0, FN.navigateToHomePage)()) : bN(-1))
+        }), rn), () => {
+          Fn = !0, SN.abort()
         }
-      }), [ft, ht.search, ht.pathname, xt]), (0, bt.useEffect)((() => {
-        const tt = "inGame" === Ft && (0, jt.l)();
-        vt.disableFullscreen && (0, Ct.i)() ? (0, Ct.o)() : vt.disableFullscreen || !(0, Ct.m)() || tt || (0, Ct.u)({
+      }), [jN, eN.search, eN.pathname, xN]), (0, uN.useEffect)((() => {
+        const NN = "inGame" === vN && (0, GN.q)();
+        SN.disableFullscreen && (0, bN.e)() ? (0, bN.g)() : SN.disableFullscreen || !(0, bN.f)() || NN || (0, bN.n)({
           automatic: !0
         })
-      }), [Ft, vt]), (0, bt.useEffect)((() => {
-        "inGame" === Ft && xp()
-      }), [Ft, vt]), (0, bt.useEffect)((() => {
-        if ("inGame" !== Ft) return;
-        const tt = (0, Pp.K)(xp),
-          pt = (0, ot.o)("appManagerUpdated|isTouchScreen", xp),
-          ht = ((0, Pp.y)() && yp(), (0, Pp.K)((tt => {
-            tt && yp()
+      }), [vN, SN]), (0, uN.useEffect)((() => {
+        "inGame" === vN && an()
+      }), [vN, SN]), (0, uN.useEffect)((() => {
+        if ("inGame" !== vN) return;
+        const NN = (0, Dn.M)(an),
+          nN = (0, XN.l)("appManagerUpdated|isTouchScreen", an),
+          eN = ((0, Dn.C)() && Un(), (0, Dn.M)((NN => {
+            NN && Un()
           })));
         return () => {
-          tt(), pt(), ht()
+          NN(), nN(), eN()
         }
-      }), [Ft]), (0, bt.useEffect)((() => {
-        "inGame" !== Ft && Rt.b.set({
+      }), [vN]), (0, uN.useEffect)((() => {
+        "inGame" !== vN && ON.d.set({
           openInGameMenuName: null
         })
-      }), [Ft]);
-      const ct = function(tt) {
-        const pt = (0, Rt.g)(tt),
-          [ht, Lt] = (0, bt.useState)(0),
-          [At, Gt] = (0, bt.useState)(!1);
-        (0, Ut.e)("gameJoined", (() => {
-          (0, Rt.g)(Rt.b.get("gameState")) && (Lt((tt => tt + 1)), Gt(!0))
-        })), (0, bt.useEffect)((() => {
-          pt || Gt(!1)
-        }), [pt]);
-        const et = "inGame" === tt;
+      }), [vN]);
+      const EN = function(NN) {
+        const nN = (0, ON.k)(NN),
+          [eN, tN] = (0, uN.useState)(0),
+          [VN, HN] = (0, uN.useState)(!1);
+        (0, KN.e)("gameJoined", (() => {
+          (0, ON.k)(ON.d.get("gameState")) && (tN((NN => NN + 1)), HN(!0))
+        })), (0, uN.useEffect)((() => {
+          nN || HN(!1)
+        }), [nN]);
+        const FN = "inGame" === NN;
         return {
-          mounted: et || pt && At,
-          shown: et,
-          key: ht
+          mounted: FN || nN && VN,
+          shown: FN,
+          key: eN
         }
-      }(Ft);
-      return (0, St.jsx)(St.Fragment, {
-        children: ct.mounted && (0, St.jsx)(At.InGameUi, {
-          shown: ct.shown
-        }, ct.key)
+      }(vN);
+      return (0, zN.jsx)(zN.Fragment, {
+        children: EN.mounted && (0, zN.jsx)(VN.InGameUi, {
+          shown: EN.shown
+        }, EN.key)
       })
     }
   },
-  7316: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt,
-      f: () => At
+  7408: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => uN,
+      e: () => VN
     });
-    var Lt = ht(1429),
-      Rt = ht(1823);
-    async function At(tt, pt) {
+    var tN = eN(1448),
+      ON = eN(1862);
+    async function VN(NN, nN) {
       try {
-        return await Rt.d.getGame(tt, pt, !0)
-      } catch (ht) {
-        if ((0, Rt.g)(ht)) throw ht;
-        return console.error("Failed to get game, asking again", ht), await Rt.d.getGame(tt, pt, !0)
+        return await ON.d.getGame(NN, nN, !0)
+      } catch (eN) {
+        if ((0, ON.h)(eN)) throw eN;
+        return console.error("Failed to get game, asking again", eN), await ON.d.getGame(NN, nN, !0)
       }
     }
-    async function bt(tt) {
-      const pt = await fetch(`${Lt.clientSideServerUrls.s3Url}/${tt}`, {
+    async function uN(NN) {
+      const nN = await fetch(`${tN.clientSideServerUrls.s3Url}/${NN}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === pt.status || 403 === pt.status) return null;
-      if (!pt.ok) throw new Error(`Failed to download the texture pack (${pt.status})`);
-      return await pt.json()
+      if (404 === nN.status || 403 === nN.status) return null;
+      if (!nN.ok) throw new Error(`Failed to download the texture pack (${nN.status})`);
+      return await nN.json()
     }
   },
-  11615: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Kt,
-      f: () => it
+  11794: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => TN,
+      f: () => hN
     });
-    var Lt = ht(707),
-      Rt = ht(864),
-      At = ht(741),
-      bt = ht(1300),
-      Ut = ht(417),
-      Gt = ht(2391),
-      et = ht(2767),
-      kt = ht(1823),
-      mt = ht(1631),
-      Tt = ht(1348),
-      Ot = ht(11613),
-      rt = ht(1847),
-      ft = ht(1874);
+    var tN = eN(730),
+      ON = eN(888),
+      VN = eN(757),
+      uN = eN(1329),
+      KN = eN(423),
+      HN = eN(2428),
+      FN = eN(2859),
+      fN = eN(1862),
+      rN = eN(1666),
+      dN = eN(1375),
+      LN = eN(11792),
+      BN = eN(1875),
+      jN = eN(1903);
 
-    function Kt(tt, pt) {
-      const ht = !0 === pt.debugResult.gameRefused,
-        At = ht || pt.code === Lt.k.REQUEST_TO_MATCHMAKING ? (0, Ot.j)(pt.message) : null;
-      if (null !== At) return Qt(tt, tt((0, Ot.q)(At)), tt(Ot.m[At])), !0;
-      if (ht) return async function(tt) {
+    function TN(NN, nN) {
+      const eN = !0 === nN.debugResult.gameRefused,
+        VN = eN || nN.code === tN.n.REQUEST_TO_MATCHMAKING ? (0, LN.q)(nN.message) : null;
+      if (null !== VN) return gN(NN, NN((0, LN.u)(VN)), NN(LN.s[VN])), !0;
+      if (eN) return async function(NN) {
         const {
-          gameNameWithVariation: pt,
-          lobbyName: ht,
-          shownLobbyName: Lt
-        } = Gt.gameBridge.latest("connectedGame"), Rt = "classic" === pt && (0, Ut.C)(ht) ? Lt : await (0, et.g)(tt, pt, ht);
-        return "" !== Rt ? tt("general:cantJoinGame", {
-          game: Rt
-        }) : tt("general:cantJoinThisGame")
-      }(tt).then((ht => {
-        Qt(tt, ht, pt.message)
+          gameNameWithVariation: nN,
+          lobbyName: eN,
+          shownLobbyName: tN
+        } = HN.gameBridge.latest("connectedGame"), ON = "classic" === nN && (0, KN.C)(eN) ? tN : await (0, FN.f)(NN, nN, eN);
+        return "" !== ON ? NN("general:cantJoinGame", {
+          game: ON
+        }) : NN("general:cantJoinThisGame")
+      }(NN).then((eN => {
+        gN(NN, eN, nN.message)
       })), !0;
       const {
-        joinFailure: bt
-      } = pt.debugResult, kt = "refused" === (null === bt || void 0 === bt ? void 0 : bt.at) ? bt.code : null;
-      return kt === Rt.c.reviewLobbyEmpty.code ? (Qt(tt, tt("general:cantJoinThisGame"), Rt.c.reviewLobbyEmpty.text), !0) : kt === Rt.c.schematicNotPublished.code ? (async function(tt, pt) {
-        const ht = qt(),
-          Lt = await It(ht);
-        if (null === Lt || Lt.gamePublished || !await async function(tt) {
-            const pt = await Tt.userContextManager.getCurrentUserContext();
-            return !pt.playerHasRank("developer") || pt.getPlayerName() === tt.owner.name
-          }(Lt)) return void Qt(tt, tt("general:cantJoinThisGame"), pt);
-        await ot(tt, "rocket-launch", tt("studio:gameNotPublishedTitle", {
-          game: Lt.name
-        }), tt("studio:publishInStudio"), ht)
-      }(tt, pt.message), !0) : (kt === Rt.c.schematicBanned.code || kt === Rt.c.customGameTakenDown.code) && (It(qt()).then((pt => {
-        it(tt, pt)
+        joinFailure: uN
+      } = nN.debugResult, fN = "refused" === (null === uN || void 0 === uN ? void 0 : uN.at) ? uN.code : null;
+      return fN === ON.b.reviewLobbyEmpty.code ? (gN(NN, NN("general:cantJoinThisGame"), ON.b.reviewLobbyEmpty.text), !0) : fN === ON.b.schematicNotPublished.code ? (async function(NN, nN) {
+        const eN = RN(),
+          tN = await YN(eN);
+        if (null === tN || tN.gamePublished || !await async function(NN) {
+            const nN = await dN.userContextManager.getCurrentUserContext();
+            return !nN.playerHasRank("developer") || nN.getPlayerName() === NN.owner.name
+          }(tN)) return void gN(NN, NN("general:cantJoinThisGame"), nN);
+        await XN(NN, "rocket-launch", NN("studio:gameNotPublishedTitle", {
+          game: tN.name
+        }), NN("studio:publishInStudio"), eN)
+      }(NN, nN.message), !0) : (fN === ON.b.schematicBanned.code || fN === ON.b.customGameTakenDown.code) && (YN(RN()).then((nN => {
+        hN(NN, nN)
       })), !0)
     }
 
-    function it(tt, pt) {
-      !0 !== (null === pt || void 0 === pt ? void 0 : pt.takenDown) ? Qt(tt, tt("general:cantJoinThisGame"), Rt.c.customGameTakenDown.text) : ot(tt, "lock", tt("studio:gameTakenDownTitle", {
-        game: pt.name
-      }), tt("studio:viewInStudio"), pt.schematicId)
+    function hN(NN, nN) {
+      !0 !== (null === nN || void 0 === nN ? void 0 : nN.takenDown) ? gN(NN, NN("general:cantJoinThisGame"), ON.b.customGameTakenDown.text) : XN(NN, "lock", NN("studio:gameTakenDownTitle", {
+        game: nN.name
+      }), NN("studio:viewInStudio"), nN.schematicId)
     }
 
-    function qt() {
-      return (0, At.o)(Gt.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function RN() {
+      return (0, VN.o)(HN.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function ot(tt, pt, ht, Lt, Rt) {
-      !0 === await mt.NotificationProvider.showPromptPopup({
-        icon: pt,
-        title: ht,
-        confirmText: Lt,
-        cancelText: tt("general:cancel")
-      }).getResult() && (0, rt.navigatePreserveSearch)((0, ft.u)((0, bt.d)(Rt), "manage"))
+    async function XN(NN, nN, eN, tN, ON) {
+      !0 === await rN.NotificationProvider.showPromptPopup({
+        icon: nN,
+        title: eN,
+        confirmText: tN,
+        cancelText: NN("general:cancel")
+      }).getResult() && (0, BN.navigatePreserveSearch)((0, jN.t)((0, uN.c)(ON), "manage"))
     }
-    async function It(tt) {
+    async function YN(NN) {
       try {
-        return await kt.d.getGame(await Tt.userContextManager.getCurrentUserContext(), tt, !0)
-      } catch (pt) {
-        return (0, kt.g)(pt) || console.error(`Failed to get game ${tt}`, pt), null
+        return await fN.d.getGame(await dN.userContextManager.getCurrentUserContext(), NN, !0)
+      } catch (nN) {
+        return (0, fN.h)(nN) || console.error(`Failed to get game ${NN}`, nN), null
       }
     }
 
-    function Qt(tt, pt, ht) {
-      mt.NotificationProvider.showPromptPopup({
+    function gN(NN, nN, eN) {
+      rN.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: pt,
-        subtitle: ht,
-        confirmText: tt("general:ok"),
+        title: nN,
+        subtitle: eN,
+        confirmText: NN("general:ok"),
         cancelText: ""
       })
     }
   },
-  11632: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      f: () => Ut
+  11819: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      c: () => KN
     });
-    var Lt = ht(856),
-      Rt = ht(2054);
-    class At {
+    var tN = eN(880),
+      ON = eN(2070);
+    class VN {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(tt) || this.marks.set(tt, pt)
+      mark(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(NN) || this.marks.set(NN, nN)
       }
-      markAnswer(tt, pt) {
-        this.mark("ahead" === tt ? "phase_ahead_answered" : "phase_own_answered", pt.at);
-        const ht = "ahead" === tt ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === pt.askedAt || this.asks.has(ht) || this.asks.set(ht, {
-          sentAtMs: pt.askedAt,
-          readAtMs: pt.at
+      markAnswer(NN, nN) {
+        this.mark("ahead" === NN ? "phase_ahead_answered" : "phase_own_answered", nN.at);
+        const eN = "ahead" === NN ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === nN.askedAt || this.asks.has(eN) || this.asks.set(eN, {
+          sentAtMs: nN.askedAt,
+          readAtMs: nN.at
         })
       }
       arrivals() {
-        return Lt.L.flatMap((tt => {
-          const pt = this.asks.get(tt),
-            ht = void 0 === pt ? void 0 : (0, Rt.d)(pt.sentAtMs, pt.readAtMs);
-          return void 0 === ht ? [] : [
-            [tt, ht]
+        return tN.M.flatMap((NN => {
+          const nN = this.asks.get(NN),
+            eN = void 0 === nN ? void 0 : (0, ON.d)(nN.sentAtMs, nN.readAtMs);
+          return void 0 === eN ? [] : [
+            [NN, eN]
           ]
         }))
       }
       marked() {
-        return Lt.L.flatMap((tt => {
-          var pt;
-          const ht = null !== (pt = this.marks.get(tt)) && void 0 !== pt ? pt : bt.marks.get(tt);
-          return void 0 === ht ? [] : [
-            [tt, ht]
+        return tN.M.flatMap((NN => {
+          var nN;
+          const eN = null !== (nN = this.marks.get(NN)) && void 0 !== nN ? nN : uN.marks.get(NN);
+          return void 0 === eN ? [] : [
+            [NN, eN]
           ]
         }))
       }
     }
-    const bt = new At;
+    const uN = new VN;
 
-    function Ut(tt) {
-      bt.mark(tt)
+    function KN(NN) {
+      uN.mark(NN)
     }
   },
-  11618: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => ft,
-      e: () => rt,
-      g: () => Ot,
-      i: () => Tt
+  11803: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => jN,
+      h: () => BN,
+      k: () => LN,
+      l: () => dN
     });
-    const Lt = {
+    const tN = {
       reason: "matchNotKept"
     };
-    const Rt = "replays/m/",
-      At = "A-Za-z0-9_",
-      bt = new RegExp(`^${Rt.replace(/\//g,"\\/")}\\d{8}\\/[${At}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var Ut = ht(707),
-      Gt = ht(1823),
-      et = ht(111),
-      kt = ht(1348),
-      mt = ht(11620);
+    const ON = "replays/m/",
+      VN = "A-Za-z0-9_",
+      uN = new RegExp(`^${ON.replace(/\//g,"\\/")}\\d{8}\\/[${VN}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var KN = eN(730),
+      HN = eN(1862),
+      FN = eN(133),
+      fN = eN(1375),
+      rN = eN(11812);
 
-    function Tt() {
-      const tt = et.currentUrl.getSearchParam(et.MATCH_REPLAY_PARAM);
-      return null === tt ? null : (et.currentUrl.removeSearchParam(et.MATCH_REPLAY_PARAM), function(tt) {
-        return "string" === typeof tt && bt.test(tt)
-      }(tt) ? tt : null)
+    function dN() {
+      const NN = FN.currentUrl.getSearchParam(FN.MATCH_REPLAY_PARAM);
+      return null === NN ? null : (FN.currentUrl.removeSearchParam(FN.MATCH_REPLAY_PARAM), function(NN) {
+        return "string" === typeof NN && uN.test(NN)
+      }(NN) ? NN : null)
     }
 
-    function Ot() {
-      return et.currentUrl.getSearchParam(et.MATCH_REPLAY_PARAM)
+    function LN() {
+      return FN.currentUrl.getSearchParam(FN.MATCH_REPLAY_PARAM)
     }
 
-    function rt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ot();
-      if (null === pt) return tt;
-      const ht = new URL(tt, window.location.origin);
-      return ht.searchParams.set(et.MATCH_REPLAY_PARAM, pt), ht.pathname + ht.search + ht.hash
+    function BN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LN();
+      if (null === nN) return NN;
+      const eN = new URL(NN, window.location.origin);
+      return eN.searchParams.set(FN.MATCH_REPLAY_PARAM, nN), eN.pathname + eN.search + eN.hash
     }
-    async function ft(tt) {
-      (0, mt.d)(mt.b.matchDownloading);
+    async function jN(NN) {
+      (0, rN.h)(rN.e.matchDownloading);
       try {
         return {
-          bytes: await Gt.d.getMatchReplay(await kt.userContextManager.getCurrentUserContext(), tt),
+          bytes: await HN.d.getMatchReplay(await fN.userContextManager.getCurrentUserContext(), NN),
           source: {
-            fileName: tt.slice(tt.lastIndexOf("/") + 1)
+            fileName: NN.slice(NN.lastIndexOf("/") + 1)
           }
         }
-      } catch (ht) {
-        const tt = ht instanceof Ut.b && 435 === ht.httpCode && ("object" === typeof(pt = ht.responseBody) && null !== pt && pt.reason === Lt.reason) ? mt.b.matchNotKept : mt.b.matchDownloadFailed;
-        throw new Error(tt.text, {
-          cause: ht
+      } catch (eN) {
+        const NN = eN instanceof KN.e && 435 === eN.httpCode && ("object" === typeof(nN = eN.responseBody) && null !== nN && nN.reason === tN.reason) ? rN.e.matchNotKept : rN.e.matchDownloadFailed;
+        throw new Error(NN.text, {
+          cause: eN
         })
       } finally {
-        (0, mt.c)(mt.b.matchDownloading)
+        (0, rN.f)(rN.e.matchDownloading)
       }
-      var pt
+      var nN
     }
   },
-  11620: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      c: () => et,
-      d: () => kt,
-      e: () => Gt
+  11812: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => uN,
+      f: () => FN,
+      h: () => fN,
+      i: () => HN
     });
-    var Lt = ht(26);
-    const Rt = 1500,
-      At = 1e3,
-      bt = {
+    var tN = eN(27);
+    const ON = 1500,
+      VN = 1e3,
+      uN = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -1069,422 +1069,422 @@ export const modules = {
           type: "Error"
         }
       },
-      Ut = new Set(Object.values(bt).filter((tt => "Error" === tt.type)).map((tt => tt.text)));
+      KN = new Set(Object.values(uN).filter((NN => "Error" === NN.type)).map((NN => NN.text)));
 
-    function Gt(tt) {
-      return tt instanceof Error && Ut.has(tt.message) ? tt.message : void 0
+    function HN(NN) {
+      return NN instanceof Error && KN.has(NN.message) ? NN.message : void 0
     }
 
-    function et(tt) {
-      Lt.m.bm("hideBottomMessage", tt.text)
+    function FN(NN) {
+      tN.k.dr("hideBottomMessage", NN.text)
     }
 
-    function kt(tt) {
-      var pt;
-      const ht = null !== (pt = tt.timeoutMs) && void 0 !== pt ? pt : "Error" === tt.type ? Rt : At;
-      Lt.m.bm("showBottomMessage", {
-        message: tt.text,
-        timeoutLength: ht,
-        type: tt.type
+    function fN(NN) {
+      var nN;
+      const eN = null !== (nN = NN.timeoutMs) && void 0 !== nN ? nN : "Error" === NN.type ? ON : VN;
+      tN.k.dr("showBottomMessage", {
+        message: NN.text,
+        timeoutLength: eN,
+        type: NN.type
       })
     }
   },
-  11651: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Gt,
-      e: () => bt,
-      g: () => Ut,
-      i: () => At
+  11840: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => HN,
+      f: () => uN,
+      i: () => KN,
+      m: () => VN
     });
-    let Lt = Promise.resolve(),
-      Rt = !1;
+    let tN = Promise.resolve(),
+      ON = !1;
 
-    function At(tt) {
-      Lt = tt, Rt = !1;
-      const pt = () => {
-        Lt === tt && (Rt = !1)
+    function VN(NN) {
+      tN = NN, ON = !1;
+      const nN = () => {
+        tN === NN && (ON = !1)
       };
-      tt.then(pt, pt)
+      NN.then(nN, nN)
     }
 
-    function bt() {
-      return Lt
+    function uN() {
+      return tN
     }
 
-    function Ut() {
-      Rt = !0
+    function KN() {
+      ON = !0
     }
 
-    function Gt() {
-      return Rt
+    function HN() {
+      return ON
     }
   },
-  11642: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et,
-      e: () => At,
-      i: () => Ut,
-      k: () => bt,
-      o: () => Gt
+  11825: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => FN,
+      g: () => VN,
+      k: () => KN,
+      n: () => uN,
+      q: () => HN
     });
-    let Lt = null,
-      Rt = 0;
+    let tN = null,
+      ON = 0;
 
-    function At(tt, pt) {
-      return `${pt}\n${null!==tt&&void 0!==tt?tt:""}`
+    function VN(NN, nN) {
+      return `${nN}\n${null!==NN&&void 0!==NN?NN:""}`
     }
 
-    function bt(tt) {
-      null === tt && Rt++, Lt = tt
+    function uN(NN) {
+      null === NN && ON++, tN = NN
     }
 
-    function Ut() {
-      return Rt
+    function KN() {
+      return ON
     }
 
-    function Gt(tt) {
-      const pt = Lt;
-      return Lt = null, null !== pt && pt.key === tt ? pt.settled : null
+    function HN(NN) {
+      const nN = tN;
+      return tN = null, null !== nN && nN.key === NN ? nN.settled : null
     }
 
-    function et(tt, pt, ht, Lt) {
-      let Rt = !1;
-      const At = () => {
-        null !== pt && !Rt && Lt() && (Rt = !0, pt())
+    function FN(NN, nN, eN, tN) {
+      let ON = !1;
+      const VN = () => {
+        null !== nN && !ON && tN() && (ON = !0, nN())
       };
-      null !== pt && setTimeout(At, 0), tt.then((tt => {
-        At(), ht(tt)
+      null !== nN && setTimeout(VN, 0), NN.then((NN => {
+        VN(), eN(NN)
       }))
     }
   },
-  11629: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      importClientLoad: () => mt,
-      loadWasmPlay: () => rt,
-      loadWasmPlayAhead: () => ft,
-      loadWasmPreviews: () => Kt
+  11817: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      importClientLoad: () => rN,
+      loadWasmPlay: () => BN,
+      loadWasmPlayAhead: () => jN,
+      loadWasmPreviews: () => TN
     });
-    var Lt = ht(5543),
-      Rt = ht(2908),
-      At = ht(2695),
-      bt = ht(6639),
-      Ut = ht(4685),
-      Gt = ht(6668),
-      et = ht(11632);
-    let kt = null;
+    var tN = eN(5629),
+      ON = eN(3015),
+      VN = eN(2768),
+      uN = eN(6673),
+      KN = eN(4788),
+      HN = eN(6705),
+      FN = eN(11819);
+    let fN = null;
 
-    function mt() {
-      return Promise.all([ht.e(101), ht.e(120), ht.e(148), ht.e(275), ht.e(164), ht.e(165), ht.e(281), ht.e(80)]).then((() => ht(45492)))
+    function rN() {
+      return Promise.all([eN.e(101), eN.e(120), eN.e(148), eN.e(275), eN.e(164), eN.e(165), eN.e(281), eN.e(80)]).then((() => eN(45411)))
     }
 
-    function Tt() {
-      return Promise.all([ht.e(97), ht.e(101), ht.e(120), ht.e(148), ht.e(275), ht.e(164), ht.e(165), ht.e(250), ht.e(194), ht.e(313), ht.e(119), ht.e(281), ht.e(264), ht.e(348), ht.e(85)]).then((() => ht(45527)))
+    function dN() {
+      return Promise.all([eN.e(97), eN.e(101), eN.e(120), eN.e(148), eN.e(275), eN.e(164), eN.e(165), eN.e(250), eN.e(194), eN.e(313), eN.e(119), eN.e(281), eN.e(264), eN.e(348), eN.e(85)]).then((() => eN(45442)))
     }
 
-    function Ot() {
-      Promise.all([ht.e(94), ht.e(98), ht.e(95), ht.e(99), ht.e(96), ht.e(97), ht.e(120), ht.e(346), ht.e(347), ht.e(116), ht.e(232), ht.e(282), ht.e(264), ht.e(60)]).then((() => ht(45658))).catch((() => {}))
+    function LN() {
+      Promise.all([eN.e(94), eN.e(98), eN.e(95), eN.e(99), eN.e(96), eN.e(97), eN.e(120), eN.e(346), eN.e(347), eN.e(116), eN.e(232), eN.e(282), eN.e(264), eN.e(60)]).then((() => eN(45579))).catch((() => {}))
     }
 
-    function rt() {
-      return bt.b.cancelDownloadForJoin(), (0, Ut.b)(), (0, Rt.g)(), (0, Gt.h)(), (0, At.j)(), Ot(), mt().then((tt => {
+    function BN() {
+      return uN.c.cancelDownloadForJoin(), (0, KN.e)(), (0, ON.e)(), (0, HN.i)(), (0, VN.g)(), LN(), rN().then((NN => {
         let {
-          startJoinLoad: pt
-        } = tt;
-        pt()
-      }), (() => {})), kt ??= Tt().then((tt => ((0, et.f)("phase_chunk"), tt.startWasmPlay(), (0, et.f)("phase_start"), tt.followPageUiPack((tt => {
-        Lt.b.showGamePack(tt)
-      })), tt)), (tt => {
-        throw kt = null, tt
-      })), kt
+          startJoinLoad: nN
+        } = NN;
+        nN()
+      }), (() => {})), fN ??= dN().then((NN => ((0, FN.c)("phase_chunk"), NN.startWasmPlay(), (0, FN.c)("phase_start"), NN.followPageUiPack((NN => {
+        tN.c.showGamePack(NN)
+      })), NN)), (NN => {
+        throw fN = null, NN
+      })), fN
     }
 
-    function ft() {
-      return Ot(), ht.e(140).then((() => ht(45709))).catch((() => {})), Tt().then((() => {
-        (0, et.f)("phase_chunk")
+    function jN() {
+      return LN(), eN.e(140).then((() => eN(45617))).catch((() => {})), dN().then((() => {
+        (0, FN.c)("phase_chunk")
       }))
     }
 
-    function Kt() {
-      return Tt().then((tt => {
-        tt.startWasmPreviews(), tt.prefetchWasmPreviews()
+    function TN() {
+      return dN().then((NN => {
+        NN.startWasmPreviews(), NN.prefetchWasmPreviews()
       }))
     }
   },
-  11634: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et,
-      d: () => kt
+  11823: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => FN,
+      f: () => fN
     });
-    var Lt = ht(707),
-      Rt = ht(2215),
-      At = ht(5642),
-      bt = ht(6078),
-      Ut = ht(2165);
-    const Gt = new WeakSet;
+    var tN = eN(730),
+      ON = eN(2196),
+      VN = eN(5712),
+      uN = eN(6179),
+      KN = eN(2146);
+    const HN = new WeakSet;
 
-    function et(tt) {
-      return !0 !== tt.pA && !(0, Ut.d)(tt.error)
+    function FN(NN) {
+      return !0 !== NN.HV && !(0, KN.d)(NN.error)
     }
 
-    function kt(tt) {
-      const pt = tt.asError(),
+    function fN(NN) {
+      const nN = NN.asError(),
         {
-          debugResult: ht
-        } = pt;
-      if (Gt.has(ht) || !et(ht)) return;
-      Gt.add(ht), console.log("Failed to join lobby:", pt.message);
-      const Ut = "timedOut" === ht.gameServerUnreachable;
-      (0, Rt.reportClientError)("matchmake_failed", pt.message, Ut ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : Lt.k[pt.code]);
+          debugResult: eN
+        } = nN;
+      if (HN.has(eN) || !FN(eN)) return;
+      HN.add(eN), console.log("Failed to join lobby:", nN.message);
+      const KN = "timedOut" === eN.gameServerUnreachable;
+      (0, ON.reportClientError)("matchmake_failed", nN.message, KN ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : tN.n[nN.code]);
       const {
-        error: kt
-      } = ht;
-      if (kt instanceof At.s && "default" !== kt.packSource) {
-        const tt = (0, bt.e)("js", "game" === kt.packSource ? "game" : "page", (0, bt.i)(kt));
-        (0, Rt.reportClientError)("texture_pack", kt, tt)
+        error: fN
+      } = eN;
+      if (fN instanceof VN.l && "default" !== fN.packSource) {
+        const NN = (0, uN.c)("js", "game" === fN.packSource ? "game" : "page", (0, uN.g)(fN));
+        (0, ON.reportClientError)("texture_pack", fN, NN)
       }
     }
   },
-  11613: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      e: () => Gt,
-      f: () => bt,
-      i: () => kt,
-      j: () => mt,
-      m: () => Ot,
-      q: () => Tt
+  11792: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      g: () => HN,
+      j: () => uN,
+      m: () => fN,
+      q: () => rN,
+      s: () => LN,
+      u: () => dN
     });
-    var Lt = ht(864),
-      Rt = ht(6550);
+    var tN = eN(888),
+      ON = eN(6586);
 
-    function At(tt) {
-      return bt(tt) === Lt.c.gameOrPluginOnPlayerAuthRejected.code
+    function VN(NN) {
+      return uN(NN) === tN.b.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function bt(tt) {
-      return "object" === typeof tt && null !== tt ? tt.code : void 0
+    function uN(NN) {
+      return "object" === typeof NN && null !== NN ? NN.code : void 0
     }
-    const Ut = new Set([Lt.c.failedConnectionArgs.code, Lt.c.failedConnectionArgs2.code, Lt.c.failedConnectionArgs4.code, Lt.c.failedConnectionArgs5.code]);
+    const KN = new Set([tN.b.failedConnectionArgs.code, tN.b.failedConnectionArgs2.code, tN.b.failedConnectionArgs4.code, tN.b.failedConnectionArgs5.code]);
 
-    function Gt(tt) {
-      return "refused" === (null === tt || void 0 === tt ? void 0 : tt.at) && Ut.has(tt.code)
+    function HN(NN) {
+      return "refused" === (null === NN || void 0 === NN ? void 0 : NN.at) && KN.has(NN.code)
     }
-    let et = 0;
+    let FN = 0;
 
-    function kt() {
-      return et++, 1 === et ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function mt(tt) {
-      var pt;
-      return null !== (pt = Object.keys(Rt.c).find((pt => Rt.c[pt] === tt))) && void 0 !== pt ? pt : null
+    function fN() {
+      return FN++, 1 === FN ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function Tt(tt) {
-      return "notWhitelisted" === tt ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function rN(NN) {
+      var nN;
+      return null !== (nN = Object.keys(ON.c).find((nN => ON.c[nN] === NN))) && void 0 !== nN ? nN : null
     }
-    const Ot = {
+
+    function dN(NN) {
+      return "notWhitelisted" === NN ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const LN = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  11653: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt
+  11846: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN
     });
-    var Lt = ht(22),
-      Rt = ht(1180),
-      At = ht(97);
+    var tN = eN(21),
+      ON = eN(1224),
+      VN = eN(125);
 
-    function bt() {
-      const tt = Lt.b.get("clientEscMenuOptions");
-      return Lt.b.get("isTouchScreen") || (0, At.isMobile)() ? (0, Rt.G)(tt) : tt.mouseSensitivity
+    function uN() {
+      const NN = tN.d.get("clientEscMenuOptions");
+      return tN.d.get("isTouchScreen") || (0, VN.isMobile)() ? (0, ON.J)(NN) : NN.mouseSensitivity
     }
   },
-  11607: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => et,
-      e: () => Gt
+  11784: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN,
+      h: () => HN
     });
-    var Lt = ht(432);
+    var tN = eN(448);
 
-    function Rt(tt) {
-      if (!tt.startsWith("{")) return tt;
-      let pt;
+    function ON(NN) {
+      if (!NN.startsWith("{")) return NN;
+      let nN;
       try {
-        pt = JSON.parse(tt)
+        nN = JSON.parse(NN)
       } catch {
-        return tt
+        return NN
       }
-      return function(tt) {
-        if (null === (0, Lt.$e)(tt)) return !1;
+      return function(NN) {
+        if (null === (0, tN.wf)(NN)) return !1;
         const {
-          params: pt
-        } = tt;
-        return void 0 === pt || "object" === typeof pt && null !== pt && Object.values(pt).every((tt => "string" === typeof tt))
-      }(pt) ? pt : tt
+          params: nN
+        } = NN;
+        return void 0 === nN || "object" === typeof nN && null !== nN && Object.values(nN).every((NN => "string" === typeof NN))
+      }(nN) ? nN : NN
     }
-    var At = ht(1418),
-      bt = ht(1460);
+    var VN = eN(1441),
+      uN = eN(1485);
 
-    function Ut(tt) {
-      return (0, At.w)(bt.f.get().getCurrentLanguageCode(), tt.translationKey, tt.params)
-    }
-
-    function Gt(tt) {
-      const pt = Rt(tt);
-      return "string" === typeof pt ? pt : Ut(pt)
+    function KN(NN) {
+      return (0, VN.x)(uN.f.get().getCurrentLanguageCode(), NN.translationKey, NN.params)
     }
 
-    function et(tt) {
-      const pt = Rt(tt);
-      return "string" === typeof pt ? pt : Ut({
+    function HN(NN) {
+      const nN = ON(NN);
+      return "string" === typeof nN ? nN : KN(nN)
+    }
+
+    function FN(NN) {
+      const nN = ON(NN);
+      return "string" === typeof nN ? nN : KN({
         translationKey: "moderation:kicked",
         params: {
-          reason: Ut(pt)
+          reason: KN(nN)
         }
       })
     }
   },
-  11648: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Tt,
-      f: () => Gt,
-      g: () => et,
-      k: () => mt,
-      o: () => Ot
+  11833: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => dN,
+      d: () => HN,
+      f: () => FN,
+      i: () => rN,
+      l: () => LN
     });
-    var Lt = ht(707),
-      Rt = ht(1452),
-      At = ht(2213);
-    const bt = 5e3;
+    var tN = eN(730),
+      ON = eN(1478),
+      VN = eN(2190);
+    const uN = 5e3;
 
-    function Ut(tt) {
-      return tt.code !== Lt.k.REQUEST_TO_MATCHMAKING || !0 === tt.debugResult.pA ? null : void 0 !== tt.debugResult.error ? (0, At.h)(tt.debugResult.error) ? "unreachable" : null : tt.message === Lt.m || tt.message === Lt.h ? "noServer" : null
+    function KN(NN) {
+      return NN.code !== tN.n.REQUEST_TO_MATCHMAKING || !0 === NN.debugResult.HV ? null : void 0 !== NN.debugResult.error ? (0, VN.h)(NN.debugResult.error) ? "unreachable" : null : NN.message === tN.q || NN.message === tN.k ? "noServer" : null
     }
 
-    function Gt(tt, pt) {
-      return Rt.d.errorWithCode(tt, Lt.k.REQUEST_TO_MATCHMAKING, {
+    function HN(NN, nN) {
+      return ON.c.errorWithCode(NN, tN.n.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== pt && Number.isFinite(pt) ? {
-          retryAfterMs: pt
+        ...void 0 !== nN && Number.isFinite(nN) ? {
+          retryAfterMs: nN
         } : {}
       })
     }
 
-    function et(tt) {
-      return Rt.d.errorWithCode(String(tt), Lt.k.REQUEST_TO_MATCHMAKING, {
-        error: tt,
+    function FN(NN) {
+      return ON.c.errorWithCode(String(NN), tN.n.REQUEST_TO_MATCHMAKING, {
+        error: NN,
         severity: "medium"
       })
     }
-    const kt = new WeakSet;
+    const fN = new WeakSet;
 
-    function mt(tt) {
-      kt.add(tt)
+    function rN(NN) {
+      fN.add(NN)
     }
-    class Tt {
-      constructor(tt, pt) {
-        this.joinSignal = tt, this.onWaiting = pt, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, kt.has(tt) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class dN {
+      constructor(NN, nN) {
+        this.joinSignal = NN, this.onWaiting = nN, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, fN.has(NN) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const ht = function(tt, pt) {
-            let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const Lt = Math.min(Math.max(tt * 2 ** pt, 2e3), 15e3);
-            return Math.round(Lt * (.75 + .5 * ht()))
-          }(tt, null === pt ? this.restartWaits : this.transientWaits),
-          Lt = performance.now();
-        let Rt;
-        return null === pt ? (this.deadline ??= Lt + 18e4, Rt = this.deadline) : (this.transientDeadline ??= pt + 6e4, Rt = this.transientDeadline), Lt + ht > Rt ? "over" : (null === pt ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(tt, pt) {
-            if (pt.aborted) return Promise.resolve(!1);
-            return new Promise((ht => {
-              const Lt = () => {
-                  clearTimeout(Rt), ht(!1)
+        const eN = function(NN, nN) {
+            let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const tN = Math.min(Math.max(NN * 2 ** nN, 2e3), 15e3);
+            return Math.round(tN * (.75 + .5 * eN()))
+          }(NN, null === nN ? this.restartWaits : this.transientWaits),
+          tN = performance.now();
+        let ON;
+        return null === nN ? (this.deadline ??= tN + 18e4, ON = this.deadline) : (this.transientDeadline ??= nN + 6e4, ON = this.transientDeadline), tN + eN > ON ? "over" : (null === nN ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(NN, nN) {
+            if (nN.aborted) return Promise.resolve(!1);
+            return new Promise((eN => {
+              const tN = () => {
+                  clearTimeout(ON), eN(!1)
                 },
-                Rt = setTimeout((() => {
-                  pt.removeEventListener("abort", Lt), ht(!0)
-                }), tt);
-              pt.addEventListener("abort", Lt, {
+                ON = setTimeout((() => {
+                  nN.removeEventListener("abort", tN), eN(!0)
+                }), NN);
+              nN.addEventListener("abort", tN, {
                 once: !0
               })
             }))
-          }(ht, this.joinSignal) ? "again" : "left")
+          }(eN, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function Ot(tt, pt, ht) {
-      let Lt = tt,
-        At = !1;
+    async function LN(NN, nN, eN) {
+      let tN = NN,
+        VN = !1;
       for (;;) {
-        var Gt;
-        if (!Lt.result.isError()) return ht.placed(), Lt;
-        const tt = Lt.result.asError(),
+        var HN;
+        if (!tN.result.isError()) return eN.placed(), tN;
+        const NN = tN.result.asError(),
           {
-            retryAfterMs: et,
-            ...kt
-          } = tt.debugResult,
-          mt = void 0 === et ? Ut(tt) : null;
-        if (void 0 === et && null === mt) return Lt;
-        const Tt = await ht.waitToAskAgain(null !== et && void 0 !== et ? et : bt, null === mt ? null : null !== (Gt = Lt.askedAt) && void 0 !== Gt ? Gt : Lt.at);
-        if ("left" === Tt) return null;
-        if ("over" === Tt) {
-          if (null !== mt && !At) return Lt;
+            retryAfterMs: FN,
+            ...fN
+          } = NN.debugResult,
+          rN = void 0 === FN ? KN(NN) : null;
+        if (void 0 === FN && null === rN) return tN;
+        const dN = await eN.waitToAskAgain(null !== FN && void 0 !== FN ? FN : uN, null === rN ? null : null !== (HN = tN.askedAt) && void 0 !== HN ? HN : tN.at);
+        if ("left" === dN) return null;
+        if ("over" === dN) {
+          if (null !== rN && !VN) return tN;
           return {
-            result: Rt.d.errorWithCode(tt.message, tt.code, {
-              ...kt,
+            result: ON.c.errorWithCode(NN.message, NN.code, {
+              ...fN,
               serverWaitEnded: !0
             }),
-            at: Lt.at,
-            askedAt: Lt.askedAt
+            at: tN.at,
+            askedAt: tN.askedAt
           }
         }
-        At ||= null !== mt, Lt = await pt("unreachable" === mt)
+        VN ||= null !== rN, tN = await nN("unreachable" === rN)
       }
     }
   },
-  7374: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      return bt(tt, pt)
+  7475: (NN, nN, eN) => {
+    function tN(NN, nN) {
+      return uN(NN, nN)
     }
 
-    function Rt(tt, pt) {
-      return bt(At(tt), At(pt))
+    function ON(NN, nN) {
+      return uN(VN(NN), VN(nN))
     }
 
-    function At(tt) {
-      var pt, ht, Lt, Rt, At;
+    function VN(NN) {
+      var nN, eN, tN, ON, VN;
       return {
-        textureOverrides: null !== (pt = tt.textureOverrides) && void 0 !== pt ? pt : {},
-        modelOverrides: null !== (ht = tt.modelOverrides) && void 0 !== ht ? ht : {},
-        skyBoxes: null !== (Lt = tt.skyBoxes) && void 0 !== Lt ? Lt : {},
-        customCss: null !== (Rt = tt.customCss) && void 0 !== Rt ? Rt : {
+        textureOverrides: null !== (nN = NN.textureOverrides) && void 0 !== nN ? nN : {},
+        modelOverrides: null !== (eN = NN.modelOverrides) && void 0 !== eN ? eN : {},
+        skyBoxes: null !== (tN = NN.skyBoxes) && void 0 !== tN ? tN : {},
+        customCss: null !== (ON = NN.customCss) && void 0 !== ON ? ON : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (At = tt.animations) && void 0 !== At ? At : {}
+        animations: null !== (VN = NN.animations) && void 0 !== VN ? VN : {}
       }
     }
 
-    function bt(tt, pt) {
-      if (tt === pt) return !0;
-      if ("object" !== typeof tt || "object" !== typeof pt || null === tt || null === pt || Array.isArray(tt) !== Array.isArray(pt)) return !1;
-      const ht = tt,
-        Lt = pt,
-        Rt = Object.keys(ht);
-      return Rt.length === Object.keys(Lt).length && Rt.every((tt => Object.prototype.hasOwnProperty.call(Lt, tt) && bt(ht[tt], Lt[tt])))
+    function uN(NN, nN) {
+      if (NN === nN) return !0;
+      if ("object" !== typeof NN || "object" !== typeof nN || null === NN || null === nN || Array.isArray(NN) !== Array.isArray(nN)) return !1;
+      const eN = NN,
+        tN = nN,
+        ON = Object.keys(eN);
+      return ON.length === Object.keys(tN).length && ON.every((NN => Object.prototype.hasOwnProperty.call(tN, NN) && uN(eN[NN], tN[NN])))
     }
-    ht.d(pt, {
-      b: () => Rt,
-      f: () => Lt
+    eN.d(nN, {
+      d: () => ON,
+      f: () => tN
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

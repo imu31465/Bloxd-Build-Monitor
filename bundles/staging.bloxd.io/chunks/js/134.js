@@ -1,199 +1,199 @@
 export const id = 134;
 export const ids = [134];
 export const modules = {
-  37125: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt
+  37147: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => HN
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(64),
-      bt = ht(6501),
-      Ut = ht(1504);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(77),
+      uN = eN(6550),
+      KN = eN(1521);
 
-    function Gt(tt) {
+    function HN(NN) {
       let {
-        locked: pt,
-        children: ht
-      } = tt;
-      const Lt = (0, At.useRef)(null),
-        Gt = (0, bt.e)(Lt, "y");
-      return (0, Ut.jsx)("div", {
-        ref: Lt,
-        className: Rt()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Gt.before,
-          CreateCustomLobbyBodyMoreBelow: Gt.after
+        locked: nN,
+        children: eN
+      } = NN;
+      const tN = (0, VN.useRef)(null),
+        HN = (0, uN.g)(tN, "y");
+      return (0, KN.jsx)("div", {
+        ref: tN,
+        className: ON()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: HN.before,
+          CreateCustomLobbyBodyMoreBelow: HN.after
         }),
-        "data-pad-ignore": pt || void 0,
-        children: ht
+        "data-pad-ignore": nN || void 0,
+        children: eN
       })
     }
   },
-  40419: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      showFirstWorldSetupPopup: () => Kt
+  40444: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      showFirstWorldSetupPopup: () => TN
     });
-    ht(7269), ht(37111);
-    var Lt = ht(6550),
-      Rt = ht(64),
-      At = ht(2755),
-      bt = ht(1418),
-      Ut = ht(1631),
-      Gt = ht(37125),
-      et = ht(1679),
-      kt = ht(7274),
-      mt = ht(1762),
-      Tt = ht(2680),
-      Ot = ht(37123),
-      rt = ht(6545),
-      ft = ht(1504);
+    eN(7356), eN(37132);
+    var tN = eN(6586),
+      ON = eN(77),
+      VN = eN(2840),
+      uN = eN(1441),
+      KN = eN(1666),
+      HN = eN(37147),
+      FN = eN(1709),
+      fN = eN(7362),
+      rN = eN(1797),
+      dN = eN(2757),
+      LN = eN(37144),
+      BN = eN(6582),
+      jN = eN(1521);
 
-    function Kt(tt) {
-      const pt = {
+    function TN(NN) {
+      const nN = {
         requested: !1,
         closed: !1,
         requestClose: () => {}
       };
-      Ut.NotificationProvider.showCustomPopup({
-        body: ht => (0, ft.jsx)(it, {
-          flow: pt,
-          close: ht,
-          ...tt
+      KN.NotificationProvider.showCustomPopup({
+        body: eN => (0, jN.jsx)(hN, {
+          flow: nN,
+          close: eN,
+          ...NN
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         ignoreBackgroundPress: !0,
         onExitButton: () => {
-          pt.requestClose("x")
+          nN.requestClose("x")
         },
         dismiss: () => {
-          pt.requestClose("back")
+          nN.requestClose("back")
         },
         onClose: () => {
-          pt.closed = !0, pt.requested || (0, rt.h)("none")
+          nN.closed = !0, nN.requested || (0, BN.l)("none")
         }
       })
     }
 
-    function it(tt) {
+    function hN(NN) {
       let {
-        flow: pt,
-        close: ht,
-        onCreating: Ut,
-        onCreated: Kt,
-        onFailedClosed: it,
-        join: qt
-      } = tt;
+        flow: nN,
+        close: eN,
+        onCreating: KN,
+        onCreated: TN,
+        onFailedClosed: hN,
+        join: RN
+      } = NN;
       const {
-        t: ot
-      } = (0, bt.A)(), [It, Qt] = (0, Rt.useState)(Lt.t), [Yt, Bt] = (0, Rt.useState)(!1), [Dt, Mt] = (0, Rt.useState)(!1), [Ct, jt] = (0, Rt.useState)(""), lt = (0, Rt.useRef)(performance.now()), Xt = (0, Tt.d)();
-      (0, Rt.useEffect)((() => {
-        (0, rt.p)()
+        t: XN
+      } = (0, uN.D)(), [YN, gN] = (0, ON.useState)(tN.n), [JN, iN] = (0, ON.useState)(!1), [wN, ZN] = (0, ON.useState)(!1), [bN, GN] = (0, ON.useState)(""), sN = (0, ON.useRef)(performance.now()), cN = (0, dN.e)();
+      (0, ON.useEffect)((() => {
+        (0, BN.t)()
       }), []);
-      const st = () => (performance.now() - lt.current) / 1e3,
-        dt = tt => ({
-          isEnabled: () => It.plugins[tt],
-          RD: pt => {
-            (0, rt.l)({
-              plugin: tt,
-              enabled: pt
-            }), Qt({
-              ...It,
+      const oN = () => (performance.now() - sN.current) / 1e3,
+        yN = NN => ({
+          isEnabled: () => YN.plugins[NN],
+          bJ: nN => {
+            (0, BN.p)({
+              plugin: NN,
+              enabled: nN
+            }), gN({
+              ...YN,
               plugins: {
-                ...It.plugins,
-                [tt]: pt
+                ...YN.plugins,
+                [NN]: nN
               }
             })
           }
         }),
-        Wt = tt => {
-          (0, rt.f)(tt, st()), pt.requested = !0, Mt(!0), Ut(!0), jt(""), (0, rt.m)(It), At.c.createPersonalWorld(It).then((tt => {
-            Ut(!1);
-            const Lt = Kt(tt);
-            !pt.closed && Xt.current ? (ht(), qt(tt)) : Lt || (0, rt.h)("km")
-          }), (tt => {
-            if (console.error("Failed to create personal world:", tt), Ut(!1), pt.requested = !1, pt.closed || !Xt.current) return (0, rt.h)("none"), void it(tt);
-            jt(tt.message), Mt(!1)
+        CN = NN => {
+          (0, BN.g)(NN, oN()), nN.requested = !0, ZN(!0), KN(!0), GN(""), (0, BN.q)(YN), VN.d.createPersonalWorld(YN).then((NN => {
+            KN(!1);
+            const tN = TN(NN);
+            !nN.closed && cN.current ? (eN(), RN(NN)) : tN || (0, BN.l)("jr")
+          }), (NN => {
+            if (console.error("Failed to create personal world:", NN), KN(!1), nN.requested = !1, nN.closed || !cN.current) return (0, BN.l)("none"), void hN(NN);
+            GN(NN.message), ZN(!1)
           }))
         };
-      (0, Rt.useLayoutEffect)((() => {
-        pt.requestClose = tt => {
-          if (pt.requested || Ct) return (0, rt.f)(tt, st()), void ht();
-          Wt(tt)
+      (0, ON.useLayoutEffect)((() => {
+        nN.requestClose = NN => {
+          if (nN.requested || bN) return (0, BN.g)(NN, oN()), void eN();
+          CN(NN)
         }
       }));
-      const ut = (0, rt.e)(It, ot);
-      return (0, ft.jsxs)("div", {
+      const MN = (0, BN.e)(YN, XN);
+      return (0, jN.jsxs)("div", {
         className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, ft.jsx)("div", {
+        children: [(0, jN.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, ft.jsx)("div", {
+          children: (0, jN.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: ot("homePage:myWorld")
+            children: XN("homePage:myWorld")
           })
-        }), (0, ft.jsxs)("div", {
+        }), (0, jN.jsxs)("div", {
           className: "FirstWorldSetupLead",
-          children: [(0, ft.jsx)("div", {
+          children: [(0, jN.jsx)("div", {
             className: "FirstWorldSetupSummary",
-            children: ut
-          }), (0, ft.jsx)(mt.m, {
+            children: MN
+          }), (0, jN.jsx)(rN.m, {
             className: "FirstWorldSetupPlay",
             padDefaultFocus: !0,
-            loading: Dt,
+            loading: wN,
             onClick: () => {
-              Wt("play")
+              CN("play")
             },
-            children: ot("general:play")
-          }), Ct && (0, ft.jsx)("div", {
+            children: XN("general:play")
+          }), bN && (0, jN.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Ct
-          }), (0, ft.jsxs)("button", {
+            children: bN
+          }), (0, jN.jsxs)("button", {
             type: "button",
             className: "FirstWorldSetupCustomise",
-            "aria-expanded": Yt,
-            disabled: Dt,
+            "aria-expanded": JN,
+            disabled: wN,
             onClick: () => {
-              Yt || (0, rt.g)(), Bt(!Yt)
+              JN || (0, BN.h)(), iN(!JN)
             },
-            children: [ot("general:customize"), (0, ft.jsx)(et.e, {
-              name: Yt ? "caret-up" : "caret-down"
+            children: [XN("general:customize"), (0, jN.jsx)(FN.d, {
+              name: JN ? "caret-up" : "caret-down"
             })]
           })]
-        }), Yt && (0, ft.jsx)(Gt.e, {
-          locked: Dt,
-          children: (0, ft.jsxs)("div", {
+        }), JN && (0, jN.jsx)(HN.d, {
+          locked: wN,
+          children: (0, jN.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, ft.jsx)(Ot.c, {
-              value: It.defaultGamemode,
-              onChange: tt => {
-                (0, Lt.x)(tt) && tt !== It.defaultGamemode && ((0, rt.l)({
-                  defaultGamemode: tt
-                }), Qt({
-                  ...It,
-                  defaultGamemode: tt
+            children: [(0, jN.jsx)(LN.e, {
+              value: YN.defaultGamemode,
+              onChange: NN => {
+                (0, tN.q)(NN) && NN !== YN.defaultGamemode && ((0, BN.p)({
+                  defaultGamemode: NN
+                }), gN({
+                  ...YN,
+                  defaultGamemode: NN
                 }))
               },
               showAll: !1,
-              disabled: Dt
-            }), (0, ft.jsx)(Ot.e, {
-              mapTypes: Lt.h,
-              value: It.mapType,
-              onChange: tt => {
-                (0, Lt.y)(tt) && tt !== It.mapType && ((0, rt.l)({
-                  mapType: tt
-                }), Qt({
-                  ...It,
-                  mapType: tt
+              disabled: wN
+            }), (0, jN.jsx)(LN.i, {
+              mapTypes: tN.f,
+              value: YN.mapType,
+              onChange: NN => {
+                (0, tN.r)(NN) && NN !== YN.mapType && ((0, BN.p)({
+                  mapType: NN
+                }), gN({
+                  ...YN,
+                  mapType: NN
                 }))
               },
               showAll: !1,
-              disabled: Dt
-            }), (0, ft.jsx)(kt.b, {
+              disabled: wN
+            }), (0, jN.jsx)(fN.e, {
               callbacks: {
-                dayNight: dt("dayNight"),
-                fallDamage: dt("fallDamage"),
-                survivalGuns: dt("survivalGuns")
+                dayNight: yN("dayNight"),
+                fallDamage: yN("fallDamage"),
+                survivalGuns: yN("survivalGuns")
               },
-              disabled: Dt,
+              disabled: wN,
               advancedMode: !1
             })]
           })
@@ -201,89 +201,89 @@ export const modules = {
       })
     }
   },
-  7274: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et
+  7362: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(6550),
-      bt = ht(1418),
-      Ut = ht(1504);
-    const Gt = [...At.j, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(6586),
+      uN = eN(1441),
+      KN = eN(1521);
+    const HN = [...VN.g, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function et(tt) {
+    function FN(NN) {
       const {
-        disabled: pt,
-        hideWrapper: ht
-      } = tt, {
-        t: Lt
-      } = (0, bt.A)(), et = tt.advancedMode ? Gt.map((pt => [pt, tt.callbacks[pt]])) : At.j.map((pt => [pt, tt.callbacks[pt]])), mt = (0, Ut.jsx)("div", {
-        className: Rt()("PluginsGrid", {
-          SectionBody: !ht
+        disabled: nN,
+        hideWrapper: eN
+      } = NN, {
+        t: tN
+      } = (0, uN.D)(), FN = NN.advancedMode ? HN.map((nN => [nN, NN.callbacks[nN]])) : VN.g.map((nN => [nN, NN.callbacks[nN]])), rN = (0, KN.jsx)("div", {
+        className: ON()("PluginsGrid", {
+          SectionBody: !eN
         }),
-        children: et.map((tt => {
-          let [ht, Lt] = tt;
-          return (0, Ut.jsx)(kt, {
-            plugin: ht,
-            callbacks: Lt,
-            disabled: pt
-          }, ht)
+        children: FN.map((NN => {
+          let [eN, tN] = NN;
+          return (0, KN.jsx)(fN, {
+            plugin: eN,
+            callbacks: tN,
+            disabled: nN
+          }, eN)
         }))
       });
-      return ht ? mt : (0, Ut.jsxs)("div", {
+      return eN ? rN : (0, KN.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Ut.jsx)("div", {
+        children: [(0, KN.jsx)("div", {
           className: "SectionTitle",
-          children: Lt("worldBuilder:pluginsSection")
-        }), mt]
+          children: tN("worldBuilder:pluginsSection")
+        }), rN]
       })
     }
 
-    function kt(tt) {
+    function fN(NN) {
       let {
-        plugin: pt,
+        plugin: nN,
         callbacks: {
-          isEnabled: ht,
-          RD: Lt
+          isEnabled: eN,
+          bJ: tN
         },
-        disabled: At
-      } = tt;
+        disabled: VN
+      } = NN;
       const {
-        t: Gt
-      } = (0, bt.A)(), et = ht();
-      return (0, Ut.jsxs)("div", {
-        className: Rt()("PluginCard", {
-          PluginCardEnabled: et,
-          PluginCardDisabledForm: At
+        t: HN
+      } = (0, uN.D)(), FN = eN();
+      return (0, KN.jsxs)("div", {
+        className: ON()("PluginCard", {
+          PluginCardEnabled: FN,
+          PluginCardDisabledForm: VN
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": At || void 0,
+        "aria-disabled": VN || void 0,
         onClick: () => {
-          At || Lt(!et)
+          VN || tN(!FN)
         },
-        children: [(0, Ut.jsx)("div", {
+        children: [(0, KN.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Ut.jsx)("img", {
-            src: `/textures/games/classic/customGames/${pt}.png`,
-            alt: pt
+          children: (0, KN.jsx)("img", {
+            src: `/textures/games/classic/customGames/${nN}.png`,
+            alt: nN
           })
-        }), (0, Ut.jsxs)("div", {
+        }), (0, KN.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Ut.jsx)("div", {
+          children: [(0, KN.jsx)("div", {
             className: "PluginCardTitle",
-            children: Gt(mt[pt])
-          }), (0, Ut.jsx)("div", {
+            children: HN(rN[nN])
+          }), (0, KN.jsx)("div", {
             className: "PluginCardDescription",
-            children: Gt(Tt[pt])
+            children: HN(dN[nN])
           })]
-        }), (0, Ut.jsx)("span", {
+        }), (0, KN.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Gt(et ? "general:on" : "general:off")
+          children: HN(FN ? "general:on" : "general:off")
         })]
       })
     }
-    const mt = {
+    const rN = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -292,7 +292,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Tt = {
+      dN = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -302,97 +302,97 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  37123: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => et,
-      e: () => kt
+  37144: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN,
+      i: () => fN
     });
-    ht(64);
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(6550),
-      bt = ht(424),
-      Ut = ht(1418),
-      Gt = ht(1504);
+    eN(77);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(6586),
+      uN = eN(435),
+      KN = eN(1441),
+      HN = eN(1521);
 
-    function et(tt) {
+    function FN(NN) {
       let {
-        value: pt,
-        onChange: ht,
-        showAll: Lt,
-        disabled: et = !1
-      } = tt;
+        value: nN,
+        onChange: eN,
+        showAll: tN,
+        disabled: FN = !1
+      } = NN;
       const {
-        t: kt
-      } = (0, Ut.A)();
-      return (0, Gt.jsxs)("div", {
-        className: Rt()("BloxdForm GamemodeForm", {
-          BasicOptions: !Lt
+        t: fN
+      } = (0, KN.D)();
+      return (0, HN.jsxs)("div", {
+        className: ON()("BloxdForm GamemodeForm", {
+          BasicOptions: !tN
         }),
-        children: [(0, Gt.jsx)("div", {
+        children: [(0, HN.jsx)("div", {
           className: "SectionTitle",
-          children: kt("classic:defaultGamemode")
-        }), (0, Gt.jsx)("div", {
+          children: fN("classic:defaultGamemode")
+        }), (0, HN.jsx)("div", {
           className: "SectionBody",
-          children: At.F.map((tt => Lt || (0, At.x)(tt) ? (0, Gt.jsx)("button", {
+          children: VN.w.map((NN => tN || (0, VN.q)(NN) ? (0, HN.jsx)("button", {
             type: "button",
-            className: Rt()("WorldGamemode", {
-              Selected: pt === tt
+            className: ON()("WorldGamemode", {
+              Selected: nN === NN
             }),
-            disabled: et,
+            disabled: FN,
             onClick: () => {
-              ht(tt)
+              eN(NN)
             },
             style: {
-              "--background-image": `url(${bt.x[tt]})`
+              "--background-image": `url(${uN.t[NN]})`
             },
-            children: bt.u[tt]
-          }, tt) : null))
+            children: uN.s[NN]
+          }, NN) : null))
         })]
       })
     }
 
-    function kt(tt) {
+    function fN(NN) {
       let {
-        mapTypes: pt,
-        value: ht,
-        onChange: Lt,
-        showAll: et,
-        disabled: kt = !1,
-        children: mt
-      } = tt;
+        mapTypes: nN,
+        value: eN,
+        onChange: tN,
+        showAll: FN,
+        disabled: fN = !1,
+        children: rN
+      } = NN;
       const {
-        t: Tt
-      } = (0, Ut.A)();
-      return (0, Gt.jsxs)("div", {
-        className: Rt()("BloxdForm MapTypeForm", {
-          BasicOptions: !et
+        t: dN
+      } = (0, KN.D)();
+      return (0, HN.jsxs)("div", {
+        className: ON()("BloxdForm MapTypeForm", {
+          BasicOptions: !FN
         }),
-        children: [(0, Gt.jsx)("div", {
+        children: [(0, HN.jsx)("div", {
           className: "SectionTitle",
-          children: Tt("customLobby:mapType")
-        }), (0, Gt.jsx)("div", {
+          children: dN("customLobby:mapType")
+        }), (0, HN.jsx)("div", {
           className: "SectionBody",
-          children: pt.map((tt => et || (0, At.y)(tt) ? (0, Gt.jsx)("button", {
+          children: nN.map((NN => FN || (0, VN.r)(NN) ? (0, HN.jsx)("button", {
             type: "button",
-            className: Rt()("MapType", {
-              Selected: ht === tt
+            className: ON()("MapType", {
+              Selected: eN === NN
             }),
-            disabled: kt,
+            disabled: fN,
             onClick: () => {
-              Lt(tt)
+              tN(NN)
             },
             style: {
-              "--background-image": `url(${bt.n[tt]})`
+              "--background-image": `url(${uN.l[NN]})`
             },
-            children: bt.k[tt]
-          }, tt) : null))
-        }), mt]
+            children: uN.k[NN]
+          }, NN) : null))
+        }), rN]
       })
     }
   },
-  7269: () => {},
-  37111: () => {}
+  7356: () => {},
+  37132: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

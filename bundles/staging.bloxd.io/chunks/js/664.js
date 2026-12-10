@@ -1,26 +1,26 @@
 export const id = 664;
 export const ids = [664];
 export const modules = {
-  57417: (tt, pt, ht) => {
-    function Lt() {
-      return Lt = Object.assign ? Object.assign.bind() : function(tt) {
-        for (var pt = 1; pt < arguments.length; pt++) {
-          var ht = arguments[pt];
-          for (var Lt in ht)({}).hasOwnProperty.call(ht, Lt) && (tt[Lt] = ht[Lt])
+  57490: (NN, nN, eN) => {
+    function tN() {
+      return tN = Object.assign ? Object.assign.bind() : function(NN) {
+        for (var nN = 1; nN < arguments.length; nN++) {
+          var eN = arguments[nN];
+          for (var tN in eN)({}).hasOwnProperty.call(eN, tN) && (NN[tN] = eN[tN])
         }
-        return tt
-      }, Lt.apply(null, arguments)
+        return NN
+      }, tN.apply(null, arguments)
     }
-    ht.d(pt, {
-      b: () => Tt,
-      f: () => Ut
+    eN.d(nN, {
+      e: () => dN,
+      f: () => KN
     });
-    var Rt = !1;
+    var ON = !1;
     try {
-      Rt = "undefined" !== typeof localStorage
-    } catch (rt) {}
-    var At = "undefined" !== typeof process,
-      bt = Rt && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || At && {
+      ON = "undefined" !== typeof localStorage
+    } catch (BN) {}
+    var VN = "undefined" !== typeof process,
+      uN = ON && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || VN && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(tt) {
+      }.DEBUG ? console.log : function(NN) {
         return ""
       };
 
-    function Ut(tt, pt, ht, Rt, At) {
-      void 0 === Rt && (Rt = {});
-      var bt = Lt({}, kt(ht), Rt),
-        Ut = function(tt, pt, ht, Rt, At) {
-          var bt = [].concat(pt),
-            Ut = Ot(tt, ht, Rt),
-            Gt = Ut.compilerHost,
-            et = Ut.updateFile,
-            kt = Ut.deleteFile,
-            mt = new Map,
-            Tt = 0,
-            rt = Lt({}, Gt, {
+    function KN(NN, nN, eN, ON, VN) {
+      void 0 === ON && (ON = {});
+      var uN = tN({}, fN(eN), ON),
+        KN = function(NN, nN, eN, ON, VN) {
+          var uN = [].concat(nN),
+            KN = LN(NN, eN, ON),
+            HN = KN.compilerHost,
+            FN = KN.updateFile,
+            fN = KN.deleteFile,
+            rN = new Map,
+            dN = 0,
+            BN = tN({}, HN, {
               getProjectVersion: function() {
-                return Tt.toString()
+                return dN.toString()
               },
               getCompilationSettings: function() {
-                return ht
+                return eN
               },
               getCustomTransformers: function() {
-                return At
+                return VN
               },
               getScriptFileNames: function() {
-                return bt.slice()
+                return uN.slice()
               },
-              getScriptSnapshot: function(pt) {
-                var ht = tt.readFile(pt);
-                if (ht && "string" === typeof ht) return Rt.ScriptSnapshot.fromString(ht)
+              getScriptSnapshot: function(nN) {
+                var eN = NN.readFile(nN);
+                if (eN && "string" === typeof eN) return ON.ScriptSnapshot.fromString(eN)
               },
-              getScriptVersion: function(tt) {
-                return mt.get(tt) || "0"
+              getScriptVersion: function(NN) {
+                return rN.get(NN) || "0"
               },
-              writeFile: tt.writeFile
+              writeFile: NN.writeFile
             }),
-            ft = {
-              languageServiceHost: rt,
-              updateFile: function(tt) {
-                Tt++, mt.set(tt.fileName, Tt.toString()), bt.includes(tt.fileName) || bt.push(tt.fileName), et(tt)
+            jN = {
+              languageServiceHost: BN,
+              updateFile: function(NN) {
+                dN++, rN.set(NN.fileName, dN.toString()), uN.includes(NN.fileName) || uN.push(NN.fileName), FN(NN)
               },
-              deleteFile: function(tt) {
-                Tt++, mt.set(tt.fileName, Tt.toString());
-                var pt = bt.indexOf(tt.fileName); - 1 !== pt && bt.splice(pt, 1), kt(tt)
+              deleteFile: function(NN) {
+                dN++, rN.set(NN.fileName, dN.toString());
+                var nN = uN.indexOf(NN.fileName); - 1 !== nN && uN.splice(nN, 1), fN(NN)
               }
             };
-          return ft
-        }(tt, pt, bt, ht, At),
-        Gt = Ut.languageServiceHost,
-        et = Ut.updateFile,
-        mt = Ut.deleteFile,
-        Tt = ht.createLanguageService(Gt),
-        rt = Tt.getCompilerOptionsDiagnostics();
-      if (rt.length) {
-        var ft = Ot(tt, Rt, ht);
-        throw new Error(ht.formatDiagnostics(rt, ft.compilerHost))
+          return jN
+        }(NN, nN, uN, eN, VN),
+        HN = KN.languageServiceHost,
+        FN = KN.updateFile,
+        rN = KN.deleteFile,
+        dN = eN.createLanguageService(HN),
+        BN = dN.getCompilerOptionsDiagnostics();
+      if (BN.length) {
+        var jN = LN(NN, ON, eN);
+        throw new Error(eN.formatDiagnostics(BN, jN.compilerHost))
       }
       return {
         name: "vfs",
-        sys: tt,
-        languageService: Tt,
-        getSourceFile: function(tt) {
-          var pt;
-          return null == (pt = Tt.getProgram()) ? void 0 : pt.getSourceFile(tt)
+        sys: NN,
+        languageService: dN,
+        getSourceFile: function(NN) {
+          var nN;
+          return null == (nN = dN.getProgram()) ? void 0 : nN.getSourceFile(NN)
         },
-        createFile: function(tt, pt) {
-          et(ht.createSourceFile(tt, pt, bt.target, !1))
+        createFile: function(NN, nN) {
+          FN(eN.createSourceFile(NN, nN, uN.target, !1))
         },
-        updateFile: function(tt, pt, Lt) {
-          var Rt = Tt.getProgram().getSourceFile(tt);
-          if (!Rt) throw new Error("Did not find a source file for " + tt);
-          var At = Rt.text,
-            bt = null != Lt ? Lt : ht.createTextSpan(0, At.length),
-            Ut = At.slice(0, bt.start) + pt + At.slice(bt.start + bt.length),
-            Gt = ht.updateSourceFile(Rt, Ut, {
-              span: bt,
-              newLength: pt.length
+        updateFile: function(NN, nN, tN) {
+          var ON = dN.getProgram().getSourceFile(NN);
+          if (!ON) throw new Error("Did not find a source file for " + NN);
+          var VN = ON.text,
+            uN = null != tN ? tN : eN.createTextSpan(0, VN.length),
+            KN = VN.slice(0, uN.start) + nN + VN.slice(uN.start + uN.length),
+            HN = eN.updateSourceFile(ON, KN, {
+              span: uN,
+              newLength: nN.length
             });
-          et(Gt)
+          FN(HN)
         },
-        deleteFile: function(tt) {
-          var pt = Tt.getProgram().getSourceFile(tt);
-          pt && mt(pt)
+        deleteFile: function(NN) {
+          var nN = dN.getProgram().getSourceFile(NN);
+          nN && rN(nN)
         }
       }
     }
 
-    function Gt(tt) {
-      throw new Error("Method '" + tt + "' is not implemented.")
+    function HN(NN) {
+      throw new Error("Method '" + NN + "' is not implemented.")
     }
 
-    function et(tt, pt) {
+    function FN(NN, nN) {
       return function() {
-        for (var ht = arguments.length, Lt = new Array(ht), Rt = 0; Rt < ht; Rt++) Lt[Rt] = arguments[Rt];
-        var At = pt.apply(void 0, Lt),
-          Ut = "string" === typeof At ? At.slice(0, 80) + "..." : At;
-        return bt.apply(void 0, ["> " + tt].concat(Lt)), bt("< " + Ut), At
+        for (var eN = arguments.length, tN = new Array(eN), ON = 0; ON < eN; ON++) tN[ON] = arguments[ON];
+        var VN = nN.apply(void 0, tN),
+          KN = "string" === typeof VN ? VN.slice(0, 80) + "..." : VN;
+        return uN.apply(void 0, ["> " + NN].concat(tN)), uN("< " + KN), VN
       }
     }
-    var kt = function(tt) {
-        return Lt({}, tt.getDefaultCompilerOptions(), {
-          jsx: tt.JsxEmit.React,
+    var fN = function(NN) {
+        return tN({}, NN.getDefaultCompilerOptions(), {
+          jsx: NN.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: tt.ModuleKind.ESNext,
+          module: NN.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, tt.versionMajorMinor && Number(tt.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, NN.versionMajorMinor && Number(NN.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: tt.ModuleResolutionKind.NodeJs
+          moduleResolution: NN.ModuleResolutionKind.NodeJs
         })
       },
-      mt = function(tt) {
-        return tt.replace("/", "/lib.").toLowerCase()
+      rN = function(NN) {
+        return NN.replace("/", "/lib.").toLowerCase()
       };
 
-    function Tt(tt) {
+    function dN(NN) {
       return {
         args: [],
         createDirectory: function() {
-          return Gt("createDirectory")
+          return HN("createDirectory")
         },
-        directoryExists: et("directoryExists", (function(pt) {
-          return Array.from(tt.keys()).some((function(tt) {
-            return tt.startsWith(pt)
+        directoryExists: FN("directoryExists", (function(nN) {
+          return Array.from(NN.keys()).some((function(NN) {
+            return NN.startsWith(nN)
           }))
         })),
         exit: function() {
-          return Gt("exit")
+          return HN("exit")
         },
-        fileExists: et("fileExists", (function(pt) {
-          return tt.has(pt) || tt.has(mt(pt))
+        fileExists: FN("fileExists", (function(nN) {
+          return NN.has(nN) || NN.has(rN(nN))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return Gt("getExecutingFilePath")
+          return HN("getExecutingFilePath")
         },
-        readDirectory: et("readDirectory", (function(pt) {
-          return "/" === pt ? Array.from(tt.keys()) : []
+        readDirectory: FN("readDirectory", (function(nN) {
+          return "/" === nN ? Array.from(NN.keys()) : []
         })),
-        readFile: et("readFile", (function(pt) {
-          var ht;
-          return null != (ht = tt.get(pt)) ? ht : tt.get(mt(pt))
+        readFile: FN("readFile", (function(nN) {
+          var eN;
+          return null != (eN = NN.get(nN)) ? eN : NN.get(rN(nN))
         })),
-        resolvePath: function(tt) {
-          return tt
+        resolvePath: function(NN) {
+          return NN
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return Gt("write")
+          return HN("write")
         },
-        writeFile: function(pt, ht) {
-          tt.set(pt, ht)
+        writeFile: function(nN, eN) {
+          NN.set(nN, eN)
         },
-        deleteFile: function(pt) {
-          tt.delete(pt)
+        deleteFile: function(nN) {
+          NN.delete(nN)
         }
       }
     }
 
-    function Ot(tt, pt, ht) {
-      var Rt = new Map;
+    function LN(NN, nN, eN) {
+      var ON = new Map;
       return {
-        compilerHost: Lt({}, tt, {
-          getCanonicalFileName: function(tt) {
-            return tt
+        compilerHost: tN({}, NN, {
+          getCanonicalFileName: function(NN) {
+            return NN
           },
           getDefaultLibFileName: function() {
-            return "/" + ht.getDefaultLibFileName(pt)
+            return "/" + eN.getDefaultLibFileName(nN)
           },
           getNewLine: function() {
-            return tt.newLine
+            return NN.newLine
           },
-          getSourceFile: function(Lt, At) {
-            var bt, Ut;
-            return Rt.get(Lt) || (Ut = ht.createSourceFile(Lt, tt.readFile(Lt), null != (bt = null != At ? At : pt.target) ? bt : kt(ht).target, !1), Rt.set(Ut.fileName, Ut), Ut)
+          getSourceFile: function(tN, VN) {
+            var uN, KN;
+            return ON.get(tN) || (KN = eN.createSourceFile(tN, NN.readFile(tN), null != (uN = null != VN ? VN : nN.target) ? uN : fN(eN).target, !1), ON.set(KN.fileName, KN), KN)
           },
           useCaseSensitiveFileNames: function() {
-            return tt.useCaseSensitiveFileNames
+            return NN.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(pt) {
-          var ht = Rt.has(pt.fileName);
-          return tt.writeFile(pt.fileName, pt.text), Rt.set(pt.fileName, pt), ht
+        updateFile: function(nN) {
+          var eN = ON.has(nN.fileName);
+          return NN.writeFile(nN.fileName, nN.text), ON.set(nN.fileName, nN), eN
         },
-        deleteFile: function(pt) {
-          var ht = Rt.has(pt.fileName);
-          return Rt.delete(pt.fileName), tt.deleteFile(pt.fileName), ht
+        deleteFile: function(nN) {
+          var eN = ON.has(nN.fileName);
+          return ON.delete(nN.fileName), NN.deleteFile(nN.fileName), eN
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

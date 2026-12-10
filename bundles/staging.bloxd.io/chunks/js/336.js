@@ -1,233 +1,233 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  45136: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt
+  45078: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN
     });
-    class Lt {
-      constructor(tt, pt, ht) {
-        this.bu = tt, this.bv = pt, this.LO = ht, this.faceId = 0, this.subMeshId = 0, this._internalSubMeshId = 0
+    class tN {
+      constructor(NN, nN, eN) {
+        this.bu = NN, this.bv = nN, this.fL = eN, this.faceId = 0, this.subMeshId = 0, this._internalSubMeshId = 0
       }
     }
   },
-  45146: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt
+  45091: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN
     });
-    var Lt = ht(41239),
-      Rt = ht(41225),
-      At = ht(41232);
-    class bt {
-      constructor(tt, pt, ht) {
-        this.vectors = (0, Lt.c)(8, Rt.s.Zero), this.center = Rt.s.Zero(), this.centerWorld = Rt.s.Zero(), this.extendSize = Rt.s.Zero(), this.extendSizeWorld = Rt.s.Zero(), this.directions = (0, Lt.c)(3, Rt.s.Zero), this.vectorsWorld = (0, Lt.c)(8, Rt.s.Zero), this.minimumWorld = Rt.s.Zero(), this.maximumWorld = Rt.s.Zero(), this.minimum = Rt.s.Zero(), this.maximum = Rt.s.Zero(), this._drawWrapperFront = null, this._drawWrapperBack = null, this.reConstruct(tt, pt, ht)
+    var tN = eN(41267),
+      ON = eN(41256),
+      VN = eN(41263);
+    class uN {
+      constructor(NN, nN, eN) {
+        this.vectors = (0, tN.e)(8, ON.q.Zero), this.center = ON.q.Zero(), this.centerWorld = ON.q.Zero(), this.extendSize = ON.q.Zero(), this.extendSizeWorld = ON.q.Zero(), this.directions = (0, tN.e)(3, ON.q.Zero), this.vectorsWorld = (0, tN.e)(8, ON.q.Zero), this.minimumWorld = ON.q.Zero(), this.maximumWorld = ON.q.Zero(), this.minimum = ON.q.Zero(), this.maximum = ON.q.Zero(), this._drawWrapperFront = null, this._drawWrapperBack = null, this.reConstruct(NN, nN, eN)
       }
-      reConstruct(tt, pt, ht) {
-        const Lt = tt.x,
-          At = tt.y,
-          bt = tt.z,
-          Ut = pt.x,
-          Gt = pt.y,
-          et = pt.z,
-          kt = this.vectors;
-        this.minimum.MLt(Lt, At, bt), this.maximum.MLt(Ut, Gt, et), kt[0].MLt(Lt, At, bt), kt[1].MLt(Ut, Gt, et), kt[2].MLt(Ut, At, bt), kt[3].MLt(Lt, Gt, bt), kt[4].MLt(Lt, At, et), kt[5].MLt(Ut, Gt, bt), kt[6].MLt(Lt, Gt, et), kt[7].MLt(Ut, At, et), pt.addToRef(tt, this.center).scaleInPlace(.5), pt.subtractToRef(tt, this.extendSize).scaleInPlace(.5), this._worldMatrix = ht || Rt.c.IdentityReadOnly, this._update(this._worldMatrix)
+      reConstruct(NN, nN, eN) {
+        const tN = NN.x,
+          VN = NN.y,
+          uN = NN.z,
+          KN = nN.x,
+          HN = nN.y,
+          FN = nN.z,
+          fN = this.vectors;
+        this.minimum.RtN(tN, VN, uN), this.maximum.RtN(KN, HN, FN), fN[0].RtN(tN, VN, uN), fN[1].RtN(KN, HN, FN), fN[2].RtN(KN, VN, uN), fN[3].RtN(tN, HN, uN), fN[4].RtN(tN, VN, FN), fN[5].RtN(KN, HN, uN), fN[6].RtN(tN, HN, FN), fN[7].RtN(KN, VN, FN), nN.addToRef(NN, this.center).scaleInPlace(.5), nN.subtractToRef(NN, this.extendSize).scaleInPlace(.5), this._worldMatrix = eN || ON.d.IdentityReadOnly, this._update(this._worldMatrix)
       }
-      scale(tt) {
-        const pt = bt._TmpVector3,
-          ht = this.maximum.subtractToRef(this.minimum, pt[0]),
-          Lt = ht.length();
-        ht.normalizeFromLength(Lt);
-        const Rt = Lt * tt,
-          At = ht.scaleInPlace(.5 * Rt),
-          Ut = this.center.subtractToRef(At, pt[1]),
-          Gt = this.center.addToRef(At, pt[2]);
-        return this.reConstruct(Ut, Gt, this._worldMatrix), this
+      scale(NN) {
+        const nN = uN._TmpVector3,
+          eN = this.maximum.subtractToRef(this.minimum, nN[0]),
+          tN = eN.length();
+        eN.normalizeFromLength(tN);
+        const ON = tN * NN,
+          VN = eN.scaleInPlace(.5 * ON),
+          KN = this.center.subtractToRef(VN, nN[1]),
+          HN = this.center.addToRef(VN, nN[2]);
+        return this.reConstruct(KN, HN, this._worldMatrix), this
       }
       getWorldMatrix() {
         return this._worldMatrix
       }
-      _update(tt) {
-        const pt = this.minimumWorld,
-          ht = this.maximumWorld,
-          Lt = this.directions,
-          At = this.vectorsWorld,
-          bt = this.vectors;
-        if (tt.isIdentity()) {
-          pt.Jw(this.minimum), ht.Jw(this.maximum);
-          for (let tt = 0; tt < 8; ++tt) At[tt].Jw(bt[tt]);
-          this.extendSizeWorld.Jw(this.extendSize), this.centerWorld.Jw(this.center)
+      _update(NN) {
+        const nN = this.minimumWorld,
+          eN = this.maximumWorld,
+          tN = this.directions,
+          VN = this.vectorsWorld,
+          uN = this.vectors;
+        if (NN.isIdentity()) {
+          nN.bS(this.minimum), eN.bS(this.maximum);
+          for (let NN = 0; NN < 8; ++NN) VN[NN].bS(uN[NN]);
+          this.extendSizeWorld.bS(this.extendSize), this.centerWorld.bS(this.center)
         } else {
-          pt.Eht(Number.MAX_VALUE), ht.Eht(-Number.MAX_VALUE);
-          for (let Lt = 0; Lt < 8; ++Lt) {
-            const Ut = At[Lt];
-            Rt.s.TransformCoordinatesToRef(bt[Lt], tt, Ut), pt.minimizeInPlace(Ut), ht.maximizeInPlace(Ut)
+          nN.QeN(Number.MAX_VALUE), eN.QeN(-Number.MAX_VALUE);
+          for (let tN = 0; tN < 8; ++tN) {
+            const KN = VN[tN];
+            ON.q.TransformCoordinatesToRef(uN[tN], NN, KN), nN.minimizeInPlace(KN), eN.maximizeInPlace(KN)
           }
-          ht.subtractToRef(pt, this.extendSizeWorld).scaleInPlace(.5), ht.addToRef(pt, this.centerWorld).scaleInPlace(.5)
+          eN.subtractToRef(nN, this.extendSizeWorld).scaleInPlace(.5), eN.addToRef(nN, this.centerWorld).scaleInPlace(.5)
         }
-        Rt.s.FromArrayToRef(tt.m, 0, Lt[0]), Rt.s.FromArrayToRef(tt.m, 4, Lt[1]), Rt.s.FromArrayToRef(tt.m, 8, Lt[2]), this._worldMatrix = tt
+        ON.q.FromArrayToRef(NN.m, 0, tN[0]), ON.q.FromArrayToRef(NN.m, 4, tN[1]), ON.q.FromArrayToRef(NN.m, 8, tN[2]), this._worldMatrix = NN
       }
-      isInFrustum(tt) {
-        return bt.IsInFrustum(this.vectorsWorld, tt)
+      isInFrustum(NN) {
+        return uN.IsInFrustum(this.vectorsWorld, NN)
       }
-      isCompletelyInFrustum(tt) {
-        return bt.IsCompletelyInFrustum(this.vectorsWorld, tt)
+      isCompletelyInFrustum(NN) {
+        return uN.IsCompletelyInFrustum(this.vectorsWorld, NN)
       }
-      intersectsPoint(tt) {
-        const pt = this.minimumWorld,
-          ht = this.maximumWorld,
-          Lt = pt.x,
-          Rt = pt.y,
-          bt = pt.z,
-          Ut = ht.x,
-          Gt = ht.y,
-          et = ht.z,
-          kt = tt.x,
-          mt = tt.y,
-          Tt = tt.z,
-          Ot = -At.d;
-        return !(Ut - kt < Ot || Ot > kt - Lt) && (!(Gt - mt < Ot || Ot > mt - Rt) && !(et - Tt < Ot || Ot > Tt - bt))
+      intersectsPoint(NN) {
+        const nN = this.minimumWorld,
+          eN = this.maximumWorld,
+          tN = nN.x,
+          ON = nN.y,
+          uN = nN.z,
+          KN = eN.x,
+          HN = eN.y,
+          FN = eN.z,
+          fN = NN.x,
+          rN = NN.y,
+          dN = NN.z,
+          LN = -VN.e;
+        return !(KN - fN < LN || LN > fN - tN) && (!(HN - rN < LN || LN > rN - ON) && !(FN - dN < LN || LN > dN - uN))
       }
-      intersectsSphere(tt) {
-        return bt.IntersectsSphere(this.minimumWorld, this.maximumWorld, tt.centerWorld, tt.radiusWorld)
+      intersectsSphere(NN) {
+        return uN.IntersectsSphere(this.minimumWorld, this.maximumWorld, NN.centerWorld, NN.radiusWorld)
       }
-      intersectsMinMax(tt, pt) {
-        const ht = this.minimumWorld,
-          Lt = this.maximumWorld,
-          Rt = ht.x,
-          At = ht.y,
-          bt = ht.z,
-          Ut = Lt.x,
-          Gt = Lt.y,
-          et = Lt.z,
-          kt = tt.x,
-          mt = tt.y,
-          Tt = tt.z,
-          Ot = pt.x,
-          rt = pt.y,
-          ft = pt.z;
-        return !(Ut < kt || Rt > Ot) && (!(Gt < mt || At > rt) && !(et < Tt || bt > ft))
+      intersectsMinMax(NN, nN) {
+        const eN = this.minimumWorld,
+          tN = this.maximumWorld,
+          ON = eN.x,
+          VN = eN.y,
+          uN = eN.z,
+          KN = tN.x,
+          HN = tN.y,
+          FN = tN.z,
+          fN = NN.x,
+          rN = NN.y,
+          dN = NN.z,
+          LN = nN.x,
+          BN = nN.y,
+          jN = nN.z;
+        return !(KN < fN || ON > LN) && (!(HN < rN || VN > BN) && !(FN < dN || uN > jN))
       }
       dispose() {
         this._drawWrapperFront?.dispose(), this._drawWrapperBack?.dispose()
       }
-      static Intersects(tt, pt) {
-        return tt.intersectsMinMax(pt.minimumWorld, pt.maximumWorld)
+      static Intersects(NN, nN) {
+        return NN.intersectsMinMax(nN.minimumWorld, nN.maximumWorld)
       }
-      static IntersectsSphere(tt, pt, ht, Lt) {
-        const At = bt._TmpVector3[0];
-        Rt.s.ClampToRef(ht, tt, pt, At);
-        return Rt.s.DistanceSquared(ht, At) <= Lt * Lt
+      static IntersectsSphere(NN, nN, eN, tN) {
+        const VN = uN._TmpVector3[0];
+        ON.q.ClampToRef(eN, NN, nN, VN);
+        return ON.q.DistanceSquared(eN, VN) <= tN * tN
       }
-      static IsCompletelyInFrustum(tt, pt) {
-        for (let ht = 0; ht < 6; ++ht) {
-          const Lt = pt[ht];
-          for (let pt = 0; pt < 8; ++pt)
-            if (Lt.dotCoordinate(tt[pt]) < 0) return !1
+      static IsCompletelyInFrustum(NN, nN) {
+        for (let eN = 0; eN < 6; ++eN) {
+          const tN = nN[eN];
+          for (let nN = 0; nN < 8; ++nN)
+            if (tN.dotCoordinate(NN[nN]) < 0) return !1
         }
         return !0
       }
-      static IsInFrustum(tt, pt) {
-        for (let ht = 0; ht < 6; ++ht) {
-          let Lt = !0;
-          const Rt = pt[ht];
-          for (let pt = 0; pt < 8; ++pt)
-            if (Rt.dotCoordinate(tt[pt]) >= 0) {
-              Lt = !1;
+      static IsInFrustum(NN, nN) {
+        for (let eN = 0; eN < 6; ++eN) {
+          let tN = !0;
+          const ON = nN[eN];
+          for (let nN = 0; nN < 8; ++nN)
+            if (ON.dotCoordinate(NN[nN]) >= 0) {
+              tN = !1;
               break
-            } if (Lt) return !1
+            } if (tN) return !1
         }
         return !0
       }
     }
-    bt._TmpVector3 = (0, Lt.c)(3, Rt.s.Zero)
+    uN._TmpVector3 = (0, tN.e)(3, ON.q.Zero)
   },
-  45141: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => mt
+  45083: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => rN
     });
-    var Lt = ht(41239),
-      Rt = ht(41225),
-      At = ht(45146);
-    class bt {
-      constructor(tt, pt, ht) {
-        this.center = Rt.s.Zero(), this.centerWorld = Rt.s.Zero(), this.minimum = Rt.s.Zero(), this.maximum = Rt.s.Zero(), this.reConstruct(tt, pt, ht)
+    var tN = eN(41267),
+      ON = eN(41256),
+      VN = eN(45091);
+    class uN {
+      constructor(NN, nN, eN) {
+        this.center = ON.q.Zero(), this.centerWorld = ON.q.Zero(), this.minimum = ON.q.Zero(), this.maximum = ON.q.Zero(), this.reConstruct(NN, nN, eN)
       }
-      reConstruct(tt, pt, ht) {
-        this.minimum.Jw(tt), this.maximum.Jw(pt);
-        const Lt = Rt.s.Distance(tt, pt);
-        pt.addToRef(tt, this.center).scaleInPlace(.5), this.radius = .5 * Lt, this._update(ht || Rt.c.IdentityReadOnly)
+      reConstruct(NN, nN, eN) {
+        this.minimum.bS(NN), this.maximum.bS(nN);
+        const tN = ON.q.Distance(NN, nN);
+        nN.addToRef(NN, this.center).scaleInPlace(.5), this.radius = .5 * tN, this._update(eN || ON.d.IdentityReadOnly)
       }
-      scale(tt) {
-        const pt = bt._TmpVector3,
-          ht = this.maximum.subtractToRef(this.minimum, pt[0]),
-          Lt = ht.length();
-        ht.normalizeFromLength(Lt);
-        const Rt = Lt * tt,
-          At = ht.scaleInPlace(.5 * Rt),
-          Ut = this.center.subtractToRef(At, pt[1]),
-          Gt = this.center.addToRef(At, pt[2]);
-        return this.reConstruct(Ut, Gt, this._worldMatrix), this
+      scale(NN) {
+        const nN = uN._TmpVector3,
+          eN = this.maximum.subtractToRef(this.minimum, nN[0]),
+          tN = eN.length();
+        eN.normalizeFromLength(tN);
+        const ON = tN * NN,
+          VN = eN.scaleInPlace(.5 * ON),
+          KN = this.center.subtractToRef(VN, nN[1]),
+          HN = this.center.addToRef(VN, nN[2]);
+        return this.reConstruct(KN, HN, this._worldMatrix), this
       }
       getWorldMatrix() {
         return this._worldMatrix
       }
-      _update(tt) {
-        if (tt.isIdentity()) this.centerWorld.Jw(this.center), this.radiusWorld = this.radius;
+      _update(NN) {
+        if (NN.isIdentity()) this.centerWorld.bS(this.center), this.radiusWorld = this.radius;
         else {
-          Rt.s.TransformCoordinatesToRef(this.center, tt, this.centerWorld);
-          const pt = bt._TmpVector3[0];
-          Rt.s.TransformNormalFromFloatsToRef(1, 1, 1, tt, pt), this.radiusWorld = Math.max(Math.abs(pt.x), Math.abs(pt.y), Math.abs(pt.z)) * this.radius
+          ON.q.TransformCoordinatesToRef(this.center, NN, this.centerWorld);
+          const nN = uN._TmpVector3[0];
+          ON.q.TransformNormalFromFloatsToRef(1, 1, 1, NN, nN), this.radiusWorld = Math.max(Math.abs(nN.x), Math.abs(nN.y), Math.abs(nN.z)) * this.radius
         }
       }
-      isInFrustum(tt) {
-        const pt = this.centerWorld,
-          ht = this.radiusWorld;
-        for (let Lt = 0; Lt < 6; Lt++)
-          if (tt[Lt].dotCoordinate(pt) <= -ht) return !1;
+      isInFrustum(NN) {
+        const nN = this.centerWorld,
+          eN = this.radiusWorld;
+        for (let tN = 0; tN < 6; tN++)
+          if (NN[tN].dotCoordinate(nN) <= -eN) return !1;
         return !0
       }
-      isCenterInFrustum(tt) {
-        const pt = this.centerWorld;
-        for (let ht = 0; ht < 6; ht++)
-          if (tt[ht].dotCoordinate(pt) < 0) return !1;
+      isCenterInFrustum(NN) {
+        const nN = this.centerWorld;
+        for (let eN = 0; eN < 6; eN++)
+          if (NN[eN].dotCoordinate(nN) < 0) return !1;
         return !0
       }
-      intersectsPoint(tt) {
-        const pt = Rt.s.DistanceSquared(this.centerWorld, tt);
-        return !(this.radiusWorld * this.radiusWorld < pt)
+      intersectsPoint(NN) {
+        const nN = ON.q.DistanceSquared(this.centerWorld, NN);
+        return !(this.radiusWorld * this.radiusWorld < nN)
       }
-      static Intersects(tt, pt) {
-        const ht = Rt.s.DistanceSquared(tt.centerWorld, pt.centerWorld),
-          Lt = tt.radiusWorld + pt.radiusWorld;
-        return !(Lt * Lt < ht)
+      static Intersects(NN, nN) {
+        const eN = ON.q.DistanceSquared(NN.centerWorld, nN.centerWorld),
+          tN = NN.radiusWorld + nN.radiusWorld;
+        return !(tN * tN < eN)
       }
-      static CreateFromCenterAndRadius(tt, pt, ht) {
-        this._TmpVector3[0].Jw(tt), this._TmpVector3[1].MLt(0, 0, pt), this._TmpVector3[2].Jw(tt), this._TmpVector3[0].addInPlace(this._TmpVector3[1]), this._TmpVector3[2].Ikt(this._TmpVector3[1]);
-        const Lt = new bt(this._TmpVector3[0], this._TmpVector3[2]);
-        return Lt._worldMatrix = ht || Rt.c.Identity(), Lt
+      static CreateFromCenterAndRadius(NN, nN, eN) {
+        this._TmpVector3[0].bS(NN), this._TmpVector3[1].RtN(0, 0, nN), this._TmpVector3[2].bS(NN), this._TmpVector3[0].addInPlace(this._TmpVector3[1]), this._TmpVector3[2].IFN(this._TmpVector3[1]);
+        const tN = new uN(this._TmpVector3[0], this._TmpVector3[2]);
+        return tN._worldMatrix = eN || ON.d.Identity(), tN
       }
     }
-    bt._TmpVector3 = (0, Lt.c)(3, Rt.s.Zero);
-    const Ut = {
+    uN._TmpVector3 = (0, tN.e)(3, ON.q.Zero);
+    const KN = {
         min: 0,
         max: 0
       },
-      Gt = {
+      HN = {
         min: 0,
         max: 0
       },
-      et = (tt, pt, ht) => {
-        const Lt = Rt.s.Dot(pt.centerWorld, tt),
-          At = Math.abs(Rt.s.Dot(pt.directions[0], tt)) * pt.extendSize.x + Math.abs(Rt.s.Dot(pt.directions[1], tt)) * pt.extendSize.y + Math.abs(Rt.s.Dot(pt.directions[2], tt)) * pt.extendSize.z;
-        ht.min = Lt - At, ht.max = Lt + At
+      FN = (NN, nN, eN) => {
+        const tN = ON.q.Dot(nN.centerWorld, NN),
+          VN = Math.abs(ON.q.Dot(nN.directions[0], NN)) * nN.extendSize.x + Math.abs(ON.q.Dot(nN.directions[1], NN)) * nN.extendSize.y + Math.abs(ON.q.Dot(nN.directions[2], NN)) * nN.extendSize.z;
+        eN.min = tN - VN, eN.max = tN + VN
       },
-      kt = (tt, pt, ht) => (et(tt, pt, Ut), et(tt, ht, Gt), !(Ut.min > Gt.max || Gt.min > Ut.max));
-    class mt {
-      constructor(tt, pt, ht) {
-        this._isLocked = !1, this.boundingBox = new At.e(tt, pt, ht), this.Dkt = new bt(tt, pt, ht)
+      fN = (NN, nN, eN) => (FN(NN, nN, KN), FN(NN, eN, HN), !(KN.min > HN.max || HN.min > KN.max));
+    class rN {
+      constructor(NN, nN, eN) {
+        this._isLocked = !1, this.boundingBox = new VN.c(NN, nN, eN), this.xFN = new uN(NN, nN, eN)
       }
-      reConstruct(tt, pt, ht) {
-        this.boundingBox.reConstruct(tt, pt, ht), this.Dkt.reConstruct(tt, pt, ht)
+      reConstruct(NN, nN, eN) {
+        this.boundingBox.reConstruct(NN, nN, eN), this.xFN.reConstruct(NN, nN, eN)
       }
       get minimum() {
         return this.boundingBox.minimum
@@ -238,177 +238,177 @@ export const modules = {
       get isLocked() {
         return this._isLocked
       }
-      set isLocked(tt) {
-        this._isLocked = tt
+      set isLocked(NN) {
+        this._isLocked = NN
       }
-      update(tt) {
-        this._isLocked || (this.boundingBox._update(tt), this.Dkt._update(tt))
+      update(NN) {
+        this._isLocked || (this.boundingBox._update(NN), this.xFN._update(NN))
       }
-      centerOn(tt, pt) {
-        const ht = mt._TmpVector3[0].Jw(tt).Ikt(pt),
-          Lt = mt._TmpVector3[1].Jw(tt).addInPlace(pt);
-        return this.boundingBox.reConstruct(ht, Lt, this.boundingBox.getWorldMatrix()), this.Dkt.reConstruct(ht, Lt, this.boundingBox.getWorldMatrix()), this
+      centerOn(NN, nN) {
+        const eN = rN._TmpVector3[0].bS(NN).IFN(nN),
+          tN = rN._TmpVector3[1].bS(NN).addInPlace(nN);
+        return this.boundingBox.reConstruct(eN, tN, this.boundingBox.getWorldMatrix()), this.xFN.reConstruct(eN, tN, this.boundingBox.getWorldMatrix()), this
       }
-      encapsulate(tt) {
-        const pt = Rt.s.Minimize(this.minimum, tt),
-          ht = Rt.s.Maximize(this.maximum, tt);
-        return this.reConstruct(pt, ht, this.boundingBox.getWorldMatrix()), this
+      encapsulate(NN) {
+        const nN = ON.q.Minimize(this.minimum, NN),
+          eN = ON.q.Maximize(this.maximum, NN);
+        return this.reConstruct(nN, eN, this.boundingBox.getWorldMatrix()), this
       }
-      encapsulateBoundingInfo(tt) {
-        const pt = Rt.n.Matrix[0];
-        this.boundingBox.getWorldMatrix().invertToRef(pt);
-        const ht = Rt.n.ar[0];
-        return Rt.s.TransformCoordinatesToRef(tt.boundingBox.minimumWorld, pt, ht), this.encapsulate(ht), Rt.s.TransformCoordinatesToRef(tt.boundingBox.maximumWorld, pt, ht), this.encapsulate(ht), this
+      encapsulateBoundingInfo(NN) {
+        const nN = ON.m.Matrix[0];
+        this.boundingBox.getWorldMatrix().invertToRef(nN);
+        const eN = ON.m.AB[0];
+        return ON.q.TransformCoordinatesToRef(NN.boundingBox.minimumWorld, nN, eN), this.encapsulate(eN), ON.q.TransformCoordinatesToRef(NN.boundingBox.maximumWorld, nN, eN), this.encapsulate(eN), this
       }
-      scale(tt) {
-        return this.boundingBox.scale(tt), this.Dkt.scale(tt), this
+      scale(NN) {
+        return this.boundingBox.scale(NN), this.xFN.scale(NN), this
       }
-      isInFrustum(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if ((2 === pt || 3 === pt) && this.Dkt.isCenterInFrustum(tt)) return !0;
-        if (!this.Dkt.isInFrustum(tt)) return !1;
-        return !(1 !== pt && 3 !== pt) || this.boundingBox.isInFrustum(tt)
+      isInFrustum(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if ((2 === nN || 3 === nN) && this.xFN.isCenterInFrustum(NN)) return !0;
+        if (!this.xFN.isInFrustum(NN)) return !1;
+        return !(1 !== nN && 3 !== nN) || this.boundingBox.isInFrustum(NN)
       }
       get diagonalLength() {
-        const tt = this.boundingBox;
-        return tt.maximumWorld.subtractToRef(tt.minimumWorld, mt._TmpVector3[0]).length()
+        const NN = this.boundingBox;
+        return NN.maximumWorld.subtractToRef(NN.minimumWorld, rN._TmpVector3[0]).length()
       }
-      isCompletelyInFrustum(tt) {
-        return this.boundingBox.isCompletelyInFrustum(tt)
+      isCompletelyInFrustum(NN) {
+        return this.boundingBox.isCompletelyInFrustum(NN)
       }
-      _checkCollision(tt) {
-        return tt._canDoCollision(this.Dkt.centerWorld, this.Dkt.radiusWorld, this.boundingBox.minimumWorld, this.boundingBox.maximumWorld)
+      _checkCollision(NN) {
+        return NN._canDoCollision(this.xFN.centerWorld, this.xFN.radiusWorld, this.boundingBox.minimumWorld, this.boundingBox.maximumWorld)
       }
-      intersectsPoint(tt) {
-        return !!this.Dkt.centerWorld && (!!this.Dkt.intersectsPoint(tt) && !!this.boundingBox.intersectsPoint(tt))
+      intersectsPoint(NN) {
+        return !!this.xFN.centerWorld && (!!this.xFN.intersectsPoint(NN) && !!this.boundingBox.intersectsPoint(NN))
       }
-      intersects(tt, pt) {
-        if (!bt.Intersects(this.Dkt, tt.Dkt)) return !1;
-        if (!At.e.Intersects(this.boundingBox, tt.boundingBox)) return !1;
-        if (!pt) return !0;
-        const ht = this.boundingBox,
-          Lt = tt.boundingBox;
-        return !!kt(ht.directions[0], ht, Lt) && (!!kt(ht.directions[1], ht, Lt) && (!!kt(ht.directions[2], ht, Lt) && (!!kt(Lt.directions[0], ht, Lt) && (!!kt(Lt.directions[1], ht, Lt) && (!!kt(Lt.directions[2], ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[0], Lt.directions[0]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[0], Lt.directions[1]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[0], Lt.directions[2]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[1], Lt.directions[0]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[1], Lt.directions[1]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[1], Lt.directions[2]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[2], Lt.directions[0]), ht, Lt) && (!!kt(Rt.s.Cross(ht.directions[2], Lt.directions[1]), ht, Lt) && !!kt(Rt.s.Cross(ht.directions[2], Lt.directions[2]), ht, Lt))))))))))))))
+      intersects(NN, nN) {
+        if (!uN.Intersects(this.xFN, NN.xFN)) return !1;
+        if (!VN.c.Intersects(this.boundingBox, NN.boundingBox)) return !1;
+        if (!nN) return !0;
+        const eN = this.boundingBox,
+          tN = NN.boundingBox;
+        return !!fN(eN.directions[0], eN, tN) && (!!fN(eN.directions[1], eN, tN) && (!!fN(eN.directions[2], eN, tN) && (!!fN(tN.directions[0], eN, tN) && (!!fN(tN.directions[1], eN, tN) && (!!fN(tN.directions[2], eN, tN) && (!!fN(ON.q.Cross(eN.directions[0], tN.directions[0]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[0], tN.directions[1]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[0], tN.directions[2]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[1], tN.directions[0]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[1], tN.directions[1]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[1], tN.directions[2]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[2], tN.directions[0]), eN, tN) && (!!fN(ON.q.Cross(eN.directions[2], tN.directions[1]), eN, tN) && !!fN(ON.q.Cross(eN.directions[2], tN.directions[2]), eN, tN))))))))))))))
       }
     }
-    mt._TmpVector3 = (0, Lt.c)(2, Rt.s.Zero)
+    rN._TmpVector3 = (0, tN.e)(2, ON.q.Zero)
   },
-  45170: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At,
-      i: () => Gt,
-      m: () => Ut,
-      n: () => bt
+  45110: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      d: () => HN,
+      e: () => KN,
+      f: () => uN
     });
-    var Lt = ht(44990),
-      Rt = ht(41225);
+    var tN = eN(44923),
+      ON = eN(41256);
 
-    function At(tt) {
-      -1 === tt.indexOf("vClipPlane") && tt.push("vClipPlane"), -1 === tt.indexOf("vClipPlane2") && tt.push("vClipPlane2"), -1 === tt.indexOf("vClipPlane3") && tt.push("vClipPlane3"), -1 === tt.indexOf("vClipPlane4") && tt.push("vClipPlane4"), -1 === tt.indexOf("vClipPlane5") && tt.push("vClipPlane5"), -1 === tt.indexOf("vClipPlane6") && tt.push("vClipPlane6")
+    function VN(NN) {
+      -1 === NN.indexOf("vClipPlane") && NN.push("vClipPlane"), -1 === NN.indexOf("vClipPlane2") && NN.push("vClipPlane2"), -1 === NN.indexOf("vClipPlane3") && NN.push("vClipPlane3"), -1 === NN.indexOf("vClipPlane4") && NN.push("vClipPlane4"), -1 === NN.indexOf("vClipPlane5") && NN.push("vClipPlane5"), -1 === NN.indexOf("vClipPlane6") && NN.push("vClipPlane6")
     }
 
-    function bt(tt, pt, ht) {
-      const Lt = !!(tt.clipPlane ?? pt.clipPlane),
-        Rt = !!(tt.clipPlane2 ?? pt.clipPlane2),
-        At = !!(tt.clipPlane3 ?? pt.clipPlane3),
-        bt = !!(tt.clipPlane4 ?? pt.clipPlane4),
-        Ut = !!(tt.clipPlane5 ?? pt.clipPlane5),
-        Gt = !!(tt.clipPlane6 ?? pt.clipPlane6);
-      Lt && ht.push("#define CLIPPLANE"), Rt && ht.push("#define CLIPPLANE2"), At && ht.push("#define CLIPPLANE3"), bt && ht.push("#define CLIPPLANE4"), Ut && ht.push("#define CLIPPLANE5"), Gt && ht.push("#define CLIPPLANE6")
+    function uN(NN, nN, eN) {
+      const tN = !!(NN.clipPlane ?? nN.clipPlane),
+        ON = !!(NN.clipPlane2 ?? nN.clipPlane2),
+        VN = !!(NN.clipPlane3 ?? nN.clipPlane3),
+        uN = !!(NN.clipPlane4 ?? nN.clipPlane4),
+        KN = !!(NN.clipPlane5 ?? nN.clipPlane5),
+        HN = !!(NN.clipPlane6 ?? nN.clipPlane6);
+      tN && eN.push("#define CLIPPLANE"), ON && eN.push("#define CLIPPLANE2"), VN && eN.push("#define CLIPPLANE3"), uN && eN.push("#define CLIPPLANE4"), KN && eN.push("#define CLIPPLANE5"), HN && eN.push("#define CLIPPLANE6")
     }
 
-    function Ut(tt, pt, ht) {
-      let Lt = !1;
-      const Rt = !!(tt.clipPlane ?? pt.clipPlane),
-        At = !!(tt.clipPlane2 ?? pt.clipPlane2),
-        bt = !!(tt.clipPlane3 ?? pt.clipPlane3),
-        Ut = !!(tt.clipPlane4 ?? pt.clipPlane4),
-        Gt = !!(tt.clipPlane5 ?? pt.clipPlane5),
-        et = !!(tt.clipPlane6 ?? pt.clipPlane6);
-      return ht.CLIPPLANE !== Rt && (ht.CLIPPLANE = Rt, Lt = !0), ht.CLIPPLANE2 !== At && (ht.CLIPPLANE2 = At, Lt = !0), ht.CLIPPLANE3 !== bt && (ht.CLIPPLANE3 = bt, Lt = !0), ht.CLIPPLANE4 !== Ut && (ht.CLIPPLANE4 = Ut, Lt = !0), ht.CLIPPLANE5 !== Gt && (ht.CLIPPLANE5 = Gt, Lt = !0), ht.CLIPPLANE6 !== et && (ht.CLIPPLANE6 = et, Lt = !0), Lt
+    function KN(NN, nN, eN) {
+      let tN = !1;
+      const ON = !!(NN.clipPlane ?? nN.clipPlane),
+        VN = !!(NN.clipPlane2 ?? nN.clipPlane2),
+        uN = !!(NN.clipPlane3 ?? nN.clipPlane3),
+        KN = !!(NN.clipPlane4 ?? nN.clipPlane4),
+        HN = !!(NN.clipPlane5 ?? nN.clipPlane5),
+        FN = !!(NN.clipPlane6 ?? nN.clipPlane6);
+      return eN.CLIPPLANE !== ON && (eN.CLIPPLANE = ON, tN = !0), eN.CLIPPLANE2 !== VN && (eN.CLIPPLANE2 = VN, tN = !0), eN.CLIPPLANE3 !== uN && (eN.CLIPPLANE3 = uN, tN = !0), eN.CLIPPLANE4 !== KN && (eN.CLIPPLANE4 = KN, tN = !0), eN.CLIPPLANE5 !== HN && (eN.CLIPPLANE5 = HN, tN = !0), eN.CLIPPLANE6 !== FN && (eN.CLIPPLANE6 = FN, tN = !0), tN
     }
 
-    function Gt(tt, pt, ht) {
-      let Lt = pt.clipPlane ?? ht.clipPlane;
-      et(tt, "vClipPlane", Lt), Lt = pt.clipPlane2 ?? ht.clipPlane2, et(tt, "vClipPlane2", Lt), Lt = pt.clipPlane3 ?? ht.clipPlane3, et(tt, "vClipPlane3", Lt), Lt = pt.clipPlane4 ?? ht.clipPlane4, et(tt, "vClipPlane4", Lt), Lt = pt.clipPlane5 ?? ht.clipPlane5, et(tt, "vClipPlane5", Lt), Lt = pt.clipPlane6 ?? ht.clipPlane6, et(tt, "vClipPlane6", Lt)
+    function HN(NN, nN, eN) {
+      let tN = nN.clipPlane ?? eN.clipPlane;
+      FN(NN, "vClipPlane", tN), tN = nN.clipPlane2 ?? eN.clipPlane2, FN(NN, "vClipPlane2", tN), tN = nN.clipPlane3 ?? eN.clipPlane3, FN(NN, "vClipPlane3", tN), tN = nN.clipPlane4 ?? eN.clipPlane4, FN(NN, "vClipPlane4", tN), tN = nN.clipPlane5 ?? eN.clipPlane5, FN(NN, "vClipPlane5", tN), tN = nN.clipPlane6 ?? eN.clipPlane6, FN(NN, "vClipPlane6", tN)
     }
 
-    function et(tt, pt, ht) {
-      if (ht) {
-        const At = Lt.d.bJ()?.floatingOriginOffset || Rt.s.ZeroReadOnly;
-        tt.setFloat4(pt, ht.normal.x, ht.normal.y, ht.normal.z, ht.d + Rt.s.Dot(ht.normal, At))
+    function FN(NN, nN, eN) {
+      if (eN) {
+        const VN = tN.c.UW()?.floatingOriginOffset || ON.q.ZeroReadOnly;
+        NN.setFloat4(nN, eN.normal.x, eN.normal.y, eN.normal.z, eN.d + ON.q.Dot(eN.normal, VN))
       }
     }
   },
-  45188: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt
+  45126: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN
     });
-    class Lt {
+    class tN {
       constructor() {
         this._defines = {}, this._currentRank = 32, this._maxRank = -1, this._mesh = null
       }
       unBindMesh() {
         this._mesh = null
       }
-      addFallback(tt, pt) {
-        this._defines[tt] || (tt < this._currentRank && (this._currentRank = tt), tt > this._maxRank && (this._maxRank = tt), this._defines[tt] = new Array), this._defines[tt].push(pt)
+      addFallback(NN, nN) {
+        this._defines[NN] || (NN < this._currentRank && (this._currentRank = NN), NN > this._maxRank && (this._maxRank = NN), this._defines[NN] = new Array), this._defines[NN].push(nN)
       }
-      addCPUSkinningFallback(tt, pt) {
-        this._mesh = pt, tt < this._currentRank && (this._currentRank = tt), tt > this._maxRank && (this._maxRank = tt)
+      addCPUSkinningFallback(NN, nN) {
+        this._mesh = nN, NN < this._currentRank && (this._currentRank = NN), NN > this._maxRank && (this._maxRank = NN)
       }
       get hasMoreFallbacks() {
         return this._currentRank <= this._maxRank
       }
-      reduce(tt, pt) {
+      reduce(NN, nN) {
         if (this._mesh && this._mesh.computeBonesUsingShaders && this._mesh.numBoneInfluencers > 0) {
-          this._mesh.computeBonesUsingShaders = !1, tt = tt.replace("#define NUM_BONE_INFLUENCERS " + this._mesh.numBoneInfluencers, "#define NUM_BONE_INFLUENCERS 0"), pt._bonesComputationForcedToCPU = !0;
-          const ht = this._mesh.bJ();
-          for (let tt = 0; tt < ht.meshes.length; tt++) {
-            const Lt = ht.meshes[tt];
-            if (Lt.material) {
-              if (Lt.computeBonesUsingShaders && 0 !== Lt.numBoneInfluencers)
-                if (Lt.material.getEffect() === pt) Lt.computeBonesUsingShaders = !1;
-                else if (Lt.FX)
-                for (const tt of Lt.FX) {
-                  if (tt.effect === pt) {
-                    Lt.computeBonesUsingShaders = !1;
+          this._mesh.computeBonesUsingShaders = !1, NN = NN.replace("#define NUM_BONE_INFLUENCERS " + this._mesh.numBoneInfluencers, "#define NUM_BONE_INFLUENCERS 0"), nN._bonesComputationForcedToCPU = !0;
+          const eN = this._mesh.UW();
+          for (let NN = 0; NN < eN.meshes.length; NN++) {
+            const tN = eN.meshes[NN];
+            if (tN.material) {
+              if (tN.computeBonesUsingShaders && 0 !== tN.numBoneInfluencers)
+                if (tN.material.getEffect() === nN) tN.computeBonesUsingShaders = !1;
+                else if (tN.vy)
+                for (const NN of tN.vy) {
+                  if (NN.effect === nN) {
+                    tN.computeBonesUsingShaders = !1;
                     break
                   }
                 }
-            } else !this._mesh.material && Lt.computeBonesUsingShaders && Lt.numBoneInfluencers > 0 && (Lt.computeBonesUsingShaders = !1)
+            } else !this._mesh.material && tN.computeBonesUsingShaders && tN.numBoneInfluencers > 0 && (tN.computeBonesUsingShaders = !1)
           }
         } else {
-          const pt = this._defines[this._currentRank];
-          if (pt)
-            for (let ht = 0; ht < pt.length; ht++) tt = tt.replace("#define " + pt[ht], "");
+          const nN = this._defines[this._currentRank];
+          if (nN)
+            for (let eN = 0; eN < nN.length; eN++) NN = NN.replace("#define " + nN[eN], "");
           this._currentRank++
         }
-        return tt
+        return NN
       }
     }
   },
-  45120: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => qt
+  45063: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => RN
     });
-    var Lt = ht(44827),
-      Rt = ht(44835),
-      At = ht(44928),
-      bt = ht(41258),
-      Ut = ht(41251),
-      Gt = ht(45129),
-      et = ht(44968),
-      kt = ht(42964),
-      mt = ht(41957),
-      Tt = ht(45161),
-      Ot = ht(44854);
-    let rt = (() => {
-      var tt;
-      let pt, ht, At, bt, Ut, Gt, et, kt, mt, Tt, rt, ft, Kt = [];
-      return tt = class {
+    var tN = eN(44781),
+      ON = eN(44785),
+      VN = eN(44874),
+      uN = eN(41280),
+      KN = eN(41274),
+      HN = eN(45069),
+      FN = eN(44901),
+      fN = eN(42991),
+      rN = eN(41965),
+      dN = eN(45098),
+      LN = eN(44795);
+    let BN = (() => {
+      var NN;
+      let nN, eN, VN, uN, KN, HN, FN, fN, rN, dN, BN, jN, TN = [];
+      return NN = class {
         constructor() {
-          this._func = (0, Lt.l)(this, Kt), this.reset()
+          this._func = (0, tN.m)(this, TN), this.reset()
         }
         reset() {
           this.enabled = !1, this.mask = 255, this.funcRef = 1, this.funcMask = 255, this.func = 519, this.opStencilFail = 7680, this.opDepthFail = 7680, this.opStencilDepthPass = 7681, this.backFunc = 519, this.backOpStencilFail = 7680, this.backOpDepthFail = 7680, this.backOpStencilDepthPass = 7681
@@ -416,313 +416,313 @@ export const modules = {
         get func() {
           return this._func
         }
-        set func(tt) {
-          this._func = tt
+        set func(NN) {
+          this._func = NN
         }
         get backFunc() {
           return this._backFunc
         }
-        set backFunc(tt) {
-          this._backFunc = tt
+        set backFunc(NN) {
+          this._backFunc = NN
         }
         get funcRef() {
           return this._funcRef
         }
-        set funcRef(tt) {
-          this._funcRef = tt
+        set funcRef(NN) {
+          this._funcRef = NN
         }
         get funcMask() {
           return this._funcMask
         }
-        set funcMask(tt) {
-          this._funcMask = tt
+        set funcMask(NN) {
+          this._funcMask = NN
         }
         get opStencilFail() {
           return this._opStencilFail
         }
-        set opStencilFail(tt) {
-          this._opStencilFail = tt
+        set opStencilFail(NN) {
+          this._opStencilFail = NN
         }
         get opDepthFail() {
           return this._opDepthFail
         }
-        set opDepthFail(tt) {
-          this._opDepthFail = tt
+        set opDepthFail(NN) {
+          this._opDepthFail = NN
         }
         get opStencilDepthPass() {
           return this._opStencilDepthPass
         }
-        set opStencilDepthPass(tt) {
-          this._opStencilDepthPass = tt
+        set opStencilDepthPass(NN) {
+          this._opStencilDepthPass = NN
         }
         get backOpStencilFail() {
           return this._backOpStencilFail
         }
-        set backOpStencilFail(tt) {
-          this._backOpStencilFail = tt
+        set backOpStencilFail(NN) {
+          this._backOpStencilFail = NN
         }
         get backOpDepthFail() {
           return this._backOpDepthFail
         }
-        set backOpDepthFail(tt) {
-          this._backOpDepthFail = tt
+        set backOpDepthFail(NN) {
+          this._backOpDepthFail = NN
         }
         get backOpStencilDepthPass() {
           return this._backOpStencilDepthPass
         }
-        set backOpStencilDepthPass(tt) {
-          this._backOpStencilDepthPass = tt
+        set backOpStencilDepthPass(NN) {
+          this._backOpStencilDepthPass = NN
         }
         get mask() {
           return this._mask
         }
-        set mask(tt) {
-          this._mask = tt
+        set mask(NN) {
+          this._mask = NN
         }
         get enabled() {
           return this._enabled
         }
-        set enabled(tt) {
-          this._enabled = tt
+        set enabled(NN) {
+          this._enabled = NN
         }
         getClassName() {
           return "MaterialStencilState"
         }
-        copyTo(tt) {
-          Ot.d.Clone((() => tt), this)
+        copyTo(NN) {
+          LN.b.Clone((() => NN), this)
         }
         serialize() {
-          return Ot.d.Serialize(this)
+          return LN.b.Serialize(this)
         }
-        parse(tt, pt, ht) {
-          Ot.d.Parse((() => this), tt, pt, ht)
+        parse(NN, nN, eN) {
+          LN.b.Parse((() => this), NN, nN, eN)
         }
       }, (() => {
-        const Ot = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], At = [(0, Rt.I)()], bt = [(0, Rt.I)()], Ut = [(0, Rt.I)()], Gt = [(0, Rt.I)()], et = [(0, Rt.I)()], kt = [(0, Rt.I)()], mt = [(0, Rt.I)()], Tt = [(0, Rt.I)()], rt = [(0, Rt.I)()], ft = [(0, Rt.I)()], (0, Lt.h)(tt, null, pt, {
+        const LN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        nN = [(0, ON.A)()], eN = [(0, ON.A)()], VN = [(0, ON.A)()], uN = [(0, ON.A)()], KN = [(0, ON.A)()], HN = [(0, ON.A)()], FN = [(0, ON.A)()], fN = [(0, ON.A)()], rN = [(0, ON.A)()], dN = [(0, ON.A)()], BN = [(0, ON.A)()], jN = [(0, ON.A)()], (0, tN.i)(NN, null, nN, {
           kind: "getter",
           name: "func",
           static: !1,
           private: !1,
           access: {
-            has: tt => "func" in tt,
-            get: tt => tt.func
+            has: NN => "func" in NN,
+            get: NN => NN.func
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, ht, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, eN, {
           kind: "getter",
           name: "backFunc",
           static: !1,
           private: !1,
           access: {
-            has: tt => "backFunc" in tt,
-            get: tt => tt.backFunc
+            has: NN => "backFunc" in NN,
+            get: NN => NN.backFunc
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, At, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, VN, {
           kind: "getter",
           name: "funcRef",
           static: !1,
           private: !1,
           access: {
-            has: tt => "funcRef" in tt,
-            get: tt => tt.funcRef
+            has: NN => "funcRef" in NN,
+            get: NN => NN.funcRef
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, bt, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, uN, {
           kind: "getter",
           name: "funcMask",
           static: !1,
           private: !1,
           access: {
-            has: tt => "funcMask" in tt,
-            get: tt => tt.funcMask
+            has: NN => "funcMask" in NN,
+            get: NN => NN.funcMask
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, Ut, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, KN, {
           kind: "getter",
           name: "opStencilFail",
           static: !1,
           private: !1,
           access: {
-            has: tt => "opStencilFail" in tt,
-            get: tt => tt.opStencilFail
+            has: NN => "opStencilFail" in NN,
+            get: NN => NN.opStencilFail
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, Gt, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, HN, {
           kind: "getter",
           name: "opDepthFail",
           static: !1,
           private: !1,
           access: {
-            has: tt => "opDepthFail" in tt,
-            get: tt => tt.opDepthFail
+            has: NN => "opDepthFail" in NN,
+            get: NN => NN.opDepthFail
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, et, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, FN, {
           kind: "getter",
           name: "opStencilDepthPass",
           static: !1,
           private: !1,
           access: {
-            has: tt => "opStencilDepthPass" in tt,
-            get: tt => tt.opStencilDepthPass
+            has: NN => "opStencilDepthPass" in NN,
+            get: NN => NN.opStencilDepthPass
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, kt, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, fN, {
           kind: "getter",
           name: "backOpStencilFail",
           static: !1,
           private: !1,
           access: {
-            has: tt => "backOpStencilFail" in tt,
-            get: tt => tt.backOpStencilFail
+            has: NN => "backOpStencilFail" in NN,
+            get: NN => NN.backOpStencilFail
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, mt, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, rN, {
           kind: "getter",
           name: "backOpDepthFail",
           static: !1,
           private: !1,
           access: {
-            has: tt => "backOpDepthFail" in tt,
-            get: tt => tt.backOpDepthFail
+            has: NN => "backOpDepthFail" in NN,
+            get: NN => NN.backOpDepthFail
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, Tt, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, dN, {
           kind: "getter",
           name: "backOpStencilDepthPass",
           static: !1,
           private: !1,
           access: {
-            has: tt => "backOpStencilDepthPass" in tt,
-            get: tt => tt.backOpStencilDepthPass
+            has: NN => "backOpStencilDepthPass" in NN,
+            get: NN => NN.backOpStencilDepthPass
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, rt, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, BN, {
           kind: "getter",
           name: "mask",
           static: !1,
           private: !1,
           access: {
-            has: tt => "mask" in tt,
-            get: tt => tt.mask
+            has: NN => "mask" in NN,
+            get: NN => NN.mask
           },
-          metadata: Ot
-        }, null, Kt), (0, Lt.h)(tt, null, ft, {
+          metadata: LN
+        }, null, TN), (0, tN.i)(NN, null, jN, {
           kind: "getter",
           name: "enabled",
           static: !1,
           private: !1,
           access: {
-            has: tt => "enabled" in tt,
-            get: tt => tt.enabled
+            has: NN => "enabled" in NN,
+            get: NN => NN.enabled
           },
-          metadata: Ot
-        }, null, Kt), Ot && Object.defineProperty(tt, Symbol.metadata, {
+          metadata: LN
+        }, null, TN), LN && Object.defineProperty(NN, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Ot
+          value: LN
         })
-      })(), tt
+      })(), NN
     })();
-    var ft = ht(45164),
-      Kt = ht(44753),
-      it = ht(44716);
-    let qt = (() => {
-      var tt;
-      let pt, ht, it, qt, ot, It, Qt, Yt, Bt, Dt, Mt, Ct, jt, lt, Xt, st, dt, Wt, ut, Pt, gt, Ft, nt, vt, Zt, yt, Nt, wt, xt, Ht = [],
-        Vt = [],
-        ct = [],
-        zt = [],
-        Et = [],
-        St = [],
-        Jt = [],
-        tp = [],
-        pp = [],
-        hp = [],
-        Lp = [],
-        Rp = [],
-        Ap = [],
-        bp = [],
-        Up = [],
-        Gp = [],
-        ep = [],
-        kp = [],
-        mp = [],
-        Tp = [],
-        Op = [],
-        rp = [],
-        fp = [],
-        Kp = [],
-        ip = [],
-        qp = [],
-        op = [],
-        Ip = [],
-        Qp = [],
-        Yp = [],
-        Bp = [],
-        Dp = [],
-        Mp = [],
-        Cp = [],
-        jp = [],
-        lp = [],
-        Xp = [],
-        sp = [],
-        dp = [],
-        Wp = [],
-        Pp = [],
-        gp = [],
-        Fp = [],
-        np = [],
-        vp = [],
-        Zp = [],
-        yp = [],
-        Np = [],
-        wp = [],
-        xp = [],
-        Hp = [];
-      return tt = class {
+    var jN = eN(45104),
+      TN = eN(44689),
+      hN = eN(44658);
+    let RN = (() => {
+      var NN;
+      let nN, eN, hN, RN, XN, YN, gN, JN, iN, wN, ZN, bN, GN, sN, cN, oN, yN, CN, MN, DN, pN, vN, IN, SN, kN, UN, QN, lN, xN, aN = [],
+        PN = [],
+        EN = [],
+        mN = [],
+        WN = [],
+        zN = [],
+        qN = [],
+        AN = [],
+        Nn = [],
+        nn = [],
+        en = [],
+        tn = [],
+        On = [],
+        Vn = [],
+        un = [],
+        Kn = [],
+        Hn = [],
+        Fn = [],
+        fn = [],
+        rn = [],
+        dn = [],
+        Ln = [],
+        Bn = [],
+        jn = [],
+        Tn = [],
+        hn = [],
+        Rn = [],
+        Xn = [],
+        Yn = [],
+        gn = [],
+        Jn = [],
+        wn = [],
+        Zn = [],
+        bn = [],
+        Gn = [],
+        sn = [],
+        cn = [],
+        yn = [],
+        Cn = [],
+        Mn = [],
+        Dn = [],
+        pn = [],
+        vn = [],
+        In = [],
+        Sn = [],
+        kn = [],
+        Un = [],
+        Qn = [],
+        xn = [],
+        an = [],
+        Pn = [];
+      return NN = class {
         get useVertexPulling() {
           return this._useVertexPulling
         }
-        set useVertexPulling(pt) {
-          this._useVertexPulling !== pt && (this._useVertexPulling = pt, this.TAt(tt.MiscDirtyFlag))
+        set useVertexPulling(nN) {
+          this._useVertexPulling !== nN && (this._useVertexPulling = nN, this.FVN(NN.MiscDirtyFlag))
         }
         get _supportGlowLayer() {
           return !1
         }
-        set _glowModeEnabled(tt) {}
+        set _glowModeEnabled(NN) {}
         get shaderLanguage() {
           return this._shaderLanguage
         }
         get canRenderToMRT() {
           return !1
         }
-        set alpha(pt) {
-          if (this._alpha === pt) return;
-          const ht = this._alpha;
-          this._alpha = pt, 1 !== ht && 1 !== pt || this.TAt(tt.MiscDirtyFlag + tt.PrePassDirtyFlag)
+        set alpha(nN) {
+          if (this._alpha === nN) return;
+          const eN = this._alpha;
+          this._alpha = nN, 1 !== eN && 1 !== nN || this.FVN(NN.MiscDirtyFlag + NN.PrePassDirtyFlag)
         }
         get alpha() {
           return this._alpha
         }
-        set backFaceCulling(pt) {
-          this._backFaceCulling !== pt && (this._backFaceCulling = pt, this.TAt(tt.TextureDirtyFlag))
+        set backFaceCulling(nN) {
+          this._backFaceCulling !== nN && (this._backFaceCulling = nN, this.FVN(NN.TextureDirtyFlag))
         }
         get backFaceCulling() {
           return this._backFaceCulling
         }
-        set textureRepetitionMode(pt) {
-          const ht = Math.max(0, Math.min(0 | pt, 4));
-          this._textureRepetitionMode !== ht && (this._textureRepetitionMode = ht, this.TAt(tt.TextureDirtyFlag))
+        set textureRepetitionMode(nN) {
+          const eN = Math.max(0, Math.min(0 | nN, 4));
+          this._textureRepetitionMode !== eN && (this._textureRepetitionMode = eN, this.FVN(NN.TextureDirtyFlag))
         }
         get textureRepetitionMode() {
           return this._textureRepetitionMode
         }
-        set cullBackFaces(pt) {
-          this._cullBackFaces !== pt && (this._cullBackFaces = pt, this.TAt(tt.TextureDirtyFlag))
+        set cullBackFaces(nN) {
+          this._cullBackFaces !== nN && (this._cullBackFaces = nN, this.FVN(NN.TextureDirtyFlag))
         }
         get cullBackFaces() {
           return this._cullBackFaces
@@ -730,13 +730,13 @@ export const modules = {
         get blockDirtyMechanism() {
           return this._blockDirtyMechanism
         }
-        set blockDirtyMechanism(tt) {
-          this._blockDirtyMechanism !== tt && (this._blockDirtyMechanism = tt, tt || this.markDirty())
+        set blockDirtyMechanism(NN) {
+          this._blockDirtyMechanism !== NN && (this._blockDirtyMechanism = NN, NN || this.markDirty())
         }
-        atomicMaterialsUpdate(tt) {
+        atomicMaterialsUpdate(NN) {
           this.blockDirtyMechanism = !0;
           try {
-            tt(this)
+            NN(this)
           } finally {
             this.blockDirtyMechanism = !1
           }
@@ -744,23 +744,23 @@ export const modules = {
         get hasRenderTargetTextures() {
           return this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._eventInfo.hasRenderTargetTextures
         }
-        set onDispose(tt) {
-          this._onDisposeObserver && this.iJ.remove(this._onDisposeObserver), this._onDisposeObserver = this.iJ.add(tt)
+        set onDispose(NN) {
+          this._onDisposeObserver && this.xW.remove(this._onDisposeObserver), this._onDisposeObserver = this.xW.add(NN)
         }
         get onBindObservable() {
-          return this._onBindObservable || (this._onBindObservable = new bt.c), this._onBindObservable
+          return this._onBindObservable || (this._onBindObservable = new uN.c), this._onBindObservable
         }
-        set onBind(tt) {
-          this._onBindObserver && this.onBindObservable.remove(this._onBindObserver), this._onBindObserver = this.onBindObservable.add(tt)
+        set onBind(NN) {
+          this._onBindObserver && this.onBindObservable.remove(this._onBindObserver), this._onBindObserver = this.onBindObservable.add(NN)
         }
         get onUnBindObservable() {
-          return this._onUnBindObservable || (this._onUnBindObservable = new bt.c), this._onUnBindObservable
+          return this._onUnBindObservable || (this._onUnBindObservable = new uN.c), this._onUnBindObservable
         }
         get onEffectCreatedObservable() {
-          return this._onEffectCreatedObservable || (this._onEffectCreatedObservable = new bt.c), this._onEffectCreatedObservable
+          return this._onEffectCreatedObservable || (this._onEffectCreatedObservable = new uN.c), this._onEffectCreatedObservable
         }
-        set alphaMode(tt) {
-          this._alphaMode[0] = tt
+        set alphaMode(NN) {
+          this._alphaMode[0] = NN
         }
         get alphaMode() {
           return this._alphaMode[0]
@@ -768,12 +768,12 @@ export const modules = {
         get alphaModes() {
           return this._alphaMode
         }
-        setAlphaMode(pt) {
-          let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          this._alphaMode[ht] !== pt && (this._alphaMode[ht] = pt, this.TAt(tt.TextureDirtyFlag))
+        setAlphaMode(nN) {
+          let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          this._alphaMode[eN] !== nN && (this._alphaMode[eN] = nN, this.FVN(NN.TextureDirtyFlag))
         }
-        set needDepthPrePass(tt) {
-          this._needDepthPrePass !== tt && (this._needDepthPrePass = tt, this._needDepthPrePass && (this.checkReadyOnEveryCall = !0))
+        set needDepthPrePass(NN) {
+          this._needDepthPrePass !== NN && (this._needDepthPrePass = NN, this._needDepthPrePass && (this.checkReadyOnEveryCall = !0))
         }
         get needDepthPrePass() {
           return this._needDepthPrePass
@@ -781,72 +781,72 @@ export const modules = {
         get isPrePassCapable() {
           return !1
         }
-        set fogEnabled(pt) {
-          this._fogEnabled !== pt && (this._fogEnabled = pt, this.TAt(tt.MiscDirtyFlag))
+        set fogEnabled(nN) {
+          this._fogEnabled !== nN && (this._fogEnabled = nN, this.FVN(NN.MiscDirtyFlag))
         }
         get fogEnabled() {
           return this._fogEnabled
         }
         get wireframe() {
           switch (this._fillMode) {
-            case tt.WireFrameFillMode:
-            case tt.LineListDrawMode:
-            case tt.LineLoopDrawMode:
-            case tt.LineStripDrawMode:
+            case NN.WireFrameFillMode:
+            case NN.LineListDrawMode:
+            case NN.LineLoopDrawMode:
+            case NN.LineStripDrawMode:
               return !0
           }
           return this._scene.forceWireframe
         }
-        set wireframe(pt) {
-          this.fillMode = pt ? tt.WireFrameFillMode : tt.TriangleFillMode
+        set wireframe(nN) {
+          this.fillMode = nN ? NN.WireFrameFillMode : NN.TriangleFillMode
         }
         get pointsCloud() {
           switch (this._fillMode) {
-            case tt.PointFillMode:
-            case tt.PointListDrawMode:
+            case NN.PointFillMode:
+            case NN.PointListDrawMode:
               return !0
           }
           return this._scene.forcePointsCloud
         }
-        set pointsCloud(pt) {
-          this.fillMode = pt ? tt.PointFillMode : tt.TriangleFillMode
+        set pointsCloud(nN) {
+          this.fillMode = nN ? NN.PointFillMode : NN.TriangleFillMode
         }
         get fillMode() {
           return this._fillMode
         }
-        set fillMode(pt) {
-          this._fillMode !== pt && (this._fillMode = pt, this.TAt(tt.MiscDirtyFlag))
+        set fillMode(nN) {
+          this._fillMode !== nN && (this._fillMode = nN, this.FVN(NN.MiscDirtyFlag))
         }
         get useLogarithmicDepth() {
           return this._useLogarithmicDepth
         }
-        set useLogarithmicDepth(tt) {
-          const pt = this.bJ().Vr().getCaps().fragmentDepthSupported;
-          tt && !pt && kt.c.Warn("Logarithmic depth has been requested for a material on a device that doesn't support it."), this._useLogarithmicDepth = tt && pt, this._markAllSubMeshesAsMiscDirty()
+        set useLogarithmicDepth(NN) {
+          const nN = this.UW().zB().getCaps().fragmentDepthSupported;
+          NN && !nN && fN.c.Warn("Logarithmic depth has been requested for a material on a device that doesn't support it."), this._useLogarithmicDepth = NN && nN, this._markAllSubMeshesAsMiscDirty()
         }
         get isVertexOutputInvariant() {
           return this._isVertexOutputInvariant
         }
-        set isVertexOutputInvariant(tt) {
-          this._isVertexOutputInvariant !== tt && (this._isVertexOutputInvariant = tt, this._markAllSubMeshesAsMiscDirty())
+        set isVertexOutputInvariant(NN) {
+          this._isVertexOutputInvariant !== NN && (this._isVertexOutputInvariant = NN, this._markAllSubMeshesAsMiscDirty())
         }
         _getDrawWrapper() {
           return this._drawWrapper
         }
-        _setDrawWrapper(tt) {
-          this._drawWrapper = tt
+        _setDrawWrapper(NN) {
+          this._drawWrapper = NN
         }
-        constructor(pt, ht, Rt) {
-          let Gt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-          this.customShaderNameResolve = (0, Lt.l)(this, Ht), this.shadowDepthWrapper = null, this.allowShaderHotSwapping = !0, this._shaderLanguage = 0, this._forceGLSL = !1, this._useVertexPulling = !1, this.id = (0, Lt.l)(this, Vt, void 0), this.uniqueId = ((0, Lt.l)(this, ct), (0, Lt.l)(this, zt, void 0)), this._loadedUniqueId = (0, Lt.l)(this, Et), this.name = (0, Lt.l)(this, St, void 0), this.metadata = ((0, Lt.l)(this, Jt), (0, Lt.l)(this, tp, null)), this._internalMetadata = (0, Lt.l)(this, pp), this.reservedDataStore = null, this.checkReadyOnEveryCall = (0, Lt.l)(this, hp, !1), this.checkReadyOnlyOnce = ((0, Lt.l)(this, Lp), (0, Lt.l)(this, Rp, !1)), this.state = ((0, Lt.l)(this, Ap), (0, Lt.l)(this, bp, "")), this._alpha = ((0, Lt.l)(this, Up), (0, Lt.l)(this, Gp, 1)), this.inspectableCustomProperties = (0, Lt.l)(this, ep), this._backFaceCulling = (0, Lt.l)(this, kp, !0), this._textureRepetitionMode = ((0, Lt.l)(this, mp), (0, Lt.l)(this, Tp, 0)), this.textureRepetitionHexTilingParams = ((0, Lt.l)(this, Op), (0, Lt.l)(this, rp, [1, .6, 7, .5])), this._cullBackFaces = ((0, Lt.l)(this, fp), (0, Lt.l)(this, Kp, !0)), this._blockDirtyMechanism = ((0, Lt.l)(this, ip), !1), this.sideOrientation = (0, Lt.l)(this, qp, null), this.onCompiled = ((0, Lt.l)(this, op), null), this.onError = null, this.getRenderTargetTextures = null, this.doNotSerialize = !1, this._storeEffectOnSubMeshes = !1, this.animations = null, this.iJ = new bt.c, this._onDisposeObserver = null, this._onUnBindObservable = null, this._onBindObserver = null, this._alphaMode = (0, Lt.l)(this, Ip, [2]), this._needDepthPrePass = ((0, Lt.l)(this, Qp), (0, Lt.l)(this, Yp, !1)), this.disableDepthWrite = ((0, Lt.l)(this, Bp), (0, Lt.l)(this, Dp, !1)), this.disableColorWrite = ((0, Lt.l)(this, Mp), (0, Lt.l)(this, Cp, !1)), this.forceDepthWrite = ((0, Lt.l)(this, jp), (0, Lt.l)(this, lp, !1)), this.depthFunction = ((0, Lt.l)(this, Xp), (0, Lt.l)(this, sp, 0)), this.separateCullingPass = ((0, Lt.l)(this, dp), (0, Lt.l)(this, Wp, !1)), this._fogEnabled = ((0, Lt.l)(this, Pp), (0, Lt.l)(this, gp, !0)), this.pointSize = ((0, Lt.l)(this, Fp), (0, Lt.l)(this, np, 1)), this.zOffset = ((0, Lt.l)(this, vp), (0, Lt.l)(this, Zp, 0)), this.zOffsetUnits = ((0, Lt.l)(this, yp), (0, Lt.l)(this, Np, 0)), this.clipPlane = (0, Lt.l)(this, wp), this.stencil = new rt, this._isVertexOutputInvariant = (0, Lt.l)(this, xp, tt.ForceVertexOutputInvariant), this._materialContext = (0, Lt.l)(this, Hp), this._useUBO = !1, this._fillMode = tt.TriangleFillMode, this._cachedDepthWriteState = !1, this._cachedColorWriteState = !1, this._cachedDepthFunctionState = 0, this._indexInSceneMaterialArray = -1, this.meshMap = null, this._parentContainer = null, this._uniformBufferLayoutBuilt = !1, this._eventInfo = {}, this._callbackPluginEventGeneric = () => {}, this._callbackPluginEventIsReadyForSubMesh = () => {}, this._callbackPluginEventPrepareDefines = () => {}, this._callbackPluginEventPrepareDefinesBeforeAttributes = () => {}, this._callbackPluginEventHardBindForSubMesh = () => {}, this._callbackPluginEventBindForSubMesh = () => {}, this._callbackPluginEventHasRenderTargetTextures = () => {}, this._callbackPluginEventFillRenderTargetTextures = () => {}, this._transparencyMode = null, this.name = pt;
-          const kt = ht || Ut.d.LastCreatedScene;
-          kt && (this._scene = kt, this._dirtyCallbacks = {}, this._forceGLSL = Gt, this._dirtyCallbacks[1] = this._markAllSubMeshesAsTexturesDirty.bind(this), this._dirtyCallbacks[2] = this._markAllSubMeshesAsLightsDirty.bind(this), this._dirtyCallbacks[4] = this._markAllSubMeshesAsFresnelDirty.bind(this), this._dirtyCallbacks[8] = this._markAllSubMeshesAsAttributesDirty.bind(this), this._dirtyCallbacks[16] = this._markAllSubMeshesAsMiscDirty.bind(this), this._dirtyCallbacks[32] = this._markAllSubMeshesAsPrePassDirty.bind(this), this._dirtyCallbacks[127] = this._markAllSubMeshesAsAllDirty.bind(this), this.id = pt || At.j.RandomId(), this.uniqueId = this._scene.getUniqueId(), this._materialContext = this._scene.Vr().createMaterialContext(), this._drawWrapper = new Tt.c(this._scene.Vr(), !1), this._drawWrapper.materialContext = this._materialContext, this._uniformBuffer = new et.e(this._scene.Vr(), void 0, void 0, pt), this._useUBO = this.bJ().Vr().supportsUniformBuffers, this._createUniformBuffer(), Rt || this._scene.addMaterial(this), this._scene.useMaterialMeshMap && (this.meshMap = {}), tt.OnEventObservable.notifyObservers(this, 1))
+        constructor(nN, eN, ON) {
+          let HN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+          this.customShaderNameResolve = (0, tN.m)(this, aN), this.shadowDepthWrapper = null, this.allowShaderHotSwapping = !0, this._shaderLanguage = 0, this._forceGLSL = !1, this._useVertexPulling = !1, this.id = (0, tN.m)(this, PN, void 0), this.uniqueId = ((0, tN.m)(this, EN), (0, tN.m)(this, mN, void 0)), this._loadedUniqueId = (0, tN.m)(this, WN), this.name = (0, tN.m)(this, zN, void 0), this.metadata = ((0, tN.m)(this, qN), (0, tN.m)(this, AN, null)), this._internalMetadata = (0, tN.m)(this, Nn), this.reservedDataStore = null, this.checkReadyOnEveryCall = (0, tN.m)(this, nn, !1), this.checkReadyOnlyOnce = ((0, tN.m)(this, en), (0, tN.m)(this, tn, !1)), this.state = ((0, tN.m)(this, On), (0, tN.m)(this, Vn, "")), this._alpha = ((0, tN.m)(this, un), (0, tN.m)(this, Kn, 1)), this.inspectableCustomProperties = (0, tN.m)(this, Hn), this._backFaceCulling = (0, tN.m)(this, Fn, !0), this._textureRepetitionMode = ((0, tN.m)(this, fn), (0, tN.m)(this, rn, 0)), this.textureRepetitionHexTilingParams = ((0, tN.m)(this, dn), (0, tN.m)(this, Ln, [1, .6, 7, .5])), this._cullBackFaces = ((0, tN.m)(this, Bn), (0, tN.m)(this, jn, !0)), this._blockDirtyMechanism = ((0, tN.m)(this, Tn), !1), this.sideOrientation = (0, tN.m)(this, hn, null), this.onCompiled = ((0, tN.m)(this, Rn), null), this.onError = null, this.getRenderTargetTextures = null, this.doNotSerialize = !1, this._storeEffectOnSubMeshes = !1, this.animations = null, this.xW = new uN.c, this._onDisposeObserver = null, this._onUnBindObservable = null, this._onBindObserver = null, this._alphaMode = (0, tN.m)(this, Xn, [2]), this._needDepthPrePass = ((0, tN.m)(this, Yn), (0, tN.m)(this, gn, !1)), this.disableDepthWrite = ((0, tN.m)(this, Jn), (0, tN.m)(this, wn, !1)), this.disableColorWrite = ((0, tN.m)(this, Zn), (0, tN.m)(this, bn, !1)), this.forceDepthWrite = ((0, tN.m)(this, Gn), (0, tN.m)(this, sn, !1)), this.depthFunction = ((0, tN.m)(this, cn), (0, tN.m)(this, yn, 0)), this.separateCullingPass = ((0, tN.m)(this, Cn), (0, tN.m)(this, Mn, !1)), this._fogEnabled = ((0, tN.m)(this, Dn), (0, tN.m)(this, pn, !0)), this.pointSize = ((0, tN.m)(this, vn), (0, tN.m)(this, In, 1)), this.zOffset = ((0, tN.m)(this, Sn), (0, tN.m)(this, kn, 0)), this.zOffsetUnits = ((0, tN.m)(this, Un), (0, tN.m)(this, Qn, 0)), this.clipPlane = (0, tN.m)(this, xn), this.stencil = new BN, this._isVertexOutputInvariant = (0, tN.m)(this, an, NN.ForceVertexOutputInvariant), this._materialContext = (0, tN.m)(this, Pn), this._useUBO = !1, this._fillMode = NN.TriangleFillMode, this._cachedDepthWriteState = !1, this._cachedColorWriteState = !1, this._cachedDepthFunctionState = 0, this._indexInSceneMaterialArray = -1, this.meshMap = null, this._parentContainer = null, this._uniformBufferLayoutBuilt = !1, this._eventInfo = {}, this._callbackPluginEventGeneric = () => {}, this._callbackPluginEventIsReadyForSubMesh = () => {}, this._callbackPluginEventPrepareDefines = () => {}, this._callbackPluginEventPrepareDefinesBeforeAttributes = () => {}, this._callbackPluginEventHardBindForSubMesh = () => {}, this._callbackPluginEventBindForSubMesh = () => {}, this._callbackPluginEventHasRenderTargetTextures = () => {}, this._callbackPluginEventFillRenderTargetTextures = () => {}, this._transparencyMode = null, this.name = nN;
+          const fN = eN || KN.e.LastCreatedScene;
+          fN && (this._scene = fN, this._dirtyCallbacks = {}, this._forceGLSL = HN, this._dirtyCallbacks[1] = this._markAllSubMeshesAsTexturesDirty.bind(this), this._dirtyCallbacks[2] = this._markAllSubMeshesAsLightsDirty.bind(this), this._dirtyCallbacks[4] = this._markAllSubMeshesAsFresnelDirty.bind(this), this._dirtyCallbacks[8] = this._markAllSubMeshesAsAttributesDirty.bind(this), this._dirtyCallbacks[16] = this._markAllSubMeshesAsMiscDirty.bind(this), this._dirtyCallbacks[32] = this._markAllSubMeshesAsPrePassDirty.bind(this), this._dirtyCallbacks[127] = this._markAllSubMeshesAsAllDirty.bind(this), this.id = nN || VN.l.RandomId(), this.uniqueId = this._scene.getUniqueId(), this._materialContext = this._scene.zB().createMaterialContext(), this._drawWrapper = new dN.c(this._scene.zB(), !1), this._drawWrapper.materialContext = this._materialContext, this._uniformBuffer = new FN.c(this._scene.zB(), void 0, void 0, nN), this._useUBO = this.UW().zB().supportsUniformBuffers, this._createUniformBuffer(), ON || this._scene.addMaterial(this), this._scene.useMaterialMeshMap && (this.meshMap = {}), NN.OnEventObservable.notifyObservers(this, 1))
         }
         _createUniformBuffer() {
-          const tt = this.bJ().Vr();
-          this._uniformBuffer?.dispose(), tt.isWebGPU && !this._forceGLSL ? (this._uniformBuffer = new et.e(tt, void 0, void 0, this.name, !0), this._shaderLanguage = 1) : this._uniformBuffer = new et.e(this._scene.Vr(), void 0, void 0, this.name), this._uniformBufferLayoutBuilt = !1
+          const NN = this.UW().zB();
+          this._uniformBuffer?.dispose(), NN.isWebGPU && !this._forceGLSL ? (this._uniformBuffer = new FN.c(NN, void 0, void 0, this.name, !0), this._shaderLanguage = 1) : this._uniformBuffer = new FN.c(this._scene.zB(), void 0, void 0, this.name), this._uniformBufferLayoutBuilt = !1
         }
-        toString(tt) {
+        toString(NN) {
           return "Name: " + this.name
         }
         getClassName() {
@@ -864,115 +864,115 @@ export const modules = {
         unfreeze() {
           this.markDirty(), this.checkReadyOnlyOnce = !1
         }
-        isReady(tt, pt) {
+        isReady(NN, nN) {
           return !0
         }
-        isReadyForSubMesh(tt, pt, ht) {
-          const Lt = pt.materialDefines;
-          return !!Lt && (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = Lt, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), this._eventInfo.isReadyForSubMesh)
+        isReadyForSubMesh(NN, nN, eN) {
+          const tN = nN.materialDefines;
+          return !!tN && (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = tN, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), this._eventInfo.isReadyForSubMesh)
         }
         getEffect() {
           return this._drawWrapper.effect
         }
-        bJ() {
+        UW() {
           return this._scene
         }
-        _getEffectiveOrientation(tt) {
-          return null !== this.sideOrientation ? this.sideOrientation : tt.sideOrientation
+        _getEffectiveOrientation(NN) {
+          return null !== this.sideOrientation ? this.sideOrientation : NN.sideOrientation
         }
         get transparencyMode() {
           return this._transparencyMode
         }
-        set transparencyMode(tt) {
-          this._transparencyMode = tt
+        set transparencyMode(NN) {
+          this._transparencyMode = NN
         }
         get _hasTransparencyMode() {
           return null != this._transparencyMode
         }
         get _transparencyModeIsBlend() {
-          return this._transparencyMode === tt.MATERIAL_ALPHABLEND || this._transparencyMode === tt.MATERIAL_ALPHATESTANDBLEND
+          return this._transparencyMode === NN.MATERIAL_ALPHABLEND || this._transparencyMode === NN.MATERIAL_ALPHATESTANDBLEND
         }
         get _transparencyModeIsTest() {
-          return this._transparencyMode === tt.MATERIAL_ALPHATEST || this._transparencyMode === tt.MATERIAL_ALPHATESTANDBLEND
+          return this._transparencyMode === NN.MATERIAL_ALPHATEST || this._transparencyMode === NN.MATERIAL_ALPHATESTANDBLEND
         }
         get _disableAlphaBlending() {
-          return this._transparencyMode === tt.MATERIAL_OPAQUE || this._transparencyMode === tt.MATERIAL_ALPHATEST
+          return this._transparencyMode === NN.MATERIAL_OPAQUE || this._transparencyMode === NN.MATERIAL_ALPHATEST
         }
         needAlphaBlending() {
           return this._hasTransparencyMode ? this._transparencyModeIsBlend : !this._disableAlphaBlending && this.alpha < 1
         }
-        needAlphaBlendingForMesh(tt) {
-          return this._hasTransparencyMode ? this._transparencyModeIsBlend : tt.visibility < 1 || !this._disableAlphaBlending && (tt.hasVertexAlpha || this.needAlphaBlending())
+        needAlphaBlendingForMesh(NN) {
+          return this._hasTransparencyMode ? this._transparencyModeIsBlend : NN.visibility < 1 || !this._disableAlphaBlending && (NN.hasVertexAlpha || this.needAlphaBlending())
         }
         needAlphaTesting() {
           return !!this._hasTransparencyMode && this._transparencyModeIsTest
         }
-        needAlphaTestingForMesh(tt) {
-          return this._hasTransparencyMode ? this._transparencyModeIsTest : !this.needAlphaBlendingForMesh(tt) && this.needAlphaTesting()
+        needAlphaTestingForMesh(NN) {
+          return this._hasTransparencyMode ? this._transparencyModeIsTest : !this.needAlphaBlendingForMesh(NN) && this.needAlphaTesting()
         }
         getAlphaTestTexture() {
           return null
         }
         markDirty() {
-          let pt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const ht = this.bJ().meshes;
-          for (const tt of ht)
-            if (tt.FX)
-              for (const ht of tt.FX)
-                if (ht.Jr() === this)
-                  for (const tt of ht._drawWrappers) tt && this._materialContext === tt.materialContext && (tt._wasPreviouslyReady = !1, tt._wasPreviouslyUsingInstances = null, tt._forceRebindOnNextCall = pt);
-          pt && this.TAt(tt.AllDirtyFlag)
+          let nN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const eN = this.UW().meshes;
+          for (const NN of eN)
+            if (NN.vy)
+              for (const eN of NN.vy)
+                if (eN.ej() === this)
+                  for (const NN of eN._drawWrappers) NN && this._materialContext === NN.materialContext && (NN._wasPreviouslyReady = !1, NN._wasPreviouslyUsingInstances = null, NN._forceRebindOnNextCall = nN);
+          nN && this.FVN(NN.AllDirtyFlag)
         }
-        _preBind(pt) {
-          let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          const Lt = this._scene.Vr(),
-            Rt = (null == ht ? this.sideOrientation : ht) === tt.ClockWiseSideOrientation,
-            At = pt || this._getDrawWrapper();
-          return (0, Kt.b)(At) && At.materialContext && (At.materialContext.useVertexPulling = this.useVertexPulling), Lt.enableEffect(At), Lt.setState(this.backFaceCulling, this.zOffset, !1, Rt, this._scene._mirroredCameraPosition ? !this.cullBackFaces : this.cullBackFaces, this.stencil, this.zOffsetUnits), Rt
+        _preBind(nN) {
+          let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          const tN = this._scene.zB(),
+            ON = (null == eN ? this.sideOrientation : eN) === NN.ClockWiseSideOrientation,
+            VN = nN || this._getDrawWrapper();
+          return (0, TN.d)(VN) && VN.materialContext && (VN.materialContext.useVertexPulling = this.useVertexPulling), tN.enableEffect(VN), tN.setState(this.backFaceCulling, this.zOffset, !1, ON, this._scene._mirroredCameraPosition ? !this.cullBackFaces : this.cullBackFaces, this.stencil, this.zOffsetUnits), ON
         }
-        bind(tt, pt) {}
+        bind(NN, nN) {}
         buildUniformLayout() {
-          const tt = this._uniformBuffer;
-          this._eventInfo.ubo = tt, this._callbackPluginEventGeneric(8, this._eventInfo), tt.create(), this._uniformBufferLayoutBuilt = !0
+          const NN = this._uniformBuffer;
+          this._eventInfo.ubo = NN, this._callbackPluginEventGeneric(8, this._eventInfo), NN.create(), this._uniformBufferLayoutBuilt = !0
         }
-        bindForSubMesh(tt, pt, ht) {
-          const Lt = ht._drawWrapper;
-          this._eventInfo.subMesh = ht, this._callbackPluginEventBindForSubMesh(this._eventInfo), Lt._forceRebindOnNextCall = !1
+        bindForSubMesh(NN, nN, eN) {
+          const tN = eN._drawWrapper;
+          this._eventInfo.subMesh = eN, this._callbackPluginEventBindForSubMesh(this._eventInfo), tN._forceRebindOnNextCall = !1
         }
-        bindOnlyWorldMatrix(tt) {}
-        bindView(tt) {
-          this._useUBO ? this._needToBindSceneUbo = !0 : tt.setMatrix("view", this.bJ().getViewMatrix())
+        bindOnlyWorldMatrix(NN) {}
+        bindView(NN) {
+          this._useUBO ? this._needToBindSceneUbo = !0 : NN.setMatrix("view", this.UW().getViewMatrix())
         }
-        bindViewProjection(tt) {
-          this._useUBO ? this._needToBindSceneUbo = !0 : (tt.setMatrix("viewProjection", this.bJ().getTransformMatrix()), tt.setMatrix("projection", this.bJ().getProjectionMatrix()), tt.setMatrix("inverseProjection", this.bJ().getInverseProjectionMatrix()))
+        bindViewProjection(NN) {
+          this._useUBO ? this._needToBindSceneUbo = !0 : (NN.setMatrix("viewProjection", this.UW().getTransformMatrix()), NN.setMatrix("projection", this.UW().getProjectionMatrix()), NN.setMatrix("inverseProjection", this.UW().getInverseProjectionMatrix()))
         }
-        bindEyePosition(tt, pt) {
-          this._useUBO ? this._needToBindSceneUbo = !0 : this._scene.bindEyePosition(tt, pt)
+        bindEyePosition(NN, nN) {
+          this._useUBO ? this._needToBindSceneUbo = !0 : this._scene.bindEyePosition(NN, nN)
         }
-        _afterBind(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (this._scene._cachedMaterial = this, this._needToBindSceneUbo && pt && (this._needToBindSceneUbo = !1, (0, ft.v)(pt, this.bJ().getSceneUniformBuffer()), this._scene.finalizeSceneUbo()), this._scene._cachedVisibility = tt ? tt.visibility : 1, this._onBindObservable && tt && this._onBindObservable.notifyObservers(tt), this.disableDepthWrite) {
-            const tt = this._scene.Vr();
-            this._cachedDepthWriteState = tt.getDepthWrite(), tt.setDepthWrite(!1)
+        _afterBind(NN) {
+          let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (this._scene._cachedMaterial = this, this._needToBindSceneUbo && nN && (this._needToBindSceneUbo = !1, (0, jN.C)(nN, this.UW().getSceneUniformBuffer()), this._scene.finalizeSceneUbo()), this._scene._cachedVisibility = NN ? NN.visibility : 1, this._onBindObservable && NN && this._onBindObservable.notifyObservers(NN), this.disableDepthWrite) {
+            const NN = this._scene.zB();
+            this._cachedDepthWriteState = NN.getDepthWrite(), NN.setDepthWrite(!1)
           }
           if (this.disableColorWrite) {
-            const tt = this._scene.Vr();
-            this._cachedColorWriteState = tt.getColorWrite(), tt.setColorWrite(!1)
+            const NN = this._scene.zB();
+            this._cachedColorWriteState = NN.getColorWrite(), NN.setColorWrite(!1)
           }
           if (0 !== this.depthFunction) {
-            const tt = this._scene.Vr();
-            this._cachedDepthFunctionState = tt.getDepthFunction() || 0, tt.setDepthFunction(this.depthFunction)
+            const NN = this._scene.zB();
+            this._cachedDepthFunctionState = NN.getDepthFunction() || 0, NN.setDepthFunction(this.depthFunction)
           }
         }
         unbind() {
           if (this._scene.getSceneUniformBuffer().unbindEffect(), this._onUnBindObservable && this._onUnBindObservable.notifyObservers(this), 0 !== this.depthFunction) {
-            this._scene.Vr().setDepthFunction(this._cachedDepthFunctionState)
+            this._scene.zB().setDepthFunction(this._cachedDepthFunctionState)
           }
           if (this.disableDepthWrite) {
-            this._scene.Vr().setDepthWrite(this._cachedDepthWriteState)
+            this._scene.zB().setDepthWrite(this._cachedDepthWriteState)
           }
           if (this.disableColorWrite) {
-            this._scene.Vr().setColorWrite(this._cachedColorWriteState)
+            this._scene.zB().setColorWrite(this._cachedColorWriteState)
           }
         }
         getAnimatables() {
@@ -981,790 +981,790 @@ export const modules = {
         getActiveTextures() {
           return this._eventInfo.activeTextures = [], this._callbackPluginEventGeneric(512, this._eventInfo), this._eventInfo.activeTextures
         }
-        hasTexture(tt) {
-          return this._eventInfo.hasTexture = !1, this._eventInfo.texture = tt, this._callbackPluginEventGeneric(1024, this._eventInfo), this._eventInfo.hasTexture
+        hasTexture(NN) {
+          return this._eventInfo.hasTexture = !1, this._eventInfo.texture = NN, this._callbackPluginEventGeneric(1024, this._eventInfo), this._eventInfo.hasTexture
         }
-        clone(tt) {
+        clone(NN) {
           return null
         }
-        _clonePlugins(pt, ht) {
-          const Lt = {};
-          if (this._serializePlugins(Lt), tt._ParsePlugins(Lt, pt, this._scene, ht), this.pluginManager)
-            for (const tt of this.pluginManager._plugins) {
-              const ht = pt.pluginManager.getPlugin(tt.name);
-              ht && tt.copyTo(ht)
+        _clonePlugins(nN, eN) {
+          const tN = {};
+          if (this._serializePlugins(tN), NN._ParsePlugins(tN, nN, this._scene, eN), this.pluginManager)
+            for (const NN of this.pluginManager._plugins) {
+              const eN = nN.pluginManager.getPlugin(NN.name);
+              eN && NN.copyTo(eN)
             }
         }
         getBindedMeshes() {
           if (this.meshMap) {
-            const tt = [];
-            for (const pt in this.meshMap) {
-              const ht = this.meshMap[pt];
-              ht && tt.push(ht)
+            const NN = [];
+            for (const nN in this.meshMap) {
+              const eN = this.meshMap[nN];
+              eN && NN.push(eN)
             }
-            return tt
+            return NN
           }
-          return this._scene.meshes.filter((tt => tt.material === this))
+          return this._scene.meshes.filter((NN => NN.material === this))
         }
-        forceCompilation(tt, pt, ht, Lt) {
-          const Rt = {
+        forceCompilation(NN, nN, eN, tN) {
+          const ON = {
               clipPlane: !1,
               useInstances: !1,
-              ...ht
+              ...eN
             },
-            At = this.bJ(),
-            bt = this.allowShaderHotSwapping;
+            VN = this.UW(),
+            uN = this.allowShaderHotSwapping;
           this.allowShaderHotSwapping = !1;
-          const Ut = () => {
-            if (!this._scene || !this._scene.Vr()) return;
-            const ht = At.clipPlane;
-            if (Rt.clipPlane && (At.clipPlane = new mt.d(0, 0, 0, 1)), this._storeEffectOnSubMeshes) {
-              let ht = !0,
-                At = null;
-              if (tt.FX) {
-                const pt = new Gt.d(0, 0, 0, 0, 0, tt, void 0, !1, !1);
-                pt.materialDefines && (pt.materialDefines._renderId = -1), this.isReadyForSubMesh(tt, pt, Rt.useInstances) || (pt.effect && pt.effect.getCompilationError() && pt.effect.allFallbacksProcessed() ? At = pt.effect.getCompilationError() : (ht = !1, setTimeout(Ut, 16)))
+          const KN = () => {
+            if (!this._scene || !this._scene.zB()) return;
+            const eN = VN.clipPlane;
+            if (ON.clipPlane && (VN.clipPlane = new rN.e(0, 0, 0, 1)), this._storeEffectOnSubMeshes) {
+              let eN = !0,
+                VN = null;
+              if (NN.vy) {
+                const nN = new HN.d(0, 0, 0, 0, 0, NN, void 0, !1, !1);
+                nN.materialDefines && (nN.materialDefines._renderId = -1), this.isReadyForSubMesh(NN, nN, ON.useInstances) || (nN.effect && nN.effect.getCompilationError() && nN.effect.allFallbacksProcessed() ? VN = nN.effect.getCompilationError() : (eN = !1, setTimeout(KN, 16)))
               }
-              ht && (this.allowShaderHotSwapping = bt, At && Lt && Lt(At), pt && pt(this))
-            } else this.isReady() ? (this.allowShaderHotSwapping = bt, pt && pt(this)) : setTimeout(Ut, 16);
-            Rt.clipPlane && (At.clipPlane = ht)
+              eN && (this.allowShaderHotSwapping = uN, VN && tN && tN(VN), nN && nN(this))
+            } else this.isReady() ? (this.allowShaderHotSwapping = uN, nN && nN(this)) : setTimeout(KN, 16);
+            ON.clipPlane && (VN.clipPlane = eN)
           };
-          Ut()
+          KN()
         }
-        async forceCompilationAsync(tt, pt) {
-          return await new Promise(((ht, Lt) => {
-            this.forceCompilation(tt, (() => {
-              ht()
-            }), pt, (tt => {
-              Lt(tt)
+        async forceCompilationAsync(NN, nN) {
+          return await new Promise(((eN, tN) => {
+            this.forceCompilation(NN, (() => {
+              eN()
+            }), nN, (NN => {
+              tN(NN)
             }))
           }))
         }
-        TAt(pt) {
-          this.bJ().blockMaterialDirtyMechanism || this._blockDirtyMechanism || (tt._DirtyCallbackArray.length = 0, pt & tt.ImageProcessingDirtyFlag && tt._DirtyCallbackArray.push(tt._ImageProcessingDirtyCallBack), pt & tt.TextureDirtyFlag && tt._DirtyCallbackArray.push(tt._TextureDirtyCallBack), pt & tt.LightDirtyFlag && tt._DirtyCallbackArray.push(tt._LightsDirtyCallBack), pt & tt.FresnelDirtyFlag && tt._DirtyCallbackArray.push(tt._FresnelDirtyCallBack), pt & tt.AttributesDirtyFlag && tt._DirtyCallbackArray.push(tt._AttributeDirtyCallBack), pt & tt.MiscDirtyFlag && tt._DirtyCallbackArray.push(tt._MiscDirtyCallBack), pt & tt.PrePassDirtyFlag && tt._DirtyCallbackArray.push(tt._PrePassDirtyCallBack), tt._DirtyCallbackArray.length && this._markAllSubMeshesAsDirty(tt._RunDirtyCallBacks), this.bJ().resetCachedMaterial())
+        FVN(nN) {
+          this.UW().blockMaterialDirtyMechanism || this._blockDirtyMechanism || (NN._DirtyCallbackArray.length = 0, nN & NN.ImageProcessingDirtyFlag && NN._DirtyCallbackArray.push(NN._ImageProcessingDirtyCallBack), nN & NN.TextureDirtyFlag && NN._DirtyCallbackArray.push(NN._TextureDirtyCallBack), nN & NN.LightDirtyFlag && NN._DirtyCallbackArray.push(NN._LightsDirtyCallBack), nN & NN.FresnelDirtyFlag && NN._DirtyCallbackArray.push(NN._FresnelDirtyCallBack), nN & NN.AttributesDirtyFlag && NN._DirtyCallbackArray.push(NN._AttributeDirtyCallBack), nN & NN.MiscDirtyFlag && NN._DirtyCallbackArray.push(NN._MiscDirtyCallBack), nN & NN.PrePassDirtyFlag && NN._DirtyCallbackArray.push(NN._PrePassDirtyCallBack), NN._DirtyCallbackArray.length && this._markAllSubMeshesAsDirty(NN._RunDirtyCallBacks), this.UW().resetCachedMaterial())
         }
         resetDrawCache() {
-          const tt = this.bJ().meshes;
-          for (const pt of tt)
-            if (pt.FX)
-              for (const tt of pt.FX) tt.Jr() === this && tt.resetDrawCache()
+          const NN = this.UW().meshes;
+          for (const nN of NN)
+            if (nN.vy)
+              for (const NN of nN.vy) NN.ej() === this && NN.resetDrawCache()
         }
-        _markAllSubMeshesAsDirty(tt) {
-          const pt = this.bJ();
-          if (pt.blockMaterialDirtyMechanism || this._blockDirtyMechanism) return;
-          const ht = pt.meshes;
-          for (const Lt of ht)
-            if (Lt.FX)
-              for (const ht of Lt.FX) {
-                if ((ht.Jr() || (pt._hasDefaultMaterial ? pt.defaultMaterial : null)) === this)
-                  for (const pt of ht._drawWrappers) pt && pt.defines && pt.defines.markAllAsDirty && this._materialContext === pt.materialContext && tt(pt.defines)
+        _markAllSubMeshesAsDirty(NN) {
+          const nN = this.UW();
+          if (nN.blockMaterialDirtyMechanism || this._blockDirtyMechanism) return;
+          const eN = nN.meshes;
+          for (const tN of eN)
+            if (tN.vy)
+              for (const eN of tN.vy) {
+                if ((eN.ej() || (nN._hasDefaultMaterial ? nN.defaultMaterial : null)) === this)
+                  for (const nN of eN._drawWrappers) nN && nN.defines && nN.defines.markAllAsDirty && this._materialContext === nN.materialContext && NN(nN.defines)
               }
         }
         _markScenePrePassDirty() {
-          if (this.bJ().blockMaterialDirtyMechanism || this._blockDirtyMechanism) return;
-          const tt = this.bJ().enablePrePassRenderer();
-          tt && tt.TAt()
+          if (this.UW().blockMaterialDirtyMechanism || this._blockDirtyMechanism) return;
+          const NN = this.UW().enablePrePassRenderer();
+          NN && NN.FVN()
         }
         _markAllSubMeshesAsAllDirty() {
-          this._markAllSubMeshesAsDirty(tt._AllDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._AllDirtyCallBack)
         }
         _markAllSubMeshesAsImageProcessingDirty() {
-          this._markAllSubMeshesAsDirty(tt._ImageProcessingDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._ImageProcessingDirtyCallBack)
         }
         _markAllSubMeshesAsTexturesDirty() {
-          this._markAllSubMeshesAsDirty(tt._TextureDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._TextureDirtyCallBack)
         }
         _markAllSubMeshesAsFresnelDirty() {
-          this._markAllSubMeshesAsDirty(tt._FresnelDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._FresnelDirtyCallBack)
         }
         _markAllSubMeshesAsFresnelAndMiscDirty() {
-          this._markAllSubMeshesAsDirty(tt._FresnelAndMiscDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._FresnelAndMiscDirtyCallBack)
         }
         _markAllSubMeshesAsLightsDirty() {
-          this._markAllSubMeshesAsDirty(tt._LightsDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._LightsDirtyCallBack)
         }
         _markAllSubMeshesAsAttributesDirty() {
-          this._markAllSubMeshesAsDirty(tt._AttributeDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._AttributeDirtyCallBack)
         }
         _markAllSubMeshesAsMiscDirty() {
-          this._markAllSubMeshesAsDirty(tt._MiscDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._MiscDirtyCallBack)
         }
         _markAllSubMeshesAsPrePassDirty() {
-          this._markAllSubMeshesAsDirty(tt._PrePassDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._PrePassDirtyCallBack)
         }
         _markAllSubMeshesAsTexturesAndMiscDirty() {
-          this._markAllSubMeshesAsDirty(tt._TextureAndMiscDirtyCallBack)
+          this._markAllSubMeshesAsDirty(NN._TextureAndMiscDirtyCallBack)
         }
         _checkScenePerformancePriority() {
           if (0 !== this._scene.performancePriority) {
             this.checkReadyOnlyOnce = !0;
-            const tt = this._scene.onScenePerformancePriorityChangedObservable.addOnce((() => {
+            const NN = this._scene.onScenePerformancePriorityChangedObservable.addOnce((() => {
               this.checkReadyOnlyOnce = !1
             }));
-            this.iJ.add((() => {
-              this._scene.onScenePerformancePriorityChangedObservable.remove(tt)
+            this.xW.add((() => {
+              this._scene.onScenePerformancePriorityChangedObservable.remove(NN)
             }))
           }
         }
-        setPrePassRenderer(tt) {
+        setPrePassRenderer(NN) {
           return !1
         }
-        dispose(tt, pt, ht) {
-          const Lt = this.bJ();
-          if (Lt.stopAnimation(this), Lt.freeProcessedMaterials(), Lt.removeMaterial(this), this._eventInfo.forceDisposeTextures = pt, this._callbackPluginEventGeneric(2, this._eventInfo), this._parentContainer) {
-            const tt = this._parentContainer.materials.indexOf(this);
-            tt > -1 && this._parentContainer.materials.splice(tt, 1), this._parentContainer = null
+        dispose(NN, nN, eN) {
+          const tN = this.UW();
+          if (tN.stopAnimation(this), tN.freeProcessedMaterials(), tN.removeMaterial(this), this._eventInfo.forceDisposeTextures = nN, this._callbackPluginEventGeneric(2, this._eventInfo), this._parentContainer) {
+            const NN = this._parentContainer.materials.indexOf(this);
+            NN > -1 && this._parentContainer.materials.splice(NN, 1), this._parentContainer = null
           }
-          if (!0 !== ht)
+          if (!0 !== eN)
             if (this.meshMap)
-              for (const Rt in this.meshMap) {
-                const tt = this.meshMap[Rt];
-                this._disposeMeshResources(tt)
+              for (const ON in this.meshMap) {
+                const NN = this.meshMap[ON];
+                this._disposeMeshResources(NN)
               } else {
-                const tt = Lt.meshes;
-                for (const pt of tt) this._disposeMeshResources(pt)
+                const NN = tN.meshes;
+                for (const nN of NN) this._disposeMeshResources(nN)
               }
-          this._uniformBuffer.dispose(), this._drawWrapper.effect && (this._storeEffectOnSubMeshes || this._drawWrapper.effect.dispose(), this._drawWrapper.effect = null), this.metadata = null, this.iJ.notifyObservers(this), this.iJ.clear(), this._onBindObservable && this._onBindObservable.clear(), this._onUnBindObservable && this._onUnBindObservable.clear(), this._onEffectCreatedObservable && this._onEffectCreatedObservable.clear(), this._eventInfo && (this._eventInfo = {})
+          this._uniformBuffer.dispose(), this._drawWrapper.effect && (this._storeEffectOnSubMeshes || this._drawWrapper.effect.dispose(), this._drawWrapper.effect = null), this.metadata = null, this.xW.notifyObservers(this), this.xW.clear(), this._onBindObservable && this._onBindObservable.clear(), this._onUnBindObservable && this._onUnBindObservable.clear(), this._onEffectCreatedObservable && this._onEffectCreatedObservable.clear(), this._eventInfo && (this._eventInfo = {})
         }
-        _disposeMeshResources(tt) {
-          if (!tt) return;
-          const pt = tt.geometry,
-            ht = tt._internalAbstractMeshDataInfo._materialForRenderPass;
+        _disposeMeshResources(NN) {
+          if (!NN) return;
+          const nN = NN.geometry,
+            eN = NN._internalAbstractMeshDataInfo._materialForRenderPass;
           if (this._storeEffectOnSubMeshes) {
-            if (tt.FX && ht)
-              for (const Lt of tt.FX) {
-                const tt = Lt._drawWrappers;
-                for (let Rt = 0; Rt < tt.length; Rt++) {
-                  const At = tt[Rt]?.effect;
-                  if (!At) continue;
-                  ht[Rt] === this && (pt?._releaseVertexArrayObject(At), Lt._removeDrawWrapper(Rt, !0, !0))
+            if (NN.vy && eN)
+              for (const tN of NN.vy) {
+                const NN = tN._drawWrappers;
+                for (let ON = 0; ON < NN.length; ON++) {
+                  const VN = NN[ON]?.effect;
+                  if (!VN) continue;
+                  eN[ON] === this && (nN?._releaseVertexArrayObject(VN), tN._removeDrawWrapper(ON, !0, !0))
                 }
               }
-          } else pt?._releaseVertexArrayObject(this._drawWrapper.effect);
-          tt.material !== this || tt.ckt || (tt.material = null)
+          } else nN?._releaseVertexArrayObject(this._drawWrapper.effect);
+          NN.material !== this || NN.LfN || (NN.material = null)
         }
         serialize() {
-          const tt = Ot.d.Serialize(this);
-          return tt.stencil = this.stencil.serialize(), tt.uniqueId = this.uniqueId, this._serializePlugins(tt), tt
+          const NN = LN.b.Serialize(this);
+          return NN.stencil = this.stencil.serialize(), NN.uniqueId = this.uniqueId, this._serializePlugins(NN), NN
         }
-        _serializePlugins(tt) {
-          if (tt.plugins = {}, this.pluginManager)
-            for (const pt of this.pluginManager._plugins) pt.doNotSerialize || (tt.plugins[pt.getClassName()] = pt.serialize())
+        _serializePlugins(NN) {
+          if (NN.plugins = {}, this.pluginManager)
+            for (const nN of this.pluginManager._plugins) nN.doNotSerialize || (NN.plugins[nN.getClassName()] = nN.serialize())
         }
-        static ParseAlphaMode(tt, pt) {
-          void 0 !== tt._alphaMode ? pt._alphaMode = Array.isArray(tt._alphaMode) ? [...tt._alphaMode] : [tt._alphaMode] : void 0 !== tt.alphaMode ? pt._alphaMode = Array.isArray(tt.alphaMode) ? [...tt.alphaMode] : [tt.alphaMode] : pt._alphaMode = [2]
+        static ParseAlphaMode(NN, nN) {
+          void 0 !== NN._alphaMode ? nN._alphaMode = Array.isArray(NN._alphaMode) ? [...NN._alphaMode] : [NN._alphaMode] : void 0 !== NN.alphaMode ? nN._alphaMode = Array.isArray(NN.alphaMode) ? [...NN.alphaMode] : [NN.alphaMode] : nN._alphaMode = [2]
         }
-        static Parse(pt, ht, Lt) {
-          if (pt.customType) {
-            if ("BABYLON.PBRMaterial" === pt.customType && pt.overloadedAlbedo && (pt.customType = "BABYLON.LegacyPBRMaterial", !BABYLON.LegacyPBRMaterial)) return kt.c.Error("Your scene is trying to load a legacy version of the PBRMaterial, please, include it from the materials library."), null
-          } else pt.customType = "BABYLON.StandardMaterial";
-          const Rt = At.j.Instantiate(pt.customType).Parse(pt, ht, Lt);
-          return Rt._loadedUniqueId = pt.uniqueId, tt.ParseAlphaMode(pt, Rt), Rt
+        static Parse(nN, eN, tN) {
+          if (nN.customType) {
+            if ("BABYLON.PBRMaterial" === nN.customType && nN.overloadedAlbedo && (nN.customType = "BABYLON.LegacyPBRMaterial", !BABYLON.LegacyPBRMaterial)) return fN.c.Error("Your scene is trying to load a legacy version of the PBRMaterial, please, include it from the materials library."), null
+          } else nN.customType = "BABYLON.StandardMaterial";
+          const ON = VN.l.Instantiate(nN.customType).Parse(nN, eN, tN);
+          return ON._loadedUniqueId = nN.uniqueId, NN.ParseAlphaMode(nN, ON), ON
         }
-        static _ParsePlugins(tt, pt, ht, Lt) {
-          if (tt.plugins)
-            for (const Rt in tt.plugins) {
-              const bt = tt.plugins[Rt];
-              let Ut = pt.pluginManager?.getPlugin(bt.name);
-              if (!Ut) {
-                const tt = At.j.Instantiate("BABYLON." + Rt);
-                tt && (Ut = new tt(pt))
+        static _ParsePlugins(NN, nN, eN, tN) {
+          if (NN.plugins)
+            for (const ON in NN.plugins) {
+              const uN = NN.plugins[ON];
+              let KN = nN.pluginManager?.getPlugin(uN.name);
+              if (!KN) {
+                const NN = VN.l.Instantiate("BABYLON." + ON);
+                NN && (KN = new NN(nN))
               }
-              Ut?.parse(bt, ht, Lt)
+              KN?.parse(uN, eN, tN)
             }
         }
       }, (() => {
-        const At = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], it = [(0, Rt.I)()], qt = [(0, Rt.I)()], ot = [(0, Rt.I)()], It = [(0, Rt.I)()], Qt = [(0, Rt.I)()], Yt = [(0, Rt.I)("alpha")], Bt = [(0, Rt.I)("backFaceCulling")], Dt = [(0, Rt.I)("textureRepetitionMode")], Mt = [(0, Rt.I)("textureRepetitionHexTilingParams")], Ct = [(0, Rt.I)("cullBackFaces")], jt = [(0, Rt.I)()], lt = [(0, Rt.I)()], Xt = [(0, Rt.I)()], st = [(0, Rt.I)()], dt = [(0, Rt.I)()], Wt = [(0, Rt.I)()], ut = [(0, Rt.I)()], Pt = [(0, Rt.I)()], gt = [(0, Rt.I)("fogEnabled")], Ft = [(0, Rt.I)()], nt = [(0, Rt.I)()], vt = [(0, Rt.I)()], Zt = [(0, Rt.I)()], yt = [(0, Rt.I)()], Nt = [(0, Rt.I)()], wt = [(0, Rt.I)()], xt = [(0, Rt.I)()], (0, Lt.h)(tt, null, Zt, {
+        const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        nN = [(0, ON.A)()], eN = [(0, ON.A)()], hN = [(0, ON.A)()], RN = [(0, ON.A)()], XN = [(0, ON.A)()], YN = [(0, ON.A)()], gN = [(0, ON.A)()], JN = [(0, ON.A)("alpha")], iN = [(0, ON.A)("backFaceCulling")], wN = [(0, ON.A)("textureRepetitionMode")], ZN = [(0, ON.A)("textureRepetitionHexTilingParams")], bN = [(0, ON.A)("cullBackFaces")], GN = [(0, ON.A)()], sN = [(0, ON.A)()], cN = [(0, ON.A)()], oN = [(0, ON.A)()], yN = [(0, ON.A)()], CN = [(0, ON.A)()], MN = [(0, ON.A)()], DN = [(0, ON.A)()], pN = [(0, ON.A)("fogEnabled")], vN = [(0, ON.A)()], IN = [(0, ON.A)()], SN = [(0, ON.A)()], kN = [(0, ON.A)()], UN = [(0, ON.A)()], QN = [(0, ON.A)()], lN = [(0, ON.A)()], xN = [(0, ON.A)()], (0, tN.i)(NN, null, kN, {
           kind: "getter",
           name: "pointsCloud",
           static: !1,
           private: !1,
           access: {
-            has: tt => "pointsCloud" in tt,
-            get: tt => tt.pointsCloud
+            has: NN => "pointsCloud" in NN,
+            get: NN => NN.pointsCloud
           },
-          metadata: At
-        }, null, Ht), (0, Lt.h)(tt, null, yt, {
+          metadata: VN
+        }, null, aN), (0, tN.i)(NN, null, UN, {
           kind: "getter",
           name: "fillMode",
           static: !1,
           private: !1,
           access: {
-            has: tt => "fillMode" in tt,
-            get: tt => tt.fillMode
+            has: NN => "fillMode" in NN,
+            get: NN => NN.fillMode
           },
-          metadata: At
-        }, null, Ht), (0, Lt.h)(tt, null, Nt, {
+          metadata: VN
+        }, null, aN), (0, tN.i)(NN, null, QN, {
           kind: "getter",
           name: "useLogarithmicDepth",
           static: !1,
           private: !1,
           access: {
-            has: tt => "useLogarithmicDepth" in tt,
-            get: tt => tt.useLogarithmicDepth
+            has: NN => "useLogarithmicDepth" in NN,
+            get: NN => NN.useLogarithmicDepth
           },
-          metadata: At
-        }, null, Ht), (0, Lt.h)(tt, null, xt, {
+          metadata: VN
+        }, null, aN), (0, tN.i)(NN, null, xN, {
           kind: "getter",
           name: "transparencyMode",
           static: !1,
           private: !1,
           access: {
-            has: tt => "transparencyMode" in tt,
-            get: tt => tt.transparencyMode
+            has: NN => "transparencyMode" in NN,
+            get: NN => NN.transparencyMode
           },
-          metadata: At
-        }, null, Ht), (0, Lt.h)(null, null, pt, {
+          metadata: VN
+        }, null, aN), (0, tN.i)(null, null, nN, {
           kind: "field",
           name: "id",
           static: !1,
           private: !1,
           access: {
-            has: tt => "id" in tt,
-            get: tt => tt.id,
-            set: (tt, pt) => {
-              tt.id = pt
+            has: NN => "id" in NN,
+            get: NN => NN.id,
+            set: (NN, nN) => {
+              NN.id = nN
             }
           },
-          metadata: At
-        }, Vt, ct), (0, Lt.h)(null, null, ht, {
+          metadata: VN
+        }, PN, EN), (0, tN.i)(null, null, eN, {
           kind: "field",
           name: "uniqueId",
           static: !1,
           private: !1,
           access: {
-            has: tt => "uniqueId" in tt,
-            get: tt => tt.uniqueId,
-            set: (tt, pt) => {
-              tt.uniqueId = pt
+            has: NN => "uniqueId" in NN,
+            get: NN => NN.uniqueId,
+            set: (NN, nN) => {
+              NN.uniqueId = nN
             }
           },
-          metadata: At
-        }, zt, Et), (0, Lt.h)(null, null, it, {
+          metadata: VN
+        }, mN, WN), (0, tN.i)(null, null, hN, {
           kind: "field",
           name: "name",
           static: !1,
           private: !1,
           access: {
-            has: tt => "name" in tt,
-            get: tt => tt.name,
-            set: (tt, pt) => {
-              tt.name = pt
+            has: NN => "name" in NN,
+            get: NN => NN.name,
+            set: (NN, nN) => {
+              NN.name = nN
             }
           },
-          metadata: At
-        }, St, Jt), (0, Lt.h)(null, null, qt, {
+          metadata: VN
+        }, zN, qN), (0, tN.i)(null, null, RN, {
           kind: "field",
           name: "metadata",
           static: !1,
           private: !1,
           access: {
-            has: tt => "metadata" in tt,
-            get: tt => tt.metadata,
-            set: (tt, pt) => {
-              tt.metadata = pt
+            has: NN => "metadata" in NN,
+            get: NN => NN.metadata,
+            set: (NN, nN) => {
+              NN.metadata = nN
             }
           },
-          metadata: At
-        }, tp, pp), (0, Lt.h)(null, null, ot, {
+          metadata: VN
+        }, AN, Nn), (0, tN.i)(null, null, XN, {
           kind: "field",
           name: "checkReadyOnEveryCall",
           static: !1,
           private: !1,
           access: {
-            has: tt => "checkReadyOnEveryCall" in tt,
-            get: tt => tt.checkReadyOnEveryCall,
-            set: (tt, pt) => {
-              tt.checkReadyOnEveryCall = pt
+            has: NN => "checkReadyOnEveryCall" in NN,
+            get: NN => NN.checkReadyOnEveryCall,
+            set: (NN, nN) => {
+              NN.checkReadyOnEveryCall = nN
             }
           },
-          metadata: At
-        }, hp, Lp), (0, Lt.h)(null, null, It, {
+          metadata: VN
+        }, nn, en), (0, tN.i)(null, null, YN, {
           kind: "field",
           name: "checkReadyOnlyOnce",
           static: !1,
           private: !1,
           access: {
-            has: tt => "checkReadyOnlyOnce" in tt,
-            get: tt => tt.checkReadyOnlyOnce,
-            set: (tt, pt) => {
-              tt.checkReadyOnlyOnce = pt
+            has: NN => "checkReadyOnlyOnce" in NN,
+            get: NN => NN.checkReadyOnlyOnce,
+            set: (NN, nN) => {
+              NN.checkReadyOnlyOnce = nN
             }
           },
-          metadata: At
-        }, Rp, Ap), (0, Lt.h)(null, null, Qt, {
+          metadata: VN
+        }, tn, On), (0, tN.i)(null, null, gN, {
           kind: "field",
           name: "state",
           static: !1,
           private: !1,
           access: {
-            has: tt => "state" in tt,
-            get: tt => tt.state,
-            set: (tt, pt) => {
-              tt.state = pt
+            has: NN => "state" in NN,
+            get: NN => NN.state,
+            set: (NN, nN) => {
+              NN.state = nN
             }
           },
-          metadata: At
-        }, bp, Up), (0, Lt.h)(null, null, Yt, {
+          metadata: VN
+        }, Vn, un), (0, tN.i)(null, null, JN, {
           kind: "field",
           name: "_alpha",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_alpha" in tt,
-            get: tt => tt._alpha,
-            set: (tt, pt) => {
-              tt._alpha = pt
+            has: NN => "_alpha" in NN,
+            get: NN => NN._alpha,
+            set: (NN, nN) => {
+              NN._alpha = nN
             }
           },
-          metadata: At
-        }, Gp, ep), (0, Lt.h)(null, null, Bt, {
+          metadata: VN
+        }, Kn, Hn), (0, tN.i)(null, null, iN, {
           kind: "field",
           name: "_backFaceCulling",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_backFaceCulling" in tt,
-            get: tt => tt._backFaceCulling,
-            set: (tt, pt) => {
-              tt._backFaceCulling = pt
+            has: NN => "_backFaceCulling" in NN,
+            get: NN => NN._backFaceCulling,
+            set: (NN, nN) => {
+              NN._backFaceCulling = nN
             }
           },
-          metadata: At
-        }, kp, mp), (0, Lt.h)(null, null, Dt, {
+          metadata: VN
+        }, Fn, fn), (0, tN.i)(null, null, wN, {
           kind: "field",
           name: "_textureRepetitionMode",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_textureRepetitionMode" in tt,
-            get: tt => tt._textureRepetitionMode,
-            set: (tt, pt) => {
-              tt._textureRepetitionMode = pt
+            has: NN => "_textureRepetitionMode" in NN,
+            get: NN => NN._textureRepetitionMode,
+            set: (NN, nN) => {
+              NN._textureRepetitionMode = nN
             }
           },
-          metadata: At
-        }, Tp, Op), (0, Lt.h)(null, null, Mt, {
+          metadata: VN
+        }, rn, dn), (0, tN.i)(null, null, ZN, {
           kind: "field",
           name: "textureRepetitionHexTilingParams",
           static: !1,
           private: !1,
           access: {
-            has: tt => "textureRepetitionHexTilingParams" in tt,
-            get: tt => tt.textureRepetitionHexTilingParams,
-            set: (tt, pt) => {
-              tt.textureRepetitionHexTilingParams = pt
+            has: NN => "textureRepetitionHexTilingParams" in NN,
+            get: NN => NN.textureRepetitionHexTilingParams,
+            set: (NN, nN) => {
+              NN.textureRepetitionHexTilingParams = nN
             }
           },
-          metadata: At
-        }, rp, fp), (0, Lt.h)(null, null, Ct, {
+          metadata: VN
+        }, Ln, Bn), (0, tN.i)(null, null, bN, {
           kind: "field",
           name: "_cullBackFaces",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_cullBackFaces" in tt,
-            get: tt => tt._cullBackFaces,
-            set: (tt, pt) => {
-              tt._cullBackFaces = pt
+            has: NN => "_cullBackFaces" in NN,
+            get: NN => NN._cullBackFaces,
+            set: (NN, nN) => {
+              NN._cullBackFaces = nN
             }
           },
-          metadata: At
-        }, Kp, ip), (0, Lt.h)(null, null, jt, {
+          metadata: VN
+        }, jn, Tn), (0, tN.i)(null, null, GN, {
           kind: "field",
           name: "sideOrientation",
           static: !1,
           private: !1,
           access: {
-            has: tt => "sideOrientation" in tt,
-            get: tt => tt.sideOrientation,
-            set: (tt, pt) => {
-              tt.sideOrientation = pt
+            has: NN => "sideOrientation" in NN,
+            get: NN => NN.sideOrientation,
+            set: (NN, nN) => {
+              NN.sideOrientation = nN
             }
           },
-          metadata: At
-        }, qp, op), (0, Lt.h)(null, null, lt, {
+          metadata: VN
+        }, hn, Rn), (0, tN.i)(null, null, sN, {
           kind: "field",
           name: "_alphaMode",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_alphaMode" in tt,
-            get: tt => tt._alphaMode,
-            set: (tt, pt) => {
-              tt._alphaMode = pt
+            has: NN => "_alphaMode" in NN,
+            get: NN => NN._alphaMode,
+            set: (NN, nN) => {
+              NN._alphaMode = nN
             }
           },
-          metadata: At
-        }, Ip, Qp), (0, Lt.h)(null, null, Xt, {
+          metadata: VN
+        }, Xn, Yn), (0, tN.i)(null, null, cN, {
           kind: "field",
           name: "_needDepthPrePass",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_needDepthPrePass" in tt,
-            get: tt => tt._needDepthPrePass,
-            set: (tt, pt) => {
-              tt._needDepthPrePass = pt
+            has: NN => "_needDepthPrePass" in NN,
+            get: NN => NN._needDepthPrePass,
+            set: (NN, nN) => {
+              NN._needDepthPrePass = nN
             }
           },
-          metadata: At
-        }, Yp, Bp), (0, Lt.h)(null, null, st, {
+          metadata: VN
+        }, gn, Jn), (0, tN.i)(null, null, oN, {
           kind: "field",
           name: "disableDepthWrite",
           static: !1,
           private: !1,
           access: {
-            has: tt => "disableDepthWrite" in tt,
-            get: tt => tt.disableDepthWrite,
-            set: (tt, pt) => {
-              tt.disableDepthWrite = pt
+            has: NN => "disableDepthWrite" in NN,
+            get: NN => NN.disableDepthWrite,
+            set: (NN, nN) => {
+              NN.disableDepthWrite = nN
             }
           },
-          metadata: At
-        }, Dp, Mp), (0, Lt.h)(null, null, dt, {
+          metadata: VN
+        }, wn, Zn), (0, tN.i)(null, null, yN, {
           kind: "field",
           name: "disableColorWrite",
           static: !1,
           private: !1,
           access: {
-            has: tt => "disableColorWrite" in tt,
-            get: tt => tt.disableColorWrite,
-            set: (tt, pt) => {
-              tt.disableColorWrite = pt
+            has: NN => "disableColorWrite" in NN,
+            get: NN => NN.disableColorWrite,
+            set: (NN, nN) => {
+              NN.disableColorWrite = nN
             }
           },
-          metadata: At
-        }, Cp, jp), (0, Lt.h)(null, null, Wt, {
+          metadata: VN
+        }, bn, Gn), (0, tN.i)(null, null, CN, {
           kind: "field",
           name: "forceDepthWrite",
           static: !1,
           private: !1,
           access: {
-            has: tt => "forceDepthWrite" in tt,
-            get: tt => tt.forceDepthWrite,
-            set: (tt, pt) => {
-              tt.forceDepthWrite = pt
+            has: NN => "forceDepthWrite" in NN,
+            get: NN => NN.forceDepthWrite,
+            set: (NN, nN) => {
+              NN.forceDepthWrite = nN
             }
           },
-          metadata: At
-        }, lp, Xp), (0, Lt.h)(null, null, ut, {
+          metadata: VN
+        }, sn, cn), (0, tN.i)(null, null, MN, {
           kind: "field",
           name: "depthFunction",
           static: !1,
           private: !1,
           access: {
-            has: tt => "depthFunction" in tt,
-            get: tt => tt.depthFunction,
-            set: (tt, pt) => {
-              tt.depthFunction = pt
+            has: NN => "depthFunction" in NN,
+            get: NN => NN.depthFunction,
+            set: (NN, nN) => {
+              NN.depthFunction = nN
             }
           },
-          metadata: At
-        }, sp, dp), (0, Lt.h)(null, null, Pt, {
+          metadata: VN
+        }, yn, Cn), (0, tN.i)(null, null, DN, {
           kind: "field",
           name: "separateCullingPass",
           static: !1,
           private: !1,
           access: {
-            has: tt => "separateCullingPass" in tt,
-            get: tt => tt.separateCullingPass,
-            set: (tt, pt) => {
-              tt.separateCullingPass = pt
+            has: NN => "separateCullingPass" in NN,
+            get: NN => NN.separateCullingPass,
+            set: (NN, nN) => {
+              NN.separateCullingPass = nN
             }
           },
-          metadata: At
-        }, Wp, Pp), (0, Lt.h)(null, null, gt, {
+          metadata: VN
+        }, Mn, Dn), (0, tN.i)(null, null, pN, {
           kind: "field",
           name: "_fogEnabled",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_fogEnabled" in tt,
-            get: tt => tt._fogEnabled,
-            set: (tt, pt) => {
-              tt._fogEnabled = pt
+            has: NN => "_fogEnabled" in NN,
+            get: NN => NN._fogEnabled,
+            set: (NN, nN) => {
+              NN._fogEnabled = nN
             }
           },
-          metadata: At
-        }, gp, Fp), (0, Lt.h)(null, null, Ft, {
+          metadata: VN
+        }, pn, vn), (0, tN.i)(null, null, vN, {
           kind: "field",
           name: "pointSize",
           static: !1,
           private: !1,
           access: {
-            has: tt => "pointSize" in tt,
-            get: tt => tt.pointSize,
-            set: (tt, pt) => {
-              tt.pointSize = pt
+            has: NN => "pointSize" in NN,
+            get: NN => NN.pointSize,
+            set: (NN, nN) => {
+              NN.pointSize = nN
             }
           },
-          metadata: At
-        }, np, vp), (0, Lt.h)(null, null, nt, {
+          metadata: VN
+        }, In, Sn), (0, tN.i)(null, null, IN, {
           kind: "field",
           name: "zOffset",
           static: !1,
           private: !1,
           access: {
-            has: tt => "zOffset" in tt,
-            get: tt => tt.zOffset,
-            set: (tt, pt) => {
-              tt.zOffset = pt
+            has: NN => "zOffset" in NN,
+            get: NN => NN.zOffset,
+            set: (NN, nN) => {
+              NN.zOffset = nN
             }
           },
-          metadata: At
-        }, Zp, yp), (0, Lt.h)(null, null, vt, {
+          metadata: VN
+        }, kn, Un), (0, tN.i)(null, null, SN, {
           kind: "field",
           name: "zOffsetUnits",
           static: !1,
           private: !1,
           access: {
-            has: tt => "zOffsetUnits" in tt,
-            get: tt => tt.zOffsetUnits,
-            set: (tt, pt) => {
-              tt.zOffsetUnits = pt
+            has: NN => "zOffsetUnits" in NN,
+            get: NN => NN.zOffsetUnits,
+            set: (NN, nN) => {
+              NN.zOffsetUnits = nN
             }
           },
-          metadata: At
-        }, Np, wp), (0, Lt.h)(null, null, wt, {
+          metadata: VN
+        }, Qn, xn), (0, tN.i)(null, null, lN, {
           kind: "field",
           name: "_isVertexOutputInvariant",
           static: !1,
           private: !1,
           access: {
-            has: tt => "_isVertexOutputInvariant" in tt,
-            get: tt => tt._isVertexOutputInvariant,
-            set: (tt, pt) => {
-              tt._isVertexOutputInvariant = pt
+            has: NN => "_isVertexOutputInvariant" in NN,
+            get: NN => NN._isVertexOutputInvariant,
+            set: (NN, nN) => {
+              NN._isVertexOutputInvariant = nN
             }
           },
-          metadata: At
-        }, xp, Hp), At && Object.defineProperty(tt, Symbol.metadata, {
+          metadata: VN
+        }, an, Pn), VN && Object.defineProperty(NN, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: At
+          value: VN
         })
-      })(), tt.TriangleFillMode = 0, tt.WireFrameFillMode = 1, tt.PointFillMode = 2, tt.PointListDrawMode = 3, tt.LineListDrawMode = 4, tt.LineLoopDrawMode = 5, tt.LineStripDrawMode = 6, tt.TriangleStripDrawMode = 7, tt.TriangleFanDrawMode = 8, tt.ClockWiseSideOrientation = 0, tt.CounterClockWiseSideOrientation = 1, tt.ImageProcessingDirtyFlag = 64, tt.TextureDirtyFlag = 1, tt.LightDirtyFlag = 2, tt.FresnelDirtyFlag = 4, tt.AttributesDirtyFlag = 8, tt.MiscDirtyFlag = 16, tt.PrePassDirtyFlag = 32, tt.AllDirtyFlag = 127, tt.MATERIAL_OPAQUE = 0, tt.MATERIAL_ALPHATEST = 1, tt.MATERIAL_ALPHABLEND = 2, tt.MATERIAL_ALPHATESTANDBLEND = 3, tt.MATERIAL_NORMALBLENDMETHOD_WHITEOUT = 0, tt.MATERIAL_NORMALBLENDMETHOD_RNM = 1, tt.LIGHTFALLOFF_PHYSICAL = 0, tt.LIGHTFALLOFF_GLTF = 1, tt.LIGHTFALLOFF_STANDARD = 2, tt.OnEventObservable = new bt.c, tt.ForceVertexOutputInvariant = !1, tt._AllDirtyCallBack = tt => tt.markAllAsDirty(), tt._ImageProcessingDirtyCallBack = tt => tt.markAsImageProcessingDirty(), tt._TextureDirtyCallBack = tt => tt.markAsTexturesDirty(), tt._FresnelDirtyCallBack = tt => tt.markAsFresnelDirty(), tt._MiscDirtyCallBack = tt => tt.markAsMiscDirty(), tt._PrePassDirtyCallBack = tt => tt.markAsPrePassDirty(), tt._LightsDirtyCallBack = tt => tt.markAsLightDirty(), tt._AttributeDirtyCallBack = tt => tt.markAsAttributesDirty(), tt._FresnelAndMiscDirtyCallBack = pt => {
-        tt._FresnelDirtyCallBack(pt), tt._MiscDirtyCallBack(pt)
-      }, tt._TextureAndMiscDirtyCallBack = pt => {
-        tt._TextureDirtyCallBack(pt), tt._MiscDirtyCallBack(pt)
-      }, tt._DirtyCallbackArray = [], tt._RunDirtyCallBacks = pt => {
-        for (const ht of tt._DirtyCallbackArray) ht(pt)
-      }, tt
+      })(), NN.TriangleFillMode = 0, NN.WireFrameFillMode = 1, NN.PointFillMode = 2, NN.PointListDrawMode = 3, NN.LineListDrawMode = 4, NN.LineLoopDrawMode = 5, NN.LineStripDrawMode = 6, NN.TriangleStripDrawMode = 7, NN.TriangleFanDrawMode = 8, NN.ClockWiseSideOrientation = 0, NN.CounterClockWiseSideOrientation = 1, NN.ImageProcessingDirtyFlag = 64, NN.TextureDirtyFlag = 1, NN.LightDirtyFlag = 2, NN.FresnelDirtyFlag = 4, NN.AttributesDirtyFlag = 8, NN.MiscDirtyFlag = 16, NN.PrePassDirtyFlag = 32, NN.AllDirtyFlag = 127, NN.MATERIAL_OPAQUE = 0, NN.MATERIAL_ALPHATEST = 1, NN.MATERIAL_ALPHABLEND = 2, NN.MATERIAL_ALPHATESTANDBLEND = 3, NN.MATERIAL_NORMALBLENDMETHOD_WHITEOUT = 0, NN.MATERIAL_NORMALBLENDMETHOD_RNM = 1, NN.LIGHTFALLOFF_PHYSICAL = 0, NN.LIGHTFALLOFF_GLTF = 1, NN.LIGHTFALLOFF_STANDARD = 2, NN.OnEventObservable = new uN.c, NN.ForceVertexOutputInvariant = !1, NN._AllDirtyCallBack = NN => NN.markAllAsDirty(), NN._ImageProcessingDirtyCallBack = NN => NN.markAsImageProcessingDirty(), NN._TextureDirtyCallBack = NN => NN.markAsTexturesDirty(), NN._FresnelDirtyCallBack = NN => NN.markAsFresnelDirty(), NN._MiscDirtyCallBack = NN => NN.markAsMiscDirty(), NN._PrePassDirtyCallBack = NN => NN.markAsPrePassDirty(), NN._LightsDirtyCallBack = NN => NN.markAsLightDirty(), NN._AttributeDirtyCallBack = NN => NN.markAsAttributesDirty(), NN._FresnelAndMiscDirtyCallBack = nN => {
+        NN._FresnelDirtyCallBack(nN), NN._MiscDirtyCallBack(nN)
+      }, NN._TextureAndMiscDirtyCallBack = nN => {
+        NN._TextureDirtyCallBack(nN), NN._MiscDirtyCallBack(nN)
+      }, NN._DirtyCallbackArray = [], NN._RunDirtyCallBacks = nN => {
+        for (const eN of NN._DirtyCallbackArray) eN(nN)
+      }, NN
     })();
-    Object.getOwnPropertyDescriptor(qt.prototype, "pluginManager") || Object.defineProperty(qt.prototype, "pluginManager", (0, it.g)("Material", "pluginManager"))
+    Object.getOwnPropertyDescriptor(RN.prototype, "pluginManager") || Object.defineProperty(RN.prototype, "pluginManager", (0, hN.g)("Material", "pluginManager"))
   },
-  45176: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt
+  45114: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON
     });
-    var Lt = ht(44738);
-    class Rt {
+    var tN = eN(44672);
+    class ON {
       static get DiffuseTextureEnabled() {
         return this._DiffuseTextureEnabled
       }
-      static set DiffuseTextureEnabled(tt) {
-        this._DiffuseTextureEnabled !== tt && (this._DiffuseTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set DiffuseTextureEnabled(NN) {
+        this._DiffuseTextureEnabled !== NN && (this._DiffuseTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get BaseWeightTextureEnabled() {
         return this._BaseWeightTextureEnabled
       }
-      static set BaseWeightTextureEnabled(tt) {
-        this._BaseWeightTextureEnabled !== tt && (this._BaseWeightTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set BaseWeightTextureEnabled(NN) {
+        this._BaseWeightTextureEnabled !== NN && (this._BaseWeightTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get BaseDiffuseRoughnessTextureEnabled() {
         return this._BaseDiffuseRoughnessTextureEnabled
       }
-      static set BaseDiffuseRoughnessTextureEnabled(tt) {
-        this._BaseDiffuseRoughnessTextureEnabled !== tt && (this._BaseDiffuseRoughnessTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set BaseDiffuseRoughnessTextureEnabled(NN) {
+        this._BaseDiffuseRoughnessTextureEnabled !== NN && (this._BaseDiffuseRoughnessTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get DetailTextureEnabled() {
         return this._DetailTextureEnabled
       }
-      static set DetailTextureEnabled(tt) {
-        this._DetailTextureEnabled !== tt && (this._DetailTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set DetailTextureEnabled(NN) {
+        this._DetailTextureEnabled !== NN && (this._DetailTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get DecalMapEnabled() {
         return this._DecalMapEnabled
       }
-      static set DecalMapEnabled(tt) {
-        this._DecalMapEnabled !== tt && (this._DecalMapEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set DecalMapEnabled(NN) {
+        this._DecalMapEnabled !== NN && (this._DecalMapEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get AmbientTextureEnabled() {
         return this._AmbientTextureEnabled
       }
-      static set AmbientTextureEnabled(tt) {
-        this._AmbientTextureEnabled !== tt && (this._AmbientTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set AmbientTextureEnabled(NN) {
+        this._AmbientTextureEnabled !== NN && (this._AmbientTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get OpacityTextureEnabled() {
         return this._OpacityTextureEnabled
       }
-      static set OpacityTextureEnabled(tt) {
-        this._OpacityTextureEnabled !== tt && (this._OpacityTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set OpacityTextureEnabled(NN) {
+        this._OpacityTextureEnabled !== NN && (this._OpacityTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get ReflectionTextureEnabled() {
         return this._ReflectionTextureEnabled
       }
-      static set ReflectionTextureEnabled(tt) {
-        this._ReflectionTextureEnabled !== tt && (this._ReflectionTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set ReflectionTextureEnabled(NN) {
+        this._ReflectionTextureEnabled !== NN && (this._ReflectionTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get EmissiveTextureEnabled() {
         return this._EmissiveTextureEnabled
       }
-      static set EmissiveTextureEnabled(tt) {
-        this._EmissiveTextureEnabled !== tt && (this._EmissiveTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set EmissiveTextureEnabled(NN) {
+        this._EmissiveTextureEnabled !== NN && (this._EmissiveTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get SpecularTextureEnabled() {
         return this._SpecularTextureEnabled
       }
-      static set SpecularTextureEnabled(tt) {
-        this._SpecularTextureEnabled !== tt && (this._SpecularTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set SpecularTextureEnabled(NN) {
+        this._SpecularTextureEnabled !== NN && (this._SpecularTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get BumpTextureEnabled() {
         return this._BumpTextureEnabled
       }
-      static set BumpTextureEnabled(tt) {
-        this._BumpTextureEnabled !== tt && (this._BumpTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set BumpTextureEnabled(NN) {
+        this._BumpTextureEnabled !== NN && (this._BumpTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get LightmapTextureEnabled() {
         return this._LightmapTextureEnabled
       }
-      static set LightmapTextureEnabled(tt) {
-        this._LightmapTextureEnabled !== tt && (this._LightmapTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set LightmapTextureEnabled(NN) {
+        this._LightmapTextureEnabled !== NN && (this._LightmapTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get RefractionTextureEnabled() {
         return this._RefractionTextureEnabled
       }
-      static set RefractionTextureEnabled(tt) {
-        this._RefractionTextureEnabled !== tt && (this._RefractionTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set RefractionTextureEnabled(NN) {
+        this._RefractionTextureEnabled !== NN && (this._RefractionTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get ColorGradingTextureEnabled() {
         return this._ColorGradingTextureEnabled
       }
-      static set ColorGradingTextureEnabled(tt) {
-        this._ColorGradingTextureEnabled !== tt && (this._ColorGradingTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set ColorGradingTextureEnabled(NN) {
+        this._ColorGradingTextureEnabled !== NN && (this._ColorGradingTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get FresnelEnabled() {
         return this._FresnelEnabled
       }
-      static set FresnelEnabled(tt) {
-        this._FresnelEnabled !== tt && (this._FresnelEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(4))
+      static set FresnelEnabled(NN) {
+        this._FresnelEnabled !== NN && (this._FresnelEnabled = NN, tN.d.MarkAllMaterialsAsDirty(4))
       }
       static get ClearCoatTextureEnabled() {
         return this._ClearCoatTextureEnabled
       }
-      static set ClearCoatTextureEnabled(tt) {
-        this._ClearCoatTextureEnabled !== tt && (this._ClearCoatTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set ClearCoatTextureEnabled(NN) {
+        this._ClearCoatTextureEnabled !== NN && (this._ClearCoatTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get ClearCoatBumpTextureEnabled() {
         return this._ClearCoatBumpTextureEnabled
       }
-      static set ClearCoatBumpTextureEnabled(tt) {
-        this._ClearCoatBumpTextureEnabled !== tt && (this._ClearCoatBumpTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set ClearCoatBumpTextureEnabled(NN) {
+        this._ClearCoatBumpTextureEnabled !== NN && (this._ClearCoatBumpTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get ClearCoatTintTextureEnabled() {
         return this._ClearCoatTintTextureEnabled
       }
-      static set ClearCoatTintTextureEnabled(tt) {
-        this._ClearCoatTintTextureEnabled !== tt && (this._ClearCoatTintTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set ClearCoatTintTextureEnabled(NN) {
+        this._ClearCoatTintTextureEnabled !== NN && (this._ClearCoatTintTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get SheenTextureEnabled() {
         return this._SheenTextureEnabled
       }
-      static set SheenTextureEnabled(tt) {
-        this._SheenTextureEnabled !== tt && (this._SheenTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set SheenTextureEnabled(NN) {
+        this._SheenTextureEnabled !== NN && (this._SheenTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get AnisotropicTextureEnabled() {
         return this._AnisotropicTextureEnabled
       }
-      static set AnisotropicTextureEnabled(tt) {
-        this._AnisotropicTextureEnabled !== tt && (this._AnisotropicTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set AnisotropicTextureEnabled(NN) {
+        this._AnisotropicTextureEnabled !== NN && (this._AnisotropicTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get ThicknessTextureEnabled() {
         return this._ThicknessTextureEnabled
       }
-      static set ThicknessTextureEnabled(tt) {
-        this._ThicknessTextureEnabled !== tt && (this._ThicknessTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set ThicknessTextureEnabled(NN) {
+        this._ThicknessTextureEnabled !== NN && (this._ThicknessTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get RefractionIntensityTextureEnabled() {
         return this._ThicknessTextureEnabled
       }
-      static set RefractionIntensityTextureEnabled(tt) {
-        this._RefractionIntensityTextureEnabled !== tt && (this._RefractionIntensityTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set RefractionIntensityTextureEnabled(NN) {
+        this._RefractionIntensityTextureEnabled !== NN && (this._RefractionIntensityTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get TranslucencyIntensityTextureEnabled() {
         return this._TranslucencyIntensityTextureEnabled
       }
-      static set TranslucencyIntensityTextureEnabled(tt) {
-        this._TranslucencyIntensityTextureEnabled !== tt && (this._TranslucencyIntensityTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set TranslucencyIntensityTextureEnabled(NN) {
+        this._TranslucencyIntensityTextureEnabled !== NN && (this._TranslucencyIntensityTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get TranslucencyColorTextureEnabled() {
         return this._TranslucencyColorTextureEnabled
       }
-      static set TranslucencyColorTextureEnabled(tt) {
-        this._TranslucencyColorTextureEnabled !== tt && (this._TranslucencyColorTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set TranslucencyColorTextureEnabled(NN) {
+        this._TranslucencyColorTextureEnabled !== NN && (this._TranslucencyColorTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
       static get IridescenceTextureEnabled() {
         return this._IridescenceTextureEnabled
       }
-      static set IridescenceTextureEnabled(tt) {
-        this._IridescenceTextureEnabled !== tt && (this._IridescenceTextureEnabled = tt, Lt.b.MarkAllMaterialsAsDirty(1))
+      static set IridescenceTextureEnabled(NN) {
+        this._IridescenceTextureEnabled !== NN && (this._IridescenceTextureEnabled = NN, tN.d.MarkAllMaterialsAsDirty(1))
       }
     }
-    Rt._DiffuseTextureEnabled = !0, Rt._BaseWeightTextureEnabled = !0, Rt._BaseDiffuseRoughnessTextureEnabled = !0, Rt._DetailTextureEnabled = !0, Rt._DecalMapEnabled = !0, Rt._AmbientTextureEnabled = !0, Rt._OpacityTextureEnabled = !0, Rt._ReflectionTextureEnabled = !0, Rt._EmissiveTextureEnabled = !0, Rt._SpecularTextureEnabled = !0, Rt._BumpTextureEnabled = !0, Rt._LightmapTextureEnabled = !0, Rt._RefractionTextureEnabled = !0, Rt._ColorGradingTextureEnabled = !0, Rt._FresnelEnabled = !0, Rt._ClearCoatTextureEnabled = !0, Rt._ClearCoatBumpTextureEnabled = !0, Rt._ClearCoatTintTextureEnabled = !0, Rt._SheenTextureEnabled = !0, Rt._AnisotropicTextureEnabled = !0, Rt._ThicknessTextureEnabled = !0, Rt._RefractionIntensityTextureEnabled = !0, Rt._TranslucencyIntensityTextureEnabled = !0, Rt._TranslucencyColorTextureEnabled = !0, Rt._IridescenceTextureEnabled = !0
+    ON._DiffuseTextureEnabled = !0, ON._BaseWeightTextureEnabled = !0, ON._BaseDiffuseRoughnessTextureEnabled = !0, ON._DetailTextureEnabled = !0, ON._DecalMapEnabled = !0, ON._AmbientTextureEnabled = !0, ON._OpacityTextureEnabled = !0, ON._ReflectionTextureEnabled = !0, ON._EmissiveTextureEnabled = !0, ON._SpecularTextureEnabled = !0, ON._BumpTextureEnabled = !0, ON._LightmapTextureEnabled = !0, ON._RefractionTextureEnabled = !0, ON._ColorGradingTextureEnabled = !0, ON._FresnelEnabled = !0, ON._ClearCoatTextureEnabled = !0, ON._ClearCoatBumpTextureEnabled = !0, ON._ClearCoatTintTextureEnabled = !0, ON._SheenTextureEnabled = !0, ON._AnisotropicTextureEnabled = !0, ON._ThicknessTextureEnabled = !0, ON._RefractionIntensityTextureEnabled = !0, ON._TranslucencyIntensityTextureEnabled = !0, ON._TranslucencyColorTextureEnabled = !0, ON._IridescenceTextureEnabled = !0
   },
-  45164: (tt, pt, ht) => {
-    ht.d(pt, {
-      D: () => Qt,
-      H: () => jt,
-      J: () => lt,
-      N: () => Ot,
-      P: () => Tt,
-      S: () => yt,
-      V: () => gt,
-      Y: () => ut,
-      ab: () => Wt,
-      b: () => dt,
-      c: () => Yt,
-      cb: () => ot,
-      d: () => mt,
-      g: () => it,
-      gb: () => st,
-      hb: () => Nt,
-      ib: () => wt,
-      j: () => qt,
-      jb: () => xt,
-      mb: () => zt,
-      n: () => Ct,
-      q: () => Gt,
-      qb: () => Vt,
-      sb: () => ct,
-      t: () => ft,
-      ub: () => rt,
-      v: () => Kt,
-      y: () => It,
-      z: () => Xt
+  45104: (NN, nN, eN) => {
+    eN.d(nN, {
+      $: () => MN,
+      C: () => TN,
+      E: () => YN,
+      G: () => cN,
+      H: () => gN,
+      L: () => GN,
+      O: () => sN,
+      P: () => LN,
+      S: () => dN,
+      T: () => UN,
+      X: () => pN,
+      c: () => yN,
+      cb: () => CN,
+      f: () => JN,
+      gb: () => XN,
+      ib: () => oN,
+      j: () => rN,
+      kb: () => QN,
+      l: () => hN,
+      lb: () => lN,
+      ob: () => xN,
+      p: () => RN,
+      qb: () => mN,
+      sb: () => PN,
+      t: () => bN,
+      tb: () => EN,
+      vb: () => BN,
+      x: () => HN,
+      y: () => jN
     });
-    var Lt = ht(42964),
-      Rt = ht(41251),
-      At = ht(45031),
-      bt = ht(45170),
-      Ut = ht(45176);
+    var tN = eN(42991),
+      ON = eN(41274),
+      VN = eN(44970),
+      uN = eN(45110),
+      KN = eN(45114);
 
-    function Gt(tt, pt, ht) {
-      if (!tt || tt.LOGARITHMICDEPTH || tt.indexOf && tt.indexOf("LOGARITHMICDEPTH") >= 0) {
-        const tt = ht.activeCamera;
-        1 === tt.mode && Lt.c.Error("Logarithmic depth is not compatible with orthographic cameras!", 20), pt.setFloat("logarithmicDepthConstant", 2 / (Math.log(tt.maxZ + 1) / Math.LN2))
+    function HN(NN, nN, eN) {
+      if (!NN || NN.LOGARITHMICDEPTH || NN.indexOf && NN.indexOf("LOGARITHMICDEPTH") >= 0) {
+        const NN = eN.activeCamera;
+        1 === NN.mode && tN.c.Error("Logarithmic depth is not compatible with orthographic cameras!", 20), nN.setFloat("logarithmicDepthConstant", 2 / (Math.log(NN.maxZ + 1) / Math.LN2))
       }
     }
-    const et = {
+    const FN = {
         r: 0,
         g: 0,
         b: 0
       },
-      kt = {
+      fN = {
         NUM_MORPH_INFLUENCERS: 0,
         NORMAL: !1,
         TANGENT: !1,
@@ -1773,353 +1773,353 @@ export const modules = {
         COLOR: !1
       };
 
-    function mt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      ht && tt.fogEnabled && (!pt || pt.applyFog) && 0 !== tt.fogMode && (ht.setFloat4("vFogInfos", tt.fogMode, tt.fogStart, tt.fogEnd, tt.fogDensity), Lt ? (tt.fogColor.toLinearSpaceToRef(et, tt.Vr().useExactSrgbConversions), ht.setColor3("vFogColor", et)) : ht.setColor3("vFogColor", tt.fogColor))
+    function rN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      eN && NN.fogEnabled && (!nN || nN.applyFog) && 0 !== NN.fogMode && (eN.setFloat4("vFogInfos", NN.fogMode, NN.fogStart, NN.fogEnd, NN.fogDensity), tN ? (NN.fogColor.toLinearSpaceToRef(FN, NN.zB().useExactSrgbConversions), eN.setColor3("vFogColor", FN)) : eN.setColor3("vFogColor", NN.fogColor))
     }
 
-    function Tt(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et) {
-      const mt = tt.numMaxInfluencers || tt.numInfluencers;
-      return mt <= 0 ? 0 : (pt.push("#define MORPHTARGETS"), tt.hasPositions && pt.push("#define MORPHTARGETTEXTURE_HASPOSITIONS"), tt.hasNormals && pt.push("#define MORPHTARGETTEXTURE_HASNORMALS"), tt.hasTangents && pt.push("#define MORPHTARGETTEXTURE_HASTANGENTS"), tt.hasUVs && pt.push("#define MORPHTARGETTEXTURE_HASUVS"), tt.hasUV2s && pt.push("#define MORPHTARGETTEXTURE_HASUV2S"), tt.hasColors && pt.push("#define MORPHTARGETTEXTURE_HASCOLORS"), tt.supportsPositions && Rt && pt.push("#define MORPHTARGETS_POSITION"), tt.supportsNormals && At && pt.push("#define MORPHTARGETS_NORMAL"), tt.supportsTangents && bt && pt.push("#define MORPHTARGETS_TANGENT"), tt.supportsUVs && Ut && pt.push("#define MORPHTARGETS_UV"), tt.supportsUV2s && Gt && pt.push("#define MORPHTARGETS_UV2"), tt.supportsColors && et && pt.push("#define MORPHTARGETS_COLOR"), pt.push("#define NUM_MORPH_INFLUENCERS " + mt), tt.isUsingTextureForTargets && pt.push("#define MORPHTARGETS_TEXTURE"), kt.NUM_MORPH_INFLUENCERS = mt, kt.NORMAL = At, kt.TANGENT = bt, kt.UV = Ut, kt.UV2 = Gt, kt.COLOR = et, Ot(ht, Lt, kt, Rt), mt)
+    function dN(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN) {
+      const rN = NN.numMaxInfluencers || NN.numInfluencers;
+      return rN <= 0 ? 0 : (nN.push("#define MORPHTARGETS"), NN.hasPositions && nN.push("#define MORPHTARGETTEXTURE_HASPOSITIONS"), NN.hasNormals && nN.push("#define MORPHTARGETTEXTURE_HASNORMALS"), NN.hasTangents && nN.push("#define MORPHTARGETTEXTURE_HASTANGENTS"), NN.hasUVs && nN.push("#define MORPHTARGETTEXTURE_HASUVS"), NN.hasUV2s && nN.push("#define MORPHTARGETTEXTURE_HASUV2S"), NN.hasColors && nN.push("#define MORPHTARGETTEXTURE_HASCOLORS"), NN.supportsPositions && ON && nN.push("#define MORPHTARGETS_POSITION"), NN.supportsNormals && VN && nN.push("#define MORPHTARGETS_NORMAL"), NN.supportsTangents && uN && nN.push("#define MORPHTARGETS_TANGENT"), NN.supportsUVs && KN && nN.push("#define MORPHTARGETS_UV"), NN.supportsUV2s && HN && nN.push("#define MORPHTARGETS_UV2"), NN.supportsColors && FN && nN.push("#define MORPHTARGETS_COLOR"), nN.push("#define NUM_MORPH_INFLUENCERS " + rN), NN.isUsingTextureForTargets && nN.push("#define MORPHTARGETS_TEXTURE"), fN.NUM_MORPH_INFLUENCERS = rN, fN.NORMAL = VN, fN.TANGENT = uN, fN.UV = KN, fN.UV2 = HN, fN.COLOR = FN, LN(eN, tN, fN, ON), rN)
     }
 
-    function Ot(tt, pt, ht) {
-      let At = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const bt = ht.NUM_MORPH_INFLUENCERS;
-      if (bt > 0 && Rt.d.LastCreatedEngine) {
-        const Ut = Rt.d.LastCreatedEngine.getCaps().maxVertexAttribs,
-          Gt = pt.morphTargetManager;
-        if (Gt?.isUsingTextureForTargets) return;
-        const et = Gt && Gt.supportsPositions && At,
-          kt = Gt && Gt.supportsNormals && ht.NORMAL,
-          mt = Gt && Gt.supportsTangents && ht.TANGENT,
-          Tt = Gt && Gt.supportsUVs && ht.UV1,
-          Ot = Gt && Gt.supportsUV2s && ht.UV2,
-          rt = Gt && Gt.supportsColors && ht.VERTEXCOLOR;
-        for (let ht = 0; ht < bt; ht++) et && tt.push("position" + ht), kt && tt.push("normal" + ht), mt && tt.push("tangent" + ht), Tt && tt.push("uv_" + ht), Ot && tt.push("uv2_" + ht), rt && tt.push("color" + ht), tt.length > Ut && Lt.c.Error("Cannot add more vertex attributes for mesh " + pt.name)
+    function LN(NN, nN, eN) {
+      let VN = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const uN = eN.NUM_MORPH_INFLUENCERS;
+      if (uN > 0 && ON.e.LastCreatedEngine) {
+        const KN = ON.e.LastCreatedEngine.getCaps().maxVertexAttribs,
+          HN = nN.morphTargetManager;
+        if (HN?.isUsingTextureForTargets) return;
+        const FN = HN && HN.supportsPositions && VN,
+          fN = HN && HN.supportsNormals && eN.NORMAL,
+          rN = HN && HN.supportsTangents && eN.TANGENT,
+          dN = HN && HN.supportsUVs && eN.UV1,
+          LN = HN && HN.supportsUV2s && eN.UV2,
+          BN = HN && HN.supportsColors && eN.VERTEXCOLOR;
+        for (let eN = 0; eN < uN; eN++) FN && NN.push("position" + eN), fN && NN.push("normal" + eN), rN && NN.push("tangent" + eN), dN && NN.push("uv_" + eN), LN && NN.push("uv2_" + eN), BN && NN.push("color" + eN), NN.length > KN && tN.c.Error("Cannot add more vertex attributes for mesh " + nN.name)
       }
     }
 
-    function rt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      tt.push("world0"), tt.push("world1"), tt.push("world2"), tt.push("world3"), pt && (tt.push("previousWorld0"), tt.push("previousWorld1"), tt.push("previousWorld2"), tt.push("previousWorld3"))
+    function BN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      NN.push("world0"), NN.push("world1"), NN.push("world2"), NN.push("world3"), nN && (NN.push("previousWorld0"), NN.push("previousWorld1"), NN.push("previousWorld2"), NN.push("previousWorld3"))
     }
 
-    function ft(tt, pt) {
-      const ht = tt.morphTargetManager;
-      tt && ht && pt.setFloatArray("morphTargetInfluences", ht.influences)
+    function jN(NN, nN) {
+      const eN = NN.morphTargetManager;
+      NN && eN && nN.setFloatArray("morphTargetInfluences", eN.influences)
     }
 
-    function Kt(tt, pt) {
-      pt.bindToEffect(tt, "Scene")
+    function TN(NN, nN) {
+      nN.bindToEffect(NN, "Scene")
     }
 
-    function it(tt, pt, ht, Lt) {
-      let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        Gt = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        et = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        kt = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        mt = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-        Tt = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 0;
-      if (tt.texturesEnabled && Rt && Ut.b.ReflectionTextureEnabled) {
-        if (ht.kLt("reflectionMatrix", Rt.getReflectionTextureMatrix()), ht.updateFloat2("vReflectionInfos", Rt.level * tt.iblIntensity, Tt), Gt && Rt.boundingBoxSize) {
-          const tt = Rt;
-          ht.updateVector3("vReflectionPosition", tt.boundingBoxPosition), ht.updateVector3("vReflectionSize", tt.boundingBoxSize)
+    function hN(NN, nN, eN, tN) {
+      let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        HN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        FN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        fN = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        rN = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+        dN = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 0;
+      if (NN.texturesEnabled && ON && KN.d.ReflectionTextureEnabled) {
+        if (eN.OtN("reflectionMatrix", ON.getReflectionTextureMatrix()), eN.updateFloat2("vReflectionInfos", ON.level * NN.iblIntensity, dN), HN && ON.boundingBoxSize) {
+          const NN = ON;
+          eN.updateVector3("vReflectionPosition", NN.boundingBoxPosition), eN.updateVector3("vReflectionSize", NN.boundingBoxSize)
         }
-        if (At) {
-          const tt = Rt.getSize().width;
-          ht.updateFloat2("vReflectionFilteringInfo", tt, Math.log2(tt))
+        if (VN) {
+          const NN = ON.getSize().width;
+          eN.updateFloat2("vReflectionFilteringInfo", NN, Math.log2(NN))
         }
-        if (kt && !pt.USEIRRADIANCEMAP) {
-          const tt = Rt.sphericalPolynomial;
-          if (pt.USESPHERICALFROMREFLECTIONMAP && tt)
-            if (pt.SPHERICAL_HARMONICS) {
-              const pt = tt.preScaledHarmonics;
-              ht.updateVector3("vSphericalL00", pt.l00), ht.updateVector3("vSphericalL1_1", pt.l1_1), ht.updateVector3("vSphericalL10", pt.l10), ht.updateVector3("vSphericalL11", pt.l11), ht.updateVector3("vSphericalL2_2", pt.l2_2), ht.updateVector3("vSphericalL2_1", pt.l2_1), ht.updateVector3("vSphericalL20", pt.l20), ht.updateVector3("vSphericalL21", pt.l21), ht.updateVector3("vSphericalL22", pt.l22)
-            } else ht.updateFloat3("vSphericalX", tt.x.x, tt.x.y, tt.x.z), ht.updateFloat3("vSphericalY", tt.y.x, tt.y.y, tt.y.z), ht.updateFloat3("vSphericalZ", tt.z.x, tt.z.y, tt.z.z), ht.updateFloat3("vSphericalXX_ZZ", tt.xx.x - tt.zz.x, tt.xx.y - tt.zz.y, tt.xx.z - tt.zz.z), ht.updateFloat3("vSphericalYY_ZZ", tt.yy.x - tt.zz.x, tt.yy.y - tt.zz.y, tt.yy.z - tt.zz.z), ht.updateFloat3("vSphericalZZ", tt.zz.x, tt.zz.y, tt.zz.z), ht.updateFloat3("vSphericalXY", tt.xy.x, tt.xy.y, tt.xy.z), ht.updateFloat3("vSphericalYZ", tt.yz.x, tt.yz.y, tt.yz.z), ht.updateFloat3("vSphericalZX", tt.zx.x, tt.zx.y, tt.zx.z)
-        } else et && pt.USEIRRADIANCEMAP && pt.USE_IRRADIANCE_DOMINANT_DIRECTION && Rt.irradianceTexture && ht.updateVector3("vReflectionDominantDirection", Rt.irradianceTexture._dominantDirection);
-        bt && ht.updateFloat3("vReflectionMicrosurfaceInfos", Rt.getSize().width, Rt.lodGenerationScale, Rt.lodGenerationOffset)
+        if (fN && !nN.USEIRRADIANCEMAP) {
+          const NN = ON.sphericalPolynomial;
+          if (nN.USESPHERICALFROMREFLECTIONMAP && NN)
+            if (nN.SPHERICAL_HARMONICS) {
+              const nN = NN.preScaledHarmonics;
+              eN.updateVector3("vSphericalL00", nN.l00), eN.updateVector3("vSphericalL1_1", nN.l1_1), eN.updateVector3("vSphericalL10", nN.l10), eN.updateVector3("vSphericalL11", nN.l11), eN.updateVector3("vSphericalL2_2", nN.l2_2), eN.updateVector3("vSphericalL2_1", nN.l2_1), eN.updateVector3("vSphericalL20", nN.l20), eN.updateVector3("vSphericalL21", nN.l21), eN.updateVector3("vSphericalL22", nN.l22)
+            } else eN.updateFloat3("vSphericalX", NN.x.x, NN.x.y, NN.x.z), eN.updateFloat3("vSphericalY", NN.y.x, NN.y.y, NN.y.z), eN.updateFloat3("vSphericalZ", NN.z.x, NN.z.y, NN.z.z), eN.updateFloat3("vSphericalXX_ZZ", NN.xx.x - NN.zz.x, NN.xx.y - NN.zz.y, NN.xx.z - NN.zz.z), eN.updateFloat3("vSphericalYY_ZZ", NN.yy.x - NN.zz.x, NN.yy.y - NN.zz.y, NN.yy.z - NN.zz.z), eN.updateFloat3("vSphericalZZ", NN.zz.x, NN.zz.y, NN.zz.z), eN.updateFloat3("vSphericalXY", NN.xy.x, NN.xy.y, NN.xy.z), eN.updateFloat3("vSphericalYZ", NN.yz.x, NN.yz.y, NN.yz.z), eN.updateFloat3("vSphericalZX", NN.zx.x, NN.zx.y, NN.zx.z)
+        } else FN && nN.USEIRRADIANCEMAP && nN.USE_IRRADIANCE_DOMINANT_DIRECTION && ON.irradianceTexture && eN.updateVector3("vReflectionDominantDirection", ON.irradianceTexture._dominantDirection);
+        uN && eN.updateFloat3("vReflectionMicrosurfaceInfos", ON.getSize().width, ON.lodGenerationScale, ON.lodGenerationOffset)
       }
-      mt && ht.updateColor3("vReflectionColor", Lt)
+      rN && eN.updateColor3("vReflectionColor", tN)
     }
 
-    function qt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-        Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (Lt && Ut.b.ReflectionTextureEnabled) {
-        pt.LODBASEDMICROSFURACE ? ht.setTexture("reflectionSampler", Lt) : (ht.setTexture("reflectionSampler", Lt._lodTextureMid || Lt), ht.setTexture("reflectionSamplerLow", Lt._lodTextureLow || Lt), ht.setTexture("reflectionSamplerHigh", Lt._lodTextureHigh || Lt)), pt.USEIRRADIANCEMAP && ht.setTexture("irradianceSampler", Lt.irradianceTexture);
-        const At = tt.iblCdfGenerator;
-        Rt && At && ht.setTexture("icdfSampler", At.getIcdfTexture())
+    function RN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+        ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (tN && KN.d.ReflectionTextureEnabled) {
+        nN.LODBASEDMICROSFURACE ? eN.setTexture("reflectionSampler", tN) : (eN.setTexture("reflectionSampler", tN._lodTextureMid || tN), eN.setTexture("reflectionSamplerLow", tN._lodTextureLow || tN), eN.setTexture("reflectionSamplerHigh", tN._lodTextureHigh || tN)), nN.USEIRRADIANCEMAP && eN.setTexture("irradianceSampler", tN.irradianceTexture);
+        const VN = NN.iblCdfGenerator;
+        ON && VN && eN.setTexture("icdfSampler", VN.getIcdfTexture())
       }
     }
 
-    function ot(tt, pt, ht) {
-      pt._needUVs = !0, pt[ht] = !0, tt.optimizeUVAllocation && tt.getTextureMatrix().isIdentityAs3x2() ? (pt[ht + "DIRECTUV"] = tt.coordinatesIndex + 1, pt["MAINUV" + (tt.coordinatesIndex + 1)] = !0) : pt[ht + "DIRECTUV"] = 0
+    function XN(NN, nN, eN) {
+      nN._needUVs = !0, nN[eN] = !0, NN.optimizeUVAllocation && NN.getTextureMatrix().isIdentityAs3x2() ? (nN[eN + "DIRECTUV"] = NN.coordinatesIndex + 1, nN["MAINUV" + (NN.coordinatesIndex + 1)] = !0) : nN[eN + "DIRECTUV"] = 0
     }
 
-    function It(tt, pt, ht) {
-      const Lt = tt.getTextureMatrix();
-      pt.kLt(ht + "Matrix", Lt)
+    function YN(NN, nN, eN) {
+      const tN = NN.getTextureMatrix();
+      nN.OtN(eN + "Matrix", tN)
     }
 
-    function Qt(tt, pt, ht) {
-      ht.BAKED_VERTEX_ANIMATION_TEXTURE && ht.INSTANCES && tt.push("bakedVertexAnimationSettingsInstanced")
+    function gN(NN, nN, eN) {
+      eN.BAKED_VERTEX_ANIMATION_TEXTURE && eN.INSTANCES && NN.push("bakedVertexAnimationSettingsInstanced")
     }
 
-    function Yt(tt, pt, ht) {
-      var Lt;
-      if (pt && tt && (tt.computeBonesUsingShaders && pt._bonesComputationForcedToCPU && (tt.computeBonesUsingShaders = !1), tt.useBones && tt.computeBonesUsingShaders && tt.skeleton)) {
-        const Rt = tt.skeleton;
-        if (Rt.isUsingTextureForMatrices && pt.getUniformIndex("boneTextureInfo") > -1) {
-          const ht = Rt.getTransformMatrixTexture(tt);
-          pt.setTexture("boneSampler", ht), pt.setFloat2("boneTextureInfo", Rt._textureWidth, Rt._textureHeight)
+    function JN(NN, nN, eN) {
+      var tN;
+      if (nN && NN && (NN.computeBonesUsingShaders && nN._bonesComputationForcedToCPU && (NN.computeBonesUsingShaders = !1), NN.useBones && NN.computeBonesUsingShaders && NN.skeleton)) {
+        const ON = NN.skeleton;
+        if (ON.isUsingTextureForMatrices && nN.getUniformIndex("boneTextureInfo") > -1) {
+          const eN = ON.getTransformMatrixTexture(NN);
+          nN.setTexture("boneSampler", eN), nN.setFloat2("boneTextureInfo", ON._textureWidth, ON._textureHeight)
         } else {
-          const At = Rt.getTransformMatrices(tt);
-          At && (pt.setMatrices("mBones", At), ht && tt.bJ().prePassRenderer && tt.bJ().prePassRenderer.getIndex(2) && (ht.previousBones[tt.uniqueId] || (ht.previousBones[tt.uniqueId] = At.slice()), pt.setMatrices("mPreviousBones", ht.previousBones[tt.uniqueId]), Lt = At, ht.previousBones[tt.uniqueId].set(Lt)))
+          const VN = ON.getTransformMatrices(NN);
+          VN && (nN.setMatrices("mBones", VN), eN && NN.UW().prePassRenderer && NN.UW().prePassRenderer.getIndex(2) && (eN.previousBones[NN.uniqueId] || (eN.previousBones[NN.uniqueId] = VN.slice()), nN.setMatrices("mPreviousBones", eN.previousBones[NN.uniqueId]), tN = VN, eN.previousBones[NN.uniqueId].set(tN)))
         }
       }
     }
 
-    function Bt(tt, pt, ht, Lt, Rt) {
-      let At = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-      tt._bindLight(pt, ht, Lt, Rt, At)
+    function iN(NN, nN, eN, tN, ON) {
+      let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+      NN._bindLight(nN, eN, tN, ON, VN)
     }
-    const Dt = 4,
-      Mt = new WeakMap;
+    const wN = 4,
+      ZN = new WeakMap;
 
-    function Ct(tt, pt, ht, Lt) {
-      let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 4;
-      const At = Math.min(pt.lightSources.length, Rt);
-      for (let bt = 0; bt < At; bt++) {
-        Bt(pt.lightSources[bt], bt, tt, ht, "boolean" === typeof Lt ? Lt : Lt.SPECULARTERM, pt.receiveShadows)
+    function bN(NN, nN, eN, tN) {
+      let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 4;
+      const VN = Math.min(nN.lightSources.length, ON);
+      for (let uN = 0; uN < VN; uN++) {
+        iN(nN.lightSources[uN], uN, NN, eN, "boolean" === typeof tN ? tN : tN.SPECULARTERM, nN.receiveShadows)
       }
     }
 
-    function jt(tt, pt, ht, Lt) {
-      ht.NUM_BONE_INFLUENCERS > 0 && (Lt.addCPUSkinningFallback(0, pt), tt.push("matricesIndices"), tt.push("matricesWeights"), ht.NUM_BONE_INFLUENCERS > 4 && (tt.push("matricesIndicesExtra"), tt.push("matricesWeightsExtra")))
+    function GN(NN, nN, eN, tN) {
+      eN.NUM_BONE_INFLUENCERS > 0 && (tN.addCPUSkinningFallback(0, nN), NN.push("matricesIndices"), NN.push("matricesWeights"), eN.NUM_BONE_INFLUENCERS > 4 && (NN.push("matricesIndicesExtra"), NN.push("matricesWeightsExtra")))
     }
 
-    function lt(tt, pt) {
-      (pt.INSTANCES || pt.THIN_INSTANCES) && rt(tt, !!pt.PREPASS_VELOCITY), pt.INSTANCESCOLOR && tt.push("instanceColor")
+    function sN(NN, nN) {
+      (nN.INSTANCES || nN.THIN_INSTANCES) && BN(NN, !!nN.PREPASS_VELOCITY), nN.INSTANCESCOLOR && NN.push("instanceColor")
     }
 
-    function Xt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 4,
-        Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        Rt = 0;
-      for (let At = 0; At < ht && tt["LIGHT" + At]; At++) At > 0 && (Rt = Lt + At, pt.addFallback(Rt, "LIGHT" + At)), tt.SHADOWS || (tt["SHADOW" + At] && pt.addFallback(Lt, "SHADOW" + At), tt["SHADOWPCF" + At] && pt.addFallback(Lt, "SHADOWPCF" + At), tt["SHADOWPCSS" + At] && pt.addFallback(Lt, "SHADOWPCSS" + At), tt["SHADOWPOISSON" + At] && pt.addFallback(Lt, "SHADOWPOISSON" + At), tt["SHADOWESM" + At] && pt.addFallback(Lt, "SHADOWESM" + At), tt["SHADOWCLOSEESM" + At] && pt.addFallback(Lt, "SHADOWCLOSEESM" + At));
-      return Rt
+    function cN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 4,
+        tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        ON = 0;
+      for (let VN = 0; VN < eN && NN["LIGHT" + VN]; VN++) VN > 0 && (ON = tN + VN, nN.addFallback(ON, "LIGHT" + VN)), NN.SHADOWS || (NN["SHADOW" + VN] && nN.addFallback(tN, "SHADOW" + VN), NN["SHADOWPCF" + VN] && nN.addFallback(tN, "SHADOWPCF" + VN), NN["SHADOWPCSS" + VN] && nN.addFallback(tN, "SHADOWPCSS" + VN), NN["SHADOWPOISSON" + VN] && nN.addFallback(tN, "SHADOWPOISSON" + VN), NN["SHADOWESM" + VN] && nN.addFallback(tN, "SHADOWESM" + VN), NN["SHADOWCLOSEESM" + VN] && nN.addFallback(tN, "SHADOWCLOSEESM" + VN));
+      return ON
     }
 
-    function st(tt, pt, ht, Lt, Rt, At, bt) {
-      let Ut = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        Gt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        et = arguments.length > 9 ? arguments[9] : void 0,
-        kt = arguments.length > 10 ? arguments[10] : void 0;
-      if (bt._areMiscDirty) {
-        bt.LOGARITHMICDEPTH = ht, bt.POINTSIZE = Lt, bt.FOG = Rt && function(tt, pt) {
-          return pt.fogEnabled && tt.applyFog && 0 !== pt.fogMode
-        }(tt, pt), bt.NONUNIFORMSCALING = tt.nonUniformScaling, bt.ALPHATEST = At, bt.DECAL_AFTER_DETAIL = Ut, bt.USE_VERTEX_PULLING = Gt, bt.RIGHT_HANDED = pt.useRightHandedSystem;
-        const mt = Gt ? et?.geometry?.getIndexBuffer() : null,
-          Tt = !!et && et.isUnIndexed;
-        bt.VERTEX_PULLING_USE_INDEX_BUFFER = !!mt && !Tt, bt.VERTEX_PULLING_INDEX_BUFFER_32BITS = !(!mt || Tt) && mt.is32Bits, bt.VERTEXOUTPUT_INVARIANT = !!kt
+    function oN(NN, nN, eN, tN, ON, VN, uN) {
+      let KN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        HN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        FN = arguments.length > 9 ? arguments[9] : void 0,
+        fN = arguments.length > 10 ? arguments[10] : void 0;
+      if (uN._areMiscDirty) {
+        uN.LOGARITHMICDEPTH = eN, uN.POINTSIZE = tN, uN.FOG = ON && function(NN, nN) {
+          return nN.fogEnabled && NN.applyFog && 0 !== nN.fogMode
+        }(NN, nN), uN.NONUNIFORMSCALING = NN.nonUniformScaling, uN.ALPHATEST = VN, uN.DECAL_AFTER_DETAIL = KN, uN.USE_VERTEX_PULLING = HN, uN.RIGHT_HANDED = nN.useRightHandedSystem;
+        const rN = HN ? FN?.geometry?.getIndexBuffer() : null,
+          dN = !!FN && FN.isUnIndexed;
+        uN.VERTEX_PULLING_USE_INDEX_BUFFER = !!rN && !dN, uN.VERTEX_PULLING_INDEX_BUFFER_32BITS = !(!rN || dN) && rN.is32Bits, uN.VERTEXOUTPUT_INVARIANT = !!fN
       }
     }
 
-    function dt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (!tt.lightsEnabled || Lt) return !0;
-      const Rt = pt.lightSources,
-        At = Math.min(Rt.length, ht);
-      for (let bt = 0; bt < At; bt++)
-        if (!Rt[bt].areLightTexturesReady()) return !1;
+    function yN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (!NN.lightsEnabled || tN) return !0;
+      const ON = nN.lightSources,
+        VN = Math.min(ON.length, eN);
+      for (let uN = 0; uN < VN; uN++)
+        if (!ON[uN].areLightTexturesReady()) return !1;
       return !0
     }
 
-    function Wt(tt, pt, ht, Rt) {
-      let At = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 4,
-        bt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      if (!ht._areLightsDirty) return ht._needNormals;
-      const Ut = At;
-      At = function(tt, pt) {
-        const ht = tt.Vr().getCaps().maxUniformBuffersPerShaderStage;
-        if (null == ht) return pt;
-        const Lt = Math.max(ht - Dt, 1);
-        return Math.min(pt, Lt)
-      }(tt, At);
-      let Gt = 0;
-      const et = {
-        needNormals: ht._needNormals,
+    function CN(NN, nN, eN, ON) {
+      let VN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 4,
+        uN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      if (!eN._areLightsDirty) return eN._needNormals;
+      const KN = VN;
+      VN = function(NN, nN) {
+        const eN = NN.zB().getCaps().maxUniformBuffersPerShaderStage;
+        if (null == eN) return nN;
+        const tN = Math.max(eN - wN, 1);
+        return Math.min(nN, tN)
+      }(NN, VN);
+      let HN = 0;
+      const FN = {
+        needNormals: eN._needNormals,
         needRebuild: !1,
         lightmapMode: !1,
         shadowEnabled: !1,
         specularEnabled: !1
       };
-      if (tt.lightsEnabled && !bt) {
-        pt.lightSources.length > At && At < Ut && function(tt, pt, ht, Rt) {
-          let At = Mt.get(tt);
-          At || (At = new Set, Mt.set(tt, At)), At.has(Rt) || (At.add(Rt), Lt.c.Warn(`maxSimultaneousLights is ${pt} but this engine supports at most ${ht} simultaneous lights. Each light declares its own uniform buffer in the vertex shader, so the ${Rt} lights affecting this mesh plus the scene, mesh, material and leftover buffers would need ${Rt+Dt} uniform buffers, over the device limit of ${tt.getCaps().maxUniformBuffersPerShaderStage} per shader stage. The light count has been clamped to ${ht}, so the extra lights will not contribute to the render. Set maxSimultaneousLights to ${ht} or less to silence this warning.`))
-        }(tt.Vr(), Ut, At, Math.min(pt.lightSources.length, Ut));
-        for (const Lt of pt.lightSources)
-          if (Pt(tt, pt, Lt, Gt, ht, Rt, et), Gt++, Gt === At) break
+      if (NN.lightsEnabled && !uN) {
+        nN.lightSources.length > VN && VN < KN && function(NN, nN, eN, ON) {
+          let VN = ZN.get(NN);
+          VN || (VN = new Set, ZN.set(NN, VN)), VN.has(ON) || (VN.add(ON), tN.c.Warn(`maxSimultaneousLights is ${nN} but this engine supports at most ${eN} simultaneous lights. Each light declares its own uniform buffer in the vertex shader, so the ${ON} lights affecting this mesh plus the scene, mesh, material and leftover buffers would need ${ON+wN} uniform buffers, over the device limit of ${NN.getCaps().maxUniformBuffersPerShaderStage} per shader stage. The light count has been clamped to ${eN}, so the extra lights will not contribute to the render. Set maxSimultaneousLights to ${eN} or less to silence this warning.`))
+        }(NN.zB(), KN, VN, Math.min(nN.lightSources.length, KN));
+        for (const tN of nN.lightSources)
+          if (DN(NN, nN, tN, HN, eN, ON, FN), HN++, HN === VN) break
       }
-      ht.SPECULARTERM = et.specularEnabled, ht.SHADOWS = et.shadowEnabled;
-      const kt = Math.max(At, ht.MAXLIGHTCOUNT || 0);
-      for (let Lt = Gt; Lt < kt; Lt++) void 0 !== ht["LIGHT" + Lt] && (ht["LIGHT" + Lt] = !1, ht["HEMILIGHT" + Lt] = !1, ht["POINTLIGHT" + Lt] = !1, ht["DIRLIGHT" + Lt] = !1, ht["SPOTLIGHT" + Lt] = !1, ht["AREALIGHT" + Lt] = !1, ht["CLUSTLIGHT" + Lt] = !1, ht["SHADOW" + Lt] = !1, ht["SHADOWCSM" + Lt] = !1, ht["SHADOWCSMDEBUG" + Lt] = !1, ht["SHADOWCSMNUM_CASCADES" + Lt] = !1, ht["SHADOWCSMUSESHADOWMAXZ" + Lt] = !1, ht["SHADOWCSMNOBLEND" + Lt] = !1, ht["SHADOWCSM_RIGHTHANDED" + Lt] = !1, ht["SHADOWPCF" + Lt] = !1, ht["SHADOWPCSS" + Lt] = !1, ht["SHADOWPOISSON" + Lt] = !1, ht["SHADOWESM" + Lt] = !1, ht["SHADOWCLOSEESM" + Lt] = !1, ht["SHADOWCUBE" + Lt] = !1, ht["SHADOWLOWQUALITY" + Lt] = !1, ht["SHADOWMEDIUMQUALITY" + Lt] = !1);
-      ht.LIGHTCOUNT = Gt, ht.MAXLIGHTCOUNT = At;
-      const mt = tt.Vr().getCaps();
-      return void 0 === ht.SHADOWFLOAT && (et.needRebuild = !0), ht.SHADOWFLOAT = et.shadowEnabled && (mt.textureFloatRender && mt.textureFloatLinearFiltering || mt.textureHalfFloatRender && mt.textureHalfFloatLinearFiltering), ht.LIGHTMAPEXCLUDED = et.lightmapMode, et.needRebuild && ht.rebuild(), et.needNormals
+      eN.SPECULARTERM = FN.specularEnabled, eN.SHADOWS = FN.shadowEnabled;
+      const fN = Math.max(VN, eN.MAXLIGHTCOUNT || 0);
+      for (let tN = HN; tN < fN; tN++) void 0 !== eN["LIGHT" + tN] && (eN["LIGHT" + tN] = !1, eN["HEMILIGHT" + tN] = !1, eN["POINTLIGHT" + tN] = !1, eN["DIRLIGHT" + tN] = !1, eN["SPOTLIGHT" + tN] = !1, eN["AREALIGHT" + tN] = !1, eN["CLUSTLIGHT" + tN] = !1, eN["SHADOW" + tN] = !1, eN["SHADOWCSM" + tN] = !1, eN["SHADOWCSMDEBUG" + tN] = !1, eN["SHADOWCSMNUM_CASCADES" + tN] = !1, eN["SHADOWCSMUSESHADOWMAXZ" + tN] = !1, eN["SHADOWCSMNOBLEND" + tN] = !1, eN["SHADOWCSM_RIGHTHANDED" + tN] = !1, eN["SHADOWPCF" + tN] = !1, eN["SHADOWPCSS" + tN] = !1, eN["SHADOWPOISSON" + tN] = !1, eN["SHADOWESM" + tN] = !1, eN["SHADOWCLOSEESM" + tN] = !1, eN["SHADOWCUBE" + tN] = !1, eN["SHADOWLOWQUALITY" + tN] = !1, eN["SHADOWMEDIUMQUALITY" + tN] = !1);
+      eN.LIGHTCOUNT = HN, eN.MAXLIGHTCOUNT = VN;
+      const rN = NN.zB().getCaps();
+      return void 0 === eN.SHADOWFLOAT && (FN.needRebuild = !0), eN.SHADOWFLOAT = FN.shadowEnabled && (rN.textureFloatRender && rN.textureFloatLinearFiltering || rN.textureHalfFloatRender && rN.textureHalfFloatLinearFiltering), eN.LIGHTMAPEXCLUDED = FN.lightmapMode, FN.needRebuild && eN.rebuild(), FN.needNormals
     }
 
-    function ut(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 8,
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      if (pt && Ut.b.ReflectionTextureEnabled) {
-        if (!pt.isReadyOrNotBlocking()) return !1;
-        ht._needNormals = !0, ht.REFLECTION = !0, ht.GAMMAREFLECTION = pt.gammaSpace, ht.RGBDREFLECTION = pt.isRGBD, ht.LODINREFLECTIONALPHA = pt.lodLevelInAlpha, ht.LINEARSPECULARREFLECTION = pt.linearSpecularLOD, ht.USEIRRADIANCEMAP = !1, ht.LODBASEDMICROSFURACE = tt.Vr().getCaps().textureLOD;
-        const bt = tt.Vr();
-        switch (Lt && Rt > 0 ? (ht.NUM_SAMPLES = "" + Rt, bt._features.needTypeSuffixInShaderConstants && (ht.NUM_SAMPLES = ht.NUM_SAMPLES + "u"), ht.REALTIME_FILTERING = !0, tt.iblCdfGenerator && (ht.IBL_CDF_FILTERING = !0)) : ht.REALTIME_FILTERING = !1, ht.INVERTCUBICMAP = 6 === pt.coordinatesMode, ht.REFLECTIONMAP_3D = pt.isCube, ht.REFLECTIONMAP_OPPOSITEZ = ht.REFLECTIONMAP_3D && tt.useRightHandedSystem ? !pt.invertZ : pt.invertZ, ht.REFLECTIONMAP_CUBIC = !1, ht.REFLECTIONMAP_EXPLICIT = !1, ht.REFLECTIONMAP_PLANAR = !1, ht.REFLECTIONMAP_PROJECTION = !1, ht.REFLECTIONMAP_SKYBOX = !1, ht.REFLECTIONMAP_SPHERICAL = !1, ht.REFLECTIONMAP_EQUIRECTANGULAR = !1, ht.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, ht.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, pt.coordinatesMode) {
+    function MN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+        ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 8,
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      if (nN && KN.d.ReflectionTextureEnabled) {
+        if (!nN.isReadyOrNotBlocking()) return !1;
+        eN._needNormals = !0, eN.REFLECTION = !0, eN.GAMMAREFLECTION = nN.gammaSpace, eN.RGBDREFLECTION = nN.isRGBD, eN.LODINREFLECTIONALPHA = nN.lodLevelInAlpha, eN.LINEARSPECULARREFLECTION = nN.linearSpecularLOD, eN.USEIRRADIANCEMAP = !1, eN.LODBASEDMICROSFURACE = NN.zB().getCaps().textureLOD;
+        const uN = NN.zB();
+        switch (tN && ON > 0 ? (eN.NUM_SAMPLES = "" + ON, uN._features.needTypeSuffixInShaderConstants && (eN.NUM_SAMPLES = eN.NUM_SAMPLES + "u"), eN.REALTIME_FILTERING = !0, NN.iblCdfGenerator && (eN.IBL_CDF_FILTERING = !0)) : eN.REALTIME_FILTERING = !1, eN.INVERTCUBICMAP = 6 === nN.coordinatesMode, eN.REFLECTIONMAP_3D = nN.isCube, eN.REFLECTIONMAP_OPPOSITEZ = eN.REFLECTIONMAP_3D && NN.useRightHandedSystem ? !nN.invertZ : nN.invertZ, eN.REFLECTIONMAP_CUBIC = !1, eN.REFLECTIONMAP_EXPLICIT = !1, eN.REFLECTIONMAP_PLANAR = !1, eN.REFLECTIONMAP_PROJECTION = !1, eN.REFLECTIONMAP_SKYBOX = !1, eN.REFLECTIONMAP_SPHERICAL = !1, eN.REFLECTIONMAP_EQUIRECTANGULAR = !1, eN.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, eN.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, nN.coordinatesMode) {
           case 0:
-            ht.REFLECTIONMAP_EXPLICIT = !0;
+            eN.REFLECTIONMAP_EXPLICIT = !0;
             break;
           case 2:
-            ht.REFLECTIONMAP_PLANAR = !0;
+            eN.REFLECTIONMAP_PLANAR = !0;
             break;
           case 4:
-            ht.REFLECTIONMAP_PROJECTION = !0;
+            eN.REFLECTIONMAP_PROJECTION = !0;
             break;
           case 5:
-            ht.REFLECTIONMAP_SKYBOX = !0;
+            eN.REFLECTIONMAP_SKYBOX = !0;
             break;
           case 1:
-            ht.REFLECTIONMAP_SPHERICAL = !0;
+            eN.REFLECTIONMAP_SPHERICAL = !0;
             break;
           case 7:
-            ht.REFLECTIONMAP_EQUIRECTANGULAR = !0;
+            eN.REFLECTIONMAP_EQUIRECTANGULAR = !0;
             break;
           case 8:
-            ht.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !0;
+            eN.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !0;
             break;
           case 9:
-            ht.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !0;
+            eN.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !0;
             break;
           default:
-            ht.REFLECTIONMAP_CUBIC = !0, ht.USE_LOCAL_REFLECTIONMAP_CUBIC = !!pt.boundingBoxSize
+            eN.REFLECTIONMAP_CUBIC = !0, eN.USE_LOCAL_REFLECTIONMAP_CUBIC = !!nN.boundingBoxSize
         }
-        5 !== pt.coordinatesMode && (pt.irradianceTexture ? (ht.USEIRRADIANCEMAP = !0, ht.USESPHERICALFROMREFLECTIONMAP = !1, ht.USESPHERICALINVERTEX = !1, pt.irradianceTexture._dominantDirection ? ht.USE_IRRADIANCE_DOMINANT_DIRECTION = !0 : ht.USE_IRRADIANCE_DOMINANT_DIRECTION = !1) : pt.isCube && (ht.USESPHERICALFROMREFLECTIONMAP = !0, ht.USEIRRADIANCEMAP = !1, ht.USE_IRRADIANCE_DOMINANT_DIRECTION = !1, ht.USESPHERICALINVERTEX = At))
-      } else ht.REFLECTION = !1, ht.REFLECTIONMAP_3D = !1, ht.REFLECTIONMAP_SPHERICAL = !1, ht.REFLECTIONMAP_PLANAR = !1, ht.REFLECTIONMAP_CUBIC = !1, ht.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, ht.REFLECTIONMAP_PROJECTION = !1, ht.REFLECTIONMAP_SKYBOX = !1, ht.REFLECTIONMAP_EXPLICIT = !1, ht.REFLECTIONMAP_EQUIRECTANGULAR = !1, ht.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, ht.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, ht.INVERTCUBICMAP = !1, ht.USESPHERICALFROMREFLECTIONMAP = !1, ht.USEIRRADIANCEMAP = !1, ht.USE_IRRADIANCE_DOMINANT_DIRECTION = !1, ht.USESPHERICALINVERTEX = !1, ht.REFLECTIONMAP_OPPOSITEZ = !1, ht.LODINREFLECTIONALPHA = !1, ht.GAMMAREFLECTION = !1, ht.RGBDREFLECTION = !1, ht.LINEARSPECULARREFLECTION = !1;
+        5 !== nN.coordinatesMode && (nN.irradianceTexture ? (eN.USEIRRADIANCEMAP = !0, eN.USESPHERICALFROMREFLECTIONMAP = !1, eN.USESPHERICALINVERTEX = !1, nN.irradianceTexture._dominantDirection ? eN.USE_IRRADIANCE_DOMINANT_DIRECTION = !0 : eN.USE_IRRADIANCE_DOMINANT_DIRECTION = !1) : nN.isCube && (eN.USESPHERICALFROMREFLECTIONMAP = !0, eN.USEIRRADIANCEMAP = !1, eN.USE_IRRADIANCE_DOMINANT_DIRECTION = !1, eN.USESPHERICALINVERTEX = VN))
+      } else eN.REFLECTION = !1, eN.REFLECTIONMAP_3D = !1, eN.REFLECTIONMAP_SPHERICAL = !1, eN.REFLECTIONMAP_PLANAR = !1, eN.REFLECTIONMAP_CUBIC = !1, eN.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, eN.REFLECTIONMAP_PROJECTION = !1, eN.REFLECTIONMAP_SKYBOX = !1, eN.REFLECTIONMAP_EXPLICIT = !1, eN.REFLECTIONMAP_EQUIRECTANGULAR = !1, eN.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, eN.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, eN.INVERTCUBICMAP = !1, eN.USESPHERICALFROMREFLECTIONMAP = !1, eN.USEIRRADIANCEMAP = !1, eN.USE_IRRADIANCE_DOMINANT_DIRECTION = !1, eN.USESPHERICALINVERTEX = !1, eN.REFLECTIONMAP_OPPOSITEZ = !1, eN.LODINREFLECTIONALPHA = !1, eN.GAMMAREFLECTION = !1, eN.RGBDREFLECTION = !1, eN.LINEARSPECULARREFLECTION = !1;
       return !0
     }
 
-    function Pt(tt, pt, ht, Lt, Rt, bt, Ut) {
-      switch (Ut.needNormals = !0, void 0 === Rt["LIGHT" + Lt] && (Ut.needRebuild = !0), Rt["LIGHT" + Lt] = !0, Rt["SPOTLIGHT" + Lt] = !1, Rt["HEMILIGHT" + Lt] = !1, Rt["POINTLIGHT" + Lt] = !1, Rt["DIRLIGHT" + Lt] = !1, Rt["AREALIGHT" + Lt] = !1, Rt["CLUSTLIGHT" + Lt] = !1, ht.prepareLightSpecificDefines(Rt, Lt), Rt["LIGHT_FALLOFF_PHYSICAL" + Lt] = !1, Rt["LIGHT_FALLOFF_GLTF" + Lt] = !1, Rt["LIGHT_FALLOFF_STANDARD" + Lt] = !1, ht.falloffType) {
-        case At.b.FALLOFF_GLTF:
-          Rt["LIGHT_FALLOFF_GLTF" + Lt] = !0;
+    function DN(NN, nN, eN, tN, ON, uN, KN) {
+      switch (KN.needNormals = !0, void 0 === ON["LIGHT" + tN] && (KN.needRebuild = !0), ON["LIGHT" + tN] = !0, ON["SPOTLIGHT" + tN] = !1, ON["HEMILIGHT" + tN] = !1, ON["POINTLIGHT" + tN] = !1, ON["DIRLIGHT" + tN] = !1, ON["AREALIGHT" + tN] = !1, ON["CLUSTLIGHT" + tN] = !1, eN.prepareLightSpecificDefines(ON, tN), ON["LIGHT_FALLOFF_PHYSICAL" + tN] = !1, ON["LIGHT_FALLOFF_GLTF" + tN] = !1, ON["LIGHT_FALLOFF_STANDARD" + tN] = !1, eN.falloffType) {
+        case VN.c.FALLOFF_GLTF:
+          ON["LIGHT_FALLOFF_GLTF" + tN] = !0;
           break;
-        case At.b.FALLOFF_PHYSICAL:
-          Rt["LIGHT_FALLOFF_PHYSICAL" + Lt] = !0;
+        case VN.c.FALLOFF_PHYSICAL:
+          ON["LIGHT_FALLOFF_PHYSICAL" + tN] = !0;
           break;
-        case At.b.FALLOFF_STANDARD:
-          Rt["LIGHT_FALLOFF_STANDARD" + Lt] = !0
+        case VN.c.FALLOFF_STANDARD:
+          ON["LIGHT_FALLOFF_STANDARD" + tN] = !0
       }
-      if (bt && !ht.specular.equalsFloats(0, 0, 0) && (Ut.specularEnabled = !0), Rt["SHADOW" + Lt] = !1, Rt["SHADOWCSM" + Lt] = !1, Rt["SHADOWCSMDEBUG" + Lt] = !1, Rt["SHADOWCSMNUM_CASCADES" + Lt] = !1, Rt["SHADOWCSMUSESHADOWMAXZ" + Lt] = !1, Rt["SHADOWCSMNOBLEND" + Lt] = !1, Rt["SHADOWCSM_RIGHTHANDED" + Lt] = !1, Rt["SHADOWPCF" + Lt] = !1, Rt["SHADOWPCSS" + Lt] = !1, Rt["SHADOWPOISSON" + Lt] = !1, Rt["SHADOWESM" + Lt] = !1, Rt["SHADOWCLOSEESM" + Lt] = !1, Rt["SHADOWCUBE" + Lt] = !1, Rt["SHADOWLOWQUALITY" + Lt] = !1, Rt["SHADOWMEDIUMQUALITY" + Lt] = !1, pt && pt.receiveShadows && tt.shadowsEnabled && ht.shadowEnabled) {
-        const pt = ht.getShadowGenerator(tt.activeCamera) ?? ht.getShadowGenerator();
-        if (pt) {
-          const tt = pt.getShadowMap();
-          tt && tt.renderList && tt.renderList.length > 0 && (Ut.shadowEnabled = !0, pt.prepareDefines(Rt, Lt))
+      if (uN && !eN.specular.equalsFloats(0, 0, 0) && (KN.specularEnabled = !0), ON["SHADOW" + tN] = !1, ON["SHADOWCSM" + tN] = !1, ON["SHADOWCSMDEBUG" + tN] = !1, ON["SHADOWCSMNUM_CASCADES" + tN] = !1, ON["SHADOWCSMUSESHADOWMAXZ" + tN] = !1, ON["SHADOWCSMNOBLEND" + tN] = !1, ON["SHADOWCSM_RIGHTHANDED" + tN] = !1, ON["SHADOWPCF" + tN] = !1, ON["SHADOWPCSS" + tN] = !1, ON["SHADOWPOISSON" + tN] = !1, ON["SHADOWESM" + tN] = !1, ON["SHADOWCLOSEESM" + tN] = !1, ON["SHADOWCUBE" + tN] = !1, ON["SHADOWLOWQUALITY" + tN] = !1, ON["SHADOWMEDIUMQUALITY" + tN] = !1, nN && nN.receiveShadows && NN.shadowsEnabled && eN.shadowEnabled) {
+        const nN = eN.getShadowGenerator(NN.activeCamera) ?? eN.getShadowGenerator();
+        if (nN) {
+          const NN = nN.getShadowMap();
+          NN && NN.renderList && NN.renderList.length > 0 && (KN.shadowEnabled = !0, nN.prepareDefines(ON, tN))
         }
       }
-      ht.lightmapMode != At.b.LIGHTMAP_DEFAULT ? (Ut.lightmapMode = !0, Rt["LIGHTMAPEXCLUDED" + Lt] = !0, Rt["LIGHTMAPNOSPECULAR" + Lt] = ht.lightmapMode == At.b.LIGHTMAP_SHADOWSONLY) : (Rt["LIGHTMAPEXCLUDED" + Lt] = !1, Rt["LIGHTMAPNOSPECULAR" + Lt] = !1)
+      eN.lightmapMode != VN.c.LIGHTMAP_DEFAULT ? (KN.lightmapMode = !0, ON["LIGHTMAPEXCLUDED" + tN] = !0, ON["LIGHTMAPNOSPECULAR" + tN] = eN.lightmapMode == VN.c.LIGHTMAP_SHADOWSONLY) : (ON["LIGHTMAPEXCLUDED" + tN] = !1, ON["LIGHTMAPNOSPECULAR" + tN] = !1)
     }
 
-    function gt(tt, pt, ht, Lt, Rt) {
-      let At = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-        Ut = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        Gt = function(tt, pt) {
-          let ht = !1;
-          if (tt.activeCamera) {
-            const Lt = pt.CAMERA_ORTHOGRAPHIC ? 1 : 0,
-              Rt = pt.CAMERA_PERSPECTIVE ? 1 : 0,
-              At = 1 === tt.activeCamera.mode ? 1 : 0,
-              bt = 0 === tt.activeCamera.mode ? 1 : 0;
-            (Lt ^ At || Rt ^ bt) && (pt.CAMERA_ORTHOGRAPHIC = 1 === At, pt.CAMERA_PERSPECTIVE = 1 === bt, ht = !0)
+    function pN(NN, nN, eN, tN, ON) {
+      let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+        KN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        HN = function(NN, nN) {
+          let eN = !1;
+          if (NN.activeCamera) {
+            const tN = nN.CAMERA_ORTHOGRAPHIC ? 1 : 0,
+              ON = nN.CAMERA_PERSPECTIVE ? 1 : 0,
+              VN = 1 === NN.activeCamera.mode ? 1 : 0,
+              uN = 0 === NN.activeCamera.mode ? 1 : 0;
+            (tN ^ VN || ON ^ uN) && (nN.CAMERA_ORTHOGRAPHIC = 1 === VN, nN.CAMERA_PERSPECTIVE = 1 === uN, eN = !0)
           }
-          return ht
-        }(tt, Lt);
-      !1 !== At && (Gt = (0, bt.m)(ht, tt, Lt)), Lt.DEPTHPREPASS !== !pt.getColorWrite() && (Lt.DEPTHPREPASS = !Lt.DEPTHPREPASS, Gt = !0), Lt.INSTANCES !== Rt && (Lt.INSTANCES = Rt, Gt = !0), Lt.THIN_INSTANCES !== Ut && (Lt.THIN_INSTANCES = Ut, Gt = !0), Gt && Lt.markAsUnprocessed()
+          return eN
+        }(NN, tN);
+      !1 !== VN && (HN = (0, uN.e)(eN, NN, tN)), tN.DEPTHPREPASS !== !nN.getColorWrite() && (tN.DEPTHPREPASS = !tN.DEPTHPREPASS, HN = !0), tN.INSTANCES !== ON && (tN.INSTANCES = ON, HN = !0), tN.THIN_INSTANCES !== KN && (tN.THIN_INSTANCES = KN, HN = !0), HN && tN.markAsUnprocessed()
     }
-    const Ft = 40,
-      nt = 64,
-      vt = new WeakMap,
-      Zt = new WeakSet;
+    const vN = 40,
+      IN = 64,
+      SN = new WeakMap,
+      kN = new WeakSet;
 
-    function yt(tt, pt, ht, Rt) {
-      let At = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        bt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-        Ut = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      if (!pt._areAttributesDirty && pt._needNormals === pt._normals && pt._needUVs === pt._uvs) return !1;
-      pt._normals = pt._needNormals, pt._uvs = pt._needUVs, pt.NORMAL = pt._needNormals && tt.isVerticesDataPresent("normal"), pt._needNormals && tt.isVerticesDataPresent("tangent") && (pt.TANGENT = !0);
-      for (let Lt = 1; Lt <= 6; ++Lt) pt["UV" + Lt] = !!pt._needUVs && tt.isVerticesDataPresent(`uv${1===Lt?"":Lt}`);
-      if (ht) {
-        const ht = tt.useVertexColors && tt.isVerticesDataPresent("color");
-        pt.VERTEXCOLOR = ht, pt.VERTEXALPHA = tt.hasVertexAlpha && ht && bt
+    function UN(NN, nN, eN, ON) {
+      let VN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        uN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+        KN = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      if (!nN._areAttributesDirty && nN._needNormals === nN._normals && nN._needUVs === nN._uvs) return !1;
+      nN._normals = nN._needNormals, nN._uvs = nN._needUVs, nN.NORMAL = nN._needNormals && NN.isVerticesDataPresent("normal"), nN._needNormals && NN.isVerticesDataPresent("tangent") && (nN.TANGENT = !0);
+      for (let tN = 1; tN <= 6; ++tN) nN["UV" + tN] = !!nN._needUVs && NN.isVerticesDataPresent(`uv${1===tN?"":tN}`);
+      if (eN) {
+        const eN = NN.useVertexColors && NN.isVerticesDataPresent("color");
+        nN.VERTEXCOLOR = eN, nN.VERTEXALPHA = NN.hasVertexAlpha && eN && uN
       }
-      return tt.isVerticesDataPresent("instanceColor") && (tt.Vkt || tt.hasThinInstances) && (pt.INSTANCESCOLOR = !0), Rt && function(tt, pt) {
-        if (tt.useBones && tt.computeBonesUsingShaders && tt.skeleton) {
-          pt.NUM_BONE_INFLUENCERS = tt.numBoneInfluencers;
-          const ht = void 0 !== pt.BONETEXTURE;
-          if (tt.skeleton.isUsingTextureForMatrices && ht) pt.BONETEXTURE = !0;
+      return NN.isVerticesDataPresent("instanceColor") && (NN.dfN || NN.hasThinInstances) && (nN.INSTANCESCOLOR = !0), ON && function(NN, nN) {
+        if (NN.useBones && NN.computeBonesUsingShaders && NN.skeleton) {
+          nN.NUM_BONE_INFLUENCERS = NN.numBoneInfluencers;
+          const eN = void 0 !== nN.BONETEXTURE;
+          if (NN.skeleton.isUsingTextureForMatrices && eN) nN.BONETEXTURE = !0;
           else {
-            pt.BonesPerMesh = tt.skeleton.bones.length + 1, pt.BONETEXTURE = !ht && void 0;
-            const Rt = tt.bJ(),
-              At = Rt.prePassRenderer;
-            if (At && At.enabled) {
-              const ht = -1 === At.excludedSkinnedMesh.indexOf(tt);
-              pt.BONES_VELOCITY_ENABLED = ht
+            nN.BonesPerMesh = NN.skeleton.bones.length + 1, nN.BONETEXTURE = !eN && void 0;
+            const ON = NN.UW(),
+              VN = ON.prePassRenderer;
+            if (VN && VN.enabled) {
+              const eN = -1 === VN.excludedSkinnedMesh.indexOf(NN);
+              nN.BONES_VELOCITY_ENABLED = eN
             }
-            const bt = !0 === pt.MULTIVIEW,
-              Ut = 2 * pt.BonesPerMesh + (bt ? 1 : 0);
-            if (vt.get(tt.skeleton) !== Ut) {
-              vt.set(tt.skeleton, Ut);
-              const ht = Rt.Vr().getCaps().maxVertexUniformVectors;
-              if (ht && !Zt.has(tt.skeleton)) {
-                const Rt = 4 * pt.BonesPerMesh,
-                  At = bt ? nt : Ft,
-                  Ut = Math.max(ht - At, 0);
-                (Rt > Ut || bt && 3 * Rt > ht) && (Zt.add(tt.skeleton), Lt.c.Warn(`Skeleton "${tt.skeleton.name}": ${tt.skeleton.bones.length} bones stored as vertex uniforms use ${Rt} of ~${Ut} usable uniform vectors${bt?" (multiview)":""} on a device reporting ${ht}. This can exceed the GPU vertex-uniform limit and make the mesh silently fail to render. Set skeleton.useTextureToStoreBoneMatrices = true to store bone matrices in a texture.`))
+            const uN = !0 === nN.MULTIVIEW,
+              KN = 2 * nN.BonesPerMesh + (uN ? 1 : 0);
+            if (SN.get(NN.skeleton) !== KN) {
+              SN.set(NN.skeleton, KN);
+              const eN = ON.zB().getCaps().maxVertexUniformVectors;
+              if (eN && !kN.has(NN.skeleton)) {
+                const ON = 4 * nN.BonesPerMesh,
+                  VN = uN ? IN : vN,
+                  KN = Math.max(eN - VN, 0);
+                (ON > KN || uN && 3 * ON > eN) && (kN.add(NN.skeleton), tN.c.Warn(`Skeleton "${NN.skeleton.name}": ${NN.skeleton.bones.length} bones stored as vertex uniforms use ${ON} of ~${KN} usable uniform vectors${uN?" (multiview)":""} on a device reporting ${eN}. This can exceed the GPU vertex-uniform limit and make the mesh silently fail to render. Set skeleton.useTextureToStoreBoneMatrices = true to store bone matrices in a texture.`))
               }
             }
           }
-        } else pt.NUM_BONE_INFLUENCERS = 0, pt.BonesPerMesh = 0, void 0 !== pt.BONETEXTURE && (pt.BONETEXTURE = !1)
-      }(tt, pt), At && function(tt, pt) {
-        const ht = tt.morphTargetManager;
-        ht ? (pt.MORPHTARGETS_UV = ht.supportsUVs && pt.UV1, pt.MORPHTARGETS_UV2 = ht.supportsUV2s && pt.UV2, pt.MORPHTARGETS_TANGENT = ht.supportsTangents && pt.TANGENT, pt.MORPHTARGETS_NORMAL = ht.supportsNormals && pt.NORMAL, pt.MORPHTARGETS_POSITION = ht.supportsPositions, pt.MORPHTARGETS_COLOR = ht.supportsColors, pt.MORPHTARGETTEXTURE_HASUVS = ht.hasUVs, pt.MORPHTARGETTEXTURE_HASUV2S = ht.hasUV2s, pt.MORPHTARGETTEXTURE_HASTANGENTS = ht.hasTangents, pt.MORPHTARGETTEXTURE_HASNORMALS = ht.hasNormals, pt.MORPHTARGETTEXTURE_HASPOSITIONS = ht.hasPositions, pt.MORPHTARGETTEXTURE_HASCOLORS = ht.hasColors, pt.NUM_MORPH_INFLUENCERS = ht.numMaxInfluencers || ht.numInfluencers, pt.MORPHTARGETS = pt.NUM_MORPH_INFLUENCERS > 0, pt.MORPHTARGETS_TEXTURE = ht.isUsingTextureForTargets) : (pt.MORPHTARGETS_UV = !1, pt.MORPHTARGETS_UV2 = !1, pt.MORPHTARGETS_TANGENT = !1, pt.MORPHTARGETS_NORMAL = !1, pt.MORPHTARGETS_POSITION = !1, pt.MORPHTARGETS_COLOR = !1, pt.MORPHTARGETTEXTURE_HASUVS = !1, pt.MORPHTARGETTEXTURE_HASUV2S = !1, pt.MORPHTARGETTEXTURE_HASTANGENTS = !1, pt.MORPHTARGETTEXTURE_HASNORMALS = !1, pt.MORPHTARGETTEXTURE_HASPOSITIONS = !1, pt.MORPHTARGETTEXTURE_HAS_COLORS = !1, pt.MORPHTARGETS = !1, pt.NUM_MORPH_INFLUENCERS = 0)
-      }(tt, pt), Ut && function(tt, pt) {
-        const ht = tt.bakedVertexAnimationManager;
-        pt.BAKED_VERTEX_ANIMATION_TEXTURE = !(!ht || !ht.isEnabled)
-      }(tt, pt), !0
+        } else nN.NUM_BONE_INFLUENCERS = 0, nN.BonesPerMesh = 0, void 0 !== nN.BONETEXTURE && (nN.BONETEXTURE = !1)
+      }(NN, nN), VN && function(NN, nN) {
+        const eN = NN.morphTargetManager;
+        eN ? (nN.MORPHTARGETS_UV = eN.supportsUVs && nN.UV1, nN.MORPHTARGETS_UV2 = eN.supportsUV2s && nN.UV2, nN.MORPHTARGETS_TANGENT = eN.supportsTangents && nN.TANGENT, nN.MORPHTARGETS_NORMAL = eN.supportsNormals && nN.NORMAL, nN.MORPHTARGETS_POSITION = eN.supportsPositions, nN.MORPHTARGETS_COLOR = eN.supportsColors, nN.MORPHTARGETTEXTURE_HASUVS = eN.hasUVs, nN.MORPHTARGETTEXTURE_HASUV2S = eN.hasUV2s, nN.MORPHTARGETTEXTURE_HASTANGENTS = eN.hasTangents, nN.MORPHTARGETTEXTURE_HASNORMALS = eN.hasNormals, nN.MORPHTARGETTEXTURE_HASPOSITIONS = eN.hasPositions, nN.MORPHTARGETTEXTURE_HASCOLORS = eN.hasColors, nN.NUM_MORPH_INFLUENCERS = eN.numMaxInfluencers || eN.numInfluencers, nN.MORPHTARGETS = nN.NUM_MORPH_INFLUENCERS > 0, nN.MORPHTARGETS_TEXTURE = eN.isUsingTextureForTargets) : (nN.MORPHTARGETS_UV = !1, nN.MORPHTARGETS_UV2 = !1, nN.MORPHTARGETS_TANGENT = !1, nN.MORPHTARGETS_NORMAL = !1, nN.MORPHTARGETS_POSITION = !1, nN.MORPHTARGETS_COLOR = !1, nN.MORPHTARGETTEXTURE_HASUVS = !1, nN.MORPHTARGETTEXTURE_HASUV2S = !1, nN.MORPHTARGETTEXTURE_HASTANGENTS = !1, nN.MORPHTARGETTEXTURE_HASNORMALS = !1, nN.MORPHTARGETTEXTURE_HASPOSITIONS = !1, nN.MORPHTARGETTEXTURE_HAS_COLORS = !1, nN.MORPHTARGETS = !1, nN.NUM_MORPH_INFLUENCERS = 0)
+      }(NN, nN), KN && function(NN, nN) {
+        const eN = NN.bakedVertexAnimationManager;
+        nN.BAKED_VERTEX_ANIMATION_TEXTURE = !(!eN || !eN.isEnabled)
+      }(NN, nN), !0
     }
 
-    function Nt(tt, pt) {
-      if (tt.activeCamera) {
-        const ht = pt.MULTIVIEW;
-        pt.MULTIVIEW = null !== tt.activeCamera.outputRenderTarget && tt.activeCamera.outputRenderTarget.getViewCount() > 1, pt.MULTIVIEW != ht && pt.markAsUnprocessed()
+    function QN(NN, nN) {
+      if (NN.activeCamera) {
+        const eN = nN.MULTIVIEW;
+        nN.MULTIVIEW = null !== NN.activeCamera.outputRenderTarget && NN.activeCamera.outputRenderTarget.getViewCount() > 1, nN.MULTIVIEW != eN && nN.markAsUnprocessed()
       }
     }
 
-    function wt(tt, pt, ht) {
-      const Lt = pt.ORDER_INDEPENDENT_TRANSPARENCY,
-        Rt = pt.ORDER_INDEPENDENT_TRANSPARENCY_16BITS;
-      pt.ORDER_INDEPENDENT_TRANSPARENCY = tt.useOrderIndependentTransparency && ht, pt.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !tt.Vr().getCaps().textureFloatLinearFiltering, Lt === pt.ORDER_INDEPENDENT_TRANSPARENCY && Rt === pt.ORDER_INDEPENDENT_TRANSPARENCY_16BITS || pt.markAsUnprocessed()
+    function lN(NN, nN, eN) {
+      const tN = nN.ORDER_INDEPENDENT_TRANSPARENCY,
+        ON = nN.ORDER_INDEPENDENT_TRANSPARENCY_16BITS;
+      nN.ORDER_INDEPENDENT_TRANSPARENCY = NN.useOrderIndependentTransparency && eN, nN.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !NN.zB().getCaps().textureFloatLinearFiltering, tN === nN.ORDER_INDEPENDENT_TRANSPARENCY && ON === nN.ORDER_INDEPENDENT_TRANSPARENCY_16BITS || nN.markAsUnprocessed()
     }
 
-    function xt(tt, pt, ht) {
-      const Lt = pt.PREPASS;
-      if (!pt._arePrePassDirty) return;
-      const Rt = [{
+    function xN(NN, nN, eN) {
+      const tN = nN.PREPASS;
+      if (!nN._arePrePassDirty) return;
+      const ON = [{
         type: 1,
         define: "PREPASS_POSITION",
         index: "PREPASS_POSITION_INDEX"
@@ -2168,254 +2168,254 @@ export const modules = {
         define: "PREPASS_IRRADIANCE",
         index: "PREPASS_IRRADIANCE_INDEX"
       }];
-      if (tt.prePassRenderer && tt.prePassRenderer.enabled && ht) {
-        pt.PREPASS = !0, pt.SCENE_MRT_COUNT = tt.prePassRenderer.mrtCount, pt.PREPASS_NORMAL_WORLDSPACE = tt.prePassRenderer.generateNormalsInWorldSpace, pt.PREPASS_COLOR = !0, pt.PREPASS_COLOR_INDEX = 0;
-        for (let ht = 0; ht < Rt.length; ht++) {
-          const Lt = tt.prePassRenderer.getIndex(Rt[ht].type); - 1 !== Lt ? (pt[Rt[ht].define] = !0, pt[Rt[ht].index] = Lt) : pt[Rt[ht].define] = !1
+      if (NN.prePassRenderer && NN.prePassRenderer.enabled && eN) {
+        nN.PREPASS = !0, nN.SCENE_MRT_COUNT = NN.prePassRenderer.mrtCount, nN.PREPASS_NORMAL_WORLDSPACE = NN.prePassRenderer.generateNormalsInWorldSpace, nN.PREPASS_COLOR = !0, nN.PREPASS_COLOR_INDEX = 0;
+        for (let eN = 0; eN < ON.length; eN++) {
+          const tN = NN.prePassRenderer.getIndex(ON[eN].type); - 1 !== tN ? (nN[ON[eN].define] = !0, nN[ON[eN].index] = tN) : nN[ON[eN].define] = !1
         }
       } else {
-        pt.PREPASS = !1;
-        for (let tt = 0; tt < Rt.length; tt++) pt[Rt[tt].define] = !1
+        nN.PREPASS = !1;
+        for (let NN = 0; NN < ON.length; NN++) nN[ON[NN].define] = !1
       }
-      pt.PREPASS != Lt && (pt.markAsUnprocessed(), pt.markAsImageProcessingDirty())
+      nN.PREPASS != tN && (nN.markAsUnprocessed(), nN.markAsImageProcessingDirty())
     }
 
-    function Ht(tt, pt, ht, Lt) {
-      let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        Ut = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        Gt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        et = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
-      Rt && Rt.push("Light" + tt), At || (pt.push("vLightData" + tt, "vLightDiffuse" + tt, "vLightSpecular" + tt, "vLightDirection" + tt, "vLightWidth" + tt, "vLightHeight" + tt, "vLightFalloff" + tt, "vLightGround" + tt, "vSliceData" + tt, "vSliceRanges" + tt, "lightMatrix" + tt, "shadowsInfo" + tt, "depthValues" + tt), ht.push("shadowTexture" + tt), ht.push("depthTexture" + tt), pt.push("viewFrustumZ" + tt, "cascadeBlendFactor" + tt, "lightSizeUVCorrection" + tt, "depthCorrection" + tt, "penumbraDarkness" + tt, "frustumLengths" + tt), Lt && (ht.push("projectionLightTexture" + tt), pt.push("textureProjectionMatrix" + tt)), bt && ht.push("iesLightTexture" + tt), Gt && ht.push("rectAreaLightEmissionTexture" + tt), Ut && (ht.push("lightDataTexture" + tt), et || ht.push("tileMaskTexture" + tt)))
+    function aN(NN, nN, eN, tN) {
+      let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        KN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        HN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        FN = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
+      ON && ON.push("Light" + NN), VN || (nN.push("vLightData" + NN, "vLightDiffuse" + NN, "vLightSpecular" + NN, "vLightDirection" + NN, "vLightWidth" + NN, "vLightHeight" + NN, "vLightFalloff" + NN, "vLightGround" + NN, "vSliceData" + NN, "vSliceRanges" + NN, "lightMatrix" + NN, "shadowsInfo" + NN, "depthValues" + NN), eN.push("shadowTexture" + NN), eN.push("depthTexture" + NN), nN.push("viewFrustumZ" + NN, "cascadeBlendFactor" + NN, "lightSizeUVCorrection" + NN, "depthCorrection" + NN, "penumbraDarkness" + NN, "frustumLengths" + NN), tN && (eN.push("projectionLightTexture" + NN), nN.push("textureProjectionMatrix" + NN)), uN && eN.push("iesLightTexture" + NN), HN && eN.push("rectAreaLightEmissionTexture" + NN), KN && (eN.push("lightDataTexture" + NN), FN || eN.push("tileMaskTexture" + NN)))
     }
 
-    function Vt(tt, pt, ht) {
-      const Lt = ["vReflectionMicrosurfaceInfos", "vReflectionDominantDirection", "reflectionMatrix", "vReflectionInfos", "vReflectionPosition", "vReflectionSize", "vReflectionColor", "vReflectionFilteringInfo"];
-      ht && Lt.push("vSphericalX", "vSphericalY", "vSphericalZ", "vSphericalXX_ZZ", "vSphericalYY_ZZ", "vSphericalZZ", "vSphericalXY", "vSphericalYZ", "vSphericalZX", "vSphericalL00", "vSphericalL1_1", "vSphericalL10", "vSphericalL11", "vSphericalL2_2", "vSphericalL2_1", "vSphericalL20", "vSphericalL21", "vSphericalL22"), tt.push(...Lt);
-      pt.push("reflectionSampler", "reflectionSamplerLow", "reflectionSamplerHigh", "irradianceSampler", "icdfSampler")
+    function PN(NN, nN, eN) {
+      const tN = ["vReflectionMicrosurfaceInfos", "vReflectionDominantDirection", "reflectionMatrix", "vReflectionInfos", "vReflectionPosition", "vReflectionSize", "vReflectionColor", "vReflectionFilteringInfo"];
+      eN && tN.push("vSphericalX", "vSphericalY", "vSphericalZ", "vSphericalXX_ZZ", "vSphericalYY_ZZ", "vSphericalZZ", "vSphericalXY", "vSphericalYZ", "vSphericalZX", "vSphericalL00", "vSphericalL1_1", "vSphericalL10", "vSphericalL11", "vSphericalL2_2", "vSphericalL2_1", "vSphericalL20", "vSphericalL21", "vSphericalL22"), NN.push(...tN);
+      nN.push("reflectionSampler", "reflectionSamplerLow", "reflectionSamplerHigh", "irradianceSampler", "icdfSampler")
     }
 
-    function ct(tt, pt, ht) {
-      let Lt, Rt, At = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 4,
-        bt = null;
-      if (tt.uniformsNames) {
-        const Ut = tt;
-        Lt = Ut.uniformsNames, Rt = Ut.uniformBuffersNames, pt = Ut.samplers, ht = Ut.defines, At = Ut.maxSimultaneousLights || 0, bt = Ut.shaderLanguage ?? null
-      } else Lt = tt, pt || (pt = []);
-      for (let Ut = 0; Ut < At && ht["LIGHT" + Ut]; Ut++) Ht(Ut, Lt, pt, ht["PROJECTEDLIGHTTEXTURE" + Ut], Rt, !1, ht["IESLIGHTTEXTURE" + Ut], ht["CLUSTLIGHT" + Ut], ht["RECTAREALIGHTEMISSIONTEXTURE" + Ut], 1 === bt);
-      ht.NUM_MORPH_INFLUENCERS && (Lt.push("morphTargetInfluences"), Lt.push("morphTargetCount")), ht.BAKED_VERTEX_ANIMATION_TEXTURE && (Lt.push("bakedVertexAnimationSettings"), Lt.push("bakedVertexAnimationTextureSizeInverted"), Lt.push("bakedVertexAnimationTime"), pt.push("bakedVertexAnimationTexture"))
+    function EN(NN, nN, eN) {
+      let tN, ON, VN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 4,
+        uN = null;
+      if (NN.uniformsNames) {
+        const KN = NN;
+        tN = KN.uniformsNames, ON = KN.uniformBuffersNames, nN = KN.samplers, eN = KN.defines, VN = KN.maxSimultaneousLights || 0, uN = KN.shaderLanguage ?? null
+      } else tN = NN, nN || (nN = []);
+      for (let KN = 0; KN < VN && eN["LIGHT" + KN]; KN++) aN(KN, tN, nN, eN["PROJECTEDLIGHTTEXTURE" + KN], ON, !1, eN["IESLIGHTTEXTURE" + KN], eN["CLUSTLIGHT" + KN], eN["RECTAREALIGHTEMISSIONTEXTURE" + KN], 1 === uN);
+      eN.NUM_MORPH_INFLUENCERS && (tN.push("morphTargetInfluences"), tN.push("morphTargetCount")), eN.BAKED_VERTEX_ANIMATION_TEXTURE && (tN.push("bakedVertexAnimationSettings"), tN.push("bakedVertexAnimationTextureSizeInverted"), tN.push("bakedVertexAnimationTime"), nN.push("bakedVertexAnimationTexture"))
     }
 
-    function zt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-        ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      tt.addUniform("vReflectionInfos", 2), tt.addUniform("reflectionMatrix", 16), pt && tt.addUniform("vReflectionMicrosurfaceInfos", 3), ht && (tt.addUniform("vReflectionPosition", 3), tt.addUniform("vReflectionSize", 3)), Lt && (tt.addUniform("vReflectionFilteringInfo", 2), tt.addUniform("vReflectionDominantDirection", 3)), At && tt.addUniform("vReflectionColor", 3), Rt && (tt.addUniform("vSphericalL00", 3), tt.addUniform("vSphericalL1_1", 3), tt.addUniform("vSphericalL10", 3), tt.addUniform("vSphericalL11", 3), tt.addUniform("vSphericalL2_2", 3), tt.addUniform("vSphericalL2_1", 3), tt.addUniform("vSphericalL20", 3), tt.addUniform("vSphericalL21", 3), tt.addUniform("vSphericalL22", 3), tt.addUniform("vSphericalX", 3), tt.addUniform("vSphericalY", 3), tt.addUniform("vSphericalZ", 3), tt.addUniform("vSphericalXX_ZZ", 3), tt.addUniform("vSphericalYY_ZZ", 3), tt.addUniform("vSphericalZZ", 3), tt.addUniform("vSphericalXY", 3), tt.addUniform("vSphericalYZ", 3), tt.addUniform("vSphericalZX", 3))
+    function mN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+        eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+        ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      NN.addUniform("vReflectionInfos", 2), NN.addUniform("reflectionMatrix", 16), nN && NN.addUniform("vReflectionMicrosurfaceInfos", 3), eN && (NN.addUniform("vReflectionPosition", 3), NN.addUniform("vReflectionSize", 3)), tN && (NN.addUniform("vReflectionFilteringInfo", 2), NN.addUniform("vReflectionDominantDirection", 3)), VN && NN.addUniform("vReflectionColor", 3), ON && (NN.addUniform("vSphericalL00", 3), NN.addUniform("vSphericalL1_1", 3), NN.addUniform("vSphericalL10", 3), NN.addUniform("vSphericalL11", 3), NN.addUniform("vSphericalL2_2", 3), NN.addUniform("vSphericalL2_1", 3), NN.addUniform("vSphericalL20", 3), NN.addUniform("vSphericalL21", 3), NN.addUniform("vSphericalL22", 3), NN.addUniform("vSphericalX", 3), NN.addUniform("vSphericalY", 3), NN.addUniform("vSphericalZ", 3), NN.addUniform("vSphericalXX_ZZ", 3), NN.addUniform("vSphericalYY_ZZ", 3), NN.addUniform("vSphericalZZ", 3), NN.addUniform("vSphericalXY", 3), NN.addUniform("vSphericalYZ", 3), NN.addUniform("vSphericalZX", 3))
     }
   },
-  45179: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At
+  45120: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN
     });
-    var Lt = ht(41225),
-      Rt = ht(45120);
-    class At extends Rt.b {
-      constructor(tt, pt) {
-        let ht = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        super(tt, pt, void 0, arguments.length > 3 && void 0 !== arguments[3] && arguments[3]), this._normalMatrix = new Lt.c, this._storeEffectOnSubMeshes = ht
+    var tN = eN(41256),
+      ON = eN(45063);
+    class VN extends ON.c {
+      constructor(NN, nN) {
+        let eN = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        super(NN, nN, void 0, arguments.length > 3 && void 0 !== arguments[3] && arguments[3]), this._normalMatrix = new tN.d, this._storeEffectOnSubMeshes = eN
       }
       getEffect() {
         return this._storeEffectOnSubMeshes ? this._activeEffect : super.getEffect()
       }
-      isReady(tt, pt) {
-        return !!tt && (!this._storeEffectOnSubMeshes || (!tt.FX || 0 === tt.FX.length || this.isReadyForSubMesh(tt, tt.FX[0], pt)))
+      isReady(NN, nN) {
+        return !!NN && (!this._storeEffectOnSubMeshes || (!NN.vy || 0 === NN.vy.length || this.isReadyForSubMesh(NN, NN.vy[0], nN)))
       }
-      _isReadyForSubMesh(tt) {
-        const pt = tt.materialDefines;
-        return !(this.checkReadyOnEveryCall || !tt.effect || !pt || pt._renderId !== this.bJ().getRenderId())
+      _isReadyForSubMesh(NN) {
+        const nN = NN.materialDefines;
+        return !(this.checkReadyOnEveryCall || !NN.effect || !nN || nN._renderId !== this.UW().getRenderId())
       }
-      bindOnlyWorldMatrix(tt) {
-        this._activeEffect.setMatrix("world", tt)
+      bindOnlyWorldMatrix(NN) {
+        this._activeEffect.setMatrix("world", NN)
       }
-      bindOnlyNormalMatrix(tt) {
-        this._activeEffect.setMatrix("normalMatrix", tt)
+      bindOnlyNormalMatrix(NN) {
+        this._activeEffect.setMatrix("normalMatrix", NN)
       }
-      bind(tt, pt) {
-        pt && this.bindForSubMesh(tt, pt, pt.FX[0])
+      bind(NN, nN) {
+        nN && this.bindForSubMesh(NN, nN, nN.vy[0])
       }
-      _afterBind(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        super._afterBind(tt, pt, ht), this.bJ()._cachedEffect = pt, ht ? ht._drawWrapper._forceRebindOnNextCall = !1 : this._drawWrapper._forceRebindOnNextCall = !1
+      _afterBind(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
+        super._afterBind(NN, nN, eN), this.UW()._cachedEffect = nN, eN ? eN._drawWrapper._forceRebindOnNextCall = !1 : this._drawWrapper._forceRebindOnNextCall = !1
       }
-      _mustRebind(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        return ht._drawWrapper._forceRebindOnNextCall || tt.isCachedMaterialInvalid(this, pt, Lt)
+      _mustRebind(NN, nN, eN) {
+        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        return eN._drawWrapper._forceRebindOnNextCall || NN.isCachedMaterialInvalid(this, nN, tN)
       }
-      dispose(tt, pt, ht) {
-        this._activeEffect = void 0, super.dispose(tt, pt, ht)
+      dispose(NN, nN, eN) {
+        this._activeEffect = void 0, super.dispose(NN, nN, eN)
       }
     }
   },
-  45205: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => Rt
+  45135: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      f: () => ON
     });
-    const Lt = new WeakMap;
+    const tN = new WeakMap;
 
-    function Rt(tt) {
-      const pt = tt.getVertexBuffers();
-      if (!pt) return null;
-      let ht = Lt.get(tt);
-      if (ht) {
-        let tt = !1;
-        for (const Lt in pt)
-          if (!ht.has(Lt)) {
-            tt = !0;
+    function ON(NN) {
+      const nN = NN.getVertexBuffers();
+      if (!nN) return null;
+      let eN = tN.get(NN);
+      if (eN) {
+        let NN = !1;
+        for (const tN in nN)
+          if (!eN.has(tN)) {
+            NN = !0;
             break
-          } if (!tt) return ht
-      } else ht = new Map, Lt.set(tt, ht);
-      for (const Lt in pt) {
-        const tt = pt[Lt];
-        if (tt) {
-          const pt = tt.byteOffset,
-            Rt = tt.byteStride,
-            At = tt.type,
-            bt = tt.normalized;
-          ht.set(Lt, {
-            offset: pt,
-            stride: Rt,
-            type: At,
-            normalized: bt
+          } if (!NN) return eN
+      } else eN = new Map, tN.set(NN, eN);
+      for (const tN in nN) {
+        const NN = nN[tN];
+        if (NN) {
+          const nN = NN.byteOffset,
+            ON = NN.byteStride,
+            VN = NN.type,
+            uN = NN.normalized;
+          eN.set(tN, {
+            offset: nN,
+            stride: ON,
+            type: VN,
+            normalized: uN
           })
         }
       }
-      return ht
+      return eN
     }
 
-    function At(tt, pt) {
-      pt.forEach(((pt, ht) => {
-        const Lt = `vp_${ht}_info`;
-        tt.setFloat4(Lt, pt.offset, pt.stride, pt.type, pt.normalized ? 1 : 0)
+    function VN(NN, nN) {
+      nN.forEach(((nN, eN) => {
+        const tN = `vp_${eN}_info`;
+        NN.setFloat4(tN, nN.offset, nN.stride, nN.type, nN.normalized ? 1 : 0)
       }))
     }
   },
-  45153: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Ut,
-      e: () => Gt
+  45093: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => KN,
+      d: () => HN
     });
-    var Lt = ht(44827),
-      Rt = ht(41225),
-      At = ht(44835);
-    let bt = (() => {
-      var tt;
-      let pt, ht, Rt = [];
-      return tt = class {
-        static extractMinAndMaxIndexed(tt, pt, ht, Lt, Rt, At) {
-          for (let bt = ht; bt < ht + Lt; bt++) {
-            const ht = 3 * pt[bt],
-              Lt = tt[ht],
-              Ut = tt[ht + 1],
-              Gt = tt[ht + 2];
-            Rt.minimizeInPlaceFromFloats(Lt, Ut, Gt), At.maximizeInPlaceFromFloats(Lt, Ut, Gt)
+    var tN = eN(44781),
+      ON = eN(41256),
+      VN = eN(44785);
+    let uN = (() => {
+      var NN;
+      let nN, eN, ON = [];
+      return NN = class {
+        static extractMinAndMaxIndexed(NN, nN, eN, tN, ON, VN) {
+          for (let uN = eN; uN < eN + tN; uN++) {
+            const eN = 3 * nN[uN],
+              tN = NN[eN],
+              KN = NN[eN + 1],
+              HN = NN[eN + 2];
+            ON.minimizeInPlaceFromFloats(tN, KN, HN), VN.maximizeInPlaceFromFloats(tN, KN, HN)
           }
         }
-        static extractMinAndMax(tt, pt, ht, Lt, Rt, At) {
-          for (let bt = pt, Ut = pt * Lt; bt < pt + ht; bt++, Ut += Lt) {
-            const pt = tt[Ut],
-              ht = tt[Ut + 1],
-              Lt = tt[Ut + 2];
-            Rt.minimizeInPlaceFromFloats(pt, ht, Lt), At.maximizeInPlaceFromFloats(pt, ht, Lt)
+        static extractMinAndMax(NN, nN, eN, tN, ON, VN) {
+          for (let uN = nN, KN = nN * tN; uN < nN + eN; uN++, KN += tN) {
+            const nN = NN[KN],
+              eN = NN[KN + 1],
+              tN = NN[KN + 2];
+            ON.minimizeInPlaceFromFloats(nN, eN, tN), VN.maximizeInPlaceFromFloats(nN, eN, tN)
           }
         }
       }, (() => {
-        const bt = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        pt = [At.j.filter((function() {
+        const uN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        nN = [VN.f.filter((function() {
           return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0]) && !Array.isArray(arguments.length <= 1 ? void 0 : arguments[1])
-        }))], ht = [At.j.filter((function() {
+        }))], eN = [VN.f.filter((function() {
           return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0])
-        }))], (0, Lt.h)(tt, null, pt, {
+        }))], (0, tN.i)(NN, null, nN, {
           kind: "method",
           name: "extractMinAndMaxIndexed",
           static: !0,
           private: !1,
           access: {
-            has: tt => "extractMinAndMaxIndexed" in tt,
-            get: tt => tt.extractMinAndMaxIndexed
+            has: NN => "extractMinAndMaxIndexed" in NN,
+            get: NN => NN.extractMinAndMaxIndexed
           },
-          metadata: bt
-        }, null, Rt), (0, Lt.h)(tt, null, ht, {
+          metadata: uN
+        }, null, ON), (0, tN.i)(NN, null, eN, {
           kind: "method",
           name: "extractMinAndMax",
           static: !0,
           private: !1,
           access: {
-            has: tt => "extractMinAndMax" in tt,
-            get: tt => tt.extractMinAndMax
+            has: NN => "extractMinAndMax" in NN,
+            get: NN => NN.extractMinAndMax
           },
-          metadata: bt
-        }, null, Rt), bt && Object.defineProperty(tt, Symbol.metadata, {
+          metadata: uN
+        }, null, ON), uN && Object.defineProperty(NN, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: bt
-        }), (0, Lt.l)(tt, Rt)
-      })(), tt
+          value: uN
+        }), (0, tN.m)(NN, ON)
+      })(), NN
     })();
 
-    function Ut(tt, pt, ht, Lt) {
-      let At = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Ut = new Rt.s(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-        Gt = new Rt.s(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-      return bt.extractMinAndMaxIndexed(tt, pt, ht, Lt, Ut, Gt), At && (Ut.x -= Ut.x * At.x + At.y, Ut.y -= Ut.y * At.x + At.y, Ut.z -= Ut.z * At.x + At.y, Gt.x += Gt.x * At.x + At.y, Gt.y += Gt.y * At.x + At.y, Gt.z += Gt.z * At.x + At.y), {
-        minimum: Ut,
-        maximum: Gt
+    function KN(NN, nN, eN, tN) {
+      let VN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const KN = new ON.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+        HN = new ON.q(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+      return uN.extractMinAndMaxIndexed(NN, nN, eN, tN, KN, HN), VN && (KN.x -= KN.x * VN.x + VN.y, KN.y -= KN.y * VN.x + VN.y, KN.z -= KN.z * VN.x + VN.y, HN.x += HN.x * VN.x + VN.y, HN.y += HN.y * VN.x + VN.y, HN.z += HN.z * VN.x + VN.y), {
+        minimum: KN,
+        maximum: HN
       }
     }
 
-    function Gt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-        At = arguments.length > 4 ? arguments[4] : void 0;
-      const Ut = new Rt.s(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-        Gt = new Rt.s(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-      return At || (At = 3), bt.extractMinAndMax(tt, pt, ht, At, Ut, Gt), Lt && (Ut.x -= Ut.x * Lt.x + Lt.y, Ut.y -= Ut.y * Lt.x + Lt.y, Ut.z -= Ut.z * Lt.x + Lt.y, Gt.x += Gt.x * Lt.x + Lt.y, Gt.y += Gt.y * Lt.x + Lt.y, Gt.z += Gt.z * Lt.x + Lt.y), {
-        minimum: Ut,
-        maximum: Gt
+    function HN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+        VN = arguments.length > 4 ? arguments[4] : void 0;
+      const KN = new ON.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+        HN = new ON.q(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+      return VN || (VN = 3), uN.extractMinAndMax(NN, nN, eN, VN, KN, HN), tN && (KN.x -= KN.x * tN.x + tN.y, KN.y -= KN.y * tN.x + tN.y, KN.z -= KN.z * tN.x + tN.y, HN.x += HN.x * tN.x + tN.y, HN.y += HN.y * tN.x + tN.y, HN.z += HN.z * tN.x + tN.y), {
+        minimum: KN,
+        maximum: HN
       }
     }
   },
-  45129: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => kt
+  45069: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN
     });
-    var Lt, Rt = ht(44980),
-      At = ht(45136),
-      bt = ht(45141),
-      Ut = ht(45153),
-      Gt = ht(45161),
-      et = ht(44716);
-    class kt {
+    var tN, ON = eN(44917),
+      VN = eN(45078),
+      uN = eN(45083),
+      KN = eN(45093),
+      HN = eN(45098),
+      FN = eN(44658);
+    class fN {
       get materialDefines() {
-        const tt = this._mainDrawWrapperOverride ? this._mainDrawWrapperOverride.defines : this._getDrawWrapper()?.defines;
-        return "string" === typeof tt ? null : tt
+        const NN = this._mainDrawWrapperOverride ? this._mainDrawWrapperOverride.defines : this._getDrawWrapper()?.defines;
+        return "string" === typeof NN ? null : NN
       }
-      set materialDefines(tt) {
-        (this._mainDrawWrapperOverride ?? this._getDrawWrapper(void 0, !0)).defines = tt
+      set materialDefines(NN) {
+        (this._mainDrawWrapperOverride ?? this._getDrawWrapper(void 0, !0)).defines = NN
       }
-      _getDrawWrapper(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        tt = tt ?? this._engine.currentRenderPassId;
-        let ht = this._drawWrappers[tt];
-        return !ht && pt && (this._drawWrappers[tt] = ht = new Gt.c(this._mesh.bJ().Vr())), ht
+      _getDrawWrapper(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        NN = NN ?? this._engine.currentRenderPassId;
+        let eN = this._drawWrappers[NN];
+        return !eN && nN && (this._drawWrappers[NN] = eN = new HN.c(this._mesh.UW().zB())), eN
       }
-      _removeDrawWrapper(tt) {
-        let pt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && this._drawWrappers[tt]?.dispose(pt), this._drawWrappers[tt] = void 0
+      _removeDrawWrapper(NN) {
+        let nN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && this._drawWrappers[NN]?.dispose(nN), this._drawWrappers[NN] = void 0
       }
       get effect() {
         return this._mainDrawWrapperOverride ? this._mainDrawWrapperOverride.effect : this._getDrawWrapper()?.effect ?? null
@@ -2426,40 +2426,40 @@ export const modules = {
       get _drawWrapperOverride() {
         return this._mainDrawWrapperOverride
       }
-      _setMainDrawWrapperOverride(tt) {
-        this._mainDrawWrapperOverride = tt
+      _setMainDrawWrapperOverride(NN) {
+        this._mainDrawWrapperOverride = NN
       }
-      setEffect(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          ht = arguments.length > 2 ? arguments[2] : void 0,
-          Lt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const Rt = this._drawWrapper;
-        Rt.setEffect(tt, pt, Lt), void 0 !== ht && (Rt.materialContext = ht), tt || (Rt.defines = null, Rt.materialContext = void 0)
+      setEffect(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eN = arguments.length > 2 ? arguments[2] : void 0,
+          tN = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const ON = this._drawWrapper;
+        ON.setEffect(NN, nN, tN), void 0 !== eN && (ON.materialContext = eN), NN || (ON.defines = null, ON.materialContext = void 0)
       }
-      resetDrawCache(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      resetDrawCache(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         if (this._drawWrappers) {
-          if (void 0 !== tt) return void this._removeDrawWrapper(tt, !0, pt);
-          for (const tt of this._drawWrappers) tt?.dispose(pt)
+          if (void 0 !== NN) return void this._removeDrawWrapper(NN, !0, nN);
+          for (const NN of this._drawWrappers) NN?.dispose(nN)
         }
         this._drawWrappers = []
       }
-      static AddToMesh(tt, pt, ht, Lt, Rt, At, bt) {
-        return new kt(tt, pt, ht, Lt, Rt, At, bt, !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7])
+      static AddToMesh(NN, nN, eN, tN, ON, VN, uN) {
+        return new fN(NN, nN, eN, tN, ON, VN, uN, !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7])
       }
-      constructor(tt, pt, ht, Lt, Rt, At, bt) {
-        let Ut = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          Gt = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8];
-        this.materialIndex = tt, this.verticesStart = pt, this.verticesCount = ht, this.indexStart = Lt, this.indexCount = Rt, this._mainDrawWrapperOverride = null, this._linesIndexCount = 0, this._linesIndexBuffer = null, this._lastColliderWorldVertices = null, this._lastColliderTransformMatrix = null, this._wasDispatched = !1, this._renderId = 0, this._alphaIndex = 0, this._distanceToCamera = 0, this._currentMaterial = null, this._mesh = At, this._renderingMesh = bt || At, Gt && At.FX.push(this), this._engine = this._mesh.bJ().Vr(), this.resetDrawCache(), this._trianglePlanes = [], this._id = At.FX.length - 1, Ut && (this.refreshBoundingInfo(), At.computeWorldMatrix(!0))
+      constructor(NN, nN, eN, tN, ON, VN, uN) {
+        let KN = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          HN = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8];
+        this.materialIndex = NN, this.verticesStart = nN, this.verticesCount = eN, this.indexStart = tN, this.indexCount = ON, this._mainDrawWrapperOverride = null, this._linesIndexCount = 0, this._linesIndexBuffer = null, this._lastColliderWorldVertices = null, this._lastColliderTransformMatrix = null, this._wasDispatched = !1, this._renderId = 0, this._alphaIndex = 0, this._distanceToCamera = 0, this._currentMaterial = null, this._mesh = VN, this._renderingMesh = uN || VN, HN && VN.vy.push(this), this._engine = this._mesh.UW().zB(), this.resetDrawCache(), this._trianglePlanes = [], this._id = VN.vy.length - 1, KN && (this.refreshBoundingInfo(), VN.computeWorldMatrix(!0))
       }
       get IsGlobal() {
         return 0 === this.verticesStart && this.verticesCount === this._mesh.getTotalVertices() && 0 === this.indexStart && this.indexCount === this._mesh.getTotalIndices()
       }
-      I6() {
-        return this.IsGlobal || this._mesh.hasThinInstances ? this._mesh.I6() : this._boundingInfo
+      L_() {
+        return this.IsGlobal || this._mesh.hasThinInstances ? this._mesh.L_() : this._boundingInfo
       }
-      setBoundingInfo(tt) {
-        return this._boundingInfo = tt, this
+      setBoundingInfo(NN) {
+        return this._boundingInfo = NN, this
       }
       getMesh() {
         return this._mesh
@@ -2471,182 +2471,182 @@ export const modules = {
         return this._mesh._internalAbstractMeshDataInfo._actAsRegularMesh ? this._mesh : null
       }
       getEffectiveMesh() {
-        const tt = this._mesh._internalAbstractMeshDataInfo._actAsRegularMesh ? this._mesh : null;
-        return tt || this._renderingMesh
+        const NN = this._mesh._internalAbstractMeshDataInfo._actAsRegularMesh ? this._mesh : null;
+        return NN || this._renderingMesh
       }
-      Jr() {
-        let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        const pt = this._renderingMesh.getMaterialForRenderPass(this._engine.currentRenderPassId) ?? this._renderingMesh.material;
-        if (!pt) return tt && this._mesh.bJ()._hasDefaultMaterial ? this._mesh.bJ().defaultMaterial : null;
-        if (this._isMultiMaterial(pt)) {
-          const tt = pt.getSubMaterial(this.materialIndex);
-          return this._currentMaterial !== tt && (this._currentMaterial = tt, this.resetDrawCache()), tt
+      ej() {
+        let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        const nN = this._renderingMesh.getMaterialForRenderPass(this._engine.currentRenderPassId) ?? this._renderingMesh.material;
+        if (!nN) return NN && this._mesh.UW()._hasDefaultMaterial ? this._mesh.UW().defaultMaterial : null;
+        if (this._isMultiMaterial(nN)) {
+          const NN = nN.getSubMaterial(this.materialIndex);
+          return this._currentMaterial !== NN && (this._currentMaterial = NN, this.resetDrawCache()), NN
         }
-        return pt
+        return nN
       }
-      _isMultiMaterial(tt) {
-        return void 0 !== tt.getSubMaterial
+      _isMultiMaterial(NN) {
+        return void 0 !== NN.getSubMaterial
       }
       refreshBoundingInfo() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this._lastColliderWorldVertices = null, this.IsGlobal || !this._renderingMesh || !this._renderingMesh.geometry) return this;
-        if (tt || (tt = this._renderingMesh.getVerticesData(Rt.l.PositionKind)), !tt) return this._boundingInfo = this._mesh.I6(), this;
-        const pt = this._renderingMesh.UUt();
-        let ht;
-        if (0 === this.indexStart && this.indexCount === pt.length) {
-          const tt = this._renderingMesh.I6();
-          ht = {
-            minimum: tt.minimum.clone(),
-            maximum: tt.maximum.clone()
+        if (NN || (NN = this._renderingMesh.getVerticesData(ON.i.PositionKind)), !NN) return this._boundingInfo = this._mesh.L_(), this;
+        const nN = this._renderingMesh.WuN();
+        let eN;
+        if (0 === this.indexStart && this.indexCount === nN.length) {
+          const NN = this._renderingMesh.L_();
+          eN = {
+            minimum: NN.minimum.clone(),
+            maximum: NN.maximum.clone()
           }
-        } else ht = (0, Ut.d)(tt, pt, this.indexStart, this.indexCount, this._renderingMesh.geometry.boundingBias);
-        return this._boundingInfo ? this._boundingInfo.reConstruct(ht.minimum, ht.maximum) : this._boundingInfo = new bt.b(ht.minimum, ht.maximum), this
+        } else eN = (0, KN.c)(NN, nN, this.indexStart, this.indexCount, this._renderingMesh.geometry.boundingBias);
+        return this._boundingInfo ? this._boundingInfo.reConstruct(eN.minimum, eN.maximum) : this._boundingInfo = new uN.c(eN.minimum, eN.maximum), this
       }
-      _checkCollision(tt) {
-        return this.I6()._checkCollision(tt)
+      _checkCollision(NN) {
+        return this.L_()._checkCollision(NN)
       }
-      updateBoundingInfo(tt) {
-        let pt = this.I6();
-        return pt || (this.refreshBoundingInfo(), pt = this.I6()), pt && pt.update(tt), this
+      updateBoundingInfo(NN) {
+        let nN = this.L_();
+        return nN || (this.refreshBoundingInfo(), nN = this.L_()), nN && nN.update(NN), this
       }
-      isInFrustum(tt) {
-        const pt = this.I6();
-        return !!pt && pt.isInFrustum(tt, this._mesh.cullingStrategy)
+      isInFrustum(NN) {
+        const nN = this.L_();
+        return !!nN && nN.isInFrustum(NN, this._mesh.cullingStrategy)
       }
-      isCompletelyInFrustum(tt) {
-        const pt = this.I6();
-        return !!pt && pt.isCompletelyInFrustum(tt)
+      isCompletelyInFrustum(NN) {
+        const nN = this.L_();
+        return !!nN && nN.isCompletelyInFrustum(NN)
       }
-      render(tt) {
-        return this._renderingMesh.render(this, tt, this._mesh._internalAbstractMeshDataInfo._actAsRegularMesh ? this._mesh : void 0), this
+      render(NN) {
+        return this._renderingMesh.render(this, NN, this._mesh._internalAbstractMeshDataInfo._actAsRegularMesh ? this._mesh : void 0), this
       }
-      _getLinesIndexBuffer(tt, pt) {
+      _getLinesIndexBuffer(NN, nN) {
         if (!this._linesIndexBuffer) {
-          const ht = 6 * Math.floor(this.indexCount / 3),
-            Lt = this.verticesStart + this.verticesCount > 65535 ? new Uint32Array(ht) : new Uint16Array(ht);
-          let Rt = 0;
-          if (0 === tt.length)
-            for (let tt = this.indexStart; tt < this.indexStart + this.indexCount; tt += 3) Lt[Rt++] = tt, Lt[Rt++] = tt + 1, Lt[Rt++] = tt + 1, Lt[Rt++] = tt + 2, Lt[Rt++] = tt + 2, Lt[Rt++] = tt;
+          const eN = 6 * Math.floor(this.indexCount / 3),
+            tN = this.verticesStart + this.verticesCount > 65535 ? new Uint32Array(eN) : new Uint16Array(eN);
+          let ON = 0;
+          if (0 === NN.length)
+            for (let NN = this.indexStart; NN < this.indexStart + this.indexCount; NN += 3) tN[ON++] = NN, tN[ON++] = NN + 1, tN[ON++] = NN + 1, tN[ON++] = NN + 2, tN[ON++] = NN + 2, tN[ON++] = NN;
           else
-            for (let pt = this.indexStart; pt < this.indexStart + this.indexCount; pt += 3) Lt[Rt++] = tt[pt], Lt[Rt++] = tt[pt + 1], Lt[Rt++] = tt[pt + 1], Lt[Rt++] = tt[pt + 2], Lt[Rt++] = tt[pt + 2], Lt[Rt++] = tt[pt];
-          this._linesIndexBuffer = pt.createIndexBuffer(Lt), this._linesIndexCount = Lt.length
+            for (let nN = this.indexStart; nN < this.indexStart + this.indexCount; nN += 3) tN[ON++] = NN[nN], tN[ON++] = NN[nN + 1], tN[ON++] = NN[nN + 1], tN[ON++] = NN[nN + 2], tN[ON++] = NN[nN + 2], tN[ON++] = NN[nN];
+          this._linesIndexBuffer = nN.createIndexBuffer(tN), this._linesIndexCount = tN.length
         }
         return this._linesIndexBuffer
       }
-      canIntersects(tt) {
-        const pt = this.I6();
-        return !!pt && tt.intersectsBox(pt.boundingBox)
+      canIntersects(NN) {
+        const nN = this.L_();
+        return !!nN && NN.intersectsBox(nN.boundingBox)
       }
-      intersects(tt, pt, ht, Lt, Rt) {
-        const At = this.Jr();
-        if (!At) return null;
-        let bt = 3,
-          Ut = !1;
-        switch (At.fillMode) {
+      intersects(NN, nN, eN, tN, ON) {
+        const VN = this.ej();
+        if (!VN) return null;
+        let uN = 3,
+          KN = !1;
+        switch (VN.fillMode) {
           case 3:
           case 5:
           case 6:
           case 8:
             return null;
           case 7:
-            bt = 1, Ut = !0
+            uN = 1, KN = !0
         }
-        return 4 === At.fillMode ? ht.length ? this._intersectLines(tt, pt, ht, this._mesh.intersectionThreshold, Lt) : this._intersectUnIndexedLines(tt, pt, ht, this._mesh.intersectionThreshold, Lt) : !ht.length && this._mesh._unIndexed ? this._intersectUnIndexedTriangles(tt, pt, ht, Lt, Rt) : this._intersectTriangles(tt, pt, ht, bt, Ut, Lt, Rt)
+        return 4 === VN.fillMode ? eN.length ? this._intersectLines(NN, nN, eN, this._mesh.intersectionThreshold, tN) : this._intersectUnIndexedLines(NN, nN, eN, this._mesh.intersectionThreshold, tN) : !eN.length && this._mesh._unIndexed ? this._intersectUnIndexedTriangles(NN, nN, eN, tN, ON) : this._intersectTriangles(NN, nN, eN, uN, KN, tN, ON)
       }
-      _intersectLines(tt, pt, ht, Lt, Rt) {
-        let bt = null;
-        for (let Ut = this.indexStart; Ut < this.indexStart + this.indexCount; Ut += 2) {
-          const Gt = pt[ht[Ut]],
-            et = pt[ht[Ut + 1]],
-            kt = tt.intersectionSegment(Gt, et, Lt);
-          if (!(kt < 0) && ((Rt || !bt || kt < bt.LO) && (bt = new At.d(null, null, kt), bt.faceId = Ut / 2, Rt))) break
+      _intersectLines(NN, nN, eN, tN, ON) {
+        let uN = null;
+        for (let KN = this.indexStart; KN < this.indexStart + this.indexCount; KN += 2) {
+          const HN = nN[eN[KN]],
+            FN = nN[eN[KN + 1]],
+            fN = NN.intersectionSegment(HN, FN, tN);
+          if (!(fN < 0) && ((ON || !uN || fN < uN.fL) && (uN = new VN.c(null, null, fN), uN.faceId = KN / 2, ON))) break
         }
-        return bt
+        return uN
       }
-      _intersectUnIndexedLines(tt, pt, ht, Lt, Rt) {
-        let bt = null;
-        for (let Ut = this.verticesStart; Ut < this.verticesStart + this.verticesCount; Ut += 2) {
-          const ht = pt[Ut],
-            Gt = pt[Ut + 1],
-            et = tt.intersectionSegment(ht, Gt, Lt);
-          if (!(et < 0) && ((Rt || !bt || et < bt.LO) && (bt = new At.d(null, null, et), bt.faceId = Ut / 2, Rt))) break
+      _intersectUnIndexedLines(NN, nN, eN, tN, ON) {
+        let uN = null;
+        for (let KN = this.verticesStart; KN < this.verticesStart + this.verticesCount; KN += 2) {
+          const eN = nN[KN],
+            HN = nN[KN + 1],
+            FN = NN.intersectionSegment(eN, HN, tN);
+          if (!(FN < 0) && ((ON || !uN || FN < uN.fL) && (uN = new VN.c(null, null, FN), uN.faceId = KN / 2, ON))) break
         }
-        return bt
+        return uN
       }
-      _intersectTriangles(tt, pt, ht, Lt, Rt, At, bt) {
-        let Ut = null,
-          Gt = -1;
-        for (let et = this.indexStart; et < this.indexStart + this.indexCount - (3 - Lt); et += Lt) {
-          Gt++;
-          const Lt = ht[et],
-            kt = ht[et + 1],
-            mt = ht[et + 2];
-          if (Rt && 4294967295 === mt) {
-            et += 2;
+      _intersectTriangles(NN, nN, eN, tN, ON, VN, uN) {
+        let KN = null,
+          HN = -1;
+        for (let FN = this.indexStart; FN < this.indexStart + this.indexCount - (3 - tN); FN += tN) {
+          HN++;
+          const tN = eN[FN],
+            fN = eN[FN + 1],
+            rN = eN[FN + 2];
+          if (ON && 4294967295 === rN) {
+            FN += 2;
             continue
           }
-          const Tt = pt[Lt],
-            Ot = pt[kt],
-            rt = pt[mt];
-          if (!Tt || !Ot || !rt) continue;
-          if (bt && !bt(Tt, Ot, rt, tt, Lt, kt, mt)) continue;
-          const ft = tt.intersectsTriangle(Tt, Ot, rt);
-          if (ft) {
-            if (ft.LO < 0) continue;
-            if ((At || !Ut || ft.LO < Ut.LO) && (Ut = ft, Ut.faceId = Gt, At)) break
+          const dN = nN[tN],
+            LN = nN[fN],
+            BN = nN[rN];
+          if (!dN || !LN || !BN) continue;
+          if (uN && !uN(dN, LN, BN, NN, tN, fN, rN)) continue;
+          const jN = NN.intersectsTriangle(dN, LN, BN);
+          if (jN) {
+            if (jN.fL < 0) continue;
+            if ((VN || !KN || jN.fL < KN.fL) && (KN = jN, KN.faceId = HN, VN)) break
           }
         }
-        return Ut
+        return KN
       }
-      _intersectUnIndexedTriangles(tt, pt, ht, Lt, Rt) {
-        let At = null;
-        for (let bt = this.verticesStart; bt < this.verticesStart + this.verticesCount; bt += 3) {
-          const ht = pt[bt],
-            Ut = pt[bt + 1],
-            Gt = pt[bt + 2];
-          if (Rt && !Rt(ht, Ut, Gt, tt, -1, -1, -1)) continue;
-          const et = tt.intersectsTriangle(ht, Ut, Gt);
-          if (et) {
-            if (et.LO < 0) continue;
-            if ((Lt || !At || et.LO < At.LO) && (At = et, At.faceId = bt / 3, Lt)) break
+      _intersectUnIndexedTriangles(NN, nN, eN, tN, ON) {
+        let VN = null;
+        for (let uN = this.verticesStart; uN < this.verticesStart + this.verticesCount; uN += 3) {
+          const eN = nN[uN],
+            KN = nN[uN + 1],
+            HN = nN[uN + 2];
+          if (ON && !ON(eN, KN, HN, NN, -1, -1, -1)) continue;
+          const FN = NN.intersectsTriangle(eN, KN, HN);
+          if (FN) {
+            if (FN.fL < 0) continue;
+            if ((tN || !VN || FN.fL < VN.fL) && (VN = FN, VN.faceId = uN / 3, tN)) break
           }
         }
-        return At
+        return VN
       }
       _rebuild() {
         this._linesIndexBuffer && (this._linesIndexBuffer = null)
       }
-      clone(tt, pt) {
-        const ht = new kt(this.materialIndex, this.verticesStart, this.verticesCount, this.indexStart, this.indexCount, tt, pt, !1);
+      clone(NN, nN) {
+        const eN = new fN(this.materialIndex, this.verticesStart, this.verticesCount, this.indexStart, this.indexCount, NN, nN, !1);
         if (!this.IsGlobal) {
-          const tt = this.I6();
-          if (!tt) return ht;
-          ht._boundingInfo = new bt.b(tt.minimum, tt.maximum)
+          const NN = this.L_();
+          if (!NN) return eN;
+          eN._boundingInfo = new uN.c(NN.minimum, NN.maximum)
         }
-        return ht
+        return eN
       }
       dispose() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._linesIndexBuffer && (this._mesh.bJ().Vr()._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null);
-        const pt = this._mesh.FX.indexOf(this);
-        this._mesh.FX.splice(pt, 1), this.resetDrawCache(void 0, tt)
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._linesIndexBuffer && (this._mesh.UW().zB()._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null);
+        const nN = this._mesh.vy.indexOf(this);
+        this._mesh.vy.splice(nN, 1), this.resetDrawCache(void 0, NN)
       }
       getClassName() {
         return "SubMesh"
       }
-      static CreateFromIndices(tt, pt, ht, Lt, Rt) {
-        let At = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bt = Number.MAX_VALUE,
-          Ut = -Number.MAX_VALUE;
-        const Gt = (Rt || Lt).UUt();
-        for (let et = pt; et < pt + ht; et++) {
-          const tt = Gt[et];
-          tt < bt && (bt = tt), tt > Ut && (Ut = tt)
+      static CreateFromIndices(NN, nN, eN, tN, ON) {
+        let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          uN = Number.MAX_VALUE,
+          KN = -Number.MAX_VALUE;
+        const HN = (ON || tN).WuN();
+        for (let FN = nN; FN < nN + eN; FN++) {
+          const NN = HN[FN];
+          NN < uN && (uN = NN), NN > KN && (KN = NN)
         }
-        return new kt(tt, bt, Ut - bt + 1, pt, ht, Lt, Rt, At)
+        return new fN(NN, uN, KN - uN + 1, nN, eN, tN, ON, VN)
       }
-    }(Lt = kt.prototype).projectToRef ?? (Lt.projectToRef = (0, et.j)("SubMesh", "projectToRef"))
+    }(tN = fN.prototype).projectToRef ?? (tN.projectToRef = (0, FN.i)("SubMesh", "projectToRef"))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

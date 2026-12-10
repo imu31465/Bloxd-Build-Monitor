@@ -1,107 +1,107 @@
 export const id = 231;
 export const ids = [231];
 export const modules = {
-  41927: (tt, pt, ht) => {
-    var Lt = ht(41933);
+  41927: (NN, nN, eN) => {
+    var tN = eN(41929);
 
-    function Rt(tt) {
-      for (var pt, ht, Rt = 0, At = tt.length, bt = 0; bt < tt.length;) {
-        for (pt = tt[bt], ht = 0; bt < At && tt[bt] === pt;) ++bt, ++ht;
-        Rt += Lt.log2(ht) / 7 | 0, Rt += Lt.log2(pt >>> 0) / 7 | 0, Rt += 2
+    function ON(NN) {
+      for (var nN, eN, ON = 0, VN = NN.length, uN = 0; uN < NN.length;) {
+        for (nN = NN[uN], eN = 0; uN < VN && NN[uN] === nN;) ++uN, ++eN;
+        ON += tN.log2(eN) / 7 | 0, ON += tN.log2(nN >>> 0) / 7 | 0, ON += 2
       }
-      return Rt
+      return ON
     }
-    pt.size = Rt, pt.encode = function(tt, pt) {
-      pt || (pt = new Uint8Array(Rt(tt)));
-      for (var ht, Lt, At = 0, bt = pt.length, Ut = 0; Ut < tt.length;) {
-        for (ht = tt[Ut], Lt = 0; Ut < tt.length && tt[Ut] === ht;) ++Ut, ++Lt;
-        for (; At < bt && Lt >= 128;) pt[At++] = 128 + (127 & Lt), Lt >>>= 7;
-        if (At >= bt) throw new Error("RLE buffer overflow");
-        for (pt[At++] = Lt, ht >>>= 0; At < bt && ht >= 128;) pt[At++] = 128 + (127 & ht), ht >>>= 7;
-        if (At >= bt) throw new Error("RLE buffer overflow");
-        pt[At++] = ht
+    nN.size = ON, nN.encode = function(NN, nN) {
+      nN || (nN = new Uint8Array(ON(NN)));
+      for (var eN, tN, VN = 0, uN = nN.length, KN = 0; KN < NN.length;) {
+        for (eN = NN[KN], tN = 0; KN < NN.length && NN[KN] === eN;) ++KN, ++tN;
+        for (; VN < uN && tN >= 128;) nN[VN++] = 128 + (127 & tN), tN >>>= 7;
+        if (VN >= uN) throw new Error("RLE buffer overflow");
+        for (nN[VN++] = tN, eN >>>= 0; VN < uN && eN >= 128;) nN[VN++] = 128 + (127 & eN), eN >>>= 7;
+        if (VN >= uN) throw new Error("RLE buffer overflow");
+        nN[VN++] = eN
       }
-      return pt
-    }, pt.decode = function(tt, pt) {
-      for (var ht, Lt, Rt, At, bt = pt.length, Ut = tt.length, Gt = 0, et = 0; et < Ut;) {
-        for (ht = 0, Lt = 0; et < Ut && tt[et] >= 128;) ht += (127 & tt[et++]) << Lt, Lt += 7;
-        if (ht += tt[et++] << Lt, et >= Ut) throw new Error("RLE buffer underrun");
-        if (Gt + ht > bt) throw new Error("Chunk buffer overflow");
-        for (Rt = 0, Lt = 0; et < Ut && tt[et] >= 128;) Rt += (127 & tt[et++]) << Lt, Lt += 7;
-        if (et >= Ut) throw new Error("RLE buffer underrun");
-        for (Rt += tt[et++] << Lt, At = 0; At < ht; ++At) pt[Gt++] = Rt
+      return nN
+    }, nN.decode = function(NN, nN) {
+      for (var eN, tN, ON, VN, uN = nN.length, KN = NN.length, HN = 0, FN = 0; FN < KN;) {
+        for (eN = 0, tN = 0; FN < KN && NN[FN] >= 128;) eN += (127 & NN[FN++]) << tN, tN += 7;
+        if (eN += NN[FN++] << tN, FN >= KN) throw new Error("RLE buffer underrun");
+        if (HN + eN > uN) throw new Error("Chunk buffer overflow");
+        for (ON = 0, tN = 0; FN < KN && NN[FN] >= 128;) ON += (127 & NN[FN++]) << tN, tN += 7;
+        if (FN >= KN) throw new Error("RLE buffer underrun");
+        for (ON += NN[FN++] << tN, VN = 0; VN < eN; ++VN) nN[HN++] = ON
       }
-      return pt
+      return nN
     }
   },
-  41933: (tt, pt) => {
-    function ht(tt) {
-      var pt = 32;
-      return (tt &= -tt) && pt--, 65535 & tt && (pt -= 16), 16711935 & tt && (pt -= 8), 252645135 & tt && (pt -= 4), 858993459 & tt && (pt -= 2), 1431655765 & tt && (pt -= 1), pt
+  41929: (NN, nN) => {
+    function eN(NN) {
+      var nN = 32;
+      return (NN &= -NN) && nN--, 65535 & NN && (nN -= 16), 16711935 & NN && (nN -= 8), 252645135 & NN && (nN -= 4), 858993459 & NN && (nN -= 2), 1431655765 & NN && (nN -= 1), nN
     }
-    pt.INT_BITS = 32, pt.INT_MAX = 2147483647, pt.INT_MIN = -1 << 31, pt.sign = function(tt) {
-      return (tt > 0) - (tt < 0)
-    }, pt.abs = function(tt) {
-      var pt = tt >> 31;
-      return (tt ^ pt) - pt
-    }, pt.min = function(tt, pt) {
-      return pt ^ (tt ^ pt) & -(tt < pt)
-    }, pt.max = function(tt, pt) {
-      return tt ^ (tt ^ pt) & -(tt < pt)
-    }, pt.isPow2 = function(tt) {
-      return !(tt & tt - 1) && !!tt
-    }, pt.log2 = function(tt) {
-      var pt, ht;
-      return pt = (tt > 65535) << 4, pt |= ht = ((tt >>>= pt) > 255) << 3, pt |= ht = ((tt >>>= ht) > 15) << 2, (pt |= ht = ((tt >>>= ht) > 3) << 1) | (tt >>>= ht) >> 1
-    }, pt.log10 = function(tt) {
-      return tt >= 1e9 ? 9 : tt >= 1e8 ? 8 : tt >= 1e7 ? 7 : tt >= 1e6 ? 6 : tt >= 1e5 ? 5 : tt >= 1e4 ? 4 : tt >= 1e3 ? 3 : tt >= 100 ? 2 : tt >= 10 ? 1 : 0
-    }, pt.popCount = function(tt) {
-      return 16843009 * ((tt = (858993459 & (tt -= tt >>> 1 & 1431655765)) + (tt >>> 2 & 858993459)) + (tt >>> 4) & 252645135) >>> 24
-    }, pt.countTrailingZeros = ht, pt.nextPow2 = function(tt) {
-      return tt += 0 === tt, --tt, tt |= tt >>> 1, tt |= tt >>> 2, tt |= tt >>> 4, tt |= tt >>> 8, (tt |= tt >>> 16) + 1
-    }, pt.prevPow2 = function(tt) {
-      return tt |= tt >>> 1, tt |= tt >>> 2, tt |= tt >>> 4, tt |= tt >>> 8, (tt |= tt >>> 16) - (tt >>> 1)
-    }, pt.parity = function(tt) {
-      return tt ^= tt >>> 16, tt ^= tt >>> 8, tt ^= tt >>> 4, 27030 >>> (tt &= 15) & 1
+    nN.INT_BITS = 32, nN.INT_MAX = 2147483647, nN.INT_MIN = -1 << 31, nN.sign = function(NN) {
+      return (NN > 0) - (NN < 0)
+    }, nN.abs = function(NN) {
+      var nN = NN >> 31;
+      return (NN ^ nN) - nN
+    }, nN.min = function(NN, nN) {
+      return nN ^ (NN ^ nN) & -(NN < nN)
+    }, nN.max = function(NN, nN) {
+      return NN ^ (NN ^ nN) & -(NN < nN)
+    }, nN.isPow2 = function(NN) {
+      return !(NN & NN - 1) && !!NN
+    }, nN.log2 = function(NN) {
+      var nN, eN;
+      return nN = (NN > 65535) << 4, nN |= eN = ((NN >>>= nN) > 255) << 3, nN |= eN = ((NN >>>= eN) > 15) << 2, (nN |= eN = ((NN >>>= eN) > 3) << 1) | (NN >>>= eN) >> 1
+    }, nN.log10 = function(NN) {
+      return NN >= 1e9 ? 9 : NN >= 1e8 ? 8 : NN >= 1e7 ? 7 : NN >= 1e6 ? 6 : NN >= 1e5 ? 5 : NN >= 1e4 ? 4 : NN >= 1e3 ? 3 : NN >= 100 ? 2 : NN >= 10 ? 1 : 0
+    }, nN.popCount = function(NN) {
+      return 16843009 * ((NN = (858993459 & (NN -= NN >>> 1 & 1431655765)) + (NN >>> 2 & 858993459)) + (NN >>> 4) & 252645135) >>> 24
+    }, nN.countTrailingZeros = eN, nN.nextPow2 = function(NN) {
+      return NN += 0 === NN, --NN, NN |= NN >>> 1, NN |= NN >>> 2, NN |= NN >>> 4, NN |= NN >>> 8, (NN |= NN >>> 16) + 1
+    }, nN.prevPow2 = function(NN) {
+      return NN |= NN >>> 1, NN |= NN >>> 2, NN |= NN >>> 4, NN |= NN >>> 8, (NN |= NN >>> 16) - (NN >>> 1)
+    }, nN.parity = function(NN) {
+      return NN ^= NN >>> 16, NN ^= NN >>> 8, NN ^= NN >>> 4, 27030 >>> (NN &= 15) & 1
     };
-    var Lt = new Array(256);
-    ! function(tt) {
-      for (var pt = 0; pt < 256; ++pt) {
-        var ht = pt,
-          Lt = pt,
-          Rt = 7;
-        for (ht >>>= 1; ht; ht >>>= 1) Lt <<= 1, Lt |= 1 & ht, --Rt;
-        tt[pt] = Lt << Rt & 255
+    var tN = new Array(256);
+    ! function(NN) {
+      for (var nN = 0; nN < 256; ++nN) {
+        var eN = nN,
+          tN = nN,
+          ON = 7;
+        for (eN >>>= 1; eN; eN >>>= 1) tN <<= 1, tN |= 1 & eN, --ON;
+        NN[nN] = tN << ON & 255
       }
-    }(Lt), pt.reverse = function(tt) {
-      return Lt[255 & tt] << 24 | Lt[tt >>> 8 & 255] << 16 | Lt[tt >>> 16 & 255] << 8 | Lt[tt >>> 24 & 255]
-    }, pt.interleave2 = function(tt, pt) {
-      return (tt = 1431655765 & ((tt = 858993459 & ((tt = 252645135 & ((tt = 16711935 & ((tt &= 65535) | tt << 8)) | tt << 4)) | tt << 2)) | tt << 1)) | (pt = 1431655765 & ((pt = 858993459 & ((pt = 252645135 & ((pt = 16711935 & ((pt &= 65535) | pt << 8)) | pt << 4)) | pt << 2)) | pt << 1)) << 1
-    }, pt.deinterleave2 = function(tt, pt) {
-      return (tt = 65535 & ((tt = 16711935 & ((tt = 252645135 & ((tt = 858993459 & ((tt = tt >>> pt & 1431655765) | tt >>> 1)) | tt >>> 2)) | tt >>> 4)) | tt >>> 16)) << 16 >> 16
-    }, pt.interleave3 = function(tt, pt, ht) {
-      return tt = 1227133513 & ((tt = 3272356035 & ((tt = 251719695 & ((tt = 4278190335 & ((tt &= 1023) | tt << 16)) | tt << 8)) | tt << 4)) | tt << 2), (tt |= (pt = 1227133513 & ((pt = 3272356035 & ((pt = 251719695 & ((pt = 4278190335 & ((pt &= 1023) | pt << 16)) | pt << 8)) | pt << 4)) | pt << 2)) << 1) | (ht = 1227133513 & ((ht = 3272356035 & ((ht = 251719695 & ((ht = 4278190335 & ((ht &= 1023) | ht << 16)) | ht << 8)) | ht << 4)) | ht << 2)) << 2
-    }, pt.deinterleave3 = function(tt, pt) {
-      return (tt = 1023 & ((tt = 4278190335 & ((tt = 251719695 & ((tt = 3272356035 & ((tt = tt >>> pt & 1227133513) | tt >>> 2)) | tt >>> 4)) | tt >>> 8)) | tt >>> 16)) << 22 >> 22
-    }, pt.nextCombination = function(tt) {
-      var pt = tt | tt - 1;
-      return pt + 1 | (~pt & -~pt) - 1 >>> ht(tt) + 1
+    }(tN), nN.reverse = function(NN) {
+      return tN[255 & NN] << 24 | tN[NN >>> 8 & 255] << 16 | tN[NN >>> 16 & 255] << 8 | tN[NN >>> 24 & 255]
+    }, nN.interleave2 = function(NN, nN) {
+      return (NN = 1431655765 & ((NN = 858993459 & ((NN = 252645135 & ((NN = 16711935 & ((NN &= 65535) | NN << 8)) | NN << 4)) | NN << 2)) | NN << 1)) | (nN = 1431655765 & ((nN = 858993459 & ((nN = 252645135 & ((nN = 16711935 & ((nN &= 65535) | nN << 8)) | nN << 4)) | nN << 2)) | nN << 1)) << 1
+    }, nN.deinterleave2 = function(NN, nN) {
+      return (NN = 65535 & ((NN = 16711935 & ((NN = 252645135 & ((NN = 858993459 & ((NN = NN >>> nN & 1431655765) | NN >>> 1)) | NN >>> 2)) | NN >>> 4)) | NN >>> 16)) << 16 >> 16
+    }, nN.interleave3 = function(NN, nN, eN) {
+      return NN = 1227133513 & ((NN = 3272356035 & ((NN = 251719695 & ((NN = 4278190335 & ((NN &= 1023) | NN << 16)) | NN << 8)) | NN << 4)) | NN << 2), (NN |= (nN = 1227133513 & ((nN = 3272356035 & ((nN = 251719695 & ((nN = 4278190335 & ((nN &= 1023) | nN << 16)) | nN << 8)) | nN << 4)) | nN << 2)) << 1) | (eN = 1227133513 & ((eN = 3272356035 & ((eN = 251719695 & ((eN = 4278190335 & ((eN &= 1023) | eN << 16)) | eN << 8)) | eN << 4)) | eN << 2)) << 2
+    }, nN.deinterleave3 = function(NN, nN) {
+      return (NN = 1023 & ((NN = 4278190335 & ((NN = 251719695 & ((NN = 3272356035 & ((NN = NN >>> nN & 1227133513) | NN >>> 2)) | NN >>> 4)) | NN >>> 8)) | NN >>> 16)) << 22 >> 22
+    }, nN.nextCombination = function(NN) {
+      var nN = NN | NN - 1;
+      return nN + 1 | (~nN & -~nN) - 1 >>> eN(NN) + 1
     }
   },
-  44656: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      emptyColumnHeight: () => ot,
-      loadHeatmapSchematic: () => It,
-      readSchematicBlocks: () => Qt
+  44594: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      emptyColumnHeight: () => XN,
+      loadHeatmapSchematic: () => YN,
+      readSchematicBlocks: () => gN
     });
-    var Lt = ht(3140),
-      Rt = ht.n(Lt),
-      At = ht(3103),
-      bt = ht(41927),
-      Ut = ht(864),
-      Gt = ht(11932),
-      et = ht(43945);
-    const kt = [{
+    var tN = eN(3231),
+      ON = eN.n(tN),
+      VN = eN(3190),
+      uN = eN(41927),
+      KN = eN(888),
+      HN = eN(12141),
+      FN = eN(43915);
+    const fN = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      mt = [{
+      rN = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: kt
+          fields: fN
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: kt
+          fields: fN
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...kt, {
+            fields: [...fN, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      Tt = Rt().Type.forSchema({
+      dN = ON().Type.forSchema({
         type: "record",
-        fields: mt
+        fields: rN
       }),
-      Ot = Rt().Type.forSchema({
+      LN = ON().Type.forSchema({
         type: "record",
-        fields: [...mt, {
+        fields: [...rN, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...kt, {
+              fields: [...fN, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,222 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: kt
+            fields: fN
           }
         }]
       }),
-      rt = 2,
-      ft = 6,
-      Kt = 16,
-      it = 4096,
-      qt = Ut.e.Bm,
-      ot = -2147483648;
-    async function It(tt) {
-      const pt = await (0, et.c)(),
-        ht = await Qt(new Uint8Array(await tt.arrayBuffer()), (tt => pt.get(tt)));
+      BN = 2,
+      jN = 6,
+      TN = 16,
+      hN = 4096,
+      RN = KN.d.Gr,
+      XN = -2147483648;
+    async function YN(NN) {
+      const nN = await (0, FN.d)(),
+        eN = await gN(new Uint8Array(await NN.arrayBuffer()), (NN => nN.get(NN)));
       return {
-        surface: ht.surface,
-        topDown: Bt(ht.columnTops)
+        surface: eN.surface,
+        topDown: iN(eN.columnTops)
       }
     }
-    async function Qt(tt, pt) {
-      var ht;
-      if (tt.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const Lt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength).getUint32(0, !0);
-      if (Lt > ft) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const Rt = (Lt >= rt ? Ot : Tt).decode(At.Um.from(tt.subarray(4)), 0).value;
-      if (!Rt) throw new Error("The file isn't a schematic.");
-      if (0 === Rt.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const Ut = null !== (ht = Rt.pasteOffset) && void 0 !== ht ? ht : {
+    async function gN(NN, nN) {
+      var eN;
+      if (NN.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const tN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength).getUint32(0, !0);
+      if (tN > jN) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const ON = (tN >= BN ? LN : dN).decode(VN.Lr.from(NN.subarray(4)), 0).value;
+      if (!ON) throw new Error("The file isn't a schematic.");
+      if (0 === ON.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const KN = null !== (eN = ON.pasteOffset) && void 0 !== eN ? eN : {
           x: 0,
           y: 0,
           z: 0
         },
-        Gt = [Ut.x, Ut.y, Ut.z].map((tt => Math.floor(tt / qt))),
-        et = Rt.chunkData.map((tt => ({
-          x: tt.x + Gt[0],
-          y: tt.y + Gt[1],
-          z: tt.z + Gt[2],
-          rle: tt.rle
+        HN = [KN.x, KN.y, KN.z].map((NN => Math.floor(NN / RN))),
+        FN = ON.chunkData.map((NN => ({
+          x: NN.x + HN[0],
+          y: NN.y + HN[1],
+          z: NN.z + HN[2],
+          rle: NN.rle
         }))),
-        kt = new Map;
-      for (const [At, Tt] of et.entries()) {
-        const tt = new Uint16Array(qt ** 3);
-        bt.decode(Tt.rle, tt), kt.set(`${Tt.x},${Tt.y},${Tt.z}`, tt), At % Kt === Kt - 1 && await Dt()
+        fN = new Map;
+      for (const [VN, dN] of FN.entries()) {
+        const NN = new Uint16Array(RN ** 3);
+        uN.decode(dN.rle, NN), fN.set(`${dN.x},${dN.y},${dN.z}`, NN), VN % TN === TN - 1 && await wN()
       }
-      const mt = (tt, pt, ht) => tt * qt * qt + pt * qt + ht,
-        it = (tt, pt, ht) => {
-          var Lt, Rt;
-          const At = Math.floor(tt / qt),
-            bt = Math.floor(pt / qt),
-            Ut = Math.floor(ht / qt);
-          return null !== (Lt = null === (Rt = kt.get(`${At},${bt},${Ut}`)) || void 0 === Rt ? void 0 : Rt[mt(tt - At * qt, pt - bt * qt, ht - Ut * qt)]) && void 0 !== Lt ? Lt : 0
+      const rN = (NN, nN, eN) => NN * RN * RN + nN * RN + eN,
+        hN = (NN, nN, eN) => {
+          var tN, ON;
+          const VN = Math.floor(NN / RN),
+            uN = Math.floor(nN / RN),
+            KN = Math.floor(eN / RN);
+          return null !== (tN = null === (ON = fN.get(`${VN},${uN},${KN}`)) || void 0 === ON ? void 0 : ON[rN(NN - VN * RN, nN - uN * RN, eN - KN * RN)]) && void 0 !== tN ? tN : 0
         },
-        It = new Map,
-        Qt = [],
-        Bt = [];
-      for (const [At, bt] of et.entries()) {
-        const tt = kt.get(`${bt.x},${bt.y},${bt.z}`),
-          ht = [bt.x * qt, bt.y * qt, bt.z * qt],
-          Lt = (pt, Lt, Rt) => pt < 0 || Lt < 0 || Rt < 0 || pt >= qt || Lt >= qt || Rt >= qt ? it(ht[0] + pt, ht[1] + Lt, ht[2] + Rt) : tt[mt(pt, Lt, Rt)],
-          Rt = `${bt.x},${bt.z}`;
-        let Ut = It.get(Rt);
-        void 0 === Ut && (Ut = {
-          chunkX: bt.x,
-          chunkZ: bt.z,
-          heights: new Int32Array(qt * qt).fill(ot),
-          colours: new Uint8Array(qt * qt * 3)
-        }, It.set(Rt, Ut));
-        for (let At = 0; At < qt; At++)
-          for (let Rt = 0; Rt < qt; Rt++)
-            for (let bt = 0; bt < qt; bt++) {
-              const Gt = tt[mt(At, Rt, bt)];
-              if (0 === Gt) continue;
-              const et = ht[0] + At,
-                kt = ht[1] + Rt,
-                Tt = ht[2] + bt,
-                Ot = pt(Gt);
-              if (null === Ot) continue;
-              const rt = bt * qt + At;
-              kt > Ut.heights[rt] && (Ut.heights[rt] = kt, Ut.colours.set(Ot, 3 * rt));
-              !Yt(Gt) && (Yt(Lt(At + 1, Rt, bt)) || Yt(Lt(At - 1, Rt, bt)) || Yt(Lt(At, Rt + 1, bt)) || Yt(Lt(At, Rt - 1, bt)) || Yt(Lt(At, Rt, bt + 1)) || Yt(Lt(At, Rt, bt - 1))) && (Qt.push(et, kt, Tt), Bt.push(Ot[0], Ot[1], Ot[2]))
+        YN = new Map,
+        gN = [],
+        iN = [];
+      for (const [VN, uN] of FN.entries()) {
+        const NN = fN.get(`${uN.x},${uN.y},${uN.z}`),
+          eN = [uN.x * RN, uN.y * RN, uN.z * RN],
+          tN = (nN, tN, ON) => nN < 0 || tN < 0 || ON < 0 || nN >= RN || tN >= RN || ON >= RN ? hN(eN[0] + nN, eN[1] + tN, eN[2] + ON) : NN[rN(nN, tN, ON)],
+          ON = `${uN.x},${uN.z}`;
+        let KN = YN.get(ON);
+        void 0 === KN && (KN = {
+          chunkX: uN.x,
+          chunkZ: uN.z,
+          heights: new Int32Array(RN * RN).fill(XN),
+          colours: new Uint8Array(RN * RN * 3)
+        }, YN.set(ON, KN));
+        for (let VN = 0; VN < RN; VN++)
+          for (let ON = 0; ON < RN; ON++)
+            for (let uN = 0; uN < RN; uN++) {
+              const HN = NN[rN(VN, ON, uN)];
+              if (0 === HN) continue;
+              const FN = eN[0] + VN,
+                fN = eN[1] + ON,
+                dN = eN[2] + uN,
+                LN = nN(HN);
+              if (null === LN) continue;
+              const BN = uN * RN + VN;
+              fN > KN.heights[BN] && (KN.heights[BN] = fN, KN.colours.set(LN, 3 * BN));
+              !JN(HN) && (JN(tN(VN + 1, ON, uN)) || JN(tN(VN - 1, ON, uN)) || JN(tN(VN, ON + 1, uN)) || JN(tN(VN, ON - 1, uN)) || JN(tN(VN, ON, uN + 1)) || JN(tN(VN, ON, uN - 1))) && (gN.push(FN, fN, dN), iN.push(LN[0], LN[1], LN[2]))
             }
-        At % Kt === Kt - 1 && await Dt()
+        VN % TN === TN - 1 && await wN()
       }
-      if (0 === Qt.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === gN.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: Rt.name,
+        name: ON.name,
         surface: {
-          positions: Int32Array.from(Qt),
-          colours: Uint8Array.from(Bt),
-          count: Qt.length / 3
+          positions: Int32Array.from(gN),
+          colours: Uint8Array.from(iN),
+          count: gN.length / 3
         },
-        columnTops: [...It.values()]
+        columnTops: [...YN.values()]
       }
     }
 
-    function Yt(tt) {
-      if (0 === tt) return !0;
-      const pt = Gt.g[tt];
-      return void 0 === pt || pt.sO || pt.transTex || !1 === pt.solid
+    function JN(NN) {
+      if (0 === NN) return !0;
+      const nN = HN.j[NN];
+      return void 0 === nN || nN.IL || nN.transTex || !1 === nN.solid
     }
 
-    function Bt(tt) {
-      let pt = 1 / 0,
-        ht = -1 / 0,
-        Lt = 1 / 0,
-        Rt = -1 / 0;
+    function iN(NN) {
+      let nN = 1 / 0,
+        eN = -1 / 0,
+        tN = 1 / 0,
+        ON = -1 / 0;
       for (const {
-          chunkX: rt,
-          chunkZ: ft,
-          heights: Kt
+          chunkX: BN,
+          chunkZ: jN,
+          heights: TN
         }
-        of tt) Kt.forEach(((tt, At) => {
-        if (tt === ot) return;
-        const bt = rt * qt + At % qt,
-          Ut = ft * qt + Math.floor(At / qt);
-        pt = Math.min(pt, bt), ht = Math.max(ht, bt), Lt = Math.min(Lt, Ut), Rt = Math.max(Rt, Ut)
+        of NN) TN.forEach(((NN, VN) => {
+        if (NN === XN) return;
+        const uN = BN * RN + VN % RN,
+          KN = jN * RN + Math.floor(VN / RN);
+        nN = Math.min(nN, uN), eN = Math.max(eN, uN), tN = Math.min(tN, KN), ON = Math.max(ON, KN)
       }));
-      const At = ht - pt + 1,
-        bt = Rt - Lt + 1,
-        Ut = Math.max(1, Math.ceil(At / it), Math.ceil(bt / it)),
-        Gt = Math.ceil(At / Ut),
-        et = Math.ceil(bt / Ut),
-        kt = document.createElement("canvas");
-      kt.width = Gt, kt.height = et;
-      const mt = kt.getContext("2d");
-      if (!mt) throw new Error("Couldn't draw the schematic from above.");
-      const Tt = mt.createImageData(Gt, et),
-        Ot = new Int32Array(Gt * et).fill(ot);
+      const VN = eN - nN + 1,
+        uN = ON - tN + 1,
+        KN = Math.max(1, Math.ceil(VN / hN), Math.ceil(uN / hN)),
+        HN = Math.ceil(VN / KN),
+        FN = Math.ceil(uN / KN),
+        fN = document.createElement("canvas");
+      fN.width = HN, fN.height = FN;
+      const rN = fN.getContext("2d");
+      if (!rN) throw new Error("Couldn't draw the schematic from above.");
+      const dN = rN.createImageData(HN, FN),
+        LN = new Int32Array(HN * FN).fill(XN);
       for (const {
-          chunkX: rt,
-          chunkZ: ft,
-          heights: Kt,
-          colours: it
+          chunkX: BN,
+          chunkZ: jN,
+          heights: TN,
+          colours: hN
         }
-        of tt) Kt.forEach(((tt, pt) => {
-        const Rt = rt * qt + pt % qt,
-          At = ft * qt + Math.floor(pt / qt),
-          bt = Math.floor((At - Lt) / Ut) * Gt + Math.floor((ht - Rt) / Ut);
-        tt === ot || tt <= Ot[bt] || (Ot[bt] = tt, Tt.data.set(it.subarray(3 * pt, 3 * pt + 3), 4 * bt), Tt.data[4 * bt + 3] = 255)
+        of NN) TN.forEach(((NN, nN) => {
+        const ON = BN * RN + nN % RN,
+          VN = jN * RN + Math.floor(nN / RN),
+          uN = Math.floor((VN - tN) / KN) * HN + Math.floor((eN - ON) / KN);
+        NN === XN || NN <= LN[uN] || (LN[uN] = NN, dN.data.set(hN.subarray(3 * nN, 3 * nN + 3), 4 * uN), dN.data[4 * uN + 3] = 255)
       }));
-      return mt.putImageData(Tt, 0, 0), {
-        maxX: ht,
-        minZ: Lt,
-        width: Gt * Ut,
-        depth: et * Ut,
-        canvas: kt
+      return rN.putImageData(dN, 0, 0), {
+        maxX: eN,
+        minZ: tN,
+        width: HN * KN,
+        depth: FN * KN,
+        canvas: fN
       }
     }
 
-    function Dt() {
-      return new Promise((tt => {
-        setTimeout(tt, 0)
+    function wN() {
+      return new Promise((NN => {
+        setTimeout(NN, 0)
       }))
     }
   },
-  43945: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt
+  43915: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON
     });
-    var Lt = ht(43951);
-    async function Rt() {
+    var tN = eN(43921);
+    async function ON() {
       const {
-        averageColors: tt
-      } = await ht.e(268).then((() => ht(37657)));
-      return new Lt.b(tt)
+        averageColors: NN
+      } = await eN.e(268).then((() => eN(37637)));
+      return new tN.e(NN)
     }
   },
-  43951: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      f: () => bt
+  43921: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      h: () => uN
     });
-    var Lt = ht(11932);
-    const Rt = {
+    var tN = eN(12141);
+    const ON = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      At = [150, 150, 150],
-      bt = -2147483648;
-    class Ut {
-      constructor(tt) {
-        this.averages = tt, this.byId = new Map
+      VN = [150, 150, 150],
+      uN = -2147483648;
+    class KN {
+      constructor(NN) {
+        this.averages = NN, this.byId = new Map
       }
-      get(tt) {
-        var pt, ht, bt, Ut, Gt;
-        const et = this.byId.get(tt);
-        if (void 0 !== et) return et;
-        const kt = null !== (pt = null === (ht = Lt.g[tt]) || void 0 === ht ? void 0 : ht.name) && void 0 !== pt ? pt : "",
-          mt = kt.split("|")[0],
-          Tt = null !== (bt = this.averages[kt]) && void 0 !== bt ? bt : this.averages[mt],
-          Ot = null !== (Ut = null !== (Gt = null === Tt || void 0 === Tt ? void 0 : Tt[0]) && void 0 !== Gt ? Gt : Rt[mt]) && void 0 !== Ut ? Ut : 0 === (null === Tt || void 0 === Tt ? void 0 : Tt.length) ? null : At;
-        return this.byId.set(tt, Ot), Ot
+      get(NN) {
+        var nN, eN, uN, KN, HN;
+        const FN = this.byId.get(NN);
+        if (void 0 !== FN) return FN;
+        const fN = null !== (nN = null === (eN = tN.j[NN]) || void 0 === eN ? void 0 : eN.name) && void 0 !== nN ? nN : "",
+          rN = fN.split("|")[0],
+          dN = null !== (uN = this.averages[fN]) && void 0 !== uN ? uN : this.averages[rN],
+          LN = null !== (KN = null !== (HN = null === dN || void 0 === dN ? void 0 : dN[0]) && void 0 !== HN ? HN : ON[rN]) && void 0 !== KN ? KN : 0 === (null === dN || void 0 === dN ? void 0 : dN.length) ? null : VN;
+        return this.byId.set(NN, LN), LN
       }
       getDrawnIds() {
-        const tt = new Uint8Array(65536);
-        for (let pt = 1; pt < 65536; pt++) void 0 !== Lt.g[pt] && null !== this.get(pt) && (tt[pt] = 1);
-        return tt
+        const NN = new Uint8Array(65536);
+        for (let nN = 1; nN < 65536; nN++) void 0 !== tN.j[nN] && null !== this.get(nN) && (NN[nN] = 1);
+        return NN
       }
-      drawPixel(tt, pt, ht, Lt, Rt, At) {
-        const Ut = function(tt, pt, ht) {
-            const Lt = tt - pt + (tt - ht);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * Lt))
-          }(Lt, Rt === bt ? Lt : Rt, At === bt ? Lt : At),
-          Gt = this.get(ht);
-        tt[pt] = Gt[0] * Ut, tt[pt + 1] = Gt[1] * Ut, tt[pt + 2] = Gt[2] * Ut, tt[pt + 3] = 255
+      drawPixel(NN, nN, eN, tN, ON, VN) {
+        const KN = function(NN, nN, eN) {
+            const tN = NN - nN + (NN - eN);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * tN))
+          }(tN, ON === uN ? tN : ON, VN === uN ? tN : VN),
+          HN = this.get(eN);
+        NN[nN] = HN[0] * KN, NN[nN + 1] = HN[1] * KN, NN[nN + 2] = HN[2] * KN, NN[nN + 3] = 255
       }
     }
   },
-  12051: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt,
-      c: () => At
+  12255: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      h: () => VN
     });
-    var Lt = ht(11984);
-    const Rt = "Air",
-      At = Object.freeze(new Lt.f(Rt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var tN = eN(12191);
+    const ON = "Air",
+      VN = Object.freeze(new tN.h(ON, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

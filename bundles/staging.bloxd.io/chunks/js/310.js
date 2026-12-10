@@ -1,28 +1,28 @@
 export const id = 310;
 export const ids = [310, 311];
 export const modules = {
-  45082: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => Tt
+  45025: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => fN,
+      c: () => dN
     });
-    var Lt = ht(44827),
-      Rt = ht(44835),
-      At = ht(41225),
-      bt = ht(41329),
-      Ut = ht(45084),
-      Gt = ht(45047),
-      et = ht(41278);
-    let kt = (() => {
-        var tt;
-        let pt, ht, Gt = Ut.d,
-          et = [],
-          kt = [],
-          mt = [],
-          Tt = [];
-        return tt = class extends Gt {
-          constructor(tt, pt, ht, Rt) {
-            super(tt, ht, Rt), this.groundColor = (0, Lt.l)(this, et, new bt.c(0, 0, 0)), this.direction = ((0, Lt.l)(this, kt), (0, Lt.l)(this, mt, void 0)), (0, Lt.l)(this, Tt), this.direction = pt || At.s.Up()
+    var tN = eN(44781),
+      ON = eN(44785),
+      VN = eN(41256),
+      uN = eN(41365),
+      KN = eN(45031),
+      HN = eN(44993),
+      FN = eN(41304);
+    let fN = (() => {
+        var NN;
+        let nN, eN, HN = KN.e,
+          FN = [],
+          fN = [],
+          rN = [],
+          dN = [];
+        return NN = class extends HN {
+          constructor(NN, nN, eN, ON) {
+            super(NN, eN, ON), this.groundColor = (0, tN.m)(this, FN, new uN.d(0, 0, 0)), this.direction = ((0, tN.m)(this, fN), (0, tN.m)(this, rN, void 0)), (0, tN.m)(this, dN), this.direction = nN || VN.q.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -30,332 +30,332 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(tt) {
-            return this.direction = At.s.Normalize(tt.subtract(At.s.Zero())), this.direction
+          setDirectionToTarget(NN) {
+            return this.direction = VN.q.Normalize(NN.subtract(VN.q.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(tt, pt) {
-            const ht = At.s.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", ht.x, ht.y, ht.z, 0, pt), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), pt), this
+          transferToEffect(NN, nN) {
+            const eN = VN.q.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", eN.x, eN.y, eN.z, 0, nN), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), nN), this
           }
-          transferToNodeMaterialEffect(tt, pt) {
-            const ht = At.s.Normalize(this.direction);
-            return tt.setFloat3(pt, ht.x, ht.y, ht.z), this
+          transferToNodeMaterialEffect(NN, nN) {
+            const eN = VN.q.Normalize(this.direction);
+            return NN.setFloat3(nN, eN.x, eN.y, eN.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = At.c.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = VN.d.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return Ut.d.LIGHTTYPEID_HEMISPHERICLIGHT
+            return KN.e.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(tt, pt) {
-            tt["HEMILIGHT" + pt] = !0
+          prepareLightSpecificDefines(NN, nN) {
+            NN["HEMILIGHT" + nN] = !0
           }
         }, (() => {
-          const At = "function" === typeof Symbol && Symbol.metadata ? Object.create(Gt[Symbol.metadata] ?? null) : void 0;
-          pt = [(0, Rt.m)()], ht = [(0, Rt.H)()], (0, Lt.h)(null, null, pt, {
+          const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(HN[Symbol.metadata] ?? null) : void 0;
+          nN = [(0, ON.h)()], eN = [(0, ON.w)()], (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: tt => "groundColor" in tt,
-              get: tt => tt.groundColor,
-              set: (tt, pt) => {
-                tt.groundColor = pt
+              has: NN => "groundColor" in NN,
+              get: NN => NN.groundColor,
+              set: (NN, nN) => {
+                NN.groundColor = nN
               }
             },
-            metadata: At
-          }, et, kt), (0, Lt.h)(null, null, ht, {
+            metadata: VN
+          }, FN, fN), (0, tN.i)(null, null, eN, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: tt => "direction" in tt,
-              get: tt => tt.direction,
-              set: (tt, pt) => {
-                tt.direction = pt
+              has: NN => "direction" in NN,
+              get: NN => NN.direction,
+              set: (NN, nN) => {
+                NN.direction = nN
               }
             },
-            metadata: At
-          }, mt, Tt), At && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: VN
+          }, rN, dN), VN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: At
+            value: VN
           })
-        })(), tt
+        })(), NN
       })(),
-      mt = !1;
+      rN = !1;
 
-    function Tt() {
-      mt || (mt = !0, Gt.c.AddNodeConstructor("Light_Type_3", ((tt, pt) => () => new kt(tt, At.s.Zero(), pt))), (0, et.e)("BABYLON.HemisphericLight", kt))
+    function dN() {
+      rN || (rN = !0, HN.e.AddNodeConstructor("Light_Type_3", ((NN, nN) => () => new fN(NN, VN.q.Zero(), nN))), (0, FN.e)("BABYLON.HemisphericLight", fN))
     }
   },
-  41955: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt
+  41956: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON
     });
-    var Lt = ht(41957);
-    class Rt {
-      static GetPlanes(tt) {
-        const pt = [];
-        for (let ht = 0; ht < 6; ht++) pt.push(new Lt.d(0, 0, 0, 0));
-        return Rt.GetPlanesToRef(tt, pt), pt
+    var tN = eN(41965);
+    class ON {
+      static GetPlanes(NN) {
+        const nN = [];
+        for (let eN = 0; eN < 6; eN++) nN.push(new tN.e(0, 0, 0, 0));
+        return ON.GetPlanesToRef(NN, nN), nN
       }
-      static GetNearPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[2], pt.normal.y = ht[7] + ht[6], pt.normal.z = ht[11] + ht[10], pt.d = ht[15] + ht[14], pt.normalize()
+      static GetNearPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] + eN[2], nN.normal.y = eN[7] + eN[6], nN.normal.z = eN[11] + eN[10], nN.d = eN[15] + eN[14], nN.normalize()
       }
-      static GetFarPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[2], pt.normal.y = ht[7] - ht[6], pt.normal.z = ht[11] - ht[10], pt.d = ht[15] - ht[14], pt.normalize()
+      static GetFarPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] - eN[2], nN.normal.y = eN[7] - eN[6], nN.normal.z = eN[11] - eN[10], nN.d = eN[15] - eN[14], nN.normalize()
       }
-      static GetLeftPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[0], pt.normal.y = ht[7] + ht[4], pt.normal.z = ht[11] + ht[8], pt.d = ht[15] + ht[12], pt.normalize()
+      static GetLeftPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] + eN[0], nN.normal.y = eN[7] + eN[4], nN.normal.z = eN[11] + eN[8], nN.d = eN[15] + eN[12], nN.normalize()
       }
-      static GetRightPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[0], pt.normal.y = ht[7] - ht[4], pt.normal.z = ht[11] - ht[8], pt.d = ht[15] - ht[12], pt.normalize()
+      static GetRightPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] - eN[0], nN.normal.y = eN[7] - eN[4], nN.normal.z = eN[11] - eN[8], nN.d = eN[15] - eN[12], nN.normalize()
       }
-      static GetTopPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[1], pt.normal.y = ht[7] - ht[5], pt.normal.z = ht[11] - ht[9], pt.d = ht[15] - ht[13], pt.normalize()
+      static GetTopPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] - eN[1], nN.normal.y = eN[7] - eN[5], nN.normal.z = eN[11] - eN[9], nN.d = eN[15] - eN[13], nN.normalize()
       }
-      static GetBottomPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[1], pt.normal.y = ht[7] + ht[5], pt.normal.z = ht[11] + ht[9], pt.d = ht[15] + ht[13], pt.normalize()
+      static GetBottomPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] + eN[1], nN.normal.y = eN[7] + eN[5], nN.normal.z = eN[11] + eN[9], nN.d = eN[15] + eN[13], nN.normalize()
       }
-      static GetPlanesToRef(tt, pt) {
-        Rt.GetNearPlaneToRef(tt, pt[0]), Rt.GetFarPlaneToRef(tt, pt[1]), Rt.GetLeftPlaneToRef(tt, pt[2]), Rt.GetRightPlaneToRef(tt, pt[3]), Rt.GetTopPlaneToRef(tt, pt[4]), Rt.GetBottomPlaneToRef(tt, pt[5])
+      static GetPlanesToRef(NN, nN) {
+        ON.GetNearPlaneToRef(NN, nN[0]), ON.GetFarPlaneToRef(NN, nN[1]), ON.GetLeftPlaneToRef(NN, nN[2]), ON.GetRightPlaneToRef(NN, nN[3]), ON.GetTopPlaneToRef(NN, nN[4]), ON.GetBottomPlaneToRef(NN, nN[5])
       }
-      static IsPointInFrustum(tt, pt) {
-        for (let ht = 0; ht < 6; ht++)
-          if (pt[ht].dotCoordinate(tt) < 0) return !1;
+      static IsPointInFrustum(NN, nN) {
+        for (let eN = 0; eN < 6; eN++)
+          if (nN[eN].dotCoordinate(NN) < 0) return !1;
         return !0
       }
     }
   },
-  41957: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt
+  41965: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON
     });
-    var Lt = ht(41225);
-    class Rt {
-      constructor(tt, pt, ht, Rt) {
-        this.normal = new Lt.s(tt, pt, ht), this.d = Rt
+    var tN = eN(41256);
+    class ON {
+      constructor(NN, nN, eN, ON) {
+        this.normal = new tN.q(NN, nN, eN), this.d = ON
       }
-      bUt() {
+      muN() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new Rt(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new ON(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let tt = this.normal.getHashCode();
-        return tt = 397 * tt ^ this.d, tt
+        let NN = this.normal.getHashCode();
+        return NN = 397 * NN ^ this.d, NN
       }
       normalize() {
-        const tt = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let pt = 0;
-        return 0 !== tt && (pt = 1 / tt), this.normal.x *= pt, this.normal.y *= pt, this.normal.z *= pt, this.d *= pt, this
+        const NN = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let nN = 0;
+        return 0 !== NN && (nN = 1 / NN), this.normal.x *= nN, this.normal.y *= nN, this.normal.z *= nN, this.d *= nN, this
       }
-      transform(tt) {
-        const pt = Rt._TmpMatrix;
-        tt.invertToRef(pt);
-        const ht = pt.m,
-          Lt = this.normal.x,
-          At = this.normal.y,
-          bt = this.normal.z,
-          Ut = this.d,
-          Gt = Lt * ht[0] + At * ht[1] + bt * ht[2] + Ut * ht[3],
-          et = Lt * ht[4] + At * ht[5] + bt * ht[6] + Ut * ht[7],
-          kt = Lt * ht[8] + At * ht[9] + bt * ht[10] + Ut * ht[11],
-          mt = Lt * ht[12] + At * ht[13] + bt * ht[14] + Ut * ht[15];
-        return new Rt(Gt, et, kt, mt)
+      transform(NN) {
+        const nN = ON._TmpMatrix;
+        NN.invertToRef(nN);
+        const eN = nN.m,
+          tN = this.normal.x,
+          VN = this.normal.y,
+          uN = this.normal.z,
+          KN = this.d,
+          HN = tN * eN[0] + VN * eN[1] + uN * eN[2] + KN * eN[3],
+          FN = tN * eN[4] + VN * eN[5] + uN * eN[6] + KN * eN[7],
+          fN = tN * eN[8] + VN * eN[9] + uN * eN[10] + KN * eN[11],
+          rN = tN * eN[12] + VN * eN[13] + uN * eN[14] + KN * eN[15];
+        return new ON(HN, FN, fN, rN)
       }
-      dotCoordinate(tt) {
-        return this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z + this.d
+      dotCoordinate(NN) {
+        return this.normal.x * NN.x + this.normal.y * NN.y + this.normal.z * NN.z + this.d
       }
-      copyFromPoints(tt, pt, ht) {
-        const Lt = pt.x - tt.x,
-          Rt = pt.y - tt.y,
-          At = pt.z - tt.z,
-          bt = ht.x - tt.x,
-          Ut = ht.y - tt.y,
-          Gt = ht.z - tt.z,
-          et = Rt * Gt - At * Ut,
-          kt = At * bt - Lt * Gt,
-          mt = Lt * Ut - Rt * bt,
-          Tt = Math.sqrt(et * et + kt * kt + mt * mt);
-        let Ot;
-        return Ot = 0 !== Tt ? 1 / Tt : 0, this.normal.x = et * Ot, this.normal.y = kt * Ot, this.normal.z = mt * Ot, this.d = -(this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z), this
+      copyFromPoints(NN, nN, eN) {
+        const tN = nN.x - NN.x,
+          ON = nN.y - NN.y,
+          VN = nN.z - NN.z,
+          uN = eN.x - NN.x,
+          KN = eN.y - NN.y,
+          HN = eN.z - NN.z,
+          FN = ON * HN - VN * KN,
+          fN = VN * uN - tN * HN,
+          rN = tN * KN - ON * uN,
+          dN = Math.sqrt(FN * FN + fN * fN + rN * rN);
+        let LN;
+        return LN = 0 !== dN ? 1 / dN : 0, this.normal.x = FN * LN, this.normal.y = fN * LN, this.normal.z = rN * LN, this.d = -(this.normal.x * NN.x + this.normal.y * NN.y + this.normal.z * NN.z), this
       }
-      isFrontFacingTo(tt, pt) {
-        return Lt.s.Dot(this.normal, tt) <= pt
+      isFrontFacingTo(NN, nN) {
+        return tN.q.Dot(this.normal, NN) <= nN
       }
-      signedDistanceTo(tt) {
-        return Lt.s.Dot(tt, this.normal) + this.d
+      signedDistanceTo(NN) {
+        return tN.q.Dot(NN, this.normal) + this.d
       }
-      static FromArray(tt) {
-        return new Rt(tt[0], tt[1], tt[2], tt[3])
+      static FromArray(NN) {
+        return new ON(NN[0], NN[1], NN[2], NN[3])
       }
-      static FromPoints(tt, pt, ht) {
-        const Lt = new Rt(0, 0, 0, 0);
-        return Lt.copyFromPoints(tt, pt, ht), Lt
+      static FromPoints(NN, nN, eN) {
+        const tN = new ON(0, 0, 0, 0);
+        return tN.copyFromPoints(NN, nN, eN), tN
       }
-      static FromPositionAndNormal(tt, pt) {
-        const ht = new Rt(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(tt, pt, ht)
+      static FromPositionAndNormal(NN, nN) {
+        const eN = new ON(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(NN, nN, eN)
       }
-      static FromPositionAndNormalToRef(tt, pt, ht) {
-        return ht.normal.Jw(pt), ht.normal.normalize(), ht.d = -tt.dot(ht.normal), ht
+      static FromPositionAndNormalToRef(NN, nN, eN) {
+        return eN.normal.bS(nN), eN.normal.normalize(), eN.d = -NN.dot(eN.normal), eN
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(tt, pt, ht) {
-        const Rt = -(pt.x * tt.x + pt.y * tt.y + pt.z * tt.z);
-        return Lt.s.Dot(ht, pt) + Rt
+      static SignedDistanceToPlaneFromPositionAndNormal(NN, nN, eN) {
+        const ON = -(nN.x * NN.x + nN.y * NN.y + nN.z * NN.z);
+        return tN.q.Dot(eN, nN) + ON
       }
     }
-    Rt._TmpMatrix = Lt.c.Identity()
+    ON._TmpMatrix = tN.d.Identity()
   },
-  42300: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
+  42293: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN
     });
-    class Lt {
-      constructor(tt, pt, ht, Lt) {
-        this.x = tt, this.y = pt, this.width = ht, this.height = Lt
+    class tN {
+      constructor(NN, nN, eN, tN) {
+        this.x = NN, this.y = nN, this.width = eN, this.height = tN
       }
-      toGlobal(tt, pt) {
-        return new Lt(this.x * tt, this.y * pt, this.width * tt, this.height * pt)
+      toGlobal(NN, nN) {
+        return new tN(this.x * NN, this.y * nN, this.width * NN, this.height * nN)
       }
-      toGlobalToRef(tt, pt, ht) {
-        return ht.x = this.x * tt, ht.y = this.y * pt, ht.width = this.width * tt, ht.height = this.height * pt, this
+      toGlobalToRef(NN, nN, eN) {
+        return eN.x = this.x * NN, eN.y = this.y * nN, eN.width = this.width * NN, eN.height = this.height * nN, this
       }
       clone() {
-        return new Lt(this.x, this.y, this.width, this.height)
+        return new tN(this.x, this.y, this.width, this.height)
       }
     }
   },
-  42956: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  42986: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN
     });
-    var Lt = ht(42964);
-    const Rt = (tt, pt, ht) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : ht && "object" === typeof tt ? {
-      ...tt
-    } : null : tt.clone(pt) : null;
-    class At {
-      static DeepCopy(tt, pt, ht, At) {
-        let bt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Ut = function(tt) {
-          const pt = [];
+    var tN = eN(42991);
+    const ON = (NN, nN, eN) => NN ? NN.getClassName && "Mesh" === NN.getClassName() ? null : !NN.getClassName || "SubMesh" !== NN.getClassName() && "PhysicsBody" !== NN.getClassName() ? NN.clone ? NN.clone() : Array.isArray(NN) ? NN.slice() : eN && "object" === typeof NN ? {
+      ...NN
+    } : null : NN.clone(nN) : null;
+    class VN {
+      static DeepCopy(NN, nN, eN, VN) {
+        let uN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const KN = function(NN) {
+          const nN = [];
           do {
-            const ht = Object.getOwnPropertyNames(tt);
-            for (const tt of ht) - 1 === pt.indexOf(tt) && pt.push(tt)
-          } while (tt = Object.getPrototypeOf(tt));
-          return pt
-        }(tt);
-        for (const et of Ut) {
-          if ("_" === et[0] && (!At || -1 === At.indexOf(et))) continue;
-          if (et.endsWith("Observable")) continue;
-          if (ht && -1 !== ht.indexOf(et)) continue;
-          const Ut = tt[et],
-            kt = typeof Ut;
-          if ("function" !== kt) try {
-            if ("object" === kt)
-              if (Ut instanceof Uint8Array) pt[et] = Uint8Array.from(Ut);
-              else if (Ut instanceof Array) {
-              if (pt[et] = [], Ut.length > 0)
-                if ("object" == typeof Ut[0])
-                  for (let tt = 0; tt < Ut.length; tt++) {
-                    const ht = Rt(Ut[tt], pt, bt); - 1 === pt[et].indexOf(ht) && pt[et].push(ht)
-                  } else pt[et] = Ut.slice(0)
-            } else pt[et] = Rt(Ut, pt, bt);
-            else pt[et] = Ut
-          } catch (Gt) {
-            Lt.c.Warn(Gt.message)
+            const eN = Object.getOwnPropertyNames(NN);
+            for (const NN of eN) - 1 === nN.indexOf(NN) && nN.push(NN)
+          } while (NN = Object.getPrototypeOf(NN));
+          return nN
+        }(NN);
+        for (const FN of KN) {
+          if ("_" === FN[0] && (!VN || -1 === VN.indexOf(FN))) continue;
+          if (FN.endsWith("Observable")) continue;
+          if (eN && -1 !== eN.indexOf(FN)) continue;
+          const KN = NN[FN],
+            fN = typeof KN;
+          if ("function" !== fN) try {
+            if ("object" === fN)
+              if (KN instanceof Uint8Array) nN[FN] = Uint8Array.from(KN);
+              else if (KN instanceof Array) {
+              if (nN[FN] = [], KN.length > 0)
+                if ("object" == typeof KN[0])
+                  for (let NN = 0; NN < KN.length; NN++) {
+                    const eN = ON(KN[NN], nN, uN); - 1 === nN[FN].indexOf(eN) && nN[FN].push(eN)
+                  } else nN[FN] = KN.slice(0)
+            } else nN[FN] = ON(KN, nN, uN);
+            else nN[FN] = KN
+          } catch (HN) {
+            tN.c.Warn(HN.message)
           }
         }
       }
     }
   },
-  42119: (tt, pt, ht) => {
-    function Lt() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
-        const pt = 16 * Math.random() | 0;
-        return ("x" === tt ? pt : 3 & pt | 8).toString(16)
+  42121: (NN, nN, eN) => {
+    function tN() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (NN => {
+        const nN = 16 * Math.random() | 0;
+        return ("x" === NN ? nN : 3 & nN | 8).toString(16)
       }))
     }
-    ht.d(pt, {
-      e: () => Lt
+    eN.d(nN, {
+      c: () => tN
     })
   },
-  42964: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
+  42991: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN
     });
-    class Lt {
-      static _CheckLimit(tt, pt) {
-        let ht = Lt._LogLimitOutputs[tt];
-        return ht ? ht.current++ : (ht = {
-          limit: pt,
+    class tN {
+      static _CheckLimit(NN, nN) {
+        let eN = tN._LogLimitOutputs[NN];
+        return eN ? eN.current++ : (eN = {
+          limit: nN,
           current: 1
-        }, Lt._LogLimitOutputs[tt] = ht), ht.current <= ht.limit
+        }, tN._LogLimitOutputs[NN] = eN), eN.current <= eN.limit
       }
-      static _GenerateLimitMessage(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const ht = Lt._LogLimitOutputs[tt];
-        if (!ht || !Lt.MessageLimitReached) return;
-        const Rt = this._Levels[pt];
-        ht.current === ht.limit && Lt[Rt.name](Lt.MessageLimitReached.replace(/%LIMIT%/g, "" + ht.limit).replace(/%TYPE%/g, Rt.name ?? ""))
+      static _GenerateLimitMessage(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const eN = tN._LogLimitOutputs[NN];
+        if (!eN || !tN.MessageLimitReached) return;
+        const ON = this._Levels[nN];
+        eN.current === eN.limit && tN[ON.name](tN.MessageLimitReached.replace(/%LIMIT%/g, "" + eN.limit).replace(/%TYPE%/g, ON.name ?? ""))
       }
-      static _AddLogEntry(tt) {
-        Lt._LogCache = tt + Lt._LogCache, Lt.OnNewCacheEntry && Lt.OnNewCacheEntry(tt)
+      static _AddLogEntry(NN) {
+        tN._LogCache = NN + tN._LogCache, tN.OnNewCacheEntry && tN.OnNewCacheEntry(NN)
       }
-      static _FormatMessage(tt) {
-        const pt = tt => tt < 10 ? "0" + tt : "" + tt,
-          ht = new Date;
-        return "[" + pt(ht.getHours()) + ":" + pt(ht.getMinutes()) + ":" + pt(ht.getSeconds()) + "]: " + tt
+      static _FormatMessage(NN) {
+        const nN = NN => NN < 10 ? "0" + NN : "" + NN,
+          eN = new Date;
+        return "[" + nN(eN.getHours()) + ":" + nN(eN.getMinutes()) + ":" + nN(eN.getSeconds()) + "]: " + NN
       }
-      static _LogDisabled(tt, pt) {}
+      static _LogDisabled(NN, nN) {}
       static _LogEnabled() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          pt = arguments.length > 1 ? arguments[1] : void 0,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        const Rt = Array.isArray(pt) ? pt[0] : pt;
-        if (void 0 !== ht && !Lt._CheckLimit(Rt, ht)) return;
-        const At = Lt._FormatMessage(Rt),
-          bt = this._Levels[tt],
-          Ut = Array.isArray(pt) ? pt.slice(1) : [];
-        bt.logFunc && bt.logFunc("BJS - " + At, ...Ut);
-        const Gt = `<div style='color:${bt.color}'>${At}</div><br>`;
-        Lt._AddLogEntry(Gt), Lt._GenerateLimitMessage(Rt, tt)
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          nN = arguments.length > 1 ? arguments[1] : void 0,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
+        const ON = Array.isArray(nN) ? nN[0] : nN;
+        if (void 0 !== eN && !tN._CheckLimit(ON, eN)) return;
+        const VN = tN._FormatMessage(ON),
+          uN = this._Levels[NN],
+          KN = Array.isArray(nN) ? nN.slice(1) : [];
+        uN.logFunc && uN.logFunc("BJS - " + VN, ...KN);
+        const HN = `<div style='color:${uN.color}'>${VN}</div><br>`;
+        tN._AddLogEntry(HN), tN._GenerateLimitMessage(ON, NN)
       }
       static get LogCache() {
-        return Lt._LogCache
+        return tN._LogCache
       }
       static ClearLogCache() {
-        Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt.errorsCount = 0
+        tN._LogCache = "", tN._LogLimitOutputs = {}, tN.errorsCount = 0
       }
-      static set LogLevels(tt) {
-        Lt.Log = Lt._LogDisabled, Lt.Warn = Lt._LogDisabled, Lt.Error = Lt._LogDisabled;
-        const pt = [Lt.MessageLogLevel, Lt.WarningLogLevel, Lt.ErrorLogLevel];
-        for (const ht of pt)
-          if ((tt & ht) === ht) {
-            const tt = this._Levels[ht];
-            Lt[tt.name] = Lt._LogEnabled.bind(Lt, ht)
+      static set LogLevels(NN) {
+        tN.Log = tN._LogDisabled, tN.Warn = tN._LogDisabled, tN.Error = tN._LogDisabled;
+        const nN = [tN.MessageLogLevel, tN.WarningLogLevel, tN.ErrorLogLevel];
+        for (const eN of nN)
+          if ((NN & eN) === eN) {
+            const NN = this._Levels[eN];
+            tN[NN.name] = tN._LogEnabled.bind(tN, eN)
           }
       }
     }
-    Lt.NoneLogLevel = 0, Lt.MessageLogLevel = 1, Lt.WarningLogLevel = 2, Lt.ErrorLogLevel = 4, Lt.AllLogLevel = 7, Lt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt._Levels = [{}, {
+    tN.NoneLogLevel = 0, tN.MessageLogLevel = 1, tN.WarningLogLevel = 2, tN.ErrorLogLevel = 4, tN.AllLogLevel = 7, tN.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tN._LogCache = "", tN._LogLimitOutputs = {}, tN._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -367,102 +367,102 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], Lt.errorsCount = 0, Lt.Log = Lt._LogEnabled.bind(Lt, Lt.MessageLogLevel), Lt.Warn = Lt._LogEnabled.bind(Lt, Lt.WarningLogLevel), Lt.Error = Lt._LogEnabled.bind(Lt, Lt.ErrorLogLevel)
+    }], tN.errorsCount = 0, tN.Log = tN._LogEnabled.bind(tN, tN.MessageLogLevel), tN.Warn = tN._LogEnabled.bind(tN, tN.WarningLogLevel), tN.Error = tN._LogEnabled.bind(tN, tN.ErrorLogLevel)
   },
-  68400: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CreateScreenshot: () => gt,
-      CreateScreenshotAsync: () => Ft,
-      CreateScreenshotForFrameGraphAsync: () => yt,
-      CreateScreenshotUsingRenderTarget: () => vt,
-      CreateScreenshotUsingRenderTargetAsync: () => Zt,
-      CreateScreenshotWithResizeAsync: () => nt,
-      RegisterScreenshotTools: () => Ht,
-      ScreenshotTools: () => wt
+  68497: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      CreateScreenshot: () => pN,
+      CreateScreenshotAsync: () => vN,
+      CreateScreenshotForFrameGraphAsync: () => UN,
+      CreateScreenshotUsingRenderTarget: () => SN,
+      CreateScreenshotUsingRenderTargetAsync: () => kN,
+      CreateScreenshotWithResizeAsync: () => IN,
+      RegisterScreenshotTools: () => aN,
+      ScreenshotTools: () => lN
     });
-    var Lt = ht(45318),
-      Rt = ht(57985),
-      At = ht(57969),
-      bt = ht(44854),
-      Ut = ht(57978),
-      Gt = ht(41251),
-      et = ht(41225);
-    class kt extends Ut.g {
-      static _GetDefines(tt) {
-        if (!tt) return null;
-        return tt.extractDriverInfo().toLowerCase().indexOf("mali") > -1 ? "#define MALI 1\n" : null
+    var tN = eN(45237),
+      ON = eN(58050),
+      VN = eN(58031),
+      uN = eN(44795),
+      KN = eN(58033),
+      HN = eN(41274),
+      FN = eN(41256);
+    class fN extends KN.f {
+      static _GetDefines(NN) {
+        if (!NN) return null;
+        return NN.extractDriverInfo().toLowerCase().indexOf("mali") > -1 ? "#define MALI 1\n" : null
       }
-      _gatherImports(tt, pt) {
-        tt ? (this._webGPUReady = !0, pt.push(Promise.all([ht.e(741).then((() => ht(68658))), ht.e(742).then((() => ht(68665)))]))) : pt.push(Promise.all([ht.e(743).then((() => ht(68670))), ht.e(744).then((() => ht(68672)))]))
+      _gatherImports(NN, nN) {
+        NN ? (this._webGPUReady = !0, nN.push(Promise.all([eN.e(741).then((() => eN(68762))), eN.e(742).then((() => eN(68764)))]))) : nN.push(Promise.all([eN.e(743).then((() => eN(68772))), eN.e(744).then((() => eN(68779)))]))
       }
-      constructor(tt) {
-        const pt = {
+      constructor(NN) {
+        const nN = {
           ...arguments.length > 2 ? arguments[2] : void 0,
-          name: tt,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || Gt.d.LastCreatedEngine,
+          name: NN,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || HN.e.LastCreatedEngine,
           useShaderStore: !0,
           useAsPostProcess: !0,
-          vertexShader: kt.VertexUrl,
-          fragmentShader: kt.FragmentUrl,
-          uniforms: kt.Uniforms
+          vertexShader: fN.VertexUrl,
+          fragmentShader: fN.FragmentUrl,
+          uniforms: fN.Uniforms
         };
         super({
-          ...pt,
-          defines: kt._GetDefines(pt.engine)
-        }), this.texelSize = new et.p(0, 0)
+          ...nN,
+          defines: fN._GetDefines(nN.engine)
+        }), this.texelSize = new FN.p(0, 0)
       }
       bind() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        super.bind(tt), this._drawWrapper.effect.setFloat2("texelSize", this.texelSize.x, this.texelSize.y)
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        super.bind(NN), this._drawWrapper.effect.setFloat2("texelSize", this.texelSize.x, this.texelSize.y)
       }
     }
-    kt.VertexUrl = "fxaa", kt.FragmentUrl = "fxaa", kt.Uniforms = ["texelSize"];
-    class mt extends At.b {
+    fN.VertexUrl = "fxaa", fN.FragmentUrl = "fxaa", fN.Uniforms = ["texelSize"];
+    class rN extends VN.d {
       getClassName() {
         return "FxaaPostProcess"
       }
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Rt = arguments.length > 3 ? arguments[3] : void 0,
-          At = arguments.length > 4 ? arguments[4] : void 0,
-          bt = arguments.length > 5 ? arguments[5] : void 0,
-          Ut = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const Gt = {
-          uniforms: kt.Uniforms,
-          size: "number" === typeof pt ? pt : void 0,
-          camera: ht,
-          samplingMode: Rt || Lt.d.BILINEAR_SAMPLINGMODE,
-          engine: At,
-          reusable: bt,
-          textureType: Ut,
-          ...pt
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          ON = arguments.length > 3 ? arguments[3] : void 0,
+          VN = arguments.length > 4 ? arguments[4] : void 0,
+          uN = arguments.length > 5 ? arguments[5] : void 0,
+          KN = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        const HN = {
+          uniforms: fN.Uniforms,
+          size: "number" === typeof nN ? nN : void 0,
+          camera: eN,
+          samplingMode: ON || tN.d.BILINEAR_SAMPLINGMODE,
+          engine: VN,
+          reusable: uN,
+          textureType: KN,
+          ...nN
         };
-        super(tt, kt.FragmentUrl, {
-          effectWrapper: "number" !== typeof pt && pt.effectWrapper ? void 0 : new kt(tt, At, Gt),
-          ...Gt
-        }), this.onApplyObservable.add((tt => {
+        super(NN, fN.FragmentUrl, {
+          effectWrapper: "number" !== typeof nN && nN.effectWrapper ? void 0 : new fN(NN, VN, HN),
+          ...HN
+        }), this.onApplyObservable.add((NN => {
           this._effectWrapper.texelSize = this.texelSize
         }))
       }
-      static _Parse(tt, pt, ht, Lt) {
-        return bt.d.Parse((() => new mt(tt.name, tt.options, pt, tt.renderTargetSamplingMode, ht.Vr(), tt.reusable)), tt, ht, Lt)
+      static _Parse(NN, nN, eN, tN) {
+        return uN.b.Parse((() => new rN(NN.name, NN.options, nN, NN.renderTargetSamplingMode, eN.zB(), NN.reusable)), NN, eN, tN)
       }
     }
-    var Tt = ht(42964),
-      Ot = ht(44928),
-      rt = ht(57996),
-      ft = ht(57983),
-      Kt = ht(44734);
-    const it = 0;
-    class qt {
-      constructor(tt, pt, ht) {
-        this.name = tt, this._parentTask = pt, this._context = ht, this.disabled = !1
+    var dN = eN(42991),
+      LN = eN(44874),
+      BN = eN(58061),
+      jN = eN(58041),
+      TN = eN(44668);
+    const hN = 0;
+    class RN {
+      constructor(NN, nN, eN) {
+        this.name = NN, this._parentTask = nN, this._context = eN, this.disabled = !1
       }
-      setInitializeFunc(tt) {
-        this._initFunc = tt
+      setInitializeFunc(NN) {
+        this._initFunc = NN
       }
-      setExecuteFunc(tt) {
-        this._executeFunc = tt
+      setExecuteFunc(NN) {
+        this._executeFunc = NN
       }
       _execute() {
         this.disabled || this._executeFunc(this._context)
@@ -475,27 +475,27 @@ export const modules = {
       }
       _dispose() {}
     }
-    class ot extends qt {
-      static IsObjectListPass(tt) {
-        return void 0 !== tt.setObjectList
+    class XN extends RN {
+      static IsObjectListPass(NN) {
+        return void 0 !== NN.setObjectList
       }
       get objectList() {
         return this._objectList
       }
-      setObjectList(tt) {
-        this._objectList = tt
+      setObjectList(NN) {
+        this._objectList = NN
       }
-      constructor(tt, pt, ht, Lt) {
-        super(tt, pt, ht), this._engine = Lt
+      constructor(NN, nN, eN, tN) {
+        super(NN, nN, eN), this._engine = tN
       }
       _isValid() {
-        const tt = super._isValid();
-        return tt || (void 0 !== this._objectList ? null : "Object list is not set (call setObjectList to set it)")
+        const NN = super._isValid();
+        return NN || (void 0 !== this._objectList ? null : "Object list is not set (call setObjectList to set it)")
       }
     }
-    class It extends qt {
-      static IsRenderPass(tt) {
-        return void 0 !== tt.setRenderTarget
+    class YN extends RN {
+      static IsRenderPass(NN) {
+        return void 0 !== NN.setRenderTarget
       }
       get renderTarget() {
         return this._renderTarget
@@ -506,34 +506,34 @@ export const modules = {
       get frameGraphRenderTarget() {
         return this._frameGraphRenderTarget
       }
-      constructor(tt, pt, ht, Lt) {
-        super(tt, pt, ht), this._dependencies = new Set, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._engine = Lt
+      constructor(NN, nN, eN, tN) {
+        super(NN, nN, eN), this._dependencies = new Set, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._engine = tN
       }
-      setRenderTarget(tt) {
-        this._renderTarget = tt
+      setRenderTarget(NN) {
+        this._renderTarget = NN
       }
-      setRenderTargetDepth(tt) {
-        this._renderTargetDepth = tt
+      setRenderTargetDepth(NN) {
+        this._renderTargetDepth = NN
       }
-      addDependencies(tt) {
-        if (void 0 !== tt)
-          if (Array.isArray(tt))
-            for (const pt of tt) this._dependencies.add(pt);
-          else this._dependencies.add(tt)
+      addDependencies(NN) {
+        if (void 0 !== NN)
+          if (Array.isArray(NN))
+            for (const nN of NN) this._dependencies.add(nN);
+          else this._dependencies.add(NN)
       }
-      collectDependencies(tt) {
-        const pt = this._dependencies.keys();
-        for (let ht = pt.next(); !0 !== ht.done; ht = pt.next()) tt.add(ht.value);
+      collectDependencies(NN) {
+        const nN = this._dependencies.keys();
+        for (let eN = nN.next(); !0 !== eN.done; eN = nN.next()) NN.add(eN.value);
         if (void 0 !== this._renderTarget)
           if (Array.isArray(this._renderTarget))
-            for (const ht of this._renderTarget) void 0 !== ht && tt.add(ht);
-          else tt.add(this._renderTarget);
-        void 0 !== this._renderTargetDepth && tt.add(this._renderTargetDepth)
+            for (const eN of this._renderTarget) void 0 !== eN && NN.add(eN);
+          else NN.add(this._renderTarget);
+        void 0 !== this._renderTargetDepth && NN.add(this._renderTargetDepth)
       }
-      setOutputLayerAndFaceIndices(tt) {
-        const pt = this.frameGraphRenderTarget.renderTargetWrapper;
-        if (pt)
-          for (const ht of tt) pt.setLayerAndFaceIndex(ht.targetIndex, ht.layerIndex, ht.faceIndex)
+      setOutputLayerAndFaceIndices(NN) {
+        const nN = this.frameGraphRenderTarget.renderTargetWrapper;
+        if (nN)
+          for (const eN of NN) nN.setLayerAndFaceIndex(eN.targetIndex, eN.layerIndex, eN.faceIndex)
       }
       _initialize() {
         this._frameGraphRenderTarget = this._context.createRenderTarget(this.name, this._renderTarget, this._renderTargetDepth, this.depthReadOnly, this.stencilReadOnly), super._initialize()
@@ -542,26 +542,26 @@ export const modules = {
         this._context.bindRenderTarget(this._frameGraphRenderTarget), super._execute(), this._context.restoreDefaultFramebuffer()
       }
       _isValid() {
-        const tt = super._isValid();
-        return tt || (void 0 !== this._renderTarget || void 0 !== this.renderTargetDepth ? null : "Render target and render target depth cannot both be undefined.")
+        const NN = super._isValid();
+        return NN || (void 0 !== this._renderTarget || void 0 !== this.renderTargetDepth ? null : "Render target and render target depth cannot both be undefined.")
       }
       _dispose() {
         this._frameGraphRenderTarget?.dispose()
       }
     }
-    var Qt = ht(41258);
-    class Yt {
+    var gN = eN(41280);
+    class JN {
       get name() {
         return this._name
       }
-      set name(tt) {
-        this._name = tt
+      set name(NN) {
+        this._name = NN
       }
       get disabled() {
         return this._disabled
       }
-      set disabled(tt) {
-        this._disabled = tt
+      set disabled(NN) {
+        this._disabled = NN
       }
       get passes() {
         return this._passes
@@ -581,61 +581,61 @@ export const modules = {
       dispose() {
         this._reset(), this.onTexturesAllocatedObservable.clear(), this.onBeforeTaskExecute.clear(), this.onAfterTaskExecute.clear()
       }
-      constructor(tt, pt) {
-        this._passes = [], this._passesDisabled = [], this._disabled = !1, this.onTexturesAllocatedObservable = new Qt.c, this.onBeforeTaskExecute = new Qt.c, this.onAfterTaskExecute = new Qt.c, this.name = tt, this._frameGraph = pt, this._reset()
+      constructor(NN, nN) {
+        this._passes = [], this._passesDisabled = [], this._disabled = !1, this.onTexturesAllocatedObservable = new gN.c, this.onBeforeTaskExecute = new gN.c, this.onAfterTaskExecute = new gN.c, this.name = NN, this._frameGraph = nN, this._reset()
       }
       _reset() {
-        for (const tt of this._passes) tt._dispose();
-        for (const tt of this._passesDisabled) tt._dispose();
+        for (const NN of this._passes) NN._dispose();
+        for (const NN of this._passesDisabled) NN._dispose();
         this._passes.length = 0, this._passesDisabled.length = 0
       }
-      _addPass(tt, pt) {
-        pt ? this._passesDisabled.push(tt) : this._passes.push(tt)
+      _addPass(NN, nN) {
+        nN ? this._passesDisabled.push(NN) : this._passes.push(NN)
       }
       _checkTask() {
-        let tt, pt = null,
-          ht = null;
-        for (const Ut of this._passes) {
-          const Lt = Ut._isValid();
-          if (Lt) throw new Error(`Pass "${Ut.name}" is not valid. ${Lt}`);
-          if (It.IsRenderPass(Ut)) {
-            const tt = Array.isArray(Ut.renderTarget) ? Ut.renderTarget : [Ut.renderTarget];
-            pt = [];
-            for (const ht of tt) void 0 !== ht && pt.push(this._frameGraph.textureManager.getTextureFromHandle(ht));
-            ht = void 0 !== Ut.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(Ut.renderTargetDepth) : null
-          } else ot.IsObjectListPass(Ut) && (tt = Ut.objectList)
+        let NN, nN = null,
+          eN = null;
+        for (const KN of this._passes) {
+          const tN = KN._isValid();
+          if (tN) throw new Error(`Pass "${KN.name}" is not valid. ${tN}`);
+          if (YN.IsRenderPass(KN)) {
+            const NN = Array.isArray(KN.renderTarget) ? KN.renderTarget : [KN.renderTarget];
+            nN = [];
+            for (const eN of NN) void 0 !== eN && nN.push(this._frameGraph.textureManager.getTextureFromHandle(eN));
+            eN = void 0 !== KN.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(KN.renderTargetDepth) : null
+          } else XN.IsObjectListPass(KN) && (NN = KN.objectList)
         }
-        let Lt, Rt = null,
-          At = [],
-          bt = null;
-        for (const Ut of this._passesDisabled) {
-          const tt = Ut._isValid();
-          if (tt) throw new Error(`Pass "${Ut.name}" is not valid. ${tt}`);
-          if (It.IsRenderPass(Ut)) {
-            const tt = Array.isArray(Ut.renderTarget) ? Ut.renderTarget : [Ut.renderTarget];
-            Rt = [];
-            for (const pt of tt) void 0 !== pt && Rt.push(this._frameGraph.textureManager.getTextureFromHandle(pt));
-            At = tt, bt = void 0 !== Ut.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(Ut.renderTargetDepth) : null
-          } else ot.IsObjectListPass(Ut) && (Lt = Ut.objectList)
+        let tN, ON = null,
+          VN = [],
+          uN = null;
+        for (const KN of this._passesDisabled) {
+          const NN = KN._isValid();
+          if (NN) throw new Error(`Pass "${KN.name}" is not valid. ${NN}`);
+          if (YN.IsRenderPass(KN)) {
+            const NN = Array.isArray(KN.renderTarget) ? KN.renderTarget : [KN.renderTarget];
+            ON = [];
+            for (const nN of NN) void 0 !== nN && ON.push(this._frameGraph.textureManager.getTextureFromHandle(nN));
+            VN = NN, uN = void 0 !== KN.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(KN.renderTargetDepth) : null
+          } else XN.IsObjectListPass(KN) && (tN = KN.objectList)
         }
         if (this._passesDisabled.length > 0) {
-          if (!this._checkSameRenderTarget(pt, Rt)) {
-            let tt = !0;
-            for (const pt of At)
-              if (void 0 !== pt && !this._frameGraph.textureManager.isHistoryTexture(pt)) {
-                tt = !1;
+          if (!this._checkSameRenderTarget(nN, ON)) {
+            let NN = !0;
+            for (const nN of VN)
+              if (void 0 !== nN && !this._frameGraph.textureManager.isHistoryTexture(nN)) {
+                NN = !1;
                 break
-              } if (!tt) throw new Error(`The output texture of the task "${this.name}" is different when it is enabled or disabled.`)
+              } if (!NN) throw new Error(`The output texture of the task "${this.name}" is different when it is enabled or disabled.`)
           }
-          if (ht !== bt && null !== bt) throw new Error(`The output depth texture of the task "${this.name}" is different when it is enabled or disabled.`);
-          if (tt !== Lt && null !== Lt) throw new Error(`The output object list of the task "${this.name}" is different when it is enabled or disabled.`)
+          if (eN !== uN && null !== uN) throw new Error(`The output depth texture of the task "${this.name}" is different when it is enabled or disabled.`);
+          if (NN !== tN && null !== tN) throw new Error(`The output object list of the task "${this.name}" is different when it is enabled or disabled.`)
         }
       }
       _execute() {
-        const tt = this._disabled && this._passesDisabled.length > 0 ? this._passesDisabled : this._passes;
+        const NN = this._disabled && this._passesDisabled.length > 0 ? this._passesDisabled : this._passes;
         this.onBeforeTaskExecute.notifyObservers(this), this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
         try {
-          for (const pt of tt) pt._execute()
+          for (const nN of NN) nN._execute()
         } finally {
           this._frameGraph.engine._debugPopGroup?.()
         }
@@ -644,32 +644,32 @@ export const modules = {
       _initializePasses() {
         this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
         try {
-          for (const tt of this._passes) tt._initialize();
-          for (const tt of this._passesDisabled) tt._initialize()
+          for (const NN of this._passes) NN._initialize();
+          for (const NN of this._passesDisabled) NN._initialize()
         } finally {
           this._frameGraph.engine._debugPopGroup?.()
         }
       }
-      _checkSameRenderTarget(tt, pt) {
-        if (null === tt || null === pt) return tt === pt;
-        if (tt.length !== pt.length) return !1;
-        for (let ht = 0; ht < tt.length; ht++)
-          if (tt[ht] !== pt[ht]) return !1;
+      _checkSameRenderTarget(NN, nN) {
+        if (null === NN || null === nN) return NN === nN;
+        if (NN.length !== nN.length) return !1;
+        for (let eN = 0; eN < NN.length; eN++)
+          if (NN[eN] !== nN[eN]) return !1;
         return !0
       }
     }
-    class Bt extends Yt {
+    class iN extends JN {
       get alphaMode() {
         return this.postProcess.alphaMode
       }
-      set alphaMode(tt) {
-        this.postProcess.alphaMode = tt
+      set alphaMode(NN) {
+        this.postProcess.alphaMode = NN
       }
       get drawWrapper() {
         return this._postProcessDrawWrapper
       }
-      constructor(tt, pt, ht) {
-        super(tt, pt), this.sourceSamplingMode = 2, this.depthReadOnly = !1, this.stencilReadOnly = !1, this.disableColorWrite = !1, this.drawBackFace = !1, this.depthTest = !0, this.postProcess = ht, this._postProcessDrawWrapper = this.postProcess.drawWrapper, this.outputTexture = this._frameGraph.textureManager.createDanglingHandle(), this.outputDepthAttachmentTexture = this._frameGraph.textureManager.createDanglingHandle()
+      constructor(NN, nN, eN) {
+        super(NN, nN), this.sourceSamplingMode = 2, this.depthReadOnly = !1, this.stencilReadOnly = !1, this.disableColorWrite = !1, this.drawBackFace = !1, this.depthTest = !0, this.postProcess = eN, this._postProcessDrawWrapper = this.postProcess.drawWrapper, this.outputTexture = this._frameGraph.textureManager.createDanglingHandle(), this.outputDepthAttachmentTexture = this._frameGraph.textureManager.createDanglingHandle()
       }
       isReady() {
         return this.postProcess.isReady()
@@ -678,361 +678,361 @@ export const modules = {
         return "FrameGraphPostProcessTask"
       }
       record() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          pt = arguments.length > 1 ? arguments[1] : void 0,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          nN = arguments.length > 1 ? arguments[1] : void 0,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
         if (void 0 === this.sourceTexture && void 0 === this.targetTexture) throw new Error(`FrameGraphPostProcessTask "${this.name}": sourceTexture or targetTexture is required`);
-        const Lt = void 0 !== this.sourceTexture ? this._frameGraph.textureManager.getTextureCreationOptions(this.sourceTexture) : void 0;
-        if (Lt && (Lt.options.samples = 1), this._frameGraph.textureManager.resolveDanglingHandle(this.outputTexture, this.targetTexture, this.name, Lt), void 0 !== this.depthAttachmentTexture && this._frameGraph.textureManager.resolveDanglingHandle(this.outputDepthAttachmentTexture, this.depthAttachmentTexture), Lt) {
-          const tt = this._frameGraph.textureManager.getTextureAbsoluteDimensions(Lt);
-          this._sourceWidth = tt.width, this._sourceHeight = tt.height
+        const tN = void 0 !== this.sourceTexture ? this._frameGraph.textureManager.getTextureCreationOptions(this.sourceTexture) : void 0;
+        if (tN && (tN.options.samples = 1), this._frameGraph.textureManager.resolveDanglingHandle(this.outputTexture, this.targetTexture, this.name, tN), void 0 !== this.depthAttachmentTexture && this._frameGraph.textureManager.resolveDanglingHandle(this.outputDepthAttachmentTexture, this.depthAttachmentTexture), tN) {
+          const NN = this._frameGraph.textureManager.getTextureAbsoluteDimensions(tN);
+          this._sourceWidth = NN.width, this._sourceHeight = NN.height
         }
-        const Rt = this._frameGraph.textureManager.getTextureDescription(this.outputTexture);
-        this._outputWidth = Rt.size.width, this._outputHeight = Rt.size.height;
-        const At = this._frameGraph.addRenderPass(this.name);
-        if (At.depthReadOnly = this.depthReadOnly, At.stencilReadOnly = this.stencilReadOnly, At.addDependencies(this.sourceTexture), At.setRenderTarget(this.outputTexture), At.setRenderTargetDepth(this.depthAttachmentTexture), At.setExecuteFunc((tt => {
-            tt.pushDebugGroup(`Apply post-process (${this.name})`), void 0 !== this.sourceTexture && tt.setTextureSamplingMode(this.sourceTexture, this.sourceSamplingMode), pt?.(tt), this.viewport && tt.setViewport(this.viewport), tt.applyFullScreenEffect(this._postProcessDrawWrapper, (() => {
-              void 0 !== this.sourceTexture && tt.bindTextureHandle(this._postProcessDrawWrapper.effect, "textureSampler", this.sourceTexture), ht?.(tt), this.postProcess.bind()
-            }), this.stencilState, this.disableColorWrite, this.drawBackFace, this.depthTest, void 0 !== this.viewport), tt.restoreDefaultFramebuffer(), tt.popDebugGroup()
-          })), !tt) {
-          const tt = this._frameGraph.addRenderPass(this.name + "_disabled", !0);
-          tt.depthReadOnly = this.depthReadOnly, tt.stencilReadOnly = this.stencilReadOnly, tt.addDependencies(this.sourceTexture), tt.setRenderTarget(this.outputTexture), tt.setRenderTargetDepth(this.depthAttachmentTexture), tt.setExecuteFunc((tt => {
-            void 0 !== this.sourceTexture && 0 === this.alphaMode && (this.viewport && tt.setViewport(this.viewport), tt.copyTexture(this.sourceTexture, void 0, void 0 !== this.viewport))
+        const ON = this._frameGraph.textureManager.getTextureDescription(this.outputTexture);
+        this._outputWidth = ON.size.width, this._outputHeight = ON.size.height;
+        const VN = this._frameGraph.addRenderPass(this.name);
+        if (VN.depthReadOnly = this.depthReadOnly, VN.stencilReadOnly = this.stencilReadOnly, VN.addDependencies(this.sourceTexture), VN.setRenderTarget(this.outputTexture), VN.setRenderTargetDepth(this.depthAttachmentTexture), VN.setExecuteFunc((NN => {
+            NN.pushDebugGroup(`Apply post-process (${this.name})`), void 0 !== this.sourceTexture && NN.setTextureSamplingMode(this.sourceTexture, this.sourceSamplingMode), nN?.(NN), this.viewport && NN.setViewport(this.viewport), NN.applyFullScreenEffect(this._postProcessDrawWrapper, (() => {
+              void 0 !== this.sourceTexture && NN.bindTextureHandle(this._postProcessDrawWrapper.effect, "textureSampler", this.sourceTexture), eN?.(NN), this.postProcess.bind()
+            }), this.stencilState, this.disableColorWrite, this.drawBackFace, this.depthTest, void 0 !== this.viewport), NN.restoreDefaultFramebuffer(), NN.popDebugGroup()
+          })), !NN) {
+          const NN = this._frameGraph.addRenderPass(this.name + "_disabled", !0);
+          NN.depthReadOnly = this.depthReadOnly, NN.stencilReadOnly = this.stencilReadOnly, NN.addDependencies(this.sourceTexture), NN.setRenderTarget(this.outputTexture), NN.setRenderTargetDepth(this.depthAttachmentTexture), NN.setExecuteFunc((NN => {
+            void 0 !== this.sourceTexture && 0 === this.alphaMode && (this.viewport && NN.setViewport(this.viewport), NN.copyTexture(this.sourceTexture, void 0, void 0 !== this.viewport))
           }))
         }
-        return At
+        return VN
       }
       dispose() {
         this.postProcess.dispose(), super.dispose()
       }
     }
-    class Dt extends Bt {
-      constructor(tt, pt, ht) {
-        super(tt, pt, ht || new kt(tt, pt.engine))
+    class wN extends iN {
+      constructor(NN, nN, eN) {
+        super(NN, nN, eN || new fN(NN, nN.engine))
       }
       getClassName() {
         return "FrameGraphFXAATask"
       }
       record() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          pt = arguments.length > 1 ? arguments[1] : void 0,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        const Lt = super.record(tt, pt, ht);
-        return this.postProcess.texelSize.x = 1 / this._sourceWidth, this.postProcess.texelSize.y = 1 / this._sourceHeight, Lt
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          nN = arguments.length > 1 ? arguments[1] : void 0,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
+        const tN = super.record(NN, nN, eN);
+        return this.postProcess.texelSize.x = 1 / this._sourceWidth, this.postProcess.texelSize.y = 1 / this._sourceHeight, tN
       }
     }
-    var Mt = ht(57991);
-    class Ct extends Bt {
-      constructor(tt, pt, ht) {
-        super(tt, pt, ht || new Mt.e(tt, pt.engine))
+    var ZN = eN(58058);
+    class bN extends iN {
+      constructor(NN, nN, eN) {
+        super(NN, nN, eN || new ZN.d(NN, nN.engine))
       }
       getClassName() {
         return "FrameGraphPassTask"
       }
     }
-    var jt = ht(44923),
-      lt = ht(45013),
-      Xt = ht(44971),
-      st = ht(45082),
-      dt = ht(41329);
-    class Wt {
-      getRenderCamera(tt) {
+    var GN = eN(44867),
+      sN = eN(44947),
+      cN = eN(44909),
+      oN = eN(45025),
+      yN = eN(41365);
+    class CN {
+      getRenderCamera(NN) {
         if (this._renderCamera) return this._renderCamera;
         {
-          let pt;
-          return pt = this.originalScene.activeCameras && this.originalScene.activeCameras.length > 1 ? this.originalScene.activeCameras[this.originalScene.activeCameras.length - 1] : this.originalScene.activeCamera, tt && pt && pt.isRigCamera ? pt.rigParent : pt
+          let nN;
+          return nN = this.originalScene.activeCameras && this.originalScene.activeCameras.length > 1 ? this.originalScene.activeCameras[this.originalScene.activeCameras.length - 1] : this.originalScene.activeCamera, NN && nN && nN.isRigCamera ? nN.rigParent : nN
         }
       }
-      setRenderCamera(tt) {
-        this._renderCamera = tt
+      setRenderCamera(NN) {
+        this._renderCamera = NN
       }
       _getSharedGizmoLight() {
-        return this._sharedGizmoLight || (this._sharedGizmoLight = new st.b("shared gizmo light", new et.s(0, 1, 0), this.utilityLayerScene), this._sharedGizmoLight.intensity = 2, this._sharedGizmoLight.groundColor = dt.c.Gray()), this._sharedGizmoLight
+        return this._sharedGizmoLight || (this._sharedGizmoLight = new oN.b("shared gizmo light", new FN.q(0, 1, 0), this.utilityLayerScene), this._sharedGizmoLight.intensity = 2, this._sharedGizmoLight.groundColor = yN.d.Gray()), this._sharedGizmoLight
       }
       static get DefaultUtilityLayer() {
-        return null == Wt._DefaultUtilityLayer ? Wt._CreateDefaultUtilityLayerFromScene(Gt.d.LastCreatedScene) : Wt._DefaultUtilityLayer
+        return null == CN._DefaultUtilityLayer ? CN._CreateDefaultUtilityLayerFromScene(HN.e.LastCreatedScene) : CN._DefaultUtilityLayer
       }
-      static _CreateDefaultUtilityLayerFromScene(tt) {
-        return Wt._DefaultUtilityLayer = new Wt(tt), Wt._DefaultUtilityLayer.originalScene.iJ.addOnce((() => {
-          Wt._DefaultUtilityLayer = null
-        })), Wt._DefaultUtilityLayer
+      static _CreateDefaultUtilityLayerFromScene(NN) {
+        return CN._DefaultUtilityLayer = new CN(NN), CN._DefaultUtilityLayer.originalScene.xW.addOnce((() => {
+          CN._DefaultUtilityLayer = null
+        })), CN._DefaultUtilityLayer
       }
       static get DefaultKeepDepthUtilityLayer() {
-        return null == Wt._DefaultKeepDepthUtilityLayer ? Wt._CreateDefaultKeepUtilityLayerFromScene(Gt.d.LastCreatedScene) : Wt._DefaultKeepDepthUtilityLayer
+        return null == CN._DefaultKeepDepthUtilityLayer ? CN._CreateDefaultKeepUtilityLayerFromScene(HN.e.LastCreatedScene) : CN._DefaultKeepDepthUtilityLayer
       }
-      static _CreateDefaultKeepUtilityLayerFromScene(tt) {
-        return Wt._DefaultKeepDepthUtilityLayer = new Wt(tt), Wt._DefaultKeepDepthUtilityLayer.utilityLayerScene.autoClearDepthAndStencil = !1, Wt._DefaultKeepDepthUtilityLayer.originalScene.iJ.addOnce((() => {
-          Wt._DefaultKeepDepthUtilityLayer = null
-        })), Wt._DefaultKeepDepthUtilityLayer
+      static _CreateDefaultKeepUtilityLayerFromScene(NN) {
+        return CN._DefaultKeepDepthUtilityLayer = new CN(NN), CN._DefaultKeepDepthUtilityLayer.utilityLayerScene.autoClearDepthAndStencil = !1, CN._DefaultKeepDepthUtilityLayer.originalScene.xW.addOnce((() => {
+          CN._DefaultKeepDepthUtilityLayer = null
+        })), CN._DefaultKeepDepthUtilityLayer
       }
-      constructor(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.originalScene = tt, this.handleEvents = pt, this._pointerCaptures = {}, this._lastPointerEvents = {}, this._sharedGizmoLight = null, this._renderCamera = null, this.pickUtilitySceneFirst = !0, this.shouldRender = !0, this.onlyCheckPointerDownEvents = !0, this.processAllEvents = !1, this.pickingEnabled = !0, this.onPointerOutObservable = new Qt.c, this.utilityLayerScene = new jt.g(tt.Vr(), {
+      constructor(NN) {
+        let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.originalScene = NN, this.handleEvents = nN, this._pointerCaptures = {}, this._lastPointerEvents = {}, this._sharedGizmoLight = null, this._renderCamera = null, this.pickUtilitySceneFirst = !0, this.shouldRender = !0, this.onlyCheckPointerDownEvents = !0, this.processAllEvents = !1, this.pickingEnabled = !0, this.onPointerOutObservable = new gN.c, this.utilityLayerScene = new GN.h(NN.zB(), {
           virtual: !0,
-          useFloatingOrigin: tt.floatingOriginMode
-        }), this.utilityLayerScene.useRightHandedSystem = tt.useRightHandedSystem, this.utilityLayerScene._allowPostProcessClearColor = !1, this.utilityLayerScene.postProcessesEnabled = !1, this.utilityLayerScene.detachControl(), pt && (this._originalPointerObserver = tt.onPrePointerObservable.add((pt => {
+          useFloatingOrigin: NN.floatingOriginMode
+        }), this.utilityLayerScene.useRightHandedSystem = NN.useRightHandedSystem, this.utilityLayerScene._allowPostProcessClearColor = !1, this.utilityLayerScene.postProcessesEnabled = !1, this.utilityLayerScene.detachControl(), nN && (this._originalPointerObserver = NN.onPrePointerObservable.add((nN => {
           if (!this.utilityLayerScene.activeCamera) return;
           if (!this.pickingEnabled) return;
-          if (!this.processAllEvents && pt.type !== lt.b.POINTERMOVE && pt.type !== lt.b.POINTERUP && pt.type !== lt.b.POINTERDOWN && pt.type !== lt.b.POINTERDOUBLETAP) return;
-          this.utilityLayerScene.pointerX = tt.pointerX, this.utilityLayerScene.pointerY = tt.pointerY;
-          const ht = pt.event;
-          if (tt.isPointerCaptured(ht.pointerId)) return void(this._pointerCaptures[ht.pointerId] = !1);
-          const Lt = ht => {
-              let Lt;
-              if (pt.nearInteractionPickingInfo) Lt = pt.nearInteractionPickingInfo.pickedMesh.bJ() == ht ? pt.nearInteractionPickingInfo : new Xt.c;
-              else if (ht !== this.utilityLayerScene && pt.originalPickingInfo) Lt = pt.originalPickingInfo;
+          if (!this.processAllEvents && nN.type !== sN.c.POINTERMOVE && nN.type !== sN.c.POINTERUP && nN.type !== sN.c.POINTERDOWN && nN.type !== sN.c.POINTERDOUBLETAP) return;
+          this.utilityLayerScene.pointerX = NN.pointerX, this.utilityLayerScene.pointerY = NN.pointerY;
+          const eN = nN.event;
+          if (NN.isPointerCaptured(eN.pointerId)) return void(this._pointerCaptures[eN.pointerId] = !1);
+          const tN = eN => {
+              let tN;
+              if (nN.nearInteractionPickingInfo) tN = nN.nearInteractionPickingInfo.pickedMesh.UW() == eN ? nN.nearInteractionPickingInfo : new cN.d;
+              else if (eN !== this.utilityLayerScene && nN.originalPickingInfo) tN = nN.originalPickingInfo;
               else {
-                let Rt = null;
-                this._renderCamera && (Rt = ht._activeCamera, ht._activeCamera = this._renderCamera, pt.ray = null), Lt = pt.ray ? ht.pickWithRay(pt.ray) : ht.BO(tt.pointerX, tt.pointerY), Rt && (ht._activeCamera = Rt)
+                let ON = null;
+                this._renderCamera && (ON = eN._activeCamera, eN._activeCamera = this._renderCamera, nN.ray = null), tN = nN.ray ? eN.pickWithRay(nN.ray) : eN.oL(NN.pointerX, NN.pointerY), ON && (eN._activeCamera = ON)
               }
-              return Lt
+              return tN
             },
-            Rt = Lt(this.utilityLayerScene);
-          if (!pt.ray && Rt && (pt.ray = Rt.ray), pt.originalPickingInfo?.aimTransform && Rt && (Rt.aimTransform = pt.originalPickingInfo.aimTransform, Rt.gripTransform = pt.originalPickingInfo.gripTransform), this.utilityLayerScene.onPrePointerObservable.notifyObservers(pt), this.onlyCheckPointerDownEvents && pt.type != lt.b.POINTERDOWN) return pt.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new lt.f(pt.type, pt.event, Rt), pt.type), void(pt.type === lt.b.POINTERUP && this._pointerCaptures[ht.pointerId] && (this._pointerCaptures[ht.pointerId] = !1));
-          if (this.utilityLayerScene.autoClearDepthAndStencil || this.pickUtilitySceneFirst) Rt && Rt.hit && (pt.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new lt.f(pt.type, pt.event, Rt), pt.type), pt.skipOnPointerObservable = !0);
+            ON = tN(this.utilityLayerScene);
+          if (!nN.ray && ON && (nN.ray = ON.ray), nN.originalPickingInfo?.aimTransform && ON && (ON.aimTransform = nN.originalPickingInfo.aimTransform, ON.gripTransform = nN.originalPickingInfo.gripTransform), this.utilityLayerScene.onPrePointerObservable.notifyObservers(nN), this.onlyCheckPointerDownEvents && nN.type != sN.c.POINTERDOWN) return nN.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new sN.e(nN.type, nN.event, ON), nN.type), void(nN.type === sN.c.POINTERUP && this._pointerCaptures[eN.pointerId] && (this._pointerCaptures[eN.pointerId] = !1));
+          if (this.utilityLayerScene.autoClearDepthAndStencil || this.pickUtilitySceneFirst) ON && ON.hit && (nN.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new sN.e(nN.type, nN.event, ON), nN.type), nN.skipOnPointerObservable = !0);
           else {
-            const ht = Lt(tt),
-              At = pt.event;
-            ht && Rt && (0 === Rt.LO && ht.pickedMesh ? this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(ht.pickedMesh) ? (this._notifyObservers(pt, ht, At), pt.skipOnPointerObservable = !0) : pt.type === lt.b.POINTERDOWN ? (this._pointerCaptures[At.pointerId] = !0, this._notifyObservers(pt, ht, At)) : pt.type !== lt.b.POINTERMOVE && pt.type !== lt.b.POINTERUP || (this._lastPointerEvents[At.pointerId] && (this.onPointerOutObservable.notifyObservers(At.pointerId), delete this._lastPointerEvents[At.pointerId]), this._notifyObservers(pt, ht, At)) : !this._pointerCaptures[At.pointerId] && (Rt.LO < ht.LO || 0 === ht.LO) ? (this._notifyObservers(pt, Rt, At), pt.skipOnPointerObservable || (pt.skipOnPointerObservable = Rt.LO > 0)) : !this._pointerCaptures[At.pointerId] && Rt.LO >= ht.LO && (this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(ht.pickedMesh) ? (this._notifyObservers(pt, ht, At), pt.skipOnPointerObservable = !0) : (pt.type !== lt.b.POINTERMOVE && pt.type !== lt.b.POINTERUP || this._lastPointerEvents[At.pointerId] && (this.onPointerOutObservable.notifyObservers(At.pointerId), delete this._lastPointerEvents[At.pointerId]), this._notifyObservers(pt, Rt, At))), pt.type === lt.b.POINTERUP && this._pointerCaptures[At.pointerId] && (this._pointerCaptures[At.pointerId] = !1))
+            const eN = tN(NN),
+              VN = nN.event;
+            eN && ON && (0 === ON.fL && eN.pickedMesh ? this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(eN.pickedMesh) ? (this._notifyObservers(nN, eN, VN), nN.skipOnPointerObservable = !0) : nN.type === sN.c.POINTERDOWN ? (this._pointerCaptures[VN.pointerId] = !0, this._notifyObservers(nN, eN, VN)) : nN.type !== sN.c.POINTERMOVE && nN.type !== sN.c.POINTERUP || (this._lastPointerEvents[VN.pointerId] && (this.onPointerOutObservable.notifyObservers(VN.pointerId), delete this._lastPointerEvents[VN.pointerId]), this._notifyObservers(nN, eN, VN)) : !this._pointerCaptures[VN.pointerId] && (ON.fL < eN.fL || 0 === eN.fL) ? (this._notifyObservers(nN, ON, VN), nN.skipOnPointerObservable || (nN.skipOnPointerObservable = ON.fL > 0)) : !this._pointerCaptures[VN.pointerId] && ON.fL >= eN.fL && (this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(eN.pickedMesh) ? (this._notifyObservers(nN, eN, VN), nN.skipOnPointerObservable = !0) : (nN.type !== sN.c.POINTERMOVE && nN.type !== sN.c.POINTERUP || this._lastPointerEvents[VN.pointerId] && (this.onPointerOutObservable.notifyObservers(VN.pointerId), delete this._lastPointerEvents[VN.pointerId]), this._notifyObservers(nN, ON, VN))), nN.type === sN.c.POINTERUP && this._pointerCaptures[VN.pointerId] && (this._pointerCaptures[VN.pointerId] = !1))
           }
-        })), this._originalPointerObserver && tt.onPrePointerObservable.makeObserverTopPriority(this._originalPointerObserver)), this.utilityLayerScene.autoClear = !1, ht || (this._afterRenderObserver = this.originalScene.onAfterRenderCameraObservable.add((tt => {
-          this.shouldRender && tt == this.getRenderCamera() && this.render()
-        }))), this._sceneDisposeObserver = this.originalScene.iJ.add((() => {
+        })), this._originalPointerObserver && NN.onPrePointerObservable.makeObserverTopPriority(this._originalPointerObserver)), this.utilityLayerScene.autoClear = !1, eN || (this._afterRenderObserver = this.originalScene.onAfterRenderCameraObservable.add((NN => {
+          this.shouldRender && NN == this.getRenderCamera() && this.render()
+        }))), this._sceneDisposeObserver = this.originalScene.xW.add((() => {
           this.dispose()
         })), this._updateCamera()
       }
-      _notifyObservers(tt, pt, ht) {
-        tt.skipOnPointerObservable || (this.utilityLayerScene.onPointerObservable.notifyObservers(new lt.f(tt.type, tt.event, pt), tt.type), this._lastPointerEvents[ht.pointerId] = !0)
+      _notifyObservers(NN, nN, eN) {
+        NN.skipOnPointerObservable || (this.utilityLayerScene.onPointerObservable.notifyObservers(new sN.e(NN.type, NN.event, nN), NN.type), this._lastPointerEvents[eN.pointerId] = !0)
       }
       render() {
         if (this._updateCamera(), this.utilityLayerScene.activeCamera) {
-          const tt = this.utilityLayerScene.activeCamera.bJ(),
-            pt = this.utilityLayerScene.activeCamera;
-          pt._scene = this.utilityLayerScene, pt.leftCamera && (pt.leftCamera._scene = this.utilityLayerScene), pt.rightCamera && (pt.rightCamera._scene = this.utilityLayerScene), this.utilityLayerScene.render(!1), pt._scene = tt, pt.leftCamera && (pt.leftCamera._scene = tt), pt.rightCamera && (pt.rightCamera._scene = tt)
+          const NN = this.utilityLayerScene.activeCamera.UW(),
+            nN = this.utilityLayerScene.activeCamera;
+          nN._scene = this.utilityLayerScene, nN.leftCamera && (nN.leftCamera._scene = this.utilityLayerScene), nN.rightCamera && (nN.rightCamera._scene = this.utilityLayerScene), this.utilityLayerScene.render(!1), nN._scene = NN, nN.leftCamera && (nN.leftCamera._scene = NN), nN.rightCamera && (nN.rightCamera._scene = NN)
         }
       }
       dispose() {
-        this.onPointerOutObservable.clear(), this._afterRenderObserver && this.originalScene.onAfterRenderCameraObservable.remove(this._afterRenderObserver), this._sceneDisposeObserver && this.originalScene.iJ.remove(this._sceneDisposeObserver), this._originalPointerObserver && this.originalScene.onPrePointerObservable.remove(this._originalPointerObserver), this.utilityLayerScene.dispose()
+        this.onPointerOutObservable.clear(), this._afterRenderObserver && this.originalScene.onAfterRenderCameraObservable.remove(this._afterRenderObserver), this._sceneDisposeObserver && this.originalScene.xW.remove(this._sceneDisposeObserver), this._originalPointerObserver && this.originalScene.onPrePointerObservable.remove(this._originalPointerObserver), this.utilityLayerScene.dispose()
       }
       _updateCamera() {
         this.utilityLayerScene.cameraToUseForPointers = this.getRenderCamera(), this.utilityLayerScene.activeCamera = this.getRenderCamera()
       }
     }
-    Wt._DefaultUtilityLayer = null, Wt._DefaultKeepDepthUtilityLayer = null;
-    const ut = {
-      FindMainCamera: function(tt) {
-        return tt.findMainCamera()
+    CN._DefaultUtilityLayer = null, CN._DefaultKeepDepthUtilityLayer = null;
+    const MN = {
+      FindMainCamera: function(NN) {
+        return NN.findMainCamera()
       },
-      FindMainObjectRenderer: function(tt) {
-        return tt.findMainObjectRenderer()
+      FindMainObjectRenderer: function(NN) {
+        return NN.findMainObjectRenderer()
       },
-      CreateUtilityLayerRenderer: function(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const ht = tt.bK,
-          Lt = new Wt(ht, pt, !0);
-        Lt.utilityLayerScene.activeCamera = ht.activeCamera;
-        let Rt = ut.FindMainCamera(ht.frameGraph);
-        !Rt && ht.cameras.length > 0 && (Rt = ht.cameras[0]), Rt && (Lt.setRenderCamera(Rt), Lt.utilityLayerScene.activeCamera = Rt);
-        const At = ht.onAfterRenderObservable.add((() => {
-          Lt.render()
+      CreateUtilityLayerRenderer: function(NN) {
+        let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const eN = NN.VT,
+          tN = new CN(eN, nN, !0);
+        tN.utilityLayerScene.activeCamera = eN.activeCamera;
+        let ON = MN.FindMainCamera(eN.frameGraph);
+        !ON && eN.cameras.length > 0 && (ON = eN.cameras[0]), ON && (tN.setRenderCamera(ON), tN.utilityLayerScene.activeCamera = ON);
+        const VN = eN.onAfterRenderObservable.add((() => {
+          tN.render()
         }));
-        return Lt.utilityLayerScene.iJ.addOnce((() => {
-          ht.onAfterRenderObservable.remove(At)
-        })), Lt
+        return tN.utilityLayerScene.xW.addOnce((() => {
+          eN.onAfterRenderObservable.remove(VN)
+        })), tN
       }
     };
-    let Pt = null;
+    let DN = null;
 
-    function gt(tt, pt, ht, Lt) {
-      let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bt = arguments.length > 6 ? arguments[6] : void 0,
-        Ut = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        Gt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+    function pN(NN, nN, eN, tN) {
+      let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uN = arguments.length > 6 ? arguments[6] : void 0,
+        KN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        HN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
       const {
-        height: et,
-        width: kt
-      } = Nt(tt, pt, ht);
-      if (!et || !kt) return void Tt.c.Error("Invalid 'size' parameter !");
-      const mt = pt.bJ();
-      let rt = mt.activeCamera !== pt;
-      if (mt.frameGraph) {
-        const tt = ut.FindMainObjectRenderer(mt.frameGraph);
-        tt && (rt = tt.camera !== pt)
+        height: FN,
+        width: fN
+      } = QN(NN, nN, eN);
+      if (!FN || !fN) return void dN.c.Error("Invalid 'size' parameter !");
+      const rN = nN.UW();
+      let BN = rN.activeCamera !== nN;
+      if (rN.frameGraph) {
+        const NN = MN.FindMainObjectRenderer(rN.frameGraph);
+        NN && (BN = NN.camera !== nN)
       }
-      rt ? vt(tt, pt, ht, (tt => {
-        if (At) {
-          const pt = new Blob([tt]);
-          Ot.j.DownloadBlob(pt), Lt && Lt("")
-        } else Lt && Lt(tt)
-      }), Rt, 1, tt.getCreationOptions().antialias, void 0, void 0, void 0, void 0, bt) : tt.onEndFrameObservable.addOnce((() => {
-        Pt || (Pt = document.createElement("canvas")), Pt.width = kt, Pt.height = et;
-        const pt = Pt.getContext("2d"),
-          ht = tt.getRenderingCanvas();
-        if (!pt || !ht) return void Tt.c.Error("Failed to create screenshot. Rendering context or rendering canvas is not available.");
-        const rt = ht.width,
-          ft = ht.height,
-          Kt = Pt.width,
-          it = Pt.height,
-          qt = Kt / rt,
-          ot = it / ft,
-          It = Ut ? Math.max(qt, ot) : Math.min(qt, ot),
-          Qt = rt * It,
-          Yt = ft * It,
-          Bt = (Kt - Qt) / 2,
-          Dt = (it - Yt) / 2;
-        pt.save(), pt.fillStyle = Gt ? mt.clearColor.toHexString() : "rgba(0, 0, 0, 0)", pt.fillRect(0, 0, kt, et), pt.restore(), pt.drawImage(ht, 0, 0, rt, ft, Bt, Dt, Qt, Yt), At ? (Ot.j.EncodeScreenshotCanvasData(Pt, void 0, Rt, void 0, bt), Lt && Lt("")) : Ot.j.EncodeScreenshotCanvasData(Pt, Lt, Rt, void 0, bt)
+      BN ? SN(NN, nN, eN, (NN => {
+        if (VN) {
+          const nN = new Blob([NN]);
+          LN.l.DownloadBlob(nN), tN && tN("")
+        } else tN && tN(NN)
+      }), ON, 1, NN.getCreationOptions().antialias, void 0, void 0, void 0, void 0, uN) : NN.onEndFrameObservable.addOnce((() => {
+        DN || (DN = document.createElement("canvas")), DN.width = fN, DN.height = FN;
+        const nN = DN.getContext("2d"),
+          eN = NN.getRenderingCanvas();
+        if (!nN || !eN) return void dN.c.Error("Failed to create screenshot. Rendering context or rendering canvas is not available.");
+        const BN = eN.width,
+          jN = eN.height,
+          TN = DN.width,
+          hN = DN.height,
+          RN = TN / BN,
+          XN = hN / jN,
+          YN = KN ? Math.max(RN, XN) : Math.min(RN, XN),
+          gN = BN * YN,
+          JN = jN * YN,
+          iN = (TN - gN) / 2,
+          wN = (hN - JN) / 2;
+        nN.save(), nN.fillStyle = HN ? rN.clearColor.toHexString() : "rgba(0, 0, 0, 0)", nN.fillRect(0, 0, fN, FN), nN.restore(), nN.drawImage(eN, 0, 0, BN, jN, iN, wN, gN, JN), VN ? (LN.l.EncodeScreenshotCanvasData(DN, void 0, ON, void 0, uN), tN && tN("")) : LN.l.EncodeScreenshotCanvasData(DN, tN, ON, void 0, uN)
       }))
     }
-    async function Ft(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        Rt = arguments.length > 4 ? arguments[4] : void 0,
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        Ut = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      return await new Promise(((Gt, et) => {
-        gt(tt, pt, ht, (tt => {
-          "undefined" !== typeof tt ? Gt(tt) : et(new Error("Data is undefined"))
-        }), Lt, Ut, Rt, At, bt)
+    async function vN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        ON = arguments.length > 4 ? arguments[4] : void 0,
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        KN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      return await new Promise(((HN, FN) => {
+        pN(NN, nN, eN, (NN => {
+          "undefined" !== typeof NN ? HN(NN) : FN(new Error("Data is undefined"))
+        }), tN, KN, ON, VN, uN)
       }))
     }
-    async function nt(tt, pt, ht, Lt) {
-      let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        At = arguments.length > 5 ? arguments[5] : void 0,
-        bt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return await new Promise((Ut => {
-        gt(tt, pt, {
-          width: ht,
-          height: Lt
+    async function IN(NN, nN, eN, tN) {
+      let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        VN = arguments.length > 5 ? arguments[5] : void 0,
+        uN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return await new Promise((KN => {
+        pN(NN, nN, {
+          width: eN,
+          height: tN
         }, (() => {
-          Ut()
-        }), Rt, !0, At, bt)
+          KN()
+        }), ON, !0, VN, uN)
       }))
     }
 
-    function vt(tt, pt, At, bt) {
-      let Ut = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        Gt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-        et = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        kt = arguments.length > 7 ? arguments[7] : void 0,
-        Ot = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        it = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        qt = !(arguments.length > 10 && void 0 !== arguments[10]) || arguments[10],
-        ot = arguments.length > 11 ? arguments[11] : void 0,
-        It = arguments.length > 12 ? arguments[12] : void 0,
-        Qt = arguments.length > 13 ? arguments[13] : void 0,
-        Yt = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 3e4,
-        Bt = arguments.length > 15 ? arguments[15] : void 0;
-      const Dt = pt.bJ();
-      if (Dt.frameGraph) return void yt(Dt.frameGraph, pt, At, Ut, Gt, et, kt, ot, Qt, !bt).then((tt => {
-        bt && bt(tt)
+    function SN(NN, nN, VN, uN) {
+      let KN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        HN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+        FN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        fN = arguments.length > 7 ? arguments[7] : void 0,
+        LN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        hN = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        RN = !(arguments.length > 10 && void 0 !== arguments[10]) || arguments[10],
+        XN = arguments.length > 11 ? arguments[11] : void 0,
+        YN = arguments.length > 12 ? arguments[12] : void 0,
+        gN = arguments.length > 13 ? arguments[13] : void 0,
+        JN = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 3e4,
+        iN = arguments.length > 15 ? arguments[15] : void 0;
+      const wN = nN.UW();
+      if (wN.frameGraph) return void UN(wN.frameGraph, nN, VN, KN, HN, FN, fN, XN, gN, !uN).then((NN => {
+        uN && uN(NN)
       }));
       const {
-        height: Mt,
-        width: Ct,
-        finalWidth: jt,
-        finalHeight: lt
-      } = Nt(tt, pt, At), Xt = {
-        width: Ct,
-        height: Mt
+        height: ZN,
+        width: bN,
+        finalWidth: GN,
+        finalHeight: sN
+      } = QN(NN, nN, VN), cN = {
+        width: bN,
+        height: ZN
       };
-      if (!Mt || !Ct) return void Tt.c.Error("Invalid 'size' parameter !");
-      tt.skipFrameRender = !0;
-      const st = tt.getRenderWidth,
-        dt = tt.getRenderHeight;
-      tt.getRenderWidth = function() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && tt._currentRenderTarget ? tt._currentRenderTarget.width : Ct
-      }, tt.getRenderHeight = function() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && tt._currentRenderTarget ? tt._currentRenderTarget.height : Mt
-      }, tt.onResizeObservable.hasObservers() && tt.onResizeObservable.notifyObservers(tt);
-      const Wt = new Rt.e("screenShot", Xt, Dt, !1, !1, 0, !1, Lt.d.BILINEAR_SAMPLINGMODE, void 0, it, void 0, void 0, void 0, Gt);
-      Wt.renderList = Dt.meshes.slice(), Wt.samples = Gt, Wt.renderSprites = Ot, Wt.activeCamera = pt, Wt.forceLayerMaskCheck = qt, It?.(Wt);
-      const ut = Qt || rt.DumpData,
-        Pt = () => {
-          Dt.incrementRenderId(), Dt.resetCachedMaterial(), (0, Kt.e)((() => Wt.isReadyForRendering() && pt.isReady(!0)), (() => {
-            tt.onEndFrameObservable.addOnce((() => {
-              jt === Ct && lt === Mt ? Wt.readPixels(void 0, void 0, void 0, !1).then((tt => {
-                ut(Ct, Mt, tt, bt, Ut, kt, !0, void 0, ot), Wt.dispose()
-              })) : (tt.isWebGPU ? ht.e(737).then((() => ht(68621))) : ht.e(738).then((() => ht(68629)))).then((async () => await (0, ft.d)("pass", Wt.getInternalTexture(), Dt, void 0, void 0, void 0, jt, lt).then((pt => {
-                tt._readTexturePixels(pt, jt, lt, -1, 0, null, !0, !1, 0, 0).then((tt => {
-                  ut(jt, lt, tt, bt, Ut, kt, !0, void 0, ot), pt.dispose()
+      if (!ZN || !bN) return void dN.c.Error("Invalid 'size' parameter !");
+      NN.skipFrameRender = !0;
+      const oN = NN.getRenderWidth,
+        yN = NN.getRenderHeight;
+      NN.getRenderWidth = function() {
+        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && NN._currentRenderTarget ? NN._currentRenderTarget.width : bN
+      }, NN.getRenderHeight = function() {
+        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && NN._currentRenderTarget ? NN._currentRenderTarget.height : ZN
+      }, NN.onResizeObservable.hasObservers() && NN.onResizeObservable.notifyObservers(NN);
+      const CN = new ON.e("screenShot", cN, wN, !1, !1, 0, !1, tN.d.BILINEAR_SAMPLINGMODE, void 0, hN, void 0, void 0, void 0, HN);
+      CN.renderList = wN.meshes.slice(), CN.samples = HN, CN.renderSprites = LN, CN.activeCamera = nN, CN.forceLayerMaskCheck = RN, YN?.(CN);
+      const MN = gN || BN.DumpData,
+        DN = () => {
+          wN.incrementRenderId(), wN.resetCachedMaterial(), (0, TN.f)((() => CN.isReadyForRendering() && nN.isReady(!0)), (() => {
+            NN.onEndFrameObservable.addOnce((() => {
+              GN === bN && sN === ZN ? CN.readPixels(void 0, void 0, void 0, !1).then((NN => {
+                MN(bN, ZN, NN, uN, KN, fN, !0, void 0, XN), CN.dispose()
+              })) : (NN.isWebGPU ? eN.e(737).then((() => eN(68735))) : eN.e(738).then((() => eN(68740)))).then((async () => await (0, jN.c)("pass", CN.getInternalTexture(), wN, void 0, void 0, void 0, GN, sN).then((nN => {
+                NN._readTexturePixels(nN, GN, sN, -1, 0, null, !0, !1, 0, 0).then((NN => {
+                  MN(GN, sN, NN, uN, KN, fN, !0, void 0, XN), nN.dispose()
                 }))
               }))))
-            })), Dt.incrementRenderId(), Dt.resetCachedMaterial();
-            const Lt = Dt.activeCamera,
-              Rt = Dt.activeCameras,
-              At = pt.outputRenderTarget,
-              Gt = Dt.spritesEnabled;
-            Dt.activeCamera = pt, Dt.activeCameras = null, pt.outputRenderTarget = Wt, Dt.spritesEnabled = Ot;
-            const et = Dt.meshes;
-            Dt.meshes = Wt.renderList || Dt.meshes;
+            })), wN.incrementRenderId(), wN.resetCachedMaterial();
+            const tN = wN.activeCamera,
+              ON = wN.activeCameras,
+              VN = nN.outputRenderTarget,
+              HN = wN.spritesEnabled;
+            wN.activeCamera = nN, wN.activeCameras = null, nN.outputRenderTarget = CN, wN.spritesEnabled = LN;
+            const FN = wN.meshes;
+            wN.meshes = CN.renderList || wN.meshes;
             try {
-              Dt.render()
+              wN.render()
             } finally {
-              Dt.activeCamera = Lt, Dt.activeCameras = Rt, pt.outputRenderTarget = At, Dt.spritesEnabled = Gt, Dt.meshes = et, tt.getRenderWidth = st, tt.getRenderHeight = dt, tt.onResizeObservable.hasObservers() && tt.onResizeObservable.notifyObservers(tt), pt.getProjectionMatrix(!0), tt.skipFrameRender = !1
+              wN.activeCamera = tN, wN.activeCameras = ON, nN.outputRenderTarget = VN, wN.spritesEnabled = HN, wN.meshes = FN, NN.getRenderWidth = oN, NN.getRenderHeight = yN, NN.onResizeObservable.hasObservers() && NN.onResizeObservable.notifyObservers(NN), nN.getProjectionMatrix(!0), NN.skipFrameRender = !1
             }
           }), (() => {
-            tt.skipFrameRender = !1, tt.getRenderWidth = st, tt.getRenderHeight = dt, Bt?.()
-          }), void 0, Yt)
+            NN.skipFrameRender = !1, NN.getRenderWidth = oN, NN.getRenderHeight = yN, iN?.()
+          }), void 0, JN)
         };
-      if (et) {
-        const tt = new mt("antialiasing", 1, Dt.activeCamera);
-        Wt.addPostProcess(tt), tt.autoClear = !0, tt.onEffectCreatedObservable.addOnce((tt => {
-          tt.isReady() ? Pt() : tt.onCompiled = () => {
-            Pt()
+      if (FN) {
+        const NN = new rN("antialiasing", 1, wN.activeCamera);
+        CN.addPostProcess(NN), NN.autoClear = !0, NN.onEffectCreatedObservable.addOnce((NN => {
+          NN.isReady() ? DN() : NN.onCompiled = () => {
+            DN()
           }
         }))
-      } else Pt()
+      } else DN()
     }
-    async function Zt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bt = arguments.length > 6 ? arguments[6] : void 0,
-        Ut = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        Gt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        et = !(arguments.length > 9 && void 0 !== arguments[9]) || arguments[9],
-        kt = arguments.length > 10 ? arguments[10] : void 0,
-        mt = arguments.length > 11 ? arguments[11] : void 0,
-        Tt = arguments.length > 12 ? arguments[12] : void 0;
-      return await new Promise(((Ot, rt) => {
-        vt(tt, pt, ht, (tt => {
-          "undefined" !== typeof tt ? Ot(tt) : rt(new Error("Data is undefined"))
-        }), Lt, Rt, At, bt, Ut, Gt, et, kt, mt, Tt)
+    async function kN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uN = arguments.length > 6 ? arguments[6] : void 0,
+        KN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        HN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        FN = !(arguments.length > 9 && void 0 !== arguments[9]) || arguments[9],
+        fN = arguments.length > 10 ? arguments[10] : void 0,
+        rN = arguments.length > 11 ? arguments[11] : void 0,
+        dN = arguments.length > 12 ? arguments[12] : void 0;
+      return await new Promise(((LN, BN) => {
+        SN(NN, nN, eN, (NN => {
+          "undefined" !== typeof NN ? LN(NN) : BN(new Error("Data is undefined"))
+        }), tN, ON, VN, uN, KN, HN, FN, fN, rN, dN)
       }))
     }
-    async function yt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        At = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bt = arguments.length > 6 ? arguments[6] : void 0,
-        Ut = arguments.length > 7 ? arguments[7] : void 0,
-        Gt = arguments.length > 8 ? arguments[8] : void 0,
-        et = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        kt = arguments.length > 10 ? arguments[10] : void 0;
-      const mt = tt.engine,
-        Tt = tt.textureManager,
+    async function UN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uN = arguments.length > 6 ? arguments[6] : void 0,
+        KN = arguments.length > 7 ? arguments[7] : void 0,
+        HN = arguments.length > 8 ? arguments[8] : void 0,
+        FN = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        fN = arguments.length > 10 ? arguments[10] : void 0;
+      const rN = NN.engine,
+        dN = NN.textureManager,
         {
-          height: Ot,
-          width: ft,
-          finalWidth: Kt,
-          finalHeight: qt
-        } = Nt(mt, pt, ht),
-        ot = {
-          width: ft,
-          height: Ot
+          height: LN,
+          width: jN,
+          finalWidth: TN,
+          finalHeight: RN
+        } = QN(rN, nN, eN),
+        XN = {
+          width: jN,
+          height: LN
         },
-        It = Gt || rt.DumpData,
-        Qt = tt.tasks,
-        Yt = Qt.length,
-        Bt = tt.pausedExecution,
-        Mt = mt.getCaps().parallelShaderCompile;
-      Tt.setBackBufferTextures(0, 0, {
-        size: ot,
+        YN = HN || BN.DumpData,
+        gN = NN.tasks,
+        JN = gN.length,
+        iN = NN.pausedExecution,
+        ZN = rN.getCaps().parallelShaderCompile;
+      dN.setBackBufferTextures(0, 0, {
+        size: XN,
         options: {
           createMipMaps: !1,
-          samples: Rt,
+          samples: ON,
           types: [0],
           formats: [5],
           useSRGBBuffers: [!1],
@@ -1041,29 +1041,29 @@ export const modules = {
         },
         sizeIsPercentage: !1
       }, {
-        size: ot,
+        size: XN,
         options: {
           createMipMaps: !1,
-          samples: Rt,
+          samples: ON,
           types: [0],
-          formats: [mt.isStencilEnable ? 13 : 14],
+          formats: [rN.isStencilEnable ? 13 : 14],
           useSRGBBuffers: [!1],
           creationFlags: [0],
           labels: ["screenshot depth"]
         },
         sizeIsPercentage: !1
       });
-      let jt = it;
-      if (At) {
-        const pt = new Dt("fxaa", tt);
-        pt.sourceTexture = jt, jt = pt.outputTexture, tt.addTask(pt)
+      let GN = hN;
+      if (VN) {
+        const nN = new wN("fxaa", NN);
+        nN.sourceTexture = GN, GN = nN.outputTexture, NN.addTask(nN)
       }
-      if (Kt !== ft || qt !== Ot) {
-        const pt = new Ct("pass", tt);
-        pt.sourceTexture = jt, pt.targetTexture = tt.textureManager.createRenderTargetTexture("pass_output", {
+      if (TN !== jN || RN !== LN) {
+        const nN = new bN("pass", NN);
+        nN.sourceTexture = GN, nN.targetTexture = NN.textureManager.createRenderTargetTexture("pass_output", {
           size: {
-            width: Kt,
-            height: qt
+            width: TN,
+            height: RN
           },
           options: {
             createMipMaps: !1,
@@ -1074,57 +1074,57 @@ export const modules = {
             useSRGBBuffers: [!1]
           },
           sizeIsPercentage: !1
-        }), jt = pt.outputTexture, tt.addTask(pt)
+        }), GN = nN.outputTexture, NN.addTask(nN)
       }
-      const lt = ut.FindMainObjectRenderer(tt);
-      let Xt = null;
-      lt && (Xt = lt.camera, lt.camera = pt), mt.getCaps().parallelShaderCompile = void 0, await tt.buildAsync();
-      const st = kt ?? (Tt.hasHistoryTextures ? 32 : 1);
-      for (let rt = 0; rt < st; ++rt) tt.execute();
-      tt.pausedExecution = !0, mt.getCaps().parallelShaderCompile = Mt;
-      for (let rt = Yt; rt < Qt.length; ++rt) tt.tasks[rt].dispose();
-      tt.tasks.length = Yt, lt && Xt && (lt.camera = Xt);
-      const dt = tt.textureManager.getTextureFromHandle(jt);
-      return dt.incrementReferences(), Tt.resetBackBufferTextures(), await tt.buildAsync(), tt.pausedExecution = Bt, new Promise((tt => {
-        mt._readTexturePixels(dt, Kt, qt, -1, 0, null, !0, !1, 0, 0).then((async pt => {
-          dt.dispose(), It(Kt, qt, pt, et ? void 0 : pt => tt(pt), Lt, bt, !0, void 0, Ut), et && tt(null)
+      const sN = MN.FindMainObjectRenderer(NN);
+      let cN = null;
+      sN && (cN = sN.camera, sN.camera = nN), rN.getCaps().parallelShaderCompile = void 0, await NN.buildAsync();
+      const oN = fN ?? (dN.hasHistoryTextures ? 32 : 1);
+      for (let BN = 0; BN < oN; ++BN) NN.execute();
+      NN.pausedExecution = !0, rN.getCaps().parallelShaderCompile = ZN;
+      for (let BN = JN; BN < gN.length; ++BN) NN.tasks[BN].dispose();
+      NN.tasks.length = JN, sN && cN && (sN.camera = cN);
+      const yN = NN.textureManager.getTextureFromHandle(GN);
+      return yN.incrementReferences(), dN.resetBackBufferTextures(), await NN.buildAsync(), NN.pausedExecution = iN, new Promise((NN => {
+        rN._readTexturePixels(yN, TN, RN, -1, 0, null, !0, !1, 0, 0).then((async nN => {
+          yN.dispose(), YN(TN, RN, nN, FN ? void 0 : nN => NN(nN), tN, uN, !0, void 0, KN), FN && NN(null)
         }))
       }))
     }
 
-    function Nt(tt, pt, ht) {
-      let Lt = 0,
-        Rt = 0,
-        At = 0,
-        bt = 0;
-      if ("object" === typeof ht) {
-        const Ut = ht.precision ? Math.abs(ht.precision) : 1;
-        ht.width && ht.height ? (Lt = ht.height * Ut, Rt = ht.width * Ut) : ht.width && !ht.height ? (Rt = ht.width * Ut, Lt = Math.round(Rt / tt.getAspectRatio(pt))) : ht.height && !ht.width ? (Lt = ht.height * Ut, Rt = Math.round(Lt * tt.getAspectRatio(pt))) : (Rt = Math.round(tt.getRenderWidth() * Ut), Lt = Math.round(Rt / tt.getAspectRatio(pt))), ht.finalWidth && ht.finalHeight ? (bt = ht.finalHeight, At = ht.finalWidth) : ht.finalWidth && !ht.finalHeight ? (At = ht.finalWidth, bt = Math.round(At / tt.getAspectRatio(pt))) : ht.finalHeight && !ht.finalWidth ? (bt = ht.finalHeight, At = Math.round(bt * tt.getAspectRatio(pt))) : (At = Rt, bt = Lt)
-      } else isNaN(ht) || (Lt = ht, Rt = ht, At = ht, bt = ht);
-      return Rt && (Rt = Math.floor(Rt)), Lt && (Lt = Math.floor(Lt)), At && (At = Math.floor(At)), bt && (bt = Math.floor(bt)), {
-        height: 0 | Lt,
-        width: 0 | Rt,
-        finalWidth: 0 | At,
-        finalHeight: 0 | bt
+    function QN(NN, nN, eN) {
+      let tN = 0,
+        ON = 0,
+        VN = 0,
+        uN = 0;
+      if ("object" === typeof eN) {
+        const KN = eN.precision ? Math.abs(eN.precision) : 1;
+        eN.width && eN.height ? (tN = eN.height * KN, ON = eN.width * KN) : eN.width && !eN.height ? (ON = eN.width * KN, tN = Math.round(ON / NN.getAspectRatio(nN))) : eN.height && !eN.width ? (tN = eN.height * KN, ON = Math.round(tN * NN.getAspectRatio(nN))) : (ON = Math.round(NN.getRenderWidth() * KN), tN = Math.round(ON / NN.getAspectRatio(nN))), eN.finalWidth && eN.finalHeight ? (uN = eN.finalHeight, VN = eN.finalWidth) : eN.finalWidth && !eN.finalHeight ? (VN = eN.finalWidth, uN = Math.round(VN / NN.getAspectRatio(nN))) : eN.finalHeight && !eN.finalWidth ? (uN = eN.finalHeight, VN = Math.round(uN * NN.getAspectRatio(nN))) : (VN = ON, uN = tN)
+      } else isNaN(eN) || (tN = eN, ON = eN, VN = eN, uN = eN);
+      return ON && (ON = Math.floor(ON)), tN && (tN = Math.floor(tN)), VN && (VN = Math.floor(VN)), uN && (uN = Math.floor(uN)), {
+        height: 0 | tN,
+        width: 0 | ON,
+        finalWidth: 0 | VN,
+        finalHeight: 0 | uN
       }
     }
-    const wt = {
-      CreateScreenshot: gt,
-      CreateScreenshotAsync: Ft,
-      CreateScreenshotWithResizeAsync: nt,
-      CreateScreenshotUsingRenderTarget: vt,
-      CreateScreenshotUsingRenderTargetAsync: Zt,
-      CreateScreenshotForFrameGraphAsync: yt
+    const lN = {
+      CreateScreenshot: pN,
+      CreateScreenshotAsync: vN,
+      CreateScreenshotWithResizeAsync: IN,
+      CreateScreenshotUsingRenderTarget: SN,
+      CreateScreenshotUsingRenderTargetAsync: kN,
+      CreateScreenshotForFrameGraphAsync: UN
     };
-    let xt = !1;
+    let xN = !1;
 
-    function Ht() {
-      if (xt) return;
-      xt = !0;
-      Ot.j.CreateScreenshot = gt, Ot.j.CreateScreenshotAsync = Ft, Ot.j.CreateScreenshotUsingRenderTarget = vt, Ot.j.CreateScreenshotUsingRenderTargetAsync = Zt
+    function aN() {
+      if (xN) return;
+      xN = !0;
+      LN.l.CreateScreenshot = pN, LN.l.CreateScreenshotAsync = vN, LN.l.CreateScreenshotUsingRenderTarget = SN, LN.l.CreateScreenshotUsingRenderTargetAsync = kN
     }
-    Ht()
+    aN()
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

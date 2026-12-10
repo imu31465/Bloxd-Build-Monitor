@@ -1,74 +1,74 @@
 export const id = 194;
 export const ids = [194];
 export const modules = {
-  43409: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      c: () => bt
+  43423: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      e: () => uN
     });
-    var Lt = ht(26);
-    let Rt = !1;
+    var tN = eN(27);
+    let ON = !1;
 
-    function At() {
-      return Rt
+    function VN() {
+      return ON
     }
 
-    function bt(tt) {
-      Rt !== tt && (Rt = tt, Lt.m.bm("replayViewer|videoExportChanged"))
+    function uN(NN) {
+      ON !== NN && (ON = NN, tN.k.dr("replayViewer|videoExportChanged"))
     }
   },
-  40282: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => kt,
-      g: () => Ut,
-      k: () => et,
-      l: () => Gt,
-      n: () => ot
+  40288: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN,
+      f: () => KN,
+      h: () => FN,
+      i: () => HN,
+      k: () => XN
     });
-    var Lt = ht(732),
-      Rt = ht(2187),
-      At = ht(7145);
-    class bt {
-      constructor(tt, pt) {
-        this.width = tt, this.capacity = pt, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(tt * pt)
+    var tN = eN(748),
+      ON = eN(2169),
+      VN = eN(7217);
+    class uN {
+      constructor(NN, nN) {
+        this.width = NN, this.capacity = nN, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(NN * nN)
       }
-      push(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const ht = this.data,
-          Lt = this.next * this.width;
-        for (let Rt = 0; Rt < this.width; Rt++) ht[Lt + Rt] = tt[pt + Rt];
+      push(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const eN = this.data,
+          tN = this.next * this.width;
+        for (let ON = 0; ON < this.width; ON++) eN[tN + ON] = NN[nN + ON];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const ht = [],
-          Lt = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Rt = 0; Rt < this.size; Rt++) {
-          const At = (Lt + Rt) % this.capacity * this.width;
-          this.data[At + tt] >= pt && ht.push(Array.from(this.data.subarray(At, At + this.width)))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const eN = [],
+          tN = (this.next - this.size + this.capacity) % this.capacity;
+        for (let ON = 0; ON < this.size; ON++) {
+          const VN = (tN + ON) % this.capacity * this.width;
+          this.data[VN + NN] >= nN && eN.push(Array.from(this.data.subarray(VN, VN + this.width)))
         }
-        return ht
+        return eN
       }
       lines() {
-        return this.rows().map((tt => tt.join(",")))
+        return this.rows().map((NN => NN.join(",")))
       }
     }
-    const Ut = 16,
-      Gt = {
+    const KN = 16,
+      HN = {
         idle: 0,
-        km: 1,
-        uE: 2,
-        bS: 3,
-        WK: 4
+        jr: 1,
+        qm: 2,
+        eW: 3,
+        yT: 4
       },
-      et = {
+      FN = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      kt = {
+      fN = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -82,91 +82,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      mt = 12e3,
-      Tt = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Ot = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      rt = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      ft = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Kt = ["nowMs", "change", "count"];
+      rN = 12e3,
+      dN = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      LN = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      BN = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      jN = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      TN = ["nowMs", "change", "count"];
 
-    function it(tt) {
-      return "js" === tt ? kt.jsClient : kt.wasmClient
+    function hN(NN) {
+      return "js" === NN ? fN.jsClient : fN.wasmClient
     }
-    class qt {
+    class RN {
       constructor() {
-        this.steps = new bt(Ut, mt), this.events = new bt(Ot.length, mt), this.frames = new bt(rt.length, mt), this.cameraSets = new bt(At.e, 256), this.changes = new bt(Kt.length, 256)
+        this.steps = new uN(KN, rN), this.events = new uN(LN.length, rN), this.frames = new uN(BN.length, rN), this.cameraSets = new uN(VN.e, 256), this.changes = new uN(TN.length, 256)
       }
     }
-    const ot = new class {
+    const XN = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(Ot.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(LN.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(tt, pt) {
-        this.startedClient = tt, this.startedAtMs = performance.now(), null !== this.rings ? this.change(it(tt)) : pt && this.allocate()
+      start(NN, nN) {
+        this.startedClient = NN, this.startedAtMs = performance.now(), null !== this.rings ? this.change(hN(NN)) : nN && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(kt.lockGained)
+        this.allocate(), this.change(fN.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new qt, null !== this.startedClient && this.changeAt(this.startedAtMs, it(this.startedClient), 1))
+        null === this.rings && (this.rings = new RN, null !== this.startedClient && this.changeAt(this.startedAtMs, hN(this.startedClient), 1))
       }
-      step(tt, pt) {
-        var ht;
-        tt[pt + 6] !== Gt.WK && (null === (ht = this.rings) || void 0 === ht || ht.steps.push(tt, pt))
+      step(NN, nN) {
+        var eN;
+        NN[nN + 6] !== HN.yT && (null === (eN = this.rings) || void 0 === eN || eN.steps.push(NN, nN))
       }
-      cameraSet(tt, pt) {
-        var ht;
-        null === (ht = this.rings) || void 0 === ht || ht.cameraSets.push(tt, pt)
+      cameraSet(NN, nN) {
+        var eN;
+        null === (eN = this.rings) || void 0 === eN || eN.cameraSets.push(NN, nN)
       }
-      mouseMove(tt, pt) {
-        const ht = this.rings;
-        if (null === ht) return;
-        const Lt = this.sample;
-        Lt[0] = tt.timeStamp, Lt[1] = performance.now(), Lt[2] = tt.movementX, Lt[3] = tt.movementY, Lt[4] = pt ? 1 : 0, ht.events.push(Lt)
+      mouseMove(NN, nN) {
+        const eN = this.rings;
+        if (null === eN) return;
+        const tN = this.sample;
+        tN[0] = NN.timeStamp, tN[1] = performance.now(), tN[2] = NN.movementX, tN[3] = NN.movementY, tN[4] = nN ? 1 : 0, eN.events.push(tN)
       }
-      frame(tt, pt, ht, Lt) {
-        const Rt = this.rings;
-        if (null === Rt || Lt === et.none) return;
-        const At = this.sample;
-        At[0] = performance.now(), At[1] = tt, At[2] = pt, At[3] = ht, At[4] = Lt, Rt.frames.push(At)
+      frame(NN, nN, eN, tN) {
+        const ON = this.rings;
+        if (null === ON || tN === FN.none) return;
+        const VN = this.sample;
+        VN[0] = performance.now(), VN[1] = NN, VN[2] = nN, VN[3] = eN, VN[4] = tN, ON.frames.push(VN)
       }
-      change(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), tt, pt)
+      change(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), NN, nN)
       }
-      changeAt(tt, pt, ht) {
-        const Lt = this.rings;
-        if (null === Lt) return;
-        const Rt = this.sample;
-        Rt[0] = tt, Rt[1] = pt, Rt[2] = ht, Lt.changes.push(Rt)
+      changeAt(NN, nN, eN) {
+        const tN = this.rings;
+        if (null === tN) return;
+        const ON = this.sample;
+        ON[0] = NN, ON[1] = nN, ON[2] = eN, tN.changes.push(ON)
       }
       dumpText() {
-        var tt, pt;
-        const ht = this.rings;
-        return [`look records (${this.startedClient}): ${Tt.join(",")}`, ...null !== (tt = null === ht || void 0 === ht ? void 0 : ht.steps.lines()) && void 0 !== tt ? tt : [], `mousemove events: ${Ot.join(",")}`, ...null !== (pt = null === ht || void 0 === ht ? void 0 : ht.events.lines()) && void 0 !== pt ? pt : []].join("\n")
+        var NN, nN;
+        const eN = this.rings;
+        return [`look records (${this.startedClient}): ${dN.join(",")}`, ...null !== (NN = null === eN || void 0 === eN ? void 0 : eN.steps.lines()) && void 0 !== NN ? NN : [], `mousemove events: ${LN.join(",")}`, ...null !== (nN = null === eN || void 0 === eN ? void 0 : eN.events.lines()) && void 0 !== nN ? nN : []].join("\n")
       }
-      toJson(tt, pt) {
-        var ht;
-        const Rt = tt - 6e4,
-          At = this.rings,
-          bt = function(tt, pt) {
-            var ht;
-            let Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const At = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.rows(Lt, Rt)) && void 0 !== ht ? ht : [];
+      toJson(NN, nN) {
+        var eN;
+        const ON = NN - 6e4,
+          VN = this.rings,
+          uN = function(NN, nN) {
+            var eN;
+            let tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const VN = null !== (eN = null === NN || void 0 === NN ? void 0 : NN.rows(tN, ON)) && void 0 !== eN ? eN : [];
             return {
-              columns: pt,
-              fromMs: 0 === At.length ? null : At[0][Lt],
-              rows: At
+              columns: nN,
+              fromMs: 0 === VN.length ? null : VN[0][tN],
+              rows: VN
             }
           };
         return {
-          version: Lt.b,
-          client: null !== (ht = this.startedClient) && void 0 !== ht ? ht : "not started",
+          version: tN.b,
+          client: null !== (eN = this.startedClient) && void 0 !== eN ? eN : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: tt,
+          savedAtMs: NN,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -175,66 +175,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          oi: null !== document.pointerLockElement,
+          Bh: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...pt,
-          outcomes: Gt,
-          frameKinds: et,
-          changes: kt,
-          lookSteps: bt(null === At || void 0 === At ? void 0 : At.steps, Tt),
-          mouseMoves: bt(null === At || void 0 === At ? void 0 : At.events, Ot, 1),
-          frames: bt(null === At || void 0 === At ? void 0 : At.frames, rt),
-          cameraSets: bt(null === At || void 0 === At ? void 0 : At.cameraSets, ft),
-          pageChanges: bt(null === At || void 0 === At ? void 0 : At.changes, Kt)
+          ...nN,
+          outcomes: HN,
+          frameKinds: FN,
+          changes: fN,
+          lookSteps: uN(null === VN || void 0 === VN ? void 0 : VN.steps, dN),
+          mouseMoves: uN(null === VN || void 0 === VN ? void 0 : VN.events, LN, 1),
+          frames: uN(null === VN || void 0 === VN ? void 0 : VN.frames, BN),
+          cameraSets: uN(null === VN || void 0 === VN ? void 0 : VN.cameraSets, jN),
+          pageChanges: uN(null === VN || void 0 === VN ? void 0 : VN.changes, TN)
         }
       }
-      save(tt) {
-        const pt = JSON.stringify(this.toJson(performance.now(), tt));
-        (0, Rt.b)(new Blob([pt], {
+      save(NN) {
+        const nN = JSON.stringify(this.toJson(performance.now(), NN));
+        (0, ON.d)(new Blob([nN], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  40273: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      LOOK_DEBUG_HEADER: () => kt,
-      endLookDebugTake: () => it,
-      noteLookDroppedCopy: () => qt,
-      saveLookCapture: () => ot,
-      startLookDebug: () => Kt
+  40282: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      LOOK_DEBUG_HEADER: () => fN,
+      endLookDebugTake: () => hN,
+      noteLookDroppedCopy: () => RN,
+      saveLookCapture: () => XN,
+      startLookDebug: () => TN
     });
-    var Lt = ht(7145),
-      Rt = ht(2792),
-      At = ht(2345);
-    const bt = new Map(Object.entries(Lt.k).map((tt => {
-      let [pt, ht] = tt;
-      return [ht, pt]
+    var tN = eN(7217),
+      ON = eN(2892),
+      VN = eN(2378);
+    const uN = new Map(Object.entries(tN.i).map((NN => {
+      let [nN, eN] = NN;
+      return [eN, nN]
     })));
 
-    function Ut(tt) {
-      return (0, At.u)(tt).toFixed(1)
+    function KN(NN) {
+      return (0, VN.B)(NN).toFixed(1)
     }
 
-    function Gt(tt, pt) {
-      return `camera set by ${bt.get(tt[pt+1])}: heading ${`${Ut(tt[pt+2])} -> ${Ut(tt[pt+4])}`} deg, pitch ${`${Ut(tt[pt+3])} -> ${Ut(tt[pt+5])}`} deg, at ${tt[pt].toFixed(1)} ms`
+    function HN(NN, nN) {
+      return `camera set by ${uN.get(NN[nN+1])}: heading ${`${KN(NN[nN+2])} -> ${KN(NN[nN+4])}`} deg, pitch ${`${KN(NN[nN+3])} -> ${KN(NN[nN+5])}`} deg, at ${NN[nN].toFixed(1)} ms`
     }
-    var et = ht(40282);
-    const kt = 2;
+    var FN = eN(40288);
+    const fN = 2;
 
-    function mt(tt) {
-      return Number.isFinite(tt) ? String(Math.round(10 * tt) / 10) : String(tt)
+    function rN(NN) {
+      return Number.isFinite(NN) ? String(Math.round(10 * NN) / 10) : String(NN)
     }
 
-    function Tt(tt) {
-      return Number.isFinite(tt) ? tt.toFixed(1) : String(tt)
+    function dN(NN) {
+      return Number.isFinite(NN) ? NN.toFixed(1) : String(NN)
     }
-    class Ot {
+    class LN {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.uE = 0, this.pastLimit = 0, this.lockSkips = 0, this.WK = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.qm = 0, this.pastLimit = 0, this.lockSkips = 0, this.yT = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.uE > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.qm > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -243,190 +243,190 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.uE > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.qm > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class rt {
+    class BN {
       constructor() {
-        var tt = this;
-        this.topicOn = (0, Rt.m)("look"), this.remote = (0, Rt.q)(), this.tally = new Ot, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(pt) {
-          let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (et.n.step(pt, ht), !tt.topicOn) return;
-          const Lt = pt[ht],
-            Rt = pt[ht + 1],
-            At = pt[ht + 2],
-            bt = pt[ht + 3],
-            Ut = pt[ht + 4],
-            Gt = pt[ht + 5],
-            kt = pt[ht + 6],
-            Ot = pt[ht + 7],
-            rt = pt[ht + 8],
-            ft = pt[ht + 9],
-            Kt = tt.tally;
-          switch (Kt.frames++, Kt.menuFrames += pt[ht + 10], Kt.frozenFrames += pt[ht + 11], Kt.locklessFrames += pt[ht + 12], Kt.unpointedDrops += pt[ht + 13], Kt.menuDrops += pt[ht + 14], Kt.frozenDrops += pt[ht + 15], kt) {
-            case et.l.idle:
-              return void Kt.idle++;
-            case et.l.WK:
-              return void Kt.WK++;
-            case et.l.bS:
-              return Kt.lockSkips++, void(0 === At && 0 === bt || tt.outlier(`lock skip dropped raw (${mt(At)}, ${mt(bt)}) at ${Tt(Lt)} ms`))
+        var NN = this;
+        this.topicOn = (0, ON.n)("look"), this.remote = (0, ON.p)(), this.tally = new LN, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(nN) {
+          let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (FN.k.step(nN, eN), !NN.topicOn) return;
+          const tN = nN[eN],
+            ON = nN[eN + 1],
+            VN = nN[eN + 2],
+            uN = nN[eN + 3],
+            KN = nN[eN + 4],
+            HN = nN[eN + 5],
+            fN = nN[eN + 6],
+            LN = nN[eN + 7],
+            BN = nN[eN + 8],
+            jN = nN[eN + 9],
+            TN = NN.tally;
+          switch (TN.frames++, TN.menuFrames += nN[eN + 10], TN.frozenFrames += nN[eN + 11], TN.locklessFrames += nN[eN + 12], TN.unpointedDrops += nN[eN + 13], TN.menuDrops += nN[eN + 14], TN.frozenDrops += nN[eN + 15], fN) {
+            case FN.i.idle:
+              return void TN.idle++;
+            case FN.i.yT:
+              return void TN.yT++;
+            case FN.i.eW:
+              return TN.lockSkips++, void(0 === VN && 0 === uN || NN.outlier(`lock skip dropped raw (${rN(VN)}, ${rN(uN)}) at ${dN(tN)} ms`))
           }
-          Kt.looked++, Number.isFinite(Rt) && (Kt.dtMin = Math.min(Kt.dtMin, Rt), Kt.dtMax = Math.max(Kt.dtMax, Rt), Kt.dtSum += Rt, Rt > 0 && (Kt.peakRate = Math.max(Kt.peakRate, Math.hypot(Ut, Gt) / Rt))), Kt.raw[0] += At, Kt.raw[1] += bt, 0 === At && 0 === bt || Kt.rawFrames++, Kt.turned[0] += Ut, Kt.turned[1] += Gt;
-          const it = Math.abs(At) > ft || Math.abs(bt) > ft,
-            qt = `raw (${mt(At)}, ${mt(bt)}) over ${Tt(Rt)} ms, limit ${mt(ft)}, filter v (${Ot.toFixed(3)}, ${rt.toFixed(3)}) px/ms, at ${Tt(Lt)} ms`;
-          kt === et.l.uE ? (Kt.uE++, tt.outlier(`spike put right: ${qt} -> turned (${mt(Ut)}, ${mt(Gt)})`)) : it ? (Kt.pastLimit++, tt.outlier(`kept past limit: ${qt}`)) : Rt > 50 && (Kt.longFrames++, tt.remote || tt.outlier(`long frame: ${qt}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = tt => {
-          this.pointerType = tt.pointerType, this.pointerMoved = "pointermove" === tt.type
-        }, this.onMouseMove = tt => {
-          var pt;
-          const ht = null !== document.pointerLockElement;
-          if (et.n.mouseMove(tt, ht), !this.topicOn) return;
-          const Lt = this.tally,
+          TN.looked++, Number.isFinite(ON) && (TN.dtMin = Math.min(TN.dtMin, ON), TN.dtMax = Math.max(TN.dtMax, ON), TN.dtSum += ON, ON > 0 && (TN.peakRate = Math.max(TN.peakRate, Math.hypot(KN, HN) / ON))), TN.raw[0] += VN, TN.raw[1] += uN, 0 === VN && 0 === uN || TN.rawFrames++, TN.turned[0] += KN, TN.turned[1] += HN;
+          const hN = Math.abs(VN) > jN || Math.abs(uN) > jN,
+            RN = `raw (${rN(VN)}, ${rN(uN)}) over ${dN(ON)} ms, limit ${rN(jN)}, filter v (${LN.toFixed(3)}, ${BN.toFixed(3)}) px/ms, at ${dN(tN)} ms`;
+          fN === FN.i.qm ? (TN.qm++, NN.outlier(`spike put right: ${RN} -> turned (${rN(KN)}, ${rN(HN)})`)) : hN ? (TN.pastLimit++, NN.outlier(`kept past limit: ${RN}`)) : ON > 50 && (TN.longFrames++, NN.remote || NN.outlier(`long frame: ${RN}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = NN => {
+          this.pointerType = NN.pointerType, this.pointerMoved = "pointermove" === NN.type
+        }, this.onMouseMove = NN => {
+          var nN;
+          const eN = null !== document.pointerLockElement;
+          if (FN.k.mouseMove(NN, eN), !this.topicOn) return;
+          const tN = this.tally,
             {
-              movementX: Rt,
-              movementY: At
-            } = tt;
-          Lt.events++, Lt.pointers.set(this.pointerType, (null !== (pt = Lt.pointers.get(this.pointerType)) && void 0 !== pt ? pt : 0) + 1);
-          const bt = Math.max(Math.abs(Rt), Math.abs(At));
-          Lt.eventMax = Math.max(Lt.eventMax, bt), bt > 0 && ("touch" !== this.pointerType || this.pointerMoved) && Lt.pointerMoves++, bt >= 200 && (Lt.bigEvents++, this.eventOutlier(`big mousemove (${Rt}, ${At}) at ${Tt(tt.timeStamp)} ms, lock ${ht?"held":"free"}`))
+              movementX: ON,
+              movementY: VN
+            } = NN;
+          tN.events++, tN.pointers.set(this.pointerType, (null !== (nN = tN.pointers.get(this.pointerType)) && void 0 !== nN ? nN : 0) + 1);
+          const uN = Math.max(Math.abs(ON), Math.abs(VN));
+          tN.eventMax = Math.max(tN.eventMax, uN), uN > 0 && ("touch" !== this.pointerType || this.pointerMoved) && tN.pointerMoves++, uN >= 200 && (tN.bigEvents++, this.eventOutlier(`big mousemove (${ON}, ${VN}) at ${dN(NN.timeStamp)} ms, lock ${eN?"held":"free"}`))
         }, this.onLockChange = () => {
-          const tt = document.pointerLockElement;
-          tt ? et.n.lockGained() : et.n.change(et.d.lockLost), this.topicOn && (0, Rt.j)("look", `pointer lock ${tt?`gained (${tt.tagName.toLowerCase()})`:"lost"} at ${Tt(performance.now())} ms`)
+          const NN = document.pointerLockElement;
+          NN ? FN.k.lockGained() : FN.k.change(FN.d.lockLost), this.topicOn && (0, ON.l)("look", `pointer lock ${NN?`gained (${NN.tagName.toLowerCase()})`:"lost"} at ${dN(performance.now())} ms`)
         }, this.onLockError = () => {
-          et.n.change(et.d.lockError), this.topicOn && (0, Rt.j)("look", `pointer lock request failed at ${Tt(performance.now())} ms`)
+          FN.k.change(FN.d.lockError), this.topicOn && (0, ON.l)("look", `pointer lock request failed at ${dN(performance.now())} ms`)
         }, this.onVisibility = () => {
-          et.n.change("hidden" === document.visibilityState ? et.d.hidden : et.d.visible), this.topicOn && (0, Rt.j)("look", `page ${document.visibilityState} at ${Tt(performance.now())} ms`)
+          FN.k.change("hidden" === document.visibilityState ? FN.d.hidden : FN.d.visible), this.topicOn && (0, ON.l)("look", `page ${document.visibilityState} at ${dN(performance.now())} ms`)
         }, this.onFocus = () => {
-          et.n.change(et.d.focus)
+          FN.k.change(FN.d.focus)
         }, this.onBlur = () => {
-          et.n.change(et.d.blur)
+          FN.k.change(FN.d.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const tt = this.tally;
-          if (this.tally = new Ot, !tt.moved()) return;
-          if (this.remote && !tt.hasEvent()) {
-            const pt = performance.now();
-            if (!tt.unlooked() || pt - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = pt
+          const NN = this.tally;
+          if (this.tally = new LN, !NN.moved()) return;
+          if (this.remote && !NN.hasEvent()) {
+            const nN = performance.now();
+            if (!NN.unlooked() || nN - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = nN
           }
-          const pt = tt.looked > 0 ? tt.dtSum / tt.looked : NaN,
-            ht = [`${tt.frames} frames (${tt.looked} looked, ${tt.idle} idle${"wasm"===et.n.client?`, ${tt.WK} carried`:""})`, `dt avg ${Tt(pt)} min ${Tt(tt.dtMin)} max ${Tt(tt.dtMax)}, ${tt.longFrames} long`, `${tt.events} mousemoves (max ${mt(tt.eventMax)} px, ${tt.bigEvents} big)`, `raw (${mt(tt.raw[0])}, ${mt(tt.raw[1])}) turned (${mt(tt.turned[0])}, ${mt(tt.turned[1])})`, `peak ${tt.peakRate.toFixed(2)} px/ms`, `put right ${tt.uE}, past limit ${tt.pastLimit}, lock skips ${tt.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          tt.dropped > 0 && ht.push(`${tt.dropped} doubled spike copies dropped`), tt.cameraSets > 0 && ht.push(`${tt.cameraSets} camera sets`), tt.cameraSetsLost > 0 && ht.push(`${tt.cameraSetsLost} camera set records lost`), tt.lost > 0 && ht.push(`${tt.lost} records lost`), tt.suppressed > 0 && ht.push(`${tt.suppressed} outlier lines not shown`), (0, Rt.j)("look", `1s: ${ht.join("; ")}`);
-          const Lt = [];
-          tt.events > 0 && Lt.push(`moves by pointer: ${Array.from(tt.pointers,(tt=>{let[pt,ht]=tt;return`${pt} ${ht}`})).join(", ")}`), "wasm" === et.n.client && Lt.push(`menu ${tt.menuFrames}, frozen ${tt.frozenFrames}, lockless ${tt.locklessFrames} frames`, `moves dropped: unpointed ${tt.unpointedDrops}, menu ${tt.menuDrops}, frozen ${tt.frozenDrops}`), Lt.length > 0 && (!this.remote || tt.inputWorthLogging()) && (0, Rt.j)("look", `1s input: ${Lt.join("; ")}`)
+          const nN = NN.looked > 0 ? NN.dtSum / NN.looked : NaN,
+            eN = [`${NN.frames} frames (${NN.looked} looked, ${NN.idle} idle${"wasm"===FN.k.client?`, ${NN.yT} carried`:""})`, `dt avg ${dN(nN)} min ${dN(NN.dtMin)} max ${dN(NN.dtMax)}, ${NN.longFrames} long`, `${NN.events} mousemoves (max ${rN(NN.eventMax)} px, ${NN.bigEvents} big)`, `raw (${rN(NN.raw[0])}, ${rN(NN.raw[1])}) turned (${rN(NN.turned[0])}, ${rN(NN.turned[1])})`, `peak ${NN.peakRate.toFixed(2)} px/ms`, `put right ${NN.qm}, past limit ${NN.pastLimit}, lock skips ${NN.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          NN.dropped > 0 && eN.push(`${NN.dropped} doubled spike copies dropped`), NN.cameraSets > 0 && eN.push(`${NN.cameraSets} camera sets`), NN.cameraSetsLost > 0 && eN.push(`${NN.cameraSetsLost} camera set records lost`), NN.lost > 0 && eN.push(`${NN.lost} records lost`), NN.suppressed > 0 && eN.push(`${NN.suppressed} outlier lines not shown`), (0, ON.l)("look", `1s: ${eN.join("; ")}`);
+          const tN = [];
+          NN.events > 0 && tN.push(`moves by pointer: ${Array.from(NN.pointers,(NN=>{let[nN,eN]=NN;return`${nN} ${eN}`})).join(", ")}`), "wasm" === FN.k.client && tN.push(`menu ${NN.menuFrames}, frozen ${NN.frozenFrames}, lockless ${NN.locklessFrames} frames`, `moves dropped: unpointed ${NN.unpointedDrops}, menu ${NN.menuDrops}, frozen ${NN.frozenDrops}`), tN.length > 0 && (!this.remote || NN.inputWorthLogging()) && (0, ON.l)("look", `1s input: ${tN.join("; ")}`)
         }
       }
-      start(tt, pt) {
-        if (et.n.start(tt, null !== document.pointerLockElement), this.takes = pt, this.topicOn) {
+      start(NN, nN) {
+        if (FN.k.start(NN, null !== document.pointerLockElement), this.takes = nN, this.topicOn) {
           const {
-            screen: pt
+            screen: nN
           } = window;
-          (0, Rt.j)("look", `start: ${tt} client, dpr ${window.devicePixelRatio}, screen ${pt.width}x${pt.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+          (0, ON.l)("look", `start: ${NN} client, dpr ${window.devicePixelRatio}, screen ${nN.width}x${nN.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
         }
         if (!this.started) {
           if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
               capture: !0,
               passive: !0
             }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const tt of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(tt, this.onPointer, {
+            for (const NN of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(NN, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, Rt.g)("look", (() => et.n.dumpText()))
+          this.topicOn && !this.remote && (0, ON.k)("look", (() => FN.k.dumpText()))
         }
       }
-      outlier(tt) {
-        const pt = this.tally;
-        pt.outliers >= 20 ? pt.suppressed++ : (pt.outliers++, (0, Rt.j)("look", tt))
+      outlier(NN) {
+        const nN = this.tally;
+        nN.outliers >= 20 ? nN.suppressed++ : (nN.outliers++, (0, ON.l)("look", NN))
       }
-      eventOutlier(tt) {
-        const pt = this.tally;
-        pt.eventLines >= 10 ? pt.suppressed++ : (pt.eventLines++, (0, Rt.j)("look", tt))
+      eventOutlier(NN) {
+        const nN = this.tally;
+        nN.eventLines >= 10 ? nN.suppressed++ : (nN.eventLines++, (0, ON.l)("look", NN))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const tt = this.takes.look();
-        if (tt.length >= kt) {
-          this.counted(et.d.stepsLost, tt[0]), this.counted(et.d.droppedCopies, tt[1]);
-          for (let pt = kt; pt + et.g <= tt.length; pt += et.g) this.record(tt, pt)
+        const NN = this.takes.look();
+        if (NN.length >= fN) {
+          this.counted(FN.d.stepsLost, NN[0]), this.counted(FN.d.droppedCopies, NN[1]);
+          for (let nN = fN; nN + FN.f <= NN.length; nN += FN.f) this.record(NN, nN)
         }
-        const pt = this.takes.cameraSets();
-        if (pt.length >= Lt.c) {
-          this.counted(et.d.cameraSetsLost, pt[0]);
-          for (let tt = Lt.c; tt + Lt.e <= pt.length; tt += Lt.e) et.n.cameraSet(pt, tt), this.topicOn && (this.tally.cameraSets++, this.outlier(Gt(pt, tt)))
+        const nN = this.takes.cameraSets();
+        if (nN.length >= tN.d) {
+          this.counted(FN.d.cameraSetsLost, nN[0]);
+          for (let NN = tN.d; NN + tN.e <= nN.length; NN += tN.e) FN.k.cameraSet(nN, NN), this.topicOn && (this.tally.cameraSets++, this.outlier(HN(nN, NN)))
         }
       }
       droppedCopy() {
-        this.counted(et.d.droppedCopies, 1)
+        this.counted(FN.d.droppedCopies, 1)
       }
-      counted(tt, pt) {
-        if (0 === pt) return;
-        if (et.n.change(tt, pt), !this.topicOn) return;
-        const ht = this.tally;
-        tt === et.d.droppedCopies ? ht.dropped += pt : tt === et.d.stepsLost ? ht.lost += pt : ht.cameraSetsLost += pt
+      counted(NN, nN) {
+        if (0 === nN) return;
+        if (FN.k.change(NN, nN), !this.topicOn) return;
+        const eN = this.tally;
+        NN === FN.d.droppedCopies ? eN.dropped += nN : NN === FN.d.stepsLost ? eN.lost += nN : eN.cameraSetsLost += nN
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let ft = null;
+    let jN = null;
 
-    function Kt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return ft ??= new rt, ft.start(tt, pt), ft.record
+    function TN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return jN ??= new BN, jN.start(NN, nN), jN.record
     }
 
-    function it() {
-      var tt;
-      null === (tt = ft) || void 0 === tt || tt.endTake()
+    function hN() {
+      var NN;
+      null === (NN = jN) || void 0 === NN || NN.endTake()
     }
 
-    function qt() {
-      var tt;
-      null === (tt = ft) || void 0 === tt || tt.droppedCopy()
+    function RN() {
+      var NN;
+      null === (NN = jN) || void 0 === NN || NN.droppedCopy()
     }
-    async function ot(tt) {
-      var pt;
-      null === (pt = ft) || void 0 === pt || pt.takeRecords();
+    async function XN(NN) {
+      var nN;
+      null === (nN = jN) || void 0 === nN || nN.takeRecords();
       const {
-        clientHintsRead: Lt,
-        debugDeviceLines: Rt
-      } = await ht.e(38).then((() => ht(37132)));
-      await Lt, et.n.save({
-        ...tt,
-        device: Rt()
+        clientHintsRead: tN,
+        debugDeviceLines: ON
+      } = await eN.e(38).then((() => eN(37156)));
+      await tN, FN.k.save({
+        ...NN,
+        device: ON()
       })
     }
   },
-  43373: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut
+  43387: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => KN
     });
-    var Lt = ht(26),
-      Rt = ht(1516),
-      At = ht(3120);
-    const bt = "Reconnecting";
-    class Ut {
-      constructor(tt) {
-        this.hooks = tt, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+    var tN = eN(27),
+      ON = eN(1531),
+      VN = eN(3207);
+    const uN = "Reconnecting";
+    class KN {
+      constructor(NN) {
+        this.hooks = NN, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
           "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = tt => {
-          tt.persisted || this.leave()
-        }, this.controller = new At.g((pt => tt.reconnect(pt)), {
-          isSessionLive: () => !this.ended && tt.isLive(),
-          onPhaseChanged: tt => {
-            this.onPhaseChanged(tt)
+        }, this.onPageHide = NN => {
+          NN.persisted || this.leave()
+        }, this.controller = new VN.h((nN => NN.reconnect(nN)), {
+          isSessionLive: () => !this.ended && NN.isLive(),
+          onPhaseChanged: NN => {
+            this.onPhaseChanged(NN)
           },
-          onReconnected: pt => {
-            tt.onReconnected(pt)
+          onReconnected: nN => {
+            NN.onReconnected(nN)
           },
-          onGaveUp: pt => {
-            !this.ended && tt.isLive() && tt.onGaveUp(this.sessionBased, pt)
+          onGaveUp: nN => {
+            !this.ended && NN.isLive() && NN.onGaveUp(this.sessionBased, nN)
           }
         })
       }
-      onInitialInfo(tt, pt) {
-        this.graceMs = tt, this.sessionBased = pt
+      onInitialInfo(NN, nN) {
+        this.graceMs = NN, this.sessionBased = nN
       }
       canHoldSeat() {
         return this.graceMs > 0 && !this.ended
@@ -434,8 +434,8 @@ export const modules = {
       isResuming() {
         return "connected" !== this.controller.phase
       }
-      onConnectionLost(tt) {
-        this.ended || this.controller.onConnectionLost(tt, this.graceMs)
+      onConnectionLost(NN) {
+        this.ended || this.controller.onConnectionLost(NN, this.graceMs)
       }
       onResuming() {
         this.ended || this.controller.onResuming()
@@ -444,42 +444,42 @@ export const modules = {
         this.controller.stop()
       }
       leave() {
-        const tt = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          pt = this.controller.heldToken;
-        this.end(), tt && "" !== pt && this.hooks.releaseSeat(pt)
+        const NN = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          nN = this.controller.heldToken;
+        this.end(), NN && "" !== nN && this.hooks.releaseSeat(nN)
       }
       end() {
         this.ended = !0, this.controller.stop()
       }
-      onPhaseChanged(tt) {
-        const pt = (0, At.y)(tt);
-        pt !== this.stopped && (this.stopped = pt, this.hooks.freeze(pt));
-        const ht = "frozen" === tt || "resuming" === tt && this.frozen;
-        ht && !this.frozen ? (0, Rt.x)(bt, {
+      onPhaseChanged(NN) {
+        const nN = (0, VN.F)(NN);
+        nN !== this.stopped && (this.stopped = nN, this.hooks.freeze(nN));
+        const eN = "frozen" === NN || "resuming" === NN && this.frozen;
+        eN && !this.frozen ? (0, ON.z)(uN, {
           overridesPause: !0
-        }) : !ht && this.frozen && (0, Rt.u)(bt), this.frozen = ht, this.setListening("connected" !== tt), Lt.m.bm(At.v, ht ? "frozen" : tt)
+        }) : !eN && this.frozen && (0, ON.y)(uN), this.frozen = eN, this.setListening("connected" !== NN), tN.k.dr(VN.D, eN ? "frozen" : NN)
       }
-      setListening(tt) {
-        tt !== this.listening && (this.listening = tt, tt ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      setListening(NN) {
+        NN !== this.listening && (this.listening = NN, NN ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
   },
-  43376: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt
+  43390: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON
     });
-    var Lt = ht(41887);
-    class Rt {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = tt, this.now = pt, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var tt;
-          const pt = this.now(),
-            ht = pt - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = pt;
-          const Rt = "visible" === document.visibilityState;
-          !Rt || ht && this.wasVisible || (this.resumedAt = pt), this.wasVisible = Rt, Rt && null !== (tt = Lt.e.serverSilenceExcused) && void 0 !== tt && tt.call(Lt.e) ? this.lastHeardAt = pt : Rt && pt - this.lastHeardAt > 12e3 && pt - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = pt(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    var tN = eN(41883);
+    class ON {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = NN, this.now = nN, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var NN;
+          const nN = this.now(),
+            eN = nN - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = nN;
+          const ON = "visible" === document.visibilityState;
+          !ON || eN && this.wasVisible || (this.resumedAt = nN), this.wasVisible = ON, ON && null !== (NN = tN.c.serverSilenceExcused) && void 0 !== NN && NN.call(tN.c) ? this.lastHeardAt = nN : ON && nN - this.lastHeardAt > 12e3 && nN - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = nN(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
       }
       heard() {
         this.lastHeardAt = this.now()
@@ -489,334 +489,334 @@ export const modules = {
       }
     }
   },
-  43385: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Tt,
-      e: () => Ot
+  43405: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => dN,
+      d: () => LN
     });
-    var Lt = ht(2132),
-      Rt = ht(864),
-      At = ht(2102),
-      bt = ht(2249),
-      Ut = ht(1429),
-      Gt = ht(781),
-      et = ht(1348);
-    async function kt(tt, pt) {
+    var tN = eN(2130),
+      ON = eN(888),
+      VN = eN(2103),
+      uN = eN(2263),
+      KN = eN(1448),
+      HN = eN(817),
+      FN = eN(1375);
+    async function fN(NN, nN) {
       const {
-        "3PSIDMCPP": ht
-      } = await (0, et.postJsonWithMetricsCookiesAndJsonResponse)(`${Ut.clientSideServerUrls.indexUrl}/index/app-attestation`, pt, {
+        "3PSIDMCPP": eN
+      } = await (0, FN.postJsonWithMetricsCookiesAndJsonResponse)(`${KN.clientSideServerUrls.indexUrl}/index/app-attestation`, nN, {
         retries: 0
-      }, tt.getMetricsCookies());
-      tt.setAppAttestedAuthJwt(ht)
+      }, NN.getMetricsCookies());
+      NN.setAppAttestedAuthJwt(eN)
     }
-    async function mt(tt) {
-      if ("mobileAndroid" === Gt.siteUsed && await async function(tt) {
+    async function rN(NN) {
+      if ("mobileAndroid" === HN.siteUsed && await async function(NN) {
           try {
-            return await kt(tt, {
-              trafficCode: await tt.getTrafficCode()
+            return await fN(NN, {
+              trafficCode: await NN.getTrafficCode()
             }), !0
-          } catch (pt) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", pt), !1
+          } catch (nN) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", nN), !1
           }
-        }(tt)) return !0;
+        }(NN)) return !0;
       try {
         const {
-          token: pt
-        } = await (0, bt.c)();
-        return await kt(tt, {
-          appCheckToken: pt
+          token: nN
+        } = await (0, uN.b)();
+        return await fN(NN, {
+          appCheckToken: nN
         }), !0
-      } catch (pt) {
-        return pt instanceof Lt.e && "failed" === pt.code ? (console.warn("The app couldn't get an App Check token:", pt), tt.markAppAttestationTried()) : console.error("Failed to attest the app:", pt), !1
+      } catch (nN) {
+        return nN instanceof tN.c && "failed" === nN.code ? (console.warn("The app couldn't get an App Check token:", nN), NN.markAppAttestationTried()) : console.error("Failed to attest the app:", nN), !1
       }
     }
-    async function Tt(tt, pt) {
-      return function(tt) {
-        return "object" === typeof tt && null !== tt && tt.code === Rt.c.VpnIp.code
-      }(pt) && function(tt) {
-        return At.appBridge.supports("appCheck") && tt.isLoggedIn() && !tt.hasTriedAppAttestation()
-      }(tt) && await mt(tt)
+    async function dN(NN, nN) {
+      return function(NN) {
+        return "object" === typeof NN && null !== NN && NN.code === ON.b.VpnIp.code
+      }(nN) && function(NN) {
+        return VN.appBridge.supports("appCheck") && NN.isLoggedIn() && !NN.hasTriedAppAttestation()
+      }(NN) && await rN(NN)
     }
-    async function Ot(tt, pt) {
+    async function LN(NN, nN) {
       try {
-        return await pt()
-      } catch (ht) {
-        if (!await Tt(tt, ht)) throw ht
+        return await nN()
+      } catch (eN) {
+        if (!await dN(NN, eN)) throw eN
       }
-      return pt()
+      return nN()
     }
   },
-  43379: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Tt,
-      f: () => kt
+  43396: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => dN,
+      h: () => fN
     });
-    var Lt = ht(864),
-      Rt = ht(2270),
-      At = ht(1434),
-      bt = ht(11613);
-    const Ut = [250, 500, 1e3, 2e3, 1250],
-      Gt = 406;
+    var tN = eN(888),
+      ON = eN(2284),
+      VN = eN(1459),
+      uN = eN(11792);
+    const KN = [250, 500, 1e3, 2e3, 1250],
+      HN = 406;
 
-    function et(tt) {
-      if ("object" !== typeof tt || null === tt) return !1;
+    function FN(NN) {
+      if ("object" !== typeof NN || null === NN) return !1;
       const {
-        code: pt,
-        message: ht
-      } = tt, Rt = Lt.c.duplicateLobbyNameError;
-      return (pt === Rt.code || pt === Gt) && (ht === Rt.text || ht === Rt.text + Lt.j)
+        code: nN,
+        message: eN
+      } = NN, ON = tN.b.duplicateLobbyNameError;
+      return (nN === ON.code || nN === HN) && (eN === ON.text || eN === ON.text + tN.f)
     }
-    async function kt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rt.d;
-      for (let Rt = 0;; Rt++) {
-        let bt;
-        (0, At.s)(pt);
+    async function fN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ON.b;
+      for (let ON = 0;; ON++) {
+        let uN;
+        (0, VN.u)(nN);
         try {
-          return await tt()
-        } catch (Lt) {
-          if (bt = Ut[Rt], void 0 === bt || !et(Lt)) throw Lt
+          return await NN()
+        } catch (tN) {
+          if (uN = KN[ON], void 0 === uN || !FN(tN)) throw tN
         }
-        await ht(bt, pt)
+        await eN(uN, nN)
       }
     }
-    const mt = new Set([Lt.c.duplicateLobbyNameError.code, Lt.c.lobbyCantBeCreated.code, Lt.c.roomDisposedEarlyError.code, Lt.c.roomDisposedLateError.code, Lt.c.serverRoomLimitReached.code]);
+    const rN = new Set([tN.b.duplicateLobbyNameError.code, tN.b.lobbyCantBeCreated.code, tN.b.roomDisposedEarlyError.code, tN.b.roomDisposedLateError.code, tN.b.serverRoomLimitReached.code]);
 
-    function Tt(tt) {
-      if (et(tt)) return !0;
-      const pt = (0, bt.f)(tt);
-      return "number" === typeof pt && mt.has(pt)
+    function dN(NN) {
+      if (FN(NN)) return !0;
+      const nN = (0, uN.j)(NN);
+      return "number" === typeof nN && rN.has(nN)
     }
   },
-  11607: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => et,
-      e: () => Gt
+  11784: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN,
+      h: () => HN
     });
-    var Lt = ht(432);
+    var tN = eN(448);
 
-    function Rt(tt) {
-      if (!tt.startsWith("{")) return tt;
-      let pt;
+    function ON(NN) {
+      if (!NN.startsWith("{")) return NN;
+      let nN;
       try {
-        pt = JSON.parse(tt)
+        nN = JSON.parse(NN)
       } catch {
-        return tt
+        return NN
       }
-      return function(tt) {
-        if (null === (0, Lt.$e)(tt)) return !1;
+      return function(NN) {
+        if (null === (0, tN.wf)(NN)) return !1;
         const {
-          params: pt
-        } = tt;
-        return void 0 === pt || "object" === typeof pt && null !== pt && Object.values(pt).every((tt => "string" === typeof tt))
-      }(pt) ? pt : tt
+          params: nN
+        } = NN;
+        return void 0 === nN || "object" === typeof nN && null !== nN && Object.values(nN).every((NN => "string" === typeof NN))
+      }(nN) ? nN : NN
     }
-    var At = ht(1418),
-      bt = ht(1460);
+    var VN = eN(1441),
+      uN = eN(1485);
 
-    function Ut(tt) {
-      return (0, At.w)(bt.f.get().getCurrentLanguageCode(), tt.translationKey, tt.params)
-    }
-
-    function Gt(tt) {
-      const pt = Rt(tt);
-      return "string" === typeof pt ? pt : Ut(pt)
+    function KN(NN) {
+      return (0, VN.x)(uN.f.get().getCurrentLanguageCode(), NN.translationKey, NN.params)
     }
 
-    function et(tt) {
-      const pt = Rt(tt);
-      return "string" === typeof pt ? pt : Ut({
+    function HN(NN) {
+      const nN = ON(NN);
+      return "string" === typeof nN ? nN : KN(nN)
+    }
+
+    function FN(NN) {
+      const nN = ON(NN);
+      return "string" === typeof nN ? nN : KN({
         translationKey: "moderation:kicked",
         params: {
-          reason: Ut(pt)
+          reason: KN(nN)
         }
       })
     }
   },
-  40510: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Tt,
-      f: () => kt,
-      j: () => Ot,
-      m: () => mt
+  40539: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => dN,
+      i: () => fN,
+      j: () => LN,
+      l: () => rN
     });
-    var Lt = ht(432),
-      Rt = ht(1033),
-      At = ht(1040),
-      bt = ht(39);
-    const Ut = {
+    var tN = eN(448),
+      ON = eN(1071),
+      VN = eN(1085),
+      uN = eN(40);
+    const KN = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Gt = "playSessionGameNameWithVariation",
-      et = "wasMatchmakePlayer";
+      HN = "playSessionGameNameWithVariation",
+      FN = "wasMatchmakePlayer";
 
-    function kt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h;
-      (0, At.l)(tt, Ut)
+    function fN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i;
+      (0, VN.k)(NN, KN)
     }
 
-    function mt() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).setItem(et, !0)
+    function rN() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).setItem(FN, !0)
     }
 
-    function Tt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h;
-      return (0, At.e)(tt, Ut)
+    function dN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i;
+      return (0, VN.e)(NN, KN)
     }
 
-    function Ot(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt.h;
-      const ht = (0, At.e)(pt, Ut),
-        kt = function(tt) {
-          const pt = tt.getItem(Gt);
-          return "string" !== typeof pt ? null : pt
-        }(pt),
-        mt = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).getItem(et)
-        }(pt);
-      let Tt;
-      return Tt = null !== ht && null !== kt && (0, At.h)(pt, Ut) && function(tt, pt, ht) {
-          const Rt = (0, Lt.gc)(tt),
-            At = (0, Lt.gc)(pt),
-            bt = (0, Lt._b)(tt),
-            Ut = (0, Lt._b)(pt);
-          return !(Rt !== At || !ht) || Rt === At && bt === Ut
-        }(kt, tt, mt) ? ht : (0, Rt.c)(), (0, At.p)(pt, Ut, Tt), pt.setItem(Gt, tt),
+    function LN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN.i;
+      const eN = (0, VN.e)(nN, KN),
+        fN = function(NN) {
+          const nN = NN.getItem(HN);
+          return "string" !== typeof nN ? null : nN
+        }(nN),
+        rN = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).getItem(FN)
+        }(nN);
+      let dN;
+      return dN = null !== eN && null !== fN && (0, VN.h)(nN, KN) && function(NN, nN, eN) {
+          const ON = (0, tN.sc)(NN),
+            VN = (0, tN.sc)(nN),
+            uN = (0, tN.mc)(NN),
+            KN = (0, tN.mc)(nN);
+          return !(ON !== VN || !eN) || ON === VN && uN === KN
+        }(fN, NN, rN) ? eN : (0, ON.g)(), (0, VN.n)(nN, KN, dN), nN.setItem(HN, NN),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).removeItem(et)
-        }(pt), Tt
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).removeItem(FN)
+        }(nN), dN
     }
   },
-  40506: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Bt,
-      e: () => Dt
+  40531: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => iN,
+      g: () => wN
     });
-    var Lt = ht(741),
-      Rt = ht(131),
-      At = ht(991),
-      bt = ht(732),
-      Ut = ht(3636),
-      Gt = ht(432),
-      et = ht(743),
-      kt = ht(1026),
-      mt = ht(1056),
-      Tt = ht(6429),
-      Ot = ht(97),
-      rt = ht(781),
-      ft = ht(2169),
-      Kt = ht(764),
-      it = ht(40510),
-      qt = ht(39),
-      ot = ht(1036),
-      It = ht(998),
-      Qt = ht(39987),
-      Yt = ht(1613);
+    var tN = eN(757),
+      ON = eN(145),
+      VN = eN(1024),
+      uN = eN(748),
+      KN = eN(3708),
+      HN = eN(448),
+      FN = eN(762),
+      fN = eN(1060),
+      rN = eN(1100),
+      dN = eN(6476),
+      LN = eN(125),
+      BN = eN(817),
+      jN = eN(2152),
+      TN = eN(787),
+      hN = eN(40539),
+      RN = eN(40),
+      XN = eN(1079),
+      YN = eN(1029),
+      gN = eN(39967),
+      JN = eN(1650);
 
-    function Bt() {
-      var tt, pt;
-      return [...null !== (tt = navigator.languages) && void 0 !== tt ? tt : [null !== (pt = navigator.language) && void 0 !== pt ? pt : "none"], "EN-gb"]
+    function iN() {
+      var NN, nN;
+      return [...null !== (NN = navigator.languages) && void 0 !== NN ? NN : [null !== (nN = navigator.language) && void 0 !== nN ? nN : "none"], "EN-gb"]
     }
 
-    function Dt(tt, pt, ht, Dt, Mt) {
-      const Ct = (0, Lt.j)(pt) ? (0, Lt.o)(pt) : null,
-        jt = tt.isLoggedIn() && void 0 !== (0, Rt.b)(At.l, rt.siteUsed) ? (0, It.f)() : null,
+    function wN(NN, nN, eN, wN, ZN) {
+      const bN = (0, tN.k)(nN) ? (0, tN.o)(nN) : null,
+        GN = NN.isLoggedIn() && void 0 !== (0, ON.c)(VN.l, BN.siteUsed) ? (0, YN.g)() : null,
         {
-          review: lt
-        } = (0, Yt.d)(),
-        Xt = {
-          cookies: (0, ft.getAllCookiesForGameNameWithVariation)(pt),
-          isMobile: (0, Ot.isMobile)(),
-          isUsingCustomGameTexturePack: null !== Ct && Mt(Ct),
+          review: sN
+        } = (0, JN.b)(),
+        cN = {
+          cookies: (0, jN.getAllCookiesForGameNameWithVariation)(nN),
+          isMobile: (0, LN.isMobile)(),
+          isUsingCustomGameTexturePack: null !== bN && ZN(bN),
           generalCookies: {
-            joinDiscord: !!qt.g.getItem("DiscordPressed"),
-            newGo: Tt.e,
-            ...tt.getMetricsCookies(),
-            trafficCode: Dt,
-            compliance: Ot.compliance
+            joinDiscord: !!RN.h.getItem("DiscordPressed"),
+            newGo: dN.d,
+            ...NN.getMetricsCookies(),
+            trafficCode: wN,
+            compliance: LN.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, Ot.getBrowserName)(),
-            version: (0, Ot.getBrowserVersion)(),
+            name: (0, LN.getBrowserName)(),
+            version: (0, LN.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, Ot.getPlatformType)(),
-            deviceType: (0, Kt.d)()
+            platformType: (0, LN.getPlatformType)(),
+            deviceType: (0, TN.b)()
           },
-          isLoggedIn: tt.isLoggedIn(),
-          lobbyName: ht,
-          languages: Bt(),
-          version: bt.b,
-          siteUsed: rt.siteUsed,
-          subsiteUsed: rt.subsiteUsed,
-          playSessionId: (0, it.j)(pt),
-          visitSessionId: (0, ot.getVisitSessionId)(),
-          clientReason: kt.p.reason,
-          budgetBasis: (0, Qt.j)(),
-          utcOffsetMinutes: (0, Ut.e)(),
-          ...null !== mt.j && {
-            diagClaim: mt.j.claimId
+          isLoggedIn: NN.isLoggedIn(),
+          lobbyName: eN,
+          languages: iN(),
+          version: uN.b,
+          siteUsed: BN.siteUsed,
+          subsiteUsed: BN.subsiteUsed,
+          playSessionId: (0, hN.j)(nN),
+          visitSessionId: (0, XN.getVisitSessionId)(),
+          clientReason: fN.q.reason,
+          budgetBasis: (0, gN.h)(),
+          utcOffsetMinutes: (0, KN.l)(),
+          ...null !== rN.k && {
+            diagClaim: rN.k.claimId
           },
-          ...null !== jt && {
-            webGpuLoss: jt
+          ...null !== GN && {
+            webGpuLoss: GN
           },
-          ...null !== lt && {
-            review: lt
+          ...null !== sN && {
+            review: sN
           }
         };
-      return null !== Ct && (0, Gt.Rc)(Ct) ? (Xt.lobbyName = (0, Lt.f)(Ct, (0, Lt.m)(pt), ht), {
-        roomName: `classic_${et.f}`,
-        joinOptions: Xt
+      return null !== bN && (0, HN.md)(bN) ? (cN.lobbyName = (0, tN.h)(bN, (0, tN.n)(nN), eN), {
+        roomName: `classic_${FN.d}`,
+        joinOptions: cN
       }) : {
-        roomName: pt,
-        joinOptions: Xt
+        roomName: nN,
+        joinOptions: cN
       }
     }
   },
-  43400: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ot,
-      f: () => Tt
+  43417: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => LN,
+      f: () => dN
     });
-    const Lt = "ue:",
-      Rt = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      At = "[A-Za-z0-9]{1,24}",
-      bt = 15,
-      Ut = new RegExp(`^${At}$`);
-    new RegExp(`^${Lt}(${[...Rt,"other"].join("|")}):(?:n|k(${At})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    const tN = "ue:",
+      ON = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
+      VN = "[A-Za-z0-9]{1,24}",
+      uN = 15,
+      KN = new RegExp(`^${VN}$`);
+    new RegExp(`^${tN}(${[...ON,"other"].join("|")}):(?:n|k(${VN})|b(0|[1-9][0-9]?)):([01])([01])$`);
 
-    function Gt(tt, pt, ht, At, Gt) {
-      const et = "string" === typeof tt && Rt.includes(tt) ? tt : "other";
-      let kt = "n";
-      return "string" === typeof pt ? kt = Ut.test(pt) ? `k${pt}` : "n" : "number" === typeof ht && Number.isInteger(ht) && ht >= 0 && ht <= bt && (kt = `b${ht}`), `${Lt}${et}:${kt}:${At?1:0}${Gt?1:0}`
+    function HN(NN, nN, eN, VN, HN) {
+      const FN = "string" === typeof NN && ON.includes(NN) ? NN : "other";
+      let fN = "n";
+      return "string" === typeof nN ? fN = KN.test(nN) ? `k${nN}` : "n" : "number" === typeof eN && Number.isInteger(eN) && eN >= 0 && eN <= uN && (fN = `b${eN}`), `${tN}${FN}:${fN}:${VN?1:0}${HN?1:0}`
     }
-    var et = ht(2071),
-      kt = ht(2178);
-    let mt = null;
+    var FN = eN(2082),
+      fN = eN(2161);
+    let rN = null;
 
-    function Tt(tt) {
-      const pt = tt instanceof Element && tt !== document.body && tt !== document.documentElement && !(0, et.l)(tt) && !tt.closest("#root");
+    function dN(NN) {
+      const nN = NN instanceof Element && NN !== document.body && NN !== document.documentElement && !(0, FN.p)(NN) && !NN.closest("#root");
       return {
-        editable: (0, kt.d)(tt),
-        outsideView: pt
+        editable: (0, fN.d)(NN),
+        outsideView: nN
       }
     }
 
-    function Ot(tt) {
-      return mt ??= function(tt) {
+    function LN(NN) {
+      return rN ??= function(NN) {
         try {
           const {
-            editable: pt,
-            outsideView: ht
-          } = Tt(tt.target), Lt = tt;
-          return Gt(tt.type, Lt.code, Lt.button, pt, ht)
+            editable: nN,
+            outsideView: eN
+          } = dN(NN.target), tN = NN;
+          return HN(NN.type, tN.code, tN.button, nN, eN)
         } catch {
-          return Gt(null, null, null, !1, !1)
+          return HN(null, null, null, !1, !1)
         }
-      }(tt), mt
+      }(NN), rN
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

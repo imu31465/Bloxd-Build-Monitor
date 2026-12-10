@@ -1,171 +1,171 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  57305: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      PostMatchWinners: () => Ot
+  57393: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      PostMatchWinners: () => LN
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(37499),
-      Ut = ht(40430),
-      Gt = ht(40461),
-      et = ht(2444),
-      kt = ht(40787),
-      mt = ht(40791),
-      Tt = ht(1504);
-    const Ot = (0, Lt.memo)((function(tt) {
-      var pt, ht;
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(37488),
+      KN = eN(40459),
+      HN = eN(40489),
+      FN = eN(2502),
+      fN = eN(40808),
+      rN = eN(40812),
+      dN = eN(1521);
+    const LN = (0, tN.memo)((function(NN) {
+      var nN, eN;
       let {
-        view: Rt
-      } = tt;
-      const Ot = (0, et.i)("players"),
-        rt = (0, Lt.useRef)(null),
-        ft = Rt.winners.slice(0, (0, kt.n)(Rt)),
-        Kt = Rt.winners.length - ft.length,
-        it = (0, Lt.useMemo)((() => ft.map((tt => ({
-          cosmetics: (0, kt.d)(tt, Ot.byId),
+        view: ON
+      } = NN;
+      const LN = (0, FN.k)("players"),
+        BN = (0, tN.useRef)(null),
+        jN = ON.winners.slice(0, (0, fN.n)(ON)),
+        TN = ON.winners.length - jN.length,
+        hN = (0, tN.useMemo)((() => jN.map((NN => ({
+          cosmetics: (0, fN.c)(NN, LN.byId),
           size: 1.15,
-          bC: null,
-          animation: Ut.j
-        })))), [Rt.Km]),
-        qt = (0, Lt.useMemo)((() => ({
-          figures: it,
-          shown: it.map((() => !0))
-        })), [it]);
-      return (0, Gt.d)(rt, bt.g, qt), (0, Tt.jsxs)("div", {
+          YG: null,
+          animation: KN.i
+        })))), [ON.Yr]),
+        RN = (0, tN.useMemo)((() => ({
+          figures: hN,
+          shown: hN.map((() => !0))
+        })), [hN]);
+      return (0, HN.b)(BN, uN.c, RN), (0, dN.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": ft.length,
-          "--teamColour": null !== (pt = null === (ht = ft[0]) || void 0 === ht ? void 0 : ht.colour) && void 0 !== pt ? pt : void 0
+          "--figures": jN.length,
+          "--teamColour": null !== (nN = null === (eN = jN[0]) || void 0 === eN ? void 0 : eN.colour) && void 0 !== nN ? nN : void 0
         },
-        children: [(0, Tt.jsx)("div", {
+        children: [(0, dN.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, Tt.jsx)("div", {
+          children: (0, dN.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: rt
+            ref: BN
           })
-        }), (0, Tt.jsx)("div", {
+        }), (0, dN.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: ft.map((tt => (0, Tt.jsxs)("div", {
-            className: At()("PostMatchWinnersName", {
-              IsLocal: tt.isLocal
+          children: jN.map((NN => (0, dN.jsxs)("div", {
+            className: VN()("PostMatchWinnersName", {
+              IsLocal: NN.isLocal
             }),
-            children: [(0, Tt.jsx)("span", {
+            children: [(0, dN.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: tt.name
-            }), (0, Tt.jsx)(mt.e, {
-              row: tt
+              children: NN.name
+            }), (0, dN.jsx)(rN.e, {
+              row: NN
             })]
-          }, tt.index)))
-        }), Kt > 0 && (0, Tt.jsxs)("div", {
+          }, NN.index)))
+        }), TN > 0 && (0, dN.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", Kt]
+          children: ["+", TN]
         })]
       })
     }))
   },
-  40461: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At
+  40489: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN
     });
-    var Lt = ht(64),
-      Rt = ht(5143);
+    var tN = eN(77),
+      ON = eN(5229);
 
-    function At(tt, pt, ht) {
-      const At = (0, Lt.useRef)(null),
+    function VN(NN, nN, eN) {
+      const VN = (0, tN.useRef)(null),
         {
-          width: bt,
-          height: Ut
-        } = (0, Rt.e)(tt);
-      (0, Lt.useEffect)((() => {
-        const ht = pt(tt.current);
-        return At.current = ht, () => {
-          ht.close(), At.current = null
+          width: uN,
+          height: KN
+        } = (0, ON.e)(NN);
+      (0, tN.useEffect)((() => {
+        const eN = nN(NN.current);
+        return VN.current = eN, () => {
+          eN.close(), VN.current = null
         }
-      }), [tt, pt]), (0, Lt.useEffect)((() => {
-        bt <= 0 || Ut <= 0 || At.current.resize(bt, Ut)
-      }), [bt, Ut]), (0, Lt.useEffect)((() => {
-        At.current.show(ht)
-      }), [ht])
+      }), [NN, nN]), (0, tN.useEffect)((() => {
+        uN <= 0 || KN <= 0 || VN.current.resize(uN, KN)
+      }), [uN, KN]), (0, tN.useEffect)((() => {
+        VN.current.show(eN)
+      }), [eN])
     }
   },
-  40430: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Tt,
-      h: () => mt,
-      j: () => Gt
+  40459: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => dN,
+      f: () => rN,
+      i: () => HN
     });
-    var Lt = ht(40442),
-      Rt = ht(40437);
+    var tN = eN(40475),
+      ON = eN(40467);
 
-    function At(tt, pt) {
-      let [ht, Lt, Rt] = tt;
-      return [0, .5, 1].map((tt => ({
-        timeFraction: tt,
+    function VN(NN, nN) {
+      let [eN, tN, ON] = NN;
+      return [0, .5, 1].map((NN => ({
+        timeFraction: NN,
         rotation: {
-          LL: "catmull-rom-spline",
-          point: [ht, Lt, Rt + (.5 === tt ? pt : 0)]
+          Vt: "catmull-rom-spline",
+          point: [eN, tN, ON + (.5 === NN ? nN : 0)]
         }
       })))
     }
 
-    function bt(tt, pt, ht) {
+    function uN(NN, nN, eN) {
       return {
-        Sh: 3200,
+        Nt: 3200,
         loop: !0,
-        tL: {
+        et: {
           Root: {
-            timeline: [0, .5, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .5, 1].map((NN => ({
+              timeFraction: NN,
               position: {
-                LL: "catmull-rom-spline",
-                point: [0, .5 === tt ? .18 : 0, 0]
+                Vt: "catmull-rom-spline",
+                point: [0, .5 === NN ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .25, .75, 1].map((NN => ({
+              timeFraction: NN,
               rotation: {
-                LL: "catmull-rom-spline",
-                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
+                Vt: "catmull-rom-spline",
+                point: [0, .25 === NN ? .12 : .75 === NN ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: At(tt, ht)
+            timeline: VN(NN, eN)
           },
           ArmRightMesh: {
-            timeline: At(pt, -ht)
+            timeline: VN(nN, -eN)
           }
         }
       }
     }
-    const Ut = bt([0, 0, 0], [0, 0, 0], .07),
-      Gt = (0, Rt.c)((0, Lt.e)(Ut), "mobIdle"),
-      et = bt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      kt = bt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      mt = (0, Rt.c)((0, Lt.e)(et), "gunReady"),
-      Tt = (0, Rt.c)((0, Lt.e)(kt), "gunAimed")
+    const KN = uN([0, 0, 0], [0, 0, 0], .07),
+      HN = (0, ON.d)((0, tN.d)(KN), "mobIdle"),
+      FN = uN([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      fN = uN([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      rN = (0, ON.d)((0, tN.d)(FN), "gunReady"),
+      dN = (0, ON.d)((0, tN.d)(fN), "gunAimed")
   },
-  40437: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt,
-      d: () => At
+  40467: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      h: () => VN
     });
-    const Lt = new WeakMap;
+    const tN = new WeakMap;
 
-    function Rt(tt, pt) {
-      return Lt.set(tt, pt), tt
+    function ON(NN, nN) {
+      return tN.set(NN, nN), NN
     }
 
-    function At(tt) {
-      var pt;
-      return null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : null
+    function VN(NN) {
+      var nN;
+      return null !== (nN = tN.get(NN)) && void 0 !== nN ? nN : null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

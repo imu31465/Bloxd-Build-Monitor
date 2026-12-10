@@ -1,44 +1,44 @@
-/*! For license information please see 8wx45.144.92a80eff.chunk.js.LICENSE.txt */
+/*! For license information please see hvkwon.144.0e4b9afc.chunk.js.LICENSE.txt */
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  8809: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      Graph: () => Zt,
-      debug: () => dh,
-      default: () => uh,
-      graphlib: () => At,
-      layout: () => fh,
-      util: () => Wh,
-      version: () => bp
+  8893: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      Graph: () => kN,
+      debug: () => Ce,
+      default: () => De,
+      graphlib: () => VN,
+      layout: () => Te,
+      util: () => Me,
+      version: () => Vn
     });
-    var Lt = Object.defineProperty,
-      Rt = (tt, pt, ht) => ((tt, pt, ht) => pt in tt ? Lt(tt, pt, {
+    var tN = Object.defineProperty,
+      ON = (NN, nN, eN) => ((NN, nN, eN) => nN in NN ? tN(NN, nN, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: ht
-      }) : tt[pt] = ht)(tt, "symbol" != typeof pt ? pt + "" : pt, ht),
-      At = {};
-    ((tt, pt) => {
-      for (var ht in pt) Lt(tt, ht, {
-        get: pt[ht],
+        value: eN
+      }) : NN[nN] = eN)(NN, "symbol" != typeof nN ? nN + "" : nN, eN),
+      VN = {};
+    ((NN, nN) => {
+      for (var eN in nN) tN(NN, eN, {
+        get: nN[eN],
         enumerable: !0
       })
-    })(At, {
-      Graph: () => Zt,
-      alg: () => it
+    })(VN, {
+      Graph: () => kN,
+      alg: () => hN
     });
-    var bt = Object.defineProperty,
-      Ut = (tt, pt) => {
-        for (var ht in pt) bt(tt, ht, {
-          get: pt[ht],
+    var uN = Object.defineProperty,
+      KN = (NN, nN) => {
+        for (var eN in nN) uN(NN, eN, {
+          get: nN[eN],
           enumerable: !0
         })
       },
-      Gt = class {
-        constructor(tt) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, tt && (this._isDirected = !("directed" in tt) || tt.directed, this._isMultigraph = "multigraph" in tt && tt.multigraph, this._isCompound = "compound" in tt && tt.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      HN = class {
+        constructor(NN) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, NN && (this._isDirected = !("directed" in NN) || NN.directed, this._isMultigraph = "multigraph" in NN && NN.multigraph, this._isCompound = "compound" in NN && NN.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(tt) {
-          return this._label = tt, this
+        setGraph(NN) {
+          return this._label = NN, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(tt) {
-          return this._defaultNodeLabelFn = "function" != typeof tt ? () => tt : tt, this
+        setDefaultNodeLabel(NN) {
+          return this._defaultNodeLabelFn = "function" != typeof NN ? () => NN : NN, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((tt => 0 === Object.keys(this._in[tt]).length))
+          return this.nodes().filter((NN => 0 === Object.keys(this._in[NN]).length))
         }
         sinks() {
-          return this.nodes().filter((tt => 0 === Object.keys(this._out[tt]).length))
+          return this.nodes().filter((NN => 0 === Object.keys(this._out[NN]).length))
         }
-        setNodes(tt, pt) {
-          return tt.forEach((tt => {
-            void 0 !== pt ? this.setNode(tt, pt) : this.setNode(tt)
+        setNodes(NN, nN) {
+          return NN.forEach((NN => {
+            void 0 !== nN ? this.setNode(NN, nN) : this.setNode(NN)
           })), this
         }
-        setNode(tt, pt) {
-          return tt in this._nodes ? (arguments.length > 1 && (this._nodes[tt] = pt), this) : (this._nodes[tt] = arguments.length > 1 ? pt : this._defaultNodeLabelFn(tt), this._isCompound && (this._parent[tt] = "\0", this._children[tt] = {}, this._children["\0"][tt] = !0), this._in[tt] = {}, this._preds[tt] = {}, this._out[tt] = {}, this._sucs[tt] = {}, ++this._nodeCount, this)
+        setNode(NN, nN) {
+          return NN in this._nodes ? (arguments.length > 1 && (this._nodes[NN] = nN), this) : (this._nodes[NN] = arguments.length > 1 ? nN : this._defaultNodeLabelFn(NN), this._isCompound && (this._parent[NN] = "\0", this._children[NN] = {}, this._children["\0"][NN] = !0), this._in[NN] = {}, this._preds[NN] = {}, this._out[NN] = {}, this._sucs[NN] = {}, ++this._nodeCount, this)
         }
-        node(tt) {
-          return this._nodes[tt]
+        node(NN) {
+          return this._nodes[NN]
         }
-        hasNode(tt) {
-          return tt in this._nodes
+        hasNode(NN) {
+          return NN in this._nodes
         }
-        removeNode(tt) {
-          if (tt in this._nodes) {
-            let pt = tt => this.removeEdge(this._edgeObjs[tt]);
-            delete this._nodes[tt], this._isCompound && (this._removeFromParentsChildList(tt), delete this._parent[tt], this.children(tt).forEach((tt => {
-              this.setParent(tt)
-            })), delete this._children[tt]), Object.keys(this._in[tt]).forEach(pt), delete this._in[tt], delete this._preds[tt], Object.keys(this._out[tt]).forEach(pt), delete this._out[tt], delete this._sucs[tt], --this._nodeCount
+        removeNode(NN) {
+          if (NN in this._nodes) {
+            let nN = NN => this.removeEdge(this._edgeObjs[NN]);
+            delete this._nodes[NN], this._isCompound && (this._removeFromParentsChildList(NN), delete this._parent[NN], this.children(NN).forEach((NN => {
+              this.setParent(NN)
+            })), delete this._children[NN]), Object.keys(this._in[NN]).forEach(nN), delete this._in[NN], delete this._preds[NN], Object.keys(this._out[NN]).forEach(nN), delete this._out[NN], delete this._sucs[NN], --this._nodeCount
           }
           return this
         }
-        setParent(tt, pt) {
+        setParent(NN, nN) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === pt) pt = "\0";
+          if (void 0 === nN) nN = "\0";
           else {
-            for (let ht = pt += ""; void 0 !== ht; ht = this.parent(ht))
-              if (ht === tt) throw new Error("Setting " + pt + " as parent of " + tt + " would create a cycle");
-            this.setNode(pt)
+            for (let eN = nN += ""; void 0 !== eN; eN = this.parent(eN))
+              if (eN === NN) throw new Error("Setting " + nN + " as parent of " + NN + " would create a cycle");
+            this.setNode(nN)
           }
-          return this.setNode(tt), this._removeFromParentsChildList(tt), this._parent[tt] = pt, this._children[pt][tt] = !0, this
+          return this.setNode(NN), this._removeFromParentsChildList(NN), this._parent[NN] = nN, this._children[nN][NN] = !0, this
         }
-        parent(tt) {
+        parent(NN) {
           if (this._isCompound) {
-            let pt = this._parent[tt];
-            if ("\0" !== pt) return pt
+            let nN = this._parent[NN];
+            if ("\0" !== nN) return nN
           }
         }
         children() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let pt = this._children[tt];
-            if (pt) return Object.keys(pt)
+            let nN = this._children[NN];
+            if (nN) return Object.keys(nN)
           } else {
-            if ("\0" === tt) return this.nodes();
-            if (this.hasNode(tt)) return []
+            if ("\0" === NN) return this.nodes();
+            if (this.hasNode(NN)) return []
           }
           return []
         }
-        predecessors(tt) {
-          let pt = this._preds[tt];
-          if (pt) return Object.keys(pt)
+        predecessors(NN) {
+          let nN = this._preds[NN];
+          if (nN) return Object.keys(nN)
         }
-        successors(tt) {
-          let pt = this._sucs[tt];
-          if (pt) return Object.keys(pt)
+        successors(NN) {
+          let nN = this._sucs[NN];
+          if (nN) return Object.keys(nN)
         }
-        neighbors(tt) {
-          let pt = this.predecessors(tt);
-          if (pt) {
-            let ht = new Set(pt),
-              Lt = this.successors(tt);
-            if (Lt)
-              for (let tt of Lt) ht.add(tt);
-            return Array.from(ht.values())
+        neighbors(NN) {
+          let nN = this.predecessors(NN);
+          if (nN) {
+            let eN = new Set(nN),
+              tN = this.successors(NN);
+            if (tN)
+              for (let NN of tN) eN.add(NN);
+            return Array.from(eN.values())
           }
         }
-        isLeaf(tt) {
-          var pt;
-          let ht;
-          return ht = this.isDirected() ? this.successors(tt) : this.neighbors(tt), 0 === (null != (pt = null == ht ? void 0 : ht.length) ? pt : 0)
+        isLeaf(NN) {
+          var nN;
+          let eN;
+          return eN = this.isDirected() ? this.successors(NN) : this.neighbors(NN), 0 === (null != (nN = null == eN ? void 0 : eN.length) ? nN : 0)
         }
-        filterNodes(tt) {
-          let pt = new this.constructor({
+        filterNodes(NN) {
+          let nN = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          pt.setGraph(this.graph()), Object.entries(this._nodes).forEach((ht => {
-            let [Lt, Rt] = ht;
-            tt(Lt) && pt.setNode(Lt, Rt)
-          })), Object.values(this._edgeObjs).forEach((tt => {
-            pt.hasNode(tt.v) && pt.hasNode(tt.w) && pt.setEdge(tt, this.edge(tt))
+          nN.setGraph(this.graph()), Object.entries(this._nodes).forEach((eN => {
+            let [tN, ON] = eN;
+            NN(tN) && nN.setNode(tN, ON)
+          })), Object.values(this._edgeObjs).forEach((NN => {
+            nN.hasNode(NN.v) && nN.hasNode(NN.w) && nN.setEdge(NN, this.edge(NN))
           }));
-          let ht = {},
-            Lt = tt => {
-              let Rt = this.parent(tt);
-              return !Rt || pt.hasNode(Rt) ? (ht[tt] = Rt, Rt) : Rt in ht ? ht[Rt] : Lt(Rt)
+          let eN = {},
+            tN = NN => {
+              let ON = this.parent(NN);
+              return !ON || nN.hasNode(ON) ? (eN[NN] = ON, ON) : ON in eN ? eN[ON] : tN(ON)
             };
-          return this._isCompound && pt.nodes().forEach((tt => pt.setParent(tt, Lt(tt)))), pt
+          return this._isCompound && nN.nodes().forEach((NN => nN.setParent(NN, tN(NN)))), nN
         }
-        setDefaultEdgeLabel(tt) {
-          return this._defaultEdgeLabelFn = "function" != typeof tt ? () => tt : tt, this
+        setDefaultEdgeLabel(NN) {
+          return this._defaultEdgeLabelFn = "function" != typeof NN ? () => NN : NN, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(tt, pt) {
-          return tt.reduce(((tt, ht) => (void 0 !== pt ? this.setEdge(tt, ht, pt) : this.setEdge(tt, ht), ht))), this
+        setPath(NN, nN) {
+          return NN.reduce(((NN, eN) => (void 0 !== nN ? this.setEdge(NN, eN, nN) : this.setEdge(NN, eN), eN))), this
         }
-        setEdge(tt, pt, ht, Lt) {
-          let Rt, At, bt, Ut, Gt = !1;
-          "object" == typeof tt && null !== tt && "v" in tt ? (Rt = tt.v, At = tt.w, bt = tt.name, 2 === arguments.length && (Ut = pt, Gt = !0)) : (Rt = tt, At = pt, bt = Lt, arguments.length > 2 && (Ut = ht, Gt = !0)), Rt = "" + Rt, At = "" + At, void 0 !== bt && (bt = "" + bt);
-          let kt = mt(this._isDirected, Rt, At, bt);
-          if (kt in this._edgeLabels) return Gt && (this._edgeLabels[kt] = Ut), this;
-          if (void 0 !== bt && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(Rt), this.setNode(At), this._edgeLabels[kt] = Gt ? Ut : this._defaultEdgeLabelFn(Rt, At, bt);
-          let Tt = function(tt, pt, ht, Lt) {
-            let Rt = "" + pt,
-              At = "" + ht;
-            if (!tt && Rt > At) {
-              let tt = Rt;
-              Rt = At, At = tt
+        setEdge(NN, nN, eN, tN) {
+          let ON, VN, uN, KN, HN = !1;
+          "object" == typeof NN && null !== NN && "v" in NN ? (ON = NN.v, VN = NN.w, uN = NN.name, 2 === arguments.length && (KN = nN, HN = !0)) : (ON = NN, VN = nN, uN = tN, arguments.length > 2 && (KN = eN, HN = !0)), ON = "" + ON, VN = "" + VN, void 0 !== uN && (uN = "" + uN);
+          let fN = rN(this._isDirected, ON, VN, uN);
+          if (fN in this._edgeLabels) return HN && (this._edgeLabels[fN] = KN), this;
+          if (void 0 !== uN && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(ON), this.setNode(VN), this._edgeLabels[fN] = HN ? KN : this._defaultEdgeLabelFn(ON, VN, uN);
+          let dN = function(NN, nN, eN, tN) {
+            let ON = "" + nN,
+              VN = "" + eN;
+            if (!NN && ON > VN) {
+              let NN = ON;
+              ON = VN, VN = NN
             }
-            let bt = {
-              v: Rt,
-              w: At
+            let uN = {
+              v: ON,
+              w: VN
             };
-            return Lt && (bt.name = Lt), bt
-          }(this._isDirected, Rt, At, bt);
-          return Rt = Tt.v, At = Tt.w, Object.freeze(Tt), this._edgeObjs[kt] = Tt, et(this._preds[At], Rt), et(this._sucs[Rt], At), this._in[At][kt] = Tt, this._out[Rt][kt] = Tt, this._edgeCount++, this
+            return tN && (uN.name = tN), uN
+          }(this._isDirected, ON, VN, uN);
+          return ON = dN.v, VN = dN.w, Object.freeze(dN), this._edgeObjs[fN] = dN, FN(this._preds[VN], ON), FN(this._sucs[ON], VN), this._in[VN][fN] = dN, this._out[ON][fN] = dN, this._edgeCount++, this
         }
-        edge(tt, pt, ht) {
-          let Lt = 1 === arguments.length ? Tt(this._isDirected, tt) : mt(this._isDirected, tt, pt, ht);
-          return this._edgeLabels[Lt]
+        edge(NN, nN, eN) {
+          let tN = 1 === arguments.length ? dN(this._isDirected, NN) : rN(this._isDirected, NN, nN, eN);
+          return this._edgeLabels[tN]
         }
-        edgeAsObj(tt, pt, ht) {
-          let Lt = 1 === arguments.length ? this.edge(tt) : this.edge(tt, pt, ht);
-          return "object" != typeof Lt || null === Lt ? {
-            label: Lt
-          } : Lt
+        edgeAsObj(NN, nN, eN) {
+          let tN = 1 === arguments.length ? this.edge(NN) : this.edge(NN, nN, eN);
+          return "object" != typeof tN || null === tN ? {
+            label: tN
+          } : tN
         }
-        hasEdge(tt, pt, ht) {
-          return (1 === arguments.length ? Tt(this._isDirected, tt) : mt(this._isDirected, tt, pt, ht)) in this._edgeLabels
+        hasEdge(NN, nN, eN) {
+          return (1 === arguments.length ? dN(this._isDirected, NN) : rN(this._isDirected, NN, nN, eN)) in this._edgeLabels
         }
-        removeEdge(tt, pt, ht) {
-          let Lt = 1 === arguments.length ? Tt(this._isDirected, tt) : mt(this._isDirected, tt, pt, ht),
-            Rt = this._edgeObjs[Lt];
-          if (Rt) {
-            let tt = Rt.v,
-              pt = Rt.w;
-            delete this._edgeLabels[Lt], delete this._edgeObjs[Lt], kt(this._preds[pt], tt), kt(this._sucs[tt], pt), delete this._in[pt][Lt], delete this._out[tt][Lt], this._edgeCount--
+        removeEdge(NN, nN, eN) {
+          let tN = 1 === arguments.length ? dN(this._isDirected, NN) : rN(this._isDirected, NN, nN, eN),
+            ON = this._edgeObjs[tN];
+          if (ON) {
+            let NN = ON.v,
+              nN = ON.w;
+            delete this._edgeLabels[tN], delete this._edgeObjs[tN], fN(this._preds[nN], NN), fN(this._sucs[NN], nN), delete this._in[nN][tN], delete this._out[NN][tN], this._edgeCount--
           }
           return this
         }
-        inEdges(tt, pt) {
-          return this.isDirected() ? this.filterEdges(this._in[tt], tt, pt) : this.nodeEdges(tt, pt)
+        inEdges(NN, nN) {
+          return this.isDirected() ? this.filterEdges(this._in[NN], NN, nN) : this.nodeEdges(NN, nN)
         }
-        outEdges(tt, pt) {
-          return this.isDirected() ? this.filterEdges(this._out[tt], tt, pt) : this.nodeEdges(tt, pt)
+        outEdges(NN, nN) {
+          return this.isDirected() ? this.filterEdges(this._out[NN], NN, nN) : this.nodeEdges(NN, nN)
         }
-        nodeEdges(tt, pt) {
-          if (tt in this._nodes) return this.filterEdges({
-            ...this._in[tt],
-            ...this._out[tt]
-          }, tt, pt)
+        nodeEdges(NN, nN) {
+          if (NN in this._nodes) return this.filterEdges({
+            ...this._in[NN],
+            ...this._out[NN]
+          }, NN, nN)
         }
-        _removeFromParentsChildList(tt) {
-          delete this._children[this._parent[tt]][tt]
+        _removeFromParentsChildList(NN) {
+          delete this._children[this._parent[NN]][NN]
         }
-        filterEdges(tt, pt, ht) {
-          if (!tt) return;
-          let Lt = Object.values(tt);
-          return ht ? Lt.filter((tt => tt.v === pt && tt.w === ht || tt.v === ht && tt.w === pt)) : Lt
+        filterEdges(NN, nN, eN) {
+          if (!NN) return;
+          let tN = Object.values(NN);
+          return eN ? tN.filter((NN => NN.v === nN && NN.w === eN || NN.v === eN && NN.w === nN)) : tN
         }
       };
 
-    function et(tt, pt) {
-      tt[pt] ? tt[pt]++ : tt[pt] = 1
+    function FN(NN, nN) {
+      NN[nN] ? NN[nN]++ : NN[nN] = 1
     }
 
-    function kt(tt, pt) {
-      void 0 !== tt[pt] && !--tt[pt] && delete tt[pt]
+    function fN(NN, nN) {
+      void 0 !== NN[nN] && !--NN[nN] && delete NN[nN]
     }
 
-    function mt(tt, pt, ht, Lt) {
-      let Rt = "" + pt,
-        At = "" + ht;
-      if (!tt && Rt > At) {
-        let tt = Rt;
-        Rt = At, At = tt
+    function rN(NN, nN, eN, tN) {
+      let ON = "" + nN,
+        VN = "" + eN;
+      if (!NN && ON > VN) {
+        let NN = ON;
+        ON = VN, VN = NN
       }
-      return Rt + "\x01" + At + "\x01" + (void 0 === Lt ? "\0" : Lt)
+      return ON + "\x01" + VN + "\x01" + (void 0 === tN ? "\0" : tN)
     }
 
-    function Tt(tt, pt) {
-      return mt(tt, pt.v, pt.w, pt.name)
+    function dN(NN, nN) {
+      return rN(NN, nN.v, nN.w, nN.name)
     }
 
-    function Ot(tt) {
-      let pt = {
+    function LN(NN) {
+      let nN = {
           options: {
-            directed: tt.isDirected(),
-            multigraph: tt.isMultigraph(),
-            compound: tt.isCompound()
+            directed: NN.isDirected(),
+            multigraph: NN.isMultigraph(),
+            compound: NN.isCompound()
           },
-          nodes: rt(tt),
-          edges: ft(tt)
+          nodes: BN(NN),
+          edges: jN(NN)
         },
-        ht = tt.graph();
-      return void 0 !== ht && (pt.value = structuredClone(ht)), pt
+        eN = NN.graph();
+      return void 0 !== eN && (nN.value = structuredClone(eN)), nN
     }
 
-    function rt(tt) {
-      return tt.nodes().map((pt => {
-        let ht = tt.node(pt),
-          Lt = tt.parent(pt),
-          Rt = {
-            v: pt
+    function BN(NN) {
+      return NN.nodes().map((nN => {
+        let eN = NN.node(nN),
+          tN = NN.parent(nN),
+          ON = {
+            v: nN
           };
-        return void 0 !== ht && (Rt.value = ht), void 0 !== Lt && (Rt.parent = Lt), Rt
+        return void 0 !== eN && (ON.value = eN), void 0 !== tN && (ON.parent = tN), ON
       }))
     }
 
-    function ft(tt) {
-      return tt.edges().map((pt => {
-        let ht = tt.edge(pt),
-          Lt = {
-            v: pt.v,
-            w: pt.w
+    function jN(NN) {
+      return NN.edges().map((nN => {
+        let eN = NN.edge(nN),
+          tN = {
+            v: nN.v,
+            w: nN.w
           };
-        return void 0 !== pt.name && (Lt.name = pt.name), void 0 !== ht && (Lt.value = ht), Lt
+        return void 0 !== nN.name && (tN.name = nN.name), void 0 !== eN && (tN.value = eN), tN
       }))
     }
 
-    function Kt(tt) {
-      let pt = new Gt(tt.options);
-      return void 0 !== tt.value && pt.setGraph(tt.value), tt.nodes.forEach((tt => {
-        pt.setNode(tt.v, tt.value), tt.parent && pt.setParent(tt.v, tt.parent)
-      })), tt.edges.forEach((tt => {
-        pt.setEdge({
-          v: tt.v,
-          w: tt.w,
-          name: tt.name
-        }, tt.value)
-      })), pt
+    function TN(NN) {
+      let nN = new HN(NN.options);
+      return void 0 !== NN.value && nN.setGraph(NN.value), NN.nodes.forEach((NN => {
+        nN.setNode(NN.v, NN.value), NN.parent && nN.setParent(NN.v, NN.parent)
+      })), NN.edges.forEach((NN => {
+        nN.setEdge({
+          v: NN.v,
+          w: NN.w,
+          name: NN.name
+        }, NN.value)
+      })), nN
     }
-    Ut({}, {
-      read: () => Kt,
-      write: () => Ot
+    KN({}, {
+      read: () => TN,
+      write: () => LN
     });
-    var it = {};
-    Ut(it, {
-      CycleException: () => Xt,
-      bellmanFord: () => ot,
-      components: () => It,
-      dijkstra: () => Bt,
-      dijkstraAll: () => Dt,
-      findCycles: () => Ct,
-      floydWarshall: () => lt,
-      isAcyclic: () => dt,
-      postorder: () => gt,
-      preorder: () => Ft,
-      prim: () => nt,
-      shortestPaths: () => vt,
-      tarjan: () => Mt,
-      topsort: () => st
+    var hN = {};
+    KN(hN, {
+      CycleException: () => cN,
+      bellmanFord: () => XN,
+      components: () => YN,
+      dijkstra: () => iN,
+      dijkstraAll: () => wN,
+      findCycles: () => bN,
+      floydWarshall: () => sN,
+      isAcyclic: () => yN,
+      postorder: () => pN,
+      preorder: () => vN,
+      prim: () => IN,
+      shortestPaths: () => SN,
+      tarjan: () => ZN,
+      topsort: () => oN
     });
-    var qt = () => 1;
+    var RN = () => 1;
 
-    function ot(tt, pt, ht, Lt) {
-      return function(tt, pt, ht, Lt) {
-        let Rt, At = {},
-          bt = 0,
-          Ut = tt.nodes(),
-          Gt = function(tt) {
-            let pt = At[tt.v],
-              Lt = At[tt.w];
-            if (!pt || !Lt) return;
-            let bt = ht(tt);
-            pt.LO + bt < Lt.LO && (At[tt.w] = {
-              LO: pt.LO + bt,
-              predecessor: tt.v
-            }, Rt = !0)
+    function XN(NN, nN, eN, tN) {
+      return function(NN, nN, eN, tN) {
+        let ON, VN = {},
+          uN = 0,
+          KN = NN.nodes(),
+          HN = function(NN) {
+            let nN = VN[NN.v],
+              tN = VN[NN.w];
+            if (!nN || !tN) return;
+            let uN = eN(NN);
+            nN.fL + uN < tN.fL && (VN[NN.w] = {
+              fL: nN.fL + uN,
+              predecessor: NN.v
+            }, ON = !0)
           },
-          et = function() {
-            Ut.forEach((function(tt) {
-              Lt(tt).forEach((function(pt) {
-                let ht = pt.v === tt ? pt.v : pt.w,
-                  Lt = ht === pt.v ? pt.w : pt.v;
-                Gt({
-                  v: ht,
-                  w: Lt
+          FN = function() {
+            KN.forEach((function(NN) {
+              tN(NN).forEach((function(nN) {
+                let eN = nN.v === NN ? nN.v : nN.w,
+                  tN = eN === nN.v ? nN.w : nN.v;
+                HN({
+                  v: eN,
+                  w: tN
                 })
               }))
             }))
           };
-        Ut.forEach((function(tt) {
-          let ht = tt === pt ? 0 : Number.POSITIVE_INFINITY;
-          At[tt] = {
-            LO: ht,
+        KN.forEach((function(NN) {
+          let eN = NN === nN ? 0 : Number.POSITIVE_INFINITY;
+          VN[NN] = {
+            fL: eN,
             predecessor: ""
           }
         }));
-        let kt = Ut.length;
-        for (let mt = 1; mt < kt && (Rt = !1, bt++, et(), Rt); mt++);
-        if (bt === kt - 1 && (Rt = !1, et(), Rt)) throw new Error("The graph contains a negative weight cycle");
-        return At
-      }(tt, String(pt), ht || qt, Lt || function(pt) {
-        var ht;
-        return null != (ht = tt.outEdges(pt)) ? ht : []
+        let fN = KN.length;
+        for (let rN = 1; rN < fN && (ON = !1, uN++, FN(), ON); rN++);
+        if (uN === fN - 1 && (ON = !1, FN(), ON)) throw new Error("The graph contains a negative weight cycle");
+        return VN
+      }(NN, String(nN), eN || RN, tN || function(nN) {
+        var eN;
+        return null != (eN = NN.outEdges(nN)) ? eN : []
       })
     }
 
-    function It(tt) {
-      let pt, ht = {},
-        Lt = [];
+    function YN(NN) {
+      let nN, eN = {},
+        tN = [];
 
-      function Rt(Lt) {
-        var At, bt;
-        Lt in ht || (ht[Lt] = !0, pt.push(Lt), null == (At = tt.successors(Lt)) || At.forEach(Rt), null == (bt = tt.predecessors(Lt)) || bt.forEach(Rt))
+      function ON(tN) {
+        var VN, uN;
+        tN in eN || (eN[tN] = !0, nN.push(tN), null == (VN = NN.successors(tN)) || VN.forEach(ON), null == (uN = NN.predecessors(tN)) || uN.forEach(ON))
       }
-      return tt.nodes().forEach((function(tt) {
-        pt = [], Rt(tt), pt.length && Lt.push(pt)
-      })), Lt
+      return NN.nodes().forEach((function(NN) {
+        nN = [], ON(NN), nN.length && tN.push(nN)
+      })), tN
     }
-    var Qt = class {
+    var gN = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1915 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((tt => tt.key))
+          return this._arr.map((NN => NN.key))
         }
-        has(tt) {
-          return tt in this._keyIndices
+        has(NN) {
+          return NN in this._keyIndices
         }
-        priority(tt) {
-          let pt = this._keyIndices[tt];
-          if (void 0 !== pt) return this._arr[pt].priority
+        priority(NN) {
+          let nN = this._keyIndices[NN];
+          if (void 0 !== nN) return this._arr[nN].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(tt, pt) {
-          let ht = this._keyIndices,
-            Lt = String(tt);
-          if (!(Lt in ht)) {
-            let tt = this._arr,
-              Rt = tt.length;
-            return ht[Lt] = Rt, tt.push({
-              key: Lt,
-              priority: pt
-            }), this._decrease(Rt), !0
+        add(NN, nN) {
+          let eN = this._keyIndices,
+            tN = String(NN);
+          if (!(tN in eN)) {
+            let NN = this._arr,
+              ON = NN.length;
+            return eN[tN] = ON, NN.push({
+              key: tN,
+              priority: nN
+            }), this._decrease(ON), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let tt = this._arr.pop();
-          return delete this._keyIndices[tt.key], this._heapify(0), tt.key
+          let NN = this._arr.pop();
+          return delete this._keyIndices[NN.key], this._heapify(0), NN.key
         }
-        decrease(tt, pt) {
-          let ht = this._keyIndices[tt];
-          if (void 0 === ht) throw new Error(`Key not found: ${tt}`);
-          let Lt = this._arr[ht].priority;
-          if (pt > Lt) throw new Error(`New priority is greater than current priority. Key: ${tt} Old: ${Lt} New: ${pt}`);
-          this._arr[ht].priority = pt, this._decrease(ht)
+        decrease(NN, nN) {
+          let eN = this._keyIndices[NN];
+          if (void 0 === eN) throw new Error(`Key not found: ${NN}`);
+          let tN = this._arr[eN].priority;
+          if (nN > tN) throw new Error(`New priority is greater than current priority. Key: ${NN} Old: ${tN} New: ${nN}`);
+          this._arr[eN].priority = nN, this._decrease(eN)
         }
-        _heapify(tt) {
-          let pt = this._arr,
-            ht = 2 * tt,
-            Lt = ht + 1,
-            Rt = tt;
-          ht < pt.length && (Rt = pt[ht].priority < pt[Rt].priority ? ht : Rt, Lt < pt.length && (Rt = pt[Lt].priority < pt[Rt].priority ? Lt : Rt), Rt !== tt && (this._swap(tt, Rt), this._heapify(Rt)))
+        _heapify(NN) {
+          let nN = this._arr,
+            eN = 2 * NN,
+            tN = eN + 1,
+            ON = NN;
+          eN < nN.length && (ON = nN[eN].priority < nN[ON].priority ? eN : ON, tN < nN.length && (ON = nN[tN].priority < nN[ON].priority ? tN : ON), ON !== NN && (this._swap(NN, ON), this._heapify(ON)))
         }
-        _decrease(tt) {
-          let pt, ht = this._arr,
-            Lt = ht[tt].priority;
-          for (; 0 !== tt && (pt = tt >> 1, !(ht[pt].priority < Lt));) this._swap(tt, pt), tt = pt
+        _decrease(NN) {
+          let nN, eN = this._arr,
+            tN = eN[NN].priority;
+          for (; 0 !== NN && (nN = NN >> 1, !(eN[nN].priority < tN));) this._swap(NN, nN), NN = nN
         }
-        _swap(tt, pt) {
-          let ht = this._arr,
-            Lt = this._keyIndices,
-            Rt = ht[tt],
-            At = ht[pt];
-          ht[tt] = At, ht[pt] = Rt, Lt[At.key] = tt, Lt[Rt.key] = pt
+        _swap(NN, nN) {
+          let eN = this._arr,
+            tN = this._keyIndices,
+            ON = eN[NN],
+            VN = eN[nN];
+          eN[NN] = VN, eN[nN] = ON, tN[VN.key] = NN, tN[ON.key] = nN
         }
       },
-      Yt = () => 1;
+      JN = () => 1;
 
-    function Bt(tt, pt, ht, Lt) {
-      return function(tt, pt, ht, Lt) {
-        let Rt, At, bt = {},
-          Ut = new Qt,
-          Gt = function(tt) {
-            let pt = tt.v !== Rt ? tt.v : tt.w,
-              Lt = bt[pt];
-            if (!Lt) return;
-            let Gt = ht(tt),
-              et = At.LO + Gt;
-            if (Gt < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + tt + " Weight: " + Gt);
-            et < Lt.LO && (Lt.LO = et, Lt.predecessor = Rt, Ut.decrease(pt, et))
+    function iN(NN, nN, eN, tN) {
+      return function(NN, nN, eN, tN) {
+        let ON, VN, uN = {},
+          KN = new gN,
+          HN = function(NN) {
+            let nN = NN.v !== ON ? NN.v : NN.w,
+              tN = uN[nN];
+            if (!tN) return;
+            let HN = eN(NN),
+              FN = VN.fL + HN;
+            if (HN < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + NN + " Weight: " + HN);
+            FN < tN.fL && (tN.fL = FN, tN.predecessor = ON, KN.decrease(nN, FN))
           };
-        for (tt.nodes().forEach((function(tt) {
-            let ht = tt === pt ? 0 : Number.POSITIVE_INFINITY;
-            bt[tt] = {
-              LO: ht,
+        for (NN.nodes().forEach((function(NN) {
+            let eN = NN === nN ? 0 : Number.POSITIVE_INFINITY;
+            uN[NN] = {
+              fL: eN,
               predecessor: ""
-            }, Ut.add(tt, ht)
-          })); Ut.size() > 0;) {
-          Rt = Ut.removeMin();
-          let tt = bt[Rt];
-          if (!tt || tt.LO === Number.POSITIVE_INFINITY) break;
-          At = tt, Lt(Rt).forEach(Gt)
+            }, KN.add(NN, eN)
+          })); KN.size() > 0;) {
+          ON = KN.removeMin();
+          let NN = uN[ON];
+          if (!NN || NN.fL === Number.POSITIVE_INFINITY) break;
+          VN = NN, tN(ON).forEach(HN)
         }
-        return bt
-      }(tt, String(pt), ht || Yt, Lt || function(pt) {
-        var ht;
-        return null != (ht = tt.outEdges(pt)) ? ht : []
+        return uN
+      }(NN, String(nN), eN || JN, tN || function(nN) {
+        var eN;
+        return null != (eN = NN.outEdges(nN)) ? eN : []
       })
     }
 
-    function Dt(tt, pt, ht) {
-      return tt.nodes().reduce((function(Lt, Rt) {
-        return Lt[Rt] = Bt(tt, Rt, pt, ht), Lt
+    function wN(NN, nN, eN) {
+      return NN.nodes().reduce((function(tN, ON) {
+        return tN[ON] = iN(NN, ON, nN, eN), tN
       }), {})
     }
 
-    function Mt(tt) {
-      let pt = 0,
-        ht = [],
-        Lt = {},
-        Rt = [];
+    function ZN(NN) {
+      let nN = 0,
+        eN = [],
+        tN = {},
+        ON = [];
 
-      function At(bt) {
-        var Ut;
-        let Gt = Lt[bt] = {
+      function VN(uN) {
+        var KN;
+        let HN = tN[uN] = {
           onStack: !0,
-          lowlink: pt,
-          index: pt++
+          lowlink: nN,
+          index: nN++
         };
-        if (ht.push(bt), null == (Ut = tt.successors(bt)) || Ut.forEach((function(tt) {
-            if (tt in Lt) {
-              let pt = Lt[tt];
-              null != pt && pt.onStack && (Gt.lowlink = Math.min(Gt.lowlink, pt.index))
+        if (eN.push(uN), null == (KN = NN.successors(uN)) || KN.forEach((function(NN) {
+            if (NN in tN) {
+              let nN = tN[NN];
+              null != nN && nN.onStack && (HN.lowlink = Math.min(HN.lowlink, nN.index))
             } else {
-              At(tt);
-              let pt = Lt[tt];
-              pt && (Gt.lowlink = Math.min(Gt.lowlink, pt.lowlink))
+              VN(NN);
+              let nN = tN[NN];
+              nN && (HN.lowlink = Math.min(HN.lowlink, nN.lowlink))
             }
-          })), Gt.lowlink === Gt.index) {
-          let tt, pt = [];
+          })), HN.lowlink === HN.index) {
+          let NN, nN = [];
           do {
-            tt = ht.pop();
-            let Rt = Lt[tt];
-            Rt && (Rt.onStack = !1), pt.push(tt)
-          } while (bt !== tt);
-          Rt.push(pt)
+            NN = eN.pop();
+            let ON = tN[NN];
+            ON && (ON.onStack = !1), nN.push(NN)
+          } while (uN !== NN);
+          ON.push(nN)
         }
       }
-      return tt.nodes().forEach((function(tt) {
-        tt in Lt || At(tt)
-      })), Rt
+      return NN.nodes().forEach((function(NN) {
+        NN in tN || VN(NN)
+      })), ON
     }
 
-    function Ct(tt) {
-      return Mt(tt).filter((function(pt) {
-        var ht;
-        let Lt = pt[0];
-        return !!Lt && (pt.length > 1 || 1 === pt.length && (null != (ht = tt.outEdges(Lt, Lt)) ? ht : []).length > 0)
+    function bN(NN) {
+      return ZN(NN).filter((function(nN) {
+        var eN;
+        let tN = nN[0];
+        return !!tN && (nN.length > 1 || 1 === nN.length && (null != (eN = NN.outEdges(tN, tN)) ? eN : []).length > 0)
       }))
     }
-    var jt = () => 1;
+    var GN = () => 1;
 
-    function lt(tt, pt, ht) {
-      return function(tt, pt, ht) {
-        let Lt = {},
-          Rt = tt.nodes();
-        return Rt.forEach((function(tt) {
-          let At = {};
-          Lt[tt] = At, At[tt] = {
-            LO: 0,
+    function sN(NN, nN, eN) {
+      return function(NN, nN, eN) {
+        let tN = {},
+          ON = NN.nodes();
+        return ON.forEach((function(NN) {
+          let VN = {};
+          tN[NN] = VN, VN[NN] = {
+            fL: 0,
             predecessor: ""
-          }, Rt.forEach((function(pt) {
-            tt !== pt && (At[pt] = {
-              LO: Number.POSITIVE_INFINITY,
+          }, ON.forEach((function(nN) {
+            NN !== nN && (VN[nN] = {
+              fL: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), ht(tt).forEach((function(ht) {
-            let Lt = ht.v === tt ? ht.w : ht.v,
-              Rt = pt(ht);
-            At[Lt] = {
-              LO: Rt,
-              predecessor: tt
+          })), eN(NN).forEach((function(eN) {
+            let tN = eN.v === NN ? eN.w : eN.v,
+              ON = nN(eN);
+            VN[tN] = {
+              fL: ON,
+              predecessor: NN
             }
           }))
-        })), Rt.forEach((function(tt) {
-          let pt = Lt[tt];
-          pt && Rt.forEach((function(ht) {
-            let At = Lt[ht];
-            At && Rt.forEach((function(ht) {
-              let Lt = At[tt],
-                Rt = pt[ht],
-                bt = At[ht];
-              if (Lt && Rt && bt) {
-                let tt = Lt.LO + Rt.LO;
-                tt < bt.LO && (bt.LO = tt, bt.predecessor = Rt.predecessor)
+        })), ON.forEach((function(NN) {
+          let nN = tN[NN];
+          nN && ON.forEach((function(eN) {
+            let VN = tN[eN];
+            VN && ON.forEach((function(eN) {
+              let tN = VN[NN],
+                ON = nN[eN],
+                uN = VN[eN];
+              if (tN && ON && uN) {
+                let NN = tN.fL + ON.fL;
+                NN < uN.fL && (uN.fL = NN, uN.predecessor = ON.predecessor)
               }
             }))
           }))
-        })), Lt
-      }(tt, pt || jt, ht || function(pt) {
-        var ht;
-        return null != (ht = tt.outEdges(pt)) ? ht : []
+        })), tN
+      }(NN, nN || GN, eN || function(nN) {
+        var eN;
+        return null != (eN = NN.outEdges(nN)) ? eN : []
       })
     }
-    var Xt = class extends Error {
-      constructor(tt) {
-        super(tt), this.name = "CycleException"
+    var cN = class extends Error {
+      constructor(NN) {
+        super(NN), this.name = "CycleException"
       }
     };
 
-    function st(tt) {
-      let pt = {},
-        ht = {},
-        Lt = [];
-      if (tt.sinks().forEach((function Rt(At) {
-          var bt;
-          if (At in ht) throw new Xt;
-          At in pt || (ht[At] = !0, pt[At] = !0, null == (bt = tt.predecessors(At)) || bt.forEach(Rt), delete ht[At], Lt.push(At))
-        })), Object.keys(pt).length !== tt.nodeCount()) throw new Xt;
-      return Lt
+    function oN(NN) {
+      let nN = {},
+        eN = {},
+        tN = [];
+      if (NN.sinks().forEach((function ON(VN) {
+          var uN;
+          if (VN in eN) throw new cN;
+          VN in nN || (eN[VN] = !0, nN[VN] = !0, null == (uN = NN.predecessors(VN)) || uN.forEach(ON), delete eN[VN], tN.push(VN))
+        })), Object.keys(nN).length !== NN.nodeCount()) throw new cN;
+      return tN
     }
 
-    function dt(tt) {
+    function yN(NN) {
       try {
-        st(tt)
-      } catch (pt) {
-        if (pt instanceof Xt) return !1;
-        throw pt
+        oN(NN)
+      } catch (nN) {
+        if (nN instanceof cN) return !1;
+        throw nN
       }
       return !0
     }
 
-    function Wt(tt, pt, ht, Lt, Rt) {
-      Array.isArray(pt) || (pt = [pt]);
-      let At = pt => {
-          var ht;
-          return null != (ht = tt.isDirected() ? tt.successors(pt) : tt.neighbors(pt)) ? ht : []
+    function CN(NN, nN, eN, tN, ON) {
+      Array.isArray(nN) || (nN = [nN]);
+      let VN = nN => {
+          var eN;
+          return null != (eN = NN.isDirected() ? NN.successors(nN) : NN.neighbors(nN)) ? eN : []
         },
-        bt = {};
-      return pt.forEach((function(pt) {
-        if (!tt.hasNode(pt)) throw new Error("Graph does not have node: " + pt);
-        Rt = ut(tt, pt, "post" === ht, bt, At, Lt, Rt)
-      })), Rt
+        uN = {};
+      return nN.forEach((function(nN) {
+        if (!NN.hasNode(nN)) throw new Error("Graph does not have node: " + nN);
+        ON = MN(NN, nN, "post" === eN, uN, VN, tN, ON)
+      })), ON
     }
 
-    function ut(tt, pt, ht, Lt, Rt, At, bt) {
-      return pt in Lt || (Lt[pt] = !0, ht || (bt = At(bt, pt)), Rt(pt).forEach((function(pt) {
-        bt = ut(tt, pt, ht, Lt, Rt, At, bt)
-      })), ht && (bt = At(bt, pt))), bt
+    function MN(NN, nN, eN, tN, ON, VN, uN) {
+      return nN in tN || (tN[nN] = !0, eN || (uN = VN(uN, nN)), ON(nN).forEach((function(nN) {
+        uN = MN(NN, nN, eN, tN, ON, VN, uN)
+      })), eN && (uN = VN(uN, nN))), uN
     }
 
-    function Pt(tt, pt, ht) {
-      return Wt(tt, pt, ht, (function(tt, pt) {
-        return tt.push(pt), tt
+    function DN(NN, nN, eN) {
+      return CN(NN, nN, eN, (function(NN, nN) {
+        return NN.push(nN), NN
       }), [])
     }
 
-    function gt(tt, pt) {
-      return Pt(tt, pt, "post")
+    function pN(NN, nN) {
+      return DN(NN, nN, "post")
     }
 
-    function Ft(tt, pt) {
-      return Pt(tt, pt, "pre")
+    function vN(NN, nN) {
+      return DN(NN, nN, "pre")
     }
 
-    function nt(tt, pt) {
-      var ht;
-      let Lt, Rt = new Gt,
-        At = {},
-        bt = new Qt;
+    function IN(NN, nN) {
+      var eN;
+      let tN, ON = new HN,
+        VN = {},
+        uN = new gN;
 
-      function Ut(tt) {
-        let ht = tt.v === Lt ? tt.w : tt.v,
-          Rt = bt.priority(ht);
-        if (void 0 !== Rt) {
-          let Ut = pt(tt);
-          Ut < Rt && (At[ht] = Lt, bt.decrease(ht, Ut))
+      function KN(NN) {
+        let eN = NN.v === tN ? NN.w : NN.v,
+          ON = uN.priority(eN);
+        if (void 0 !== ON) {
+          let KN = nN(NN);
+          KN < ON && (VN[eN] = tN, uN.decrease(eN, KN))
         }
       }
-      if (0 === tt.nodeCount()) return Rt;
-      tt.nodes().forEach((function(tt) {
-        bt.add(tt, Number.POSITIVE_INFINITY), Rt.setNode(tt)
+      if (0 === NN.nodeCount()) return ON;
+      NN.nodes().forEach((function(NN) {
+        uN.add(NN, Number.POSITIVE_INFINITY), ON.setNode(NN)
       }));
-      let et = tt.nodes()[0];
-      void 0 !== et && bt.decrease(et, 0);
-      let kt = !1;
-      for (; bt.size() > 0;) {
-        if (Lt = bt.removeMin(), Lt in At) Rt.setEdge(Lt, At[Lt]);
+      let FN = NN.nodes()[0];
+      void 0 !== FN && uN.decrease(FN, 0);
+      let fN = !1;
+      for (; uN.size() > 0;) {
+        if (tN = uN.removeMin(), tN in VN) ON.setEdge(tN, VN[tN]);
         else {
-          if (kt) throw new Error("Input graph is not connected: " + tt);
-          kt = !0
+          if (fN) throw new Error("Input graph is not connected: " + NN);
+          fN = !0
         }
-        null == (ht = tt.nodeEdges(Lt)) || ht.forEach(Ut)
+        null == (eN = NN.nodeEdges(tN)) || eN.forEach(KN)
       }
-      return Rt
+      return ON
     }
 
-    function vt(tt, pt, ht, Lt) {
-      return function(tt, pt, ht, Lt) {
-        if (void 0 === ht) return Bt(tt, pt, ht, Lt);
-        let Rt = !1,
-          At = tt.nodes();
-        for (let bt = 0; bt < At.length; bt++) {
-          let Ut = At[bt];
-          if (void 0 === Ut) continue;
-          let Gt = Lt(Ut);
-          for (let tt = 0; tt < Gt.length; tt++) {
-            let pt = Gt[tt];
-            if (!pt) continue;
-            let Lt = pt.v === Ut ? pt.v : pt.w;
-            ht({
-              v: Lt,
-              w: Lt === pt.v ? pt.w : pt.v
-            }) < 0 && (Rt = !0)
+    function SN(NN, nN, eN, tN) {
+      return function(NN, nN, eN, tN) {
+        if (void 0 === eN) return iN(NN, nN, eN, tN);
+        let ON = !1,
+          VN = NN.nodes();
+        for (let uN = 0; uN < VN.length; uN++) {
+          let KN = VN[uN];
+          if (void 0 === KN) continue;
+          let HN = tN(KN);
+          for (let NN = 0; NN < HN.length; NN++) {
+            let nN = HN[NN];
+            if (!nN) continue;
+            let tN = nN.v === KN ? nN.v : nN.w;
+            eN({
+              v: tN,
+              w: tN === nN.v ? nN.w : nN.v
+            }) < 0 && (ON = !0)
           }
-          if (Rt) return ot(tt, pt, ht, Lt)
+          if (ON) return XN(NN, nN, eN, tN)
         }
-        return Bt(tt, pt, ht, Lt)
-      }(tt, pt, ht, null != Lt ? Lt : pt => {
-        var ht;
-        return null != (ht = tt.outEdges(pt)) ? ht : []
+        return iN(NN, nN, eN, tN)
+      }(NN, nN, eN, null != tN ? tN : nN => {
+        var eN;
+        return null != (eN = NN.outEdges(nN)) ? eN : []
       })
     }
-    var Zt = Gt;
+    var kN = HN;
 
-    function yt(tt, pt, ht, Lt) {
-      let Rt = Lt;
-      for (; tt.hasNode(Rt);) Rt = tp(Lt);
-      return ht.dummy = pt, tt.setNode(Rt, ht), Rt
+    function UN(NN, nN, eN, tN) {
+      let ON = tN;
+      for (; NN.hasNode(ON);) ON = AN(tN);
+      return eN.dummy = nN, NN.setNode(ON, eN), ON
     }
 
-    function Nt(tt) {
-      let pt = new Zt({
-        multigraph: tt.isMultigraph()
-      }).setGraph(tt.graph());
-      return tt.nodes().forEach((ht => {
-        tt.children(ht).length || pt.setNode(ht, tt.node(ht))
-      })), tt.edges().forEach((ht => {
-        pt.setEdge(ht, tt.edge(ht))
-      })), pt
+    function QN(NN) {
+      let nN = new kN({
+        multigraph: NN.isMultigraph()
+      }).setGraph(NN.graph());
+      return NN.nodes().forEach((eN => {
+        NN.children(eN).length || nN.setNode(eN, NN.node(eN))
+      })), NN.edges().forEach((eN => {
+        nN.setEdge(eN, NN.edge(eN))
+      })), nN
     }
 
-    function wt(tt, pt) {
-      let ht, Lt, Rt = tt.x,
-        At = tt.y,
-        bt = pt.x - Rt,
-        Ut = pt.y - At,
-        Gt = tt.width / 2,
-        et = tt.height / 2;
-      if (!bt && !Ut) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(Ut) * Gt > Math.abs(bt) * et ? (Ut < 0 && (et = -et), ht = et * bt / Ut, Lt = et) : (bt < 0 && (Gt = -Gt), ht = Gt, Lt = Gt * Ut / bt), {
-        x: Rt + ht,
-        y: At + Lt
+    function lN(NN, nN) {
+      let eN, tN, ON = NN.x,
+        VN = NN.y,
+        uN = nN.x - ON,
+        KN = nN.y - VN,
+        HN = NN.width / 2,
+        FN = NN.height / 2;
+      if (!uN && !KN) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(KN) * HN > Math.abs(uN) * FN ? (KN < 0 && (FN = -FN), eN = FN * uN / KN, tN = FN) : (uN < 0 && (HN = -HN), eN = HN, tN = HN * KN / uN), {
+        x: ON + eN,
+        y: VN + tN
       }
     }
 
-    function xt(tt) {
-      let pt = pp(zt(tt) + 1).map((() => []));
-      return tt.nodes().forEach((ht => {
-        let Lt = tt.node(ht),
-          Rt = Lt.rank;
-        void 0 !== Rt && (pt[Rt] || (pt[Rt] = []), pt[Rt][Lt.order] = ht)
-      })), pt
+    function xN(NN) {
+      let nN = Nn(mN(NN) + 1).map((() => []));
+      return NN.nodes().forEach((eN => {
+        let tN = NN.node(eN),
+          ON = tN.rank;
+        void 0 !== ON && (nN[ON] || (nN[ON] = []), nN[ON][tN.order] = eN)
+      })), nN
     }
 
-    function Ht(tt, pt, ht, Lt) {
-      let Rt = {
+    function aN(NN, nN, eN, tN) {
+      let ON = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (Rt.rank = ht, Rt.order = Lt), yt(tt, "border", Rt, pt)
+      return arguments.length >= 4 && (ON.rank = eN, ON.order = tN), UN(NN, "border", ON, nN)
     }
-    var Vt = 65535;
+    var PN = 65535;
 
-    function ct(tt, pt) {
-      if (pt.length > Vt) {
-        let ht = function(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vt,
-            ht = [];
-          for (let Lt = 0; Lt < tt.length; Lt += pt) {
-            let Rt = tt.slice(Lt, Lt + pt);
-            ht.push(Rt)
+    function EN(NN, nN) {
+      if (nN.length > PN) {
+        let eN = function(NN) {
+          let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PN,
+            eN = [];
+          for (let tN = 0; tN < NN.length; tN += nN) {
+            let ON = NN.slice(tN, tN + nN);
+            eN.push(ON)
           }
-          return ht
-        }(pt);
-        return tt(...ht.map((pt => tt(...pt))))
+          return eN
+        }(nN);
+        return NN(...eN.map((nN => NN(...nN))))
       }
-      return tt(...pt)
+      return NN(...nN)
     }
 
-    function zt(tt) {
-      let pt = tt.nodes().map((pt => {
-        let ht = tt.node(pt).rank;
-        return void 0 === ht ? Number.MIN_VALUE : ht
+    function mN(NN) {
+      let nN = NN.nodes().map((nN => {
+        let eN = NN.node(nN).rank;
+        return void 0 === eN ? Number.MIN_VALUE : eN
       }));
-      return ct(Math.max, pt)
+      return EN(Math.max, nN)
     }
 
-    function Et(tt, pt) {
-      let ht = Date.now();
+    function WN(NN, nN) {
+      let eN = Date.now();
       try {
-        return pt()
+        return nN()
       } finally {
-        console.log(tt + " time: " + (Date.now() - ht) + "ms")
+        console.log(NN + " time: " + (Date.now() - eN) + "ms")
       }
     }
 
-    function St(tt, pt) {
-      return pt()
+    function zN(NN, nN) {
+      return nN()
     }
-    var Jt = 0;
+    var qN = 0;
 
-    function tp(tt) {
-      return tt + "" + ++Jt
-    }
-
-    function pp(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == pt && (pt = tt, tt = 0);
-      let Lt = tt => tt < pt;
-      ht < 0 && (Lt = tt => pt < tt);
-      let Rt = [];
-      for (let At = tt; Lt(At); At += ht) Rt.push(At);
-      return Rt
+    function AN(NN) {
+      return NN + "" + ++qN
     }
 
-    function hp(tt, pt) {
-      let ht = {};
-      for (let Lt of pt) void 0 !== tt[Lt] && (ht[Lt] = tt[Lt]);
-      return ht
+    function Nn(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == nN && (nN = NN, NN = 0);
+      let tN = NN => NN < nN;
+      eN < 0 && (tN = NN => nN < NN);
+      let ON = [];
+      for (let VN = NN; tN(VN); VN += eN) ON.push(VN);
+      return ON
     }
 
-    function Lp(tt, pt) {
-      let ht;
-      return ht = "string" == typeof pt ? tt => tt[pt] : pt, Object.entries(tt).reduce(((tt, pt) => {
-        let [Lt, Rt] = pt;
-        return tt[Lt] = ht(Rt, Lt), tt
+    function nn(NN, nN) {
+      let eN = {};
+      for (let tN of nN) void 0 !== NN[tN] && (eN[tN] = NN[tN]);
+      return eN
+    }
+
+    function en(NN, nN) {
+      let eN;
+      return eN = "string" == typeof nN ? NN => NN[nN] : nN, Object.entries(NN).reduce(((NN, nN) => {
+        let [tN, ON] = nN;
+        return NN[tN] = eN(ON, tN), NN
       }), {})
     }
-    var Rp = "\0";
+    var tn = "\0";
 
-    function Ap(tt, pt, ht) {
-      var Lt, Rt, At, bt, Ut, Gt;
-      if (!(tt && pt && ht && "edge" === pt.dummy && "edge" === ht.dummy && pt.edgeObj && ht.edgeObj && tt[pt.edgeObj.v] && tt[ht.edgeObj.v] && tt[pt.edgeObj.w] && tt[ht.edgeObj.w])) return 0;
-      let et = !0;
-      pt.edgeObj.w === ht.edgeObj.w && (et = !1);
-      let kt = et ? null != (Rt = null == (Lt = tt[pt.edgeObj.v]) ? void 0 : Lt.rank) ? Rt : NaN : null != (bt = null == (At = tt[pt.edgeObj.w]) ? void 0 : At.rank) ? bt : NaN,
-        mt = Object.entries(tt).find((tt => {
-          var ht, Lt;
-          return (null == (ht = tt[1].edgeObj) ? void 0 : ht.v) === pt.edgeObj.v && (null == (Lt = tt[1].edgeObj) ? void 0 : Lt.w) === pt.edgeObj.w && tt[1].rank === kt
+    function On(NN, nN, eN) {
+      var tN, ON, VN, uN, KN, HN;
+      if (!(NN && nN && eN && "edge" === nN.dummy && "edge" === eN.dummy && nN.edgeObj && eN.edgeObj && NN[nN.edgeObj.v] && NN[eN.edgeObj.v] && NN[nN.edgeObj.w] && NN[eN.edgeObj.w])) return 0;
+      let FN = !0;
+      nN.edgeObj.w === eN.edgeObj.w && (FN = !1);
+      let fN = FN ? null != (ON = null == (tN = NN[nN.edgeObj.v]) ? void 0 : tN.rank) ? ON : NaN : null != (uN = null == (VN = NN[nN.edgeObj.w]) ? void 0 : VN.rank) ? uN : NaN,
+        rN = Object.entries(NN).find((NN => {
+          var eN, tN;
+          return (null == (eN = NN[1].edgeObj) ? void 0 : eN.v) === nN.edgeObj.v && (null == (tN = NN[1].edgeObj) ? void 0 : tN.w) === nN.edgeObj.w && NN[1].rank === fN
         })),
-        Tt = Object.entries(tt).find((tt => {
-          var pt, Lt;
-          return (null == (pt = tt[1].edgeObj) ? void 0 : pt.v) === ht.edgeObj.v && (null == (Lt = tt[1].edgeObj) ? void 0 : Lt.w) === ht.edgeObj.w && tt[1].rank === kt
+        dN = Object.entries(NN).find((NN => {
+          var nN, tN;
+          return (null == (nN = NN[1].edgeObj) ? void 0 : nN.v) === eN.edgeObj.v && (null == (tN = NN[1].edgeObj) ? void 0 : tN.w) === eN.edgeObj.w && NN[1].rank === fN
         }));
-      if (!mt || !Tt) return 0;
-      let Ot = null != (Ut = mt[1].order) ? Ut : NaN,
-        rt = null != (Gt = Tt[1].order) ? Gt : NaN;
-      return isNaN(Ot - rt) ? 0 : Ot - rt
+      if (!rN || !dN) return 0;
+      let LN = null != (KN = rN[1].order) ? KN : NaN,
+        BN = null != (HN = dN[1].order) ? HN : NaN;
+      return isNaN(LN - BN) ? 0 : LN - BN
     }
-    var bp = "3.1.1";
+    var Vn = "3.1.1";
 
-    function Up(tt) {
-      tt._prev._next = tt._next, tt._next._prev = tt._prev, delete tt._next, delete tt._prev
+    function un(NN) {
+      NN._prev._next = NN._next, NN._next._prev = NN._prev, delete NN._next, delete NN._prev
     }
 
-    function Gp(tt, pt) {
-      if ("_next" !== tt && "_prev" !== tt) return pt
+    function Kn(NN, nN) {
+      if ("_next" !== NN && "_prev" !== NN) return nN
     }
-    var ep = class {
+    var Hn = class {
         constructor() {
-          Rt(this, "_sentinel");
-          let tt = {};
-          tt._next = tt._prev = tt, this._sentinel = tt
+          ON(this, "_sentinel");
+          let NN = {};
+          NN._next = NN._prev = NN, this._sentinel = NN
         }
         dequeue() {
-          let tt = this._sentinel,
-            pt = tt._prev;
-          if (pt !== tt) return Up(pt), pt
+          let NN = this._sentinel,
+            nN = NN._prev;
+          if (nN !== NN) return un(nN), nN
         }
-        enqueue(tt) {
-          let pt = this._sentinel;
-          tt._prev && tt._next && Up(tt), tt._next = pt._next, pt._next._prev = tt, pt._next = tt, tt._prev = pt
+        enqueue(NN) {
+          let nN = this._sentinel;
+          NN._prev && NN._next && un(NN), NN._next = nN._next, nN._next._prev = NN, nN._next = NN, NN._prev = nN
         }
         toString() {
-          let tt = [],
-            pt = this._sentinel,
-            ht = pt._prev;
-          for (; ht !== pt;) tt.push(JSON.stringify(ht, Gp)), ht = ht._prev;
-          return "[" + tt.join(", ") + "]"
+          let NN = [],
+            nN = this._sentinel,
+            eN = nN._prev;
+          for (; eN !== nN;) NN.push(JSON.stringify(eN, Kn)), eN = eN._prev;
+          return "[" + NN.join(", ") + "]"
         }
       },
-      kp = () => 1;
+      Fn = () => 1;
 
-    function mp(tt, pt) {
-      if (tt.nodeCount() <= 1) return [];
-      let ht = function(tt, pt) {
-        let ht = new Zt,
-          Lt = 0,
-          Rt = 0;
-        tt.nodes().forEach((tt => {
-          ht.setNode(tt, {
-            v: tt,
+    function fn(NN, nN) {
+      if (NN.nodeCount() <= 1) return [];
+      let eN = function(NN, nN) {
+        let eN = new kN,
+          tN = 0,
+          ON = 0;
+        NN.nodes().forEach((NN => {
+          eN.setNode(NN, {
+            v: NN,
             in: 0,
             out: 0
           })
-        })), tt.edges().forEach((tt => {
-          let At = ht.edge(tt.v, tt.w) || 0,
-            bt = pt(tt),
-            Ut = At + bt;
-          ht.setEdge(tt.v, tt.w, Ut);
-          let Gt = ht.node(tt.v),
-            et = ht.node(tt.w);
-          Rt = Math.max(Rt, Gt.out += bt), Lt = Math.max(Lt, et.in += bt)
+        })), NN.edges().forEach((NN => {
+          let VN = eN.edge(NN.v, NN.w) || 0,
+            uN = nN(NN),
+            KN = VN + uN;
+          eN.setEdge(NN.v, NN.w, KN);
+          let HN = eN.node(NN.v),
+            FN = eN.node(NN.w);
+          ON = Math.max(ON, HN.out += uN), tN = Math.max(tN, FN.in += uN)
         }));
-        let At = function(tt) {
-            let pt = [];
-            for (let ht = 0; ht < tt; ht++) pt.push(ht);
-            return pt
-          }(Rt + Lt + 3).map((() => new ep)),
-          bt = Lt + 1;
-        return ht.nodes().forEach((tt => {
-          Op(At, bt, ht.node(tt))
+        let VN = function(NN) {
+            let nN = [];
+            for (let eN = 0; eN < NN; eN++) nN.push(eN);
+            return nN
+          }(ON + tN + 3).map((() => new Hn)),
+          uN = tN + 1;
+        return eN.nodes().forEach((NN => {
+          dn(VN, uN, eN.node(NN))
         })), {
-          graph: ht,
-          buckets: At,
-          zeroIdx: bt
+          graph: eN,
+          buckets: VN,
+          zeroIdx: uN
         }
-      }(tt, pt || kp);
-      return function(tt, pt, ht) {
-        var Lt;
-        let Rt, At = [],
-          bt = pt[pt.length - 1],
-          Ut = pt[0];
-        for (; tt.nodeCount();) {
-          for (; Rt = Ut.dequeue();) Tp(tt, pt, ht, Rt);
-          for (; Rt = bt.dequeue();) Tp(tt, pt, ht, Rt);
-          if (tt.nodeCount())
-            for (let bt = pt.length - 2; bt > 0; --bt)
-              if (Rt = null == (Lt = pt[bt]) ? void 0 : Lt.dequeue(), Rt) {
-                At = At.concat(Tp(tt, pt, ht, Rt, !0) || []);
+      }(NN, nN || Fn);
+      return function(NN, nN, eN) {
+        var tN;
+        let ON, VN = [],
+          uN = nN[nN.length - 1],
+          KN = nN[0];
+        for (; NN.nodeCount();) {
+          for (; ON = KN.dequeue();) rn(NN, nN, eN, ON);
+          for (; ON = uN.dequeue();) rn(NN, nN, eN, ON);
+          if (NN.nodeCount())
+            for (let uN = nN.length - 2; uN > 0; --uN)
+              if (ON = null == (tN = nN[uN]) ? void 0 : tN.dequeue(), ON) {
+                VN = VN.concat(rn(NN, nN, eN, ON, !0) || []);
                 break
               }
         }
-        return At
-      }(ht.graph, ht.buckets, ht.zeroIdx).flatMap((pt => tt.outEdges(pt.v, pt.w) || []))
+        return VN
+      }(eN.graph, eN.buckets, eN.zeroIdx).flatMap((nN => NN.outEdges(nN.v, nN.w) || []))
     }
 
-    function Tp(tt, pt, ht, Lt, Rt) {
-      let At = [],
-        bt = Rt ? At : void 0;
-      return (tt.inEdges(Lt.v) || []).forEach((Lt => {
-        let bt = tt.edge(Lt),
-          Ut = tt.node(Lt.v);
-        Rt && At.push({
-          v: Lt.v,
-          w: Lt.w
-        }), Ut.out -= bt, Op(pt, ht, Ut)
-      })), (tt.outEdges(Lt.v) || []).forEach((Lt => {
-        let Rt = tt.edge(Lt),
-          At = Lt.w,
-          bt = tt.node(At);
-        bt.in -= Rt, Op(pt, ht, bt)
-      })), tt.removeNode(Lt.v), bt
+    function rn(NN, nN, eN, tN, ON) {
+      let VN = [],
+        uN = ON ? VN : void 0;
+      return (NN.inEdges(tN.v) || []).forEach((tN => {
+        let uN = NN.edge(tN),
+          KN = NN.node(tN.v);
+        ON && VN.push({
+          v: tN.v,
+          w: tN.w
+        }), KN.out -= uN, dn(nN, eN, KN)
+      })), (NN.outEdges(tN.v) || []).forEach((tN => {
+        let ON = NN.edge(tN),
+          VN = tN.w,
+          uN = NN.node(VN);
+        uN.in -= ON, dn(nN, eN, uN)
+      })), NN.removeNode(tN.v), uN
     }
 
-    function Op(tt, pt, ht) {
-      var Lt, Rt, At;
-      ht.out ? ht.in ? null == (At = tt[ht.out - ht.in + pt]) || At.enqueue(ht) : null == (Rt = tt[tt.length - 1]) || Rt.enqueue(ht) : null == (Lt = tt[0]) || Lt.enqueue(ht)
+    function dn(NN, nN, eN) {
+      var tN, ON, VN;
+      eN.out ? eN.in ? null == (VN = NN[eN.out - eN.in + nN]) || VN.enqueue(eN) : null == (ON = NN[NN.length - 1]) || ON.enqueue(eN) : null == (tN = NN[0]) || tN.enqueue(eN)
     }
 
-    function rp(tt, pt) {
-      var ht;
-      ("greedy" === tt.graph().acyclicer ? mp(tt, (ht = tt, tt => ht.edge(tt).weight)) : function(tt, pt) {
-        let ht = [],
-          Lt = {},
-          Rt = {};
+    function Ln(NN, nN) {
+      var eN;
+      ("greedy" === NN.graph().acyclicer ? fn(NN, (eN = NN, NN => eN.edge(NN).weight)) : function(NN, nN) {
+        let eN = [],
+          tN = {},
+          ON = {};
 
-        function At(pt) {
-          Object.hasOwn(Rt, pt) || (Rt[pt] = !0, Lt[pt] = !0, tt.outEdges(pt).forEach((tt => {
-            Object.hasOwn(Lt, tt.w) ? ht.push(tt) : At(tt.w)
-          })), delete Lt[pt])
+        function VN(nN) {
+          Object.hasOwn(ON, nN) || (ON[nN] = !0, tN[nN] = !0, NN.outEdges(nN).forEach((NN => {
+            Object.hasOwn(tN, NN.w) ? eN.push(NN) : VN(NN.w)
+          })), delete tN[nN])
         }
 
-        function bt(At) {
-          var Ut;
-          Object.hasOwn(Rt, At) || (Rt[At] = !0, Lt[At] = !0, null == (Ut = tt.outEdges(At)) || Ut.forEach((Rt => {
-            var Ut, Gt;
-            Object.hasOwn(Lt, Rt.w) || (null == (Ut = pt.node(At)) ? void 0 : Ut.rank) > (null == (Gt = pt.node(Rt.w)) ? void 0 : Gt.rank) && function(tt, pt, ht) {
-              let Lt = new Set;
+        function uN(VN) {
+          var KN;
+          Object.hasOwn(ON, VN) || (ON[VN] = !0, tN[VN] = !0, null == (KN = NN.outEdges(VN)) || KN.forEach((ON => {
+            var KN, HN;
+            Object.hasOwn(tN, ON.w) || (null == (KN = nN.node(VN)) ? void 0 : KN.rank) > (null == (HN = nN.node(ON.w)) ? void 0 : HN.rank) && function(NN, nN, eN) {
+              let tN = new Set;
 
-              function Rt(pt) {
-                var At;
-                if (tt.sources().includes(pt)) return !0;
-                Lt.add(pt);
-                for (let bt of null != (At = tt.inEdges(pt)) ? At : [])
-                  if ((bt.v !== ht.v || bt.w !== ht.w) && !Lt.has(bt.v) && Rt(bt.v)) return !0;
+              function ON(nN) {
+                var VN;
+                if (NN.sources().includes(nN)) return !0;
+                tN.add(nN);
+                for (let uN of null != (VN = NN.inEdges(nN)) ? VN : [])
+                  if ((uN.v !== eN.v || uN.w !== eN.w) && !tN.has(uN.v) && ON(uN.v)) return !0;
                 return !1
               }
-              return Rt(pt)
-            }(tt, Rt.w, Rt) ? ht.push(Rt) : bt(Rt.w)
-          })), delete Lt[At])
+              return ON(nN)
+            }(NN, ON.w, ON) ? eN.push(ON) : uN(ON.w)
+          })), delete tN[VN])
         }
-        let Ut = At;
-        return pt && "function" == typeof pt.node && (Ut = bt), tt.sources().forEach(Ut), tt.nodes().forEach(Ut), ht
-      }(tt, null != pt ? pt : null)).forEach((pt => {
-        let ht = tt.edge(pt);
-        tt.removeEdge(pt), ht.forwardName = pt.name, ht.reversed = !0, tt.setEdge(pt.w, pt.v, ht, tp("rev"))
+        let KN = VN;
+        return nN && "function" == typeof nN.node && (KN = uN), NN.sources().forEach(KN), NN.nodes().forEach(KN), eN
+      }(NN, null != nN ? nN : null)).forEach((nN => {
+        let eN = NN.edge(nN);
+        NN.removeEdge(nN), eN.forwardName = nN.name, eN.reversed = !0, NN.setEdge(nN.w, nN.v, eN, AN("rev"))
       }))
     }
 
-    function fp(tt) {
-      tt.graph().dummyChains = [], tt.edges().forEach((pt => function(tt, pt) {
-        let ht, Lt, Rt, At = pt.v,
-          bt = tt.node(At).rank,
-          Ut = pt.w,
-          Gt = tt.node(Ut).rank,
-          et = pt.name,
-          kt = tt.edge(pt),
-          mt = kt.labelRank;
-        if (Gt === bt + 1) return;
-        for (tt.removeEdge(pt), Rt = 0, ++bt; bt < Gt; ++Rt, ++bt) kt.points = [], Lt = {
+    function Bn(NN) {
+      NN.graph().dummyChains = [], NN.edges().forEach((nN => function(NN, nN) {
+        let eN, tN, ON, VN = nN.v,
+          uN = NN.node(VN).rank,
+          KN = nN.w,
+          HN = NN.node(KN).rank,
+          FN = nN.name,
+          fN = NN.edge(nN),
+          rN = fN.labelRank;
+        if (HN === uN + 1) return;
+        for (NN.removeEdge(nN), ON = 0, ++uN; uN < HN; ++ON, ++uN) fN.points = [], tN = {
           width: 0,
           height: 0,
-          edgeLabel: kt,
-          edgeObj: pt,
-          rank: bt
-        }, ht = yt(tt, "edge", Lt, "_d"), bt === mt && (Lt.width = kt.width, Lt.height = kt.height, Lt.dummy = "edge-label", Lt.labelpos = kt.labelpos), tt.setEdge(At, ht, {
-          weight: kt.weight
-        }, et), 0 === Rt && tt.graph().dummyChains.push(ht), At = ht;
-        tt.setEdge(At, Ut, {
-          weight: kt.weight
-        }, et)
-      }(tt, pt)))
+          edgeLabel: fN,
+          edgeObj: nN,
+          rank: uN
+        }, eN = UN(NN, "edge", tN, "_d"), uN === rN && (tN.width = fN.width, tN.height = fN.height, tN.dummy = "edge-label", tN.labelpos = fN.labelpos), NN.setEdge(VN, eN, {
+          weight: fN.weight
+        }, FN), 0 === ON && NN.graph().dummyChains.push(eN), VN = eN;
+        NN.setEdge(VN, KN, {
+          weight: fN.weight
+        }, FN)
+      }(NN, nN)))
     }
 
-    function Kp(tt) {
-      let pt = {};
-      tt.sources().forEach((function ht(Lt) {
-        let Rt = tt.node(Lt);
-        if (Object.hasOwn(pt, Lt)) return Rt.rank;
-        pt[Lt] = !0;
-        let At = tt.outEdges(Lt),
-          bt = At ? At.map((pt => null == pt ? Number.POSITIVE_INFINITY : ht(pt.w) - tt.edge(pt).minlen)) : [],
-          Ut = ct(Math.min, bt);
-        return Ut === Number.POSITIVE_INFINITY && (Ut = 0), Rt.rank = Ut
+    function jn(NN) {
+      let nN = {};
+      NN.sources().forEach((function eN(tN) {
+        let ON = NN.node(tN);
+        if (Object.hasOwn(nN, tN)) return ON.rank;
+        nN[tN] = !0;
+        let VN = NN.outEdges(tN),
+          uN = VN ? VN.map((nN => null == nN ? Number.POSITIVE_INFINITY : eN(nN.w) - NN.edge(nN).minlen)) : [],
+          KN = EN(Math.min, uN);
+        return KN === Number.POSITIVE_INFINITY && (KN = 0), ON.rank = KN
       }))
     }
 
-    function ip(tt, pt) {
-      return tt.node(pt.w).rank - tt.node(pt.v).rank - tt.edge(pt).minlen
+    function Tn(NN, nN) {
+      return NN.node(nN.w).rank - NN.node(nN.v).rank - NN.edge(nN).minlen
     }
-    var qp = function(tt) {
-      let pt = new Zt({
+    var hn = function(NN) {
+      let nN = new kN({
           directed: !1
         }),
-        ht = tt.nodes();
-      if (0 === ht.length) throw new Error("Graph must have at least one node");
-      let Lt, Rt, At = ht[0],
-        bt = tt.nodeCount();
-      for (pt.setNode(At, {}); op(pt, tt) < bt && (Lt = Ip(pt, tt), Lt);) Rt = pt.hasNode(Lt.v) ? ip(tt, Lt) : -ip(tt, Lt), Qp(pt, tt, Rt);
-      return pt
+        eN = NN.nodes();
+      if (0 === eN.length) throw new Error("Graph must have at least one node");
+      let tN, ON, VN = eN[0],
+        uN = NN.nodeCount();
+      for (nN.setNode(VN, {}); Rn(nN, NN) < uN && (tN = Xn(nN, NN), tN);) ON = nN.hasNode(tN.v) ? Tn(NN, tN) : -Tn(NN, tN), Yn(nN, NN, ON);
+      return nN
     };
 
-    function op(tt, pt) {
-      return tt.nodes().forEach((function ht(Lt) {
-        let Rt = pt.nodeEdges(Lt);
-        Rt && Rt.forEach((Rt => {
-          let At = Rt.v,
-            bt = Lt === At ? Rt.w : At;
-          !tt.hasNode(bt) && !ip(pt, Rt) && (tt.setNode(bt, {}), tt.setEdge(Lt, bt, {}), ht(bt))
+    function Rn(NN, nN) {
+      return NN.nodes().forEach((function eN(tN) {
+        let ON = nN.nodeEdges(tN);
+        ON && ON.forEach((ON => {
+          let VN = ON.v,
+            uN = tN === VN ? ON.w : VN;
+          !NN.hasNode(uN) && !Tn(nN, ON) && (NN.setNode(uN, {}), NN.setEdge(tN, uN, {}), eN(uN))
         }))
-      })), tt.nodeCount()
+      })), NN.nodeCount()
     }
 
-    function Ip(tt, pt) {
-      return pt.edges().reduce(((ht, Lt) => {
-        let Rt = Number.POSITIVE_INFINITY;
-        return tt.hasNode(Lt.v) !== tt.hasNode(Lt.w) && (Rt = ip(pt, Lt)), Rt < ht[0] ? [Rt, Lt] : ht
+    function Xn(NN, nN) {
+      return nN.edges().reduce(((eN, tN) => {
+        let ON = Number.POSITIVE_INFINITY;
+        return NN.hasNode(tN.v) !== NN.hasNode(tN.w) && (ON = Tn(nN, tN)), ON < eN[0] ? [ON, tN] : eN
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function Qp(tt, pt, ht) {
-      tt.nodes().forEach((tt => pt.node(tt).rank += ht))
+    function Yn(NN, nN, eN) {
+      NN.nodes().forEach((NN => nN.node(NN).rank += eN))
     }
     var {
-      preorder: Yp,
-      postorder: Bp
-    } = it, Dp = Mp;
+      preorder: gn,
+      postorder: Jn
+    } = hN, wn = Zn;
 
-    function Mp(tt) {
-      tt = function(tt) {
-        let pt = (new Zt).setGraph(tt.graph());
-        return tt.nodes().forEach((ht => pt.setNode(ht, tt.node(ht)))), tt.edges().forEach((ht => {
-          let Lt = pt.edge(ht.v, ht.w) || {
+    function Zn(NN) {
+      NN = function(NN) {
+        let nN = (new kN).setGraph(NN.graph());
+        return NN.nodes().forEach((eN => nN.setNode(eN, NN.node(eN)))), NN.edges().forEach((eN => {
+          let tN = nN.edge(eN.v, eN.w) || {
               weight: 0,
               minlen: 1
             },
-            Rt = tt.edge(ht);
-          pt.setEdge(ht.v, ht.w, {
-            weight: Lt.weight + Rt.weight,
-            minlen: Math.max(Lt.minlen, Rt.minlen)
+            ON = NN.edge(eN);
+          nN.setEdge(eN.v, eN.w, {
+            weight: tN.weight + ON.weight,
+            minlen: Math.max(tN.minlen, ON.minlen)
           })
-        })), pt
-      }(tt), Kp(tt);
-      let pt, ht, Lt = qp(tt);
-      for (lp(Lt), Cp(Lt, tt); pt = sp(Lt);) ht = dp(Lt, tt, pt), Wp(Lt, tt, pt, ht)
+        })), nN
+      }(NN), jn(NN);
+      let nN, eN, tN = hn(NN);
+      for (sn(tN), bn(tN, NN); nN = yn(tN);) eN = Cn(tN, NN, nN), Mn(tN, NN, nN, eN)
     }
 
-    function Cp(tt, pt) {
-      let ht = Bp(tt, tt.nodes());
-      ht = ht.slice(0, ht.length - 1), ht.forEach((ht => function(tt, pt, ht) {
-        let Lt = tt.node(ht).parent,
-          Rt = tt.edge(ht, Lt);
-        Rt.cutvalue = jp(tt, pt, ht)
-      }(tt, pt, ht)))
+    function bn(NN, nN) {
+      let eN = Jn(NN, NN.nodes());
+      eN = eN.slice(0, eN.length - 1), eN.forEach((eN => function(NN, nN, eN) {
+        let tN = NN.node(eN).parent,
+          ON = NN.edge(eN, tN);
+        ON.cutvalue = Gn(NN, nN, eN)
+      }(NN, nN, eN)))
     }
 
-    function jp(tt, pt, ht) {
-      let Lt = tt.node(ht).parent,
-        Rt = !0,
-        At = pt.edge(ht, Lt),
-        bt = 0;
-      At || (Rt = !1, At = pt.edge(Lt, ht)), bt = At.weight;
-      let Ut = pt.nodeEdges(ht);
-      return Ut && Ut.forEach((At => {
-        let Ut = At.v === ht,
-          Gt = Ut ? At.w : At.v;
-        if (Gt !== Lt) {
-          let Lt = Ut === Rt,
-            et = pt.edge(At).weight;
-          if (bt += Lt ? et : -et, function(tt, pt, ht) {
-              return tt.hasEdge(pt, ht)
-            }(tt, ht, Gt)) {
-            let pt = tt.edge(ht, Gt).cutvalue;
-            bt += Lt ? -pt : pt
+    function Gn(NN, nN, eN) {
+      let tN = NN.node(eN).parent,
+        ON = !0,
+        VN = nN.edge(eN, tN),
+        uN = 0;
+      VN || (ON = !1, VN = nN.edge(tN, eN)), uN = VN.weight;
+      let KN = nN.nodeEdges(eN);
+      return KN && KN.forEach((VN => {
+        let KN = VN.v === eN,
+          HN = KN ? VN.w : VN.v;
+        if (HN !== tN) {
+          let tN = KN === ON,
+            FN = nN.edge(VN).weight;
+          if (uN += tN ? FN : -FN, function(NN, nN, eN) {
+              return NN.hasEdge(nN, eN)
+            }(NN, eN, HN)) {
+            let nN = NN.edge(eN, HN).cutvalue;
+            uN += tN ? -nN : nN
           }
         }
-      })), bt
+      })), uN
     }
 
-    function lp(tt, pt) {
-      arguments.length < 2 && (pt = tt.nodes()[0]), Xp(tt, {}, 1, pt)
+    function sn(NN, nN) {
+      arguments.length < 2 && (nN = NN.nodes()[0]), cn(NN, {}, 1, nN)
     }
 
-    function Xp(tt, pt, ht, Lt, Rt) {
-      let At = ht,
-        bt = tt.node(Lt);
-      pt[Lt] = !0;
-      let Ut = tt.neighbors(Lt);
-      return Ut && Ut.forEach((Rt => {
-        Object.hasOwn(pt, Rt) || (ht = Xp(tt, pt, ht, Rt, Lt))
-      })), bt.low = At, bt.lim = ht++, Rt ? bt.parent = Rt : delete bt.parent, ht
+    function cn(NN, nN, eN, tN, ON) {
+      let VN = eN,
+        uN = NN.node(tN);
+      nN[tN] = !0;
+      let KN = NN.neighbors(tN);
+      return KN && KN.forEach((ON => {
+        Object.hasOwn(nN, ON) || (eN = cn(NN, nN, eN, ON, tN))
+      })), uN.low = VN, uN.lim = eN++, ON ? uN.parent = ON : delete uN.parent, eN
     }
 
-    function sp(tt) {
-      return tt.edges().find((pt => tt.edge(pt).cutvalue < 0))
+    function yn(NN) {
+      return NN.edges().find((nN => NN.edge(nN).cutvalue < 0))
     }
 
-    function dp(tt, pt, ht) {
-      let Lt = ht.v,
-        Rt = ht.w;
-      pt.hasEdge(Lt, Rt) || (Lt = ht.w, Rt = ht.v);
-      let At = tt.node(Lt),
-        bt = tt.node(Rt),
-        Ut = At,
-        Gt = !1;
-      return At.lim > bt.lim && (Ut = bt, Gt = !0), pt.edges().filter((pt => Gt === Pp(tt, tt.node(pt.v), Ut) && Gt !== Pp(tt, tt.node(pt.w), Ut))).reduce(((tt, ht) => ip(pt, ht) < ip(pt, tt) ? ht : tt))
+    function Cn(NN, nN, eN) {
+      let tN = eN.v,
+        ON = eN.w;
+      nN.hasEdge(tN, ON) || (tN = eN.w, ON = eN.v);
+      let VN = NN.node(tN),
+        uN = NN.node(ON),
+        KN = VN,
+        HN = !1;
+      return VN.lim > uN.lim && (KN = uN, HN = !0), nN.edges().filter((nN => HN === Dn(NN, NN.node(nN.v), KN) && HN !== Dn(NN, NN.node(nN.w), KN))).reduce(((NN, eN) => Tn(nN, eN) < Tn(nN, NN) ? eN : NN))
     }
 
-    function Wp(tt, pt, ht, Lt) {
-      let Rt = ht.v,
-        At = ht.w;
-      tt.removeEdge(Rt, At), tt.setEdge(Lt.v, Lt.w, {}), lp(tt), Cp(tt, pt),
-        function(tt, pt) {
-          let ht = tt.nodes().find((pt => !tt.node(pt).parent));
-          if (!ht) return;
-          let Lt = Yp(tt, [ht]);
-          Lt = Lt.slice(1), Lt.forEach((ht => {
-            let Lt = tt.node(ht).parent,
-              Rt = pt.edge(ht, Lt),
-              At = !1;
-            Rt || (Rt = pt.edge(Lt, ht), At = !0), pt.node(ht).rank = pt.node(Lt).rank + (At ? Rt.minlen : -Rt.minlen)
+    function Mn(NN, nN, eN, tN) {
+      let ON = eN.v,
+        VN = eN.w;
+      NN.removeEdge(ON, VN), NN.setEdge(tN.v, tN.w, {}), sn(NN), bn(NN, nN),
+        function(NN, nN) {
+          let eN = NN.nodes().find((nN => !NN.node(nN).parent));
+          if (!eN) return;
+          let tN = gn(NN, [eN]);
+          tN = tN.slice(1), tN.forEach((eN => {
+            let tN = NN.node(eN).parent,
+              ON = nN.edge(eN, tN),
+              VN = !1;
+            ON || (ON = nN.edge(tN, eN), VN = !0), nN.node(eN).rank = nN.node(tN).rank + (VN ? ON.minlen : -ON.minlen)
           }))
-        }(tt, pt)
+        }(NN, nN)
     }
 
-    function Pp(tt, pt, ht) {
-      return ht.low <= pt.lim && pt.lim <= ht.lim
+    function Dn(NN, nN, eN) {
+      return eN.low <= nN.lim && nN.lim <= eN.lim
     }
-    Mp.initLowLimValues = lp, Mp.initCutValues = Cp, Mp.calcCutValue = jp, Mp.leaveEdge = sp, Mp.enterEdge = dp, Mp.exchangeEdges = Wp;
-    var gp = function(tt) {
-      let pt = tt.graph().ranker;
-      if ("function" == typeof pt) return pt(tt);
-      switch (pt) {
+    Zn.initLowLimValues = sn, Zn.initCutValues = bn, Zn.calcCutValue = Gn, Zn.leaveEdge = yn, Zn.enterEdge = Cn, Zn.exchangeEdges = Mn;
+    var pn = function(NN) {
+      let nN = NN.graph().ranker;
+      if ("function" == typeof nN) return nN(NN);
+      switch (nN) {
         case "network-simplex":
         default:
-          np(tt);
+          In(NN);
           break;
         case "tight-tree":
-          ! function(tt) {
-            Kp(tt), qp(tt)
-          }(tt);
+          ! function(NN) {
+            jn(NN), hn(NN)
+          }(NN);
           break;
         case "longest-path":
-          Fp(tt);
+          vn(NN);
         case "none":
       }
     };
-    var Fp = Kp;
+    var vn = jn;
 
-    function np(tt) {
-      Dp(tt)
+    function In(NN) {
+      wn(NN)
     }
-    var vp = function(tt) {
-      let pt = function(tt) {
-          let pt = {},
-            ht = 0;
+    var Sn = function(NN) {
+      let nN = function(NN) {
+          let nN = {},
+            eN = 0;
 
-          function Lt(Rt) {
-            let At = ht;
-            tt.children(Rt).forEach(Lt), pt[Rt] = {
-              low: At,
-              lim: ht++
+          function tN(ON) {
+            let VN = eN;
+            NN.children(ON).forEach(tN), nN[ON] = {
+              low: VN,
+              lim: eN++
             }
           }
-          return tt.children(Rp).forEach(Lt), pt
-        }(tt),
-        ht = tt.graph();
-      if (!Array.isArray(ht.dummyChains)) return;
-      ht.dummyChains.forEach((ht => {
-        let Lt = tt.node(ht),
-          Rt = Lt.edgeObj,
-          At = function(tt, pt, ht, Lt) {
-            let Rt, At = [],
-              bt = [],
-              Ut = Math.min(pt[ht].low, pt[Lt].low),
-              Gt = Math.max(pt[ht].lim, pt[Lt].lim);
-            Rt = ht;
+          return NN.children(tn).forEach(tN), nN
+        }(NN),
+        eN = NN.graph();
+      if (!Array.isArray(eN.dummyChains)) return;
+      eN.dummyChains.forEach((eN => {
+        let tN = NN.node(eN),
+          ON = tN.edgeObj,
+          VN = function(NN, nN, eN, tN) {
+            let ON, VN = [],
+              uN = [],
+              KN = Math.min(nN[eN].low, nN[tN].low),
+              HN = Math.max(nN[eN].lim, nN[tN].lim);
+            ON = eN;
             do {
-              Rt = tt.parent(Rt), At.push(Rt)
-            } while (Rt && (pt[Rt].low > Ut || Gt > pt[Rt].lim));
-            let et = Rt,
-              kt = Lt;
+              ON = NN.parent(ON), VN.push(ON)
+            } while (ON && (nN[ON].low > KN || HN > nN[ON].lim));
+            let FN = ON,
+              fN = tN;
             for (;
-              (kt = tt.parent(kt)) !== et;) bt.push(kt);
+              (fN = NN.parent(fN)) !== FN;) uN.push(fN);
             return {
-              path: At.concat(bt.reverse()),
-              lca: et
+              path: VN.concat(uN.reverse()),
+              lca: FN
             }
-          }(tt, pt, Rt.v, Rt.w),
-          bt = At.path,
-          Ut = At.lca,
-          Gt = 0,
-          et = bt[Gt],
-          kt = !0;
-        for (; ht !== Rt.w;) {
-          if (Lt = tt.node(ht), kt) {
+          }(NN, nN, ON.v, ON.w),
+          uN = VN.path,
+          KN = VN.lca,
+          HN = 0,
+          FN = uN[HN],
+          fN = !0;
+        for (; eN !== ON.w;) {
+          if (tN = NN.node(eN), fN) {
             for (;
-              (et = bt[Gt]) !== Ut && tt.node(et).maxRank < Lt.rank;) Gt++;
-            et === Ut && (kt = !1)
+              (FN = uN[HN]) !== KN && NN.node(FN).maxRank < tN.rank;) HN++;
+            FN === KN && (fN = !1)
           }
-          if (!kt) {
-            for (; Gt < bt.length - 1 && tt.node(bt[Gt + 1]).minRank <= Lt.rank;) Gt++;
-            et = bt[Gt]
+          if (!fN) {
+            for (; HN < uN.length - 1 && NN.node(uN[HN + 1]).minRank <= tN.rank;) HN++;
+            FN = uN[HN]
           }
-          void 0 !== et && tt.setParent(ht, et), ht = tt.successors(ht)[0]
+          void 0 !== FN && NN.setParent(eN, FN), eN = NN.successors(eN)[0]
         }
       }))
     };
 
-    function Zp(tt) {
-      let pt = yt(tt, "root", {}, "_root"),
-        ht = function(tt) {
-          let pt = {};
+    function kn(NN) {
+      let nN = UN(NN, "root", {}, "_root"),
+        eN = function(NN) {
+          let nN = {};
 
-          function ht(Lt, Rt) {
-            let At = tt.children(Lt);
-            At && At.length && At.forEach((tt => ht(tt, Rt + 1))), pt[Lt] = Rt
+          function eN(tN, ON) {
+            let VN = NN.children(tN);
+            VN && VN.length && VN.forEach((NN => eN(NN, ON + 1))), nN[tN] = ON
           }
-          return tt.children(Rp).forEach((tt => ht(tt, 1))), pt
-        }(tt),
-        Lt = Object.values(ht),
-        Rt = ct(Math.max, Lt) - 1,
-        At = 2 * Rt + 1;
-      tt.graph().nestingRoot = pt, tt.edges().forEach((pt => tt.edge(pt).minlen *= At));
-      let bt = function(tt) {
-        return tt.edges().reduce(((pt, ht) => pt + tt.edge(ht).weight), 0)
-      }(tt) + 1;
-      tt.children(Rp).forEach((Lt => {
-        yp(tt, pt, At, bt, Rt, ht, Lt)
-      })), tt.graph().nodeRankFactor = At
+          return NN.children(tn).forEach((NN => eN(NN, 1))), nN
+        }(NN),
+        tN = Object.values(eN),
+        ON = EN(Math.max, tN) - 1,
+        VN = 2 * ON + 1;
+      NN.graph().nestingRoot = nN, NN.edges().forEach((nN => NN.edge(nN).minlen *= VN));
+      let uN = function(NN) {
+        return NN.edges().reduce(((nN, eN) => nN + NN.edge(eN).weight), 0)
+      }(NN) + 1;
+      NN.children(tn).forEach((tN => {
+        Un(NN, nN, VN, uN, ON, eN, tN)
+      })), NN.graph().nodeRankFactor = VN
     }
 
-    function yp(tt, pt, ht, Lt, Rt, At, bt) {
-      var Ut;
-      let Gt = tt.children(bt);
-      if (!Gt.length) return void(bt !== pt && tt.setEdge(pt, bt, {
+    function Un(NN, nN, eN, tN, ON, VN, uN) {
+      var KN;
+      let HN = NN.children(uN);
+      if (!HN.length) return void(uN !== nN && NN.setEdge(nN, uN, {
         weight: 0,
-        minlen: ht
+        minlen: eN
       }));
-      let et = Ht(tt, "_bt"),
-        kt = Ht(tt, "_bb"),
-        mt = tt.node(bt);
-      tt.setParent(et, bt), mt.borderTop = et, tt.setParent(kt, bt), mt.borderBottom = kt, Gt.forEach((Ut => {
-        var Gt;
-        yp(tt, pt, ht, Lt, Rt, At, Ut);
-        let mt = tt.node(Ut),
-          Tt = mt.borderTop ? mt.borderTop : Ut,
-          Ot = mt.borderBottom ? mt.borderBottom : Ut,
-          rt = mt.borderTop ? Lt : 2 * Lt,
-          ft = Tt !== Ot ? 1 : Rt - (null != (Gt = At[bt]) ? Gt : 0) + 1;
-        tt.setEdge(et, Tt, {
-          weight: rt,
-          minlen: ft,
+      let FN = aN(NN, "_bt"),
+        fN = aN(NN, "_bb"),
+        rN = NN.node(uN);
+      NN.setParent(FN, uN), rN.borderTop = FN, NN.setParent(fN, uN), rN.borderBottom = fN, HN.forEach((KN => {
+        var HN;
+        Un(NN, nN, eN, tN, ON, VN, KN);
+        let rN = NN.node(KN),
+          dN = rN.borderTop ? rN.borderTop : KN,
+          LN = rN.borderBottom ? rN.borderBottom : KN,
+          BN = rN.borderTop ? tN : 2 * tN,
+          jN = dN !== LN ? 1 : ON - (null != (HN = VN[uN]) ? HN : 0) + 1;
+        NN.setEdge(FN, dN, {
+          weight: BN,
+          minlen: jN,
           nestingEdge: !0
-        }), tt.setEdge(Ot, kt, {
-          weight: rt,
-          minlen: ft,
+        }), NN.setEdge(LN, fN, {
+          weight: BN,
+          minlen: jN,
           nestingEdge: !0
         })
-      })), tt.parent(bt) || tt.setEdge(pt, et, {
+      })), NN.parent(uN) || NN.setEdge(nN, FN, {
         weight: 0,
-        minlen: Rt + (null != (Ut = At[bt]) ? Ut : 0)
+        minlen: ON + (null != (KN = VN[uN]) ? KN : 0)
       })
     }
-    var Np = function(tt) {
-      tt.children(Rp).forEach((function pt(ht) {
-        let Lt = tt.children(ht),
-          Rt = tt.node(ht);
-        if (Lt.length && Lt.forEach(pt), Rt && Object.hasOwn(Rt, "minRank")) {
-          Rt.borderLeft = [], Rt.borderRight = [];
-          for (let pt = Rt.minRank, Lt = Rt.maxRank + 1; pt < Lt; ++pt) wp(tt, "borderLeft", "_bl", ht, Rt, pt), wp(tt, "borderRight", "_br", ht, Rt, pt)
+    var Qn = function(NN) {
+      NN.children(tn).forEach((function nN(eN) {
+        let tN = NN.children(eN),
+          ON = NN.node(eN);
+        if (tN.length && tN.forEach(nN), ON && Object.hasOwn(ON, "minRank")) {
+          ON.borderLeft = [], ON.borderRight = [];
+          for (let nN = ON.minRank, tN = ON.maxRank + 1; nN < tN; ++nN) xn(NN, "borderLeft", "_bl", eN, ON, nN), xn(NN, "borderRight", "_br", eN, ON, nN)
         }
       }))
     };
 
-    function wp(tt, pt, ht, Lt, Rt, At) {
-      let bt = {
+    function xn(NN, nN, eN, tN, ON, VN) {
+      let uN = {
           width: 0,
           height: 0,
-          rank: At,
-          borderType: pt
+          rank: VN,
+          borderType: nN
         },
-        Ut = Rt[pt][At - 1],
-        Gt = yt(tt, "border", bt, ht);
-      Rt[pt][At] = Gt, tt.setParent(Gt, Lt), Ut && tt.setEdge(Ut, Gt, {
+        KN = ON[nN][VN - 1],
+        HN = UN(NN, "border", uN, eN);
+      ON[nN][VN] = HN, NN.setParent(HN, tN), KN && NN.setEdge(KN, HN, {
         weight: 1
       })
     }
 
-    function xp(tt) {
-      var pt;
-      let ht = null == (pt = tt.graph().rankdir) ? void 0 : pt.toLowerCase();
-      ("bt" === ht || "rl" === ht) && function(tt) {
-        tt.nodes().forEach((pt => cp(tt.node(pt)))), tt.edges().forEach((pt => {
-          var ht;
-          let Lt = tt.edge(pt);
-          null == (ht = Lt.points) || ht.forEach(cp), Object.hasOwn(Lt, "y") && cp(Lt)
+    function an(NN) {
+      var nN;
+      let eN = null == (nN = NN.graph().rankdir) ? void 0 : nN.toLowerCase();
+      ("bt" === eN || "rl" === eN) && function(NN) {
+        NN.nodes().forEach((nN => mn(NN.node(nN)))), NN.edges().forEach((nN => {
+          var eN;
+          let tN = NN.edge(nN);
+          null == (eN = tN.points) || eN.forEach(mn), Object.hasOwn(tN, "y") && mn(tN)
         }))
-      }(tt), ("lr" === ht || "rl" === ht) && (function(tt) {
-        tt.nodes().forEach((pt => zp(tt.node(pt)))), tt.edges().forEach((pt => {
-          var ht;
-          let Lt = tt.edge(pt);
-          null == (ht = Lt.points) || ht.forEach(zp), Object.hasOwn(Lt, "x") && zp(Lt)
+      }(NN), ("lr" === eN || "rl" === eN) && (function(NN) {
+        NN.nodes().forEach((nN => Wn(NN.node(nN)))), NN.edges().forEach((nN => {
+          var eN;
+          let tN = NN.edge(nN);
+          null == (eN = tN.points) || eN.forEach(Wn), Object.hasOwn(tN, "x") && Wn(tN)
         }))
-      }(tt), Hp(tt))
+      }(NN), Pn(NN))
     }
 
-    function Hp(tt) {
-      tt.nodes().forEach((pt => Vp(tt.node(pt)))), tt.edges().forEach((pt => Vp(tt.edge(pt))))
+    function Pn(NN) {
+      NN.nodes().forEach((nN => En(NN.node(nN)))), NN.edges().forEach((nN => En(NN.edge(nN))))
     }
 
-    function Vp(tt) {
-      let pt = tt.width;
-      tt.width = tt.height, tt.height = pt
+    function En(NN) {
+      let nN = NN.width;
+      NN.width = NN.height, NN.height = nN
     }
 
-    function cp(tt) {
-      tt.y = -tt.y
+    function mn(NN) {
+      NN.y = -NN.y
     }
 
-    function zp(tt) {
-      let pt = tt.x;
-      tt.x = tt.y, tt.y = pt
+    function Wn(NN) {
+      let nN = NN.x;
+      NN.x = NN.y, NN.y = nN
     }
 
-    function ap(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        ht = {},
-        Lt = tt.nodes().filter((pt => !tt.children(pt).length)),
-        Rt = Lt.map((pt => tt.node(pt).rank)),
-        At = pp(ct(Math.max, Rt) + 1).map((() => []));
-      return Lt.sort(((pt, ht) => tt.node(pt).rank - tt.node(ht).rank)).forEach((function Lt(Rt) {
-        if (ht[Rt]) return;
-        ht[Rt] = !0;
-        let bt = tt.node(Rt);
-        At[bt.rank].push(Rt);
-        let Ut = tt.successors(Rt);
-        Ut && [...Ut].sort(((ht, Lt) => function(ht, Lt) {
-          let Rt = tt.node(ht),
-            At = tt.node(Lt);
-          return Ap(pt, Rt, At)
-        }(ht, Lt))).forEach(Lt)
-      })), At
+    function zn(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        eN = {},
+        tN = NN.nodes().filter((nN => !NN.children(nN).length)),
+        ON = tN.map((nN => NN.node(nN).rank)),
+        VN = Nn(EN(Math.max, ON) + 1).map((() => []));
+      return tN.sort(((nN, eN) => NN.node(nN).rank - NN.node(eN).rank)).forEach((function tN(ON) {
+        if (eN[ON]) return;
+        eN[ON] = !0;
+        let uN = NN.node(ON);
+        VN[uN.rank].push(ON);
+        let KN = NN.successors(ON);
+        KN && [...KN].sort(((eN, tN) => function(eN, tN) {
+          let ON = NN.node(eN),
+            VN = NN.node(tN);
+          return On(nN, ON, VN)
+        }(eN, tN))).forEach(tN)
+      })), VN
     }
 
-    function Ep(tt, pt) {
-      let ht = 0;
-      for (let Lt = 1; Lt < pt.length; ++Lt) ht += Sp(tt, pt[Lt - 1], pt[Lt]);
-      return ht
+    function qn(NN, nN) {
+      let eN = 0;
+      for (let tN = 1; tN < nN.length; ++tN) eN += An(NN, nN[tN - 1], nN[tN]);
+      return eN
     }
 
-    function Sp(tt, pt, ht) {
-      let Lt = function(tt, pt) {
-          return tt.reduce(((tt, ht, Lt) => (tt[ht] = pt[Lt], tt)), {})
-        }(ht, ht.map(((tt, pt) => pt))),
-        Rt = pt.flatMap((pt => {
-          let ht = tt.outEdges(pt);
-          return ht ? ht.map((pt => ({
-            pos: Lt[pt.w],
-            weight: tt.edge(pt).weight
-          }))).sort(((tt, pt) => tt.pos - pt.pos)) : []
+    function An(NN, nN, eN) {
+      let tN = function(NN, nN) {
+          return NN.reduce(((NN, eN, tN) => (NN[eN] = nN[tN], NN)), {})
+        }(eN, eN.map(((NN, nN) => nN))),
+        ON = nN.flatMap((nN => {
+          let eN = NN.outEdges(nN);
+          return eN ? eN.map((nN => ({
+            pos: tN[nN.w],
+            weight: NN.edge(nN).weight
+          }))).sort(((NN, nN) => NN.pos - nN.pos)) : []
         })),
-        At = 1;
-      for (; At < ht.length;) At <<= 1;
-      let bt = 2 * At - 1;
-      At -= 1;
-      let Ut = new Array(bt).fill(0),
-        Gt = 0;
-      return Rt.forEach((tt => {
-        let pt = tt.pos + At;
-        Ut[pt] += tt.weight;
-        let ht = 0;
-        for (; pt > 0;) pt % 2 && (ht += Ut[pt + 1]), pt = pt - 1 >> 1, Ut[pt] += tt.weight;
-        Gt += tt.weight * ht
-      })), Gt
+        VN = 1;
+      for (; VN < eN.length;) VN <<= 1;
+      let uN = 2 * VN - 1;
+      VN -= 1;
+      let KN = new Array(uN).fill(0),
+        HN = 0;
+      return ON.forEach((NN => {
+        let nN = NN.pos + VN;
+        KN[nN] += NN.weight;
+        let eN = 0;
+        for (; nN > 0;) nN % 2 && (eN += KN[nN + 1]), nN = nN - 1 >> 1, KN[nN] += NN.weight;
+        HN += NN.weight * eN
+      })), HN
     }
 
-    function Jp(tt, pt) {
-      let ht = {};
-      return tt.forEach(((tt, pt) => {
-          let Lt = {
+    function Ne(NN, nN) {
+      let eN = {};
+      return NN.forEach(((NN, nN) => {
+          let tN = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [tt.v],
-            i: pt
+            vs: [NN.v],
+            i: nN
           };
-          void 0 !== tt.barycenter && (Lt.barycenter = tt.barycenter, Lt.weight = tt.weight), ht[tt.v] = Lt
-        })), pt.edges().forEach((tt => {
-          let pt = ht[tt.v],
-            Lt = ht[tt.w];
-          void 0 !== pt && void 0 !== Lt && (Lt.indegree++, pt.out.push(Lt))
+          void 0 !== NN.barycenter && (tN.barycenter = NN.barycenter, tN.weight = NN.weight), eN[NN.v] = tN
+        })), nN.edges().forEach((NN => {
+          let nN = eN[NN.v],
+            tN = eN[NN.w];
+          void 0 !== nN && void 0 !== tN && (tN.indegree++, nN.out.push(tN))
         })),
-        function(tt) {
-          let pt = [];
+        function(NN) {
+          let nN = [];
 
-          function ht(tt) {
-            return pt => {
-              pt.merged || (void 0 === pt.barycenter || void 0 === tt.barycenter || pt.barycenter >= tt.barycenter) && function(tt, pt) {
-                let ht = 0,
-                  Lt = 0;
-                tt.weight && (ht += tt.barycenter * tt.weight, Lt += tt.weight), pt.weight && (ht += pt.barycenter * pt.weight, Lt += pt.weight), tt.vs = pt.vs.concat(tt.vs), tt.barycenter = ht / Lt, tt.weight = Lt, tt.i = Math.min(pt.i, tt.i), pt.merged = !0
-              }(tt, pt)
+          function eN(NN) {
+            return nN => {
+              nN.merged || (void 0 === nN.barycenter || void 0 === NN.barycenter || nN.barycenter >= NN.barycenter) && function(NN, nN) {
+                let eN = 0,
+                  tN = 0;
+                NN.weight && (eN += NN.barycenter * NN.weight, tN += NN.weight), nN.weight && (eN += nN.barycenter * nN.weight, tN += nN.weight), NN.vs = nN.vs.concat(NN.vs), NN.barycenter = eN / tN, NN.weight = tN, NN.i = Math.min(nN.i, NN.i), nN.merged = !0
+              }(NN, nN)
             }
           }
 
-          function Lt(pt) {
-            return ht => {
-              ht.in.push(pt), 0 === --ht.indegree && tt.push(ht)
+          function tN(nN) {
+            return eN => {
+              eN.in.push(nN), 0 === --eN.indegree && NN.push(eN)
             }
           }
-          for (; tt.length;) {
-            let Rt = tt.pop();
-            pt.push(Rt), Rt.in.reverse().forEach(ht(Rt)), Rt.out.forEach(Lt(Rt))
+          for (; NN.length;) {
+            let ON = NN.pop();
+            nN.push(ON), ON.in.reverse().forEach(eN(ON)), ON.out.forEach(tN(ON))
           }
-          return pt.filter((tt => !tt.merged)).map((tt => hp(tt, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(ht).filter((tt => !tt.indegree)))
+          return nN.filter((NN => !NN.merged)).map((NN => nn(NN, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(eN).filter((NN => !NN.indegree)))
     }
 
-    function th(tt, pt, ht, Lt, Rt) {
-      let At = {},
-        bt = null,
-        Ut = null,
-        Gt = Rt;
-      "boolean" == typeof pt ? (Gt = pt, At = {}) : pt && (At = pt, bt = null != ht ? ht : null, Ut = null != Lt ? Lt : null);
-      let et = function(tt, pt) {
-          let ht = {
+    function ne(NN, nN, eN, tN, ON) {
+      let VN = {},
+        uN = null,
+        KN = null,
+        HN = ON;
+      "boolean" == typeof nN ? (HN = nN, VN = {}) : nN && (VN = nN, uN = null != eN ? eN : null, KN = null != tN ? tN : null);
+      let FN = function(NN, nN) {
+          let eN = {
             lhs: [],
             rhs: []
           };
-          return tt.forEach((tt => {
-            pt(tt) ? ht.lhs.push(tt) : ht.rhs.push(tt)
-          })), ht
-        }(tt, (tt => Object.hasOwn(tt, "barycenter"))),
-        kt = et.lhs,
-        mt = et.rhs.sort(((tt, pt) => pt.i - tt.i)),
-        Tt = [],
-        Ot = 0,
-        rt = 0,
-        ft = 0;
-      kt.sort(function(tt, pt, ht) {
-        return (Lt, Rt) => {
-          if (Lt.barycenter < Rt.barycenter) return -1;
-          if (Lt.barycenter > Rt.barycenter) return 1;
-          if (tt && ("string" == typeof Lt.vs[0] || "string" == typeof Rt.vs[0])) {
-            let ht = tt.node(Lt.vs[0]),
-              At = tt.node(Rt.vs[0]),
-              bt = Ap(pt, ht, At);
-            if (0 !== bt) return bt
+          return NN.forEach((NN => {
+            nN(NN) ? eN.lhs.push(NN) : eN.rhs.push(NN)
+          })), eN
+        }(NN, (NN => Object.hasOwn(NN, "barycenter"))),
+        fN = FN.lhs,
+        rN = FN.rhs.sort(((NN, nN) => nN.i - NN.i)),
+        dN = [],
+        LN = 0,
+        BN = 0,
+        jN = 0;
+      fN.sort(function(NN, nN, eN) {
+        return (tN, ON) => {
+          if (tN.barycenter < ON.barycenter) return -1;
+          if (tN.barycenter > ON.barycenter) return 1;
+          if (NN && ("string" == typeof tN.vs[0] || "string" == typeof ON.vs[0])) {
+            let eN = NN.node(tN.vs[0]),
+              VN = NN.node(ON.vs[0]),
+              uN = On(nN, eN, VN);
+            if (0 !== uN) return uN
           }
-          return ht ? Rt.i - Lt.i : Lt.i - Rt.i
+          return eN ? ON.i - tN.i : tN.i - ON.i
         }
-      }(Ut, bt, !!Gt));
-      for (let [it, qt] of Object.entries(At)) {
-        let tt = kt.findIndex((tt => tt.vs[0] === it));
-        kt.splice(tt + 1, 0, qt)
+      }(KN, uN, !!HN));
+      for (let [hN, RN] of Object.entries(VN)) {
+        let NN = fN.findIndex((NN => NN.vs[0] === hN));
+        fN.splice(NN + 1, 0, RN)
       }
-      ft = ph(Tt, mt, ft), kt.forEach((tt => {
-        ft += tt.vs.length, Tt.push(tt.vs), Ot += tt.barycenter * tt.weight, rt += tt.weight, ft = ph(Tt, mt, ft)
+      jN = ee(dN, rN, jN), fN.forEach((NN => {
+        jN += NN.vs.length, dN.push(NN.vs), LN += NN.barycenter * NN.weight, BN += NN.weight, jN = ee(dN, rN, jN)
       }));
-      let Kt = {
-        vs: Tt.flat(1)
+      let TN = {
+        vs: dN.flat(1)
       };
-      return rt && (Kt.barycenter = Ot / rt, Kt.weight = rt), Kt
+      return BN && (TN.barycenter = LN / BN, TN.weight = BN), TN
     }
 
-    function ph(tt, pt, ht) {
-      let Lt;
-      for (; pt.length && (Lt = pt[pt.length - 1]).i <= ht;) pt.pop(), tt.push(Lt.vs), ht++;
-      return ht
+    function ee(NN, nN, eN) {
+      let tN;
+      for (; nN.length && (tN = nN[nN.length - 1]).i <= eN;) nN.pop(), NN.push(tN.vs), eN++;
+      return eN
     }
 
-    function hh(tt, pt, ht, Lt, Rt) {
-      var At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft;
-      let Kt = null,
-        it = Rt;
-      "boolean" == typeof Lt ? (it = Lt, Kt = null) : void 0 !== Lt && (Kt = Lt);
-      let qt = tt.children(pt),
-        ot = tt.node(pt),
-        It = ot ? ot.borderLeft : void 0,
-        Qt = ot ? ot.borderRight : void 0,
-        Yt = {};
-      It && (qt = qt.filter((tt => tt !== It && tt !== Qt)));
-      let Bt = function(tt) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((pt => {
-          let ht = tt.inEdges(pt);
-          if (!ht || !ht.length) return {
-            v: pt
+    function te(NN, nN, eN, tN, ON) {
+      var VN, uN, KN, HN, FN, fN, rN, dN, LN, BN, jN;
+      let TN = null,
+        hN = ON;
+      "boolean" == typeof tN ? (hN = tN, TN = null) : void 0 !== tN && (TN = tN);
+      let RN = NN.children(nN),
+        XN = NN.node(nN),
+        YN = XN ? XN.borderLeft : void 0,
+        gN = XN ? XN.borderRight : void 0,
+        JN = {};
+      YN && (RN = RN.filter((NN => NN !== YN && NN !== gN)));
+      let iN = function(NN) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((nN => {
+          let eN = NN.inEdges(nN);
+          if (!eN || !eN.length) return {
+            v: nN
           };
           {
-            let Lt = ht.reduce(((pt, ht) => {
-              let Lt = tt.edge(ht),
-                Rt = tt.node(ht.v);
+            let tN = eN.reduce(((nN, eN) => {
+              let tN = NN.edge(eN),
+                ON = NN.node(eN.v);
               return {
-                sum: pt.sum + Lt.weight * Rt.order,
-                weight: pt.weight + Lt.weight
+                sum: nN.sum + tN.weight * ON.order,
+                weight: nN.weight + tN.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: pt,
-              barycenter: Lt.sum / Lt.weight,
-              weight: Lt.weight
+              v: nN,
+              barycenter: tN.sum / tN.weight,
+              weight: tN.weight
             }
           }
         }))
-      }(tt, qt);
-      Bt.forEach((pt => {
-        if (tt.children(pt.v).length) {
+      }(NN, RN);
+      iN.forEach((nN => {
+        if (NN.children(nN.v).length) {
           let {
-            result: Lt
-          } = hh(tt, pt.v, ht, Kt, it);
-          Yt[pt.v] = Lt, Object.hasOwn(Lt, "barycenter") && function(tt, pt) {
-            void 0 !== tt.barycenter ? (tt.barycenter = (tt.barycenter * tt.weight + pt.barycenter * pt.weight) / (tt.weight + pt.weight), tt.weight += pt.weight) : (tt.barycenter = pt.barycenter, tt.weight = pt.weight)
-          }(pt, Lt)
+            result: tN
+          } = te(NN, nN.v, eN, TN, hN);
+          JN[nN.v] = tN, Object.hasOwn(tN, "barycenter") && function(NN, nN) {
+            void 0 !== NN.barycenter ? (NN.barycenter = (NN.barycenter * NN.weight + nN.barycenter * nN.weight) / (NN.weight + nN.weight), NN.weight += nN.weight) : (NN.barycenter = nN.barycenter, NN.weight = nN.weight)
+          }(nN, tN)
         }
       }));
-      let Dt = Jp(Bt, ht);
-      ! function(tt, pt) {
-        tt.forEach((tt => {
-          tt.vs = tt.vs.flatMap((tt => pt[tt] ? pt[tt].vs : tt))
+      let wN = Ne(iN, eN);
+      ! function(NN, nN) {
+        NN.forEach((NN => {
+          NN.vs = NN.vs.flatMap((NN => nN[NN] ? nN[NN].vs : NN))
         }))
-      }(Dt, Yt);
-      let Mt = {},
-        Ct = !1;
-      for (let lt = 0; lt < Dt.length; lt++)
-        for (let pt = lt + 1; pt < Dt.length; pt++)
-          if (Dt[lt] && Dt[pt] && null != (At = Dt[lt]) && At.barycenter && null != (bt = Dt[pt]) && bt.barycenter && (null == (Ut = Dt[lt]) ? void 0 : Ut.barycenter) === Dt[pt].barycenter) {
-            let ht = null != (et = null == (Gt = Dt[lt]) ? void 0 : Gt.vs[0]) ? et : "",
-              Lt = null != (mt = null == (kt = Dt[pt]) ? void 0 : kt.vs[0]) ? mt : "",
-              Rt = tt.node(ht),
-              At = tt.node(Lt);
-            if ("edge" === Rt.dummy && "edge" === At.dummy && (null == (Tt = Rt.edgeObj) ? void 0 : Tt.v) === (null == (Ot = At.edgeObj) ? void 0 : Ot.v) && (null == (rt = Rt.edgeObj) ? void 0 : rt.w) === (null == (ft = At.edgeObj) ? void 0 : ft.w)) {
-              if (Rt.edgeLabel.reversed) {
-                Mt[Lt] = Dt[lt], Dt.splice(lt, 1), lt--;
+      }(wN, JN);
+      let ZN = {},
+        bN = !1;
+      for (let sN = 0; sN < wN.length; sN++)
+        for (let nN = sN + 1; nN < wN.length; nN++)
+          if (wN[sN] && wN[nN] && null != (VN = wN[sN]) && VN.barycenter && null != (uN = wN[nN]) && uN.barycenter && (null == (KN = wN[sN]) ? void 0 : KN.barycenter) === wN[nN].barycenter) {
+            let eN = null != (FN = null == (HN = wN[sN]) ? void 0 : HN.vs[0]) ? FN : "",
+              tN = null != (rN = null == (fN = wN[nN]) ? void 0 : fN.vs[0]) ? rN : "",
+              ON = NN.node(eN),
+              VN = NN.node(tN);
+            if ("edge" === ON.dummy && "edge" === VN.dummy && (null == (dN = ON.edgeObj) ? void 0 : dN.v) === (null == (LN = VN.edgeObj) ? void 0 : LN.v) && (null == (BN = ON.edgeObj) ? void 0 : BN.w) === (null == (jN = VN.edgeObj) ? void 0 : jN.w)) {
+              if (ON.edgeLabel.reversed) {
+                ZN[tN] = wN[sN], wN.splice(sN, 1), sN--;
                 break
               }
-              Mt[ht] = Dt[pt], Dt.splice(pt, 1), pt--
-            } else Ct = !0
-          } let jt = th(Dt, Mt, Kt, tt, it);
-      if (It && Qt) {
-        jt.vs = [It, jt.vs, Qt].flat(1);
-        let pt = tt.predecessors(It);
-        if (pt && pt.length) {
-          let ht = tt.node(pt[0]),
-            Lt = tt.predecessors(Qt),
-            Rt = tt.node(Lt[0]);
-          Object.hasOwn(jt, "barycenter") || (jt.barycenter = 0, jt.weight = 0), jt.barycenter = (jt.barycenter * jt.weight + ht.order + Rt.order) / (jt.weight + 2), jt.weight += 2
+              ZN[eN] = wN[nN], wN.splice(nN, 1), nN--
+            } else bN = !0
+          } let GN = ne(wN, ZN, TN, NN, hN);
+      if (YN && gN) {
+        GN.vs = [YN, GN.vs, gN].flat(1);
+        let nN = NN.predecessors(YN);
+        if (nN && nN.length) {
+          let eN = NN.node(nN[0]),
+            tN = NN.predecessors(gN),
+            ON = NN.node(tN[0]);
+          Object.hasOwn(GN, "barycenter") || (GN.barycenter = 0, GN.weight = 0), GN.barycenter = (GN.barycenter * GN.weight + eN.order + ON.order) / (GN.weight + 2), GN.weight += 2
         }
       }
-      return Object.defineProperty(jt, "result", {
-        value: jt,
+      return Object.defineProperty(GN, "result", {
+        value: GN,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(jt, "usedBias", {
-        value: Ct,
+      }), Object.defineProperty(GN, "usedBias", {
+        value: bN,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), jt
+      }), GN
     }
 
-    function Lh(tt, pt, ht, Lt) {
-      Lt || (Lt = tt.nodes());
-      let Rt = function(tt) {
-          let pt;
-          for (; tt.hasNode(pt = tp("_root")););
-          return pt
-        }(tt),
-        At = new Zt({
+    function Oe(NN, nN, eN, tN) {
+      tN || (tN = NN.nodes());
+      let ON = function(NN) {
+          let nN;
+          for (; NN.hasNode(nN = AN("_root")););
+          return nN
+        }(NN),
+        VN = new kN({
           compound: !0
         }).setGraph({
-          root: Rt
-        }).setDefaultNodeLabel((pt => tt.node(pt)));
-      return Lt.forEach((Lt => {
-        let bt = tt.node(Lt),
-          Ut = tt.parent(Lt);
-        if (bt.rank === pt || bt.minRank <= pt && pt <= bt.maxRank) {
-          At.setNode(Lt), At.setParent(Lt, Ut || Rt);
-          let Gt = tt[ht](Lt);
-          Gt && Gt.forEach((pt => {
-            let ht = pt.v === Lt ? pt.w : pt.v,
-              Rt = At.edge(ht, Lt),
-              bt = void 0 !== Rt ? Rt.weight : 0;
-            At.setEdge(ht, Lt, {
-              weight: tt.edge(pt).weight + bt
+          root: ON
+        }).setDefaultNodeLabel((nN => NN.node(nN)));
+      return tN.forEach((tN => {
+        let uN = NN.node(tN),
+          KN = NN.parent(tN);
+        if (uN.rank === nN || uN.minRank <= nN && nN <= uN.maxRank) {
+          VN.setNode(tN), VN.setParent(tN, KN || ON);
+          let HN = NN[eN](tN);
+          HN && HN.forEach((nN => {
+            let eN = nN.v === tN ? nN.w : nN.v,
+              ON = VN.edge(eN, tN),
+              uN = void 0 !== ON ? ON.weight : 0;
+            VN.setEdge(eN, tN, {
+              weight: NN.edge(nN).weight + uN
             })
-          })), Object.hasOwn(bt, "minRank") && At.setNode(Lt, {
-            borderLeft: bt.borderLeft[pt],
-            borderRight: bt.borderRight[pt]
+          })), Object.hasOwn(uN, "minRank") && VN.setNode(tN, {
+            borderLeft: uN.borderLeft[nN],
+            borderRight: uN.borderRight[nN]
           })
         }
-      })), At
+      })), VN
     }
 
-    function Rh(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof pt.customOrder) return void pt.customOrder(tt, Rh);
-      let Lt = zt(tt),
-        Rt = Ah(tt, pp(1, Lt + 1), "inEdges"),
-        At = Ah(tt, pp(Lt - 1, -1, -1), "outEdges"),
-        bt = ap(tt, ht);
-      if (Uh(tt, bt), pt.disableOptimalOrderHeuristic) return;
-      let Ut, Gt = Number.POSITIVE_INFINITY,
-        et = pt.constraints || [];
-      for (let kt = 0, mt = 0; mt < 4; ++kt, ++mt) {
-        bh(kt % 2 ? Rt : At, kt % 4 >= 2, et, ht), bt = xt(tt);
-        let pt = Ep(tt, bt);
-        pt < Gt ? (mt = 0, Ut = Object.assign({}, bt), Gt = pt) : pt === Gt && (Ut = structuredClone(bt))
+    function Ve(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof nN.customOrder) return void nN.customOrder(NN, Ve);
+      let tN = mN(NN),
+        ON = ue(NN, Nn(1, tN + 1), "inEdges"),
+        VN = ue(NN, Nn(tN - 1, -1, -1), "outEdges"),
+        uN = zn(NN, eN);
+      if (He(NN, uN), nN.disableOptimalOrderHeuristic) return;
+      let KN, HN = Number.POSITIVE_INFINITY,
+        FN = nN.constraints || [];
+      for (let fN = 0, rN = 0; rN < 4; ++fN, ++rN) {
+        Ke(fN % 2 ? ON : VN, fN % 4 >= 2, FN, eN), uN = xN(NN);
+        let nN = qn(NN, uN);
+        nN < HN ? (rN = 0, KN = Object.assign({}, uN), HN = nN) : nN === HN && (KN = structuredClone(uN))
       }
-      Uh(tt, Ut)
+      He(NN, KN)
     }
 
-    function Ah(tt, pt, ht) {
-      let Lt = new Map,
-        Rt = (tt, pt) => {
-          Lt.has(tt) || Lt.set(tt, []), Lt.get(tt).push(pt)
+    function ue(NN, nN, eN) {
+      let tN = new Map,
+        ON = (NN, nN) => {
+          tN.has(NN) || tN.set(NN, []), tN.get(NN).push(nN)
         };
-      for (let At of tt.nodes()) {
-        let pt = tt.node(At);
-        if ("number" == typeof pt.rank && Rt(pt.rank, At), "number" == typeof pt.minRank && "number" == typeof pt.maxRank)
-          for (let tt = pt.minRank; tt <= pt.maxRank; tt++) tt !== pt.rank && Rt(tt, At)
+      for (let VN of NN.nodes()) {
+        let nN = NN.node(VN);
+        if ("number" == typeof nN.rank && ON(nN.rank, VN), "number" == typeof nN.minRank && "number" == typeof nN.maxRank)
+          for (let NN = nN.minRank; NN <= nN.maxRank; NN++) NN !== nN.rank && ON(NN, VN)
       }
-      return pt.map((function(pt) {
-        return Lh(tt, pt, ht, Lt.get(pt) || [])
+      return nN.map((function(nN) {
+        return Oe(NN, nN, eN, tN.get(nN) || [])
       }))
     }
 
-    function bh(tt, pt, ht, Lt) {
-      let Rt = !0,
-        At = new Zt;
-      tt.forEach((function(tt) {
-        ht.forEach((tt => At.setEdge(tt.left, tt.right)));
-        let bt = tt.graph().root,
+    function Ke(NN, nN, eN, tN) {
+      let ON = !0,
+        VN = new kN;
+      NN.forEach((function(NN) {
+        eN.forEach((NN => VN.setEdge(NN.left, NN.right)));
+        let uN = NN.graph().root,
           {
-            result: Ut,
-            usedBias: Gt
-          } = hh(tt, bt, At, Lt, Rt);
-        pt && Gt && (Rt = !Rt), Ut.vs.forEach(((pt, ht) => tt.node(pt).order = ht)),
-          function(tt, pt, ht) {
-            let Lt, Rt = {};
-            ht.forEach((ht => {
-              let At, bt, Ut = tt.parent(ht);
-              for (; Ut;) {
-                if (At = tt.parent(Ut), At ? (bt = Rt[At], Rt[At] = Ut) : (bt = Lt, Lt = Ut), bt && bt !== Ut) return void pt.setEdge(bt, Ut);
-                Ut = At
+            result: KN,
+            usedBias: HN
+          } = te(NN, uN, VN, tN, ON);
+        nN && HN && (ON = !ON), KN.vs.forEach(((nN, eN) => NN.node(nN).order = eN)),
+          function(NN, nN, eN) {
+            let tN, ON = {};
+            eN.forEach((eN => {
+              let VN, uN, KN = NN.parent(eN);
+              for (; KN;) {
+                if (VN = NN.parent(KN), VN ? (uN = ON[VN], ON[VN] = KN) : (uN = tN, tN = KN), uN && uN !== KN) return void nN.setEdge(uN, KN);
+                KN = VN
               }
             }))
-          }(tt, At, Ut.vs)
+          }(NN, VN, KN.vs)
       }))
     }
 
-    function Uh(tt, pt) {
-      Object.values(pt).forEach((pt => pt.forEach(((pt, ht) => tt.node(pt).order = ht))))
+    function He(NN, nN) {
+      Object.values(nN).forEach((nN => nN.forEach(((nN, eN) => NN.node(nN).order = eN))))
     }
 
-    function Gh(tt, pt, ht) {
-      if (pt > ht) {
-        let tt = pt;
-        pt = ht, ht = tt
+    function Fe(NN, nN, eN) {
+      if (nN > eN) {
+        let NN = nN;
+        nN = eN, eN = NN
       }
-      let Lt = tt[pt];
-      Lt || (tt[pt] = Lt = {}), Lt[ht] = !0
+      let tN = NN[nN];
+      tN || (NN[nN] = tN = {}), tN[eN] = !0
     }
 
-    function eh(tt, pt, ht) {
-      if (pt > ht) {
-        let tt = pt;
-        pt = ht, ht = tt
+    function fe(NN, nN, eN) {
+      if (nN > eN) {
+        let NN = nN;
+        nN = eN, eN = NN
       }
-      let Lt = tt[pt];
-      return void 0 !== Lt && Object.hasOwn(Lt, ht)
+      let tN = NN[nN];
+      return void 0 !== tN && Object.hasOwn(tN, eN)
     }
 
-    function kh(tt, pt, ht, Lt) {
-      let Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        At = {},
-        bt = function(tt, pt, ht, Lt) {
-          let Rt = new Zt,
-            At = tt.graph(),
-            bt = function(tt, pt, ht) {
-              return (Lt, Rt, At) => {
-                let bt, Ut = Lt.node(Rt),
-                  Gt = Lt.node(At),
-                  et = 0;
-                if (et += Ut.width / 2, Object.hasOwn(Ut, "labelpos")) switch (Ut.labelpos.toLowerCase()) {
+    function re(NN, nN, eN, tN) {
+      let ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        VN = {},
+        uN = function(NN, nN, eN, tN) {
+          let ON = new kN,
+            VN = NN.graph(),
+            uN = function(NN, nN, eN) {
+              return (tN, ON, VN) => {
+                let uN, KN = tN.node(ON),
+                  HN = tN.node(VN),
+                  FN = 0;
+                if (FN += KN.width / 2, Object.hasOwn(KN, "labelpos")) switch (KN.labelpos.toLowerCase()) {
                   case "l":
-                    bt = -Ut.width / 2;
+                    uN = -KN.width / 2;
                     break;
                   case "r":
-                    bt = Ut.width / 2
+                    uN = KN.width / 2
                 }
-                if (bt && (et += ht ? bt : -bt), bt = void 0, et += (Ut.dummy ? pt : tt) / 2, et += (Gt.dummy ? pt : tt) / 2, et += Gt.width / 2, Object.hasOwn(Gt, "labelpos")) switch (Gt.labelpos.toLowerCase()) {
+                if (uN && (FN += eN ? uN : -uN), uN = void 0, FN += (KN.dummy ? nN : NN) / 2, FN += (HN.dummy ? nN : NN) / 2, FN += HN.width / 2, Object.hasOwn(HN, "labelpos")) switch (HN.labelpos.toLowerCase()) {
                   case "l":
-                    bt = Gt.width / 2;
+                    uN = HN.width / 2;
                     break;
                   case "r":
-                    bt = -Gt.width / 2
+                    uN = -HN.width / 2
                 }
-                return bt && (et += ht ? bt : -bt), et
+                return uN && (FN += eN ? uN : -uN), FN
               }
-            }(At.nodesep, At.edgesep, Lt);
-          return pt.forEach((pt => {
-            let Lt;
-            pt.forEach((pt => {
-              let At = ht[pt];
-              if (void 0 !== At) {
-                if (Rt.setNode(At), void 0 !== Lt) {
-                  let Ut = ht[Lt];
-                  if (void 0 !== Ut) {
-                    let ht = Rt.edge(Ut, At);
-                    Rt.setEdge(Ut, At, Math.max(bt(tt, pt, Lt), ht || 0))
+            }(VN.nodesep, VN.edgesep, tN);
+          return nN.forEach((nN => {
+            let tN;
+            nN.forEach((nN => {
+              let VN = eN[nN];
+              if (void 0 !== VN) {
+                if (ON.setNode(VN), void 0 !== tN) {
+                  let KN = eN[tN];
+                  if (void 0 !== KN) {
+                    let eN = ON.edge(KN, VN);
+                    ON.setEdge(KN, VN, Math.max(uN(NN, nN, tN), eN || 0))
                   }
                 }
-                Lt = pt
+                tN = nN
               }
             }))
-          })), Rt
-        }(tt, pt, ht, Rt),
-        Ut = Rt ? "borderLeft" : "borderRight";
+          })), ON
+        }(NN, nN, eN, ON),
+        KN = ON ? "borderLeft" : "borderRight";
 
-      function Gt(tt, pt) {
-        let ht = bt.nodes().slice(),
-          Lt = {},
-          Rt = ht.pop();
-        for (; Rt;) {
-          if (Lt[Rt]) tt(Rt);
+      function HN(NN, nN) {
+        let eN = uN.nodes().slice(),
+          tN = {},
+          ON = eN.pop();
+        for (; ON;) {
+          if (tN[ON]) NN(ON);
           else {
-            Lt[Rt] = !0, ht.push(Rt);
-            for (let tt of pt(Rt)) ht.push(tt)
+            tN[ON] = !0, eN.push(ON);
+            for (let NN of nN(ON)) eN.push(NN)
           }
-          Rt = ht.pop()
+          ON = eN.pop()
         }
       }
-      return Gt((function(tt) {
-        let pt = bt.inEdges(tt);
-        At[tt] = pt ? pt.reduce(((tt, pt) => {
-          var ht;
-          let Lt = null != (ht = At[pt.v]) ? ht : 0,
-            Rt = bt.edge(pt);
-          return Math.max(tt, Lt + (void 0 !== Rt ? Rt : 0))
+      return HN((function(NN) {
+        let nN = uN.inEdges(NN);
+        VN[NN] = nN ? nN.reduce(((NN, nN) => {
+          var eN;
+          let tN = null != (eN = VN[nN.v]) ? eN : 0,
+            ON = uN.edge(nN);
+          return Math.max(NN, tN + (void 0 !== ON ? ON : 0))
         }), 0) : 0
-      }), (function(tt) {
-        return bt.predecessors(tt) || []
-      })), Gt((function(pt) {
-        let ht = bt.outEdges(pt),
-          Lt = Number.POSITIVE_INFINITY;
-        ht && (Lt = ht.reduce(((tt, pt) => {
-          let ht = At[pt.w],
-            Lt = bt.edge(pt);
-          return Math.min(tt, (void 0 !== ht ? ht : 0) - (void 0 !== Lt ? Lt : 0))
+      }), (function(NN) {
+        return uN.predecessors(NN) || []
+      })), HN((function(nN) {
+        let eN = uN.outEdges(nN),
+          tN = Number.POSITIVE_INFINITY;
+        eN && (tN = eN.reduce(((NN, nN) => {
+          let eN = VN[nN.w],
+            tN = uN.edge(nN);
+          return Math.min(NN, (void 0 !== eN ? eN : 0) - (void 0 !== tN ? tN : 0))
         }), Number.POSITIVE_INFINITY));
-        let Rt = tt.node(pt);
-        Lt !== Number.POSITIVE_INFINITY && Rt.borderType !== Ut && (At[pt] = Math.max(void 0 !== At[pt] ? At[pt] : 0, Lt))
-      }), (function(tt) {
-        return bt.successors(tt) || []
-      })), Object.keys(Lt).forEach((tt => {
-        var pt;
-        let Lt = ht[tt];
-        void 0 !== Lt && (At[tt] = null != (pt = At[Lt]) ? pt : 0)
-      })), At
+        let ON = NN.node(nN);
+        tN !== Number.POSITIVE_INFINITY && ON.borderType !== KN && (VN[nN] = Math.max(void 0 !== VN[nN] ? VN[nN] : 0, tN))
+      }), (function(NN) {
+        return uN.successors(NN) || []
+      })), Object.keys(tN).forEach((NN => {
+        var nN;
+        let tN = eN[NN];
+        void 0 !== tN && (VN[NN] = null != (nN = VN[tN]) ? nN : 0)
+      })), VN
     }
 
-    function mh(tt, pt) {
-      let ht, Lt = xt(tt),
-        Rt = Object.assign(function(tt, pt) {
-          let ht = {};
-          return pt.length && pt.reduce((function(pt, Lt) {
-            let Rt = 0,
-              At = 0,
-              bt = pt.length,
-              Ut = Lt[Lt.length - 1];
-            return Lt.forEach(((pt, Gt) => {
-              let et = function(tt, pt) {
-                  if (tt.node(pt).dummy) {
-                    let ht = tt.predecessors(pt);
-                    if (ht) return ht.find((pt => tt.node(pt).dummy))
+    function de(NN, nN) {
+      let eN, tN = xN(NN),
+        ON = Object.assign(function(NN, nN) {
+          let eN = {};
+          return nN.length && nN.reduce((function(nN, tN) {
+            let ON = 0,
+              VN = 0,
+              uN = nN.length,
+              KN = tN[tN.length - 1];
+            return tN.forEach(((nN, HN) => {
+              let FN = function(NN, nN) {
+                  if (NN.node(nN).dummy) {
+                    let eN = NN.predecessors(nN);
+                    if (eN) return eN.find((nN => NN.node(nN).dummy))
                   }
-                }(tt, pt),
-                kt = et ? tt.node(et).order : bt;
-              (et || pt === Ut) && (Lt.slice(At, Gt + 1).forEach((pt => {
-                let Lt = tt.predecessors(pt);
-                Lt && Lt.forEach((Lt => {
-                  let At = tt.node(Lt),
-                    bt = At.order;
-                  (bt < Rt || kt < bt) && (!At.dummy || !tt.node(pt).dummy) && Gh(ht, Lt, pt)
+                }(NN, nN),
+                fN = FN ? NN.node(FN).order : uN;
+              (FN || nN === KN) && (tN.slice(VN, HN + 1).forEach((nN => {
+                let tN = NN.predecessors(nN);
+                tN && tN.forEach((tN => {
+                  let VN = NN.node(tN),
+                    uN = VN.order;
+                  (uN < ON || fN < uN) && (!VN.dummy || !NN.node(nN).dummy) && Fe(eN, tN, nN)
                 }))
-              })), At = Gt + 1, Rt = kt)
-            })), Lt
-          })), ht
-        }(tt, Lt), function(tt, pt) {
-          let ht = {};
+              })), VN = HN + 1, ON = fN)
+            })), tN
+          })), eN
+        }(NN, tN), function(NN, nN) {
+          let eN = {};
 
-          function Lt(pt, Lt, Rt, At, bt) {
-            pp(Lt, Rt).forEach((Lt => {
-              let Rt = pt[Lt];
-              if (void 0 !== Rt && tt.node(Rt).dummy) {
-                let pt = tt.predecessors(Rt);
-                pt && pt.forEach((pt => {
-                  if (void 0 === pt) return;
-                  let Lt = tt.node(pt);
-                  Lt.dummy && (Lt.order < At || Lt.order > bt) && Gh(ht, pt, Rt)
+          function tN(nN, tN, ON, VN, uN) {
+            Nn(tN, ON).forEach((tN => {
+              let ON = nN[tN];
+              if (void 0 !== ON && NN.node(ON).dummy) {
+                let nN = NN.predecessors(ON);
+                nN && nN.forEach((nN => {
+                  if (void 0 === nN) return;
+                  let tN = NN.node(nN);
+                  tN.dummy && (tN.order < VN || tN.order > uN) && Fe(eN, nN, ON)
                 }))
               }
             }))
           }
-          return pt.length && pt.reduce((function(pt, ht) {
-            let Rt = -1,
-              At = -1,
-              bt = 0;
-            return ht.forEach(((Ut, Gt) => {
-              if ("border" === tt.node(Ut).dummy) {
-                let pt = tt.predecessors(Ut);
-                if (pt && pt.length) {
-                  let Ut = pt[0];
-                  if (void 0 === Ut) return;
-                  At = tt.node(Ut).order, Lt(ht, bt, Gt, Rt, At), bt = Gt, Rt = At
+          return nN.length && nN.reduce((function(nN, eN) {
+            let ON = -1,
+              VN = -1,
+              uN = 0;
+            return eN.forEach(((KN, HN) => {
+              if ("border" === NN.node(KN).dummy) {
+                let nN = NN.predecessors(KN);
+                if (nN && nN.length) {
+                  let KN = nN[0];
+                  if (void 0 === KN) return;
+                  VN = NN.node(KN).order, tN(eN, uN, HN, ON, VN), uN = HN, ON = VN
                 }
               }
-              Lt(ht, bt, ht.length, At, pt.length)
-            })), ht
-          })), ht
-        }(tt, Lt)),
-        At = {};
-      ["u", "d"].forEach((bt => {
-        ht = "u" === bt ? Lt : Object.values(Lt).reverse(), ["l", "r"].forEach((Lt => {
-          "r" === Lt && (ht = ht.map((tt => Object.values(tt).reverse())));
-          let Ut = function(tt, pt, ht, Lt, Rt) {
-              let At = {},
-                bt = {},
-                Ut = {};
-              return pt.forEach((tt => {
-                tt.forEach(((tt, pt) => {
-                  At[tt] = tt, bt[tt] = tt, Ut[tt] = pt
+              tN(eN, uN, eN.length, VN, nN.length)
+            })), eN
+          })), eN
+        }(NN, tN)),
+        VN = {};
+      ["u", "d"].forEach((uN => {
+        eN = "u" === uN ? tN : Object.values(tN).reverse(), ["l", "r"].forEach((tN => {
+          "r" === tN && (eN = eN.map((NN => Object.values(NN).reverse())));
+          let KN = function(NN, nN, eN, tN, ON) {
+              let VN = {},
+                uN = {},
+                KN = {};
+              return nN.forEach((NN => {
+                NN.forEach(((NN, nN) => {
+                  VN[NN] = NN, uN[NN] = NN, KN[NN] = nN
                 }))
-              })), pt.forEach((pt => {
-                let Gt = -1,
-                  et = -1,
-                  kt = !1,
-                  mt = pt,
-                  Tt = pt.findIndex((pt => (null == Rt ? void 0 : Rt.includes(pt)) || Th(pt, tt, Rt)));
-                Tt > 0 && (mt = [pt[Tt], ...pt.slice(0, Tt), ...pt.slice(Tt + 1)], kt = !0), mt.forEach((pt => {
-                  var mt;
-                  let Tt = Lt(pt);
-                  if (Tt && Tt.length) {
-                    null != Rt && Rt.includes(pt) && (Tt = Tt.filter((pt => Th(pt, tt, Rt))));
-                    let Lt = Tt.sort(((tt, pt) => {
-                        let ht = Ut[tt],
-                          Lt = Ut[pt];
-                        return (void 0 !== ht ? ht : 0) - (void 0 !== Lt ? Lt : 0)
+              })), nN.forEach((nN => {
+                let HN = -1,
+                  FN = -1,
+                  fN = !1,
+                  rN = nN,
+                  dN = nN.findIndex((nN => (null == ON ? void 0 : ON.includes(nN)) || Le(nN, NN, ON)));
+                dN > 0 && (rN = [nN[dN], ...nN.slice(0, dN), ...nN.slice(dN + 1)], fN = !0), rN.forEach((nN => {
+                  var rN;
+                  let dN = tN(nN);
+                  if (dN && dN.length) {
+                    null != ON && ON.includes(nN) && (dN = dN.filter((nN => Le(nN, NN, ON))));
+                    let tN = dN.sort(((NN, nN) => {
+                        let eN = KN[NN],
+                          tN = KN[nN];
+                        return (void 0 !== eN ? eN : 0) - (void 0 !== tN ? tN : 0)
                       })),
-                      Ot = (Lt.length - 1) / 2;
-                    for (let tt = Math.floor(Ot), Rt = Math.ceil(Ot); tt <= Rt; ++tt) {
-                      let Rt = Lt[tt];
-                      if (void 0 === Rt) continue;
-                      let Tt = Ut[Rt];
-                      if (void 0 !== Tt && bt[pt] === pt && Gt < Tt && Ut[Rt] !== et && !eh(ht, pt, Rt)) {
-                        let tt = At[Rt];
-                        void 0 !== tt && (bt[Rt] = pt, bt[pt] = At[pt] = tt, Gt = Tt, kt && (Gt = -1, et = null != (mt = Ut[Rt]) ? mt : -1, kt = !1))
+                      LN = (tN.length - 1) / 2;
+                    for (let NN = Math.floor(LN), ON = Math.ceil(LN); NN <= ON; ++NN) {
+                      let ON = tN[NN];
+                      if (void 0 === ON) continue;
+                      let dN = KN[ON];
+                      if (void 0 !== dN && uN[nN] === nN && HN < dN && KN[ON] !== FN && !fe(eN, nN, ON)) {
+                        let NN = VN[ON];
+                        void 0 !== NN && (uN[ON] = nN, uN[nN] = VN[nN] = NN, HN = dN, fN && (HN = -1, FN = null != (rN = KN[ON]) ? rN : -1, fN = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: At,
-                align: bt
+                root: VN,
+                align: uN
               }
-            }(tt, ht, Rt, (pt => ("u" === bt ? tt.predecessors(pt) : tt.successors(pt)) || []), pt),
-            Gt = kh(tt, ht, Ut.root, Ut.align, "r" === Lt);
-          "r" === Lt && (Gt = Lp(Gt, (tt => -tt))), At[bt + Lt] = Gt
+            }(NN, eN, ON, (nN => ("u" === uN ? NN.predecessors(nN) : NN.successors(nN)) || []), nN),
+            HN = re(NN, eN, KN.root, KN.align, "r" === tN);
+          "r" === tN && (HN = en(HN, (NN => -NN))), VN[uN + tN] = HN
         }))
       }));
-      let bt = function(tt, pt) {
-        return Object.values(pt).reduce(((pt, ht) => {
-          let Lt = Number.NEGATIVE_INFINITY,
-            Rt = Number.POSITIVE_INFINITY;
-          Object.entries(ht).forEach((pt => {
-            let [ht, At] = pt, bt = function(tt, pt) {
-              return tt.node(pt).width
-            }(tt, ht) / 2;
-            Lt = Math.max(At + bt, Lt), Rt = Math.min(At - bt, Rt)
+      let uN = function(NN, nN) {
+        return Object.values(nN).reduce(((nN, eN) => {
+          let tN = Number.NEGATIVE_INFINITY,
+            ON = Number.POSITIVE_INFINITY;
+          Object.entries(eN).forEach((nN => {
+            let [eN, VN] = nN, uN = function(NN, nN) {
+              return NN.node(nN).width
+            }(NN, eN) / 2;
+            tN = Math.max(VN + uN, tN), ON = Math.min(VN - uN, ON)
           }));
-          let At = Lt - Rt;
-          return At < pt[0] && (pt = [At, ht]), pt
+          let VN = tN - ON;
+          return VN < nN[0] && (nN = [VN, eN]), nN
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(tt, At);
-      return function(tt, pt) {
-          let ht = Object.values(pt),
-            Lt = ct(Math.min, ht),
-            Rt = ct(Math.max, ht);
-          ["u", "d"].forEach((ht => {
-            ["l", "r"].forEach((At => {
-              let bt = ht + At,
-                Ut = tt[bt];
-              if (!Ut || Ut === pt) return;
-              let Gt = Object.values(Ut),
-                et = Lt - ct(Math.min, Gt);
-              "l" !== At && (et = Rt - ct(Math.max, Gt)), et && (tt[bt] = Lp(Ut, (tt => tt + et)))
+      }(NN, VN);
+      return function(NN, nN) {
+          let eN = Object.values(nN),
+            tN = EN(Math.min, eN),
+            ON = EN(Math.max, eN);
+          ["u", "d"].forEach((eN => {
+            ["l", "r"].forEach((VN => {
+              let uN = eN + VN,
+                KN = NN[uN];
+              if (!KN || KN === nN) return;
+              let HN = Object.values(KN),
+                FN = tN - EN(Math.min, HN);
+              "l" !== VN && (FN = ON - EN(Math.max, HN)), FN && (NN[uN] = en(KN, (NN => NN + FN)))
             }))
           }))
-        }(At, bt),
-        function(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            ht = tt.ul;
-          return ht ? Lp(ht, ((ht, Lt) => {
-            var Rt, At;
-            if (pt) {
-              let ht = pt.toLowerCase(),
-                Rt = tt[ht];
-              if (Rt && void 0 !== Rt[Lt]) return Rt[Lt]
+        }(VN, uN),
+        function(NN) {
+          let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            eN = NN.ul;
+          return eN ? en(eN, ((eN, tN) => {
+            var ON, VN;
+            if (nN) {
+              let eN = nN.toLowerCase(),
+                ON = NN[eN];
+              if (ON && void 0 !== ON[tN]) return ON[tN]
             }
-            let bt = Object.values(tt).map((tt => {
-              let pt = tt[Lt];
-              return void 0 !== pt ? pt : 0
-            })).sort(((tt, pt) => tt - pt));
-            return ((null != (Rt = bt[1]) ? Rt : 0) + (null != (At = bt[2]) ? At : 0)) / 2
+            let uN = Object.values(NN).map((NN => {
+              let nN = NN[tN];
+              return void 0 !== nN ? nN : 0
+            })).sort(((NN, nN) => NN - nN));
+            return ((null != (ON = uN[1]) ? ON : 0) + (null != (VN = uN[2]) ? VN : 0)) / 2
           })) : {}
-        }(At, tt.graph().align)
+        }(VN, NN.graph().align)
     }
 
-    function Th(tt, pt, ht) {
-      var Lt;
-      if (!ht) return !1;
-      let Rt = null == (Lt = pt.node(tt)) ? void 0 : Lt.edgeObj;
-      if (!Rt || pt.node(tt).edgeLabel.reversed) return !1;
-      let At = ht.indexOf(null == Rt ? void 0 : Rt.v),
-        bt = ht.indexOf(null == Rt ? void 0 : Rt.w);
-      return -1 !== At && -1 !== bt && At === (bt + 1) % ht.length || At === (bt - 1) % ht.length
+    function Le(NN, nN, eN) {
+      var tN;
+      if (!eN) return !1;
+      let ON = null == (tN = nN.node(NN)) ? void 0 : tN.edgeObj;
+      if (!ON || nN.node(NN).edgeLabel.reversed) return !1;
+      let VN = eN.indexOf(null == ON ? void 0 : ON.v),
+        uN = eN.indexOf(null == ON ? void 0 : ON.w);
+      return -1 !== VN && -1 !== uN && VN === (uN + 1) % eN.length || VN === (uN - 1) % eN.length
     }
 
-    function Oh(tt, pt) {
-      (function(tt) {
-        let pt = xt(tt),
-          ht = tt.graph(),
-          Lt = ht.ranksep,
-          Rt = ht.rankalign,
-          At = 0;
-        pt.forEach((pt => {
-          let ht = pt.reduce(((pt, ht) => {
-            var Lt;
-            let Rt = null != (Lt = tt.node(ht).height) ? Lt : 0;
-            return pt > Rt ? pt : Rt
+    function Be(NN, nN) {
+      (function(NN) {
+        let nN = xN(NN),
+          eN = NN.graph(),
+          tN = eN.ranksep,
+          ON = eN.rankalign,
+          VN = 0;
+        nN.forEach((nN => {
+          let eN = nN.reduce(((nN, eN) => {
+            var tN;
+            let ON = null != (tN = NN.node(eN).height) ? tN : 0;
+            return nN > ON ? nN : ON
           }), 0);
-          pt.forEach((pt => {
-            let Lt = tt.node(pt);
-            Lt.y = "top" === Rt ? At + Lt.height / 2 : "bottom" === Rt ? At + ht - Lt.height / 2 : At + ht / 2
-          })), At += ht + Lt
+          nN.forEach((nN => {
+            let tN = NN.node(nN);
+            tN.y = "top" === ON ? VN + tN.height / 2 : "bottom" === ON ? VN + eN - tN.height / 2 : VN + eN / 2
+          })), VN += eN + tN
         }))
-      })(tt = Nt(tt)), Object.entries(mh(tt, pt)).forEach((pt => {
-        let [ht, Lt] = pt;
-        return tt.node(ht).x = Lt
+      })(NN = QN(NN)), Object.entries(de(NN, nN)).forEach((nN => {
+        let [eN, tN] = nN;
+        return NN.node(eN).x = tN
       }))
     }
-    var rh = new WeakMap;
+    var je = new WeakMap;
 
-    function fh(tt) {
-      return ih(tt, St, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), tt
+    function Te(NN) {
+      return Re(NN, zN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), NN
     }
 
-    function Kh(tt, pt, ht) {
-      let Lt = pt;
-      for (; void 0 !== Lt;) {
-        let pt = tt.parent(Lt);
-        if (pt === ht) return Lt;
-        Lt = pt
+    function he(NN, nN, eN) {
+      let tN = nN;
+      for (; void 0 !== tN;) {
+        let nN = NN.parent(tN);
+        if (nN === eN) return tN;
+        tN = nN
       }
     }
 
-    function ih(tt, pt, ht) {
-      var Lt;
-      let Rt = tt.nodes().filter((pt => tt.children(pt).length)),
-        At = {};
-      Rt.forEach((Lt => {
-        let Rt = tt.node(Lt);
-        if (Rt && Rt.rankdir) {
-          let bt = new Zt({
+    function Re(NN, nN, eN) {
+      var tN;
+      let ON = NN.nodes().filter((nN => NN.children(nN).length)),
+        VN = {};
+      ON.forEach((tN => {
+        let ON = NN.node(tN);
+        if (ON && ON.rankdir) {
+          let uN = new kN({
             multigraph: !0,
             compound: !0
           });
-          bt.setGraph({
-            rankdir: Rt.rankdir
+          uN.setGraph({
+            rankdir: ON.rankdir
           });
-          let Ut = tt.children(Lt);
-          Ut.forEach((pt => {
-            let ht = {
-              ...tt.node(pt)
+          let KN = NN.children(tN);
+          KN.forEach((nN => {
+            let eN = {
+              ...NN.node(nN)
             };
-            bt.setNode(pt, ht);
-            let Rt = tt.parent(pt);
-            Rt && Rt !== Lt && Ut.includes(Rt) && bt.setParent(pt, Rt)
+            uN.setNode(nN, eN);
+            let ON = NN.parent(nN);
+            ON && ON !== tN && KN.includes(ON) && uN.setParent(nN, ON)
           }));
-          let Gt = new Set;
-          tt.edges().forEach((pt => {
-            let ht = Kh(tt, pt.v, Lt),
-              Rt = Kh(tt, pt.w, Lt);
-            if (ht && Rt && ht !== Rt) {
-              let Lt = `${ht}\0${Rt}`;
-              Gt.has(Lt) || (Gt.add(Lt), bt.setEdge(ht, Rt, {
-                ...tt.edge(pt)
+          let HN = new Set;
+          NN.edges().forEach((nN => {
+            let eN = he(NN, nN.v, tN),
+              ON = he(NN, nN.w, tN);
+            if (eN && ON && eN !== ON) {
+              let tN = `${eN}\0${ON}`;
+              HN.has(tN) || (HN.add(tN), uN.setEdge(eN, ON, {
+                ...NN.edge(nN)
               }))
             }
-          })), ih(bt, pt, ht);
-          let et = lh(bt);
-          qh(et, pt, ht, null), oh(bt, et);
-          let kt = 1 / 0,
-            mt = 1 / 0,
-            Tt = -1 / 0,
-            Ot = -1 / 0;
-          bt.nodes().forEach((tt => {
-            if (tt === Lt) return;
-            let pt = bt.node(tt);
-            pt && "number" == typeof pt.x && "number" == typeof pt.y && "number" == typeof pt.width && "number" == typeof pt.height && (kt = Math.min(kt, pt.x - pt.width / 2), Tt = Math.max(Tt, pt.x + pt.width / 2), mt = Math.min(mt, pt.y - pt.height / 2), Ot = Math.max(Ot, pt.y + pt.height / 2))
-          })), (!isFinite(kt) || !isFinite(mt) || !isFinite(Tt) || !isFinite(Ot)) && (kt = mt = 0, Tt = Ot = 0);
-          let rt = Tt - kt,
-            ft = Ot - mt;
-          At[Lt] = {
-            minX: kt,
-            Kp: mt,
-            maxX: Tt,
-            qp: Ot,
-            width: rt,
-            height: ft,
-            offsetX: kt,
-            offsetY: mt
-          }, Rt._dagreClusterSubgraph = bt
+          })), Re(uN, nN, eN);
+          let FN = ce(uN);
+          Xe(FN, nN, eN, null), Ye(uN, FN);
+          let fN = 1 / 0,
+            rN = 1 / 0,
+            dN = -1 / 0,
+            LN = -1 / 0;
+          uN.nodes().forEach((NN => {
+            if (NN === tN) return;
+            let nN = uN.node(NN);
+            nN && "number" == typeof nN.x && "number" == typeof nN.y && "number" == typeof nN.width && "number" == typeof nN.height && (fN = Math.min(fN, nN.x - nN.width / 2), dN = Math.max(dN, nN.x + nN.width / 2), rN = Math.min(rN, nN.y - nN.height / 2), LN = Math.max(LN, nN.y + nN.height / 2))
+          })), (!isFinite(fN) || !isFinite(rN) || !isFinite(dN) || !isFinite(LN)) && (fN = rN = 0, dN = LN = 0);
+          let BN = dN - fN,
+            jN = LN - rN;
+          VN[tN] = {
+            minX: fN,
+            Ln: rN,
+            maxX: dN,
+            Bn: LN,
+            width: BN,
+            height: jN,
+            offsetX: fN,
+            offsetY: rN
+          }, ON._dagreClusterSubgraph = uN
         }
       }));
-      let bt = [],
-        Ut = new Map;
-      Rt.forEach((pt => {
-        let ht = tt.node(pt);
-        ht && ht.rankdir && At[pt] && Ut.set(pt, (tt.children(pt) || []).filter((tt => tt !== pt)))
+      let uN = [],
+        KN = new Map;
+      ON.forEach((nN => {
+        let eN = NN.node(nN);
+        eN && eN.rankdir && VN[nN] && KN.set(nN, (NN.children(nN) || []).filter((NN => NN !== nN)))
       }));
-      let Gt = new Set([...Ut.values()].flat()),
-        et = new Map;
-      Ut.forEach(((pt, ht) => {
-        Gt.has(ht) || et.set(ht, (pt => {
-          let ht = [],
-            Lt = (tt.children(pt) || []).filter((tt => tt !== pt));
-          for (; Lt.length > 0;) {
-            let pt = Lt.shift();
-            ht.push(pt), (tt.children(pt) || []).filter((tt => tt !== pt)).forEach((tt => Lt.push(tt)))
+      let HN = new Set([...KN.values()].flat()),
+        FN = new Map;
+      KN.forEach(((nN, eN) => {
+        HN.has(eN) || FN.set(eN, (nN => {
+          let eN = [],
+            tN = (NN.children(nN) || []).filter((NN => NN !== nN));
+          for (; tN.length > 0;) {
+            let nN = tN.shift();
+            eN.push(nN), (NN.children(nN) || []).filter((NN => NN !== nN)).forEach((NN => tN.push(NN)))
           }
-          return ht
-        })(ht))
+          return eN
+        })(eN))
       }));
-      let kt = new Set([...et.values()].flat()),
-        mt = tt => {
-          for (let [pt, ht] of et)
-            if (ht.includes(tt)) return pt;
-          return tt
+      let fN = new Set([...FN.values()].flat()),
+        rN = NN => {
+          for (let [nN, eN] of FN)
+            if (eN.includes(NN)) return nN;
+          return NN
         },
-        Tt = [];
-      tt.edges().forEach((pt => {
-        (kt.has(pt.v) || kt.has(pt.w)) && Tt.push({
-          edge: pt,
-          label: tt.edge(pt)
+        dN = [];
+      NN.edges().forEach((nN => {
+        (fN.has(nN.v) || fN.has(nN.w)) && dN.push({
+          edge: nN,
+          label: NN.edge(nN)
         })
       }));
-      let Ot = new Map;
-      kt.forEach((pt => {
-        let ht = tt.parent(pt);
-        Ot.set(pt, "string" == typeof ht ? ht : void 0)
-      })), et.forEach(((pt, ht) => {
-        let Lt = tt.node(ht),
-          Rt = [];
-        pt.forEach((pt => {
-          let ht = tt.node(pt);
-          ht && (Rt.push({
-            id: pt,
-            node: ht,
-            parent: Ot.get(pt)
-          }), tt.removeNode(pt))
+      let LN = new Map;
+      fN.forEach((nN => {
+        let eN = NN.parent(nN);
+        LN.set(nN, "string" == typeof eN ? eN : void 0)
+      })), FN.forEach(((nN, eN) => {
+        let tN = NN.node(eN),
+          ON = [];
+        nN.forEach((nN => {
+          let eN = NN.node(nN);
+          eN && (ON.push({
+            id: nN,
+            node: eN,
+            parent: LN.get(nN)
+          }), NN.removeNode(nN))
         }));
-        let Ut = Tt.filter((tt => {
+        let KN = dN.filter((NN => {
             let {
-              edge: ht
-            } = tt;
-            return pt.includes(ht.v) || pt.includes(ht.w)
+              edge: eN
+            } = NN;
+            return nN.includes(eN.v) || nN.includes(eN.w)
           })),
-          Gt = At[ht];
-        Lt && (bt.push({
-          clusterId: ht,
-          subgraph: Lt._dagreClusterSubgraph,
-          bounds: Gt,
-          children: pt,
-          removedNodes: Rt,
-          removedEdges: Ut
-        }), Lt.width = Gt.width, Lt.height = Gt.height)
+          HN = VN[eN];
+        tN && (uN.push({
+          clusterId: eN,
+          subgraph: tN._dagreClusterSubgraph,
+          bounds: HN,
+          children: nN,
+          removedNodes: ON,
+          removedEdges: KN
+        }), tN.width = HN.width, tN.height = HN.height)
       }));
-      let rt = new Set;
-      Tt.forEach((pt => {
+      let BN = new Set;
+      dN.forEach((nN => {
         let {
-          edge: ht,
-          label: Lt
-        } = pt, Rt = mt(ht.v), At = mt(ht.w);
-        if (Rt !== At && tt.hasNode(Rt) && tt.hasNode(At)) {
-          let pt = `${Rt}\0${At}`;
-          rt.has(pt) || (rt.add(pt), tt.setEdge(Rt, At, {
-            ...Lt,
+          edge: eN,
+          label: tN
+        } = nN, ON = rN(eN.v), VN = rN(eN.w);
+        if (ON !== VN && NN.hasNode(ON) && NN.hasNode(VN)) {
+          let nN = `${ON}\0${VN}`;
+          BN.has(nN) || (BN.add(nN), NN.setEdge(ON, VN, {
+            ...tN,
             width: 0,
             height: 0
           }))
         }
       }));
-      let ft = lh(tt),
-        Kt = qh(ft, pt, ht, null != (Lt = rh.get(tt)) ? Lt : null);
-      rh.set(tt, Kt), oh(tt, ft), rt.forEach((pt => {
-        let ht = pt.indexOf("\0"),
-          Lt = pt.slice(0, ht),
-          Rt = pt.slice(ht + 1);
-        tt.hasEdge(Lt, Rt) && tt.removeEdge(Lt, Rt)
-      })), bt.forEach((pt => {
+      let jN = ce(NN),
+        TN = Xe(jN, nN, eN, null != (tN = je.get(NN)) ? tN : null);
+      je.set(NN, TN), Ye(NN, jN), BN.forEach((nN => {
+        let eN = nN.indexOf("\0"),
+          tN = nN.slice(0, eN),
+          ON = nN.slice(eN + 1);
+        NN.hasEdge(tN, ON) && NN.removeEdge(tN, ON)
+      })), uN.forEach((nN => {
         let {
-          clusterId: ht,
-          subgraph: Lt,
-          bounds: Rt,
-          removedNodes: At,
-          removedEdges: bt
-        } = pt;
-        var Ut, Gt;
-        let et = tt.node(ht),
-          kt = null != (Ut = null == et ? void 0 : et.x) ? Ut : 0,
-          mt = null != (Gt = null == et ? void 0 : et.y) ? Gt : 0,
-          Tt = (Rt.minX + Rt.maxX) / 2,
-          Ot = (Rt.Kp + Rt.qp) / 2;
-        At.forEach((pt => {
+          clusterId: eN,
+          subgraph: tN,
+          bounds: ON,
+          removedNodes: VN,
+          removedEdges: uN
+        } = nN;
+        var KN, HN;
+        let FN = NN.node(eN),
+          fN = null != (KN = null == FN ? void 0 : FN.x) ? KN : 0,
+          rN = null != (HN = null == FN ? void 0 : FN.y) ? HN : 0,
+          dN = (ON.minX + ON.maxX) / 2,
+          LN = (ON.Ln + ON.Bn) / 2;
+        VN.forEach((nN => {
           let {
-            id: ht,
-            node: Lt,
-            parent: Rt
-          } = pt;
-          tt.setNode(ht, Lt), void 0 !== Rt && tt.setParent(ht, Rt)
-        })), bt.forEach((pt => {
+            id: eN,
+            node: tN,
+            parent: ON
+          } = nN;
+          NN.setNode(eN, tN), void 0 !== ON && NN.setParent(eN, ON)
+        })), uN.forEach((nN => {
           let {
-            edge: ht,
-            label: Lt
-          } = pt;
-          tt.setEdge(ht, Lt)
-        })), Lt.nodes().forEach((pt => {
-          if (pt === ht) return;
-          let Rt = Lt.node(pt),
-            At = tt.node(pt);
-          At && Rt && "number" == typeof Rt.x && "number" == typeof Rt.y && (At.x = kt + (Rt.x - Tt), At.y = mt + (Rt.y - Ot))
-        })), delete et._dagreClusterSubgraph
-      })), Rt.forEach((pt => {
-        var ht, Lt;
-        let Rt = tt.node(pt),
-          bt = At[pt];
-        if (Rt && Rt.rankdir && Rt._dagreClusterSubgraph && bt) {
-          let At = Rt._dagreClusterSubgraph,
-            Ut = null != (ht = Rt.x) ? ht : 0,
-            Gt = null != (Lt = Rt.y) ? Lt : 0,
-            et = (bt.minX + bt.maxX) / 2,
-            kt = (bt.Kp + bt.qp) / 2;
-          At.nodes().forEach((ht => {
-            if (ht === pt) return;
-            let Lt = At.node(ht),
-              Rt = tt.node(ht);
-            if (Rt && Lt && "number" == typeof Lt.x && "number" == typeof Lt.y) {
-              let tt = Lt.x - et,
-                pt = Lt.y - kt;
-              Rt.x = Ut + tt, Rt.y = Gt + pt
+            edge: eN,
+            label: tN
+          } = nN;
+          NN.setEdge(eN, tN)
+        })), tN.nodes().forEach((nN => {
+          if (nN === eN) return;
+          let ON = tN.node(nN),
+            VN = NN.node(nN);
+          VN && ON && "number" == typeof ON.x && "number" == typeof ON.y && (VN.x = fN + (ON.x - dN), VN.y = rN + (ON.y - LN))
+        })), delete FN._dagreClusterSubgraph
+      })), ON.forEach((nN => {
+        var eN, tN;
+        let ON = NN.node(nN),
+          uN = VN[nN];
+        if (ON && ON.rankdir && ON._dagreClusterSubgraph && uN) {
+          let VN = ON._dagreClusterSubgraph,
+            KN = null != (eN = ON.x) ? eN : 0,
+            HN = null != (tN = ON.y) ? tN : 0,
+            FN = (uN.minX + uN.maxX) / 2,
+            fN = (uN.Ln + uN.Bn) / 2;
+          VN.nodes().forEach((eN => {
+            if (eN === nN) return;
+            let tN = VN.node(eN),
+              ON = NN.node(eN);
+            if (ON && tN && "number" == typeof tN.x && "number" == typeof tN.y) {
+              let NN = tN.x - FN,
+                nN = tN.y - fN;
+              ON.x = KN + NN, ON.y = HN + nN
             }
-          })), delete Rt._dagreClusterSubgraph
+          })), delete ON._dagreClusterSubgraph
         }
       }))
     }
 
-    function qh(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var Rt, At;
-      let bt = !1 !== (null == ht ? void 0 : ht.useDynamic),
-        Ut = bt && null != (Rt = null == Lt ? void 0 : Lt.graph) ? Rt : null,
-        Gt = bt && null != (At = null == Lt ? void 0 : Lt.rawNodes) ? At : null;
-      pt("    makeSpaceForEdgeLabels", (() => function(tt) {
-        let pt = tt.graph();
-        pt.ranksep /= 2, tt.edges().forEach((ht => {
-          var Lt;
-          let Rt = tt.edge(ht);
-          Rt.minlen *= 2, "c" !== (null != (Lt = Rt.labelpos) ? Lt : "r").toLowerCase() && ("TB" === pt.rankdir || "BT" === pt.rankdir ? Rt.width += Rt.labeloffset : Rt.height += Rt.labeloffset)
+    function Xe(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var ON, VN;
+      let uN = !1 !== (null == eN ? void 0 : eN.useDynamic),
+        KN = uN && null != (ON = null == tN ? void 0 : tN.graph) ? ON : null,
+        HN = uN && null != (VN = null == tN ? void 0 : tN.rawNodes) ? VN : null;
+      nN("    makeSpaceForEdgeLabels", (() => function(NN) {
+        let nN = NN.graph();
+        nN.ranksep /= 2, NN.edges().forEach((eN => {
+          var tN;
+          let ON = NN.edge(eN);
+          ON.minlen *= 2, "c" !== (null != (tN = ON.labelpos) ? tN : "r").toLowerCase() && ("TB" === nN.rankdir || "BT" === nN.rankdir ? ON.width += ON.labeloffset : ON.height += ON.labeloffset)
         }))
-      }(tt))), pt("    removeSelfEdges", (() => function(tt) {
-        tt.edges().forEach((pt => {
-          if (pt.v === pt.w) {
-            let ht = tt.node(pt.v);
-            ht.selfEdges || (ht.selfEdges = []), ht.selfEdges.push({
-              e: pt,
-              label: tt.edge(pt)
-            }), tt.removeEdge(pt)
+      }(NN))), nN("    removeSelfEdges", (() => function(NN) {
+        NN.edges().forEach((nN => {
+          if (nN.v === nN.w) {
+            let eN = NN.node(nN.v);
+            eN.selfEdges || (eN.selfEdges = []), eN.selfEdges.push({
+              e: nN,
+              label: NN.edge(nN)
+            }), NN.removeEdge(nN)
           }
         }))
-      }(tt))), pt("    acyclic", (() => rp(tt, Ut))), pt("    nestingGraph.run", (() => Zp(tt))), pt("    rank", (() => gp(Nt(tt)))), pt("    injectEdgeLabelProxies", (() => function(tt) {
-        tt.edges().forEach((pt => {
-          let ht = tt.edge(pt);
-          if (ht.width && ht.height) {
-            let ht = tt.node(pt.v),
-              Lt = {
-                rank: (tt.node(pt.w).rank - ht.rank) / 2 + ht.rank,
-                e: pt
+      }(NN))), nN("    acyclic", (() => Ln(NN, KN))), nN("    nestingGraph.run", (() => kn(NN))), nN("    rank", (() => pn(QN(NN)))), nN("    injectEdgeLabelProxies", (() => function(NN) {
+        NN.edges().forEach((nN => {
+          let eN = NN.edge(nN);
+          if (eN.width && eN.height) {
+            let eN = NN.node(nN.v),
+              tN = {
+                rank: (NN.node(nN.w).rank - eN.rank) / 2 + eN.rank,
+                e: nN
               };
-            yt(tt, "edge-proxy", Lt, "_ep")
+            UN(NN, "edge-proxy", tN, "_ep")
           }
         }))
-      }(tt))), pt("    removeEmptyRanks", (() => function(tt) {
-        let pt = tt.nodes().map((pt => tt.node(pt).rank)).filter((tt => void 0 !== tt)),
-          ht = ct(Math.min, pt),
-          Lt = [];
-        tt.nodes().forEach((pt => {
-          let Rt = tt.node(pt).rank - ht;
-          Lt[Rt] || (Lt[Rt] = []), Lt[Rt].push(pt)
+      }(NN))), nN("    removeEmptyRanks", (() => function(NN) {
+        let nN = NN.nodes().map((nN => NN.node(nN).rank)).filter((NN => void 0 !== NN)),
+          eN = EN(Math.min, nN),
+          tN = [];
+        NN.nodes().forEach((nN => {
+          let ON = NN.node(nN).rank - eN;
+          tN[ON] || (tN[ON] = []), tN[ON].push(nN)
         }));
-        let Rt = 0,
-          At = tt.graph().nodeRankFactor;
-        Array.from(Lt).forEach(((pt, ht) => {
-          void 0 === pt && ht % At !== 0 ? --Rt : void 0 !== pt && Rt && pt.forEach((pt => tt.node(pt).rank += Rt))
+        let ON = 0,
+          VN = NN.graph().nodeRankFactor;
+        Array.from(tN).forEach(((nN, eN) => {
+          void 0 === nN && eN % VN !== 0 ? --ON : void 0 !== nN && ON && nN.forEach((nN => NN.node(nN).rank += ON))
         }))
-      }(tt))), pt("    nestingGraph.cleanup", (() => function(tt) {
-        let pt = tt.graph();
-        tt.removeNode(pt.nestingRoot), delete pt.nestingRoot, tt.edges().forEach((pt => {
-          tt.edge(pt).nestingEdge && tt.removeEdge(pt)
+      }(NN))), nN("    nestingGraph.cleanup", (() => function(NN) {
+        let nN = NN.graph();
+        NN.removeNode(nN.nestingRoot), delete nN.nestingRoot, NN.edges().forEach((nN => {
+          NN.edge(nN).nestingEdge && NN.removeEdge(nN)
         }))
-      }(tt))), pt("    normalizeRanks", (() => function(tt) {
-        let pt = tt.nodes().map((pt => {
-            let ht = tt.node(pt).rank;
-            return void 0 === ht ? Number.MAX_VALUE : ht
+      }(NN))), nN("    normalizeRanks", (() => function(NN) {
+        let nN = NN.nodes().map((nN => {
+            let eN = NN.node(nN).rank;
+            return void 0 === eN ? Number.MAX_VALUE : eN
           })),
-          ht = ct(Math.min, pt);
-        tt.nodes().forEach((pt => {
-          let Lt = tt.node(pt);
-          Object.hasOwn(Lt, "rank") && (Lt.rank -= ht)
+          eN = EN(Math.min, nN);
+        NN.nodes().forEach((nN => {
+          let tN = NN.node(nN);
+          Object.hasOwn(tN, "rank") && (tN.rank -= eN)
         }))
-      }(tt))), pt("    assignRankMinMax", (() => function(tt) {
-        let pt = 0;
-        tt.nodes().forEach((ht => {
-          let Lt = tt.node(ht);
-          Lt.borderTop && (Lt.minRank = tt.node(Lt.borderTop).rank, Lt.maxRank = tt.node(Lt.borderBottom).rank, pt = Math.max(pt, Lt.maxRank))
-        })), tt.graph().maxRank = pt
-      }(tt))), pt("    removeEdgeLabelProxies", (() => function(tt) {
-        tt.nodes().forEach((pt => {
-          let ht = tt.node(pt);
-          if ("edge-proxy" === ht.dummy) {
-            let Lt = ht;
-            tt.edge(Lt.e).labelRank = ht.rank, tt.removeNode(pt)
+      }(NN))), nN("    assignRankMinMax", (() => function(NN) {
+        let nN = 0;
+        NN.nodes().forEach((eN => {
+          let tN = NN.node(eN);
+          tN.borderTop && (tN.minRank = NN.node(tN.borderTop).rank, tN.maxRank = NN.node(tN.borderBottom).rank, nN = Math.max(nN, tN.maxRank))
+        })), NN.graph().maxRank = nN
+      }(NN))), nN("    removeEdgeLabelProxies", (() => function(NN) {
+        NN.nodes().forEach((nN => {
+          let eN = NN.node(nN);
+          if ("edge-proxy" === eN.dummy) {
+            let tN = eN;
+            NN.edge(tN.e).labelRank = eN.rank, NN.removeNode(nN)
           }
         }))
-      }(tt))), pt("    normalize.run", (() => fp(tt))), pt("    parentDummyChains", (() => vp(tt))), pt("    addBorderSegments", (() => Np(tt))), pt("    order", (() => Rh(tt, ht, Gt))), pt("    insertSelfEdges", (() => function(tt) {
-        xt(tt).forEach((pt => {
-          let ht = 0;
-          pt.forEach(((pt, Lt) => {
-            let Rt = tt.node(pt);
-            "number" != typeof Rt.rank && (Rt.rank = 0), Rt.order = Lt + ht, (Rt.selfEdges || []).forEach((pt => {
-              yt(tt, "selfedge", {
-                width: pt.label.width,
-                height: pt.label.height,
-                rank: Rt.rank,
-                order: Lt + ++ht,
-                e: pt.e,
-                edgeLabel: pt.label
-              }, "_se"), (!Array.isArray(pt.label.points) || 7 !== pt.label.points.length) && (pt.label.points = [{
+      }(NN))), nN("    normalize.run", (() => Bn(NN))), nN("    parentDummyChains", (() => Sn(NN))), nN("    addBorderSegments", (() => Qn(NN))), nN("    order", (() => Ve(NN, eN, HN))), nN("    insertSelfEdges", (() => function(NN) {
+        xN(NN).forEach((nN => {
+          let eN = 0;
+          nN.forEach(((nN, tN) => {
+            let ON = NN.node(nN);
+            "number" != typeof ON.rank && (ON.rank = 0), ON.order = tN + eN, (ON.selfEdges || []).forEach((nN => {
+              UN(NN, "selfedge", {
+                width: nN.label.width,
+                height: nN.label.height,
+                rank: ON.rank,
+                order: tN + ++eN,
+                e: nN.e,
+                edgeLabel: nN.label
+              }, "_se"), (!Array.isArray(nN.label.points) || 7 !== nN.label.points.length) && (nN.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2328,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete Rt.selfEdges
+            })), delete ON.selfEdges
           }))
         }))
-      }(tt))), pt("    adjustCoordinateSystem", (() => function(tt) {
-        var pt;
-        let ht = null == (pt = tt.graph().rankdir) ? void 0 : pt.toLowerCase();
-        ("lr" === ht || "rl" === ht) && Hp(tt)
-      }(tt))), pt("    position", (() => Oh(tt, ht.corePath))), pt("    positionSelfEdges", (() => function(tt) {
-        tt.nodes().forEach((pt => {
-          let ht = tt.node(pt),
-            Lt = tt => "number" == typeof tt && isFinite(tt);
-          if ("selfedge" === ht.dummy) {
-            let Rt = ht,
-              At = tt.node(Rt.e.v),
-              bt = Lt(null == At ? void 0 : At.x) ? At.x : 0,
-              Ut = Lt(null == At ? void 0 : At.y) ? At.y : 0,
-              Gt = Lt(null == At ? void 0 : At.width) ? At.width : 0,
-              et = Lt(null == At ? void 0 : At.height) ? At.height : 0,
-              kt = Lt(ht.x) ? ht.x : bt,
-              mt = Lt(ht.y) ? ht.y : Ut,
-              Tt = Gt / 2,
-              Ot = et / 2;
-            Rt.edgeLabel.points = [{
-              x: kt + Tt,
-              y: mt - Ot
+      }(NN))), nN("    adjustCoordinateSystem", (() => function(NN) {
+        var nN;
+        let eN = null == (nN = NN.graph().rankdir) ? void 0 : nN.toLowerCase();
+        ("lr" === eN || "rl" === eN) && Pn(NN)
+      }(NN))), nN("    position", (() => Be(NN, eN.corePath))), nN("    positionSelfEdges", (() => function(NN) {
+        NN.nodes().forEach((nN => {
+          let eN = NN.node(nN),
+            tN = NN => "number" == typeof NN && isFinite(NN);
+          if ("selfedge" === eN.dummy) {
+            let ON = eN,
+              VN = NN.node(ON.e.v),
+              uN = tN(null == VN ? void 0 : VN.x) ? VN.x : 0,
+              KN = tN(null == VN ? void 0 : VN.y) ? VN.y : 0,
+              HN = tN(null == VN ? void 0 : VN.width) ? VN.width : 0,
+              FN = tN(null == VN ? void 0 : VN.height) ? VN.height : 0,
+              fN = tN(eN.x) ? eN.x : uN,
+              rN = tN(eN.y) ? eN.y : KN,
+              dN = HN / 2,
+              LN = FN / 2;
+            ON.edgeLabel.points = [{
+              x: fN + dN,
+              y: rN - LN
             }, {
-              x: kt + Tt,
-              y: mt - Ot
+              x: fN + dN,
+              y: rN - LN
             }, {
-              x: kt,
-              y: mt
+              x: fN,
+              y: rN
             }, {
-              x: kt - Tt,
-              y: mt + Ot
+              x: fN - dN,
+              y: rN + LN
             }, {
-              x: kt - Tt,
-              y: mt + Ot
+              x: fN - dN,
+              y: rN + LN
             }, {
-              x: kt,
-              y: mt
+              x: fN,
+              y: rN
             }, {
-              x: kt,
-              y: mt
-            }], Rt.edgeLabel.x = kt, Rt.edgeLabel.y = mt, tt.setEdge(Rt.e, Rt.edgeLabel), tt.removeNode(pt)
-          } else ht && Array.isArray(ht.selfEdges) && ht.selfEdges.forEach((tt => {
-            if (!Array.isArray(tt.label.points) || 7 !== tt.label.points.length) {
-              let pt = Lt(ht.x) ? ht.x : 0,
-                Rt = Lt(ht.y) ? ht.y : 0,
-                At = (Lt(ht.width) ? ht.width : 0) / 2,
-                bt = (Lt(ht.height) ? ht.height : 0) / 2;
-              tt.label.points = [{
-                x: pt + At,
-                y: Rt - bt
+              x: fN,
+              y: rN
+            }], ON.edgeLabel.x = fN, ON.edgeLabel.y = rN, NN.setEdge(ON.e, ON.edgeLabel), NN.removeNode(nN)
+          } else eN && Array.isArray(eN.selfEdges) && eN.selfEdges.forEach((NN => {
+            if (!Array.isArray(NN.label.points) || 7 !== NN.label.points.length) {
+              let nN = tN(eN.x) ? eN.x : 0,
+                ON = tN(eN.y) ? eN.y : 0,
+                VN = (tN(eN.width) ? eN.width : 0) / 2,
+                uN = (tN(eN.height) ? eN.height : 0) / 2;
+              NN.label.points = [{
+                x: nN + VN,
+                y: ON - uN
               }, {
-                x: pt + At,
-                y: Rt - bt
+                x: nN + VN,
+                y: ON - uN
               }, {
-                x: pt,
-                y: Rt
+                x: nN,
+                y: ON
               }, {
-                x: pt - At,
-                y: Rt + bt
+                x: nN - VN,
+                y: ON + uN
               }, {
-                x: pt - At,
-                y: Rt + bt
+                x: nN - VN,
+                y: ON + uN
               }, {
-                x: pt,
-                y: Rt
+                x: nN,
+                y: ON
               }, {
-                x: pt,
-                y: Rt
+                x: nN,
+                y: ON
               }]
             }
           }))
         }))
-      }(tt)));
-      let et = JSON.parse(JSON.stringify(tt._nodes));
-      return pt("    removeBorderNodes", (() => function(tt) {
-        tt.nodes().forEach((pt => {
-          if (tt.children(pt).length) {
-            let ht = tt.node(pt),
-              Lt = tt.node(ht.borderTop),
-              Rt = tt.node(ht.borderBottom),
-              At = tt.node(ht.borderLeft[ht.borderLeft.length - 1]),
-              bt = tt.node(ht.borderRight[ht.borderRight.length - 1]);
-            ht.width = Math.abs(bt.x - At.x), ht.height = Math.abs(Rt.y - Lt.y), ht.x = At.x + ht.width / 2, ht.y = Lt.y + ht.height / 2
+      }(NN)));
+      let FN = JSON.parse(JSON.stringify(NN._nodes));
+      return nN("    removeBorderNodes", (() => function(NN) {
+        NN.nodes().forEach((nN => {
+          if (NN.children(nN).length) {
+            let eN = NN.node(nN),
+              tN = NN.node(eN.borderTop),
+              ON = NN.node(eN.borderBottom),
+              VN = NN.node(eN.borderLeft[eN.borderLeft.length - 1]),
+              uN = NN.node(eN.borderRight[eN.borderRight.length - 1]);
+            eN.width = Math.abs(uN.x - VN.x), eN.height = Math.abs(ON.y - tN.y), eN.x = VN.x + eN.width / 2, eN.y = tN.y + eN.height / 2
           }
-        })), tt.nodes().forEach((pt => {
-          "border" === tt.node(pt).dummy && tt.removeNode(pt)
+        })), NN.nodes().forEach((nN => {
+          "border" === NN.node(nN).dummy && NN.removeNode(nN)
         }))
-      }(tt))), pt("    normalize.undo", (() => function(tt) {
-        tt.graph().dummyChains.forEach((pt => {
-          let ht, Lt = tt.node(pt),
-            Rt = Lt.edgeLabel;
-          for (tt.setEdge(Lt.edgeObj, Rt); Lt.dummy;) ht = tt.successors(pt)[0], tt.removeNode(pt), Rt.points.push({
-            x: Lt.x,
-            y: Lt.y
-          }), "edge-label" === Lt.dummy && (Rt.x = Lt.x, Rt.y = Lt.y, Rt.width = Lt.width, Rt.height = Lt.height), pt = ht, Lt = tt.node(pt)
+      }(NN))), nN("    normalize.undo", (() => function(NN) {
+        NN.graph().dummyChains.forEach((nN => {
+          let eN, tN = NN.node(nN),
+            ON = tN.edgeLabel;
+          for (NN.setEdge(tN.edgeObj, ON); tN.dummy;) eN = NN.successors(nN)[0], NN.removeNode(nN), ON.points.push({
+            x: tN.x,
+            y: tN.y
+          }), "edge-label" === tN.dummy && (ON.x = tN.x, ON.y = tN.y, ON.width = tN.width, ON.height = tN.height), nN = eN, tN = NN.node(nN)
         }))
-      }(tt))), pt("    fixupEdgeLabelCoords", (() => function(tt) {
-        tt.edges().forEach((pt => {
-          let ht = tt.edge(pt);
-          if (Object.hasOwn(ht, "x")) switch (("l" === ht.labelpos || "r" === ht.labelpos) && (ht.width -= ht.labeloffset), ht.labelpos) {
+      }(NN))), nN("    fixupEdgeLabelCoords", (() => function(NN) {
+        NN.edges().forEach((nN => {
+          let eN = NN.edge(nN);
+          if (Object.hasOwn(eN, "x")) switch (("l" === eN.labelpos || "r" === eN.labelpos) && (eN.width -= eN.labeloffset), eN.labelpos) {
             case "l":
-              ht.x -= ht.width / 2 + ht.labeloffset;
+              eN.x -= eN.width / 2 + eN.labeloffset;
               break;
             case "r":
-              ht.x += ht.width / 2 + ht.labeloffset
+              eN.x += eN.width / 2 + eN.labeloffset
           }
         }))
-      }(tt))), pt("    undoCoordinateSystem", (() => xp(tt))), pt("    translateGraph", (() => function(tt) {
-        let pt = Number.POSITIVE_INFINITY,
-          ht = 0,
-          Lt = Number.POSITIVE_INFINITY,
-          Rt = 0,
-          At = tt.graph(),
-          bt = At.marginx || 0,
-          Ut = At.marginy || 0;
+      }(NN))), nN("    undoCoordinateSystem", (() => an(NN))), nN("    translateGraph", (() => function(NN) {
+        let nN = Number.POSITIVE_INFINITY,
+          eN = 0,
+          tN = Number.POSITIVE_INFINITY,
+          ON = 0,
+          VN = NN.graph(),
+          uN = VN.marginx || 0,
+          KN = VN.marginy || 0;
 
-        function Gt(tt) {
-          let At = tt.x,
-            bt = tt.y,
-            Ut = tt.width,
-            Gt = tt.height;
-          pt = Math.min(pt, At - Ut / 2), ht = Math.max(ht, At + Ut / 2), Lt = Math.min(Lt, bt - Gt / 2), Rt = Math.max(Rt, bt + Gt / 2)
+        function HN(NN) {
+          let VN = NN.x,
+            uN = NN.y,
+            KN = NN.width,
+            HN = NN.height;
+          nN = Math.min(nN, VN - KN / 2), eN = Math.max(eN, VN + KN / 2), tN = Math.min(tN, uN - HN / 2), ON = Math.max(ON, uN + HN / 2)
         }
-        tt.nodes().forEach((pt => Gt(tt.node(pt)))), tt.edges().forEach((pt => {
-          let ht = tt.edge(pt);
-          Object.hasOwn(ht, "x") && Gt(ht)
-        })), pt -= bt, Lt -= Ut, tt.nodes().forEach((ht => {
-          let Rt = tt.node(ht);
-          Rt.x -= pt, Rt.y -= Lt
-        })), tt.edges().forEach((ht => {
-          let Rt = tt.edge(ht);
-          Rt.points.forEach((tt => {
-            tt.x -= pt, tt.y -= Lt
-          })), Object.hasOwn(Rt, "x") && (Rt.x -= pt), Object.hasOwn(Rt, "y") && (Rt.y -= Lt)
-        })), At.width = ht - pt + bt, At.height = Rt - Lt + Ut
-      }(tt))), pt("    assignNodeIntersects", (() => function(tt) {
-        tt.edges().forEach((pt => {
-          if (pt.v === pt.w) return;
-          let ht, Lt, Rt = tt.edge(pt),
-            At = tt.node(pt.v),
-            bt = tt.node(pt.w);
-          Rt.points ? (ht = Rt.points[0], Lt = Rt.points[Rt.points.length - 1]) : (Rt.points = [], ht = bt, Lt = At), Rt.points.unshift(wt(At, ht)), Rt.points.push(wt(bt, Lt))
+        NN.nodes().forEach((nN => HN(NN.node(nN)))), NN.edges().forEach((nN => {
+          let eN = NN.edge(nN);
+          Object.hasOwn(eN, "x") && HN(eN)
+        })), nN -= uN, tN -= KN, NN.nodes().forEach((eN => {
+          let ON = NN.node(eN);
+          ON.x -= nN, ON.y -= tN
+        })), NN.edges().forEach((eN => {
+          let ON = NN.edge(eN);
+          ON.points.forEach((NN => {
+            NN.x -= nN, NN.y -= tN
+          })), Object.hasOwn(ON, "x") && (ON.x -= nN), Object.hasOwn(ON, "y") && (ON.y -= tN)
+        })), VN.width = eN - nN + uN, VN.height = ON - tN + KN
+      }(NN))), nN("    assignNodeIntersects", (() => function(NN) {
+        NN.edges().forEach((nN => {
+          if (nN.v === nN.w) return;
+          let eN, tN, ON = NN.edge(nN),
+            VN = NN.node(nN.v),
+            uN = NN.node(nN.w);
+          ON.points ? (eN = ON.points[0], tN = ON.points[ON.points.length - 1]) : (ON.points = [], eN = uN, tN = VN), ON.points.unshift(lN(VN, eN)), ON.points.push(lN(uN, tN))
         }))
-      }(tt))), pt("    reversePoints", (() => function(tt) {
-        tt.edges().forEach((pt => {
-          let ht = tt.edge(pt);
-          ht.reversed && ht.points.reverse()
+      }(NN))), nN("    reversePoints", (() => function(NN) {
+        NN.edges().forEach((nN => {
+          let eN = NN.edge(nN);
+          eN.reversed && eN.points.reverse()
         }))
-      }(tt))), pt("    acyclic.undo", (() => function(tt) {
-        tt.edges().forEach((pt => {
-          let ht = tt.edge(pt);
-          if (ht.reversed) {
-            tt.removeEdge(pt);
-            let Lt = ht.forwardName;
-            delete ht.reversed, delete ht.forwardName, tt.setEdge(pt.w, pt.v, ht, Lt)
+      }(NN))), nN("    acyclic.undo", (() => function(NN) {
+        NN.edges().forEach((nN => {
+          let eN = NN.edge(nN);
+          if (eN.reversed) {
+            NN.removeEdge(nN);
+            let tN = eN.forwardName;
+            delete eN.reversed, delete eN.forwardName, NN.setEdge(nN.w, nN.v, eN, tN)
           }
         }))
-      }(tt))), {
-        graph: tt,
-        rawNodes: et
+      }(NN))), {
+        graph: NN,
+        rawNodes: FN
       }
     }
 
-    function oh(tt, pt) {
-      tt.nodes().forEach((ht => {
-        let Lt = tt.node(ht),
-          Rt = pt.node(ht);
-        Lt && (Lt.x = Rt.x, Lt.y = Rt.y, Lt.order = Rt.order, Lt.rank = Rt.rank, pt.children(ht).length && (Lt.width = Rt.width, Lt.height = Rt.height))
-      })), tt.edges().forEach((ht => {
-        let Lt = tt.edge(ht),
-          Rt = pt.edge(ht);
-        Lt.points = Rt.points, Object.hasOwn(Rt, "x") && (Lt.x = Rt.x, Lt.y = Rt.y)
-      })), tt.graph().width = pt.graph().width, tt.graph().height = pt.graph().height
+    function Ye(NN, nN) {
+      NN.nodes().forEach((eN => {
+        let tN = NN.node(eN),
+          ON = nN.node(eN);
+        tN && (tN.x = ON.x, tN.y = ON.y, tN.order = ON.order, tN.rank = ON.rank, nN.children(eN).length && (tN.width = ON.width, tN.height = ON.height))
+      })), NN.edges().forEach((eN => {
+        let tN = NN.edge(eN),
+          ON = nN.edge(eN);
+        tN.points = ON.points, Object.hasOwn(ON, "x") && (tN.x = ON.x, tN.y = ON.y)
+      })), NN.graph().width = nN.graph().width, NN.graph().height = nN.graph().height
     }
-    var Ih = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      Qh = {
+    var ge = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      Je = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      Yh = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      Bh = ["width", "height", "rank"],
-      Dh = {
+      ie = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      we = ["width", "height", "rank"],
+      Ze = {
         width: 0,
         height: 0
       },
-      Mh = ["minlen", "weight", "width", "height", "labeloffset"],
-      Ch = {
+      be = ["minlen", "weight", "width", "height", "labeloffset"],
+      Ge = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2528,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      jh = ["labelpos"];
+      se = ["labelpos"];
 
-    function lh(tt) {
-      let pt = new Zt({
+    function ce(NN) {
+      let nN = new kN({
           multigraph: !0,
           compound: !0
         }),
-        ht = sh(tt.graph());
-      return pt.setGraph(Object.assign({}, Qh, Xh(ht, Ih), hp(ht, Yh))), tt.nodes().forEach((ht => {
-        let Lt = Xh(sh(tt.node(ht)), Bh);
-        Object.keys(Dh).forEach((tt => {
-          void 0 === Lt[tt] && (Lt[tt] = Dh[tt])
-        })), pt.setNode(ht, Lt);
-        let Rt = tt.parent(ht);
-        void 0 !== Rt && pt.setParent(ht, Rt)
-      })), tt.edges().forEach((ht => {
-        let Lt = sh(tt.edge(ht));
-        pt.setEdge(ht, Object.assign({}, Ch, Xh(Lt, Mh), hp(Lt, jh)))
-      })), pt
+        eN = ye(NN.graph());
+      return nN.setGraph(Object.assign({}, Je, oe(eN, ge), nn(eN, ie))), NN.nodes().forEach((eN => {
+        let tN = oe(ye(NN.node(eN)), we);
+        Object.keys(Ze).forEach((NN => {
+          void 0 === tN[NN] && (tN[NN] = Ze[NN])
+        })), nN.setNode(eN, tN);
+        let ON = NN.parent(eN);
+        void 0 !== ON && nN.setParent(eN, ON)
+      })), NN.edges().forEach((eN => {
+        let tN = ye(NN.edge(eN));
+        nN.setEdge(eN, Object.assign({}, Ge, oe(tN, be), nn(tN, se)))
+      })), nN
     }
 
-    function Xh(tt, pt) {
-      return Lp(hp(tt, pt), Number)
+    function oe(NN, nN) {
+      return en(nn(NN, nN), Number)
     }
 
-    function sh(tt) {
-      let pt = {};
-      return tt && Object.entries(tt).forEach((tt => {
-        let [ht, Lt] = tt;
-        "string" == typeof ht && (ht = ht.toLowerCase()), pt[ht] = Lt
-      })), pt
+    function ye(NN) {
+      let nN = {};
+      return NN && Object.entries(NN).forEach((NN => {
+        let [eN, tN] = NN;
+        "string" == typeof eN && (eN = eN.toLowerCase()), nN[eN] = tN
+      })), nN
     }
 
-    function dh(tt) {
-      let pt = xt(tt),
-        ht = new Zt({
+    function Ce(NN) {
+      let nN = xN(NN),
+        eN = new kN({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return tt.nodes().forEach((pt => {
-        ht.setNode(pt, {
-          label: pt
-        }), ht.setParent(pt, "layer" + tt.node(pt).rank)
-      })), tt.edges().forEach((tt => ht.setEdge(tt.v, tt.w, {}, tt.name))), pt.forEach(((tt, pt) => {
-        let Lt = "layer" + pt;
-        ht.setNode(Lt, {
+      return NN.nodes().forEach((nN => {
+        eN.setNode(nN, {
+          label: nN
+        }), eN.setParent(nN, "layer" + NN.node(nN).rank)
+      })), NN.edges().forEach((NN => eN.setEdge(NN.v, NN.w, {}, NN.name))), nN.forEach(((NN, nN) => {
+        let tN = "layer" + nN;
+        eN.setNode(tN, {
           rank: "same"
-        }), tt.reduce(((tt, pt) => (ht.setEdge(tt, pt, {
+        }), NN.reduce(((NN, nN) => (eN.setEdge(NN, nN, {
           style: "invis"
-        }), pt)))
-      })), ht
+        }), nN)))
+      })), eN
     }
-    var Wh = {
-        time: Et,
-        notime: St
+    var Me = {
+        time: WN,
+        notime: zN
       },
-      uh = {
-        graphlib: At,
-        version: bp,
-        layout: fh,
-        debug: dh,
+      De = {
+        graphlib: VN,
+        version: Vn,
+        layout: Te,
+        debug: Ce,
         util: {
-          time: Et,
-          notime: St
+          time: WN,
+          notime: zN
         }
       }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

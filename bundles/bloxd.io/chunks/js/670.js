@@ -1,76 +1,76 @@
 export const id = 670;
 export const ids = [670];
 export const modules = {
-  57806: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      installImageBitmapTextureLoader: () => et
+  57870: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      installImageBitmapTextureLoader: () => FN
     });
-    var Lt = ht(44714),
-      Rt = ht(57815),
-      At = ht(5600);
+    var tN = eN(44656),
+      ON = eN(57879),
+      VN = eN(5676);
 
-    function bt(tt, pt) {
-      if ("string" === typeof tt) {
-        const ht = (0, At.m)(tt);
-        return ht ? new Blob([(0, At.e)(ht.base64)], {
-          type: ht.mimeType || pt
+    function uN(NN, nN) {
+      if ("string" === typeof NN) {
+        const eN = (0, VN.j)(NN);
+        return eN ? new Blob([(0, VN.b)(eN.base64)], {
+          type: eN.mimeType || nN
         }) : null
       }
-      return tt instanceof Blob ? tt : new Blob([tt], {
-        type: pt
+      return NN instanceof Blob ? NN : new Blob([NN], {
+        type: nN
       })
     }
-    const Ut = function(tt, pt, ht, Lt) {
-      let At, Ut = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        Gt = arguments.length > 5 ? arguments[5] : void 0,
-        et = arguments.length > 6 ? arguments[6] : void 0;
+    const KN = function(NN, nN, eN, tN) {
+      let VN, KN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        HN = arguments.length > 5 ? arguments[5] : void 0,
+        FN = arguments.length > 6 ? arguments[6] : void 0;
       try {
-        At = bt(tt, Ut)
+        VN = uN(NN, KN)
       } catch {
-        At = null
+        VN = null
       }
-      return At ? (createImageBitmap(At, {
+      return VN ? (createImageBitmap(VN, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none",
-        ...Gt
-      }).then((tt => {
-        pt(tt)
+        ...HN
+      }).then((NN => {
+        nN(NN)
       }), (() => {
-        (0, Rt.c)(tt, pt, ht, Lt, Ut, Gt, et)
-      })), null) : (0, Rt.c)(tt, pt, ht, Lt, Ut, Gt, et)
+        (0, ON.g)(NN, nN, eN, tN, KN, HN, FN)
+      })), null) : (0, ON.g)(NN, nN, eN, tN, KN, HN, FN)
     };
-    let Gt = "idle";
+    let HN = "idle";
 
-    function et() {
-      "idle" === Gt && "function" === typeof createImageBitmap && (Gt = "pending", async function() {
-        const tt = document.createElement("canvas");
-        tt.width = 1, tt.height = 2;
-        const pt = tt.getContext("2d");
-        if (!pt) throw new Error("2d context unavailable");
-        pt.fillStyle = "#f00", pt.fillRect(0, 0, 1, 1), pt.fillStyle = "#0f0", pt.fillRect(0, 1, 1, 1);
-        const ht = bt(tt.toDataURL(), "");
-        if (!ht) throw new Error("toDataURL did not produce a base64 data URL");
-        const Lt = await createImageBitmap(ht, {
+    function FN() {
+      "idle" === HN && "function" === typeof createImageBitmap && (HN = "pending", async function() {
+        const NN = document.createElement("canvas");
+        NN.width = 1, NN.height = 2;
+        const nN = NN.getContext("2d");
+        if (!nN) throw new Error("2d context unavailable");
+        nN.fillStyle = "#f00", nN.fillRect(0, 0, 1, 1), nN.fillStyle = "#0f0", nN.fillRect(0, 1, 1, 1);
+        const eN = uN(NN.toDataURL(), "");
+        if (!eN) throw new Error("toDataURL did not produce a base64 data URL");
+        const tN = await createImageBitmap(eN, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
           imageOrientation: "flipY"
         });
-        pt.drawImage(Lt, 0, 0);
-        const Rt = pt.getImageData(0, 0, 1, 1).data;
-        return Rt[1] > Rt[0]
-      }().catch((() => (Gt = "idle", !1))).then((tt => {
-        "pending" === Gt && (Gt = "concluded"), tt && (Lt.c.loadImage = Ut)
+        nN.drawImage(tN, 0, 0);
+        const ON = nN.getImageData(0, 0, 1, 1).data;
+        return ON[1] > ON[0]
+      }().catch((() => (HN = "idle", !1))).then((NN => {
+        "pending" === HN && (HN = "concluded"), NN && (tN.c.loadImage = KN)
       })))
     }
   },
-  57815: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Lt.l,
-      c: () => Lt.t
+  57879: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => tN.i,
+      g: () => tN.t
     });
-    var Lt = ht(44872);
-    (0, Lt.z)()
+    var tN = eN(44810);
+    (0, tN.w)()
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

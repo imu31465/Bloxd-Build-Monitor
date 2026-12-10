@@ -1,34 +1,34 @@
 export const id = 668;
 export const ids = [668];
 export const modules = {
-  57667: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      openSeasonPassRewardsCreditedPopup: () => bt
+  57747: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      openSeasonPassRewardsCreditedPopup: () => uN
     });
-    var Lt = ht(1631),
-      Rt = ht(1640),
-      At = ht(1504);
+    var tN = eN(1666),
+      ON = eN(1670),
+      VN = eN(1521);
 
-    function bt(tt) {
-      Lt.NotificationProvider.showCustomPopup({
-        body: pt => (0, At.jsx)(Rt.k, {
+    function uN(NN) {
+      tN.NotificationProvider.showCustomPopup({
+        body: nN => (0, VN.jsx)(ON.i, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: pt
+            onClick: nN
           },
-          children: (0, At.jsx)("ul", {
+          children: (0, VN.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: tt.map((tt => {
+            children: NN.map((NN => {
               let {
-                name: pt,
-                amount: ht
-              } = tt;
-              return (0, At.jsx)("li", {
-                children: `+${ht.toLocaleString()} ${pt}`
-              }, pt)
+                name: nN,
+                amount: eN
+              } = NN;
+              return (0, VN.jsx)("li", {
+                children: `+${eN.toLocaleString()} ${nN}`
+              }, nN)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

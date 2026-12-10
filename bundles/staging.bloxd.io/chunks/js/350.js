@@ -1,430 +1,430 @@
 export const id = 350;
 export const ids = [350];
 export const modules = {
-  45726: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At,
-      g: () => bt,
-      i: () => Rt
+  45641: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      d: () => uN,
+      g: () => ON
     });
-    var Lt = ht(40255);
+    var tN = eN(40266);
 
-    function Rt(tt) {
-      const pt = new Map;
-      for (const Lt of tt) {
-        var ht;
-        if (Lt) pt.set(Lt.currency, (null !== (ht = pt.get(Lt.currency)) && void 0 !== ht ? ht : 0) + Lt.amount)
+    function ON(NN) {
+      const nN = new Map;
+      for (const tN of NN) {
+        var eN;
+        if (tN) nN.set(tN.currency, (null !== (eN = nN.get(tN.currency)) && void 0 !== eN ? eN : 0) + tN.amount)
       }
-      return [...pt].map((tt => {
-        let [pt, ht] = tt;
+      return [...nN].map((NN => {
+        let [nN, eN] = NN;
         return {
-          currency: pt,
-          amount: ht
+          currency: nN,
+          amount: eN
         }
       }))
     }
 
-    function At(tt) {
-      let pt = 0;
-      for (const ht of tt.achClaims) pt += ht.achXp;
+    function VN(NN) {
+      let nN = 0;
+      for (const eN of NN.achClaims) nN += eN.achXp;
       return {
-        keys: tt.achClaims.map((tt => {
+        keys: NN.achClaims.map((NN => {
           let {
-            achKey: pt
-          } = tt;
-          return pt
+            achKey: nN
+          } = NN;
+          return nN
         })),
-        xp: pt,
-        rewards: Rt(tt.achClaims.map((tt => {
+        xp: nN,
+        rewards: ON(NN.achClaims.map((NN => {
           let {
-            achReward: pt
-          } = tt;
-          return pt && {
-            currency: pt.achCurrency,
-            amount: pt.achAmount
+            achReward: nN
+          } = NN;
+          return nN && {
+            currency: nN.achCurrency,
+            amount: nN.achAmount
           }
         }))),
-        newLevel: Lt.c ? tt.achNewLevel : null
+        newLevel: tN.e ? NN.achNewLevel : null
       }
     }
 
-    function bt(tt, pt) {
-      const ht = [tt.newLevel, pt.newLevel].filter((tt => null !== tt));
+    function uN(NN, nN) {
+      const eN = [NN.newLevel, nN.newLevel].filter((NN => null !== NN));
       return {
-        keys: [...tt.keys, ...pt.keys],
-        xp: tt.xp + pt.xp,
-        rewards: Rt([...tt.rewards, ...pt.rewards]),
-        newLevel: 0 === ht.length ? null : Math.max(...ht)
+        keys: [...NN.keys, ...nN.keys],
+        xp: NN.xp + nN.xp,
+        rewards: ON([...NN.rewards, ...nN.rewards]),
+        newLevel: 0 === eN.length ? null : Math.max(...eN)
       }
     }
   },
-  45731: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => rt
+  45649: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => BN
     });
-    var Lt = ht(4129),
-      Rt = ht(4137),
-      At = ht(40227),
-      bt = ht(40247),
-      Ut = ht(45734),
-      Gt = ht(37529),
-      et = ht(40255),
-      kt = ht(45743),
-      mt = ht(4120);
-    class Tt {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ut.c)(pt, "all");
-        this.record = tt, this.qm = pt, this.isScopeUnlockable = ht, this.releaseNow = Lt
+    var tN = eN(4177),
+      ON = eN(4183),
+      VN = eN(40229),
+      uN = eN(40249),
+      KN = eN(45656),
+      HN = eN(37522),
+      FN = eN(40266),
+      fN = eN(45668),
+      rN = eN(4175);
+    class dN {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, KN.d)(nN, "all");
+        this.record = NN, this.Jr = nN, this.isScopeUnlockable = eN, this.releaseNow = tN
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(tt) {
-        return Object.hasOwn(this.record.unlocks, tt)
+      isUnlocked(NN) {
+        return Object.hasOwn(this.record.unlocks, NN)
       }
-      isClaimed(tt) {
-        return Object.hasOwn(this.record.claims, tt)
+      isClaimed(NN) {
+        return Object.hasOwn(this.record.claims, NN)
       }
-      isClaimable(tt) {
-        return this.isUnlocked(tt) && !this.isClaimed(tt) && null !== this.qm.getDefinition(tt) && this.release.isKeyShown(tt)
+      isClaimable(NN) {
+        return this.isUnlocked(NN) && !this.isClaimed(NN) && null !== this.Jr.getDefinition(NN) && this.release.isKeyShown(NN)
       }
       getClaimableKeys() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((pt => {
-          var ht;
-          return this.isClaimable(pt) && (null === tt || (null === (ht = (0, Lt.k)(pt)) || void 0 === ht ? void 0 : ht.scope) === tt)
-        })).sort(((tt, pt) => this.record.unlocks[tt] - this.record.unlocks[pt]))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((nN => {
+          var eN;
+          return this.isClaimable(nN) && (null === NN || (null === (eN = (0, tN.l)(nN)) || void 0 === eN ? void 0 : eN.scope) === NN)
+        })).sort(((NN, nN) => this.record.unlocks[NN] - this.record.unlocks[nN]))
       }
-      getCounter(tt, pt) {
-        var ht;
-        return tt === Rt.db && Rt.z.includes(pt) ? this.getDerivedCounters()[pt] : null !== (ht = this.record.counters[(0, Lt.i)(tt, pt)]) && void 0 !== ht ? ht : 0
+      getCounter(NN, nN) {
+        var eN;
+        return NN === ON.bb && ON.x.includes(nN) ? this.getDerivedCounters()[nN] : null !== (eN = this.record.counters[(0, tN.h)(NN, nN)]) && void 0 !== eN ? eN : 0
       }
       getDerivedCounters() {
         const {
-          shown: tt
+          shown: NN
         } = this.release;
-        let pt = 0;
-        for (const Lt in this.record.unlocks) !Lt.startsWith(`${Rt.db}/`) && tt.getDefinition(Lt) && pt++;
-        const ht = tt.sets.filter((pt => pt !== tt.globalSet && this.isSetMastered(pt))).length;
+        let nN = 0;
+        for (const tN in this.record.unlocks) !tN.startsWith(`${ON.bb}/`) && NN.getDefinition(tN) && nN++;
+        const eN = NN.sets.filter((nN => nN !== NN.globalSet && this.isSetMastered(nN))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: pt,
+          achievements_unlocked: nN,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: ht
+          games_mastered: eN
         }
       }
       getShownDerivedCounters() {
-        const tt = this.getDerivedCounters(),
-          pt = {};
-        for (const ht of Rt.z) {
-          const At = (0, Lt.i)(Rt.db, ht);
-          this.release.isCounterShown(At) && (pt[At] = tt[ht])
+        const NN = this.getDerivedCounters(),
+          nN = {};
+        for (const eN of ON.x) {
+          const VN = (0, tN.h)(ON.bb, eN);
+          this.release.isCounterShown(VN) && (nN[VN] = NN[eN])
         }
-        return pt
+        return nN
       }
       getAchievementXp() {
-        let tt = 0;
-        for (const pt in this.record.claims) {
-          const ht = this.qm.getDefinition(pt);
-          ht && this.isUnlocked(pt) && (tt += (0, Rt.ab)(ht))
+        let NN = 0;
+        for (const nN in this.record.claims) {
+          const eN = this.Jr.getDefinition(nN);
+          eN && this.isUnlocked(nN) && (NN += (0, ON.$)(eN))
         }
-        return tt
+        return NN
       }
       getPlayXp() {
-        var tt;
-        return Math.floor(null !== (tt = this.record.counters[Lt.e]) && void 0 !== tt ? tt : 0) * Gt.d
+        var NN;
+        return Math.floor(null !== (NN = this.record.counters[tN.d]) && void 0 !== NN ? NN : 0) * HN.d
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, et.g)(this.getXp())
+        return (0, FN.j)(this.getXp())
       }
-      isSetMastered(tt) {
-        const pt = (0, Rt.cb)(tt);
-        return (0, Rt.cb)(tt, Number.POSITIVE_INFINITY).length > 0 && pt.length > 0 && pt.every((pt => this.isUnlocked((0, Lt.i)(tt.scope, pt))))
+      isSetMastered(NN) {
+        const nN = (0, ON.ab)(NN);
+        return (0, ON.ab)(NN, Number.POSITIVE_INFINITY).length > 0 && nN.length > 0 && nN.every((nN => this.isUnlocked((0, tN.h)(NN.scope, nN))))
       }
-      applyIncrement(tt, pt, ht, Lt) {
-        const Rt = this.addToSum(tt, pt, ht);
-        return Rt ? this.unlockReachedTargets(Rt, pt, Lt) : []
+      applyIncrement(NN, nN, eN, tN) {
+        const ON = this.addToSum(NN, nN, eN);
+        return ON ? this.unlockReachedTargets(ON, nN, tN) : []
       }
-      unlockCounterTargets(tt, pt, ht) {
-        const Lt = this.getStoredCounterSet(tt, pt, "sum");
-        return Lt ? this.unlockReachedTargets(Lt, pt, ht) : []
+      unlockCounterTargets(NN, nN, eN) {
+        const tN = this.getStoredCounterSet(NN, nN, "sum");
+        return tN ? this.unlockReachedTargets(tN, nN, eN) : []
       }
-      applyMax(tt, pt, ht, Lt) {
-        return this.raiseCounter(this.getStoredCounterSet(tt, pt, "max"), tt, pt, ht, Lt)
+      applyMax(NN, nN, eN, tN) {
+        return this.raiseCounter(this.getStoredCounterSet(NN, nN, "max"), NN, nN, eN, tN)
       }
-      seedCounter(tt, pt, ht, Lt) {
-        var Rt;
-        return this.raiseCounter(null !== (Rt = this.getStoredCounterSet(tt, pt, "sum")) && void 0 !== Rt ? Rt : this.getStoredCounterSet(tt, pt, "max"), tt, pt, ht, Lt)
+      seedCounter(NN, nN, eN, tN) {
+        var ON;
+        return this.raiseCounter(null !== (ON = this.getStoredCounterSet(NN, nN, "sum")) && void 0 !== ON ? ON : this.getStoredCounterSet(NN, nN, "max"), NN, nN, eN, tN)
       }
-      raiseCounter(tt, pt, ht, Rt, At) {
-        var bt;
-        if (!tt || !(Number.isSafeInteger(Rt) && Rt >= 0)) return console.warn(`Ignored achievement counter ${pt}/${ht} raised to ${Rt}`), [];
-        const Ut = (0, Lt.i)(pt, ht);
-        return Rt <= (null !== (bt = this.record.counters[Ut]) && void 0 !== bt ? bt : 0) ? [] : (this.record.counters[Ut] = Rt, this.unlockReachedTargets(tt, ht, At))
+      raiseCounter(NN, nN, eN, ON, VN) {
+        var uN;
+        if (!NN || !(Number.isSafeInteger(ON) && ON >= 0)) return console.warn(`Ignored achievement counter ${nN}/${eN} raised to ${ON}`), [];
+        const KN = (0, tN.h)(nN, eN);
+        return ON <= (null !== (uN = this.record.counters[KN]) && void 0 !== uN ? uN : 0) ? [] : (this.record.counters[KN] = ON, this.unlockReachedTargets(NN, eN, VN))
       }
-      unlock(tt, pt, ht) {
-        return this.unlockWithoutMeta(tt, pt, ht) ? [(0, Lt.i)(tt, pt), ...this.evaluateDerivedUnlocks(ht)] : []
+      unlock(NN, nN, eN) {
+        return this.unlockWithoutMeta(NN, nN, eN) ? [(0, tN.h)(NN, nN), ...this.evaluateDerivedUnlocks(eN)] : []
       }
-      unlockWithoutMeta(tt, pt, ht) {
-        const At = (0, Lt.i)(tt, pt),
-          bt = this.qm.getDefinition(At);
-        return !bt || bt.progress || (0, Rt.gb)(bt, 1e3 * ht) ? (console.warn(`Ignored direct unlock of achievement ${At}`), !1) : !(this.isUnlocked(At) || !this.isScopeUnlockable(tt)) && (this.record.unlocks[At] = ht, !0)
+      unlockWithoutMeta(NN, nN, eN) {
+        const VN = (0, tN.h)(NN, nN),
+          uN = this.Jr.getDefinition(VN);
+        return !uN || uN.progress || (0, ON.cb)(uN, 1e3 * eN) ? (console.warn(`Ignored direct unlock of achievement ${VN}`), !1) : !(this.isUnlocked(VN) || !this.isScopeUnlockable(NN)) && (this.record.unlocks[VN] = eN, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: tt
-        } = this.record, pt = mt.h.filter((pt => this.isUnlocked(pt) && !tt.includes(pt)));
-        return this.record.announcedOutOfGame = (0, bt.j)([...tt, ...pt]), pt
+          announcedOutOfGame: NN
+        } = this.record, nN = rN.f.filter((nN => this.isUnlocked(nN) && !NN.includes(nN)));
+        return this.record.announcedOutOfGame = (0, uN.q)([...NN, ...nN]), nN
       }
-      markModePlayed(tt, pt) {
-        const ht = this.qm.getModeKey(tt);
-        return !this.record.modesPlayed.includes(ht) && this.record.modesPlayed.length < bt.b && this.record.modesPlayed.push(ht), this.evaluateDerivedUnlocks(pt)
+      markModePlayed(NN, nN) {
+        const eN = this.Jr.getModeKey(NN);
+        return !this.record.modesPlayed.includes(eN) && this.record.modesPlayed.length < uN.e && this.record.modesPlayed.push(eN), this.evaluateDerivedUnlocks(nN)
       }
-      evaluateDerivedUnlocks(tt) {
-        const pt = this.release.shown.globalSet,
-          ht = [];
-        let Lt;
+      evaluateDerivedUnlocks(NN) {
+        const nN = this.release.shown.globalSet,
+          eN = [];
+        let tN;
         do {
-          Lt = ht.length;
-          const At = this.getDerivedCounters();
-          for (const Lt of Rt.z) Object.hasOwn(pt.counters, Lt) && ht.push(...this.unlockTargetsAt(pt, Lt, At[Lt], tt))
-        } while (ht.length > Lt);
-        return ht
+          tN = eN.length;
+          const VN = this.getDerivedCounters();
+          for (const tN of ON.x) Object.hasOwn(nN.counters, tN) && eN.push(...this.unlockTargetsAt(nN, tN, VN[tN], NN))
+        } while (eN.length > tN);
+        return eN
       }
-      getUnlockSteps(tt) {
-        return tt.map((tt => {
-          const pt = this.qm.getDefinition(tt);
+      getUnlockSteps(NN) {
+        return NN.map((NN => {
+          const nN = this.Jr.getDefinition(NN);
           return {
-            key: tt,
-            unlockedAt: this.record.unlocks[tt],
-            xp: pt ? (0, Rt.ab)(pt) : 0
+            key: NN,
+            unlockedAt: this.record.unlocks[NN],
+            xp: nN ? (0, ON.$)(nN) : 0
           }
         }))
       }
-      claimWithoutMeta(tt, pt) {
-        const ht = (0, Lt.k)(tt);
-        return !!(ht && this.isClaimable(tt) && this.isScopeUnlockable(ht.scope)) && (this.record.claims[tt] = pt, !0)
+      claimWithoutMeta(NN, nN) {
+        const eN = (0, tN.l)(NN);
+        return !!(eN && this.isClaimable(NN) && this.isScopeUnlockable(eN.scope)) && (this.record.claims[NN] = nN, !0)
       }
-      getClaimSteps(tt) {
-        const pt = tt.map((tt => {
-          const pt = this.qm.getDefinition(tt);
-          return pt ? (0, Rt.ab)(pt) : 0
+      getClaimSteps(NN) {
+        const nN = NN.map((NN => {
+          const nN = this.Jr.getDefinition(NN);
+          return nN ? (0, ON.$)(nN) : 0
         }));
-        let ht = this.getXp();
-        for (const Rt of pt) ht -= Rt;
-        let Lt = (0, et.g)(ht).level;
-        return tt.map(((tt, Rt) => {
-          ht += pt[Rt];
-          const At = (0, et.g)(ht).level,
-            bt = {
-              key: tt,
-              xp: pt[Rt],
-              newLevel: At > Lt ? At : null
+        let eN = this.getXp();
+        for (const ON of nN) eN -= ON;
+        let tN = (0, FN.j)(eN).level;
+        return NN.map(((NN, ON) => {
+          eN += nN[ON];
+          const VN = (0, FN.j)(eN).level,
+            uN = {
+              key: NN,
+              xp: nN[ON],
+              newLevel: VN > tN ? VN : null
             };
-          return Lt = At, bt
+          return tN = VN, uN
         }))
       }
-      setShowcase(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const ht = tt.length <= bt.e && new Set(tt).size === tt.length && tt.every((tt => this.isUnlocked(tt) && null !== this.qm.getDefinition(tt) && this.release.isKeyShown(tt)));
-        return ht && (this.record.showcase = [...tt], this.record.showcaseChosenAt = Math.max(pt, this.record.showcaseChosenAt + 1)), ht
+      setShowcase(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const eN = NN.length <= uN.h && new Set(NN).size === NN.length && NN.every((NN => this.isUnlocked(NN) && null !== this.Jr.getDefinition(NN) && this.release.isKeyShown(NN)));
+        return eN && (this.record.showcase = [...NN], this.record.showcaseChosenAt = Math.max(nN, this.record.showcaseChosenAt + 1)), eN
       }
-      unlockStoredTargets(tt, pt) {
-        const ht = this.qm.getAchievementSet(tt);
-        return ht ? Object.keys(ht.counters).flatMap((tt => "derived" === (0, Rt.G)(ht, tt) ? [] : this.unlockReachedTargets(ht, tt, pt))) : []
+      unlockStoredTargets(NN, nN) {
+        const eN = this.Jr.getAchievementSet(NN);
+        return eN ? Object.keys(eN.counters).flatMap((NN => "derived" === (0, ON.F)(eN, NN) ? [] : this.unlockReachedTargets(eN, NN, nN))) : []
       }
-      getStoredCounterSet(tt, pt, ht) {
-        const Lt = this.qm.getAchievementSet(tt);
-        return Lt && Object.hasOwn(Lt.counters, pt) && (0, Rt.G)(Lt, pt) === ht ? Lt : null
+      getStoredCounterSet(NN, nN, eN) {
+        const tN = this.Jr.getAchievementSet(NN);
+        return tN && Object.hasOwn(tN.counters, nN) && (0, ON.F)(tN, nN) === eN ? tN : null
       }
-      addToSum(tt, pt, ht) {
-        var Rt;
-        const At = this.getStoredCounterSet(tt, pt, "sum");
-        if (!At || !(Number.isSafeInteger(ht) && ht > 0)) return console.warn(`Ignored achievement increment of ${tt}/${pt} by ${ht}`), null;
-        const bt = (0, Lt.i)(tt, pt);
-        return this.record.counters[bt] = (null !== (Rt = this.record.counters[bt]) && void 0 !== Rt ? Rt : 0) + ht, At
+      addToSum(NN, nN, eN) {
+        var ON;
+        const VN = this.getStoredCounterSet(NN, nN, "sum");
+        if (!VN || !(Number.isSafeInteger(eN) && eN > 0)) return console.warn(`Ignored achievement increment of ${NN}/${nN} by ${eN}`), null;
+        const uN = (0, tN.h)(NN, nN);
+        return this.record.counters[uN] = (null !== (ON = this.record.counters[uN]) && void 0 !== ON ? ON : 0) + eN, VN
       }
-      unlockReachedTargets(tt, pt, ht) {
-        const Rt = this.unlockTargetsAt(tt, pt, this.record.counters[(0, Lt.i)(tt.scope, pt)], ht);
-        return Rt.length > 0 ? [...Rt, ...this.evaluateDerivedUnlocks(ht)] : []
+      unlockReachedTargets(NN, nN, eN) {
+        const ON = this.unlockTargetsAt(NN, nN, this.record.counters[(0, tN.h)(NN.scope, nN)], eN);
+        return ON.length > 0 ? [...ON, ...this.evaluateDerivedUnlocks(eN)] : []
       }
-      unlockTargetsAt(tt, pt, ht, At) {
-        const bt = [];
-        if (!this.isScopeUnlockable(tt.scope)) return bt;
-        for (const Ut of (0, Rt.M)(tt, pt)) {
-          const pt = (0, Lt.i)(tt.scope, Ut),
-            Gt = tt.achievements[Ut];
-          !(0, Rt.gb)(Gt, 1e3 * At) && !this.isUnlocked(pt) && ht >= Gt.progress.target && (this.record.unlocks[pt] = At, this.record.showcase = (0, kt.e)(this.qm, pt, this.record.showcase), bt.push(pt))
+      unlockTargetsAt(NN, nN, eN, VN) {
+        const uN = [];
+        if (!this.isScopeUnlockable(NN.scope)) return uN;
+        for (const KN of (0, ON.M)(NN, nN)) {
+          const nN = (0, tN.h)(NN.scope, KN),
+            HN = NN.achievements[KN];
+          !(0, ON.cb)(HN, 1e3 * VN) && !this.isUnlocked(nN) && eN >= HN.progress.target && (this.record.unlocks[nN] = VN, this.record.showcase = (0, fN.e)(this.Jr, nN, this.record.showcase), uN.push(nN))
         }
-        return bt
+        return uN
       }
     }
-    const Ot = (0, Lt.i)(Rt.db, "modes_played");
+    const LN = (0, tN.h)(ON.bb, "modes_played");
 
-    function rt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : At.g;
-      const ht = {
-          ...(0, bt.f)(),
+    function BN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VN.c;
+      const eN = {
+          ...(0, uN.l)(),
           unlocks: {
-            ...tt.unlocks
+            ...NN.unlocks
           },
           claims: {
-            ...tt.claims
+            ...NN.claims
           },
           counters: {
-            ...tt.counters
+            ...NN.counters
           }
         },
-        Lt = (0, Ut.c)(pt, tt.releasedScopes),
-        Rt = new Tt(ht, pt, void 0, Lt),
-        Gt = {
-          ...tt.counters
+        tN = (0, KN.d)(nN, NN.releasedScopes),
+        ON = new dN(eN, nN, void 0, tN),
+        HN = {
+          ...NN.counters
         };
-      for (const [At, bt] of Object.entries(Rt.getShownDerivedCounters())) At !== Ot && (Gt[At] = bt);
-      const et = Rt.getClaimableKeys();
+      for (const [VN, uN] of Object.entries(ON.getShownDerivedCounters())) VN !== LN && (HN[VN] = uN);
+      const FN = ON.getClaimableKeys();
       return {
-        hasRecord: tt.hasRecord,
-        releasedScopes: tt.releasedScopes,
-        shown: Lt.shown,
-        scopes: [...tt.scopes],
-        rewardScopes: [...tt.rewardScopes],
-        unlocks: tt.unlocks,
-        claims: tt.claims,
-        counters: Gt,
-        xp: Rt.getXp(),
-        level: Rt.getLevel(),
-        unclaimed: et,
-        claimable: et.filter((ht => pt.isClaimableIn(ht, tt.rewardScopes))),
-        showcase: Lt.shown.getKnownKeys(tt.showcase),
-        creatorGames: tt.creatorGames,
-        creatorSet: tt.creatorSet,
-        companions: tt.companions,
-        ...!0 === tt.hidden && {
+        hasRecord: NN.hasRecord,
+        releasedScopes: NN.releasedScopes,
+        shown: tN.shown,
+        scopes: [...NN.scopes],
+        rewardScopes: [...NN.rewardScopes],
+        unlocks: NN.unlocks,
+        claims: NN.claims,
+        counters: HN,
+        xp: ON.getXp(),
+        level: ON.getLevel(),
+        unclaimed: FN,
+        claimable: FN.filter((eN => nN.isClaimableIn(eN, NN.rewardScopes))),
+        showcase: tN.shown.getKnownKeys(NN.showcase),
+        creatorGames: NN.creatorGames,
+        creatorSet: NN.creatorSet,
+        companions: NN.companions,
+        ...!0 === NN.hidden && {
           hidden: !0
         }
       }
     }
   },
-  45720: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      AchievementClientState: () => it,
-      achievementClientState: () => It
+  45633: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      AchievementClientState: () => hN,
+      achievementClientState: () => YN
     });
-    var Lt = ht(131),
-      Rt = ht(26),
-      At = ht(40227),
-      bt = ht(40956),
-      Ut = ht(40247),
-      Gt = ht(4129),
-      et = ht(45743),
-      kt = ht(45738),
-      mt = ht(45726),
-      Tt = ht(45731),
-      Ot = ht(2391),
-      rt = ht(1613),
-      ft = ht(1628);
-    class Kt {
+    var tN = eN(145),
+      ON = eN(27),
+      VN = eN(40229),
+      uN = eN(40990),
+      KN = eN(40249),
+      HN = eN(4177),
+      FN = eN(45668),
+      fN = eN(45665),
+      rN = eN(45641),
+      dN = eN(45649),
+      LN = eN(2428),
+      BN = eN(1650),
+      jN = eN(1662);
+    class TN {
       constructor() {
         this.listeners = new Set, this.held = []
       }
-      subscribe(tt) {
-        return this.listeners.add(tt), this.held.length > 0 && queueMicrotask((() => {
-          const tt = this.held;
+      subscribe(NN) {
+        return this.listeners.add(NN), this.held.length > 0 && queueMicrotask((() => {
+          const NN = this.held;
           this.held = [];
-          for (const pt of tt) this.tell(pt)
+          for (const nN of NN) this.tell(nN)
         })), () => {
-          this.listeners.delete(tt)
+          this.listeners.delete(NN)
         }
       }
-      emit(tt) {
-        0 === this.listeners.size ? this.held.push(tt) : this.tell(tt)
+      emit(NN) {
+        0 === this.listeners.size ? this.held.push(NN) : this.tell(NN)
       }
       dropHeld() {
         this.held = []
       }
-      tell(tt) {
-        for (const pt of this.listeners) pt(tt)
+      tell(NN) {
+        for (const nN of this.listeners) nN(NN)
       }
     }
-    class it {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : At.g;
-        this.sender = tt, this.qm = pt, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new Kt, this.backfills = new Kt, this.claimed = new Kt, this.announced = new Set, this.snapshot = this.buildSnapshot(qt())
+    class hN {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VN.c;
+        this.sender = NN, this.Jr = nN, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new TN, this.backfills = new TN, this.claimed = new TN, this.announced = new Set, this.snapshot = this.buildSnapshot(RN())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      subscribe(NN) {
+        return this.listeners.add(NN), () => {
+          this.listeners.delete(NN)
         }
       }
-      onUnlock(tt) {
-        return this.unlocks.subscribe(tt)
+      onUnlock(NN) {
+        return this.unlocks.subscribe(NN)
       }
-      onBackfill(tt) {
-        return this.backfills.subscribe(tt)
+      onBackfill(NN) {
+        return this.backfills.subscribe(NN)
       }
-      onClaimed(tt) {
-        return this.claimed.subscribe(tt)
+      onClaimed(NN) {
+        return this.claimed.subscribe(NN)
       }
-      setRequestSender(tt) {
-        const pt = this.sender;
-        return this.sender = tt, pt
+      setRequestSender(NN) {
+        const nN = this.sender;
+        return this.sender = NN, nN
       }
-      applyServerMessage(tt) {
-        const pt = (0, bt.f)(tt);
-        pt && this.apply(pt)
+      applyServerMessage(NN) {
+        const nN = (0, uN.g)(NN);
+        nN && this.apply(nN)
       }
-      setShowcase(tt) {
-        return tt.length <= Ut.e && new Set(tt).size === tt.length && tt.every((tt => Object.hasOwn(this.snapshot.unlocks, tt) && null !== this.snapshot.shown.getDefinition(tt))) && this.sendShown({
+      setShowcase(NN) {
+        return NN.length <= KN.h && new Set(NN).size === NN.length && NN.every((NN => Object.hasOwn(this.snapshot.unlocks, NN) && null !== this.snapshot.shown.getDefinition(NN))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...tt]
+          achKeys: [...NN]
         }, {
           ...this.snapshot,
-          showcase: [...tt]
+          showcase: [...NN]
         })
       }
-      claim(tt) {
-        const pt = [...new Set(tt)].filter((tt => this.snapshot.claimable.includes(tt)));
-        let ht = !1;
-        for (let Lt = 0; Lt < pt.length; Lt += bt.c) {
-          const tt = pt.slice(Lt, Lt + bt.c);
+      claim(NN) {
+        const nN = [...new Set(NN)].filter((NN => this.snapshot.claimable.includes(NN)));
+        let eN = !1;
+        for (let tN = 0; tN < nN.length; tN += uN.c) {
+          const NN = nN.slice(tN, tN + uN.c);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: tt
-            }, this.withClaimed(tt))) break;
-          ht = !0
+              achKeys: NN
+            }, this.withClaimed(NN))) break;
+          eN = !0
         }
-        return ht
+        return eN
       }
-      claimAll(tt) {
-        const pt = this.snapshot.claimable.filter((pt => {
-          var ht;
-          return null === tt || (null === (ht = (0, Gt.k)(pt)) || void 0 === ht ? void 0 : ht.scope) === tt
+      claimAll(NN) {
+        const nN = this.snapshot.claimable.filter((nN => {
+          var eN;
+          return null === NN || (null === (eN = (0, HN.l)(nN)) || void 0 === eN ? void 0 : eN.scope) === NN
         }));
-        return pt.length > 0 && this.sendShown({
+        return nN.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: tt
-        }, this.withClaimed(pt))
+          achScope: NN
+        }, this.withClaimed(nN))
       }
-      sendShown(tt, pt) {
-        const ht = this.snapshot;
-        return this.snapshot = pt, this.notify(), !!this.sender.send(tt) || (this.snapshot === pt && (this.snapshot = ht, this.notify()), !1)
+      sendShown(NN, nN) {
+        const eN = this.snapshot;
+        return this.snapshot = nN, this.notify(), !!this.sender.send(NN) || (this.snapshot === nN && (this.snapshot = eN, this.notify()), !1)
       }
-      apply(tt) {
-        switch (tt.achKind) {
+      apply(NN) {
+        switch (NN.achKind) {
           case "snapshot":
-            return void this.applySnapshot(tt);
+            return void this.applySnapshot(NN);
           case "unlock":
-            return void this.applyUnlock(tt);
+            return void this.applyUnlock(NN);
           case "claimed": {
-            const pt = (0, mt.e)(tt);
-            return this.markClaimed(pt.keys), this.claimed.emit(pt), void Rt.m.bm("achievementsClaimed")
+            const nN = (0, rN.c)(NN);
+            return this.markClaimed(nN.keys), this.claimed.emit(nN), void ON.k.dr("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -432,185 +432,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...tt.achCounters
+                ...NN.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const pt of tt.achKeys) this.announced.add(pt);
+            for (const nN of NN.achKeys) this.announced.add(nN);
             return void this.backfills.emit({
-              scope: tt.achScope,
-              keys: tt.achKeys
+              scope: NN.achScope,
+              keys: NN.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(tt.achShown)
+            return void this.applyShown(NN.achShown)
         }
       }
-      applyShown(tt) {
-        const pt = !tt;
-        if (pt !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), pt)
-            for (const tt of [this.unlocks, this.backfills, this.claimed]) tt.dropHeld();
+      applyShown(NN) {
+        const nN = !NN;
+        if (nN !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), nN)
+            for (const NN of [this.unlocks, this.backfills, this.claimed]) NN.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...qt(),
-            ...pt ? {
+            ...RN(),
+            ...nN ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(tt) {
-        var pt;
-        const ht = tt.achCreatorSet;
-        for (const Lt of this.announced) Object.hasOwn(tt.achUnlocks, Lt) || this.announced.delete(Lt);
+      applySnapshot(NN) {
+        var nN;
+        const eN = NN.achCreatorSet;
+        for (const tN of this.announced) Object.hasOwn(NN.achUnlocks, tN) || this.announced.delete(tN);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (pt = tt.achReleasedScopes) && void 0 !== pt ? pt : [],
-          scopes: tt.achScopes,
-          rewardScopes: tt.achRewardScopes,
-          unlocks: ot(tt.achUnlocks),
-          claims: ot(tt.achClaims),
-          counters: ot(tt.achCounters),
-          companions: ot(tt.achCompanions),
-          showcase: tt.achShowcase,
-          creatorGames: tt.achCreatorGames.map((tt => {
+          releasedScopes: null !== (nN = NN.achReleasedScopes) && void 0 !== nN ? nN : [],
+          scopes: NN.achScopes,
+          rewardScopes: NN.achRewardScopes,
+          unlocks: XN(NN.achUnlocks),
+          claims: XN(NN.achClaims),
+          counters: XN(NN.achCounters),
+          companions: XN(NN.achCompanions),
+          showcase: NN.achShowcase,
+          creatorGames: NN.achCreatorGames.map((NN => {
             let {
-              achScope: pt,
-              achGameName: ht,
-              achPlayedAt: Lt
-            } = tt;
+              achScope: nN,
+              achGameName: eN,
+              achPlayedAt: tN
+            } = NN;
             return {
-              scope: pt,
-              name: ht,
-              playedAt: Lt
+              scope: nN,
+              name: eN,
+              playedAt: tN
             }
           })),
-          creatorSet: ht && {
+          creatorSet: eN && {
             game: {
-              scope: ht.achScope,
-              name: ht.achGameName
+              scope: eN.achScope,
+              name: eN.achGameName
             },
-            achievements: ht.achAchievements.map((tt => {
+            achievements: eN.achAchievements.map((NN => {
               let {
-                achId: pt,
-                achTitle: ht,
-                achDescription: Lt,
-                achTarget: Rt
-              } = tt;
+                achId: nN,
+                achTitle: eN,
+                achDescription: tN,
+                achTarget: ON
+              } = NN;
               return {
-                id: pt,
-                title: ht,
-                description: Lt,
-                ...null === Rt ? {} : {
-                  target: Rt
+                id: nN,
+                title: eN,
+                description: tN,
+                ...null === ON ? {} : {
+                  target: ON
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(tt) {
+      applyUnlock(NN) {
         const {
-          achKey: pt
-        } = tt;
-        if (this.announced.has(pt)) return;
-        this.announced.add(pt);
-        const ht = {
+          achKey: nN
+        } = NN;
+        if (this.announced.has(nN)) return;
+        this.announced.add(nN);
+        const eN = {
             ...this.snapshot.unlocks,
-            [pt]: tt.achUnlockedAt
+            [nN]: NN.achUnlockedAt
           },
-          Lt = (0, et.e)(this.qm, pt, this.snapshot.showcase),
-          Rt = this.withCreatorGameFirst(pt, tt.achUnlockedAt),
-          At = tt.achWith,
-          bt = null === At ? this.snapshot.companions : {
+          tN = (0, FN.e)(this.Jr, nN, this.snapshot.showcase),
+          ON = this.withCreatorGameFirst(nN, NN.achUnlockedAt),
+          VN = NN.achWith,
+          uN = null === VN ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [pt]: At
+            [nN]: VN
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: ht,
-          showcase: Lt,
-          creatorGames: Rt,
-          companions: bt
+          unlocks: eN,
+          showcase: tN,
+          creatorGames: ON,
+          companions: uN
         }), this.notify(), this.unlocks.emit({
-          key: pt,
-          unlockedAt: tt.achUnlockedAt,
-          companion: At
+          key: nN,
+          unlockedAt: NN.achUnlockedAt,
+          companion: VN
         })
       }
-      markClaimed(tt) {
-        const pt = this.withClaimed(tt);
-        pt !== this.snapshot && (this.snapshot = pt, this.notify())
+      markClaimed(NN) {
+        const nN = this.withClaimed(NN);
+        nN !== this.snapshot && (this.snapshot = nN, this.notify())
       }
-      withClaimed(tt) {
-        const pt = tt.filter((tt => !Object.hasOwn(this.snapshot.claims, tt)));
-        if (0 === pt.length) return this.snapshot;
-        const ht = Math.floor(Date.now() / 1e3),
-          Lt = ot(this.snapshot.claims);
-        for (const Rt of pt) Lt[Rt] = ht;
+      withClaimed(NN) {
+        const nN = NN.filter((NN => !Object.hasOwn(this.snapshot.claims, NN)));
+        if (0 === nN.length) return this.snapshot;
+        const eN = Math.floor(Date.now() / 1e3),
+          tN = XN(this.snapshot.claims);
+        for (const ON of nN) tN[ON] = eN;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: Lt
+          claims: tN
         })
       }
-      withCreatorGameFirst(tt, pt) {
-        var ht;
+      withCreatorGameFirst(NN, nN) {
+        var eN;
         const {
-          creatorGames: Lt,
-          creatorSet: Rt
-        } = this.snapshot, At = null === (ht = (0, Gt.k)(tt)) || void 0 === ht ? void 0 : ht.scope;
-        if (!Rt || At !== Rt.game.scope) return Lt;
-        const bt = Lt.filter((tt => tt.scope !== At));
+          creatorGames: tN,
+          creatorSet: ON
+        } = this.snapshot, VN = null === (eN = (0, HN.l)(NN)) || void 0 === eN ? void 0 : eN.scope;
+        if (!ON || VN !== ON.game.scope) return tN;
+        const uN = tN.filter((NN => NN.scope !== VN));
         return [{
-          scope: At,
-          name: Rt.game.name,
-          playedAt: pt
-        }, ...bt].slice(0, Ut.h)
+          scope: VN,
+          name: ON.game.name,
+          playedAt: nN
+        }, ...uN].slice(0, KN.o)
       }
-      buildSnapshot(tt) {
-        return (0, Tt.d)(tt, this.qm)
+      buildSnapshot(NN) {
+        return (0, dN.e)(NN, this.Jr)
       }
       notify() {
-        for (const tt of this.listeners) tt()
+        for (const NN of this.listeners) NN()
       }
     }
 
-    function qt() {
+    function RN() {
       return {
         hasRecord: !1,
-        releasedScopes: kt.e.releasedSets,
+        releasedScopes: fN.e.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, Lt.g)(),
-        claims: (0, Lt.g)(),
-        counters: (0, Lt.g)(),
+        unlocks: (0, tN.g)(),
+        claims: (0, tN.g)(),
+        counters: (0, tN.g)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, Lt.g)()
+        companions: (0, tN.g)()
       }
     }
 
-    function ot(tt) {
-      const pt = (0, Lt.g)();
-      for (const ht in tt) pt[ht] = tt[ht];
-      return pt
+    function XN(NN) {
+      const nN = (0, tN.g)();
+      for (const eN in NN) nN[eN] = NN[eN];
+      return nN
     }
-    const It = new it(new class {
+    const YN = new hN(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, ft.b.subscribe("connectedGameChanged", (() => {
-          (0, rt.d)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, jN.b.subscribe("connectedGameChanged", (() => {
+          (0, BN.b)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(tt) {
-        if (null === (0, rt.d)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, rt.d)().websocketUrl), this.queued.push(tt);
+      send(NN) {
+        if (null === (0, BN.b)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, BN.b)().websocketUrl), this.queued.push(NN);
         try {
           this.flush()
-        } catch (pt) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", pt), !1
+        } catch (nN) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", nN), !1
         }
         return !0
       }
@@ -618,177 +618,177 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const tt = Date.now();
-        for (; this.sentAtMs.length > 0 && tt - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const NN = Date.now();
+        for (; this.sentAtMs.length > 0 && NN - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const pt = this.queued.shift();
-          Ot.gameBridge.send("achievementRequest", pt), this.sentAtMs.push(tt)
+          const nN = this.queued.shift();
+          LN.gameBridge.send("achievementRequest", nN), this.sentAtMs.push(NN)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (tt) {
-            this.dropQueued(), console.warn("Dropped achievement requests", tt)
+          } catch (NN) {
+            this.dropQueued(), console.warn("Dropped achievement requests", NN)
           }
-        }), this.sentAtMs[0] + 1e4 - tt))
+        }), this.sentAtMs[0] + 1e4 - NN))
       }
     })
   },
-  45738: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => kt,
-      h: () => Gt,
-      i: () => et
+  45665: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => fN,
+      h: () => HN,
+      i: () => FN
     });
-    var Lt = ht(40231),
-      Rt = ht(4142),
-      At = ht(4129),
-      bt = ht(4137);
+    var tN = eN(40235),
+      ON = eN(4192),
+      VN = eN(4177),
+      uN = eN(4183);
 
-    function Ut(tt) {
-      return (0, Rt.g)() || Lt.i.includes(tt)
+    function KN(NN) {
+      return (0, ON.d)() || tN.k.includes(NN)
     }
 
-    function Gt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, Rt.g)() || (0, Lt.f)(tt, pt, ht)
+    function HN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, ON.d)() || (0, tN.g)(NN, nN, eN)
     }
 
-    function et(tt, pt) {
-      return pt === bt.db || (0, At.j)(pt) || ("all" === tt || tt.includes(pt)) && Ut(pt)
+    function FN(NN, nN) {
+      return nN === uN.bb || (0, VN.j)(nN) || ("all" === NN || NN.includes(nN)) && KN(nN)
     }
-    const kt = {
+    const fN = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, Rt.g)() ? "all" : [],
+      releasedSets: (0, ON.d)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(kt)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(fN)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  45734: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => ft
+  45656: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => jN
     });
-    var Lt = ht(131),
-      Rt = ht(45738),
-      At = ht(4129),
-      bt = ht(40227),
-      Ut = ht(4137);
+    var tN = eN(145),
+      ON = eN(45665),
+      VN = eN(4177),
+      uN = eN(40229),
+      KN = eN(4183);
 
-    function Gt(tt) {
-      return (0, Ut.cb)(tt, Number.POSITIVE_INFINITY)
+    function HN(NN) {
+      return (0, KN.ab)(NN, Number.POSITIVE_INFINITY)
     }
 
-    function et(tt) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gt(tt)).reduce(((pt, ht) => pt + (0, Ut.ab)(tt.achievements[ht])), 0)
+    function FN(NN) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HN(NN)).reduce(((nN, eN) => nN + (0, KN.$)(NN.achievements[eN])), 0)
     }
 
-    function kt(tt, pt, ht) {
-      return Gt(tt).filter((Lt => {
-        const Rt = tt.achievements[Lt].progress;
-        return (null === Rt || void 0 === Rt ? void 0 : Rt.counter) === pt && Rt.target > ht
+    function fN(NN, nN, eN) {
+      return HN(NN).filter((tN => {
+        const ON = NN.achievements[tN].progress;
+        return (null === ON || void 0 === ON ? void 0 : ON.counter) === nN && ON.target > eN
       }))
     }
 
-    function mt(tt) {
-      const pt = pt => (0, Rt.h)(tt.scope, pt),
-        ht = pt => (0, Rt.h)(tt.scope, pt, "counter");
-      return Object.keys(tt.achievements).every(pt) && Object.keys(tt.counters).every(ht) ? tt : {
-        ...tt,
-        achievements: (0, Lt.j)(tt.achievements, pt),
-        counters: (0, Lt.j)(tt.counters, ht)
+    function rN(NN) {
+      const nN = nN => (0, ON.h)(NN.scope, nN),
+        eN = nN => (0, ON.h)(NN.scope, nN, "counter");
+      return Object.keys(NN.achievements).every(nN) && Object.keys(NN.counters).every(eN) ? NN : {
+        ...NN,
+        achievements: (0, tN.k)(NN.achievements, nN),
+        counters: (0, tN.k)(NN.counters, eN)
       }
     }
-    class Tt {
-      constructor(tt, pt) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = tt => (0, At.j)(tt) || null !== this.shown.getAchievementSet(tt), this.isKeyShown = tt => {
-          var pt;
-          const ht = null === (pt = (0, At.k)(tt)) || void 0 === pt ? void 0 : pt.scope;
-          return void 0 !== ht && ((0, At.j)(ht) || null !== this.shown.getDefinition(tt))
-        }, this.isCounterShown = tt => {
-          const pt = (0, At.k)(tt);
-          if (!pt) return !1;
-          if ((0, At.j)(pt.scope)) return !0;
-          const ht = this.shown.getAchievementSet(pt.scope);
-          return null !== ht && Object.hasOwn(ht.counters, pt.name)
+    class dN {
+      constructor(NN, nN) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = NN => (0, VN.j)(NN) || null !== this.shown.getAchievementSet(NN), this.isKeyShown = NN => {
+          var nN;
+          const eN = null === (nN = (0, VN.l)(NN)) || void 0 === nN ? void 0 : nN.scope;
+          return void 0 !== eN && ((0, VN.j)(eN) || null !== this.shown.getDefinition(NN))
+        }, this.isCounterShown = NN => {
+          const nN = (0, VN.l)(NN);
+          if (!nN) return !1;
+          if ((0, VN.j)(nN.scope)) return !0;
+          const eN = this.shown.getAchievementSet(nN.scope);
+          return null !== eN && Object.hasOwn(eN.counters, nN.name)
         };
-        const ht = tt.sets.filter((ht => ht !== tt.globalSet && (0, Rt.i)(pt, ht.scope))).map(mt),
-          Lt = function(tt, pt) {
-            const ht = pt.reduce(((tt, pt) => tt + Gt(pt).length), 0),
-              Lt = pt.filter((tt => Gt(tt).length > 0)).length,
-              Rt = [...kt(tt, "achievements_unlocked", ht), ...kt(tt, "games_mastered", Lt)],
-              At = Gt(tt).flatMap((pt => {
-                const ht = tt.achievements[pt].progress;
-                return "achievement_xp" === (null === ht || void 0 === ht ? void 0 : ht.counter) ? [{
-                  id: pt,
-                  target: ht.target
+        const eN = NN.sets.filter((eN => eN !== NN.globalSet && (0, ON.i)(nN, eN.scope))).map(rN),
+          tN = function(NN, nN) {
+            const eN = nN.reduce(((NN, nN) => NN + HN(nN).length), 0),
+              tN = nN.filter((NN => HN(NN).length > 0)).length,
+              ON = [...fN(NN, "achievements_unlocked", eN), ...fN(NN, "games_mastered", tN)],
+              VN = HN(NN).flatMap((nN => {
+                const eN = NN.achievements[nN].progress;
+                return "achievement_xp" === (null === eN || void 0 === eN ? void 0 : eN.counter) ? [{
+                  id: nN,
+                  target: eN.target
                 }] : []
-              })).sort(((tt, pt) => tt.target - pt.target)),
-              bt = Gt(tt).filter((tt => !Rt.includes(tt) && !At.some((pt => pt.id === tt))));
-            let mt = et(tt, bt) + pt.reduce(((tt, pt) => tt + et(pt)), 0),
-              Tt = 0;
-            for (; Tt < At.length && At[Tt].target <= mt;) mt += (0, Ut.ab)(tt.achievements[At[Tt].id]), Tt++;
-            if (Rt.push(...At.slice(Tt).map((tt => tt.id))), 0 === Rt.length) return tt;
-            const Ot = {
-              ...tt.achievements
+              })).sort(((NN, nN) => NN.target - nN.target)),
+              uN = HN(NN).filter((NN => !ON.includes(NN) && !VN.some((nN => nN.id === NN))));
+            let rN = FN(NN, uN) + nN.reduce(((NN, nN) => NN + FN(nN)), 0),
+              dN = 0;
+            for (; dN < VN.length && VN[dN].target <= rN;) rN += (0, KN.$)(NN.achievements[VN[dN].id]), dN++;
+            if (ON.push(...VN.slice(dN).map((NN => NN.id))), 0 === ON.length) return NN;
+            const LN = {
+              ...NN.achievements
             };
-            for (const Ut of Rt) delete Ot[Ut];
+            for (const KN of ON) delete LN[KN];
             return {
-              ...tt,
-              achievements: Ot
+              ...NN,
+              achievements: LN
             }
-          }(mt(tt.globalSet), ht),
-          Tt = [Lt, ...ht],
-          Ot = Tt.length === tt.sets.length && Tt.every((pt => tt.sets.includes(pt)));
-        this.shown = Ot ? tt : new bt.c(Tt), this.scopes = Tt.map((tt => {
+          }(rN(NN.globalSet), eN),
+          dN = [tN, ...eN],
+          LN = dN.length === NN.sets.length && dN.every((nN => NN.sets.includes(nN)));
+        this.shown = LN ? NN : new uN.b(dN), this.scopes = dN.map((NN => {
           let {
-            scope: pt
-          } = tt;
-          return pt
+            scope: nN
+          } = NN;
+          return nN
         }))
       }
     }
-    const Ot = new WeakMap,
-      rt = 16;
+    const LN = new WeakMap,
+      BN = 16;
 
-    function ft(tt, pt) {
-      const ht = "all" === pt ? "*" : [...pt].sort().join(",");
-      let Lt = Ot.get(tt);
-      Lt || (Lt = new Map, Ot.set(tt, Lt));
-      let Rt = Lt.get(ht);
-      return Rt || (Lt.size >= rt && Lt.clear(), Rt = new Tt(tt, pt), Lt.set(ht, Rt)), Rt
+    function jN(NN, nN) {
+      const eN = "all" === nN ? "*" : [...nN].sort().join(",");
+      let tN = LN.get(NN);
+      tN || (tN = new Map, LN.set(NN, tN));
+      let ON = tN.get(eN);
+      return ON || (tN.size >= BN && tN.clear(), ON = new dN(NN, nN), tN.set(eN, ON)), ON
     }
   },
-  45743: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut
+  45668: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN
     });
-    var Lt = ht(4129),
-      Rt = ht(4137);
+    var tN = eN(4177),
+      ON = eN(4183);
 
-    function At(tt, pt) {
-      var ht, At;
-      const bt = (0, Lt.k)(pt),
-        Ut = bt && tt.getAchievementSet(bt.scope),
-        Gt = null === (ht = tt.getDefinition(pt)) || void 0 === ht || null === (At = ht.progress) || void 0 === At ? void 0 : At.counter;
-      return Ut && void 0 !== Gt ? (0, Rt.X)(Ut, Gt).map((tt => (0, Lt.i)(Ut.scope, tt))) : []
+    function VN(NN, nN) {
+      var eN, VN;
+      const uN = (0, tN.l)(nN),
+        KN = uN && NN.getAchievementSet(uN.scope),
+        HN = null === (eN = NN.getDefinition(nN)) || void 0 === eN || null === (VN = eN.progress) || void 0 === VN ? void 0 : VN.counter;
+      return KN && void 0 !== HN ? (0, ON.W)(KN, HN).map((NN => (0, tN.h)(KN.scope, NN))) : []
     }
 
-    function bt(tt, pt, ht) {
-      const Lt = tt.indexOf(pt);
-      return Lt >= 0 && Lt < tt.indexOf(ht) ? ht : pt
+    function uN(NN, nN, eN) {
+      const tN = NN.indexOf(nN);
+      return tN >= 0 && tN < NN.indexOf(eN) ? eN : nN
     }
 
-    function Ut(tt, pt, ht) {
-      const Lt = At(tt, pt),
-        Rt = ht.map((tt => bt(Lt, tt, pt)));
-      return [...new Set(Rt)]
+    function KN(NN, nN, eN) {
+      const tN = VN(NN, nN),
+        ON = eN.map((NN => uN(tN, NN, nN)));
+      return [...new Set(ON)]
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

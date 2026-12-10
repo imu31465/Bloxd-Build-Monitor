@@ -1,335 +1,335 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  11514: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut
+  11692: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => KN
     });
-    var Lt = ht(22),
-      Rt = ht(1418),
-      At = ht(7327),
-      bt = ht(1504);
+    var tN = eN(21),
+      ON = eN(1441),
+      VN = eN(7421),
+      uN = eN(1521);
 
-    function Ut(tt) {
+    function KN(NN) {
       let {
-        note: pt
-      } = tt;
+        note: nN
+      } = NN;
       const {
-        t: ht
-      } = (0, Rt.A)(), {
-        clientEscMenuOptions: Ut
-      } = (0, Lt.l)(["clientEscMenuOptions"]);
-      return (0, bt.jsx)(At.c, {
-        label: ht("touchSettings:actionButtons"),
-        checked: Ut.touchActionButtons,
-        onClick: tt => {
-          Lt.b.setClientEscMenuOptions({
-            touchActionButtons: tt
+        t: eN
+      } = (0, ON.D)(), {
+        clientEscMenuOptions: KN
+      } = (0, tN.s)(["clientEscMenuOptions"]);
+      return (0, uN.jsx)(VN.e, {
+        label: eN("touchSettings:actionButtons"),
+        checked: KN.touchActionButtons,
+        onClick: NN => {
+          tN.d.setClientEscMenuOptions({
+            touchActionButtons: NN
           })
         },
-        circleInfoText: ht("touchSettings:actionButtonsInfo"),
-        note: pt
+        circleInfoText: eN("touchSettings:actionButtonsInfo"),
+        note: nN
       })
     }
   },
-  11501: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => wh,
-      e: () => Nh
+  11685: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => xe,
+      i: () => le
     });
-    var Lt = ht(1418),
-      Rt = ht(64),
-      At = ht(2363),
-      bt = ht(2370),
-      Ut = ht(1330),
-      Gt = ht.n(Ut),
-      et = ht(1762),
-      kt = ht(22),
-      mt = ht(97),
-      Tt = ht(764),
-      Ot = ht(7327),
-      rt = ht(3941),
-      ft = ht(914),
-      Kt = ht(2376),
-      it = ht(2378),
-      qt = ht(11506),
-      ot = ht(11514),
-      It = ht(424),
-      Qt = ht(1504);
-    const Yt = {
+    var tN = eN(1441),
+      ON = eN(77),
+      VN = eN(2400),
+      uN = eN(2409),
+      KN = eN(1354),
+      HN = eN.n(KN),
+      FN = eN(1797),
+      fN = eN(21),
+      rN = eN(125),
+      dN = eN(787),
+      LN = eN(7421),
+      BN = eN(4004),
+      jN = eN(935),
+      TN = eN(2412),
+      hN = eN(2416),
+      RN = eN(11689),
+      XN = eN(11692),
+      YN = eN(435),
+      gN = eN(1521);
+    const JN = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
-    var Bt = ht(1797),
-      Dt = ht(11523),
-      Mt = ht(4e3),
-      Ct = ht(4073);
-    var jt = ht(11528);
-    var lt = ht(1631),
-      Xt = ht(11531),
-      st = ht(1716),
-      dt = ht(1679),
-      Wt = ht(11537);
+    var iN = eN(1842),
+      wN = eN(11700),
+      ZN = eN(4064),
+      bN = eN(4121);
+    var GN = eN(11707);
+    var sN = eN(1666),
+      cN = eN(11711),
+      oN = eN(1745),
+      yN = eN(1709),
+      CN = eN(11719);
 
-    function ut(tt) {
+    function MN(NN) {
       let {
-        className: pt,
-        keepPlace: ht
-      } = tt;
-      return ht ? (0, Qt.jsx)("div", {
-        className: Gt()(pt, "Placeholder")
+        className: nN,
+        keepPlace: eN
+      } = NN;
+      return eN ? (0, gN.jsx)("div", {
+        className: HN()(nN, "Placeholder")
       }) : null
     }
 
-    function Pt(tt) {
+    function DN(NN) {
       let {
-        id: pt,
-        elements: ht,
-        actionButtons: Rt,
-        keyNames: At,
-        className: bt,
-        keepPlace: Ut,
-        onHidden: Gt
-      } = tt;
+        id: nN,
+        elements: eN,
+        actionButtons: ON,
+        keyNames: VN,
+        className: uN,
+        keepPlace: KN,
+        onHidden: HN
+      } = NN;
       const {
-        t: kt
-      } = (0, Lt.A)();
-      if (!Wt.h[pt].hide) return (0, Qt.jsx)(ut, {
-        className: bt,
-        keepPlace: Ut
+        t: fN
+      } = (0, tN.D)();
+      if (!CN.j[nN].hide) return (0, gN.jsx)(MN, {
+        className: uN,
+        keepPlace: KN
       });
-      const mt = (0, Mt.w)(ht, pt);
-      return (0, Qt.jsx)(et.S, {
-        className: bt,
-        ariaLabel: kt(mt ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, Wt.t)(pt, Rt, kt, At)
+      const rN = (0, ZN.v)(eN, nN);
+      return (0, gN.jsx)(FN.bb, {
+        className: uN,
+        ariaLabel: fN(rN ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, CN.C)(nN, ON, fN, VN)
         }),
-        pressed: !mt,
+        pressed: !rN,
         onClick: () => {
-          Gt(pt, !mt)
+          HN(nN, !rN)
         },
-        children: (0, Qt.jsx)(dt.e, {
-          name: mt ? "eye-slash" : "eye"
+        children: (0, gN.jsx)(yN.d, {
+          name: rN ? "eye-slash" : "eye"
         })
       })
     }
 
-    function gt(tt) {
+    function pN(NN) {
       let {
-        id: pt,
-        elements: ht,
-        actionButtons: Rt,
-        keyNames: At,
-        className: bt,
-        keepPlace: Ut,
-        onlyWhenMoved: Gt,
-        locked: kt,
-        onReset: mt
-      } = tt;
+        id: nN,
+        elements: eN,
+        actionButtons: ON,
+        keyNames: VN,
+        className: uN,
+        keepPlace: KN,
+        onlyWhenMoved: HN,
+        locked: fN,
+        onReset: rN
+      } = NN;
       const {
-        t: Tt
-      } = (0, Lt.A)(), Ot = (0, Mt.P)(ht[pt]);
-      return Gt && Ot ? (0, Qt.jsx)(ut, {
-        className: bt,
-        keepPlace: Ut
-      }) : (0, Qt.jsx)(et.S, {
-        className: bt,
-        disabled: Ot || kt,
-        ariaLabel: Tt("hudLayout:resetElement", {
-          name: (0, Wt.t)(pt, Rt, Tt, At)
+        t: dN
+      } = (0, tN.D)(), LN = (0, ZN.N)(eN[nN]);
+      return HN && LN ? (0, gN.jsx)(MN, {
+        className: uN,
+        keepPlace: KN
+      }) : (0, gN.jsx)(FN.bb, {
+        className: uN,
+        disabled: LN || fN,
+        ariaLabel: dN("hudLayout:resetElement", {
+          name: (0, CN.C)(nN, ON, dN, VN)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: pt
+          value: nN
         },
-        onClick: tt => {
-          Gt && Zt(tt.currentTarget), mt(pt)
+        onClick: NN => {
+          HN && kN(NN.currentTarget), rN(nN)
         },
-        children: (0, Qt.jsx)(dt.e, {
+        children: (0, gN.jsx)(yN.d, {
           name: "rotate-left"
         })
       })
     }
 
-    function Ft(tt) {
+    function vN(NN) {
       let {
-        id: pt,
-        actionButtons: ht,
-        keyNames: Rt,
-        className: At,
-        keepPlace: bt,
-        locked: Ut,
-        lockable: Gt,
-        onLocked: kt
-      } = tt;
+        id: nN,
+        actionButtons: eN,
+        keyNames: ON,
+        className: VN,
+        keepPlace: uN,
+        locked: KN,
+        lockable: HN,
+        onLocked: fN
+      } = NN;
       const {
-        t: mt
-      } = (0, Lt.A)();
-      return Gt || Ut ? (0, Qt.jsx)(et.S, {
-        className: At,
-        ariaLabel: mt(Ut ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, Wt.t)(pt, ht, mt, Rt)
+        t: rN
+      } = (0, tN.D)();
+      return HN || KN ? (0, gN.jsx)(FN.bb, {
+        className: VN,
+        ariaLabel: rN(KN ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, CN.C)(nN, eN, rN, ON)
         }),
-        pressed: Ut,
-        active: Ut,
+        pressed: KN,
+        active: KN,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${Ut?"unlock":"lock"}:${pt}`
+          value: `${KN?"unlock":"lock"}:${nN}`
         },
         onClick: () => {
-          kt(pt, !Ut)
+          fN(nN, !KN)
         },
-        children: (0, Qt.jsx)(dt.e, {
-          name: Ut ? "lock" : "lock-open"
+        children: (0, gN.jsx)(yN.d, {
+          name: KN ? "lock" : "lock-open"
         })
-      }) : (0, Qt.jsx)(ut, {
-        className: At,
-        keepPlace: bt
+      }) : (0, gN.jsx)(MN, {
+        className: VN,
+        keepPlace: uN
       })
     }
 
-    function nt(tt) {
+    function IN(NN) {
       let {
-        className: pt,
-        open: ht,
-        name: Rt,
-        onToggle: At
-      } = tt;
+        className: nN,
+        open: eN,
+        name: ON,
+        onToggle: VN
+      } = NN;
       const {
-        t: bt
-      } = (0, Lt.A)();
-      return (0, Qt.jsx)(et.S, {
-        className: pt,
-        ariaLabel: bt(ht ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: Rt
+        t: uN
+      } = (0, tN.D)();
+      return (0, gN.jsx)(FN.bb, {
+        className: nN,
+        ariaLabel: uN(eN ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: ON
         }),
-        pressed: ht,
+        pressed: eN,
         analyticsClick: {
           id: "hud_layout.children",
-          value: ht ? "close" : "open"
+          value: eN ? "close" : "open"
         },
         onClick: () => {
-          At(!ht)
+          VN(!eN)
         },
-        children: (0, Qt.jsx)(dt.e, {
-          name: ht ? "angle-up" : "angle-down"
+        children: (0, gN.jsx)(yN.d, {
+          name: eN ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function vt(tt, pt) {
-      var ht;
-      tt.contains(document.activeElement) && pt.focus({
+    function SN(NN, nN) {
+      var eN;
+      NN.contains(document.activeElement) && nN.focus({
         preventScroll: !0
-      }), null === (ht = (0, st.g)()) || void 0 === ht || ht.handOverPadFocus(tt, pt)
+      }), null === (eN = (0, oN.f)()) || void 0 === eN || eN.handOverPadFocus(NN, nN)
     }
 
-    function Zt(tt) {
-      const pt = tt.closest("[data-hud-row]"),
-        ht = null === pt || void 0 === pt ? void 0 : pt.querySelector(".HudElementRowName");
-      return !(!pt || !ht) && (vt(pt, ht), !0)
+    function kN(NN) {
+      const nN = NN.closest("[data-hud-row]"),
+        eN = null === nN || void 0 === nN ? void 0 : nN.querySelector(".HudElementRowName");
+      return !(!nN || !eN) && (SN(nN, eN), !0)
     }
-    const yt = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+    const UN = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
 
-    function Nt(tt, pt) {
-      return "joystick" === tt && !pt
+    function QN(NN, nN) {
+      return "joystick" === NN && !nN
     }
 
-    function wt() {
+    function lN() {
       const {
-        t: tt
-      } = (0, Lt.A)();
-      return (0, Qt.jsx)(et.S, {
+        t: NN
+      } = (0, tN.D)();
+      return (0, gN.jsx)(FN.bb, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: tt => {
-          const pt = tt.currentTarget;
-          if (!Zt(pt)) {
-            const tt = function(tt) {
-              var pt, ht;
-              const Lt = [tt.previousElementSibling, tt.nextElementSibling].find((tt => tt instanceof HTMLElement && tt.matches(yt)));
-              return null !== (pt = null !== Lt && void 0 !== Lt ? Lt : null === (ht = tt.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === ht ? void 0 : ht.querySelector(`:is(${yt}):not(.HudFixJoystickButton)`)) && void 0 !== pt ? pt : null
-            }(pt);
-            tt && vt(pt, tt)
+        onClick: NN => {
+          const nN = NN.currentTarget;
+          if (!kN(nN)) {
+            const NN = function(NN) {
+              var nN, eN;
+              const tN = [NN.previousElementSibling, NN.nextElementSibling].find((NN => NN instanceof HTMLElement && NN.matches(UN)));
+              return null !== (nN = null !== tN && void 0 !== tN ? tN : null === (eN = NN.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === eN ? void 0 : eN.querySelector(`:is(${UN}):not(.HudFixJoystickButton)`)) && void 0 !== nN ? nN : null
+            }(nN);
+            NN && SN(nN, NN)
           }
-          kt.b.setClientEscMenuOptions({
+          fN.d.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: tt("hudLayout:fixJoystick")
+        children: NN("hudLayout:fixJoystick")
       })
     }
-    var xt = ht(77),
-      Ht = ht(1490),
-      Vt = ht(4547),
-      ct = ht(5143),
-      zt = ht(11541),
-      Et = ht(11544),
-      St = ht(4066),
-      Jt = ht(4079),
-      tp = ht(5543),
-      pp = ht(432),
-      hp = ht(11549);
-    const Lp = tt => ({
-      [Wt.e]: tt
+    var xN = eN(99),
+      aN = eN(1507),
+      PN = eN(4651),
+      EN = eN(5229),
+      mN = eN(11721),
+      WN = eN(11727),
+      zN = eN(4119),
+      qN = eN(4130),
+      AN = eN(5629),
+      Nn = eN(448),
+      nn = eN(11735);
+    const en = NN => ({
+      [CN.g]: NN
     });
 
-    function Rp(tt) {
+    function tn(NN) {
       let {
-        id: pt,
-        slot: ht,
-        icon: Lt,
-        label: At,
-        hidden: bt,
-        className: Ut,
-        face: et
-      } = tt;
-      const kt = (0, Rt.useRef)(null);
-      return (0, Rt.useLayoutEffect)((() => {
-        et && kt.current && (0, hp.q)(kt.current, et)
-      }), [et]), (0, Qt.jsxs)("div", {
-        className: Gt()("TouchKeyHit", `TouchSlot${ht}`, Ut, {
-          HudPreviewGhost: bt.has(pt)
+        id: nN,
+        slot: eN,
+        icon: tN,
+        label: VN,
+        hidden: uN,
+        className: KN,
+        face: FN
+      } = NN;
+      const fN = (0, ON.useRef)(null);
+      return (0, ON.useLayoutEffect)((() => {
+        FN && fN.current && (0, nn.l)(fN.current, FN)
+      }), [FN]), (0, gN.jsxs)("div", {
+        className: HN()("TouchKeyHit", `TouchSlot${eN}`, KN, {
+          HudPreviewGhost: uN.has(nN)
         }),
-        ...Lp(pt),
-        children: [et && (0, Qt.jsx)("div", {
-          ref: kt,
-          className: Gt()("TouchKey", {
-            Labelled: et.classList.contains("Labelled")
+        ...en(nN),
+        children: [FN && (0, gN.jsx)("div", {
+          ref: fN,
+          className: HN()("TouchKey", {
+            Labelled: FN.classList.contains("Labelled")
           })
-        }), !et && (0, Qt.jsxs)("div", {
-          className: Gt()("TouchKey", {
-            Labelled: void 0 !== At
+        }), !FN && (0, gN.jsxs)("div", {
+          className: HN()("TouchKey", {
+            Labelled: void 0 !== VN
           }),
-          children: [Lt && (0, Qt.jsx)(dt.e, {
-            name: Lt
-          }), void 0 !== At && (0, Qt.jsx)("span", {
+          children: [tN && (0, gN.jsx)(yN.d, {
+            name: tN
+          }), void 0 !== VN && (0, gN.jsx)("span", {
             className: "TouchKeyLabel",
-            children: At
+            children: VN
           })]
         })]
       })
     }
 
-    function Ap(tt) {
+    function On(NN) {
       let {
-        item: pt,
-        selected: ht
-      } = tt;
-      const Lt = (0, Rt.useRef)(null);
-      return (0, Rt.useLayoutEffect)((() => {
-        Lt.current && (0, hp.q)(Lt.current, pt)
-      }), [pt]), (0, Qt.jsx)("div", {
-        ref: Lt,
-        className: Gt()("InvenItem", {
-          Selected: ht
+        item: nN,
+        selected: eN
+      } = NN;
+      const tN = (0, ON.useRef)(null);
+      return (0, ON.useLayoutEffect)((() => {
+        tN.current && (0, nn.l)(tN.current, nN)
+      }), [nN]), (0, gN.jsx)("div", {
+        ref: tN,
+        className: HN()("InvenItem", {
+          Selected: eN
         })
       })
     }
-    const bp = {
+    const Vn = {
         emotes: "face-smile",
         perspective: "video",
         scoreboard: "list",
@@ -338,151 +338,151 @@ export const modules = {
         invite: "user-plus",
         settings: "gear"
       },
-      Up = tt => void 0 === tt ? {} : {
+      un = NN => void 0 === NN ? {} : {
         style: {
-          "--parked": tt
+          "--parked": NN
         }
       };
 
-    function Gp(tt) {
+    function Kn(NN) {
       let {
-        id: pt,
-        hidden: ht,
-        parked: Lt,
-        unslotted: Rt = !1
-      } = tt;
-      return (0, Qt.jsx)("div", {
-        className: Gt()("TopRightIcon", Jt.q[pt], {
-          HudPreviewGhost: ht.has(pt),
-          [St.b]: void 0 !== Lt,
-          [St.e]: Rt
+        id: nN,
+        hidden: eN,
+        parked: tN,
+        unslotted: ON = !1
+      } = NN;
+      return (0, gN.jsx)("div", {
+        className: HN()("TopRightIcon", qN.o[nN], {
+          HudPreviewGhost: eN.has(nN),
+          [zN.d]: void 0 !== tN,
+          [zN.h]: ON
         }),
-        ...Up(Lt),
-        children: (0, Qt.jsx)("div", {
+        ...un(tN),
+        children: (0, gN.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...Lp(pt),
-          children: (0, Qt.jsx)("div", {
+          ...en(nN),
+          children: (0, gN.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, Qt.jsx)(dt.e, {
-              name: bp[pt]
+            children: (0, gN.jsx)(yN.d, {
+              name: Vn[nN]
             })
           })
         })
       })
     }
 
-    function ep(tt) {
+    function Hn(NN) {
       let {
-        portraitPhone: pt,
-        icons: ht,
-        pinnedIcons: Lt,
-        hidden: At,
-        moved: bt,
-        trayState: Ut
-      } = tt;
-      const et = pt ? (0, St.G)(ht) : [],
-        kt = ht.filter((tt => "settings" === tt)),
-        mt = ht.filter((tt => "settings" !== tt && !et.includes(tt))).reverse(),
-        Tt = et.length > 0 && "gone" === Ut,
-        Ot = [...kt, ...Tt ? ["tray"] : [], ...mt].filter((tt => "tray" === tt || At.has(tt) && !bt.has(tt))),
-        rt = tt => {
-          const pt = Ot.indexOf(tt);
-          return pt < 0 ? void 0 : pt
+        portraitPhone: nN,
+        icons: eN,
+        pinnedIcons: tN,
+        hidden: VN,
+        moved: uN,
+        trayState: KN
+      } = NN;
+      const FN = nN ? (0, zN.O)(eN) : [],
+        fN = eN.filter((NN => "settings" === NN)),
+        rN = eN.filter((NN => "settings" !== NN && !FN.includes(NN))).reverse(),
+        dN = FN.length > 0 && "gone" === KN,
+        LN = [...fN, ...dN ? ["tray"] : [], ...rN].filter((NN => "tray" === NN || VN.has(NN) && !uN.has(NN))),
+        BN = NN => {
+          const nN = LN.indexOf(NN);
+          return nN < 0 ? void 0 : nN
         },
-        ft = (tt, pt) => (0, Qt.jsx)(Gp, {
-          id: tt,
-          hidden: At,
-          parked: pt ? rt(tt) : void 0,
-          unslotted: pt && At.has(tt) && bt.has(tt)
-        }, tt);
-      return (0, Qt.jsxs)("div", {
-        className: Gt()("TopRightIcons TouchInGame", {
-          Column: pt
+        jN = (NN, nN) => (0, gN.jsx)(Kn, {
+          id: NN,
+          hidden: VN,
+          parked: nN ? BN(NN) : void 0,
+          unslotted: nN && VN.has(NN) && uN.has(NN)
+        }, NN);
+      return (0, gN.jsxs)("div", {
+        className: HN()("TopRightIcons TouchInGame", {
+          Column: nN
         }),
-        children: [kt.map((tt => ft(tt, !0))), et.length > 0 && (0, Qt.jsxs)("div", {
-          className: Gt()("TopRightIcon TopRightTrayToggle Open", {
-            [St.b]: Tt
+        children: [fN.map((NN => jN(NN, !0))), FN.length > 0 && (0, gN.jsxs)("div", {
+          className: HN()("TopRightIcon TopRightTrayToggle Open", {
+            [zN.d]: dN
           }),
-          ...Up(rt("tray")),
-          children: [(0, Qt.jsx)("div", {
-            className: Gt()("UiItemIcon SmallTextBold", {
-              HudPreviewGhost: "filled" !== Ut
+          ...un(BN("tray")),
+          children: [(0, gN.jsx)("div", {
+            className: HN()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== KN
             }),
-            children: (0, Qt.jsx)("div", {
+            children: (0, gN.jsx)("div", {
               className: "ScaleOnHover",
-              children: (0, Qt.jsx)(dt.e, {
+              children: (0, gN.jsx)(yN.d, {
                 name: "ellipsis"
               })
             })
-          }), (0, Qt.jsx)("div", {
+          }), (0, gN.jsx)("div", {
             className: "TopRightTray",
-            children: et.map((tt => ft(tt, !1)))
+            children: FN.map((NN => jN(NN, !1)))
           })]
-        }), mt.map((tt => (0, Qt.jsxs)(Rt.Fragment, {
-          children: ["perspective" === tt && null !== Lt.rightOfCamera && (0, Qt.jsx)(kp, {
-            icon: Lt.rightOfCamera
-          }), ft(tt, !0)]
-        }, tt))), null !== Lt.leftEnd && (0, Qt.jsx)(kp, {
-          icon: Lt.leftEnd
+        }), rN.map((NN => (0, gN.jsxs)(ON.Fragment, {
+          children: ["perspective" === NN && null !== tN.rightOfCamera && (0, gN.jsx)(Fn, {
+            icon: tN.rightOfCamera
+          }), jN(NN, !0)]
+        }, NN))), null !== tN.leftEnd && (0, gN.jsx)(Fn, {
+          icon: tN.leftEnd
         })]
       })
     }
 
-    function kp(tt) {
+    function Fn(NN) {
       let {
-        icon: pt
-      } = tt;
-      return (0, Qt.jsx)("div", {
+        icon: nN
+      } = NN;
+      return (0, gN.jsx)("div", {
         className: "TopRightIcon",
-        children: (0, Qt.jsx)("div", {
+        children: (0, gN.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, Qt.jsx)("div", {
+          children: (0, gN.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, Qt.jsx)(dt.e, {
-              name: pt
+            children: (0, gN.jsx)(yN.d, {
+              name: nN
             })
           })
         })
       })
     }
 
-    function mp() {
-      return (0, Qt.jsx)("div", {
+    function fn() {
+      return (0, gN.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, Qt.jsx)("div", {
+        children: (0, gN.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, Qt.jsx)("div", {
+          children: (0, gN.jsx)("div", {
             className: "SocialBar",
-            children: (0, Qt.jsx)("div", {
+            children: (0, gN.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, Qt.jsx)("div", {
+              children: (0, gN.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, Qt.jsxs)("div", {
+                children: (0, gN.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, Qt.jsxs)("div", {
+                  children: [(0, gN.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, Qt.jsx)("div", {
+                    children: [(0, gN.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, Qt.jsx)("div", {
+                    }), (0, gN.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, Qt.jsx)(dt.e, {
+                      children: (0, gN.jsx)(yN.d, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, Qt.jsx)("div", {
+                  }), (0, gN.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, Qt.jsx)("div", {
+                    children: (0, gN.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, Qt.jsxs)("div", {
+                  }), (0, gN.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, Qt.jsx)("div", {
+                    children: [(0, gN.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, Qt.jsx)("div", {
+                    }), (0, gN.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, Qt.jsx)(dt.e, {
+                      children: (0, gN.jsx)(yN.d, {
                         name: "user"
                       })
                     })]
@@ -494,7 +494,7 @@ export const modules = {
         })
       })
     }
-    const Tp = [{
+    const rn = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -511,59 +511,59 @@ export const modules = {
       leftMs: null
     }];
 
-    function Op(tt) {
+    function dn(NN) {
       let {
-        ghost: pt
-      } = tt;
+        ghost: nN
+      } = NN;
       const {
-        t: ht
-      } = (0, Lt.A)();
-      return (0, Qt.jsx)("div", {
-        className: Gt()("EffectInfosWrapper", {
-          HudPreviewGhost: pt
+        t: eN
+      } = (0, tN.D)();
+      return (0, gN.jsx)("div", {
+        className: HN()("EffectInfosWrapper", {
+          HudPreviewGhost: nN
         }),
-        ...Lp("effects"),
-        children: Tp.map((tt => {
+        ...en("effects"),
+        children: rn.map((NN => {
           let {
-            icon: pt,
-            labelKey: Lt,
-            level: Rt,
-            leftMs: At
-          } = tt;
-          return (0, Qt.jsxs)("div", {
+            icon: nN,
+            labelKey: tN,
+            level: ON,
+            leftMs: VN
+          } = NN;
+          return (0, gN.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, Qt.jsx)("span", {
+            children: [(0, gN.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, Qt.jsx)(dt.e, {
-                name: pt
+              children: (0, gN.jsx)(yN.d, {
+                name: nN
               })
-            }), (0, Qt.jsxs)("div", {
-              className: Gt()("EffectInfoRightSide", {
-                Untimed: null === At
+            }), (0, gN.jsxs)("div", {
+              className: HN()("EffectInfoRightSide", {
+                Untimed: null === VN
               }),
-              children: [(0, Qt.jsxs)("div", {
+              children: [(0, gN.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, Qt.jsx)("div", {
+                children: [(0, gN.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: ht(Lt)
-                }), Rt > 1 && (0, Qt.jsx)("div", {
+                  children: eN(tN)
+                }), ON > 1 && (0, gN.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, pp.P)(Rt)
+                  children: (0, Nn.Z)(ON)
                 })]
-              }), null !== At && (0, Qt.jsx)("div", {
+              }), null !== VN && (0, gN.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, pp.jb)(At)
+                children: (0, Nn.sb)(VN)
               })]
             })]
-          }, Lt)
+          }, tN)
         }))
       })
     }
-    const rp = {
+    const Ln = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      fp = {
+      Bn = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -573,8 +573,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      Kp = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      ip = {
+      jn = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      Tn = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -582,83 +582,83 @@ export const modules = {
         5: "cookie"
       };
 
-    function qp(tt) {
+    function hn(NN) {
       let {
-        presence: pt,
-        portraitPhone: ht,
-        hidden: Rt,
-        actionButtons: At,
-        joystickFixed: bt,
-        keysAbove: Ut,
-        auraBar: et,
-        trayState: kt,
-        moved: Tt
-      } = tt;
+        presence: nN,
+        portraitPhone: eN,
+        hidden: ON,
+        actionButtons: VN,
+        joystickFixed: uN,
+        keysAbove: KN,
+        auraBar: FN,
+        trayState: fN,
+        moved: dN
+      } = NN;
       const {
-        t: Ot
-      } = (0, Lt.A)(), {
-        faces: rt,
-        items: ft
-      } = pt, Kt = tt => ({
-        HudPreviewGhost: (0, Wt.B)(tt).some((tt => Rt.has(tt)))
+        t: LN
+      } = (0, tN.D)(), {
+        faces: BN,
+        items: jN
+      } = nN, TN = NN => ({
+        HudPreviewGhost: (0, CN.H)(NN).some((NN => ON.has(NN)))
       });
-      return (0, Qt.jsxs)("div", {
+      return (0, gN.jsxs)("div", {
         className: "InGameUi HudPreviewInGameUi",
-        children: [(0, Qt.jsx)("div", {
+        children: [(0, gN.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: (0, Qt.jsxs)("div", {
+          children: (0, gN.jsxs)("div", {
             className: "InGameHeader",
-            children: [(0, Qt.jsx)("div", {
+            children: [(0, gN.jsx)("div", {
               className: "InGameHeaderLogo",
               children: "bloxd.io"
-            }), (0, Qt.jsx)("div", {
+            }), (0, gN.jsx)("div", {
               className: "InGameHeaderSpacer"
-            }), (0, Qt.jsx)("div", {
+            }), (0, gN.jsx)("div", {
               className: "InGameHeaderGameName",
-              children: Ot("hudLayout:previewGameName")
+              children: LN("hudLayout:previewGameName")
             })]
           })
-        }), (0, Qt.jsx)("div", {
+        }), (0, gN.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, Qt.jsx)("div", {
+          children: (0, gN.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, Qt.jsxs)("div", {
+            children: (0, gN.jsxs)("div", {
               className: "Chat",
-              children: [(0, Qt.jsx)("div", {
+              children: [(0, gN.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [Ot("hudLayout:previewChatLine"), Ot("hudLayout:previewChatJoined", {
+                children: [LN("hudLayout:previewChatLine"), LN("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), Ot("hudLayout:previewChatJoined", {
+                }), LN("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((tt => (0, Qt.jsx)("div", {
+                })].map((NN => (0, gN.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, Qt.jsx)("div", {
+                  children: (0, gN.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, Qt.jsx)("div", {
+                    children: (0, gN.jsx)("div", {
                       className: "IndividualText",
-                      children: tt
+                      children: NN
                     })
                   })
-                }, tt)))
-              }), (0, Qt.jsxs)("div", {
+                }, NN)))
+              }), (0, gN.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, Qt.jsx)("button", {
+                children: [(0, gN.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: Gt()("ChatIconWrapper SmallTextLight", Kt("chat")),
-                  ...Lp("chat"),
-                  children: (0, Qt.jsx)(dt.e, {
+                  className: HN()("ChatIconWrapper SmallTextLight", TN("chat")),
+                  ...en("chat"),
+                  children: (0, gN.jsx)(yN.d, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, Qt.jsx)("div", {
+                }), (0, gN.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, Qt.jsx)("button", {
+                  children: (0, gN.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: Gt()("QuickChatIconWrapper SmallTextLight", Kt("quickChat")),
-                    ...Lp("quickChat"),
-                    children: (0, Qt.jsx)(dt.e, {
+                    className: HN()("QuickChatIconWrapper SmallTextLight", TN("quickChat")),
+                    ...en("quickChat"),
+                    children: (0, gN.jsx)(yN.d, {
                       name: "comment-smile",
                       className: "QuickChatIcon"
                     })
@@ -667,263 +667,263 @@ export const modules = {
               })]
             })
           })
-        }), (0, Qt.jsx)("div", {
+        }), (0, gN.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, Qt.jsxs)("div", {
+          children: (0, gN.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, Qt.jsx)("div", {
+            children: [(0, gN.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, Qt.jsx)("div", {
+              children: (0, gN.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...Lp("menu"),
-                children: (0, Qt.jsx)(ep, {
-                  portraitPhone: ht,
-                  icons: pt.rowIcons,
-                  pinnedIcons: pt.pinnedIcons,
-                  hidden: Rt,
-                  trayState: kt,
-                  moved: Tt
+                ...en("menu"),
+                children: (0, gN.jsx)(Hn, {
+                  portraitPhone: eN,
+                  icons: nN.rowIcons,
+                  pinnedIcons: nN.pinnedIcons,
+                  hidden: ON,
+                  trayState: fN,
+                  moved: dN
                 })
               })
-            }), mt.featureFlags.useSocialFeatures && (0, Qt.jsx)("div", {
+            }), rN.featureFlags.useSocialFeatures && (0, gN.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, Qt.jsx)(mp, {})
+              children: (0, gN.jsx)(fn, {})
             })]
           })
-        }), (0, Qt.jsx)("div", {
+        }), (0, gN.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, Qt.jsx)("div", {
+        }), (0, gN.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, Qt.jsxs)("div", {
+          children: (0, gN.jsxs)("div", {
             className: "TouchInteractKey",
-            ...Lp("interact"),
-            children: [(0, Qt.jsx)("div", {
+            ...en("interact"),
+            children: [(0, gN.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, Qt.jsx)(dt.e, {
+              children: (0, gN.jsx)(yN.d, {
                 name: "hand-back-point-up"
               })
-            }), (0, Qt.jsx)("div", {
-              children: Ot("hudLayout:previewInteract")
+            }), (0, gN.jsx)("div", {
+              children: LN("hudLayout:previewInteract")
             })]
           })
-        }), (0, Qt.jsx)("div", {
+        }), (0, gN.jsx)("div", {
           className: "BottomCentre",
-          children: (0, Qt.jsxs)("div", {
+          children: (0, gN.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, Qt.jsx)("div", {
+            children: [(0, gN.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, Qt.jsx)(Op, {
-                ghost: Rt.has("effects")
+              children: (0, gN.jsx)(dn, {
+                ghost: ON.has("effects")
               })
-            }), (0, Qt.jsxs)("div", {
+            }), (0, gN.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, Qt.jsx)("div", {
+              children: [(0, gN.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...Lp("hotbar"),
-                children: (0, Qt.jsx)("div", {
+                ...en("hotbar"),
+                children: (0, gN.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, Qt.jsxs)("div", {
+                  children: (0, gN.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, Qt.jsx)("div", {
+                    children: [(0, gN.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, Qt.jsxs)("div", {
+                    }), (0, gN.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, Qt.jsx)(dt.e, {
+                      children: [(0, gN.jsx)(yN.d, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), et && (0, Qt.jsxs)("div", {
+              }), FN && (0, gN.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, Qt.jsxs)("div", {
+                children: [(0, gN.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, Qt.jsx)("img", {
+                  children: [(0, gN.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, tp.f)("glint"),
+                    src: (0, AN.f)("glint"),
                     alt: ""
-                  }), (0, Qt.jsx)("div", {
+                  }), (0, gN.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, Qt.jsx)("div", {
+                }), (0, gN.jsx)("div", {
                   className: "AuraBar",
-                  children: (0, Qt.jsx)("div", {
+                  children: (0, gN.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, Qt.jsx)("div", {
+              }), (0, gN.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, Qt.jsx)("div", {
-                  className: Gt()("HotBarContainer Touch", {
-                    KeysAbove: Ut
+                children: (0, gN.jsx)("div", {
+                  className: HN()("HotBarContainer Touch", {
+                    KeysAbove: KN
                   }),
-                  children: (0, Qt.jsxs)("div", {
+                  children: (0, gN.jsxs)("div", {
                     className: "HotBar",
-                    ...Lp("hotbar"),
-                    children: [(0, Qt.jsxs)("div", {
-                      className: Gt()("TouchInventoryKeys", {
-                        NoAuraBar: !et
+                    ...en("hotbar"),
+                    children: [(0, gN.jsxs)("div", {
+                      className: HN()("TouchInventoryKeys", {
+                        NoAuraBar: !FN
                       }),
-                      children: [(0, Qt.jsx)("div", {
-                        className: Gt()("TouchInventoryKey ShopKey", Kt("shop"), {
-                          Hidden: !pt.shop
+                      children: [(0, gN.jsx)("div", {
+                        className: HN()("TouchInventoryKey ShopKey", TN("shop"), {
+                          Hidden: !nN.shop
                         }),
-                        ...Lp("shop"),
-                        children: (0, Qt.jsx)("div", {
+                        ...en("shop"),
+                        children: (0, gN.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, Qt.jsx)("div", {
+                          children: (0, gN.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, Qt.jsx)(dt.e, {
+                            children: (0, gN.jsx)(yN.d, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, Qt.jsx)("div", {
-                        className: Gt()("TouchInventoryKey BagKey", Kt("bag"), {
-                          Hidden: !pt.bag
+                      }), (0, gN.jsx)("div", {
+                        className: HN()("TouchInventoryKey BagKey", TN("bag"), {
+                          Hidden: !nN.bag
                         }),
-                        ...Lp("bag"),
-                        children: (0, Qt.jsx)("div", {
+                        ...en("bag"),
+                        children: (0, gN.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, Qt.jsx)("div", {
+                          children: (0, gN.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, Qt.jsx)(dt.e, {
+                            children: (0, gN.jsx)(yN.d, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, Qt.jsxs)("div", {
+                    }), (0, gN.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== ft && ft.map(((tt, pt) => (0, Qt.jsx)(Ap, {
-                        item: tt,
-                        selected: tt.classList.contains("Selected")
-                      }, pt))), null === ft && Kp.map((tt => {
-                        const pt = ip[tt];
-                        return (0, Qt.jsx)("div", {
-                          className: Gt()("InvenItem", {
-                            Selected: 0 === tt
+                      children: [null !== jN && jN.map(((NN, nN) => (0, gN.jsx)(On, {
+                        item: NN,
+                        selected: NN.classList.contains("Selected")
+                      }, nN))), null === jN && jn.map((NN => {
+                        const nN = Tn[NN];
+                        return (0, gN.jsx)("div", {
+                          className: HN()("InvenItem", {
+                            Selected: 0 === NN
                           }),
-                          children: pt && (0, Qt.jsx)("div", {
+                          children: nN && (0, gN.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, Qt.jsx)(dt.e, {
-                              name: pt
+                            children: (0, gN.jsx)(yN.d, {
+                              name: nN
                             })
                           })
-                        }, tt)
+                        }, NN)
                       }))]
                     })]
                   })
                 })
               })]
-            }), (0, Qt.jsx)("div", {
+            }), (0, gN.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, Qt.jsxs)("div", {
+              children: (0, gN.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== rt && hp.i.map((tt => {
-                  const pt = rt[tt];
-                  return !pt && "U" === tt && At && rt.A ? (0, Qt.jsx)(Rp, {
+                children: [null !== BN && nn.g.map((NN => {
+                  const nN = BN[NN];
+                  return !nN && "U" === NN && VN && BN.A ? (0, gN.jsx)(tn, {
                     id: "use",
-                    slot: tt,
+                    slot: NN,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: Rt
-                  }, tt) : pt && (0, Qt.jsx)(Rp, {
-                    id: hp.h[tt],
-                    slot: tt,
-                    face: pt,
-                    className: rp[tt],
-                    hidden: Rt
-                  }, tt)
-                })), (0, hp.v)(pt, At).map((tt => (0, Qt.jsx)(Rp, {
-                  id: hp.h[tt],
-                  slot: tt,
-                  icon: fp[tt].icon,
-                  label: Ot(fp[tt].labelKey),
+                    hidden: ON
+                  }, NN) : nN && (0, gN.jsx)(tn, {
+                    id: nn.f[NN],
+                    slot: NN,
+                    face: nN,
+                    className: Ln[NN],
+                    hidden: ON
+                  }, NN)
+                })), (0, nn.q)(nN, VN).map((NN => (0, gN.jsx)(tn, {
+                  id: nn.f[NN],
+                  slot: NN,
+                  icon: Bn[NN].icon,
+                  label: LN(Bn[NN].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: Rt
-                }, tt))), null === rt && (0, Qt.jsxs)(Qt.Fragment, {
-                  children: [(0, Qt.jsx)(Rp, {
+                  hidden: ON
+                }, NN))), null === BN && (0, gN.jsxs)(gN.Fragment, {
+                  children: [(0, gN.jsx)(tn, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: Rt
-                  }), (0, Qt.jsx)(Rp, {
+                    hidden: ON
+                  }), (0, gN.jsx)(tn, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: Rt
-                  }), At && (0, Qt.jsxs)(Qt.Fragment, {
-                    children: [(0, Qt.jsx)(Rp, {
+                    hidden: ON
+                  }), VN && (0, gN.jsxs)(gN.Fragment, {
+                    children: [(0, gN.jsx)(tn, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: Rt
-                    }), (0, Qt.jsx)(Rp, {
+                      hidden: ON
+                    }), (0, gN.jsx)(tn, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: Rt
+                      hidden: ON
                     })]
-                  }), (0, hp.m)(At).map((tt => (0, Qt.jsx)(Rp, {
-                    id: hp.h[tt],
-                    slot: tt,
-                    icon: fp[tt].icon,
-                    label: Ot(fp[tt].labelKey),
-                    hidden: Rt
-                  }, tt))), (0, Qt.jsx)(Rp, {
+                  }), (0, nn.j)(VN).map((NN => (0, gN.jsx)(tn, {
+                    id: nn.f[NN],
+                    slot: NN,
+                    icon: Bn[NN].icon,
+                    label: LN(Bn[NN].labelKey),
+                    hidden: ON
+                  }, NN))), (0, gN.jsx)(tn, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: Rt
-                  }), (0, Qt.jsx)(Rp, {
+                    hidden: ON
+                  }), (0, gN.jsx)(tn, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: Rt
-                  }), (0, Qt.jsx)(Rp, {
+                    hidden: ON
+                  }), (0, gN.jsx)(tn, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: Rt
+                    hidden: ON
                   })]
                 })]
               })
             })]
           })
-        }), (0, Qt.jsxs)("div", {
+        }), (0, gN.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, Qt.jsx)("div", {
+          children: [(0, gN.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, Qt.jsxs)("div", {
-              className: Gt()("Joystick Resting HudPreviewJoystick", {
-                Floating: !bt
+            children: (0, gN.jsxs)("div", {
+              className: HN()("Joystick Resting HudPreviewJoystick", {
+                Floating: !uN
               }),
-              ...Lp("joystick"),
-              children: [(0, Qt.jsx)("div", {
+              ...en("joystick"),
+              children: [(0, gN.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, Qt.jsx)("div", {
+              }), (0, gN.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), pt.sprint && (0, Qt.jsx)("div", {
-            className: Gt()("TouchSprintHit", Kt("sprint"), {
-              AtHome: !bt
+          }), nN.sprint && (0, gN.jsx)("div", {
+            className: HN()("TouchSprintHit", TN("sprint"), {
+              AtHome: !uN
             }),
-            ...Lp("sprint"),
-            children: (0, Qt.jsx)("div", {
+            ...en("sprint"),
+            children: (0, gN.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, Qt.jsx)(dt.e, {
+              children: (0, gN.jsx)(yN.d, {
                 name: "person-running"
               })
             })
@@ -932,1185 +932,1185 @@ export const modules = {
       })
     }
 
-    function op() {
-      const [tt, pt] = (0, Rt.useState)({}), ht = (0, Rt.useCallback)((tt => {
-        pt((pt => [...new Set([...Object.keys(pt), ...Object.keys(tt)])].every((ht => pt[ht] === tt[ht])) ? pt : tt))
+    function Rn() {
+      const [NN, nN] = (0, ON.useState)({}), eN = (0, ON.useCallback)((NN => {
+        nN((nN => [...new Set([...Object.keys(nN), ...Object.keys(NN)])].every((eN => nN[eN] === NN[eN])) ? nN : NN))
       }), []);
-      return [tt, ht]
+      return [NN, eN]
     }
-    const Ip = .05;
+    const Xn = .05;
 
-    function Qp(tt) {
-      var pt;
+    function Yn(NN) {
+      var nN;
       let {
-        selected: ht,
-        layout: Rt,
-        actionButtons: At,
-        keyNames: bt,
-        overlaps: Ut,
-        scaleCaps: kt,
-        joystickFixed: mt,
-        onScale: Tt,
-        onHidden: Ot,
-        onReset: rt,
-        locked: ft,
-        lockable: Kt,
-        onLocked: it,
-        extra: qt
-      } = tt;
+        selected: eN,
+        layout: ON,
+        actionButtons: VN,
+        keyNames: uN,
+        overlaps: KN,
+        scaleCaps: fN,
+        joystickFixed: rN,
+        onScale: dN,
+        onHidden: LN,
+        onReset: BN,
+        locked: jN,
+        lockable: TN,
+        onLocked: hN,
+        extra: RN
+      } = NN;
       const {
-        t: ot
-      } = (0, Lt.A)(), It = ht ? Wt.h[ht] : null, Yt = null !== ht && ft.has(ht), Bt = ht ? (0, Mt.H)(Rt.hudElements, ht)[2] : 1, Dt = null !== (pt = ht && kt[ht]) && void 0 !== pt ? pt : Mt.j, Ct = tt => {
-        ht && Tt(ht, Math.min(Dt, Math.round(100 * (Bt + .1 * tt)) / 100))
+        t: XN
+      } = (0, tN.D)(), YN = eN ? CN.j[eN] : null, JN = null !== eN && jN.has(eN), iN = eN ? (0, ZN.G)(ON.hudElements, eN)[2] : 1, wN = null !== (nN = eN && fN[eN]) && void 0 !== nN ? nN : ZN.h, bN = NN => {
+        eN && dN(eN, Math.min(wN, Math.round(100 * (iN + .1 * NN)) / 100))
       };
-      return (0, Qt.jsxs)(Qt.Fragment, {
-        children: [(0, Qt.jsxs)("div", {
-          className: Gt()("HudQuickName SmallTextBold", {
-            Overlap: Ut.length > 0
+      return (0, gN.jsxs)(gN.Fragment, {
+        children: [(0, gN.jsxs)("div", {
+          className: HN()("HudQuickName SmallTextBold", {
+            Overlap: KN.length > 0
           }),
-          children: [Ut.length > 0 && (0, Qt.jsx)(dt.e, {
+          children: [KN.length > 0 && (0, gN.jsx)(yN.d, {
             name: "triangle-exclamation"
-          }), It ? (0, Wt.t)(It.id, At, ot, bt) : ot("hudLayout:fullScreenHint"), Ut.length > 0 && (0, Qt.jsx)("span", {
+          }), YN ? (0, CN.C)(YN.id, VN, XN, uN) : XN("hudLayout:fullScreenHint"), KN.length > 0 && (0, gN.jsx)("span", {
             className: "HudQuickOverlap",
-            children: ot("hudLayout:overlapsShort", {
-              names: (0, Wt.r)(Ut, At, ot, bt)
+            children: XN("hudLayout:overlapsShort", {
+              names: (0, CN.y)(KN, VN, XN, uN)
             })
           })]
-        }), It && (0, Qt.jsxs)("div", {
+        }), YN && (0, gN.jsxs)("div", {
           className: "HudQuickSize",
-          children: [(0, Qt.jsx)(et.S, {
-            disabled: Yt || Bt <= Mt.m,
-            ariaLabel: ot("hudLayout:smaller"),
+          children: [(0, gN.jsx)(FN.bb, {
+            disabled: JN || iN <= ZN.k,
+            ariaLabel: XN("hudLayout:smaller"),
             onClick: () => {
-              Ct(-1)
+              bN(-1)
             },
-            children: (0, Qt.jsx)(dt.e, {
+            children: (0, gN.jsx)(yN.d, {
               name: "minus"
             })
-          }), (0, Qt.jsx)("span", {
+          }), (0, gN.jsx)("span", {
             className: "HudQuickSizeValue",
-            children: `${Math.round(100*Bt)}%`
-          }), (0, Qt.jsx)(et.S, {
-            disabled: Yt || Bt >= Dt,
-            ariaLabel: ot("hudLayout:larger"),
+            children: `${Math.round(100*iN)}%`
+          }), (0, gN.jsx)(FN.bb, {
+            disabled: JN || iN >= wN,
+            ariaLabel: XN("hudLayout:larger"),
             onClick: () => {
-              Ct(1)
+              bN(1)
             },
-            children: (0, Qt.jsx)(dt.e, {
+            children: (0, gN.jsx)(yN.d, {
               name: "plus"
             })
           })]
-        }), (It || qt) && (0, Qt.jsxs)("div", {
+        }), (YN || RN) && (0, gN.jsxs)("div", {
           className: "HudQuickActions",
-          children: [It && (0, Qt.jsxs)(Qt.Fragment, {
-            children: [(0, Qt.jsx)(Ft, {
-              id: It.id,
-              actionButtons: At,
-              keyNames: bt,
-              locked: Yt,
-              lockable: Kt(It.id),
-              onLocked: it
-            }), (0, Qt.jsx)(Pt, {
-              id: It.id,
-              elements: Rt.hudElements,
-              actionButtons: At,
-              keyNames: bt,
-              onHidden: Ot
-            }), (0, Qt.jsx)(gt, {
-              id: It.id,
-              elements: Rt.hudElements,
-              actionButtons: At,
-              keyNames: bt,
-              locked: Yt,
-              onReset: rt
-            }), Nt(It.id, mt) && (0, Qt.jsx)(wt, {})]
-          }), qt]
+          children: [YN && (0, gN.jsxs)(gN.Fragment, {
+            children: [(0, gN.jsx)(vN, {
+              id: YN.id,
+              actionButtons: VN,
+              keyNames: uN,
+              locked: JN,
+              lockable: TN(YN.id),
+              onLocked: hN
+            }), (0, gN.jsx)(DN, {
+              id: YN.id,
+              elements: ON.hudElements,
+              actionButtons: VN,
+              keyNames: uN,
+              onHidden: LN
+            }), (0, gN.jsx)(pN, {
+              id: YN.id,
+              elements: ON.hudElements,
+              actionButtons: VN,
+              keyNames: uN,
+              locked: JN,
+              onReset: BN
+            }), QN(YN.id, rN) && (0, gN.jsx)(lN, {})]
+          }), RN]
         })]
       })
     }
-    var Yp = ht(1339),
-      Bp = ht(6278);
-    const Dp = "HudPreviewDoc",
-      Mp = {
+    var gn = eN(1368),
+      Jn = eN(6360);
+    const wn = "HudPreviewDoc",
+      Zn = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      Cp = new Set([Dp, ...Object.values(Mp)]),
-      jp = new Set(Mt.A.map(Jt.F)),
-      lp = new Set(Jt.j),
-      Xp = 'style, link[rel="stylesheet"]';
+      bn = new Set([wn, ...Object.values(Zn)]),
+      Gn = new Set(ZN.B.map(qN.G)),
+      sn = new Set(qN.j),
+      cn = 'style, link[rel="stylesheet"]';
 
-    function sp(tt, pt, ht, Lt) {
-      const Rt = new Map,
-        At = new Set,
-        bt = new URL(tt.baseURI).origin,
-        Ut = pt => {
-          var ht;
-          if ("LINK" !== pt.nodeName) return !0;
-          const Lt = null === (ht = pt.getAttribute("href")) || void 0 === ht ? void 0 : ht.trim();
-          if (!Lt) return !1;
+    function yn(NN, nN, eN, tN) {
+      const ON = new Map,
+        VN = new Set,
+        uN = new URL(NN.baseURI).origin,
+        KN = nN => {
+          var eN;
+          if ("LINK" !== nN.nodeName) return !0;
+          const tN = null === (eN = nN.getAttribute("href")) || void 0 === eN ? void 0 : eN.trim();
+          if (!tN) return !1;
           try {
-            return new URL(Lt, tt.baseURI).origin === bt
+            return new URL(tN, NN.baseURI).origin === uN
           } catch {
             return !1
           }
         };
-      let Gt = null;
-      const et = () => {
-          Gt !== (0 === At.size) && (Gt = 0 === At.size, null === Lt || void 0 === Lt || Lt(Gt))
+      let HN = null;
+      const FN = () => {
+          HN !== (0 === VN.size) && (HN = 0 === VN.size, null === tN || void 0 === tN || tN(HN))
         },
-        kt = tt => {
-          const pt = tt.cloneNode(!0);
-          if ("LINK" === pt.tagName) {
-            At.add(pt);
-            const tt = () => {
-              At.delete(pt), et()
+        fN = NN => {
+          const nN = NN.cloneNode(!0);
+          if ("LINK" === nN.tagName) {
+            VN.add(nN);
+            const NN = () => {
+              VN.delete(nN), FN()
             };
-            pt.addEventListener("load", tt), pt.addEventListener("error", tt), ht && pt.addEventListener("load", ht)
+            nN.addEventListener("load", NN), nN.addEventListener("error", NN), eN && nN.addEventListener("load", eN)
           }
-          return pt
+          return nN
         },
-        mt = () => {
-          const Lt = function(tt) {
-              const pt = [...tt.body.children].filter((tt => tt.matches(Xp)));
-              return [...tt.head.querySelectorAll(Xp), ...pt]
-            }(tt).filter(Ut),
-            bt = new Set(Lt);
-          for (const [tt, pt] of Rt) bt.has(tt) || (pt.remove(), Rt.delete(tt), At.delete(pt));
-          let Gt = null;
-          for (let tt = Lt.length - 1; tt >= 0; tt--) {
-            const At = Lt[tt];
-            let bt = Rt.get(At);
-            bt ? "STYLE" === At.tagName && bt.textContent !== At.textContent && (bt.textContent = At.textContent, null === ht || void 0 === ht || ht()) : (bt = kt(At), Rt.set(At, bt), pt.head.insertBefore(bt, Gt)), Gt = bt
+        rN = () => {
+          const tN = function(NN) {
+              const nN = [...NN.body.children].filter((NN => NN.matches(cn)));
+              return [...NN.head.querySelectorAll(cn), ...nN]
+            }(NN).filter(KN),
+            uN = new Set(tN);
+          for (const [NN, nN] of ON) uN.has(NN) || (nN.remove(), ON.delete(NN), VN.delete(nN));
+          let HN = null;
+          for (let NN = tN.length - 1; NN >= 0; NN--) {
+            const VN = tN[NN];
+            let uN = ON.get(VN);
+            uN ? "STYLE" === VN.tagName && uN.textContent !== VN.textContent && (uN.textContent = VN.textContent, null === eN || void 0 === eN || eN()) : (uN = fN(VN), ON.set(VN, uN), nN.head.insertBefore(uN, HN)), HN = uN
           }
-          et()
+          FN()
         };
-      mt();
-      const Tt = new MutationObserver(mt);
-      return Tt.observe(tt.head, {
+      rN();
+      const dN = new MutationObserver(rN);
+      return dN.observe(NN.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), Tt.observe(tt.body, {
+      }), dN.observe(NN.body, {
         childList: !0
       }), () => {
-        Tt.disconnect()
+        dN.disconnect()
       }
     }
 
-    function dp(tt, pt, ht) {
+    function Cn(NN, nN, eN) {
       let {
-        keysAbove: Lt
-      } = ht;
-      const Rt = [...tt.documentElement.classList].filter((tt => !Cp.has(tt) && !lp.has(tt))),
-        At = [...pt.documentElement.classList].filter((tt => lp.has(tt))),
-        bt = [Dp, Mp.hotbar, Mp.hasShop, Mp.hasBag];
-      Lt && bt.push(Mp.keysAbove), pt.documentElement.className = [...Rt, ...bt, ...At].join(" ")
+        keysAbove: tN
+      } = eN;
+      const ON = [...NN.documentElement.classList].filter((NN => !bn.has(NN) && !sn.has(NN))),
+        VN = [...nN.documentElement.classList].filter((NN => sn.has(NN))),
+        uN = [wn, Zn.hotbar, Zn.hasShop, Zn.hasBag];
+      tN && uN.push(Zn.keysAbove), nN.documentElement.className = [...ON, ...uN, ...VN].join(" ")
     }
-    const Wp = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
+    const Mn = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
 
-    function Pp(tt, pt, ht, Lt, Rt) {
-      const At = (0, Mt.D)(ht, Lt, "joystick"),
-        bt = (0, Jt.I)((0, Jt.V)(ht, Lt, Rt), Lt),
-        Ut = bt.classes.filter((tt => !jp.has(tt))),
-        Gt = pt.documentElement,
-        et = ht.hudLayouts[Lt].hudSafe,
-        kt = (0, Jt.N)(et, window.innerWidth, window.innerHeight, gp(), et ? (0, Jt.Y)(pt) : 0);
-      (0, Jt.cb)({
-        ...bt,
-        classes: Ut
+    function Dn(NN, nN, eN, tN, ON) {
+      const VN = (0, ZN.F)(eN, tN, "joystick"),
+        uN = (0, qN.K)((0, qN.X)(eN, tN, ON), tN),
+        KN = uN.classes.filter((NN => !Gn.has(NN))),
+        HN = nN.documentElement,
+        FN = eN.hudLayouts[tN].hudSafe,
+        fN = (0, qN.O)(FN, window.innerWidth, window.innerHeight, pn(), FN ? (0, qN._)(nN) : 0);
+      (0, qN.gb)({
+        ...uN,
+        classes: KN
       }, {
-        vars: Gt,
-        safe: Gt,
-        classes: Gt
-      }), Gt.style.setProperty("--preview-joystick-shift-left", `${kt[3]}px`), Gt.style.setProperty("--preview-joystick-shift-bottom", `${kt[2]}px`), Gt.style.setProperty("--preview-joystick-scale", String(At[2])), (0, Bp.h)(Gt, pt, ht, Lt);
-      for (const mt of Wp) Gt.style.setProperty(mt, tt.documentElement.style.getPropertyValue(mt) || "0px")
+        vars: HN,
+        safe: HN,
+        classes: HN
+      }), HN.style.setProperty("--preview-joystick-shift-left", `${fN[3]}px`), HN.style.setProperty("--preview-joystick-shift-bottom", `${fN[2]}px`), HN.style.setProperty("--preview-joystick-scale", String(VN[2])), (0, Jn.i)(HN, nN, eN, tN);
+      for (const rN of Mn) HN.style.setProperty(rN, NN.documentElement.style.getPropertyValue(rN) || "0px")
     }
 
-    function gp() {
-      return (0, Jt.S)(kt.b.get("notchSize"), window.innerWidth, window.innerHeight)
+    function pn() {
+      return (0, qN.T)(fN.d.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function Fp(tt) {
-      return (0, Jt.x)(gp(), (0, Jt.Y)(tt))
+    function vn(NN) {
+      return (0, qN.z)(pn(), (0, qN._)(NN))
     }
 
-    function np(tt, pt, ht) {
-      const Lt = tt.documentElement.style,
-        Rt = (0, Jt.O)(pt),
-        At = Lt.getPropertyValue(Rt);
+    function In(NN, nN, eN) {
+      const tN = NN.documentElement.style,
+        ON = (0, qN.S)(nN),
+        VN = tN.getPropertyValue(ON);
       try {
-        return ht((tt => {
-          Lt.setProperty(Rt, String(tt))
+        return eN((NN => {
+          tN.setProperty(ON, String(NN))
         }))
       } finally {
-        "" === At ? Lt.removeProperty(Rt) : Lt.setProperty(Rt, At)
+        "" === VN ? tN.removeProperty(ON) : tN.setProperty(ON, VN)
       }
     }
 
-    function vp(tt, pt) {
-      const [ht, Lt] = np(tt, "hotbar", (pt => {
-        const ht = ht => {
-          var Lt, Rt;
-          return pt((0, Jt.C)(ht, (0, Jt.ab)())), null !== (Lt = null === (Rt = tt.querySelector(".HotBarGameItemsContainer")) || void 0 === Rt ? void 0 : Rt.getBoundingClientRect().width) && void 0 !== Lt ? Lt : 0
+    function Sn(NN, nN) {
+      const [eN, tN] = In(NN, "hotbar", (nN => {
+        const eN = eN => {
+          var tN, ON;
+          return nN((0, qN.E)(eN, (0, qN.cb)())), null !== (tN = null === (ON = NN.querySelector(".HotBarGameItemsContainer")) || void 0 === ON ? void 0 : ON.getBoundingClientRect().width) && void 0 !== tN ? tN : 0
         };
-        return [ht(1), ht(Mt.j)]
+        return [eN(1), eN(ZN.h)]
       }));
-      return ht <= 0 ? Mt.j : Math.min(Mt.j, Math.max(1, Math.floor(Lt / ht / pt + 1e-6) * pt))
+      return eN <= 0 ? ZN.h : Math.min(ZN.h, Math.max(1, Math.floor(tN / eN / nN + 1e-6) * nN))
     }
-    const Zp = 3,
-      yp = .5,
-      Np = tt => tt.right - tt.left;
-    const wp = (tt, pt) => Math.abs((0, zt.c)(tt).x - (0, zt.c)(pt).x) + Math.abs((0, zt.c)(tt).y - (0, zt.c)(pt).y) + Math.abs(Np(tt) - Np(pt));
+    const kn = 3,
+      Un = .5,
+      Qn = NN => NN.right - NN.left;
+    const xn = (NN, nN) => Math.abs((0, mN.c)(NN).x - (0, mN.c)(nN).x) + Math.abs((0, mN.c)(NN).y - (0, mN.c)(nN).y) + Math.abs(Qn(NN) - Qn(nN));
 
-    function xp(tt, pt, ht, Lt, Rt) {
+    function an(NN, nN, eN, tN, ON) {
       let {
-        canKeep: At = () => !0,
-        passes: bt = Zp,
-        before: Ut
+        canKeep: VN = () => !0,
+        passes: uN = kn,
+        before: KN
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const Gt = pt.hudLayouts[ht].hudLocked.filter(At);
-      if (0 === Gt.length) return pt;
-      const et = [...Wt.c].filter((Lt => !Gt.includes(Lt) && (0, Mt.D)(tt, ht, Lt).join() === (0, Mt.D)(pt, ht, Lt).join())),
-        kt = tt => {
-          const pt = (0, zt.C)(et.flatMap((pt => tt[pt] ? [tt[pt]] : [])));
+      const HN = nN.hudLayouts[eN].hudLocked.filter(VN);
+      if (0 === HN.length) return nN;
+      const FN = [...CN.d].filter((tN => !HN.includes(tN) && (0, ZN.F)(NN, eN, tN).join() === (0, ZN.F)(nN, eN, tN).join())),
+        fN = NN => {
+          const nN = (0, mN.L)(FN.flatMap((nN => NN[nN] ? [NN[nN]] : [])));
           return {
-            ...tt,
-            cluster: null !== pt && void 0 !== pt ? pt : void 0
+            ...NN,
+            cluster: null !== nN && void 0 !== nN ? nN : void 0
           }
         };
-      let mt = null;
-      const Tt = tt => {
-          mt = tt;
-          const pt = Rt(tt);
-          return pt && {
-            ...pt,
-            boxes: kt(pt.boxes)
+      let rN = null;
+      const dN = NN => {
+          rN = NN;
+          const nN = ON(NN);
+          return nN && {
+            ...nN,
+            boxes: fN(nN.boxes)
           }
         },
-        Ot = Ut ? {
-          ...Ut,
-          boxes: kt(Ut.boxes)
-        } : Tt(tt),
-        rt = Ot && Tt(pt);
-      if (!Ot || !rt) return pt;
-      const ft = Ot.boxes;
-      let Kt = rt.boxes;
-      const it = Ot.keysAbove !== rt.keysAbove,
-        qt = it || Boolean(Ot.shopAlone) !== Boolean(rt.shopAlone),
-        ot = new Set(Gt.filter((tt => !(0, Wt.v)(tt) || !("bag" === tt ? it : qt))));
-      let It = pt;
-      for (let Bt = 0; Bt < bt && ot.size > 0; Bt++) {
-        var Qt, Yt;
-        const tt = new Map;
-        for (const pt of ot) {
-          const Rt = ft[pt],
-            At = Kt[pt],
-            bt = Rt && At ? Hp((0, Mt.D)(It, ht, pt), Rt, At, Lt) : null;
-          bt ? tt.set(pt, bt) : ot.delete(pt)
+        LN = KN ? {
+          ...KN,
+          boxes: fN(KN.boxes)
+        } : dN(NN),
+        BN = LN && dN(nN);
+      if (!LN || !BN) return nN;
+      const jN = LN.boxes;
+      let TN = BN.boxes;
+      const hN = LN.keysAbove !== BN.keysAbove,
+        RN = hN || Boolean(LN.shopAlone) !== Boolean(BN.shopAlone),
+        XN = new Set(HN.filter((NN => !(0, CN.D)(NN) || !("bag" === NN ? hN : RN))));
+      let YN = nN;
+      for (let iN = 0; iN < uN && XN.size > 0; iN++) {
+        var gN, JN;
+        const NN = new Map;
+        for (const nN of XN) {
+          const ON = jN[nN],
+            VN = TN[nN],
+            uN = ON && VN ? Pn((0, ZN.F)(YN, eN, nN), ON, VN, tN) : null;
+          uN ? NN.set(nN, uN) : XN.delete(nN)
         }
-        if (0 === tt.size) break;
-        let Rt = It;
-        for (const [pt, Lt] of tt) Rt = (0, Mt.mb)(Rt, ht, pt, Lt);
-        const At = null === (Qt = Tt(Rt)) || void 0 === Qt ? void 0 : Qt.boxes;
-        if (!At) return pt;
-        let bt = It;
-        for (const [pt, Lt] of tt) {
-          const tt = At[pt];
-          tt && wp(ft[pt], tt) < wp(ft[pt], Kt[pt]) - yp ? bt = (0, Mt.mb)(bt, ht, pt, Lt) : ot.delete(pt)
+        if (0 === NN.size) break;
+        let ON = YN;
+        for (const [nN, tN] of NN) ON = (0, ZN.jb)(ON, eN, nN, tN);
+        const VN = null === (gN = dN(ON)) || void 0 === gN ? void 0 : gN.boxes;
+        if (!VN) return nN;
+        let uN = YN;
+        for (const [nN, tN] of NN) {
+          const NN = VN[nN];
+          NN && xn(jN[nN], NN) < xn(jN[nN], TN[nN]) - Un ? uN = (0, ZN.jb)(uN, eN, nN, tN) : XN.delete(nN)
         }
-        if (bt === It) break;
-        const Ut = [...tt.keys()].every((tt => ot.has(tt)));
-        It = Ut ? Rt : bt;
-        const Gt = Ut ? At : null === (Yt = Tt(It)) || void 0 === Yt ? void 0 : Yt.boxes;
-        if (!Gt) return pt;
-        Kt = Gt
+        if (uN === YN) break;
+        const KN = [...NN.keys()].every((NN => XN.has(NN)));
+        YN = KN ? ON : uN;
+        const HN = KN ? VN : null === (JN = dN(YN)) || void 0 === JN ? void 0 : JN.boxes;
+        if (!HN) return nN;
+        TN = HN
       }
-      return mt !== It && Rt(It), It
+      return rN !== YN && ON(YN), YN
     }
 
-    function Hp(tt, pt, ht, Lt) {
-      let [Rt, At, bt] = tt;
-      const Ut = {};
-      Np(ht) > 0 && Math.abs(Np(pt) - Np(ht)) > yp && (Ut.scale = Math.max(Mt.m, Math.min(Mt.j, bt * Np(pt) / Np(ht))));
-      const Gt = (0, zt.c)(pt).x - (0, zt.c)(ht).x,
-        et = (0, zt.c)(pt).y - (0, zt.c)(ht).y;
-      return (Math.abs(Gt) > yp || Math.abs(et) > yp) && (Ut.dx = Rt + Gt / Lt.width, Ut.dy = At + et / Lt.height), void 0 === Ut.scale && void 0 === Ut.dx ? null : Ut
+    function Pn(NN, nN, eN, tN) {
+      let [ON, VN, uN] = NN;
+      const KN = {};
+      Qn(eN) > 0 && Math.abs(Qn(nN) - Qn(eN)) > Un && (KN.scale = Math.max(ZN.k, Math.min(ZN.h, uN * Qn(nN) / Qn(eN))));
+      const HN = (0, mN.c)(nN).x - (0, mN.c)(eN).x,
+        FN = (0, mN.c)(nN).y - (0, mN.c)(eN).y;
+      return (Math.abs(HN) > Un || Math.abs(FN) > Un) && (KN.dx = ON + HN / tN.width, KN.dy = VN + FN / tN.height), void 0 === KN.scale && void 0 === KN.dx ? null : KN
     }
-    let Vp = 0;
+    let En = 0;
 
-    function cp() {
-      return Vp > 0
+    function mn() {
+      return En > 0
     }
-    const zp = tt => 0 === tt.dx && 0 === tt.dy,
-      ap = .001,
-      Ep = tt => Math.abs(tt.dx) >= 5e-4 || Math.abs(tt.dy) >= 5e-4 ? tt : {
-        dx: tt.dx,
-        dy: tt.dy < 0 ? -.001 : ap
+    const Wn = NN => 0 === NN.dx && 0 === NN.dy,
+      zn = .001,
+      qn = NN => Math.abs(NN.dx) >= 5e-4 || Math.abs(NN.dy) >= 5e-4 ? NN : {
+        dx: NN.dx,
+        dy: NN.dy < 0 ? -.001 : zn
       };
 
-    function Sp(tt) {
+    function An(NN) {
       let {
-        preview: pt,
-        stageRef: ht,
-        ringRef: Lt,
-        centreLineRef: At,
-        snapCentre: bt,
-        ready: Ut,
-        measure: Gt,
-        k: et,
-        viewport: kt,
-        boxes: mt,
-        pieces: Tt,
-        selected: Ot,
-        insets: rt,
-        layout: ft,
-        canMove: Kt,
-        onSelect: it,
-        onMove: qt
-      } = tt;
-      const ot = (0, Rt.useRef)(null),
-        It = (0, Rt.useCallback)((() => null !== ot.current), []),
-        Qt = (tt, pt) => {
-          if (!pt) return null;
-          const ht = (0, zt.c)(tt.origin),
-            Lt = (0, zt.c)(pt),
-            Rt = (tt.to.dx - tt.from.dx) * kt.width,
-            At = (tt.to.dy - tt.from.dy) * kt.height,
-            bt = pt.right - pt.left,
-            Ut = pt.bottom - pt.top;
+        preview: nN,
+        stageRef: eN,
+        ringRef: tN,
+        centreLineRef: VN,
+        snapCentre: uN,
+        ready: KN,
+        measure: HN,
+        k: FN,
+        viewport: fN,
+        boxes: rN,
+        pieces: dN,
+        selected: LN,
+        insets: BN,
+        layout: jN,
+        canMove: TN,
+        onSelect: hN,
+        onMove: RN
+      } = NN;
+      const XN = (0, ON.useRef)(null),
+        YN = (0, ON.useCallback)((() => null !== XN.current), []),
+        gN = (NN, nN) => {
+          if (!nN) return null;
+          const eN = (0, mN.c)(NN.origin),
+            tN = (0, mN.c)(nN),
+            ON = (NN.to.dx - NN.from.dx) * fN.width,
+            VN = (NN.to.dy - NN.from.dy) * fN.height,
+            uN = nN.right - nN.left,
+            KN = nN.bottom - nN.top;
           return {
             skew: {
-              x: Lt.x - ht.x - Rt,
-              y: Lt.y - ht.y - At
+              x: tN.x - eN.x - ON,
+              y: tN.y - eN.y - VN
             },
             box: {
-              left: ht.x - bt / 2,
-              top: ht.y - Ut / 2,
-              right: ht.x + bt / 2,
-              bottom: ht.y + Ut / 2
+              left: eN.x - uN / 2,
+              top: eN.y - KN / 2,
+              right: eN.x + uN / 2,
+              bottom: eN.y + KN / 2
             }
           }
         },
-        Yt = (tt, ht) => {
-          var Rt;
-          const bt = ot.current;
-          if (!bt || bt.pointerId !== tt.pointerId) return;
-          ot.current = null, null === (Rt = At.current) || void 0 === Rt || Rt.classList.remove("Shown", "Snapped");
-          const Ut = Lt.current;
-          if (Ut && null !== bt.ringStyle && Ut.setAttribute("style", bt.ringStyle), ht && bt.moved) {
-            const tt = zp(bt.to) ? null : Gt(bt.id),
-              pt = tt ? (0, zt.B)(tt, (0, zt.z)(kt.width, kt.height, rt)) : {
+        JN = (NN, eN) => {
+          var ON;
+          const uN = XN.current;
+          if (!uN || uN.pointerId !== NN.pointerId) return;
+          XN.current = null, null === (ON = VN.current) || void 0 === ON || ON.classList.remove("Shown", "Snapped");
+          const KN = tN.current;
+          if (KN && null !== uN.ringStyle && KN.setAttribute("style", uN.ringStyle), eN && uN.moved) {
+            const NN = Wn(uN.to) ? null : HN(uN.id),
+              nN = NN ? (0, mN.H)(NN, (0, mN.F)(fN.width, fN.height, BN)) : {
                 x: 0,
                 y: 0
               },
-              ht = {
-                dx: bt.to.dx + pt.x / kt.width,
-                dy: bt.to.dy + pt.y / kt.height
+              eN = {
+                dx: uN.to.dx + nN.x / fN.width,
+                dy: uN.to.dy + nN.y / fN.height
               },
-              Lt = zp(bt.to) ? ht : Ep(ht);
-            qt(bt.id, Lt.dx, Lt.dy)
-          } else pt(bt.id, null), ht && bt.tapPick && it(bt.tapPick)
+              tN = Wn(uN.to) ? eN : qn(eN);
+            RN(uN.id, tN.dx, tN.dy)
+          } else nN(uN.id, null), eN && uN.tapPick && hN(uN.tapPick)
         };
       return {
-        busy: It,
+        busy: YN,
         handlers: {
-          onPointerDown: tt => {
-            var pt;
-            if (!Ut || ot.current || !tt.target.closest(".HudPreviewHandle")) return;
-            const Lt = ht.current.getBoundingClientRect(),
-              Rt = {
-                x: (tt.clientX - Lt.left) / et,
-                y: (tt.clientY - Lt.top) / et
+          onPointerDown: NN => {
+            var nN;
+            if (!KN || XN.current || !NN.target.closest(".HudPreviewHandle")) return;
+            const tN = eN.current.getBoundingClientRect(),
+              ON = {
+                x: (NN.clientX - tN.left) / FN,
+                y: (NN.clientY - tN.top) / FN
               },
-              At = (0, zt.t)(Rt, Tt, 40 / et),
-              bt = null !== Ot ? Wt.o.get(Ot) : void 0,
-              Gt = void 0 !== bt && null !== (0, zt.t)(Rt, Tt.filter((tt => {
+              VN = (0, mN.x)(ON, dN, 40 / FN),
+              uN = null !== LN ? CN.r.get(LN) : void 0,
+              HN = void 0 !== uN && null !== (0, mN.x)(ON, dN.filter((NN => {
                 let {
-                  id: pt
-                } = tt;
-                return bt.has(pt)
-              })), 40 / et),
-              kt = "menu" === Ot && void 0 !== mt.menu && (0, zt.f)(mt.menu, Rt) && ("menu" === At || null !== At && (0, St.w)(At, ft.hudElements[At])),
-              rt = Gt ? Ot : kt ? "menu" : null,
-              qt = null !== rt,
-              It = null !== rt && void 0 !== rt ? rt : At;
-            if (!It) return;
-            if (function(tt) {
-                Vp++;
-                const pt = ht => {
-                  ht.pointerId === tt && (Vp = Math.max(0, Vp - 1), window.removeEventListener("pointerup", pt, !0), window.removeEventListener("pointercancel", pt, !0))
+                  id: nN
+                } = NN;
+                return uN.has(nN)
+              })), 40 / FN),
+              fN = "menu" === LN && void 0 !== rN.menu && (0, mN.e)(rN.menu, ON) && ("menu" === VN || null !== VN && (0, zN.F)(VN, jN.hudElements[VN])),
+              BN = HN ? LN : fN ? "menu" : null,
+              RN = null !== BN,
+              YN = null !== BN && void 0 !== BN ? BN : VN;
+            if (!YN) return;
+            if (function(NN) {
+                En++;
+                const nN = eN => {
+                  eN.pointerId === NN && (En = Math.max(0, En - 1), window.removeEventListener("pointerup", nN, !0), window.removeEventListener("pointercancel", nN, !0))
                 };
-                window.addEventListener("pointerup", pt, !0), window.addEventListener("pointercancel", pt, !0)
-              }(tt.pointerId), !Kt(It)) return void it(qt && At ? At : It);
-            it(It);
-            const [Qt, Yt] = null !== (pt = ft.hudElements[It]) && void 0 !== pt ? pt : [0, 0], Bt = {
-              dx: Qt,
-              dy: Yt
-            }, Dt = {
+                window.addEventListener("pointerup", nN, !0), window.addEventListener("pointercancel", nN, !0)
+              }(NN.pointerId), !TN(YN)) return void hN(RN && VN ? VN : YN);
+            hN(YN);
+            const [gN, JN] = null !== (nN = jN.hudElements[YN]) && void 0 !== nN ? nN : [0, 0], iN = {
+              dx: gN,
+              dy: JN
+            }, wN = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: mt[It]
+              box: rN[YN]
             };
-            ot.current = {
-              id: It,
-              pointerId: tt.pointerId,
-              startX: tt.clientX,
-              startY: tt.clientY,
-              origin: mt[It],
-              from: Bt,
-              to: Bt,
+            XN.current = {
+              id: YN,
+              pointerId: NN.pointerId,
+              startX: NN.clientX,
+              startY: NN.clientY,
+              origin: rN[YN],
+              from: iN,
+              to: iN,
               moved: !1,
-              home: zp(Bt) ? {
-                centre: (0, zt.c)(mt[It]),
-                anchor: Dt
+              home: Wn(iN) ? {
+                centre: (0, mN.c)(rN[YN]),
+                anchor: wN
               } : null,
-              away: zp(Bt) ? null : Dt,
-              anchor: Dt,
+              away: Wn(iN) ? null : wN,
+              anchor: wN,
               ringStyle: null,
-              tapPick: qt ? At : null
-            }, tt.currentTarget.setPointerCapture(tt.pointerId)
+              tapPick: RN ? VN : null
+            }, NN.currentTarget.setPointerCapture(NN.pointerId)
           },
-          onPointerMove: tt => {
-            const ht = ot.current;
-            if (!ht || ht.pointerId !== tt.pointerId) return;
-            const Rt = tt.clientX - ht.startX,
-              Ut = tt.clientY - ht.startY;
-            if (!ht.moved && Math.hypot(Rt, Ut) < 5) return;
-            const mt = !ht.moved;
-            var Tt, Ot;
-            (ht.moved = !0, mt) && (ht.ringStyle = null !== (Tt = null === (Ot = Lt.current) || void 0 === Ot ? void 0 : Ot.getAttribute("style")) && void 0 !== Tt ? Tt : null);
-            const ft = (0, zt.z)(kt.width, kt.height, rt);
-            if (!ht.home) {
-              var Kt;
-              ht.to = {
+          onPointerMove: NN => {
+            const eN = XN.current;
+            if (!eN || eN.pointerId !== NN.pointerId) return;
+            const ON = NN.clientX - eN.startX,
+              KN = NN.clientY - eN.startY;
+            if (!eN.moved && Math.hypot(ON, KN) < 5) return;
+            const rN = !eN.moved;
+            var dN, LN;
+            (eN.moved = !0, rN) && (eN.ringStyle = null !== (dN = null === (LN = tN.current) || void 0 === LN ? void 0 : LN.getAttribute("style")) && void 0 !== dN ? dN : null);
+            const jN = (0, mN.F)(fN.width, fN.height, BN);
+            if (!eN.home) {
+              var TN;
+              eN.to = {
                 dx: 0,
                 dy: 0
-              }, pt(ht.id, ht.to);
-              const tt = Gt(ht.id),
-                Lt = null !== (Kt = Qt(ht, tt)) && void 0 !== Kt ? Kt : {
+              }, nN(eN.id, eN.to);
+              const NN = HN(eN.id),
+                tN = null !== (TN = gN(eN, NN)) && void 0 !== TN ? TN : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: ht.origin
+                  box: eN.origin
                 },
-                Rt = (0, zt.c)(ht.origin);
-              ht.home = {
-                centre: tt ? (0, zt.c)(tt) : {
-                  x: Rt.x - ht.from.dx * kt.width,
-                  y: Rt.y - ht.from.dy * kt.height
+                ON = (0, mN.c)(eN.origin);
+              eN.home = {
+                centre: NN ? (0, mN.c)(NN) : {
+                  x: ON.x - eN.from.dx * fN.width,
+                  y: ON.y - eN.from.dy * fN.height
                 },
-                anchor: Lt
+                anchor: tN
               }
             }
-            const it = ht.home;
-            let qt = !1;
-            const It = tt => {
-                qt = !1;
-                let Lt = (0, zt.m)(tt.box, Rt / et, Ut / et, ft);
-                const At = kt.width / 2;
-                if (bt && Math.abs((0, zt.c)(ht.origin).x + Lt.x - At) <= 8 / et) {
-                  const pt = At - (0, zt.c)(ht.origin).x,
-                    Rt = (0, zt.m)(tt.box, pt, Lt.y, ft);
-                  qt = Math.abs(Rt.x - pt) < .01, qt && (Lt = Rt)
+            const hN = eN.home;
+            let RN = !1;
+            const YN = NN => {
+                RN = !1;
+                let tN = (0, mN.o)(NN.box, ON / FN, KN / FN, jN);
+                const VN = fN.width / 2;
+                if (uN && Math.abs((0, mN.c)(eN.origin).x + tN.x - VN) <= 8 / FN) {
+                  const nN = VN - (0, mN.c)(eN.origin).x,
+                    ON = (0, mN.o)(NN.box, nN, tN.y, jN);
+                  RN = Math.abs(ON.x - nN) < .01, RN && (tN = ON)
                 }
-                const Gt = (0, zt.q)(ht.from, Lt.x - tt.skew.x, Lt.y - tt.skew.y, kt.width, kt.height);
-                ht.to = Ep(Gt), ht.anchor = tt, pt(ht.id, ht.to)
+                const HN = (0, mN.w)(eN.from, tN.x - NN.skew.x, tN.y - NN.skew.y, fN.width, fN.height);
+                eN.to = qn(HN), eN.anchor = NN, nN(eN.id, eN.to)
               },
-              Yt = (0, zt.m)(it.anchor.box, Rt / et, Ut / et, ft),
-              Bt = At.current,
-              Dt = (0, zt.c)(ht.origin),
-              Ct = ((0, Mt.V)(ht.id) ? 20 : 6) / et;
-            if (Math.abs(Dt.x + Yt.x - it.centre.x) <= Ct && Math.abs(Dt.y + Yt.y - it.centre.y) <= Ct) ht.to = {
+              JN = (0, mN.o)(hN.anchor.box, ON / FN, KN / FN, jN),
+              iN = VN.current,
+              wN = (0, mN.c)(eN.origin),
+              bN = ((0, ZN.Q)(eN.id) ? 20 : 6) / FN;
+            if (Math.abs(wN.x + JN.x - hN.centre.x) <= bN && Math.abs(wN.y + JN.y - hN.centre.y) <= bN) eN.to = {
               dx: 0,
               dy: 0
-            }, ht.anchor = it.anchor, qt = bt && Math.abs(it.centre.x - kt.width / 2) < 1, pt(ht.id, ht.to);
-            else if (ht.away) It(ht.away);
+            }, eN.anchor = hN.anchor, RN = uN && Math.abs(hN.centre.x - fN.width / 2) < 1, nN(eN.id, eN.to);
+            else if (eN.away) YN(eN.away);
             else {
-              var jt;
-              It(it.anchor), ht.away = null !== (jt = Qt(ht, Gt(ht.id))) && void 0 !== jt ? jt : it.anchor, It(ht.away)
+              var GN;
+              YN(hN.anchor), eN.away = null !== (GN = gN(eN, HN(eN.id))) && void 0 !== GN ? GN : hN.anchor, YN(eN.away)
             }
-            null === Bt || void 0 === Bt || Bt.classList.add("Shown"), null === Bt || void 0 === Bt || Bt.classList.toggle("Snapped", qt), (tt => {
-              const pt = Lt.current;
-              if (pt) {
+            null === iN || void 0 === iN || iN.classList.add("Shown"), null === iN || void 0 === iN || iN.classList.toggle("Snapped", RN), (NN => {
+              const nN = tN.current;
+              if (nN) {
                 const {
-                  skew: ht,
-                  box: Lt
-                } = tt.anchor;
-                pt.style.left = Lt.left * et + "px", pt.style.top = Lt.top * et + "px", pt.style.width = (Lt.right - Lt.left) * et + "px", pt.style.height = (Lt.bottom - Lt.top) * et + "px", pt.style.translate = `${((tt.to.dx-tt.from.dx)*kt.width+ht.x)*et}px ${((tt.to.dy-tt.from.dy)*kt.height+ht.y)*et}px`
+                  skew: eN,
+                  box: tN
+                } = NN.anchor;
+                nN.style.left = tN.left * FN + "px", nN.style.top = tN.top * FN + "px", nN.style.width = (tN.right - tN.left) * FN + "px", nN.style.height = (tN.bottom - tN.top) * FN + "px", nN.style.translate = `${((NN.to.dx-NN.from.dx)*fN.width+eN.x)*FN}px ${((NN.to.dy-NN.from.dy)*fN.height+eN.y)*FN}px`
               }
-            })(ht)
+            })(eN)
           },
-          onPointerUp: tt => {
-            Yt(tt, !0)
+          onPointerUp: NN => {
+            JN(NN, !0)
           },
-          onPointerCancel: tt => {
-            Yt(tt, !1)
+          onPointerCancel: NN => {
+            JN(NN, !1)
           }
         }
       }
     }
-    var Jp = ht(11556),
-      th = ht(11585);
+    var Ne = eN(11744),
+      ne = eN(11770);
 
-    function ph(tt, pt) {
-      return Object.keys(tt).filter((tt => tt !== pt)).map((pt => tt[pt]))
+    function ee(NN, nN) {
+      return Object.keys(NN).filter((NN => NN !== nN)).map((nN => NN[nN]))
     }
 
-    function hh(tt) {
-      return tt.map((tt => {
+    function te(NN) {
+      return NN.map((NN => {
         let {
-          id: pt,
-          box: ht
-        } = tt;
-        return `${pt}:${ht.left},${ht.top},${ht.right},${ht.bottom}`
+          id: nN,
+          box: eN
+        } = NN;
+        return `${nN}:${eN.left},${eN.top},${eN.right},${eN.bottom}`
       })).join(";")
     }
 
-    function Lh(tt) {
-      const pt = [],
-        ht = pt => (0, Mt.V)(pt) && !tt.documentElement.classList.contains((0, Jt.J)(pt));
-      for (const Ut of tt.querySelectorAll(`[${Wt.e}]`)) {
-        if (Ut.matches(".TouchInventoryKey.Hidden")) continue;
-        const tt = ht(Ut.getAttribute(Wt.e)) ? Ut.querySelector(".ScaleOnHover") : null,
-          Lt = (null !== tt && void 0 !== tt ? tt : Ut).getBoundingClientRect();
-        (Lt.width > 0 || Lt.height > 0) && pt.push({
-          id: Ut.getAttribute(Wt.e),
-          box: (0, zt.j)(Lt)
+    function Oe(NN) {
+      const nN = [],
+        eN = nN => (0, ZN.Q)(nN) && !NN.documentElement.classList.contains((0, qN.N)(nN));
+      for (const KN of NN.querySelectorAll(`[${CN.g}]`)) {
+        if (KN.matches(".TouchInventoryKey.Hidden")) continue;
+        const NN = eN(KN.getAttribute(CN.g)) ? KN.querySelector(".ScaleOnHover") : null,
+          tN = (null !== NN && void 0 !== NN ? NN : KN).getBoundingClientRect();
+        (tN.width > 0 || tN.height > 0) && nN.push({
+          id: KN.getAttribute(CN.g),
+          box: (0, mN.f)(tN)
         })
       }
-      const Lt = tt => (0, zt.C)(pt.filter((pt => {
+      const tN = NN => (0, mN.L)(nN.filter((nN => {
           let {
-            id: ht
-          } = pt;
-          return tt(ht)
-        })).map((tt => {
+            id: eN
+          } = nN;
+          return NN(eN)
+        })).map((NN => {
           let {
-            box: pt
-          } = tt;
-          return pt
+            box: nN
+          } = NN;
+          return nN
         }))),
-        Rt = {};
-      for (const Ut of new Set(pt.map((tt => tt.id)))) Rt[Ut] = Lt((tt => tt === Ut));
-      for (const [Ut, Gt] of Wt.o) {
-        const tt = Lt((tt => Gt.has(tt)));
-        tt && (Rt[Ut] = tt)
+        ON = {};
+      for (const KN of new Set(nN.map((NN => NN.id)))) ON[KN] = tN((NN => NN === KN));
+      for (const [KN, HN] of CN.r) {
+        const NN = tN((NN => HN.has(NN)));
+        NN && (ON[KN] = NN)
       }
-      const At = tt.querySelector(".TouchInventoryKeys"),
-        bt = At ? (0, zt.j)(At.getBoundingClientRect()) : null;
+      const VN = NN.querySelector(".TouchInventoryKeys"),
+        uN = VN ? (0, mN.f)(VN.getBoundingClientRect()) : null;
       return {
-        boxes: Rt,
-        pieces: pt,
-        pairHome: bt
+        boxes: ON,
+        pieces: nN,
+        pairHome: uN
       }
     }
 
-    function Rh(tt, pt, ht) {
-      const Lt = pt.right - pt.left,
-        Rt = pt.bottom - pt.top;
-      return np(tt, "cluster", (pt => {
-        const At = ht => {
-            pt(ht);
-            const Lt = [...tt.querySelectorAll(`[${Wt.e}]:not(.HudPreviewGhost)`)].filter((tt => Wt.c.has(tt.getAttribute(Wt.e)))).map((tt => (0, zt.j)(tt.getBoundingClientRect()))),
-              Rt = (0, zt.C)(Lt);
-            return Rt ? {
-              w: Rt.right - Rt.left,
-              h: Rt.bottom - Rt.top
+    function Ve(NN, nN, eN) {
+      const tN = nN.right - nN.left,
+        ON = nN.bottom - nN.top;
+      return In(NN, "cluster", (nN => {
+        const VN = eN => {
+            nN(eN);
+            const tN = [...NN.querySelectorAll(`[${CN.g}]:not(.HudPreviewGhost)`)].filter((NN => CN.d.has(NN.getAttribute(CN.g)))).map((NN => (0, mN.f)(NN.getBoundingClientRect()))),
+              ON = (0, mN.L)(tN);
+            return ON ? {
+              w: ON.right - ON.left,
+              h: ON.bottom - ON.top
             } : null
           },
-          bt = tt => !tt || tt.w <= Lt && tt.h <= Rt,
-          Ut = At(1),
-          Gt = At(Mt.j);
-        if (!Ut || bt(Gt)) return Mt.j;
-        const et = (tt, pt, ht) => pt > tt ? 1 + (ht - tt) * (Mt.j - 1) / (pt - tt) : Mt.j;
-        let kt = Math.floor(Math.min(Mt.j, et(Ut.w, Gt.w, Lt), et(Ut.h, Gt.h, Rt)) / ht + 1e-6) * ht;
-        for (; kt > 1 && !bt(At(kt));) kt = Math.round(100 * (kt - ht)) / 100;
-        return Math.max(1, kt)
+          uN = NN => !NN || NN.w <= tN && NN.h <= ON,
+          KN = VN(1),
+          HN = VN(ZN.h);
+        if (!KN || uN(HN)) return ZN.h;
+        const FN = (NN, nN, eN) => nN > NN ? 1 + (eN - NN) * (ZN.h - 1) / (nN - NN) : ZN.h;
+        let fN = Math.floor(Math.min(ZN.h, FN(KN.w, HN.w, tN), FN(KN.h, HN.h, ON)) / eN + 1e-6) * eN;
+        for (; fN > 1 && !uN(VN(fN));) fN = Math.round(100 * (fN - eN)) / 100;
+        return Math.max(1, fN)
       }))
     }
 
-    function Ah(tt) {
-      dp(document, tt, {
+    function ue(NN) {
+      Cn(document, NN, {
         keysAbove: !1
       });
-      const pt = parseFloat(getComputedStyle(tt.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
-        ht = Number.isFinite(pt) && pt < 0;
-      return dp(document, tt, {
-        keysAbove: ht
-      }), (0, Jp.e)(tt), ht
+      const nN = parseFloat(getComputedStyle(NN.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        eN = Number.isFinite(nN) && nN < 0;
+      return Cn(document, NN, {
+        keysAbove: eN
+      }), (0, Ne.e)(NN), eN
     }
 
-    function bh(tt) {
-      const pt = tt.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== pt && "1" === getComputedStyle(pt).getPropertyValue("--touch-shop-above").trim()
+    function Ke(NN) {
+      const nN = NN.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== nN && "1" === getComputedStyle(nN).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function Uh(tt, pt) {
+    function He(NN, nN) {
       let {
-        layout: ht,
-        orientation: Lt,
-        viewport: At,
-        replicaKey: bt,
-        joystickFixed: Ut,
-        busy: Gt
-      } = pt;
-      const [et, kt] = (0, Rt.useState)(null), [mt, Tt] = (0, Rt.useState)({
+        layout: eN,
+        orientation: tN,
+        viewport: VN,
+        replicaKey: uN,
+        joystickFixed: KN,
+        busy: HN
+      } = nN;
+      const [FN, fN] = (0, ON.useState)(null), [rN, dN] = (0, ON.useState)({
         boxes: {},
         pieces: []
-      }), [Ot, rt] = (0, Rt.useState)({
+      }), [LN, BN] = (0, ON.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [ft, Kt] = (0, Rt.useState)(!1), [it, qt] = (0, Rt.useState)(!1), [ot, It] = (0, Rt.useState)(!1), Qt = (0, Rt.useCallback)((tt => {
-        qt(tt), tt && It(!0)
-      }), []), Yt = ht.hudLayouts[Lt].hudSafe;
-      (0, Rt.useLayoutEffect)((() => {
-        const pt = tt.current.contentDocument;
-        pt.open(), pt.write("<!DOCTYPE html><html><head></head><body></body></html>"), pt.close(), kt(pt)
-      }), [tt]);
-      const Bt = (0, Rt.useCallback)((() => {
-          et && ((0, St.y)(et), Tt(Lh(et)), rt(function(tt, pt) {
-            const ht = Fp(tt),
-              [Lt, Rt, At, bt] = pt ? (0, Jt.z)(pt, window.innerWidth, window.innerHeight, ht) : ht;
+      }), [jN, TN] = (0, ON.useState)(!1), [hN, RN] = (0, ON.useState)(!1), [XN, YN] = (0, ON.useState)(!1), gN = (0, ON.useCallback)((NN => {
+        RN(NN), NN && YN(!0)
+      }), []), JN = eN.hudLayouts[tN].hudSafe;
+      (0, ON.useLayoutEffect)((() => {
+        const nN = NN.current.contentDocument;
+        nN.open(), nN.write("<!DOCTYPE html><html><head></head><body></body></html>"), nN.close(), fN(nN)
+      }), [NN]);
+      const iN = (0, ON.useCallback)((() => {
+          FN && ((0, zN.I)(FN), dN(Oe(FN)), BN(function(NN, nN) {
+            const eN = vn(NN),
+              [tN, ON, VN, uN] = nN ? (0, qN.D)(nN, window.innerWidth, window.innerHeight, eN) : eN;
             return {
-              top: Lt,
-              right: Rt,
-              bottom: At,
-              left: bt
+              top: tN,
+              right: ON,
+              bottom: VN,
+              left: uN
             }
-          }(et, Yt)))
-        }), [et, Yt]),
-        Dt = (0, Rt.useCallback)((() => {
-          et && Kt(Ah(et))
-        }), [et]),
-        Mt = (0, Rt.useRef)((() => {}));
-      return Mt.current = () => {
-        Dt(), Gt() || Bt()
-      }, (0, Rt.useLayoutEffect)((() => {
-        if (et) return sp(document, et, (() => {
-          Mt.current()
-        }), Qt)
-      }), [et, Qt]), (0, Rt.useLayoutEffect)(Dt, [Dt, At]), (0, Rt.useLayoutEffect)((() => {
-        et && (dp(document, et, {
-          keysAbove: ft
-        }), Pp(document, et, ht, Lt, Ut), Dt(), Bt())
-      }), [et, ht, Lt, ft, bt, Ut, At, Bt, Dt]), (0, Rt.useEffect)((() => {
-        var tt;
-        if (!et) return;
-        const pt = new ResizeObserver((() => {
-          Gt() || Bt()
+          }(FN, JN)))
+        }), [FN, JN]),
+        wN = (0, ON.useCallback)((() => {
+          FN && TN(ue(FN))
+        }), [FN]),
+        ZN = (0, ON.useRef)((() => {}));
+      return ZN.current = () => {
+        wN(), HN() || iN()
+      }, (0, ON.useLayoutEffect)((() => {
+        if (FN) return yn(document, FN, (() => {
+          ZN.current()
+        }), gN)
+      }), [FN, gN]), (0, ON.useLayoutEffect)(wN, [wN, VN]), (0, ON.useLayoutEffect)((() => {
+        FN && (Cn(document, FN, {
+          keysAbove: jN
+        }), Dn(document, FN, eN, tN, KN), wN(), iN())
+      }), [FN, eN, tN, jN, uN, KN, VN, iN, wN]), (0, ON.useEffect)((() => {
+        var NN;
+        if (!FN) return;
+        const nN = new ResizeObserver((() => {
+          HN() || iN()
         }));
-        for (const ht of et.querySelectorAll(`[${Wt.e}]`)) pt.observe(ht);
-        return null === (tt = et.fonts) || void 0 === tt || tt.ready.then(Bt), () => {
-          pt.disconnect()
+        for (const eN of FN.querySelectorAll(`[${CN.g}]`)) nN.observe(eN);
+        return null === (NN = FN.fonts) || void 0 === NN || NN.ready.then(iN), () => {
+          nN.disconnect()
         }
-      }), [et, Bt, Gt, bt]), {
-        doc: et,
-        boxes: mt.boxes,
-        pieces: mt.pieces,
-        insets: Ot,
-        keysAbove: ft,
-        ready: it,
-        settled: ot
+      }), [FN, iN, HN, uN]), {
+        doc: FN,
+        boxes: rN.boxes,
+        pieces: rN.pieces,
+        insets: LN,
+        keysAbove: jN,
+        ready: hN,
+        settled: XN
       }
     }
-    const Gh = ["Above", "Below", "Left", "Right"];
+    const Fe = ["Above", "Below", "Left", "Right"];
 
-    function eh(tt, pt, ht, Lt, Rt) {
-      const At = ht[tt],
-        bt = (At.left + At.right) / 2,
-        Ut = (At.top + At.bottom) / 2,
-        Gt = (7.5 * pt.length + 14) / Lt,
-        et = 18 / Lt,
-        kt = {
+    function fe(NN, nN, eN, tN, ON) {
+      const VN = eN[NN],
+        uN = (VN.left + VN.right) / 2,
+        KN = (VN.top + VN.bottom) / 2,
+        HN = (7.5 * nN.length + 14) / tN,
+        FN = 18 / tN,
+        fN = {
           Above: {
-            left: bt - Gt / 2,
-            top: At.top - et,
-            right: bt + Gt / 2,
-            bottom: At.top
+            left: uN - HN / 2,
+            top: VN.top - FN,
+            right: uN + HN / 2,
+            bottom: VN.top
           },
           Below: {
-            left: bt - Gt / 2,
-            top: At.bottom,
-            right: bt + Gt / 2,
-            bottom: At.bottom + et
+            left: uN - HN / 2,
+            top: VN.bottom,
+            right: uN + HN / 2,
+            bottom: VN.bottom + FN
           },
           Left: {
-            left: At.left - Gt,
-            top: Ut - et / 2,
-            right: At.left,
-            bottom: Ut + et / 2
+            left: VN.left - HN,
+            top: KN - FN / 2,
+            right: VN.left,
+            bottom: KN + FN / 2
           },
           Right: {
-            left: At.right,
-            top: Ut - et / 2,
-            right: At.right + Gt,
-            bottom: Ut + et / 2
+            left: VN.right,
+            top: KN - FN / 2,
+            right: VN.right + HN,
+            bottom: KN + FN / 2
           }
         },
-        mt = ph(ht, tt),
-        Tt = {
+        rN = ee(eN, NN),
+        dN = {
           left: 0,
           top: 0,
-          right: Rt.width,
-          bottom: Rt.height
+          right: ON.width,
+          bottom: ON.height
         };
-      return Gh[(0, zt.p)(Gh.map((tt => kt[tt])), mt, {
-        bounds: Tt
+      return Fe[(0, mN.t)(Fe.map((NN => fN[NN])), rN, {
+        bounds: dN
       })]
     }
 
-    function kh() {
-      const [tt, pt] = (0, Vt.c)();
-      return (0, Rt.useMemo)((() => ({
-        width: tt,
-        height: pt
-      })), [tt, pt])
+    function re() {
+      const [NN, nN] = (0, PN.b)();
+      return (0, ON.useMemo)((() => ({
+        width: NN,
+        height: nN
+      })), [NN, nN])
     }
 
-    function mh(tt) {
-      var pt;
+    function de(NN) {
+      var nN;
       const {
-        layout: ht,
-        orientation: At,
-        selected: bt,
-        onSelect: Ut,
-        onMove: et,
-        canMove: kt,
-        actionButtons: mt,
-        joystickFixed: Tt,
-        presence: Ot,
-        keyNames: ft,
-        maxHeight: Kt,
-        fill: it = !1,
-        apiRef: qt
-      } = tt, {
-        t: ot
-      } = (0, Lt.A)(), It = kh(), Yt = (null !== (pt = (0, rt.g)("maxAuraLevel")) && void 0 !== pt ? pt : 0) > 0, Bt = ht.hudLayouts[At], Dt = (0, Rt.useRef)(null), Ct = (0, Rt.useRef)(null), jt = (0, Rt.useRef)(null), lt = (0, Rt.useRef)(null), Xt = (0, Rt.useRef)(null), st = (0, Rt.useRef)(null), ut = (0, ct.e)(Dt).width, Pt = it ? 1 : ut > 0 ? (0, zt.x)(ut, It.width, It.height, Kt) : 0, gt = (0, Rt.useRef)((() => !1)), Ft = (0, Rt.useCallback)((() => gt.current()), []), nt = `${mt}:${Tt}:${Yt}`, {
-        doc: vt,
-        boxes: Zt,
-        pieces: yt,
-        insets: Nt,
-        keysAbove: wt,
-        ready: Ht,
-        settled: Vt
-      } = Uh(jt, {
-        layout: ht,
-        orientation: At,
-        viewport: It,
-        replicaKey: nt,
-        joystickFixed: Tt,
-        busy: Ft
-      }), tp = (0, Rt.useCallback)((function(tt) {
-        vt && function(tt, pt, ht, Lt, Rt) {
-          Pp(document, tt, pt, ht, Lt), "shop" === Rt ? Ah(tt) : (0, th.e)(tt)
-        }(vt, tt, At, Tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-      }), [vt, At, Tt]), pp = (0, Rt.useCallback)((tt => {
-        if (!vt || !Vt) return null;
-        tp(tt);
-        const pt = Ah(vt),
-          ht = function(tt, pt) {
+        layout: eN,
+        orientation: VN,
+        selected: uN,
+        onSelect: KN,
+        onMove: FN,
+        canMove: fN,
+        actionButtons: rN,
+        joystickFixed: dN,
+        presence: LN,
+        keyNames: jN,
+        maxHeight: TN,
+        fill: hN = !1,
+        apiRef: RN
+      } = NN, {
+        t: XN
+      } = (0, tN.D)(), YN = re(), JN = (null !== (nN = (0, BN.f)("maxAuraLevel")) && void 0 !== nN ? nN : 0) > 0, iN = eN.hudLayouts[VN], wN = (0, ON.useRef)(null), bN = (0, ON.useRef)(null), GN = (0, ON.useRef)(null), sN = (0, ON.useRef)(null), cN = (0, ON.useRef)(null), oN = (0, ON.useRef)(null), MN = (0, EN.e)(wN).width, DN = hN ? 1 : MN > 0 ? (0, mN.B)(MN, YN.width, YN.height, TN) : 0, pN = (0, ON.useRef)((() => !1)), vN = (0, ON.useCallback)((() => pN.current()), []), IN = `${rN}:${dN}:${JN}`, {
+        doc: SN,
+        boxes: kN,
+        pieces: UN,
+        insets: QN,
+        keysAbove: lN,
+        ready: aN,
+        settled: PN
+      } = He(GN, {
+        layout: eN,
+        orientation: VN,
+        viewport: YN,
+        replicaKey: IN,
+        joystickFixed: dN,
+        busy: vN
+      }), AN = (0, ON.useCallback)((function(NN) {
+        SN && function(NN, nN, eN, tN, ON) {
+          Dn(document, NN, nN, eN, tN), "shop" === ON ? ue(NN) : (0, ne.c)(NN)
+        }(SN, NN, VN, dN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+      }), [SN, VN, dN]), Nn = (0, ON.useCallback)((NN => {
+        if (!SN || !PN) return null;
+        AN(NN);
+        const nN = ue(SN),
+          eN = function(NN, nN) {
             let {
-              boxes: ht,
-              pieces: Lt,
-              pairHome: Rt
-            } = tt;
-            const At = Lt.find((tt => Wt.n.has(tt.id)));
-            if (!At || !Rt) return ht;
-            const bt = (0, zt.c)(Rt),
-              Ut = pt(At.id),
-              Gt = Np(At.box) / Ut / 2,
-              et = (At.box.bottom - At.box.top) / Ut / 2;
+              boxes: eN,
+              pieces: tN,
+              pairHome: ON
+            } = NN;
+            const VN = tN.find((NN => CN.q.has(NN.id)));
+            if (!VN || !ON) return eN;
+            const uN = (0, mN.c)(ON),
+              KN = nN(VN.id),
+              HN = Qn(VN.box) / KN / 2,
+              FN = (VN.box.bottom - VN.box.top) / KN / 2;
             return {
-              ...ht,
+              ...eN,
               inventory: {
-                left: bt.x - Gt,
-                top: bt.y - et,
-                right: bt.x + Gt,
-                bottom: bt.y + et
+                left: uN.x - HN,
+                top: uN.y - FN,
+                right: uN.x + HN,
+                bottom: uN.y + FN
               }
             }
-          }(Lh(vt), (pt => (0, Mt.D)(tt, At, pt)[2]));
+          }(Oe(SN), (nN => (0, ZN.F)(NN, VN, nN)[2]));
         return {
-          boxes: ht,
-          keysAbove: pt,
-          shopAlone: bh(vt)
+          boxes: eN,
+          keysAbove: nN,
+          shopAlone: Ke(SN)
         }
-      }), [vt, Vt, tp, At]), hp = (0, Rt.useRef)(null), Lp = (0, Rt.useRef)(null), Rp = (0, Rt.useRef)(ht);
-      Rp.current = ht;
-      const Ap = (0, Rt.useCallback)((() => {
-        null !== hp.current && (cancelAnimationFrame(hp.current), hp.current = null)
+      }), [SN, PN, AN, VN]), nn = (0, ON.useRef)(null), en = (0, ON.useRef)(null), tn = (0, ON.useRef)(eN);
+      tn.current = eN;
+      const On = (0, ON.useCallback)((() => {
+        null !== nn.current && (cancelAnimationFrame(nn.current), nn.current = null)
       }), []);
-      (0, Rt.useEffect)((() => Ap), [ht, Ap]);
-      const bp = (0, Rt.useRef)(-1 / 0),
+      (0, ON.useEffect)((() => On), [eN, On]);
+      const Vn = (0, ON.useRef)(-1 / 0),
         {
-          lockable: Up
-        } = tt,
-        Gp = (0, Rt.useCallback)((function(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (tp(tt, pt), bp.current = performance.now(), !Vt || 0 === ht.hudLayouts[At].hudLocked.length) return;
-          const Lt = ht;
-          Ap(), hp.current = requestAnimationFrame((() => {
-            var ht;
-            if (hp.current = null, Rp.current !== Lt) return;
-            const Rt = (null === (ht = Lp.current) || void 0 === ht ? void 0 : ht.from) === Lt ? Lp.current.measured : pp(Lt);
-            Rt && (Lp.current = {
-              from: Lt,
-              measured: Rt
-            }), tp(Rt ? xp(Lt, tt, At, It, pp, {
-              canKeep: Up,
+          lockable: un
+        } = NN,
+        Kn = (0, ON.useCallback)((function(NN) {
+          let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (AN(NN, nN), Vn.current = performance.now(), !PN || 0 === eN.hudLayouts[VN].hudLocked.length) return;
+          const tN = eN;
+          On(), nn.current = requestAnimationFrame((() => {
+            var eN;
+            if (nn.current = null, tn.current !== tN) return;
+            const ON = (null === (eN = en.current) || void 0 === eN ? void 0 : eN.from) === tN ? en.current.measured : Nn(tN);
+            ON && (en.current = {
+              from: tN,
+              measured: ON
+            }), AN(ON ? an(tN, NN, VN, YN, Nn, {
+              canKeep: un,
               passes: 1,
-              before: Rt
-            }) : tt, pt)
+              before: ON
+            }) : NN, nN)
           }))
-        }), [tp, Vt, ht, At, It, pp, Up, Ap]),
-        ep = Sp({
-          preview: (tt, pt) => {
-            pt ? Gp((0, Mt.mb)(ht, At, tt, pt), tt) : (Ap(), tp(ht, tt))
+        }), [AN, PN, eN, VN, YN, Nn, un, On]),
+        Hn = An({
+          preview: (NN, nN) => {
+            nN ? Kn((0, ZN.jb)(eN, VN, NN, nN), NN) : (On(), AN(eN, NN))
           },
-          stageRef: Ct,
-          ringRef: lt,
-          centreLineRef: Xt,
-          snapCentre: ht.hudSnapCentre,
-          ready: Vt,
-          measure: tt => {
-            const pt = vt && Ht ? Lh(vt).boxes[tt] : void 0;
-            return pt && (0, zt.k)(pt, It.width, It.height) ? pt : null
+          stageRef: bN,
+          ringRef: sN,
+          centreLineRef: cN,
+          snapCentre: eN.hudSnapCentre,
+          ready: PN,
+          measure: NN => {
+            const nN = SN && aN ? Oe(SN).boxes[NN] : void 0;
+            return nN && (0, mN.i)(nN, YN.width, YN.height) ? nN : null
           },
-          k: Pt,
-          viewport: It,
-          boxes: Zt,
-          pieces: yt,
-          selected: bt,
-          insets: Nt,
-          layout: Bt,
-          canMove: kt,
-          onSelect: Ut,
-          onMove: (tt, pt, ht) => {
-            Ap(), et(tt, pt, ht)
+          k: DN,
+          viewport: YN,
+          boxes: kN,
+          pieces: UN,
+          selected: uN,
+          insets: QN,
+          layout: iN,
+          canMove: fN,
+          onSelect: KN,
+          onMove: (NN, nN, eN) => {
+            On(), FN(NN, nN, eN)
           }
         });
-      (0, Rt.useLayoutEffect)((() => {
-        gt.current = ep.busy
-      }), [ep.busy]);
-      const kp = (0, Rt.useRef)([]),
-        mp = (0, Rt.useRef)(Bt.hudElements);
-      (0, Rt.useEffect)((() => {
-        for (const Rt of Object.keys(Bt.hudElements)) {
-          var tt, pt, ht, Lt;
-          (null !== (tt = null === (pt = Bt.hudElements[Rt]) || void 0 === pt ? void 0 : pt[2]) && void 0 !== tt ? tt : 1) > (null !== (ht = null === (Lt = mp.current[Rt]) || void 0 === Lt ? void 0 : Lt[2]) && void 0 !== ht ? ht : 1) && kt(Rt) && !(0, St.w)(Rt, Bt.hudElements[Rt]) && kp.current.push(...(0, Wt.x)(Rt, wt, kt))
+      (0, ON.useLayoutEffect)((() => {
+        pN.current = Hn.busy
+      }), [Hn.busy]);
+      const Fn = (0, ON.useRef)([]),
+        fn = (0, ON.useRef)(iN.hudElements);
+      (0, ON.useEffect)((() => {
+        for (const ON of Object.keys(iN.hudElements)) {
+          var NN, nN, eN, tN;
+          (null !== (NN = null === (nN = iN.hudElements[ON]) || void 0 === nN ? void 0 : nN[2]) && void 0 !== NN ? NN : 1) > (null !== (eN = null === (tN = fn.current[ON]) || void 0 === tN ? void 0 : tN[2]) && void 0 !== eN ? eN : 1) && fN(ON) && !(0, zN.F)(ON, iN.hudElements[ON]) && Fn.current.push(...(0, CN.F)(ON, lN, fN))
         }
-        mp.current = Bt.hudElements
-      }), [Bt.hudElements, kt, wt]), (0, Rt.useEffect)((() => {
-        if (!Ht) return;
-        const tt = (0, zt.z)(It.width, It.height, Nt);
-        for (const ht of (0, Wt.w)(kp.current.splice(0), Zt, tt, kt)) {
-          const Lt = Zt[ht];
-          if (!Lt || ep.busy() || !(0, zt.k)(Lt, It.width, It.height)) continue;
-          const Rt = (0, zt.B)(Lt, tt);
-          if (0 !== Rt.x || 0 !== Rt.y) {
-            var pt;
-            const [tt, Lt] = null !== (pt = Bt.hudElements[ht]) && void 0 !== pt ? pt : [0, 0];
-            et(ht, tt + Rt.x / It.width, Lt + Rt.y / It.height)
+        fn.current = iN.hudElements
+      }), [iN.hudElements, fN, lN]), (0, ON.useEffect)((() => {
+        if (!aN) return;
+        const NN = (0, mN.F)(YN.width, YN.height, QN);
+        for (const eN of (0, CN.E)(Fn.current.splice(0), kN, NN, fN)) {
+          const tN = kN[eN];
+          if (!tN || Hn.busy() || !(0, mN.i)(tN, YN.width, YN.height)) continue;
+          const ON = (0, mN.H)(tN, NN);
+          if (0 !== ON.x || 0 !== ON.y) {
+            var nN;
+            const [NN, tN] = null !== (nN = iN.hudElements[eN]) && void 0 !== nN ? nN : [0, 0];
+            FN(eN, NN + ON.x / YN.width, tN + ON.y / YN.height)
           }
         }
-      }), [Zt, Ht]), (0, Rt.useImperativeHandle)(qt, (() => ({
-        setScale: (tt, pt) => {
-          Gp((0, Mt.mb)(ht, At, tt, {
-            scale: pt
+      }), [kN, aN]), (0, ON.useImperativeHandle)(RN, (() => ({
+        setScale: (NN, nN) => {
+          Kn((0, ZN.jb)(eN, VN, NN, {
+            scale: nN
           }))
         },
-        setKeyStyle: tt => {
-          tp({
-            ...ht,
-            ...tt
+        setKeyStyle: NN => {
+          AN({
+            ...eN,
+            ...NN
           })
         },
-        keepLocks: (tt, pt) => (Ap(), xp(tt, pt, At, It, pp, {
-          canKeep: Up
+        keepLocks: (NN, nN) => (On(), an(NN, nN, VN, YN, Nn, {
+          canKeep: un
         })),
-        setSafe: tt => {
-          const pt = (0, Jt.z)(tt, It.width, It.height, Fp(null !== vt && void 0 !== vt ? vt : document));
-          Gp((0, Mt.ob)(ht, At, tt)), st.current && (st.current.style.inset = pt.map((tt => tt * Pt + "px")).join(" "))
+        setSafe: NN => {
+          const nN = (0, qN.D)(NN, YN.width, YN.height, vn(null !== SN && void 0 !== SN ? SN : document));
+          Kn((0, ZN.pb)(eN, VN, NN)), oN.current && (oN.current.style.inset = nN.map((NN => NN * DN + "px")).join(" "))
         }
-      })), [tp, Gp, pp, Ap, Up, vt, ht, At, It, Pt]);
-      const Tp = (0, Mt.s)(Bt.hudElements),
-        Op = bt ? Zt[bt] : void 0,
-        rp = bt ? (0, Wt.t)(bt, mt, ot, ft) : "",
-        fp = (0, Yp.q)(It.width, It.height),
-        Kp = bt ? (0, Et.g)(bt, yt, Bt, fp) : [],
-        ip = new Set((0, St.u)(Bt.hudElements)),
-        op = (0, St.K)(Bt, (0, St.G)(Ot.rowIcons)).state,
-        Qp = Kp.join(),
-        Bp = (0, Rt.useRef)(tt.onReady);
-      Bp.current = tt.onReady, (0, Rt.useEffect)((() => {
-        var tt;
-        null === (tt = Bp.current) || void 0 === tt || tt.call(Bp, Vt)
-      }), [Vt]);
-      const Dp = (0, Rt.useRef)(tt.onMeasured);
-      (0, Rt.useLayoutEffect)((() => {
-        Dp.current = tt.onMeasured
+      })), [AN, Kn, Nn, On, un, SN, eN, VN, YN, DN]);
+      const rn = (0, ZN.r)(iN.hudElements),
+        dn = uN ? kN[uN] : void 0,
+        Ln = uN ? (0, CN.C)(uN, rN, XN, jN) : "",
+        Bn = (0, gn.k)(YN.width, YN.height),
+        jn = uN ? (0, WN.c)(uN, UN, iN, Bn) : [],
+        Tn = new Set((0, zN.y)(iN.hudElements)),
+        Rn = (0, zN.R)(iN, (0, zN.O)(LN.rowIcons)).state,
+        Yn = jn.join(),
+        Jn = (0, ON.useRef)(NN.onReady);
+      Jn.current = NN.onReady, (0, ON.useEffect)((() => {
+        var NN;
+        null === (NN = Jn.current) || void 0 === NN || NN.call(Jn, PN)
+      }), [PN]);
+      const wn = (0, ON.useRef)(NN.onMeasured);
+      (0, ON.useLayoutEffect)((() => {
+        wn.current = NN.onMeasured
       }));
-      const Mp = (0, Rt.useRef)({
+      const Zn = (0, ON.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        Cp = [hh(yt), It.width, It.height, Nt.top, Nt.right, Nt.bottom, Nt.left, Ht, nt].join("|");
-      (0, Rt.useEffect)((() => {
-        const tt = Qp ? Qp.split(",") : [],
-          pt = () => {
-            var pt;
-            null === (pt = Dp.current) || void 0 === pt || pt.call(Dp, Zt, tt, Mp.current.caps)
+        bn = [te(UN), YN.width, YN.height, QN.top, QN.right, QN.bottom, QN.left, aN, IN].join("|");
+      (0, ON.useEffect)((() => {
+        const NN = Yn ? Yn.split(",") : [],
+          nN = () => {
+            var nN;
+            null === (nN = wn.current) || void 0 === nN || nN.call(wn, kN, NN, Zn.current.caps)
           };
-        let ht;
-        const Lt = () => {
-          const tt = Rp.current;
-          if (!vt || tt === Mp.current.layout && Cp === Mp.current.input) return !1;
-          const Rt = bp.current + 250 - performance.now();
-          return tt === Mp.current.layout && (Rt > 0 || Ft()) ? (ht = setTimeout((() => {
-            Lt() && pt()
-          }), Math.max(Rt, 62.5)), !1) : (Mp.current = {
-            layout: tt,
-            input: Cp,
+        let eN;
+        const tN = () => {
+          const NN = tn.current;
+          if (!SN || NN === Zn.current.layout && bn === Zn.current.input) return !1;
+          const ON = Vn.current + 250 - performance.now();
+          return NN === Zn.current.layout && (ON > 0 || vN()) ? (eN = setTimeout((() => {
+            tN() && nN()
+          }), Math.max(ON, 62.5)), !1) : (Zn.current = {
+            layout: NN,
+            input: bn,
             caps: {
-              hotbar: vp(vt, Ip),
-              cluster: Rh(vt, (0, zt.z)(It.width, It.height, Nt), Ip)
+              hotbar: Sn(SN, Xn),
+              cluster: Ve(SN, (0, mN.F)(YN.width, YN.height, QN), Xn)
             }
           }, !0)
         };
-        return Lt(), pt(), () => {
-          clearTimeout(ht)
+        return tN(), nN(), () => {
+          clearTimeout(eN)
         }
-      }), [Zt, Qp, vt, It, Nt, Cp, Ft]);
-      const jp = tt => ({
-        left: tt.left * Pt,
-        top: tt.top * Pt,
-        width: (tt.right - tt.left) * Pt,
-        height: (tt.bottom - tt.top) * Pt
+      }), [kN, Yn, SN, YN, QN, bn, vN]);
+      const Gn = NN => ({
+        left: NN.left * DN,
+        top: NN.top * DN,
+        width: (NN.right - NN.left) * DN,
+        height: (NN.bottom - NN.top) * DN
       });
-      return (0, Qt.jsx)("div", {
-        ref: Dt,
-        className: Gt()("HudPreviewBox", {
-          Fill: it
+      return (0, gN.jsx)("div", {
+        ref: wN,
+        className: HN()("HudPreviewBox", {
+          Fill: hN
         }),
         style: {
-          height: It.height * Pt
+          height: YN.height * DN
         },
-        children: (0, Qt.jsxs)("div", {
-          ref: Ct,
+        children: (0, gN.jsxs)("div", {
+          ref: bN,
           className: "HudPreviewStage",
           style: {
-            width: It.width * Pt,
-            height: It.height * Pt
+            width: YN.width * DN,
+            height: YN.height * DN
           },
-          children: [(0, Qt.jsx)("iframe", {
-            ref: jt,
+          children: [(0, gN.jsx)("iframe", {
+            ref: GN,
             className: "HudPreviewFrame",
-            title: ot("hudLayout:preview"),
+            title: XN("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: It.width,
-              height: It.height,
-              transform: `scale(${Pt})`
+              width: YN.width,
+              height: YN.height,
+              transform: `scale(${DN})`
             }
-          }), vt && (0, xt.createPortal)((0, Qt.jsx)(qp, {
-            presence: Ot,
-            portraitPhone: fp,
-            hidden: Tp,
-            actionButtons: mt,
-            joystickFixed: Tt,
-            keysAbove: wt,
-            auraBar: Yt,
-            trayState: op,
-            moved: ip
-          }), vt.body), (0, Qt.jsxs)("div", {
+          }), SN && (0, xN.createPortal)((0, gN.jsx)(hn, {
+            presence: LN,
+            portraitPhone: Bn,
+            hidden: rn,
+            actionButtons: rN,
+            joystickFixed: dN,
+            keysAbove: lN,
+            auraBar: JN,
+            trayState: Rn,
+            moved: Tn
+          }), SN.body), (0, gN.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...ep.handlers,
-            children: [(0, Qt.jsx)("div", {
-              ref: st,
+            ...Hn.handlers,
+            children: [(0, gN.jsx)("div", {
+              ref: oN,
               className: "HudPreviewSafeZone",
               style: {
-                top: Nt.top * Pt,
-                right: Nt.right * Pt,
-                bottom: Nt.bottom * Pt,
-                left: Nt.left * Pt
+                top: QN.top * DN,
+                right: QN.right * DN,
+                bottom: QN.bottom * DN,
+                left: QN.left * DN
               }
-            }), yt.map(((tt, pt) => {
+            }), UN.map(((NN, nN) => {
               let {
-                id: ht,
-                box: Lt
-              } = tt;
-              return (0, Qt.jsx)("div", {
+                id: eN,
+                box: tN
+              } = NN;
+              return (0, gN.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: jp((0, zt.o)(Lt, 40 / Pt))
-              }, `${ht}:${pt}`)
-            })), Bt.hudLocked.map((tt => {
-              const pt = Zt[tt];
-              return pt && (0, Qt.jsx)("span", {
+                style: Gn((0, mN.s)(tN, 40 / DN))
+              }, `${eN}:${nN}`)
+            })), iN.hudLocked.map((NN => {
+              const nN = kN[NN];
+              return nN && (0, gN.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: pt.right * Pt,
-                  top: pt.top * Pt
+                  left: nN.right * DN,
+                  top: nN.top * DN
                 },
-                children: (0, Qt.jsx)(dt.e, {
+                children: (0, gN.jsx)(yN.d, {
                   name: "lock"
                 })
-              }, tt)
-            })), (0, Qt.jsx)("div", {
-              ref: Xt,
+              }, NN)
+            })), (0, gN.jsx)("div", {
+              ref: cN,
               className: "HudPreviewCentreLine",
               style: {
-                left: It.width / 2 * Pt
+                left: YN.width / 2 * DN
               }
-            }), bt && Op && (0, Qt.jsx)("div", {
-              ref: lt,
-              className: Gt()("HudPreviewRing", {
-                Fixed: !kt(bt),
-                Overlap: Kp.length > 0
+            }), uN && dn && (0, gN.jsx)("div", {
+              ref: sN,
+              className: HN()("HudPreviewRing", {
+                Fixed: !fN(uN),
+                Overlap: jn.length > 0
               }),
-              style: jp(Op),
-              children: (0, Qt.jsx)("span", {
-                className: Gt()("HudPreviewRingLabel", eh(bt, rp, Zt, Pt, It)),
-                children: rp
+              style: Gn(dn),
+              children: (0, gN.jsx)("span", {
+                className: HN()("HudPreviewRingLabel", fe(uN, Ln, kN, DN, YN)),
+                children: Ln
               })
             })]
           })]
         })
       })
     }
-    var Th = ht(5152);
-    const Oh = "hudFullScreen";
+    var Le = eN(5236);
+    const Be = "hudFullScreen";
 
-    function rh(tt) {
+    function je(NN) {
       let {
-        onScale: pt,
-        onHidden: ht,
-        onReset: At,
-        locked: bt,
-        lockable: Ut,
-        onLocked: Gt,
-        onClose: kt,
-        ...mt
-      } = tt;
+        onScale: nN,
+        onHidden: eN,
+        onReset: VN,
+        locked: uN,
+        lockable: KN,
+        onLocked: HN,
+        onClose: fN,
+        ...rN
+      } = NN;
       const {
-        t: Tt
-      } = (0, Lt.A)(), Ot = (0, Rt.useRef)(null);
-      (0, Ht.q)("popup", Ot, kt),
-      function(tt) {
-        const pt = (0, Rt.useRef)(tt);
-        pt.current = tt, (0, Rt.useEffect)((() => {
+        t: dN
+      } = (0, tN.D)(), LN = (0, ON.useRef)(null);
+      (0, aN.p)("popup", LN, fN),
+      function(NN) {
+        const nN = (0, ON.useRef)(NN);
+        nN.current = NN, (0, ON.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [Oh]: !0
+            [Be]: !0
           }, "");
-          let tt = !1;
-          const ht = () => {
-            tt = !0, pt.current()
+          let NN = !1;
+          const eN = () => {
+            NN = !0, nN.current()
           };
-          return window.addEventListener("popstate", ht), () => {
-            var pt;
-            window.removeEventListener("popstate", ht), !tt && null !== (pt = window.history.state) && void 0 !== pt && pt[Oh] && window.history.back()
+          return window.addEventListener("popstate", eN), () => {
+            var nN;
+            window.removeEventListener("popstate", eN), !NN && null !== (nN = window.history.state) && void 0 !== nN && nN[Be] && window.history.back()
           }
         }), [])
-      }(kt), (0, Rt.useEffect)((() => {
-        function tt(tt) {
-          "Escape" === tt.key && (tt.stopPropagation(), kt())
+      }(fN), (0, ON.useEffect)((() => {
+        function NN(NN) {
+          "Escape" === NN.key && (NN.stopPropagation(), fN())
         }
-        return window.addEventListener("keydown", tt, !0), () => {
-          window.removeEventListener("keydown", tt, !0)
+        return window.addEventListener("keydown", NN, !0), () => {
+          window.removeEventListener("keydown", NN, !0)
         }
-      }), [kt]);
+      }), [fN]);
       const {
-        selected: rt
-      } = mt, ft = (0, Rt.useRef)(null), Kt = (0, Rt.useRef)(null), [it, qt] = (0, Rt.useState)(!1);
-      (0, Th.b)(Kt, !it);
-      const [ot, It] = (0, Rt.useState)(null), [Yt, Bt] = (0, Rt.useState)([]), [Dt, Mt] = op(), Ct = (0, Rt.useRef)(mt.selected);
-      Ct.current = mt.selected;
-      const jt = (0, Rt.useRef)({}),
-        lt = (0, Rt.useCallback)((() => {
-          const tt = ft.current;
-          tt && It(function(tt, pt, ht) {
-            var Lt;
+        selected: BN
+      } = rN, jN = (0, ON.useRef)(null), TN = (0, ON.useRef)(null), [hN, RN] = (0, ON.useState)(!1);
+      (0, Le.b)(TN, !hN);
+      const [XN, YN] = (0, ON.useState)(null), [JN, iN] = (0, ON.useState)([]), [wN, ZN] = Rn(), bN = (0, ON.useRef)(rN.selected);
+      bN.current = rN.selected;
+      const GN = (0, ON.useRef)({}),
+        sN = (0, ON.useCallback)((() => {
+          const NN = jN.current;
+          NN && YN(function(NN, nN, eN) {
+            var tN;
             const {
-              innerWidth: Rt,
-              innerHeight: At
-            } = window, bt = tt.offsetWidth, Ut = tt.offsetHeight, Gt = Math.max(gp()[0], 6), et = [];
-            for (const Tt of [Gt, .2 * At, .5 * At - Ut / 2, .33 * At])
-              for (const tt of [.5, .3, .7]) et.push({
-                left: Math.max(0, Math.min(Rt - bt - 6, Math.max(6, Rt * tt - bt / 2))),
-                top: Tt
+              innerWidth: ON,
+              innerHeight: VN
+            } = window, uN = NN.offsetWidth, KN = NN.offsetHeight, HN = Math.max(pn()[0], 6), FN = [];
+            for (const dN of [HN, .2 * VN, .5 * VN - KN / 2, .33 * VN])
+              for (const NN of [.5, .3, .7]) FN.push({
+                left: Math.max(0, Math.min(ON - uN - 6, Math.max(6, ON * NN - uN / 2))),
+                top: dN
               });
-            const kt = et.map((tt => ({
-                left: tt.left - 6,
-                top: tt.top - 6,
-                right: tt.left + bt + 6,
-                bottom: tt.top + Ut + 6
+            const fN = FN.map((NN => ({
+                left: NN.left - 6,
+                top: NN.top - 6,
+                right: NN.left + uN + 6,
+                bottom: NN.top + KN + 6
               }))),
-              mt = ph(pt, ht);
-            return et[(0, zt.p)(kt, mt, {
-              avoid: ht && null !== (Lt = pt[ht]) && void 0 !== Lt ? Lt : null
+              rN = ee(nN, eN);
+            return FN[(0, mN.t)(fN, rN, {
+              avoid: eN && null !== (tN = nN[eN]) && void 0 !== tN ? tN : null
             })]
-          }(tt, jt.current, Ct.current))
+          }(NN, GN.current, bN.current))
         }), []),
-        Xt = (0, Rt.useCallback)(((tt, pt, ht) => {
-          Bt(pt), Mt(ht), jt.current = tt, lt()
-        }), [lt, Mt]);
-      return (0, Rt.useLayoutEffect)(lt, [mt.selected, lt]), (0, xt.createPortal)((0, Qt.jsxs)("div", {
-        ref: Ot,
+        cN = (0, ON.useCallback)(((NN, nN, eN) => {
+          iN(nN), ZN(eN), GN.current = NN, sN()
+        }), [sN, ZN]);
+      return (0, ON.useLayoutEffect)(sN, [rN.selected, sN]), (0, xN.createPortal)((0, gN.jsxs)("div", {
+        ref: LN,
         className: "HudFullScreenEditor",
-        children: [(0, Qt.jsx)(mh, {
-          ...mt,
+        children: [(0, gN.jsx)(de, {
+          ...rN,
           maxHeight: window.innerHeight,
           fill: !0,
-          onMeasured: Xt,
-          onReady: qt,
-          lockable: Ut
-        }), (0, Qt.jsxs)("div", {
-          ref: ft,
+          onMeasured: cN,
+          onReady: RN,
+          lockable: KN
+        }), (0, gN.jsxs)("div", {
+          ref: jN,
           className: "HudFullScreenToolbar",
-          style: null === ot ? void 0 : {
-            left: ot.left,
-            top: ot.top,
+          style: null === XN ? void 0 : {
+            left: XN.left,
+            top: XN.top,
             transform: "none"
           },
-          children: [(0, Qt.jsx)("div", {
-            ref: Kt,
+          children: [(0, gN.jsx)("div", {
+            ref: TN,
             className: "HudFullScreenControls",
-            children: (0, Qt.jsx)(Qp, {
-              selected: rt,
-              layout: mt.layout.hudLayouts[mt.orientation],
-              actionButtons: mt.actionButtons,
-              keyNames: mt.keyNames,
-              overlaps: Yt,
-              scaleCaps: Dt,
-              onScale: pt,
-              onHidden: ht,
-              onReset: At,
-              locked: bt,
-              lockable: Ut,
-              onLocked: Gt,
-              joystickFixed: mt.joystickFixed
+            children: (0, gN.jsx)(Yn, {
+              selected: BN,
+              layout: rN.layout.hudLayouts[rN.orientation],
+              actionButtons: rN.actionButtons,
+              keyNames: rN.keyNames,
+              overlaps: JN,
+              scaleCaps: wN,
+              onScale: nN,
+              onHidden: eN,
+              onReset: VN,
+              locked: uN,
+              lockable: KN,
+              onLocked: HN,
+              joystickFixed: rN.joystickFixed
             })
-          }), (0, Qt.jsx)(et.e, {
+          }), (0, gN.jsx)(FN.f, {
             className: "HudFullScreenDone",
-            onClick: kt,
+            onClick: fN,
             padDefaultFocus: !0,
-            children: Tt("hudLayout:done")
+            children: dN("hudLayout:done")
           })]
         })]
       }), document.body)
     }
-    var fh = ht(11592);
-    const Kh = [{
-      colour: ht(4006).c,
+    var Te = eN(11774);
+    const he = [{
+      colour: eN(4071).d,
       name: "default"
     }, {
       colour: "#e34f4f",
@@ -2135,339 +2135,339 @@ export const modules = {
       name: "black"
     }];
 
-    function ih(tt) {
+    function Re(NN) {
       let {
-        colour: pt,
-        previewApi: ht
-      } = tt;
+        colour: nN,
+        previewApi: eN
+      } = NN;
       const {
-        t: At
-      } = (0, Lt.A)(), [bt, Ut] = (0, Rt.useState)(null), Gt = (0, Rt.useRef)(null), et = (0, Rt.useRef)(), kt = (0, Rt.useRef)(!1), mt = (0, Rt.useCallback)((() => {
-        clearTimeout(et.current), null !== Gt.current && ((0, Mt.ab)(Gt.current), Gt.current = null)
+        t: VN
+      } = (0, tN.D)(), [uN, KN] = (0, ON.useState)(null), HN = (0, ON.useRef)(null), FN = (0, ON.useRef)(), fN = (0, ON.useRef)(!1), rN = (0, ON.useCallback)((() => {
+        clearTimeout(FN.current), null !== HN.current && ((0, ZN.X)(HN.current), HN.current = null)
       }), []);
-      return (0, Rt.useEffect)((() => mt), [mt]), (0, Qt.jsx)(fh.d, {
-        label: At("hudLayout:keyColour"),
-        value: null !== bt && void 0 !== bt ? bt : pt,
-        swatches: Kh.map((tt => ({
-          colour: tt.colour,
-          label: At(`hudLayout:keyColour_${tt.name}`)
+      return (0, ON.useEffect)((() => rN), [rN]), (0, gN.jsx)(Te.b, {
+        label: VN("hudLayout:keyColour"),
+        value: null !== uN && void 0 !== uN ? uN : nN,
+        swatches: he.map((NN => ({
+          colour: NN.colour,
+          label: VN(`hudLayout:keyColour_${NN.name}`)
         }))),
-        customLabel: At("hudLayout:keyColourCustom"),
-        onChange: tt => {
-          var pt;
-          Gt.current = tt, Ut(tt), null === (pt = ht.current) || void 0 === pt || pt.setKeyStyle({
-            hudKeyColour: tt
-          }), clearTimeout(et.current), et.current = setTimeout((() => {
-            mt(), Ut(null)
-          }), 250), kt.current || (kt.current = !0, (0, Bt.reportAnalyticsClick)({
+        customLabel: VN("hudLayout:keyColourCustom"),
+        onChange: NN => {
+          var nN;
+          HN.current = NN, KN(NN), null === (nN = eN.current) || void 0 === nN || nN.setKeyStyle({
+            hudKeyColour: NN
+          }), clearTimeout(FN.current), FN.current = setTimeout((() => {
+            rN(), KN(null)
+          }), 250), fN.current || (fN.current = !0, (0, iN.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const qh = tt => `${Math.round(100*tt)}%`;
+    const Xe = NN => `${Math.round(100*NN)}%`;
 
-    function oh(tt) {
+    function Ye(NN) {
       let {
-        info: pt,
-        tuple: ht,
-        props: Rt
-      } = tt;
+        info: nN,
+        tuple: eN,
+        props: ON
+      } = NN;
       const {
-        t: At
-      } = (0, Lt.A)();
-      return (0, Qt.jsx)(Ot.j, {
-        name: At("hudLayout:size"),
-        min: Mt.m,
-        max: Mt.j,
-        step: Ip,
-        initValue: ht[2],
-        disabled: Rt.locked.has(pt.id),
-        selectableMax: Rt.scaleCaps[pt.id],
-        cappedNote: At("hudLayout:sizeCapped"),
-        format: qh,
-        onChange: tt => {
-          Rt.onScalePreview(pt.id, tt)
+        t: VN
+      } = (0, tN.D)();
+      return (0, gN.jsx)(LN.i, {
+        name: VN("hudLayout:size"),
+        min: ZN.k,
+        max: ZN.h,
+        step: Xn,
+        initValue: eN[2],
+        disabled: ON.locked.has(nN.id),
+        selectableMax: ON.scaleCaps[nN.id],
+        cappedNote: VN("hudLayout:sizeCapped"),
+        format: Xe,
+        onChange: NN => {
+          ON.onScalePreview(nN.id, NN)
         },
-        onChangeComplete: tt => {
-          Rt.onScale(pt.id, tt)
+        onChangeComplete: NN => {
+          ON.onScale(nN.id, NN)
         }
       })
     }
 
-    function Ih(tt) {
+    function ge(NN) {
       const {
-        t: pt
-      } = (0, Lt.A)(), {
-        present: ht,
-        elements: At,
-        selected: bt,
-        onSelect: Ut,
-        onHidden: et,
-        onReset: kt,
-        note: mt,
-        actionButtons: Tt,
-        keyNames: Ot,
-        sizeBesidePreview: rt,
-        locked: ft,
-        lockable: Kt,
-        onLocked: it
-      } = tt, {
-        rowIconsOpen: qt,
-        onRowIconsOpen: ot
-      } = tt, It = (0, Rt.useRef)(null), Yt = null !== bt && (qt || !(0, Mt.V)(bt));
-      return (0, Rt.useEffect)((() => {
-        var tt;
-        const pt = bt ? null === (tt = It.current) || void 0 === tt ? void 0 : tt.querySelector(`[data-hud-row="${bt}"]`) : null;
-        if (!pt) return;
-        const ht = pt.closest(".SettingsMenuRight"),
-          Lt = performance.now();
-        let Rt = null;
-        const At = () => {
-            clearInterval(Gt), null === ht || void 0 === ht || ht.removeEventListener("scroll", Ut)
+        t: nN
+      } = (0, tN.D)(), {
+        present: eN,
+        elements: VN,
+        selected: uN,
+        onSelect: KN,
+        onHidden: FN,
+        onReset: fN,
+        note: rN,
+        actionButtons: dN,
+        keyNames: LN,
+        sizeBesidePreview: BN,
+        locked: jN,
+        lockable: TN,
+        onLocked: hN
+      } = NN, {
+        rowIconsOpen: RN,
+        onRowIconsOpen: XN
+      } = NN, YN = (0, ON.useRef)(null), JN = null !== uN && (RN || !(0, ZN.Q)(uN));
+      return (0, ON.useEffect)((() => {
+        var NN;
+        const nN = uN ? null === (NN = YN.current) || void 0 === NN ? void 0 : NN.querySelector(`[data-hud-row="${uN}"]`) : null;
+        if (!nN) return;
+        const eN = nN.closest(".SettingsMenuRight"),
+          tN = performance.now();
+        let ON = null;
+        const VN = () => {
+            clearInterval(HN), null === eN || void 0 === eN || eN.removeEventListener("scroll", KN)
           },
-          Ut = () => {
-            cp() || At()
+          KN = () => {
+            mn() || VN()
           },
-          Gt = setInterval((() => {
-            const tt = performance.now();
-            tt - Lt > 1500 ? At() : cp() ? Rt = null : null === Rt ? Rt = tt : tt - Rt >= 150 && (At(), function(tt) {
-              var pt;
-              const ht = tt.closest(".SettingsMenuRight"),
-                Lt = null === (pt = tt.closest(".HudLayoutSettings")) || void 0 === pt ? void 0 : pt.querySelector(".HudLayoutPreviewBox");
-              if (!ht || !Lt) return;
-              const Rt = Lt.getBoundingClientRect().bottom + 8,
-                At = ht.getBoundingClientRect().bottom - 8,
-                bt = tt.getBoundingClientRect();
-              bt.top < Rt ? ht.scrollBy({
-                top: bt.top - Rt,
+          HN = setInterval((() => {
+            const NN = performance.now();
+            NN - tN > 1500 ? VN() : mn() ? ON = null : null === ON ? ON = NN : NN - ON >= 150 && (VN(), function(NN) {
+              var nN;
+              const eN = NN.closest(".SettingsMenuRight"),
+                tN = null === (nN = NN.closest(".HudLayoutSettings")) || void 0 === nN ? void 0 : nN.querySelector(".HudLayoutPreviewBox");
+              if (!eN || !tN) return;
+              const ON = tN.getBoundingClientRect().bottom + 8,
+                VN = eN.getBoundingClientRect().bottom - 8,
+                uN = NN.getBoundingClientRect();
+              uN.top < ON ? eN.scrollBy({
+                top: uN.top - ON,
                 behavior: "smooth"
-              }) : bt.bottom > At && ht.scrollBy({
-                top: Math.min(bt.bottom - At, bt.top - Rt),
+              }) : uN.bottom > VN && eN.scrollBy({
+                top: Math.min(uN.bottom - VN, uN.top - ON),
                 behavior: "smooth"
               })
-            }(pt))
+            }(nN))
           }), 50);
-        return null === ht || void 0 === ht || ht.addEventListener("scroll", Ut, {
+        return null === eN || void 0 === eN || eN.addEventListener("scroll", KN, {
           passive: !0
-        }), At
-      }), [bt, Yt]), (0, Qt.jsx)("div", {
-        ref: It,
+        }), VN
+      }), [uN, JN]), (0, gN.jsx)("div", {
+        ref: YN,
         className: "SettingBoxGroup HudElementList",
-        children: Wt.k.filter((tt => ht.has(tt.id) && (qt || !(0, Mt.V)(tt.id)))).map((ht => {
-          const Lt = (0, Mt.H)(At, ht.id),
-            Rt = (0, Mt.w)(At, ht.id),
-            It = ht.id === bt,
-            Yt = !rt,
-            Bt = mt(ht.id, It);
-          return (0, Qt.jsxs)("div", {
-            "data-hud-row": ht.id,
-            className: Gt()("SettingBox HudElementRow", {
-              Open: It,
-              Hidden: Rt,
-              Child: void 0 !== ht.parent,
-              Grandchild: (0, Wt.p)(ht.id).length > 1
+        children: CN.n.filter((NN => eN.has(NN.id) && (RN || !(0, ZN.Q)(NN.id)))).map((eN => {
+          const tN = (0, ZN.G)(VN, eN.id),
+            ON = (0, ZN.v)(VN, eN.id),
+            YN = eN.id === uN,
+            JN = !BN,
+            iN = rN(eN.id, YN);
+          return (0, gN.jsxs)("div", {
+            "data-hud-row": eN.id,
+            className: HN()("SettingBox HudElementRow", {
+              Open: YN,
+              Hidden: ON,
+              Child: void 0 !== eN.parent,
+              Grandchild: (0, CN.v)(eN.id).length > 1
             }),
-            children: [(0, Qt.jsxs)("div", {
+            children: [(0, gN.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, Qt.jsx)("button", {
+              children: [(0, gN.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": Yt ? It : void 0,
+                "aria-expanded": JN ? YN : void 0,
                 onClick: () => {
-                  Ut(ht.id)
+                  KN(eN.id)
                 },
-                children: (0, Qt.jsxs)("span", {
+                children: (0, gN.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, Wt.t)(ht.id, Tt, pt, Ot), 1 !== Lt[2] && !(It && Yt) && (0, Qt.jsxs)(Qt.Fragment, {
-                    children: [" ", (0, Qt.jsx)("span", {
+                  children: [(0, CN.C)(eN.id, dN, nN, LN), 1 !== tN[2] && !(YN && JN) && (0, gN.jsxs)(gN.Fragment, {
+                    children: [" ", (0, gN.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: qh(Lt[2])
+                      children: Xe(tN[2])
                     })]
-                  }), Yt && (0, Qt.jsxs)(Qt.Fragment, {
-                    children: [" ", (0, Qt.jsx)("span", {
+                  }), JN && (0, gN.jsxs)(gN.Fragment, {
+                    children: [" ", (0, gN.jsx)("span", {
                       className: "HudElementRowChevron",
                       children: "\u25be"
                     })]
                   })]
                 })
-              }), (0, Qt.jsx)(Ft, {
+              }), (0, gN.jsx)(vN, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: ht.id,
-                actionButtons: Tt,
-                keyNames: Ot,
-                locked: ft.has(ht.id),
-                lockable: Kt(ht.id),
-                onLocked: it
-              }), "menu" === ht.id && (0, Qt.jsx)(nt, {
+                id: eN.id,
+                actionButtons: dN,
+                keyNames: LN,
+                locked: jN.has(eN.id),
+                lockable: TN(eN.id),
+                onLocked: hN
+              }), "menu" === eN.id && (0, gN.jsx)(IN, {
                 className: "HudElementRowIcon",
-                open: qt,
-                name: (0, Wt.t)(ht.id, Tt, pt, Ot),
-                onToggle: ot
-              }), "menu" !== ht.id && (0, Qt.jsx)(Pt, {
+                open: RN,
+                name: (0, CN.C)(eN.id, dN, nN, LN),
+                onToggle: XN
+              }), "menu" !== eN.id && (0, gN.jsx)(DN, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: ht.id,
-                elements: At,
-                actionButtons: Tt,
-                keyNames: Ot,
-                onHidden: et
-              }), (0, Qt.jsx)(gt, {
+                id: eN.id,
+                elements: VN,
+                actionButtons: dN,
+                keyNames: LN,
+                onHidden: FN
+              }), (0, gN.jsx)(pN, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: ft.has(ht.id),
-                id: ht.id,
-                elements: At,
-                actionButtons: Tt,
-                keyNames: Ot,
-                onReset: kt
+                locked: jN.has(eN.id),
+                id: eN.id,
+                elements: VN,
+                actionButtons: dN,
+                keyNames: LN,
+                onReset: fN
               })]
-            }), It && Yt && (0, Qt.jsx)(oh, {
-              info: ht,
-              tuple: Lt,
-              props: tt
-            }), Bt && (0, Qt.jsx)("div", {
+            }), YN && JN && (0, gN.jsx)(Ye, {
+              info: eN,
+              tuple: tN,
+              props: NN
+            }), iN && (0, gN.jsx)("div", {
               className: "HudElementNote",
-              children: Bt
+              children: iN
             })]
-          }, ht.id)
+          }, eN.id)
         }))
       })
     }
 
-    function Qh(tt) {
+    function Je(NN) {
       let {
-        preview: pt,
-        quick: ht,
-        onFullScreen: At,
-        resting: bt,
-        onSidePanel: Ut
-      } = tt;
+        preview: nN,
+        quick: eN,
+        onFullScreen: VN,
+        resting: uN,
+        onSidePanel: KN
+      } = NN;
       const {
-        t: Gt
-      } = (0, Lt.A)(), kt = kh(), mt = (0, Rt.useRef)(null), {
-        width: Tt
-      } = (0, ct.e)(mt), Ot = Math.floor(kt.width * Math.min(1, pt.maxHeight / kt.height)), rt = Tt - Ot - 12, ft = rt >= 130, Kt = Tt > 0;
-      (0, Rt.useEffect)((() => {
-        Kt && Ut(ft)
-      }), [Kt, ft, Ut]);
-      const it = (0, zt.x)(ft ? Ot : Tt, kt.width, kt.height, pt.maxHeight),
-        qt = bt ? (0, Qt.jsx)("div", {
+        t: HN
+      } = (0, tN.D)(), fN = re(), rN = (0, ON.useRef)(null), {
+        width: dN
+      } = (0, EN.e)(rN), LN = Math.floor(fN.width * Math.min(1, nN.maxHeight / fN.height)), BN = dN - LN - 12, jN = BN >= 130, TN = dN > 0;
+      (0, ON.useEffect)((() => {
+        TN && KN(jN)
+      }), [TN, jN, KN]);
+      const hN = (0, mN.B)(jN ? LN : dN, fN.width, fN.height, nN.maxHeight),
+        RN = uN ? (0, gN.jsx)("div", {
           className: "HudPreviewResting",
           style: {
-            height: kt.height * it
+            height: fN.height * hN
           }
-        }) : (0, Qt.jsx)(mh, {
-          ...pt
+        }) : (0, gN.jsx)(de, {
+          ...nN
         }),
-        ot = tt => (0, Qt.jsxs)(et.S, {
+        XN = NN => (0, gN.jsxs)(FN.bb, {
           className: "HudLayoutFullScreenButton",
-          ariaLabel: Gt("hudLayout:fullScreen"),
+          ariaLabel: HN("hudLayout:fullScreen"),
           analyticsClick: {
             id: "hud_layout.full_screen"
           },
-          onClick: At,
-          children: [(0, Qt.jsx)(dt.e, {
+          onClick: VN,
+          children: [(0, gN.jsx)(yN.d, {
             name: "expand"
-          }), tt && (0, Qt.jsx)("span", {
-            children: Gt("hudLayout:fullScreen")
+          }), NN && (0, gN.jsx)("span", {
+            children: HN("hudLayout:fullScreen")
           })]
         });
-      return (0, Qt.jsxs)("div", {
-        ref: mt,
+      return (0, gN.jsxs)("div", {
+        ref: rN,
         className: "SettingBox HudLayoutPreviewBox",
-        children: [Tt > 0 && ft && (0, Qt.jsxs)("div", {
+        children: [dN > 0 && jN && (0, gN.jsxs)("div", {
           className: "HudLayoutPreviewRow",
-          children: [(0, Qt.jsx)("div", {
+          children: [(0, gN.jsx)("div", {
             style: {
-              width: Ot
+              width: LN
             },
-            children: qt
-          }), (0, Qt.jsx)("div", {
+            children: RN
+          }), (0, gN.jsx)("div", {
             className: "HudLayoutSidePanel",
-            children: (0, Qt.jsx)(Qp, {
-              selected: pt.selected,
-              ...ht,
-              joystickFixed: pt.joystickFixed,
-              extra: ot(!pt.selected || rt >= 278)
+            children: (0, gN.jsx)(Yn, {
+              selected: nN.selected,
+              ...eN,
+              joystickFixed: nN.joystickFixed,
+              extra: XN(!nN.selected || BN >= 278)
             })
           })]
-        }), Tt > 0 && !ft && (0, Qt.jsxs)(Qt.Fragment, {
-          children: [qt, (0, Qt.jsx)("div", {
+        }), dN > 0 && !jN && (0, gN.jsxs)(gN.Fragment, {
+          children: [RN, (0, gN.jsx)("div", {
             className: "HudLayoutCornerButton",
-            children: ot(!1)
+            children: XN(!1)
           })]
         })]
       })
     }
-    var Yh = ht(6271),
-      Bh = ht(3995),
-      Dh = ht(3925);
-    const Mh = tt => {
-      const pt = Jt.u * ("sides" === tt ? window.innerWidth : window.innerHeight);
-      return Math.min(64, 2 * Math.floor(pt / 2))
+    var ie = eN(6351),
+      we = eN(4061),
+      Ze = eN(3987);
+    const be = NN => {
+      const nN = qN.s * ("sides" === NN ? window.innerWidth : window.innerHeight);
+      return Math.min(64, 2 * Math.floor(nN / 2))
     };
 
-    function Ch(tt, pt, ht) {
-      const [Lt, Rt, At, bt] = tt;
-      return "sides" === pt ? [Lt, ht, At, ht] : [ht, Rt, ht, bt]
+    function Ge(NN, nN, eN) {
+      const [tN, ON, VN, uN] = NN;
+      return "sides" === nN ? [tN, eN, VN, eN] : [eN, ON, eN, uN]
     }
-    const jh = [null, null, null, null],
-      lh = tt => `${tt}px`;
+    const se = [null, null, null, null],
+      ce = NN => `${NN}px`;
 
-    function Xh(tt) {
+    function oe(NN) {
       let {
-        safe: pt,
-        onPreview: ht,
-        onCommit: At
-      } = tt;
+        safe: nN,
+        onPreview: eN,
+        onCommit: VN
+      } = NN;
       const {
-        t: bt
-      } = (0, Lt.A)(), Ut = (0, Jt.z)(null !== pt && void 0 !== pt ? pt : jh, window.innerWidth, window.innerHeight, Fp(document).map(Math.round)), Gt = (0, Rt.useRef)(null !== pt && void 0 !== pt ? pt : jh);
-      Gt.current = null !== pt && void 0 !== pt ? pt : jh;
-      const kt = tt => {
-        const pt = Math.min(Mh(tt), "sides" === tt ? Math.max(Ut[1], Ut[3]) : Math.max(Ut[0], Ut[2]));
-        return (0, Qt.jsx)(Ot.j, {
-          name: bt("sides" === tt ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: uN
+      } = (0, tN.D)(), KN = (0, qN.D)(null !== nN && void 0 !== nN ? nN : se, window.innerWidth, window.innerHeight, vn(document).map(Math.round)), HN = (0, ON.useRef)(null !== nN && void 0 !== nN ? nN : se);
+      HN.current = null !== nN && void 0 !== nN ? nN : se;
+      const fN = NN => {
+        const nN = Math.min(be(NN), "sides" === NN ? Math.max(KN[1], KN[3]) : Math.max(KN[0], KN[2]));
+        return (0, gN.jsx)(LN.i, {
+          name: uN("sides" === NN ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: Mh(tt),
+          max: be(NN),
           step: 2,
-          initValue: pt,
-          format: lh,
-          onChange: pt => {
-            ht(Ch(Gt.current, tt, pt))
+          initValue: nN,
+          format: ce,
+          onChange: nN => {
+            eN(Ge(HN.current, NN, nN))
           },
-          onChangeComplete: Lt => {
-            if (Lt === pt) return void ht(Gt.current);
-            const Rt = Ch(Gt.current, tt, Lt);
-            Gt.current = Rt, At(Rt), (0, Bt.reportAnalyticsClick)({
+          onChangeComplete: tN => {
+            if (tN === nN) return void eN(HN.current);
+            const ON = Ge(HN.current, NN, tN);
+            HN.current = ON, VN(ON), (0, iN.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: tt
+              value: NN
             })
           }
         })
       };
-      return (0, Qt.jsxs)("div", {
+      return (0, gN.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, Qt.jsxs)("div", {
+        children: [(0, gN.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, Qt.jsx)("div", {
-            children: bt("hudLayout:safeZone")
-          }), (0, Qt.jsx)(et.S, {
-            active: null === pt,
-            pressed: null === pt,
+          children: [(0, gN.jsx)("div", {
+            children: uN("hudLayout:safeZone")
+          }), (0, gN.jsx)(FN.bb, {
+            active: null === nN,
+            pressed: null === nN,
             onClick: () => {
-              At(null)
+              VN(null)
             },
-            children: bt("hudLayout:safeZoneAuto")
+            children: uN("hudLayout:safeZoneAuto")
           })]
-        }), kt("sides"), kt("ends")]
+        }), fN("sides"), fN("ends")]
       })
     }
-    const sh = {
+    const ye = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2477,861 +2477,861 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function dh() {
+    function Ce() {
       const {
-        t: tt
-      } = (0, Lt.A)(), pt = (0, Mt.kb)(), {
-        clientEscMenuOptions: ht
-      } = (0, kt.l)(["clientEscMenuOptions"]), At = (0, Ct.d)(), bt = pt.hudLayouts[At], [Ut, Gt] = (0, Rt.useState)(null), {
-        rowIconsOpen: mt,
-        onRowIconsOpen: Tt,
-        select: rt
-      } = function(tt, pt) {
-        const [ht, Lt] = (0, Rt.useState)((() => Mt.I.some((pt => void 0 !== tt.hudElements[pt] || tt.hudLocked.includes(pt))))), At = (0, Rt.useCallback)((tt => {
-          pt(tt), (0, Mt.V)(tt) && Lt(!0)
-        }), [pt]);
+        t: NN
+      } = (0, tN.D)(), nN = (0, ZN.ib)(), {
+        clientEscMenuOptions: eN
+      } = (0, fN.s)(["clientEscMenuOptions"]), VN = (0, bN.k)(), uN = nN.hudLayouts[VN], [KN, HN] = (0, ON.useState)(null), {
+        rowIconsOpen: rN,
+        onRowIconsOpen: dN,
+        select: BN
+      } = function(NN, nN) {
+        const [eN, tN] = (0, ON.useState)((() => ZN.J.some((nN => void 0 !== NN.hudElements[nN] || NN.hudLocked.includes(nN))))), VN = (0, ON.useCallback)((NN => {
+          nN(NN), (0, ZN.Q)(NN) && tN(!0)
+        }), [nN]);
         return {
-          rowIconsOpen: ht,
-          onRowIconsOpen: Lt,
-          select: At
+          rowIconsOpen: eN,
+          onRowIconsOpen: tN,
+          select: VN
         }
-      }(bt, Gt), [ft, Kt] = (0, Rt.useState)([]), [it, qt] = (0, Rt.useState)(null), [ot, It] = op(), Yt = (0, Rt.useCallback)(((tt, pt, ht) => {
-        Kt(pt), It(ht);
-        const Lt = Object.keys(tt);
-        qt((tt => (null === tt || void 0 === tt ? void 0 : tt.size) === Lt.length && Lt.every((pt => tt.has(pt))) ? tt : new Set(Lt)))
-      }), [It]), {
-        gameState: Dt
-      } = (0, kt.l)(["gameState"]), jt = (0, Bh.g)(), Xt = (0, Dh.k)(), [st] = (0, Rt.useState)((() => {
-        var tt, pt, ht, Lt;
-        return "inGame" === Dt ? (0, hp.B)(document, jt, {
-          rightOfCamera: null !== (tt = null === (pt = Xt.rightOfCamera) || void 0 === pt ? void 0 : pt.icon) && void 0 !== tt ? tt : null,
-          leftEnd: null !== (ht = null === (Lt = Xt.leftEnd) || void 0 === Lt ? void 0 : Lt.icon) && void 0 !== ht ? ht : null
-        }) : hp.e
-      })), dt = (0, Rt.useRef)(null), ut = (0, Rt.useRef)(null), Pt = function(tt) {
-        const [pt, ht] = (0, Rt.useState)((() => .4 * window.innerHeight));
-        return (0, Rt.useLayoutEffect)((() => {
-          var pt;
-          const Lt = null === (pt = tt.current) || void 0 === pt ? void 0 : pt.closest(".SettingsMenuRight");
-          if (!Lt) return;
-          const Rt = () => {
-            const tt = Lt.clientHeight < Wh ? .4 : .5;
-            ht(Math.max(80, Lt.clientHeight * tt - 24))
+      }(uN, HN), [jN, TN] = (0, ON.useState)([]), [hN, RN] = (0, ON.useState)(null), [XN, YN] = Rn(), JN = (0, ON.useCallback)(((NN, nN, eN) => {
+        TN(nN), YN(eN);
+        const tN = Object.keys(NN);
+        RN((NN => (null === NN || void 0 === NN ? void 0 : NN.size) === tN.length && tN.every((nN => NN.has(nN))) ? NN : new Set(tN)))
+      }), [YN]), {
+        gameState: wN
+      } = (0, fN.s)(["gameState"]), GN = (0, we.g)(), cN = (0, Ze.o)(), [oN] = (0, ON.useState)((() => {
+        var NN, nN, eN, tN;
+        return "inGame" === wN ? (0, nn.w)(document, GN, {
+          rightOfCamera: null !== (NN = null === (nN = cN.rightOfCamera) || void 0 === nN ? void 0 : nN.icon) && void 0 !== NN ? NN : null,
+          leftEnd: null !== (eN = null === (tN = cN.leftEnd) || void 0 === tN ? void 0 : tN.icon) && void 0 !== eN ? eN : null
+        }) : nn.d
+      })), yN = (0, ON.useRef)(null), MN = (0, ON.useRef)(null), DN = function(NN) {
+        const [nN, eN] = (0, ON.useState)((() => .4 * window.innerHeight));
+        return (0, ON.useLayoutEffect)((() => {
+          var nN;
+          const tN = null === (nN = NN.current) || void 0 === nN ? void 0 : nN.closest(".SettingsMenuRight");
+          if (!tN) return;
+          const ON = () => {
+            const NN = tN.clientHeight < Me ? .4 : .5;
+            eN(Math.max(80, tN.clientHeight * NN - 24))
           };
-          Rt();
-          const At = new ResizeObserver(Rt);
-          return At.observe(Lt), () => {
-            At.disconnect()
+          ON();
+          const VN = new ResizeObserver(ON);
+          return VN.observe(tN), () => {
+            VN.disconnect()
           }
-        }), [tt]), pt
-      }(ut), gt = (0, Yh.o)(ht.joystickMode), Ft = ht.touchActionButtons, nt = (0, Rt.useMemo)((() => (0, hp.x)(st, Ft)), [st, Ft]), vt = (0, Rt.useMemo)((() => new Set((0, hp.v)(st, Ft).map((tt => hp.h[tt])))), [st, Ft]);
-      (0, Rt.useEffect)((() => {
-        (0, Bt.reportAnalyticsClick)({
+        }), [NN]), nN
+      }(MN), pN = (0, ie.t)(eN.joystickMode), vN = eN.touchActionButtons, IN = (0, ON.useMemo)((() => (0, nn.t)(oN, vN)), [oN, vN]), SN = (0, ON.useMemo)((() => new Set((0, nn.q)(oN, vN).map((NN => nn.f[NN])))), [oN, vN]);
+      (0, ON.useEffect)((() => {
+        (0, iN.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const [Zt, yt] = (0, Rt.useState)(!1), [xt, Ht] = (0, Rt.useState)(!1), Vt = (0, Rt.useRef)(null);
-      (0, Th.b)(Vt, !xt);
-      const [ct, zt] = (0, Rt.useState)(!1), Et = (0, Rt.useCallback)((() => {
-        zt(!1)
-      }), []), Jt = (0, Rt.useMemo)((() => new Set(bt.hudLocked)), [bt.hudLocked]), tp = tt => {
-        var pt, ht;
-        const Lt = (0, Mt.r)(),
-          Rt = tt(Lt);
-        (0, Mt.fb)(null !== (pt = null === (ht = dt.current) || void 0 === ht ? void 0 : ht.keepLocks(Lt, Rt)) && void 0 !== pt ? pt : Rt)
-      }, pp = (tt, pt) => {
-        tp((ht => (0, Mt.mb)(ht, At, tt, pt)))
-      }, Lp = (tt, pt, ht) => {
-        pp(tt, {
-          dx: pt,
-          dy: ht
-        }), (0, Bt.reportAnalyticsClick)({
+      const [kN, UN] = (0, ON.useState)(!1), [xN, aN] = (0, ON.useState)(!1), PN = (0, ON.useRef)(null);
+      (0, Le.b)(PN, !xN);
+      const [EN, mN] = (0, ON.useState)(!1), WN = (0, ON.useCallback)((() => {
+        mN(!1)
+      }), []), qN = (0, ON.useMemo)((() => new Set(uN.hudLocked)), [uN.hudLocked]), AN = NN => {
+        var nN, eN;
+        const tN = (0, ZN.n)(),
+          ON = NN(tN);
+        (0, ZN.cb)(null !== (nN = null === (eN = yN.current) || void 0 === eN ? void 0 : eN.keepLocks(tN, ON)) && void 0 !== nN ? nN : ON)
+      }, Nn = (NN, nN) => {
+        AN((eN => (0, ZN.jb)(eN, VN, NN, nN)))
+      }, en = (NN, nN, eN) => {
+        Nn(NN, {
+          dx: nN,
+          dy: eN
+        }), (0, iN.reportAnalyticsClick)({
           id: "hud_layout.edit",
-          value: `move:${tt}`
+          value: `move:${NN}`
         })
-      }, Rp = (tt, pt) => {
-        tp((ht => (0, Mt.nb)(ht, At, tt, pt)))
-      }, Ap = tt => ("joystick" !== tt || gt) && !(0, St.w)(tt, bt.hudElements[tt]), bp = tt => ("joystick" !== tt || gt) && !Jt.has(tt), Up = new Set(Wt.k.map((tt => tt.id)).filter((tt => {
-        const pt = (0, Mt.V)(tt) && !st.rowIcons.includes(tt) || Mt.x[tt].hiddenByDefault && !(0, hp.r)(st, tt);
-        return null === it || it.has(tt) || (0, Mt.w)(bt.hudElements, tt) && !pt
-      }))), Gp = {
-        present: Up,
-        actionButtons: Ft,
-        keyNames: nt,
-        scaleCaps: ot,
-        sizeBesidePreview: Zt,
-        elements: bt.hudElements,
-        selected: Ut,
-        onSelect: rt,
-        rowIconsOpen: mt,
-        onRowIconsOpen: Tt,
-        onScalePreview: (tt, pt) => {
-          var ht;
-          null === (ht = dt.current) || void 0 === ht || ht.setScale(tt, pt)
+      }, tn = (NN, nN) => {
+        AN((eN => (0, ZN.nb)(eN, VN, NN, nN)))
+      }, On = NN => ("joystick" !== NN || pN) && !(0, zN.F)(NN, uN.hudElements[NN]), Vn = NN => ("joystick" !== NN || pN) && !qN.has(NN), un = new Set(CN.n.map((NN => NN.id)).filter((NN => {
+        const nN = (0, ZN.Q)(NN) && !oN.rowIcons.includes(NN) || ZN.z[NN].hiddenByDefault && !(0, nn.p)(oN, NN);
+        return null === hN || hN.has(NN) || (0, ZN.v)(uN.hudElements, NN) && !nN
+      }))), Kn = {
+        present: un,
+        actionButtons: vN,
+        keyNames: IN,
+        scaleCaps: XN,
+        sizeBesidePreview: kN,
+        elements: uN.hudElements,
+        selected: KN,
+        onSelect: BN,
+        rowIconsOpen: rN,
+        onRowIconsOpen: dN,
+        onScalePreview: (NN, nN) => {
+          var eN;
+          null === (eN = yN.current) || void 0 === eN || eN.setScale(NN, nN)
         },
-        onScale: (tt, pt) => {
-          pp(tt, {
-            scale: pt
-          }), (0, Bt.reportAnalyticsClick)({
+        onScale: (NN, nN) => {
+          Nn(NN, {
+            scale: nN
+          }), (0, iN.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `size:${tt}`
+            value: `size:${NN}`
           })
         },
-        onHidden: (tt, pt) => {
-          pp(tt, {
-            hidden: pt
-          }), (0, Bt.reportAnalyticsClick)({
+        onHidden: (NN, nN) => {
+          Nn(NN, {
+            hidden: nN
+          }), (0, iN.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `${pt?"hide":"show"}:${tt}`
+            value: `${nN?"hide":"show"}:${NN}`
           })
         },
-        onReset: tt => {
-          pp(tt, Mt.c)
+        onReset: NN => {
+          Nn(NN, ZN.b)
         },
-        locked: Jt,
-        lockable: Ap,
-        onLocked: Rp,
-        note: (pt, ht) => {
-          const Lt = ht && ft.length > 0 ? tt("hudLayout:overlapsNote", {
-            names: (0, Wt.r)(ft, Ft, tt, nt)
+        locked: qN,
+        lockable: On,
+        onLocked: tn,
+        note: (nN, eN) => {
+          const tN = eN && jN.length > 0 ? NN("hudLayout:overlapsNote", {
+            names: (0, CN.y)(jN, vN, NN, IN)
           }) : null;
-          if (ht && Nt(pt, gt)) return (0, Qt.jsxs)(Qt.Fragment, {
-            children: [Lt && (0, Qt.jsx)("span", {
-              children: Lt
-            }), (0, Qt.jsx)("span", {
-              children: tt("hudLayout:floatingJoystickNote")
-            }), !Zt && (0, Qt.jsx)(wt, {})]
+          if (eN && QN(nN, pN)) return (0, gN.jsxs)(gN.Fragment, {
+            children: [tN && (0, gN.jsx)("span", {
+              children: tN
+            }), (0, gN.jsx)("span", {
+              children: NN("hudLayout:floatingJoystickNote")
+            }), !kN && (0, gN.jsx)(lN, {})]
           });
-          if (Lt) return Lt;
-          const Rt = ht && Jt.has(pt) ? tt("hudLayout:lockedNote") : null,
-            At = ht && vt.has(pt) ? tt("hudLayout:contextSlotNote") : null;
-          if (Rt || At) return (0, Qt.jsxs)(Qt.Fragment, {
-            children: [Rt && (0, Qt.jsx)("span", {
-              children: Rt
-            }), At && (0, Qt.jsx)("span", {
-              children: At
+          if (tN) return tN;
+          const ON = eN && qN.has(nN) ? NN("hudLayout:lockedNote") : null,
+            VN = eN && SN.has(nN) ? NN("hudLayout:contextSlotNote") : null;
+          if (ON || VN) return (0, gN.jsxs)(gN.Fragment, {
+            children: [ON && (0, gN.jsx)("span", {
+              children: ON
+            }), VN && (0, gN.jsx)("span", {
+              children: VN
             })]
           });
-          if (ht && (0, St.w)(pt, bt.hudElements[pt]) && bp(pt)) return tt("hudLayout:rowIconNote");
-          const Ut = sh[pt];
-          return ht && Ut ? tt(Ut) : (0, Wt.v)(pt) && (0, Mt.w)(bt.hudElements, pt) ? tt("hudLayout:inventoryHiddenNote", {
-            name: (0, Wt.t)(pt, Ft, tt, nt)
+          if (eN && (0, zN.F)(nN, uN.hudElements[nN]) && Vn(nN)) return NN("hudLayout:rowIconNote");
+          const KN = ye[nN];
+          return eN && KN ? NN(KN) : (0, CN.D)(nN) && (0, ZN.v)(uN.hudElements, nN) ? NN("hudLayout:inventoryHiddenNote", {
+            name: (0, CN.C)(nN, vN, NN, IN)
           }) : null
         }
       };
-      return (0, Qt.jsxs)("div", {
-        ref: ut,
+      return (0, gN.jsxs)("div", {
+        ref: MN,
         className: "HudLayoutSettings",
-        children: [(0, Qt.jsxs)("div", {
-          ref: Vt,
+        children: [(0, gN.jsxs)("div", {
+          ref: PN,
           className: "HudLayoutBody",
-          children: [(0, Qt.jsx)("div", {
+          children: [(0, gN.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: tt("landscape" === At ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, Qt.jsx)(Qh, {
+            children: NN("landscape" === VN ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, gN.jsx)(Je, {
             preview: {
-              layout: pt,
-              orientation: At,
-              selected: Ut,
-              onSelect: rt,
-              onMove: Lp,
-              canMove: bp,
-              actionButtons: Ft,
-              joystickFixed: gt,
-              presence: st,
-              keyNames: nt,
-              maxHeight: Pt,
-              apiRef: dt,
-              onMeasured: Yt,
-              onReady: Ht,
-              lockable: Ap
+              layout: nN,
+              orientation: VN,
+              selected: KN,
+              onSelect: BN,
+              onMove: en,
+              canMove: Vn,
+              actionButtons: vN,
+              joystickFixed: pN,
+              presence: oN,
+              keyNames: IN,
+              maxHeight: DN,
+              apiRef: yN,
+              onMeasured: JN,
+              onReady: aN,
+              lockable: On
             },
             quick: {
-              layout: bt,
-              actionButtons: Ft,
-              keyNames: nt,
-              scaleCaps: ot,
-              overlaps: ft,
-              onScale: Gp.onScale,
-              onHidden: Gp.onHidden,
-              onReset: Gp.onReset,
-              locked: Jt,
-              lockable: Ap,
-              onLocked: Rp
+              layout: uN,
+              actionButtons: vN,
+              keyNames: IN,
+              scaleCaps: XN,
+              overlaps: jN,
+              onScale: Kn.onScale,
+              onHidden: Kn.onHidden,
+              onReset: Kn.onReset,
+              locked: qN,
+              lockable: On,
+              onLocked: tn
             },
             onFullScreen: () => {
-              zt(!0)
+              mN(!0)
             },
-            resting: ct,
-            onSidePanel: yt
-          }), ct && (0, Qt.jsx)(rh, {
-            layout: pt,
-            orientation: At,
-            selected: Ut,
-            onSelect: rt,
-            onMove: Lp,
-            canMove: bp,
-            actionButtons: Ft,
-            joystickFixed: gt,
-            presence: st,
-            keyNames: nt,
-            onScale: Gp.onScale,
-            onHidden: Gp.onHidden,
-            onReset: Gp.onReset,
-            locked: Jt,
-            lockable: Ap,
-            onLocked: Rp,
-            apiRef: dt,
-            onClose: Et
-          }), (0, Qt.jsx)(Xh, {
-            safe: bt.hudSafe,
-            onCommit: tt => {
-              tp((pt => (0, Mt.ob)(pt, At, tt)))
+            resting: EN,
+            onSidePanel: UN
+          }), EN && (0, gN.jsx)(je, {
+            layout: nN,
+            orientation: VN,
+            selected: KN,
+            onSelect: BN,
+            onMove: en,
+            canMove: Vn,
+            actionButtons: vN,
+            joystickFixed: pN,
+            presence: oN,
+            keyNames: IN,
+            onScale: Kn.onScale,
+            onHidden: Kn.onHidden,
+            onReset: Kn.onReset,
+            locked: qN,
+            lockable: On,
+            onLocked: tn,
+            apiRef: yN,
+            onClose: WN
+          }), (0, gN.jsx)(oe, {
+            safe: uN.hudSafe,
+            onCommit: NN => {
+              AN((nN => (0, ZN.pb)(nN, VN, NN)))
             },
-            onPreview: tt => {
-              var pt;
-              null === (pt = dt.current) || void 0 === pt || pt.setSafe(tt)
+            onPreview: NN => {
+              var nN;
+              null === (nN = yN.current) || void 0 === nN || nN.setSafe(NN)
             }
-          }), (0, Qt.jsx)(Ot.c, {
-            label: tt("hudLayout:snapCentre"),
-            checked: pt.hudSnapCentre,
-            onClick: tt => {
-              (0, Mt.eb)(tt)
+          }), (0, gN.jsx)(LN.e, {
+            label: NN("hudLayout:snapCentre"),
+            checked: nN.hudSnapCentre,
+            onClick: NN => {
+              (0, ZN.$)(NN)
             },
-            circleInfoText: tt("hudLayout:snapCentreInfo")
-          }), (0, Qt.jsx)(Ih, {
-            ...Gp
-          }), (0, Qt.jsx)(Ot.g, {
-            label: tt("hudLayout:shape"),
-            options: Mt.L.map((pt => ({
-              value: pt,
-              label: tt(`hudLayout:shape_${pt}`)
+            circleInfoText: NN("hudLayout:snapCentreInfo")
+          }), (0, gN.jsx)(ge, {
+            ...Kn
+          }), (0, gN.jsx)(LN.h, {
+            label: NN("hudLayout:shape"),
+            options: ZN.L.map((nN => ({
+              value: nN,
+              label: NN(`hudLayout:shape_${nN}`)
             }))),
-            value: pt.hudShape,
-            onChange: tt => {
-              tp((pt => ({
-                ...pt,
-                hudShape: tt
-              }))), (0, Bt.reportAnalyticsClick)({
+            value: nN.hudShape,
+            onChange: NN => {
+              AN((nN => ({
+                ...nN,
+                hudShape: NN
+              }))), (0, iN.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: tt
+                value: NN
               })
             }
-          }), (0, Qt.jsx)(Ot.j, {
-            name: tt("hudLayout:opacity"),
-            min: Mt.g,
+          }), (0, gN.jsx)(LN.i, {
+            name: NN("hudLayout:opacity"),
+            min: ZN.d,
             max: 1,
             step: .05,
-            initValue: pt.hudKeyOpacity,
-            format: tt => `${Math.round(100*tt)}%`,
-            circleInfoText: tt("hudLayout:opacityInfo"),
-            onChange: tt => {
-              var pt;
-              null === (pt = dt.current) || void 0 === pt || pt.setKeyStyle({
-                hudKeyOpacity: tt
+            initValue: nN.hudKeyOpacity,
+            format: NN => `${Math.round(100*NN)}%`,
+            circleInfoText: NN("hudLayout:opacityInfo"),
+            onChange: NN => {
+              var nN;
+              null === (nN = yN.current) || void 0 === nN || nN.setKeyStyle({
+                hudKeyOpacity: NN
               })
             },
-            onChangeComplete: tt => {
-              (0, Mt.bb)(tt), (0, Bt.reportAnalyticsClick)({
+            onChangeComplete: NN => {
+              (0, ZN.Z)(NN), (0, iN.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, Qt.jsx)(ih, {
-            colour: pt.hudKeyColour,
-            previewApi: dt
+          }), (0, gN.jsx)(Re, {
+            colour: nN.hudKeyColour,
+            previewApi: yN
           })]
-        }), (0, Qt.jsx)(et.J, {
+        }), (0, gN.jsx)(FN.T, {
           className: "HudLayoutResetAll",
           analyticsClick: {
             id: "hud_layout.reset_all"
           },
           onClick: () => {
             !async function() {
-              const tt = lt.NotificationProvider.showPromptPopup({
+              const NN = sN.NotificationProvider.showPromptPopup({
                 title: "hudLayout:resetAllTitle",
                 subtitle: "hudLayout:resetAllSubtitle",
                 confirmText: "hudLayout:resetAllConfirm",
                 cancelText: "general:cancel",
                 destructive: !0
               });
-              !0 === await tt.getResult() && (0, Mt.X)()
+              !0 === await NN.getResult() && (0, ZN.S)()
             }()
           },
-          children: tt("hudLayout:resetAll")
+          children: NN("hudLayout:resetAll")
         })]
       })
     }
-    const Wh = 350;
-    const uh = [function() {
+    const Me = 350;
+    const De = [function() {
       const {
-        t: tt
-      } = (0, Lt.A)(), [pt, ht] = (0, Rt.useState)(!1), At = (0, Rt.useRef)(null);
-      return (0, Rt.useEffect)((() => {
-        var tt;
-        pt && (null === (tt = At.current) || void 0 === tt || tt.scrollIntoView({
+        t: NN
+      } = (0, tN.D)(), [nN, eN] = (0, ON.useState)(!1), VN = (0, ON.useRef)(null);
+      return (0, ON.useEffect)((() => {
+        var NN;
+        nN && (null === (NN = VN.current) || void 0 === NN || NN.scrollIntoView({
           block: "start",
           behavior: "smooth"
         }))
-      }), [pt]), (0, Qt.jsxs)("div", {
+      }), [nN]), (0, gN.jsxs)("div", {
         className: "HudLayoutSection",
-        children: [(0, Qt.jsx)(Xt.c, {
-          ref: At,
+        children: [(0, gN.jsx)(cN.b, {
+          ref: VN,
           icon: "arrows-up-down-left-right",
-          title: tt("hudLayout:title"),
-          sub: tt("hudLayout:entrySub"),
-          expanded: pt,
+          title: NN("hudLayout:title"),
+          sub: NN("hudLayout:entrySub"),
+          expanded: nN,
           onClick: () => {
-            ht(!pt)
+            eN(!nN)
           }
-        }), pt && (0, Qt.jsx)(dh, {})]
+        }), nN && (0, gN.jsx)(Ce, {})]
       })
     }, function() {
       const {
-        t: tt
-      } = (0, Lt.A)(), {
-        gameState: pt
-      } = (0, kt.l)(["gameState"]), ht = (0, Dt.i)((0, rt.j)("runningSpeed"), (0, rt.j)("walkingSpeed")), Rt = !(0, Mt.w)((0, Ct.c)().hudElements, "sprint");
-      return "inGame" !== pt || ht ? (0, Qt.jsx)(Ot.c, {
-        label: tt("touchSettings:sprintKey"),
-        checked: Rt,
-        onClick: tt => {
-          (0, Mt.Y)("sprint", !tt), (0, Bt.reportAnalyticsClick)({
+        t: NN
+      } = (0, tN.D)(), {
+        gameState: nN
+      } = (0, fN.s)(["gameState"]), eN = (0, wN.i)((0, BN.k)("runningSpeed"), (0, BN.k)("walkingSpeed")), ON = !(0, ZN.v)((0, bN.g)().hudElements, "sprint");
+      return "inGame" !== nN || eN ? (0, gN.jsx)(LN.e, {
+        label: NN("touchSettings:sprintKey"),
+        checked: ON,
+        onClick: NN => {
+          (0, ZN.W)("sprint", !NN), (0, iN.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: tt ? "show" : "hide"
+            value: NN ? "show" : "hide"
           })
         },
-        circleInfoText: tt("touchSettings:sprintKeyInfo")
+        circleInfoText: NN("touchSettings:sprintKeyInfo")
       }) : null
     }, function() {
       const {
-        t: tt
-      } = (0, Lt.A)(), {
-        joystickMode: pt,
-        touchSpeedCurve: ht,
-        autorun: Rt,
-        jumpLock: At,
-        touchEdgeGuard: bt
-      } = (0, kt.l)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, Qt.jsxs)(Qt.Fragment, {
-        children: [(0, Qt.jsx)(Ot.g, {
-          label: tt("settingsMenu:joystick"),
-          options: It.Db.map((pt => ({
-            value: pt,
-            label: tt(Yt[pt])
+        t: NN
+      } = (0, tN.D)(), {
+        joystickMode: nN,
+        touchSpeedCurve: eN,
+        autorun: ON,
+        jumpLock: VN,
+        touchEdgeGuard: uN
+      } = (0, fN.s)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, gN.jsxs)(gN.Fragment, {
+        children: [(0, gN.jsx)(LN.h, {
+          label: NN("settingsMenu:joystick"),
+          options: YN.Fb.map((nN => ({
+            value: nN,
+            label: NN(JN[nN])
           }))),
-          value: pt,
-          onChange: tt => {
-            kt.b.setClientEscMenuOptions({
-              joystickMode: tt
+          value: nN,
+          onChange: NN => {
+            fN.d.setClientEscMenuOptions({
+              joystickMode: NN
             })
           },
-          circleInfoText: tt("settingsMenu:joystickInfo")
-        }), (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:preciseWalking"),
-          checked: ht,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              touchSpeedCurve: tt
+          circleInfoText: NN("settingsMenu:joystickInfo")
+        }), (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:preciseWalking"),
+          checked: eN,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              touchSpeedCurve: NN
             })
           },
-          circleInfoText: tt("settingsMenu:preciseWalkingInfo")
-        }), (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:autoRun"),
-          checked: Rt,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              autorun: tt
+          circleInfoText: NN("settingsMenu:preciseWalkingInfo")
+        }), (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:autoRun"),
+          checked: ON,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              autorun: NN
             })
           },
-          circleInfoText: tt("settingsMenu:autoRunInfo")
-        }), (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:jumpLock"),
-          checked: At,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              jumpLock: tt
+          circleInfoText: NN("settingsMenu:autoRunInfo")
+        }), (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:jumpLock"),
+          checked: VN,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              jumpLock: NN
             })
           },
-          circleInfoText: tt("settingsMenu:jumpLockInfo")
-        }), (0, Qt.jsx)(Ot.c, {
-          label: tt("touchSettings:stopAtEdges"),
-          checked: bt,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              touchEdgeGuard: tt
+          circleInfoText: NN("settingsMenu:jumpLockInfo")
+        }), (0, gN.jsx)(LN.e, {
+          label: NN("touchSettings:stopAtEdges"),
+          checked: uN,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              touchEdgeGuard: NN
             })
           },
-          circleInfoText: tt("touchSettings:stopAtEdgesInfo")
+          circleInfoText: NN("touchSettings:stopAtEdgesInfo")
         })]
       })
     }, function() {
-      return (0, Qt.jsx)(ot.b, {})
+      return (0, gN.jsx)(XN.b, {})
     }, function() {
       const {
-        t: tt
-      } = (0, Lt.A)(), {
-        clientEscMenuOptions: pt
-      } = (0, kt.l)(["clientEscMenuOptions"]);
-      return (0, jt.e)() ? (0, Qt.jsx)(Ot.c, {
-        label: tt("settingsMenu:vibration"),
-        checked: pt.vibration,
-        onClick: tt => {
-          kt.b.setClientEscMenuOptions({
-            vibration: tt
+        t: NN
+      } = (0, tN.D)(), {
+        clientEscMenuOptions: nN
+      } = (0, fN.s)(["clientEscMenuOptions"]);
+      return (0, GN.e)() ? (0, gN.jsx)(LN.e, {
+        label: NN("settingsMenu:vibration"),
+        checked: nN.vibration,
+        onClick: NN => {
+          fN.d.setClientEscMenuOptions({
+            vibration: NN
           })
         },
-        circleInfoText: tt("settingsMenu:vibrationInfo")
+        circleInfoText: NN("settingsMenu:vibrationInfo")
       }) : null
     }];
 
-    function Ph() {
-      return (0, Qt.jsx)(Qt.Fragment, {
-        children: uh.map(((tt, pt) => (0, Qt.jsx)(tt, {}, pt)))
+    function pe() {
+      return (0, gN.jsx)(gN.Fragment, {
+        children: De.map(((NN, nN) => (0, gN.jsx)(NN, {}, nN)))
       })
     }
-    var gh = ht(11403),
-      Fh = ht(11397),
-      nh = ht(2084);
+    var ve = eN(11588),
+      Ie = eN(11580),
+      Se = eN(2092);
 
-    function vh() {
+    function ke() {
       const {
-        t: tt
-      } = (0, Lt.A)(), pt = (0, gh.l)(), ht = Fh.f.filter((tt => void 0 !== pt[tt])).length;
-      return (0, Qt.jsx)("div", {
+        t: NN
+      } = (0, tN.D)(), nN = (0, ve.q)(), eN = Ie.f.filter((NN => void 0 !== nN[NN])).length;
+      return (0, gN.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, Qt.jsxs)(wh, {
-          title: tt("quickChat:settingsTitle"),
+        children: (0, gN.jsxs)(xe, {
+          title: NN("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [Fh.f.map(((tt, ht) => (0, Qt.jsx)(Zh, {
-            phraseKey: tt,
-            number: ht + 1,
-            custom: pt[tt]
-          }, tt))), ht > 1 && (0, Qt.jsx)(et.J, {
+          children: [Ie.f.map(((NN, eN) => (0, gN.jsx)(Ue, {
+            phraseKey: NN,
+            number: eN + 1,
+            custom: nN[NN]
+          }, NN))), eN > 1 && (0, gN.jsx)(FN.T, {
             className: "QuickChatPhrasesResetAll",
-            onClick: gh.f,
-            children: tt("quickChat:resetAll")
+            onClick: ve.g,
+            children: NN("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function Zh(tt) {
+    function Ue(NN) {
       let {
-        phraseKey: pt,
-        number: ht,
-        custom: At
-      } = tt;
+        phraseKey: nN,
+        number: eN,
+        custom: VN
+      } = NN;
       const {
-        t: bt
-      } = (0, Lt.A)(), Ut = bt(pt), Gt = null !== At && void 0 !== At ? At : Ut, kt = (0, Rt.useRef)(null);
-      return (0, Rt.useEffect)((() => {
-        const tt = kt.current;
+        t: uN
+      } = (0, tN.D)(), KN = uN(nN), HN = null !== VN && void 0 !== VN ? VN : KN, fN = (0, ON.useRef)(null);
+      return (0, ON.useEffect)((() => {
+        const NN = fN.current;
         return () => {
-          var ht;
-          tt && (null !== (ht = (0, gh.b)()[pt]) && void 0 !== ht ? ht : Ut) === Gt && (0, gh.j)(pt, tt.value, Ut)
+          var eN;
+          NN && (null !== (eN = (0, ve.e)()[nN]) && void 0 !== eN ? eN : KN) === HN && (0, ve.n)(nN, NN.value, KN)
         }
-      }), [pt, Ut, Gt]), (0, Qt.jsxs)("div", {
+      }), [nN, KN, HN]), (0, gN.jsxs)("div", {
         className: "ControlRow QuickChatPhraseRow",
-        children: [(0, Qt.jsx)(nh.b, {
-          domRef: kt,
+        children: [(0, gN.jsx)(Se.d, {
+          domRef: fN,
           className: "QuickChatPhraseInput",
-          defaultValue: Gt,
-          maxLength: pp.td,
-          ariaLabel: bt("quickChat:phraseNumber", {
-            number: ht
+          defaultValue: HN,
+          maxLength: Nn.Qd,
+          ariaLabel: uN("quickChat:phraseNumber", {
+            number: eN
           }),
           onEnter: () => {
-            var tt;
-            null === (tt = kt.current) || void 0 === tt || tt.blur()
+            var NN;
+            null === (NN = fN.current) || void 0 === NN || NN.blur()
           },
           onBlur: () => {
-            var tt;
-            const ht = kt.current;
-            ht && ((0, gh.j)(pt, ht.value, Ut), ht.value = null !== (tt = (0, gh.b)()[pt]) && void 0 !== tt ? tt : Ut)
+            var NN;
+            const eN = fN.current;
+            eN && ((0, ve.n)(nN, eN.value, KN), eN.value = null !== (NN = (0, ve.e)()[nN]) && void 0 !== NN ? NN : KN)
           }
-        }, Gt), (0, Qt.jsx)(et.S, {
+        }, HN), (0, gN.jsx)(FN.bb, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === At,
-          ariaLabel: bt("quickChat:resetPhrase", {
-            number: ht
+          disabled: void 0 === VN,
+          ariaLabel: uN("quickChat:resetPhrase", {
+            number: eN
           }),
           onClick: () => {
-            (0, gh.i)(pt)
+            (0, ve.j)(nN)
           },
-          children: (0, Qt.jsx)(dt.e, {
+          children: (0, gN.jsx)(yN.d, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var yh = ht(6183);
+    var Qe = eN(6274);
 
-    function Nh() {
+    function le() {
       const {
-        t: tt
-      } = (0, Lt.A)(), {
-        isTouchScreen: pt,
-        clientEscMenuOptions: ht,
-        gameState: bt
-      } = (0, kt.l)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), Ut = (0, rt.j)("ezBridging"), Gt = (0, rt.j)("ezTowering"), Kt = "inGame" !== bt || !0 === Ut, it = (0, ft.e)(), ot = null !== it && ("inGame" !== bt || !0 === Gt), [, It] = (0, Rt.useReducer)((tt => tt + 1), 0), Yt = (0, qt.h)(), [Bt, Dt] = (0, Rt.useState)(yh.f);
-      return (0, Qt.jsxs)("div", {
+        t: NN
+      } = (0, tN.D)(), {
+        isTouchScreen: nN,
+        clientEscMenuOptions: eN,
+        gameState: uN
+      } = (0, fN.s)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), KN = (0, BN.k)("ezBridging"), HN = (0, BN.k)("ezTowering"), TN = "inGame" !== uN || !0 === KN, hN = (0, jN.g)(), XN = null !== hN && ("inGame" !== uN || !0 === HN), [, YN] = (0, ON.useReducer)((NN => NN + 1), 0), JN = (0, RN.f)(), [iN, wN] = (0, ON.useState)(Qe.f);
+      return (0, gN.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [Yt && (0, Qt.jsxs)("div", {
+        children: [JN && (0, gN.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, Qt.jsx)("div", {
-            children: tt("controller:settingsControlsNote")
-          }), (0, Qt.jsx)(et.S, {
+          children: [(0, gN.jsx)("div", {
+            children: NN("controller:settingsControlsNote")
+          }), (0, gN.jsx)(FN.bb, {
             onClick: () => {
-              kt.b.set({
+              fN.d.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: tt("controller:settingsOpenController")
+            children: NN("controller:settingsOpenController")
           })]
-        }), (0, mt.isTouchscreen)() && !(0, mt.isMobile)() ? (0, Qt.jsx)(Qt.Fragment, {
-          children: (0, Qt.jsx)(Ot.c, {
-            label: tt("settingsMenu:useTouchControls"),
-            checked: Bt,
-            onClick: tt => {
-              (0, yh.e)(tt), Dt(tt)
+        }), (0, rN.isTouchscreen)() && !(0, rN.isMobile)() ? (0, gN.jsx)(gN.Fragment, {
+          children: (0, gN.jsx)(LN.e, {
+            label: NN("settingsMenu:useTouchControls"),
+            checked: iN,
+            onClick: NN => {
+              (0, Qe.e)(NN), wN(NN)
             }
           })
-        }) : null, pt && (0, Qt.jsx)(Ph, {}), (pt || Yt) && (0, Qt.jsx)(vh, {}), Kt && (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:ezBridging"),
-          checked: ht.ezBridging,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              ezBridging: tt
+        }) : null, nN && (0, gN.jsx)(pe, {}), (nN || JN) && (0, gN.jsx)(ke, {}), TN && (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:ezBridging"),
+          checked: eN.ezBridging,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              ezBridging: NN
             })
           },
-          circleInfoText: tt("settingsMenu:ezBridgingInfo")
-        }), ot && (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:ezTowering"),
-          checked: ht.ezTowering,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              ezTowering: tt
+          circleInfoText: NN("settingsMenu:ezBridgingInfo")
+        }), XN && (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:ezTowering"),
+          checked: eN.ezTowering,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              ezTowering: NN
             })
           },
-          circleInfoText: tt("jump" === it ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:crouchToggle"),
-          checked: ht.crouchIsToggle,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              crouchIsToggle: tt
+          circleInfoText: NN("jump" === hN ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:crouchToggle"),
+          checked: eN.crouchIsToggle,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              crouchIsToggle: NN
             })
           },
-          circleInfoText: tt("settingsMenu:crouchToggleInfo")
-        }), (0, Qt.jsx)(Ot.c, {
-          label: tt("settingsMenu:hideUiToggle"),
-          checked: ht.hideUiIsToggle,
-          onClick: tt => {
-            kt.b.setClientEscMenuOptions({
-              hideUiIsToggle: tt
+          circleInfoText: NN("settingsMenu:crouchToggleInfo")
+        }), (0, gN.jsx)(LN.e, {
+          label: NN("settingsMenu:hideUiToggle"),
+          checked: eN.hideUiIsToggle,
+          onClick: NN => {
+            fN.d.setClientEscMenuOptions({
+              hideUiIsToggle: NN
             })
           },
-          circleInfoText: tt("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, Tt.d)() && (0, Qt.jsx)(Ot.j, {
-          name: tt("settingsMenu:touchscreenSensitivity"),
+          circleInfoText: NN("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, dN.b)() && (0, gN.jsx)(LN.i, {
+          name: NN("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: ht.touchscreenSensitivity,
-          onChange: tt => {
-            kt.b.setClientEscMenuOptions({
-              touchscreenSensitivity: tt
+          initValue: eN.touchscreenSensitivity,
+          onChange: NN => {
+            fN.d.setClientEscMenuOptions({
+              touchscreenSensitivity: NN
             })
           }
-        }), !(0, mt.isMobile)() && (0, Qt.jsx)(Ot.j, {
-          name: tt("settingsMenu:mouseSensitivity"),
+        }), !(0, rN.isMobile)() && (0, gN.jsx)(LN.i, {
+          name: NN("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: ht.mouseSensitivity,
-          onChange: tt => {
-            kt.b.setClientEscMenuOptions({
-              mouseSensitivity: tt
+          initValue: eN.mouseSensitivity,
+          onChange: NN => {
+            fN.d.setClientEscMenuOptions({
+              mouseSensitivity: NN
             })
           }
-        }), !(0, mt.isMobile)() && (0, Qt.jsxs)("div", {
+        }), !(0, rN.isMobile)() && (0, gN.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, Qt.jsx)("div", {
+          children: [(0, gN.jsx)("div", {
             className: "SliderText",
-            children: tt("settingsMenu:keyBindings")
-          }), At.f.map((pt => (0, Qt.jsx)(wh, {
-            title: tt(pt.name.translationKey, pt.name.params),
-            defaultOpen: At.j.has(pt.id),
-            children: pt.actions.map((tt => (0, Qt.jsx)(xh, {
-              noaAction: tt,
-              forceUpdate: It,
-              clashesWith: pt.clashesWith,
-              showPadGlyph: Yt
-            }, tt)))
-          }, pt.name.translationKey))), (0, Qt.jsx)(et.J, {
+            children: NN("settingsMenu:keyBindings")
+          }), VN.e.map((nN => (0, gN.jsx)(xe, {
+            title: NN(nN.name.translationKey, nN.name.params),
+            defaultOpen: VN.i.has(nN.id),
+            children: nN.actions.map((NN => (0, gN.jsx)(ae, {
+              noaAction: NN,
+              forceUpdate: YN,
+              clashesWith: nN.clashesWith,
+              showPadGlyph: JN
+            }, NN)))
+          }, nN.name.translationKey))), (0, gN.jsx)(FN.T, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, At.D)(), It()
+              (0, VN.C)(), YN()
             },
-            children: tt("controls:resetBindings")
+            children: NN("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function wh(tt) {
+    function xe(NN) {
       let {
-        title: pt,
-        defaultOpen: ht,
-        children: Lt
-      } = tt;
-      const [At, bt] = (0, Rt.useState)(ht);
-      return (0, Qt.jsxs)("div", {
-        className: Gt()("ControlsSection", {
-          Collapsed: !At
+        title: nN,
+        defaultOpen: eN,
+        children: tN
+      } = NN;
+      const [VN, uN] = (0, ON.useState)(eN);
+      return (0, gN.jsxs)("div", {
+        className: HN()("ControlsSection", {
+          Collapsed: !VN
         }),
-        children: [(0, Qt.jsxs)("div", {
+        children: [(0, gN.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            bt(!At)
+            uN(!VN)
           },
-          children: [(0, Qt.jsx)("div", {
+          children: [(0, gN.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: pt
-          }), (0, Qt.jsx)("div", {
+            children: nN
+          }), (0, gN.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), At && (0, Qt.jsx)("div", {
+        }), VN && (0, gN.jsx)("div", {
           className: "ControlsSectionRows",
-          children: Lt
+          children: tN
         })]
       })
     }
 
-    function xh(tt) {
+    function ae(NN) {
       let {
-        noaAction: pt,
-        forceUpdate: ht,
-        clashesWith: Ut,
-        showPadGlyph: kt
-      } = tt;
+        noaAction: nN,
+        forceUpdate: eN,
+        clashesWith: KN,
+        showPadGlyph: fN
+      } = NN;
       const {
-        t: mt
-      } = (0, Lt.A)(), Tt = (0, it.d)(pt), [Ot, rt] = (0, Rt.useState)(!1), [ft, qt] = (0, Rt.useState)("controls:clickToEnterNewBinding"), [ot, It] = (0, Rt.useState)(null), [Yt, Bt] = (0, Rt.useState)(null), Dt = (0, Rt.useRef)(null);
-      (0, Rt.useEffect)((() => {
-        Ot && Dt.current && Dt.current.focus()
-      }), [Ot]);
-      const Mt = At.v[pt].filter((tt => bt.g[tt]));
-      let Ct = null;
-      const jt = [],
-        lt = Ut.flatMap((tt => {
-          var pt, ht;
-          return null !== (pt = null === (ht = At.f.find((pt => pt.id === tt))) || void 0 === ht ? void 0 : ht.actions) && void 0 !== pt ? pt : []
+        t: rN
+      } = (0, tN.D)(), dN = (0, hN.d)(nN), [LN, BN] = (0, ON.useState)(!1), [jN, RN] = (0, ON.useState)("controls:clickToEnterNewBinding"), [XN, YN] = (0, ON.useState)(null), [JN, iN] = (0, ON.useState)(null), wN = (0, ON.useRef)(null);
+      (0, ON.useEffect)((() => {
+        LN && wN.current && wN.current.focus()
+      }), [LN]);
+      const ZN = VN.s[nN].filter((NN => uN.i[NN]));
+      let bN = null;
+      const GN = [],
+        sN = KN.flatMap((NN => {
+          var nN, eN;
+          return null !== (nN = null === (eN = VN.e.find((nN => nN.id === NN))) || void 0 === eN ? void 0 : eN.actions) && void 0 !== nN ? nN : []
         }));
-      for (const Lt of lt) {
-        if (Lt === pt) continue;
-        const tt = At.v[Lt];
-        for (const pt of tt) Mt.includes(pt) && jt.push(mt(At.y[Lt].translationKey, At.y[Lt].params))
+      for (const tN of sN) {
+        if (tN === nN) continue;
+        const NN = VN.s[tN];
+        for (const nN of NN) ZN.includes(nN) && GN.push(rN(VN.w[tN].translationKey, VN.w[tN].params))
       }
-      jt.length > 0 && (Ct = mt("controls:sharedBindingsWarning") + " ", Ct += jt.join(", "));
-      const Xt = () => {
-          rt(!1), It(null), qt("controls:clickToEnterNewBinding"), Bt(null)
+      GN.length > 0 && (bN = rN("controls:sharedBindingsWarning") + " ", bN += GN.join(", "));
+      const cN = () => {
+          BN(!1), YN(null), RN("controls:clickToEnterNewBinding"), iN(null)
         },
-        st = () => "BindingInput_" + pt;
-      return (0, Qt.jsxs)("div", {
-        className: Gt()("ControlRow", {
-          WarningBorder: null !== Ct
+        oN = () => "BindingInput_" + nN;
+      return (0, gN.jsxs)("div", {
+        className: HN()("ControlRow", {
+          WarningBorder: null !== bN
         }),
-        children: [(0, Qt.jsxs)("div", {
+        children: [(0, gN.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, Qt.jsxs)("div", {
+          children: [(0, gN.jsxs)("div", {
             className: "ControlName",
-            children: [mt(At.y[pt].translationKey, At.y[pt].params), kt && Tt && (0, Qt.jsx)(Kt.d, {
-              glyph: Tt,
+            children: [rN(VN.w[nN].translationKey, VN.w[nN].params), fN && dN && (0, gN.jsx)(TN.d, {
+              glyph: dN,
               className: "ControlPadGlyph"
             })]
-          }), (0, Qt.jsxs)("div", {
+          }), (0, gN.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, Qt.jsxs)("div", {
+            children: [(0, gN.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [Mt.map((tt => (0, Qt.jsxs)("div", {
+              children: [ZN.map((NN => (0, gN.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, Qt.jsx)("div", {
-                  children: (0, At.n)(tt)
-                }), (0, Qt.jsx)("div", {
+                children: [(0, gN.jsx)("div", {
+                  children: (0, VN.l)(NN)
+                }), (0, gN.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const Lt = (0, At.A)(pt, tt);
-                    Lt.isError() ? Bt(Lt.asError().message) : Bt(null), ht()
+                    const tN = (0, VN.y)(nN, NN);
+                    tN.isError() ? iN(tN.asError().message) : iN(null), eN()
                   },
                   children: "\xd7"
                 })]
-              }, tt))), !Ot && (0, Qt.jsx)("div", {
+              }, NN))), !LN && (0, gN.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  rt(!0), Bt(null)
+                  BN(!0), iN(null)
                 },
-                children: (0, Qt.jsx)("div", {
+                children: (0, gN.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), Ot && (0, Qt.jsxs)("div", {
+            }), LN && (0, gN.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, Qt.jsxs)("div", {
+              children: [(0, gN.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, Qt.jsx)("div", {
+                children: [(0, gN.jsx)("div", {
                   className: "InputOverlay",
-                  children: ot ? (0, At.n)(ot) : (0, Qt.jsx)("div", {
+                  children: XN ? (0, VN.l)(XN) : (0, gN.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: mt(ft)
+                    children: rN(jN)
                   })
-                }), (0, Qt.jsx)("input", {
-                  ref: Dt,
-                  id: st(),
+                }), (0, gN.jsx)("input", {
+                  ref: wN,
+                  id: oN(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: tt => {
-                    if ("Escape" === tt.code) return Xt(), tt.preventDefault(), void tt.stopPropagation();
-                    const pt = tt.code;
-                    bt.b.includes(pt) ? (Bt(null), It(pt)) : (Bt("controls:keyIsReserved"), It(null)), tt.preventDefault(), tt.stopPropagation()
+                  onKeyDown: NN => {
+                    if ("Escape" === NN.code) return cN(), NN.preventDefault(), void NN.stopPropagation();
+                    const nN = NN.code;
+                    uN.c.includes(nN) ? (iN(null), YN(nN)) : (iN("controls:keyIsReserved"), YN(null)), NN.preventDefault(), NN.stopPropagation()
                   },
-                  onMouseDown: tt => {
-                    const pt = "Mouse" + (tt.button + 1);
-                    document.activeElement && document.activeElement.id === st() ? bt.b.includes(pt) ? (Bt(null), It(pt)) : (Bt("controls:keyIsReserved"), It(null)) : qt("controls:enterNewBinding"), tt.stopPropagation()
+                  onMouseDown: NN => {
+                    const nN = "Mouse" + (NN.button + 1);
+                    document.activeElement && document.activeElement.id === oN() ? uN.c.includes(nN) ? (iN(null), YN(nN)) : (iN("controls:keyIsReserved"), YN(null)) : RN("controls:enterNewBinding"), NN.stopPropagation()
                   },
                   onBlur: () => {
-                    qt("controls:clickToEnterNewBinding")
+                    RN("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, Qt.jsx)(et.e, {
-                onPointerDown: tt => {
-                  tt.preventDefault()
+              }), (0, gN.jsx)(FN.f, {
+                onPointerDown: NN => {
+                  NN.preventDefault()
                 },
                 onClick: () => {
-                  (0, At.d)(pt, ot), ht(), Xt()
+                  (0, VN.b)(nN, XN), eN(), cN()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === ot,
-                children: mt("general:add")
-              }), (0, Qt.jsx)("div", {
+                disabled: null === XN,
+                children: rN("general:add")
+              }), (0, gN.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  Xt()
+                  cN()
                 },
                 children: "\xd7"
               })]
-            }), Yt && (0, Qt.jsx)("div", {
+            }), JN && (0, gN.jsx)("div", {
               className: "ControlBindingError",
-              children: mt(Yt)
+              children: rN(JN)
             })]
           })]
-        }), Ct && (0, Qt.jsx)("div", {
+        }), bN && (0, gN.jsx)("div", {
           className: "ControlRowWarning",
-          children: Ct
+          children: bN
         })]
       })
     }
   },
-  11531: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt
+  11711: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN
     });
-    var Lt = ht(64),
-      Rt = ht(1679),
-      At = ht(1504);
-    const bt = (0, Lt.forwardRef)((function(tt, pt) {
+    var tN = eN(77),
+      ON = eN(1709),
+      VN = eN(1521);
+    const uN = (0, tN.forwardRef)((function(NN, nN) {
       let {
-        icon: ht,
-        title: Lt,
-        sub: bt,
-        expanded: Ut,
-        onClick: Gt
-      } = tt;
-      return (0, At.jsxs)("button", {
-        ref: pt,
+        icon: eN,
+        title: tN,
+        sub: uN,
+        expanded: KN,
+        onClick: HN
+      } = NN;
+      return (0, VN.jsxs)("button", {
+        ref: nN,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": Ut,
-        onClick: Gt,
-        children: [(0, At.jsx)(Rt.e, {
-          name: ht,
+        "aria-expanded": KN,
+        onClick: HN,
+        children: [(0, VN.jsx)(ON.d, {
+          name: eN,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, At.jsxs)("span", {
+        }), (0, VN.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, At.jsx)("span", {
+          children: [(0, VN.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: Lt
-          }), (0, At.jsx)("span", {
+            children: tN
+          }), (0, VN.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: bt
+            children: uN
           })]
-        }), (0, At.jsx)("span", {
+        }), (0, VN.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  11592: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => bt
+  11774: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(1504);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(1521);
 
-    function bt(tt) {
+    function uN(NN) {
       let {
-        label: pt,
-        value: ht,
-        swatches: Lt,
-        customLabel: bt,
-        onChange: Ut
-      } = tt;
-      const Gt = !Lt.some((tt => tt.colour === ht));
-      return (0, At.jsxs)("div", {
+        label: nN,
+        value: eN,
+        swatches: tN,
+        customLabel: uN,
+        onChange: KN
+      } = NN;
+      const HN = !tN.some((NN => NN.colour === eN));
+      return (0, VN.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, At.jsx)("div", {
+        children: [(0, VN.jsx)("div", {
           className: "SliderText",
-          children: pt
-        }), (0, At.jsxs)("div", {
+          children: nN
+        }), (0, VN.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": pt,
-          children: [Lt.map((tt => (0, At.jsx)("button", {
+          "aria-label": nN,
+          children: [tN.map((NN => (0, VN.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": tt.colour === ht,
-            "aria-label": tt.label,
+            "aria-checked": NN.colour === eN,
+            "aria-label": NN.label,
             "data-pad-focusable": !0,
-            className: Rt()("SettingsSwatch", {
-              Selected: tt.colour === ht
+            className: ON()("SettingsSwatch", {
+              Selected: NN.colour === eN
             }),
             style: {
-              background: tt.colour
+              background: NN.colour
             },
             onClick: () => {
-              Ut(tt.colour)
+              KN(NN.colour)
             }
-          }, tt.colour))), (0, At.jsx)("label", {
-            className: Rt()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: Gt
+          }, NN.colour))), (0, VN.jsx)("label", {
+            className: ON()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: HN
             }),
-            style: Gt ? {
-              background: ht
+            style: HN ? {
+              background: eN
             } : void 0,
-            title: bt,
+            title: uN,
             "data-pad-focusable": !0,
-            children: (0, At.jsx)("input", {
+            children: (0, VN.jsx)("input", {
               type: "color",
-              "aria-label": bt,
-              value: ht,
-              onChange: tt => {
-                Ut(tt.target.value)
+              "aria-label": uN,
+              value: eN,
+              onChange: NN => {
+                KN(NN.target.value)
               }
             })
           })]
@@ -3339,304 +3339,304 @@ export const modules = {
       })
     }
   },
-  11283: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => it,
-      f: () => Kt,
-      i: () => kt,
-      j: () => qt,
-      k: () => ot,
-      o: () => Tt
+  11467: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => hN,
+      i: () => TN,
+      j: () => fN,
+      k: () => RN,
+      m: () => XN,
+      o: () => dN
     });
-    var Lt = ht(2071),
-      Rt = ht(2178);
-    const At = tt => tt >= 56320 && tt <= 57343,
-      bt = tt => tt >= 55296 && tt <= 56319,
-      Ut = (tt, pt) => pt >= 2 && At(tt.charCodeAt(pt - 1)) && bt(tt.charCodeAt(pt - 2)) ? pt - 2 : Math.max(0, pt - 1),
-      Gt = (tt, pt) => {
-        let ht;
-        var Lt, Rt;
-        return ht = tt.start !== tt.end ? pt < 0 ? tt.start : tt.end : pt < 0 ? Ut(tt.value, tt.start) : (Lt = tt.value, (Rt = tt.start) + 1 < Lt.length && bt(Lt.charCodeAt(Rt)) && At(Lt.charCodeAt(Rt + 1)) ? Rt + 2 : Math.min(Lt.length, Rt + 1)), {
-          value: tt.value,
-          start: ht,
-          end: ht
+    var tN = eN(2082),
+      ON = eN(2161);
+    const VN = NN => NN >= 56320 && NN <= 57343,
+      uN = NN => NN >= 55296 && NN <= 56319,
+      KN = (NN, nN) => nN >= 2 && VN(NN.charCodeAt(nN - 1)) && uN(NN.charCodeAt(nN - 2)) ? nN - 2 : Math.max(0, nN - 1),
+      HN = (NN, nN) => {
+        let eN;
+        var tN, ON;
+        return eN = NN.start !== NN.end ? nN < 0 ? NN.start : NN.end : nN < 0 ? KN(NN.value, NN.start) : (tN = NN.value, (ON = NN.start) + 1 < tN.length && uN(tN.charCodeAt(ON)) && VN(tN.charCodeAt(ON + 1)) ? ON + 2 : Math.min(tN.length, ON + 1)), {
+          value: NN.value,
+          start: eN,
+          end: eN
         }
       },
-      et = ["text", "search", "url", "email", "tel", "password", "number"],
-      kt = tt => !(!(0, Rt.d)(tt) || tt.isContentEditable || tt.hasAttribute("data-pad-no-osk")) && (tt instanceof HTMLTextAreaElement || tt instanceof HTMLInputElement && et.includes(tt.type)),
-      mt = tt => null !== tt.selectionStart,
-      Tt = tt => {
-        var pt, ht;
+      FN = ["text", "search", "url", "email", "tel", "password", "number"],
+      fN = NN => !(!(0, ON.d)(NN) || NN.isContentEditable || NN.hasAttribute("data-pad-no-osk")) && (NN instanceof HTMLTextAreaElement || NN instanceof HTMLInputElement && FN.includes(NN.type)),
+      rN = NN => null !== NN.selectionStart,
+      dN = NN => {
+        var nN, eN;
         const {
-          value: Lt
-        } = tt;
+          value: tN
+        } = NN;
         return {
-          value: Lt,
-          start: null !== (pt = tt.selectionStart) && void 0 !== pt ? pt : Lt.length,
-          end: null !== (ht = tt.selectionEnd) && void 0 !== ht ? ht : Lt.length
+          value: tN,
+          start: null !== (nN = NN.selectionStart) && void 0 !== nN ? nN : tN.length,
+          end: null !== (eN = NN.selectionEnd) && void 0 !== eN ? eN : tN.length
         }
       },
-      Ot = (tt, pt, ht) => {
-        if (tt.readOnly) return;
-        const Rt = tt instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(Rt, "value").set.call(tt, pt.value), mt(tt) && tt.setSelectionRange(pt.start, pt.end), (0, Lt.d)(tt, new InputEvent("input", {
+      LN = (NN, nN, eN) => {
+        if (NN.readOnly) return;
+        const ON = NN instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(ON, "value").set.call(NN, nN.value), rN(NN) && NN.setSelectionRange(nN.start, nN.end), (0, tN.d)(NN, new InputEvent("input", {
           bubbles: !0,
-          inputType: ht
+          inputType: eN
         }))
       };
-    let rt = !1;
-    const ft = (tt, pt) => !!document.execCommand(tt, !1, pt) || (rt || (rt = !0, console.warn(`execCommand("${tt}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      Kt = (tt, pt) => {
-        ft("insertText", pt) || Ot(tt, function(tt, pt) {
-          let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const Lt = tt.value.slice(0, tt.start),
-            Rt = tt.value.slice(tt.end);
-          let At = ht < 0 ? pt.length : Math.max(0, ht - Lt.length - Rt.length);
-          At > 0 && At < pt.length && bt(pt.charCodeAt(At - 1)) && At--;
-          const Ut = pt.slice(0, At),
-            Gt = Lt.length + Ut.length;
+    let BN = !1;
+    const jN = (NN, nN) => !!document.execCommand(NN, !1, nN) || (BN || (BN = !0, console.warn(`execCommand("${NN}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      TN = (NN, nN) => {
+        jN("insertText", nN) || LN(NN, function(NN, nN) {
+          let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const tN = NN.value.slice(0, NN.start),
+            ON = NN.value.slice(NN.end);
+          let VN = eN < 0 ? nN.length : Math.max(0, eN - tN.length - ON.length);
+          VN > 0 && VN < nN.length && uN(nN.charCodeAt(VN - 1)) && VN--;
+          const KN = nN.slice(0, VN),
+            HN = tN.length + KN.length;
           return {
-            value: Lt + Ut + Rt,
-            start: Gt,
-            end: Gt
+            value: tN + KN + ON,
+            start: HN,
+            end: HN
           }
-        }(Tt(tt), pt, tt.maxLength), "insertText")
+        }(dN(NN), nN, NN.maxLength), "insertText")
       },
-      it = tt => {
-        ft("delete") || Ot(tt, (tt => {
-          const pt = tt.start === tt.end ? Ut(tt.value, tt.start) : tt.start;
+      hN = NN => {
+        jN("delete") || LN(NN, (NN => {
+          const nN = NN.start === NN.end ? KN(NN.value, NN.start) : NN.start;
           return {
-            value: tt.value.slice(0, pt) + tt.value.slice(tt.end),
-            start: pt,
-            end: pt
+            value: NN.value.slice(0, nN) + NN.value.slice(NN.end),
+            start: nN,
+            end: nN
           }
-        })(Tt(tt)), "deleteContentBackward")
+        })(dN(NN)), "deleteContentBackward")
       },
-      qt = (tt, pt) => {
-        if (!mt(tt)) return;
-        const ht = Gt(Tt(tt), pt);
-        tt.setSelectionRange(ht.start, ht.end)
+      RN = (NN, nN) => {
+        if (!rN(NN)) return;
+        const eN = HN(dN(NN), nN);
+        NN.setSelectionRange(eN.start, eN.end)
       },
-      ot = tt => {
-        mt(tt) && 0 === tt.selectionStart && 0 === tt.selectionEnd && tt.setSelectionRange(tt.value.length, tt.value.length)
+      XN = NN => {
+        rN(NN) && 0 === NN.selectionStart && 0 === NN.selectionEnd && NN.setSelectionRange(NN.value.length, NN.value.length)
       }
   },
-  11473: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Gt
+  11664: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => HN
     });
-    var Lt = ht(22),
-      Rt = ht(2689),
-      At = ht(1631),
-      bt = ht(1702),
-      Ut = ht(6070);
-    const Gt = async () => {
-      if ((0, bt.j)()) {
-        if (!0 !== await At.NotificationProvider.showPromptPopup({
+    var tN = eN(21),
+      ON = eN(2761),
+      VN = eN(1666),
+      uN = eN(1729),
+      KN = eN(6167);
+    const HN = async () => {
+      if ((0, uN.g)()) {
+        if (!0 !== await VN.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== Lt.b.get("gameState")) return
+          }).getResult() || "inGame" !== tN.d.get("gameState")) return
       }
-      const tt = await (0, Ut.e)();
-      "stay" !== tt && "inGame" === Lt.b.get("gameState") && ("save" === tt && (0, Ut.h)(), (0, Rt.f)())
+      const NN = await (0, KN.e)();
+      "stay" !== NN && "inGame" === tN.d.get("gameState") && ("save" === NN && (0, KN.l)(), (0, ON.g)())
     }
   },
-  11479: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Gt,
-      g: () => At,
-      k: () => bt,
-      m: () => Rt,
-      p: () => Ut
+  11670: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => HN,
+      g: () => VN,
+      j: () => uN,
+      k: () => ON,
+      o: () => KN
     });
-    var Lt = ht(2422);
-    const Rt = "controllerPadShopOpen",
-      At = tt => Lt.r.includes(tt),
-      bt = tt => Object.values(tt).some((tt => !1 !== tt.canBuy && !tt.isRewardedAd)),
-      Ut = (tt, pt, ht) => {
-        var Lt, Rt, bt, Ut;
-        const Gt = tt.filter((tt => !At(tt))),
-          et = null !== pt && tt.includes(pt) ? pt : null;
-        return null !== et && !At(et) && ht(et) ? et : null !== (Lt = null !== (Rt = null !== (bt = null !== (Ut = Gt.find(ht)) && void 0 !== Ut ? Ut : Gt[0]) && void 0 !== bt ? bt : et) && void 0 !== Rt ? Rt : tt[0]) && void 0 !== Lt ? Lt : null
+    var tN = eN(2473);
+    const ON = "controllerPadShopOpen",
+      VN = NN => tN.n.includes(NN),
+      uN = NN => Object.values(NN).some((NN => !1 !== NN.canBuy && !NN.isRewardedAd)),
+      KN = (NN, nN, eN) => {
+        var tN, ON, uN, KN;
+        const HN = NN.filter((NN => !VN(NN))),
+          FN = null !== nN && NN.includes(nN) ? nN : null;
+        return null !== FN && !VN(FN) && eN(FN) ? FN : null !== (tN = null !== (ON = null !== (uN = null !== (KN = HN.find(eN)) && void 0 !== KN ? KN : HN[0]) && void 0 !== uN ? uN : FN) && void 0 !== ON ? ON : NN[0]) && void 0 !== tN ? tN : null
       },
-      Gt = tt => tt.userInput || tt.isRewardedAd || "boolean" === typeof tt.isSelected ? null : JSON.stringify([tt.image, tt.cost, tt.currency, tt.amount, tt.customTitle, tt.buyButtonText, tt.description, tt.canBuy])
+      HN = NN => NN.userInput || NN.isRewardedAd || "boolean" === typeof NN.isSelected ? null : JSON.stringify([NN.image, NN.cost, NN.currency, NN.amount, NN.customTitle, NN.buyButtonText, NN.description, NN.canBuy])
   },
-  11506: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et,
-      h: () => kt
+  11689: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => FN,
+      f: () => fN
     });
-    var Lt = ht(64),
-      Rt = ht(1760),
-      At = ht(2385),
-      bt = ht(1716),
-      Ut = ht(1742),
-      Gt = ht(1504);
-    const et = () => {
-        const tt = (0, bt.u)();
-        if ((0, Lt.useEffect)((() => {
-            (0, bt.k)()
-          }), []), !tt) return null;
+    var tN = eN(77),
+      ON = eN(1791),
+      VN = eN(2419),
+      uN = eN(1745),
+      KN = eN(1778),
+      HN = eN(1521);
+    const FN = () => {
+        const NN = (0, uN.r)();
+        if ((0, tN.useEffect)((() => {
+            (0, uN.l)()
+          }), []), !NN) return null;
         const {
-          ControllerCategory: pt
-        } = tt;
-        return (0, Gt.jsx)(Ut.b, {
-          children: (0, Gt.jsx)(pt, {})
+          ControllerCategory: nN
+        } = NN;
+        return (0, HN.jsx)(KN.b, {
+          children: (0, HN.jsx)(nN, {})
         })
       },
-      kt = () => {
-        var tt;
-        const pt = (0, bt.u)(),
-          [, ht] = (0, Lt.useReducer)((tt => tt + 1), 0);
-        return (0, Rt.e)(At.d, ht), null !== (tt = null === pt || void 0 === pt ? void 0 : pt.hasActivePad()) && void 0 !== tt && tt
+      fN = () => {
+        var NN;
+        const nN = (0, uN.r)(),
+          [, eN] = (0, tN.useReducer)((NN => NN + 1), 0);
+        return (0, ON.e)(VN.d, eN), null !== (NN = null === nN || void 0 === nN ? void 0 : nN.hasActivePad()) && void 0 !== NN && NN
       }
   },
-  11276: (tt, pt, ht) => {
-    ht.d(pt, {
-      A: () => Dt,
-      E: () => et,
-      I: () => Ct,
-      J: () => Yt,
-      M: () => Bt,
-      N: () => Kt,
-      Q: () => Gt,
-      S: () => kt,
-      c: () => it,
-      g: () => Mt,
-      h: () => Qt,
-      l: () => It,
-      p: () => rt,
-      q: () => ft,
-      u: () => Tt,
-      x: () => Ot
+  11449: (NN, nN, eN) => {
+    eN.d(nN, {
+      A: () => JN,
+      B: () => iN,
+      E: () => TN,
+      F: () => HN,
+      G: () => fN,
+      c: () => hN,
+      e: () => ZN,
+      f: () => gN,
+      i: () => YN,
+      l: () => BN,
+      n: () => jN,
+      o: () => dN,
+      q: () => LN,
+      u: () => wN,
+      w: () => FN,
+      y: () => bN
     });
-    var Lt = ht(26),
-      Rt = ht(2071),
-      At = ht(11280),
-      bt = ht(11283),
-      Ut = ht(2828);
-    const Gt = tt => (0, bt.i)(tt),
-      et = tt => {
-        const pt = tt.getBoundingClientRect();
+    var tN = eN(27),
+      ON = eN(2082),
+      VN = eN(11458),
+      uN = eN(11467),
+      KN = eN(2929);
+    const HN = NN => (0, uN.j)(NN),
+      FN = NN => {
+        const nN = NN.getBoundingClientRect();
         return {
-          x: pt.left + pt.width / 2,
-          y: pt.top + pt.height / 2
+          x: nN.left + nN.width / 2,
+          y: nN.top + nN.height / 2
         }
       },
-      kt = (tt, pt, ht) => ({
+      fN = (NN, nN, eN) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: tt.x,
-        clientY: tt.y,
-        screenX: tt.x,
-        screenY: tt.y,
-        button: pt,
-        buttons: ht,
+        clientX: NN.x,
+        clientY: NN.y,
+        screenX: NN.x,
+        screenY: NN.y,
+        button: nN,
+        buttons: eN,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      mt = (tt, pt) => {
-        (0, Rt.d)(tt, pt)
+      rN = (NN, nN) => {
+        (0, ON.d)(NN, nN)
       },
-      Tt = function(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const Lt = 0 === ht ? 1 : 2;
-        mt(tt, new PointerEvent("pointerdown", kt(pt, ht, Lt))), mt(tt, new MouseEvent("mousedown", kt(pt, ht, Lt)))
+      dN = function(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const tN = 0 === eN ? 1 : 2;
+        rN(NN, new PointerEvent("pointerdown", fN(nN, eN, tN))), rN(NN, new MouseEvent("mousedown", fN(nN, eN, tN)))
       },
-      Ot = function(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        mt(tt, new PointerEvent("pointerup", kt(pt, ht, 0))), mt(tt, new MouseEvent("mouseup", kt(pt, ht, 0)))
+      LN = function(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        rN(NN, new PointerEvent("pointerup", fN(nN, eN, 0))), rN(NN, new MouseEvent("mouseup", fN(nN, eN, 0)))
       },
-      rt = function(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        Tt(tt, pt, ht), Ot(tt, pt, ht), mt(tt, 0 === ht ? new MouseEvent("click", kt(pt, 0, 0)) : new MouseEvent("contextmenu", kt(pt, 2, 0)))
+      BN = function(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        dN(NN, nN, eN), LN(NN, nN, eN), rN(NN, 0 === eN ? new MouseEvent("click", fN(nN, 0, 0)) : new MouseEvent("contextmenu", fN(nN, 2, 0)))
       },
-      ft = function(tt, pt, ht) {
+      jN = function(NN, nN, eN) {
         let {
-          leaveBelow: Lt = null,
-          enterBelow: Rt = null
+          leaveBelow: tN = null,
+          enterBelow: ON = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (tt !== pt) {
-          if (null !== tt && void 0 !== tt && tt.isConnected) {
-            const Rt = {
-              ...kt(ht, 0, 0),
-              relatedTarget: pt
+        if (NN !== nN) {
+          if (null !== NN && void 0 !== NN && NN.isConnected) {
+            const ON = {
+              ...fN(eN, 0, 0),
+              relatedTarget: nN
             };
-            mt(tt, new PointerEvent("pointerout", Rt)), mt(tt, new MouseEvent("mouseout", Rt));
-            const At = tt => !!pt && tt.contains(pt) || !!Lt && tt.contains(Lt);
-            for (let pt = tt; pt && !At(pt); pt = pt.parentElement) mt(pt, new PointerEvent("pointerleave", {
-              ...Rt,
+            rN(NN, new PointerEvent("pointerout", ON)), rN(NN, new MouseEvent("mouseout", ON));
+            const VN = NN => !!nN && NN.contains(nN) || !!tN && NN.contains(tN);
+            for (let nN = NN; nN && !VN(nN); nN = nN.parentElement) rN(nN, new PointerEvent("pointerleave", {
+              ...ON,
               bubbles: !1
-            })), mt(pt, new MouseEvent("mouseleave", {
-              ...Rt,
+            })), rN(nN, new MouseEvent("mouseleave", {
+              ...ON,
               bubbles: !1
             }))
           }
-          if (pt) {
-            const Lt = {
-              ...kt(ht, 0, 0),
-              relatedTarget: tt
+          if (nN) {
+            const tN = {
+              ...fN(eN, 0, 0),
+              relatedTarget: NN
             };
-            mt(pt, new PointerEvent("pointerover", Lt)), mt(pt, new MouseEvent("mouseover", Lt));
-            const At = [],
-              bt = pt => !(null === tt || void 0 === tt || !tt.isConnected) && pt.contains(tt) || !!Rt && pt.contains(Rt);
-            for (let tt = pt; tt && !bt(tt); tt = tt.parentElement) At.push(tt);
-            for (const tt of At.reverse()) mt(tt, new PointerEvent("pointerenter", {
-              ...Lt,
+            rN(nN, new PointerEvent("pointerover", tN)), rN(nN, new MouseEvent("mouseover", tN));
+            const VN = [],
+              uN = nN => !(null === NN || void 0 === NN || !NN.isConnected) && nN.contains(NN) || !!ON && nN.contains(ON);
+            for (let NN = nN; NN && !uN(NN); NN = NN.parentElement) VN.push(NN);
+            for (const NN of VN.reverse()) rN(NN, new PointerEvent("pointerenter", {
+              ...tN,
               bubbles: !1
-            })), mt(tt, new MouseEvent("mouseenter", {
-              ...Lt,
+            })), rN(NN, new MouseEvent("mouseenter", {
+              ...tN,
               bubbles: !1
             }));
-            mt(pt, new PointerEvent("pointermove", kt(ht, 0, 0))), mt(pt, new MouseEvent("mousemove", kt(ht, 0, 0)))
+            rN(nN, new PointerEvent("pointermove", fN(eN, 0, 0))), rN(nN, new MouseEvent("mousemove", fN(eN, 0, 0)))
           }
-        } else pt && (mt(pt, new PointerEvent("pointermove", kt(ht, 0, 0))), mt(pt, new MouseEvent("mousemove", kt(ht, 0, 0))))
+        } else nN && (rN(nN, new PointerEvent("pointermove", fN(eN, 0, 0))), rN(nN, new MouseEvent("mousemove", fN(eN, 0, 0))))
       },
-      Kt = tt => {
-        Lt.m.bm(At.f, tt)
+      TN = NN => {
+        tN.k.dr(VN.f, NN)
       },
-      it = tt => {
-        if (Gt(tt)) return void Kt(tt);
-        const pt = tt.hasAttribute("data-pad-focusable") ? tt.querySelector("a[href]") : null,
-          ht = null !== pt && void 0 !== pt ? pt : tt;
-        rt(ht, et(ht))
+      hN = NN => {
+        if (HN(NN)) return void TN(NN);
+        const nN = NN.hasAttribute("data-pad-focusable") ? NN.querySelector("a[href]") : null,
+          eN = null !== nN && void 0 !== nN ? nN : NN;
+        BN(eN, FN(eN))
       },
-      qt = ".Dropdown-root.is-open",
-      ot = tt => {
-        const pt = tt.querySelector(".Dropdown-control");
-        return it(pt), pt
+      RN = ".Dropdown-root.is-open",
+      XN = NN => {
+        const nN = NN.querySelector(".Dropdown-control");
+        return hN(nN), nN
       },
-      It = tt => {
-        var pt;
-        const ht = null !== (pt = tt.closest(qt)) && void 0 !== pt ? pt : tt.querySelector(qt);
-        return ht ? ot(ht) : null
+      YN = NN => {
+        var nN;
+        const eN = null !== (nN = NN.closest(RN)) && void 0 !== nN ? nN : NN.querySelector(RN);
+        return eN ? XN(eN) : null
       },
-      Qt = tt => {
-        for (const pt of document.querySelectorAll(qt)) pt.contains(tt) || ot(pt)
+      gN = NN => {
+        for (const nN of document.querySelectorAll(RN)) nN.contains(NN) || XN(nN)
       },
-      Yt = tt => null !== tt.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      Bt = tt => {
-        const pt = tt ? document.elementFromPoint(tt.x, tt.y) : null;
-        return !(null === pt || void 0 === pt || !pt.closest("[data-pad-repeat]"))
+      JN = NN => null !== NN.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      iN = NN => {
+        const nN = NN ? document.elementFromPoint(NN.x, NN.y) : null;
+        return !(null === nN || void 0 === nN || !nN.closest("[data-pad-repeat]"))
       },
-      Dt = tt => {
-        var pt;
-        return null !== (pt = [...tt.querySelectorAll("[data-pad-back]")].find(Ut.p)) && void 0 !== pt ? pt : null
+      wN = NN => {
+        var nN;
+        return null !== (nN = [...NN.querySelectorAll("[data-pad-back]")].find(KN.q)) && void 0 !== nN ? nN : null
       },
-      Mt = tt => {
-        const pt = Dt(tt);
-        return !!pt && (it(pt), !0)
+      ZN = NN => {
+        const nN = wN(NN);
+        return !!nN && (hN(nN), !0)
       },
-      Ct = tt => {
-        var pt, ht, Lt, Rt;
-        return null !== (pt = null !== (ht = null !== (Lt = tt.getAttribute("data-pad-key")) && void 0 !== Lt ? Lt : tt.getAttribute("href")) && void 0 !== ht ? ht : null === (Rt = tt.querySelector("a[href]")) || void 0 === Rt ? void 0 : Rt.getAttribute("href")) && void 0 !== pt ? pt : null
+      bN = NN => {
+        var nN, eN, tN, ON;
+        return null !== (nN = null !== (eN = null !== (tN = NN.getAttribute("data-pad-key")) && void 0 !== tN ? tN : NN.getAttribute("href")) && void 0 !== eN ? eN : null === (ON = NN.querySelector("a[href]")) || void 0 === ON ? void 0 : ON.getAttribute("href")) && void 0 !== nN ? nN : null
       }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

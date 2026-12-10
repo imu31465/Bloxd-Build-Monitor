@@ -1,662 +1,662 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  40292: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Lp
+  40304: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      default: () => en
     });
-    var Lt = ht(64);
-    const Rt = "newPlayerDeal",
-      At = 36e5,
-      bt = [4, 12, 20, 20, 30];
-    const Ut = 12 * At;
+    var tN = eN(77);
+    const ON = "newPlayerDeal",
+      VN = 36e5,
+      uN = [4, 12, 20, 20, 30];
+    const KN = 12 * VN;
 
-    function Gt(tt) {
-      return tt - Ut
+    function HN(NN) {
+      return NN - KN
     }
 
-    function et(tt, pt, ht) {
-      const Lt = Gt(ht);
-      return pt >= Lt && pt < ht && (null === tt.lastShownAt || tt.lastShownAt < Lt)
+    function FN(NN, nN, eN) {
+      const tN = HN(eN);
+      return nN >= tN && nN < eN && (null === NN.lastShownAt || NN.lastShownAt < tN)
     }
 
-    function kt(tt, pt) {
+    function fN(NN, nN) {
       const {
-        arrival: ht,
-        now: Lt,
-        endsAt: Rt,
-        playedOnDevice: Ut
-      } = pt;
-      return !(Lt >= Rt || !Ut) && (!(!et(tt, Lt, Rt) && 0 !== tt.shownCount && null !== tt.lastShownAt) || "open" === ht && Lt - tt.lastShownAt >= (Gt = tt.shownCount, bt[Math.min(Math.max(Gt, 1), bt.length) - 1] * At));
-      var Gt
+        arrival: eN,
+        now: tN,
+        endsAt: ON,
+        playedOnDevice: KN
+      } = nN;
+      return !(tN >= ON || !KN) && (!(!FN(NN, tN, ON) && 0 !== NN.shownCount && null !== NN.lastShownAt) || "open" === eN && tN - NN.lastShownAt >= (HN = NN.shownCount, uN[Math.min(Math.max(HN, 1), uN.length) - 1] * VN));
+      var HN
     }
-    var mt = ht(424),
-      Tt = ht(1797),
-      Ot = ht(22),
-      rt = ht(2477),
-      ft = ht(4346),
-      Kt = ht(4354),
-      it = ht(2413),
-      qt = ht(1429),
-      ot = ht(1348);
-    var It = ht(1631),
-      Qt = ht(39),
-      Yt = ht(1036),
-      Bt = ht(4177),
-      Dt = ht(1640),
-      Mt = ht(4181),
-      Ct = ht(2876),
-      jt = ht(1345),
-      lt = ht(6139),
-      Xt = ht(4235),
-      st = ht(4238),
-      dt = ht(1418),
-      Wt = ht(1762),
-      ut = ht(4573),
-      Pt = ht(37517),
-      gt = ht(4247),
-      Ft = ht(37525),
-      nt = ht(1504);
+    var rN = eN(435),
+      dN = eN(1842),
+      LN = eN(21),
+      BN = eN(2534),
+      jN = eN(4422),
+      TN = eN(4428),
+      hN = eN(2459),
+      RN = eN(1448),
+      XN = eN(1375);
+    var YN = eN(1666),
+      gN = eN(40),
+      JN = eN(1079),
+      iN = eN(4234),
+      wN = eN(1670),
+      ZN = eN(4238),
+      bN = eN(2987),
+      GN = eN(1373),
+      sN = eN(6232),
+      cN = eN(4295),
+      oN = eN(4297),
+      yN = eN(1441),
+      CN = eN(1797),
+      MN = eN(4679),
+      DN = eN(37506),
+      pN = eN(4305),
+      vN = eN(37514),
+      IN = eN(1521);
 
-    function vt(tt) {
+    function SN(NN) {
       let {
-        shownView: pt,
-        close: ht,
-        shownAt: Rt
-      } = tt;
+        shownView: nN,
+        close: eN,
+        shownAt: ON
+      } = NN;
       const {
-        t: At
-      } = (0, dt.A)(), bt = (0, Xt.L)(), {
-        purchaseUnderWay: Ut,
-        notice: Gt,
-        needsLogin: et,
-        buyPack: kt
-      } = (0, Ft.c)("popup", (() => {
-        ht(!1)
-      })), mt = null === bt;
-      (0, Lt.useEffect)((() => {
-        mt && ht(!1)
-      }), [mt, ht]);
-      const Tt = null !== bt && void 0 !== bt ? bt : pt;
-      (0, Lt.useLayoutEffect)((() => {
-        Rt.current = performance.now()
-      }), [Rt]);
-      const Ot = tt => {
-        (0, gt.g)(Rt.current, performance.now()) || tt()
+        t: VN
+      } = (0, yN.D)(), uN = (0, cN.S)(), {
+        purchaseUnderWay: KN,
+        notice: HN,
+        needsLogin: FN,
+        buyPack: fN
+      } = (0, vN.e)("popup", (() => {
+        eN(!1)
+      })), rN = null === uN;
+      (0, tN.useEffect)((() => {
+        rN && eN(!1)
+      }), [rN, eN]);
+      const dN = null !== uN && void 0 !== uN ? uN : nN;
+      (0, tN.useLayoutEffect)((() => {
+        ON.current = performance.now()
+      }), [ON]);
+      const LN = NN => {
+        (0, pN.h)(ON.current, performance.now()) || NN()
       };
-      return (0, nt.jsxs)("div", {
+      return (0, IN.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, nt.jsx)("div", {
+        children: [(0, IN.jsx)("div", {
           className: "NewPlayerDealPopupTitle",
-          children: At("newPlayerDeal:title")
-        }), (0, nt.jsx)("div", {
+          children: VN("newPlayerDeal:title")
+        }), (0, IN.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: At("newPlayerDeal:samePrice")
-        }), (0, nt.jsx)(Pt.d, {
+          children: VN("newPlayerDeal:samePrice")
+        }), (0, IN.jsx)(DN.d, {
           className: "NewPlayerDealClockBig",
-          endsAt: Tt.endsAt,
-          children: (0, nt.jsx)("span", {
+          endsAt: dN.endsAt,
+          children: (0, IN.jsx)("span", {
             className: "NewPlayerDealClockLimit",
-            children: At("newPlayerDeal:limit")
+            children: VN("newPlayerDeal:limit")
           })
-        }), (0, nt.jsx)(Pt.g, {
-          view: Tt,
-          needsLogin: et,
-          busy: Ut,
+        }), (0, IN.jsx)(DN.g, {
+          view: dN,
+          needsLogin: FN,
+          busy: KN,
           highlight: null,
           lit: !0,
           limitBelow: !1,
-          onBuy: tt => {
-            Ot((() => {
-              kt(Tt, tt)
+          onBuy: NN => {
+            LN((() => {
+              fN(dN, NN)
             }))
           }
-        }), (0, nt.jsx)(ut.i, {
-          notice: Gt,
+        }), (0, IN.jsx)(MN.h, {
+          notice: HN,
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, nt.jsx)(Wt.h, {
+        }), (0, IN.jsx)(CN.h, {
           className: "NewPlayerDealNoThanks",
           padDestructive: !0,
           onClick: () => {
-            Ot((() => {
-              ht(!0)
+            LN((() => {
+              eN(!0)
             }))
           },
-          children: At("newPlayerDeal:noThanks")
+          children: VN("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function Zt(tt) {
+    function kN(NN) {
       let {
-        arm: pt,
-        children: ht
-      } = tt;
-      return (0, Lt.useEffect)((() => {
-        (0, Xt.B)(!0)
-      }), []), (0, Xt.N)(pt, "popup"), ht
+        arm: nN,
+        children: eN
+      } = NN;
+      return (0, tN.useEffect)((() => {
+        (0, cN.J)(!0)
+      }), []), (0, cN.W)(nN, "popup"), eN
     }
 
-    function yt(tt) {
-      let pt = null;
-      const ht = {
+    function UN(NN) {
+      let nN = null;
+      const eN = {
         current: 1 / 0
       };
-      let Lt = () => {};
-      It.NotificationProvider.showCustomPopup({
-        body: Rt => (Lt = Rt, (0, nt.jsx)(Zt, {
-          arm: tt.arm,
-          children: (0, nt.jsx)(vt, {
-            shownView: tt,
-            close: tt => {
-              pt ??= tt, Rt()
+      let tN = () => {};
+      YN.NotificationProvider.showCustomPopup({
+        body: ON => (tN = ON, (0, IN.jsx)(kN, {
+          arm: NN.arm,
+          children: (0, IN.jsx)(SN, {
+            shownView: NN,
+            close: NN => {
+              nN ??= NN, ON()
             },
-            shownAt: ht
+            shownAt: eN
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, gt.g)(ht.current, performance.now()) || Lt()
+          (0, pN.h)(eN.current, performance.now()) || tN()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((ht => {
-        (0, Xt.B)(!1), !1 !== pt && "notificationTornDown" !== ht && (0, Xt.y)("new_player_deal.close", (0, gt.c)(tt.arm, "popup"))
+      }).getResult().then((eN => {
+        (0, cN.J)(!1), !1 !== nN && "notificationTornDown" !== eN && (0, cN.D)("new_player_deal.close", (0, pN.d)(NN.arm, "popup"))
       }))
     }
-    const Nt = 2500,
-      wt = 6e4;
-    const xt = 500,
-      Ht = 6e4;
+    const QN = 2500,
+      lN = 6e4;
+    const xN = 500,
+      aN = 6e4;
 
-    function Vt(tt) {
-      const pt = Date.now() + Ht;
-      return new Promise((ht => {
-        const Lt = () => {
-          tt() ? (0, Mt.g)() || It.NotificationProvider.hasPopup() || (0, Dt.l)() || (0, Xt.p)() || null !== Ot.b.get("openEverythingMenuName") ? Date.now() > pt ? ht(!1) : setTimeout(Lt, xt) : ht(!0) : ht(!1)
+    function PN(NN) {
+      const nN = Date.now() + aN;
+      return new Promise((eN => {
+        const tN = () => {
+          NN() ? (0, ZN.c)() || YN.NotificationProvider.hasPopup() || (0, wN.k)() || (0, cN.o)() || null !== LN.d.get("openEverythingMenuName") ? Date.now() > nN ? eN(!1) : setTimeout(tN, xN) : eN(!0) : eN(!1)
         };
-        Lt()
+        tN()
       }))
     }
-    const ct = "newPlayerDealPointerDeferred_";
-    let zt = !1,
-      Et = null;
+    const EN = "newPlayerDealPointerDeferred_";
+    let mN = !1,
+      WN = null;
 
-    function St(tt, pt) {
-      var ht;
-      return (null === (ht = Et) || void 0 === ht ? void 0 : ht.accountId) === pt && Et.shownCount === tt.shownCount
+    function zN(NN, nN) {
+      var eN;
+      return (null === (eN = WN) || void 0 === eN ? void 0 : eN.accountId) === nN && WN.shownCount === NN.shownCount
     }
 
-    function Jt(tt, pt, ht) {
-      return !!St(pt, ht) && (Et = null, (0, Xt.t)(ht), yt(tt), !0)
+    function qN(NN, nN, eN) {
+      return !!zN(nN, eN) && (WN = null, (0, cN.v)(eN), UN(NN), !0)
     }
-    async function tp(tt, pt, ht, Lt) {
-      if (zt) return !1;
-      let Rt;
-      zt = !0;
+    async function AN(NN, nN, eN, tN) {
+      if (mN) return !1;
+      let ON;
+      mN = !0;
       try {
-        Rt = await async function(tt) {
+        ON = await async function(NN) {
           const {
-            newPlayerDeal: pt,
-            counted: ht
-          } = await (0, ot.postJsonWithMetricsCookiesAndJsonResponse)(`${qt.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: tt
+            newPlayerDeal: nN,
+            counted: eN
+          } = await (0, XN.postJsonWithMetricsCookiesAndJsonResponse)(`${RN.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: NN
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: pt,
-            counted: !0 === ht
+            newPlayerDeal: nN,
+            counted: !0 === eN
           }
-        }(pt.shownCount)
-      } catch (At) {
-        return console.error("New player deal: counting a showing of its popup failed", At), !1
+        }(nN.shownCount)
+      } catch (VN) {
+        return console.error("New player deal: counting a showing of its popup failed", VN), !1
       } finally {
-        zt = !1
+        mN = !1
       }
-      return (0, Xt.E)(ht, Rt.newPlayerDeal), Rt.counted && null !== Rt.newPlayerDeal && (Et = {
-        accountId: Lt,
-        shownCount: Rt.newPlayerDeal.shownCount
-      }, "landingPage" === Ot.b.get("gameState") && Jt(tt, Rt.newPlayerDeal, Lt)), !0
+      return (0, cN.M)(eN, ON.newPlayerDeal), ON.counted && null !== ON.newPlayerDeal && (WN = {
+        accountId: tN,
+        shownCount: ON.newPlayerDeal.shownCount
+      }, "landingPage" === LN.d.get("gameState") && qN(NN, ON.newPlayerDeal, tN)), !0
     }
-    let pp = null;
+    let Nn = null;
 
-    function hp(tt, pt, ht, Rt, At) {
-      var bt;
+    function nn(NN, nN, eN, ON, VN) {
+      var uN;
       const {
-        gameState: Ut
-      } = (0, Ot.l)(["gameState"]), Tt = "landingPage" === Ut, {
-        pointing: rt
-      } = (0, Bt.g)(), ft = (0, Lt.useRef)(rt);
-      ft.current = rt;
-      const Kt = (0, Lt.useRef)(tt);
-      Kt.current = tt;
-      const qt = (0, Lt.useRef)(pt);
-      qt.current = pt;
-      const ot = (0, Lt.useRef)(ht);
-      ot.current = ht;
-      const [It, Dt] = (0, Lt.useState)(null), Mt = (0, Lt.useRef)(0), Ct = (0, Lt.useRef)(0), jt = (0, Lt.useRef)(!1), lt = (0, Lt.useCallback)((tt => {
-        "open" === function(tt) {
-          const pt = tt ? (0, Yt.getVisitSessionId)() : (0, Yt.peekVisitSessionId)(),
-            ht = null !== pt && pt === pp ? "return" : "open";
-          return pp = pt, ht
-        }(tt) && (jt.current = !0), Mt.current++, Dt({
-          seq: Mt.current,
-          kind: jt.current ? "open" : "return"
+        gameState: KN
+      } = (0, LN.s)(["gameState"]), dN = "landingPage" === KN, {
+        pointing: BN
+      } = (0, iN.i)(), jN = (0, tN.useRef)(BN);
+      jN.current = BN;
+      const TN = (0, tN.useRef)(NN);
+      TN.current = NN;
+      const RN = (0, tN.useRef)(nN);
+      RN.current = nN;
+      const XN = (0, tN.useRef)(eN);
+      XN.current = eN;
+      const [YN, wN] = (0, tN.useState)(null), ZN = (0, tN.useRef)(0), bN = (0, tN.useRef)(0), GN = (0, tN.useRef)(!1), sN = (0, tN.useCallback)((NN => {
+        "open" === function(NN) {
+          const nN = NN ? (0, JN.getVisitSessionId)() : (0, JN.peekVisitSessionId)(),
+            eN = null !== nN && nN === Nn ? "return" : "open";
+          return Nn = nN, eN
+        }(NN) && (GN.current = !0), ZN.current++, wN({
+          seq: ZN.current,
+          kind: GN.current ? "open" : "return"
         })
       }), []);
-      (0, Lt.useEffect)((() => {
-        if (!Tt) return void Dt(null);
-        lt(!0);
-        const tt = () => {
-          "visible" === document.visibilityState && lt(!0)
+      (0, tN.useEffect)((() => {
+        if (!dN) return void wN(null);
+        sN(!0);
+        const NN = () => {
+          "visible" === document.visibilityState && sN(!0)
         };
-        return document.addEventListener("visibilitychange", tt), () => {
-          document.removeEventListener("visibilitychange", tt)
+        return document.addEventListener("visibilitychange", NN), () => {
+          document.removeEventListener("visibilitychange", NN)
         }
-      }), [Tt, lt]);
-      const Xt = null !== (bt = null === tt || void 0 === tt ? void 0 : tt.endsAt) && void 0 !== bt ? bt : null;
-      (0, Lt.useEffect)((() => {
-        if (!Tt || null === Xt) return;
-        const tt = Gt(Xt) - Date.now();
-        if (tt <= 0 || tt > it.c) return;
-        const pt = setTimeout((() => {
-          lt(!1)
-        }), tt);
+      }), [dN, sN]);
+      const cN = null !== (uN = null === NN || void 0 === NN ? void 0 : NN.endsAt) && void 0 !== uN ? uN : null;
+      (0, tN.useEffect)((() => {
+        if (!dN || null === cN) return;
+        const NN = HN(cN) - Date.now();
+        if (NN <= 0 || NN > hN.d) return;
+        const nN = setTimeout((() => {
+          sN(!1)
+        }), NN);
         return () => {
-          clearTimeout(pt)
+          clearTimeout(nN)
         }
-      }), [Tt, Xt, lt]);
-      const st = null !== tt && null !== Rt && null === At;
-      (0, Lt.useEffect)((() => {
-        if (null === It || !st || Ct.current >= It.seq) return;
-        const tt = () => Mt.current === It.seq && "landingPage" === Ot.b.get("gameState"),
-          pt = setTimeout((() => {
-            const pt = Kt.current,
-              ht = qt.current;
-            if (null === pt || null === ht || !tt()) return;
-            Ct.current = It.seq;
-            const Lt = Date.now(),
-              At = St(ht, Rt);
-            if (!(At || kt(ht, {
-                arrival: It.kind,
-                now: Lt,
-                endsAt: pt.endsAt,
-                playedOnDevice: Qt.g.getItem(mt.Rb) > 0
-              }))) return void(jt.current = !1);
-            const bt = et(ht, Lt, pt.endsAt);
-            Vt(tt).then((async tt => {
-              const pt = Kt.current;
-              tt && null !== pt && qt.current === ht && (!ft.current || bt || function(tt, pt) {
-                return Qt.g.getItem(ct + tt) === pt
-              }(Rt, ht.shownCount) ? At ? Jt(pt, ht, Rt) && (jt.current = !1) : await tp(pt, ht, ot.current, Rt) && (jt.current = !1) : function(tt, pt) {
-                Qt.g.setItem(ct + tt, pt)
-              }(Rt, ht.shownCount))
+      }), [dN, cN, sN]);
+      const oN = null !== NN && null !== ON && null === VN;
+      (0, tN.useEffect)((() => {
+        if (null === YN || !oN || bN.current >= YN.seq) return;
+        const NN = () => ZN.current === YN.seq && "landingPage" === LN.d.get("gameState"),
+          nN = setTimeout((() => {
+            const nN = TN.current,
+              eN = RN.current;
+            if (null === nN || null === eN || !NN()) return;
+            bN.current = YN.seq;
+            const tN = Date.now(),
+              VN = zN(eN, ON);
+            if (!(VN || fN(eN, {
+                arrival: YN.kind,
+                now: tN,
+                endsAt: nN.endsAt,
+                playedOnDevice: gN.h.getItem(rN.Rb) > 0
+              }))) return void(GN.current = !1);
+            const uN = FN(eN, tN, nN.endsAt);
+            PN(NN).then((async NN => {
+              const nN = TN.current;
+              NN && null !== nN && RN.current === eN && (!jN.current || uN || function(NN, nN) {
+                return gN.h.getItem(EN + NN) === nN
+              }(ON, eN.shownCount) ? VN ? qN(nN, eN, ON) && (GN.current = !1) : await AN(nN, eN, XN.current, ON) && (GN.current = !1) : function(NN, nN) {
+                gN.h.setItem(EN + NN, nN)
+              }(ON, eN.shownCount))
             }))
-          }), Nt);
+          }), QN);
         return () => {
-          clearTimeout(pt)
+          clearTimeout(nN)
         }
-      }), [It, st, Rt])
+      }), [YN, oN, ON])
     }
 
-    function Lp() {
+    function en() {
       const {
-        userContext: tt
-      } = (0, jt.d)(), pt = (0, rt.usePurchasesAllowed)(), [ht, At] = (0, Lt.useState)(st.j);
-      (0, Lt.useEffect)((() => (At((0, st.j)()), (0, st.l)(At))), []);
-      const bt = (0, Xt.d)(tt);
-      ! function(tt, pt, ht) {
-        const [At, bt] = (0, Lt.useState)(0);
-        (0, Lt.useEffect)((() => {
-          if (!pt || null === tt) return;
-          if (null !== ht) return void(0, Xt.A)(tt, (0, st.f)());
-          if (null !== (0, Xt.g)(tt)) return;
-          let Lt, At = !1;
-          return (0, Kt.getBillingClient)().getOfferings(Rt).then((pt => {
+        userContext: NN
+      } = (0, GN.b)(), nN = (0, BN.usePurchasesAllowed)(), [eN, VN] = (0, tN.useState)(oN.l);
+      (0, tN.useEffect)((() => (VN((0, oN.l)()), (0, oN.o)(VN))), []);
+      const uN = (0, cN.d)(NN);
+      ! function(NN, nN, eN) {
+        const [VN, uN] = (0, tN.useState)(0);
+        (0, tN.useEffect)((() => {
+          if (!nN || null === NN) return;
+          if (null !== eN) return void(0, cN.G)(NN, (0, oN.g)());
+          if (null !== (0, cN.i)(NN)) return;
+          let tN, VN = !1;
+          return (0, TN.getBillingClient)().getOfferings(ON).then((nN => {
             let {
-              offering: ht
-            } = pt;
-            (0, Xt.A)(tt, null === ht ? [] : ht.packages.filter(ft.isPricedPackage))
-          }), (tt => {
-            console.error("New player deal: loading its prices failed", tt), At || (Lt = setTimeout((() => {
-              bt((tt => tt + 1))
-            }), wt))
+              offering: eN
+            } = nN;
+            (0, cN.G)(NN, null === eN ? [] : eN.packages.filter(jN.isPricedPackage))
+          }), (NN => {
+            console.error("New player deal: loading its prices failed", NN), VN || (tN = setTimeout((() => {
+              uN((NN => NN + 1))
+            }), lN))
           })), () => {
-            At = !0, clearTimeout(Lt)
+            VN = !0, clearTimeout(tN)
           }
-        }), [tt, pt, ht, At])
-      }(bt, null !== (0, Xt.i)(tt) && (pt || null !== ht), ht);
-      const Ut = (0, Xt.L)();
-      return hp(Ut, (0, Xt.i)(tt), tt, bt, ht),
+        }), [NN, nN, eN, VN])
+      }(uN, null !== (0, cN.k)(NN) && (nN || null !== eN), eN);
+      const KN = (0, cN.S)();
+      return nn(KN, (0, cN.k)(NN), NN, uN, eN),
         function() {
           const {
-            userContext: tt
-          } = (0, jt.d)(), {
-            gameState: pt
-          } = (0, Ot.l)(["gameState"]);
-          (0, Lt.useEffect)((() => {
-            if ("landingPage" !== pt || !tt.isLoggedIn()) return;
-            const ht = (0, Xt.f)(tt),
-              Lt = (0, Ct.F)((tt => ht.includes(tt.item)));
-            null !== Lt && ((0, Tt.reportAnalyticsClick)({
+            userContext: NN
+          } = (0, GN.b)(), {
+            gameState: nN
+          } = (0, LN.s)(["gameState"]);
+          (0, tN.useEffect)((() => {
+            if ("landingPage" !== nN || !NN.isLoggedIn()) return;
+            const eN = (0, cN.h)(NN),
+              tN = (0, bN.A)((NN => eN.includes(NN.item)));
+            null !== tN && ((0, dN.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: Lt.item
-            }), (0, Ct.s)({
+              value: tN.item
+            }), (0, bN.m)({
               mode: "self",
               source: "loginResume",
-              highlight: Lt.item
+              highlight: tN.item
             }))
-          }), [tt, pt])
+          }), [NN, nN])
         }(),
-        function(tt, pt, ht) {
-          const Rt = (0, Lt.useRef)(null);
-          (0, Lt.useEffect)((() => {
-            if (null === ht || null === tt || null === pt || Rt.current === ht) return;
-            Rt.current = ht;
-            const Lt = tt.packs[0].pack;
-            switch (ht.show) {
+        function(NN, nN, eN) {
+          const ON = (0, tN.useRef)(null);
+          (0, tN.useEffect)((() => {
+            if (null === eN || null === NN || null === nN || ON.current === eN) return;
+            ON.current = eN;
+            const tN = NN.packs[0].pack;
+            switch (eN.show) {
               case "popup":
-                (0, Xt.t)(pt), yt(tt);
+                (0, cN.v)(nN), UN(NN);
                 break;
               case "store":
-                (0, Ct.s)({
+                (0, bN.m)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, Ct.s)({
+                (0, bN.m)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: Lt.packageId
+                  highlight: tN.packageId
                 });
                 break;
               case "bought":
-                (0, Ct.s)({
+                (0, bN.m)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, Xt.s)(pt), (0, Ft.b)(Lt.gems);
+                }), (0, cN.s)(nN), (0, vN.c)(tN.gems);
                 break;
               case "gift":
-                (0, Ct.s)({
+                (0, bN.m)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, lt.f)()
+                (0, sN.e)()
             }
-          }), [ht, tt, pt])
-        }(Ut, bt, ht), null
+          }), [eN, NN, nN])
+        }(KN, uN, eN), null
     }
   },
-  37517: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => rt,
-      g: () => Kt
+  37506: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => BN,
+      g: () => TN
     });
-    ht(37523);
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(1418),
-      Ut = ht(1762),
-      Gt = ht(4252),
-      et = ht(1679),
-      kt = ht(3907),
-      mt = ht(4559),
-      Tt = ht(2879),
-      Ot = ht(1504);
+    eN(37508);
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(1441),
+      KN = eN(1797),
+      HN = eN(4321),
+      FN = eN(1709),
+      fN = eN(3964),
+      rN = eN(4660),
+      dN = eN(2992),
+      LN = eN(1521);
 
-    function rt(tt) {
+    function BN(NN) {
       let {
-        endsAt: pt,
-        className: ht,
-        children: Lt
-      } = tt;
-      return (0, Ot.jsxs)("span", {
-        className: At()("NewPlayerDealClock", ht),
-        children: [(0, Ot.jsx)(et.e, {
+        endsAt: nN,
+        className: eN,
+        children: tN
+      } = NN;
+      return (0, LN.jsxs)("span", {
+        className: VN()("NewPlayerDealClock", eN),
+        children: [(0, LN.jsx)(FN.d, {
           name: "hourglass"
-        }), (0, Ot.jsx)(Gt.g, {
-          toTime: pt
-        }), Lt]
+        }), (0, LN.jsx)(HN.d, {
+          toTime: nN
+        }), tN]
       })
     }
 
-    function ft(tt) {
+    function jN(NN) {
       let {
-        offered: pt,
-        needsLogin: ht,
-        busy: Lt,
-        highlight: Rt,
-        lit: Gt,
-        onBuy: et
-      } = tt;
+        offered: nN,
+        needsLogin: eN,
+        busy: tN,
+        highlight: ON,
+        lit: HN,
+        onBuy: FN
+      } = NN;
       const {
-        t: rt
-      } = (0, bt.A)(), {
-        pack: ft
-      } = pt, Kt = (0, mt.g)(pt.package);
-      return (0, Ot.jsxs)("div", {
-        className: At()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: Rt
+        t: BN
+      } = (0, uN.D)(), {
+        pack: jN
+      } = nN, TN = (0, rN.f)(nN.package);
+      return (0, LN.jsxs)("div", {
+        className: VN()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: ON
         }),
-        children: [(0, Ot.jsxs)("div", {
+        children: [(0, LN.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [Gt && (0, Ot.jsxs)("span", {
+          children: [HN && (0, LN.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, Ot.jsx)("span", {
+            children: [(0, LN.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, Ot.jsx)("i", {
+            }), (0, LN.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Ot.jsx)("i", {
+            }), (0, LN.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Ot.jsx)("i", {
+            }), (0, LN.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, Ot.jsx)("img", {
-            src: Tt.e[pt.tier],
+          }), (0, LN.jsx)("img", {
+            src: dN.e[nN.tier],
             alt: "",
             draggable: !1
-          }), (0, Ot.jsx)("span", {
+          }), (0, LN.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: rt("newPlayerDeal:tag")
+            children: BN("newPlayerDeal:tag")
           })]
-        }), (0, Ot.jsxs)("div", {
+        }), (0, LN.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, Ot.jsx)(kt.b, {
+          children: [(0, LN.jsx)(fN.e, {
             className: "NewPlayerDealPackAmount",
-            amount: ft.gems
-          }), (0, Ot.jsx)("span", {
+            amount: jN.gems
+          }), (0, LN.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: rt("newPlayerDeal:split", {
-              usual: ft.usualGems.toLocaleString(),
-              bonus: (ft.gems - ft.usualGems).toLocaleString()
+            children: BN("newPlayerDeal:split", {
+              usual: jN.usualGems.toLocaleString(),
+              bonus: (jN.gems - jN.usualGems).toLocaleString()
             })
           })]
-        }), (0, Ot.jsx)(Ut.m, {
+        }), (0, LN.jsx)(KN.m, {
           className: "NewPlayerDealBuy",
-          loading: Lt,
-          onClick: et,
-          ariaLabel: rt("newPlayerDeal:buyLabel", {
-            amount: ft.gems.toLocaleString(),
-            price: Kt
+          loading: tN,
+          onClick: FN,
+          ariaLabel: BN("newPlayerDeal:buyLabel", {
+            amount: jN.gems.toLocaleString(),
+            price: TN
           }),
-          children: rt(ht ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Kt
+          children: BN(eN ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: TN
           })
         })]
       })
     }
 
-    function Kt(tt) {
+    function TN(NN) {
       let {
-        view: pt,
-        needsLogin: ht,
-        busy: Rt,
-        highlight: Ut,
-        lit: Gt = !1,
-        limitBelow: et = !0,
-        onBuy: kt
-      } = tt;
+        view: nN,
+        needsLogin: eN,
+        busy: ON,
+        highlight: KN,
+        lit: HN = !1,
+        limitBelow: FN = !0,
+        onBuy: fN
+      } = NN;
       const {
-        t: mt
-      } = (0, bt.A)();
-      return (0, Ot.jsxs)("div", {
-        className: At()("NewPlayerDealPacks", pt.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [pt.packs.map(((tt, pt) => (0, Ot.jsxs)(Lt.Fragment, {
-          children: [pt > 0 && (0, Ot.jsx)("div", {
+        t: rN
+      } = (0, uN.D)();
+      return (0, LN.jsxs)("div", {
+        className: VN()("NewPlayerDealPacks", nN.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [nN.packs.map(((NN, nN) => (0, LN.jsxs)(tN.Fragment, {
+          children: [nN > 0 && (0, LN.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, Ot.jsx)("i", {})
-          }), (0, Ot.jsx)(ft, {
-            offered: tt,
-            needsLogin: ht,
-            busy: Rt,
-            highlight: Ut === tt.pack.packageId,
-            lit: Gt,
+            children: (0, LN.jsx)("i", {})
+          }), (0, LN.jsx)(jN, {
+            offered: NN,
+            needsLogin: eN,
+            busy: ON,
+            highlight: KN === NN.pack.packageId,
+            lit: HN,
             onBuy: () => {
-              kt(tt)
+              fN(NN)
             }
           })]
-        }, tt.pack.packageId))), et && (0, Ot.jsx)("div", {
+        }, NN.pack.packageId))), FN && (0, LN.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, Ot.jsx)("span", {
+          children: (0, LN.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: mt("newPlayerDeal:limit")
+            children: rN("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  37525: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Yt,
-      c: () => Dt
+  37514: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => JN,
+      e: () => wN
     });
-    ht(37523);
-    var Lt = ht(4337),
-      Rt = ht(1797),
-      At = ht(4327),
-      bt = ht(4375),
-      Ut = ht(4402),
-      Gt = ht(4354),
-      et = ht(1418),
-      kt = ht(1631),
-      mt = ht(1345),
-      Tt = ht(1762),
-      Ot = ht(1679),
-      rt = ht(3907),
-      ft = ht(4269),
-      Kt = ht(4235),
-      it = ht(4238),
-      qt = ht(4247),
-      ot = ht(1504);
-    const It = new Ut.d(Gt.getBillingClient, Gt.addPurchaseRecordListener);
+    eN(37508);
+    var tN = eN(4415),
+      ON = eN(1842),
+      VN = eN(4403),
+      uN = eN(4450),
+      KN = eN(4484),
+      HN = eN(4428),
+      FN = eN(1441),
+      fN = eN(1666),
+      rN = eN(1373),
+      dN = eN(1797),
+      LN = eN(1709),
+      BN = eN(3964),
+      jN = eN(4334),
+      TN = eN(4295),
+      hN = eN(4297),
+      RN = eN(4305),
+      XN = eN(1521);
+    const YN = new KN.e(HN.getBillingClient, HN.addPurchaseRecordListener);
 
-    function Qt(tt, pt) {
-      null !== tt && (0, Kt.o)(tt) || ((0, Rt.reportAnalyticsClick)({
+    function gN(NN, nN) {
+      null !== NN && (0, TN.n)(NN) || ((0, ON.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${pt.pack.packageId}`
-      }), null !== tt && (0, Kt.s)(tt), Yt(pt.pack.gems))
+        value: `self:${nN.pack.packageId}`
+      }), null !== NN && (0, TN.s)(NN), JN(nN.pack.gems))
     }
 
-    function Yt(tt) {
-      kt.NotificationProvider.showCustomPopup({
-        body: pt => (0, ot.jsx)(Bt, {
-          gems: tt,
-          close: pt
+    function JN(NN) {
+      fN.NotificationProvider.showCustomPopup({
+        body: nN => (0, XN.jsx)(iN, {
+          gems: NN,
+          close: nN
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function Bt(tt) {
+    function iN(NN) {
       let {
-        gems: pt,
-        close: ht
-      } = tt;
+        gems: nN,
+        close: eN
+      } = NN;
       const {
-        t: Lt
-      } = (0, et.A)();
-      return (0, ot.jsxs)("div", {
+        t: tN
+      } = (0, FN.D)();
+      return (0, XN.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, ot.jsxs)("div", {
+        children: [(0, XN.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, ot.jsx)(Ot.e, {
+          children: [(0, XN.jsx)(LN.d, {
             name: "circle-check"
-          }), (0, ot.jsx)(rt.b, {
-            amount: pt
-          }), (0, ot.jsx)("span", {
-            children: Lt("newPlayerDeal:added")
+          }), (0, XN.jsx)(BN.e, {
+            amount: nN
+          }), (0, XN.jsx)("span", {
+            children: tN("newPlayerDeal:added")
           })]
-        }), (0, ot.jsx)(Tt.m, {
+        }), (0, XN.jsx)(dN.m, {
           className: "NewPlayerDealAddedOk",
-          onClick: ht,
-          children: Lt("general:ok")
+          onClick: eN,
+          children: tN("general:ok")
         })]
       })
     }
 
-    function Dt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function wN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: ht
-      } = (0, mt.d)(), Rt = (tt, ht) => {
-        pt(), (0, At.c)(tt, ht, {
+        userContext: eN
+      } = (0, rN.b)(), ON = (NN, eN) => {
+        nN(), (0, VN.c)(NN, eN, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: Ut,
-        notice: et,
-        buy: kt
-      } = (0, bt.b)(Rt), Tt = (0, Gt.usePageBillingEligible)(ht), Ot = (0, it.j)(), rt = null === Ot ? !Tt : Ot.guest && !ht.isLoggedIn();
+        purchaseUnderWay: KN,
+        notice: FN,
+        buy: fN
+      } = (0, uN.c)(ON), dN = (0, HN.usePageBillingEligible)(eN), LN = (0, hN.l)(), BN = null === LN ? !dN : LN.guest && !eN.isLoggedIn();
       return {
-        purchaseUnderWay: Ut,
-        notice: et,
-        needsLogin: rt,
-        buyPack: function(pt, At) {
-          (0, Kt.y)("new_player_deal.buy", (0, qt.c)(pt.arm, tt, At.pack.packageId)), null === Ot ? kt(function(tt) {
+        purchaseUnderWay: KN,
+        notice: FN,
+        needsLogin: BN,
+        buyPack: function(nN, VN) {
+          (0, TN.D)("new_player_deal.buy", (0, RN.d)(nN.arm, NN, VN.pack.packageId)), null === LN ? fN(function(NN) {
             return {
-              sku: tt.pack.packageId,
-              tier: tt.tier,
-              amount: tt.pack.gems,
+              sku: NN.pack.packageId,
+              tier: NN.tier,
+              amount: NN.pack.gems,
               bonusPercent: 0,
-              package: tt.package
+              package: NN.package
             }
-          }(At), null, "newPlayerDeal", {
+          }(VN), null, "newPlayerDeal", {
             followPending: !1
-          }).then((tt => {
-            ! function(tt, pt, ht) {
-              const Rt = (0, Kt.d)(pt);
-              switch (tt.kind) {
+          }).then((NN => {
+            ! function(NN, nN, eN) {
+              const ON = (0, TN.d)(nN);
+              switch (NN.kind) {
                 case "completed":
-                  Qt(Rt, ht);
+                  gN(ON, eN);
                   break;
                 case "pending":
                 case "blocked":
-                  It.followForPage(tt.intentId, (() => {
-                    ft.premiumCurrencyWalletStore.refresh(), Qt(Rt, ht)
+                  YN.followForPage(NN.intentId, (() => {
+                    jN.premiumCurrencyWalletStore.refresh(), gN(ON, eN)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, Kt.E)(pt, null);
+                  (0, TN.M)(nN, null);
                   break;
                 case "failed":
-                  tt.errorKey === Lt.e.newPlayerDealUnavailable && (0, Kt.E)(pt, null)
+                  NN.errorKey === tN.e.newPlayerDealUnavailable && (0, TN.M)(nN, null)
               }
-            }(tt, ht, At)
-          })) : rt ? Rt(At.pack.packageId, null) : Qt((0, Kt.d)(ht), At)
+            }(NN, eN, VN)
+          })) : BN ? ON(VN.pack.packageId, null) : gN((0, TN.d)(eN), VN)
         }
       }
     }
   },
-  37523: () => {}
+  37508: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

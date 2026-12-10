@@ -1,109 +1,109 @@
 export const id = 0;
 export const ids = [0];
 export const modules = {
-  45922: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CapeMaterialPlugin: () => It,
-      HueTintMaterialPlugin: () => Qt,
-      LifeformMaterialPlugin: () => Yt,
-      OverlayMaterialPlugin: () => Bt
+  45838: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      CapeMaterialPlugin: () => YN,
+      HueTintMaterialPlugin: () => gN,
+      LifeformMaterialPlugin: () => JN,
+      OverlayMaterialPlugin: () => iN
     });
-    var Lt = ht(45927),
-      Rt = ht(42218);
-    class At extends((0, Lt.d)(Rt.e)) {}(0, Lt.f)(Rt.e, At);
-    var bt = ht(41455);
-    class Ut extends((0, Lt.d)(bt.h)) {}(0, Lt.f)(bt.h, Ut);
-    var Gt = ht(42044);
-    class et extends((0, Lt.d)(Gt.h)) {}(0, Lt.f)(Gt.h, et);
-    var kt = ht(41478),
-      mt = ht(45088),
-      Tt = ht(41470);
-    class Ot extends((0, Lt.d)(Tt.g)) {
-      constructor(tt, pt, ht) {
-        super(tt, pt, ht), (0, kt.j)(tt)
+    var tN = eN(45842),
+      ON = eN(42226);
+    class VN extends((0, tN.h)(ON.b)) {}(0, tN.l)(ON.b, VN);
+    var uN = eN(41509);
+    class KN extends((0, tN.h)(uN.f)) {}(0, tN.l)(uN.f, KN);
+    var HN = eN(42061);
+    class FN extends((0, tN.h)(HN.f)) {}(0, tN.l)(HN.f, FN);
+    var fN = eN(41533),
+      rN = eN(45038),
+      dN = eN(41524);
+    class LN extends((0, tN.h)(dN.f)) {
+      constructor(NN, nN, eN) {
+        super(NN, nN, eN), (0, fN.f)(NN)
       }
-      dispose(tt) {
-        (0, kt.m)(this._material), super.dispose(tt)
+      dispose(NN) {
+        (0, fN.h)(this._material), super.dispose(NN)
       }
-    }(0, Lt.f)(Tt.g, Ot), (0, Tt.j)({
-      disableUnusedSpecularTerm: Lt.c,
-      isLightingDisabled: tt => tt instanceof mt.StandardMaterial && tt.disableLighting
+    }(0, tN.l)(dN.f, LN), (0, dN.i)({
+      disableUnusedSpecularTerm: tN.e,
+      isLightingDisabled: NN => NN instanceof rN.StandardMaterial && NN.disableLighting
     });
-    var rt = ht(42979);
-    class ft extends((0, Lt.d)(rt.f)) {}(0, Lt.f)(rt.f, ft);
-    var Kt = ht(43098),
-      it = ht(41332),
-      qt = ht(42326),
-      ot = ht(41465);
-    class It extends((0, Lt.d)(Kt.e)) {}(0, Lt.f)(Kt.e, It);
-    class Qt extends((0, Lt.d)(it.b)) {}(0, Lt.f)(it.b, Qt);
-    class Yt extends((0, Lt.d)(qt.k)) {}(0, Lt.f)(qt.k, Yt);
-    class Bt extends((0, Lt.d)(ot.b)) {}(0, Lt.f)(ot.b, Bt)
+    var BN = eN(43003);
+    class jN extends((0, tN.h)(BN.d)) {}(0, tN.l)(BN.d, jN);
+    var TN = eN(43104),
+      hN = eN(41373),
+      RN = eN(42329),
+      XN = eN(41516);
+    class YN extends((0, tN.h)(TN.d)) {}(0, tN.l)(TN.d, YN);
+    class gN extends((0, tN.h)(hN.e)) {}(0, tN.l)(hN.e, gN);
+    class JN extends((0, tN.h)(RN.l)) {}(0, tN.l)(RN.l, JN);
+    class iN extends((0, tN.h)(XN.e)) {}(0, tN.l)(XN.e, iN)
   },
-  57714: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      addBabylonLights: () => lp,
-      createSceneParticleSystem: () => Wp,
-      default: () => gp
+  57796: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      addBabylonLights: () => sn,
+      createSceneParticleSystem: () => Mn,
+      default: () => pn
     });
-    var Lt = ht(57720),
-      Rt = (ht(44809), ht(45915), ht(45324), ht(57737)),
-      At = ht(41327),
-      bt = ht(41223),
-      Ut = ht(57743),
-      Gt = ht(57750),
-      et = ht(41388),
-      kt = (ht(45927), ht(57762)),
-      mt = ht(57758),
-      Tt = ht(43022),
-      Ot = ht(57766),
-      rt = ht(44701),
-      ft = ht(43e3);
-    const Kt = "gpuParticles",
-      it = "gpuParticlesSummed",
-      qt = ft.w,
-      ot = tt => tt / 4,
-      It = (tt, pt, ht, Lt) => Array.from({
-        length: pt
-      }, ((Rt, At) => `(${((tt,pt,ht)=>0===pt?`${tt} < 1`:pt===ht-1?`${tt} >= ${pt}`:`${tt} == ${pt}`)(tt,At,pt)} ? ${ht(At)} : ${Lt})`)).join("\n\t\t+ "),
-      Qt = (tt, pt, ht) => `vec4 ${tt}(int i) {\n\treturn ${It("i",ht,(tt=>`gpuParticleSystem[${pt+tt}]`),"vec4(0.0)")};\n}\n`,
-      Yt = `\n${Qt("colorPositionsAt",ot(qt.colorPositions),ft.d/4)}\n${Qt("color1At",ot(qt.color1),ft.d)}\n${Qt("color2At",ot(qt.color2),ft.d)}\n${Qt("velocityAt",ot(qt.sK),ft.d)}\n${Qt("remapStopAt",ot(qt.remap),ft.d)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${It("j",4,(tt=>`v[${tt}]`),"0.0")};\n}\n`,
-      Bt = (tt, pt, ht, Lt) => tt ? `${ht}(${Lt})` : `gpuParticleSystem[${pt} + ${Lt}]`,
-      Dt = tt => `gpuParticleSystem[${tt>>2}].${"xyzw"[3&tt]}`,
-      Mt = tt => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS ${ft.d}\n#define COLOR_POSITIONS ${ot(qt.colorPositions)}\n#define COLOR1 ${ot(qt.color1)}\n#define COLOR2 ${ot(qt.color2)}\n#define VELOCITY ${ot(qt.sK)}\n#define REMAP ${ot(qt.remap)}\n#define RECORDS_PER_ROW ${ft.p}\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[${ft.s/4}];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${Dt(qt.gravity)}, ${Dt(qt.gravity+1)}, ${Dt(qt.gravity+2)}); }\nint colorCount() { return int(${Dt(qt.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${ot(qt.colorDead)}]; }\nint velocityCount() { return int(${Dt(qt.velocityCount)}); }\nint remapCount() { return int(${Dt(qt.remapCount)}); }\n${tt?Yt:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${tt?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${Bt(tt,"COLOR1","color1At","i")}, ${Bt(tt,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${Bt(tt,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${Bt(tt,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${Bt(tt,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${Bt(tt,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${Bt(tt,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${Bt(tt,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${Bt(tt,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
-      Ct = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
-    rt.d.ShadersStore[`${Kt}VertexShader`] = Mt(!1), rt.d.ShadersStore[`${Kt}PixelShader`] = Ct, rt.d.ShadersStore[`${it}VertexShader`] = Mt(!0), rt.d.ShadersStore[`${it}PixelShader`] = Ct;
-    const jt = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
-      lt = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
-    var Xt = ht(42992),
-      st = ht(57772);
-    class dt extends Xt.b {
-      constructor(tt, pt, ht, Lt) {
-        super(tt, pt, ht), this.renderer = ht, this.bK = Lt, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(ft.s), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = (0, st.g)(), this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (tt, pt) => {
+    var tN = eN(57798),
+      ON = (eN(44759), eN(45836), eN(45240), eN(57809)),
+      VN = eN(41361),
+      uN = eN(41252),
+      KN = eN(57814),
+      HN = eN(57816),
+      FN = eN(41437),
+      fN = (eN(45842), eN(57827)),
+      rN = eN(57819),
+      dN = eN(43040),
+      LN = eN(57836),
+      BN = eN(44633),
+      jN = eN(43026);
+    const TN = "gpuParticles",
+      hN = "gpuParticlesSummed",
+      RN = jN.t,
+      XN = NN => NN / 4,
+      YN = (NN, nN, eN, tN) => Array.from({
+        length: nN
+      }, ((ON, VN) => `(${((NN,nN,eN)=>0===nN?`${NN} < 1`:nN===eN-1?`${NN} >= ${nN}`:`${NN} == ${nN}`)(NN,VN,nN)} ? ${eN(VN)} : ${tN})`)).join("\n\t\t+ "),
+      gN = (NN, nN, eN) => `vec4 ${NN}(int i) {\n\treturn ${YN("i",eN,(NN=>`gpuParticleSystem[${nN+NN}]`),"vec4(0.0)")};\n}\n`,
+      JN = `\n${gN("colorPositionsAt",XN(RN.colorPositions),jN.b/4)}\n${gN("color1At",XN(RN.color1),jN.b)}\n${gN("color2At",XN(RN.color2),jN.b)}\n${gN("velocityAt",XN(RN.oT),jN.b)}\n${gN("remapStopAt",XN(RN.remap),jN.b)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${YN("j",4,(NN=>`v[${NN}]`),"0.0")};\n}\n`,
+      iN = (NN, nN, eN, tN) => NN ? `${eN}(${tN})` : `gpuParticleSystem[${nN} + ${tN}]`,
+      wN = NN => `gpuParticleSystem[${NN>>2}].${"xyzw"[3&NN]}`,
+      ZN = NN => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS ${jN.b}\n#define COLOR_POSITIONS ${XN(RN.colorPositions)}\n#define COLOR1 ${XN(RN.color1)}\n#define COLOR2 ${XN(RN.color2)}\n#define VELOCITY ${XN(RN.oT)}\n#define REMAP ${XN(RN.remap)}\n#define RECORDS_PER_ROW ${jN.k}\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[${jN.n/4}];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${wN(RN.gravity)}, ${wN(RN.gravity+1)}, ${wN(RN.gravity+2)}); }\nint colorCount() { return int(${wN(RN.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${XN(RN.colorDead)}]; }\nint velocityCount() { return int(${wN(RN.velocityCount)}); }\nint remapCount() { return int(${wN(RN.remapCount)}); }\n${NN?JN:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${NN?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${iN(NN,"COLOR1","color1At","i")}, ${iN(NN,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${iN(NN,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${iN(NN,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${iN(NN,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${iN(NN,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${iN(NN,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${iN(NN,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${iN(NN,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
+      bN = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
+    BN.d.ShadersStore[`${TN}VertexShader`] = ZN(!1), BN.d.ShadersStore[`${TN}PixelShader`] = bN, BN.d.ShadersStore[`${hN}VertexShader`] = ZN(!0), BN.d.ShadersStore[`${hN}PixelShader`] = bN;
+    const GN = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
+      sN = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
+    var cN = eN(43019),
+      oN = eN(57842);
+    class yN extends cN.e {
+      constructor(NN, nN, eN, tN) {
+        super(NN, nN, eN), this.renderer = eN, this.VT = tN, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(jN.n), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = (0, oN.g)(), this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (NN, nN) => {
           const {
-            engine: ht
-          } = this, Lt = ht._gl;
-          ht._bindTextureDirectly(Lt.TEXTURE_2D, this.records, !0), ht._unpackFlipY(!1);
-          const Rt = this.ring.recordBits;
-          for (let At = tt; At < pt;) {
-            const tt = Math.floor(At / ft.p),
-              ht = Math.min(pt, (tt + 1) * ft.p);
-            Lt.texSubImage2D(Lt.TEXTURE_2D, 0, At % ft.p * 4, tt, 4 * (ht - At), 1, Lt.RGBA_INTEGER, Lt.UNSIGNED_INT, Rt, At * ft.f), At = ht
+            engine: eN
+          } = this, tN = eN._gl;
+          eN._bindTextureDirectly(tN.TEXTURE_2D, this.records, !0), eN._unpackFlipY(!1);
+          const ON = this.ring.recordBits;
+          for (let VN = NN; VN < nN;) {
+            const NN = Math.floor(VN / jN.k),
+              eN = Math.min(nN, (NN + 1) * jN.k);
+            tN.texSubImage2D(tN.TEXTURE_2D, 0, VN % jN.k * 4, NN, 4 * (eN - VN), 1, tN.RGBA_INTEGER, tN.UNSIGNED_INT, ON, VN * jN.f), VN = eN
           }
-          ht._bindTextureDirectly(Lt.TEXTURE_2D, null)
-        }, this.id = tt;
-        const Rt = Lt.Vr();
-        this.engine = Rt;
-        const At = Math.max(1, pt),
-          bt = Math.min(At, ft.p);
-        this.records = Rt.createRawTexture(null, 4 * bt, Math.ceil(At / bt), kt.d.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, kt.d.TEXTURE_NEAREST_SAMPLINGMODE, null, kt.d.TEXTURETYPE_UNSIGNED_INTEGER)
+          eN._bindTextureDirectly(tN.TEXTURE_2D, null)
+        }, this.id = NN;
+        const ON = tN.zB();
+        this.engine = ON;
+        const VN = Math.max(1, nN),
+          uN = Math.min(VN, jN.k);
+        this.records = ON.createRawTexture(null, 4 * uN, Math.ceil(VN / uN), fN.b.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, fN.b.TEXTURE_NEAREST_SAMPLINGMODE, null, fN.b.TEXTURETYPE_UNSIGNED_INTEGER)
       }
       animate() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.bK.getAnimationRatio() || 1;
-        const pt = this.bK.getFrameId();
-        if (pt === this.animatedFrame) return !1;
-        const ht = super.animate(tt);
-        return ht && (this.animatedFrame = pt, this.ring.takeUploads(this.uploadSlots)), ht
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.VT.getAnimationRatio() || 1;
+        const nN = this.VT.getFrameId();
+        if (nN === this.animatedFrame) return !1;
+        const eN = super.animate(NN);
+        return eN && (this.animatedFrame = nN, this.ring.takeUploads(this.uploadSlots)), eN
       }
       render() {
         return this.renderer.render(this)
@@ -112,780 +112,780 @@ export const modules = {
       clone() {
         return null
       }
-      prepareDraw(tt) {
-        (0, st.i)(this, this.uniforms, this.uniformBits, tt);
-        for (const ht of ft.v) this.uniforms[ht] = this.uniformBits[ht];
-        var pt;
-        (0, st.m)(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (pt = this.ramp) || void 0 === pt || pt.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = mt.d.CreateRGBATexture(this.rampTexels.texels, ft.m, 1, this.bK, !1, !1, kt.d.TEXTURE_NEAREST_SAMPLINGMODE))
+      prepareDraw(NN) {
+        (0, oN.j)(this, this.uniforms, this.uniformBits, NN);
+        for (const eN of jN.r) this.uniforms[eN] = this.uniformBits[eN];
+        var nN;
+        (0, oN.k)(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (nN = this.ramp) || void 0 === nN || nN.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = rN.b.CreateRGBATexture(this.rampTexels.texels, jN.i, 1, this.VT, !1, !1, fN.b.TEXTURE_NEAREST_SAMPLINGMODE))
       }
       releaseGl() {
-        var tt;
-        this.records.dispose(), null === (tt = this.ramp) || void 0 === tt || tt.dispose(), this.ramp = null
+        var NN;
+        this.records.dispose(), null === (NN = this.ramp) || void 0 === NN || NN.dispose(), this.ramp = null
       }
     }
-    const Wt = "the context was lost before the programs linked";
-    class ut {
-      constructor(tt, pt) {
-        this.bK = tt, this.reportFailure = pt, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = Kt, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = (0, Ot.c)(), this.engine = tt.Vr(), this.whiteRamp = mt.d.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, tt, !1, !1, kt.d.TEXTURE_NEAREST_SAMPLINGMODE);
-        const ht = this.linkPair(Kt),
-          Lt = null !== ht && ht !== Wt ? this.linkPair(it) : ht;
-        null === Lt && null !== ht ? (console.warn(`GPU particles link their fallback here: ${ht}`), this.reportFailure(ht, !0)) : null !== Lt && this.fail(Lt === Wt ? Wt : null !== ht && void 0 !== ht ? ht : Lt)
+    const CN = "the context was lost before the programs linked";
+    class MN {
+      constructor(NN, nN) {
+        this.VT = NN, this.reportFailure = nN, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = TN, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = (0, LN.b)(), this.engine = NN.zB(), this.whiteRamp = rN.b.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, NN, !1, !1, fN.b.TEXTURE_NEAREST_SAMPLINGMODE);
+        const eN = this.linkPair(TN),
+          tN = null !== eN && eN !== CN ? this.linkPair(hN) : eN;
+        null === tN && null !== eN ? (console.warn(`GPU particles link their fallback here: ${eN}`), this.reportFailure(eN, !0)) : null !== tN && this.fail(tN === CN ? CN : null !== eN && void 0 !== eN ? eN : tN)
       }
-      Z2(tt, pt) {
-        const ht = ft.p * this.engine.getCaps().maxTextureSize;
-        pt > ht && this.warnOnce(`capacity:${tt}`, `particle system ${tt} holds ${ht} particles, not ${pt}: its records texture's limit`);
-        const Lt = new dt(tt, Math.min(pt, ht), this, this.bK);
-        return this.bK.addParticleSystem(Lt), Lt
+      e_(NN, nN) {
+        const eN = jN.k * this.engine.getCaps().maxTextureSize;
+        nN > eN && this.warnOnce(`capacity:${NN}`, `particle system ${NN} holds ${eN} particles, not ${nN}: its records texture's limit`);
+        const tN = new yN(NN, Math.min(nN, eN), this, this.VT);
+        return this.VT.addParticleSystem(tN), tN
       }
-      canDraw(tt) {
-        var pt, ht;
-        if (this.failed || null === (pt = tt.texture) || void 0 === pt || null === (ht = pt.mirror) || void 0 === ht || !ht.isReady()) return !1;
-        for (const Lt of (0, Tt.i)(tt.blendMode))
-          if (!this.effectFor(Lt).isReady()) return !1;
+      canDraw(NN) {
+        var nN, eN;
+        if (this.failed || null === (nN = NN.texture) || void 0 === nN || null === (eN = nN.mirror) || void 0 === eN || !eN.isReady()) return !1;
+        for (const tN of (0, dN.j)(NN.blendMode))
+          if (!this.effectFor(tN).isReady()) return !1;
         return !0
       }
-      disposeStopped(tt) {
-        this.bK._toBeDisposed.push(tt)
+      disposeStopped(NN) {
+        this.VT._toBeDisposed.push(NN)
       }
-      remove(tt) {
-        this.bK.removeParticleSystem(tt), tt.releaseGl()
+      remove(NN) {
+        this.VT.removeParticleSystem(NN), NN.releaseGl()
       }
-      render(tt) {
-        var pt;
-        if (!tt.isReady() || !tt.hasLiveParticles()) return 0;
+      render(NN) {
+        var nN;
+        if (!NN.isReady() || !NN.hasLiveParticles()) return 0;
         const {
-          engine: ht,
-          bK: Lt,
-          frame: Rt
+          engine: eN,
+          VT: tN,
+          frame: ON
         } = this;
-        tt.prepareDraw(this.warnOnce), tt.drawOffset(Rt, 0), Rt[3] = tt.drawTime();
-        const At = tt.ring.drawStart(),
-          bt = tt.ring.drawCount(),
-          Ut = null !== (pt = tt.ramp) && void 0 !== pt ? pt : this.whiteRamp;
-        ht.setState(!1);
-        for (const Gt of (0, Tt.i)(tt.blendMode)) {
-          const pt = this.effectFor(Gt);
-          ht.enableEffect(pt), pt.setTexture("gpuParticleTexture", tt.texture.mirror), pt.setTexture("gpuParticleRampTexture", Ut), pt._bindTexture("gpuParticleRecords", tt.records), pt.setMatrix("gpuParticleView", Lt.getViewMatrix()), pt.setMatrix("gpuParticleProjection", Lt.getProjectionMatrix()), pt.setFloatArray4("gpuParticleSystem", tt.uniforms), pt.setFloat4("gpuParticleFrame", Rt[0], Rt[1], Rt[2], Rt[3]), pt.setFloat2("gpuParticleRange", At, bt), pt.setFloat("gpuParticleRamp", tt.uniforms[ft.w.ramp]), ht.bindBuffers(this.vertexBuffers, null, pt), ht.setAlphaMode((0, Tt.f)(Gt)), ht.drawArraysType(kt.d.MATERIAL_TriangleStripDrawMode, 0, 4, bt), pt._bindTexture("gpuParticleRecords", null)
+        NN.prepareDraw(this.warnOnce), NN.drawOffset(ON, 0), ON[3] = NN.drawTime();
+        const VN = NN.ring.drawStart(),
+          uN = NN.ring.drawCount(),
+          KN = null !== (nN = NN.ramp) && void 0 !== nN ? nN : this.whiteRamp;
+        eN.setState(!1);
+        for (const HN of (0, dN.j)(NN.blendMode)) {
+          const nN = this.effectFor(HN);
+          eN.enableEffect(nN), nN.setTexture("gpuParticleTexture", NN.texture.mirror), nN.setTexture("gpuParticleRampTexture", KN), nN._bindTexture("gpuParticleRecords", NN.records), nN.setMatrix("gpuParticleView", tN.getViewMatrix()), nN.setMatrix("gpuParticleProjection", tN.getProjectionMatrix()), nN.setFloatArray4("gpuParticleSystem", NN.uniforms), nN.setFloat4("gpuParticleFrame", ON[0], ON[1], ON[2], ON[3]), nN.setFloat2("gpuParticleRange", VN, uN), nN.setFloat("gpuParticleRamp", NN.uniforms[jN.t.ramp]), eN.bindBuffers(this.vertexBuffers, null, nN), eN.setAlphaMode((0, dN.f)(HN)), eN.drawArraysType(fN.b.MATERIAL_TriangleStripDrawMode, 0, 4, uN), nN._bindTexture("gpuParticleRecords", null)
         }
-        return ht.setAlphaMode(kt.d.ALPHA_DISABLE), bt
+        return eN.setAlphaMode(fN.b.ALPHA_DISABLE), uN
       }
-      linkPair(tt) {
-        this.shader = tt, this.pairFailure = null, this.linkingPair = !0;
+      linkPair(NN) {
+        this.shader = NN, this.pairFailure = null, this.linkingPair = !0;
         try {
-          return this.effect = this.createEffect(tt, ""), this.multiplyEffect = this.createEffect(tt, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
+          return this.effect = this.createEffect(NN, ""), this.multiplyEffect = this.createEffect(NN, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
         } finally {
           this.linkingPair = !1
         }
       }
-      awaitLink(tt) {
-        const pt = tt.getPipelineContext(),
-          ht = this.gl();
-        ht && null === this.pairFailure && (!pt || pt.isParallelCompiled && !pt.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : pt.isParallelCompiled && pt.program && (ht.getProgramParameter(pt.program, ht.LINK_STATUS) || this.programFailed(function(tt, pt, ht) {
-          if (tt.isContextLost()) return Wt;
-          for (const [Lt, Rt] of [
-              ["VERTEX SHADER", pt.vertexShader],
-              ["FRAGMENT SHADER", pt.fragmentShader]
+      awaitLink(NN) {
+        const nN = NN.getPipelineContext(),
+          eN = this.gl();
+        eN && null === this.pairFailure && (!nN || nN.isParallelCompiled && !nN.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : nN.isParallelCompiled && nN.program && (eN.getProgramParameter(nN.program, eN.LINK_STATUS) || this.programFailed(function(NN, nN, eN) {
+          if (NN.isContextLost()) return CN;
+          for (const [tN, ON] of [
+              ["VERTEX SHADER", nN.vertexShader],
+              ["FRAGMENT SHADER", nN.fragmentShader]
             ]) {
-            const pt = Rt && !tt.getShaderParameter(Rt, tt.COMPILE_STATUS) ? tt.getShaderInfoLog(Rt) : null;
-            if (pt) return `${Lt} ${pt}`
+            const nN = ON && !NN.getShaderParameter(ON, NN.COMPILE_STATUS) ? NN.getShaderInfoLog(ON) : null;
+            if (nN) return `${tN} ${nN}`
           }
-          return tt.getProgramInfoLog(ht) || "a program did not link"
-        }(ht, pt, pt.program))))
+          return NN.getProgramInfoLog(eN) || "a program did not link"
+        }(eN, nN, nN.program))))
       }
       gl() {
         return this.engine._gl
       }
-      effectFor(tt) {
-        return tt === Tt.d ? this.multiplyEffect : this.effect
+      effectFor(NN) {
+        return NN === dN.c ? this.multiplyEffect : this.effect
       }
-      createEffect(tt, pt) {
-        return this.engine.createEffect(tt, [], jt, lt, pt, void 0, void 0, ((pt, ht) => {
-          var Lt;
-          tt === this.shader && this.programFailed(null !== (Lt = this.gl()) && void 0 !== Lt && Lt.isContextLost() ? Wt : function(tt) {
-            const pt = tt.split("\n    at ")[0];
-            return /^\S*@\S*:\d+:\d+/.test(pt) ? "a program failed, its log not in this browser's stack" : pt.replace(/^Error: /, "")
-          }(ht))
+      createEffect(NN, nN) {
+        return this.engine.createEffect(NN, [], GN, sN, nN, void 0, void 0, ((nN, eN) => {
+          var tN;
+          NN === this.shader && this.programFailed(null !== (tN = this.gl()) && void 0 !== tN && tN.isContextLost() ? CN : function(NN) {
+            const nN = NN.split("\n    at ")[0];
+            return /^\S*@\S*:\d+:\d+/.test(nN) ? "a program failed, its log not in this browser's stack" : nN.replace(/^Error: /, "")
+          }(eN))
         }))
       }
-      programFailed(tt) {
-        this.linkingPair ? this.pairFailure ??= tt : this.fail(tt)
+      programFailed(NN) {
+        this.linkingPair ? this.pairFailure ??= NN : this.fail(NN)
       }
-      fail(tt) {
+      fail(NN) {
         if (!this.failed) {
-          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${tt}`), this.reportFailure(tt, !1);
-          for (const tt of this.bK.eW.slice()) tt instanceof dt && tt.disposeOnStop && tt.dispose()
+          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${NN}`), this.reportFailure(NN, !1);
+          for (const NN of this.VT.Sy.slice()) NN instanceof yN && NN.disposeOnStop && NN.dispose()
         }
       }
     }
-    var Pt = ht(44670);
-    class gt extends Pt.c {
+    var DN = eN(44605);
+    class pN extends DN.b {
       createEffect() {
-        const tt = super.createEffect(...arguments);
-        return nt(tt), Ft.has(tt) || (Ft.add(tt), tt.onCompileObservable.add((() => {
-          nt(tt)
-        }))), tt
+        const NN = super.createEffect(...arguments);
+        return IN(NN), vN.has(NN) || (vN.add(NN), NN.onCompileObservable.add((() => {
+          IN(NN)
+        }))), NN
       }
     }
-    const Ft = new WeakSet;
+    const vN = new WeakSet;
 
-    function nt(tt) {
-      tt._vertexSourceCodeBeforeMigration = "", tt._fragmentSourceCodeBeforeMigration = ""
+    function IN(NN) {
+      NN._vertexSourceCodeBeforeMigration = "", NN._fragmentSourceCodeBeforeMigration = ""
     }
-    var vt = ht(45033),
-      Zt = ht(45901),
-      yt = ht(44788),
-      Nt = ht(44997),
-      wt = ht(44993),
-      xt = ht(44918),
-      Ht = ht(45978),
-      Vt = ht(41689),
-      ct = ht(57779),
-      zt = ht(57788),
-      Et = ht(57794),
-      St = ht(44943),
-      Jt = ht(5297),
-      tp = ht(41543),
-      pp = ht(45146),
-      hp = ht(41635),
-      Lp = ht(41568);
+    var SN = eN(44976),
+      kN = eN(45829),
+      UN = eN(44732),
+      QN = eN(44935),
+      lN = eN(44930),
+      xN = eN(44862),
+      aN = eN(45889),
+      PN = eN(41703),
+      EN = eN(57847),
+      mN = eN(57850),
+      WN = eN(57859),
+      zN = eN(44880),
+      qN = eN(5390),
+      AN = eN(41582),
+      Nn = eN(45091),
+      nn = eN(41654),
+      en = eN(41605);
 
-    function Rp(tt) {
-      if (tt.visibility < 1 || !tt.isVisible || !tt.isEnabled() || tt.metadata[Lp.f] || !tt.isReady()) return !0;
-      const pt = tt.FX;
-      if (!pt || 0 === pt.length) return !0;
-      for (let ht = 0; ht < pt.length; ht++) {
-        const Lt = pt[ht],
-          Rt = Lt.Jr();
-        if (!Rt || !Rt.isReadyForSubMesh(tt, Lt, !1)) return !0
+    function tn(NN) {
+      if (NN.visibility < 1 || !NN.isVisible || !NN.isEnabled() || NN.metadata[en.f] || !NN.isReady()) return !0;
+      const nN = NN.vy;
+      if (!nN || 0 === nN.length) return !0;
+      for (let eN = 0; eN < nN.length; eN++) {
+        const tN = nN[eN],
+          ON = tN.ej();
+        if (!ON || !ON.isReadyForSubMesh(NN, tN, !1)) return !0
       }
       return !1
     }
-    class Ap {
-      constructor(tt, pt) {
-        this.FT = tt, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, pt.onBeforeActiveMeshesEvaluationObservable.add((() => {
+    class On {
+      constructor(NN, nN) {
+        this.Qd = NN, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, nN.onBeforeActiveMeshesEvaluationObservable.add((() => {
           this.armed = !0
         }))
       }
-      Mm(tt) {
-        var pt;
-        const ht = this.armed;
-        if (this.armed = !1, this.vis = null, !ht) return !1;
+      cr(NN) {
+        var nN;
+        const eN = this.armed;
+        if (this.armed = !1, this.vis = null, !eN) return !1;
         this.culled = 0;
         const {
-          FT: Lt
-        } = this, Rt = null === (pt = Lt.nC) || void 0 === pt ? void 0 : pt.visibility;
-        if (!Rt || !tt || Lt.Wm.ff) return !1;
-        if (!(Lt.Zm.ekt[0] >= hp.i)) return !1;
-        const At = tt.getProjectionMatrix().m;
-        if (0 !== At[15]) return !1;
-        const bt = Lt.tO,
-          Ut = tt.globalPosition,
-          Gt = this.eye;
-        return Gt[0] = Ut.x + bt[0], Gt[1] = Ut.y + bt[1], Gt[2] = Ut.z + bt[2], !!Rt.eyeClear(Gt[0], Gt[1], Gt[2], tt.minZ, At, Lt.Zm) && (this.vis = Rt, this.passable.clear(), this.count = 0, !0)
+          Qd: tN
+        } = this, ON = null === (nN = tN.lG) || void 0 === nN ? void 0 : nN.visibility;
+        if (!ON || !NN || tN.Ir.Rj) return !1;
+        if (!(tN.ar.bFN[0] >= nn.g)) return !1;
+        const VN = NN.getProjectionMatrix().m;
+        if (0 !== VN[15]) return !1;
+        const uN = tN.KL,
+          KN = NN.globalPosition,
+          HN = this.eye;
+        return HN[0] = KN.x + uN[0], HN[1] = KN.y + uN[1], HN[2] = KN.z + uN[2], !!ON.eyeClear(HN[0], HN[1], HN[2], NN.minZ, VN, tN.ar) && (this.vis = ON, this.passable.clear(), this.count = 0, !0)
       }
-      see(tt, pt) {
-        const ht = this.count++;
-        if (ht === this.cellSlots.length) {
-          const tt = new Int32Array(2 * ht);
-          tt.set(this.cellSlots), this.cellSlots = tt
+      see(NN, nN) {
+        const eN = this.count++;
+        if (eN === this.cellSlots.length) {
+          const NN = new Int32Array(2 * eN);
+          NN.set(this.cellSlots), this.cellSlots = NN
         }
-        this.cellSlots[ht] = pt, this.meshes[ht] = tt
+        this.cellSlots[eN] = nN, this.meshes[eN] = NN
       }
-      seeThrough(tt) {
-        this.passable.add(tt)
+      seeThrough(NN) {
+        this.passable.add(NN)
       }
-      finish(tt, pt) {
+      finish(NN, nN) {
         const {
-          vis: ht,
-          eye: Lt,
-          meshes: Rt,
-          count: At,
-          cellSlots: bt
+          vis: eN,
+          eye: tN,
+          meshes: ON,
+          count: VN,
+          cellSlots: uN
         } = this, {
-          Zm: Ut
-        } = this.FT, [Gt, et] = Ut.ekt, kt = null !== ht && ht.update(Lt[0], Lt[1], Lt[2], Ut.Dm, Gt, et, this.passable);
-        let mt = 0;
-        for (let Tt = 0; Tt < At; Tt++) {
-          const Lt = Rt[Tt];
-          if (kt) {
-            const tt = 3 * bt[Tt];
-            if (tt >= 0 && !ht.isDrawn(pt[tt], pt[tt + 1], pt[tt + 2])) {
-              mt++;
+          ar: KN
+        } = this.Qd, [HN, FN] = KN.bFN, fN = null !== eN && eN.update(tN[0], tN[1], tN[2], KN.sr, HN, FN, this.passable);
+        let rN = 0;
+        for (let dN = 0; dN < VN; dN++) {
+          const tN = ON[dN];
+          if (fN) {
+            const NN = 3 * uN[dN];
+            if (NN >= 0 && !eN.isDrawn(nN[NN], nN[NN + 1], nN[NN + 2])) {
+              rN++;
               continue
             }
           }
-          St.f.prototype.push.call(tt, Lt)
+          zN.e.prototype.push.call(NN, tN)
         }
-        Rt.fill(null, 0, At), this.count = 0, this.vis = null, this.culled = mt
+        ON.fill(null, 0, VN), this.count = 0, this.vis = null, this.culled = rN
       }
     }
-    var bp = ht(41615),
-      Up = ht(41555),
-      Gp = ht(45120),
-      ep = ht(57798),
-      kp = ht(45129),
-      mp = ht(45047);
-    let Tp = 1;
-    const Op = new WeakSet;
+    var Vn = eN(41644),
+      un = eN(41592),
+      Kn = eN(45063),
+      Hn = eN(57866),
+      Fn = eN(45069),
+      fn = eN(44993);
+    let rn = 1;
+    const dn = new WeakSet;
 
-    function rp() {
-      return Tp
+    function Ln() {
+      return rn
     }
 
-    function fp() {
-      Tp = Tp >= 1073741823 ? 1 : Tp + 1
+    function Bn() {
+      rn = rn >= 1073741823 ? 1 : rn + 1
     }
 
-    function Kp(tt) {
-      const pt = tt.metadata;
-      if (!pt || !0 !== pt[tp.u]) return;
-      const ht = pt[tp.A],
-        Lt = null === ht || void 0 === ht ? void 0 : ht._noaStamps;
-      if (!ht || !Lt) return;
-      const Rt = ht.entries.indexOf(tt);
-      Rt >= 0 && (Lt[Rt] = 0)
+    function jn(NN) {
+      const nN = NN.metadata;
+      if (!nN || !0 !== nN[AN.q]) return;
+      const eN = nN[AN.t],
+        tN = null === eN || void 0 === eN ? void 0 : eN._noaStamps;
+      if (!eN || !tN) return;
+      const ON = eN.entries.indexOf(NN);
+      ON >= 0 && (tN[ON] = 0)
     }
 
-    function ip(tt) {
-      const pt = tt.FX;
-      for (let ht = 0; ht < pt.length; ht++) {
-        const tt = pt[ht].Jr();
-        if (tt && !tt.isFrozen) return !1
+    function Tn(NN) {
+      const nN = NN.vy;
+      for (let eN = 0; eN < nN.length; eN++) {
+        const NN = nN[eN].ej();
+        if (NN && !NN.isFrozen) return !1
       }
-      for (let ht = 0; ht < pt.length; ht++) {
-        const tt = pt[ht].Jr();
-        tt && Op.add(tt)
+      for (let eN = 0; eN < nN.length; eN++) {
+        const NN = nN[eN].ej();
+        NN && dn.add(NN)
       }
       return !0
     }
-    let qp = !1;
-    const op = new WeakSet;
+    let hn = !1;
+    const Rn = new WeakSet;
 
-    function Ip(tt, pt) {
-      const ht = tt[pt];
-      if ("function" !== typeof ht) throw new Error(`terrainDrawState: Babylon has no ${pt} to hook`);
-      return ht
+    function Xn(NN, nN) {
+      const eN = NN[nN];
+      if ("function" !== typeof eN) throw new Error(`terrainDrawState: Babylon has no ${nN} to hook`);
+      return eN
     }
 
-    function Qp(tt, pt, ht, Lt, Rt) {
-      const At = ht.Zm.Dm,
-        bt = new Map;
-      let Ut = 0;
-      const Gt = new Ap(ht, tt),
-        et = new bp.e(At, tt.Vr());
-      ! function(tt) {
-        if (op.has(tt) || (op.add(tt), tt.onContextLostObservable.add(fp), tt.Hr.add(fp)), qp) return;
-        qp = !0;
-        const pt = ep.d.prototype,
-          ht = Ip(pt, "_markSubMeshesAsDirty");
-        Object.assign(pt, {
-          _markSubMeshesAsDirty(tt) {
-            ht.call(this, tt), Kp(this)
+    function Yn(NN, nN, eN, tN, ON) {
+      const VN = eN.ar.sr,
+        uN = new Map;
+      let KN = 0;
+      const HN = new On(eN, NN),
+        FN = new Vn.c(VN, NN.zB());
+      ! function(NN) {
+        if (Rn.has(NN) || (Rn.add(NN), NN.onContextLostObservable.add(Bn), NN.WB.add(Bn)), hn) return;
+        hn = !0;
+        const nN = Hn.d.prototype,
+          eN = Xn(nN, "_markSubMeshesAsDirty");
+        Object.assign(nN, {
+          _markSubMeshesAsDirty(NN) {
+            eN.call(this, NN), jn(this)
           }
         });
-        const Lt = Ip(mp.c.prototype, "_syncParentEnabledState");
-        Object.assign(mp.c.prototype, {
+        const tN = Xn(fn.e.prototype, "_syncParentEnabledState");
+        Object.assign(fn.e.prototype, {
           _syncParentEnabledState() {
-            Lt.call(this), Kp(this)
+            tN.call(this), jn(this)
           }
         });
-        const Rt = Ip(kp.d.prototype, "resetDrawCache");
-        kp.d.prototype.resetDrawCache = function(tt, pt) {
-          Rt.call(this, tt, pt), Kp(this.getMesh())
+        const ON = Xn(Fn.d.prototype, "resetDrawCache");
+        Fn.d.prototype.resetDrawCache = function(NN, nN) {
+          ON.call(this, NN, nN), jn(this.getMesh())
         };
-        const At = Gp.b.prototype,
-          bt = Ip(At, "markDirty");
-        At.markDirty = function(tt) {
-          bt.call(this, tt), Op.has(this) && fp()
+        const VN = Kn.c.prototype,
+          uN = Xn(VN, "markDirty");
+        VN.markDirty = function(NN) {
+          uN.call(this, NN), dn.has(this) && Bn()
         };
-        const Ut = Ip(At, "_markAllSubMeshesAsDirty");
-        Object.assign(At, {
-          _markAllSubMeshesAsDirty(tt) {
-            Ut.call(this, tt), Op.has(this) && fp()
+        const KN = Xn(VN, "_markAllSubMeshesAsDirty");
+        Object.assign(VN, {
+          _markAllSubMeshesAsDirty(NN) {
+            KN.call(this, NN), dn.has(this) && Bn()
           }
         })
-      }(tt.Vr());
-      let kt = new Float64Array(384),
-        mt = new Int32Array(64),
-        Tt = new Uint8Array(64),
-        Ot = new Float64Array(64),
-        rt = new Int32Array(192),
-        ft = 0;
-      const Kt = [],
-        it = new Float64Array(24),
-        qt = () => {
-          const tt = Kt.pop();
-          return void 0 !== tt ? (mt[tt] = 0, tt) : (ft === mt.length && (kt = Yp(kt, new Float64Array(2 * kt.length)), mt = Yp(mt, new Int32Array(2 * mt.length)), Tt = Yp(Tt, new Uint8Array(2 * Tt.length)), Ot = Yp(Ot, new Float64Array(2 * Ot.length)), rt = Yp(rt, new Int32Array(2 * rt.length))), ft++)
+      }(NN.zB());
+      let fN = new Float64Array(384),
+        rN = new Int32Array(64),
+        dN = new Uint8Array(64),
+        LN = new Float64Array(64),
+        BN = new Int32Array(192),
+        jN = 0;
+      const TN = [],
+        hN = new Float64Array(24),
+        RN = () => {
+          const NN = TN.pop();
+          return void 0 !== NN ? (rN[NN] = 0, NN) : (jN === rN.length && (fN = gn(fN, new Float64Array(2 * fN.length)), rN = gn(rN, new Int32Array(2 * rN.length)), dN = gn(dN, new Uint8Array(2 * dN.length)), LN = gn(LN, new Float64Array(2 * LN.length)), BN = gn(BN, new Int32Array(2 * BN.length))), jN++)
         },
-        ot = tt => {
-          const pt = 6 * tt._noaSlot,
-            ht = tt.Kkt[0],
-            Lt = tt.Kkt[1];
-          kt[pt] = ht.x, kt[pt + 1] = ht.y, kt[pt + 2] = ht.z, kt[pt + 3] = Lt.x, kt[pt + 4] = Lt.y, kt[pt + 5] = Lt.z
+        XN = NN => {
+          const nN = 6 * NN._noaSlot,
+            eN = NN.MFN[0],
+            tN = NN.MFN[1];
+          fN[nN] = eN.x, fN[nN + 1] = eN.y, fN[nN + 2] = eN.z, fN[nN + 3] = tN.x, fN[nN + 4] = tN.y, fN[nN + 5] = tN.z
         },
-        It = (tt, pt, ht) => {
-          if (!ht) return Gt.see(tt, -1), !1;
-          const Lt = Rp(tt);
-          return Lt && Gt.seeThrough(Ot[pt]), Gt.see(tt, pt), !Lt
+        YN = (NN, nN, eN) => {
+          if (!eN) return HN.see(NN, -1), !1;
+          const tN = tn(NN);
+          return tN && HN.seeThrough(LN[nN]), HN.see(NN, nN), !tN
         };
-      let Qt = -1;
-      return tt.getActiveMeshCandidates = () => {
-        const ht = tt.frustumPlanes,
-          Lt = pt._selectionContent;
-        Lt.reset(), (ht => {
-          const Lt = tt.frustumPlanes;
-          Ut = Ut + 1 | 0 || 1;
-          const Rt = pt.blocks,
-            At = Gt.Mm(tt.activeCamera),
-            bt = At && !0;
-          if (bt) {
-            const pt = tt.Vr().currentRenderPassId;
-            pt !== Qt && (Qt = pt, fp())
+      let gN = -1;
+      return NN.getActiveMeshCandidates = () => {
+        const eN = NN.frustumPlanes,
+          tN = nN._selectionContent;
+        tN.reset(), (eN => {
+          const tN = NN.frustumPlanes;
+          KN = KN + 1 | 0 || 1;
+          const ON = nN.blocks,
+            VN = HN.cr(NN.activeCamera),
+            uN = VN && !0;
+          if (uN) {
+            const nN = NN.zB().currentRenderPassId;
+            nN !== gN && (gN = nN, Bn())
           }
-          const et = rp(),
-            Ot = bt && !1;
-          Rt.length > 0 && function(tt, pt) {
-            for (let ht = 0; ht < 6; ht++) {
-              const Lt = tt[ht],
-                Rt = Lt.normal;
-              pt[4 * ht] = Rt.x, pt[4 * ht + 1] = Rt.y, pt[4 * ht + 2] = Rt.z, pt[4 * ht + 3] = Lt.d
+          const FN = Ln(),
+            LN = uN && !1;
+          ON.length > 0 && function(NN, nN) {
+            for (let eN = 0; eN < 6; eN++) {
+              const tN = NN[eN],
+                ON = tN.normal;
+              nN[4 * eN] = ON.x, nN[4 * eN + 1] = ON.y, nN[4 * eN + 2] = ON.z, nN[4 * eN + 3] = tN.d
             }
-          }(Lt, it);
-          const ft = kt,
-            Kt = mt,
-            qt = Tt;
-          for (let tt = 0; tt < Rt.length; tt++) {
-            const pt = Rt[tt];
-            if (!pp.e.IsInFrustum(pt.Kkt, Lt)) continue;
-            const kt = pt.entries;
+          }(tN, hN);
+          const jN = fN,
+            TN = rN,
+            RN = dN;
+          for (let NN = 0; NN < ON.length; NN++) {
+            const nN = ON[NN];
+            if (!Nn.c.IsInFrustum(nN.MFN, tN)) continue;
+            const fN = nN.entries;
             {
-              const tt = pt._noaSlots,
-                Lt = pt._noaStamps,
-                Rt = pt._noaTerrain;
-              for (let pt = 0; pt < kt.length; pt++) {
-                const mt = tt[pt];
-                if (Kt[mt] !== Ut && (Kt[mt] = Ut, qt[mt] = Bp(ft, 6 * mt, it) ? 1 : 0), 0 === qt[mt]) continue;
-                const Tt = kt[pt];
-                if (bt && Lt[pt] === et) Ot && 1 === Rt[pt] && Rp(Tt) && 0, Gt.see(Tt, 1 === Rt[pt] ? mt : -1);
-                else if (bt) {
-                  Lt[pt] = et;
-                  const tt = !0 === Tt.metadata[Up.j];
-                  Rt[pt] = tt ? 1 : 0;
-                  const ht = It(Tt, mt, tt);
-                  !tt || ht && ip(Tt) || (Lt[pt] = 0)
-                } else At ? It(Tt, mt, !0 === Tt.metadata[Up.j]) : St.f.prototype.push.call(ht, Tt)
+              const NN = nN._noaSlots,
+                tN = nN._noaStamps,
+                ON = nN._noaTerrain;
+              for (let nN = 0; nN < fN.length; nN++) {
+                const rN = NN[nN];
+                if (TN[rN] !== KN && (TN[rN] = KN, RN[rN] = Jn(jN, 6 * rN, hN) ? 1 : 0), 0 === RN[rN]) continue;
+                const dN = fN[nN];
+                if (uN && tN[nN] === FN) LN && 1 === ON[nN] && tn(dN) && 0, HN.see(dN, 1 === ON[nN] ? rN : -1);
+                else if (uN) {
+                  tN[nN] = FN;
+                  const NN = !0 === dN.metadata[un.k];
+                  ON[nN] = NN ? 1 : 0;
+                  const eN = YN(dN, rN, NN);
+                  !NN || eN && Tn(dN) || (tN[nN] = 0)
+                } else VN ? YN(dN, rN, !0 === dN.metadata[un.k]) : zN.e.prototype.push.call(eN, dN)
               }
               continue
             }
           }
-          At && Gt.finish(ht, rt)
-        })(Lt), et.apply(Lt, tt.activeCamera);
-        const At = pt.fkt;
-        for (let tt = 0; tt < At.length; tt++) {
-          const pt = At[tt];
-          pt.isEnabled() && St.f.prototype.push.call(Lt, pt)
+          VN && HN.finish(eN, BN)
+        })(tN), FN.apply(tN, NN.activeCamera);
+        const VN = nN.CFN;
+        for (let NN = 0; NN < VN.length; NN++) {
+          const nN = VN[NN];
+          nN.isEnabled() && zN.e.prototype.push.call(tN, nN)
         }
-        return Rt(Lt, ht), Lt
+        return ON(tN, eN), tN
       }, {
-        ikt: () => Gt.culled,
-        LUt: (tt, pt) => {
-          const Rt = Math.floor(pt[0] / At),
-            Ut = Math.floor(pt[1] / At),
-            Gt = Math.floor(pt[2] / At),
-            et = `${Rt}|${Ut}|${Gt}`;
-          let kt = bt.get(et);
-          if (!kt) {
-            const tt = [0, 0, 0];
-            ht.ZRt([Rt * At - 1, Ut * At - 1, Gt * At - 1], null, tt), kt = Object.assign(Lt(tt, At + 2), {
-              qkt: et,
-              okt: 0,
+        DFN: () => HN.culled,
+        auN: (NN, nN) => {
+          const ON = Math.floor(nN[0] / VN),
+            KN = Math.floor(nN[1] / VN),
+            HN = Math.floor(nN[2] / VN),
+            FN = `${ON}|${KN}|${HN}`;
+          let fN = uN.get(FN);
+          if (!fN) {
+            const NN = [0, 0, 0];
+            eN.vON([ON * VN - 1, KN * VN - 1, HN * VN - 1], null, NN), fN = Object.assign(tN(NN, VN + 2), {
+              pFN: FN,
+              vFN: 0,
               _selectionId: 0,
               _inFrustum: !1,
-              _noaSlot: qt()
-            }), ot(kt), Ot[kt._noaSlot] = (0, Jt.g)(Rt, Ut, Gt), rt[3 * kt._noaSlot] = Rt, rt[3 * kt._noaSlot + 1] = Ut, rt[3 * kt._noaSlot + 2] = Gt, bt.set(et, kt)
+              _noaSlot: RN()
+            }), XN(fN), LN[fN._noaSlot] = (0, qN.f)(ON, KN, HN), BN[3 * fN._noaSlot] = ON, BN[3 * fN._noaSlot + 1] = KN, BN[3 * fN._noaSlot + 2] = HN, uN.set(FN, fN)
           }
-          kt.okt++, tt.metadata[tp.D] = kt
+          fN.vFN++, NN.metadata[AN.u] = fN
         },
-        xJ: tt => {
-          const pt = tt.metadata[tp.D];
-          pt && (pt.okt--, pt.okt <= 0 && (bt.delete(pt.qkt), Kt.push(pt._noaSlot)), tt.metadata[tp.D] = null)
+        Qq: NN => {
+          const nN = NN.metadata[AN.u];
+          nN && (nN.vFN--, nN.vFN <= 0 && (uN.delete(nN.pFN), TN.push(nN._noaSlot)), NN.metadata[AN.u] = null)
         },
-        rkt: (tt, pt) => {
-          const ht = tt,
-            Lt = pt.metadata[tp.D];
-          (ht._noaSlots ??= []).push(Lt._noaSlot), (ht._noaStamps ??= []).push(0), (ht._noaTerrain ??= []).push(0), ht.entries.push(pt)
+        yFN: (NN, nN) => {
+          const eN = NN,
+            tN = nN.metadata[AN.u];
+          (eN._noaSlots ??= []).push(tN._noaSlot), (eN._noaStamps ??= []).push(0), (eN._noaTerrain ??= []).push(0), eN.entries.push(nN)
         },
-        removeEntry: (tt, pt) => {
-          const ht = tt,
-            Lt = ht.entries,
-            Rt = Lt.indexOf(pt);
-          if (Rt < 0) return;
-          const At = ht._noaSlots,
-            bt = ht._noaStamps,
-            Ut = ht._noaTerrain,
-            Gt = Lt.length - 1;
-          Lt[Rt] = Lt[Gt], At[Rt] = At[Gt], bt[Rt] = bt[Gt], Ut[Rt] = Ut[Gt], Lt.pop(), At.pop(), bt.pop(), Ut.pop()
+        removeEntry: (NN, nN) => {
+          const eN = NN,
+            tN = eN.entries,
+            ON = tN.indexOf(nN);
+          if (ON < 0) return;
+          const VN = eN._noaSlots,
+            uN = eN._noaStamps,
+            KN = eN._noaTerrain,
+            HN = tN.length - 1;
+          tN[ON] = tN[HN], VN[ON] = VN[HN], uN[ON] = uN[HN], KN[ON] = KN[HN], tN.pop(), VN.pop(), uN.pop(), KN.pop()
         },
-        DLt: tt => {
-          for (const pt of bt.values()) {
-            pt.Ukt.Ikt(tt), pt.bkt.Ikt(tt);
-            for (const ht of pt.Kkt) ht.Ikt(tt);
-            ot(pt)
+        htN: NN => {
+          for (const nN of uN.values()) {
+            nN.ZFN.IFN(NN), nN.wFN.IFN(NN);
+            for (const eN of nN.MFN) eN.IFN(NN);
+            XN(nN)
           }
         }
       }
     }
 
-    function Yp(tt, pt) {
-      return pt.set(tt), pt
+    function gn(NN, nN) {
+      return nN.set(NN), nN
     }
 
-    function Bp(tt, pt, ht) {
-      const Lt = tt[pt],
-        Rt = tt[pt + 1],
-        At = tt[pt + 2],
-        bt = tt[pt + 3],
-        Ut = tt[pt + 4],
-        Gt = tt[pt + 5];
-      for (let et = 0; et < 24; et += 4) {
-        const tt = ht[et],
-          pt = ht[et + 1],
-          kt = ht[et + 2];
-        if (!(tt * (tt >= 0 ? bt : Lt) + pt * (pt >= 0 ? Ut : Rt) + kt * (kt >= 0 ? Gt : At) + ht[et + 3] >= 0)) return !1
+    function Jn(NN, nN, eN) {
+      const tN = NN[nN],
+        ON = NN[nN + 1],
+        VN = NN[nN + 2],
+        uN = NN[nN + 3],
+        KN = NN[nN + 4],
+        HN = NN[nN + 5];
+      for (let FN = 0; FN < 24; FN += 4) {
+        const NN = eN[FN],
+          nN = eN[FN + 1],
+          fN = eN[FN + 2];
+        if (!(NN * (NN >= 0 ? uN : tN) + nN * (nN >= 0 ? KN : ON) + fN * (fN >= 0 ? HN : VN) + eN[FN + 3] >= 0)) return !1
       }
       return !0
     }
-    var Dp = ht(41964);
-    class Mp {
-      constructor(tt, pt) {
-        var ht = tt.bK;
-        ht.sbt(new Et.c(ht));
-        var Lt = new ct.e(Gt);
-        ht.Ykt = Lt, Lt.blocks = [];
-        var Rt, At = {},
-          Ut = [];
-        this.textPlanes = Ut, this.ikt = () => Rt.ikt(), this.DLt = tt => {
-          kt(Lt, tt), Rt.DLt(tt)
-        }, this.LUt = (pt, ht, bt) => {
-          if (!pt.metadata) throw new Error("Mesh should have mesh.metadata property");
-          if (!pt.metadata[tp.A] && !pt.metadata[tp.r]) {
-            if (!ht) {
-              var Gt = Lt.fkt;
-              if (pt.metadata[tp.H] && !pt.parent) {
-                Gt = Ut;
-                var kt = pt.I6().Dkt;
-                pt.metadata[tp.I] = kt.center.length() + kt.radius, pt.zr = !0
+    var wn = eN(41972);
+    class Zn {
+      constructor(NN, nN) {
+        var eN = NN.VT;
+        eN.YuN(new WN.b(eN));
+        var tN = new EN.c(HN);
+        eN.UFN = tN, tN.blocks = [];
+        var ON, VN = {},
+          KN = [];
+        this.textPlanes = KN, this.DFN = () => ON.DFN(), this.htN = NN => {
+          fN(tN, NN), ON.htN(NN)
+        }, this.auN = (nN, eN, uN) => {
+          if (!nN.metadata) throw new Error("Mesh should have mesh.metadata property");
+          if (!nN.metadata[AN.t] && !nN.metadata[AN.p]) {
+            if (!eN) {
+              var HN = tN.CFN;
+              if (nN.metadata[AN.A] && !nN.parent) {
+                HN = KN;
+                var fN = nN.L_().xFN;
+                nN.metadata[AN.B] = fN.center.length() + fN.radius, nN.qB = !0
               }
-              return Gt.push(pt), pt.metadata[tp.m] = Gt, void(pt.metadata[tp.r] = !0)
+              return HN.push(nN), nN.metadata[AN.i] = HN, void(nN.metadata[AN.p] = !0)
             }
-            var Tt = Math.floor(bt[0] / et),
-              Ot = Math.floor(bt[1] / et),
-              rt = Math.floor(bt[2] / et),
-              ft = Tt + "|" + Ot + "|" + rt,
-              Kt = At[ft];
-            if (!Kt) {
-              var it = [Tt * et, Ot * et, rt * et],
-                qt = [0, 0, 0];
-              tt.FT.ZRt(it, null, qt), Kt = mt(qt, et), Lt.blocks.push(Kt), At[ft] = Kt, Kt.qkt = ft
+            var dN = Math.floor(uN[0] / FN),
+              LN = Math.floor(uN[1] / FN),
+              BN = Math.floor(uN[2] / FN),
+              jN = dN + "|" + LN + "|" + BN,
+              TN = VN[jN];
+            if (!TN) {
+              var hN = [dN * FN, LN * FN, BN * FN],
+                RN = [0, 0, 0];
+              NN.Qd.vON(hN, null, RN), TN = rN(RN, FN), tN.blocks.push(TN), VN[jN] = TN, TN.pFN = jN
             }
-            Rt.LUt(pt, bt), Rt.rkt(Kt, pt), Kt.okt = (Kt.okt || 0) + 1, pt.metadata[tp.A] = Kt, pt.metadata[tp.u] = !0, pt.zr = !0
+            ON.auN(nN, uN), ON.yFN(TN, nN), TN.vFN = (TN.vFN || 0) + 1, nN.metadata[AN.t] = TN, nN.metadata[AN.q] = !0, nN.qB = !0
           }
-        }, this.xJ = tt => {
-          if (tt.metadata) {
-            tt.metadata[tp.r] && ((0, Jt.m)(tt.metadata[tp.m], tt), tt.metadata[tp.r] = !1), tt.metadata[tp.m] === Ut && (tt.zr = !1), tt.metadata[tp.m] = void 0, tt.metadata[tp.I] = void 0;
-            var pt = tt.metadata[tp.A];
-            pt && pt.entries && (tt.metadata[tp.u] && Rt.removeEntry(pt, tt), pt.okt--, pt.okt <= 0 && (delete At[pt.qkt], (0, Jt.m)(Lt.blocks, pt))), Rt.xJ(tt), tt.metadata[tp.A] = null, tt.metadata[tp.u] = !1
+        }, this.Qq = NN => {
+          if (NN.metadata) {
+            NN.metadata[AN.p] && ((0, qN.k)(NN.metadata[AN.i], NN), NN.metadata[AN.p] = !1), NN.metadata[AN.i] === KN && (NN.qB = !1), NN.metadata[AN.i] = void 0, NN.metadata[AN.B] = void 0;
+            var nN = NN.metadata[AN.t];
+            nN && nN.entries && (NN.metadata[AN.q] && ON.removeEntry(nN, NN), nN.vFN--, nN.vFN <= 0 && (delete VN[nN.pFN], (0, qN.k)(tN.blocks, nN))), ON.Qq(NN), NN.metadata[AN.t] = null, NN.metadata[AN.q] = !1
           }
-        }, this.ALt = function(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (tt.metadata[tp.A]) {
-            if (tt.metadata[tp.u] === pt) return;
-            var ht = tt.metadata[tp.A];
-            ht && ht.entries && (pt ? Rt.rkt(ht, tt) : Rt.removeEntry(ht, tt)), tt.metadata[tp.u] = pt
+        }, this.qeN = function(NN) {
+          let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (NN.metadata[AN.t]) {
+            if (NN.metadata[AN.q] === nN) return;
+            var eN = NN.metadata[AN.t];
+            eN && eN.entries && (nN ? ON.yFN(eN, NN) : ON.removeEntry(eN, NN)), NN.metadata[AN.q] = nN
           } else {
-            if (tt.metadata[tp.r] === pt) return;
-            var At = tt.metadata[tp.m] || Lt.fkt;
-            pt ? At.push(tt) : (0, Jt.m)(At, tt), tt.metadata[tp.r] = pt
+            if (NN.metadata[AN.p] === nN) return;
+            var VN = NN.metadata[AN.i] || tN.CFN;
+            nN ? VN.push(NN) : (0, qN.k)(VN, NN), NN.metadata[AN.p] = nN
           }
         };
-        var Gt = () => {},
-          et = pt * tt.FT.Zm.Dm,
-          kt = (tt, pt) => {
-            tt.blocks.forEach((tt => {
-              tt.Ukt.Ikt(pt), tt.bkt.Ikt(pt), tt.Kkt.forEach((tt => tt.Ikt(pt))), tt.blocks && kt(tt, pt)
+        var HN = () => {},
+          FN = nN * NN.Qd.ar.sr,
+          fN = (NN, nN) => {
+            NN.blocks.forEach((NN => {
+              NN.ZFN.IFN(nN), NN.wFN.IFN(nN), NN.MFN.forEach((NN => NN.IFN(nN))), NN.blocks && fN(NN, nN)
             }))
           },
-          mt = (tt, pt) => {
-            var ht = new bt.ar(tt[0], tt[1], tt[2]),
-              Lt = new bt.ar(tt[0] + pt, tt[1] + pt, tt[2] + pt);
-            return new zt.c(ht, Lt, void 0, void 0, void 0, Gt)
+          rN = (NN, nN) => {
+            var eN = new uN.AB(NN[0], NN[1], NN[2]),
+              tN = new uN.AB(NN[0] + nN, NN[1] + nN, NN[2] + nN);
+            return new mN.c(eN, tN, void 0, void 0, void 0, HN)
           };
-        Rt = Qp(ht, Lt, tt.FT, mt, ((tt, pt) => {
-          for (var ht = 0; ht < Ut.length; ht++) {
-            var Lt = Ut[ht];
-            Lt.isEnabled(!1) && ((0, Dp.e)(Lt, pt) && St.f.prototype.push.call(tt, Lt))
+        ON = Yn(eN, tN, NN.Qd, rN, ((NN, nN) => {
+          for (var eN = 0; eN < KN.length; eN++) {
+            var tN = KN[eN];
+            tN.isEnabled(!1) && ((0, wn.b)(tN, nN) && zN.e.prototype.push.call(NN, tN))
           }
         }))
       }
     }
 
-    function Cp(tt) {
+    function bn(NN) {
       const {
-        holderPosition: pt,
-        holderRotation: ht,
-        Zpt: Lt,
-        fov: Rt,
-        near: At,
-        far: bt
-      } = tt.model.vpt, Ut = tt.Wkt;
-      Ut.position.MLt(pt[0], pt[1], pt[2]), Ut.rotation.MLt(ht[0], ht[1], ht[2]);
-      const Gt = tt.camera;
-      Gt.position.MLt(Lt[0], Lt[1], Lt[2]), Gt.fov = Rt, Gt.minZ = At, Gt.maxZ = bt
+        holderPosition: nN,
+        holderRotation: eN,
+        MnN: tN,
+        fov: ON,
+        near: VN,
+        far: uN
+      } = NN.model.CnN, KN = NN.qFN;
+      KN.position.RtN(nN[0], nN[1], nN[2]), KN.rotation.RtN(eN[0], eN[1], eN[2]);
+      const HN = NN.camera;
+      HN.position.RtN(tN[0], tN[1], tN[2]), HN.fov = ON, HN.minZ = VN, HN.maxZ = uN
     }
 
-    function jp(tt) {
-      const pt = tt.Vr(),
-        ht = pt,
-        Lt = ht._gl;
-      if (!Lt || ht.Mf < 2 || pt.RUt || Lt.getParameter(Lt.DEPTH_BITS) < 24) return !1;
-      const Rt = tt._renderingManager,
-        At = Rt.getRenderingGroup(-1),
-        bt = Rt.getRenderingGroup(0),
-        Ut = Nt.e.prototype.render;
-      return At.render = function(tt, pt, ht, Lt, Rt, At, Gt, et, kt) {
-        (tt || bt._empty) && Ut.call(this, tt, pt, ht, Lt, Rt, At, Gt, et, kt)
-      }, bt.render = function(tt, ht, Rt, bt) {
-        let Gt = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          et = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          mt = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          Tt = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          Ot = arguments.length > 8 ? arguments[8] : void 0;
-        tt ? Ut.call(this, tt, ht, Rt, bt, Gt, et, mt, Tt, Ot) : (pt.setAlphaMode(kt.d.ALPHA_DISABLE), Ut.call(this, null, !1, !1, bt, Gt, et, mt, !1), At._empty || (Lt.depthRange(1, 1), Ut.call(At, null, ht, Rt, bt, Gt, et, mt, Tt, Ot), Lt.depthRange(0, 1)), Ut.call(this, null, ht, Rt, bt, !1, !1, !1, Tt, Ot))
+    function Gn(NN) {
+      const nN = NN.zB(),
+        eN = nN,
+        tN = eN._gl;
+      if (!tN || eN.Zj < 2 || nN.PuN || tN.getParameter(tN.DEPTH_BITS) < 24) return !1;
+      const ON = NN._renderingManager,
+        VN = ON.getRenderingGroup(-1),
+        uN = ON.getRenderingGroup(0),
+        KN = QN.d.prototype.render;
+      return VN.render = function(NN, nN, eN, tN, ON, VN, HN, FN, fN) {
+        (NN || uN._empty) && KN.call(this, NN, nN, eN, tN, ON, VN, HN, FN, fN)
+      }, uN.render = function(NN, eN, ON, uN) {
+        let HN = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          FN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          rN = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          dN = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          LN = arguments.length > 8 ? arguments[8] : void 0;
+        NN ? KN.call(this, NN, eN, ON, uN, HN, FN, rN, dN, LN) : (nN.setAlphaMode(fN.b.ALPHA_DISABLE), KN.call(this, null, !1, !1, uN, HN, FN, rN, !1), VN._empty || (tN.depthRange(1, 1), KN.call(VN, null, eN, ON, uN, HN, FN, rN, dN, LN), tN.depthRange(0, 1)), KN.call(this, null, eN, ON, uN, !1, !1, !1, dN, LN))
       }, !0
     }
 
-    function lp(tt, pt) {
-      return [pt, Vt.g].map(((pt, ht) => {
-        const Lt = new Rt.c("light", bt.ar.FromArray(pt), tt);
-        return Lt.diffuse = At.Color3.FromArray([1, 1, 1]), Lt.specular = At.Color3.FromArray([1, 1, 1]), Lt.intensity = Vt.e[ht], Lt
+    function sn(NN, nN) {
+      return [nN, PN.e].map(((nN, eN) => {
+        const tN = new ON.b("light", uN.AB.FromArray(nN), NN);
+        return tN.diffuse = VN.Color3.FromArray([1, 1, 1]), tN.specular = VN.Color3.FromArray([1, 1, 1]), tN.intensity = PN.b[eN], tN
       }))
     }
-    class Xp extends Gt.e {
+    class cn extends HN.b {
       constructor() {
         super(...arguments), this.heldTexture = null
       }
       get texture() {
         return this.heldTexture
       }
-      set texture(tt) {
-        var pt;
-        this.heldTexture = tt, this.particleTexture = null !== (pt = null === tt || void 0 === tt ? void 0 : tt.mirror) && void 0 !== pt ? pt : null
+      set texture(NN) {
+        var nN;
+        this.heldTexture = NN, this.particleTexture = null !== (nN = null === NN || void 0 === NN ? void 0 : NN.mirror) && void 0 !== nN ? nN : null
       }
       isEmitting() {
         return this.isStarted() && !this._stopped
       }
       dispose() {
-        let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        tt && (this.particleTexture = null, (0, et.y)(this.heldTexture), this.heldTexture = null), super.dispose(tt, pt, ht)
+        let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        NN && (this.particleTexture = null, (0, FN.y)(this.heldTexture), this.heldTexture = null), super.dispose(NN, nN, eN)
       }
     }
 
-    function sp(tt, pt, ht, Lt) {
-      return pt && !pt.failed ? pt.Z2(ht, Lt) : new Xp(ht, Lt, tt)
+    function yn(NN, nN, eN, tN) {
+      return nN && !nN.failed ? nN.e_(eN, tN) : new cn(eN, tN, NN)
     }
-    const dp = new WeakMap;
+    const Cn = new WeakMap;
 
-    function Wp(tt, pt, ht) {
-      var Lt;
-      let Rt = null !== (Lt = dp.get(tt)) && void 0 !== Lt ? Lt : null;
-      return !Rt && tt.Vr().Mf >= 2 && (Rt = new ut(tt, (pt => {
-        console.error(`Particle programs failed in scene ${tt.uid}: ${pt}`)
-      })), dp.set(tt, Rt)), sp(tt, Rt, pt, ht)
+    function Mn(NN, nN, eN) {
+      var tN;
+      let ON = null !== (tN = Cn.get(NN)) && void 0 !== tN ? tN : null;
+      return !ON && NN.zB().Zj >= 2 && (ON = new MN(NN, (nN => {
+        console.error(`Particle programs failed in scene ${NN.uid}: ${nN}`)
+      })), Cn.set(NN, ON)), yn(NN, ON, nN, eN)
     }
-    const Pp = Lt.c.Zero();
-    const gp = {
-      pbt: function(tt, pt) {
-        return new gt(tt, pt.JV, {
-          preserveDrawingBuffer: pt.preserveDrawingBuffer,
+    const Dn = tN.c.Zero();
+    const pn = {
+      EVN: function(NN, nN) {
+        return new pN(NN, nN.Rm, {
+          preserveDrawingBuffer: nN.preserveDrawingBuffer,
           powerPreference: "high-performance",
           alpha: !1,
           stencil: !1
         })
       },
-      gkt: function(tt, pt) {
-        ! function(tt, pt, ht) {
-          const Lt = new xt.c(tt.engine);
-          tt.bK = Lt, Lt.detachControl(), Lt.autoClear = !1, wt.b.MIN_RENDERINGGROUPS = -1;
-          for (let At = wt.b.MIN_RENDERINGGROUPS; At <= 1; At++) Lt.setRenderingOrder(At, Nt.e.PainterSortCompare, Nt.e.PainterSortCompare, Nt.e.PainterSortCompare);
-          Lt.setRenderingAutoClearDepthStencil(0, !1), yt.b.Enabled = !1, tt.lkt = new Mp(tt, Math.round(pt.skt)), tt.Wkt = new Zt.e("camHolder", Lt), tt.camera = new vt.b("camera", new bt.ar(0, 0, 0), Lt), tt.camera.parent = tt.Wkt, Cp(tt), (0, Vt.h)(tt, ((tt, pt, ht) => (0, Ht.e)(pt, ht, tt.bK))), Lt.clearColor = At.d.FromArray(pt.clearColor), Lt.ambientColor = At.Color3.FromArray(pt.ambientColor);
-          const Rt = ht(Lt, pt.Pkt);
-          Lt.onNewLightAddedObservable.add((tt => {
-            Rt.some((pt => pt === tt)) || console.error(`Light "${tt.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
-          })), Lt.skipPointerMovePicking = !0
-        }(tt, pt, lp), jp(tt.bK)
+      efN: function(NN, nN) {
+        ! function(NN, nN, eN) {
+          const tN = new xN.e(NN.engine);
+          NN.VT = tN, tN.detachControl(), tN.autoClear = !1, lN.e.MIN_RENDERINGGROUPS = -1;
+          for (let VN = lN.e.MIN_RENDERINGGROUPS; VN <= 1; VN++) tN.setRenderingOrder(VN, QN.d.PainterSortCompare, QN.d.PainterSortCompare, QN.d.PainterSortCompare);
+          tN.setRenderingAutoClearDepthStencil(0, !1), UN.e.Enabled = !1, NN.mFN = new Zn(NN, Math.round(nN.WFN)), NN.qFN = new kN.c("camHolder", tN), NN.camera = new SN.e("camera", new uN.AB(0, 0, 0), tN), NN.camera.parent = NN.qFN, bn(NN), (0, PN.f)(NN, ((NN, nN, eN) => (0, aN.g)(nN, eN, NN.VT))), tN.clearColor = VN.c.FromArray(nN.clearColor), tN.ambientColor = VN.Color3.FromArray(nN.ambientColor);
+          const ON = eN(tN, nN.nfN);
+          tN.onNewLightAddedObservable.add((NN => {
+            ON.some((nN => nN === NN)) || console.error(`Light "${NN.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
+          })), tN.skipPointerMovePicking = !0
+        }(NN, nN, sn), Gn(NN.VT)
       },
-      dkt: Cp,
-      setBabylonFog: function(tt, pt, ht, Lt) {
-        const Rt = tt.bK;
-        Rt.fogMode = 3, Rt.fogStart = pt, Rt.fogEnd = ht, Rt.fogColor.set(Lt[0], Lt[1], Lt[2])
+      zFN: bn,
+      setBabylonFog: function(NN, nN, eN, tN) {
+        const ON = NN.VT;
+        ON.fogMode = 3, ON.fogStart = nN, ON.fogEnd = eN, ON.fogColor.set(tN[0], tN[1], tN[2])
       },
-      nkt: function(tt, pt, ht) {
-        return tt.engine.Mf >= 2 && !tt.vkt && (tt.vkt = new ut(tt.bK, tt.Zkt)), sp(tt.bK, tt.vkt, pt, ht)
+      OfN: function(NN, nN, eN) {
+        return NN.engine.Zj >= 2 && !NN.VfN && (NN.VfN = new MN(NN.VT, NN.ufN)), yn(NN.VT, NN.VfN, nN, eN)
       },
-      wkt: function(tt, pt) {
-        tt.bK.eW.forEach((ht => {
-          if (ht instanceof dt) return void ht.DLt(pt, tt.FT.tO);
-          const Lt = ht;
-          if (Lt.emitter.getConnectedParticleSystems)
-            for (const tt of Lt._particles) tt.position.set(tt.position.x - pt[0], tt.position.y - pt[1], tt.position.z - pt[2]);
+      HfN: function(NN, nN) {
+        NN.VT.Sy.forEach((eN => {
+          if (eN instanceof yN) return void eN.htN(nN, NN.Qd.KL);
+          const tN = eN;
+          if (tN.emitter.getConnectedParticleSystems)
+            for (const NN of tN._particles) NN.position.set(NN.position.x - nN[0], NN.position.y - nN[1], NN.position.z - nN[2]);
           else {
-            if (!Lt.worldOffset) throw new Error("Particle system has no world offset");
-            Lt.worldOffset.x = -tt.FT.tO[0], Lt.worldOffset.y = -tt.FT.tO[1], Lt.worldOffset.z = -tt.FT.tO[2]
+            if (!tN.worldOffset) throw new Error("Particle system has no world offset");
+            tN.worldOffset.x = -NN.Qd.KL[0], tN.worldOffset.y = -NN.Qd.KL[1], tN.worldOffset.z = -NN.Qd.KL[2]
           }
         }))
       },
-      linesFromArrays: function(tt, pt, ht) {
-        const Lt = new Ut.d(pt, tt.bK, null, void 0, void 0, !1);
-        return (0, Ht.c)(pt, ht, tt.bK, Lt), Lt
+      linesFromArrays: function(NN, nN, eN) {
+        const tN = new KN.e(nN, NN.VT, null, void 0, void 0, !1);
+        return (0, aN.e)(nN, eN, NN.VT, tN), tN
       },
-      UK: Kp,
-      Nkt: function(tt, pt) {
-        return Pp.origin.Jw(pt.origin), Pp.direction.Jw(pt.direction), Pp.length = pt.length, Pp.epsilon = pt.epsilon, Pp.Nkt(tt, !1, void 0, !1, void 0, !0).pickedPoint
+      uT: jn,
+      KfN: function(NN, nN) {
+        return Dn.origin.bS(nN.origin), Dn.direction.bS(nN.direction), Dn.length = nN.length, Dn.epsilon = nN.epsilon, Dn.KfN(NN, !1, void 0, !1, void 0, !0).pickedPoint
       }
     }
   },
-  45927: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Nt,
-      d: () => ot,
-      f: () => Et
+  45842: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => QN,
+      h: () => XN,
+      l: () => WN
     });
-    var Lt = ht(45088),
-      Rt = ht(45931),
-      At = ht(45983),
-      bt = ht(45939),
-      Ut = ht(42021),
-      Gt = ht(42024),
-      et = ht(42029),
-      kt = ht(42033),
-      mt = ht(41430),
-      Tt = ht(41384),
-      Ot = ht(41388),
-      rt = ht(45947),
-      ft = ht(41356),
-      Kt = ht(41376),
-      it = ht(41342);
+    var tN = eN(45038),
+      ON = eN(45848),
+      VN = eN(45894),
+      uN = eN(45852),
+      KN = eN(42032),
+      HN = eN(42034),
+      FN = eN(42037),
+      fN = eN(42045),
+      rN = eN(41488),
+      dN = eN(41431),
+      LN = eN(41437),
+      BN = eN(45861),
+      jN = eN(41397),
+      TN = eN(41416),
+      hN = eN(41385);
 
-    function qt(tt, pt) {
-      return Object.assign((function(tt, ht, Lt, Rt) {
-        return pt(this.featureState, tt, ht, Lt, Rt)
+    function RN(NN, nN) {
+      return Object.assign((function(NN, eN, tN, ON) {
+        return nN(this.featureState, NN, eN, tN, ON)
       }), {
-        fm: tt
+        Xr: NN
       })
     }
 
-    function ot(tt) {
-      const pt = class extends rt.e {
-          constructor(pt, ht) {
-            const Lt = (0, Kt.$)(pt),
-              Rt = Lt && (0, Kt.r)(Lt, tt.name);
-            for (var At = arguments.length, bt = new Array(At > 2 ? At - 2 : 0), Ut = 2; Ut < At; Ut++) bt[Ut - 2] = arguments[Ut];
-            super(pt, tt.name, tt.priority, Rt ? Rt.defines : tt.defines(...bt), !1), this.featureState = void 0, this.featureState = ht, this._pluginManager._addPlugin(this), this._enable(!0), (0, Kt.v)(this._material, tt, this.featureState, this._pluginDefineNames)
+    function XN(NN) {
+      const nN = class extends BN.e {
+          constructor(nN, eN) {
+            const tN = (0, TN.lb)(nN),
+              ON = tN && (0, TN.u)(tN, NN.name);
+            for (var VN = arguments.length, uN = new Array(VN > 2 ? VN - 2 : 0), KN = 2; KN < VN; KN++) uN[KN - 2] = arguments[KN];
+            super(nN, NN.name, NN.priority, ON ? ON.defines : NN.defines(...uN), !1), this.featureState = void 0, this.featureState = eN, this._pluginManager._addPlugin(this), this._enable(!0), (0, TN.y)(this._material, NN, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return tt.className
+            return NN.className
           }
-          isCompatible(tt) {
-            return tt === it.c.GLSL || tt === it.c.WGSL
+          isCompatible(NN) {
+            return NN === hN.e.GLSL || NN === hN.e.WGSL
           }
         },
-        ht = (0, ft.f)(tt);
-      for (const [Lt, Rt] of Object.entries(ft.c)) {
-        const At = tt[Lt];
-        if (At) {
-          const tt = ht[Lt];
-          Object.defineProperty(pt.prototype, Rt, {
-            value: qt(At, tt),
+        eN = (0, jN.f)(NN);
+      for (const [tN, ON] of Object.entries(jN.b)) {
+        const VN = NN[tN];
+        if (VN) {
+          const NN = eN[tN];
+          Object.defineProperty(nN.prototype, ON, {
+            value: RN(VN, NN),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return pt
+      return nN
     }
-    class It extends(ot(Ut.b)) {}
-    var Qt = ht(44670),
-      Yt = ht(45954),
-      Bt = ht(45962);
+    class YN extends(XN(KN.c)) {}
+    var gN = eN(44605),
+      JN = eN(45867),
+      iN = eN(45871);
 
-    function Dt(tt, pt, ht) {
-      return (0, Bt.f)(ht, pt.urls, (() => async function(tt, pt, ht) {
+    function wN(NN, nN, eN) {
+      return (0, iN.d)(eN, nN.urls, (() => async function(NN, nN, eN) {
         const {
-          width: Lt
-        } = tt[0].getSize(), Rt = tt.map(((tt, ht) => {
-          var Rt;
-          const At = Math.round(tt.getSize().height / Lt),
-            bt = null === pt || void 0 === pt ? void 0 : pt[ht];
+          width: tN
+        } = NN[0].getSize(), ON = NN.map(((NN, eN) => {
+          var ON;
+          const VN = Math.round(NN.getSize().height / tN),
+            uN = null === nN || void 0 === nN ? void 0 : nN[eN];
           return {
-            pixels: bt && bt.byteLength === Lt * Lt * At * 4 ? bt : null !== (Rt = Mt.get(tt.getInternalTexture())) && void 0 !== Rt ? Rt : tt._readPixelsSync(),
-            layers: At
+            pixels: uN && uN.byteLength === tN * tN * VN * 4 ? uN : null !== (ON = ZN.get(NN.getInternalTexture())) && void 0 !== ON ? ON : NN._readPixelsSync(),
+            layers: VN
           }
-        })), At = Math.min(ht.Vr().getCaps().texture2DArrayMaxLayerCount, 256), Ut = (0, Bt.e)(Rt, Lt, At).map((tt => {
+        })), VN = Math.min(eN.zB().getCaps().texture2DArrayMaxLayerCount, 256), KN = (0, iN.b)(ON, tN, VN).map((NN => {
           let {
-            pixels: pt,
-            layers: Rt
-          } = tt;
+            pixels: nN,
+            layers: ON
+          } = NN;
           return {
-            atlas: new Yt.e(pt, Lt, Lt, Rt, Qt.c.TEXTUREFORMAT_RGBA, ht, !0, !1, bt.b.NEAREST_NEAREST_MIPLINEAR),
-            layers: Rt
+            atlas: new JN.b(nN, tN, tN, ON, gN.b.TEXTUREFORMAT_RGBA, eN, !0, !1, uN.c.NEAREST_NEAREST_MIPLINEAR),
+            layers: ON
           }
         }));
-        return tt.forEach(((tt, pt) => {
-          const Lt = tt.getInternalTexture();
-          Mt.has(Lt) || (! function(tt, pt) {
-            const ht = pt.createRawTexture(new Uint8Array(4), 1, 1, Qt.c.TEXTUREFORMAT_RGBA, !1, !1, bt.b.NEAREST_SAMPLINGMODE);
-            tt._hardwareTexture.release(), pt.unbindAllTextures(), ht._swapAndDie(tt, !1)
-          }(Lt, ht.Vr()), Mt.set(Lt, Rt[pt].pixels))
-        })), Ut
-      }(tt, pt.pixels, ht)))
+        return NN.forEach(((NN, nN) => {
+          const tN = NN.getInternalTexture();
+          ZN.has(tN) || (! function(NN, nN) {
+            const eN = nN.createRawTexture(new Uint8Array(4), 1, 1, gN.b.TEXTUREFORMAT_RGBA, !1, !1, uN.c.NEAREST_SAMPLINGMODE);
+            NN._hardwareTexture.release(), nN.unbindAllTextures(), eN._swapAndDie(NN, !1)
+          }(tN, eN.zB()), ZN.set(tN, ON[nN].pixels))
+        })), KN
+      }(NN, nN.pixels, eN)))
     }
-    const Mt = new WeakMap;
-    var Ct = ht(42038);
-    class jt extends(ot(Gt.e)) {
-      constructor(tt, pt) {
-        super(tt, pt), this.loaded = new Set, this.mirrors = void 0, this.mirrors = pt.textures.map((tt => tt.mirror)), pt.useWebGL2 && !pt.imagesPerAtlas.length && pt.textureAtlases.splice(0, pt.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((tt, pt) => {
-          tt.onLoadObservable.add((tt => {
-            this.setTextureArrayData(tt, pt).catch((tt => {
-              console.error(`Failed to build the texture arrays, at atlas ${pt}`, tt)
+    const ZN = new WeakMap;
+    var bN = eN(42054);
+    class GN extends(XN(HN.g)) {
+      constructor(NN, nN) {
+        super(NN, nN), this.loaded = new Set, this.mirrors = void 0, this.mirrors = nN.textures.map((NN => NN.mirror)), nN.useWebGL2 && !nN.imagesPerAtlas.length && nN.textureAtlases.splice(0, nN.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((NN, nN) => {
+          NN.onLoadObservable.add((NN => {
+            this.setTextureArrayData(NN, nN).catch((NN => {
+              console.error(`Failed to build the texture arrays, at atlas ${nN}`, NN)
             }))
           }))
-        })), (0, Ct.j)(pt, tt.shaderLanguage)
+        })), (0, bN.l)(nN, NN.shaderLanguage)
       }
-      async setTextureArrayData(tt, pt) {
-        const ht = this.featureState,
+      async setTextureArrayData(NN, nN) {
+        const eN = this.featureState,
           {
-            width: Lt,
-            height: Rt
-          } = tt.getSize(),
-          At = this._material.shaderLanguage;
-        if (!ht.useWebGL2) return void(0, Ct.h)(this._material, ht, pt, Lt, Math.round(Rt / Lt), At);
-        if (this.loaded.add(pt), this.loaded.size < this.mirrors.length) return;
-        const bt = await Dt(this.mirrors, ht.sources, this._material.bJ());
-        (0, Ct.d)(this._material, ht, bt, Lt, At)
+            width: tN,
+            height: ON
+          } = NN.getSize(),
+          VN = this._material.shaderLanguage;
+        if (!eN.useWebGL2) return void(0, bN.f)(this._material, eN, nN, tN, Math.round(ON / tN), VN);
+        if (this.loaded.add(nN), this.loaded.size < this.mirrors.length) return;
+        const uN = await wN(this.mirrors, eN.sources, this._material.UW());
+        (0, bN.e)(this._material, eN, uN, tN, VN)
       }
     }
-    var lt = ht(45968),
-      Xt = ht(45141),
-      st = ht(41223),
-      dt = ht(45972),
-      Wt = ht(45254),
-      ut = ht(45129),
-      Pt = ht(45901),
-      gt = ht(41665),
-      Ft = ht(45978);
-    class nt extends lt.c {
+    var sN = eN(45878),
+      cN = eN(45083),
+      oN = eN(41252),
+      yN = eN(45884),
+      CN = eN(45179),
+      MN = eN(45069),
+      DN = eN(45829),
+      pN = eN(41679),
+      vN = eN(45889);
+    class IN extends sN.c {
       getData() {
         return null
       }
@@ -894,337 +894,337 @@ export const modules = {
         super._rebuild()
       }
     }
-    const vt = {
-      Mesh: dt.d,
-      TransformNode: Pt.e,
-      Um: lt.c,
-      VertexBuffer: lt.g,
-      BoundingInfo: Xt.b,
-      ar: st.ar,
-      ArenaBuffer: nt,
-      SubMesh: ut.d,
-      VertexData: Wt.b,
-      MirroredGeometry: Ft.b,
-      meshFromArrays: Ft.c,
-      plainMeshFromArrays: Ft.e
+    const SN = {
+      Mesh: yN.c,
+      TransformNode: DN.c,
+      Lr: sN.c,
+      VertexBuffer: sN.d,
+      BoundingInfo: cN.c,
+      AB: oN.AB,
+      ArenaBuffer: IN,
+      SubMesh: MN.d,
+      VertexData: CN.b,
+      MirroredGeometry: vN.b,
+      meshFromArrays: vN.e,
+      plainMeshFromArrays: vN.g
     };
-    (0, gt.f)(vt);
-    var Zt = ht(41478);
-    class yt extends(ot(kt.i)) {
-      constructor(tt, pt) {
-        if (super(tt, pt), tt instanceof Lt.StandardMaterial && pt.dirLightCount > 0) {
-          const pt = tt,
-            ht = pt._blockDirtyMechanism;
-          pt._blockDirtyMechanism = !0, tt.disableLighting = !0, pt._blockDirtyMechanism = ht;
-          const Lt = (0, Kt.$)(tt);
-          Lt && (Lt.disableLighting = !0, (0, Kt.Z)(Lt))
-        }(0, Zt.j)(tt)
+    (0, pN.g)(SN);
+    var kN = eN(41533);
+    class UN extends(XN(fN.l)) {
+      constructor(NN, nN) {
+        if (super(NN, nN), NN instanceof tN.StandardMaterial && nN.dirLightCount > 0) {
+          const nN = NN,
+            eN = nN._blockDirtyMechanism;
+          nN._blockDirtyMechanism = !0, NN.disableLighting = !0, nN._blockDirtyMechanism = eN;
+          const tN = (0, TN.lb)(NN);
+          tN && (tN.disableLighting = !0, (0, TN.hb)(tN))
+        }(0, kN.f)(NN)
       }
-      dispose(tt) {
-        (0, Zt.m)(this._material), super.dispose(tt)
+      dispose(NN) {
+        (0, kN.h)(this._material), super.dispose(NN)
       }
     }
 
-    function Nt(tt, pt) {
-      if (!(pt instanceof Lt.StandardMaterial) || pt.specularTexture) return;
+    function QN(NN, nN) {
+      if (!(nN instanceof tN.StandardMaterial) || nN.specularTexture) return;
       const {
-        r: ht,
-        g: Rt,
-        b: At
-      } = pt.specularColor;
-      0 === ht && 0 === Rt && 0 === At && (tt.SPECULARTERM = !1)
-    }(0, kt.f)({
-      disableUnusedSpecularTerm: Nt
+        r: eN,
+        g: ON,
+        b: VN
+      } = nN.specularColor;
+      0 === eN && 0 === ON && 0 === VN && (NN.SPECULARTERM = !1)
+    }(0, fN.h)({
+      disableUnusedSpecularTerm: QN
     });
-    var wt = ht(41398),
-      xt = ht(41680);
-    const Ht = new RegExp(`^#define ${et.b}\\s*$`, "m");
-    class Vt extends(ot(et.d)) {
-      constructor(tt, pt) {
-        super(tt, pt), this.Wr = !1, pt.ditherOnlyWhileFading && (xt.e.add(tt), this.prewarmDitherTwins(tt))
+    var lN = eN(41448),
+      xN = eN(41693);
+    const aN = new RegExp(`^#define ${FN.c}\\s*$`, "m");
+    class PN extends(XN(FN.e)) {
+      constructor(NN, nN) {
+        super(NN, nN), this.SB = !1, nN.ditherOnlyWhileFading && (xN.g.add(NN), this.prewarmDitherTwins(NN))
       }
-      prewarmDitherTwins(tt) {
-        const pt = new WeakSet;
-        tt.onEffectCreatedObservable.add((ht => {
+      prewarmDitherTwins(NN) {
+        const nN = new WeakSet;
+        NN.onEffectCreatedObservable.add((eN => {
           let {
-            effect: Lt,
-            subMesh: Rt
-          } = ht;
-          if (this.featureState.prewarmingDither || pt.has(Lt)) return;
-          pt.add(Lt);
-          const At = null === Rt || void 0 === Rt ? void 0 : Rt.getMesh();
-          At && !Ht.test(Lt.defines) && tt.bJ().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(At) || pt.delete(Lt)
+            effect: tN,
+            subMesh: ON
+          } = eN;
+          if (this.featureState.prewarmingDither || nN.has(tN)) return;
+          nN.add(tN);
+          const VN = null === ON || void 0 === ON ? void 0 : ON.getMesh();
+          VN && !aN.test(tN.defines) && NN.UW().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(VN) || nN.delete(tN)
           }))
         }))
       }
-      prewarmDither(tt) {
-        if (this.Wr || tt.mF()) return !1;
-        const pt = new ut.d(0, 0, 0, 0, 0, tt, void 0, !1, !1);
+      prewarmDither(NN) {
+        if (this.SB || NN.pC()) return !1;
+        const nN = new MN.d(0, 0, 0, 0, 0, NN, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(tt, pt)
+          this._material.isReadyForSubMesh(NN, nN)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== pt.effect
+        return null !== nN.effect
       }
-      dispose(tt) {
-        this.Wr = !0, super.dispose(tt)
+      dispose(NN) {
+        this.SB = !0, super.dispose(NN)
       }
     }
-    class ct extends(ot(mt.c)) {}
-    const zt = new Map;
+    class EN extends(XN(rN.c)) {}
+    const mN = new Map;
 
-    function Et(tt, pt) {
-      zt.set(tt, pt)
+    function WN(NN, nN) {
+      mN.set(NN, nN)
     }
-    Et(Ut.b, It), Et(Gt.e, jt), Et(et.d, Vt), Et(kt.i, yt), Et(mt.c, ct), (0, Tt.b)({
-      create: (tt, pt) => {
-        const ht = new Lt.StandardMaterial(tt.name, pt);
-        return (0, wt.m)(tt, ht), ht.detailMap._pluginDefineNames
+    WN(KN.c, YN), WN(HN.g, GN), WN(FN.e, PN), WN(fN.l, UN), WN(rN.c, EN), (0, dN.e)({
+      create: (NN, nN) => {
+        const eN = new tN.StandardMaterial(NN.name, nN);
+        return (0, lN.r)(NN, eN), eN.detailMap._pluginDefineNames
       },
-      write: (tt, pt, ht) => {
-        (0, wt.V)(tt.mirror, pt, ht)
+      write: (NN, nN, eN) => {
+        (0, lN.X)(NN.mirror, nN, eN)
       },
-      addFeature: (tt, pt, ht) => {
-        const Lt = zt.get(pt.feature);
-        if (!Lt) throw new Error(`${pt.feature.name} has no plugin class (registerPluginClass)`);
-        new Lt(tt.mirror, pt.state, ...ht)
+      addFeature: (NN, nN, eN) => {
+        const tN = mN.get(nN.feature);
+        if (!tN) throw new Error(`${nN.feature.name} has no plugin class (registerPluginClass)`);
+        new tN(NN.mirror, nN.state, ...eN)
       },
-      texture: (tt, pt, ht) => {
+      texture: (NN, nN, eN) => {
         let {
-          url: Lt,
-          noMipmap: Rt,
-          invertY: At,
-          samplingMode: Ut,
-          data: Gt,
-          sets: et
-        } = ht;
-        if (!Gt) {
-          const ht = new bt.b(Lt, pt, Rt, At, Ut, null, ((tt, pt) => {
-            (0, Ot.Q)(Lt, (0, Ot.ab)(tt, pt))
+          url: tN,
+          noMipmap: ON,
+          invertY: VN,
+          samplingMode: KN,
+          data: HN,
+          sets: FN
+        } = eN;
+        if (!HN) {
+          const eN = new uN.c(tN, nN, ON, VN, KN, null, ((NN, nN) => {
+            (0, LN.M)(tN, (0, LN._)(NN, nN))
           }));
-          return Object.assign(ht, et), void(0, Ot.F)(tt, ht)
+          return Object.assign(eN, FN), void(0, LN.E)(NN, eN)
         }
-        const kt = {},
-          mt = new Promise(((tt, pt) => {
-            kt.onLoad = tt, kt.onError = (tt, ht) => {
-              pt(new Error(`${Gt.context}: ${(null===ht||void 0===ht?void 0:ht.message)||tt||"Failed to load texture"}`))
+        const fN = {},
+          rN = new Promise(((NN, nN) => {
+            fN.onLoad = NN, fN.onError = (NN, eN) => {
+              nN(new Error(`${HN.context}: ${(null===eN||void 0===eN?void 0:eN.message)||NN||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: Tt,
-            bytes: rt,
-            label: ft
-          } = Gt,
-          Kt = {
-            noMipmap: Rt,
+            mimeType: dN,
+            bytes: BN,
+            label: jN
+          } = HN,
+          TN = {
+            noMipmap: ON,
             invertY: !1,
-            samplingMode: Ut,
-            ...kt,
-            mimeType: Tt,
+            samplingMode: KN,
+            ...fN,
+            mimeType: dN,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          it = new bt.b(null, pt, Kt);
-        wt.q.set(it, mt), Object.assign(it, et), it.updateURL(Lt, rt);
-        const qt = it.getInternalTexture();
-        qt && (qt.label = ft), tt.uvSet = it.coordinatesIndex, tt.matrix.set((0, wt.M)(it)), (0, Ot.F)(tt, it)
+          hN = new uN.c(null, nN, TN);
+        lN.t.set(hN, rN), Object.assign(hN, FN), hN.updateURL(tN, BN);
+        const RN = hN.getInternalTexture();
+        RN && (RN.label = jN), NN.uvSet = hN.coordinatesIndex, NN.matrix.set((0, lN.L)(hN)), (0, LN.E)(NN, hN)
       },
-      cube: (tt, pt, ht) => {
+      cube: (NN, nN, eN) => {
         let {
-          rootUrl: Lt,
-          files: At,
-          noMipmap: Ut,
-          luminance: Gt
-        } = ht;
+          rootUrl: tN,
+          files: VN,
+          noMipmap: KN,
+          luminance: HN
+        } = eN;
         const {
-          samplingMode: et
-        } = tt.sampler, kt = et === (0, Ot.x)(Ut) ? null : () => {
-          (0, wt.L)(mt, et)
-        }, mt = new Rt.d(Lt, pt, null, Ut, At, kt, null, (0, Ot.v)(Gt));
-        mt.coordinatesMode = bt.b.SKYBOX_MODE, (0, Ot.F)(tt, mt)
+          samplingMode: FN
+        } = NN.sampler, fN = FN === (0, LN.u)(KN) ? null : () => {
+          (0, lN.K)(rN, FN)
+        }, rN = new ON.c(tN, nN, null, KN, VN, fN, null, (0, LN.s)(HN));
+        rN.coordinatesMode = uN.c.SKYBOX_MODE, (0, LN.E)(NN, rN)
       },
-      canvas: (tt, pt, ht) => {
+      canvas: (NN, nN, eN) => {
         let {
-          width: Lt,
-          height: Rt,
-          mipmaps: Ut,
-          samplingMode: Gt,
-          hasAlpha: et = !1,
-          wrap: kt = bt.b.CLAMP_ADDRESSMODE
-        } = ht;
-        const mt = new At.d(pt, {
-          width: Lt,
-          height: Rt
-        }, tt, Ut, Gt);
-        mt.hasAlpha = et, mt.wrapU = kt, mt.wrapV = kt;
-        const Tt = (0, wt.z)(mt);
-        return (0, wt.A)(Tt, mt), Tt
+          width: tN,
+          height: ON,
+          mipmaps: KN,
+          samplingMode: HN,
+          hasAlpha: FN = !1,
+          wrap: fN = uN.c.CLAMP_ADDRESSMODE
+        } = eN;
+        const rN = new VN.d(nN, {
+          width: tN,
+          height: ON
+        }, NN, KN, HN);
+        rN.hasAlpha = FN, rN.wrapU = fN, rN.wrapV = fN;
+        const dN = (0, lN.A)(rN);
+        return (0, lN.C)(dN, rN), dN
       }
     })
   },
-  45978: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => mt,
-      e: () => Tt
+  45889: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => fN,
+      e: () => rN,
+      g: () => dN
     });
-    var Lt = ht(45968),
-      Rt = ht(44897),
-      At = ht(45141),
-      bt = ht(45261),
-      Ut = ht(45972),
-      Gt = ht(45254),
-      et = ht(41533);
-    class kt extends bt.c {
+    var tN = eN(45878),
+      ON = eN(44833),
+      VN = eN(45083),
+      uN = eN(45187),
+      KN = eN(45884),
+      HN = eN(45179),
+      FN = eN(41577);
+    class fN extends uN.c {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (tt, pt) => {
-          this.releaseUnlessInstanced(pt)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (NN, nN) => {
+          this.releaseUnlessInstanced(nN)
         }, this.onLinked = null
       }
-      link(tt) {
-        var pt;
-        (0, et.m)(tt), this.model = tt, null === (pt = this.onLinked) || void 0 === pt || pt.call(this, tt)
+      link(NN) {
+        var nN;
+        (0, FN.n)(NN), this.model = NN, null === (nN = this.onLinked) || void 0 === nN || nN.call(this, NN)
       }
       relink() {
         this.release();
-        const tt = [];
-        for (const Rt of Object.values(this._vertexBuffers))
-          if (!Rt.getIsInstanced()) {
+        const NN = [];
+        for (const ON of Object.values(this._vertexBuffers))
+          if (!ON.getIsInstanced()) {
             const {
-              byteOffset: pt,
-              byteStride: ht,
-              type: Lt,
-              normalized: At
-            } = Rt;
-            tt.push({
-              kind: Rt.getKind(),
-              data: Rt.getData(),
-              offset: pt,
-              stride: ht,
-              components: Rt.getSize(),
-              glType: Lt,
-              isNormalized: At
+              byteOffset: nN,
+              byteStride: eN,
+              type: tN,
+              normalized: VN
+            } = ON;
+            NN.push({
+              kind: ON.getKind(),
+              data: ON.getData(),
+              offset: nN,
+              stride: eN,
+              components: ON.getSize(),
+              glType: tN,
+              isNormalized: VN
             })
-          } const pt = this._indices.length ? this._indices : null,
+          } const nN = this._indices.length ? this._indices : null,
           {
-            minimum: ht,
-            maximum: Lt
+            minimum: eN,
+            maximum: tN
           } = this.extend;
-        this.link(new et.g(tt, pt, this.getTotalVertices(), new Float64Array(ht.bUt()), new Float64Array(Lt.bUt())))
+        this.link(new FN.e(NN, nN, this.getTotalVertices(), new Float64Array(eN.muN()), new Float64Array(tN.muN())))
       }
-      copy(tt) {
-        if (!this.model) return super.copy(tt);
-        const pt = new kt(tt, this.bJ()),
-          ht = this.UUt(void 0, !0);
-        ht && pt.setIndices(ht);
-        let bt = !1;
-        for (const At in this._vertexBuffers) {
-          const tt = this._vertexBuffers[At],
-            ht = tt.getData();
-          if (!ht) continue;
-          const Ut = tt.getSize(),
+      copy(NN) {
+        if (!this.model) return super.copy(NN);
+        const nN = new fN(NN, this.UW()),
+          eN = this.WuN(void 0, !0);
+        eN && nN.setIndices(eN);
+        let uN = !1;
+        for (const VN in this._vertexBuffers) {
+          const NN = this._vertexBuffers[VN],
+            eN = NN.getData();
+          if (!eN) continue;
+          const KN = NN.getSize(),
             {
-              type: Gt,
-              byteOffset: et,
-              byteStride: kt,
-              normalized: mt
-            } = tt;
-          bt ||= tt.isUpdatable();
-          const Tt = tt.getIsInstanced() ? (ht instanceof Array ? 4 * ht.length : ht.byteLength) / kt : this.getTotalVertices(),
-            Ot = (0, Rt.t)(ht, Ut, Gt, et, kt, Tt, !0),
-            rt = {
-              updatable: tt.isUpdatable(),
-              stride: Ut,
-              type: Gt,
-              normalized: mt,
+              type: HN,
+              byteOffset: FN,
+              byteStride: fN,
+              normalized: rN
+            } = NN;
+          uN ||= NN.isUpdatable();
+          const dN = NN.getIsInstanced() ? (eN instanceof Array ? 4 * eN.length : eN.byteLength) / fN : this.getTotalVertices(),
+            LN = (0, ON.v)(eN, KN, HN, FN, fN, dN, !0),
+            BN = {
+              updatable: NN.isUpdatable(),
+              stride: KN,
+              type: HN,
+              normalized: rN,
               takeBufferOwnership: !0,
-              instanced: tt.getIsInstanced()
+              instanced: NN.getIsInstanced()
             };
-          pt.setVerticesBuffer(new Lt.g(this.Vr(), Ot, At, rt), Tt)
+          nN.setVerticesBuffer(new tN.d(this.zB(), LN, VN, BN), dN)
         }
-        return pt._updatable = bt, pt._boundingInfo = new At.b(this.extend.minimum, this.extend.maximum), pt.relink(), pt
+        return nN._updatable = uN, nN._boundingInfo = new VN.c(this.extend.minimum, this.extend.maximum), nN.relink(), nN
       }
-      static mergeMeshes(tt, pt, ht, Lt, Rt, At) {
-        const Gt = tt[0].bJ(),
-          et = new Ut.d(tt[0].name + "_merged", Gt),
-          mt = new kt(bt.c.RandomId(), Gt, void 0, !1, et);
+      static mergeMeshes(NN, nN, eN, tN, ON, VN) {
+        const HN = NN[0].UW(),
+          FN = new KN.c(NN[0].name + "_merged", HN),
+          rN = new fN(uN.c.RandomId(), HN, void 0, !1, FN);
         try {
-          if (!Ut.d.MergeMeshes(tt, pt, ht, et, Rt, At)) return et.dispose(), null
-        } catch (Tt) {
-          throw et.dispose(), Tt
+          if (!KN.c.MergeMeshes(NN, nN, eN, FN, ON, VN)) return FN.dispose(), null
+        } catch (dN) {
+          throw FN.dispose(), dN
         }
-        return mt.relink(), et
+        return rN.relink(), FN
       }
-      removeVerticesData(tt) {
-        this.releaseUnlessInstanced(tt), super.removeVerticesData(tt)
+      removeVerticesData(NN) {
+        this.releaseUnlessInstanced(NN), super.removeVerticesData(NN)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(tt) {
-        var pt;
-        tt && null !== (pt = this.getVertexBuffer(tt)) && void 0 !== pt && pt.getIsInstanced() || this.release()
+      releaseUnlessInstanced(NN) {
+        var nN;
+        NN && null !== (nN = this.getVertexBuffer(NN)) && void 0 !== nN && nN.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, et.q)(this.model), this.model = null)
+        this.model && ((0, FN.v)(this.model), this.model = null)
       }
     }
 
-    function mt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Ut.d(tt, ht);
-      const Rt = (0, et.k)(pt),
+    function rN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new KN.c(NN, eN);
+      const ON = (0, FN.l)(nN),
         {
-          positions: At,
-          normals: mt,
-          uvs: Tt,
-          indices: Ot,
-          named: rt = {}
-        } = pt,
-        ft = new Gt.b;
-      ft.positions = At, ft.normals = null !== mt && void 0 !== mt ? mt : null, ft.uvs = null !== Tt && void 0 !== Tt ? Tt : null, ft.indices = Ot;
-      const Kt = new kt(bt.c.RandomId(), ht, ft, !1, Lt);
+          positions: VN,
+          normals: rN,
+          uvs: dN,
+          indices: LN,
+          named: BN = {}
+        } = nN,
+        jN = new HN.b;
+      jN.positions = VN, jN.normals = null !== rN && void 0 !== rN ? rN : null, jN.uvs = null !== dN && void 0 !== dN ? dN : null, jN.indices = LN;
+      const TN = new fN(uN.c.RandomId(), eN, jN, !1, tN);
       for (const {
-          kind: bt,
-          components: Ut
+          kind: uN,
+          components: KN
         }
-        of Rt.vertexAttributes) bt in rt && Lt.setVerticesData(bt, rt[bt], !1, Ut);
-      return Kt.link(Rt), Lt
+        of ON.vertexAttributes) uN in BN && tN.setVerticesData(uN, BN[uN], !1, KN);
+      return TN.link(ON), tN
     }
 
-    function Tt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Rt = new Ut.d(tt, ht),
+    function dN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const ON = new KN.c(NN, eN),
         {
-          positions: At,
-          normals: bt,
-          uvs: et,
-          indices: kt
-        } = pt;
-      return Object.assign(new Gt.b, {
-        positions: At,
-        normals: bt,
-        uvs: et,
-        indices: kt
-      }).applyToMesh(Rt, Lt), Rt
+          positions: VN,
+          normals: uN,
+          uvs: FN,
+          indices: fN
+        } = nN;
+      return Object.assign(new HN.b, {
+        positions: VN,
+        normals: uN,
+        uvs: FN,
+        indices: fN
+      }).applyToMesh(ON, tN), ON
     }
   },
-  43e3: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt,
-      f: () => bt,
-      i: () => At,
-      m: () => Rt,
-      p: () => Ut,
-      s: () => et,
-      v: () => kt,
-      w: () => Gt
+  43026: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN,
+      f: () => uN,
+      h: () => VN,
+      i: () => ON,
+      k: () => KN,
+      n: () => FN,
+      r: () => fN,
+      t: () => HN
     });
-    const Lt = 16,
-      Rt = 256,
-      At = {
+    const tN = 16,
+      ON = 256,
+      VN = {
         position: 0,
         time: 3,
         direction: 4,
@@ -1233,9 +1233,9 @@ export const modules = {
         seed: 9,
         colour: 12
       },
-      bt = 16,
-      Ut = 256,
-      Gt = {
+      uN = 16,
+      KN = 256,
+      HN = {
         gravity: 0,
         colorCount: 3,
         colorDead: 4,
@@ -1243,28 +1243,28 @@ export const modules = {
         remapCount: 9,
         ramp: 10,
         colorPositions: 12,
-        color1: 12 + Lt,
-        color2: 12 + 5 * Lt,
-        sK: 12 + 9 * Lt,
-        remap: 12 + 13 * Lt
+        color1: 12 + tN,
+        color2: 12 + 5 * tN,
+        oT: 12 + 9 * tN,
+        remap: 12 + 13 * tN
       },
-      et = 12 + 17 * Lt,
-      kt = [Gt.colorCount, Gt.velocityCount, Gt.remapCount, Gt.ramp]
+      FN = 12 + 17 * tN,
+      fN = [HN.colorCount, HN.velocityCount, HN.remapCount, HN.ramp]
   },
-  42992: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Kt,
-      d: () => ot
+  43019: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => TN,
+      i: () => XN
     });
-    var Lt = ht(41267),
-      Rt = ht(41223),
-      At = ht(41388),
-      bt = ht(43e3);
-    class Ut {
-      constructor(tt) {
-        this.capacity = tt, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
-        const pt = Math.max(1, tt);
-        this.records = new Float32Array(pt * bt.f), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(pt).fill(-1 / 0)
+    var tN = eN(41289),
+      ON = eN(41252),
+      VN = eN(41437),
+      uN = eN(43026);
+    class KN {
+      constructor(NN) {
+        this.capacity = NN, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
+        const nN = Math.max(1, NN);
+        this.records = new Float32Array(nN * uN.f), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(nN).fill(-1 / 0)
       }
       restart() {
         this.cursor = 0, this.highWater = 0
@@ -1272,30 +1272,30 @@ export const modules = {
       clear() {
         this.deaths.fill(-1 / 0), this.restart(), this.uploadFrom = -1, this.wrapTo = 0
       }
-      freeSlot(tt) {
-        const pt = this.capacity;
-        for (let ht = 0; ht < pt; ht++) {
-          const ht = this.cursor;
-          if (this.cursor = ht + 1 === pt ? 0 : ht + 1, this.deaths[ht] <= tt) return ht
+      freeSlot(NN) {
+        const nN = this.capacity;
+        for (let eN = 0; eN < nN; eN++) {
+          const eN = this.cursor;
+          if (this.cursor = eN + 1 === nN ? 0 : eN + 1, this.deaths[eN] <= NN) return eN
         }
         return -1
       }
-      written(tt, pt) {
-        this.deaths[tt] = pt, tt >= this.highWater && (this.highWater = tt + 1), this.uploadFrom < 0 ? (this.uploadFrom = tt, this.uploadTo = tt + 1) : tt >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, tt + 1) : this.wrapTo = Math.max(this.wrapTo, tt + 1)
+      written(NN, nN) {
+        this.deaths[NN] = nN, NN >= this.highWater && (this.highWater = NN + 1), this.uploadFrom < 0 ? (this.uploadFrom = NN, this.uploadTo = NN + 1) : NN >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, NN + 1) : this.wrapTo = Math.max(this.wrapTo, NN + 1)
       }
-      shiftTimes(tt) {
-        const pt = this.records,
-          ht = this.highWater * bt.f;
-        for (let Lt = bt.i.time; Lt < ht; Lt += bt.f) pt[Lt] -= tt;
+      shiftTimes(NN) {
+        const nN = this.records,
+          eN = this.highWater * uN.f;
+        for (let tN = uN.h.time; tN < eN; tN += uN.f) nN[tN] -= NN;
         this.highWater > 0 && (this.uploadFrom = 0, this.uploadTo = this.highWater, this.wrapTo = 0)
       }
-      takeUploads(tt) {
-        this.uploadFrom >= 0 && (tt(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && tt(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
+      takeUploads(NN) {
+        this.uploadFrom >= 0 && (NN(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && NN(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
       }
-      liveCount(tt) {
-        let pt = 0;
-        for (let ht = 0; ht < this.highWater; ht++) this.deaths[ht] > tt && pt++;
-        return pt
+      liveCount(NN) {
+        let nN = 0;
+        for (let eN = 0; eN < this.highWater; eN++) this.deaths[eN] > NN && nN++;
+        return nN
       }
       drawCount() {
         return this.highWater
@@ -1304,107 +1304,107 @@ export const modules = {
         return this.cursor < this.highWater ? this.cursor : 0
       }
     }
-    var Gt = ht(41327),
-      et = ht(43006),
-      kt = ht(43015),
-      mt = ht(43022);
-    class Tt {
+    var HN = eN(41361),
+      FN = eN(43031),
+      fN = eN(43033),
+      rN = eN(43040);
+    class dN {
       constructor() {
-        this.particleEmitterType = new kt.c, this.texture = null, this.blendMode = mt.e, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = Rt.ar.Zero(), this.worldOffset = new Rt.ar(0, 0, 0), this.color1 = new Gt.d(1, 1, 1, 1), this.color2 = new Gt.d(1, 1, 1, 1), this.colorDead = new Gt.d(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
+        this.particleEmitterType = new fN.c, this.texture = null, this.blendMode = rN.d, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = ON.AB.Zero(), this.worldOffset = new ON.AB(0, 0, 0), this.color1 = new HN.c(1, 1, 1, 1), this.color2 = new HN.c(1, 1, 1, 1), this.colorDead = new HN.c(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
       }
       get direction1() {
-        var tt;
-        return null !== (tt = Ot(this).direction1) && void 0 !== tt ? tt : Rt.ar.Zero()
+        var NN;
+        return null !== (NN = LN(this).direction1) && void 0 !== NN ? NN : ON.AB.Zero()
       }
-      set direction1(tt) {
-        const pt = Ot(this);
-        pt.direction1 && (pt.direction1 = tt)
+      set direction1(NN) {
+        const nN = LN(this);
+        nN.direction1 && (nN.direction1 = NN)
       }
       get direction2() {
-        var tt;
-        return null !== (tt = Ot(this).direction2) && void 0 !== tt ? tt : Rt.ar.Zero()
+        var NN;
+        return null !== (NN = LN(this).direction2) && void 0 !== NN ? NN : ON.AB.Zero()
       }
-      set direction2(tt) {
-        const pt = Ot(this);
-        pt.direction2 && (pt.direction2 = tt)
+      set direction2(NN) {
+        const nN = LN(this);
+        nN.direction2 && (nN.direction2 = NN)
       }
       get minEmitBox() {
-        var tt;
-        return null !== (tt = Ot(this).minEmitBox) && void 0 !== tt ? tt : Rt.ar.Zero()
+        var NN;
+        return null !== (NN = LN(this).minEmitBox) && void 0 !== NN ? NN : ON.AB.Zero()
       }
-      set minEmitBox(tt) {
-        const pt = Ot(this);
-        pt.minEmitBox && (pt.minEmitBox = tt)
+      set minEmitBox(NN) {
+        const nN = LN(this);
+        nN.minEmitBox && (nN.minEmitBox = NN)
       }
       get maxEmitBox() {
-        var tt;
-        return null !== (tt = Ot(this).maxEmitBox) && void 0 !== tt ? tt : Rt.ar.Zero()
+        var NN;
+        return null !== (NN = LN(this).maxEmitBox) && void 0 !== NN ? NN : ON.AB.Zero()
       }
-      set maxEmitBox(tt) {
-        const pt = Ot(this);
-        pt.maxEmitBox && (pt.maxEmitBox = tt)
+      set maxEmitBox(NN) {
+        const nN = LN(this);
+        nN.maxEmitBox && (nN.maxEmitBox = NN)
       }
-      createBoxEmitter(tt, pt, ht, Lt) {
-        const Rt = new kt.c;
-        return this.particleEmitterType = Rt, Rt.direction1 = tt, Rt.direction2 = pt, Rt.minEmitBox = ht, Rt.maxEmitBox = Lt, Rt
+      createBoxEmitter(NN, nN, eN, tN) {
+        const ON = new fN.c;
+        return this.particleEmitterType = ON, ON.direction1 = NN, ON.direction2 = nN, ON.minEmitBox = eN, ON.maxEmitBox = tN, ON
       }
-      addColorGradient(tt, pt, ht) {
-        return this.colorGradients ??= [], this.colorGradients.push(new et.c(tt, pt, ht)), this.colorGradients.sort(rt), this
+      addColorGradient(NN, nN, eN) {
+        return this.colorGradients ??= [], this.colorGradients.push(new FN.c(NN, nN, eN)), this.colorGradients.sort(BN), this
       }
-      removeColorGradient(tt) {
-        return ft(this.colorGradients, tt), this
+      removeColorGradient(NN) {
+        return jN(this.colorGradients, NN), this
       }
       getColorGradients() {
         return this.colorGradients
       }
-      addVelocityGradient(tt, pt, ht) {
-        return this.velocityGradients ??= [], this.velocityGradients.push(new et.e(tt, pt, ht)), this.velocityGradients.sort(rt), this
+      addVelocityGradient(NN, nN, eN) {
+        return this.velocityGradients ??= [], this.velocityGradients.push(new FN.h(NN, nN, eN)), this.velocityGradients.sort(BN), this
       }
       getVelocityGradients() {
         return this.velocityGradients
       }
-      addColorRemapGradient(tt, pt, ht) {
-        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new et.e(tt, pt, ht)), this.colorRemapGradients.sort(rt), this
+      addColorRemapGradient(NN, nN, eN) {
+        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new FN.h(NN, nN, eN)), this.colorRemapGradients.sort(BN), this
       }
       getColorRemapGradients() {
         return this.colorRemapGradients
       }
-      addRampGradient(tt, pt) {
-        return this.rampGradients ??= [], this.rampGradients.push(new et.d(tt, pt)), this.rampGradients.sort(rt), this
+      addRampGradient(NN, nN) {
+        return this.rampGradients ??= [], this.rampGradients.push(new FN.g(NN, nN)), this.rampGradients.sort(BN), this
       }
-      removeRampGradient(tt) {
-        return ft(this.rampGradients, tt), this
+      removeRampGradient(NN) {
+        return jN(this.rampGradients, NN), this
       }
       getRampGradients() {
         return this.rampGradients
       }
     }
 
-    function Ot(tt) {
-      return tt.particleEmitterType
+    function LN(NN) {
+      return NN.particleEmitterType
     }
 
-    function rt(tt, pt) {
-      return tt.gradient < pt.gradient ? -1 : tt.gradient > pt.gradient ? 1 : 0
+    function BN(NN, nN) {
+      return NN.gradient < nN.gradient ? -1 : NN.gradient > nN.gradient ? 1 : 0
     }
 
-    function ft(tt, pt) {
-      const ht = tt ? tt.findIndex((tt => tt.gradient === pt)) : -1;
-      ht >= 0 && tt.splice(ht, 1)
+    function jN(NN, nN) {
+      const eN = NN ? NN.findIndex((NN => NN.gradient === nN)) : -1;
+      eN >= 0 && NN.splice(eN, 1)
     }
-    class Kt extends Tt {
-      constructor(tt, pt, ht) {
-        super(), this.name = tt, this.host = ht, this.onDispose = it, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = Rt.ar.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.Wr = !1, this.emitterMatrix = new Rt.Matrix, this.inverseEmitterMatrix = new Rt.Matrix, this.spawned = {
-          position: new Rt.ar,
-          direction: new Rt.ar
-        }, this.ring = new Ut(pt)
+    class TN extends dN {
+      constructor(NN, nN, eN) {
+        super(), this.name = NN, this.host = eN, this.onDispose = hN, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = ON.AB.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.SB = !1, this.emitterMatrix = new ON.Matrix, this.inverseEmitterMatrix = new ON.Matrix, this.spawned = {
+          position: new ON.AB,
+          direction: new ON.AB
+        }, this.ring = new KN(nN)
       }
       get emitter() {
         return this.emitterValue
       }
-      set emitter(tt) {
-        var pt;
-        null === (pt = this.emitterDisposed) || void 0 === pt || pt.remove(), this.emitterDisposed = null, this.emitterValue = tt, tt && It(tt) && (this.emitterDisposed = tt.iJ.add((() => {
+      set emitter(NN) {
+        var nN;
+        null === (nN = this.emitterDisposed) || void 0 === nN || nN.remove(), this.emitterDisposed = null, this.emitterValue = NN, NN && YN(NN) && (this.emitterDisposed = NN.xW.add((() => {
           this.emitterDisposed = null, this.dispose()
         })))
       }
@@ -1424,12 +1424,12 @@ export const modules = {
         return this.started && !this.stopped
       }
       isReady() {
-        return !this.Wr && null !== this.emitterValue && this.host.canDraw(this)
+        return !this.SB && null !== this.emitterValue && this.host.canDraw(this)
       }
       dispose() {
-        var tt;
-        let pt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this.Wr || (this.Wr = !0, null === (tt = this.emitterDisposed) || void 0 === tt || tt.remove(), this.emitterDisposed = null, pt && ((0, At.y)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
+        var NN;
+        let nN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this.SB || (this.SB = !0, null === (NN = this.emitterDisposed) || void 0 === NN || NN.remove(), this.emitterDisposed = null, nN && ((0, VN.y)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
       }
       reset() {
         this.liveUntil = -1 / 0, this.alive = !1, this.ring.clear()
@@ -1437,258 +1437,258 @@ export const modules = {
       getActiveCount() {
         return this.ring.liveCount(this.time)
       }
-      animateIfActive(tt) {
-        const pt = this.emitter;
-        return !!pt && !(It(pt) && !pt.isEnabled()) && this.animate(tt)
+      animateIfActive(NN) {
+        const nN = this.emitter;
+        return !!nN && !(YN(nN) && !nN.isEnabled()) && this.animate(NN)
       }
-      animate(tt) {
+      animate(NN) {
         if (!this.started) return !1;
         if (!this.isReady()) return this.endIfSpent(), !1;
-        const pt = this.updateSpeed * tt;
-        let ht;
-        return this.manualEmitCount > -1 ? (ht = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (ht = this.emitRate * pt | 0, this.newPartsExcess += this.emitRate * pt - ht), this.newPartsExcess > 1 && (ht += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (ht = 0), this.alive = this.liveUntil > this.time, this.time += pt, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), ht > 0 && this.spawn(ht), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
+        const nN = this.updateSpeed * NN;
+        let eN;
+        return this.manualEmitCount > -1 ? (eN = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (eN = this.emitRate * nN | 0, this.newPartsExcess += this.emitRate * nN - eN), this.newPartsExcess > 1 && (eN += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (eN = 0), this.alive = this.liveUntil > this.time, this.time += nN, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), eN > 0 && this.spawn(eN), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
       }
       endIfSpent() {
-        this.started && this.stopped && !this.Wr && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
+        this.started && this.stopped && !this.SB && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
       }
       end() {
-        var tt;
-        return this.started = !1, null === (tt = this.onAnimationEnd) || void 0 === tt || tt.call(this), !!this.Wr || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
+        var NN;
+        return this.started = !1, null === (NN = this.onAnimationEnd) || void 0 === NN || NN.call(this), !!this.SB || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
       }
       hasLiveParticles() {
         return this.liveUntil > this.time
       }
-      drawOffset(tt, pt) {
-        tt[pt] = this.anchor[0] + this.shift[0] + this.worldOffset.x, tt[pt + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, tt[pt + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
+      drawOffset(NN, nN) {
+        NN[nN] = this.anchor[0] + this.shift[0] + this.worldOffset.x, NN[nN + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, NN[nN + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
       }
       drawTime() {
         return this.time - this.epoch
       }
-      DLt(tt, pt) {
-        this.emitterValue && It(this.emitterValue) ? (this.shift[0] -= tt[0], this.shift[1] -= tt[1], this.shift[2] -= tt[2]) : this.worldOffset.set(-pt[0], -pt[1], -pt[2])
+      htN(NN, nN) {
+        this.emitterValue && YN(this.emitterValue) ? (this.shift[0] -= NN[0], this.shift[1] -= NN[1], this.shift[2] -= NN[2]) : this.worldOffset.set(-nN[0], -nN[1], -nN[2])
       }
-      spawn(tt) {
-        var pt, ht;
-        const At = this.emitterValue,
-          Ut = It(At) ? At.getWorldMatrix() : Rt.Matrix.TranslationToRef(At.x, At.y, At.z, this.emitterMatrix);
-        Ut.invertToRef(this.inverseEmitterMatrix);
+      spawn(NN) {
+        var nN, eN;
+        const VN = this.emitterValue,
+          KN = YN(VN) ? VN.getWorldMatrix() : ON.Matrix.TranslationToRef(VN.x, VN.y, VN.z, this.emitterMatrix);
+        KN.invertToRef(this.inverseEmitterMatrix);
         const {
-          position: Gt,
-          direction: et
-        } = this.spawned, kt = this.spawned, mt = this.ring, Tt = this.liveUntil <= this.time;
-        Tt && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, mt.restart());
+          position: HN,
+          direction: FN
+        } = this.spawned, fN = this.spawned, rN = this.ring, dN = this.liveUntil <= this.time;
+        dN && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, rN.restart());
         const {
-          records: Ot,
-          recordBits: rt
-        } = mt, ft = bt.i, Kt = null === (pt = this.getColorGradients()) || void 0 === pt ? void 0 : pt[0], it = Kt ? Kt.color1 : this.color1, qt = Kt ? null !== (ht = Kt.color2) && void 0 !== ht ? ht : Kt.color1 : this.color2;
-        for (let Rt = 0; Rt < tt; Rt++) {
-          const tt = mt.freeSlot(this.time);
-          if (tt < 0) break;
-          const pt = (0, Lt.RandomRange)(this.minLifeTime, this.maxLifeTime),
-            ht = (0, Lt.RandomRange)(this.minEmitPower, this.maxEmitPower);
-          this.particleEmitterType.startPositionFunction(Ut, Gt, kt, !1), this.particleEmitterType.startDirectionFunction(Ut, et, kt, !1, this.inverseEmitterMatrix), 0 === ht ? et.set(0, 0, 0) : et.scaleInPlace(ht);
-          const At = (0, Lt.RandomRange)(this.minSize, this.maxSize);
-          Tt && 0 === Rt && (this.anchor[0] = Gt.x, this.anchor[1] = Gt.y, this.anchor[2] = Gt.z);
-          const Kt = tt * bt.f;
-          Ot[Kt + ft.position] = Gt.x - this.anchor[0] - this.shift[0], Ot[Kt + ft.position + 1] = Gt.y - this.anchor[1] - this.shift[1], Ot[Kt + ft.position + 2] = Gt.z - this.anchor[2] - this.shift[2], Ot[Kt + ft.time] = this.time - this.epoch, Ot[Kt + ft.direction] = et.x, Ot[Kt + ft.direction + 1] = et.y, Ot[Kt + ft.direction + 2] = et.z, Ot[Kt + ft.lifeTime] = pt, Ot[Kt + ft.size] = At, rt[Kt + ft.seed] = 4294967296 * Math.random() >>> 0;
-          const ot = Math.random();
-          Ot[Kt + ft.colour] = it.r + (qt.r - it.r) * ot, Ot[Kt + ft.colour + 1] = it.g + (qt.g - it.g) * ot, Ot[Kt + ft.colour + 2] = it.b + (qt.b - it.b) * ot, Ot[Kt + ft.colour + 3] = it.a + (qt.a - it.a) * ot;
-          const It = this.time + pt;
-          It > this.liveUntil && (this.liveUntil = It), mt.written(tt, It)
+          records: LN,
+          recordBits: BN
+        } = rN, jN = uN.h, TN = null === (nN = this.getColorGradients()) || void 0 === nN ? void 0 : nN[0], hN = TN ? TN.color1 : this.color1, RN = TN ? null !== (eN = TN.color2) && void 0 !== eN ? eN : TN.color1 : this.color2;
+        for (let ON = 0; ON < NN; ON++) {
+          const NN = rN.freeSlot(this.time);
+          if (NN < 0) break;
+          const nN = (0, tN.RandomRange)(this.minLifeTime, this.maxLifeTime),
+            eN = (0, tN.RandomRange)(this.minEmitPower, this.maxEmitPower);
+          this.particleEmitterType.startPositionFunction(KN, HN, fN, !1), this.particleEmitterType.startDirectionFunction(KN, FN, fN, !1, this.inverseEmitterMatrix), 0 === eN ? FN.set(0, 0, 0) : FN.scaleInPlace(eN);
+          const VN = (0, tN.RandomRange)(this.minSize, this.maxSize);
+          dN && 0 === ON && (this.anchor[0] = HN.x, this.anchor[1] = HN.y, this.anchor[2] = HN.z);
+          const TN = NN * uN.f;
+          LN[TN + jN.position] = HN.x - this.anchor[0] - this.shift[0], LN[TN + jN.position + 1] = HN.y - this.anchor[1] - this.shift[1], LN[TN + jN.position + 2] = HN.z - this.anchor[2] - this.shift[2], LN[TN + jN.time] = this.time - this.epoch, LN[TN + jN.direction] = FN.x, LN[TN + jN.direction + 1] = FN.y, LN[TN + jN.direction + 2] = FN.z, LN[TN + jN.lifeTime] = nN, LN[TN + jN.size] = VN, BN[TN + jN.seed] = 4294967296 * Math.random() >>> 0;
+          const XN = Math.random();
+          LN[TN + jN.colour] = hN.r + (RN.r - hN.r) * XN, LN[TN + jN.colour + 1] = hN.g + (RN.g - hN.g) * XN, LN[TN + jN.colour + 2] = hN.b + (RN.b - hN.b) * XN, LN[TN + jN.colour + 3] = hN.a + (RN.a - hN.a) * XN;
+          const YN = this.time + nN;
+          YN > this.liveUntil && (this.liveUntil = YN), rN.written(NN, YN)
         }
       }
     }
 
-    function it() {}
-    const qt = 5;
+    function hN() {}
+    const RN = 5;
 
-    function ot(tt, pt) {
-      const ht = [];
-      let Lt = 0;
-      for (const Rt of tt) Rt.isReady() || (Lt++, ht.length < qt && ht.push(`${pt} particle system ${Rt.name}`));
-      return Lt > ht.length && ht.push(`${Lt-ht.length} more ${pt} particle systems`), ht
+    function XN(NN, nN) {
+      const eN = [];
+      let tN = 0;
+      for (const ON of NN) ON.isReady() || (tN++, eN.length < RN && eN.push(`${nN} particle system ${ON.name}`));
+      return tN > eN.length && eN.push(`${tN-eN.length} more ${nN} particle systems`), eN
     }
 
-    function It(tt) {
-      return void 0 !== tt.position
+    function YN(NN) {
+      return void 0 !== NN.position
     }
   },
-  57772: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Kt,
-      g: () => Ut,
-      i: () => bt,
-      m: () => et
+  57842: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => TN,
+      g: () => KN,
+      j: () => uN,
+      k: () => FN
     });
-    var Lt = ht(41327),
-      Rt = ht(43006),
-      At = ht(43e3);
+    var tN = eN(41361),
+      ON = eN(43031),
+      VN = eN(43026);
 
-    function bt(tt, pt, ht, Lt) {
-      const Rt = At.w;
-      pt.fill(0), tt.gravity.toArray(pt, Rt.gravity), tt.colorDead.toArray(pt, Rt.colorDead), ht[Rt.ramp] = tt.useRampGradients ? 1 : 0;
-      const bt = tt.getColorGradients(),
-        Ut = Tt(tt, bt, "colour", Lt);
-      ht[Rt.colorCount] = Ut;
-      for (let At = 0; At < Ut; At++) {
-        var Gt;
-        const tt = bt[Ot(bt, At)];
-        pt[Rt.colorPositions + At] = tt.gradient, tt.color1.toArray(pt, Rt.color1 + 4 * At), (null !== (Gt = tt.color2) && void 0 !== Gt ? Gt : tt.color1).toArray(pt, Rt.color2 + 4 * At)
+    function uN(NN, nN, eN, tN) {
+      const ON = VN.t;
+      nN.fill(0), NN.gravity.toArray(nN, ON.gravity), NN.colorDead.toArray(nN, ON.colorDead), eN[ON.ramp] = NN.useRampGradients ? 1 : 0;
+      const uN = NN.getColorGradients(),
+        KN = dN(NN, uN, "colour", tN);
+      eN[ON.colorCount] = KN;
+      for (let VN = 0; VN < KN; VN++) {
+        var HN;
+        const NN = uN[LN(uN, VN)];
+        nN[ON.colorPositions + VN] = NN.gradient, NN.color1.toArray(nN, ON.color1 + 4 * VN), (null !== (HN = NN.color2) && void 0 !== HN ? HN : NN.color1).toArray(nN, ON.color2 + 4 * VN)
       }
-      const et = tt.getVelocityGradients(),
-        kt = Tt(tt, et, "sK", Lt);
-      ht[Rt.velocityCount] = kt;
-      for (let At = 0; At < kt; At++) qt(pt, Rt.sK + 4 * At, et[Ot(et, At)]);
-      const mt = tt.useRampGradients ? tt.getColorRemapGradients() : null,
-        rt = Tt(tt, mt, "colour remap", Lt);
-      ht[Rt.remapCount] = rt;
-      for (let At = 0; At < rt; At++) qt(pt, Rt.remap + 4 * At, mt[Ot(mt, At)])
+      const FN = NN.getVelocityGradients(),
+        fN = dN(NN, FN, "oT", tN);
+      eN[ON.velocityCount] = fN;
+      for (let VN = 0; VN < fN; VN++) RN(nN, ON.oT + 4 * VN, FN[LN(FN, VN)]);
+      const rN = NN.useRampGradients ? NN.getColorRemapGradients() : null,
+        BN = dN(NN, rN, "colour remap", tN);
+      eN[ON.remapCount] = BN;
+      for (let VN = 0; VN < BN; VN++) RN(nN, ON.remap + 4 * VN, rN[LN(rN, VN)])
     }
 
-    function Ut() {
+    function KN() {
       return {
         key: [],
-        texels: new Uint8Array(4 * At.m)
+        texels: new Uint8Array(4 * VN.i)
       }
     }
-    const Gt = [];
+    const HN = [];
 
-    function et(tt, pt) {
-      return kt(tt, Gt), !it(Gt, pt.key) && (pt.key.length = 0, pt.key.push(...Gt), pt.key.length > 0 && function(tt, pt) {
-        for (let ht = 0; ht < At.m; ht++) Rt.i.GetCurrentGradient(ht / At.m, tt, ((tt, pt, ht) => {
-          Lt.Color3.LerpToRef(tt.color, pt.color, ht, mt)
-        })), pt[4 * ht] = 255 * mt.r, pt[4 * ht + 1] = 255 * mt.g, pt[4 * ht + 2] = 255 * mt.b, pt[4 * ht + 3] = 255
-      }(tt.getRampGradients(), pt.texels), !0)
+    function FN(NN, nN) {
+      return fN(NN, HN), !hN(HN, nN.key) && (nN.key.length = 0, nN.key.push(...HN), nN.key.length > 0 && function(NN, nN) {
+        for (let eN = 0; eN < VN.i; eN++) ON.l.GetCurrentGradient(eN / VN.i, NN, ((NN, nN, eN) => {
+          tN.Color3.LerpToRef(NN.color, nN.color, eN, rN)
+        })), nN[4 * eN] = 255 * rN.r, nN[4 * eN + 1] = 255 * rN.g, nN[4 * eN + 2] = 255 * rN.b, nN[4 * eN + 3] = 255
+      }(NN.getRampGradients(), nN.texels), !0)
     }
 
-    function kt(tt, pt) {
-      pt.length = 0;
-      const ht = tt.useRampGradients ? tt.getRampGradients() : null;
-      if (null !== ht && void 0 !== ht && ht.length) {
-        pt.push(ht.length);
-        for (const tt of ht) pt.push(tt.gradient, tt.color.r, tt.color.g, tt.color.b)
+    function fN(NN, nN) {
+      nN.length = 0;
+      const eN = NN.useRampGradients ? NN.getRampGradients() : null;
+      if (null !== eN && void 0 !== eN && eN.length) {
+        nN.push(eN.length);
+        for (const NN of eN) nN.push(NN.gradient, NN.color.r, NN.color.g, NN.color.b)
       }
     }
-    const mt = new Lt.Color3;
+    const rN = new tN.Color3;
 
-    function Tt(tt, pt, ht, Lt) {
-      return pt ? pt.length > At.d ? (Lt(`particleStops:${ht}`, `GPU particles use the first 2 and last ${At.d-2} of more than ${At.d} ${ht} gradient stops (${tt.name})`), At.d) : pt.length : 0
+    function dN(NN, nN, eN, tN) {
+      return nN ? nN.length > VN.b ? (tN(`particleStops:${eN}`, `GPU particles use the first 2 and last ${VN.b-2} of more than ${VN.b} ${eN} gradient stops (${NN.name})`), VN.b) : nN.length : 0
     }
 
-    function Ot(tt, pt) {
-      return pt < 2 || tt.length <= At.d ? pt : tt.length - At.d + pt
+    function LN(NN, nN) {
+      return nN < 2 || NN.length <= VN.b ? nN : NN.length - VN.b + nN
     }
-    const rt = new Float32Array(At.s),
-      ft = new Uint32Array(rt.buffer);
+    const BN = new Float32Array(VN.n),
+      jN = new Uint32Array(BN.buffer);
 
-    function Kt(tt, pt, ht) {
-      return bt(tt, rt, ft, ht), pt && it(ft, pt) ? null : ft.slice()
+    function TN(NN, nN, eN) {
+      return uN(NN, BN, jN, eN), nN && hN(jN, nN) ? null : jN.slice()
     }
 
-    function it(tt, pt) {
-      if (tt.length !== pt.length) return !1;
-      for (let ht = 0; ht < tt.length; ht++)
-        if (tt[ht] !== pt[ht]) return !1;
+    function hN(NN, nN) {
+      if (NN.length !== nN.length) return !1;
+      for (let eN = 0; eN < NN.length; eN++)
+        if (NN[eN] !== nN[eN]) return !1;
       return !0
     }
 
-    function qt(tt, pt, ht) {
-      var Lt;
-      tt[pt] = ht.gradient, tt[pt + 1] = ht.factor1, tt[pt + 2] = null !== (Lt = ht.factor2) && void 0 !== Lt ? Lt : ht.factor1
+    function RN(NN, nN, eN) {
+      var tN;
+      NN[nN] = eN.gradient, NN[nN + 1] = eN.factor1, NN[nN + 2] = null !== (tN = eN.factor2) && void 0 !== tN ? tN : eN.factor1
     }
   },
-  45962: (tt, pt, ht) => {
-    function Lt(tt, pt, ht) {
-      const Lt = pt * pt * 4,
-        Rt = tt[0].layers,
-        At = Rt * (tt.length - 1) + tt[tt.length - 1].layers,
-        bt = new Uint8Array(At * Lt);
-      tt.forEach(((pt, ht) => {
-        const At = ht + 1 < tt.length ? Math.min(pt.layers, Rt) : pt.layers;
-        bt.set(new Uint8Array(pt.pixels.buffer, pt.pixels.byteOffset, At * Lt), ht * Rt * Lt)
+  45871: (NN, nN, eN) => {
+    function tN(NN, nN, eN) {
+      const tN = nN * nN * 4,
+        ON = NN[0].layers,
+        VN = ON * (NN.length - 1) + NN[NN.length - 1].layers,
+        uN = new Uint8Array(VN * tN);
+      NN.forEach(((nN, eN) => {
+        const VN = eN + 1 < NN.length ? Math.min(nN.layers, ON) : nN.layers;
+        uN.set(new Uint8Array(nN.pixels.buffer, nN.pixels.byteOffset, VN * tN), eN * ON * tN)
       }));
-      const Ut = Math.max(1, Math.min(At, ht || At));
-      if (Ut === At) return [{
-        pixels: bt,
-        layers: At
+      const KN = Math.max(1, Math.min(VN, eN || VN));
+      if (KN === VN) return [{
+        pixels: uN,
+        layers: VN
       }];
-      const Gt = [];
-      for (let et = 0; et < At; et += Ut) {
-        const tt = Math.min(At, et + Ut);
-        Gt.push({
-          pixels: bt.slice(et * Lt, tt * Lt),
-          layers: tt - et
+      const HN = [];
+      for (let FN = 0; FN < VN; FN += KN) {
+        const NN = Math.min(VN, FN + KN);
+        HN.push({
+          pixels: uN.slice(FN * tN, NN * tN),
+          layers: NN - FN
         })
       }
-      return Gt
+      return HN
     }
-    ht.d(pt, {
-      e: () => Lt,
-      f: () => At
+    eN.d(nN, {
+      b: () => tN,
+      d: () => VN
     });
-    const Rt = new WeakMap;
+    const ON = new WeakMap;
 
-    function At(tt, pt, ht) {
-      var Lt, At;
-      const bt = null !== (Lt = Rt.get(tt)) && void 0 !== Lt ? Lt : new Map;
-      Rt.set(tt, bt);
-      const Ut = null !== (At = bt.get(pt[0])) && void 0 !== At ? At : [];
-      bt.set(pt[0], Ut);
-      const Gt = Ut.find((tt => tt.urls.length === pt.length && tt.urls.every(((tt, ht) => tt === pt[ht]))));
-      if (Gt) return Gt.built;
-      const et = {
-        urls: [...pt],
-        built: ht()
+    function VN(NN, nN, eN) {
+      var tN, VN;
+      const uN = null !== (tN = ON.get(NN)) && void 0 !== tN ? tN : new Map;
+      ON.set(NN, uN);
+      const KN = null !== (VN = uN.get(nN[0])) && void 0 !== VN ? VN : [];
+      uN.set(nN[0], KN);
+      const HN = KN.find((NN => NN.urls.length === nN.length && NN.urls.every(((NN, eN) => NN === nN[eN]))));
+      if (HN) return HN.built;
+      const FN = {
+        urls: [...nN],
+        built: eN()
       };
-      return Ut.push(et), et.built.catch((() => {
-        Ut.splice(Ut.indexOf(et), 1)
-      })), et.built
+      return KN.push(FN), FN.built.catch((() => {
+        KN.splice(KN.indexOf(FN), 1)
+      })), FN.built
     }
   },
-  43022: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      e: () => Rt,
-      f: () => Gt,
-      i: () => mt
+  43040: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN,
+      d: () => ON,
+      f: () => HN,
+      j: () => rN
     });
-    var Lt = ht(41323);
-    const Rt = 0,
-      At = 3,
-      bt = 4,
-      Ut = new Map([
-        [Rt, Lt.b.ALPHA_ONEONE],
-        [1, Lt.b.ALPHA_COMBINE],
-        [2, Lt.b.ALPHA_ADD],
-        [At, Lt.b.ALPHA_MULTIPLY],
-        [-1, Lt.b.ALPHA_SUBTRACT]
+    var tN = eN(41356);
+    const ON = 0,
+      VN = 3,
+      uN = 4,
+      KN = new Map([
+        [ON, tN.e.ALPHA_ONEONE],
+        [1, tN.e.ALPHA_COMBINE],
+        [2, tN.e.ALPHA_ADD],
+        [VN, tN.e.ALPHA_MULTIPLY],
+        [-1, tN.e.ALPHA_SUBTRACT]
       ]);
 
-    function Gt(tt) {
-      var pt;
-      return null !== (pt = Ut.get(tt)) && void 0 !== pt ? pt : tt
+    function HN(NN) {
+      var nN;
+      return null !== (nN = KN.get(NN)) && void 0 !== nN ? nN : NN
     }
-    const et = [At, 2],
-      kt = new Map;
+    const FN = [VN, 2],
+      fN = new Map;
 
-    function mt(tt) {
-      if (tt === bt) return et;
-      let pt = kt.get(tt);
-      return pt || (pt = [tt], kt.set(tt, pt)), pt
+    function rN(NN) {
+      if (NN === uN) return FN;
+      let nN = fN.get(NN);
+      return nN || (nN = [NN], fN.set(NN, nN)), nN
     }
   },
-  57766: (tt, pt, ht) => {
-    function Lt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-      const pt = new Set;
-      return (ht, Lt) => {
-        pt.has(ht) || (pt.add(ht), console.warn(tt + Lt))
+  57836: (NN, nN, eN) => {
+    function tN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+      const nN = new Set;
+      return (eN, tN) => {
+        nN.has(eN) || (nN.add(eN), console.warn(NN + tN))
       }
     }
-    ht.d(pt, {
-      c: () => Lt
+    eN.d(nN, {
+      b: () => tN
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

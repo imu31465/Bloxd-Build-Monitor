@@ -1,260 +1,260 @@
 export const id = 246;
 export const ids = [245, 246];
 export const modules = {
-  37208: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CAPPED_COUNTS_VISIT_CAP: () => At,
-      reportCappedWasmFailure: () => Gt,
-      reportUncappedWasmFailure: () => Ut,
-      reportWasmCrash: () => Rt,
-      reportWasmFailure: () => bt
+  37233: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      CAPPED_COUNTS_VISIT_CAP: () => VN,
+      reportCappedWasmFailure: () => HN,
+      reportUncappedWasmFailure: () => KN,
+      reportWasmCrash: () => ON,
+      reportWasmFailure: () => uN
     });
-    var Lt = ht(2215);
+    var tN = eN(2196);
 
-    function Rt(tt) {
-      (0, Lt.reportClientError)("wasm_load", tt.message, tt.code)
+    function ON(NN) {
+      (0, tN.reportClientError)("wasm_load", NN.message, NN.code)
     }
-    const At = Lt.MAX_ERRORS_PER_VISIT - 4;
+    const VN = tN.MAX_ERRORS_PER_VISIT - 4;
 
-    function bt(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, Lt.MAX_ERRORS_PER_VISIT, {
-        context: Rt
+    function uN(NN, nN, eN, ON) {
+      (0, tN.reportClientError)(NN, nN, eN, !1, tN.MAX_ERRORS_PER_VISIT, {
+        context: ON
       })
     }
 
-    function Ut(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, 1 / 0, {
-        context: Rt
+    function KN(NN, nN, eN, ON) {
+      (0, tN.reportClientError)(NN, nN, eN, !1, 1 / 0, {
+        context: ON
       })
     }
 
-    function Gt(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, At, {
-        context: Rt
+    function HN(NN, nN, eN, ON) {
+      (0, tN.reportClientError)(NN, nN, eN, !1, VN, {
+        context: ON
       })
     }
   },
-  39658: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Bt,
-      h: () => Ct,
-      k: () => jt,
-      n: () => Dt
+  39634: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => iN,
+      f: () => bN,
+      j: () => GN,
+      k: () => wN
     });
-    var Lt = ht(39680),
-      Rt = ht(3042),
-      At = ht(39708),
-      bt = ht(3050),
-      Ut = ht(37208),
-      Gt = ht(2230),
-      et = ht(5371),
-      kt = ht(5624),
-      mt = ht(5619),
-      Tt = ht(39662),
-      Ot = ht(2215),
-      rt = ht(39671),
-      ft = ht(39677),
-      Kt = ht(3038);
-    let it = !1;
-    const qt = 40;
-    var ot = ht(969),
-      It = ht(5959);
-    const Qt = "bloxdWasmFailureReported";
+    var tN = eN(39655),
+      ON = eN(3143),
+      VN = eN(39674),
+      uN = eN(3145),
+      KN = eN(37233),
+      HN = eN(2228),
+      FN = eN(5440),
+      fN = eN(5702),
+      rN = eN(5695),
+      dN = eN(39641),
+      LN = eN(2196),
+      BN = eN(39648),
+      jN = eN(39653),
+      TN = eN(3140);
+    let hN = !1;
+    const RN = 40;
+    var XN = eN(997),
+      YN = eN(6060);
+    const gN = "bloxdWasmFailureReported";
 
-    function Yt() {
+    function JN() {
       return "undefined" === typeof WebAssembly
     }
 
-    function Bt() {
-      return (0, Lt.e)()
+    function iN() {
+      return (0, tN.g)()
     }
 
-    function Dt() {
-      if (Yt()) return "this browser has no WebAssembly";
-      const tt = (0, Rt.k)();
-      return "compile" === tt || "instantiate" === tt ? `the core wasm didn't load here (${(0,Rt.h)()})` : null
+    function wN() {
+      if (JN()) return "this browser has no WebAssembly";
+      const NN = (0, ON.m)();
+      return "compile" === NN || "instantiate" === NN ? `the core wasm didn't load here (${(0,ON.g)()})` : null
     }
-    async function Mt(tt) {
-      return await (0, ot.j)(), await (0, At.f)(At.e, void 0, tt)
+    async function ZN(NN) {
+      return await (0, XN.o)(), await (0, VN.e)(VN.d, void 0, NN)
     }
 
-    function Ct() {
-      Yt() || (0, It.g)((() => {
-        Mt()
+    function bN() {
+      JN() || (0, YN.c)((() => {
+        ZN()
       }))
     }
 
-    function jt() {
-      if (Yt()) return async () => ((0, et.f)("unsupported", 0), lt("unsupported", "This browser has no WebAssembly"), !1);
-      const tt = {
+    function GN() {
+      if (JN()) return async () => ((0, FN.i)("unsupported", 0), sN("unsupported", "This browser has no WebAssembly"), !1);
+      const NN = {
         reloadFailedDownload: !0
       };
-      return Mt(tt), async () => {
-        var pt;
-        const ht = performance.now();
-        await Mt(tt);
-        const Lt = (performance.now() - ht) / 1e3;
-        if ((0, Rt.R)()) return (0, et.f)("ready", Lt), it || (it = !0, (0, Rt.V)((() => {
-          if ("call" !== (0, Rt.k)()) return;
-          const tt = (0, Rt.j)(),
-            pt = (0, Tt.o)(tt, Rt.A, Rt._),
-            ht = (0, Rt.o)().buffer.byteLength,
-            Lt = (0, Tt.h)(pt.kind, pt.refusedBytes),
-            At = Lt ? "alloc_failed" : pt.kind,
-            bt = (0, rt.h)(ht),
-            Ut = Lt ? `_r${Math.floor(Math.log2(pt.refusedBytes))}` : "",
-            Gt = (0, Kt.c)();
-          null === Gt && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
-          const et = new Error((0, ft.b)(tt, ht, pt));
-          if (tt instanceof Error && void 0 !== tt.stack) {
-            const pt = tt.stack.split("\n"),
-              ht = pt.length > qt ? [...pt.slice(0, qt / 2), ...pt.slice(-qt / 2)] : pt;
-            et.stack = ht.join("\n")
-          }(0, Ot.reportClientError)("wasm_load", et, `wasm_call_${At}_${null!==Gt&&void 0!==Gt?Gt:"unnamed"}_m${bt}${Ut}`)
-        }))), (0, bt.T)(At.e.url()) && (0, Gt.b)((() => {
-          (0, Ut.reportCappedWasmFailure)("wasm_load", kt.c.message, kt.c.code)
+      return ZN(NN), async () => {
+        var nN;
+        const eN = performance.now();
+        await ZN(NN);
+        const tN = (performance.now() - eN) / 1e3;
+        if ((0, ON.K)()) return (0, FN.i)("ready", tN), hN || (hN = !0, (0, ON.R)((() => {
+          if ("call" !== (0, ON.m)()) return;
+          const NN = (0, ON.l)(),
+            nN = (0, dN.m)(NN, ON.B, ON.Z),
+            eN = (0, ON.p)().buffer.byteLength,
+            tN = (0, dN.f)(nN.kind, nN.refusedBytes),
+            VN = tN ? "alloc_failed" : nN.kind,
+            uN = (0, BN.g)(eN),
+            KN = tN ? `_r${Math.floor(Math.log2(nN.refusedBytes))}` : "",
+            HN = (0, TN.e)();
+          null === HN && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
+          const FN = new Error((0, jN.e)(NN, eN, nN));
+          if (NN instanceof Error && void 0 !== NN.stack) {
+            const nN = NN.stack.split("\n"),
+              eN = nN.length > RN ? [...nN.slice(0, RN / 2), ...nN.slice(-RN / 2)] : nN;
+            FN.stack = eN.join("\n")
+          }(0, LN.reportClientError)("wasm_load", FN, `wasm_call_${VN}_${null!==HN&&void 0!==HN?HN:"unnamed"}_m${uN}${KN}`)
+        }))), (0, uN.V)(VN.d.url()) && (0, HN.d)((() => {
+          (0, KN.reportCappedWasmFailure)("wasm_load", fN.b.message, fN.b.code)
         })), !0;
-        const ot = mt.b[null !== (pt = (0, Rt.k)()) && void 0 !== pt ? pt : "call"];
-        return (0, et.f)(ot, Lt), lt(ot, (0, Rt.h)()), !1
+        const XN = rN.e[null !== (nN = (0, ON.m)()) && void 0 !== nN ? nN : "call"];
+        return (0, FN.i)(XN, tN), sN(XN, (0, ON.g)()), !1
       }
     }
 
-    function lt(tt, pt) {
-      (0, mt.f)(Qt, `Bloxd wasm ${tt}, so the game can't start: ${pt}`, pt, tt)
+    function sN(NN, nN) {
+      (0, rN.k)(gN, `Bloxd wasm ${NN}, so the game can't start: ${nN}`, nN, NN)
     }
   },
-  39677: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      c: () => et,
-      f: () => bt,
-      i: () => mt
+  39653: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      h: () => FN,
+      k: () => uN,
+      o: () => rN
     });
-    var Lt = ht(39662),
-      Rt = ht(9);
-    const At = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var tN = eN(39641),
+      ON = eN(12);
+    const VN = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function bt(tt) {
-      if (tt instanceof WebAssembly.RuntimeError) return !0;
-      const pt = tt instanceof Error ? tt.stack : void 0;
-      return "string" === typeof pt && At.test(pt)
+    function uN(NN) {
+      if (NN instanceof WebAssembly.RuntimeError) return !0;
+      const nN = NN instanceof Error ? NN.stack : void 0;
+      return "string" === typeof nN && VN.test(nN)
     }
 
-    function Ut(tt, pt, ht) {
-      var Rt;
-      const bt = tt instanceof Error ? tt.name : "thrown",
-        Ut = (tt instanceof Error && null !== (Rt = tt.stack) && void 0 !== Rt ? Rt : "").split("\n").filter((tt => At.test(tt))).slice(0, 8).map((tt => tt.trim())),
-        Gt = null === pt ? "wasm memory unknown" : `wasm memory ${Math.round(pt/2**20)} MB`,
-        et = null === ht.panic ? "" : `, panic: ${(0,Lt.l)(ht.panic)}`,
-        kt = `${bt}: ${tt instanceof Error?tt.message:String(tt)}`;
-      return `${(0,Lt.q)(ht.kind,ht.refusedBytes)} ${kt} (${Gt})${et}${Ut.length>0?` | ${Ut.join(" < ")}`:""}`
+    function KN(NN, nN, eN) {
+      var ON;
+      const uN = NN instanceof Error ? NN.name : "thrown",
+        KN = (NN instanceof Error && null !== (ON = NN.stack) && void 0 !== ON ? ON : "").split("\n").filter((NN => VN.test(NN))).slice(0, 8).map((NN => NN.trim())),
+        HN = null === nN ? "wasm memory unknown" : `wasm memory ${Math.round(nN/2**20)} MB`,
+        FN = null === eN.panic ? "" : `, panic: ${(0,tN.j)(eN.panic)}`,
+        fN = `${uN}: ${NN instanceof Error?NN.message:String(NN)}`;
+      return `${(0,tN.p)(eN.kind,eN.refusedBytes)} ${fN} (${HN})${FN}${KN.length>0?` | ${KN.join(" < ")}`:""}`
     }
-    const Gt = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const HN = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function et(tt) {
-      var pt;
-      let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(tt instanceof Error) || !Gt.test(tt.message)) return {};
-      if (!("detached" in ht)) return {
+    function FN(NN) {
+      var nN;
+      let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(NN instanceof Error) || !HN.test(NN.message)) return {};
+      if (!("detached" in eN)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, Rt.R)(null === (pt = (0, Rt.N)(ht, "detached")) || void 0 === pt ? void 0 : pt.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, ON.O)(null === (nN = (0, ON.I)(eN, "detached")) || void 0 === nN ? void 0 : nN.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const kt = 500;
+    const fN = 500;
 
-    function mt(tt) {
-      let pt = "[object Object]";
+    function rN(NN) {
+      let nN = "[object Object]";
       try {
-        pt = String(tt)
+        nN = String(NN)
       } catch {}
-      if ("[object Object]" !== pt) return pt;
+      if ("[object Object]" !== nN) return nN;
       try {
-        var ht, Lt;
-        return null !== (ht = null === (Lt = JSON.stringify(tt)) || void 0 === Lt ? void 0 : Lt.slice(0, kt)) && void 0 !== ht ? ht : pt
+        var eN, tN;
+        return null !== (eN = null === (tN = JSON.stringify(NN)) || void 0 === tN ? void 0 : tN.slice(0, fN)) && void 0 !== eN ? eN : nN
       } catch {
-        return pt
+        return nN
       }
     }
   },
-  39739: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/bloxd_wasm_bg.4d33b17341ed45975e7b.wasm"
+  39706: (NN, nN, eN) => {
+    NN.exports = eN.p + "static/media/bloxd_wasm_bg.b642dee216a55e2a5cc0.wasm"
   },
-  39699: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/bloxd_wasm_textures_bg.90ad35b7f6fe7a5f4212.wasm"
+  39672: (NN, nN, eN) => {
+    NN.exports = eN.p + "static/media/bloxd_wasm_textures_bg.e482fd22278b390dd32f.wasm"
   },
-  39712: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      qt: () => Lt,
-      EnvelopeKind: () => Rt,
-      ip: () => At,
-      PhysicsEngine: () => bt,
-      oh: () => Ut,
-      SL: () => Gt,
-      TR: () => et,
-      SR: () => kt,
-      fA: () => mt,
-      BG: () => Tt,
-      EG: () => Ot,
-      le: () => rt,
-      ve: () => ft,
-      ym: () => Kt,
-      default: () => Dp,
-      initSync: () => Bp,
-      Nm: () => it,
-      wm: () => qt,
-      xm: () => ot,
-      Hm: () => It,
-      Vm: () => Qt,
-      zm: () => Yt,
-      am: () => Bt,
-      Em: () => Dt,
-      Sm: () => Mt,
-      Jm: () => Ct,
-      tT: () => jt,
-      pT: () => lt,
-      hT: () => Xt,
-      LT: () => st,
-      RT: () => dt
+  39680: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      IN: () => tN,
+      EnvelopeKind: () => ON,
+      AN: () => VN,
+      PhysicsEngine: () => uN,
+      en: () => KN,
+      ve: () => HN,
+      le: () => FN,
+      qt: () => fN,
+      NO: () => rN,
+      TO: () => dN,
+      UV: () => LN,
+      Nu: () => BN,
+      LH: () => jN,
+      MH: () => TN,
+      default: () => wn,
+      initSync: () => Jn,
+      OF: () => hN,
+      xf: () => RN,
+      Or: () => XN,
+      Pr: () => YN,
+      Er: () => gN,
+      mr: () => JN,
+      Wr: () => iN,
+      zr: () => wN,
+      qr: () => ZN,
+      Ar: () => bN,
+      Nd: () => GN,
+      td: () => sN,
+      Od: () => cN,
+      Vd: () => oN,
+      ud: () => yN
     });
-    class Lt {
+    class tN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, ut.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, MN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.UEno(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.tcbN(NN, 0)
       }
-      AT() {
-        const tt = Ip.HCSB(this.__wbg_ptr);
-        if (tt[2]) throw Op(tt[1]);
-        return tt[0] >>> 0
+      Kd() {
+        const NN = Xn.ieGX(this.__wbg_ptr);
+        if (NN[2]) throw dn(NN[1]);
+        return NN[0] >>> 0
       }
       capacity() {
-        return Ip.ZIDe(this.__wbg_ptr) >>> 0
+        return Xn.bPTr(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const tt = Ip.JeyI();
-        return this.__wbg_ptr = tt, ut.register(this, this.__wbg_ptr, this), this
+        const NN = Xn.dDww();
+        return this.__wbg_ptr = NN, MN.register(this, this.__wbg_ptr, this), this
       }
-      bT() {
-        return Ip.CLYz(this.__wbg_ptr) >>> 0
+      Hd() {
+        return Xn.C470(this.__wbg_ptr) >>> 0
       }
-      UT(tt) {
-        const pt = Ip.EzB3(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      Fd(NN) {
+        const nN = Xn.KMV7(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
-      GT(tt) {
-        const pt = Ip.Te1F(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      fd(NN) {
+        const nN = Xn.PesM(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
     }
-    Symbol.dispose && (Lt.prototype[Symbol.dispose] = Lt.prototype.free);
-    const Rt = Object.freeze({
+    Symbol.dispose && (tN.prototype[Symbol.dispose] = tN.prototype.free);
+    const ON = Object.freeze({
       Js: 0,
       0: "Js",
       Error: 1,
@@ -276,1078 +276,1078 @@ export const modules = {
       StringType: 16,
       16: "StringType"
     });
-    class At {
+    class VN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Pt.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, DN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.QJ1z(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.sHEW(NN, 0)
       }
-      mT(tt, pt) {
-        const ht = Ip.X53d(this.__wbg_ptr, tt, pt);
-        if (ht[2]) throw Op(ht[1]);
-        return ht[0] >>> 0
+      Ld(NN, nN) {
+        const eN = Xn.FRs0(this.__wbg_ptr, NN, nN);
+        if (eN[2]) throw dn(eN[1]);
+        return eN[0] >>> 0
       }
-      TT(tt) {
-        const pt = Ip.N9NY(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      Bd(NN) {
+        const nN = Xn.I2ii(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
-      OT() {
-        Ip.Wzvi(this.__wbg_ptr)
+      jd() {
+        Xn.ZZUw(this.__wbg_ptr)
       }
-      static rT() {
-        return Ip.nkgB() >>> 0
+      static Td() {
+        return Xn.DuKc() >>> 0
       }
-      fT() {
-        return Ip.rvx5(this.__wbg_ptr) >>> 0
+      hd() {
+        return Xn.JpIs(this.__wbg_ptr) >>> 0
       }
-      KT() {
-        const tt = Ip.nqKp(this.__wbg_ptr);
-        return 0 === tt[0] ? void 0 : tt[1]
+      Rd() {
+        const NN = Xn.Z4yJ(this.__wbg_ptr);
+        return 0 === NN[0] ? void 0 : NN[1]
       }
-      iT() {
-        return Ip.izRF(this.__wbg_ptr) >>> 0
+      Xd() {
+        return Xn.wYSE(this.__wbg_ptr) >>> 0
       }
-      qT() {
-        return Ip.Witc(this.__wbg_ptr) >>> 0
+      Yd() {
+        return Xn.fTdm(this.__wbg_ptr) >>> 0
       }
-      static kT() {
-        return Ip.yecZ() >>> 0
+      static dd() {
+        return Xn.ohLF() >>> 0
       }
       constructor() {
-        const tt = Ip.HNOX();
-        return this.__wbg_ptr = tt, Pt.register(this, this.__wbg_ptr, this), this
+        const NN = Xn.Tjln();
+        return this.__wbg_ptr = NN, DN.register(this, this.__wbg_ptr, this), this
       }
-      oT() {
-        return Ip.QHWs(this.__wbg_ptr) >>> 0
+      Jd() {
+        return Xn.Pe7V(this.__wbg_ptr) >>> 0
       }
-      IT() {
-        return Ip.eo0p(this.__wbg_ptr) >>> 0
+      wd() {
+        return Xn.ayzQ(this.__wbg_ptr) >>> 0
       }
-      QT() {
-        return Ip.PpRE(this.__wbg_ptr) >>> 0
+      Zd() {
+        return Xn.aPIz(this.__wbg_ptr) >>> 0
       }
-      eT(tt) {
-        return Ip.kyie(this.__wbg_ptr, tt) >>> 0
+      rd(NN) {
+        return Xn.jsP9(this.__wbg_ptr, NN) >>> 0
       }
-      reserve(tt, pt) {
-        const ht = Ip.mv16(this.__wbg_ptr, tt, pt);
-        if (ht[1]) throw Op(ht[0])
+      reserve(NN, nN) {
+        const eN = Xn.sTpq(this.__wbg_ptr, NN, nN);
+        if (eN[1]) throw dn(eN[0])
       }
-      DT(tt, pt) {
-        const ht = ep(tt, Ip.PgOQ),
-          Lt = Qp;
-        Ip.iKN5(this.__wbg_ptr, ht, Lt, pt)
+      sd(NN, nN) {
+        const eN = Hn(NN, Xn.iBIx),
+          tN = Yn;
+        Xn.C55V(this.__wbg_ptr, eN, tN, nN)
       }
       text() {
-        let tt, pt;
+        let NN, nN;
         try {
-          const ht = Ip.PYcT(this.__wbg_ptr);
-          return tt = ht[0], pt = ht[1], St(ht[0], ht[1])
+          const eN = Xn.Tg9P(this.__wbg_ptr);
+          return NN = eN[0], nN = eN[1], zN(eN[0], eN[1])
         } finally {
-          Ip.y7pL(tt, pt, 1)
+          Xn.ojlu(NN, nN, 1)
         }
       }
     }
-    Symbol.dispose && (At.prototype[Symbol.dispose] = At.prototype.free);
-    class bt {
+    Symbol.dispose && (VN.prototype[Symbol.dispose] = VN.prototype.free);
+    class uN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, gt.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, pN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.tlbR(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.NJTI(NN, 0)
       }
-      CT(tt, pt) {
-        wt(pt, Lt);
-        const ht = Ip.f1hQ(this.__wbg_ptr, tt, pt.__wbg_ptr);
-        if (ht[2]) throw Op(ht[1]);
-        return ht[0] >>> 0
+      yd(NN, nN) {
+        lN(nN, tN);
+        const eN = Xn.i1lb(this.__wbg_ptr, NN, nN.__wbg_ptr);
+        if (eN[2]) throw dn(eN[1]);
+        return eN[0] >>> 0
       }
-      jT() {
-        const tt = Ip.Xedh(this.__wbg_ptr);
-        if (tt[1]) throw Op(tt[0])
+      Cd() {
+        const NN = Xn.pmOW(this.__wbg_ptr);
+        if (NN[1]) throw dn(NN[0])
       }
-      dT(tt, pt, ht, Lt, Rt, At, bt, Gt, et, kt, mt) {
-        wt(tt, Ut);
-        const Tt = Ip.rn9m(this.__wbg_ptr, tt.__wbg_ptr, pt, ht, Lt, Rt, At, bt, Gt, et, kt, mt);
-        if (Tt[2]) throw Op(Tt[1]);
-        return Tt[0]
+      vd(NN, nN, eN, tN, ON, VN, uN, HN, FN, fN, rN) {
+        lN(NN, KN);
+        const dN = Xn.kkje(this.__wbg_ptr, NN.__wbg_ptr, nN, eN, tN, ON, VN, uN, HN, FN, fN, rN);
+        if (dN[2]) throw dn(dN[1]);
+        return dN[0]
       }
-      WT() {
-        const tt = Ip.zGvz(this.__wbg_ptr);
-        var pt = xt(tt[0], tt[1]).slice();
-        return Ip.y7pL(tt[0], 8 * tt[1], 8), pt
+      Id() {
+        const NN = Xn.bGWE(this.__wbg_ptr);
+        var nN = xN(NN[0], NN[1]).slice();
+        return Xn.ojlu(NN[0], 8 * NN[1], 8), nN
       }
-      uT() {
-        return Ip.UbDk(this.__wbg_ptr) >>> 0
+      Sd() {
+        return Xn.nwsC(this.__wbg_ptr) >>> 0
       }
-      PT() {
-        return Ip.XFFh(this.__wbg_ptr) >>> 0
+      kd() {
+        return Xn.xinB(this.__wbg_ptr) >>> 0
       }
-      gT() {
-        return Ip.WSHb(this.__wbg_ptr) >>> 0
+      Ud() {
+        return Xn.WhI1(this.__wbg_ptr) >>> 0
       }
-      constructor(tt, pt, ht, Lt, Rt, At, bt, Ut) {
-        const Gt = Ip.Z836(tt, pt, ht, Lt, Rt, At, bt, Ut);
-        if (Gt[2]) throw Op(Gt[1]);
-        return this.__wbg_ptr = Gt[0], gt.register(this, this.__wbg_ptr, this), this
+      constructor(NN, nN, eN, tN, ON, VN, uN, KN) {
+        const HN = Xn.ns6F(NN, nN, eN, tN, ON, VN, uN, KN);
+        if (HN[2]) throw dn(HN[1]);
+        return this.__wbg_ptr = HN[0], pN.register(this, this.__wbg_ptr, this), this
       }
-      vT(tt) {
-        wt(tt, Lt);
-        const pt = Ip.rC7I(this.__wbg_ptr, tt.__wbg_ptr);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      xd(NN) {
+        lN(NN, tN);
+        const nN = Xn.Y34k(this.__wbg_ptr, NN.__wbg_ptr);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
-      ZT(tt) {
-        const pt = Ip.a8Oq(this.__wbg_ptr, tt);
-        if (pt[1]) throw Op(pt[0])
+      Pd(NN) {
+        const nN = Xn.KiuB(this.__wbg_ptr, NN);
+        if (nN[1]) throw dn(nN[0])
       }
-      yT() {
-        return Ip.Fr6z(this.__wbg_ptr) >>> 0
+      Ed() {
+        return Xn.mRxd(this.__wbg_ptr) >>> 0
       }
-      resume(tt, pt) {
-        wt(tt, Ut), wt(pt, Lt);
-        const ht = Ip.mn8K(this.__wbg_ptr, tt.__wbg_ptr, pt.__wbg_ptr);
-        if (ht[2]) throw Op(ht[1]);
-        return ht[0] >>> 0
+      resume(NN, nN) {
+        lN(NN, KN), lN(nN, tN);
+        const eN = Xn.juz2(this.__wbg_ptr, NN.__wbg_ptr, nN.__wbg_ptr);
+        if (eN[2]) throw dn(eN[1]);
+        return eN[0] >>> 0
       }
-      VT(tt) {
-        const pt = Ip.Y9g2(this.__wbg_ptr, tt);
-        if (pt[1]) throw Op(pt[0])
+      NL(NN) {
+        const nN = Xn.XJAp(this.__wbg_ptr, NN);
+        if (nN[1]) throw dn(nN[0])
       }
-      aT(tt, pt) {
-        wt(pt, Lt);
-        const ht = Ip.RVg3(this.__wbg_ptr, tt, pt.__wbg_ptr);
-        if (ht[1]) throw Op(ht[0])
+      tL(NN, nN) {
+        lN(nN, tN);
+        const eN = Xn.Fo5Q(this.__wbg_ptr, NN, nN.__wbg_ptr);
+        if (eN[1]) throw dn(eN[0])
       }
-      JT(tt) {
-        const pt = mp(tt, Ip.PgOQ),
-          ht = Qp,
-          Lt = Ip.ejWp(this.__wbg_ptr, pt, ht);
-        if (Lt[1]) throw Op(Lt[0])
+      uL(NN) {
+        const nN = fn(NN, Xn.iBIx),
+          eN = Yn,
+          tN = Xn.tb7b(this.__wbg_ptr, nN, eN);
+        if (tN[1]) throw dn(tN[0])
       }
-      XT(tt, pt, ht, Lt, Rt, At) {
-        const bt = Ip.QzAn(this.__wbg_ptr, tt, pt, ht, Lt, Rt, At);
-        if (bt[1]) throw Op(bt[0])
+      Dd(NN, nN, eN, tN, ON, VN) {
+        const uN = Xn.hcmx(this.__wbg_ptr, NN, nN, eN, tN, ON, VN);
+        if (uN[1]) throw dn(uN[0])
       }
-      sT(tt, pt, ht, Lt) {
-        const Rt = ep(tt, Ip.PgOQ),
-          At = Qp,
-          bt = mp(pt, Ip.PgOQ),
-          Ut = Qp,
-          Gt = mp(ht, Ip.PgOQ),
-          et = Qp,
-          kt = mp(Lt, Ip.PgOQ),
-          mt = Qp,
-          Tt = Ip.ACxj(this.__wbg_ptr, Rt, At, bt, Ut, Gt, et, kt, mt);
-        if (Tt[1]) throw Op(Tt[0])
+      pd(NN, nN, eN, tN) {
+        const ON = Hn(NN, Xn.iBIx),
+          VN = Yn,
+          uN = fn(nN, Xn.iBIx),
+          KN = Yn,
+          HN = fn(eN, Xn.iBIx),
+          FN = Yn,
+          fN = fn(tN, Xn.iBIx),
+          rN = Yn,
+          dN = Xn.WzYF(this.__wbg_ptr, ON, VN, uN, KN, HN, FN, fN, rN);
+        if (dN[1]) throw dn(dN[0])
       }
-      pO(tt, pt) {
-        wt(pt, Lt);
-        const ht = Ip.OQW9(this.__wbg_ptr, tt, pt.__wbg_ptr);
-        if (ht[1]) throw Op(ht[0])
+      HL(NN, nN) {
+        lN(nN, tN);
+        const eN = Xn.RL17(this.__wbg_ptr, NN, nN.__wbg_ptr);
+        if (eN[1]) throw dn(eN[0])
       }
-      nT(tt, pt, ht) {
-        const Lt = Ip.hdLS(this.__wbg_ptr, tt, pt, ht);
-        if (Lt[1]) throw Op(Lt[0])
+      ld(NN, nN, eN) {
+        const tN = Xn.pSt3(this.__wbg_ptr, NN, nN, eN);
+        if (tN[1]) throw dn(tN[0])
       }
-      RO(tt, pt, ht, Lt, Rt, At, bt, Gt, et, kt) {
-        wt(tt, Ut);
-        return Ip.gyfr(this.__wbg_ptr, tt.__wbg_ptr, pt, ht, Lt, Rt, At, bt, Gt, et, kt)
+      rL(NN, nN, eN, tN, ON, VN, uN, HN, FN, fN) {
+        lN(NN, KN);
+        return Xn.RqTY(this.__wbg_ptr, NN.__wbg_ptr, nN, eN, tN, ON, VN, uN, HN, FN, fN)
       }
     }
-    Symbol.dispose && (bt.prototype[Symbol.dispose] = bt.prototype.free);
-    class Ut {
-      static __wrap(tt) {
-        const pt = Object.create(Ut.prototype);
-        return pt.__wbg_ptr = tt, Ft.register(pt, pt.__wbg_ptr, pt), pt
+    Symbol.dispose && (uN.prototype[Symbol.dispose] = uN.prototype.free);
+    class KN {
+      static __wrap(NN) {
+        const nN = Object.create(KN.prototype);
+        return nN.__wbg_ptr = NN, vN.register(nN, nN.__wbg_ptr, nN), nN
       }
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Ft.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, vN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.RSPN(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.Hsrl(NN, 0)
       }
-      UO(tt) {
-        const pt = Ip.y0mt(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      LL(NN) {
+        const nN = Xn.fnr8(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
-      GO(tt, pt, ht) {
-        return Ip.BIHu(this.__wbg_ptr, tt, pt, ht)
+      BL(NN, nN, eN) {
+        return Xn.bhXV(this.__wbg_ptr, NN, nN, eN)
       }
-      eO(tt, pt, ht) {
-        return Ip.bO2Z(this.__wbg_ptr, tt, pt, ht) >>> 0
+      jL(NN, nN, eN) {
+        return Xn.xgft(this.__wbg_ptr, NN, nN, eN) >>> 0
       }
-      kO(tt, pt, ht, Lt) {
-        return 0 !== Ip.G5cE(this.__wbg_ptr, tt, pt, ht, Lt)
+      TL(NN, nN, eN, tN) {
+        return 0 !== Xn.oHhI(this.__wbg_ptr, NN, nN, eN, tN)
       }
-      mO() {
-        Ip.cXsJ(this.__wbg_ptr)
+      hL() {
+        Xn.pMeL(this.__wbg_ptr)
       }
-      TO(tt) {
-        const pt = Ip.QkQa(this.__wbg_ptr, tt);
-        if (pt[3]) throw Op(pt[2]);
-        var ht = Vt(pt[0], pt[1]).slice();
-        return Ip.y7pL(pt[0], 1 * pt[1], 1), ht
+      RL(NN) {
+        const nN = Xn.qKIc(this.__wbg_ptr, NN);
+        if (nN[3]) throw dn(nN[2]);
+        var eN = PN(nN[0], nN[1]).slice();
+        return Xn.ojlu(nN[0], 1 * nN[1], 1), eN
       }
-      evict(tt, pt) {
-        return Ip.Rcre(this.__wbg_ptr, tt, pt) >>> 0
+      evict(NN, nN) {
+        return Xn.tFsi(this.__wbg_ptr, NN, nN) >>> 0
       }
-      OO() {
-        Ip.qDma(this.__wbg_ptr)
+      XL() {
+        Xn.nRft(this.__wbg_ptr)
       }
-      rO(tt, pt, ht) {
-        Ip.wwIo(this.__wbg_ptr, tt, pt, ht)
+      YL(NN, nN, eN) {
+        Xn.oxaW(this.__wbg_ptr, NN, nN, eN)
       }
-      fO(tt) {
-        const pt = Ip.Kokf(this.__wbg_ptr, tt);
-        if (pt[1]) throw Op(pt[0])
+      gL(NN) {
+        const nN = Xn.WkFz(this.__wbg_ptr, NN);
+        if (nN[1]) throw dn(nN[0])
       }
-      KO() {
-        return Ip.fch6(this.__wbg_ptr) >>> 0
+      JL() {
+        return Xn.O9Bs(this.__wbg_ptr) >>> 0
       }
-      iO() {
-        return Ip.u98l(this.__wbg_ptr) >>> 0
+      iL() {
+        return Xn.A6cc(this.__wbg_ptr) >>> 0
       }
-      qO(tt, pt, ht) {
-        Ip.aURH(this.__wbg_ptr, tt, pt, ht)
+      wL(NN, nN, eN) {
+        Xn.Vj1E(this.__wbg_ptr, NN, nN, eN)
       }
-      oO(tt, pt, ht) {
-        Ip.wpYQ(this.__wbg_ptr, tt, pt, ht)
+      ZL(NN, nN, eN) {
+        Xn.fLvr(this.__wbg_ptr, NN, nN, eN)
       }
-      IO() {
-        return Ip.y4RV(this.__wbg_ptr) >>> 0
+      bL() {
+        return Xn.ysAn(this.__wbg_ptr) >>> 0
       }
-      QO() {
-        return Ip.Z73s(this.__wbg_ptr) >>> 0
+      sL() {
+        return Xn.U91P(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const tt = Ip.MT9g();
-        return this.__wbg_ptr = tt, Ft.register(this, this.__wbg_ptr, this), this
+        const NN = Xn.hZf3();
+        return this.__wbg_ptr = NN, vN.register(this, this.__wbg_ptr, this), this
       }
-      static YO() {
-        const tt = Ip.W7QA();
-        return Ut.__wrap(tt)
+      static cL() {
+        const NN = Xn.It10();
+        return KN.__wrap(NN)
       }
-      BO() {
-        return Ip.C35s(this.__wbg_ptr) >>> 0
+      oL() {
+        return Xn.WcN5(this.__wbg_ptr) >>> 0
       }
-      DO() {
-        return Ip.LjNS(this.__wbg_ptr) >>> 0
+      yL() {
+        return Xn.y2uz(this.__wbg_ptr) >>> 0
       }
-      MO(tt, pt, ht, Lt) {
-        const Rt = Ip.a0OD(this.__wbg_ptr, tt, pt, ht, Lt);
-        if (Rt[1]) throw Op(Rt[0])
+      CL(NN, nN, eN, tN) {
+        const ON = Xn.VHLR(this.__wbg_ptr, NN, nN, eN, tN);
+        if (ON[1]) throw dn(ON[0])
       }
-      CO() {
-        return Ip.q8LA(this.__wbg_ptr) >>> 0
+      ML() {
+        return Xn.xCN9(this.__wbg_ptr) >>> 0
       }
-      jO() {
-        return Ip.mEcp(this.__wbg_ptr) >>> 0
+      DL() {
+        return Xn.KAzd(this.__wbg_ptr) >>> 0
       }
-      lO(tt, pt, ht, Lt) {
-        Ip.YYVK(this.__wbg_ptr, tt, pt, ht, Lt)
+      pL(NN, nN, eN, tN) {
+        Xn.GViZ(this.__wbg_ptr, NN, nN, eN, tN)
       }
-      XO(tt) {
-        Ip.nZXZ(this.__wbg_ptr, tt)
+      vL(NN) {
+        Xn.GDOB(this.__wbg_ptr, NN)
       }
-      dO(tt) {
-        const pt = kp(tt, Ip.PgOQ),
-          ht = Qp;
-        Ip.qE8C(this.__wbg_ptr, pt, ht)
+      SL(NN) {
+        const nN = Fn(NN, Xn.iBIx),
+          eN = Yn;
+        Xn.KdY3(this.__wbg_ptr, nN, eN)
       }
-      uO(tt, pt, ht, Lt, Rt) {
-        const At = kp(pt, Ip.PgOQ),
-          bt = Qp,
-          Ut = ep(ht, Ip.PgOQ),
-          Gt = Qp,
-          et = mp(Lt, Ip.PgOQ),
-          kt = Qp,
-          mt = Ip.Nz5W(this.__wbg_ptr, tt, At, bt, Ut, Gt, et, kt, Rt);
-        if (mt[1]) throw Op(mt[0])
+      UL(NN, nN, eN, tN, ON) {
+        const VN = Fn(nN, Xn.iBIx),
+          uN = Yn,
+          KN = Hn(eN, Xn.iBIx),
+          HN = Yn,
+          FN = fn(tN, Xn.iBIx),
+          fN = Yn,
+          rN = Xn.jk9d(this.__wbg_ptr, NN, VN, uN, KN, HN, FN, fN, ON);
+        if (rN[1]) throw dn(rN[0])
       }
-      WO(tt, pt, ht, Lt) {
-        const Rt = kp(tt, Ip.PgOQ),
-          At = Qp,
-          bt = ep(pt, Ip.PgOQ),
-          Ut = Qp,
-          Gt = mp(ht, Ip.PgOQ),
-          et = Qp,
-          kt = kp(Lt, Ip.PgOQ),
-          mt = Qp,
-          Tt = Ip.v5zg(this.__wbg_ptr, Rt, At, bt, Ut, Gt, et, kt, mt);
-        if (Tt[1]) throw Op(Tt[0])
+      kL(NN, nN, eN, tN) {
+        const ON = Fn(NN, Xn.iBIx),
+          VN = Yn,
+          uN = Hn(nN, Xn.iBIx),
+          KN = Yn,
+          HN = fn(eN, Xn.iBIx),
+          FN = Yn,
+          fN = Fn(tN, Xn.iBIx),
+          rN = Yn,
+          dN = Xn.zjWb(this.__wbg_ptr, ON, VN, uN, KN, HN, FN, fN, rN);
+        if (dN[1]) throw dn(dN[0])
       }
-      nO(tt) {
-        const pt = kp(tt, Ip.PgOQ),
-          ht = Qp,
-          Lt = Ip.MLA3(this.__wbg_ptr, pt, ht);
-        if (Lt[1]) throw Op(Lt[0])
+      aL(NN) {
+        const nN = Fn(NN, Xn.iBIx),
+          eN = Yn,
+          tN = Xn.TQii(this.__wbg_ptr, nN, eN);
+        if (tN[1]) throw dn(tN[0])
       }
-      vO() {
-        return Ip.LQbA(this.__wbg_ptr) >>> 0
+      PL() {
+        return Xn.vS5b(this.__wbg_ptr) >>> 0
       }
-      ZO(tt) {
-        const pt = Ip.GaOX(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      EL(NN) {
+        const nN = Xn.oZGF(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
       steer() {
-        return Ip.ew4l(this.__wbg_ptr) >>> 0
+        return Xn.tu6K(this.__wbg_ptr) >>> 0
       }
-      yO() {
-        const tt = Ip.MdPi(this.__wbg_ptr);
-        var pt = xt(tt[0], tt[1]).slice();
-        return Ip.y7pL(tt[0], 8 * tt[1], 8), pt
+      mL() {
+        const NN = Xn.IYO4(this.__wbg_ptr);
+        var nN = xN(NN[0], NN[1]).slice();
+        return Xn.ojlu(NN[0], 8 * NN[1], 8), nN
       }
-      NO() {
-        return Ip.ikSw(this.__wbg_ptr) >>> 0
+      WL() {
+        return Xn.r21i(this.__wbg_ptr) >>> 0
       }
-      wT() {
-        const tt = Ip.t5A3(this.__wbg_ptr);
-        var pt, ht, Lt = (pt = tt[0], ht = tt[1], pt >>>= 0, (null !== Et && 0 !== Et.byteLength || (Et = new Int32Array(Ip.memory.buffer)), Et).subarray(pt / 4, pt / 4 + ht)).slice();
-        return Ip.y7pL(tt[0], 4 * tt[1], 4), Lt
+      zd() {
+        const NN = Xn.cM6n(this.__wbg_ptr);
+        var nN, eN, tN = (nN = NN[0], eN = NN[1], nN >>>= 0, (null !== WN && 0 !== WN.byteLength || (WN = new Int32Array(Xn.memory.buffer)), WN).subarray(nN / 4, nN / 4 + eN)).slice();
+        return Xn.ojlu(NN[0], 4 * NN[1], 4), tN
       }
     }
-    Symbol.dispose && (Ut.prototype[Symbol.dispose] = Ut.prototype.free);
-    class Gt {
+    Symbol.dispose && (KN.prototype[Symbol.dispose] = KN.prototype.free);
+    class HN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, nt.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, IN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.fjPi(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.Aa0a(NN, 0)
       }
-      Mm(tt) {
-        const pt = ep(tt, Ip.PgOQ),
-          ht = Qp,
-          Lt = Ip.VkkS(this.__wbg_ptr, pt, ht);
-        if (Lt[1]) throw Op(Lt[0])
+      cr(NN) {
+        const nN = Hn(NN, Xn.iBIx),
+          eN = Yn,
+          tN = Xn.xxCP(this.__wbg_ptr, nN, eN);
+        if (tN[1]) throw dn(tN[0])
       }
-      wO() {
-        return Ip.fcXg(this.__wbg_ptr) >>> 0
+      zL() {
+        return Xn.Znat(this.__wbg_ptr) >>> 0
       }
-      xO() {
-        return Ip.hsdd(this.__wbg_ptr) >>> 0
+      qL() {
+        return Xn.vHie(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const tt = Ip.Q0LI();
-        return this.__wbg_ptr = tt, nt.register(this, this.__wbg_ptr, this), this
+        const NN = Xn.QcDl();
+        return this.__wbg_ptr = NN, IN.register(this, this.__wbg_ptr, this), this
       }
-      run(tt, pt) {
-        wt(tt, Ut);
-        const ht = Ip.hQuU(this.__wbg_ptr, tt.__wbg_ptr, pt);
-        if (ht[2]) throw Op(ht[1]);
-        return ht[0] >>> 0
+      run(NN, nN) {
+        lN(NN, KN);
+        const eN = Xn.fPjj(this.__wbg_ptr, NN.__wbg_ptr, nN);
+        if (eN[2]) throw dn(eN[1]);
+        return eN[0] >>> 0
       }
-      HO(tt) {
-        const pt = ep(tt, Ip.PgOQ),
-          ht = Qp;
-        Ip.R0gV(this.__wbg_ptr, pt, ht)
+      AL(NN) {
+        const nN = Hn(NN, Xn.iBIx),
+          eN = Yn;
+        Xn.URAU(this.__wbg_ptr, nN, eN)
       }
-      VO(tt) {
-        const pt = ep(tt, Ip.PgOQ),
-          ht = Qp;
-        Ip.mW2j(this.__wbg_ptr, pt, ht)
+      NB(NN) {
+        const nN = Hn(NN, Xn.iBIx),
+          eN = Yn;
+        Xn.p6hG(this.__wbg_ptr, nN, eN)
       }
     }
-    Symbol.dispose && (Gt.prototype[Symbol.dispose] = Gt.prototype.free);
-    class et {
+    Symbol.dispose && (HN.prototype[Symbol.dispose] = HN.prototype.free);
+    class FN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, vt.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, SN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.BGgV(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.tRrL(NN, 0)
       }
-      zO(tt, pt) {
-        const ht = kp(tt, Ip.PgOQ),
-          Lt = Qp;
-        return Ip.Kcm5(this.__wbg_ptr, ht, Lt, pt) >>> 0
+      eB(NN, nN) {
+        const eN = Fn(NN, Xn.iBIx),
+          tN = Yn;
+        return Xn.WnoT(this.__wbg_ptr, eN, tN, nN) >>> 0
       }
-      aO(tt, pt, ht) {
-        wt(tt, Ut);
-        const Lt = kp(ht, Ip.PgOQ),
-          Rt = Qp,
-          At = Ip.oK1W(this.__wbg_ptr, tt.__wbg_ptr, pt, Lt, Rt);
-        if (At[2]) throw Op(At[1]);
-        return At[0] >>> 0
+      tB(NN, nN, eN) {
+        lN(NN, KN);
+        const tN = Fn(eN, Xn.iBIx),
+          ON = Yn,
+          VN = Xn.jLUZ(this.__wbg_ptr, NN.__wbg_ptr, nN, tN, ON);
+        if (VN[2]) throw dn(VN[1]);
+        return VN[0] >>> 0
       }
-      cO(tt) {
-        return Ip.Nvbj(this.__wbg_ptr, tt) >>> 0
+      nB(NN) {
+        return Xn.yRg3(this.__wbg_ptr, NN) >>> 0
       }
       constructor() {
-        const tt = Ip.jAaG();
-        return this.__wbg_ptr = tt, vt.register(this, this.__wbg_ptr, this), this
+        const NN = Xn.GoIZ();
+        return this.__wbg_ptr = NN, SN.register(this, this.__wbg_ptr, this), this
       }
-      scan(tt, pt) {
-        wt(tt, Ut);
-        const ht = Ip.M85d(this.__wbg_ptr, tt.__wbg_ptr, pt);
-        if (ht[2]) throw Op(ht[1]);
-        return ht[0] >>> 0
+      scan(NN, nN) {
+        lN(NN, KN);
+        const eN = Xn.p3RL(this.__wbg_ptr, NN.__wbg_ptr, nN);
+        if (eN[2]) throw dn(eN[1]);
+        return eN[0] >>> 0
       }
-      JO(tt) {
-        const pt = kp(tt, Ip.PgOQ),
-          ht = Qp;
-        Ip.i8Bc(this.__wbg_ptr, pt, ht)
+      uB(NN) {
+        const nN = Fn(NN, Xn.iBIx),
+          eN = Yn;
+        Xn.VXUX(this.__wbg_ptr, nN, eN)
       }
-      SO() {
-        return Ip.tcdq(this.__wbg_ptr) >>> 0
+      VB() {
+        return Xn.zVgU(this.__wbg_ptr) >>> 0
       }
-      EO() {
-        return Ip.dPHB(this.__wbg_ptr) >>> 0
+      OB() {
+        return Xn.W0qr(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (et.prototype[Symbol.dispose] = et.prototype.free);
-    class kt {
+    Symbol.dispose && (FN.prototype[Symbol.dispose] = FN.prototype.free);
+    class fN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Zt.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, kN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.zC30(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.if8k(NN, 0)
       }
-      hr(tt) {
-        const pt = Ip.l5Vp(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      FB(NN) {
+        const nN = Xn.RxLh(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
-      compute(tt, pt, ht, Lt) {
-        var Rt = Up(Lt) ? 0 : Tp(Lt, Ip.PgOQ, Ip.hHSO),
-          At = Qp;
-        const bt = Ip.O10V(this.__wbg_ptr, tt, Up(pt) ? Number.MAX_SAFE_INTEGER : pt | 0, ht, Rt, At);
-        if (bt[2]) throw Op(bt[1]);
-        return bt[0] >>> 0
+      compute(NN, nN, eN, tN) {
+        var ON = un(tN) ? 0 : rn(tN, Xn.iBIx, Xn.Vjcy),
+          VN = Yn;
+        const uN = Xn.KCvm(this.__wbg_ptr, NN, un(nN) ? Number.MAX_SAFE_INTEGER : nN | 0, eN, ON, VN);
+        if (uN[2]) throw dn(uN[1]);
+        return uN[0] >>> 0
       }
-      Rr(tt) {
-        const pt = Tp(tt, Ip.PgOQ, Ip.hHSO),
-          ht = Qp;
-        Ip.mJTM(this.__wbg_ptr, pt, ht)
+      rB(NN) {
+        const nN = rn(NN, Xn.iBIx, Xn.Vjcy),
+          eN = Yn;
+        Xn.XZnR(this.__wbg_ptr, nN, eN)
       }
-      Ar() {
-        return Ip.Vj8a(this.__wbg_ptr)
+      dB() {
+        return Xn.UJ2Y(this.__wbg_ptr)
       }
-      br(tt) {
-        return Ip.PhT0(this.__wbg_ptr, tt) >>> 0
+      LB(NN) {
+        return Xn.c12k(this.__wbg_ptr, NN) >>> 0
       }
-      Ur() {
-        return Ip.ChLc(this.__wbg_ptr) >>> 0
+      BB() {
+        return Xn.ser5(this.__wbg_ptr) >>> 0
       }
-      Gr() {
-        return Ip.uUT4(this.__wbg_ptr) >>> 0
+      jB() {
+        return Xn.D0gw(this.__wbg_ptr) >>> 0
       }
-      er(tt, pt) {
-        const ht = Ip.zyT1(this.__wbg_ptr, tt, pt);
-        if (ht[1]) throw Op(ht[0])
+      TB(NN, nN) {
+        const eN = Xn.L9ec(this.__wbg_ptr, NN, nN);
+        if (eN[1]) throw dn(eN[0])
       }
-      kr() {
-        return Ip.TNvO(this.__wbg_ptr) >>> 0
+      hB() {
+        return Xn.Wf0x(this.__wbg_ptr) >>> 0
       }
-      mr() {
-        return Ip.trf5(this.__wbg_ptr) >>> 0
+      RB() {
+        return Xn.H747(this.__wbg_ptr) >>> 0
       }
-      Tr() {
-        return Ip.diwn(this.__wbg_ptr) >>> 0
+      XB() {
+        return Xn.VTqr(this.__wbg_ptr) >>> 0
       }
-      Lr(tt, pt, ht) {
-        const Lt = ep(tt, Ip.PgOQ),
-          Rt = Qp,
-          At = ep(pt, Ip.PgOQ),
-          bt = Qp,
-          Ut = Ip.ikv8(this.__wbg_ptr, Lt, Rt, At, bt, ht);
-        if (Ut[1]) throw Op(Ut[0])
+      fB(NN, nN, eN) {
+        const tN = Hn(NN, Xn.iBIx),
+          ON = Yn,
+          VN = Hn(nN, Xn.iBIx),
+          uN = Yn,
+          KN = Xn.MxVK(this.__wbg_ptr, tN, ON, VN, uN, eN);
+        if (KN[1]) throw dn(KN[0])
       }
-      rr() {
-        return Ip.yC0Z(this.__wbg_ptr) >>> 0
+      gB() {
+        return Xn.zwYg(this.__wbg_ptr) >>> 0
       }
-      mesh(tt, pt, ht, Lt, Rt) {
-        const At = Ip.R2u4(this.__wbg_ptr, tt, pt, ht, Lt, Rt);
-        if (At[2]) throw Op(At[1]);
-        return At[0] >>> 0
+      mesh(NN, nN, eN, tN, ON) {
+        const VN = Xn.sBSx(this.__wbg_ptr, NN, nN, eN, tN, ON);
+        if (VN[2]) throw dn(VN[1]);
+        return VN[0] >>> 0
       }
-      constructor(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft, Kt, it, qt, ot, It) {
-        const Qt = Gp(tt, Ip.PgOQ),
-          Yt = Qp,
-          Bt = mp(pt, Ip.PgOQ),
-          Dt = Qp,
-          Mt = ep(ht, Ip.PgOQ),
-          Ct = Qp,
-          jt = kp(Lt, Ip.PgOQ),
-          lt = Qp,
-          Xt = kp(Rt, Ip.PgOQ),
-          st = Qp,
-          dt = ep(At, Ip.PgOQ),
-          Wt = Qp,
-          ut = ep(bt, Ip.PgOQ),
-          Pt = Qp,
-          gt = mp(Ut, Ip.PgOQ),
-          Ft = Qp,
-          nt = mp(Gt, Ip.PgOQ),
-          vt = Qp,
-          yt = kp(et, Ip.PgOQ),
-          Nt = Qp;
-        var wt = Up(kt) ? 0 : Gp(kt, Ip.PgOQ),
-          xt = Qp;
-        const Ht = ep(mt, Ip.PgOQ),
-          Vt = Qp,
-          ct = kp(Tt, Ip.PgOQ),
-          zt = Qp;
-        var Et = Up(Ot) ? 0 : kp(Ot, Ip.PgOQ),
-          St = Qp,
-          Jt = Up(rt) ? 0 : kp(rt, Ip.PgOQ),
-          tp = Qp;
-        const pp = mp(ft, Ip.PgOQ),
-          hp = Qp,
-          Lp = Ip.ffpX(Qt, Yt, Bt, Dt, Mt, Ct, jt, lt, Xt, st, dt, Wt, ut, Pt, gt, Ft, nt, vt, yt, Nt, wt, xt, Ht, Vt, ct, zt, Et, St, Jt, tp, pp, hp, Kt, it, qt, ot, It);
-        if (Lp[2]) throw Op(Lp[1]);
-        return this.__wbg_ptr = Lp[0], Zt.register(this, this.__wbg_ptr, this), this
+      constructor(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN, fN, rN, dN, LN, BN, jN, TN, hN, RN, XN, YN) {
+        const gN = Kn(NN, Xn.iBIx),
+          JN = Yn,
+          iN = fn(nN, Xn.iBIx),
+          wN = Yn,
+          ZN = Hn(eN, Xn.iBIx),
+          bN = Yn,
+          GN = Fn(tN, Xn.iBIx),
+          sN = Yn,
+          cN = Fn(ON, Xn.iBIx),
+          oN = Yn,
+          yN = Hn(VN, Xn.iBIx),
+          CN = Yn,
+          MN = Hn(uN, Xn.iBIx),
+          DN = Yn,
+          pN = fn(KN, Xn.iBIx),
+          vN = Yn,
+          IN = fn(HN, Xn.iBIx),
+          SN = Yn,
+          UN = Fn(FN, Xn.iBIx),
+          QN = Yn;
+        var lN = un(fN) ? 0 : Kn(fN, Xn.iBIx),
+          xN = Yn;
+        const aN = Hn(rN, Xn.iBIx),
+          PN = Yn,
+          EN = Fn(dN, Xn.iBIx),
+          mN = Yn;
+        var WN = un(LN) ? 0 : Fn(LN, Xn.iBIx),
+          zN = Yn,
+          qN = un(BN) ? 0 : Fn(BN, Xn.iBIx),
+          AN = Yn;
+        const Nn = fn(jN, Xn.iBIx),
+          nn = Yn,
+          en = Xn.pNhr(gN, JN, iN, wN, ZN, bN, GN, sN, cN, oN, yN, CN, MN, DN, pN, vN, IN, SN, UN, QN, lN, xN, aN, PN, EN, mN, WN, zN, qN, AN, Nn, nn, TN, hN, RN, XN, YN);
+        if (en[2]) throw dn(en[1]);
+        return this.__wbg_ptr = en[0], kN.register(this, this.__wbg_ptr, this), this
       }
-      Or(tt, pt) {
-        const ht = ep(tt, Ip.PgOQ),
-          Lt = Qp,
-          Rt = Ip.Lr1s(this.__wbg_ptr, ht, Lt, pt);
-        if (Rt[3]) throw Op(Rt[2]);
-        var At = Vt(Rt[0], Rt[1]).slice();
-        return Ip.y7pL(Rt[0], 1 * Rt[1], 1), At
+      YB(NN, nN) {
+        const eN = Hn(NN, Xn.iBIx),
+          tN = Yn,
+          ON = Xn.v7no(this.__wbg_ptr, eN, tN, nN);
+        if (ON[3]) throw dn(ON[2]);
+        var VN = PN(ON[0], ON[1]).slice();
+        return Xn.ojlu(ON[0], 1 * ON[1], 1), VN
       }
-      Kr(tt) {
-        Ip.L26J(this.__wbg_ptr, Up(tt) ? 16777215 : tt)
+      JB(NN) {
+        Xn.Kld9(this.__wbg_ptr, un(NN) ? 16777215 : NN)
       }
-      ir(tt) {
-        return Ip.TqMM(this.__wbg_ptr, tt) >>> 0
+      iB(NN) {
+        return Xn.gWqD(this.__wbg_ptr, NN) >>> 0
       }
-      Ir() {
-        return Ip.GlXD(this.__wbg_ptr) >>> 0
+      ZB() {
+        return Xn.nPlj(this.__wbg_ptr) >>> 0
       }
-      qr() {
-        const tt = Ip.R7UD(this.__wbg_ptr);
-        if (tt[2]) throw Op(tt[1]);
-        return 0 !== tt[0]
+      wB() {
+        const NN = Xn.BOXJ(this.__wbg_ptr);
+        if (NN[2]) throw dn(NN[1]);
+        return 0 !== NN[0]
       }
-      Qr() {
-        return Ip.NOMg(this.__wbg_ptr) >>> 0
+      bB() {
+        return Xn.yhE1(this.__wbg_ptr) >>> 0
       }
-      Yr() {
-        return Ip.HoEr(this.__wbg_ptr) >>> 0
+      GB() {
+        return Xn.ATmf(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (kt.prototype[Symbol.dispose] = kt.prototype.free);
-    class mt {
+    Symbol.dispose && (fN.prototype[Symbol.dispose] = fN.prototype.free);
+    class rN {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, yt.unregister(this), tt
+        const NN = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, UN.unregister(this), NN
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Ip.DGY9(tt, 0)
+        const NN = this.__destroy_into_raw();
+        Xn.VxZD(NN, 0)
       }
-      compute(tt, pt, ht, Lt) {
-        var Rt = Up(Lt) ? 0 : Tp(Lt, Ip.PgOQ, Ip.hHSO),
-          At = Qp;
-        const bt = Ip.fwQu(this.__wbg_ptr, tt, Up(pt) ? Number.MAX_SAFE_INTEGER : pt | 0, ht, Rt, At);
-        if (bt[2]) throw Op(bt[1]);
-        return bt[0] >>> 0
+      compute(NN, nN, eN, tN) {
+        var ON = un(tN) ? 0 : rn(tN, Xn.iBIx, Xn.Vjcy),
+          VN = Yn;
+        const uN = Xn.OpZT(this.__wbg_ptr, NN, un(nN) ? Number.MAX_SAFE_INTEGER : nN | 0, eN, ON, VN);
+        if (uN[2]) throw dn(uN[1]);
+        return uN[0] >>> 0
       }
-      Rr(tt) {
-        const pt = Tp(tt, Ip.PgOQ, Ip.hHSO),
-          ht = Qp;
-        Ip.jpxo(this.__wbg_ptr, pt, ht)
+      rB(NN) {
+        const nN = rn(NN, Xn.iBIx, Xn.Vjcy),
+          eN = Yn;
+        Xn.o3rV(this.__wbg_ptr, nN, eN)
       }
-      mr() {
-        return Ip.ZlyJ(this.__wbg_ptr) >>> 0
+      RB() {
+        return Xn.eF2z(this.__wbg_ptr) >>> 0
       }
-      Tr() {
-        return Ip.bZns(this.__wbg_ptr) >>> 0
+      XB() {
+        return Xn.yG11(this.__wbg_ptr) >>> 0
       }
-      Br(tt) {
-        const pt = Ip.Xo0A(this.__wbg_ptr, tt);
-        if (pt[2]) throw Op(pt[1]);
-        return pt[0] >>> 0
+      sB(NN) {
+        const nN = Xn.N0Jv(this.__wbg_ptr, NN);
+        if (nN[2]) throw dn(nN[1]);
+        return nN[0] >>> 0
       }
-      constructor(tt, pt, ht, Lt, Rt, At) {
-        const bt = Gp(tt, Ip.PgOQ),
-          Ut = Qp,
-          Gt = mp(pt, Ip.PgOQ),
-          et = Qp,
-          kt = ep(ht, Ip.PgOQ),
-          mt = Qp,
-          Tt = kp(Lt, Ip.PgOQ),
-          Ot = Qp,
-          rt = Ip.HRhI(bt, Ut, Gt, et, kt, mt, Tt, Ot, Rt, At);
-        if (rt[2]) throw Op(rt[1]);
-        return this.__wbg_ptr = rt[0], yt.register(this, this.__wbg_ptr, this), this
+      constructor(NN, nN, eN, tN, ON, VN) {
+        const uN = Kn(NN, Xn.iBIx),
+          KN = Yn,
+          HN = fn(nN, Xn.iBIx),
+          FN = Yn,
+          fN = Hn(eN, Xn.iBIx),
+          rN = Yn,
+          dN = Fn(tN, Xn.iBIx),
+          LN = Yn,
+          BN = Xn.rRrC(uN, KN, HN, FN, fN, rN, dN, LN, ON, VN);
+        if (BN[2]) throw dn(BN[1]);
+        return this.__wbg_ptr = BN[0], UN.register(this, this.__wbg_ptr, this), this
       }
-      Ir() {
-        return Ip.mqrQ(this.__wbg_ptr) >>> 0
+      ZB() {
+        return Xn.L8uO(this.__wbg_ptr) >>> 0
       }
-      qr() {
-        const tt = Ip.PE4P(this.__wbg_ptr);
-        if (tt[2]) throw Op(tt[1]);
-        return 0 !== tt[0]
+      wB() {
+        const NN = Xn.BnmK(this.__wbg_ptr);
+        if (NN[2]) throw dn(NN[1]);
+        return 0 !== NN[0]
       }
-      Qr() {
-        return Ip.U7Kz(this.__wbg_ptr) >>> 0
+      bB() {
+        return Xn.w9FD(this.__wbg_ptr) >>> 0
       }
     }
 
-    function Tt() {
-      const tt = Ip.zRyR();
-      var pt = Ht(tt[0], tt[1]).slice();
-      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    function dN() {
+      const NN = Xn.wagn();
+      var nN = aN(NN[0], NN[1]).slice();
+      return Xn.ojlu(NN[0], 4 * NN[1], 4), nN
     }
 
-    function Ot(tt, pt) {
-      let ht, Lt;
+    function LN(NN, nN) {
+      let eN, tN;
       try {
-        const Rt = Gp(tt, Ip.PgOQ),
-          At = Qp,
-          bt = Tp(pt, Ip.PgOQ, Ip.hHSO),
-          Ut = Qp,
-          Gt = Ip.ihW5(Rt, At, bt, Ut);
-        return ht = Gt[0], Lt = Gt[1], St(Gt[0], Gt[1])
+        const ON = Kn(NN, Xn.iBIx),
+          VN = Yn,
+          uN = rn(nN, Xn.iBIx, Xn.Vjcy),
+          KN = Yn,
+          HN = Xn.dn8O(ON, VN, uN, KN);
+        return eN = HN[0], tN = HN[1], zN(HN[0], HN[1])
       } finally {
-        Ip.y7pL(ht, Lt, 1)
+        Xn.ojlu(eN, tN, 1)
       }
     }
 
-    function rt() {
-      const tt = Ip.m2hV();
-      var pt = Ht(tt[0], tt[1]).slice();
-      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    function BN() {
+      const NN = Xn.ceIO();
+      var nN = aN(NN[0], NN[1]).slice();
+      return Xn.ojlu(NN[0], 4 * NN[1], 4), nN
     }
 
-    function ft(tt) {
-      return 0 !== Ip.QcyN(tt)
+    function jN(NN) {
+      return 0 !== Xn.eiI8(NN)
     }
 
-    function Kt(tt, pt) {
-      const ht = Tp(tt, Ip.PgOQ, Ip.hHSO),
-        Lt = Qp,
-        Rt = Ip.FVmG(ht, Lt, pt);
-      if (Rt[1]) throw Op(Rt[0])
+    function TN(NN, nN) {
+      const eN = rn(NN, Xn.iBIx, Xn.Vjcy),
+        tN = Yn,
+        ON = Xn.o8jR(eN, tN, nN);
+      if (ON[1]) throw dn(ON[0])
     }
 
-    function it() {
-      Ip.JrCG()
+    function hN() {
+      Xn.TkrT()
     }
 
-    function qt() {
-      return Ip.JdEM() >>> 0
+    function RN() {
+      return Xn.Ppom() >>> 0
     }
 
-    function ot(tt) {
-      return 0 !== Ip.Ahrv(tt)
+    function XN(NN) {
+      return 0 !== Xn.tHnZ(NN)
     }
 
-    function It(tt) {
-      return 0 !== Ip.BE8v(tt)
+    function YN(NN) {
+      return 0 !== Xn.t6wY(NN)
     }
 
-    function Qt(tt) {
-      Ip.rQvs(tt)
+    function gN(NN) {
+      Xn.jB0M(NN)
     }
 
-    function Yt() {
-      return Ip.oHlO() >>> 0
+    function JN() {
+      return Xn.G0yQ() >>> 0
     }
 
-    function Bt() {
-      return Ip.aTgO() >>> 0
+    function iN() {
+      return Xn.vN8b() >>> 0
     }
 
-    function Dt() {
-      return 0 !== Ip.mXzr()
+    function wN() {
+      return 0 !== Xn.msXm()
     }
 
-    function Mt() {
-      const tt = Ip.LI1T();
-      var pt = Ht(tt[0], tt[1]).slice();
-      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    function ZN() {
+      const NN = Xn.HmoI();
+      var nN = aN(NN[0], NN[1]).slice();
+      return Xn.ojlu(NN[0], 4 * NN[1], 4), nN
     }
 
-    function Ct() {
-      const tt = Ip.Rpzs();
-      var pt = Ht(tt[0], tt[1]).slice();
-      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    function bN() {
+      const NN = Xn.j5Mt();
+      var nN = aN(NN[0], NN[1]).slice();
+      return Xn.ojlu(NN[0], 4 * NN[1], 4), nN
     }
 
-    function jt() {
-      const tt = Ip.LQ33();
-      var pt = Ht(tt[0], tt[1]).slice();
-      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    function GN() {
+      const NN = Xn.SJpA();
+      var nN = aN(NN[0], NN[1]).slice();
+      return Xn.ojlu(NN[0], 4 * NN[1], 4), nN
     }
 
-    function lt() {
-      return Ip.MDMh() >>> 0
+    function sN() {
+      return Xn.jQHp() >>> 0
     }
 
-    function Xt() {
-      Ip.vQ1R()
+    function cN() {
+      Xn.feDI()
     }
 
-    function st() {
-      let tt, pt;
+    function oN() {
+      let NN, nN;
       try {
-        const ht = Ip.fzH9();
-        return tt = ht[0], pt = ht[1], St(ht[0], ht[1])
+        const eN = Xn.yyvh();
+        return NN = eN[0], nN = eN[1], zN(eN[0], eN[1])
       } finally {
-        Ip.y7pL(tt, pt, 1)
+        Xn.ojlu(NN, nN, 1)
       }
     }
 
-    function dt(tt) {
-      Ip.zjhA(Nt(tt))
+    function yN(NN) {
+      Xn.cFNX(QN(NN))
     }
 
-    function Wt() {
+    function CN() {
       return {
         __proto__: null,
-        OOG2: {
+        uCO3: {
           __proto__: null,
-          fPuz: function(tt, pt) {
-            return Nt(Error(St(tt, pt)))
+          cgAy: function(NN, nN) {
+            return QN(Error(zN(NN, nN)))
           },
-          xeu2: function(tt, pt) {
-            throw new Error(St(tt, pt))
+          qzci: function(NN, nN) {
+            throw new Error(zN(NN, nN))
           },
-          ZpQA: function(tt) {
-            Rp(tt).call()
+          x9vh: function(NN) {
+            tn(NN).call()
           },
-          aow8: function(tt, pt) {
-            console.error(St(tt, pt))
+          IzXJ: function(NN, nN) {
+            console.error(zN(NN, nN))
           },
-          uW1F: function() {
+          MFSN: function() {
             return performance.now()
           },
-          xWB6: function(tt) {
-            Op(tt)
+          Yo2H: function(NN) {
+            dn(NN)
           }
         }
       }
     }
-    Symbol.dispose && (mt.prototype[Symbol.dispose] = mt.prototype.free);
-    const ut = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (rN.prototype[Symbol.dispose] = rN.prototype.free);
+    const MN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.UEno(tt, 1))),
-      Pt = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.tcbN(NN, 1))),
+      DN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.QJ1z(tt, 1))),
-      gt = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.sHEW(NN, 1))),
+      pN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.tlbR(tt, 1))),
-      Ft = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.NJTI(NN, 1))),
+      vN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.RSPN(tt, 1))),
-      nt = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.Hsrl(NN, 1))),
+      IN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.fjPi(tt, 1))),
-      vt = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.Aa0a(NN, 1))),
+      SN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.BGgV(tt, 1))),
-      Zt = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.tRrL(NN, 1))),
+      kN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.zC30(tt, 1))),
-      yt = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((NN => Xn.if8k(NN, 1))),
+      UN = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((tt => Ip.DGY9(tt, 1)));
+      } : new FinalizationRegistry((NN => Xn.VxZD(NN, 1)));
 
-    function Nt(tt) {
-      bp === Ap.length && Ap.push(Ap.length + 1);
-      const pt = bp;
-      return bp = Ap[pt], Ap[pt] = tt, pt
+    function QN(NN) {
+      Vn === On.length && On.push(On.length + 1);
+      const nN = Vn;
+      return Vn = On[nN], On[nN] = NN, nN
     }
 
-    function wt(tt, pt) {
-      if (!(tt instanceof pt)) throw new Error(`expected instance of ${pt.name}`)
+    function lN(NN, nN) {
+      if (!(NN instanceof nN)) throw new Error(`expected instance of ${nN.name}`)
     }
 
-    function xt(tt, pt) {
-      return tt >>>= 0, zt().subarray(tt / 8, tt / 8 + pt)
+    function xN(NN, nN) {
+      return NN >>>= 0, mN().subarray(NN / 8, NN / 8 + nN)
     }
 
-    function Ht(tt, pt) {
-      return tt >>>= 0, pp().subarray(tt / 4, tt / 4 + pt)
+    function aN(NN, nN) {
+      return NN >>>= 0, Nn().subarray(NN / 4, NN / 4 + nN)
     }
 
-    function Vt(tt, pt) {
-      return tt >>>= 0, Lp().subarray(tt / 1, tt / 1 + pt)
+    function PN(NN, nN) {
+      return NN >>>= 0, en().subarray(NN / 1, NN / 1 + nN)
     }
-    let ct = null;
+    let EN = null;
 
-    function zt() {
-      return null !== ct && 0 !== ct.byteLength || (ct = new Float64Array(Ip.memory.buffer)), ct
+    function mN() {
+      return null !== EN && 0 !== EN.byteLength || (EN = new Float64Array(Xn.memory.buffer)), EN
     }
-    let Et = null;
+    let WN = null;
 
-    function St(tt, pt) {
-      return function(tt, pt) {
-        Kp += pt, Kp >= fp && (rp = new TextDecoder("utf-8", {
+    function zN(NN, nN) {
+      return function(NN, nN) {
+        jn += nN, jn >= Bn && (Ln = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), rp.decode(), Kp = pt);
-        return rp.decode(Lp().subarray(tt, tt + pt))
-      }(tt >>> 0, pt)
+        }), Ln.decode(), jn = nN);
+        return Ln.decode(en().subarray(NN, NN + nN))
+      }(NN >>> 0, nN)
     }
-    let Jt = null;
-    let tp = null;
+    let qN = null;
+    let AN = null;
 
-    function pp() {
-      return null !== tp && 0 !== tp.byteLength || (tp = new Uint32Array(Ip.memory.buffer)), tp
+    function Nn() {
+      return null !== AN && 0 !== AN.byteLength || (AN = new Uint32Array(Xn.memory.buffer)), AN
     }
-    let hp = null;
+    let nn = null;
 
-    function Lp() {
-      return null !== hp && 0 !== hp.byteLength || (hp = new Uint8Array(Ip.memory.buffer)), hp
-    }
-
-    function Rp(tt) {
-      return Ap[tt]
-    }
-    let Ap = new Array(1024).fill(void 0);
-    Ap.push(void 0, null, !0, !1);
-    let bp = Ap.length;
-
-    function Up(tt) {
-      return void 0 === tt || null === tt
+    function en() {
+      return null !== nn && 0 !== nn.byteLength || (nn = new Uint8Array(Xn.memory.buffer)), nn
     }
 
-    function Gp(tt, pt) {
-      const ht = pt(2 * tt.length, 2) >>> 0;
-      return (null !== Jt && 0 !== Jt.byteLength || (Jt = new Uint16Array(Ip.memory.buffer)), Jt).set(tt, ht / 2), Qp = tt.length, ht
+    function tn(NN) {
+      return On[NN]
+    }
+    let On = new Array(1024).fill(void 0);
+    On.push(void 0, null, !0, !1);
+    let Vn = On.length;
+
+    function un(NN) {
+      return void 0 === NN || null === NN
     }
 
-    function ep(tt, pt) {
-      const ht = pt(4 * tt.length, 4) >>> 0;
-      return pp().set(tt, ht / 4), Qp = tt.length, ht
+    function Kn(NN, nN) {
+      const eN = nN(2 * NN.length, 2) >>> 0;
+      return (null !== qN && 0 !== qN.byteLength || (qN = new Uint16Array(Xn.memory.buffer)), qN).set(NN, eN / 2), Yn = NN.length, eN
     }
 
-    function kp(tt, pt) {
-      const ht = pt(1 * tt.length, 1) >>> 0;
-      return Lp().set(tt, ht / 1), Qp = tt.length, ht
+    function Hn(NN, nN) {
+      const eN = nN(4 * NN.length, 4) >>> 0;
+      return Nn().set(NN, eN / 4), Yn = NN.length, eN
     }
 
-    function mp(tt, pt) {
-      const ht = pt(8 * tt.length, 8) >>> 0;
-      return zt().set(tt, ht / 8), Qp = tt.length, ht
+    function Fn(NN, nN) {
+      const eN = nN(1 * NN.length, 1) >>> 0;
+      return en().set(NN, eN / 1), Yn = NN.length, eN
     }
 
-    function Tp(tt, pt, ht) {
-      if (void 0 === ht) {
-        const ht = ip.encode(tt),
-          Lt = pt(ht.length, 1) >>> 0;
-        return Lp().subarray(Lt, Lt + ht.length).set(ht), Qp = ht.length, Lt
+    function fn(NN, nN) {
+      const eN = nN(8 * NN.length, 8) >>> 0;
+      return mN().set(NN, eN / 8), Yn = NN.length, eN
+    }
+
+    function rn(NN, nN, eN) {
+      if (void 0 === eN) {
+        const eN = Tn.encode(NN),
+          tN = nN(eN.length, 1) >>> 0;
+        return en().subarray(tN, tN + eN.length).set(eN), Yn = eN.length, tN
       }
-      let Lt = tt.length,
-        Rt = pt(Lt, 1) >>> 0;
-      const At = Lp();
-      let bt = 0;
-      for (; bt < Lt; bt++) {
-        const pt = tt.charCodeAt(bt);
-        if (pt > 127) break;
-        At[Rt + bt] = pt
+      let tN = NN.length,
+        ON = nN(tN, 1) >>> 0;
+      const VN = en();
+      let uN = 0;
+      for (; uN < tN; uN++) {
+        const nN = NN.charCodeAt(uN);
+        if (nN > 127) break;
+        VN[ON + uN] = nN
       }
-      if (bt !== Lt) {
-        0 !== bt && (tt = tt.slice(bt)), Rt = ht(Rt, Lt, Lt = bt + 3 * tt.length, 1) >>> 0;
-        const pt = Lp().subarray(Rt + bt, Rt + Lt);
-        bt += ip.encodeInto(tt, pt).written, Rt = ht(Rt, Lt, bt, 1) >>> 0
+      if (uN !== tN) {
+        0 !== uN && (NN = NN.slice(uN)), ON = eN(ON, tN, tN = uN + 3 * NN.length, 1) >>> 0;
+        const nN = en().subarray(ON + uN, ON + tN);
+        uN += Tn.encodeInto(NN, nN).written, ON = eN(ON, tN, uN, 1) >>> 0
       }
-      return Qp = bt, Rt
+      return Yn = uN, ON
     }
 
-    function Op(tt) {
-      const pt = Rp(tt);
-      return function(tt) {
-        tt < 1028 || (Ap[tt] = bp, bp = tt)
-      }(tt), pt
+    function dn(NN) {
+      const nN = tn(NN);
+      return function(NN) {
+        NN < 1028 || (On[NN] = Vn, Vn = NN)
+      }(NN), nN
     }
-    let rp = new TextDecoder("utf-8", {
+    let Ln = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    rp.decode();
-    const fp = 2146435072;
-    let Kp = 0;
-    const ip = new TextEncoder;
-    "encodeInto" in ip || (ip.encodeInto = function(tt, pt) {
-      const ht = ip.encode(tt);
-      return pt.set(ht), {
-        read: tt.length,
-        written: ht.length
+    Ln.decode();
+    const Bn = 2146435072;
+    let jn = 0;
+    const Tn = new TextEncoder;
+    "encodeInto" in Tn || (Tn.encodeInto = function(NN, nN) {
+      const eN = Tn.encode(NN);
+      return nN.set(eN), {
+        read: NN.length,
+        written: eN.length
       }
     });
-    let qp, op, Ip, Qp = 0;
+    let hn, Rn, Xn, Yn = 0;
 
-    function Yp(tt, pt) {
-      return op = tt, Ip = tt.exports, qp = pt, ct = null, Et = null, Jt = null, tp = null, hp = null, Ip.Bfxe(), Ip
+    function gn(NN, nN) {
+      return Rn = NN, Xn = NN.exports, hn = nN, EN = null, WN = null, qN = null, AN = null, nn = null, Xn.iRoc(), Xn
     }
 
-    function Bp(tt) {
-      if (void 0 !== Ip) return Ip;
-      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
-        module: tt
-      } = tt) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const pt = Wt();
-      tt instanceof WebAssembly.Module || (tt = new WebAssembly.Module(tt));
-      return Yp(new WebAssembly.Instance(tt, pt), tt)
+    function Jn(NN) {
+      if (void 0 !== Xn) return Xn;
+      void 0 !== NN && (Object.getPrototypeOf(NN) === Object.prototype ? ({
+        module: NN
+      } = NN) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const nN = CN();
+      NN instanceof WebAssembly.Module || (NN = new WebAssembly.Module(NN));
+      return gn(new WebAssembly.Instance(NN, nN), NN)
     }
-    async function Dp(tt) {
-      if (void 0 !== Ip) return Ip;
-      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
-        module_or_path: tt
-      } = tt) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const pt = Wt();
-      ("string" === typeof tt || "function" === typeof Request && tt instanceof Request || "function" === typeof URL && tt instanceof URL) && (tt = fetch(tt));
+    async function wn(NN) {
+      if (void 0 !== Xn) return Xn;
+      void 0 !== NN && (Object.getPrototypeOf(NN) === Object.prototype ? ({
+        module_or_path: NN
+      } = NN) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const nN = CN();
+      ("string" === typeof NN || "function" === typeof Request && NN instanceof Request || "function" === typeof URL && NN instanceof URL) && (NN = fetch(NN));
       const {
-        instance: ht,
-        module: Lt
-      } = await async function(tt, pt) {
-        if ("function" === typeof Response && tt instanceof Response) {
-          if (!tt.ok) throw new Error(`failed to fetch Wasm: ${tt.status} ${tt.statusText} fetching '${tt.url}'`);
+        instance: eN,
+        module: tN
+      } = await async function(NN, nN) {
+        if ("function" === typeof Response && NN instanceof Response) {
+          if (!NN.ok) throw new Error(`failed to fetch Wasm: ${NN.status} ${NN.statusText} fetching '${NN.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(tt, pt)
-          } catch (ht) {
-            if (! function(tt) {
-                switch (tt) {
+            return await WebAssembly.instantiateStreaming(NN, nN)
+          } catch (eN) {
+            if (! function(NN) {
+                switch (NN) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(tt.type) || "application/wasm" === tt.headers.get("Content-Type")) throw ht;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", ht)
+              }(NN.type) || "application/wasm" === NN.headers.get("Content-Type")) throw eN;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", eN)
           }
-          const Lt = await tt.arrayBuffer();
-          return await WebAssembly.instantiate(Lt, pt)
+          const tN = await NN.arrayBuffer();
+          return await WebAssembly.instantiate(tN, nN)
         } {
-          const ht = await WebAssembly.instantiate(tt, pt);
-          return ht instanceof WebAssembly.Instance ? {
-            instance: ht,
-            module: tt
-          } : ht
+          const eN = await WebAssembly.instantiate(NN, nN);
+          return eN instanceof WebAssembly.Instance ? {
+            instance: eN,
+            module: NN
+          } : eN
         }
-      }(await tt, pt);
-      return Yp(ht, Lt)
+      }(await NN, nN);
+      return gn(eN, tN)
     }
   },
-  39708: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt,
-      f: () => Ut,
-      h: () => Gt
+  39674: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => uN,
+      e: () => KN,
+      f: () => HN
     });
-    var Lt = ht(39712),
-      Rt = ht(3042),
-      At = ht(39718);
-    const bt = {
-      name: Rt.d,
-      url: () => new ht.U(ht(39739)),
-      init: Lt.default,
-      bindings: Lt
+    var tN = eN(39680),
+      ON = eN(3143),
+      VN = eN(39685);
+    const uN = {
+      name: ON.c,
+      url: () => new eN.U(eN(39706)),
+      init: tN.default,
+      bindings: tN
     };
 
-    function Ut() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt,
-        pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt,
-        ht = arguments.length > 2 ? arguments[2] : void 0;
-      return (0, At.n)(tt, pt, ht)
+    function KN() {
+      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN,
+        nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN,
+        eN = arguments.length > 2 ? arguments[2] : void 0;
+      return (0, VN.j)(NN, nN, eN)
     }
 
-    function Gt(tt) {
-      return (0, Rt.I)((() => tt), Lt, bt)
+    function HN(NN) {
+      return (0, ON.E)((() => NN), tN, uN)
     }
   },
-  39690: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      return new Error(`${tt}: ${pt instanceof Error?`${pt.name}: ${pt.message}`:String(pt)}`, {
-        cause: pt
+  39668: (NN, nN, eN) => {
+    function tN(NN, nN) {
+      return new Error(`${NN}: ${nN instanceof Error?`${nN.name}: ${nN.message}`:String(nN)}`, {
+        cause: nN
       })
     }
-    ht.d(pt, {
-      c: () => Lt
+    eN.d(nN, {
+      c: () => tN
     })
   },
-  39680: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      e: () => et
+  39655: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => KN,
+      g: () => FN
     });
-    var Lt = ht(3050),
-      Rt = ht(39684),
-      At = ht(8997),
-      bt = ht(39690);
+    var tN = eN(3145),
+      ON = eN(39662),
+      VN = eN(9102),
+      uN = eN(39668);
 
-    function Ut() {
-      return new URL(new ht.U(ht(39699)).href, globalThis.location?.href).href
+    function KN() {
+      return new URL(new eN.U(eN(39672)).href, globalThis.location?.href).href
     }
-    let Gt = null;
+    let HN = null;
 
-    function et() {
-      return Gt ??= (async () => (0, Rt.b)((() => (0, Lt.H)(new URL(Ut()), (0, At.c)("bloxd_wasm_textures", "optional")))))().catch((tt => {
-        throw (0, bt.c)((0, Lt.L)(tt), tt)
-      })), Gt
+    function FN() {
+      return HN ??= (async () => (0, ON.d)((() => (0, tN.J)(new URL(KN()), (0, VN.c)("bloxd_wasm_textures", "optional")))))().catch((NN => {
+        throw (0, uN.c)((0, tN.O)(NN), NN)
+      })), HN
     }
   },
-  39662: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt,
-      h: () => At,
-      l: () => Gt,
-      o: () => bt,
-      q: () => Rt
+  39641: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => tN,
+      f: () => VN,
+      j: () => HN,
+      m: () => uN,
+      p: () => ON
     });
-    const Lt = /^alloc_failed (\d+) bytes$/;
+    const tN = /^alloc_failed (\d+) bytes$/;
 
-    function Rt(tt, pt) {
-      return At(tt, pt) ? `trap=alloc_failed ${pt} bytes` : `trap=${tt}`
+    function ON(NN, nN) {
+      return VN(NN, nN) ? `trap=alloc_failed ${nN} bytes` : `trap=${NN}`
     }
 
-    function At(tt, pt) {
-      return "unreachable" === tt && pt > 0
+    function VN(NN, nN) {
+      return "unreachable" === NN && nN > 0
     }
 
-    function bt(tt, pt, ht) {
-      const Lt = function(tt) {
-        return tt instanceof WebAssembly.RuntimeError ? /unreachable/i.test(tt.message) ? "unreachable" : /out of bounds/i.test(tt.message) ? "out_of_bounds" : "runtime_error" : (tt instanceof RangeError || tt instanceof Error && "InternalError" === tt.name) && /call stack|recursion/i.test(tt.message) ? "stack_overflow" : "js_error"
-      }(tt);
-      if ("unreachable" !== Lt) return {
-        kind: Lt,
+    function uN(NN, nN, eN) {
+      const tN = function(NN) {
+        return NN instanceof WebAssembly.RuntimeError ? /unreachable/i.test(NN.message) ? "unreachable" : /out of bounds/i.test(NN.message) ? "out_of_bounds" : "runtime_error" : (NN instanceof RangeError || NN instanceof Error && "InternalError" === NN.name) && /call stack|recursion/i.test(NN.message) ? "stack_overflow" : "js_error"
+      }(NN);
+      if ("unreachable" !== tN) return {
+        kind: tN,
         panic: null,
         refusedBytes: 0
       };
-      const Rt = pt(),
-        At = ht();
+      const ON = nN(),
+        VN = eN();
       return {
-        kind: Lt,
-        panic: At > 0 ? null : Rt,
-        refusedBytes: At
+        kind: tN,
+        panic: VN > 0 ? null : ON,
+        refusedBytes: VN
       }
     }
-    const Ut = 300;
+    const KN = 300;
 
-    function Gt(tt) {
-      return tt.replace(/\s*\n\s*/g, " / ").slice(0, Ut)
+    function HN(NN) {
+      return NN.replace(/\s*\n\s*/g, " / ").slice(0, KN)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

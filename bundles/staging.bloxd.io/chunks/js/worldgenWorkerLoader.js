@@ -1,28 +1,28 @@
 export const id = 93;
 export const ids = [93];
 export const modules = {
-  39773: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt
+  39745: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => ON
     });
-    const Lt = {
-      wait: function(tt) {
-        return new Promise((pt => {
-          setTimeout(pt, tt)
+    const tN = {
+      wait: function(NN) {
+        return new Promise((nN => {
+          setTimeout(nN, NN)
         }))
       },
       stallMs: 2e4
     };
-    class Rt {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt;
-        this.url = tt, this.options = pt, this.timing = ht, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = tt
+    class ON {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN;
+        this.url = NN, this.options = nN, this.timing = eN, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = NN
       }
       ready() {
         if (null === this.fetched) {
-          const tt = new AbortController;
-          this.fetchAbort = tt, this.fetched = this.fetchWithRetries(tt.signal).then((pt => (this.fetchAbort === tt && (this.fetchAbort = null), pt)))
+          const NN = new AbortController;
+          this.fetchAbort = NN, this.fetched = this.fetchWithRetries(NN.signal).then((nN => (this.fetchAbort === NN && (this.fetchAbort = null), nN)))
         }
         return this.fetched
       }
@@ -38,86 +38,86 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(tt) {
-        for (let pt = 0;; pt++) {
-          const ht = new URL(this.url);
-          if (pt > 0 && ht.searchParams.set("cache-bust", `${Date.now()}-${pt}`), await this.fetchWhole(ht, tt)) return this.scriptUrl = ht, !0;
-          if (pt >= 3 || tt.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** pt), tt.aborted) return !1
+      async fetchWithRetries(NN) {
+        for (let nN = 0;; nN++) {
+          const eN = new URL(this.url);
+          if (nN > 0 && eN.searchParams.set("cache-bust", `${Date.now()}-${nN}`), await this.fetchWhole(eN, NN)) return this.scriptUrl = eN, !0;
+          if (nN >= 3 || NN.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** nN), NN.aborted) return !1
         }
       }
-      async fetchWhole(tt, pt) {
-        const ht = new AbortController;
-        let Lt;
-        const Rt = () => {
-            clearTimeout(Lt), Lt = setTimeout((() => {
-              ht.abort()
+      async fetchWhole(NN, nN) {
+        const eN = new AbortController;
+        let tN;
+        const ON = () => {
+            clearTimeout(tN), tN = setTimeout((() => {
+              eN.abort()
             }), this.timing.stallMs)
           },
-          At = () => {
-            ht.abort()
+          VN = () => {
+            eN.abort()
           };
-        pt.addEventListener("abort", At, {
+        nN.addEventListener("abort", VN, {
           once: !0
-        }), Rt();
+        }), ON();
         try {
-          var bt;
-          const pt = await fetch(tt, {
-            signal: ht.signal
+          var uN;
+          const nN = await fetch(NN, {
+            signal: eN.signal
           });
-          if (!pt.ok) return !1;
-          const Lt = null === (bt = pt.body) || void 0 === bt ? void 0 : bt.getReader();
-          if (!Lt) return !1;
+          if (!nN.ok) return !1;
+          const tN = null === (uN = nN.body) || void 0 === uN ? void 0 : uN.getReader();
+          if (!tN) return !1;
           for (;;) {
             const {
-              done: tt
-            } = await Lt.read();
-            if (tt) return !0;
-            Rt()
+              done: NN
+            } = await tN.read();
+            if (NN) return !0;
+            ON()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Lt), pt.removeEventListener("abort", At)
+          clearTimeout(tN), nN.removeEventListener("abort", VN)
         }
       }
     }
   },
-  58800: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      createWorldgenWorker: () => kt,
-      prefetchWorldgenWorker: () => Ut,
-      stopWorldgenWorkerPrefetch: () => Gt,
-      worldgenWorkerReady: () => bt,
-      worldgenWorkerScriptUrl: () => et
+  58853: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      createWorldgenWorker: () => fN,
+      prefetchWorldgenWorker: () => KN,
+      stopWorldgenWorkerPrefetch: () => HN,
+      worldgenWorkerReady: () => uN,
+      worldgenWorkerScriptUrl: () => FN
     });
-    const Lt = new(ht(39773).d)(new URL(ht.p + ht.u(92), ht.b), {
+    const tN = new(eN(39745).c)(new URL(eN.p + eN.u(92), eN.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let Rt = !1,
-      At = !1;
+    let ON = !1,
+      VN = !1;
 
-    function bt() {
-      return Rt = !0, Lt.ready()
+    function uN() {
+      return ON = !0, tN.ready()
     }
 
-    function Ut() {
-      Lt.ready()
+    function KN() {
+      tN.ready()
     }
 
-    function Gt() {
-      Rt || At || (At = !0, Lt.cancel())
+    function HN() {
+      ON || VN || (VN = !0, tN.cancel())
     }
 
-    function et() {
-      return Lt.href
+    function FN() {
+      return tN.href
     }
 
-    function kt() {
-      return Lt.start()
+    function fN() {
+      return tN.start()
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

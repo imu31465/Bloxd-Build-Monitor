@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var tt = __webpack_require__.u,
-        pt = __webpack_require__.e,
-        ht = {},
-        Lt = {};
-      __webpack_require__.u = function(pt) {
-        return tt(pt) + (ht.hasOwnProperty(pt) ? "?" + ht[pt] : "")
-      }, __webpack_require__.e = function(Rt) {
-        return pt(Rt).catch((function(pt) {
-          var At = Lt.hasOwnProperty(Rt) ? Lt[Rt] : 4;
-          if (At < 1) {
-            var bt = tt(Rt);
-            if (pt.message = "Loading chunk " + Rt + " failed after 4 retries.\n(" + bt + ")", pt.request = bt, ht[Rt] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Lt[Rt]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === pt.code) {
-              var Ut = __webpack_require__.miniCssF(Rt);
-              pt.message = pt.message.replace("Loading chunk", "Loading CSS chunk").replace(bt, Ut), pt.request = Ut, "function" === typeof reportError ? reportError(pt) : console.error(pt);
-              var Gt = [];
-              return __webpack_require__.f.j(Rt, Gt), Promise.all(Gt)
+      var NN = __webpack_require__.u,
+        nN = __webpack_require__.e,
+        eN = {},
+        tN = {};
+      __webpack_require__.u = function(nN) {
+        return NN(nN) + (eN.hasOwnProperty(nN) ? "?" + eN[nN] : "")
+      }, __webpack_require__.e = function(ON) {
+        return nN(ON).catch((function(nN) {
+          var VN = tN.hasOwnProperty(ON) ? tN[ON] : 4;
+          if (VN < 1) {
+            var uN = NN(ON);
+            if (nN.message = "Loading chunk " + ON + " failed after 4 retries.\n(" + uN + ")", nN.request = uN, eN[ON] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete tN[ON]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === nN.code) {
+              var KN = __webpack_require__.miniCssF(ON);
+              nN.message = nN.message.replace("Loading chunk", "Loading CSS chunk").replace(uN, KN), nN.request = KN, "function" === typeof reportError ? reportError(nN) : console.error(nN);
+              var HN = [];
+              return __webpack_require__.f.j(ON, HN), Promise.all(HN)
             }
-            throw pt
+            throw nN
           }
-          return new Promise((function(tt) {
-            var pt = 4 - At + 1;
+          return new Promise((function(NN) {
+            var nN = 4 - VN + 1;
             setTimeout((function() {
-              var pt = "cache-bust=" + Date.now();
-              ht[Rt] = pt, Lt[Rt] = At - 1, tt(__webpack_require__.e(Rt))
-            }), function(tt) {
-              return 500 * Math.pow(2, tt)
-            }(pt))
+              var nN = "cache-bust=" + Date.now();
+              eN[ON] = nN, tN[ON] = VN - 1, NN(__webpack_require__.e(ON))
+            }), function(NN) {
+              return 500 * Math.pow(2, NN)
+            }(nN))
           }))
         }))
       }
     }
   })();
 
-  function tt(tt) {
-    return tt instanceof Error ? tt.message : String(tt)
+  function NN(NN) {
+    return NN instanceof Error ? NN.message : String(NN)
   }
-  const pt = ArrayBuffer,
-    ht = Uint8Array,
-    Lt = Uint16Array,
-    Rt = Int16Array,
-    At = Int32Array,
-    bt = (tt, pt, Lt) => {
-      if (ht.prototype.slice) return ht.prototype.slice.call(tt, pt, Lt);
-      (null == pt || pt < 0) && (pt = 0), (null == Lt || Lt > tt.length) && (Lt = tt.length);
-      const Rt = new ht(Lt - pt);
-      return Rt.set(tt.subarray(pt, Lt)), Rt
+  const nN = ArrayBuffer,
+    eN = Uint8Array,
+    tN = Uint16Array,
+    ON = Int16Array,
+    VN = Int32Array,
+    uN = (NN, nN, tN) => {
+      if (eN.prototype.slice) return eN.prototype.slice.call(NN, nN, tN);
+      (null == nN || nN < 0) && (nN = 0), (null == tN || tN > NN.length) && (tN = NN.length);
+      const ON = new eN(tN - nN);
+      return ON.set(NN.subarray(nN, tN)), ON
     },
-    Ut = (tt, pt, Lt, Rt) => {
-      if (ht.prototype.fill) return ht.prototype.fill.call(tt, pt, Lt, Rt);
-      for ((null == Lt || Lt < 0) && (Lt = 0), (null == Rt || Rt > tt.length) && (Rt = tt.length); Lt < Rt; ++Lt) tt[Lt] = pt;
-      return tt
+    KN = (NN, nN, tN, ON) => {
+      if (eN.prototype.fill) return eN.prototype.fill.call(NN, nN, tN, ON);
+      for ((null == tN || tN < 0) && (tN = 0), (null == ON || ON > NN.length) && (ON = NN.length); tN < ON; ++tN) NN[tN] = nN;
+      return NN
     },
-    Gt = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    et = (tt, pt, ht) => {
-      const Lt = new Error(pt || Gt[tt]);
-      if (Lt.code = tt, Error.captureStackTrace && Error.captureStackTrace(Lt, et), !ht) throw Lt;
-      return Lt
+    HN = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    FN = (NN, nN, eN) => {
+      const tN = new Error(nN || HN[NN]);
+      if (tN.code = NN, Error.captureStackTrace && Error.captureStackTrace(tN, FN), !eN) throw tN;
+      return tN
     },
-    kt = (tt, pt, ht) => {
-      let Lt = 0,
-        Rt = 0;
-      for (; Lt < ht; ++Lt) Rt |= tt[pt++] << (Lt << 3);
-      return Rt
+    fN = (NN, nN, eN) => {
+      let tN = 0,
+        ON = 0;
+      for (; tN < eN; ++tN) ON |= NN[nN++] << (tN << 3);
+      return ON
     },
-    mt = (tt, pt) => {
-      const Lt = tt[0] | tt[1] << 8 | tt[2] << 16;
-      if (3126568 == Lt && 253 == tt[3]) {
-        const Lt = tt[4],
-          Rt = Lt >> 5 & 1,
-          bt = Lt >> 2 & 1,
-          Ut = 3 & Lt,
-          Gt = Lt >> 6;
-        8 & Lt && et(0);
-        let mt = 6 - Rt;
-        const Tt = 3 == Ut ? 4 : Ut,
-          Ot = kt(tt, mt, Tt);
-        mt += Tt;
-        const rt = Gt ? 1 << Gt : Rt,
-          ft = kt(tt, mt, rt) + (1 == Gt && 256);
-        let Kt = ft;
-        if (!Rt) {
-          const pt = 1 << 10 + (tt[5] >> 3);
-          Kt = pt + (pt >> 3) * (7 & tt[5])
+    rN = (NN, nN) => {
+      const tN = NN[0] | NN[1] << 8 | NN[2] << 16;
+      if (3126568 == tN && 253 == NN[3]) {
+        const tN = NN[4],
+          ON = tN >> 5 & 1,
+          uN = tN >> 2 & 1,
+          KN = 3 & tN,
+          HN = tN >> 6;
+        8 & tN && FN(0);
+        let rN = 6 - ON;
+        const dN = 3 == KN ? 4 : KN,
+          LN = fN(NN, rN, dN);
+        rN += dN;
+        const BN = HN ? 1 << HN : ON,
+          jN = fN(NN, rN, BN) + (1 == HN && 256);
+        let TN = jN;
+        if (!ON) {
+          const nN = 1 << 10 + (NN[5] >> 3);
+          TN = nN + (nN >> 3) * (7 & NN[5])
         }
-        Kt > 2145386496 && et(1);
-        const it = new ht((1 == pt ? ft || Kt : pt ? 0 : Kt) + 12);
-        return it[0] = 1, it[4] = 4, it[8] = 8, {
-          b: mt + rt,
+        TN > 2145386496 && FN(1);
+        const hN = new eN((1 == nN ? jN || TN : nN ? 0 : TN) + 12);
+        return hN[0] = 1, hN[4] = 4, hN[8] = 8, {
+          b: rN + BN,
           y: 0,
           l: 0,
-          d: Ot,
-          w: pt && 1 != pt ? pt : it.subarray(12),
-          e: Kt,
-          o: new At(it.buffer, 0, 3),
-          u: ft,
-          c: bt,
-          m: Math.min(131072, Kt)
+          d: LN,
+          w: nN && 1 != nN ? nN : hN.subarray(12),
+          e: TN,
+          o: new VN(hN.buffer, 0, 3),
+          u: jN,
+          c: uN,
+          m: Math.min(131072, TN)
         }
       }
-      if (25481893 == (Lt >> 4 | tt[3] << 20)) return 8 + (((Rt = tt)[bt = 4] | Rt[bt + 1] << 8 | Rt[bt + 2] << 16 | Rt[bt + 3] << 24) >>> 0);
-      var Rt, bt;
-      et(0)
+      if (25481893 == (tN >> 4 | NN[3] << 20)) return 8 + (((ON = NN)[uN = 4] | ON[uN + 1] << 8 | ON[uN + 2] << 16 | ON[uN + 3] << 24) >>> 0);
+      var ON, uN;
+      FN(0)
     },
-    Tt = tt => {
-      let pt = 0;
-      for (; 1 << pt <= tt; ++pt);
-      return pt - 1
+    dN = NN => {
+      let nN = 0;
+      for (; 1 << nN <= NN; ++nN);
+      return nN - 1
     },
-    Ot = (tt, At, bt) => {
-      let Ut = 4 + (At << 3);
-      const Gt = 5 + (15 & tt[At]);
-      Gt > bt && et(3);
-      const kt = 1 << Gt;
-      let mt = kt,
-        Ot = -1,
-        rt = -1,
-        ft = -1,
-        Kt = kt;
-      const it = new pt(512 + (kt << 2)),
-        qt = new Rt(it, 0, 256),
-        ot = new Lt(it, 0, 256),
-        It = new Lt(it, 512, kt),
-        Qt = 512 + (kt << 1),
-        Yt = new ht(it, Qt, kt),
-        Bt = new ht(it, Qt + kt);
-      for (; Ot < 255 && mt > 0;) {
-        const pt = Tt(mt + 1),
-          ht = Ut >> 3,
-          Lt = (1 << pt + 1) - 1;
-        let Rt = (tt[ht] | tt[ht + 1] << 8 | tt[ht + 2] << 16) >> (7 & Ut) & Lt;
-        const At = (1 << pt) - 1,
-          bt = Lt - mt - 1,
-          Gt = Rt & At;
-        if (Gt < bt ? (Ut += pt, Rt = Gt) : (Ut += pt + 1, Rt > At && (Rt -= bt)), qt[++Ot] = --Rt, -1 == Rt ? (mt += Rt, Yt[--Kt] = Ot) : mt -= Rt, !Rt)
+    LN = (NN, VN, uN) => {
+      let KN = 4 + (VN << 3);
+      const HN = 5 + (15 & NN[VN]);
+      HN > uN && FN(3);
+      const fN = 1 << HN;
+      let rN = fN,
+        LN = -1,
+        BN = -1,
+        jN = -1,
+        TN = fN;
+      const hN = new nN(512 + (fN << 2)),
+        RN = new ON(hN, 0, 256),
+        XN = new tN(hN, 0, 256),
+        YN = new tN(hN, 512, fN),
+        gN = 512 + (fN << 1),
+        JN = new eN(hN, gN, fN),
+        iN = new eN(hN, gN + fN);
+      for (; LN < 255 && rN > 0;) {
+        const nN = dN(rN + 1),
+          eN = KN >> 3,
+          tN = (1 << nN + 1) - 1;
+        let ON = (NN[eN] | NN[eN + 1] << 8 | NN[eN + 2] << 16) >> (7 & KN) & tN;
+        const VN = (1 << nN) - 1,
+          uN = tN - rN - 1,
+          HN = ON & VN;
+        if (HN < uN ? (KN += nN, ON = HN) : (KN += nN + 1, ON > VN && (ON -= uN)), RN[++LN] = --ON, -1 == ON ? (rN += ON, JN[--TN] = LN) : rN -= ON, !ON)
           do {
-            const pt = Ut >> 3;
-            rt = (tt[pt] | tt[pt + 1] << 8) >> (7 & Ut) & 3, Ut += 2, Ot += rt
-          } while (3 == rt)
-      }(Ot > 255 || mt) && et(0);
-      let Dt = 0;
-      const Mt = (kt >> 1) + (kt >> 3) + 3,
-        Ct = kt - 1;
-      for (let pt = 0; pt <= Ot; ++pt) {
-        const tt = qt[pt];
-        if (tt < 1) ot[pt] = -tt;
+            const nN = KN >> 3;
+            BN = (NN[nN] | NN[nN + 1] << 8) >> (7 & KN) & 3, KN += 2, LN += BN
+          } while (3 == BN)
+      }(LN > 255 || rN) && FN(0);
+      let wN = 0;
+      const ZN = (fN >> 1) + (fN >> 3) + 3,
+        bN = fN - 1;
+      for (let nN = 0; nN <= LN; ++nN) {
+        const NN = RN[nN];
+        if (NN < 1) XN[nN] = -NN;
         else
-          for (ft = 0; ft < tt; ++ft) {
-            Yt[Dt] = pt;
+          for (jN = 0; jN < NN; ++jN) {
+            JN[wN] = nN;
             do {
-              Dt = Dt + Mt & Ct
-            } while (Dt >= Kt)
+              wN = wN + ZN & bN
+            } while (wN >= TN)
           }
       }
-      for (Dt && et(0), ft = 0; ft < kt; ++ft) {
-        const tt = ot[Yt[ft]]++,
-          pt = Bt[ft] = Gt - Tt(tt);
-        It[ft] = (tt << pt) - kt
+      for (wN && FN(0), jN = 0; jN < fN; ++jN) {
+        const NN = XN[JN[jN]]++,
+          nN = iN[jN] = HN - dN(NN);
+        YN[jN] = (NN << nN) - fN
       }
-      return [Ut + 7 >> 3, {
-        b: Gt,
-        s: Yt,
-        n: Bt,
-        t: It
+      return [KN + 7 >> 3, {
+        b: HN,
+        s: JN,
+        n: iN,
+        t: YN
       }]
     },
-    rt = Ot(new ht([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    ft = Ot(new ht([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Kt = Ot(new ht([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    it = (tt, pt) => {
-      const ht = tt.length,
-        Lt = new At(ht);
-      for (let Rt = 0; Rt < ht; ++Rt) Lt[Rt] = pt, pt += 1 << tt[Rt];
-      return Lt
+    BN = LN(new eN([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    jN = LN(new eN([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    TN = LN(new eN([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    hN = (NN, nN) => {
+      const eN = NN.length,
+        tN = new VN(eN);
+      for (let ON = 0; ON < eN; ++ON) tN[ON] = nN, nN += 1 << NN[ON];
+      return tN
     },
-    qt = new ht(new At([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    ot = it(qt, 0),
-    It = new ht(new At([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Qt = it(It, 3),
-    Yt = (tt, pt, ht) => {
-      const Lt = tt.length,
-        Rt = pt.length,
-        At = tt[Lt - 1],
-        bt = (1 << ht.b) - 1,
-        Ut = -ht.b;
-      At || et(0);
-      let Gt = 0,
-        kt = ht.b,
-        mt = (Lt << 3) - 8 + Tt(At) - kt,
-        Ot = -1;
-      for (; mt > Ut && Ot < Rt;) {
-        const Lt = mt >> 3;
-        Gt = (Gt << kt | (tt[Lt] | tt[Lt + 1] << 8 | tt[Lt + 2] << 16) >> (7 & mt)) & bt, pt[++Ot] = ht.s[Gt], mt -= kt = ht.n[Gt]
+    RN = new eN(new VN([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    XN = hN(RN, 0),
+    YN = new eN(new VN([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    gN = hN(YN, 3),
+    JN = (NN, nN, eN) => {
+      const tN = NN.length,
+        ON = nN.length,
+        VN = NN[tN - 1],
+        uN = (1 << eN.b) - 1,
+        KN = -eN.b;
+      VN || FN(0);
+      let HN = 0,
+        fN = eN.b,
+        rN = (tN << 3) - 8 + dN(VN) - fN,
+        LN = -1;
+      for (; rN > KN && LN < ON;) {
+        const tN = rN >> 3;
+        HN = (HN << fN | (NN[tN] | NN[tN + 1] << 8 | NN[tN + 2] << 16) >> (7 & rN)) & uN, nN[++LN] = eN.s[HN], rN -= fN = eN.n[HN]
       }
-      mt == Ut && Ot + 1 == Rt || et(0)
+      rN == KN && LN + 1 == ON || FN(0)
     },
-    Bt = (tt, pt, ht) => {
-      let Lt = 6;
-      const Rt = pt.length + 3 >> 2,
-        At = Rt << 1,
-        bt = Rt + At;
-      Yt(tt.subarray(Lt, Lt += tt[0] | tt[1] << 8), pt.subarray(0, Rt), ht), Yt(tt.subarray(Lt, Lt += tt[2] | tt[3] << 8), pt.subarray(Rt, At), ht), Yt(tt.subarray(Lt, Lt += tt[4] | tt[5] << 8), pt.subarray(At, bt), ht), Yt(tt.subarray(Lt), pt.subarray(bt), ht)
+    iN = (NN, nN, eN) => {
+      let tN = 6;
+      const ON = nN.length + 3 >> 2,
+        VN = ON << 1,
+        uN = ON + VN;
+      JN(NN.subarray(tN, tN += NN[0] | NN[1] << 8), nN.subarray(0, ON), eN), JN(NN.subarray(tN, tN += NN[2] | NN[3] << 8), nN.subarray(ON, VN), eN), JN(NN.subarray(tN, tN += NN[4] | NN[5] << 8), nN.subarray(VN, uN), eN), JN(NN.subarray(tN), nN.subarray(uN), eN)
     },
-    Dt = (tt, pt, Rt) => {
-      let At = pt.b;
-      const Gt = tt[At],
-        kt = Gt >> 1 & 3;
-      pt.l = 1 & Gt;
-      const mt = Gt >> 3 | tt[At + 1] << 5 | tt[At + 2] << 13,
-        it = (At += 3) + mt;
-      if (1 == kt) {
-        if (At >= tt.length) return;
-        return pt.b = At + 1, Rt ? (Ut(Rt, tt[At], pt.y, pt.y += mt), Rt) : Ut(new ht(mt), tt[At])
+    wN = (NN, nN, ON) => {
+      let VN = nN.b;
+      const HN = NN[VN],
+        fN = HN >> 1 & 3;
+      nN.l = 1 & HN;
+      const rN = HN >> 3 | NN[VN + 1] << 5 | NN[VN + 2] << 13,
+        hN = (VN += 3) + rN;
+      if (1 == fN) {
+        if (VN >= NN.length) return;
+        return nN.b = VN + 1, ON ? (KN(ON, NN[VN], nN.y, nN.y += rN), ON) : KN(new eN(rN), NN[VN])
       }
-      if (!(it > tt.length)) {
-        if (0 == kt) return pt.b = it, Rt ? (Rt.set(tt.subarray(At, it), pt.y), pt.y += mt, Rt) : bt(tt, At, it);
-        if (2 == kt) {
-          const Gt = tt[At],
-            kt = 3 & Gt,
-            mt = Gt >> 2 & 3;
-          let Dt = Gt >> 4,
-            Mt = 0,
-            Ct = 0;
-          kt < 2 ? 1 & mt ? Dt |= tt[++At] << 4 | (2 & mt && tt[++At] << 12) : Dt = Gt >> 3 : (Ct = mt, mt < 2 ? (Dt |= (63 & tt[++At]) << 4, Mt = tt[At] >> 6 | tt[++At] << 2) : 2 == mt ? (Dt |= tt[++At] << 4 | (3 & tt[++At]) << 12, Mt = tt[At] >> 2 | tt[++At] << 6) : (Dt |= tt[++At] << 4 | (63 & tt[++At]) << 12, Mt = tt[At] >> 6 | tt[++At] << 2 | tt[++At] << 10)), ++At;
-          let jt = Rt ? Rt.subarray(pt.y, pt.y + pt.m) : new ht(pt.m),
-            lt = jt.length - Dt;
-          if (lt < 0 && et(0), 0 == kt) jt.set(tt.subarray(At, At += Dt), lt);
-          else if (1 == kt) Ut(jt, tt[At++], lt);
+      if (!(hN > NN.length)) {
+        if (0 == fN) return nN.b = hN, ON ? (ON.set(NN.subarray(VN, hN), nN.y), nN.y += rN, ON) : uN(NN, VN, hN);
+        if (2 == fN) {
+          const HN = NN[VN],
+            fN = 3 & HN,
+            rN = HN >> 2 & 3;
+          let wN = HN >> 4,
+            ZN = 0,
+            bN = 0;
+          fN < 2 ? 1 & rN ? wN |= NN[++VN] << 4 | (2 & rN && NN[++VN] << 12) : wN = HN >> 3 : (bN = rN, rN < 2 ? (wN |= (63 & NN[++VN]) << 4, ZN = NN[VN] >> 6 | NN[++VN] << 2) : 2 == rN ? (wN |= NN[++VN] << 4 | (3 & NN[++VN]) << 12, ZN = NN[VN] >> 2 | NN[++VN] << 6) : (wN |= NN[++VN] << 4 | (63 & NN[++VN]) << 12, ZN = NN[VN] >> 6 | NN[++VN] << 2 | NN[++VN] << 10)), ++VN;
+          let GN = ON ? ON.subarray(nN.y, nN.y + nN.m) : new eN(nN.m),
+            sN = GN.length - wN;
+          if (sN < 0 && FN(0), 0 == fN) GN.set(NN.subarray(VN, VN += wN), sN);
+          else if (1 == fN) KN(GN, NN[VN++], sN);
           else {
-            let Rt = pt.h;
-            if (2 == kt) {
-              const bt = ((tt, pt) => {
-                let Rt = 0,
-                  At = -1;
-                const bt = new ht(292),
-                  Gt = tt[pt],
-                  kt = bt.subarray(0, 256),
-                  mt = bt.subarray(256, 268),
-                  rt = new Lt(bt.buffer, 268);
-                if (Gt < 128) {
-                  const [ht, Lt] = Ot(tt, pt + 1, 6), Rt = ht << 3, bt = tt[pt += Gt];
-                  bt || et(0);
-                  let Ut = 0,
-                    mt = 0,
-                    rt = Lt.b,
-                    ft = rt,
-                    Kt = (++pt << 3) - 8 + Tt(bt);
-                  for (; At > 254 && et(0), Kt -= rt, !(Kt < Rt);) {
-                    let pt = Kt >> 3;
-                    if (Ut += (tt[pt] | tt[pt + 1] << 8) >> (7 & Kt) & (1 << rt) - 1, kt[++At] = Lt.s[Ut], Kt -= ft, Kt < Rt) break;
-                    pt = Kt >> 3, mt += (tt[pt] | tt[pt + 1] << 8) >> (7 & Kt) & (1 << ft) - 1, kt[++At] = Lt.s[mt], rt = Lt.n[Ut], Ut = Lt.t[Ut], ft = Lt.n[mt], mt = Lt.t[mt]
-                  }++At > 255 && et(0)
+            let ON = nN.h;
+            if (2 == fN) {
+              const uN = ((NN, nN) => {
+                let ON = 0,
+                  VN = -1;
+                const uN = new eN(292),
+                  HN = NN[nN],
+                  fN = uN.subarray(0, 256),
+                  rN = uN.subarray(256, 268),
+                  BN = new tN(uN.buffer, 268);
+                if (HN < 128) {
+                  const [eN, tN] = LN(NN, nN + 1, 6), ON = eN << 3, uN = NN[nN += HN];
+                  uN || FN(0);
+                  let KN = 0,
+                    rN = 0,
+                    BN = tN.b,
+                    jN = BN,
+                    TN = (++nN << 3) - 8 + dN(uN);
+                  for (; VN > 254 && FN(0), TN -= BN, !(TN < ON);) {
+                    let nN = TN >> 3;
+                    if (KN += (NN[nN] | NN[nN + 1] << 8) >> (7 & TN) & (1 << BN) - 1, fN[++VN] = tN.s[KN], TN -= jN, TN < ON) break;
+                    nN = TN >> 3, rN += (NN[nN] | NN[nN + 1] << 8) >> (7 & TN) & (1 << jN) - 1, fN[++VN] = tN.s[rN], BN = tN.n[KN], KN = tN.t[KN], jN = tN.n[rN], rN = tN.t[rN]
+                  }++VN > 255 && FN(0)
                 } else {
-                  for (At = Gt - 127; Rt < At; Rt += 2) {
-                    const ht = tt[++pt];
-                    kt[Rt] = ht >> 4, kt[Rt + 1] = 15 & ht
-                  }++pt
+                  for (VN = HN - 127; ON < VN; ON += 2) {
+                    const eN = NN[++nN];
+                    fN[ON] = eN >> 4, fN[ON + 1] = 15 & eN
+                  }++nN
                 }
-                let ft = 0;
-                for (Rt = 0; Rt < At; ++Rt) {
-                  const tt = kt[Rt];
-                  tt > 11 && et(0), ft += tt && 1 << tt - 1
+                let jN = 0;
+                for (ON = 0; ON < VN; ++ON) {
+                  const NN = fN[ON];
+                  NN > 11 && FN(0), jN += NN && 1 << NN - 1
                 }
-                const Kt = Tt(ft) + 1,
-                  it = 1 << Kt,
-                  qt = it - ft;
-                for (qt & qt - 1 && et(0), kt[At++] = Tt(qt) + 1, Rt = 0; Rt < At; ++Rt) {
-                  const tt = kt[Rt];
-                  ++mt[kt[Rt] = tt && Kt + 1 - tt]
+                const TN = dN(jN) + 1,
+                  hN = 1 << TN,
+                  RN = hN - jN;
+                for (RN & RN - 1 && FN(0), fN[VN++] = dN(RN) + 1, ON = 0; ON < VN; ++ON) {
+                  const NN = fN[ON];
+                  ++rN[fN[ON] = NN && TN + 1 - NN]
                 }
-                const ot = new ht(it << 1),
-                  It = ot.subarray(0, it),
-                  Qt = ot.subarray(it);
-                for (rt[Kt] = 0, Rt = Kt; Rt > 0; --Rt) {
-                  const tt = rt[Rt];
-                  Ut(Qt, Rt, tt, rt[Rt - 1] = tt + mt[Rt] * (1 << Kt - Rt))
+                const XN = new eN(hN << 1),
+                  YN = XN.subarray(0, hN),
+                  gN = XN.subarray(hN);
+                for (BN[TN] = 0, ON = TN; ON > 0; --ON) {
+                  const NN = BN[ON];
+                  KN(gN, ON, NN, BN[ON - 1] = NN + rN[ON] * (1 << TN - ON))
                 }
-                for (rt[0] != it && et(0), Rt = 0; Rt < At; ++Rt) {
-                  const tt = kt[Rt];
-                  if (tt) {
-                    const pt = rt[tt];
-                    Ut(It, Rt, pt, rt[tt] = pt + (1 << Kt - tt))
+                for (BN[0] != hN && FN(0), ON = 0; ON < VN; ++ON) {
+                  const NN = fN[ON];
+                  if (NN) {
+                    const nN = BN[NN];
+                    KN(YN, ON, nN, BN[NN] = nN + (1 << TN - NN))
                   }
                 }
-                return [pt, {
-                  n: Qt,
-                  b: Kt,
-                  s: It
+                return [nN, {
+                  n: gN,
+                  b: TN,
+                  s: YN
                 }]
-              })(tt, At);
-              Mt += At - (At = bt[0]), pt.h = Rt = bt[1]
-            } else Rt || et(0);
-            (Ct ? Bt : Yt)(tt.subarray(At, At += Mt), jt.subarray(lt), Rt)
+              })(NN, VN);
+              ZN += VN - (VN = uN[0]), nN.h = ON = uN[1]
+            } else ON || FN(0);
+            (bN ? iN : JN)(NN.subarray(VN, VN += ZN), GN.subarray(sN), ON)
           }
-          let Xt = tt[At++];
-          if (Xt) {
-            255 == Xt ? Xt = 32512 + (tt[At++] | tt[At++] << 8) : Xt > 127 && (Xt = Xt - 128 << 8 | tt[At++]);
-            const Ut = tt[At++];
-            3 & Ut && et(0);
-            const Gt = [ft, Kt, rt];
-            for (let Rt = 2; Rt > -1; --Rt) {
-              const bt = Ut >> 2 + (Rt << 1) & 3;
-              if (1 == bt) {
-                const pt = new ht([0, 0, tt[At++]]);
-                Gt[Rt] = {
-                  s: pt.subarray(2, 3),
-                  n: pt.subarray(0, 1),
-                  t: new Lt(pt.buffer, 0, 1),
+          let cN = NN[VN++];
+          if (cN) {
+            255 == cN ? cN = 32512 + (NN[VN++] | NN[VN++] << 8) : cN > 127 && (cN = cN - 128 << 8 | NN[VN++]);
+            const KN = NN[VN++];
+            3 & KN && FN(0);
+            const HN = [jN, TN, BN];
+            for (let ON = 2; ON > -1; --ON) {
+              const uN = KN >> 2 + (ON << 1) & 3;
+              if (1 == uN) {
+                const nN = new eN([0, 0, NN[VN++]]);
+                HN[ON] = {
+                  s: nN.subarray(2, 3),
+                  n: nN.subarray(0, 1),
+                  t: new tN(nN.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == bt ? [At, Gt[Rt]] = Ot(tt, At, 9 - (1 & Rt)) : 3 == bt && (pt.t || et(0), Gt[Rt] = pt.t[Rt])
+              } else 2 == uN ? [VN, HN[ON]] = LN(NN, VN, 9 - (1 & ON)) : 3 == uN && (nN.t || FN(0), HN[ON] = nN.t[ON])
             }
-            const [kt, mt, Yt] = pt.t = Gt, Bt = tt[it - 1];
-            Bt || et(0);
-            let Dt = (it << 3) - 8 + Tt(Bt) - Yt.b,
-              Mt = Dt >> 3,
-              Ct = 0,
-              st = (tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << Yt.b) - 1;
-            Mt = (Dt -= mt.b) >> 3;
-            let dt = (tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << mt.b) - 1;
-            Mt = (Dt -= kt.b) >> 3;
-            let Wt = (tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << kt.b) - 1;
-            for (++Xt; --Xt;) {
-              const ht = Yt.s[st],
-                Lt = Yt.n[st],
-                Rt = kt.s[Wt],
-                At = kt.n[Wt],
-                bt = mt.s[dt],
-                Ut = mt.n[dt];
-              Mt = (Dt -= bt) >> 3;
-              const Gt = 1 << bt;
-              let Tt = Gt + ((tt[Mt] | tt[Mt + 1] << 8 | tt[Mt + 2] << 16 | tt[Mt + 3] << 24) >>> (7 & Dt) & Gt - 1);
-              Mt = (Dt -= It[Rt]) >> 3;
-              let Ot = Qt[Rt] + ((tt[Mt] | tt[Mt + 1] << 8 | tt[Mt + 2] << 16) >> (7 & Dt) & (1 << It[Rt]) - 1);
-              Mt = (Dt -= qt[ht]) >> 3;
-              const rt = ot[ht] + ((tt[Mt] | tt[Mt + 1] << 8 | tt[Mt + 2] << 16) >> (7 & Dt) & (1 << qt[ht]) - 1);
-              if ((Dt < 0 || lt + rt > jt.length || Ct + rt + Ot > jt.length) && et(0), Mt = (Dt -= Lt) >> 3, st = Yt.t[st] + ((tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << Lt) - 1), Mt = (Dt -= At) >> 3, Wt = kt.t[Wt] + ((tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << At) - 1), Mt = (Dt -= Ut) >> 3, dt = mt.t[dt] + ((tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << Ut) - 1), Tt > 3) pt.o[2] = pt.o[1], pt.o[1] = pt.o[0], pt.o[0] = Tt -= 3;
+            const [fN, rN, JN] = nN.t = HN, iN = NN[hN - 1];
+            iN || FN(0);
+            let wN = (hN << 3) - 8 + dN(iN) - JN.b,
+              ZN = wN >> 3,
+              bN = 0,
+              oN = (NN[ZN] | NN[ZN + 1] << 8) >> (7 & wN) & (1 << JN.b) - 1;
+            ZN = (wN -= rN.b) >> 3;
+            let yN = (NN[ZN] | NN[ZN + 1] << 8) >> (7 & wN) & (1 << rN.b) - 1;
+            ZN = (wN -= fN.b) >> 3;
+            let CN = (NN[ZN] | NN[ZN + 1] << 8) >> (7 & wN) & (1 << fN.b) - 1;
+            for (++cN; --cN;) {
+              const eN = JN.s[oN],
+                tN = JN.n[oN],
+                ON = fN.s[CN],
+                VN = fN.n[CN],
+                uN = rN.s[yN],
+                KN = rN.n[yN];
+              ZN = (wN -= uN) >> 3;
+              const HN = 1 << uN;
+              let dN = HN + ((NN[ZN] | NN[ZN + 1] << 8 | NN[ZN + 2] << 16 | NN[ZN + 3] << 24) >>> (7 & wN) & HN - 1);
+              ZN = (wN -= YN[ON]) >> 3;
+              let LN = gN[ON] + ((NN[ZN] | NN[ZN + 1] << 8 | NN[ZN + 2] << 16) >> (7 & wN) & (1 << YN[ON]) - 1);
+              ZN = (wN -= RN[eN]) >> 3;
+              const BN = XN[eN] + ((NN[ZN] | NN[ZN + 1] << 8 | NN[ZN + 2] << 16) >> (7 & wN) & (1 << RN[eN]) - 1);
+              if ((wN < 0 || sN + BN > GN.length || bN + BN + LN > GN.length) && FN(0), ZN = (wN -= tN) >> 3, oN = JN.t[oN] + ((NN[ZN] | NN[ZN + 1] << 8) >> (7 & wN) & (1 << tN) - 1), ZN = (wN -= VN) >> 3, CN = fN.t[CN] + ((NN[ZN] | NN[ZN + 1] << 8) >> (7 & wN) & (1 << VN) - 1), ZN = (wN -= KN) >> 3, yN = rN.t[yN] + ((NN[ZN] | NN[ZN + 1] << 8) >> (7 & wN) & (1 << KN) - 1), dN > 3) nN.o[2] = nN.o[1], nN.o[1] = nN.o[0], nN.o[0] = dN -= 3;
               else {
-                const tt = Tt - (0 != rt);
-                tt ? (Tt = 3 == tt ? pt.o[0] - 1 : pt.o[tt], tt > 1 && (pt.o[2] = pt.o[1]), pt.o[1] = pt.o[0], pt.o[0] = Tt) : Tt = pt.o[0]
+                const NN = dN - (0 != BN);
+                NN ? (dN = 3 == NN ? nN.o[0] - 1 : nN.o[NN], NN > 1 && (nN.o[2] = nN.o[1]), nN.o[1] = nN.o[0], nN.o[0] = dN) : dN = nN.o[0]
               }
-              for (let tt = 0; tt < rt; ++tt) jt[Ct + tt] = jt[lt + tt];
-              Ct += rt, lt += rt;
-              let ft = Ct - Tt;
-              if (ft < 0) {
-                let tt = -ft;
-                const ht = pt.e + ft;
-                ht < 0 && et(4), tt > Ot && (tt = Ot);
-                for (let Lt = 0; Lt < tt; ++Lt) jt[Ct + Lt] = pt.w[ht + Lt];
-                Ct += tt, Ot -= tt, ft = 0
+              for (let NN = 0; NN < BN; ++NN) GN[bN + NN] = GN[sN + NN];
+              bN += BN, sN += BN;
+              let jN = bN - dN;
+              if (jN < 0) {
+                let NN = -jN;
+                const eN = nN.e + jN;
+                eN < 0 && FN(4), NN > LN && (NN = LN);
+                for (let tN = 0; tN < NN; ++tN) GN[bN + tN] = nN.w[eN + tN];
+                bN += NN, LN -= NN, jN = 0
               }
-              for (let tt = 0; tt < Ot; ++tt) jt[Ct + tt] = jt[ft + tt];
-              Ct += Ot
+              for (let NN = 0; NN < LN; ++NN) GN[bN + NN] = GN[jN + NN];
+              bN += LN
             }
-            if (Ct != lt)
-              for (; lt < jt.length;) jt[Ct++] = jt[lt++];
-            else Ct = jt.length;
-            Rt ? pt.y += Ct : jt = bt(jt, 0, Ct)
-          } else if (Rt) {
-            if (pt.y += Dt, lt)
-              for (let tt = 0; tt < Dt; ++tt) jt[tt] = jt[lt + tt]
-          } else lt && (jt = bt(jt, lt));
-          return pt.b = it, jt
+            if (bN != sN)
+              for (; sN < GN.length;) GN[bN++] = GN[sN++];
+            else bN = GN.length;
+            ON ? nN.y += bN : GN = uN(GN, 0, bN)
+          } else if (ON) {
+            if (nN.y += wN, sN)
+              for (let NN = 0; NN < wN; ++NN) GN[NN] = GN[sN + NN]
+          } else sN && (GN = uN(GN, sN));
+          return nN.b = hN, GN
         }
-        et(2)
+        FN(2)
       }
     };
-  class Mt {
+  class ZN {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(tt) {
-      this.size = tt
+    constructor(NN) {
+      this.size = NN
     }
-    push(tt) {
+    push(NN) {
       if (this.done) return;
-      if (this.parts.push(tt), this.held += tt.length, this.held < this.needed) return;
-      const pt = ((tt, pt) => {
-        if (1 == tt.length) return tt[0];
-        const Lt = new ht(pt);
-        for (let ht = 0, Rt = 0; ht < tt.length; ++ht) {
-          const pt = tt[ht];
-          Lt.set(pt, Rt), Rt += pt.length
+      if (this.parts.push(NN), this.held += NN.length, this.held < this.needed) return;
+      const nN = ((NN, nN) => {
+        if (1 == NN.length) return NN[0];
+        const tN = new eN(nN);
+        for (let eN = 0, ON = 0; eN < NN.length; ++eN) {
+          const nN = NN[eN];
+          tN.set(nN, ON), ON += nN.length
         }
-        return Lt
+        return tN
       })(this.parts, this.held);
-      let Lt = this.st;
-      if (!Lt) {
-        const tt = mt(pt, new ht(0));
-        "number" != typeof tt && tt.u === this.size || et(0, `not a zstd frame of ${this.size} bytes`), Lt = this.st = mt(pt, 1), Lt.e = 0, this.output = Lt.w
+      let tN = this.st;
+      if (!tN) {
+        const NN = rN(nN, new eN(0));
+        "number" != typeof NN && NN.u === this.size || FN(0, `not a zstd frame of ${this.size} bytes`), tN = this.st = rN(nN, 1), tN.e = 0, this.output = tN.w
       }
       for (;;) {
-        const tt = pt.length - Lt.b;
-        if (tt < 3) {
+        const NN = nN.length - tN.b;
+        if (NN < 3) {
           this.needed = 3;
           break
         }
-        const ht = pt[Lt.b],
-          Rt = ht >> 1 & 3;
-        3 == Rt && et(2);
-        const At = ht >> 3 | pt[Lt.b + 1] << 5 | pt[Lt.b + 2] << 13;
-        At > Lt.m && et(0), 0 == Rt && Lt.y + At > Lt.u && et(0);
-        const bt = 1 == Rt ? 4 : 3 + At;
-        if (tt < bt) {
-          this.needed = bt;
+        const eN = nN[tN.b],
+          ON = eN >> 1 & 3;
+        3 == ON && FN(2);
+        const VN = eN >> 3 | nN[tN.b + 1] << 5 | nN[tN.b + 2] << 13;
+        VN > tN.m && FN(0), 0 == ON && tN.y + VN > tN.u && FN(0);
+        const uN = 1 == ON ? 4 : 3 + VN;
+        if (NN < uN) {
+          this.needed = uN;
           break
         }
-        if (Dt(pt, Lt, Lt.w) || et(5), Lt.e = Lt.y, (Lt.y > Lt.u || Lt.l && Lt.y != Lt.u) && et(0), Lt.l) {
+        if (wN(nN, tN, tN.w) || FN(5), tN.e = tN.y, (tN.y > tN.u || tN.l && tN.y != tN.u) && FN(0), tN.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = Lt.y;
-      const Rt = pt.subarray(Lt.b);
-      this.parts = Rt.length ? [Rt] : [], this.held = Rt.length, Lt.b = 0
+      this.decoded = tN.y;
+      const ON = nN.subarray(tN.b);
+      this.parts = ON.length ? [ON] : [], this.held = ON.length, tN.b = 0
     }
   }
-  class Ct {
+  class bN {
     post;
     href = "";
-    im = null;
+    gr = null;
     given = 0;
     stopped = !1;
-    constructor(tt) {
-      this.post = tt
+    constructor(NN) {
+      this.post = NN
     }
-    take(pt) {
+    take(nN) {
       if (!this.stopped) try {
-        this.answer(pt)
-      } catch (ht) {
-        this.stop(ht instanceof RangeError ? `out of memory decoding ${this.href}: ${tt(ht)}` : `${this.href} did not decode: ${tt(ht)}`)
+        this.answer(nN)
+      } catch (eN) {
+        this.stop(eN instanceof RangeError ? `out of memory decoding ${this.href}: ${NN(eN)}` : `${this.href} did not decode: ${NN(eN)}`)
       }
     }
-    answer(tt) {
-      if (null === this.im) {
-        const [pt, ht] = tt;
-        return this.href = pt, void(this.im = new Mt(ht))
+    answer(NN) {
+      if (null === this.gr) {
+        const [nN, eN] = NN;
+        return this.href = nN, void(this.gr = new ZN(eN))
       }
-      if (null === tt) return void this.stop(`${this.href} ended before its module did`);
-      const pt = this.im;
-      pt.push(tt);
+      if (null === NN) return void this.stop(`${this.href} ended before its module did`);
+      const nN = this.gr;
+      nN.push(NN);
       const {
-        output: ht,
-        decoded: Lt
-      } = pt;
-      if (null !== ht && Lt > this.given) {
-        const tt = ht.slice(this.given, Lt).buffer;
-        this.given = Lt, this.post(tt, [tt])
+        output: eN,
+        decoded: tN
+      } = nN;
+      if (null !== eN && tN > this.given) {
+        const NN = eN.slice(this.given, tN).buffer;
+        this.given = tN, this.post(NN, [NN])
       }
-      pt.done && this.stop(!0)
+      nN.done && this.stop(!0)
     }
-    stop(tt) {
-      this.stopped = !0, this.post(tt)
+    stop(NN) {
+      this.stopped = !0, this.post(NN)
     }
   }
-  const jt = globalThis.WorkerGlobalScope;
-  if (void 0 !== jt && globalThis instanceof jt) {
-    const tt = globalThis,
-      pt = new Ct((function(pt) {
-        let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        tt.postMessage(pt, ht)
+  const GN = globalThis.WorkerGlobalScope;
+  if (void 0 !== GN && globalThis instanceof GN) {
+    const NN = globalThis,
+      nN = new bN((function(nN) {
+        let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        NN.postMessage(nN, eN)
       }));
-    tt.addEventListener("message", (tt => {
+    NN.addEventListener("message", (NN => {
       let {
-        data: ht
-      } = tt;
-      pt.take(ht)
+        data: eN
+      } = NN;
+      nN.take(eN)
     }))
   }
 })();

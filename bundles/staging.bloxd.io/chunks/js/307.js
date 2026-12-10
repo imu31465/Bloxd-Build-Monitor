@@ -1,14 +1,14 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  41327: (tt, pt, ht) => {
-    ht.d(pt, {
-      Color3: () => Lt.c,
-      d: () => Lt.e
+  41361: (NN, nN, eN) => {
+    eN.d(nN, {
+      Color3: () => tN.d,
+      c: () => tN.f
     });
-    var Lt = ht(41329);
-    (0, Lt.g)()
+    var tN = eN(41365);
+    (0, tN.h)()
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

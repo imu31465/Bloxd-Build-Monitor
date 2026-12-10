@@ -1,39 +1,39 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  39787: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      rasterNametag: () => bt
+  39767: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      rasterNametag: () => uN
     });
-    var Lt = ht(39795),
-      Rt = ht(39801),
-      At = ht(39902);
-    async function bt(tt) {
-      var pt;
-      await At.i.load();
-      const ht = {
-          name: tt.name,
+    var tN = eN(39770),
+      ON = eN(39772),
+      VN = eN(39880);
+    async function uN(NN) {
+      var nN;
+      await VN.m.load();
+      const eN = {
+          name: NN.name,
           info: null,
-          colour: null !== (pt = tt.nameColour) && void 0 !== pt ? pt : "default",
-          ranks: tt.ranks,
+          colour: null !== (nN = NN.nameColour) && void 0 !== nN ? nN : "default",
+          ranks: NN.ranks,
           effects: [],
           health: null,
-          ub: null,
+          Uu: null,
           hideNameSeed: null,
-          player: !tt.isYou && void 0 === tt.relation
+          player: !NN.isYou && void 0 === NN.relation
         },
-        bt = document.createElement("canvas");
-      bt.getContext("2d", {
+        uN = document.createElement("canvas");
+      uN.getContext("2d", {
         willReadFrequently: !0
       });
-      const [Ut, Gt] = (0, Rt.b)((0, Rt.f)(Lt.d.Nametag, ht), bt, !0);
-      return 0 === Ut || 0 === Gt ? null : {
-        src: bt.toDataURL("image/png"),
-        width: Ut,
-        height: Gt
+      const [KN, HN] = (0, ON.c)((0, ON.g)(tN.b.Nametag, eN), uN, !0);
+      return 0 === KN || 0 === HN ? null : {
+        src: uN.toDataURL("image/png"),
+        width: KN,
+        height: HN
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

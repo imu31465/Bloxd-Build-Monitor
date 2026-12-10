@@ -1,291 +1,291 @@
 export const id = 240;
 export const ids = [240];
 export const modules = {
-  37153: function(tt) {
-    var pt;
-    "undefined" !== typeof self && self, pt = function() {
-      return function(tt) {
-        var pt = {};
+  37179: function(NN) {
+    var nN;
+    "undefined" !== typeof self && self, nN = function() {
+      return function(NN) {
+        var nN = {};
 
-        function ht(Lt) {
-          if (pt[Lt]) return pt[Lt].exports;
-          var Rt = pt[Lt] = {
-            i: Lt,
+        function eN(tN) {
+          if (nN[tN]) return nN[tN].exports;
+          var ON = nN[tN] = {
+            i: tN,
             l: !1,
             exports: {}
           };
-          return tt[Lt].call(Rt.exports, Rt, Rt.exports, ht), Rt.l = !0, Rt.exports
+          return NN[tN].call(ON.exports, ON, ON.exports, eN), ON.l = !0, ON.exports
         }
-        return ht.m = tt, ht.c = pt, ht.d = function(tt, pt, Lt) {
-          ht.o(tt, pt) || Object.defineProperty(tt, pt, {
+        return eN.m = NN, eN.c = nN, eN.d = function(NN, nN, tN) {
+          eN.o(NN, nN) || Object.defineProperty(NN, nN, {
             configurable: !1,
             enumerable: !0,
-            get: Lt
+            get: tN
           })
-        }, ht.n = function(tt) {
-          var pt = tt && tt.__esModule ? function() {
-            return tt.default
+        }, eN.n = function(NN) {
+          var nN = NN && NN.__esModule ? function() {
+            return NN.default
           } : function() {
-            return tt
+            return NN
           };
-          return ht.d(pt, "a", pt), pt
-        }, ht.o = function(tt, pt) {
-          return Object.prototype.hasOwnProperty.call(tt, pt)
-        }, ht.p = "", ht(ht.s = 3)
-      }([function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+          return eN.d(nN, "a", nN), nN
+        }, eN.o = function(NN, nN) {
+          return Object.prototype.hasOwnProperty.call(NN, nN)
+        }, eN.p = "", eN(eN.s = 3)
+      }([function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = function() {
-          function tt(tt, pt) {
-            this.width = pt, this.height = tt.length / pt, this.data = tt
+        var tN = function() {
+          function NN(NN, nN) {
+            this.width = nN, this.height = NN.length / nN, this.data = NN
           }
-          return tt.createEmpty = function(pt, ht) {
-            return new tt(new Uint8ClampedArray(pt * ht), pt)
-          }, tt.prototype.get = function(tt, pt) {
-            return !(tt < 0 || tt >= this.width || pt < 0 || pt >= this.height) && !!this.data[pt * this.width + tt]
-          }, tt.prototype.set = function(tt, pt, ht) {
-            this.data[pt * this.width + tt] = ht ? 1 : 0
-          }, tt.prototype.setRegion = function(tt, pt, ht, Lt, Rt) {
-            for (var At = pt; At < pt + Lt; At++)
-              for (var bt = tt; bt < tt + ht; bt++) this.set(bt, At, !!Rt)
-          }, tt
+          return NN.createEmpty = function(nN, eN) {
+            return new NN(new Uint8ClampedArray(nN * eN), nN)
+          }, NN.prototype.get = function(NN, nN) {
+            return !(NN < 0 || NN >= this.width || nN < 0 || nN >= this.height) && !!this.data[nN * this.width + NN]
+          }, NN.prototype.set = function(NN, nN, eN) {
+            this.data[nN * this.width + NN] = eN ? 1 : 0
+          }, NN.prototype.setRegion = function(NN, nN, eN, tN, ON) {
+            for (var VN = nN; VN < nN + tN; VN++)
+              for (var uN = NN; uN < NN + eN; uN++) this.set(uN, VN, !!ON)
+          }, NN
         }();
-        pt.BitMatrix = Lt
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+        nN.BitMatrix = tN
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(2);
-        pt.addOrSubtractGF = function(tt, pt) {
-          return tt ^ pt
+        var tN = eN(2);
+        nN.addOrSubtractGF = function(NN, nN) {
+          return NN ^ nN
         };
-        var Rt = function() {
-          function tt(tt, pt, ht) {
-            this.primitive = tt, this.size = pt, this.generatorBase = ht, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var Rt = 1, At = 0; At < this.size; At++) this.expTable[At] = Rt, (Rt *= 2) >= this.size && (Rt = (Rt ^ this.primitive) & this.size - 1);
-            for (At = 0; At < this.size - 1; At++) this.logTable[this.expTable[At]] = At;
-            this.zero = new Lt.default(this, Uint8ClampedArray.from([0])), this.one = new Lt.default(this, Uint8ClampedArray.from([1]))
+        var ON = function() {
+          function NN(NN, nN, eN) {
+            this.primitive = NN, this.size = nN, this.generatorBase = eN, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var ON = 1, VN = 0; VN < this.size; VN++) this.expTable[VN] = ON, (ON *= 2) >= this.size && (ON = (ON ^ this.primitive) & this.size - 1);
+            for (VN = 0; VN < this.size - 1; VN++) this.logTable[this.expTable[VN]] = VN;
+            this.zero = new tN.default(this, Uint8ClampedArray.from([0])), this.one = new tN.default(this, Uint8ClampedArray.from([1]))
           }
-          return tt.prototype.multiply = function(tt, pt) {
-            return 0 === tt || 0 === pt ? 0 : this.expTable[(this.logTable[tt] + this.logTable[pt]) % (this.size - 1)]
-          }, tt.prototype.inverse = function(tt) {
-            if (0 === tt) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[tt] - 1]
-          }, tt.prototype.buildMonomial = function(tt, pt) {
-            if (tt < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === pt) return this.zero;
-            var ht = new Uint8ClampedArray(tt + 1);
-            return ht[0] = pt, new Lt.default(this, ht)
-          }, tt.prototype.log = function(tt) {
-            if (0 === tt) throw new Error("Can't take log(0)");
-            return this.logTable[tt]
-          }, tt.prototype.exp = function(tt) {
-            return this.expTable[tt]
-          }, tt
+          return NN.prototype.multiply = function(NN, nN) {
+            return 0 === NN || 0 === nN ? 0 : this.expTable[(this.logTable[NN] + this.logTable[nN]) % (this.size - 1)]
+          }, NN.prototype.inverse = function(NN) {
+            if (0 === NN) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[NN] - 1]
+          }, NN.prototype.buildMonomial = function(NN, nN) {
+            if (NN < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === nN) return this.zero;
+            var eN = new Uint8ClampedArray(NN + 1);
+            return eN[0] = nN, new tN.default(this, eN)
+          }, NN.prototype.log = function(NN) {
+            if (0 === NN) throw new Error("Can't take log(0)");
+            return this.logTable[NN]
+          }, NN.prototype.exp = function(NN) {
+            return this.expTable[NN]
+          }, NN
         }();
-        pt.default = Rt
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+        nN.default = ON
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(1),
-          Rt = function() {
-            function tt(tt, pt) {
-              if (0 === pt.length) throw new Error("No coefficients.");
-              this.field = tt;
-              var ht = pt.length;
-              if (ht > 1 && 0 === pt[0]) {
-                for (var Lt = 1; Lt < ht && 0 === pt[Lt];) Lt++;
-                if (Lt === ht) this.coefficients = tt.zero.coefficients;
+        var tN = eN(1),
+          ON = function() {
+            function NN(NN, nN) {
+              if (0 === nN.length) throw new Error("No coefficients.");
+              this.field = NN;
+              var eN = nN.length;
+              if (eN > 1 && 0 === nN[0]) {
+                for (var tN = 1; tN < eN && 0 === nN[tN];) tN++;
+                if (tN === eN) this.coefficients = NN.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(ht - Lt);
-                  for (var Rt = 0; Rt < this.coefficients.length; Rt++) this.coefficients[Rt] = pt[Lt + Rt]
+                  this.coefficients = new Uint8ClampedArray(eN - tN);
+                  for (var ON = 0; ON < this.coefficients.length; ON++) this.coefficients[ON] = nN[tN + ON]
                 }
-              } else this.coefficients = pt
+              } else this.coefficients = nN
             }
-            return tt.prototype.degree = function() {
+            return NN.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, tt.prototype.isZero = function() {
+            }, NN.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, tt.prototype.getCoefficient = function(tt) {
-              return this.coefficients[this.coefficients.length - 1 - tt]
-            }, tt.prototype.addOrSubtract = function(pt) {
-              var ht;
-              if (this.isZero()) return pt;
-              if (pt.isZero()) return this;
-              var Rt = this.coefficients,
-                At = pt.coefficients;
-              Rt.length > At.length && (Rt = (ht = [At, Rt])[0], At = ht[1]);
-              for (var bt = new Uint8ClampedArray(At.length), Ut = At.length - Rt.length, Gt = 0; Gt < Ut; Gt++) bt[Gt] = At[Gt];
-              for (Gt = Ut; Gt < At.length; Gt++) bt[Gt] = Lt.addOrSubtractGF(Rt[Gt - Ut], At[Gt]);
-              return new tt(this.field, bt)
-            }, tt.prototype.multiply = function(pt) {
-              if (0 === pt) return this.field.zero;
-              if (1 === pt) return this;
-              for (var ht = this.coefficients.length, Lt = new Uint8ClampedArray(ht), Rt = 0; Rt < ht; Rt++) Lt[Rt] = this.field.multiply(this.coefficients[Rt], pt);
-              return new tt(this.field, Lt)
-            }, tt.prototype.multiplyPoly = function(pt) {
-              if (this.isZero() || pt.isZero()) return this.field.zero;
-              for (var ht = this.coefficients, Rt = ht.length, At = pt.coefficients, bt = At.length, Ut = new Uint8ClampedArray(Rt + bt - 1), Gt = 0; Gt < Rt; Gt++)
-                for (var et = ht[Gt], kt = 0; kt < bt; kt++) Ut[Gt + kt] = Lt.addOrSubtractGF(Ut[Gt + kt], this.field.multiply(et, At[kt]));
-              return new tt(this.field, Ut)
-            }, tt.prototype.multiplyByMonomial = function(pt, ht) {
-              if (pt < 0) throw new Error("Invalid degree less than 0");
-              if (0 === ht) return this.field.zero;
-              for (var Lt = this.coefficients.length, Rt = new Uint8ClampedArray(Lt + pt), At = 0; At < Lt; At++) Rt[At] = this.field.multiply(this.coefficients[At], ht);
-              return new tt(this.field, Rt)
-            }, tt.prototype.evaluateAt = function(tt) {
-              var pt = 0;
-              if (0 === tt) return this.getCoefficient(0);
-              var ht = this.coefficients.length;
-              if (1 === tt) return this.coefficients.forEach((function(tt) {
-                pt = Lt.addOrSubtractGF(pt, tt)
-              })), pt;
-              pt = this.coefficients[0];
-              for (var Rt = 1; Rt < ht; Rt++) pt = Lt.addOrSubtractGF(this.field.multiply(tt, pt), this.coefficients[Rt]);
-              return pt
-            }, tt
+            }, NN.prototype.getCoefficient = function(NN) {
+              return this.coefficients[this.coefficients.length - 1 - NN]
+            }, NN.prototype.addOrSubtract = function(nN) {
+              var eN;
+              if (this.isZero()) return nN;
+              if (nN.isZero()) return this;
+              var ON = this.coefficients,
+                VN = nN.coefficients;
+              ON.length > VN.length && (ON = (eN = [VN, ON])[0], VN = eN[1]);
+              for (var uN = new Uint8ClampedArray(VN.length), KN = VN.length - ON.length, HN = 0; HN < KN; HN++) uN[HN] = VN[HN];
+              for (HN = KN; HN < VN.length; HN++) uN[HN] = tN.addOrSubtractGF(ON[HN - KN], VN[HN]);
+              return new NN(this.field, uN)
+            }, NN.prototype.multiply = function(nN) {
+              if (0 === nN) return this.field.zero;
+              if (1 === nN) return this;
+              for (var eN = this.coefficients.length, tN = new Uint8ClampedArray(eN), ON = 0; ON < eN; ON++) tN[ON] = this.field.multiply(this.coefficients[ON], nN);
+              return new NN(this.field, tN)
+            }, NN.prototype.multiplyPoly = function(nN) {
+              if (this.isZero() || nN.isZero()) return this.field.zero;
+              for (var eN = this.coefficients, ON = eN.length, VN = nN.coefficients, uN = VN.length, KN = new Uint8ClampedArray(ON + uN - 1), HN = 0; HN < ON; HN++)
+                for (var FN = eN[HN], fN = 0; fN < uN; fN++) KN[HN + fN] = tN.addOrSubtractGF(KN[HN + fN], this.field.multiply(FN, VN[fN]));
+              return new NN(this.field, KN)
+            }, NN.prototype.multiplyByMonomial = function(nN, eN) {
+              if (nN < 0) throw new Error("Invalid degree less than 0");
+              if (0 === eN) return this.field.zero;
+              for (var tN = this.coefficients.length, ON = new Uint8ClampedArray(tN + nN), VN = 0; VN < tN; VN++) ON[VN] = this.field.multiply(this.coefficients[VN], eN);
+              return new NN(this.field, ON)
+            }, NN.prototype.evaluateAt = function(NN) {
+              var nN = 0;
+              if (0 === NN) return this.getCoefficient(0);
+              var eN = this.coefficients.length;
+              if (1 === NN) return this.coefficients.forEach((function(NN) {
+                nN = tN.addOrSubtractGF(nN, NN)
+              })), nN;
+              nN = this.coefficients[0];
+              for (var ON = 1; ON < eN; ON++) nN = tN.addOrSubtractGF(this.field.multiply(NN, nN), this.coefficients[ON]);
+              return nN
+            }, NN
           }();
-        pt.default = Rt
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+        nN.default = ON
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(4),
-          Rt = ht(5),
-          At = ht(11),
-          bt = ht(12);
+        var tN = eN(4),
+          ON = eN(5),
+          VN = eN(11),
+          uN = eN(12);
 
-        function Ut(tt) {
-          var pt = bt.locate(tt);
-          if (!pt) return null;
-          for (var ht = 0, Lt = pt; ht < Lt.length; ht++) {
-            var Ut = Lt[ht],
-              Gt = At.extract(tt, Ut),
-              et = Rt.decode(Gt.matrix);
-            if (et) return {
-              binaryData: et.bytes,
-              data: et.text,
-              chunks: et.chunks,
-              version: et.version,
+        function KN(NN) {
+          var nN = uN.locate(NN);
+          if (!nN) return null;
+          for (var eN = 0, tN = nN; eN < tN.length; eN++) {
+            var KN = tN[eN],
+              HN = VN.extract(NN, KN),
+              FN = ON.decode(HN.matrix);
+            if (FN) return {
+              binaryData: FN.bytes,
+              data: FN.text,
+              chunks: FN.chunks,
+              version: FN.version,
               location: {
-                topRightCorner: Gt.mappingFunction(Ut.dimension, 0),
-                topLeftCorner: Gt.mappingFunction(0, 0),
-                bottomRightCorner: Gt.mappingFunction(Ut.dimension, Ut.dimension),
-                bottomLeftCorner: Gt.mappingFunction(0, Ut.dimension),
-                topRightFinderPattern: Ut.topRight,
-                topLeftFinderPattern: Ut.topLeft,
-                bottomLeftFinderPattern: Ut.bottomLeft,
-                bottomRightAlignmentPattern: Ut.alignmentPattern
+                topRightCorner: HN.mappingFunction(KN.dimension, 0),
+                topLeftCorner: HN.mappingFunction(0, 0),
+                bottomRightCorner: HN.mappingFunction(KN.dimension, KN.dimension),
+                bottomLeftCorner: HN.mappingFunction(0, KN.dimension),
+                topRightFinderPattern: KN.topRight,
+                topLeftFinderPattern: KN.topLeft,
+                bottomLeftFinderPattern: KN.bottomLeft,
+                bottomRightAlignmentPattern: KN.alignmentPattern
               }
             }
           }
           return null
         }
-        var Gt = {
+        var HN = {
           inversionAttempts: "attemptBoth"
         };
 
-        function et(tt, pt, ht, Rt) {
-          void 0 === Rt && (Rt = {});
-          var At = Gt;
-          Object.keys(At || {}).forEach((function(tt) {
-            At[tt] = Rt[tt] || At[tt]
+        function FN(NN, nN, eN, ON) {
+          void 0 === ON && (ON = {});
+          var VN = HN;
+          Object.keys(VN || {}).forEach((function(NN) {
+            VN[NN] = ON[NN] || VN[NN]
           }));
-          var bt = "attemptBoth" === At.inversionAttempts || "invertFirst" === At.inversionAttempts,
-            et = "onlyInvert" === At.inversionAttempts || "invertFirst" === At.inversionAttempts,
-            kt = Lt.binarize(tt, pt, ht, bt),
-            mt = kt.binarized,
-            Tt = kt.inverted,
-            Ot = Ut(et ? Tt : mt);
-          return Ot || "attemptBoth" !== At.inversionAttempts && "invertFirst" !== At.inversionAttempts || (Ot = Ut(et ? mt : Tt)), Ot
+          var uN = "attemptBoth" === VN.inversionAttempts || "invertFirst" === VN.inversionAttempts,
+            FN = "onlyInvert" === VN.inversionAttempts || "invertFirst" === VN.inversionAttempts,
+            fN = tN.binarize(NN, nN, eN, uN),
+            rN = fN.binarized,
+            dN = fN.inverted,
+            LN = KN(FN ? dN : rN);
+          return LN || "attemptBoth" !== VN.inversionAttempts && "invertFirst" !== VN.inversionAttempts || (LN = KN(FN ? rN : dN)), LN
         }
-        et.default = et, pt.default = et
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+        FN.default = FN, nN.default = FN
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(0);
+        var tN = eN(0);
 
-        function Rt(tt, pt, ht) {
-          return tt < pt ? pt : tt > ht ? ht : tt
+        function ON(NN, nN, eN) {
+          return NN < nN ? nN : NN > eN ? eN : NN
         }
-        var At = function() {
-          function tt(tt, pt) {
-            this.width = tt, this.data = new Uint8ClampedArray(tt * pt)
+        var VN = function() {
+          function NN(NN, nN) {
+            this.width = NN, this.data = new Uint8ClampedArray(NN * nN)
           }
-          return tt.prototype.get = function(tt, pt) {
-            return this.data[pt * this.width + tt]
-          }, tt.prototype.set = function(tt, pt, ht) {
-            this.data[pt * this.width + tt] = ht
-          }, tt
+          return NN.prototype.get = function(NN, nN) {
+            return this.data[nN * this.width + NN]
+          }, NN.prototype.set = function(NN, nN, eN) {
+            this.data[nN * this.width + NN] = eN
+          }, NN
         }();
-        pt.binarize = function(tt, pt, ht, bt) {
-          if (tt.length !== pt * ht * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var Ut = new At(pt, ht), Gt = 0; Gt < pt; Gt++)
-            for (var et = 0; et < ht; et++) {
-              var kt = tt[4 * (et * pt + Gt) + 0],
-                mt = tt[4 * (et * pt + Gt) + 1],
-                Tt = tt[4 * (et * pt + Gt) + 2];
-              Ut.set(Gt, et, .2126 * kt + .7152 * mt + .0722 * Tt)
+        nN.binarize = function(NN, nN, eN, uN) {
+          if (NN.length !== nN * eN * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var KN = new VN(nN, eN), HN = 0; HN < nN; HN++)
+            for (var FN = 0; FN < eN; FN++) {
+              var fN = NN[4 * (FN * nN + HN) + 0],
+                rN = NN[4 * (FN * nN + HN) + 1],
+                dN = NN[4 * (FN * nN + HN) + 2];
+              KN.set(HN, FN, .2126 * fN + .7152 * rN + .0722 * dN)
             }
-          for (var Ot = Math.ceil(pt / 8), rt = Math.ceil(ht / 8), ft = new At(Ot, rt), Kt = 0; Kt < rt; Kt++)
-            for (var it = 0; it < Ot; it++) {
-              var qt = 0,
-                ot = 1 / 0,
-                It = 0;
-              for (et = 0; et < 8; et++)
-                for (Gt = 0; Gt < 8; Gt++) {
-                  var Qt = Ut.get(8 * it + Gt, 8 * Kt + et);
-                  qt += Qt, ot = Math.min(ot, Qt), It = Math.max(It, Qt)
+          for (var LN = Math.ceil(nN / 8), BN = Math.ceil(eN / 8), jN = new VN(LN, BN), TN = 0; TN < BN; TN++)
+            for (var hN = 0; hN < LN; hN++) {
+              var RN = 0,
+                XN = 1 / 0,
+                YN = 0;
+              for (FN = 0; FN < 8; FN++)
+                for (HN = 0; HN < 8; HN++) {
+                  var gN = KN.get(8 * hN + HN, 8 * TN + FN);
+                  RN += gN, XN = Math.min(XN, gN), YN = Math.max(YN, gN)
                 }
-              var Yt = qt / Math.pow(8, 2);
-              if (It - ot <= 24 && (Yt = ot / 2, Kt > 0 && it > 0)) {
-                var Bt = (ft.get(it, Kt - 1) + 2 * ft.get(it - 1, Kt) + ft.get(it - 1, Kt - 1)) / 4;
-                ot < Bt && (Yt = Bt)
+              var JN = RN / Math.pow(8, 2);
+              if (YN - XN <= 24 && (JN = XN / 2, TN > 0 && hN > 0)) {
+                var iN = (jN.get(hN, TN - 1) + 2 * jN.get(hN - 1, TN) + jN.get(hN - 1, TN - 1)) / 4;
+                XN < iN && (JN = iN)
               }
-              ft.set(it, Kt, Yt)
+              jN.set(hN, TN, JN)
             }
-          var Dt = Lt.BitMatrix.createEmpty(pt, ht),
-            Mt = null;
-          for (bt && (Mt = Lt.BitMatrix.createEmpty(pt, ht)), Kt = 0; Kt < rt; Kt++)
-            for (it = 0; it < Ot; it++) {
-              for (var Ct = Rt(it, 2, Ot - 3), jt = Rt(Kt, 2, rt - 3), lt = (qt = 0, -2); lt <= 2; lt++)
-                for (var Xt = -2; Xt <= 2; Xt++) qt += ft.get(Ct + lt, jt + Xt);
-              var st = qt / 25;
-              for (lt = 0; lt < 8; lt++)
-                for (Xt = 0; Xt < 8; Xt++) {
-                  Gt = 8 * it + lt, et = 8 * Kt + Xt;
-                  var dt = Ut.get(Gt, et);
-                  Dt.set(Gt, et, dt <= st), bt && Mt.set(Gt, et, !(dt <= st))
+          var wN = tN.BitMatrix.createEmpty(nN, eN),
+            ZN = null;
+          for (uN && (ZN = tN.BitMatrix.createEmpty(nN, eN)), TN = 0; TN < BN; TN++)
+            for (hN = 0; hN < LN; hN++) {
+              for (var bN = ON(hN, 2, LN - 3), GN = ON(TN, 2, BN - 3), sN = (RN = 0, -2); sN <= 2; sN++)
+                for (var cN = -2; cN <= 2; cN++) RN += jN.get(bN + sN, GN + cN);
+              var oN = RN / 25;
+              for (sN = 0; sN < 8; sN++)
+                for (cN = 0; cN < 8; cN++) {
+                  HN = 8 * hN + sN, FN = 8 * TN + cN;
+                  var yN = KN.get(HN, FN);
+                  wN.set(HN, FN, yN <= oN), uN && ZN.set(HN, FN, !(yN <= oN))
                 }
             }
-          return bt ? {
-            binarized: Dt,
-            inverted: Mt
+          return uN ? {
+            binarized: wN,
+            inverted: ZN
           } : {
-            binarized: Dt
+            binarized: wN
           }
         }
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(0),
-          Rt = ht(6),
-          At = ht(9),
-          bt = ht(10);
+        var tN = eN(0),
+          ON = eN(6),
+          VN = eN(9),
+          uN = eN(10);
 
-        function Ut(tt, pt) {
-          for (var ht = tt ^ pt, Lt = 0; ht;) Lt++, ht &= ht - 1;
-          return Lt
+        function KN(NN, nN) {
+          for (var eN = NN ^ nN, tN = 0; eN;) tN++, eN &= eN - 1;
+          return tN
         }
 
-        function Gt(tt, pt) {
-          return pt << 1 | tt
+        function HN(NN, nN) {
+          return nN << 1 | NN
         }
-        var et = [{
+        var FN = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          kt = [function(tt) {
-            return (tt.y + tt.x) % 2 === 0
-          }, function(tt) {
-            return tt.y % 2 === 0
-          }, function(tt) {
-            return tt.x % 3 === 0
-          }, function(tt) {
-            return (tt.y + tt.x) % 3 === 0
-          }, function(tt) {
-            return (Math.floor(tt.y / 2) + Math.floor(tt.x / 3)) % 2 === 0
-          }, function(tt) {
-            return tt.x * tt.y % 2 + tt.x * tt.y % 3 === 0
-          }, function(tt) {
-            return (tt.y * tt.x % 2 + tt.y * tt.x % 3) % 2 === 0
-          }, function(tt) {
-            return ((tt.y + tt.x) % 2 + tt.y * tt.x % 3) % 2 === 0
+          fN = [function(NN) {
+            return (NN.y + NN.x) % 2 === 0
+          }, function(NN) {
+            return NN.y % 2 === 0
+          }, function(NN) {
+            return NN.x % 3 === 0
+          }, function(NN) {
+            return (NN.y + NN.x) % 3 === 0
+          }, function(NN) {
+            return (Math.floor(NN.y / 2) + Math.floor(NN.x / 3)) % 2 === 0
+          }, function(NN) {
+            return NN.x * NN.y % 2 + NN.x * NN.y % 3 === 0
+          }, function(NN) {
+            return (NN.y * NN.x % 2 + NN.y * NN.x % 3) % 2 === 0
+          }, function(NN) {
+            return ((NN.y + NN.x) % 2 + NN.y * NN.x % 3) % 2 === 0
           }];
 
-        function mt(tt, pt, ht) {
-          for (var Rt = kt[ht.dataMask], At = tt.height, bt = function(tt) {
-              var pt = 17 + 4 * tt.versionNumber,
-                ht = Lt.BitMatrix.createEmpty(pt, pt);
-              ht.setRegion(0, 0, 9, 9, !0), ht.setRegion(pt - 8, 0, 8, 9, !0), ht.setRegion(0, pt - 8, 9, 8, !0);
-              for (var Rt = 0, At = tt.alignmentPatternCenters; Rt < At.length; Rt++)
-                for (var bt = At[Rt], Ut = 0, Gt = tt.alignmentPatternCenters; Ut < Gt.length; Ut++) {
-                  var et = Gt[Ut];
-                  6 === bt && 6 === et || 6 === bt && et === pt - 7 || bt === pt - 7 && 6 === et || ht.setRegion(bt - 2, et - 2, 5, 5, !0)
+        function rN(NN, nN, eN) {
+          for (var ON = fN[eN.dataMask], VN = NN.height, uN = function(NN) {
+              var nN = 17 + 4 * NN.versionNumber,
+                eN = tN.BitMatrix.createEmpty(nN, nN);
+              eN.setRegion(0, 0, 9, 9, !0), eN.setRegion(nN - 8, 0, 8, 9, !0), eN.setRegion(0, nN - 8, 9, 8, !0);
+              for (var ON = 0, VN = NN.alignmentPatternCenters; ON < VN.length; ON++)
+                for (var uN = VN[ON], KN = 0, HN = NN.alignmentPatternCenters; KN < HN.length; KN++) {
+                  var FN = HN[KN];
+                  6 === uN && 6 === FN || 6 === uN && FN === nN - 7 || uN === nN - 7 && 6 === FN || eN.setRegion(uN - 2, FN - 2, 5, 5, !0)
                 }
-              return ht.setRegion(6, 9, 1, pt - 17, !0), ht.setRegion(9, 6, pt - 17, 1, !0), tt.versionNumber > 6 && (ht.setRegion(pt - 11, 0, 3, 6, !0), ht.setRegion(0, pt - 11, 6, 3, !0)), ht
-            }(pt), Ut = [], et = 0, mt = 0, Tt = !0, Ot = At - 1; Ot > 0; Ot -= 2) {
-            6 === Ot && Ot--;
-            for (var rt = 0; rt < At; rt++)
-              for (var ft = Tt ? At - 1 - rt : rt, Kt = 0; Kt < 2; Kt++) {
-                var it = Ot - Kt;
-                if (!bt.get(it, ft)) {
-                  mt++;
-                  var qt = tt.get(it, ft);
-                  Rt({
-                    y: ft,
-                    x: it
-                  }) && (qt = !qt), et = Gt(qt, et), 8 === mt && (Ut.push(et), mt = 0, et = 0)
+              return eN.setRegion(6, 9, 1, nN - 17, !0), eN.setRegion(9, 6, nN - 17, 1, !0), NN.versionNumber > 6 && (eN.setRegion(nN - 11, 0, 3, 6, !0), eN.setRegion(0, nN - 11, 6, 3, !0)), eN
+            }(nN), KN = [], FN = 0, rN = 0, dN = !0, LN = VN - 1; LN > 0; LN -= 2) {
+            6 === LN && LN--;
+            for (var BN = 0; BN < VN; BN++)
+              for (var jN = dN ? VN - 1 - BN : BN, TN = 0; TN < 2; TN++) {
+                var hN = LN - TN;
+                if (!uN.get(hN, jN)) {
+                  rN++;
+                  var RN = NN.get(hN, jN);
+                  ON({
+                    y: jN,
+                    x: hN
+                  }) && (RN = !RN), FN = HN(RN, FN), 8 === rN && (KN.push(FN), rN = 0, FN = 0)
                 }
               }
-            Tt = !Tt
+            dN = !dN
           }
-          return Ut
+          return KN
         }
 
-        function Tt(tt) {
-          var pt = function(tt) {
-            var pt = tt.height,
-              ht = Math.floor((pt - 17) / 4);
-            if (ht <= 6) return bt.VERSIONS[ht - 1];
-            for (var Lt = 0, Rt = 5; Rt >= 0; Rt--)
-              for (var At = pt - 9; At >= pt - 11; At--) Lt = Gt(tt.get(At, Rt), Lt);
-            var et = 0;
-            for (At = 5; At >= 0; At--)
-              for (Rt = pt - 9; Rt >= pt - 11; Rt--) et = Gt(tt.get(At, Rt), et);
-            for (var kt, mt = 1 / 0, Tt = 0, Ot = bt.VERSIONS; Tt < Ot.length; Tt++) {
-              var rt = Ot[Tt];
-              if (rt.infoBits === Lt || rt.infoBits === et) return rt;
-              var ft = Ut(Lt, rt.infoBits);
-              ft < mt && (kt = rt, mt = ft), (ft = Ut(et, rt.infoBits)) < mt && (kt = rt, mt = ft)
+        function dN(NN) {
+          var nN = function(NN) {
+            var nN = NN.height,
+              eN = Math.floor((nN - 17) / 4);
+            if (eN <= 6) return uN.VERSIONS[eN - 1];
+            for (var tN = 0, ON = 5; ON >= 0; ON--)
+              for (var VN = nN - 9; VN >= nN - 11; VN--) tN = HN(NN.get(VN, ON), tN);
+            var FN = 0;
+            for (VN = 5; VN >= 0; VN--)
+              for (ON = nN - 9; ON >= nN - 11; ON--) FN = HN(NN.get(VN, ON), FN);
+            for (var fN, rN = 1 / 0, dN = 0, LN = uN.VERSIONS; dN < LN.length; dN++) {
+              var BN = LN[dN];
+              if (BN.infoBits === tN || BN.infoBits === FN) return BN;
+              var jN = KN(tN, BN.infoBits);
+              jN < rN && (fN = BN, rN = jN), (jN = KN(FN, BN.infoBits)) < rN && (fN = BN, rN = jN)
             }
-            return mt <= 3 ? kt : void 0
-          }(tt);
-          if (!pt) return null;
-          var ht = function(tt) {
-            for (var pt = 0, ht = 0; ht <= 8; ht++) 6 !== ht && (pt = Gt(tt.get(ht, 8), pt));
-            for (var Lt = 7; Lt >= 0; Lt--) 6 !== Lt && (pt = Gt(tt.get(8, Lt), pt));
-            var Rt = tt.height,
-              At = 0;
-            for (Lt = Rt - 1; Lt >= Rt - 7; Lt--) At = Gt(tt.get(8, Lt), At);
-            for (ht = Rt - 8; ht < Rt; ht++) At = Gt(tt.get(ht, 8), At);
-            for (var bt = 1 / 0, kt = null, mt = 0, Tt = et; mt < Tt.length; mt++) {
-              var Ot = Tt[mt],
-                rt = Ot.bits,
-                ft = Ot.formatInfo;
-              if (rt === pt || rt === At) return ft;
-              var Kt = Ut(pt, rt);
-              Kt < bt && (kt = ft, bt = Kt), pt !== At && (Kt = Ut(At, rt)) < bt && (kt = ft, bt = Kt)
+            return rN <= 3 ? fN : void 0
+          }(NN);
+          if (!nN) return null;
+          var eN = function(NN) {
+            for (var nN = 0, eN = 0; eN <= 8; eN++) 6 !== eN && (nN = HN(NN.get(eN, 8), nN));
+            for (var tN = 7; tN >= 0; tN--) 6 !== tN && (nN = HN(NN.get(8, tN), nN));
+            var ON = NN.height,
+              VN = 0;
+            for (tN = ON - 1; tN >= ON - 7; tN--) VN = HN(NN.get(8, tN), VN);
+            for (eN = ON - 8; eN < ON; eN++) VN = HN(NN.get(eN, 8), VN);
+            for (var uN = 1 / 0, fN = null, rN = 0, dN = FN; rN < dN.length; rN++) {
+              var LN = dN[rN],
+                BN = LN.bits,
+                jN = LN.formatInfo;
+              if (BN === nN || BN === VN) return jN;
+              var TN = KN(nN, BN);
+              TN < uN && (fN = jN, uN = TN), nN !== VN && (TN = KN(VN, BN)) < uN && (fN = jN, uN = TN)
             }
-            return bt <= 3 ? kt : null
-          }(tt);
-          if (!ht) return null;
-          var Lt = function(tt, pt, ht) {
-            var Lt = pt.errorCorrectionLevels[ht],
-              Rt = [],
-              At = 0;
-            if (Lt.ecBlocks.forEach((function(tt) {
-                for (var pt = 0; pt < tt.numBlocks; pt++) Rt.push({
-                  numDataCodewords: tt.dataCodewordsPerBlock,
+            return uN <= 3 ? fN : null
+          }(NN);
+          if (!eN) return null;
+          var tN = function(NN, nN, eN) {
+            var tN = nN.errorCorrectionLevels[eN],
+              ON = [],
+              VN = 0;
+            if (tN.ecBlocks.forEach((function(NN) {
+                for (var nN = 0; nN < NN.numBlocks; nN++) ON.push({
+                  numDataCodewords: NN.dataCodewordsPerBlock,
                   codewords: []
-                }), At += tt.dataCodewordsPerBlock + Lt.ecCodewordsPerBlock
-              })), tt.length < At) return null;
-            tt = tt.slice(0, At);
-            for (var bt = Lt.ecBlocks[0].dataCodewordsPerBlock, Ut = 0; Ut < bt; Ut++)
-              for (var Gt = 0, et = Rt; Gt < et.length; Gt++) et[Gt].codewords.push(tt.shift());
-            if (Lt.ecBlocks.length > 1) {
-              var kt = Lt.ecBlocks[0].numBlocks,
-                mt = Lt.ecBlocks[1].numBlocks;
-              for (Ut = 0; Ut < mt; Ut++) Rt[kt + Ut].codewords.push(tt.shift())
+                }), VN += NN.dataCodewordsPerBlock + tN.ecCodewordsPerBlock
+              })), NN.length < VN) return null;
+            NN = NN.slice(0, VN);
+            for (var uN = tN.ecBlocks[0].dataCodewordsPerBlock, KN = 0; KN < uN; KN++)
+              for (var HN = 0, FN = ON; HN < FN.length; HN++) FN[HN].codewords.push(NN.shift());
+            if (tN.ecBlocks.length > 1) {
+              var fN = tN.ecBlocks[0].numBlocks,
+                rN = tN.ecBlocks[1].numBlocks;
+              for (KN = 0; KN < rN; KN++) ON[fN + KN].codewords.push(NN.shift())
             }
-            for (; tt.length > 0;)
-              for (var Tt = 0, Ot = Rt; Tt < Ot.length; Tt++) Ot[Tt].codewords.push(tt.shift());
-            return Rt
-          }(mt(tt, pt, ht), pt, ht.errorCorrectionLevel);
-          if (!Lt) return null;
-          for (var kt = Lt.reduce((function(tt, pt) {
-              return tt + pt.numDataCodewords
-            }), 0), Tt = new Uint8ClampedArray(kt), Ot = 0, rt = 0, ft = Lt; rt < ft.length; rt++) {
-            var Kt = ft[rt],
-              it = At.decode(Kt.codewords, Kt.codewords.length - Kt.numDataCodewords);
-            if (!it) return null;
-            for (var qt = 0; qt < Kt.numDataCodewords; qt++) Tt[Ot++] = it[qt]
+            for (; NN.length > 0;)
+              for (var dN = 0, LN = ON; dN < LN.length; dN++) LN[dN].codewords.push(NN.shift());
+            return ON
+          }(rN(NN, nN, eN), nN, eN.errorCorrectionLevel);
+          if (!tN) return null;
+          for (var fN = tN.reduce((function(NN, nN) {
+              return NN + nN.numDataCodewords
+            }), 0), dN = new Uint8ClampedArray(fN), LN = 0, BN = 0, jN = tN; BN < jN.length; BN++) {
+            var TN = jN[BN],
+              hN = VN.decode(TN.codewords, TN.codewords.length - TN.numDataCodewords);
+            if (!hN) return null;
+            for (var RN = 0; RN < TN.numDataCodewords; RN++) dN[LN++] = hN[RN]
           }
           try {
-            return Rt.decode(Tt, pt.versionNumber)
-          } catch (ot) {
+            return ON.decode(dN, nN.versionNumber)
+          } catch (XN) {
             return null
           }
         }
-        pt.decode = function(tt) {
-          if (null == tt) return null;
-          var pt = Tt(tt);
-          if (pt) return pt;
-          for (var ht = 0; ht < tt.width; ht++)
-            for (var Lt = ht + 1; Lt < tt.height; Lt++) tt.get(ht, Lt) !== tt.get(Lt, ht) && (tt.set(ht, Lt, !tt.get(ht, Lt)), tt.set(Lt, ht, !tt.get(Lt, ht)));
-          return Tt(tt)
+        nN.decode = function(NN) {
+          if (null == NN) return null;
+          var nN = dN(NN);
+          if (nN) return nN;
+          for (var eN = 0; eN < NN.width; eN++)
+            for (var tN = eN + 1; tN < NN.height; tN++) NN.get(eN, tN) !== NN.get(tN, eN) && (NN.set(eN, tN, !NN.get(eN, tN)), NN.set(tN, eN, !NN.get(tN, eN)));
+          return dN(NN)
         }
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt, Rt, At = ht(7),
-          bt = ht(8);
+        var tN, ON, VN = eN(7),
+          uN = eN(8);
 
-        function Ut(tt, pt) {
-          for (var ht = [], Lt = "", Rt = [10, 12, 14][pt], At = tt.readBits(Rt); At >= 3;) {
-            if ((et = tt.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var bt = Math.floor(et / 100),
-              Ut = Math.floor(et / 10) % 10,
-              Gt = et % 10;
-            ht.push(48 + bt, 48 + Ut, 48 + Gt), Lt += bt.toString() + Ut.toString() + Gt.toString(), At -= 3
+        function KN(NN, nN) {
+          for (var eN = [], tN = "", ON = [10, 12, 14][nN], VN = NN.readBits(ON); VN >= 3;) {
+            if ((FN = NN.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var uN = Math.floor(FN / 100),
+              KN = Math.floor(FN / 10) % 10,
+              HN = FN % 10;
+            eN.push(48 + uN, 48 + KN, 48 + HN), tN += uN.toString() + KN.toString() + HN.toString(), VN -= 3
           }
-          if (2 === At) {
-            if ((et = tt.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            bt = Math.floor(et / 10), Ut = et % 10, ht.push(48 + bt, 48 + Ut), Lt += bt.toString() + Ut.toString()
-          } else if (1 === At) {
-            var et;
-            if ((et = tt.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            ht.push(48 + et), Lt += et.toString()
+          if (2 === VN) {
+            if ((FN = NN.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            uN = Math.floor(FN / 10), KN = FN % 10, eN.push(48 + uN, 48 + KN), tN += uN.toString() + KN.toString()
+          } else if (1 === VN) {
+            var FN;
+            if ((FN = NN.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            eN.push(48 + FN), tN += FN.toString()
           }
           return {
-            bytes: ht,
-            text: Lt
+            bytes: eN,
+            text: tN
           }
-        }! function(tt) {
-          tt.Numeric = "numeric", tt.Alphanumeric = "alphanumeric", tt.Byte = "byte", tt.Kanji = "kanji", tt.ECI = "eci"
-        }(Lt = pt.Mode || (pt.Mode = {})),
-        function(tt) {
-          tt[tt.Terminator = 0] = "Terminator", tt[tt.Numeric = 1] = "Numeric", tt[tt.Alphanumeric = 2] = "Alphanumeric", tt[tt.Byte = 4] = "Byte", tt[tt.Kanji = 8] = "Kanji", tt[tt.ECI = 7] = "ECI"
-        }(Rt || (Rt = {}));
-        var Gt = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(NN) {
+          NN.Numeric = "numeric", NN.Alphanumeric = "alphanumeric", NN.Byte = "byte", NN.Kanji = "kanji", NN.ECI = "eci"
+        }(tN = nN.Mode || (nN.Mode = {})),
+        function(NN) {
+          NN[NN.Terminator = 0] = "Terminator", NN[NN.Numeric = 1] = "Numeric", NN[NN.Alphanumeric = 2] = "Alphanumeric", NN[NN.Byte = 4] = "Byte", NN[NN.Kanji = 8] = "Kanji", NN[NN.ECI = 7] = "ECI"
+        }(ON || (ON = {}));
+        var HN = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function et(tt, pt) {
-          for (var ht = [], Lt = "", Rt = [9, 11, 13][pt], At = tt.readBits(Rt); At >= 2;) {
-            var bt = tt.readBits(11),
-              Ut = Math.floor(bt / 45),
-              et = bt % 45;
-            ht.push(Gt[Ut].charCodeAt(0), Gt[et].charCodeAt(0)), Lt += Gt[Ut] + Gt[et], At -= 2
+        function FN(NN, nN) {
+          for (var eN = [], tN = "", ON = [9, 11, 13][nN], VN = NN.readBits(ON); VN >= 2;) {
+            var uN = NN.readBits(11),
+              KN = Math.floor(uN / 45),
+              FN = uN % 45;
+            eN.push(HN[KN].charCodeAt(0), HN[FN].charCodeAt(0)), tN += HN[KN] + HN[FN], VN -= 2
           }
-          return 1 === At && (Ut = tt.readBits(6), ht.push(Gt[Ut].charCodeAt(0)), Lt += Gt[Ut]), {
-            bytes: ht,
-            text: Lt
+          return 1 === VN && (KN = NN.readBits(6), eN.push(HN[KN].charCodeAt(0)), tN += HN[KN]), {
+            bytes: eN,
+            text: tN
           }
         }
 
-        function kt(tt, pt) {
-          for (var ht = [], Lt = "", Rt = [8, 16, 16][pt], At = tt.readBits(Rt), bt = 0; bt < At; bt++) {
-            var Ut = tt.readBits(8);
-            ht.push(Ut)
+        function fN(NN, nN) {
+          for (var eN = [], tN = "", ON = [8, 16, 16][nN], VN = NN.readBits(ON), uN = 0; uN < VN; uN++) {
+            var KN = NN.readBits(8);
+            eN.push(KN)
           }
           try {
-            Lt += decodeURIComponent(ht.map((function(tt) {
-              return "%" + ("0" + tt.toString(16)).substr(-2)
+            tN += decodeURIComponent(eN.map((function(NN) {
+              return "%" + ("0" + NN.toString(16)).substr(-2)
             })).join(""))
-          } catch (Gt) {}
+          } catch (HN) {}
           return {
-            bytes: ht,
-            text: Lt
+            bytes: eN,
+            text: tN
           }
         }
 
-        function mt(tt, pt) {
-          for (var ht = [], Lt = "", Rt = [8, 10, 12][pt], At = tt.readBits(Rt), Ut = 0; Ut < At; Ut++) {
-            var Gt = tt.readBits(13),
-              et = Math.floor(Gt / 192) << 8 | Gt % 192;
-            et += et < 7936 ? 33088 : 49472, ht.push(et >> 8, 255 & et), Lt += String.fromCharCode(bt.shiftJISTable[et])
+        function rN(NN, nN) {
+          for (var eN = [], tN = "", ON = [8, 10, 12][nN], VN = NN.readBits(ON), KN = 0; KN < VN; KN++) {
+            var HN = NN.readBits(13),
+              FN = Math.floor(HN / 192) << 8 | HN % 192;
+            FN += FN < 7936 ? 33088 : 49472, eN.push(FN >> 8, 255 & FN), tN += String.fromCharCode(uN.shiftJISTable[FN])
           }
           return {
-            bytes: ht,
-            text: Lt
+            bytes: eN,
+            text: tN
           }
         }
-        pt.decode = function(tt, pt) {
-          for (var ht, bt, Gt, Tt, Ot = new At.BitStream(tt), rt = pt <= 9 ? 0 : pt <= 26 ? 1 : 2, ft = {
+        nN.decode = function(NN, nN) {
+          for (var eN, uN, HN, dN, LN = new VN.BitStream(NN), BN = nN <= 9 ? 0 : nN <= 26 ? 1 : 2, jN = {
               text: "",
               bytes: [],
               chunks: [],
-              version: pt
-            }; Ot.available() >= 4;) {
-            var Kt = Ot.readBits(4);
-            if (Kt === Rt.Terminator) return ft;
-            if (Kt === Rt.ECI) 0 === Ot.readBits(1) ? ft.chunks.push({
-              type: Lt.ECI,
-              assignmentNumber: Ot.readBits(7)
-            }) : 0 === Ot.readBits(1) ? ft.chunks.push({
-              type: Lt.ECI,
-              assignmentNumber: Ot.readBits(14)
-            }) : 0 === Ot.readBits(1) ? ft.chunks.push({
-              type: Lt.ECI,
-              assignmentNumber: Ot.readBits(21)
-            }) : ft.chunks.push({
-              type: Lt.ECI,
+              version: nN
+            }; LN.available() >= 4;) {
+            var TN = LN.readBits(4);
+            if (TN === ON.Terminator) return jN;
+            if (TN === ON.ECI) 0 === LN.readBits(1) ? jN.chunks.push({
+              type: tN.ECI,
+              assignmentNumber: LN.readBits(7)
+            }) : 0 === LN.readBits(1) ? jN.chunks.push({
+              type: tN.ECI,
+              assignmentNumber: LN.readBits(14)
+            }) : 0 === LN.readBits(1) ? jN.chunks.push({
+              type: tN.ECI,
+              assignmentNumber: LN.readBits(21)
+            }) : jN.chunks.push({
+              type: tN.ECI,
               assignmentNumber: -1
             });
-            else if (Kt === Rt.Numeric) {
-              var it = Ut(Ot, rt);
-              ft.text += it.text, (ht = ft.bytes).push.apply(ht, it.bytes), ft.chunks.push({
-                type: Lt.Numeric,
-                text: it.text
+            else if (TN === ON.Numeric) {
+              var hN = KN(LN, BN);
+              jN.text += hN.text, (eN = jN.bytes).push.apply(eN, hN.bytes), jN.chunks.push({
+                type: tN.Numeric,
+                text: hN.text
               })
-            } else if (Kt === Rt.Alphanumeric) {
-              var qt = et(Ot, rt);
-              ft.text += qt.text, (bt = ft.bytes).push.apply(bt, qt.bytes), ft.chunks.push({
-                type: Lt.Alphanumeric,
-                text: qt.text
+            } else if (TN === ON.Alphanumeric) {
+              var RN = FN(LN, BN);
+              jN.text += RN.text, (uN = jN.bytes).push.apply(uN, RN.bytes), jN.chunks.push({
+                type: tN.Alphanumeric,
+                text: RN.text
               })
-            } else if (Kt === Rt.Byte) {
-              var ot = kt(Ot, rt);
-              ft.text += ot.text, (Gt = ft.bytes).push.apply(Gt, ot.bytes), ft.chunks.push({
-                type: Lt.Byte,
-                bytes: ot.bytes,
-                text: ot.text
+            } else if (TN === ON.Byte) {
+              var XN = fN(LN, BN);
+              jN.text += XN.text, (HN = jN.bytes).push.apply(HN, XN.bytes), jN.chunks.push({
+                type: tN.Byte,
+                bytes: XN.bytes,
+                text: XN.text
               })
-            } else if (Kt === Rt.Kanji) {
-              var It = mt(Ot, rt);
-              ft.text += It.text, (Tt = ft.bytes).push.apply(Tt, It.bytes), ft.chunks.push({
-                type: Lt.Kanji,
-                bytes: It.bytes,
-                text: It.text
+            } else if (TN === ON.Kanji) {
+              var YN = rN(LN, BN);
+              jN.text += YN.text, (dN = jN.bytes).push.apply(dN, YN.bytes), jN.chunks.push({
+                type: tN.Kanji,
+                bytes: YN.bytes,
+                text: YN.text
               })
             }
           }
-          if (0 === Ot.available() || 0 === Ot.readBits(Ot.available())) return ft
+          if (0 === LN.available() || 0 === LN.readBits(LN.available())) return jN
         }
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = function() {
-          function tt(tt) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = tt
+        var tN = function() {
+          function NN(NN) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = NN
           }
-          return tt.prototype.readBits = function(tt) {
-            if (tt < 1 || tt > 32 || tt > this.available()) throw new Error("Cannot read " + tt.toString() + " bits");
-            var pt = 0;
+          return NN.prototype.readBits = function(NN) {
+            if (NN < 1 || NN > 32 || NN > this.available()) throw new Error("Cannot read " + NN.toString() + " bits");
+            var nN = 0;
             if (this.bitOffset > 0) {
-              var ht = 8 - this.bitOffset,
-                Lt = tt < ht ? tt : ht,
-                Rt = 255 >> 8 - Lt << (At = ht - Lt);
-              pt = (this.bytes[this.byteOffset] & Rt) >> At, tt -= Lt, this.bitOffset += Lt, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var eN = 8 - this.bitOffset,
+                tN = NN < eN ? NN : eN,
+                ON = 255 >> 8 - tN << (VN = eN - tN);
+              nN = (this.bytes[this.byteOffset] & ON) >> VN, NN -= tN, this.bitOffset += tN, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (tt > 0) {
-              for (; tt >= 8;) pt = pt << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, tt -= 8;
-              var At;
-              if (tt > 0) Rt = 255 >> (At = 8 - tt) << At, pt = pt << tt | (this.bytes[this.byteOffset] & Rt) >> At, this.bitOffset += tt
+            if (NN > 0) {
+              for (; NN >= 8;) nN = nN << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, NN -= 8;
+              var VN;
+              if (NN > 0) ON = 255 >> (VN = 8 - NN) << VN, nN = nN << NN | (this.bytes[this.byteOffset] & ON) >> VN, this.bitOffset += NN
             }
-            return pt
-          }, tt.prototype.available = function() {
+            return nN
+          }, NN.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, tt
+          }, NN
         }();
-        pt.BitStream = Lt
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+        nN.BitStream = tN
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
-        }), pt.shiftJISTable = {
+        }), nN.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(1),
-          Rt = ht(2);
-        pt.decode = function(tt, pt) {
-          var ht = new Uint8ClampedArray(tt.length);
-          ht.set(tt);
-          for (var At = new Lt.default(285, 256, 0), bt = new Rt.default(At, ht), Ut = new Uint8ClampedArray(pt), Gt = !1, et = 0; et < pt; et++) {
-            var kt = bt.evaluateAt(At.exp(et + At.generatorBase));
-            Ut[Ut.length - 1 - et] = kt, 0 !== kt && (Gt = !0)
+        var tN = eN(1),
+          ON = eN(2);
+        nN.decode = function(NN, nN) {
+          var eN = new Uint8ClampedArray(NN.length);
+          eN.set(NN);
+          for (var VN = new tN.default(285, 256, 0), uN = new ON.default(VN, eN), KN = new Uint8ClampedArray(nN), HN = !1, FN = 0; FN < nN; FN++) {
+            var fN = uN.evaluateAt(VN.exp(FN + VN.generatorBase));
+            KN[KN.length - 1 - FN] = fN, 0 !== fN && (HN = !0)
           }
-          if (!Gt) return ht;
-          var mt = new Rt.default(At, Ut),
-            Tt = function(tt, pt, ht, Lt) {
-              var Rt;
-              pt.degree() < ht.degree() && (pt = (Rt = [ht, pt])[0], ht = Rt[1]);
-              for (var At = pt, bt = ht, Ut = tt.zero, Gt = tt.one; bt.degree() >= Lt / 2;) {
-                var et = At,
-                  kt = Ut;
-                if (Ut = Gt, (At = bt).isZero()) return null;
-                bt = et;
-                for (var mt = tt.zero, Tt = At.getCoefficient(At.degree()), Ot = tt.inverse(Tt); bt.degree() >= At.degree() && !bt.isZero();) {
-                  var rt = bt.degree() - At.degree(),
-                    ft = tt.multiply(bt.getCoefficient(bt.degree()), Ot);
-                  mt = mt.addOrSubtract(tt.buildMonomial(rt, ft)), bt = bt.addOrSubtract(At.multiplyByMonomial(rt, ft))
+          if (!HN) return eN;
+          var rN = new ON.default(VN, KN),
+            dN = function(NN, nN, eN, tN) {
+              var ON;
+              nN.degree() < eN.degree() && (nN = (ON = [eN, nN])[0], eN = ON[1]);
+              for (var VN = nN, uN = eN, KN = NN.zero, HN = NN.one; uN.degree() >= tN / 2;) {
+                var FN = VN,
+                  fN = KN;
+                if (KN = HN, (VN = uN).isZero()) return null;
+                uN = FN;
+                for (var rN = NN.zero, dN = VN.getCoefficient(VN.degree()), LN = NN.inverse(dN); uN.degree() >= VN.degree() && !uN.isZero();) {
+                  var BN = uN.degree() - VN.degree(),
+                    jN = NN.multiply(uN.getCoefficient(uN.degree()), LN);
+                  rN = rN.addOrSubtract(NN.buildMonomial(BN, jN)), uN = uN.addOrSubtract(VN.multiplyByMonomial(BN, jN))
                 }
-                if (Gt = mt.multiplyPoly(Ut).addOrSubtract(kt), bt.degree() >= At.degree()) return null
+                if (HN = rN.multiplyPoly(KN).addOrSubtract(fN), uN.degree() >= VN.degree()) return null
               }
-              var Kt = Gt.getCoefficient(0);
-              if (0 === Kt) return null;
-              var it = tt.inverse(Kt);
-              return [Gt.multiply(it), bt.multiply(it)]
-            }(At, At.buildMonomial(pt, 1), mt, pt);
-          if (null === Tt) return null;
-          var Ot = function(tt, pt) {
-            var ht = pt.degree();
-            if (1 === ht) return [pt.getCoefficient(1)];
-            for (var Lt = new Array(ht), Rt = 0, At = 1; At < tt.size && Rt < ht; At++) 0 === pt.evaluateAt(At) && (Lt[Rt] = tt.inverse(At), Rt++);
-            return Rt !== ht ? null : Lt
-          }(At, Tt[0]);
-          if (null == Ot) return null;
-          for (var rt = function(tt, pt, ht) {
-              for (var Rt = ht.length, At = new Array(Rt), bt = 0; bt < Rt; bt++) {
-                for (var Ut = tt.inverse(ht[bt]), Gt = 1, et = 0; et < Rt; et++) bt !== et && (Gt = tt.multiply(Gt, Lt.addOrSubtractGF(1, tt.multiply(ht[et], Ut))));
-                At[bt] = tt.multiply(pt.evaluateAt(Ut), tt.inverse(Gt)), 0 !== tt.generatorBase && (At[bt] = tt.multiply(At[bt], Ut))
+              var TN = HN.getCoefficient(0);
+              if (0 === TN) return null;
+              var hN = NN.inverse(TN);
+              return [HN.multiply(hN), uN.multiply(hN)]
+            }(VN, VN.buildMonomial(nN, 1), rN, nN);
+          if (null === dN) return null;
+          var LN = function(NN, nN) {
+            var eN = nN.degree();
+            if (1 === eN) return [nN.getCoefficient(1)];
+            for (var tN = new Array(eN), ON = 0, VN = 1; VN < NN.size && ON < eN; VN++) 0 === nN.evaluateAt(VN) && (tN[ON] = NN.inverse(VN), ON++);
+            return ON !== eN ? null : tN
+          }(VN, dN[0]);
+          if (null == LN) return null;
+          for (var BN = function(NN, nN, eN) {
+              for (var ON = eN.length, VN = new Array(ON), uN = 0; uN < ON; uN++) {
+                for (var KN = NN.inverse(eN[uN]), HN = 1, FN = 0; FN < ON; FN++) uN !== FN && (HN = NN.multiply(HN, tN.addOrSubtractGF(1, NN.multiply(eN[FN], KN))));
+                VN[uN] = NN.multiply(nN.evaluateAt(KN), NN.inverse(HN)), 0 !== NN.generatorBase && (VN[uN] = NN.multiply(VN[uN], KN))
               }
-              return At
-            }(At, Tt[1], Ot), ft = 0; ft < Ot.length; ft++) {
-            var Kt = ht.length - 1 - At.log(Ot[ft]);
-            if (Kt < 0) return null;
-            ht[Kt] = Lt.addOrSubtractGF(ht[Kt], rt[ft])
+              return VN
+            }(VN, dN[1], LN), jN = 0; jN < LN.length; jN++) {
+            var TN = eN.length - 1 - VN.log(LN[jN]);
+            if (TN < 0) return null;
+            eN[TN] = tN.addOrSubtractGF(eN[TN], BN[jN])
           }
-          return ht
+          return eN
         }
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
-        }), pt.VERSIONS = [{
+        }), nN.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = ht(0);
+        var tN = eN(0);
 
-        function Rt(tt, pt, ht, Lt) {
-          var Rt = tt.x - pt.x + ht.x - Lt.x,
-            At = tt.y - pt.y + ht.y - Lt.y;
-          if (0 === Rt && 0 === At) return {
-            a11: pt.x - tt.x,
-            a12: pt.y - tt.y,
+        function ON(NN, nN, eN, tN) {
+          var ON = NN.x - nN.x + eN.x - tN.x,
+            VN = NN.y - nN.y + eN.y - tN.y;
+          if (0 === ON && 0 === VN) return {
+            a11: nN.x - NN.x,
+            a12: nN.y - NN.y,
             a13: 0,
-            a21: ht.x - pt.x,
-            a22: ht.y - pt.y,
+            a21: eN.x - nN.x,
+            a22: eN.y - nN.y,
             a23: 0,
-            a31: tt.x,
-            a32: tt.y,
+            a31: NN.x,
+            a32: NN.y,
             a33: 1
           };
-          var bt = pt.x - ht.x,
-            Ut = Lt.x - ht.x,
-            Gt = pt.y - ht.y,
-            et = Lt.y - ht.y,
-            kt = bt * et - Ut * Gt,
-            mt = (Rt * et - Ut * At) / kt,
-            Tt = (bt * At - Rt * Gt) / kt;
+          var uN = nN.x - eN.x,
+            KN = tN.x - eN.x,
+            HN = nN.y - eN.y,
+            FN = tN.y - eN.y,
+            fN = uN * FN - KN * HN,
+            rN = (ON * FN - KN * VN) / fN,
+            dN = (uN * VN - ON * HN) / fN;
           return {
-            a11: pt.x - tt.x + mt * pt.x,
-            a12: pt.y - tt.y + mt * pt.y,
-            a13: mt,
-            a21: Lt.x - tt.x + Tt * Lt.x,
-            a22: Lt.y - tt.y + Tt * Lt.y,
-            a23: Tt,
-            a31: tt.x,
-            a32: tt.y,
+            a11: nN.x - NN.x + rN * nN.x,
+            a12: nN.y - NN.y + rN * nN.y,
+            a13: rN,
+            a21: tN.x - NN.x + dN * tN.x,
+            a22: tN.y - NN.y + dN * tN.y,
+            a23: dN,
+            a31: NN.x,
+            a32: NN.y,
             a33: 1
           }
         }
-        pt.extract = function(tt, pt) {
-          for (var ht, At, bt = function(tt, pt, ht, Lt) {
-              var At = Rt(tt, pt, ht, Lt);
+        nN.extract = function(NN, nN) {
+          for (var eN, VN, uN = function(NN, nN, eN, tN) {
+              var VN = ON(NN, nN, eN, tN);
               return {
-                a11: At.a22 * At.a33 - At.a23 * At.a32,
-                a12: At.a13 * At.a32 - At.a12 * At.a33,
-                a13: At.a12 * At.a23 - At.a13 * At.a22,
-                a21: At.a23 * At.a31 - At.a21 * At.a33,
-                a22: At.a11 * At.a33 - At.a13 * At.a31,
-                a23: At.a13 * At.a21 - At.a11 * At.a23,
-                a31: At.a21 * At.a32 - At.a22 * At.a31,
-                a32: At.a12 * At.a31 - At.a11 * At.a32,
-                a33: At.a11 * At.a22 - At.a12 * At.a21
+                a11: VN.a22 * VN.a33 - VN.a23 * VN.a32,
+                a12: VN.a13 * VN.a32 - VN.a12 * VN.a33,
+                a13: VN.a12 * VN.a23 - VN.a13 * VN.a22,
+                a21: VN.a23 * VN.a31 - VN.a21 * VN.a33,
+                a22: VN.a11 * VN.a33 - VN.a13 * VN.a31,
+                a23: VN.a13 * VN.a21 - VN.a11 * VN.a23,
+                a31: VN.a21 * VN.a32 - VN.a22 * VN.a31,
+                a32: VN.a12 * VN.a31 - VN.a11 * VN.a32,
+                a33: VN.a11 * VN.a22 - VN.a12 * VN.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: pt.dimension - 3.5,
+              x: nN.dimension - 3.5,
               y: 3.5
             }, {
-              x: pt.dimension - 6.5,
-              y: pt.dimension - 6.5
+              x: nN.dimension - 6.5,
+              y: nN.dimension - 6.5
             }, {
               x: 3.5,
-              y: pt.dimension - 3.5
-            }), Ut = Rt(pt.topLeft, pt.topRight, pt.alignmentPattern, pt.bottomLeft), Gt = (At = bt, {
-              a11: (ht = Ut).a11 * At.a11 + ht.a21 * At.a12 + ht.a31 * At.a13,
-              a12: ht.a12 * At.a11 + ht.a22 * At.a12 + ht.a32 * At.a13,
-              a13: ht.a13 * At.a11 + ht.a23 * At.a12 + ht.a33 * At.a13,
-              a21: ht.a11 * At.a21 + ht.a21 * At.a22 + ht.a31 * At.a23,
-              a22: ht.a12 * At.a21 + ht.a22 * At.a22 + ht.a32 * At.a23,
-              a23: ht.a13 * At.a21 + ht.a23 * At.a22 + ht.a33 * At.a23,
-              a31: ht.a11 * At.a31 + ht.a21 * At.a32 + ht.a31 * At.a33,
-              a32: ht.a12 * At.a31 + ht.a22 * At.a32 + ht.a32 * At.a33,
-              a33: ht.a13 * At.a31 + ht.a23 * At.a32 + ht.a33 * At.a33
-            }), et = Lt.BitMatrix.createEmpty(pt.dimension, pt.dimension), kt = function(tt, pt) {
-              var ht = Gt.a13 * tt + Gt.a23 * pt + Gt.a33;
+              y: nN.dimension - 3.5
+            }), KN = ON(nN.topLeft, nN.topRight, nN.alignmentPattern, nN.bottomLeft), HN = (VN = uN, {
+              a11: (eN = KN).a11 * VN.a11 + eN.a21 * VN.a12 + eN.a31 * VN.a13,
+              a12: eN.a12 * VN.a11 + eN.a22 * VN.a12 + eN.a32 * VN.a13,
+              a13: eN.a13 * VN.a11 + eN.a23 * VN.a12 + eN.a33 * VN.a13,
+              a21: eN.a11 * VN.a21 + eN.a21 * VN.a22 + eN.a31 * VN.a23,
+              a22: eN.a12 * VN.a21 + eN.a22 * VN.a22 + eN.a32 * VN.a23,
+              a23: eN.a13 * VN.a21 + eN.a23 * VN.a22 + eN.a33 * VN.a23,
+              a31: eN.a11 * VN.a31 + eN.a21 * VN.a32 + eN.a31 * VN.a33,
+              a32: eN.a12 * VN.a31 + eN.a22 * VN.a32 + eN.a32 * VN.a33,
+              a33: eN.a13 * VN.a31 + eN.a23 * VN.a32 + eN.a33 * VN.a33
+            }), FN = tN.BitMatrix.createEmpty(nN.dimension, nN.dimension), fN = function(NN, nN) {
+              var eN = HN.a13 * NN + HN.a23 * nN + HN.a33;
               return {
-                x: (Gt.a11 * tt + Gt.a21 * pt + Gt.a31) / ht,
-                y: (Gt.a12 * tt + Gt.a22 * pt + Gt.a32) / ht
+                x: (HN.a11 * NN + HN.a21 * nN + HN.a31) / eN,
+                y: (HN.a12 * NN + HN.a22 * nN + HN.a32) / eN
               }
-            }, mt = 0; mt < pt.dimension; mt++)
-            for (var Tt = 0; Tt < pt.dimension; Tt++) {
-              var Ot = kt(Tt + .5, mt + .5);
-              et.set(Tt, mt, tt.get(Math.floor(Ot.x), Math.floor(Ot.y)))
+            }, rN = 0; rN < nN.dimension; rN++)
+            for (var dN = 0; dN < nN.dimension; dN++) {
+              var LN = fN(dN + .5, rN + .5);
+              FN.set(dN, rN, NN.get(Math.floor(LN.x), Math.floor(LN.y)))
             }
           return {
-            matrix: et,
-            mappingFunction: kt
+            matrix: FN,
+            mappingFunction: fN
           }
         }
-      }, function(tt, pt, ht) {
-        Object.defineProperty(pt, "__esModule", {
+      }, function(NN, nN, eN) {
+        Object.defineProperty(nN, "__esModule", {
           value: !0
         });
-        var Lt = function(tt, pt) {
-          return Math.sqrt(Math.pow(pt.x - tt.x, 2) + Math.pow(pt.y - tt.y, 2))
+        var tN = function(NN, nN) {
+          return Math.sqrt(Math.pow(nN.x - NN.x, 2) + Math.pow(nN.y - NN.y, 2))
         };
 
-        function Rt(tt) {
-          return tt.reduce((function(tt, pt) {
-            return tt + pt
+        function ON(NN) {
+          return NN.reduce((function(NN, nN) {
+            return NN + nN
           }))
         }
 
-        function At(tt, pt, ht, Rt) {
-          var At, bt, Ut, Gt, et = [{
-              x: Math.floor(tt.x),
-              y: Math.floor(tt.y)
+        function VN(NN, nN, eN, ON) {
+          var VN, uN, KN, HN, FN = [{
+              x: Math.floor(NN.x),
+              y: Math.floor(NN.y)
             }],
-            kt = Math.abs(pt.y - tt.y) > Math.abs(pt.x - tt.x);
-          kt ? (At = Math.floor(tt.y), bt = Math.floor(tt.x), Ut = Math.floor(pt.y), Gt = Math.floor(pt.x)) : (At = Math.floor(tt.x), bt = Math.floor(tt.y), Ut = Math.floor(pt.x), Gt = Math.floor(pt.y));
-          for (var mt = Math.abs(Ut - At), Tt = Math.abs(Gt - bt), Ot = Math.floor(-mt / 2), rt = At < Ut ? 1 : -1, ft = bt < Gt ? 1 : -1, Kt = !0, it = At, qt = bt; it !== Ut + rt; it += rt) {
-            var ot = kt ? qt : it,
-              It = kt ? it : qt;
-            if (ht.get(ot, It) !== Kt && (Kt = !Kt, et.push({
-                x: ot,
-                y: It
-              }), et.length === Rt + 1)) break;
-            if ((Ot += Tt) > 0) {
-              if (qt === Gt) break;
-              qt += ft, Ot -= mt
+            fN = Math.abs(nN.y - NN.y) > Math.abs(nN.x - NN.x);
+          fN ? (VN = Math.floor(NN.y), uN = Math.floor(NN.x), KN = Math.floor(nN.y), HN = Math.floor(nN.x)) : (VN = Math.floor(NN.x), uN = Math.floor(NN.y), KN = Math.floor(nN.x), HN = Math.floor(nN.y));
+          for (var rN = Math.abs(KN - VN), dN = Math.abs(HN - uN), LN = Math.floor(-rN / 2), BN = VN < KN ? 1 : -1, jN = uN < HN ? 1 : -1, TN = !0, hN = VN, RN = uN; hN !== KN + BN; hN += BN) {
+            var XN = fN ? RN : hN,
+              YN = fN ? hN : RN;
+            if (eN.get(XN, YN) !== TN && (TN = !TN, FN.push({
+                x: XN,
+                y: YN
+              }), FN.length === ON + 1)) break;
+            if ((LN += dN) > 0) {
+              if (RN === HN) break;
+              RN += jN, LN -= rN
             }
           }
-          for (var Qt = [], Yt = 0; Yt < Rt; Yt++) et[Yt] && et[Yt + 1] ? Qt.push(Lt(et[Yt], et[Yt + 1])) : Qt.push(0);
-          return Qt
+          for (var gN = [], JN = 0; JN < ON; JN++) FN[JN] && FN[JN + 1] ? gN.push(tN(FN[JN], FN[JN + 1])) : gN.push(0);
+          return gN
         }
 
-        function bt(tt, pt, ht, Lt) {
-          var Rt, bt = pt.y - tt.y,
-            Ut = pt.x - tt.x,
-            Gt = At(tt, pt, ht, Math.ceil(Lt / 2)),
-            et = At(tt, {
-              x: tt.x - Ut,
-              y: tt.y - bt
-            }, ht, Math.ceil(Lt / 2)),
-            kt = Gt.shift() + et.shift() - 1;
-          return (Rt = et.concat(kt)).concat.apply(Rt, Gt)
+        function uN(NN, nN, eN, tN) {
+          var ON, uN = nN.y - NN.y,
+            KN = nN.x - NN.x,
+            HN = VN(NN, nN, eN, Math.ceil(tN / 2)),
+            FN = VN(NN, {
+              x: NN.x - KN,
+              y: NN.y - uN
+            }, eN, Math.ceil(tN / 2)),
+            fN = HN.shift() + FN.shift() - 1;
+          return (ON = FN.concat(fN)).concat.apply(ON, HN)
         }
 
-        function Ut(tt, pt) {
-          var ht = Rt(tt) / Rt(pt),
-            Lt = 0;
-          return pt.forEach((function(pt, Rt) {
-            Lt += Math.pow(tt[Rt] - pt * ht, 2)
+        function KN(NN, nN) {
+          var eN = ON(NN) / ON(nN),
+            tN = 0;
+          return nN.forEach((function(nN, ON) {
+            tN += Math.pow(NN[ON] - nN * eN, 2)
           })), {
-            averageSize: ht,
-            error: Lt
+            averageSize: eN,
+            error: tN
           }
         }
 
-        function Gt(tt, pt, ht) {
+        function HN(NN, nN, eN) {
           try {
-            var Lt = bt(tt, {
+            var tN = uN(NN, {
                 x: -1,
-                y: tt.y
-              }, ht, pt.length),
-              Rt = bt(tt, {
-                x: tt.x,
+                y: NN.y
+              }, eN, nN.length),
+              ON = uN(NN, {
+                x: NN.x,
                 y: -1
-              }, ht, pt.length),
-              At = bt(tt, {
-                x: Math.max(0, tt.x - tt.y) - 1,
-                y: Math.max(0, tt.y - tt.x) - 1
-              }, ht, pt.length),
-              Gt = bt(tt, {
-                x: Math.min(ht.width, tt.x + tt.y) + 1,
-                y: Math.min(ht.height, tt.y + tt.x) + 1
-              }, ht, pt.length),
-              et = Ut(Lt, pt),
-              kt = Ut(Rt, pt),
-              mt = Ut(At, pt),
-              Tt = Ut(Gt, pt),
-              Ot = Math.sqrt(et.error * et.error + kt.error * kt.error + mt.error * mt.error + Tt.error * Tt.error),
-              rt = (et.averageSize + kt.averageSize + mt.averageSize + Tt.averageSize) / 4;
-            return Ot + (Math.pow(et.averageSize - rt, 2) + Math.pow(kt.averageSize - rt, 2) + Math.pow(mt.averageSize - rt, 2) + Math.pow(Tt.averageSize - rt, 2)) / rt
-          } catch (ft) {
+              }, eN, nN.length),
+              VN = uN(NN, {
+                x: Math.max(0, NN.x - NN.y) - 1,
+                y: Math.max(0, NN.y - NN.x) - 1
+              }, eN, nN.length),
+              HN = uN(NN, {
+                x: Math.min(eN.width, NN.x + NN.y) + 1,
+                y: Math.min(eN.height, NN.y + NN.x) + 1
+              }, eN, nN.length),
+              FN = KN(tN, nN),
+              fN = KN(ON, nN),
+              rN = KN(VN, nN),
+              dN = KN(HN, nN),
+              LN = Math.sqrt(FN.error * FN.error + fN.error * fN.error + rN.error * rN.error + dN.error * dN.error),
+              BN = (FN.averageSize + fN.averageSize + rN.averageSize + dN.averageSize) / 4;
+            return LN + (Math.pow(FN.averageSize - BN, 2) + Math.pow(fN.averageSize - BN, 2) + Math.pow(rN.averageSize - BN, 2) + Math.pow(dN.averageSize - BN, 2)) / BN
+          } catch (jN) {
             return 1 / 0
           }
         }
 
-        function et(tt, pt) {
-          for (var ht = Math.round(pt.x); tt.get(ht, Math.round(pt.y));) ht--;
-          for (var Lt = Math.round(pt.x); tt.get(Lt, Math.round(pt.y));) Lt++;
-          for (var Rt = (ht + Lt) / 2, At = Math.round(pt.y); tt.get(Math.round(Rt), At);) At--;
-          for (var bt = Math.round(pt.y); tt.get(Math.round(Rt), bt);) bt++;
+        function FN(NN, nN) {
+          for (var eN = Math.round(nN.x); NN.get(eN, Math.round(nN.y));) eN--;
+          for (var tN = Math.round(nN.x); NN.get(tN, Math.round(nN.y));) tN++;
+          for (var ON = (eN + tN) / 2, VN = Math.round(nN.y); NN.get(Math.round(ON), VN);) VN--;
+          for (var uN = Math.round(nN.y); NN.get(Math.round(ON), uN);) uN++;
           return {
-            x: Rt,
-            y: (At + bt) / 2
+            x: ON,
+            y: (VN + uN) / 2
           }
         }
 
-        function kt(tt, pt, ht, At, Ut) {
-          var et, kt, mt;
+        function fN(NN, nN, eN, VN, KN) {
+          var FN, fN, rN;
           try {
-            et = function(tt, pt, ht, At) {
-              var Ut = (Rt(bt(tt, ht, At, 5)) / 7 + Rt(bt(tt, pt, At, 5)) / 7 + Rt(bt(ht, tt, At, 5)) / 7 + Rt(bt(pt, tt, At, 5)) / 7) / 4;
-              if (Ut < 1) throw new Error("Invalid module size");
-              var Gt = Math.round(Lt(tt, pt) / Ut),
-                et = Math.round(Lt(tt, ht) / Ut),
-                kt = Math.floor((Gt + et) / 2) + 7;
-              switch (kt % 4) {
+            FN = function(NN, nN, eN, VN) {
+              var KN = (ON(uN(NN, eN, VN, 5)) / 7 + ON(uN(NN, nN, VN, 5)) / 7 + ON(uN(eN, NN, VN, 5)) / 7 + ON(uN(nN, NN, VN, 5)) / 7) / 4;
+              if (KN < 1) throw new Error("Invalid module size");
+              var HN = Math.round(tN(NN, nN) / KN),
+                FN = Math.round(tN(NN, eN) / KN),
+                fN = Math.floor((HN + FN) / 2) + 7;
+              switch (fN % 4) {
                 case 0:
-                  kt++;
+                  fN++;
                   break;
                 case 2:
-                  kt--
+                  fN--
               }
               return {
-                dimension: kt,
-                moduleSize: Ut
+                dimension: fN,
+                moduleSize: KN
               }
-            }(At, ht, Ut, tt), kt = et.dimension, mt = et.moduleSize
-          } catch (qt) {
+            }(VN, eN, KN, NN), fN = FN.dimension, rN = FN.moduleSize
+          } catch (RN) {
             return null
           }
-          var Tt = ht.x - At.x + Ut.x,
-            Ot = ht.y - At.y + Ut.y,
-            rt = (Lt(At, Ut) + Lt(At, ht)) / 2 / mt,
-            ft = 1 - 3 / rt,
-            Kt = {
-              x: At.x + ft * (Tt - At.x),
-              y: At.y + ft * (Ot - At.y)
+          var dN = eN.x - VN.x + KN.x,
+            LN = eN.y - VN.y + KN.y,
+            BN = (tN(VN, KN) + tN(VN, eN)) / 2 / rN,
+            jN = 1 - 3 / BN,
+            TN = {
+              x: VN.x + jN * (dN - VN.x),
+              y: VN.y + jN * (LN - VN.y)
             },
-            it = pt.map((function(pt) {
-              var ht = (pt.top.startX + pt.top.endX + pt.bottom.startX + pt.bottom.endX) / 4,
-                At = (pt.top.y + pt.bottom.y + 1) / 2;
-              if (tt.get(Math.floor(ht), Math.floor(At))) {
-                var bt = [pt.top.endX - pt.top.startX, pt.bottom.endX - pt.bottom.startX, pt.bottom.y - pt.top.y + 1];
-                return Rt(bt), {
-                  x: ht,
-                  y: At,
-                  score: Gt({
-                    x: Math.floor(ht),
-                    y: Math.floor(At)
-                  }, [1, 1, 1], tt) + Lt({
-                    x: ht,
-                    y: At
-                  }, Kt)
+            hN = nN.map((function(nN) {
+              var eN = (nN.top.startX + nN.top.endX + nN.bottom.startX + nN.bottom.endX) / 4,
+                VN = (nN.top.y + nN.bottom.y + 1) / 2;
+              if (NN.get(Math.floor(eN), Math.floor(VN))) {
+                var uN = [nN.top.endX - nN.top.startX, nN.bottom.endX - nN.bottom.startX, nN.bottom.y - nN.top.y + 1];
+                return ON(uN), {
+                  x: eN,
+                  y: VN,
+                  score: HN({
+                    x: Math.floor(eN),
+                    y: Math.floor(VN)
+                  }, [1, 1, 1], NN) + tN({
+                    x: eN,
+                    y: VN
+                  }, TN)
                 }
               }
-            })).filter((function(tt) {
-              return !!tt
-            })).sort((function(tt, pt) {
-              return tt.score - pt.score
+            })).filter((function(NN) {
+              return !!NN
+            })).sort((function(NN, nN) {
+              return NN.score - nN.score
             }));
           return {
-            alignmentPattern: rt >= 15 && it.length ? it[0] : Kt,
-            dimension: kt
+            alignmentPattern: BN >= 15 && hN.length ? hN[0] : TN,
+            dimension: fN
           }
         }
-        pt.locate = function(tt) {
-          for (var pt = [], ht = [], At = [], bt = [], Ut = function(Lt) {
-              for (var Ut = 0, Gt = !1, et = [0, 0, 0, 0, 0], kt = function(pt) {
-                  var At = tt.get(pt, Lt);
-                  if (At === Gt) Ut++;
+        nN.locate = function(NN) {
+          for (var nN = [], eN = [], VN = [], uN = [], KN = function(tN) {
+              for (var KN = 0, HN = !1, FN = [0, 0, 0, 0, 0], fN = function(nN) {
+                  var VN = NN.get(nN, tN);
+                  if (VN === HN) KN++;
                   else {
-                    et = [et[1], et[2], et[3], et[4], Ut], Ut = 1, Gt = At;
-                    var kt = Rt(et) / 7,
-                      mt = Math.abs(et[0] - kt) < kt && Math.abs(et[1] - kt) < kt && Math.abs(et[2] - 3 * kt) < 3 * kt && Math.abs(et[3] - kt) < kt && Math.abs(et[4] - kt) < kt && !At,
-                      Tt = Rt(et.slice(-3)) / 3,
-                      Ot = Math.abs(et[2] - Tt) < Tt && Math.abs(et[3] - Tt) < Tt && Math.abs(et[4] - Tt) < Tt && At;
-                    if (mt) {
-                      var rt = pt - et[3] - et[4],
-                        ft = rt - et[2],
-                        Kt = {
-                          startX: ft,
-                          endX: rt,
-                          y: Lt
+                    FN = [FN[1], FN[2], FN[3], FN[4], KN], KN = 1, HN = VN;
+                    var fN = ON(FN) / 7,
+                      rN = Math.abs(FN[0] - fN) < fN && Math.abs(FN[1] - fN) < fN && Math.abs(FN[2] - 3 * fN) < 3 * fN && Math.abs(FN[3] - fN) < fN && Math.abs(FN[4] - fN) < fN && !VN,
+                      dN = ON(FN.slice(-3)) / 3,
+                      LN = Math.abs(FN[2] - dN) < dN && Math.abs(FN[3] - dN) < dN && Math.abs(FN[4] - dN) < dN && VN;
+                    if (rN) {
+                      var BN = nN - FN[3] - FN[4],
+                        jN = BN - FN[2],
+                        TN = {
+                          startX: jN,
+                          endX: BN,
+                          y: tN
                         };
-                      (it = ht.filter((function(tt) {
-                        return ft >= tt.bottom.startX && ft <= tt.bottom.endX || rt >= tt.bottom.startX && ft <= tt.bottom.endX || ft <= tt.bottom.startX && rt >= tt.bottom.endX && et[2] / (tt.bottom.endX - tt.bottom.startX) < 1.5 && et[2] / (tt.bottom.endX - tt.bottom.startX) > .5
-                      }))).length > 0 ? it[0].bottom = Kt : ht.push({
-                        top: Kt,
-                        bottom: Kt
+                      (hN = eN.filter((function(NN) {
+                        return jN >= NN.bottom.startX && jN <= NN.bottom.endX || BN >= NN.bottom.startX && jN <= NN.bottom.endX || jN <= NN.bottom.startX && BN >= NN.bottom.endX && FN[2] / (NN.bottom.endX - NN.bottom.startX) < 1.5 && FN[2] / (NN.bottom.endX - NN.bottom.startX) > .5
+                      }))).length > 0 ? hN[0].bottom = TN : eN.push({
+                        top: TN,
+                        bottom: TN
                       })
                     }
-                    if (Ot) {
-                      var it, qt = pt - et[4],
-                        ot = qt - et[3];
-                      Kt = {
-                        startX: ot,
-                        y: Lt,
-                        endX: qt
-                      }, (it = bt.filter((function(tt) {
-                        return ot >= tt.bottom.startX && ot <= tt.bottom.endX || qt >= tt.bottom.startX && ot <= tt.bottom.endX || ot <= tt.bottom.startX && qt >= tt.bottom.endX && et[2] / (tt.bottom.endX - tt.bottom.startX) < 1.5 && et[2] / (tt.bottom.endX - tt.bottom.startX) > .5
-                      }))).length > 0 ? it[0].bottom = Kt : bt.push({
-                        top: Kt,
-                        bottom: Kt
+                    if (LN) {
+                      var hN, RN = nN - FN[4],
+                        XN = RN - FN[3];
+                      TN = {
+                        startX: XN,
+                        y: tN,
+                        endX: RN
+                      }, (hN = uN.filter((function(NN) {
+                        return XN >= NN.bottom.startX && XN <= NN.bottom.endX || RN >= NN.bottom.startX && XN <= NN.bottom.endX || XN <= NN.bottom.startX && RN >= NN.bottom.endX && FN[2] / (NN.bottom.endX - NN.bottom.startX) < 1.5 && FN[2] / (NN.bottom.endX - NN.bottom.startX) > .5
+                      }))).length > 0 ? hN[0].bottom = TN : uN.push({
+                        top: TN,
+                        bottom: TN
                       })
                     }
                   }
-                }, mt = -1; mt <= tt.width; mt++) kt(mt);
-              pt.push.apply(pt, ht.filter((function(tt) {
-                return tt.bottom.y !== Lt && tt.bottom.y - tt.top.y >= 2
-              }))), ht = ht.filter((function(tt) {
-                return tt.bottom.y === Lt
-              })), At.push.apply(At, bt.filter((function(tt) {
-                return tt.bottom.y !== Lt
-              }))), bt = bt.filter((function(tt) {
-                return tt.bottom.y === Lt
+                }, rN = -1; rN <= NN.width; rN++) fN(rN);
+              nN.push.apply(nN, eN.filter((function(NN) {
+                return NN.bottom.y !== tN && NN.bottom.y - NN.top.y >= 2
+              }))), eN = eN.filter((function(NN) {
+                return NN.bottom.y === tN
+              })), VN.push.apply(VN, uN.filter((function(NN) {
+                return NN.bottom.y !== tN
+              }))), uN = uN.filter((function(NN) {
+                return NN.bottom.y === tN
               }))
-            }, mt = 0; mt <= tt.height; mt++) Ut(mt);
-          pt.push.apply(pt, ht.filter((function(tt) {
-            return tt.bottom.y - tt.top.y >= 2
-          }))), At.push.apply(At, bt);
-          var Tt = pt.filter((function(tt) {
-            return tt.bottom.y - tt.top.y >= 2
-          })).map((function(pt) {
-            var ht = (pt.top.startX + pt.top.endX + pt.bottom.startX + pt.bottom.endX) / 4,
-              Lt = (pt.top.y + pt.bottom.y + 1) / 2;
-            if (tt.get(Math.round(ht), Math.round(Lt))) {
-              var At = [pt.top.endX - pt.top.startX, pt.bottom.endX - pt.bottom.startX, pt.bottom.y - pt.top.y + 1],
-                bt = Rt(At) / At.length;
+            }, rN = 0; rN <= NN.height; rN++) KN(rN);
+          nN.push.apply(nN, eN.filter((function(NN) {
+            return NN.bottom.y - NN.top.y >= 2
+          }))), VN.push.apply(VN, uN);
+          var dN = nN.filter((function(NN) {
+            return NN.bottom.y - NN.top.y >= 2
+          })).map((function(nN) {
+            var eN = (nN.top.startX + nN.top.endX + nN.bottom.startX + nN.bottom.endX) / 4,
+              tN = (nN.top.y + nN.bottom.y + 1) / 2;
+            if (NN.get(Math.round(eN), Math.round(tN))) {
+              var VN = [nN.top.endX - nN.top.startX, nN.bottom.endX - nN.bottom.startX, nN.bottom.y - nN.top.y + 1],
+                uN = ON(VN) / VN.length;
               return {
-                score: Gt({
-                  x: Math.round(ht),
-                  y: Math.round(Lt)
-                }, [1, 1, 3, 1, 1], tt),
-                x: ht,
-                y: Lt,
-                size: bt
+                score: HN({
+                  x: Math.round(eN),
+                  y: Math.round(tN)
+                }, [1, 1, 3, 1, 1], NN),
+                x: eN,
+                y: tN,
+                size: uN
               }
             }
-          })).filter((function(tt) {
-            return !!tt
-          })).sort((function(tt, pt) {
-            return tt.score - pt.score
-          })).map((function(tt, pt, ht) {
-            if (pt > 4) return null;
-            var Lt = ht.filter((function(tt, ht) {
-              return pt !== ht
-            })).map((function(pt) {
+          })).filter((function(NN) {
+            return !!NN
+          })).sort((function(NN, nN) {
+            return NN.score - nN.score
+          })).map((function(NN, nN, eN) {
+            if (nN > 4) return null;
+            var tN = eN.filter((function(NN, eN) {
+              return nN !== eN
+            })).map((function(nN) {
               return {
-                x: pt.x,
-                y: pt.y,
-                score: pt.score + Math.pow(pt.size - tt.size, 2) / tt.size,
-                size: pt.size
+                x: nN.x,
+                y: nN.y,
+                score: nN.score + Math.pow(nN.size - NN.size, 2) / NN.size,
+                size: nN.size
               }
-            })).sort((function(tt, pt) {
-              return tt.score - pt.score
+            })).sort((function(NN, nN) {
+              return NN.score - nN.score
             }));
-            if (Lt.length < 2) return null;
-            var Rt = tt.score + Lt[0].score + Lt[1].score;
+            if (tN.length < 2) return null;
+            var ON = NN.score + tN[0].score + tN[1].score;
             return {
-              points: [tt].concat(Lt.slice(0, 2)),
-              score: Rt
+              points: [NN].concat(tN.slice(0, 2)),
+              score: ON
             }
-          })).filter((function(tt) {
-            return !!tt
-          })).sort((function(tt, pt) {
-            return tt.score - pt.score
+          })).filter((function(NN) {
+            return !!NN
+          })).sort((function(NN, nN) {
+            return NN.score - nN.score
           }));
-          if (0 === Tt.length) return null;
-          var Ot = function(tt, pt, ht) {
-              var Rt, At, bt, Ut, Gt, et, kt, mt = Lt(tt, pt),
-                Tt = Lt(pt, ht),
-                Ot = Lt(tt, ht);
-              return Tt >= mt && Tt >= Ot ? (Gt = (Rt = [pt, tt, ht])[0], et = Rt[1], kt = Rt[2]) : Ot >= Tt && Ot >= mt ? (Gt = (At = [tt, pt, ht])[0], et = At[1], kt = At[2]) : (Gt = (bt = [tt, ht, pt])[0], et = bt[1], kt = bt[2]), (kt.x - et.x) * (Gt.y - et.y) - (kt.y - et.y) * (Gt.x - et.x) < 0 && (Gt = (Ut = [kt, Gt])[0], kt = Ut[1]), {
-                bottomLeft: Gt,
-                topLeft: et,
-                topRight: kt
+          if (0 === dN.length) return null;
+          var LN = function(NN, nN, eN) {
+              var ON, VN, uN, KN, HN, FN, fN, rN = tN(NN, nN),
+                dN = tN(nN, eN),
+                LN = tN(NN, eN);
+              return dN >= rN && dN >= LN ? (HN = (ON = [nN, NN, eN])[0], FN = ON[1], fN = ON[2]) : LN >= dN && LN >= rN ? (HN = (VN = [NN, nN, eN])[0], FN = VN[1], fN = VN[2]) : (HN = (uN = [NN, eN, nN])[0], FN = uN[1], fN = uN[2]), (fN.x - FN.x) * (HN.y - FN.y) - (fN.y - FN.y) * (HN.x - FN.x) < 0 && (HN = (KN = [fN, HN])[0], fN = KN[1]), {
+                bottomLeft: HN,
+                topLeft: FN,
+                topRight: fN
               }
-            }(Tt[0].points[0], Tt[0].points[1], Tt[0].points[2]),
-            rt = Ot.topRight,
-            ft = Ot.topLeft,
-            Kt = Ot.bottomLeft,
-            it = kt(tt, At, rt, ft, Kt),
-            qt = [];
-          it && qt.push({
+            }(dN[0].points[0], dN[0].points[1], dN[0].points[2]),
+            BN = LN.topRight,
+            jN = LN.topLeft,
+            TN = LN.bottomLeft,
+            hN = fN(NN, VN, BN, jN, TN),
+            RN = [];
+          hN && RN.push({
             alignmentPattern: {
-              x: it.alignmentPattern.x,
-              y: it.alignmentPattern.y
+              x: hN.alignmentPattern.x,
+              y: hN.alignmentPattern.y
             },
             bottomLeft: {
-              x: Kt.x,
-              y: Kt.y
+              x: TN.x,
+              y: TN.y
             },
-            dimension: it.dimension,
+            dimension: hN.dimension,
             topLeft: {
-              x: ft.x,
-              y: ft.y
+              x: jN.x,
+              y: jN.y
             },
             topRight: {
-              x: rt.x,
-              y: rt.y
+              x: BN.x,
+              y: BN.y
             }
           });
-          var ot = et(tt, rt),
-            It = et(tt, ft),
-            Qt = et(tt, Kt),
-            Yt = kt(tt, At, ot, It, Qt);
-          return Yt && qt.push({
+          var XN = FN(NN, BN),
+            YN = FN(NN, jN),
+            gN = FN(NN, TN),
+            JN = fN(NN, VN, XN, YN, gN);
+          return JN && RN.push({
             alignmentPattern: {
-              x: Yt.alignmentPattern.x,
-              y: Yt.alignmentPattern.y
+              x: JN.alignmentPattern.x,
+              y: JN.alignmentPattern.y
             },
             bottomLeft: {
-              x: Qt.x,
-              y: Qt.y
+              x: gN.x,
+              y: gN.y
             },
             topLeft: {
-              x: It.x,
-              y: It.y
+              x: YN.x,
+              y: YN.y
             },
             topRight: {
-              x: ot.x,
-              y: ot.y
+              x: XN.x,
+              y: XN.y
             },
-            dimension: Yt.dimension
-          }), 0 === qt.length ? null : qt
+            dimension: JN.dimension
+          }), 0 === RN.length ? null : RN
         }
       }]).default
-    }, tt.exports = pt()
+    }, NN.exports = nN()
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

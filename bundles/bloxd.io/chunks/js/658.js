@@ -1,249 +1,249 @@
 export const id = 658;
 export const ids = [658];
 export const modules = {
-  57269: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CharacterPreview: () => it
+  57356: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      CharacterPreview: () => hN
     });
-    var Lt = ht(64),
-      Rt = ht(5143),
-      At = ht(752),
-      bt = ht(4218),
-      Ut = ht(37510),
-      Gt = ht(37499),
-      et = ht(5101),
-      kt = ht(4554),
-      mt = ht(1532),
-      Tt = ht(1504);
+    var tN = eN(77),
+      ON = eN(5229),
+      VN = eN(772),
+      uN = eN(4275),
+      KN = eN(37495),
+      HN = eN(37488),
+      FN = eN(5181),
+      fN = eN(4658),
+      rN = eN(1546),
+      dN = eN(1521);
 
-    function Ot(tt, pt, ht) {
+    function LN(NN, nN, eN) {
       let {
-        framing: Lt,
-        owner: Rt
-      } = ht;
+        framing: tN,
+        owner: ON
+      } = eN;
       try {
-        (0, mt.logClientErrorFromEveryPage)(pt, {
+        (0, rN.logClientErrorFromEveryPage)(nN, {
           site: "characterPreview",
-          step: tt,
-          framing: Lt,
-          owner: Rt,
-          client: Gt.j.client()
+          step: NN,
+          framing: tN,
+          owner: ON,
+          client: HN.g.client()
         })
-      } catch (At) {
-        console.warn("Failed to log the character preview's failure", At)
+      } catch (VN) {
+        console.warn("Failed to log the character preview's failure", VN)
       }
     }
-    let rt = null;
-    const ft = [],
-      Kt = .6 * Math.PI,
-      it = (0, Lt.memo)((0, Lt.forwardRef)((function(tt, pt) {
+    let BN = null;
+    const jN = [],
+      TN = .6 * Math.PI,
+      hN = (0, tN.memo)((0, tN.forwardRef)((function(NN, nN) {
         let {
-          onReady: ht,
-          onDrawn: mt,
-          onSetupFailed: it,
-          owner: qt = "other",
-          framing: ot = "player",
-          forcedCosmetics: It,
-          ak: Qt,
-          emotePlaySeq: Yt,
-          turntableFromYaw: Bt = null,
-          nametag: Dt
-        } = tt;
-        const Mt = (0, Lt.useRef)(null),
+          onReady: eN,
+          onDrawn: rN,
+          onSetupFailed: hN,
+          owner: RN = "other",
+          framing: XN = "player",
+          forcedCosmetics: YN,
+          Nr: gN,
+          emotePlaySeq: JN,
+          turntableFromYaw: iN = null,
+          nametag: wN
+        } = NN;
+        const ZN = (0, tN.useRef)(null),
           {
-            width: Ct,
-            height: jt
-          } = (0, Rt.e)(Mt),
-          lt = (0, Lt.useRef)({
-            width: Ct,
-            height: jt
+            width: bN,
+            height: GN
+          } = (0, ON.e)(ZN),
+          sN = (0, tN.useRef)({
+            width: bN,
+            height: GN
           });
-        lt.current = {
-          width: Ct,
-          height: jt
+        sN.current = {
+          width: bN,
+          height: GN
         };
-        const Xt = (0, Lt.useRef)(null),
-          st = (0, Lt.useRef)({}),
-          dt = (0, Lt.useRef)({}),
-          [Wt, ut] = (0, Lt.useState)(!1),
-          Pt = (0, Lt.useRef)(ht);
-        Pt.current = ht;
-        const gt = (0, Lt.useRef)(mt);
-        gt.current = mt;
-        const Ft = (0, Lt.useRef)(it);
-        Ft.current = it;
-        const nt = (0, Lt.useRef)(null),
-          vt = (0, Lt.useRef)(!1),
-          Zt = (0, Lt.useRef)(Dt);
-        Zt.current = Dt;
-        const yt = (0, Lt.useRef)(0),
-          Nt = (0, Lt.useRef)(!1),
-          wt = (0, Lt.useRef)({
-            framing: ot,
-            owner: qt
+        const cN = (0, tN.useRef)(null),
+          oN = (0, tN.useRef)({}),
+          yN = (0, tN.useRef)({}),
+          [CN, MN] = (0, tN.useState)(!1),
+          DN = (0, tN.useRef)(eN);
+        DN.current = eN;
+        const pN = (0, tN.useRef)(rN);
+        pN.current = rN;
+        const vN = (0, tN.useRef)(hN);
+        vN.current = hN;
+        const IN = (0, tN.useRef)(null),
+          SN = (0, tN.useRef)(!1),
+          kN = (0, tN.useRef)(wN);
+        kN.current = wN;
+        const UN = (0, tN.useRef)(0),
+          QN = (0, tN.useRef)(!1),
+          lN = (0, tN.useRef)({
+            framing: XN,
+            owner: RN
           }),
-          xt = (0, Lt.useCallback)((() => {
-            const tt = Xt.current;
-            if (!tt || !gt.current || vt.current || !Nt.current) return;
-            const pt = {};
-            nt.current = pt, queueMicrotask((() => {
-              if (nt.current !== pt) return;
-              const ht = Promise.all(At.y.map((pt => tt.untilDrawn(pt)))).then((() => !0), (pt => (console.error("Failed to draw the character preview", pt), Xt.current === tt && tt.isReady() && Ot("draw", pt, wt.current), !1))),
-                Lt = new Promise((tt => {
+          xN = (0, tN.useCallback)((() => {
+            const NN = cN.current;
+            if (!NN || !pN.current || SN.current || !QN.current) return;
+            const nN = {};
+            IN.current = nN, queueMicrotask((() => {
+              if (IN.current !== nN) return;
+              const eN = Promise.all(VN.t.map((nN => NN.untilDrawn(nN)))).then((() => !0), (nN => (console.error("Failed to draw the character preview", nN), cN.current === NN && NN.isReady() && LN("draw", nN, lN.current), !1))),
+                tN = new Promise((NN => {
                   setTimeout((() => {
-                    tt(!1)
+                    NN(!1)
                   }), 1e4)
                 }));
-              Promise.race([ht, Lt]).then((ht => {
-                const Lt = gt.current;
-                Xt.current === tt && nt.current === pt && !vt.current && Lt && (vt.current = !0, Lt(ht))
+              Promise.race([eN, tN]).then((eN => {
+                const tN = pN.current;
+                cN.current === NN && IN.current === nN && !SN.current && tN && (SN.current = !0, tN(eN))
               }))
             }))
           }), []);
-        return (0, Lt.useImperativeHandle)(pt, (() => {
-          const tt = (tt, pt) => {
-            var ht;
-            (st.current[tt] = pt, null !== It && void 0 !== It && It[tt]) || (null === (ht = Xt.current) || void 0 === ht || ht.setCosmetic(tt, pt), xt())
+        return (0, tN.useImperativeHandle)(nN, (() => {
+          const NN = (NN, nN) => {
+            var eN;
+            (oN.current[NN] = nN, null !== YN && void 0 !== YN && YN[NN]) || (null === (eN = cN.current) || void 0 === eN || eN.setCosmetic(NN, nN), xN())
           };
           return {
-            updateCosmetic: tt,
-            setAllCosmetics(pt) {
-              for (const Lt of At.y) {
-                var ht;
-                tt(Lt, null !== (ht = pt[Lt]) && void 0 !== ht ? ht : (0, bt.d)(Lt))
+            updateCosmetic: NN,
+            setAllCosmetics(nN) {
+              for (const tN of VN.t) {
+                var eN;
+                NN(tN, null !== (eN = nN[tN]) && void 0 !== eN ? eN : (0, uN.c)(tN))
               }
             },
             isReady() {
-              var tt, pt;
-              return null !== (tt = null === (pt = Xt.current) || void 0 === pt ? void 0 : pt.isReady()) && void 0 !== tt && tt
+              var NN, nN;
+              return null !== (NN = null === (nN = cN.current) || void 0 === nN ? void 0 : nN.isReady()) && void 0 !== NN && NN
             },
             resetCamera() {
-              var tt;
-              null === (tt = Xt.current) || void 0 === tt || tt.resetCamera()
+              var NN;
+              null === (NN = cN.current) || void 0 === NN || NN.resetCamera()
             },
-            setOrbit(tt) {
-              var pt;
-              null === (pt = Xt.current) || void 0 === pt || pt.setOrbit(tt)
+            setOrbit(NN) {
+              var nN;
+              null === (nN = cN.current) || void 0 === nN || nN.setOrbit(NN)
             },
-            turnCamera(tt) {
-              var pt;
-              const ht = Ut.e[ot];
-              null === (pt = Xt.current) || void 0 === pt || pt.setOrbit({
-                ...ht,
-                yaw: ht.yaw + tt
+            turnCamera(NN) {
+              var nN;
+              const eN = KN.e[XN];
+              null === (nN = cN.current) || void 0 === nN || nN.setOrbit({
+                ...eN,
+                yaw: eN.yaw + NN
               })
             },
-            async ensureReadyForCapture(tt) {
-              var pt;
-              await (null === (pt = Xt.current) || void 0 === pt ? void 0 : pt.untilDrawn(tt))
+            async ensureReadyForCapture(NN) {
+              var nN;
+              await (null === (nN = cN.current) || void 0 === nN ? void 0 : nN.untilDrawn(NN))
             },
             getDevTools() {
-              var tt;
-              return null !== (tt = Xt.current) && void 0 !== tt && tt.isReady() ? Xt.current.dev : null
+              var NN;
+              return null !== (NN = cN.current) && void 0 !== NN && NN.isReady() ? cN.current.dev : null
             },
             hideNametag() {
-              var tt;
-              return yt.current++, null === (tt = Xt.current) || void 0 === tt || tt.setNametag(null), () => {
-                var tt, pt;
-                (yt.current--, 0 === yt.current) && (null === (tt = Xt.current) || void 0 === tt || tt.setNametag(null !== (pt = Zt.current) && void 0 !== pt ? pt : null))
+              var NN;
+              return UN.current++, null === (NN = cN.current) || void 0 === NN || NN.setNametag(null), () => {
+                var NN, nN;
+                (UN.current--, 0 === UN.current) && (null === (NN = cN.current) || void 0 === NN || NN.setNametag(null !== (nN = kN.current) && void 0 !== nN ? nN : null))
               }
             }
           }
-        }), [It, ot, xt]), (0, Lt.useEffect)((() => {
-          const tt = et.d.register(qt);
-          let pt = !0;
-          const ht = tt => {
-            const ht = Xt.current,
-              Lt = Gt.j.openCharacter(Mt.current, ot);
-            if (Xt.current = Lt, rt = Lt, ht) {
-              ht.close();
+        }), [YN, XN, xN]), (0, tN.useEffect)((() => {
+          const NN = FN.b.register(RN);
+          let nN = !0;
+          const eN = NN => {
+            const eN = cN.current,
+              tN = HN.g.openCharacter(ZN.current, XN);
+            if (cN.current = tN, BN = tN, eN) {
+              eN.close();
               const {
-                width: tt,
-                height: pt
-              } = lt.current;
-              tt > 0 && pt > 0 && Lt.resize(tt, pt)
+                width: NN,
+                height: nN
+              } = sN.current;
+              NN > 0 && nN > 0 && tN.resize(NN, nN)
             }
-            dt.current = {}, ut(!1), Lt.ready.then((() => {
-              if (pt && Xt.current === Lt)
-                if (ut(!0), tt) {
-                  Lt.resetCamera();
-                  for (const tt of At.y) {
-                    var ht;
-                    Lt.setCosmetic(tt, null !== (ht = st.current[tt]) && void 0 !== ht ? ht : (0, bt.d)(tt))
+            yN.current = {}, MN(!1), tN.ready.then((() => {
+              if (nN && cN.current === tN)
+                if (MN(!0), NN) {
+                  tN.resetCamera();
+                  for (const NN of VN.t) {
+                    var eN;
+                    tN.setCosmetic(NN, null !== (eN = oN.current[NN]) && void 0 !== eN ? eN : (0, uN.c)(NN))
                   }
-                } else Pt.current()
-            })).catch((tt => {
-              var ht;
-              (console.error("Failed to set up the character preview", tt), pt && Xt.current === Lt) && (Ot("setup", tt, wt.current), null === (ht = Ft.current) || void 0 === ht || ht.call(Ft))
+                } else DN.current()
+            })).catch((NN => {
+              var eN;
+              (console.error("Failed to set up the character preview", NN), nN && cN.current === tN) && (LN("setup", NN, lN.current), null === (eN = vN.current) || void 0 === eN || eN.call(vN))
             }))
           };
-          ht(!1);
-          const Lt = {
+          eN(!1);
+          const tN = {
             reopen: () => {
-              ht(!0)
+              eN(!0)
             }
           };
-          return ft.push(Lt), () => {
-            pt = !1, tt();
-            const ht = Xt.current;
-            rt === ht && (ht.resetCamera(), rt = null), ht.close(), Xt.current = null;
-            const Rt = ft.indexOf(Lt);
-            if (ft.splice(Rt, 1), Rt === ft.length && Rt > 0) {
-              const tt = ft[Rt - 1];
+          return jN.push(tN), () => {
+            nN = !1, NN();
+            const eN = cN.current;
+            BN === eN && (eN.resetCamera(), BN = null), eN.close(), cN.current = null;
+            const ON = jN.indexOf(tN);
+            if (jN.splice(ON, 1), ON === jN.length && ON > 0) {
+              const NN = jN[ON - 1];
               queueMicrotask((() => {
-                ft.at(-1) === tt && null === rt && Gt.j.sharesCharacter() && tt.reopen()
+                jN.at(-1) === NN && null === BN && HN.g.sharesCharacter() && NN.reopen()
               }))
             }
           }
-        }), []), (0, Lt.useEffect)((() => {
-          Ct <= 0 || jt <= 0 || Xt.current.resize(Ct, jt)
-        }), [Ct, jt]), (0, Lt.useEffect)((() => {
-          if (!Wt) return;
-          const tt = dt.current;
-          for (const pt of At.y) {
-            const ht = null === It || void 0 === It ? void 0 : It[pt],
-              Lt = tt[pt];
-            ht && ht !== Lt ? Xt.current.setCosmetic(pt, ht) : !ht && Lt && st.current[pt] && Xt.current.setCosmetic(pt, st.current[pt])
+        }), []), (0, tN.useEffect)((() => {
+          bN <= 0 || GN <= 0 || cN.current.resize(bN, GN)
+        }), [bN, GN]), (0, tN.useEffect)((() => {
+          if (!CN) return;
+          const NN = yN.current;
+          for (const nN of VN.t) {
+            const eN = null === YN || void 0 === YN ? void 0 : YN[nN],
+              tN = NN[nN];
+            eN && eN !== tN ? cN.current.setCosmetic(nN, eN) : !eN && tN && oN.current[nN] && cN.current.setCosmetic(nN, oN.current[nN])
           }
-          dt.current = {
-            ...It
-          }, Nt.current = !0, xt()
-        }), [It, Wt, xt]), (0, Lt.useEffect)((() => {
-          Wt && Xt.current.playEmote(null !== Qt && void 0 !== Qt ? Qt : null)
-        }), [Qt, Yt, Wt]), (0, Lt.useEffect)((() => {
-          Wt && 0 === yt.current && Xt.current.setNametag(null !== Dt && void 0 !== Dt ? Dt : null)
-        }), [Dt, Wt]), (0, Lt.useEffect)((() => {
-          if (!Wt || null === Bt) return;
-          const tt = Xt.current,
+          yN.current = {
+            ...YN
+          }, QN.current = !0, xN()
+        }), [YN, CN, xN]), (0, tN.useEffect)((() => {
+          CN && cN.current.playEmote(null !== gN && void 0 !== gN ? gN : null)
+        }), [gN, JN, CN]), (0, tN.useEffect)((() => {
+          CN && 0 === UN.current && cN.current.setNametag(null !== wN && void 0 !== wN ? wN : null)
+        }), [wN, CN]), (0, tN.useEffect)((() => {
+          if (!CN || null === iN) return;
+          const NN = cN.current,
             {
-              pitch: pt,
-              radius: ht
-            } = Ut.e[ot];
-          if ((0, kt.c)()) return tt.setOrbit({
-            yaw: Bt + Kt,
-            pitch: pt,
-            radius: ht
+              pitch: nN,
+              radius: eN
+            } = KN.e[XN];
+          if ((0, fN.b)()) return NN.setOrbit({
+            yaw: iN + TN,
+            pitch: nN,
+            radius: eN
           }), () => {
-            rt === tt && tt.resetCamera()
+            BN === NN && NN.resetCamera()
           };
-          const Lt = performance.now();
-          let Rt = 0;
-          const At = bt => {
-            Xt.current === tt && (tt.setOrbit({
-              yaw: Bt + (bt - Lt) / 6e3 * 2 * Math.PI,
-              pitch: pt,
-              radius: ht
-            }), Rt = requestAnimationFrame(At))
+          const tN = performance.now();
+          let ON = 0;
+          const VN = uN => {
+            cN.current === NN && (NN.setOrbit({
+              yaw: iN + (uN - tN) / 6e3 * 2 * Math.PI,
+              pitch: nN,
+              radius: eN
+            }), ON = requestAnimationFrame(VN))
           };
-          return Rt = requestAnimationFrame(At), () => {
-            cancelAnimationFrame(Rt), rt === tt && tt.resetCamera()
+          return ON = requestAnimationFrame(VN), () => {
+            cancelAnimationFrame(ON), BN === NN && NN.resetCamera()
           }
-        }), [Wt, Bt]), (0, Tt.jsx)("div", {
+        }), [CN, iN]), (0, dN.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: Mt
+          ref: ZN
         })
       })))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

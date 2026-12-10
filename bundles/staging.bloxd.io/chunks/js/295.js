@@ -1,380 +1,380 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  45867: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      LobbyManageView: () => Ip
+  45797: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      LobbyManageView: () => Xn
     });
-    var Lt = ht(64),
-      Rt = ht(1797),
-      At = ht(41138),
-      bt = ht(3964),
-      Ut = ht(3973),
-      Gt = ht(3941),
-      et = ht(40610);
+    var tN = eN(77),
+      ON = eN(1842),
+      VN = eN(41168),
+      uN = eN(4024),
+      KN = eN(4029),
+      HN = eN(4004),
+      FN = eN(40639);
 
-    function kt() {
-      const [tt, pt] = (0, Lt.useState)(new Map);
+    function fN() {
+      const [NN, nN] = (0, tN.useState)(new Map);
       return {
-        get: pt => tt.get(pt),
-        hold: (0, Lt.useCallback)(((tt, ht, Lt) => {
-          pt((pt => new Map(pt).set(tt, ht))), Lt.then((() => {
-            pt((pt => {
-              const ht = new Map(pt);
-              return ht.delete(tt), ht
+        get: nN => NN.get(nN),
+        hold: (0, tN.useCallback)(((NN, eN, tN) => {
+          nN((nN => new Map(nN).set(NN, eN))), tN.then((() => {
+            nN((nN => {
+              const eN = new Map(nN);
+              return eN.delete(NN), eN
             }))
           }))
         }), [])
       }
     }
-    var mt = ht(1330),
-      Tt = ht.n(mt),
-      Ot = ht(1418),
-      rt = ht(1679),
-      ft = ht(1771),
-      Kt = ht(4981),
-      it = ht(4587),
-      qt = ht(5821);
-    var ot = ht(2444),
-      It = ht(1762),
-      Qt = ht(40616),
-      Yt = ht(4855),
-      Bt = ht(4989),
-      Dt = ht(40888),
-      Mt = ht(5494),
-      Ct = ht(432);
+    var rN = eN(1354),
+      dN = eN.n(rN),
+      LN = eN(1441),
+      BN = eN(1709),
+      jN = eN(1811),
+      TN = eN(5065),
+      hN = eN(4695),
+      RN = eN(5911);
+    var XN = eN(2502),
+      YN = eN(1797),
+      gN = eN(40647),
+      JN = eN(4940),
+      iN = eN(5074),
+      wN = eN(40919),
+      ZN = eN(5573),
+      bN = eN(448);
 
-    function jt(tt, pt, ht) {
-      return pt.map((pt => {
-        if ("string" === typeof pt) return pt;
-        const Lt = "str" in pt ? pt.str : pt;
-        return "string" === typeof Lt ? Lt : "entityName" in Lt ? Lt.entityName : "translationKey" in Lt ? tt(Lt.translationKey, (0, Ot.q)(Lt.params, ht)) : ""
+    function GN(NN, nN, eN) {
+      return nN.map((nN => {
+        if ("string" === typeof nN) return nN;
+        const tN = "str" in nN ? nN.str : nN;
+        return "string" === typeof tN ? tN : "entityName" in tN ? tN.entityName : "translationKey" in tN ? NN(tN.translationKey, (0, LN.n)(tN.params, eN)) : ""
       })).join("")
     }
 
-    function lt(tt, pt, ht, Lt, Rt) {
-      return Rt - Lt < 6e4 ? tt(`${ht}JustNow`) : tt(ht, {
-        time: (0, Ct.ib)((0, Ot.p)(pt, ht), Lt, Rt)
+    function sN(NN, nN, eN, tN, ON) {
+      return ON - tN < 6e4 ? NN(`${eN}JustNow`) : NN(eN, {
+        time: (0, bN.qb)((0, LN.l)(nN, eN), tN, ON)
       })
     }
-    var Xt = ht(2353),
-      st = ht(2084),
-      dt = ht(1504);
+    var cN = eN(2386),
+      oN = eN(2092),
+      yN = eN(1521);
 
-    function Wt(tt) {
+    function CN(NN) {
       let {
-        status: pt
-      } = tt;
-      return (0, dt.jsx)("span", {
-        className: Tt()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !pt.ok
+        status: nN
+      } = NN;
+      return (0, yN.jsx)("span", {
+        className: dN()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !nN.ok
         }),
-        children: (0, dt.jsx)(Xt.c, {
-          text: pt.text
+        children: (0, yN.jsx)(cN.b, {
+          text: nN.text
         })
       })
     }
 
-    function ut(tt) {
+    function MN(NN) {
       let {
-        names: pt,
-        cap: ht,
-        filterFrom: Rt,
-        moreLabel: At,
-        reveal: bt = null,
-        renderRow: Ut
-      } = tt;
+        names: nN,
+        cap: eN,
+        filterFrom: ON,
+        moreLabel: VN,
+        reveal: uN = null,
+        renderRow: KN
+      } = NN;
       const {
-        t: Gt
-      } = (0, Ot.A)(), [et, kt] = (0, Lt.useState)(!1), [mt, Tt] = (0, Lt.useState)(""), ft = et || null !== bt && pt.indexOf(bt) >= ht, it = (ft || pt.length <= ht) && null !== Rt && pt.length > Rt, qt = mt.trim().toLowerCase();
-      let ot = ft ? pt : pt.slice(0, ht);
-      return it && "" !== qt && (ot = ot.filter((tt => tt.toLowerCase().includes(qt)))), (0, dt.jsxs)(dt.Fragment, {
-        children: [it && (0, dt.jsx)(st.b, {
+        t: HN
+      } = (0, LN.D)(), [FN, fN] = (0, tN.useState)(!1), [rN, dN] = (0, tN.useState)(""), jN = FN || null !== uN && nN.indexOf(uN) >= eN, hN = (jN || nN.length <= eN) && null !== ON && nN.length > ON, RN = rN.trim().toLowerCase();
+      let XN = jN ? nN : nN.slice(0, eN);
+      return hN && "" !== RN && (XN = XN.filter((NN => NN.toLowerCase().includes(RN)))), (0, yN.jsxs)(yN.Fragment, {
+        children: [hN && (0, yN.jsx)(oN.d, {
           className: "LobbyManageFilter",
-          placeholderText: Gt("lobbyManage:findName"),
-          ariaLabel: Gt("lobbyManage:findName"),
-          onValueChange: tt => {
-            Tt(tt)
+          placeholderText: HN("lobbyManage:findName"),
+          ariaLabel: HN("lobbyManage:findName"),
+          onValueChange: NN => {
+            dN(NN)
           }
-        }), ot.length > 0 && (0, dt.jsx)("div", {
+        }), XN.length > 0 && (0, yN.jsx)("div", {
           className: "PlayerRows",
-          children: ot.map(((tt, pt) => Ut(tt, ot.length - pt)))
-        }), !ft && pt.length > ht && (0, dt.jsx)("div", {
+          children: XN.map(((NN, nN) => KN(NN, XN.length - nN)))
+        }), !jN && nN.length > eN && (0, yN.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, dt.jsx)(Kt.b, {
-            label: (0, dt.jsxs)(dt.Fragment, {
-              children: [At, " ", (0, dt.jsx)(rt.e, {
+          children: (0, yN.jsx)(TN.d, {
+            label: (0, yN.jsxs)(yN.Fragment, {
+              children: [VN, " ", (0, yN.jsx)(BN.d, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              kt(!0)
+              fN(!0)
             }
           })
         })]
       })
     }
 
-    function Pt(tt) {
+    function DN(NN) {
       let {
-        value: pt,
-        placeholder: ht,
-        ariaLabel: Rt,
-        maxLength: At,
-        wide: bt = !1,
-        onSave: Ut
-      } = tt;
-      const Gt = (0, Lt.useRef)(null),
-        [et, kt] = (0, Lt.useState)(0),
-        mt = (0, Lt.useRef)(!0),
-        Ot = (0, Lt.useRef)(null),
-        rt = (0, Lt.useRef)({
-          value: pt,
-          onSave: Ut
+        value: nN,
+        placeholder: eN,
+        ariaLabel: ON,
+        maxLength: VN,
+        wide: uN = !1,
+        onSave: KN
+      } = NN;
+      const HN = (0, tN.useRef)(null),
+        [FN, fN] = (0, tN.useState)(0),
+        rN = (0, tN.useRef)(!0),
+        LN = (0, tN.useRef)(null),
+        BN = (0, tN.useRef)({
+          value: nN,
+          onSave: KN
         });
-      rt.current = {
-        value: pt,
-        onSave: Ut
+      BN.current = {
+        value: nN,
+        onSave: KN
       };
-      const ft = () => {
-        const tt = Ot.current;
-        Ot.current = null, null !== tt && tt !== rt.current.value && rt.current.onSave(tt).then((() => {
-          mt.current && kt((tt => tt + 1))
+      const jN = () => {
+        const NN = LN.current;
+        LN.current = null, null !== NN && NN !== BN.current.value && BN.current.onSave(NN).then((() => {
+          rN.current && fN((NN => NN + 1))
         }))
       };
-      return (0, Lt.useEffect)((() => {
-        null === Ot.current && Gt.current && (Gt.current.value = pt)
-      }), [pt, et]), (0, Lt.useEffect)((() => () => {
-        mt.current = !1, ft()
-      }), []), (0, dt.jsx)("div", {
-        className: Tt()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: bt
+      return (0, tN.useEffect)((() => {
+        null === LN.current && HN.current && (HN.current.value = nN)
+      }), [nN, FN]), (0, tN.useEffect)((() => () => {
+        rN.current = !1, jN()
+      }), []), (0, yN.jsx)("div", {
+        className: dN()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: uN
         }),
-        onBlur: ft,
-        children: (0, dt.jsx)(st.b, {
-          domRef: Gt,
-          defaultValue: pt,
-          placeholderText: ht,
-          ariaLabel: Rt,
-          maxLength: At,
-          onValueChange: tt => {
-            Ot.current = tt
+        onBlur: jN,
+        children: (0, yN.jsx)(oN.d, {
+          domRef: HN,
+          defaultValue: nN,
+          placeholderText: eN,
+          ariaLabel: ON,
+          maxLength: VN,
+          onValueChange: NN => {
+            LN.current = NN
           },
-          onEnter: ft
+          onEnter: jN
         })
       })
     }
-    const gt = ["mod", "coOwner"],
-      Ft = {
+    const pN = ["mod", "coOwner"],
+      vN = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function nt(tt) {
-      var pt, ht, At;
+    function IN(NN) {
+      var nN, eN, VN;
       let {
-        name: bt,
-        place: Ut,
-        openedIn: Gt,
-        isYou: et,
-        manage: mt,
-        hiddenNames: Tt,
-        zIndex: ft
-      } = tt;
+        name: uN,
+        place: KN,
+        openedIn: HN,
+        isYou: FN,
+        manage: rN,
+        hiddenNames: dN,
+        zIndex: jN
+      } = NN;
       const {
-        t: Kt,
-        selectedLanguage: it
-      } = (0, Ot.A)(), [qt, ot] = (0, Lt.useState)(null), {
-        state: Ct
-      } = mt, Xt = `player:${bt}`, st = (0, Qt.l)(Ut, null !== Ct.gamemodes), ut = mt.statusOf(Xt), Pt = mt.isPending(Xt), nt = kt(), vt = Date.now(), Zt = tt => {
-        var pt, ht;
-        return null !== (pt = null === (ht = (tt => Ct.roles.find((pt => pt.role === tt)))(tt)) || void 0 === ht ? void 0 : ht.label) && void 0 !== pt ? pt : tt
-      }, yt = tt => {
-        const pt = Ft[tt];
-        return void 0 === pt ? void 0 : Kt(pt)
-      }, Nt = "here" === Ut.section || "away" === Ut.section ? Ut.player : null, wt = null !== (pt = nt.get("role")) && void 0 !== pt ? pt : null === Nt || void 0 === Nt ? void 0 : Nt.role, xt = "here" === Ut.section ? Ut.player.id : null, {
-        playerSocialPreview: Ht,
-        isFriend: Vt
-      } = null === xt ? {
-        playerSocialPreview: (0, Dt.f)(bt, null),
+        t: TN,
+        selectedLanguage: hN
+      } = (0, LN.D)(), [RN, XN] = (0, tN.useState)(null), {
+        state: bN
+      } = rN, cN = `player:${uN}`, oN = (0, gN.i)(KN, null !== bN.gamemodes), MN = rN.statusOf(cN), DN = rN.isPending(cN), IN = fN(), SN = Date.now(), kN = NN => {
+        var nN, eN;
+        return null !== (nN = null === (eN = (NN => bN.roles.find((nN => nN.role === NN)))(NN)) || void 0 === eN ? void 0 : eN.label) && void 0 !== nN ? nN : NN
+      }, UN = NN => {
+        const nN = vN[NN];
+        return void 0 === nN ? void 0 : TN(nN)
+      }, QN = "here" === KN.section || "away" === KN.section ? KN.player : null, lN = null !== (nN = IN.get("role")) && void 0 !== nN ? nN : null === QN || void 0 === QN ? void 0 : QN.role, xN = "here" === KN.section ? KN.player.id : null, {
+        playerSocialPreview: aN,
+        isFriend: PN
+      } = null === xN ? {
+        playerSocialPreview: (0, wN.j)(uN, null),
         isFriend: !1
-      } : (0, Bt.h)(xt, bt), ct = function() {
-        mt.send(...arguments)
-      }, zt = (tt, pt) => {
-        nt.hold("role", tt, mt.send({
+      } : (0, iN.j)(xN, uN), EN = function() {
+        rN.send(...arguments)
+      }, mN = (NN, nN) => {
+        IN.hold("role", NN, rN.send({
           type: "setRole",
-          name: bt,
-          role: tt
-        }, Xt, pt))
+          name: uN,
+          role: NN
+        }, cN, nN))
       };
-      let Et = null;
-      if ("ban" === (null === qt || void 0 === qt ? void 0 : qt.kind)) Et = Kt("lobbyManageEntry:banConfirm", {
-        playerName: bt
+      let WN = null;
+      if ("ban" === (null === RN || void 0 === RN ? void 0 : RN.kind)) WN = TN("lobbyManageEntry:banConfirm", {
+        playerName: uN
       });
-      else if ("role" === (null === qt || void 0 === qt ? void 0 : qt.kind)) {
-        var St;
-        Et = `${Kt("lobbyManage:roleConfirm",{playerName:bt,role:Zt(qt.role)})} ${null!==(St=yt(qt.role))&&void 0!==St?St:""}`
-      } else if (ut) Et = (0, dt.jsx)(Wt, {
-        status: ut
+      else if ("role" === (null === RN || void 0 === RN ? void 0 : RN.kind)) {
+        var zN;
+        WN = `${TN("lobbyManage:roleConfirm",{playerName:uN,role:kN(RN.role)})} ${null!==(zN=UN(RN.role))&&void 0!==zN?zN:""}`
+      } else if (MN) WN = (0, yN.jsx)(CN, {
+        status: MN
       });
-      else if (et) Et = Kt("lobbyManage:you");
-      else if ("here" === Ut.section) "none" === Ut.player.role && vt - Ut.player.at < 6e5 && (Et = lt(Kt, it.code, "lobbyManage:joinedAgo", Ut.player.at, vt));
-      else if ("away" === Ut.section) {
-        if (Ut.player.at > 0) {
-          const tt = "kicked" === Ut.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          Et = lt(Kt, it.code, tt, Ut.player.at, vt)
+      else if (FN) WN = TN("lobbyManage:you");
+      else if ("here" === KN.section) "none" === KN.player.role && SN - KN.player.at < 6e5 && (WN = sN(TN, hN.code, "lobbyManage:joinedAgo", KN.player.at, SN));
+      else if ("away" === KN.section) {
+        if (KN.player.at > 0) {
+          const NN = "kicked" === KN.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          WN = sN(TN, hN.code, NN, KN.player.at, SN)
         }
-      } else "banned" === Ut.section ? null !== Ut.bannedAt && (Et = lt(Kt, it.code, "lobbyManage:bannedAgo", Ut.bannedAt, vt)) : "banned" === Gt && (Et = Kt("lobbyManageEntry:unbanned"));
-      return (0, dt.jsx)("div", {
+      } else "banned" === KN.section ? null !== KN.bannedAt && (WN = sN(TN, hN.code, "lobbyManage:bannedAgo", KN.bannedAt, SN)) : "banned" === HN && (WN = TN("lobbyManageEntry:unbanned"));
+      return (0, yN.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": bt,
-        children: (0, dt.jsxs)(Yt.g, {
-          playerSocialPreview: Ht,
-          isFriend: Vt,
-          status: Et,
-          opensProfileCard: !et && (0, Bt.k)(!0, bt, Tt),
-          zIndex: ft,
-          children: [null !== qt && (0, dt.jsxs)("div", {
+        "data-lobby-manage-row": uN,
+        children: (0, yN.jsxs)(JN.c, {
+          playerSocialPreview: aN,
+          isFriend: PN,
+          status: WN,
+          opensProfileCard: !FN && (0, iN.l)(!0, uN, dN),
+          zIndex: jN,
+          children: [null !== RN && (0, yN.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === qt.kind && (0, dt.jsxs)(It.J, {
+            children: ["ban" === RN.kind && (0, yN.jsxs)(YN.T, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                ot(null), ct({
+                XN(null), EN({
                   type: "ban",
-                  name: bt
-                }, Xt)
+                  name: uN
+                }, cN)
               },
-              children: [(0, dt.jsx)(rt.e, {
+              children: [(0, yN.jsx)(BN.d, {
                 name: "gavel"
-              }), (0, dt.jsx)("span", {
+              }), (0, yN.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: Kt("lobbyManageEntry:ban")
+                children: TN("lobbyManageEntry:ban")
               })]
-            }), "role" === qt.kind && (0, dt.jsx)(It.e, {
+            }), "role" === RN.kind && (0, yN.jsx)(YN.f, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: qt.role
+                value: RN.role
               },
               onClick: () => {
-                ot(null), zt(qt.role)
+                XN(null), mN(RN.role)
               },
-              children: Kt("lobbyManage:makeRole", {
-                role: Zt(qt.role)
+              children: TN("lobbyManage:makeRole", {
+                role: kN(RN.role)
               })
-            }), (0, dt.jsx)(It.h, {
+            }), (0, yN.jsx)(YN.h, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                ot(null)
+                XN(null)
               },
-              children: Kt("general:cancel")
+              children: TN("general:cancel")
             })]
-          }), null === qt && (0, dt.jsxs)(dt.Fragment, {
-            children: [(0, dt.jsxs)("div", {
+          }), null === RN && (0, yN.jsxs)(yN.Fragment, {
+            children: [(0, yN.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [st.gamemode && null !== Nt && (0, dt.jsx)(Mt.c, {
-                options: (null !== (ht = Ct.gamemodes) && void 0 !== ht ? ht : []).map((tt => ({
-                  value: tt.value,
-                  label: jt(Kt, tt.label, Tt)
+              children: [oN.gamemode && null !== QN && (0, yN.jsx)(ZN.c, {
+                options: (null !== (eN = bN.gamemodes) && void 0 !== eN ? eN : []).map((NN => ({
+                  value: NN.value,
+                  label: GN(TN, NN.label, dN)
                 }))),
-                value: null !== (At = nt.get("gamemode")) && void 0 !== At ? At : Nt.gamemode,
-                disabled: Pt,
+                value: null !== (VN = IN.get("gamemode")) && void 0 !== VN ? VN : QN.gamemode,
+                disabled: DN,
                 revealOnOpen: !0,
-                onChange: tt => {
-                  (0, Rt.reportAnalyticsClick)({
+                onChange: NN => {
+                  (0, ON.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: tt.value
-                  }), nt.hold("gamemode", tt.value, mt.send({
+                    value: NN.value
+                  }), IN.hold("gamemode", NN.value, rN.send({
                     type: "setGamemode",
-                    name: bt,
-                    gamemode: tt.value
-                  }, Xt))
+                    name: uN,
+                    gamemode: NN.value
+                  }, cN))
                 }
-              }), st.roles.length > 0 && null !== Nt && (0, dt.jsx)(Mt.c, {
-                options: [...Ct.roles].reverse().filter((tt => st.roles.includes(tt.role))).map((tt => ({
-                  value: tt.role,
-                  label: tt.label
+              }), oN.roles.length > 0 && null !== QN && (0, yN.jsx)(ZN.c, {
+                options: [...bN.roles].reverse().filter((NN => oN.roles.includes(NN.role))).map((NN => ({
+                  value: NN.role,
+                  label: NN.label
                 }))),
-                value: "none" === wt ? void 0 : wt,
-                placeholder: Kt("lobbyManageEntry:giveRole"),
-                disabled: Pt,
+                value: "none" === lN ? void 0 : lN,
+                placeholder: TN("lobbyManageEntry:giveRole"),
+                disabled: DN,
                 revealOnOpen: !0,
-                onChange: tt => {
-                  var pt;
-                  (pt = tt.value) !== (null === Nt || void 0 === Nt ? void 0 : Nt.role) && (gt.includes(pt) ? ot({
+                onChange: NN => {
+                  var nN;
+                  (nN = NN.value) !== (null === QN || void 0 === QN ? void 0 : QN.role) && (pN.includes(nN) ? XN({
                     kind: "role",
-                    role: pt
-                  }) : ((0, Rt.reportAnalyticsClick)({
+                    role: nN
+                  }) : ((0, ON.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: pt
-                  }), zt(pt, yt(pt))))
+                    value: nN
+                  }), mN(nN, UN(nN))))
                 }
-              }), null !== st.fixedRole && (0, dt.jsx)("div", {
+              }), null !== oN.fixedRole && (0, yN.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: Zt(st.fixedRole)
+                children: kN(oN.fixedRole)
               })]
-            }), (0, dt.jsxs)("div", {
+            }), (0, yN.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [st.kick && (0, dt.jsxs)(It.h, {
+              children: [oN.kick && (0, yN.jsxs)(YN.h, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Kt("lobbyManageEntry:kick")} ${bt}`,
-                disabled: Pt,
+                ariaLabel: `${TN("lobbyManageEntry:kick")} ${uN}`,
+                disabled: DN,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  ct({
+                  EN({
                     type: "kick",
-                    name: bt
-                  }, Xt)
+                    name: uN
+                  }, cN)
                 },
-                children: [(0, dt.jsx)(rt.e, {
+                children: [(0, yN.jsx)(BN.d, {
                   name: "person-falling-burst"
-                }), (0, dt.jsx)("span", {
+                }), (0, yN.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Kt("lobbyManageEntry:kick")
+                  children: TN("lobbyManageEntry:kick")
                 })]
-              }), st.ban && (0, dt.jsxs)(It.N, {
+              }), oN.ban && (0, yN.jsxs)(YN.W, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${Kt("lobbyManageEntry:ban")} ${bt}`,
-                disabled: Pt,
+                ariaLabel: `${TN("lobbyManageEntry:ban")} ${uN}`,
+                disabled: DN,
                 padDestructive: !0,
                 onClick: () => {
-                  ot({
+                  XN({
                     kind: "ban"
                   })
                 },
-                children: [(0, dt.jsx)(rt.e, {
+                children: [(0, yN.jsx)(BN.d, {
                   name: "gavel"
-                }), (0, dt.jsx)("span", {
+                }), (0, yN.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Kt("lobbyManageEntry:ban")
+                  children: TN("lobbyManageEntry:ban")
                 })]
-              }), st.unban && (0, dt.jsxs)(It.h, {
+              }), oN.unban && (0, yN.jsxs)(YN.h, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Kt("lobbyManageEntry:unban")} ${bt}`,
-                disabled: Pt,
+                ariaLabel: `${TN("lobbyManageEntry:unban")} ${uN}`,
+                disabled: DN,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  ct({
+                  EN({
                     type: "unban",
-                    name: bt
-                  }, Xt)
+                    name: uN
+                  }, cN)
                 },
-                children: [(0, dt.jsx)(rt.e, {
+                children: [(0, yN.jsx)(BN.d, {
                   name: "user-unlock"
-                }), (0, dt.jsx)("span", {
+                }), (0, yN.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Kt("lobbyManageEntry:unban")
+                  children: TN("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -383,771 +383,771 @@ export const modules = {
       })
     }
 
-    function vt(tt) {
-      var pt, ht, Rt, At;
+    function SN(NN) {
+      var nN, eN, ON, VN;
       let {
-        manage: bt,
-        focusRequest: Ut,
-        onFocused: Gt
-      } = tt;
+        manage: uN,
+        focusRequest: KN,
+        onFocused: HN
+      } = NN;
       const {
-        t: et
-      } = (0, Ot.A)(), kt = (0, ot.i)("players"), mt = (0, ot.i)("hiddenPlayerNames"), Tt = (0, Lt.useRef)(null), {
-        state: ft
-      } = bt, it = null === kt.localId ? null : null !== (pt = null === (ht = kt.byId[kt.localId]) || void 0 === ht ? void 0 : ht.name) && void 0 !== pt ? pt : null, [qt] = (0, Lt.useState)((() => (0, Qt.x)(ft, it))), Yt = (0, Qt.r)(qt, ft, it), [Bt, Dt] = (0, Lt.useState)(!1), Mt = (0, Qt.h)(ft, it), Ct = bt.statusOf("kickAll");
-      (0, Lt.useEffect)((() => {
-        var tt, pt;
-        if (null === Ut) return;
-        const ht = null === (tt = Tt.current) || void 0 === tt ? void 0 : tt.querySelector(`[data-lobby-manage-row="${CSS.escape(Ut.name)}"]`);
-        null === ht || void 0 === ht || ht.scrollIntoView({
+        t: FN
+      } = (0, LN.D)(), fN = (0, XN.k)("players"), rN = (0, XN.k)("hiddenPlayerNames"), dN = (0, tN.useRef)(null), {
+        state: jN
+      } = uN, hN = null === fN.localId ? null : null !== (nN = null === (eN = fN.byId[fN.localId]) || void 0 === eN ? void 0 : eN.name) && void 0 !== nN ? nN : null, [RN] = (0, tN.useState)((() => (0, gN.r)(jN, hN))), JN = (0, gN.n)(RN, jN, hN), [iN, wN] = (0, tN.useState)(!1), ZN = (0, gN.g)(jN, hN), bN = uN.statusOf("kickAll");
+      (0, tN.useEffect)((() => {
+        var NN, nN;
+        if (null === KN) return;
+        const eN = null === (NN = dN.current) || void 0 === NN ? void 0 : NN.querySelector(`[data-lobby-manage-row="${CSS.escape(KN.name)}"]`);
+        null === eN || void 0 === eN || eN.scrollIntoView({
           block: "center"
-        }), null === ht || void 0 === ht || null === (pt = ht.querySelector(".ProfilePreview")) || void 0 === pt || pt.focus({
+        }), null === eN || void 0 === eN || null === (nN = eN.querySelector(".ProfilePreview")) || void 0 === nN || nN.focus({
           preventScroll: !0
-        }), Gt(Ut.seq)
-      }), [null === Ut || void 0 === Ut ? void 0 : Ut.seq]);
-      const jt = tt => (pt, ht) => (0, dt.jsx)(nt, {
-        name: pt,
-        place: (0, Qt.d)(ft, pt),
-        openedIn: tt,
-        isYou: pt === it,
-        manage: bt,
-        hiddenNames: mt,
-        zIndex: ht
-      }, pt);
-      return (0, dt.jsxs)("div", {
-        ref: Tt,
+        }), HN(KN.seq)
+      }), [null === KN || void 0 === KN ? void 0 : KN.seq]);
+      const GN = NN => (nN, eN) => (0, yN.jsx)(IN, {
+        name: nN,
+        place: (0, gN.e)(jN, nN),
+        openedIn: NN,
+        isYou: nN === hN,
+        manage: uN,
+        hiddenNames: rN,
+        zIndex: eN
+      }, nN);
+      return (0, yN.jsxs)("div", {
+        ref: dN,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [Yt.here.length > 0 && (0, dt.jsxs)("div", {
+        children: [JN.here.length > 0 && (0, yN.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, dt.jsxs)("div", {
+          children: [(0, yN.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, dt.jsx)(Kt.b, {
-              label: et("lobbyManage:here"),
-              meta: ft.here.length
-            }), Mt >= Qt.u && !Bt && (0, dt.jsxs)(It.N, {
+            children: [(0, yN.jsx)(TN.d, {
+              label: FN("lobbyManage:here"),
+              meta: jN.here.length
+            }), ZN >= gN.p && !iN && (0, yN.jsxs)(YN.W, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: bt.isPending("kickAll"),
+              disabled: uN.isPending("kickAll"),
               onClick: () => {
-                Dt(!0)
+                wN(!0)
               },
-              children: [(0, dt.jsx)(rt.e, {
+              children: [(0, yN.jsx)(BN.d, {
                 name: "person-falling-burst"
-              }), " ", et("lobbyManage:kickAll")]
+              }), " ", FN("lobbyManage:kickAll")]
             })]
-          }), Bt && Mt >= Qt.u && (0, dt.jsxs)("div", {
+          }), iN && ZN >= gN.p && (0, yN.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, dt.jsx)("span", {
+            children: [(0, yN.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: et("lobbyManage:kickAllConfirm", {
-                count: Mt
+              children: FN("lobbyManage:kickAllConfirm", {
+                count: ZN
               })
-            }), (0, dt.jsxs)("div", {
+            }), (0, yN.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, dt.jsx)(It.J, {
+              children: [(0, yN.jsx)(YN.T, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  Dt(!1), bt.send({
+                  wN(!1), uN.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: et("lobbyManage:kickAll")
-              }), (0, dt.jsx)(It.h, {
+                children: FN("lobbyManage:kickAll")
+              }), (0, yN.jsx)(YN.h, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  Dt(!1)
+                  wN(!1)
                 },
-                children: et("general:cancel")
+                children: FN("general:cancel")
               })]
             })]
-          }), Ct && (0, dt.jsx)("div", {
+          }), bN && (0, yN.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, dt.jsx)(Wt, {
-              status: Ct
+            children: (0, yN.jsx)(CN, {
+              status: bN
             })
-          }), (0, dt.jsx)(ut, {
-            names: Yt.here,
-            cap: Yt.here.length,
+          }), (0, yN.jsx)(MN, {
+            names: JN.here,
+            cap: JN.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: jt("here")
+            renderRow: GN("here")
           })]
-        }), Yt.away.length > 0 && (0, dt.jsxs)("div", {
+        }), JN.away.length > 0 && (0, yN.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, dt.jsx)(Kt.b, {
-            label: et("lobbyManage:notHere"),
-            meta: Yt.away.length
-          }), (0, dt.jsx)(ut, {
-            names: Yt.away,
+          children: [(0, yN.jsx)(TN.d, {
+            label: FN("lobbyManage:notHere"),
+            meta: JN.away.length
+          }), (0, yN.jsx)(MN, {
+            names: JN.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: et("lobbyManage:allCount", {
-              count: Yt.away.length
+            moreLabel: FN("lobbyManage:allCount", {
+              count: JN.away.length
             }),
-            reveal: null !== (Rt = null === Ut || void 0 === Ut ? void 0 : Ut.name) && void 0 !== Rt ? Rt : null,
-            renderRow: jt("away")
+            reveal: null !== (ON = null === KN || void 0 === KN ? void 0 : KN.name) && void 0 !== ON ? ON : null,
+            renderRow: GN("away")
           })]
-        }), Yt.banned.length > 0 && (0, dt.jsxs)("div", {
+        }), JN.banned.length > 0 && (0, yN.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, dt.jsx)(Kt.b, {
-            label: et("lobbyManage:banned"),
-            meta: Yt.banned.length
-          }), (0, dt.jsx)(ut, {
-            names: Yt.banned,
+          children: [(0, yN.jsx)(TN.d, {
+            label: FN("lobbyManage:banned"),
+            meta: JN.banned.length
+          }), (0, yN.jsx)(MN, {
+            names: JN.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: et("lobbyManage:allCount", {
-              count: Yt.banned.length
+            moreLabel: FN("lobbyManage:allCount", {
+              count: JN.banned.length
             }),
-            reveal: null !== (At = null === Ut || void 0 === Ut ? void 0 : Ut.name) && void 0 !== At ? At : null,
-            renderRow: jt("banned")
+            reveal: null !== (VN = null === KN || void 0 === KN ? void 0 : KN.name) && void 0 !== VN ? VN : null,
+            renderRow: GN("banned")
           })]
         })]
       })
     }
-    var Zt = ht(6550),
-      yt = ht(1994),
-      Nt = ht(40865),
-      wt = ht(40881),
-      xt = ht(40872),
-      Ht = ht(40870),
-      Vt = ht(2734),
-      ct = ht(40892),
-      zt = ht(40896);
+    var kN = eN(6586),
+      UN = eN(2015),
+      QN = eN(40887),
+      lN = eN(40910),
+      xN = eN(40903),
+      aN = eN(40895),
+      PN = eN(2826),
+      EN = eN(40927),
+      mN = eN(40929);
 
-    function Et(tt) {
-      const pt = new Set;
-      for (const ht of tt) pt.add(ht.toLowerCase());
-      return pt
+    function WN(NN) {
+      const nN = new Set;
+      for (const eN of NN) nN.add(eN.toLowerCase());
+      return nN
     }
 
-    function St(tt) {
-      var pt, ht;
+    function zN(NN) {
+      var nN, eN;
       let {
-        state: Rt,
-        lobbyName: At,
-        listed: bt,
-        isListed: Ut,
-        ZY: Gt,
-        rC: et,
-        statusOf: kt
-      } = tt;
+        state: ON,
+        lobbyName: VN,
+        listed: uN,
+        isListed: KN,
+        pY: HN,
+        sG: FN,
+        statusOf: fN
+      } = NN;
       const {
-        t: mt,
-        selectedLanguage: Tt
-      } = (0, Ot.A)(), rt = (0, yt.k)(), ft = (0, ot.i)("players"), it = null === ft.localId ? null : null !== (pt = null === (ht = ft.byId[ft.localId]) || void 0 === ht ? void 0 : ht.name) && void 0 !== pt ? pt : null, qt = (0, Lt.useMemo)((() => (0, Ht.f)(rt.friends, At, Rt.here.map((tt => tt.name)))), [rt.friends, At, Rt.here]), It = new Map(qt.map((tt => [tt.friend.name.toLowerCase(), tt]))), Qt = function(tt) {
+        t: rN,
+        selectedLanguage: dN
+      } = (0, LN.D)(), BN = (0, UN.i)(), jN = (0, XN.k)("players"), hN = null === jN.localId ? null : null !== (nN = null === (eN = jN.byId[jN.localId]) || void 0 === eN ? void 0 : eN.name) && void 0 !== nN ? nN : null, RN = (0, tN.useMemo)((() => (0, aN.g)(BN.friends, VN, ON.here.map((NN => NN.name)))), [BN.friends, VN, ON.here]), YN = new Map(RN.map((NN => [NN.friend.name.toLowerCase(), NN]))), gN = function(NN) {
         let {
-          refused: pt,
-          listed: ht,
-          here: Lt,
-          friends: Rt,
-          excluded: At
-        } = tt;
-        const bt = Et(At),
-          Ut = tt => tt.filter((tt => {
-            const pt = tt.toLowerCase();
-            return !bt.has(pt) && (bt.add(pt), !0)
+          refused: nN,
+          listed: eN,
+          here: tN,
+          friends: ON,
+          excluded: VN
+        } = NN;
+        const uN = WN(VN),
+          KN = NN => NN.filter((NN => {
+            const nN = NN.toLowerCase();
+            return !uN.has(nN) && (uN.add(nN), !0)
           }));
         return {
           added: [],
-          refused: Ut(pt),
-          listed: Ut(ht),
-          suggested: Ut([...Lt, ...Rt])
+          refused: KN(nN),
+          listed: KN(eN),
+          suggested: KN([...tN, ...ON])
         }
       }({
-        refused: Rt.refused.map((tt => tt.name)),
-        listed: bt,
-        here: Rt.here.map((tt => tt.name)),
-        friends: qt.flatMap((tt => "here" === tt.place ? [] : [tt.friend.name])),
-        excluded: [...null === it ? [] : [it], ...[...Rt.here, ...Rt.away].flatMap((tt => "none" === tt.role || (0, Ht.j)(bt, tt.name) ? [] : [tt.name]))]
-      }), [Yt] = (0, Lt.useState)(Qt), [Mt, Ct] = (0, Lt.useState)([]), jt = function(tt, pt, ht) {
-        const Lt = Et(ht),
-          Rt = Et([...ht, ...tt.refused, ...tt.listed, ...tt.suggested]),
-          At = ht => [...tt[ht].filter((tt => !Lt.has(tt.toLowerCase()))), ...pt[ht].filter((tt => {
-            const pt = tt.toLowerCase();
-            return !Rt.has(pt) && (Rt.add(pt), !0)
+        refused: ON.refused.map((NN => NN.name)),
+        listed: uN,
+        here: ON.here.map((NN => NN.name)),
+        friends: RN.flatMap((NN => "here" === NN.place ? [] : [NN.friend.name])),
+        excluded: [...null === hN ? [] : [hN], ...[...ON.here, ...ON.away].flatMap((NN => "none" === NN.role || (0, aN.k)(uN, NN.name) ? [] : [NN.name]))]
+      }), [JN] = (0, tN.useState)(gN), [ZN, bN] = (0, tN.useState)([]), GN = function(NN, nN, eN) {
+        const tN = WN(eN),
+          ON = WN([...eN, ...NN.refused, ...NN.listed, ...NN.suggested]),
+          VN = eN => [...NN[eN].filter((NN => !tN.has(NN.toLowerCase()))), ...nN[eN].filter((NN => {
+            const nN = NN.toLowerCase();
+            return !ON.has(nN) && (ON.add(nN), !0)
           }))];
         return {
-          added: [...ht],
-          refused: At("refused"),
-          listed: At("listed"),
-          suggested: At("suggested")
+          added: [...eN],
+          refused: VN("refused"),
+          listed: VN("listed"),
+          suggested: VN("suggested")
         }
-      }(Yt, Qt, Mt), Xt = (tt, pt) => {
-        var ht, Lt;
-        const At = tt.toLowerCase(),
-          bt = It.get(At),
-          et = Rt.here.find((tt => tt.name.toLowerCase() === At)),
-          Ot = Rt.refused.find((tt => tt.name.toLowerCase() === At)),
-          rt = null !== (ht = null === kt || void 0 === kt ? void 0 : kt(tt)) && void 0 !== ht ? ht : null;
-        let ft = null;
-        rt ? ft = (0, dt.jsx)(Wt, {
-          status: rt
-        }) : Ot ? ft = lt(mt, Tt.code, "lobbyManage:triedToJoinAgo", Ot.at, Date.now()) : bt && et ? ft = mt("lobbyManage:friendHere") : bt ? ft = "online" === bt.place ? mt("lobbyManage:friendOnline") : mt("lobbyManage:friend") : et && (ft = mt("lobbyManage:hereStatus"));
-        let Kt = null !== (Lt = null === bt || void 0 === bt ? void 0 : bt.friend) && void 0 !== Lt ? Lt : (0, Dt.f)(tt, null);
-        return !bt && null !== et && void 0 !== et && et.id && (Kt = (0, Bt.h)(et.id, et.name).playerSocialPreview), (0, dt.jsx)(ct.d, {
-          playerSocialPreview: Kt,
-          isFriend: void 0 !== bt,
+      }(JN, gN, ZN), cN = (NN, nN) => {
+        var eN, tN;
+        const VN = NN.toLowerCase(),
+          uN = YN.get(VN),
+          FN = ON.here.find((NN => NN.name.toLowerCase() === VN)),
+          LN = ON.refused.find((NN => NN.name.toLowerCase() === VN)),
+          BN = null !== (eN = null === fN || void 0 === fN ? void 0 : fN(NN)) && void 0 !== eN ? eN : null;
+        let jN = null;
+        BN ? jN = (0, yN.jsx)(CN, {
+          status: BN
+        }) : LN ? jN = sN(rN, dN.code, "lobbyManage:triedToJoinAgo", LN.at, Date.now()) : uN && FN ? jN = rN("lobbyManage:friendHere") : uN ? jN = "online" === uN.place ? rN("lobbyManage:friendOnline") : rN("lobbyManage:friend") : FN && (jN = rN("lobbyManage:hereStatus"));
+        let TN = null !== (tN = null === uN || void 0 === uN ? void 0 : uN.friend) && void 0 !== tN ? tN : (0, wN.j)(NN, null);
+        return !uN && null !== FN && void 0 !== FN && FN.id && (TN = (0, iN.j)(FN.id, FN.name).playerSocialPreview), (0, yN.jsx)(EN.e, {
+          playerSocialPreview: TN,
+          isFriend: void 0 !== uN,
           hideFriendBadge: !0,
-          status: ft,
-          zIndex: pt,
-          Pm: {
-            on: Ut(tt),
-            onChange: pt => {
-              Gt(tt, pt)
+          status: jN,
+          zIndex: nN,
+          kr: {
+            on: KN(NN),
+            onChange: nN => {
+              HN(NN, nN)
             }
           }
-        }, At)
-      }, st = [...jt.added, ...jt.refused];
-      return (0, dt.jsxs)("div", {
+        }, VN)
+      }, oN = [...GN.added, ...GN.refused];
+      return (0, yN.jsxs)("div", {
         className: "LobbyManageBox",
-        children: [(0, dt.jsx)(Kt.b, {
-          label: mt("worldSocial:whitelist"),
-          meta: bt.length
-        }), (0, dt.jsx)(zt.b, {
-          label: mt("lobbyManage:add"),
+        children: [(0, yN.jsx)(TN.d, {
+          label: rN("worldSocial:whitelist"),
+          meta: uN.length
+        }), (0, yN.jsx)(mN.c, {
+          label: rN("lobbyManage:add"),
           icon: "user-check",
-          placeholder: mt("socialBar:enterPlayerName"),
-          onSubmit: async tt => {
-            const pt = await et(tt);
-            return pt.ok && Ct((pt => [tt, ...pt])), pt
+          placeholder: rN("socialBar:enterPlayerName"),
+          onSubmit: async NN => {
+            const nN = await FN(NN);
+            return nN.ok && bN((nN => [NN, ...nN])), nN
           }
-        }), st.length > 0 && (0, dt.jsx)("div", {
+        }), oN.length > 0 && (0, yN.jsx)("div", {
           className: "PlayerRows",
-          children: st.map(((tt, pt) => Xt(tt, st.length - pt)))
-        }), (0, dt.jsx)(ut, {
-          names: jt.listed,
+          children: oN.map(((NN, nN) => cN(NN, oN.length - nN)))
+        }), (0, yN.jsx)(MN, {
+          names: GN.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: mt("lobbyManage:allOnWhitelist", {
-            count: jt.listed.length
+          moreLabel: rN("lobbyManage:allOnWhitelist", {
+            count: GN.listed.length
           }),
-          renderRow: Xt
-        }), (0, dt.jsx)(ut, {
-          names: jt.suggested,
+          renderRow: cN
+        }), (0, yN.jsx)(MN, {
+          names: GN.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: mt("lobbyManage:allCount", {
-            count: jt.suggested.length
+          moreLabel: rN("lobbyManage:allCount", {
+            count: GN.suggested.length
           }),
-          renderRow: Xt
+          renderRow: cN
         })]
       })
     }
 
-    function Jt(tt) {
+    function qN(NN) {
       let {
-        manage: pt,
-        listing: ht
-      } = tt;
+        manage: nN,
+        listing: eN
+      } = NN;
       const {
-        t: Lt
-      } = (0, Ot.A)(), At = (tt, ht) => ((0, Rt.reportAnalyticsClick)({
+        t: tN
+      } = (0, LN.D)(), VN = (NN, eN) => ((0, ON.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: tt
-      }), pt.send({
+        value: NN
+      }), nN.send({
         type: "setListing",
-        field: tt,
-        value: ht
-      }, `listing:${tt}`)), bt = tt => {
-        const ht = pt.statusOf(`listing:${tt}`);
-        return ht && !ht.ok && (0, dt.jsx)("div", {
+        field: NN,
+        value: eN
+      }, `listing:${NN}`)), uN = NN => {
+        const eN = nN.statusOf(`listing:${NN}`);
+        return eN && !eN.ok && (0, yN.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, dt.jsx)(Wt, {
-            status: ht
+          children: (0, yN.jsx)(CN, {
+            status: eN
           })
         })
       };
-      return (0, dt.jsxs)("div", {
+      return (0, yN.jsxs)("div", {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, dt.jsx)(Kt.b, {
-          label: Lt("lobbyManage:inWorldsList")
-        }), (0, dt.jsxs)("div", {
+        children: [(0, yN.jsx)(TN.d, {
+          label: tN("lobbyManage:inWorldsList")
+        }), (0, yN.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, dt.jsx)("div", {
+          children: [(0, yN.jsx)("div", {
             className: "SliderText",
-            children: Lt("lobbyManage:description")
-          }), (0, dt.jsx)(Pt, {
-            value: ht.description,
-            ariaLabel: Lt("lobbyManage:description"),
+            children: tN("lobbyManage:description")
+          }), (0, yN.jsx)(DN, {
+            value: eN.description,
+            ariaLabel: tN("lobbyManage:description"),
             wide: !0,
-            onSave: tt => At("description", tt)
+            onSave: NN => VN("description", NN)
           })]
-        }), bt("description"), (0, dt.jsxs)("div", {
+        }), uN("description"), (0, yN.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, dt.jsx)("div", {
+          children: [(0, yN.jsx)("div", {
             className: "SliderText",
-            children: Lt("lobbyManage:emojis")
-          }), (0, dt.jsx)(Pt, {
-            value: ht.emojis,
-            ariaLabel: Lt("lobbyManage:emojis"),
-            onSave: tt => At("emojis", tt)
+            children: tN("lobbyManage:emojis")
+          }), (0, yN.jsx)(DN, {
+            value: eN.emojis,
+            ariaLabel: tN("lobbyManage:emojis"),
+            onSave: NN => VN("emojis", NN)
           })]
-        }), bt("emojis"), (0, dt.jsxs)("div", {
+        }), uN("emojis"), (0, yN.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, dt.jsx)("div", {
+          children: [(0, yN.jsx)("div", {
             className: "SliderText",
-            children: Lt("lobbyManage:colour")
-          }), (0, dt.jsx)(tp, {
-            value: ht.colour,
-            ariaLabel: Lt("lobbyManage:colour"),
-            onSave: tt => {
-              At("colour", tt)
+            children: tN("lobbyManage:colour")
+          }), (0, yN.jsx)(AN, {
+            value: eN.colour,
+            ariaLabel: tN("lobbyManage:colour"),
+            onSave: NN => {
+              VN("colour", NN)
             }
           })]
-        }), bt("colour")]
+        }), uN("colour")]
       })
     }
 
-    function tp(tt) {
+    function AN(NN) {
       let {
-        value: pt,
-        ariaLabel: ht,
-        onSave: Rt
-      } = tt;
-      const At = (0, Lt.useRef)(null),
-        bt = (0, Lt.useRef)({
-          value: pt,
-          onSave: Rt
+        value: nN,
+        ariaLabel: eN,
+        onSave: ON
+      } = NN;
+      const VN = (0, tN.useRef)(null),
+        uN = (0, tN.useRef)({
+          value: nN,
+          onSave: ON
         });
-      bt.current = {
-        value: pt,
-        onSave: Rt
+      uN.current = {
+        value: nN,
+        onSave: ON
       };
-      const Ut = (0, Lt.useRef)(null),
-        Gt = (0, Lt.useRef)(!1),
-        et = tt => {
-          Gt.current && tt.value !== bt.current.value && tt.value !== Ut.current && (Ut.current = tt.value, bt.current.onSave(tt.value))
+      const KN = (0, tN.useRef)(null),
+        HN = (0, tN.useRef)(!1),
+        FN = NN => {
+          HN.current && NN.value !== uN.current.value && NN.value !== KN.current && (KN.current = NN.value, uN.current.onSave(NN.value))
         };
-      return (0, Lt.useEffect)((() => {
-        At.current && document.activeElement !== At.current && (At.current.value = pt)
-      }), [pt]), (0, Lt.useEffect)((() => {
-        const tt = At.current,
-          pt = () => {
-            et(tt)
+      return (0, tN.useEffect)((() => {
+        VN.current && document.activeElement !== VN.current && (VN.current.value = nN)
+      }), [nN]), (0, tN.useEffect)((() => {
+        const NN = VN.current,
+          nN = () => {
+            FN(NN)
           };
-        return tt.addEventListener("change", pt), () => {
-          tt.removeEventListener("change", pt), et(tt)
+        return NN.addEventListener("change", nN), () => {
+          NN.removeEventListener("change", nN), FN(NN)
         }
-      }), []), (0, dt.jsx)("input", {
-        ref: At,
+      }), []), (0, yN.jsx)("input", {
+        ref: VN,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: pt,
-        "aria-label": ht,
+        defaultValue: nN,
+        "aria-label": eN,
         onInput: () => {
-          Gt.current = !0
+          HN.current = !0
         },
-        onBlur: tt => {
-          et(tt.currentTarget)
+        onBlur: NN => {
+          FN(NN.currentTarget)
         }
       })
     }
 
-    function pp(tt) {
+    function Nn(NN) {
       let {
-        manage: pt
-      } = tt;
+        manage: nN
+      } = NN;
       const {
-        lobbyName: ht,
-        shownLobbyName: Lt
-      } = (0, ot.i)("connectedGame");
-      return pt.state.you.canSetVisibility && null !== ht ? (0, dt.jsx)(Lp, {
-        manage: pt,
-        lobbyName: ht,
-        worldCode: null !== Lt && void 0 !== Lt ? Lt : ht
-      }, ht) : (0, dt.jsx)(Rp, {
-        manage: pt,
-        lobbyName: null !== ht && void 0 !== ht ? ht : ""
+        lobbyName: eN,
+        shownLobbyName: tN
+      } = (0, XN.k)("connectedGame");
+      return nN.state.you.canSetVisibility && null !== eN ? (0, yN.jsx)(en, {
+        manage: nN,
+        lobbyName: eN,
+        worldCode: null !== tN && void 0 !== tN ? tN : eN
+      }, eN) : (0, yN.jsx)(tn, {
+        manage: nN,
+        lobbyName: null !== eN && void 0 !== eN ? eN : ""
       })
     }
 
-    function hp(tt) {
-      return tt.map((tt => tt.toLowerCase())).sort().join(",")
+    function nn(NN) {
+      return NN.map((NN => NN.toLowerCase())).sort().join(",")
     }
 
-    function Lp(tt) {
-      var pt;
+    function en(NN) {
+      var nN;
       let {
-        manage: ht,
-        lobbyName: At,
-        worldCode: bt
-      } = tt;
+        manage: eN,
+        lobbyName: VN,
+        worldCode: uN
+      } = NN;
       const {
-        t: Ut
-      } = (0, Ot.A)(), {
-        settings: Gt,
-        loading: et,
-        change: kt,
-        retry: mt,
-        refresh: Tt
-      } = (0, Nt.f)(At), rt = (0, yt.k)(), {
-        state: it
-      } = ht, qt = (0, Lt.useRef)(Gt);
-      qt.current = Gt;
-      const ot = hp(null !== (pt = it.whitelist) && void 0 !== pt ? pt : []),
-        Qt = null !== it.whitelist;
-      (0, Lt.useEffect)((() => {
-        const tt = qt.current;
-        null !== tt && (tt.visibility !== it.visibility || Qt && hp(tt.whitelist) !== ot) && Tt()
-      }), [it.visibility, ot, Qt, Tt]);
-      const Yt = async (tt, pt) => {
-        let ht = null;
-        return await kt(tt, pt, {
+        t: KN
+      } = (0, LN.D)(), {
+        settings: HN,
+        loading: FN,
+        change: fN,
+        retry: rN,
+        refresh: dN
+      } = (0, QN.f)(VN), BN = (0, UN.i)(), {
+        state: hN
+      } = eN, RN = (0, tN.useRef)(HN);
+      RN.current = HN;
+      const XN = nn(null !== (nN = hN.whitelist) && void 0 !== nN ? nN : []),
+        gN = null !== hN.whitelist;
+      (0, tN.useEffect)((() => {
+        const NN = RN.current;
+        null !== NN && (NN.visibility !== hN.visibility || gN && nn(NN.whitelist) !== XN) && dN()
+      }), [hN.visibility, XN, gN, dN]);
+      const JN = async (NN, nN) => {
+        let eN = null;
+        return await fN(NN, nN, {
           quiet: !0,
-          onAnswer: tt => {
-            ht = tt
+          onAnswer: NN => {
+            eN = NN
           }
-        }), ht
-      }, Bt = (tt, pt) => {
-        null !== pt && "error" in pt && ht.showStatus(tt, {
+        }), eN
+      }, iN = (NN, nN) => {
+        null !== nN && "error" in nN && eN.showStatus(NN, {
           ok: !1,
-          text: [Ut(pt.error)]
+          text: [KN(nN.error)]
         })
-      }, Dt = async tt => {
-        if (null === Gt || tt === Gt.visibility) return;
-        (0, Rt.reportAnalyticsClick)({
+      }, wN = async NN => {
+        if (null === HN || NN === HN.visibility) return;
+        (0, ON.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: tt
+          value: NN
         });
-        const pt = "whitelist" === tt ? (0, Ht.e)((0, Ht.f)(rt.friends, At, it.here.map((tt => tt.name))), Vt.d.getRecentlyInvited(At), Gt.whitelist) : [],
-          ht = await Yt({
-            setVisibility: tt
-          }, (pt => ({
-            ...pt,
-            visibility: tt
+        const nN = "whitelist" === NN ? (0, aN.d)((0, aN.g)(BN.friends, VN, hN.here.map((NN => NN.name))), PN.f.getRecentlyInvited(VN), HN.whitelist) : [],
+          eN = await JN({
+            setVisibility: NN
+          }, (nN => ({
+            ...nN,
+            visibility: NN
           })));
-        Bt("mode", ht), null === ht || "error" in ht || await (async tt => {
-          for (const pt of (0, Ht.l)(tt, Zt.B))
-            if (!await kt({
-                whitelistAdd: pt
-              }, (tt => (0, Ht.o)(tt, pt, !0)))) return !1;
+        iN("mode", eN), null === eN || "error" in eN || await (async NN => {
+          for (const nN of (0, aN.l)(NN, kN.v))
+            if (!await fN({
+                whitelistAdd: nN
+              }, (NN => (0, aN.p)(NN, nN, !0)))) return !1;
           return !0
-        })(pt)
-      }, Mt = (0, Lt.useMemo)((() => {
-        var tt;
-        if (null === Gt) return [];
-        const pt = null !== (tt = it.whitelist) && void 0 !== tt ? tt : [];
-        return [...pt.filter((tt => (0, Ht.j)(Gt.whitelist, tt))), ...Gt.whitelist.filter((tt => !(0, Ht.j)(pt, tt)))]
-      }), [Gt, it.whitelist]), Ct = ht.statusOf("mode");
-      return (0, dt.jsxs)("div", {
+        })(nN)
+      }, ZN = (0, tN.useMemo)((() => {
+        var NN;
+        if (null === HN) return [];
+        const nN = null !== (NN = hN.whitelist) && void 0 !== NN ? NN : [];
+        return [...nN.filter((NN => (0, aN.k)(HN.whitelist, NN))), ...HN.whitelist.filter((NN => !(0, aN.k)(nN, NN)))]
+      }), [HN, hN.whitelist]), bN = eN.statusOf("mode");
+      return (0, yN.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, dt.jsxs)("div", {
+        children: [(0, yN.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, dt.jsx)(Kt.b, {
-            label: Ut("worldSocial:whoCanJoin")
-          }), null === Gt && et && (0, dt.jsx)("div", {
+          children: [(0, yN.jsx)(TN.d, {
+            label: KN("worldSocial:whoCanJoin")
+          }), null === HN && FN && (0, yN.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, dt.jsx)(ft.b, {})
-          }), null === Gt && !et && (0, dt.jsx)(It.h, {
+            children: (0, yN.jsx)(jN.c, {})
+          }), null === HN && !FN && (0, yN.jsx)(YN.h, {
             className: "SmallTextLight",
-            onClick: mt,
-            children: Ut("worldSocial:loadFailed")
-          }), null !== Gt && (0, dt.jsx)(wt.e, {
-            visibility: Gt.visibility,
-            onPick: tt => {
-              Dt(tt)
+            onClick: rN,
+            children: KN("worldSocial:loadFailed")
+          }), null !== HN && (0, yN.jsx)(lN.c, {
+            visibility: HN.visibility,
+            onPick: NN => {
+              wN(NN)
             }
-          }), Ct && (0, dt.jsx)("div", {
+          }), bN && (0, yN.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, dt.jsx)(Wt, {
-              status: Ct
+            children: (0, yN.jsx)(CN, {
+              status: bN
             })
-          }), null !== Gt && "private" !== Gt.visibility && (0, dt.jsx)(xt.c, {
-            worldCode: bt,
+          }), null !== HN && "private" !== HN.visibility && (0, yN.jsx)(xN.e, {
+            worldCode: uN,
             message: null,
             discordInvite: !1
           })]
-        }), "whitelist" === (null === Gt || void 0 === Gt ? void 0 : Gt.visibility) && (0, dt.jsx)(St, {
-          state: it,
-          lobbyName: At,
-          listed: Mt,
-          isListed: tt => (0, Ht.j)(Gt.whitelist, tt),
-          ZY: (tt, pt) => {
-            (0, Rt.reportAnalyticsClick)(pt ? {
+        }), "whitelist" === (null === HN || void 0 === HN ? void 0 : HN.visibility) && (0, yN.jsx)(zN, {
+          state: hN,
+          lobbyName: VN,
+          listed: ZN,
+          isListed: NN => (0, aN.k)(HN.whitelist, NN),
+          pY: (NN, nN) => {
+            (0, ON.reportAnalyticsClick)(nN ? {
               id: "lobby_manage.whitelist_add",
-              value: "Pm"
+              value: "kr"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), Yt(pt ? {
-              whitelistAdd: [tt]
+            }), JN(nN ? {
+              whitelistAdd: [NN]
             } : {
-              whitelistRemove: tt
-            }, (ht => (0, Ht.o)(ht, [tt], pt))).then((pt => {
-              Bt(`whitelist:${tt.toLowerCase()}`, pt)
+              whitelistRemove: NN
+            }, (eN => (0, aN.p)(eN, [NN], nN))).then((nN => {
+              iN(`whitelist:${NN.toLowerCase()}`, nN)
             }))
           },
-          rC: async tt => {
-            (0, Rt.reportAnalyticsClick)({
+          sG: async NN => {
+            (0, ON.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const pt = await Yt({
-              whitelistAdd: [tt]
-            }, (pt => (0, Ht.o)(pt, [tt], !0)));
-            return null === pt ? {
+            const nN = await JN({
+              whitelistAdd: [NN]
+            }, (nN => (0, aN.p)(nN, [NN], !0)));
+            return null === nN ? {
               ok: !1,
-              error: Ut("worldSocial:changeFailed")
-            } : "error" in pt ? {
+              error: KN("worldSocial:changeFailed")
+            } : "error" in nN ? {
               ok: !1,
-              error: Ut(pt.error)
-            } : (0, Ht.j)(pt.notFound, tt) ? {
+              error: KN(nN.error)
+            } : (0, aN.k)(nN.notFound, NN) ? {
               ok: !1,
-              error: Ut("lobbyManage:noPlayerCalled", {
-                playerName: tt
+              error: KN("lobbyManage:noPlayerCalled", {
+                playerName: NN
               })
             } : {
               ok: !0
             }
           },
-          statusOf: tt => ht.statusOf(`whitelist:${tt.toLowerCase()}`)
-        }), "public" === (null === Gt || void 0 === Gt ? void 0 : Gt.visibility) && null !== it.listing && (0, dt.jsx)(Jt, {
-          manage: ht,
-          listing: it.listing
+          statusOf: NN => eN.statusOf(`whitelist:${NN.toLowerCase()}`)
+        }), "public" === (null === HN || void 0 === HN ? void 0 : HN.visibility) && null !== hN.listing && (0, yN.jsx)(qN, {
+          manage: eN,
+          listing: hN.listing
         })]
       })
     }
 
-    function Rp(tt) {
-      var pt;
+    function tn(NN) {
+      var nN;
       let {
-        manage: ht,
-        lobbyName: Lt
-      } = tt;
+        manage: eN,
+        lobbyName: tN
+      } = NN;
       const {
-        t: At
-      } = (0, Ot.A)(), {
-        state: bt
-      } = ht, Ut = kt(), Gt = null !== (pt = bt.whitelist) && void 0 !== pt ? pt : [];
-      return (0, dt.jsxs)("div", {
+        t: VN
+      } = (0, LN.D)(), {
+        state: uN
+      } = eN, KN = fN(), HN = null !== (nN = uN.whitelist) && void 0 !== nN ? nN : [];
+      return (0, yN.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, dt.jsxs)("div", {
+        children: [(0, yN.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, dt.jsx)(Kt.b, {
-            label: At("worldSocial:whoCanJoin")
-          }), (0, dt.jsx)("div", {
+          children: [(0, yN.jsx)(TN.d, {
+            label: VN("worldSocial:whoCanJoin")
+          }), (0, yN.jsx)("div", {
             className: "LobbyManageModeText",
-            children: At(`worldSocial:${bt.visibility}`)
+            children: VN(`worldSocial:${uN.visibility}`)
           })]
-        }), "whitelist" === bt.visibility && bt.you.canEditWhitelist && (0, dt.jsx)(St, {
-          state: bt,
-          lobbyName: Lt,
-          listed: Gt,
-          isListed: tt => {
-            var pt;
-            return null !== (pt = Ut.get(tt.toLowerCase())) && void 0 !== pt ? pt : (0, Ht.j)(Gt, tt)
+        }), "whitelist" === uN.visibility && uN.you.canEditWhitelist && (0, yN.jsx)(zN, {
+          state: uN,
+          lobbyName: tN,
+          listed: HN,
+          isListed: NN => {
+            var nN;
+            return null !== (nN = KN.get(NN.toLowerCase())) && void 0 !== nN ? nN : (0, aN.k)(HN, NN)
           },
-          ZY: (tt, pt) => {
-            (0, Rt.reportAnalyticsClick)(pt ? {
+          pY: (NN, nN) => {
+            (0, ON.reportAnalyticsClick)(nN ? {
               id: "lobby_manage.whitelist_add",
-              value: "Pm"
+              value: "kr"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const Lt = tt.toLowerCase();
-            Ut.hold(Lt, pt, ht.send(pt ? {
+            const tN = NN.toLowerCase();
+            KN.hold(tN, nN, eN.send(nN ? {
               type: "whitelistAdd",
-              names: [tt]
+              names: [NN]
             } : {
               type: "whitelistRemove",
-              name: tt
-            }, `whitelist:${Lt}`))
+              name: NN
+            }, `whitelist:${tN}`))
           },
-          rC: async tt => {
-            (0, Rt.reportAnalyticsClick)({
+          sG: async NN => {
+            (0, ON.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const pt = await ht.send({
+            const nN = await eN.send({
               type: "whitelistAdd",
-              names: [tt]
+              names: [NN]
             }, "whitelist-field");
-            return pt.ok ? {
+            return nN.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, dt.jsx)(Xt.c, {
-                text: pt.message
+              error: (0, yN.jsx)(cN.b, {
+                text: nN.message
               })
             }
           },
-          statusOf: tt => ht.statusOf(`whitelist:${tt.toLowerCase()}`)
-        }), "public" === bt.visibility && null !== bt.listing && (0, dt.jsx)(Jt, {
-          manage: ht,
-          listing: bt.listing
+          statusOf: NN => eN.statusOf(`whitelist:${NN.toLowerCase()}`)
+        }), "public" === uN.visibility && null !== uN.listing && (0, yN.jsx)(qN, {
+          manage: eN,
+          listing: uN.listing
         })]
       })
     }
-    var Ap = ht(7327),
-      bp = ht(1646);
-    const Up = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const Gp = (0, Lt.memo)((function(tt) {
-      var pt;
+    var On = eN(7421),
+      Vn = eN(1676);
+    const un = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const Kn = (0, tN.memo)((function(NN) {
+      var nN;
       let {
-        rule: ht,
-        value: Lt,
-        status: Rt,
-        pending: At,
-        hiddenNames: bt,
-        Wy: Ut,
-        onAction: Gt
-      } = tt;
+        rule: eN,
+        value: tN,
+        status: ON,
+        pending: VN,
+        hiddenNames: uN,
+        mD: KN,
+        onAction: HN
+      } = NN;
       const {
-        t: et
-      } = (0, Ot.A)(), kt = tt => Ut(ht, tt), mt = (tt, pt) => {
-        Gt(ht, tt, pt)
-      }, Tt = jt(et, ht.label, bt), rt = ht.info ? jt(et, ht.info, bt) : void 0, ft = ht.placeholder ? jt(et, ht.placeholder, bt) : void 0, Kt = (null !== (pt = ht.options) && void 0 !== pt ? pt : []).map((tt => ({
-        value: tt.value,
-        label: jt(et, tt.label, bt)
-      }))), it = Math.max(0, ...Kt.map((tt => function(tt) {
-        let pt = 0;
-        for (const ht of tt) pt += Up.test(ht) ? 2 : 1;
-        return pt
-      }(tt.label)))), qt = Rt && (0, dt.jsx)("div", {
+        t: FN
+      } = (0, LN.D)(), fN = NN => KN(eN, NN), rN = (NN, nN) => {
+        HN(eN, NN, nN)
+      }, dN = GN(FN, eN.label, uN), BN = eN.info ? GN(FN, eN.info, uN) : void 0, jN = eN.placeholder ? GN(FN, eN.placeholder, uN) : void 0, TN = (null !== (nN = eN.options) && void 0 !== nN ? nN : []).map((NN => ({
+        value: NN.value,
+        label: GN(FN, NN.label, uN)
+      }))), hN = Math.max(0, ...TN.map((NN => function(NN) {
+        let nN = 0;
+        for (const eN of NN) nN += un.test(eN) ? 2 : 1;
+        return nN
+      }(NN.label)))), RN = ON && (0, yN.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, dt.jsx)(Wt, {
-          status: Rt
+        children: (0, yN.jsx)(CN, {
+          status: ON
         })
-      }), ot = (0, dt.jsxs)("div", {
+      }), XN = (0, yN.jsxs)("div", {
         className: "SliderText",
-        children: [Tt, void 0 !== rt && (0, dt.jsx)(bp.c, {
+        children: [dN, void 0 !== BN && (0, yN.jsx)(Vn.c, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: rt
+          hoverInfo: BN
         })]
       });
-      return "toggle" === ht.kind ? (0, dt.jsxs)(dt.Fragment, {
-        children: [(0, dt.jsx)(Ap.c, {
-          label: Tt,
-          checked: !0 === Lt,
-          circleInfoText: rt,
-          disabled: At,
-          onClick: kt
-        }), qt]
-      }) : "choice" === ht.kind && Kt.length <= 3 ? (0, dt.jsxs)(dt.Fragment, {
-        children: [(0, dt.jsx)(Ap.g, {
-          label: Tt,
-          options: Kt,
-          value: String(Lt),
-          circleInfoText: rt,
-          onChange: kt
-        }), qt]
-      }) : (0, dt.jsxs)("div", {
+      return "toggle" === eN.kind ? (0, yN.jsxs)(yN.Fragment, {
+        children: [(0, yN.jsx)(On.e, {
+          label: dN,
+          checked: !0 === tN,
+          circleInfoText: BN,
+          disabled: VN,
+          onClick: fN
+        }), RN]
+      }) : "choice" === eN.kind && TN.length <= 3 ? (0, yN.jsxs)(yN.Fragment, {
+        children: [(0, yN.jsx)(On.h, {
+          label: dN,
+          options: TN,
+          value: String(tN),
+          circleInfoText: BN,
+          onChange: fN
+        }), RN]
+      }) : (0, yN.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [ot, "choice" === ht.kind && (0, dt.jsx)("span", {
+        children: [XN, "choice" === eN.kind && (0, yN.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": it
+            "--lobby-choice-chars": hN
           },
-          children: (0, dt.jsx)(Mt.c, {
-            options: Kt,
-            value: String(Lt),
-            disabled: At,
+          children: (0, yN.jsx)(ZN.c, {
+            options: TN,
+            value: String(tN),
+            disabled: VN,
             revealOnOpen: !0,
-            onChange: tt => {
-              kt(tt.value)
+            onChange: NN => {
+              fN(NN.value)
             }
           })
-        }), ("number" === ht.kind || "text" === ht.kind) && (0, dt.jsx)(Pt, {
-          value: null === Lt ? "" : String(Lt),
-          placeholder: ft,
-          ariaLabel: Tt,
-          onSave: tt => {
-            const pt = tt.trim(),
-              Lt = Number(pt);
-            return kt("number" === ht.kind && "" !== pt && Number.isFinite(Lt) ? Lt : pt)
+        }), ("number" === eN.kind || "text" === eN.kind) && (0, yN.jsx)(DN, {
+          value: null === tN ? "" : String(tN),
+          placeholder: jN,
+          ariaLabel: dN,
+          onSave: NN => {
+            const nN = NN.trim(),
+              tN = Number(nN);
+            return fN("number" === eN.kind && "" !== nN && Number.isFinite(tN) ? tN : nN)
           }
-        }), "action" === ht.kind && (0, dt.jsxs)("div", {
+        }), "action" === eN.kind && (0, yN.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [Kt.length > 3 && (0, dt.jsx)(Mt.c, {
-            options: Kt,
+          children: [TN.length > 3 && (0, yN.jsx)(ZN.c, {
+            options: TN,
             value: {
               value: "",
-              label: null !== ft && void 0 !== ft ? ft : Tt
+              label: null !== jN && void 0 !== jN ? jN : dN
             },
-            disabled: At,
+            disabled: VN,
             revealOnOpen: !0,
-            onChange: tt => {
-              mt(tt.value)
+            onChange: NN => {
+              rN(NN.value)
             }
-          }), Kt.length > 0 && Kt.length <= 3 && Kt.map((tt => (0, dt.jsx)(It.h, {
+          }), TN.length > 0 && TN.length <= 3 && TN.map((NN => (0, yN.jsx)(YN.h, {
             className: "SmallTextLight",
-            disabled: At,
+            disabled: VN,
             onClick: () => {
-              mt(tt.value)
+              rN(NN.value)
             },
-            children: tt.label
-          }, tt.value))), 0 === Kt.length && (0, dt.jsx)(It.h, {
+            children: NN.label
+          }, NN.value))), 0 === TN.length && (0, yN.jsx)(YN.h, {
             className: "SmallTextLight",
-            disabled: At,
+            disabled: VN,
             onClick: () => {
-              mt()
+              rN()
             },
-            children: null !== ft && void 0 !== ft ? ft : Tt
+            children: null !== jN && void 0 !== jN ? jN : dN
           })]
-        }), "names" === ht.kind && (0, dt.jsx)(ep, {
-          names: Array.isArray(Lt) ? Lt : [],
-          pending: At,
-          onAction: mt
-        }), qt]
+        }), "names" === eN.kind && (0, yN.jsx)(Hn, {
+          names: Array.isArray(tN) ? tN : [],
+          pending: VN,
+          onAction: rN
+        }), RN]
       })
     }));
 
-    function ep(tt) {
+    function Hn(NN) {
       let {
-        names: pt,
-        pending: ht,
-        onAction: Rt
-      } = tt;
+        names: nN,
+        pending: eN,
+        onAction: ON
+      } = NN;
       const {
-        t: At
-      } = (0, Ot.A)(), bt = (0, Lt.useRef)(null), [Ut, Gt] = (0, Lt.useState)(""), et = () => {
-        const tt = Ut.trim();
-        "" !== tt && (Rt(tt, "add"), bt.current && (bt.current.value = ""), Gt(""))
+        t: VN
+      } = (0, LN.D)(), uN = (0, tN.useRef)(null), [KN, HN] = (0, tN.useState)(""), FN = () => {
+        const NN = KN.trim();
+        "" !== NN && (ON(NN, "add"), uN.current && (uN.current.value = ""), HN(""))
       };
-      return (0, dt.jsxs)("div", {
+      return (0, yN.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [pt.map((tt => (0, dt.jsxs)("div", {
+        children: [nN.map((NN => (0, yN.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, dt.jsx)("span", {
+          children: [(0, yN.jsx)("span", {
             className: "LobbyManageNameText",
-            children: tt
-          }), (0, dt.jsx)(It.h, {
+            children: NN
+          }), (0, yN.jsx)(YN.h, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: At("lobbyManage:removeName", {
-              name: tt
+            ariaLabel: VN("lobbyManage:removeName", {
+              name: NN
             }),
-            disabled: ht,
+            disabled: eN,
             onClick: () => {
-              Rt(tt, "remove")
+              ON(NN, "remove")
             },
-            children: (0, dt.jsx)(rt.e, {
+            children: (0, yN.jsx)(BN.d, {
               name: "xmark"
             })
           })]
-        }, tt))), (0, dt.jsxs)("div", {
+        }, NN))), (0, yN.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, dt.jsx)(st.b, {
-            domRef: bt,
-            placeholderText: At("lobbyManage:namePlaceholder"),
-            ariaLabel: At("lobbyManage:namePlaceholder"),
+          children: [(0, yN.jsx)(oN.d, {
+            domRef: uN,
+            placeholderText: VN("lobbyManage:namePlaceholder"),
+            ariaLabel: VN("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: tt => {
-              Gt(tt)
+            onValueChange: NN => {
+              HN(NN)
             },
-            onEnter: et
-          }), (0, dt.jsx)(It.h, {
+            onEnter: FN
+          }), (0, yN.jsx)(YN.h, {
             className: "SmallTextLight",
-            disabled: ht || "" === Ut.trim(),
-            onClick: et,
-            children: At("lobbyManage:addHere")
+            disabled: eN || "" === KN.trim(),
+            onClick: FN,
+            children: VN("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const kp = [{
+    const Fn = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1155,125 +1155,125 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function mp(tt, pt) {
-      return kp.map((ht => {
+    function fn(NN, nN) {
+      return Fn.map((eN => {
         let {
-          group: Lt,
-          title: Rt
-        } = ht;
-        const At = tt.filter((tt => tt.group === Lt && void 0 === tt.parent)).map((ht => {
-          const Lt = !0 === pt(ht) ? tt.filter((tt => tt.parent === ht.key)) : [];
+          group: tN,
+          title: ON
+        } = eN;
+        const VN = NN.filter((NN => NN.group === tN && void 0 === NN.parent)).map((eN => {
+          const tN = !0 === nN(eN) ? NN.filter((NN => NN.parent === eN.key)) : [];
           return {
-            rule: ht,
-            children: Lt
+            rule: eN,
+            children: tN
           }
         }));
         return {
-          group: Lt,
-          title: Rt,
-          items: At
+          group: tN,
+          title: ON,
+          items: VN
         }
       }))
     }
 
-    function Tp(tt) {
-      return tt.flatMap((tt => {
+    function rn(NN) {
+      return NN.flatMap((NN => {
         let {
-          items: pt
-        } = tt;
-        return pt.flatMap((tt => {
+          items: nN
+        } = NN;
+        return nN.flatMap((NN => {
           let {
-            rule: pt,
-            children: ht
-          } = tt;
-          return [pt, ...ht]
+            rule: nN,
+            children: eN
+          } = NN;
+          return [nN, ...eN]
         }))
       }))
     }
 
-    function Op(tt) {
+    function dn(NN) {
       let {
-        manage: pt,
-        rowsShown: ht
-      } = tt;
+        manage: nN,
+        rowsShown: eN
+      } = NN;
       const {
-        t: At
-      } = (0, Ot.A)(), bt = (0, ot.i)("hiddenPlayerNames"), {
-        rules: Ut
-      } = pt.state, Gt = kt(), et = tt => {
-        const pt = Gt.get(tt.key);
-        return void 0 === pt ? tt.value : pt
-      }, mt = mp(Ut, et), [Tt] = (0, Lt.useState)((() => Tp(mt).map((tt => tt.key)))), rt = ht === 1 / 0 ? null : new Set(Tt.slice(0, ht)), ft = tt => null === rt || rt.has(tt.key), {
-        hold: it
-      } = Gt, qt = (0, Lt.useCallback)(((tt, ht) => {
-        (0, Rt.reportAnalyticsClick)({
+        t: VN
+      } = (0, LN.D)(), uN = (0, XN.k)("hiddenPlayerNames"), {
+        rules: KN
+      } = nN.state, HN = fN(), FN = NN => {
+        const nN = HN.get(NN.key);
+        return void 0 === nN ? NN.value : nN
+      }, rN = fn(KN, FN), [dN] = (0, tN.useState)((() => rn(rN).map((NN => NN.key)))), BN = eN === 1 / 0 ? null : new Set(dN.slice(0, eN)), jN = NN => null === BN || BN.has(NN.key), {
+        hold: hN
+      } = HN, RN = (0, tN.useCallback)(((NN, eN) => {
+        (0, ON.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: tt.key
+          value: NN.key
         });
-        const Lt = pt.send({
+        const tN = nN.send({
           type: "setRule",
-          key: tt.key,
-          value: ht
-        }, `rule:${tt.key}`);
-        return it(tt.key, ht, Lt), Lt
-      }), [pt, it]), It = (0, Lt.useCallback)(((tt, ht, Lt) => {
-        (0, Rt.reportAnalyticsClick)({
+          key: NN.key,
+          value: eN
+        }, `rule:${NN.key}`);
+        return hN(NN.key, eN, tN), tN
+      }), [nN, hN]), YN = (0, tN.useCallback)(((NN, eN, tN) => {
+        (0, ON.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: tt.key
-        }), pt.send({
+          value: NN.key
+        }), nN.send({
           type: "ruleAction",
-          key: tt.key,
-          ...void 0 === ht ? {} : {
-            arg: ht
+          key: NN.key,
+          ...void 0 === eN ? {} : {
+            arg: eN
           },
-          ...void 0 === Lt ? {} : {
-            op: Lt
+          ...void 0 === tN ? {} : {
+            op: tN
           }
-        }, `rule:${tt.key}`, void 0 === Lt ? At("lobbyManage:setJustNow") : void 0)
-      }), [pt, At]), Qt = tt => {
-        const ht = `rule:${tt.key}`;
-        return (0, dt.jsx)(Gp, {
-          rule: tt,
-          value: et(tt),
-          status: pt.statusOf(ht),
-          pending: pt.isPending(ht),
-          hiddenNames: bt,
-          Wy: qt,
-          onAction: It
-        }, tt.key)
+        }, `rule:${NN.key}`, void 0 === tN ? VN("lobbyManage:setJustNow") : void 0)
+      }), [nN, VN]), gN = NN => {
+        const eN = `rule:${NN.key}`;
+        return (0, yN.jsx)(Kn, {
+          rule: NN,
+          value: FN(NN),
+          status: nN.statusOf(eN),
+          pending: nN.isPending(eN),
+          hiddenNames: uN,
+          mD: RN,
+          onAction: YN
+        }, NN.key)
       };
-      return (0, dt.jsx)("div", {
+      return (0, yN.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: mt.map((tt => {
+        children: rN.map((NN => {
           let {
-            group: pt,
-            title: ht,
-            items: Rt
-          } = tt;
-          const bt = Rt.filter((tt => {
+            group: nN,
+            title: eN,
+            items: ON
+          } = NN;
+          const uN = ON.filter((NN => {
             let {
-              rule: pt
-            } = tt;
-            return ft(pt)
+              rule: nN
+            } = NN;
+            return jN(nN)
           }));
-          return 0 === bt.length ? null : (0, dt.jsxs)(Lt.Fragment, {
-            children: [(0, dt.jsx)(Kt.b, {
-              label: At(ht)
-            }), bt.map((tt => {
+          return 0 === uN.length ? null : (0, yN.jsxs)(tN.Fragment, {
+            children: [(0, yN.jsx)(TN.d, {
+              label: VN(eN)
+            }), uN.map((NN => {
               let {
-                rule: pt,
-                children: ht
-              } = tt;
-              return 0 === ht.length ? Qt(pt) : (0, dt.jsxs)("div", {
+                rule: nN,
+                children: eN
+              } = NN;
+              return 0 === eN.length ? gN(nN) : (0, yN.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [Qt(pt), ht.filter(ft).map(Qt)]
-              }, pt.key)
+                children: [gN(nN), eN.filter(jN).map(gN)]
+              }, nN.key)
             }))]
-          }, pt)
+          }, nN)
         }))
       })
     }
-    const rp = {
+    const Ln = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1291,427 +1291,427 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      fp = 5,
-      Kp = (0, Lt.memo)((function(tt) {
+      Bn = 5,
+      jn = (0, tN.memo)((function(NN) {
         let {
-          page: pt,
-          manage: ht,
-          leaderboard: Rt,
-          focusRequest: At,
-          onFocused: bt,
-          ruleRowsShown: Ut
-        } = tt;
-        return "leaderboard" === pt ? (0, dt.jsx)(Lt.Suspense, {
-          fallback: (0, dt.jsx)("div", {
+          page: nN,
+          manage: eN,
+          leaderboard: ON,
+          focusRequest: VN,
+          onFocused: uN,
+          ruleRowsShown: KN
+        } = NN;
+        return "leaderboard" === nN ? (0, yN.jsx)(tN.Suspense, {
+          fallback: (0, yN.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, dt.jsx)(ft.b, {})
+            children: (0, yN.jsx)(jN.c, {})
           }),
-          children: Rt
-        }) : "joining" === pt ? (0, dt.jsx)(pp, {
-          manage: ht
-        }) : "rules" === pt ? (0, dt.jsx)(Op, {
-          manage: ht,
-          rowsShown: Ut
-        }) : (0, dt.jsx)(vt, {
-          manage: ht,
-          focusRequest: At,
-          onFocused: bt
+          children: ON
+        }) : "joining" === nN ? (0, yN.jsx)(Nn, {
+          manage: eN
+        }) : "rules" === nN ? (0, yN.jsx)(dn, {
+          manage: eN,
+          rowsShown: KN
+        }) : (0, yN.jsx)(SN, {
+          manage: eN,
+          focusRequest: VN,
+          onFocused: uN
         })
       }));
 
-    function ip(tt) {
+    function Tn(NN) {
       let {
-        page: pt
-      } = tt;
+        page: nN
+      } = NN;
       const {
-        t: ht
-      } = (0, Ot.A)(), Lt = rp[pt];
-      return (0, dt.jsxs)(dt.Fragment, {
-        children: [(0, dt.jsx)(rt.e, {
-          name: Lt.icon
-        }), " ", (0, dt.jsx)("span", {
+        t: eN
+      } = (0, LN.D)(), tN = Ln[nN];
+      return (0, yN.jsxs)(yN.Fragment, {
+        children: [(0, yN.jsx)(BN.d, {
+          name: tN.icon
+        }), " ", (0, yN.jsx)("span", {
           className: "LobbyManagePageTitle",
-          children: ht(Lt.title)
+          children: eN(tN.title)
         })]
       })
     }
 
-    function qp(tt) {
-      var pt;
+    function hn(NN) {
+      var nN;
       const {
-        t: ht
-      } = (0, Ot.A)(), {
-        pages: At,
-        landing: bt
-      } = tt, Gt = (0, Lt.useRef)(null), et = (0, Lt.useRef)(null), kt = (0, Lt.useRef)(null), mt = (0, Lt.useRef)(new Map), [rt, ft] = (0, Lt.useState)(null), ot = (0, Lt.useRef)(rt), It = (0, Lt.useRef)(0), [Qt, Yt] = (0, Lt.useState)(At[0]), Bt = null !== rt && void 0 !== rt ? rt : At.includes(Qt) ? Qt : At[0], [Dt] = (0, Lt.useState)(null !== (pt = null === bt || void 0 === bt ? void 0 : bt.page) && void 0 !== pt ? pt : null), Mt = null !== Dt && At.includes(Dt) ? [Dt, ...At.filter((tt => tt !== Dt))] : At, [Ct] = (0, Lt.useState)((() => {
-        const pt = Tp(mp(tt.manage.state.rules, (tt => tt.value)));
-        return Math.max(1, Math.ceil(pt.length / fp))
-      })), jt = Mt.flatMap((tt => "rules" === tt ? Array(Ct).fill(tt) : [tt])), lt = function(tt, pt) {
-        const [ht, Rt] = (0, Lt.useState)(tt), At = ht >= pt;
-        return At && ht !== 1 / 0 && Rt(1 / 0), (0, Lt.useLayoutEffect)((() => {
-          if (At) return;
-          let tt = !0;
-          return (0, qt.g)().then((() => {
-            tt && Rt((tt => tt + 1))
+        t: eN
+      } = (0, LN.D)(), {
+        pages: VN,
+        landing: uN
+      } = NN, HN = (0, tN.useRef)(null), FN = (0, tN.useRef)(null), fN = (0, tN.useRef)(null), rN = (0, tN.useRef)(new Map), [BN, jN] = (0, tN.useState)(null), XN = (0, tN.useRef)(BN), YN = (0, tN.useRef)(0), [gN, JN] = (0, tN.useState)(VN[0]), iN = null !== BN && void 0 !== BN ? BN : VN.includes(gN) ? gN : VN[0], [wN] = (0, tN.useState)(null !== (nN = null === uN || void 0 === uN ? void 0 : uN.page) && void 0 !== nN ? nN : null), ZN = null !== wN && VN.includes(wN) ? [wN, ...VN.filter((NN => NN !== wN))] : VN, [bN] = (0, tN.useState)((() => {
+        const nN = rn(fn(NN.manage.state.rules, (NN => NN.value)));
+        return Math.max(1, Math.ceil(nN.length / Bn))
+      })), GN = ZN.flatMap((NN => "rules" === NN ? Array(bN).fill(NN) : [NN])), sN = function(NN, nN) {
+        const [eN, ON] = (0, tN.useState)(NN), VN = eN >= nN;
+        return VN && eN !== 1 / 0 && ON(1 / 0), (0, tN.useLayoutEffect)((() => {
+          if (VN) return;
+          let NN = !0;
+          return (0, RN.d)().then((() => {
+            NN && ON((NN => NN + 1))
           })), () => {
-            tt = !1
+            NN = !1
           }
-        }), [ht, At]), At ? 1 / 0 : ht
-      }(1, jt.length), Xt = jt.slice(0, lt), st = new Set(Xt), Wt = lt < jt.length, ut = Wt ? Xt.filter((tt => "rules" === tt)).length * fp : 1 / 0, Pt = (0, Lt.useRef)(tt.focusRequest);
-      Pt.current = tt.focusRequest;
-      const gt = tt => {
-          ot.current = tt, ft(tt)
+        }), [eN, VN]), VN ? 1 / 0 : eN
+      }(1, GN.length), cN = GN.slice(0, sN), oN = new Set(cN), CN = sN < GN.length, MN = CN ? cN.filter((NN => "rules" === NN)).length * Bn : 1 / 0, DN = (0, tN.useRef)(NN.focusRequest);
+      DN.current = NN.focusRequest;
+      const pN = NN => {
+          XN.current = NN, jN(NN)
         },
-        Ft = () => {
-          var tt, pt;
-          Gt.current.style.scrollPaddingTop = `${null!==(tt=null===(pt=kt.current)||void 0===pt?void 0:pt.offsetHeight)&&void 0!==tt?tt:0}px`
+        vN = () => {
+          var NN, nN;
+          HN.current.style.scrollPaddingTop = `${null!==(NN=null===(nN=fN.current)||void 0===nN?void 0:nN.offsetHeight)&&void 0!==NN?NN:0}px`
         },
-        nt = tt => {
-          const pt = Gt.current,
-            ht = mt.current.get(tt);
-          if (void 0 === ht) return;
-          const Lt = document.activeElement,
-            Rt = Pt.current,
-            At = null === Rt ? null : ht.querySelector(`[data-lobby-manage-row="${CSS.escape(Rt.name)}"]`);
-          Ft(), Lt instanceof HTMLElement && null !== At && void 0 !== At && At.contains(Lt) ? Lt.scrollIntoView({
+        IN = NN => {
+          const nN = HN.current,
+            eN = rN.current.get(NN);
+          if (void 0 === eN) return;
+          const tN = document.activeElement,
+            ON = DN.current,
+            VN = null === ON ? null : eN.querySelector(`[data-lobby-manage-row="${CSS.escape(ON.name)}"]`);
+          vN(), tN instanceof HTMLElement && null !== VN && void 0 !== VN && VN.contains(tN) ? tN.scrollIntoView({
             block: "center"
-          }) : null === ht.previousElementSibling ? pt.scrollTop = 0 : ht.scrollIntoView({
+          }) : null === eN.previousElementSibling ? nN.scrollTop = 0 : eN.scrollIntoView({
             block: "start"
-          }), It.current = pt.scrollTop
+          }), YN.current = nN.scrollTop
         },
-        vt = tt => {
-          (0, Rt.reportAnalyticsClick)({
+        SN = NN => {
+          (0, ON.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: tt
-          }), gt(tt), nt(tt)
+            value: NN
+          }), pN(NN), IN(NN)
         },
-        Zt = () => {
-          var tt, pt;
-          const ht = Gt.current,
-            Lt = ht.getBoundingClientRect().top + (null !== (tt = null === (pt = kt.current) || void 0 === pt ? void 0 : pt.offsetHeight) && void 0 !== tt ? tt : 0),
-            Rt = At.map((tt => {
-              var pt, ht;
-              return (null !== (pt = null === (ht = mt.current.get(tt)) || void 0 === ht ? void 0 : ht.getBoundingClientRect().top) && void 0 !== pt ? pt : 1 / 0) - Lt
+        kN = () => {
+          var NN, nN;
+          const eN = HN.current,
+            tN = eN.getBoundingClientRect().top + (null !== (NN = null === (nN = fN.current) || void 0 === nN ? void 0 : nN.offsetHeight) && void 0 !== NN ? NN : 0),
+            ON = VN.map((NN => {
+              var nN, eN;
+              return (null !== (nN = null === (eN = rN.current.get(NN)) || void 0 === eN ? void 0 : eN.getBoundingClientRect().top) && void 0 !== nN ? nN : 1 / 0) - tN
             })),
-            bt = !Wt && ht.scrollTop + ht.clientHeight >= ht.scrollHeight - 1;
-          Yt(At[(0, Ut.h)(Rt, bt)])
+            uN = !CN && eN.scrollTop + eN.clientHeight >= eN.scrollHeight - 1;
+          JN(VN[(0, KN.j)(ON, uN)])
         },
-        yt = () => {
-          null !== ot.current && (gt(null), Zt())
+        UN = () => {
+          null !== XN.current && (pN(null), kN())
         };
-      (0, Lt.useLayoutEffect)((() => {
-        null !== bt && At.includes(bt.page) && vt(bt.page)
-      }), [null === bt || void 0 === bt ? void 0 : bt.seq]), (0, Lt.useLayoutEffect)((() => {
-        null === ot.current || At.includes(ot.current) || yt()
+      (0, tN.useLayoutEffect)((() => {
+        null !== uN && VN.includes(uN.page) && SN(uN.page)
+      }), [null === uN || void 0 === uN ? void 0 : uN.seq]), (0, tN.useLayoutEffect)((() => {
+        null === XN.current || VN.includes(XN.current) || UN()
       }));
       const {
-        onFocused: Nt
-      } = tt, wt = (0, Lt.useCallback)((tt => {
-        null !== ot.current && nt(ot.current), Nt(tt)
-      }), [Nt]);
-      (0, Lt.useLayoutEffect)((() => {
-        const tt = ot.current;
-        null !== tt && (!Wt || At.indexOf(jt[lt - 1]) < At.indexOf(tt)) && nt(tt)
-      }), [lt]), (0, Lt.useEffect)((() => {
-        const tt = new ResizeObserver((() => {
-          null !== ot.current ? nt(ot.current) : Ft()
+        onFocused: QN
+      } = NN, lN = (0, tN.useCallback)((NN => {
+        null !== XN.current && IN(XN.current), QN(NN)
+      }), [QN]);
+      (0, tN.useLayoutEffect)((() => {
+        const NN = XN.current;
+        null !== NN && (!CN || VN.indexOf(GN[sN - 1]) < VN.indexOf(NN)) && IN(NN)
+      }), [sN]), (0, tN.useEffect)((() => {
+        const NN = new ResizeObserver((() => {
+          null !== XN.current ? IN(XN.current) : vN()
         }));
-        return tt.observe(Gt.current), tt.observe(et.current), () => {
-          tt.disconnect()
+        return NN.observe(HN.current), NN.observe(FN.current), () => {
+          NN.disconnect()
         }
-      }), []), (0, Lt.useLayoutEffect)((() => {
-        const tt = kt.current,
-          pt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".SegmentedToggleOptionSelected");
-        pt && (tt.scrollLeft = Math.min(pt.offsetLeft, Math.max(tt.scrollLeft, pt.offsetLeft + pt.offsetWidth - tt.clientWidth)))
-      }), [Bt]);
-      return (0, dt.jsxs)("div", {
-        ref: Gt,
+      }), []), (0, tN.useLayoutEffect)((() => {
+        const NN = fN.current,
+          nN = null === NN || void 0 === NN ? void 0 : NN.querySelector(".SegmentedToggleOptionSelected");
+        nN && (NN.scrollLeft = Math.min(nN.offsetLeft, Math.max(NN.scrollLeft, nN.offsetLeft + nN.offsetWidth - NN.clientWidth)))
+      }), [iN]);
+      return (0, yN.jsxs)("div", {
+        ref: HN,
         className: "MenuBody LobbyManageBody",
         onScroll: () => {
-          null === ot.current ? Zt() : Math.abs(Gt.current.scrollTop - It.current) > 1 && yt()
+          null === XN.current ? kN() : Math.abs(HN.current.scrollTop - YN.current) > 1 && UN()
         },
-        onClick: tt => {
-          var pt;
-          null !== (pt = kt.current) && void 0 !== pt && pt.contains(tt.target) || yt()
+        onClick: NN => {
+          var nN;
+          null !== (nN = fN.current) && void 0 !== nN && nN.contains(NN.target) || UN()
         },
-        onFocus: tt => {
-          var pt;
-          const ht = null === ot.current ? null : mt.current.get(ot.current);
-          !ht || ht.contains(tt.target) || null !== (pt = kt.current) && void 0 !== pt && pt.contains(tt.target) || yt()
+        onFocus: NN => {
+          var nN;
+          const eN = null === XN.current ? null : rN.current.get(XN.current);
+          !eN || eN.contains(NN.target) || null !== (nN = fN.current) && void 0 !== nN && nN.contains(NN.target) || UN()
         },
-        children: [At.length > 1 && (0, dt.jsx)("div", {
-          ref: kt,
+        children: [VN.length > 1 && (0, yN.jsx)("div", {
+          ref: fN,
           className: "LobbyManageChips",
-          children: (0, dt.jsx)(it.c, {
-            options: At.map((tt => ({
-              value: tt,
-              label: (0, dt.jsx)(ip, {
-                page: tt
+          children: (0, yN.jsx)(hN.b, {
+            options: VN.map((NN => ({
+              value: NN,
+              label: (0, yN.jsx)(Tn, {
+                page: NN
               }),
-              ariaLabel: ht(rp[tt].title)
+              ariaLabel: eN(Ln[NN].title)
             }))),
-            value: Bt,
+            value: iN,
             padTabs: "2",
-            ariaLabel: ht("lobbyManageEntry:manageLobby"),
+            ariaLabel: eN("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: vt
+            onChange: SN
           })
-        }), (0, dt.jsx)("div", {
-          ref: et,
-          className: Tt()("LobbyManageInner", {
-            Staging: Wt
+        }), (0, yN.jsx)("div", {
+          ref: FN,
+          className: dN()("LobbyManageInner", {
+            Staging: CN
           }),
-          children: At.filter((tt => st.has(tt))).map((pt => {
-            const ht = pt === rt;
-            return (0, dt.jsxs)("section", {
-              ref: tt => {
-                tt ? mt.current.set(pt, tt) : mt.current.delete(pt)
+          children: VN.filter((NN => oN.has(NN))).map((nN => {
+            const eN = nN === BN;
+            return (0, yN.jsxs)("section", {
+              ref: NN => {
+                NN ? rN.current.set(nN, NN) : rN.current.delete(nN)
               },
               className: "LobbyManageSection",
-              "data-pad-initial-area": ht || void 0,
-              children: [At.length > 1 && (0, dt.jsx)("div", {
+              "data-pad-initial-area": eN || void 0,
+              children: [VN.length > 1 && (0, yN.jsx)("div", {
                 className: "LobbyManageSectionHeading",
-                "data-pad-focusable": ht || void 0,
-                "data-pad-unavailable": ht || void 0,
-                children: (0, dt.jsx)(Kt.b, {
-                  label: (0, dt.jsx)(ip, {
-                    page: pt
+                "data-pad-focusable": eN || void 0,
+                "data-pad-unavailable": eN || void 0,
+                children: (0, yN.jsx)(TN.d, {
+                  label: (0, yN.jsx)(Tn, {
+                    page: nN
                   })
                 })
-              }), (0, dt.jsx)(Kp, {
-                page: pt,
-                manage: tt.manage,
-                leaderboard: tt.leaderboard,
-                focusRequest: tt.focusRequest,
-                onFocused: wt,
-                ruleRowsShown: "rules" === pt ? ut : 1 / 0
+              }), (0, yN.jsx)(jn, {
+                page: nN,
+                manage: NN.manage,
+                leaderboard: NN.leaderboard,
+                focusRequest: NN.focusRequest,
+                onFocused: lN,
+                ruleRowsShown: "rules" === nN ? MN : 1 / 0
               })]
-            }, pt)
+            }, nN)
           }))
         })]
       })
     }
 
-    function op(tt) {
-      return void 0 === (null === tt || void 0 === tt ? void 0 : tt.page) ? null : {
-        page: tt.page,
-        seq: tt.seq
+    function Rn(NN) {
+      return void 0 === (null === NN || void 0 === NN ? void 0 : NN.page) ? null : {
+        page: NN.page,
+        seq: NN.seq
       }
     }
 
-    function Ip(tt) {
+    function Xn(NN) {
       let {
-        leaderboard: pt
-      } = tt;
-      const ht = function() {
-          const tt = (0, Gt.j)("lobbyManage"),
-            [pt, ht] = (0, Lt.useReducer)((tt => tt + 1), 0),
-            [Rt] = (0, Lt.useState)((() => new et.e(ht)));
-          return (0, Lt.useEffect)((() => {
-            const tt = Rt.nextDeadline();
-            if (null === tt) return;
-            const pt = setTimeout((() => {
-              Rt.expire(Date.now()), ht()
-            }), Math.max(0, tt - Date.now()));
+        leaderboard: nN
+      } = NN;
+      const eN = function() {
+          const NN = (0, HN.k)("lobbyManage"),
+            [nN, eN] = (0, tN.useReducer)((NN => NN + 1), 0),
+            [ON] = (0, tN.useState)((() => new FN.d(eN)));
+          return (0, tN.useEffect)((() => {
+            const NN = ON.nextDeadline();
+            if (null === NN) return;
+            const nN = setTimeout((() => {
+              ON.expire(Date.now()), eN()
+            }), Math.max(0, NN - Date.now()));
             return () => {
-              clearTimeout(pt)
+              clearTimeout(nN)
             }
-          })), (0, Lt.useMemo)((() => null === tt ? null : {
-            state: tt,
-            send: (tt, pt, Lt) => {
-              const At = Rt.send(tt, pt, null !== Lt && void 0 !== Lt ? Lt : null);
-              return ht(), At
+          })), (0, tN.useMemo)((() => null === NN ? null : {
+            state: NN,
+            send: (NN, nN, tN) => {
+              const VN = ON.send(NN, nN, null !== tN && void 0 !== tN ? tN : null);
+              return eN(), VN
             },
-            statusOf: tt => Rt.statusOf(tt, Date.now()),
-            showStatus: (tt, pt) => {
-              Rt.show(tt, pt)
+            statusOf: NN => ON.statusOf(NN, Date.now()),
+            showStatus: (NN, nN) => {
+              ON.show(NN, nN)
             },
-            isPending: tt => Rt.isPending(tt)
-          }), [tt, pt, Rt])
+            isPending: NN => ON.isPending(NN)
+          }), [NN, nN, ON])
         }(),
-        kt = (0, Ut.k)((0, At.e)()),
-        mt = (0, bt.l)(),
-        [Tt, Ot] = (0, Lt.useState)((() => op(mt))),
-        [rt, ft] = (0, Lt.useState)(null);
-      return (0, Lt.useEffect)((() => {
-        null === mt && (0, Rt.reportAnalyticsClick)({
+        fN = (0, KN.m)((0, VN.e)()),
+        rN = (0, uN.i)(),
+        [dN, LN] = (0, tN.useState)((() => Rn(rN))),
+        [BN, jN] = (0, tN.useState)(null);
+      return (0, tN.useEffect)((() => {
+        null === rN && (0, ON.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, Lt.useEffect)((() => {
-        null !== mt && (Ot((tt => (null === tt || void 0 === tt ? void 0 : tt.seq) === mt.seq ? tt : op(mt))), void 0 !== mt.focusName && "players" === mt.page ? ft({
-          name: mt.focusName,
-          seq: mt.seq
-        }) : (0, bt.j)(mt.seq))
-      }), [null === mt || void 0 === mt ? void 0 : mt.seq]), null === ht ? null : (0, dt.jsx)("div", {
+      }), []), (0, tN.useEffect)((() => {
+        null !== rN && (LN((NN => (null === NN || void 0 === NN ? void 0 : NN.seq) === rN.seq ? NN : Rn(rN))), void 0 !== rN.focusName && "players" === rN.page ? jN({
+          name: rN.focusName,
+          seq: rN.seq
+        }) : (0, uN.h)(rN.seq))
+      }), [null === rN || void 0 === rN ? void 0 : rN.seq]), null === eN ? null : (0, yN.jsx)("div", {
         className: "LobbyManage Menu",
-        children: (0, dt.jsx)(qp, {
-          pages: (0, Ut.d)(ht.state, kt),
-          manage: ht,
-          leaderboard: pt,
-          focusRequest: rt,
-          onFocused: bt.j,
-          landing: Tt
+        children: (0, yN.jsx)(hn, {
+          pages: (0, KN.f)(eN.state, fN),
+          manage: eN,
+          leaderboard: nN,
+          focusRequest: BN,
+          onFocused: uN.h,
+          landing: dN
         })
       })
     }
   },
-  40610: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => kt,
-      h: () => Gt
+  40639: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN,
+      h: () => HN
     });
-    var Lt = ht(1797),
-      Rt = ht(2419),
-      At = ht(2391);
-    const bt = 1e4;
-    let Ut = 0;
+    var tN = eN(1842),
+      ON = eN(2468),
+      VN = eN(2428);
+    const uN = 1e4;
+    let KN = 0;
 
-    function Gt(tt) {
-      const pt = ++Ut;
-      return new Promise((ht => {
-        const Ut = pt => {
-            Gt(), clearTimeout(et), !1 === (null === pt || void 0 === pt ? void 0 : pt.ok) && (0, Lt.reportAnalyticsClick)({
+    function HN(NN) {
+      const nN = ++KN;
+      return new Promise((eN => {
+        const KN = nN => {
+            HN(), clearTimeout(FN), !1 === (null === nN || void 0 === nN ? void 0 : nN.ok) && (0, tN.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: tt.type
-            }), ht(pt)
+              value: NN.type
+            }), eN(nN)
           },
-          Gt = Rt.d.subscribe("lobbyManage", (tt => {
-            const ht = function(tt, pt) {
-              var ht;
-              return null !== (ht = null === tt || void 0 === tt ? void 0 : tt.results.find((tt => tt.requestId === pt))) && void 0 !== ht ? ht : null
-            }(tt, pt);
-            null !== ht && Ut(ht)
+          HN = ON.e.subscribe("lobbyManage", (NN => {
+            const eN = function(NN, nN) {
+              var eN;
+              return null !== (eN = null === NN || void 0 === NN ? void 0 : NN.results.find((NN => NN.requestId === nN))) && void 0 !== eN ? eN : null
+            }(NN, nN);
+            null !== eN && KN(eN)
           })),
-          et = setTimeout((() => {
-            Ut(null)
-          }), bt);
-        At.gameBridge.send("lobbyManage", {
-          ...tt,
-          requestId: pt
+          FN = setTimeout((() => {
+            KN(null)
+          }), uN);
+        VN.gameBridge.send("lobbyManage", {
+          ...NN,
+          requestId: nN
         })
       }))
     }
-    const et = [{
+    const FN = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class kt {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gt;
-        this.onChange = tt, this.sendAction = pt, this.pending = new Map, this.statuses = new Map
+    class fN {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HN;
+        this.onChange = NN, this.sendAction = nN, this.pending = new Map, this.statuses = new Map
       }
-      send(tt, pt, ht) {
-        var Lt;
-        return this.statuses.delete(pt), this.pending.set(pt, (null !== (Lt = this.pending.get(pt)) && void 0 !== Lt ? Lt : 0) + 1), this.sendAction(tt).then((tt => {
-          var Lt;
-          const Rt = null !== tt && void 0 !== tt ? tt : {
+      send(NN, nN, eN) {
+        var tN;
+        return this.statuses.delete(nN), this.pending.set(nN, (null !== (tN = this.pending.get(nN)) && void 0 !== tN ? tN : 0) + 1), this.sendAction(NN).then((NN => {
+          var tN;
+          const ON = null !== NN && void 0 !== NN ? NN : {
               requestId: -1,
               ok: !1,
-              message: et
+              message: FN
             },
-            At = (null !== (Lt = this.pending.get(pt)) && void 0 !== Lt ? Lt : 1) - 1;
-          At > 0 ? this.pending.set(pt, At) : this.pending.delete(pt);
-          const bt = !Rt.ok || Rt.message.length > 0 ? Rt.message : null === ht ? null : [ht];
-          return null !== bt && this.statuses.set(pt, {
-            ok: Rt.ok,
-            text: bt,
+            VN = (null !== (tN = this.pending.get(nN)) && void 0 !== tN ? tN : 1) - 1;
+          VN > 0 ? this.pending.set(nN, VN) : this.pending.delete(nN);
+          const uN = !ON.ok || ON.message.length > 0 ? ON.message : null === eN ? null : [eN];
+          return null !== uN && this.statuses.set(nN, {
+            ok: ON.ok,
+            text: uN,
             until: Date.now() + 4e3
-          }), this.onChange(), Rt
+          }), this.onChange(), ON
         }))
       }
-      show(tt, pt) {
-        this.statuses.set(tt, {
-          ...pt,
+      show(NN, nN) {
+        this.statuses.set(NN, {
+          ...nN,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(tt) {
-        for (const [pt, ht] of this.statuses) ht.until <= tt && this.statuses.delete(pt)
+      expire(NN) {
+        for (const [nN, eN] of this.statuses) eN.until <= NN && this.statuses.delete(nN)
       }
       nextDeadline() {
-        let tt = null;
-        for (const ht of this.statuses.values()) {
-          var pt;
-          tt = Math.min(null !== (pt = tt) && void 0 !== pt ? pt : 1 / 0, ht.until)
+        let NN = null;
+        for (const eN of this.statuses.values()) {
+          var nN;
+          NN = Math.min(null !== (nN = NN) && void 0 !== nN ? nN : 1 / 0, eN.until)
         }
-        return tt
+        return NN
       }
-      statusOf(tt, pt) {
-        const ht = this.statuses.get(tt);
-        return !ht || ht.until <= pt ? null : {
-          ok: ht.ok,
-          text: ht.text
+      statusOf(NN, nN) {
+        const eN = this.statuses.get(NN);
+        return !eN || eN.until <= nN ? null : {
+          ok: eN.ok,
+          text: eN.text
         }
       }
-      isPending(tt) {
-        return this.pending.has(tt)
+      isPending(NN) {
+        return this.pending.has(NN)
       }
     }
   },
-  40616: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Ut,
-      h: () => mt,
-      l: () => kt,
-      p: () => et,
-      r: () => bt,
-      u: () => Lt,
-      x: () => At
+  40647: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      g: () => rN,
+      i: () => fN,
+      j: () => FN,
+      n: () => uN,
+      p: () => tN,
+      r: () => VN
     });
-    const Lt = 2;
+    const tN = 2;
 
-    function Rt(tt, pt, ht) {
-      const Lt = tt.filter((tt => tt.name !== pt)),
-        Rt = Lt.filter((tt => "none" === tt.role)).sort(((tt, pt) => pt.at - tt.at)),
-        At = Lt.filter((tt => "none" !== tt.role)).sort(((tt, pt) => ht.indexOf(tt.role) - ht.indexOf(pt.role) || pt.at - tt.at));
-      return [...tt.some((tt => tt.name === pt)) && null !== pt ? [pt] : [], ...[...Rt, ...At].map((tt => tt.name))]
+    function ON(NN, nN, eN) {
+      const tN = NN.filter((NN => NN.name !== nN)),
+        ON = tN.filter((NN => "none" === NN.role)).sort(((NN, nN) => nN.at - NN.at)),
+        VN = tN.filter((NN => "none" !== NN.role)).sort(((NN, nN) => eN.indexOf(NN.role) - eN.indexOf(nN.role) || nN.at - NN.at));
+      return [...NN.some((NN => NN.name === nN)) && null !== nN ? [nN] : [], ...[...ON, ...VN].map((NN => NN.name))]
     }
 
-    function At(tt, pt) {
-      const ht = tt.banned.map((tt => tt.name)),
-        Lt = new Set(ht);
+    function VN(NN, nN) {
+      const eN = NN.banned.map((NN => NN.name)),
+        tN = new Set(eN);
       return {
-        here: Rt(tt.here, pt, tt.roles.map((tt => tt.role))),
-        away: tt.away.filter((tt => !Lt.has(tt.name))).map((tt => tt.name)),
-        banned: ht
+        here: ON(NN.here, nN, NN.roles.map((NN => NN.role))),
+        away: NN.away.filter((NN => !tN.has(NN.name))).map((NN => NN.name)),
+        banned: eN
       }
     }
 
-    function bt(tt, pt, ht) {
-      const Lt = new Set([...tt.here, ...tt.away, ...tt.banned]),
-        Rt = At(pt, ht),
-        bt = pt => {
-          const ht = Rt[pt].filter((tt => !Lt.has(tt)));
-          for (const tt of ht) Lt.add(tt);
-          return [...tt[pt], ...ht]
+    function uN(NN, nN, eN) {
+      const tN = new Set([...NN.here, ...NN.away, ...NN.banned]),
+        ON = VN(nN, eN),
+        uN = nN => {
+          const eN = ON[nN].filter((NN => !tN.has(NN)));
+          for (const NN of eN) tN.add(NN);
+          return [...NN[nN], ...eN]
         };
       return {
-        here: bt("here"),
-        away: bt("away"),
-        banned: bt("banned")
+        here: uN("here"),
+        away: uN("away"),
+        banned: uN("banned")
       }
     }
 
-    function Ut(tt, pt) {
-      const ht = tt.here.find((tt => tt.name === pt));
-      if (ht) return {
+    function KN(NN, nN) {
+      const eN = NN.here.find((NN => NN.name === nN));
+      if (eN) return {
         section: "here",
-        player: ht
+        player: eN
       };
-      const Lt = tt.banned.find((tt => tt.name === pt));
-      if (Lt) return {
+      const tN = NN.banned.find((NN => NN.name === nN));
+      if (tN) return {
         section: "banned",
-        bannedAt: Lt.at
+        bannedAt: tN.at
       };
-      const Rt = tt.away.find((tt => tt.name === pt));
-      return Rt ? {
+      const ON = NN.away.find((NN => NN.name === nN));
+      return ON ? {
         section: "away",
-        player: Rt
+        player: ON
       } : {
         section: "gone"
       }
     }
-    const Gt = {
+    const HN = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1720,221 +1720,221 @@ export const modules = {
       unban: !1
     };
 
-    function et(tt) {
-      const pt = tt.can.roles.filter((pt => "none" !== pt || "none" !== tt.role));
-      return pt.some((pt => pt !== tt.role)) ? pt : []
+    function FN(NN) {
+      const nN = NN.can.roles.filter((nN => "none" !== nN || "none" !== NN.role));
+      return nN.some((nN => nN !== NN.role)) ? nN : []
     }
 
-    function kt(tt, pt) {
-      if ("banned" === tt.section) return {
-        ...Gt,
+    function fN(NN, nN) {
+      if ("banned" === NN.section) return {
+        ...HN,
         unban: !0
       };
-      if ("gone" === tt.section) return Gt;
+      if ("gone" === NN.section) return HN;
       const {
-        player: ht
-      } = tt, Lt = "here" === tt.section, Rt = et(ht), At = Lt && pt && null !== ht.gamemode && ht.can.gamemode;
+        player: eN
+      } = NN, tN = "here" === NN.section, ON = FN(eN), VN = tN && nN && null !== eN.gamemode && eN.can.gamemode;
       return {
-        gamemode: At,
-        roles: Rt,
-        fixedRole: 0 !== Rt.length || "none" === ht.role && !At ? null : ht.role,
-        kick: Lt && ht.can.kick,
-        ban: ht.can.ban,
+        gamemode: VN,
+        roles: ON,
+        fixedRole: 0 !== ON.length || "none" === eN.role && !VN ? null : eN.role,
+        kick: tN && eN.can.kick,
+        ban: eN.can.ban,
         unban: !1
       }
     }
 
-    function mt(tt, pt) {
-      return tt.here.filter((tt => tt.name !== pt && "none" === tt.role && tt.can.kick)).length
+    function rN(NN, nN) {
+      return NN.here.filter((NN => NN.name !== nN && "none" === NN.role && NN.can.kick)).length
     }
   },
-  40896: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => mt
+  40929: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => rN
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(2084),
-      Ut = ht(1762),
-      Gt = ht(1771),
-      et = ht(1679),
-      kt = ht(1504);
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(2092),
+      KN = eN(1797),
+      HN = eN(1811),
+      FN = eN(1709),
+      fN = eN(1521);
 
-    function mt(tt) {
+    function rN(NN) {
       let {
-        label: pt,
-        icon: ht,
-        placeholder: Rt,
-        onSubmit: mt
-      } = tt;
-      const Tt = (0, Lt.useRef)(null),
-        [Ot, rt] = (0, Lt.useState)(""),
-        [ft, Kt] = (0, Lt.useState)("Enter"),
-        [it, qt] = (0, Lt.useState)(null);
-      (0, Lt.useEffect)((() => {
-        if ("Success" !== ft && "Error" !== ft) return;
-        const tt = setTimeout((() => {
-          "Success" === ft && Tt.current && (Tt.current.value = "", rt("")), Kt("Enter")
-        }), "Success" === ft ? 1e3 : 4e3);
+        label: nN,
+        icon: eN,
+        placeholder: ON,
+        onSubmit: rN
+      } = NN;
+      const dN = (0, tN.useRef)(null),
+        [LN, BN] = (0, tN.useState)(""),
+        [jN, TN] = (0, tN.useState)("Enter"),
+        [hN, RN] = (0, tN.useState)(null);
+      (0, tN.useEffect)((() => {
+        if ("Success" !== jN && "Error" !== jN) return;
+        const NN = setTimeout((() => {
+          "Success" === jN && dN.current && (dN.current.value = "", BN("")), TN("Enter")
+        }), "Success" === jN ? 1e3 : 4e3);
         return () => {
-          clearTimeout(tt)
+          clearTimeout(NN)
         }
-      }), [ft]);
-      const ot = () => {
-        const tt = Ot.trim();
-        "" !== tt && "Enter" === ft && (Kt("Loading"), mt(tt).then((tt => {
-          Tt.current && ("error" in tt ? null === tt.error ? Kt("Enter") : (qt(tt.error), Kt("Error")) : Kt("Success"))
+      }), [jN]);
+      const XN = () => {
+        const NN = LN.trim();
+        "" !== NN && "Enter" === jN && (TN("Loading"), rN(NN).then((NN => {
+          dN.current && ("error" in NN ? null === NN.error ? TN("Enter") : (RN(NN.error), TN("Error")) : TN("Success"))
         })))
       };
-      return (0, kt.jsxs)("div", {
+      return (0, fN.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: tt => {
-          tt.target === Tt.current && "Escape" !== tt.key && tt.stopPropagation()
+        onKeyDown: NN => {
+          NN.target === dN.current && "Escape" !== NN.key && NN.stopPropagation()
         },
-        children: [(0, kt.jsxs)("div", {
-          className: At()("AddFriendBodyOverlay", `AddFriendBodyOverlay${ft}`),
-          children: ["Loading" === ft && (0, kt.jsx)(Gt.b, {}), "Success" === ft && (0, kt.jsx)(et.e, {
+        children: [(0, fN.jsxs)("div", {
+          className: VN()("AddFriendBodyOverlay", `AddFriendBodyOverlay${jN}`),
+          children: ["Loading" === jN && (0, fN.jsx)(HN.c, {}), "Success" === jN && (0, fN.jsx)(FN.d, {
             name: "check"
-          }), "Error" === ft && it]
-        }), (0, kt.jsxs)("div", {
+          }), "Error" === jN && hN]
+        }), (0, fN.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, kt.jsx)(bt.b, {
+          children: [(0, fN.jsx)(uN.d, {
             className: "PlayerSearchInput",
-            domRef: Tt,
+            domRef: dN,
             maxLength: 32,
-            placeholderText: Rt,
-            ariaLabel: Rt,
+            placeholderText: ON,
+            ariaLabel: ON,
             stopPropagation: !1,
-            onValueChange: tt => {
-              rt(tt)
+            onValueChange: NN => {
+              BN(NN)
             },
-            onEnter: ot
-          }), (0, kt.jsxs)(Ut.e, {
+            onEnter: XN
+          }), (0, fN.jsxs)(KN.f, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== ft || "" === Ot.trim(),
-            onClick: ot,
-            children: [(0, kt.jsx)(et.e, {
-              name: ht
-            }), " ", pt]
+            disabled: "Enter" !== jN || "" === LN.trim(),
+            onClick: XN,
+            children: [(0, fN.jsx)(FN.d, {
+              name: eN
+            }), " ", nN]
           })]
         })]
       })
     }
   },
-  40881: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => mt
+  40910: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => rN
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(1418),
-      Ut = ht(1679),
-      Gt = ht(1504);
-    const et = {
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(1441),
+      KN = eN(1709),
+      HN = eN(1521);
+    const FN = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      kt = ["unlisted", "public", "whitelist", "private"];
+      fN = ["unlisted", "public", "whitelist", "private"];
 
-    function mt(tt) {
+    function rN(NN) {
       let {
-        visibility: pt,
-        onPick: ht
-      } = tt;
+        visibility: nN,
+        onPick: eN
+      } = NN;
       const {
-        t: Rt
-      } = (0, bt.A)(), mt = (0, Lt.useRef)([]);
-      return (0, Gt.jsx)("div", {
+        t: ON
+      } = (0, uN.D)(), rN = (0, tN.useRef)([]);
+      return (0, HN.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": Rt("worldSocial:whoCanJoin"),
-        children: kt.map(((tt, Lt) => {
-          const bt = tt === pt;
-          return (0, Gt.jsxs)("button", {
-            ref: tt => {
-              mt.current[Lt] = tt
+        "aria-label": ON("worldSocial:whoCanJoin"),
+        children: fN.map(((NN, tN) => {
+          const uN = NN === nN;
+          return (0, HN.jsxs)("button", {
+            ref: NN => {
+              rN.current[tN] = NN
             },
             type: "button",
-            className: At()("WorldSocialTile", {
-              WorldSocialTileSelected: bt
+            className: VN()("WorldSocialTile", {
+              WorldSocialTileSelected: uN
             }),
-            "aria-pressed": bt,
-            tabIndex: bt ? 0 : -1,
-            onKeyDown: tt => {
-              ((tt, pt) => {
-                const ht = "ArrowRight" === tt.key || "ArrowDown" === tt.key ? 1 : "ArrowLeft" === tt.key || "ArrowUp" === tt.key ? -1 : 0;
-                var Lt;
-                0 !== ht && (tt.preventDefault(), null === (Lt = mt.current[(pt + ht + kt.length) % kt.length]) || void 0 === Lt || Lt.focus())
-              })(tt, Lt)
+            "aria-pressed": uN,
+            tabIndex: uN ? 0 : -1,
+            onKeyDown: NN => {
+              ((NN, nN) => {
+                const eN = "ArrowRight" === NN.key || "ArrowDown" === NN.key ? 1 : "ArrowLeft" === NN.key || "ArrowUp" === NN.key ? -1 : 0;
+                var tN;
+                0 !== eN && (NN.preventDefault(), null === (tN = rN.current[(nN + eN + fN.length) % fN.length]) || void 0 === tN || tN.focus())
+              })(NN, tN)
             },
             onClick: () => {
-              ht(tt)
+              eN(NN)
             },
-            children: [(0, Gt.jsx)("span", {
+            children: [(0, HN.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, Gt.jsx)(Ut.e, {
-                name: et[tt]
+              children: (0, HN.jsx)(KN.d, {
+                name: FN[NN]
               })
-            }), (0, Gt.jsxs)("span", {
+            }), (0, HN.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, Gt.jsx)("span", {
+              children: [(0, HN.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: Rt(`worldSocial:${tt}`)
-              }), (0, Gt.jsx)("span", {
+                children: ON(`worldSocial:${NN}`)
+              }), (0, HN.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: Rt(`worldSocial:${tt}Description`)
+                children: ON(`worldSocial:${NN}Description`)
               })]
             })]
-          }, tt)
+          }, NN)
         }))
       })
     }
   },
-  40892: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Ut
+  40927: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN
     });
-    var Lt = ht(1418),
-      Rt = ht(4855),
-      At = ht(6176),
-      bt = ht(1504);
+    var tN = eN(1441),
+      ON = eN(4940),
+      VN = eN(6267),
+      uN = eN(1521);
 
-    function Ut(tt) {
+    function KN(NN) {
       let {
-        Pm: pt,
-        children: ht,
-        ...Ut
-      } = tt;
+        kr: nN,
+        children: eN,
+        ...KN
+      } = NN;
       const {
-        t: Gt
-      } = (0, Lt.A)();
-      return (0, bt.jsx)("div", {
+        t: HN
+      } = (0, tN.D)();
+      return (0, uN.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          pt.onChange(!pt.on)
+          nN.onChange(!nN.on)
         },
-        children: (0, bt.jsx)(Rt.g, {
-          ...Ut,
+        children: (0, uN.jsx)(ON.c, {
+          ...KN,
           opensProfileCard: !1,
-          children: (0, bt.jsxs)("div", {
+          children: (0, uN.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: tt => {
-              tt.stopPropagation()
+            onClick: NN => {
+              NN.stopPropagation()
             },
-            children: [ht, (0, bt.jsx)("label", {
+            children: [eN, (0, uN.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, bt.jsx)(At.d, {
-                checked: pt.on,
+              children: (0, uN.jsx)(VN.e, {
+                checked: nN.on,
                 disabled: !1,
-                ariaLabel: Gt("worldSocial:letJoin", {
-                  playerName: Ut.playerSocialPreview.name
+                ariaLabel: HN("worldSocial:letJoin", {
+                  playerName: KN.playerSocialPreview.name
                 }),
-                onChange: tt => {
-                  pt.onChange(tt.target.checked)
+                onChange: NN => {
+                  nN.onChange(NN.target.checked)
                 }
               })
             })]
@@ -1943,381 +1943,381 @@ export const modules = {
       })
     }
   },
-  40872: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => ft
+  40903: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => jN
     });
-    var Lt = ht(64),
-      Rt = ht(1418),
-      At = ht(2002),
-      bt = ht(97),
-      Ut = ht(22),
-      Gt = ht(1797),
-      et = ht(4913),
-      kt = ht(6095),
-      mt = ht(37293),
-      Tt = ht(1762),
-      Ot = ht(1679),
-      rt = ht(1504);
+    var tN = eN(77),
+      ON = eN(1441),
+      VN = eN(2017),
+      uN = eN(125),
+      KN = eN(21),
+      HN = eN(1842),
+      FN = eN(4990),
+      fN = eN(6200),
+      rN = eN(37289),
+      dN = eN(1797),
+      LN = eN(1709),
+      BN = eN(1521);
 
-    function ft(tt) {
+    function jN(NN) {
       let {
-        worldCode: pt,
-        message: ht,
-        discordInvite: ft
-      } = tt;
+        worldCode: nN,
+        message: eN,
+        discordInvite: jN
+      } = NN;
       const {
-        t: Kt
-      } = (0, Rt.A)(), {
-        isTouchScreen: it
-      } = (0, Ut.l)(["isTouchScreen"]), qt = bt.featureFlags.canUseInviteLinks, ot = (0, mt.h)(qt && null === ht), [It, Qt] = (0, et.h)(), Yt = (0, Lt.useRef)(null);
-      if (null !== ht) return (0, rt.jsxs)("div", {
+        t: TN
+      } = (0, ON.D)(), {
+        isTouchScreen: hN
+      } = (0, KN.s)(["isTouchScreen"]), RN = uN.featureFlags.canUseInviteLinks, XN = (0, rN.h)(RN && null === eN), [YN, gN] = (0, FN.k)(), JN = (0, tN.useRef)(null);
+      if (null !== eN) return (0, BN.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, rt.jsx)(Ot.e, {
+        children: [(0, BN.jsx)(LN.d, {
           name: "lock"
-        }), (0, rt.jsx)("span", {
-          children: ht
+        }), (0, BN.jsx)("span", {
+          children: eN
         })]
       });
-      const Bt = qt ? ot : pt,
-        Dt = it && qt && (0, et.e)();
-      return (0, rt.jsxs)("div", {
+      const iN = RN ? XN : nN,
+        wN = hN && RN && (0, FN.e)();
+      return (0, BN.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!qt && (0, rt.jsx)("span", {
+        children: [!RN && (0, BN.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: Kt("worldSocial:worldCode")
-        }), (0, rt.jsx)("input", {
-          ref: Yt,
+          children: TN("worldSocial:worldCode")
+        }), (0, BN.jsx)("input", {
+          ref: JN,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== Bt && void 0 !== Bt ? Bt : "",
-          "aria-label": Kt(qt ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: tt => {
-            tt.currentTarget.select()
+          value: null !== iN && void 0 !== iN ? iN : "",
+          "aria-label": TN(RN ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: NN => {
+            NN.currentTarget.select()
           }
-        }), (0, rt.jsxs)(Tt.e, {
+        }), (0, BN.jsxs)(dN.f, {
           className: "WorldSocialCopy",
-          disabled: null === Bt,
+          disabled: null === iN,
           onClick: () => {
-            null !== Bt && (0, et.f)(Bt, {
-              useShareSheet: Dt,
-              onOutcome: tt => {
-                if ((0, Gt.reportAnalyticsClick)({
+            null !== iN && (0, FN.i)(iN, {
+              useShareSheet: wN,
+              onOutcome: NN => {
+                if ((0, HN.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== tt || qt ? tt : "code"
-                  }), "copied" === tt) Qt();
-                else if ("failed" === tt) {
-                  var pt;
-                  null === (pt = Yt.current) || void 0 === pt || pt.focus(), At.i.showMessage({
+                    value: "copied" !== NN || RN ? NN : "code"
+                  }), "copied" === NN) gN();
+                else if ("failed" === NN) {
+                  var nN;
+                  null === (nN = JN.current) || void 0 === nN || nN.focus(), VN.i.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, rt.jsx)(Ot.e, {
-            name: It ? "check" : Dt ? "up-from-bracket" : "copy"
-          }), " ", Kt(It ? "general:copied" : Dt ? "worldSocial:share" : "general:copy")]
-        }), ft && (0, rt.jsxs)(Tt.e, {
+          children: [(0, BN.jsx)(LN.d, {
+            name: YN ? "check" : wN ? "up-from-bracket" : "copy"
+          }), " ", TN(YN ? "general:copied" : wN ? "worldSocial:share" : "general:copy")]
+        }), jN && (0, BN.jsxs)(dN.f, {
           className: "WorldSocialCopy",
-          onClick: kt.openDiscordInvite,
-          children: [(0, rt.jsx)(Ot.e, {
+          onClick: fN.openDiscordInvite,
+          children: [(0, BN.jsx)(LN.d, {
             name: "user-plus"
-          }), " ", Kt("general:invite")]
+          }), " ", TN("general:invite")]
         })]
       })
     }
   },
-  40888: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ot,
-      e: () => Tt,
-      f: () => mt
+  40919: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => LN,
+      g: () => dN,
+      j: () => rN
     });
-    var Lt = ht(702),
-      Rt = ht(1418),
-      At = ht(1994),
-      bt = ht(4855),
-      Ut = ht(4466),
-      Gt = ht(1762),
-      et = ht(40892),
-      kt = ht(1504);
+    var tN = eN(728),
+      ON = eN(1441),
+      VN = eN(2015),
+      uN = eN(4940),
+      KN = eN(4551),
+      HN = eN(1797),
+      FN = eN(40927),
+      fN = eN(1521);
 
-    function mt(tt, pt) {
-      var ht;
+    function rN(NN, nN) {
+      var eN;
       return {
         isError: !1,
-        name: tt,
+        name: NN,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== pt && void 0 !== pt ? pt : {},
-        nameColour: null !== (ht = null === pt || void 0 === pt ? void 0 : pt.nameColour) && void 0 !== ht ? ht : Lt.e,
+        cosmetics: null !== nN && void 0 !== nN ? nN : {},
+        nameColour: null !== (eN = null === nN || void 0 === nN ? void 0 : nN.nameColour) && void 0 !== eN ? eN : tN.d,
         location: {
           status: "offline"
         }
       }
     }
 
-    function Tt(tt) {
+    function dN(NN) {
       let {
-        player: pt,
-        isFriend: ht = !1,
-        status: Lt,
-        showLocation: Gt = void 0 === Lt,
-        Pm: mt,
-        onSendFriendRequest: Tt,
-        actions: Ot,
-        zIndex: rt
-      } = tt;
+        player: nN,
+        isFriend: eN = !1,
+        status: tN,
+        showLocation: HN = void 0 === tN,
+        kr: rN,
+        onSendFriendRequest: dN,
+        actions: LN,
+        zIndex: BN
+      } = NN;
       const {
-        t: ft
-      } = (0, Rt.A)();
-      let Kt = Lt;
-      null !== mt && void 0 !== mt && mt.on && (Kt = (0, kt.jsxs)(kt.Fragment, {
-        children: [null !== Lt && void 0 !== Lt ? Lt : (0, kt.jsx)(Ut.b, {
-          socialPreview: pt
-        }), (0, kt.jsxs)("span", {
+        t: jN
+      } = (0, ON.D)();
+      let TN = tN;
+      null !== rN && void 0 !== rN && rN.on && (TN = (0, fN.jsxs)(fN.Fragment, {
+        children: [null !== tN && void 0 !== tN ? tN : (0, fN.jsx)(KN.b, {
+          socialPreview: nN
+        }), (0, fN.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", ft("worldSocial:canJoin")]
+          children: [" \xb7 ", jN("worldSocial:canJoin")]
         })]
       }));
-      const it = {
-        playerSocialPreview: pt,
-        isFriend: ht,
+      const hN = {
+        playerSocialPreview: nN,
+        isFriend: eN,
         hideFriendBadge: !0,
-        onFriendRemoved: ht ? tt => {
-          At.c.removeFriendFromState(tt)
+        onFriendRemoved: eN ? NN => {
+          VN.d.removeFriendFromState(NN)
         } : void 0,
-        status: Kt,
-        showLocation: Gt,
-        onSendFriendRequest: Tt,
-        zIndex: rt
+        status: TN,
+        showLocation: HN,
+        onSendFriendRequest: dN,
+        zIndex: BN
       };
-      return mt ? (0, kt.jsx)(et.d, {
-        ...it,
-        Pm: mt,
-        children: Ot
-      }) : (0, kt.jsx)(bt.g, {
-        ...it,
+      return rN ? (0, fN.jsx)(FN.e, {
+        ...hN,
+        kr: rN,
+        children: LN
+      }) : (0, fN.jsx)(uN.c, {
+        ...hN,
         opensProfileCard: !1,
-        children: Ot || void 0
+        children: LN || void 0
       })
     }
 
-    function Ot(tt) {
+    function LN(NN) {
       let {
-        row: pt,
-        Pm: ht,
-        canInvite: Lt,
-        invited: At,
-        onInvite: bt,
-        zIndex: Ut
-      } = tt;
+        row: nN,
+        kr: eN,
+        canInvite: tN,
+        invited: VN,
+        onInvite: uN,
+        zIndex: KN
+      } = NN;
       const {
-        t: et
-      } = (0, Rt.A)(), mt = "online" === pt.place ? Gt.e : Gt.h;
-      return (0, kt.jsx)(Tt, {
-        player: pt.friend,
+        t: FN
+      } = (0, ON.D)(), rN = "online" === nN.place ? HN.f : HN.h;
+      return (0, fN.jsx)(dN, {
+        player: nN.friend,
         isFriend: !0,
-        status: "here" === pt.place ? et("worldSocial:inThisWorld") : void 0,
+        status: "here" === nN.place ? FN("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        Pm: ht,
-        zIndex: Ut,
-        actions: Lt && (0, kt.jsx)(mt, {
+        kr: eN,
+        zIndex: KN,
+        actions: tN && (0, fN.jsx)(rN, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: At,
-          onClick: bt,
-          ariaLabel: `${et("worldSocial:invite")} ${pt.friend.name}`,
-          children: et(At ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: VN,
+          onClick: uN,
+          ariaLabel: `${FN("worldSocial:invite")} ${nN.friend.name}`,
+          children: FN(VN ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  40865: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt,
-      d: () => bt,
-      f: () => et
+  40887: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => HN,
+      e: () => uN,
+      f: () => FN
     });
-    var Lt = ht(64),
-      Rt = ht(2755),
-      At = ht(2002);
+    var tN = eN(77),
+      ON = eN(2840),
+      VN = eN(2017);
 
-    function bt(tt) {
-      const pt = {
-        lobbyName: tt,
+    function uN(NN) {
+      const nN = {
+        lobbyName: NN,
         answer: null,
-        response: Rt.c.getSocialSettings(tt)
+        response: ON.d.getSocialSettings(NN)
       };
-      return pt.response.then((tt => {
-        pt.answer = tt
-      })), pt
+      return nN.response.then((NN => {
+        nN.answer = NN
+      })), nN
     }
-    const Ut = new Map;
+    const KN = new Map;
 
-    function Gt(tt) {
-      Ut.set(tt.lobbyName, tt)
+    function HN(NN) {
+      KN.set(NN.lobbyName, NN)
     }
 
-    function et(tt) {
-      const [pt] = (0, Lt.useState)((() => function(tt) {
-        var pt;
-        const ht = null !== (pt = Ut.get(tt)) && void 0 !== pt ? pt : null;
-        return null !== ht && void 0 !== ht && ht.answer && "error" in ht.answer ? null : ht
-      }(tt))), [ht, bt] = (0, Lt.useState)((() => null !== pt && void 0 !== pt && pt.answer && "settings" in pt.answer ? pt.answer.settings : null)), [Gt, et] = (0, Lt.useState)(!0), [kt, mt] = (0, Lt.useState)(null !== ht), Tt = (0, Lt.useRef)(ht);
-      Tt.current = ht;
-      const Ot = (0, Lt.useRef)(0),
-        rt = (0, Lt.useRef)(0),
-        ft = (0, Lt.useRef)(!1),
-        Kt = (0, Lt.useRef)(!0),
-        it = (0, Lt.useCallback)((async pt => {
-          const ht = ++Ot.current,
-            Lt = await (null !== pt && void 0 !== pt ? pt : Rt.c.getSocialSettings(tt));
-          Kt.current && ht === Ot.current && (mt(!0), et(!1), "error" in Lt || bt(Lt.settings))
-        }), [tt]),
-        qt = (0, Lt.useCallback)((() => {
-          et(!0), it()
-        }), [it]),
-        ot = (0, Lt.useCallback)((() => {
-          rt.current > 0 ? ft.current = !0 : it()
-        }), [it]);
-      (0, Lt.useEffect)((() => (Kt.current = !0, Ut.delete(tt), et(!0), it(null === pt || void 0 === pt ? void 0 : pt.response), () => {
-        Kt.current = !1
-      })), [it, tt, pt]);
-      const It = tt => {
-        Ot.current++, et(!1), Tt.current = tt, bt(tt)
+    function FN(NN) {
+      const [nN] = (0, tN.useState)((() => function(NN) {
+        var nN;
+        const eN = null !== (nN = KN.get(NN)) && void 0 !== nN ? nN : null;
+        return null !== eN && void 0 !== eN && eN.answer && "error" in eN.answer ? null : eN
+      }(NN))), [eN, uN] = (0, tN.useState)((() => null !== nN && void 0 !== nN && nN.answer && "settings" in nN.answer ? nN.answer.settings : null)), [HN, FN] = (0, tN.useState)(!0), [fN, rN] = (0, tN.useState)(null !== eN), dN = (0, tN.useRef)(eN);
+      dN.current = eN;
+      const LN = (0, tN.useRef)(0),
+        BN = (0, tN.useRef)(0),
+        jN = (0, tN.useRef)(!1),
+        TN = (0, tN.useRef)(!0),
+        hN = (0, tN.useCallback)((async nN => {
+          const eN = ++LN.current,
+            tN = await (null !== nN && void 0 !== nN ? nN : ON.d.getSocialSettings(NN));
+          TN.current && eN === LN.current && (rN(!0), FN(!1), "error" in tN || uN(tN.settings))
+        }), [NN]),
+        RN = (0, tN.useCallback)((() => {
+          FN(!0), hN()
+        }), [hN]),
+        XN = (0, tN.useCallback)((() => {
+          BN.current > 0 ? jN.current = !0 : hN()
+        }), [hN]);
+      (0, tN.useEffect)((() => (TN.current = !0, KN.delete(NN), FN(!0), hN(null === nN || void 0 === nN ? void 0 : nN.response), () => {
+        TN.current = !1
+      })), [hN, NN, nN]);
+      const YN = NN => {
+        LN.current++, FN(!1), dN.current = NN, uN(NN)
       };
       return {
-        settings: ht,
-        loading: Gt,
-        answered: kt,
-        retry: qt,
-        refresh: ot,
-        change: async function(pt, ht) {
+        settings: eN,
+        loading: HN,
+        answered: fN,
+        retry: RN,
+        refresh: XN,
+        change: async function(nN, eN) {
           let {
-            quiet: Lt = !1,
-            onAnswer: bt
+            quiet: tN = !1,
+            onAnswer: uN
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const Ut = Tt.current;
-          if (null === Ut) return !1;
-          It(ht(Ut)), rt.current > 0 && (ft.current = !0), rt.current++;
-          const Gt = await Rt.c.setSocialSettings(tt, pt);
-          rt.current--;
-          const et = !("error" in Gt);
-          if (!Kt.current) return et;
-          if (null === bt || void 0 === bt || bt(Gt), Lt);
-          else if ("error" in Gt) At.i.showMessage({
-            translationKey: Gt.error
+          const KN = dN.current;
+          if (null === KN) return !1;
+          YN(eN(KN)), BN.current > 0 && (jN.current = !0), BN.current++;
+          const HN = await ON.d.setSocialSettings(NN, nN);
+          BN.current--;
+          const FN = !("error" in HN);
+          if (!TN.current) return FN;
+          if (null === uN || void 0 === uN || uN(HN), tN);
+          else if ("error" in HN) VN.i.showMessage({
+            translationKey: HN.error
           });
           else
-            for (const tt of Gt.notFound) At.i.showMessage({
+            for (const NN of HN.notFound) VN.i.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: tt
+                playerName: NN
               }
             });
-          if (rt.current > 0) return et;
-          const kt = ft.current;
-          return ft.current = !1, !kt && "settings" in Gt ? It(Gt.settings) : (kt || It(Ut), it()), et
+          if (BN.current > 0) return FN;
+          const fN = jN.current;
+          return jN.current = !1, !fN && "settings" in HN ? YN(HN.settings) : (fN || YN(KN), hN()), FN
         }
       }
     }
   },
-  40870: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      const ht = pt.toLowerCase();
-      for (const Lt of tt)
-        if (Lt.toLowerCase() === ht) return !0;
+  40895: (NN, nN, eN) => {
+    function tN(NN, nN) {
+      const eN = nN.toLowerCase();
+      for (const tN of NN)
+        if (tN.toLowerCase() === eN) return !0;
       return !1
     }
 
-    function Rt(tt, pt, ht) {
-      const Rt = [],
-        At = [],
-        bt = [];
-      for (const Ut of tt) !Ut.isError && Ut.name && ("inGame" === Ut.location.status && Ut.location.inLobbyName === pt || Lt(ht, Ut.name) ? At.push({
-        friend: Ut,
+    function ON(NN, nN, eN) {
+      const ON = [],
+        VN = [],
+        uN = [];
+      for (const KN of NN) !KN.isError && KN.name && ("inGame" === KN.location.status && KN.location.inLobbyName === nN || tN(eN, KN.name) ? VN.push({
+        friend: KN,
         place: "here"
-      }) : "offline" === Ut.location.status ? bt.push({
-        friend: Ut,
+      }) : "offline" === KN.location.status ? uN.push({
+        friend: KN,
         place: "offline"
-      }) : Rt.push({
-        friend: Ut,
+      }) : ON.push({
+        friend: KN,
         place: "online"
       }));
-      return [...Rt, ...At, ...bt]
+      return [...ON, ...VN, ...uN]
     }
 
-    function At(tt, pt, ht) {
-      const Rt = [],
-        At = tt.flatMap((tt => "here" === tt.place ? [tt.friend.name] : []));
-      for (const bt of [...At, ...pt]) Lt(Rt, bt) || Lt(ht, bt) || Rt.push(bt);
-      return Rt
+    function VN(NN, nN, eN) {
+      const ON = [],
+        VN = NN.flatMap((NN => "here" === NN.place ? [NN.friend.name] : []));
+      for (const uN of [...VN, ...nN]) tN(ON, uN) || tN(eN, uN) || ON.push(uN);
+      return ON
     }
 
-    function bt(tt, pt) {
-      return null === tt || void 0 === tt || !tt.canManage || Lt(tt.whitelist, pt) ? "none" : "whitelist" === tt.visibility ? "required" : "quiet"
+    function uN(NN, nN) {
+      return null === NN || void 0 === NN || !NN.canManage || tN(NN.whitelist, nN) ? "none" : "whitelist" === NN.visibility ? "required" : "quiet"
     }
 
-    function Ut(tt) {
-      if (null === tt) return !0;
+    function KN(NN) {
+      if (null === NN) return !0;
       const {
-        visibility: pt
-      } = tt;
-      return "public" === pt || "unlisted" === pt || "whitelist" === pt && tt.canManage
+        visibility: nN
+      } = NN;
+      return "public" === nN || "unlisted" === nN || "whitelist" === nN && NN.canManage
     }
 
-    function Gt(tt, pt, ht) {
-      if (ht) {
-        const ht = pt.filter((pt => !Lt(tt.whitelist, pt)));
+    function HN(NN, nN, eN) {
+      if (eN) {
+        const eN = nN.filter((nN => !tN(NN.whitelist, nN)));
         return {
-          ...tt,
-          whitelist: [...tt.whitelist, ...ht]
+          ...NN,
+          whitelist: [...NN.whitelist, ...eN]
         }
       }
       return {
-        ...tt,
-        whitelist: tt.whitelist.filter((tt => !Lt(pt, tt)))
+        ...NN,
+        whitelist: NN.whitelist.filter((NN => !tN(nN, NN)))
       }
     }
 
-    function et(tt, pt) {
-      const ht = [];
-      for (let Lt = 0; Lt < tt.length; Lt += pt) ht.push(tt.slice(Lt, Lt + pt));
-      return ht
+    function FN(NN, nN) {
+      const eN = [];
+      for (let tN = 0; tN < NN.length; tN += nN) eN.push(NN.slice(tN, tN + nN));
+      return eN
     }
-    ht.d(pt, {
-      c: () => Ut,
-      e: () => At,
-      f: () => Rt,
-      j: () => Lt,
-      l: () => et,
-      n: () => bt,
-      o: () => Gt
+    eN.d(nN, {
+      b: () => KN,
+      d: () => VN,
+      g: () => ON,
+      k: () => tN,
+      l: () => FN,
+      m: () => uN,
+      p: () => HN
     })
   },
-  41138: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At
+  41168: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => VN
     });
-    var Lt = ht(64),
-      Rt = ht(3941);
+    var tN = eN(77),
+      ON = eN(4004);
 
-    function At() {
-      const tt = (0, Rt.j)("lobbyLeaderboardInfo");
-      return (0, Lt.useMemo)((() => function(tt) {
-        if (null === tt) return null;
-        const pt = Object.entries(tt),
-          ht = pt.filter((tt => {
-            let [, pt] = tt;
-            return void 0 !== pt
+    function VN() {
+      const NN = (0, ON.k)("lobbyLeaderboardInfo");
+      return (0, tN.useMemo)((() => function(NN) {
+        if (null === NN) return null;
+        const nN = Object.entries(NN),
+          eN = nN.filter((NN => {
+            let [, nN] = NN;
+            return void 0 !== nN
           }));
-        if (ht.length === pt.length) return tt;
-        const Lt = Object.fromEntries(ht),
-          Rt = Object.keys(tt).filter((tt => !Object.hasOwn(Lt, tt)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Rt.join(", ")}`), Lt
-      }(tt)), [tt])
+        if (eN.length === nN.length) return NN;
+        const tN = Object.fromEntries(eN),
+          ON = Object.keys(NN).filter((NN => !Object.hasOwn(tN, NN)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${ON.join(", ")}`), tN
+      }(NN)), [NN])
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

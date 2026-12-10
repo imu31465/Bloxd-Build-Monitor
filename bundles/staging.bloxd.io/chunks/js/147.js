@@ -1,11 +1,11 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  8835: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt
+  8934: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN
     });
-    const Lt = {
+    const tN = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -167,7 +167,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: ht(2422).b,
+      _shopVersion: eN(2473).b,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -179,4 +179,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

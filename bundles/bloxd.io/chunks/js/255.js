@@ -1,181 +1,181 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  40461: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At
+  40489: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN
     });
-    var Lt = ht(64),
-      Rt = ht(5143);
+    var tN = eN(77),
+      ON = eN(5229);
 
-    function At(tt, pt, ht) {
-      const At = (0, Lt.useRef)(null),
+    function VN(NN, nN, eN) {
+      const VN = (0, tN.useRef)(null),
         {
-          width: bt,
-          height: Ut
-        } = (0, Rt.e)(tt);
-      (0, Lt.useEffect)((() => {
-        const ht = pt(tt.current);
-        return At.current = ht, () => {
-          ht.close(), At.current = null
+          width: uN,
+          height: KN
+        } = (0, ON.e)(NN);
+      (0, tN.useEffect)((() => {
+        const eN = nN(NN.current);
+        return VN.current = eN, () => {
+          eN.close(), VN.current = null
         }
-      }), [tt, pt]), (0, Lt.useEffect)((() => {
-        bt <= 0 || Ut <= 0 || At.current.resize(bt, Ut)
-      }), [bt, Ut]), (0, Lt.useEffect)((() => {
-        At.current.show(ht)
-      }), [ht])
+      }), [NN, nN]), (0, tN.useEffect)((() => {
+        uN <= 0 || KN <= 0 || VN.current.resize(uN, KN)
+      }), [uN, KN]), (0, tN.useEffect)((() => {
+        VN.current.show(eN)
+      }), [eN])
     }
   },
-  40430: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Tt,
-      h: () => mt,
-      j: () => Gt
+  40459: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => dN,
+      f: () => rN,
+      i: () => HN
     });
-    var Lt = ht(40442),
-      Rt = ht(40437);
+    var tN = eN(40475),
+      ON = eN(40467);
 
-    function At(tt, pt) {
-      let [ht, Lt, Rt] = tt;
-      return [0, .5, 1].map((tt => ({
-        timeFraction: tt,
+    function VN(NN, nN) {
+      let [eN, tN, ON] = NN;
+      return [0, .5, 1].map((NN => ({
+        timeFraction: NN,
         rotation: {
-          LL: "catmull-rom-spline",
-          point: [ht, Lt, Rt + (.5 === tt ? pt : 0)]
+          Vt: "catmull-rom-spline",
+          point: [eN, tN, ON + (.5 === NN ? nN : 0)]
         }
       })))
     }
 
-    function bt(tt, pt, ht) {
+    function uN(NN, nN, eN) {
       return {
-        Sh: 3200,
+        Nt: 3200,
         loop: !0,
-        tL: {
+        et: {
           Root: {
-            timeline: [0, .5, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .5, 1].map((NN => ({
+              timeFraction: NN,
               position: {
-                LL: "catmull-rom-spline",
-                point: [0, .5 === tt ? .18 : 0, 0]
+                Vt: "catmull-rom-spline",
+                point: [0, .5 === NN ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((tt => ({
-              timeFraction: tt,
+            timeline: [0, .25, .75, 1].map((NN => ({
+              timeFraction: NN,
               rotation: {
-                LL: "catmull-rom-spline",
-                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
+                Vt: "catmull-rom-spline",
+                point: [0, .25 === NN ? .12 : .75 === NN ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: At(tt, ht)
+            timeline: VN(NN, eN)
           },
           ArmRightMesh: {
-            timeline: At(pt, -ht)
+            timeline: VN(nN, -eN)
           }
         }
       }
     }
-    const Ut = bt([0, 0, 0], [0, 0, 0], .07),
-      Gt = (0, Rt.c)((0, Lt.e)(Ut), "mobIdle"),
-      et = bt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      kt = bt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      mt = (0, Rt.c)((0, Lt.e)(et), "gunReady"),
-      Tt = (0, Rt.c)((0, Lt.e)(kt), "gunAimed")
+    const KN = uN([0, 0, 0], [0, 0, 0], .07),
+      HN = (0, ON.d)((0, tN.d)(KN), "mobIdle"),
+      FN = uN([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      fN = uN([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      rN = (0, ON.d)((0, tN.d)(FN), "gunReady"),
+      dN = (0, ON.d)((0, tN.d)(fN), "gunAimed")
   },
-  37510: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At
+  37495: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => VN
     });
-    const Lt = {
+    const tN = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Rt = {
-        ...Lt,
+      ON = {
+        ...tN,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      At = {
-        player: Lt,
-        store: Rt,
+      VN = {
+        player: tN,
+        store: ON,
         showcase: {
-          ...Rt,
+          ...ON,
           target: [0, 1.9, 0]
         }
       }
   },
-  40437: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt,
-      d: () => At
+  40467: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      h: () => VN
     });
-    const Lt = new WeakMap;
+    const tN = new WeakMap;
 
-    function Rt(tt, pt) {
-      return Lt.set(tt, pt), tt
+    function ON(NN, nN) {
+      return tN.set(NN, nN), NN
     }
 
-    function At(tt) {
-      var pt;
-      return null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : null
+    function VN(NN) {
+      var nN;
+      return null !== (nN = tN.get(NN)) && void 0 !== nN ? nN : null
     }
   },
-  37503: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      g: () => et
+  37491: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN,
+      f: () => FN
     });
-    var Lt = ht(1901),
-      Rt = ht(37510);
+    var tN = eN(1918),
+      ON = eN(37495);
 
-    function At(tt) {
-      var pt;
+    function VN(NN) {
+      var nN;
       return {
-        ...Rt.e.store,
-        yaw: Rt.e.store.yaw + (null !== (pt = Lt.b[tt].previewYaw) && void 0 !== pt ? pt : 0)
+        ...ON.e.store,
+        yaw: ON.e.store.yaw + (null !== (nN = tN.c[NN].previewYaw) && void 0 !== nN ? nN : 0)
       }
     }
 
-    function bt(tt, pt) {
-      tt instanceof Promise ? tt.then(pt).catch((tt => {
-        console.error("Couldn't open the preview", tt)
-      })) : pt(tt)
+    function uN(NN, nN) {
+      NN instanceof Promise ? NN.then(nN).catch((NN => {
+        console.error("Couldn't open the preview", NN)
+      })) : nN(NN)
     }
-    class Ut {
-      constructor(tt) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, bt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+    class KN {
+      constructor(NN) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, uN(NN, (NN => {
+          this.closed ? NN.close() : (this.opened = NN, null !== this.size && NN.resize(this.size.width, this.size.height), null !== this.view && NN.show(this.view))
         }))
       }
-      show(tt) {
-        var pt;
-        this.view = tt, null === (pt = this.opened) || void 0 === pt || pt.show(tt)
+      show(NN) {
+        var nN;
+        this.view = NN, null === (nN = this.opened) || void 0 === nN || nN.show(NN)
       }
-      resize(tt, pt) {
-        var ht;
+      resize(NN, nN) {
+        var eN;
         this.size = {
-          width: tt,
-          height: pt
-        }, null === (ht = this.opened) || void 0 === ht || ht.resize(tt, pt)
+          width: NN,
+          height: nN
+        }, null === (eN = this.opened) || void 0 === eN || eN.resize(NN, nN)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var NN;
+        this.closed = !0, null === (NN = this.opened) || void 0 === NN || NN.close(), this.opened = null
       }
     }
-    class Gt {
-      constructor(tt) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), bt(tt, (tt => {
-          if (this.closed) tt.close();
+    class HN {
+      constructor(NN) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(NN).then((NN => NN.ready)), uN(NN, (NN => {
+          if (this.closed) NN.close();
           else {
-            this.opened = tt, null !== this.size && tt.resize(...this.size);
-            for (const [pt, ht] of this.cosmetics) tt.setCosmetic(pt, ht);
-            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.parked && tt.setParked(!0)
+            this.opened = NN, null !== this.size && NN.resize(...this.size);
+            for (const [nN, eN] of this.cosmetics) NN.setCosmetic(nN, eN);
+            null !== this.armour && NN.setArmour(this.armour), this.still && NN.setStill(!0), this.parked && NN.setParked(!0)
           }
         }))
       }
@@ -183,63 +183,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var tt, pt;
-        return null !== (tt = null === (pt = this.opened) || void 0 === pt ? void 0 : pt.isReady()) && void 0 !== tt && tt
+        var NN, nN;
+        return null !== (NN = null === (nN = this.opened) || void 0 === nN ? void 0 : nN.isReady()) && void 0 !== NN && NN
       }
-      setCosmetic(tt, pt) {
-        var ht;
-        this.cosmetics.set(tt, pt), null === (ht = this.opened) || void 0 === ht || ht.setCosmetic(tt, pt)
+      setCosmetic(NN, nN) {
+        var eN;
+        this.cosmetics.set(NN, nN), null === (eN = this.opened) || void 0 === eN || eN.setCosmetic(NN, nN)
       }
-      setNametag(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.setNametag(tt)
+      setNametag(NN) {
+        var nN;
+        null === (nN = this.opened) || void 0 === nN || nN.setNametag(NN)
       }
-      playEmote(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.playEmote(tt)
+      playEmote(NN) {
+        var nN;
+        null === (nN = this.opened) || void 0 === nN || nN.playEmote(NN)
       }
-      setArmour(tt) {
-        var pt;
-        this.armour = tt, null === (pt = this.opened) || void 0 === pt || pt.setArmour(tt)
+      setArmour(NN) {
+        var nN;
+        this.armour = NN, null === (nN = this.opened) || void 0 === nN || nN.setArmour(NN)
       }
-      setParked(tt) {
-        var pt;
-        this.parked = tt, null === (pt = this.opened) || void 0 === pt || pt.setParked(tt)
+      setParked(NN) {
+        var nN;
+        this.parked = NN, null === (nN = this.opened) || void 0 === nN || nN.setParked(NN)
       }
-      setStill(tt) {
-        var pt;
-        this.still = tt, null === (pt = this.opened) || void 0 === pt || pt.setStill(tt)
+      setStill(NN) {
+        var nN;
+        this.still = NN, null === (nN = this.opened) || void 0 === nN || nN.setStill(NN)
       }
-      setOrbit(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.setOrbit(tt)
+      setOrbit(NN) {
+        var nN;
+        null === (nN = this.opened) || void 0 === nN || nN.setOrbit(NN)
       }
       resetCamera() {
-        var tt;
-        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+        var NN;
+        null === (NN = this.opened) || void 0 === NN || NN.resetCamera()
       }
-      async untilDrawn(tt) {
-        var pt;
-        await this.ready, await (null === (pt = this.opened) || void 0 === pt ? void 0 : pt.untilDrawn(tt))
+      async untilDrawn(NN) {
+        var nN;
+        await this.ready, await (null === (nN = this.opened) || void 0 === nN ? void 0 : nN.untilDrawn(NN))
       }
       resize() {
-        for (var tt, pt = arguments.length, ht = new Array(pt), Lt = 0; Lt < pt; Lt++) ht[Lt] = arguments[Lt];
-        this.size = ht, null === (tt = this.opened) || void 0 === tt || tt.resize(...ht)
+        for (var NN, nN = arguments.length, eN = new Array(nN), tN = 0; tN < nN; tN++) eN[tN] = arguments[tN];
+        this.size = eN, null === (NN = this.opened) || void 0 === NN || NN.resize(...eN)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var NN;
+        this.closed = !0, null === (NN = this.opened) || void 0 === NN || NN.close(), this.opened = null
       }
     }
-    const et = new class {
+    const FN = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(tt) {
-        this.host = tt
+      setHost(NN) {
+        this.host = NN
       }
-      setDefaultHost(tt) {
-        this.makeDefault = tt
+      setDefaultHost(NN) {
+        this.makeDefault = NN
       }
       current() {
         if (null === this.host) {
@@ -248,14 +248,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(tt) {
-        return new Ut(this.current().openMob(tt))
+      openMob(NN) {
+        return new KN(this.current().openMob(NN))
       }
-      openPet(tt) {
-        return new Ut(this.current().openPet(tt))
+      openPet(NN) {
+        return new KN(this.current().openPet(NN))
       }
-      openMobLineup(tt) {
-        return new Ut(this.current().openMobLineup(tt))
+      openMobLineup(NN) {
+        return new KN(this.current().openMobLineup(NN))
       }
       client() {
         return this.current().client
@@ -263,108 +263,108 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(tt, pt) {
-        return new Gt(this.current().openCharacter(tt, pt))
+      openCharacter(NN, nN) {
+        return new HN(this.current().openCharacter(NN, nN))
       }
     }
   },
-  37499: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt.c,
-      g: () => bt,
-      j: () => Lt.g
+  37488: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN.d,
+      c: () => uN,
+      g: () => tN.f
     });
-    var Lt = ht(37503);
-    class Rt {
-      constructor(tt) {
-        this.load = tt, this.loaded = null, this.loading = null
+    var tN = eN(37491);
+    class ON {
+      constructor(NN) {
+        this.load = NN, this.loaded = null, this.loading = null
       }
-      run(tt) {
-        return null !== this.loaded ? tt(this.loaded) : (this.loading ??= this.load().then((tt => (this.loaded = tt, tt)), (tt => {
-          throw this.loading = null, tt
-        })), this.loading.then(tt))
+      run(NN) {
+        return null !== this.loaded ? NN(this.loaded) : (this.loading ??= this.load().then((NN => (this.loaded = NN, NN)), (NN => {
+          throw this.loading = null, NN
+        })), this.loading.then(NN))
       }
     }
-    class At {
+    class VN {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Rt((() => Promise.all([ht.e(94), ht.e(127), ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(98), ht.e(95), ht.e(99), ht.e(326), ht.e(96), ht.e(97), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(325), ht.e(354), ht.e(301), ht.e(316), ht.e(331), ht.e(334), ht.e(101), ht.e(289), ht.e(292), ht.e(125), ht.e(229), ht.e(146), ht.e(100), ht.e(191)]).then((() => ht(45871))))), this.characterScene = new Rt((() => Promise.all([ht.e(94), ht.e(127), ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(98), ht.e(95), ht.e(99), ht.e(326), ht.e(96), ht.e(97), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(180), ht.e(325), ht.e(354), ht.e(301), ht.e(316), ht.e(331), ht.e(334), ht.e(101), ht.e(251), ht.e(289), ht.e(292), ht.e(280), ht.e(125), ht.e(229), ht.e(146), ht.e(100), ht.e(317), ht.e(190)]).then((() => ht(45990)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new ON((() => Promise.all([eN.e(94), eN.e(127), eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(98), eN.e(95), eN.e(99), eN.e(326), eN.e(96), eN.e(97), eN.e(336), eN.e(330), eN.e(335), eN.e(333), eN.e(325), eN.e(354), eN.e(301), eN.e(316), eN.e(331), eN.e(334), eN.e(101), eN.e(289), eN.e(292), eN.e(125), eN.e(229), eN.e(146), eN.e(100), eN.e(191)]).then((() => eN(45799))))), this.characterScene = new ON((() => Promise.all([eN.e(94), eN.e(127), eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(98), eN.e(95), eN.e(99), eN.e(326), eN.e(96), eN.e(97), eN.e(336), eN.e(330), eN.e(335), eN.e(333), eN.e(180), eN.e(325), eN.e(354), eN.e(301), eN.e(316), eN.e(331), eN.e(334), eN.e(101), eN.e(251), eN.e(289), eN.e(292), eN.e(280), eN.e(125), eN.e(229), eN.e(146), eN.e(100), eN.e(317), eN.e(190)]).then((() => eN(45903)))))
       }
-      openMob(tt) {
-        return this.mobScene.run((pt => pt.openMobPreview(tt)))
+      openMob(NN) {
+        return this.mobScene.run((nN => nN.openMobPreview(NN)))
       }
-      openPet(tt) {
-        return this.mobScene.run((pt => pt.openPetPreview(tt)))
+      openPet(NN) {
+        return this.mobScene.run((nN => nN.openPetPreview(NN)))
       }
-      openMobLineup(tt) {
-        return this.mobScene.run((pt => pt.openMobLineupPreview(tt)))
+      openMobLineup(NN) {
+        return this.mobScene.run((nN => nN.openMobLineupPreview(NN)))
       }
-      openCharacter(tt, pt) {
-        return this.characterScene.run((ht => ht.openCharacterPreview(tt, pt)))
+      openCharacter(NN, nN) {
+        return this.characterScene.run((eN => eN.openCharacterPreview(NN, nN)))
       }
     }
 
-    function bt(tt) {
-      return Lt.g.openMobLineup(tt)
+    function uN(NN) {
+      return tN.f.openMobLineup(NN)
     }
-    Lt.g.setDefaultHost((() => new At))
+    tN.f.setDefaultHost((() => new VN))
   },
-  57930: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      FrontlineMvpLineup: () => kt
+  58006: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      FrontlineMvpLineup: () => fN
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(37499),
-      Ut = ht(40430),
-      Gt = ht(40461),
-      et = ht(1504);
-    const kt = (0, Lt.memo)((function(tt) {
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(37488),
+      KN = eN(40459),
+      HN = eN(40489),
+      FN = eN(1521);
+    const fN = (0, tN.memo)((function(NN) {
       let {
-        players: pt,
-        className: ht
-      } = tt;
-      const Rt = (0, Lt.useRef)(null),
-        kt = (0, Lt.useMemo)((() => pt.map((tt => {
+        players: nN,
+        className: eN
+      } = NN;
+      const ON = (0, tN.useRef)(null),
+        fN = (0, tN.useMemo)((() => nN.map((NN => {
           let {
-            cosmetics: pt,
-            size: ht,
-            heldGun: Lt
-          } = tt;
+            cosmetics: nN,
+            size: eN,
+            heldGun: tN
+          } = NN;
           return {
-            cosmetics: pt,
-            size: ht,
-            bC: Lt.name,
-            animation: Lt.aimed ? Ut.d : Ut.h
+            cosmetics: nN,
+            size: eN,
+            YG: tN.name,
+            animation: tN.aimed ? KN.b : KN.f
           }
-        }))), [pt]),
-        mt = function(tt) {
-          const [pt, ht] = (0, Lt.useState)([]);
-          return (0, Lt.useEffect)((() => {
-            ht(tt.map((() => !1)));
-            const pt = tt.map(((tt, pt) => {
+        }))), [nN]),
+        rN = function(NN) {
+          const [nN, eN] = (0, tN.useState)([]);
+          return (0, tN.useEffect)((() => {
+            eN(NN.map((() => !1)));
+            const nN = NN.map(((NN, nN) => {
               let {
-                showAfterMs: Lt
-              } = tt;
+                showAfterMs: tN
+              } = NN;
               return window.setTimeout((() => {
-                ht((tt => tt.map(((tt, ht) => tt || ht === pt))))
-              }), Lt)
+                eN((NN => NN.map(((NN, eN) => NN || eN === nN))))
+              }), tN)
             }));
             return () => {
-              for (const tt of pt) window.clearTimeout(tt)
+              for (const NN of nN) window.clearTimeout(NN)
             }
-          }), [tt]), pt
-        }(pt),
-        Tt = (0, Lt.useMemo)((() => ({
-          figures: kt,
-          shown: mt
-        })), [kt, mt]);
-      return (0, Gt.d)(Rt, bt.g, Tt), (0, et.jsx)("div", {
-        className: At()("MobPreview", ht),
-        ref: Rt
+          }), [NN]), nN
+        }(nN),
+        dN = (0, tN.useMemo)((() => ({
+          figures: fN,
+          shown: rN
+        })), [fN, rN]);
+      return (0, HN.b)(ON, uN.c, dN), (0, FN.jsx)("div", {
+        className: VN()("MobPreview", eN),
+        ref: ON
       })
     }))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

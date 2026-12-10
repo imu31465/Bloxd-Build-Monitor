@@ -1,262 +1,262 @@
 export const id = 277;
 export const ids = [277, 279];
 export const modules = {
-  39781: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et,
-      g: () => Gt
+  39752: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN,
+      f: () => HN
     });
-    var Lt = ht(39771),
-      Rt = ht(39763);
-    const At = 16,
-      bt = 40;
-    let Ut = null;
+    var tN = eN(39742),
+      ON = eN(39736);
+    const VN = 16,
+      uN = 40;
+    let KN = null;
 
-    function Gt(tt) {
-      const pt = kt({
-        canvas: tt,
+    function HN(NN) {
+      const nN = fN({
+        canvas: NN,
         x: 0,
-        width: tt.width
-      }, bt);
-      if (null === pt || !(0, Lt.b)(pt.pixels)) return null;
-      const ht = new Uint8Array(pt.cols * pt.rows);
-      for (let Lt = 0; Lt < ht.length; Lt++) ht[Lt] = 0 !== pt.pixels[4 * Lt + 3] ? 1 : 0;
+        width: NN.width
+      }, uN);
+      if (null === nN || !(0, tN.d)(nN.pixels)) return null;
+      const eN = new Uint8Array(nN.cols * nN.rows);
+      for (let tN = 0; tN < eN.length; tN++) eN[tN] = 0 !== nN.pixels[4 * tN + 3] ? 1 : 0;
       return {
-        cols: pt.cols,
-        rows: pt.rows,
-        drawn: ht
+        cols: nN.cols,
+        rows: nN.rows,
+        drawn: eN
       }
     }
 
-    function et(tt) {
-      const pt = kt((0, Rt.b)(tt), At);
-      return null !== pt && (0, Lt.b)(pt.pixels)
+    function FN(NN) {
+      const nN = fN((0, ON.e)(NN), VN);
+      return null !== nN && (0, tN.d)(nN.pixels)
     }
 
-    function kt(tt, pt) {
+    function fN(NN, nN) {
       let {
-        canvas: ht,
-        x: Lt,
-        width: Rt
-      } = tt;
-      if (0 === Rt || 0 === ht.height) return null;
-      if (Ut ??= document.createElement("canvas").getContext("2d", {
+        canvas: eN,
+        x: tN,
+        width: ON
+      } = NN;
+      if (0 === ON || 0 === eN.height) return null;
+      if (KN ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === Ut) return null;
-      const At = Ut.canvas;
-      At.height = Math.min(ht.height, pt), At.width = Math.max(1, Math.round(Rt * At.height / ht.height));
-      const bt = Ut;
-      return bt.imageSmoothingQuality = "high", bt.drawImage(ht, Lt, 0, Rt, ht.height, 0, 0, At.width, At.height), {
-        cols: At.width,
-        rows: At.height,
-        pixels: bt.getImageData(0, 0, At.width, At.height).data
+        }), null === KN) return null;
+      const VN = KN.canvas;
+      VN.height = Math.min(eN.height, nN), VN.width = Math.max(1, Math.round(ON * VN.height / eN.height));
+      const uN = KN;
+      return uN.imageSmoothingQuality = "high", uN.drawImage(eN, tN, 0, ON, eN.height, 0, 0, VN.width, VN.height), {
+        cols: VN.width,
+        rows: VN.height,
+        pixels: uN.getImageData(0, 0, VN.width, VN.height).data
       }
     }
   },
-  39785: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      g: () => Ut
+  39758: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN,
+      d: () => KN
     });
-    var Lt = ht(752),
-      Rt = ht(4218);
-    const At = 30,
-      bt = 1e4;
+    var tN = eN(772),
+      ON = eN(4275);
+    const VN = 30,
+      uN = 1e4;
 
-    function Ut(tt, pt, ht) {
-      for (const bt of Lt.y) {
-        var At;
-        tt.setCosmetic(bt, null !== (At = pt.cosmetics[bt]) && void 0 !== At ? At : (0, Rt.d)(bt))
+    function KN(NN, nN, eN) {
+      for (const uN of tN.t) {
+        var VN;
+        NN.setCosmetic(uN, null !== (VN = nN.cosmetics[uN]) && void 0 !== VN ? VN : (0, ON.c)(uN))
       }
-      const Ut = Promise.all(Lt.y.map((pt => tt.untilDrawn(pt)))).then((() => !0)),
-        Gt = new Promise((tt => {
+      const KN = Promise.all(tN.t.map((nN => NN.untilDrawn(nN)))).then((() => !0)),
+        HN = new Promise((NN => {
           setTimeout((() => {
-            ht((() => {
-              tt(!1)
+            eN((() => {
+              NN(!1)
             }))
-          }), bt)
+          }), uN)
         }));
-      return Promise.race([Ut, Gt])
+      return Promise.race([KN, HN])
     }
   },
-  39787: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      rasterNametag: () => bt
+  39767: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      rasterNametag: () => uN
     });
-    var Lt = ht(39795),
-      Rt = ht(39801),
-      At = ht(39902);
-    async function bt(tt) {
-      var pt;
-      await At.i.load();
-      const ht = {
-          name: tt.name,
+    var tN = eN(39770),
+      ON = eN(39772),
+      VN = eN(39880);
+    async function uN(NN) {
+      var nN;
+      await VN.m.load();
+      const eN = {
+          name: NN.name,
           info: null,
-          colour: null !== (pt = tt.nameColour) && void 0 !== pt ? pt : "default",
-          ranks: tt.ranks,
+          colour: null !== (nN = NN.nameColour) && void 0 !== nN ? nN : "default",
+          ranks: NN.ranks,
           effects: [],
           health: null,
-          ub: null,
+          Uu: null,
           hideNameSeed: null,
-          player: !tt.isYou && void 0 === tt.relation
+          player: !NN.isYou && void 0 === NN.relation
         },
-        bt = document.createElement("canvas");
-      bt.getContext("2d", {
+        uN = document.createElement("canvas");
+      uN.getContext("2d", {
         willReadFrequently: !0
       });
-      const [Ut, Gt] = (0, Rt.b)((0, Rt.f)(Lt.d.Nametag, ht), bt, !0);
-      return 0 === Ut || 0 === Gt ? null : {
-        src: bt.toDataURL("image/png"),
-        width: Ut,
-        height: Gt
+      const [KN, HN] = (0, ON.c)((0, ON.g)(tN.b.Nametag, eN), uN, !0);
+      return 0 === KN || 0 === HN ? null : {
+        src: uN.toDataURL("image/png"),
+        width: KN,
+        height: HN
       }
     }
   },
-  39745: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      capturePreviewPicture: () => qt,
-      holdPreviewsLow: () => At.g,
-      openLiveFigure: () => it,
-      pageRenderBackend: () => Ot.A,
-      rasterNametag: () => Tt.rasterNametag,
-      yoursOnly: () => rt
+  39720: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      capturePreviewPicture: () => RN,
+      holdPreviewsLow: () => VN.d,
+      openLiveFigure: () => hN,
+      pageRenderBackend: () => LN.A,
+      rasterNametag: () => dN.rasterNametag,
+      yoursOnly: () => BN
     });
-    var Lt = ht(37510),
-      Rt = ht(37499),
-      At = ht(39749),
-      bt = ht(39756),
-      Ut = ht(5092),
-      Gt = ht(5860);
-    var et = ht(39763),
-      kt = ht(39781),
-      mt = ht(39785),
-      Tt = ht(39787),
-      Ot = ht(39934);
-    const rt = !1,
-      ft = {
+    var tN = eN(37495),
+      ON = eN(37488),
+      VN = eN(39726),
+      uN = eN(39734),
+      KN = eN(5179),
+      HN = eN(5949);
+    var FN = eN(39736),
+      fN = eN(39752),
+      rN = eN(39758),
+      dN = eN(39767),
+      LN = eN(39922);
+    const BN = !1,
+      jN = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: At.x
+        skip: VN.t
       },
-      Kt = bt.e * Gt.f / Gt.e;
+      TN = uN.c * HN.e / HN.d;
 
-    function it(tt, pt, ht, Gt) {
-      const Tt = Rt.j.openCharacter(tt, "player");
-      let Ot = !1,
-        rt = !1,
-        it = null,
-        qt = {
-          alpha: Lt.e.player.yaw,
-          beta: Lt.e.player.pitch
+    function hN(NN, nN, eN, HN) {
+      const dN = ON.g.openCharacter(NN, "player");
+      let LN = !1,
+        BN = !1,
+        hN = null,
+        RN = {
+          alpha: tN.e.player.yaw,
+          beta: tN.e.player.pitch
         };
-      let ot = null,
-        It = null;
-      const Qt = async () => {
-        const tt = Tt.dev.canvas(),
-          pt = await (Lt = () => tt.isConnected && (0, kt.e)(tt), Rt = At.d, bt = () => !Ot && Tt.isReady(), Ut = ft, new Promise((tt => {
-            let pt = Number.NEGATIVE_INFINITY;
-            const ht = () => {
-              Rt((() => {
+      let XN = null,
+        YN = null;
+      const gN = async () => {
+        const NN = dN.dev.canvas(),
+          nN = await (tN = () => NN.isConnected && (0, fN.e)(NN), ON = VN.b, uN = () => !LN && dN.isReady(), KN = jN, new Promise((NN => {
+            let nN = Number.NEGATIVE_INFINITY;
+            const eN = () => {
+              ON((() => {
                 try {
-                  if (!bt()) return void tt(!1);
-                  if (Ut.skip()) return void tt(!0);
-                  const Rt = Ut.now();
-                  if (Rt - pt >= Ut.minGapMs && (pt = Rt, Lt())) return void tt(!0);
-                  ht()
-                } catch (Rt) {
-                  console.warn("[loading-character] couldn't read a figure's frame", Rt), tt(!1)
+                  if (!uN()) return void NN(!1);
+                  if (KN.skip()) return void NN(!0);
+                  const ON = KN.now();
+                  if (ON - nN >= KN.minGapMs && (nN = ON, tN())) return void NN(!0);
+                  eN()
+                } catch (ON) {
+                  console.warn("[loading-character] couldn't read a figure's frame", ON), NN(!1)
                 }
               }))
             };
-            ht()
+            eN()
           })));
-        var Lt, Rt, bt, Ut;
-        return !pt || Ot || rt || (rt = !0, ht(!0)), pt
+        var tN, ON, uN, KN;
+        return !nN || LN || BN || (BN = !0, eN(!0)), nN
       };
-      return Tt.ready.then((() => !Ot && (0, mt.g)(Tt, pt, At.d))).then((async tt => {
-        if (!Ot && Tt.isReady() && await Qt() && tt) return (0, et.e)(Tt.dev.canvas(), (() => !Ot && Tt.isReady()), Gt, mt.d)
-      })).catch((tt => {
-        console.warn("[loading-character] a figure couldn't draw", tt)
+      return dN.ready.then((() => !LN && (0, rN.d)(dN, nN, VN.b))).then((async NN => {
+        if (!LN && dN.isReady() && await gN() && NN) return (0, FN.f)(dN.dev.canvas(), (() => !LN && dN.isReady()), HN, rN.b)
+      })).catch((NN => {
+        console.warn("[loading-character] a figure couldn't draw", NN)
       })), {
-        resize: (tt, pt) => {
-          const Lt = (0, bt.i)(tt, pt, window.devicePixelRatio, void 0, Kt),
-            Rt = null !== it && (it[0] !== Lt[0] || it[1] !== Lt[1]);
-          it = Lt, Tt.resize(tt, pt, Kt), Rt && rt && (rt = !1, ht(!1), Qt())
+        resize: (NN, nN) => {
+          const tN = (0, uN.e)(NN, nN, window.devicePixelRatio, void 0, TN),
+            ON = null !== hN && (hN[0] !== tN[0] || hN[1] !== tN[1]);
+          hN = tN, dN.resize(NN, nN, TN), ON && BN && (BN = !1, eN(!1), gN())
         },
-        turn: (tt, pt) => {
-          !Ot && Tt.isReady() && ((tt, pt) => {
-            qt = (0, Ut.i)(qt, tt, pt), Tt.setOrbit({
-              yaw: qt.alpha,
-              pitch: qt.beta
+        turn: (NN, nN) => {
+          !LN && dN.isReady() && ((NN, nN) => {
+            RN = (0, KN.i)(RN, NN, nN), dN.setOrbit({
+              yaw: RN.alpha,
+              pitch: RN.beta
             })
-          })(tt, pt)
+          })(NN, nN)
         },
         readHitMask: () => {
-          var tt;
-          null === (tt = It) || void 0 === tt || tt();
-          const pt = tt => {
-            It = (0, At.d)((() => {
-              It = null;
-              const ht = Tt.dev.canvas(),
-                Lt = !Ot && Tt.isReady() && ht.isConnected ? (0, kt.g)(ht) : null;
-              null !== Lt ? ot = Lt : tt > 1 && !Ot && pt(tt - 1)
+          var NN;
+          null === (NN = YN) || void 0 === NN || NN();
+          const nN = NN => {
+            YN = (0, VN.b)((() => {
+              YN = null;
+              const eN = dN.dev.canvas(),
+                tN = !LN && dN.isReady() && eN.isConnected ? (0, fN.f)(eN) : null;
+              null !== tN ? XN = tN : NN > 1 && !LN && nN(NN - 1)
             }))
           };
-          pt(mt.d)
+          nN(rN.b)
         },
-        hitMask: () => ot,
+        hitMask: () => XN,
         close: () => {
-          var tt;
-          Ot = !0, null === (tt = It) || void 0 === tt || tt(), Tt.close()
+          var NN;
+          LN = !0, null === (NN = YN) || void 0 === NN || NN(), dN.close()
         }
       }
     }
 
-    function qt(tt, pt) {
-      return new Promise((ht => {
-        const Lt = Rt => {
-          (0, At.d)((() => {
-            if (!pt()) return void ht(null);
-            const At = tt.isConnected ? (0, et.h)((0, et.b)(tt)) : null;
-            null !== At || Rt <= 1 || !tt.isConnected ? ht(At) : Lt(Rt - 1)
+    function RN(NN, nN) {
+      return new Promise((eN => {
+        const tN = ON => {
+          (0, VN.b)((() => {
+            if (!nN()) return void eN(null);
+            const VN = NN.isConnected ? (0, FN.h)((0, FN.e)(NN)) : null;
+            null !== VN || ON <= 1 || !NN.isConnected ? eN(VN) : tN(ON - 1)
           }))
         };
-        Lt(mt.d)
+        tN(rN.b)
       }))
     }
   },
-  39756: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt,
-      i: () => At
+  39734: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN,
+      e: () => VN
     });
-    const Lt = 4e5,
-      Rt = 2;
+    const tN = 4e5,
+      ON = 2;
 
-    function At(tt, pt, ht) {
-      let [At, bt] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [tt, pt], Ut = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Lt, Gt = Math.min(Number.isFinite(ht) && ht > 0 ? ht : 1, Rt);
-      const et = Math.max(0, At, tt) * Math.max(0, bt, pt) * Gt * Gt;
-      return et > Ut && (Gt *= Math.sqrt(Ut / et)), [Math.max(1, Math.floor(Math.max(0, tt) * Gt)), Math.max(1, Math.floor(Math.max(0, pt) * Gt))]
+    function VN(NN, nN, eN) {
+      let [VN, uN] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [NN, nN], KN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tN, HN = Math.min(Number.isFinite(eN) && eN > 0 ? eN : 1, ON);
+      const FN = Math.max(0, VN, NN) * Math.max(0, uN, nN) * HN * HN;
+      return FN > KN && (HN *= Math.sqrt(KN / FN)), [Math.max(1, Math.floor(Math.max(0, NN) * HN)), Math.max(1, Math.floor(Math.max(0, nN) * HN))]
     }
   },
-  40175: (tt, pt, ht) => {
-    function Lt(tt) {
-      return "fetch" === tt || "timeout" === tt || "integrity" === tt ? "download" : "browser"
+  40165: (NN, nN, eN) => {
+    function tN(NN) {
+      return "fetch" === NN || "timeout" === NN || "integrity" === NN ? "download" : "browser"
     }
-    ht.d(pt, {
-      e: () => Rt,
-      i: () => Gt,
-      k: () => kt,
-      l: () => Ut,
-      n: () => bt,
-      p: () => et,
-      q: () => Lt,
-      t: () => At
+    eN.d(nN, {
+      b: () => ON,
+      f: () => HN,
+      j: () => fN,
+      m: () => KN,
+      p: () => uN,
+      s: () => FN,
+      t: () => tN,
+      u: () => VN
     });
-    const Rt = "https://discord.gg/playbloxd";
+    const ON = "https://discord.gg/playbloxd";
 
-    function At(tt, pt) {
-      return "download" === tt ? {
+    function VN(NN, nN) {
+      return "download" === NN ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -264,18 +264,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === tt || "noContext" === tt || "graphicsLost" === tt ? {
+      } : "memory" === NN || "noContext" === NN || "graphicsLost" === NN ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${tt}Title`,
-        help: `wasmUnsupported:${tt}Help${pt?"App":""}`,
+        title: `wasmUnsupported:${NN}Title`,
+        help: `wasmUnsupported:${NN}Help${nN?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: pt ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: pt ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === tt ? "noWebAssemblyHelp" : "help"),
+        title: nN ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: nN ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === NN ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -283,17 +283,17 @@ export const modules = {
       }
     }
 
-    function bt(tt, pt) {
+    function uN(NN, nN) {
       return {
-        ...At(tt, pt),
-        help: pt ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${tt}StillHelp`
+        ...VN(NN, nN),
+        help: nN ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${NN}StillHelp`
       }
     }
 
-    function Ut(tt) {
+    function KN(NN) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${tt}Title`,
+        title: `wasmUnsupported:${NN}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -302,21 +302,21 @@ export const modules = {
       }
     }
 
-    function Gt(tt, pt) {
+    function HN(NN, nN) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: pt ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: nN ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: tt.code
+          code: NN.code
         },
-        discordLink: pt,
+        discordLink: nN,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function et() {
+    function FN() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -328,20 +328,20 @@ export const modules = {
       }
     }
 
-    function kt(tt, pt, ht) {
+    function fN(NN, nN, eN) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: ht ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: eN ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: tt.reason
+          reason: NN.reason
         },
-        discordLink: null === tt.name,
-        confirm: pt ? "general:reconnect" : tt.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === NN.name,
+        confirm: nN ? "general:reconnect" : NN.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

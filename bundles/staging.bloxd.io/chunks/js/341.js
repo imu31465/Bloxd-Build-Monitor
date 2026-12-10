@@ -1,88 +1,88 @@
 export const id = 341;
 export const ids = [341];
 export const modules = {
-  45343: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Tt,
-      installListedShaderPack: () => mt
+  45257: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => dN,
+      installListedShaderPack: () => rN
     });
-    var Lt = ht(8950),
-      Rt = ht(5210),
-      At = ht(1429),
-      bt = ht(8993),
-      Ut = ht(5203),
-      Gt = ht(5200),
-      et = ht(9026),
-      kt = ht(9016);
-    async function mt(tt) {
-      const pt = await (0, bt.loadPageShaderPackCompiler)();
-      if (null === pt) return {
+    var tN = eN(9051),
+      ON = eN(5292),
+      VN = eN(1448),
+      uN = eN(9100),
+      KN = eN(5290),
+      HN = eN(5288),
+      FN = eN(9140),
+      fN = eN(9130);
+    async function rN(NN) {
+      const nN = await (0, uN.loadPageShaderPackCompiler)();
+      if (null === nN) return {
         kind: "failed",
         reason: "compiler"
       };
-      const ht = await Tt(tt, pt);
-      return "failed" === ht.kind ? ht : await (0, et.saveShaderPack)(ht.stored, pt) ? ((0, Gt.d)(), ht) : {
+      const eN = await dN(NN, nN);
+      return "failed" === eN.kind ? eN : await (0, FN.saveShaderPack)(eN.stored, nN) ? ((0, HN.f)(), eN) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function Tt(tt, pt) {
-      const ht = await async function(tt) {
+    async function dN(NN, nN) {
+      const eN = await async function(NN) {
         let {
-          packId: pt,
-          sourceHash: ht
-        } = tt;
+          packId: nN,
+          sourceHash: eN
+        } = NN;
         try {
-          const tt = await fetch(`${At.clientSideServerUrls.s3Url}/${(0,Lt.P)(pt,ht)}`, {
+          const NN = await fetch(`${VN.clientSideServerUrls.s3Url}/${(0,tN.M)(nN,eN)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!tt.ok) return console.error(`Failed to download shader pack ${pt} (${tt.status})`), null;
-          const Rt = await tt.json();
-          return "object" !== typeof Rt || null === Rt ? (console.error(`Shader pack ${pt}'s source isn't an object`), null) : Rt
-        } catch (Rt) {
-          return console.error(`Failed to download shader pack ${pt}`, Rt), null
+          if (!NN.ok) return console.error(`Failed to download shader pack ${nN} (${NN.status})`), null;
+          const ON = await NN.json();
+          return "object" !== typeof ON || null === ON ? (console.error(`Shader pack ${nN}'s source isn't an object`), null) : ON
+        } catch (ON) {
+          return console.error(`Failed to download shader pack ${nN}`, ON), null
         }
-      }(tt);
-      if (null === ht) return {
+      }(NN);
+      if (null === eN) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: bt,
-        keepCircleShadows: Gt
-      } = ht;
-      if (!(0, Ut.h)(bt)) return {
+        apiVersion: uN,
+        keepCircleShadows: HN
+      } = eN;
+      if (!(0, KN.e)(uN)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const mt = (0, Rt.B)(ht.files);
-      if ("string" === typeof mt) return console.error(`A listed shader pack breaks the pack rules: ${mt}`), {
+      const rN = (0, ON.r)(eN.files);
+      if ("string" === typeof rN) return console.error(`A listed shader pack breaks the pack rules: ${rN}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const Tt = await (0, kt.h)(pt, mt, !1);
-      if (!1 === (null === Tt || void 0 === Tt ? void 0 : Tt.ok)) return {
+      const dN = await (0, fN.i)(nN, rN, !1);
+      if (!1 === (null === dN || void 0 === dN ? void 0 : dN.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const Ot = {
-        manifest: (0, Lt.o)(tt, {
-          apiVersion: bt,
-          keepCircleShadows: Gt
+      const LN = {
+        manifest: (0, tN.p)(NN, {
+          apiVersion: uN,
+          keepCircleShadows: HN
         }),
-        files: mt
+        files: rN
       };
       return {
         kind: "loaded",
-        stored: (0, et.toStoredShaderPack)(Ot, Tt, {
-          packId: tt.packId,
-          sourceHash: tt.sourceHash
+        stored: (0, FN.toStoredShaderPack)(LN, dN, {
+          packId: NN.packId,
+          sourceHash: NN.sourceHash
         })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

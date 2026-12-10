@@ -1,113 +1,113 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  45643: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      d: () => At
+  45555: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN,
+      e: () => VN
     });
-    var Lt = ht(2707),
-      Rt = ht(741);
+    var tN = eN(2788),
+      ON = eN(757);
 
-    function At(tt, pt) {
-      return null !== tt.gameSource && (0, Lt.o)(pt, tt.gameSource)
+    function VN(NN, nN) {
+      return null !== NN.gameSource && (0, tN.r)(nN, NN.gameSource)
     }
 
-    function bt(tt, pt) {
-      if (null === tt.gameSource || "" === tt.gameSource || null === pt) return !0;
-      const ht = (0, Rt.j)(pt) ? (0, Rt.o)(pt) : null;
-      return null !== ht && At(tt, ht)
+    function uN(NN, nN) {
+      if (null === NN.gameSource || "" === NN.gameSource || null === nN) return !0;
+      const eN = (0, ON.k)(nN) ? (0, ON.o)(nN) : null;
+      return null !== eN && VN(NN, eN)
     }
   },
-  45621: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut
+  45523: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => KN
     });
-    var Lt = ht(709),
-      Rt = ht(45626),
-      At = ht(40167);
-    async function bt(tt) {
-      const pt = await (0, Rt.m)({
-        Helmet: ht(42170),
-        Chestplate: ht(42176),
-        Gauntlets: ht(42192),
-        Leggings: ht(42178),
-        Boots: ht(42186)
-      } [Lt.d[tt]]);
+    var tN = eN(738),
+      ON = eN(45532),
+      VN = eN(40154);
+    async function uN(NN) {
+      const nN = await (0, ON.h)({
+        Helmet: eN(42180),
+        Chestplate: eN(42182),
+        Gauntlets: eN(42197),
+        Leggings: eN(42185),
+        Boots: eN(42194)
+      } [tN.e[NN]]);
       try {
-        return (0, At.r)(pt)
+        return (0, VN.m)(nN)
       } finally {
-        pt.close()
+        nN.close()
       }
     }
-    const Ut = new class {
+    const KN = new class {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt.u;
-        this.decode = tt, this.register = pt, this.decoded = new Map
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON.n;
+        this.decode = NN, this.register = nN, this.decoded = new Map
       }
       warm() {
-        for (let tt = 0; tt < Lt.d.length; tt++) this.part(tt).catch((pt => {
-          console.warn(`The grayscale armour ${Lt.d[tt]} image didn't decode ahead of use`, pt)
+        for (let NN = 0; NN < tN.e.length; NN++) this.part(NN).catch((nN => {
+          console.warn(`The grayscale armour ${tN.e[NN]} image didn't decode ahead of use`, nN)
         }))
       }
-      async load(tt, pt) {
+      async load(NN, nN) {
         const {
-          width: ht,
-          height: At,
-          pixels: bt
-        } = await this.part(tt), Ut = new ImageData(function(tt, pt) {
-          const ht = new Uint8ClampedArray(tt.length);
-          for (let Lt = 0; Lt < tt.length; Lt += 4) ht[Lt] = Math.round(tt[Lt] * pt[0] / 255), ht[Lt + 1] = Math.round(tt[Lt + 1] * pt[1] / 255), ht[Lt + 2] = Math.round(tt[Lt + 2] * pt[2] / 255), ht[Lt + 3] = tt[Lt + 3];
-          return ht
-        }(bt, function(tt) {
-          return [tt >>> 16 & 255, tt >>> 8 & 255, 255 & tt]
-        }(pt)), ht, At);
-        let Gt;
+          width: eN,
+          height: VN,
+          pixels: uN
+        } = await this.part(NN), KN = new ImageData(function(NN, nN) {
+          const eN = new Uint8ClampedArray(NN.length);
+          for (let tN = 0; tN < NN.length; tN += 4) eN[tN] = Math.round(NN[tN] * nN[0] / 255), eN[tN + 1] = Math.round(NN[tN + 1] * nN[1] / 255), eN[tN + 2] = Math.round(NN[tN + 2] * nN[2] / 255), eN[tN + 3] = NN[tN + 3];
+          return eN
+        }(uN, function(NN) {
+          return [NN >>> 16 & 255, NN >>> 8 & 255, 255 & NN]
+        }(nN)), eN, VN);
+        let HN;
         try {
-          Gt = await createImageBitmap(Ut, {
+          HN = await createImageBitmap(KN, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (et) {
-          throw new Rt.e("decode", `grayscale armour ${Lt.d[tt]}`, {
-            cause: et
+        } catch (FN) {
+          throw new ON.c("decode", `grayscale armour ${tN.e[NN]}`, {
+            cause: FN
           })
         }
         return {
-          id: this.register(Gt),
-          width: ht,
-          height: At
+          id: this.register(HN),
+          width: eN,
+          height: VN
         }
       }
-      part(tt) {
-        const pt = this.decoded.get(tt);
-        if (void 0 !== pt) return pt;
-        const ht = this.decode(tt).catch((pt => {
-          throw this.decoded.delete(tt), pt instanceof Rt.e ? pt : new Rt.e("decode", `grayscale armour ${Lt.d[tt]}`, {
-            cause: pt
+      part(NN) {
+        const nN = this.decoded.get(NN);
+        if (void 0 !== nN) return nN;
+        const eN = this.decode(NN).catch((nN => {
+          throw this.decoded.delete(NN), nN instanceof ON.c ? nN : new ON.c("decode", `grayscale armour ${tN.e[NN]}`, {
+            cause: nN
           })
         }));
-        return this.decoded.set(tt, ht), ht
+        return this.decoded.set(NN, eN), eN
       }
     }
   },
-  45616: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      f: () => Kt,
-      i: () => kt,
-      l: () => mt,
-      o: () => ft
+  45520: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN,
+      f: () => TN,
+      j: () => fN,
+      k: () => rN,
+      n: () => jN
     });
-    var Lt = ht(40156),
-      Rt = ht(45621),
-      At = ht(45626);
-    const bt = 396,
-      Ut = 1,
-      Gt = 2,
-      et = 3,
-      kt = {
+    var tN = eN(40143),
+      ON = eN(45523),
+      VN = eN(45532);
+    const uN = 396,
+      KN = 1,
+      HN = 2,
+      FN = 3,
+      fN = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,39 +118,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      mt = {
+      rN = {
         File: 0,
         Item: 1
       },
-      Tt = 0,
-      Ot = 1,
-      rt = 2;
+      dN = 0,
+      LN = 1,
+      BN = 2;
 
-    function ft(tt) {
-      const pt = (0, Lt.n)();
-      pt.catch((() => {}));
-      let Rt = null;
+    function jN(NN) {
+      const nN = (0, tN.m)();
+      nN.catch((() => {}));
+      let ON = null;
       return {
-        glbUrl: tt,
-        lifeformAtlasUrl: async tt => (await pt).lifeformAtlasUrl(tt),
-        armourAtlasUrl: async () => (await ht.e(268).then((() => ht(37657)))).armourAtlasUrl,
-        capeUrl: async tt => (await pt).capeUrl(tt),
-        attachmentImageUrl: async tt => (await pt).attachmentImageUrl(tt),
-        blockImageUrl: async tt => (await pt).blockImageUrl(tt),
-        groupAtlasUrl: async tt => (await pt).groupAtlasUrl(tt),
-        particleTextureUrl: async tt => (await pt).particleTextureUrl(tt),
-        particleItemUrl: async tt => (Rt ??= ht.e(49).then((() => ht(58824))).catch((tt => {
-          throw Rt = null, tt
-        })), (await Rt).particleItemUrl(tt))
+        glbUrl: NN,
+        lifeformAtlasUrl: async NN => (await nN).lifeformAtlasUrl(NN),
+        armourAtlasUrl: async () => (await eN.e(268).then((() => eN(37637)))).armourAtlasUrl,
+        capeUrl: async NN => (await nN).capeUrl(NN),
+        attachmentImageUrl: async NN => (await nN).attachmentImageUrl(NN),
+        blockImageUrl: async NN => (await nN).blockImageUrl(NN),
+        groupAtlasUrl: async NN => (await nN).groupAtlasUrl(NN),
+        particleTextureUrl: async NN => (await nN).particleTextureUrl(NN),
+        particleItemUrl: async NN => (ON ??= eN.e(49).then((() => eN(58871))).catch((NN => {
+          throw ON = null, NN
+        })), (await ON).particleItemUrl(NN))
       }
     }
-    class Kt {
-      constructor(tt, pt) {
-        var ht, bt, Ut, Gt;
-        let et = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = tt, this.onFailure = pt, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Wr = !1, this.load = null !== (ht = et.load) && void 0 !== ht ? ht : (tt, pt, ht) => (0, At.p)(this, tt, et.fetchImage, pt, ht), this.release = null !== (bt = et.release) && void 0 !== bt ? bt : tt => {
-          (0, At.v)(this, tt)
-        }, this.fetchFile = null !== (Ut = et.fetchFile) && void 0 !== Ut ? Ut : tt => (0, Lt.g)(tt), this.greyscaleArmour = null !== (Gt = et.greyscaleArmour) && void 0 !== Gt ? Gt : Rt.e
+    class TN {
+      constructor(NN, nN) {
+        var eN, uN, KN, HN;
+        let FN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = NN, this.onFailure = nN, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.SB = !1, this.load = null !== (eN = FN.load) && void 0 !== eN ? eN : (NN, nN, eN) => (0, VN.l)(this, NN, FN.fetchImage, nN, eN), this.release = null !== (uN = FN.release) && void 0 !== uN ? uN : NN => {
+          (0, VN.r)(this, NN)
+        }, this.fetchFile = null !== (KN = FN.fetchFile) && void 0 !== KN ? KN : NN => (0, tN.i)(NN), this.greyscaleArmour = null !== (HN = FN.greyscaleArmour) && void 0 !== HN ? HN : ON.d
       }
       get waiting() {
         return this.ready.length
@@ -158,771 +158,771 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(tt, pt) {
-        this.glbWrittenImages.set(tt, Bt(pt))
+      glbWritten(NN, nN) {
+        this.glbWrittenImages.set(NN, iN(nN))
       }
-      glbTaken(tt, pt) {
-        const ht = this.glbWrittenImages.get(tt);
-        this.glbWrittenImages.delete(tt), pt && this.setGlbImages(tt, void 0 !== ht && ht.length > 0 ? ht : void 0)
+      glbTaken(NN, nN) {
+        const eN = this.glbWrittenImages.get(NN);
+        this.glbWrittenImages.delete(NN), nN && this.setGlbImages(NN, void 0 !== eN && eN.length > 0 ? eN : void 0)
       }
-      setGlbImages(tt, pt) {
-        var ht;
-        this.glbTakenCount.set(tt, (null !== (ht = this.glbTakenCount.get(tt)) && void 0 !== ht ? ht : 0) + 1), void 0 === pt ? this.glbImages.delete(tt) : this.glbImages.set(tt, pt);
-        const Lt = [];
+      setGlbImages(NN, nN) {
+        var eN;
+        this.glbTakenCount.set(NN, (null !== (eN = this.glbTakenCount.get(NN)) && void 0 !== eN ? eN : 0) + 1), void 0 === nN ? this.glbImages.delete(NN) : this.glbImages.set(NN, nN);
+        const tN = [];
         for (const {
-            key: Rt
+            key: ON
           }
-          of this.loading.values()) Rt.kind === kt.Glb && Rt.word === tt && Lt.push(Rt);
-        for (let Rt = this.ready.length - 1; Rt >= 0; Rt--) {
+          of this.loading.values()) ON.kind === fN.Glb && ON.word === NN && tN.push(ON);
+        for (let ON = this.ready.length - 1; ON >= 0; ON--) {
           const {
-            key: pt,
-            id: ht
-          } = this.ready[Rt];
-          pt.kind === kt.Glb && pt.word === tt && (this.ready.splice(Rt, 1), null !== ht && (this.answered.delete(ht), this.release(ht)), Lt.push(pt))
+            key: nN,
+            id: eN
+          } = this.ready[ON];
+          nN.kind === fN.Glb && nN.word === NN && (this.ready.splice(ON, 1), null !== eN && (this.answered.delete(eN), this.release(eN)), tN.push(nN))
         }
-        this.loadAgain(Lt)
+        this.loadAgain(tN)
       }
-      onEvent(tt) {
-        if (this.Wr) return;
-        const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-        for (let ht = 0; ht + 8 <= tt.byteLength; ht += 8) {
-          const tt = pt.getUint8(ht),
-            Lt = pt.getUint32(ht + 4, !0);
-          if (tt === et) {
-            this.answered.delete(Lt), this.release(Lt);
+      onEvent(NN) {
+        if (this.SB) return;
+        const nN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
+        for (let eN = 0; eN + 8 <= NN.byteLength; eN += 8) {
+          const NN = nN.getUint8(eN),
+            tN = nN.getUint32(eN + 4, !0);
+          if (NN === FN) {
+            this.answered.delete(tN), this.release(tN);
             continue
           }
-          const Rt = {
-            kind: pt.getUint8(ht + 1),
-            index: pt.getUint8(ht + 2),
-            word: Lt
+          const ON = {
+            kind: nN.getUint8(eN + 1),
+            index: nN.getUint8(eN + 2),
+            word: tN
           };
-          tt === Ut ? this.want(Rt) : tt === Gt && this.loading.delete(it(Rt))
+          NN === KN ? this.want(ON) : NN === HN && this.loading.delete(hN(ON))
         }
       }
-      reload(tt, pt) {
-        const ht = ht => tt.includes(ht.kind) && (void 0 === pt || pt(ht)),
-          Lt = new Map;
-        for (const Rt of this.answered.values()) ht(Rt) && Lt.set(it(Rt), Rt);
-        for (const [Rt, {
-            key: At
-          }] of this.loading) ht(At) && Lt.set(Rt, At);
-        this.loadAgain(Lt.values())
+      reload(NN, nN) {
+        const eN = eN => NN.includes(eN.kind) && (void 0 === nN || nN(eN)),
+          tN = new Map;
+        for (const ON of this.answered.values()) eN(ON) && tN.set(hN(ON), ON);
+        for (const [ON, {
+            key: VN
+          }] of this.loading) eN(VN) && tN.set(ON, VN);
+        this.loadAgain(tN.values())
       }
-      loadAgain(tt) {
-        for (const pt of tt) this.loading.delete(it(pt)), this.want(pt)
+      loadAgain(NN) {
+        for (const nN of NN) this.loading.delete(hN(nN)), this.want(nN)
       }
-      drain(tt) {
-        if (null !== tt)
+      drain(NN) {
+        if (null !== NN)
           for (; this.ready.length > 0;) {
-            if (!tt(bt, 0, this.ready[0].record)) return;
+            if (!NN(uN, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.Wr = !0, this.loading.clear(), this.ready.length = 0;
-        for (const tt of this.answered.keys()) this.release(tt);
+        this.SB = !0, this.loading.clear(), this.ready.length = 0;
+        for (const NN of this.answered.keys()) this.release(NN);
         this.answered.clear()
       }
-      want(tt) {
-        const pt = it(tt);
-        if (this.loading.has(pt)) return;
-        const ht = {
-          key: tt
+      want(NN) {
+        const nN = hN(NN);
+        if (this.loading.has(nN)) return;
+        const eN = {
+          key: NN
         };
-        this.loading.set(pt, ht), this.loadKey(tt).then((Lt => {
-          this.Wr || this.loading.get(pt) !== ht ? this.release(Lt.id) : (this.loading.delete(pt), this.answered.set(Lt.id, tt), this.ready.push({
-            record: ot(tt, Tt, Lt),
-            key: tt,
-            id: Lt.id
+        this.loading.set(nN, eN), this.loadKey(NN).then((tN => {
+          this.SB || this.loading.get(nN) !== eN ? this.release(tN.id) : (this.loading.delete(nN), this.answered.set(tN.id, NN), this.ready.push({
+            record: XN(NN, dN, tN),
+            key: NN,
+            id: tN.id
           }))
-        }), (Lt => {
-          if (this.Wr || this.loading.get(pt) !== ht) return;
-          this.loading.delete(pt), this.onFailure({
-            key: tt,
-            error: Lt
+        }), (tN => {
+          if (this.SB || this.loading.get(nN) !== eN) return;
+          this.loading.delete(nN), this.onFailure({
+            key: NN,
+            error: tN
           });
-          const Rt = Lt instanceof At.e && "decode" === Lt.stage ? Ot : rt;
+          const ON = tN instanceof VN.c && "decode" === tN.stage ? LN : BN;
           this.ready.push({
-            record: ot(tt, Rt, null),
-            key: tt,
+            record: XN(NN, ON, null),
+            key: NN,
             id: null
           })
         }))
       }
-      async loadKey(tt) {
-        switch (tt.kind) {
-          case kt.Glb:
-            return this.load(await this.glbImage(tt), "none");
-          case kt.LifeformAtlas:
-            return this.load(qt(await this.sources.lifeformAtlasUrl(tt.word), tt), "none", !0);
-          case kt.ArmourAtlas:
-            return this.load(qt(await this.sources.armourAtlasUrl(), tt), "none");
-          case kt.Cape:
-            return this.load(qt(await this.sources.capeUrl(tt.word), tt), "none");
-          case kt.AttachmentImage:
-            return this.load(qt(await this.sources.attachmentImageUrl(tt.word), tt), "none");
-          case kt.GroupAtlas:
-            return this.load(qt(await this.sources.groupAtlasUrl(tt.word), tt), "none");
-          case kt.BlockImage:
-            return this.load(qt(await this.sources.blockImageUrl(tt.word), tt), "none");
-          case kt.Particle: {
-            const pt = await (tt.index === mt.Item ? this.sources.particleItemUrl(tt.word) : this.sources.particleTextureUrl(tt.word));
-            return this.load(qt(pt, tt), "flipY")
+      async loadKey(NN) {
+        switch (NN.kind) {
+          case fN.Glb:
+            return this.load(await this.glbImage(NN), "none");
+          case fN.LifeformAtlas:
+            return this.load(RN(await this.sources.lifeformAtlasUrl(NN.word), NN), "none", !0);
+          case fN.ArmourAtlas:
+            return this.load(RN(await this.sources.armourAtlasUrl(), NN), "none");
+          case fN.Cape:
+            return this.load(RN(await this.sources.capeUrl(NN.word), NN), "none");
+          case fN.AttachmentImage:
+            return this.load(RN(await this.sources.attachmentImageUrl(NN.word), NN), "none");
+          case fN.GroupAtlas:
+            return this.load(RN(await this.sources.groupAtlasUrl(NN.word), NN), "none");
+          case fN.BlockImage:
+            return this.load(RN(await this.sources.blockImageUrl(NN.word), NN), "none");
+          case fN.Particle: {
+            const nN = await (NN.index === rN.Item ? this.sources.particleItemUrl(NN.word) : this.sources.particleTextureUrl(NN.word));
+            return this.load(RN(nN, NN), "flipY")
           }
-          case kt.GreyscaleArmour:
-            return this.greyscaleArmour.load(tt.index, tt.word);
+          case fN.GreyscaleArmour:
+            return this.greyscaleArmour.load(NN.index, NN.word);
           default:
-            throw new At.e("fetch", `image kind ${tt.kind}`, {
+            throw new VN.c("fetch", `image kind ${NN.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(tt) {
-        var pt;
-        let ht = this.glbImages.get(tt.word);
-        if (void 0 === ht) {
-          const pt = this.glbTakenCount.get(tt.word),
-            Lt = qt(await this.sources.glbUrl(tt.word), tt);
+      async glbImage(NN) {
+        var nN;
+        let eN = this.glbImages.get(NN.word);
+        if (void 0 === eN) {
+          const nN = this.glbTakenCount.get(NN.word),
+            tN = RN(await this.sources.glbUrl(NN.word), NN);
           try {
-            ht = Bt(await this.fetchFile(Lt))
-          } catch (Rt) {
-            throw new At.e("fetch", Lt, {
-              cause: Rt
+            eN = iN(await this.fetchFile(tN))
+          } catch (ON) {
+            throw new VN.c("fetch", tN, {
+              cause: ON
             })
           }
-          this.glbTakenCount.get(tt.word) === pt && this.glbImages.set(tt.word, ht)
+          this.glbTakenCount.get(NN.word) === nN && this.glbImages.set(NN.word, eN)
         }
-        const Lt = null === (pt = ht) || void 0 === pt ? void 0 : pt[tt.index];
-        if (!Lt) throw new At.e("decode", `image ${tt.index} of file ${2147483647&tt.word}`, {
+        const tN = null === (nN = eN) || void 0 === nN ? void 0 : nN[NN.index];
+        if (!tN) throw new VN.c("decode", `image ${NN.index} of file ${2147483647&NN.word}`, {
           cause: null
         });
-        return Lt
+        return tN
       }
     }
 
-    function it(tt) {
+    function hN(NN) {
       let {
-        kind: pt,
-        index: ht,
-        word: Lt
-      } = tt;
-      return `${pt}:${ht}:${Lt}`
+        kind: nN,
+        index: eN,
+        word: tN
+      } = NN;
+      return `${nN}:${eN}:${tN}`
     }
 
-    function qt(tt, pt) {
-      if (null === tt) throw new At.e("fetch", `no URL for image ${it(pt)}`, {
+    function RN(NN, nN) {
+      if (null === NN) throw new VN.c("fetch", `no URL for image ${hN(nN)}`, {
         cause: null
       });
-      return tt
+      return NN
     }
 
-    function ot(tt, pt, ht) {
-      var Lt, Rt, At;
-      const bt = new Uint8Array(16),
-        Ut = new DataView(bt.buffer);
-      return Ut.setUint8(0, tt.kind), Ut.setUint8(1, tt.index), Ut.setUint8(2, pt), Ut.setUint32(4, tt.word, !0), Ut.setUint32(8, null !== (Lt = null === ht || void 0 === ht ? void 0 : ht.id) && void 0 !== Lt ? Lt : 0, !0), Ut.setUint16(12, Math.min(null !== (Rt = null === ht || void 0 === ht ? void 0 : ht.width) && void 0 !== Rt ? Rt : 0, 65535), !0), Ut.setUint16(14, Math.min(null !== (At = null === ht || void 0 === ht ? void 0 : ht.height) && void 0 !== At ? At : 0, 65535), !0), bt
+    function XN(NN, nN, eN) {
+      var tN, ON, VN;
+      const uN = new Uint8Array(16),
+        KN = new DataView(uN.buffer);
+      return KN.setUint8(0, NN.kind), KN.setUint8(1, NN.index), KN.setUint8(2, nN), KN.setUint32(4, NN.word, !0), KN.setUint32(8, null !== (tN = null === eN || void 0 === eN ? void 0 : eN.id) && void 0 !== tN ? tN : 0, !0), KN.setUint16(12, Math.min(null !== (ON = null === eN || void 0 === eN ? void 0 : eN.width) && void 0 !== ON ? ON : 0, 65535), !0), KN.setUint16(14, Math.min(null !== (VN = null === eN || void 0 === eN ? void 0 : eN.height) && void 0 !== VN ? VN : 0, 65535), !0), uN
     }
-    const It = 1179937895,
-      Qt = 1313821514,
-      Yt = 5130562;
+    const YN = 1179937895,
+      gN = 1313821514,
+      JN = 5130562;
 
-    function Bt(tt) {
-      var pt;
-      const ht = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-      if (tt.byteLength < 20 || ht.getUint32(0, !0) !== It || ht.getUint32(16, !0) !== Qt) return [];
-      let Lt, Rt = 20 + ht.getUint32(12, !0);
+    function iN(NN) {
+      var nN;
+      const eN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
+      if (NN.byteLength < 20 || eN.getUint32(0, !0) !== YN || eN.getUint32(16, !0) !== gN) return [];
+      let tN, ON = 20 + eN.getUint32(12, !0);
       try {
-        Lt = JSON.parse((new TextDecoder).decode(tt.subarray(20, Rt)))
+        tN = JSON.parse((new TextDecoder).decode(NN.subarray(20, ON)))
       } catch {
         return []
       }
-      for (; Rt + 8 <= tt.byteLength && ht.getUint32(Rt + 4, !0) !== Yt;) Rt += 8 + ht.getUint32(Rt, !0);
-      const At = null !== (pt = Lt.images) && void 0 !== pt ? pt : [];
-      if (0 === At.length || Rt + 8 > tt.byteLength) return At.map((() => null));
-      const bt = tt.subarray(Rt + 8, Math.min(tt.byteLength, Rt + 8 + ht.getUint32(Rt, !0)));
-      return At.map((tt => {
-        var pt, ht, Rt;
-        const At = void 0 === tt.bufferView || null === (pt = Lt.bufferViews) || void 0 === pt ? void 0 : pt[tt.bufferView];
-        if (!At || 0 !== (null !== (ht = At.buffer) && void 0 !== ht ? ht : 0) || void 0 === At.byteLength) return null;
-        const Ut = null !== (Rt = At.byteOffset) && void 0 !== Rt ? Rt : 0,
-          Gt = Ut + At.byteLength;
-        return Gt <= bt.byteLength ? bt.slice(Ut, Gt) : null
+      for (; ON + 8 <= NN.byteLength && eN.getUint32(ON + 4, !0) !== JN;) ON += 8 + eN.getUint32(ON, !0);
+      const VN = null !== (nN = tN.images) && void 0 !== nN ? nN : [];
+      if (0 === VN.length || ON + 8 > NN.byteLength) return VN.map((() => null));
+      const uN = NN.subarray(ON + 8, Math.min(NN.byteLength, ON + 8 + eN.getUint32(ON, !0)));
+      return VN.map((NN => {
+        var nN, eN, ON;
+        const VN = void 0 === NN.bufferView || null === (nN = tN.bufferViews) || void 0 === nN ? void 0 : nN[NN.bufferView];
+        if (!VN || 0 !== (null !== (eN = VN.buffer) && void 0 !== eN ? eN : 0) || void 0 === VN.byteLength) return null;
+        const KN = null !== (ON = VN.byteOffset) && void 0 !== ON ? ON : 0,
+          HN = KN + VN.byteLength;
+        return HN <= uN.byteLength ? uN.slice(KN, HN) : null
       }))
     }
   },
-  45524: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At
+  45433: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => VN
     });
-    var Lt = ht(39684),
-      Rt = ht(2795);
+    var tN = eN(39662),
+      ON = eN(2895);
 
-    function At() {
-      (0, Rt.e)() && (0, Lt.j)()
+    function VN() {
+      (0, ON.d)() && (0, tN.k)()
     }
   },
-  45628: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => At,
-      g: () => mt,
-      i: () => bt
+  45538: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN,
+      h: () => VN,
+      j: () => rN,
+      l: () => uN
     });
-    var Lt = ht(45616),
-      Rt = ht(40156);
-    const At = new class {
+    var tN = eN(45520),
+      ON = eN(40143);
+    const VN = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(tt) {
+      setPageFiles(NN) {
         this.change((() => {
-          this.page = tt
+          this.page = NN
         }))
       }
-      setSessionFiles(tt) {
-        const pt = void 0 !== this.session && void 0 === tt;
+      setSessionFiles(NN) {
+        const nN = void 0 !== this.session && void 0 === NN;
         if (this.change((() => {
-            this.session = tt
-          })), pt)
-          for (const ht of [...this.pageListeners]) ht()
+            this.session = NN
+          })), nN)
+          for (const eN of [...this.pageListeners]) eN()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(tt) {
-        return this.pageListeners.add(tt), () => {
-          this.pageListeners.delete(tt)
+      onPageShown(NN) {
+        return this.pageListeners.add(NN), () => {
+          this.pageListeners.delete(NN)
         }
       }
-      setFollower(tt) {
-        this.follower = tt, this.startFollower()
+      setFollower(NN) {
+        this.follower = NN, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const tt of [...this.wantedListeners]) tt();
+        for (const NN of [...this.wantedListeners]) NN();
         this.startFollower()
       }
-      onWanted(tt) {
-        return this.wantedListeners.add(tt), () => {
-          this.wantedListeners.delete(tt)
+      onWanted(NN) {
+        return this.wantedListeners.add(NN), () => {
+          this.wantedListeners.delete(NN)
         }
       }
-      onChange(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      onChange(NN) {
+        return this.listeners.add(NN), () => {
+          this.listeners.delete(NN)
         }
       }
       startFollower() {
-        const tt = this.follower;
-        this.isWanted && null !== tt && (this.follower = null, tt((() => {
-          this.follower = tt
+        const NN = this.follower;
+        this.isWanted && null !== NN && (this.follower = null, NN((() => {
+          this.follower = NN
         })))
       }
-      change(tt) {
-        const pt = this.current;
-        if (tt(), this.current !== pt)
-          for (const ht of this.listeners) ht()
+      change(NN) {
+        const nN = this.current;
+        if (NN(), this.current !== nN)
+          for (const eN of this.listeners) eN()
       }
     };
 
-    function bt(tt, pt) {
+    function uN(NN, nN) {
       return {
-        ...tt,
+        ...NN,
         armourAtlasUrl: () => {
-          var ht, Lt;
-          return null !== (ht = null === (Lt = pt()) || void 0 === Lt ? void 0 : Lt.armourAtlasUrl()) && void 0 !== ht ? ht : tt.armourAtlasUrl()
+          var eN, tN;
+          return null !== (eN = null === (tN = nN()) || void 0 === tN ? void 0 : tN.armourAtlasUrl()) && void 0 !== eN ? eN : NN.armourAtlasUrl()
         },
-        lifeformAtlasUrl: ht => Gt(pt(), (tt => tt.LIFEFORM_ATLAS_PATHS[ht]), (() => tt.lifeformAtlasUrl(ht))),
-        groupAtlasUrl: ht => Gt(pt(), (tt => tt.GROUP_ATLAS_PATHS[ht]), (() => tt.groupAtlasUrl(ht))),
-        particleItemUrl: Lt => et(pt(), (async () => {
-          const tt = await ht.e(49).then((() => ht(58824))).catch((() => null));
-          return (null === tt || void 0 === tt ? void 0 : tt.particleItemSprite(Lt)) || null
-        }), (() => tt.particleItemUrl(Lt))),
-        blockImageUrl: ht => et(pt(), (async () => {
-          var tt, pt;
-          return null !== (tt = null === (pt = await Ut()) || void 0 === pt ? void 0 : pt.blockImageName(ht)) && void 0 !== tt ? tt : null
-        }), (() => tt.blockImageUrl(ht)))
+        lifeformAtlasUrl: eN => HN(nN(), (NN => NN.LIFEFORM_ATLAS_PATHS[eN]), (() => NN.lifeformAtlasUrl(eN))),
+        groupAtlasUrl: eN => HN(nN(), (NN => NN.GROUP_ATLAS_PATHS[eN]), (() => NN.groupAtlasUrl(eN))),
+        particleItemUrl: tN => FN(nN(), (async () => {
+          const NN = await eN.e(49).then((() => eN(58871))).catch((() => null));
+          return (null === NN || void 0 === NN ? void 0 : NN.particleItemSprite(tN)) || null
+        }), (() => NN.particleItemUrl(tN))),
+        blockImageUrl: eN => FN(nN(), (async () => {
+          var NN, nN;
+          return null !== (NN = null === (nN = await KN()) || void 0 === nN ? void 0 : nN.blockImageName(eN)) && void 0 !== NN ? NN : null
+        }), (() => NN.blockImageUrl(eN)))
       }
     }
 
-    function Ut() {
-      return (0, Rt.n)().catch((() => null))
+    function KN() {
+      return (0, ON.m)().catch((() => null))
     }
 
-    function Gt(tt, pt, ht) {
-      return et(tt, (async () => {
-        var tt;
-        const ht = await Ut(),
-          Lt = null === ht ? null : pt(ht),
-          Rt = null !== (tt = null === Lt || void 0 === Lt ? void 0 : Lt.slice(Lt.lastIndexOf("/") + 1)) && void 0 !== tt ? tt : null;
-        return "Player_Atlas" === Rt ? null : Rt
-      }), ht)
+    function HN(NN, nN, eN) {
+      return FN(NN, (async () => {
+        var NN;
+        const eN = await KN(),
+          tN = null === eN ? null : nN(eN),
+          ON = null !== (NN = null === tN || void 0 === tN ? void 0 : tN.slice(tN.lastIndexOf("/") + 1)) && void 0 !== NN ? NN : null;
+        return "Player_Atlas" === ON ? null : ON
+      }), eN)
     }
-    async function et(tt, pt, ht) {
-      if (null !== tt) {
-        const ht = await pt(),
-          Lt = null === ht ? null : tt.textureUrl(ht);
-        if (null !== Lt) return Lt
+    async function FN(NN, nN, eN) {
+      if (null !== NN) {
+        const eN = await nN(),
+          tN = null === eN ? null : NN.textureUrl(eN);
+        if (null !== tN) return tN
       }
-      return ht()
+      return eN()
     }
-    const kt = 0;
+    const fN = 0;
 
-    function mt(tt) {
-      const pt = [Lt.i.ArmourAtlas, Lt.i.LifeformAtlas, Lt.i.GroupAtlas, Lt.i.BlockImage, Lt.i.Particle];
-      tt.reload(pt, (tt => {
-        switch (tt.kind) {
-          case Lt.i.Particle:
-            return tt.index === Lt.l.Item;
-          case Lt.i.LifeformAtlas:
-            return tt.word !== kt;
+    function rN(NN) {
+      const nN = [tN.j.ArmourAtlas, tN.j.LifeformAtlas, tN.j.GroupAtlas, tN.j.BlockImage, tN.j.Particle];
+      NN.reload(nN, (NN => {
+        switch (NN.kind) {
+          case tN.j.Particle:
+            return NN.index === tN.k.Item;
+          case tN.j.LifeformAtlas:
+            return NN.word !== fN;
           default:
             return !0
         }
       }))
     }
   },
-  45546: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Lt,
-      f: () => Ut,
-      g: () => Rt,
-      i: () => At
+  45457: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN,
+      c: () => KN,
+      e: () => ON,
+      h: () => VN
     });
-    const Lt = 1e3;
+    const tN = 1e3;
 
-    function Rt() {
-      Gt((() => {
+    function ON() {
+      HN((() => {
         window.location.reload()
       }))
     }
 
-    function At() {
+    function VN() {
       return new Promise((() => {}))
     }
 
-    function bt(tt) {
-      Gt((() => {
-        window.location.replace(tt(window.location.href))
+    function uN(NN) {
+      HN((() => {
+        window.location.replace(NN(window.location.href))
       }))
     }
 
-    function Ut(tt) {
-      Promise.resolve().then((() => ht(111))).then((pt => {
+    function KN(NN) {
+      Promise.resolve().then((() => eN(133))).then((nN => {
         let {
-          currentUrl: ht
-        } = pt;
-        bt((() => ht.mergeSearchParamsInto(tt)))
+          currentUrl: eN
+        } = nN;
+        uN((() => eN.mergeSearchParamsInto(NN)))
       }), (() => {
-        bt((() => tt))
+        uN((() => NN))
       }))
     }
 
-    function Gt(tt) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => ht(2169))).then((pt => {
+    function HN(NN) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => eN(2152))).then((nN => {
         let {
-          prepareForUnloadWithoutConfirmation: ht
-        } = pt;
+          prepareForUnloadWithoutConfirmation: eN
+        } = nN;
         try {
-          ht()
-        } catch (Lt) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Lt), window.onbeforeunload = null
+          eN()
+        } catch (tN) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", tN), window.onbeforeunload = null
         }
-        tt()
+        NN()
       }), (() => {
-        window.onbeforeunload = null, tt()
-      })) : tt()
+        window.onbeforeunload = null, NN()
+      })) : NN()
     }
   },
-  45518: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => et,
-      f: () => kt
+  45429: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => FN,
+      i: () => fN
     });
-    var Lt = ht(39718),
-      Rt = ht(45494),
-      At = ht(6240),
-      bt = ht(969),
-      Ut = ht(39987),
-      Gt = ht(45524);
-    async function et(tt, pt) {
-      return await Promise.all([(0, At.g)(void 0, !0), (0, bt.j)()]), (0, Gt.e)(), (0, Lt.n)(tt, Rt.f, {
-        ...pt,
-        memoryMaximumBytes: (0, Ut.p)()
+    var tN = eN(39685),
+      ON = eN(45415),
+      VN = eN(6327),
+      uN = eN(997),
+      KN = eN(39967),
+      HN = eN(45433);
+    async function FN(NN, nN) {
+      return await Promise.all([(0, VN.h)(void 0, !0), (0, uN.o)()]), (0, HN.b)(), (0, tN.j)(NN, ON.e, {
+        ...nN,
+        memoryMaximumBytes: (0, KN.m)()
       })
     }
-    async function kt() {
-      return await (0, At.g)(void 0, !0), (0, Lt.q)((0, Ut.p)())
+    async function fN() {
+      return await (0, VN.h)(void 0, !0), (0, tN.l)((0, KN.m)())
     }
   },
-  45558: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Yt,
-      g: () => Tt,
-      j: () => ot,
-      k: () => Qt,
-      m: () => It,
-      n: () => Bt
+  45465: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => JN,
+      h: () => dN,
+      k: () => XN,
+      l: () => gN,
+      p: () => YN,
+      t: () => iN
     });
-    var Lt = ht(833),
-      Rt = ht(22),
-      At = ht(26),
-      bt = ht(5336),
-      Ut = ht(1526),
-      Gt = ht(37345),
-      et = ht(938),
-      kt = ht(97),
-      mt = ht(826);
+    var tN = eN(874),
+      ON = eN(21),
+      VN = eN(27),
+      uN = eN(5421),
+      KN = eN(1542),
+      HN = eN(37328),
+      FN = eN(963),
+      fN = eN(125),
+      rN = eN(867);
 
-    function Tt() {
-      var tt;
-      const pt = (0, bt.N)(),
-        ht = function(tt, pt) {
+    function dN() {
+      var NN;
+      const nN = (0, uN.F)(),
+        eN = function(NN, nN) {
           return {
-            sampleCount: tt.antiAliasing ? 4 : 1,
-            n: (0, bt.D)(tt.pixelScale, pt),
-            pixelated: (0, bt.z)(tt.pixelSmoothing)
+            sampleCount: NN.antiAliasing ? 4 : 1,
+            n: (0, uN.v)(NN.pixelScale, nN),
+            pixelated: (0, uN.t)(NN.pixelSmoothing)
           }
-        }(Rt.b.get("clientEscMenuOptions"), pt);
-      return ht.sampleCount > 1 && (0, Gt.d)() && (ht.sampleCount = 1), ht.n = null !== (tt = (0, Gt.t)()) && void 0 !== tt ? tt : ht.n, Lt.f.includes((0, kt.getSoftwareRenderer)()) && (ht.sampleCount = 1, ht.n = Math.max(ht.n, (0, bt.D)(mt.o.pixelScale, pt))), ht
+        }(ON.d.get("clientEscMenuOptions"), nN);
+      return eN.sampleCount > 1 && (0, HN.b)() && (eN.sampleCount = 1), eN.n = null !== (NN = (0, HN.q)()) && void 0 !== NN ? NN : eN.n, tN.g.includes((0, fN.getSoftwareRenderer)()) && (eN.sampleCount = 1, eN.n = Math.max(eN.n, (0, uN.v)(rN.u.pixelScale, nN))), eN
     }
-    let Ot = null,
-      rt = null;
-    const ft = new Set;
-    let Kt = null;
+    let LN = null,
+      BN = null;
+    const jN = new Set;
+    let TN = null;
 
-    function it() {
-      for (const tt of ft) tt()
+    function hN() {
+      for (const NN of jN) NN()
     }
 
-    function qt() {
-      if (null === Ot) {
-        const tt = document.createElement("div");
-        tt.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", tt.setAttribute("aria-hidden", "true"), document.body.append(tt), rt = tt, Ot = new bt.e(tt, it)
+    function RN() {
+      if (null === LN) {
+        const NN = document.createElement("div");
+        NN.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", NN.setAttribute("aria-hidden", "true"), document.body.append(NN), BN = NN, LN = new uN.d(NN, hN)
       }
-      return Ot
+      return LN
     }
 
-    function ot(tt) {
-      const pt = (0, bt.n)(),
-        [ht, Lt] = qt().size(pt);
-      return (0, bt.i)(ht, Lt, pt, tt.n)
+    function XN(NN) {
+      const nN = (0, uN.o)(),
+        [eN, tN] = RN().size(nN);
+      return (0, uN.j)(eN, tN, nN, NN.n)
     }
 
-    function It(tt) {
-      var pt, ht, Lt, Rt;
-      const At = (0, bt.n)(),
-        [Gt, et] = qt().size(At);
-      if (Gt <= 0 || et <= 0) return null;
-      const kt = (0, bt.i)(Gt, et, At, Tt().n);
-      return (0, bt.h)(tt, kt), tt.style.left = `${null!==(pt=null===(ht=Kt)||void 0===ht?void 0:ht.rect.left)&&void 0!==pt?pt:0}px`, tt.style.top = `${null!==(Lt=null===(Rt=Kt)||void 0===Rt?void 0:Rt.rect.top)&&void 0!==Lt?Lt:0}px`, (0, Ut.Y)(tt.style, Kt), kt
+    function YN(NN) {
+      var nN, eN, tN, ON;
+      const VN = (0, uN.o)(),
+        [HN, FN] = RN().size(VN);
+      if (HN <= 0 || FN <= 0) return null;
+      const fN = (0, uN.j)(HN, FN, VN, dN().n);
+      return (0, uN.h)(NN, fN), NN.style.left = `${null!==(nN=null===(eN=TN)||void 0===eN?void 0:eN.rect.left)&&void 0!==nN?nN:0}px`, NN.style.top = `${null!==(tN=null===(ON=TN)||void 0===ON?void 0:ON.rect.top)&&void 0!==tN?tN:0}px`, (0, KN.fb)(NN.style, TN), fN
     }
 
-    function Qt(tt) {
-      Kt = tt, qt(), (0, Ut.P)(rt.style, tt, ""), it()
+    function gN(NN) {
+      TN = NN, RN(), (0, KN.Y)(BN.style, NN, ""), hN()
     }
 
-    function Yt(tt, pt) {
-      tt.style.imageRendering = (0, bt.O)(pt.pixelated)
+    function JN(NN, nN) {
+      NN.style.imageRendering = (0, uN.J)(nN.pixelated)
     }
 
-    function Bt(tt, pt) {
-      const ht = (0, At.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Yt(tt, Tt()), pt()
+    function iN(NN, nN) {
+      const eN = (0, VN.l)("appManagerUpdated|clientEscMenuOptions", (() => {
+          JN(NN, dN()), nN()
         })),
-        Lt = (0, Gt.G)(pt),
-        Rt = (0, et.l)(pt);
-      return qt(), ft.add(pt), () => {
-        ht(), Lt(), Rt(), ft.delete(pt)
+        tN = (0, HN.E)(nN),
+        ON = (0, FN.m)(nN);
+      return RN(), jN.add(nN), () => {
+        eN(), tN(), ON(), jN.delete(nN)
       }
     }
   },
-  45635: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At
+  45546: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN
     });
-    var Lt = ht(45643),
-      Rt = ht(45628);
-    const At = new class {
-      constructor(tt) {
-        this.pack = tt, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, tt.onWanted((() => {
+    var tN = eN(45555),
+      ON = eN(45538);
+    const VN = new class {
+      constructor(NN) {
+        this.pack = NN, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, NN.onWanted((() => {
           this.release()
         }))
       }
-      setGame(tt) {
-        if (void 0 === tt && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(NN) {
+        if (void 0 === NN && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const pt = this.inGame();
-        if (this.game = tt, this.update(), this.inGame() !== pt)
-          for (const ht of this.gameListeners) ht()
+        const nN = this.inGame();
+        if (this.game = NN, this.update(), this.inGame() !== nN)
+          for (const eN of this.gameListeners) eN()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(tt) {
-        return this.gameListeners.add(tt), () => {
-          this.gameListeners.delete(tt)
+      onGameChange(NN) {
+        return this.gameListeners.add(NN), () => {
+          this.gameListeners.delete(NN)
         }
       }
-      unwantedLeave(tt) {
-        tt && void 0 !== this.game ? this.hold = {
+      unwantedLeave(NN) {
+        NN && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(tt) {
-        null !== tt && tt === this.hold && this.release()
+      releaseHold(NN) {
+        null !== NN && NN === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const tt = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, tt && this.setGame(void 0)
+        const NN = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, NN && this.setGame(void 0)
       }
-      setSettled(tt) {
-        this.settle = tt, this.update()
+      setSettled(NN) {
+        this.settle = NN, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Lt.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, tN.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(Rt.c)
+    }(ON.h)
   },
-  45626: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut,
-      i: () => It,
-      m: () => Gt,
-      p: () => Mt,
-      s: () => mt,
-      u: () => Dt,
-      v: () => jt,
-      w: () => lt
+  45532: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => KN,
+      g: () => YN,
+      h: () => HN,
+      l: () => ZN,
+      m: () => rN,
+      n: () => wN,
+      r: () => GN,
+      t: () => sN
     });
-    var Lt = ht(3050);
-    const Rt = 8388608,
-      At = 1e3,
-      bt = 3e4;
-    class Ut extends Error {
-      constructor(tt, pt, ht) {
-        super(`${"fetch"===tt?"fetching":"decoding"} ${pt} failed`, ht), this.stage = tt, this.source = pt, this.name = "ShellImageError"
+    var tN = eN(3145);
+    const ON = 8388608,
+      VN = 1e3,
+      uN = 3e4;
+    class KN extends Error {
+      constructor(NN, nN, eN) {
+        super(`${"fetch"===NN?"fetching":"decoding"} ${nN} failed`, eN), this.stage = NN, this.source = nN, this.name = "ShellImageError"
       }
     }
-    async function Gt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.J,
-        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Tt(await et(tt, pt), "string" === typeof tt ? tt : null, ht)
+    async function HN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.L,
+        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return dN(await FN(NN, nN), "string" === typeof NN ? NN : null, eN)
     }
-    async function et(tt, pt) {
-      if ("string" !== typeof tt) return tt;
+    async function FN(NN, nN) {
+      if ("string" !== typeof NN) return NN;
       try {
-        return await pt(tt)
-      } catch (ht) {
-        throw new Ut("fetch", tt, {
-          cause: ht
+        return await nN(NN)
+      } catch (eN) {
+        throw new KN("fetch", NN, {
+          cause: eN
         })
       }
     }
-    let kt = null;
+    let fN = null;
 
-    function mt(tt) {
-      kt = tt
+    function rN(NN) {
+      fN = NN
     }
-    async function Tt(tt, pt, ht) {
-      const Lt = kt,
-        Rt = null === Lt ? 0 : performance.now();
-      let At, bt = 0;
+    async function dN(NN, nN, eN) {
+      const tN = fN,
+        ON = null === tN ? 0 : performance.now();
+      let VN, uN = 0;
       try {
-        const pt = new Blob([tt.slice()], {
+        const nN = new Blob([NN.slice()], {
             type: "image/png"
           }),
-          Rt = createImageBitmap(pt, {
+          ON = createImageBitmap(nN, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: ht
+            imageOrientation: eN
           });
-        bt = null === Lt ? 0 : performance.now(), At = await Rt
-      } catch (Gt) {
-        throw new Ut("decode", null !== pt && void 0 !== pt ? pt : `${tt.byteLength} bytes`, {
-          cause: Gt
+        uN = null === tN ? 0 : performance.now(), VN = await ON
+      } catch (HN) {
+        throw new KN("decode", null !== nN && void 0 !== nN ? nN : `${NN.byteLength} bytes`, {
+          cause: HN
         })
       }
-      if (null !== Lt) try {
-        Lt({
-          url: pt,
-          bytes: tt.byteLength,
-          width: At.width,
-          height: At.height,
-          startMs: Rt,
-          returnedMs: bt,
+      if (null !== tN) try {
+        tN({
+          url: nN,
+          bytes: NN.byteLength,
+          width: VN.width,
+          height: VN.height,
+          startMs: ON,
+          returnedMs: uN,
           resolvedMs: performance.now()
         })
-      } catch (et) {
-        console.warn("an image decode listener threw", et)
+      } catch (FN) {
+        console.warn("an image decode listener threw", FN)
       }
-      return At
+      return VN
     }
-    let Ot = null;
-    const rt = new Map;
-    let ft = 1;
-    const Kt = new Map,
-      it = new Map,
-      qt = new Map;
-    let ot = null;
+    let LN = null;
+    const BN = new Map;
+    let jN = 1;
+    const TN = new Map,
+      hN = new Map,
+      RN = new Map;
+    let XN = null;
 
-    function It(tt) {
-      var pt;
-      if (Ot = tt, null !== tt) {
-        null === (pt = tt.eUt) || void 0 === pt || pt.call(tt, Bt);
-        for (const [pt, ht] of rt) Qt(tt, pt, ht);
-        rt.clear()
+    function YN(NN) {
+      var nN;
+      if (LN = NN, null !== NN) {
+        null === (nN = NN.quN) || void 0 === nN || nN.call(NN, iN);
+        for (const [nN, eN] of BN) gN(NN, nN, eN);
+        BN.clear()
       }
     }
 
-    function Qt(tt, pt, ht) {
-      Kt.has(pt) && void 0 !== tt.OUt ? tt.OUt(pt, ht) : tt.kUt(pt, ht)
+    function gN(NN, nN, eN) {
+      TN.has(nN) && void 0 !== NN.nKN ? NN.nKN(nN, eN) : NN.AuN(nN, eN)
     }
 
-    function Yt(tt, pt) {
-      Ot ? Qt(Ot, tt, pt) : rt.set(tt, pt)
+    function JN(NN, nN) {
+      LN ? gN(LN, NN, nN) : BN.set(NN, nN)
     }
 
-    function Bt(tt) {
-      const pt = Kt.get(tt);
-      void 0 === pt || pt.decoding || (pt.decoding = !0, Tt(pt.bytes, pt.url, pt.orientation).then((ht => {
-        pt.decoding = !1, Kt.get(tt) === pt ? (pt.failures = 0, Yt(tt, ht)) : ht.close()
-      }), (ht => {
-        pt.decoding = !1, pt.failures++, 1 === pt.failures && console.warn(`shellImages: decoding image ${tt} again failed; trying again until it decodes`, ht), setTimeout((() => {
-          Bt(tt)
-        }), Math.min(At * 2 ** (pt.failures - 1), bt))
+    function iN(NN) {
+      const nN = TN.get(NN);
+      void 0 === nN || nN.decoding || (nN.decoding = !0, dN(nN.bytes, nN.url, nN.orientation).then((eN => {
+        nN.decoding = !1, TN.get(NN) === nN ? (nN.failures = 0, JN(NN, eN)) : eN.close()
+      }), (eN => {
+        nN.decoding = !1, nN.failures++, 1 === nN.failures && console.warn(`shellImages: decoding image ${NN} again failed; trying again until it decodes`, eN), setTimeout((() => {
+          iN(NN)
+        }), Math.min(VN * 2 ** (nN.failures - 1), uN))
       })))
     }
 
-    function Dt(tt) {
-      const pt = ft++;
-      return Yt(pt, tt), pt
+    function wN(NN) {
+      const nN = jN++;
+      return JN(nN, NN), nN
     }
-    async function Mt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt.J,
-        Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        At = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (At && "string" === typeof pt && function() {
-          if (null === ot) {
+    async function ZN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN.L,
+        ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        VN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (VN && "string" === typeof nN && function() {
+          if (null === XN) {
             if ("undefined" === typeof window) return !1;
-            let tt = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === tt) try {
-              tt = window.localStorage.getItem("labAtlasReuse")
+            let NN = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === NN) try {
+              NN = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            ot = "off" !== tt
+            XN = "off" !== NN
           }
-          return ot
+          return XN
         }()) {
-        const Lt = function(tt, pt, ht, Lt) {
-          const Rt = `${ht} ${tt}`,
-            At = it.get(Rt);
-          if (void 0 === At) {
-            const At = {
-              key: Rt,
-              holders: new Set([Lt]),
-              loaded: Ct(tt, pt, ht, !0)
+        const tN = function(NN, nN, eN, tN) {
+          const ON = `${eN} ${NN}`,
+            VN = hN.get(ON);
+          if (void 0 === VN) {
+            const VN = {
+              key: ON,
+              holders: new Set([tN]),
+              loaded: bN(NN, nN, eN, !0)
             };
-            return it.set(Rt, At), At.loaded.then((tt => {
-              qt.set(tt.id, At)
+            return hN.set(ON, VN), VN.loaded.then((NN => {
+              RN.set(NN.id, VN)
             }), (() => {
-              it.get(Rt) === At && it.delete(Rt)
-            })), At.loaded
+              hN.get(ON) === VN && hN.delete(ON)
+            })), VN.loaded
           }
-          if (At.holders.has(Lt)) return null;
-          return At.holders.add(Lt), At.loaded.catch((() => Ct(tt, pt, ht, !0)))
-        }(pt, ht, Rt, tt);
-        if (null !== Lt) return Lt
+          if (VN.holders.has(tN)) return null;
+          return VN.holders.add(tN), VN.loaded.catch((() => bN(NN, nN, eN, !0)))
+        }(nN, eN, ON, NN);
+        if (null !== tN) return tN
       }
-      return Ct(pt, ht, Rt, At)
+      return bN(nN, eN, ON, VN)
     }
-    async function Ct(tt, pt, ht, Lt) {
-      const At = "string" === typeof tt ? tt : null,
-        bt = await et(tt, pt),
-        Ut = await Tt(bt, At, ht),
+    async function bN(NN, nN, eN, tN) {
+      const VN = "string" === typeof NN ? NN : null,
+        uN = await FN(NN, nN),
+        KN = await dN(uN, VN, eN),
         {
-          width: Gt,
-          height: kt
-        } = Ut,
-        mt = ft++;
-      return Lt && Gt * kt * 4 >= Rt && Kt.set(mt, {
-        bytes: bt.slice(),
-        url: At,
-        orientation: ht,
+          width: HN,
+          height: fN
+        } = KN,
+        rN = jN++;
+      return tN && HN * fN * 4 >= ON && TN.set(rN, {
+        bytes: uN.slice(),
+        url: VN,
+        orientation: eN,
         decoding: !1,
         failures: 0
-      }), Yt(mt, Ut), {
-        id: mt,
-        width: Gt,
-        height: kt
+      }), JN(rN, KN), {
+        id: rN,
+        width: HN,
+        height: fN
       }
     }
 
-    function jt(tt, pt) {
-      const ht = qt.get(pt);
-      void 0 !== ht && (!ht.holders.delete(tt) || ht.holders.size > 0) || Xt(pt)
+    function GN(NN, nN) {
+      const eN = RN.get(nN);
+      void 0 !== eN && (!eN.holders.delete(NN) || eN.holders.size > 0) || cN(nN)
     }
 
-    function lt(tt) {
-      const pt = qt.get(tt);
-      void 0 !== pt && pt.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${tt} is shared: releaseHeldImage releases it once its last holder does`) : Xt(tt)
+    function sN(NN) {
+      const nN = RN.get(NN);
+      void 0 !== nN && nN.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${NN} is shared: releaseHeldImage releases it once its last holder does`) : cN(NN)
     }
 
-    function Xt(tt) {
-      var pt;
-      const ht = qt.get(tt);
-      void 0 !== ht && (qt.delete(tt), it.get(ht.key) === ht && it.delete(ht.key)), Kt.delete(tt);
-      const Lt = rt.get(tt);
-      if (Lt) return Lt.close(), void rt.delete(tt);
-      null === (pt = Ot) || void 0 === pt || pt.rUt(tt)
+    function cN(NN) {
+      var nN;
+      const eN = RN.get(NN);
+      void 0 !== eN && (RN.delete(NN), hN.get(eN.key) === eN && hN.delete(eN.key)), TN.delete(NN);
+      const tN = BN.get(NN);
+      if (tN) return tN.close(), void BN.delete(NN);
+      null === (nN = LN) || void 0 === nN || nN.eKN(NN)
     }
   },
-  45509: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/bloxd_wasm_models_bg.547fdca1edfaa9779745.wasm"
+  45424: (NN, nN, eN) => {
+    NN.exports = eN.p + "static/media/bloxd_wasm_models_bg.305483d82c834c869c2c.wasm"
   },
-  45502: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/bloxd_wasm_workers_bg.8ca00e8925505873701d.wasm"
+  45419: (NN, nN, eN) => {
+    NN.exports = eN.p + "static/media/bloxd_wasm_workers_bg.8d33157de0e83fef31cd.wasm"
   },
-  42186: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  42194: NN => {
+    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  42176: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  42182: NN => {
+    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  42192: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  42197: NN => {
+    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  42170: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  42180: NN => {
+    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  42178: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  42185: NN => {
+    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  45494: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt,
-      f: () => Lt
+  45415: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      e: () => tN
     });
-    const Lt = {
+    const tN = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new ht.U(ht(45502))
+        return new eN.U(eN(45419))
       }
     };
-    const Rt = {
+    const ON = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new ht.U(ht(45509))
+        return new eN.U(eN(45424))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

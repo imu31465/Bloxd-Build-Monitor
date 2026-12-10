@@ -1,36 +1,36 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  37189: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      FORMER_BLOCK_IMAGE_NAMES: () => Lt.c,
-      textureAnimationData: () => Rt.r,
-      textureNameToIndex: () => Rt.s
+  37221: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      FORMER_BLOCK_IMAGE_NAMES: () => tN.c,
+      textureAnimationData: () => ON.z,
+      textureNameToIndex: () => ON.C
     });
-    var Lt = ht(37192),
-      Rt = ht(11932)
+    var tN = eN(37227),
+      ON = eN(12141)
   },
-  12051: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt,
-      c: () => At
+  12255: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      h: () => VN
     });
-    var Lt = ht(11984);
-    const Rt = "Air",
-      At = Object.freeze(new Lt.f(Rt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var tN = eN(12191);
+    const ON = "Air",
+      VN = Object.freeze(new tN.h(ON, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  37192: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt,
-      f: () => Rt
+  37227: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN,
+      g: () => ON
     });
-    const Lt = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((tt => [tt, `${tt}_block`])));
+    const tN = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((NN => [NN, `${NN}_block`])));
 
-    function Rt(tt) {
-      var pt;
-      return null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : tt
+    function ON(NN) {
+      var nN;
+      return null !== (nN = tN.get(NN)) && void 0 !== nN ? nN : NN
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

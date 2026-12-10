@@ -1,12 +1,12 @@
 export const id = 304;
 export const ids = [304];
 export const modules = {
-  41251: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt
+  41274: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON
     });
-    var Lt = ht(41258);
-    class Rt {
+    var tN = eN(41280);
+    class ON {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,178 +14,178 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    Rt.Instances = [], Rt.OnEnginesDisposedObservable = new Lt.c, Rt._LastCreatedScene = null, Rt.UseFallbackTexture = !0, Rt.FallbackTexture = ""
+    ON.Instances = [], ON.OnEnginesDisposedObservable = new tN.c, ON._LastCreatedScene = null, ON.UseFallbackTexture = !0, ON.FallbackTexture = ""
   },
-  41246: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt
+  41269: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => tN
     });
-    class Lt {
-      static SetMatrixPrecision(tt) {
-        if (Lt.MatrixTrackPrecisionChange = !1, tt && !Lt.MatrixUse64Bits && Lt.MatrixTrackedMatrices)
-          for (let pt = 0; pt < Lt.MatrixTrackedMatrices.length; ++pt) {
-            const tt = Lt.MatrixTrackedMatrices[pt],
-              ht = tt._m;
-            tt._m = new Array(16);
-            for (let pt = 0; pt < 16; ++pt) tt._m[pt] = ht[pt]
+    class tN {
+      static SetMatrixPrecision(NN) {
+        if (tN.MatrixTrackPrecisionChange = !1, NN && !tN.MatrixUse64Bits && tN.MatrixTrackedMatrices)
+          for (let nN = 0; nN < tN.MatrixTrackedMatrices.length; ++nN) {
+            const NN = tN.MatrixTrackedMatrices[nN],
+              eN = NN._m;
+            NN._m = new Array(16);
+            for (let nN = 0; nN < 16; ++nN) NN._m[nN] = eN[nN]
           }
-        Lt.MatrixUse64Bits = tt, Lt.MatrixCurrentType = Lt.MatrixUse64Bits ? Array : Float32Array, Lt.MatrixTrackedMatrices = null
+        tN.MatrixUse64Bits = NN, tN.MatrixCurrentType = tN.MatrixUse64Bits ? Array : Float32Array, tN.MatrixTrackedMatrices = null
       }
     }
-    Lt.MatrixUse64Bits = !1, Lt.MatrixTrackPrecisionChange = !0, Lt.MatrixCurrentType = Float32Array, Lt.MatrixTrackedMatrices = []
+    tN.MatrixUse64Bits = !1, tN.MatrixTrackPrecisionChange = !0, tN.MatrixCurrentType = Float32Array, tN.MatrixTrackedMatrices = []
   },
-  41274: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Ut,
-      f: () => et,
-      i: () => Gt,
-      m: () => Lt,
-      q: () => At,
-      t: () => bt
+  41297: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      f: () => FN,
+      j: () => HN,
+      k: () => tN,
+      o: () => VN,
+      q: () => uN
     });
-    class Lt {}
+    class tN {}
 
-    function Rt(tt) {
-      tt.updateFlag = Lt._UpdateFlagSeed++
+    function ON(NN) {
+      NN.updateFlag = tN._UpdateFlagSeed++
     }
 
-    function At(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const Rt = tt.bUt(),
-        At = pt.bUt(),
-        bt = Rt[0],
-        Ut = Rt[1],
-        Gt = Rt[2],
-        et = Rt[3],
-        kt = Rt[4],
-        mt = Rt[5],
-        Tt = Rt[6],
-        Ot = Rt[7],
-        rt = Rt[8],
-        ft = Rt[9],
-        Kt = Rt[10],
-        it = Rt[11],
-        qt = Rt[12],
-        ot = Rt[13],
-        It = Rt[14],
-        Qt = Rt[15],
-        Yt = At[0],
-        Bt = At[1],
-        Dt = At[2],
-        Mt = At[3],
-        Ct = At[4],
-        jt = At[5],
-        lt = At[6],
-        Xt = At[7],
-        st = At[8],
-        dt = At[9],
-        Wt = At[10],
-        ut = At[11],
-        Pt = At[12],
-        gt = At[13],
-        Ft = At[14],
-        nt = At[15];
-      ht[Lt] = bt * Yt + Ut * Ct + Gt * st + et * Pt, ht[Lt + 1] = bt * Bt + Ut * jt + Gt * dt + et * gt, ht[Lt + 2] = bt * Dt + Ut * lt + Gt * Wt + et * Ft, ht[Lt + 3] = bt * Mt + Ut * Xt + Gt * ut + et * nt, ht[Lt + 4] = kt * Yt + mt * Ct + Tt * st + Ot * Pt, ht[Lt + 5] = kt * Bt + mt * jt + Tt * dt + Ot * gt, ht[Lt + 6] = kt * Dt + mt * lt + Tt * Wt + Ot * Ft, ht[Lt + 7] = kt * Mt + mt * Xt + Tt * ut + Ot * nt, ht[Lt + 8] = rt * Yt + ft * Ct + Kt * st + it * Pt, ht[Lt + 9] = rt * Bt + ft * jt + Kt * dt + it * gt, ht[Lt + 10] = rt * Dt + ft * lt + Kt * Wt + it * Ft, ht[Lt + 11] = rt * Mt + ft * Xt + Kt * ut + it * nt, ht[Lt + 12] = qt * Yt + ot * Ct + It * st + Qt * Pt, ht[Lt + 13] = qt * Bt + ot * jt + It * dt + Qt * gt, ht[Lt + 14] = qt * Dt + ot * lt + It * Wt + Qt * Ft, ht[Lt + 15] = qt * Mt + ot * Xt + It * ut + Qt * nt
+    function VN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const ON = NN.muN(),
+        VN = nN.muN(),
+        uN = ON[0],
+        KN = ON[1],
+        HN = ON[2],
+        FN = ON[3],
+        fN = ON[4],
+        rN = ON[5],
+        dN = ON[6],
+        LN = ON[7],
+        BN = ON[8],
+        jN = ON[9],
+        TN = ON[10],
+        hN = ON[11],
+        RN = ON[12],
+        XN = ON[13],
+        YN = ON[14],
+        gN = ON[15],
+        JN = VN[0],
+        iN = VN[1],
+        wN = VN[2],
+        ZN = VN[3],
+        bN = VN[4],
+        GN = VN[5],
+        sN = VN[6],
+        cN = VN[7],
+        oN = VN[8],
+        yN = VN[9],
+        CN = VN[10],
+        MN = VN[11],
+        DN = VN[12],
+        pN = VN[13],
+        vN = VN[14],
+        IN = VN[15];
+      eN[tN] = uN * JN + KN * bN + HN * oN + FN * DN, eN[tN + 1] = uN * iN + KN * GN + HN * yN + FN * pN, eN[tN + 2] = uN * wN + KN * sN + HN * CN + FN * vN, eN[tN + 3] = uN * ZN + KN * cN + HN * MN + FN * IN, eN[tN + 4] = fN * JN + rN * bN + dN * oN + LN * DN, eN[tN + 5] = fN * iN + rN * GN + dN * yN + LN * pN, eN[tN + 6] = fN * wN + rN * sN + dN * CN + LN * vN, eN[tN + 7] = fN * ZN + rN * cN + dN * MN + LN * IN, eN[tN + 8] = BN * JN + jN * bN + TN * oN + hN * DN, eN[tN + 9] = BN * iN + jN * GN + TN * yN + hN * pN, eN[tN + 10] = BN * wN + jN * sN + TN * CN + hN * vN, eN[tN + 11] = BN * ZN + jN * cN + TN * MN + hN * IN, eN[tN + 12] = RN * JN + XN * bN + YN * oN + gN * DN, eN[tN + 13] = RN * iN + XN * GN + YN * yN + gN * pN, eN[tN + 14] = RN * wN + XN * sN + YN * CN + gN * vN, eN[tN + 15] = RN * ZN + XN * cN + YN * MN + gN * IN
     }
 
-    function bt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      At(tt, pt, ht.bUt(), Lt), Rt(ht)
+    function uN(NN, nN, eN) {
+      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      VN(NN, nN, eN.muN(), tN), ON(eN)
     }
 
-    function Ut(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Lt = tt.bUt();
-      pt[ht] = Lt[0], pt[ht + 1] = Lt[1], pt[ht + 2] = Lt[2], pt[ht + 3] = Lt[3], pt[ht + 4] = Lt[4], pt[ht + 5] = Lt[5], pt[ht + 6] = Lt[6], pt[ht + 7] = Lt[7], pt[ht + 8] = Lt[8], pt[ht + 9] = Lt[9], pt[ht + 10] = Lt[10], pt[ht + 11] = Lt[11], pt[ht + 12] = Lt[12], pt[ht + 13] = Lt[13], pt[ht + 14] = Lt[14], pt[ht + 15] = Lt[15]
+    function KN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const tN = NN.muN();
+      nN[eN] = tN[0], nN[eN + 1] = tN[1], nN[eN + 2] = tN[2], nN[eN + 3] = tN[3], nN[eN + 4] = tN[4], nN[eN + 5] = tN[5], nN[eN + 6] = tN[6], nN[eN + 7] = tN[7], nN[eN + 8] = tN[8], nN[eN + 9] = tN[9], nN[eN + 10] = tN[10], nN[eN + 11] = tN[11], nN[eN + 12] = tN[12], nN[eN + 13] = tN[13], nN[eN + 14] = tN[14], nN[eN + 15] = tN[15]
     }
 
-    function Gt(tt, pt) {
-      const ht = et(tt, pt.bUt());
-      return ht && Rt(pt), ht
+    function HN(NN, nN) {
+      const eN = FN(NN, nN.muN());
+      return eN && ON(nN), eN
     }
 
-    function et(tt, pt) {
-      const ht = tt.bUt(),
-        Lt = ht[0],
-        Rt = ht[1],
-        At = ht[2],
-        bt = ht[3],
-        Ut = ht[4],
-        Gt = ht[5],
-        et = ht[6],
-        kt = ht[7],
-        mt = ht[8],
-        Tt = ht[9],
-        Ot = ht[10],
-        rt = ht[11],
-        ft = ht[12],
-        Kt = ht[13],
-        it = ht[14],
-        qt = ht[15],
-        ot = Ot * qt - it * rt,
-        It = Tt * qt - Kt * rt,
-        Qt = Tt * it - Kt * Ot,
-        Yt = mt * qt - ft * rt,
-        Bt = mt * it - Ot * ft,
-        Dt = mt * Kt - ft * Tt,
-        Mt = +(Gt * ot - et * It + kt * Qt),
-        Ct = -(Ut * ot - et * Yt + kt * Bt),
-        jt = +(Ut * It - Gt * Yt + kt * Dt),
-        lt = -(Ut * Qt - Gt * Bt + et * Dt),
-        Xt = Lt * Mt + Rt * Ct + At * jt + bt * lt;
-      if (0 === Xt) return !1;
-      const st = 1 / Xt,
-        dt = et * qt - it * kt,
-        Wt = Gt * qt - Kt * kt,
-        ut = Gt * it - Kt * et,
-        Pt = Ut * qt - ft * kt,
-        gt = Ut * it - ft * et,
-        Ft = Ut * Kt - ft * Gt,
-        nt = et * rt - Ot * kt,
-        vt = Gt * rt - Tt * kt,
-        Zt = Gt * Ot - Tt * et,
-        yt = Ut * rt - mt * kt,
-        Nt = Ut * Ot - mt * et,
-        wt = Ut * Tt - mt * Gt,
-        xt = -(Rt * ot - At * It + bt * Qt),
-        Ht = +(Lt * ot - At * Yt + bt * Bt),
-        Vt = -(Lt * It - Rt * Yt + bt * Dt),
-        ct = +(Lt * Qt - Rt * Bt + At * Dt),
-        zt = +(Rt * dt - At * Wt + bt * ut),
-        Et = -(Lt * dt - At * Pt + bt * gt),
-        St = +(Lt * Wt - Rt * Pt + bt * Ft),
-        Jt = -(Lt * ut - Rt * gt + At * Ft),
-        tp = -(Rt * nt - At * vt + bt * Zt),
-        pp = +(Lt * nt - At * yt + bt * Nt),
-        hp = -(Lt * vt - Rt * yt + bt * wt),
-        Lp = +(Lt * Zt - Rt * Nt + At * wt);
-      return pt[0] = Mt * st, pt[1] = xt * st, pt[2] = zt * st, pt[3] = tp * st, pt[4] = Ct * st, pt[5] = Ht * st, pt[6] = Et * st, pt[7] = pp * st, pt[8] = jt * st, pt[9] = Vt * st, pt[10] = St * st, pt[11] = hp * st, pt[12] = lt * st, pt[13] = ct * st, pt[14] = Jt * st, pt[15] = Lp * st, !0
+    function FN(NN, nN) {
+      const eN = NN.muN(),
+        tN = eN[0],
+        ON = eN[1],
+        VN = eN[2],
+        uN = eN[3],
+        KN = eN[4],
+        HN = eN[5],
+        FN = eN[6],
+        fN = eN[7],
+        rN = eN[8],
+        dN = eN[9],
+        LN = eN[10],
+        BN = eN[11],
+        jN = eN[12],
+        TN = eN[13],
+        hN = eN[14],
+        RN = eN[15],
+        XN = LN * RN - hN * BN,
+        YN = dN * RN - TN * BN,
+        gN = dN * hN - TN * LN,
+        JN = rN * RN - jN * BN,
+        iN = rN * hN - LN * jN,
+        wN = rN * TN - jN * dN,
+        ZN = +(HN * XN - FN * YN + fN * gN),
+        bN = -(KN * XN - FN * JN + fN * iN),
+        GN = +(KN * YN - HN * JN + fN * wN),
+        sN = -(KN * gN - HN * iN + FN * wN),
+        cN = tN * ZN + ON * bN + VN * GN + uN * sN;
+      if (0 === cN) return !1;
+      const oN = 1 / cN,
+        yN = FN * RN - hN * fN,
+        CN = HN * RN - TN * fN,
+        MN = HN * hN - TN * FN,
+        DN = KN * RN - jN * fN,
+        pN = KN * hN - jN * FN,
+        vN = KN * TN - jN * HN,
+        IN = FN * BN - LN * fN,
+        SN = HN * BN - dN * fN,
+        kN = HN * LN - dN * FN,
+        UN = KN * BN - rN * fN,
+        QN = KN * LN - rN * FN,
+        lN = KN * dN - rN * HN,
+        xN = -(ON * XN - VN * YN + uN * gN),
+        aN = +(tN * XN - VN * JN + uN * iN),
+        PN = -(tN * YN - ON * JN + uN * wN),
+        EN = +(tN * gN - ON * iN + VN * wN),
+        mN = +(ON * yN - VN * CN + uN * MN),
+        WN = -(tN * yN - VN * DN + uN * pN),
+        zN = +(tN * CN - ON * DN + uN * vN),
+        qN = -(tN * MN - ON * pN + VN * vN),
+        AN = -(ON * IN - VN * SN + uN * kN),
+        Nn = +(tN * IN - VN * UN + uN * QN),
+        nn = -(tN * SN - ON * UN + uN * lN),
+        en = +(tN * kN - ON * QN + VN * lN);
+      return nN[0] = ZN * oN, nN[1] = xN * oN, nN[2] = mN * oN, nN[3] = AN * oN, nN[4] = bN * oN, nN[5] = aN * oN, nN[6] = WN * oN, nN[7] = Nn * oN, nN[8] = GN * oN, nN[9] = PN * oN, nN[10] = zN * oN, nN[11] = nn * oN, nN[12] = sN * oN, nN[13] = EN * oN, nN[14] = qN * oN, nN[15] = en * oN, !0
     }
-    Lt._UpdateFlagSeed = 0
+    tN._UpdateFlagSeed = 0
   },
-  41225: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => ft,
-      g: () => rt,
-      k: () => It,
-      n: () => it,
-      p: () => mt,
-      s: () => Tt,
-      w: () => Ot
+  41256: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => jN,
+      f: () => BN,
+      i: () => YN,
+      m: () => hN,
+      p: () => rN,
+      q: () => dN,
+      s: () => LN
     });
-    var Lt = ht(41232),
-      Rt = ht(41239),
-      At = ht(41246),
-      bt = ht(41251),
-      Ut = ht(41267),
-      Gt = ht(41274),
-      et = ht(41278);
-    const kt = tt => parseInt(tt.toString().replace(/\W/g, ""));
-    class mt {
+    var tN = eN(41263),
+      ON = eN(41267),
+      VN = eN(41269),
+      uN = eN(41274),
+      KN = eN(41289),
+      HN = eN(41297),
+      FN = eN(41304);
+    const fN = NN => parseInt(NN.toString().replace(/\W/g, ""));
+    class rN {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = tt, this.y = pt
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = NN, this.y = nN
       }
       toString() {
         return `{X: ${this.x} Y: ${this.y}}`
@@ -194,145 +194,145 @@ export const modules = {
         return "Vector2"
       }
       getHashCode() {
-        let tt = kt(this.x);
-        return tt = 397 * tt ^ kt(this.y), tt
+        let NN = fN(this.x);
+        return NN = 397 * NN ^ fN(this.y), NN
       }
-      toArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tt[pt] = this.x, tt[pt + 1] = this.y, this
+      toArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return NN[nN] = this.x, NN[nN + 1] = this.y, this
       }
-      Gm(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return mt.FromArrayToRef(tt, pt, this), this
+      Br(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return rN.FromArrayToRef(NN, nN, this), this
       }
-      bUt() {
+      muN() {
         return [this.x, this.y]
       }
-      Jw(tt) {
-        return this.x = tt.x, this.y = tt.y, this
+      bS(NN) {
+        return this.x = NN.x, this.y = NN.y, this
       }
-      MLt(tt, pt) {
-        return this.x = tt, this.y = pt, this
+      RtN(NN, nN) {
+        return this.x = NN, this.y = nN, this
       }
-      set(tt, pt) {
-        return this.MLt(tt, pt)
+      set(NN, nN) {
+        return this.RtN(NN, nN)
       }
-      Eht(tt) {
-        return this.MLt(tt, tt)
+      QeN(NN) {
+        return this.RtN(NN, NN)
       }
-      add(tt) {
-        return new mt(this.x + tt.x, this.y + tt.y)
+      add(NN) {
+        return new rN(this.x + NN.x, this.y + NN.y)
       }
-      addToRef(tt, pt) {
-        return pt.x = this.x + tt.x, pt.y = this.y + tt.y, pt
+      addToRef(NN, nN) {
+        return nN.x = this.x + NN.x, nN.y = this.y + NN.y, nN
       }
-      addInPlace(tt) {
-        return this.x += tt.x, this.y += tt.y, this
+      addInPlace(NN) {
+        return this.x += NN.x, this.y += NN.y, this
       }
-      addInPlaceFromFloats(tt, pt) {
-        return this.x += tt, this.y += pt, this
+      addInPlaceFromFloats(NN, nN) {
+        return this.x += NN, this.y += nN, this
       }
-      addVector3(tt) {
-        return new mt(this.x + tt.x, this.y + tt.y)
+      addVector3(NN) {
+        return new rN(this.x + NN.x, this.y + NN.y)
       }
-      subtract(tt) {
-        return new mt(this.x - tt.x, this.y - tt.y)
+      subtract(NN) {
+        return new rN(this.x - NN.x, this.y - NN.y)
       }
-      subtractToRef(tt, pt) {
-        return pt.x = this.x - tt.x, pt.y = this.y - tt.y, pt
+      subtractToRef(NN, nN) {
+        return nN.x = this.x - NN.x, nN.y = this.y - NN.y, nN
       }
-      Ikt(tt) {
-        return this.x -= tt.x, this.y -= tt.y, this
+      IFN(NN) {
+        return this.x -= NN.x, this.y -= NN.y, this
       }
-      multiplyInPlace(tt) {
-        return this.x *= tt.x, this.y *= tt.y, this
+      multiplyInPlace(NN) {
+        return this.x *= NN.x, this.y *= NN.y, this
       }
-      multiply(tt) {
-        return new mt(this.x * tt.x, this.y * tt.y)
+      multiply(NN) {
+        return new rN(this.x * NN.x, this.y * NN.y)
       }
-      multiplyToRef(tt, pt) {
-        return pt.x = this.x * tt.x, pt.y = this.y * tt.y, pt
+      multiplyToRef(NN, nN) {
+        return nN.x = this.x * NN.x, nN.y = this.y * NN.y, nN
       }
-      multiplyByFloats(tt, pt) {
-        return new mt(this.x * tt, this.y * pt)
+      multiplyByFloats(NN, nN) {
+        return new rN(this.x * NN, this.y * nN)
       }
-      divide(tt) {
-        return new mt(this.x / tt.x, this.y / tt.y)
+      divide(NN) {
+        return new rN(this.x / NN.x, this.y / NN.y)
       }
-      divideToRef(tt, pt) {
-        return pt.x = this.x / tt.x, pt.y = this.y / tt.y, pt
+      divideToRef(NN, nN) {
+        return nN.x = this.x / NN.x, nN.y = this.y / NN.y, nN
       }
-      divideInPlace(tt) {
-        return this.x = this.x / tt.x, this.y = this.y / tt.y, this
+      divideInPlace(NN) {
+        return this.x = this.x / NN.x, this.y = this.y / NN.y, this
       }
-      minimizeInPlace(tt) {
-        return this.minimizeInPlaceFromFloats(tt.x, tt.y)
+      minimizeInPlace(NN) {
+        return this.minimizeInPlaceFromFloats(NN.x, NN.y)
       }
-      maximizeInPlace(tt) {
-        return this.maximizeInPlaceFromFloats(tt.x, tt.y)
+      maximizeInPlace(NN) {
+        return this.maximizeInPlaceFromFloats(NN.x, NN.y)
       }
-      minimizeInPlaceFromFloats(tt, pt) {
-        return this.x = Math.min(tt, this.x), this.y = Math.min(pt, this.y), this
+      minimizeInPlaceFromFloats(NN, nN) {
+        return this.x = Math.min(NN, this.x), this.y = Math.min(nN, this.y), this
       }
-      maximizeInPlaceFromFloats(tt, pt) {
-        return this.x = Math.max(tt, this.x), this.y = Math.max(pt, this.y), this
+      maximizeInPlaceFromFloats(NN, nN) {
+        return this.x = Math.max(NN, this.x), this.y = Math.max(nN, this.y), this
       }
-      subtractFromFloats(tt, pt) {
-        return new mt(this.x - tt, this.y - pt)
+      subtractFromFloats(NN, nN) {
+        return new rN(this.x - NN, this.y - nN)
       }
-      subtractFromFloatsToRef(tt, pt, ht) {
-        return ht.x = this.x - tt, ht.y = this.y - pt, ht
+      subtractFromFloatsToRef(NN, nN, eN) {
+        return eN.x = this.x - NN, eN.y = this.y - nN, eN
       }
-      Of() {
-        return new mt(-this.x, -this.y)
+      TT() {
+        return new rN(-this.x, -this.y)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this
       }
-      negateToRef(tt) {
-        return tt.x = -this.x, tt.y = -this.y, tt
+      negateToRef(NN) {
+        return NN.x = -this.x, NN.y = -this.y, NN
       }
-      scaleInPlace(tt) {
-        return this.x *= tt, this.y *= tt, this
+      scaleInPlace(NN) {
+        return this.x *= NN, this.y *= NN, this
       }
-      scale(tt) {
-        return new mt(this.x * tt, this.y * tt)
+      scale(NN) {
+        return new rN(this.x * NN, this.y * NN)
       }
-      scaleToRef(tt, pt) {
-        return pt.x = this.x * tt, pt.y = this.y * tt, pt
+      scaleToRef(NN, nN) {
+        return nN.x = this.x * NN, nN.y = this.y * NN, nN
       }
-      scaleAndAddToRef(tt, pt) {
-        return pt.x += this.x * tt, pt.y += this.y * tt, pt
+      scaleAndAddToRef(NN, nN) {
+        return nN.x += this.x * NN, nN.y += this.y * NN, nN
       }
-      equals(tt) {
-        return tt && this.x === tt.x && this.y === tt.y
+      equals(NN) {
+        return NN && this.x === NN.x && this.y === NN.y
       }
-      equalsWithEpsilon(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.d;
-        return tt && (0, Ut.WithinEpsilon)(this.x, tt.x, pt) && (0, Ut.WithinEpsilon)(this.y, tt.y, pt)
+      equalsWithEpsilon(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.e;
+        return NN && (0, KN.WithinEpsilon)(this.x, NN.x, nN) && (0, KN.WithinEpsilon)(this.y, NN.y, nN)
       }
-      Jkt(tt, pt) {
-        return this.x === tt && this.y === pt
+      RfN(NN, nN) {
+        return this.x === NN && this.y === nN
       }
       floor() {
-        return new mt(Math.floor(this.x), Math.floor(this.y))
+        return new rN(Math.floor(this.x), Math.floor(this.y))
       }
-      floorToRef(tt) {
-        return tt.x = Math.floor(this.x), tt.y = Math.floor(this.y), tt
+      floorToRef(NN) {
+        return NN.x = Math.floor(this.x), NN.y = Math.floor(this.y), NN
       }
       fract() {
-        return new mt(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+        return new rN(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
       }
-      fractToRef(tt) {
-        return tt.x = this.x - Math.floor(this.x), tt.y = this.y - Math.floor(this.y), tt
+      fractToRef(NN) {
+        return NN.x = this.x - Math.floor(this.x), NN.y = this.y - Math.floor(this.y), NN
       }
-      rotate(tt) {
-        return this.rotateToRef(tt, new mt)
+      rotate(NN) {
+        return this.rotateToRef(NN, new rN)
       }
-      rotateToRef(tt, pt) {
-        const ht = Math.cos(tt),
-          Lt = Math.sin(tt);
-        return pt.x = ht * this.x - Lt * this.y, pt.y = Lt * this.x + ht * this.y, pt
+      rotateToRef(NN, nN) {
+        const eN = Math.cos(NN),
+          tN = Math.sin(NN);
+        return nN.x = eN * this.x - tN * this.y, nN.y = tN * this.x + eN * this.y, nN
       }
       length() {
         return Math.sqrt(this.x * this.x + this.y * this.y)
@@ -343,359 +343,359 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(tt) {
-        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
+      normalizeFromLength(NN) {
+        return 0 === NN || 1 === NN ? this : this.scaleInPlace(1 / NN)
       }
       normalizeToNew() {
-        const tt = new mt;
-        return this.normalizeToRef(tt), tt
+        const NN = new rN;
+        return this.normalizeToRef(NN), NN
       }
-      normalizeToRef(tt) {
-        const pt = this.length();
-        return 0 === pt || 1 === pt ? (tt.x = this.x, tt.y = this.y, tt) : this.scaleToRef(1 / pt, tt)
+      normalizeToRef(NN) {
+        const nN = this.length();
+        return 0 === nN || 1 === nN ? (NN.x = this.x, NN.y = this.y, NN) : this.scaleToRef(1 / nN, NN)
       }
       clone() {
-        return new mt(this.x, this.y)
+        return new rN(this.x, this.y)
       }
-      dot(tt) {
-        return this.x * tt.x + this.y * tt.y
+      dot(NN) {
+        return this.x * NN.x + this.y * NN.y
       }
       static Zero() {
-        return new mt(0, 0)
+        return new rN(0, 0)
       }
       static One() {
-        return new mt(1, 1)
+        return new rN(1, 1)
       }
       static Random() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new mt((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new rN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
       static RandomToRef() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).MLt((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).RtN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
       static get ZeroReadOnly() {
-        return mt._ZeroReadOnly
+        return rN._ZeroReadOnly
       }
-      static FromArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new mt(tt[pt], tt[pt + 1])
+      static FromArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new rN(NN[nN], NN[nN + 1])
       }
-      static FromArrayToRef(tt, pt, ht) {
-        return ht.x = tt[pt], ht.y = tt[pt + 1], ht
+      static FromArrayToRef(NN, nN, eN) {
+        return eN.x = NN[nN], eN.y = NN[nN + 1], eN
       }
-      static FromFloatsToRef(tt, pt, ht) {
-        return ht.MLt(tt, pt), ht
+      static FromFloatsToRef(NN, nN, eN) {
+        return eN.RtN(NN, nN), eN
       }
-      static CatmullRom(tt, pt, ht, Lt, Rt) {
-        const At = Rt * Rt,
-          bt = Rt * At,
-          Ut = .5 * (2 * pt.x + (-tt.x + ht.x) * Rt + (2 * tt.x - 5 * pt.x + 4 * ht.x - Lt.x) * At + (-tt.x + 3 * pt.x - 3 * ht.x + Lt.x) * bt),
-          Gt = .5 * (2 * pt.y + (-tt.y + ht.y) * Rt + (2 * tt.y - 5 * pt.y + 4 * ht.y - Lt.y) * At + (-tt.y + 3 * pt.y - 3 * ht.y + Lt.y) * bt);
-        return new mt(Ut, Gt)
+      static CatmullRom(NN, nN, eN, tN, ON) {
+        const VN = ON * ON,
+          uN = ON * VN,
+          KN = .5 * (2 * nN.x + (-NN.x + eN.x) * ON + (2 * NN.x - 5 * nN.x + 4 * eN.x - tN.x) * VN + (-NN.x + 3 * nN.x - 3 * eN.x + tN.x) * uN),
+          HN = .5 * (2 * nN.y + (-NN.y + eN.y) * ON + (2 * NN.y - 5 * nN.y + 4 * eN.y - tN.y) * VN + (-NN.y + 3 * nN.y - 3 * eN.y + tN.y) * uN);
+        return new rN(KN, HN)
       }
-      static ClampToRef(tt, pt, ht, Lt) {
-        return Lt.x = (0, Ut.Clamp)(tt.x, pt.x, ht.x), Lt.y = (0, Ut.Clamp)(tt.y, pt.y, ht.y), Lt
+      static ClampToRef(NN, nN, eN, tN) {
+        return tN.x = (0, KN.Clamp)(NN.x, nN.x, eN.x), tN.y = (0, KN.Clamp)(NN.y, nN.y, eN.y), tN
       }
-      static Clamp(tt, pt, ht) {
-        const Lt = (0, Ut.Clamp)(tt.x, pt.x, ht.x),
-          Rt = (0, Ut.Clamp)(tt.y, pt.y, ht.y);
-        return new mt(Lt, Rt)
+      static Clamp(NN, nN, eN) {
+        const tN = (0, KN.Clamp)(NN.x, nN.x, eN.x),
+          ON = (0, KN.Clamp)(NN.y, nN.y, eN.y);
+        return new rN(tN, ON)
       }
-      static Hermite(tt, pt, ht, Lt, Rt) {
-        const At = Rt * Rt,
-          bt = Rt * At,
-          Ut = 2 * bt - 3 * At + 1,
-          Gt = -2 * bt + 3 * At,
-          et = bt - 2 * At + Rt,
-          kt = bt - At,
-          Tt = tt.x * Ut + ht.x * Gt + pt.x * et + Lt.x * kt,
-          Ot = tt.y * Ut + ht.y * Gt + pt.y * et + Lt.y * kt;
-        return new mt(Tt, Ot)
+      static Hermite(NN, nN, eN, tN, ON) {
+        const VN = ON * ON,
+          uN = ON * VN,
+          KN = 2 * uN - 3 * VN + 1,
+          HN = -2 * uN + 3 * VN,
+          FN = uN - 2 * VN + ON,
+          fN = uN - VN,
+          dN = NN.x * KN + eN.x * HN + nN.x * FN + tN.x * fN,
+          LN = NN.y * KN + eN.y * HN + nN.y * FN + tN.y * fN;
+        return new rN(dN, LN)
       }
-      static Hermite1stDerivative(tt, pt, ht, Lt, Rt) {
-        return this.Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, new mt)
+      static Hermite1stDerivative(NN, nN, eN, tN, ON) {
+        return this.Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, new rN)
       }
-      static Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At) {
-        const bt = Rt * Rt;
-        return At.x = 6 * (bt - Rt) * tt.x + (3 * bt - 4 * Rt + 1) * pt.x + 6 * (-bt + Rt) * ht.x + (3 * bt - 2 * Rt) * Lt.x, At.y = 6 * (bt - Rt) * tt.y + (3 * bt - 4 * Rt + 1) * pt.y + 6 * (-bt + Rt) * ht.y + (3 * bt - 2 * Rt) * Lt.y, At
+      static Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN) {
+        const uN = ON * ON;
+        return VN.x = 6 * (uN - ON) * NN.x + (3 * uN - 4 * ON + 1) * nN.x + 6 * (-uN + ON) * eN.x + (3 * uN - 2 * ON) * tN.x, VN.y = 6 * (uN - ON) * NN.y + (3 * uN - 4 * ON + 1) * nN.y + 6 * (-uN + ON) * eN.y + (3 * uN - 2 * ON) * tN.y, VN
       }
-      static Lerp(tt, pt, ht) {
-        return mt.LerpToRef(tt, pt, ht, new mt)
+      static Lerp(NN, nN, eN) {
+        return rN.LerpToRef(NN, nN, eN, new rN)
       }
-      static LerpToRef(tt, pt, ht, Lt) {
-        return Lt.x = tt.x + (pt.x - tt.x) * ht, Lt.y = tt.y + (pt.y - tt.y) * ht, Lt
+      static LerpToRef(NN, nN, eN, tN) {
+        return tN.x = NN.x + (nN.x - NN.x) * eN, tN.y = NN.y + (nN.y - NN.y) * eN, tN
       }
-      static Dot(tt, pt) {
-        return tt.x * pt.x + tt.y * pt.y
+      static Dot(NN, nN) {
+        return NN.x * nN.x + NN.y * nN.y
       }
-      static Normalize(tt) {
-        return mt.NormalizeToRef(tt, new mt)
+      static Normalize(NN) {
+        return rN.NormalizeToRef(NN, new rN)
       }
-      static NormalizeToRef(tt, pt) {
-        return tt.normalizeToRef(pt), pt
+      static NormalizeToRef(NN, nN) {
+        return NN.normalizeToRef(nN), nN
       }
-      static Minimize(tt, pt) {
-        const ht = tt.x < pt.x ? tt.x : pt.x,
-          Lt = tt.y < pt.y ? tt.y : pt.y;
-        return new mt(ht, Lt)
+      static Minimize(NN, nN) {
+        const eN = NN.x < nN.x ? NN.x : nN.x,
+          tN = NN.y < nN.y ? NN.y : nN.y;
+        return new rN(eN, tN)
       }
-      static Maximize(tt, pt) {
-        const ht = tt.x > pt.x ? tt.x : pt.x,
-          Lt = tt.y > pt.y ? tt.y : pt.y;
-        return new mt(ht, Lt)
+      static Maximize(NN, nN) {
+        const eN = NN.x > nN.x ? NN.x : nN.x,
+          tN = NN.y > nN.y ? NN.y : nN.y;
+        return new rN(eN, tN)
       }
-      static Transform(tt, pt) {
-        return mt.TransformToRef(tt, pt, new mt)
+      static Transform(NN, nN) {
+        return rN.TransformToRef(NN, nN, new rN)
       }
-      static TransformToRef(tt, pt, ht) {
-        const Lt = pt.m,
-          Rt = tt.x * Lt[0] + tt.y * Lt[4] + Lt[12],
-          At = tt.x * Lt[1] + tt.y * Lt[5] + Lt[13];
-        return ht.x = Rt, ht.y = At, ht
+      static TransformToRef(NN, nN, eN) {
+        const tN = nN.m,
+          ON = NN.x * tN[0] + NN.y * tN[4] + tN[12],
+          VN = NN.x * tN[1] + NN.y * tN[5] + tN[13];
+        return eN.x = ON, eN.y = VN, eN
       }
-      static PointInTriangle(tt, pt, ht, Lt) {
-        const Rt = .5 * (-ht.y * Lt.x + pt.y * (-ht.x + Lt.x) + pt.x * (ht.y - Lt.y) + ht.x * Lt.y),
-          At = Rt < 0 ? -1 : 1,
-          bt = (pt.y * Lt.x - pt.x * Lt.y + (Lt.y - pt.y) * tt.x + (pt.x - Lt.x) * tt.y) * At,
-          Ut = (pt.x * ht.y - pt.y * ht.x + (pt.y - ht.y) * tt.x + (ht.x - pt.x) * tt.y) * At;
-        return bt > 0 && Ut > 0 && bt + Ut < 2 * Rt * At
+      static PointInTriangle(NN, nN, eN, tN) {
+        const ON = .5 * (-eN.y * tN.x + nN.y * (-eN.x + tN.x) + nN.x * (eN.y - tN.y) + eN.x * tN.y),
+          VN = ON < 0 ? -1 : 1,
+          uN = (nN.y * tN.x - nN.x * tN.y + (tN.y - nN.y) * NN.x + (nN.x - tN.x) * NN.y) * VN,
+          KN = (nN.x * eN.y - nN.y * eN.x + (nN.y - eN.y) * NN.x + (eN.x - nN.x) * NN.y) * VN;
+        return uN > 0 && KN > 0 && uN + KN < 2 * ON * VN
       }
-      static Distance(tt, pt) {
-        return Math.sqrt(mt.DistanceSquared(tt, pt))
+      static Distance(NN, nN) {
+        return Math.sqrt(rN.DistanceSquared(NN, nN))
       }
-      static DistanceSquared(tt, pt) {
-        const ht = tt.x - pt.x,
-          Lt = tt.y - pt.y;
-        return ht * ht + Lt * Lt
+      static DistanceSquared(NN, nN) {
+        const eN = NN.x - nN.x,
+          tN = NN.y - nN.y;
+        return eN * eN + tN * tN
       }
-      static Center(tt, pt) {
-        return mt.CenterToRef(tt, pt, new mt)
+      static Center(NN, nN) {
+        return rN.CenterToRef(NN, nN, new rN)
       }
-      static CenterToRef(tt, pt, ht) {
-        return ht.MLt((tt.x + pt.x) / 2, (tt.y + pt.y) / 2)
+      static CenterToRef(NN, nN, eN) {
+        return eN.RtN((NN.x + nN.x) / 2, (NN.y + nN.y) / 2)
       }
-      static DistanceOfPointFromSegment(tt, pt, ht) {
-        const Lt = mt.DistanceSquared(pt, ht);
-        if (0 === Lt) return mt.Distance(tt, pt);
-        const Rt = ht.subtract(pt),
-          At = Math.max(0, Math.min(1, mt.Dot(tt.subtract(pt), Rt) / Lt)),
-          bt = pt.add(Rt.multiplyByFloats(At, At));
-        return mt.Distance(tt, bt)
+      static DistanceOfPointFromSegment(NN, nN, eN) {
+        const tN = rN.DistanceSquared(nN, eN);
+        if (0 === tN) return rN.Distance(NN, nN);
+        const ON = eN.subtract(nN),
+          VN = Math.max(0, Math.min(1, rN.Dot(NN.subtract(nN), ON) / tN)),
+          uN = nN.add(ON.multiplyByFloats(VN, VN));
+        return rN.Distance(NN, uN)
       }
     }
-    mt._V8PerformanceHack = new mt(.5, .5), mt._ZeroReadOnly = mt.Zero();
-    class Tt {
+    rN._V8PerformanceHack = new rN(.5, .5), rN._ZeroReadOnly = rN.Zero();
+    class dN {
       get x() {
         return this._x
       }
-      set x(tt) {
-        this._x = tt, this._isDirty = !0
+      set x(NN) {
+        this._x = NN, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(tt) {
-        this._y = tt, this._isDirty = !0
+      set y(NN) {
+        this._y = NN, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(tt) {
-        this._z = tt, this._isDirty = !0
+      set z(NN) {
+        this._z = NN, this._isDirty = !0
       }
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = tt, this._y = pt, this._z = ht
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = NN, this._y = nN, this._z = eN
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
       }
       getClassName() {
-        return "ar"
+        return "AB"
       }
       getHashCode() {
-        let tt = kt(this._x);
-        return tt = 397 * tt ^ kt(this._y), tt = 397 * tt ^ kt(this._z), tt
+        let NN = fN(this._x);
+        return NN = 397 * NN ^ fN(this._y), NN = 397 * NN ^ fN(this._z), NN
       }
-      bUt() {
+      muN() {
         return [this._x, this._y, this._z]
       }
-      toArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tt[pt] = this._x, tt[pt + 1] = this._y, tt[pt + 2] = this._z, this
+      toArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return NN[nN] = this._x, NN[nN + 1] = this._y, NN[nN + 2] = this._z, this
       }
-      Gm(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Tt.FromArrayToRef(tt, pt, this), this
+      Br(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return dN.FromArrayToRef(NN, nN, this), this
       }
       toQuaternion() {
-        return rt.RotationYawPitchRoll(this._y, this._x, this._z)
+        return BN.RotationYawPitchRoll(this._y, this._x, this._z)
       }
-      addInPlace(tt) {
-        return this._x += tt._x, this._y += tt._y, this._z += tt._z, this._isDirty = !0, this
+      addInPlace(NN) {
+        return this._x += NN._x, this._y += NN._y, this._z += NN._z, this._isDirty = !0, this
       }
-      addInPlaceFromFloats(tt, pt, ht) {
-        return this._x += tt, this._y += pt, this._z += ht, this._isDirty = !0, this
+      addInPlaceFromFloats(NN, nN, eN) {
+        return this._x += NN, this._y += nN, this._z += eN, this._isDirty = !0, this
       }
-      add(tt) {
-        return new Tt(this._x + tt._x, this._y + tt._y, this._z + tt._z)
+      add(NN) {
+        return new dN(this._x + NN._x, this._y + NN._y, this._z + NN._z)
       }
-      addToRef(tt, pt) {
-        return pt._x = this._x + tt._x, pt._y = this._y + tt._y, pt._z = this._z + tt._z, pt._isDirty = !0, pt
+      addToRef(NN, nN) {
+        return nN._x = this._x + NN._x, nN._y = this._y + NN._y, nN._z = this._z + NN._z, nN._isDirty = !0, nN
       }
-      Ikt(tt) {
-        return this._x -= tt._x, this._y -= tt._y, this._z -= tt._z, this._isDirty = !0, this
+      IFN(NN) {
+        return this._x -= NN._x, this._y -= NN._y, this._z -= NN._z, this._isDirty = !0, this
       }
-      subtract(tt) {
-        return new Tt(this._x - tt._x, this._y - tt._y, this._z - tt._z)
+      subtract(NN) {
+        return new dN(this._x - NN._x, this._y - NN._y, this._z - NN._z)
       }
-      subtractToRef(tt, pt) {
-        return this.subtractFromFloatsToRef(tt._x, tt._y, tt._z, pt)
+      subtractToRef(NN, nN) {
+        return this.subtractFromFloatsToRef(NN._x, NN._y, NN._z, nN)
       }
-      subtractFromFloats(tt, pt, ht) {
-        return new Tt(this._x - tt, this._y - pt, this._z - ht)
+      subtractFromFloats(NN, nN, eN) {
+        return new dN(this._x - NN, this._y - nN, this._z - eN)
       }
-      subtractFromFloatsToRef(tt, pt, ht, Lt) {
-        return Lt._x = this._x - tt, Lt._y = this._y - pt, Lt._z = this._z - ht, Lt._isDirty = !0, Lt
+      subtractFromFloatsToRef(NN, nN, eN, tN) {
+        return tN._x = this._x - NN, tN._y = this._y - nN, tN._z = this._z - eN, tN._isDirty = !0, tN
       }
-      Of() {
-        return new Tt(-this._x, -this._y, -this._z)
+      TT() {
+        return new dN(-this._x, -this._y, -this._z)
       }
       negateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
-      negateToRef(tt) {
-        return tt._x = -1 * this._x, tt._y = -1 * this._y, tt._z = -1 * this._z, tt._isDirty = !0, tt
+      negateToRef(NN) {
+        return NN._x = -1 * this._x, NN._y = -1 * this._y, NN._z = -1 * this._z, NN._isDirty = !0, NN
       }
-      scaleInPlace(tt) {
-        return this._x *= tt, this._y *= tt, this._z *= tt, this._isDirty = !0, this
+      scaleInPlace(NN) {
+        return this._x *= NN, this._y *= NN, this._z *= NN, this._isDirty = !0, this
       }
-      scale(tt) {
-        return new Tt(this._x * tt, this._y * tt, this._z * tt)
+      scale(NN) {
+        return new dN(this._x * NN, this._y * NN, this._z * NN)
       }
-      scaleToRef(tt, pt) {
-        return pt._x = this._x * tt, pt._y = this._y * tt, pt._z = this._z * tt, pt._isDirty = !0, pt
+      scaleToRef(NN, nN) {
+        return nN._x = this._x * NN, nN._y = this._y * NN, nN._z = this._z * NN, nN._isDirty = !0, nN
       }
-      getNormalToRef(tt) {
-        const pt = this.length();
-        let ht = Math.acos(this._y / pt);
-        const Lt = Math.atan2(this._z, this._x);
-        ht > Math.PI / 2 ? ht -= Math.PI / 2 : ht += Math.PI / 2;
-        const Rt = pt * Math.sin(ht) * Math.cos(Lt),
-          At = pt * Math.cos(ht),
-          bt = pt * Math.sin(ht) * Math.sin(Lt);
-        return tt.set(Rt, At, bt), tt
+      getNormalToRef(NN) {
+        const nN = this.length();
+        let eN = Math.acos(this._y / nN);
+        const tN = Math.atan2(this._z, this._x);
+        eN > Math.PI / 2 ? eN -= Math.PI / 2 : eN += Math.PI / 2;
+        const ON = nN * Math.sin(eN) * Math.cos(tN),
+          VN = nN * Math.cos(eN),
+          uN = nN * Math.sin(eN) * Math.sin(tN);
+        return NN.set(ON, VN, uN), NN
       }
-      applyRotationQuaternionToRef(tt, pt) {
-        const ht = this._x,
-          Lt = this._y,
-          Rt = this._z,
-          At = tt._x,
-          bt = tt._y,
-          Ut = tt._z,
-          Gt = tt._w,
-          et = 2 * (bt * Rt - Ut * Lt),
-          kt = 2 * (Ut * ht - At * Rt),
-          mt = 2 * (At * Lt - bt * ht);
-        return pt._x = ht + Gt * et + bt * mt - Ut * kt, pt._y = Lt + Gt * kt + Ut * et - At * mt, pt._z = Rt + Gt * mt + At * kt - bt * et, pt._isDirty = !0, pt
+      applyRotationQuaternionToRef(NN, nN) {
+        const eN = this._x,
+          tN = this._y,
+          ON = this._z,
+          VN = NN._x,
+          uN = NN._y,
+          KN = NN._z,
+          HN = NN._w,
+          FN = 2 * (uN * ON - KN * tN),
+          fN = 2 * (KN * eN - VN * ON),
+          rN = 2 * (VN * tN - uN * eN);
+        return nN._x = eN + HN * FN + uN * rN - KN * fN, nN._y = tN + HN * fN + KN * FN - VN * rN, nN._z = ON + HN * rN + VN * fN - uN * FN, nN._isDirty = !0, nN
       }
-      applyRotationQuaternionInPlace(tt) {
-        return this.applyRotationQuaternionToRef(tt, this)
+      applyRotationQuaternionInPlace(NN) {
+        return this.applyRotationQuaternionToRef(NN, this)
       }
-      applyRotationQuaternion(tt) {
-        return this.applyRotationQuaternionToRef(tt, new Tt)
+      applyRotationQuaternion(NN) {
+        return this.applyRotationQuaternionToRef(NN, new dN)
       }
-      scaleAndAddToRef(tt, pt) {
-        return pt._x += this._x * tt, pt._y += this._y * tt, pt._z += this._z * tt, pt._isDirty = !0, pt
+      scaleAndAddToRef(NN, nN) {
+        return nN._x += this._x * NN, nN._y += this._y * NN, nN._z += this._z * NN, nN._isDirty = !0, nN
       }
-      projectOnPlane(tt, pt) {
-        return this.projectOnPlaneToRef(tt, pt, new Tt)
+      projectOnPlane(NN, nN) {
+        return this.projectOnPlaneToRef(NN, nN, new dN)
       }
-      projectOnPlaneToRef(tt, pt, ht) {
-        const Lt = tt.normal,
-          Rt = tt.d,
-          At = Kt.ar[0];
-        this.subtractToRef(pt, At), At.normalize();
-        const bt = Tt.Dot(At, Lt);
-        if (Math.abs(bt) < 1e-10) ht.Eht(1 / 0);
+      projectOnPlaneToRef(NN, nN, eN) {
+        const tN = NN.normal,
+          ON = NN.d,
+          VN = TN.AB[0];
+        this.subtractToRef(nN, VN), VN.normalize();
+        const uN = dN.Dot(VN, tN);
+        if (Math.abs(uN) < 1e-10) eN.QeN(1 / 0);
         else {
-          const tt = -(Tt.Dot(pt, Lt) + Rt) / bt,
-            Ut = At.scaleInPlace(tt);
-          pt.addToRef(Ut, ht)
+          const NN = -(dN.Dot(nN, tN) + ON) / uN,
+            KN = VN.scaleInPlace(NN);
+          nN.addToRef(KN, eN)
         }
-        return ht
+        return eN
       }
-      equals(tt) {
-        return tt && this._x === tt._x && this._y === tt._y && this._z === tt._z
+      equals(NN) {
+        return NN && this._x === NN._x && this._y === NN._y && this._z === NN._z
       }
-      equalsWithEpsilon(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.d;
-        return tt && (0, Ut.WithinEpsilon)(this._x, tt._x, pt) && (0, Ut.WithinEpsilon)(this._y, tt._y, pt) && (0, Ut.WithinEpsilon)(this._z, tt._z, pt)
+      equalsWithEpsilon(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.e;
+        return NN && (0, KN.WithinEpsilon)(this._x, NN._x, nN) && (0, KN.WithinEpsilon)(this._y, NN._y, nN) && (0, KN.WithinEpsilon)(this._z, NN._z, nN)
       }
-      Jkt(tt, pt, ht) {
-        return this._x === tt && this._y === pt && this._z === ht
+      RfN(NN, nN, eN) {
+        return this._x === NN && this._y === nN && this._z === eN
       }
-      multiplyInPlace(tt) {
-        return this._x *= tt._x, this._y *= tt._y, this._z *= tt._z, this._isDirty = !0, this
+      multiplyInPlace(NN) {
+        return this._x *= NN._x, this._y *= NN._y, this._z *= NN._z, this._isDirty = !0, this
       }
-      multiply(tt) {
-        return this.multiplyByFloats(tt._x, tt._y, tt._z)
+      multiply(NN) {
+        return this.multiplyByFloats(NN._x, NN._y, NN._z)
       }
-      multiplyToRef(tt, pt) {
-        return pt._x = this._x * tt._x, pt._y = this._y * tt._y, pt._z = this._z * tt._z, pt._isDirty = !0, pt
+      multiplyToRef(NN, nN) {
+        return nN._x = this._x * NN._x, nN._y = this._y * NN._y, nN._z = this._z * NN._z, nN._isDirty = !0, nN
       }
-      multiplyByFloats(tt, pt, ht) {
-        return new Tt(this._x * tt, this._y * pt, this._z * ht)
+      multiplyByFloats(NN, nN, eN) {
+        return new dN(this._x * NN, this._y * nN, this._z * eN)
       }
-      divide(tt) {
-        return new Tt(this._x / tt._x, this._y / tt._y, this._z / tt._z)
+      divide(NN) {
+        return new dN(this._x / NN._x, this._y / NN._y, this._z / NN._z)
       }
-      divideToRef(tt, pt) {
-        return pt._x = this._x / tt._x, pt._y = this._y / tt._y, pt._z = this._z / tt._z, pt._isDirty = !0, pt
+      divideToRef(NN, nN) {
+        return nN._x = this._x / NN._x, nN._y = this._y / NN._y, nN._z = this._z / NN._z, nN._isDirty = !0, nN
       }
-      divideInPlace(tt) {
-        return this._x = this._x / tt._x, this._y = this._y / tt._y, this._z = this._z / tt._z, this._isDirty = !0, this
+      divideInPlace(NN) {
+        return this._x = this._x / NN._x, this._y = this._y / NN._y, this._z = this._z / NN._z, this._isDirty = !0, this
       }
-      minimizeInPlace(tt) {
-        return this.minimizeInPlaceFromFloats(tt._x, tt._y, tt._z)
+      minimizeInPlace(NN) {
+        return this.minimizeInPlaceFromFloats(NN._x, NN._y, NN._z)
       }
-      maximizeInPlace(tt) {
-        return this.maximizeInPlaceFromFloats(tt._x, tt._y, tt._z)
+      maximizeInPlace(NN) {
+        return this.maximizeInPlaceFromFloats(NN._x, NN._y, NN._z)
       }
-      minimizeInPlaceFromFloats(tt, pt, ht) {
-        return tt < this._x && (this.x = tt), pt < this._y && (this.y = pt), ht < this._z && (this.z = ht), this
+      minimizeInPlaceFromFloats(NN, nN, eN) {
+        return NN < this._x && (this.x = NN), nN < this._y && (this.y = nN), eN < this._z && (this.z = eN), this
       }
-      maximizeInPlaceFromFloats(tt, pt, ht) {
-        return tt > this._x && (this.x = tt), pt > this._y && (this.y = pt), ht > this._z && (this.z = ht), this
+      maximizeInPlaceFromFloats(NN, nN, eN) {
+        return NN > this._x && (this.x = NN), nN > this._y && (this.y = nN), eN > this._z && (this.z = eN), this
       }
-      isNonUniformWithinEpsilon(tt) {
-        const pt = Math.abs(this._x),
-          ht = Math.abs(this._y);
-        if (!(0, Ut.WithinEpsilon)(pt, ht, tt)) return !0;
-        const Lt = Math.abs(this._z);
-        return !(0, Ut.WithinEpsilon)(pt, Lt, tt) || !(0, Ut.WithinEpsilon)(ht, Lt, tt)
+      isNonUniformWithinEpsilon(NN) {
+        const nN = Math.abs(this._x),
+          eN = Math.abs(this._y);
+        if (!(0, KN.WithinEpsilon)(nN, eN, NN)) return !0;
+        const tN = Math.abs(this._z);
+        return !(0, KN.WithinEpsilon)(nN, tN, NN) || !(0, KN.WithinEpsilon)(eN, tN, NN)
       }
       get isNonUniform() {
-        const tt = Math.abs(this._x);
-        if (tt !== Math.abs(this._y)) return !0;
-        return tt !== Math.abs(this._z)
+        const NN = Math.abs(this._x);
+        if (NN !== Math.abs(this._y)) return !0;
+        return NN !== Math.abs(this._z)
       }
-      floorToRef(tt) {
-        return tt._x = Math.floor(this._x), tt._y = Math.floor(this._y), tt._z = Math.floor(this._z), tt._isDirty = !0, tt
+      floorToRef(NN) {
+        return NN._x = Math.floor(this._x), NN._y = Math.floor(this._y), NN._z = Math.floor(this._z), NN._isDirty = !0, NN
       }
       floor() {
-        return new Tt(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+        return new dN(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
       }
-      fractToRef(tt) {
-        return tt._x = this._x - Math.floor(this._x), tt._y = this._y - Math.floor(this._y), tt._z = this._z - Math.floor(this._z), tt._isDirty = !0, tt
+      fractToRef(NN) {
+        return NN._x = this._x - Math.floor(this._x), NN._y = this._y - Math.floor(this._y), NN._z = this._z - Math.floor(this._z), NN._isDirty = !0, NN
       }
       fract() {
-        return new Tt(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+        return new dN(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
       }
       length() {
         return Math.sqrt(this.lengthSquared())
@@ -709,438 +709,438 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      reorderInPlace(tt) {
-        if ("xyz" === (tt = tt.toLowerCase())) return this;
-        const pt = Kt.ar[0].Jw(this);
-        return this.x = pt[tt[0]], this.y = pt[tt[1]], this.z = pt[tt[2]], this
+      reorderInPlace(NN) {
+        if ("xyz" === (NN = NN.toLowerCase())) return this;
+        const nN = TN.AB[0].bS(this);
+        return this.x = nN[NN[0]], this.y = nN[NN[1]], this.z = nN[NN[2]], this
       }
-      rotateByQuaternionToRef(tt, pt) {
-        return tt.toRotationMatrix(Kt.Matrix[0]), Tt.TransformCoordinatesToRef(this, Kt.Matrix[0], pt), pt
+      rotateByQuaternionToRef(NN, nN) {
+        return NN.toRotationMatrix(TN.Matrix[0]), dN.TransformCoordinatesToRef(this, TN.Matrix[0], nN), nN
       }
-      rotateByQuaternionAroundPointToRef(tt, pt, ht) {
-        return this.subtractToRef(pt, Kt.ar[0]), Kt.ar[0].rotateByQuaternionToRef(tt, Kt.ar[0]), pt.addToRef(Kt.ar[0], ht), ht
+      rotateByQuaternionAroundPointToRef(NN, nN, eN) {
+        return this.subtractToRef(nN, TN.AB[0]), TN.AB[0].rotateByQuaternionToRef(NN, TN.AB[0]), nN.addToRef(TN.AB[0], eN), eN
       }
-      cross(tt) {
-        return Tt.CrossToRef(this, tt, new Tt)
+      cross(NN) {
+        return dN.CrossToRef(this, NN, new dN)
       }
-      normalizeFromLength(tt) {
-        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
+      normalizeFromLength(NN) {
+        return 0 === NN || 1 === NN ? this : this.scaleInPlace(1 / NN)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new Tt)
+        return this.normalizeToRef(new dN)
       }
-      normalizeToRef(tt) {
-        const pt = this.length();
-        return 0 === pt || 1 === pt ? (tt._x = this._x, tt._y = this._y, tt._z = this._z, tt._isDirty = !0, tt) : this.scaleToRef(1 / pt, tt)
+      normalizeToRef(NN) {
+        const nN = this.length();
+        return 0 === nN || 1 === nN ? (NN._x = this._x, NN._y = this._y, NN._z = this._z, NN._isDirty = !0, NN) : this.scaleToRef(1 / nN, NN)
       }
       clone() {
-        return new Tt(this._x, this._y, this._z)
+        return new dN(this._x, this._y, this._z)
       }
-      Jw(tt) {
-        return this.MLt(tt._x, tt._y, tt._z)
+      bS(NN) {
+        return this.RtN(NN._x, NN._y, NN._z)
       }
-      MLt(tt, pt, ht) {
-        return this._x = tt, this._y = pt, this._z = ht, this._isDirty = !0, this
+      RtN(NN, nN, eN) {
+        return this._x = NN, this._y = nN, this._z = eN, this._isDirty = !0, this
       }
-      set(tt, pt, ht) {
-        return this.MLt(tt, pt, ht)
+      set(NN, nN, eN) {
+        return this.RtN(NN, nN, eN)
       }
-      Eht(tt) {
-        return this._x = this._y = this._z = tt, this._isDirty = !0, this
+      QeN(NN) {
+        return this._x = this._y = this._z = NN, this._isDirty = !0, this
       }
-      static GetClipFactor(tt, pt, ht, Lt) {
-        const Rt = Tt.Dot(tt, ht);
-        return (Rt - Lt) / (Rt - Tt.Dot(pt, ht))
+      static GetClipFactor(NN, nN, eN, tN) {
+        const ON = dN.Dot(NN, eN);
+        return (ON - tN) / (ON - dN.Dot(nN, eN))
       }
-      static GetAngleBetweenVectors(tt, pt, ht) {
-        const Lt = tt.normalizeToRef(Kt.ar[1]),
-          Rt = pt.normalizeToRef(Kt.ar[2]);
-        let At = Tt.Dot(Lt, Rt);
-        At = (0, Ut.Clamp)(At, -1, 1);
-        const bt = Math.acos(At),
-          Gt = Kt.ar[3];
-        return Tt.CrossToRef(Lt, Rt, Gt), Tt.Dot(Gt, ht) > 0 ? isNaN(bt) ? 0 : bt : isNaN(bt) ? -Math.PI : -Math.acos(At)
+      static GetAngleBetweenVectors(NN, nN, eN) {
+        const tN = NN.normalizeToRef(TN.AB[1]),
+          ON = nN.normalizeToRef(TN.AB[2]);
+        let VN = dN.Dot(tN, ON);
+        VN = (0, KN.Clamp)(VN, -1, 1);
+        const uN = Math.acos(VN),
+          HN = TN.AB[3];
+        return dN.CrossToRef(tN, ON, HN), dN.Dot(HN, eN) > 0 ? isNaN(uN) ? 0 : uN : isNaN(uN) ? -Math.PI : -Math.acos(VN)
       }
-      static GetAngleBetweenVectorsOnPlane(tt, pt, ht) {
-        Kt.ar[0].Jw(tt);
-        const Lt = Kt.ar[0];
-        Kt.ar[1].Jw(pt);
-        const Rt = Kt.ar[1];
-        Kt.ar[2].Jw(ht);
-        const At = Kt.ar[2],
-          bt = Kt.ar[3],
-          Gt = Kt.ar[4];
-        Lt.normalize(), Rt.normalize(), At.normalize(), Tt.CrossToRef(At, Lt, bt), Tt.CrossToRef(bt, At, Gt);
-        const et = Math.atan2(Tt.Dot(Rt, bt), Tt.Dot(Rt, Gt));
-        return (0, Ut.NormalizeRadians)(et)
+      static GetAngleBetweenVectorsOnPlane(NN, nN, eN) {
+        TN.AB[0].bS(NN);
+        const tN = TN.AB[0];
+        TN.AB[1].bS(nN);
+        const ON = TN.AB[1];
+        TN.AB[2].bS(eN);
+        const VN = TN.AB[2],
+          uN = TN.AB[3],
+          HN = TN.AB[4];
+        tN.normalize(), ON.normalize(), VN.normalize(), dN.CrossToRef(VN, tN, uN), dN.CrossToRef(uN, VN, HN);
+        const FN = Math.atan2(dN.Dot(ON, uN), dN.Dot(ON, HN));
+        return (0, KN.NormalizeRadians)(FN)
       }
-      static PitchYawRollToMoveBetweenPointsToRef(tt, pt, ht) {
-        const Lt = it.ar[0];
-        return pt.subtractToRef(tt, Lt), ht._y = Math.atan2(Lt.x, Lt.z) || 0, ht._x = Math.atan2(Math.sqrt(Lt.x ** 2 + Lt.z ** 2), Lt.y) || 0, ht._z = 0, ht._isDirty = !0, ht
+      static PitchYawRollToMoveBetweenPointsToRef(NN, nN, eN) {
+        const tN = hN.AB[0];
+        return nN.subtractToRef(NN, tN), eN._y = Math.atan2(tN.x, tN.z) || 0, eN._x = Math.atan2(Math.sqrt(tN.x ** 2 + tN.z ** 2), tN.y) || 0, eN._z = 0, eN._isDirty = !0, eN
       }
-      static PitchYawRollToMoveBetweenPoints(tt, pt) {
-        const ht = Tt.Zero();
-        return Tt.PitchYawRollToMoveBetweenPointsToRef(tt, pt, ht)
+      static PitchYawRollToMoveBetweenPoints(NN, nN) {
+        const eN = dN.Zero();
+        return dN.PitchYawRollToMoveBetweenPointsToRef(NN, nN, eN)
       }
-      static SlerpToRef(tt, pt, ht, Rt) {
-        ht = (0, Ut.Clamp)(ht, 0, 1);
-        const At = Kt.ar[0],
-          bt = Kt.ar[1];
-        At.Jw(tt);
-        const Gt = At.length();
-        At.normalizeFromLength(Gt), bt.Jw(pt);
-        const et = bt.length();
-        bt.normalizeFromLength(et);
-        const kt = Tt.Dot(At, bt);
-        let mt, Ot;
-        if (kt < 1 - Lt.d) {
-          const tt = Math.acos(kt),
-            pt = 1 / Math.sin(tt);
-          mt = Math.sin((1 - ht) * tt) * pt, Ot = Math.sin(ht * tt) * pt
-        } else mt = 1 - ht, Ot = ht;
-        return At.scaleInPlace(mt), bt.scaleInPlace(Ot), Rt.Jw(At).addInPlace(bt), Rt.scaleInPlace((0, Ut.Lerp)(Gt, et, ht)), Rt
+      static SlerpToRef(NN, nN, eN, ON) {
+        eN = (0, KN.Clamp)(eN, 0, 1);
+        const VN = TN.AB[0],
+          uN = TN.AB[1];
+        VN.bS(NN);
+        const HN = VN.length();
+        VN.normalizeFromLength(HN), uN.bS(nN);
+        const FN = uN.length();
+        uN.normalizeFromLength(FN);
+        const fN = dN.Dot(VN, uN);
+        let rN, LN;
+        if (fN < 1 - tN.e) {
+          const NN = Math.acos(fN),
+            nN = 1 / Math.sin(NN);
+          rN = Math.sin((1 - eN) * NN) * nN, LN = Math.sin(eN * NN) * nN
+        } else rN = 1 - eN, LN = eN;
+        return VN.scaleInPlace(rN), uN.scaleInPlace(LN), ON.bS(VN).addInPlace(uN), ON.scaleInPlace((0, KN.Lerp)(HN, FN, eN)), ON
       }
-      static SmoothToRef(tt, pt, ht, Lt, Rt) {
-        return Tt.SlerpToRef(tt, pt, 0 === Lt ? 1 : ht / Lt, Rt), Rt
+      static SmoothToRef(NN, nN, eN, tN, ON) {
+        return dN.SlerpToRef(NN, nN, 0 === tN ? 1 : eN / tN, ON), ON
       }
-      static FromArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new Tt(tt[pt], tt[pt + 1], tt[pt + 2])
+      static FromArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new dN(NN[nN], NN[nN + 1], NN[nN + 2])
       }
-      static FromFloatArray(tt, pt) {
-        return Tt.FromArray(tt, pt)
+      static FromFloatArray(NN, nN) {
+        return dN.FromArray(NN, nN)
       }
-      static FromArrayToRef(tt, pt, ht) {
-        return ht._x = tt[pt], ht._y = tt[pt + 1], ht._z = tt[pt + 2], ht._isDirty = !0, ht
+      static FromArrayToRef(NN, nN, eN) {
+        return eN._x = NN[nN], eN._y = NN[nN + 1], eN._z = NN[nN + 2], eN._isDirty = !0, eN
       }
-      static FromFloatArrayToRef(tt, pt, ht) {
-        return Tt.FromArrayToRef(tt, pt, ht)
+      static FromFloatArrayToRef(NN, nN, eN) {
+        return dN.FromArrayToRef(NN, nN, eN)
       }
-      static FromFloatsToRef(tt, pt, ht, Lt) {
-        return Lt.MLt(tt, pt, ht), Lt
+      static FromFloatsToRef(NN, nN, eN, tN) {
+        return tN.RtN(NN, nN, eN), tN
       }
       static Zero() {
-        return new Tt(0, 0, 0)
+        return new dN(0, 0, 0)
       }
       static One() {
-        return new Tt(1, 1, 1)
+        return new dN(1, 1, 1)
       }
       static Up() {
-        return new Tt(0, 1, 0)
+        return new dN(0, 1, 0)
       }
       static get UpReadOnly() {
-        return Tt._UpReadOnly
+        return dN._UpReadOnly
       }
       static get DownReadOnly() {
-        return Tt._DownReadOnly
+        return dN._DownReadOnly
       }
       static get RightReadOnly() {
-        return Tt._RightReadOnly
+        return dN._RightReadOnly
       }
       static get LeftReadOnly() {
-        return Tt._LeftReadOnly
+        return dN._LeftReadOnly
       }
       static get LeftHandedForwardReadOnly() {
-        return Tt._LeftHandedForwardReadOnly
+        return dN._LeftHandedForwardReadOnly
       }
       static get RightHandedForwardReadOnly() {
-        return Tt._RightHandedForwardReadOnly
+        return dN._RightHandedForwardReadOnly
       }
       static get LeftHandedBackwardReadOnly() {
-        return Tt._LeftHandedBackwardReadOnly
+        return dN._LeftHandedBackwardReadOnly
       }
       static get RightHandedBackwardReadOnly() {
-        return Tt._RightHandedBackwardReadOnly
+        return dN._RightHandedBackwardReadOnly
       }
       static get ZeroReadOnly() {
-        return Tt._ZeroReadOnly
+        return dN._ZeroReadOnly
       }
       static get OneReadOnly() {
-        return Tt._OneReadOnly
+        return dN._OneReadOnly
       }
       static Down() {
-        return new Tt(0, -1, 0)
+        return new dN(0, -1, 0)
       }
       static Forward() {
-        return new Tt(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+        return new dN(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
       }
       static Backward() {
-        return new Tt(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+        return new dN(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
       }
       static Right() {
-        return new Tt(1, 0, 0)
+        return new dN(1, 0, 0)
       }
       static Left() {
-        return new Tt(-1, 0, 0)
+        return new dN(-1, 0, 0)
       }
       static Random() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new Tt((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new dN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
       static RandomToRef() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).MLt((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).RtN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
-      static TransformCoordinates(tt, pt) {
-        const ht = Tt.Zero();
-        return Tt.TransformCoordinatesToRef(tt, pt, ht), ht
+      static TransformCoordinates(NN, nN) {
+        const eN = dN.Zero();
+        return dN.TransformCoordinatesToRef(NN, nN, eN), eN
       }
-      static TransformCoordinatesToRef(tt, pt, ht) {
-        return Tt.TransformCoordinatesFromFloatsToRef(tt._x, tt._y, tt._z, pt, ht), ht
+      static TransformCoordinatesToRef(NN, nN, eN) {
+        return dN.TransformCoordinatesFromFloatsToRef(NN._x, NN._y, NN._z, nN, eN), eN
       }
-      static TransformCoordinatesFromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        const At = Lt.m,
-          bt = tt * At[0] + pt * At[4] + ht * At[8] + At[12],
-          Ut = tt * At[1] + pt * At[5] + ht * At[9] + At[13],
-          Gt = tt * At[2] + pt * At[6] + ht * At[10] + At[14],
-          et = 1 / (tt * At[3] + pt * At[7] + ht * At[11] + At[15]);
-        return Rt._x = bt * et, Rt._y = Ut * et, Rt._z = Gt * et, Rt._isDirty = !0, Rt
+      static TransformCoordinatesFromFloatsToRef(NN, nN, eN, tN, ON) {
+        const VN = tN.m,
+          uN = NN * VN[0] + nN * VN[4] + eN * VN[8] + VN[12],
+          KN = NN * VN[1] + nN * VN[5] + eN * VN[9] + VN[13],
+          HN = NN * VN[2] + nN * VN[6] + eN * VN[10] + VN[14],
+          FN = 1 / (NN * VN[3] + nN * VN[7] + eN * VN[11] + VN[15]);
+        return ON._x = uN * FN, ON._y = KN * FN, ON._z = HN * FN, ON._isDirty = !0, ON
       }
-      static TransformNormal(tt, pt) {
-        const ht = Tt.Zero();
-        return Tt.TransformNormalToRef(tt, pt, ht), ht
+      static TransformNormal(NN, nN) {
+        const eN = dN.Zero();
+        return dN.TransformNormalToRef(NN, nN, eN), eN
       }
-      static TransformNormalToRef(tt, pt, ht) {
-        return this.TransformNormalFromFloatsToRef(tt._x, tt._y, tt._z, pt, ht), ht
+      static TransformNormalToRef(NN, nN, eN) {
+        return this.TransformNormalFromFloatsToRef(NN._x, NN._y, NN._z, nN, eN), eN
       }
-      static TransformNormalFromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        const At = Lt.m;
-        return Rt._x = tt * At[0] + pt * At[4] + ht * At[8], Rt._y = tt * At[1] + pt * At[5] + ht * At[9], Rt._z = tt * At[2] + pt * At[6] + ht * At[10], Rt._isDirty = !0, Rt
+      static TransformNormalFromFloatsToRef(NN, nN, eN, tN, ON) {
+        const VN = tN.m;
+        return ON._x = NN * VN[0] + nN * VN[4] + eN * VN[8], ON._y = NN * VN[1] + nN * VN[5] + eN * VN[9], ON._z = NN * VN[2] + nN * VN[6] + eN * VN[10], ON._isDirty = !0, ON
       }
-      static CatmullRom(tt, pt, ht, Lt, Rt) {
-        const At = Rt * Rt,
-          bt = Rt * At,
-          Ut = .5 * (2 * pt._x + (-tt._x + ht._x) * Rt + (2 * tt._x - 5 * pt._x + 4 * ht._x - Lt._x) * At + (-tt._x + 3 * pt._x - 3 * ht._x + Lt._x) * bt),
-          Gt = .5 * (2 * pt._y + (-tt._y + ht._y) * Rt + (2 * tt._y - 5 * pt._y + 4 * ht._y - Lt._y) * At + (-tt._y + 3 * pt._y - 3 * ht._y + Lt._y) * bt),
-          et = .5 * (2 * pt._z + (-tt._z + ht._z) * Rt + (2 * tt._z - 5 * pt._z + 4 * ht._z - Lt._z) * At + (-tt._z + 3 * pt._z - 3 * ht._z + Lt._z) * bt);
-        return new Tt(Ut, Gt, et)
+      static CatmullRom(NN, nN, eN, tN, ON) {
+        const VN = ON * ON,
+          uN = ON * VN,
+          KN = .5 * (2 * nN._x + (-NN._x + eN._x) * ON + (2 * NN._x - 5 * nN._x + 4 * eN._x - tN._x) * VN + (-NN._x + 3 * nN._x - 3 * eN._x + tN._x) * uN),
+          HN = .5 * (2 * nN._y + (-NN._y + eN._y) * ON + (2 * NN._y - 5 * nN._y + 4 * eN._y - tN._y) * VN + (-NN._y + 3 * nN._y - 3 * eN._y + tN._y) * uN),
+          FN = .5 * (2 * nN._z + (-NN._z + eN._z) * ON + (2 * NN._z - 5 * nN._z + 4 * eN._z - tN._z) * VN + (-NN._z + 3 * nN._z - 3 * eN._z + tN._z) * uN);
+        return new dN(KN, HN, FN)
       }
-      static Clamp(tt, pt, ht) {
-        const Lt = new Tt;
-        return Tt.ClampToRef(tt, pt, ht, Lt), Lt
+      static Clamp(NN, nN, eN) {
+        const tN = new dN;
+        return dN.ClampToRef(NN, nN, eN, tN), tN
       }
-      static ClampToRef(tt, pt, ht, Lt) {
-        let Rt = tt._x;
-        Rt = Rt > ht._x ? ht._x : Rt, Rt = Rt < pt._x ? pt._x : Rt;
-        let At = tt._y;
-        At = At > ht._y ? ht._y : At, At = At < pt._y ? pt._y : At;
-        let bt = tt._z;
-        return bt = bt > ht._z ? ht._z : bt, bt = bt < pt._z ? pt._z : bt, Lt.MLt(Rt, At, bt), Lt
+      static ClampToRef(NN, nN, eN, tN) {
+        let ON = NN._x;
+        ON = ON > eN._x ? eN._x : ON, ON = ON < nN._x ? nN._x : ON;
+        let VN = NN._y;
+        VN = VN > eN._y ? eN._y : VN, VN = VN < nN._y ? nN._y : VN;
+        let uN = NN._z;
+        return uN = uN > eN._z ? eN._z : uN, uN = uN < nN._z ? nN._z : uN, tN.RtN(ON, VN, uN), tN
       }
-      static CheckExtends(tt, pt, ht) {
-        pt.minimizeInPlace(tt), ht.maximizeInPlace(tt)
+      static CheckExtends(NN, nN, eN) {
+        nN.minimizeInPlace(NN), eN.maximizeInPlace(NN)
       }
-      static Hermite(tt, pt, ht, Lt, Rt) {
-        const At = Rt * Rt,
-          bt = Rt * At,
-          Ut = 2 * bt - 3 * At + 1,
-          Gt = -2 * bt + 3 * At,
-          et = bt - 2 * At + Rt,
-          kt = bt - At,
-          mt = tt._x * Ut + ht._x * Gt + pt._x * et + Lt._x * kt,
-          Ot = tt._y * Ut + ht._y * Gt + pt._y * et + Lt._y * kt,
-          rt = tt._z * Ut + ht._z * Gt + pt._z * et + Lt._z * kt;
-        return new Tt(mt, Ot, rt)
+      static Hermite(NN, nN, eN, tN, ON) {
+        const VN = ON * ON,
+          uN = ON * VN,
+          KN = 2 * uN - 3 * VN + 1,
+          HN = -2 * uN + 3 * VN,
+          FN = uN - 2 * VN + ON,
+          fN = uN - VN,
+          rN = NN._x * KN + eN._x * HN + nN._x * FN + tN._x * fN,
+          LN = NN._y * KN + eN._y * HN + nN._y * FN + tN._y * fN,
+          BN = NN._z * KN + eN._z * HN + nN._z * FN + tN._z * fN;
+        return new dN(rN, LN, BN)
       }
-      static Hermite1stDerivative(tt, pt, ht, Lt, Rt) {
-        const At = new Tt;
-        return this.Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At), At
+      static Hermite1stDerivative(NN, nN, eN, tN, ON) {
+        const VN = new dN;
+        return this.Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN), VN
       }
-      static Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At) {
-        const bt = Rt * Rt;
-        return At._x = 6 * (bt - Rt) * tt._x + (3 * bt - 4 * Rt + 1) * pt._x + 6 * (-bt + Rt) * ht._x + (3 * bt - 2 * Rt) * Lt._x, At._y = 6 * (bt - Rt) * tt._y + (3 * bt - 4 * Rt + 1) * pt._y + 6 * (-bt + Rt) * ht._y + (3 * bt - 2 * Rt) * Lt._y, At._z = 6 * (bt - Rt) * tt._z + (3 * bt - 4 * Rt + 1) * pt._z + 6 * (-bt + Rt) * ht._z + (3 * bt - 2 * Rt) * Lt._z, At._isDirty = !0, At
+      static Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN) {
+        const uN = ON * ON;
+        return VN._x = 6 * (uN - ON) * NN._x + (3 * uN - 4 * ON + 1) * nN._x + 6 * (-uN + ON) * eN._x + (3 * uN - 2 * ON) * tN._x, VN._y = 6 * (uN - ON) * NN._y + (3 * uN - 4 * ON + 1) * nN._y + 6 * (-uN + ON) * eN._y + (3 * uN - 2 * ON) * tN._y, VN._z = 6 * (uN - ON) * NN._z + (3 * uN - 4 * ON + 1) * nN._z + 6 * (-uN + ON) * eN._z + (3 * uN - 2 * ON) * tN._z, VN._isDirty = !0, VN
       }
-      static Lerp(tt, pt, ht) {
-        const Lt = new Tt(0, 0, 0);
-        return Tt.LerpToRef(tt, pt, ht, Lt), Lt
+      static Lerp(NN, nN, eN) {
+        const tN = new dN(0, 0, 0);
+        return dN.LerpToRef(NN, nN, eN, tN), tN
       }
-      static LerpToRef(tt, pt, ht, Lt) {
-        return Lt._x = tt._x + (pt._x - tt._x) * ht, Lt._y = tt._y + (pt._y - tt._y) * ht, Lt._z = tt._z + (pt._z - tt._z) * ht, Lt._isDirty = !0, Lt
+      static LerpToRef(NN, nN, eN, tN) {
+        return tN._x = NN._x + (nN._x - NN._x) * eN, tN._y = NN._y + (nN._y - NN._y) * eN, tN._z = NN._z + (nN._z - NN._z) * eN, tN._isDirty = !0, tN
       }
-      static Dot(tt, pt) {
-        return tt._x * pt._x + tt._y * pt._y + tt._z * pt._z
+      static Dot(NN, nN) {
+        return NN._x * nN._x + NN._y * nN._y + NN._z * nN._z
       }
-      dot(tt) {
-        return this._x * tt._x + this._y * tt._y + this._z * tt._z
+      dot(NN) {
+        return this._x * NN._x + this._y * NN._y + this._z * NN._z
       }
-      static Cross(tt, pt) {
-        const ht = new Tt;
-        return Tt.CrossToRef(tt, pt, ht), ht
+      static Cross(NN, nN) {
+        const eN = new dN;
+        return dN.CrossToRef(NN, nN, eN), eN
       }
-      static CrossToRef(tt, pt, ht) {
-        const Lt = tt._y * pt._z - tt._z * pt._y,
-          Rt = tt._z * pt._x - tt._x * pt._z,
-          At = tt._x * pt._y - tt._y * pt._x;
-        return ht.MLt(Lt, Rt, At), ht
+      static CrossToRef(NN, nN, eN) {
+        const tN = NN._y * nN._z - NN._z * nN._y,
+          ON = NN._z * nN._x - NN._x * nN._z,
+          VN = NN._x * nN._y - NN._y * nN._x;
+        return eN.RtN(tN, ON, VN), eN
       }
-      static Normalize(tt) {
-        const pt = Tt.Zero();
-        return Tt.NormalizeToRef(tt, pt), pt
+      static Normalize(NN) {
+        const nN = dN.Zero();
+        return dN.NormalizeToRef(NN, nN), nN
       }
-      static NormalizeToRef(tt, pt) {
-        return tt.normalizeToRef(pt), pt
+      static NormalizeToRef(NN, nN) {
+        return NN.normalizeToRef(nN), nN
       }
-      static Project(tt, pt, ht, Lt) {
-        const Rt = new Tt;
-        return Tt.ProjectToRef(tt, pt, ht, Lt, Rt), Rt
+      static Project(NN, nN, eN, tN) {
+        const ON = new dN;
+        return dN.ProjectToRef(NN, nN, eN, tN, ON), ON
       }
-      static ProjectToRef(tt, pt, ht, Lt, Rt) {
-        const At = Lt.width,
-          Ut = Lt.height,
-          Gt = Lt.x,
-          et = Lt.y,
-          kt = Kt.Matrix[1],
-          mt = bt.d.LastCreatedEngine?.isNDCHalfZRange,
-          Ot = mt ? 1 : .5,
-          rt = mt ? 0 : .5;
-        ft.FromValuesToRef(At / 2, 0, 0, 0, 0, -Ut / 2, 0, 0, 0, 0, Ot, 0, Gt + At / 2, Ut / 2 + et, rt, 1, kt);
-        const it = Kt.Matrix[0];
-        return pt.multiplyToRef(ht, it), it.multiplyToRef(kt, it), Tt.TransformCoordinatesToRef(tt, it, Rt), Rt
+      static ProjectToRef(NN, nN, eN, tN, ON) {
+        const VN = tN.width,
+          KN = tN.height,
+          HN = tN.x,
+          FN = tN.y,
+          fN = TN.Matrix[1],
+          rN = uN.e.LastCreatedEngine?.isNDCHalfZRange,
+          LN = rN ? 1 : .5,
+          BN = rN ? 0 : .5;
+        jN.FromValuesToRef(VN / 2, 0, 0, 0, 0, -KN / 2, 0, 0, 0, 0, LN, 0, HN + VN / 2, KN / 2 + FN, BN, 1, fN);
+        const hN = TN.Matrix[0];
+        return nN.multiplyToRef(eN, hN), hN.multiplyToRef(fN, hN), dN.TransformCoordinatesToRef(NN, hN, ON), ON
       }
-      static Reflect(tt, pt) {
-        return this.ReflectToRef(tt, pt, new Tt)
+      static Reflect(NN, nN) {
+        return this.ReflectToRef(NN, nN, new dN)
       }
-      static ReflectToRef(tt, pt, ht) {
-        const Lt = it.ar[0];
-        return Lt.Jw(pt).scaleInPlace(2 * Tt.Dot(tt, pt)), ht.Jw(tt).Ikt(Lt)
+      static ReflectToRef(NN, nN, eN) {
+        const tN = hN.AB[0];
+        return tN.bS(nN).scaleInPlace(2 * dN.Dot(NN, nN)), eN.bS(NN).IFN(tN)
       }
-      static UnprojectFromTransform(tt, pt, ht, Lt, Rt) {
-        return this.Unproject(tt, pt, ht, Lt, Rt, ft.IdentityReadOnly)
+      static UnprojectFromTransform(NN, nN, eN, tN, ON) {
+        return this.Unproject(NN, nN, eN, tN, ON, jN.IdentityReadOnly)
       }
-      static Unproject(tt, pt, ht, Lt, Rt, At) {
-        const bt = new Tt;
-        return Tt.UnprojectToRef(tt, pt, ht, Lt, Rt, At, bt), bt
+      static Unproject(NN, nN, eN, tN, ON, VN) {
+        const uN = new dN;
+        return dN.UnprojectToRef(NN, nN, eN, tN, ON, VN, uN), uN
       }
-      static UnprojectToRef(tt, pt, ht, Lt, Rt, At, bt) {
-        return Tt.UnprojectFloatsToRef(tt._x, tt._y, tt._z, pt, ht, Lt, Rt, At, bt), bt
+      static UnprojectToRef(NN, nN, eN, tN, ON, VN, uN) {
+        return dN.UnprojectFloatsToRef(NN._x, NN._y, NN._z, nN, eN, tN, ON, VN, uN), uN
       }
-      static UnprojectFloatsToRef(tt, pt, ht, Lt, Rt, At, Ut, Gt, et) {
-        const kt = Kt.Matrix[0];
-        At.multiplyToRef(Ut, kt), kt.multiplyToRef(Gt, kt), kt.invert();
-        const mt = Kt.ar[0];
-        return mt.x = tt / Lt * 2 - 1, mt.y = -(pt / Rt * 2 - 1), bt.d.LastCreatedEngine?.isNDCHalfZRange ? mt.z = ht : mt.z = 2 * ht - 1, Tt.TransformCoordinatesToRef(mt, kt, et), et
+      static UnprojectFloatsToRef(NN, nN, eN, tN, ON, VN, KN, HN, FN) {
+        const fN = TN.Matrix[0];
+        VN.multiplyToRef(KN, fN), fN.multiplyToRef(HN, fN), fN.invert();
+        const rN = TN.AB[0];
+        return rN.x = NN / tN * 2 - 1, rN.y = -(nN / ON * 2 - 1), uN.e.LastCreatedEngine?.isNDCHalfZRange ? rN.z = eN : rN.z = 2 * eN - 1, dN.TransformCoordinatesToRef(rN, fN, FN), FN
       }
-      static Minimize(tt, pt) {
-        const ht = new Tt;
-        return ht.Jw(tt), ht.minimizeInPlace(pt), ht
+      static Minimize(NN, nN) {
+        const eN = new dN;
+        return eN.bS(NN), eN.minimizeInPlace(nN), eN
       }
-      static Maximize(tt, pt) {
-        const ht = new Tt;
-        return ht.Jw(tt), ht.maximizeInPlace(pt), ht
+      static Maximize(NN, nN) {
+        const eN = new dN;
+        return eN.bS(NN), eN.maximizeInPlace(nN), eN
       }
-      static Distance(tt, pt) {
-        return Math.sqrt(Tt.DistanceSquared(tt, pt))
+      static Distance(NN, nN) {
+        return Math.sqrt(dN.DistanceSquared(NN, nN))
       }
-      static DistanceSquared(tt, pt) {
-        const ht = tt._x - pt._x,
-          Lt = tt._y - pt._y,
-          Rt = tt._z - pt._z;
-        return ht * ht + Lt * Lt + Rt * Rt
+      static DistanceSquared(NN, nN) {
+        const eN = NN._x - nN._x,
+          tN = NN._y - nN._y,
+          ON = NN._z - nN._z;
+        return eN * eN + tN * tN + ON * ON
       }
-      static ProjectOnTriangleToRef(tt, pt, ht, Rt, At) {
-        const bt = Kt.ar[0],
-          Gt = Kt.ar[1],
-          et = Kt.ar[2],
-          kt = Kt.ar[3],
-          mt = Kt.ar[4];
-        ht.subtractToRef(pt, bt), Rt.subtractToRef(pt, Gt), Rt.subtractToRef(ht, et);
-        const Ot = bt.length(),
-          rt = Gt.length(),
-          ft = et.length();
-        if (Ot < Lt.d || rt < Lt.d || ft < Lt.d) return At.Jw(pt), Tt.Distance(tt, pt);
-        tt.subtractToRef(pt, mt), Tt.CrossToRef(bt, Gt, kt);
-        const it = kt.length();
-        if (it < Lt.d) return At.Jw(pt), Tt.Distance(tt, pt);
-        kt.normalizeFromLength(it);
-        let qt = mt.length();
-        if (qt < Lt.d) return At.Jw(pt), 0;
-        mt.normalizeFromLength(qt);
-        const ot = Tt.Dot(kt, mt),
-          It = Kt.ar[5],
-          Qt = Kt.ar[6];
-        It.Jw(kt).scaleInPlace(-qt * ot), Qt.Jw(tt).addInPlace(It);
-        const Yt = Kt.ar[4],
-          Bt = Kt.ar[5],
-          Dt = Kt.ar[7],
-          Mt = Kt.ar[8];
-        Yt.Jw(bt).scaleInPlace(1 / Ot), Mt.Jw(Gt).scaleInPlace(1 / rt), Yt.addInPlace(Mt).scaleInPlace(-1), Bt.Jw(bt).scaleInPlace(-1 / Ot), Mt.Jw(et).scaleInPlace(1 / ft), Bt.addInPlace(Mt).scaleInPlace(-1), Dt.Jw(et).scaleInPlace(-1 / ft), Mt.Jw(Gt).scaleInPlace(-1 / rt), Dt.addInPlace(Mt).scaleInPlace(-1);
-        const Ct = Kt.ar[9];
-        let jt;
-        Ct.Jw(Qt).Ikt(pt), Tt.CrossToRef(Yt, Ct, Mt), jt = Tt.Dot(Mt, kt);
-        const lt = jt;
-        Ct.Jw(Qt).Ikt(ht), Tt.CrossToRef(Bt, Ct, Mt), jt = Tt.Dot(Mt, kt);
-        const Xt = jt;
-        Ct.Jw(Qt).Ikt(Rt), Tt.CrossToRef(Dt, Ct, Mt), jt = Tt.Dot(Mt, kt);
-        const st = jt,
-          dt = Kt.ar[10];
-        let Wt, ut;
-        lt > 0 && Xt < 0 ? (dt.Jw(bt), Wt = pt, ut = ht) : Xt > 0 && st < 0 ? (dt.Jw(et), Wt = ht, ut = Rt) : (dt.Jw(Gt).scaleInPlace(-1), Wt = Rt, ut = pt);
-        const Pt = Kt.ar[9],
-          gt = Kt.ar[4];
-        Wt.subtractToRef(Qt, Mt), ut.subtractToRef(Qt, Pt), Tt.CrossToRef(Mt, Pt, gt);
-        if (!(Tt.Dot(gt, kt) < 0)) return At.Jw(Qt), Math.abs(qt * ot);
-        const Ft = Kt.ar[5];
-        Tt.CrossToRef(dt, gt, Ft), Ft.normalize();
-        const nt = Kt.ar[9];
-        nt.Jw(Wt).Ikt(Qt);
-        const vt = nt.length();
-        if (vt < Lt.d) return At.Jw(Wt), Tt.Distance(tt, Wt);
-        nt.normalizeFromLength(vt);
-        const Zt = Tt.Dot(Ft, nt),
-          yt = Kt.ar[7];
-        yt.Jw(Qt).addInPlace(Ft.scaleInPlace(vt * Zt)), Mt.Jw(yt).Ikt(Wt), qt = dt.length(), dt.normalizeFromLength(qt);
-        let Nt = Tt.Dot(Mt, dt) / Math.max(qt, Lt.d);
-        return Nt = (0, Ut.Clamp)(Nt, 0, 1), yt.Jw(Wt).addInPlace(dt.scaleInPlace(Nt * qt)), At.Jw(yt), Tt.Distance(tt, yt)
+      static ProjectOnTriangleToRef(NN, nN, eN, ON, VN) {
+        const uN = TN.AB[0],
+          HN = TN.AB[1],
+          FN = TN.AB[2],
+          fN = TN.AB[3],
+          rN = TN.AB[4];
+        eN.subtractToRef(nN, uN), ON.subtractToRef(nN, HN), ON.subtractToRef(eN, FN);
+        const LN = uN.length(),
+          BN = HN.length(),
+          jN = FN.length();
+        if (LN < tN.e || BN < tN.e || jN < tN.e) return VN.bS(nN), dN.Distance(NN, nN);
+        NN.subtractToRef(nN, rN), dN.CrossToRef(uN, HN, fN);
+        const hN = fN.length();
+        if (hN < tN.e) return VN.bS(nN), dN.Distance(NN, nN);
+        fN.normalizeFromLength(hN);
+        let RN = rN.length();
+        if (RN < tN.e) return VN.bS(nN), 0;
+        rN.normalizeFromLength(RN);
+        const XN = dN.Dot(fN, rN),
+          YN = TN.AB[5],
+          gN = TN.AB[6];
+        YN.bS(fN).scaleInPlace(-RN * XN), gN.bS(NN).addInPlace(YN);
+        const JN = TN.AB[4],
+          iN = TN.AB[5],
+          wN = TN.AB[7],
+          ZN = TN.AB[8];
+        JN.bS(uN).scaleInPlace(1 / LN), ZN.bS(HN).scaleInPlace(1 / BN), JN.addInPlace(ZN).scaleInPlace(-1), iN.bS(uN).scaleInPlace(-1 / LN), ZN.bS(FN).scaleInPlace(1 / jN), iN.addInPlace(ZN).scaleInPlace(-1), wN.bS(FN).scaleInPlace(-1 / jN), ZN.bS(HN).scaleInPlace(-1 / BN), wN.addInPlace(ZN).scaleInPlace(-1);
+        const bN = TN.AB[9];
+        let GN;
+        bN.bS(gN).IFN(nN), dN.CrossToRef(JN, bN, ZN), GN = dN.Dot(ZN, fN);
+        const sN = GN;
+        bN.bS(gN).IFN(eN), dN.CrossToRef(iN, bN, ZN), GN = dN.Dot(ZN, fN);
+        const cN = GN;
+        bN.bS(gN).IFN(ON), dN.CrossToRef(wN, bN, ZN), GN = dN.Dot(ZN, fN);
+        const oN = GN,
+          yN = TN.AB[10];
+        let CN, MN;
+        sN > 0 && cN < 0 ? (yN.bS(uN), CN = nN, MN = eN) : cN > 0 && oN < 0 ? (yN.bS(FN), CN = eN, MN = ON) : (yN.bS(HN).scaleInPlace(-1), CN = ON, MN = nN);
+        const DN = TN.AB[9],
+          pN = TN.AB[4];
+        CN.subtractToRef(gN, ZN), MN.subtractToRef(gN, DN), dN.CrossToRef(ZN, DN, pN);
+        if (!(dN.Dot(pN, fN) < 0)) return VN.bS(gN), Math.abs(RN * XN);
+        const vN = TN.AB[5];
+        dN.CrossToRef(yN, pN, vN), vN.normalize();
+        const IN = TN.AB[9];
+        IN.bS(CN).IFN(gN);
+        const SN = IN.length();
+        if (SN < tN.e) return VN.bS(CN), dN.Distance(NN, CN);
+        IN.normalizeFromLength(SN);
+        const kN = dN.Dot(vN, IN),
+          UN = TN.AB[7];
+        UN.bS(gN).addInPlace(vN.scaleInPlace(SN * kN)), ZN.bS(UN).IFN(CN), RN = yN.length(), yN.normalizeFromLength(RN);
+        let QN = dN.Dot(ZN, yN) / Math.max(RN, tN.e);
+        return QN = (0, KN.Clamp)(QN, 0, 1), UN.bS(CN).addInPlace(yN.scaleInPlace(QN * RN)), VN.bS(UN), dN.Distance(NN, UN)
       }
-      static Center(tt, pt) {
-        return Tt.CenterToRef(tt, pt, Tt.Zero())
+      static Center(NN, nN) {
+        return dN.CenterToRef(NN, nN, dN.Zero())
       }
-      static CenterToRef(tt, pt, ht) {
-        return ht.MLt((tt._x + pt._x) / 2, (tt._y + pt._y) / 2, (tt._z + pt._z) / 2)
+      static CenterToRef(NN, nN, eN) {
+        return eN.RtN((NN._x + nN._x) / 2, (NN._y + nN._y) / 2, (NN._z + nN._z) / 2)
       }
-      static RotationFromAxis(tt, pt, ht) {
-        const Lt = new Tt;
-        return Tt.RotationFromAxisToRef(tt, pt, ht, Lt), Lt
+      static RotationFromAxis(NN, nN, eN) {
+        const tN = new dN;
+        return dN.RotationFromAxisToRef(NN, nN, eN, tN), tN
       }
-      static RotationFromAxisToRef(tt, pt, ht, Lt) {
-        const Rt = Kt.Quaternion[0];
-        return rt.RotationQuaternionFromAxisToRef(tt, pt, ht, Rt), Rt.toEulerAnglesToRef(Lt), Lt
+      static RotationFromAxisToRef(NN, nN, eN, tN) {
+        const ON = TN.Quaternion[0];
+        return BN.RotationQuaternionFromAxisToRef(NN, nN, eN, ON), ON.toEulerAnglesToRef(tN), tN
       }
     }
-    Tt._V8PerformanceHack = new Tt(.5, .5, .5), Tt._UpReadOnly = Tt.Up(), Tt._DownReadOnly = Tt.Down(), Tt._LeftHandedForwardReadOnly = Tt.Forward(!1), Tt._RightHandedForwardReadOnly = Tt.Forward(!0), Tt._LeftHandedBackwardReadOnly = Tt.Backward(!1), Tt._RightHandedBackwardReadOnly = Tt.Backward(!0), Tt._RightReadOnly = Tt.Right(), Tt._LeftReadOnly = Tt.Left(), Tt._ZeroReadOnly = Tt.Zero(), Tt._OneReadOnly = Tt.One();
-    class Ot {
+    dN._V8PerformanceHack = new dN(.5, .5, .5), dN._UpReadOnly = dN.Up(), dN._DownReadOnly = dN.Down(), dN._LeftHandedForwardReadOnly = dN.Forward(!1), dN._RightHandedForwardReadOnly = dN.Forward(!0), dN._LeftHandedBackwardReadOnly = dN.Backward(!1), dN._RightHandedBackwardReadOnly = dN.Backward(!0), dN._RightReadOnly = dN.Right(), dN._LeftReadOnly = dN.Left(), dN._ZeroReadOnly = dN.Zero(), dN._OneReadOnly = dN.One();
+    class LN {
       get x() {
         return this._x
       }
-      set x(tt) {
-        this._x = tt, this._isDirty = !0
+      set x(NN) {
+        this._x = NN, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(tt) {
-        this._y = tt, this._isDirty = !0
+      set y(NN) {
+        this._y = NN, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(tt) {
-        this._z = tt, this._isDirty = !0
+      set z(NN) {
+        this._z = NN, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(tt) {
-        this._w = tt, this._isDirty = !0
+      set w(NN) {
+        this._w = NN, this._isDirty = !0
       }
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = tt, this._y = pt, this._z = ht, this._w = Lt
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = NN, this._y = nN, this._z = eN, this._w = tN
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1149,121 +1149,121 @@ export const modules = {
         return "Vector4"
       }
       getHashCode() {
-        let tt = kt(this._x);
-        return tt = 397 * tt ^ kt(this._y), tt = 397 * tt ^ kt(this._z), tt = 397 * tt ^ kt(this._w), tt
+        let NN = fN(this._x);
+        return NN = 397 * NN ^ fN(this._y), NN = 397 * NN ^ fN(this._z), NN = 397 * NN ^ fN(this._w), NN
       }
-      bUt() {
+      muN() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(tt, pt) {
-        return void 0 === pt && (pt = 0), tt[pt] = this._x, tt[pt + 1] = this._y, tt[pt + 2] = this._z, tt[pt + 3] = this._w, this
+      toArray(NN, nN) {
+        return void 0 === nN && (nN = 0), NN[nN] = this._x, NN[nN + 1] = this._y, NN[nN + 2] = this._z, NN[nN + 3] = this._w, this
       }
-      Gm(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Ot.FromArrayToRef(tt, pt, this), this
+      Br(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return LN.FromArrayToRef(NN, nN, this), this
       }
-      addInPlace(tt) {
-        return this.x += tt._x, this.y += tt._y, this.z += tt._z, this.w += tt._w, this
+      addInPlace(NN) {
+        return this.x += NN._x, this.y += NN._y, this.z += NN._z, this.w += NN._w, this
       }
-      addInPlaceFromFloats(tt, pt, ht, Lt) {
-        return this.x += tt, this.y += pt, this.z += ht, this.w += Lt, this
+      addInPlaceFromFloats(NN, nN, eN, tN) {
+        return this.x += NN, this.y += nN, this.z += eN, this.w += tN, this
       }
-      add(tt) {
-        return new Ot(this._x + tt.x, this._y + tt.y, this._z + tt.z, this._w + tt.w)
+      add(NN) {
+        return new LN(this._x + NN.x, this._y + NN.y, this._z + NN.z, this._w + NN.w)
       }
-      addToRef(tt, pt) {
-        return pt.x = this._x + tt.x, pt.y = this._y + tt.y, pt.z = this._z + tt.z, pt.w = this._w + tt.w, pt
+      addToRef(NN, nN) {
+        return nN.x = this._x + NN.x, nN.y = this._y + NN.y, nN.z = this._z + NN.z, nN.w = this._w + NN.w, nN
       }
-      Ikt(tt) {
-        return this.x -= tt.x, this.y -= tt.y, this.z -= tt.z, this.w -= tt.w, this
+      IFN(NN) {
+        return this.x -= NN.x, this.y -= NN.y, this.z -= NN.z, this.w -= NN.w, this
       }
-      subtract(tt) {
-        return new Ot(this._x - tt.x, this._y - tt.y, this._z - tt.z, this._w - tt.w)
+      subtract(NN) {
+        return new LN(this._x - NN.x, this._y - NN.y, this._z - NN.z, this._w - NN.w)
       }
-      subtractToRef(tt, pt) {
-        return pt.x = this._x - tt.x, pt.y = this._y - tt.y, pt.z = this._z - tt.z, pt.w = this._w - tt.w, pt
+      subtractToRef(NN, nN) {
+        return nN.x = this._x - NN.x, nN.y = this._y - NN.y, nN.z = this._z - NN.z, nN.w = this._w - NN.w, nN
       }
-      subtractFromFloats(tt, pt, ht, Lt) {
-        return new Ot(this._x - tt, this._y - pt, this._z - ht, this._w - Lt)
+      subtractFromFloats(NN, nN, eN, tN) {
+        return new LN(this._x - NN, this._y - nN, this._z - eN, this._w - tN)
       }
-      subtractFromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        return Rt.x = this._x - tt, Rt.y = this._y - pt, Rt.z = this._z - ht, Rt.w = this._w - Lt, Rt
+      subtractFromFloatsToRef(NN, nN, eN, tN, ON) {
+        return ON.x = this._x - NN, ON.y = this._y - nN, ON.z = this._z - eN, ON.w = this._w - tN, ON
       }
-      Of() {
-        return new Ot(-this._x, -this._y, -this._z, -this._w)
+      TT() {
+        return new LN(-this._x, -this._y, -this._z, -this._w)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
       }
-      negateToRef(tt) {
-        return tt.x = -this._x, tt.y = -this._y, tt.z = -this._z, tt.w = -this._w, tt
+      negateToRef(NN) {
+        return NN.x = -this._x, NN.y = -this._y, NN.z = -this._z, NN.w = -this._w, NN
       }
-      scaleInPlace(tt) {
-        return this.x *= tt, this.y *= tt, this.z *= tt, this.w *= tt, this
+      scaleInPlace(NN) {
+        return this.x *= NN, this.y *= NN, this.z *= NN, this.w *= NN, this
       }
-      scale(tt) {
-        return new Ot(this._x * tt, this._y * tt, this._z * tt, this._w * tt)
+      scale(NN) {
+        return new LN(this._x * NN, this._y * NN, this._z * NN, this._w * NN)
       }
-      scaleToRef(tt, pt) {
-        return pt.x = this._x * tt, pt.y = this._y * tt, pt.z = this._z * tt, pt.w = this._w * tt, pt
+      scaleToRef(NN, nN) {
+        return nN.x = this._x * NN, nN.y = this._y * NN, nN.z = this._z * NN, nN.w = this._w * NN, nN
       }
-      scaleAndAddToRef(tt, pt) {
-        return pt.x += this._x * tt, pt.y += this._y * tt, pt.z += this._z * tt, pt.w += this._w * tt, pt
+      scaleAndAddToRef(NN, nN) {
+        return nN.x += this._x * NN, nN.y += this._y * NN, nN.z += this._z * NN, nN.w += this._w * NN, nN
       }
-      equals(tt) {
-        return tt && this._x === tt.x && this._y === tt.y && this._z === tt.z && this._w === tt.w
+      equals(NN) {
+        return NN && this._x === NN.x && this._y === NN.y && this._z === NN.z && this._w === NN.w
       }
-      equalsWithEpsilon(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.d;
-        return tt && (0, Ut.WithinEpsilon)(this._x, tt.x, pt) && (0, Ut.WithinEpsilon)(this._y, tt.y, pt) && (0, Ut.WithinEpsilon)(this._z, tt.z, pt) && (0, Ut.WithinEpsilon)(this._w, tt.w, pt)
+      equalsWithEpsilon(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.e;
+        return NN && (0, KN.WithinEpsilon)(this._x, NN.x, nN) && (0, KN.WithinEpsilon)(this._y, NN.y, nN) && (0, KN.WithinEpsilon)(this._z, NN.z, nN) && (0, KN.WithinEpsilon)(this._w, NN.w, nN)
       }
-      Jkt(tt, pt, ht, Lt) {
-        return this._x === tt && this._y === pt && this._z === ht && this._w === Lt
+      RfN(NN, nN, eN, tN) {
+        return this._x === NN && this._y === nN && this._z === eN && this._w === tN
       }
-      multiplyInPlace(tt) {
-        return this.x *= tt.x, this.y *= tt.y, this.z *= tt.z, this.w *= tt.w, this
+      multiplyInPlace(NN) {
+        return this.x *= NN.x, this.y *= NN.y, this.z *= NN.z, this.w *= NN.w, this
       }
-      multiply(tt) {
-        return new Ot(this._x * tt.x, this._y * tt.y, this._z * tt.z, this._w * tt.w)
+      multiply(NN) {
+        return new LN(this._x * NN.x, this._y * NN.y, this._z * NN.z, this._w * NN.w)
       }
-      multiplyToRef(tt, pt) {
-        return pt.x = this._x * tt.x, pt.y = this._y * tt.y, pt.z = this._z * tt.z, pt.w = this._w * tt.w, pt
+      multiplyToRef(NN, nN) {
+        return nN.x = this._x * NN.x, nN.y = this._y * NN.y, nN.z = this._z * NN.z, nN.w = this._w * NN.w, nN
       }
-      multiplyByFloats(tt, pt, ht, Lt) {
-        return new Ot(this._x * tt, this._y * pt, this._z * ht, this._w * Lt)
+      multiplyByFloats(NN, nN, eN, tN) {
+        return new LN(this._x * NN, this._y * nN, this._z * eN, this._w * tN)
       }
-      divide(tt) {
-        return new Ot(this._x / tt.x, this._y / tt.y, this._z / tt.z, this._w / tt.w)
+      divide(NN) {
+        return new LN(this._x / NN.x, this._y / NN.y, this._z / NN.z, this._w / NN.w)
       }
-      divideToRef(tt, pt) {
-        return pt.x = this._x / tt.x, pt.y = this._y / tt.y, pt.z = this._z / tt.z, pt.w = this._w / tt.w, pt
+      divideToRef(NN, nN) {
+        return nN.x = this._x / NN.x, nN.y = this._y / NN.y, nN.z = this._z / NN.z, nN.w = this._w / NN.w, nN
       }
-      divideInPlace(tt) {
-        return this.divideToRef(tt, this)
+      divideInPlace(NN) {
+        return this.divideToRef(NN, this)
       }
-      minimizeInPlace(tt) {
-        return tt.x < this._x && (this.x = tt.x), tt.y < this._y && (this.y = tt.y), tt.z < this._z && (this.z = tt.z), tt.w < this._w && (this.w = tt.w), this
+      minimizeInPlace(NN) {
+        return NN.x < this._x && (this.x = NN.x), NN.y < this._y && (this.y = NN.y), NN.z < this._z && (this.z = NN.z), NN.w < this._w && (this.w = NN.w), this
       }
-      maximizeInPlace(tt) {
-        return tt.x > this._x && (this.x = tt.x), tt.y > this._y && (this.y = tt.y), tt.z > this._z && (this.z = tt.z), tt.w > this._w && (this.w = tt.w), this
+      maximizeInPlace(NN) {
+        return NN.x > this._x && (this.x = NN.x), NN.y > this._y && (this.y = NN.y), NN.z > this._z && (this.z = NN.z), NN.w > this._w && (this.w = NN.w), this
       }
-      minimizeInPlaceFromFloats(tt, pt, ht, Lt) {
-        return this.x = Math.min(tt, this._x), this.y = Math.min(pt, this._y), this.z = Math.min(ht, this._z), this.w = Math.min(Lt, this._w), this
+      minimizeInPlaceFromFloats(NN, nN, eN, tN) {
+        return this.x = Math.min(NN, this._x), this.y = Math.min(nN, this._y), this.z = Math.min(eN, this._z), this.w = Math.min(tN, this._w), this
       }
-      maximizeInPlaceFromFloats(tt, pt, ht, Lt) {
-        return this.x = Math.max(tt, this._x), this.y = Math.max(pt, this._y), this.z = Math.max(ht, this._z), this.w = Math.max(Lt, this._w), this
+      maximizeInPlaceFromFloats(NN, nN, eN, tN) {
+        return this.x = Math.max(NN, this._x), this.y = Math.max(nN, this._y), this.z = Math.max(eN, this._z), this.w = Math.max(tN, this._w), this
       }
-      floorToRef(tt) {
-        return tt.x = Math.floor(this._x), tt.y = Math.floor(this._y), tt.z = Math.floor(this._z), tt.w = Math.floor(this._w), tt
+      floorToRef(NN) {
+        return NN.x = Math.floor(this._x), NN.y = Math.floor(this._y), NN.z = Math.floor(this._z), NN.w = Math.floor(this._w), NN
       }
       floor() {
-        return new Ot(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+        return new LN(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
       }
-      fractToRef(tt) {
-        return tt.x = this._x - Math.floor(this._x), tt.y = this._y - Math.floor(this._y), tt.z = this._z - Math.floor(this._z), tt.w = this._w - Math.floor(this._w), tt
+      fractToRef(NN) {
+        return NN.x = this._x - Math.floor(this._x), NN.y = this._y - Math.floor(this._y), NN.z = this._z - Math.floor(this._z), NN.w = this._w - Math.floor(this._w), NN
       }
       fract() {
-        return new Ot(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+        return new LN(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
       }
       length() {
         return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
@@ -1274,176 +1274,176 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(tt) {
-        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
+      normalizeFromLength(NN) {
+        return 0 === NN || 1 === NN ? this : this.scaleInPlace(1 / NN)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new Ot)
+        return this.normalizeToRef(new LN)
       }
-      normalizeToRef(tt) {
-        const pt = this.length();
-        return 0 === pt || 1 === pt ? (tt.x = this._x, tt.y = this._y, tt.z = this._z, tt.w = this._w, tt) : this.scaleToRef(1 / pt, tt)
+      normalizeToRef(NN) {
+        const nN = this.length();
+        return 0 === nN || 1 === nN ? (NN.x = this._x, NN.y = this._y, NN.z = this._z, NN.w = this._w, NN) : this.scaleToRef(1 / nN, NN)
       }
       toVector3() {
-        return new Tt(this._x, this._y, this._z)
+        return new dN(this._x, this._y, this._z)
       }
       clone() {
-        return new Ot(this._x, this._y, this._z, this._w)
+        return new LN(this._x, this._y, this._z, this._w)
       }
-      Jw(tt) {
-        return this.x = tt.x, this.y = tt.y, this.z = tt.z, this.w = tt.w, this
+      bS(NN) {
+        return this.x = NN.x, this.y = NN.y, this.z = NN.z, this.w = NN.w, this
       }
-      MLt(tt, pt, ht, Lt) {
-        return this.x = tt, this.y = pt, this.z = ht, this.w = Lt, this
+      RtN(NN, nN, eN, tN) {
+        return this.x = NN, this.y = nN, this.z = eN, this.w = tN, this
       }
-      set(tt, pt, ht, Lt) {
-        return this.MLt(tt, pt, ht, Lt)
+      set(NN, nN, eN, tN) {
+        return this.RtN(NN, nN, eN, tN)
       }
-      Eht(tt) {
-        return this.x = this.y = this.z = this.w = tt, this
+      QeN(NN) {
+        return this.x = this.y = this.z = this.w = NN, this
       }
-      dot(tt) {
-        return this._x * tt.x + this._y * tt.y + this._z * tt.z + this._w * tt.w
+      dot(NN) {
+        return this._x * NN.x + this._y * NN.y + this._z * NN.z + this._w * NN.w
       }
-      static FromArray(tt, pt) {
-        return pt || (pt = 0), new Ot(tt[pt], tt[pt + 1], tt[pt + 2], tt[pt + 3])
+      static FromArray(NN, nN) {
+        return nN || (nN = 0), new LN(NN[nN], NN[nN + 1], NN[nN + 2], NN[nN + 3])
       }
-      static FromArrayToRef(tt, pt, ht) {
-        return ht.x = tt[pt], ht.y = tt[pt + 1], ht.z = tt[pt + 2], ht.w = tt[pt + 3], ht
+      static FromArrayToRef(NN, nN, eN) {
+        return eN.x = NN[nN], eN.y = NN[nN + 1], eN.z = NN[nN + 2], eN.w = NN[nN + 3], eN
       }
-      static FromFloatArrayToRef(tt, pt, ht) {
-        return Ot.FromArrayToRef(tt, pt, ht), ht
+      static FromFloatArrayToRef(NN, nN, eN) {
+        return LN.FromArrayToRef(NN, nN, eN), eN
       }
-      static FromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        return Rt.x = tt, Rt.y = pt, Rt.z = ht, Rt.w = Lt, Rt
+      static FromFloatsToRef(NN, nN, eN, tN, ON) {
+        return ON.x = NN, ON.y = nN, ON.z = eN, ON.w = tN, ON
       }
       static Zero() {
-        return new Ot(0, 0, 0, 0)
+        return new LN(0, 0, 0, 0)
       }
       static One() {
-        return new Ot(1, 1, 1, 1)
+        return new LN(1, 1, 1, 1)
       }
       static Random() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new Ot((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new LN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
       static RandomToRef() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        return ht.x = (0, Ut.RandomRange)(tt, pt), ht.y = (0, Ut.RandomRange)(tt, pt), ht.z = (0, Ut.RandomRange)(tt, pt), ht.w = (0, Ut.RandomRange)(tt, pt), ht
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
+        return eN.x = (0, KN.RandomRange)(NN, nN), eN.y = (0, KN.RandomRange)(NN, nN), eN.z = (0, KN.RandomRange)(NN, nN), eN.w = (0, KN.RandomRange)(NN, nN), eN
       }
-      static Clamp(tt, pt, ht) {
-        return Ot.ClampToRef(tt, pt, ht, new Ot)
+      static Clamp(NN, nN, eN) {
+        return LN.ClampToRef(NN, nN, eN, new LN)
       }
-      static ClampToRef(tt, pt, ht, Lt) {
-        return Lt.x = (0, Ut.Clamp)(tt.x, pt.x, ht.x), Lt.y = (0, Ut.Clamp)(tt.y, pt.y, ht.y), Lt.z = (0, Ut.Clamp)(tt.z, pt.z, ht.z), Lt.w = (0, Ut.Clamp)(tt.w, pt.w, ht.w), Lt
+      static ClampToRef(NN, nN, eN, tN) {
+        return tN.x = (0, KN.Clamp)(NN.x, nN.x, eN.x), tN.y = (0, KN.Clamp)(NN.y, nN.y, eN.y), tN.z = (0, KN.Clamp)(NN.z, nN.z, eN.z), tN.w = (0, KN.Clamp)(NN.w, nN.w, eN.w), tN
       }
-      static CheckExtends(tt, pt, ht) {
-        pt.minimizeInPlace(tt), ht.maximizeInPlace(tt)
+      static CheckExtends(NN, nN, eN) {
+        nN.minimizeInPlace(NN), eN.maximizeInPlace(NN)
       }
       static get ZeroReadOnly() {
-        return Ot._ZeroReadOnly
+        return LN._ZeroReadOnly
       }
-      static Normalize(tt) {
-        return Ot.NormalizeToRef(tt, new Ot)
+      static Normalize(NN) {
+        return LN.NormalizeToRef(NN, new LN)
       }
-      static NormalizeToRef(tt, pt) {
-        return tt.normalizeToRef(pt), pt
+      static NormalizeToRef(NN, nN) {
+        return NN.normalizeToRef(nN), nN
       }
-      static Minimize(tt, pt) {
-        const ht = new Ot;
-        return ht.Jw(tt), ht.minimizeInPlace(pt), ht
+      static Minimize(NN, nN) {
+        const eN = new LN;
+        return eN.bS(NN), eN.minimizeInPlace(nN), eN
       }
-      static Maximize(tt, pt) {
-        const ht = new Ot;
-        return ht.Jw(tt), ht.maximizeInPlace(pt), ht
+      static Maximize(NN, nN) {
+        const eN = new LN;
+        return eN.bS(NN), eN.maximizeInPlace(nN), eN
       }
-      static Distance(tt, pt) {
-        return Math.sqrt(Ot.DistanceSquared(tt, pt))
+      static Distance(NN, nN) {
+        return Math.sqrt(LN.DistanceSquared(NN, nN))
       }
-      static DistanceSquared(tt, pt) {
-        const ht = tt.x - pt.x,
-          Lt = tt.y - pt.y,
-          Rt = tt.z - pt.z,
-          At = tt.w - pt.w;
-        return ht * ht + Lt * Lt + Rt * Rt + At * At
+      static DistanceSquared(NN, nN) {
+        const eN = NN.x - nN.x,
+          tN = NN.y - nN.y,
+          ON = NN.z - nN.z,
+          VN = NN.w - nN.w;
+        return eN * eN + tN * tN + ON * ON + VN * VN
       }
-      static Center(tt, pt) {
-        return Ot.CenterToRef(tt, pt, new Ot)
+      static Center(NN, nN) {
+        return LN.CenterToRef(NN, nN, new LN)
       }
-      static CenterToRef(tt, pt, ht) {
-        return ht.x = (tt.x + pt.x) / 2, ht.y = (tt.y + pt.y) / 2, ht.z = (tt.z + pt.z) / 2, ht.w = (tt.w + pt.w) / 2, ht
+      static CenterToRef(NN, nN, eN) {
+        return eN.x = (NN.x + nN.x) / 2, eN.y = (NN.y + nN.y) / 2, eN.z = (NN.z + nN.z) / 2, eN.w = (NN.w + nN.w) / 2, eN
       }
-      static TransformCoordinates(tt, pt) {
-        return Ot.TransformCoordinatesToRef(tt, pt, new Ot)
+      static TransformCoordinates(NN, nN) {
+        return LN.TransformCoordinatesToRef(NN, nN, new LN)
       }
-      static TransformCoordinatesToRef(tt, pt, ht) {
-        return Ot.TransformCoordinatesFromFloatsToRef(tt._x, tt._y, tt._z, pt, ht), ht
+      static TransformCoordinatesToRef(NN, nN, eN) {
+        return LN.TransformCoordinatesFromFloatsToRef(NN._x, NN._y, NN._z, nN, eN), eN
       }
-      static TransformCoordinatesFromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        const At = Lt.m,
-          bt = tt * At[0] + pt * At[4] + ht * At[8] + At[12],
-          Ut = tt * At[1] + pt * At[5] + ht * At[9] + At[13],
-          Gt = tt * At[2] + pt * At[6] + ht * At[10] + At[14],
-          et = tt * At[3] + pt * At[7] + ht * At[11] + At[15];
-        return Rt.x = bt, Rt.y = Ut, Rt.z = Gt, Rt.w = et, Rt
+      static TransformCoordinatesFromFloatsToRef(NN, nN, eN, tN, ON) {
+        const VN = tN.m,
+          uN = NN * VN[0] + nN * VN[4] + eN * VN[8] + VN[12],
+          KN = NN * VN[1] + nN * VN[5] + eN * VN[9] + VN[13],
+          HN = NN * VN[2] + nN * VN[6] + eN * VN[10] + VN[14],
+          FN = NN * VN[3] + nN * VN[7] + eN * VN[11] + VN[15];
+        return ON.x = uN, ON.y = KN, ON.z = HN, ON.w = FN, ON
       }
-      static TransformNormal(tt, pt) {
-        return Ot.TransformNormalToRef(tt, pt, new Ot)
+      static TransformNormal(NN, nN) {
+        return LN.TransformNormalToRef(NN, nN, new LN)
       }
-      static TransformNormalToRef(tt, pt, ht) {
-        const Lt = pt.m,
-          Rt = tt.x * Lt[0] + tt.y * Lt[4] + tt.z * Lt[8],
-          At = tt.x * Lt[1] + tt.y * Lt[5] + tt.z * Lt[9],
-          bt = tt.x * Lt[2] + tt.y * Lt[6] + tt.z * Lt[10];
-        return ht.x = Rt, ht.y = At, ht.z = bt, ht.w = tt.w, ht
+      static TransformNormalToRef(NN, nN, eN) {
+        const tN = nN.m,
+          ON = NN.x * tN[0] + NN.y * tN[4] + NN.z * tN[8],
+          VN = NN.x * tN[1] + NN.y * tN[5] + NN.z * tN[9],
+          uN = NN.x * tN[2] + NN.y * tN[6] + NN.z * tN[10];
+        return eN.x = ON, eN.y = VN, eN.z = uN, eN.w = NN.w, eN
       }
-      static TransformNormalFromFloatsToRef(tt, pt, ht, Lt, Rt, At) {
-        const bt = Rt.m;
-        return At.x = tt * bt[0] + pt * bt[4] + ht * bt[8], At.y = tt * bt[1] + pt * bt[5] + ht * bt[9], At.z = tt * bt[2] + pt * bt[6] + ht * bt[10], At.w = Lt, At
+      static TransformNormalFromFloatsToRef(NN, nN, eN, tN, ON, VN) {
+        const uN = ON.m;
+        return VN.x = NN * uN[0] + nN * uN[4] + eN * uN[8], VN.y = NN * uN[1] + nN * uN[5] + eN * uN[9], VN.z = NN * uN[2] + nN * uN[6] + eN * uN[10], VN.w = tN, VN
       }
-      static FromVector3(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new Ot(tt._x, tt._y, tt._z, pt)
+      static FromVector3(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new LN(NN._x, NN._y, NN._z, nN)
       }
-      static Dot(tt, pt) {
-        return tt.x * pt.x + tt.y * pt.y + tt.z * pt.z + tt.w * pt.w
+      static Dot(NN, nN) {
+        return NN.x * nN.x + NN.y * nN.y + NN.z * nN.z + NN.w * nN.w
       }
     }
-    Ot._V8PerformanceHack = new Ot(.5, .5, .5, .5), Ot._ZeroReadOnly = Ot.Zero();
-    class rt {
+    LN._V8PerformanceHack = new LN(.5, .5, .5, .5), LN._ZeroReadOnly = LN.Zero();
+    class BN {
       get x() {
         return this._x
       }
-      set x(tt) {
-        this._x = tt, this._isDirty = !0
+      set x(NN) {
+        this._x = NN, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(tt) {
-        this._y = tt, this._isDirty = !0
+      set y(NN) {
+        this._y = NN, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(tt) {
-        this._z = tt, this._isDirty = !0
+      set z(NN) {
+        this._z = NN, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(tt) {
-        this._w = tt, this._isDirty = !0
+      set w(NN) {
+        this._w = NN, this._isDirty = !0
       }
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = tt, this._y = pt, this._z = ht, this._w = Lt
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = NN, this._y = nN, this._z = eN, this._w = tN
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1452,109 +1452,109 @@ export const modules = {
         return "Quaternion"
       }
       getHashCode() {
-        let tt = kt(this._x);
-        return tt = 397 * tt ^ kt(this._y), tt = 397 * tt ^ kt(this._z), tt = 397 * tt ^ kt(this._w), tt
+        let NN = fN(this._x);
+        return NN = 397 * NN ^ fN(this._y), NN = 397 * NN ^ fN(this._z), NN = 397 * NN ^ fN(this._w), NN
       }
-      bUt() {
+      muN() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tt[pt] = this._x, tt[pt + 1] = this._y, tt[pt + 2] = this._z, tt[pt + 3] = this._w, this
+      toArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return NN[nN] = this._x, NN[nN + 1] = this._y, NN[nN + 2] = this._z, NN[nN + 3] = this._w, this
       }
-      Gm(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return rt.FromArrayToRef(tt, pt, this)
+      Br(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return BN.FromArrayToRef(NN, nN, this)
       }
-      equals(tt) {
-        return tt && this._x === tt._x && this._y === tt._y && this._z === tt._z && this._w === tt._w
+      equals(NN) {
+        return NN && this._x === NN._x && this._y === NN._y && this._z === NN._z && this._w === NN._w
       }
-      equalsWithEpsilon(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.d;
-        return tt && (0, Ut.WithinEpsilon)(this._x, tt._x, pt) && (0, Ut.WithinEpsilon)(this._y, tt._y, pt) && (0, Ut.WithinEpsilon)(this._z, tt._z, pt) && (0, Ut.WithinEpsilon)(this._w, tt._w, pt)
+      equalsWithEpsilon(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.e;
+        return NN && (0, KN.WithinEpsilon)(this._x, NN._x, nN) && (0, KN.WithinEpsilon)(this._y, NN._y, nN) && (0, KN.WithinEpsilon)(this._z, NN._z, nN) && (0, KN.WithinEpsilon)(this._w, NN._w, nN)
       }
-      isApprox(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.d;
-        return tt && ((0, Ut.WithinEpsilon)(this._x, tt._x, pt) && (0, Ut.WithinEpsilon)(this._y, tt._y, pt) && (0, Ut.WithinEpsilon)(this._z, tt._z, pt) && (0, Ut.WithinEpsilon)(this._w, tt._w, pt) || (0, Ut.WithinEpsilon)(this._x, -tt._x, pt) && (0, Ut.WithinEpsilon)(this._y, -tt._y, pt) && (0, Ut.WithinEpsilon)(this._z, -tt._z, pt) && (0, Ut.WithinEpsilon)(this._w, -tt._w, pt))
+      isApprox(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.e;
+        return NN && ((0, KN.WithinEpsilon)(this._x, NN._x, nN) && (0, KN.WithinEpsilon)(this._y, NN._y, nN) && (0, KN.WithinEpsilon)(this._z, NN._z, nN) && (0, KN.WithinEpsilon)(this._w, NN._w, nN) || (0, KN.WithinEpsilon)(this._x, -NN._x, nN) && (0, KN.WithinEpsilon)(this._y, -NN._y, nN) && (0, KN.WithinEpsilon)(this._z, -NN._z, nN) && (0, KN.WithinEpsilon)(this._w, -NN._w, nN))
       }
       clone() {
-        return new rt(this._x, this._y, this._z, this._w)
+        return new BN(this._x, this._y, this._z, this._w)
       }
-      Jw(tt) {
-        return this._x = tt._x, this._y = tt._y, this._z = tt._z, this._w = tt._w, this._isDirty = !0, this
+      bS(NN) {
+        return this._x = NN._x, this._y = NN._y, this._z = NN._z, this._w = NN._w, this._isDirty = !0, this
       }
-      MLt(tt, pt, ht, Lt) {
-        return this._x = tt, this._y = pt, this._z = ht, this._w = Lt, this._isDirty = !0, this
+      RtN(NN, nN, eN, tN) {
+        return this._x = NN, this._y = nN, this._z = eN, this._w = tN, this._isDirty = !0, this
       }
-      set(tt, pt, ht, Lt) {
-        return this.MLt(tt, pt, ht, Lt)
+      set(NN, nN, eN, tN) {
+        return this.RtN(NN, nN, eN, tN)
       }
-      Eht(tt) {
-        return this.MLt(tt, tt, tt, tt)
+      QeN(NN) {
+        return this.RtN(NN, NN, NN, NN)
       }
-      add(tt) {
-        return new rt(this._x + tt._x, this._y + tt._y, this._z + tt._z, this._w + tt._w)
+      add(NN) {
+        return new BN(this._x + NN._x, this._y + NN._y, this._z + NN._z, this._w + NN._w)
       }
-      addInPlace(tt) {
-        return this._x += tt._x, this._y += tt._y, this._z += tt._z, this._w += tt._w, this._isDirty = !0, this
+      addInPlace(NN) {
+        return this._x += NN._x, this._y += NN._y, this._z += NN._z, this._w += NN._w, this._isDirty = !0, this
       }
-      addToRef(tt, pt) {
-        return pt._x = this._x + tt._x, pt._y = this._y + tt._y, pt._z = this._z + tt._z, pt._w = this._w + tt._w, pt._isDirty = !0, pt
+      addToRef(NN, nN) {
+        return nN._x = this._x + NN._x, nN._y = this._y + NN._y, nN._z = this._z + NN._z, nN._w = this._w + NN._w, nN._isDirty = !0, nN
       }
-      addInPlaceFromFloats(tt, pt, ht, Lt) {
-        return this._x += tt, this._y += pt, this._z += ht, this._w += Lt, this._isDirty = !0, this
+      addInPlaceFromFloats(NN, nN, eN, tN) {
+        return this._x += NN, this._y += nN, this._z += eN, this._w += tN, this._isDirty = !0, this
       }
-      subtractToRef(tt, pt) {
-        return pt._x = this._x - tt._x, pt._y = this._y - tt._y, pt._z = this._z - tt._z, pt._w = this._w - tt._w, pt._isDirty = !0, pt
+      subtractToRef(NN, nN) {
+        return nN._x = this._x - NN._x, nN._y = this._y - NN._y, nN._z = this._z - NN._z, nN._w = this._w - NN._w, nN._isDirty = !0, nN
       }
-      subtractFromFloats(tt, pt, ht, Lt) {
-        return this.subtractFromFloatsToRef(tt, pt, ht, Lt, new rt)
+      subtractFromFloats(NN, nN, eN, tN) {
+        return this.subtractFromFloatsToRef(NN, nN, eN, tN, new BN)
       }
-      subtractFromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        return Rt._x = this._x - tt, Rt._y = this._y - pt, Rt._z = this._z - ht, Rt._w = this._w - Lt, Rt._isDirty = !0, Rt
+      subtractFromFloatsToRef(NN, nN, eN, tN, ON) {
+        return ON._x = this._x - NN, ON._y = this._y - nN, ON._z = this._z - eN, ON._w = this._w - tN, ON._isDirty = !0, ON
       }
-      subtract(tt) {
-        return new rt(this._x - tt._x, this._y - tt._y, this._z - tt._z, this._w - tt._w)
+      subtract(NN) {
+        return new BN(this._x - NN._x, this._y - NN._y, this._z - NN._z, this._w - NN._w)
       }
-      Ikt(tt) {
-        return this._x -= tt._x, this._y -= tt._y, this._z -= tt._z, this._w -= tt._w, this._isDirty = !0, this
+      IFN(NN) {
+        return this._x -= NN._x, this._y -= NN._y, this._z -= NN._z, this._w -= NN._w, this._isDirty = !0, this
       }
-      scale(tt) {
-        return new rt(this._x * tt, this._y * tt, this._z * tt, this._w * tt)
+      scale(NN) {
+        return new BN(this._x * NN, this._y * NN, this._z * NN, this._w * NN)
       }
-      scaleToRef(tt, pt) {
-        return pt._x = this._x * tt, pt._y = this._y * tt, pt._z = this._z * tt, pt._w = this._w * tt, pt._isDirty = !0, pt
+      scaleToRef(NN, nN) {
+        return nN._x = this._x * NN, nN._y = this._y * NN, nN._z = this._z * NN, nN._w = this._w * NN, nN._isDirty = !0, nN
       }
-      scaleInPlace(tt) {
-        return this._x *= tt, this._y *= tt, this._z *= tt, this._w *= tt, this._isDirty = !0, this
+      scaleInPlace(NN) {
+        return this._x *= NN, this._y *= NN, this._z *= NN, this._w *= NN, this._isDirty = !0, this
       }
-      scaleAndAddToRef(tt, pt) {
-        return pt._x += this._x * tt, pt._y += this._y * tt, pt._z += this._z * tt, pt._w += this._w * tt, pt._isDirty = !0, pt
+      scaleAndAddToRef(NN, nN) {
+        return nN._x += this._x * NN, nN._y += this._y * NN, nN._z += this._z * NN, nN._w += this._w * NN, nN._isDirty = !0, nN
       }
-      multiply(tt) {
-        const pt = new rt(0, 0, 0, 1);
-        return this.multiplyToRef(tt, pt), pt
+      multiply(NN) {
+        const nN = new BN(0, 0, 0, 1);
+        return this.multiplyToRef(NN, nN), nN
       }
-      multiplyToRef(tt, pt) {
-        const ht = this._x * tt._w + this._y * tt._z - this._z * tt._y + this._w * tt._x,
-          Lt = -this._x * tt._z + this._y * tt._w + this._z * tt._x + this._w * tt._y,
-          Rt = this._x * tt._y - this._y * tt._x + this._z * tt._w + this._w * tt._z,
-          At = -this._x * tt._x - this._y * tt._y - this._z * tt._z + this._w * tt._w;
-        return pt.MLt(ht, Lt, Rt, At), pt
+      multiplyToRef(NN, nN) {
+        const eN = this._x * NN._w + this._y * NN._z - this._z * NN._y + this._w * NN._x,
+          tN = -this._x * NN._z + this._y * NN._w + this._z * NN._x + this._w * NN._y,
+          ON = this._x * NN._y - this._y * NN._x + this._z * NN._w + this._w * NN._z,
+          VN = -this._x * NN._x - this._y * NN._y - this._z * NN._z + this._w * NN._w;
+        return nN.RtN(eN, tN, ON, VN), nN
       }
-      multiplyInPlace(tt) {
-        return this.multiplyToRef(tt, this)
+      multiplyInPlace(NN) {
+        return this.multiplyToRef(NN, this)
       }
-      multiplyByFloats(tt, pt, ht, Lt) {
-        return this._x *= tt, this._y *= pt, this._z *= ht, this._w *= Lt, this._isDirty = !0, this
+      multiplyByFloats(NN, nN, eN, tN) {
+        return this._x *= NN, this._y *= nN, this._z *= eN, this._w *= tN, this._isDirty = !0, this
       }
-      divide(tt) {
+      divide(NN) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideToRef(tt, pt) {
+      divideToRef(NN, nN) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideInPlace(tt) {
+      divideInPlace(NN) {
         throw new ReferenceError("Can not divide a quaternion")
       }
       minimizeInPlace() {
@@ -1569,48 +1569,48 @@ export const modules = {
       maximizeInPlaceFromFloats() {
         throw new ReferenceError("Can not maximize a quaternion")
       }
-      Of() {
-        return this.negateToRef(new rt)
+      TT() {
+        return this.negateToRef(new BN)
       }
       negateInPlace() {
         return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
       }
-      negateToRef(tt) {
-        return tt._x = -this._x, tt._y = -this._y, tt._z = -this._z, tt._w = -this._w, tt._isDirty = !0, tt
+      negateToRef(NN) {
+        return NN._x = -this._x, NN._y = -this._y, NN._z = -this._z, NN._w = -this._w, NN._isDirty = !0, NN
       }
-      Jkt(tt, pt, ht, Lt) {
-        return this._x === tt && this._y === pt && this._z === ht && this._w === Lt
+      RfN(NN, nN, eN, tN) {
+        return this._x === NN && this._y === nN && this._z === eN && this._w === tN
       }
-      floorToRef(tt) {
+      floorToRef(NN) {
         throw new ReferenceError("Can not floor a quaternion")
       }
       floor() {
         throw new ReferenceError("Can not floor a quaternion")
       }
-      fractToRef(tt) {
+      fractToRef(NN) {
         throw new ReferenceError("Can not fract a quaternion")
       }
       fract() {
         throw new ReferenceError("Can not fract a quaternion")
       }
-      conjugateToRef(tt) {
-        return tt.MLt(-this._x, -this._y, -this._z, this._w), tt
+      conjugateToRef(NN) {
+        return NN.RtN(-this._x, -this._y, -this._z, this._w), NN
       }
       conjugateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
       conjugate() {
-        return new rt(-this._x, -this._y, -this._z, this._w)
+        return new BN(-this._x, -this._y, -this._z, this._w)
       }
       invert() {
-        const tt = this.conjugate(),
-          pt = this.lengthSquared();
-        return 0 == pt || 1 == pt || tt.scaleInPlace(1 / pt), tt
+        const NN = this.conjugate(),
+          nN = this.lengthSquared();
+        return 0 == nN || 1 == nN || NN.scaleInPlace(1 / nN), NN
       }
       invertInPlace() {
         this.conjugateInPlace();
-        const tt = this.lengthSquared();
-        return 0 == tt || 1 == tt || this.scaleInPlace(1 / tt), this
+        const NN = this.lengthSquared();
+        return 0 == NN || 1 == NN || this.scaleInPlace(1 / NN), this
       }
       lengthSquared() {
         return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
@@ -1621,266 +1621,266 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(tt) {
-        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
+      normalizeFromLength(NN) {
+        return 0 === NN || 1 === NN ? this : this.scaleInPlace(1 / NN)
       }
       normalizeToNew() {
-        const tt = new rt(0, 0, 0, 1);
-        return this.normalizeToRef(tt), tt
+        const NN = new BN(0, 0, 0, 1);
+        return this.normalizeToRef(NN), NN
       }
-      normalizeToRef(tt) {
-        const pt = this.length();
-        return 0 === pt || 1 === pt ? tt.MLt(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / pt, tt)
+      normalizeToRef(NN) {
+        const nN = this.length();
+        return 0 === nN || 1 === nN ? NN.RtN(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / nN, NN)
       }
       toEulerAngles() {
-        const tt = Tt.Zero();
-        return this.toEulerAnglesToRef(tt), tt
+        const NN = dN.Zero();
+        return this.toEulerAnglesToRef(NN), NN
       }
-      toEulerAnglesToRef(tt) {
-        const pt = this._z,
-          ht = this._x,
-          Lt = this._y,
-          Rt = this._w,
-          At = Lt * pt - ht * Rt,
-          bt = .4999999;
-        if (At < -bt) tt._y = 2 * Math.atan2(Lt, Rt), tt._x = Math.PI / 2, tt._z = 0, tt._isDirty = !0;
-        else if (At > bt) tt._y = 2 * Math.atan2(Lt, Rt), tt._x = -Math.PI / 2, tt._z = 0, tt._isDirty = !0;
+      toEulerAnglesToRef(NN) {
+        const nN = this._z,
+          eN = this._x,
+          tN = this._y,
+          ON = this._w,
+          VN = tN * nN - eN * ON,
+          uN = .4999999;
+        if (VN < -uN) NN._y = 2 * Math.atan2(tN, ON), NN._x = Math.PI / 2, NN._z = 0, NN._isDirty = !0;
+        else if (VN > uN) NN._y = 2 * Math.atan2(tN, ON), NN._x = -Math.PI / 2, NN._z = 0, NN._isDirty = !0;
         else {
-          const bt = Rt * Rt,
-            Ut = pt * pt,
-            Gt = ht * ht,
-            et = Lt * Lt;
-          tt._z = Math.atan2(2 * (ht * Lt + pt * Rt), -Ut - Gt + et + bt), tt._x = Math.asin(-2 * At), tt._y = Math.atan2(2 * (pt * ht + Lt * Rt), Ut - Gt - et + bt), tt._isDirty = !0
+          const uN = ON * ON,
+            KN = nN * nN,
+            HN = eN * eN,
+            FN = tN * tN;
+          NN._z = Math.atan2(2 * (eN * tN + nN * ON), -KN - HN + FN + uN), NN._x = Math.asin(-2 * VN), NN._y = Math.atan2(2 * (nN * eN + tN * ON), KN - HN - FN + uN), NN._isDirty = !0
         }
-        return tt
+        return NN
       }
-      toAlphaBetaGammaToRef(tt) {
-        const pt = this._z,
-          ht = this._x,
-          Lt = this._y,
-          Rt = this._w,
-          At = Math.sqrt(ht * ht + Lt * Lt),
-          bt = Math.sqrt(pt * pt + Rt * Rt),
-          Ut = 2 * Math.atan2(At, bt),
-          Gt = 2 * Math.atan2(pt, Rt),
-          et = 2 * Math.atan2(Lt, ht),
-          kt = (Gt + et) / 2,
-          mt = (Gt - et) / 2;
-        return tt.set(mt, Ut, kt), tt
+      toAlphaBetaGammaToRef(NN) {
+        const nN = this._z,
+          eN = this._x,
+          tN = this._y,
+          ON = this._w,
+          VN = Math.sqrt(eN * eN + tN * tN),
+          uN = Math.sqrt(nN * nN + ON * ON),
+          KN = 2 * Math.atan2(VN, uN),
+          HN = 2 * Math.atan2(nN, ON),
+          FN = 2 * Math.atan2(tN, eN),
+          fN = (HN + FN) / 2,
+          rN = (HN - FN) / 2;
+        return NN.set(rN, KN, fN), NN
       }
-      toRotationMatrix(tt) {
-        return ft.FromQuaternionToRef(this, tt), tt
+      toRotationMatrix(NN) {
+        return jN.FromQuaternionToRef(this, NN), NN
       }
-      fromRotationMatrix(tt) {
-        return rt.FromRotationMatrixToRef(tt, this), this
+      fromRotationMatrix(NN) {
+        return BN.FromRotationMatrixToRef(NN, this), this
       }
-      dot(tt) {
-        return this._x * tt._x + this._y * tt._y + this._z * tt._z + this._w * tt._w
+      dot(NN) {
+        return this._x * NN._x + this._y * NN._y + this._z * NN._z + this._w * NN._w
       }
       toAxisAngle() {
-        const tt = Tt.Zero();
+        const NN = dN.Zero();
         return {
-          axis: tt,
-          angle: this.toAxisAngleToRef(tt)
+          axis: NN,
+          angle: this.toAxisAngleToRef(NN)
         }
       }
-      toAxisAngleToRef(tt) {
-        let pt;
-        const ht = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          Lt = this._w;
-        return ht > 0 ? (pt = 2 * Math.atan2(ht, Lt), tt.set(this._x / ht, this._y / ht, this._z / ht)) : (pt = 0, tt.set(1, 0, 0)), pt
+      toAxisAngleToRef(NN) {
+        let nN;
+        const eN = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          tN = this._w;
+        return eN > 0 ? (nN = 2 * Math.atan2(eN, tN), NN.set(this._x / eN, this._y / eN, this._z / eN)) : (nN = 0, NN.set(1, 0, 0)), nN
       }
-      static FromRotationMatrix(tt) {
-        const pt = new rt;
-        return rt.FromRotationMatrixToRef(tt, pt), pt
+      static FromRotationMatrix(NN) {
+        const nN = new BN;
+        return BN.FromRotationMatrixToRef(NN, nN), nN
       }
-      static FromRotationMatrixToRef(tt, pt) {
-        const ht = tt.m,
-          Lt = ht[0],
-          Rt = ht[4],
-          At = ht[8],
-          bt = ht[1],
-          Ut = ht[5],
-          Gt = ht[9],
-          et = ht[2],
-          kt = ht[6],
-          mt = ht[10],
-          Tt = Lt + Ut + mt;
-        let Ot;
-        return Tt > 0 ? (Ot = .5 / Math.sqrt(Tt + 1), pt._w = .25 / Ot, pt._x = (kt - Gt) * Ot, pt._y = (At - et) * Ot, pt._z = (bt - Rt) * Ot, pt._isDirty = !0) : Lt > Ut && Lt > mt ? (Ot = 2 * Math.sqrt(1 + Lt - Ut - mt), pt._w = (kt - Gt) / Ot, pt._x = .25 * Ot, pt._y = (Rt + bt) / Ot, pt._z = (At + et) / Ot, pt._isDirty = !0) : Ut > mt ? (Ot = 2 * Math.sqrt(1 + Ut - Lt - mt), pt._w = (At - et) / Ot, pt._x = (Rt + bt) / Ot, pt._y = .25 * Ot, pt._z = (Gt + kt) / Ot, pt._isDirty = !0) : (Ot = 2 * Math.sqrt(1 + mt - Lt - Ut), pt._w = (bt - Rt) / Ot, pt._x = (At + et) / Ot, pt._y = (Gt + kt) / Ot, pt._z = .25 * Ot, pt._isDirty = !0), pt
+      static FromRotationMatrixToRef(NN, nN) {
+        const eN = NN.m,
+          tN = eN[0],
+          ON = eN[4],
+          VN = eN[8],
+          uN = eN[1],
+          KN = eN[5],
+          HN = eN[9],
+          FN = eN[2],
+          fN = eN[6],
+          rN = eN[10],
+          dN = tN + KN + rN;
+        let LN;
+        return dN > 0 ? (LN = .5 / Math.sqrt(dN + 1), nN._w = .25 / LN, nN._x = (fN - HN) * LN, nN._y = (VN - FN) * LN, nN._z = (uN - ON) * LN, nN._isDirty = !0) : tN > KN && tN > rN ? (LN = 2 * Math.sqrt(1 + tN - KN - rN), nN._w = (fN - HN) / LN, nN._x = .25 * LN, nN._y = (ON + uN) / LN, nN._z = (VN + FN) / LN, nN._isDirty = !0) : KN > rN ? (LN = 2 * Math.sqrt(1 + KN - tN - rN), nN._w = (VN - FN) / LN, nN._x = (ON + uN) / LN, nN._y = .25 * LN, nN._z = (HN + fN) / LN, nN._isDirty = !0) : (LN = 2 * Math.sqrt(1 + rN - tN - KN), nN._w = (uN - ON) / LN, nN._x = (VN + FN) / LN, nN._y = (HN + fN) / LN, nN._z = .25 * LN, nN._isDirty = !0), nN
       }
-      static Dot(tt, pt) {
-        return tt._x * pt._x + tt._y * pt._y + tt._z * pt._z + tt._w * pt._w
+      static Dot(NN, nN) {
+        return NN._x * nN._x + NN._y * nN._y + NN._z * nN._z + NN._w * nN._w
       }
-      static AreClose(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const Lt = rt.Dot(tt, pt);
-        return 1 - Lt * Lt <= ht
+      static AreClose(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const tN = BN.Dot(NN, nN);
+        return 1 - tN * tN <= eN
       }
-      static SmoothToRef(tt, pt, ht, Lt, Rt) {
-        let At = 0 === Lt ? 1 : ht / Lt;
-        return At = (0, Ut.Clamp)(At, 0, 1), rt.SlerpToRef(tt, pt, At, Rt), Rt
+      static SmoothToRef(NN, nN, eN, tN, ON) {
+        let VN = 0 === tN ? 1 : eN / tN;
+        return VN = (0, KN.Clamp)(VN, 0, 1), BN.SlerpToRef(NN, nN, VN, ON), ON
       }
       static Zero() {
-        return new rt(0, 0, 0, 0)
+        return new BN(0, 0, 0, 0)
       }
-      static Inverse(tt) {
-        return new rt(-tt._x, -tt._y, -tt._z, tt._w)
+      static Inverse(NN) {
+        return new BN(-NN._x, -NN._y, -NN._z, NN._w)
       }
-      static InverseToRef(tt, pt) {
-        return pt.set(-tt._x, -tt._y, -tt._z, tt._w), pt
+      static InverseToRef(NN, nN) {
+        return nN.set(-NN._x, -NN._y, -NN._z, NN._w), nN
       }
       static Identity() {
-        return new rt(0, 0, 0, 1)
+        return new BN(0, 0, 0, 1)
       }
-      static IsIdentity(tt) {
-        return tt && 0 === tt._x && 0 === tt._y && 0 === tt._z && 1 === tt._w
+      static IsIdentity(NN) {
+        return NN && 0 === NN._x && 0 === NN._y && 0 === NN._z && 1 === NN._w
       }
-      static RotationAxis(tt, pt) {
-        return rt.RotationAxisToRef(tt, pt, new rt)
+      static RotationAxis(NN, nN) {
+        return BN.RotationAxisToRef(NN, nN, new BN)
       }
-      static RotationAxisToRef(tt, pt, ht) {
-        ht._w = Math.cos(pt / 2);
-        const Lt = Math.sin(pt / 2) / tt.length();
-        return ht._x = tt._x * Lt, ht._y = tt._y * Lt, ht._z = tt._z * Lt, ht._isDirty = !0, ht
+      static RotationAxisToRef(NN, nN, eN) {
+        eN._w = Math.cos(nN / 2);
+        const tN = Math.sin(nN / 2) / NN.length();
+        return eN._x = NN._x * tN, eN._y = NN._y * tN, eN._z = NN._z * tN, eN._isDirty = !0, eN
       }
-      static FromArray(tt, pt) {
-        return pt || (pt = 0), new rt(tt[pt], tt[pt + 1], tt[pt + 2], tt[pt + 3])
+      static FromArray(NN, nN) {
+        return nN || (nN = 0), new BN(NN[nN], NN[nN + 1], NN[nN + 2], NN[nN + 3])
       }
-      static FromArrayToRef(tt, pt, ht) {
-        return ht._x = tt[pt], ht._y = tt[pt + 1], ht._z = tt[pt + 2], ht._w = tt[pt + 3], ht._isDirty = !0, ht
+      static FromArrayToRef(NN, nN, eN) {
+        return eN._x = NN[nN], eN._y = NN[nN + 1], eN._z = NN[nN + 2], eN._w = NN[nN + 3], eN._isDirty = !0, eN
       }
-      static FromFloatsToRef(tt, pt, ht, Lt, Rt) {
-        return Rt.MLt(tt, pt, ht, Lt), Rt
+      static FromFloatsToRef(NN, nN, eN, tN, ON) {
+        return ON.RtN(NN, nN, eN, tN), ON
       }
-      static FromEulerAngles(tt, pt, ht) {
-        const Lt = new rt;
-        return rt.RotationYawPitchRollToRef(pt, tt, ht, Lt), Lt
+      static FromEulerAngles(NN, nN, eN) {
+        const tN = new BN;
+        return BN.RotationYawPitchRollToRef(nN, NN, eN, tN), tN
       }
-      static FromEulerAnglesToRef(tt, pt, ht, Lt) {
-        return rt.RotationYawPitchRollToRef(pt, tt, ht, Lt), Lt
+      static FromEulerAnglesToRef(NN, nN, eN, tN) {
+        return BN.RotationYawPitchRollToRef(nN, NN, eN, tN), tN
       }
-      static FromEulerVector(tt) {
-        const pt = new rt;
-        return rt.RotationYawPitchRollToRef(tt._y, tt._x, tt._z, pt), pt
+      static FromEulerVector(NN) {
+        const nN = new BN;
+        return BN.RotationYawPitchRollToRef(NN._y, NN._x, NN._z, nN), nN
       }
-      static FromEulerVectorToRef(tt, pt) {
-        return rt.RotationYawPitchRollToRef(tt._y, tt._x, tt._z, pt), pt
+      static FromEulerVectorToRef(NN, nN) {
+        return BN.RotationYawPitchRollToRef(NN._y, NN._x, NN._z, nN), nN
       }
-      static FromUnitVectorsToRef(tt, pt, ht) {
-        let Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Lt.d;
-        const At = Tt.Dot(tt, pt) + 1;
-        return At < Rt ? Math.abs(tt.x) > Math.abs(tt.z) ? ht.set(-tt.y, tt.x, 0, 0) : ht.set(0, -tt.z, tt.y, 0) : (Tt.CrossToRef(tt, pt, it.ar[0]), ht.set(it.ar[0].x, it.ar[0].y, it.ar[0].z, At)), ht.normalize()
+      static FromUnitVectorsToRef(NN, nN, eN) {
+        let ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tN.e;
+        const VN = dN.Dot(NN, nN) + 1;
+        return VN < ON ? Math.abs(NN.x) > Math.abs(NN.z) ? eN.set(-NN.y, NN.x, 0, 0) : eN.set(0, -NN.z, NN.y, 0) : (dN.CrossToRef(NN, nN, hN.AB[0]), eN.set(hN.AB[0].x, hN.AB[0].y, hN.AB[0].z, VN)), eN.normalize()
       }
-      static RotationYawPitchRoll(tt, pt, ht) {
-        const Lt = new rt;
-        return rt.RotationYawPitchRollToRef(tt, pt, ht, Lt), Lt
+      static RotationYawPitchRoll(NN, nN, eN) {
+        const tN = new BN;
+        return BN.RotationYawPitchRollToRef(NN, nN, eN, tN), tN
       }
-      static RotationYawPitchRollToRef(tt, pt, ht, Lt) {
-        const Rt = .5 * ht,
-          At = .5 * pt,
-          bt = .5 * tt,
-          Ut = Math.sin(Rt),
-          Gt = Math.cos(Rt),
-          et = Math.sin(At),
-          kt = Math.cos(At),
-          mt = Math.sin(bt),
-          Tt = Math.cos(bt);
-        return Lt._x = Tt * et * Gt + mt * kt * Ut, Lt._y = mt * kt * Gt - Tt * et * Ut, Lt._z = Tt * kt * Ut - mt * et * Gt, Lt._w = Tt * kt * Gt + mt * et * Ut, Lt._isDirty = !0, Lt
+      static RotationYawPitchRollToRef(NN, nN, eN, tN) {
+        const ON = .5 * eN,
+          VN = .5 * nN,
+          uN = .5 * NN,
+          KN = Math.sin(ON),
+          HN = Math.cos(ON),
+          FN = Math.sin(VN),
+          fN = Math.cos(VN),
+          rN = Math.sin(uN),
+          dN = Math.cos(uN);
+        return tN._x = dN * FN * HN + rN * fN * KN, tN._y = rN * fN * HN - dN * FN * KN, tN._z = dN * fN * KN - rN * FN * HN, tN._w = dN * fN * HN + rN * FN * KN, tN._isDirty = !0, tN
       }
-      static RotationAlphaBetaGamma(tt, pt, ht) {
-        const Lt = new rt;
-        return rt.RotationAlphaBetaGammaToRef(tt, pt, ht, Lt), Lt
+      static RotationAlphaBetaGamma(NN, nN, eN) {
+        const tN = new BN;
+        return BN.RotationAlphaBetaGammaToRef(NN, nN, eN, tN), tN
       }
-      static RotationAlphaBetaGammaToRef(tt, pt, ht, Lt) {
-        const Rt = .5 * (ht + tt),
-          At = .5 * (ht - tt),
-          bt = .5 * pt;
-        return Lt._x = Math.cos(At) * Math.sin(bt), Lt._y = Math.sin(At) * Math.sin(bt), Lt._z = Math.sin(Rt) * Math.cos(bt), Lt._w = Math.cos(Rt) * Math.cos(bt), Lt._isDirty = !0, Lt
+      static RotationAlphaBetaGammaToRef(NN, nN, eN, tN) {
+        const ON = .5 * (eN + NN),
+          VN = .5 * (eN - NN),
+          uN = .5 * nN;
+        return tN._x = Math.cos(VN) * Math.sin(uN), tN._y = Math.sin(VN) * Math.sin(uN), tN._z = Math.sin(ON) * Math.cos(uN), tN._w = Math.cos(ON) * Math.cos(uN), tN._isDirty = !0, tN
       }
-      static RotationQuaternionFromAxis(tt, pt, ht) {
-        const Lt = new rt(0, 0, 0, 0);
-        return rt.RotationQuaternionFromAxisToRef(tt, pt, ht, Lt), Lt
+      static RotationQuaternionFromAxis(NN, nN, eN) {
+        const tN = new BN(0, 0, 0, 0);
+        return BN.RotationQuaternionFromAxisToRef(NN, nN, eN, tN), tN
       }
-      static RotationQuaternionFromAxisToRef(tt, pt, ht, Lt) {
-        const Rt = Kt.Matrix[0];
-        return tt = tt.normalizeToRef(Kt.ar[0]), pt = pt.normalizeToRef(Kt.ar[1]), ht = ht.normalizeToRef(Kt.ar[2]), ft.FromXYZAxesToRef(tt, pt, ht, Rt), rt.FromRotationMatrixToRef(Rt, Lt), Lt
+      static RotationQuaternionFromAxisToRef(NN, nN, eN, tN) {
+        const ON = TN.Matrix[0];
+        return NN = NN.normalizeToRef(TN.AB[0]), nN = nN.normalizeToRef(TN.AB[1]), eN = eN.normalizeToRef(TN.AB[2]), jN.FromXYZAxesToRef(NN, nN, eN, ON), BN.FromRotationMatrixToRef(ON, tN), tN
       }
-      static FromLookDirectionLH(tt, pt) {
-        const ht = new rt;
-        return rt.FromLookDirectionLHToRef(tt, pt, ht), ht
+      static FromLookDirectionLH(NN, nN) {
+        const eN = new BN;
+        return BN.FromLookDirectionLHToRef(NN, nN, eN), eN
       }
-      static FromLookDirectionLHToRef(tt, pt, ht) {
-        const Lt = Kt.Matrix[0];
-        return ft.LookDirectionLHToRef(tt, pt, Lt), rt.FromRotationMatrixToRef(Lt, ht), ht
+      static FromLookDirectionLHToRef(NN, nN, eN) {
+        const tN = TN.Matrix[0];
+        return jN.LookDirectionLHToRef(NN, nN, tN), BN.FromRotationMatrixToRef(tN, eN), eN
       }
-      static FromLookDirectionRH(tt, pt) {
-        const ht = new rt;
-        return rt.FromLookDirectionRHToRef(tt, pt, ht), ht
+      static FromLookDirectionRH(NN, nN) {
+        const eN = new BN;
+        return BN.FromLookDirectionRHToRef(NN, nN, eN), eN
       }
-      static FromLookDirectionRHToRef(tt, pt, ht) {
-        const Lt = Kt.Matrix[0];
-        return ft.LookDirectionRHToRef(tt, pt, Lt), rt.FromRotationMatrixToRef(Lt, ht)
+      static FromLookDirectionRHToRef(NN, nN, eN) {
+        const tN = TN.Matrix[0];
+        return jN.LookDirectionRHToRef(NN, nN, tN), BN.FromRotationMatrixToRef(tN, eN)
       }
-      static Slerp(tt, pt, ht) {
-        const Lt = rt.Identity();
-        return rt.SlerpToRef(tt, pt, ht, Lt), Lt
+      static Slerp(NN, nN, eN) {
+        const tN = BN.Identity();
+        return BN.SlerpToRef(NN, nN, eN, tN), tN
       }
-      static SlerpToRef(tt, pt, ht, Lt) {
-        let Rt, At, bt = tt._x * pt._x + tt._y * pt._y + tt._z * pt._z + tt._w * pt._w,
-          Ut = !1;
-        if (bt < 0 && (Ut = !0, bt = -bt), bt > .999999) At = 1 - ht, Rt = Ut ? -ht : ht;
+      static SlerpToRef(NN, nN, eN, tN) {
+        let ON, VN, uN = NN._x * nN._x + NN._y * nN._y + NN._z * nN._z + NN._w * nN._w,
+          KN = !1;
+        if (uN < 0 && (KN = !0, uN = -uN), uN > .999999) VN = 1 - eN, ON = KN ? -eN : eN;
         else {
-          const tt = Math.acos(bt),
-            pt = 1 / Math.sin(tt);
-          At = Math.sin((1 - ht) * tt) * pt, Rt = Ut ? -Math.sin(ht * tt) * pt : Math.sin(ht * tt) * pt
+          const NN = Math.acos(uN),
+            nN = 1 / Math.sin(NN);
+          VN = Math.sin((1 - eN) * NN) * nN, ON = KN ? -Math.sin(eN * NN) * nN : Math.sin(eN * NN) * nN
         }
-        return Lt._x = At * tt._x + Rt * pt._x, Lt._y = At * tt._y + Rt * pt._y, Lt._z = At * tt._z + Rt * pt._z, Lt._w = At * tt._w + Rt * pt._w, Lt._isDirty = !0, Lt
+        return tN._x = VN * NN._x + ON * nN._x, tN._y = VN * NN._y + ON * nN._y, tN._z = VN * NN._z + ON * nN._z, tN._w = VN * NN._w + ON * nN._w, tN._isDirty = !0, tN
       }
-      static Hermite(tt, pt, ht, Lt, Rt) {
-        const At = Rt * Rt,
-          bt = Rt * At,
-          Ut = 2 * bt - 3 * At + 1,
-          Gt = -2 * bt + 3 * At,
-          et = bt - 2 * At + Rt,
-          kt = bt - At,
-          mt = tt._x * Ut + ht._x * Gt + pt._x * et + Lt._x * kt,
-          Tt = tt._y * Ut + ht._y * Gt + pt._y * et + Lt._y * kt,
-          Ot = tt._z * Ut + ht._z * Gt + pt._z * et + Lt._z * kt,
-          ft = tt._w * Ut + ht._w * Gt + pt._w * et + Lt._w * kt;
-        return new rt(mt, Tt, Ot, ft)
+      static Hermite(NN, nN, eN, tN, ON) {
+        const VN = ON * ON,
+          uN = ON * VN,
+          KN = 2 * uN - 3 * VN + 1,
+          HN = -2 * uN + 3 * VN,
+          FN = uN - 2 * VN + ON,
+          fN = uN - VN,
+          rN = NN._x * KN + eN._x * HN + nN._x * FN + tN._x * fN,
+          dN = NN._y * KN + eN._y * HN + nN._y * FN + tN._y * fN,
+          LN = NN._z * KN + eN._z * HN + nN._z * FN + tN._z * fN,
+          jN = NN._w * KN + eN._w * HN + nN._w * FN + tN._w * fN;
+        return new BN(rN, dN, LN, jN)
       }
-      static Hermite1stDerivative(tt, pt, ht, Lt, Rt) {
-        const At = new rt;
-        return this.Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At), At
+      static Hermite1stDerivative(NN, nN, eN, tN, ON) {
+        const VN = new BN;
+        return this.Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN), VN
       }
-      static Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At) {
-        const bt = Rt * Rt;
-        return At._x = 6 * (bt - Rt) * tt._x + (3 * bt - 4 * Rt + 1) * pt._x + 6 * (-bt + Rt) * ht._x + (3 * bt - 2 * Rt) * Lt._x, At._y = 6 * (bt - Rt) * tt._y + (3 * bt - 4 * Rt + 1) * pt._y + 6 * (-bt + Rt) * ht._y + (3 * bt - 2 * Rt) * Lt._y, At._z = 6 * (bt - Rt) * tt._z + (3 * bt - 4 * Rt + 1) * pt._z + 6 * (-bt + Rt) * ht._z + (3 * bt - 2 * Rt) * Lt._z, At._w = 6 * (bt - Rt) * tt._w + (3 * bt - 4 * Rt + 1) * pt._w + 6 * (-bt + Rt) * ht._w + (3 * bt - 2 * Rt) * Lt._w, At._isDirty = !0, At
+      static Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN) {
+        const uN = ON * ON;
+        return VN._x = 6 * (uN - ON) * NN._x + (3 * uN - 4 * ON + 1) * nN._x + 6 * (-uN + ON) * eN._x + (3 * uN - 2 * ON) * tN._x, VN._y = 6 * (uN - ON) * NN._y + (3 * uN - 4 * ON + 1) * nN._y + 6 * (-uN + ON) * eN._y + (3 * uN - 2 * ON) * tN._y, VN._z = 6 * (uN - ON) * NN._z + (3 * uN - 4 * ON + 1) * nN._z + 6 * (-uN + ON) * eN._z + (3 * uN - 2 * ON) * tN._z, VN._w = 6 * (uN - ON) * NN._w + (3 * uN - 4 * ON + 1) * nN._w + 6 * (-uN + ON) * eN._w + (3 * uN - 2 * ON) * tN._w, VN._isDirty = !0, VN
       }
-      static Normalize(tt) {
-        const pt = rt.Zero();
-        return rt.NormalizeToRef(tt, pt), pt
+      static Normalize(NN) {
+        const nN = BN.Zero();
+        return BN.NormalizeToRef(NN, nN), nN
       }
-      static NormalizeToRef(tt, pt) {
-        return tt.normalizeToRef(pt), pt
+      static NormalizeToRef(NN, nN) {
+        return NN.normalizeToRef(nN), nN
       }
-      static Clamp(tt, pt, ht) {
-        const Lt = new rt;
-        return rt.ClampToRef(tt, pt, ht, Lt), Lt
+      static Clamp(NN, nN, eN) {
+        const tN = new BN;
+        return BN.ClampToRef(NN, nN, eN, tN), tN
       }
-      static ClampToRef(tt, pt, ht, Lt) {
-        return Lt.MLt((0, Ut.Clamp)(tt.x, pt.x, ht.x), (0, Ut.Clamp)(tt.y, pt.y, ht.y), (0, Ut.Clamp)(tt.z, pt.z, ht.z), (0, Ut.Clamp)(tt.w, pt.w, ht.w))
+      static ClampToRef(NN, nN, eN, tN) {
+        return tN.RtN((0, KN.Clamp)(NN.x, nN.x, eN.x), (0, KN.Clamp)(NN.y, nN.y, eN.y), (0, KN.Clamp)(NN.z, nN.z, eN.z), (0, KN.Clamp)(NN.w, nN.w, eN.w))
       }
       static Random() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new rt((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new BN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
       static RandomToRef() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).MLt((0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt), (0, Ut.RandomRange)(tt, pt))
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).RtN((0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN), (0, KN.RandomRange)(NN, nN))
       }
       static Minimize() {
         throw new ReferenceError("Quaternion.Minimize does not make sense")
@@ -1888,48 +1888,48 @@ export const modules = {
       static Maximize() {
         throw new ReferenceError("Quaternion.Maximize does not make sense")
       }
-      static Distance(tt, pt) {
-        return Math.sqrt(rt.DistanceSquared(tt, pt))
+      static Distance(NN, nN) {
+        return Math.sqrt(BN.DistanceSquared(NN, nN))
       }
-      static DistanceSquared(tt, pt) {
-        const ht = tt.x - pt.x,
-          Lt = tt.y - pt.y,
-          Rt = tt.z - pt.z,
-          At = tt.w - pt.w;
-        return ht * ht + Lt * Lt + Rt * Rt + At * At
+      static DistanceSquared(NN, nN) {
+        const eN = NN.x - nN.x,
+          tN = NN.y - nN.y,
+          ON = NN.z - nN.z,
+          VN = NN.w - nN.w;
+        return eN * eN + tN * tN + ON * ON + VN * VN
       }
-      static Center(tt, pt) {
-        return rt.CenterToRef(tt, pt, rt.Zero())
+      static Center(NN, nN) {
+        return BN.CenterToRef(NN, nN, BN.Zero())
       }
-      static CenterToRef(tt, pt, ht) {
-        return ht.MLt((tt.x + pt.x) / 2, (tt.y + pt.y) / 2, (tt.z + pt.z) / 2, (tt.w + pt.w) / 2)
+      static CenterToRef(NN, nN, eN) {
+        return eN.RtN((NN.x + nN.x) / 2, (NN.y + nN.y) / 2, (NN.z + nN.z) / 2, (NN.w + nN.w) / 2)
       }
     }
-    rt._V8PerformanceHack = new rt(.5, .5, .5, .5);
-    class ft {
+    BN._V8PerformanceHack = new BN(.5, .5, .5, .5);
+    class jN {
       static get Use64Bits() {
-        return At.d.MatrixUse64Bits
+        return VN.e.MatrixUse64Bits
       }
       get m() {
         return this._m
       }
       markAsUpdated() {
-        this.updateFlag = Gt.m._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
+        this.updateFlag = HN.k._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      _updateIdentityStatus(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Lt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = tt, this._isIdentity3x2 = tt || ht, this._isIdentityDirty = !this._isIdentity && pt, this._isIdentity3x2Dirty = !this._isIdentity3x2 && Lt
+      _updateIdentityStatus(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tN = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = NN, this._isIdentity3x2 = NN || eN, this._isIdentityDirty = !this._isIdentity && nN, this._isIdentity3x2Dirty = !this._isIdentity3x2 && tN
       }
       constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, At.d.MatrixTrackPrecisionChange && At.d.MatrixTrackedMatrices.push(this), this._m = new At.d.MatrixCurrentType(16), this.markAsUpdated()
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, VN.e.MatrixTrackPrecisionChange && VN.e.MatrixTrackedMatrices.push(this), this._m = new VN.e.MatrixCurrentType(16), this.markAsUpdated()
       }
       isIdentity() {
         if (this._isIdentityDirty) {
           this._isIdentityDirty = !1;
-          const tt = this._m;
-          this._isIdentity = 1 === tt[0] && 0 === tt[1] && 0 === tt[2] && 0 === tt[3] && 0 === tt[4] && 1 === tt[5] && 0 === tt[6] && 0 === tt[7] && 0 === tt[8] && 0 === tt[9] && 1 === tt[10] && 0 === tt[11] && 0 === tt[12] && 0 === tt[13] && 0 === tt[14] && 1 === tt[15]
+          const NN = this._m;
+          this._isIdentity = 1 === NN[0] && 0 === NN[1] && 0 === NN[2] && 0 === NN[3] && 0 === NN[4] && 1 === NN[5] && 0 === NN[6] && 0 === NN[7] && 0 === NN[8] && 0 === NN[9] && 1 === NN[10] && 0 === NN[11] && 0 === NN[12] && 0 === NN[13] && 0 === NN[14] && 1 === NN[15]
         }
         return this._isIdentity
       }
@@ -1938,966 +1938,966 @@ export const modules = {
       }
       determinant() {
         if (!0 === this._isIdentity) return 1;
-        const tt = this._m,
-          pt = tt[0],
-          ht = tt[1],
-          Lt = tt[2],
-          Rt = tt[3],
-          At = tt[4],
-          bt = tt[5],
-          Ut = tt[6],
-          Gt = tt[7],
-          et = tt[8],
-          kt = tt[9],
-          mt = tt[10],
-          Tt = tt[11],
-          Ot = tt[12],
-          rt = tt[13],
-          ft = tt[14],
-          Kt = tt[15],
-          it = mt * Kt - ft * Tt,
-          qt = kt * Kt - rt * Tt,
-          ot = kt * ft - rt * mt,
-          It = et * Kt - Ot * Tt,
-          Qt = et * ft - mt * Ot,
-          Yt = et * rt - Ot * kt;
-        return pt * +(bt * it - Ut * qt + Gt * ot) + ht * -(At * it - Ut * It + Gt * Qt) + Lt * +(At * qt - bt * It + Gt * Yt) + Rt * -(At * ot - bt * Qt + Ut * Yt)
+        const NN = this._m,
+          nN = NN[0],
+          eN = NN[1],
+          tN = NN[2],
+          ON = NN[3],
+          VN = NN[4],
+          uN = NN[5],
+          KN = NN[6],
+          HN = NN[7],
+          FN = NN[8],
+          fN = NN[9],
+          rN = NN[10],
+          dN = NN[11],
+          LN = NN[12],
+          BN = NN[13],
+          jN = NN[14],
+          TN = NN[15],
+          hN = rN * TN - jN * dN,
+          RN = fN * TN - BN * dN,
+          XN = fN * jN - BN * rN,
+          YN = FN * TN - LN * dN,
+          gN = FN * jN - rN * LN,
+          JN = FN * BN - LN * fN;
+        return nN * +(uN * hN - KN * RN + HN * XN) + eN * -(VN * hN - KN * YN + HN * gN) + tN * +(VN * RN - uN * YN + HN * JN) + ON * -(VN * XN - uN * gN + KN * JN)
       }
       toString() {
         return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
       }
       toArray() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!tt) return this._m;
-        const ht = this._m;
-        for (let Lt = 0; Lt < 16; Lt++) tt[pt + Lt] = ht[Lt];
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!NN) return this._m;
+        const eN = this._m;
+        for (let tN = 0; tN < 16; tN++) NN[nN + tN] = eN[tN];
         return this
       }
-      bUt() {
+      muN() {
         return this._m
       }
-      Gm(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return ft.FromArrayToRef(tt, pt, this)
+      Br(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return jN.FromArrayToRef(NN, nN, this)
       }
-      MLt() {
-        for (var tt = arguments.length, pt = new Array(tt), ht = 0; ht < tt; ht++) pt[ht] = arguments[ht];
-        return ft.FromArrayToRef(pt, 0, this)
+      RtN() {
+        for (var NN = arguments.length, nN = new Array(NN), eN = 0; eN < NN; eN++) nN[eN] = arguments[eN];
+        return jN.FromArrayToRef(nN, 0, this)
       }
       set() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++) tt[pt] = pt < 0 || arguments.length <= pt ? void 0 : arguments[pt];
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++) NN[nN] = nN < 0 || arguments.length <= nN ? void 0 : arguments[nN];
         return this.markAsUpdated(), this
       }
-      Eht(tt) {
-        const pt = this._m;
-        for (let ht = 0; ht < 16; ht++) pt[ht] = tt;
+      QeN(NN) {
+        const nN = this._m;
+        for (let eN = 0; eN < 16; eN++) nN[eN] = NN;
         return this.markAsUpdated(), this
       }
       invert() {
         return this.invertToRef(this), this
       }
       reset() {
-        return ft.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+        return jN.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
       }
-      add(tt) {
-        const pt = new ft;
-        return this.addToRef(tt, pt), pt
+      add(NN) {
+        const nN = new jN;
+        return this.addToRef(NN, nN), nN
       }
-      addToRef(tt, pt) {
-        const ht = this._m,
-          Lt = pt._m,
-          Rt = tt.m;
-        for (let At = 0; At < 16; At++) Lt[At] = ht[At] + Rt[At];
-        return pt.markAsUpdated(), pt
+      addToRef(NN, nN) {
+        const eN = this._m,
+          tN = nN._m,
+          ON = NN.m;
+        for (let VN = 0; VN < 16; VN++) tN[VN] = eN[VN] + ON[VN];
+        return nN.markAsUpdated(), nN
       }
-      addToSelf(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        return pt[0] += ht[0], pt[1] += ht[1], pt[2] += ht[2], pt[3] += ht[3], pt[4] += ht[4], pt[5] += ht[5], pt[6] += ht[6], pt[7] += ht[7], pt[8] += ht[8], pt[9] += ht[9], pt[10] += ht[10], pt[11] += ht[11], pt[12] += ht[12], pt[13] += ht[13], pt[14] += ht[14], pt[15] += ht[15], this.markAsUpdated(), this
+      addToSelf(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        return nN[0] += eN[0], nN[1] += eN[1], nN[2] += eN[2], nN[3] += eN[3], nN[4] += eN[4], nN[5] += eN[5], nN[6] += eN[6], nN[7] += eN[7], nN[8] += eN[8], nN[9] += eN[9], nN[10] += eN[10], nN[11] += eN[11], nN[12] += eN[12], nN[13] += eN[13], nN[14] += eN[14], nN[15] += eN[15], this.markAsUpdated(), this
       }
-      addInPlace(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] += ht[Lt];
+      addInPlace(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] += eN[tN];
         return this.markAsUpdated(), this
       }
       addInPlaceFromFloats() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++) tt[pt] += pt < 0 || arguments.length <= pt ? void 0 : arguments[pt];
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++) NN[nN] += nN < 0 || arguments.length <= nN ? void 0 : arguments[nN];
         return this.markAsUpdated(), this
       }
-      subtract(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] -= ht[Lt];
+      subtract(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] -= eN[tN];
         return this.markAsUpdated(), this
       }
-      subtractToRef(tt, pt) {
-        const ht = this._m,
-          Lt = tt.m,
-          Rt = pt._m;
-        for (let At = 0; At < 16; At++) Rt[At] = ht[At] - Lt[At];
-        return pt.markAsUpdated(), pt
+      subtractToRef(NN, nN) {
+        const eN = this._m,
+          tN = NN.m,
+          ON = nN._m;
+        for (let VN = 0; VN < 16; VN++) ON[VN] = eN[VN] - tN[VN];
+        return nN.markAsUpdated(), nN
       }
-      Ikt(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] -= ht[Lt];
+      IFN(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] -= eN[tN];
         return this.markAsUpdated(), this
       }
       subtractFromFloats() {
-        for (var tt = arguments.length, pt = new Array(tt), ht = 0; ht < tt; ht++) pt[ht] = arguments[ht];
-        return this.subtractFromFloatsToRef(...pt, new ft)
+        for (var NN = arguments.length, nN = new Array(NN), eN = 0; eN < NN; eN++) nN[eN] = arguments[eN];
+        return this.subtractFromFloatsToRef(...nN, new jN)
       }
       subtractFromFloatsToRef() {
-        for (var tt = arguments.length, pt = new Array(tt), ht = 0; ht < tt; ht++) pt[ht] = arguments[ht];
-        const Lt = pt.pop(),
-          Rt = this._m,
-          At = Lt._m,
-          bt = pt;
-        for (let Ut = 0; Ut < 16; Ut++) At[Ut] = Rt[Ut] - bt[Ut];
-        return Lt.markAsUpdated(), Lt
+        for (var NN = arguments.length, nN = new Array(NN), eN = 0; eN < NN; eN++) nN[eN] = arguments[eN];
+        const tN = nN.pop(),
+          ON = this._m,
+          VN = tN._m,
+          uN = nN;
+        for (let KN = 0; KN < 16; KN++) VN[KN] = ON[KN] - uN[KN];
+        return tN.markAsUpdated(), tN
       }
-      invertToRef(tt) {
-        return !0 === this._isIdentity ? (ft.IdentityToRef(tt), tt) : ((0, Gt.f)(this, tt.bUt()) ? tt.markAsUpdated() : tt.Jw(this), tt)
+      invertToRef(NN) {
+        return !0 === this._isIdentity ? (jN.IdentityToRef(NN), NN) : ((0, HN.f)(this, NN.muN()) ? NN.markAsUpdated() : NN.bS(this), NN)
       }
-      addAtIndex(tt, pt) {
-        return this._m[tt] += pt, this.markAsUpdated(), this
+      addAtIndex(NN, nN) {
+        return this._m[NN] += nN, this.markAsUpdated(), this
       }
-      multiplyAtIndex(tt, pt) {
-        return this._m[tt] *= pt, this.markAsUpdated(), this
+      multiplyAtIndex(NN, nN) {
+        return this._m[NN] *= nN, this.markAsUpdated(), this
       }
-      setTranslationFromFloats(tt, pt, ht) {
-        return this._m[12] = tt, this._m[13] = pt, this._m[14] = ht, this.markAsUpdated(), this
+      setTranslationFromFloats(NN, nN, eN) {
+        return this._m[12] = NN, this._m[13] = nN, this._m[14] = eN, this.markAsUpdated(), this
       }
-      addTranslationFromFloats(tt, pt, ht) {
-        return this._m[12] += tt, this._m[13] += pt, this._m[14] += ht, this.markAsUpdated(), this
+      addTranslationFromFloats(NN, nN, eN) {
+        return this._m[12] += NN, this._m[13] += nN, this._m[14] += eN, this.markAsUpdated(), this
       }
-      setTranslation(tt) {
-        return this.setTranslationFromFloats(tt._x, tt._y, tt._z)
+      setTranslation(NN) {
+        return this.setTranslationFromFloats(NN._x, NN._y, NN._z)
       }
       getTranslation() {
-        return new Tt(this._m[12], this._m[13], this._m[14])
+        return new dN(this._m[12], this._m[13], this._m[14])
       }
-      getTranslationToRef(tt) {
-        return tt.x = this._m[12], tt.y = this._m[13], tt.z = this._m[14], tt
+      getTranslationToRef(NN) {
+        return NN.x = this._m[12], NN.y = this._m[13], NN.z = this._m[14], NN
       }
       removeRotationAndScaling() {
-        const tt = this.m;
-        return ft.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, tt[12], tt[13], tt[14], tt[15], this), this._updateIdentityStatus(0 === tt[12] && 0 === tt[13] && 0 === tt[14] && 1 === tt[15]), this
+        const NN = this.m;
+        return jN.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, NN[12], NN[13], NN[14], NN[15], this), this._updateIdentityStatus(0 === NN[12] && 0 === NN[13] && 0 === NN[14] && 1 === NN[15]), this
       }
-      Jw(tt) {
-        tt.copyToArray(this._m);
-        const pt = tt;
-        return this.updateFlag = pt.updateFlag, this._updateIdentityStatus(pt._isIdentity, pt._isIdentityDirty, pt._isIdentity3x2, pt._isIdentity3x2Dirty), this
+      bS(NN) {
+        NN.copyToArray(this._m);
+        const nN = NN;
+        return this.updateFlag = nN.updateFlag, this._updateIdentityStatus(nN._isIdentity, nN._isIdentityDirty, nN._isIdentity3x2, nN._isIdentity3x2Dirty), this
       }
-      copyToArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, Gt.d)(this, tt, pt), this
+      copyToArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, HN.e)(this, NN, nN), this
       }
-      multiply(tt) {
-        const pt = new ft;
-        return this.multiplyToRef(tt, pt), pt
+      multiply(NN) {
+        const nN = new jN;
+        return this.multiplyToRef(NN, nN), nN
       }
-      multiplyInPlace(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] *= ht[Lt];
+      multiplyInPlace(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] *= eN[tN];
         return this.markAsUpdated(), this
       }
       multiplyByFloats() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++) tt[pt] *= pt < 0 || arguments.length <= pt ? void 0 : arguments[pt];
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++) NN[nN] *= nN < 0 || arguments.length <= nN ? void 0 : arguments[nN];
         return this.markAsUpdated(), this
       }
       multiplyByFloatsToRef() {
-        for (var tt = arguments.length, pt = new Array(tt), ht = 0; ht < tt; ht++) pt[ht] = arguments[ht];
-        const Lt = pt.pop(),
-          Rt = this._m,
-          At = Lt._m,
-          bt = pt;
-        for (let Ut = 0; Ut < 16; Ut++) At[Ut] = Rt[Ut] * bt[Ut];
-        return Lt.markAsUpdated(), Lt
+        for (var NN = arguments.length, nN = new Array(NN), eN = 0; eN < NN; eN++) nN[eN] = arguments[eN];
+        const tN = nN.pop(),
+          ON = this._m,
+          VN = tN._m,
+          uN = nN;
+        for (let KN = 0; KN < 16; KN++) VN[KN] = ON[KN] * uN[KN];
+        return tN.markAsUpdated(), tN
       }
-      multiplyToRef(tt, pt) {
-        return this._isIdentity ? (pt.Jw(tt), pt) : tt._isIdentity ? (pt.Jw(this), pt) : (this.multiplyToArray(tt, pt._m, 0), pt.markAsUpdated(), pt)
+      multiplyToRef(NN, nN) {
+        return this._isIdentity ? (nN.bS(NN), nN) : NN._isIdentity ? (nN.bS(this), nN) : (this.multiplyToArray(NN, nN._m, 0), nN.markAsUpdated(), nN)
       }
-      multiplyToArray(tt, pt, ht) {
-        return (0, Gt.q)(this, tt, pt, ht), this
+      multiplyToArray(NN, nN, eN) {
+        return (0, HN.o)(this, NN, nN, eN), this
       }
-      divide(tt) {
-        return this.divideToRef(tt, new ft)
+      divide(NN) {
+        return this.divideToRef(NN, new jN)
       }
-      divideToRef(tt, pt) {
-        const ht = this._m,
-          Lt = tt.m,
-          Rt = pt._m;
-        for (let At = 0; At < 16; At++) Rt[At] = ht[At] / Lt[At];
-        return pt.markAsUpdated(), pt
+      divideToRef(NN, nN) {
+        const eN = this._m,
+          tN = NN.m,
+          ON = nN._m;
+        for (let VN = 0; VN < 16; VN++) ON[VN] = eN[VN] / tN[VN];
+        return nN.markAsUpdated(), nN
       }
-      divideInPlace(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] /= ht[Lt];
+      divideInPlace(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] /= eN[tN];
         return this.markAsUpdated(), this
       }
-      minimizeInPlace(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] = Math.min(pt[Lt], ht[Lt]);
+      minimizeInPlace(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] = Math.min(nN[tN], eN[tN]);
         return this.markAsUpdated(), this
       }
       minimizeInPlaceFromFloats() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++) tt[pt] = Math.min(tt[pt], pt < 0 || arguments.length <= pt ? void 0 : arguments[pt]);
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++) NN[nN] = Math.min(NN[nN], nN < 0 || arguments.length <= nN ? void 0 : arguments[nN]);
         return this.markAsUpdated(), this
       }
-      maximizeInPlace(tt) {
-        const pt = this._m,
-          ht = tt.m;
-        for (let Lt = 0; Lt < 16; Lt++) pt[Lt] = Math.max(pt[Lt], ht[Lt]);
+      maximizeInPlace(NN) {
+        const nN = this._m,
+          eN = NN.m;
+        for (let tN = 0; tN < 16; tN++) nN[tN] = Math.max(nN[tN], eN[tN]);
         return this.markAsUpdated(), this
       }
       maximizeInPlaceFromFloats() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++) tt[pt] = Math.max(tt[pt], pt < 0 || arguments.length <= pt ? void 0 : arguments[pt]);
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++) NN[nN] = Math.max(NN[nN], nN < 0 || arguments.length <= nN ? void 0 : arguments[nN]);
         return this.markAsUpdated(), this
       }
-      Of() {
-        return this.negateToRef(new ft)
+      TT() {
+        return this.negateToRef(new jN)
       }
       negateInPlace() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++) tt[pt] = -tt[pt];
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++) NN[nN] = -NN[nN];
         return this.markAsUpdated(), this
       }
-      negateToRef(tt) {
-        const pt = this._m,
-          ht = tt._m;
-        for (let Lt = 0; Lt < 16; Lt++) ht[Lt] = -pt[Lt];
-        return tt.markAsUpdated(), tt
+      negateToRef(NN) {
+        const nN = this._m,
+          eN = NN._m;
+        for (let tN = 0; tN < 16; tN++) eN[tN] = -nN[tN];
+        return NN.markAsUpdated(), NN
       }
-      equals(tt) {
-        const pt = tt;
-        if (!pt) return !1;
-        if ((this._isIdentity || pt._isIdentity) && !this._isIdentityDirty && !pt._isIdentityDirty) return this._isIdentity && pt._isIdentity;
-        const ht = this.m,
-          Lt = pt.m;
-        return ht[0] === Lt[0] && ht[1] === Lt[1] && ht[2] === Lt[2] && ht[3] === Lt[3] && ht[4] === Lt[4] && ht[5] === Lt[5] && ht[6] === Lt[6] && ht[7] === Lt[7] && ht[8] === Lt[8] && ht[9] === Lt[9] && ht[10] === Lt[10] && ht[11] === Lt[11] && ht[12] === Lt[12] && ht[13] === Lt[13] && ht[14] === Lt[14] && ht[15] === Lt[15]
+      equals(NN) {
+        const nN = NN;
+        if (!nN) return !1;
+        if ((this._isIdentity || nN._isIdentity) && !this._isIdentityDirty && !nN._isIdentityDirty) return this._isIdentity && nN._isIdentity;
+        const eN = this.m,
+          tN = nN.m;
+        return eN[0] === tN[0] && eN[1] === tN[1] && eN[2] === tN[2] && eN[3] === tN[3] && eN[4] === tN[4] && eN[5] === tN[5] && eN[6] === tN[6] && eN[7] === tN[7] && eN[8] === tN[8] && eN[9] === tN[9] && eN[10] === tN[10] && eN[11] === tN[11] && eN[12] === tN[12] && eN[13] === tN[13] && eN[14] === tN[14] && eN[15] === tN[15]
       }
-      equalsWithEpsilon(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const ht = this._m,
-          Lt = tt.m;
-        for (let Rt = 0; Rt < 16; Rt++)
-          if (!(0, Ut.WithinEpsilon)(ht[Rt], Lt[Rt], pt)) return !1;
+      equalsWithEpsilon(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const eN = this._m,
+          tN = NN.m;
+        for (let ON = 0; ON < 16; ON++)
+          if (!(0, KN.WithinEpsilon)(eN[ON], tN[ON], nN)) return !1;
         return !0
       }
-      Jkt() {
-        const tt = this._m;
-        for (let pt = 0; pt < 16; pt++)
-          if (tt[pt] != (pt < 0 || arguments.length <= pt ? void 0 : arguments[pt])) return !1;
+      RfN() {
+        const NN = this._m;
+        for (let nN = 0; nN < 16; nN++)
+          if (NN[nN] != (nN < 0 || arguments.length <= nN ? void 0 : arguments[nN])) return !1;
         return !0
       }
       floor() {
-        return this.floorToRef(new ft)
+        return this.floorToRef(new jN)
       }
-      floorToRef(tt) {
-        const pt = this._m,
-          ht = tt._m;
-        for (let Lt = 0; Lt < 16; Lt++) ht[Lt] = Math.floor(pt[Lt]);
-        return tt.markAsUpdated(), tt
+      floorToRef(NN) {
+        const nN = this._m,
+          eN = NN._m;
+        for (let tN = 0; tN < 16; tN++) eN[tN] = Math.floor(nN[tN]);
+        return NN.markAsUpdated(), NN
       }
       fract() {
-        return this.fractToRef(new ft)
+        return this.fractToRef(new jN)
       }
-      fractToRef(tt) {
-        const pt = this._m,
-          ht = tt._m;
-        for (let Lt = 0; Lt < 16; Lt++) ht[Lt] = pt[Lt] - Math.floor(pt[Lt]);
-        return tt.markAsUpdated(), tt
+      fractToRef(NN) {
+        const nN = this._m,
+          eN = NN._m;
+        for (let tN = 0; tN < 16; tN++) eN[tN] = nN[tN] - Math.floor(nN[tN]);
+        return NN.markAsUpdated(), NN
       }
       clone() {
-        const tt = new ft;
-        return tt.Jw(this), tt
+        const NN = new jN;
+        return NN.bS(this), NN
       }
       getClassName() {
         return "Matrix"
       }
       getHashCode() {
-        let tt = kt(this._m[0]);
-        for (let pt = 1; pt < 16; pt++) tt = 397 * tt ^ kt(this._m[pt]);
-        return tt
+        let NN = fN(this._m[0]);
+        for (let nN = 1; nN < 16; nN++) NN = 397 * NN ^ fN(this._m[nN]);
+        return NN
       }
-      decomposeToTransformNode(tt) {
-        return tt.rotationQuaternion = tt.rotationQuaternion || new rt, this.decompose(tt.sm, tt.rotationQuaternion, tt.position)
+      decomposeToTransformNode(NN) {
+        return NN.rotationQuaternion = NN.rotationQuaternion || new BN, this.decompose(NN.pr, NN.rotationQuaternion, NN.position)
       }
-      decompose(tt, pt, ht, Lt) {
-        let Rt = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return ht && ht.Eht(0), tt && tt.Eht(1), pt && pt.MLt(0, 0, 0, 1), !0;
-        const At = this._m;
-        if (ht && ht.MLt(At[12], At[13], At[14]), (tt = tt || Kt.ar[0]).x = Math.sqrt(At[0] * At[0] + At[1] * At[1] + At[2] * At[2]), tt.y = Math.sqrt(At[4] * At[4] + At[5] * At[5] + At[6] * At[6]), tt.z = Math.sqrt(At[8] * At[8] + At[9] * At[9] + At[10] * At[10]), Lt) {
-          const pt = (Rt ? Lt.absoluteScaling.x : Lt.sm.x) < 0 ? -1 : 1,
-            ht = (Rt ? Lt.absoluteScaling.y : Lt.sm.y) < 0 ? -1 : 1,
-            At = (Rt ? Lt.absoluteScaling.z : Lt.sm.z) < 0 ? -1 : 1;
-          tt.x *= pt, tt.y *= ht, tt.z *= At
-        } else this.determinant() <= 0 && (tt.y *= -1);
-        if (0 === tt._x || 0 === tt._y || 0 === tt._z) return pt && pt.MLt(0, 0, 0, 1), !1;
-        if (pt) {
-          const ht = 1 / tt._x,
-            Lt = 1 / tt._y,
-            Rt = 1 / tt._z;
-          ft.FromValuesToRef(At[0] * ht, At[1] * ht, At[2] * ht, 0, At[4] * Lt, At[5] * Lt, At[6] * Lt, 0, At[8] * Rt, At[9] * Rt, At[10] * Rt, 0, 0, 0, 0, 1, Kt.Matrix[0]), rt.FromRotationMatrixToRef(Kt.Matrix[0], pt)
+      decompose(NN, nN, eN, tN) {
+        let ON = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return eN && eN.QeN(0), NN && NN.QeN(1), nN && nN.RtN(0, 0, 0, 1), !0;
+        const VN = this._m;
+        if (eN && eN.RtN(VN[12], VN[13], VN[14]), (NN = NN || TN.AB[0]).x = Math.sqrt(VN[0] * VN[0] + VN[1] * VN[1] + VN[2] * VN[2]), NN.y = Math.sqrt(VN[4] * VN[4] + VN[5] * VN[5] + VN[6] * VN[6]), NN.z = Math.sqrt(VN[8] * VN[8] + VN[9] * VN[9] + VN[10] * VN[10]), tN) {
+          const nN = (ON ? tN.absoluteScaling.x : tN.pr.x) < 0 ? -1 : 1,
+            eN = (ON ? tN.absoluteScaling.y : tN.pr.y) < 0 ? -1 : 1,
+            VN = (ON ? tN.absoluteScaling.z : tN.pr.z) < 0 ? -1 : 1;
+          NN.x *= nN, NN.y *= eN, NN.z *= VN
+        } else this.determinant() <= 0 && (NN.y *= -1);
+        if (0 === NN._x || 0 === NN._y || 0 === NN._z) return nN && nN.RtN(0, 0, 0, 1), !1;
+        if (nN) {
+          const eN = 1 / NN._x,
+            tN = 1 / NN._y,
+            ON = 1 / NN._z;
+          jN.FromValuesToRef(VN[0] * eN, VN[1] * eN, VN[2] * eN, 0, VN[4] * tN, VN[5] * tN, VN[6] * tN, 0, VN[8] * ON, VN[9] * ON, VN[10] * ON, 0, 0, 0, 0, 1, TN.Matrix[0]), BN.FromRotationMatrixToRef(TN.Matrix[0], nN)
         }
         return !0
       }
-      getRow(tt) {
-        if (tt < 0 || tt > 3) return null;
-        const pt = 4 * tt;
-        return new Ot(this._m[pt + 0], this._m[pt + 1], this._m[pt + 2], this._m[pt + 3])
+      getRow(NN) {
+        if (NN < 0 || NN > 3) return null;
+        const nN = 4 * NN;
+        return new LN(this._m[nN + 0], this._m[nN + 1], this._m[nN + 2], this._m[nN + 3])
       }
-      getRowToRef(tt, pt) {
-        if (tt >= 0 && tt <= 3) {
-          const ht = 4 * tt;
-          pt.x = this._m[ht + 0], pt.y = this._m[ht + 1], pt.z = this._m[ht + 2], pt.w = this._m[ht + 3]
+      getRowToRef(NN, nN) {
+        if (NN >= 0 && NN <= 3) {
+          const eN = 4 * NN;
+          nN.x = this._m[eN + 0], nN.y = this._m[eN + 1], nN.z = this._m[eN + 2], nN.w = this._m[eN + 3]
         }
-        return pt
+        return nN
       }
-      setRow(tt, pt) {
-        return this.setRowFromFloats(tt, pt.x, pt.y, pt.z, pt.w)
+      setRow(NN, nN) {
+        return this.setRowFromFloats(NN, nN.x, nN.y, nN.z, nN.w)
       }
       transpose() {
-        const tt = new ft;
-        return ft.TransposeToRef(this, tt), tt
+        const NN = new jN;
+        return jN.TransposeToRef(this, NN), NN
       }
-      transposeToRef(tt) {
-        return ft.TransposeToRef(this, tt), tt
+      transposeToRef(NN) {
+        return jN.TransposeToRef(this, NN), NN
       }
-      setRowFromFloats(tt, pt, ht, Lt, Rt) {
-        if (tt < 0 || tt > 3) return this;
-        const At = 4 * tt;
-        return this._m[At + 0] = pt, this._m[At + 1] = ht, this._m[At + 2] = Lt, this._m[At + 3] = Rt, this.markAsUpdated(), this
+      setRowFromFloats(NN, nN, eN, tN, ON) {
+        if (NN < 0 || NN > 3) return this;
+        const VN = 4 * NN;
+        return this._m[VN + 0] = nN, this._m[VN + 1] = eN, this._m[VN + 2] = tN, this._m[VN + 3] = ON, this.markAsUpdated(), this
       }
-      scale(tt) {
-        const pt = new ft;
-        return this.scaleToRef(tt, pt), pt
+      scale(NN) {
+        const nN = new jN;
+        return this.scaleToRef(NN, nN), nN
       }
-      scaleToRef(tt, pt) {
-        for (let ht = 0; ht < 16; ht++) pt._m[ht] = this._m[ht] * tt;
-        return pt.markAsUpdated(), pt
+      scaleToRef(NN, nN) {
+        for (let eN = 0; eN < 16; eN++) nN._m[eN] = this._m[eN] * NN;
+        return nN.markAsUpdated(), nN
       }
-      scaleAndAddToRef(tt, pt) {
-        for (let ht = 0; ht < 16; ht++) pt._m[ht] += this._m[ht] * tt;
-        return pt.markAsUpdated(), pt
+      scaleAndAddToRef(NN, nN) {
+        for (let eN = 0; eN < 16; eN++) nN._m[eN] += this._m[eN] * NN;
+        return nN.markAsUpdated(), nN
       }
-      scaleInPlace(tt) {
-        const pt = this._m;
-        for (let ht = 0; ht < 16; ht++) pt[ht] *= tt;
+      scaleInPlace(NN) {
+        const nN = this._m;
+        for (let eN = 0; eN < 16; eN++) nN[eN] *= NN;
         return this.markAsUpdated(), this
       }
-      toNormalMatrix(tt) {
-        const pt = Kt.Matrix[0];
-        this.invertToRef(pt), pt.transposeToRef(tt);
-        const ht = tt._m;
-        return ft.FromValuesToRef(ht[0], ht[1], ht[2], 0, ht[4], ht[5], ht[6], 0, ht[8], ht[9], ht[10], 0, 0, 0, 0, 1, tt), tt
+      toNormalMatrix(NN) {
+        const nN = TN.Matrix[0];
+        this.invertToRef(nN), nN.transposeToRef(NN);
+        const eN = NN._m;
+        return jN.FromValuesToRef(eN[0], eN[1], eN[2], 0, eN[4], eN[5], eN[6], 0, eN[8], eN[9], eN[10], 0, 0, 0, 0, 1, NN), NN
       }
       getRotationMatrix() {
-        const tt = new ft;
-        return this.getRotationMatrixToRef(tt), tt
+        const NN = new jN;
+        return this.getRotationMatrixToRef(NN), NN
       }
-      getRotationMatrixToRef(tt) {
-        const pt = Kt.ar[0];
-        if (!this.decompose(pt)) return ft.IdentityToRef(tt), tt;
-        const ht = this._m,
-          Lt = 1 / pt._x,
-          Rt = 1 / pt._y,
-          At = 1 / pt._z;
-        return ft.FromValuesToRef(ht[0] * Lt, ht[1] * Lt, ht[2] * Lt, 0, ht[4] * Rt, ht[5] * Rt, ht[6] * Rt, 0, ht[8] * At, ht[9] * At, ht[10] * At, 0, 0, 0, 0, 1, tt), tt
+      getRotationMatrixToRef(NN) {
+        const nN = TN.AB[0];
+        if (!this.decompose(nN)) return jN.IdentityToRef(NN), NN;
+        const eN = this._m,
+          tN = 1 / nN._x,
+          ON = 1 / nN._y,
+          VN = 1 / nN._z;
+        return jN.FromValuesToRef(eN[0] * tN, eN[1] * tN, eN[2] * tN, 0, eN[4] * ON, eN[5] * ON, eN[6] * ON, 0, eN[8] * VN, eN[9] * VN, eN[10] * VN, 0, 0, 0, 0, 1, NN), NN
       }
       toggleModelMatrixHandInPlace() {
-        const tt = this._m;
-        return tt[2] *= -1, tt[6] *= -1, tt[8] *= -1, tt[9] *= -1, tt[14] *= -1, this.markAsUpdated(), this
+        const NN = this._m;
+        return NN[2] *= -1, NN[6] *= -1, NN[8] *= -1, NN[9] *= -1, NN[14] *= -1, this.markAsUpdated(), this
       }
       toggleProjectionMatrixHandInPlace() {
-        const tt = this._m;
-        return tt[8] *= -1, tt[9] *= -1, tt[10] *= -1, tt[11] *= -1, this.markAsUpdated(), this
+        const NN = this._m;
+        return NN[8] *= -1, NN[9] *= -1, NN[10] *= -1, NN[11] *= -1, this.markAsUpdated(), this
       }
       _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(qt, this), this
+        return this.multiplyToRef(RN, this), this
       }
-      static FromArray(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const ht = new ft;
-        return ft.FromArrayToRef(tt, pt, ht), ht
+      static FromArray(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const eN = new jN;
+        return jN.FromArrayToRef(NN, nN, eN), eN
       }
-      static FromArrayToRef(tt, pt, ht) {
-        for (let Lt = 0; Lt < 16; Lt++) ht._m[Lt] = tt[Lt + pt];
-        return ht.markAsUpdated(), ht
+      static FromArrayToRef(NN, nN, eN) {
+        for (let tN = 0; tN < 16; tN++) eN._m[tN] = NN[tN + nN];
+        return eN.markAsUpdated(), eN
       }
-      static FromFloat32ArrayToRefScaled(tt, pt, ht, Lt) {
-        return Lt._m[0] = tt[0 + pt] * ht, Lt._m[1] = tt[1 + pt] * ht, Lt._m[2] = tt[2 + pt] * ht, Lt._m[3] = tt[3 + pt] * ht, Lt._m[4] = tt[4 + pt] * ht, Lt._m[5] = tt[5 + pt] * ht, Lt._m[6] = tt[6 + pt] * ht, Lt._m[7] = tt[7 + pt] * ht, Lt._m[8] = tt[8 + pt] * ht, Lt._m[9] = tt[9 + pt] * ht, Lt._m[10] = tt[10 + pt] * ht, Lt._m[11] = tt[11 + pt] * ht, Lt._m[12] = tt[12 + pt] * ht, Lt._m[13] = tt[13 + pt] * ht, Lt._m[14] = tt[14 + pt] * ht, Lt._m[15] = tt[15 + pt] * ht, Lt.markAsUpdated(), Lt
+      static FromFloat32ArrayToRefScaled(NN, nN, eN, tN) {
+        return tN._m[0] = NN[0 + nN] * eN, tN._m[1] = NN[1 + nN] * eN, tN._m[2] = NN[2 + nN] * eN, tN._m[3] = NN[3 + nN] * eN, tN._m[4] = NN[4 + nN] * eN, tN._m[5] = NN[5 + nN] * eN, tN._m[6] = NN[6 + nN] * eN, tN._m[7] = NN[7 + nN] * eN, tN._m[8] = NN[8 + nN] * eN, tN._m[9] = NN[9 + nN] * eN, tN._m[10] = NN[10 + nN] * eN, tN._m[11] = NN[11 + nN] * eN, tN._m[12] = NN[12 + nN] * eN, tN._m[13] = NN[13 + nN] * eN, tN._m[14] = NN[14 + nN] * eN, tN._m[15] = NN[15 + nN] * eN, tN.markAsUpdated(), tN
       }
       static get IdentityReadOnly() {
-        return ft._IdentityReadOnly
+        return jN._IdentityReadOnly
       }
-      static FromValuesToRef(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft, Kt) {
-        const it = Kt._m;
-        it[0] = tt, it[1] = pt, it[2] = ht, it[3] = Lt, it[4] = Rt, it[5] = At, it[6] = bt, it[7] = Ut, it[8] = Gt, it[9] = et, it[10] = kt, it[11] = mt, it[12] = Tt, it[13] = Ot, it[14] = rt, it[15] = ft, Kt.markAsUpdated()
+      static FromValuesToRef(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN, fN, rN, dN, LN, BN, jN, TN) {
+        const hN = TN._m;
+        hN[0] = NN, hN[1] = nN, hN[2] = eN, hN[3] = tN, hN[4] = ON, hN[5] = VN, hN[6] = uN, hN[7] = KN, hN[8] = HN, hN[9] = FN, hN[10] = fN, hN[11] = rN, hN[12] = dN, hN[13] = LN, hN[14] = BN, hN[15] = jN, TN.markAsUpdated()
       }
-      static FromValues(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, Kt) {
-        const it = new ft,
-          qt = it._m;
-        return qt[0] = tt, qt[1] = pt, qt[2] = ht, qt[3] = Lt, qt[4] = Rt, qt[5] = At, qt[6] = bt, qt[7] = Ut, qt[8] = Gt, qt[9] = et, qt[10] = kt, qt[11] = mt, qt[12] = Tt, qt[13] = Ot, qt[14] = rt, qt[15] = Kt, it.markAsUpdated(), it
+      static FromValues(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN, fN, rN, dN, LN, BN, TN) {
+        const hN = new jN,
+          RN = hN._m;
+        return RN[0] = NN, RN[1] = nN, RN[2] = eN, RN[3] = tN, RN[4] = ON, RN[5] = VN, RN[6] = uN, RN[7] = KN, RN[8] = HN, RN[9] = FN, RN[10] = fN, RN[11] = rN, RN[12] = dN, RN[13] = LN, RN[14] = BN, RN[15] = TN, hN.markAsUpdated(), hN
       }
-      static Compose(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.ComposeToRef(tt, pt, ht, Lt), Lt
+      static Compose(NN, nN, eN) {
+        const tN = new jN;
+        return jN.ComposeToRef(NN, nN, eN, tN), tN
       }
-      static ComposeToRef(tt, pt, ht, Lt) {
-        const Rt = Lt._m,
-          At = pt._x,
-          bt = pt._y,
-          Ut = pt._z,
-          Gt = pt._w,
-          et = At + At,
-          kt = bt + bt,
-          mt = Ut + Ut,
-          Tt = At * et,
-          Ot = At * kt,
-          rt = At * mt,
-          ft = bt * kt,
-          Kt = bt * mt,
-          it = Ut * mt,
-          qt = Gt * et,
-          ot = Gt * kt,
-          It = Gt * mt,
-          Qt = tt._x,
-          Yt = tt._y,
-          Bt = tt._z;
-        return Rt[0] = (1 - (ft + it)) * Qt, Rt[1] = (Ot + It) * Qt, Rt[2] = (rt - ot) * Qt, Rt[3] = 0, Rt[4] = (Ot - It) * Yt, Rt[5] = (1 - (Tt + it)) * Yt, Rt[6] = (Kt + qt) * Yt, Rt[7] = 0, Rt[8] = (rt + ot) * Bt, Rt[9] = (Kt - qt) * Bt, Rt[10] = (1 - (Tt + ft)) * Bt, Rt[11] = 0, Rt[12] = ht._x, Rt[13] = ht._y, Rt[14] = ht._z, Rt[15] = 1, Lt.markAsUpdated(), Lt
+      static ComposeToRef(NN, nN, eN, tN) {
+        const ON = tN._m,
+          VN = nN._x,
+          uN = nN._y,
+          KN = nN._z,
+          HN = nN._w,
+          FN = VN + VN,
+          fN = uN + uN,
+          rN = KN + KN,
+          dN = VN * FN,
+          LN = VN * fN,
+          BN = VN * rN,
+          jN = uN * fN,
+          TN = uN * rN,
+          hN = KN * rN,
+          RN = HN * FN,
+          XN = HN * fN,
+          YN = HN * rN,
+          gN = NN._x,
+          JN = NN._y,
+          iN = NN._z;
+        return ON[0] = (1 - (jN + hN)) * gN, ON[1] = (LN + YN) * gN, ON[2] = (BN - XN) * gN, ON[3] = 0, ON[4] = (LN - YN) * JN, ON[5] = (1 - (dN + hN)) * JN, ON[6] = (TN + RN) * JN, ON[7] = 0, ON[8] = (BN + XN) * iN, ON[9] = (TN - RN) * iN, ON[10] = (1 - (dN + jN)) * iN, ON[11] = 0, ON[12] = eN._x, ON[13] = eN._y, ON[14] = eN._z, ON[15] = 1, tN.markAsUpdated(), tN
       }
       static Identity() {
-        const tt = ft.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return tt._updateIdentityStatus(!0), tt
+        const NN = jN.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return NN._updateIdentityStatus(!0), NN
       }
-      static IdentityToRef(tt) {
-        return ft.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, tt), tt._updateIdentityStatus(!0), tt
+      static IdentityToRef(NN) {
+        return jN.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, NN), NN._updateIdentityStatus(!0), NN
       }
       static Zero() {
-        const tt = ft.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return tt._updateIdentityStatus(!1), tt
+        const NN = jN.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return NN._updateIdentityStatus(!1), NN
       }
-      static RotationX(tt) {
-        const pt = new ft;
-        return ft.RotationXToRef(tt, pt), pt
+      static RotationX(NN) {
+        const nN = new jN;
+        return jN.RotationXToRef(NN, nN), nN
       }
-      static Invert(tt) {
-        const pt = new ft;
-        return tt.invertToRef(pt), pt
+      static Invert(NN) {
+        const nN = new jN;
+        return NN.invertToRef(nN), nN
       }
-      static RotationXToRef(tt, pt) {
-        const ht = Math.sin(tt),
-          Lt = Math.cos(tt);
-        return ft.FromValuesToRef(1, 0, 0, 0, 0, Lt, ht, 0, 0, -ht, Lt, 0, 0, 0, 0, 1, pt), pt._updateIdentityStatus(1 === Lt && 0 === ht), pt
+      static RotationXToRef(NN, nN) {
+        const eN = Math.sin(NN),
+          tN = Math.cos(NN);
+        return jN.FromValuesToRef(1, 0, 0, 0, 0, tN, eN, 0, 0, -eN, tN, 0, 0, 0, 0, 1, nN), nN._updateIdentityStatus(1 === tN && 0 === eN), nN
       }
-      static RotationY(tt) {
-        const pt = new ft;
-        return ft.RotationYToRef(tt, pt), pt
+      static RotationY(NN) {
+        const nN = new jN;
+        return jN.RotationYToRef(NN, nN), nN
       }
-      static RotationYToRef(tt, pt) {
-        const ht = Math.sin(tt),
-          Lt = Math.cos(tt);
-        return ft.FromValuesToRef(Lt, 0, -ht, 0, 0, 1, 0, 0, ht, 0, Lt, 0, 0, 0, 0, 1, pt), pt._updateIdentityStatus(1 === Lt && 0 === ht), pt
+      static RotationYToRef(NN, nN) {
+        const eN = Math.sin(NN),
+          tN = Math.cos(NN);
+        return jN.FromValuesToRef(tN, 0, -eN, 0, 0, 1, 0, 0, eN, 0, tN, 0, 0, 0, 0, 1, nN), nN._updateIdentityStatus(1 === tN && 0 === eN), nN
       }
-      static RotationZ(tt) {
-        const pt = new ft;
-        return ft.RotationZToRef(tt, pt), pt
+      static RotationZ(NN) {
+        const nN = new jN;
+        return jN.RotationZToRef(NN, nN), nN
       }
-      static RotationZToRef(tt, pt) {
-        const ht = Math.sin(tt),
-          Lt = Math.cos(tt);
-        return ft.FromValuesToRef(Lt, ht, 0, 0, -ht, Lt, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, pt), pt._updateIdentityStatus(1 === Lt && 0 === ht), pt
+      static RotationZToRef(NN, nN) {
+        const eN = Math.sin(NN),
+          tN = Math.cos(NN);
+        return jN.FromValuesToRef(tN, eN, 0, 0, -eN, tN, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, nN), nN._updateIdentityStatus(1 === tN && 0 === eN), nN
       }
-      static RotationAxis(tt, pt) {
-        const ht = new ft;
-        return ft.RotationAxisToRef(tt, pt, ht), ht
+      static RotationAxis(NN, nN) {
+        const eN = new jN;
+        return jN.RotationAxisToRef(NN, nN, eN), eN
       }
-      static RotationAxisToRef(tt, pt, ht) {
-        const Lt = Math.sin(-pt),
-          Rt = Math.cos(-pt),
-          At = 1 - Rt;
-        tt = tt.normalizeToRef(Kt.ar[0]);
-        const bt = ht._m;
-        return bt[0] = tt._x * tt._x * At + Rt, bt[1] = tt._x * tt._y * At - tt._z * Lt, bt[2] = tt._x * tt._z * At + tt._y * Lt, bt[3] = 0, bt[4] = tt._y * tt._x * At + tt._z * Lt, bt[5] = tt._y * tt._y * At + Rt, bt[6] = tt._y * tt._z * At - tt._x * Lt, bt[7] = 0, bt[8] = tt._z * tt._x * At - tt._y * Lt, bt[9] = tt._z * tt._y * At + tt._x * Lt, bt[10] = tt._z * tt._z * At + Rt, bt[11] = 0, bt[12] = 0, bt[13] = 0, bt[14] = 0, bt[15] = 1, ht.markAsUpdated(), ht
+      static RotationAxisToRef(NN, nN, eN) {
+        const tN = Math.sin(-nN),
+          ON = Math.cos(-nN),
+          VN = 1 - ON;
+        NN = NN.normalizeToRef(TN.AB[0]);
+        const uN = eN._m;
+        return uN[0] = NN._x * NN._x * VN + ON, uN[1] = NN._x * NN._y * VN - NN._z * tN, uN[2] = NN._x * NN._z * VN + NN._y * tN, uN[3] = 0, uN[4] = NN._y * NN._x * VN + NN._z * tN, uN[5] = NN._y * NN._y * VN + ON, uN[6] = NN._y * NN._z * VN - NN._x * tN, uN[7] = 0, uN[8] = NN._z * NN._x * VN - NN._y * tN, uN[9] = NN._z * NN._y * VN + NN._x * tN, uN[10] = NN._z * NN._z * VN + ON, uN[11] = 0, uN[12] = 0, uN[13] = 0, uN[14] = 0, uN[15] = 1, eN.markAsUpdated(), eN
       }
-      static RotationAlignToRef(tt, pt, ht) {
-        let Rt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const At = Tt.Dot(pt, tt),
-          bt = ht._m;
-        if (At < -1 + Lt.d) bt[0] = -1, bt[1] = 0, bt[2] = 0, bt[3] = 0, bt[4] = 0, bt[5] = Rt ? 1 : -1, bt[6] = 0, bt[7] = 0, bt[8] = 0, bt[9] = 0, bt[10] = Rt ? -1 : 1, bt[11] = 0;
+      static RotationAlignToRef(NN, nN, eN) {
+        let ON = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const VN = dN.Dot(nN, NN),
+          uN = eN._m;
+        if (VN < -1 + tN.e) uN[0] = -1, uN[1] = 0, uN[2] = 0, uN[3] = 0, uN[4] = 0, uN[5] = ON ? 1 : -1, uN[6] = 0, uN[7] = 0, uN[8] = 0, uN[9] = 0, uN[10] = ON ? -1 : 1, uN[11] = 0;
         else {
-          const ht = Tt.Cross(pt, tt),
-            Lt = 1 / (1 + At);
-          bt[0] = ht._x * ht._x * Lt + At, bt[1] = ht._y * ht._x * Lt - ht._z, bt[2] = ht._z * ht._x * Lt + ht._y, bt[3] = 0, bt[4] = ht._x * ht._y * Lt + ht._z, bt[5] = ht._y * ht._y * Lt + At, bt[6] = ht._z * ht._y * Lt - ht._x, bt[7] = 0, bt[8] = ht._x * ht._z * Lt - ht._y, bt[9] = ht._y * ht._z * Lt + ht._x, bt[10] = ht._z * ht._z * Lt + At, bt[11] = 0
+          const eN = dN.Cross(nN, NN),
+            tN = 1 / (1 + VN);
+          uN[0] = eN._x * eN._x * tN + VN, uN[1] = eN._y * eN._x * tN - eN._z, uN[2] = eN._z * eN._x * tN + eN._y, uN[3] = 0, uN[4] = eN._x * eN._y * tN + eN._z, uN[5] = eN._y * eN._y * tN + VN, uN[6] = eN._z * eN._y * tN - eN._x, uN[7] = 0, uN[8] = eN._x * eN._z * tN - eN._y, uN[9] = eN._y * eN._z * tN + eN._x, uN[10] = eN._z * eN._z * tN + VN, uN[11] = 0
         }
-        return bt[12] = 0, bt[13] = 0, bt[14] = 0, bt[15] = 1, ht.markAsUpdated(), ht
+        return uN[12] = 0, uN[13] = 0, uN[14] = 0, uN[15] = 1, eN.markAsUpdated(), eN
       }
-      static RotationYawPitchRoll(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.RotationYawPitchRollToRef(tt, pt, ht, Lt), Lt
+      static RotationYawPitchRoll(NN, nN, eN) {
+        const tN = new jN;
+        return jN.RotationYawPitchRollToRef(NN, nN, eN, tN), tN
       }
-      static RotationYawPitchRollToRef(tt, pt, ht, Lt) {
-        return rt.RotationYawPitchRollToRef(tt, pt, ht, Kt.Quaternion[0]), Kt.Quaternion[0].toRotationMatrix(Lt), Lt
+      static RotationYawPitchRollToRef(NN, nN, eN, tN) {
+        return BN.RotationYawPitchRollToRef(NN, nN, eN, TN.Quaternion[0]), TN.Quaternion[0].toRotationMatrix(tN), tN
       }
-      static Scaling(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.ScalingToRef(tt, pt, ht, Lt), Lt
+      static Scaling(NN, nN, eN) {
+        const tN = new jN;
+        return jN.ScalingToRef(NN, nN, eN, tN), tN
       }
-      static ScalingToRef(tt, pt, ht, Lt) {
-        return ft.FromValuesToRef(tt, 0, 0, 0, 0, pt, 0, 0, 0, 0, ht, 0, 0, 0, 0, 1, Lt), Lt._updateIdentityStatus(1 === tt && 1 === pt && 1 === ht), Lt
+      static ScalingToRef(NN, nN, eN, tN) {
+        return jN.FromValuesToRef(NN, 0, 0, 0, 0, nN, 0, 0, 0, 0, eN, 0, 0, 0, 0, 1, tN), tN._updateIdentityStatus(1 === NN && 1 === nN && 1 === eN), tN
       }
-      static Translation(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.TranslationToRef(tt, pt, ht, Lt), Lt
+      static Translation(NN, nN, eN) {
+        const tN = new jN;
+        return jN.TranslationToRef(NN, nN, eN, tN), tN
       }
-      static TranslationToRef(tt, pt, ht, Lt) {
-        return ft.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, tt, pt, ht, 1, Lt), Lt._updateIdentityStatus(0 === tt && 0 === pt && 0 === ht), Lt
+      static TranslationToRef(NN, nN, eN, tN) {
+        return jN.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, NN, nN, eN, 1, tN), tN._updateIdentityStatus(0 === NN && 0 === nN && 0 === eN), tN
       }
-      static Lerp(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.LerpToRef(tt, pt, ht, Lt), Lt
+      static Lerp(NN, nN, eN) {
+        const tN = new jN;
+        return jN.LerpToRef(NN, nN, eN, tN), tN
       }
-      static LerpToRef(tt, pt, ht, Lt) {
-        const Rt = Lt._m,
-          At = tt.m,
-          bt = pt.m;
-        for (let Ut = 0; Ut < 16; Ut++) Rt[Ut] = At[Ut] * (1 - ht) + bt[Ut] * ht;
-        return Lt.markAsUpdated(), Lt
+      static LerpToRef(NN, nN, eN, tN) {
+        const ON = tN._m,
+          VN = NN.m,
+          uN = nN.m;
+        for (let KN = 0; KN < 16; KN++) ON[KN] = VN[KN] * (1 - eN) + uN[KN] * eN;
+        return tN.markAsUpdated(), tN
       }
-      static DecomposeLerp(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.DecomposeLerpToRef(tt, pt, ht, Lt), Lt
+      static DecomposeLerp(NN, nN, eN) {
+        const tN = new jN;
+        return jN.DecomposeLerpToRef(NN, nN, eN, tN), tN
       }
-      static DecomposeLerpToRef(tt, pt, ht, Lt) {
-        const Rt = Kt.ar[0],
-          At = Kt.Quaternion[0],
-          bt = Kt.ar[1];
-        tt.decompose(Rt, At, bt);
-        const Ut = Kt.ar[2],
-          Gt = Kt.Quaternion[1],
-          et = Kt.ar[3];
-        pt.decompose(Ut, Gt, et);
-        const kt = Kt.ar[4];
-        Tt.LerpToRef(Rt, Ut, ht, kt);
-        const mt = Kt.Quaternion[2];
-        rt.SlerpToRef(At, Gt, ht, mt);
-        const Ot = Kt.ar[5];
-        return Tt.LerpToRef(bt, et, ht, Ot), ft.ComposeToRef(kt, mt, Ot, Lt), Lt
+      static DecomposeLerpToRef(NN, nN, eN, tN) {
+        const ON = TN.AB[0],
+          VN = TN.Quaternion[0],
+          uN = TN.AB[1];
+        NN.decompose(ON, VN, uN);
+        const KN = TN.AB[2],
+          HN = TN.Quaternion[1],
+          FN = TN.AB[3];
+        nN.decompose(KN, HN, FN);
+        const fN = TN.AB[4];
+        dN.LerpToRef(ON, KN, eN, fN);
+        const rN = TN.Quaternion[2];
+        BN.SlerpToRef(VN, HN, eN, rN);
+        const LN = TN.AB[5];
+        return dN.LerpToRef(uN, FN, eN, LN), jN.ComposeToRef(fN, rN, LN, tN), tN
       }
-      static LookAtLH(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.LookAtLHToRef(tt, pt, ht, Lt), Lt
+      static LookAtLH(NN, nN, eN) {
+        const tN = new jN;
+        return jN.LookAtLHToRef(NN, nN, eN, tN), tN
       }
-      static LookAtLHToRef(tt, pt, ht, Lt) {
-        const Rt = Kt.ar[0],
-          At = Kt.ar[1],
-          bt = Kt.ar[2];
-        pt.subtractToRef(tt, bt), bt.normalize(), Tt.CrossToRef(ht, bt, Rt);
-        const Ut = Rt.lengthSquared();
-        0 === Ut ? Rt.x = 1 : Rt.normalizeFromLength(Math.sqrt(Ut)), Tt.CrossToRef(bt, Rt, At), At.normalize();
-        const Gt = -Tt.Dot(Rt, tt),
-          et = -Tt.Dot(At, tt),
-          kt = -Tt.Dot(bt, tt);
-        return ft.FromValuesToRef(Rt._x, At._x, bt._x, 0, Rt._y, At._y, bt._y, 0, Rt._z, At._z, bt._z, 0, Gt, et, kt, 1, Lt), Lt
+      static LookAtLHToRef(NN, nN, eN, tN) {
+        const ON = TN.AB[0],
+          VN = TN.AB[1],
+          uN = TN.AB[2];
+        nN.subtractToRef(NN, uN), uN.normalize(), dN.CrossToRef(eN, uN, ON);
+        const KN = ON.lengthSquared();
+        0 === KN ? ON.x = 1 : ON.normalizeFromLength(Math.sqrt(KN)), dN.CrossToRef(uN, ON, VN), VN.normalize();
+        const HN = -dN.Dot(ON, NN),
+          FN = -dN.Dot(VN, NN),
+          fN = -dN.Dot(uN, NN);
+        return jN.FromValuesToRef(ON._x, VN._x, uN._x, 0, ON._y, VN._y, uN._y, 0, ON._z, VN._z, uN._z, 0, HN, FN, fN, 1, tN), tN
       }
-      static LookAtRH(tt, pt, ht) {
-        const Lt = new ft;
-        return ft.LookAtRHToRef(tt, pt, ht, Lt), Lt
+      static LookAtRH(NN, nN, eN) {
+        const tN = new jN;
+        return jN.LookAtRHToRef(NN, nN, eN, tN), tN
       }
-      static LookAtRHToRef(tt, pt, ht, Lt) {
-        const Rt = Kt.ar[0],
-          At = Kt.ar[1],
-          bt = Kt.ar[2];
-        tt.subtractToRef(pt, bt), bt.normalize(), Tt.CrossToRef(ht, bt, Rt);
-        const Ut = Rt.lengthSquared();
-        0 === Ut ? Rt.x = 1 : Rt.normalizeFromLength(Math.sqrt(Ut)), Tt.CrossToRef(bt, Rt, At), At.normalize();
-        const Gt = -Tt.Dot(Rt, tt),
-          et = -Tt.Dot(At, tt),
-          kt = -Tt.Dot(bt, tt);
-        return ft.FromValuesToRef(Rt._x, At._x, bt._x, 0, Rt._y, At._y, bt._y, 0, Rt._z, At._z, bt._z, 0, Gt, et, kt, 1, Lt), Lt
+      static LookAtRHToRef(NN, nN, eN, tN) {
+        const ON = TN.AB[0],
+          VN = TN.AB[1],
+          uN = TN.AB[2];
+        NN.subtractToRef(nN, uN), uN.normalize(), dN.CrossToRef(eN, uN, ON);
+        const KN = ON.lengthSquared();
+        0 === KN ? ON.x = 1 : ON.normalizeFromLength(Math.sqrt(KN)), dN.CrossToRef(uN, ON, VN), VN.normalize();
+        const HN = -dN.Dot(ON, NN),
+          FN = -dN.Dot(VN, NN),
+          fN = -dN.Dot(uN, NN);
+        return jN.FromValuesToRef(ON._x, VN._x, uN._x, 0, ON._y, VN._y, uN._y, 0, ON._z, VN._z, uN._z, 0, HN, FN, fN, 1, tN), tN
       }
-      static LookDirectionLH(tt, pt) {
-        const ht = new ft;
-        return ft.LookDirectionLHToRef(tt, pt, ht), ht
+      static LookDirectionLH(NN, nN) {
+        const eN = new jN;
+        return jN.LookDirectionLHToRef(NN, nN, eN), eN
       }
-      static LookDirectionLHToRef(tt, pt, ht) {
-        const Lt = Kt.ar[0];
-        Lt.Jw(tt), Lt.scaleInPlace(-1);
-        const Rt = Kt.ar[1];
-        return Tt.CrossToRef(pt, Lt, Rt), ft.FromValuesToRef(Rt._x, Rt._y, Rt._z, 0, pt._x, pt._y, pt._z, 0, Lt._x, Lt._y, Lt._z, 0, 0, 0, 0, 1, ht), ht
+      static LookDirectionLHToRef(NN, nN, eN) {
+        const tN = TN.AB[0];
+        tN.bS(NN), tN.scaleInPlace(-1);
+        const ON = TN.AB[1];
+        return dN.CrossToRef(nN, tN, ON), jN.FromValuesToRef(ON._x, ON._y, ON._z, 0, nN._x, nN._y, nN._z, 0, tN._x, tN._y, tN._z, 0, 0, 0, 0, 1, eN), eN
       }
-      static LookDirectionRH(tt, pt) {
-        const ht = new ft;
-        return ft.LookDirectionRHToRef(tt, pt, ht), ht
+      static LookDirectionRH(NN, nN) {
+        const eN = new jN;
+        return jN.LookDirectionRHToRef(NN, nN, eN), eN
       }
-      static LookDirectionRHToRef(tt, pt, ht) {
-        const Lt = Kt.ar[2];
-        return Tt.CrossToRef(pt, tt, Lt), ft.FromValuesToRef(Lt._x, Lt._y, Lt._z, 0, pt._x, pt._y, pt._z, 0, tt._x, tt._y, tt._z, 0, 0, 0, 0, 1, ht), ht
+      static LookDirectionRHToRef(NN, nN, eN) {
+        const tN = TN.AB[2];
+        return dN.CrossToRef(nN, NN, tN), jN.FromValuesToRef(tN._x, tN._y, tN._z, 0, nN._x, nN._y, nN._z, 0, NN._x, NN._y, NN._z, 0, 0, 0, 0, 1, eN), eN
       }
-      static OrthoLH(tt, pt, ht, Lt, Rt) {
-        const At = new ft;
-        return ft.OrthoLHToRef(tt, pt, ht, Lt, At, Rt), At
+      static OrthoLH(NN, nN, eN, tN, ON) {
+        const VN = new jN;
+        return jN.OrthoLHToRef(NN, nN, eN, tN, VN, ON), VN
       }
-      static OrthoLHToRef(tt, pt, ht, Lt, Rt, At) {
-        const bt = 2 / tt,
-          Ut = 2 / pt,
-          Gt = 2 / (Lt - ht),
-          et = -(Lt + ht) / (Lt - ht);
-        return ft.FromValuesToRef(bt, 0, 0, 0, 0, Ut, 0, 0, 0, 0, Gt, 0, 0, 0, et, 1, Rt), At && Rt.multiplyToRef(qt, Rt), Rt._updateIdentityStatus(1 === bt && 1 === Ut && 1 === Gt && 0 === et), Rt
+      static OrthoLHToRef(NN, nN, eN, tN, ON, VN) {
+        const uN = 2 / NN,
+          KN = 2 / nN,
+          HN = 2 / (tN - eN),
+          FN = -(tN + eN) / (tN - eN);
+        return jN.FromValuesToRef(uN, 0, 0, 0, 0, KN, 0, 0, 0, 0, HN, 0, 0, 0, FN, 1, ON), VN && ON.multiplyToRef(RN, ON), ON._updateIdentityStatus(1 === uN && 1 === KN && 1 === HN && 0 === FN), ON
       }
-      static OrthoOffCenterLH(tt, pt, ht, Lt, Rt, At, bt) {
-        const Ut = new ft;
-        return ft.OrthoOffCenterLHToRef(tt, pt, ht, Lt, Rt, At, Ut, bt), Ut
+      static OrthoOffCenterLH(NN, nN, eN, tN, ON, VN, uN) {
+        const KN = new jN;
+        return jN.OrthoOffCenterLHToRef(NN, nN, eN, tN, ON, VN, KN, uN), KN
       }
-      static OrthoOffCenterLHToRef(tt, pt, ht, Lt, Rt, At, bt, Ut) {
-        const Gt = 2 / (pt - tt),
-          et = 2 / (Lt - ht),
-          kt = 2 / (At - Rt),
-          mt = -(At + Rt) / (At - Rt),
-          Tt = (tt + pt) / (tt - pt),
-          Ot = (Lt + ht) / (ht - Lt);
-        return ft.FromValuesToRef(Gt, 0, 0, 0, 0, et, 0, 0, 0, 0, kt, 0, Tt, Ot, mt, 1, bt), Ut && bt.multiplyToRef(qt, bt), bt.markAsUpdated(), bt
+      static OrthoOffCenterLHToRef(NN, nN, eN, tN, ON, VN, uN, KN) {
+        const HN = 2 / (nN - NN),
+          FN = 2 / (tN - eN),
+          fN = 2 / (VN - ON),
+          rN = -(VN + ON) / (VN - ON),
+          dN = (NN + nN) / (NN - nN),
+          LN = (tN + eN) / (eN - tN);
+        return jN.FromValuesToRef(HN, 0, 0, 0, 0, FN, 0, 0, 0, 0, fN, 0, dN, LN, rN, 1, uN), KN && uN.multiplyToRef(RN, uN), uN.markAsUpdated(), uN
       }
-      static ObliqueOffCenterLHToRef(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt) {
-        const mt = -bt * Math.cos(Ut),
-          Tt = -bt * Math.sin(Ut);
-        return ft.TranslationToRef(0, 0, -Gt, Kt.Matrix[1]), ft.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, mt, Tt, 1, 0, 0, 0, 0, 1, Kt.Matrix[0]), Kt.Matrix[1].multiplyToRef(Kt.Matrix[0], Kt.Matrix[0]), ft.TranslationToRef(0, 0, Gt, Kt.Matrix[1]), Kt.Matrix[0].multiplyToRef(Kt.Matrix[1], Kt.Matrix[0]), ft.OrthoOffCenterLHToRef(tt, pt, ht, Lt, Rt, At, et, kt), Kt.Matrix[0].multiplyToRef(et, et), et
+      static ObliqueOffCenterLHToRef(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN, fN) {
+        const rN = -uN * Math.cos(KN),
+          dN = -uN * Math.sin(KN);
+        return jN.TranslationToRef(0, 0, -HN, TN.Matrix[1]), jN.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, rN, dN, 1, 0, 0, 0, 0, 1, TN.Matrix[0]), TN.Matrix[1].multiplyToRef(TN.Matrix[0], TN.Matrix[0]), jN.TranslationToRef(0, 0, HN, TN.Matrix[1]), TN.Matrix[0].multiplyToRef(TN.Matrix[1], TN.Matrix[0]), jN.OrthoOffCenterLHToRef(NN, nN, eN, tN, ON, VN, FN, fN), TN.Matrix[0].multiplyToRef(FN, FN), FN
       }
-      static OrthoOffCenterRH(tt, pt, ht, Lt, Rt, At, bt) {
-        const Ut = new ft;
-        return ft.OrthoOffCenterRHToRef(tt, pt, ht, Lt, Rt, At, Ut, bt), Ut
+      static OrthoOffCenterRH(NN, nN, eN, tN, ON, VN, uN) {
+        const KN = new jN;
+        return jN.OrthoOffCenterRHToRef(NN, nN, eN, tN, ON, VN, KN, uN), KN
       }
-      static OrthoOffCenterRHToRef(tt, pt, ht, Lt, Rt, At, bt, Ut) {
-        return ft.OrthoOffCenterLHToRef(tt, pt, ht, Lt, Rt, At, bt, Ut), bt._m[10] *= -1, bt
+      static OrthoOffCenterRHToRef(NN, nN, eN, tN, ON, VN, uN, KN) {
+        return jN.OrthoOffCenterLHToRef(NN, nN, eN, tN, ON, VN, uN, KN), uN._m[10] *= -1, uN
       }
-      static ObliqueOffCenterRHToRef(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt) {
-        const mt = bt * Math.cos(Ut),
-          Tt = bt * Math.sin(Ut);
-        return ft.TranslationToRef(0, 0, Gt, Kt.Matrix[1]), ft.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, mt, Tt, 1, 0, 0, 0, 0, 1, Kt.Matrix[0]), Kt.Matrix[1].multiplyToRef(Kt.Matrix[0], Kt.Matrix[0]), ft.TranslationToRef(0, 0, -Gt, Kt.Matrix[1]), Kt.Matrix[0].multiplyToRef(Kt.Matrix[1], Kt.Matrix[0]), ft.OrthoOffCenterRHToRef(tt, pt, ht, Lt, Rt, At, et, kt), Kt.Matrix[0].multiplyToRef(et, et), et
+      static ObliqueOffCenterRHToRef(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN, fN) {
+        const rN = uN * Math.cos(KN),
+          dN = uN * Math.sin(KN);
+        return jN.TranslationToRef(0, 0, HN, TN.Matrix[1]), jN.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, rN, dN, 1, 0, 0, 0, 0, 1, TN.Matrix[0]), TN.Matrix[1].multiplyToRef(TN.Matrix[0], TN.Matrix[0]), jN.TranslationToRef(0, 0, -HN, TN.Matrix[1]), TN.Matrix[0].multiplyToRef(TN.Matrix[1], TN.Matrix[0]), jN.OrthoOffCenterRHToRef(NN, nN, eN, tN, ON, VN, FN, fN), TN.Matrix[0].multiplyToRef(FN, FN), FN
       }
-      static PerspectiveLH(tt, pt, ht, Lt, Rt) {
-        let At = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const bt = new ft,
-          Ut = 2 * ht / tt,
-          Gt = 2 * ht / pt,
-          et = (Lt + ht) / (Lt - ht),
-          kt = -2 * Lt * ht / (Lt - ht),
-          mt = Math.tan(At);
-        return ft.FromValuesToRef(Ut, 0, 0, 0, 0, Gt, 0, mt, 0, 0, et, 1, 0, 0, kt, 0, bt), Rt && bt.multiplyToRef(qt, bt), bt._updateIdentityStatus(!1), bt
+      static PerspectiveLH(NN, nN, eN, tN, ON) {
+        let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const uN = new jN,
+          KN = 2 * eN / NN,
+          HN = 2 * eN / nN,
+          FN = (tN + eN) / (tN - eN),
+          fN = -2 * tN * eN / (tN - eN),
+          rN = Math.tan(VN);
+        return jN.FromValuesToRef(KN, 0, 0, 0, 0, HN, 0, rN, 0, 0, FN, 1, 0, 0, fN, 0, uN), ON && uN.multiplyToRef(RN, uN), uN._updateIdentityStatus(!1), uN
       }
-      static PerspectiveFovLH(tt, pt, ht, Lt, Rt) {
-        let At = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          bt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const Ut = new ft;
-        return ft.PerspectiveFovLHToRef(tt, pt, ht, Lt, Ut, !0, Rt, At, bt), Ut
+      static PerspectiveFovLH(NN, nN, eN, tN, ON) {
+        let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          uN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const KN = new jN;
+        return jN.PerspectiveFovLHToRef(NN, nN, eN, tN, KN, !0, ON, VN, uN), KN
       }
-      static PerspectiveFovLHToRef(tt, pt, ht, Lt, Rt) {
-        let At = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bt = arguments.length > 6 ? arguments[6] : void 0,
-          Ut = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          Gt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const et = ht,
-          kt = Lt,
-          mt = 1 / Math.tan(.5 * tt),
-          Tt = At ? mt / pt : mt,
-          Ot = At ? mt : mt * pt,
-          rt = Gt && 0 === et ? -1 : 0 !== kt ? (kt + et) / (kt - et) : 1,
-          Kt = Gt && 0 === et ? 2 * kt : 0 !== kt ? -2 * kt * et / (kt - et) : -2 * et,
-          it = Math.tan(Ut);
-        return ft.FromValuesToRef(Tt, 0, 0, 0, 0, Ot, 0, it, 0, 0, rt, 1, 0, 0, Kt, 0, Rt), bt && Rt.multiplyToRef(qt, Rt), Rt._updateIdentityStatus(!1), Rt
+      static PerspectiveFovLHToRef(NN, nN, eN, tN, ON) {
+        let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          uN = arguments.length > 6 ? arguments[6] : void 0,
+          KN = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          HN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const FN = eN,
+          fN = tN,
+          rN = 1 / Math.tan(.5 * NN),
+          dN = VN ? rN / nN : rN,
+          LN = VN ? rN : rN * nN,
+          BN = HN && 0 === FN ? -1 : 0 !== fN ? (fN + FN) / (fN - FN) : 1,
+          TN = HN && 0 === FN ? 2 * fN : 0 !== fN ? -2 * fN * FN / (fN - FN) : -2 * FN,
+          hN = Math.tan(KN);
+        return jN.FromValuesToRef(dN, 0, 0, 0, 0, LN, 0, hN, 0, 0, BN, 1, 0, 0, TN, 0, ON), uN && ON.multiplyToRef(RN, ON), ON._updateIdentityStatus(!1), ON
       }
-      static PerspectiveFovReverseLHToRef(tt, pt, ht, Lt, Rt) {
-        let At = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bt = arguments.length > 6 ? arguments[6] : void 0,
-          Ut = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const Gt = 1 / Math.tan(.5 * tt),
-          et = At ? Gt / pt : Gt,
-          kt = At ? Gt : Gt * pt,
-          mt = Math.tan(Ut);
-        return ft.FromValuesToRef(et, 0, 0, 0, 0, kt, 0, mt, 0, 0, -ht, 1, 0, 0, 1, 0, Rt), bt && Rt.multiplyToRef(qt, Rt), Rt._updateIdentityStatus(!1), Rt
+      static PerspectiveFovReverseLHToRef(NN, nN, eN, tN, ON) {
+        let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          uN = arguments.length > 6 ? arguments[6] : void 0,
+          KN = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const HN = 1 / Math.tan(.5 * NN),
+          FN = VN ? HN / nN : HN,
+          fN = VN ? HN : HN * nN,
+          rN = Math.tan(KN);
+        return jN.FromValuesToRef(FN, 0, 0, 0, 0, fN, 0, rN, 0, 0, -eN, 1, 0, 0, 1, 0, ON), uN && ON.multiplyToRef(RN, ON), ON._updateIdentityStatus(!1), ON
       }
-      static PerspectiveFovRH(tt, pt, ht, Lt, Rt) {
-        let At = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          bt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const Ut = new ft;
-        return ft.PerspectiveFovRHToRef(tt, pt, ht, Lt, Ut, !0, Rt, At, bt), Ut
+      static PerspectiveFovRH(NN, nN, eN, tN, ON) {
+        let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          uN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const KN = new jN;
+        return jN.PerspectiveFovRHToRef(NN, nN, eN, tN, KN, !0, ON, VN, uN), KN
       }
-      static PerspectiveFovRHToRef(tt, pt, ht, Lt, Rt) {
-        let At = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bt = arguments.length > 6 ? arguments[6] : void 0,
-          Ut = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          Gt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const et = ht,
-          kt = Lt,
-          mt = 1 / Math.tan(.5 * tt),
-          Tt = At ? mt / pt : mt,
-          Ot = At ? mt : mt * pt,
-          rt = Gt && 0 === et ? 1 : 0 !== kt ? -(kt + et) / (kt - et) : -1,
-          Kt = Gt && 0 === et ? 2 * kt : 0 !== kt ? -2 * kt * et / (kt - et) : -2 * et,
-          it = Math.tan(Ut);
-        return ft.FromValuesToRef(Tt, 0, 0, 0, 0, Ot, 0, it, 0, 0, rt, -1, 0, 0, Kt, 0, Rt), bt && Rt.multiplyToRef(qt, Rt), Rt._updateIdentityStatus(!1), Rt
+      static PerspectiveFovRHToRef(NN, nN, eN, tN, ON) {
+        let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          uN = arguments.length > 6 ? arguments[6] : void 0,
+          KN = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          HN = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const FN = eN,
+          fN = tN,
+          rN = 1 / Math.tan(.5 * NN),
+          dN = VN ? rN / nN : rN,
+          LN = VN ? rN : rN * nN,
+          BN = HN && 0 === FN ? 1 : 0 !== fN ? -(fN + FN) / (fN - FN) : -1,
+          TN = HN && 0 === FN ? 2 * fN : 0 !== fN ? -2 * fN * FN / (fN - FN) : -2 * FN,
+          hN = Math.tan(KN);
+        return jN.FromValuesToRef(dN, 0, 0, 0, 0, LN, 0, hN, 0, 0, BN, -1, 0, 0, TN, 0, ON), uN && ON.multiplyToRef(RN, ON), ON._updateIdentityStatus(!1), ON
       }
-      static PerspectiveFovReverseRHToRef(tt, pt, ht, Lt, Rt) {
-        let At = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bt = arguments.length > 6 ? arguments[6] : void 0,
-          Ut = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const Gt = 1 / Math.tan(.5 * tt),
-          et = At ? Gt / pt : Gt,
-          kt = At ? Gt : Gt * pt,
-          mt = Math.tan(Ut);
-        return ft.FromValuesToRef(et, 0, 0, 0, 0, kt, 0, mt, 0, 0, -ht, -1, 0, 0, -1, 0, Rt), bt && Rt.multiplyToRef(qt, Rt), Rt._updateIdentityStatus(!1), Rt
+      static PerspectiveFovReverseRHToRef(NN, nN, eN, tN, ON) {
+        let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          uN = arguments.length > 6 ? arguments[6] : void 0,
+          KN = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const HN = 1 / Math.tan(.5 * NN),
+          FN = VN ? HN / nN : HN,
+          fN = VN ? HN : HN * nN,
+          rN = Math.tan(KN);
+        return jN.FromValuesToRef(FN, 0, 0, 0, 0, fN, 0, rN, 0, 0, -eN, -1, 0, 0, -1, 0, ON), uN && ON.multiplyToRef(RN, ON), ON._updateIdentityStatus(!1), ON
       }
-      static GetFinalMatrix(tt, pt, ht, Lt, Rt, At) {
-        const bt = tt.width,
-          Ut = tt.height,
-          Gt = tt.x,
-          et = tt.y,
-          kt = ft.FromValues(bt / 2, 0, 0, 0, 0, -Ut / 2, 0, 0, 0, 0, At - Rt, 0, Gt + bt / 2, Ut / 2 + et, Rt, 1),
-          mt = new ft;
-        return pt.multiplyToRef(ht, mt), mt.multiplyToRef(Lt, mt), mt.multiplyToRef(kt, mt)
+      static GetFinalMatrix(NN, nN, eN, tN, ON, VN) {
+        const uN = NN.width,
+          KN = NN.height,
+          HN = NN.x,
+          FN = NN.y,
+          fN = jN.FromValues(uN / 2, 0, 0, 0, 0, -KN / 2, 0, 0, 0, 0, VN - ON, 0, HN + uN / 2, KN / 2 + FN, ON, 1),
+          rN = new jN;
+        return nN.multiplyToRef(eN, rN), rN.multiplyToRef(tN, rN), rN.multiplyToRef(fN, rN)
       }
-      static GetAsMatrix2x2(tt) {
-        const pt = tt.m,
-          ht = [pt[0], pt[1], pt[4], pt[5]];
-        return At.d.MatrixUse64Bits ? ht : new Float32Array(ht)
+      static GetAsMatrix2x2(NN) {
+        const nN = NN.m,
+          eN = [nN[0], nN[1], nN[4], nN[5]];
+        return VN.e.MatrixUse64Bits ? eN : new Float32Array(eN)
       }
-      static GetAsMatrix3x3(tt) {
-        const pt = tt.m,
-          ht = [pt[0], pt[1], pt[2], pt[4], pt[5], pt[6], pt[8], pt[9], pt[10]];
-        return At.d.MatrixUse64Bits ? ht : new Float32Array(ht)
+      static GetAsMatrix3x3(NN) {
+        const nN = NN.m,
+          eN = [nN[0], nN[1], nN[2], nN[4], nN[5], nN[6], nN[8], nN[9], nN[10]];
+        return VN.e.MatrixUse64Bits ? eN : new Float32Array(eN)
       }
-      static Transpose(tt) {
-        const pt = new ft;
-        return ft.TransposeToRef(tt, pt), pt
+      static Transpose(NN) {
+        const nN = new jN;
+        return jN.TransposeToRef(NN, nN), nN
       }
-      static TransposeToRef(tt, pt) {
-        const ht = tt.m,
-          Lt = ht[0],
-          Rt = ht[4],
-          At = ht[8],
-          bt = ht[12],
-          Ut = ht[1],
-          Gt = ht[5],
-          et = ht[9],
-          kt = ht[13],
-          mt = ht[2],
-          Tt = ht[6],
-          Ot = ht[10],
-          rt = ht[14],
-          ft = ht[3],
-          Kt = ht[7],
-          it = ht[11],
-          qt = ht[15],
-          ot = pt._m;
-        return ot[0] = Lt, ot[1] = Rt, ot[2] = At, ot[3] = bt, ot[4] = Ut, ot[5] = Gt, ot[6] = et, ot[7] = kt, ot[8] = mt, ot[9] = Tt, ot[10] = Ot, ot[11] = rt, ot[12] = ft, ot[13] = Kt, ot[14] = it, ot[15] = qt, pt.markAsUpdated(), pt._updateIdentityStatus(tt._isIdentity, tt._isIdentityDirty), pt
+      static TransposeToRef(NN, nN) {
+        const eN = NN.m,
+          tN = eN[0],
+          ON = eN[4],
+          VN = eN[8],
+          uN = eN[12],
+          KN = eN[1],
+          HN = eN[5],
+          FN = eN[9],
+          fN = eN[13],
+          rN = eN[2],
+          dN = eN[6],
+          LN = eN[10],
+          BN = eN[14],
+          jN = eN[3],
+          TN = eN[7],
+          hN = eN[11],
+          RN = eN[15],
+          XN = nN._m;
+        return XN[0] = tN, XN[1] = ON, XN[2] = VN, XN[3] = uN, XN[4] = KN, XN[5] = HN, XN[6] = FN, XN[7] = fN, XN[8] = rN, XN[9] = dN, XN[10] = LN, XN[11] = BN, XN[12] = jN, XN[13] = TN, XN[14] = hN, XN[15] = RN, nN.markAsUpdated(), nN._updateIdentityStatus(NN._isIdentity, NN._isIdentityDirty), nN
       }
-      static Reflection(tt) {
-        const pt = new ft;
-        return ft.ReflectionToRef(tt, pt), pt
+      static Reflection(NN) {
+        const nN = new jN;
+        return jN.ReflectionToRef(NN, nN), nN
       }
-      static ReflectionToRef(tt, pt) {
-        tt.normalize();
-        const ht = tt.normal.x,
-          Lt = tt.normal.y,
-          Rt = tt.normal.z,
-          At = -2 * ht,
-          bt = -2 * Lt,
-          Ut = -2 * Rt;
-        return ft.FromValuesToRef(At * ht + 1, bt * ht, Ut * ht, 0, At * Lt, bt * Lt + 1, Ut * Lt, 0, At * Rt, bt * Rt, Ut * Rt + 1, 0, At * tt.d, bt * tt.d, Ut * tt.d, 1, pt), pt
+      static ReflectionToRef(NN, nN) {
+        NN.normalize();
+        const eN = NN.normal.x,
+          tN = NN.normal.y,
+          ON = NN.normal.z,
+          VN = -2 * eN,
+          uN = -2 * tN,
+          KN = -2 * ON;
+        return jN.FromValuesToRef(VN * eN + 1, uN * eN, KN * eN, 0, VN * tN, uN * tN + 1, KN * tN, 0, VN * ON, uN * ON, KN * ON + 1, 0, VN * NN.d, uN * NN.d, KN * NN.d, 1, nN), nN
       }
-      static FromXYZAxesToRef(tt, pt, ht, Lt) {
-        return ft.FromValuesToRef(tt._x, tt._y, tt._z, 0, pt._x, pt._y, pt._z, 0, ht._x, ht._y, ht._z, 0, 0, 0, 0, 1, Lt), Lt
+      static FromXYZAxesToRef(NN, nN, eN, tN) {
+        return jN.FromValuesToRef(NN._x, NN._y, NN._z, 0, nN._x, nN._y, nN._z, 0, eN._x, eN._y, eN._z, 0, 0, 0, 0, 1, tN), tN
       }
-      static FromQuaternionToRef(tt, pt) {
-        const ht = tt._x * tt._x,
-          Lt = tt._y * tt._y,
-          Rt = tt._z * tt._z,
-          At = tt._x * tt._y,
-          bt = tt._z * tt._w,
-          Ut = tt._z * tt._x,
-          Gt = tt._y * tt._w,
-          et = tt._y * tt._z,
-          kt = tt._x * tt._w;
-        return pt._m[0] = 1 - 2 * (Lt + Rt), pt._m[1] = 2 * (At + bt), pt._m[2] = 2 * (Ut - Gt), pt._m[3] = 0, pt._m[4] = 2 * (At - bt), pt._m[5] = 1 - 2 * (Rt + ht), pt._m[6] = 2 * (et + kt), pt._m[7] = 0, pt._m[8] = 2 * (Ut + Gt), pt._m[9] = 2 * (et - kt), pt._m[10] = 1 - 2 * (Lt + ht), pt._m[11] = 0, pt._m[12] = 0, pt._m[13] = 0, pt._m[14] = 0, pt._m[15] = 1, pt.markAsUpdated(), pt
+      static FromQuaternionToRef(NN, nN) {
+        const eN = NN._x * NN._x,
+          tN = NN._y * NN._y,
+          ON = NN._z * NN._z,
+          VN = NN._x * NN._y,
+          uN = NN._z * NN._w,
+          KN = NN._z * NN._x,
+          HN = NN._y * NN._w,
+          FN = NN._y * NN._z,
+          fN = NN._x * NN._w;
+        return nN._m[0] = 1 - 2 * (tN + ON), nN._m[1] = 2 * (VN + uN), nN._m[2] = 2 * (KN - HN), nN._m[3] = 0, nN._m[4] = 2 * (VN - uN), nN._m[5] = 1 - 2 * (ON + eN), nN._m[6] = 2 * (FN + fN), nN._m[7] = 0, nN._m[8] = 2 * (KN + HN), nN._m[9] = 2 * (FN - fN), nN._m[10] = 1 - 2 * (tN + eN), nN._m[11] = 0, nN._m[12] = 0, nN._m[13] = 0, nN._m[14] = 0, nN._m[15] = 1, nN.markAsUpdated(), nN
       }
     }
-    ft._IdentityReadOnly = ft.Identity();
-    class Kt {}
-    Kt.ar = (0, Rt.f)(11, Tt.Zero), Kt.Matrix = (0, Rt.f)(2, ft.Identity), Kt.Quaternion = (0, Rt.f)(3, rt.Zero);
-    class it {}
-    it.Vector2 = (0, Rt.f)(3, mt.Zero), it.ar = (0, Rt.f)(13, Tt.Zero), it.Vector4 = (0, Rt.f)(3, Ot.Zero), it.Quaternion = (0, Rt.f)(3, rt.Zero), it.Matrix = (0, Rt.f)(8, ft.Identity);
-    const qt = ft.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let ot = !1;
+    jN._IdentityReadOnly = jN.Identity();
+    class TN {}
+    TN.AB = (0, ON.i)(11, dN.Zero), TN.Matrix = (0, ON.i)(2, jN.Identity), TN.Quaternion = (0, ON.i)(3, BN.Zero);
+    class hN {}
+    hN.Vector2 = (0, ON.i)(3, rN.Zero), hN.AB = (0, ON.i)(13, dN.Zero), hN.Vector4 = (0, ON.i)(3, LN.Zero), hN.Quaternion = (0, ON.i)(3, BN.Zero), hN.Matrix = (0, ON.i)(8, jN.Identity);
+    const RN = jN.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let XN = !1;
 
-    function It() {
-      ot || (ot = !0, Object.defineProperties(mt.prototype, {
+    function YN() {
+      XN || (XN = !0, Object.defineProperties(rN.prototype, {
         dimension: {
           value: [2]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(Tt.prototype, {
+      }), Object.defineProperties(dN.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(Ot.prototype, {
+      }), Object.defineProperties(LN.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(rt.prototype, {
+      }), Object.defineProperties(BN.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(ft.prototype, {
+      }), Object.defineProperties(jN.prototype, {
         dimension: {
           value: [4, 4]
         },
         rank: {
           value: 2
         }
-      }), (0, et.e)("BABYLON.Vector2", mt), (0, et.e)("BABYLON.Vector3", Tt), (0, et.e)("BABYLON.Vector4", Ot), (0, et.e)("BABYLON.Matrix", ft))
+      }), (0, FN.e)("BABYLON.Vector2", rN), (0, FN.e)("BABYLON.Vector3", dN), (0, FN.e)("BABYLON.Vector4", LN), (0, FN.e)("BABYLON.Matrix", jN))
     }
   },
-  41258: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt
+  41280: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN
     });
-    const Lt = "undefined" !== typeof WeakRef;
-    class Rt {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 ? arguments[2] : void 0,
-          Lt = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(tt, pt, ht, Lt)
+    const tN = "undefined" !== typeof WeakRef;
+    class ON {
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 ? arguments[2] : void 0,
+          tN = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(NN, nN, eN, tN)
       }
-      initialize(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = arguments.length > 2 ? arguments[2] : void 0,
-          Lt = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = tt, this.skipNextObservers = pt, this.target = ht, this.currentTarget = Lt, this
+      initialize(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          eN = arguments.length > 2 ? arguments[2] : void 0,
+          tN = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = NN, this.skipNextObservers = nN, this.target = eN, this.currentTarget = tN, this
       }
     }
-    class At {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = tt, this.mask = pt, this.scope = ht, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class VN {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = NN, this.mask = nN, this.scope = eN, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(tt)
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(NN)
       }
     }
-    class bt {
-      static FromPromise(tt, pt) {
-        const ht = new bt;
-        return tt.then((tt => {
-          ht.notifyObservers(tt)
-        })).catch((tt => {
-          if (!pt) throw tt;
-          pt.notifyObservers(tt)
-        })), ht
+    class uN {
+      static FromPromise(NN, nN) {
+        const eN = new uN;
+        return NN.then((NN => {
+          eN.notifyObservers(NN)
+        })).catch((NN => {
+          if (!nN) throw NN;
+          nN.notifyObservers(NN)
+        })), eN
       }
       get observers() {
         return this._observers
       }
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = pt, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Rt(0), tt && (this._onObserverAdded = tt)
+      constructor(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = nN, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new ON(0), NN && (this._onObserverAdded = NN)
       }
-      add(tt) {
-        let pt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          ht = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!tt) return null;
-        const Rt = new At(tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        Rt.unregisterOnNextCall = ht, pt ? this._observers.unshift(Rt) : this._observers.push(Rt), this._onObserverAdded && this._onObserverAdded(Rt), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Rt, this._lastNotifiedValue);
-        const bt = Lt ? new WeakRef(this) : {
+      add(NN) {
+        let nN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          eN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!NN) return null;
+        const ON = new VN(NN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        ON.unregisterOnNextCall = eN, nN ? this._observers.unshift(ON) : this._observers.push(ON), this._onObserverAdded && this._onObserverAdded(ON), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(ON, this._lastNotifiedValue);
+        const uN = tN ? new WeakRef(this) : {
           deref: () => this
         };
-        return Rt._remove = function() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const pt = bt.deref();
-          pt && (tt ? pt.remove(Rt) : pt._remove(Rt))
-        }, Rt
+        return ON._remove = function() {
+          let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const nN = uN.deref();
+          nN && (NN ? nN.remove(ON) : nN._remove(ON))
+        }, ON
       }
-      addOnce(tt) {
-        return this.add(tt, void 0, void 0, void 0, !0)
+      addOnce(NN) {
+        return this.add(NN, void 0, void 0, void 0, !0)
       }
-      remove(tt) {
-        if (!tt) return !1;
-        tt._remove = null;
-        return -1 !== this._observers.indexOf(tt) && (this._deferUnregister(tt), !0)
+      remove(NN) {
+        if (!NN) return !1;
+        NN._remove = null;
+        return -1 !== this._observers.indexOf(NN) && (this._deferUnregister(NN), !0)
       }
-      removeCallback(tt, pt) {
-        for (let ht = 0; ht < this._observers.length; ht++) {
-          const Lt = this._observers[ht];
-          if (!Lt._willBeUnregistered && (Lt.callback === tt && (!pt || pt === Lt.scope))) return this._deferUnregister(Lt), !0
+      removeCallback(NN, nN) {
+        for (let eN = 0; eN < this._observers.length; eN++) {
+          const tN = this._observers[eN];
+          if (!tN._willBeUnregistered && (tN.callback === NN && (!nN || nN === tN.scope))) return this._deferUnregister(tN), !0
         }
         return !1
       }
-      _deferUnregister(tt) {
-        tt._willBeUnregistered || (this._numObserversMarkedAsDeleted++, tt.unregisterOnNextCall = !1, tt._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(tt)
+      _deferUnregister(NN) {
+        NN._willBeUnregistered || (this._numObserversMarkedAsDeleted++, NN.unregisterOnNextCall = !1, NN._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(NN)
         }), 0))
       }
-      _remove(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!tt) return !1;
-        const ht = this._observers.indexOf(tt);
-        return -1 !== ht && (pt && this._numObserversMarkedAsDeleted--, this._observers.splice(ht, 1), !0)
+      _remove(NN) {
+        let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!NN) return !1;
+        const eN = this._observers.indexOf(NN);
+        return -1 !== eN && (nN && this._numObserversMarkedAsDeleted--, this._observers.splice(eN, 1), !0)
       }
-      makeObserverTopPriority(tt) {
-        this._remove(tt, !1), this._observers.unshift(tt)
+      makeObserverTopPriority(NN) {
+        this._remove(NN, !1), this._observers.unshift(NN)
       }
-      makeObserverBottomPriority(tt) {
-        this._remove(tt, !1), this._observers.push(tt)
+      makeObserverBottomPriority(NN) {
+        this._remove(NN, !1), this._observers.push(NN)
       }
-      notifyObservers(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          ht = arguments.length > 2 ? arguments[2] : void 0,
-          Lt = arguments.length > 3 ? arguments[3] : void 0,
-          Rt = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = tt), !this._observers.length) return !0;
-        const At = this._eventState;
-        At.mask = pt, At.target = ht, At.currentTarget = Lt, At.skipNextObservers = !1, At.lastReturnValue = tt, At.userInfo = Rt;
-        for (const bt of this._observers)
-          if (!bt._willBeUnregistered && (bt.mask & pt && (bt.unregisterOnNextCall && this._deferUnregister(bt), bt.scope ? At.lastReturnValue = bt.callback.apply(bt.scope, [tt, At]) : At.lastReturnValue = bt.callback(tt, At)), At.skipNextObservers)) return !1;
+      notifyObservers(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          eN = arguments.length > 2 ? arguments[2] : void 0,
+          tN = arguments.length > 3 ? arguments[3] : void 0,
+          ON = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = NN), !this._observers.length) return !0;
+        const VN = this._eventState;
+        VN.mask = nN, VN.target = eN, VN.currentTarget = tN, VN.skipNextObservers = !1, VN.lastReturnValue = NN, VN.userInfo = ON;
+        for (const uN of this._observers)
+          if (!uN._willBeUnregistered && (uN.mask & nN && (uN.unregisterOnNextCall && this._deferUnregister(uN), uN.scope ? VN.lastReturnValue = uN.callback.apply(uN.scope, [NN, VN]) : VN.lastReturnValue = uN.callback(NN, VN)), VN.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = pt), tt._willBeUnregistered) return;
-        const Lt = this._eventState;
-        Lt.mask = ht, Lt.skipNextObservers = !1, tt.unregisterOnNextCall && this._deferUnregister(tt), tt.callback(pt, Lt)
+      notifyObserver(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = nN), NN._willBeUnregistered) return;
+        const tN = this._eventState;
+        tN.mask = eN, tN.skipNextObservers = !1, NN.unregisterOnNextCall && this._deferUnregister(NN), NN.callback(nN, tN)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const tt = this._observers.pop();
-          tt && (tt._remove = null)
+          const NN = this._observers.pop();
+          NN && (NN._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -2905,17 +2905,17 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const tt = new bt;
-        return tt._observers = this._observers.slice(0), tt
+        const NN = new uN;
+        return NN._observers = this._observers.slice(0), NN
       }
       hasSpecificMask() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const pt of this._observers)
-          if (pt.mask & tt || pt.mask === tt) return !0;
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const nN of this._observers)
+          if (nN.mask & NN || nN.mask === NN) return !0;
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

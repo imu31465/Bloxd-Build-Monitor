@@ -1,84 +1,84 @@
 export const id = 244;
 export const ids = [244, 245];
 export const modules = {
-  37199: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      reportJsMainStall: () => Ut,
-      resetJsMainStallReport: () => Gt
+  37229: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      reportJsMainStall: () => KN,
+      resetJsMainStallReport: () => HN
     });
-    var Lt = ht(37208),
-      Rt = ht(2215),
-      At = ht(37216);
-    let bt = !1;
+    var tN = eN(37233),
+      ON = eN(2196),
+      VN = eN(37238);
+    let uN = !1;
 
-    function Ut(tt, pt, ht, Ut) {
-      bt || (bt = !0, (0, Rt.reportClientError)("wasm_load", (0, At.c)(tt, pt, ht, Ut, (0, At.d)()), "JS-mainStall", !0, Lt.CAPPED_COUNTS_VISIT_CAP))
+    function KN(NN, nN, eN, KN) {
+      uN || (uN = !0, (0, ON.reportClientError)("wasm_load", (0, VN.d)(NN, nN, eN, KN, (0, VN.f)()), "JS-mainStall", !0, tN.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function Gt() {
-      bt = !1
+    function HN() {
+      uN = !1
     }
   },
-  37216: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ut,
-      d: () => bt
+  37238: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => KN,
+      f: () => uN
     });
-    var Lt = ht(900),
-      Rt = ht(776),
-      At = ht(37222);
+    var tN = eN(921),
+      ON = eN(812),
+      VN = eN(37240);
 
-    function bt() {
-      var tt, pt, ht;
-      return null !== (tt = (0, Lt.k)(null !== (pt = null === (ht = (0, Rt.n)()) || void 0 === ht ? void 0 : ht.renderer) && void 0 !== pt ? pt : null, (0, Rt.k)())) && void 0 !== tt ? tt : "unknown"
+    function uN() {
+      var NN, nN, eN;
+      return null !== (NN = (0, tN.o)(null !== (nN = null === (eN = (0, ON.m)()) || void 0 === eN ? void 0 : eN.renderer) && void 0 !== nN ? nN : null, (0, ON.k)())) && void 0 !== NN ? NN : "unknown"
     }
 
-    function Ut(tt, pt, ht, Lt, Rt) {
-      const bt = null === pt ? "untimed" : `${Math.round(pt)} ms`;
-      return `frames stalled, ${ht}, gpu ${(0,At.d)(Rt)}, blocking ${bt}, drawn ${Math.round(tt)} ms apart, timers ${Lt.timers}, timer gap ${Math.round(Lt.longestGapMs)} ms`
+    function KN(NN, nN, eN, tN, ON) {
+      const uN = null === nN ? "untimed" : `${Math.round(nN)} ms`;
+      return `frames stalled, ${eN}, gpu ${(0,VN.b)(ON)}, blocking ${uN}, drawn ${Math.round(NN)} ms apart, timers ${tN.timers}, timer gap ${Math.round(tN.longestGapMs)} ms`
     }
   },
-  37208: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CAPPED_COUNTS_VISIT_CAP: () => At,
-      reportCappedWasmFailure: () => Gt,
-      reportUncappedWasmFailure: () => Ut,
-      reportWasmCrash: () => Rt,
-      reportWasmFailure: () => bt
+  37233: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      CAPPED_COUNTS_VISIT_CAP: () => VN,
+      reportCappedWasmFailure: () => HN,
+      reportUncappedWasmFailure: () => KN,
+      reportWasmCrash: () => ON,
+      reportWasmFailure: () => uN
     });
-    var Lt = ht(2215);
+    var tN = eN(2196);
 
-    function Rt(tt) {
-      (0, Lt.reportClientError)("wasm_load", tt.message, tt.code)
+    function ON(NN) {
+      (0, tN.reportClientError)("wasm_load", NN.message, NN.code)
     }
-    const At = Lt.MAX_ERRORS_PER_VISIT - 4;
+    const VN = tN.MAX_ERRORS_PER_VISIT - 4;
 
-    function bt(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, Lt.MAX_ERRORS_PER_VISIT, {
-        context: Rt
+    function uN(NN, nN, eN, ON) {
+      (0, tN.reportClientError)(NN, nN, eN, !1, tN.MAX_ERRORS_PER_VISIT, {
+        context: ON
       })
     }
 
-    function Ut(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, 1 / 0, {
-        context: Rt
+    function KN(NN, nN, eN, ON) {
+      (0, tN.reportClientError)(NN, nN, eN, !1, 1 / 0, {
+        context: ON
       })
     }
 
-    function Gt(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, At, {
-        context: Rt
+    function HN(NN, nN, eN, ON) {
+      (0, tN.reportClientError)(NN, nN, eN, !1, VN, {
+        context: ON
       })
     }
   },
-  37222: (tt, pt, ht) => {
-    function Lt(tt) {
-      return String(tt).replace(/\d/g, (tt => String.fromCharCode(97 + Number(tt))))
+  37240: (NN, nN, eN) => {
+    function tN(NN) {
+      return String(NN).replace(/\d/g, (NN => String.fromCharCode(97 + Number(NN))))
     }
-    ht.d(pt, {
-      d: () => Lt
+    eN.d(nN, {
+      b: () => tN
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

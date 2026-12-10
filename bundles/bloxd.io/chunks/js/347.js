@@ -1,121 +1,121 @@
 export const id = 347;
 export const ids = [347];
 export const modules = {
-  45451: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt,
-      h: () => Ut,
-      j: () => bt
+  45365: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => HN,
+      e: () => KN,
+      g: () => uN
     });
-    var Lt = ht(45455),
-      Rt = ht(7139),
-      At = ht(45460);
+    var tN = eN(45371),
+      ON = eN(7215),
+      VN = eN(45378);
 
-    function bt(tt) {
-      return tt.payloadKind === Rt.nc.Msgpack ? (0, Lt.c)(tt.payload) : void 0
+    function uN(NN) {
+      return NN.payloadKind === ON.kc.Msgpack ? (0, tN.c)(NN.payload) : void 0
     }
 
-    function Ut(tt, pt) {
-      if (pt.payloadKind === Rt.nc.Bytes || pt.payloadKind === Rt.nc.MsgpackBin) return (0, At.e)(tt, pt.payload)
+    function KN(NN, nN) {
+      if (nN.payloadKind === ON.kc.Bytes || nN.payloadKind === ON.kc.MsgpackBin) return (0, VN.b)(NN, nN.payload)
     }
 
-    function Gt(tt) {
-      return null !== tt && "object" === typeof tt
+    function HN(NN) {
+      return null !== NN && "object" === typeof NN
     }
   },
-  45463: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => mt,
-      f: () => Tt,
-      i: () => Ot,
-      m: () => kt,
-      q: () => Kt
+  45381: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => rN,
+      f: () => dN,
+      h: () => LN,
+      l: () => fN,
+      p: () => TN
     });
-    var Lt = ht(7139),
-      Rt = ht(40049);
-    const At = new Map,
-      bt = new Set,
-      Ut = new Set;
-    let Gt = 0,
-      et = 0;
+    var tN = eN(7215),
+      ON = eN(40038);
+    const VN = new Map,
+      uN = new Set,
+      KN = new Set;
+    let HN = 0,
+      FN = 0;
 
-    function kt(tt, pt) {
-      let ht = At.get(tt);
-      return ht || (ht = new Set, At.set(tt, ht)), ht.add(pt), () => {
-        ht.delete(pt)
+    function fN(NN, nN) {
+      let eN = VN.get(NN);
+      return eN || (eN = new Set, VN.set(NN, eN)), eN.add(nN), () => {
+        eN.delete(nN)
       }
     }
 
-    function mt() {
-      return 0 !== Gt
+    function rN() {
+      return 0 !== HN
     }
 
-    function Tt(tt) {
-      return bt.add(tt), () => {
-        bt.delete(tt)
+    function dN(NN) {
+      return uN.add(NN), () => {
+        uN.delete(NN)
       }
     }
 
-    function Ot(tt) {
-      return Ut.add(tt), () => {
-        Ut.delete(tt)
+    function LN(NN) {
+      return KN.add(NN), () => {
+        KN.delete(NN)
       }
     }
-    const rt = "A raw message listener threw";
+    const BN = "A raw message listener threw";
 
-    function ft(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt;
-      for (const Lt of pt) try {
-        Lt()
-      } catch (ht) {
-        tt ? (0, Rt.m)(ht, rt) : console.error(rt, ht)
+    function jN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN;
+      for (const tN of nN) try {
+        tN()
+      } catch (eN) {
+        NN ? (0, ON.i)(eN, BN) : console.error(BN, eN)
       }
     }
-    const Kt = {
-      fire: function(tt) {
-        if ("connection" === tt.type) {
-          const pt = tt.phase === Lt.D.Activated && tt.conn !== Gt && tt.conn > et,
-            ht = (tt.phase === Lt.D.Left || tt.phase === Lt.D.Closed) && tt.conn === Gt;
-          return void(pt || ht ? (Gt = pt ? tt.conn : 0, ft(!0)) : tt.phase === Lt.D.Resumed && 0 !== Gt && tt.conn > et && (Gt = tt.conn, ft(!0, Ut)))
+    const TN = {
+      fire: function(NN) {
+        if ("connection" === NN.type) {
+          const nN = NN.phase === tN.B.Activated && NN.conn !== HN && NN.conn > FN,
+            eN = (NN.phase === tN.B.Left || NN.phase === tN.B.Closed) && NN.conn === HN;
+          return void(nN || eN ? (HN = nN ? NN.conn : 0, jN(!0)) : NN.phase === tN.B.Resumed && 0 !== HN && NN.conn > FN && (HN = NN.conn, jN(!0, KN)))
         }
-        const pt = At.get(tt.Jk);
-        if (pt && tt.conn === Gt && 0 !== Gt)
-          for (const Lt of pt) try {
-            Lt(tt)
-          } catch (ht) {
-            (0, Rt.m)(ht, rt)
+        const nN = VN.get(NN.tr);
+        if (nN && NN.conn === HN && 0 !== HN)
+          for (const tN of nN) try {
+            tN(NN)
+          } catch (eN) {
+            (0, ON.i)(eN, BN)
           }
       },
-      close: function(tt) {
-        et = Math.max(et, tt, Gt), 0 !== Gt && (Gt = 0, ft(!1))
+      close: function(NN) {
+        FN = Math.max(FN, NN, HN), 0 !== HN && (HN = 0, jN(!1))
       }
     }
   },
-  45455: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt,
-      g: () => kt
+  45371: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => ON,
+      e: () => fN
     });
-    const Lt = new TextDecoder;
+    const tN = new TextDecoder;
 
-    function Rt(tt) {
-      const pt = new At(tt),
-        ht = pt.value();
-      if (pt.at !== tt.length) throw new Error(`msgpack: ${tt.length-pt.at} bytes after the value`);
-      return ht
+    function ON(NN) {
+      const nN = new VN(NN),
+        eN = nN.value();
+      if (nN.at !== NN.length) throw new Error(`msgpack: ${NN.length-nN.at} bytes after the value`);
+      return eN
     }
-    class At {
-      constructor(tt) {
-        this.bytes = tt, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(tt.buffer, tt.byteOffset, tt.byteLength)
+    class VN {
+      constructor(NN) {
+        this.bytes = NN, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(NN.buffer, NN.byteOffset, NN.byteLength)
       }
       value() {
-        const tt = this.u8();
-        if (tt <= 127) return tt;
-        if (tt >= 224) return tt - 256;
-        if (tt >= 128 && tt <= 143) return this.map(15 & tt);
-        if (tt >= 144 && tt <= 159) return this.array(15 & tt);
-        if (tt >= 160 && tt <= 191) return this.str(31 & tt);
-        switch (tt) {
+        const NN = this.u8();
+        if (NN <= 127) return NN;
+        if (NN >= 224) return NN - 256;
+        if (NN >= 128 && NN <= 143) return this.map(15 & NN);
+        if (NN >= 144 && NN <= 159) return this.array(15 & NN);
+        if (NN >= 160 && NN <= 191) return this.str(31 & NN);
+        switch (NN) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${tt.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${NN.toString(16)} at ${this.at-1}`)
         }
       }
-      take(tt) {
-        const pt = this.at;
-        if (pt + tt > this.bytes.length) throw new Error(`msgpack: ${tt} bytes past the end at ${pt}`);
-        return this.at = pt + tt, pt
+      take(NN) {
+        const nN = this.at;
+        if (nN + NN > this.bytes.length) throw new Error(`msgpack: ${NN} bytes past the end at ${nN}`);
+        return this.at = nN + NN, nN
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,931 +196,931 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(tt) {
-        const pt = this.take(8);
-        return tt ? this.view.getBigInt64(pt, !1) : this.view.getBigUint64(pt, !1)
+      int64(NN) {
+        const nN = this.take(8);
+        return NN ? this.view.getBigInt64(nN, !1) : this.view.getBigUint64(nN, !1)
       }
-      str(tt) {
-        const pt = this.take(tt),
-          ht = this.bytes;
-        if (tt < 16) {
-          let Rt = "";
-          for (let At = pt; At < pt + tt; At++) {
-            const bt = ht[At];
-            if (bt >= 128) return Lt.decode(ht.subarray(pt, pt + tt));
-            Rt += String.fromCharCode(bt)
+      str(NN) {
+        const nN = this.take(NN),
+          eN = this.bytes;
+        if (NN < 16) {
+          let ON = "";
+          for (let VN = nN; VN < nN + NN; VN++) {
+            const uN = eN[VN];
+            if (uN >= 128) return tN.decode(eN.subarray(nN, nN + NN));
+            ON += String.fromCharCode(uN)
           }
-          return Rt
+          return ON
         }
-        return Lt.decode(ht.subarray(pt, pt + tt))
+        return tN.decode(eN.subarray(nN, nN + NN))
       }
-      bin(tt) {
-        const pt = this.take(tt);
-        return this.bytes.subarray(pt, pt + tt)
+      bin(NN) {
+        const nN = this.take(NN);
+        return this.bytes.subarray(nN, nN + NN)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(tt) {
+      array(NN) {
         this.enter();
-        const pt = [];
-        for (let ht = 0; ht < tt; ht++) pt.push(this.value());
-        return this.depth--, pt
+        const nN = [];
+        for (let eN = 0; eN < NN; eN++) nN.push(this.value());
+        return this.depth--, nN
       }
-      map(tt) {
+      map(NN) {
         this.enter();
-        const pt = {};
-        for (let ht = 0; ht < tt; ht++) {
-          const tt = this.value(),
-            ht = this.value();
-          pt["__proto__" === tt ? "__proto_" : String(tt)] = ht
+        const nN = {};
+        for (let eN = 0; eN < NN; eN++) {
+          const NN = this.value(),
+            eN = this.value();
+          nN["__proto__" === NN ? "__proto_" : String(NN)] = eN
         }
-        return this.depth--, pt
+        return this.depth--, nN
       }
-      ext(tt) {
-        const pt = this.view.getInt8(this.take(1)),
-          ht = this.take(tt);
-        if (0 !== pt) {
-          if (-1 === pt) {
-            if (1 === tt) return new Date(NaN);
-            if (4 === tt) return new Date(1e3 * this.view.getUint32(ht, !1));
-            if (8 === tt) {
-              const tt = this.view.getUint32(ht, !1),
-                pt = tt >>> 2,
-                Lt = 4294967296 * (3 & tt) + this.view.getUint32(ht + 4, !1);
-              return new Date(1e3 * Lt + pt / 1e6)
+      ext(NN) {
+        const nN = this.view.getInt8(this.take(1)),
+          eN = this.take(NN);
+        if (0 !== nN) {
+          if (-1 === nN) {
+            if (1 === NN) return new Date(NaN);
+            if (4 === NN) return new Date(1e3 * this.view.getUint32(eN, !1));
+            if (8 === NN) {
+              const NN = this.view.getUint32(eN, !1),
+                nN = NN >>> 2,
+                tN = 4294967296 * (3 & NN) + this.view.getUint32(eN + 4, !1);
+              return new Date(1e3 * tN + nN / 1e6)
             }
-            if (12 === tt) {
-              const tt = this.view.getUint32(ht, !1),
-                pt = 4294967296 * this.view.getInt32(ht + 4, !1) + this.view.getUint32(ht + 8, !1);
-              return new Date(1e3 * pt + tt / 1e6)
+            if (12 === NN) {
+              const NN = this.view.getUint32(eN, !1),
+                nN = 4294967296 * this.view.getInt32(eN + 4, !1) + this.view.getUint32(eN + 8, !1);
+              return new Date(1e3 * nN + NN / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${pt} of ${tt} bytes`)
+          throw new Error(`msgpack: ext type ${nN} of ${NN} bytes`)
         }
       }
     }
-    const bt = new TextEncoder,
-      Ut = -(2n ** 63n),
-      Gt = 2n ** 63n - 1n,
-      et = 2n ** 64n - 1n;
+    const uN = new TextEncoder,
+      KN = -(2n ** 63n),
+      HN = 2n ** 63n - 1n,
+      FN = 2n ** 64n - 1n;
 
-    function kt(tt) {
-      const pt = new mt;
-      return pt.value(tt, 0), pt.bytes()
+    function fN(NN) {
+      const nN = new rN;
+      return nN.value(NN, 0), nN.bytes()
     }
-    class mt {
+    class rN {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(tt, pt) {
-        if (pt > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof tt) {
+      value(NN, nN) {
+        if (nN > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof NN) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(tt ? 195 : 194);
+            return void this.u8(NN ? 195 : 194);
           case "number":
-            return void this.number(tt);
+            return void this.number(NN);
           case "bigint":
-            return void this.bigint(tt);
+            return void this.bigint(NN);
           case "string":
-            return void this.string(tt);
+            return void this.string(NN);
           case "object":
-            if (null === tt) this.u8(192);
-            else if (tt instanceof Uint8Array) this.head(tt.length, 196, -1, 197, 198), this.room(tt.length), this.buf.set(tt, this.at), this.at += tt.length;
-            else if (Array.isArray(tt)) {
-              this.head(tt.length, 220, 144, 220, 221);
-              for (const ht of tt) this.value(ht, pt + 1)
+            if (null === NN) this.u8(192);
+            else if (NN instanceof Uint8Array) this.head(NN.length, 196, -1, 197, 198), this.room(NN.length), this.buf.set(NN, this.at), this.at += NN.length;
+            else if (Array.isArray(NN)) {
+              this.head(NN.length, 220, 144, 220, 221);
+              for (const eN of NN) this.value(eN, nN + 1)
             } else {
-              var ht, Lt;
-              if (Object.getPrototypeOf(tt) !== Object.prototype && null !== Object.getPrototypeOf(tt)) throw new Error(`msgpack: can't encode a ${null!==(ht=null===(Lt=tt.constructor)||void 0===Lt?void 0:Lt.name)&&void 0!==ht?ht:"object"}`);
+              var eN, tN;
+              if (Object.getPrototypeOf(NN) !== Object.prototype && null !== Object.getPrototypeOf(NN)) throw new Error(`msgpack: can't encode a ${null!==(eN=null===(tN=NN.constructor)||void 0===tN?void 0:tN.name)&&void 0!==eN?eN:"object"}`);
               {
-                const ht = Object.keys(tt);
-                this.head(ht.length, 222, 128, 222, 223);
-                for (const Lt of ht) this.string(Lt), this.value(tt[Lt], pt + 1)
+                const eN = Object.keys(NN);
+                this.head(eN.length, 222, 128, 222, 223);
+                for (const tN of eN) this.string(tN), this.value(NN[tN], nN + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof tt)
+            throw new Error("msgpack: can't encode a " + typeof NN)
         }
       }
-      number(tt) {
-        Number.isInteger(tt) && tt >= -2147483648 && tt <= 4294967295 ? tt >= 0 ? tt < 128 ? this.u8(tt) : tt < 256 ? (this.u8(204), this.u8(tt)) : tt < 65536 ? (this.u8(205), this.u16(tt)) : (this.u8(206), this.u32(tt)) : tt >= -32 ? this.u8(tt + 256) : tt >= -128 ? (this.u8(208), this.u8(tt + 256)) : tt >= -32768 ? (this.u8(209), this.u16(tt + 65536)) : (this.u8(210), this.u32(tt >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, tt, !1), this.at += 8)
+      number(NN) {
+        Number.isInteger(NN) && NN >= -2147483648 && NN <= 4294967295 ? NN >= 0 ? NN < 128 ? this.u8(NN) : NN < 256 ? (this.u8(204), this.u8(NN)) : NN < 65536 ? (this.u8(205), this.u16(NN)) : (this.u8(206), this.u32(NN)) : NN >= -32 ? this.u8(NN + 256) : NN >= -128 ? (this.u8(208), this.u8(NN + 256)) : NN >= -32768 ? (this.u8(209), this.u16(NN + 65536)) : (this.u8(210), this.u32(NN >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, NN, !1), this.at += 8)
       }
-      bigint(tt) {
-        const pt = tt >= Ut && tt <= Gt;
-        if (!pt && (tt < 0n || tt > et)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(pt ? 211 : 207), this.room(8), pt ? this.view.setBigInt64(this.at, tt, !1) : this.view.setBigUint64(this.at, tt, !1), this.at += 8
+      bigint(NN) {
+        const nN = NN >= KN && NN <= HN;
+        if (!nN && (NN < 0n || NN > FN)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(nN ? 211 : 207), this.room(8), nN ? this.view.setBigInt64(this.at, NN, !1) : this.view.setBigUint64(this.at, NN, !1), this.at += 8
       }
-      string(tt) {
-        const pt = bt.encode(tt);
-        this.head(pt.length, 217, 160, 218, 219), this.room(pt.length), this.buf.set(pt, this.at), this.at += pt.length
+      string(NN) {
+        const nN = uN.encode(NN);
+        this.head(nN.length, 217, 160, 218, 219), this.room(nN.length), this.buf.set(nN, this.at), this.at += nN.length
       }
-      head(tt, pt, ht, Lt, Rt) {
-        ht >= 0 && tt < (160 === ht ? 32 : 16) ? this.u8(ht | tt) : pt !== Lt && tt < 256 ? (this.u8(pt), this.u8(tt)) : tt < 65536 ? (this.u8(Lt), this.u16(tt)) : (this.u8(Rt), this.u32(tt))
+      head(NN, nN, eN, tN, ON) {
+        eN >= 0 && NN < (160 === eN ? 32 : 16) ? this.u8(eN | NN) : nN !== tN && NN < 256 ? (this.u8(nN), this.u8(NN)) : NN < 65536 ? (this.u8(tN), this.u16(NN)) : (this.u8(ON), this.u32(NN))
       }
-      room(tt) {
-        if (this.at + tt <= this.buf.length) return;
-        let pt = 2 * this.buf.length;
-        for (; pt < this.at + tt;) pt *= 2;
-        const ht = new Uint8Array(pt);
-        ht.set(this.buf.subarray(0, this.at)), this.buf = ht, this.view = new DataView(ht.buffer)
+      room(NN) {
+        if (this.at + NN <= this.buf.length) return;
+        let nN = 2 * this.buf.length;
+        for (; nN < this.at + NN;) nN *= 2;
+        const eN = new Uint8Array(nN);
+        eN.set(this.buf.subarray(0, this.at)), this.buf = eN, this.view = new DataView(eN.buffer)
       }
-      u8(tt) {
-        this.room(1), this.buf[this.at++] = tt
+      u8(NN) {
+        this.room(1), this.buf[this.at++] = NN
       }
-      u16(tt) {
-        this.room(2), this.view.setUint16(this.at, tt, !1), this.at += 2
+      u16(NN) {
+        this.room(2), this.view.setUint16(this.at, NN, !1), this.at += 2
       }
-      u32(tt) {
-        this.room(4), this.view.setUint32(this.at, tt, !1), this.at += 4
+      u32(NN) {
+        this.room(4), this.view.setUint32(this.at, NN, !1), this.at += 4
       }
     }
   },
-  45460: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt
+  45378: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => uN
     });
-    var Lt = ht(45445);
-    const Rt = new TextDecoder("utf-8", {
+    var tN = eN(45358);
+    const ON = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class At {
-      constructor(tt) {
-        this.buf = tt, this.at = 0, this.view = null
+    class VN {
+      constructor(NN) {
+        this.buf = NN, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let tt = this.u8(),
-          pt = 127 & tt,
-          ht = 128;
-        for (; 128 & tt;) {
-          if (ht > 2 ** 63) throw new RangeError("avro: varint too long");
-          tt = this.u8(), pt += (127 & tt) * ht, ht *= 128
+        let NN = this.u8(),
+          nN = 127 & NN,
+          eN = 128;
+        for (; 128 & NN;) {
+          if (eN > 2 ** 63) throw new RangeError("avro: varint too long");
+          NN = this.u8(), nN += (127 & NN) * eN, eN *= 128
         }
-        return pt % 2 === 1 ? -(pt + 1) / 2 : pt / 2
+        return nN % 2 === 1 ? -(nN + 1) / 2 : nN / 2
       }
       float() {
-        const tt = this.take(4);
-        return this.floats().getFloat32(tt, !0)
+        const NN = this.take(4);
+        return this.floats().getFloat32(NN, !0)
       }
       double() {
-        const tt = this.take(8);
-        return this.floats().getFloat64(tt, !0)
+        const NN = this.take(8);
+        return this.floats().getFloat64(NN, !0)
       }
       str() {
-        const tt = this.size(),
-          pt = this.take(tt),
-          ht = pt + tt;
-        if (tt <= 32) {
-          let tt = "";
-          for (let Lt = pt; Lt < ht; Lt++) {
-            const At = this.buf[Lt];
-            if (At >= 128) return Rt.decode(this.buf.subarray(pt, ht));
-            tt += String.fromCharCode(At)
+        const NN = this.size(),
+          nN = this.take(NN),
+          eN = nN + NN;
+        if (NN <= 32) {
+          let NN = "";
+          for (let tN = nN; tN < eN; tN++) {
+            const VN = this.buf[tN];
+            if (VN >= 128) return ON.decode(this.buf.subarray(nN, eN));
+            NN += String.fromCharCode(VN)
           }
-          return tt
+          return NN
         }
-        return Rt.decode(this.buf.subarray(pt, ht))
+        return ON.decode(this.buf.subarray(nN, eN))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(tt) {
-        const pt = this.take(tt);
-        return this.buf.slice(pt, pt + tt)
+      fixed(NN) {
+        const nN = this.take(NN);
+        return this.buf.slice(nN, nN + NN)
       }
-      index(tt) {
-        const pt = this.long();
-        if (!(pt >= 0 && pt < tt)) throw new RangeError(`avro: index ${pt} of ${tt}`);
-        return pt
+      index(NN) {
+        const nN = this.long();
+        if (!(nN >= 0 && nN < NN)) throw new RangeError(`avro: index ${nN} of ${NN}`);
+        return nN
       }
-      rm(tt) {
-        const pt = [];
-        for (let ht = this.long(); 0 !== ht; ht = this.long()) {
-          ht = this.block(ht);
-          for (let Lt = 0; Lt < ht; Lt++) pt.push(tt(this))
+      Rr(NN) {
+        const nN = [];
+        for (let eN = this.long(); 0 !== eN; eN = this.long()) {
+          eN = this.block(eN);
+          for (let tN = 0; tN < eN; tN++) nN.push(NN(this))
         }
-        return pt
+        return nN
       }
-      map(tt) {
-        const pt = {};
-        for (let ht = this.long(); 0 !== ht; ht = this.long()) {
-          ht = this.block(ht);
-          for (let Lt = 0; Lt < ht; Lt++) {
-            pt[this.str()] = tt(this)
+      map(NN) {
+        const nN = {};
+        for (let eN = this.long(); 0 !== eN; eN = this.long()) {
+          eN = this.block(eN);
+          for (let tN = 0; tN < eN; tN++) {
+            nN[this.str()] = NN(this)
           }
         }
-        return pt
+        return nN
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(tt) {
-        let pt = tt;
-        if (pt < 0 && (pt = -pt, this.long()), pt > this.buf.length - this.at) throw new RangeError(`avro: block of ${pt} items in ${this.buf.length-this.at} bytes`);
-        return pt
+      block(NN) {
+        let nN = NN;
+        if (nN < 0 && (nN = -nN, this.long()), nN > this.buf.length - this.at) throw new RangeError(`avro: block of ${nN} items in ${this.buf.length-this.at} bytes`);
+        return nN
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const tt = this.long();
-        if (tt < 0) throw new RangeError(`avro: length ${tt}`);
-        return tt
+        const NN = this.long();
+        if (NN < 0) throw new RangeError(`avro: length ${NN}`);
+        return NN
       }
       u8() {
-        const tt = this.buf[this.at];
-        if (void 0 === tt) throw new RangeError("avro: truncated");
-        return this.at++, tt
+        const NN = this.buf[this.at];
+        if (void 0 === NN) throw new RangeError("avro: truncated");
+        return this.at++, NN
       }
-      take(tt) {
-        const pt = this.at;
-        if (tt > this.buf.length - pt) throw new RangeError("avro: truncated");
-        return this.at = pt + tt, pt
+      take(NN) {
+        const nN = this.at;
+        if (NN > this.buf.length - nN) throw new RangeError("avro: truncated");
+        return this.at = nN + NN, nN
       }
     }
 
-    function bt(tt, pt) {
-      const ht = new At(pt),
-        Rt = (0, Lt.jb)(tt, ht);
-      return ht.end(), Rt
+    function uN(NN, nN) {
+      const eN = new VN(nN),
+        ON = (0, tN.hb)(NN, eN);
+      return eN.end(), ON
     }
   },
-  45445: (tt, pt, ht) => {
-    ht.d(pt, {
-      D: () => jt,
-      G: () => Rt,
-      H: () => Ut,
-      I: () => Ot,
-      K: () => Mt,
-      M: () => Dt,
-      N: () => Yt,
-      P: () => kt,
-      T: () => mt,
-      W: () => Ct,
-      _: () => rt,
-      ab: () => ot,
-      db: () => ft,
-      e: () => Qt,
-      g: () => Kt,
-      hb: () => Gt,
-      i: () => it,
-      jb: () => lt,
-      k: () => qt,
-      m: () => Bt,
-      o: () => Lt,
-      p: () => At,
-      t: () => It,
-      v: () => Tt,
-      y: () => et,
-      z: () => bt
+  45358: (NN, nN, eN) => {
+    eN.d(nN, {
+      A: () => FN,
+      B: () => uN,
+      D: () => GN,
+      G: () => ON,
+      I: () => KN,
+      L: () => LN,
+      P: () => ZN,
+      S: () => wN,
+      T: () => JN,
+      U: () => fN,
+      V: () => rN,
+      W: () => bN,
+      _: () => BN,
+      cb: () => XN,
+      e: () => gN,
+      eb: () => jN,
+      gb: () => HN,
+      hb: () => sN,
+      i: () => TN,
+      m: () => hN,
+      n: () => RN,
+      o: () => iN,
+      r: () => tN,
+      u: () => VN,
+      w: () => YN,
+      x: () => dN
     });
-    const Lt = 2,
-      Rt = 12,
-      At = 27,
-      bt = 40,
-      Ut = 52,
-      Gt = 59,
-      et = 63,
-      kt = 83,
-      mt = 84,
-      Tt = 89,
-      Ot = 91,
-      rt = 93,
-      ft = 94,
-      Kt = 95,
-      it = 97,
-      qt = 101,
-      ot = 102,
-      It = 73,
-      Qt = 16,
-      Yt = 86,
-      Bt = 60,
-      Dt = 17,
-      Mt = 56,
-      Ct = 100,
-      jt = 81;
+    const tN = 2,
+      ON = 12,
+      VN = 27,
+      uN = 40,
+      KN = 52,
+      HN = 59,
+      FN = 63,
+      fN = 83,
+      rN = 84,
+      dN = 89,
+      LN = 91,
+      BN = 93,
+      jN = 94,
+      TN = 95,
+      hN = 97,
+      RN = 101,
+      XN = 102,
+      YN = 73,
+      gN = 16,
+      JN = 86,
+      iN = 60,
+      wN = 17,
+      ZN = 56,
+      bN = 100,
+      GN = 81;
 
-    function lt(tt, pt) {
-      switch (tt) {
-        case Lt:
-          return function(tt) {
+    function sN(NN, nN) {
+      switch (NN) {
+        case tN:
+          return function(NN) {
             return {
-              lA: zt(tt),
-              XA: tt.float(),
-              sA: tt.long()
+              DV: mN(NN),
+              pV: NN.float(),
+              vV: NN.long()
             }
-          }(pt);
-        case Rt:
-          return function(tt) {
+          }(nN);
+        case ON:
+          return function(NN) {
             return {
-              ct: ut(tt),
-              zt: ut(tt)
+              QN: MN(NN),
+              lN: MN(NN)
             }
-          }(pt);
-        case At:
-          return function(tt) {
+          }(nN);
+        case VN:
+          return function(NN) {
             return {
-              Zh: tt.bool(),
-              yh: ut(tt)
+              ke: NN.bool(),
+              Ue: MN(NN)
             }
-          }(pt);
-        case bt:
-          return pt.str();
-        case Ut:
-          return function(tt) {
+          }(nN);
+        case uN:
+          return nN.str();
+        case KN:
+          return function(NN) {
             return {
-              id: tt.long(),
-              DR: Up(tt)
+              id: NN.long(),
+              CO: un(NN)
             }
-          }(pt);
-        case Gt:
-          return function(tt) {
+          }(nN);
+        case HN:
+          return function(NN) {
             return {
-              uh: ut(tt),
-              Ph: ep(tt)
+              Me: MN(NN),
+              De: Hn(NN)
             }
-          }(pt);
-        case et:
-          return pt.str();
-        case kt:
-        case mt:
-          return pt.long();
-        case Tt:
-          return function(tt) {
+          }(nN);
+        case FN:
+          return nN.str();
+        case fN:
+        case rN:
+          return nN.long();
+        case dN:
+          return function(NN) {
             return {
-              eL: tt.long(),
-              kL: tt.bool(),
-              mL: tt.float()
+              rt: NN.long(),
+              dt: NN.bool(),
+              Lt: NN.float()
             }
-          }(pt);
-        case Ot:
-          return pt.long();
-        case rt:
-          return function(tt) {
+          }(nN);
+        case LN:
+          return nN.long();
+        case BN:
+          return function(NN) {
             return {
-              Bt: tt.bool(),
-              Dt: Tp(tt)
+              hN: NN.bool(),
+              RN: rn(NN)
             }
-          }(pt);
-        case ft:
-          return function(tt) {
+          }(nN);
+        case jN:
+          return function(NN) {
             return {
-              id: tt.str(),
-              position: mp(tt),
-              Et: Op(tt),
-              style: Zt(tt),
-              pp: tt.bool()
+              id: NN.str(),
+              position: fn(NN),
+              xN: dn(NN),
+              style: kN(NN),
+              mN: NN.bool()
             }
-          }(pt);
-        case Kt:
-          return function(tt) {
+          }(nN);
+        case TN:
+          return function(NN) {
             return {
-              id: ut(tt)
+              id: MN(NN)
             }
-          }(pt);
-        case it:
-          return function(tt) {
+          }(nN);
+        case hN:
+          return function(NN) {
             return {
-              GR: tt.long(),
-              eR: tt.str(),
-              kR: Ap(tt),
-              mR: Ap(tt),
-              rR: ut(tt),
-              fR: ut(tt),
-              KR: ut(tt),
-              iR: ut(tt),
-              qR: ut(tt),
-              oR: Ap(tt),
-              IR: Ap(tt),
-              QR: ut(tt),
-              YR: ut(tt),
-              BR: ut(tt)
+              RO: NN.long(),
+              XO: NN.str(),
+              YO: On(NN),
+              gO: On(NN),
+              JO: MN(NN),
+              iO: MN(NN),
+              wO: MN(NN),
+              ZO: MN(NN),
+              bO: MN(NN),
+              GO: On(NN),
+              sO: On(NN),
+              cO: MN(NN),
+              oO: MN(NN),
+              yO: MN(NN)
             }
-          }(pt);
-        case qt:
-          return pt.str();
-        case ot:
-          return pt.long();
-        case It:
-          return function(tt) {
+          }(nN);
+        case RN:
+          return nN.str();
+        case XN:
+          return nN.long();
+        case YN:
+          return function(NN) {
             return {
-              mA: tt.long(),
-              TA: tt.str(),
-              OA: tt.float()
+              RV: NN.long(),
+              XV: NN.str(),
+              YV: NN.float()
             }
-          }(pt);
-        case Qt:
-          return function(tt) {
+          }(nN);
+        case gN:
+          return function(NN) {
             return {
-              JL: tt.bool(),
-              tR: ut(tt),
-              pR: tt.str(),
-              hR: fp(tt),
-              LR: fp(tt),
-              RR: tt.bool(),
-              AR: tt.long(),
-              bR: Kp(tt)
+              HO: NN.bool(),
+              FO: MN(NN),
+              fO: NN.str(),
+              rO: Bn(NN),
+              dO: Bn(NN),
+              LO: NN.bool(),
+              BO: NN.long(),
+              jO: jn(NN)
             }
-          }(pt);
-        case Yt:
-          return function(tt) {
+          }(nN);
+        case JN:
+          return function(NN) {
             return {
-              yA: ut(tt)
+              mV: MN(NN)
             }
-          }(pt);
-        case Bt:
-          return function(tt) {
+          }(nN);
+        case iN:
+          return function(NN) {
             return {
-              Ch: tt.str(),
-              jh: tt.str(),
-              Xh: ip(tt),
-              sh: tt.str(),
-              dh: Jt(tt),
-              Wh: tt.float()
+              Ge: NN.str(),
+              se: NN.str(),
+              ce: Tn(NN),
+              oe: NN.str(),
+              ye: qN(NN),
+              Ce: NN.float()
             }
-          }(pt);
-        case Dt:
-          return function(tt) {
+          }(nN);
+        case wN:
+          return function(NN) {
             return {
-              Ch: tt.str(),
-              jh: tt.str(),
-              Xh: ip(tt)
+              Ge: NN.str(),
+              se: NN.str(),
+              ce: Tn(NN)
             }
-          }(pt);
-        case Mt:
-          return function(tt) {
-            return tt.rm(qp)
-          }(pt);
-        case Ct:
-          return function(tt) {
+          }(nN);
+        case ZN:
+          return function(NN) {
+            return NN.Rr(hn)
+          }(nN);
+        case bN:
+          return function(NN) {
             return {
-              NA: Ip(tt),
-              cA: wt(tt)
+              WV: Xn(NN),
+              eu: lN(NN)
             }
-          }(pt);
-        case jt:
-          return function(tt) {
+          }(nN);
+        case GN:
+          return function(NN) {
             return {
-              ep: tt.bool(),
-              kp: ut(tt),
-              mp: Yp(tt),
-              Op: vp(tt)
+              un: NN.bool(),
+              Kn: MN(NN),
+              Hn: gn(NN),
+              fn: Sn(NN)
             }
-          }(pt);
+          }(nN);
         default:
-          throw new Error(`no reader for to-client message ${tt}`)
+          throw new Error(`no reader for to-client message ${NN}`)
       }
     }
 
-    function Xt(tt) {
+    function cN(NN) {
       return {
-        entityName: tt.str()
+        entityName: NN.str()
       }
     }
 
-    function st(tt) {
-      const pt = tt.index(4);
-      return 0 === pt ? tt.str() : 1 === pt ? tt.long() : 2 === pt ? tt.bool() : Xt(tt)
+    function oN(NN) {
+      const nN = NN.index(4);
+      return 0 === nN ? NN.str() : 1 === nN ? NN.long() : 2 === nN ? NN.bool() : cN(NN)
     }
 
-    function dt(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return tt.map(st)
-      }(tt)
+    function yN(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
+        return NN.map(oN)
+      }(NN)
     }
 
-    function Wt(tt) {
+    function CN(NN) {
       return {
-        translationKey: tt.str(),
-        params: dt(tt)
+        translationKey: NN.str(),
+        params: yN(NN)
       }
     }
 
-    function ut(tt) {
-      return 0 === tt.index(2) ? null : tt.str()
+    function MN(NN) {
+      return 0 === NN.index(2) ? null : NN.str()
     }
 
-    function Pt(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function DN(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          color: ut(tt),
-          colour: ut(tt),
-          fontSize: ut(tt)
+          color: MN(NN),
+          colour: MN(NN),
+          fontSize: MN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function gt(tt) {
+    function pN(NN) {
       return {
-        icon: tt.str(),
-        style: Pt(tt)
+        icon: NN.str(),
+        style: DN(NN)
       }
     }
 
-    function Ft(tt) {
-      const pt = tt.index(3);
-      return 0 === pt ? {
-        string: tt.str()
-      } : 1 === pt ? {
-        styledEntityName: Xt(tt)
+    function vN(NN) {
+      const nN = NN.index(3);
+      return 0 === nN ? {
+        string: NN.str()
+      } : 1 === nN ? {
+        styledEntityName: cN(NN)
       } : {
-        styledTranslatedText: Wt(tt)
+        styledTranslatedText: CN(NN)
       }
     }
 
-    function nt(tt) {
-      const pt = tt.index(3);
-      return 0 === pt ? null : 1 === pt ? tt.str() : tt.long()
+    function IN(NN) {
+      const nN = NN.index(3);
+      return 0 === nN ? null : 1 === nN ? NN.str() : NN.long()
     }
 
-    function vt(tt) {
-      return 0 === tt.index(2) ? null : tt.float()
+    function SN(NN) {
+      return 0 === NN.index(2) ? null : NN.float()
     }
 
-    function Zt(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function kN(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          color: ut(tt),
-          colour: ut(tt),
-          fontWeight: nt(tt),
-          fontStyle: ut(tt),
-          fontSize: ut(tt),
-          opacity: vt(tt)
+          color: MN(NN),
+          colour: MN(NN),
+          fontWeight: IN(NN),
+          fontStyle: MN(NN),
+          fontSize: MN(NN),
+          opacity: SN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function yt(tt) {
+    function UN(NN) {
       return {
-        str: Ft(tt),
-        style: Zt(tt),
-        clickableUrl: ut(tt)
+        str: vN(NN),
+        style: kN(NN),
+        clickableUrl: MN(NN)
       }
     }
 
-    function Nt(tt) {
-      return tt.str()
+    function QN(NN) {
+      return NN.str()
     }
 
-    function wt(tt) {
-      return tt.rm(Nt)
+    function lN(NN) {
+      return NN.Rr(QN)
     }
 
-    function xt(tt) {
-      return 0 === tt.index(2) ? null : wt(tt)
+    function xN(NN) {
+      return 0 === NN.index(2) ? null : lN(NN)
     }
 
-    function Ht(tt) {
+    function aN(NN) {
       return {
-        type: tt.str(),
-        progress: tt.float(),
-        width: ut(tt),
-        height: ut(tt),
-        colours: xt(tt),
-        backgroundColour: ut(tt)
+        type: NN.str(),
+        progress: NN.float(),
+        width: MN(NN),
+        height: MN(NN),
+        colours: xN(NN),
+        backgroundColour: MN(NN)
       }
     }
 
-    function Vt(tt) {
+    function PN(NN) {
       return {
-        type: tt.str(),
-        action: tt.str(),
-        style: Zt(tt)
+        type: NN.str(),
+        action: NN.str(),
+        style: kN(NN)
       }
     }
 
-    function ct(tt) {
-      const pt = tt.index(7);
-      return 0 === pt ? {
-        string: tt.str()
-      } : 1 === pt ? {
-        entityName: Xt(tt)
-      } : 2 === pt ? {
-        translatedText: Wt(tt)
-      } : 3 === pt ? {
-        styledIcon: gt(tt)
-      } : 4 === pt ? {
-        St: yt(tt)
-      } : 5 === pt ? {
-        styledProgressBar: Ht(tt)
+    function EN(NN) {
+      const nN = NN.index(7);
+      return 0 === nN ? {
+        string: NN.str()
+      } : 1 === nN ? {
+        entityName: cN(NN)
+      } : 2 === nN ? {
+        translatedText: CN(NN)
+      } : 3 === nN ? {
+        styledIcon: pN(NN)
+      } : 4 === nN ? {
+        aN: UN(NN)
+      } : 5 === nN ? {
+        styledProgressBar: aN(NN)
       } : {
-        styledKeyBinding: Vt(tt)
+        styledKeyBinding: PN(NN)
       }
     }
 
-    function zt(tt) {
-      return tt.rm(ct)
+    function mN(NN) {
+      return NN.Rr(EN)
     }
-    const Et = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const WN = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function St(tt) {
-      return Et[tt.index(5)]
-    }
-
-    function Jt(tt) {
-      return 0 === tt.index(2) ? null : tt.double()
+    function zN(NN) {
+      return WN[NN.index(5)]
     }
 
-    function tp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function qN(NN) {
+      return 0 === NN.index(2) ? null : NN.double()
+    }
+
+    function AN(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          lR: Jt(tt),
-          XR: tt.double(),
-          sR: tt.double(),
-          dR: tt.bool(),
-          description: zt(tt),
-          WR: tt.str(),
-          scale: Jt(tt),
-          rotation: Jt(tt)
+          vO: qN(NN),
+          IO: NN.double(),
+          SO: NN.double(),
+          kO: NN.bool(),
+          description: mN(NN),
+          UO: NN.str(),
+          scale: qN(NN),
+          rotation: qN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function pp(tt) {
-      return 0 === tt.index(2) ? null : tt.bool()
+    function Nn(NN) {
+      return 0 === NN.index(2) ? null : NN.bool()
     }
 
-    function hp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function nn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          PR: tt.double(),
-          icon: tt.str(),
-          label: zt(tt),
-          gR: tt.bool(),
-          scale: Jt(tt),
-          rotation: Jt(tt),
-          FR: pp(tt)
+          lO: NN.double(),
+          icon: NN.str(),
+          label: mN(NN),
+          xO: NN.bool(),
+          scale: qN(NN),
+          rotation: qN(NN),
+          aO: Nn(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function Lp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function en(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          lR: Jt(tt),
-          vR: tt.double(),
-          ZR: tt.double(),
-          yR: tt.double(),
-          gravity: tt.double(),
-          NR: tt.double(),
-          wR: tt.double(),
-          xR: tt.double(),
-          dR: tt.bool(),
-          description: zt(tt),
-          icon: ut(tt)
+          vO: qN(NN),
+          EO: NN.double(),
+          mO: NN.double(),
+          WO: NN.double(),
+          gravity: NN.double(),
+          zO: NN.double(),
+          qO: NN.double(),
+          AO: NN.double(),
+          kO: NN.bool(),
+          description: mN(NN),
+          icon: MN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function Rp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function tn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          speed: tt.double(),
-          VR: tt.double(),
-          label: zt(tt),
-          icon: ut(tt),
-          scale: Jt(tt),
-          rotation: Jt(tt)
+          speed: NN.double(),
+          nV: NN.double(),
+          label: mN(NN),
+          icon: MN(NN),
+          scale: qN(NN),
+          rotation: qN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function Ap(tt) {
-      return 0 === tt.index(2) ? null : tt.long()
+    function On(NN) {
+      return 0 === NN.index(2) ? null : NN.long()
     }
 
-    function bp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Vn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          zR: tt.long(),
-          aR: tt.double(),
-          ER: tt.double(),
-          JR: Ap(tt),
-          label: zt(tt),
-          icon: ut(tt)
+          tV: NN.long(),
+          OV: NN.double(),
+          VV: NN.double(),
+          uV: On(NN),
+          label: mN(NN),
+          icon: MN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function Up(tt) {
+    function un(NN) {
       return {
-        type: St(tt),
-        progressBar: tp(tt),
-        timedClick: hp(tt),
-        gravityBar: Lp(tt),
-        precisionBar: Rp(tt),
-        rhythmClick: bp(tt)
+        type: zN(NN),
+        progressBar: AN(NN),
+        timedClick: nn(NN),
+        gravityBar: en(NN),
+        precisionBar: tn(NN),
+        rhythmClick: Vn(NN)
       }
     }
-    const Gp = ["playerGone", "rateLimited"];
+    const Kn = ["playerGone", "rateLimited"];
 
-    function ep(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return Gp[tt.index(2)]
-      }(tt)
+    function Hn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
+        return Kn[NN.index(2)]
+      }(NN)
     }
 
-    function kp(tt) {
-      return tt.float()
+    function Fn(NN) {
+      return NN.float()
     }
 
-    function mp(tt) {
-      return tt.rm(kp)
+    function fn(NN) {
+      return NN.Rr(Fn)
     }
 
-    function Tp(tt) {
-      return 0 === tt.index(2) ? null : mp(tt)
+    function rn(NN) {
+      return 0 === NN.index(2) ? null : fn(NN)
     }
 
-    function Op(tt) {
-      return 0 === tt.index(2) ? null : zt(tt)
+    function dn(NN) {
+      return 0 === NN.index(2) ? null : mN(NN)
     }
 
-    function rp(tt) {
-      return tt.long()
+    function Ln(NN) {
+      return NN.long()
     }
 
-    function fp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return tt.rm(rp)
-      }(tt)
+    function Bn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
+        return NN.Rr(Ln)
+      }(NN)
     }
 
-    function Kp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function jn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          Ft: tt.str(),
-          wt: tt.long()
+          oN: NN.str(),
+          vN: NN.long()
         }
-      }(tt)
+      }(NN)
     }
 
-    function ip(tt) {
-      const pt = tt.index(3);
-      return 0 === pt ? null : 1 === pt ? tt.str() : Wt(tt)
+    function Tn(NN) {
+      const nN = NN.index(3);
+      return 0 === nN ? null : 1 === nN ? NN.str() : CN(NN)
     }
 
-    function qp(tt) {
+    function hn(NN) {
       return {
-        xL: tt.str(),
-        HL: tt.str(),
-        VL: tt.str()
+        nO: NN.str(),
+        eO: NN.str(),
+        tO: NN.str()
       }
     }
 
-    function op(tt) {
+    function Rn(NN) {
       return {
-        wA: tt.str(),
-        xA: ut(tt),
-        HA: ut(tt),
-        VA: wt(tt)
+        zV: NN.str(),
+        qV: MN(NN),
+        AV: MN(NN),
+        nu: lN(NN)
       }
     }
 
-    function Ip(tt) {
-      return tt.rm(op)
+    function Xn(NN) {
+      return NN.Rr(Rn)
     }
 
-    function Qp(tt) {
+    function Yn(NN) {
       return {
-        Tp: tt.str(),
-        x: tt.long(),
-        y: tt.long(),
-        z: tt.long()
+        Fn: NN.str(),
+        x: NN.long(),
+        y: NN.long(),
+        z: NN.long()
       }
     }
 
-    function Yp(tt) {
-      return tt.rm(Qp)
+    function gn(NN) {
+      return NN.Rr(Yn)
     }
 
-    function Bp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Jn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          Fp: tt.float(),
-          np: tt.long(),
-          vp: tt.long()
+          Cn: NN.float(),
+          Mn: NN.long(),
+          Dn: NN.long()
         }
-      }(tt)
+      }(NN)
     }
 
-    function Dp(tt) {
+    function wn(NN) {
       return {
-        blockName: tt.str(),
-        jp: tt.bool(),
-        lp: tt.bool(),
-        Xp: tt.bool(),
-        sp: tt.float(),
-        dp: tt.float(),
-        Wp: tt.long(),
-        Pp: Bp(tt)
+        blockName: NN.str(),
+        Jn: NN.bool(),
+        wn: NN.bool(),
+        Zn: NN.bool(),
+        bn: NN.float(),
+        Gn: NN.float(),
+        sn: NN.long(),
+        cn: Jn(NN)
       }
     }
 
-    function Mp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
-        return tt.rm(Dp)
-      }(tt)
+    function Zn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
+        return NN.Rr(wn)
+      }(NN)
     }
 
-    function Cp(tt) {
+    function bn(NN) {
       return {
-        Dp: tt.str(),
-        Mp: Mp(tt)
+        Xn: NN.str(),
+        Yn: Zn(NN)
       }
     }
 
-    function jp(tt) {
+    function Gn(NN) {
       return {
-        blockName: tt.str(),
-        frequency: tt.float()
+        blockName: NN.str(),
+        frequency: NN.float()
       }
     }
 
-    function lp(tt) {
-      return tt.rm(jp)
+    function sn(NN) {
+      return NN.Rr(Gn)
     }
 
-    function Xp(tt) {
+    function cn(NN) {
       return {
-        Np: tt.str(),
-        wp: tt.str(),
-        frequency: tt.float(),
-        xp: lp(tt)
+        Sn: NN.str(),
+        kn: NN.str(),
+        frequency: NN.float(),
+        Un: sn(NN)
       }
     }
 
-    function sp(tt) {
-      return tt.rm(Xp)
+    function yn(NN) {
+      return NN.Rr(cn)
     }
 
-    function dp(tt) {
+    function Cn(NN) {
       return {
-        blockName: tt.str(),
-        radius: tt.long(),
-        zp: tt.long(),
-        Kp: tt.long(),
-        qp: tt.long(),
-        ap: tt.float()
+        blockName: NN.str(),
+        radius: NN.long(),
+        En: NN.long(),
+        Ln: NN.long(),
+        Bn: NN.long(),
+        mn: NN.float()
       }
     }
 
-    function Wp(tt) {
-      return tt.rm(dp)
+    function Mn(NN) {
+      return NN.Rr(Cn)
     }
 
-    function Pp(tt) {
+    function Dn(NN) {
       return {
-        Kp: tt.long(),
-        qp: tt.long(),
-        Ip: tt.long(),
-        Qp: tt.bool(),
-        Yp: Cp(tt),
-        Zp: sp(tt),
-        Vp: Wp(tt)
+        Ln: NN.long(),
+        Bn: NN.long(),
+        jn: NN.long(),
+        Tn: NN.bool(),
+        hn: bn(NN),
+        pn: yn(NN),
+        xn: Mn(NN)
       }
     }
 
-    function gp(tt) {
-      return tt.rm(Pp)
+    function pn(NN) {
+      return NN.Rr(Dn)
     }
 
-    function Fp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function vn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          name: tt.str(),
-          ph: ut(tt)
+          name: NN.str(),
+          Ne: MN(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function np(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function In(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          terrain: Fp(tt),
-          hh: Wp(tt)
+          terrain: vn(NN),
+          ne: Mn(NN)
         }
-      }(tt)
+      }(NN)
     }
 
-    function vp(tt) {
-      return 0 === tt.index(2) ? null : function(tt) {
+    function Sn(NN) {
+      return 0 === NN.index(2) ? null : function(NN) {
         return {
-          layers: gp(tt),
-          Ep: np(tt)
+          layers: pn(NN),
+          Wn: In(NN)
         }
-      }(tt)
+      }(NN)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

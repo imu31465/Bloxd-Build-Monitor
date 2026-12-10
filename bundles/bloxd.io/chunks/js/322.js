@@ -1,44 +1,44 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  44351: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et
+  44311: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => FN
     });
-    var Lt = ht(6686);
-    const Rt = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var tN = eN(6729);
+    const ON = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function At(tt) {
-      return new Promise(((pt, ht) => {
-        tt.onsuccess = () => {
-          pt(tt.result)
-        }, tt.onerror = () => {
-          ht(tt.error)
+    function VN(NN) {
+      return new Promise(((nN, eN) => {
+        NN.onsuccess = () => {
+          nN(NN.result)
+        }, NN.onerror = () => {
+          eN(NN.error)
         }
       }))
     }
 
-    function bt(tt) {
-      return new Promise(((pt, ht) => {
-        tt.oncomplete = () => {
-          pt()
-        }, tt.onerror = () => {
-          ht(tt.error)
-        }, tt.onabort = () => {
-          var pt;
-          ht(null !== (pt = tt.error) && void 0 !== pt ? pt : new Error("IndexedDB transaction aborted"))
+    function uN(NN) {
+      return new Promise(((nN, eN) => {
+        NN.oncomplete = () => {
+          nN()
+        }, NN.onerror = () => {
+          eN(NN.error)
+        }, NN.onabort = () => {
+          var nN;
+          eN(null !== (nN = NN.error) && void 0 !== nN ? nN : new Error("IndexedDB transaction aborted"))
         }
       }))
     }
 
-    function Ut(tt) {
-      return IDBKeyRange.bound([tt], [tt, []])
+    function KN(NN) {
+      return IDBKeyRange.bound([NN], [NN, []])
     }
 
-    function Gt(tt, pt) {
-      return IDBKeyRange.bound([tt, pt], [tt, pt, []])
+    function HN(NN, nN) {
+      return IDBKeyRange.bound([NN, nN], [NN, nN, []])
     }
-    class et {
+    class FN {
       constructor() {
         this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
@@ -52,419 +52,419 @@ export const modules = {
           return !1
         }
       }
-      putRecording(tt) {
-        this.write(["recordings"], (pt => {
-          pt.objectStore("recordings").put(tt)
+      putRecording(NN) {
+        this.write(["recordings"], (nN => {
+          nN.objectStore("recordings").put(NN)
         }))
       }
-      putVideoSequence(tt, pt, ht) {
-        this.write(["recordings", "videoSequences"], (Lt => {
-          Lt.objectStore("recordings").put(tt), Lt.objectStore("videoSequences").put({
-            recordingId: tt.recordingId,
-            segmentId: pt,
-            sequence: ht
+      putVideoSequence(NN, nN, eN) {
+        this.write(["recordings", "videoSequences"], (tN => {
+          tN.objectStore("recordings").put(NN), tN.objectStore("videoSequences").put({
+            recordingId: NN.recordingId,
+            segmentId: nN,
+            sequence: eN
           })
         }))
       }
-      appendVideo(tt, pt) {
-        this.write(["videoHeaders", "videoChunks"], (ht => {
-          ht.objectStore("videoHeaders").put(tt);
-          const Lt = ht.objectStore("videoChunks");
-          for (const tt of pt) Lt.put(tt)
+      appendVideo(NN, nN) {
+        this.write(["videoHeaders", "videoChunks"], (eN => {
+          eN.objectStore("videoHeaders").put(NN);
+          const tN = eN.objectStore("videoChunks");
+          for (const NN of nN) tN.put(NN)
         }))
       }
-      putVideoProgress(tt, pt) {
-        this.write(["videoProgress", "videoChunks"], (ht => {
-          if (ht.objectStore("videoProgress").put(tt), pt > 0) {
+      putVideoProgress(NN, nN) {
+        this.write(["videoProgress", "videoChunks"], (eN => {
+          if (eN.objectStore("videoProgress").put(NN), nN > 0) {
             const {
-              recordingId: Lt,
-              segmentId: Rt
-            } = tt;
-            ht.objectStore("videoChunks").delete(IDBKeyRange.bound([Lt, Rt, 0], [Lt, Rt, pt], !1, !0))
+              recordingId: tN,
+              segmentId: ON
+            } = NN;
+            eN.objectStore("videoChunks").delete(IDBKeyRange.bound([tN, ON, 0], [tN, ON, nN], !1, !0))
           }
         }))
       }
-      removeVideoChunks(tt, pt) {
-        this.write(["videoChunks"], (ht => {
-          ht.objectStore("videoChunks").delete(Gt(tt, pt))
+      removeVideoChunks(NN, nN) {
+        this.write(["videoChunks"], (eN => {
+          eN.objectStore("videoChunks").delete(HN(NN, nN))
         }))
       }
-      removeVideo(tt, pt) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (ht => {
-          ht.objectStore("videoHeaders").delete([tt, pt]), ht.objectStore("videoChunks").delete(Gt(tt, pt)), ht.objectStore("videoSequences").delete([tt, pt]), ht.objectStore("videoProgress").delete([tt, pt])
+      removeVideo(NN, nN) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (eN => {
+          eN.objectStore("videoHeaders").delete([NN, nN]), eN.objectStore("videoChunks").delete(HN(NN, nN)), eN.objectStore("videoSequences").delete([NN, nN]), eN.objectStore("videoProgress").delete([NN, nN])
         }))
       }
-      putTelemetry(tt) {
-        this.write(["telemetry"], (pt => {
-          pt.objectStore("telemetry").put(tt)
+      putTelemetry(NN) {
+        this.write(["telemetry"], (nN => {
+          nN.objectStore("telemetry").put(NN)
         }))
       }
-      removeTelemetry(tt, pt) {
-        this.write(["telemetry"], (ht => {
-          ht.objectStore("telemetry").delete([tt, pt])
+      removeTelemetry(NN, nN) {
+        this.write(["telemetry"], (eN => {
+          eN.objectStore("telemetry").delete([NN, nN])
         }))
       }
-      putDom(tt) {
-        this.write(["dom"], (pt => {
-          pt.objectStore("dom").put(tt)
+      putDom(NN) {
+        this.write(["dom"], (nN => {
+          nN.objectStore("dom").put(NN)
         }))
       }
-      queueDom(tt, pt, ht) {
-        this.write(["recordings", "dom", "domTail"], (Lt => {
-          Lt.objectStore("recordings").put(tt), Lt.objectStore("dom").put(pt), Lt.objectStore("domTail").delete(Gt(pt.recordingId, ht))
-        }), (Lt => {
-          console.warn(`Session replay couldn't journal page recording chunk ${pt.sequence}; a closing tab may lose it.`, Lt), this.write(["recordings", "domTail"], (Lt => {
-            Lt.objectStore("recordings").put(tt), Lt.objectStore("domTail").delete(Gt(pt.recordingId, ht))
+      queueDom(NN, nN, eN) {
+        this.write(["recordings", "dom", "domTail"], (tN => {
+          tN.objectStore("recordings").put(NN), tN.objectStore("dom").put(nN), tN.objectStore("domTail").delete(HN(nN.recordingId, eN))
+        }), (tN => {
+          console.warn(`Session replay couldn't journal page recording chunk ${nN.sequence}; a closing tab may lose it.`, tN), this.write(["recordings", "domTail"], (tN => {
+            tN.objectStore("recordings").put(NN), tN.objectStore("domTail").delete(HN(nN.recordingId, eN))
           }))
         }))
       }
-      putDomTail(tt) {
-        this.tailRecordings.add(tt.recordingId), this.write(["domTail"], (pt => {
-          pt.objectStore("domTail").put(tt)
+      putDomTail(NN) {
+        this.tailRecordings.add(NN.recordingId), this.write(["domTail"], (nN => {
+          nN.objectStore("domTail").put(NN)
         }))
       }
-      removeDomTail(tt, pt) {
-        this.write(["domTail"], (ht => {
-          ht.objectStore("domTail").delete(Gt(tt, pt))
+      removeDomTail(NN, nN) {
+        this.write(["domTail"], (eN => {
+          eN.objectStore("domTail").delete(HN(NN, nN))
         }))
       }
-      removeDom(tt, pt) {
-        this.write(["dom"], (ht => {
-          ht.objectStore("dom").delete([tt, pt])
+      removeDom(NN, nN) {
+        this.write(["dom"], (eN => {
+          eN.objectStore("dom").delete([NN, nN])
         }))
       }
-      putTimeline(tt) {
-        this.write(["timeline"], (pt => {
-          pt.objectStore("timeline").put(tt)
+      putTimeline(NN) {
+        this.write(["timeline"], (nN => {
+          nN.objectStore("timeline").put(NN)
         }))
       }
-      removeTimeline(tt, pt) {
-        0 !== pt.length && this.write(["timeline"], (ht => {
-          const Lt = ht.objectStore("timeline");
-          for (const Rt of pt) Lt.delete([tt, Rt])
+      removeTimeline(NN, nN) {
+        0 !== nN.length && this.write(["timeline"], (eN => {
+          const tN = eN.objectStore("timeline");
+          for (const ON of nN) tN.delete([NN, ON])
         }))
       }
       async listRecordings() {
-        const tt = await this.open();
-        return await At(tt.transaction("recordings", "readonly").objectStore("recordings").getAll())
+        const NN = await this.open();
+        return await VN(NN.transaction("recordings", "readonly").objectStore("recordings").getAll())
       }
-      async read(tt) {
-        const pt = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          ht = Ut(tt.recordingId),
-          Lt = tt => At(pt.objectStore(tt).getAll(ht)),
-          [Rt, bt, Gt, et, kt, mt, Tt, Ot] = await Promise.all([Lt("videoHeaders"), Lt("videoChunks"), Lt("videoSequences"), Lt("videoProgress"), Lt("telemetry"), Lt("dom"), Lt("domTail"), Lt("timeline")]);
+      async read(NN) {
+        const nN = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          eN = KN(NN.recordingId),
+          tN = NN => VN(nN.objectStore(NN).getAll(eN)),
+          [ON, uN, HN, FN, fN, rN, dN, LN] = await Promise.all([tN("videoHeaders"), tN("videoChunks"), tN("videoSequences"), tN("videoProgress"), tN("telemetry"), tN("dom"), tN("domTail"), tN("timeline")]);
         return {
-          recording: tt,
-          telemetry: kt,
-          dom: mt,
-          domTails: Tt,
-          timeline: Ot,
-          video: Rt.map((tt => {
-            var pt, ht, Lt;
+          recording: NN,
+          telemetry: fN,
+          dom: rN,
+          domTails: dN,
+          timeline: LN,
+          video: ON.map((NN => {
+            var nN, eN, tN;
             return {
-              header: tt,
-              sequence: null !== (pt = null === (ht = Gt.find((pt => pt.segmentId === tt.segmentId))) || void 0 === ht ? void 0 : ht.sequence) && void 0 !== pt ? pt : null,
-              progress: null !== (Lt = et.find((pt => pt.segmentId === tt.segmentId))) && void 0 !== Lt ? Lt : null,
-              chunks: bt.filter((pt => pt.segmentId === tt.segmentId))
+              header: NN,
+              sequence: null !== (nN = null === (eN = HN.find((nN => nN.segmentId === NN.segmentId))) || void 0 === eN ? void 0 : eN.sequence) && void 0 !== nN ? nN : null,
+              progress: null !== (tN = FN.find((nN => nN.segmentId === NN.segmentId))) && void 0 !== tN ? tN : null,
+              chunks: uN.filter((nN => nN.segmentId === NN.segmentId))
             }
           }))
         }
       }
-      async deleteRecording(tt) {
-        const pt = (await this.open()).transaction([...Rt], "readwrite");
-        pt.objectStore("recordings").delete(tt);
-        for (const ht of Rt.slice(1)) pt.objectStore(ht).delete(Ut(tt));
-        await bt(pt)
+      async deleteRecording(NN) {
+        const nN = (await this.open()).transaction([...ON], "readwrite");
+        nN.objectStore("recordings").delete(NN);
+        for (const eN of ON.slice(1)) nN.objectStore(eN).delete(KN(NN));
+        await uN(nN)
       }
-      async forgetSent(tt, pt) {
-        const ht = (await this.open()).transaction([...Rt], "readwrite"),
+      async forgetSent(NN, nN) {
+        const eN = (await this.open()).transaction([...ON], "readwrite"),
           {
-            recordingId: Lt
-          } = tt;
-        ht.objectStore("recordings").put(tt);
-        for (const Rt of pt.videoSegmentIds) ht.objectStore("videoHeaders").delete([Lt, Rt]), ht.objectStore("videoChunks").delete(Gt(Lt, Rt)), ht.objectStore("videoSequences").delete([Lt, Rt]), ht.objectStore("videoProgress").delete([Lt, Rt]);
-        for (const Rt of pt.telemetrySequences) ht.objectStore("telemetry").delete([Lt, Rt]);
-        for (const Rt of pt.domSequences) ht.objectStore("dom").delete([Lt, Rt]);
-        for (const Rt of pt.domTailChunks) ht.objectStore("domTail").delete(Gt(Lt, Rt));
-        for (const Rt of pt.timelineUuids) ht.objectStore("timeline").delete([Lt, Rt]);
-        await bt(ht)
+            recordingId: tN
+          } = NN;
+        eN.objectStore("recordings").put(NN);
+        for (const ON of nN.videoSegmentIds) eN.objectStore("videoHeaders").delete([tN, ON]), eN.objectStore("videoChunks").delete(HN(tN, ON)), eN.objectStore("videoSequences").delete([tN, ON]), eN.objectStore("videoProgress").delete([tN, ON]);
+        for (const ON of nN.telemetrySequences) eN.objectStore("telemetry").delete([tN, ON]);
+        for (const ON of nN.domSequences) eN.objectStore("dom").delete([tN, ON]);
+        for (const ON of nN.domTailChunks) eN.objectStore("domTail").delete(HN(tN, ON));
+        for (const ON of nN.timelineUuids) eN.objectStore("timeline").delete([tN, ON]);
+        await uN(eN)
       }
-      write(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tt => {
-          this.fail(tt)
+      write(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : NN => {
+          this.fail(NN)
         };
         if (this.failed) return;
-        const Lt = Lt => {
+        const tN = tN => {
           try {
-            var Rt;
-            const At = Lt.transaction(tt, "readwrite");
-            pt(At), null === (Rt = At.commit) || void 0 === Rt || Rt.call(At), bt(At).catch(ht)
-          } catch (At) {
-            ht(At)
+            var ON;
+            const VN = tN.transaction(NN, "readwrite");
+            nN(VN), null === (ON = VN.commit) || void 0 === ON || ON.call(VN), uN(VN).catch(eN)
+          } catch (VN) {
+            eN(VN)
           }
         };
-        null === this.db ? this.open().then(Lt, (tt => {
-          this.fail(tt)
-        })) : Lt(this.db)
+        null === this.db ? this.open().then(tN, (NN => {
+          this.fail(NN)
+        })) : tN(this.db)
       }
-      fail(tt) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", tt), this.dropTails())
+      fail(NN) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", NN), this.dropTails())
       }
       dropTails() {
         if (null === this.db || 0 === this.tailRecordings.size) return;
-        const tt = tt => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", tt)
+        const NN = NN => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", NN)
         };
         try {
-          const pt = this.db.transaction(["domTail"], "readwrite");
-          for (const tt of this.tailRecordings) pt.objectStore("domTail").delete(Ut(tt));
-          bt(pt).catch(tt)
-        } catch (pt) {
-          tt(pt)
+          const nN = this.db.transaction(["domTail"], "readwrite");
+          for (const NN of this.tailRecordings) nN.objectStore("domTail").delete(KN(NN));
+          uN(nN).catch(NN)
+        } catch (nN) {
+          NN(nN)
         }
       }
       open() {
-        return this.opening ??= new Promise(((tt, pt) => {
-          const ht = indexedDB.open(Lt.m, 5);
-          ht.onupgradeneeded = tt => {
-            const pt = ht.result;
-            tt.oldVersion < 1 && (pt.createObjectStore("recordings", {
+        return this.opening ??= new Promise(((NN, nN) => {
+          const eN = indexedDB.open(tN.i, 5);
+          eN.onupgradeneeded = NN => {
+            const nN = eN.result;
+            NN.oldVersion < 1 && (nN.createObjectStore("recordings", {
               keyPath: "recordingId"
-            }), pt.createObjectStore("videoHeaders", {
+            }), nN.createObjectStore("videoHeaders", {
               keyPath: ["recordingId", "segmentId"]
-            }), pt.createObjectStore("videoChunks", {
+            }), nN.createObjectStore("videoChunks", {
               keyPath: ["recordingId", "segmentId", "index"]
-            }), pt.createObjectStore("videoSequences", {
+            }), nN.createObjectStore("videoSequences", {
               keyPath: ["recordingId", "segmentId"]
-            }), pt.createObjectStore("telemetry", {
+            }), nN.createObjectStore("telemetry", {
               keyPath: ["recordingId", "sequence"]
-            })), tt.oldVersion < 2 && pt.createObjectStore("videoProgress", {
+            })), NN.oldVersion < 2 && nN.createObjectStore("videoProgress", {
               keyPath: ["recordingId", "segmentId"]
-            }), tt.oldVersion < 3 && pt.createObjectStore("dom", {
+            }), NN.oldVersion < 3 && nN.createObjectStore("dom", {
               keyPath: ["recordingId", "sequence"]
-            }), tt.oldVersion < 4 && pt.createObjectStore("domTail", {
+            }), NN.oldVersion < 4 && nN.createObjectStore("domTail", {
               keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), pt.createObjectStore("timeline", {
+            }), nN.createObjectStore("timeline", {
               keyPath: ["recordingId", "uuid"]
             })
           };
-          let Rt = !1;
-          ht.onblocked = () => {
-            Rt = !0, pt(new Error("An older tab holds the upload journal at an earlier version"))
-          }, ht.onsuccess = () => {
-            Rt ? ht.result.close() : (this.db = ht.result, this.db.onversionchange = () => {
-              var tt;
-              this.dropTails(), null === (tt = this.db) || void 0 === tt || tt.close(), this.db = null, this.opening = null
-            }, tt(ht.result))
-          }, ht.onerror = () => {
-            pt(ht.error)
+          let ON = !1;
+          eN.onblocked = () => {
+            ON = !0, nN(new Error("An older tab holds the upload journal at an earlier version"))
+          }, eN.onsuccess = () => {
+            ON ? eN.result.close() : (this.db = eN.result, this.db.onversionchange = () => {
+              var NN;
+              this.dropTails(), null === (NN = this.db) || void 0 === NN || NN.close(), this.db = null, this.opening = null
+            }, NN(eN.result))
+          }, eN.onerror = () => {
+            nN(eN.error)
           }
         })), this.opening
       }
     }
   },
-  44321: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Gt,
-      c: () => At,
-      e: () => Ut
+  44269: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => HN,
+      i: () => VN,
+      k: () => KN
     });
-    var Lt = ht(44301);
-    const Rt = new TextEncoder;
+    var tN = eN(44252);
+    const ON = new TextEncoder;
 
-    function At(tt, pt) {
-      return new Blob([Rt.encode(`${JSON.stringify(tt)}\n`), pt], {
+    function VN(NN, nN) {
+      return new Blob([ON.encode(`${JSON.stringify(NN)}\n`), nN], {
         type: "text/plain"
       })
     }
-    class bt {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = tt, this.relay = pt, this.nowMs = ht, this.refused = !1, this.skipUntilMs = 0
+    class uN {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = NN, this.relay = nN, this.nowMs = eN, this.refused = !1, this.skipUntilMs = 0
       }
-      async send(tt, pt, ht, Rt, bt) {
-        if (this.goesDirect(pt, ht)) return null;
-        const Ut = At({
+      async send(NN, nN, eN, ON, uN) {
+        if (this.goesDirect(nN, eN)) return null;
+        const KN = VN({
             token: this.token,
-            contentType: ht,
-            target: tt
-          }, pt),
-          Gt = {
+            contentType: eN,
+            target: NN
+          }, nN),
+          HN = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: Ut,
-            signal: Rt
+            body: KN,
+            signal: ON
           };
-        let et;
+        let FN;
         try {
-          const tt = pt.byteLength <= Lt.d ? await Lt.e.fetch(this.relay.url, Gt, Ut.size, ht) : await fetch(this.relay.url, Gt);
-          if (!tt.ok) throw new Error(`HTTP ${tt.status}`);
-          if (et = await tt.json(), "refused" !== et.outcome && ("forwarded" !== et.outcome || !Number.isInteger(et.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(et)}`)
-        } catch (kt) {
-          if (!0 === (null === bt || void 0 === bt ? void 0 : bt.aborted)) throw kt;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", kt), this.skipUntilMs = this.nowMs() + 12e4, null
+          const NN = nN.byteLength <= tN.d ? await tN.f.fetch(this.relay.url, HN, KN.size, eN) : await fetch(this.relay.url, HN);
+          if (!NN.ok) throw new Error(`HTTP ${NN.status}`);
+          if (FN = await NN.json(), "refused" !== FN.outcome && ("forwarded" !== FN.outcome || !Number.isInteger(FN.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(FN)}`)
+        } catch (fN) {
+          if (!0 === (null === uN || void 0 === uN ? void 0 : uN.aborted)) throw fN;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", fN), this.skipUntilMs = this.nowMs() + 12e4, null
         }
-        return "refused" === et.outcome ? (console.info(`Session replay's part joiner refused to relay (${et.reason}); uploading straight to storage.`), this.refused = !0, null) : et.status
+        return "refused" === FN.outcome ? (console.info(`Session replay's part joiner refused to relay (${FN.reason}); uploading straight to storage.`), this.refused = !0, null) : FN.status
       }
-      beacon(tt, pt, ht, Lt) {
-        if (this.goesDirect(pt, ht)) return null;
-        const Rt = At({
+      beacon(NN, nN, eN, tN) {
+        if (this.goesDirect(nN, eN)) return null;
+        const ON = VN({
           token: this.token,
-          contentType: ht,
-          target: tt
-        }, pt);
-        return Lt.sendUploadBeacon(this.relay.url, Rt, Rt.size)
+          contentType: eN,
+          target: NN
+        }, nN);
+        return tN.sendUploadBeacon(this.relay.url, ON, ON.size)
       }
-      goesDirect(tt, pt) {
-        return this.refused || this.nowMs() < this.skipUntilMs || tt.byteLength > this.relay.maxBytes || "video/mp4" === pt
+      goesDirect(NN, nN) {
+        return this.refused || this.nowMs() < this.skipUntilMs || NN.byteLength > this.relay.maxBytes || "video/mp4" === nN
       }
     }
 
-    function Ut(tt) {
-      return void 0 === (null === tt || void 0 === tt ? void 0 : tt.relay) ? null : new bt(tt.token, tt.relay)
+    function KN(NN) {
+      return void 0 === (null === NN || void 0 === NN ? void 0 : NN.relay) ? null : new uN(NN.token, NN.relay)
     }
-    class Gt {
+    class HN {
       constructor() {
         this.relays = new Map
       }
-      for (tt) {
-        let pt = this.relays.get(tt.recordingId);
-        return void 0 === pt && (pt = Ut(tt.partJoiner), this.relays.set(tt.recordingId, pt)), pt
+      for (NN) {
+        let nN = this.relays.get(NN.recordingId);
+        return void 0 === nN && (nN = KN(NN.partJoiner), this.relays.set(NN.recordingId, nN)), nN
       }
     }
   },
-  44328: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => rt,
-      f: () => Ot,
-      g: () => Gt
+  44287: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => BN,
+      f: () => LN,
+      i: () => HN
     });
-    var Lt = ht(44301),
-      Rt = ht(1434),
-      At = ht(44325);
-    const bt = 1024;
+    var tN = eN(44252),
+      ON = eN(1459),
+      VN = eN(44278);
+    const uN = 1024;
 
-    function Ut(tt) {
-      return 6e4 + Math.ceil(tt / 16384 * 1e3)
+    function KN(NN) {
+      return 6e4 + Math.ceil(NN / 16384 * 1e3)
     }
 
-    function Gt(tt, pt, ht) {
-      const Rt = new FormData;
-      let At = pt.byteLength + bt;
-      for (const [bt, Ut] of Object.entries(tt.fields)) Rt.append(bt, Ut), At += (0, Lt.i)(bt) + (0, Lt.i)(Ut);
-      return Rt.append("file", new Blob([pt], {
-        type: ht
+    function HN(NN, nN, eN) {
+      const ON = new FormData;
+      let VN = nN.byteLength + uN;
+      for (const [uN, KN] of Object.entries(NN.fields)) ON.append(uN, KN), VN += (0, tN.i)(uN) + (0, tN.i)(KN);
+      return ON.append("file", new Blob([nN], {
+        type: eN
       })), {
-        form: Rt,
-        byteLength: At
+        form: ON,
+        byteLength: VN
       }
     }
 
-    function et(tt, pt, ht) {
-      return new At.d(`Segment ${tt} failed with ${pt}${null===ht?"":` (${ht})`}`, pt, ht)
+    function FN(NN, nN, eN) {
+      return new VN.b(`Segment ${NN} failed with ${nN}${null===eN?"":` (${eN})`}`, nN, eN)
     }
 
-    function kt(tt) {
-      if (tt < 200 || tt > 299) throw et("POST", tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function fN(NN) {
+      if (NN < 200 || NN > 299) throw FN("POST", NN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function mt(tt, pt) {
-      if ((tt < 200 || tt > 299) && (!pt || 412 !== tt)) throw et("PUT", tt, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function rN(NN, nN) {
+      if ((NN < 200 || NN > 299) && (!nN || 412 !== NN)) throw FN("PUT", NN, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     }
-    async function Tt(tt) {
-      var pt, ht;
-      if (tt.ok) return null;
-      let Lt;
+    async function dN(NN) {
+      var nN, eN;
+      if (NN.ok) return null;
+      let tN;
       try {
-        Lt = await tt.text()
-      } catch (Rt) {
-        return console.warn("Session replay couldn't read storage's error answer", Rt), null
+        tN = await NN.text()
+      } catch (ON) {
+        return console.warn("Session replay couldn't read storage's error answer", ON), null
       }
-      return null !== (pt = null === (ht = /<Code>([^<]+)<\/Code>/.exec(Lt)) || void 0 === ht ? void 0 : ht[1]) && void 0 !== pt ? pt : null
+      return null !== (nN = null === (eN = /<Code>([^<]+)<\/Code>/.exec(tN)) || void 0 === eN ? void 0 : eN[1]) && void 0 !== nN ? nN : null
     }
-    class Ot {
-      constructor(tt) {
-        var pt;
-        let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = tt, this.deadline = void 0, this.relay = void 0, this.deadline = ht.deadline, this.relay = null !== (pt = ht.relay) && void 0 !== pt ? pt : null
+    class LN {
+      constructor(NN) {
+        var nN;
+        let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = NN, this.deadline = void 0, this.relay = void 0, this.deadline = eN.deadline, this.relay = null !== (nN = eN.relay) && void 0 !== nN ? nN : null
       }
-      requestPutUrl(tt) {
-        return this.presign(tt)
+      requestPutUrl(NN) {
+        return this.presign(NN)
       }
-      requestPostTargets(tt) {
-        return this.presign(tt)
+      requestPostTargets(NN) {
+        return this.presign(NN)
       }
-      async presign(tt) {
-        const pt = await fetch(this.segmentUploadUrl, {
+      async presign(NN) {
+        const nN = await fetch(this.segmentUploadUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
           },
-          body: JSON.stringify(tt),
+          body: JSON.stringify(NN),
           signal: this.signal(6e4)
         });
-        if (!pt.ok) throw new At.d(`Segment presign failed with ${pt.status}`, pt.status);
-        return await pt.json()
+        if (!nN.ok) throw new VN.b(`Segment presign failed with ${nN.status}`, nN.status);
+        return await nN.json()
       }
-      async put(tt, pt, ht, Rt) {
-        const At = await this.sendThroughRelay({
+      async put(NN, nN, eN, ON) {
+        const VN = await this.sendThroughRelay({
           method: "PUT",
-          url: tt,
-          ifNoneMatch: Rt
-        }, pt, ht);
-        if (null !== At) return void mt(At, Rt);
-        const bt = {
+          url: NN,
+          ifNoneMatch: ON
+        }, nN, eN);
+        if (null !== VN) return void rN(VN, ON);
+        const uN = {
             method: "PUT",
             headers: {
-              "Content-Type": ht,
-              ...Rt ? {
+              "Content-Type": eN,
+              ...ON ? {
                 "If-None-Match": "*"
               } : {}
             },
-            body: pt,
-            signal: this.signal(Ut(pt.byteLength))
+            body: nN,
+            signal: this.signal(KN(nN.byteLength))
           },
-          Gt = pt.byteLength <= Lt.d ? await Lt.e.fetch(tt, bt, pt.byteLength, ht) : await fetch(tt, bt);
-        mt(Gt.status, Rt, await Tt(Gt))
+          HN = nN.byteLength <= tN.d ? await tN.f.fetch(NN, uN, nN.byteLength, eN) : await fetch(NN, uN);
+        rN(HN.status, ON, await dN(HN))
       }
-      async post(tt, pt, ht) {
-        const Rt = await this.sendThroughRelay({
+      async post(NN, nN, eN) {
+        const ON = await this.sendThroughRelay({
           method: "POST",
-          url: tt.url,
-          fields: tt.fields
-        }, pt, ht);
-        if (null !== Rt) return void kt(Rt);
+          url: NN.url,
+          fields: NN.fields
+        }, nN, eN);
+        if (null !== ON) return void fN(ON);
         const {
-          form: At,
-          byteLength: bt
-        } = Gt(tt, pt, ht), et = {
+          form: VN,
+          byteLength: uN
+        } = HN(NN, nN, eN), FN = {
           method: "POST",
-          body: At,
-          signal: this.signal(Ut(bt))
-        }, mt = bt <= Lt.d ? await Lt.e.fetch(tt.url, et, bt, ht) : await fetch(tt.url, et);
-        kt(mt.status, await Tt(mt))
+          body: VN,
+          signal: this.signal(KN(uN))
+        }, rN = uN <= tN.d ? await tN.f.fetch(NN.url, FN, uN, eN) : await fetch(NN.url, FN);
+        fN(rN.status, await dN(rN))
       }
-      async sendThroughRelay(tt, pt, ht) {
-        return null === this.relay ? null : await this.relay.send(tt, pt, ht, this.signal(Ut(pt.byteLength)), this.deadline)
+      async sendThroughRelay(NN, nN, eN) {
+        return null === this.relay ? null : await this.relay.send(NN, nN, eN, this.signal(KN(nN.byteLength)), this.deadline)
       }
-      signal(tt) {
-        const pt = (0, Rt.t)(tt);
-        return void 0 === this.deadline ? pt : (0, Rt.j)([this.deadline, pt])
+      signal(NN) {
+        const nN = (0, ON.x)(NN);
+        return void 0 === this.deadline ? nN : (0, ON.n)([this.deadline, nN])
       }
     }
-    class rt {
-      async requestPutUrl(tt) {
+    class BN {
+      async requestPutUrl(NN) {
         return {
           uploadUrl: "",
           ifNoneMatch: !1
         }
       }
-      async requestPostTargets(tt) {
+      async requestPostTargets(NN) {
         return {
           targets: Array.from({
-            length: tt.parts.count
+            length: NN.parts.count
           }, (() => ({
             url: "",
             fields: {}
@@ -480,36 +480,36 @@ export const modules = {
       }
     }
   },
-  44265: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt
+  44232: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => uN
     });
-    var Lt = ht(39649),
-      Rt = ht.n(Lt);
+    var tN = eN(39628),
+      ON = eN.n(tN);
 
-    function At() {
-      return Rt()('(()=>{var tt={12:(tt,pt,ht)=>{function Lt(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function Rt(tt){return tt instanceof Uint8Array&&(!Lt()||!Buffer.isBuffer(tt))}function At(tt){return tt instanceof ArrayBuffer}function bt(tt){return!!Lt()&&Buffer.isBuffer(tt)}var Ut=ht(14).d,Gt=ht(23).d,et="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";pt.e=function(tt){if(!Rt(tt)&&!At(tt)&&!bt(tt))throw new TypeError(et);var pt=!1,ht=!1;Rt(tt)?pt=!0:At(tt)&&(ht=!0,tt=new Uint8Array(tt));var Lt,Ut,kt,mt=new Gt(tt),Tt=mt.maxCompressedLength();if(pt?(Lt=new Uint8Array(Tt),kt=mt.compressToBuffer(Lt)):ht?(Lt=new ArrayBuffer(Tt),Ut=new Uint8Array(Lt),kt=mt.compressToBuffer(Ut)):(Lt=Buffer.alloc(Tt),kt=mt.compressToBuffer(Lt)),!Lt.slice){var Ot=new Uint8Array(Array.prototype.slice.call(Lt,0,kt));if(pt)return Ot;if(ht)return Ot.buffer;throw new Error("Not implemented")}return Lt.slice(0,kt)}},23:(tt,pt)=>{var ht=new Array(15);function Lt(tt,pt){return 506832829*tt>>>pt}function Rt(tt,pt){return tt[pt]+(tt[pt+1]<<8)+(tt[pt+2]<<16)+(tt[pt+3]<<24)}function At(tt,pt,ht){return tt[pt]===tt[ht]&&tt[pt+1]===tt[ht+1]&&tt[pt+2]===tt[ht+2]&&tt[pt+3]===tt[ht+3]}function bt(tt,pt,ht,Lt,Rt){return ht<=60?(Lt[Rt]=ht-1<<2,Rt+=1):ht<256?(Lt[Rt]=240,Lt[Rt+1]=ht-1,Rt+=2):(Lt[Rt]=244,Lt[Rt+1]=ht-1&255,Lt[Rt+2]=ht-1>>>8,Rt+=3),function(tt,pt,ht,Lt,Rt){var At;for(At=0;At<Rt;At++)ht[Lt+At]=tt[pt+At]}(tt,pt,Lt,Rt,ht),Rt+ht}function Ut(tt,pt,ht,Lt){return Lt<12&&ht<2048?(tt[pt]=1+(Lt-4<<2)+(ht>>>8<<5),tt[pt+1]=255&ht,pt+2):(tt[pt]=2+(Lt-1<<2),tt[pt+1]=255&ht,tt[pt+2]=ht>>>8,pt+3)}function Gt(tt,pt,ht,Lt){for(;Lt>=68;)pt=Ut(tt,pt,ht,64),Lt-=64;return Lt>64&&(pt=Ut(tt,pt,ht,60),Lt-=60),Ut(tt,pt,ht,Lt)}function et(tt,pt,Ut,et,kt){for(var mt=1;1<<mt<=Ut&&mt<=14;)mt+=1;var Tt=32-(mt-=1);"undefined"===typeof ht[mt]&&(ht[mt]=new Uint16Array(1<<mt));var Ot,rt=ht[mt];for(Ot=0;Ot<rt.length;Ot++)rt[Ot]=0;var ft,Kt,it,qt,ot,It,Qt,Yt,Bt,Dt,Mt=pt+Ut,Ct=pt,jt=pt,lt=!0;if(Ut>=15)for(ft=Mt-15,it=Lt(Rt(tt,pt+=1),Tt);lt;){It=32,qt=pt;do{if(Kt=it,Qt=It>>>5,It+=1,qt=(pt=qt)+Qt,pt>ft){lt=!1;break}it=Lt(Rt(tt,qt),Tt),ot=Ct+rt[Kt],rt[Kt]=pt-Ct}while(!At(tt,pt,ot));if(!lt)break;kt=bt(tt,jt,pt-jt,et,kt);do{for(Yt=pt,Bt=4;pt+Bt<Mt&&tt[pt+Bt]===tt[ot+Bt];)Bt+=1;if(pt+=Bt,kt=Gt(et,kt,Yt-ot,Bt),jt=pt,pt>=ft){lt=!1;break}rt[Lt(Rt(tt,pt-1),Tt)]=pt-1-Ct,ot=Ct+rt[Dt=Lt(Rt(tt,pt),Tt)],rt[Dt]=pt-Ct}while(At(tt,pt,ot));if(!lt)break;it=Lt(Rt(tt,pt+=1),Tt)}return jt<Mt&&(kt=bt(tt,jt,Mt-jt,et,kt)),kt}function kt(tt){this.array=tt}kt.prototype.maxCompressedLength=function(){var tt=this.array.length;return 32+tt+Math.floor(tt/6)},kt.prototype.compressToBuffer=function(tt){var pt,ht=this.array,Lt=ht.length,Rt=0,At=0;for(At=function(tt,pt,ht){do{pt[ht]=127&tt,(tt>>>=7)>0&&(pt[ht]+=128),ht+=1}while(tt>0);return ht}(Lt,tt,At);Rt<Lt;)At=et(ht,Rt,pt=Math.min(Lt-Rt,65536),tt,At),Rt+=pt;return At},pt.d=kt},14:(tt,pt)=>{var ht=[0,255,65535,16777215,4294967295];function Lt(tt,pt,ht,Lt,Rt){var At;for(At=0;At<Rt;At++)ht[Lt+At]=tt[pt+At]}function Rt(tt,pt,ht,Lt){var Rt;for(Rt=0;Rt<Lt;Rt++)tt[pt+Rt]=tt[pt-ht+Rt]}function At(tt){this.array=tt,this.pos=0}At.prototype.readUncompressedLength=function(){for(var tt,pt,ht=0,Lt=0;Lt<32&&this.pos<this.array.length;){if(tt=this.array[this.pos],this.pos+=1,(pt=127&tt)<<Lt>>>Lt!==pt)return-1;if(ht|=pt<<Lt,tt<128)return ht;Lt+=7}return-1},At.prototype.uncompressToBuffer=function(tt){for(var pt,At,bt,Ut,Gt=this.array,et=Gt.length,kt=this.pos,mt=0;kt<Gt.length;)if(pt=Gt[kt],kt+=1,0===(3&pt)){if((At=1+(pt>>>2))>60){if(kt+3>=et)return!1;bt=At-60,At=1+((At=Gt[kt]+(Gt[kt+1]<<8)+(Gt[kt+2]<<16)+(Gt[kt+3]<<24))&ht[bt]),kt+=bt}if(kt+At>et)return!1;Lt(Gt,kt,tt,mt,At),kt+=At,mt+=At}else{switch(3&pt){case 1:At=4+(pt>>>2&7),Ut=Gt[kt]+(pt>>>5<<8),kt+=1;break;case 2:if(kt+1>=et)return!1;At=1+(pt>>>2),Ut=Gt[kt]+(Gt[kt+1]<<8),kt+=2;break;case 3:if(kt+3>=et)return!1;At=1+(pt>>>2),Ut=Gt[kt]+(Gt[kt+1]<<8)+(Gt[kt+2]<<16)+(Gt[kt+3]<<24),kt+=4}if(0===Ut||Ut>mt)return!1;Rt(tt,mt,Ut,At),mt+=At}return!0},pt.d=At}},pt={};var ht=function ht(Lt){var Rt=pt[Lt];if(void 0!==Rt)return Rt.exports;var At=pt[Lt]={exports:{}};return tt[Lt](At,At.exports,ht),At.exports}(12);function Lt(tt){const pt=(new TextEncoder).encode(tt);return{bytes:(0,ht.e)(pt),inflatedBytes:pt.byteLength}}const Rt=self;self.onmessage=tt=>{const{id:pt,text:ht}=tt.data,At={id:pt,...Lt(ht)};Rt.postMessage(At,[At.bytes.buffer])}})();', "Worker", void 0, ht.p + "replayDomChunk.worker.156a0048.worker.js")
+    function VN() {
+      return ON()('(()=>{var NN={13:(NN,nN,eN)=>{function tN(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function ON(NN){return NN instanceof Uint8Array&&(!tN()||!Buffer.isBuffer(NN))}function VN(NN){return NN instanceof ArrayBuffer}function uN(NN){return!!tN()&&Buffer.isBuffer(NN)}var KN=eN(15).c,HN=eN(23).d,FN="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";nN.e=function(NN){if(!ON(NN)&&!VN(NN)&&!uN(NN))throw new TypeError(FN);var nN=!1,eN=!1;ON(NN)?nN=!0:VN(NN)&&(eN=!0,NN=new Uint8Array(NN));var tN,KN,fN,rN=new HN(NN),dN=rN.maxCompressedLength();if(nN?(tN=new Uint8Array(dN),fN=rN.compressToBuffer(tN)):eN?(tN=new ArrayBuffer(dN),KN=new Uint8Array(tN),fN=rN.compressToBuffer(KN)):(tN=Buffer.alloc(dN),fN=rN.compressToBuffer(tN)),!tN.slice){var LN=new Uint8Array(Array.prototype.slice.call(tN,0,fN));if(nN)return LN;if(eN)return LN.buffer;throw new Error("Not implemented")}return tN.slice(0,fN)}},23:(NN,nN)=>{var eN=new Array(15);function tN(NN,nN){return 506832829*NN>>>nN}function ON(NN,nN){return NN[nN]+(NN[nN+1]<<8)+(NN[nN+2]<<16)+(NN[nN+3]<<24)}function VN(NN,nN,eN){return NN[nN]===NN[eN]&&NN[nN+1]===NN[eN+1]&&NN[nN+2]===NN[eN+2]&&NN[nN+3]===NN[eN+3]}function uN(NN,nN,eN,tN,ON){return eN<=60?(tN[ON]=eN-1<<2,ON+=1):eN<256?(tN[ON]=240,tN[ON+1]=eN-1,ON+=2):(tN[ON]=244,tN[ON+1]=eN-1&255,tN[ON+2]=eN-1>>>8,ON+=3),function(NN,nN,eN,tN,ON){var VN;for(VN=0;VN<ON;VN++)eN[tN+VN]=NN[nN+VN]}(NN,nN,tN,ON,eN),ON+eN}function KN(NN,nN,eN,tN){return tN<12&&eN<2048?(NN[nN]=1+(tN-4<<2)+(eN>>>8<<5),NN[nN+1]=255&eN,nN+2):(NN[nN]=2+(tN-1<<2),NN[nN+1]=255&eN,NN[nN+2]=eN>>>8,nN+3)}function HN(NN,nN,eN,tN){for(;tN>=68;)nN=KN(NN,nN,eN,64),tN-=64;return tN>64&&(nN=KN(NN,nN,eN,60),tN-=60),KN(NN,nN,eN,tN)}function FN(NN,nN,KN,FN,fN){for(var rN=1;1<<rN<=KN&&rN<=14;)rN+=1;var dN=32-(rN-=1);"undefined"===typeof eN[rN]&&(eN[rN]=new Uint16Array(1<<rN));var LN,BN=eN[rN];for(LN=0;LN<BN.length;LN++)BN[LN]=0;var jN,TN,hN,RN,XN,YN,gN,JN,iN,wN,ZN=nN+KN,bN=nN,GN=nN,sN=!0;if(KN>=15)for(jN=ZN-15,hN=tN(ON(NN,nN+=1),dN);sN;){YN=32,RN=nN;do{if(TN=hN,gN=YN>>>5,YN+=1,RN=(nN=RN)+gN,nN>jN){sN=!1;break}hN=tN(ON(NN,RN),dN),XN=bN+BN[TN],BN[TN]=nN-bN}while(!VN(NN,nN,XN));if(!sN)break;fN=uN(NN,GN,nN-GN,FN,fN);do{for(JN=nN,iN=4;nN+iN<ZN&&NN[nN+iN]===NN[XN+iN];)iN+=1;if(nN+=iN,fN=HN(FN,fN,JN-XN,iN),GN=nN,nN>=jN){sN=!1;break}BN[tN(ON(NN,nN-1),dN)]=nN-1-bN,XN=bN+BN[wN=tN(ON(NN,nN),dN)],BN[wN]=nN-bN}while(VN(NN,nN,XN));if(!sN)break;hN=tN(ON(NN,nN+=1),dN)}return GN<ZN&&(fN=uN(NN,GN,ZN-GN,FN,fN)),fN}function fN(NN){this.array=NN}fN.prototype.maxCompressedLength=function(){var NN=this.array.length;return 32+NN+Math.floor(NN/6)},fN.prototype.compressToBuffer=function(NN){var nN,eN=this.array,tN=eN.length,ON=0,VN=0;for(VN=function(NN,nN,eN){do{nN[eN]=127&NN,(NN>>>=7)>0&&(nN[eN]+=128),eN+=1}while(NN>0);return eN}(tN,NN,VN);ON<tN;)VN=FN(eN,ON,nN=Math.min(tN-ON,65536),NN,VN),ON+=nN;return VN},nN.d=fN},15:(NN,nN)=>{var eN=[0,255,65535,16777215,4294967295];function tN(NN,nN,eN,tN,ON){var VN;for(VN=0;VN<ON;VN++)eN[tN+VN]=NN[nN+VN]}function ON(NN,nN,eN,tN){var ON;for(ON=0;ON<tN;ON++)NN[nN+ON]=NN[nN-eN+ON]}function VN(NN){this.array=NN,this.pos=0}VN.prototype.readUncompressedLength=function(){for(var NN,nN,eN=0,tN=0;tN<32&&this.pos<this.array.length;){if(NN=this.array[this.pos],this.pos+=1,(nN=127&NN)<<tN>>>tN!==nN)return-1;if(eN|=nN<<tN,NN<128)return eN;tN+=7}return-1},VN.prototype.uncompressToBuffer=function(NN){for(var nN,VN,uN,KN,HN=this.array,FN=HN.length,fN=this.pos,rN=0;fN<HN.length;)if(nN=HN[fN],fN+=1,0===(3&nN)){if((VN=1+(nN>>>2))>60){if(fN+3>=FN)return!1;uN=VN-60,VN=1+((VN=HN[fN]+(HN[fN+1]<<8)+(HN[fN+2]<<16)+(HN[fN+3]<<24))&eN[uN]),fN+=uN}if(fN+VN>FN)return!1;tN(HN,fN,NN,rN,VN),fN+=VN,rN+=VN}else{switch(3&nN){case 1:VN=4+(nN>>>2&7),KN=HN[fN]+(nN>>>5<<8),fN+=1;break;case 2:if(fN+1>=FN)return!1;VN=1+(nN>>>2),KN=HN[fN]+(HN[fN+1]<<8),fN+=2;break;case 3:if(fN+3>=FN)return!1;VN=1+(nN>>>2),KN=HN[fN]+(HN[fN+1]<<8)+(HN[fN+2]<<16)+(HN[fN+3]<<24),fN+=4}if(0===KN||KN>rN)return!1;ON(NN,rN,KN,VN),rN+=VN}return!0},nN.c=VN}},nN={};var eN=function eN(tN){var ON=nN[tN];if(void 0!==ON)return ON.exports;var VN=nN[tN]={exports:{}};return NN[tN](VN,VN.exports,eN),VN.exports}(13);function tN(NN){const nN=(new TextEncoder).encode(NN);return{bytes:(0,eN.e)(nN),inflatedBytes:nN.byteLength}}const ON=self;self.onmessage=NN=>{const{id:nN,text:eN}=NN.data,VN={id:nN,...tN(eN)};ON.postMessage(VN,[VN.bytes.buffer])}})();', "Worker", void 0, eN.p + "replayDomChunk.worker.91322f62.worker.js")
     }
-    class bt {
+    class uN {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = tt, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = NN, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      pack(tt) {
-        return new Promise(((pt, ht) => {
-          var Lt;
-          const Rt = null !== (Lt = this.worker) && void 0 !== Lt ? Lt : this.start();
-          if (null === Rt) return void ht(this.failure);
-          const At = this.nextId++;
-          this.waiting.set(At, {
-            resolve: pt,
-            reject: ht
+      pack(NN) {
+        return new Promise(((nN, eN) => {
+          var tN;
+          const ON = null !== (tN = this.worker) && void 0 !== tN ? tN : this.start();
+          if (null === ON) return void eN(this.failure);
+          const VN = this.nextId++;
+          this.waiting.set(VN, {
+            resolve: nN,
+            reject: eN
           });
-          const bt = {
-            id: At,
-            text: tt
+          const uN = {
+            id: VN,
+            text: NN
           };
-          Rt.postMessage(bt), this.watchdog ??= this.startWatchdog()
+          ON.postMessage(uN), this.watchdog ??= this.startWatchdog()
         }))
       }
       forgetWaiting() {
@@ -521,305 +521,305 @@ export const modules = {
       start() {
         if (null !== this.failure) return null;
         try {
-          this.worker = new At
-        } catch (tt) {
-          return this.broke(`didn't start: ${String(tt)}`), null
+          this.worker = new VN
+        } catch (NN) {
+          return this.broke(`didn't start: ${String(NN)}`), null
         }
-        return this.worker.onmessage = tt => {
+        return this.worker.onmessage = NN => {
           const {
-            id: pt,
-            bytes: ht,
-            inflatedBytes: Lt
-          } = tt.data, Rt = this.waiting.get(pt);
-          this.waiting.delete(pt), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === Rt || void 0 === Rt || Rt.resolve({
-            bytes: ht,
-            inflatedBytes: Lt
+            id: nN,
+            bytes: eN,
+            inflatedBytes: tN
+          } = NN.data, ON = this.waiting.get(nN);
+          this.waiting.delete(nN), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === ON || void 0 === ON || ON.resolve({
+            bytes: eN,
+            inflatedBytes: tN
           })
-        }, this.worker.onerror = tt => {
-          this.broke(tt.message || "it didn't load")
+        }, this.worker.onerror = NN => {
+          this.broke(NN.message || "it didn't load")
         }, this.worker.onmessageerror = () => {
           this.broke("a reply couldn't be read")
         }, this.worker
       }
       startWatchdog() {
-        const tt = performance.now();
+        const NN = performance.now();
         return setTimeout((() => {
-          if (!this.rearmed && performance.now() - tt > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          if (!this.rearmed && performance.now() - NN > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
           this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
         }), this.quietMs)
       }
       stopWatchdog() {
         this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
       }
-      broke(tt) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${tt}`), this.fail(new Error(`page recording worker failed: ${tt}`))
+      broke(NN) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${NN}`), this.fail(new Error(`page recording worker failed: ${NN}`))
       }
-      fail(tt) {
-        var pt;
-        this.failure ??= tt, this.stopWatchdog(), null === (pt = this.worker) || void 0 === pt || pt.terminate(), this.worker = null;
+      fail(NN) {
+        var nN;
+        this.failure ??= NN, this.stopWatchdog(), null === (nN = this.worker) || void 0 === nN || nN.terminate(), this.worker = null;
         for (const {
-            reject: ht
+            reject: eN
           }
-          of this.waiting.values()) ht(tt);
+          of this.waiting.values()) eN(NN);
         this.waiting.clear()
       }
     }
   },
-  44247: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt
+  44212: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON
     });
-    var Lt = ht(44250);
+    var tN = eN(44217);
 
-    function Rt(tt) {
-      const pt = (new TextEncoder).encode(tt);
+    function ON(NN) {
+      const nN = (new TextEncoder).encode(NN);
       return {
-        bytes: (0, Lt.d)(pt),
-        inflatedBytes: pt.byteLength
+        bytes: (0, tN.b)(nN),
+        inflatedBytes: nN.byteLength
       }
     }
   },
-  44270: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  44236: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => VN
     });
-    const Lt = 20;
-    let Rt = Date.now() - performance.now();
+    const tN = 20;
+    let ON = Date.now() - performance.now();
 
-    function At() {
-      const tt = performance.now(),
-        pt = Date.now();
-      return Math.abs(pt - (tt + Rt)) > Lt && (Rt = pt - tt), tt + Rt
+    function VN() {
+      const NN = performance.now(),
+        nN = Date.now();
+      return Math.abs(nN - (NN + ON)) > tN && (ON = nN - NN), NN + ON
     }
   },
-  44279: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => bt
+  44238: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN
     });
-    var Lt = ht(44286),
-      Rt = ht(44293),
-      At = ht(1429);
+    var tN = eN(44245),
+      ON = eN(44250),
+      VN = eN(1448);
 
-    function bt() {
+    function uN() {
       return {
-        segmentUploadUrl: `${At.clientSideServerUrls.indexUrl}${Lt.o}`,
-        manifestUrl: `${At.clientSideServerUrls.indexUrl}${Lt.k}`,
+        segmentUploadUrl: `${VN.clientSideServerUrls.indexUrl}${tN.l}`,
+        manifestUrl: `${VN.clientSideServerUrls.indexUrl}${tN.g}`,
         timeline: {
-          url: `${At.clientSideServerUrls.indexUrl}${Rt.m}`,
-          maxEvents: Rt.h,
-          maxBodyBytes: Rt.d
+          url: `${VN.clientSideServerUrls.indexUrl}${ON.m}`,
+          maxEvents: ON.e,
+          maxBodyBytes: ON.d
         }
       }
     }
   },
-  44301: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      e: () => bt,
-      i: () => At
+  44252: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      f: () => uN,
+      i: () => VN
     });
-    var Lt = ht(2052);
-    const Rt = 32768;
+    var tN = eN(2061);
+    const ON = 32768;
 
-    function At(tt) {
-      return (new TextEncoder).encode(tt).byteLength
+    function VN(NN) {
+      return (new TextEncoder).encode(NN).byteLength
     }
-    const bt = new class {
+    const uN = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(tt, pt, ht, Rt, At) {
-        if (this.inFlightBytes + ht > 49152) return await fetch(tt, pt);
-        this.inFlightBytes += ht, this.countLabel(Rt, 1), null === At || void 0 === At || At(!0);
-        const bt = () => {
-          this.inFlightBytes -= ht, this.countLabel(Rt, -1)
+      async fetch(NN, nN, eN, ON, VN) {
+        if (this.inFlightBytes + eN > 49152) return await fetch(NN, nN);
+        this.inFlightBytes += eN, this.countLabel(ON, 1), null === VN || void 0 === VN || VN(!0);
+        const uN = () => {
+          this.inFlightBytes -= eN, this.countLabel(ON, -1)
         };
-        let Ut;
+        let KN;
         try {
-          Ut = await fetch(tt, {
-            ...pt,
+          KN = await fetch(NN, {
+            ...nN,
             keepalive: !0
           })
-        } catch (et) {
-          var Gt;
-          if (bt(), null !== (Gt = pt.signal) && void 0 !== Gt && Gt.aborted || (0, Lt.c)()) throw et;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", et), null === At || void 0 === At || At(!1), await fetch(tt, pt)
+        } catch (FN) {
+          var HN;
+          if (uN(), null !== (HN = nN.signal) && void 0 !== HN && HN.aborted || (0, tN.b)()) throw FN;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", FN), null === VN || void 0 === VN || VN(!1), await fetch(NN, nN)
         }
-        return bt(), Ut
+        return uN(), KN
       }
-      isInFlight(tt) {
-        var pt;
-        return (null !== (pt = this.inFlightLabels.get(tt)) && void 0 !== pt ? pt : 0) > 0
+      isInFlight(NN) {
+        var nN;
+        return (null !== (nN = this.inFlightLabels.get(NN)) && void 0 !== nN ? nN : 0) > 0
       }
-      sendBeacon(tt, pt) {
-        const ht = At(pt);
-        return !(this.inFlightBytes + ht > 57344) && this.beaconSent(navigator.sendBeacon(tt, new Blob([pt], {
+      sendBeacon(NN, nN) {
+        const eN = VN(nN);
+        return !(this.inFlightBytes + eN > 57344) && this.beaconSent(navigator.sendBeacon(NN, new Blob([nN], {
           type: "text/plain"
-        })), ht)
+        })), eN)
       }
-      sendUploadBeacon(tt, pt, ht) {
-        return !(this.inFlightBytes + ht > 40960) && this.beaconSent(navigator.sendBeacon(tt, pt), ht)
+      sendUploadBeacon(NN, nN, eN) {
+        return !(this.inFlightBytes + eN > 40960) && this.beaconSent(navigator.sendBeacon(NN, nN), eN)
       }
-      countLabel(tt, pt) {
-        var ht;
-        void 0 !== tt && this.inFlightLabels.set(tt, (null !== (ht = this.inFlightLabels.get(tt)) && void 0 !== ht ? ht : 0) + pt)
+      countLabel(NN, nN) {
+        var eN;
+        void 0 !== NN && this.inFlightLabels.set(NN, (null !== (eN = this.inFlightLabels.get(NN)) && void 0 !== eN ? eN : 0) + nN)
       }
-      beaconSent(tt, pt) {
-        return tt && (this.inFlightBytes += pt, setTimeout((() => {
-          this.inFlightBytes -= pt
-        }), 1e4)), tt
+      beaconSent(NN, nN) {
+        return NN && (this.inFlightBytes += nN, setTimeout((() => {
+          this.inFlightBytes -= nN
+        }), 1e4)), NN
       }
     }
   },
-  44310: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt
+  44257: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN
     });
-    var Lt = ht(44301),
-      Rt = ht(1434);
-    const At = 6e4;
-    async function bt(tt, pt) {
-      const ht = JSON.stringify(pt);
+    var tN = eN(44252),
+      ON = eN(1459);
+    const VN = 6e4;
+    async function uN(NN, nN) {
+      const eN = JSON.stringify(nN);
       try {
-        const pt = await Lt.e.fetch(tt, {
+        const nN = await tN.f.fetch(NN, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: ht,
-          signal: (0, Rt.t)(At)
-        }, (0, Lt.i)(ht));
-        return await async function(tt) {
-          if (!tt.ok) return 413 === tt.status ? "refused" : "retryLater";
-          const pt = await tt.json();
-          return "rejected" in pt ? (console.warn(`Session replay manifest refused: ${pt.reason}`), pt.retryable ? "retryLater" : "refused") : "uploaded"
-        }(pt)
-      } catch (bt) {
-        return console.warn("Session replay manifest upload failed.", bt), "retryLater"
+          body: eN,
+          signal: (0, ON.x)(VN)
+        }, (0, tN.i)(eN));
+        return await async function(NN) {
+          if (!NN.ok) return 413 === NN.status ? "refused" : "retryLater";
+          const nN = await NN.json();
+          return "rejected" in nN ? (console.warn(`Session replay manifest refused: ${nN.reason}`), nN.retryable ? "retryLater" : "refused") : "uploaded"
+        }(nN)
+      } catch (uN) {
+        return console.warn("Session replay manifest upload failed.", uN), "retryLater"
       }
     }
   },
-  44314: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ut,
-      e: () => Gt
+  44263: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => KN,
+      g: () => HN
     });
-    var Lt = ht(44301);
-    const Rt = 16384,
-      At = 100,
-      bt = (0, Lt.i)(',"domSegments":[]');
+    var tN = eN(44252);
+    const ON = 16384,
+      VN = 100,
+      uN = (0, tN.i)(',"domSegments":[]');
 
-    function Ut(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rt;
+    function KN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ON;
       const {
-        domSegments: Ut,
-        ...Gt
-      } = tt.manifest, et = () => ({
-        ...tt,
+        domSegments: KN,
+        ...HN
+      } = NN.manifest, FN = () => ({
+        ...NN,
         manifest: {
-          ...Gt,
+          ...HN,
           videoSegments: [],
           telemetrySegments: [],
           games: []
         },
         creatorGrants: []
-      }), kt = (0, Lt.i)(JSON.stringify(et())), mt = [];
-      let Tt = {
-          request: et(),
+      }), fN = (0, tN.i)(JSON.stringify(FN())), rN = [];
+      let dN = {
+          request: FN(),
           items: []
         },
-        Ot = kt;
-      const rt = (tt, pt) => {
-          var ht;
-          return "domSegments" === pt ? null !== (ht = tt.manifest.domSegments) && void 0 !== ht ? ht : [] : "creatorGrants" === pt ? tt.creatorGrants : tt.manifest[pt]
+        LN = fN;
+      const BN = (NN, nN) => {
+          var eN;
+          return "domSegments" === nN ? null !== (eN = NN.manifest.domSegments) && void 0 !== eN ? eN : [] : "creatorGrants" === nN ? NN.creatorGrants : NN.manifest[nN]
         },
-        ft = (tt, pt, ht) => ht + (tt.length > 0 ? 1 : "domSegments" === pt.list ? bt : 0);
-      for (const Rt of pt) {
-        const tt = (0, Lt.i)(JSON.stringify(Rt.value));
-        let pt = rt(Tt.request, Rt.list);
-        Tt.items.length > 0 && (Ot + ft(pt, Rt, tt) > ht || pt.length >= At) && (mt.push(Tt), Tt = {
-          request: et(),
+        jN = (NN, nN, eN) => eN + (NN.length > 0 ? 1 : "domSegments" === nN.list ? uN : 0);
+      for (const ON of nN) {
+        const NN = (0, tN.i)(JSON.stringify(ON.value));
+        let nN = BN(dN.request, ON.list);
+        dN.items.length > 0 && (LN + jN(nN, ON, NN) > eN || nN.length >= VN) && (rN.push(dN), dN = {
+          request: FN(),
           items: []
-        }, Ot = kt, pt = rt(Tt.request, Rt.list)), Ot += ft(pt, Rt, tt), "domSegments" === Rt.list && (Tt.request.manifest.domSegments = pt), pt.push(Rt.value), Tt.items.push(Rt)
+        }, LN = fN, nN = BN(dN.request, ON.list)), LN += jN(nN, ON, NN), "domSegments" === ON.list && (dN.request.manifest.domSegments = nN), nN.push(ON.value), dN.items.push(ON)
       }
-      return mt.push(Tt), mt
+      return rN.push(dN), rN
     }
 
-    function Gt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt;
-      return Ut(tt, function(tt) {
-        var pt;
-        return [...tt.creatorGrants.map((tt => ({
+    function HN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON;
+      return KN(NN, function(NN) {
+        var nN;
+        return [...NN.creatorGrants.map((NN => ({
           list: "creatorGrants",
-          value: tt
-        }))), ...tt.manifest.games.map((tt => ({
+          value: NN
+        }))), ...NN.manifest.games.map((NN => ({
           list: "games",
-          value: tt
-        }))), ...tt.manifest.videoSegments.map((tt => ({
+          value: NN
+        }))), ...NN.manifest.videoSegments.map((NN => ({
           list: "videoSegments",
-          value: tt
-        }))), ...tt.manifest.telemetrySegments.map((tt => ({
+          value: NN
+        }))), ...NN.manifest.telemetrySegments.map((NN => ({
           list: "telemetrySegments",
-          value: tt
-        }))), ...(null !== (pt = tt.manifest.domSegments) && void 0 !== pt ? pt : []).map((tt => ({
+          value: NN
+        }))), ...(null !== (nN = NN.manifest.domSegments) && void 0 !== nN ? nN : []).map((NN => ({
           list: "domSegments",
-          value: tt
+          value: NN
         })))]
-      }(tt), pt).map((tt => {
+      }(NN), nN).map((NN => {
         let {
-          request: pt
-        } = tt;
-        return pt
+          request: nN
+        } = NN;
+        return nN
       }))
     }
   },
-  44325: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt
+  44278: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN
     });
-    class Lt extends Error {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(tt), this.status = pt, this.storageCode = ht
+    class tN extends Error {
+      constructor(NN, nN) {
+        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(NN), this.status = nN, this.storageCode = eN
       }
     }
   },
-  44293: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      h: () => At,
-      j: () => bt,
-      k: () => Ut,
-      m: () => Lt
+  44250: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => ON,
+      e: () => VN,
+      h: () => uN,
+      j: () => KN,
+      m: () => tN
     });
-    const Lt = "/index/replay/timeline",
-      Rt = 102400,
-      At = 100,
-      bt = 64,
-      Ut = 32768
+    const tN = "/index/replay/timeline",
+      ON = 102400,
+      VN = 100,
+      uN = 64,
+      KN = 32768
   },
-  44286: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Ut,
-      h: () => Gt,
-      k: () => Rt,
-      n: () => At,
-      o: () => Lt,
-      s: () => bt
+  44245: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => KN,
+      f: () => HN,
+      g: () => ON,
+      k: () => VN,
+      l: () => tN,
+      o: () => uN
     });
-    const Lt = "/index/replay/segment-upload-url",
-      Rt = "/index/replay/manifest";
-    const At = 65536;
+    const tN = "/index/replay/segment-upload-url",
+      ON = "/index/replay/manifest";
+    const VN = 65536;
 
-    function bt(tt) {
+    function uN(NN) {
       return {
-        count: Math.ceil(tt.segmentDurationMs / tt.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * tt.bitrate / 8 * (tt.partDurationMs / 1e3)) + 32768
+        count: Math.ceil(NN.segmentDurationMs / NN.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * NN.bitrate / 8 * (NN.partDurationMs / 1e3)) + 32768
       }
     }
-    const Ut = 24576,
-      Gt = (Math.ceil(Ut / 3), 432e5)
+    const KN = 24576,
+      HN = (Math.ceil(KN / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

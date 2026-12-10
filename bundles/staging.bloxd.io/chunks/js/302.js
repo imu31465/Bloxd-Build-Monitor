@@ -1,127 +1,127 @@
 export const id = 302;
 export const ids = [302, 307, 311];
 export const modules = {
-  45069: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt,
-      g: () => Ut
+  45016: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => uN,
+      f: () => KN
     });
-    var Lt = ht(42964),
-      Rt = ht(44854),
-      At = ht(45044),
-      bt = {};
-    class Ut {
-      constructor(tt) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = tt, this.checkInputs = () => {}
+    var tN = eN(42991),
+      ON = eN(44795),
+      VN = eN(44986),
+      uN = {};
+    class KN {
+      constructor(NN) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = NN, this.checkInputs = () => {}
       }
-      add(tt) {
-        const pt = tt.getSimpleName();
-        this.attached[pt] ? Lt.c.Warn("camera input of type " + pt + " already exists on camera") : (this.attached[pt] = tt, tt.camera = this.camera, tt.checkInputs && (this.checkInputs = this._addCheckInputs(tt.checkInputs.bind(tt))), this.attachedToElement && tt.attachControl(this.noPreventDefault))
+      add(NN) {
+        const nN = NN.getSimpleName();
+        this.attached[nN] ? tN.c.Warn("camera input of type " + nN + " already exists on camera") : (this.attached[nN] = NN, NN.camera = this.camera, NN.checkInputs && (this.checkInputs = this._addCheckInputs(NN.checkInputs.bind(NN))), this.attachedToElement && NN.attachControl(this.noPreventDefault))
       }
-      remove(tt) {
-        for (const pt in this.attached) {
-          const ht = this.attached[pt];
-          if (ht === tt) return ht.detachControl(), ht.camera = null, delete this.attached[pt], void this.rebuildInputCheck()
+      remove(NN) {
+        for (const nN in this.attached) {
+          const eN = this.attached[nN];
+          if (eN === NN) return eN.detachControl(), eN.camera = null, delete this.attached[nN], void this.rebuildInputCheck()
         }
       }
-      removeByType(tt) {
-        for (const pt in this.attached) {
-          const ht = this.attached[pt];
-          ht.getClassName() === tt && (ht.detachControl(), ht.camera = null, delete this.attached[pt], this.rebuildInputCheck())
+      removeByType(NN) {
+        for (const nN in this.attached) {
+          const eN = this.attached[nN];
+          eN.getClassName() === NN && (eN.detachControl(), eN.camera = null, delete this.attached[nN], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(tt) {
-        const pt = this.checkInputs;
+      _addCheckInputs(NN) {
+        const nN = this.checkInputs;
         return () => {
-          pt(), tt()
+          nN(), NN()
         }
       }
-      attachInput(tt) {
-        this.attachedToElement && tt.attachControl(this.noPreventDefault)
+      attachInput(NN) {
+        this.attachedToElement && NN.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          tt = !At.c.ForceAttachControlToAlwaysPreventDefault && tt, this.attachedToElement = !0, this.noPreventDefault = tt;
-          for (const pt in this.attached) this.attached[pt].attachControl(tt)
+          NN = !VN.d.ForceAttachControlToAlwaysPreventDefault && NN, this.attachedToElement = !0, this.noPreventDefault = NN;
+          for (const nN in this.attached) this.attached[nN].attachControl(NN)
         }
       }
       detachElement() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const pt in this.attached) this.attached[pt].detachControl(), tt && (this.attached[pt].camera = null);
+        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const nN in this.attached) this.attached[nN].detachControl(), NN && (this.attached[nN].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const tt in this.attached) {
-          const pt = this.attached[tt];
-          pt.checkInputs && (this.checkInputs = this._addCheckInputs(pt.checkInputs.bind(pt)))
+        for (const NN in this.attached) {
+          const nN = this.attached[NN];
+          nN.checkInputs && (this.checkInputs = this._addCheckInputs(nN.checkInputs.bind(nN)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(tt) {
-        const pt = {};
-        for (const ht in this.attached) {
-          const tt = this.attached[ht],
-            Lt = Rt.d.Serialize(tt);
-          pt[tt.getClassName()] = Lt
+      serialize(NN) {
+        const nN = {};
+        for (const eN in this.attached) {
+          const NN = this.attached[eN],
+            tN = ON.b.Serialize(NN);
+          nN[NN.getClassName()] = tN
         }
-        tt.inputsmgr = pt
+        NN.inputsmgr = nN
       }
-      parse(tt) {
-        const pt = tt.inputsmgr;
-        if (pt) {
+      parse(NN) {
+        const nN = NN.inputsmgr;
+        if (nN) {
           this.clear();
-          for (const tt in pt) {
-            const ht = bt[tt];
-            if (ht) {
-              const Lt = pt[tt],
-                At = Rt.d.Parse((() => new ht), Lt, null);
-              this.add(At)
+          for (const NN in nN) {
+            const eN = uN[NN];
+            if (eN) {
+              const tN = nN[NN],
+                VN = ON.b.Parse((() => new eN), tN, null);
+              this.add(VN)
             }
           }
         } else
-          for (const ht in this.attached) {
-            const pt = bt[this.attached[ht].getClassName()];
-            if (pt) {
-              const Lt = Rt.d.Parse((() => new pt), tt, null);
-              this.remove(this.attached[ht]), this.add(Lt)
+          for (const eN in this.attached) {
+            const nN = uN[this.attached[eN].getClassName()];
+            if (nN) {
+              const tN = ON.b.Parse((() => new nN), NN, null);
+              this.remove(this.attached[eN]), this.add(tN)
             }
           }
       }
     }
   },
-  45076: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt.b
+  45022: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => tN.b
     });
-    var Lt = ht(45082);
-    (0, Lt.c)()
+    var tN = eN(45025);
+    (0, tN.c)()
   },
-  45082: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => Tt
+  45025: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => fN,
+      c: () => dN
     });
-    var Lt = ht(44827),
-      Rt = ht(44835),
-      At = ht(41225),
-      bt = ht(41329),
-      Ut = ht(45084),
-      Gt = ht(45047),
-      et = ht(41278);
-    let kt = (() => {
-        var tt;
-        let pt, ht, Gt = Ut.d,
-          et = [],
-          kt = [],
-          mt = [],
-          Tt = [];
-        return tt = class extends Gt {
-          constructor(tt, pt, ht, Rt) {
-            super(tt, ht, Rt), this.groundColor = (0, Lt.l)(this, et, new bt.c(0, 0, 0)), this.direction = ((0, Lt.l)(this, kt), (0, Lt.l)(this, mt, void 0)), (0, Lt.l)(this, Tt), this.direction = pt || At.s.Up()
+    var tN = eN(44781),
+      ON = eN(44785),
+      VN = eN(41256),
+      uN = eN(41365),
+      KN = eN(45031),
+      HN = eN(44993),
+      FN = eN(41304);
+    let fN = (() => {
+        var NN;
+        let nN, eN, HN = KN.e,
+          FN = [],
+          fN = [],
+          rN = [],
+          dN = [];
+        return NN = class extends HN {
+          constructor(NN, nN, eN, ON) {
+            super(NN, eN, ON), this.groundColor = (0, tN.m)(this, FN, new uN.d(0, 0, 0)), this.direction = ((0, tN.m)(this, fN), (0, tN.m)(this, rN, void 0)), (0, tN.m)(this, dN), this.direction = nN || VN.q.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -129,499 +129,499 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(tt) {
-            return this.direction = At.s.Normalize(tt.subtract(At.s.Zero())), this.direction
+          setDirectionToTarget(NN) {
+            return this.direction = VN.q.Normalize(NN.subtract(VN.q.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(tt, pt) {
-            const ht = At.s.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", ht.x, ht.y, ht.z, 0, pt), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), pt), this
+          transferToEffect(NN, nN) {
+            const eN = VN.q.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", eN.x, eN.y, eN.z, 0, nN), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), nN), this
           }
-          transferToNodeMaterialEffect(tt, pt) {
-            const ht = At.s.Normalize(this.direction);
-            return tt.setFloat3(pt, ht.x, ht.y, ht.z), this
+          transferToNodeMaterialEffect(NN, nN) {
+            const eN = VN.q.Normalize(this.direction);
+            return NN.setFloat3(nN, eN.x, eN.y, eN.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = At.c.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = VN.d.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return Ut.d.LIGHTTYPEID_HEMISPHERICLIGHT
+            return KN.e.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(tt, pt) {
-            tt["HEMILIGHT" + pt] = !0
+          prepareLightSpecificDefines(NN, nN) {
+            NN["HEMILIGHT" + nN] = !0
           }
         }, (() => {
-          const At = "function" === typeof Symbol && Symbol.metadata ? Object.create(Gt[Symbol.metadata] ?? null) : void 0;
-          pt = [(0, Rt.m)()], ht = [(0, Rt.H)()], (0, Lt.h)(null, null, pt, {
+          const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(HN[Symbol.metadata] ?? null) : void 0;
+          nN = [(0, ON.h)()], eN = [(0, ON.w)()], (0, tN.i)(null, null, nN, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: tt => "groundColor" in tt,
-              get: tt => tt.groundColor,
-              set: (tt, pt) => {
-                tt.groundColor = pt
+              has: NN => "groundColor" in NN,
+              get: NN => NN.groundColor,
+              set: (NN, nN) => {
+                NN.groundColor = nN
               }
             },
-            metadata: At
-          }, et, kt), (0, Lt.h)(null, null, ht, {
+            metadata: VN
+          }, FN, fN), (0, tN.i)(null, null, eN, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: tt => "direction" in tt,
-              get: tt => tt.direction,
-              set: (tt, pt) => {
-                tt.direction = pt
+              has: NN => "direction" in NN,
+              get: NN => NN.direction,
+              set: (NN, nN) => {
+                NN.direction = nN
               }
             },
-            metadata: At
-          }, mt, Tt), At && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: VN
+          }, rN, dN), VN && Object.defineProperty(NN, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: At
+            value: VN
           })
-        })(), tt
+        })(), NN
       })(),
-      mt = !1;
+      rN = !1;
 
-    function Tt() {
-      mt || (mt = !0, Gt.c.AddNodeConstructor("Light_Type_3", ((tt, pt) => () => new kt(tt, At.s.Zero(), pt))), (0, et.e)("BABYLON.HemisphericLight", kt))
+    function dN() {
+      rN || (rN = !0, HN.e.AddNodeConstructor("Light_Type_3", ((NN, nN) => () => new fN(NN, VN.q.Zero(), nN))), (0, FN.e)("BABYLON.HemisphericLight", fN))
     }
   },
-  41327: (tt, pt, ht) => {
-    ht.d(pt, {
-      Color3: () => Lt.c,
-      d: () => Lt.e
+  41361: (NN, nN, eN) => {
+    eN.d(nN, {
+      Color3: () => tN.d,
+      c: () => tN.f
     });
-    var Lt = ht(41329);
-    (0, Lt.g)()
+    var tN = eN(41365);
+    (0, tN.h)()
   },
-  41955: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt
+  41956: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON
     });
-    var Lt = ht(41957);
-    class Rt {
-      static GetPlanes(tt) {
-        const pt = [];
-        for (let ht = 0; ht < 6; ht++) pt.push(new Lt.d(0, 0, 0, 0));
-        return Rt.GetPlanesToRef(tt, pt), pt
+    var tN = eN(41965);
+    class ON {
+      static GetPlanes(NN) {
+        const nN = [];
+        for (let eN = 0; eN < 6; eN++) nN.push(new tN.e(0, 0, 0, 0));
+        return ON.GetPlanesToRef(NN, nN), nN
       }
-      static GetNearPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[2], pt.normal.y = ht[7] + ht[6], pt.normal.z = ht[11] + ht[10], pt.d = ht[15] + ht[14], pt.normalize()
+      static GetNearPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] + eN[2], nN.normal.y = eN[7] + eN[6], nN.normal.z = eN[11] + eN[10], nN.d = eN[15] + eN[14], nN.normalize()
       }
-      static GetFarPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[2], pt.normal.y = ht[7] - ht[6], pt.normal.z = ht[11] - ht[10], pt.d = ht[15] - ht[14], pt.normalize()
+      static GetFarPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] - eN[2], nN.normal.y = eN[7] - eN[6], nN.normal.z = eN[11] - eN[10], nN.d = eN[15] - eN[14], nN.normalize()
       }
-      static GetLeftPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[0], pt.normal.y = ht[7] + ht[4], pt.normal.z = ht[11] + ht[8], pt.d = ht[15] + ht[12], pt.normalize()
+      static GetLeftPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] + eN[0], nN.normal.y = eN[7] + eN[4], nN.normal.z = eN[11] + eN[8], nN.d = eN[15] + eN[12], nN.normalize()
       }
-      static GetRightPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[0], pt.normal.y = ht[7] - ht[4], pt.normal.z = ht[11] - ht[8], pt.d = ht[15] - ht[12], pt.normalize()
+      static GetRightPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] - eN[0], nN.normal.y = eN[7] - eN[4], nN.normal.z = eN[11] - eN[8], nN.d = eN[15] - eN[12], nN.normalize()
       }
-      static GetTopPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[1], pt.normal.y = ht[7] - ht[5], pt.normal.z = ht[11] - ht[9], pt.d = ht[15] - ht[13], pt.normalize()
+      static GetTopPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] - eN[1], nN.normal.y = eN[7] - eN[5], nN.normal.z = eN[11] - eN[9], nN.d = eN[15] - eN[13], nN.normalize()
       }
-      static GetBottomPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[1], pt.normal.y = ht[7] + ht[5], pt.normal.z = ht[11] + ht[9], pt.d = ht[15] + ht[13], pt.normalize()
+      static GetBottomPlaneToRef(NN, nN) {
+        const eN = NN.m;
+        nN.normal.x = eN[3] + eN[1], nN.normal.y = eN[7] + eN[5], nN.normal.z = eN[11] + eN[9], nN.d = eN[15] + eN[13], nN.normalize()
       }
-      static GetPlanesToRef(tt, pt) {
-        Rt.GetNearPlaneToRef(tt, pt[0]), Rt.GetFarPlaneToRef(tt, pt[1]), Rt.GetLeftPlaneToRef(tt, pt[2]), Rt.GetRightPlaneToRef(tt, pt[3]), Rt.GetTopPlaneToRef(tt, pt[4]), Rt.GetBottomPlaneToRef(tt, pt[5])
+      static GetPlanesToRef(NN, nN) {
+        ON.GetNearPlaneToRef(NN, nN[0]), ON.GetFarPlaneToRef(NN, nN[1]), ON.GetLeftPlaneToRef(NN, nN[2]), ON.GetRightPlaneToRef(NN, nN[3]), ON.GetTopPlaneToRef(NN, nN[4]), ON.GetBottomPlaneToRef(NN, nN[5])
       }
-      static IsPointInFrustum(tt, pt) {
-        for (let ht = 0; ht < 6; ht++)
-          if (pt[ht].dotCoordinate(tt) < 0) return !1;
+      static IsPointInFrustum(NN, nN) {
+        for (let eN = 0; eN < 6; eN++)
+          if (nN[eN].dotCoordinate(NN) < 0) return !1;
         return !0
       }
     }
   },
-  41957: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt
+  41965: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => ON
     });
-    var Lt = ht(41225);
-    class Rt {
-      constructor(tt, pt, ht, Rt) {
-        this.normal = new Lt.s(tt, pt, ht), this.d = Rt
+    var tN = eN(41256);
+    class ON {
+      constructor(NN, nN, eN, ON) {
+        this.normal = new tN.q(NN, nN, eN), this.d = ON
       }
-      bUt() {
+      muN() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new Rt(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new ON(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let tt = this.normal.getHashCode();
-        return tt = 397 * tt ^ this.d, tt
+        let NN = this.normal.getHashCode();
+        return NN = 397 * NN ^ this.d, NN
       }
       normalize() {
-        const tt = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let pt = 0;
-        return 0 !== tt && (pt = 1 / tt), this.normal.x *= pt, this.normal.y *= pt, this.normal.z *= pt, this.d *= pt, this
+        const NN = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let nN = 0;
+        return 0 !== NN && (nN = 1 / NN), this.normal.x *= nN, this.normal.y *= nN, this.normal.z *= nN, this.d *= nN, this
       }
-      transform(tt) {
-        const pt = Rt._TmpMatrix;
-        tt.invertToRef(pt);
-        const ht = pt.m,
-          Lt = this.normal.x,
-          At = this.normal.y,
-          bt = this.normal.z,
-          Ut = this.d,
-          Gt = Lt * ht[0] + At * ht[1] + bt * ht[2] + Ut * ht[3],
-          et = Lt * ht[4] + At * ht[5] + bt * ht[6] + Ut * ht[7],
-          kt = Lt * ht[8] + At * ht[9] + bt * ht[10] + Ut * ht[11],
-          mt = Lt * ht[12] + At * ht[13] + bt * ht[14] + Ut * ht[15];
-        return new Rt(Gt, et, kt, mt)
+      transform(NN) {
+        const nN = ON._TmpMatrix;
+        NN.invertToRef(nN);
+        const eN = nN.m,
+          tN = this.normal.x,
+          VN = this.normal.y,
+          uN = this.normal.z,
+          KN = this.d,
+          HN = tN * eN[0] + VN * eN[1] + uN * eN[2] + KN * eN[3],
+          FN = tN * eN[4] + VN * eN[5] + uN * eN[6] + KN * eN[7],
+          fN = tN * eN[8] + VN * eN[9] + uN * eN[10] + KN * eN[11],
+          rN = tN * eN[12] + VN * eN[13] + uN * eN[14] + KN * eN[15];
+        return new ON(HN, FN, fN, rN)
       }
-      dotCoordinate(tt) {
-        return this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z + this.d
+      dotCoordinate(NN) {
+        return this.normal.x * NN.x + this.normal.y * NN.y + this.normal.z * NN.z + this.d
       }
-      copyFromPoints(tt, pt, ht) {
-        const Lt = pt.x - tt.x,
-          Rt = pt.y - tt.y,
-          At = pt.z - tt.z,
-          bt = ht.x - tt.x,
-          Ut = ht.y - tt.y,
-          Gt = ht.z - tt.z,
-          et = Rt * Gt - At * Ut,
-          kt = At * bt - Lt * Gt,
-          mt = Lt * Ut - Rt * bt,
-          Tt = Math.sqrt(et * et + kt * kt + mt * mt);
-        let Ot;
-        return Ot = 0 !== Tt ? 1 / Tt : 0, this.normal.x = et * Ot, this.normal.y = kt * Ot, this.normal.z = mt * Ot, this.d = -(this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z), this
+      copyFromPoints(NN, nN, eN) {
+        const tN = nN.x - NN.x,
+          ON = nN.y - NN.y,
+          VN = nN.z - NN.z,
+          uN = eN.x - NN.x,
+          KN = eN.y - NN.y,
+          HN = eN.z - NN.z,
+          FN = ON * HN - VN * KN,
+          fN = VN * uN - tN * HN,
+          rN = tN * KN - ON * uN,
+          dN = Math.sqrt(FN * FN + fN * fN + rN * rN);
+        let LN;
+        return LN = 0 !== dN ? 1 / dN : 0, this.normal.x = FN * LN, this.normal.y = fN * LN, this.normal.z = rN * LN, this.d = -(this.normal.x * NN.x + this.normal.y * NN.y + this.normal.z * NN.z), this
       }
-      isFrontFacingTo(tt, pt) {
-        return Lt.s.Dot(this.normal, tt) <= pt
+      isFrontFacingTo(NN, nN) {
+        return tN.q.Dot(this.normal, NN) <= nN
       }
-      signedDistanceTo(tt) {
-        return Lt.s.Dot(tt, this.normal) + this.d
+      signedDistanceTo(NN) {
+        return tN.q.Dot(NN, this.normal) + this.d
       }
-      static FromArray(tt) {
-        return new Rt(tt[0], tt[1], tt[2], tt[3])
+      static FromArray(NN) {
+        return new ON(NN[0], NN[1], NN[2], NN[3])
       }
-      static FromPoints(tt, pt, ht) {
-        const Lt = new Rt(0, 0, 0, 0);
-        return Lt.copyFromPoints(tt, pt, ht), Lt
+      static FromPoints(NN, nN, eN) {
+        const tN = new ON(0, 0, 0, 0);
+        return tN.copyFromPoints(NN, nN, eN), tN
       }
-      static FromPositionAndNormal(tt, pt) {
-        const ht = new Rt(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(tt, pt, ht)
+      static FromPositionAndNormal(NN, nN) {
+        const eN = new ON(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(NN, nN, eN)
       }
-      static FromPositionAndNormalToRef(tt, pt, ht) {
-        return ht.normal.Jw(pt), ht.normal.normalize(), ht.d = -tt.dot(ht.normal), ht
+      static FromPositionAndNormalToRef(NN, nN, eN) {
+        return eN.normal.bS(nN), eN.normal.normalize(), eN.d = -NN.dot(eN.normal), eN
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(tt, pt, ht) {
-        const Rt = -(pt.x * tt.x + pt.y * tt.y + pt.z * tt.z);
-        return Lt.s.Dot(ht, pt) + Rt
+      static SignedDistanceToPlaneFromPositionAndNormal(NN, nN, eN) {
+        const ON = -(nN.x * NN.x + nN.y * NN.y + nN.z * NN.z);
+        return tN.q.Dot(eN, nN) + ON
       }
     }
-    Rt._TmpMatrix = Lt.c.Identity()
+    ON._TmpMatrix = tN.d.Identity()
   },
-  41223: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      Matrix: () => Lt.c,
-      Quaternion: () => Lt.g,
-      RegisterMathVector: () => Lt.k,
-      TmpVectors: () => Lt.n,
-      Vector2: () => Lt.p,
-      ar: () => Lt.s,
-      Vector4: () => Lt.w
+  41252: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      Matrix: () => tN.d,
+      Quaternion: () => tN.f,
+      RegisterMathVector: () => tN.i,
+      TmpVectors: () => tN.m,
+      Vector2: () => tN.p,
+      AB: () => tN.q,
+      Vector4: () => tN.s
     });
-    var Lt = ht(41225);
-    (0, Lt.k)()
+    var tN = eN(41256);
+    (0, tN.i)()
   },
-  42300: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
+  42293: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN
     });
-    class Lt {
-      constructor(tt, pt, ht, Lt) {
-        this.x = tt, this.y = pt, this.width = ht, this.height = Lt
+    class tN {
+      constructor(NN, nN, eN, tN) {
+        this.x = NN, this.y = nN, this.width = eN, this.height = tN
       }
-      toGlobal(tt, pt) {
-        return new Lt(this.x * tt, this.y * pt, this.width * tt, this.height * pt)
+      toGlobal(NN, nN) {
+        return new tN(this.x * NN, this.y * nN, this.width * NN, this.height * nN)
       }
-      toGlobalToRef(tt, pt, ht) {
-        return ht.x = this.x * tt, ht.y = this.y * pt, ht.width = this.width * tt, ht.height = this.height * pt, this
+      toGlobalToRef(NN, nN, eN) {
+        return eN.x = this.x * NN, eN.y = this.y * nN, eN.width = this.width * NN, eN.height = this.height * nN, this
       }
       clone() {
-        return new Lt(this.x, this.y, this.width, this.height)
+        return new tN(this.x, this.y, this.width, this.height)
       }
     }
   },
-  45238: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et
+  45165: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => FN
     });
-    var Lt = ht(41225),
-      Rt = ht(41329),
-      At = ht(45242),
-      bt = ht(45254),
-      Ut = ht(45274);
+    var tN = eN(41256),
+      ON = eN(41365),
+      VN = eN(45169),
+      uN = eN(45179),
+      KN = eN(45198);
 
-    function Gt(tt) {
-      let pt = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const ht = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        At = [],
-        Gt = tt.width || tt.size || 1,
-        et = tt.height || tt.size || 1,
-        kt = tt.depth || tt.size || 1,
-        mt = tt.wrap || !1;
-      let Tt = void 0 === tt.topBaseAt ? 1 : tt.topBaseAt,
-        Ot = void 0 === tt.bottomBaseAt ? 0 : tt.bottomBaseAt;
-      Tt = (Tt + 4) % 4, Ot = (Ot + 4) % 4;
-      let rt = [2, 0, 3, 1][Tt],
-        ft = [2, 0, 1, 3][Ot],
-        Kt = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (mt) {
-        pt = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Kt = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let tt = [
+    function HN(NN) {
+      let nN = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const eN = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        VN = [],
+        HN = NN.width || NN.size || 1,
+        FN = NN.height || NN.size || 1,
+        fN = NN.depth || NN.size || 1,
+        rN = NN.wrap || !1;
+      let dN = void 0 === NN.topBaseAt ? 1 : NN.topBaseAt,
+        LN = void 0 === NN.bottomBaseAt ? 0 : NN.bottomBaseAt;
+      dN = (dN + 4) % 4, LN = (LN + 4) % 4;
+      let BN = [2, 0, 3, 1][dN],
+        jN = [2, 0, 1, 3][LN],
+        TN = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (rN) {
+        nN = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], TN = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let NN = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          ht = [
+          eN = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const Lt = [17, 18, 19, 16],
-          Rt = [22, 23, 20, 21];
-        for (; rt > 0;) tt.unshift(tt.pop()), Lt.unshift(Lt.pop()), rt--;
-        for (; ft > 0;) ht.unshift(ht.pop()), Rt.unshift(Rt.pop()), ft--;
-        tt = tt.flat(), ht = ht.flat(), Kt = Kt.concat(tt).concat(ht), pt.push(Lt[0], Lt[2], Lt[3], Lt[0], Lt[1], Lt[2]), pt.push(Rt[0], Rt[2], Rt[3], Rt[0], Rt[1], Rt[2])
+        const tN = [17, 18, 19, 16],
+          ON = [22, 23, 20, 21];
+        for (; BN > 0;) NN.unshift(NN.pop()), tN.unshift(tN.pop()), BN--;
+        for (; jN > 0;) eN.unshift(eN.pop()), ON.unshift(ON.pop()), jN--;
+        NN = NN.flat(), eN = eN.flat(), TN = TN.concat(NN).concat(eN), nN.push(tN[0], tN[2], tN[3], tN[0], tN[1], tN[2]), nN.push(ON[0], ON[2], ON[3], ON[0], ON[1], ON[2])
       }
-      const it = [Gt / 2, et / 2, kt / 2],
-        qt = Kt.reduce(((tt, pt, ht) => tt.concat(pt * it[ht % 3])), []),
-        ot = 0 === tt.sideOrientation ? 0 : tt.sideOrientation || bt.b.DEFAULTSIDE,
-        It = tt.faceUV || new Array(6),
-        Qt = tt.faceColors,
-        Yt = [];
-      for (let bt = 0; bt < 6; bt++) void 0 === It[bt] && (It[bt] = new Lt.w(0, 0, 1, 1)), Qt && void 0 === Qt[bt] && (Qt[bt] = new Rt.e(1, 1, 1, 1));
-      for (let Lt = 0; Lt < 6; Lt++)
-        if (At.push(It[Lt].z, Ut.d ? 1 - It[Lt].w : It[Lt].w), At.push(It[Lt].x, Ut.d ? 1 - It[Lt].w : It[Lt].w), At.push(It[Lt].x, Ut.d ? 1 - It[Lt].y : It[Lt].y), At.push(It[Lt].z, Ut.d ? 1 - It[Lt].y : It[Lt].y), Qt)
-          for (let tt = 0; tt < 4; tt++) Yt.push(Qt[Lt].r, Qt[Lt].g, Qt[Lt].b, Qt[Lt].a);
-      bt.b._ComputeSides(ot, qt, pt, ht, At, tt.frontUVs, tt.backUVs);
-      const Bt = new bt.b;
-      if (Bt.indices = pt, Bt.positions = qt, Bt.normals = ht, Bt.uvs = At, Qt) {
-        const tt = ot === bt.b.DOUBLESIDE ? Yt.concat(Yt) : Yt;
-        Bt.colors = tt
+      const hN = [HN / 2, FN / 2, fN / 2],
+        RN = TN.reduce(((NN, nN, eN) => NN.concat(nN * hN[eN % 3])), []),
+        XN = 0 === NN.sideOrientation ? 0 : NN.sideOrientation || uN.b.DEFAULTSIDE,
+        YN = NN.faceUV || new Array(6),
+        gN = NN.faceColors,
+        JN = [];
+      for (let uN = 0; uN < 6; uN++) void 0 === YN[uN] && (YN[uN] = new tN.s(0, 0, 1, 1)), gN && void 0 === gN[uN] && (gN[uN] = new ON.f(1, 1, 1, 1));
+      for (let tN = 0; tN < 6; tN++)
+        if (VN.push(YN[tN].z, KN.d ? 1 - YN[tN].w : YN[tN].w), VN.push(YN[tN].x, KN.d ? 1 - YN[tN].w : YN[tN].w), VN.push(YN[tN].x, KN.d ? 1 - YN[tN].y : YN[tN].y), VN.push(YN[tN].z, KN.d ? 1 - YN[tN].y : YN[tN].y), gN)
+          for (let NN = 0; NN < 4; NN++) JN.push(gN[tN].r, gN[tN].g, gN[tN].b, gN[tN].a);
+      uN.b._ComputeSides(XN, RN, nN, eN, VN, NN.frontUVs, NN.backUVs);
+      const iN = new uN.b;
+      if (iN.indices = nN, iN.positions = RN, iN.normals = eN, iN.uvs = VN, gN) {
+        const NN = XN === uN.b.DOUBLESIDE ? JN.concat(JN) : JN;
+        iN.colors = NN
       }
-      return Bt
+      return iN
     }
 
-    function et(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Lt = new At.b(tt, ht);
-      pt.sideOrientation = At.b._GetDefaultSideOrientation(pt.sideOrientation), Lt._originalBuilderSideOrientation = pt.sideOrientation;
-      return Gt(pt).applyToMesh(Lt, pt.updatable), Lt
+    function FN(NN) {
+      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const tN = new VN.c(NN, eN);
+      nN.sideOrientation = VN.c._GetDefaultSideOrientation(nN.sideOrientation), tN._originalBuilderSideOrientation = nN.sideOrientation;
+      return HN(nN).applyToMesh(tN, nN.updatable), tN
     }
-    let kt = !1;
-    kt || (kt = !0, bt.b.CreateBox = Gt, At.b.CreateBox = function(tt, pt) {
-      return et(tt, {
-        size: pt,
+    let fN = !1;
+    fN || (fN = !0, uN.b.CreateBox = HN, VN.c.CreateBox = function(NN, nN) {
+      return FN(NN, {
+        size: nN,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     })
   },
-  45300: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => mt
+  45212: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => rN
     });
-    var Lt = ht(41225),
-      Rt = ht(45242),
-      At = ht(45254),
-      bt = ht(45304),
-      Ut = ht(44980),
-      Gt = ht(42964);
+    var tN = eN(41256),
+      ON = eN(45169),
+      VN = eN(45179),
+      uN = eN(45214),
+      KN = eN(44917),
+      HN = eN(42991);
 
-    function et(tt) {
-      const pt = [],
-        ht = [],
-        Lt = tt.lines,
-        Rt = tt.colors,
-        bt = [];
-      let Ut = 0;
-      for (let At = 0; At < Lt.length; At++) {
-        const tt = Lt[At];
-        for (let Lt = 0; Lt < tt.length; Lt++) {
+    function FN(NN) {
+      const nN = [],
+        eN = [],
+        tN = NN.lines,
+        ON = NN.colors,
+        uN = [];
+      let KN = 0;
+      for (let VN = 0; VN < tN.length; VN++) {
+        const NN = tN[VN];
+        for (let tN = 0; tN < NN.length; tN++) {
           const {
-            x: Gt,
-            y: et,
-            z: kt
-          } = tt[Lt];
-          if (ht.push(Gt, et, kt), Rt) {
-            const tt = Rt[At],
+            x: HN,
+            y: FN,
+            z: fN
+          } = NN[tN];
+          if (eN.push(HN, FN, fN), ON) {
+            const NN = ON[VN],
               {
-                r: pt,
-                g: ht,
-                b: Ut,
-                a: Gt
-              } = tt[Lt];
-            bt.push(pt, ht, Ut, Gt)
+                r: nN,
+                g: eN,
+                b: KN,
+                a: HN
+              } = NN[tN];
+            uN.push(nN, eN, KN, HN)
           }
-          Lt > 0 && (pt.push(Ut - 1), pt.push(Ut)), Ut++
+          tN > 0 && (nN.push(KN - 1), nN.push(KN)), KN++
         }
       }
-      const Gt = new At.b;
-      return Gt.indices = pt, Gt.positions = ht, Rt && (Gt.colors = bt), Gt
+      const HN = new VN.b;
+      return HN.indices = nN, HN.positions = eN, ON && (HN.colors = uN), HN
     }
 
-    function kt(tt) {
-      const pt = tt.dashSize || 3,
-        ht = tt.gapSize || 1,
-        Rt = tt.dashNb || 200,
-        bt = tt.points,
-        Ut = [],
-        Gt = [],
-        et = Lt.s.Zero();
-      let kt, mt, Tt, Ot = 0,
-        rt = 0;
-      for (Tt = 0; Tt < bt.length - 1; Tt++) bt[Tt + 1].subtractToRef(bt[Tt], et), Ot += et.length();
-      const ft = Ot / Rt,
-        Kt = pt * ft / (pt + ht);
-      for (Tt = 0; Tt < bt.length - 1; Tt++) {
-        bt[Tt + 1].subtractToRef(bt[Tt], et), kt = Math.floor(et.length() / ft), et.normalize();
-        for (let tt = 0; tt < kt; tt++) mt = ft * tt, Ut.push(bt[Tt].x + mt * et.x, bt[Tt].y + mt * et.y, bt[Tt].z + mt * et.z), Ut.push(bt[Tt].x + (mt + Kt) * et.x, bt[Tt].y + (mt + Kt) * et.y, bt[Tt].z + (mt + Kt) * et.z), Gt.push(rt, rt + 1), rt += 2
+    function fN(NN) {
+      const nN = NN.dashSize || 3,
+        eN = NN.gapSize || 1,
+        ON = NN.dashNb || 200,
+        uN = NN.points,
+        KN = [],
+        HN = [],
+        FN = tN.q.Zero();
+      let fN, rN, dN, LN = 0,
+        BN = 0;
+      for (dN = 0; dN < uN.length - 1; dN++) uN[dN + 1].subtractToRef(uN[dN], FN), LN += FN.length();
+      const jN = LN / ON,
+        TN = nN * jN / (nN + eN);
+      for (dN = 0; dN < uN.length - 1; dN++) {
+        uN[dN + 1].subtractToRef(uN[dN], FN), fN = Math.floor(FN.length() / jN), FN.normalize();
+        for (let NN = 0; NN < fN; NN++) rN = jN * NN, KN.push(uN[dN].x + rN * FN.x, uN[dN].y + rN * FN.y, uN[dN].z + rN * FN.z), KN.push(uN[dN].x + (rN + TN) * FN.x, uN[dN].y + (rN + TN) * FN.y, uN[dN].z + (rN + TN) * FN.z), HN.push(BN, BN + 1), BN += 2
       }
-      const it = new At.b;
-      return it.positions = Ut, it.indices = Gt, it
+      const hN = new VN.b;
+      return hN.positions = KN, hN.indices = HN, hN
     }
 
-    function mt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Lt = pt.instance,
-        Rt = pt.lines,
-        At = pt.colors;
-      if (Lt) {
-        const tt = Lt.getVerticesData(Ut.l.PositionKind);
-        let pt, ht;
-        At && (pt = Lt.getVerticesData(Ut.l.ColorKind));
-        let bt = 0,
-          Gt = 0;
-        for (let Lt = 0; Lt < Rt.length; Lt++) {
-          const Ut = Rt[Lt];
-          for (let Rt = 0; Rt < Ut.length; Rt++) tt[bt] = Ut[Rt].x, tt[bt + 1] = Ut[Rt].y, tt[bt + 2] = Ut[Rt].z, At && pt && (ht = At[Lt], pt[Gt] = ht[Rt].r, pt[Gt + 1] = ht[Rt].g, pt[Gt + 2] = ht[Rt].b, pt[Gt + 3] = ht[Rt].a, Gt += 4), bt += 3
+    function rN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const tN = nN.instance,
+        ON = nN.lines,
+        VN = nN.colors;
+      if (tN) {
+        const NN = tN.getVerticesData(KN.i.PositionKind);
+        let nN, eN;
+        VN && (nN = tN.getVerticesData(KN.i.ColorKind));
+        let uN = 0,
+          HN = 0;
+        for (let tN = 0; tN < ON.length; tN++) {
+          const KN = ON[tN];
+          for (let ON = 0; ON < KN.length; ON++) NN[uN] = KN[ON].x, NN[uN + 1] = KN[ON].y, NN[uN + 2] = KN[ON].z, VN && nN && (eN = VN[tN], nN[HN] = eN[ON].r, nN[HN + 1] = eN[ON].g, nN[HN + 2] = eN[ON].b, nN[HN + 3] = eN[ON].a, HN += 4), uN += 3
         }
-        return Lt.updateVerticesData(Ut.l.PositionKind, tt, !1, !1), At && pt && Lt.updateVerticesData(Ut.l.ColorKind, pt, !1, !1), Lt.refreshBoundingInfo(), Lt
+        return tN.updateVerticesData(KN.i.PositionKind, NN, !1, !1), VN && nN && tN.updateVerticesData(KN.i.ColorKind, nN, !1, !1), tN.refreshBoundingInfo(), tN
       }
-      const Gt = !!At,
-        kt = new bt.b(tt, ht, null, void 0, void 0, Gt, pt.useVertexAlpha, pt.material);
-      return et(pt).applyToMesh(kt, pt.updatable), kt
+      const HN = !!VN,
+        fN = new uN.c(NN, eN, null, void 0, void 0, HN, nN.useVertexAlpha, nN.material);
+      return FN(nN).applyToMesh(fN, nN.updatable), fN
     }
 
-    function Tt(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Lt = pt.colors ? [pt.colors] : null;
-      return mt(tt, {
-        lines: [pt.points],
-        updatable: pt.updatable,
-        instance: pt.instance,
-        colors: Lt,
-        useVertexAlpha: pt.useVertexAlpha,
-        material: pt.material
-      }, ht)
+    function dN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const tN = nN.colors ? [nN.colors] : null;
+      return rN(NN, {
+        lines: [nN.points],
+        updatable: nN.updatable,
+        instance: nN.instance,
+        colors: tN,
+        useVertexAlpha: nN.useVertexAlpha,
+        material: nN.material
+      }, eN)
     }
 
-    function Ot(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const At = pt.points,
-        Ut = pt.instance,
-        et = pt.gapSize || 1,
-        mt = pt.dashSize || 3;
-      if (Ut) {
-        const tt = tt => {
-          const pt = Lt.s.Zero(),
-            ht = tt.length / 6;
-          let Rt, bt, Gt, et, kt = 0,
-            mt = 0;
-          for (Gt = 0; Gt < At.length - 1; Gt++) At[Gt + 1].subtractToRef(At[Gt], pt), kt += pt.length();
-          const Tt = kt / ht,
-            Ot = Ut._creationDataStorage.dashSize,
-            rt = Ot * Tt / (Ot + Ut._creationDataStorage.gapSize);
-          for (Gt = 0; Gt < At.length - 1; Gt++)
-            for (At[Gt + 1].subtractToRef(At[Gt], pt), Rt = Math.floor(pt.length() / Tt), pt.normalize(), et = 0; et < Rt && mt < tt.length;) bt = Tt * et, tt[mt] = At[Gt].x + bt * pt.x, tt[mt + 1] = At[Gt].y + bt * pt.y, tt[mt + 2] = At[Gt].z + bt * pt.z, tt[mt + 3] = At[Gt].x + (bt + rt) * pt.x, tt[mt + 4] = At[Gt].y + (bt + rt) * pt.y, tt[mt + 5] = At[Gt].z + (bt + rt) * pt.z, mt += 6, et++;
-          for (; mt < tt.length;) tt[mt] = At[Gt].x, tt[mt + 1] = At[Gt].y, tt[mt + 2] = At[Gt].z, mt += 3
+    function LN(NN, nN) {
+      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const VN = nN.points,
+        KN = nN.instance,
+        FN = nN.gapSize || 1,
+        rN = nN.dashSize || 3;
+      if (KN) {
+        const NN = NN => {
+          const nN = tN.q.Zero(),
+            eN = NN.length / 6;
+          let ON, uN, HN, FN, fN = 0,
+            rN = 0;
+          for (HN = 0; HN < VN.length - 1; HN++) VN[HN + 1].subtractToRef(VN[HN], nN), fN += nN.length();
+          const dN = fN / eN,
+            LN = KN._creationDataStorage.dashSize,
+            BN = LN * dN / (LN + KN._creationDataStorage.gapSize);
+          for (HN = 0; HN < VN.length - 1; HN++)
+            for (VN[HN + 1].subtractToRef(VN[HN], nN), ON = Math.floor(nN.length() / dN), nN.normalize(), FN = 0; FN < ON && rN < NN.length;) uN = dN * FN, NN[rN] = VN[HN].x + uN * nN.x, NN[rN + 1] = VN[HN].y + uN * nN.y, NN[rN + 2] = VN[HN].z + uN * nN.z, NN[rN + 3] = VN[HN].x + (uN + BN) * nN.x, NN[rN + 4] = VN[HN].y + (uN + BN) * nN.y, NN[rN + 5] = VN[HN].z + (uN + BN) * nN.z, rN += 6, FN++;
+          for (; rN < NN.length;) NN[rN] = VN[HN].x, NN[rN + 1] = VN[HN].y, NN[rN + 2] = VN[HN].z, rN += 3
         };
-        return (pt.dashNb || pt.dashSize || pt.gapSize || pt.useVertexAlpha || pt.material) && Gt.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), Ut.updateMeshPositions(tt, !1), Ut
+        return (nN.dashNb || nN.dashSize || nN.gapSize || nN.useVertexAlpha || nN.material) && HN.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), KN.updateMeshPositions(NN, !1), KN
       }
-      const Tt = new bt.b(tt, ht, null, void 0, void 0, void 0, pt.useVertexAlpha, pt.material);
-      return kt(pt).applyToMesh(Tt, pt.updatable), Tt._creationDataStorage = new Rt.g, Tt._creationDataStorage.dashSize = mt, Tt._creationDataStorage.gapSize = et, Tt
+      const dN = new uN.c(NN, eN, null, void 0, void 0, void 0, nN.useVertexAlpha, nN.material);
+      return fN(nN).applyToMesh(dN, nN.updatable), dN._creationDataStorage = new ON.j, dN._creationDataStorage.dashSize = rN, dN._creationDataStorage.gapSize = FN, dN
     }
-    let rt = !1;
-    rt || (rt = !0, At.b.CreateLineSystem = et, At.b.CreateDashedLines = kt, Rt.b.CreateLines = function(tt, pt) {
-      return Tt(tt, {
-        points: pt,
+    let BN = !1;
+    BN || (BN = !0, VN.b.CreateLineSystem = FN, VN.b.CreateDashedLines = fN, ON.c.CreateLines = function(NN, nN) {
+      return dN(NN, {
+        points: nN,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, Rt.b.CreateDashedLines = function(tt, pt, ht, Lt, Rt) {
-      return Ot(tt, {
-        points: pt,
-        dashSize: ht,
-        gapSize: Lt,
-        dashNb: Rt,
+    }, ON.c.CreateDashedLines = function(NN, nN, eN, tN, ON) {
+      return LN(NN, {
+        points: nN,
+        dashSize: eN,
+        gapSize: tN,
+        dashNb: ON,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     })
   },
-  45304: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Tt,
-      e: () => ft
+  45214: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => dN,
+      e: () => jN
     });
-    var Lt, Rt, At = ht(41329),
-      bt = ht(44980),
-      Ut = ht(45242),
-      Gt = ht(45308),
-      et = ht(45120),
-      kt = ht(45312),
-      mt = ht(44716);
-    class Tt extends Ut.b {
-      _isShaderMaterial(tt) {
-        return !!tt && "ShaderMaterial" === tt.getClassName()
+    var tN, ON, VN = eN(41365),
+      uN = eN(44917),
+      KN = eN(45169),
+      HN = eN(45220),
+      FN = eN(45063),
+      fN = eN(45228),
+      rN = eN(44658);
+    class dN extends KN.c {
+      _isShaderMaterial(NN) {
+        return !!NN && "ShaderMaterial" === NN.getClassName()
       }
-      constructor(tt) {
-        let pt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Lt = arguments.length > 5 ? arguments[5] : void 0,
-          Rt = arguments.length > 6 ? arguments[6] : void 0,
-          Ut = arguments.length > 7 ? arguments[7] : void 0;
-        super(tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, pt, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = Lt, this.useVertexAlpha = Rt, this.color = new At.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, pt && (this.color = pt.color.clone(), this.alpha = pt.alpha, this.useVertexColor = pt.useVertexColor, this.useVertexAlpha = pt.useVertexAlpha), this.intersectionThreshold = .1;
-        const Gt = {
-          attributes: [bt.l.PositionKind],
+      constructor(NN) {
+        let nN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          tN = arguments.length > 5 ? arguments[5] : void 0,
+          ON = arguments.length > 6 ? arguments[6] : void 0,
+          KN = arguments.length > 7 ? arguments[7] : void 0;
+        super(NN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, nN, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = tN, this.useVertexAlpha = ON, this.color = new VN.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, nN && (this.color = nN.color.clone(), this.alpha = nN.alpha, this.useVertexColor = nN.useVertexColor, this.useVertexAlpha = nN.useVertexAlpha), this.intersectionThreshold = .1;
+        const HN = {
+          attributes: [uN.i.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? Gt.defines.push("#define VERTEXALPHA") : Gt.needAlphaBlending = !1, this.useVertexColor ? (Gt.defines.push("#define VERTEXCOLOR"), Gt.attributes.push(bt.l.ColorKind)) : (Gt.uniforms.push("color"), this._color4 = new At.e), Ut) this.material = Ut;
+        if (this.useVertexAlpha ? HN.defines.push("#define VERTEXALPHA") : HN.needAlphaBlending = !1, this.useVertexColor ? (HN.defines.push("#define VERTEXCOLOR"), HN.attributes.push(uN.i.ColorKind)) : (HN.uniforms.push("color"), this._color4 = new VN.f), KN) this.material = KN;
         else {
-          this.bJ().Vr().isWebGPU && !Tt.ForceGLSL && (this._shaderLanguage = 1), Gt.shaderLanguage = this._shaderLanguage, Gt.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([ht.e(710).then((() => ht(58710))), ht.e(716).then((() => ht(58713)))]) : await Promise.all([ht.e(692).then((() => ht(58721))), ht.e(698).then((() => ht(58723)))])
+          this.UW().zB().isWebGPU && !dN.ForceGLSL && (this._shaderLanguage = 1), HN.shaderLanguage = this._shaderLanguage, HN.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([eN.e(710).then((() => eN(58777))), eN.e(716).then((() => eN(58786)))]) : await Promise.all([eN.e(692).then((() => eN(58795))), eN.e(698).then((() => eN(58800)))])
           };
-          const tt = new kt.o("colorShader", this.bJ(), "color", Gt, !1);
-          tt.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(tt)
+          const NN = new fN.t("colorShader", this.UW(), "color", HN, !1);
+          NN.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(NN)
         }
       }
       getClassName() {
@@ -630,193 +630,193 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(tt) {
-        const pt = this.material;
-        if (pt === tt) return;
-        const ht = pt && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(tt), ht && pt?.dispose()
+      set material(NN) {
+        const nN = this.material;
+        if (nN === NN) return;
+        const eN = nN && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(NN), eN && nN?.dispose()
       }
-      _setInternalMaterial(tt) {
-        this._setMaterial(tt), this.material && (this.material.fillMode = et.b.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(NN) {
+        this._setMaterial(NN), this.material && (this.material.fillMode = FN.c.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(tt) {}
-      _bind(tt, pt) {
+      set checkCollisions(NN) {}
+      _bind(NN, nN) {
         if (!this._geometry) return this;
-        const ht = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(pt, ht) : this._geometry._bind(pt, ht, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const eN = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(nN, eN) : this._geometry._bind(nN, eN, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: tt,
-            g: pt,
-            b: ht
+            r: NN,
+            g: nN,
+            b: eN
           } = this.color;
-          this._color4.set(tt, pt, ht, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(NN, nN, eN, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(tt, pt, ht) {
+      _draw(NN, nN, eN) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const Lt = this.bJ().Vr();
-        return this._unIndexed ? Lt.drawArraysType(et.b.LineListDrawMode, tt.verticesStart, tt.verticesCount, ht) : Lt.drawElementsType(et.b.LineListDrawMode, tt.indexStart, tt.indexCount, ht), this
+        const tN = this.UW().zB();
+        return this._unIndexed ? tN.drawArraysType(FN.c.LineListDrawMode, NN.verticesStart, NN.verticesCount, eN) : tN.drawElementsType(FN.c.LineListDrawMode, NN.indexStart, NN.indexCount, eN), this
       }
-      dispose(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || pt) && this.material?.dispose(!1, !1, !0), super.dispose(tt)
+      dispose(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || nN) && this.material?.dispose(!1, !1, !0), super.dispose(NN)
       }
-      clone(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        if (pt && void 0 === pt._addToSceneRootNodes) {
-          const ht = pt;
-          return ht.source = this, new Tt(tt, this.bJ(), ht.parent, ht.source, ht.doNotCloneChildren)
+      clone(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
+        if (nN && void 0 === nN._addToSceneRootNodes) {
+          const eN = nN;
+          return eN.source = this, new dN(NN, this.UW(), eN.parent, eN.source, eN.doNotCloneChildren)
         }
-        return new Tt(tt, this.bJ(), pt, this, ht)
+        return new dN(NN, this.UW(), nN, this, eN)
       }
-      createInstance(tt) {
-        const pt = new Ot(tt, this);
-        if (this.R6) {
-          pt.R6 = {};
-          for (const tt in this.R6) pt.R6[tt] = this.R6[tt]
+      createInstance(NN) {
+        const nN = new LN(NN, this);
+        if (this.r_) {
+          nN.r_ = {};
+          for (const NN in this.r_) nN.r_[NN] = this.r_[NN]
         }
-        return pt
+        return nN
       }
-      serialize(tt) {
-        super.serialize(tt), tt.color = this.color.bUt(), tt.alpha = this.alpha
+      serialize(NN) {
+        super.serialize(NN), NN.color = this.color.muN(), NN.alpha = this.alpha
       }
-      static Parse(tt, pt) {
-        const ht = new Tt(tt.name, pt);
-        return ht.color = At.c.FromArray(tt.color), ht.alpha = tt.alpha, ht
+      static Parse(NN, nN) {
+        const eN = new dN(NN.name, nN);
+        return eN.color = VN.d.FromArray(NN.color), eN.alpha = NN.alpha, eN
       }
     }
-    Tt.ForceGLSL = !1;
-    class Ot extends Gt.c {
-      constructor(tt, pt) {
-        super(tt, pt), this.intersectionThreshold = pt.intersectionThreshold
+    dN.ForceGLSL = !1;
+    class LN extends HN.c {
+      constructor(NN, nN) {
+        super(NN, nN), this.intersectionThreshold = nN.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let rt = !1;
+    let BN = !1;
 
-    function ft() {
-      rt || (rt = !0, Ut.b._LinesMeshParser = (tt, pt) => Tt.Parse(tt, pt))
-    }(Lt = Tt.prototype).enableEdgesRendering ?? (Lt.enableEdgesRendering = (0, mt.j)("LinesMesh", "enableEdgesRendering")), (Rt = Ot.prototype).enableEdgesRendering ?? (Rt.enableEdgesRendering = (0, mt.j)("InstancedLinesMesh", "enableEdgesRendering"))
+    function jN() {
+      BN || (BN = !0, KN.c._LinesMeshParser = (NN, nN) => dN.Parse(NN, nN))
+    }(tN = dN.prototype).enableEdgesRendering ?? (tN.enableEdgesRendering = (0, rN.i)("LinesMesh", "enableEdgesRendering")), (ON = LN.prototype).enableEdgesRendering ?? (ON.enableEdgesRendering = (0, rN.i)("InstancedLinesMesh", "enableEdgesRendering"))
   },
-  42956: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  42986: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => VN
     });
-    var Lt = ht(42964);
-    const Rt = (tt, pt, ht) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : ht && "object" === typeof tt ? {
-      ...tt
-    } : null : tt.clone(pt) : null;
-    class At {
-      static DeepCopy(tt, pt, ht, At) {
-        let bt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Ut = function(tt) {
-          const pt = [];
+    var tN = eN(42991);
+    const ON = (NN, nN, eN) => NN ? NN.getClassName && "Mesh" === NN.getClassName() ? null : !NN.getClassName || "SubMesh" !== NN.getClassName() && "PhysicsBody" !== NN.getClassName() ? NN.clone ? NN.clone() : Array.isArray(NN) ? NN.slice() : eN && "object" === typeof NN ? {
+      ...NN
+    } : null : NN.clone(nN) : null;
+    class VN {
+      static DeepCopy(NN, nN, eN, VN) {
+        let uN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const KN = function(NN) {
+          const nN = [];
           do {
-            const ht = Object.getOwnPropertyNames(tt);
-            for (const tt of ht) - 1 === pt.indexOf(tt) && pt.push(tt)
-          } while (tt = Object.getPrototypeOf(tt));
-          return pt
-        }(tt);
-        for (const et of Ut) {
-          if ("_" === et[0] && (!At || -1 === At.indexOf(et))) continue;
-          if (et.endsWith("Observable")) continue;
-          if (ht && -1 !== ht.indexOf(et)) continue;
-          const Ut = tt[et],
-            kt = typeof Ut;
-          if ("function" !== kt) try {
-            if ("object" === kt)
-              if (Ut instanceof Uint8Array) pt[et] = Uint8Array.from(Ut);
-              else if (Ut instanceof Array) {
-              if (pt[et] = [], Ut.length > 0)
-                if ("object" == typeof Ut[0])
-                  for (let tt = 0; tt < Ut.length; tt++) {
-                    const ht = Rt(Ut[tt], pt, bt); - 1 === pt[et].indexOf(ht) && pt[et].push(ht)
-                  } else pt[et] = Ut.slice(0)
-            } else pt[et] = Rt(Ut, pt, bt);
-            else pt[et] = Ut
-          } catch (Gt) {
-            Lt.c.Warn(Gt.message)
+            const eN = Object.getOwnPropertyNames(NN);
+            for (const NN of eN) - 1 === nN.indexOf(NN) && nN.push(NN)
+          } while (NN = Object.getPrototypeOf(NN));
+          return nN
+        }(NN);
+        for (const FN of KN) {
+          if ("_" === FN[0] && (!VN || -1 === VN.indexOf(FN))) continue;
+          if (FN.endsWith("Observable")) continue;
+          if (eN && -1 !== eN.indexOf(FN)) continue;
+          const KN = NN[FN],
+            fN = typeof KN;
+          if ("function" !== fN) try {
+            if ("object" === fN)
+              if (KN instanceof Uint8Array) nN[FN] = Uint8Array.from(KN);
+              else if (KN instanceof Array) {
+              if (nN[FN] = [], KN.length > 0)
+                if ("object" == typeof KN[0])
+                  for (let NN = 0; NN < KN.length; NN++) {
+                    const eN = ON(KN[NN], nN, uN); - 1 === nN[FN].indexOf(eN) && nN[FN].push(eN)
+                  } else nN[FN] = KN.slice(0)
+            } else nN[FN] = ON(KN, nN, uN);
+            else nN[FN] = KN
+          } catch (HN) {
+            tN.c.Warn(HN.message)
           }
         }
       }
     }
   },
-  42119: (tt, pt, ht) => {
-    function Lt() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
-        const pt = 16 * Math.random() | 0;
-        return ("x" === tt ? pt : 3 & pt | 8).toString(16)
+  42121: (NN, nN, eN) => {
+    function tN() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (NN => {
+        const nN = 16 * Math.random() | 0;
+        return ("x" === NN ? nN : 3 & nN | 8).toString(16)
       }))
     }
-    ht.d(pt, {
-      e: () => Lt
+    eN.d(nN, {
+      c: () => tN
     })
   },
-  42964: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
+  42991: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => tN
     });
-    class Lt {
-      static _CheckLimit(tt, pt) {
-        let ht = Lt._LogLimitOutputs[tt];
-        return ht ? ht.current++ : (ht = {
-          limit: pt,
+    class tN {
+      static _CheckLimit(NN, nN) {
+        let eN = tN._LogLimitOutputs[NN];
+        return eN ? eN.current++ : (eN = {
+          limit: nN,
           current: 1
-        }, Lt._LogLimitOutputs[tt] = ht), ht.current <= ht.limit
+        }, tN._LogLimitOutputs[NN] = eN), eN.current <= eN.limit
       }
-      static _GenerateLimitMessage(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const ht = Lt._LogLimitOutputs[tt];
-        if (!ht || !Lt.MessageLimitReached) return;
-        const Rt = this._Levels[pt];
-        ht.current === ht.limit && Lt[Rt.name](Lt.MessageLimitReached.replace(/%LIMIT%/g, "" + ht.limit).replace(/%TYPE%/g, Rt.name ?? ""))
+      static _GenerateLimitMessage(NN) {
+        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const eN = tN._LogLimitOutputs[NN];
+        if (!eN || !tN.MessageLimitReached) return;
+        const ON = this._Levels[nN];
+        eN.current === eN.limit && tN[ON.name](tN.MessageLimitReached.replace(/%LIMIT%/g, "" + eN.limit).replace(/%TYPE%/g, ON.name ?? ""))
       }
-      static _AddLogEntry(tt) {
-        Lt._LogCache = tt + Lt._LogCache, Lt.OnNewCacheEntry && Lt.OnNewCacheEntry(tt)
+      static _AddLogEntry(NN) {
+        tN._LogCache = NN + tN._LogCache, tN.OnNewCacheEntry && tN.OnNewCacheEntry(NN)
       }
-      static _FormatMessage(tt) {
-        const pt = tt => tt < 10 ? "0" + tt : "" + tt,
-          ht = new Date;
-        return "[" + pt(ht.getHours()) + ":" + pt(ht.getMinutes()) + ":" + pt(ht.getSeconds()) + "]: " + tt
+      static _FormatMessage(NN) {
+        const nN = NN => NN < 10 ? "0" + NN : "" + NN,
+          eN = new Date;
+        return "[" + nN(eN.getHours()) + ":" + nN(eN.getMinutes()) + ":" + nN(eN.getSeconds()) + "]: " + NN
       }
-      static _LogDisabled(tt, pt) {}
+      static _LogDisabled(NN, nN) {}
       static _LogEnabled() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          pt = arguments.length > 1 ? arguments[1] : void 0,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        const Rt = Array.isArray(pt) ? pt[0] : pt;
-        if (void 0 !== ht && !Lt._CheckLimit(Rt, ht)) return;
-        const At = Lt._FormatMessage(Rt),
-          bt = this._Levels[tt],
-          Ut = Array.isArray(pt) ? pt.slice(1) : [];
-        bt.logFunc && bt.logFunc("BJS - " + At, ...Ut);
-        const Gt = `<div style='color:${bt.color}'>${At}</div><br>`;
-        Lt._AddLogEntry(Gt), Lt._GenerateLimitMessage(Rt, tt)
+        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          nN = arguments.length > 1 ? arguments[1] : void 0,
+          eN = arguments.length > 2 ? arguments[2] : void 0;
+        const ON = Array.isArray(nN) ? nN[0] : nN;
+        if (void 0 !== eN && !tN._CheckLimit(ON, eN)) return;
+        const VN = tN._FormatMessage(ON),
+          uN = this._Levels[NN],
+          KN = Array.isArray(nN) ? nN.slice(1) : [];
+        uN.logFunc && uN.logFunc("BJS - " + VN, ...KN);
+        const HN = `<div style='color:${uN.color}'>${VN}</div><br>`;
+        tN._AddLogEntry(HN), tN._GenerateLimitMessage(ON, NN)
       }
       static get LogCache() {
-        return Lt._LogCache
+        return tN._LogCache
       }
       static ClearLogCache() {
-        Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt.errorsCount = 0
+        tN._LogCache = "", tN._LogLimitOutputs = {}, tN.errorsCount = 0
       }
-      static set LogLevels(tt) {
-        Lt.Log = Lt._LogDisabled, Lt.Warn = Lt._LogDisabled, Lt.Error = Lt._LogDisabled;
-        const pt = [Lt.MessageLogLevel, Lt.WarningLogLevel, Lt.ErrorLogLevel];
-        for (const ht of pt)
-          if ((tt & ht) === ht) {
-            const tt = this._Levels[ht];
-            Lt[tt.name] = Lt._LogEnabled.bind(Lt, ht)
+      static set LogLevels(NN) {
+        tN.Log = tN._LogDisabled, tN.Warn = tN._LogDisabled, tN.Error = tN._LogDisabled;
+        const nN = [tN.MessageLogLevel, tN.WarningLogLevel, tN.ErrorLogLevel];
+        for (const eN of nN)
+          if ((NN & eN) === eN) {
+            const NN = this._Levels[eN];
+            tN[NN.name] = tN._LogEnabled.bind(tN, eN)
           }
       }
     }
-    Lt.NoneLogLevel = 0, Lt.MessageLogLevel = 1, Lt.WarningLogLevel = 2, Lt.ErrorLogLevel = 4, Lt.AllLogLevel = 7, Lt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt._Levels = [{}, {
+    tN.NoneLogLevel = 0, tN.MessageLogLevel = 1, tN.WarningLogLevel = 2, tN.ErrorLogLevel = 4, tN.AllLogLevel = 7, tN.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tN._LogCache = "", tN._LogLimitOutputs = {}, tN._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -828,15 +828,15 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], Lt.errorsCount = 0, Lt.Log = Lt._LogEnabled.bind(Lt, Lt.MessageLogLevel), Lt.Warn = Lt._LogEnabled.bind(Lt, Lt.WarningLogLevel), Lt.Error = Lt._LogEnabled.bind(Lt, Lt.ErrorLogLevel)
+    }], tN.errorsCount = 0, tN.Log = tN._LogEnabled.bind(tN, tN.MessageLogLevel), tN.Warn = tN._LogEnabled.bind(tN, tN.WarningLogLevel), tN.Error = tN._LogEnabled.bind(tN, tN.ErrorLogLevel)
   },
-  44918: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt.g
+  44862: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => tN.h
     });
-    var Lt = ht(44923);
-    (0, Lt.c)()
+    var tN = eN(44867);
+    (0, tN.d)()
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

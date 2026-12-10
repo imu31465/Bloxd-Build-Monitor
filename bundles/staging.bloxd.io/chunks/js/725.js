@@ -1,27 +1,27 @@
 export const id = 725;
 export const ids = [725];
 export const modules = {
-  68535: (tt, pt, ht) => {
-    function Lt(tt, pt, ht, Lt, Rt, At, bt) {
-      const Ut = pt,
-        Gt = Lt,
-        et = ht;
-      tt[et + 0] = Ut[Gt + 0], tt[et + 1] = Ut[Gt + 1], tt[et + 2] = Ut[Gt + 2], tt[et + 3] = Ut[Gt + 3], tt[et + 4] = Ut[Gt + 4], tt[et + 5] = Ut[Gt + 5], tt[et + 6] = Ut[Gt + 6], tt[et + 7] = Ut[Gt + 7], tt[et + 8] = Ut[Gt + 8], tt[et + 9] = Ut[Gt + 9], tt[et + 10] = Ut[Gt + 10], tt[et + 11] = Ut[Gt + 11], tt[et + 12] = Ut[Gt + 12] - Rt, tt[et + 13] = Ut[Gt + 13] - At, tt[et + 14] = Ut[Gt + 14] - bt, tt[et + 15] = Ut[Gt + 15]
+  68652: (NN, nN, eN) => {
+    function tN(NN, nN, eN, tN, ON, VN, uN) {
+      const KN = nN,
+        HN = tN,
+        FN = eN;
+      NN[FN + 0] = KN[HN + 0], NN[FN + 1] = KN[HN + 1], NN[FN + 2] = KN[HN + 2], NN[FN + 3] = KN[HN + 3], NN[FN + 4] = KN[HN + 4], NN[FN + 5] = KN[HN + 5], NN[FN + 6] = KN[HN + 6], NN[FN + 7] = KN[HN + 7], NN[FN + 8] = KN[HN + 8], NN[FN + 9] = KN[HN + 9], NN[FN + 10] = KN[HN + 10], NN[FN + 11] = KN[HN + 11], NN[FN + 12] = KN[HN + 12] - ON, NN[FN + 13] = KN[HN + 13] - VN, NN[FN + 14] = KN[HN + 14] - uN, NN[FN + 15] = KN[HN + 15]
     }
 
-    function Rt(tt) {
-      return (pt, ht, Rt, At) => {
-        const bt = tt.camera;
-        if (!bt) return void Lt(pt, ht, Rt, At, 0, 0, 0);
-        const Ut = bt.worldMatrix;
-        Lt(pt, ht, Rt, At, Ut[12], Ut[13], Ut[14])
+    function ON(NN) {
+      return (nN, eN, ON, VN) => {
+        const uN = NN.camera;
+        if (!uN) return void tN(nN, eN, ON, VN, 0, 0, 0);
+        const KN = uN.worldMatrix;
+        tN(nN, eN, ON, VN, KN[12], KN[13], KN[14])
       }
     }
-    ht.r(pt), ht.d(pt, {
-      makePackMeshWorld: () => Rt,
-      packMat4IntoF32WithOffset: () => Lt
+    eN.r(nN), eN.d(nN, {
+      makePackMeshWorld: () => ON,
+      packMat4IntoF32WithOffset: () => tN
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

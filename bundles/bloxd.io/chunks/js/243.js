@@ -1,31 +1,31 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  37178: (tt, pt, ht) => {
-    ht.d(pt, {
-      parseShaderPack: () => Lt
+  37204: (NN, nN, eN) => {
+    eN.d(nN, {
+      parseShaderPack: () => tN
     });
 
-    function Lt(tt) {
-      var pt, ht;
-      const Lt = tt.get("shaderPackUrl"),
-        Rt = null !== (pt = tt.get("shaderPackMode")) && void 0 !== pt ? pt : "strict";
-      if (null === Lt) {
-        if (tt.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function tN(NN) {
+      var nN, eN;
+      const tN = NN.get("shaderPackUrl"),
+        ON = null !== (nN = NN.get("shaderPackMode")) && void 0 !== nN ? nN : "strict";
+      if (null === tN) {
+        if (NN.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== tt.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(tt) {
-          return "strict" === tt || "allow" === tt
-        }(Rt)) throw new Error(`Unknown shaderPackMode "${Rt}" - use strict or allow`);
-      const At = (null !== (ht = tt.get("variants")) && void 0 !== ht ? ht : "").split(",").find((tt => tt.trim().startsWith("liteShaderPack")));
-      if (void 0 !== At) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${At.trim()}`);
+      if ("lite" !== NN.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(NN) {
+          return "strict" === NN || "allow" === NN
+        }(ON)) throw new Error(`Unknown shaderPackMode "${ON}" - use strict or allow`);
+      const VN = (null !== (eN = NN.get("variants")) && void 0 !== eN ? eN : "").split(",").find((NN => NN.trim().startsWith("liteShaderPack")));
+      if (void 0 !== VN) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${VN.trim()}`);
       return {
-        url: Lt,
-        mode: Rt
+        url: tN,
+        mode: ON
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

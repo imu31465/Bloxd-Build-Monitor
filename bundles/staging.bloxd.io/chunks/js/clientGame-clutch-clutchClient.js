@@ -1,22 +1,22 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  43766: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Lt
+  43737: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      default: () => tN
     });
-    const Lt = function(tt, pt, ht) {
-      let Lt;
+    const tN = function(NN, nN, eN) {
+      let tN;
       return {
-        onCreate: tt => {
-          Lt = tt
+        onCreate: NN => {
+          tN = NN
         },
-        onPlayerAltAction: (tt, pt, ht, Rt, At, bt) => {
-          bt && "Mesh" === Lt.getEntityType(bt) && "Quartermaster" === Lt.getEntityName(bt) && Lt.openShop(tt, !1, "Armoury")
+        onPlayerAltAction: (NN, nN, eN, ON, VN, uN) => {
+          uN && "Mesh" === tN.getEntityType(uN) && "Quartermaster" === tN.getEntityName(uN) && tN.openShop(NN, !1, "Armoury")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

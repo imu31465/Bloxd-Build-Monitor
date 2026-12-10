@@ -1,1581 +1,1581 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  45747: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Bp
+  45677: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => Jn
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(40247),
-      Ut = ht(1418),
-      Gt = ht(1679),
-      et = ht(6501),
-      kt = ht(45752),
-      mt = ht(40222),
-      Tt = ht(40239),
-      Ot = ht(1504);
+    var tN = eN(77),
+      ON = eN(1354),
+      VN = eN.n(ON),
+      uN = eN(40249),
+      KN = eN(1441),
+      HN = eN(1709),
+      FN = eN(6550),
+      fN = eN(45683),
+      rN = eN(40221),
+      dN = eN(40242),
+      LN = eN(1521);
 
-    function rt(tt) {
+    function BN(NN) {
       let {
-        badge: pt,
-        rarities: ht,
-        picked: Lt,
-        onPick: Rt,
-        dragProps: bt,
-        endsIn: Gt = null,
-        caption: et = null
-      } = tt;
+        badge: nN,
+        rarities: eN,
+        picked: tN,
+        onPick: ON,
+        dragProps: uN,
+        endsIn: HN = null,
+        caption: FN = null
+      } = NN;
       const {
-        t: rt,
-        selectedLanguage: ft
-      } = (0, Ut.A)(), {
-        face: Kt
-      } = pt, it = pt.tiers.length > 1, qt = ht.get(Kt.key), ot = (0, kt.j)(pt), It = null !== ot, Qt = [(0, Tt.B)(rt, Kt), ...qt ? [(0, Tt.q)(rt, ft.code, qt)] : [], ...It ? [rt("achievements:toClaimTag")] : [], ...Gt ? [(0, Tt.m)(rt, ft.code, Gt)] : [], ...null !== et ? [et] : []].join(" \xb7 ");
-      return (0, Ot.jsxs)("button", {
-        ...bt,
+        t: BN,
+        selectedLanguage: jN
+      } = (0, KN.D)(), {
+        face: TN
+      } = nN, hN = nN.tiers.length > 1, RN = eN.get(TN.key), XN = (0, fN.g)(nN), YN = null !== XN, gN = [(0, dN.F)(BN, TN), ...RN ? [(0, dN.s)(BN, jN.code, RN)] : [], ...YN ? [BN("achievements:toClaimTag")] : [], ...HN ? [(0, dN.m)(BN, jN.code, HN)] : [], ...null !== FN ? [FN] : []].join(" \xb7 ");
+      return (0, LN.jsxs)("button", {
+        ...uN,
         type: "button",
-        className: At()("AchievementCabinetBadge", {
-          Picked: Lt,
-          ToClaim: It
+        className: VN()("AchievementCabinetBadge", {
+          Picked: tN,
+          ToClaim: YN
         }),
-        "aria-pressed": Lt,
-        title: Qt,
-        onClick: tt => {
-          Rt(tt.currentTarget)
+        "aria-pressed": tN,
+        title: gN,
+        onClick: NN => {
+          ON(NN.currentTarget)
         },
-        children: [(0, Ot.jsxs)("span", {
+        children: [(0, LN.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, Ot.jsx)(mt.e, {
-            scope: Kt.scope,
-            id: Kt.id,
-            locked: null === Kt.unlockedAt,
-            hidden: Kt.hidden,
+          children: [(0, LN.jsx)(rN.d, {
+            scope: TN.scope,
+            id: TN.id,
+            locked: null === TN.unlockedAt,
+            hidden: TN.hidden,
             lockBadge: !1
-          }), ot && (0, Ot.jsx)("span", {
-            className: At()("AchievementCabinetBadgeClaim", {
-              Here: ot.here
+          }), XN && (0, LN.jsx)("span", {
+            className: VN()("AchievementCabinetBadgeClaim", {
+              Here: XN.here
             })
-          }), Gt && (0, Ot.jsx)("span", {
+          }), HN && (0, LN.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, Tt.y)(rt, ft.code, Gt)
-          }), it && (0, Ot.jsx)("span", {
+            children: (0, dN.D)(BN, jN.code, HN)
+          }), hN && (0, LN.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: pt.tiers.map((tt => (0, Ot.jsx)("span", {
-              className: At()("AchievementCabinetBadgeTier", {
-                Earned: null !== tt.unlockedAt,
-                ToClaim: tt.toClaim
+            children: nN.tiers.map((NN => (0, LN.jsx)("span", {
+              className: VN()("AchievementCabinetBadgeTier", {
+                Earned: null !== NN.unlockedAt,
+                ToClaim: NN.toClaim
               })
-            }, tt.key)))
+            }, NN.key)))
           })]
-        }), null !== et && (0, Ot.jsx)("span", {
+        }), null !== FN && (0, LN.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: et
+          children: FN
         })]
       })
     }
-    var ft = ht(1762),
-      Kt = ht(1646),
-      it = ht(45765),
-      qt = ht(45770),
-      ot = ht(702),
-      It = ht(131);
-    const Qt = 5;
+    var jN = eN(1797),
+      TN = eN(1676),
+      hN = eN(45691),
+      RN = eN(45697),
+      XN = eN(728),
+      YN = eN(145);
+    const gN = 5;
 
-    function Yt(tt, pt) {
-      return null !== pt && tt.achName.toLowerCase() === pt.toLowerCase()
+    function JN(NN, nN) {
+      return null !== nN && NN.achName.toLowerCase() === nN.toLowerCase()
     }
-    var Bt = ht(4989),
-      Dt = ht(4475),
-      Mt = ht(1345),
-      Ct = ht(2002),
-      jt = ht(45772);
+    var iN = eN(5074),
+      wN = eN(4560),
+      ZN = eN(1373),
+      bN = eN(2017),
+      GN = eN(45706);
 
-    function lt(tt) {
+    function sN(NN) {
       let {
-        friends: pt,
-        achievementKey: ht,
-        companion: Rt
-      } = tt;
+        friends: nN,
+        achievementKey: eN,
+        companion: ON
+      } = NN;
       const {
-        t: bt,
-        selectedLanguage: et
-      } = (0, Ut.A)(), {
-        userContext: kt
-      } = (0, Mt.d)(), [mt, Tt] = (0, Lt.useState)(null), [rt, ft] = (0, Lt.useState)(null), Kt = (0, Lt.useRef)(!0);
-      (0, Lt.useEffect)((() => (Kt.current = !0, () => {
-        Kt.current = !1
+        t: uN,
+        selectedLanguage: FN
+      } = (0, KN.D)(), {
+        userContext: fN
+      } = (0, ZN.b)(), [rN, dN] = (0, tN.useState)(null), [BN, jN] = (0, tN.useState)(null), TN = (0, tN.useRef)(!0);
+      (0, tN.useEffect)((() => (TN.current = !0, () => {
+        TN.current = !1
       })), []);
-      const it = function(tt, pt, ht) {
-        const Lt = (0, It.b)(tt.achHeld, pt);
-        if (!Lt) return null;
-        const Rt = Lt.achNamed.map((pt => tt.achFriends[pt]));
-        null !== Lt.achWith && (Rt.push(tt.achFriends[Lt.achWith]), Rt.sort(((tt, pt) => tt.achName.localeCompare(pt.achName))));
-        const At = tt => Yt(tt, ht),
-          bt = Rt.some(At),
-          Ut = bt ? Lt.achCount - 1 : Lt.achCount;
-        return 0 === Ut ? null : {
-          count: Ut,
-          named: Rt.filter((tt => !At(tt))).slice(0, Qt),
-          others: bt
+      const hN = function(NN, nN, eN) {
+        const tN = (0, YN.c)(NN.achHeld, nN);
+        if (!tN) return null;
+        const ON = tN.achNamed.map((nN => NN.achFriends[nN]));
+        null !== tN.achWith && (ON.push(NN.achFriends[tN.achWith]), ON.sort(((NN, nN) => NN.achName.localeCompare(nN.achName))));
+        const VN = NN => JN(NN, eN),
+          uN = ON.some(VN),
+          KN = uN ? tN.achCount - 1 : tN.achCount;
+        return 0 === KN ? null : {
+          count: KN,
+          named: ON.filter((NN => !VN(NN))).slice(0, gN),
+          others: uN
         }
-      }(pt, ht, Rt);
-      if (!it) return null;
-      const qt = (null === mt || void 0 === mt ? void 0 : mt.key) === ht ? function(tt, pt) {
-          return tt.filter((tt => !Yt(tt, pt)))
-        }(mt.friends, Rt) : null,
-        ot = qt && qt.length > 0 ? qt : null,
-        Bt = null !== ot && void 0 !== ot ? ot : it.named,
-        Dt = ot ? 0 : it.count - it.named.length,
-        lt = ot ? ot.length : it.count;
-      return (0, Ot.jsxs)("div", {
+      }(nN, eN, ON);
+      if (!hN) return null;
+      const RN = (null === rN || void 0 === rN ? void 0 : rN.key) === eN ? function(NN, nN) {
+          return NN.filter((NN => !JN(NN, nN)))
+        }(rN.friends, ON) : null,
+        XN = RN && RN.length > 0 ? RN : null,
+        iN = null !== XN && void 0 !== XN ? XN : hN.named,
+        wN = XN ? 0 : hN.count - hN.named.length,
+        sN = XN ? XN.length : hN.count;
+      return (0, LN.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, Ot.jsxs)("span", {
+        children: [(0, LN.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, Ot.jsx)(Gt.e, {
+          children: [(0, LN.jsx)(HN.d, {
             name: "user-group"
-          }), Xt(bt, lt.toLocaleString(et.code), 1 === lt, it.others)]
-        }), Bt.length > 0 && (0, Ot.jsxs)("span", {
-          className: At()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== ot
+          }), cN(uN, sN.toLocaleString(FN.code), 1 === sN, hN.others)]
+        }), iN.length > 0 && (0, LN.jsxs)("span", {
+          className: VN()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== XN
           }),
-          children: [Bt.map((tt => (0, Ot.jsx)(st, {
-            friend: tt
-          }, tt.achName))), Dt > 0 && (0, Ot.jsx)("button", {
+          children: [iN.map((NN => (0, LN.jsx)(oN, {
+            friend: NN
+          }, NN.achName))), wN > 0 && (0, LN.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: rt === ht,
+            disabled: BN === eN,
             onClick: () => {
-              if (rt === ht) return;
-              const tt = ht;
-              ft(tt), (0, jt.c)(kt, tt).then((pt => {
-                Kt.current && pt && pt.length > 0 && Tt({
-                  key: tt,
-                  friends: pt
+              if (BN === eN) return;
+              const NN = eN;
+              jN(NN), (0, GN.e)(fN, NN).then((nN => {
+                TN.current && nN && nN.length > 0 && dN({
+                  key: NN,
+                  friends: nN
                 })
-              })).catch((tt => {
-                console.error("Failed to load an achievement's friends", tt), Kt.current && Ct.i.showMessage({
+              })).catch((NN => {
+                console.error("Failed to load an achievement's friends", NN), TN.current && bN.i.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                Kt.current && ft((pt => pt === tt ? null : pt))
+                TN.current && jN((nN => nN === NN ? null : nN))
               }))
             },
-            children: bt("achievements:friendsMore", {
-              count: Dt.toLocaleString(et.code)
+            children: uN("achievements:friendsMore", {
+              count: wN.toLocaleString(FN.code)
             })
           })]
         })]
       })
     }
 
-    function Xt(tt, pt, ht, Lt) {
-      return Lt ? ht ? tt("achievements:otherFriendsHaveOne") : tt("achievements:otherFriendsHaveMany", {
-        count: pt
-      }) : ht ? tt("achievements:friendsHaveOne") : tt("achievements:friendsHaveMany", {
-        count: pt
+    function cN(NN, nN, eN, tN) {
+      return tN ? eN ? NN("achievements:otherFriendsHaveOne") : NN("achievements:otherFriendsHaveMany", {
+        count: nN
+      }) : eN ? NN("achievements:friendsHaveOne") : NN("achievements:friendsHaveMany", {
+        count: nN
       })
     }
 
-    function st(tt) {
+    function oN(NN) {
       let {
-        friend: pt
-      } = tt;
-      const ht = (0, Lt.useRef)(null);
-      return (0, Lt.useEffect)((() => () => {
-        Dt.e.release(ht)
-      }), []), (0, Ot.jsx)("button", {
-        ref: ht,
+        friend: nN
+      } = NN;
+      const eN = (0, tN.useRef)(null);
+      return (0, tN.useEffect)((() => () => {
+        wN.d.release(eN)
+      }), []), (0, LN.jsx)("button", {
+        ref: eN,
         type: "button",
         className: "AchievementFriendName",
-        [Dt.f]: !0,
+        [wN.g]: !0,
         onClick: () => {
-          const tt = (0, Bt.b)(pt.achName);
-          Dt.e.toggle(ht, {
-            playerSocialPreview: null !== tt && void 0 !== tt ? tt : dt(pt),
+          const NN = (0, iN.c)(nN.achName);
+          wN.d.toggle(eN, {
+            playerSocialPreview: null !== NN && void 0 !== NN ? NN : yN(nN),
             isFriend: !0,
-            showLocation: void 0 !== tt,
-            anchor: ht.current
+            showLocation: void 0 !== NN,
+            anchor: eN.current
           })
         },
-        children: pt.achName
+        children: nN.achName
       })
     }
 
-    function dt(tt) {
+    function yN(NN) {
       return {
         isError: !1,
-        name: tt.achName,
-        urlId: tt.achUrlId,
+        name: NN.achName,
+        urlId: NN.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: ot.e,
+        nameColour: XN.d,
         location: {
           status: "offline"
         }
       }
     }
-    var Wt = ht(45781),
-      ut = ht(45783),
-      Pt = ht(45788),
-      gt = ht(45796);
+    var CN = eN(45708),
+      MN = eN(45710),
+      DN = eN(45717),
+      pN = eN(45726);
 
-    function Ft(tt) {
+    function vN(NN) {
       let {
-        badge: pt,
-        snapshot: ht,
-        context: Rt,
-        shownKey: bt,
-        onShowTier: rt,
-        onClose: Kt,
-        nowMs: ot
-      } = tt;
+        badge: nN,
+        snapshot: eN,
+        context: ON,
+        shownKey: uN,
+        onShowTier: BN,
+        onClose: TN,
+        nowMs: XN
+      } = NN;
       const {
-        t: It,
-        selectedLanguage: Qt
-      } = (0, Ut.A)(), Yt = (0, kt.z)(pt, bt), Bt = (0, kt.t)(pt, Yt), Dt = null === Yt.unlockedAt, Mt = (0, Tt.j)(It, Yt), Ct = Dt ? Yt : pt.next, jt = null === Ct || null === Ct.countsIn || Ct.hidden ? null : (0, Tt.h)(It, Ct.countsIn, Ct.scope, Ct.countsInMaxPerMinute), Xt = Rt.rarities.get(Yt.key), st = Dt || Yt.toClaim ? (0, Tt.L)(It, Qt.code, Yt.xp) : null, dt = (0, Wt.j)(It, Qt.code, Yt, ot), ut = (0, Lt.useRef)(null), Pt = (0, Lt.useRef)(null), {
-        after: Ft
-      } = (0, et.e)(ut, "y", Yt.key), Nt = (0, Lt.useRef)(!0);
-      return (0, Lt.useEffect)((() => {
-        var tt;
-        null === bt || Nt.current || (null === (tt = Pt.current) || void 0 === tt || tt.focus());
-        Nt.current = !1
-      }), [bt]), (0, Ot.jsxs)("div", {
-        ref: ut,
-        className: At()("AchievementCabinetDetail", (0, qt.e)(Yt.difficulty), {
-          MoreBelow: Ft
+        t: YN,
+        selectedLanguage: gN
+      } = (0, KN.D)(), JN = (0, fN.v)(nN, uN), iN = (0, fN.q)(nN, JN), wN = null === JN.unlockedAt, ZN = (0, dN.k)(YN, JN), bN = wN ? JN : nN.next, GN = null === bN || null === bN.countsIn || bN.hidden ? null : (0, dN.i)(YN, bN.countsIn, bN.scope, bN.countsInMaxPerMinute), cN = ON.rarities.get(JN.key), oN = wN || JN.toClaim ? (0, dN.S)(YN, gN.code, JN.xp) : null, yN = (0, CN.k)(YN, gN.code, JN, XN), MN = (0, tN.useRef)(null), DN = (0, tN.useRef)(null), {
+        after: vN
+      } = (0, FN.g)(MN, "y", JN.key), QN = (0, tN.useRef)(!0);
+      return (0, tN.useEffect)((() => {
+        var NN;
+        null === uN || QN.current || (null === (NN = DN.current) || void 0 === NN || NN.focus());
+        QN.current = !1
+      }), [uN]), (0, LN.jsxs)("div", {
+        ref: MN,
+        className: VN()("AchievementCabinetDetail", (0, RN.h)(JN.difficulty), {
+          MoreBelow: vN
         }),
-        children: [(0, Ot.jsx)(ft.J, {
+        children: [(0, LN.jsx)(jN.T, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: It("notifications:close"),
-          onClick: Kt,
-          children: (0, Ot.jsx)(Gt.e, {
+          ariaLabel: YN("notifications:close"),
+          onClick: TN,
+          children: (0, LN.jsx)(HN.d, {
             name: "xmark"
           })
-        }), (0, Ot.jsxs)("div", {
-          ref: Pt,
+        }), (0, LN.jsxs)("div", {
+          ref: DN,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, Ot.jsx)(mt.e, {
+          children: [(0, LN.jsx)(rN.d, {
             className: "AchievementCabinetDetailIcon",
-            scope: Yt.scope,
-            id: Yt.id,
-            locked: Dt,
-            hidden: Yt.hidden
-          }), (0, Ot.jsxs)("div", {
+            scope: JN.scope,
+            id: JN.id,
+            locked: wN,
+            hidden: JN.hidden
+          }), (0, LN.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, Ot.jsx)("span", {
+            children: [(0, LN.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, Tt.B)(It, Yt)
-            }), (0, Ot.jsxs)("span", {
+              children: (0, dN.F)(YN, JN)
+            }), (0, LN.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, Ot.jsx)("span", {
-                children: (0, Tt.t)(It, Yt.scope)
-              }), Yt.tier && (0, Ot.jsx)("span", {
-                children: (0, Tt.v)(It, Yt.tier)
-              }), (0, Ot.jsx)(qt.b, {
-                difficulty: Yt.difficulty
-              }), null !== st && (0, Ot.jsx)("span", {
-                children: st
-              }), Yt.toClaim && (0, Ot.jsx)("span", {
+              children: [(0, LN.jsx)("span", {
+                children: (0, dN.w)(YN, JN.scope)
+              }), JN.tier && (0, LN.jsx)("span", {
+                children: (0, dN.z)(YN, JN.tier)
+              }), (0, LN.jsx)(RN.d, {
+                difficulty: JN.difficulty
+              }), null !== oN && (0, LN.jsx)("span", {
+                children: oN
+              }), JN.toClaim && (0, LN.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: It("achievements:toClaimTag")
-              }), null !== dt && (0, Ot.jsx)("span", {
-                children: dt
+                children: YN("achievements:toClaimTag")
+              }), null !== yN && (0, LN.jsx)("span", {
+                children: yN
               })]
             })]
           })]
-        }), (Mt || null !== jt) && (0, Ot.jsxs)("p", {
+        }), (ZN || null !== GN) && (0, LN.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [Mt, null !== jt && (0, Ot.jsx)(Zt, {
-            text: jt
+          children: [ZN, null !== GN && (0, LN.jsx)(kN, {
+            text: GN
           })]
-        }), (0, Ot.jsx)(nt, {
-          view: Yt
-        }), Xt && (0, Ot.jsx)(gt.e, {
-          rarity: Xt
-        }), null !== Yt.companion && (0, Ot.jsxs)("span", {
+        }), (0, LN.jsx)(IN, {
+          view: JN
+        }), cN && (0, LN.jsx)(pN.c, {
+          rarity: cN
+        }), null !== JN.companion && (0, LN.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, Ot.jsx)(Gt.e, {
+          children: [(0, LN.jsx)(HN.d, {
             name: "user-group"
-          }), It("achievements:earnedWith", {
-            name: Yt.companion
+          }), YN("achievements:earnedWith", {
+            name: JN.companion
           })]
-        }), Rt.friends && (0, Ot.jsx)(lt, {
-          friends: Rt.friends,
-          achievementKey: Yt.key,
-          companion: Yt.companion
-        }), (Rt.claims || Rt.saveShowcase) && (0, Ot.jsxs)("div", {
-          className: At()("AchievementCabinetDetailActions", {
-            Hidden: Dt
+        }), ON.friends && (0, LN.jsx)(sN, {
+          friends: ON.friends,
+          achievementKey: JN.key,
+          companion: JN.companion
+        }), (ON.claims || ON.saveShowcase) && (0, LN.jsxs)("div", {
+          className: VN()("AchievementCabinetDetailActions", {
+            Hidden: wN
           }),
-          children: [Rt.claims && (0, Ot.jsx)(it.g, {
-            badge: pt,
-            claims: Rt.claims,
+          children: [ON.claims && (0, LN.jsx)(hN.h, {
+            badge: nN,
+            claims: ON.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== pt.face.unlockedAt && Rt.saveShowcase && (0, Ot.jsx)(yt, {
-            badge: pt,
-            snapshot: ht,
-            save: Rt.saveShowcase
+          }), null !== nN.face.unlockedAt && ON.saveShowcase && (0, LN.jsx)(UN, {
+            badge: nN,
+            snapshot: eN,
+            save: ON.saveShowcase
           })]
-        }), Bt.length > 0 && (0, Ot.jsx)("ol", {
+        }), iN.length > 0 && (0, LN.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: Bt.map((tt => (0, Ot.jsx)("li", {
-            children: (0, Ot.jsx)(vt, {
-              view: tt,
-              next: tt === pt.next,
+          children: iN.map((NN => (0, LN.jsx)("li", {
+            children: (0, LN.jsx)(SN, {
+              view: NN,
+              next: NN === nN.next,
               onPick: () => {
-                rt(tt.key)
+                BN(NN.key)
               }
             })
-          }, tt.key)))
+          }, NN.key)))
         })]
       })
     }
 
-    function nt(tt) {
+    function IN(NN) {
       let {
-        view: pt
-      } = tt;
+        view: nN
+      } = NN;
       const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, Ut.A)();
-      return null !== pt.unlockedAt ? (0, Ot.jsx)("span", {
+        t: eN,
+        selectedLanguage: tN
+      } = (0, KN.D)();
+      return null !== nN.unlockedAt ? (0, LN.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: pt.undated ? ht("achievements:earned") : ht("achievements:unlockedOn", {
-          date: (0, Tt.d)(Lt.code, pt.unlockedAt)
+        children: nN.undated ? eN("achievements:earned") : eN("achievements:unlockedOn", {
+          date: (0, dN.d)(tN.code, nN.unlockedAt)
         })
-      }) : pt.hidden ? (0, Ot.jsx)("span", {
+      }) : nN.hidden ? (0, LN.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: ht("achievements:secretProgress")
-      }) : pt.progress && (0, Ot.jsx)(Pt.b, {
-        value: pt.progress.value,
-        target: pt.progress.target
+        children: eN("achievements:secretProgress")
+      }) : nN.progress && (0, LN.jsx)(DN.d, {
+        value: nN.progress.value,
+        target: nN.progress.target
       })
     }
 
-    function vt(tt) {
+    function SN(NN) {
       let {
-        view: pt,
-        next: ht,
-        onPick: Lt
-      } = tt;
+        view: nN,
+        next: eN,
+        onPick: tN
+      } = NN;
       const {
-        t: Rt,
-        selectedLanguage: bt
-      } = (0, Ut.A)(), Gt = null === pt.unlockedAt, et = Gt ? (0, Tt.L)(Rt, bt.code, pt.xp) : pt.undated ? Rt("achievements:earned") : (0, Tt.d)(bt.code, pt.unlockedAt);
-      return (0, Ot.jsxs)("button", {
+        t: ON,
+        selectedLanguage: uN
+      } = (0, KN.D)(), HN = null === nN.unlockedAt, FN = HN ? (0, dN.S)(ON, uN.code, nN.xp) : nN.undated ? ON("achievements:earned") : (0, dN.d)(uN.code, nN.unlockedAt);
+      return (0, LN.jsxs)("button", {
         type: "button",
-        className: At()("AchievementCabinetTier", (0, qt.e)(pt.difficulty), {
-          Locked: Gt,
-          Next: ht
+        className: VN()("AchievementCabinetTier", (0, RN.h)(nN.difficulty), {
+          Locked: HN,
+          Next: eN
         }),
-        onClick: Lt,
-        children: [(0, Ot.jsx)(mt.e, {
-          scope: pt.scope,
-          id: pt.id,
-          locked: Gt,
-          hidden: pt.hidden,
+        onClick: tN,
+        children: [(0, LN.jsx)(rN.d, {
+          scope: nN.scope,
+          id: nN.id,
+          locked: HN,
+          hidden: nN.hidden,
           lockBadge: !1
-        }), (0, Ot.jsxs)("span", {
+        }), (0, LN.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, Ot.jsxs)("span", {
+          children: [(0, LN.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, Ot.jsx)("span", {
-              children: (0, Tt.B)(Rt, pt)
-            }), (0, Ot.jsxs)("span", {
+            children: [(0, LN.jsx)("span", {
+              children: (0, dN.F)(ON, nN)
+            }), (0, LN.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, Ot.jsx)(qt.b, {
-                difficulty: pt.difficulty
-              }), null !== et && (0, Ot.jsxs)("span", {
-                children: [et, pt.toClaim && (0, Ot.jsxs)(Ot.Fragment, {
-                  children: [" \xb7 ", (0, Ot.jsx)("span", {
+              children: [(0, LN.jsx)(RN.d, {
+                difficulty: nN.difficulty
+              }), null !== FN && (0, LN.jsxs)("span", {
+                children: [FN, nN.toClaim && (0, LN.jsxs)(LN.Fragment, {
+                  children: [" \xb7 ", (0, LN.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: Rt("achievements:toClaimTag")
+                    children: ON("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, Ot.jsx)("span", {
+          }), (0, LN.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, Tt.j)(Rt, pt)
-          }), ht && (0, Ot.jsx)(nt, {
-            view: pt
+            children: (0, dN.k)(ON, nN)
+          }), eN && (0, LN.jsx)(IN, {
+            view: nN
           })]
         })]
       })
     }
 
-    function Zt(tt) {
+    function kN(NN) {
       let {
-        text: pt
-      } = tt;
-      return (0, Ot.jsx)(Kt.d, {
+        text: nN
+      } = NN;
+      return (0, LN.jsx)(TN.g, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, Ot.jsx)("div", {
+        tooltipInner: (0, LN.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: pt
+          children: nN
         }),
-        children: (0, Ot.jsx)("button", {
+        children: (0, LN.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": pt,
-          children: (0, Ot.jsx)(Gt.e, {
+          "aria-label": nN,
+          children: (0, LN.jsx)(HN.d, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function yt(tt) {
+    function UN(NN) {
       let {
-        badge: pt,
-        snapshot: ht,
-        save: Rt
-      } = tt;
+        badge: nN,
+        snapshot: eN,
+        save: ON
+      } = NN;
       const {
-        t: At
-      } = (0, Ut.A)(), [et, mt] = (0, Lt.useState)(!1), Tt = (0, ut.d)(), [rt, it] = (0, Lt.useState)(null), qt = tt => (0, kt.d)(pt, tt), ot = ht.showcase.some(qt), It = !ot && ht.showcase.length >= bt.e;
-      return (0, Ot.jsxs)(Ot.Fragment, {
-        children: [(0, Ot.jsx)(Kt.d, {
-          tooltipInner: At("achievements:showcaseFull"),
-          hideTooltip: !It,
-          children: (0, Ot.jsxs)(ft.S, {
+        t: VN
+      } = (0, KN.D)(), [FN, rN] = (0, tN.useState)(!1), dN = (0, MN.g)(), [BN, hN] = (0, tN.useState)(null), RN = NN => (0, fN.d)(nN, NN), XN = eN.showcase.some(RN), YN = !XN && eN.showcase.length >= uN.h;
+      return (0, LN.jsxs)(LN.Fragment, {
+        children: [(0, LN.jsx)(TN.g, {
+          tooltipInner: VN("achievements:showcaseFull"),
+          hideTooltip: !YN,
+          children: (0, LN.jsxs)(jN.bb, {
             className: "AchievementCabinetDetailAction",
-            active: ot,
-            disabled: It || et || Tt,
+            active: XN,
+            disabled: YN || FN || dN,
             onClick: () => {
-              const tt = pt.face.key;
-              mt(!0), it(null), Rt(ot ? ht.showcase.filter((tt => !qt(tt))) : [...ht.showcase, tt]).catch((pt => {
-                console.warn("Couldn't save the achievement showcase", pt), it(tt)
+              const NN = nN.face.key;
+              rN(!0), hN(null), ON(XN ? eN.showcase.filter((NN => !RN(NN))) : [...eN.showcase, NN]).catch((nN => {
+                console.warn("Couldn't save the achievement showcase", nN), hN(NN)
               })).finally((() => {
-                mt(!1)
+                rN(!1)
               }))
             },
-            children: [(0, Ot.jsx)(Gt.e, {
+            children: [(0, LN.jsx)(HN.d, {
               name: "star"
-            }), At(ot ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), VN(XN ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), rt === pt.face.key && (0, Ot.jsx)("span", {
+        }), BN === nN.face.key && (0, LN.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: At("achievements:showcaseFailed")
+          children: VN("achievements:showcaseFailed")
         })]
       })
     }
 
-    function Nt(tt) {
+    function QN(NN) {
       let {
-        groups: pt,
-        rarities: ht,
-        picked: Lt,
-        onPick: Rt,
-        dragProps: At
-      } = tt;
+        groups: nN,
+        rarities: eN,
+        picked: tN,
+        onPick: ON,
+        dragProps: VN
+      } = NN;
       const {
-        t: bt,
-        selectedLanguage: Gt
-      } = (0, Ut.A)();
-      return (0, Ot.jsxs)("section", {
+        t: uN,
+        selectedLanguage: HN
+      } = (0, KN.D)();
+      return (0, LN.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, Ot.jsx)("div", {
+        children: [(0, LN.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, Ot.jsx)("span", {
-            children: bt("achievements:limitedTime")
+          children: (0, LN.jsx)("span", {
+            children: uN("achievements:limitedTime")
           })
-        }), pt.map((tt => {
-          var pt;
+        }), nN.map((NN => {
+          var nN;
           let {
-            set: Ut,
-            badges: et
-          } = tt;
-          return (0, Ot.jsxs)("div", {
+            set: KN,
+            badges: FN
+          } = NN;
+          return (0, LN.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [Ut && (0, Ot.jsx)("span", {
+            children: [KN && (0, LN.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, Tt.t)(bt, Ut.scope)
-            }), (0, Ot.jsx)("div", {
+              children: (0, dN.w)(uN, KN.scope)
+            }), (0, LN.jsx)("div", {
               className: "AchievementCabinetShelfItems",
-              children: et.map((tt => {
-                const pt = (0, Wt.k)(tt.face.definition);
-                return (0, Ot.jsx)(rt, {
-                  badge: tt,
-                  rarities: ht,
-                  picked: tt === Lt,
-                  onPick: pt => {
-                    Rt(tt.key, pt)
+              children: FN.map((NN => {
+                const nN = (0, CN.n)(NN.face.definition);
+                return (0, LN.jsx)(BN, {
+                  badge: NN,
+                  rarities: eN,
+                  picked: NN === tN,
+                  onPick: nN => {
+                    ON(NN.key, nN)
                   },
-                  dragProps: At(tt),
-                  caption: null === pt ? null : (0, Tt.g)(Gt.code, pt)
-                }, tt.key)
+                  dragProps: VN(NN),
+                  caption: null === nN ? null : (0, dN.g)(HN.code, nN)
+                }, NN.key)
               }))
             })]
-          }, null !== (pt = null === Ut || void 0 === Ut ? void 0 : Ut.scope) && void 0 !== pt ? pt : "")
+          }, null !== (nN = null === KN || void 0 === KN ? void 0 : KN.scope) && void 0 !== nN ? nN : "")
         }))]
       })
     }
-    var wt = ht(45800),
-      xt = ht(45756),
-      Ht = ht(45817);
+    var lN = eN(45734),
+      xN = eN(45688),
+      aN = eN(45741);
 
-    function Vt(tt) {
+    function PN(NN) {
       let {
-        snapshot: pt,
-        sets: ht,
-        onPick: Rt,
-        onCreatorGames: bt
-      } = tt;
+        snapshot: nN,
+        sets: eN,
+        onPick: ON,
+        onCreatorGames: uN
+      } = NN;
       const {
-        t: Gt
-      } = (0, Ut.A)(), kt = (0, Ht.f)(pt), mt = (0, Lt.useRef)(null), rt = `${ht.map((tt=>tt.scope)).join()}/${kt.length>0}`, {
-        before: ft,
-        after: Kt
-      } = (0, et.e)(mt, "x", rt), it = (tt, pt) => {
-        const ht = mt.current,
-          Lt = tt * ht.clientWidth * .75,
-          Rt = (0, et.c)(ht, "x", ht.scrollLeft + Lt),
-          At = tt < 0 ? ht.firstElementChild : ht.lastElementChild;
-        (tt < 0 ? !Rt.before : !Rt.after) && At instanceof HTMLElement && document.activeElement === pt && pt.matches(":focus-visible") && At.focus({
+        t: HN
+      } = (0, KN.D)(), fN = (0, aN.f)(nN), rN = (0, tN.useRef)(null), BN = `${eN.map((NN=>NN.scope)).join()}/${fN.length>0}`, {
+        before: jN,
+        after: TN
+      } = (0, FN.g)(rN, "x", BN), hN = (NN, nN) => {
+        const eN = rN.current,
+          tN = NN * eN.clientWidth * .75,
+          ON = (0, FN.d)(eN, "x", eN.scrollLeft + tN),
+          VN = NN < 0 ? eN.firstElementChild : eN.lastElementChild;
+        (NN < 0 ? !ON.before : !ON.after) && VN instanceof HTMLElement && document.activeElement === nN && nN.matches(":focus-visible") && VN.focus({
           preventScroll: !0
-        }), ht.scrollBy({
-          left: Lt,
+        }), eN.scrollBy({
+          left: tN,
           behavior: "smooth"
         })
       };
-      return (0, Ot.jsxs)("div", {
+      return (0, LN.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [ft && (0, Ot.jsx)(ct, {
+        children: [jN && (0, LN.jsx)(EN, {
           direction: -1,
-          onClick: it
-        }), (0, Ot.jsxs)("div", {
-          ref: mt,
-          className: At()("AchievementSetPicker", {
-            FadeBefore: ft,
-            FadeAfter: Kt
+          onClick: hN
+        }), (0, LN.jsxs)("div", {
+          ref: rN,
+          className: VN()("AchievementSetPicker", {
+            FadeBefore: jN,
+            FadeAfter: TN
           }),
-          children: [ht.map((tt => {
-            const ht = (0, xt.w)(pt, tt);
-            return (0, Ot.jsx)(zt, {
-              name: (0, Tt.t)(Gt, tt.scope),
-              count: Gt("achievements:unlockedCount", {
-                unlocked: ht.unlocked,
-                total: ht.total
+          children: [eN.map((NN => {
+            const eN = (0, xN.t)(nN, NN);
+            return (0, LN.jsx)(mN, {
+              name: (0, dN.w)(HN, NN.scope),
+              count: HN("achievements:unlockedCount", {
+                unlocked: eN.unlocked,
+                total: eN.total
               }),
-              toClaim: ht.toClaim,
-              mastered: ht.mastered,
+              toClaim: eN.toClaim,
+              mastered: eN.mastered,
               onClick: () => {
-                Rt(tt.scope)
+                ON(NN.scope)
               }
-            }, tt.scope)
-          })), kt.length > 0 && (0, Ot.jsx)(zt, {
-            name: Gt("achievements:creatorGames"),
-            count: Gt("achievements:creatorUnlockedCount", {
-              count: kt.reduce(((tt, pt) => tt + pt.unlocked), 0)
+            }, NN.scope)
+          })), fN.length > 0 && (0, LN.jsx)(mN, {
+            name: HN("achievements:creatorGames"),
+            count: HN("achievements:creatorUnlockedCount", {
+              count: fN.reduce(((NN, nN) => NN + nN.unlocked), 0)
             }),
             mastered: !1,
-            onClick: bt
+            onClick: uN
           })]
-        }), Kt && (0, Ot.jsx)(ct, {
+        }), TN && (0, LN.jsx)(EN, {
           direction: 1,
-          onClick: it
+          onClick: hN
         })]
       })
     }
 
-    function ct(tt) {
+    function EN(NN) {
       let {
-        direction: pt,
-        onClick: ht
-      } = tt;
+        direction: nN,
+        onClick: eN
+      } = NN;
       const {
-        t: Lt
-      } = (0, Ut.A)();
-      return (0, Ot.jsx)("button", {
+        t: tN
+      } = (0, KN.D)();
+      return (0, LN.jsx)("button", {
         type: "button",
-        className: At()("AchievementSetPickerArrow", pt < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": Lt(pt < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: VN()("AchievementSetPickerArrow", nN < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": tN(nN < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: tt => {
-          ht(pt, tt.currentTarget)
+        onClick: NN => {
+          eN(nN, NN.currentTarget)
         },
-        children: (0, Ot.jsx)(Gt.e, {
-          name: pt < 0 ? "caret-left" : "caret-right"
+        children: (0, LN.jsx)(HN.d, {
+          name: nN < 0 ? "caret-left" : "caret-right"
         })
       })
     }
 
-    function zt(tt) {
+    function mN(NN) {
       let {
-        name: pt,
-        count: ht,
-        toClaim: Lt = 0,
-        mastered: Rt,
-        onClick: bt
-      } = tt;
+        name: nN,
+        count: eN,
+        toClaim: tN = 0,
+        mastered: ON,
+        onClick: uN
+      } = NN;
       const {
-        t: Gt,
-        selectedLanguage: et
-      } = (0, Ut.A)(), kt = Gt("achievements:toClaim", {
-        count: Lt.toLocaleString(et.code)
+        t: HN,
+        selectedLanguage: FN
+      } = (0, KN.D)(), fN = HN("achievements:toClaim", {
+        count: tN.toLocaleString(FN.code)
       });
-      return (0, Ot.jsxs)("div", {
-        ...(0, ft._)({
+      return (0, LN.jsxs)("div", {
+        ...(0, jN.kb)({
           focusOnClick: !1
         }),
-        className: At()("AchievementSetPickerChip", {
-          Mastered: Rt
+        className: VN()("AchievementSetPickerChip", {
+          Mastered: ON
         }),
-        onClick: bt,
-        children: [(0, Ot.jsx)("span", {
+        onClick: uN,
+        children: [(0, LN.jsx)("span", {
           className: "AchievementSetPickerName",
-          children: pt
-        }), (0, Ot.jsx)("span", {
+          children: nN
+        }), (0, LN.jsx)("span", {
           className: "AchievementSetPickerCount",
-          children: ht
-        }), Lt > 0 && (0, Ot.jsx)("span", {
+          children: eN
+        }), tN > 0 && (0, LN.jsx)("span", {
           className: "AchievementSetPickerClaim",
-          title: kt,
-          "aria-label": kt,
-          children: Lt.toLocaleString(et.code)
+          title: fN,
+          "aria-label": fN,
+          children: tN.toLocaleString(FN.code)
         })]
       })
     }
 
-    function Et(tt, pt, ht) {
-      const Lt = [...tt];
-      return ht < Lt.length ? [Lt[pt], Lt[ht]] = [Lt[ht], Lt[pt]] : Lt.push(...Lt.splice(pt, 1)), Lt
+    function WN(NN, nN, eN) {
+      const tN = [...NN];
+      return eN < tN.length ? [tN[nN], tN[eN]] = [tN[eN], tN[nN]] : tN.push(...tN.splice(nN, 1)), tN
     }
 
-    function St(tt, pt, ht) {
-      let Lt;
-      if ("shelf" === pt.from) {
-        if (null === pt.badge.face.unlockedAt || "off" === ht) return null;
-        Lt = function(tt, pt, ht) {
-          const Lt = tt.findIndex((tt => (0, kt.d)(pt, tt))),
-            Rt = [...tt];
-          return -1 !== Lt ? (Rt[Lt] = pt.face.key, Et(Rt, Lt, ht)) : (ht < Rt.length ? Rt[ht] = pt.face.key : Rt.push(pt.face.key), Rt)
-        }(tt, pt.badge, ht)
+    function zN(NN, nN, eN) {
+      let tN;
+      if ("shelf" === nN.from) {
+        if (null === nN.badge.face.unlockedAt || "off" === eN) return null;
+        tN = function(NN, nN, eN) {
+          const tN = NN.findIndex((NN => (0, fN.d)(nN, NN))),
+            ON = [...NN];
+          return -1 !== tN ? (ON[tN] = nN.face.key, WN(ON, tN, eN)) : (eN < ON.length ? ON[eN] = nN.face.key : ON.push(nN.face.key), ON)
+        }(NN, nN.badge, eN)
       } else {
-        if (pt.index < 0 || pt.index >= tt.length) return null;
+        if (nN.index < 0 || nN.index >= NN.length) return null;
         const {
-          index: Rt
-        } = pt;
-        Lt = "off" === ht ? tt.filter(((tt, pt) => pt !== Rt)) : Et(tt, Rt, ht)
+          index: ON
+        } = nN;
+        tN = "off" === eN ? NN.filter(((NN, nN) => nN !== ON)) : WN(NN, ON, eN)
       }
-      return Lt.length === tt.length && Lt.every(((pt, ht) => pt === tt[ht])) || Lt.length > bt.e ? null : Lt
+      return tN.length === NN.length && tN.every(((nN, eN) => nN === NN[eN])) || tN.length > uN.h ? null : tN
     }
-    const Jt = 400,
-      tp = 8,
-      pp = 24,
-      hp = 48,
-      Lp = .84,
-      Rp = 50,
-      Ap = "data-achievement-drop",
-      bp = {
+    const qN = 400,
+      AN = 8,
+      Nn = 24,
+      nn = 48,
+      en = .84,
+      tn = 50,
+      On = "data-achievement-drop",
+      Vn = {
         phase: "idle"
       },
-      Up = {
+      un = {
         type: "none"
       };
 
-    function Gp(tt, pt) {
+    function Kn(NN, nN) {
       return {
-        state: tt,
-        effect: pt
+        state: NN,
+        effect: nN
       }
     }
 
-    function ep(tt) {
-      return Gp(bp, "dragging" === tt.phase ? {
+    function Hn(NN) {
+      return Kn(Vn, "dragging" === NN.phase ? {
         type: "cancel"
-      } : "pending" === tt.phase ? {
+      } : "pending" === NN.phase ? {
         type: "release"
-      } : Up)
+      } : un)
     }
 
-    function kp(tt, pt, ht) {
-      return Math.hypot(pt - tt.startX, ht - tt.startY) > tp
+    function Fn(NN, nN, eN) {
+      return Math.hypot(nN - NN.startX, eN - NN.startY) > AN
     }
 
-    function mp(tt) {
-      return String(tt)
+    function fn(NN) {
+      return String(NN)
     }
-    var Tp = ht(11528);
-    const Op = 600,
-      rp = 150;
+    var rn = eN(11707);
+    const dn = 600,
+      Ln = 150;
 
-    function fp(tt, pt) {
-      var ht, Lt, Rt;
-      return "off" === (Rt = null === (ht = document.elementFromPoint(tt, pt)) || void 0 === ht || null === (Lt = ht.closest(`[${Ap}]`)) || void 0 === Lt ? void 0 : Lt.getAttribute(Ap)) || "row" === Rt ? Rt : null !== Rt && void 0 !== Rt && /^\d+$/.test(Rt) ? Number(Rt) : null
+    function Bn(NN, nN) {
+      var eN, tN, ON;
+      return "off" === (ON = null === (eN = document.elementFromPoint(NN, nN)) || void 0 === eN || null === (tN = eN.closest(`[${On}]`)) || void 0 === tN ? void 0 : tN.getAttribute(On)) || "row" === ON ? ON : null !== ON && void 0 !== ON && /^\d+$/.test(ON) ? Number(ON) : null
     }
 
-    function Kp(tt) {
-      const pt = new AbortController;
-      window.addEventListener("click", (ht => {
-        ht.target instanceof Node && tt.contains(ht.target) && (ht.preventDefault(), ht.stopPropagation()), pt.abort()
+    function jn(NN) {
+      const nN = new AbortController;
+      window.addEventListener("click", (eN => {
+        eN.target instanceof Node && NN.contains(eN.target) && (eN.preventDefault(), eN.stopPropagation()), nN.abort()
       }), {
         capture: !0,
-        signal: pt.signal
+        signal: nN.signal
       }), setTimeout((() => {
-        pt.abort()
-      }), Op)
+        nN.abort()
+      }), dn)
     }
 
-    function ip(tt, pt, ht, Lt, Rt, At, bt) {
-      let Ut, Gt = bp,
-        et = 0,
-        kt = 0,
-        mt = null,
-        Tt = {
-          x: tt.clientX,
-          y: tt.clientY
+    function Tn(NN, nN, eN, tN, ON, VN, uN) {
+      let KN, HN = Vn,
+        FN = 0,
+        fN = 0,
+        rN = null,
+        dN = {
+          x: NN.clientX,
+          y: NN.clientY
         },
-        Ot = !1,
-        rt = !1;
-      const ft = new AbortController,
-        Kt = tt.target instanceof Node && tt.target !== pt ? tt.target : null;
-      null === Kt || void 0 === Kt || Kt.addEventListener("touchmove", Rt, {
+        LN = !1,
+        BN = !1;
+      const jN = new AbortController,
+        TN = NN.target instanceof Node && NN.target !== nN ? NN.target : null;
+      null === TN || void 0 === TN || TN.addEventListener("touchmove", ON, {
         passive: !1,
-        signal: ft.signal
+        signal: jN.signal
       });
-      const it = () => {
-          if (null === mt) return null;
-          const tt = (pt = Tt.x, ht = Tt.y, Lt = mt.height, {
-            x: pt,
-            y: ht - pp - Lt / 2
+      const hN = () => {
+          if (null === rN) return null;
+          const NN = (nN = dN.x, eN = dN.y, tN = rN.height, {
+            x: nN,
+            y: eN - Nn - tN / 2
           });
-          var pt, ht, Lt;
-          mt.moveTo(tt.x, tt.y);
-          const Rt = fp(tt.x, tt.y);
-          return rt = "number" === typeof Rt || "row" === Rt, "row" === Rt ? null : Rt
+          var nN, eN, tN;
+          rN.moveTo(NN.x, NN.y);
+          const ON = Bn(NN.x, NN.y);
+          return BN = "number" === typeof ON || "row" === ON, "row" === ON ? null : ON
         },
-        qt = (tt, pt) => {
-          Tt = {
-            x: tt,
-            y: pt
-          }, At().over(ht, it())
+        RN = (NN, nN) => {
+          dN = {
+            x: NN,
+            y: nN
+          }, VN().over(eN, hN())
         },
-        ot = tt => {
-          const pt = tt - kt;
-          if (kt = tt, et = requestAnimationFrame(ot), null === Lt || !Ot || rt) return;
-          const ht = Lt.getBoundingClientRect(),
-            Rt = Lt.scrollTop;
-          Lt.scrollTop += function(tt, pt, ht, Lt) {
-            const Rt = Math.min(hp, (ht - pt) / 3);
-            if (Rt <= 0) return 0;
-            const At = tt < pt + Rt ? -(pt + Rt - tt) : tt > ht - Rt ? tt - (ht - Rt) : 0;
-            if (0 === At) return 0;
-            const bt = Math.ceil(Lp * Math.min(Lt, Rp) * Math.min(1, Math.abs(At) / Rt));
-            return Math.sign(At) * bt
-          }(Tt.y, ht.top, ht.bottom, pt), Lt.scrollTop !== Rt && qt(Tt.x, Tt.y)
+        XN = NN => {
+          const nN = NN - fN;
+          if (fN = NN, FN = requestAnimationFrame(XN), null === tN || !LN || BN) return;
+          const eN = tN.getBoundingClientRect(),
+            ON = tN.scrollTop;
+          tN.scrollTop += function(NN, nN, eN, tN) {
+            const ON = Math.min(nn, (eN - nN) / 3);
+            if (ON <= 0) return 0;
+            const VN = NN < nN + ON ? -(nN + ON - NN) : NN > eN - ON ? NN - (eN - ON) : 0;
+            if (0 === VN) return 0;
+            const uN = Math.ceil(en * Math.min(tN, tn) * Math.min(1, Math.abs(VN) / ON));
+            return Math.sign(VN) * uN
+          }(dN.y, eN.top, eN.bottom, nN), tN.scrollTop !== ON && RN(dN.x, dN.y)
         },
-        It = tt => {
-          var ht;
-          clearTimeout(Ut), cancelAnimationFrame(et), ft.abort(), null === (ht = mt) || void 0 === ht || ht.remove(), mt = null, tt && Kp(pt), bt()
+        YN = NN => {
+          var eN;
+          clearTimeout(KN), cancelAnimationFrame(FN), jN.abort(), null === (eN = rN) || void 0 === eN || eN.remove(), rN = null, NN && jn(nN), uN()
         },
-        Qt = tt => {
-          switch (tt.type) {
+        gN = NN => {
+          switch (NN.type) {
             case "none":
               return;
             case "wait":
-              return void(Ut = setTimeout((() => {
-                Yt({
+              return void(KN = setTimeout((() => {
+                JN({
                   type: "hold"
                 })
-              }), Jt));
+              }), qN));
             case "release":
-              return void It(!1);
+              return void YN(!1);
             case "pickUp":
-              return Tp.g.play("badgePickedUp"), mt = function(tt) {
-                var pt, ht;
-                const Lt = null !== (pt = tt.querySelector(".AchievementIcon")) && void 0 !== pt ? pt : tt,
-                  Rt = document.createElement("div");
-                Rt.className = "AchievementShowcaseTouchDragBadge", Rt.style.fontSize = getComputedStyle(tt).fontSize, Rt.append(Lt.cloneNode(!0)), (null !== (ht = tt.closest(".AchievementCabinetView")) && void 0 !== ht ? ht : document.body).append(Rt);
-                const At = Rt.getBoundingClientRect();
+              return rn.g.play("badgePickedUp"), rN = function(NN) {
+                var nN, eN;
+                const tN = null !== (nN = NN.querySelector(".AchievementIcon")) && void 0 !== nN ? nN : NN,
+                  ON = document.createElement("div");
+                ON.className = "AchievementShowcaseTouchDragBadge", ON.style.fontSize = getComputedStyle(NN).fontSize, ON.append(tN.cloneNode(!0)), (null !== (eN = NN.closest(".AchievementCabinetView")) && void 0 !== eN ? eN : document.body).append(ON);
+                const VN = ON.getBoundingClientRect();
                 return {
-                  height: At.height,
-                  moveTo: (tt, pt) => {
-                    Rt.style.transform = `translate(${tt-At.left-At.width/2}px, ${pt-At.top-At.height/2}px)`
+                  height: VN.height,
+                  moveTo: (NN, nN) => {
+                    ON.style.transform = `translate(${NN-VN.left-VN.width/2}px, ${nN-VN.top-VN.height/2}px)`
                   },
                   remove: () => {
-                    Rt.remove()
+                    ON.remove()
                   }
                 }
-              }(pt), At().pickUp(ht), qt(tt.x, tt.y), void(et = requestAnimationFrame((tt => {
-                kt = tt, ot(tt)
+              }(nN), VN().pickUp(eN), RN(NN.x, NN.y), void(FN = requestAnimationFrame((NN => {
+                fN = NN, XN(NN)
               })));
             case "drag":
-              return Ot = tt.moved, void qt(tt.x, tt.y);
+              return LN = NN.moved, void RN(NN.x, NN.y);
             case "drop": {
-              Tt = {
-                x: tt.x,
-                y: tt.y
+              dN = {
+                x: NN.x,
+                y: NN.y
               };
-              const pt = it();
-              return It(!0), void At().drop(ht, pt)
+              const nN = hN();
+              return YN(!0), void VN().drop(eN, nN)
             }
             case "cancel":
-              return It(!0), void At().cancel();
+              return YN(!0), void VN().cancel();
             case "tap":
-              return It(!1), At().cancel(), pt.click(), void Kp(pt)
+              return YN(!1), VN().cancel(), nN.click(), void jn(nN)
           }
         },
-        Yt = tt => {
-          const pt = function(tt, pt) {
-            switch (pt.type) {
+        JN = NN => {
+          const nN = function(NN, nN) {
+            switch (nN.type) {
               case "press": {
-                if ("idle" !== tt.phase) return Gp(tt, Up);
+                if ("idle" !== NN.phase) return Kn(NN, un);
                 const {
-                  pointerId: ht,
-                  x: Lt,
-                  y: Rt
-                } = pt;
-                return Gp({
+                  pointerId: eN,
+                  x: tN,
+                  y: ON
+                } = nN;
+                return Kn({
                   phase: "pending",
-                  pointerId: ht,
-                  startX: Lt,
-                  startY: Rt,
-                  x: Lt,
-                  y: Rt
+                  pointerId: eN,
+                  startX: tN,
+                  startY: ON,
+                  x: tN,
+                  y: ON
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === tt.phase || pt.pointerId === tt.pointerId ? Gp(tt, Up) : ep(tt);
+                return "idle" === NN.phase || nN.pointerId === NN.pointerId ? Kn(NN, un) : Hn(NN);
               case "move": {
-                if ("idle" === tt.phase || pt.pointerId !== tt.pointerId) return Gp(tt, Up);
+                if ("idle" === NN.phase || nN.pointerId !== NN.pointerId) return Kn(NN, un);
                 const {
-                  x: ht,
-                  y: Lt
-                } = pt;
-                if ("pending" === tt.phase) return kp(tt, ht, Lt) ? ep(tt) : Gp({
-                  ...tt,
-                  x: ht,
-                  y: Lt
-                }, Up);
-                const Rt = tt.moved || kp(tt, ht, Lt);
-                return Gp({
-                  ...tt,
-                  moved: Rt
+                  x: eN,
+                  y: tN
+                } = nN;
+                if ("pending" === NN.phase) return Fn(NN, eN, tN) ? Hn(NN) : Kn({
+                  ...NN,
+                  x: eN,
+                  y: tN
+                }, un);
+                const ON = NN.moved || Fn(NN, eN, tN);
+                return Kn({
+                  ...NN,
+                  moved: ON
                 }, {
                   type: "drag",
-                  x: ht,
-                  y: Lt,
-                  moved: Rt
+                  x: eN,
+                  y: tN,
+                  moved: ON
                 })
               }
               case "hold":
-                return "pending" !== tt.phase ? Gp(tt, Up) : Gp({
+                return "pending" !== NN.phase ? Kn(NN, un) : Kn({
                   phase: "dragging",
-                  pointerId: tt.pointerId,
-                  startX: tt.startX,
-                  startY: tt.startY,
+                  pointerId: NN.pointerId,
+                  startX: NN.startX,
+                  startY: NN.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: tt.x,
-                  y: tt.y
+                  x: NN.x,
+                  y: NN.y
                 });
               case "up":
-                return "idle" === tt.phase || pt.pointerId !== tt.pointerId ? Gp(tt, Up) : "pending" === tt.phase ? Gp(bp, {
+                return "idle" === NN.phase || nN.pointerId !== NN.pointerId ? Kn(NN, un) : "pending" === NN.phase ? Kn(Vn, {
                   type: "release"
-                }) : Gp(bp, tt.moved || kp(tt, pt.x, pt.y) ? {
+                }) : Kn(Vn, NN.moved || Fn(NN, nN.x, nN.y) ? {
                   type: "drop",
-                  x: pt.x,
-                  y: pt.y
+                  x: nN.x,
+                  y: nN.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === tt.phase || void 0 !== pt.pointerId && pt.pointerId !== tt.pointerId ? Gp(tt, Up) : ep(tt)
+                return "idle" === NN.phase || void 0 !== nN.pointerId && nN.pointerId !== NN.pointerId ? Kn(NN, un) : Hn(NN)
             }
-          }(Gt, tt);
-          Gt = pt.state, Qt(pt.effect)
+          }(HN, NN);
+          HN = nN.state, gN(nN.effect)
         },
         {
-          signal: Bt
-        } = ft;
-      return window.addEventListener("pointerdown", (tt => {
-        Yt({
+          signal: iN
+        } = jN;
+      return window.addEventListener("pointerdown", (NN => {
+        JN({
           type: "pointerDown",
-          pointerId: tt.pointerId
+          pointerId: NN.pointerId
         })
       }), {
         capture: !0,
-        signal: Bt
-      }), window.addEventListener("pointermove", (tt => {
-        Yt({
+        signal: iN
+      }), window.addEventListener("pointermove", (NN => {
+        JN({
           type: "move",
-          pointerId: tt.pointerId,
-          x: tt.clientX,
-          y: tt.clientY
+          pointerId: NN.pointerId,
+          x: NN.clientX,
+          y: NN.clientY
         })
       }), {
-        signal: Bt
-      }), window.addEventListener("pointerup", (tt => {
-        Yt({
+        signal: iN
+      }), window.addEventListener("pointerup", (NN => {
+        JN({
           type: "up",
-          pointerId: tt.pointerId,
-          x: tt.clientX,
-          y: tt.clientY
+          pointerId: NN.pointerId,
+          x: NN.clientX,
+          y: NN.clientY
         })
       }), {
-        signal: Bt
-      }), window.addEventListener("pointercancel", (tt => {
-        Yt({
+        signal: iN
+      }), window.addEventListener("pointercancel", (NN => {
+        JN({
           type: "cancel",
-          pointerId: tt.pointerId
+          pointerId: NN.pointerId
         })
       }), {
-        signal: Bt
-      }), window.addEventListener("contextmenu", (tt => {
-        tt.preventDefault()
+        signal: iN
+      }), window.addEventListener("contextmenu", (NN => {
+        NN.preventDefault()
       }), {
         capture: !0,
-        signal: Bt
+        signal: iN
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && Yt({
+        document.hidden && JN({
           type: "cancel"
         })
       }), {
-        signal: Bt
+        signal: iN
       }), window.addEventListener("blur", (() => {
-        Yt({
+        JN({
           type: "cancel"
         })
       }), {
-        signal: Bt
-      }), Yt({
+        signal: iN
+      }), JN({
         type: "press",
-        pointerId: tt.pointerId,
-        x: tt.clientX,
-        y: tt.clientY
+        pointerId: NN.pointerId,
+        x: NN.clientX,
+        y: NN.clientY
       }), {
-        dispatch: Yt,
-        dragging: () => "dragging" === Gt.phase
+        dispatch: JN,
+        dragging: () => "dragging" === HN.phase
       }
     }
 
-    function qp(tt, pt, ht) {
-      const [Rt, At] = (0, Lt.useState)(null), [bt, Ut] = (0, Lt.useState)(null), [Gt, et] = (0, Lt.useState)((() => window.matchMedia("(pointer: fine)").matches)), kt = (0, Lt.useRef)(void 0), mt = () => {
-        clearTimeout(kt.current), At(null), Ut(null)
-      }, Tt = function(tt, pt) {
-        const ht = (0, Lt.useRef)(pt);
-        ht.current = pt;
-        const Rt = (0, Lt.useRef)(null),
-          At = (0, Lt.useCallback)((() => {
-            var tt;
-            null === (tt = Rt.current) || void 0 === tt || tt.dispatch({
+    function hn(NN, nN, eN) {
+      const [ON, VN] = (0, tN.useState)(null), [uN, KN] = (0, tN.useState)(null), [HN, FN] = (0, tN.useState)((() => window.matchMedia("(pointer: fine)").matches)), fN = (0, tN.useRef)(void 0), rN = () => {
+        clearTimeout(fN.current), VN(null), KN(null)
+      }, dN = function(NN, nN) {
+        const eN = (0, tN.useRef)(nN);
+        eN.current = nN;
+        const ON = (0, tN.useRef)(null),
+          VN = (0, tN.useCallback)((() => {
+            var NN;
+            null === (NN = ON.current) || void 0 === NN || NN.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, Lt.useEffect)((() => At), [At]);
-        const bt = (0, Lt.useRef)({
+        (0, tN.useEffect)((() => VN), [VN]);
+        const uN = (0, tN.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, Lt.useEffect)((() => {
-          const pt = tt.current;
-          if (null === pt) return;
-          const ht = new AbortController,
+        (0, tN.useEffect)((() => {
+          const nN = NN.current;
+          if (null === nN) return;
+          const eN = new AbortController,
             {
-              signal: Lt
-            } = ht;
-          return pt.addEventListener("scroll", (() => {
-            bt.current.lastScrollAt = performance.now()
+              signal: tN
+            } = eN;
+          return nN.addEventListener("scroll", (() => {
+            uN.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: Lt
-          }), pt.addEventListener("pointercancel", (() => {
-            bt.current.swiped = !0
+            signal: tN
+          }), nN.addEventListener("pointercancel", (() => {
+            uN.current.swiped = !0
           }), {
-            signal: Lt
+            signal: tN
           }), window.addEventListener("pointerup", (() => {
-            bt.current.swiped = !1
+            uN.current.swiped = !1
           }), {
-            signal: Lt
+            signal: tN
           }), () => {
-            ht.abort()
+            eN.abort()
           }
-        }), [tt]);
-        const Ut = (0, Lt.useCallback)((tt => {
-            var pt;
-            null !== (pt = Rt.current) && void 0 !== pt && pt.dragging() && tt.cancelable && tt.preventDefault()
+        }), [NN]);
+        const KN = (0, tN.useCallback)((NN => {
+            var nN;
+            null !== (nN = ON.current) && void 0 !== nN && nN.dragging() && NN.cancelable && NN.preventDefault()
           }), []),
-          Gt = (0, Lt.useCallback)((tt => {
-            null === tt || void 0 === tt || tt.addEventListener("touchmove", Ut, {
+          HN = (0, tN.useCallback)((NN => {
+            null === NN || void 0 === NN || NN.addEventListener("touchmove", KN, {
               passive: !1
             })
-          }), [Ut]);
+          }), [KN]);
         return {
-          press: (pt, Lt, At) => {
-            if (!pt.isPrimary || null !== Rt.current) return;
-            if (bt.current.swiped && performance.now() - bt.current.lastScrollAt < rp) return;
-            const Gt = ip(pt, Lt, At, tt.current, Ut, (() => ht.current), (() => {
-              Rt.current === Gt && (Rt.current = null)
+          press: (nN, tN, VN) => {
+            if (!nN.isPrimary || null !== ON.current) return;
+            if (uN.current.swiped && performance.now() - uN.current.lastScrollAt < Ln) return;
+            const HN = Tn(nN, tN, VN, NN.current, KN, (() => eN.current), (() => {
+              ON.current === HN && (ON.current = null)
             }));
-            Rt.current = Gt
+            ON.current = HN
           },
-          cancel: At,
-          scrollBlocker: Gt
+          cancel: VN,
+          scrollBlocker: HN
         }
-      }(ht, {
-        pickUp: At,
-        over: (pt, ht) => {
-          Ut(null !== ht && null !== St(tt, pt, ht) ? ht : null)
+      }(eN, {
+        pickUp: VN,
+        over: (nN, eN) => {
+          KN(null !== eN && null !== zN(NN, nN, eN) ? eN : null)
         },
-        drop: (ht, Lt) => {
-          const Rt = null === Lt ? null : St(tt, ht, Lt);
-          mt(), null !== Rt && (null === pt || void 0 === pt || pt(Rt))
+        drop: (eN, tN) => {
+          const ON = null === tN ? null : zN(NN, eN, tN);
+          rN(), null !== ON && (null === nN || void 0 === nN || nN(ON))
         },
-        cancel: mt
-      }), Ot = tt.join("\n"), {
-        cancel: rt
-      } = Tt;
-      (0, Lt.useEffect)((() => {
-        rt(), clearTimeout(kt.current), At(null), Ut(null)
-      }), [Ot, rt]);
-      const ft = pt => null === Rt ? null : St(tt, Rt, pt),
-        Kt = tt => ({
-          [Ap]: mp(tt),
-          onDragOver: pt => {
-            pt.stopPropagation(), null !== ft(tt) ? (pt.preventDefault(), pt.dataTransfer.dropEffect = "move", Ut(tt)) : Ut(null)
+        cancel: rN
+      }), LN = NN.join("\n"), {
+        cancel: BN
+      } = dN;
+      (0, tN.useEffect)((() => {
+        BN(), clearTimeout(fN.current), VN(null), KN(null)
+      }), [LN, BN]);
+      const jN = nN => null === ON ? null : zN(NN, ON, nN),
+        TN = NN => ({
+          [On]: fn(NN),
+          onDragOver: nN => {
+            nN.stopPropagation(), null !== jN(NN) ? (nN.preventDefault(), nN.dataTransfer.dropEffect = "move", KN(NN)) : KN(null)
           },
-          onDragLeave: pt => {
-            (function(tt) {
+          onDragLeave: nN => {
+            (function(NN) {
               const {
-                relatedTarget: pt,
-                currentTarget: ht,
-                clientX: Lt,
-                clientY: Rt
-              } = tt;
-              if (pt instanceof Node) return !ht.contains(pt);
-              const At = ht.getBoundingClientRect();
-              return Lt < At.left || Lt >= At.right || Rt < At.top || Rt >= At.bottom
-            })(pt) && Ut((pt => pt === tt ? null : pt))
+                relatedTarget: nN,
+                currentTarget: eN,
+                clientX: tN,
+                clientY: ON
+              } = NN;
+              if (nN instanceof Node) return !eN.contains(nN);
+              const VN = eN.getBoundingClientRect();
+              return tN < VN.left || tN >= VN.right || ON < VN.top || ON >= VN.bottom
+            })(nN) && KN((nN => nN === NN ? null : nN))
           },
-          onDrop: ht => {
-            ht.preventDefault(), ht.stopPropagation();
-            const Lt = ft(tt);
-            mt(), null !== Lt && (null === pt || void 0 === pt || pt(Lt))
+          onDrop: eN => {
+            eN.preventDefault(), eN.stopPropagation();
+            const tN = jN(NN);
+            rN(), null !== tN && (null === nN || void 0 === nN || nN(tN))
           }
         }),
-        it = tt => ({
-          ref: Tt.scrollBlocker,
-          draggable: Gt,
-          onPointerDown: pt => {
-            et("mouse" === pt.pointerType), "mouse" !== pt.pointerType && Tt.press(pt.nativeEvent, pt.currentTarget, tt)
+        hN = NN => ({
+          ref: dN.scrollBlocker,
+          draggable: HN,
+          onPointerDown: nN => {
+            FN("mouse" === nN.pointerType), "mouse" !== nN.pointerType && dN.press(nN.nativeEvent, nN.currentTarget, NN)
           },
-          onDragStart: pt => {
-            ! function(tt) {
-              tt.dataTransfer.effectAllowed = "move", tt.dataTransfer.setData("text/plain", "")
-            }(pt), clearTimeout(kt.current), kt.current = setTimeout((() => {
-              At(tt)
+          onDragStart: nN => {
+            ! function(NN) {
+              NN.dataTransfer.effectAllowed = "move", NN.dataTransfer.setData("text/plain", "")
+            }(nN), clearTimeout(fN.current), fN.current = setTimeout((() => {
+              VN(NN)
             }))
           },
-          onDragEnd: mt
+          onDragEnd: rN
         });
       return {
-        shelfBadge: tt => null !== pt && null !== tt.face.unlockedAt ? it({
+        shelfBadge: NN => null !== nN && null !== NN.face.unlockedAt ? hN({
           from: "shelf",
-          badge: tt
+          badge: NN
         }) : void 0,
-        slot: (tt, ht) => ({
-          props: null === pt ? {} : {
-            ...ht ? it({
+        slot: (NN, eN) => ({
+          props: null === nN ? {} : {
+            ...eN ? hN({
               from: "showcase",
-              index: tt
+              index: NN
             }) : {},
-            ...Kt(tt)
+            ...TN(NN)
           },
-          dragged: "showcase" === (null === Rt || void 0 === Rt ? void 0 : Rt.from) && Rt.index === tt,
-          target: null !== ft(tt),
-          over: bt === tt
+          dragged: "showcase" === (null === ON || void 0 === ON ? void 0 : ON.from) && ON.index === NN,
+          target: null !== jN(NN),
+          over: uN === NN
         }),
-        row: () => null === pt ? {} : {
-          [Ap]: mp("row"),
-          onDragOver: tt => {
-            tt.stopPropagation(), Ut(null)
+        row: () => null === nN ? {} : {
+          [On]: fn("row"),
+          onDragOver: NN => {
+            NN.stopPropagation(), KN(null)
           },
-          onDrop: tt => {
-            tt.stopPropagation()
+          onDrop: NN => {
+            NN.stopPropagation()
           }
         },
-        off: () => null === pt ? {} : Kt("off")
+        off: () => null === nN ? {} : TN("off")
       }
     }
-    const op = "(max-width: 600px)",
-      Ip = .6,
-      Qp = 120;
+    const Rn = "(max-width: 600px)",
+      Xn = .6,
+      Yn = 120;
 
-    function Yp(tt, pt) {
-      return pt.offsetHeight + (parseFloat(getComputedStyle(tt).rowGap) || 0)
+    function gn(NN, nN) {
+      return nN.offsetHeight + (parseFloat(getComputedStyle(NN).rowGap) || 0)
     }
 
-    function Bp(tt) {
+    function Jn(NN) {
       let {
-        snapshot: pt,
-        context: ht,
-        openOnKey: Rt = null
-      } = tt;
+        snapshot: nN,
+        context: eN,
+        openOnKey: ON = null
+      } = NN;
       const {
-        t: ft,
-        selectedLanguage: Kt
-      } = (0, Ut.A)(), [it, qt] = (0, Lt.useState)(null), ot = (0, Lt.useRef)(new Map), It = (0, Lt.useRef)(null), Qt = (0, Lt.useRef)(null), Yt = (0, Lt.useRef)(null), Bt = (0, Lt.useRef)(null), Dt = (0, Lt.useRef)(null), Mt = (0, Wt.r)(pt.shown.sets), Ct = (0, Lt.useMemo)((() => (0, kt.k)(pt, Mt)), [pt, Mt]), jt = Ct.map((tt => tt.scope)).join(), lt = void 0 === pt.otherPlayer || null !== ht.saveShowcase, Xt = function(tt, pt) {
-        const [ht, Rt] = (0, Lt.useState)(null), At = pt && !1 !== ht, {
-          cabinet: bt,
-          column: Ut,
-          showcase: Gt,
-          shelves: et
-        } = tt;
-        (0, Lt.useLayoutEffect)((() => {
-          const tt = bt.current,
-            pt = Ut.current,
-            ht = Gt.current;
-          if (null === tt || null === pt || null === ht) return;
-          const Lt = () => {
-            const Lt = window.matchMedia(op).matches ? tt.clientHeight * Ip : 0;
-            Rt(pt.clientHeight - Lt - Yp(pt, ht) >= Qp)
+        t: jN,
+        selectedLanguage: TN
+      } = (0, KN.D)(), [hN, RN] = (0, tN.useState)(null), XN = (0, tN.useRef)(new Map), YN = (0, tN.useRef)(null), gN = (0, tN.useRef)(null), JN = (0, tN.useRef)(null), iN = (0, tN.useRef)(null), wN = (0, tN.useRef)(null), ZN = (0, CN.s)(nN.shown.sets), bN = (0, tN.useMemo)((() => (0, fN.j)(nN, ZN)), [nN, ZN]), GN = bN.map((NN => NN.scope)).join(), sN = void 0 === nN.otherPlayer || null !== eN.saveShowcase, cN = function(NN, nN) {
+        const [eN, ON] = (0, tN.useState)(null), VN = nN && !1 !== eN, {
+          cabinet: uN,
+          column: KN,
+          showcase: HN,
+          shelves: FN
+        } = NN;
+        (0, tN.useLayoutEffect)((() => {
+          const NN = uN.current,
+            nN = KN.current,
+            eN = HN.current;
+          if (null === NN || null === nN || null === eN) return;
+          const tN = () => {
+            const tN = window.matchMedia(Rn).matches ? NN.clientHeight * Xn : 0;
+            ON(nN.clientHeight - tN - gn(nN, eN) >= Yn)
           };
-          Lt();
-          const At = new ResizeObserver(Lt);
-          return At.observe(pt), At.observe(ht), () => {
-            At.disconnect()
+          tN();
+          const VN = new ResizeObserver(tN);
+          return VN.observe(nN), VN.observe(eN), () => {
+            VN.disconnect()
           }
-        }), [bt, Ut, Gt, At]);
-        const kt = (0, Lt.useRef)(null);
-        return (0, Lt.useLayoutEffect)((() => {
-          if (null === ht) return;
-          const tt = kt.current;
-          if (kt.current = At, !1 !== tt || !At) return;
-          const pt = Ut.current,
-            Lt = Gt.current,
-            Rt = et.current,
-            bt = null === Rt || void 0 === Rt ? void 0 : Rt.querySelector(".AchievementCabinetBadge.Picked");
-          if (pt && Lt && Rt && bt) {
-            const tt = bt.getBoundingClientRect(),
-              ht = Rt.getBoundingClientRect().top - tt.top;
-            ht > 0 && ht < Yp(pt, Lt) + tt.height && (Rt.scrollTop -= ht)
+        }), [uN, KN, HN, VN]);
+        const fN = (0, tN.useRef)(null);
+        return (0, tN.useLayoutEffect)((() => {
+          if (null === eN) return;
+          const NN = fN.current;
+          if (fN.current = VN, !1 !== NN || !VN) return;
+          const nN = KN.current,
+            tN = HN.current,
+            ON = FN.current,
+            uN = null === ON || void 0 === ON ? void 0 : ON.querySelector(".AchievementCabinetBadge.Picked");
+          if (nN && tN && ON && uN) {
+            const NN = uN.getBoundingClientRect(),
+              eN = ON.getBoundingClientRect().top - NN.top;
+            eN > 0 && eN < gn(nN, tN) + NN.height && (ON.scrollTop -= eN)
           }
-        }), [Ut, Gt, et, At, ht]), At
+        }), [KN, HN, FN, VN, eN]), VN
       }({
-        cabinet: Dt,
-        column: Yt,
-        showcase: Bt,
-        shelves: Qt
-      }, lt && pt.showcase.length > 0), st = (0, Lt.useMemo)((() => (0, Wt.g)(pt, Mt)), [pt, Mt]), {
-        after: dt
-      } = (0, et.e)(Qt, "y", `${jt}|${Xt}|${st.length>0}`), {
-        saveShowcase: Pt
-      } = ht, gt = (0, ut.d)(), nt = qp(pt.showcase, Pt && !gt ? tt => {
-        Pt(tt).catch((tt => {
-          console.warn("Couldn't save the achievement showcase", tt)
+        cabinet: wN,
+        column: JN,
+        showcase: iN,
+        shelves: gN
+      }, sN && nN.showcase.length > 0), oN = (0, tN.useMemo)((() => (0, CN.g)(nN, ZN)), [nN, ZN]), {
+        after: yN
+      } = (0, FN.g)(gN, "y", `${GN}|${cN}|${oN.length>0}`), {
+        saveShowcase: DN
+      } = eN, pN = (0, MN.g)(), IN = hn(nN.showcase, DN && !pN ? NN => {
+        DN(NN).catch((NN => {
+          console.warn("Couldn't save the achievement showcase", NN)
         }))
-      } : null, Qt), vt = (0, Lt.useMemo)((() => Ct.map((tt => ({
-        set: tt,
-        badges: (0, kt.v)(pt, tt, Mt),
-        mastered: (0, xt.w)(pt, tt, Mt).mastered,
-        retiresAtMs: (0, Wt.o)(tt)
-      })))), [pt, Ct, Mt]), Zt = (0, Lt.useMemo)((() => [...vt, ...st].flatMap((tt => tt.badges))), [vt, st]), [yt] = (0, Lt.useState)((() => null !== Rt && (0, kt.h)(Zt, Rt) ? Rt : null)), [Ht, ct] = (0, Lt.useState)((() => {
-        const tt = null === yt ? null : (0, kt.h)(Zt, yt);
-        return null === yt || null === tt || tt.face.key === yt ? null : {
-          badgeKey: tt.key,
-          tierKey: yt
+      } : null, gN), SN = (0, tN.useMemo)((() => bN.map((NN => ({
+        set: NN,
+        badges: (0, fN.s)(nN, NN, ZN),
+        mastered: (0, xN.t)(nN, NN, ZN).mastered,
+        retiresAtMs: (0, CN.r)(NN)
+      })))), [nN, bN, ZN]), kN = (0, tN.useMemo)((() => [...SN, ...oN].flatMap((NN => NN.badges))), [SN, oN]), [UN] = (0, tN.useState)((() => null !== ON && (0, fN.f)(kN, ON) ? ON : null)), [aN, EN] = (0, tN.useState)((() => {
+        const NN = null === UN ? null : (0, fN.f)(kN, UN);
+        return null === UN || null === NN || NN.face.key === UN ? null : {
+          badgeKey: NN.key,
+          tierKey: UN
         }
-      })), [zt, Et] = (0, Lt.useState)(null !== yt), [St, Jt] = (0, Lt.useState)((() => ({
-        withRecord: pt.hasRecord,
-        key: null !== yt && void 0 !== yt ? yt : (0, kt.p)(pt, vt[0].badges)
+      })), [mN, WN] = (0, tN.useState)(null !== UN), [zN, qN] = (0, tN.useState)((() => ({
+        withRecord: nN.hasRecord,
+        key: null !== UN && void 0 !== UN ? UN : (0, fN.o)(nN, SN[0].badges)
       })));
-      !St.withRecord && pt.hasRecord && Jt({
+      !zN.withRecord && nN.hasRecord && qN({
         withRecord: !0,
-        key: null !== yt && void 0 !== yt ? yt : (0, kt.p)(pt, vt[0].badges)
-      }), (0, Lt.useEffect)((() => {
-        if (null === yt) return;
-        const tt = requestAnimationFrame((() => {
-          var tt;
-          const pt = null === (tt = Qt.current) || void 0 === tt ? void 0 : tt.querySelector(".AchievementCabinetBadge.Picked");
-          null === pt || void 0 === pt || pt.scrollIntoView({
-            block: window.matchMedia(op).matches ? "start" : "nearest"
+        key: null !== UN && void 0 !== UN ? UN : (0, fN.o)(nN, SN[0].badges)
+      }), (0, tN.useEffect)((() => {
+        if (null === UN) return;
+        const NN = requestAnimationFrame((() => {
+          var NN;
+          const nN = null === (NN = gN.current) || void 0 === NN ? void 0 : NN.querySelector(".AchievementCabinetBadge.Picked");
+          null === nN || void 0 === nN || nN.scrollIntoView({
+            block: window.matchMedia(Rn).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(tt)
+          cancelAnimationFrame(NN)
         }
       }), []);
-      const tp = null !== it && void 0 !== it ? it : St.key,
-        pp = null === tp ? null : (0, kt.h)(Zt, tp),
-        hp = (tt, pt) => {
-          qt(tt), ct(null), Et(!0), null !== pt && window.matchMedia(op).matches && requestAnimationFrame((() => {
-            pt.scrollIntoView({
+      const AN = null !== hN && void 0 !== hN ? hN : zN.key,
+        Nn = null === AN ? null : (0, fN.f)(kN, AN),
+        nn = (NN, nN) => {
+          RN(NN), EN(null), WN(!0), null !== nN && window.matchMedia(Rn).matches && requestAnimationFrame((() => {
+            nN.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
         },
-        Lp = lt && (0, Ot.jsxs)("div", {
-          ...nt.row(),
-          ref: Bt,
+        en = sN && (0, LN.jsxs)("div", {
+          ...IN.row(),
+          ref: iN,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: bt.e
-          }, ((tt, ht) => {
-            const Lt = ht < pt.showcase.length ? (0, xt.g)(pt, pt.showcase[ht]) : null,
-              Rt = nt.slot(ht, null !== Lt),
-              bt = {
-                ...Rt.props,
-                className: At()("AchievementCabinetShowcaseSlot", {
-                  Dragged: Rt.dragged,
-                  DropTarget: Rt.target,
-                  DropOver: Rt.over
+            length: uN.h
+          }, ((NN, eN) => {
+            const tN = eN < nN.showcase.length ? (0, xN.f)(nN, nN.showcase[eN]) : null,
+              ON = IN.slot(eN, null !== tN),
+              uN = {
+                ...ON.props,
+                className: VN()("AchievementCabinetShowcaseSlot", {
+                  Dragged: ON.dragged,
+                  DropTarget: ON.target,
+                  DropOver: ON.over
                 })
               };
-            return Lt ? (0, Ot.jsx)("button", {
-              ...bt,
+            return tN ? (0, LN.jsx)("button", {
+              ...uN,
               type: "button",
-              onClick: tt => {
-                hp(Lt.key, Xt ? null : tt.currentTarget)
+              onClick: NN => {
+                nn(tN.key, cN ? null : NN.currentTarget)
               },
-              children: (0, Ot.jsx)(mt.e, {
-                scope: Lt.scope,
-                id: Lt.id,
+              children: (0, LN.jsx)(rN.d, {
+                scope: tN.scope,
+                id: tN.id,
                 locked: !1
               })
-            }, ht) : (0, Ot.jsx)("span", {
-              ...bt
-            }, ht)
-          })), (0, Ot.jsx)("span", {
+            }, eN) : (0, LN.jsx)("span", {
+              ...uN
+            }, eN)
+          })), (0, LN.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: ft("achievements:showcaseLabel")
+            children: jN("achievements:showcaseLabel")
           })]
         });
-      return (0, Ot.jsxs)("div", {
-        ref: Dt,
-        className: At()("AchievementCabinetView", {
-          SheetOpen: zt && null !== pp
+      return (0, LN.jsxs)("div", {
+        ref: wN,
+        className: VN()("AchievementCabinetView", {
+          SheetOpen: mN && null !== Nn
         }),
-        children: [(0, Ot.jsx)(Vt, {
-          snapshot: pt,
-          sets: Ct,
-          onPick: tt => {
-            var pt, ht, Lt;
-            const Rt = vt.find((pt => pt.set.scope === tt)).badges,
-              At = null !== (pt = (0, kt.o)(Rt)) && void 0 !== pt ? pt : null === (ht = Rt[0]) || void 0 === ht ? void 0 : ht.key;
-            At && (qt(At), ct(null)), Et(!1), null === (Lt = ot.current.get(tt)) || void 0 === Lt || Lt.scrollIntoView({
+        children: [(0, LN.jsx)(PN, {
+          snapshot: nN,
+          sets: bN,
+          onPick: NN => {
+            var nN, eN, tN;
+            const ON = SN.find((nN => nN.set.scope === NN)).badges,
+              VN = null !== (nN = (0, fN.n)(ON)) && void 0 !== nN ? nN : null === (eN = ON[0]) || void 0 === eN ? void 0 : eN.key;
+            VN && (RN(VN), EN(null)), WN(!1), null === (tN = XN.current.get(NN)) || void 0 === tN || tN.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           },
           onCreatorGames: () => {
-            var tt;
-            Et(!1), null === (tt = It.current) || void 0 === tt || tt.scrollIntoView({
+            var NN;
+            WN(!1), null === (NN = YN.current) || void 0 === NN || NN.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }
-        }), (0, Ot.jsxs)("div", {
+        }), (0, LN.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, Ot.jsxs)("div", {
-            ...nt.off(),
-            ref: Yt,
+          children: [(0, LN.jsxs)("div", {
+            ...IN.off(),
+            ref: JN,
             className: "AchievementCabinetShelvesColumn",
-            children: [Xt && Lp, (0, Ot.jsxs)("div", {
-              ref: Qt,
-              className: At()("AchievementCabinetShelves", {
-                MoreBelow: dt
+            children: [cN && en, (0, LN.jsxs)("div", {
+              ref: gN,
+              className: VN()("AchievementCabinetShelves", {
+                MoreBelow: yN
               }),
-              children: [!Xt && Lp, vt.map((tt => {
+              children: [!cN && en, SN.map((NN => {
                 let {
-                  set: Lt,
-                  badges: Rt,
-                  mastered: At,
-                  retiresAtMs: bt
-                } = tt;
-                const Ut = (0, xt.p)(pt, Lt.scope),
-                  et = null === bt || At ? null : (0, Wt.c)(bt, Mt);
-                return (0, Ot.jsxs)("section", {
-                  ref: tt => {
-                    tt ? ot.current.set(Lt.scope, tt) : ot.current.delete(Lt.scope)
+                  set: tN,
+                  badges: ON,
+                  mastered: VN,
+                  retiresAtMs: uN
+                } = NN;
+                const KN = (0, xN.r)(nN, tN.scope),
+                  FN = null === uN || VN ? null : (0, CN.b)(uN, ZN);
+                return (0, LN.jsxs)("section", {
+                  ref: NN => {
+                    NN ? XN.current.set(tN.scope, NN) : XN.current.delete(tN.scope)
                   },
                   className: "AchievementCabinetShelf",
-                  children: [(0, Ot.jsxs)("div", {
+                  children: [(0, LN.jsxs)("div", {
                     className: "AchievementCabinetShelfLabel",
-                    children: [At && (0, Ot.jsx)(Gt.e, {
+                    children: [VN && (0, LN.jsx)(HN.d, {
                       name: "crown"
-                    }), (0, Ot.jsx)("span", {
-                      children: (0, Tt.t)(ft, Lt.scope)
-                    }), Ut > 0 && (0, Ot.jsx)("span", {
+                    }), (0, LN.jsx)("span", {
+                      children: (0, dN.w)(jN, tN.scope)
+                    }), KN > 0 && (0, LN.jsx)("span", {
                       className: "AchievementCabinetShelfSecrets",
-                      children: 1 === Ut ? ft("achievements:secretsEarnedOne") : ft("achievements:secretsEarnedMany", {
-                        count: Ut.toLocaleString(Kt.code)
+                      children: 1 === KN ? jN("achievements:secretsEarnedOne") : jN("achievements:secretsEarnedMany", {
+                        count: KN.toLocaleString(TN.code)
                       })
-                    }), et && (0, Ot.jsx)("span", {
+                    }), FN && (0, LN.jsx)("span", {
                       className: "AchievementCabinetShelfEndsIn",
-                      children: (0, Tt.m)(ft, Kt.code, et)
+                      children: (0, dN.m)(jN, TN.code, FN)
                     })]
-                  }), (0, Ot.jsx)("div", {
+                  }), (0, LN.jsx)("div", {
                     className: "AchievementCabinetShelfItems",
-                    children: Rt.map((tt => {
-                      const pt = (0, Wt.f)(tt, Mt);
-                      return (0, Ot.jsx)(rt, {
-                        badge: tt,
-                        rarities: ht.rarities,
-                        picked: tt === pp,
-                        onPick: pt => {
-                          hp(tt.key, pt)
+                    children: ON.map((NN => {
+                      const nN = (0, CN.d)(NN, ZN);
+                      return (0, LN.jsx)(BN, {
+                        badge: NN,
+                        rarities: eN.rarities,
+                        picked: NN === Nn,
+                        onPick: nN => {
+                          nn(NN.key, nN)
                         },
-                        dragProps: nt.shelfBadge(tt),
-                        endsIn: null === pt || pt === bt ? null : (0, Wt.c)(pt, Mt)
-                      }, tt.key)
+                        dragProps: IN.shelfBadge(NN),
+                        endsIn: null === nN || nN === uN ? null : (0, CN.b)(nN, ZN)
+                      }, NN.key)
                     }))
                   })]
-                }, Lt.scope)
-              })), st.length > 0 && (0, Ot.jsx)(Nt, {
-                groups: st,
-                rarities: ht.rarities,
-                picked: pp,
-                onPick: hp,
-                dragProps: nt.shelfBadge
-              }), (0, Ot.jsx)("div", {
-                ref: It,
-                children: (0, Ot.jsx)(wt.e, {
-                  snapshot: pt
+                }, tN.scope)
+              })), oN.length > 0 && (0, LN.jsx)(QN, {
+                groups: oN,
+                rarities: eN.rarities,
+                picked: Nn,
+                onPick: nn,
+                dragProps: IN.shelfBadge
+              }), (0, LN.jsx)("div", {
+                ref: YN,
+                children: (0, LN.jsx)(lN.b, {
+                  snapshot: nN
                 })
-              }), (0, Ot.jsx)("div", {
+              }), (0, LN.jsx)("div", {
                 className: "AchievementCabinetSheetSpace"
               })]
             })]
-          }), pp && (0, Ot.jsx)(Ft, {
-            badge: pp,
-            snapshot: pt,
-            context: ht,
-            shownKey: (null === Ht || void 0 === Ht ? void 0 : Ht.badgeKey) === pp.key ? Ht.tierKey : null,
-            onShowTier: tt => {
-              ct({
-                badgeKey: pp.key,
-                tierKey: tt
+          }), Nn && (0, LN.jsx)(vN, {
+            badge: Nn,
+            snapshot: nN,
+            context: eN,
+            shownKey: (null === aN || void 0 === aN ? void 0 : aN.badgeKey) === Nn.key ? aN.tierKey : null,
+            onShowTier: NN => {
+              EN({
+                badgeKey: Nn.key,
+                tierKey: NN
               })
             },
             onClose: () => {
-              Et(!1)
+              WN(!1)
             },
-            nowMs: Mt
-          }, pp.key)]
+            nowMs: ZN
+          }, Nn.key)]
         })]
       })
     }
   },
-  45765: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => mt,
-      g: () => kt,
-      i: () => et
+  45691: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => rN,
+      h: () => fN,
+      l: () => FN
     });
-    var Lt = ht(64),
-      Rt = ht(1418),
-      At = ht(1762),
-      bt = ht(45752),
-      Ut = ht(40239),
-      Gt = ht(1504);
+    var tN = eN(77),
+      ON = eN(1441),
+      VN = eN(1797),
+      uN = eN(45683),
+      KN = eN(40242),
+      HN = eN(1521);
 
-    function et(tt) {
-      const [pt, ht] = (0, Lt.useState)(null), [Rt, At] = (0, Lt.useState)(null);
+    function FN(NN) {
+      const [nN, eN] = (0, tN.useState)(null), [ON, VN] = (0, tN.useState)(null);
       return {
-        claiming: pt === tt,
-        failed: Rt === tt,
-        send: pt => {
-          ht(tt), At(null), pt().catch((pt => {
-            console.warn("Couldn't claim achievements", pt), At(tt)
+        claiming: nN === NN,
+        failed: ON === NN,
+        send: nN => {
+          eN(NN), VN(null), nN().catch((nN => {
+            console.warn("Couldn't claim achievements", nN), VN(NN)
           })).finally((() => {
-            ht((pt => pt === tt ? null : pt))
+            eN((nN => nN === NN ? null : nN))
           }))
         }
       }
     }
 
-    function kt(tt) {
+    function fN(NN) {
       let {
-        badge: pt,
-        claims: ht,
-        className: Lt,
-        failedClassName: kt
-      } = tt;
+        badge: nN,
+        claims: eN,
+        className: tN,
+        failedClassName: fN
+      } = NN;
       const {
-        t: mt,
-        selectedLanguage: Tt
-      } = (0, Rt.A)(), Ot = et(pt.key), rt = (0, bt.j)(pt);
-      return rt ? rt.here ? (0, Gt.jsxs)(Gt.Fragment, {
-        children: [(0, Gt.jsx)(At.m, {
-          className: Lt,
-          disabled: Ot.claiming,
+        t: rN,
+        selectedLanguage: dN
+      } = (0, ON.D)(), LN = FN(nN.key), BN = (0, uN.g)(nN);
+      return BN ? BN.here ? (0, HN.jsxs)(HN.Fragment, {
+        children: [(0, HN.jsx)(VN.m, {
+          className: tN,
+          disabled: LN.claiming,
           onClick: () => {
-            Ot.send((() => ht.claim(rt.keys)))
+            LN.send((() => eN.claim(BN.keys)))
           },
-          children: [mt("achievements:claim"), ...(0, Ut.G)(mt, Tt.code, rt.xp, rt.rewards)].join(" \xb7 ")
-        }), Ot.failed && (0, Gt.jsx)("span", {
-          className: kt,
-          children: mt("achievements:claimFailed")
+          children: [rN("achievements:claim"), ...(0, KN.L)(rN, dN.code, BN.xp, BN.rewards)].join(" \xb7 ")
+        }), LN.failed && (0, HN.jsx)("span", {
+          className: fN,
+          children: rN("achievements:claimFailed")
         })]
-      }) : (0, Gt.jsx)(At.m, {
-        className: Lt,
+      }) : (0, HN.jsx)(VN.m, {
+        className: tN,
         disabled: !0,
-        children: mt("achievements:claimIn", {
-          game: (0, Ut.t)(mt, pt.face.scope)
+        children: rN("achievements:claimIn", {
+          game: (0, KN.w)(rN, nN.face.scope)
         })
       }) : null
     }
 
-    function mt(tt) {
+    function rN(NN) {
       let {
-        snapshot: pt,
-        claims: ht,
-        className: Lt,
-        failedClassName: bt
-      } = tt;
+        snapshot: nN,
+        claims: eN,
+        className: tN,
+        failedClassName: uN
+      } = NN;
       const {
-        t: Ut,
-        selectedLanguage: kt
-      } = (0, Rt.A)(), mt = et("all"), Tt = pt.claimable.length;
-      return 0 === Tt ? null : (0, Gt.jsxs)(Gt.Fragment, {
-        children: [(0, Gt.jsx)(At.m, {
-          className: Lt,
-          disabled: mt.claiming,
+        t: KN,
+        selectedLanguage: fN
+      } = (0, ON.D)(), rN = FN("all"), dN = nN.claimable.length;
+      return 0 === dN ? null : (0, HN.jsxs)(HN.Fragment, {
+        children: [(0, HN.jsx)(VN.m, {
+          className: tN,
+          disabled: rN.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(Tt)
+            value: String(dN)
           },
           onClick: () => {
-            mt.send(ht.claimAll)
+            rN.send(eN.claimAll)
           },
-          children: Ut("achievements:claimAll", {
-            count: Tt.toLocaleString(kt.code)
+          children: KN("achievements:claimAll", {
+            count: dN.toLocaleString(fN.code)
           })
-        }), mt.failed && (0, Gt.jsx)("span", {
-          className: bt,
-          children: Ut("achievements:claimFailed")
+        }), rN.failed && (0, HN.jsx)("span", {
+          className: uN,
+          children: KN("achievements:claimFailed")
         })]
       })
     }
   },
-  45800: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ot,
-      f: () => mt
+  45734: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => LN,
+      e: () => rN
     });
-    ht(45809);
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(1418),
-      bt = ht(40222),
-      Ut = ht(45788),
-      Gt = ht(40239),
-      et = ht(45817),
-      kt = ht(1504);
+    eN(45739);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(1441),
+      uN = eN(40221),
+      KN = eN(45717),
+      HN = eN(40242),
+      FN = eN(45741),
+      fN = eN(1521);
 
-    function mt() {
+    function rN() {
       const {
-        t: tt
-      } = (0, At.A)();
-      return (0, kt.jsx)("span", {
+        t: NN
+      } = (0, VN.D)();
+      return (0, fN.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: tt("achievements:unverifiedHint"),
-        children: tt("achievements:unverified")
+        title: NN("achievements:unverifiedHint"),
+        children: NN("achievements:unverified")
       })
     }
 
-    function Tt(tt) {
+    function dN(NN) {
       let {
-        snapshot: pt
-      } = tt;
+        snapshot: nN
+      } = NN;
       const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, At.A)(), bt = Lt.code, Ut = (0, et.f)(pt);
-      return (0, kt.jsxs)("div", {
+        t: eN,
+        selectedLanguage: tN
+      } = (0, VN.D)(), uN = tN.code, KN = (0, FN.f)(nN);
+      return (0, fN.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, kt.jsx)("p", {
+        children: [(0, fN.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === Ut.length ? ht("achievements:creatorGamesEmpty") : ht("achievements:creatorGamesNotice")
-        }), Ut.map((tt => (0, kt.jsxs)("section", {
-          className: Rt()("AchievementCreatorGame", {
-            Current: tt.current
+          children: 0 === KN.length ? eN("achievements:creatorGamesEmpty") : eN("achievements:creatorGamesNotice")
+        }), KN.map((NN => (0, fN.jsxs)("section", {
+          className: ON()("AchievementCreatorGame", {
+            Current: NN.current
           }),
-          children: [(0, kt.jsxs)("div", {
+          children: [(0, fN.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, kt.jsx)("span", {
+            children: [(0, fN.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: tt.name
-            }), (0, kt.jsx)(mt, {}), (0, kt.jsx)("span", {
+              children: NN.name
+            }), (0, fN.jsx)(rN, {}), (0, fN.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === tt.total ? ht("achievements:creatorUnlockedCount", {
-                count: tt.unlocked.toLocaleString(bt)
-              }) : ht("achievements:unlockedCount", {
-                unlocked: tt.unlocked.toLocaleString(bt),
-                total: tt.total.toLocaleString(bt)
+              children: null === NN.total ? eN("achievements:creatorUnlockedCount", {
+                count: NN.unlocked.toLocaleString(uN)
+              }) : eN("achievements:unlockedCount", {
+                unlocked: NN.unlocked.toLocaleString(uN),
+                total: NN.total.toLocaleString(uN)
               })
             })]
-          }), tt.achievements.map((tt => (0, kt.jsx)(rt, {
-            view: tt
-          }, tt.key)))]
-        }, tt.scope)))]
+          }), NN.achievements.map((NN => (0, fN.jsx)(BN, {
+            view: NN
+          }, NN.key)))]
+        }, NN.scope)))]
       })
     }
 
-    function Ot(tt) {
+    function LN(NN) {
       let {
-        snapshot: pt
-      } = tt;
+        snapshot: nN
+      } = NN;
       const {
-        t: ht
-      } = (0, At.A)();
-      return 0 === (0, et.f)(pt).length ? null : (0, kt.jsxs)("section", {
+        t: eN
+      } = (0, VN.D)();
+      return 0 === (0, FN.f)(nN).length ? null : (0, fN.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, kt.jsx)("h3", {
+        children: [(0, fN.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: ht("achievements:creatorGames")
-        }), (0, kt.jsx)(Tt, {
-          snapshot: pt
+          children: eN("achievements:creatorGames")
+        }), (0, fN.jsx)(dN, {
+          snapshot: nN
         })]
       })
     }
 
-    function rt(tt) {
+    function BN(NN) {
       let {
-        view: pt
-      } = tt;
+        view: nN
+      } = NN;
       const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, At.A)(), et = null === pt.unlockedAt;
-      return (0, kt.jsxs)("div", {
-        className: Rt()("AchievementRow", {
-          Locked: et
+        t: eN,
+        selectedLanguage: tN
+      } = (0, VN.D)(), FN = null === nN.unlockedAt;
+      return (0, fN.jsxs)("div", {
+        className: ON()("AchievementRow", {
+          Locked: FN
         }),
-        children: [(0, kt.jsx)(bt.e, {
+        children: [(0, fN.jsx)(uN.d, {
           className: "AchievementRowIcon",
-          scope: pt.scope,
-          id: pt.id,
-          locked: et
-        }), (0, kt.jsxs)("div", {
+          scope: nN.scope,
+          id: nN.id,
+          locked: FN
+        }), (0, fN.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, kt.jsx)("span", {
+          children: [(0, fN.jsx)("span", {
             className: "AchievementRowTitle",
-            children: pt.title
-          }), (0, kt.jsx)("span", {
+            children: nN.title
+          }), (0, fN.jsx)("span", {
             className: "AchievementRowDescription",
-            children: pt.description
-          }), (0, kt.jsxs)("div", {
+            children: nN.description
+          }), (0, fN.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [pt.progress && (0, kt.jsx)(Ut.b, {
-              value: pt.progress.value,
-              target: pt.progress.target
-            }), null !== pt.unlockedAt && (0, kt.jsx)("span", {
-              children: ht("achievements:unlockedOn", {
-                date: (0, Gt.d)(Lt.code, pt.unlockedAt)
+            children: [nN.progress && (0, fN.jsx)(KN.d, {
+              value: nN.progress.value,
+              target: nN.progress.target
+            }), null !== nN.unlockedAt && (0, fN.jsx)("span", {
+              children: eN("achievements:unlockedOn", {
+                date: (0, HN.d)(tN.code, nN.unlockedAt)
               })
             })]
           })]
@@ -1583,376 +1583,376 @@ export const modules = {
       })
     }
   },
-  45820: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt
+  45745: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => fN
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(40255),
-      bt = ht(1418),
-      Ut = ht(1679),
-      Gt = ht(40239),
-      et = ht(1504);
+    var tN = eN(1354),
+      ON = eN.n(tN),
+      VN = eN(40266),
+      uN = eN(1441),
+      KN = eN(1709),
+      HN = eN(40242),
+      FN = eN(1521);
 
-    function kt(tt) {
+    function fN(NN) {
       let {
-        level: pt,
-        totalXp: ht,
-        wide: Lt = !1
-      } = tt;
+        level: nN,
+        totalXp: eN,
+        wide: tN = !1
+      } = NN;
       const {
-        t: kt,
-        selectedLanguage: mt
-      } = (0, bt.A)();
-      if (!At.c) return null;
-      const Tt = mt.code,
-        Ot = (0, Gt.O)(kt, Tt, pt);
-      let rt;
-      return Lt ? rt = Ot : void 0 !== ht && (rt = kt("achievements:xp", {
-        xp: ht.toLocaleString(Tt)
-      })), (0, et.jsxs)("div", {
-        className: Rt()("AchievementLevelChip", {
-          Wide: Lt
+        t: fN,
+        selectedLanguage: rN
+      } = (0, uN.D)();
+      if (!VN.e) return null;
+      const dN = rN.code,
+        LN = (0, HN.W)(fN, dN, nN);
+      let BN;
+      return tN ? BN = LN : void 0 !== eN && (BN = fN("achievements:xp", {
+        xp: eN.toLocaleString(dN)
+      })), (0, FN.jsxs)("div", {
+        className: ON()("AchievementLevelChip", {
+          Wide: tN
         }),
-        title: Ot,
-        children: [(0, et.jsxs)("span", {
+        title: LN,
+        children: [(0, FN.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, At.d)(pt.level)
+            color: (0, VN.i)(nN.level)
           },
-          children: [(0, et.jsx)(Ut.e, {
+          children: [(0, FN.jsx)(KN.d, {
             name: "trophy"
-          }), kt("achievements:accountLevel", {
-            level: pt.level.toLocaleString(Tt)
+          }), fN("achievements:accountLevel", {
+            level: nN.level.toLocaleString(dN)
           })]
-        }), (Lt || void 0 !== rt) && (0, et.jsxs)("span", {
+        }), (tN || void 0 !== BN) && (0, FN.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [Lt && (0, et.jsx)("span", {
+          children: [tN && (0, FN.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, et.jsx)("span", {
+            children: (0, FN.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * pt.xpIntoLevel / pt.xpForNextLevel + "%"
+                width: 100 * nN.xpIntoLevel / nN.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== rt && (0, et.jsx)("span", {
+          }), void 0 !== BN && (0, FN.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: rt
+            children: BN
           })]
         })]
       })
     }
   },
-  45830: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt
+  45753: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => HN
     });
-    const Lt = 64;
-    var Rt = ht(1823),
-      At = ht(1348),
-      bt = ht(4827),
-      Ut = ht(40250);
-    async function Gt(tt) {
-      const pt = await At.userContextManager.getCurrentUserContext(),
-        ht = [];
+    const tN = 64;
+    var ON = eN(1862),
+      VN = eN(1375),
+      uN = eN(4906),
+      KN = eN(40255);
+    async function HN(NN) {
+      const nN = await VN.userContextManager.getCurrentUserContext(),
+        eN = [];
       try {
-        for (let At = 0; At < tt.length; At += Lt) {
-          const Ut = {
-              achKeys: tt.slice(At, At + Lt)
+        for (let VN = 0; VN < NN.length; VN += tN) {
+          const KN = {
+              achKeys: NN.slice(VN, VN + tN)
             },
-            Gt = await Rt.d.makeSocialApiRequest("/social/claim-achievements", pt, Ut, {
+            HN = await ON.d.makeSocialApiRequest("/social/claim-achievements", nN, KN, {
               retries: 0
             });
-          if (ht.push(...Gt.achClaimed), Gt.achPass) {
+          if (eN.push(...HN.achClaimed), HN.achPass) {
             const {
-              achPassSeasonId: tt,
-              achPassXp: ht,
-              achPassGainedXp: Lt
-            } = Gt.achPass;
-            bt.c.noteClaimedXp(pt, tt, ht, Lt)
+              achPassSeasonId: NN,
+              achPassXp: eN,
+              achPassGainedXp: tN
+            } = HN.achPass;
+            uN.c.noteClaimedXp(nN, NN, eN, tN)
           }
         }
       } finally {
-        (0, Ut.c)()
+        (0, KN.i)()
       }
-      return ht
+      return eN
     }
   },
-  45783: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => mt,
-      d: () => kt
+  45710: (NN, nN, eN) => {
+    eN.d(nN, {
+      c: () => rN,
+      g: () => fN
     });
-    var Lt = ht(64),
-      Rt = ht(1823),
-      At = ht(1348),
-      bt = ht(40250);
-    let Ut = 0;
-    const Gt = new Set;
+    var tN = eN(77),
+      ON = eN(1862),
+      VN = eN(1375),
+      uN = eN(40255);
+    let KN = 0;
+    const HN = new Set;
 
-    function et(tt) {
-      Ut = tt;
-      for (const pt of Gt) pt()
+    function FN(NN) {
+      KN = NN;
+      for (const nN of HN) nN()
     }
 
-    function kt() {
-      const [tt, pt] = (0, Lt.useState)(Ut > 0);
-      return (0, Lt.useEffect)((() => {
-        const tt = () => {
-          pt(Ut > 0)
+    function fN() {
+      const [NN, nN] = (0, tN.useState)(KN > 0);
+      return (0, tN.useEffect)((() => {
+        const NN = () => {
+          nN(KN > 0)
         };
-        return tt(), Gt.add(tt), () => {
-          Gt.delete(tt)
+        return NN(), HN.add(NN), () => {
+          HN.delete(NN)
         }
-      }), []), tt
+      }), []), NN
     }
-    async function mt(tt) {
-      et(Ut + 1);
+    async function rN(NN) {
+      FN(KN + 1);
       try {
-        const pt = {
-            achKeys: [...tt]
+        const nN = {
+            achKeys: [...NN]
           },
-          ht = await Rt.d.makeSocialApiRequest("/social/set-achievement-showcase", await At.userContextManager.getCurrentUserContext(), pt, {
+          eN = await ON.d.makeSocialApiRequest("/social/set-achievement-showcase", await VN.userContextManager.getCurrentUserContext(), nN, {
             retries: 0
           });
-        return (0, bt.c)(), ht.achShowcase
+        return (0, uN.i)(), eN.achShowcase
       } finally {
-        et(Ut - 1)
+        FN(KN - 1)
       }
     }
   },
-  45817: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt,
-      f: () => At
+  45741: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => uN,
+      f: () => VN
     });
-    var Lt = ht(4129);
+    var tN = eN(4177);
 
-    function Rt(tt, pt) {
-      let ht = 0;
-      for (const At in tt.unlocks) {
-        var Rt;
-        (null === (Rt = (0, Lt.k)(At)) || void 0 === Rt ? void 0 : Rt.scope) === pt && ht++
+    function ON(NN, nN) {
+      let eN = 0;
+      for (const VN in NN.unlocks) {
+        var ON;
+        (null === (ON = (0, tN.l)(VN)) || void 0 === ON ? void 0 : ON.scope) === nN && eN++
       }
-      return ht
+      return eN
     }
 
-    function At(tt) {
+    function VN(NN) {
       const {
-        creatorSet: pt
-      } = tt, ht = [];
-      if (pt) {
+        creatorSet: nN
+      } = NN, eN = [];
+      if (nN) {
         const {
-          scope: At,
-          name: bt
-        } = pt.game, Ut = pt.achievements.map((pt => {
-          const ht = (0, Lt.i)(At, pt.id),
-            Rt = Object.hasOwn(tt.unlocks, ht) ? tt.unlocks[ht] : null,
-            bt = Object.hasOwn(tt.counters, ht) ? tt.counters[ht] : 0;
+          scope: VN,
+          name: uN
+        } = nN.game, KN = nN.achievements.map((nN => {
+          const eN = (0, tN.h)(VN, nN.id),
+            ON = Object.hasOwn(NN.unlocks, eN) ? NN.unlocks[eN] : null,
+            uN = Object.hasOwn(NN.counters, eN) ? NN.counters[eN] : 0;
           return {
-            key: ht,
-            scope: At,
-            id: pt.id,
-            title: pt.title,
-            description: pt.description,
-            unlockedAt: Rt,
-            progress: null === Rt && void 0 !== pt.target ? {
-              value: Math.min(bt, pt.target),
-              target: pt.target
+            key: eN,
+            scope: VN,
+            id: nN.id,
+            title: nN.title,
+            description: nN.description,
+            unlockedAt: ON,
+            progress: null === ON && void 0 !== nN.target ? {
+              value: Math.min(uN, nN.target),
+              target: nN.target
             } : null
           }
         }));
-        ht.push({
-          scope: At,
-          name: bt,
+        eN.push({
+          scope: VN,
+          name: uN,
           current: !0,
-          unlocked: Rt(tt, At),
-          total: Ut.length,
-          achievements: [...Ut.filter((tt => null !== tt.unlockedAt)), ...Ut.filter((tt => null === tt.unlockedAt))]
+          unlocked: ON(NN, VN),
+          total: KN.length,
+          achievements: [...KN.filter((NN => null !== NN.unlockedAt)), ...KN.filter((NN => null === NN.unlockedAt))]
         })
       }
-      for (const Lt of tt.creatorGames) Lt.scope !== (null === pt || void 0 === pt ? void 0 : pt.game.scope) && ht.push({
-        scope: Lt.scope,
-        name: Lt.name,
+      for (const tN of NN.creatorGames) tN.scope !== (null === nN || void 0 === nN ? void 0 : nN.game.scope) && eN.push({
+        scope: tN.scope,
+        name: tN.name,
         current: !1,
-        unlocked: Rt(tt, Lt.scope),
+        unlocked: ON(NN, tN.scope),
         total: null,
         achievements: []
       });
-      return ht
+      return eN
     }
 
-    function bt(tt, pt) {
-      const ht = (0, Lt.k)(pt);
-      if (!ht || !(0, Lt.j)(ht.scope)) return null;
-      const [Rt] = At(tt), bt = null !== Rt && void 0 !== Rt && Rt.current && Rt.scope === ht.scope ? Rt.achievements.find((tt => tt.key === pt)) : void 0;
-      return bt ? {
-        ...bt,
-        gameName: Rt.name
+    function uN(NN, nN) {
+      const eN = (0, tN.l)(nN);
+      if (!eN || !(0, tN.j)(eN.scope)) return null;
+      const [ON] = VN(NN), uN = null !== ON && void 0 !== ON && ON.current && ON.scope === eN.scope ? ON.achievements.find((NN => NN.key === nN)) : void 0;
+      return uN ? {
+        ...uN,
+        gameName: ON.name
       } : null
     }
   },
-  45772: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => kt,
-      e: () => Gt
+  45706: (NN, nN, eN) => {
+    eN.d(nN, {
+      e: () => fN,
+      h: () => HN
     });
-    var Lt = ht(64),
-      Rt = ht(1823),
-      At = ht(1345);
-    const bt = 6e4;
-    let Ut = null;
+    var tN = eN(77),
+      ON = eN(1862),
+      VN = eN(1373);
+    const uN = 6e4;
+    let KN = null;
 
-    function Gt() {
+    function HN() {
       const {
-        userContext: tt,
-        isUserContextUpdating: pt
-      } = (0, At.d)(), [ht, Gt] = (0, Lt.useState)(null);
-      return (0, Lt.useEffect)((() => {
-        if (pt) return;
-        let ht = !0;
-        return Gt(null),
-          function(tt, pt) {
-            var ht;
-            if ((null === (ht = Ut) || void 0 === ht ? void 0 : ht.userContext) === tt && pt - Ut.requestedAtMs < bt) return Ut.response;
-            const Lt = Rt.d.makeSocialApiRequest("/social/get-friends-achievements", tt, {}),
-              At = {
-                userContext: tt,
-                response: Lt,
-                requestedAtMs: pt
+        userContext: NN,
+        isUserContextUpdating: nN
+      } = (0, VN.b)(), [eN, HN] = (0, tN.useState)(null);
+      return (0, tN.useEffect)((() => {
+        if (nN) return;
+        let eN = !0;
+        return HN(null),
+          function(NN, nN) {
+            var eN;
+            if ((null === (eN = KN) || void 0 === eN ? void 0 : eN.userContext) === NN && nN - KN.requestedAtMs < uN) return KN.response;
+            const tN = ON.d.makeSocialApiRequest("/social/get-friends-achievements", NN, {}),
+              VN = {
+                userContext: NN,
+                response: tN,
+                requestedAtMs: nN
               };
-            return Ut = At, Lt.catch((() => {
-              Ut === At && (Ut = null)
-            })), Lt
-          }(tt, Date.now()).then((tt => {
-            ht && null !== tt.achHeld && Gt(tt)
-          })).catch((tt => {
-            console.error("Failed to load friends' achievements", tt)
+            return KN = VN, tN.catch((() => {
+              KN === VN && (KN = null)
+            })), tN
+          }(NN, Date.now()).then((NN => {
+            eN && null !== NN.achHeld && HN(NN)
+          })).catch((NN => {
+            console.error("Failed to load friends' achievements", NN)
           })), () => {
-            ht = !1
+            eN = !1
           }
-      }), [pt, tt]), ht
+      }), [nN, NN]), eN
     }
-    let et = null;
+    let FN = null;
 
-    function kt(tt, pt) {
-      if (et) return et(pt);
-      const ht = {
-        achKey: pt
+    function fN(NN, nN) {
+      if (FN) return FN(nN);
+      const eN = {
+        achKey: nN
       };
-      return Rt.d.makeSocialApiRequest("/social/get-achievement-friends", tt, ht).then((tt => tt.achFriends))
+      return ON.d.makeSocialApiRequest("/social/get-achievement-friends", NN, eN).then((NN => NN.achFriends))
     }
   },
-  45824: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et,
-      f: () => kt,
-      h: () => mt
+  45750: (NN, nN, eN) => {
+    eN.d(nN, {
+      b: () => FN,
+      c: () => fN,
+      e: () => rN
     });
-    var Lt = ht(64),
-      Rt = ht(40227),
-      At = ht(45731),
-      bt = ht(45830),
-      Ut = ht(45783),
-      Gt = ht(45756);
-    const et = {
-        saveShowcase: Ut.b,
-        claim: bt.e
+    var tN = eN(77),
+      ON = eN(40229),
+      VN = eN(45649),
+      uN = eN(45753),
+      KN = eN(45710),
+      HN = eN(45688);
+    const FN = {
+        saveShowcase: KN.c,
+        claim: uN.d
       },
-      kt = {
+      fN = {
         achAll: !0
       };
 
-    function mt(tt, pt) {
-      const [ht, bt] = (0, Lt.useState)(null), Ut = (0, Lt.useRef)(tt);
-      (0, Lt.useEffect)((() => {
-        Ut.current = tt
-      }), [tt]);
-      const et = (0, Lt.useMemo)((() => {
-        var pt;
-        if (null === tt || void 0 === tt || !tt.achView || !tt.achAll) return null;
-        const Lt = (null === ht || void 0 === ht ? void 0 : ht.over) === tt ? ht : null,
-          bt = null === (pt = tt.achOwnClaimable) || void 0 === pt ? void 0 : pt.filter((tt => !(null !== Lt && void 0 !== Lt && Lt.claimed.includes(tt))));
-        let Ut;
-        if (bt && tt.achOwnAll) Ut = function(tt, pt, ht) {
-          var Lt;
-          const Rt = {
-            ...pt.achClaims
+    function rN(NN, nN) {
+      const [eN, uN] = (0, tN.useState)(null), KN = (0, tN.useRef)(NN);
+      (0, tN.useEffect)((() => {
+        KN.current = NN
+      }), [NN]);
+      const FN = (0, tN.useMemo)((() => {
+        var nN;
+        if (null === NN || void 0 === NN || !NN.achView || !NN.achAll) return null;
+        const tN = (null === eN || void 0 === eN ? void 0 : eN.over) === NN ? eN : null,
+          uN = null === (nN = NN.achOwnClaimable) || void 0 === nN ? void 0 : nN.filter((NN => !(null !== tN && void 0 !== tN && tN.claimed.includes(NN))));
+        let KN;
+        if (uN && NN.achOwnAll) KN = function(NN, nN, eN) {
+          var tN;
+          const ON = {
+            ...nN.achClaims
           };
-          for (const At of Object.keys(pt.achUnlocks)) Object.hasOwn(Rt, At) || ht.includes(At) || (Rt[At] = 0);
-          return (0, At.d)({
-            hasRecord: (null !== (Lt = tt.achView.achXp) && void 0 !== Lt ? Lt : 0) > 0 || Object.keys(pt.achUnlocks).length > 0,
-            releasedScopes: tt.achReleasedScopes,
+          for (const VN of Object.keys(nN.achUnlocks)) Object.hasOwn(ON, VN) || eN.includes(VN) || (ON[VN] = 0);
+          return (0, VN.e)({
+            hasRecord: (null !== (tN = NN.achView.achXp) && void 0 !== tN ? tN : 0) > 0 || Object.keys(nN.achUnlocks).length > 0,
+            releasedScopes: NN.achReleasedScopes,
             scopes: [],
             rewardScopes: [],
-            unlocks: pt.achUnlocks,
-            claims: Rt,
-            counters: pt.achCounters,
-            showcase: tt.achView.achShowcase,
+            unlocks: nN.achUnlocks,
+            claims: ON,
+            counters: nN.achCounters,
+            showcase: NN.achView.achShowcase,
             creatorGames: [],
             creatorSet: null,
             companions: {}
           })
-        }(tt, tt.achOwnAll, bt);
+        }(NN, NN.achOwnAll, uN);
         else {
-          const pt = (0, Gt.b)(tt.achView, tt.achAll, tt.achReleasedScopes);
-          Ut = bt ? function(tt, pt) {
-            const ht = {
-              ...tt.claims
+          const nN = (0, HN.b)(NN.achView, NN.achAll, NN.achReleasedScopes);
+          KN = uN ? function(NN, nN) {
+            const eN = {
+              ...NN.claims
             };
-            for (const Rt of pt) delete ht[Rt];
-            const Lt = pt.filter((tt => Rt.g.isClaimableIn(tt, [])));
+            for (const ON of nN) delete eN[ON];
+            const tN = nN.filter((NN => ON.c.isClaimableIn(NN, [])));
             return {
-              ...tt,
-              hasRecord: tt.xp > 0 || Object.keys(tt.unlocks).length > 0,
-              claims: ht,
-              unclaimed: pt,
-              claimable: Lt
+              ...NN,
+              hasRecord: NN.xp > 0 || Object.keys(NN.unlocks).length > 0,
+              claims: eN,
+              unclaimed: nN,
+              claimable: tN
             }
-          }(pt, bt) : pt
+          }(nN, uN) : nN
         }
-        return null !== Lt && void 0 !== Lt && Lt.showcase ? {
-          ...Ut,
-          showcase: Lt.showcase
-        } : Ut
-      }), [tt, ht]);
-      if (!pt) return {
-        snapshot: et,
+        return null !== tN && void 0 !== tN && tN.showcase ? {
+          ...KN,
+          showcase: tN.showcase
+        } : KN
+      }), [NN, eN]);
+      if (!nN) return {
+        snapshot: FN,
         saveShowcase: null,
         claims: null
       };
-      const kt = tt => {
-          const pt = Ut.current;
-          pt && bt((ht => tt((null === ht || void 0 === ht ? void 0 : ht.over) === pt ? ht : {
-            over: pt,
+      const fN = NN => {
+          const nN = KN.current;
+          nN && uN((eN => NN((null === eN || void 0 === eN ? void 0 : eN.over) === nN ? eN : {
+            over: nN,
             showcase: null,
             claimed: []
           })))
         },
-        mt = async tt => {
-          if (tt.length > 0) {
-            const ht = await pt.claim(tt);
-            kt((tt => ({
-              ...tt,
-              claimed: [...tt.claimed, ...ht]
+        rN = async NN => {
+          if (NN.length > 0) {
+            const eN = await nN.claim(NN);
+            fN((NN => ({
+              ...NN,
+              claimed: [...NN.claimed, ...eN]
             })))
           }
         };
       return {
-        snapshot: et,
-        saveShowcase: async tt => {
-          const ht = await pt.saveShowcase(tt);
-          kt((tt => ({
-            ...tt,
-            showcase: ht
+        snapshot: FN,
+        saveShowcase: async NN => {
+          const eN = await nN.saveShowcase(NN);
+          fN((NN => ({
+            ...NN,
+            showcase: eN
           })))
         },
         claims: {
-          claim: mt,
+          claim: rN,
           claimAll: () => {
-            var tt;
-            return mt(null !== (tt = null === et || void 0 === et ? void 0 : et.claimable) && void 0 !== tt ? tt : [])
+            var NN;
+            return rN(null !== (NN = null === FN || void 0 === FN ? void 0 : FN.claimable) && void 0 !== NN ? NN : [])
           }
         }
       }
@@ -1960,4 +1960,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);

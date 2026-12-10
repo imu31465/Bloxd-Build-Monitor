@@ -1,201 +1,201 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  45718: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      AchievementsMenuBody: () => Mt,
-      AchievementsTabLabel: () => ot,
-      AchievementsTabShown: () => Bt,
-      default: () => Qt
+  45626: (NN, nN, eN) => {
+    eN.r(nN), eN.d(nN, {
+      AchievementsMenuBody: () => ZN,
+      AchievementsTabLabel: () => XN,
+      AchievementsTabShown: () => iN,
+      default: () => gN
     });
-    ht(40208);
-    var Lt = ht(64),
-      Rt = ht(424),
-      At = ht(22),
-      bt = ht(1418),
-      Ut = ht(1797),
-      Gt = ht(45720),
-      et = ht(45745),
-      kt = ht(45747),
-      mt = ht(45765),
-      Tt = ht(45820),
-      Ot = ht(45772),
-      rt = ht(45824),
-      ft = ht(40250),
-      Kt = ht(45833),
-      it = ht(1504);
-    const qt = 9;
+    eN(40208);
+    var tN = eN(77),
+      ON = eN(435),
+      VN = eN(21),
+      uN = eN(1441),
+      KN = eN(1842),
+      HN = eN(45633),
+      FN = eN(45674),
+      fN = eN(45677),
+      rN = eN(45691),
+      dN = eN(45745),
+      LN = eN(45706),
+      BN = eN(45750),
+      jN = eN(40255),
+      TN = eN(45755),
+      hN = eN(1521);
+    const RN = 9;
 
-    function ot() {
-      var tt, pt;
+    function XN() {
+      var NN, nN;
       const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, bt.A)(), {
-        claimable: Rt
-      } = (0, et.h)(), Ut = (0, et.i)(), {
-        openEverythingMenuName: Gt
-      } = (0, At.l)(["openEverythingMenuName"]), kt = (0, ft.d)(Ut || null === Gt ? null : rt.f), mt = (0, rt.h)("loaded" === kt.status ? kt.response : null, null), Tt = Ut ? Rt.length : null !== (tt = null === (pt = mt.snapshot) || void 0 === pt ? void 0 : pt.claimable.length) && void 0 !== tt ? tt : 0, Ot = Lt.code;
-      return (0, it.jsxs)(it.Fragment, {
-        children: [ht("achievements:tab"), Tt > 0 && (0, it.jsx)("span", {
+        t: eN,
+        selectedLanguage: tN
+      } = (0, uN.D)(), {
+        claimable: ON
+      } = (0, FN.e)(), KN = (0, FN.h)(), {
+        openEverythingMenuName: HN
+      } = (0, VN.s)(["openEverythingMenuName"]), fN = (0, jN.l)(KN || null === HN ? null : BN.c), rN = (0, BN.e)("loaded" === fN.status ? fN.response : null, null), dN = KN ? ON.length : null !== (NN = null === (nN = rN.snapshot) || void 0 === nN ? void 0 : nN.claimable.length) && void 0 !== NN ? NN : 0, LN = tN.code;
+      return (0, hN.jsxs)(hN.Fragment, {
+        children: [eN("achievements:tab"), dN > 0 && (0, hN.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": ht("achievements:toClaim", {
-            count: Tt.toLocaleString(Ot)
+          "aria-label": eN("achievements:toClaim", {
+            count: dN.toLocaleString(LN)
           }),
-          children: Tt > qt ? `${qt.toLocaleString(Ot)}+` : Tt.toLocaleString(Ot)
+          children: dN > RN ? `${RN.toLocaleString(LN)}+` : dN.toLocaleString(LN)
         })]
       })
     }
-    const It = {
-      claim: async tt => {
-        if (!Gt.achievementClientState.claim(tt)) throw new Error("The claim request wasn't sent");
-        (0, ft.c)()
+    const YN = {
+      claim: async NN => {
+        if (!HN.achievementClientState.claim(NN)) throw new Error("The claim request wasn't sent");
+        (0, jN.i)()
       },
       claimAll: async () => {
-        if (!Gt.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, ft.c)()
+        if (!HN.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, jN.i)()
       }
     };
 
-    function Qt() {
-      const tt = (0, et.h)(),
-        pt = (0, et.i)(),
-        ht = (0, Ot.e)(),
-        [Rt] = (0, Lt.useState)(Kt.e);
-      (0, Lt.useEffect)((() => {
-        (0, Ut.reportAnalyticsClick)({
+    function gN() {
+      const NN = (0, FN.e)(),
+        nN = (0, FN.h)(),
+        eN = (0, LN.h)(),
+        [ON] = (0, tN.useState)(TN.f);
+      (0, tN.useEffect)((() => {
+        (0, KN.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, Kt.b)()
+        }), (0, TN.d)()
       }), []);
-      const At = (0, ft.d)(pt ? null : rt.f),
-        bt = (0, rt.h)("loaded" === At.status ? At.response : null, rt.b);
-      return pt || null !== bt.snapshot ? (0, it.jsx)(Mt, {
-        snapshot: pt ? tt : bt.snapshot,
-        canChange: pt,
-        saveShowcase: pt ? Dt : bt.saveShowcase,
-        claims: pt ? It : bt.claims,
-        friends: ht,
-        openOnKey: Rt
-      }) : (0, it.jsx)(Yt, {
-        failed: "loading" !== At.status
+      const VN = (0, jN.l)(nN ? null : BN.c),
+        uN = (0, BN.e)("loaded" === VN.status ? VN.response : null, BN.b);
+      return nN || null !== uN.snapshot ? (0, hN.jsx)(ZN, {
+        snapshot: nN ? NN : uN.snapshot,
+        canChange: nN,
+        saveShowcase: nN ? wN : uN.saveShowcase,
+        claims: nN ? YN : uN.claims,
+        friends: eN,
+        openOnKey: ON
+      }) : (0, hN.jsx)(JN, {
+        failed: "loading" !== VN.status
       })
     }
 
-    function Yt(tt) {
+    function JN(NN) {
       let {
-        failed: pt
-      } = tt;
+        failed: nN
+      } = NN;
       const {
-        t: ht
-      } = (0, bt.A)();
-      return (0, it.jsx)("div", {
+        t: eN
+      } = (0, uN.D)();
+      return (0, hN.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, it.jsx)("div", {
+        children: (0, hN.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, it.jsx)("div", {
+          children: (0, hN.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: pt && (0, it.jsx)("span", {
+            children: nN && (0, hN.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: ht("achievements:loadFailed")
+              children: eN("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function Bt(tt) {
+    function iN(NN) {
       let {
-        children: pt
-      } = tt;
+        children: nN
+      } = NN;
       const {
-        hidden: ht
-      } = (0, et.h)(), {
-        openEverythingMenuName: bt
-      } = (0, At.l)(["openEverythingMenuName"]), Ut = !0 === ht && bt === Rt.B;
-      return (0, Lt.useEffect)((() => {
-        Ut && At.b.set({
-          openEverythingMenuName: Rt.q.SETTINGS
+        hidden: eN
+      } = (0, FN.e)(), {
+        openEverythingMenuName: uN
+      } = (0, VN.s)(["openEverythingMenuName"]), KN = !0 === eN && uN === ON.w;
+      return (0, tN.useEffect)((() => {
+        KN && VN.d.set({
+          openEverythingMenuName: ON.o.SETTINGS
         })
-      }), [Ut]), !0 === ht ? null : (0, it.jsx)(it.Fragment, {
-        children: pt
+      }), [KN]), !0 === eN ? null : (0, hN.jsx)(hN.Fragment, {
+        children: nN
       })
     }
-    async function Dt(tt) {
-      if (!Gt.achievementClientState.setShowcase(tt)) throw new Error("The showcase request wasn't sent")
+    async function wN(NN) {
+      if (!HN.achievementClientState.setShowcase(NN)) throw new Error("The showcase request wasn't sent")
     }
 
-    function Mt(tt) {
+    function ZN(NN) {
       let {
-        snapshot: pt,
-        canChange: ht,
-        saveShowcase: Lt = (ht ? Dt : null),
-        claims: Rt = (ht ? It : null),
-        friends: At,
-        openOnKey: Ut = null
-      } = tt;
+        snapshot: nN,
+        canChange: eN,
+        saveShowcase: tN = (eN ? wN : null),
+        claims: ON = (eN ? YN : null),
+        friends: VN,
+        openOnKey: KN = null
+      } = NN;
       const {
-        t: Gt
-      } = (0, bt.A)(), Ot = {
-        claims: Rt,
-        saveShowcase: Lt,
-        rarities: (0, et.d)(),
-        friends: At
+        t: HN
+      } = (0, uN.D)(), LN = {
+        claims: ON,
+        saveShowcase: tN,
+        rarities: (0, FN.d)(),
+        friends: VN
       };
-      return (0, it.jsx)("div", {
+      return (0, hN.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, it.jsxs)("div", {
+        children: (0, hN.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, it.jsxs)("div", {
+          children: [(0, hN.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, it.jsx)(Tt.b, {
-              level: pt.level,
+            children: [(0, hN.jsx)(dN.d, {
+              level: nN.level,
               wide: !0
-            }), Rt && (0, it.jsx)(mt.e, {
-              snapshot: pt,
-              claims: Rt,
+            }), ON && (0, hN.jsx)(rN.e, {
+              snapshot: nN,
+              claims: ON,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !pt.hasRecord && (0, it.jsx)("span", {
+            }), !nN.hasRecord && (0, hN.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Gt("achievements:noRecordYet")
-            }), !ht && 0 === pt.claimable.length && pt.unclaimed.length > 0 && (0, it.jsx)("span", {
+              children: HN("achievements:noRecordYet")
+            }), !eN && 0 === nN.claimable.length && nN.unclaimed.length > 0 && (0, hN.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Gt("achievements:readOnly")
+              children: HN("achievements:readOnly")
             })]
-          }), (0, it.jsx)(kt.c, {
-            snapshot: pt,
-            context: Ot,
-            openOnKey: Ut
+          }), (0, hN.jsx)(fN.d, {
+            snapshot: nN,
+            context: LN,
+            openOnKey: KN
           })]
         })
       })
     }
   },
-  45833: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      e: () => bt,
-      f: () => At
+  45755: (NN, nN, eN) => {
+    eN.d(nN, {
+      d: () => KN,
+      f: () => uN,
+      h: () => VN
     });
-    const Lt = 5e3;
-    let Rt = null;
+    const tN = 5e3;
+    let ON = null;
 
-    function At(tt) {
-      Rt = {
-        key: tt,
+    function VN(NN) {
+      ON = {
+        key: NN,
         atMs: performance.now()
       }
     }
 
-    function bt() {
-      return Rt && performance.now() - Rt.atMs < Lt ? Rt.key : null
+    function uN() {
+      return ON && performance.now() - ON.atMs < tN ? ON.key : null
     }
 
-    function Ut() {
-      Rt = null
+    function KN() {
+      ON = null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const NN in modules) Object.freeze(modules[NN]);
