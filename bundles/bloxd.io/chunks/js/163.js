@@ -1,504 +1,504 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  8775: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => Gr
+  8680: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => yf
     });
-    var mr = or(68),
-      xr = or(1820),
-      Vr = or(1247),
-      Zr = or.n(Vr),
-      dr = or(412),
-      Rr = or(8783),
-      gr = or(1644),
-      Xr = or(1806),
-      nr = or(6303),
-      Sr = or(1733),
-      Er = or(5452),
-      Br = or(6309),
-      Nr = or(2016),
-      Ur = or(6299),
-      zr = or(1267),
-      Dr = or(20),
-      pr = or(1793),
-      Kr = or(1343),
-      Lr = or(103),
-      lr = or(1329),
-      Qr = or(1743),
-      Fr = or(400),
-      ar = or(8778),
-      Cr = or(8785),
-      Ar = or(1425);
+    var bf = If(77),
+      ef = If(1853),
+      Lf = If(1293),
+      nf = If.n(Lf),
+      Ef = If(440),
+      af = If(8693),
+      df = If(1686),
+      sf = If(1845),
+      Df = If(6313),
+      zf = If(1768),
+      uf = If(5414),
+      Xf = If(6316),
+      of = If(2061),
+      Cf = If(6308),
+      wf = If(1299),
+      Uf = If(22),
+      Jf = If(1827),
+      rf = If(1387),
+      Tf = If(99),
+      Of = If(1379),
+      kf = If(1776),
+      Kf = If(429),
+      lf = If(8689),
+      Bf = If(8699),
+      Qf = If(1474);
 
-    function fr(rr) {
+    function Yf(ff) {
       let {
-        pack: Wr,
-        view: or,
-        favourite: mr,
-        notice: xr
-      } = rr;
+        pack: tf,
+        view: If,
+        favourite: bf,
+        notice: ef
+      } = ff;
       const {
-        width: Vr,
-        height: dr
-      } = Rr.v.thumb, {
-        live: nr
-      } = Wr;
-      return (0, Ar.jsx)("div", {
+        width: Lf,
+        height: Ef
+      } = af.C.thumb, {
+        live: Df
+      } = tf;
+      return (0, Qf.jsx)("div", {
         className: "ShaderPackCard",
-        children: (0, Ar.jsxs)("div", {
+        children: (0, Qf.jsxs)("div", {
           className: "ShaderPackCardTile",
-          children: [(0, Ar.jsxs)(Xr.LinkPreserveSearch, {
-            to: (0, ar.S)(Wr.packId),
+          children: [(0, Qf.jsxs)(sf.LinkPreserveSearch, {
+            to: (0, lf._)(tf.packId),
             className: "ShaderPackCardLink",
-            children: [nr && (0, Ar.jsx)("img", {
+            children: [Df && (0, Qf.jsx)("img", {
               className: "ShaderPackCardImage",
-              src: (0, Rr.z)(Kr.clientSideServerUrls.s3Url, nr, or, "thumb"),
-              width: Vr,
-              height: dr,
+              src: (0, af.F)(rf.clientSideServerUrls.s3Url, Df, If, "thumb"),
+              width: Lf,
+              height: Ef,
               loading: "lazy",
               alt: "",
               draggable: !1
-            }), nr && (0, Ar.jsx)(Cr.e, {
-              item: nr
-            }), !nr && (0, Ar.jsx)("div", {
+            }), Df && (0, Qf.jsx)(Bf.d, {
+              item: Df
+            }), !Df && (0, Qf.jsx)("div", {
               className: "ShaderPackCardImage ShaderPackCardImagePending",
-              children: (0, Ar.jsx)(gr.e, {
+              children: (0, Qf.jsx)(df.b, {
                 name: "hourglass"
               })
-            }), (0, Ar.jsxs)("div", {
+            }), (0, Qf.jsxs)("div", {
               className: "ShaderPackCardText",
-              children: [xr && (0, Ar.jsx)("div", {
-                className: Zr()("ShaderPackCardNotice", {
-                  Warning: "warning" === xr.tone
+              children: [ef && (0, Qf.jsx)("div", {
+                className: nf()("ShaderPackCardNotice", {
+                  Warning: "warning" === ef.tone
                 }),
-                children: xr.text
-              }), (0, Ar.jsx)("div", {
+                children: ef.text
+              }), (0, Qf.jsx)("div", {
                 className: "ShaderPackCardName SmallTextBold",
-                children: Wr.name
+                children: tf.name
               })]
             })]
-          }), nr && (0, Ar.jsxs)("div", {
+          }), Df && (0, Qf.jsxs)("div", {
             className: "ShaderPackCardStats",
-            children: [(0, Ar.jsxs)("div", {
+            children: [(0, Qf.jsxs)("div", {
               className: "ShaderPackCardUses SmallTextBold",
-              children: [(0, Ar.jsx)(gr.e, {
+              children: [(0, Qf.jsx)(df.b, {
                 name: "download"
-              }), (0, Fr.D)(nr.downloads)]
-            }), mr && (0, Ar.jsx)(Sr.D, {
-              onClick: mr.onToggle,
-              isLiked: !0 === mr.isFavourite,
-              isLoading: null === mr.isFavourite
+              }), (0, Kf.D)(Df.downloads)]
+            }), bf && (0, Qf.jsx)(zf.F, {
+              onClick: bf.onToggle,
+              isLiked: !0 === bf.isFavourite,
+              isLoading: null === bf.isFavourite
             })]
           })]
         })
       })
     }
-    var wr = or(8788);
+    var Af = If(8705);
 
-    function Or(rr) {
+    function Sf(ff) {
       let {
-        results: Wr,
-        loading: or,
-        failed: mr,
-        onRetry: xr,
-        view: Vr,
-        previewView: dr
-      } = rr;
+        results: tf,
+        loading: If,
+        failed: bf,
+        onRetry: ef,
+        view: Lf,
+        previewView: Ef
+      } = ff;
       const {
-        t: Rr
-      } = (0, lr.v)(), gr = (0, wr.j)(), Xr = Date.now(), nr = null === Wr ? 0 : "owned" === Wr.kind ? Wr.packs.length : Wr.page.results.length;
-      return (0, Ar.jsxs)("div", {
-        className: Zr()("ShaderPackBrowseResults", {
-          Loading: or && null !== Wr
+        t: af
+      } = (0, Of.B)(), df = (0, Af.h)(), sf = Date.now(), Df = null === tf ? 0 : "owned" === tf.kind ? tf.packs.length : tf.page.results.length;
+      return (0, Qf.jsxs)("div", {
+        className: nf()("ShaderPackBrowseResults", {
+          Loading: If && null !== tf
         }),
-        children: [or && null === Wr && (0, Ar.jsx)("div", {
+        children: [If && null === tf && (0, Qf.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: (0, Ar.jsx)(Qr.d, {})
-        }), mr && (0, Ar.jsxs)("div", {
+          children: (0, Qf.jsx)(kf.d, {})
+        }), bf && (0, Qf.jsxs)("div", {
           className: "ShaderPackBrowseMessage",
-          children: [Rr("shaderPackListing:loadFailed"), (0, Ar.jsx)(Sr.e, {
-            onClick: xr,
-            children: Rr("general:tryAgain")
+          children: [af("shaderPackListing:loadFailed"), (0, Qf.jsx)(zf.i, {
+            onClick: ef,
+            children: af("general:tryAgain")
           })]
-        }), "listing" === (null === Wr || void 0 === Wr ? void 0 : Wr.kind) && nr > 0 && (0, Ar.jsx)("div", {
+        }), "listing" === (null === tf || void 0 === tf ? void 0 : tf.kind) && Df > 0 && (0, Qf.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: Wr.page.results.map((rr => (0, Ar.jsx)(fr, {
+          children: tf.page.results.map((ff => (0, Qf.jsx)(Yf, {
             pack: {
-              packId: rr.packId,
-              name: rr.name,
-              live: rr
+              packId: ff.packId,
+              name: ff.name,
+              live: ff
             },
-            view: dr,
+            view: Ef,
             favourite: {
-              isFavourite: gr.isFavourite(rr.packId),
+              isFavourite: df.isFavourite(ff.packId),
               onToggle: () => {
-                gr.toggle(rr.packId)
+                df.toggle(ff.packId)
               }
             }
-          }, rr.packId)))
-        }), "owned" === (null === Wr || void 0 === Wr ? void 0 : Wr.kind) && nr > 0 && (0, Ar.jsx)("div", {
+          }, ff.packId)))
+        }), "owned" === (null === tf || void 0 === tf ? void 0 : tf.kind) && Df > 0 && (0, Qf.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: Wr.packs.map((rr => {
-            var Wr;
-            return (0, Ar.jsx)(fr, {
-              pack: rr,
-              view: dr,
-              notice: rr.owner ? (0, ar.O)(rr.owner, !(null === (Wr = rr.live) || void 0 === Wr || !Wr.renderId), Xr, Rr)[0] : void 0
-            }, rr.packId)
+          children: tf.packs.map((ff => {
+            var tf;
+            return (0, Qf.jsx)(Yf, {
+              pack: ff,
+              view: Ef,
+              notice: ff.owner ? (0, lf.X)(ff.owner, !(null === (tf = ff.live) || void 0 === tf || !tf.renderId), sf, af)[0] : void 0
+            }, ff.packId)
           }))
-        }), null !== Wr && 0 === nr && (0, Ar.jsx)("div", {
+        }), null !== tf && 0 === Df && (0, Qf.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: Rr(kr(Vr))
+          children: af(Vf(Lf))
         })]
       })
     }
 
-    function kr(rr) {
-      return "mine" === rr.section ? "shaderPackListing:noOwnPacks" : (0, ar.p)(rr) ? "general:noResults" : "favourites" === rr.section ? "shaderPackListing:noFavourites" : "general:noResults"
+    function Vf(ff) {
+      return "mine" === ff.section ? "shaderPackListing:noOwnPacks" : (0, lf.B)(ff) ? "general:noResults" : "favourites" === ff.section ? "shaderPackListing:noFavourites" : "general:noResults"
     }
-    var hr = or(8797);
-    const cr = 24,
-      br = {
+    var jf = If(8713);
+    const Rf = 24,
+      Pf = {
         favourites: "general:favourites",
         mine: "shaderPackListing:mine"
       };
 
-    function Gr() {
-      var rr, Wr, or, Vr;
+    function yf() {
+      var ff, tf, If, Lf;
       const {
-        t: Qr
-      } = (0, lr.v)(), Fr = (0, Xr.useNavigatePreserveSearch)(), Cr = (0, xr.n)(), {
-        userContext: fr,
-        isUserContextUpdating: kr
-      } = (0, zr.d)(), [Gr, tr] = (0, wr.i)(), [er, Ir] = (0, wr.e)(), vr = (0, mr.useRef)(!1), [Mr, Jr] = (0, nr.r)(), qr = (0, ar.w)(Mr), [Hr, ur] = (0, mr.useState)(null !== (rr = qr.searchQuery) && void 0 !== rr ? rr : ""), Tr = (0, mr.useRef)(null), {
-        searchQuery: Yr
-      } = qr;
-      (0, mr.useEffect)((() => {
-        ur(null !== Yr && void 0 !== Yr ? Yr : ""), Tr.current && (Tr.current.value = null !== Yr && void 0 !== Yr ? Yr : "")
-      }), [Yr]);
-      const [sr, yr] = (0, mr.useState)(null), [ir, Pr] = (0, mr.useState)(!1), [jr, rW] = (0, mr.useState)(!1), [WW, oW] = (0, mr.useState)(0), mW = (0, mr.useRef)(0), xW = JSON.stringify(qr), VW = (0, ar.j)();
+        t: kf
+      } = (0, Of.B)(), Kf = (0, sf.useNavigatePreserveSearch)(), Bf = (0, ef.p)(), {
+        userContext: Yf,
+        isUserContextUpdating: Vf
+      } = (0, wf.c)(), [yf, mf] = (0, Af.g)(), [hf, vf] = (0, Af.f)(), Nf = (0, bf.useRef)(!1), [Gf, Zf] = (0, Df.l)(), xf = (0, lf.K)(Gf), [Mf, Wf] = (0, bf.useState)(null !== (ff = xf.searchQuery) && void 0 !== ff ? ff : ""), qf = (0, bf.useRef)(null), {
+        searchQuery: gf
+      } = xf;
+      (0, bf.useEffect)((() => {
+        Wf(null !== gf && void 0 !== gf ? gf : ""), qf.current && (qf.current.value = null !== gf && void 0 !== gf ? gf : "")
+      }), [gf]);
+      const [pf, Ff] = (0, bf.useState)(null), [Hf, ft] = (0, bf.useState)(!1), [tt, It] = (0, bf.useState)(!1), [bt, et] = (0, bf.useState)(0), Lt = (0, bf.useRef)(0), nt = JSON.stringify(xf), Et = (0, lf.q)();
 
-      function ZW() {
-        null !== VW ? (Fr(VW), Dr.d.set({
-          openEverythingMenuName: dr.o.SETTINGS,
-          openSettingsCategory: "vS"
-        })) : Fr("/")
+      function dt() {
+        null !== Et ? (Kf(Et), Uf.c.set({
+          openEverythingMenuName: Ef.r.SETTINGS,
+          openSettingsCategory: "yD"
+        })) : Kf("/")
       }
 
-      function dW(rr) {
-        Jr((Wr => {
-          (0, ar.fb)(Wr, {
-            ...qr,
+      function ct(ff) {
+        Zf((tf => {
+          (0, lf.mb)(tf, {
+            ...xf,
             pageNumber: 1,
-            ...rr
+            ...ff
           })
         }))
       }
 
-      function RW() {
-        const rr = Hr.trim() || null;
-        dW({
-          searchQuery: rr,
-          ...null !== rr && !vr.current && (0, ar.m)(qr) && {
+      function st() {
+        const ff = Mf.trim() || null;
+        ct({
+          searchQuery: ff,
+          ...null !== ff && !Nf.current && (0, lf.u)(xf) && {
             withFeatures: [],
             withoutFeatures: []
           }
         })
-      }(0, Ur.c)(ZW), (0, wr.c)(), (0, mr.useEffect)((() => {
-        if (kr) return;
-        const rr = ++mW.current,
-          Wr = JSON.parse(xW);
-        Pr(!0), rW(!1), async function(rr) {
-          if ("mine" === rr.section) return {
+      }(0, Cf.e)(dt), (0, Af.e)(), (0, bf.useEffect)((() => {
+        if (Vf) return;
+        const ff = ++Lt.current,
+          tf = JSON.parse(nt);
+        ft(!0), It(!1), async function(ff) {
+          if ("mine" === ff.section) return {
             kind: "owned",
-            packs: await pr.e.getOwnedShaderPacks(fr)
+            packs: await Jf.d.getOwnedShaderPacks(Yf)
           };
-          const Wr = "favourites" === rr.section,
-            or = Wr && (0, ar.m)(rr),
-            mr = await pr.e.getShaderPacks(fr, {
-              sort: Wr ? ar.e : rr.sort,
-              features: or ? [] : rr.withFeatures,
-              withoutFeatures: or ? [] : rr.withoutFeatures,
-              searchQuery: rr.searchQuery,
-              pageNumber: rr.pageNumber,
-              pageSize: cr,
-              onlyFavourites: Wr,
-              banned: (0, ar.n)(fr) ? (0, ar.d)(rr.banned) : void 0
+          const tf = "favourites" === ff.section,
+            If = tf && (0, lf.u)(ff),
+            bf = await Jf.d.getShaderPacks(Yf, {
+              sort: tf ? lf.g : ff.sort,
+              features: If ? [] : ff.withFeatures,
+              withoutFeatures: If ? [] : ff.withoutFeatures,
+              searchQuery: ff.searchQuery,
+              pageNumber: ff.pageNumber,
+              pageSize: Rf,
+              onlyFavourites: tf,
+              banned: (0, lf.y)(Yf) ? (0, lf.d)(ff.banned) : void 0
             });
           return {
             kind: "listing",
-            page: mr
+            page: bf
           }
-        }(Wr).then((Wr => {
-          mW.current === rr && yr(Wr)
-        })).catch((Wr => {
-          mW.current === rr && (console.error("Failed to get shader packs", Wr), yr(null), rW(!0))
+        }(tf).then((tf => {
+          Lt.current === ff && Ff(tf)
+        })).catch((tf => {
+          Lt.current === ff && (console.error("Failed to get shader packs", tf), Ff(null), It(!0))
         })).finally((() => {
-          mW.current === rr && Pr(!1)
+          Lt.current === ff && ft(!1)
         }))
-      }), [xW, fr, kr, WW]);
-      const [gW, XW] = (0, mr.useState)(null), nW = null !== (or = null === (Vr = ("listing" === (null === sr || void 0 === sr ? void 0 : sr.kind) ? sr.page.results : (null !== (Wr = null === sr || void 0 === sr ? void 0 : sr.packs) && void 0 !== Wr ? Wr : []).flatMap((rr => rr.live ? [rr.live] : [])))[0]) || void 0 === Vr ? void 0 : Vr.baselineVersion) && void 0 !== or ? or : null;
-      (0, mr.useEffect)((() => {
-        null !== nW && XW(nW)
-      }), [nW]);
-      const SW = "mine" === qr.section,
-        EW = (0, ar.n)(fr),
-        BW = rr => {
-          "explore" !== qr.section && (rr.stopPropagation(), rr.preventDefault(), dW({
+      }), [nt, Yf, Vf, bt]);
+      const [Dt, zt] = (0, bf.useState)(null), ut = null !== (If = null === (Lf = ("listing" === (null === pf || void 0 === pf ? void 0 : pf.kind) ? pf.page.results : (null !== (tf = null === pf || void 0 === pf ? void 0 : pf.packs) && void 0 !== tf ? tf : []).flatMap((ff => ff.live ? [ff.live] : [])))[0]) || void 0 === Lf ? void 0 : Lf.baselineVersion) && void 0 !== If ? If : null;
+      (0, bf.useEffect)((() => {
+        null !== ut && zt(ut)
+      }), [ut]);
+      const Xt = "mine" === xf.section,
+        ot = (0, lf.y)(Yf),
+        Ct = ff => {
+          "explore" !== xf.section && (ff.stopPropagation(), ff.preventDefault(), ct({
             section: "explore"
           }))
         };
-      return (0, Ar.jsxs)("div", {
+      return (0, Qf.jsxs)("div", {
         className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, Ar.jsx)(Sr.b, {
-          onClick: ZW,
-          children: Qr(null === VW ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, Ar.jsxs)("div", {
+        children: [(0, Qf.jsx)(zf.e, {
+          onClick: dt,
+          children: kf(null === Et ? "homePage:backToGames" : "shaderPackListing:backToSettings")
+        }), (0, Qf.jsxs)("div", {
           className: "ShaderPackBrowseHeader",
-          children: [(0, Ar.jsxs)("div", {
+          children: [(0, Qf.jsxs)("div", {
             className: "ShaderPackBrowseHeaderRow",
-            children: [(0, Ar.jsx)("h1", {
+            children: [(0, Qf.jsx)("h1", {
               className: "VisuallyHidden",
-              children: Qr("shaderPackListing:title")
-            }), (0, Ar.jsxs)("div", {
+              children: kf("shaderPackListing:title")
+            }), (0, Qf.jsxs)("div", {
               className: "ShaderPackBrowseTabs",
-              children: [(0, Ar.jsx)("div", {
-                className: Zr()("ShaderPackBrowseSort", {
-                  Active: "explore" === qr.section
+              children: [(0, Qf.jsx)("div", {
+                className: nf()("ShaderPackBrowseSort", {
+                  Active: "explore" === xf.section
                 }),
-                onMouseDownCapture: BW,
-                onTouchEndCapture: BW,
-                children: (0, Ar.jsx)(Er.e, {
-                  options: Rr.C.map((rr => ({
-                    value: rr,
-                    label: Qr(ar.X[rr])
+                onMouseDownCapture: Ct,
+                onTouchEndCapture: Ct,
+                children: (0, Qf.jsx)(uf.d, {
+                  options: af.G.map((ff => ({
+                    value: ff,
+                    label: kf(lf.gb[ff])
                   }))),
-                  value: qr.sort,
-                  onChange: rr => {
-                    dW({
+                  value: xf.sort,
+                  onChange: ff => {
+                    ct({
                       section: "explore",
-                      sort: rr.value
+                      sort: ff.value
                     })
                   }
                 })
-              }), Object.keys(br).map((rr => (0, Ar.jsx)(Sr.cb, {
-                active: qr.section === rr,
+              }), Object.keys(Pf).map((ff => (0, Qf.jsx)(zf.db, {
+                active: xf.section === ff,
                 onClick: () => {
-                  dW({
-                    section: rr
+                  ct({
+                    section: ff
                   })
                 },
-                children: Qr(br[rr])
-              }, rr)))]
-            }), !SW && (0, Ar.jsx)("div", {
+                children: kf(Pf[ff])
+              }, ff)))]
+            }), !Xt && (0, Qf.jsx)("div", {
               className: "ShaderPackBrowseDivider"
-            }), !SW && (0, Ar.jsxs)("div", {
+            }), !Xt && (0, Qf.jsxs)("div", {
               className: "ShaderPackBrowseSearch",
-              children: [(0, Ar.jsx)("div", {
+              children: [(0, Qf.jsx)("div", {
                 className: "ShaderPackBrowseSearchIcon",
-                children: (0, Ar.jsx)(gr.e, {
+                children: (0, Qf.jsx)(df.b, {
                   name: "magnifying-glass"
                 })
-              }), (0, Ar.jsx)(Nr.e, {
+              }), (0, Qf.jsx)(of.d, {
                 className: "ShaderPackBrowseSearchInput",
-                placeholderText: Qr("shaderPackListing:searchPlaceholder"),
-                maxLength: Rr.M,
-                defaultValue: Hr,
-                domRef: Tr,
-                onValueChange: ur,
-                onEnter: RW
-              }), (0, Ar.jsx)(Sr.e, {
-                onClick: RW,
-                children: Qr("general:search")
+                placeholderText: kf("shaderPackListing:searchPlaceholder"),
+                maxLength: af.Q,
+                defaultValue: Mf,
+                domRef: qf,
+                onValueChange: Wf,
+                onEnter: st
+              }), (0, Qf.jsx)(zf.i, {
+                onClick: st,
+                children: kf("general:search")
               })]
-            }), !SW && (0, Ar.jsxs)(Sr.cb, {
-              className: Zr()("ShaderPackBrowseFilterToggle", {
-                Open: er
+            }), !Xt && (0, Qf.jsxs)(zf.db, {
+              className: nf()("ShaderPackBrowseFilterToggle", {
+                Open: hf
               }),
-              pressed: er,
+              pressed: hf,
               onClick: () => {
-                Ir(!er)
+                vf(!hf)
               },
-              children: [Qr("shaderPackListing:filter"), " ", (0, Ar.jsx)(gr.e, {
-                name: er ? "angle-up" : "angle-down"
+              children: [kf("shaderPackListing:filter"), " ", (0, Qf.jsx)(df.b, {
+                name: hf ? "angle-up" : "angle-down"
               })]
-            }), (0, Ar.jsx)("div", {
+            }), (0, Qf.jsx)("div", {
               className: "ShaderPackBrowseSpace"
-            }), Lr.featureFlags.settings.canUseShaderPacks && (0, Ar.jsxs)(Sr.n, {
+            }), Tf.featureFlags.settings.canUseShaderPacks && (0, Qf.jsxs)(zf.q, {
               onClick: () => {
-                Fr(ar.V)
+                Kf(lf.cb)
               },
-              children: [(0, Ar.jsx)(gr.e, {
+              children: [(0, Qf.jsx)(df.b, {
                 name: "upload"
-              }), " ", Qr("shaderPackListing:publish")]
+              }), " ", kf("shaderPackListing:publish")]
             })]
-          }), !SW && er && (0, Ar.jsxs)("div", {
+          }), !Xt && hf && (0, Qf.jsxs)("div", {
             className: "ShaderPackBrowseFeatures",
-            children: [ar.u.map((rr => {
-              const Wr = (0, ar.f)(qr, rr),
-                or = Qr(ar.G[rr]);
-              return (0, Ar.jsx)(Sr.cb, {
-                className: Zr()("ShaderPackBrowseFeature", {
-                  Without: "without" === Wr
+            children: [lf.D.map((ff => {
+              const tf = (0, lf.j)(xf, ff),
+                If = kf(lf.R[ff]);
+              return (0, Qf.jsx)(zf.db, {
+                className: nf()("ShaderPackBrowseFeature", {
+                  Without: "without" === tf
                 }),
-                active: "with" === Wr,
-                pressed: null !== Wr,
+                active: "with" === tf,
+                pressed: null !== tf,
                 onClick: () => {
-                  vr.current = !0, dW((0, ar.cb)(qr, rr))
+                  Nf.current = !0, ct((0, lf.kb)(xf, ff))
                 },
-                children: (0, Ar.jsxs)("span", {
+                children: (0, Qf.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, Ar.jsxs)("span", {
+                  children: [(0, Qf.jsxs)("span", {
                     className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, Ar.jsx)(gr.e, {
+                    children: [(0, Qf.jsx)(df.b, {
                       name: "check"
-                    }), " ", or]
-                  }), (0, Ar.jsxs)("span", {
-                    children: [null !== Wr && (0, Ar.jsx)(gr.e, {
-                      name: "with" === Wr ? "check" : "xmark"
-                    }), " ", or]
+                    }), " ", If]
+                  }), (0, Qf.jsxs)("span", {
+                    children: [null !== tf && (0, Qf.jsx)(df.b, {
+                      name: "with" === tf ? "check" : "xmark"
+                    }), " ", If]
                   })]
                 })
-              }, rr)
-            })), EW && (0, Ar.jsx)(Sr.cb, {
-              className: Zr()("ShaderPackBrowseFeature", {
-                Without: "without" === qr.banned
+              }, ff)
+            })), ot && (0, Qf.jsx)(zf.db, {
+              className: nf()("ShaderPackBrowseFeature", {
+                Without: "without" === xf.banned
               }),
-              active: "with" === qr.banned,
-              pressed: null !== qr.banned,
+              active: "with" === xf.banned,
+              pressed: null !== xf.banned,
               onClick: () => {
-                const rr = "without" === qr.banned && !vr.current && (0, ar.m)(qr);
-                dW({
-                  banned: (0, ar.v)(qr.banned),
-                  ...rr && {
+                const ff = "without" === xf.banned && !Nf.current && (0, lf.u)(xf);
+                ct({
+                  banned: (0, lf.G)(xf.banned),
+                  ...ff && {
                     withFeatures: [],
                     withoutFeatures: []
                   }
                 })
               },
-              children: (0, Ar.jsxs)("span", {
+              children: (0, Qf.jsxs)("span", {
                 className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, Ar.jsxs)("span", {
+                children: [(0, Qf.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, Ar.jsx)(gr.e, {
+                  children: [(0, Qf.jsx)(df.b, {
                     name: "check"
                   }), " BANNED"]
-                }), (0, Ar.jsxs)("span", {
-                  children: [null !== qr.banned && (0, Ar.jsx)(gr.e, {
-                    name: "with" === qr.banned ? "check" : "xmark"
+                }), (0, Qf.jsxs)("span", {
+                  children: [null !== xf.banned && (0, Qf.jsx)(df.b, {
+                    name: "with" === xf.banned ? "check" : "xmark"
                   }), " BANNED"]
                 })]
               })
             })]
           })]
-        }), (!SW || null !== gW) && (0, Ar.jsx)("div", {
+        }), (!Xt || null !== Dt) && (0, Qf.jsx)("div", {
           className: "ShaderPackBrowseScenes",
-          children: (0, Ar.jsx)(hr.e, {
-            selected: Gr,
-            onSelect: tr,
-            imageUrl: rr => null === gW ? null : (0, Rr.q)(Kr.clientSideServerUrls.s3Url, gW, rr, "thumb")
+          children: (0, Qf.jsx)(jf.b, {
+            selected: yf,
+            onSelect: mf,
+            imageUrl: ff => null === Dt ? null : (0, af.w)(rf.clientSideServerUrls.s3Url, Dt, ff, "thumb")
           })
-        }), (0, Ar.jsx)(Or, {
-          results: sr,
-          loading: ir,
-          failed: jr,
+        }), (0, Qf.jsx)(Sf, {
+          results: pf,
+          loading: Hf,
+          failed: tt,
           onRetry: () => {
-            oW((rr => rr + 1))
+            et((ff => ff + 1))
           },
-          view: qr,
-          previewView: Gr
-        }), "listing" === (null === sr || void 0 === sr ? void 0 : sr.kind) && (0, Ar.jsx)(Br.e, {
+          view: xf,
+          previewView: yf
+        }), "listing" === (null === pf || void 0 === pf ? void 0 : pf.kind) && (0, Qf.jsx)(Xf.b, {
           className: "ShaderPackBrowsePagination",
-          page: sr.page.pageNumber,
-          totalPages: sr.page.totalPages,
-          onSetPage: rr => {
-            Jr((Wr => {
-              (0, nr.o)(Wr, rr)
+          page: pf.page.pageNumber,
+          totalPages: pf.page.totalPages,
+          onSetPage: ff => {
+            Zf((tf => {
+              (0, Df.k)(tf, ff)
             }))
           },
-          getPageHref: function(rr) {
-            const Wr = new URLSearchParams(Mr);
-            (0, nr.o)(Wr, rr);
-            const or = Wr.toString();
-            return or ? `${Cr.pathname}?${or}` : Cr.pathname
+          getPageHref: function(ff) {
+            const tf = new URLSearchParams(Gf);
+            (0, Df.k)(tf, ff);
+            const If = tf.toString();
+            return If ? `${Bf.pathname}?${If}` : Bf.pathname
           }
         })]
       })
     }
   },
-  8785: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr
+  8699: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1329),
-      Zr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1379),
+      nf = If(1474);
 
-    function dr(rr) {
+    function Ef(ff) {
       let {
-        item: Wr,
-        className: or
-      } = rr;
+        item: tf,
+        className: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Vr.v)();
-      return null === Wr.renderId || Wr.previewsOutdated ? (0, Zr.jsx)("div", {
-        className: xr()("ShaderPackPreviewsNotice", or),
-        children: (0, Zr.jsx)("span", {
-          children: mr(null === Wr.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: bf
+      } = (0, Lf.B)();
+      return null === tf.renderId || tf.previewsOutdated ? (0, nf.jsx)("div", {
+        className: ef()("ShaderPackPreviewsNotice", If),
+        children: (0, nf.jsx)("span", {
+          children: bf(null === tf.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  8797: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr
+  8713: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(8783),
-      Zr = or(1329),
-      dr = or(8778),
-      Rr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(8693),
+      nf = If(1379),
+      Ef = If(8689),
+      af = If(1474);
 
-    function gr(rr) {
+    function df(ff) {
       let {
-        selected: Wr,
-        onSelect: or,
-        imageUrl: mr
-      } = rr;
+        selected: tf,
+        onSelect: If,
+        imageUrl: bf
+      } = ff;
       const {
-        t: gr
-      } = (0, Zr.v)();
-      return (0, Rr.jsx)("div", {
+        t: df
+      } = (0, nf.B)();
+      return (0, af.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: Vr.H.map((rr => {
-          const Vr = mr(rr);
-          return (0, Rr.jsxs)("button", {
+        children: Lf.L.map((ff => {
+          const Lf = bf(ff);
+          return (0, af.jsxs)("button", {
             type: "button",
-            "aria-pressed": rr === Wr,
-            className: xr()("ShaderPackViewOption", {
-              Selected: rr === Wr
+            "aria-pressed": ff === tf,
+            className: ef()("ShaderPackViewOption", {
+              Selected: ff === tf
             }),
             onClick: () => {
-              or(rr)
+              If(ff)
             },
-            children: [null !== Vr && (0, Rr.jsx)("img", {
-              src: Vr,
+            children: [null !== Lf && (0, af.jsx)("img", {
+              src: Lf,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, Rr.jsx)("span", {
+            }), (0, af.jsx)("span", {
               className: "SmallTextBold",
-              children: gr(dr._[rr])
+              children: df(Ef.hb[ff])
             })]
-          }, rr)
+          }, ff)
         }))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

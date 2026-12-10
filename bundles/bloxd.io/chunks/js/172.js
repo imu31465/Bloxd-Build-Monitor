@@ -1,543 +1,543 @@
 export const id = 172;
 export const ids = [172, 247];
 export const modules = {
-  37161: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      CAPPED_COUNTS_VISIT_CAP: () => Vr,
-      reportCappedWasmFailure: () => Rr,
-      reportUncappedWasmFailure: () => dr,
-      reportWasmCrash: () => xr,
-      reportWasmFailure: () => Zr
+  37167: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      CAPPED_COUNTS_VISIT_CAP: () => Lf,
+      reportCappedWasmFailure: () => af,
+      reportUncappedWasmFailure: () => Ef,
+      reportWasmCrash: () => ef,
+      reportWasmFailure: () => nf
     });
-    var mr = or(2136);
+    var bf = If(2200);
 
-    function xr(rr) {
-      (0, mr.reportClientError)("wasm_load", rr.message, rr.code)
+    function ef(ff) {
+      (0, bf.reportClientError)("wasm_load", ff.message, ff.code)
     }
-    const Vr = mr.MAX_ERRORS_PER_VISIT - 4;
+    const Lf = bf.MAX_ERRORS_PER_VISIT - 4;
 
-    function Zr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, mr.MAX_ERRORS_PER_VISIT, {
-        context: xr
+    function nf(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, bf.MAX_ERRORS_PER_VISIT, {
+        context: ef
       })
     }
 
-    function dr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, 1 / 0, {
-        context: xr
+    function Ef(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, 1 / 0, {
+        context: ef
       })
     }
 
-    function Rr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, Vr, {
-        context: xr
+    function af(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, Lf, {
+        context: ef
       })
     }
   },
-  39516: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      WasmTextureWorker: () => Fr
+  39530: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      WasmTextureWorker: () => Kf
     });
-    var mr = or(691),
-      xr = or(5546),
-      Vr = or(39525),
-      Zr = or.n(Vr);
+    var bf = If(726),
+      ef = If(5500),
+      Lf = If(39537),
+      nf = If.n(Lf);
 
-    function dr() {
-      return Zr()('(()=>{var rr={d:(Wr,or)=>{for(var mr in or)rr.o(or,mr)&&!rr.o(Wr,mr)&&Object.defineProperty(Wr,mr,{enumerable:!0,get:or[mr]})},o:(rr,Wr)=>Object.prototype.hasOwnProperty.call(rr,Wr),r:rr=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(rr,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(rr,"__esModule",{value:!0})}},Wr={};rr.r(Wr),rr.d(Wr,{Or:()=>or,do:()=>mr,default:()=>Or,initSync:()=>wr,So:()=>xr});class or{__destroy_into_raw(){const rr=this.__wbg_ptr;return this.__wbg_ptr=0,Zr.unregister(this),rr}free(){const rr=this.__destroy_into_raw();Cr.A5IR(rr,0)}Do(rr){const Wr=function(rr,Wr){const or=Wr(1*rr.length,1)>>>0;return Br().set(rr,or/1),Ar=rr.length,or}(rr,Cr.iWti),or=Ar;return Cr.ThUo(this.__wbg_ptr,Wr,or)>>>0}Lo(){const rr=Cr.mMe6(this.__wbg_ptr);var Wr=dr(rr[0],rr[1]).slice();return Cr.uYCD(rr[0],4*rr[1],4),Wr}To(){let rr,Wr;try{const or=Cr.NbjB(this.__wbg_ptr);return rr=or[0],Wr=or[1],Xr(or[0],or[1])}finally{Cr.uYCD(rr,Wr,1)}}io(){return Cr.xHAp(this.__wbg_ptr)>>>0}tx(){return Cr.HFZB(this.__wbg_ptr)>>>0}sx(){let rr,Wr;try{const or=Cr.GXN9(this.__wbg_ptr);return rr=or[0],Wr=or[1],Xr(or[0],or[1])}finally{Cr.uYCD(rr,Wr,1)}}UV(){const rr=Cr.xq1S(this.__wbg_ptr);var Wr=dr(rr[0],rr[1]).slice();return Cr.uYCD(rr[0],4*rr[1],4),Wr}md(){const rr=Cr.qcdz(this.__wbg_ptr);var Wr,or,mr=(Wr=rr[0],or=rr[1],Wr>>>=0,gr().subarray(Wr/8,Wr/8+or)).slice();return Cr.uYCD(rr[0],8*rr[1],8),mr}td(){return Cr.SMJk(this.__wbg_ptr)>>>0}eg(rr){const Wr=Cr.ff5O(this.__wbg_ptr,rr);if(Wr[1])throw pr(Wr[0])}On(){Cr.xuK7(this.__wbg_ptr)}In(){Cr.jA3t(this.__wbg_ptr)}wg(){const rr=Cr.rBGq(this.__wbg_ptr);if(rr[1])throw pr(rr[0])}mS(){return Cr.cgJW(this.__wbg_ptr)>>>0}en(){const rr=Cr.gyuz(this.__wbg_ptr);if(rr[1])throw pr(rr[0])}xS(rr,Wr){const or=Cr.TUiP(this.__wbg_ptr,rr,Wr);if(or[1])throw pr(or[0])}VS(rr){let Wr,or;try{const Vr=Cr.Vg7e(this.__wbg_ptr,rr);var mr=Vr[0],xr=Vr[1];if(Vr[3])throw mr=0,xr=0,pr(Vr[2]);return Wr=mr,or=xr,Xr(mr,xr)}finally{Cr.uYCD(Wr,or,1)}}ZS(rr){return Cr.HLFJ(this.__wbg_ptr,rr)>>>0}dS(rr){return Cr.ZuYy(this.__wbg_ptr,rr)>>>0}SR(){const rr=Cr.rsup(this.__wbg_ptr);var Wr=dr(rr[0],rr[1]).slice();return Cr.uYCD(rr[0],4*rr[1],4),Wr}RS(){return 0!==Cr.rsbD(this.__wbg_ptr)}constructor(rr,Wr,or,mr,xr,Vr){const dr=Dr(rr,Cr.iWti,Cr.hgcI),Rr=Ar,Xr=zr(Wr,Cr.iWti),nr=Ar,Sr=function(rr,Wr){const or=Wr(8*rr.length,8)>>>0;return gr().set(rr,or/8),Ar=rr.length,or}(or,Cr.iWti),Er=Ar,Br=zr(mr,Cr.iWti),Nr=Ar,Ur=zr(xr,Cr.iWti),Kr=Ar,Lr=Cr.MJjL(dr,Rr,Xr,nr,Sr,Er,Br,Nr,Ur,Kr,Vr);if(Lr[2])throw pr(Lr[1]);return this.__wbg_ptr=Lr[0],Zr.register(this,this.__wbg_ptr,this),this}gS(){let rr,Wr;try{const or=Cr.jHY4(this.__wbg_ptr);return rr=or[0],Wr=or[1],Xr(or[0],or[1])}finally{Cr.uYCD(rr,Wr,1)}}XS(rr,Wr){const or=Dr(rr,Cr.iWti,Cr.hgcI),mr=Ar,xr=zr(Wr,Cr.iWti),Vr=Ar,Zr=Cr.XACH(this.__wbg_ptr,or,mr,xr,Vr);if(Zr[1])throw pr(Zr[0])}nS(){return Cr.Bsho(this.__wbg_ptr)>>>0}SS(){return Cr.tf0X(this.__wbg_ptr)>>>0}oS(){return Cr.jfKP(this.__wbg_ptr)>>>0}TR(){return Cr.Wzl2(this.__wbg_ptr)>>>0}warnings(){let rr,Wr;try{const or=Cr.vYwA(this.__wbg_ptr);return rr=or[0],Wr=or[1],Xr(or[0],or[1])}finally{Cr.uYCD(rr,Wr,1)}}}function mr(rr,Wr){const or=Dr(rr,Cr.iWti,Cr.hgcI),mr=Ar,xr=Cr.FrNo(or,mr,Wr);if(xr[1])throw pr(xr[0])}function xr(){Cr.CDQu()}function Vr(){return{__proto__:null,RO6b:{__proto__:null,vab3:function(rr,Wr){return function(rr){Ur===Nr.length&&Nr.push(Nr.length+1);const Wr=Ur;return Ur=Nr[Wr],Nr[Wr]=rr,Wr}(Error(Xr(rr,Wr)))},uGiI:function(rr,Wr){throw new Error(Xr(rr,Wr))},TjXW:function(rr,Wr){console.error(Xr(rr,Wr))}}}}Symbol.dispose&&(or.prototype[Symbol.dispose]=or.prototype.free);const Zr="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((rr=>Cr.A5IR(rr,1)));function dr(rr,Wr){return rr>>>=0,Sr().subarray(rr/4,rr/4+Wr)}let Rr=null;function gr(){return null!==Rr&&0!==Rr.byteLength||(Rr=new Float64Array(Cr.memory.buffer)),Rr}function Xr(rr,Wr){return function(rr,Wr){lr+=Wr,lr>=Lr&&(Kr=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),Kr.decode(),lr=Wr);return Kr.decode(Br().subarray(rr,rr+Wr))}(rr>>>0,Wr)}let nr=null;function Sr(){return null!==nr&&0!==nr.byteLength||(nr=new Uint32Array(Cr.memory.buffer)),nr}let Er=null;function Br(){return null!==Er&&0!==Er.byteLength||(Er=new Uint8Array(Cr.memory.buffer)),Er}let Nr=new Array(1024).fill(void 0);Nr.push(void 0,null,!0,!1);let Ur=Nr.length;function zr(rr,Wr){const or=Wr(4*rr.length,4)>>>0;return Sr().set(rr,or/4),Ar=rr.length,or}function Dr(rr,Wr,or){if(void 0===or){const or=Qr.encode(rr),mr=Wr(or.length,1)>>>0;return Br().subarray(mr,mr+or.length).set(or),Ar=or.length,mr}let mr=rr.length,xr=Wr(mr,1)>>>0;const Vr=Br();let Zr=0;for(;Zr<mr;Zr++){const Wr=rr.charCodeAt(Zr);if(Wr>127)break;Vr[xr+Zr]=Wr}if(Zr!==mr){0!==Zr&&(rr=rr.slice(Zr)),xr=or(xr,mr,mr=Zr+3*rr.length,1)>>>0;const Wr=Br().subarray(xr+Zr,xr+mr);Zr+=Qr.encodeInto(rr,Wr).written,xr=or(xr,mr,Zr,1)>>>0}return Ar=Zr,xr}function pr(rr){const Wr=function(rr){return Nr[rr]}(rr);return function(rr){rr<1028||(Nr[rr]=Ur,Ur=rr)}(rr),Wr}let Kr=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});Kr.decode();const Lr=2146435072;let lr=0;const Qr=new TextEncoder;"encodeInto"in Qr||(Qr.encodeInto=function(rr,Wr){const or=Qr.encode(rr);return Wr.set(or),{read:rr.length,written:or.length}});let Fr,ar,Cr,Ar=0;function fr(rr,Wr){return ar=rr,Cr=rr.exports,Fr=Wr,Rr=null,nr=null,Er=null,Cr.e7dU(),Cr}function wr(rr){if(void 0!==Cr)return Cr;void 0!==rr&&(Object.getPrototypeOf(rr)===Object.prototype?({module:rr}=rr):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const Wr=Vr();rr instanceof WebAssembly.Module||(rr=new WebAssembly.Module(rr));return fr(new WebAssembly.Instance(rr,Wr),rr)}async function Or(rr){if(void 0!==Cr)return Cr;void 0!==rr&&(Object.getPrototypeOf(rr)===Object.prototype?({module_or_path:rr}=rr):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const Wr=Vr();("string"===typeof rr||"function"===typeof Request&&rr instanceof Request||"function"===typeof URL&&rr instanceof URL)&&(rr=fetch(rr));const{instance:or,module:mr}=await async function(rr,Wr){if("function"===typeof Response&&rr instanceof Response){if(!rr.ok)throw new Error(`failed to fetch Wasm: ${rr.status} ${rr.statusText} fetching \'${rr.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(rr,Wr)}catch(or){if(!function(rr){switch(rr){case"basic":case"cors":case"default":return!0}return!1}(rr.type)||"application/wasm"===rr.headers.get("Content-Type"))throw or;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",or)}const mr=await rr.arrayBuffer();return await WebAssembly.instantiate(mr,Wr)}{const or=await WebAssembly.instantiate(rr,Wr);return or instanceof WebAssembly.Instance?{instance:or,module:rr}:or}}(await rr,Wr);return fr(or,mr)}let kr=null,hr=null;function cr(rr){if(null!==hr)throw hr;if(null===kr)try{const{memory:or}=wr({module:rr});kr={wasm:Wr,memory:or}}catch(or){throw hr=function(rr,Wr){return new Error(`${rr}: ${Wr instanceof Error?`${Wr.name}: ${Wr.message}`:String(Wr)}`,{cause:Wr})}("instantiate",or),hr}return kr}function br(rr){return rr instanceof Error?rr.message:String(rr)}const Gr=0,tr=1,er=2,Ir=3,vr=4;Error;function Mr(rr){return`the texture module didn\'t load (${br(rr)})`}function Jr(rr){return""===rr?[]:rr.split("\\0")}const qr=self;let Hr=null,ur=null,Tr=Gr,Yr=0;function sr(rr){const Wr=performance.now();var or,mr;(rr!==Tr||Wr-Yr>=1e3)&&(Tr=rr,Yr=Wr,qr.postMessage({type:"progress",stage:rr,wasmBytes:null!==(or=null===(mr=ur)||void 0===mr?void 0:mr.buffer.byteLength)&&void 0!==or?or:0}))}const{FileReaderSync:yr}=self;function ir(rr){return(new yr).readAsDataURL(new Blob([rr],{type:"image/png"}))}function Pr(rr,Wr){qr.postMessage({type:"sheet",sheet:rr,pixels:Wr},[Wr.buffer])}function jr(rr){let Wr;sr(tr);try{Wr=cr(rr.module)}catch(Zr){return void qr.postMessage({type:"failed",reason:Mr(Zr),moduleLoad:!0})}ur=Wr.memory,sr(er);const{assets:or,layerCap:mr,warnings:xr,generator:Vr}=function(rr,Wr,or,mr,xr,Vr,Zr){var dr;const{wasm:Rr,memory:gr}=rr,{strings:Xr,blocks:nr,numbers:Sr,index:Er,armour:Br}=Wr,Nr=new Rr.Or(Xr,nr,Sr,Er,Br,or),Ur=mr.sources.map((rr=>(null===Vr||void 0===Vr||Vr(er),Nr.Do(rr)))),zr=new Uint32Array(2*mr.sourceOfName.length);for(const[Ar,fr]of mr.sourceOfName.entries())zr[2*Ar]=Ar,zr[2*Ar+1]=Ur[fr];Nr.XS(mr.names,zr),null===Vr||void 0===Vr||Vr(Ir),Nr.xS(xr,null!==(dr=null===Zr||void 0===Zr?void 0:Zr.layers)&&void 0!==dr?dr:0),null===Vr||void 0===Vr||Vr(vr);const Dr={};for(const[Ar,fr]of Jr(Nr.gS()).entries())null===Vr||void 0===Vr||Vr(vr),Dr[fr]=Nr.VS(Ar);const pr={},Kr=Nr.Lo(),Lr=new Map;for(const[Ar,fr]of Jr(Nr.To()).entries()){const rr=Kr[Ar];Lr.has(rr)||(null===Vr||void 0===Vr||Vr(vr),Lr.set(rr,Nr.VS(rr))),pr[fr]=Lr.get(rr)}Nr.On();const lr=Array.from(Nr.SR()),Qr=[],Fr=[],ar=(rr,Wr)=>new Uint8ClampedArray(gr.buffer,rr,Wr).slice();if(Zr){for(let rr=0;rr<lr.length;rr++)null===Vr||void 0===Vr||Vr(vr),Nr.eg(rr),Nr.wg(),Qr.push(Zr.dataUrl(new Uint8Array(gr.buffer,Nr.oS(),Nr.SS()))),Zr.onSheet(rr,ar(Nr.TR(),Nr.nS()));Nr.In()}const Cr=Nr.mS();for(let Ar=Cr;Ar<Cr+Nr.tx();Ar++)null===Vr||void 0===Vr||Vr(vr),Qr.push(Nr.VS(Ar)),Fr.push(ar(Nr.dS(Ar),Nr.ZS(Ar)));return{assets:{rotatedBlockTextures:Dr,animatedBlockTextures:pr,blockAtlasArr:Qr,blockAtlasPixels:Fr,armourAtlas:Nr.VS(Nr.io()),imagesPerAtlas:lr,blockAtlasWidth:Nr.td()},layerCap:Nr.RS()?xr:0,warnings:Nr.warnings(),generator:Nr}}(Wr,rr.inputs,rr.isDefaultPack,{sources:rr.sources,names:rr.names,sourceOfName:rr.sourceOfName},rr.maxLayerWidth,sr,rr.sheetLayers>0?{layers:rr.sheetLayers,onSheet:Pr,dataUrl:ir}:void 0);Hr=Vr,qr.postMessage({type:"required",assets:or,layerCap:mr,warnings:xr},or.blockAtlasPixels.map((rr=>rr.buffer)))}self.onmessageerror=()=>{qr.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=rr=>{let{data:Wr}=rr;try{"required"===Wr.type?jr(Wr):function(){if(!Hr)throw new Error("No required assets to follow");const{colours:rr,warnings:Wr}=function(rr){return rr.en(),{colours:{blocks:rr.sx(),counts:rr.UV(),values:rr.md()},warnings:rr.warnings()}}(Hr);qr.postMessage({type:"optional",...rr,warnings:Wr},[rr.counts.buffer,rr.values.buffer])}()}catch(or){const rr=br(or),Wr=or instanceof WebAssembly.RuntimeError?`wasm trapped (${rr})`:rr;qr.postMessage({type:"failed",reason:Wr,stack:or instanceof Error?or.stack:void 0})}}})();', "Worker", void 0, or.p + "generation.worker.2dc749cb.worker.js")
+    function Ef() {
+      return nf()('(()=>{var ff={d:(tf,If)=>{for(var bf in If)ff.o(If,bf)&&!ff.o(tf,bf)&&Object.defineProperty(tf,bf,{enumerable:!0,get:If[bf]})},o:(ff,tf)=>Object.prototype.hasOwnProperty.call(ff,tf),r:ff=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(ff,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(ff,"__esModule",{value:!0})}},tf={};ff.r(tf),ff.d(tf,{If:()=>If,xf:()=>bf,default:()=>Sf,initSync:()=>Af,It:()=>ef});class If{__destroy_into_raw(){const ff=this.__wbg_ptr;return this.__wbg_ptr=0,nf.unregister(this),ff}free(){const ff=this.__destroy_into_raw();Bf.pw4M(ff,0)}At(ff){const tf=function(ff,tf){const If=tf(1*ff.length,1)>>>0;return Xf().set(ff,If/1),Qf=ff.length,If}(ff,Bf.Xm6t),If=Qf;return Bf.mJJ4(this.__wbg_ptr,tf,If)>>>0}qt(){const ff=Bf.mcu0(this.__wbg_ptr);var tf=Ef(ff[0],ff[1]).slice();return Bf.NAux(ff[0],4*ff[1],4),tf}we(){let ff,tf;try{const If=Bf.TJGU(this.__wbg_ptr);return ff=If[0],tf=If[1],sf(If[0],If[1])}finally{Bf.NAux(ff,tf,1)}}re(){return Bf.fUnl(this.__wbg_ptr)>>>0}le(){return Bf.VOtg(this.__wbg_ptr)>>>0}me(){let ff,tf;try{const If=Bf.qbHT(this.__wbg_ptr);return ff=If[0],tf=If[1],sf(If[0],If[1])}finally{Bf.NAux(ff,tf,1)}}ve(){const ff=Bf.Yd5R(this.__wbg_ptr);var tf=Ef(ff[0],ff[1]).slice();return Bf.NAux(ff[0],4*ff[1],4),tf}We(){const ff=Bf.zFSo(this.__wbg_ptr);var tf,If,bf=(tf=ff[0],If=ff[1],tf>>>=0,df().subarray(tf/8,tf/8+If)).slice();return Bf.NAux(ff[0],8*ff[1],8),bf}SL(){return Bf.iuZ3(this.__wbg_ptr)>>>0}BE(ff){const tf=Bf.QGeX(this.__wbg_ptr,ff);if(tf[1])throw Jf(tf[0])}HE(){Bf.qXU7(this.__wbg_ptr)}td(){Bf.BqUX(this.__wbg_ptr)}On(){const ff=Bf.towD(this.__wbg_ptr);if(ff[1])throw Jf(ff[0])}ec(){return Bf.LIGF(this.__wbg_ptr)>>>0}Za(){const ff=Bf.qJd3(this.__wbg_ptr);if(ff[1])throw Jf(ff[0])}ac(ff,tf){const If=Bf.Yyuj(this.__wbg_ptr,ff,tf);if(If[1])throw Jf(If[0])}cc(ff){let tf,If;try{const Lf=Bf.ahGr(this.__wbg_ptr,ff);var bf=Lf[0],ef=Lf[1];if(Lf[3])throw bf=0,ef=0,Jf(Lf[2]);return tf=bf,If=ef,sf(bf,ef)}finally{Bf.NAux(tf,If,1)}}fs(ff){return Bf.GgSr(this.__wbg_ptr,ff)>>>0}ns(ff){return Bf.ISZ9(this.__wbg_ptr,ff)>>>0}In(){const ff=Bf.Xlna(this.__wbg_ptr);var tf=Ef(ff[0],ff[1]).slice();return Bf.NAux(ff[0],4*ff[1],4),tf}us(){return 0!==Bf.dKAu(this.__wbg_ptr)}constructor(ff,tf,If,bf,ef,Lf){const Ef=Uf(ff,Bf.Xm6t,Bf.Nbou),af=Qf,sf=wf(tf,Bf.Xm6t),Df=Qf,zf=function(ff,tf){const If=tf(8*ff.length,8)>>>0;return df().set(ff,If/8),Qf=ff.length,If}(If,Bf.Xm6t),uf=Qf,Xf=wf(bf,Bf.Xm6t),of=Qf,Cf=wf(ef,Bf.Xm6t),rf=Qf,Tf=Bf.iWef(Ef,af,sf,Df,zf,uf,Xf,of,Cf,rf,Lf);if(Tf[2])throw Jf(Tf[1]);return this.__wbg_ptr=Tf[0],nf.register(this,this.__wbg_ptr,this),this}As(){let ff,tf;try{const If=Bf.uagn(this.__wbg_ptr);return ff=If[0],tf=If[1],sf(If[0],If[1])}finally{Bf.NAux(ff,tf,1)}}ID(ff,tf){const If=Uf(ff,Bf.Xm6t,Bf.Nbou),bf=Qf,ef=wf(tf,Bf.Xm6t),Lf=Qf,nf=Bf.DvjP(this.__wbg_ptr,If,bf,ef,Lf);if(nf[1])throw Jf(nf[0])}dD(){return Bf.LlUA(this.__wbg_ptr)>>>0}cD(){return Bf.fil8(this.__wbg_ptr)>>>0}md(){return Bf.z1wy(this.__wbg_ptr)>>>0}en(){return Bf.XUkb(this.__wbg_ptr)>>>0}warnings(){let ff,tf;try{const If=Bf.ot6i(this.__wbg_ptr);return ff=If[0],tf=If[1],sf(If[0],If[1])}finally{Bf.NAux(ff,tf,1)}}}function bf(ff,tf){const If=Uf(ff,Bf.Xm6t,Bf.Nbou),bf=Qf,ef=Bf.yO7s(If,bf,tf);if(ef[1])throw Jf(ef[0])}function ef(){Bf.Iw4q()}function Lf(){return{__proto__:null,ZxhK:{__proto__:null,dbkW:function(ff,tf){return function(ff){Cf===of.length&&of.push(of.length+1);const tf=Cf;return Cf=of[tf],of[tf]=ff,tf}(Error(sf(ff,tf)))},Y1JK:function(ff,tf){throw new Error(sf(ff,tf))},puXm:function(ff,tf){console.error(sf(ff,tf))}}}}Symbol.dispose&&(If.prototype[Symbol.dispose]=If.prototype.free);const nf="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((ff=>Bf.pw4M(ff,1)));function Ef(ff,tf){return ff>>>=0,zf().subarray(ff/4,ff/4+tf)}let af=null;function df(){return null!==af&&0!==af.byteLength||(af=new Float64Array(Bf.memory.buffer)),af}function sf(ff,tf){return function(ff,tf){Of+=tf,Of>=Tf&&(rf=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),rf.decode(),Of=tf);return rf.decode(Xf().subarray(ff,ff+tf))}(ff>>>0,tf)}let Df=null;function zf(){return null!==Df&&0!==Df.byteLength||(Df=new Uint32Array(Bf.memory.buffer)),Df}let uf=null;function Xf(){return null!==uf&&0!==uf.byteLength||(uf=new Uint8Array(Bf.memory.buffer)),uf}let of=new Array(1024).fill(void 0);of.push(void 0,null,!0,!1);let Cf=of.length;function wf(ff,tf){const If=tf(4*ff.length,4)>>>0;return zf().set(ff,If/4),Qf=ff.length,If}function Uf(ff,tf,If){if(void 0===If){const If=kf.encode(ff),bf=tf(If.length,1)>>>0;return Xf().subarray(bf,bf+If.length).set(If),Qf=If.length,bf}let bf=ff.length,ef=tf(bf,1)>>>0;const Lf=Xf();let nf=0;for(;nf<bf;nf++){const tf=ff.charCodeAt(nf);if(tf>127)break;Lf[ef+nf]=tf}if(nf!==bf){0!==nf&&(ff=ff.slice(nf)),ef=If(ef,bf,bf=nf+3*ff.length,1)>>>0;const tf=Xf().subarray(ef+nf,ef+bf);nf+=kf.encodeInto(ff,tf).written,ef=If(ef,bf,nf,1)>>>0}return Qf=nf,ef}function Jf(ff){const tf=function(ff){return of[ff]}(ff);return function(ff){ff<1028||(of[ff]=Cf,Cf=ff)}(ff),tf}let rf=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});rf.decode();const Tf=2146435072;let Of=0;const kf=new TextEncoder;"encodeInto"in kf||(kf.encodeInto=function(ff,tf){const If=kf.encode(ff);return tf.set(If),{read:ff.length,written:If.length}});let Kf,lf,Bf,Qf=0;function Yf(ff,tf){return lf=ff,Bf=ff.exports,Kf=tf,af=null,Df=null,uf=null,Bf.qIhW(),Bf}function Af(ff){if(void 0!==Bf)return Bf;void 0!==ff&&(Object.getPrototypeOf(ff)===Object.prototype?({module:ff}=ff):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const tf=Lf();ff instanceof WebAssembly.Module||(ff=new WebAssembly.Module(ff));return Yf(new WebAssembly.Instance(ff,tf),ff)}async function Sf(ff){if(void 0!==Bf)return Bf;void 0!==ff&&(Object.getPrototypeOf(ff)===Object.prototype?({module_or_path:ff}=ff):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const tf=Lf();("string"===typeof ff||"function"===typeof Request&&ff instanceof Request||"function"===typeof URL&&ff instanceof URL)&&(ff=fetch(ff));const{instance:If,module:bf}=await async function(ff,tf){if("function"===typeof Response&&ff instanceof Response){if(!ff.ok)throw new Error(`failed to fetch Wasm: ${ff.status} ${ff.statusText} fetching \'${ff.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(ff,tf)}catch(If){if(!function(ff){switch(ff){case"basic":case"cors":case"default":return!0}return!1}(ff.type)||"application/wasm"===ff.headers.get("Content-Type"))throw If;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",If)}const bf=await ff.arrayBuffer();return await WebAssembly.instantiate(bf,tf)}{const If=await WebAssembly.instantiate(ff,tf);return If instanceof WebAssembly.Instance?{instance:If,module:ff}:If}}(await ff,tf);return Yf(If,bf)}let Vf=null,jf=null;function Rf(ff){if(null!==jf)throw jf;if(null===Vf)try{const{memory:If}=Af({module:ff});Vf={wasm:tf,memory:If}}catch(If){throw jf=function(ff,tf){return new Error(`${ff}: ${tf instanceof Error?`${tf.name}: ${tf.message}`:String(tf)}`,{cause:tf})}("instantiate",If),jf}return Vf}function Pf(ff){return ff instanceof Error?ff.message:String(ff)}const yf=0,mf=1,hf=2,vf=3,Nf=4;Error;function Gf(ff){return`the texture module didn\'t load (${Pf(ff)})`}function Zf(ff){return""===ff?[]:ff.split("\\0")}const xf=self;let Mf=null,Wf=null,qf=yf,gf=0;function pf(ff){const tf=performance.now();var If,bf;(ff!==qf||tf-gf>=1e3)&&(qf=ff,gf=tf,xf.postMessage({type:"progress",stage:ff,wasmBytes:null!==(If=null===(bf=Wf)||void 0===bf?void 0:bf.buffer.byteLength)&&void 0!==If?If:0}))}const{FileReaderSync:Ff}=self;function Hf(ff){return(new Ff).readAsDataURL(new Blob([ff],{type:"image/png"}))}function ft(ff,tf){xf.postMessage({type:"sheet",sheet:ff,pixels:tf},[tf.buffer])}function tt(ff){let tf;pf(mf);try{tf=Rf(ff.module)}catch(nf){return void xf.postMessage({type:"failed",reason:Gf(nf),moduleLoad:!0})}Wf=tf.memory,pf(hf);const{assets:If,layerCap:bf,warnings:ef,generator:Lf}=function(ff,tf,If,bf,ef,Lf,nf){var Ef;const{wasm:af,memory:df}=ff,{strings:sf,blocks:Df,numbers:zf,index:uf,armour:Xf}=tf,of=new af.If(sf,Df,zf,uf,Xf,If),Cf=bf.sources.map((ff=>(null===Lf||void 0===Lf||Lf(hf),of.At(ff)))),wf=new Uint32Array(2*bf.sourceOfName.length);for(const[Qf,Yf]of bf.sourceOfName.entries())wf[2*Qf]=Qf,wf[2*Qf+1]=Cf[Yf];of.ID(bf.names,wf),null===Lf||void 0===Lf||Lf(vf),of.ac(ef,null!==(Ef=null===nf||void 0===nf?void 0:nf.layers)&&void 0!==Ef?Ef:0),null===Lf||void 0===Lf||Lf(Nf);const Uf={};for(const[Qf,Yf]of Zf(of.As()).entries())null===Lf||void 0===Lf||Lf(Nf),Uf[Yf]=of.cc(Qf);const Jf={},rf=of.qt(),Tf=new Map;for(const[Qf,Yf]of Zf(of.we()).entries()){const ff=rf[Qf];Tf.has(ff)||(null===Lf||void 0===Lf||Lf(Nf),Tf.set(ff,of.cc(ff))),Jf[Yf]=Tf.get(ff)}of.HE();const Of=Array.from(of.In()),kf=[],Kf=[],lf=(ff,tf)=>new Uint8ClampedArray(df.buffer,ff,tf).slice();if(nf){for(let ff=0;ff<Of.length;ff++)null===Lf||void 0===Lf||Lf(Nf),of.BE(ff),of.On(),kf.push(nf.dataUrl(new Uint8Array(df.buffer,of.md(),of.cD()))),nf.onSheet(ff,lf(of.en(),of.dD()));of.td()}const Bf=of.ec();for(let Qf=Bf;Qf<Bf+of.le();Qf++)null===Lf||void 0===Lf||Lf(Nf),kf.push(of.cc(Qf)),Kf.push(lf(of.ns(Qf),of.fs(Qf)));return{assets:{rotatedBlockTextures:Uf,animatedBlockTextures:Jf,blockAtlasArr:kf,blockAtlasPixels:Kf,armourAtlas:of.cc(of.re()),imagesPerAtlas:Of,blockAtlasWidth:of.SL()},layerCap:of.us()?ef:0,warnings:of.warnings(),generator:of}}(tf,ff.inputs,ff.isDefaultPack,{sources:ff.sources,names:ff.names,sourceOfName:ff.sourceOfName},ff.maxLayerWidth,pf,ff.sheetLayers>0?{layers:ff.sheetLayers,onSheet:ft,dataUrl:Hf}:void 0);Mf=Lf,xf.postMessage({type:"required",assets:If,layerCap:bf,warnings:ef},If.blockAtlasPixels.map((ff=>ff.buffer)))}self.onmessageerror=()=>{xf.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=ff=>{let{data:tf}=ff;try{"required"===tf.type?tt(tf):function(){if(!Mf)throw new Error("No required assets to follow");const{colours:ff,warnings:tf}=function(ff){return ff.Za(),{colours:{blocks:ff.me(),counts:ff.ve(),values:ff.We()},warnings:ff.warnings()}}(Mf);xf.postMessage({type:"optional",...ff,warnings:tf},[ff.counts.buffer,ff.values.buffer])}()}catch(If){const ff=Pf(If),tf=If instanceof WebAssembly.RuntimeError?`wasm trapped (${ff})`:ff;xf.postMessage({type:"failed",reason:tf,stack:If instanceof Error?If.stack:void 0})}}})();', "Worker", void 0, If.p + "generation.worker.db52fd6e.worker.js")
     }
-    var Rr = or(3050),
-      gr = or(39543),
-      Xr = or(8829);
-    let nr = null;
+    var af = If(3091),
+      df = If(39553),
+      sf = If(8754);
+    let Df = null;
 
-    function Sr() {
-      return nr ??= (async () => (0, gr.b)((() => (0, Rr.F)(new URL(new URL(new or.U(or(39547)).href, globalThis.location?.href).href), (0, Xr.b)("bloxd_wasm_textures", "optional")))))().catch((rr => {
-        throw function(rr, Wr) {
-          return new Error(`${rr}: ${Wr instanceof Error?`${Wr.name}: ${Wr.message}`:String(Wr)}`, {
-            cause: Wr
+    function zf() {
+      return Df ??= (async () => (0, df.e)((() => (0, af.C)(new URL(new URL(new If.U(If(39560)).href, globalThis.location?.href).href), (0, sf.e)("bloxd_wasm_textures", "optional")))))().catch((ff => {
+        throw function(ff, tf) {
+          return new Error(`${ff}: ${tf instanceof Error?`${tf.name}: ${tf.message}`:String(tf)}`, {
+            cause: tf
           })
-        }((0, Rr.K)(rr), rr)
-      })), nr
+        }((0, af.G)(ff), ff)
+      })), Df
     }
-    var Er = or(3042),
-      Br = (or(37161), or(5578), or(5576));
-    or(2136), or(39532), or(39539);
-    or(949);
+    var uf = If(3087),
+      Xf = (If(37167), If(5523), If(5520));
+    If(2200), If(39541), If(39544);
+    If(987);
 
-    function Nr() {
+    function of() {
       return "undefined" === typeof WebAssembly
     }
-    var Ur = or(5593),
-      zr = or(5585),
-      Dr = or(5550);
+    var Cf = If(5534),
+      wf = If(5532),
+      Uf = If(5506);
 
-    function pr(rr) {
-      return "" === rr ? [] : rr.split("\0")
+    function Jf(ff) {
+      return "" === ff ? [] : ff.split("\0")
     }
 
-    function Kr(rr) {
-      if ("" !== rr)
-        for (const Wr of rr.split("\n")) console.error(Wr)
+    function rf(ff) {
+      if ("" !== ff)
+        for (const tf of ff.split("\n")) console.error(tf)
     }
 
-    function Lr(rr, Wr) {
-      return async function(rr, Wr) {
-        const or = Object.keys(rr),
-          mr = [],
-          xr = new Map,
-          Vr = new Uint32Array(or.length);
-        for (const [Zr, dr] of or.entries()) {
+    function Tf(ff, tf) {
+      return async function(ff, tf) {
+        const If = Object.keys(ff),
+          bf = [],
+          ef = new Map,
+          Lf = new Uint32Array(If.length);
+        for (const [nf, Ef] of If.entries()) {
           const {
-            url: Wr
-          } = rr[dr];
-          xr.has(Wr) || (xr.set(Wr, mr.length), mr.push(Wr)), Vr[Zr] = xr.get(Wr)
+            url: tf
+          } = ff[Ef];
+          ef.has(tf) || (ef.set(tf, bf.length), bf.push(tf)), Lf[nf] = ef.get(tf)
         }
         return {
-          sources: await Wr(mr),
-          names: or.join("\0"),
-          sourceOfName: Vr
+          sources: await tf(bf),
+          names: If.join("\0"),
+          sourceOfName: Lf
         }
-      }(rr, (async rr => {
-        const or = await async function(rr, Wr) {
-          const or = new AbortController,
-            mr = () => {
-              or.abort()
+      }(ff, (async ff => {
+        const If = await async function(ff, tf) {
+          const If = new AbortController,
+            bf = () => {
+              If.abort()
             };
-          Wr.addEventListener("abort", mr);
+          tf.addEventListener("abort", bf);
           try {
-            const Wr = await Promise.all(rr.map((async rr => {
+            const tf = await Promise.all(ff.map((async ff => {
               try {
-                const Wr = await fetch(rr, {
-                  signal: or.signal
+                const tf = await fetch(ff, {
+                  signal: If.signal
                 });
-                if (!Wr.ok) throw new Error(`HTTP ${Wr.status}`);
-                return [rr, await Wr.blob()]
-              } catch (Wr) {
-                throw or.abort(), new Ur.o(Ur.k.Fetch, `fetching ${rr} failed: ${(0,zr.e)(Wr)}`)
+                if (!tf.ok) throw new Error(`HTTP ${tf.status}`);
+                return [ff, await tf.blob()]
+              } catch (tf) {
+                throw If.abort(), new Cf.j(Cf.g.Fetch, `fetching ${ff} failed: ${(0,wf.h)(tf)}`)
               }
             })));
-            return new Map(Wr)
+            return new Map(tf)
           } finally {
-            Wr.removeEventListener("abort", mr)
+            tf.removeEventListener("abort", bf)
           }
-        }(rr.filter((rr => !rr.startsWith("data:"))), Wr);
-        return Promise.all(rr.map((rr => {
-          var Wr;
-          return (0, Dr.g)(null !== (Wr = or.get(rr)) && void 0 !== Wr ? Wr : rr)
+        }(ff.filter((ff => !ff.startsWith("data:"))), tf);
+        return Promise.all(ff.map((ff => {
+          var tf;
+          return (0, Uf.d)(null !== (tf = If.get(ff)) && void 0 !== tf ? tf : ff)
         })))
       }))
     }
 
-    function lr(rr, Wr) {
-      const or = Ur.o.from(rr, Wr ? Ur.k.Optional : Ur.k.Error);
-      return or.code !== Ur.k.Fetch && or.code !== Ur.k.Error && (0, Br.f)(or.message), or
+    function Of(ff, tf) {
+      const If = Cf.j.from(ff, tf ? Cf.g.Optional : Cf.g.Error);
+      return If.code !== Cf.g.Fetch && If.code !== Cf.g.Error && (0, Xf.g)(If.message), If
     }
 
-    function Qr(rr) {
-      return rr.message ? new Error(`the texture worker failed: ${rr.message}`) : new Ur.o(Ur.k.Load, "the texture worker failed to start")
+    function kf(ff) {
+      return ff.message ? new Error(`the texture worker failed: ${ff.message}`) : new Cf.j(Cf.g.Load, "the texture worker failed to start")
     }
-    class Fr {
-      constructor(rr) {
-        this.worker = rr, this.failure = void 0, this.abandonStep = null, rr.addEventListener("error", (rr => {
-          rr.preventDefault(), this.failure ??= Qr(rr)
+    class Kf {
+      constructor(ff) {
+        this.worker = ff, this.failure = void 0, this.abandonStep = null, ff.addEventListener("error", (ff => {
+          ff.preventDefault(), this.failure ??= kf(ff)
         }))
       }
-      static async generateRequired(rr, Wr, or, Vr) {
-        let Zr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ur.c,
-          Rr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const gr = function() {
-          if (Nr()) return "this browser has no WebAssembly";
-          const rr = (0, Er.r)();
-          return "compile" === rr || "instantiate" === rr ? `the core wasm didn't load here (${(0,Er.k)()})` : null
+      static async generateRequired(ff, tf, If, Lf) {
+        let nf = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Cf.b,
+          af = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const df = function() {
+          if (of()) return "this browser has no WebAssembly";
+          const ff = (0, uf.n)();
+          return "compile" === ff || "instantiate" === ff ? `the core wasm didn't load here (${(0,uf.i)()})` : null
         }();
-        if (null !== gr) throw lr(new Ur.o(Ur.k.Load, gr), !1);
-        let Xr;
-        const nr = new AbortController;
+        if (null !== df) throw Of(new Cf.j(Cf.g.Load, df), !1);
+        let sf;
+        const Df = new AbortController;
         try {
-          Xr = new Fr(function() {
+          sf = new Kf(function() {
             try {
-              return new dr
-            } catch (rr) {
-              throw new Ur.o(Ur.k.Load, `the texture worker failed to start: ${(0,zr.e)(rr)}`)
+              return new Ef
+            } catch (ff) {
+              throw new Cf.j(Cf.g.Load, `the texture worker failed to start: ${(0,wf.h)(ff)}`)
             }
           }());
-          const gr = Sr().catch((rr => {
-              throw new Ur.o(Ur.k.Load, function(rr) {
-                return `the texture module didn't load (${(0,zr.e)(rr)})`
-              }(rr))
+          const df = zf().catch((ff => {
+              throw new Cf.j(Cf.g.Load, function(ff) {
+                return `the texture module didn't load (${(0,wf.h)(ff)})`
+              }(ff))
             })),
-            Er = (async () => {
-              const Vr = function(rr, Wr, or) {
-                const mr = [],
-                  xr = new Map,
-                  Vr = rr => {
-                    let Wr = xr.get(rr);
-                    return void 0 === Wr && (Wr = mr.length, mr.push(rr), xr.set(rr, Wr)), Wr
+            uf = (async () => {
+              const Lf = function(ff, tf, If) {
+                const bf = [],
+                  ef = new Map,
+                  Lf = ff => {
+                    let tf = ef.get(ff);
+                    return void 0 === tf && (tf = bf.length, bf.push(ff), ef.set(ff, tf)), tf
                   },
-                  Zr = [],
-                  dr = [],
-                  Rr = new Map,
-                  gr = (rr, Wr) => {
-                    const or = "object" === typeof rr && null !== rr && "animTextures" in rr ? rr.animTextures : void 0;
-                    if (!Array.isArray(or) || !or.every((rr => "string" === typeof rr))) throw new Error(`Block ${Wr} has textureInfo the encoding doesn't cover`);
-                    Zr.push(or.length, ...or.map(Vr))
+                  nf = [],
+                  Ef = [],
+                  af = new Map,
+                  df = (ff, tf) => {
+                    const If = "object" === typeof ff && null !== ff && "animTextures" in ff ? ff.animTextures : void 0;
+                    if (!Array.isArray(If) || !If.every((ff => "string" === typeof ff))) throw new Error(`Block ${tf} has textureInfo the encoding doesn't cover`);
+                    nf.push(If.length, ...If.map(Lf))
                   };
-                let Xr = 0;
-                for (const Er in rr) {
-                  const Wr = rr[Er];
-                  Zr.push(Vr(Er));
-                  const or = (Wr.transTex ? 1 : 0) | (Wr.ES ? 2 : 0) | (Wr.particlesIgnoreBlack ? 4 : 0),
-                    mr = "string" === typeof Wr.itemTexture ? Vr(Wr.itemTexture) : 4294967295,
-                    xr = `${or},${mr}`,
-                    nr = Wr.textureInfo,
-                    Sr = Rr.get(nr);
-                  if ((null === Sr || void 0 === Sr ? void 0 : Sr.fields) !== xr)
-                    if (Rr.set(nr, {
-                        entry: Xr++,
-                        fields: xr
-                      }), Zr.push(1, or, mr), "string" === typeof nr) Zr.push(1, Vr(nr));
-                    else if (Array.isArray(nr)) {
-                    Zr.push(3, nr.length);
-                    for (const rr of nr) "string" === typeof rr ? Zr.push(0, Vr(rr)) : "number" === typeof rr ? (Zr.push(2, dr.length), dr.push(rr)) : (Zr.push(1), gr(rr, Er))
-                  } else nr ? (Zr.push(2), gr(nr, Er)) : Zr.push(0);
-                  else Zr.push(0, Sr.entry), Xr++
+                let sf = 0;
+                for (const uf in ff) {
+                  const tf = ff[uf];
+                  nf.push(Lf(uf));
+                  const If = (tf.transTex ? 1 : 0) | (tf.sD ? 2 : 0) | (tf.particlesIgnoreBlack ? 4 : 0),
+                    bf = "string" === typeof tf.itemTexture ? Lf(tf.itemTexture) : 4294967295,
+                    ef = `${If},${bf}`,
+                    Df = tf.textureInfo,
+                    zf = af.get(Df);
+                  if ((null === zf || void 0 === zf ? void 0 : zf.fields) !== ef)
+                    if (af.set(Df, {
+                        entry: sf++,
+                        fields: ef
+                      }), nf.push(1, If, bf), "string" === typeof Df) nf.push(1, Lf(Df));
+                    else if (Array.isArray(Df)) {
+                    nf.push(3, Df.length);
+                    for (const ff of Df) "string" === typeof ff ? nf.push(0, Lf(ff)) : "number" === typeof ff ? (nf.push(2, Ef.length), Ef.push(ff)) : (nf.push(1), df(ff, uf))
+                  } else Df ? (nf.push(2), df(Df, uf)) : nf.push(0);
+                  else nf.push(0, zf.entry), sf++
                 }
-                const nr = [];
-                for (const Er in Wr) nr.push(Vr(Er), Wr[Er]);
-                const Sr = new Uint32Array(or.map(Vr));
+                const Df = [];
+                for (const uf in tf) Df.push(Lf(uf), tf[uf]);
+                const zf = new Uint32Array(If.map(Lf));
                 return {
-                  strings: mr.join("\0"),
-                  blocks: new Uint32Array(Zr),
-                  numbers: new Float64Array(dr),
-                  index: new Uint32Array(nr),
-                  armour: Sr
+                  strings: bf.join("\0"),
+                  blocks: new Uint32Array(nf),
+                  numbers: new Float64Array(Ef),
+                  index: new Uint32Array(Df),
+                  armour: zf
                 }
-              }(rr, Wr, mr.d.map(xr.i));
+              }(ff, tf, bf.e.map(ef.i));
               return {
-                inputs: Vr,
-                sources: await Lr(or, nr.signal)
+                inputs: Lf,
+                sources: await Tf(If, Df.signal)
               }
             })(),
-            [Br, {
-              inputs: Nr,
-              sources: Dr
-            }] = await Promise.all([gr, Er]),
-            pr = [Nr.blocks.buffer, Nr.numbers.buffer, Nr.index.buffer, Nr.armour.buffer, Dr.sourceOfName.buffer];
-          for (const rr of Dr.sources) pr.push(rr.buffer);
-          const lr = [],
+            [Xf, {
+              inputs: of,
+              sources: Uf
+            }] = await Promise.all([df, uf]),
+            Jf = [of.blocks.buffer, of.numbers.buffer, of.index.buffer, of.armour.buffer, Uf.sourceOfName.buffer];
+          for (const ff of Uf.sources) Jf.push(ff.buffer);
+          const Of = [],
             {
-              assets: Qr,
-              layerCap: ar,
-              warnings: Cr
-            } = await Xr.request({
+              assets: kf,
+              layerCap: lf,
+              warnings: Bf
+            } = await sf.request({
               type: "required",
-              module: Br,
-              inputs: Nr,
-              isDefaultPack: Vr,
-              maxLayerWidth: Zr,
-              sheetLayers: Rr,
-              ...Dr
-            }, pr, ((rr, Wr) => {
-              lr[rr] = Wr
+              module: Xf,
+              inputs: of,
+              isDefaultPack: Lf,
+              maxLayerWidth: nf,
+              sheetLayers: af,
+              ...Uf
+            }, Jf, ((ff, tf) => {
+              Of[ff] = tf
             }));
-          return Rr > 0 && (Qr.blockAtlasPixels = function(rr, Wr) {
-            const or = [];
-            for (let mr = 0; mr < Wr; mr++) {
-              const xr = rr[mr];
-              if (void 0 === xr) throw new Error(`the texture worker's sheet ${mr} of ${Wr} didn't arrive`);
-              or.push(xr)
+          return af > 0 && (kf.blockAtlasPixels = function(ff, tf) {
+            const If = [];
+            for (let bf = 0; bf < tf; bf++) {
+              const ef = ff[bf];
+              if (void 0 === ef) throw new Error(`the texture worker's sheet ${bf} of ${tf} didn't arrive`);
+              If.push(ef)
             }
-            return or
-          }(lr, Qr.imagesPerAtlas.length)), Kr(Cr), {
-            assets: Qr,
-            layerCap: ar,
-            worker: Xr
+            return If
+          }(Of, kf.imagesPerAtlas.length)), rf(Bf), {
+            assets: kf,
+            layerCap: lf,
+            worker: sf
           }
-        } catch (Dr) {
-          var Br;
-          throw nr.abort(), null === (Br = Xr) || void 0 === Br || Br.terminate(), lr(Dr, !1)
+        } catch (Uf) {
+          var Xf;
+          throw Df.abort(), null === (Xf = sf) || void 0 === Xf || Xf.terminate(), Of(Uf, !1)
         }
       }
       async generateOptional() {
-        let rr;
+        let ff;
         try {
-          rr = await this.request({
+          ff = await this.request({
             type: "optional"
           }, [])
-        } catch (Wr) {
-          throw lr(Wr, !0)
+        } catch (tf) {
+          throw Of(tf, !0)
         } finally {
           this.terminate()
         }
-        return Kr(rr.warnings),
-          function(rr) {
+        return rf(ff.warnings),
+          function(ff) {
             let {
-              blocks: Wr,
-              counts: or,
-              values: mr
-            } = rr;
-            const xr = {};
-            let Vr = 0;
-            for (const [Zr, dr] of pr(Wr).entries()) {
-              const rr = [];
-              for (let Wr = 0; Wr < or[Zr]; Wr++, Vr += 3) rr.push([mr[Vr], mr[Vr + 1], mr[Vr + 2]]);
-              xr[dr] = rr
+              blocks: tf,
+              counts: If,
+              values: bf
+            } = ff;
+            const ef = {};
+            let Lf = 0;
+            for (const [nf, Ef] of Jf(tf).entries()) {
+              const ff = [];
+              for (let tf = 0; tf < If[nf]; tf++, Lf += 3) ff.push([bf[Lf], bf[Lf + 1], bf[Lf + 2]]);
+              ef[Ef] = ff
             }
-            return xr
-          }(rr)
+            return ef
+          }(ff)
       }
       terminate() {
-        var rr;
-        this.worker.terminate(), null === (rr = this.abandonStep) || void 0 === rr || rr.call(this)
+        var ff;
+        this.worker.terminate(), null === (ff = this.abandonStep) || void 0 === ff || ff.call(this)
       }
-      request(rr, Wr, or) {
-        return new Promise(((mr, xr) => {
-          if (void 0 !== this.failure) return void xr(this.failure);
-          let Vr = Ur.r.None,
-            Zr = 0,
-            dr = null;
-          const Rr = () => {
-            var rr;
-            null === (rr = dr) || void 0 === rr || rr.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+      request(ff, tf, If) {
+        return new Promise(((bf, ef) => {
+          if (void 0 !== this.failure) return void ef(this.failure);
+          let Lf = Cf.n.None,
+            nf = 0,
+            Ef = null;
+          const af = () => {
+            var ff;
+            null === (ff = Ef) || void 0 === ff || ff.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
           };
           this.abandonStep = () => {
-            Rr(), xr(new Error("the texture worker was terminated"))
-          }, this.worker.onmessage = Wr => {
+            af(), ef(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = tf => {
             let {
-              data: gr
-            } = Wr;
-            var Xr;
-            if ("progress" === gr.type) return Vr = gr.stage, Zr = gr.wasmBytes, void(null === (Xr = dr) || void 0 === Xr || Xr.restart(Vr === Ur.r.Generating ? Ur.g : Ur.j));
-            "sheet" === gr.type && or ? or(gr.sheet, gr.pixels) : (Rr(), "failed" === gr.type ? xr(gr.moduleLoad ? new Ur.o(Ur.k.Load, gr.reason) : function(rr, Wr) {
+              data: df
+            } = tf;
+            var sf;
+            if ("progress" === df.type) return Lf = df.stage, nf = df.wasmBytes, void(null === (sf = Ef) || void 0 === sf || sf.restart(Lf === Cf.n.Generating ? Cf.d : Cf.e));
+            "sheet" === df.type && If ? If(df.sheet, df.pixels) : (af(), "failed" === df.type ? ef(df.moduleLoad ? new Cf.j(Cf.g.Load, df.reason) : function(ff, tf) {
               let {
-                reason: or,
-                stack: mr
-              } = rr;
-              const xr = new Error(ar(or, Wr));
-              void 0 !== mr && (xr.stack = mr);
-              return xr
-            }(gr, Zr)) : gr.type !== rr.type ? xr(new Error(`the texture worker answered ${gr.type} to ${rr.type}`)) : mr(gr))
-          }, this.worker.onerror = rr => {
-            Rr(), xr(Qr(rr))
+                reason: If,
+                stack: bf
+              } = ff;
+              const ef = new Error(lf(If, tf));
+              void 0 !== bf && (ef.stack = bf);
+              return ef
+            }(df, nf)) : df.type !== ff.type ? ef(new Error(`the texture worker answered ${df.type} to ${ff.type}`)) : bf(df))
+          }, this.worker.onerror = ff => {
+            af(), ef(kf(ff))
           }, this.worker.onmessageerror = () => {
-            Rr(), xr(new Error("the texture worker's answer couldn't be read"))
+            af(), ef(new Error("the texture worker's answer couldn't be read"))
           };
           try {
-            this.worker.postMessage(rr, Wr), dr = (0, Ur.u)((() => {
-              Rr();
-              const Wr = new Ur.o("required" === rr.type ? `${Ur.k.Stalled}${Vr}` : Ur.k.Optional, ar("the texture worker stopped responding", Zr));
-              xr(Wr)
+            this.worker.postMessage(ff, tf), Ef = (0, Cf.r)((() => {
+              af();
+              const tf = new Cf.j("required" === ff.type ? `${Cf.g.Stalled}${Lf}` : Cf.g.Optional, lf("the texture worker stopped responding", nf));
+              ef(tf)
             }))
-          } catch (gr) {
-            Rr(), xr(gr)
+          } catch (df) {
+            af(), ef(df)
           }
         }))
       }
     }
 
-    function ar(rr, Wr) {
-      return Wr > 0 ? `${rr}, its module's memory ${Math.round(Wr/2**20)} MiB` : rr
+    function lf(ff, tf) {
+      return tf > 0 ? `${ff}, its module's memory ${Math.round(tf/2**20)} MiB` : ff
     }
   },
-  39532: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      c: () => xr,
-      e: () => Vr
+  39541: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf,
+      f: () => ef,
+      g: () => Lf
     });
-    const mr = 1024,
-      xr = 1024 * mr;
+    const bf = 1024,
+      ef = 1024 * bf;
 
-    function Vr(rr) {
-      return (rr / xr).toFixed(1)
+    function Lf(ff) {
+      return (ff / ef).toFixed(1)
     }
   },
-  39539: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      g: () => Vr,
-      j: () => gr
+  39544: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef,
+      d: () => Lf,
+      f: () => df
     });
-    var mr = or(8);
-    const xr = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var bf = If(6);
+    const ef = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function Vr(rr) {
-      if (rr instanceof WebAssembly.RuntimeError) return !0;
-      const Wr = rr instanceof Error ? rr.stack : void 0;
-      return "string" === typeof Wr && xr.test(Wr)
+    function Lf(ff) {
+      if (ff instanceof WebAssembly.RuntimeError) return !0;
+      const tf = ff instanceof Error ? ff.stack : void 0;
+      return "string" === typeof tf && ef.test(tf)
     }
-    const Zr = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const nf = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function dr(rr) {
-      var Wr;
-      let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(rr instanceof Error) || !Zr.test(rr.message)) return {};
-      if (!("detached" in or)) return {
+    function Ef(ff) {
+      var tf;
+      let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(ff instanceof Error) || !nf.test(ff.message)) return {};
+      if (!("detached" in If)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, mr.T)(null === (Wr = (0, mr.O)(or, "detached")) || void 0 === Wr ? void 0 : Wr.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, bf.W)(null === (tf = (0, bf.N)(If, "detached")) || void 0 === tf ? void 0 : tf.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const Rr = 500;
+    const af = 500;
 
-    function gr(rr) {
-      let Wr = "[object Object]";
+    function df(ff) {
+      let tf = "[object Object]";
       try {
-        Wr = String(rr)
+        tf = String(ff)
       } catch {}
-      if ("[object Object]" !== Wr) return Wr;
+      if ("[object Object]" !== tf) return tf;
       try {
-        var or, mr;
-        return null !== (or = null === (mr = JSON.stringify(rr)) || void 0 === mr ? void 0 : mr.slice(0, Rr)) && void 0 !== or ? or : Wr
+        var If, bf;
+        return null !== (If = null === (bf = JSON.stringify(ff)) || void 0 === bf ? void 0 : bf.slice(0, af)) && void 0 !== If ? If : tf
       } catch {
-        return Wr
+        return tf
       }
     }
   },
-  39525: rr => {
-    rr.exports = function(rr, Wr, or, mr) {
-      var xr = self || window;
+  39537: ff => {
+    ff.exports = function(ff, tf, If, bf) {
+      var ef = self || window;
       try {
         try {
-          var Vr;
+          var Lf;
           try {
-            Vr = new xr.Blob([rr])
-          } catch (gr) {
-            (Vr = new(xr.BlobBuilder || xr.WebKitBlobBuilder || xr.MozBlobBuilder || xr.MSBlobBuilder)).append(rr), Vr = Vr.getBlob()
+            Lf = new ef.Blob([ff])
+          } catch (df) {
+            (Lf = new(ef.BlobBuilder || ef.WebKitBlobBuilder || ef.MozBlobBuilder || ef.MSBlobBuilder)).append(ff), Lf = Lf.getBlob()
           }
-          var Zr = xr.URL || xr.webkitURL,
-            dr = Zr.createObjectURL(Vr),
-            Rr = new xr[Wr](dr, or);
-          return Zr.revokeObjectURL(dr), Rr
-        } catch (gr) {
-          return new xr[Wr]("data:application/javascript,".concat(encodeURIComponent(rr)), or)
+          var nf = ef.URL || ef.webkitURL,
+            Ef = nf.createObjectURL(Lf),
+            af = new ef[tf](Ef, If);
+          return nf.revokeObjectURL(Ef), af
+        } catch (df) {
+          return new ef[tf]("data:application/javascript,".concat(encodeURIComponent(ff)), If)
         }
-      } catch (gr) {
-        if (!mr) throw Error("Inline worker is not supported");
-        return new xr[Wr](mr, or)
+      } catch (df) {
+        if (!bf) throw Error("Inline worker is not supported");
+        return new ef[tf](bf, If)
       }
     }
   },
-  39547: (rr, Wr, or) => {
-    rr.exports = or.p + "static/media/bloxd_wasm_textures_bg.921868d24dfcfd1b3e6e.wasm"
+  39560: (ff, tf, If) => {
+    ff.exports = If.p + "static/media/bloxd_wasm_textures_bg.640d4cabd416e88b0102.wasm"
   },
-  39543: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr,
-      d: () => gr,
-      f: () => Xr,
-      j: () => Vr
+  39553: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => af,
+      f: () => df,
+      j: () => sf,
+      k: () => Lf
     });
-    var mr = or(3063);
-    let xr = null;
+    var bf = If(3101);
+    let ef = null;
 
-    function Vr() {
-      if (null === xr) {
-        const rr = (0, mr.k)((rr => {
-          rr()
+    function Lf() {
+      if (null === ef) {
+        const ff = (0, bf.g)((ff => {
+          ff()
         }));
-        xr = {
-          core: rr,
-          optional: rr
+        ef = {
+          core: ff,
+          optional: ff
         }
       }
     }
 
-    function Zr(rr) {
-      return (0, mr.k)((Wr => {
-        const or = () => {
-          Wr()
+    function nf(ff) {
+      return (0, bf.g)((tf => {
+        const If = () => {
+          tf()
         };
-        (0, mr.s)(rr, or, or)
+        (0, bf.s)(ff, If, If)
       }))
     }
 
-    function dr(rr, Wr) {
-      return (0, mr.k)(((or, xr) => {
-        const Vr = () => {
-          let rr;
+    function Ef(ff, tf) {
+      return (0, bf.g)(((If, ef) => {
+        const Lf = () => {
+          let ff;
           try {
-            rr = Wr()
-          } catch (Vr) {
-            return void xr(Vr)
-          }(0, mr.s)(rr, or, xr)
+            ff = tf()
+          } catch (Lf) {
+            return void ef(Lf)
+          }(0, bf.s)(ff, If, ef)
         };
-        (0, mr.s)(rr, Vr, Vr)
+        (0, bf.s)(ff, Lf, Lf)
       }))
     }
 
-    function Rr(rr) {
-      if (null === xr) return rr();
-      const Wr = dr(xr.core, rr);
-      return xr.core = Zr(Wr), Wr
+    function af(ff) {
+      if (null === ef) return ff();
+      const tf = Ef(ef.core, ff);
+      return ef.core = nf(tf), tf
     }
 
-    function gr(rr) {
-      if (null === xr) return rr();
-      const Wr = xr.optional,
-        or = dr((0, mr.k)((rr => {
-          const or = () => {
-              rr()
+    function df(ff) {
+      if (null === ef) return ff();
+      const tf = ef.optional,
+        If = Ef((0, bf.g)((ff => {
+          const If = () => {
+              ff()
             },
-            Vr = () => {
-              (0, mr.s)((0, mr.k)((rr => {
-                const Wr = () => {
-                  const or = xr?.core;
-                  if (void 0 === or) return void rr();
-                  const Vr = () => {
-                    xr?.core === or ? rr() : Wr()
+            Lf = () => {
+              (0, bf.s)((0, bf.g)((ff => {
+                const tf = () => {
+                  const If = ef?.core;
+                  if (void 0 === If) return void ff();
+                  const Lf = () => {
+                    ef?.core === If ? ff() : tf()
                   };
-                  (0, mr.s)(or, Vr, Vr)
+                  (0, bf.s)(If, Lf, Lf)
                 };
-                Wr()
-              })), or, or)
+                tf()
+              })), If, If)
             };
-          (0, mr.s)(Wr, Vr, Vr)
-        })), rr);
-      return xr.optional = Zr(or), or
+          (0, bf.s)(tf, Lf, Lf)
+        })), ff);
+      return ef.optional = nf(If), If
     }
 
-    function Xr() {
-      return null !== xr
+    function sf() {
+      return null !== ef
     }
   },
-  8829: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr
+  8754: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => nf
     });
-    var mr = or(3050);
-    const xr = {
-      bloxd_wasm: () => "a4c8704d29adfe0267e0d96530255885e198ec98940fa77e2aada430fbeacac3",
-      bloxd_wasm_client: () => "f830db2978ff6e58442eac4451b738b397013b41d2ea31cf3e49b66e2805757c",
-      bloxd_wasm_workers: () => "d1c52f34cc3f61aa7fae0ff5a866b0c43048422278f6387b9b910ac365b42b1f",
-      bloxd_wasm_models: () => "cc7a643c5649f6b29d2909e5d466e4576ce85365d3a693d25aa54e80e84a7952",
-      bloxd_wasm_webgpu: () => "a9b512bc8af0c995dd60b7c6475234bc72ddbdb19cc863e7885f074154aa799a",
-      bloxd_wasm_webgl: () => "aab589f7da56b5d09194fde2394bf9858eba8dac450560cf446b6d334cb0810e",
-      bloxd_wasm_webgl1: () => "f7df82f92f47441651e1e9df846117eeaa872aff64e72190b8506ebc7607de77",
-      bloxd_wasm_replay: () => "028e21db483a3e4bfa47cb07774b46a3d09b4b99f6c9e1b29031c305fa11559f",
-      bloxd_wasm_recorder: () => "0654b66492573bbd40e15fa85c311ff64969f0a131b872f1cc27e83d5230e88a",
-      bloxd_wasm_anim: () => "80ed336a09d71f06d680fd19a0c6f42a14c9ed7b4654129372c3ceaebe1db57f",
-      bloxd_wasm_textures: () => "e9d2e6ace2397773fbc010d29109d3ca1412086e83e6ce04ae5995578b106c18",
-      bloxd_wasm_shader_pack: () => "7257f78d4d2bf723e254e12433c400b4416fc4b2570ce0ed7847c6a27629180c"
+    var bf = If(3091);
+    const ef = {
+      bloxd_wasm: () => "42efe12087543225680282b7381b29361ba139b681d4fbe5ff47d8191db287a3",
+      bloxd_wasm_client: () => "49c3ec4dce4952cff658cdc4bf616bd5d3b4f4e713a3667fa598897ed366ebc4",
+      bloxd_wasm_workers: () => "eb64b18c163debb3cf64864c45cbb7bc645d5149074702526944a86b2a222a34",
+      bloxd_wasm_models: () => "c159119937ad5c92a089ac4aaff49085e17bad73fe563891a87f266f10b9577c",
+      bloxd_wasm_webgpu: () => "3de38877f89aaa9c2b623f3d63385f2b5d55eb296183cb3185295cf413330cc6",
+      bloxd_wasm_webgl: () => "90386e8b168c15dcd9213cb470f9ea27575e6a662b3b4656cd4cd34bd2664ad4",
+      bloxd_wasm_webgl1: () => "65218dad76e6aee51c0163041636b2354646515f06c297192f1474cfd2c4a0c2",
+      bloxd_wasm_replay: () => "c32a7f1c92d2ff0dec3132aaaeca6055ec7d70a45ba509d48da6d33a8d79d1f4",
+      bloxd_wasm_recorder: () => "b74096220506ae75770573e56410cbff435e71f14e930b185a28a395cae9c68a",
+      bloxd_wasm_anim: () => "14d6533a7b5453d9c25ee8ae114b8c0c4eeb30c6c22a6e660af3b595a0e5ee16",
+      bloxd_wasm_textures: () => "a696d858432541acb68125e21c4e68826e7d7cc96f271ee7677d0eba33096dae",
+      bloxd_wasm_shader_pack: () => "a3e8dcd68d77d94d4753dba7a7145e9c5dc74c54a40986ab068ffd49dc237c51"
     };
-    var Vr = or(6820);
+    var Lf = If(6818);
 
-    function Zr(rr, Wr) {
-      const or = Object.prototype.hasOwnProperty.call(xr, rr) ? xr[rr]() : void 0;
-      if (void 0 !== or) return {
-        sha256: or,
+    function nf(ff, tf) {
+      const If = Object.prototype.hasOwnProperty.call(ef, ff) ? ef[ff]() : void 0;
+      if (void 0 !== If) return {
+        sha256: If,
         onMismatch: () => {
-          (0, Vr.n)(rr, Wr)
+          (0, Lf.j)(ff, tf)
         },
         onReloaded: () => {
-          (0, Vr.n)(rr, "reload")
+          (0, Lf.j)(ff, "reload")
         }
       };
-      throw new mr.i(`${rr} has no release digest, so this build refuses it`)
+      throw new bf.k(`${ff} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

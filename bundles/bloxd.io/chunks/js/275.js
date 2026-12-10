@@ -1,113 +1,113 @@
 export const id = 275;
 export const ids = [275];
 export const modules = {
-  42200: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr,
-      c: () => Vr
+  42171: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => nf,
+      h: () => Lf
     });
-    var mr = or(2670),
-      xr = or(707);
+    var bf = If(2759),
+      ef = If(743);
 
-    function Vr(rr, Wr) {
-      return null !== rr.gameSource && (0, mr.m)(Wr, rr.gameSource)
+    function Lf(ff, tf) {
+      return null !== ff.gameSource && (0, bf.i)(tf, ff.gameSource)
     }
 
-    function Zr(rr, Wr) {
-      if (null === rr.gameSource || "" === rr.gameSource || null === Wr) return !0;
-      const or = (0, xr.l)(Wr) ? (0, xr.n)(Wr) : null;
-      return null !== or && Vr(rr, or)
+    function nf(ff, tf) {
+      if (null === ff.gameSource || "" === ff.gameSource || null === tf) return !0;
+      const If = (0, ef.l)(tf) ? (0, ef.s)(tf) : null;
+      return null !== If && Lf(ff, If)
     }
   },
-  42154: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => dr
+  42117: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Ef
     });
-    var mr = or(691),
-      xr = or(42157),
-      Vr = or(39946);
-    async function Zr(rr) {
-      const Wr = await (0, xr.h)({
-        Helmet: or(42162),
-        Chestplate: or(42164),
-        Gauntlets: or(42169),
-        Leggings: or(42175),
-        Boots: or(42184)
-      } [mr.c[rr]]);
+    var bf = If(726),
+      ef = If(42122),
+      Lf = If(39944);
+    async function nf(ff) {
+      const tf = await (0, ef.j)({
+        Helmet: If(42131),
+        Chestplate: If(42138),
+        Gauntlets: If(42147),
+        Leggings: If(42154),
+        Boots: If(42161)
+      } [bf.b[ff]]);
       try {
-        return (0, Vr.q)(Wr)
+        return (0, Lf.s)(tf)
       } finally {
-        Wr.close()
+        tf.close()
       }
     }
-    const dr = new class {
+    const Ef = new class {
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr,
-          Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xr.p;
-        this.decode = rr, this.register = Wr, this.decoded = new Map
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf,
+          tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ef.t;
+        this.decode = ff, this.register = tf, this.decoded = new Map
       }
       warm() {
-        for (let rr = 0; rr < mr.c.length; rr++) this.part(rr).catch((Wr => {
-          console.warn(`The grayscale armour ${mr.c[rr]} image didn't decode ahead of use`, Wr)
+        for (let ff = 0; ff < bf.b.length; ff++) this.part(ff).catch((tf => {
+          console.warn(`The grayscale armour ${bf.b[ff]} image didn't decode ahead of use`, tf)
         }))
       }
-      async load(rr, Wr) {
+      async load(ff, tf) {
         const {
-          width: or,
-          height: Vr,
-          pixels: Zr
-        } = await this.part(rr), dr = new ImageData(function(rr, Wr) {
-          const or = new Uint8ClampedArray(rr.length);
-          for (let mr = 0; mr < rr.length; mr += 4) or[mr] = Math.round(rr[mr] * Wr[0] / 255), or[mr + 1] = Math.round(rr[mr + 1] * Wr[1] / 255), or[mr + 2] = Math.round(rr[mr + 2] * Wr[2] / 255), or[mr + 3] = rr[mr + 3];
-          return or
-        }(Zr, function(rr) {
-          return [rr >>> 16 & 255, rr >>> 8 & 255, 255 & rr]
-        }(Wr)), or, Vr);
-        let Rr;
+          width: If,
+          height: Lf,
+          pixels: nf
+        } = await this.part(ff), Ef = new ImageData(function(ff, tf) {
+          const If = new Uint8ClampedArray(ff.length);
+          for (let bf = 0; bf < ff.length; bf += 4) If[bf] = Math.round(ff[bf] * tf[0] / 255), If[bf + 1] = Math.round(ff[bf + 1] * tf[1] / 255), If[bf + 2] = Math.round(ff[bf + 2] * tf[2] / 255), If[bf + 3] = ff[bf + 3];
+          return If
+        }(nf, function(ff) {
+          return [ff >>> 16 & 255, ff >>> 8 & 255, 255 & ff]
+        }(tf)), If, Lf);
+        let af;
         try {
-          Rr = await createImageBitmap(dr, {
+          af = await createImageBitmap(Ef, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (gr) {
-          throw new xr.b("decode", `grayscale armour ${mr.c[rr]}`, {
-            cause: gr
+        } catch (df) {
+          throw new ef.b("decode", `grayscale armour ${bf.b[ff]}`, {
+            cause: df
           })
         }
         return {
-          id: this.register(Rr),
-          width: or,
-          height: Vr
+          id: this.register(af),
+          width: If,
+          height: Lf
         }
       }
-      part(rr) {
-        const Wr = this.decoded.get(rr);
-        if (void 0 !== Wr) return Wr;
-        const or = this.decode(rr).catch((Wr => {
-          throw this.decoded.delete(rr), Wr instanceof xr.b ? Wr : new xr.b("decode", `grayscale armour ${mr.c[rr]}`, {
-            cause: Wr
+      part(ff) {
+        const tf = this.decoded.get(ff);
+        if (void 0 !== tf) return tf;
+        const If = this.decode(ff).catch((tf => {
+          throw this.decoded.delete(ff), tf instanceof ef.b ? tf : new ef.b("decode", `grayscale armour ${bf.b[ff]}`, {
+            cause: tf
           })
         }));
-        return this.decoded.set(rr, or), or
+        return this.decoded.set(ff, If), If
       }
     }
   },
-  42149: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr,
-      d: () => Ur,
-      h: () => Xr,
-      l: () => nr,
-      m: () => Nr
+  42113: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => nf,
+      h: () => Cf,
+      j: () => sf,
+      l: () => Df,
+      o: () => of
     });
-    var mr = or(39934),
-      xr = or(42154),
-      Vr = or(42157);
-    const Zr = 396,
-      dr = 1,
-      Rr = 2,
-      gr = 3,
-      Xr = {
+    var bf = If(39934),
+      ef = If(42117),
+      Lf = If(42122);
+    const nf = 396,
+      Ef = 1,
+      af = 2,
+      df = 3,
+      sf = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,39 +118,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      nr = {
+      Df = {
         File: 0,
         Item: 1
       },
-      Sr = 0,
-      Er = 1,
-      Br = 2;
+      zf = 0,
+      uf = 1,
+      Xf = 2;
 
-    function Nr(rr) {
-      const Wr = (0, mr.o)();
-      Wr.catch((() => {}));
-      let xr = null;
+    function of(ff) {
+      const tf = (0, bf.m)();
+      tf.catch((() => {}));
+      let ef = null;
       return {
-        glbUrl: rr,
-        lifeformAtlasUrl: async rr => (await Wr).lifeformAtlasUrl(rr),
-        armourAtlasUrl: async () => (await or.e(10).then((() => or(37635)))).armourAtlasUrl,
-        capeUrl: async rr => (await Wr).capeUrl(rr),
-        attachmentImageUrl: async rr => (await Wr).attachmentImageUrl(rr),
-        blockImageUrl: async rr => (await Wr).blockImageUrl(rr),
-        groupAtlasUrl: async rr => (await Wr).groupAtlasUrl(rr),
-        particleTextureUrl: async rr => (await Wr).particleTextureUrl(rr),
-        particleItemUrl: async rr => (xr ??= or.e(50).then((() => or(54300))).catch((rr => {
-          throw xr = null, rr
-        })), (await xr).particleItemUrl(rr))
+        glbUrl: ff,
+        lifeformAtlasUrl: async ff => (await tf).lifeformAtlasUrl(ff),
+        armourAtlasUrl: async () => (await If.e(10).then((() => If(37617)))).armourAtlasUrl,
+        capeUrl: async ff => (await tf).capeUrl(ff),
+        attachmentImageUrl: async ff => (await tf).attachmentImageUrl(ff),
+        blockImageUrl: async ff => (await tf).blockImageUrl(ff),
+        groupAtlasUrl: async ff => (await tf).groupAtlasUrl(ff),
+        particleTextureUrl: async ff => (await tf).particleTextureUrl(ff),
+        particleItemUrl: async ff => (ef ??= If.e(50).then((() => If(54298))).catch((ff => {
+          throw ef = null, ff
+        })), (await ef).particleItemUrl(ff))
       }
     }
-    class Ur {
-      constructor(rr, Wr) {
-        var or, Zr, dr, Rr;
-        let gr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = rr, this.onFailure = Wr, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.wE = !1, this.load = null !== (or = gr.load) && void 0 !== or ? or : (rr, Wr, or) => (0, Vr.k)(this, rr, gr.fetchImage, Wr, or), this.release = null !== (Zr = gr.release) && void 0 !== Zr ? Zr : rr => {
-          (0, Vr.t)(this, rr)
-        }, this.fetchFile = null !== (dr = gr.fetchFile) && void 0 !== dr ? dr : rr => (0, mr.k)(rr), this.greyscaleArmour = null !== (Rr = gr.greyscaleArmour) && void 0 !== Rr ? Rr : xr.c
+    class Cf {
+      constructor(ff, tf) {
+        var If, nf, Ef, af;
+        let df = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = ff, this.onFailure = tf, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Cz = !1, this.load = null !== (If = df.load) && void 0 !== If ? If : (ff, tf, If) => (0, Lf.m)(this, ff, df.fetchImage, tf, If), this.release = null !== (nf = df.release) && void 0 !== nf ? nf : ff => {
+          (0, Lf.u)(this, ff)
+        }, this.fetchFile = null !== (Ef = df.fetchFile) && void 0 !== Ef ? Ef : ff => (0, bf.g)(ff), this.greyscaleArmour = null !== (af = df.greyscaleArmour) && void 0 !== af ? af : ef.b
       }
       get waiting() {
         return this.ready.length
@@ -158,778 +158,778 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(rr, Wr) {
-        this.glbWrittenImages.set(rr, Qr(Wr))
+      glbWritten(ff, tf) {
+        this.glbWrittenImages.set(ff, kf(tf))
       }
-      glbTaken(rr, Wr) {
-        const or = this.glbWrittenImages.get(rr);
-        this.glbWrittenImages.delete(rr), Wr && this.setGlbImages(rr, void 0 !== or && or.length > 0 ? or : void 0)
+      glbTaken(ff, tf) {
+        const If = this.glbWrittenImages.get(ff);
+        this.glbWrittenImages.delete(ff), tf && this.setGlbImages(ff, void 0 !== If && If.length > 0 ? If : void 0)
       }
-      setGlbImages(rr, Wr) {
-        var or;
-        this.glbTakenCount.set(rr, (null !== (or = this.glbTakenCount.get(rr)) && void 0 !== or ? or : 0) + 1), void 0 === Wr ? this.glbImages.delete(rr) : this.glbImages.set(rr, Wr);
-        const mr = [];
+      setGlbImages(ff, tf) {
+        var If;
+        this.glbTakenCount.set(ff, (null !== (If = this.glbTakenCount.get(ff)) && void 0 !== If ? If : 0) + 1), void 0 === tf ? this.glbImages.delete(ff) : this.glbImages.set(ff, tf);
+        const bf = [];
         for (const {
-            key: xr
+            key: ef
           }
-          of this.loading.values()) xr.kind === Xr.Glb && xr.word === rr && mr.push(xr);
-        for (let xr = this.ready.length - 1; xr >= 0; xr--) {
+          of this.loading.values()) ef.kind === sf.Glb && ef.word === ff && bf.push(ef);
+        for (let ef = this.ready.length - 1; ef >= 0; ef--) {
           const {
-            key: Wr,
-            id: or
-          } = this.ready[xr];
-          Wr.kind === Xr.Glb && Wr.word === rr && (this.ready.splice(xr, 1), null !== or && (this.answered.delete(or), this.release(or)), mr.push(Wr))
+            key: tf,
+            id: If
+          } = this.ready[ef];
+          tf.kind === sf.Glb && tf.word === ff && (this.ready.splice(ef, 1), null !== If && (this.answered.delete(If), this.release(If)), bf.push(tf))
         }
-        this.loadAgain(mr)
+        this.loadAgain(bf)
       }
-      onEvent(rr) {
-        if (this.wE) return;
-        const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
-        for (let or = 0; or + 8 <= rr.byteLength; or += 8) {
-          const rr = Wr.getUint8(or),
-            mr = Wr.getUint32(or + 4, !0);
-          if (rr === gr) {
-            this.answered.delete(mr), this.release(mr);
+      onEvent(ff) {
+        if (this.Cz) return;
+        const tf = new DataView(ff.buffer, ff.byteOffset, ff.byteLength);
+        for (let If = 0; If + 8 <= ff.byteLength; If += 8) {
+          const ff = tf.getUint8(If),
+            bf = tf.getUint32(If + 4, !0);
+          if (ff === df) {
+            this.answered.delete(bf), this.release(bf);
             continue
           }
-          const xr = {
-            kind: Wr.getUint8(or + 1),
-            index: Wr.getUint8(or + 2),
-            word: mr
+          const ef = {
+            kind: tf.getUint8(If + 1),
+            index: tf.getUint8(If + 2),
+            word: bf
           };
-          rr === dr ? this.want(xr) : rr === Rr && this.loading.delete(zr(xr))
+          ff === Ef ? this.want(ef) : ff === af && this.loading.delete(wf(ef))
         }
       }
-      reload(rr, Wr) {
-        const or = or => rr.includes(or.kind) && (void 0 === Wr || Wr(or)),
-          mr = new Map;
-        for (const xr of this.answered.values()) or(xr) && mr.set(zr(xr), xr);
-        for (const [xr, {
-            key: Vr
-          }] of this.loading) or(Vr) && mr.set(xr, Vr);
-        this.loadAgain(mr.values())
+      reload(ff, tf) {
+        const If = If => ff.includes(If.kind) && (void 0 === tf || tf(If)),
+          bf = new Map;
+        for (const ef of this.answered.values()) If(ef) && bf.set(wf(ef), ef);
+        for (const [ef, {
+            key: Lf
+          }] of this.loading) If(Lf) && bf.set(ef, Lf);
+        this.loadAgain(bf.values())
       }
-      loadAgain(rr) {
-        for (const Wr of rr) this.loading.delete(zr(Wr)), this.want(Wr)
+      loadAgain(ff) {
+        for (const tf of ff) this.loading.delete(wf(tf)), this.want(tf)
       }
-      drain(rr) {
-        if (null !== rr)
+      drain(ff) {
+        if (null !== ff)
           for (; this.ready.length > 0;) {
-            if (!rr(Zr, 0, this.ready[0].record)) return;
+            if (!ff(nf, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.wE = !0, this.loading.clear(), this.ready.length = 0;
-        for (const rr of this.answered.keys()) this.release(rr);
+        this.Cz = !0, this.loading.clear(), this.ready.length = 0;
+        for (const ff of this.answered.keys()) this.release(ff);
         this.answered.clear()
       }
-      want(rr) {
-        const Wr = zr(rr);
-        if (this.loading.has(Wr)) return;
-        const or = {
-          key: rr
+      want(ff) {
+        const tf = wf(ff);
+        if (this.loading.has(tf)) return;
+        const If = {
+          key: ff
         };
-        this.loading.set(Wr, or), this.loadKey(rr).then((mr => {
-          this.wE || this.loading.get(Wr) !== or ? this.release(mr.id) : (this.loading.delete(Wr), this.answered.set(mr.id, rr), this.ready.push({
-            record: pr(rr, Sr, mr),
-            key: rr,
-            id: mr.id
+        this.loading.set(tf, If), this.loadKey(ff).then((bf => {
+          this.Cz || this.loading.get(tf) !== If ? this.release(bf.id) : (this.loading.delete(tf), this.answered.set(bf.id, ff), this.ready.push({
+            record: Jf(ff, zf, bf),
+            key: ff,
+            id: bf.id
           }))
-        }), (mr => {
-          if (this.wE || this.loading.get(Wr) !== or) return;
-          this.loading.delete(Wr), this.onFailure({
-            key: rr,
-            error: mr
+        }), (bf => {
+          if (this.Cz || this.loading.get(tf) !== If) return;
+          this.loading.delete(tf), this.onFailure({
+            key: ff,
+            error: bf
           });
-          const xr = mr instanceof Vr.b && "decode" === mr.stage ? Er : Br;
+          const ef = bf instanceof Lf.b && "decode" === bf.stage ? uf : Xf;
           this.ready.push({
-            record: pr(rr, xr, null),
-            key: rr,
+            record: Jf(ff, ef, null),
+            key: ff,
             id: null
           })
         }))
       }
-      async loadKey(rr) {
-        switch (rr.kind) {
-          case Xr.Glb:
-            return this.load(await this.glbImage(rr), "none");
-          case Xr.LifeformAtlas:
-            return this.load(Dr(await this.sources.lifeformAtlasUrl(rr.word), rr), "none", !0);
-          case Xr.ArmourAtlas:
-            return this.load(Dr(await this.sources.armourAtlasUrl(), rr), "none");
-          case Xr.Cape:
-            return this.load(Dr(await this.sources.capeUrl(rr.word), rr), "none");
-          case Xr.AttachmentImage:
-            return this.load(Dr(await this.sources.attachmentImageUrl(rr.word), rr), "none");
-          case Xr.GroupAtlas:
-            return this.load(Dr(await this.sources.groupAtlasUrl(rr.word), rr), "none");
-          case Xr.BlockImage:
-            return this.load(Dr(await this.sources.blockImageUrl(rr.word), rr), "none");
-          case Xr.Particle: {
-            const Wr = await (rr.index === nr.Item ? this.sources.particleItemUrl(rr.word) : this.sources.particleTextureUrl(rr.word));
-            return this.load(Dr(Wr, rr), "flipY")
+      async loadKey(ff) {
+        switch (ff.kind) {
+          case sf.Glb:
+            return this.load(await this.glbImage(ff), "none");
+          case sf.LifeformAtlas:
+            return this.load(Uf(await this.sources.lifeformAtlasUrl(ff.word), ff), "none", !0);
+          case sf.ArmourAtlas:
+            return this.load(Uf(await this.sources.armourAtlasUrl(), ff), "none");
+          case sf.Cape:
+            return this.load(Uf(await this.sources.capeUrl(ff.word), ff), "none");
+          case sf.AttachmentImage:
+            return this.load(Uf(await this.sources.attachmentImageUrl(ff.word), ff), "none");
+          case sf.GroupAtlas:
+            return this.load(Uf(await this.sources.groupAtlasUrl(ff.word), ff), "none");
+          case sf.BlockImage:
+            return this.load(Uf(await this.sources.blockImageUrl(ff.word), ff), "none");
+          case sf.Particle: {
+            const tf = await (ff.index === Df.Item ? this.sources.particleItemUrl(ff.word) : this.sources.particleTextureUrl(ff.word));
+            return this.load(Uf(tf, ff), "flipY")
           }
-          case Xr.GreyscaleArmour:
-            return this.greyscaleArmour.load(rr.index, rr.word);
+          case sf.GreyscaleArmour:
+            return this.greyscaleArmour.load(ff.index, ff.word);
           default:
-            throw new Vr.b("fetch", `image kind ${rr.kind}`, {
+            throw new Lf.b("fetch", `image kind ${ff.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(rr) {
-        var Wr;
-        let or = this.glbImages.get(rr.word);
-        if (void 0 === or) {
-          const Wr = this.glbTakenCount.get(rr.word),
-            mr = Dr(await this.sources.glbUrl(rr.word), rr);
+      async glbImage(ff) {
+        var tf;
+        let If = this.glbImages.get(ff.word);
+        if (void 0 === If) {
+          const tf = this.glbTakenCount.get(ff.word),
+            bf = Uf(await this.sources.glbUrl(ff.word), ff);
           try {
-            or = Qr(await this.fetchFile(mr))
-          } catch (xr) {
-            throw new Vr.b("fetch", mr, {
-              cause: xr
+            If = kf(await this.fetchFile(bf))
+          } catch (ef) {
+            throw new Lf.b("fetch", bf, {
+              cause: ef
             })
           }
-          this.glbTakenCount.get(rr.word) === Wr && this.glbImages.set(rr.word, or)
+          this.glbTakenCount.get(ff.word) === tf && this.glbImages.set(ff.word, If)
         }
-        const mr = null === (Wr = or) || void 0 === Wr ? void 0 : Wr[rr.index];
-        if (!mr) throw new Vr.b("decode", `image ${rr.index} of file ${2147483647&rr.word}`, {
+        const bf = null === (tf = If) || void 0 === tf ? void 0 : tf[ff.index];
+        if (!bf) throw new Lf.b("decode", `image ${ff.index} of file ${2147483647&ff.word}`, {
           cause: null
         });
-        return mr
+        return bf
       }
     }
 
-    function zr(rr) {
+    function wf(ff) {
       let {
-        kind: Wr,
-        index: or,
-        word: mr
-      } = rr;
-      return `${Wr}:${or}:${mr}`
+        kind: tf,
+        index: If,
+        word: bf
+      } = ff;
+      return `${tf}:${If}:${bf}`
     }
 
-    function Dr(rr, Wr) {
-      if (null === rr) throw new Vr.b("fetch", `no URL for image ${zr(Wr)}`, {
+    function Uf(ff, tf) {
+      if (null === ff) throw new Lf.b("fetch", `no URL for image ${wf(tf)}`, {
         cause: null
       });
-      return rr
+      return ff
     }
 
-    function pr(rr, Wr, or) {
-      var mr, xr, Vr;
-      const Zr = new Uint8Array(16),
-        dr = new DataView(Zr.buffer);
-      return dr.setUint8(0, rr.kind), dr.setUint8(1, rr.index), dr.setUint8(2, Wr), dr.setUint32(4, rr.word, !0), dr.setUint32(8, null !== (mr = null === or || void 0 === or ? void 0 : or.id) && void 0 !== mr ? mr : 0, !0), dr.setUint16(12, Math.min(null !== (xr = null === or || void 0 === or ? void 0 : or.width) && void 0 !== xr ? xr : 0, 65535), !0), dr.setUint16(14, Math.min(null !== (Vr = null === or || void 0 === or ? void 0 : or.height) && void 0 !== Vr ? Vr : 0, 65535), !0), Zr
+    function Jf(ff, tf, If) {
+      var bf, ef, Lf;
+      const nf = new Uint8Array(16),
+        Ef = new DataView(nf.buffer);
+      return Ef.setUint8(0, ff.kind), Ef.setUint8(1, ff.index), Ef.setUint8(2, tf), Ef.setUint32(4, ff.word, !0), Ef.setUint32(8, null !== (bf = null === If || void 0 === If ? void 0 : If.id) && void 0 !== bf ? bf : 0, !0), Ef.setUint16(12, Math.min(null !== (ef = null === If || void 0 === If ? void 0 : If.width) && void 0 !== ef ? ef : 0, 65535), !0), Ef.setUint16(14, Math.min(null !== (Lf = null === If || void 0 === If ? void 0 : If.height) && void 0 !== Lf ? Lf : 0, 65535), !0), nf
     }
-    const Kr = 1179937895,
-      Lr = 1313821514,
-      lr = 5130562;
+    const rf = 1179937895,
+      Tf = 1313821514,
+      Of = 5130562;
 
-    function Qr(rr) {
-      var Wr;
-      const or = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
-      if (rr.byteLength < 20 || or.getUint32(0, !0) !== Kr || or.getUint32(16, !0) !== Lr) return [];
-      let mr, xr = 20 + or.getUint32(12, !0);
+    function kf(ff) {
+      var tf;
+      const If = new DataView(ff.buffer, ff.byteOffset, ff.byteLength);
+      if (ff.byteLength < 20 || If.getUint32(0, !0) !== rf || If.getUint32(16, !0) !== Tf) return [];
+      let bf, ef = 20 + If.getUint32(12, !0);
       try {
-        mr = JSON.parse((new TextDecoder).decode(rr.subarray(20, xr)))
+        bf = JSON.parse((new TextDecoder).decode(ff.subarray(20, ef)))
       } catch {
         return []
       }
-      for (; xr + 8 <= rr.byteLength && or.getUint32(xr + 4, !0) !== lr;) xr += 8 + or.getUint32(xr, !0);
-      const Vr = null !== (Wr = mr.images) && void 0 !== Wr ? Wr : [];
-      if (0 === Vr.length || xr + 8 > rr.byteLength) return Vr.map((() => null));
-      const Zr = rr.subarray(xr + 8, Math.min(rr.byteLength, xr + 8 + or.getUint32(xr, !0)));
-      return Vr.map((rr => {
-        var Wr, or, xr;
-        const Vr = void 0 === rr.bufferView || null === (Wr = mr.bufferViews) || void 0 === Wr ? void 0 : Wr[rr.bufferView];
-        if (!Vr || 0 !== (null !== (or = Vr.buffer) && void 0 !== or ? or : 0) || void 0 === Vr.byteLength) return null;
-        const dr = null !== (xr = Vr.byteOffset) && void 0 !== xr ? xr : 0,
-          Rr = dr + Vr.byteLength;
-        return Rr <= Zr.byteLength ? Zr.slice(dr, Rr) : null
+      for (; ef + 8 <= ff.byteLength && If.getUint32(ef + 4, !0) !== Of;) ef += 8 + If.getUint32(ef, !0);
+      const Lf = null !== (tf = bf.images) && void 0 !== tf ? tf : [];
+      if (0 === Lf.length || ef + 8 > ff.byteLength) return Lf.map((() => null));
+      const nf = ff.subarray(ef + 8, Math.min(ff.byteLength, ef + 8 + If.getUint32(ef, !0)));
+      return Lf.map((ff => {
+        var tf, If, ef;
+        const Lf = void 0 === ff.bufferView || null === (tf = bf.bufferViews) || void 0 === tf ? void 0 : tf[ff.bufferView];
+        if (!Lf || 0 !== (null !== (If = Lf.buffer) && void 0 !== If ? If : 0) || void 0 === Lf.byteLength) return null;
+        const Ef = null !== (ef = Lf.byteOffset) && void 0 !== ef ? ef : 0,
+          af = Ef + Lf.byteLength;
+        return af <= nf.byteLength ? nf.slice(Ef, af) : null
       }))
     }
   },
-  42189: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      f: () => Vr,
-      h: () => nr,
-      k: () => Zr
+  42163: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      d: () => Lf,
+      e: () => Df,
+      h: () => nf
     });
-    var mr = or(42149),
-      xr = or(39934);
-    const Vr = new class {
+    var bf = If(42113),
+      ef = If(39934);
+    const Lf = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(rr) {
+      setPageFiles(ff) {
         this.change((() => {
-          this.page = rr
+          this.page = ff
         }))
       }
-      setSessionFiles(rr) {
-        const Wr = void 0 !== this.session && void 0 === rr;
+      setSessionFiles(ff) {
+        const tf = void 0 !== this.session && void 0 === ff;
         if (this.change((() => {
-            this.session = rr
-          })), Wr)
-          for (const or of [...this.pageListeners]) or()
+            this.session = ff
+          })), tf)
+          for (const If of [...this.pageListeners]) If()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(rr) {
-        return this.pageListeners.add(rr), () => {
-          this.pageListeners.delete(rr)
+      onPageShown(ff) {
+        return this.pageListeners.add(ff), () => {
+          this.pageListeners.delete(ff)
         }
       }
-      setFollower(rr) {
-        this.follower = rr, this.startFollower()
+      setFollower(ff) {
+        this.follower = ff, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const rr of [...this.wantedListeners]) rr();
+        for (const ff of [...this.wantedListeners]) ff();
         this.startFollower()
       }
-      onWanted(rr) {
-        return this.wantedListeners.add(rr), () => {
-          this.wantedListeners.delete(rr)
+      onWanted(ff) {
+        return this.wantedListeners.add(ff), () => {
+          this.wantedListeners.delete(ff)
         }
       }
-      onChange(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      onChange(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
       startFollower() {
-        const rr = this.follower;
-        this.isWanted && null !== rr && (this.follower = null, rr((() => {
-          this.follower = rr
+        const ff = this.follower;
+        this.isWanted && null !== ff && (this.follower = null, ff((() => {
+          this.follower = ff
         })))
       }
-      change(rr) {
-        const Wr = this.current;
-        if (rr(), this.current !== Wr)
-          for (const or of this.listeners) or()
+      change(ff) {
+        const tf = this.current;
+        if (ff(), this.current !== tf)
+          for (const If of this.listeners) If()
       }
     };
 
-    function Zr(rr, Wr) {
+    function nf(ff, tf) {
       return {
-        ...rr,
+        ...ff,
         armourAtlasUrl: () => {
-          var or, mr;
-          return null !== (or = null === (mr = Wr()) || void 0 === mr ? void 0 : mr.armourAtlasUrl()) && void 0 !== or ? or : rr.armourAtlasUrl()
+          var If, bf;
+          return null !== (If = null === (bf = tf()) || void 0 === bf ? void 0 : bf.armourAtlasUrl()) && void 0 !== If ? If : ff.armourAtlasUrl()
         },
-        lifeformAtlasUrl: or => Rr(Wr(), (rr => rr.LIFEFORM_ATLAS_PATHS[or]), (() => rr.lifeformAtlasUrl(or))),
-        groupAtlasUrl: or => Rr(Wr(), (rr => rr.GROUP_ATLAS_PATHS[or]), (() => rr.groupAtlasUrl(or))),
-        particleItemUrl: mr => gr(Wr(), (async () => {
-          const rr = await or.e(50).then((() => or(54300))).catch((() => null));
-          return (null === rr || void 0 === rr ? void 0 : rr.particleItemSprite(mr)) || null
-        }), (() => rr.particleItemUrl(mr))),
-        blockImageUrl: or => gr(Wr(), (async () => {
-          var rr, Wr;
-          return null !== (rr = null === (Wr = await dr()) || void 0 === Wr ? void 0 : Wr.blockImageName(or)) && void 0 !== rr ? rr : null
-        }), (() => rr.blockImageUrl(or)))
+        lifeformAtlasUrl: If => af(tf(), (ff => ff.LIFEFORM_ATLAS_PATHS[If]), (() => ff.lifeformAtlasUrl(If))),
+        groupAtlasUrl: If => af(tf(), (ff => ff.GROUP_ATLAS_PATHS[If]), (() => ff.groupAtlasUrl(If))),
+        particleItemUrl: bf => df(tf(), (async () => {
+          const ff = await If.e(50).then((() => If(54298))).catch((() => null));
+          return (null === ff || void 0 === ff ? void 0 : ff.particleItemSprite(bf)) || null
+        }), (() => ff.particleItemUrl(bf))),
+        blockImageUrl: If => df(tf(), (async () => {
+          var ff, tf;
+          return null !== (ff = null === (tf = await Ef()) || void 0 === tf ? void 0 : tf.blockImageName(If)) && void 0 !== ff ? ff : null
+        }), (() => ff.blockImageUrl(If)))
       }
     }
 
-    function dr() {
-      return (0, xr.o)().catch((() => null))
+    function Ef() {
+      return (0, ef.m)().catch((() => null))
     }
 
-    function Rr(rr, Wr, or) {
-      return gr(rr, (async () => {
-        var rr;
-        const or = await dr(),
-          mr = null === or ? null : Wr(or),
-          xr = null !== (rr = null === mr || void 0 === mr ? void 0 : mr.slice(mr.lastIndexOf("/") + 1)) && void 0 !== rr ? rr : null;
-        return "Player_Atlas" === xr ? null : xr
-      }), or)
+    function af(ff, tf, If) {
+      return df(ff, (async () => {
+        var ff;
+        const If = await Ef(),
+          bf = null === If ? null : tf(If),
+          ef = null !== (ff = null === bf || void 0 === bf ? void 0 : bf.slice(bf.lastIndexOf("/") + 1)) && void 0 !== ff ? ff : null;
+        return "Player_Atlas" === ef ? null : ef
+      }), If)
     }
-    async function gr(rr, Wr, or) {
-      if (null !== rr) {
-        const or = await Wr(),
-          mr = null === or ? null : rr.textureUrl(or);
-        if (null !== mr) return mr
+    async function df(ff, tf, If) {
+      if (null !== ff) {
+        const If = await tf(),
+          bf = null === If ? null : ff.textureUrl(If);
+        if (null !== bf) return bf
       }
-      return or()
+      return If()
     }
-    const Xr = 0;
+    const sf = 0;
 
-    function nr(rr) {
-      const Wr = [mr.h.ArmourAtlas, mr.h.LifeformAtlas, mr.h.GroupAtlas, mr.h.BlockImage, mr.h.Particle];
-      rr.reload(Wr, (rr => {
-        switch (rr.kind) {
-          case mr.h.Particle:
-            return rr.index === mr.l.Item;
-          case mr.h.LifeformAtlas:
-            return rr.word !== Xr;
+    function Df(ff) {
+      const tf = [bf.j.ArmourAtlas, bf.j.LifeformAtlas, bf.j.GroupAtlas, bf.j.BlockImage, bf.j.Particle];
+      ff.reload(tf, (ff => {
+        switch (ff.kind) {
+          case bf.j.Particle:
+            return ff.index === bf.l.Item;
+          case bf.j.LifeformAtlas:
+            return ff.word !== sf;
           default:
             return !0
         }
       }))
     }
   },
-  42083: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      c: () => dr,
-      f: () => xr,
-      g: () => Vr
+  42046: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => bf,
+      c: () => Ef,
+      d: () => ef,
+      g: () => Lf
     });
-    const mr = 1e3;
+    const bf = 1e3;
 
-    function xr() {
-      Rr((() => {
+    function ef() {
+      af((() => {
         window.location.reload()
       }))
     }
 
-    function Vr() {
+    function Lf() {
       return new Promise((() => {}))
     }
 
-    function Zr(rr) {
-      Rr((() => {
-        window.location.replace(rr(window.location.href))
+    function nf(ff) {
+      af((() => {
+        window.location.replace(ff(window.location.href))
       }))
     }
 
-    function dr(rr) {
-      Promise.resolve().then((() => or(113))).then((Wr => {
+    function Ef(ff) {
+      Promise.resolve().then((() => If(109))).then((tf => {
         let {
-          currentUrl: or
-        } = Wr;
-        Zr((() => or.mergeSearchParamsInto(rr)))
+          currentUrl: If
+        } = tf;
+        nf((() => If.mergeSearchParamsInto(ff)))
       }), (() => {
-        Zr((() => rr))
+        nf((() => ff))
       }))
     }
 
-    function Rr(rr) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => or(2083))).then((Wr => {
+    function af(ff) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => If(2142))).then((tf => {
         let {
-          prepareForUnloadWithoutConfirmation: or
-        } = Wr;
+          prepareForUnloadWithoutConfirmation: If
+        } = tf;
         try {
-          or()
-        } catch (mr) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", mr), window.onbeforeunload = null
+          If()
+        } catch (bf) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", bf), window.onbeforeunload = null
         }
-        rr()
+        ff()
       }), (() => {
-        window.onbeforeunload = null, rr()
-      })) : rr()
+        window.onbeforeunload = null, ff()
+      })) : ff()
     }
   },
-  39570: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Dr,
-      d: () => nr,
-      f: () => Nr,
-      g: () => Er,
-      k: () => Sr,
-      n: () => pr,
-      q: () => Ur,
-      t: () => zr,
-      x: () => Br
+  39580: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Uf,
+      f: () => Df,
+      j: () => of,
+      m: () => uf,
+      q: () => zf,
+      r: () => Jf,
+      t: () => Cf,
+      w: () => wf,
+      x: () => Xf
     });
-    const mr = 30,
-      xr = 4;
-    let Vr = 0,
-      Zr = [],
-      dr = !1,
-      Rr = !1,
-      gr = Number.NEGATIVE_INFINITY,
-      Xr = [];
+    const bf = 30,
+      ef = 4;
+    let Lf = 0,
+      nf = [],
+      Ef = !1,
+      af = !1,
+      df = Number.NEGATIVE_INFINITY,
+      sf = [];
 
-    function nr() {
-      0 === Vr && (dr = !1, Rr = !1), Vr++;
-      let rr = !1;
+    function Df() {
+      0 === Lf && (Ef = !1, af = !1), Lf++;
+      let ff = !1;
       return () => {
-        rr || (rr = !0, Vr--)
+        ff || (ff = !0, Lf--)
       }
     }
 
-    function Sr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mr;
-      Vr + Zr.length === 0 && (dr = !1);
-      const Wr = {
-        fps: rr
+    function zf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bf;
+      Lf + nf.length === 0 && (Ef = !1);
+      const tf = {
+        fps: ff
       };
-      return Zr.push(Wr), () => {
-        const rr = Zr.indexOf(Wr);
-        rr >= 0 && Zr.splice(rr, 1)
+      return nf.push(tf), () => {
+        const ff = nf.indexOf(tf);
+        ff >= 0 && nf.splice(ff, 1)
       }
     }
 
-    function Er(rr) {
-      rr && (Rr = !0)
+    function uf(ff) {
+      ff && (af = !0)
     }
 
-    function Br() {
-      return Rr
+    function Xf() {
+      return af
     }
 
-    function Nr(rr) {
-      dr = rr
+    function of(ff) {
+      Ef = ff
     }
 
-    function Ur() {
-      return Vr > 0
+    function Cf() {
+      return Lf > 0
     }
 
-    function zr(rr) {
-      return !(Vr + Zr.length > 0 && (dr || rr - gr < 1e3 / Math.min(Vr > 0 ? mr : 1 / 0, ...Zr.map((rr => rr.fps))) - xr)) && (gr = rr, !0)
+    function wf(ff) {
+      return !(Lf + nf.length > 0 && (Ef || ff - df < 1e3 / Math.min(Lf > 0 ? bf : 1 / 0, ...nf.map((ff => ff.fps))) - ef)) && (df = ff, !0)
     }
 
-    function Dr(rr) {
-      return Xr.push(rr), () => {
-        Xr = Xr.filter((Wr => Wr !== rr))
+    function Uf(ff) {
+      return sf.push(ff), () => {
+        sf = sf.filter((tf => tf !== ff))
       }
     }
 
-    function pr() {
-      if (0 === Xr.length) return;
-      const rr = Xr;
-      Xr = [];
-      for (const or of rr) try {
-        or()
-      } catch (Wr) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Wr)
+    function Jf() {
+      if (0 === sf.length) return;
+      const ff = sf;
+      sf = [];
+      for (const If of ff) try {
+        If()
+      } catch (tf) {
+        console.warn("[bloxd-previews] an after-draw callback threw", tf)
       }
     }
   },
-  42093: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => lr,
-      i: () => Sr,
-      m: () => pr,
-      p: () => Lr,
-      s: () => Kr,
-      u: () => Qr
+  42061: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Of,
+      c: () => zf,
+      g: () => Jf,
+      j: () => Tf,
+      n: () => rf,
+      o: () => kf
     });
-    var mr = or(832),
-      xr = or(20),
-      Vr = or(25),
-      Zr = or(5294),
-      dr = or(1443),
-      Rr = or(37293),
-      gr = or(922),
-      Xr = or(103),
-      nr = or(826);
+    var bf = If(842),
+      ef = If(22),
+      Lf = If(28),
+      nf = If(5262),
+      Ef = If(1490),
+      af = If(37282),
+      df = If(965),
+      sf = If(99),
+      Df = If(839);
 
-    function Sr() {
-      var rr;
-      const Wr = (0, Zr.C)(),
-        or = function(rr, Wr) {
+    function zf() {
+      var ff;
+      const tf = (0, nf.I)(),
+        If = function(ff, tf) {
           return {
-            sampleCount: rr.antiAliasing ? 4 : 1,
-            n: (0, Zr.u)(rr.pixelScale, Wr),
-            pixelated: (0, Zr.q)(rr.pixelSmoothing)
+            sampleCount: ff.antiAliasing ? 4 : 1,
+            n: (0, nf.v)(ff.pixelScale, tf),
+            pixelated: (0, nf.r)(ff.pixelSmoothing)
           }
-        }(xr.d.get("clientEscMenuOptions"), Wr);
-      return or.sampleCount > 1 && (0, Rr.c)() && (or.sampleCount = 1), or.n = null !== (rr = (0, Rr.q)()) && void 0 !== rr ? rr : or.n, mr.h.includes((0, Xr.getSoftwareRenderer)()) && (or.sampleCount = 1, or.n = Math.max(or.n, (0, Zr.u)(nr.n.pixelScale, Wr))), or
+        }(ef.c.get("clientEscMenuOptions"), tf);
+      return If.sampleCount > 1 && (0, af.d)() && (If.sampleCount = 1), If.n = null !== (ff = (0, af.p)()) && void 0 !== ff ? ff : If.n, bf.i.includes((0, sf.getSoftwareRenderer)()) && (If.sampleCount = 1, If.n = Math.max(If.n, (0, nf.v)(Df.p.pixelScale, tf))), If
     }
-    let Er = null,
-      Br = null;
-    const Nr = new Set;
-    let Ur = null;
+    let uf = null,
+      Xf = null;
+    const of = new Set;
+    let Cf = null;
 
-    function zr() {
-      for (const rr of Nr) rr()
+    function wf() {
+      for (const ff of of) ff()
     }
 
-    function Dr() {
-      if (null === Er) {
-        const rr = document.createElement("div");
-        rr.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", rr.setAttribute("aria-hidden", "true"), document.body.append(rr), Br = rr, Er = new Zr.d(rr, zr)
+    function Uf() {
+      if (null === uf) {
+        const ff = document.createElement("div");
+        ff.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ff.setAttribute("aria-hidden", "true"), document.body.append(ff), Xf = ff, uf = new nf.d(ff, wf)
       }
-      return Er
+      return uf
     }
 
-    function pr(rr) {
-      const Wr = (0, Zr.l)(),
-        [or, mr] = Dr().size(Wr);
-      return (0, Zr.h)(or, mr, Wr, rr.n)
+    function Jf(ff) {
+      const tf = (0, nf.l)(),
+        [If, bf] = Uf().size(tf);
+      return (0, nf.i)(If, bf, tf, ff.n)
     }
 
-    function Kr(rr) {
-      var Wr, or, mr, xr;
-      const Vr = (0, Zr.l)(),
-        [Rr, gr] = Dr().size(Vr);
-      if (Rr <= 0 || gr <= 0) return null;
-      const Xr = (0, Zr.h)(Rr, gr, Vr, Sr().n);
-      return (0, Zr.g)(rr, Xr), rr.style.left = `${null!==(Wr=null===(or=Ur)||void 0===or?void 0:or.rect.left)&&void 0!==Wr?Wr:0}px`, rr.style.top = `${null!==(mr=null===(xr=Ur)||void 0===xr?void 0:xr.rect.top)&&void 0!==mr?mr:0}px`, (0, dr.jb)(rr.style, Ur), Xr
+    function rf(ff) {
+      var tf, If, bf, ef;
+      const Lf = (0, nf.l)(),
+        [af, df] = Uf().size(Lf);
+      if (af <= 0 || df <= 0) return null;
+      const sf = (0, nf.i)(af, df, Lf, zf().n);
+      return (0, nf.g)(ff, sf), ff.style.left = `${null!==(tf=null===(If=Cf)||void 0===If?void 0:If.rect.left)&&void 0!==tf?tf:0}px`, ff.style.top = `${null!==(bf=null===(ef=Cf)||void 0===ef?void 0:ef.rect.top)&&void 0!==bf?bf:0}px`, (0, Ef.ab)(ff.style, Cf), sf
     }
 
-    function Lr(rr) {
-      Ur = rr, Dr(), (0, dr.$)(Br.style, rr, ""), zr()
+    function Tf(ff) {
+      Cf = ff, Uf(), (0, Ef.V)(Xf.style, ff, ""), wf()
     }
 
-    function lr(rr, Wr) {
-      rr.style.imageRendering = (0, Zr.F)(Wr.pixelated)
+    function Of(ff, tf) {
+      ff.style.imageRendering = (0, nf.M)(tf.pixelated)
     }
 
-    function Qr(rr, Wr) {
-      const or = (0, Vr.m)("appManagerUpdated|clientEscMenuOptions", (() => {
-          lr(rr, Sr()), Wr()
+    function kf(ff, tf) {
+      const If = (0, Lf.g)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Of(ff, zf()), tf()
         })),
-        mr = (0, Rr.C)(Wr),
-        xr = (0, gr.r)(Wr);
-      return Dr(), Nr.add(Wr), () => {
-        or(), mr(), xr(), Nr.delete(Wr)
+        bf = (0, af.z)(tf),
+        ef = (0, df.m)(tf);
+      return Uf(), of.add(tf), () => {
+        If(), bf(), ef(), of.delete(tf)
       }
     }
   },
-  42198: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Vr
+  42165: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Lf
     });
-    var mr = or(42200),
-      xr = or(42189);
-    const Vr = new class {
-      constructor(rr) {
-        this.pack = rr, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, rr.onWanted((() => {
+    var bf = If(42171),
+      ef = If(42163);
+    const Lf = new class {
+      constructor(ff) {
+        this.pack = ff, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ff.onWanted((() => {
           this.release()
         }))
       }
-      setGame(rr) {
-        if (void 0 === rr && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(ff) {
+        if (void 0 === ff && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const Wr = this.inGame();
-        if (this.game = rr, this.update(), this.inGame() !== Wr)
-          for (const or of this.gameListeners) or()
+        const tf = this.inGame();
+        if (this.game = ff, this.update(), this.inGame() !== tf)
+          for (const If of this.gameListeners) If()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(rr) {
-        return this.gameListeners.add(rr), () => {
-          this.gameListeners.delete(rr)
+      onGameChange(ff) {
+        return this.gameListeners.add(ff), () => {
+          this.gameListeners.delete(ff)
         }
       }
-      unwantedLeave(rr) {
-        rr && void 0 !== this.game ? this.hold = {
+      unwantedLeave(ff) {
+        ff && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(rr) {
-        null !== rr && rr === this.hold && this.release()
+      releaseHold(ff) {
+        null !== ff && ff === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const rr = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, rr && this.setGame(void 0)
+        const ff = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, ff && this.setGame(void 0)
       }
-      setSettled(rr) {
-        this.settle = rr, this.update()
+      setSettled(ff) {
+        this.settle = ff, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, mr.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, bf.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(xr.f)
+    }(ef.d)
   },
-  42157: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr,
-      d: () => Kr,
-      h: () => Rr,
-      k: () => ar,
-      n: () => nr,
-      p: () => Fr,
-      t: () => Ar,
-      w: () => fr
+  42122: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Ef,
+      f: () => rf,
+      j: () => af,
+      m: () => lf,
+      p: () => Df,
+      t: () => Kf,
+      u: () => Qf,
+      x: () => Yf
     });
-    var mr = or(3050);
-    const xr = 8388608,
-      Vr = 1e3,
-      Zr = 3e4;
-    class dr extends Error {
-      constructor(rr, Wr, or) {
-        super(`${"fetch"===rr?"fetching":"decoding"} ${Wr} failed`, or), this.stage = rr, this.source = Wr, this.name = "ShellImageError"
+    var bf = If(3091);
+    const ef = 8388608,
+      Lf = 1e3,
+      nf = 3e4;
+    class Ef extends Error {
+      constructor(ff, tf, If) {
+        super(`${"fetch"===ff?"fetching":"decoding"} ${tf} failed`, If), this.stage = ff, this.source = tf, this.name = "ShellImageError"
       }
     }
-    async function Rr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mr.G,
-        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Sr(await gr(rr, Wr), "string" === typeof rr ? rr : null, or)
+    async function af(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bf.D,
+        If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return zf(await df(ff, tf), "string" === typeof ff ? ff : null, If)
     }
-    async function gr(rr, Wr) {
-      if ("string" !== typeof rr) return rr;
+    async function df(ff, tf) {
+      if ("string" !== typeof ff) return ff;
       try {
-        return await Wr(rr)
-      } catch (or) {
-        throw new dr("fetch", rr, {
-          cause: or
+        return await tf(ff)
+      } catch (If) {
+        throw new Ef("fetch", ff, {
+          cause: If
         })
       }
     }
-    let Xr = null;
+    let sf = null;
 
-    function nr(rr) {
-      Xr = rr
+    function Df(ff) {
+      sf = ff
     }
-    async function Sr(rr, Wr, or) {
-      const mr = Xr,
-        xr = null === mr ? 0 : performance.now();
-      let Vr, Zr = 0;
+    async function zf(ff, tf, If) {
+      const bf = sf,
+        ef = null === bf ? 0 : performance.now();
+      let Lf, nf = 0;
       try {
-        const Wr = new Blob([rr.slice()], {
+        const tf = new Blob([ff.slice()], {
             type: "image/png"
           }),
-          xr = createImageBitmap(Wr, {
+          ef = createImageBitmap(tf, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: or
+            imageOrientation: If
           });
-        Zr = null === mr ? 0 : performance.now(), Vr = await xr
-      } catch (Rr) {
-        throw new dr("decode", null !== Wr && void 0 !== Wr ? Wr : `${rr.byteLength} bytes`, {
-          cause: Rr
+        nf = null === bf ? 0 : performance.now(), Lf = await ef
+      } catch (af) {
+        throw new Ef("decode", null !== tf && void 0 !== tf ? tf : `${ff.byteLength} bytes`, {
+          cause: af
         })
       }
-      if (null !== mr) try {
-        mr({
-          url: Wr,
-          bytes: rr.byteLength,
-          width: Vr.width,
-          height: Vr.height,
-          startMs: xr,
-          returnedMs: Zr,
+      if (null !== bf) try {
+        bf({
+          url: tf,
+          bytes: ff.byteLength,
+          width: Lf.width,
+          height: Lf.height,
+          startMs: ef,
+          returnedMs: nf,
           resolvedMs: performance.now()
         })
-      } catch (gr) {
-        console.warn("an image decode listener threw", gr)
+      } catch (df) {
+        console.warn("an image decode listener threw", df)
       }
-      return Vr
+      return Lf
     }
-    let Er = null;
-    const Br = new Map;
-    let Nr = 1;
-    const Ur = new Map,
-      zr = new Map,
-      Dr = new Map;
-    let pr = null;
+    let uf = null;
+    const Xf = new Map;
+    let of = 1;
+    const Cf = new Map,
+      wf = new Map,
+      Uf = new Map;
+    let Jf = null;
 
-    function Kr(rr) {
-      var Wr;
-      if (Er = rr, null !== rr) {
-        null === (Wr = rr.e_) || void 0 === Wr || Wr.call(rr, Qr);
-        for (const [Wr, or] of Br) Lr(rr, Wr, or);
-        Br.clear()
+    function rf(ff) {
+      var tf;
+      if (uf = ff, null !== ff) {
+        null === (tf = ff.Dp) || void 0 === tf || tf.call(ff, kf);
+        for (const [tf, If] of Xf) Tf(ff, tf, If);
+        Xf.clear()
       }
     }
 
-    function Lr(rr, Wr, or) {
-      Ur.has(Wr) && void 0 !== rr.J_ ? rr.J_(Wr, or) : rr.v_(Wr, or)
+    function Tf(ff, tf, If) {
+      Cf.has(tf) && void 0 !== ff.Bp ? ff.Bp(tf, If) : ff.Xp(tf, If)
     }
 
-    function lr(rr, Wr) {
-      Er ? Lr(Er, rr, Wr) : Br.set(rr, Wr)
+    function Of(ff, tf) {
+      uf ? Tf(uf, ff, tf) : Xf.set(ff, tf)
     }
 
-    function Qr(rr) {
-      const Wr = Ur.get(rr);
-      void 0 === Wr || Wr.decoding || (Wr.decoding = !0, Sr(Wr.bytes, Wr.url, Wr.orientation).then((or => {
-        Wr.decoding = !1, Ur.get(rr) === Wr ? (Wr.failures = 0, lr(rr, or)) : or.close()
-      }), (or => {
-        Wr.decoding = !1, Wr.failures++, 1 === Wr.failures && console.warn(`shellImages: decoding image ${rr} again failed; trying again until it decodes`, or), setTimeout((() => {
-          Qr(rr)
-        }), Math.min(Vr * 2 ** (Wr.failures - 1), Zr))
+    function kf(ff) {
+      const tf = Cf.get(ff);
+      void 0 === tf || tf.decoding || (tf.decoding = !0, zf(tf.bytes, tf.url, tf.orientation).then((If => {
+        tf.decoding = !1, Cf.get(ff) === tf ? (tf.failures = 0, Of(ff, If)) : If.close()
+      }), (If => {
+        tf.decoding = !1, tf.failures++, 1 === tf.failures && console.warn(`shellImages: decoding image ${ff} again failed; trying again until it decodes`, If), setTimeout((() => {
+          kf(ff)
+        }), Math.min(Lf * 2 ** (tf.failures - 1), nf))
       })))
     }
 
-    function Fr(rr) {
-      const Wr = Nr++;
-      return lr(Wr, rr), Wr
+    function Kf(ff) {
+      const tf = of ++;
+      return Of(tf, ff), tf
     }
-    async function ar(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mr.G,
-        xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        Vr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (Vr && "string" === typeof Wr && function() {
-          if (null === pr) {
+    async function lf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bf.D,
+        ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        Lf = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (Lf && "string" === typeof tf && function() {
+          if (null === Jf) {
             if ("undefined" === typeof window) return !1;
-            let rr = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === rr) try {
-              rr = window.localStorage.getItem("labAtlasReuse")
+            let ff = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === ff) try {
+              ff = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            pr = "off" !== rr
+            Jf = "off" !== ff
           }
-          return pr
+          return Jf
         }()) {
-        const mr = function(rr, Wr, or, mr) {
-          const xr = `${or} ${rr}`,
-            Vr = zr.get(xr);
-          if (void 0 === Vr) {
-            const Vr = {
-              key: xr,
-              holders: new Set([mr]),
-              loaded: Cr(rr, Wr, or, !0)
+        const bf = function(ff, tf, If, bf) {
+          const ef = `${If} ${ff}`,
+            Lf = wf.get(ef);
+          if (void 0 === Lf) {
+            const Lf = {
+              key: ef,
+              holders: new Set([bf]),
+              loaded: Bf(ff, tf, If, !0)
             };
-            return zr.set(xr, Vr), Vr.loaded.then((rr => {
-              Dr.set(rr.id, Vr)
+            return wf.set(ef, Lf), Lf.loaded.then((ff => {
+              Uf.set(ff.id, Lf)
             }), (() => {
-              zr.get(xr) === Vr && zr.delete(xr)
-            })), Vr.loaded
+              wf.get(ef) === Lf && wf.delete(ef)
+            })), Lf.loaded
           }
-          if (Vr.holders.has(mr)) return null;
-          return Vr.holders.add(mr), Vr.loaded.catch((() => Cr(rr, Wr, or, !0)))
-        }(Wr, or, xr, rr);
-        if (null !== mr) return mr
+          if (Lf.holders.has(bf)) return null;
+          return Lf.holders.add(bf), Lf.loaded.catch((() => Bf(ff, tf, If, !0)))
+        }(tf, If, ef, ff);
+        if (null !== bf) return bf
       }
-      return Cr(Wr, or, xr, Vr)
+      return Bf(tf, If, ef, Lf)
     }
-    async function Cr(rr, Wr, or, mr) {
-      const Vr = "string" === typeof rr ? rr : null,
-        Zr = await gr(rr, Wr),
-        dr = await Sr(Zr, Vr, or),
+    async function Bf(ff, tf, If, bf) {
+      const Lf = "string" === typeof ff ? ff : null,
+        nf = await df(ff, tf),
+        Ef = await zf(nf, Lf, If),
         {
-          width: Rr,
-          height: Xr
-        } = dr,
-        nr = Nr++;
-      return mr && Rr * Xr * 4 >= xr && Ur.set(nr, {
-        bytes: Zr.slice(),
-        url: Vr,
-        orientation: or,
+          width: af,
+          height: sf
+        } = Ef,
+        Df = of ++;
+      return bf && af * sf * 4 >= ef && Cf.set(Df, {
+        bytes: nf.slice(),
+        url: Lf,
+        orientation: If,
         decoding: !1,
         failures: 0
-      }), lr(nr, dr), {
-        id: nr,
-        width: Rr,
-        height: Xr
+      }), Of(Df, Ef), {
+        id: Df,
+        width: af,
+        height: sf
       }
     }
 
-    function Ar(rr, Wr) {
-      const or = Dr.get(Wr);
-      void 0 !== or && (!or.holders.delete(rr) || or.holders.size > 0) || wr(Wr)
+    function Qf(ff, tf) {
+      const If = Uf.get(tf);
+      void 0 !== If && (!If.holders.delete(ff) || If.holders.size > 0) || Af(tf)
     }
 
-    function fr(rr) {
-      const Wr = Dr.get(rr);
-      void 0 !== Wr && Wr.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${rr} is shared: releaseHeldImage releases it once its last holder does`) : wr(rr)
+    function Yf(ff) {
+      const tf = Uf.get(ff);
+      void 0 !== tf && tf.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ff} is shared: releaseHeldImage releases it once its last holder does`) : Af(ff)
     }
 
-    function wr(rr) {
-      var Wr;
-      const or = Dr.get(rr);
-      void 0 !== or && (Dr.delete(rr), zr.get(or.key) === or && zr.delete(or.key)), Ur.delete(rr);
-      const mr = Br.get(rr);
-      if (mr) return mr.close(), void Br.delete(rr);
-      null === (Wr = Er) || void 0 === Wr || Wr.q_(rr)
+    function Af(ff) {
+      var tf;
+      const If = Uf.get(ff);
+      void 0 !== If && (Uf.delete(ff), wf.get(If.key) === If && wf.delete(If.key)), Cf.delete(ff);
+      const bf = Xf.get(ff);
+      if (bf) return bf.close(), void Xf.delete(ff);
+      null === (tf = uf) || void 0 === tf || tf.Qp(ff)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

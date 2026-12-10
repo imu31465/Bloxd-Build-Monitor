@@ -1,163 +1,163 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  54238: (rr, Wr, or) => {
-    or.d(Wr, {
-      startPlayerCountDebug: () => dr
+  54236: (ff, tf, If) => {
+    If.d(tf, {
+      startPlayerCountDebug: () => Ef
     });
-    var mr = or(42243),
-      xr = or(2763);
-    let Vr = 0,
-      Zr = !1;
+    var bf = If(42214),
+      ef = If(2847);
+    let Lf = 0,
+      nf = !1;
 
-    function dr() {
-      Zr || (Zr = !0, (0, mr.d)((rr => {
-        "reset" !== rr.kind || rr.resume || (Vr = 0), Rr()
-      })), Rr())
+    function Ef() {
+      nf || (nf = !0, (0, bf.b)((ff => {
+        "reset" !== ff.kind || ff.resume || (Lf = 0), af()
+      })), af())
     }
 
-    function Rr() {
-      const rr = mr.h.ids().length;
-      0 !== rr && rr !== Vr && (Vr = rr, (0, xr.k)("playercount", `players ${rr}`))
+    function af() {
+      const ff = bf.e.ids().length;
+      0 !== ff && ff !== Lf && (Lf = ff, (0, ef.i)("playercount", `players ${ff}`))
     }
   },
-  42243: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Sr,
-      h: () => Rr,
-      i: () => Xr
+  42214: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => zf,
+      e: () => af,
+      g: () => sf
     });
-    var mr = or(2330),
-      xr = or(1435),
-      Vr = or(41947),
-      Zr = or(41956),
-      dr = or(41967);
-    const Rr = new class {
+    var bf = If(2421),
+      ef = If(1487),
+      Lf = If(41904),
+      nf = If(41908),
+      Ef = If(41923);
+    const af = new class {
       constructor() {
         this.members = new Map
       }
-      apply(rr) {
-        const Wr = {
+      apply(ff) {
+        const tf = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const mr of rr.sV) {
-          let rr = this.members.get(mr.yV);
-          if (rr || (rr = {
+        for (const bf of ff.hL) {
+          let ff = this.members.get(bf.vL);
+          if (ff || (ff = {
               name: null,
               settings: {}
-            }, this.members.set(mr.yV, rr), Wr.added.push(mr.yV)), null !== mr.iV && (rr.name = mr.iV), null !== mr.PV || mr.jV.length > 0) {
-            const or = null === mr.PV ? {} : JSON.parse(mr.PV);
-            Object.assign(rr.settings, or);
-            for (const Wr of mr.jV) delete rr.settings[Wr], or[Wr] = void 0;
-            Wr.settingChanges.push({
-              playerId: mr.yV,
-              settings: or
+            }, this.members.set(bf.vL, ff), tf.added.push(bf.vL)), null !== bf.NL && (ff.name = bf.NL), null !== bf.GL || bf.ZL.length > 0) {
+            const If = null === bf.GL ? {} : JSON.parse(bf.GL);
+            Object.assign(ff.settings, If);
+            for (const tf of bf.ZL) delete ff.settings[tf], If[tf] = void 0;
+            tf.settingChanges.push({
+              playerId: bf.vL,
+              settings: If
             })
           }
         }
-        for (const mr of rr.rZ) {
-          const rr = this.members.get(mr);
-          var or;
-          if (rr) this.members.delete(mr), Wr.removed.push({
-            playerId: mr,
-            name: null !== (or = rr.name) && void 0 !== or ? or : void 0
+        for (const bf of ff.xL) {
+          const ff = this.members.get(bf);
+          var If;
+          if (ff) this.members.delete(bf), tf.removed.push({
+            playerId: bf,
+            name: null !== (If = ff.name) && void 0 !== If ? If : void 0
           })
         }
-        return Wr
+        return tf
       }
-      has(rr) {
-        return this.members.has(rr)
+      has(ff) {
+        return this.members.has(ff)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(rr) {
-        var Wr, or;
-        return null !== (Wr = null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : void 0
+      getName(ff) {
+        var tf, If;
+        return null !== (tf = null === (If = this.members.get(ff)) || void 0 === If ? void 0 : If.name) && void 0 !== tf ? tf : void 0
       }
-      getSettings(rr) {
-        var Wr;
-        return null === (Wr = this.members.get(rr)) || void 0 === Wr ? void 0 : Wr.settings
+      getSettings(ff) {
+        var tf;
+        return null === (tf = this.members.get(ff)) || void 0 === tf ? void 0 : tf.settings
       }
-      getSetting(rr, Wr) {
-        var or;
-        return null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.settings[Wr]
+      getSetting(ff, tf) {
+        var If;
+        return null === (If = this.members.get(ff)) || void 0 === If ? void 0 : If.settings[tf]
       }
       clear() {
         this.members.clear()
       }
     };
-    let gr = {};
+    let df = {};
 
-    function Xr(rr) {
-      return gr[rr]
+    function sf(ff) {
+      return df[ff]
     }
-    const nr = new xr.e;
+    const Df = new ef.c;
 
-    function Sr(rr) {
-      return nr.add(rr)
+    function zf(ff) {
+      return Df.add(ff)
     }
 
-    function Er(rr) {
-      nr.callEach(rr, "a roster listener")
-    }(0, dr.m)(Vr.gb, (rr => {
-      const Wr = (0, Zr.d)(Vr.gb, rr);
-      if (void 0 === Wr) return;
-      const or = Wr.sV.some((rr => {
+    function uf(ff) {
+      Df.callEach(ff, "a roster listener")
+    }(0, Ef.g)(Lf.Z, (ff => {
+      const tf = (0, nf.f)(Lf.Z, ff);
+      if (void 0 === tf) return;
+      const If = tf.hL.some((ff => {
           let {
-            yV: Wr,
-            iV: or
-          } = rr;
-          return null !== or && Rr.has(Wr) && Rr.getName(Wr) !== or
+            vL: tf,
+            NL: If
+          } = ff;
+          return null !== If && af.has(tf) && af.getName(tf) !== If
         })),
         {
-          added: xr,
-          removed: dr,
-          settingChanges: gr
-        } = Rr.apply(Wr),
-        Xr = new Set;
-      for (const mr of gr)
-        for (const rr in mr.settings) Xr.add(rr);
-      const nr = or || xr.length > 0 || dr.length > 0;
-      (nr || Xr.has("hideNameSeed")) && function() {
-        const rr = new Map;
-        for (const Wr of Rr.ids()) {
-          const or = Rr.getName(Wr),
-            mr = Rr.getSetting(Wr, "hideNameSeed");
-          void 0 !== or && void 0 !== mr && null !== mr && rr.set(or, mr)
+          added: ef,
+          removed: Ef,
+          settingChanges: df
+        } = af.apply(tf),
+        sf = new Set;
+      for (const bf of df)
+        for (const ff in bf.settings) sf.add(ff);
+      const Df = If || ef.length > 0 || Ef.length > 0;
+      (Df || sf.has("hideNameSeed")) && function() {
+        const ff = new Map;
+        for (const tf of af.ids()) {
+          const If = af.getName(tf),
+            bf = af.getSetting(tf, "hideNameSeed");
+          void 0 !== If && void 0 !== bf && null !== bf && ff.set(If, bf)
         }
-        mr.c.replaceAll(rr)
-      }(), Er({
+        bf.c.replaceAll(ff)
+      }(), uf({
         kind: "roster",
-        members: nr,
-        settings: Xr
+        members: Df,
+        settings: sf
       })
-    })), (0, dr.m)(Vr.S, (rr => {
-      const Wr = (0, Zr.d)(Vr.S, rr);
-      if (void 0 !== Wr) {
+    })), (0, Ef.g)(Lf.P, (ff => {
+      const tf = (0, nf.f)(Lf.P, ff);
+      if (void 0 !== tf) {
         for (const {
-            wV: rr,
-            OV: or,
-            kV: mr
+            UL: ff,
+            JL: If,
+            rL: bf
           }
-          of Wr) gr[rr] = {
-          ...gr[rr],
-          [or]: mr
+          of tf) df[ff] = {
+          ...df[ff],
+          [If]: bf
         };
-        Er({
+        uf({
           kind: "cosmetics",
-          updates: Wr
+          updates: tf
         })
       }
-    })), (0, dr.f)((() => {
-      Rr.clear(), gr = {}, mr.c.clear(), Er({
+    })), (0, Ef.d)((() => {
+      af.clear(), df = {}, bf.c.clear(), uf({
         kind: "reset",
         resume: !1
       })
-    })), (0, dr.i)((() => {
-      Rr.clear(), Er({
+    })), (0, Ef.f)((() => {
+      af.clear(), uf({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,171 +1,171 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  53216: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      PostMatchWinners: () => Er
+  53241: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      PostMatchWinners: () => uf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(37476),
-      dr = or(40189),
-      Rr = or(40216),
-      gr = or(2376),
-      Xr = or(40499),
-      nr = or(40505),
-      Sr = or(1425);
-    const Er = (0, mr.memo)((function(rr) {
-      var Wr, or;
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(37459),
+      Ef = If(40216),
+      af = If(40238),
+      df = If(2455),
+      sf = If(40501),
+      Df = If(40510),
+      zf = If(1474);
+    const uf = (0, bf.memo)((function(ff) {
+      var tf, If;
       let {
-        view: xr
-      } = rr;
-      const Er = (0, gr.j)("players"),
-        Br = (0, mr.useRef)(null),
-        Nr = xr.winners.slice(0, (0, Xr.p)(xr)),
-        Ur = xr.winners.length - Nr.length,
-        zr = (0, mr.useMemo)((() => Nr.map((rr => ({
-          cosmetics: (0, Xr.c)(rr, Er.byId),
+        view: ef
+      } = ff;
+      const uf = (0, df.i)("players"),
+        Xf = (0, bf.useRef)(null),
+        of = ef.winners.slice(0, (0, sf.v)(ef)),
+        Cf = ef.winners.length - of.length,
+        wf = (0, bf.useMemo)((() => of.map((ff => ({
+          cosmetics: (0, sf.d)(ff, uf.byId),
           size: 1.15,
-          eC: null,
-          animation: dr.h
-        })))), [xr.Cn]),
-        Dr = (0, mr.useMemo)((() => ({
-          figures: zr,
-          shown: zr.map((() => !0))
-        })), [zr]);
-      return (0, Rr.d)(Br, Zr.f, Dr), (0, Sr.jsxs)("div", {
+          Gk: null,
+          animation: Ef.i
+        })))), [ef.Vs]),
+        Uf = (0, bf.useMemo)((() => ({
+          figures: wf,
+          shown: wf.map((() => !0))
+        })), [wf]);
+      return (0, af.c)(Xf, nf.c, Uf), (0, zf.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": Nr.length,
-          "--teamColour": null !== (Wr = null === (or = Nr[0]) || void 0 === or ? void 0 : or.colour) && void 0 !== Wr ? Wr : void 0
+          "--figures": of.length,
+          "--teamColour": null !== (tf = null === (If = of [0]) || void 0 === If ? void 0 : If.colour) && void 0 !== tf ? tf : void 0
         },
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, Sr.jsx)("div", {
+          children: (0, zf.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: Br
+            ref: Xf
           })
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: Nr.map((rr => (0, Sr.jsxs)("div", {
-            className: Vr()("PostMatchWinnersName", {
-              IsLocal: rr.isLocal
+          children: of.map((ff => (0, zf.jsxs)("div", {
+            className: Lf()("PostMatchWinnersName", {
+              IsLocal: ff.isLocal
             }),
-            children: [(0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: rr.name
-            }), (0, Sr.jsx)(nr.e, {
-              row: rr
+              children: ff.name
+            }), (0, zf.jsx)(Df.e, {
+              row: ff
             })]
-          }, rr.index)))
-        }), Ur > 0 && (0, Sr.jsxs)("div", {
+          }, ff.index)))
+        }), Cf > 0 && (0, zf.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", Ur]
+          children: ["+", Cf]
         })]
       })
     }))
   },
-  40216: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr
+  40238: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(68),
-      xr = or(5164);
+    var bf = If(77),
+      ef = If(5132);
 
-    function Vr(rr, Wr, or) {
-      const Vr = (0, mr.useRef)(null),
+    function Lf(ff, tf, If) {
+      const Lf = (0, bf.useRef)(null),
         {
-          width: Zr,
-          height: dr
-        } = (0, xr.d)(rr);
-      (0, mr.useEffect)((() => {
-        const or = Wr(rr.current);
-        return Vr.current = or, () => {
-          or.close(), Vr.current = null
+          width: nf,
+          height: Ef
+        } = (0, ef.b)(ff);
+      (0, bf.useEffect)((() => {
+        const If = tf(ff.current);
+        return Lf.current = If, () => {
+          If.close(), Lf.current = null
         }
-      }), [rr, Wr]), (0, mr.useEffect)((() => {
-        Zr <= 0 || dr <= 0 || Vr.current.resize(Zr, dr)
-      }), [Zr, dr]), (0, mr.useEffect)((() => {
-        Vr.current.show(or)
-      }), [or])
+      }), [ff, tf]), (0, bf.useEffect)((() => {
+        nf <= 0 || Ef <= 0 || Lf.current.resize(nf, Ef)
+      }), [nf, Ef]), (0, bf.useEffect)((() => {
+        Lf.current.show(If)
+      }), [If])
     }
   },
-  40189: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      g: () => nr,
-      h: () => Rr
+  40216: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => zf,
+      f: () => Df,
+      i: () => af
     });
-    var mr = or(40200),
-      xr = or(40192);
+    var bf = If(40228),
+      ef = If(40223);
 
-    function Vr(rr, Wr) {
-      let [or, mr, xr] = rr;
-      return [0, .5, 1].map((rr => ({
-        timeFraction: rr,
+    function Lf(ff, tf) {
+      let [If, bf, ef] = ff;
+      return [0, .5, 1].map((ff => ({
+        timeFraction: ff,
         rotation: {
-          EZ: "catmull-rom-spline",
-          point: [or, mr, xr + (.5 === rr ? Wr : 0)]
+          nn: "catmull-rom-spline",
+          point: [If, bf, ef + (.5 === ff ? tf : 0)]
         }
       })))
     }
 
-    function Zr(rr, Wr, or) {
+    function nf(ff, tf, If) {
       return {
-        RZ: 3200,
+        HL: 3200,
         loop: !0,
-        XZ: {
+        tn: {
           Root: {
-            timeline: [0, .5, 1].map((rr => ({
-              timeFraction: rr,
+            timeline: [0, .5, 1].map((ff => ({
+              timeFraction: ff,
               position: {
-                EZ: "catmull-rom-spline",
-                point: [0, .5 === rr ? .18 : 0, 0]
+                nn: "catmull-rom-spline",
+                point: [0, .5 === ff ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((rr => ({
-              timeFraction: rr,
+            timeline: [0, .25, .75, 1].map((ff => ({
+              timeFraction: ff,
               rotation: {
-                EZ: "catmull-rom-spline",
-                point: [0, .25 === rr ? .12 : .75 === rr ? -.12 : 0, 0]
+                nn: "catmull-rom-spline",
+                point: [0, .25 === ff ? .12 : .75 === ff ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Vr(rr, or)
+            timeline: Lf(ff, If)
           },
           ArmRightMesh: {
-            timeline: Vr(Wr, -or)
+            timeline: Lf(tf, -If)
           }
         }
       }
     }
-    const dr = Zr([0, 0, 0], [0, 0, 0], .07),
-      Rr = (0, xr.e)((0, mr.e)(dr), "mobIdle"),
-      gr = Zr([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Xr = Zr([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      nr = (0, xr.e)((0, mr.e)(gr), "gunReady"),
-      Sr = (0, xr.e)((0, mr.e)(Xr), "gunAimed")
+    const Ef = nf([0, 0, 0], [0, 0, 0], .07),
+      af = (0, ef.c)((0, bf.e)(Ef), "mobIdle"),
+      df = nf([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      sf = nf([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Df = (0, ef.c)((0, bf.e)(df), "gunReady"),
+      zf = (0, ef.c)((0, bf.e)(sf), "gunAimed")
   },
-  40192: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => xr,
-      f: () => Vr
+  40223: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef,
+      e: () => Lf
     });
-    const mr = new WeakMap;
+    const bf = new WeakMap;
 
-    function xr(rr, Wr) {
-      return mr.set(rr, Wr), rr
+    function ef(ff, tf) {
+      return bf.set(ff, tf), ff
     }
 
-    function Vr(rr) {
-      var Wr;
-      return null !== (Wr = mr.get(rr)) && void 0 !== Wr ? Wr : null
+    function Lf(ff) {
+      var tf;
+      return null !== (tf = bf.get(ff)) && void 0 !== tf ? tf : null
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

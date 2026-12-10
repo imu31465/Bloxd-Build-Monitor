@@ -1,34 +1,34 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  53598: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      openSeasonPassRewardsCreditedPopup: () => Zr
+  53609: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      openSeasonPassRewardsCreditedPopup: () => nf
     });
-    var mr = or(1604),
-      xr = or(1613),
-      Vr = or(1425);
+    var bf = If(1641),
+      ef = If(1645),
+      Lf = If(1474);
 
-    function Zr(rr) {
-      mr.NotificationProvider.showCustomPopup({
-        body: Wr => (0, Vr.jsx)(xr.j, {
+    function nf(ff) {
+      bf.NotificationProvider.showCustomPopup({
+        body: tf => (0, Lf.jsx)(ef.j, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: Wr
+            onClick: tf
           },
-          children: (0, Vr.jsx)("ul", {
+          children: (0, Lf.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: rr.map((rr => {
+            children: ff.map((ff => {
               let {
-                name: Wr,
-                amount: or
-              } = rr;
-              return (0, Vr.jsx)("li", {
-                children: `+${or.toLocaleString()} ${Wr}`
-              }, Wr)
+                name: tf,
+                amount: If
+              } = ff;
+              return (0, Lf.jsx)("li", {
+                children: `+${If.toLocaleString()} ${tf}`
+              }, tf)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

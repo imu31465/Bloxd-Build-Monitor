@@ -1,84 +1,84 @@
 export const id = 246;
 export const ids = [246, 247];
 export const modules = {
-  37156: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      reportJsMainStall: () => dr,
-      resetJsMainStallReport: () => Rr
+  37158: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      reportJsMainStall: () => Ef,
+      resetJsMainStallReport: () => af
     });
-    var mr = or(37161),
-      xr = or(2136),
-      Vr = or(37165);
-    let Zr = !1;
+    var bf = If(37167),
+      ef = If(2200),
+      Lf = If(37173);
+    let nf = !1;
 
-    function dr(rr, Wr, or, dr) {
-      Zr || (Zr = !0, (0, xr.reportClientError)("wasm_load", (0, Vr.e)(rr, Wr, or, dr, (0, Vr.g)()), "JS-mainStall", !0, mr.CAPPED_COUNTS_VISIT_CAP))
+    function Ef(ff, tf, If, Ef) {
+      nf || (nf = !0, (0, ef.reportClientError)("wasm_load", (0, Lf.c)(ff, tf, If, Ef, (0, Lf.d)()), "JS-mainStall", !0, bf.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function Rr() {
-      Zr = !1
+    function af() {
+      nf = !1
     }
   },
-  37165: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      g: () => Zr
+  37173: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef,
+      d: () => nf
     });
-    var mr = or(899),
-      xr = or(765),
-      Vr = or(37174);
+    var bf = If(929),
+      ef = If(791),
+      Lf = If(37179);
 
-    function Zr() {
-      var rr, Wr, or;
-      return null !== (rr = (0, mr.l)(null !== (Wr = null === (or = (0, xr.n)()) || void 0 === or ? void 0 : or.renderer) && void 0 !== Wr ? Wr : null, (0, xr.j)())) && void 0 !== rr ? rr : "unknown"
+    function nf() {
+      var ff, tf, If;
+      return null !== (ff = (0, bf.h)(null !== (tf = null === (If = (0, ef.o)()) || void 0 === If ? void 0 : If.renderer) && void 0 !== tf ? tf : null, (0, ef.k)())) && void 0 !== ff ? ff : "unknown"
     }
 
-    function dr(rr, Wr, or, mr, xr) {
-      const Zr = null === Wr ? "untimed" : `${Math.round(Wr)} ms`;
-      return `frames stalled, ${or}, gpu ${(0,Vr.b)(xr)}, blocking ${Zr}, drawn ${Math.round(rr)} ms apart, timers ${mr.timers}, timer gap ${Math.round(mr.longestGapMs)} ms`
+    function Ef(ff, tf, If, bf, ef) {
+      const nf = null === tf ? "untimed" : `${Math.round(tf)} ms`;
+      return `frames stalled, ${If}, gpu ${(0,Lf.d)(ef)}, blocking ${nf}, drawn ${Math.round(ff)} ms apart, timers ${bf.timers}, timer gap ${Math.round(bf.longestGapMs)} ms`
     }
   },
-  37161: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      CAPPED_COUNTS_VISIT_CAP: () => Vr,
-      reportCappedWasmFailure: () => Rr,
-      reportUncappedWasmFailure: () => dr,
-      reportWasmCrash: () => xr,
-      reportWasmFailure: () => Zr
+  37167: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      CAPPED_COUNTS_VISIT_CAP: () => Lf,
+      reportCappedWasmFailure: () => af,
+      reportUncappedWasmFailure: () => Ef,
+      reportWasmCrash: () => ef,
+      reportWasmFailure: () => nf
     });
-    var mr = or(2136);
+    var bf = If(2200);
 
-    function xr(rr) {
-      (0, mr.reportClientError)("wasm_load", rr.message, rr.code)
+    function ef(ff) {
+      (0, bf.reportClientError)("wasm_load", ff.message, ff.code)
     }
-    const Vr = mr.MAX_ERRORS_PER_VISIT - 4;
+    const Lf = bf.MAX_ERRORS_PER_VISIT - 4;
 
-    function Zr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, mr.MAX_ERRORS_PER_VISIT, {
-        context: xr
+    function nf(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, bf.MAX_ERRORS_PER_VISIT, {
+        context: ef
       })
     }
 
-    function dr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, 1 / 0, {
-        context: xr
+    function Ef(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, 1 / 0, {
+        context: ef
       })
     }
 
-    function Rr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, Vr, {
-        context: xr
+    function af(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, Lf, {
+        context: ef
       })
     }
   },
-  37174: (rr, Wr, or) => {
-    function mr(rr) {
-      return String(rr).replace(/\d/g, (rr => String.fromCharCode(97 + Number(rr))))
+  37179: (ff, tf, If) => {
+    function bf(ff) {
+      return String(ff).replace(/\d/g, (ff => String.fromCharCode(97 + Number(ff))))
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      d: () => bf
     })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

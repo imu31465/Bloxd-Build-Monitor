@@ -1,121 +1,121 @@
 export const id = 262;
 export const ids = [260, 262];
 export const modules = {
-  42405: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Er,
-      d: () => nr
+  42367: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => uf,
+      d: () => Df
     });
-    or(42408);
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1329),
-      Zr = or(40013),
-      dr = or(42388),
-      Rr = or(40026),
-      gr = or(42417),
-      Xr = or(1425);
+    If(42374);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1379),
+      nf = If(40014),
+      Ef = If(42354),
+      af = If(40035),
+      df = If(42378),
+      sf = If(1474);
 
-    function nr() {
+    function Df() {
       const {
-        t: rr
-      } = (0, Vr.v)();
-      return (0, Xr.jsx)("span", {
+        t: ff
+      } = (0, Lf.B)();
+      return (0, sf.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: rr("achievements:unverifiedHint"),
-        children: rr("achievements:unverified")
+        title: ff("achievements:unverifiedHint"),
+        children: ff("achievements:unverified")
       })
     }
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        snapshot: Wr
-      } = rr;
+        snapshot: tf
+      } = ff;
       const {
-        t: or,
-        selectedLanguage: mr
-      } = (0, Vr.v)(), Zr = mr.code, dr = (0, gr.d)(Wr);
-      return (0, Xr.jsxs)("div", {
+        t: If,
+        selectedLanguage: bf
+      } = (0, Lf.B)(), nf = bf.code, Ef = (0, df.e)(tf);
+      return (0, sf.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, Xr.jsx)("p", {
+        children: [(0, sf.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === dr.length ? or("achievements:creatorGamesEmpty") : or("achievements:creatorGamesNotice")
-        }), dr.map((rr => (0, Xr.jsxs)("section", {
-          className: xr()("AchievementCreatorGame", {
-            Current: rr.current
+          children: 0 === Ef.length ? If("achievements:creatorGamesEmpty") : If("achievements:creatorGamesNotice")
+        }), Ef.map((ff => (0, sf.jsxs)("section", {
+          className: ef()("AchievementCreatorGame", {
+            Current: ff.current
           }),
-          children: [(0, Xr.jsxs)("div", {
+          children: [(0, sf.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, Xr.jsx)("span", {
+            children: [(0, sf.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: rr.name
-            }), (0, Xr.jsx)(nr, {}), (0, Xr.jsx)("span", {
+              children: ff.name
+            }), (0, sf.jsx)(Df, {}), (0, sf.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === rr.total ? or("achievements:creatorUnlockedCount", {
-                count: rr.unlocked.toLocaleString(Zr)
-              }) : or("achievements:unlockedCount", {
-                unlocked: rr.unlocked.toLocaleString(Zr),
-                total: rr.total.toLocaleString(Zr)
+              children: null === ff.total ? If("achievements:creatorUnlockedCount", {
+                count: ff.unlocked.toLocaleString(nf)
+              }) : If("achievements:unlockedCount", {
+                unlocked: ff.unlocked.toLocaleString(nf),
+                total: ff.total.toLocaleString(nf)
               })
             })]
-          }), rr.achievements.map((rr => (0, Xr.jsx)(Br, {
-            view: rr
-          }, rr.key)))]
-        }, rr.scope)))]
+          }), ff.achievements.map((ff => (0, sf.jsx)(Xf, {
+            view: ff
+          }, ff.key)))]
+        }, ff.scope)))]
       })
     }
 
-    function Er(rr) {
+    function uf(ff) {
       let {
-        snapshot: Wr
-      } = rr;
+        snapshot: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Vr.v)();
-      return 0 === (0, gr.d)(Wr).length ? null : (0, Xr.jsxs)("section", {
+        t: If
+      } = (0, Lf.B)();
+      return 0 === (0, df.e)(tf).length ? null : (0, sf.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, Xr.jsx)("h3", {
+        children: [(0, sf.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: or("achievements:creatorGames")
-        }), (0, Xr.jsx)(Sr, {
-          snapshot: Wr
+          children: If("achievements:creatorGames")
+        }), (0, sf.jsx)(zf, {
+          snapshot: tf
         })]
       })
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        view: Wr
-      } = rr;
+        view: tf
+      } = ff;
       const {
-        t: or,
-        selectedLanguage: mr
-      } = (0, Vr.v)(), gr = null === Wr.unlockedAt;
-      return (0, Xr.jsxs)("div", {
-        className: xr()("AchievementRow", {
-          Locked: gr
+        t: If,
+        selectedLanguage: bf
+      } = (0, Lf.B)(), df = null === tf.unlockedAt;
+      return (0, sf.jsxs)("div", {
+        className: ef()("AchievementRow", {
+          Locked: df
         }),
-        children: [(0, Xr.jsx)(Zr.c, {
+        children: [(0, sf.jsx)(nf.e, {
           className: "AchievementRowIcon",
-          scope: Wr.scope,
-          id: Wr.id,
-          locked: gr
-        }), (0, Xr.jsxs)("div", {
+          scope: tf.scope,
+          id: tf.id,
+          locked: df
+        }), (0, sf.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Xr.jsx)("span", {
+          children: [(0, sf.jsx)("span", {
             className: "AchievementRowTitle",
-            children: Wr.title
-          }), (0, Xr.jsx)("span", {
+            children: tf.title
+          }), (0, sf.jsx)("span", {
             className: "AchievementRowDescription",
-            children: Wr.description
-          }), (0, Xr.jsxs)("div", {
+            children: tf.description
+          }), (0, sf.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [Wr.progress && (0, Xr.jsx)(dr.b, {
-              value: Wr.progress.value,
-              target: Wr.progress.target
-            }), null !== Wr.unlockedAt && (0, Xr.jsx)("span", {
-              children: or("achievements:unlockedOn", {
-                date: (0, Rr.d)(mr.code, Wr.unlockedAt)
+            children: [tf.progress && (0, sf.jsx)(Ef.b, {
+              value: tf.progress.value,
+              target: tf.progress.target
+            }), null !== tf.unlockedAt && (0, sf.jsx)("span", {
+              children: If("achievements:unlockedOn", {
+                date: (0, af.c)(bf.code, tf.unlockedAt)
               })
             })]
           })]
@@ -123,548 +123,548 @@ export const modules = {
       })
     }
   },
-  42374: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr,
-      d: () => dr
+  42334: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => af,
+      g: () => Ef
     });
-    var mr = or(4129),
-      xr = or(1329),
-      Vr = or(40026),
-      Zr = or(1425);
+    var bf = If(4147),
+      ef = If(1379),
+      Lf = If(40035),
+      nf = If(1474);
 
-    function dr(rr) {
-      return `AchievementDifficulty-${rr}`
+    function Ef(ff) {
+      return `AchievementDifficulty-${ff}`
     }
 
-    function Rr(rr) {
+    function af(ff) {
       let {
-        difficulty: Wr,
-        labelShown: or = !0
-      } = rr;
+        difficulty: tf,
+        labelShown: If = !0
+      } = ff;
       const {
-        t: Rr
-      } = (0, xr.v)(), gr = mr.e.indexOf(Wr) + 1;
-      return (0, Zr.jsxs)("span", {
-        className: `AchievementDifficultyPips ${dr(Wr)}`,
-        children: [(0, Zr.jsx)("span", {
+        t: af
+      } = (0, ef.B)(), df = bf.h.indexOf(tf) + 1;
+      return (0, nf.jsxs)("span", {
+        className: `AchievementDifficultyPips ${Ef(tf)}`,
+        children: [(0, nf.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: mr.e.map(((rr, Wr) => (0, Zr.jsx)("span", {
-            className: Wr < gr ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, rr)))
-        }), (0, Zr.jsx)("span", {
-          className: or ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, Vr.j)(Rr, Wr)
+          children: bf.h.map(((ff, tf) => (0, nf.jsx)("span", {
+            className: tf < df ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, ff)))
+        }), (0, nf.jsx)("span", {
+          className: If ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, Lf.j)(af, tf)
         })]
       })
     }
   },
-  40013: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => zr
+  40014: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => wf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(40019),
-      dr = or(4122),
-      Rr = or(4129);
-    const gr = new Map([
-      [Rr.lb, () => or.e(320).then((() => or(52857))).then((rr => rr.default))]
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(40019),
+      Ef = If(4145),
+      af = If(4147);
+    const df = new Map([
+      [af.bb, () => If.e(320).then((() => If(52859))).then((ff => ff.default))]
     ]);
-    var Xr = or(1644),
-      nr = or(1425);
-    const Sr = new Map;
+    var sf = If(1686),
+      Df = If(1474);
+    const zf = new Map;
 
-    function Er(rr) {
-      var Wr;
-      const [or, xr] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        if (null === rr || Sr.has(rr) || ! function(rr) {
-            return gr.has(rr)
-          }(rr)) return;
-        let Wr = !0;
-        return async function(rr) {
-          const Wr = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gr).get(rr);
-          return Wr ? Wr().catch((Wr => (console.error(`Failed to load achievement art for ${rr}`, Wr), null))) : null
-        }(rr).then((or => {
-          null !== or && (Sr.set(rr, or), Wr && xr({
-            scope: rr,
-            art: or
+    function uf(ff) {
+      var tf;
+      const [If, ef] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        if (null === ff || zf.has(ff) || ! function(ff) {
+            return df.has(ff)
+          }(ff)) return;
+        let tf = !0;
+        return async function(ff) {
+          const tf = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : df).get(ff);
+          return tf ? tf().catch((tf => (console.error(`Failed to load achievement art for ${ff}`, tf), null))) : null
+        }(ff).then((If => {
+          null !== If && (zf.set(ff, If), tf && ef({
+            scope: ff,
+            art: If
           }))
         })), () => {
-          Wr = !1
+          tf = !1
         }
-      }), [rr]), null === rr ? null : (null === or || void 0 === or ? void 0 : or.scope) === rr ? or.art : null !== (Wr = Sr.get(rr)) && void 0 !== Wr ? Wr : null
+      }), [ff]), null === ff ? null : (null === If || void 0 === If ? void 0 : If.scope) === ff ? If.art : null !== (tf = zf.get(ff)) && void 0 !== tf ? tf : null
     }
-    const Br = 128;
-    let Nr = 0;
+    const Xf = 128;
+    let of = 0;
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        src: Wr,
-        silhouette: or
-      } = rr;
-      const [xr] = (0, mr.useState)((() => Nr++)), [Vr, Zr] = (0, mr.useState)(!1);
-      if (Vr) return null;
-      const dr = `AchievementArtOutline${xr}${or?"Silhouette":""}`;
-      return (0, nr.jsxs)("svg", {
+        src: tf,
+        silhouette: If
+      } = ff;
+      const [ef] = (0, bf.useState)((() => of ++)), [Lf, nf] = (0, bf.useState)(!1);
+      if (Lf) return null;
+      const Ef = `AchievementArtOutline${ef}${If?"Silhouette":""}`;
+      return (0, Df.jsxs)("svg", {
         className: "AchievementIconArt",
         viewBox: "-8 -8 144 144",
-        children: [(0, nr.jsxs)("filter", {
-          id: dr,
+        children: [(0, Df.jsxs)("filter", {
+          id: Ef,
           colorInterpolationFilters: "sRGB",
-          children: [(0, nr.jsx)("feComponentTransfer", {
-            in: or ? "SourceAlpha" : "SourceGraphic",
+          children: [(0, Df.jsx)("feComponentTransfer", {
+            in: If ? "SourceAlpha" : "SourceGraphic",
             result: "art",
-            children: (0, nr.jsx)("feFuncA", {
+            children: (0, Df.jsx)("feFuncA", {
               type: "table",
               tableValues: "0 1 1 1"
             })
-          }), (0, nr.jsx)("feMorphology", {
+          }), (0, Df.jsx)("feMorphology", {
             in: "SourceAlpha",
             operator: "dilate",
             radius: 8,
             result: "outline"
-          }), or ? (0, nr.jsxs)(nr.Fragment, {
-            children: [(0, nr.jsx)("feComposite", {
+          }), If ? (0, Df.jsxs)(Df.Fragment, {
+            children: [(0, Df.jsx)("feComposite", {
               in: "outline",
               in2: "art",
               operator: "out",
               result: "ring"
-            }), (0, nr.jsx)("feComponentTransfer", {
+            }), (0, Df.jsx)("feComponentTransfer", {
               in: "art",
-              children: (0, nr.jsx)("feFuncA", {
+              children: (0, Df.jsx)("feFuncA", {
                 type: "linear",
                 slope: .55
               })
-            }), (0, nr.jsx)("feComposite", {
+            }), (0, Df.jsx)("feComposite", {
               in2: "ring",
               operator: "over"
             })]
-          }) : (0, nr.jsx)("feComposite", {
+          }) : (0, Df.jsx)("feComposite", {
             in: "art",
             in2: "outline",
             operator: "over"
           })]
-        }, dr), (0, nr.jsx)("image", {
-          href: Wr,
-          width: Br,
-          height: Br,
-          filter: `url(#${dr})`,
+        }, Ef), (0, Df.jsx)("image", {
+          href: tf,
+          width: Xf,
+          height: Xf,
+          filter: `url(#${Ef})`,
           onError: () => {
-            Zr(!0)
+            nf(!0)
           }
         })]
       })
     }
-    const zr = (0, mr.memo)((function(rr) {
+    const wf = (0, bf.memo)((function(ff) {
       let {
-        scope: Wr,
-        id: or,
-        locked: mr,
-        hidden: xr = !1,
-        lockBadge: Rr = !0,
-        className: gr
-      } = rr;
-      const Sr = Er(xr ? null : Wr),
-        Br = Sr && Object.hasOwn(Sr, or) ? Sr[or] : null,
-        Nr = xr ? null : function(rr, Wr) {
-          var or, mr;
-          return null !== (or = null === (mr = Zr.h.getDefinition((0, dr.f)(rr, Wr))) || void 0 === mr ? void 0 : mr.category) && void 0 !== or ? or : null
-        }(Wr, or);
-      return (0, nr.jsxs)("span", {
-        className: Vr()("AchievementIcon", Nr && `AchievementTile-${Nr}`, gr, {
-          AchievementIconLocked: mr
+        scope: tf,
+        id: If,
+        locked: bf,
+        hidden: ef = !1,
+        lockBadge: af = !0,
+        className: df
+      } = ff;
+      const zf = uf(ef ? null : tf),
+        Xf = zf && Object.hasOwn(zf, If) ? zf[If] : null,
+        of = ef ? null : function(ff, tf) {
+          var If, bf;
+          return null !== (If = null === (bf = nf.g.getDefinition((0, Ef.i)(ff, tf))) || void 0 === bf ? void 0 : bf.category) && void 0 !== If ? If : null
+        }(tf, If);
+      return (0, Df.jsxs)("span", {
+        className: Lf()("AchievementIcon", of && `AchievementTile-${of}`, df, {
+          AchievementIconLocked: bf
         }),
         "aria-hidden": "true",
-        children: [(0, nr.jsxs)("span", {
+        children: [(0, Df.jsxs)("span", {
           className: "AchievementIconFace",
-          children: [xr && (0, nr.jsx)("span", {
+          children: [ef && (0, Df.jsx)("span", {
             className: "AchievementIconSecretMark",
             children: "?"
-          }), null !== Br && (0, nr.jsx)(Ur, {
-            src: Br,
-            silhouette: mr
-          }, Br)]
-        }), mr && Rr && (0, nr.jsx)("span", {
+          }), null !== Xf && (0, Df.jsx)(Cf, {
+            src: Xf,
+            silhouette: bf
+          }, Xf)]
+        }), bf && af && (0, Df.jsx)("span", {
           className: "AchievementIconLockBadge",
-          children: (0, nr.jsx)(Xr.e, {
+          children: (0, Df.jsx)(sf.b, {
             name: "lock"
           })
         })]
       })
     }))
   },
-  42388: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr
+  42354: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Ef
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1329),
-      Zr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1379),
+      nf = If(1474);
 
-    function dr(rr) {
+    function Ef(ff) {
       let {
-        value: Wr,
-        target: or,
-        compact: mr = !1
-      } = rr;
+        value: tf,
+        target: If,
+        compact: bf = !1
+      } = ff;
       const {
-        t: dr,
-        selectedLanguage: Rr
-      } = (0, Vr.v)(), gr = dr("achievements:progress", {
-        value: Wr.toLocaleString(Rr.code),
-        target: or.toLocaleString(Rr.code)
+        t: Ef,
+        selectedLanguage: af
+      } = (0, Lf.B)(), df = Ef("achievements:progress", {
+        value: tf.toLocaleString(af.code),
+        target: If.toLocaleString(af.code)
       });
-      return (0, Zr.jsxs)("div", {
-        className: xr()("AchievementProgress", {
-          Compact: mr
+      return (0, nf.jsxs)("div", {
+        className: ef()("AchievementProgress", {
+          Compact: bf
         }),
-        children: [(0, Zr.jsx)("div", {
+        children: [(0, nf.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": or,
-          "aria-valuenow": Wr,
-          "aria-valuetext": gr,
-          children: (0, Zr.jsx)("div", {
+          "aria-valuemax": If,
+          "aria-valuenow": tf,
+          "aria-valuetext": df,
+          children: (0, nf.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*Wr/or)}%`
+              width: `${Math.min(100,100*tf/If)}%`
             }
           })
-        }), (0, Zr.jsx)("span", {
+        }), (0, nf.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: gr
+          children: df
         })]
       })
     }
   },
-  53213: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => er
+  53238: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => hf
     });
-    var mr = or(68),
-      xr = or(412),
-      Vr = or(20),
-      Zr = or(42313),
-      dr = or(1933),
-      Rr = or(42317);
+    var bf = If(77),
+      ef = If(440),
+      Lf = If(22),
+      nf = If(42280),
+      Ef = If(1990),
+      af = If(42282);
 
-    function gr(rr) {
-      switch (rr.kind) {
+    function df(ff) {
+      switch (ff.kind) {
         case "unlock":
-          return [rr.event.key];
+          return [ff.event.key];
         case "moreUnlocks":
-          return rr.events.map((rr => rr.key));
+          return ff.events.map((ff => ff.key));
         case "backfill":
-          return rr.backfill.keys;
+          return ff.backfill.keys;
         case "claimed":
-          return rr.claimed.keys
+          return ff.claimed.keys
       }
     }
 
-    function Xr(rr, Wr) {
-      return "moreUnlocks" === rr.kind && "moreUnlocks" === Wr.kind ? {
+    function sf(ff, tf) {
+      return "moreUnlocks" === ff.kind && "moreUnlocks" === tf.kind ? {
         kind: "moreUnlocks",
-        events: [...rr.events, ...Wr.events]
-      } : "claimed" === rr.kind && "claimed" === Wr.kind ? {
+        events: [...ff.events, ...tf.events]
+      } : "claimed" === ff.kind && "claimed" === tf.kind ? {
         kind: "claimed",
-        claimed: (0, Rr.g)(rr.claimed, Wr.claimed)
+        claimed: (0, af.h)(ff.claimed, tf.claimed)
       } : null
     }
-    var nr = or(1947),
-      Sr = (or(39999), or(1247)),
-      Er = or.n(Sr),
-      Br = or(128),
-      Nr = or(4122),
-      Ur = or(40019),
-      zr = or(4129),
-      Dr = or(1329),
-      pr = or(2677),
-      Kr = or(2680),
-      Lr = or(42345),
-      lr = or(42437),
-      Qr = or(42405),
-      Fr = or(40013),
-      ar = or(42374),
-      Cr = or(40026),
-      Ar = or(42417),
-      fr = or(1425);
+    var Df = If(2001),
+      zf = (If(40001), If(1293)),
+      uf = If.n(zf),
+      Xf = If(125),
+      of = If(4145),
+      Cf = If(40019),
+      wf = If(4147),
+      Uf = If(1379),
+      Jf = If(2770),
+      rf = If(2773),
+      Tf = If(42309),
+      Of = If(42407),
+      kf = If(42367),
+      Kf = If(40014),
+      lf = If(42334),
+      Bf = If(40035),
+      Qf = If(42378),
+      Yf = If(1474);
 
-    function wr(rr, Wr) {
-      var or;
-      const mr = null !== (or = (0, Br.d)(Wr.companions, rr)) && void 0 !== or ? or : null,
-        xr = (0, Ar.c)(Wr, rr);
-      if (xr) {
+    function Af(ff, tf) {
+      var If;
+      const bf = null !== (If = (0, Xf.c)(tf.companions, ff)) && void 0 !== If ? If : null,
+        ef = (0, Qf.b)(tf, ff);
+      if (ef) {
         const {
-          scope: Wr,
-          id: or,
-          title: Vr,
-          description: Zr,
-          gameName: dr
-        } = xr;
+          scope: tf,
+          id: If,
+          title: Lf,
+          description: nf,
+          gameName: Ef
+        } = ef;
         return {
-          key: rr,
-          scope: Wr,
-          id: or,
-          title: Vr,
-          description: Zr,
+          key: ff,
+          scope: tf,
+          id: If,
+          title: Lf,
+          description: nf,
           difficulty: "easy",
           claimXp: 0,
           reward: null,
-          creatorGameName: dr,
-          companion: mr
+          creatorGameName: Ef,
+          companion: bf
         }
       }
-      const Vr = (0, Nr.k)(rr),
-        Zr = Ur.h.getDefinition(rr);
-      return Vr && Zr ? {
-        key: rr,
-        scope: Vr.scope,
-        id: Vr.name,
-        title: Zr.title,
-        description: Zr.description,
-        difficulty: (0, zr.P)(Zr),
-        claimXp: (0, zr.ib)(Zr),
-        reward: Ur.h.getReward(rr),
+      const Lf = (0, of.o)(ff),
+        nf = Cf.g.getDefinition(ff);
+      return Lf && nf ? {
+        key: ff,
+        scope: Lf.scope,
+        id: Lf.name,
+        title: nf.title,
+        description: nf.description,
+        difficulty: (0, wf.M)(nf),
+        claimXp: (0, wf.$)(nf),
+        reward: Cf.g.getReward(ff),
         creatorGameName: null,
-        companion: mr
-      } : (console.warn(`No achievement ${rr} to announce`), null)
+        companion: bf
+      } : (console.warn(`No achievement ${ff} to announce`), null)
     }
 
-    function Or(rr) {
-      return rr.reduce(((rr, Wr) => zr.e.indexOf(Wr.difficulty) > zr.e.indexOf(rr.difficulty) ? Wr : rr))
+    function Sf(ff) {
+      return ff.reduce(((ff, tf) => wf.h.indexOf(tf.difficulty) > wf.h.indexOf(ff.difficulty) ? tf : ff))
     }
 
-    function kr(rr) {
-      return rr.filter((rr => null !== rr && "" !== rr)).join(" \xb7 ")
+    function Vf(ff) {
+      return ff.filter((ff => null !== ff && "" !== ff)).join(" \xb7 ")
     }
 
-    function hr(rr, Wr, or, mr, xr, Vr) {
-      const Zr = mr.length.toLocaleString(Wr);
-      if ("claimed" === or.kind) {
-        const xr = kr((0, Cr.H)(rr, Wr, or.claimed.xp, or.claimed.rewards)),
-          Vr = "" === xr ? null : xr;
-        return 1 === mr.length ? {
-          name: mr[0].title,
-          happened: rr("achievements:toastClaimedOne"),
-          gains: Vr,
+    function jf(ff, tf, If, bf, ef, Lf) {
+      const nf = bf.length.toLocaleString(tf);
+      if ("claimed" === If.kind) {
+        const ef = Vf((0, Bf.G)(ff, tf, If.claimed.xp, If.claimed.rewards)),
+          Lf = "" === ef ? null : ef;
+        return 1 === bf.length ? {
+          name: bf[0].title,
+          happened: ff("achievements:toastClaimedOne"),
+          gains: Lf,
           description: null
         } : {
-          name: rr("achievements:toastClaimedMany", {
-            count: Zr
+          name: ff("achievements:toastClaimedMany", {
+            count: nf
           }),
           happened: null,
-          gains: Vr,
+          gains: Lf,
           description: null
         }
       }
-      const dr = function(rr, Wr, or, mr) {
-          const xr = or.filter((rr => mr.unclaimed.includes(rr.key)));
-          let Vr = 0;
-          for (const Rr of xr) Vr += Rr.claimXp;
-          const Zr = rr => mr.rewardScopes.includes(rr.scope),
-            [dr] = xr;
-          if (1 === xr.length && dr.reward && !Zr(dr)) return (0, Cr.L)(rr, Wr, Vr, [dr.reward], dr.scope);
-          const gr = (0, Rr.h)(xr.map((rr => Zr(rr) ? rr.reward : null)));
-          return (0, Cr.L)(rr, Wr, Vr, gr, null)
-        }(rr, Wr, mr, xr),
-        gr = Vr && null !== dr ? rr("achievements:toastToClaim", {
-          what: dr
-        }) : dr;
-      if ("backfill" === or.kind) return {
-        name: (0, Cr.D)(rr, Wr, or.backfill.scope, or.backfill.keys),
+      const Ef = function(ff, tf, If, bf) {
+          const ef = If.filter((ff => bf.unclaimed.includes(ff.key)));
+          let Lf = 0;
+          for (const af of ef) Lf += af.claimXp;
+          const nf = ff => bf.rewardScopes.includes(ff.scope),
+            [Ef] = ef;
+          if (1 === ef.length && Ef.reward && !nf(Ef)) return (0, Bf.I)(ff, tf, Lf, [Ef.reward], Ef.scope);
+          const df = (0, af.k)(ef.map((ff => nf(ff) ? ff.reward : null)));
+          return (0, Bf.I)(ff, tf, Lf, df, null)
+        }(ff, tf, bf, ef),
+        df = Lf && null !== Ef ? ff("achievements:toastToClaim", {
+          what: Ef
+        }) : Ef;
+      if ("backfill" === If.kind) return {
+        name: (0, Bf.C)(ff, tf, If.backfill.scope, If.backfill.keys),
         happened: null,
-        gains: gr,
+        gains: df,
         description: null
       };
-      if ("unlock" === or.kind || 1 === mr.length) {
-        const [Wr] = mr;
-        if (null !== Wr.creatorGameName) return {
-          name: Wr.title,
-          happened: (0, fr.jsxs)(fr.Fragment, {
-            children: [(0, fr.jsx)(Qr.d, {}), kr([rr("achievements:toastCreator"), Wr.creatorGameName])]
+      if ("unlock" === If.kind || 1 === bf.length) {
+        const [tf] = bf;
+        if (null !== tf.creatorGameName) return {
+          name: tf.title,
+          happened: (0, Yf.jsxs)(Yf.Fragment, {
+            children: [(0, Yf.jsx)(kf.d, {}), Vf([ff("achievements:toastCreator"), tf.creatorGameName])]
           }),
           gains: null,
-          description: Wr.description
+          description: tf.description
         };
-        const or = null === Wr.companion ? rr("achievements:toastUnlocked") : rr("achievements:toastUnlockedWith", {
-          name: Wr.companion
+        const If = null === tf.companion ? ff("achievements:toastUnlocked") : ff("achievements:toastUnlockedWith", {
+          name: tf.companion
         });
         return {
-          name: Wr.title,
-          happened: (0, fr.jsxs)(fr.Fragment, {
-            children: [(0, fr.jsx)(ar.c, {
-              difficulty: Wr.difficulty,
+          name: tf.title,
+          happened: (0, Yf.jsxs)(Yf.Fragment, {
+            children: [(0, Yf.jsx)(lf.e, {
+              difficulty: tf.difficulty,
               labelShown: !1
-            }), or]
+            }), If]
           }),
-          gains: gr,
-          description: `${(0,Cr.r)(rr,Wr.scope)} \xb7 ${Wr.description}`
+          gains: df,
+          description: `${(0,Bf.u)(ff,tf.scope)} \xb7 ${tf.description}`
         }
       }
       return {
-        name: rr("achievements:toastMoreUnlocked", {
-          count: Zr
+        name: ff("achievements:toastMoreUnlocked", {
+          count: nf
         }),
         happened: null,
-        gains: gr,
+        gains: df,
         description: null
       }
     }
 
-    function cr(rr, Wr) {
-      return "claimed" !== rr.kind && gr(rr).some((rr => Wr.claimable.includes(rr)))
+    function Rf(ff, tf) {
+      return "claimed" !== ff.kind && df(ff).some((ff => tf.claimable.includes(ff)))
     }
 
-    function br(rr) {
-      const Wr = function(rr, Wr) {
-        const or = gr(rr).flatMap((rr => {
-          var or;
-          return Wr.claimable.includes(rr) && null !== (or = wr(rr, Wr)) && void 0 !== or ? or : []
+    function Pf(ff) {
+      const tf = function(ff, tf) {
+        const If = df(ff).flatMap((ff => {
+          var If;
+          return tf.claimable.includes(ff) && null !== (If = Af(ff, tf)) && void 0 !== If ? If : []
         }));
-        return or.length > 0 ? Or(or).key : null
-      }(rr, Zr.achievementClientState.getSnapshot());
-      null !== Wr && (0, lr.g)(Wr), Vr.d.set({
-        openEverythingMenuName: xr.w
+        return If.length > 0 ? Sf(If).key : null
+      }(ff, nf.achievementClientState.getSnapshot());
+      null !== tf && (0, Of.f)(tf), Lf.c.set({
+        openEverythingMenuName: ef.w
       })
     }
-    var Gr = or(4115);
-    (0, nr.g)({
-      View: function(rr) {
+    var yf = If(4134);
+    (0, Df.e)({
+      View: function(ff) {
         let {
-          toastKey: Wr,
-          card: or,
-          showKeys: xr,
-          hide: Vr
-        } = rr;
+          toastKey: tf,
+          card: If,
+          showKeys: ef,
+          hide: Lf
+        } = ff;
         const {
-          t: Zr,
-          selectedLanguage: Rr
-        } = (0, Dr.v)(), Xr = (0, Lr.f)(), nr = cr(or, Xr);
-        (0, mr.useEffect)((() => {
-          xr && nr && dr.i.noteActionShown(Wr, Kr.D)
-        }), [Wr, or, xr, nr]);
-        const Sr = gr(or).flatMap((rr => {
-          var Wr;
-          return null !== (Wr = wr(rr, Xr)) && void 0 !== Wr ? Wr : []
+          t: nf,
+          selectedLanguage: af
+        } = (0, Uf.B)(), sf = (0, Tf.f)(), Df = Rf(If, sf);
+        (0, bf.useEffect)((() => {
+          ef && Df && Ef.j.noteActionShown(tf, rf.A)
+        }), [tf, If, ef, Df]);
+        const zf = df(If).flatMap((ff => {
+          var tf;
+          return null !== (tf = Af(ff, sf)) && void 0 !== tf ? tf : []
         }));
-        if (0 === Sr.length) return null;
-        const Br = Or(Sr),
+        if (0 === zf.length) return null;
+        const Xf = Sf(zf),
           {
-            name: Nr,
-            happened: Ur,
-            gains: zr,
-            description: lr
-          } = hr(Zr, Rr.code, or, Sr, Xr, nr);
-        return (0, fr.jsxs)("div", {
-          className: Er()("NotificationToast NotificationToastNamed AchievementNotificationToast", (0, ar.d)(Br.difficulty)),
-          children: [(0, fr.jsx)("div", {
+            name: of,
+            happened: Cf,
+            gains: wf,
+            description: Of
+          } = jf(nf, af.code, If, zf, sf, Df);
+        return (0, Yf.jsxs)("div", {
+          className: uf()("NotificationToast NotificationToastNamed AchievementNotificationToast", (0, lf.g)(Xf.difficulty)),
+          children: [(0, Yf.jsx)("div", {
             className: "NotificationToastIcon",
-            children: (0, fr.jsx)(Fr.c, {
+            children: (0, Yf.jsx)(Kf.e, {
               className: "AchievementNotificationToastIcon",
-              scope: Br.scope,
-              id: Br.id,
+              scope: Xf.scope,
+              id: Xf.id,
               locked: !1
             })
-          }), (0, fr.jsxs)("div", {
+          }), (0, Yf.jsxs)("div", {
             className: "NotificationToastText",
-            title: null !== lr && void 0 !== lr ? lr : void 0,
-            children: [(0, fr.jsx)("div", {
+            title: null !== Of && void 0 !== Of ? Of : void 0,
+            children: [(0, Yf.jsx)("div", {
               className: "NotificationToastName",
-              children: Nr
-            }), [Ur, zr].map(((rr, Wr) => rr && (0, fr.jsx)("div", {
+              children: of
+            }), [Cf, wf].map(((ff, tf) => ff && (0, Yf.jsx)("div", {
               className: "NotificationToastStatus",
-              children: (0, fr.jsx)("span", {
-                children: rr
+              children: (0, Yf.jsx)("span", {
+                children: ff
               })
-            }, Wr)))]
-          }), (0, fr.jsx)(pr.d, {
-            action: nr ? {
-              label: Zr("achievements:toastShow"),
+            }, tf)))]
+          }), (0, Yf.jsx)(Jf.d, {
+            action: Df ? {
+              label: nf("achievements:toastShow"),
               answersToY: !0,
               analyticsClick: {
                 id: "achievements.toast_show",
                 value: "click"
               },
               onClick: () => {
-                br(or), Vr()
+                Pf(If), Lf()
               }
             } : null,
-            showKeys: xr,
-            hide: Vr
+            showKeys: ef,
+            hide: Lf
           })]
         })
       },
-      isClaimable: rr => cr(rr, Zr.achievementClientState.getSnapshot()),
-      show: br
+      isClaimable: ff => Rf(ff, nf.achievementClientState.getSnapshot()),
+      show: Pf
     });
-    const tr = new class {
-      constructor(rr) {
-        this.options = rr, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.isFeedScheduled = !1
+    const mf = new class {
+      constructor(ff) {
+        this.options = ff, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.isFeedScheduled = !1
       }
-      attach(rr) {
-        const Wr = [rr.onUnlock((rr => {
-          this.push(rr)
-        })), rr.onBackfill((rr => {
-          this.pushBackfill(rr)
-        })), rr.onClaimed((rr => {
-          this.pushClaimed(rr)
-        })), rr.subscribe((() => {
-          !0 === rr.getSnapshot().hidden && this.clear()
-        })), dr.i.addListener((() => {
+      attach(ff) {
+        const tf = [ff.onUnlock((ff => {
+          this.push(ff)
+        })), ff.onBackfill((ff => {
+          this.pushBackfill(ff)
+        })), ff.onClaimed((ff => {
+          this.pushClaimed(ff)
+        })), ff.subscribe((() => {
+          !0 === ff.getSnapshot().hidden && this.clear()
+        })), Ef.j.addListener((() => {
           this.scheduleFeed()
         }))];
         return () => {
-          for (const rr of Wr) rr();
+          for (const ff of tf) ff();
           this.clear()
         }
       }
-      setHeld(rr) {
-        this.isHeld = rr, this.feed()
+      setHeld(ff) {
+        this.isHeld = ff, this.feed()
       }
       achievementsMenuOpened() {
-        this.pending = [], this.waiting = this.waiting.filter((rr => "claimed" === rr.kind)), dr.i.hideAchievements((rr => "claimed" !== rr.kind))
+        this.pending = [], this.waiting = this.waiting.filter((ff => "claimed" === ff.kind)), Ef.j.hideAchievements((ff => "claimed" !== ff.kind))
       }
-      push(rr) {
-        this.pending.push(rr), this.flushTimeout ??= setTimeout((() => {
+      push(ff) {
+        this.pending.push(ff), this.flushTimeout ??= setTimeout((() => {
           this.flushTimeout = null, this.flush()
         }), 250)
       }
-      pushBackfill(rr) {
-        !this.options.isAchievementsMenuOpen() && rr.keys.some(this.options.isAnnounceable) && this.enqueue({
+      pushBackfill(ff) {
+        !this.options.isAchievementsMenuOpen() && ff.keys.some(this.options.isAnnounceable) && this.enqueue({
           kind: "backfill",
-          backfill: rr
+          backfill: ff
         })
       }
-      pushClaimed(rr) {
-        rr.keys.some(this.options.isAnnounceable) && this.enqueue({
+      pushClaimed(ff) {
+        ff.keys.some(this.options.isAnnounceable) && this.enqueue({
           kind: "claimed",
-          claimed: rr
+          claimed: ff
         })
       }
       clear() {
-        null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], dr.i.hideAchievements((() => !0))
+        null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], Ef.j.hideAchievements((() => !0))
       }
       flush() {
-        const rr = this.pending.filter((rr => {
-          var Wr, or, mr;
-          return this.options.isAnnounceable(rr.key) && (null === (Wr = null === (or = (mr = this.options).announcesUnlock) || void 0 === or ? void 0 : or.call(mr, rr.key)) || void 0 === Wr || Wr)
+        const ff = this.pending.filter((ff => {
+          var tf, If, bf;
+          return this.options.isAnnounceable(ff.key) && (null === (tf = null === (If = (bf = this.options).announcesUnlock) || void 0 === If ? void 0 : If.call(bf, ff.key)) || void 0 === tf || tf)
         }));
         if (this.pending = [], !this.options.isAchievementsMenuOpen())
-          for (const Wr of rr) {
-            const rr = this.getCards(),
-              or = rr.filter((rr => "unlock" === rr.kind)).length < 3 && !rr.some((rr => "moreUnlocks" === rr.kind));
-            this.enqueue(or ? {
+          for (const tf of ff) {
+            const ff = this.getCards(),
+              If = ff.filter((ff => "unlock" === ff.kind)).length < 3 && !ff.some((ff => "moreUnlocks" === ff.kind));
+            this.enqueue(If ? {
               kind: "unlock",
-              event: Wr
+              event: tf
             } : {
               kind: "moreUnlocks",
-              events: [Wr]
+              events: [tf]
             })
           }
       }
@@ -672,14 +672,14 @@ export const modules = {
         return [...this.getShownCards(), ...this.waiting]
       }
       getShownCards() {
-        return dr.i.getToasts().flatMap((rr => "achievement" === rr.kind ? [rr.card] : []))
+        return Ef.j.getToasts().flatMap((ff => "achievement" === ff.kind ? [ff.card] : []))
       }
-      enqueue(rr) {
-        for (const [Wr, or] of this.waiting.entries()) {
-          const mr = Xr(or, rr);
-          if (mr) return void(this.waiting[Wr] = mr)
+      enqueue(ff) {
+        for (const [tf, If] of this.waiting.entries()) {
+          const bf = sf(If, ff);
+          if (bf) return void(this.waiting[tf] = bf)
         }
-        this.waiting.push(rr), this.feed()
+        this.waiting.push(ff), this.feed()
       }
       scheduleFeed() {
         this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
@@ -687,147 +687,147 @@ export const modules = {
         })))
       }
       feed() {
-        if (!this.isHeld && (this.waiting = this.waiting.filter((rr => !dr.i.joinAchievement((Wr => Xr(Wr, rr))))), !this.options.isAchievementsMenuOpen()))
-          for (; this.waiting.length > 0 && dr.i.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
-            const [rr, ...Wr] = this.waiting;
-            this.waiting = Wr, dr.i.showAchievement("moreUnlocks" === rr.kind && 1 === rr.events.length ? {
+        if (!this.isHeld && (this.waiting = this.waiting.filter((ff => !Ef.j.joinAchievement((tf => sf(tf, ff))))), !this.options.isAchievementsMenuOpen()))
+          for (; this.waiting.length > 0 && Ef.j.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
+            const [ff, ...tf] = this.waiting;
+            this.waiting = tf, Ef.j.showAchievement("moreUnlocks" === ff.kind && 1 === ff.events.length ? {
               kind: "unlock",
-              event: rr.events[0]
-            } : rr)
+              event: ff.events[0]
+            } : ff)
           }
       }
     }({
-      isAchievementsMenuOpen: () => Vr.d.get("openEverythingMenuName") === xr.w,
-      isAnnounceable: rr => null !== wr(rr, Zr.achievementClientState.getSnapshot()),
-      announcesUnlock: Gr.i,
-      getShownLimit: () => Vr.d.get("isTouchScreen") ? 2 : 3
+      isAchievementsMenuOpen: () => Lf.c.get("openEverythingMenuName") === ef.w,
+      isAnnounceable: ff => null !== Af(ff, nf.achievementClientState.getSnapshot()),
+      announcesUnlock: yf.h,
+      getShownLimit: () => Lf.c.get("isTouchScreen") ? 2 : 3
     });
 
-    function er() {
+    function hf() {
       const {
-        openEverythingMenuName: rr,
-        loadingOverlayVisible: Wr
-      } = (0, Vr.s)(["openEverythingMenuName", "loadingOverlayVisible"]), or = rr === xr.w;
-      return (0, mr.useEffect)((() => {
-        tr.setHeld(Wr || or)
-      }), [Wr, or]), (0, mr.useEffect)((() => tr.attach(Zr.achievementClientState)), []), (0, mr.useEffect)((() => {
-        or && tr.achievementsMenuOpened()
-      }), [or]), null
+        openEverythingMenuName: ff,
+        loadingOverlayVisible: tf
+      } = (0, Lf.m)(["openEverythingMenuName", "loadingOverlayVisible"]), If = ff === ef.w;
+      return (0, bf.useEffect)((() => {
+        mf.setHeld(tf || If)
+      }), [tf, If]), (0, bf.useEffect)((() => mf.attach(nf.achievementClientState)), []), (0, bf.useEffect)((() => {
+        If && mf.achievementsMenuOpened()
+      }), [If]), null
     }
   },
-  42345: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => nr,
-      f: () => gr,
-      g: () => Er
+  42309: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Df,
+      f: () => df,
+      g: () => uf
     });
-    var mr = or(68),
-      xr = or(42313);
+    var bf = If(77),
+      ef = If(42280);
 
-    function Vr(rr) {
+    function Lf(ff) {
       let {
-        achRarities: Wr
-      } = rr;
-      return new Map(Object.entries(Wr).map((rr => {
-        let [Wr, {
-          achPercent: or,
-          achTier: mr
-        }] = rr;
-        return [Wr, {
-          percent: or,
-          tier: mr
+        achRarities: tf
+      } = ff;
+      return new Map(Object.entries(tf).map((ff => {
+        let [tf, {
+          achPercent: If,
+          achTier: bf
+        }] = ff;
+        return [tf, {
+          percent: If,
+          tier: bf
         }]
       })))
     }
-    var Zr = or(1793),
-      dr = or(1270),
-      Rr = or(20);
+    var nf = If(1827),
+      Ef = If(1303),
+      af = If(22);
 
-    function gr() {
-      const [rr, Wr] = (0, mr.useState)((() => xr.achievementClientState.getSnapshot()));
-      return (0, mr.useEffect)((() => (Wr(xr.achievementClientState.getSnapshot()), xr.achievementClientState.subscribe((() => {
-        Wr(xr.achievementClientState.getSnapshot())
-      })))), []), rr
+    function df() {
+      const [ff, tf] = (0, bf.useState)((() => ef.achievementClientState.getSnapshot()));
+      return (0, bf.useEffect)((() => (tf(ef.achievementClientState.getSnapshot()), ef.achievementClientState.subscribe((() => {
+        tf(ef.achievementClientState.getSnapshot())
+      })))), []), ff
     }
-    const Xr = new class {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = rr, this.now = Wr, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const sf = new class {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = ff, this.now = tf, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
       load() {
-        const rr = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && rr - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = rr, this.fetchRarities().then((rr => {
-          this.mocked || this.set(Vr(rr))
-        }), (rr => {
-          console.error("Failed to load achievement rarities", rr)
+        const ff = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && ff - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ff, this.fetchRarities().then((ff => {
+          this.mocked || this.set(Lf(ff))
+        }), (ff => {
+          console.error("Failed to load achievement rarities", ff)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(rr) {
-        this.mocked = !0, this.set(Vr(rr))
+      setMock(ff) {
+        this.mocked = !0, this.set(Lf(ff))
       }
-      set(rr) {
-        this.rarities = rr;
-        for (const Wr of this.listeners) Wr()
+      set(ff) {
+        this.rarities = ff;
+        for (const tf of this.listeners) tf()
       }
-    }((async () => Zr.e.makeSocialApiRequest("/social/get-achievement-rarity", await dr.userContextManager.getCurrentUserContext())));
+    }((async () => nf.d.makeSocialApiRequest("/social/get-achievement-rarity", await Ef.userContextManager.getCurrentUserContext())));
 
-    function nr() {
-      const [rr, Wr] = (0, mr.useState)((() => Xr.get()));
-      return (0, mr.useEffect)((() => (Xr.load(), Wr(Xr.get()), Xr.subscribe((() => {
-        Wr(Xr.get())
-      })))), []), rr
+    function Df() {
+      const [ff, tf] = (0, bf.useState)((() => sf.get()));
+      return (0, bf.useEffect)((() => (sf.load(), tf(sf.get()), sf.subscribe((() => {
+        tf(sf.get())
+      })))), []), ff
     }
-    const Sr = (0, mr.createContext)(null);
+    const zf = (0, bf.createContext)(null);
 
-    function Er() {
-      const rr = (0, mr.useContext)(Sr),
+    function uf() {
+      const ff = (0, bf.useContext)(zf),
         {
-          gameState: Wr
-        } = (0, Rr.s)(["gameState"]),
+          gameState: tf
+        } = (0, af.m)(["gameState"]),
         {
-          hasRecord: or
-        } = gr();
-      return null !== rr && void 0 !== rr ? rr : "inGame" === Wr && or
+          hasRecord: If
+        } = df();
+      return null !== ff && void 0 !== ff ? ff : "inGame" === tf && If
     }
   },
-  40026: (rr, Wr, or) => {
-    or.d(Wr, {
-      B: () => Nr,
-      D: () => gr,
-      H: () => Sr,
-      L: () => Er,
-      P: () => nr,
-      T: () => Fr,
-      d: () => Kr,
-      e: () => Lr,
-      f: () => Rr,
-      h: () => zr,
-      j: () => Br,
-      l: () => Qr,
-      m: () => Dr,
-      n: () => pr,
-      r: () => Zr,
-      u: () => Ur,
-      x: () => lr
+  40035: (ff, tf, If) => {
+    If.d(tf, {
+      B: () => of,
+      C: () => df,
+      G: () => zf,
+      I: () => uf,
+      M: () => Df,
+      O: () => Kf,
+      c: () => rf,
+      d: () => Tf,
+      e: () => af,
+      h: () => wf,
+      j: () => Xf,
+      n: () => kf,
+      r: () => Uf,
+      s: () => Jf,
+      u: () => nf,
+      x: () => Cf,
+      y: () => Of
     });
-    var mr = or(4129),
-      xr = or(4122),
-      Vr = or(4692);
+    var bf = If(4147),
+      ef = If(4145),
+      Lf = If(4657);
 
-    function Zr(rr, Wr) {
-      return rr(`achievements:set_${Wr}`)
+    function nf(ff, tf) {
+      return ff(`achievements:set_${tf}`)
     }
-    const dr = {
+    const Ef = {
       anyLobby: "achievements:countsInAnyLobby",
       publicLobbies: "achievements:countsInPublicLobbies",
       publicGames: "achievements:countsInPublicGames",
@@ -837,251 +837,251 @@ export const modules = {
       everywhere: "achievements:countsEverywhere"
     };
 
-    function Rr(rr, Wr, or) {
-      let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const Vr = rr(dr[Wr], {
-        game: Zr(rr, or),
-        minutes: mr.l
+    function af(ff, tf, If) {
+      let ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const Lf = ff(Ef[tf], {
+        game: nf(ff, If),
+        minutes: bf.l
       });
-      return null === xr ? Vr : rr("achievements:countsInWithMaxPerMinute", {
-        where: Vr,
-        max: xr
+      return null === ef ? Lf : ff("achievements:countsInWithMaxPerMinute", {
+        where: Lf,
+        max: ef
       })
     }
 
-    function gr(rr, Wr, or, Vr) {
-      const dr = Vr.filter((rr => {
-        var Wr;
-        return (null === (Wr = (0, xr.k)(rr)) || void 0 === Wr ? void 0 : Wr.scope) === or
+    function df(ff, tf, If, Lf) {
+      const Ef = Lf.filter((ff => {
+        var tf;
+        return (null === (tf = (0, ef.o)(ff)) || void 0 === tf ? void 0 : tf.scope) === If
       })).length;
-      if (or === mr.lb) return 1 === dr ? rr("achievements:toastBackfillAccountOne") : rr("achievements:toastBackfillAccountMany", {
-        count: dr.toLocaleString(Wr)
+      if (If === bf.bb) return 1 === Ef ? ff("achievements:toastBackfillAccountOne") : ff("achievements:toastBackfillAccountMany", {
+        count: Ef.toLocaleString(tf)
       });
-      const Rr = Zr(rr, or);
-      return 1 === dr ? rr("achievements:toastBackfillOne", {
-        game: Rr
-      }) : rr("achievements:toastBackfillMany", {
-        count: dr.toLocaleString(Wr),
-        game: Rr
+      const af = nf(ff, If);
+      return 1 === Ef ? ff("achievements:toastBackfillOne", {
+        game: af
+      }) : ff("achievements:toastBackfillMany", {
+        count: Ef.toLocaleString(tf),
+        game: af
       })
     }
 
-    function Xr(rr, Wr, or) {
-      const mr = or.amount.toLocaleString(Wr);
-      return 1 === or.amount ? rr(`achievements:reward_${or.currency}_one`, {
-        count: mr
-      }) : rr(`achievements:reward_${or.currency}_many`, {
-        count: mr
+    function sf(ff, tf, If) {
+      const bf = If.amount.toLocaleString(tf);
+      return 1 === If.amount ? ff(`achievements:reward_${If.currency}_one`, {
+        count: bf
+      }) : ff(`achievements:reward_${If.currency}_many`, {
+        count: bf
       })
     }
 
-    function nr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
-      return or <= 0 || null === (0, Vr.e)(mr) ? null : rr("achievements:seasonPassXp", {
-        xp: or.toLocaleString(Wr)
+    function Df(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return If <= 0 || null === (0, Lf.d)(bf) ? null : ff("achievements:seasonPassXp", {
+        xp: If.toLocaleString(tf)
       })
     }
 
-    function Sr(rr, Wr, or, mr) {
-      const xr = nr(rr, Wr, or),
-        Vr = null === xr ? [] : [xr];
-      for (const Zr of mr) Vr.push(Xr(rr, Wr, Zr));
-      return Vr
+    function zf(ff, tf, If, bf) {
+      const ef = Df(ff, tf, If),
+        Lf = null === ef ? [] : [ef];
+      for (const nf of bf) Lf.push(sf(ff, tf, nf));
+      return Lf
     }
 
-    function Er(rr, Wr, or, mr, xr) {
-      const Vr = Sr(rr, Wr, or, mr);
-      if (0 === Vr.length) return null;
-      const dr = 1 === Vr.length ? Vr[0] : rr("achievements:claimAnd", {
-        first: Vr.slice(0, -1).join(", "),
-        last: Vr.at(-1)
+    function uf(ff, tf, If, bf, ef) {
+      const Lf = zf(ff, tf, If, bf);
+      if (0 === Lf.length) return null;
+      const Ef = 1 === Lf.length ? Lf[0] : ff("achievements:claimAnd", {
+        first: Lf.slice(0, -1).join(", "),
+        last: Lf.at(-1)
       });
-      return null === xr ? dr : rr("achievements:toastClaimIn", {
-        what: dr,
-        game: Zr(rr, xr)
+      return null === ef ? Ef : ff("achievements:toastClaimIn", {
+        what: Ef,
+        game: nf(ff, ef)
       })
     }
 
-    function Br(rr, Wr) {
-      return rr(`achievements:difficulty_${Wr}`)
+    function Xf(ff, tf) {
+      return ff(`achievements:difficulty_${tf}`)
     }
 
-    function Nr(rr, Wr) {
-      return Wr.hidden ? rr("achievements:secretTitle") : Wr.definition.title
+    function of(ff, tf) {
+      return tf.hidden ? ff("achievements:secretTitle") : tf.definition.title
     }
 
-    function Ur(rr, Wr) {
-      return rr("achievements:tier", {
-        tier: `${Wr.index}/${Wr.count}`
+    function Cf(ff, tf) {
+      return ff("achievements:tier", {
+        tier: `${tf.index}/${tf.count}`
       })
     }
 
-    function zr(rr, Wr) {
-      return Wr.hidden ? Wr.definition.hint ? rr("achievements:secretHint", {
-        hint: Wr.definition.hint
-      }) : "" : Wr.definition.description
+    function wf(ff, tf) {
+      return tf.hidden ? tf.definition.hint ? ff("achievements:secretHint", {
+        hint: tf.definition.hint
+      }) : "" : tf.definition.description
     }
 
-    function Dr(rr, Wr) {
-      return null !== Wr.unlockedAt || Wr.hidden || null === Wr.progressLimit ? null : rr(`achievements:progressLimit_${Wr.progressLimit}`)
+    function Uf(ff, tf) {
+      return null !== tf.unlockedAt || tf.hidden || null === tf.progressLimit ? null : ff(`achievements:progressLimit_${tf.progressLimit}`)
     }
 
-    function pr(rr, Wr, or) {
-      const mr = rr(`achievements:rarity_${or.tier}`);
-      if (or.percent > 0 && or.percent < .1) return rr("achievements:rarityUnderTenth", {
-        tier: mr
+    function Jf(ff, tf, If) {
+      const bf = ff(`achievements:rarity_${If.tier}`);
+      if (If.percent > 0 && If.percent < .1) return ff("achievements:rarityUnderTenth", {
+        tier: bf
       });
-      const xr = or.percent < 1 ? 1 : 0;
-      return rr("achievements:rarityLine", {
-        tier: mr,
-        percent: (Math.floor(or.percent * 10 ** xr) / 10 ** xr).toLocaleString(Wr, {
-          maximumFractionDigits: xr
+      const ef = If.percent < 1 ? 1 : 0;
+      return ff("achievements:rarityLine", {
+        tier: bf,
+        percent: (Math.floor(If.percent * 10 ** ef) / 10 ** ef).toLocaleString(tf, {
+          maximumFractionDigits: ef
         })
       })
     }
 
-    function Kr(rr, Wr) {
-      return new Date(1e3 * Wr).toLocaleDateString(rr, {
+    function rf(ff, tf) {
+      return new Date(1e3 * tf).toLocaleDateString(ff, {
         day: "numeric",
         month: "short",
         year: "numeric"
       })
     }
 
-    function Lr(rr, Wr) {
-      return new Date(Wr).toLocaleDateString(rr, {
+    function Tf(ff, tf) {
+      return new Date(tf).toLocaleDateString(ff, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
       })
     }
 
-    function lr(rr, Wr, or) {
-      return rr(`achievements:timeLeft_${or.unit}`, {
-        count: or.count.toLocaleString(Wr)
+    function Of(ff, tf, If) {
+      return ff(`achievements:timeLeft_${If.unit}`, {
+        count: If.count.toLocaleString(tf)
       })
     }
 
-    function Qr(rr, Wr, or) {
-      return rr("achievements:endsIn", {
-        time: lr(rr, Wr, or)
+    function kf(ff, tf, If) {
+      return ff("achievements:endsIn", {
+        time: Of(ff, tf, If)
       })
     }
 
-    function Fr(rr, Wr, or) {
-      return rr("achievements:levelProgress", {
-        value: or.xpIntoLevel.toLocaleString(Wr),
-        target: or.xpForNextLevel.toLocaleString(Wr),
-        next: (or.level + 1).toLocaleString(Wr)
+    function Kf(ff, tf, If) {
+      return ff("achievements:levelProgress", {
+        value: If.xpIntoLevel.toLocaleString(tf),
+        target: If.xpForNextLevel.toLocaleString(tf),
+        next: (If.level + 1).toLocaleString(tf)
       })
     }
   },
-  39999: (rr, Wr, or) => {
-    const mr = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
-    (0, or(1329).b)(mr)
+  40001: (ff, tf, If) => {
+    const bf = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, If(1379).b)(bf)
   },
-  42437: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr,
-      f: () => Zr,
-      g: () => Vr
+  42407: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Ef,
+      c: () => nf,
+      f: () => Lf
     });
-    const mr = 5e3;
-    let xr = null;
+    const bf = 5e3;
+    let ef = null;
 
-    function Vr(rr) {
-      xr = {
-        key: rr,
+    function Lf(ff) {
+      ef = {
+        key: ff,
         atMs: performance.now()
       }
     }
 
-    function Zr() {
-      return xr && performance.now() - xr.atMs < mr ? xr.key : null
+    function nf() {
+      return ef && performance.now() - ef.atMs < bf ? ef.key : null
     }
 
-    function dr() {
-      xr = null
+    function Ef() {
+      ef = null
     }
   },
-  42417: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      d: () => Vr
+  42378: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      e: () => Lf
     });
-    var mr = or(4122);
+    var bf = If(4145);
 
-    function xr(rr, Wr) {
-      let or = 0;
-      for (const Vr in rr.unlocks) {
-        var xr;
-        (null === (xr = (0, mr.k)(Vr)) || void 0 === xr ? void 0 : xr.scope) === Wr && or++
+    function ef(ff, tf) {
+      let If = 0;
+      for (const Lf in ff.unlocks) {
+        var ef;
+        (null === (ef = (0, bf.o)(Lf)) || void 0 === ef ? void 0 : ef.scope) === tf && If++
       }
-      return or
+      return If
     }
 
-    function Vr(rr) {
+    function Lf(ff) {
       const {
-        creatorSet: Wr
-      } = rr, or = [];
-      if (Wr) {
+        creatorSet: tf
+      } = ff, If = [];
+      if (tf) {
         const {
-          scope: Vr,
-          name: Zr
-        } = Wr.game, dr = Wr.achievements.map((Wr => {
-          const or = (0, mr.f)(Vr, Wr.id),
-            xr = Object.hasOwn(rr.unlocks, or) ? rr.unlocks[or] : null,
-            Zr = Object.hasOwn(rr.counters, or) ? rr.counters[or] : 0;
+          scope: Lf,
+          name: nf
+        } = tf.game, Ef = tf.achievements.map((tf => {
+          const If = (0, bf.i)(Lf, tf.id),
+            ef = Object.hasOwn(ff.unlocks, If) ? ff.unlocks[If] : null,
+            nf = Object.hasOwn(ff.counters, If) ? ff.counters[If] : 0;
           return {
-            key: or,
-            scope: Vr,
-            id: Wr.id,
-            title: Wr.title,
-            description: Wr.description,
-            unlockedAt: xr,
-            progress: null === xr && void 0 !== Wr.target ? {
-              value: Math.min(Zr, Wr.target),
-              target: Wr.target
+            key: If,
+            scope: Lf,
+            id: tf.id,
+            title: tf.title,
+            description: tf.description,
+            unlockedAt: ef,
+            progress: null === ef && void 0 !== tf.target ? {
+              value: Math.min(nf, tf.target),
+              target: tf.target
             } : null
           }
         }));
-        or.push({
-          scope: Vr,
-          name: Zr,
+        If.push({
+          scope: Lf,
+          name: nf,
           current: !0,
-          unlocked: xr(rr, Vr),
-          total: dr.length,
-          achievements: [...dr.filter((rr => null !== rr.unlockedAt)), ...dr.filter((rr => null === rr.unlockedAt))]
+          unlocked: ef(ff, Lf),
+          total: Ef.length,
+          achievements: [...Ef.filter((ff => null !== ff.unlockedAt)), ...Ef.filter((ff => null === ff.unlockedAt))]
         })
       }
-      for (const mr of rr.creatorGames) mr.scope !== (null === Wr || void 0 === Wr ? void 0 : Wr.game.scope) && or.push({
-        scope: mr.scope,
-        name: mr.name,
+      for (const bf of ff.creatorGames) bf.scope !== (null === tf || void 0 === tf ? void 0 : tf.game.scope) && If.push({
+        scope: bf.scope,
+        name: bf.name,
         current: !1,
-        unlocked: xr(rr, mr.scope),
+        unlocked: ef(ff, bf.scope),
         total: null,
         achievements: []
       });
-      return or
+      return If
     }
 
-    function Zr(rr, Wr) {
-      const or = (0, mr.k)(Wr);
-      if (!or || !(0, mr.j)(or.scope)) return null;
-      const [xr] = Vr(rr), Zr = null !== xr && void 0 !== xr && xr.current && xr.scope === or.scope ? xr.achievements.find((rr => rr.key === Wr)) : void 0;
-      return Zr ? {
-        ...Zr,
-        gameName: xr.name
+    function nf(ff, tf) {
+      const If = (0, bf.o)(tf);
+      if (!If || !(0, bf.m)(If.scope)) return null;
+      const [ef] = Lf(ff), nf = null !== ef && void 0 !== ef && ef.current && ef.scope === If.scope ? ef.achievements.find((ff => ff.key === tf)) : void 0;
+      return nf ? {
+        ...nf,
+        gameName: ef.name
       } : null
     }
   },
-  37512: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  37492: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = 10
+    const bf = 10
   },
-  42408: () => {}
+  42374: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,88 +1,88 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  41864: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      installListedShaderPack: () => nr
+  41808: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => zf,
+      installListedShaderPack: () => Df
     });
-    var mr = or(8783),
-      xr = or(5211),
-      Vr = or(1343),
-      Zr = or(8823),
-      dr = or(5205),
-      Rr = or(5199),
-      gr = or(8866),
-      Xr = or(8858);
-    async function nr(rr) {
-      const Wr = await (0, Zr.loadPageShaderPackCompiler)();
-      if (null === Wr) return {
+    var bf = If(8693),
+      ef = If(5184),
+      Lf = If(1387),
+      nf = If(8747),
+      Ef = If(5179),
+      af = If(5175),
+      df = If(8794),
+      sf = If(8783);
+    async function Df(ff) {
+      const tf = await (0, nf.loadPageShaderPackCompiler)();
+      if (null === tf) return {
         kind: "failed",
         reason: "compiler"
       };
-      const or = await Sr(rr, Wr);
-      return "failed" === or.kind ? or : await (0, gr.saveShaderPack)(or.stored, Wr) ? ((0, Rr.e)(), or) : {
+      const If = await zf(ff, tf);
+      return "failed" === If.kind ? If : await (0, df.saveShaderPack)(If.stored, tf) ? ((0, af.e)(), If) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function Sr(rr, Wr) {
-      const or = await async function(rr) {
+    async function zf(ff, tf) {
+      const If = await async function(ff) {
         let {
-          packId: Wr,
-          sourceHash: or
-        } = rr;
+          packId: tf,
+          sourceHash: If
+        } = ff;
         try {
-          const rr = await fetch(`${Vr.clientSideServerUrls.s3Url}/${(0,mr.N)(Wr,or)}`, {
+          const ff = await fetch(`${Lf.clientSideServerUrls.s3Url}/${(0,bf.S)(tf,If)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!rr.ok) return console.error(`Failed to download shader pack ${Wr} (${rr.status})`), null;
-          const xr = await rr.json();
-          return "object" !== typeof xr || null === xr ? (console.error(`Shader pack ${Wr}'s source isn't an object`), null) : xr
-        } catch (xr) {
-          return console.error(`Failed to download shader pack ${Wr}`, xr), null
+          if (!ff.ok) return console.error(`Failed to download shader pack ${tf} (${ff.status})`), null;
+          const ef = await ff.json();
+          return "object" !== typeof ef || null === ef ? (console.error(`Shader pack ${tf}'s source isn't an object`), null) : ef
+        } catch (ef) {
+          return console.error(`Failed to download shader pack ${tf}`, ef), null
         }
-      }(rr);
-      if (null === or) return {
+      }(ff);
+      if (null === If) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: Zr,
-        keepCircleShadows: Rr
-      } = or;
-      if (!(0, dr.j)(Zr)) return {
+        apiVersion: nf,
+        keepCircleShadows: af
+      } = If;
+      if (!(0, Ef.g)(nf)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const nr = (0, xr.p)(or.files);
-      if ("string" === typeof nr) return console.error(`A listed shader pack breaks the pack rules: ${nr}`), {
+      const Df = (0, ef.v)(If.files);
+      if ("string" === typeof Df) return console.error(`A listed shader pack breaks the pack rules: ${Df}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const Sr = await (0, Xr.g)(Wr, nr, !1);
-      if (!1 === (null === Sr || void 0 === Sr ? void 0 : Sr.ok)) return {
+      const zf = await (0, sf.i)(tf, Df, !1);
+      if (!1 === (null === zf || void 0 === zf ? void 0 : zf.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const Er = {
-        manifest: (0, mr.p)(rr, {
-          apiVersion: Zr,
-          keepCircleShadows: Rr
+      const uf = {
+        manifest: (0, bf.u)(ff, {
+          apiVersion: nf,
+          keepCircleShadows: af
         }),
-        files: nr
+        files: Df
       };
       return {
         kind: "loaded",
-        stored: (0, gr.toStoredShaderPack)(Er, Sr, {
-          packId: rr.packId,
-          sourceHash: rr.sourceHash
+        stored: (0, df.toStoredShaderPack)(uf, zf, {
+          packId: ff.packId,
+          sourceHash: ff.sourceHash
         })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,80 +1,80 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  43270: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => nr,
-      g: () => mr,
-      h: () => gr,
-      j: () => xr,
-      m: () => Zr,
-      p: () => dr,
-      r: () => Rr
+  43275: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Df,
+      e: () => bf,
+      f: () => df,
+      j: () => ef,
+      m: () => nf,
+      q: () => Ef,
+      s: () => af
     });
-    const mr = 1.001,
-      xr = .501,
-      Vr = .025,
-      Zr = .75,
-      dr = .375,
-      Rr = 1 - (1 - Zr) / (1 - dr);
-    const gr = .08,
-      Xr = 4;
+    const bf = 1.001,
+      ef = .501,
+      Lf = .025,
+      nf = .75,
+      Ef = .375,
+      af = 1 - (1 - nf) / (1 - Ef);
+    const df = .08,
+      sf = 4;
 
-    function nr() {
-      const rr = xr,
-        Wr = Vr,
-        or = rr - Wr / 2,
-        mr = (2 * rr - 2 * Wr) / (2 * Xr - 1),
-        Zr = [];
-      for (const xr of [-or, or])
-        for (const Vr of [-or, or])
-          for (let or = 0; or < Xr; or++) {
-            const dr = -rr + Wr + mr * (2 * or + .5);
-            Zr.push([mr, Wr, Wr, dr, xr, Vr]), Zr.push([Wr, mr, Wr, xr, dr, Vr]), Zr.push([Wr, Wr, mr, xr, Vr, dr])
+    function Df() {
+      const ff = ef,
+        tf = Lf,
+        If = ff - tf / 2,
+        bf = (2 * ff - 2 * tf) / (2 * sf - 1),
+        nf = [];
+      for (const ef of [-If, If])
+        for (const Lf of [-If, If])
+          for (let If = 0; If < sf; If++) {
+            const Ef = -ff + tf + bf * (2 * If + .5);
+            nf.push([bf, tf, tf, Ef, ef, Lf]), nf.push([tf, bf, tf, ef, Ef, Lf]), nf.push([tf, tf, bf, ef, Lf, Ef])
           }
-      for (const xr of [-or, or])
-        for (const rr of [-or, or])
-          for (const mr of [-or, or]) Zr.push([Wr, Wr, Wr, xr, rr, mr]);
-      return Zr
+      for (const ef of [-If, If])
+        for (const ff of [-If, If])
+          for (const bf of [-If, If]) nf.push([tf, tf, tf, ef, ff, bf]);
+      return nf
     }
   },
-  43308: (rr, Wr, or) => {
-    or.d(Wr, {
-      B: () => Sr,
-      C: () => Nr,
-      D: () => zr,
-      E: () => xr,
-      b: () => Xr,
-      d: () => Rr,
-      g: () => pr,
-      h: () => gr,
-      i: () => dr,
-      l: () => Zr,
-      o: () => Vr,
-      r: () => Er,
-      u: () => lr,
-      v: () => Qr,
-      w: () => Lr,
-      x: () => Kr
+  43324: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => zf,
+      C: () => of,
+      D: () => wf,
+      H: () => ef,
+      d: () => sf,
+      e: () => af,
+      g: () => Jf,
+      j: () => df,
+      k: () => Ef,
+      l: () => nf,
+      p: () => Lf,
+      q: () => uf,
+      s: () => Of,
+      v: () => kf,
+      x: () => Tf,
+      y: () => rf
     });
-    var mr = or(11934);
+    var bf = If(11925);
 
-    function xr(rr) {
-      return Math.floor(rr).toLocaleString("en-US")
+    function ef(ff) {
+      return Math.floor(ff).toLocaleString("en-US")
     }
-    const Vr = 2e3,
-      Zr = .005,
-      dr = .001,
-      Rr = 2,
-      gr = "Fluid Tank",
-      Xr = "Coolant Mixer",
-      nr = 144;
+    const Lf = 2e3,
+      nf = .005,
+      Ef = .001,
+      af = 2,
+      df = "Fluid Tank",
+      sf = "Coolant Mixer",
+      Df = 144;
 
-    function Sr(rr) {
-      const Wr = rr.split("|")[0];
-      return (0, mr.h)(Wr) ? Wr === mr.b ? "cryo" : "water" : null
+    function zf(ff) {
+      const tf = ff.split("|")[0];
+      return (0, bf.n)(tf) ? tf === bf.e ? "cryo" : "water" : null
     }
-    const Er = [
+    const uf = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -82,43 +82,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Br = 63;
+      Xf = 63;
 
-    function Nr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const or = Wr ? function(rr, Wr, or) {
-        const mr = Er.findIndex((mr => {
-          let [xr, Vr, Zr] = mr;
-          return xr === rr && Vr === Wr && Zr === or
+    function of(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const If = tf ? function(ff, tf, If) {
+        const bf = uf.findIndex((bf => {
+          let [ef, Lf, nf] = bf;
+          return ef === ff && Lf === tf && nf === If
         }));
-        return mr < 0 ? 0 : 1 << mr
-      }(Wr[0], Wr[1], Wr[2]) : 0;
-      return "maker" === rr ? {
-        kind: rr,
-        faces: or
-      } : "user" === rr ? {
-        kind: rr,
-        faces: Br & ~or
+        return bf < 0 ? 0 : 1 << bf
+      }(tf[0], tf[1], tf[2]) : 0;
+      return "maker" === ff ? {
+        kind: ff,
+        faces: If
+      } : "user" === ff ? {
+        kind: ff,
+        faces: Xf & ~If
       } : {
-        kind: rr,
-        faces: Br
+        kind: ff,
+        faces: Xf
       }
     }
 
-    function Ur(rr) {
-      return "pipe" === rr || "tank" === rr || "maker" === rr
+    function Cf(ff) {
+      return "pipe" === ff || "tank" === ff || "maker" === ff
     }
 
-    function zr(rr, Wr, or) {
-      return 0 !== (rr.faces & 1 << or) && 0 !== (Wr.faces & 1 << (1 ^ or)) && (Ur(rr.kind) || Ur(Wr.kind))
+    function wf(ff, tf, If) {
+      return 0 !== (ff.faces & 1 << If) && 0 !== (tf.faces & 1 << (1 ^ If)) && (Cf(ff.kind) || Cf(tf.kind))
     }
-    const Dr = (rr, Wr, or, mr) => ({
-        input: rr,
-        inputAmount: mr,
-        output: Wr,
-        outputAmount: or
+    const Uf = (ff, tf, If, bf) => ({
+        input: ff,
+        inputAmount: bf,
+        output: tf,
+        outputAmount: If
       }),
-      pr = {
+      Jf = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -137,7 +137,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [Dr("Uranium Grit", "Uranium Pellet", 1, 12), Dr("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [Uf("Uranium Grit", "Uranium Pellet", 1, 12), Uf("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -158,35 +158,35 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [Dr("Biomass", "", 0, 1)],
+          recipes: [Uf("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: nr,
+          cryoMade: Df,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Kr(rr, Wr) {
-      return 1e3 * (null !== Wr && void 0 !== Wr ? Wr : 0) / rr.opMs
+    function rf(ff, tf) {
+      return 1e3 * (null !== tf && void 0 !== tf ? tf : 0) / ff.opMs
     }
 
-    function Lr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const or = Kr(pr["Coolant Mixer"], nr) * Wr;
-      return rr <= 0 ? 0 : Math.ceil(rr / or - 1e-9)
+    function Tf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const If = rf(Jf["Coolant Mixer"], Df) * tf;
+      return ff <= 0 ? 0 : Math.ceil(ff / If - 1e-9)
     }
-    const lr = "baf2Water",
-      Qr = "baf2WaterRequest"
+    const Of = "baf2Water",
+      kf = "baf2WaterRequest"
   },
-  43296: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => br,
-      c: () => Gr
+  43316: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Pf,
+      d: () => yf
     });
-    var mr = or(11845),
-      xr = or(11879);
-    const Vr = [
+    var bf = If(11847),
+      ef = If(11869);
+    const Lf = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -194,45 +194,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var Zr = or(11899),
-      dr = or(43140),
-      Rr = or(11896);
-    const gr = {
+    var nf = If(11888),
+      Ef = If(43147),
+      af = If(11880);
+    const df = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function Xr(rr) {
-      let [Wr, or] = rr;
-      return [-or, Wr]
+    function sf(ff) {
+      let [tf, If] = ff;
+      return [-If, tf]
     }
 
-    function nr(rr, Wr) {
-      return rr[0] === Wr[0] && rr[1] === Wr[1]
+    function Df(ff, tf) {
+      return ff[0] === tf[0] && ff[1] === tf[1]
     }
 
-    function Sr(rr, Wr) {
-      return rr[0] * Wr[0] + rr[1] * Wr[1] === 0
+    function zf(ff, tf) {
+      return ff[0] * tf[0] + ff[1] * tf[1] === 0
     }
-    const Er = [
+    const uf = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var Br = or(11927);
+    var Xf = If(11918);
 
-    function Nr(rr, Wr, or, mr, xr) {
-      return Wr < Br.s || Wr >= Br.s + Br.v || Math.floor(rr / Br.B) === Math.floor(mr / Br.B) && Math.floor(or / Br.B) === Math.floor(xr / Br.B)
+    function of(ff, tf, If, bf, ef) {
+      return tf < Xf.q || tf >= Xf.q + Xf.s || Math.floor(ff / Xf.y) === Math.floor(bf / Xf.y) && Math.floor(If / Xf.y) === Math.floor(ef / Xf.y)
     }
-    const Ur = "Splitter",
-      zr = "Sorting Gate",
-      Dr = new Set(Br.I),
-      pr = new Set([...Br.I, "Belt Loader", "Fast Loader", zr]),
-      Kr = new Set(Br.z),
-      Lr = [
+    const Cf = "Splitter",
+      wf = "Sorting Gate",
+      Uf = new Set(Xf.I),
+      Jf = new Set([...Xf.I, "Belt Loader", "Fast Loader", wf]),
+      rf = new Set(Xf.v),
+      Tf = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -241,214 +241,214 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function lr(rr) {
-      var Wr, or;
-      return null !== (Wr = null === (or = mr.g[rr]) || void 0 === or ? void 0 : or.meta.rootName) && void 0 !== Wr ? Wr : ""
+    function Of(ff) {
+      var tf, If;
+      return null !== (tf = null === (If = bf.i[ff]) || void 0 === If ? void 0 : If.meta.rootName) && void 0 !== tf ? tf : ""
     }
 
-    function Qr(rr) {
-      return lr(rr) === Br.i && (0, Br.S)(mr.g[rr].name)
+    function kf(ff) {
+      return Of(ff) === Xf.j && (0, Xf.S)(bf.i[ff].name)
     }
-    var Fr = or(11887),
-      ar = or(11907);
-    const Cr = [
+    var Kf = If(11878),
+      lf = If(11900);
+    const Bf = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function Ar(rr) {
-      var Wr, or;
-      const xr = null === (Wr = mr.g[rr]) || void 0 === Wr ? void 0 : Wr.meta;
-      return (null === xr || void 0 === xr ? void 0 : xr.rootName) !== ar.i ? null : {
-        rot: null !== (or = xr.rot) && void 0 !== or ? or : 1,
-        half: (0, ar.d)(xr.rootName, xr.metaStr)
+    function Qf(ff) {
+      var tf, If;
+      const ef = null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta;
+      return (null === ef || void 0 === ef ? void 0 : ef.rootName) !== lf.l ? null : {
+        rot: null !== (If = ef.rot) && void 0 !== If ? If : 1,
+        half: (0, lf.g)(ef.rootName, ef.metaStr)
       }
     }
 
-    function fr(rr, Wr, or, mr) {
-      return Ar(rr(Wr, or, mr))
+    function Yf(ff, tf, If, bf) {
+      return Qf(ff(tf, If, bf))
     }
 
-    function wr(rr, Wr) {
-      return null !== Wr ? (0, ar.b)(ar.i, rr, Wr) : 1 === rr ? ar.i : `${ar.i}|meta|rot${rr}`
+    function Af(ff, tf) {
+      return null !== tf ? (0, lf.c)(lf.l, ff, tf) : 1 === ff ? lf.l : `${lf.l}|meta|rot${ff}`
     }
 
-    function Or(rr, Wr, or, mr, xr) {
+    function Sf(ff, tf, If, bf, ef) {
       let {
-        rot: Vr,
-        half: Zr
-      } = xr;
-      const [dr, Rr] = (0, ar.h)(Vr, Zr), gr = fr(rr, Wr + dr, or, mr + Rr);
-      return null !== gr && gr.rot === Vr && gr.half === ar.j[Zr]
+        rot: Lf,
+        half: nf
+      } = ef;
+      const [Ef, af] = (0, lf.k)(Lf, nf), df = Yf(ff, tf + Ef, If, bf + af);
+      return null !== df && df.rot === Lf && df.half === lf.m[nf]
     }
-    var kr = or(11965);
-    var hr = or(43300);
-    const cr = [new class {
+    var Vf = If(11960);
+    var jf = If(43320);
+    const Rf = [new class {
       constructor() {
-        this.reshapeOffsets = Er
+        this.reshapeOffsets = uf
       }
-      handles(rr) {
-        var Wr;
-        return "Stairs" === (null === (Wr = mr.g[rr]) || void 0 === Wr ? void 0 : Wr.model)
+      handles(ff) {
+        var tf;
+        return "Stairs" === (null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.model)
       }
-      affects(rr) {
-        return this.handles(rr)
+      affects(ff) {
+        return this.handles(ff)
       }
-      shape(rr, Wr, or, xr, Vr) {
-        const Zr = this.stairsOf(Vr),
-          dr = this.cornerAt(rr, Wr, or, xr, Zr),
-          gr = Zr.half === Rr.b.top ? "top" : "bot";
-        return (0, mr.i)(`${mr.g[Vr].meta.rootName}|meta|rot${Zr.rot}|${gr}${null===dr?"":`|${dr}`}`)
+      shape(ff, tf, If, ef, Lf) {
+        const nf = this.stairsOf(Lf),
+          Ef = this.cornerAt(ff, tf, If, ef, nf),
+          df = nf.half === af.b.top ? "top" : "bot";
+        return (0, bf.l)(`${bf.i[Lf].meta.rootName}|meta|rot${nf.rot}|${df}${null===Ef?"":`|${Ef}`}`)
       }
-      stairsOf(rr) {
+      stairsOf(ff) {
         const {
-          rot: Wr,
-          halfblockPlacement: or
-        } = mr.g[rr].meta;
+          rot: tf,
+          halfblockPlacement: If
+        } = bf.i[ff].meta;
         return {
-          rot: Wr,
-          half: or
+          rot: tf,
+          half: If
         }
       }
-      stairsAt(rr, Wr, or, mr) {
-        const xr = rr(Wr, or, mr);
-        return this.handles(xr) ? this.stairsOf(xr) : null
+      stairsAt(ff, tf, If, bf) {
+        const ef = ff(tf, If, bf);
+        return this.handles(ef) ? this.stairsOf(ef) : null
       }
-      cornerAt(rr, Wr, or, mr, xr) {
+      cornerAt(ff, tf, If, bf, ef) {
         let {
-          rot: Vr,
-          half: Zr
-        } = xr;
-        const dr = gr[Vr],
-          Rr = xr => {
-            let [dr, Rr] = xr;
-            const gr = this.stairsAt(rr, Wr + dr, or, mr + Rr);
-            return null !== gr && gr.rot === Vr && gr.half === Zr
+          rot: Lf,
+          half: nf
+        } = ef;
+        const Ef = df[Lf],
+          af = ef => {
+            let [Ef, af] = ef;
+            const df = this.stairsAt(ff, tf + Ef, If, bf + af);
+            return null !== df && df.rot === Lf && df.half === nf
           },
-          Er = this.stairsAt(rr, Wr + dr[0], or, mr + dr[1]);
-        if (null !== Er && Er.half === Zr) {
-          const rr = gr[Er.rot];
-          if (Sr(dr, rr) && !Rr([-rr[0], -rr[1]])) return nr(rr, Xr(dr)) ? "outerLeft" : "outerRight"
+          uf = this.stairsAt(ff, tf + Ef[0], If, bf + Ef[1]);
+        if (null !== uf && uf.half === nf) {
+          const ff = df[uf.rot];
+          if (zf(Ef, ff) && !af([-ff[0], -ff[1]])) return Df(ff, sf(Ef)) ? "outerLeft" : "outerRight"
         }
-        const Br = this.stairsAt(rr, Wr - dr[0], or, mr - dr[1]);
-        if (null !== Br && Br.half === Zr) {
-          const rr = gr[Br.rot];
-          if (Sr(dr, rr) && !Rr(rr)) return nr(rr, Xr(dr)) ? "innerLeft" : "innerRight"
+        const Xf = this.stairsAt(ff, tf - Ef[0], If, bf - Ef[1]);
+        if (null !== Xf && Xf.half === nf) {
+          const ff = df[Xf.rot];
+          if (zf(Ef, ff) && !af(ff)) return Df(ff, sf(Ef)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Vr, this.rootIds = new Set(xr.d.map((rr => (0, mr.i)(rr))))
+        this.reshapeOffsets = Lf, this.rootIds = new Set(ef.h.map((ff => (0, bf.l)(ff))))
       }
-      handles(rr) {
-        var Wr;
-        const or = null === (Wr = mr.g[rr]) || void 0 === Wr ? void 0 : Wr.meta;
-        return void 0 !== or && this.rootIds.has(or.rootId)
+      handles(ff) {
+        var tf;
+        const If = null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta;
+        return void 0 !== If && this.rootIds.has(If.rootId)
       }
-      affects(rr) {
-        return this.handles(rr)
+      affects(ff) {
+        return this.handles(ff)
       }
-      placedBy(rr) {
-        return mr.g[rr].meta.rootName === xr.k ? null : xr.k
+      placedBy(ff) {
+        return bf.i[ff].meta.rootName === ef.l ? null : ef.l
       }
-      shape(rr, Wr, or, Vr, Zr) {
+      shape(ff, tf, If, Lf, nf) {
         const {
-          rootId: dr,
-          rootName: Rr,
-          rot: gr
-        } = mr.g[Zr].meta;
-        let Xr = 0;
-        return xr.p[gr].forEach(((xr, Zr) => {
-          var Rr;
-          let [nr, Sr, Er] = xr;
-          const Br = null === (Rr = mr.g[rr(Wr + nr, or + Sr, Vr + Er)]) || void 0 === Rr ? void 0 : Rr.meta;
-          (null === Br || void 0 === Br ? void 0 : Br.rootId) === dr && Br.rot === gr && (Xr |= 1 << Zr)
-        })), (0, mr.i)((0, xr.c)(Rr, gr, Xr))
+          rootId: Ef,
+          rootName: af,
+          rot: df
+        } = bf.i[nf].meta;
+        let sf = 0;
+        return ef.s[df].forEach(((ef, nf) => {
+          var af;
+          let [Df, zf, uf] = ef;
+          const Xf = null === (af = bf.i[ff(tf + Df, If + zf, Lf + uf)]) || void 0 === af ? void 0 : af.meta;
+          (null === Xf || void 0 === Xf ? void 0 : Xf.rootId) === Ef && Xf.rot === df && (sf |= 1 << nf)
+        })), (0, bf.l)((0, ef.e)(af, df, sf))
       }
-    }, ...Zr.b.map((rr => new dr.e(rr))), new class {
+    }, ...nf.b.map((ff => new Ef.c(ff))), new class {
       constructor() {
-        this.reshapeOffsets = Lr
+        this.reshapeOffsets = Tf
       }
-      handles(rr) {
-        const Wr = lr(rr);
-        return Dr.has(Wr) || Wr === Br.i
+      handles(ff) {
+        const tf = Of(ff);
+        return Uf.has(tf) || tf === Xf.j
       }
-      affects(rr) {
-        const Wr = lr(rr);
-        return pr.has(Wr) || Kr.has(Wr) || Wr === Ur || Wr === Br.i || void 0 !== Br.d[Wr]
+      affects(ff) {
+        const tf = Of(ff);
+        return Jf.has(tf) || rf.has(tf) || tf === Cf || tf === Xf.j || void 0 !== Xf.d[tf]
       }
-      shape(rr, Wr, or, xr, Vr, Zr) {
+      shape(ff, tf, If, ef, Lf, nf) {
         const {
-          rootName: dr,
-          rot: Rr
-        } = mr.g[Vr].meta;
-        return dr === Br.i ? Zr ? Vr : function(rr, Wr, or, xr, Vr) {
-          const [Zr, dr] = Br.e[Vr - 1];
-          for (let Rr = 1; Rr <= Br.H; Rr++) {
-            const [gr, Xr] = [Wr - Zr * Rr, xr - dr * Rr], nr = rr(gr, or, Xr);
-            if (lr(nr) === Br.i && mr.g[nr].meta.rot === Vr && Nr(Wr, or, xr, gr, Xr)) return (0, mr.i)((0, Br._)(Vr, !Qr(nr)))
+          rootName: Ef,
+          rot: af
+        } = bf.i[Lf].meta;
+        return Ef === Xf.j ? nf ? Lf : function(ff, tf, If, ef, Lf) {
+          const [nf, Ef] = Xf.f[Lf - 1];
+          for (let af = 1; af <= Xf.G; af++) {
+            const [df, sf] = [tf - nf * af, ef - Ef * af], Df = ff(df, If, sf);
+            if (Of(Df) === Xf.j && bf.i[Df].meta.rot === Lf && of(tf, If, ef, df, sf)) return (0, bf.l)((0, Xf.Z)(Lf, !kf(Df)))
           }
-          return (0, mr.i)((0, Br._)(Vr, !1))
-        }(rr, Wr, or, xr, Rr) : (0, mr.i)((0, Br.L)(dr, Rr, function(rr, Wr, or, xr, Vr) {
-          const [Zr, dr] = Br.e[Vr - 1], Rr = (Vr, Zr) => function(rr, Wr, or) {
-            var xr;
-            const Vr = null === (xr = mr.g[rr]) || void 0 === xr ? void 0 : xr.meta;
-            if (!Vr) return !1;
-            const Zr = Vr.rootName,
-              dr = pr.has(Zr) || Qr(rr);
-            if (!dr && !Kr.has(Zr) && Zr !== Ur) return !1;
-            const [Rr, gr] = Br.e[Vr.rot - 1];
-            if (dr && Rr === -Wr && gr === -or) return !0;
-            if (Kr.has(Zr)) return Rr === Wr && gr === or;
-            const Xr = mr.g[rr].name;
-            return (Zr === Ur ? (0, Br.Z)(Xr, Rr, gr) : Zr === zr ? [(0, Br.N)(Xr, Rr, gr)] : []).some((rr => {
-              let [mr, xr] = rr;
-              return mr === -Wr && xr === -or
+          return (0, bf.l)((0, Xf.Z)(Lf, !1))
+        }(ff, tf, If, ef, af) : (0, bf.l)((0, Xf.J)(Ef, af, function(ff, tf, If, ef, Lf) {
+          const [nf, Ef] = Xf.f[Lf - 1], af = (Lf, nf) => function(ff, tf, If) {
+            var ef;
+            const Lf = null === (ef = bf.i[ff]) || void 0 === ef ? void 0 : ef.meta;
+            if (!Lf) return !1;
+            const nf = Lf.rootName,
+              Ef = Jf.has(nf) || kf(ff);
+            if (!Ef && !rf.has(nf) && nf !== Cf) return !1;
+            const [af, df] = Xf.f[Lf.rot - 1];
+            if (Ef && af === -tf && df === -If) return !0;
+            if (rf.has(nf)) return af === tf && df === If;
+            const sf = bf.i[ff].name;
+            return (nf === Cf ? (0, Xf.X)(sf, af, df) : nf === wf ? [(0, Xf.N)(sf, af, df)] : []).some((ff => {
+              let [bf, ef] = ff;
+              return bf === -tf && ef === -If
             }))
-          }(rr(Wr + Vr, or, xr + Zr), Vr, Zr), gr = rr(Wr - Zr, or, xr - dr), Xr = lr(gr) === Ur && mr.g[gr].meta.rot === Vr, nr = 1 === Br.d[lr(rr(Wr, or - 1, xr))] || -1 === Br.d[lr(rr(Wr, or + 1, xr))];
-          if (nr || Xr || Rr(-Zr, -dr)) return null;
-          const Sr = Rr(-dr, Zr),
-            Er = Rr(dr, -Zr);
-          if (Sr === Er) return null;
-          return Sr ? "turnLeft" : "turnRight"
-        }(rr, Wr, or, xr, Rr)))
+          }(ff(tf + Lf, If, ef + nf), Lf, nf), df = ff(tf - nf, If, ef - Ef), sf = Of(df) === Cf && bf.i[df].meta.rot === Lf, Df = 1 === Xf.d[Of(ff(tf, If - 1, ef))] || -1 === Xf.d[Of(ff(tf, If + 1, ef))];
+          if (Df || sf || af(-nf, -Ef)) return null;
+          const zf = af(-Ef, nf),
+            uf = af(Ef, -nf);
+          if (zf === uf) return null;
+          return zf ? "turnLeft" : "turnRight"
+        }(ff, tf, If, ef, af)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Cr, this.rootId = (0, mr.i)(ar.i)
+        this.reshapeOffsets = Bf, this.rootId = (0, bf.l)(lf.l)
       }
-      handles(rr) {
-        var Wr;
-        return (null === (Wr = mr.g[rr]) || void 0 === Wr ? void 0 : Wr.meta.rootId) === this.rootId
+      handles(ff) {
+        var tf;
+        return (null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta.rootId) === this.rootId
       }
-      affects(rr) {
-        return this.handles(rr)
+      affects(ff) {
+        return this.handles(ff)
       }
-      shape(rr, Wr, or, xr, Vr, Zr, dr) {
-        const Rr = Ar(Vr);
-        return Zr ? (0, mr.i)(wr(Rr.rot, this.reshapedHalf(rr, Wr, or, xr, Rr))) : (0, mr.i)(wr(Rr.rot, dr ? null : this.placedHalf(rr, Wr, or, xr, Rr.rot)))
+      shape(ff, tf, If, ef, Lf, nf, Ef) {
+        const af = Qf(Lf);
+        return nf ? (0, bf.l)(Af(af.rot, this.reshapedHalf(ff, tf, If, ef, af))) : (0, bf.l)(Af(af.rot, Ef ? null : this.placedHalf(ff, tf, If, ef, af.rot)))
       }
-      placedHalf(rr, Wr, or, mr, xr) {
-        const [Vr, Zr] = Fr.b[xr];
-        for (const [dr, Rr] of [
+      placedHalf(ff, tf, If, bf, ef) {
+        const [Lf, nf] = Kf.e[ef];
+        for (const [Ef, af] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const gr = Wr + Rr * Vr,
-            Xr = mr + Rr * Zr,
-            nr = fr(rr, gr, or, Xr);
-          if (null !== nr && nr.rot === xr && (null === nr.half || !Or(rr, gr, or, Xr, nr))) return dr
+          const df = tf + af * Lf,
+            sf = bf + af * nf,
+            Df = Yf(ff, df, If, sf);
+          if (null !== Df && Df.rot === ef && (null === Df.half || !Sf(ff, df, If, sf, Df))) return Ef
         }
         return null
       }
-      reshapedHalf(rr, Wr, or, mr, xr) {
-        if (null !== xr.half && Or(rr, Wr, or, mr, xr)) return xr.half;
-        for (const Vr of ["right", "left"]) {
-          const [Zr, dr] = (0, ar.h)(xr.rot, Vr), Rr = fr(rr, Wr + Zr, or, mr + dr);
-          if (null !== Rr && Rr.rot === xr.rot && Rr.half === ar.j[Vr]) return Vr
+      reshapedHalf(ff, tf, If, bf, ef) {
+        if (null !== ef.half && Sf(ff, tf, If, bf, ef)) return ef.half;
+        for (const Lf of ["right", "left"]) {
+          const [nf, Ef] = (0, lf.k)(ef.rot, Lf), af = Yf(ff, tf + nf, If, bf + Ef);
+          if (null !== af && af.rot === ef.rot && af.half === lf.m[Lf]) return Lf
         }
         return null
       }
@@ -456,69 +456,69 @@ export const modules = {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(rr) {
-        var Wr;
-        const or = null === (Wr = mr.g[rr]) || void 0 === Wr ? void 0 : Wr.meta.rootId;
-        return void 0 !== or && !0 === mr.g[or].connectedTexture
+      handles(ff) {
+        var tf;
+        const If = null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta.rootId;
+        return void 0 !== If && !0 === bf.i[If].connectedTexture
       }
       affects() {
         return !1
       }
-      shape(rr, Wr, or, xr, Vr, Zr, dr) {
-        if (Zr) return Vr;
+      shape(ff, tf, If, ef, Lf, nf, Ef) {
+        if (nf) return Lf;
         const {
-          rootId: Rr,
-          rootName: gr
-        } = mr.g[Vr].meta;
-        return dr ? (0, mr.i)((0, kr.e)(gr)) : Rr
+          rootId: af,
+          rootName: df
+        } = bf.i[Lf].meta;
+        return Ef ? (0, bf.l)((0, Vf.g)(df)) : af
       }
-    }, new hr.c];
+    }, new jf.d];
 
-    function br(rr, Wr, or, mr, xr) {
-      let Vr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Zr = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      for (const dr of cr)
-        if (dr.handles(xr)) return dr.shape(rr, Wr, or, mr, xr, Vr, Zr);
-      return xr
+    function Pf(ff, tf, If, bf, ef) {
+      let Lf = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        nf = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const Ef of Rf)
+        if (Ef.handles(ef)) return Ef.shape(ff, tf, If, bf, ef, Lf, nf);
+      return ef
     }
 
-    function Gr(rr) {
-      for (const mr of cr) {
-        var Wr, or;
-        if (mr.handles(rr)) return null !== (Wr = null === (or = mr.placedBy) || void 0 === or ? void 0 : or.call(mr, rr)) && void 0 !== Wr ? Wr : null
+    function yf(ff) {
+      for (const bf of Rf) {
+        var tf, If;
+        if (bf.handles(ff)) return null !== (tf = null === (If = bf.placedBy) || void 0 === If ? void 0 : If.call(bf, ff)) && void 0 !== tf ? tf : null
       }
       return null
     }
   },
-  43300: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => ar,
-      f: () => Kr,
-      h: () => pr
+  43320: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => lf,
+      h: () => rf,
+      k: () => Jf
     });
-    var mr = or(11845),
-      xr = or(11863),
-      Vr = or(11934),
-      Zr = or(43308),
-      dr = or(11927);
-    const Rr = (0, Zr.C)("pipe"),
-      gr = (0, Zr.C)("tank"),
-      Xr = (0, Zr.C)("port"),
-      nr = "Reactor Port";
+    var bf = If(11847),
+      ef = If(11860),
+      Lf = If(11925),
+      nf = If(43324),
+      Ef = If(11918);
+    const af = (0, nf.C)("pipe"),
+      df = (0, nf.C)("tank"),
+      sf = (0, nf.C)("port"),
+      Df = "Reactor Port";
 
-    function Sr(rr, Wr, or) {
-      const mr = new Set([Vr.f, Vr.b, nr, ...Wr, ...or, ...rr ? [Zr.h] : []]);
+    function zf(ff, tf, If) {
+      const bf = new Set([Lf.h, Lf.e, Df, ...tf, ...If, ...ff ? [nf.j] : []]);
       return {
-        makers: new Set(Wr),
-        roots: mr
+        makers: new Set(tf),
+        roots: bf
       }
     }
-    const Er = {
-        water: Sr(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Zr.b]),
-        cryo: Sr(!1, [Zr.b], [])
+    const uf = {
+        water: zf(!0, ["Condenser"], ["Centrifuge", "Synthesizer", nf.d]),
+        cryo: zf(!1, [nf.d], [])
       },
-      Br = new Set([...Er.water.roots, ...Er.cryo.roots]),
-      Nr = {
+      Xf = new Set([...uf.water.roots, ...uf.cryo.roots]),
+      of = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -526,127 +526,126 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Ur = xr.h.map((rr => Nr[rr])),
-      zr = Ur.map((rr => {
-        let [Wr, or, mr] = rr;
-        return Zr.r.findIndex((rr => {
-          let [xr, Vr, Zr] = rr;
-          return xr === Wr && Vr === or && Zr === mr
+      Cf = ef.f.map((ff => of [ff])),
+      wf = Cf.map((ff => {
+        let [tf, If, bf] = ff;
+        return nf.q.findIndex((ff => {
+          let [ef, Lf, nf] = ff;
+          return ef === tf && Lf === If && nf === bf
         }))
       }));
 
-    function Dr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const or = mr.g[rr],
-        xr = null === or || void 0 === or ? void 0 : or.meta.rootName,
-        Sr = Er[Wr];
-      if (!xr || !Sr.roots.has(xr)) return null;
-      if ((0, Vr.h)(xr)) return (0, Zr.B)(or.name) === Wr ? Rr : null;
-      if (xr === Zr.h) return gr;
-      if (xr === nr) return or.name.endsWith("|Water") ? Xr : null;
-      const [Br, Nr] = dr.e[(or.meta.rot || 1) - 1];
-      return (0, Zr.C)(Sr.makers.has(xr) ? "maker" : "user", [-Br, 0, -Nr])
+    function Uf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const If = bf.i[ff],
+        ef = null === If || void 0 === If ? void 0 : If.meta.rootName,
+        zf = uf[tf];
+      if (!ef || !zf.roots.has(ef)) return null;
+      if ((0, Lf.n)(ef)) return (0, nf.A)(If.name) === tf ? af : null;
+      if (ef === nf.j) return df;
+      if (ef === Df) return If.name.endsWith("|Water") ? sf : null;
+      const [Xf, of] = Ef.f[(If.meta.rot || 1) - 1];
+      return (0, nf.C)(zf.makers.has(ef) ? "maker" : "user", [-Xf, 0, -of])
     }
 
-    function pr(rr, Wr, or, xr) {
-      let Vr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function Jf(ff, tf, If, ef) {
+      let Lf = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: dr
-      } = Er[Vr];
-      return Ur.some(((gr, Xr) => {
-        var nr, Sr;
-        let [Er, Br, Nr] = gr;
-        const Ur = rr(Wr + Er, or + Br, xr + Nr),
-          pr = Dr(Ur, Vr);
-        return null !== pr && dr.has(null !== (nr = null === (Sr = mr.g[Ur]) || void 0 === Sr ? void 0 : Sr.meta.rootName) && void 0 !== nr ? nr : "") && !(0, Zr.D)(Rr, pr, zr[Xr])
+        makers: Ef
+      } = uf[Lf];
+      return Cf.some(((df, sf) => {
+        var Df, zf;
+        let [uf, Xf, of] = df;
+        const Cf = ff(tf + uf, If + Xf, ef + of),
+          Jf = Uf(Cf, Lf);
+        return null !== Jf && Ef.has(null !== (Df = null === (zf = bf.i[Cf]) || void 0 === zf ? void 0 : zf.meta.rootName) && void 0 !== Df ? Df : "") && !(0, nf.D)(af, Jf, wf[sf])
       }))
     }
 
-    function Kr(rr) {
-      const Wr = mr.g[rr];
-      return Wr ? (0, Zr.B)(Wr.name) : null
+    function rf(ff) {
+      const tf = bf.i[ff];
+      return tf ? (0, nf.A)(tf.name) : null
     }
-    let Lr = null;
+    let Tf = null;
 
-    function lr(rr) {
-      if (!Lr) {
-        Lr = new Map;
-        for (const rr of ["water", "cryo"])
-          for (let Wr = 0; Wr < 64; Wr++)
-            for (const or of [!1, !0]) Lr.set((0, Vr.k)(rr, Wr, or), {
-              ES: rr,
-              mask: Wr,
-              full: or
+    function Of(ff) {
+      if (!Tf) {
+        Tf = new Map;
+        for (const ff of ["water", "cryo"])
+          for (let tf = 0; tf < 64; tf++)
+            for (const If of [!1, !0]) Tf.set((0, Lf.p)(ff, tf, If), {
+              sD: ff,
+              mask: tf,
+              full: If
             })
       }
-      return Lr.get(rr)
+      return Tf.get(ff)
     }
-    const Qr = new Map(Array.from({
-      length: Vr.g + 1
-    }, ((rr, Wr) => [(0, Vr.m)(Wr), Wr])));
+    const kf = new Map(Array.from({
+      length: Lf.l + 1
+    }, ((ff, tf) => [(0, Lf.s)(tf), tf])));
 
-    function Fr(rr, Wr, or, xr, Vr, Zr) {
-      return Ur.some(((dr, Rr) => {
-        var gr, Xr, nr;
-        let [Sr, Er, Br] = dr;
-        if (0 === (Zr >> Rr & 1)) return !1;
-        const Nr = null !== (gr = null === (Xr = mr.g[rr(Wr + Sr, or + Er, xr + Br)]) || void 0 === Xr ? void 0 : Xr.name) && void 0 !== gr ? gr : "",
-          Ur = lr(Nr);
-        return Ur ? Ur.ES === Vr && Ur.full : (null !== (nr = function(rr) {
-          var Wr;
-          return null !== (Wr = Qr.get(rr)) && void 0 !== Wr ? Wr : null
-        }(Nr)) && void 0 !== nr ? nr : 0) > 0
+    function Kf(ff, tf, If, ef, Lf, nf) {
+      return Cf.some(((Ef, af) => {
+        var df, sf, Df;
+        let [zf, uf, Xf] = Ef;
+        if (0 === (nf >> af & 1)) return !1;
+        const of = null !== (df = null === (sf = bf.i[ff(tf + zf, If + uf, ef + Xf)]) || void 0 === sf ? void 0 : sf.name) && void 0 !== df ? df : "", Cf = Of(of);
+        return Cf ? Cf.sD === Lf && Cf.full : (null !== (Df = function(ff) {
+          var tf;
+          return null !== (tf = kf.get(ff)) && void 0 !== tf ? tf : null
+        }(of)) && void 0 !== Df ? Df : 0) > 0
       }))
     }
-    class ar {
+    class lf {
       constructor() {
-        this.reshapeOffsets = Ur
+        this.reshapeOffsets = Cf
       }
-      handles(rr) {
-        return null !== Kr(rr)
+      handles(ff) {
+        return null !== rf(ff)
       }
-      affects(rr) {
-        var Wr, or;
-        return Br.has(null !== (Wr = null === (or = mr.g[rr]) || void 0 === or ? void 0 : or.meta.rootName) && void 0 !== Wr ? Wr : "")
+      affects(ff) {
+        var tf, If;
+        return Xf.has(null !== (tf = null === (If = bf.i[ff]) || void 0 === If ? void 0 : If.meta.rootName) && void 0 !== tf ? tf : "")
       }
-      placedBy(rr) {
-        var Wr;
-        return (null === (Wr = mr.g[rr]) || void 0 === Wr ? void 0 : Wr.meta.rootName) === Vr.b ? Vr.f : null
+      placedBy(ff) {
+        var tf;
+        return (null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta.rootName) === Lf.e ? Lf.h : null
       }
-      shape(rr, Wr, or, xr, dr, gr) {
-        var Xr, nr, Sr;
-        const Er = null !== (Xr = null === (nr = mr.g[dr]) || void 0 === nr ? void 0 : nr.name) && void 0 !== Xr ? Xr : "",
-          Br = gr || Er !== Vr.f ? null !== (Sr = (0, Zr.B)(Er)) && void 0 !== Sr ? Sr : "water" : function(rr, Wr, or, mr) {
-            return Ur.some(((xr, Vr) => {
-              let [dr, gr, Xr] = xr;
-              const nr = Dr(rr(Wr + dr, or + gr, mr + Xr), "cryo");
-              return null !== nr && "port" !== nr.kind && (0, Zr.D)(Rr, nr, zr[Vr])
+      shape(ff, tf, If, ef, Ef, df) {
+        var sf, Df, zf;
+        const uf = null !== (sf = null === (Df = bf.i[Ef]) || void 0 === Df ? void 0 : Df.name) && void 0 !== sf ? sf : "",
+          Xf = df || uf !== Lf.h ? null !== (zf = (0, nf.A)(uf)) && void 0 !== zf ? zf : "water" : function(ff, tf, If, bf) {
+            return Cf.some(((ef, Lf) => {
+              let [Ef, df, sf] = ef;
+              const Df = Uf(ff(tf + Ef, If + df, bf + sf), "cryo");
+              return null !== Df && "port" !== Df.kind && (0, nf.D)(af, Df, wf[Lf])
             })) ? "cryo" : "water"
-          }(rr, Wr, or, xr),
-          Nr = function(rr, Wr, or, mr) {
-            let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Vr = 0;
-            return Ur.forEach(((dr, gr) => {
-              let [Xr, nr, Sr] = dr;
-              const Er = Dr(rr(Wr + Xr, or + nr, mr + Sr), xr);
-              Er && (0, Zr.D)(Rr, Er, zr[gr]) && (Vr |= 1 << gr)
-            })), Vr
-          }(rr, Wr, or, xr, Br),
-          pr = gr ? function(rr) {
-            var Wr;
-            return !0 === (null === (Wr = lr(rr)) || void 0 === Wr ? void 0 : Wr.full)
-          }(Er) : Fr(rr, Wr, or, xr, Br, Nr);
-        return (0, mr.i)((0, Vr.k)(Br, Nr, pr))
+          }(ff, tf, If, ef),
+          of = function(ff, tf, If, bf) {
+            let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Lf = 0;
+            return Cf.forEach(((Ef, df) => {
+              let [sf, Df, zf] = Ef;
+              const uf = Uf(ff(tf + sf, If + Df, bf + zf), ef);
+              uf && (0, nf.D)(af, uf, wf[df]) && (Lf |= 1 << df)
+            })), Lf
+          }(ff, tf, If, ef, Xf),
+          Jf = df ? function(ff) {
+            var tf;
+            return !0 === (null === (tf = Of(ff)) || void 0 === tf ? void 0 : tf.full)
+          }(uf) : Kf(ff, tf, If, ef, Xf, of);
+        return (0, bf.l)((0, Lf.p)(Xf, of, Jf))
       }
     }
   },
-  43087: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      h: () => Vr
+  43089: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      e: () => Lf
     });
-    const mr = ["Chest", "Loot Chest", "Moonstone Chest"],
-      xr = [{
+    const bf = ["Chest", "Loot Chest", "Moonstone Chest"],
+      ef = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -666,10 +665,10 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function Vr(rr) {
-      return xr.find((Wr => Wr.exactMatch ? rr === Wr.name : rr.includes(Wr.name)))
+    function Lf(ff) {
+      return ef.find((tf => tf.exactMatch ? ff === tf.name : ff.includes(tf.name)))
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

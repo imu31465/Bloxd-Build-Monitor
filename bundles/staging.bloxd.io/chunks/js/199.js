@@ -1,461 +1,461 @@
 export const id = 199;
 export const ids = [199, 260];
 export const modules = {
-  40007: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ur,
-      e: () => Er,
-      h: () => Nr
+  40005: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Cf,
+      f: () => uf,
+      g: () => of
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(4122),
-      Zr = or(40019),
-      dr = or(40032),
-      Rr = or(1329),
-      gr = or(40013),
-      Xr = or(40026),
-      nr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(4145),
+      nf = If(40019),
+      Ef = If(40044),
+      af = If(1379),
+      df = If(40014),
+      sf = If(40035),
+      Df = If(1474);
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        achievementKey: Wr,
-        unlockedAt: or
-      } = rr;
+        achievementKey: tf,
+        unlockedAt: If
+      } = ff;
       const {
-        t: mr,
-        selectedLanguage: xr
-      } = (0, Rr.v)(), dr = (0, Vr.k)(Wr), Sr = Zr.h.getDefinition(Wr);
-      if (!dr || !Sr) return null;
-      const Er = null === or ? Sr.title : `${Sr.title}\n${mr("achievements:unlockedOn",{date:(0,Xr.d)(xr.code,or)})}`;
-      return (0, nr.jsx)("span", {
+        t: bf,
+        selectedLanguage: ef
+      } = (0, af.B)(), Ef = (0, Lf.o)(tf), zf = nf.g.getDefinition(tf);
+      if (!Ef || !zf) return null;
+      const uf = null === If ? zf.title : `${zf.title}\n${bf("achievements:unlockedOn",{date:(0,sf.c)(ef.code,If)})}`;
+      return (0, Df.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Er,
-        children: (0, nr.jsx)(gr.c, {
-          scope: dr.scope,
-          id: dr.name,
+        title: uf,
+        children: (0, Df.jsx)(df.e, {
+          scope: Ef.scope,
+          id: Ef.name,
           locked: !1
         })
       })
     }
 
-    function Er(rr) {
-      var Wr;
+    function uf(ff) {
+      var tf;
       let {
-        unlock: or,
-        onPick: mr
-      } = rr;
+        unlock: If,
+        onPick: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = null === or.achKey ? null : Zr.h.getDefinition(or.achKey);
-      if (null !== or.achKey && !Vr) return null;
-      const dr = null !== or.achKey ? (0, nr.jsx)(Sr, {
-        achievementKey: or.achKey,
-        unlockedAt: or.achUnlockedAt
-      }) : (0, nr.jsx)("span", {
+        t: ef
+      } = (0, af.B)(), Lf = null === If.achKey ? null : nf.g.getDefinition(If.achKey);
+      if (null !== If.achKey && !Lf) return null;
+      const Ef = null !== If.achKey ? (0, Df.jsx)(zf, {
+        achievementKey: If.achKey,
+        unlockedAt: If.achUnlockedAt
+      }) : (0, Df.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: xr("achievements:secretTitle"),
-        children: (0, nr.jsx)(Br, {
-          scope: or.achScope
+        title: ef("achievements:secretTitle"),
+        children: (0, Df.jsx)(Xf, {
+          scope: If.achScope
         })
       });
-      return mr ? (0, nr.jsx)("button", {
+      return bf ? (0, Df.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (Wr = null === Vr || void 0 === Vr ? void 0 : Vr.title) && void 0 !== Wr ? Wr : xr("achievements:secretTitle"),
-        onClick: mr,
-        children: dr
-      }) : dr
+        "aria-label": null !== (tf = null === Lf || void 0 === Lf ? void 0 : Lf.title) && void 0 !== tf ? tf : ef("achievements:secretTitle"),
+        onClick: bf,
+        children: Ef
+      }) : Ef
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        scope: Wr
-      } = rr;
-      return (0, nr.jsx)(gr.c, {
-        scope: Wr,
+        scope: tf
+      } = ff;
+      return (0, Df.jsx)(df.e, {
+        scope: tf,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function Nr(rr) {
-      return Zr.h.getKnownKeys(rr)
+    function of(ff) {
+      return nf.g.getKnownKeys(ff)
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        showcase: Wr,
-        compact: or = !1,
-        showsEmptySlots: mr = !1,
-        onPick: Vr
-      } = rr;
-      const Rr = Nr(Wr);
-      return (0, nr.jsx)("div", {
-        className: xr()("AchievementShowcaseBanner", {
-          Compact: or
+        showcase: tf,
+        compact: If = !1,
+        showsEmptySlots: bf = !1,
+        onPick: Lf
+      } = ff;
+      const af = of(tf);
+      return (0, Df.jsx)("div", {
+        className: ef()("AchievementShowcaseBanner", {
+          Compact: If
         }),
         children: Array.from({
-          length: mr ? dr.f : Rr.length
-        }, ((rr, Wr) => {
-          const mr = Wr < Rr.length ? Rr[Wr] : null,
-            dr = null === mr ? null : Zr.h.getDefinition(mr),
-            gr = (0, nr.jsxs)(nr.Fragment, {
-              children: [null !== mr && (0, nr.jsx)(Sr, {
-                achievementKey: mr,
+          length: bf ? Ef.e : af.length
+        }, ((ff, tf) => {
+          const bf = tf < af.length ? af[tf] : null,
+            Ef = null === bf ? null : nf.g.getDefinition(bf),
+            df = (0, Df.jsxs)(Df.Fragment, {
+              children: [null !== bf && (0, Df.jsx)(zf, {
+                achievementKey: bf,
                 unlockedAt: null
-              }), !or && dr && (0, nr.jsx)("span", {
+              }), !If && Ef && (0, Df.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: dr.title
+                children: Ef.title
               })]
             });
-          return Vr && null !== mr && dr ? (0, nr.jsx)("button", {
+          return Lf && null !== bf && Ef ? (0, Df.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": dr.title,
+            "aria-label": Ef.title,
             onClick: () => {
-              Vr(mr)
+              Lf(bf)
             },
-            children: gr
-          }, mr) : (0, nr.jsx)("div", {
-            className: xr()("AchievementShowcaseSlot", {
-              Empty: null === dr
+            children: df
+          }, bf) : (0, Df.jsx)("div", {
+            className: ef()("AchievementShowcaseSlot", {
+              Empty: null === Ef
             }),
-            children: gr
-          }, null !== mr && void 0 !== mr ? mr : `empty${Wr}`)
+            children: df
+          }, null !== bf && void 0 !== bf ? bf : `empty${tf}`)
         }))
       })
     }
   },
-  53181: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      PlayerProfileAchievements: () => Fr,
-      default: () => Qr
+  53199: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      PlayerProfileAchievements: () => Kf,
+      default: () => kf
     });
-    or(39999);
-    var mr = or(68),
-      xr = or(40043),
-      Vr = or(1329),
-      Zr = or(42425),
-      dr = or(42433),
-      Rr = or(42427),
-      gr = or(1604),
-      Xr = or(42345),
-      nr = or(42351),
-      Sr = or(40036),
-      Er = or(1425);
+    If(40001);
+    var bf = If(77),
+      ef = If(40063),
+      Lf = If(1379),
+      nf = If(42387),
+      Ef = If(42402),
+      af = If(42393),
+      df = If(1641),
+      sf = If(42309),
+      Df = If(42312),
+      zf = If(40050),
+      uf = If(1474);
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        player: Wr,
-        own: or,
-        openOnKey: mr
-      } = rr;
-      const xr = (0, Sr.h)({
-        ...(0, Sr.c)(Wr),
+        player: tf,
+        own: If,
+        openOnKey: bf
+      } = ff;
+      const ef = (0, zf.i)({
+        ...(0, zf.e)(tf),
         achAll: !0
       });
-      return (0, Er.jsx)(Nr, {
-        name: Wr.name,
-        state: xr,
-        own: or,
-        openOnKey: mr
+      return (0, uf.jsx)(of, {
+        name: tf.name,
+        state: ef,
+        own: If,
+        openOnKey: bf
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        name: Wr,
-        state: or,
-        own: mr = null,
-        openOnKey: xr = null
-      } = rr;
+        name: tf,
+        state: If,
+        own: bf = null,
+        openOnKey: ef = null
+      } = ff;
       const {
-        t: dr
-      } = (0, Vr.v)(), gr = (0, Xr.c)(), Sr = "loaded" === or.status ? or.response : null, Br = (0, Rr.j)(Sr, mr), {
-        snapshot: Nr
-      } = Br, Ur = {
-        claims: Br.claims,
-        saveShowcase: Br.saveShowcase,
-        rarities: gr,
+        t: Ef
+      } = (0, Lf.B)(), df = (0, sf.b)(), zf = "loaded" === If.status ? If.response : null, Xf = (0, af.f)(zf, bf), {
+        snapshot: of
+      } = Xf, Cf = {
+        claims: Xf.claims,
+        saveShowcase: Xf.saveShowcase,
+        rarities: df,
         friends: null
       };
-      return (0, Er.jsxs)("div", {
+      return (0, uf.jsxs)("div", {
         className: "PlayerAchievementsCabinet",
-        children: [(0, Er.jsxs)("div", {
+        children: [(0, uf.jsxs)("div", {
           className: "PlayerAchievementsCabinetHeader",
-          children: [(0, Er.jsx)("span", {
+          children: [(0, uf.jsx)("span", {
             className: "PlayerAchievementsCabinetTitle",
-            children: dr("achievements:playerAchievements", {
-              name: Wr
+            children: Ef("achievements:playerAchievements", {
+              name: tf
             })
-          }), Nr && (0, Er.jsx)(Zr.e, {
-            level: Nr.level
+          }), of && (0, uf.jsx)(nf.c, {
+            level: of.level
           })]
-        }), "loading" === or.status && (0, Er.jsx)("div", {
+        }), "loading" === If.status && (0, uf.jsx)("div", {
           className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === or.status || Sr && !Nr) && (0, Er.jsx)("div", {
+        }), ("failed" === If.status || zf && !of) && (0, uf.jsx)("div", {
           className: "PlayerAchievementsCabinetNote",
-          children: dr("achievements:loadFailed")
-        }), Nr && (0, Er.jsx)(nr.e, {
-          snapshot: Nr,
-          context: Ur,
-          openOnKey: xr
+          children: Ef("achievements:loadFailed")
+        }), of && (0, uf.jsx)(Df.c, {
+          snapshot: of,
+          context: Cf,
+          openOnKey: ef
         })]
       })
     }
-    var Ur = or(42388),
-      zr = or(40007),
-      Dr = or(40026),
-      pr = or(40040),
-      Kr = or(1733),
-      Lr = or(42370);
+    var Cf = If(42354),
+      wf = If(40005),
+      Uf = If(40035),
+      Jf = If(40055),
+      rf = If(1768),
+      Tf = If(42332);
 
-    function lr(rr) {
+    function Of(ff) {
       let {
-        claim: Wr,
-        onClaim: or
-      } = rr;
+        claim: tf,
+        onClaim: If
+      } = ff;
       const {
-        t: mr,
-        selectedLanguage: xr
-      } = (0, Vr.v)(), Zr = xr.code, dr = (0, Lr.e)(Wr.keys.join()), Rr = Wr.keys.length, gr = Rr > 0, Xr = (0, Dr.P)(mr, Zr, Wr.xp);
-      let nr = null;
-      if (Wr.inGames > 0) {
-        const rr = {
-          count: Wr.inGames.toLocaleString(Zr)
+        t: bf,
+        selectedLanguage: ef
+      } = (0, Lf.B)(), nf = ef.code, Ef = (0, Tf.g)(tf.keys.join()), af = tf.keys.length, df = af > 0, sf = (0, Uf.M)(bf, nf, tf.xp);
+      let Df = null;
+      if (tf.inGames > 0) {
+        const ff = {
+          count: tf.inGames.toLocaleString(nf)
         };
-        nr = null === Wr.inGameScope ? mr(gr ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", rr) : mr(gr ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...rr,
-          game: (0, Dr.r)(mr, Wr.inGameScope)
+        Df = null === tf.inGameScope ? bf(df ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", ff) : bf(df ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...ff,
+          game: (0, Uf.u)(bf, tf.inGameScope)
         })
       }
-      return (0, Er.jsxs)("div", {
+      return (0, uf.jsxs)("div", {
         className: "PlayerProfileAchievementsClaim",
-        children: [Rr > 0 && (0, Er.jsx)(Kr.n, {
+        children: [af > 0 && (0, uf.jsx)(rf.q, {
           className: "PlayerProfileAchievementsClaimButton",
-          disabled: dr.claiming,
+          disabled: Ef.claiming,
           onClick: () => {
-            dr.send((() => or(Wr.keys)))
+            Ef.send((() => If(tf.keys)))
           },
-          children: [1 === Rr ? mr("achievements:profileClaimOne") : mr("achievements:profileClaimMany", {
-            count: Rr.toLocaleString(Zr)
-          }), ...null === Xr ? [] : [Xr]].join(" \xb7 ")
-        }), dr.failed && (0, Er.jsx)("span", {
+          children: [1 === af ? bf("achievements:profileClaimOne") : bf("achievements:profileClaimMany", {
+            count: af.toLocaleString(nf)
+          }), ...null === sf ? [] : [sf]].join(" \xb7 ")
+        }), Ef.failed && (0, uf.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: mr("achievements:claimFailed")
-        }), null !== nr && (0, Er.jsx)("span", {
+          children: bf("achievements:claimFailed")
+        }), null !== Df && (0, uf.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: nr
+          children: Df
         })]
       })
     }
 
-    function Qr(rr) {
+    function kf(ff) {
       let {
-        player: Wr,
-        isOwnProfile: or
-      } = rr;
-      const mr = (0, Sr.h)((0, Sr.c)(Wr));
-      return (0, Er.jsx)(Fr, {
-        state: mr,
-        isOwnProfile: or,
-        onClaim: dr.b,
-        onSeeAll: rr => {
-          ! function(rr, Wr) {
-            let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-            gr.NotificationProvider.showCustomPopup({
-              body: (0, Er.jsx)(Br, {
-                player: rr,
-                own: Wr,
-                openOnKey: or
+        player: tf,
+        isOwnProfile: If
+      } = ff;
+      const bf = (0, zf.i)((0, zf.e)(tf));
+      return (0, uf.jsx)(Kf, {
+        state: bf,
+        isOwnProfile: If,
+        onClaim: Ef.e,
+        onSeeAll: ff => {
+          ! function(ff, tf) {
+            let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+            df.NotificationProvider.showCustomPopup({
+              body: (0, uf.jsx)(Xf, {
+                player: ff,
+                own: tf,
+                openOnKey: If
               }),
               middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
             })
-          }(Wr, or ? Rr.e : null, rr)
+          }(tf, If ? af.c : null, ff)
         }
       })
     }
 
-    function Fr(rr) {
-      var Wr;
+    function Kf(ff) {
+      var tf;
       let {
-        state: or,
-        isOwnProfile: mr,
-        onClaim: xr,
-        onSeeAll: Zr
-      } = rr;
+        state: If,
+        isOwnProfile: bf,
+        onClaim: ef,
+        onSeeAll: nf
+      } = ff;
       const {
-        t: dr
-      } = (0, Vr.v)(), Rr = "loaded" === or.status ? or.response.achView : void 0;
-      if (null === Rr || Rr && !(0, pr.p)(Rr, mr)) return null;
-      const gr = "loaded" === or.status && mr ? or.response.achOwnClaimable : null;
-      return (0, Er.jsxs)("section", {
+        t: Ef
+      } = (0, Lf.B)(), af = "loaded" === If.status ? If.response.achView : void 0;
+      if (null === af || af && !(0, Jf.q)(af, bf)) return null;
+      const df = "loaded" === If.status && bf ? If.response.achOwnClaimable : null;
+      return (0, uf.jsxs)("section", {
         className: "PlayerProfileAchievements",
-        children: [(0, Er.jsx)("h2", {
+        children: [(0, uf.jsx)("h2", {
           className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: dr("achievements:tab")
-        }), "loading" === or.status && (0, Er.jsx)("div", {
+          children: Ef("achievements:tab")
+        }), "loading" === If.status && (0, uf.jsx)("div", {
           className: "PlayerProfileAchievementsLoading"
-        }), "failed" === or.status && (0, Er.jsx)("div", {
+        }), "failed" === If.status && (0, uf.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: dr("achievements:loadFailed")
-        }), Rr && ((null !== (Wr = Rr.achXp) && void 0 !== Wr ? Wr : 0) > 0 || (0, pr.n)(Rr) ? (0, Er.jsx)(ar, {
-          view: Rr,
-          isOwnProfile: mr,
-          claim: gr && (0, pr.g)(gr),
-          onClaim: xr,
-          onSeeAll: Zr
-        }) : (0, Er.jsx)("div", {
+          children: Ef("achievements:loadFailed")
+        }), af && ((null !== (tf = af.achXp) && void 0 !== tf ? tf : 0) > 0 || (0, Jf.p)(af) ? (0, uf.jsx)(lf, {
+          view: af,
+          isOwnProfile: bf,
+          claim: df && (0, Jf.h)(df),
+          onClaim: ef,
+          onSeeAll: nf
+        }) : (0, uf.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: dr("achievements:noRecordYet")
+          children: Ef("achievements:noRecordYet")
         }))]
       })
     }
 
-    function ar(rr) {
-      var Wr;
+    function lf(ff) {
+      var tf;
       let {
-        view: or,
-        isOwnProfile: dr,
-        claim: Rr,
-        onClaim: gr,
-        onSeeAll: Xr
-      } = rr;
+        view: If,
+        isOwnProfile: Ef,
+        claim: af,
+        onClaim: df,
+        onSeeAll: sf
+      } = ff;
       const {
-        t: nr,
-        selectedLanguage: Sr
-      } = (0, Vr.v)(), [Br, Nr] = (0, mr.useState)(!1), Kr = (0, zr.h)(or.achShowcase), Lr = (0, pr.m)(or), Qr = (0, pr.i)(Lr.length), Fr = (0, pr.e)(or);
-      return (0, Er.jsxs)("div", {
+        t: Df,
+        selectedLanguage: zf
+      } = (0, Lf.B)(), [Xf, of] = (0, bf.useState)(!1), rf = (0, wf.g)(If.achShowcase), Tf = (0, Jf.o)(If), kf = (0, Jf.k)(Tf.length), Kf = (0, Jf.d)(If);
+      return (0, uf.jsxs)("div", {
         className: "PlayerProfileAchievementsBody",
-        children: [xr.d && (0, Er.jsx)(Zr.e, {
-          level: (0, xr.g)(null !== (Wr = or.achXp) && void 0 !== Wr ? Wr : 0),
-          totalXp: dr ? or.achXp : void 0
-        }), Rr && (0, Er.jsx)(lr, {
-          claim: Rr,
-          onClaim: gr
-        }), (Kr.length > 0 || dr) && (0, Er.jsxs)("div", {
+        children: [ef.d && (0, uf.jsx)(nf.c, {
+          level: (0, ef.f)(null !== (tf = If.achXp) && void 0 !== tf ? tf : 0),
+          totalXp: Ef ? If.achXp : void 0
+        }), af && (0, uf.jsx)(Of, {
+          claim: af,
+          onClaim: df
+        }), (rf.length > 0 || Ef) && (0, uf.jsxs)("div", {
           className: "PlayerProfileAchievementsPennant",
-          children: [(0, Er.jsx)(zr.b, {
-            showcase: Kr,
-            showsEmptySlots: dr,
-            onPick: Xr
-          }), dr && 0 === Kr.length && (0, Er.jsx)("div", {
+          children: [(0, uf.jsx)(wf.d, {
+            showcase: rf,
+            showsEmptySlots: Ef,
+            onPick: sf
+          }), Ef && 0 === rf.length && (0, uf.jsx)("div", {
             className: "PlayerProfileAchievementsNote",
-            children: nr("achievements:showcaseHint")
+            children: Df("achievements:showcaseHint")
           })]
-        }), Lr.length > 0 && (0, Er.jsx)("div", {
+        }), Tf.length > 0 && (0, uf.jsx)("div", {
           className: "PlayerProfileAchievementsSets",
-          children: (Br ? Lr : Lr.slice(0, Qr)).map((rr => (0, Er.jsxs)("div", {
+          children: (Xf ? Tf : Tf.slice(0, kf)).map((ff => (0, uf.jsxs)("div", {
             className: "PlayerProfileAchievementsSet",
-            children: [(0, Er.jsx)("span", {
+            children: [(0, uf.jsx)("span", {
               className: "PlayerProfileAchievementsSetName",
-              children: (0, Dr.r)(nr, rr.achScope)
-            }), (0, Er.jsx)(Ur.b, {
-              value: rr.achUnlocked,
-              target: rr.achTotal,
+              children: (0, Uf.u)(Df, ff.achScope)
+            }), (0, uf.jsx)(Cf.b, {
+              value: ff.achUnlocked,
+              target: ff.achTotal,
               compact: !0
             })]
-          }, rr.achScope)))
-        }), Qr < Lr.length && (0, Er.jsx)("button", {
+          }, ff.achScope)))
+        }), kf < Tf.length && (0, uf.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsMore",
-          "aria-expanded": Br,
+          "aria-expanded": Xf,
           onClick: () => {
-            Nr(!Br)
+            of(!Xf)
           },
-          children: Br ? nr("achievements:showLess") : nr("achievements:moreGames", {
-            count: (Lr.length - Qr).toLocaleString(Sr.code)
+          children: Xf ? Df("achievements:showLess") : Df("achievements:moreGames", {
+            count: (Tf.length - kf).toLocaleString(zf.code)
           })
-        }), Fr.length > 0 && (0, Er.jsxs)("div", {
+        }), Kf.length > 0 && (0, uf.jsxs)("div", {
           className: "PlayerProfileAchievementsRecent",
-          children: [(0, Er.jsx)("span", {
+          children: [(0, uf.jsx)("span", {
             className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: nr("achievements:latest")
-          }), Fr.map(((rr, Wr) => {
-            var or;
-            return (0, Er.jsx)(zr.e, {
-              unlock: rr,
+            children: Df("achievements:latest")
+          }), Kf.map(((ff, tf) => {
+            var If;
+            return (0, uf.jsx)(wf.f, {
+              unlock: ff,
               onPick: () => {
-                Xr(rr.achKey)
+                sf(ff.achKey)
               }
-            }, null !== (or = rr.achKey) && void 0 !== or ? or : `secret${Wr}`)
+            }, null !== (If = ff.achKey) && void 0 !== If ? If : `secret${tf}`)
           }))]
-        }), (0, Er.jsx)("button", {
+        }), (0, uf.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsSeeAll",
           onClick: () => {
-            Xr(null)
+            sf(null)
           },
-          children: nr("achievements:seeAll")
+          children: Df("achievements:seeAll")
         })]
       })
     }
   },
-  40040: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      g: () => Rr,
-      i: () => nr,
-      m: () => gr,
-      n: () => Zr,
-      p: () => dr
+  40055: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => zf,
+      h: () => af,
+      k: () => Df,
+      o: () => df,
+      p: () => nf,
+      q: () => Ef
     });
-    var mr = or(40019),
-      xr = or(4129),
-      Vr = or(4122);
+    var bf = If(40019),
+      ef = If(4147),
+      Lf = If(4145);
 
-    function Zr(rr) {
-      return rr.achRecent.length > 0 || rr.achSets.some((rr => rr.achUnlocked > 0))
+    function nf(ff) {
+      return ff.achRecent.length > 0 || ff.achSets.some((ff => ff.achUnlocked > 0))
     }
 
-    function dr(rr, Wr) {
-      var or;
-      return Wr || (null !== (or = rr.achXp) && void 0 !== or ? or : 0) > 0 || Zr(rr)
+    function Ef(ff, tf) {
+      var If;
+      return tf || (null !== (If = ff.achXp) && void 0 !== If ? If : 0) > 0 || nf(ff)
     }
 
-    function Rr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mr.h;
-      const or = [],
-        Zr = [];
-      let dr = 0;
-      for (const mr of rr) {
-        const rr = Wr.getDefinition(mr);
-        rr && (Wr.isClaimableIn(mr, []) ? (or.push(mr), dr += (0, xr.ib)(rr)) : Zr.push((0, Vr.k)(mr).scope))
+    function af(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bf.g;
+      const If = [],
+        nf = [];
+      let Ef = 0;
+      for (const bf of ff) {
+        const ff = tf.getDefinition(bf);
+        ff && (tf.isClaimableIn(bf, []) ? (If.push(bf), Ef += (0, ef.$)(ff)) : nf.push((0, Lf.o)(bf).scope))
       }
-      if (0 === or.length && 0 === Zr.length) return null;
-      const Rr = new Set(Zr);
+      if (0 === If.length && 0 === nf.length) return null;
+      const af = new Set(nf);
       return {
-        keys: or,
-        xp: dr,
-        inGames: Zr.length,
-        inGameScope: 1 === Rr.size ? [...Rr][0] : null
+        keys: If,
+        xp: Ef,
+        inGames: nf.length,
+        inGameScope: 1 === af.size ? [...af][0] : null
       }
     }
 
-    function gr(rr) {
-      return rr.achSets.filter((rr => rr.achScope !== xr.lb && rr.achUnlocked > 0)).sort(((rr, Wr) => Wr.achUnlocked - rr.achUnlocked || Wr.achUnlocked / Wr.achTotal - rr.achUnlocked / rr.achTotal))
+    function df(ff) {
+      return ff.achSets.filter((ff => ff.achScope !== ef.bb && ff.achUnlocked > 0)).sort(((ff, tf) => tf.achUnlocked - ff.achUnlocked || tf.achUnlocked / tf.achTotal - ff.achUnlocked / ff.achTotal))
     }
-    const Xr = 4;
+    const sf = 4;
 
-    function nr(rr) {
-      return rr > Xr + 1 ? Xr : rr
+    function Df(ff) {
+      return ff > sf + 1 ? sf : ff
     }
 
-    function Sr(rr) {
-      return rr.achRecent.filter((Wr => null === Wr.achKey || !rr.achShowcase.includes(Wr.achKey)))
+    function zf(ff) {
+      return ff.achRecent.filter((tf => null === tf.achKey || !ff.achShowcase.includes(tf.achKey)))
     }
   },
-  11425: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr,
-      f: () => Rr
+  11398: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef,
+      e: () => af
     });
-    var mr = or(20),
-      xr = or(1587),
-      Vr = or(103);
-    const Zr = {
+    var bf = If(22),
+      ef = If(1628),
+      Lf = If(99);
+    const nf = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -503,36 +503,36 @@ export const modules = {
       }
     };
 
-    function dr() {
-      return (0, Vr.isMobile)() && "function" === typeof navigator.vibrate
+    function Ef() {
+      return (0, Lf.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Rr = new class {
-      constructor(rr) {
-        this.deps = rr, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const af = new class {
+      constructor(ff) {
+        this.deps = ff, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(rr, Wr) {
-        var or;
+      play(ff, tf) {
+        var If;
         if (!this.deps.enabled()) return;
-        const mr = Zr[rr],
-          xr = null !== Wr && void 0 !== Wr ? Wr : mr.pattern;
-        if (null === xr) return void console.warn("No vibration pattern for", rr);
-        const Vr = this.deps.now();
-        Vr - this.lastAnyAt < 40 && mr.priority < this.playingPriority || Vr - (null !== (or = this.lastAt.get(rr)) && void 0 !== or ? or : -1 / 0) < mr.minGapMs || Vr < this.playingUntil && mr.priority < this.playingPriority || (this.lastAt.set(rr, Vr), this.lastAnyAt = Vr, this.playingUntil = Vr + xr.reduce(((rr, Wr) => rr + Wr), 0), this.playingPriority = mr.priority, this.deps.vibrate(xr))
+        const bf = nf[ff],
+          ef = null !== tf && void 0 !== tf ? tf : bf.pattern;
+        if (null === ef) return void console.warn("No vibration pattern for", ff);
+        const Lf = this.deps.now();
+        Lf - this.lastAnyAt < 40 && bf.priority < this.playingPriority || Lf - (null !== (If = this.lastAt.get(ff)) && void 0 !== If ? If : -1 / 0) < bf.minGapMs || Lf < this.playingUntil && bf.priority < this.playingPriority || (this.lastAt.set(ff, Lf), this.lastAnyAt = Lf, this.playingUntil = Lf + ef.reduce(((ff, tf) => ff + tf), 0), this.playingPriority = bf.priority, this.deps.vibrate(ef))
       }
     }({
-      vibrate: rr => {
-        navigator.vibrate([...rr])
+      vibrate: ff => {
+        navigator.vibrate([...ff])
       },
       now: () => performance.now(),
-      enabled: () => dr() && mr.d.get("isTouchScreen") && mr.d.get("clientEscMenuOptions").vibration && !(0, xr.f)()
+      enabled: () => Ef() && bf.c.get("isTouchScreen") && bf.c.get("clientEscMenuOptions").vibration && !(0, ef.g)()
     })
   },
-  37512: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  37492: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = 10
+    const bf = 10
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

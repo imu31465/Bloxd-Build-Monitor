@@ -1,58 +1,58 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  41614: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Cr
+  41552: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Bf
     });
-    var mr = or(41414),
-      xr = or(41421),
-      Vr = or(41374),
-      Zr = or(41621),
-      dr = or(41657),
-      Rr = or(41583),
-      gr = or(41513);
-    let Xr = (() => {
-      var rr;
-      let Wr, or, Zr, dr, Xr, nr, Sr, Er, Br, Nr, Ur, zr = [],
-        Dr = [],
-        pr = [],
-        Kr = [],
-        Lr = [],
-        lr = [],
-        Qr = [],
-        Fr = [],
-        ar = [],
-        Cr = [],
-        Ar = [],
-        fr = [],
-        wr = [],
-        Or = [],
-        kr = [],
-        hr = [],
-        cr = [],
-        br = [],
-        Gr = [],
-        tr = [],
-        er = [],
-        Ir = [];
-      return rr = class {
+    var bf = If(41363),
+      ef = If(41365),
+      Lf = If(41332),
+      nf = If(41559),
+      Ef = If(41603),
+      af = If(41519),
+      df = If(41438);
+    let sf = (() => {
+      var ff;
+      let tf, If, nf, Ef, sf, Df, zf, uf, Xf, of, Cf, wf = [],
+        Uf = [],
+        Jf = [],
+        rf = [],
+        Tf = [],
+        Of = [],
+        kf = [],
+        Kf = [],
+        lf = [],
+        Bf = [],
+        Qf = [],
+        Yf = [],
+        Af = [],
+        Sf = [],
+        Vf = [],
+        jf = [],
+        Rf = [],
+        Pf = [],
+        yf = [],
+        mf = [],
+        hf = [],
+        vf = [];
+      return ff = class {
         constructor() {
-          this.keysUp = (0, mr.k)(this, zr, [38]), this.keysUpward = ((0, mr.k)(this, Dr), (0, mr.k)(this, pr, [33])), this.keysDown = ((0, mr.k)(this, Kr), (0, mr.k)(this, Lr, [40])), this.keysDownward = ((0, mr.k)(this, lr), (0, mr.k)(this, Qr, [34])), this.keysLeft = ((0, mr.k)(this, Fr), (0, mr.k)(this, ar, [37])), this.keysRight = ((0, mr.k)(this, Cr), (0, mr.k)(this, Ar, [39])), this.rotationSpeed = ((0, mr.k)(this, fr), (0, mr.k)(this, wr, .5)), this.keysRotateLeft = ((0, mr.k)(this, Or), (0, mr.k)(this, kr, [])), this.keysRotateRight = ((0, mr.k)(this, hr), (0, mr.k)(this, cr, [])), this.keysRotateUp = ((0, mr.k)(this, br), (0, mr.k)(this, Gr, [])), this.keysRotateDown = ((0, mr.k)(this, tr), (0, mr.k)(this, er, [])), this._keys = ((0, mr.k)(this, Ir), new Array)
+          this.keysUp = (0, bf.l)(this, wf, [38]), this.keysUpward = ((0, bf.l)(this, Uf), (0, bf.l)(this, Jf, [33])), this.keysDown = ((0, bf.l)(this, rf), (0, bf.l)(this, Tf, [40])), this.keysDownward = ((0, bf.l)(this, Of), (0, bf.l)(this, kf, [34])), this.keysLeft = ((0, bf.l)(this, Kf), (0, bf.l)(this, lf, [37])), this.keysRight = ((0, bf.l)(this, Bf), (0, bf.l)(this, Qf, [39])), this.rotationSpeed = ((0, bf.l)(this, Yf), (0, bf.l)(this, Af, .5)), this.keysRotateLeft = ((0, bf.l)(this, Sf), (0, bf.l)(this, Vf, [])), this.keysRotateRight = ((0, bf.l)(this, jf), (0, bf.l)(this, Rf, [])), this.keysRotateUp = ((0, bf.l)(this, Pf), (0, bf.l)(this, yf, [])), this.keysRotateDown = ((0, bf.l)(this, mf), (0, bf.l)(this, hf, [])), this._keys = ((0, bf.l)(this, vf), new Array)
         }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.U_(), this._engine = this._scene.pD(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(ff) {
+          ff = df.d.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.pW(), this._engine = this._scene.mC(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((Wr => {
-            const or = Wr.event;
-            if (!or.metaKey)
-              if (Wr.type === Rr.c.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(or.keyCode) || -1 !== this.keysDown.indexOf(or.keyCode) || -1 !== this.keysLeft.indexOf(or.keyCode) || -1 !== this.keysRight.indexOf(or.keyCode) || -1 !== this.keysUpward.indexOf(or.keyCode) || -1 !== this.keysDownward.indexOf(or.keyCode) || -1 !== this.keysRotateLeft.indexOf(or.keyCode) || -1 !== this.keysRotateRight.indexOf(or.keyCode) || -1 !== this.keysRotateUp.indexOf(or.keyCode) || -1 !== this.keysRotateDown.indexOf(or.keyCode)) {
-                  -1 === this._keys.indexOf(or.keyCode) && this._keys.push(or.keyCode), rr || or.preventDefault()
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((tf => {
+            const If = tf.event;
+            if (!If.metaKey)
+              if (tf.type === af.c.KEYDOWN) {
+                if (-1 !== this.keysUp.indexOf(If.keyCode) || -1 !== this.keysDown.indexOf(If.keyCode) || -1 !== this.keysLeft.indexOf(If.keyCode) || -1 !== this.keysRight.indexOf(If.keyCode) || -1 !== this.keysUpward.indexOf(If.keyCode) || -1 !== this.keysDownward.indexOf(If.keyCode) || -1 !== this.keysRotateLeft.indexOf(If.keyCode) || -1 !== this.keysRotateRight.indexOf(If.keyCode) || -1 !== this.keysRotateUp.indexOf(If.keyCode) || -1 !== this.keysRotateDown.indexOf(If.keyCode)) {
+                  -1 === this._keys.indexOf(If.keyCode) && this._keys.push(If.keyCode), ff || If.preventDefault()
                 }
-              } else if (-1 !== this.keysUp.indexOf(or.keyCode) || -1 !== this.keysDown.indexOf(or.keyCode) || -1 !== this.keysLeft.indexOf(or.keyCode) || -1 !== this.keysRight.indexOf(or.keyCode) || -1 !== this.keysUpward.indexOf(or.keyCode) || -1 !== this.keysDownward.indexOf(or.keyCode) || -1 !== this.keysRotateLeft.indexOf(or.keyCode) || -1 !== this.keysRotateRight.indexOf(or.keyCode) || -1 !== this.keysRotateUp.indexOf(or.keyCode) || -1 !== this.keysRotateDown.indexOf(or.keyCode)) {
-              const Wr = this._keys.indexOf(or.keyCode);
-              Wr >= 0 && this._keys.splice(Wr, 1), rr || or.preventDefault()
+              } else if (-1 !== this.keysUp.indexOf(If.keyCode) || -1 !== this.keysDown.indexOf(If.keyCode) || -1 !== this.keysLeft.indexOf(If.keyCode) || -1 !== this.keysRight.indexOf(If.keyCode) || -1 !== this.keysUpward.indexOf(If.keyCode) || -1 !== this.keysDownward.indexOf(If.keyCode) || -1 !== this.keysRotateLeft.indexOf(If.keyCode) || -1 !== this.keysRotateRight.indexOf(If.keyCode) || -1 !== this.keysRotateUp.indexOf(If.keyCode) || -1 !== this.keysRotateDown.indexOf(If.keyCode)) {
+              const tf = this._keys.indexOf(If.keyCode);
+              tf >= 0 && this._keys.splice(tf, 1), ff || If.preventDefault()
             }
           })))
         }
@@ -61,18 +61,18 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const rr = this.camera,
-              Wr = rr.movement.input,
-              or = Wr.getEntry("keyboard", "translate"),
-              mr = Wr.getEntry("keyboard", "rotate"),
-              xr = mr?.sensitivity ?? 1,
-              Zr = rr._localDirection.ior(0, 0, 0);
-            for (let Vr = 0; Vr < this._keys.length; Vr++) {
-              const Wr = this._keys[Vr]; - 1 !== this.keysLeft.indexOf(Wr) ? Zr.x -= 1 : -1 !== this.keysUp.indexOf(Wr) ? Zr.z += 1 : -1 !== this.keysRight.indexOf(Wr) ? Zr.x += 1 : -1 !== this.keysDown.indexOf(Wr) ? Zr.z -= 1 : -1 !== this.keysUpward.indexOf(Wr) ? Zr.y += 1 : -1 !== this.keysDownward.indexOf(Wr) ? Zr.y -= 1 : -1 !== this.keysRotateLeft.indexOf(Wr) ? mr && (rr.cameraRotation.y -= this._getLocalRotation() * xr) : -1 !== this.keysRotateRight.indexOf(Wr) ? mr && (rr.cameraRotation.y += this._getLocalRotation() * xr) : -1 !== this.keysRotateUp.indexOf(Wr) ? mr && (rr.cameraRotation.x -= this._getLocalRotation() * xr) : -1 !== this.keysRotateDown.indexOf(Wr) && mr && (rr.cameraRotation.x += this._getLocalRotation() * xr)
+            const ff = this.camera,
+              tf = ff.movement.input,
+              If = tf.getEntry("keyboard", "translate"),
+              bf = tf.getEntry("keyboard", "rotate"),
+              ef = bf?.sensitivity ?? 1,
+              nf = ff._localDirection.Ptf(0, 0, 0);
+            for (let Lf = 0; Lf < this._keys.length; Lf++) {
+              const tf = this._keys[Lf]; - 1 !== this.keysLeft.indexOf(tf) ? nf.x -= 1 : -1 !== this.keysUp.indexOf(tf) ? nf.z += 1 : -1 !== this.keysRight.indexOf(tf) ? nf.x += 1 : -1 !== this.keysDown.indexOf(tf) ? nf.z -= 1 : -1 !== this.keysUpward.indexOf(tf) ? nf.y += 1 : -1 !== this.keysDownward.indexOf(tf) ? nf.y -= 1 : -1 !== this.keysRotateLeft.indexOf(tf) ? bf && (ff.cameraRotation.y -= this._getLocalRotation() * ef) : -1 !== this.keysRotateRight.indexOf(tf) ? bf && (ff.cameraRotation.y += this._getLocalRotation() * ef) : -1 !== this.keysRotateUp.indexOf(tf) ? bf && (ff.cameraRotation.x -= this._getLocalRotation() * ef) : -1 !== this.keysRotateDown.indexOf(tf) && bf && (ff.cameraRotation.x += this._getLocalRotation() * ef)
             }
-            if (or && (0 !== Zr.x || 0 !== Zr.y || 0 !== Zr.z)) {
-              const Wr = rr._computeLocalCameraSpeed() * (or.sensitivity ?? 1);
-              Zr.normalize().scaleInPlace(Wr), rr.U_().useRightHandedSystem && (Zr.z *= -1), rr.getViewMatrix().invertToRef(rr._cameraTransformMatrix), Vr.j.TransformNormalToRef(Zr, rr._cameraTransformMatrix, rr._transformedDirection), rr.cameraDirection.addInPlace(rr._transformedDirection)
+            if (If && (0 !== nf.x || 0 !== nf.y || 0 !== nf.z)) {
+              const tf = ff._computeLocalCameraSpeed() * (If.sensitivity ?? 1);
+              nf.normalize().scaleInPlace(tf), ff.pW().useRightHandedSystem && (nf.z *= -1), ff.getViewMatrix().invertToRef(ff._cameraTransformMatrix), Lf.o.TransformNormalToRef(nf, ff._cameraTransformMatrix, ff._transformedDirection), ff.cameraDirection.addInPlace(ff._transformedDirection)
             }
           }
         }
@@ -86,237 +86,237 @@ export const modules = {
           return "keyboard"
         }
         _getLocalRotation() {
-          const rr = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * rr
+          const ff = this.camera._calculateHandednessMultiplier();
+          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * ff
         }
       }, (() => {
-        const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], Zr = [(0, xr.G)()], dr = [(0, xr.G)()], Xr = [(0, xr.G)()], nr = [(0, xr.G)()], Sr = [(0, xr.G)()], Er = [(0, xr.G)()], Br = [(0, xr.G)()], Nr = [(0, xr.G)()], Ur = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
+        const Lf = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        tf = [(0, ef.J)()], If = [(0, ef.J)()], nf = [(0, ef.J)()], Ef = [(0, ef.J)()], sf = [(0, ef.J)()], Df = [(0, ef.J)()], zf = [(0, ef.J)()], uf = [(0, ef.J)()], Xf = [(0, ef.J)()], of = [(0, ef.J)()], Cf = [(0, ef.J)()], (0, bf.j)(null, null, tf, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysUp" in rr,
-            get: rr => rr.keysUp,
-            set: (rr, Wr) => {
-              rr.keysUp = Wr
+            has: ff => "keysUp" in ff,
+            get: ff => ff.keysUp,
+            set: (ff, tf) => {
+              ff.keysUp = tf
             }
           },
-          metadata: Vr
-        }, zr, Dr), (0, mr.g)(null, null, or, {
+          metadata: Lf
+        }, wf, Uf), (0, bf.j)(null, null, If, {
           kind: "field",
           name: "keysUpward",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysUpward" in rr,
-            get: rr => rr.keysUpward,
-            set: (rr, Wr) => {
-              rr.keysUpward = Wr
+            has: ff => "keysUpward" in ff,
+            get: ff => ff.keysUpward,
+            set: (ff, tf) => {
+              ff.keysUpward = tf
             }
           },
-          metadata: Vr
-        }, pr, Kr), (0, mr.g)(null, null, Zr, {
+          metadata: Lf
+        }, Jf, rf), (0, bf.j)(null, null, nf, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysDown" in rr,
-            get: rr => rr.keysDown,
-            set: (rr, Wr) => {
-              rr.keysDown = Wr
+            has: ff => "keysDown" in ff,
+            get: ff => ff.keysDown,
+            set: (ff, tf) => {
+              ff.keysDown = tf
             }
           },
-          metadata: Vr
-        }, Lr, lr), (0, mr.g)(null, null, dr, {
+          metadata: Lf
+        }, Tf, Of), (0, bf.j)(null, null, Ef, {
           kind: "field",
           name: "keysDownward",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysDownward" in rr,
-            get: rr => rr.keysDownward,
-            set: (rr, Wr) => {
-              rr.keysDownward = Wr
+            has: ff => "keysDownward" in ff,
+            get: ff => ff.keysDownward,
+            set: (ff, tf) => {
+              ff.keysDownward = tf
             }
           },
-          metadata: Vr
-        }, Qr, Fr), (0, mr.g)(null, null, Xr, {
+          metadata: Lf
+        }, kf, Kf), (0, bf.j)(null, null, sf, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysLeft" in rr,
-            get: rr => rr.keysLeft,
-            set: (rr, Wr) => {
-              rr.keysLeft = Wr
+            has: ff => "keysLeft" in ff,
+            get: ff => ff.keysLeft,
+            set: (ff, tf) => {
+              ff.keysLeft = tf
             }
           },
-          metadata: Vr
-        }, ar, Cr), (0, mr.g)(null, null, nr, {
+          metadata: Lf
+        }, lf, Bf), (0, bf.j)(null, null, Df, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysRight" in rr,
-            get: rr => rr.keysRight,
-            set: (rr, Wr) => {
-              rr.keysRight = Wr
+            has: ff => "keysRight" in ff,
+            get: ff => ff.keysRight,
+            set: (ff, tf) => {
+              ff.keysRight = tf
             }
           },
-          metadata: Vr
-        }, Ar, fr), (0, mr.g)(null, null, Sr, {
+          metadata: Lf
+        }, Qf, Yf), (0, bf.j)(null, null, zf, {
           kind: "field",
           name: "rotationSpeed",
           static: !1,
           private: !1,
           access: {
-            has: rr => "rotationSpeed" in rr,
-            get: rr => rr.rotationSpeed,
-            set: (rr, Wr) => {
-              rr.rotationSpeed = Wr
+            has: ff => "rotationSpeed" in ff,
+            get: ff => ff.rotationSpeed,
+            set: (ff, tf) => {
+              ff.rotationSpeed = tf
             }
           },
-          metadata: Vr
-        }, wr, Or), (0, mr.g)(null, null, Er, {
+          metadata: Lf
+        }, Af, Sf), (0, bf.j)(null, null, uf, {
           kind: "field",
           name: "keysRotateLeft",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysRotateLeft" in rr,
-            get: rr => rr.keysRotateLeft,
-            set: (rr, Wr) => {
-              rr.keysRotateLeft = Wr
+            has: ff => "keysRotateLeft" in ff,
+            get: ff => ff.keysRotateLeft,
+            set: (ff, tf) => {
+              ff.keysRotateLeft = tf
             }
           },
-          metadata: Vr
-        }, kr, hr), (0, mr.g)(null, null, Br, {
+          metadata: Lf
+        }, Vf, jf), (0, bf.j)(null, null, Xf, {
           kind: "field",
           name: "keysRotateRight",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysRotateRight" in rr,
-            get: rr => rr.keysRotateRight,
-            set: (rr, Wr) => {
-              rr.keysRotateRight = Wr
+            has: ff => "keysRotateRight" in ff,
+            get: ff => ff.keysRotateRight,
+            set: (ff, tf) => {
+              ff.keysRotateRight = tf
             }
           },
-          metadata: Vr
-        }, cr, br), (0, mr.g)(null, null, Nr, {
+          metadata: Lf
+        }, Rf, Pf), (0, bf.j)(null, null, of, {
           kind: "field",
           name: "keysRotateUp",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysRotateUp" in rr,
-            get: rr => rr.keysRotateUp,
-            set: (rr, Wr) => {
-              rr.keysRotateUp = Wr
+            has: ff => "keysRotateUp" in ff,
+            get: ff => ff.keysRotateUp,
+            set: (ff, tf) => {
+              ff.keysRotateUp = tf
             }
           },
-          metadata: Vr
-        }, Gr, tr), (0, mr.g)(null, null, Ur, {
+          metadata: Lf
+        }, yf, mf), (0, bf.j)(null, null, Cf, {
           kind: "field",
           name: "keysRotateDown",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysRotateDown" in rr,
-            get: rr => rr.keysRotateDown,
-            set: (rr, Wr) => {
-              rr.keysRotateDown = Wr
+            has: ff => "keysRotateDown" in ff,
+            get: ff => ff.keysRotateDown,
+            set: (ff, tf) => {
+              ff.keysRotateDown = tf
             }
           },
-          metadata: Vr
-        }, er, Ir), Vr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: Lf
+        }, hf, vf), Lf && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Vr
+          value: Lf
         })
-      })(), rr
+      })(), ff
     })();
-    dr.d.FreeCameraKeyboardMoveInput = Xr;
-    var nr = or(41203),
-      Sr = or(41580);
-    let Er = (() => {
-      var rr;
-      let Wr, or, Vr = [],
-        Zr = [],
-        dr = [],
-        Rr = [];
-      return rr = class {
-        _applyPointerRotation(rr, Wr) {
+    Ef.b.FreeCameraKeyboardMoveInput = sf;
+    var Df = If(41167),
+      zf = If(41514);
+    let uf = (() => {
+      var ff;
+      let tf, If, Lf = [],
+        nf = [],
+        Ef = [],
+        af = [];
+      return ff = class {
+        _applyPointerRotation(ff, tf) {
           this._pointerConditions.button = this._currentActiveButton;
-          const or = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!or || "rotate" !== or.interaction) return;
-          const mr = or.RY ?? or.sensitivity ?? 1 / this.angularSensibility,
-            xr = or.EY ?? or.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += rr * mr, this.camera.cameraRotation.x += Wr * xr
+          const If = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
+          if (!If || "rotate" !== If.interaction) return;
+          const bf = If.lN ?? If.sensitivity ?? 1 / this.angularSensibility,
+            ef = If.yN ?? If.sensitivity ?? 1 / this.angularSensibility;
+          this.camera.cameraRotation.y += ff * bf, this.camera.cameraRotation.x += tf * ef
         }
         constructor() {
-          let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = rr, this.buttons = (0, mr.k)(this, Vr, [0, 1, 2]), this.angularSensibility = ((0, mr.k)(this, Zr), (0, mr.k)(this, dr, 2e3)), this._pointerInput = (0, mr.k)(this, Rr), this._previousPosition = null, this.onPointerMovedObservable = new nr.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
+          let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+          this.touchEnabled = ff, this.buttons = (0, bf.l)(this, Lf, [0, 1, 2]), this.angularSensibility = ((0, bf.l)(this, nf), (0, bf.l)(this, Ef, 2e3)), this._pointerInput = (0, bf.l)(this, af), this._previousPosition = null, this.onPointerMovedObservable = new Df.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
         }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments);
-          const Wr = this.camera.pD(),
-            or = Wr.getInputElement();
-          this._pointerInput || (this._pointerInput = mr => {
-            const xr = mr.event,
-              Vr = "touch" === xr.pointerType;
-            if (!this.touchEnabled && Vr) return;
-            if (mr.type !== Sr.c.POINTERMOVE && -1 === this.buttons.indexOf(xr.button)) return;
-            const Zr = xr.target;
-            if (mr.type === Sr.c.POINTERDOWN) {
-              if (Vr && -1 !== this._activePointerId || !Vr && -1 !== this._currentActiveButton) return;
-              this._activePointerId = xr.pointerId;
+        attachControl(ff) {
+          ff = df.d.BackCompatCameraNoPreventDefault(arguments);
+          const tf = this.camera.mC(),
+            If = tf.getInputElement();
+          this._pointerInput || (this._pointerInput = bf => {
+            const ef = bf.event,
+              Lf = "touch" === ef.pointerType;
+            if (!this.touchEnabled && Lf) return;
+            if (bf.type !== zf.c.POINTERMOVE && -1 === this.buttons.indexOf(ef.button)) return;
+            const nf = ef.target;
+            if (bf.type === zf.c.POINTERDOWN) {
+              if (Lf && -1 !== this._activePointerId || !Lf && -1 !== this._currentActiveButton) return;
+              this._activePointerId = ef.pointerId;
               try {
-                Zr?.setPointerCapture(xr.pointerId)
-              } catch (dr) {} - 1 === this._currentActiveButton && (this._currentActiveButton = xr.button), this._previousPosition = {
-                x: xr.clientX,
-                y: xr.clientY
-              }, rr || (xr.preventDefault(), or && or.focus()), Wr.isPointerLock && this._onMouseMove && this._onMouseMove(mr.event)
-            } else if (mr.type === Sr.c.POINTERUP) {
-              if (Vr && this._activePointerId !== xr.pointerId || !Vr && this._currentActiveButton !== xr.button) return;
+                nf?.setPointerCapture(ef.pointerId)
+              } catch (Ef) {} - 1 === this._currentActiveButton && (this._currentActiveButton = ef.button), this._previousPosition = {
+                x: ef.clientX,
+                y: ef.clientY
+              }, ff || (ef.preventDefault(), If && If.focus()), tf.isPointerLock && this._onMouseMove && this._onMouseMove(bf.event)
+            } else if (bf.type === zf.c.POINTERUP) {
+              if (Lf && this._activePointerId !== ef.pointerId || !Lf && this._currentActiveButton !== ef.button) return;
               try {
-                Zr?.releasePointerCapture(xr.pointerId)
-              } catch (dr) {}
-              this._currentActiveButton = -1, this._previousPosition = null, rr || xr.preventDefault(), this._activePointerId = -1
-            } else if (mr.type === Sr.c.POINTERMOVE && (this._activePointerId === xr.pointerId || !Vr))
-              if (Wr.isPointerLock && this._onMouseMove) this._onMouseMove(mr.event);
+                nf?.releasePointerCapture(ef.pointerId)
+              } catch (Ef) {}
+              this._currentActiveButton = -1, this._previousPosition = null, ff || ef.preventDefault(), this._activePointerId = -1
+            } else if (bf.type === zf.c.POINTERMOVE && (this._activePointerId === ef.pointerId || !Lf))
+              if (tf.isPointerLock && this._onMouseMove) this._onMouseMove(bf.event);
               else if (this._previousPosition) {
-              const Wr = this.camera._calculateHandednessMultiplier(),
-                or = (xr.clientX - this._previousPosition.x) * Wr,
-                mr = (xr.clientY - this._previousPosition.y) * Wr;
-              this._allowCameraRotation && this._applyPointerRotation(or, mr), this.onPointerMovedObservable.notifyObservers({
-                offsetX: or,
-                offsetY: mr
+              const tf = this.camera._calculateHandednessMultiplier(),
+                If = (ef.clientX - this._previousPosition.x) * tf,
+                bf = (ef.clientY - this._previousPosition.y) * tf;
+              this._allowCameraRotation && this._applyPointerRotation(If, bf), this.onPointerMovedObservable.notifyObservers({
+                offsetX: If,
+                offsetY: bf
               }), this._previousPosition = {
-                x: xr.clientX,
-                y: xr.clientY
-              }, rr || xr.preventDefault()
+                x: ef.clientX,
+                y: ef.clientY
+              }, ff || ef.preventDefault()
             }
-          }), this._onMouseMove = or => {
-            if (!Wr.isPointerLock) return;
-            const mr = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(or.movementX * mr, or.movementY * mr), this._previousPosition = null, rr || or.preventDefault()
-          }, this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._pointerInput, Sr.c.POINTERDOWN | Sr.c.POINTERUP | Sr.c.POINTERMOVE), or && (this._contextMenuBind = rr => this.onContextMenu(rr), or.addEventListener("contextmenu", this._contextMenuBind, !1))
+          }), this._onMouseMove = If => {
+            if (!tf.isPointerLock) return;
+            const bf = this.camera._calculateHandednessMultiplier();
+            this._applyPointerRotation(If.movementX * bf, If.movementY * bf), this._previousPosition = null, ff || If.preventDefault()
+          }, this._observer = this.camera.pW()._inputManager._addCameraPointerObserver(this._pointerInput, zf.c.POINTERDOWN | zf.c.POINTERUP | zf.c.POINTERMOVE), If && (this._contextMenuBind = ff => this.onContextMenu(ff), If.addEventListener("contextmenu", this._contextMenuBind, !1))
         }
-        onContextMenu(rr) {
-          rr.preventDefault()
+        onContextMenu(ff) {
+          ff.preventDefault()
         }
         detachControl() {
           if (this._observer) {
-            if (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const rr = this.camera.pD().getInputElement();
-              rr && rr.removeEventListener("contextmenu", this._contextMenuBind)
+            if (this.camera.pW()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
+              const ff = this.camera.mC().getInputElement();
+              ff && ff.removeEventListener("contextmenu", this._contextMenuBind)
             }
             this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
           }
@@ -329,65 +329,65 @@ export const modules = {
           return "mouse"
         }
       }, (() => {
-        const gr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
+        const df = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        tf = [(0, ef.J)()], If = [(0, ef.J)()], (0, bf.j)(null, null, tf, {
           kind: "field",
           name: "buttons",
           static: !1,
           private: !1,
           access: {
-            has: rr => "buttons" in rr,
-            get: rr => rr.buttons,
-            set: (rr, Wr) => {
-              rr.buttons = Wr
+            has: ff => "buttons" in ff,
+            get: ff => ff.buttons,
+            set: (ff, tf) => {
+              ff.buttons = tf
             }
           },
-          metadata: gr
-        }, Vr, Zr), (0, mr.g)(null, null, or, {
+          metadata: df
+        }, Lf, nf), (0, bf.j)(null, null, If, {
           kind: "field",
           name: "angularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: rr => "angularSensibility" in rr,
-            get: rr => rr.angularSensibility,
-            set: (rr, Wr) => {
-              rr.angularSensibility = Wr
+            has: ff => "angularSensibility" in ff,
+            get: ff => ff.angularSensibility,
+            set: (ff, tf) => {
+              ff.angularSensibility = tf
             }
           },
-          metadata: gr
-        }, dr, Rr), gr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: df
+        }, Ef, af), df && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: gr
+          value: df
         })
-      })(), rr
+      })(), ff
     })();
-    dr.d.FreeCameraMouseInput = Er;
-    var Br = or(41586);
-    let Nr = (() => {
-      var rr;
-      let Wr, or, Vr, Zr = [],
-        dr = [],
-        Rr = [],
-        Xr = [],
-        Er = [],
-        Nr = [];
-      return rr = class {
+    Ef.b.FreeCameraMouseInput = uf;
+    var Xf = If(41526);
+    let of = (() => {
+      var ff;
+      let tf, If, Lf, nf = [],
+        Ef = [],
+        af = [],
+        sf = [],
+        uf = [],
+        of = [];
+      return ff = class {
         constructor() {
-          this.wheelPrecisionX = (0, mr.k)(this, Zr, 3), this.wheelPrecisionY = ((0, mr.k)(this, dr), (0, mr.k)(this, Rr, 3)), this.wheelPrecisionZ = ((0, mr.k)(this, Xr), (0, mr.k)(this, Er, 3)), this.onChangedObservable = ((0, mr.k)(this, Nr), new nr.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
+          this.wheelPrecisionX = (0, bf.l)(this, nf, 3), this.wheelPrecisionY = ((0, bf.l)(this, Ef), (0, bf.l)(this, af, 3)), this.wheelPrecisionZ = ((0, bf.l)(this, sf), (0, bf.l)(this, uf, 3)), this.onChangedObservable = ((0, bf.l)(this, of), new Df.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
         }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments), this._wheel = Wr => {
-            if (Wr.type !== Sr.c.POINTERWHEEL) return;
-            const or = Wr.event,
-              mr = or.deltaMode === Br.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * mr * or.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * mr * or.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * mr * or.deltaZ / this._normalize, or.preventDefault && (rr || or.preventDefault())
-          }, this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._wheel, Sr.c.POINTERWHEEL)
+        attachControl(ff) {
+          ff = df.d.BackCompatCameraNoPreventDefault(arguments), this._wheel = tf => {
+            if (tf.type !== zf.c.POINTERWHEEL) return;
+            const If = tf.event,
+              bf = If.deltaMode === Xf.d.DOM_DELTA_LINE ? this._ffMultiplier : 1;
+            this._wheelDeltaX += this.wheelPrecisionX * bf * If.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * bf * If.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * bf * If.deltaZ / this._normalize, If.preventDefault && (ff || If.preventDefault())
+          }, this._observer = this.camera.pW()._inputManager._addCameraPointerObserver(this._wheel, zf.c.POINTERWHEEL)
         }
         detachControl() {
-          this._observer && (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
+          this._observer && (this.camera.pW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
         }
         checkInputs() {
           this.onChangedObservable.notifyObservers({
@@ -403,325 +403,325 @@ export const modules = {
           return "mousewheel"
         }
       }, (() => {
-        const gr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], Vr = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
+        const df = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        tf = [(0, ef.J)()], If = [(0, ef.J)()], Lf = [(0, ef.J)()], (0, bf.j)(null, null, tf, {
           kind: "field",
           name: "wheelPrecisionX",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelPrecisionX" in rr,
-            get: rr => rr.wheelPrecisionX,
-            set: (rr, Wr) => {
-              rr.wheelPrecisionX = Wr
+            has: ff => "wheelPrecisionX" in ff,
+            get: ff => ff.wheelPrecisionX,
+            set: (ff, tf) => {
+              ff.wheelPrecisionX = tf
             }
           },
-          metadata: gr
-        }, Zr, dr), (0, mr.g)(null, null, or, {
+          metadata: df
+        }, nf, Ef), (0, bf.j)(null, null, If, {
           kind: "field",
           name: "wheelPrecisionY",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelPrecisionY" in rr,
-            get: rr => rr.wheelPrecisionY,
-            set: (rr, Wr) => {
-              rr.wheelPrecisionY = Wr
+            has: ff => "wheelPrecisionY" in ff,
+            get: ff => ff.wheelPrecisionY,
+            set: (ff, tf) => {
+              ff.wheelPrecisionY = tf
             }
           },
-          metadata: gr
-        }, Rr, Xr), (0, mr.g)(null, null, Vr, {
+          metadata: df
+        }, af, sf), (0, bf.j)(null, null, Lf, {
           kind: "field",
           name: "wheelPrecisionZ",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelPrecisionZ" in rr,
-            get: rr => rr.wheelPrecisionZ,
-            set: (rr, Wr) => {
-              rr.wheelPrecisionZ = Wr
+            has: ff => "wheelPrecisionZ" in ff,
+            get: ff => ff.wheelPrecisionZ,
+            set: (ff, tf) => {
+              ff.wheelPrecisionZ = tf
             }
           },
-          metadata: gr
-        }, Er, Nr), gr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: df
+        }, uf, of), df && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: gr
+          value: df
         })
-      })(), rr
+      })(), ff
     })();
-    var Ur;
-    ! function(rr) {
-      rr[rr.MoveRelative = 0] = "MoveRelative", rr[rr.RotateRelative = 1] = "RotateRelative", rr[rr.MoveScene = 2] = "MoveScene"
-    }(Ur || (Ur = {}));
-    let zr = (() => {
-      var rr;
-      let Wr, or, Zr, dr, Rr, gr, Xr, nr, Sr, Er = Nr,
-        Br = [];
-      return rr = class extends Er {
+    var Cf;
+    ! function(ff) {
+      ff[ff.MoveRelative = 0] = "MoveRelative", ff[ff.RotateRelative = 1] = "RotateRelative", ff[ff.MoveScene = 2] = "MoveScene"
+    }(Cf || (Cf = {}));
+    let wf = (() => {
+      var ff;
+      let tf, If, nf, Ef, af, df, sf, Df, zf, uf = of,
+        Xf = [];
+      return ff = class extends uf {
         constructor() {
-          super(...arguments), this.camera = (0, mr.k)(this, Br), this._moveRelative = Vr.j.Zero(), this._rotateRelative = Vr.j.Zero(), this._moveScene = Vr.j.Zero(), this._wheelXAction = Ur.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = Ur.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
+          super(...arguments), this.camera = (0, bf.l)(this, Xf), this._moveRelative = Lf.o.Zero(), this._rotateRelative = Lf.o.Zero(), this._moveScene = Lf.o.Zero(), this._wheelXAction = Cf.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = Cf.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
         }
         getClassName() {
           return "FreeCameraMouseWheelInput"
         }
-        set wheelXMoveRelative(rr) {
-          null === rr && this._wheelXAction !== Ur.MoveRelative || (this._wheelXAction = Ur.MoveRelative, this._wheelXActionCoordinate = rr)
+        set wheelXMoveRelative(ff) {
+          null === ff && this._wheelXAction !== Cf.MoveRelative || (this._wheelXAction = Cf.MoveRelative, this._wheelXActionCoordinate = ff)
         }
         get wheelXMoveRelative() {
-          return this._wheelXAction !== Ur.MoveRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== Cf.MoveRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveRelative(rr) {
-          null === rr && this._wheelYAction !== Ur.MoveRelative || (this._wheelYAction = Ur.MoveRelative, this._wheelYActionCoordinate = rr)
+        set wheelYMoveRelative(ff) {
+          null === ff && this._wheelYAction !== Cf.MoveRelative || (this._wheelYAction = Cf.MoveRelative, this._wheelYActionCoordinate = ff)
         }
         get wheelYMoveRelative() {
-          return this._wheelYAction !== Ur.MoveRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== Cf.MoveRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveRelative(rr) {
-          null === rr && this._wheelZAction !== Ur.MoveRelative || (this._wheelZAction = Ur.MoveRelative, this._wheelZActionCoordinate = rr)
+        set wheelZMoveRelative(ff) {
+          null === ff && this._wheelZAction !== Cf.MoveRelative || (this._wheelZAction = Cf.MoveRelative, this._wheelZActionCoordinate = ff)
         }
         get wheelZMoveRelative() {
-          return this._wheelZAction !== Ur.MoveRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== Cf.MoveRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXRotateRelative(rr) {
-          null === rr && this._wheelXAction !== Ur.RotateRelative || (this._wheelXAction = Ur.RotateRelative, this._wheelXActionCoordinate = rr)
+        set wheelXRotateRelative(ff) {
+          null === ff && this._wheelXAction !== Cf.RotateRelative || (this._wheelXAction = Cf.RotateRelative, this._wheelXActionCoordinate = ff)
         }
         get wheelXRotateRelative() {
-          return this._wheelXAction !== Ur.RotateRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== Cf.RotateRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYRotateRelative(rr) {
-          null === rr && this._wheelYAction !== Ur.RotateRelative || (this._wheelYAction = Ur.RotateRelative, this._wheelYActionCoordinate = rr)
+        set wheelYRotateRelative(ff) {
+          null === ff && this._wheelYAction !== Cf.RotateRelative || (this._wheelYAction = Cf.RotateRelative, this._wheelYActionCoordinate = ff)
         }
         get wheelYRotateRelative() {
-          return this._wheelYAction !== Ur.RotateRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== Cf.RotateRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZRotateRelative(rr) {
-          null === rr && this._wheelZAction !== Ur.RotateRelative || (this._wheelZAction = Ur.RotateRelative, this._wheelZActionCoordinate = rr)
+        set wheelZRotateRelative(ff) {
+          null === ff && this._wheelZAction !== Cf.RotateRelative || (this._wheelZAction = Cf.RotateRelative, this._wheelZActionCoordinate = ff)
         }
         get wheelZRotateRelative() {
-          return this._wheelZAction !== Ur.RotateRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== Cf.RotateRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXMoveScene(rr) {
-          null === rr && this._wheelXAction !== Ur.MoveScene || (this._wheelXAction = Ur.MoveScene, this._wheelXActionCoordinate = rr)
+        set wheelXMoveScene(ff) {
+          null === ff && this._wheelXAction !== Cf.MoveScene || (this._wheelXAction = Cf.MoveScene, this._wheelXActionCoordinate = ff)
         }
         get wheelXMoveScene() {
-          return this._wheelXAction !== Ur.MoveScene ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== Cf.MoveScene ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveScene(rr) {
-          null === rr && this._wheelYAction !== Ur.MoveScene || (this._wheelYAction = Ur.MoveScene, this._wheelYActionCoordinate = rr)
+        set wheelYMoveScene(ff) {
+          null === ff && this._wheelYAction !== Cf.MoveScene || (this._wheelYAction = Cf.MoveScene, this._wheelYActionCoordinate = ff)
         }
         get wheelYMoveScene() {
-          return this._wheelYAction !== Ur.MoveScene ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== Cf.MoveScene ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveScene(rr) {
-          null === rr && this._wheelZAction !== Ur.MoveScene || (this._wheelZAction = Ur.MoveScene, this._wheelZActionCoordinate = rr)
+        set wheelZMoveScene(ff) {
+          null === ff && this._wheelZAction !== Cf.MoveScene || (this._wheelZAction = Cf.MoveScene, this._wheelZActionCoordinate = ff)
         }
         get wheelZMoveScene() {
-          return this._wheelZAction !== Ur.MoveScene ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== Cf.MoveScene ? null : this._wheelZActionCoordinate
         }
         checkInputs() {
           if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.H0(0), this._rotateRelative.H0(0), this._moveScene.H0(0), this._updateCamera(), this.camera.U_().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const rr = Vr.b.Zero();
-          this.camera.getViewMatrix().invertToRef(rr);
-          const Wr = Vr.j.Zero();
-          Vr.j.TransformNormalToRef(this._moveRelative, rr, Wr), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(Wr), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
+          this._moveRelative.YM(0), this._rotateRelative.YM(0), this._moveScene.YM(0), this._updateCamera(), this.camera.pW().useRightHandedSystem && (this._moveRelative.z *= -1);
+          const ff = Lf.e.Zero();
+          this.camera.getViewMatrix().invertToRef(ff);
+          const tf = Lf.o.Zero();
+          Lf.o.TransformNormalToRef(this._moveRelative, ff, tf), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(tf), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
         }
         _updateCamera() {
           this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
         }
-        _updateCameraProperty(rr, Wr, or) {
-          if (0 === rr) return;
-          if (null === Wr || null === or) return;
-          let mr = null;
-          switch (Wr) {
-            case Ur.MoveRelative:
-              mr = this._moveRelative;
+        _updateCameraProperty(ff, tf, If) {
+          if (0 === ff) return;
+          if (null === tf || null === If) return;
+          let bf = null;
+          switch (tf) {
+            case Cf.MoveRelative:
+              bf = this._moveRelative;
               break;
-            case Ur.RotateRelative:
-              mr = this._rotateRelative;
+            case Cf.RotateRelative:
+              bf = this._rotateRelative;
               break;
-            case Ur.MoveScene:
-              mr = this._moveScene
+            case Cf.MoveScene:
+              bf = this._moveScene
           }
-          switch (or) {
+          switch (If) {
             case 0:
-              mr.set(rr, 0, 0);
+              bf.set(ff, 0, 0);
               break;
             case 1:
-              mr.set(0, rr, 0);
+              bf.set(0, ff, 0);
               break;
             case 2:
-              mr.set(0, 0, rr)
+              bf.set(0, 0, ff)
           }
         }
       }, (() => {
-        const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Er[Symbol.metadata] ?? null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], Zr = [(0, xr.G)()], dr = [(0, xr.G)()], Rr = [(0, xr.G)()], gr = [(0, xr.G)()], Xr = [(0, xr.G)()], nr = [(0, xr.G)()], Sr = [(0, xr.G)()], (0, mr.g)(rr, null, Wr, {
+        const Lf = "function" === typeof Symbol && Symbol.metadata ? Object.create(uf[Symbol.metadata] ?? null) : void 0;
+        tf = [(0, ef.J)()], If = [(0, ef.J)()], nf = [(0, ef.J)()], Ef = [(0, ef.J)()], af = [(0, ef.J)()], df = [(0, ef.J)()], sf = [(0, ef.J)()], Df = [(0, ef.J)()], zf = [(0, ef.J)()], (0, bf.j)(ff, null, tf, {
           kind: "setter",
           name: "wheelXMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelXMoveRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelXMoveRelative = Wr
+            has: ff => "wheelXMoveRelative" in ff,
+            set: (ff, tf) => {
+              ff.wheelXMoveRelative = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, or, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, If, {
           kind: "setter",
           name: "wheelYMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelYMoveRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelYMoveRelative = Wr
+            has: ff => "wheelYMoveRelative" in ff,
+            set: (ff, tf) => {
+              ff.wheelYMoveRelative = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Zr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, nf, {
           kind: "setter",
           name: "wheelZMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelZMoveRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelZMoveRelative = Wr
+            has: ff => "wheelZMoveRelative" in ff,
+            set: (ff, tf) => {
+              ff.wheelZMoveRelative = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, dr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, Ef, {
           kind: "setter",
           name: "wheelXRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelXRotateRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelXRotateRelative = Wr
+            has: ff => "wheelXRotateRelative" in ff,
+            set: (ff, tf) => {
+              ff.wheelXRotateRelative = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Rr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, af, {
           kind: "setter",
           name: "wheelYRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelYRotateRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelYRotateRelative = Wr
+            has: ff => "wheelYRotateRelative" in ff,
+            set: (ff, tf) => {
+              ff.wheelYRotateRelative = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, gr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, df, {
           kind: "setter",
           name: "wheelZRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelZRotateRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelZRotateRelative = Wr
+            has: ff => "wheelZRotateRelative" in ff,
+            set: (ff, tf) => {
+              ff.wheelZRotateRelative = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Xr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, sf, {
           kind: "setter",
           name: "wheelXMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelXMoveScene" in rr,
-            set: (rr, Wr) => {
-              rr.wheelXMoveScene = Wr
+            has: ff => "wheelXMoveScene" in ff,
+            set: (ff, tf) => {
+              ff.wheelXMoveScene = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, nr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, Df, {
           kind: "setter",
           name: "wheelYMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelYMoveScene" in rr,
-            set: (rr, Wr) => {
-              rr.wheelYMoveScene = Wr
+            has: ff => "wheelYMoveScene" in ff,
+            set: (ff, tf) => {
+              ff.wheelYMoveScene = tf
             }
           },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Sr, {
+          metadata: Lf
+        }, null, Xf), (0, bf.j)(ff, null, zf, {
           kind: "setter",
           name: "wheelZMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelZMoveScene" in rr,
-            set: (rr, Wr) => {
-              rr.wheelZMoveScene = Wr
+            has: ff => "wheelZMoveScene" in ff,
+            set: (ff, tf) => {
+              ff.wheelZMoveScene = tf
             }
           },
-          metadata: Vr
-        }, null, Br), Vr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: Lf
+        }, null, Xf), Lf && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Vr
+          value: Lf
         })
-      })(), rr
+      })(), ff
     })();
-    dr.d.FreeCameraMouseWheelInput = zr;
-    let Dr = (() => {
-      var rr;
-      let Wr, or, Zr = [],
-        dr = [],
-        Rr = [],
-        Xr = [];
-      return rr = class {
+    Ef.b.FreeCameraMouseWheelInput = wf;
+    let Uf = (() => {
+      var ff;
+      let tf, If, nf = [],
+        Ef = [],
+        af = [],
+        sf = [];
+      return ff = class {
         constructor() {
-          let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = rr, this.touchAngularSensibility = (0, mr.k)(this, Zr, 2e5), this.touchMoveSensibility = ((0, mr.k)(this, dr), (0, mr.k)(this, Rr, 250)), this.singleFingerRotate = ((0, mr.k)(this, Xr), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = gr.g.IsSafari()
+          let ff = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          this.allowMouse = ff, this.touchAngularSensibility = (0, bf.l)(this, nf, 2e5), this.touchMoveSensibility = ((0, bf.l)(this, Ef), (0, bf.l)(this, af, 250)), this.singleFingerRotate = ((0, bf.l)(this, sf), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = df.d.IsSafari()
         }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments);
-          let Wr = null;
+        attachControl(ff) {
+          ff = df.d.BackCompatCameraNoPreventDefault(arguments);
+          let tf = null;
           if (void 0 === this._pointerInput && (this._onLostFocus = () => {
               this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = or => {
-              const mr = or.event,
-                xr = "mouse" === mr.pointerType || this._isSafari && "undefined" === typeof mr.pointerType;
-              if (this.allowMouse || !xr)
-                if (or.type === Sr.c.POINTERDOWN) {
-                  if (rr || mr.preventDefault(), this._pointerPressed.push(mr.pointerId), 1 !== this._pointerPressed.length) return;
-                  Wr = {
-                    x: mr.clientX,
-                    y: mr.clientY
+            }, this._pointerInput = If => {
+              const bf = If.event,
+                ef = "mouse" === bf.pointerType || this._isSafari && "undefined" === typeof bf.pointerType;
+              if (this.allowMouse || !ef)
+                if (If.type === zf.c.POINTERDOWN) {
+                  if (ff || bf.preventDefault(), this._pointerPressed.push(bf.pointerId), 1 !== this._pointerPressed.length) return;
+                  tf = {
+                    x: bf.clientX,
+                    y: bf.clientY
                   }
-                } else if (or.type === Sr.c.POINTERUP) {
-                rr || mr.preventDefault();
-                const or = this._pointerPressed.indexOf(mr.pointerId);
-                if (-1 === or) return;
-                if (this._pointerPressed.splice(or, 1), 0 != or) return;
-                Wr = null, this._offsetX = null, this._offsetY = null
-              } else if (or.type === Sr.c.POINTERMOVE) {
-                if (rr || mr.preventDefault(), !Wr) return;
-                if (0 != this._pointerPressed.indexOf(mr.pointerId)) return;
-                this._offsetX = mr.clientX - Wr.x, this._offsetY = -(mr.clientY - Wr.y)
+                } else if (If.type === zf.c.POINTERUP) {
+                ff || bf.preventDefault();
+                const If = this._pointerPressed.indexOf(bf.pointerId);
+                if (-1 === If) return;
+                if (this._pointerPressed.splice(If, 1), 0 != If) return;
+                tf = null, this._offsetX = null, this._offsetY = null
+              } else if (If.type === zf.c.POINTERMOVE) {
+                if (ff || bf.preventDefault(), !tf) return;
+                if (0 != this._pointerPressed.indexOf(bf.pointerId)) return;
+                this._offsetX = bf.clientX - tf.x, this._offsetY = -(bf.clientY - tf.y)
               }
-            }), this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._pointerInput, Sr.c.POINTERDOWN | Sr.c.POINTERUP | Sr.c.POINTERMOVE), this._onLostFocus) {
-            const rr = this.camera.pD().getInputElement();
-            rr && rr.addEventListener("blur", this._onLostFocus)
+            }), this._observer = this.camera.pW()._inputManager._addCameraPointerObserver(this._pointerInput, zf.c.POINTERDOWN | zf.c.POINTERUP | zf.c.POINTERMOVE), this._onLostFocus) {
+            const ff = this.camera.mC().getInputElement();
+            ff && ff.addEventListener("blur", this._onLostFocus)
           }
         }
         detachControl() {
           if (this._pointerInput) {
-            if (this._observer && (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const rr = this.camera.pD().getInputElement();
-              rr && rr.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
+            if (this._observer && (this.camera.pW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
+              const ff = this.camera.mC().getInputElement();
+              ff && ff.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
             }
             this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
           }
@@ -729,21 +729,21 @@ export const modules = {
         checkInputs() {
           if (null === this._offsetX || null === this._offsetY) return;
           if (0 === this._offsetX && 0 === this._offsetY) return;
-          const rr = this.camera,
-            Wr = rr.movement.input,
-            or = Wr.getEntry("touch", "rotate"),
-            mr = Wr.getEntry("touch", "translate"),
-            xr = rr._calculateHandednessMultiplier(),
-            Zr = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (or) {
-            const Wr = or.sensitivity ?? 1 / this.touchAngularSensibility;
-            rr.cameraRotation.y = this._offsetX * xr * Wr, Zr && (rr.cameraRotation.x = -this._offsetY * xr * Wr)
+          const ff = this.camera,
+            tf = ff.movement.input,
+            If = tf.getEntry("touch", "rotate"),
+            bf = tf.getEntry("touch", "translate"),
+            ef = ff._calculateHandednessMultiplier(),
+            nf = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
+          if (If) {
+            const tf = If.sensitivity ?? 1 / this.touchAngularSensibility;
+            ff.cameraRotation.y = this._offsetX * ef * tf, nf && (ff.cameraRotation.x = -this._offsetY * ef * tf)
           }
-          if (!Zr && mr) {
-            const Wr = rr._computeLocalCameraSpeed(),
-              or = mr.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              xr = Vr.h.uC[0];
-            xr.ior(0, 0, Wr * this._offsetY * or), Vr.b.RotationYawPitchRollToRef(rr.rotation.y, rr.rotation.x, 0, rr._cameraRotationMatrix), Vr.j.TransformCoordinatesToRef(xr, rr._cameraRotationMatrix, xr), rr.cameraDirection.addInPlace(xr)
+          if (!nf && bf) {
+            const tf = ff._computeLocalCameraSpeed(),
+              If = bf.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
+              ef = Lf.l.Wk[0];
+            ef.Ptf(0, 0, tf * this._offsetY * If), Lf.e.RotationYawPitchRollToRef(ff.rotation.y, ff.rotation.x, 0, ff._cameraRotationMatrix), Lf.o.TransformCoordinatesToRef(ef, ff._cameraRotationMatrix, ef), ff.cameraDirection.addInPlace(ef)
           }
         }
         getClassName() {
@@ -753,204 +753,204 @@ export const modules = {
           return "touch"
         }
       }, (() => {
-        const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
+        const Lf = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        tf = [(0, ef.J)()], If = [(0, ef.J)()], (0, bf.j)(null, null, tf, {
           kind: "field",
           name: "touchAngularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: rr => "touchAngularSensibility" in rr,
-            get: rr => rr.touchAngularSensibility,
-            set: (rr, Wr) => {
-              rr.touchAngularSensibility = Wr
+            has: ff => "touchAngularSensibility" in ff,
+            get: ff => ff.touchAngularSensibility,
+            set: (ff, tf) => {
+              ff.touchAngularSensibility = tf
             }
           },
-          metadata: Vr
-        }, Zr, dr), (0, mr.g)(null, null, or, {
+          metadata: Lf
+        }, nf, Ef), (0, bf.j)(null, null, If, {
           kind: "field",
           name: "touchMoveSensibility",
           static: !1,
           private: !1,
           access: {
-            has: rr => "touchMoveSensibility" in rr,
-            get: rr => rr.touchMoveSensibility,
-            set: (rr, Wr) => {
-              rr.touchMoveSensibility = Wr
+            has: ff => "touchMoveSensibility" in ff,
+            get: ff => ff.touchMoveSensibility,
+            set: (ff, tf) => {
+              ff.touchMoveSensibility = tf
             }
           },
-          metadata: Vr
-        }, Rr, Xr), Vr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: Lf
+        }, af, sf), Lf && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Vr
+          value: Lf
         })
-      })(), rr
+      })(), ff
     })();
-    dr.d.FreeCameraTouchInput = Dr;
-    var pr, Kr, Lr, lr = or(41263);
-    class Qr extends dr.h {
-      constructor(rr) {
-        super(rr), this._mouseInput = null, this._mouseWheelInput = null
+    Ef.b.FreeCameraTouchInput = Uf;
+    var Jf, rf, Tf, Of = If(41225);
+    class kf extends Ef.d {
+      constructor(ff) {
+        super(ff), this._mouseInput = null, this._mouseWheelInput = null
       }
       addKeyboard() {
-        return this.add(new Xr), this
+        return this.add(new sf), this
       }
       addMouse() {
-        let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new Er(rr), this.add(this._mouseInput)), this
+        let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._mouseInput || (this._mouseInput = new uf(ff), this.add(this._mouseInput)), this
       }
       removeMouse() {
         return this._mouseInput && this.remove(this._mouseInput), this
       }
       addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new zr, this.add(this._mouseWheelInput)), this
+        return this._mouseWheelInput || (this._mouseWheelInput = new wf, this.add(this._mouseWheelInput)), this
       }
       removeMouseWheel() {
         return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
       }
       addTouch() {
-        return this.add(new Dr), this
+        return this.add(new Uf), this
       }
       clear() {
         super.clear(), this._mouseInput = null
       }
-    }(pr = Qr.prototype).addDeviceOrientation ?? (pr.addDeviceOrientation = (0, lr.f)("FreeCameraInputsManager", "addDeviceOrientation")), (Kr = Qr.prototype).addVirtualJoystick ?? (Kr.addVirtualJoystick = (0, lr.f)("FreeCameraInputsManager", "addVirtualJoystick")), (Lr = Qr.prototype).addGamepad ?? (Lr.addGamepad = (0, lr.f)("FreeCameraInputsManager", "addGamepad"));
-    var Fr = or(41277),
-      ar = or(41402);
-    let Cr = (() => {
-        var rr;
-        let Wr, or, dr, Rr, Xr = Zr.e,
-          nr = [],
-          Sr = [],
-          Er = [],
-          Br = [],
-          Nr = [],
-          Ur = [],
-          zr = [],
-          Dr = [];
-        return rr = class extends Xr {
+    }(Jf = kf.prototype).addDeviceOrientation ?? (Jf.addDeviceOrientation = (0, Of.f)("FreeCameraInputsManager", "addDeviceOrientation")), (rf = kf.prototype).addVirtualJoystick ?? (rf.addVirtualJoystick = (0, Of.f)("FreeCameraInputsManager", "addVirtualJoystick")), (Tf = kf.prototype).addGamepad ?? (Tf.addGamepad = (0, Of.f)("FreeCameraInputsManager", "addGamepad"));
+    var Kf = If(41242),
+      lf = If(41357);
+    let Bf = (() => {
+        var ff;
+        let tf, If, Ef, af, sf = nf.c,
+          Df = [],
+          zf = [],
+          uf = [],
+          Xf = [],
+          of = [],
+          Cf = [],
+          wf = [],
+          Uf = [];
+        return ff = class extends sf {
           get angularSensibility() {
-            const rr = this.inputs.attached.mouse;
-            return rr ? rr.angularSensibility : 0
+            const ff = this.inputs.attached.mouse;
+            return ff ? ff.angularSensibility : 0
           }
-          set angularSensibility(rr) {
-            const Wr = this.inputs.attached.mouse;
-            Wr && (Wr.angularSensibility = rr)
+          set angularSensibility(ff) {
+            const tf = this.inputs.attached.mouse;
+            tf && (tf.angularSensibility = ff)
           }
           get keysUp() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysUp : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysUp : []
           }
-          set keysUp(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysUp = rr)
+          set keysUp(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysUp = ff)
           }
           get keysUpward() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysUpward : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysUpward : []
           }
-          set keysUpward(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysUpward = rr)
+          set keysUpward(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysUpward = ff)
           }
           get keysDown() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysDown : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysDown : []
           }
-          set keysDown(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysDown = rr)
+          set keysDown(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysDown = ff)
           }
           get keysDownward() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysDownward : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysDownward : []
           }
-          set keysDownward(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysDownward = rr)
+          set keysDownward(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysDownward = ff)
           }
           get keysLeft() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysLeft : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysLeft : []
           }
-          set keysLeft(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysLeft = rr)
+          set keysLeft(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysLeft = ff)
           }
           get keysRight() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRight : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysRight : []
           }
-          set keysRight(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRight = rr)
+          set keysRight(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysRight = ff)
           }
           get keysRotateLeft() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateLeft : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysRotateLeft : []
           }
-          set keysRotateLeft(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateLeft = rr)
+          set keysRotateLeft(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysRotateLeft = ff)
           }
           get keysRotateRight() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateRight : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysRotateRight : []
           }
-          set keysRotateRight(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateRight = rr)
+          set keysRotateRight(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysRotateRight = ff)
           }
           get keysRotateUp() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateUp : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysRotateUp : []
           }
-          set keysRotateUp(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateUp = rr)
+          set keysRotateUp(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysRotateUp = ff)
           }
           get keysRotateDown() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateDown : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysRotateDown : []
           }
-          set keysRotateDown(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateDown = rr)
+          set keysRotateDown(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysRotateDown = ff)
           }
-          constructor(rr, Wr, or) {
-            var xr;
-            super(rr, Wr, or, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), xr = this, this.ellipsoid = (0, mr.k)(this, nr, new Vr.j(.5, 1, .5)), this.ellipsoidOffset = ((0, mr.k)(this, Sr), (0, mr.k)(this, Er, new Vr.j(0, 0, 0))), this.checkCollisions = ((0, mr.k)(this, Br), (0, mr.k)(this, Nr, !1)), this.applyGravity = ((0, mr.k)(this, Ur), (0, mr.k)(this, zr, !1)), this.inputs = (0, mr.k)(this, Dr), this._needMoveForGravity = !1, this._oldPosition = Vr.j.Zero(), this._diffPosition = Vr.j.Zero(), this._newPosition = Vr.j.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(rr, Wr) {
-              let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              xr._newPosition.f4(Wr), xr._newPosition.subtractToRef(xr._oldPosition, xr._diffPosition), xr._diffPosition.length() > Fr.b.CollisionsEpsilon && (xr.position.addToRef(xr._diffPosition, xr._deferredPositionUpdate), xr._deferOnly ? xr._deferredUpdated = !0 : xr.position.f4(xr._deferredPositionUpdate), xr.OB && or && xr.OB(or))
-            }, this.inputs = new Qr(this), this.inputs.addKeyboard().addMouse()
+          constructor(ff, tf, If) {
+            var ef;
+            super(ff, tf, If, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), ef = this, this.ellipsoid = (0, bf.l)(this, Df, new Lf.o(.5, 1, .5)), this.ellipsoidOffset = ((0, bf.l)(this, zf), (0, bf.l)(this, uf, new Lf.o(0, 0, 0))), this.checkCollisions = ((0, bf.l)(this, Xf), (0, bf.l)(this, of, !1)), this.applyGravity = ((0, bf.l)(this, Cf), (0, bf.l)(this, wf, !1)), this.inputs = (0, bf.l)(this, Uf), this._needMoveForGravity = !1, this._oldPosition = Lf.o.Zero(), this._diffPosition = Lf.o.Zero(), this._newPosition = Lf.o.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(ff, tf) {
+              let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              ef._newPosition.Bx(tf), ef._newPosition.subtractToRef(ef._oldPosition, ef._diffPosition), ef._diffPosition.length() > Kf.e.CollisionsEpsilon && (ef.position.addToRef(ef._diffPosition, ef._deferredPositionUpdate), ef._deferOnly ? ef._deferredUpdated = !0 : ef.position.Bx(ef._deferredPositionUpdate), ef.Bu && If && ef.Bu(If))
+            }, this.inputs = new kf(this), this.inputs.addKeyboard().addMouse()
           }
-          attachControl(rr, Wr) {
-            Wr = gr.g.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(Wr)
+          attachControl(ff, tf) {
+            tf = df.d.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(tf)
           }
           detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new Vr.j(0, 0, 0), this.cameraRotation = new Vr.i(0, 0)
+            this.inputs.detachElement(), this.cameraDirection = new Lf.o(0, 0, 0), this.cameraRotation = new Lf.m(0, 0)
           }
           get collisionMask() {
             return this._collisionMask
           }
-          set collisionMask(rr) {
-            this._collisionMask = isNaN(rr) ? -1 : rr
+          set collisionMask(ff) {
+            this._collisionMask = isNaN(ff) ? -1 : ff
           }
-          _collideWithWorld(rr) {
-            let Wr;
-            Wr = this.parent ? Vr.j.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, Wr.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const or = this.U_().collisionCoordinator;
-            this._collider || (this._collider = or.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let mr = rr;
-            this.applyGravity && (mr = rr.add(this.U_().gravity)), or.getNewPosition(this._oldPosition, mr, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+          _collideWithWorld(ff) {
+            let tf;
+            tf = this.parent ? Lf.o.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, tf.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
+            const If = this.pW().collisionCoordinator;
+            this._collider || (this._collider = If.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
+            let bf = ff;
+            this.applyGravity && (bf = ff.add(this.pW().gravity)), If.getNewPosition(this._oldPosition, bf, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
           }
           _checkInputs() {
-            this._localDirection || (this._localDirection = Vr.j.Zero(), this._transformedDirection = Vr.j.Zero()), this.inputs.checkInputs(), super._checkInputs()
+            this._localDirection || (this._localDirection = Lf.o.Zero(), this._transformedDirection = Lf.o.Zero()), this.inputs.checkInputs(), super._checkInputs()
           }
-          set needMoveForGravity(rr) {
-            this._needMoveForGravity = rr
+          set needMoveForGravity(ff) {
+            this._needMoveForGravity = ff
           }
           get needMoveForGravity() {
             return this._needMoveForGravity
@@ -959,7 +959,7 @@ export const modules = {
             return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
           }
           _updatePosition() {
-            this.checkCollisions && this.U_().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
+            this.checkCollisions && this.pW().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -968,96 +968,96 @@ export const modules = {
             return "FreeCamera"
           }
         }, (() => {
-          const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Xr[Symbol.metadata] ?? null) : void 0;
-          Wr = [(0, xr.D)()], or = [(0, xr.D)()], dr = [(0, xr.G)()], Rr = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
+          const Lf = "function" === typeof Symbol && Symbol.metadata ? Object.create(sf[Symbol.metadata] ?? null) : void 0;
+          tf = [(0, ef.I)()], If = [(0, ef.I)()], Ef = [(0, ef.J)()], af = [(0, ef.J)()], (0, bf.j)(null, null, tf, {
             kind: "field",
             name: "ellipsoid",
             static: !1,
             private: !1,
             access: {
-              has: rr => "ellipsoid" in rr,
-              get: rr => rr.ellipsoid,
-              set: (rr, Wr) => {
-                rr.ellipsoid = Wr
+              has: ff => "ellipsoid" in ff,
+              get: ff => ff.ellipsoid,
+              set: (ff, tf) => {
+                ff.ellipsoid = tf
               }
             },
-            metadata: Vr
-          }, nr, Sr), (0, mr.g)(null, null, or, {
+            metadata: Lf
+          }, Df, zf), (0, bf.j)(null, null, If, {
             kind: "field",
             name: "ellipsoidOffset",
             static: !1,
             private: !1,
             access: {
-              has: rr => "ellipsoidOffset" in rr,
-              get: rr => rr.ellipsoidOffset,
-              set: (rr, Wr) => {
-                rr.ellipsoidOffset = Wr
+              has: ff => "ellipsoidOffset" in ff,
+              get: ff => ff.ellipsoidOffset,
+              set: (ff, tf) => {
+                ff.ellipsoidOffset = tf
               }
             },
-            metadata: Vr
-          }, Er, Br), (0, mr.g)(null, null, dr, {
+            metadata: Lf
+          }, uf, Xf), (0, bf.j)(null, null, Ef, {
             kind: "field",
             name: "checkCollisions",
             static: !1,
             private: !1,
             access: {
-              has: rr => "checkCollisions" in rr,
-              get: rr => rr.checkCollisions,
-              set: (rr, Wr) => {
-                rr.checkCollisions = Wr
+              has: ff => "checkCollisions" in ff,
+              get: ff => ff.checkCollisions,
+              set: (ff, tf) => {
+                ff.checkCollisions = tf
               }
             },
-            metadata: Vr
-          }, Nr, Ur), (0, mr.g)(null, null, Rr, {
+            metadata: Lf
+          }, of, Cf), (0, bf.j)(null, null, af, {
             kind: "field",
             name: "applyGravity",
             static: !1,
             private: !1,
             access: {
-              has: rr => "applyGravity" in rr,
-              get: rr => rr.applyGravity,
-              set: (rr, Wr) => {
-                rr.applyGravity = Wr
+              has: ff => "applyGravity" in ff,
+              get: ff => ff.applyGravity,
+              set: (ff, tf) => {
+                ff.applyGravity = tf
               }
             },
-            metadata: Vr
-          }, zr, Dr), Vr && Object.defineProperty(rr, Symbol.metadata, {
+            metadata: Lf
+          }, wf, Uf), Lf && Object.defineProperty(ff, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Vr
+            value: Lf
           })
-        })(), rr
+        })(), ff
       })(),
-      Ar = !1;
-    Ar || (Ar = !0, (0, ar.f)("BABYLON.FreeCamera", Cr))
+      Qf = !1;
+    Qf || (Qf = !0, (0, lf.d)("BABYLON.FreeCamera", Bf))
   },
-  41835: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Lr,
-      g: () => Fr
+  41777: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Tf,
+      h: () => Kf
     });
-    var mr = or(41457),
-      xr = or(41544),
-      Vr = or(41794),
-      Zr = or(41842),
-      dr = or(41690),
-      Rr = or(41440),
-      gr = or(41510),
-      Xr = or(41374),
-      nr = or(41759),
-      Sr = or(41754),
-      Er = or(41740),
-      Br = or(41731),
-      Nr = or(41767);
-    const Ur = {
+    var bf = If(41393),
+      ef = If(41479),
+      Lf = If(41739),
+      nf = If(41783),
+      Ef = If(41630),
+      af = If(41379),
+      df = If(41434),
+      sf = If(41332),
+      Df = If(41697),
+      zf = If(41692),
+      uf = If(41679),
+      Xf = If(41672),
+      of = If(41711);
+    const Cf = {
       effect: null,
       subMesh: null
     };
-    class zr extends Sr.d {
-      constructor(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(rr, Wr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new Xr.b, this._cachedWorldViewProjectionMatrix = new Xr.b, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = or, this._options = {
+    class wf extends zf.b {
+      constructor(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(ff, tf, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new sf.e, this._cachedWorldViewProjectionMatrix = new sf.e, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = If, this._options = {
           needAlphaBlending: !1,
           needAlphaTesting: !1,
           attributes: ["position", "normal", "uv"],
@@ -1069,14 +1069,14 @@ export const modules = {
           storageBuffers: [],
           defines: [],
           useClipPlane: !1,
-          ...mr
+          ...bf
         }
       }
       get shaderPath() {
         return this._shaderPath
       }
-      set shaderPath(rr) {
-        this._shaderPath = rr
+      set shaderPath(ff) {
+        this._shaderPath = ff
       }
       get options() {
         return this._options
@@ -1093,414 +1093,414 @@ export const modules = {
       needAlphaTesting() {
         return this._options.needAlphaTesting
       }
-      _checkUniform(rr) {
-        -1 === this._options.uniforms.indexOf(rr) && this._options.uniforms.push(rr)
+      _checkUniform(ff) {
+        -1 === this._options.uniforms.indexOf(ff) && this._options.uniforms.push(ff)
       }
-      setTexture(rr, Wr) {
-        return -1 === this._options.samplers.indexOf(rr) && this._options.samplers.push(rr), this._textures[rr] = Wr, this
+      setTexture(ff, tf) {
+        return -1 === this._options.samplers.indexOf(ff) && this._options.samplers.push(ff), this._textures[ff] = tf, this
       }
-      setInternalTexture(rr, Wr) {
-        return -1 === this._options.samplers.indexOf(rr) && this._options.samplers.push(rr), this._internalTextures[rr] = Wr, this
+      setInternalTexture(ff, tf) {
+        return -1 === this._options.samplers.indexOf(ff) && this._options.samplers.push(ff), this._internalTextures[ff] = tf, this
       }
-      removeTexture(rr) {
-        delete this._textures[rr]
+      removeTexture(ff) {
+        delete this._textures[ff]
       }
-      setTextureArray(rr, Wr) {
-        return -1 === this._options.samplers.indexOf(rr) && this._options.samplers.push(rr), this._checkUniform(rr), this._textureArrays[rr] = Wr, this
+      setTextureArray(ff, tf) {
+        return -1 === this._options.samplers.indexOf(ff) && this._options.samplers.push(ff), this._checkUniform(ff), this._textureArrays[ff] = tf, this
       }
-      setExternalTexture(rr, Wr) {
-        return -1 === this._options.externalTextures.indexOf(rr) && this._options.externalTextures.push(rr), this._externalTextures[rr] = Wr, this
+      setExternalTexture(ff, tf) {
+        return -1 === this._options.externalTextures.indexOf(ff) && this._options.externalTextures.push(ff), this._externalTextures[ff] = tf, this
       }
-      setFloat(rr, Wr) {
-        return this._checkUniform(rr), this._floats[rr] = Wr, this
+      setFloat(ff, tf) {
+        return this._checkUniform(ff), this._floats[ff] = tf, this
       }
-      setInt(rr, Wr) {
-        return this._checkUniform(rr), this._ints[rr] = Wr, this
+      setInt(ff, tf) {
+        return this._checkUniform(ff), this._ints[ff] = tf, this
       }
-      setUInt(rr, Wr) {
-        return this._checkUniform(rr), this._uints[rr] = Wr, this
+      setUInt(ff, tf) {
+        return this._checkUniform(ff), this._uints[ff] = tf, this
       }
-      setFloats(rr, Wr) {
-        return this._checkUniform(rr), this._floatsArrays[rr] = Wr, this
+      setFloats(ff, tf) {
+        return this._checkUniform(ff), this._floatsArrays[ff] = tf, this
       }
-      setColor3(rr, Wr) {
-        return this._checkUniform(rr), this._colors3[rr] = Wr, this
+      setColor3(ff, tf) {
+        return this._checkUniform(ff), this._colors3[ff] = tf, this
       }
-      setColor3Array(rr, Wr) {
-        return this._checkUniform(rr), this._colors3Arrays[rr] = Wr.reduce(((rr, Wr) => (rr.push(Wr.r, Wr.g, Wr.b), rr)), []), this
+      setColor3Array(ff, tf) {
+        return this._checkUniform(ff), this._colors3Arrays[ff] = tf.reduce(((ff, tf) => (ff.push(tf.r, tf.g, tf.b), ff)), []), this
       }
-      setColor4(rr, Wr) {
-        return this._checkUniform(rr), this._colors4[rr] = Wr, this
+      setColor4(ff, tf) {
+        return this._checkUniform(ff), this._colors4[ff] = tf, this
       }
-      setColor4Array(rr, Wr) {
-        return this._checkUniform(rr), this._colors4Arrays[rr] = Wr.reduce(((rr, Wr) => (rr.push(Wr.r, Wr.g, Wr.b, Wr.a), rr)), []), this
+      setColor4Array(ff, tf) {
+        return this._checkUniform(ff), this._colors4Arrays[ff] = tf.reduce(((ff, tf) => (ff.push(tf.r, tf.g, tf.b, tf.a), ff)), []), this
       }
-      setVector2(rr, Wr) {
-        return this._checkUniform(rr), this._vectors2[rr] = Wr, this
+      setVector2(ff, tf) {
+        return this._checkUniform(ff), this._vectors2[ff] = tf, this
       }
-      setVector3(rr, Wr) {
-        return this._checkUniform(rr), this._vectors3[rr] = Wr, this
+      setVector3(ff, tf) {
+        return this._checkUniform(ff), this._vectors3[ff] = tf, this
       }
-      setVector4(rr, Wr) {
-        return this._checkUniform(rr), this._vectors4[rr] = Wr, this
+      setVector4(ff, tf) {
+        return this._checkUniform(ff), this._vectors4[ff] = tf, this
       }
-      setQuaternion(rr, Wr) {
-        return this._checkUniform(rr), this._quaternions[rr] = Wr, this
+      setQuaternion(ff, tf) {
+        return this._checkUniform(ff), this._quaternions[ff] = tf, this
       }
-      setQuaternionArray(rr, Wr) {
-        return this._checkUniform(rr), this._quaternionsArrays[rr] = Wr.reduce(((rr, Wr) => (Wr.toArray(rr, rr.length), rr)), []), this
+      setQuaternionArray(ff, tf) {
+        return this._checkUniform(ff), this._quaternionsArrays[ff] = tf.reduce(((ff, tf) => (tf.toArray(ff, ff.length), ff)), []), this
       }
-      setMatrix(rr, Wr) {
-        return this._checkUniform(rr), this._matrices[rr] = Wr, this
+      setMatrix(ff, tf) {
+        return this._checkUniform(ff), this._matrices[ff] = tf, this
       }
-      setMatrices(rr, Wr) {
-        this._checkUniform(rr);
-        const or = new Float32Array(16 * Wr.length);
-        for (let mr = 0; mr < Wr.length; mr++) {
-          Wr[mr].copyToArray(or, 16 * mr)
+      setMatrices(ff, tf) {
+        this._checkUniform(ff);
+        const If = new Float32Array(16 * tf.length);
+        for (let bf = 0; bf < tf.length; bf++) {
+          tf[bf].copyToArray(If, 16 * bf)
         }
-        return this._matrixArrays[rr] = or, this
+        return this._matrixArrays[ff] = If, this
       }
-      setMatrix3x3(rr, Wr) {
-        return this._checkUniform(rr), this._matrices3x3[rr] = Wr, this
+      setMatrix3x3(ff, tf) {
+        return this._checkUniform(ff), this._matrices3x3[ff] = tf, this
       }
-      setMatrix2x2(rr, Wr) {
-        return this._checkUniform(rr), this._matrices2x2[rr] = Wr, this
+      setMatrix2x2(ff, tf) {
+        return this._checkUniform(ff), this._matrices2x2[ff] = tf, this
       }
-      setArray2(rr, Wr) {
-        return this._checkUniform(rr), this._vectors2Arrays[rr] = Wr, this
+      setArray2(ff, tf) {
+        return this._checkUniform(ff), this._vectors2Arrays[ff] = tf, this
       }
-      setArray3(rr, Wr) {
-        return this._checkUniform(rr), this._vectors3Arrays[rr] = Wr, this
+      setArray3(ff, tf) {
+        return this._checkUniform(ff), this._vectors3Arrays[ff] = tf, this
       }
-      setArray4(rr, Wr) {
-        return this._checkUniform(rr), this._vectors4Arrays[rr] = Wr, this
+      setArray4(ff, tf) {
+        return this._checkUniform(ff), this._vectors4Arrays[ff] = tf, this
       }
-      setUniformBuffer(rr, Wr) {
-        return -1 === this._options.uniformBuffers.indexOf(rr) && this._options.uniformBuffers.push(rr), this._uniformBuffers[rr] = Wr, this
+      setUniformBuffer(ff, tf) {
+        return -1 === this._options.uniformBuffers.indexOf(ff) && this._options.uniformBuffers.push(ff), this._uniformBuffers[ff] = tf, this
       }
-      setTextureSampler(rr, Wr) {
-        return -1 === this._options.samplerObjects.indexOf(rr) && this._options.samplerObjects.push(rr), this._textureSamplers[rr] = Wr, this
+      setTextureSampler(ff, tf) {
+        return -1 === this._options.samplerObjects.indexOf(ff) && this._options.samplerObjects.push(ff), this._textureSamplers[ff] = tf, this
       }
-      setStorageBuffer(rr, Wr) {
-        return -1 === this._options.storageBuffers.indexOf(rr) && this._options.storageBuffers.push(rr), this._storageBuffers[rr] = Wr, this
+      setStorageBuffer(ff, tf) {
+        return -1 === this._options.storageBuffers.indexOf(ff) && this._options.storageBuffers.push(ff), this._storageBuffers[ff] = tf, this
       }
-      setDefine(rr, Wr) {
-        const or = rr.trimEnd() + " ",
-          mr = this.options.defines.findIndex((Wr => Wr === rr || Wr.startsWith(or)));
-        return mr >= 0 && this.options.defines.splice(mr, 1), ("boolean" !== typeof Wr || Wr) && this.options.defines.push(or + Wr), this
+      setDefine(ff, tf) {
+        const If = ff.trimEnd() + " ",
+          bf = this.options.defines.findIndex((tf => tf === ff || tf.startsWith(If)));
+        return bf >= 0 && this.options.defines.splice(bf, 1), ("boolean" !== typeof tf || tf) && this.options.defines.push(If + tf), this
       }
-      isReadyForSubMesh(rr, Wr, or) {
-        return this.isReady(rr, or, Wr)
+      isReadyForSubMesh(ff, tf, If) {
+        return this.isReady(ff, If, tf)
       }
-      isReady(rr, Wr, or) {
-        const mr = or && this._storeEffectOnSubMeshes;
+      isReady(ff, tf, If) {
+        const bf = If && this._storeEffectOnSubMeshes;
         if (this.isFrozen) {
-          const rr = mr ? or._drawWrapper : this._drawWrapper;
-          if (rr.effect && rr._wasPreviouslyReady && rr._wasPreviouslyUsingInstances === Wr) return !0
+          const ff = bf ? If._drawWrapper : this._drawWrapper;
+          if (ff.effect && ff._wasPreviouslyReady && ff._wasPreviouslyUsingInstances === tf) return !0
         }
-        const Vr = this.U_(),
-          Zr = Vr.pD(),
-          dr = [],
-          Rr = [];
-        let Xr = null,
-          Sr = this._shaderPath,
-          zr = this._options.uniforms,
-          Dr = this._options.uniformBuffers,
-          pr = this._options.samplers;
-        Zr.getCaps().multiview && Vr.activeCamera && Vr.activeCamera.outputRenderTarget && Vr.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, dr.push("#define MULTIVIEW"), -1 !== zr.indexOf("viewProjection") && -1 === zr.indexOf("viewProjectionR") && zr.push("viewProjectionR"));
-        for (let xr = 0; xr < this._options.defines.length; xr++) {
-          const rr = 0 === this._options.defines[xr].indexOf("#define") ? this._options.defines[xr] : `#define ${this._options.defines[xr]}`;
-          dr.push(rr)
+        const Lf = this.pW(),
+          nf = Lf.mC(),
+          Ef = [],
+          af = [];
+        let sf = null,
+          zf = this._shaderPath,
+          wf = this._options.uniforms,
+          Uf = this._options.uniformBuffers,
+          Jf = this._options.samplers;
+        nf.getCaps().multiview && Lf.activeCamera && Lf.activeCamera.outputRenderTarget && Lf.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, Ef.push("#define MULTIVIEW"), -1 !== wf.indexOf("viewProjection") && -1 === wf.indexOf("viewProjectionR") && wf.push("viewProjectionR"));
+        for (let ef = 0; ef < this._options.defines.length; ef++) {
+          const ff = 0 === this._options.defines[ef].indexOf("#define") ? this._options.defines[ef] : `#define ${this._options.defines[ef]}`;
+          Ef.push(ff)
         }
-        for (let xr = 0; xr < this._options.attributes.length; xr++) Rr.push(this._options.attributes[xr]);
-        if (rr && rr.isVerticesDataPresent(xr.p.ColorKind) && (-1 === Rr.indexOf(xr.p.ColorKind) && Rr.push(xr.p.ColorKind), dr.push("#define VERTEXCOLOR")), Wr && (dr.push("#define INSTANCES"), (0, Br.ob)(Rr, this._materialHelperNeedsPreviousMatrices), rr?.hasThinInstances && (dr.push("#define THIN_INSTANCES"), rr && rr.isVerticesDataPresent(xr.p.ColorInstanceKind) && (Rr.push(xr.p.ColorInstanceKind), dr.push("#define INSTANCESCOLOR")))), rr && rr.useBones && rr.computeBonesUsingShaders && rr.skeleton) {
-          Rr.push(xr.p.MatricesIndicesKind), Rr.push(xr.p.MatricesWeightsKind), rr.numBoneInfluencers > 4 && (Rr.push(xr.p.MatricesIndicesExtraKind), Rr.push(xr.p.MatricesWeightsExtraKind));
-          const Wr = rr.skeleton;
-          dr.push("#define NUM_BONE_INFLUENCERS " + rr.numBoneInfluencers), Xr = new nr.d, Xr.addCPUSkinningFallback(0, rr), Wr.isUsingTextureForMatrices ? (dr.push("#define BONETEXTURE"), -1 === zr.indexOf("boneTextureInfo") && zr.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (dr.push("#define BonesPerMesh " + (Wr.bones.length + 1)), -1 === zr.indexOf("mBones") && zr.push("mBones"))
-        } else dr.push("#define NUM_BONE_INFLUENCERS 0");
-        let Kr = 0;
-        const Lr = rr ? rr.morphTargetManager : null;
-        if (Lr) {
-          const Wr = -1 !== dr.indexOf("#define UV1"),
-            or = -1 !== dr.indexOf("#define UV2"),
-            mr = -1 !== dr.indexOf("#define TANGENT"),
-            xr = -1 !== dr.indexOf("#define NORMAL"),
-            Vr = -1 !== dr.indexOf("#define VERTEXCOLOR");
-          Kr = (0, Br.F)(Lr, dr, Rr, rr, !0, xr, mr, Wr, or, Vr), Lr.isUsingTextureForTargets && (-1 === zr.indexOf("morphTargetTextureIndices") && zr.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), Kr > 0 && (zr = zr.slice(), zr.push("morphTargetInfluences"), zr.push("morphTargetCount"), zr.push("morphTargetTextureInfo"), zr.push("morphTargetTextureIndices"))
-        } else dr.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (rr) {
-          const or = rr.bakedVertexAnimationManager;
-          or && or.isEnabled && (dr.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === zr.indexOf("bakedVertexAnimationSettings") && zr.push("bakedVertexAnimationSettings"), -1 === zr.indexOf("bakedVertexAnimationTextureSizeInverted") && zr.push("bakedVertexAnimationTextureSizeInverted"), -1 === zr.indexOf("bakedVertexAnimationTime") && zr.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), Wr && Rr.push("bakedVertexAnimationSettingsInstanced"))
+        for (let ef = 0; ef < this._options.attributes.length; ef++) af.push(this._options.attributes[ef]);
+        if (ff && ff.isVerticesDataPresent(ef.l.ColorKind) && (-1 === af.indexOf(ef.l.ColorKind) && af.push(ef.l.ColorKind), Ef.push("#define VERTEXCOLOR")), tf && (Ef.push("#define INSTANCES"), (0, Xf.lb)(af, this._materialHelperNeedsPreviousMatrices), ff?.hasThinInstances && (Ef.push("#define THIN_INSTANCES"), ff && ff.isVerticesDataPresent(ef.l.ColorInstanceKind) && (af.push(ef.l.ColorInstanceKind), Ef.push("#define INSTANCESCOLOR")))), ff && ff.useBones && ff.computeBonesUsingShaders && ff.skeleton) {
+          af.push(ef.l.MatricesIndicesKind), af.push(ef.l.MatricesWeightsKind), ff.numBoneInfluencers > 4 && (af.push(ef.l.MatricesIndicesExtraKind), af.push(ef.l.MatricesWeightsExtraKind));
+          const tf = ff.skeleton;
+          Ef.push("#define NUM_BONE_INFLUENCERS " + ff.numBoneInfluencers), sf = new Df.d, sf.addCPUSkinningFallback(0, ff), tf.isUsingTextureForMatrices ? (Ef.push("#define BONETEXTURE"), -1 === wf.indexOf("boneTextureInfo") && wf.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (Ef.push("#define BonesPerMesh " + (tf.bones.length + 1)), -1 === wf.indexOf("mBones") && wf.push("mBones"))
+        } else Ef.push("#define NUM_BONE_INFLUENCERS 0");
+        let rf = 0;
+        const Tf = ff ? ff.morphTargetManager : null;
+        if (Tf) {
+          const tf = -1 !== Ef.indexOf("#define UV1"),
+            If = -1 !== Ef.indexOf("#define UV2"),
+            bf = -1 !== Ef.indexOf("#define TANGENT"),
+            ef = -1 !== Ef.indexOf("#define NORMAL"),
+            Lf = -1 !== Ef.indexOf("#define VERTEXCOLOR");
+          rf = (0, Xf.L)(Tf, Ef, af, ff, !0, ef, bf, tf, If, Lf), Tf.isUsingTextureForTargets && (-1 === wf.indexOf("morphTargetTextureIndices") && wf.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), rf > 0 && (wf = wf.slice(), wf.push("morphTargetInfluences"), wf.push("morphTargetCount"), wf.push("morphTargetTextureInfo"), wf.push("morphTargetTextureIndices"))
+        } else Ef.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (ff) {
+          const If = ff.bakedVertexAnimationManager;
+          If && If.isEnabled && (Ef.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === wf.indexOf("bakedVertexAnimationSettings") && wf.push("bakedVertexAnimationSettings"), -1 === wf.indexOf("bakedVertexAnimationTextureSizeInverted") && wf.push("bakedVertexAnimationTextureSizeInverted"), -1 === wf.indexOf("bakedVertexAnimationTime") && wf.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), tf && af.push("bakedVertexAnimationSettingsInstanced"))
         }
-        for (const xr in this._textures)
-          if (!this._textures[xr].isReady()) return !1;
-        for (const xr in this._internalTextures)
-          if (!this._internalTextures[xr].isReady) return !1;
-        rr && this.needAlphaTestingForMesh(rr) && dr.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, Er.d)(zr), (0, Er.l)(this, Vr, dr)), Vr.fogEnabled && rr?.applyFog && Vr.fogMode !== gr.g.FOGMODE_NONE && (dr.push("#define FOG"), -1 === zr.indexOf("view") && zr.push("view"), -1 === zr.indexOf("vFogInfos") && zr.push("vFogInfos"), -1 === zr.indexOf("vFogColor") && zr.push("vFogColor")), this._useLogarithmicDepth && (dr.push("#define LOGARITHMICDEPTH"), -1 === zr.indexOf("logarithmicDepthConstant") && zr.push("logarithmicDepthConstant"));
-        const lr = or ? or.getRenderingMesh() : rr;
-        if (lr && this.useVertexPulling) {
-          const rr = lr.geometry;
-          rr && (this._vertexPullingMetadata = (0, Nr.d)(rr), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((rr, Wr) => {
-            zr.push(`vp_${Wr}_info`)
-          }))), dr.push("#define USE_VERTEX_PULLING");
-          const Wr = lr.geometry?.getIndexBuffer();
-          Wr && !lr.isUnIndexed && (dr.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), Wr.is32Bits && dr.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        for (const ef in this._textures)
+          if (!this._textures[ef].isReady()) return !1;
+        for (const ef in this._internalTextures)
+          if (!this._internalTextures[ef].isReady) return !1;
+        ff && this.needAlphaTestingForMesh(ff) && Ef.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, uf.c)(wf), (0, uf.l)(this, Lf, Ef)), Lf.fogEnabled && ff?.applyFog && Lf.fogMode !== df.e.FOGMODE_NONE && (Ef.push("#define FOG"), -1 === wf.indexOf("view") && wf.push("view"), -1 === wf.indexOf("vFogInfos") && wf.push("vFogInfos"), -1 === wf.indexOf("vFogColor") && wf.push("vFogColor")), this._useLogarithmicDepth && (Ef.push("#define LOGARITHMICDEPTH"), -1 === wf.indexOf("logarithmicDepthConstant") && wf.push("logarithmicDepthConstant"));
+        const Of = If ? If.getRenderingMesh() : ff;
+        if (Of && this.useVertexPulling) {
+          const ff = Of.geometry;
+          ff && (this._vertexPullingMetadata = (0, of.g)(ff), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((ff, tf) => {
+            wf.push(`vp_${tf}_info`)
+          }))), Ef.push("#define USE_VERTEX_PULLING");
+          const tf = Of.geometry?.getIndexBuffer();
+          tf && !Of.isUnIndexed && (Ef.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), tf.is32Bits && Ef.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
         }
-        this.customShaderNameResolve && (zr = zr.slice(), Dr = Dr.slice(), pr = pr.slice(), Sr = this.customShaderNameResolve(this.name, zr, Dr, pr, dr, Rr));
-        const Qr = mr ? or._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          Fr = Qr?.effect ?? null,
-          ar = Qr?.defines ?? null,
-          Cr = dr.join("\n");
-        let Ar = Fr;
-        return ar !== Cr && (Ar = Zr.createEffect(Sr, {
-          attributes: Rr,
-          uniformsNames: zr,
-          uniformBuffersNames: Dr,
-          samplers: pr,
-          defines: Cr,
-          fallbacks: Xr,
+        this.customShaderNameResolve && (wf = wf.slice(), Uf = Uf.slice(), Jf = Jf.slice(), zf = this.customShaderNameResolve(this.name, wf, Uf, Jf, Ef, af));
+        const kf = bf ? If._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          Kf = kf?.effect ?? null,
+          lf = kf?.defines ?? null,
+          Bf = Ef.join("\n");
+        let Qf = Kf;
+        return lf !== Bf && (Qf = nf.createEffect(zf, {
+          attributes: af,
+          uniformsNames: wf,
+          uniformBuffersNames: Uf,
+          samplers: Jf,
+          defines: Bf,
+          fallbacks: sf,
           onCompiled: this.onCompiled,
           onError: this.onError,
           indexParameters: {
-            maxSimultaneousMorphTargets: Kr
+            maxSimultaneousMorphTargets: rf
           },
           shaderLanguage: this._options.shaderLanguage,
           extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, Zr), mr ? or.setEffect(Ar, Cr, this._materialContext) : Qr && Qr.setEffect(Ar, Cr), this._onEffectCreatedObservable && (Ur.effect = Ar, Ur.subMesh = or ?? rr?.Xw[0] ?? null, this._onEffectCreatedObservable.notifyObservers(Ur))), Qr._wasPreviouslyUsingInstances = !!Wr, !!Ar?.isReady() && (Fr !== Ar && Vr.resetCachedMaterial(), Qr._wasPreviouslyReady = !0, !0)
+        }, nf), bf ? If.setEffect(Qf, Bf, this._materialContext) : kf && kf.setEffect(Qf, Bf), this._onEffectCreatedObservable && (Cf.effect = Qf, Cf.subMesh = If ?? ff?.sK[0] ?? null, this._onEffectCreatedObservable.notifyObservers(Cf))), kf._wasPreviouslyUsingInstances = !!tf, !!Qf?.isReady() && (Kf !== Qf && Lf.resetCachedMaterial(), kf._wasPreviouslyReady = !0, !0)
       }
-      bindOnlyWorldMatrix(rr, Wr) {
-        const or = Wr ?? this.getEffect();
-        if (!or) return;
-        const mr = this._options.uniforms; - 1 !== mr.indexOf("world") && or.setMatrix("world", rr);
-        const xr = this.U_(); - 1 !== mr.indexOf("worldView") && (rr.multiplyToRef(xr.getViewMatrix(), this._cachedWorldViewMatrix), or.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== mr.indexOf("worldViewProjection") && (rr.multiplyToRef(xr.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), or.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== mr.indexOf("view") && or.setMatrix("view", xr.getViewMatrix())
+      bindOnlyWorldMatrix(ff, tf) {
+        const If = tf ?? this.getEffect();
+        if (!If) return;
+        const bf = this._options.uniforms; - 1 !== bf.indexOf("world") && If.setMatrix("world", ff);
+        const ef = this.pW(); - 1 !== bf.indexOf("worldView") && (ff.multiplyToRef(ef.getViewMatrix(), this._cachedWorldViewMatrix), If.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== bf.indexOf("worldViewProjection") && (ff.multiplyToRef(ef.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), If.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== bf.indexOf("view") && If.setMatrix("view", ef.getViewMatrix())
       }
-      bindForSubMesh(rr, Wr, or) {
-        this.bind(rr, Wr, or._drawWrapperOverride?.effect, or)
+      bindForSubMesh(ff, tf, If) {
+        this.bind(ff, tf, If._drawWrapperOverride?.effect, If)
       }
-      bind(rr, Wr, or, mr) {
-        const xr = mr && this._storeEffectOnSubMeshes,
-          Vr = or ?? (xr ? mr.effect : this.getEffect());
-        if (!Vr) return;
-        const Zr = this.U_();
-        this._activeEffect = Vr, this.bindOnlyWorldMatrix(rr, or);
-        const dr = this._options.uniformBuffers;
-        let Rr = !1;
-        if (Vr && dr && dr.length > 0 && Zr.pD().supportsUniformBuffers)
-          for (let Xr = 0; Xr < dr.length; ++Xr) {
-            switch (dr[Xr]) {
+      bind(ff, tf, If, bf) {
+        const ef = bf && this._storeEffectOnSubMeshes,
+          Lf = If ?? (ef ? bf.effect : this.getEffect());
+        if (!Lf) return;
+        const nf = this.pW();
+        this._activeEffect = Lf, this.bindOnlyWorldMatrix(ff, If);
+        const Ef = this._options.uniformBuffers;
+        let af = !1;
+        if (Lf && Ef && Ef.length > 0 && nf.mC().supportsUniformBuffers)
+          for (let sf = 0; sf < Ef.length; ++sf) {
+            switch (Ef[sf]) {
               case "Mesh":
-                Wr && (Wr.getMeshUniformBuffer().bindToEffect(Vr, "Mesh"), Wr.transferToEffect(rr));
+                tf && (tf.getMeshUniformBuffer().bindToEffect(Lf, "Mesh"), tf.transferToEffect(ff));
                 break;
               case "Scene":
-                (0, Br.s)(Vr, Zr.getSceneUniformBuffer()), Zr.finalizeSceneUbo(), Rr = !0
+                (0, Xf.w)(Lf, nf.getSceneUniformBuffer()), nf.finalizeSceneUbo(), af = !0
             }
           }
-        const gr = Wr && xr ? this._mustRebind(Zr, Vr, mr, Wr.visibility) : Zr.getCachedMaterial() !== this;
-        if (Vr && gr) {
-          let rr;
-          for (rr in Rr || -1 === this._options.uniforms.indexOf("view") || Vr.setMatrix("view", Zr.getViewMatrix()), Rr || -1 === this._options.uniforms.indexOf("projection") || Vr.setMatrix("projection", Zr.getProjectionMatrix()), Rr || -1 === this._options.uniforms.indexOf("viewProjection") || (Vr.setMatrix("viewProjection", Zr.getTransformMatrix()), this._multiview && Vr.setMatrix("viewProjectionR", Zr._transformMatrixR)), Zr.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && Vr.setVector3("cameraPosition", Zr.activeCamera.globalPosition), (0, Br.f)(Wr, Vr), (0, Er.f)(Vr, this, Zr), this._vertexPullingMetadata && (0, Nr.b)(Vr, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, Br.n)(xr ? mr.materialDefines : Vr.defines, Vr, Zr), Wr && (0, Br.g)(Zr, Wr, Vr), this._textures) Vr.setTexture(rr, this._textures[rr]);
-          for (rr in this._internalTextures) Vr._bindTexture(rr, this._internalTextures[rr]);
-          for (rr in this._textureArrays) Vr.setTextureArray(rr, this._textureArrays[rr]);
-          for (rr in this._ints) Vr.setInt(rr, this._ints[rr]);
-          for (rr in this._uints) Vr.setUInt(rr, this._uints[rr]);
-          for (rr in this._floats) Vr.setFloat(rr, this._floats[rr]);
-          for (rr in this._floatsArrays) Vr.setArray(rr, this._floatsArrays[rr]);
-          for (rr in this._colors3) Vr.setColor3(rr, this._colors3[rr]);
-          for (rr in this._colors3Arrays) Vr.setArray3(rr, this._colors3Arrays[rr]);
-          for (rr in this._colors4) {
-            const Wr = this._colors4[rr];
-            Vr.setFloat4(rr, Wr.r, Wr.g, Wr.b, Wr.a)
+        const df = tf && ef ? this._mustRebind(nf, Lf, bf, tf.visibility) : nf.getCachedMaterial() !== this;
+        if (Lf && df) {
+          let ff;
+          for (ff in af || -1 === this._options.uniforms.indexOf("view") || Lf.setMatrix("view", nf.getViewMatrix()), af || -1 === this._options.uniforms.indexOf("projection") || Lf.setMatrix("projection", nf.getProjectionMatrix()), af || -1 === this._options.uniforms.indexOf("viewProjection") || (Lf.setMatrix("viewProjection", nf.getTransformMatrix()), this._multiview && Lf.setMatrix("viewProjectionR", nf._transformMatrixR)), nf.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && Lf.setVector3("cameraPosition", nf.activeCamera.globalPosition), (0, Xf.f)(tf, Lf), (0, uf.f)(Lf, this, nf), this._vertexPullingMetadata && (0, of.d)(Lf, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, Xf.q)(ef ? bf.materialDefines : Lf.defines, Lf, nf), tf && (0, Xf.g)(nf, tf, Lf), this._textures) Lf.setTexture(ff, this._textures[ff]);
+          for (ff in this._internalTextures) Lf._bindTexture(ff, this._internalTextures[ff]);
+          for (ff in this._textureArrays) Lf.setTextureArray(ff, this._textureArrays[ff]);
+          for (ff in this._ints) Lf.setInt(ff, this._ints[ff]);
+          for (ff in this._uints) Lf.setUInt(ff, this._uints[ff]);
+          for (ff in this._floats) Lf.setFloat(ff, this._floats[ff]);
+          for (ff in this._floatsArrays) Lf.setArray(ff, this._floatsArrays[ff]);
+          for (ff in this._colors3) Lf.setColor3(ff, this._colors3[ff]);
+          for (ff in this._colors3Arrays) Lf.setArray3(ff, this._colors3Arrays[ff]);
+          for (ff in this._colors4) {
+            const tf = this._colors4[ff];
+            Lf.setFloat4(ff, tf.r, tf.g, tf.b, tf.a)
           }
-          for (rr in this._colors4Arrays) Vr.setArray4(rr, this._colors4Arrays[rr]);
-          for (rr in this._vectors2) Vr.setVector2(rr, this._vectors2[rr]);
-          for (rr in this._vectors3) Vr.setVector3(rr, this._vectors3[rr]);
-          for (rr in this._vectors4) Vr.setVector4(rr, this._vectors4[rr]);
-          for (rr in this._quaternions) Vr.setQuaternion(rr, this._quaternions[rr]);
-          for (rr in this._matrices) Vr.setMatrix(rr, this._matrices[rr]);
-          for (rr in this._matrixArrays) Vr.setMatrices(rr, this._matrixArrays[rr]);
-          for (rr in this._matrices3x3) Vr.setMatrix3x3(rr, this._matrices3x3[rr]);
-          for (rr in this._matrices2x2) Vr.setMatrix2x2(rr, this._matrices2x2[rr]);
-          for (rr in this._vectors2Arrays) Vr.setArray2(rr, this._vectors2Arrays[rr]);
-          for (rr in this._vectors3Arrays) Vr.setArray3(rr, this._vectors3Arrays[rr]);
-          for (rr in this._vectors4Arrays) Vr.setArray4(rr, this._vectors4Arrays[rr]);
-          for (rr in this._quaternionsArrays) Vr.setArray4(rr, this._quaternionsArrays[rr]);
-          for (rr in this._uniformBuffers) {
-            const Wr = this._uniformBuffers[rr].getBuffer();
-            Wr && Vr.bindUniformBuffer(Wr, rr)
+          for (ff in this._colors4Arrays) Lf.setArray4(ff, this._colors4Arrays[ff]);
+          for (ff in this._vectors2) Lf.setVector2(ff, this._vectors2[ff]);
+          for (ff in this._vectors3) Lf.setVector3(ff, this._vectors3[ff]);
+          for (ff in this._vectors4) Lf.setVector4(ff, this._vectors4[ff]);
+          for (ff in this._quaternions) Lf.setQuaternion(ff, this._quaternions[ff]);
+          for (ff in this._matrices) Lf.setMatrix(ff, this._matrices[ff]);
+          for (ff in this._matrixArrays) Lf.setMatrices(ff, this._matrixArrays[ff]);
+          for (ff in this._matrices3x3) Lf.setMatrix3x3(ff, this._matrices3x3[ff]);
+          for (ff in this._matrices2x2) Lf.setMatrix2x2(ff, this._matrices2x2[ff]);
+          for (ff in this._vectors2Arrays) Lf.setArray2(ff, this._vectors2Arrays[ff]);
+          for (ff in this._vectors3Arrays) Lf.setArray3(ff, this._vectors3Arrays[ff]);
+          for (ff in this._vectors4Arrays) Lf.setArray4(ff, this._vectors4Arrays[ff]);
+          for (ff in this._quaternionsArrays) Lf.setArray4(ff, this._quaternionsArrays[ff]);
+          for (ff in this._uniformBuffers) {
+            const tf = this._uniformBuffers[ff].getBuffer();
+            tf && Lf.bindUniformBuffer(tf, ff)
           }
-          const or = Zr.pD(),
-            dr = or.setExternalTexture;
-          if (dr)
-            for (rr in this._externalTextures) dr.call(or, rr, this._externalTextures[rr]);
-          const gr = or.setTextureSampler;
-          if (gr)
-            for (rr in this._textureSamplers) gr.call(or, rr, this._textureSamplers[rr]);
-          const Xr = or.setStorageBuffer;
-          if (Xr)
-            for (rr in this._storageBuffers) Xr.call(or, rr, this._storageBuffers[rr])
+          const If = nf.mC(),
+            Ef = If.setExternalTexture;
+          if (Ef)
+            for (ff in this._externalTextures) Ef.call(If, ff, this._externalTextures[ff]);
+          const df = If.setTextureSampler;
+          if (df)
+            for (ff in this._textureSamplers) df.call(If, ff, this._textureSamplers[ff]);
+          const sf = If.setStorageBuffer;
+          if (sf)
+            for (ff in this._storageBuffers) sf.call(If, ff, this._storageBuffers[ff])
         }
-        if (Vr && Wr && (gr || !this.isFrozen)) {
-          (0, Br.o)(Wr, Vr), Wr.morphTargetManager && Wr.morphTargetManager.isUsingTextureForTargets && Wr.morphTargetManager._bind(Vr);
-          const rr = Wr.bakedVertexAnimationManager;
-          if (rr && rr.isEnabled) {
-            const rr = xr ? mr._drawWrapper : this._drawWrapper;
-            Wr.bakedVertexAnimationManager?.bind(Vr, !!rr._wasPreviouslyUsingInstances)
+        if (Lf && tf && (df || !this.isFrozen)) {
+          (0, Xf.u)(tf, Lf), tf.morphTargetManager && tf.morphTargetManager.isUsingTextureForTargets && tf.morphTargetManager._bind(Lf);
+          const ff = tf.bakedVertexAnimationManager;
+          if (ff && ff.isEnabled) {
+            const ff = ef ? bf._drawWrapper : this._drawWrapper;
+            tf.bakedVertexAnimationManager?.bind(Lf, !!ff._wasPreviouslyUsingInstances)
           }
         }
-        this._afterBind(Wr, Vr, mr)
+        this._afterBind(tf, Lf, bf)
       }
       getActiveTextures() {
-        const rr = super.getActiveTextures();
-        for (const Wr in this._textures) rr.push(this._textures[Wr]);
-        for (const Wr in this._textureArrays) {
-          const or = this._textureArrays[Wr];
-          for (let Wr = 0; Wr < or.length; Wr++) rr.push(or[Wr])
+        const ff = super.getActiveTextures();
+        for (const tf in this._textures) ff.push(this._textures[tf]);
+        for (const tf in this._textureArrays) {
+          const If = this._textureArrays[tf];
+          for (let tf = 0; tf < If.length; tf++) ff.push(If[tf])
         }
-        return rr
+        return ff
       }
-      hasTexture(rr) {
-        if (super.hasTexture(rr)) return !0;
-        for (const or in this._textures)
-          if (this._textures[or] === rr) return !0;
-        const Wr = rr.getInternalTexture();
-        for (const or in this._internalTextures)
-          if (this._internalTextures[or] === Wr) return !0;
-        for (const or in this._textureArrays) {
-          const Wr = this._textureArrays[or];
-          for (let or = 0; or < Wr.length; or++)
-            if (Wr[or] === rr) return !0
+      hasTexture(ff) {
+        if (super.hasTexture(ff)) return !0;
+        for (const If in this._textures)
+          if (this._textures[If] === ff) return !0;
+        const tf = ff.getInternalTexture();
+        for (const If in this._internalTextures)
+          if (this._internalTextures[If] === tf) return !0;
+        for (const If in this._textureArrays) {
+          const tf = this._textureArrays[If];
+          for (let If = 0; If < tf.length; If++)
+            if (tf[If] === ff) return !0
         }
         return !1
       }
-      clone(rr) {
-        const Wr = Rr.c.Clone((() => new zr(rr, this.U_(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        Wr.name = rr, Wr.id = rr, "object" === typeof Wr._shaderPath && (Wr._shaderPath = {
-          ...Wr._shaderPath
+      clone(ff) {
+        const tf = af.e.Clone((() => new wf(ff, this.pW(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        tf.name = ff, tf.id = ff, "object" === typeof tf._shaderPath && (tf._shaderPath = {
+          ...tf._shaderPath
         }), this._options = {
           ...this._options
         };
-        const or = Object.keys(this._options);
-        for (const mr of or) {
-          const rr = this._options[mr];
-          Array.isArray(rr) && (this._options[mr] = rr.slice(0))
+        const If = Object.keys(this._options);
+        for (const bf of If) {
+          const ff = this._options[bf];
+          Array.isArray(ff) && (this._options[bf] = ff.slice(0))
         }
-        this.stencil.copyTo(Wr.stencil);
-        for (const mr in this._textures) Wr.setTexture(mr, this._textures[mr]);
-        for (const mr in this._internalTextures) Wr.setInternalTexture(mr, this._internalTextures[mr]);
-        for (const mr in this._textureArrays) Wr.setTextureArray(mr, this._textureArrays[mr]);
-        for (const mr in this._externalTextures) Wr.setExternalTexture(mr, this._externalTextures[mr]);
-        for (const mr in this._ints) Wr.setInt(mr, this._ints[mr]);
-        for (const mr in this._uints) Wr.setUInt(mr, this._uints[mr]);
-        for (const mr in this._floats) Wr.setFloat(mr, this._floats[mr]);
-        for (const mr in this._floatsArrays) Wr.setFloats(mr, this._floatsArrays[mr]);
-        for (const mr in this._colors3) Wr.setColor3(mr, this._colors3[mr]);
-        for (const mr in this._colors3Arrays) Wr._colors3Arrays[mr] = this._colors3Arrays[mr];
-        for (const mr in this._colors4) Wr.setColor4(mr, this._colors4[mr]);
-        for (const mr in this._colors4Arrays) Wr._colors4Arrays[mr] = this._colors4Arrays[mr];
-        for (const mr in this._vectors2) Wr.setVector2(mr, this._vectors2[mr]);
-        for (const mr in this._vectors3) Wr.setVector3(mr, this._vectors3[mr]);
-        for (const mr in this._vectors4) Wr.setVector4(mr, this._vectors4[mr]);
-        for (const mr in this._quaternions) Wr.setQuaternion(mr, this._quaternions[mr]);
-        for (const mr in this._quaternionsArrays) Wr._quaternionsArrays[mr] = this._quaternionsArrays[mr];
-        for (const mr in this._matrices) Wr.setMatrix(mr, this._matrices[mr]);
-        for (const mr in this._matrixArrays) Wr._matrixArrays[mr] = this._matrixArrays[mr].slice();
-        for (const mr in this._matrices3x3) Wr.setMatrix3x3(mr, this._matrices3x3[mr]);
-        for (const mr in this._matrices2x2) Wr.setMatrix2x2(mr, this._matrices2x2[mr]);
-        for (const mr in this._vectors2Arrays) Wr.setArray2(mr, this._vectors2Arrays[mr]);
-        for (const mr in this._vectors3Arrays) Wr.setArray3(mr, this._vectors3Arrays[mr]);
-        for (const mr in this._vectors4Arrays) Wr.setArray4(mr, this._vectors4Arrays[mr]);
-        for (const mr in this._uniformBuffers) Wr.setUniformBuffer(mr, this._uniformBuffers[mr]);
-        for (const mr in this._textureSamplers) Wr.setTextureSampler(mr, this._textureSamplers[mr]);
-        for (const mr in this._storageBuffers) Wr.setStorageBuffer(mr, this._storageBuffers[mr]);
-        return Wr
+        this.stencil.copyTo(tf.stencil);
+        for (const bf in this._textures) tf.setTexture(bf, this._textures[bf]);
+        for (const bf in this._internalTextures) tf.setInternalTexture(bf, this._internalTextures[bf]);
+        for (const bf in this._textureArrays) tf.setTextureArray(bf, this._textureArrays[bf]);
+        for (const bf in this._externalTextures) tf.setExternalTexture(bf, this._externalTextures[bf]);
+        for (const bf in this._ints) tf.setInt(bf, this._ints[bf]);
+        for (const bf in this._uints) tf.setUInt(bf, this._uints[bf]);
+        for (const bf in this._floats) tf.setFloat(bf, this._floats[bf]);
+        for (const bf in this._floatsArrays) tf.setFloats(bf, this._floatsArrays[bf]);
+        for (const bf in this._colors3) tf.setColor3(bf, this._colors3[bf]);
+        for (const bf in this._colors3Arrays) tf._colors3Arrays[bf] = this._colors3Arrays[bf];
+        for (const bf in this._colors4) tf.setColor4(bf, this._colors4[bf]);
+        for (const bf in this._colors4Arrays) tf._colors4Arrays[bf] = this._colors4Arrays[bf];
+        for (const bf in this._vectors2) tf.setVector2(bf, this._vectors2[bf]);
+        for (const bf in this._vectors3) tf.setVector3(bf, this._vectors3[bf]);
+        for (const bf in this._vectors4) tf.setVector4(bf, this._vectors4[bf]);
+        for (const bf in this._quaternions) tf.setQuaternion(bf, this._quaternions[bf]);
+        for (const bf in this._quaternionsArrays) tf._quaternionsArrays[bf] = this._quaternionsArrays[bf];
+        for (const bf in this._matrices) tf.setMatrix(bf, this._matrices[bf]);
+        for (const bf in this._matrixArrays) tf._matrixArrays[bf] = this._matrixArrays[bf].slice();
+        for (const bf in this._matrices3x3) tf.setMatrix3x3(bf, this._matrices3x3[bf]);
+        for (const bf in this._matrices2x2) tf.setMatrix2x2(bf, this._matrices2x2[bf]);
+        for (const bf in this._vectors2Arrays) tf.setArray2(bf, this._vectors2Arrays[bf]);
+        for (const bf in this._vectors3Arrays) tf.setArray3(bf, this._vectors3Arrays[bf]);
+        for (const bf in this._vectors4Arrays) tf.setArray4(bf, this._vectors4Arrays[bf]);
+        for (const bf in this._uniformBuffers) tf.setUniformBuffer(bf, this._uniformBuffers[bf]);
+        for (const bf in this._textureSamplers) tf.setTextureSampler(bf, this._textureSamplers[bf]);
+        for (const bf in this._storageBuffers) tf.setStorageBuffer(bf, this._storageBuffers[bf]);
+        return tf
       }
-      dispose(rr, Wr, or) {
-        if (Wr) {
-          let rr;
-          for (rr in this._textures) this._textures[rr].dispose();
-          for (rr in this._internalTextures) this._internalTextures[rr].dispose();
-          for (rr in this._textureArrays) {
-            const Wr = this._textureArrays[rr];
-            for (let rr = 0; rr < Wr.length; rr++) Wr[rr].dispose()
+      dispose(ff, tf, If) {
+        if (tf) {
+          let ff;
+          for (ff in this._textures) this._textures[ff].dispose();
+          for (ff in this._internalTextures) this._internalTextures[ff].dispose();
+          for (ff in this._textureArrays) {
+            const tf = this._textureArrays[ff];
+            for (let ff = 0; ff < tf.length; ff++) tf[ff].dispose()
           }
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(rr, Wr, or)
+        this._textures = {}, this._internalTextures = {}, super.dispose(ff, tf, If)
       }
       serialize() {
-        const rr = Rr.c.Serialize(this);
-        let Wr;
-        for (Wr in rr.customType = "BABYLON.ShaderMaterial", rr.uniqueId = this.uniqueId, rr.options = this._options, rr.shaderPath = this._shaderPath, rr.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, rr.stencil = this.stencil.serialize(), rr.textures = {}, this._textures) rr.textures[Wr] = this._textures[Wr].serialize();
-        for (Wr in rr.textureArrays = {}, this._textureArrays) {
-          rr.textureArrays[Wr] = [];
-          const or = this._textureArrays[Wr];
-          for (let mr = 0; mr < or.length; mr++) rr.textureArrays[Wr].push(or[mr].serialize())
+        const ff = af.e.Serialize(this);
+        let tf;
+        for (tf in ff.customType = "BABYLON.ShaderMaterial", ff.uniqueId = this.uniqueId, ff.options = this._options, ff.shaderPath = this._shaderPath, ff.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, ff.stencil = this.stencil.serialize(), ff.textures = {}, this._textures) ff.textures[tf] = this._textures[tf].serialize();
+        for (tf in ff.textureArrays = {}, this._textureArrays) {
+          ff.textureArrays[tf] = [];
+          const If = this._textureArrays[tf];
+          for (let bf = 0; bf < If.length; bf++) ff.textureArrays[tf].push(If[bf].serialize())
         }
-        for (Wr in rr.ints = {}, this._ints) rr.ints[Wr] = this._ints[Wr];
-        for (Wr in rr.uints = {}, this._uints) rr.uints[Wr] = this._uints[Wr];
-        for (Wr in rr.floats = {}, this._floats) rr.floats[Wr] = this._floats[Wr];
-        for (Wr in rr.floatsArrays = {}, this._floatsArrays) rr.floatsArrays[Wr] = this._floatsArrays[Wr];
-        for (Wr in rr.colors3 = {}, this._colors3) {
-          const or = this._colors3[Wr];
-          rr.colors3[Wr] = [or.r, or.g, or.b]
+        for (tf in ff.ints = {}, this._ints) ff.ints[tf] = this._ints[tf];
+        for (tf in ff.uints = {}, this._uints) ff.uints[tf] = this._uints[tf];
+        for (tf in ff.floats = {}, this._floats) ff.floats[tf] = this._floats[tf];
+        for (tf in ff.floatsArrays = {}, this._floatsArrays) ff.floatsArrays[tf] = this._floatsArrays[tf];
+        for (tf in ff.colors3 = {}, this._colors3) {
+          const If = this._colors3[tf];
+          ff.colors3[tf] = [If.r, If.g, If.b]
         }
-        for (Wr in rr.colors3Arrays = {}, this._colors3Arrays) rr.colors3Arrays[Wr] = this._colors3Arrays[Wr];
-        for (Wr in rr.colors4 = {}, this._colors4) {
-          const or = this._colors4[Wr];
-          rr.colors4[Wr] = [or.r, or.g, or.b, or.a]
+        for (tf in ff.colors3Arrays = {}, this._colors3Arrays) ff.colors3Arrays[tf] = this._colors3Arrays[tf];
+        for (tf in ff.colors4 = {}, this._colors4) {
+          const If = this._colors4[tf];
+          ff.colors4[tf] = [If.r, If.g, If.b, If.a]
         }
-        for (Wr in rr.colors4Arrays = {}, this._colors4Arrays) rr.colors4Arrays[Wr] = this._colors4Arrays[Wr];
-        for (Wr in rr.vectors2 = {}, this._vectors2) {
-          const or = this._vectors2[Wr];
-          rr.vectors2[Wr] = [or.x, or.y]
+        for (tf in ff.colors4Arrays = {}, this._colors4Arrays) ff.colors4Arrays[tf] = this._colors4Arrays[tf];
+        for (tf in ff.vectors2 = {}, this._vectors2) {
+          const If = this._vectors2[tf];
+          ff.vectors2[tf] = [If.x, If.y]
         }
-        for (Wr in rr.vectors3 = {}, this._vectors3) {
-          const or = this._vectors3[Wr];
-          rr.vectors3[Wr] = [or.x, or.y, or.z]
+        for (tf in ff.vectors3 = {}, this._vectors3) {
+          const If = this._vectors3[tf];
+          ff.vectors3[tf] = [If.x, If.y, If.z]
         }
-        for (Wr in rr.vectors4 = {}, this._vectors4) {
-          const or = this._vectors4[Wr];
-          rr.vectors4[Wr] = [or.x, or.y, or.z, or.w]
+        for (tf in ff.vectors4 = {}, this._vectors4) {
+          const If = this._vectors4[tf];
+          ff.vectors4[tf] = [If.x, If.y, If.z, If.w]
         }
-        for (Wr in rr.quaternions = {}, this._quaternions) rr.quaternions[Wr] = this._quaternions[Wr].uor();
-        for (Wr in rr.matrices = {}, this._matrices) rr.matrices[Wr] = this._matrices[Wr].uor();
-        for (Wr in rr.matrixArray = {}, this._matrixArrays) rr.matrixArray[Wr] = this._matrixArrays[Wr];
-        for (Wr in rr.matrices3x3 = {}, this._matrices3x3) rr.matrices3x3[Wr] = this._matrices3x3[Wr];
-        for (Wr in rr.matrices2x2 = {}, this._matrices2x2) rr.matrices2x2[Wr] = this._matrices2x2[Wr];
-        for (Wr in rr.vectors2Arrays = {}, this._vectors2Arrays) rr.vectors2Arrays[Wr] = this._vectors2Arrays[Wr];
-        for (Wr in rr.vectors3Arrays = {}, this._vectors3Arrays) rr.vectors3Arrays[Wr] = this._vectors3Arrays[Wr];
-        for (Wr in rr.vectors4Arrays = {}, this._vectors4Arrays) rr.vectors4Arrays[Wr] = this._vectors4Arrays[Wr];
-        for (Wr in rr.quaternionsArrays = {}, this._quaternionsArrays) rr.quaternionsArrays[Wr] = this._quaternionsArrays[Wr];
-        return rr
+        for (tf in ff.quaternions = {}, this._quaternions) ff.quaternions[tf] = this._quaternions[tf].Stf();
+        for (tf in ff.matrices = {}, this._matrices) ff.matrices[tf] = this._matrices[tf].Stf();
+        for (tf in ff.matrixArray = {}, this._matrixArrays) ff.matrixArray[tf] = this._matrixArrays[tf];
+        for (tf in ff.matrices3x3 = {}, this._matrices3x3) ff.matrices3x3[tf] = this._matrices3x3[tf];
+        for (tf in ff.matrices2x2 = {}, this._matrices2x2) ff.matrices2x2[tf] = this._matrices2x2[tf];
+        for (tf in ff.vectors2Arrays = {}, this._vectors2Arrays) ff.vectors2Arrays[tf] = this._vectors2Arrays[tf];
+        for (tf in ff.vectors3Arrays = {}, this._vectors3Arrays) ff.vectors3Arrays[tf] = this._vectors3Arrays[tf];
+        for (tf in ff.vectors4Arrays = {}, this._vectors4Arrays) ff.vectors4Arrays[tf] = this._vectors4Arrays[tf];
+        for (tf in ff.quaternionsArrays = {}, this._quaternionsArrays) ff.quaternionsArrays[tf] = this._quaternionsArrays[tf];
+        return ff
       }
     }
-    zr.SnippetUrl = "https://snippet.babylonjs.com";
-    var Dr, pr, Kr = or(41263);
-    class Lr extends Vr.e {
-      _isShaderMaterial(rr) {
-        return !!rr && "ShaderMaterial" === rr.getClassName()
+    wf.SnippetUrl = "https://snippet.babylonjs.com";
+    var Uf, Jf, rf = If(41225);
+    class Tf extends Lf.d {
+      _isShaderMaterial(ff) {
+        return !!ff && "ShaderMaterial" === ff.getClassName()
       }
-      constructor(rr) {
-        let Wr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Vr = arguments.length > 5 ? arguments[5] : void 0,
-          Zr = arguments.length > 6 ? arguments[6] : void 0,
-          dr = arguments.length > 7 ? arguments[7] : void 0;
-        super(rr, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Wr, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = Vr, this.useVertexAlpha = Zr, this.color = new mr.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Wr && (this.color = Wr.color.clone(), this.alpha = Wr.alpha, this.useVertexColor = Wr.useVertexColor, this.useVertexAlpha = Wr.useVertexAlpha), this.intersectionThreshold = .1;
-        const Rr = {
-          attributes: [xr.p.PositionKind],
+      constructor(ff) {
+        let tf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Lf = arguments.length > 5 ? arguments[5] : void 0,
+          nf = arguments.length > 6 ? arguments[6] : void 0,
+          Ef = arguments.length > 7 ? arguments[7] : void 0;
+        super(ff, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, tf, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = Lf, this.useVertexAlpha = nf, this.color = new bf.e(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, tf && (this.color = tf.color.clone(), this.alpha = tf.alpha, this.useVertexColor = tf.useVertexColor, this.useVertexAlpha = tf.useVertexAlpha), this.intersectionThreshold = .1;
+        const af = {
+          attributes: [ef.l.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? Rr.defines.push("#define VERTEXALPHA") : Rr.needAlphaBlending = !1, this.useVertexColor ? (Rr.defines.push("#define VERTEXCOLOR"), Rr.attributes.push(xr.p.ColorKind)) : (Rr.uniforms.push("color"), this._color4 = new mr.e), dr) this.material = dr;
+        if (this.useVertexAlpha ? af.defines.push("#define VERTEXALPHA") : af.needAlphaBlending = !1, this.useVertexColor ? (af.defines.push("#define VERTEXCOLOR"), af.attributes.push(ef.l.ColorKind)) : (af.uniforms.push("color"), this._color4 = new bf.f), Ef) this.material = Ef;
         else {
-          this.U_().pD().isWebGPU && !Lr.ForceGLSL && (this._shaderLanguage = 1), Rr.shaderLanguage = this._shaderLanguage, Rr.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([or.e(357).then((() => or(54182))), or.e(360).then((() => or(54191)))]) : await Promise.all([or.e(347).then((() => or(54200))), or.e(350).then((() => or(54204)))])
+          this.pW().mC().isWebGPU && !Tf.ForceGLSL && (this._shaderLanguage = 1), af.shaderLanguage = this._shaderLanguage, af.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([If.e(357).then((() => If(54179))), If.e(360).then((() => If(54186)))]) : await Promise.all([If.e(347).then((() => If(54195))), If.e(350).then((() => If(54198)))])
           };
-          const rr = new zr("colorShader", this.U_(), "color", Rr, !1);
-          rr.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(rr)
+          const ff = new wf("colorShader", this.pW(), "color", af, !1);
+          ff.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ff)
         }
       }
       getClassName() {
@@ -1509,81 +1509,81 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(rr) {
-        const Wr = this.material;
-        if (Wr === rr) return;
-        const or = Wr && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(rr), or && Wr?.dispose()
+      set material(ff) {
+        const tf = this.material;
+        if (tf === ff) return;
+        const If = tf && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(ff), If && tf?.dispose()
       }
-      _setInternalMaterial(rr) {
-        this._setMaterial(rr), this.material && (this.material.fillMode = dr.d.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(ff) {
+        this._setMaterial(ff), this.material && (this.material.fillMode = Ef.b.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(rr) {}
-      _bind(rr, Wr) {
+      set checkCollisions(ff) {}
+      _bind(ff, tf) {
         if (!this._geometry) return this;
-        const or = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Wr, or) : this._geometry._bind(Wr, or, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const If = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(tf, If) : this._geometry._bind(tf, If, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: rr,
-            g: Wr,
-            b: or
+            r: ff,
+            g: tf,
+            b: If
           } = this.color;
-          this._color4.set(rr, Wr, or, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(ff, tf, If, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(rr, Wr, or) {
+      _draw(ff, tf, If) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const mr = this.U_().pD();
-        return this._unIndexed ? mr.drawArraysType(dr.d.LineListDrawMode, rr.verticesStart, rr.verticesCount, or) : mr.drawElementsType(dr.d.LineListDrawMode, rr.indexStart, rr.indexCount, or), this
+        const bf = this.pW().mC();
+        return this._unIndexed ? bf.drawArraysType(Ef.b.LineListDrawMode, ff.verticesStart, ff.verticesCount, If) : bf.drawElementsType(Ef.b.LineListDrawMode, ff.indexStart, ff.indexCount, If), this
       }
-      dispose(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Wr) && this.material?.dispose(!1, !1, !0), super.dispose(rr)
+      dispose(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || tf) && this.material?.dispose(!1, !1, !0), super.dispose(ff)
       }
-      clone(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          or = arguments.length > 2 ? arguments[2] : void 0;
-        if (Wr && void 0 === Wr._addToSceneRootNodes) {
-          const or = Wr;
-          return or.source = this, new Lr(rr, this.U_(), or.parent, or.source, or.doNotCloneChildren)
+      clone(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          If = arguments.length > 2 ? arguments[2] : void 0;
+        if (tf && void 0 === tf._addToSceneRootNodes) {
+          const If = tf;
+          return If.source = this, new Tf(ff, this.pW(), If.parent, If.source, If.doNotCloneChildren)
         }
-        return new Lr(rr, this.U_(), Wr, this, or)
+        return new Tf(ff, this.pW(), tf, this, If)
       }
-      createInstance(rr) {
-        const Wr = new lr(rr, this);
-        if (this.Cxr) {
-          Wr.Cxr = {};
-          for (const rr in this.Cxr) Wr.Cxr[rr] = this.Cxr[rr]
+      createInstance(ff) {
+        const tf = new Of(ff, this);
+        if (this.zbf) {
+          tf.zbf = {};
+          for (const ff in this.zbf) tf.zbf[ff] = this.zbf[ff]
         }
-        return Wr
+        return tf
       }
-      serialize(rr) {
-        super.serialize(rr), rr.color = this.color.uor(), rr.alpha = this.alpha
+      serialize(ff) {
+        super.serialize(ff), ff.color = this.color.Stf(), ff.alpha = this.alpha
       }
-      static Parse(rr, Wr) {
-        const or = new Lr(rr.name, Wr);
-        return or.color = mr.d.FromArray(rr.color), or.alpha = rr.alpha, or
+      static Parse(ff, tf) {
+        const If = new Tf(ff.name, tf);
+        return If.color = bf.e.FromArray(ff.color), If.alpha = ff.alpha, If
       }
     }
-    Lr.ForceGLSL = !1;
-    class lr extends Zr.b {
-      constructor(rr, Wr) {
-        super(rr, Wr), this.intersectionThreshold = Wr.intersectionThreshold
+    Tf.ForceGLSL = !1;
+    class Of extends nf.b {
+      constructor(ff, tf) {
+        super(ff, tf), this.intersectionThreshold = tf.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let Qr = !1;
+    let kf = !1;
 
-    function Fr() {
-      Qr || (Qr = !0, Vr.e._LinesMeshParser = (rr, Wr) => Lr.Parse(rr, Wr))
-    }(Dr = Lr.prototype).enableEdgesRendering ?? (Dr.enableEdgesRendering = (0, Kr.f)("LinesMesh", "enableEdgesRendering")), (pr = lr.prototype).enableEdgesRendering ?? (pr.enableEdgesRendering = (0, Kr.f)("InstancedLinesMesh", "enableEdgesRendering"))
+    function Kf() {
+      kf || (kf = !0, Lf.d._LinesMeshParser = (ff, tf) => Tf.Parse(ff, tf))
+    }(Uf = Tf.prototype).enableEdgesRendering ?? (Uf.enableEdgesRendering = (0, rf.f)("LinesMesh", "enableEdgesRendering")), (Jf = Of.prototype).enableEdgesRendering ?? (Jf.enableEdgesRendering = (0, rf.f)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

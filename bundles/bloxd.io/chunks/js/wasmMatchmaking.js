@@ -1,21 +1,21 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  40813: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      InGameUi: () => xr.b,
-      LobbyLeaderboard: () => Vr.d,
-      loadCharacterCustomisationUI: () => mr.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => mr.loadCharacterPreview,
-      loadGameAheadOfCode: () => mr.loadGameAheadOfCode,
-      matchmakeAndPlay: () => mr.matchmakeAndPlay,
-      matchmakeForAhead: () => mr.matchmakeForAhead,
-      setUpGame: () => mr.setUpGame
+  40803: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      InGameUi: () => ef.c,
+      LobbyLeaderboard: () => Lf.d,
+      loadCharacterCustomisationUI: () => bf.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => bf.loadCharacterPreview,
+      loadGameAheadOfCode: () => bf.loadGameAheadOfCode,
+      matchmakeAndPlay: () => bf.matchmakeAndPlay,
+      matchmakeForAhead: () => bf.matchmakeForAhead,
+      setUpGame: () => bf.setUpGame
     });
-    var mr = or(40234),
-      xr = or(40291),
-      Vr = or(40797)
+    var bf = If(40250),
+      ef = If(40305),
+      Lf = If(40795)
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

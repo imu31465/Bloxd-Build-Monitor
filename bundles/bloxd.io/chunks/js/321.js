@@ -1,66 +1,66 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  53220: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => sW
+  53250: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => Ft
     });
-    var mr = or(53225),
-      xr = or(53265),
-      Vr = or(53273),
-      Zr = or(68),
-      dr = or(79),
-      Rr = or(53290),
-      gr = or(53296),
-      Xr = or(6953),
-      nr = or(53298),
-      Sr = or(2286),
-      Er = or(53300),
-      Br = or(53320),
-      Nr = or.n(Br),
-      Ur = or(53277),
-      zr = or(53283),
-      Dr = or(1743),
-      pr = or(40653),
-      Kr = or(727),
-      Lr = or(3945),
-      lr = or(39673),
-      Qr = or(1725),
-      Fr = or(699),
-      ar = or(1374),
-      Cr = or(53375),
-      Ar = or(53231),
-      fr = or(53233),
-      wr = or(2321),
-      Or = or(3132),
-      kr = or(25),
-      hr = or(1270);
-    const cr = 1e4,
-      br = 250,
-      Gr = 250;
-    var tr = or(53246);
-    const er = 50,
-      Ir = 100;
-    const vr = 2e3,
-      Mr = Ar.H.define(),
-      Jr = Ar.H.define(),
-      qr = Ar.H.define();
-    class Hr extends fr.s {
-      constructor(rr, Wr, or) {
-        super(), this.colour = rr, this.playerName = Wr, this.showName = or
+    var bf = If(53256),
+      ef = If(53297),
+      Lf = If(53304),
+      nf = If(77),
+      Ef = If(88),
+      af = If(53321),
+      df = If(53323),
+      sf = If(6929),
+      Df = If(53332),
+      zf = If(2373),
+      uf = If(53340),
+      Xf = If(53353),
+      of = If.n(Xf),
+      Cf = If(53311),
+      wf = If(53317),
+      Uf = If(1776),
+      Jf = If(40662),
+      rf = If(755),
+      Tf = If(3950),
+      Of = If(39695),
+      kf = If(1761),
+      Kf = If(730),
+      lf = If(1425),
+      Bf = If(53411),
+      Qf = If(53258),
+      Yf = If(53267),
+      Af = If(2412),
+      Sf = If(3149),
+      Vf = If(28),
+      jf = If(1303);
+    const Rf = 1e4,
+      Pf = 250,
+      yf = 250;
+    var mf = If(53282);
+    const hf = 50,
+      vf = 100;
+    const Nf = 2e3,
+      Gf = Qf.F.define(),
+      Zf = Qf.F.define(),
+      xf = Qf.F.define();
+    class Mf extends Yf.n {
+      constructor(ff, tf, If) {
+        super(), this.colour = ff, this.playerName = tf, this.showName = If
       }
       toDOM() {
-        const rr = document.createElement("span");
-        rr.className = "cm-remote-cursor-wrapper", rr.style.borderLeftColor = this.colour;
-        const Wr = document.createElement("span");
-        if (Wr.className = "cm-remote-cursor", Wr.style.borderLeftColor = this.colour, rr.appendChild(Wr), this.showName) {
-          const Wr = document.createElement("span");
-          Wr.className = "cm-remote-cursor-name", Wr.style.backgroundColor = this.colour, Wr.textContent = this.playerName, rr.appendChild(Wr)
+        const ff = document.createElement("span");
+        ff.className = "cm-remote-cursor-wrapper", ff.style.borderLeftColor = this.colour;
+        const tf = document.createElement("span");
+        if (tf.className = "cm-remote-cursor", tf.style.borderLeftColor = this.colour, ff.appendChild(tf), this.showName) {
+          const tf = document.createElement("span");
+          tf.className = "cm-remote-cursor-name", tf.style.backgroundColor = this.colour, tf.textContent = this.playerName, ff.appendChild(tf)
         }
-        return rr
+        return ff
       }
-      eq(rr) {
-        return this.colour === rr.colour && this.playerName === rr.playerName && this.showName === rr.showName
+      eq(ff) {
+        return this.colour === ff.colour && this.playerName === ff.playerName && this.showName === ff.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function ur(rr, Wr) {
-      const or = [],
-        mr = [];
-      for (const [, Zr] of rr) {
-        const rr = Wr - Zr.lastMoved < vr;
-        if (or.push({
-            pos: Zr.head,
-            decoration: fr.d.widget({
-              widget: new Hr(Zr.colour, Zr.playerName, rr),
+    function Wf(ff, tf) {
+      const If = [],
+        bf = [];
+      for (const [, nf] of ff) {
+        const ff = tf - nf.lastMoved < Nf;
+        if (If.push({
+            pos: nf.head,
+            decoration: Yf.b.widget({
+              widget: new Mf(nf.colour, nf.playerName, ff),
               side: 1
             })
-          }), Zr.anchor !== Zr.head) {
-          const rr = Math.min(Zr.anchor, Zr.head),
-            Wr = Math.max(Zr.anchor, Zr.head);
-          mr.push({
-            from: rr,
-            to: Wr,
-            decoration: fr.d.mark({
+          }), nf.anchor !== nf.head) {
+          const ff = Math.min(nf.anchor, nf.head),
+            tf = Math.max(nf.anchor, nf.head);
+          bf.push({
+            from: ff,
+            to: tf,
+            decoration: Yf.b.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${Zr.colour}33`
+                style: `background-color: ${nf.colour}33`
               }
             })
           })
         }
       }
-      const xr = new Ar.A,
-        Vr = [];
-      for (const Zr of or) Vr.push({
+      const ef = new Qf.u,
+        Lf = [];
+      for (const nf of If) Lf.push({
         bias: 1,
-        deco: Zr.decoration,
-        from: Zr.pos,
-        to: Zr.pos
+        deco: nf.decoration,
+        from: nf.pos,
+        to: nf.pos
       });
-      for (const Zr of mr) Vr.push({
+      for (const nf of bf) Lf.push({
         bias: 0,
-        deco: Zr.decoration,
-        from: Zr.from,
-        to: Zr.to
+        deco: nf.decoration,
+        from: nf.from,
+        to: nf.to
       });
-      Vr.sort(((rr, Wr) => rr.from - Wr.from || rr.deco.startSide - Wr.deco.startSide || rr.bias - Wr.bias));
-      for (const Zr of Vr) xr.add(Zr.from, Zr.to, Zr.deco);
-      return xr.finish()
+      Lf.sort(((ff, tf) => ff.from - tf.from || ff.deco.startSide - tf.deco.startSide || ff.bias - tf.bias));
+      for (const nf of Lf) ef.add(nf.from, nf.to, nf.deco);
+      return ef.finish()
     }
-    const Tr = Ar.I.define({
+    const qf = Qf.G.define({
       create: () => ({
         cursors: new Map,
-        nm: fr.d.none
+        nb: Yf.b.none
       }),
-      update(rr, Wr) {
-        let or = rr.cursors,
-          mr = !1;
-        if (Wr.docChanged) {
-          const rr = new Map;
-          for (const [mr, xr] of or) rr.set(mr, {
-            ...xr,
-            anchor: Wr.changes.mapPos(xr.anchor, 1),
-            head: Wr.changes.mapPos(xr.head, 1)
+      update(ff, tf) {
+        let If = ff.cursors,
+          bf = !1;
+        if (tf.docChanged) {
+          const ff = new Map;
+          for (const [bf, ef] of If) ff.set(bf, {
+            ...ef,
+            anchor: tf.changes.mapPos(ef.anchor, 1),
+            head: tf.changes.mapPos(ef.head, 1)
           });
-          or = rr, mr = !0
+          If = ff, bf = !0
         }
-        for (const xr of Wr.effects)
-          if (xr.is(Mr)) {
-            if (!Number.isInteger(xr.value.anchor) || !Number.isInteger(xr.value.head)) {
-              console.warn(`Code Editor: ignored player ${xr.value.playerId}'s cursor at ${xr.value.anchor}-${xr.value.head}`);
+        for (const ef of tf.effects)
+          if (ef.is(Gf)) {
+            if (!Number.isInteger(ef.value.anchor) || !Number.isInteger(ef.value.head)) {
+              console.warn(`Code Editor: ignored player ${ef.value.playerId}'s cursor at ${ef.value.anchor}-${ef.value.head}`);
               continue
             }
-            const Vr = Wr.state.doc.length,
-              Zr = {
-                ...xr.value,
-                anchor: Math.min(xr.value.anchor, Vr),
-                head: Math.min(xr.value.head, Vr)
+            const Lf = tf.state.doc.length,
+              nf = {
+                ...ef.value,
+                anchor: Math.min(ef.value.anchor, Lf),
+                head: Math.min(ef.value.head, Lf)
               };
-            or === rr.cursors && (or = new Map(or)), or.set(Zr.playerId, Zr), mr = !0
-          } else xr.is(Jr) ? or.has(xr.value) && (or === rr.cursors && (or = new Map(or)), or.delete(xr.value), mr = !0) : xr.is(qr) && (mr = !0);
-        return mr ? {
-          cursors: or,
-          nm: ur(or, Date.now())
-        } : rr
+            If === ff.cursors && (If = new Map(If)), If.set(nf.playerId, nf), bf = !0
+          } else ef.is(Zf) ? If.has(ef.value) && (If === ff.cursors && (If = new Map(If)), If.delete(ef.value), bf = !0) : ef.is(xf) && (bf = !0);
+        return bf ? {
+          cursors: If,
+          nb: Wf(If, Date.now())
+        } : ff
       },
-      provide: rr => fr.i.nm.from(rr, (rr => rr.nm))
+      provide: ff => Yf.f.nb.from(ff, (ff => ff.nb))
     });
-    const Yr = Ar.H.define(),
-      sr = fr.d.mark({
+    const gf = Qf.F.define(),
+      pf = Yf.b.mark({
         class: "CodeInsertFlash"
       }),
-      yr = Ar.I.define({
-        create: () => fr.d.none,
-        update(rr, Wr) {
-          let or = rr.map(Wr.changes);
-          for (const mr of Wr.effects) mr.is(Yr) && (or = mr.value ? fr.d.set(sr.range(mr.value.from, mr.value.to)) : fr.d.none);
-          return or
+      Ff = Qf.G.define({
+        create: () => Yf.b.none,
+        update(ff, tf) {
+          let If = ff.map(tf.changes);
+          for (const bf of tf.effects) bf.is(gf) && (If = bf.value ? Yf.b.set(pf.range(bf.value.from, bf.value.to)) : Yf.b.none);
+          return If
         },
-        provide: rr => fr.i.nm.from(rr)
+        provide: ff => Yf.f.nb.from(ff)
       }),
-      ir = Ar.I.define({
+      Hf = Qf.G.define({
         create: () => !1,
-        update: (rr, Wr) => rr || void 0 !== Wr.annotation(Ar.P.userEvent) && !Wr.annotation(Ar.P.remote)
+        update: (ff, tf) => ff || void 0 !== tf.annotation(Qf.N.userEvent) && !tf.annotation(Qf.N.remote)
       }),
-      Pr = [yr, ir];
+      ft = [Ff, Hf];
 
-    function jr(rr) {
-      return rr.field(ir)
+    function tt(ff) {
+      return ff.field(Hf)
     }
-    const rW = 3e4;
+    const It = 3e4;
 
-    function WW(rr, Wr) {
-      const or = (0, Zr.useRef)(null);
-      (0, Zr.useEffect)((() => {
-        var rr;
-        (null === (rr = or.current) || void 0 === rr ? void 0 : rr.path) !== Wr && (or.current = null)
-      }), [Wr]);
-      const mr = rr => {
-        var mr;
-        const xr = or.current;
-        if (null === rr || void 0 === rr || !rr.dom.isConnected || !xr || xr.path !== Wr) return;
-        or.current = null;
+    function bt(ff, tf) {
+      const If = (0, nf.useRef)(null);
+      (0, nf.useEffect)((() => {
+        var ff;
+        (null === (ff = If.current) || void 0 === ff ? void 0 : ff.path) !== tf && (If.current = null)
+      }), [tf]);
+      const bf = ff => {
+        var bf;
+        const ef = If.current;
+        if (null === ff || void 0 === ff || !ff.dom.isConnected || !ef || ef.path !== tf) return;
+        If.current = null;
         const {
-          pn: Zr
-        } = xr;
-        if (Zr && null !== Zr.text && performance.now() - Zr.at < rW) {
-          const Wr = function(rr, Wr) {
-            if (rr === Wr) return null;
-            const or = Math.min(rr.length, Wr.length);
-            let mr = 0;
-            for (; mr < or && rr[mr] === Wr[mr];) mr++;
-            let xr = 0;
-            for (; xr < or - mr && rr[rr.length - 1 - xr] === Wr[Wr.length - 1 - xr];) xr++;
+          ls: nf
+        } = ef;
+        if (nf && null !== nf.text && performance.now() - nf.at < It) {
+          const tf = function(ff, tf) {
+            if (ff === tf) return null;
+            const If = Math.min(ff.length, tf.length);
+            let bf = 0;
+            for (; bf < If && ff[bf] === tf[bf];) bf++;
+            let ef = 0;
+            for (; ef < If - bf && ff[ff.length - 1 - ef] === tf[tf.length - 1 - ef];) ef++;
             return {
-              from: mr,
-              to: rr.length - xr,
-              insert: Wr.slice(mr, Wr.length - xr)
+              from: bf,
+              to: ff.length - ef,
+              insert: tf.slice(bf, tf.length - ef)
             }
-          }(rr.state.doc.toString(), Zr.text);
-          null !== Wr && rr.dispatch({
-            changes: Wr,
-            userEvent: Zr.placed ? "input" : void 0
+          }(ff.state.doc.toString(), nf.text);
+          null !== tf && ff.dispatch({
+            changes: tf,
+            userEvent: nf.placed ? "input" : void 0
           })
         }
         const {
-          doc: dr
-        } = rr.state, Rr = dr.line(Math.min(Math.max(xr.line, 1), dr.lines)), gr = Rr.from + Math.min(null !== (mr = xr.column) && void 0 !== mr ? mr : 0, Rr.length);
-        rr.dispatch({
+          doc: Ef
+        } = ff.state, af = Ef.line(Math.min(Math.max(ef.line, 1), Ef.lines)), df = af.from + Math.min(null !== (bf = ef.column) && void 0 !== bf ? bf : 0, af.length);
+        ff.dispatch({
           selection: {
-            anchor: gr
+            anchor: df
           },
-          effects: Vr.c.scrollIntoView(gr, {
+          effects: Lf.b.scrollIntoView(df, {
             y: "center"
           }),
-          userEvent: null !== Zr && void 0 !== Zr && Zr.placed ? "select" : void 0
-        }), !1 !== (null === Zr || void 0 === Zr ? void 0 : Zr.focused) && rr.focus()
+          userEvent: null !== nf && void 0 !== nf && nf.placed ? "select" : void 0
+        }), !1 !== (null === nf || void 0 === nf ? void 0 : nf.focused) && ff.focus()
       };
-      return (0, Qr.e)("CodeEditorGoToLine", (Wr => {
-        or.current = Wr, mr(rr.current)
-      })), (0, Qr.e)("CodeEditorKeepEdits", (() => {
-        const mr = rr.current;
-        if (null === mr || !mr.dom.isConnected || null === Wr) return;
+      return (0, kf.e)("CodeEditorGoToLine", (tf => {
+        If.current = tf, bf(ff.current)
+      })), (0, kf.e)("CodeEditorKeepEdits", (() => {
+        const bf = ff.current;
+        if (null === bf || !bf.dom.isConnected || null === tf) return;
         const {
-          doc: xr,
-          selection: Vr
-        } = mr.state, {
-          head: Zr
-        } = Vr.main, dr = xr.lineAt(Zr), Rr = {
-          text: (0, Cr.k)(mr.state).length > 0 ? xr.toString() : null,
+          doc: ef,
+          selection: Lf
+        } = bf.state, {
+          head: nf
+        } = Lf.main, Ef = ef.lineAt(nf), af = {
+          text: (0, Bf.m)(bf.state).length > 0 ? ef.toString() : null,
           at: performance.now(),
-          focused: mr.hasFocus,
-          placed: jr(mr.state)
+          focused: bf.hasFocus,
+          placed: tt(bf.state)
         };
-        or.current = {
-          path: Wr,
-          line: dr.number,
-          column: Zr - dr.from,
-          pn: Rr
+        If.current = {
+          path: tf,
+          line: Ef.number,
+          column: nf - Ef.from,
+          ls: af
         }
-      })), rr => {
-        var xr;
-        const Vr = or.current;
-        !1 === (null === Vr || void 0 === Vr || null === (xr = Vr.pn) || void 0 === xr ? void 0 : xr.focused) && Vr.path === Wr || rr.focus(), mr(rr)
+      })), ff => {
+        var ef;
+        const Lf = If.current;
+        !1 === (null === Lf || void 0 === Lf || null === (ef = Lf.ls) || void 0 === ef ? void 0 : ef.focused) && Lf.path === tf || ff.focus(), bf(ff)
       }
     }
-    var oW = or(4904),
-      mW = or(1329);
+    var et = If(4856),
+      Lt = If(1379);
 
-    function xW(rr, Wr) {
+    function nt(ff, tf) {
       const {
-        t: or
-      } = (0, mW.v)();
-      (0, Qr.e)("CodeEditorInsertText", (mr => {
+        t: If
+      } = (0, Lt.B)();
+      (0, kf.e)("CodeEditorInsertText", (bf => {
         let {
-          text: xr,
-          focus: Vr
-        } = mr;
-        const Zr = rr.current,
-          dr = null !== Zr && void 0 !== Zr && Zr.dom.isConnected ? function(rr, Wr) {
-            if (!jr(rr)) return null;
+          text: ef,
+          focus: Lf
+        } = bf;
+        const nf = ff.current,
+          Ef = null !== nf && void 0 !== nf && nf.dom.isConnected ? function(ff, tf) {
+            if (!tt(ff)) return null;
             const {
-              from: or,
-              to: mr
-            } = rr.selection.main, xr = or + Wr.length;
+              from: If,
+              to: bf
+            } = ff.selection.main, ef = If + tf.length;
             return {
               changes: {
-                from: or,
-                to: mr,
-                insert: Wr
+                from: If,
+                to: bf,
+                insert: tf
               },
               selection: {
-                anchor: xr
+                anchor: ef
               },
-              effects: [fr.i.scrollIntoView(xr, {
+              effects: [Yf.f.scrollIntoView(ef, {
                 y: "center"
-              }), Yr.of({
-                from: or,
-                to: xr
+              }), gf.of({
+                from: If,
+                to: ef
               })],
               userEvent: "input"
             }
-          }(Zr.state, xr) : null;
-        null !== Zr && null !== dr ? (Zr.dispatch(dr), Vr && Zr.focus(), setTimeout((() => {
-          Zr.dom.isConnected && Zr.dispatch({
-            effects: Yr.of(null)
+          }(nf.state, ef) : null;
+        null !== nf && null !== Ef ? (nf.dispatch(Ef), Lf && nf.focus(), setTimeout((() => {
+          nf.dom.isConnected && nf.dispatch({
+            effects: gf.of(null)
           })
-        }), 1500)) : (0, oW.f)(xr).then((() => {
-          Wr({
-            message: or("codeEditorWorld:pickCopied", {
-              coords: xr
+        }), 1500)) : (0, et.f)(ef).then((() => {
+          tf({
+            message: If("codeEditorWorld:pickCopied", {
+              coords: ef
             }),
             type: "success"
           })
-        }), (rr => {
-          console.error("Pick could not copy the coordinates", rr), Wr({
-            message: or("codeEditorWorld:pickPlaceCursor", {
-              coords: xr
+        }), (ff => {
+          console.error("Pick could not copy the coordinates", ff), tf({
+            message: If("codeEditorWorld:pickPlaceCursor", {
+              coords: ef
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var VW = or(53261);
-    const ZW = "#e45649",
-      dW = "#383a42",
-      RW = "#696c77",
-      gW = "#986801",
-      XW = "#e5e5e6",
-      nW = "#fafafa",
-      SW = "#eaeaeb",
-      EW = "#526fff",
-      BW = fr.i.theme({
+    var Et = If(53290);
+    const dt = "#e45649",
+      ct = "#383a42",
+      st = "#696c77",
+      Dt = "#986801",
+      zt = "#e5e5e6",
+      ut = "#fafafa",
+      Xt = "#eaeaeb",
+      ot = "#526fff",
+      Ct = Yf.f.theme({
         "&": {
-          color: dW,
-          backgroundColor: nW
+          color: ct,
+          backgroundColor: ut
         },
         ".cm-content": {
-          caretColor: EW
+          caretColor: ot
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: EW
+          borderLeftColor: ot
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: dW
+          color: ct
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: nW,
-          color: RW,
+          backgroundColor: ut,
+          color: st,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: XW
+          backgroundColor: zt
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: SW
+          backgroundColor: Xt
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: SW,
-          borderBottomColor: SW
+          borderTopColor: Xt,
+          borderBottomColor: Xt
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: XW,
-            color: dW
+            backgroundColor: zt,
+            color: ct
           }
         }
       }, {
         dark: !1
       }),
-      NW = tr.c.define([{
-        tag: VW.k.keyword,
+      wt = mf.e.define([{
+        tag: Et.l.keyword,
         color: "#a626a4"
       }, {
-        tag: [VW.k.name, VW.k.deleted, VW.k.character, VW.k.propertyName, VW.k.macroName],
-        color: ZW
+        tag: [Et.l.name, Et.l.deleted, Et.l.character, Et.l.propertyName, Et.l.macroName],
+        color: dt
       }, {
-        tag: [VW.k.function(VW.k.variableName), VW.k.labelName],
+        tag: [Et.l.function(Et.l.variableName), Et.l.labelName],
         color: "#4078f2"
       }, {
-        tag: [VW.k.color, VW.k.constant(VW.k.name), VW.k.standard(VW.k.name)],
-        color: gW
+        tag: [Et.l.color, Et.l.constant(Et.l.name), Et.l.standard(Et.l.name)],
+        color: Dt
       }, {
-        tag: [VW.k.definition(VW.k.name), VW.k.separator],
-        color: dW
+        tag: [Et.l.definition(Et.l.name), Et.l.separator],
+        color: ct
       }, {
-        tag: [VW.k.typeName, VW.k.className, VW.k.number, VW.k.changed, VW.k.annotation, VW.k.modifier, VW.k.self, VW.k.namespace],
+        tag: [Et.l.typeName, Et.l.className, Et.l.number, Et.l.changed, Et.l.annotation, Et.l.modifier, Et.l.self, Et.l.namespace],
         color: "#c18401"
       }, {
-        tag: [VW.k.operator, VW.k.operatorKeyword, VW.k.url, VW.k.escape, VW.k.regexp, VW.k.link, VW.k.special(VW.k.string)],
+        tag: [Et.l.operator, Et.l.operatorKeyword, Et.l.url, Et.l.escape, Et.l.regexp, Et.l.link, Et.l.special(Et.l.string)],
         color: "#0184bc"
       }, {
-        tag: [VW.k.meta, VW.k.comment],
-        color: RW
+        tag: [Et.l.meta, Et.l.comment],
+        color: st
       }, {
-        tag: VW.k.strong,
+        tag: Et.l.strong,
         fontWeight: "bold"
       }, {
-        tag: VW.k.emphasis,
+        tag: Et.l.emphasis,
         fontStyle: "italic"
       }, {
-        tag: VW.k.strikethrough,
+        tag: Et.l.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: VW.k.link,
-        color: RW,
+        tag: Et.l.link,
+        color: st,
         textDecoration: "underline"
       }, {
-        tag: VW.k.heading,
+        tag: Et.l.heading,
         fontWeight: "bold",
-        color: ZW
+        color: dt
       }, {
-        tag: [VW.k.atom, VW.k.bool, VW.k.special(VW.k.variableName)],
-        color: gW
+        tag: [Et.l.atom, Et.l.bool, Et.l.special(Et.l.variableName)],
+        color: Dt
       }, {
-        tag: [VW.k.processingInstruction, VW.k.string, VW.k.inserted],
+        tag: [Et.l.processingInstruction, Et.l.string, Et.l.inserted],
         color: "#50a14f"
       }, {
-        tag: VW.k.invalid,
+        tag: Et.l.invalid,
         color: "#000000"
       }]),
-      UW = [BW, (0, tr.pb)(NW)];
-    var zW = or(40736),
-      DW = or(53382);
-    const pW = Vr.h.define(),
-      KW = Vr.i.define({
+      Ut = [Ct, (0, mf.kb)(wt)];
+    var Jt = If(40739),
+      rt = If(53419);
+    const Tt = Lf.e.define(),
+      Ot = Lf.g.define({
         create: () => !1,
-        update(rr, Wr) {
-          for (const or of Wr.effects) or.is(pW) && (rr = or.value);
-          return rr
+        update(ff, tf) {
+          for (const If of tf.effects) If.is(Tt) && (ff = If.value);
+          return ff
         }
       }),
-      LW = [{
+      kt = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,165 +464,165 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function lW(rr, Wr) {
-      return [KW, Vr.j.fromClass(class {
-        constructor(rr) {
-          this.view = rr, this.onDown = rr => {
-            const Wr = rr.target instanceof Element && null !== rr.target.closest(".cm-tooltip");
-            0 !== rr.button || Wr || this.view.state.field(KW) || this.view.dispatch({
-              effects: pW.of(!0)
+    function Kt(ff, tf) {
+      return [Ot, Lf.h.fromClass(class {
+        constructor(ff) {
+          this.view = ff, this.onDown = ff => {
+            const tf = ff.target instanceof Element && null !== ff.target.closest(".cm-tooltip");
+            0 !== ff.button || tf || this.view.state.field(Ot) || this.view.dispatch({
+              effects: Tt.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(KW) && this.view.dispatch({
-              effects: pW.of(!1)
+            this.view.state.field(Ot) && this.view.dispatch({
+              effects: Tt.of(!1)
             })
-          }, rr.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, ff.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), Vr.s.compute(["selection", KW], (or => function(rr, Wr, or) {
-        const mr = rr.selection.main;
-        return mr.empty || rr.field(KW) || rr.sliceDoc(mr.from, mr.to).trim().length < 2 ? null : {
-          pos: mr.from,
+      }), Lf.k.compute(["selection", Ot], (If => function(ff, tf, If) {
+        const bf = ff.selection.main;
+        return bf.empty || ff.field(Ot) || ff.sliceDoc(bf.from, bf.to).trim().length < 2 ? null : {
+          pos: bf.from,
           above: !0,
-          create: rr => {
-            const mr = document.createElement("div");
-            mr.className = "CodeSelectionActions", mr.setAttribute("role", "toolbar"), mr.setAttribute("aria-label", "AI Helper: picked code");
+          create: ff => {
+            const bf = document.createElement("div");
+            bf.className = "CodeSelectionActions", bf.setAttribute("role", "toolbar"), bf.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: xr,
-                label: Vr
+                action: ef,
+                label: Lf
               }
-              of LW) {
-              if (!or && "explain" !== xr) continue;
-              const Zr = document.createElement("button");
-              Zr.type = "button", Zr.textContent = Vr, "change" !== xr && (Zr.title = DW.e, Zr.dataset.asksAi = "true"), Zr.addEventListener("mousedown", (rr => {
-                rr.preventDefault()
-              })), Zr.addEventListener("click", (() => {
-                const or = rr.state.selection.main;
-                if (or.empty) return;
-                const mr = {
-                  action: xr,
-                  path: Wr,
-                  fromLine: rr.state.doc.lineAt(or.from).number,
-                  toLine: rr.state.doc.lineAt(or.to > or.from && rr.state.doc.lineAt(or.to).from === or.to ? or.to - 1 : or.to).number,
-                  text: rr.state.sliceDoc(or.from, or.to)
+              of kt) {
+              if (!If && "explain" !== ef) continue;
+              const nf = document.createElement("button");
+              nf.type = "button", nf.textContent = Lf, "change" !== ef && (nf.title = rt.c, nf.dataset.asksAi = "true"), nf.addEventListener("mousedown", (ff => {
+                ff.preventDefault()
+              })), nf.addEventListener("click", (() => {
+                const If = ff.state.selection.main;
+                if (If.empty) return;
+                const bf = {
+                  action: ef,
+                  path: tf,
+                  fromLine: ff.state.doc.lineAt(If.from).number,
+                  toLine: ff.state.doc.lineAt(If.to > If.from && ff.state.doc.lineAt(If.to).from === If.to ? If.to - 1 : If.to).number,
+                  text: ff.state.sliceDoc(If.from, If.to)
                 };
-                kr.l.Un("WorldCodeAiSelection", mr), rr.dispatch({
+                Vf.f.Os("WorldCodeAiSelection", bf), ff.dispatch({
                   selection: {
-                    anchor: or.to
+                    anchor: If.to
                   }
                 })
-              })), mr.appendChild(Zr)
+              })), bf.appendChild(nf)
             }
             return {
-              dom: mr
+              dom: bf
             }
           }
         }
-      }(or, rr, Wr)))]
+      }(If, ff, tf)))]
     }
 
-    function QW(rr, Wr, or) {
-      const mr = or || "\n",
-        xr = rr.getSourceFile(Wr);
-      (null === xr || void 0 === xr ? void 0 : xr.text) !== mr && (xr && rr.deleteFile(Wr), rr.createFile(Wr, mr))
+    function lt(ff, tf, If) {
+      const bf = If || "\n",
+        ef = ff.getSourceFile(tf);
+      (null === ef || void 0 === ef ? void 0 : ef.text) !== bf && (ef && ff.deleteFile(tf), ff.createFile(tf, bf))
     }
-    const FW = new WeakMap;
+    const Bt = new WeakMap;
 
-    function aW(rr, Wr) {
-      let or;
-      const mr = new Map;
-      return xr => {
-        var Vr, Zr, dr;
-        null === (Vr = or) || void 0 === Vr || Vr.disconnect(), or = new AW;
-        const Rr = or.whenVisible,
-          gr = rr.languageService.getCompletionsAtPosition(Wr, xr.pos, {}),
-          Xr = rr.getSourceFile(Wr);
-        if (!gr) return {
-          from: xr.pos,
+    function Qt(ff, tf) {
+      let If;
+      const bf = new Map;
+      return ef => {
+        var Lf, nf, Ef;
+        null === (Lf = If) || void 0 === Lf || Lf.disconnect(), If = new At;
+        const af = If.whenVisible,
+          df = ff.languageService.getCompletionsAtPosition(tf, ef.pos, {}),
+          sf = ff.getSourceFile(tf);
+        if (!df) return {
+          from: ef.pos,
           options: []
         };
-        let nr = null !== (Zr = null === (dr = gr.optionalReplacementSpan) || void 0 === dr ? void 0 : dr.start) && void 0 !== Zr ? Zr : xr.pos;
-        if (!gr.optionalReplacementSpan) {
-          const rr = xr.state.doc.sliceString(0, xr.pos);
-          for (; nr > 0 && /[\w$]/.test(rr[nr - 1]);) nr--
+        let Df = null !== (nf = null === (Ef = df.optionalReplacementSpan) || void 0 === Ef ? void 0 : Ef.start) && void 0 !== nf ? nf : ef.pos;
+        if (!df.optionalReplacementSpan) {
+          const ff = ef.state.doc.sliceString(0, ef.pos);
+          for (; Df > 0 && /[\w$]/.test(ff[Df - 1]);) Df--
         }
-        const Sr = gr.entries.filter((rr => rr.kind !== Nr().ScriptElementKind.warning));
+        const zf = df.entries.filter((ff => ff.kind !== of().ScriptElementKind.warning));
         return {
-          from: nr,
-          options: Sr.map((or => {
-            var Vr, Zr, dr, gr;
-            const Sr = null !== (Vr = null === (Zr = or.replacementSpan) || void 0 === Zr ? void 0 : Zr.start) && void 0 !== Vr ? Vr : nr,
-              Er = or.replacementSpan ? or.replacementSpan.start + or.replacementSpan.length : xr.pos,
-              Br = null !== (dr = or.insertText) && void 0 !== dr ? dr : or.name;
-            let Ur;
-            const zr = () => (Ur || rr.getSourceFile(Wr) !== Xr || (Ur = rr.languageService.getCompletionEntryDetails(Wr, xr.pos, or.name, {}, or.source, {}, or.data)), Ur),
-              Dr = {
-                label: or.name,
+          from: Df,
+          options: zf.map((If => {
+            var Lf, nf, Ef, df;
+            const zf = null !== (Lf = null === (nf = If.replacementSpan) || void 0 === nf ? void 0 : nf.start) && void 0 !== Lf ? Lf : Df,
+              uf = If.replacementSpan ? If.replacementSpan.start + If.replacementSpan.length : ef.pos,
+              Xf = null !== (Ef = If.insertText) && void 0 !== Ef ? Ef : If.name;
+            let Cf;
+            const wf = () => (Cf || ff.getSourceFile(tf) !== sf || (Cf = ff.languageService.getCompletionEntryDetails(tf, ef.pos, If.name, {}, If.source, {}, If.data)), Cf),
+              Uf = {
+                label: If.name,
                 info: () => {
-                  var rr;
-                  const Wr = Nr().displayPartsToString(null === (rr = zr()) || void 0 === rr ? void 0 : rr.documentation);
-                  return Wr ? document.createTextNode(Wr) : null
+                  var ff;
+                  const tf = of().displayPartsToString(null === (ff = wf()) || void 0 === ff ? void 0 : ff.documentation);
+                  return tf ? document.createTextNode(tf) : null
                 },
-                apply: rr => {
-                  rr.dispatch({
+                apply: ff => {
+                  ff.dispatch({
                     changes: {
-                      from: Sr,
-                      to: Er,
-                      insert: Br
+                      from: zf,
+                      to: uf,
+                      insert: Xf
                     },
                     selection: {
-                      anchor: Sr + Br.length
+                      anchor: zf + Xf.length
                     }
                   })
                 }
               };
-            return FW.set(Dr, {
-              details: zr,
-              whenVisible: Rr,
-              knownType: mr,
-              typeKey: `${or.name}\0${null!==(gr=or.source)&&void 0!==gr?gr:""}`
-            }), Dr
+            return Bt.set(Uf, {
+              details: wf,
+              whenVisible: af,
+              knownType: bf,
+              typeKey: `${If.name}\0${null!==(df=If.source)&&void 0!==df?df:""}`
+            }), Uf
           }))
         }
       }
     }
-    const CW = {
+    const Yt = {
       position: 80,
-      render(rr) {
-        const Wr = FW.get(rr);
-        if (!Wr) return null;
-        const or = document.createElement("span");
-        return or.className = "cm-completionDetail", or.textContent = Wr.knownType.get(Wr.typeKey) || "\xa0", Wr.whenVisible(or, (() => {
-          const rr = Wr.details();
-          if (rr) {
-            const mr = Nr().displayPartsToString(rr.displayParts);
-            Wr.knownType.set(Wr.typeKey, mr), or.textContent = mr || "\xa0"
+      render(ff) {
+        const tf = Bt.get(ff);
+        if (!tf) return null;
+        const If = document.createElement("span");
+        return If.className = "cm-completionDetail", If.textContent = tf.knownType.get(tf.typeKey) || "\xa0", tf.whenVisible(If, (() => {
+          const ff = tf.details();
+          if (ff) {
+            const bf = of().displayPartsToString(ff.displayParts);
+            tf.knownType.set(tf.typeKey, bf), If.textContent = bf || "\xa0"
           }
-        })), or
+        })), If
       }
     };
-    class AW {
+    class At {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((rr => {
-          for (const mr of rr) {
-            var Wr, or;
-            if (mr.isIntersecting) null === (Wr = this.observer) || void 0 === Wr || Wr.unobserve(mr.target), null === (or = this.callbacks.get(mr.target)) || void 0 === or || or()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ff => {
+          for (const bf of ff) {
+            var tf, If;
+            if (bf.isIntersecting) null === (tf = this.observer) || void 0 === tf || tf.unobserve(bf.target), null === (If = this.callbacks.get(bf.target)) || void 0 === If || If()
           }
-        })), this.whenVisible = (rr, Wr) => {
-          this.observer ? (this.callbacks.set(rr, Wr), this.observer.observe(rr)) : Wr()
+        })), this.whenVisible = (ff, tf) => {
+          this.observer ? (this.callbacks.set(ff, tf), this.observer.observe(ff)) : tf()
         }
       }
       disconnect() {
-        var rr;
-        null === (rr = this.observer) || void 0 === rr || rr.disconnect()
+        var ff;
+        null === (ff = this.observer) || void 0 === ff || ff.disconnect()
       }
     }
-    var fW = or(1425);
-    const wW = new Set(["(", "{", "[", "<"]),
-      OW = new Set([")", "}", "]", ">"]),
-      kW = {
+    var St = If(1474);
+    const Vt = new Set(["(", "{", "[", "<"]),
+      jt = new Set([")", "}", "]", ">"]),
+      Rt = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -630,170 +630,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function hW(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function Pt(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function or(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const mr = [];
-        for (const xr of rr) {
-          let rr;
-          rr = "punctuation" === xr.kind ? kW.text : "parameterName" === xr.kind ? kW.parameterName : Wr, mr.push({
-            str: xr.text,
+      function If(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const bf = [];
+        for (const ef of ff) {
+          let ff;
+          ff = "punctuation" === ef.kind ? Rt.text : "parameterName" === ef.kind ? Rt.parameterName : tf, bf.push({
+            str: ef.text,
             style: {
-              color: rr,
-              opacity: or ? .5 : void 0
+              color: ff,
+              opacity: If ? .5 : void 0
             }
           })
         }
-        return mr
+        return bf
       }
-      const mr = [];
-      if (mr.push(...or(rr.prefixDisplayParts, kW.text)), rr.parameters.length > 0) {
-        mr.push("\n");
-        for (let xr = 0; xr < rr.parameters.length; xr++) {
-          const Vr = rr.parameters[xr];
-          mr.push("\t"), mr.push(...or(Vr.displayParts, kW.parameter, null !== Wr && xr !== Wr)), mr.push("\n")
+      const bf = [];
+      if (bf.push(...If(ff.prefixDisplayParts, Rt.text)), ff.parameters.length > 0) {
+        bf.push("\n");
+        for (let ef = 0; ef < ff.parameters.length; ef++) {
+          const Lf = ff.parameters[ef];
+          bf.push("\t"), bf.push(...If(Lf.displayParts, Rt.parameter, null !== tf && ef !== tf)), bf.push("\n")
         }
       }
-      return mr.push(...or(rr.suffixDisplayParts, kW.suffix)), rr.documentation && (mr.push("\n\n"), mr.push(...or(rr.documentation, kW.docs))), mr
+      return bf.push(...If(ff.suffixDisplayParts, Rt.suffix)), ff.documentation && (bf.push("\n\n"), bf.push(...If(ff.documentation, Rt.docs))), bf
     }
-    var cW = function(rr) {
-      return rr[rr.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", rr[rr.DuplicateIdentifier = 2300] = "DuplicateIdentifier", rr
-    }(cW || {});
-    const bW = new Set([cW.DuplicateIdentifier]),
-      GW = new Set([cW.VariableDefinedElsewhere]),
-      tW = new Set([]),
-      eW = "/index.js";
+    var yt = function(ff) {
+      return ff[ff.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ff[ff.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ff
+    }(yt || {});
+    const mt = new Set([yt.DuplicateIdentifier]),
+      ht = new Set([yt.VariableDefinedElsewhere]),
+      vt = new Set([]),
+      Nt = "/index.js";
 
-    function IW(rr) {
-      return "/" + rr
-    }
-
-    function vW(rr) {
-      return !!rr && ((0, Lr.o)(rr) || (0, Lr.m)(rr))
+    function Gt(ff) {
+      return "/" + ff
     }
 
-    function MW(rr, Wr, or) {
+    function Zt(ff) {
+      return !!ff && ((0, Tf.o)(ff) || (0, Tf.m)(ff))
+    }
+
+    function xt(ff, tf, If) {
       return () => {
-        let mr = [...Wr.languageService.getSemanticDiagnostics(or), ...Wr.languageService.getSyntacticDiagnostics(or)];
-        return mr = mr.filter((rr => !(0, Fr.E)(rr.start) && !(0, Fr.E)(rr.length) && !bW.has(rr.code))), rr || (mr = mr.filter((rr => !GW.has(rr.code)))), mr.map((rr => ({
-          from: rr.start,
-          to: rr.start + rr.length,
-          message: "string" === typeof rr.messageText ? rr.messageText : rr.messageText.messageText,
-          severity: tW.has(rr.code) ? "warning" : "error"
+        let bf = [...tf.languageService.getSemanticDiagnostics(If), ...tf.languageService.getSyntacticDiagnostics(If)];
+        return bf = bf.filter((ff => !(0, Kf.D)(ff.start) && !(0, Kf.D)(ff.length) && !mt.has(ff.code))), ff || (bf = bf.filter((ff => !ht.has(ff.code)))), bf.map((ff => ({
+          from: ff.start,
+          to: ff.start + ff.length,
+          message: "string" === typeof ff.messageText ? ff.messageText : ff.messageText.messageText,
+          severity: vt.has(ff.code) ? "warning" : "error"
         })))
       }
     }
 
-    function JW(rr) {
-      return Wr => {
-        const or = document.createElement("div");
-        or.className = "CodeEditorTooltip";
-        let mr = !1;
+    function it(ff) {
+      return tf => {
+        const If = document.createElement("div");
+        If.className = "CodeEditorTooltip";
+        let bf = !1;
         return queueMicrotask((() => {
-          mr || (dr.render((0, fW.jsx)(Sr.d, {
-            text: rr
-          }), or), Wr.requestMeasure())
+          bf || (Ef.render((0, St.jsx)(zf.d, {
+            text: ff
+          }), If), tf.requestMeasure())
         })), {
-          dom: or,
+          dom: If,
           destroy() {
-            mr = !0, queueMicrotask((() => {
-              dr.unmountComponentAtNode(or)
+            bf = !0, queueMicrotask((() => {
+              Ef.unmountComponentAtNode(If)
             }))
           }
         }
       }
     }
 
-    function qW(rr, Wr, or) {
-      return mr => {
-        var xr;
-        if (!Wr) return [];
-        const Vr = null === (xr = mr.selection.zS[0]) || void 0 === xr ? void 0 : xr.head;
-        if (void 0 === Vr) return [];
-        const Zr = rr.languageService.getSignatureHelpItems(or, Vr, {});
-        if (!Zr || !Zr.items.length) return [];
-        const dr = Zr.applicableSpan.start - Zr.items[0].prefixDisplayParts.map((rr => rr.text)).join("").length,
-          Rr = Zr.applicableSpan.start,
-          gr = mr.doc.lineAt(Vr),
-          Xr = gr.from,
-          nr = Math.min(gr.to, Vr);
-        let Sr, Er;
-        return dr < Xr ? (Sr = Xr, Er = nr) : (Sr = dr, Er = Rr), [{
-          pos: Sr,
-          end: Er,
+    function Mt(ff, tf, If) {
+      return bf => {
+        var ef;
+        if (!tf) return [];
+        const Lf = null === (ef = bf.selection.zD[0]) || void 0 === ef ? void 0 : ef.head;
+        if (void 0 === Lf) return [];
+        const nf = ff.languageService.getSignatureHelpItems(If, Lf, {});
+        if (!nf || !nf.items.length) return [];
+        const Ef = nf.applicableSpan.start - nf.items[0].prefixDisplayParts.map((ff => ff.text)).join("").length,
+          af = nf.applicableSpan.start,
+          df = bf.doc.lineAt(Lf),
+          sf = df.from,
+          Df = Math.min(df.to, Lf);
+        let zf, uf;
+        return Ef < sf ? (zf = sf, uf = Df) : (zf = Ef, uf = af), [{
+          pos: zf,
+          end: uf,
           above: !1,
-          create: JW(hW(Zr.items[0], Zr.argumentIndex))
+          create: it(Pt(nf.items[0], nf.argumentIndex))
         }]
       }
     }
 
-    function HW(rr, Wr) {
-      return (or, mr, xr) => {
-        const Vr = rr.languageService.getQuickInfoAtPosition(Wr, mr);
-        if (!Vr) return [];
-        const Zr = Vr.textSpan.start,
-          dr = Vr.textSpan.start + Vr.textSpan.length;
-        if (mr < Zr || mr >= dr) return [];
-        if (Vr.kind === Nr().ScriptElementKind.memberFunctionElement || Vr.kind === Nr().ScriptElementKind.variableElement && "declare" === Vr.kindModifiers) {
-          const rr = Vr.displayParts.findIndex((rr => "space" === rr.kind)); - 1 !== rr && (Vr.displayParts = Vr.displayParts.slice(rr));
-          const Wr = {
+    function Wt(ff, tf) {
+      return (If, bf, ef) => {
+        const Lf = ff.languageService.getQuickInfoAtPosition(tf, bf);
+        if (!Lf) return [];
+        const nf = Lf.textSpan.start,
+          Ef = Lf.textSpan.start + Lf.textSpan.length;
+        if (bf < nf || bf >= Ef) return [];
+        if (Lf.kind === of().ScriptElementKind.memberFunctionElement || Lf.kind === of().ScriptElementKind.variableElement && "declare" === Lf.kindModifiers) {
+          const ff = Lf.displayParts.findIndex((ff => "space" === ff.kind)); - 1 !== ff && (Lf.displayParts = Lf.displayParts.slice(ff));
+          const tf = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            or = Vr.displayParts.findIndex((rr => "punctuation" === rr.kind && "(" === rr.text)); - 1 !== or && (Wr.prefixDisplayParts = Vr.displayParts.slice(0, or + 1), Vr.displayParts = Vr.displayParts.slice(or + 1));
-          const mr = Vr.displayParts.findLastIndex((rr => "punctuation" === rr.kind && ")" === rr.text)); - 1 !== mr && (Wr.suffixDisplayParts = Vr.displayParts.slice(mr), Vr.displayParts = Vr.displayParts.slice(0, mr));
-          let xr = 0,
-            Rr = [];
-          for (const Zr of Vr.displayParts)
-            if (wW.has(Zr.text) ? xr++ : OW.has(Zr.text) && xr--, "lineBreak" !== Zr.kind) {
-              if ("space" === Zr.kind) {
-                if (0 === Rr.length) continue;
-                Rr.push({
+            If = Lf.displayParts.findIndex((ff => "punctuation" === ff.kind && "(" === ff.text)); - 1 !== If && (tf.prefixDisplayParts = Lf.displayParts.slice(0, If + 1), Lf.displayParts = Lf.displayParts.slice(If + 1));
+          const bf = Lf.displayParts.findLastIndex((ff => "punctuation" === ff.kind && ")" === ff.text)); - 1 !== bf && (tf.suffixDisplayParts = Lf.displayParts.slice(bf), Lf.displayParts = Lf.displayParts.slice(0, bf));
+          let ef = 0,
+            af = [];
+          for (const nf of Lf.displayParts)
+            if (Vt.has(nf.text) ? ef++ : jt.has(nf.text) && ef--, "lineBreak" !== nf.kind) {
+              if ("space" === nf.kind) {
+                if (0 === af.length) continue;
+                af.push({
                   kind: "space",
                   text: " "
                 })
-              } else Rr.push(Zr);
-              0 === xr && "," === Zr.text && (Wr.parameters.push({
-                displayParts: Rr
-              }), Rr = [])
-            } return Rr.length > 0 && Wr.parameters.push({
-            displayParts: Rr
-          }), Wr.documentation = Vr.documentation, [{
-            pos: Zr,
-            end: dr,
+              } else af.push(nf);
+              0 === ef && "," === nf.text && (tf.parameters.push({
+                displayParts: af
+              }), af = [])
+            } return af.length > 0 && tf.parameters.push({
+            displayParts: af
+          }), tf.documentation = Lf.documentation, [{
+            pos: nf,
+            end: Ef,
             above: !0,
-            create: JW(hW(Wr))
+            create: it(Pt(tf))
           }]
         }
-        const Rr = [];
-        for (const rr of Vr.displayParts) Rr.push({
-          str: rr.text,
+        const af = [];
+        for (const ff of Lf.displayParts) af.push({
+          str: ff.text,
           style: {
-            color: kW.text
+            color: Rt.text
           }
         });
-        if (Vr.documentation) {
-          Rr.push("\n\n");
-          for (const rr of Vr.documentation) Rr.push({
-            str: rr.text,
+        if (Lf.documentation) {
+          af.push("\n\n");
+          for (const ff of Lf.documentation) af.push({
+            str: ff.text,
             style: {
-              color: kW.docs
+              color: Rt.docs
             }
           })
         }
         return [{
-          pos: Zr,
-          end: dr,
+          pos: nf,
+          end: Ef,
           above: !0,
-          create: JW(Rr)
+          create: it(af)
         }]
       }
     }
-    const uW = {
+    const qt = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -812,210 +812,210 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Nr().SemicolonPreference.Insert
+      semicolons: of().SemicolonPreference.Insert
     };
-    const TW = Vr.h.define(),
-      YW = {
+    const gt = Lf.e.define(),
+      pt = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function sW(rr) {
+    function Ft(ff) {
       let {
-        isLobbyCode: Wr,
-        code: or,
-        onChange: dr,
-        canEditCode: Sr,
-        setTemporaryMessage: Br,
-        close: Fr,
-        showTooltips: Hr,
-        lightMode: ur,
-        collabState: Yr,
-        onRemoteDocChange: sr,
-        files: yr,
-        activePath: ir,
-        pluginName: jr,
-        pluginFile: rW,
-        pluginSource: oW,
-        setActiveDocReplacer: mW,
-        showAiHints: VW,
-        canAiChangeCode: ZW = Sr
-      } = rr;
-      const [dW, RW] = (0, Zr.useState)(null), gW = null === Yr || void 0 === Yr ? void 0 : Yr.version, XW = null === Yr || void 0 === Yr ? void 0 : Yr.clientID, nW = (0, Zr.useRef)({
-        isLobbyCode: Wr,
-        files: yr,
-        code: or,
-        activePath: ir
-      }), SW = (0, Zr.useRef)(sr);
-      SW.current = sr;
-      const EW = (0, Zr.useRef)(null),
-        BW = (0, Zr.useRef)(Yr);
-      BW.current = Yr;
-      const NW = (0, Zr.useRef)(null),
-        DW = (0, Zr.useRef)(null),
-        pW = (0, Zr.useRef)(null),
-        KW = (0, Zr.useRef)(Fr);
-      KW.current = Fr;
-      const LW = (0, Zr.useRef)(or);
-      LW.current = or;
-      const FW = (0, Zr.useRef)(oW);
-      FW.current = oW;
-      const AW = function(rr, Wr, or, mr) {
-        return or ? `/plugin-preview/${or}/${null!==mr&&void 0!==mr?mr:"index.ts"}` : rr ? IW(null !== Wr && void 0 !== Wr ? Wr : Kr.f) : eW
-      }(Wr, ir, jr, rW);
-      (0, Zr.useEffect)((() => {
+        isLobbyCode: tf,
+        code: If,
+        onChange: Ef,
+        canEditCode: zf,
+        setTemporaryMessage: Xf,
+        close: Kf,
+        showTooltips: Mf,
+        lightMode: Wf,
+        collabState: gf,
+        onRemoteDocChange: pf,
+        files: Ff,
+        activePath: Hf,
+        pluginName: tt,
+        pluginFile: It,
+        pluginSource: et,
+        setActiveDocReplacer: Lt,
+        showAiHints: Et,
+        canAiChangeCode: dt = zf
+      } = ff;
+      const [ct, st] = (0, nf.useState)(null), Dt = null === gf || void 0 === gf ? void 0 : gf.version, zt = null === gf || void 0 === gf ? void 0 : gf.clientID, ut = (0, nf.useRef)({
+        isLobbyCode: tf,
+        files: Ff,
+        code: If,
+        activePath: Hf
+      }), Xt = (0, nf.useRef)(pf);
+      Xt.current = pf;
+      const ot = (0, nf.useRef)(null),
+        Ct = (0, nf.useRef)(gf);
+      Ct.current = gf;
+      const wt = (0, nf.useRef)(null),
+        rt = (0, nf.useRef)(null),
+        Tt = (0, nf.useRef)(null),
+        Ot = (0, nf.useRef)(Kf);
+      Ot.current = Kf;
+      const kt = (0, nf.useRef)(If);
+      kt.current = If;
+      const Bt = (0, nf.useRef)(et);
+      Bt.current = et;
+      const At = function(ff, tf, If, bf) {
+        return If ? `/plugin-preview/${If}/${null!==bf&&void 0!==bf?bf:"index.ts"}` : ff ? Gt(null !== tf && void 0 !== tf ? tf : rf.f) : Nt
+      }(tf, Hf, tt, It);
+      (0, nf.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: rr,
-            files: Wr,
-            code: or,
-            activePath: mr
-          } = nW.current, xr = {
+            isLobbyCode: ff,
+            files: tf,
+            code: If,
+            activePath: bf
+          } = ut.current, ef = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: Nr().ModuleKind.ESNext,
-            moduleResolution: Nr().ModuleResolutionKind.Bundler,
-            target: Nr().ScriptTarget.ES2015,
+            module: of().ModuleKind.ESNext,
+            moduleResolution: of().ModuleResolutionKind.Bundler,
+            target: of().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(pr.e).map((rr => [rr.specifier, [rr.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(Jf.d).map((ff => [ff.specifier, [ff.typesVfsPath]])))
             }
-          }, Vr = new Map, Zr = [];
-          if (rr) {
-            const rr = null !== Wr && void 0 !== Wr ? Wr : {
-              [Kr.f]: or || "\n"
+          }, Lf = new Map, nf = [];
+          if (ff) {
+            const ff = null !== tf && void 0 !== tf ? tf : {
+              [rf.f]: If || "\n"
             };
-            for (const [Wr, or] of Object.entries(rr)) {
-              const rr = IW(Wr);
-              Vr.set(rr, or || "\n"), Zr.push(rr)
+            for (const [tf, If] of Object.entries(ff)) {
+              const ff = Gt(tf);
+              Lf.set(ff, If || "\n"), nf.push(ff)
             }
-            const xr = IW(null !== mr && void 0 !== mr ? mr : Kr.f);
-            Vr.has(xr) ? Vr.set(xr, or || "\n") : (Vr.set(xr, or || "\n"), Zr.push(xr)), Vr.set("/node_modules/@bloxd/index.d.ts", Xr.default), Zr.push("/node_modules/@bloxd/index.d.ts");
-            for (const Wr of Object.values(pr.e)) {
-              Vr.set(Wr.typesVfsPath, Wr.types), Zr.push(Wr.typesVfsPath);
-              for (const [rr, or] of Object.entries(Wr.files)) {
-                const mr = `/plugin-preview/${Wr.name}/${rr}`;
-                Vr.set(mr, or || "\n"), Zr.push(mr)
+            const ef = Gt(null !== bf && void 0 !== bf ? bf : rf.f);
+            Lf.has(ef) ? Lf.set(ef, If || "\n") : (Lf.set(ef, If || "\n"), nf.push(ef)), Lf.set("/node_modules/@bloxd/index.d.ts", sf.default), nf.push("/node_modules/@bloxd/index.d.ts");
+            for (const tf of Object.values(Jf.d)) {
+              Lf.set(tf.typesVfsPath, tf.types), nf.push(tf.typesVfsPath);
+              for (const [ff, If] of Object.entries(tf.files)) {
+                const bf = `/plugin-preview/${tf.name}/${ff}`;
+                Lf.set(bf, If || "\n"), nf.push(bf)
               }
             }
-          } else Vr.set(eW, or || "\n"), Zr.push(eW);
-          Vr.set("/globals.d.ts", rr ? gr.c : Rr.b), Vr.set("/lib.d.ts", nr.b), Zr.push("/globals.d.ts", "/lib.d.ts");
-          const dr = Er.d(Vr),
-            Sr = Er.f(dr, Zr, Nr(), xr);
-          RW({
-            Jn: Sr,
-            fsMap: Vr
+          } else Lf.set(Nt, If || "\n"), nf.push(Nt);
+          Lf.set("/globals.d.ts", ff ? df.d : af.e), Lf.set("/lib.d.ts", Df.d), nf.push("/globals.d.ts", "/lib.d.ts");
+          const Ef = uf.b(Lf),
+            zf = uf.f(Ef, nf, of(), ef);
+          st({
+            Ws: zf,
+            fsMap: Lf
           })
         }()
-      }), []), (0, Zr.useEffect)((() => {
-        var rr, mr;
-        if (!dW || !Wr) return;
+      }), []), (0, nf.useEffect)((() => {
+        var ff, bf;
+        if (!ct || !tf) return;
         const {
-          Jn: xr,
-          fsMap: Vr
-        } = dW;
-        if (function(rr, Wr, or) {
-            const mr = new Set;
-            for (const [xr, Vr] of Object.entries(or)) {
-              const or = IW(xr);
-              mr.add(or);
-              const Zr = Vr || "\n";
-              Wr.get(or) !== Zr && (Wr.set(or, Zr), QW(rr, or, Zr))
+          Ws: ef,
+          fsMap: Lf
+        } = ct;
+        if (function(ff, tf, If) {
+            const bf = new Set;
+            for (const [ef, Lf] of Object.entries(If)) {
+              const If = Gt(ef);
+              bf.add(If);
+              const nf = Lf || "\n";
+              tf.get(If) !== nf && (tf.set(If, nf), lt(ff, If, nf))
             }
-            for (const xr of [...Wr.keys()]) "/globals.d.ts" === xr || "/lib.d.ts" === xr || xr.startsWith("/node_modules/") || xr.startsWith("/plugin-preview/") || mr.has(xr) || (Wr.delete(xr), rr.getSourceFile(xr) && rr.deleteFile(xr))
-          }(xr, Vr, null !== yr && void 0 !== yr ? yr : {
-            [Kr.f]: or || "\n"
-          }), jr) return void QW(xr, AW, oW || "\n");
-        const Zr = null !== (rr = null === (mr = EW.current) || void 0 === mr ? void 0 : mr.state.doc.toString()) && void 0 !== rr ? rr : or;
-        QW(xr, AW, Zr || "\n")
-      }), [yr, ir, dW, jr, oW, AW, or, Wr]), (0, Zr.useEffect)((() => {
-        if (!dW) return;
+            for (const ef of [...tf.keys()]) "/globals.d.ts" === ef || "/lib.d.ts" === ef || ef.startsWith("/node_modules/") || ef.startsWith("/plugin-preview/") || bf.has(ef) || (tf.delete(ef), ff.getSourceFile(ef) && ff.deleteFile(ef))
+          }(ef, Lf, null !== Ff && void 0 !== Ff ? Ff : {
+            [rf.f]: If || "\n"
+          }), tt) return void lt(ef, At, et || "\n");
+        const nf = null !== (ff = null === (bf = ot.current) || void 0 === bf ? void 0 : bf.state.doc.toString()) && void 0 !== ff ? ff : If;
+        lt(ef, At, nf || "\n")
+      }), [Ff, Hf, ct, tt, et, At, If, tf]), (0, nf.useEffect)((() => {
+        if (!ct) return;
         const {
-          Jn: rr
-        } = dW;
-        QW(rr, AW, (jr ? oW : or) || "\n")
-      }), [or, jr, oW, AW, dW]), (0, Zr.useEffect)((() => () => {
-        DW.current && (DW.current(), DW.current = null)
-      }), []), (0, Zr.useEffect)((() => (mW(((rr, Wr) => {
-        if (jr) return !1;
-        const or = EW.current,
-          mr = BW.current,
-          xr = mr ? (0, Lr.z)(mr.docKey) : null;
-        if (!or || !mr || NW.current !== mr.clientID || rr !== xr) return !1;
-        const Vr = or.state.doc.toString();
-        return Vr !== Wr && or.dispatch({
+          Ws: ff
+        } = ct;
+        lt(ff, At, (tt ? et : If) || "\n")
+      }), [If, tt, et, At, ct]), (0, nf.useEffect)((() => () => {
+        rt.current && (rt.current(), rt.current = null)
+      }), []), (0, nf.useEffect)((() => (Lt(((ff, tf) => {
+        if (tt) return !1;
+        const If = ot.current,
+          bf = Ct.current,
+          ef = bf ? (0, Tf.u)(bf.docKey) : null;
+        if (!If || !bf || wt.current !== bf.clientID || ff !== ef) return !1;
+        const Lf = If.state.doc.toString();
+        return Lf !== tf && If.dispatch({
           changes: {
             from: 0,
-            to: Vr.length,
-            insert: Wr
+            to: Lf.length,
+            insert: tf
           }
         }), !0
       })), () => {
-        EW.current = null, NW.current = null, mW(null)
-      })), [mW, jr]);
-      const wW = Wr ? jr ? null : null !== ir && void 0 !== ir ? ir : Kr.f : zW.c,
-        OW = WW(EW, wW);
-      xW(EW, Br), (0, Qr.e)("FormatCode", (() => {
-        if (!dW || !EW.current || jr) return;
+        ot.current = null, wt.current = null, Lt(null)
+      })), [Lt, tt]);
+      const Vt = tf ? tt ? null : null !== Hf && void 0 !== Hf ? Hf : rf.f : Jt.b,
+        jt = bt(ot, Vt);
+      nt(ot, Xf), (0, kf.e)("FormatCode", (() => {
+        if (!ct || !ot.current || tt) return;
         const {
-          Jn: rr,
-          fsMap: or
-        } = dW, mr = rr.getSourceFile(AW).getFullText();
-        let xr = 0;
-        if (Wr && yr)
-          for (const [Wr, dr] of Object.entries(yr)) Wr !== (null !== ir && void 0 !== ir ? ir : Kr.f) && (xr += dr.length);
-        const Vr = function(rr, Wr, or, mr, xr) {
-          const Vr = rr.languageService.getFormattingEditsForDocument(mr, uW);
-          if (!Vr.length) return ar.b.error("Code is already formatted.");
-          Vr.sort(((rr, Wr) => Wr.span.start - rr.span.start));
-          let Zr = rr.getSourceFile(mr).getFullText();
-          for (const dr of Vr) Zr = Zr.slice(0, dr.span.start) + dr.zg + Zr.slice(dr.span.start + dr.span.length);
-          return Zr !== (or ? (0, lr.m)(Zr, xr) : (0, lr.j)(Zr)) ? ar.b.error("Formatting the code will go beyond the character limit.") : ar.b.value(Zr)
-        }(rr, 0, Wr, AW, xr);
-        if (Vr.isError()) return void Br({
-          message: Vr.asError().message,
+          Ws: ff,
+          fsMap: If
+        } = ct, bf = ff.getSourceFile(At).getFullText();
+        let ef = 0;
+        if (tf && Ff)
+          for (const [tf, Ef] of Object.entries(Ff)) tf !== (null !== Hf && void 0 !== Hf ? Hf : rf.f) && (ef += Ef.length);
+        const Lf = function(ff, tf, If, bf, ef) {
+          const Lf = ff.languageService.getFormattingEditsForDocument(bf, qt);
+          if (!Lf.length) return lf.b.error("Code is already formatted.");
+          Lf.sort(((ff, tf) => tf.span.start - ff.span.start));
+          let nf = ff.getSourceFile(bf).getFullText();
+          for (const Ef of Lf) nf = nf.slice(0, Ef.span.start) + Ef.ud + nf.slice(Ef.span.start + Ef.span.length);
+          return nf !== (If ? (0, Of.m)(nf, ef) : (0, Of.k)(nf)) ? lf.b.error("Formatting the code will go beyond the character limit.") : lf.b.value(nf)
+        }(ff, 0, tf, At, ef);
+        if (Lf.isError()) return void Xf({
+          message: Lf.asError().message,
           type: "warning"
         });
-        const Zr = Vr.getValue();
-        Zr && (EW.current.dispatch({
+        const nf = Lf.getValue();
+        nf && (ot.current.dispatch({
           changes: {
             from: 0,
-            to: mr.length,
-            insert: Zr
+            to: bf.length,
+            insert: nf
           },
           selection: {
-            anchor: Zr.length
+            anchor: nf.length
           }
-        }), QW(rr, AW, Zr), dr(Zr))
+        }), lt(ff, At, nf), Ef(nf))
       }));
-      const kW = (0, Zr.useMemo)((() => {
-        if (!dW) return [];
+      const Rt = (0, nf.useMemo)((() => {
+        if (!ct) return [];
         const {
-          Jn: rr,
-          fsMap: or
-        } = dW;
-        ! function(rr, Wr, or, mr) {
-          if (rr.getSourceFile(or)) return;
-          const xr = mr || "\n";
-          Wr.set(or, xr), rr.createFile(or, xr)
-        }(rr, or, AW, (jr ? FW.current : LW.current) || "\n");
-        const Zr = Wr && vW(jr ? null !== rW && void 0 !== rW ? rW : "index.ts" : ir),
-          dr = [(0, xr.e)({
+          Ws: ff,
+          fsMap: If
+        } = ct;
+        ! function(ff, tf, If, bf) {
+          if (ff.getSourceFile(If)) return;
+          const ef = bf || "\n";
+          tf.set(If, ef), ff.createFile(If, ef)
+        }(ff, If, At, (tt ? Bt.current : kt.current) || "\n");
+        const nf = tf && Zt(tt ? null !== It && void 0 !== It ? It : "index.ts" : Hf),
+          Ef = [(0, ef.d)({
             jsx: !1,
-            typescript: Zr
-          }), Vr.g.highest(Vr.c.domEventHandlers({
-            keydown: rr => "Escape" === rr.key ? (KW.current(), rr.stopPropagation(), !0) : (rr.stopPropagation(), !1)
-          })), (0, mr.c)({
-            override: [aW(rr, AW)],
-            addToOptions: [CW]
-          }), fr.o.fromClass(class {
-            constructor(rr) {
-              this.view = rr, this.timeout = null, this.scheduleParse()
+            typescript: nf
+          }), Lf.c.highest(Lf.b.domEventHandlers({
+            keydown: ff => "Escape" === ff.key ? (Ot.current(), ff.stopPropagation(), !0) : (ff.stopPropagation(), !1)
+          })), (0, bf.d)({
+            override: [Qt(ff, At)],
+            addToOptions: [Yt]
+          }), Yf.k.fromClass(class {
+            constructor(ff) {
+              this.view = ff, this.timeout = null, this.scheduleParse()
             }
-            update(rr) {
-              (rr.docChanged || rr.viewportChanged) && this.scheduleParse()
+            update(ff) {
+              (ff.docChanged || ff.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1023,215 +1023,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const rr = this.view.viewport.to;
-                (0, tr.qb)(this.view.state, rr) || (0, tr.U)(this.view, rr, er) || this.scheduleParse()
-              }), Ir))
+                const ff = this.view.viewport.to;
+                (0, mf.lb)(this.view.state, ff) || (0, mf.O)(this.view, ff, hf) || this.scheduleParse()
+              }), vf))
             }
-          }), ...Pr, Vr.c.lineWrapping, Vr.i.define({
-            create: qW(rr, Hr, AW),
-            update(Wr, or) {
-              const mr = or.effects.some((rr => rr.is(TW)));
-              return or.docChanged || or.selection || mr ? (QW(rr, AW, or.state.doc.toString()), qW(rr, Hr, AW)(or.state)) : Wr
+          }), ...ft, Lf.b.lineWrapping, Lf.g.define({
+            create: Mt(ff, Mf, At),
+            update(tf, If) {
+              const bf = If.effects.some((ff => ff.is(gt)));
+              return If.docChanged || If.selection || bf ? (lt(ff, At, If.state.doc.toString()), Mt(ff, Mf, At)(If.state)) : tf
             },
-            provide: rr => Vr.s.computeN([rr], (Wr => Wr.field(rr)))
-          }), (0, Vr.p)(HW(rr, AW)), (0, zr.e)(MW(Wr, rr, AW)), Vr.j.fromClass(class {
-            constructor(rr) {
-              this.view = rr, this.searchPanel = null
+            provide: ff => Lf.k.computeN([ff], (tf => tf.field(ff)))
+          }), (0, Lf.j)(Wt(ff, At)), (0, wf.d)(xt(tf, ff, At)), Lf.h.fromClass(class {
+            constructor(ff) {
+              this.view = ff, this.searchPanel = null
             }
-            update(rr) {
-              const Wr = rr.view.dom.querySelector(".cm-search");
-              if (Wr !== this.searchPanel) {
-                if (this.searchPanel = Wr, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (rr => {
-                  "Escape" === rr.key && (0, Ur.e)(this.view), rr.stopPropagation()
+            update(ff) {
+              const tf = ff.view.dom.querySelector(".cm-search");
+              if (tf !== this.searchPanel) {
+                if (this.searchPanel = tf, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (ff => {
+                  "Escape" === ff.key && (0, Cf.d)(this.view), ff.stopPropagation()
                 }))
               }
             }
           })];
-        VW && !jr && dr.push(lW(Wr ? null !== ir && void 0 !== ir ? ir : Kr.f : zW.c, ZW));
-        const Rr = BW.current;
-        if (Rr && !jr) {
-          dr.push(... function(rr, Wr, or, mr, xr) {
-            let Vr = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const Zr = (0, Lr.z)(or),
-              dr = fr.o.fromClass(class {
-                constructor(rr) {
-                  this.view = rr, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = kr.l.subscribe("codeCollab", (rr => {
-                    rr.docKey === Zr && rr.type === Lr.d.Updates && (rr.updates ? this.applyUpdates(rr.updates) : this.pull())
+        Et && !tt && Ef.push(Kt(tf ? null !== Hf && void 0 !== Hf ? Hf : rf.f : Jt.b, dt));
+        const af = Ct.current;
+        if (af && !tt) {
+          Ef.push(... function(ff, tf, If, bf, ef) {
+            let Lf = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const nf = (0, Tf.u)(If),
+              Ef = Yf.k.fromClass(class {
+                constructor(ff) {
+                  this.view = ff, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = Vf.f.subscribe("codeCollab", (ff => {
+                    ff.docKey === nf && ff.type === Tf.f.Updates && (ff.updates ? this.applyUpdates(ff.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(rr) {
-                  const Wr = JSON.parse(rr).map((rr => ({
-                    clientID: rr.clientID,
-                    changes: Ar.ChangeSet.fromJSON(rr.changes)
+                applyUpdates(ff) {
+                  const tf = JSON.parse(ff).map((ff => ({
+                    clientID: ff.clientID,
+                    changes: Qf.ChangeSet.fromJSON(ff.changes)
                   })));
-                  Wr.length > 0 && (this.view.dispatch((0, Cr.i)(this.view.state, Wr)), xr && xr(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  tf.length > 0 && (this.view.dispatch((0, Bf.j)(this.view.state, tf)), ef && ef(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(rr) {
-                  Vr && (rr.docChanged && this.push(), this.sendCursor())
+                update(ff) {
+                  Lf && (ff.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const rr = (0, Cr.k)(this.view.state);
-                  if (this.pushing || !rr.length) return;
-                  const Wr = Date.now() - this.lastPushTime;
-                  if (Wr < Gr) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const ff = (0, Bf.m)(this.view.state);
+                  if (this.pushing || !ff.length) return;
+                  const tf = Date.now() - this.lastPushTime;
+                  if (tf < yf) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), Gr - Wr)));
+                  }), yf - tf)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), cr);
-                  const or = (0, Cr.h)(this.view.state),
-                    xr = rr.map((rr => ({
-                      clientID: rr.clientID,
-                      changes: rr.changes.toJSON()
+                  }), Rf);
+                  const If = (0, Bf.i)(this.view.state),
+                    ef = ff.map((ff => ({
+                      clientID: ff.clientID,
+                      changes: ff.changes.toJSON()
                     }))),
-                    Vr = JSON.stringify(xr);
-                  Vr.length <= Lr.h ? wr.gameBridge.send("sendCodeCollab", {
-                    po: Lr.c.Push,
-                    Ko: Zr,
-                    Qo: or,
-                    Co: Vr
-                  }) : (0, hr.postJsonWithMetricsCookiesAndJsonResponse)(`${mr.gsUrl}/code/collab-push`, Or.j["collab-push"].toBuffer({
-                    gameNameWithVariation: mr.gameNameWithVariation,
-                    lobbyName: mr.lobbyName,
-                    docKey: Zr,
-                    version: or,
-                    updates: Vr
+                    Lf = JSON.stringify(ef);
+                  Lf.length <= Tf.h ? Af.gameBridge.send("sendCodeCollab", {
+                    JI: Tf.c.Push,
+                    rI: nf,
+                    TI: If,
+                    KI: Lf
+                  }) : (0, jf.postJsonWithMetricsCookiesAndJsonResponse)(`${bf.gsUrl}/code/collab-push`, Sf.i["collab-push"].toBuffer({
+                    gameNameWithVariation: bf.gameNameWithVariation,
+                    lobbyName: bf.lobbyName,
+                    docKey: nf,
+                    version: If,
+                    updates: Lf
                   }), {
                     retries: 0
-                  }).catch((rr => {
-                    console.error("[CodeCollab] HTTP push failed", rr)
+                  }).catch((ff => {
+                    console.error("[CodeCollab] HTTP push failed", ff)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const rr = (0, Cr.h)(this.view.state);
-                  (0, hr.postJsonWithMetricsCookiesAndJsonResponse)(`${mr.gsUrl}/code/collab-pull`, Or.j["collab-pull"].toBuffer({
-                    gameNameWithVariation: mr.gameNameWithVariation,
-                    lobbyName: mr.lobbyName,
-                    docKey: Zr,
-                    fromVersion: rr
+                  const ff = (0, Bf.i)(this.view.state);
+                  (0, jf.postJsonWithMetricsCookiesAndJsonResponse)(`${bf.gsUrl}/code/collab-pull`, Sf.i["collab-pull"].toBuffer({
+                    gameNameWithVariation: bf.gameNameWithVariation,
+                    lobbyName: bf.lobbyName,
+                    docKey: nf,
+                    fromVersion: ff
                   }), {
                     retries: 1
-                  }).then((rr => {
-                    this.destroyed || (rr.fullDoc ? kr.l.Un("codeCollabRejoin", {
-                      docKey: Zr,
-                      doc: rr.fullDoc,
-                      version: rr.version
-                    }) : this.applyUpdates(rr.updates))
-                  })).catch((rr => {
-                    console.error("[CodeCollab] Pull failed", rr)
+                  }).then((ff => {
+                    this.destroyed || (ff.fullDoc ? Vf.f.Os("codeCollabRejoin", {
+                      docKey: nf,
+                      doc: ff.fullDoc,
+                      version: ff.version
+                    }) : this.applyUpdates(ff.updates))
+                  })).catch((ff => {
+                    console.error("[CodeCollab] Pull failed", ff)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const rr = Date.now();
-                  if (rr - this.lastCursorSent < br) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const ff = Date.now();
+                  if (ff - this.lastCursorSent < Pf) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), br)));
-                  this.lastCursorSent = rr;
-                  const Wr = this.view.state.selection.main;
-                  wr.gameBridge.send("sendCodeCollab", {
-                    po: Lr.c.Cursor,
-                    Ko: Zr,
-                    Oo: Wr.anchor,
-                    ko: Wr.head
+                  }), Pf)));
+                  this.lastCursorSent = ff;
+                  const tf = this.view.state.selection.main;
+                  Af.gameBridge.send("sendCodeCollab", {
+                    JI: Tf.c.Cursor,
+                    rI: nf,
+                    YI: tf.anchor,
+                    AI: tf.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, kr.l.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Vf.f.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, Cr.d)({
-              startVersion: rr,
-              clientID: Wr
-            }), dr]
-          }(gW, XW, Rr.docKey, Rr.httpConfig, (rr => {
-            var Wr;
-            null === (Wr = SW.current) || void 0 === Wr || Wr.call(SW, rr)
-          }), Sr));
-          const rr = function(rr, Wr) {
-            const or = (0, Lr.z)(rr);
+            return [(0, Bf.e)({
+              startVersion: ff,
+              clientID: tf
+            }), Ef]
+          }(Dt, zt, af.docKey, af.httpConfig, (ff => {
+            var tf;
+            null === (tf = Xt.current) || void 0 === tf || tf.call(Xt, ff)
+          }), zf));
+          const ff = function(ff, tf) {
+            const If = (0, Tf.u)(ff);
             return {
-              extensions: [Tr],
-              connect(rr) {
-                if (Wr) {
-                  const or = Wr.map((rr => Mr.of({
-                    playerId: rr.playerId,
-                    playerName: rr.playerName,
-                    colour: rr.colour,
-                    anchor: rr.anchor,
-                    head: rr.head,
+              extensions: [qf],
+              connect(ff) {
+                if (tf) {
+                  const If = tf.map((ff => Gf.of({
+                    playerId: ff.playerId,
+                    playerName: ff.playerName,
+                    colour: ff.colour,
+                    anchor: ff.anchor,
+                    head: ff.head,
                     lastMoved: Date.now()
                   })));
-                  or.length > 0 && rr.dispatch({
-                    effects: or
+                  If.length > 0 && ff.dispatch({
+                    effects: If
                   })
                 }
-                const mr = kr.l.subscribe("codeCollab", (Wr => {
-                    if (Wr.docKey === or)
-                      if (Wr.type === Lr.d.RemoteCursor) rr.dispatch({
-                        effects: Mr.of({
-                          playerId: Wr.playerId,
-                          playerName: Wr.playerName,
-                          colour: Wr.colour,
-                          anchor: Wr.anchor,
-                          head: Wr.head,
+                const bf = Vf.f.subscribe("codeCollab", (tf => {
+                    if (tf.docKey === If)
+                      if (tf.type === Tf.f.RemoteCursor) ff.dispatch({
+                        effects: Gf.of({
+                          playerId: tf.playerId,
+                          playerName: tf.playerName,
+                          colour: tf.colour,
+                          anchor: tf.anchor,
+                          head: tf.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (Wr.type === Lr.d.Presence) {
-                      const or = JSON.parse(Wr.peers),
-                        mr = new Set(or.map((rr => rr.playerId))),
-                        xr = rr.state.field(Tr),
-                        Vr = [];
-                      for (const [rr] of xr.cursors) mr.has(rr) || Vr.push(Jr.of(rr));
-                      Vr.length > 0 && rr.dispatch({
-                        effects: Vr
+                      else if (tf.type === Tf.f.Presence) {
+                      const If = JSON.parse(tf.peers),
+                        bf = new Set(If.map((ff => ff.playerId))),
+                        ef = ff.state.field(qf),
+                        Lf = [];
+                      for (const [ff] of ef.cursors) bf.has(ff) || Lf.push(Zf.of(ff));
+                      Lf.length > 0 && ff.dispatch({
+                        effects: Lf
                       })
                     }
                   })),
-                  xr = setInterval((() => {
-                    rr.dom.isConnected ? rr.dispatch({
-                      effects: qr.of(Date.now())
-                    }) : clearInterval(xr)
-                  }), vr);
+                  ef = setInterval((() => {
+                    ff.dom.isConnected ? ff.dispatch({
+                      effects: xf.of(Date.now())
+                    }) : clearInterval(ef)
+                  }), Nf);
                 return () => {
-                  kr.l.unsubscribe(mr), clearInterval(xr)
+                  Vf.f.unsubscribe(bf), clearInterval(ef)
                 }
               }
             }
-          }(Rr.docKey, Rr.existingCursors);
-          dr.push(...rr.extensions), pW.current = rr.connect
-        } else pW.current = null;
-        return dr
-      }), [Wr, dW, Hr, gW, XW, AW, ir, jr, rW, Sr, VW, ZW]);
-      if (!dW || !Yr && !jr) return (0, fW.jsx)("div", {
+          }(af.docKey, af.existingCursors);
+          Ef.push(...ff.extensions), Tt.current = ff.connect
+        } else Tt.current = null;
+        return Ef
+      }), [tf, ct, Mf, Dt, zt, At, Hf, tt, It, zf, Et, dt]);
+      if (!ct || !gf && !tt) return (0, St.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, fW.jsx)(Dr.d, {})
+        children: (0, St.jsx)(Uf.d, {})
       });
-      const hW = jr ? `plugin-${jr}-${null!==rW&&void 0!==rW?rW:"index.ts"}` : Yr ? `collab-${Yr.clientID}` : `local-${Wr}`;
-      return (0, fW.jsx)(Vr.m, {
-        value: jr ? null !== oW && void 0 !== oW ? oW : "" : or,
-        onChange: dr,
-        extensions: kW,
+      const Pt = tt ? `plugin-${tt}-${null!==It&&void 0!==It?It:"index.ts"}` : gf ? `collab-${gf.clientID}` : `local-${tf}`;
+      return (0, St.jsx)(Lf.i, {
+        value: tt ? null !== et && void 0 !== et ? et : "" : If,
+        onChange: Ef,
+        extensions: Rt,
         className: "CodeEditorContent",
-        theme: ur ? UW : "dark",
-        editable: Sr && !jr,
-        basicSetup: YW,
-        onCreateEditor: rr => {
-          var Wr;
-          EW.current = rr, NW.current = null !== (Wr = null === Yr || void 0 === Yr ? void 0 : Yr.clientID) && void 0 !== Wr ? Wr : null, OW(rr), DW.current && DW.current(), pW.current && (DW.current = pW.current(rr))
+        theme: Wf ? Ut : "dark",
+        editable: zf && !tt,
+        basicSetup: pt,
+        onCreateEditor: ff => {
+          var tf;
+          ot.current = ff, wt.current = null !== (tf = null === gf || void 0 === gf ? void 0 : gf.clientID) && void 0 !== tf ? tf : null, jt(ff), rt.current && rt.current(), Tt.current && (rt.current = Tt.current(ff))
         }
-      }, hW)
+      }, Pt)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

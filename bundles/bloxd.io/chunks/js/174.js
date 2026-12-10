@@ -1,888 +1,888 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  37165: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      g: () => Zr
+  37173: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef,
+      d: () => nf
     });
-    var mr = or(899),
-      xr = or(765),
-      Vr = or(37174);
+    var bf = If(929),
+      ef = If(791),
+      Lf = If(37179);
 
-    function Zr() {
-      var rr, Wr, or;
-      return null !== (rr = (0, mr.l)(null !== (Wr = null === (or = (0, xr.n)()) || void 0 === or ? void 0 : or.renderer) && void 0 !== Wr ? Wr : null, (0, xr.j)())) && void 0 !== rr ? rr : "unknown"
+    function nf() {
+      var ff, tf, If;
+      return null !== (ff = (0, bf.h)(null !== (tf = null === (If = (0, ef.o)()) || void 0 === If ? void 0 : If.renderer) && void 0 !== tf ? tf : null, (0, ef.k)())) && void 0 !== ff ? ff : "unknown"
     }
 
-    function dr(rr, Wr, or, mr, xr) {
-      const Zr = null === Wr ? "untimed" : `${Math.round(Wr)} ms`;
-      return `frames stalled, ${or}, gpu ${(0,Vr.b)(xr)}, blocking ${Zr}, drawn ${Math.round(rr)} ms apart, timers ${mr.timers}, timer gap ${Math.round(mr.longestGapMs)} ms`
+    function Ef(ff, tf, If, bf, ef) {
+      const nf = null === tf ? "untimed" : `${Math.round(tf)} ms`;
+      return `frames stalled, ${If}, gpu ${(0,Lf.d)(ef)}, blocking ${nf}, drawn ${Math.round(ff)} ms apart, timers ${bf.timers}, timer gap ${Math.round(bf.longestGapMs)} ms`
     }
   },
-  11519: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr,
-      f: () => Rr,
-      j: () => Zr,
-      l: () => Xr,
-      p: () => nr,
-      t: () => Er,
-      v: () => Sr
+  11489: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf,
+      d: () => af,
+      f: () => nf,
+      g: () => sf,
+      h: () => Df,
+      l: () => uf,
+      p: () => zf
     });
-    var mr = or(860),
-      xr = or(6364);
+    var bf = If(876),
+      ef = If(6368);
 
-    function Vr(rr) {
-      return Zr(rr) === mr.b.gameOrPluginOnPlayerAuthRejected.code
+    function Lf(ff) {
+      return nf(ff) === bf.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function Zr(rr) {
-      return "object" === typeof rr && null !== rr ? rr.code : void 0
+    function nf(ff) {
+      return "object" === typeof ff && null !== ff ? ff.code : void 0
     }
-    const dr = new Set([mr.b.failedConnectionArgs.code, mr.b.failedConnectionArgs2.code, mr.b.failedConnectionArgs4.code, mr.b.failedConnectionArgs5.code]);
+    const Ef = new Set([bf.c.failedConnectionArgs.code, bf.c.failedConnectionArgs2.code, bf.c.failedConnectionArgs4.code, bf.c.failedConnectionArgs5.code]);
 
-    function Rr(rr) {
-      return "refused" === (null === rr || void 0 === rr ? void 0 : rr.at) && dr.has(rr.code)
+    function af(ff) {
+      return "refused" === (null === ff || void 0 === ff ? void 0 : ff.at) && Ef.has(ff.code)
     }
-    let gr = 0;
+    let df = 0;
 
-    function Xr() {
-      return gr++, 1 === gr ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function nr(rr) {
-      var Wr;
-      return null !== (Wr = Object.keys(xr.d).find((Wr => xr.d[Wr] === rr))) && void 0 !== Wr ? Wr : null
+    function sf() {
+      return df++, 1 === df ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function Sr(rr) {
-      return "notWhitelisted" === rr ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function Df(ff) {
+      var tf;
+      return null !== (tf = Object.keys(ef.b).find((tf => ef.b[tf] === ff))) && void 0 !== tf ? tf : null
     }
-    const Er = {
+
+    function zf(ff) {
+      return "notWhitelisted" === ff ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const uf = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  39735: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      e: () => xr
+  39754: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      e: () => ef
     });
-    const mr = "renderer",
-      xr = "bloxdRenderer"
+    const bf = "renderer",
+      ef = "bloxdRenderer"
   },
-  37174: (rr, Wr, or) => {
-    function mr(rr) {
-      return String(rr).replace(/\d/g, (rr => String.fromCharCode(97 + Number(rr))))
+  37179: (ff, tf, If) => {
+    function bf(ff) {
+      return String(ff).replace(/\d/g, (ff => String.fromCharCode(97 + Number(ff))))
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      d: () => bf
     })
   },
-  39870: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Vr,
-      f: () => Zr
+  39898: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Lf,
+      d: () => nf
     });
-    var mr = or(39860);
-    const xr = ["boot", "core_ready", "joined"];
-    class Vr {
-      constructor(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.gap = rr, this.frames = Wr, this.onOver = or, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+    var bf = If(39887);
+    const ef = ["boot", "core_ready", "joined"];
+    class Lf {
+      constructor(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = ff, this.frames = tf, this.onOver = If, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
           this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
       }
       get open() {
         return null !== this.startMs && !this.over
       }
-      start(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
-        return null === this.startMs && !this.over && (this.startMs = rr, this.step = or, this.stepAtMs = rr, Wr || this.show(rr), !0)
+      start(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = ff, this.step = If, this.stepAtMs = ff, tf || this.show(ff), !0)
       }
-      reach(rr, Wr) {
-        !this.open || xr.indexOf(rr) <= xr.indexOf(this.step) || (this.step = rr, this.stepAtMs = Wr, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(Wr - this.visibleFromMs, 0), this.visibleFromMs = Wr, this.gap.restart(Wr)))
+      reach(ff, tf) {
+        !this.open || ef.indexOf(ff) <= ef.indexOf(this.step) || (this.step = ff, this.stepAtMs = tf, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(tf - this.visibleFromMs, 0), this.visibleFromMs = tf, this.gap.restart(tf)))
       }
-      pageShown(rr) {
-        this.open && null === this.visibleFromMs && this.show(rr)
+      pageShown(ff) {
+        this.open && null === this.visibleFromMs && this.show(ff)
       }
       done() {
         this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
       }
-      end(rr, Wr) {
-        var or, mr, xr, Vr;
-        const Zr = this.startMs;
-        if (null === Zr || this.over) return null;
-        const dr = null === this.visibleFromMs ? 0 : Math.max(Wr - this.visibleFromMs, 0);
-        if (this.visibleMs + dr < 2e3) return "hidden" !== rr ? this.done() : null !== this.visibleFromMs && (this.hide(Wr), this.hides++), null;
-        const Rr = null === this.visibleFromMs ? null : this.gap.seen(Wr),
-          gr = {
-            end: rr,
+      end(ff, tf) {
+        var If, bf, ef, Lf;
+        const nf = this.startMs;
+        if (null === nf || this.over) return null;
+        const Ef = null === this.visibleFromMs ? 0 : Math.max(tf - this.visibleFromMs, 0);
+        if (this.visibleMs + Ef < 2e3) return "hidden" !== ff ? this.done() : null !== this.visibleFromMs && (this.hide(tf), this.hides++), null;
+        const af = null === this.visibleFromMs ? null : this.gap.seen(tf),
+          df = {
+            end: ff,
             step: this.step,
-            stepVisibleMs: this.stepVisibleMs + dr,
-            visibleMs: this.visibleMs + dr,
-            waitedMs: Math.max(Wr - Zr, 0),
-            stepWaitedMs: Math.max(Wr - this.stepAtMs, 0),
+            stepVisibleMs: this.stepVisibleMs + Ef,
+            visibleMs: this.visibleMs + Ef,
+            waitedMs: Math.max(tf - nf, 0),
+            stepWaitedMs: Math.max(tf - this.stepAtMs, 0),
             hides: this.hides,
-            page: null === Rr ? "" : this.gap.words(!1, Wr),
-            seenMs: null !== (or = null === Rr || void 0 === Rr ? void 0 : Rr.spanMs) && void 0 !== or ? or : 0,
-            rafs: null !== (mr = null === Rr || void 0 === Rr ? void 0 : Rr.rafs) && void 0 !== mr ? mr : 0,
-            timers: null !== (xr = null === Rr || void 0 === Rr ? void 0 : Rr.timers) && void 0 !== xr ? xr : 0,
-            timerGapMs: null !== (Vr = null === Rr || void 0 === Rr ? void 0 : Rr.longestGapMs) && void 0 !== Vr ? Vr : 0
+            page: null === af ? "" : this.gap.words(!1, tf),
+            seenMs: null !== (If = null === af || void 0 === af ? void 0 : af.spanMs) && void 0 !== If ? If : 0,
+            rafs: null !== (bf = null === af || void 0 === af ? void 0 : af.rafs) && void 0 !== bf ? bf : 0,
+            timers: null !== (ef = null === af || void 0 === af ? void 0 : af.timers) && void 0 !== ef ? ef : 0,
+            timerGapMs: null !== (Lf = null === af || void 0 === af ? void 0 : af.longestGapMs) && void 0 !== Lf ? Lf : 0
           };
-        return this.done(), gr
+        return this.done(), df
       }
-      show(rr) {
-        this.visibleFromMs = rr, this.gap.restart(rr), this.frameId ??= this.frames.request(this.onFrame)
+      show(ff) {
+        this.visibleFromMs = ff, this.gap.restart(ff), this.frameId ??= this.frames.request(this.onFrame)
       }
-      hide(rr) {
+      hide(ff) {
         if (null === this.visibleFromMs) return;
-        const Wr = Math.max(rr - this.visibleFromMs, 0);
-        this.visibleMs += Wr, this.stepVisibleMs += Wr, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+        const tf = Math.max(ff - this.visibleFromMs, 0);
+        this.visibleMs += tf, this.stepVisibleMs += tf, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
       }
       stopFrames() {
         null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
       }
     }
 
-    function Zr(rr, Wr) {
-      const or = [
-        ["", `boot unshown, ${rr.step}, ended ${rr.end}`], ...Wr.matchmaking ? [
+    function nf(ff, tf) {
+      const If = [
+        ["", `boot unshown, ${ff.step}, ended ${ff.end}`], ...tf.matchmaking ? [
           [", ", "matchmaking"]
-        ] : [], ...Wr.pack ? [
+        ] : [], ...tf.pack ? [
           [", ", "pack"]
-        ] : [], ..."none" === Wr.videoAd ? [] : [
-          [", ", `ad:${Wr.videoAd}`]
+        ] : [], ..."none" === tf.videoAd ? [] : [
+          [", ", `ad:${tf.videoAd}`]
         ],
-        [", ", `step visible ${(0,mr.i)(rr.stepVisibleMs)}`],
-        [", ", `visible ${(0,mr.i)(rr.visibleMs)}`], ...rr.page.split(" ").filter((rr => "" !== rr)).map(((rr, Wr) => [0 === Wr ? ", " : " ", rr])), [", ", `waited ${(0,mr.i)(rr.waitedMs)}`], ...rr.hides > 0 ? [
+        [", ", `step visible ${(0,bf.k)(ff.stepVisibleMs)}`],
+        [", ", `visible ${(0,bf.k)(ff.visibleMs)}`], ...ff.page.split(" ").filter((ff => "" !== ff)).map(((ff, tf) => [0 === tf ? ", " : " ", ff])), [", ", `waited ${(0,bf.k)(ff.waitedMs)}`], ...ff.hides > 0 ? [
           [", ", "hid"]
         ] : []
       ];
-      return (0, mr.e)(or)
+      return (0, bf.i)(If)
     }
   },
-  39903: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Zr,
-      g: () => gr,
-      i: () => dr,
-      j: () => Vr
+  39915: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => nf,
+      f: () => df,
+      h: () => Ef,
+      l: () => Lf
     });
-    var mr = or(860),
-      xr = or(3107);
+    var bf = If(876),
+      ef = If(3130);
 
-    function Vr(rr) {
-      const Wr = rr.endsWith(mr.j);
+    function Lf(ff) {
+      const tf = ff.endsWith(bf.h);
       return {
-        text: (Wr ? rr.slice(0, -mr.j.length) : rr) || null,
-        dropsCache: Wr
+        text: (tf ? ff.slice(0, -bf.h.length) : ff) || null,
+        dropsCache: tf
       }
     }
-    const Zr = "Either your internet isn't working or this is a bug.";
+    const nf = "Either your internet isn't working or this is a bug.";
 
-    function dr(rr, Wr) {
-      const or = gr(rr);
-      return null !== or.name && "" === mr.b[or.name].text && null !== Wr ? Wr : or.reason
+    function Ef(ff, tf) {
+      const If = df(ff);
+      return null !== If.name && "" === bf.c[If.name].text && null !== tf ? tf : If.reason
     }
-    const Rr = "You were removed from the game.";
+    const af = "You were removed from the game.";
 
-    function gr(rr) {
-      var Wr;
-      let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Vr = null !== (Wr = Object.keys(mr.b).find((Wr => mr.b[Wr].code === rr))) && void 0 !== Wr ? Wr : null;
-      if (null === Vr) return {
-        code: rr,
-        name: Vr,
-        reason: null !== or && void 0 !== or ? or : `${Zr}\nCode: ${rr}`,
+    function df(ff) {
+      var tf;
+      let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Lf = null !== (tf = Object.keys(bf.c).find((tf => bf.c[tf].code === ff))) && void 0 !== tf ? tf : null;
+      if (null === Lf) return {
+        code: ff,
+        name: Lf,
+        reason: null !== If && void 0 !== If ? If : `${nf}\nCode: ${ff}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: dr,
-        canReconnect: gr = !1
-      } = mr.b[Vr], Xr = rr === mr.b.outdatedVersion.code || rr === mr.b.loadRecaptchaError.code;
+        text: Ef,
+        canReconnect: df = !1
+      } = bf.c[Lf], sf = ff === bf.c.outdatedVersion.code || ff === bf.c.loadRecaptchaError.code;
       return {
-        code: rr,
-        name: Vr,
-        reason: "" !== dr ? dr : null !== or && void 0 !== or ? or : rr === mr.b.gameOrPluginKick.code ? Rr : `Code: ${rr}`,
-        canReconnect: gr,
-        automaticallyReconnect: (0, xr.m)(rr),
-        requiresRefresh: Xr
+        code: ff,
+        name: Lf,
+        reason: "" !== Ef ? Ef : null !== If && void 0 !== If ? If : ff === bf.c.gameOrPluginKick.code ? af : `Code: ${ff}`,
+        canReconnect: df,
+        automaticallyReconnect: (0, ef.x)(ff),
+        requiresRefresh: sf
       }
     }
   },
-  39841: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      g: () => Xr,
-      h: () => Zr,
-      k: () => xr,
-      n: () => dr,
-      o: () => gr
+  39865: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => bf,
+      f: () => sf,
+      h: () => nf,
+      k: () => ef,
+      m: () => Ef,
+      o: () => df
     });
-    class mr extends Error {
+    class bf extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function xr(rr) {
-      return rr instanceof RangeError && /call stack/i.test(rr.message) || rr instanceof Error && "InternalError" === rr.name && /recursion/i.test(rr.message)
+    function ef(ff) {
+      return ff instanceof RangeError && /call stack/i.test(ff.message) || ff instanceof Error && "InternalError" === ff.name && /recursion/i.test(ff.message)
     }
-    const Vr = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const Lf = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Zr(rr) {
-      var Wr;
-      return rr instanceof WebAssembly.RuntimeError || rr instanceof mr || xr(rr) && Vr.test(null !== (Wr = rr.stack) && void 0 !== Wr ? Wr : "")
-    }
-
-    function dr(rr, Wr) {
-      if (Zr(rr)) throw rr;
-      console.error(Wr, rr)
+    function nf(ff) {
+      var tf;
+      return ff instanceof WebAssembly.RuntimeError || ff instanceof bf || ef(ff) && Lf.test(null !== (tf = ff.stack) && void 0 !== tf ? tf : "")
     }
 
-    function Rr(rr, Wr, or, xr, Vr) {
-      if (Wr % xr !== 0 || Wr + or > rr.byteLength) throw new mr(`${Vr}: ${or} bytes at ${Wr}, ${xr}-aligned, outside ${rr.byteLength} bytes of memory`)
+    function Ef(ff, tf) {
+      if (nf(ff)) throw ff;
+      console.error(tf, ff)
     }
 
-    function gr(rr, Wr, or, mr, xr) {
-      return 0 === or ? null : (Rr(Wr, or, mr * rr.BYTES_PER_ELEMENT, rr.BYTES_PER_ELEMENT, xr), new rr(Wr, or, mr))
+    function af(ff, tf, If, ef, Lf) {
+      if (tf % ef !== 0 || tf + If > ff.byteLength) throw new bf(`${Lf}: ${If} bytes at ${tf}, ${ef}-aligned, outside ${ff.byteLength} bytes of memory`)
     }
 
-    function Xr(rr, Wr, or, mr, xr) {
-      return 0 === Wr ? null : (Rr(rr, Wr, or, mr, xr), new DataView(rr, Wr, or))
+    function df(ff, tf, If, bf, ef) {
+      return 0 === If ? null : (af(tf, If, bf * ff.BYTES_PER_ELEMENT, ff.BYTES_PER_ELEMENT, ef), new ff(tf, If, bf))
+    }
+
+    function sf(ff, tf, If, bf, ef) {
+      return 0 === tf ? null : (af(ff, tf, If, bf, ef), new DataView(ff, tf, If))
     }
   },
-  39731: (rr, Wr, or) => {
-    or.d(Wr, {
-      A: () => cW,
-      Ab: () => nW,
-      Bb: () => Ir,
-      C: () => hW,
-      Cb: () => vr,
-      D: () => vW,
-      E: () => EW,
-      G: () => dW,
-      K: () => xW,
-      O: () => zW,
-      S: () => UW,
-      U: () => BW,
-      X: () => pW,
-      Y: () => KW,
-      Z: () => GW,
-      ab: () => LW,
-      b: () => tW,
-      cb: () => DW,
-      eb: () => NW,
-      f: () => MW,
-      g: () => mW,
-      hb: () => lW,
-      ib: () => QW,
-      j: () => XW,
-      kb: () => er,
-      l: () => gW,
-      m: () => OW,
-      ob: () => fW,
-      p: () => WW,
-      r: () => rW,
-      s: () => bW,
-      sb: () => yr,
-      u: () => CW,
-      vb: () => jr,
-      x: () => AW,
-      xb: () => kW
+  39749: (ff, tf, If) => {
+    If.d(tf, {
+      $: () => Ot,
+      Ab: () => vf,
+      B: () => At,
+      C: () => yt,
+      Cb: () => Nf,
+      D: () => Pt,
+      F: () => Zt,
+      I: () => ot,
+      K: () => ct,
+      M: () => nt,
+      P: () => Jt,
+      S: () => Ut,
+      V: () => Ct,
+      Y: () => Tt,
+      ab: () => ht,
+      bb: () => kt,
+      c: () => vt,
+      f: () => xt,
+      fb: () => rt,
+      h: () => Lt,
+      ib: () => wt,
+      j: () => zt,
+      lb: () => Kt,
+      mb: () => lt,
+      n: () => Dt,
+      o: () => jt,
+      p: () => bt,
+      pb: () => hf,
+      r: () => It,
+      tb: () => St,
+      ub: () => Ff,
+      v: () => mt,
+      wb: () => tt,
+      yb: () => Rt,
+      z: () => Yt,
+      zb: () => ut
     });
-    var mr = or(412),
-      xr = or(896),
-      Vr = or(899),
-      Zr = or(20),
-      dr = or(2763),
-      Rr = or(1459),
-      gr = or(6257),
-      Xr = or(39735),
-      nr = or(5215),
-      Sr = or(103),
-      Er = or(773),
-      Br = or(964),
-      Nr = or(37),
-      Ur = or(958),
-      zr = or(751),
-      Dr = or(991),
-      pr = or(1008),
-      Kr = or(940),
-      Lr = or(949),
-      lr = or(765),
-      Qr = or(756),
-      Fr = or(7003),
-      ar = or(39740),
-      Cr = or(1079),
-      Ar = or(39743),
-      fr = or(39747),
-      wr = or(39756),
-      Or = or(39763),
-      kr = or(37311),
-      hr = or(39766),
-      cr = or(39772);
-    const br = "bloxd-webgpuOffAfterLoss",
-      Gr = "context:webgl",
-      tr = "probe:threw";
+    var bf = If(440),
+      ef = If(922),
+      Lf = If(929),
+      nf = If(22),
+      Ef = If(2847),
+      af = If(1503),
+      df = If(6254),
+      sf = If(39754),
+      Df = If(5190),
+      zf = If(99),
+      uf = If(799),
+      Xf = If(1004),
+      of = If(36),
+      Cf = If(998),
+      wf = If(775),
+      Uf = If(1026),
+      Jf = If(1038),
+      rf = If(979),
+      Tf = If(987),
+      Of = If(791),
+      kf = If(784),
+      Kf = If(6964),
+      lf = If(39759),
+      Bf = If(1128),
+      Qf = If(39767),
+      Yf = If(39773),
+      Af = If(39776),
+      Sf = If(39784),
+      Vf = If(37314),
+      jf = If(39791),
+      Rf = If(39794);
+    const Pf = "bloxd-webgpuOffAfterLoss",
+      yf = "context:webgl",
+      mf = "probe:threw";
 
-    function er(rr) {
-      return rr.includes("Web page caused context loss and was blocked")
+    function hf(ff) {
+      return ff.includes("Web page caused context loss and was blocked")
     }
 
-    function Ir() {
-      const rr = document.createElement("canvas");
-      let Wr = "";
-      rr.addEventListener("webglcontextcreationerror", (rr => {
-        Wr = rr.statusMessage
+    function vf() {
+      const ff = document.createElement("canvas");
+      let tf = "";
+      ff.addEventListener("webglcontextcreationerror", (ff => {
+        tf = ff.statusMessage
       }));
       try {
-        var or, mr;
-        null === (or = rr.getContext("webgl")) || void 0 === or || null === (mr = or.getExtension("WEBGL_lose_context")) || void 0 === mr || mr.loseContext()
-      } catch (xr) {
-        return String(xr)
+        var If, bf;
+        null === (If = ff.getContext("webgl")) || void 0 === If || null === (bf = If.getExtension("WEBGL_lose_context")) || void 0 === bf || bf.loseContext()
+      } catch (ef) {
+        return String(ef)
       }
-      return Wr
+      return tf
     }
 
-    function vr(rr) {
-      let Wr;
+    function Nf(ff) {
+      let tf;
       try {
-        Wr = rr.getContext("webgl", {
-          powerPreference: lr.d
+        tf = ff.getContext("webgl", {
+          powerPreference: Of.c
         })
       } catch {
-        Wr = null
+        tf = null
       }
-      if (null === Wr) return null;
-      let or = null;
+      if (null === tf) return null;
+      let If = null;
       try {
-        const rr = Wr.getParameter(Wr.MAX_TEXTURE_SIZE);
-        or = "number" === typeof rr && rr > 0 ? rr : null
+        const ff = tf.getParameter(tf.MAX_TEXTURE_SIZE);
+        If = "number" === typeof ff && ff > 0 ? ff : null
       } catch {
-        or = null
+        If = null
       }
       try {
-        var mr;
-        null === (mr = Wr.getExtension("WEBGL_lose_context")) || void 0 === mr || mr.loseContext()
+        var bf;
+        null === (bf = tf.getExtension("WEBGL_lose_context")) || void 0 === bf || bf.loseContext()
       } catch {}
-      return or
+      return If
     }
-    const Mr = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]),
-      Jr = "mali_valhall",
-      qr = "mali_bifrost",
-      Hr = "adreno_6",
-      ur = new Map([
+    const Gf = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]),
+      Zf = "mali_valhall",
+      xf = "mali_bifrost",
+      Mf = "adreno_6",
+      Wf = new Map([
         ["intel_gen11", "gen11_low_webgl2"],
         ["intel_xe_lp", "n100_webgl2"]
       ]);
-    const Tr = new Set(["nvidia_pre_turing"]),
-      Yr = new Set(["intel_gen7_8"]),
-      sr = new Set(["intel_gen11"]);
+    const qf = new Set(["nvidia_pre_turing"]),
+      gf = new Set(["intel_gen7_8"]),
+      pf = new Set(["intel_gen11"]);
 
-    function yr(rr, Wr) {
-      return Yr.has(Wr) || "chrome_os" === rr && sr.has(Wr)
+    function Ff(ff, tf) {
+      return gf.has(tf) || "chrome_os" === ff && pf.has(tf)
     }
-    const ir = new Map([
+    const Hf = new Map([
       ["1636", ["gcn-5"]],
       ["1638", ["gcn-5"]],
       ["164c", ["rdna-2", "gcn-5"]],
       ["15e7", ["rdna-2", "gcn-5"]]
     ]);
-    const Pr = new Set(["powervr_rogue"]);
+    const ft = new Set(["powervr_rogue"]);
 
-    function jr(rr, Wr) {
-      if ("chrome_os" !== rr) return !1;
-      const or = Wr();
-      return null !== or && Pr.has((0, Vr.j)(or.vendor, or.renderer))
+    function tt(ff, tf) {
+      if ("chrome_os" !== ff) return !1;
+      const If = tf();
+      return null !== If && ft.has((0, Lf.f)(If.vendor, If.renderer))
     }
 
-    function rW(rr) {
-      return Tr.has(rr)
+    function It(ff) {
+      return qf.has(ff)
     }
 
-    function WW(rr, Wr, or) {
-      if ("android_qualcomm" === rr && Wr === Hr && "mobileAndroid" === or) return "adreno6_webgl2";
-      if (!Mr.has(rr)) return null;
-      if ("android_arm" === rr && Wr === qr) return "bifrost_webgl2";
-      const mr = "windows_intel_low" === rr ? ur.get(Wr) : void 0;
-      return void 0 !== mr ? mr : "android_arm" === rr && Wr === Jr && "mobileAndroid" !== or ? "webgpu_default" : "webgl_default"
+    function bt(ff, tf, If) {
+      if ("android_qualcomm" === ff && tf === Mf && "mobileAndroid" === If) return "adreno6_webgl2";
+      if (!Gf.has(ff)) return null;
+      if ("android_arm" === ff && tf === xf) return "bifrost_webgl2";
+      const bf = "windows_intel_low" === ff ? Wf.get(tf) : void 0;
+      return void 0 !== bf ? bf : "android_arm" === ff && tf === Zf && "mobileAndroid" !== If ? "webgpu_default" : "webgl_default"
     }
 
-    function oW(rr) {
-      return function(rr) {
+    function et(ff) {
+      return function(ff) {
         try {
-          return rr()
+          return ff()
         } catch {
           return null
         }
       }((() => {
-        var Wr, or, mr, Zr;
-        const dr = null !== (Wr = null === (or = rr.info) || void 0 === or ? void 0 : or.vendor) && void 0 !== Wr ? Wr : "";
-        return "windows" === (0, Sr.getOperatingSystem)() && "" !== dr && "intel" !== (0, Sr.normaliseGpuVendor)(dr) ? null : ((0, Sr.seedGpuVendor)(dr), (0, pr.i)() ? "webgl_default" : WW((0, xr.g)(), function(rr, Wr, or) {
-          return or !== qr || "" !== rr && !(0, Vr.n)(rr, qr) ? (0, Vr.h)(rr, Wr) : qr
-        }(dr, null !== (mr = null === (Zr = rr.info) || void 0 === Zr ? void 0 : Zr.architecture) && void 0 !== mr ? mr : "", (0, Vr.q)()), Er.siteUsed))
+        var tf, If, bf, nf;
+        const Ef = null !== (tf = null === (If = ff.info) || void 0 === If ? void 0 : If.vendor) && void 0 !== tf ? tf : "";
+        return "windows" === (0, zf.getOperatingSystem)() && "" !== Ef && "intel" !== (0, zf.normaliseGpuVendor)(Ef) ? null : ((0, zf.seedGpuVendor)(Ef), (0, Jf.g)() ? "webgl_default" : bt((0, ef.h)(), function(ff, tf, If) {
+          return If !== xf || "" !== ff && !(0, Lf.j)(ff, xf) ? (0, Lf.e)(ff, tf) : xf
+        }(Ef, null !== (bf = null === (nf = ff.info) || void 0 === nf ? void 0 : nf.architecture) && void 0 !== bf ? bf : "", (0, Lf.m)()), uf.siteUsed))
       }))
     }
 
-    function mW() {
-      var rr;
+    function Lt() {
+      var ff;
       return {
-        gpu: null !== (rr = navigator.gpu) && void 0 !== rr ? rr : null,
-        webgl2: hr.g,
-        webgl1: () => function(rr) {
-          let Wr, or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ar.c;
+        gpu: null !== (ff = navigator.gpu) && void 0 !== ff ? ff : null,
+        webgl2: jf.g,
+        webgl1: () => function(ff) {
+          let tf, If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lf.e;
           try {
-            Wr = rr.getContext("webgl")
+            tf = ff.getContext("webgl")
           } catch {
-            Wr = null
+            tf = null
           }
-          if (null === Wr) return [Gr];
-          const mr = [];
+          if (null === tf) return [yf];
+          const bf = [];
           try {
-            for (const xr of or.extensions) null === Wr.getExtension(xr) && mr.push(xr);
-            for (const [xr, Vr] of Object.entries(or.limits)) {
-              const rr = Wr[xr],
-                or = "number" === typeof rr ? Wr.getParameter(rr) : null;
-              ("number" !== typeof or || or < Vr) && mr.push(`limit:${xr}`)
+            for (const ef of If.extensions) null === tf.getExtension(ef) && bf.push(ef);
+            for (const [ef, Lf] of Object.entries(If.limits)) {
+              const ff = tf[ef],
+                If = "number" === typeof ff ? tf.getParameter(ff) : null;
+              ("number" !== typeof If || If < Lf) && bf.push(`limit:${ef}`)
             }
-            const rr = Wr.getShaderPrecisionFormat(Wr.VERTEX_SHADER, Wr.HIGH_FLOAT);
-            (null === rr || rr.precision < or.vertexHighFloatBits) && mr.push("precision:vertex_high_float")
+            const ff = tf.getShaderPrecisionFormat(tf.VERTEX_SHADER, tf.HIGH_FLOAT);
+            (null === ff || ff.precision < If.vertexHighFloatBits) && bf.push("precision:vertex_high_float")
           } catch {
-            mr.push(tr)
+            bf.push(mf)
           }
           try {
-            var xr;
-            null === (xr = Wr.getExtension("WEBGL_lose_context")) || void 0 === xr || xr.loseContext()
+            var ef;
+            null === (ef = tf.getExtension("WEBGL_lose_context")) || void 0 === ef || ef.loseContext()
           } catch {}
-          return mr
+          return bf
         }(document.createElement("canvas")),
-        webgl1First: () => VW((() => jr((0, Sr.getOperatingSystem)(), lr.D))),
-        offAfterLoss: rr => VW((() => rr ? (0, Ur.J)() : Zr.d.isWebGpuOffAfterLoss())),
-        fewWasmMemories: Lr.c,
-        firefox148: Kr.c,
-        oldIntelDriver: rr => VW((() => (0, zr.e)(rr))),
-        intelGen9: rr => VW((() => (0, zr.v)(rr))),
-        storeIntelGen9Verdict: rr => {
-          Nr.g.setItem(zr.M, rr)
+        webgl1First: () => Et((() => tt((0, zf.getOperatingSystem)(), Of.B))),
+        offAfterLoss: ff => Et((() => ff ? (0, Cf.E)() : nf.c.isWebGpuOffAfterLoss())),
+        fewWasmMemories: Tf.d,
+        firefox148: rf.d,
+        oldIntelDriver: ff => Et((() => (0, wf.e)(ff))),
+        intelGen9: ff => Et((() => (0, wf.m)(ff))),
+        storeIntelGen9Verdict: ff => {
+          of.l.setItem(wf.z, ff)
         },
-        gpuClassWebGlArm: oW,
-        storeGpuClassVerdict: rr => {
-          Nr.g.setItem(zr.J, rr)
+        gpuClassWebGlArm: et,
+        storeGpuClassVerdict: ff => {
+          of.l.setItem(wf.w, ff)
         },
-        gpuClassOnWebGl: rr => (0, Dr.b)(rr),
-        webGlDefaultFamily: rr => {
-          var Wr;
-          const or = (0, Vr.h)(rr.vendor, rr.architecture),
-            mr = null !== (Wr = (0, Sr.pageOperatingSystem)()) && void 0 !== Wr ? Wr : "other";
-          return yr(mr, or) || VW((() => function(rr, Wr, or) {
-            const mr = Wr.architecture.toLowerCase(),
-              Vr = rr => "" === mr || rr.includes(mr);
-            if ("windows" !== rr || "amd" !== (0, Sr.normaliseGpuVendor)(Wr.vendor) || ![...ir.values()].some(Vr)) return !1;
-            const Zr = or(),
-              dr = null === Zr ? void 0 : (0, xr.m)(Zr.renderer),
-              Rr = void 0 === dr ? void 0 : ir.get(dr);
-            return void 0 !== Rr && Vr(Rr)
-          }(mr, rr, (() => {
-            var rr;
-            return null !== (rr = (0, lr.n)()) && void 0 !== rr ? rr : (0, lr.D)()
+        gpuClassOnWebGl: ff => (0, Uf.c)(ff),
+        webGlDefaultFamily: ff => {
+          var tf;
+          const If = (0, Lf.e)(ff.vendor, ff.architecture),
+            bf = null !== (tf = (0, zf.pageOperatingSystem)()) && void 0 !== tf ? tf : "other";
+          return Ff(bf, If) || Et((() => function(ff, tf, If) {
+            const bf = tf.architecture.toLowerCase(),
+              Lf = ff => "" === bf || ff.includes(bf);
+            if ("windows" !== ff || "amd" !== (0, zf.normaliseGpuVendor)(tf.vendor) || ![...Hf.values()].some(Lf)) return !1;
+            const nf = If(),
+              Ef = null === nf ? void 0 : (0, ef.l)(nf.renderer),
+              af = void 0 === Ef ? void 0 : Hf.get(Ef);
+            return void 0 !== af && Lf(af)
+          }(bf, ff, (() => {
+            var ff;
+            return null !== (ff = (0, Of.o)()) && void 0 !== ff ? ff : (0, Of.B)()
           }))))
         },
-        storeWebGlDefaultFamilyVerdict: rr => {
-          Nr.g.setItem(zr.R, rr)
+        storeWebGlDefaultFamilyVerdict: ff => {
+          of.l.setItem(wf.E, ff)
         },
-        override: () => xW(),
+        override: () => nt(),
         claimed: () => {
-          const rr = ZW((0, Rr.j)());
-          return "webgpu" === rr && (0, pr.i)() ? null : rr
+          const ff = dt((0, af.i)());
+          return "webgpu" === ff && (0, Jf.g)() ? null : ff
         },
         webGpuSetting: () => {
-          if ((0, pr.i)()) return null;
-          const rr = Nr.g.getItem(mr.fc);
-          return "boolean" === typeof rr ? rr : null
+          if ((0, Jf.g)()) return null;
+          const ff = of.l.getItem(bf.vc);
+          return "boolean" === typeof ff ? ff : null
         },
-        heldBack: () => Dr.d,
-        storeHoldbackSpared: rr => {
-          Nr.g.setItem(zr.E, rr)
+        heldBack: () => Uf.f,
+        storeHoldbackSpared: ff => {
+          of.l.setItem(wf.t, ff)
         },
-        intelGen9OnWebGl: () => Dr.f,
-        vS: () => VW((() => (0, nr.g)(Sr.featureFlags.settings.canUseShaderPacks))),
-        windows: () => VW((() => "windows" === (0, Sr.getOperatingSystem)())),
-        defaultCompatibility: kr.e
+        intelGen9OnWebGl: () => Uf.i,
+        yD: () => Et((() => (0, Df.g)(zf.featureFlags.settings.canUseShaderPacks))),
+        windows: () => Et((() => "windows" === (0, zf.getOperatingSystem)())),
+        defaultCompatibility: Vf.b
       }
     }
 
-    function xW() {
-      let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if ((0, dr.q)("render") && "webgl1" === (0, dr.n)("renderer")) return "webgl1";
-      const Wr = [() => new URLSearchParams(window.location.search).get(Xr.c), () => Nr.g.getItem(Xr.e), () => {
-        const Wr = localStorage.getItem(br);
-        return null !== Wr && rr && localStorage.removeItem(br), "1" === Wr ? "webgl2" : null
+    function nt() {
+      let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, Ef.n)("render") && "webgl1" === (0, Ef.k)("renderer")) return "webgl1";
+      const tf = [() => new URLSearchParams(window.location.search).get(sf.c), () => of.l.getItem(sf.e), () => {
+        const tf = localStorage.getItem(Pf);
+        return null !== tf && ff && localStorage.removeItem(Pf), "1" === tf ? "webgl2" : null
       }];
-      for (const or of Wr) {
-        let rr = null;
+      for (const If of tf) {
+        let ff = null;
         try {
-          rr = ZW(or())
+          ff = dt(If())
         } catch {}
-        if (null !== rr) return rr
+        if (null !== ff) return ff
       }
       return null
     }
 
-    function VW(rr) {
+    function Et(ff) {
       try {
-        return rr()
+        return ff()
       } catch {
         return !1
       }
     }
 
-    function ZW(rr) {
-      return "lite" === rr ? "webgpu" : "webgl2" === rr || "babylon" === rr ? "webgl" : null
+    function dt(ff) {
+      return "lite" === ff ? "webgpu" : "webgl2" === ff || "babylon" === ff ? "webgl" : null
     }
 
-    function dW(rr) {
-      return "none" === rr || "compatibility_mode" === rr
+    function ct(ff) {
+      return "none" === ff || "compatibility_mode" === ff
     }
-    async function RW() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mW();
-      const Wr = await async function(rr) {
-        var Wr;
-        const or = nW(rr),
+    async function st() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Lt();
+      const tf = await async function(ff) {
+        var tf;
+        const If = ut(ff),
           {
-            source: mr
-          } = or,
-          xr = !or.asked,
-          Zr = "gpu" in or && or.heldBack,
-          dr = function(rr) {
-            let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            return Zr && !dW(rr) ? {
+            source: bf
+          } = If,
+          ef = !If.asked,
+          nf = "gpu" in If && If.heldBack,
+          Ef = function(ff) {
+            let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return nf && !ct(ff) ? {
               reason: "webgl_holdback",
               adapter: null,
-              source: mr
+              source: bf
             } : {
-              reason: rr,
-              adapter: Wr,
-              source: mr
+              reason: ff,
+              adapter: tf,
+              source: bf
             }
           };
-        if (!("gpu" in or)) return dr(or.refused);
-        let Rr;
+        if (!("gpu" in If)) return Ef(If.refused);
+        let af;
         try {
-          Rr = await (0, Cr.k)((0, Qr.q)(or.gpu, {
-            compatibility: XW(rr, or)
-          }), eW, `requestAdapter didn't settle in ${eW/1e3} s`)
+          af = await (0, Bf.j)((0, kf.n)(If.gpu, {
+            compatibility: zt(ff, If)
+          }), Nt, `requestAdapter didn't settle in ${Nt/1e3} s`)
         } catch {
-          return dr("adapter_error")
+          return Ef("adapter_error")
         }
-        if ("string" === typeof Rr) return dr(Rr);
+        if ("string" === typeof af) return Ef(af);
         const {
-          adapter: gr,
-          compatibility: Xr
-        } = Rr, nr = (0, Qr.d)(gr);
-        if ((0, Qr.j)(gr)) return dr("software_adapter", nr);
-        const Sr = rr.windows() && rW((0, Vr.h)(nr.vendor, nr.architecture));
-        if (rr.storeHoldbackSpared(Sr), Zr && !Sr) return dr("webgl_holdback");
-        const Er = rr.intelGen9(gr);
-        rr.storeIntelGen9Verdict(Er);
-        const Br = Er ? null : rr.gpuClassWebGlArm(gr);
-        rr.storeGpuClassVerdict(null !== Br && void 0 !== Br && Br);
-        const Nr = rr.webGlDefaultFamily(nr);
-        if (rr.storeWebGlDefaultFamilyVerdict(Nr), xr && rr.oldIntelDriver(gr)) return dr("old_intel_driver", nr);
-        return dr(null !== (Wr = gW(mr, {
-          intelGen9: Er,
-          webGlArm: Br,
-          webGlDefaultFamily: Nr
-        }, rr)) && void 0 !== Wr ? Wr : Xr ? "compatibility_mode" : "none", nr)
-      }(rr);
-      if (dW(Wr.reason)) return {
+          adapter: df,
+          compatibility: sf
+        } = af, Df = (0, kf.c)(df);
+        if ((0, kf.i)(df)) return Ef("software_adapter", Df);
+        const zf = ff.windows() && It((0, Lf.e)(Df.vendor, Df.architecture));
+        if (ff.storeHoldbackSpared(zf), nf && !zf) return Ef("webgl_holdback");
+        const uf = ff.intelGen9(df);
+        ff.storeIntelGen9Verdict(uf);
+        const Xf = uf ? null : ff.gpuClassWebGlArm(df);
+        ff.storeGpuClassVerdict(null !== Xf && void 0 !== Xf && Xf);
+        const of = ff.webGlDefaultFamily(Df);
+        if (ff.storeWebGlDefaultFamilyVerdict(of), ef && ff.oldIntelDriver(df)) return Ef("old_intel_driver", Df);
+        return Ef(null !== (tf = Dt(bf, {
+          intelGen9: uf,
+          webGlArm: Xf,
+          webGlDefaultFamily: of
+        }, ff)) && void 0 !== tf ? tf : sf ? "compatibility_mode" : "none", Df)
+      }(ff);
+      if (ct(tf.reason)) return {
         backend: "webgpu",
-        ...Wr
+        ...tf
       };
-      const or = "webgl1" === rr.override(),
-        mr = "not_requested" === Wr.reason && ("override" === Wr.source || "claim" === Wr.source),
-        xr = !or && !mr && rr.webgl1First();
-      if (!or && !xr && rr.webgl2()) return {
+      const If = "webgl1" === ff.override(),
+        bf = "not_requested" === tf.reason && ("override" === tf.source || "claim" === tf.source),
+        ef = !If && !bf && ff.webgl1First();
+      if (!If && !ef && ff.webgl2()) return {
         backend: "webgl",
-        ...Wr
+        ...tf
       };
-      const Zr = rr.webgl1();
-      return 0 === Zr.length ? {
+      const nf = ff.webgl1();
+      return 0 === nf.length ? {
         backend: "webgl1",
-        ...Wr
-      } : xr && rr.webgl2() ? {
+        ...tf
+      } : ef && ff.webgl2() ? {
         backend: "webgl",
-        ...Wr
+        ...tf
       } : {
-        missing: Zr
+        missing: nf
       }
     }
 
-    function gW(rr, Wr, or) {
+    function Dt(ff, tf, If) {
       let {
-        intelGen9: mr,
-        webGlArm: xr,
-        webGlDefaultFamily: Vr
-      } = Wr;
-      return "default" !== rr ? null : mr && or.intelGen9OnWebGl() ? "intel_gen9" : null !== xr && or.gpuClassOnWebGl(xr) ? "gpu_class_webgl" : Vr ? "gpu_wasm_arm" : null
+        intelGen9: bf,
+        webGlArm: ef,
+        webGlDefaultFamily: Lf
+      } = tf;
+      return "default" !== ff ? null : bf && If.intelGen9OnWebGl() ? "intel_gen9" : null !== ef && If.gpuClassOnWebGl(ef) ? "gpu_class_webgl" : Lf ? "gpu_wasm_arm" : null
     }
 
-    function XW(rr, Wr) {
+    function zt(ff, tf) {
       let {
-        source: or
-      } = Wr;
-      return "pack" === or || "claim" === or ? void 0 : (0, kr.h)(or, rr.defaultCompatibility)
+        source: If
+      } = tf;
+      return "pack" === If || "claim" === If ? void 0 : (0, Vf.j)(If, ff.defaultCompatibility)
     }
 
-    function nW(rr) {
-      const Wr = rr.override(),
-        or = rr.webGpuSetting(),
-        mr = null === Wr && !0 !== or && rr.vS(),
-        xr = null !== Wr || null !== or || mr ? null : rr.claimed(),
-        Vr = null !== Wr ? "override" : !0 === or ? "setting" : mr ? "pack" : !1 === or ? "setting" : null !== xr ? "claim" : "default",
-        Zr = function(rr) {
-          return "override" === rr || "setting" === rr
-        }(Vr);
-      if ("webgl" === Wr || "webgl1" === Wr || "webgl" === xr || "setting" === Vr && !1 === or) return {
-        source: Vr,
-        asked: Zr,
+    function ut(ff) {
+      const tf = ff.override(),
+        If = ff.webGpuSetting(),
+        bf = null === tf && !0 !== If && ff.yD(),
+        ef = null !== tf || null !== If || bf ? null : ff.claimed(),
+        Lf = null !== tf ? "override" : !0 === If ? "setting" : bf ? "pack" : !1 === If ? "setting" : null !== ef ? "claim" : "default",
+        nf = function(ff) {
+          return "override" === ff || "setting" === ff
+        }(Lf);
+      if ("webgl" === tf || "webgl1" === tf || "webgl" === ef || "setting" === Lf && !1 === If) return {
+        source: Lf,
+        asked: nf,
         refused: "not_requested"
       };
-      if (!rr.gpu) return {
-        source: Vr,
-        asked: Zr,
+      if (!ff.gpu) return {
+        source: Lf,
+        asked: nf,
         refused: "no_webgpu_api"
       };
-      const dr = "default" === Vr && rr.heldBack();
-      if (dr && !rr.windows()) return {
-        source: Vr,
-        asked: Zr,
+      const Ef = "default" === Lf && ff.heldBack();
+      if (Ef && !ff.windows()) return {
+        source: Lf,
+        asked: nf,
         refused: "webgl_holdback"
       };
-      const Rr = Zr ? null : function(rr, Wr) {
-        if (rr.offAfterLoss(Wr)) return "off_after_loss";
-        if (rr.fewWasmMemories()) return "few_wasm_memories";
-        return rr.firefox148() ? "firefox_148" : null
-      }(rr, "pack" === Vr);
-      return null !== Rr ? {
-        source: Vr,
-        asked: Zr,
-        refused: dr ? "webgl_holdback" : Rr
+      const af = nf ? null : function(ff, tf) {
+        if (ff.offAfterLoss(tf)) return "off_after_loss";
+        if (ff.fewWasmMemories()) return "few_wasm_memories";
+        return ff.firefox148() ? "firefox_148" : null
+      }(ff, "pack" === Lf);
+      return null !== af ? {
+        source: Lf,
+        asked: nf,
+        refused: Ef ? "webgl_holdback" : af
       } : {
-        source: Vr,
-        asked: Zr,
-        heldBack: dr,
-        gpu: rr.gpu
+        source: Lf,
+        asked: nf,
+        heldBack: Ef,
+        gpu: ff.gpu
       }
     }
-    let SW = !1;
-    async function EW(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mW();
-      if (null === rr) return null;
-      const or = await RW(Wr);
-      return SW = !("missing" in or) && "webgpu" === or.backend && "claim" === or.source, "missing" in or ? or : {
-        ...or,
-        load: rr[or.backend]
+    let Xt = !1;
+    async function ot(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt();
+      if (null === ff) return null;
+      const If = await st(tf);
+      return Xt = !("missing" in If) && "webgpu" === If.backend && "claim" === If.source, "missing" in If ? If : {
+        ...If,
+        load: ff[If.backend]
       }
     }
-    async function BW(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mW().gpu,
-        mr = arguments.length > 3 ? arguments[3] : void 0;
-      if ("webgpu" !== rr.backend) return !1;
-      const xr = aW(rr, Wr, "indirectDraws", "off", "on");
-      if (null !== xr) return xr;
-      if (null !== rr.adapter && (0, zr.w)(rr.adapter, mr)) return !0;
-      if (null === or) return !1;
+    async function Ct(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt().gpu,
+        bf = arguments.length > 3 ? arguments[3] : void 0;
+      if ("webgpu" !== ff.backend) return !1;
+      const ef = Qt(ff, tf, "indirectDraws", "off", "on");
+      if (null !== ef) return ef;
+      if (null !== ff.adapter && (0, wf.o)(ff.adapter, bf)) return !0;
+      if (null === If) return !1;
       try {
-        var Vr;
-        const rr = await (0, Cr.k)(or.requestAdapter({
+        var Lf;
+        const ff = await (0, Bf.j)(If.requestAdapter({
           powerPreference: "low-power"
-        }).then((async rr => (null !== rr && await (0, Qr.f)(rr), rr))), eW, `the low-power requestAdapter didn't settle in ${eW/1e3} s`);
-        return (0, zr.w)(null !== (Vr = null === rr || void 0 === rr ? void 0 : rr.info) && void 0 !== Vr ? Vr : {}, mr)
-      } catch (Zr) {
-        return Zr instanceof Cr.f
+        }).then((async ff => (null !== ff && await (0, kf.f)(ff), ff))), Nt, `the low-power requestAdapter didn't settle in ${Nt/1e3} s`);
+        return (0, wf.o)(null !== (Lf = null === ff || void 0 === ff ? void 0 : ff.info) && void 0 !== Lf ? Lf : {}, bf)
+      } catch (nf) {
+        return nf instanceof Bf.e
       }
     }
 
-    function NW(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Sr.pageOperatingSystem)();
-      if ("webgpu" !== rr.backend) return !1;
-      const xr = aW(rr, Wr, "terrainFetch", "texture", "storage");
-      return null !== xr ? xr : null !== rr.adapter && ((0, zr.n)(rr.adapter, or) || (0, zr.j)(rr.adapter, mr))
+    function wt(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, zf.pageOperatingSystem)();
+      if ("webgpu" !== ff.backend) return !1;
+      const ef = Qt(ff, tf, "terrainFetch", "texture", "storage");
+      return null !== ef ? ef : null !== ff.adapter && ((0, wf.k)(ff.adapter, If) || (0, wf.g)(ff.adapter, bf))
     }
 
-    function UW(rr, Wr) {
-      if ("webgpu" !== rr.backend) return !1;
-      const or = aW(rr, Wr, "skyOrder", "early", "last");
-      return null !== or ? or : null !== rr.adapter && (0, Vr.h)(rr.adapter.vendor, rr.adapter.architecture) === Jr
+    function Ut(ff, tf) {
+      if ("webgpu" !== ff.backend) return !1;
+      const If = Qt(ff, tf, "skyOrder", "early", "last");
+      return null !== If ? If : null !== ff.adapter && (0, Lf.e)(ff.adapter.vendor, ff.adapter.architecture) === Zf
     }
 
-    function zW(rr, Wr) {
-      if ("webgpu" !== rr.backend) return !1;
-      const or = aW(rr, Wr, "uploadCopies", "off", "on");
-      return null !== or ? or : null !== rr.adapter && "powervr_rogue" === (0, Vr.h)(rr.adapter.vendor, rr.adapter.architecture)
+    function Jt(ff, tf) {
+      if ("webgpu" !== ff.backend) return !1;
+      const If = Qt(ff, tf, "uploadCopies", "off", "on");
+      return null !== If ? If : null !== ff.adapter && "powervr_rogue" === (0, Lf.e)(ff.adapter.vendor, ff.adapter.architecture)
     }
 
-    function DW(rr, Wr, or) {
-      if ("webgpu" !== rr.backend) return !1;
-      const mr = aW(rr, Wr, "sceneDepth", "off", "on");
-      return null !== mr ? mr : null !== rr.adapter && (0, zr.r)(rr.adapter, or)
+    function rt(ff, tf, If) {
+      if ("webgpu" !== ff.backend) return !1;
+      const bf = Qt(ff, tf, "sceneDepth", "off", "on");
+      return null !== bf ? bf : null !== ff.adapter && (0, wf.l)(ff.adapter, If)
     }
 
-    function pW(rr, Wr) {
-      return "webgl" === rr.backend ? aW(rr, Wr, "instancedTerrain", "1", "0") : null
+    function Tt(ff, tf) {
+      return "webgl" === ff.backend ? Qt(ff, tf, "instancedTerrain", "1", "0") : null
     }
 
-    function KW(rr, Wr) {
-      return "webgl" === rr.backend ? aW(rr, Wr, "lifeformFold", "1", "0") : null
+    function Ot(ff, tf) {
+      return "webgl" === ff.backend ? Qt(ff, tf, "lifeformFold", "1", "0") : null
     }
 
-    function LW(rr, Wr) {
-      if ("webgl" === rr.backend) {
-        const or = !0 === aW(rr, Wr, "glFenceTrim", "on", "off"),
-          mr = !0 === aW(rr, Wr, "constantArrays", "on", "off");
-        return (or ? Or.g : 0) | (mr ? Or.d : 0)
+    function kt(ff, tf) {
+      if ("webgl" === ff.backend) {
+        const If = !0 === Qt(ff, tf, "glFenceTrim", "on", "off"),
+          bf = !0 === Qt(ff, tf, "constantArrays", "on", "off");
+        return (If ? Sf.g : 0) | (bf ? Sf.d : 0)
       }
-      return "webgpu" === rr.backend && !0 === aW(rr, Wr, "gpuWorkDoneTrim", "on", "off") ? Or.h : 0
+      return "webgpu" === ff.backend && !0 === Qt(ff, tf, "gpuWorkDoneTrim", "on", "off") ? Sf.k : 0
     }
 
-    function lW(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, Sr.pageOperatingSystem)();
-      if ("webgl" !== rr.backend) return 0;
-      const mr = aW(rr, Wr, "vaoPool", "1", "0");
-      if (!(null !== mr && void 0 !== mr ? mr : "ios" === or)) return 0;
-      const xr = !0 === aW(rr, Wr, "vaoPoolSize", "256", "64");
-      return Or.l | (xr ? Or.j : 0)
+    function Kt(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, zf.pageOperatingSystem)();
+      if ("webgl" !== ff.backend) return 0;
+      const bf = Qt(ff, tf, "vaoPool", "1", "0");
+      if (!(null !== bf && void 0 !== bf ? bf : "ios" === If)) return 0;
+      const ef = !0 === Qt(ff, tf, "vaoPoolSize", "256", "64");
+      return Sf.o | (ef ? Sf.l : 0)
     }
 
-    function QW(rr, Wr) {
-      return "webgpu" !== rr.backend || Wr && (null === rr.adapter || !(0, Ur.K)(rr.adapter))
+    function lt(ff, tf) {
+      return "webgpu" !== ff.backend || tf && (null === ff.adapter || !(0, Cf.F)(ff.adapter))
     }
 
-    function FW(rr, Wr, or, mr) {
-      const xr = new URLSearchParams(Wr).get(or),
-        Vr = null !== xr && void 0 !== xr ? xr : null === rr ? null : (0, Rr.g)(or);
-      return null !== Vr && mr(Vr) ? (SW ||= null === xr && "webgpu" === (null === rr || void 0 === rr ? void 0 : rr.backend), Vr) : null
+    function Bt(ff, tf, If, bf) {
+      const ef = new URLSearchParams(tf).get(If),
+        Lf = null !== ef && void 0 !== ef ? ef : null === ff ? null : (0, af.e)(If);
+      return null !== Lf && bf(Lf) ? (Xt ||= null === ef && "webgpu" === (null === ff || void 0 === ff ? void 0 : ff.backend), Lf) : null
     }
 
-    function aW(rr, Wr, or, mr, xr) {
-      const Vr = FW(rr, Wr, or, (rr => rr === mr || rr === xr));
-      return null === Vr ? null : Vr === mr
+    function Qt(ff, tf, If, bf, ef) {
+      const Lf = Bt(ff, tf, If, (ff => ff === bf || ff === ef));
+      return null === Lf ? null : Lf === bf
     }
 
-    function CW(rr) {
-      return null !== rr && "missing" in rr
+    function Yt(ff) {
+      return null !== ff && "missing" in ff
     }
 
-    function AW(rr) {
-      return 1 === rr.missing.length && rr.missing[0] === Gr
+    function At(ff) {
+      return 1 === ff.missing.length && ff.missing[0] === yf
     }
 
-    function fW(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !kW(),
-        or = arguments.length > 2 ? arguments[2] : void 0;
-      return Wr ? function(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr.d,
-          or = arguments.length > 2 ? arguments[2] : void 0;
+    function St(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !Rt(),
+        If = arguments.length > 2 ? arguments[2] : void 0;
+      return tf ? function(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nf.c,
+          If = arguments.length > 2 ? arguments[2] : void 0;
         try {
-          const mr = "start_failed" === rr || "pipeline_failed" === rr,
-            xr = (0, cr.j)(rr, or),
-            Vr = Wr.turnOffWebGpuAfterDeviceLoss(mr ? "visible" : (0, Ur.m)((0, Br.i)()), mr, xr);
-          return SW && (0, Rr.o)("webgpuLoss"), Wr.isWebGpuOffAfterLoss() && "webgpu" === ZW(Nr.g.getItem(Xr.e)) && Nr.g.removeItem(Xr.e), (0, dr.q)("webgpuloss") && (0, gr.e)((Wr => {
-            var or;
-            Wr.noteWebGpuLoss("wasm", Vr ? rr : `${rr}, which storage didn't keep`, null !== (or = xr.message) && void 0 !== or ? or : null)
-          })), Vr
+          const bf = "start_failed" === ff || "pipeline_failed" === ff,
+            ef = (0, Rf.h)(ff, If),
+            Lf = tf.turnOffWebGpuAfterDeviceLoss(bf ? "visible" : (0, Cf.m)((0, Xf.k)()), bf, ef);
+          return Xt && (0, af.q)("webgpuLoss"), tf.isWebGpuOffAfterLoss() && "webgpu" === dt(of.l.getItem(sf.e)) && of.l.removeItem(sf.e), (0, Ef.n)("webgpuloss") && (0, df.e)((tf => {
+            var If;
+            tf.noteWebGpuLoss("wasm", Lf ? ff : `${ff}, which storage didn't keep`, null !== (If = ef.message) && void 0 !== If ? If : null)
+          })), Lf
         } catch {
           return !1
         }
-      }(rr, Zr.d, or) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+      }(ff, nf.c, If) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
     }
-    const wW = "framePacing";
+    const Vt = "framePacing";
 
-    function OW(rr, Wr) {
-      const or = FW("webgpu" === (null === Wr || void 0 === Wr ? void 0 : Wr.backend) ? Wr : null, rr, wW, (rr => /^\d{1,9}$/.test(rr)));
-      return null === or ? void 0 : Number(or)
+    function jt(ff, tf) {
+      const If = Bt("webgpu" === (null === tf || void 0 === tf ? void 0 : tf.backend) ? tf : null, ff, Vt, (ff => /^\d{1,9}$/.test(ff)));
+      return null === If ? void 0 : Number(If)
     }
 
-    function kW() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+    function Rt() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
       try {
-        return "webgpu" === ZW(new URLSearchParams(rr).get(Xr.c))
+        return "webgpu" === dt(new URLSearchParams(ff).get(sf.c))
       } catch {
         return !1
       }
     }
 
-    function hW(rr) {
-      return !!cW(rr) || rr instanceof Error && !(rr instanceof WebAssembly.RuntimeError) && rr.message.startsWith(`${Fr.m.RenderSurfaceUnusable}:`)
+    function Pt(ff) {
+      return !!yt(ff) || ff instanceof Error && !(ff instanceof WebAssembly.RuntimeError) && ff.message.startsWith(`${Kf.p.RenderSurfaceUnusable}:`)
     }
 
-    function cW(rr) {
+    function yt(ff) {
       const {
-        name: Wr,
-        message: or
-      } = null !== rr && void 0 !== rr ? rr : {};
-      return "InvalidStateError" === Wr && "string" === typeof or && or.startsWith("GPUDevice.")
+        name: tf,
+        message: If
+      } = null !== ff && void 0 !== ff ? ff : {};
+      return "InvalidStateError" === tf && "string" === typeof If && If.startsWith("GPUDevice.")
     }
 
-    function bW(rr) {
-      const Wr = rr;
-      return "function" === typeof Wr.v_ && "function" === typeof Wr.q_ ? Wr : null
+    function mt(ff) {
+      const tf = ff;
+      return "function" === typeof tf.Xp && "function" === typeof tf.Qp ? tf : null
     }
 
-    function GW(rr) {
-      return "function" === typeof rr.pE ? rr : null
+    function ht(ff) {
+      return "function" === typeof ff.dz ? ff : null
     }
-    const tW = "openRenderer";
-    const eW = 5e3,
-      IW = 15e3;
-    async function vW(rr, Wr, or, mr, xr, Vr) {
-      const Zr = () => (0, Cr.k)(function(rr, Wr, or, mr, xr, Vr) {
-          const Zr = (0, Ar.i)(rr, Wr, (() => rr.pE(or, mr, xr, Vr.indirectHangs, Vr.storagePullBreaks, Vr.splitPassBreaks, Vr.earlySky, Vr.instancedTerrain, Vr.cellLight, Vr.framesAhead, Vr.webGpuRestores, Vr.bufferCopiesCrash, Vr.khrWarmLinks, Vr.heldFrames, Vr.lifeformFold, Vr.underwaterTwins, Vr.khrWarmGate, Vr.iosWebKit15))),
+    const vt = "openRenderer";
+    const Nt = 5e3,
+      Gt = 15e3;
+    async function Zt(ff, tf, If, bf, ef, Lf) {
+      const nf = () => (0, Bf.j)(function(ff, tf, If, bf, ef, Lf) {
+          const nf = (0, Qf.h)(ff, tf, (() => ff.dz(If, bf, ef, Lf.indirectHangs, Lf.storagePullBreaks, Lf.splitPassBreaks, Lf.earlySky, Lf.instancedTerrain, Lf.cellLight, Lf.framesAhead, Lf.webGpuRestores, Lf.bufferCopiesCrash, Lf.khrWarmLinks, Lf.heldFrames, Lf.lifeformFold, Lf.underwaterTwins, Lf.khrWarmGate, Lf.iosWebKit15))),
             {
-              firstVertex: dr
-            } = Vr;
-          return void 0 === dr ? Zr : Zr.then((rr => ((0, wr.d)(or, dr), rr)))
-        }(rr, Wr, or, mr, xr, Vr), IW, `${Fr.m.RenderSurfaceUnusable}: the renderer didn't open in ${IW/1e3} s`, JW),
-        dr = new fr.f(or);
+              firstVertex: Ef
+            } = Lf;
+          return void 0 === Ef ? nf : nf.then((ff => ((0, Af.d)(If, Ef), ff)))
+        }(ff, tf, If, bf, ef, Lf), Gt, `${Kf.p.RenderSurfaceUnusable}: the renderer didn't open in ${Gt/1e3} s`, it),
+        Ef = new Yf.g(If);
       try {
-        return await Zr()
-      } catch (Rr) {
-        if (!(0, fr.i)(Rr)) throw Rr;
-        const rr = await dr.waitForRestore();
-        if ("restored" !== rr) throw Rr.message += "not_restored" === rr ? `; not restored in ${fr.c/1e3} s` : "; no loss event", Rr;
-        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await Zr()
+        return await nf()
+      } catch (af) {
+        if (!(0, Yf.j)(af)) throw af;
+        const ff = await Ef.waitForRestore();
+        if ("restored" !== ff) throw af.message += "not_restored" === ff ? `; not restored in ${Yf.c/1e3} s` : "; no loss event", af;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await nf()
       } finally {
-        dr.stop()
+        Ef.stop()
       }
     }
-    async function MW(rr, Wr, or, mr, xr, Vr) {
-      if ("function" !== typeof rr.NWr) throw new Error("this core has no set_renderer");
-      const Zr = await vW(Wr, tW, or, xr, mr, Vr);
+    async function xt(ff, tf, If, bf, ef, Lf) {
+      if ("function" !== typeof ff.o5) throw new Error("this core has no set_renderer");
+      const nf = await Zt(tf, vt, If, ef, bf, Lf);
       try {
-        rr.NWr(Zr)
-      } catch (dr) {
-        throw JW(Zr), dr
+        ff.o5(nf)
+      } catch (Ef) {
+        throw it(nf), Ef
       }
     }
 
-    function JW(rr) {
+    function it(ff) {
       try {
-        rr.free()
+        ff.free()
       } catch {}
     }
   },
-  39955: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  39948: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => bf
     });
-    const mr = {
+    const bf = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -895,305 +895,305 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  39822: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Br,
-      e: () => Nr,
-      g: () => Sr,
-      i: () => nr
+  39845: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Xf,
+      g: () => of,
+      h: () => zf,
+      l: () => Df
     });
-    const mr = 2e3,
-      xr = "unavailable";
-    let Vr = () => Promise.resolve().then((() => or(2142))),
-      Zr = null,
-      dr = null,
-      Rr = gr();
+    const bf = 2e3,
+      ef = "unavailable";
+    let Lf = () => Promise.resolve().then((() => If(2205))),
+      nf = null,
+      Ef = null,
+      af = df();
 
-    function gr() {
-      let rr = () => {};
+    function df() {
+      let ff = () => {};
       return {
-        promise: new Promise((Wr => {
-          rr = () => {
-            Wr(null)
+        promise: new Promise((tf => {
+          ff = () => {
+            tf(null)
           }
         })),
-        resolve: rr
+        resolve: ff
       }
     }
 
-    function Xr() {
-      if (null === Zr) {
-        const rr = Vr();
-        Zr = rr, rr.then((Wr => {
-          Zr === rr && (dr = Wr)
+    function sf() {
+      if (null === nf) {
+        const ff = Lf();
+        nf = ff, ff.then((tf => {
+          nf === ff && (Ef = tf)
         }), (() => {
-          Zr === rr && (Zr = null)
+          nf === ff && (nf = null)
         }))
       }
-      return Zr
+      return nf
     }
 
-    function nr() {
-      Xr().catch((() => {}))
+    function Df() {
+      sf().catch((() => {}))
     }
 
-    function Sr() {
-      Rr.resolve()
+    function zf() {
+      af.resolve()
     }
 
-    function Er(rr, Wr, or, mr) {
-      if (null === rr) return {
-        errorKind: Wr,
-        fingerprint: xr,
-        dedupe: `${Wr}|${mr}`
+    function uf(ff, tf, If, bf) {
+      if (null === ff) return {
+        errorKind: tf,
+        fingerprint: ef,
+        dedupe: `${tf}|${bf}`
       };
       const {
-        fingerprint: Vr
-      } = rr.clientErrorKey(Wr, or, mr);
+        fingerprint: Lf
+      } = ff.clientErrorKey(tf, If, bf);
       return {
-        errorKind: Wr,
-        fingerprint: Vr,
-        dedupe: Vr
+        errorKind: tf,
+        fingerprint: Lf,
+        dedupe: Lf
       }
     }
 
-    function Br(rr, Wr, or, mr) {
-      return null === dr ? mr ? (nr(), Er(null, rr, Wr, or)) : null : Er(dr, rr, Wr, or)
+    function Xf(ff, tf, If, bf) {
+      return null === Ef ? bf ? (Df(), uf(null, ff, tf, If)) : null : uf(Ef, ff, tf, If)
     }
-    async function Nr(rr, Wr, or) {
-      let xr;
-      const Vr = new Promise((rr => {
-        xr = setTimeout((() => {
-          rr(null)
-        }), mr)
+    async function of(ff, tf, If) {
+      let ef;
+      const Lf = new Promise((ff => {
+        ef = setTimeout((() => {
+          ff(null)
+        }), bf)
       }));
       try {
-        return Er(await Promise.race([Xr(), Vr, Rr.promise]), rr, Wr, or)
+        return uf(await Promise.race([sf(), Lf, af.promise]), ff, tf, If)
       } catch {
-        return Er(null, rr, Wr, or)
+        return uf(null, ff, tf, If)
       } finally {
-        clearTimeout(xr)
+        clearTimeout(ef)
       }
     }
   },
-  39816: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      BUILT_IN_ANIMATIONS_SITE: () => WW,
-      CAMERA_DIRECTOR_SITE: () => dW,
-      CORE_ERRORS_SITE: () => Hr,
-      EVENT_OVERFLOW_SITE: () => rW,
-      FIRST_VIEW_SITE: () => xW,
-      GraphicsLostError: () => Ro,
-      JOIN_SITE: () => Tr,
-      LEAVE_SITE: () => Yr,
-      MAIN_THREAD_SITE: () => VW,
-      MODEL_FEED_SITE: () => sr,
-      MODEL_POOL_SITE: () => yr,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => XW,
-      NON_FATAL_REPORTS_PER_SESSION: () => kW,
-      PREVIEW_ANIMATIONS_SITE: () => jr,
-      RENDER_RELOAD_SITE: () => Pr,
-      REQUEST_DEVICE_SITE: () => ZW,
-      TEXTURE_NAMES_SITE: () => ir,
-      TEXTURE_PACK_FEED_SITE: () => oW,
-      TEXTURE_PACK_SWAP_SITE: () => mW,
-      TurnstilePageError: () => Ko,
-      WASM_LOAD_SITE: () => ur,
-      countRenderLost: () => Vm,
-      crashError: () => eW,
-      crashReportsSettled: () => sW,
-      deviceLossFields: () => ro,
-      deviceLossWords: () => Wm,
-      flushCrashReports: () => TW,
-      joinFailureCode: () => Lo,
-      loadRecoveryCode: () => Eo,
-      lokiTransport: () => EW,
-      modelFailureCode: () => wo,
-      readTrap: () => mo,
-      renderLoss: () => xm,
-      renderReloadMessage: () => om,
-      reportBootUnshown: () => To,
-      reportCameraDirectorFault: () => io,
-      reportCoreErrors: () => PW,
-      reportCrash: () => IW,
-      reportDataLoadFailure: () => nm,
-      reportDisconnect: () => Ao,
-      reportDroppedRequiredLimits: () => No,
-      reportEventOverflow: () => to,
-      reportFirstViewNoTerrain: () => Ho,
-      reportFirstViewUnshown: () => uo,
-      reportGlOpenReload: () => Uo,
-      reportLightFault: () => vo,
-      reportLoadRecovery: () => Bo,
-      reportLoadReload: () => Do,
-      reportMainStall: () => Yo,
-      reportMemoryShed: () => Jo,
-      reportModelFailure: () => Oo,
-      reportModelPoolFailure: () => ko,
-      reportModelsModuleRetry: () => ho,
-      reportNoBackendRetry: () => no,
-      reportPageJoinFailure: () => Fo,
-      reportReconnectGaveUp: () => fo,
-      reportRenderRecovery: () => qW,
-      reportRenderReload: () => Rm,
-      reportReplayFault: () => yo,
-      reportStaleBuildReload: () => Em,
-      reportStoppedCore: () => Vo,
-      reportTerrainTextureFailure: () => gm,
-      reportTexturePackFeedLoadFailure: () => bo,
-      reportTexturePackKeptOut: () => Go,
-      reportUnstreamedCoreLoad: () => po,
-      reportUnusedSeat: () => Co,
-      reportWorkerLost: () => eo,
-      reportWorkerStartTimeout: () => so,
-      reportWorldgenGaveUp: () => Mo,
-      reportWorldgenLoadFailure: () => co,
-      reportWorldgenWorkerLost: () => Io,
-      resetCrashReports: () => yW,
-      setCrashAdPreload: () => QW,
-      setCrashBackend: () => lW,
-      setCrashCoreRecycles: () => FW,
-      setCrashScreen: () => DW,
-      setCrashTransport: () => UW,
-      showCrash: () => xo,
-      showJoinFailure: () => Qo,
-      showUnsupported: () => go,
-      unknownSkyWords: () => iW,
-      unsupportedCrashScreen: () => Xo,
-      warmCrashCounts: () => MW
+  39841: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      BUILT_IN_ANIMATIONS_SITE: () => bt,
+      CAMERA_DIRECTOR_SITE: () => ct,
+      CORE_ERRORS_SITE: () => Mf,
+      EVENT_OVERFLOW_SITE: () => It,
+      FIRST_VIEW_SITE: () => nt,
+      GraphicsLostError: () => cI,
+      JOIN_SITE: () => qf,
+      LEAVE_SITE: () => gf,
+      MAIN_THREAD_SITE: () => Et,
+      MODEL_FEED_SITE: () => pf,
+      MODEL_POOL_SITE: () => Ff,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => zt,
+      NON_FATAL_REPORTS_PER_SESSION: () => Rt,
+      PREVIEW_ANIMATIONS_SITE: () => tt,
+      RENDER_RELOAD_SITE: () => ft,
+      REQUEST_DEVICE_SITE: () => dt,
+      TEXTURE_NAMES_SITE: () => Hf,
+      TEXTURE_PACK_FEED_SITE: () => et,
+      TEXTURE_PACK_SWAP_SITE: () => Lt,
+      TurnstilePageError: () => TI,
+      WASM_LOAD_SITE: () => Wf,
+      countRenderLost: () => nb,
+      crashError: () => Nt,
+      crashReportsSettled: () => Ft,
+      deviceLossFields: () => bI,
+      deviceLossWords: () => Ib,
+      flushCrashReports: () => gt,
+      joinFailureCode: () => OI,
+      loadRecoveryCode: () => XI,
+      lokiTransport: () => ot,
+      modelFailureCode: () => AI,
+      readTrap: () => nI,
+      renderLoss: () => Lb,
+      renderReloadMessage: () => bb,
+      reportBootUnshown: () => WI,
+      reportCameraDirectorFault: () => FI,
+      reportCoreErrors: () => tI,
+      reportCrash: () => Gt,
+      reportDataLoadFailure: () => Db,
+      reportDisconnect: () => QI,
+      reportDroppedRequiredLimits: () => CI,
+      reportEventOverflow: () => mI,
+      reportFirstViewNoTerrain: () => iI,
+      reportFirstViewUnshown: () => MI,
+      reportGlOpenReload: () => wI,
+      reportLightFault: () => NI,
+      reportLoadRecovery: () => oI,
+      reportLoadReload: () => JI,
+      reportMainStall: () => qI,
+      reportMemoryShed: () => ZI,
+      reportModelFailure: () => SI,
+      reportModelPoolFailure: () => VI,
+      reportModelsModuleRetry: () => jI,
+      reportNoBackendRetry: () => zI,
+      reportPageJoinFailure: () => KI,
+      reportReconnectGaveUp: () => YI,
+      reportRenderRecovery: () => Mt,
+      reportRenderReload: () => db,
+      reportReplayFault: () => pI,
+      reportStaleBuildReload: () => ub,
+      reportStoppedCore: () => aI,
+      reportTerrainTextureFailure: () => cb,
+      reportTexturePackFeedLoadFailure: () => PI,
+      reportTexturePackKeptOut: () => yI,
+      reportUnstreamedCoreLoad: () => rI,
+      reportUnusedSeat: () => BI,
+      reportWorkerLost: () => hI,
+      reportWorkerStartTimeout: () => gI,
+      reportWorldgenGaveUp: () => GI,
+      reportWorldgenLoadFailure: () => RI,
+      reportWorldgenWorkerLost: () => vI,
+      resetCrashReports: () => Ht,
+      setCrashAdPreload: () => lt,
+      setCrashBackend: () => Kt,
+      setCrashCoreRecycles: () => Bt,
+      setCrashScreen: () => rt,
+      setCrashTransport: () => Ut,
+      showCrash: () => EI,
+      showJoinFailure: () => kI,
+      showUnsupported: () => sI,
+      unknownSkyWords: () => fI,
+      unsupportedCrashScreen: () => DI,
+      warmCrashCounts: () => xt
     });
-    var mr = or(707),
-      xr = or(119),
-      Vr = or(845),
-      Zr = or(1587),
-      dr = or(1452),
-      Rr = or(2158),
-      gr = or(899),
-      Xr = or(2151),
-      nr = or(6013),
-      Sr = or(39822),
-      Er = or(6995),
-      Br = or(39826),
-      Nr = or(37174),
-      Ur = or(3107),
-      zr = or(37165),
-      Dr = or(6194),
-      pr = or(773),
-      Kr = or(765),
-      Lr = or(3116),
-      lr = or(8699),
-      Qr = or(1079),
-      Fr = or(39837),
-      ar = or(39860),
-      Cr = or(39870),
-      Ar = or(39879),
-      fr = or(39887),
-      wr = or(39894),
-      Or = or(39798),
-      kr = or(3042),
-      hr = or(3050),
-      cr = or(39928),
-      br = or(39868),
-      Gr = or(39946),
-      tr = or(39957),
-      er = or(5578),
-      Ir = or(39962),
-      vr = or(39743),
-      Mr = or(39539),
-      Jr = or(39964);
-    const qr = "[bloxd-wasm-client]",
-      Hr = "coreErrors",
-      ur = "wasmLoad",
-      Tr = "join",
-      Yr = "leave",
-      sr = "modelFeed",
-      yr = "modelWorkerPool",
-      ir = "textureNames",
-      Pr = "renderReload",
-      jr = "previewAnimations",
-      rW = "eventOverflow",
-      WW = "builtInAnimations",
-      oW = "texturePackFeed",
-      mW = "texturePackSwap",
-      xW = "firstView",
-      VW = "mainThread",
-      ZW = "requestDevice",
-      dW = "cameraDirector",
-      RW = 300,
-      gW = 64,
-      XW = 8;
-    let nW = 0;
-    const SW = new Set,
-      EW = (rr, Wr) => {
-        const or = aW[rr.kind],
-          mr = {
-            backend: pW,
-            adPreload: KW,
-            coreRecycles: LW
+    var bf = If(743),
+      ef = If(111),
+      Lf = If(856),
+      nf = If(1628),
+      Ef = If(1494),
+      af = If(2222),
+      df = If(929),
+      sf = If(2213),
+      Df = If(6007),
+      zf = If(39845),
+      uf = If(6959),
+      Xf = If(39848),
+      of = If(37179),
+      Cf = If(3130),
+      wf = If(37173),
+      Uf = If(6181),
+      Jf = If(799),
+      rf = If(791),
+      Tf = If(3138),
+      Of = If(8601),
+      kf = If(1128),
+      Kf = If(39859),
+      lf = If(39887),
+      Bf = If(39898),
+      Qf = If(39900),
+      Yf = If(39904),
+      Af = If(39907),
+      Sf = If(39826),
+      Vf = If(3087),
+      jf = If(3091),
+      Rf = If(39929),
+      Pf = If(39896),
+      yf = If(39944),
+      mf = If(39957),
+      hf = If(5523),
+      vf = If(39961),
+      Nf = If(39767),
+      Gf = If(39544),
+      Zf = If(39963);
+    const xf = "[bloxd-wasm-client]",
+      Mf = "coreErrors",
+      Wf = "wasmLoad",
+      qf = "join",
+      gf = "leave",
+      pf = "modelFeed",
+      Ff = "modelWorkerPool",
+      Hf = "textureNames",
+      ft = "renderReload",
+      tt = "previewAnimations",
+      It = "eventOverflow",
+      bt = "builtInAnimations",
+      et = "texturePackFeed",
+      Lt = "texturePackSwap",
+      nt = "firstView",
+      Et = "mainThread",
+      dt = "requestDevice",
+      ct = "cameraDirector",
+      st = 300,
+      Dt = 64,
+      zt = 8;
+    let ut = 0;
+    const Xt = new Set,
+      ot = (ff, tf) => {
+        const If = Qt[ff.kind],
+          bf = {
+            backend: Tt,
+            adPreload: Ot,
+            coreRecycles: kt
           };
-        if (null === or) return void BW(rr, Wr, mr, null);
-        const xr = (0, Sr.b)(or, rr.message, rr.code, rr.fatal);
-        null === xr ? uW("Loki", (async () => {
-          BW(rr, Wr, mr, await (0, Sr.e)(or, rr.message, rr.code))
-        })) : BW(rr, Wr, mr, xr)
+        if (null === If) return void Ct(ff, tf, bf, null);
+        const ef = (0, zf.e)(If, ff.message, ff.code, ff.fatal);
+        null === ef ? qt("Loki", (async () => {
+          Ct(ff, tf, bf, await (0, zf.g)(If, ff.message, ff.code))
+        })) : Ct(ff, tf, bf, ef)
       };
 
-    function BW(rr, Wr, or, mr) {
+    function Ct(ff, tf, If, bf) {
       let {
-        backend: xr,
-        adPreload: Vr,
-        coreRecycles: Zr
-      } = or;
+        backend: ef,
+        adPreload: Lf,
+        coreRecycles: nf
+      } = If;
       const {
-        kind: Rr,
-        code: gr,
-        site: nr,
-        fatal: Sr,
-        details: Er
-      } = rr;
-      if (!Sr)
-        if (null === mr || (0, Xr.b)(mr.errorKind) || SW.has(mr.dedupe)) {
-          if (nW >= XW) return;
-          nW++
-        } else SW.add(mr.dedupe);
-      const Br = {
-        ...Er,
-        kind: Rr,
-        code: gr,
-        site: nr,
-        fatal: String(Sr),
-        backend: xr
+        kind: af,
+        code: df,
+        site: Df,
+        fatal: zf,
+        details: uf
+      } = ff;
+      if (!zf)
+        if (null === bf || (0, sf.e)(bf.errorKind) || Xt.has(bf.dedupe)) {
+          if (ut >= zt) return;
+          ut++
+        } else Xt.add(bf.dedupe);
+      const Xf = {
+        ...uf,
+        kind: af,
+        code: df,
+        site: Df,
+        fatal: String(zf),
+        backend: ef
       };
-      Vr && (Br.adPreload = "true"), Zr > 0 && (Br.coreRecycles = String(Zr)), null !== mr && (Br.errorKind = mr.errorKind, Br.fingerprint = mr.fingerprint), Wr instanceof Error && "string" === typeof Wr.stack && (Br.causeStack = Wr.stack.slice(0, 2e3)), (0, dr.WK)(eW(rr, Wr), Br)
+      Lf && (Xf.adPreload = "true"), nf > 0 && (Xf.coreRecycles = String(nf)), null !== bf && (Xf.errorKind = bf.errorKind, Xf.fingerprint = bf.fingerprint), tf instanceof Error && "string" === typeof tf.stack && (Xf.causeStack = tf.stack.slice(0, 2e3)), (0, Ef.mw)(Nt(ff, tf), Xf)
     }
-    let NW = EW;
+    let wt = ot;
 
-    function UW(rr) {
-      const Wr = NW;
-      return NW = rr, Wr
+    function Ut(ff) {
+      const tf = wt;
+      return wt = ff, tf
     }
-    let zW = () => {};
+    let Jt = () => {};
 
-    function DW(rr) {
-      const Wr = zW;
-      return zW = rr, Wr
+    function rt(ff) {
+      const tf = Jt;
+      return Jt = ff, tf
     }
-    let pW = "unpicked",
-      KW = !1,
-      LW = 0;
+    let Tt = "unpicked",
+      Ot = !1,
+      kt = 0;
 
-    function lW(rr) {
-      pW = rr
-    }
-
-    function QW(rr) {
-      KW = rr
+    function Kt(ff) {
+      Tt = ff
     }
 
-    function FW(rr) {
-      LW = rr
+    function lt(ff) {
+      Ot = ff
     }
-    const aW = {
+
+    function Bt(ff) {
+      kt = ff
+    }
+    const Qt = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -1220,7 +1220,7 @@ export const modules = {
         linkCensus: "wasm_load",
         linksReadAfterView: "wasm_load"
       },
-      CW = {
+      Yt = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -1230,502 +1230,502 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      AW = new Set(["unstreamedLoad"]),
-      fW = new Set(["linkCensus", "linksReadAfterView"]);
+      At = new Set(["unstreamedLoad"]),
+      St = new Set(["linkCensus", "linksReadAfterView"]);
 
-    function wW(rr) {
-      return fW.has(rr) || AW.has(rr)
+    function Vt(ff) {
+      return St.has(ff) || At.has(ff)
     }
-    let OW = !1;
-    const kW = 20,
-      hW = new Map;
-    let cW = 0,
-      bW = 0;
-    const GW = new Set,
-      tW = new Set;
+    let jt = !1;
+    const Rt = 20,
+      Pt = new Map;
+    let yt = 0,
+      mt = 0;
+    const ht = new Set,
+      vt = new Set;
 
-    function eW(rr, Wr) {
-      const or = Object.assign(new Error(`${rr.code}: ${rr.message}`), {
+    function Nt(ff, tf) {
+      const If = Object.assign(new Error(`${ff.code}: ${ff.message}`), {
         name: "WasmClientCrash",
-        cause: null !== Wr && void 0 !== Wr ? Wr : void 0
+        cause: null !== tf && void 0 !== tf ? tf : void 0
       });
-      return Wr instanceof Error && Wr.stack && (or.stack = Wr.stack), or
+      return tf instanceof Error && tf.stack && (If.stack = tf.stack), If
     }
 
-    function IW(rr) {
-      var Wr, mr;
+    function Gt(ff) {
+      var tf, bf;
       const {
-        kind: xr,
-        code: Vr,
-        site: Zr,
-        fatal: dr,
-        message: gr,
-        error: Xr
-      } = rr, nr = !1 !== rr.toTransport && !AW.has(xr), Sr = !dr && nr && !fW.has(xr), Er = {
-        kind: xr,
-        code: Vr,
-        site: Zr,
-        fatal: dr,
-        message: gr,
-        details: null !== (Wr = rr.details) && void 0 !== Wr ? Wr : {}
-      }, Br = `${Vr}@${Zr}${void 0===rr.instance?"":`#${rr.instance}`}${dr?"!":""}`, Nr = (null !== (mr = hW.get(Br)) && void 0 !== mr ? mr : 0) + 1;
-      if (hW.set(Br, Nr), 1 === Nr && (wW(xr) || HW((() => {
-          const Wr = rr.countAs;
-          void 0 === Wr || GW.has(Wr.errorKind) ? (0, Rr.k)(xr, Vr, gr) : (0, Rr.h)(Wr.errorKind, Wr.code, `${Wr.error.name}: ${Wr.error.message}`)
-        }))), void 0 !== rr.countAs && 1 === Nr && JW(rr.countAs), Nr > 1 ? 0 === (Nr & Nr - 1) && HW((() => {
-          console.warn(`${qr} ${Vr} at ${Zr} reported ${Nr} times`)
-        })) : Sr && cW >= kW ? HW((() => {
-          console.warn(`${qr} ${xr} ${Vr} at ${Zr}: ${gr} (not sent: the session's ${kW} went)`, Er.details, null !== Xr && void 0 !== Xr ? Xr : "")
-        })) : (Sr && cW++, function(rr, Wr, mr, xr) {
-          var Vr, Zr;
+        kind: ef,
+        code: Lf,
+        site: nf,
+        fatal: Ef,
+        message: df,
+        error: sf
+      } = ff, Df = !1 !== ff.toTransport && !At.has(ef), zf = !Ef && Df && !St.has(ef), uf = {
+        kind: ef,
+        code: Lf,
+        site: nf,
+        fatal: Ef,
+        message: df,
+        details: null !== (tf = ff.details) && void 0 !== tf ? tf : {}
+      }, Xf = `${Lf}@${nf}${void 0===ff.instance?"":`#${ff.instance}`}${Ef?"!":""}`, of = (null !== (bf = Pt.get(Xf)) && void 0 !== bf ? bf : 0) + 1;
+      if (Pt.set(Xf, of), 1 === of && (Vt(ef) || Wt((() => {
+          const tf = ff.countAs;
+          void 0 === tf || ht.has(tf.errorKind) ? (0, af.j)(ef, Lf, df) : (0, af.h)(tf.errorKind, tf.code, `${tf.error.name}: ${tf.error.message}`)
+        }))), void 0 !== ff.countAs && 1 === of && it(ff.countAs), of > 1 ? 0 === (of & of - 1) && Wt((() => {
+          console.warn(`${xf} ${Lf} at ${nf} reported ${of} times`)
+        })) : zf && yt >= Rt ? Wt((() => {
+          console.warn(`${xf} ${ef} ${Lf} at ${nf}: ${df} (not sent: the session's ${Rt} went)`, uf.details, null !== sf && void 0 !== sf ? sf : "")
+        })) : (zf && yt++, function(ff, tf, bf, ef) {
+          var Lf, nf;
           const {
-            kind: dr,
-            code: gr,
-            site: Xr,
-            fatal: nr,
-            message: Sr,
-            details: Er
-          } = rr;
-          HW((() => {
-            (nr ? console.error : console.warn)(`${qr} ${dr} ${gr} at ${Xr}: ${Sr}`, Er, null !== Wr && void 0 !== Wr ? Wr : "")
+            kind: Ef,
+            code: df,
+            site: sf,
+            fatal: Df,
+            message: zf,
+            details: uf
+          } = ff;
+          Wt((() => {
+            (Df ? console.error : console.warn)(`${xf} ${Ef} ${df} at ${sf}: ${zf}`, uf, null !== tf && void 0 !== tf ? tf : "")
           }));
-          const Br = CW[dr],
-            Nr = null !== (Vr = null !== (Zr = aW[dr]) && void 0 !== Zr ? Zr : Br) && void 0 !== Vr ? Vr : null;
-          xr || null === Nr || vW((async () => {
+          const Xf = Yt[Ef],
+            of = null !== (Lf = null !== (nf = Qt[Ef]) && void 0 !== nf ? nf : Xf) && void 0 !== Lf ? Lf : null;
+          ef || null === of || Zt((async () => {
             const {
-              reportCappedWasmFailure: Wr,
-              reportUncappedWasmFailure: mr,
-              reportWasmFailure: xr
-            } = await or.e(247).then((() => or(37161))), Vr = fW.has(dr) ? mr : void 0 === Br ? xr : Wr, Zr = function(rr) {
+              reportCappedWasmFailure: tf,
+              reportUncappedWasmFailure: bf,
+              reportWasmFailure: ef
+            } = await If.e(247).then((() => If(37167))), Lf = St.has(Ef) ? bf : void 0 === Xf ? ef : tf, nf = function(ff) {
               let {
-                kind: Wr,
-                site: or,
-                fatal: mr,
-                details: xr
-              } = rr;
-              if ("crash" !== Wr) return;
+                kind: tf,
+                site: If,
+                fatal: bf,
+                details: ef
+              } = ff;
+              if ("crash" !== tf) return;
               return {
-                ...xr,
-                site: or,
-                fatal: String(mr)
+                ...ef,
+                site: If,
+                fatal: String(bf)
               }
-            }(rr), Xr = () => {
-              void 0 === Zr ? Vr(Nr, Sr, gr) : Vr(Nr, Sr, gr, Zr)
+            }(ff), sf = () => {
+              void 0 === nf ? Lf(of, zf, df) : Lf(of, zf, df, nf)
             };
-            wW(dr) ? (0, Rr.b)(Xr) : Xr()
+            Vt(Ef) ? (0, af.e)(sf) : sf()
           }));
-          mr && HW((() => {
-            NW(rr, Wr)
+          bf && Wt((() => {
+            wt(ff, tf)
           }))
-        }(Er, Xr, nr, void 0 !== rr.countAs)), dr) {
-        var Ur;
-        const Wr = null !== (Ur = rr.screen) && void 0 !== Ur ? Ur : {
-          text: (0, tr.f)(Er, !0),
+        }(uf, sf, Df, void 0 !== ff.countAs)), Ef) {
+        var Cf;
+        const tf = null !== (Cf = ff.screen) && void 0 !== Cf ? Cf : {
+          text: (0, mf.d)(uf, !0),
           reload: !0,
           stillBlocked: null
         };
-        HW((() => {
-          zW(Wr)
+        Wt((() => {
+          Jt(tf)
         }))
       }
-      return Er
+      return uf
     }
 
-    function vW(rr) {
-      uW("counts", (async () => {
+    function Zt(ff) {
+      qt("counts", (async () => {
         const {
-          peekVisitSessionId: Wr
-        } = await Promise.resolve().then((() => or(1135)));
-        null !== Wr() && (await rr(), OW = !0)
+          peekVisitSessionId: tf
+        } = await Promise.resolve().then((() => If(1198)));
+        null !== tf() && (await ff(), jt = !0)
       }))
     }
 
-    function MW() {
-      Promise.all([Promise.resolve().then((() => or(1135))), or.e(247).then((() => or(37161)))]).catch((rr => {
-        console.warn(`${qr} the counts' modules didn't load ahead`, rr)
+    function xt() {
+      Promise.all([Promise.resolve().then((() => If(1198))), If.e(247).then((() => If(37167)))]).catch((ff => {
+        console.warn(`${xf} the counts' modules didn't load ahead`, ff)
       }))
     }
 
-    function JW(rr) {
-      GW.has(rr.errorKind) || (GW.add(rr.errorKind), vW((async () => {
+    function it(ff) {
+      ht.has(ff.errorKind) || (ht.add(ff.errorKind), Zt((async () => {
         const {
-          reportClientError: Wr
-        } = await Promise.resolve().then((() => or(2136)));
-        Wr(rr.errorKind, rr.error, rr.code, !0, void 0, rr.fields)
+          reportClientError: tf
+        } = await Promise.resolve().then((() => If(2200)));
+        tf(ff.errorKind, ff.error, ff.code, !0, void 0, ff.fields)
       })))
     }
 
-    function qW(rr, Wr) {
-      uW("render_lost", (async () => {
+    function Mt(ff, tf) {
+      qt("render_lost", (async () => {
         const [{
-          reportClientError: mr
+          reportClientError: bf
         }, {
-          CAPPED_COUNTS_VISIT_CAP: xr
-        }] = await Promise.all([Promise.resolve().then((() => or(2136))), or.e(247).then((() => or(37161)))]);
-        mr("render_lost", Wr, rr, !0, xr)
+          CAPPED_COUNTS_VISIT_CAP: ef
+        }] = await Promise.all([Promise.resolve().then((() => If(2200))), If.e(247).then((() => If(37167)))]);
+        bf("render_lost", tf, ff, !0, ef)
       }))
     }
 
-    function HW(rr) {
+    function Wt(ff) {
       try {
-        rr()
-      } catch (Wr) {
+        ff()
+      } catch (tf) {
         try {
-          console.warn(`${qr} could not send a report`, Wr)
+          console.warn(`${xf} could not send a report`, tf)
         } catch {}
       }
     }
 
-    function uW(rr, Wr) {
+    function qt(ff, tf) {
       try {
-        const or = Wr().catch((Wr => {
-          console.warn(`${qr} could not send the report to ${rr}`, Wr)
+        const If = tf().catch((tf => {
+          console.warn(`${xf} could not send the report to ${ff}`, tf)
         })).finally((() => {
-          tW.delete(or)
+          vt.delete(If)
         }));
-        tW.add(or)
-      } catch (or) {
-        console.warn(`${qr} could not send the report to ${rr}`, or)
+        vt.add(If)
+      } catch (If) {
+        console.warn(`${xf} could not send the report to ${ff}`, If)
       }
     }
-    async function TW(rr) {
-      let Wr;
-      (0, Sr.g)();
-      const or = new Promise((or => {
-        Wr = setTimeout(or, rr)
+    async function gt(ff) {
+      let tf;
+      (0, zf.h)();
+      const If = new Promise((If => {
+        tf = setTimeout(If, ff)
       }));
-      await Promise.race([YW(), or]), clearTimeout(Wr)
+      await Promise.race([pt(), If]), clearTimeout(tf)
     }
-    async function YW() {
-      if (await Promise.allSettled([...tW]), OW) try {
+    async function pt() {
+      if (await Promise.allSettled([...vt]), jt) try {
         const {
-          flushClientAnalyticsEvents: rr
-        } = await Promise.resolve().then((() => or(1787)));
-        await rr()
-      } catch (rr) {
-        console.warn(`${qr} could not send the counts`, rr)
+          flushClientAnalyticsEvents: ff
+        } = await Promise.resolve().then((() => If(1820)));
+        await ff()
+      } catch (ff) {
+        console.warn(`${xf} could not send the counts`, ff)
       }
     }
-    async function sW() {
-      for (; tW.size > 0;) await Promise.allSettled([...tW])
+    async function Ft() {
+      for (; vt.size > 0;) await Promise.allSettled([...vt])
     }
 
-    function yW() {
-      hW.clear(), cW = 0, OW = !1, nW = 0, SW.clear(), bW = 0, GW.clear(), (0, Br.u)()
+    function Ht() {
+      Pt.clear(), yt = 0, jt = !1, ut = 0, Xt.clear(), mt = 0, ht.clear(), (0, Xf.C)()
     }
 
-    function iW(rr) {
-      const Wr = "object" === typeof rr && null !== rr ? rr.type : rr;
-      return "string" !== typeof Wr ? "sky not named" : `sky ${JSON.stringify(Array.from(Wr).slice(0,gW).join(""))}`
+    function fI(ff) {
+      const tf = "object" === typeof ff && null !== ff ? ff.type : ff;
+      return "string" !== typeof tf ? "sky not named" : `sky ${JSON.stringify(Array.from(tf).slice(0,Dt).join(""))}`
     }
 
-    function PW(rr, Wr, or, mr) {
-      bW += Wr;
+    function tI(ff, tf, If, bf) {
+      mt += tf;
       for (const {
-          code: dr,
-          detail: Rr
+          code: Ef,
+          detail: af
         }
-        of rr) {
-        var xr, Vr, Zr;
-        const rr = (0, Er.ne)(dr),
-          Wr = (0, Br.e)(dr, Rr),
-          gr = (0, Br.m)(dr, Rr),
-          Xr = Wr ? "CORE-RenderLinkPending" : null !== gr ? (0, Br.k)(gr) : `CORE-${rr}`,
-          nr = (0, Br.b)(dr, Rr),
-          Sr = null === mr || void 0 === mr ? void 0 : mr(dr, Rr),
-          Ur = void 0 !== (null === nr || void 0 === nr ? void 0 : nr.gpuDetails),
-          zr = Ur ? null === (xr = (0, Kr.z)()) || void 0 === xr ? void 0 : xr.renderer : void 0,
-          Dr = Ur ? ` ${(0,Br.n)()}` : "",
-          pr = Array.from([zr && `gpu ${(0,Nr.b)(zr)}`, Sr].filter(Boolean).join("; ")).slice(0, RW).join(""),
-          Lr = `core error ${rr}${null!==(Vr=null===nr||void 0===nr?void 0:nr.words)&&void 0!==Vr?Vr:""}${Dr}${pr?`: ${pr}`:""}`,
-          lr = {
-            errorCode: String(dr),
-            detail: String(Rr),
-            droppedBefore: String(bW),
-            wasmBuild: or.wasm,
-            clientVersion: or.client,
-            ...null === nr || void 0 === nr ? void 0 : nr.gpuDetails,
-            ...ro(dr, Rr)
+        of ff) {
+        var ef, Lf, nf;
+        const ff = (0, uf.Td)(Ef),
+          tf = (0, Xf.f)(Ef, af),
+          df = (0, Xf.r)(Ef, af),
+          sf = tf ? "CORE-RenderLinkPending" : null !== df ? (0, Xf.p)(df) : `CORE-${ff}`,
+          Df = (0, Xf.b)(Ef, af),
+          zf = null === bf || void 0 === bf ? void 0 : bf(Ef, af),
+          Cf = void 0 !== (null === Df || void 0 === Df ? void 0 : Df.gpuDetails),
+          wf = Cf ? null === (ef = (0, rf.y)()) || void 0 === ef ? void 0 : ef.renderer : void 0,
+          Uf = Cf ? ` ${(0,Xf.t)()}` : "",
+          Jf = Array.from([wf && `gpu ${(0,of.d)(wf)}`, zf].filter(Boolean).join("; ")).slice(0, st).join(""),
+          Tf = `core error ${ff}${null!==(Lf=null===Df||void 0===Df?void 0:Df.words)&&void 0!==Lf?Lf:""}${Uf}${Jf?`: ${Jf}`:""}`,
+          Of = {
+            errorCode: String(Ef),
+            detail: String(af),
+            droppedBefore: String(mt),
+            wasmBuild: If.wasm,
+            clientVersion: If.client,
+            ...null === Df || void 0 === Df ? void 0 : Df.gpuDetails,
+            ...bI(Ef, af)
           };
-        (0, Br.g)(dr, Rr) ? HW((() => {
-          console.info(`${qr} coreError ${Xr}: ${Lr} (not sent: a session's underwater twins note, no failure)`, lr)
-        })): null !== nr && (0, Br.r)(nr) ? HW((() => {
-          console.warn(`${qr} coreError ${Xr}: ${Lr} (not sent: the session's render warnings of its kind went)`, lr)
-        })) : jW(dr) ? HW((() => {
-          console.warn(`${qr} coreError ${Xr}: ${Lr} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, lr)
-        })) : IW({
-          kind: Wr || "recovered" === gr ? "recovered" : oo(dr, Rr),
-          code: Xr,
-          site: Hr,
+        (0, Xf.l)(Ef, af) ? Wt((() => {
+          console.info(`${xf} coreError ${sf}: ${Tf} (not sent: a session's underwater twins note, no failure)`, Of)
+        })): null !== Df && (0, Xf.z)(Df) ? Wt((() => {
+          console.warn(`${xf} coreError ${sf}: ${Tf} (not sent: the session's render warnings of its kind went)`, Of)
+        })) : II(Ef) ? Wt((() => {
+          console.warn(`${xf} coreError ${sf}: ${Tf} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, Of)
+        })) : Gt({
+          kind: tf || "recovered" === df ? "recovered" : LI(Ef, af),
+          code: sf,
+          site: Mf,
           fatal: !1,
-          message: Lr,
-          details: lr,
-          instance: null !== (Zr = null === nr || void 0 === nr ? void 0 : nr.instance) && void 0 !== Zr ? Zr : Wo(dr, Rr)
+          message: Tf,
+          details: Of,
+          instance: null !== (nf = null === Df || void 0 === Df ? void 0 : Df.instance) && void 0 !== nf ? nf : eI(Ef, af)
         })
       }
     }
 
-    function jW(rr) {
-      if (rr !== Er.N.AudioUnknownSound && rr !== Er.N.PresentationClipUnplayable) return !1;
+    function II(ff) {
+      if (ff !== uf.Q.AudioUnknownSound && ff !== uf.Q.PresentationClipUnplayable) return !1;
       const {
-        gameNameWithVariation: Wr,
-        lobbyName: or
-      } = (0, Zr.c)();
-      return null !== Wr && (!!(0, mr.l)(Wr) || rr === Er.N.AudioUnknownSound && (0, xr.d)(Wr, or))
+        gameNameWithVariation: tf,
+        lobbyName: If
+      } = (0, nf.c)();
+      return null !== tf && (!!(0, bf.l)(tf) || ff === uf.Q.AudioUnknownSound && (0, ef.h)(tf, If))
     }
 
-    function ro(rr, Wr) {
-      if (rr !== Er.N.RenderDeviceLost) return;
-      const or = Wr >>> Er.Y.LINKS_IN_FLIGHT_SHIFT & Er.Y.LINKS_IN_FLIGHT_MAX,
-        mr = Wr >>> Er.Y.OLDEST_LINK_SHIFT & Er.Y.OLDEST_LINK_MAX;
+    function bI(ff, tf) {
+      if (ff !== uf.Q.RenderDeviceLost) return;
+      const If = tf >>> uf.Z.LINKS_IN_FLIGHT_SHIFT & uf.Z.LINKS_IN_FLIGHT_MAX,
+        bf = tf >>> uf.Z.OLDEST_LINK_SHIFT & uf.Z.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(or),
-        oldestLinkMs: String(mr * Er.Y.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(If),
+        oldestLinkMs: String(bf * uf.Z.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function Wo(rr, Wr) {
-      return rr === Er.N.RenderDeviceLost && 0 !== (Wr & Er.Y.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function eI(ff, tf) {
+      return ff === uf.Q.RenderDeviceLost && 0 !== (tf & uf.Z.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function oo(rr, Wr) {
-      return rr === Er.N.JobsHeapGaveUp ? "meshHeap" : (0, Br.f)(rr, Wr) ? "linksReadAfterView" : (0, Br.d)(rr, Wr) ? "linkCensus" : "coreError"
+    function LI(ff, tf) {
+      return ff === uf.Q.JobsHeapGaveUp ? "meshHeap" : (0, Xf.h)(ff, tf) ? "linksReadAfterView" : (0, Xf.e)(ff, tf) ? "linkCensus" : "coreError"
     }
 
-    function mo(rr) {
-      return (0, Ir.i)(rr instanceof vr.e ? rr.trap : rr, kr.J, kr.hb)
+    function nI(ff) {
+      return (0, vf.k)(ff instanceof Nf.e ? ff.trap : ff, Vf.A, Vf.Y)
     }
 
-    function xo(rr, Wr, or) {
-      return Zo(rr, Wr, or, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function EI(ff, tf, If) {
+      return dI(ff, tf, If, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function Vo(rr, Wr, or) {
-      return Zo(rr, Wr, or, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function aI(ff, tf, If) {
+      return dI(ff, tf, If, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function Zo(rr, Wr, or, mr, xr) {
+    function dI(ff, tf, If, bf, ef) {
       let {
-        memoryDetails: Vr = {},
-        memoryStep: Zr
-      } = mr;
+        memoryDetails: Lf = {},
+        memoryStep: nf
+      } = bf;
       const {
-        code: dr,
-        details: Rr,
-        message: gr
-      } = (0, Fr.N)(rr, Wr), Xr = [];
-      Object.assign(Rr, (0, Mr.d)(rr.error)), null !== or && (Rr.trapKind = or.kind, null !== or.panic && (Rr.panic = (0, Ir.h)(or.panic)), or.refusedBytes > 0 && (Rr.refusedAllocation = String(or.refusedBytes)), Xr.push((0, Ir.m)(or.kind, or.refusedBytes))), void 0 !== Zr && Xr.push(`memory=${Zr}`);
-      const nr = rr.error instanceof Ro;
-      return IW({
+        code: Ef,
+        details: af,
+        message: df
+      } = (0, Kf.Q)(ff, tf), sf = [];
+      Object.assign(af, (0, Gf.c)(ff.error)), null !== If && (af.trapKind = If.kind, null !== If.panic && (af.panic = (0, vf.j)(If.panic)), If.refusedBytes > 0 && (af.refusedAllocation = String(If.refusedBytes)), sf.push((0, vf.m)(If.kind, If.refusedBytes))), void 0 !== nf && sf.push(`memory=${nf}`);
+      const Df = ff.error instanceof cI;
+      return Gt({
         kind: "crash",
-        code: dr,
-        site: rr.site,
-        fatal: xr,
-        message: [...Xr, gr].join("; "),
+        code: Ef,
+        site: ff.site,
+        fatal: ef,
+        message: [...sf, df].join("; "),
         details: {
-          ...Rr,
-          ...Vr,
-          ...void 0 === Zr ? {} : {
-            memoryStep: Zr
+          ...af,
+          ...Lf,
+          ...void 0 === nf ? {} : {
+            memoryStep: nf
           }
         },
-        error: rr.error,
-        screen: nr ? Xo("graphicsLost") : void 0
+        error: ff.error,
+        screen: Df ? DI("graphicsLost") : void 0
       })
     }
-    class Ro extends Error {}
+    class cI extends Error {}
 
-    function go(rr, Wr, or) {
-      return IW({
+    function sI(ff, tf, If) {
+      return Gt({
         kind: "unsupported",
-        code: Wr,
-        site: ur,
+        code: tf,
+        site: Wf,
         fatal: !0,
-        message: or,
+        message: If,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          cause: rr,
-          status: Wr
+          cause: ff,
+          status: tf
         },
-        screen: Xo(rr)
+        screen: DI(ff)
       })
     }
 
-    function Xo(rr) {
-      const Wr = (0, Vr.A)(pr.siteUsed),
-        or = (0, tr.o)(rr, Wr),
-        mr = "noContext" === rr || "graphicsLost" === rr ? (0, tr.j)(rr, Wr) : null;
+    function DI(ff) {
+      const tf = (0, Lf.x)(Jf.siteUsed),
+        If = (0, mf.s)(ff, tf),
+        bf = "noContext" === ff || "graphicsLost" === ff ? (0, mf.l)(ff, tf) : null;
       return {
-        text: or,
-        reload: "general:tryAgain" === or.confirm,
-        stillBlocked: mr
+        text: If,
+        reload: "general:tryAgain" === If.confirm,
+        stillBlocked: bf
       }
     }
 
-    function no(rr, Wr, or) {
-      return IW({
+    function zI(ff, tf, If) {
+      return Gt({
         kind: "recovered",
-        code: "reprobed" === rr ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: ur,
+        code: "reprobed" === ff ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: Wf,
         fatal: !1,
-        message: or,
+        message: If,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: Wr,
-          step: rr
+          decline: tf,
+          step: ff
         }
       })
     }
-    const So = 9;
+    const uI = 9;
 
-    function Eo(rr) {
-      const Wr = "recovered" === rr.outcome ? "recovered" : "gave_up",
-        or = "load" === rr.step ? `wasm_load_${Wr}${rr.oom?"_oom":""}` : `no_context_${Wr}`;
-      return "recovered" === rr.outcome ? `${or}_t${Math.min(rr.tries,So)}` : "load" === rr.step ? `${or}_${rr.stage}` : or
+    function XI(ff) {
+      const tf = "recovered" === ff.outcome ? "recovered" : "gave_up",
+        If = "load" === ff.step ? `wasm_load_${tf}${ff.oom?"_oom":""}` : `no_context_${tf}`;
+      return "recovered" === ff.outcome ? `${If}_t${Math.min(ff.tries,uI)}` : "load" === ff.step ? `${If}_${ff.stage}` : If
     }
 
-    function Bo(rr) {
+    function oI(ff) {
       const {
-        step: Wr,
-        outcome: or,
-        tries: mr,
-        detail: xr,
-        details: Vr = {}
-      } = rr, Zr = "load" === rr.step ? {
-        stage: rr.stage,
-        ...rr.oom ? {
+        step: tf,
+        outcome: If,
+        tries: bf,
+        detail: ef,
+        details: Lf = {}
+      } = ff, nf = "load" === ff.step ? {
+        stage: ff.stage,
+        ...ff.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return IW({
+      return Gt({
         kind: "recovered",
-        code: Eo(rr),
-        site: ur,
+        code: XI(ff),
+        site: Wf,
         fatal: !1,
-        message: xr,
+        message: ef,
         details: {
-          ...Vr,
-          step: Wr,
-          outcome: or,
-          tries: String(mr),
-          ...Zr
+          ...Lf,
+          step: tf,
+          outcome: If,
+          tries: String(bf),
+          ...nf
         }
       })
     }
 
-    function No(rr) {
-      return IW({
+    function CI(ff) {
+      return Gt({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: ZW,
+        site: dt,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: rr.join(",")
+          limits: ff.join(",")
         }
       })
     }
 
-    function Uo(rr) {
-      return IW({
+    function wI(ff) {
+      return Gt({
         kind: "recovered",
         code: "gl_open_wasm_reload",
-        site: ur,
+        site: Wf,
         fatal: !1,
-        message: rr
+        message: ff
       })
     }
-    const zo = "reload=wasm";
+    const UI = "reload=wasm";
 
-    function Do(rr, Wr, or) {
-      return IW({
+    function JI(ff, tf, If) {
+      return Gt({
         kind: "unsupported",
-        code: Wr,
-        site: ur,
+        code: tf,
+        site: Wf,
         fatal: !1,
-        message: [zo, or].join("; "),
+        message: [UI, If].join("; "),
         details: {
-          cause: rr,
-          status: Wr,
+          cause: ff,
+          status: tf,
           fallback: "wasmReload"
         }
       })
     }
 
-    function po() {
+    function rI() {
       const {
-        code: rr,
-        message: Wr
-      } = er.b;
-      return IW({
+        code: ff,
+        message: tf
+      } = hf.d;
+      return Gt({
         kind: "unstreamedLoad",
-        code: rr,
-        site: ur,
+        code: ff,
+        site: Wf,
         fatal: !1,
-        message: Wr
+        message: tf
       })
     }
-    class Ko extends Error {
+    class TI extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function Lo(rr) {
-      return rr instanceof fr.q ? 0 === rr.code ? "JOIN-matchmake" : `JOIN-${rr.code}` : rr instanceof fr.e ? 0 === rr.code ? `JOIN-${rr.stage}` : `JOIN-${rr.stage}-${rr.code}` : rr instanceof Ar.e ? "JOIN-gameCode" : rr instanceof Ko ? "JOIN-turnstilePage" : rr instanceof fr.z ? "JOIN-trafficCheck" : rr instanceof lr.e ? "JOIN-timeout" : "JOIN-network"
+    function OI(ff) {
+      return ff instanceof Yf.m ? 0 === ff.code ? "JOIN-matchmake" : `JOIN-${ff.code}` : ff instanceof Yf.d ? 0 === ff.code ? `JOIN-${ff.stage}` : `JOIN-${ff.stage}-${ff.code}` : ff instanceof Qf.d ? "JOIN-gameCode" : ff instanceof TI ? "JOIN-turnstilePage" : ff instanceof Yf.t ? "JOIN-trafficCheck" : ff instanceof Of.d ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function Qo(rr, Wr) {
-      const or = (0, Mr.j)(rr),
-        mr = {
-          wasmBuild: Wr.wasm,
-          clientVersion: Wr.client
+    function kI(ff, tf) {
+      const If = (0, Gf.f)(ff),
+        bf = {
+          wasmBuild: tf.wasm,
+          clientVersion: tf.client
         },
-        xr = rr instanceof Ko ? {
-          text: (0, tr.m)(),
+        ef = ff instanceof TI ? {
+          text: (0, mf.n)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        Vr = (0, wr.f)(rr),
-        Zr = "expected" !== Vr;
-      return IW({
+        Lf = (0, Af.f)(ff),
+        nf = "expected" !== Lf;
+      return Gt({
         kind: "join",
-        code: Lo(rr),
-        site: Tr,
+        code: OI(ff),
+        site: qf,
         fatal: !0,
-        message: or,
-        details: mr,
-        error: rr,
-        screen: xr,
-        toTransport: Zr,
-        instance: Vr
+        message: If,
+        details: bf,
+        error: ff,
+        screen: ef,
+        toTransport: nf,
+        instance: Lf
       })
     }
 
-    function Fo(rr, Wr, or) {
-      var mr;
-      const xr = (0, wr.f)(rr),
-        Vr = {
-          cause: (rr instanceof fr.e || rr instanceof fr.q) && null !== (mr = rr.serverText) && void 0 !== mr ? mr : "",
-          sinceJoinStart: (0, Lr.c)(or.sinceJoinStartMs),
-          game: or.game,
-          ...(0, Lr.f)(),
-          wasmBuild: Wr.wasm,
-          clientVersion: Wr.client
+    function KI(ff, tf, If) {
+      var bf;
+      const ef = (0, Af.f)(ff),
+        Lf = {
+          cause: (ff instanceof Yf.d || ff instanceof Yf.m) && null !== (bf = ff.serverText) && void 0 !== bf ? bf : "",
+          sinceJoinStart: (0, Tf.d)(If.sinceJoinStartMs),
+          game: If.game,
+          ...(0, Tf.i)(),
+          wasmBuild: tf.wasm,
+          clientVersion: tf.client
         };
-      return IW({
+      return Gt({
         kind: "pageJoin",
-        code: Lo(rr),
-        site: Tr,
+        code: OI(ff),
+        site: qf,
         fatal: !1,
-        message: (0, Mr.j)(rr),
-        details: Vr,
-        error: rr,
-        toTransport: "unrecognised" === xr,
-        instance: xr
+        message: (0, Gf.f)(ff),
+        details: Lf,
+        error: ff,
+        toTransport: "unrecognised" === ef,
+        instance: ef
       })
     }
-    const ao = {
+    const lI = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1744,710 +1744,710 @@ export const modules = {
       }
     };
 
-    function Co(rr, Wr) {
+    function BI(ff, tf) {
       let {
-        unused: or,
-        answered: mr,
-        gJ: xr
-      } = rr;
+        unused: If,
+        answered: bf,
+        yV: ef
+      } = ff;
       const {
-        code: Vr,
-        message: Zr
-      } = ao[or], dr = {
-        unused: or,
-        answered: String(mr),
-        gJ: String(xr),
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+        code: Lf,
+        message: nf
+      } = lI[If], Ef = {
+        unused: If,
+        answered: String(bf),
+        yV: String(ef),
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "seat",
-        code: Vr,
-        site: Tr,
+        code: Lf,
+        site: qf,
         fatal: !1,
-        message: Zr,
-        details: dr
+        message: nf,
+        details: Ef
       })
     }
 
-    function Ao(rr, Wr, or) {
-      var mr;
-      let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (mr = rr.name) && void 0 !== mr ? mr : String(rr.code);
-      const Vr = {
-          closeCode: String(rr.code),
-          recognised: String(null !== rr.name),
-          closeReason: or.closeReason,
-          sinceJoined: (0, Lr.c)(or.sinceJoinedMs),
-          game: or.game,
-          ...(0, Lr.f)(),
-          wasmBuild: Wr.wasm,
-          clientVersion: Wr.client
+    function QI(ff, tf, If) {
+      var bf;
+      let ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (bf = ff.name) && void 0 !== bf ? bf : String(ff.code);
+      const Lf = {
+          closeCode: String(ff.code),
+          recognised: String(null !== ff.name),
+          closeReason: If.closeReason,
+          sinceJoined: (0, Tf.d)(If.sinceJoinedMs),
+          game: If.game,
+          ...(0, Tf.i)(),
+          wasmBuild: tf.wasm,
+          clientVersion: tf.client
         },
-        Zr = null === rr.name && !(0, Lr.d)(rr.code);
-      return IW({
+        nf = null === ff.name && !(0, Tf.g)(ff.code);
+      return Gt({
         kind: "disconnect",
-        code: xr,
-        site: Yr,
+        code: ef,
+        site: gf,
         fatal: !1,
         message: "Left room",
-        details: Vr,
-        toTransport: Zr
+        details: Lf,
+        toTransport: nf
       })
     }
 
-    function fo(rr, Wr) {
-      const or = {
-        ...(0, Ur.u)(rr),
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+    function YI(ff, tf) {
+      const If = {
+        ...(0, Cf.A)(ff),
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "disconnect",
-        code: `reconnect-${(0,Ur.q)(rr)}`,
-        site: Tr,
+        code: `reconnect-${(0,Cf.y)(ff)}`,
+        site: qf,
         fatal: !1,
         message: "Reconnect failed",
-        details: or
+        details: If
       })
     }
 
-    function wo(rr) {
-      return rr.error instanceof hr.g ? `MODEL-${rr.error.status}` : rr.error instanceof cr.p ? "MODEL-ring" : "MODEL-network"
+    function AI(ff) {
+      return ff.error instanceof jf.g ? `MODEL-${ff.error.status}` : ff.error instanceof Rf.m ? "MODEL-ring" : "MODEL-network"
     }
 
-    function Oo(rr, Wr) {
-      const or = wo(rr),
-        mr = `model file ${rr.file} ${rr.startup?"(startup) ":""}could not load`,
-        xr = {
-          file: String(rr.file),
-          url: rr.url,
-          wasmBuild: Wr.wasm,
-          clientVersion: Wr.client
+    function SI(ff, tf) {
+      const If = AI(ff),
+        bf = `model file ${ff.file} ${ff.startup?"(startup) ":""}could not load`,
+        ef = {
+          file: String(ff.file),
+          url: ff.url,
+          wasmBuild: tf.wasm,
+          clientVersion: tf.client
         };
-      return IW({
-        kind: rr.startup ? "model" : "modelLate",
-        code: or,
-        site: sr,
-        fatal: rr.startup,
-        message: mr,
-        details: xr,
-        error: rr.error
+      return Gt({
+        kind: ff.startup ? "model" : "modelLate",
+        code: If,
+        site: pf,
+        fatal: ff.startup,
+        message: bf,
+        details: ef,
+        error: ff.error
       })
     }
 
-    function ko(rr, Wr) {
-      const or = {
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+    function VI(ff, tf) {
+      const If = {
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: yr,
+        site: Ff,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: or,
-        error: rr
+        details: If,
+        error: ff
       })
     }
 
-    function ho(rr, Wr, or) {
-      const mr = {
-        delayMs: String(Wr),
-        wasmBuild: or.wasm,
-        clientVersion: or.client
+    function jI(ff, tf, If) {
+      const bf = {
+        delayMs: String(tf),
+        wasmBuild: If.wasm,
+        clientVersion: If.client
       };
-      rr instanceof hr.g && (mr.status = String(rr.status));
-      return IW({
+      ff instanceof jf.g && (bf.status = String(ff.status));
+      return Gt({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: yr,
+        site: Ff,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: mr,
-        error: rr
+        details: bf,
+        error: ff
       })
     }
 
-    function co(rr, Wr) {
-      const or = {
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+    function RI(ff, tf) {
+      const If = {
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: Fr.G,
+        site: Kf.L,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: or,
-        error: rr
+        details: If,
+        error: ff
       })
     }
 
-    function bo(rr, Wr) {
-      const or = {
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+    function PI(ff, tf) {
+      const If = {
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: oW,
+        site: et,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: or,
-        error: rr
+        details: If,
+        error: ff
       })
     }
 
-    function Go(rr, Wr, or, mr) {
-      const xr = {
-        wasmBuild: mr.wasm,
-        clientVersion: mr.client
+    function yI(ff, tf, If, bf) {
+      const ef = {
+        wasmBuild: bf.wasm,
+        clientVersion: bf.client
       };
-      return IW({
+      return Gt({
         kind: "texturePackKeptOut",
-        code: (0, nr.g)("wasm", rr, Wr),
-        site: mW,
+        code: (0, Df.h)("wasm", ff, tf),
+        site: Lt,
         fatal: !1,
-        message: Wr.detail,
-        details: xr,
-        error: or
+        message: tf.detail,
+        details: ef,
+        error: If
       })
     }
 
-    function to(rr, Wr) {
+    function mI(ff, tf) {
       const {
-        frames: or,
-        acks: mr,
-        mask: xr,
-        outcome: Vr
-      } = rr, Zr = {
-        frames: String(or),
-        acks: String(mr),
-        mask: String(xr),
-        outcome: null !== Vr && void 0 !== Vr ? Vr : "resynced",
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+        frames: If,
+        acks: bf,
+        mask: ef,
+        outcome: Lf
+      } = ff, nf = {
+        frames: String(If),
+        acks: String(bf),
+        mask: String(ef),
+        outcome: null !== Lf && void 0 !== Lf ? Lf : "resynced",
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "recovered",
-        code: "rejoined" === Vr ? "CORE-eventOverflowRejoin" : "failed" === Vr ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: rW,
+        code: "rejoined" === Lf ? "CORE-eventOverflowRejoin" : "failed" === Lf ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: It,
         fatal: !1,
-        message: `the event buffer refused records in ${or} frames`,
-        details: Zr
+        message: `the event buffer refused records in ${If} frames`,
+        details: nf
       })
     }
 
-    function eo(rr, Wr, or) {
-      return IW({
+    function hI(ff, tf, If) {
+      return Gt({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: rr,
+        site: ff,
         fatal: !1,
-        message: `a ${rr} worker was lost`,
+        message: `a ${ff} worker was lost`,
         details: {
-          reason: Wr,
-          wasmBuild: or.wasm,
-          clientVersion: or.client
+          reason: tf,
+          wasmBuild: If.wasm,
+          clientVersion: If.client
         }
       })
     }
 
-    function Io(rr, Wr, or, mr) {
-      const xr = {
-          reason: rr,
-          pageBuild: mr.build,
-          pageAgeMin: String(Math.floor(mr.ageMs / 6e4)),
-          wasmBuild: or.wasm,
-          clientVersion: or.client
+    function vI(ff, tf, If, bf) {
+      const ef = {
+          reason: ff,
+          pageBuild: bf.build,
+          pageAgeMin: String(Math.floor(bf.ageMs / 6e4)),
+          wasmBuild: If.wasm,
+          clientVersion: If.client
         },
-        Vr = Wr ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return IW({
+        Lf = tf ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return Gt({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: Fr.G,
+        site: Kf.L,
         fatal: !1,
-        message: Vr,
-        details: xr
+        message: Lf,
+        details: ef
       })
     }
 
-    function vo(rr, Wr, or) {
-      const mr = {
-        wasmBuild: or.wasm,
-        clientVersion: or.client
+    function NI(ff, tf, If) {
+      const bf = {
+        wasmBuild: If.wasm,
+        clientVersion: If.client
       };
-      return IW({
+      return Gt({
         kind: "recovered",
-        code: rr,
-        site: Fr.p,
+        code: ff,
+        site: Kf.v,
         fatal: !1,
-        message: Wr,
-        details: mr
+        message: tf,
+        details: bf
       })
     }
 
-    function Mo(rr, Wr) {
-      const or = {
-        lastReason: rr,
-        wasmBuild: Wr.wasm,
-        clientVersion: Wr.client
+    function GI(ff, tf) {
+      const If = {
+        lastReason: ff,
+        wasmBuild: tf.wasm,
+        clientVersion: tf.client
       };
-      return IW({
+      return Gt({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: Fr.G,
+        site: Kf.L,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: or
+        details: If
       })
     }
 
-    function Jo(rr, Wr, or) {
-      return IW({
+    function ZI(ff, tf, If) {
+      return Gt({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: Fr.n,
+        site: Kf.s,
         fatal: !1,
-        message: `${(0,Or.r)(rr)}: the session shed load`,
+        message: `${(0,Sf.p)(ff)}: the session shed load`,
         details: {
-          cause: rr,
-          ...Wr,
-          wasmBuild: or.wasm,
-          clientVersion: or.client
+          cause: ff,
+          ...tf,
+          wasmBuild: If.wasm,
+          clientVersion: If.client
         }
       })
     }
 
-    function qo(rr, Wr, or, mr) {
-      var xr, Vr;
+    function xI(ff, tf, If, bf) {
+      var ef, Lf;
       return {
-        game: rr,
-        cause: Wr,
-        census: null === or ? "none" : JSON.stringify(or),
-        gpu: null !== (xr = null === (Vr = (0, Kr.z)()) || void 0 === Vr ? void 0 : Vr.renderer) && void 0 !== xr ? xr : "",
-        browser: (0, Br.n)(),
-        wasmBuild: mr.wasm,
-        clientVersion: mr.client
+        game: ff,
+        cause: tf,
+        census: null === If ? "none" : JSON.stringify(If),
+        gpu: null !== (ef = null === (Lf = (0, rf.y)()) || void 0 === Lf ? void 0 : Lf.renderer) && void 0 !== ef ? ef : "",
+        browser: (0, Xf.t)(),
+        wasmBuild: bf.wasm,
+        clientVersion: bf.client
       }
     }
 
-    function Ho(rr, Wr, or, mr) {
-      const xr = (0, Br.q)(),
-        Vr = {
-          ...qo(rr, Wr, or, mr),
-          renderWarned: String(xr)
+    function iI(ff, tf, If, bf) {
+      const ef = (0, Xf.w)(),
+        Lf = {
+          ...xI(ff, tf, If, bf),
+          renderWarned: String(ef)
         },
-        Zr = `first view drew no whole terrain in ${br.h/1e3} s, ${Wr}${xr?", render warned":""}`;
-      return IW({
+        nf = `first view drew no whole terrain in ${Pf.f/1e3} s, ${tf}${ef?", render warned":""}`;
+      return Gt({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: xW,
+        site: nt,
         fatal: !1,
-        message: Zr,
-        details: Vr
+        message: nf,
+        details: Lf
       })
     }
 
-    function uo(rr, Wr, or, mr, xr) {
-      const Vr = {
-          ...qo(rr, or.cause, mr, xr),
-          waitedMs: String(Math.round(Wr.waitedMs)),
-          visibleMs: String(Math.round(Wr.visibleMs)),
-          drawnMs: String(Math.round(Wr.drawnMs)),
-          frames: String(Wr.frames),
-          renderPending: String(or.renderPending),
-          viewWait: null === or.wait ? "none" : or.wait.slice(0, 6).join(",")
+    function MI(ff, tf, If, bf, ef) {
+      const Lf = {
+          ...xI(ff, If.cause, bf, ef),
+          waitedMs: String(Math.round(tf.waitedMs)),
+          visibleMs: String(Math.round(tf.visibleMs)),
+          drawnMs: String(Math.round(tf.drawnMs)),
+          frames: String(tf.frames),
+          renderPending: String(If.renderPending),
+          viewWait: null === If.wait ? "none" : If.wait.slice(0, 6).join(",")
         },
-        Zr = (0, ar.f)(Wr, or);
-      return IW({
+        nf = (0, lf.j)(tf, If);
+      return Gt({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: xW,
+        site: nt,
         fatal: !1,
-        message: Zr,
-        details: Vr
+        message: nf,
+        details: Lf
       })
     }
 
-    function To(rr, Wr, or, mr) {
-      var xr, Vr;
-      const Zr = {
-          game: rr,
-          step: Wr.step,
-          end: Wr.end,
-          matchmaking: String(or.matchmaking),
-          pack: String(or.pack),
-          videoAd: or.videoAd,
-          stepVisibleMs: String(Math.round(Wr.stepVisibleMs)),
-          visibleMs: String(Math.round(Wr.visibleMs)),
-          stepWaitedMs: String(Math.round(Wr.stepWaitedMs)),
-          waitedMs: String(Math.round(Wr.waitedMs)),
-          hides: String(Wr.hides),
-          seenMs: String(Math.round(Wr.seenMs)),
-          rafs: String(Wr.rafs),
-          timers: String(Wr.timers),
-          timerGapMs: String(Math.round(Wr.timerGapMs)),
-          gpu: null !== (xr = null === (Vr = (0, Kr.z)()) || void 0 === Vr ? void 0 : Vr.renderer) && void 0 !== xr ? xr : "",
-          browser: (0, Br.n)(),
-          wasmBuild: mr.wasm,
-          clientVersion: mr.client
+    function WI(ff, tf, If, bf) {
+      var ef, Lf;
+      const nf = {
+          game: ff,
+          step: tf.step,
+          end: tf.end,
+          matchmaking: String(If.matchmaking),
+          pack: String(If.pack),
+          videoAd: If.videoAd,
+          stepVisibleMs: String(Math.round(tf.stepVisibleMs)),
+          visibleMs: String(Math.round(tf.visibleMs)),
+          stepWaitedMs: String(Math.round(tf.stepWaitedMs)),
+          waitedMs: String(Math.round(tf.waitedMs)),
+          hides: String(tf.hides),
+          seenMs: String(Math.round(tf.seenMs)),
+          rafs: String(tf.rafs),
+          timers: String(tf.timers),
+          timerGapMs: String(Math.round(tf.timerGapMs)),
+          gpu: null !== (ef = null === (Lf = (0, rf.y)()) || void 0 === Lf ? void 0 : Lf.renderer) && void 0 !== ef ? ef : "",
+          browser: (0, Xf.t)(),
+          wasmBuild: bf.wasm,
+          clientVersion: bf.client
         },
-        dr = (0, Cr.f)(Wr, or);
-      return IW({
+        Ef = (0, Bf.d)(tf, If);
+      return Gt({
         kind: "bootUnshown",
         code: "CORE-bootUnshown",
-        site: xW,
+        site: nt,
         fatal: !1,
-        message: dr,
-        details: Zr
+        message: Ef,
+        details: nf
       })
     }
 
-    function Yo(rr, Wr, or, mr, xr) {
-      const Vr = (0, zr.g)(),
-        Zr = (0, zr.e)(rr, Wr, or, mr, Vr),
-        dr = {
-          gpuModel: Vr,
-          wasmBuild: xr.wasm,
-          clientVersion: xr.client
+    function qI(ff, tf, If, bf, ef) {
+      const Lf = (0, wf.d)(),
+        nf = (0, wf.c)(ff, tf, If, bf, Lf),
+        Ef = {
+          gpuModel: Lf,
+          wasmBuild: ef.wasm,
+          clientVersion: ef.client
         };
-      return IW({
+      return Gt({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: VW,
+        site: Et,
         fatal: !1,
-        message: Zr,
-        details: dr
+        message: nf,
+        details: Ef
       })
     }
 
-    function so(rr, Wr, or) {
-      return IW({
+    function gI(ff, tf, If) {
+      return Gt({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: rr,
+        site: ff,
         fatal: !1,
-        message: `a ${rr} worker did not start`,
+        message: `a ${ff} worker did not start`,
         details: {
-          waitedMs: String(Math.round(Wr)),
-          wasmBuild: or.wasm,
-          clientVersion: or.client
+          waitedMs: String(Math.round(tf)),
+          wasmBuild: If.wasm,
+          clientVersion: If.client
         }
       })
     }
 
-    function yo(rr, Wr, or) {
-      return IW({
+    function pI(ff, tf, If) {
+      return Gt({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: rr,
+        site: ff,
         fatal: !1,
-        message: `the replay's ${rr} failed`,
+        message: `the replay's ${ff} failed`,
         details: {
-          wasmBuild: or.wasm,
-          clientVersion: or.client
+          wasmBuild: If.wasm,
+          clientVersion: If.client
         },
-        error: Wr
+        error: tf
       })
     }
 
-    function io(rr, Wr) {
-      const or = {
-          wasmBuild: Wr.wasm,
-          clientVersion: Wr.client
+    function FI(ff, tf) {
+      const If = {
+          wasmBuild: tf.wasm,
+          clientVersion: tf.client
         },
-        mr = rr instanceof Error ? rr.message : String(rr);
-      return IW({
+        bf = ff instanceof Error ? ff.message : String(ff);
+      return Gt({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: dW,
+        site: ct,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: or,
-        instance: mr,
-        error: rr
+        details: If,
+        instance: bf,
+        error: ff
       })
     }
-    const Po = {
+    const HI = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function jo(rr) {
-      if (0 === rr) return "none";
-      const Wr = [60, 600, 3600].find((Wr => rr < Wr));
-      return void 0 === Wr ? "ge3600" : `lt${Wr}`
+    function fb(ff) {
+      if (0 === ff) return "none";
+      const tf = [60, 600, 3600].find((tf => ff < tf));
+      return void 0 === tf ? "ge3600" : `lt${tf}`
     }
 
-    function rm(rr, Wr) {
-      return null === rr ? "unbound" : (0, Dr.h)(Wr - rr)
+    function tb(ff, tf) {
+      return null === ff ? "unbound" : (0, Uf.g)(tf - ff)
     }
 
-    function Wm(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
-      return [0 !== (rr & Er.Y.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (rr & Er.Y.LINKS_RUNNING) ? "links running" : "", `frames ${(0,Nr.b)(jo(rr&Er.Y.FRAMES))}`, `up ${(0,Nr.b)(rm(Wr,or))}`].filter(Boolean).join(", ")
+    function Ib(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
+      return [0 !== (ff & uf.Z.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ff & uf.Z.LINKS_RUNNING) ? "links running" : "", `frames ${(0,of.d)(fb(ff&uf.Z.FRAMES))}`, `up ${(0,of.d)(tb(tf,If))}`].filter(Boolean).join(", ")
     }
 
-    function om(rr, Wr, or) {
-      const mr = "lost" === Wr && void 0 !== or ? ` (${or})` : "";
-      return `the ${rr} ${Po[Wr]}${mr}`
+    function bb(ff, tf, If) {
+      const bf = "lost" === tf && void 0 !== If ? ` (${If})` : "";
+      return `the ${ff} ${HI[tf]}${bf}`
     }
-    const mm = {
+    const eb = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function xm(rr, Wr, or, mr) {
-      var xr;
+    function Lb(ff, tf, If, bf) {
+      var ef;
       let {
-        restoreLost: Vr = !1,
-        adapterRemembered: Zr = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, dr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const Rr = null === or || void 0 === or ? void 0 : or.message,
-        gr = "pipeline_failed" === Wr ? Wr : or instanceof Qr.f ? "timeout" : (0, Dr.n)("frames_refused" === Wr, "string" === typeof Rr ? Rr : ""),
-        Xr = null === mr.boundAtMs ? "unbound" : `up${(0,Dr.g)(dr-mr.boundAtMs)}`,
-        nr = null === mr.adapter ? "no adapter" : (0, Dr.j)(mr.adapter),
-        Sr = `${!0===mr.indirectHangs?" ih":""}${!0===mr.restoresSkipped?" nr":""}${Vr?" rl":""}${Zr?" ar":""}`,
-        Er = `${gr} ${(0,Qr.i)()?"hidden":"visible"} ${Xr}${Sr} ${nr}`;
-      if ("webgpu" !== rr || "lost" !== Wr && "frames_refused" !== Wr) return {
-        detail: Er,
+        restoreLost: Lf = !1,
+        adapterRemembered: nf = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, Ef = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const af = null === If || void 0 === If ? void 0 : If.message,
+        df = "pipeline_failed" === tf ? tf : If instanceof kf.e ? "timeout" : (0, Uf.r)("frames_refused" === tf, "string" === typeof af ? af : ""),
+        sf = null === bf.boundAtMs ? "unbound" : `up${(0,Uf.e)(Ef-bf.boundAtMs)}`,
+        Df = null === bf.adapter ? "no adapter" : (0, Uf.n)(bf.adapter),
+        zf = `${!0===bf.indirectHangs?" ih":""}${!0===bf.restoresSkipped?" nr":""}${Lf?" rl":""}${nf?" ar":""}`,
+        uf = `${df} ${(0,kf.f)()?"hidden":"visible"} ${sf}${zf} ${Df}`;
+      if ("webgpu" !== ff || "lost" !== tf && "frames_refused" !== tf) return {
+        detail: uf,
         count: void 0
       };
       return {
-        detail: Er,
+        detail: uf,
         count: {
           errorKind: "render_lost",
-          error: new Error(Er),
-          code: (0, Dr.t)(gr, null !== (xr = mr.boundAtMs) && void 0 !== xr ? xr : dr, dr).code,
+          error: new Error(uf),
+          code: (0, Uf.z)(df, null !== (ef = bf.boundAtMs) && void 0 !== ef ? ef : Ef, Ef).code,
           fields: {
-            renderBackend: Jr.e.webgpu
+            renderBackend: Zf.e.webgpu
           }
         }
       }
     }
 
-    function Vm(rr, Wr, or) {
+    function nb(ff, tf, If) {
       const {
-        count: mr
-      } = xm("webgpu", rr, Wr, or);
-      void 0 !== mr && JW(mr)
+        count: bf
+      } = Lb("webgpu", ff, tf, If);
+      void 0 !== bf && it(bf)
     }
-    const Zm = {
+    const Eb = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function dm(rr) {
-      var Wr;
-      return null !== (Wr = rr instanceof Error ? rr.reason : void 0) && void 0 !== Wr ? Wr : ""
+    function ab(ff) {
+      var tf;
+      return null !== (tf = ff instanceof Error ? ff.reason : void 0) && void 0 !== tf ? tf : ""
     }
 
-    function Rm(rr, Wr, mr) {
-      var xr, Vr, Zr, dr, Rr;
+    function db(ff, tf, bf) {
+      var ef, Lf, nf, Ef, af;
       let {
-        from: Xr,
-        cause: nr = "lost",
-        restoreLost: Sr = !1,
-        adapterRemembered: Er = !1,
-        error: Ur,
-        context: zr = mm,
-        session: Kr = Zm
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Lr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: sf,
+        cause: Df = "lost",
+        restoreLost: zf = !1,
+        adapterRemembered: uf = !1,
+        error: Cf,
+        context: wf = eb,
+        session: rf = Eb
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Tf = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: lr,
-        count: Qr
-      } = xm(rr, nr, Ur, zr, {
-        restoreLost: Sr,
-        adapterRemembered: Er
-      }, Lr), Fr = {
-        reloadFrom: null !== Xr && void 0 !== Xr ? Xr : "",
-        losses: String(Wr),
-        cause: nr,
-        detail: lr,
-        vendor: null !== (xr = null === (Vr = zr.adapter) || void 0 === Vr ? void 0 : Vr.vendor) && void 0 !== xr ? xr : "",
-        architecture: null !== (Zr = null === (dr = zr.adapter) || void 0 === dr ? void 0 : dr.architecture) && void 0 !== Zr ? Zr : "",
-        indirectHangs: String(zr.indirectHangs),
-        restoresSkipped: String(zr.restoresSkipped),
-        restoreLost: String(Sr),
-        adapterRemembered: String(Er),
-        lossReason: dm(Ur),
-        samples: String(Kr.samples),
-        sunShadows: String(Kr.sunShadows),
-        renderDistance: String(Kr.renderDistance),
-        gpuFamily: null !== (Rr = (0, gr.e)()) && void 0 !== Rr ? Rr : "",
-        browser: (0, Br.n)(),
-        siteUsed: pr.siteUsed,
-        wasmBuild: mr.wasm,
-        clientVersion: mr.client
-      }, ar = "webgpu" !== rr && void 0 !== Xr ? function(rr, Wr, or, mr) {
-        return `: ${rr}, ${Wr?"restore lost":"not restored"}, up ${(0,Nr.b)(rm(or,mr))}`
-      }(Xr, Sr, zr.boundAtMs, Lr) : "", Cr = `${om(rr,nr)}${ar}`, Ar = IW({
+        detail: Of,
+        count: kf
+      } = Lb(ff, Df, Cf, wf, {
+        restoreLost: zf,
+        adapterRemembered: uf
+      }, Tf), Kf = {
+        reloadFrom: null !== sf && void 0 !== sf ? sf : "",
+        losses: String(tf),
+        cause: Df,
+        detail: Of,
+        vendor: null !== (ef = null === (Lf = wf.adapter) || void 0 === Lf ? void 0 : Lf.vendor) && void 0 !== ef ? ef : "",
+        architecture: null !== (nf = null === (Ef = wf.adapter) || void 0 === Ef ? void 0 : Ef.architecture) && void 0 !== nf ? nf : "",
+        indirectHangs: String(wf.indirectHangs),
+        restoresSkipped: String(wf.restoresSkipped),
+        restoreLost: String(zf),
+        adapterRemembered: String(uf),
+        lossReason: ab(Cf),
+        samples: String(rf.samples),
+        sunShadows: String(rf.sunShadows),
+        renderDistance: String(rf.renderDistance),
+        gpuFamily: null !== (af = (0, df.d)()) && void 0 !== af ? af : "",
+        browser: (0, Xf.t)(),
+        siteUsed: Jf.siteUsed,
+        wasmBuild: bf.wasm,
+        clientVersion: bf.client
+      }, lf = "webgpu" !== ff && void 0 !== sf ? function(ff, tf, If, bf) {
+        return `: ${ff}, ${tf?"restore lost":"not restored"}, up ${(0,of.d)(tb(If,bf))}`
+      }(sf, zf, wf.boundAtMs, Tf) : "", Bf = `${bb(ff,Df)}${lf}`, Qf = Gt({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: Pr,
+        site: ft,
         fatal: !1,
-        message: Cr,
-        details: Fr,
-        error: Ur,
-        countAs: Qr
+        message: Bf,
+        details: Kf,
+        error: Cf,
+        countAs: kf
       });
-      return uW("ga", (async () => {
+      return qt("ga", (async () => {
         const {
-          logError: Wr
-        } = await Promise.resolve().then((() => or(5303))), mr = `${Dr.d["webgpu"===rr?"WebGPU":"WebGL2"]}\n Error: ${lr}`;
-        Wr("warning", mr), Wr("error", mr)
-      })), Ar
+          logError: tf
+        } = await Promise.resolve().then((() => If(5273))), bf = `${Uf.c["webgpu"===ff?"WebGPU":"WebGL2"]}\n Error: ${Of}`;
+        tf("warning", bf), tf("error", bf)
+      })), Qf
     }
 
-    function gm(rr, Wr) {
-      var or, mr;
-      const xr = null === rr.name ? "TEXTURE-sources" : null === rr.url ? "TEXTURE-nourl" : rr.error instanceof Gr.b ? `TEXTURE-${rr.error.status}` : "TEXTURE-network",
-        Vr = null === rr.name ? "terrain textures could not load" : `terrain texture ${rr.name} could not load`,
-        Zr = {
-          texture: null !== (or = rr.name) && void 0 !== or ? or : "",
-          url: null !== (mr = rr.url) && void 0 !== mr ? mr : "",
-          wasmBuild: Wr.wasm,
-          clientVersion: Wr.client
+    function cb(ff, tf) {
+      var If, bf;
+      const ef = null === ff.name ? "TEXTURE-sources" : null === ff.url ? "TEXTURE-nourl" : ff.error instanceof yf.d ? `TEXTURE-${ff.error.status}` : "TEXTURE-network",
+        Lf = null === ff.name ? "terrain textures could not load" : `terrain texture ${ff.name} could not load`,
+        nf = {
+          texture: null !== (If = ff.name) && void 0 !== If ? If : "",
+          url: null !== (bf = ff.url) && void 0 !== bf ? bf : "",
+          wasmBuild: tf.wasm,
+          clientVersion: tf.client
         };
-      return IW({
+      return Gt({
         kind: "terrainTexture",
-        code: xr,
-        site: Fr.C,
+        code: ef,
+        site: Kf.I,
         fatal: !1,
-        message: Vr,
-        details: Zr,
-        error: rr.error
+        message: Lf,
+        details: nf,
+        error: ff.error
       })
     }
-    const Xm = {
+    const sb = {
       previewAnimations: {
-        site: jr,
+        site: tt,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: WW,
+        site: bt,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function nm(rr, Wr, or, mr) {
+    function Db(ff, tf, If, bf) {
       const {
-        site: xr,
-        prefix: Vr,
-        name: Zr
-      } = Xm[rr], {
-        stage: dr,
-        error: Rr
-      } = or;
-      return IW({
-        kind: rr,
-        code: "decode" === dr ? null === Rr ? `${Vr}-decode` : `${Vr}-trap` : Rr instanceof hr.g ? `${Vr}-${Rr.status}` : `${Vr}-network`,
-        site: xr,
+        site: ef,
+        prefix: Lf,
+        name: nf
+      } = sb[ff], {
+        stage: Ef,
+        error: af
+      } = If;
+      return Gt({
+        kind: ff,
+        code: "decode" === Ef ? null === af ? `${Lf}-decode` : `${Lf}-trap` : af instanceof jf.g ? `${Lf}-${af.status}` : `${Lf}-network`,
+        site: ef,
         fatal: !1,
-        message: "decode" === dr ? `${Zr} did not decode` : `${Zr} could not load`,
+        message: "decode" === Ef ? `${nf} did not decode` : `${nf} could not load`,
         details: {
-          url: Wr,
-          wasmBuild: mr.wasm,
-          clientVersion: mr.client
+          url: tf,
+          wasmBuild: bf.wasm,
+          clientVersion: bf.client
         },
-        error: Rr
+        error: af
       })
     }
-    const Sm = "staleBuild";
+    const zb = "staleBuild";
 
-    function Em(rr, Wr, or) {
-      const mr = {
-          failedSite: rr.site,
-          url: rr.url,
-          from: rr.from,
-          sameBuild: String(rr.from === Wr),
-          reloadMs: String(Math.max(0, Date.now() - rr.at)),
-          wasmBuild: or.wasm,
-          clientVersion: or.client
+    function ub(ff, tf, If) {
+      const bf = {
+          failedSite: ff.site,
+          url: ff.url,
+          from: ff.from,
+          sameBuild: String(ff.from === tf),
+          reloadMs: String(Math.max(0, Date.now() - ff.at)),
+          wasmBuild: If.wasm,
+          clientVersion: If.client
         },
-        xr = `reloaded into a newer build after ${rr.site} failed to load: ${rr.error}`;
-      return IW({
+        ef = `reloaded into a newer build after ${ff.site} failed to load: ${ff.error}`;
+      return Gt({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: Sm,
+        site: zb,
         fatal: !1,
-        message: xr,
-        details: mr
+        message: ef,
+        details: bf
       })
     }
   },
-  39868: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      h: () => xr,
-      i: () => Zr,
-      k: () => Rr
+  39896: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      f: () => ef,
+      g: () => nf,
+      i: () => af
     });
-    var mr = or(7003);
-    const xr = 3e4,
-      Vr = 900;
+    var bf = If(6964);
+    const ef = 3e4,
+      Lf = 900;
 
-    function Zr(rr, Wr) {
-      const or = null === rr ? 0 : Wr - rr;
-      return or <= Vr ? or : 0
+    function nf(ff, tf) {
+      const If = null === ff ? 0 : tf - ff;
+      return If <= Lf ? If : 0
     }
-    class dr {
-      constructor(rr) {
-        this.Cn = rr, this.waitedMs = 0, this.lastMs = null
+    class Ef {
+      constructor(ff) {
+        this.Vs = ff, this.waitedMs = 0, this.lastMs = null
       }
-      frame(rr, Wr) {
-        return !!Wr || (this.waitedMs += Zr(this.lastMs, rr), this.lastMs = rr, !(this.waitedMs < xr) && (this.Cn(), !0))
+      frame(ff, tf) {
+        return !!tf || (this.waitedMs += nf(this.lastMs, ff), this.lastMs = ff, !(this.waitedMs < ef) && (this.Vs(), !0))
       }
     }
 
-    function Rr(rr, Wr) {
-      return 0 === (rr & mr.U.ChunkRequested) ? "no_chunk_request" : 0 === (rr & mr.U.ChunkStored) ? "chunk_not_stored" : 0 === (rr & mr.U.MeshLanded) ? "not_meshed" : null === Wr ? "no_frame_drawn" : 0 === Wr.terrainParts ? "no_terrain_parts" : Wr.terrainCompiling > 0 ? "terrain_compiling" : Wr.terrainOpaque + Wr.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function af(ff, tf) {
+      return 0 === (ff & bf.$.ChunkRequested) ? "no_chunk_request" : 0 === (ff & bf.$.ChunkStored) ? "chunk_not_stored" : 0 === (ff & bf.$.MeshLanded) ? "not_meshed" : null === tf ? "no_frame_drawn" : 0 === tf.terrainParts ? "no_terrain_parts" : tf.terrainCompiling > 0 ? "terrain_compiling" : tf.terrainOpaque + tf.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  39860: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr,
-      d: () => Zr,
-      e: () => nr,
-      f: () => Xr,
-      i: () => gr
+  39887: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af,
+      e: () => nf,
+      i: () => Df,
+      j: () => sf,
+      k: () => df
     });
-    var mr = or(852),
-      xr = or(39868);
-    const Vr = ["view", "startup", "skipped"];
+    var bf = If(861),
+      ef = If(39896);
+    const Lf = ["view", "startup", "skipped"];
 
-    function Zr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr;
-      return 0 === rr.clientWidth || 0 === rr.clientHeight || 0 === Wr.width || 0 === Wr.height
+    function nf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff;
+      return 0 === ff.clientWidth || 0 === ff.clientHeight || 0 === tf.width || 0 === tf.height
     }
 
-    function dr(rr) {
-      if (null === rr) return "none";
-      const [Wr, or, mr, xr] = rr, Vr = [
-        ["link", Wr],
-        ["terrain", or],
-        ["held", mr],
-        ["other", xr]
+    function Ef(ff) {
+      if (null === ff) return "none";
+      const [tf, If, bf, ef] = ff, Lf = [
+        ["link", tf],
+        ["terrain", If],
+        ["held", bf],
+        ["other", ef]
       ];
-      let Zr = "none",
-        dr = 0;
-      for (const [Rr, gr] of Vr) gr > dr && (Zr = Rr, dr = gr);
-      return Zr
+      let nf = "none",
+        Ef = 0;
+      for (const [af, df] of Lf) df > Ef && (nf = af, Ef = df);
+      return nf
     }
-    class Rr {
-      constructor(rr) {
-        this.gap = rr, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class af {
+      constructor(ff) {
+        this.gap = ff, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2456,159 +2456,159 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(rr, Wr) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = rr, Wr || this.pageShown(rr))
+      playerChunk(ff, tf) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ff, tf || this.pageShown(ff))
       }
-      pageShown(rr) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = rr, this.gap.restart(rr))
+      pageShown(ff) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = ff, this.gap.restart(ff))
       }
-      animationFrame(rr, Wr, or) {
-        !this.open || null === this.visibleFromMs || rr <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === Wr ? this.gap.paced() : "skipped" === Wr ? this.undrawn.skipped++ : "none" === Wr && this.undrawn[or ? "startup" : "view"]++)
+      animationFrame(ff, tf, If) {
+        !this.open || null === this.visibleFromMs || ff <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === tf ? this.gap.paced() : "skipped" === tf ? this.undrawn.skipped++ : "none" === tf && this.undrawn[If ? "startup" : "view"]++)
       }
-      frame(rr) {
-        this.open && (this.drawnMs += (0, xr.i)(this.lastFrameMs, rr), this.lastFrameMs = rr, this.frames++)
+      frame(ff) {
+        this.open && (this.drawnMs += (0, ef.g)(this.lastFrameMs, ff), this.lastFrameMs = ff, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(rr, Wr) {
+      end(ff, tf) {
         if (null === this.chunkAtMs || this.over) return null;
         this.over = !0;
-        const or = null === this.visibleFromMs ? null : this.gap.words(!1, Wr);
+        const If = null === this.visibleFromMs ? null : this.gap.words(!1, tf);
         return this.gap.stop(), {
-          end: rr,
-          waitedMs: Math.max(Wr - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(Wr - this.visibleFromMs, 0),
+          end: ff,
+          waitedMs: Math.max(tf - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(tf - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: or
+          page: If
         }
       }
     }
 
-    function gr(rr) {
-      return rr < 5e3 ? "brief" : rr < 15e3 ? "short" : rr < 6e4 ? "long" : "very_long"
+    function df(ff) {
+      return ff < 5e3 ? "brief" : ff < 15e3 ? "short" : ff < 6e4 ? "long" : "very_long"
     }
 
-    function Xr(rr, Wr) {
-      var or, mr;
-      const xr = [...null === rr.page ? [] : rr.page.split(" "), ...Vr.filter((Wr => rr.undrawn[Wr] > 0)).map((rr => `undrawn:${rr}`)), ...Wr.canvasEmpty ? ["canvas:empty"] : []];
-      return nr([
-        ["", `first view unshown, ${Wr.cause}, ended ${rr.end}`],
-        [", ", 0 === rr.visibleMs ? "visible none" : `visible ${gr(rr.visibleMs)}`],
-        [", ", 0 === rr.frames ? "no frames" : `drew ${gr(rr.drawnMs)}`], ...xr.map(((rr, Wr) => [0 === Wr ? ", " : " ", rr])), [", ", `waited ${gr(rr.waitedMs)}`],
-        [", ", Wr.bound ? "bound" : "unbound"], ...Wr.preload ? [
+    function sf(ff, tf) {
+      var If, bf;
+      const ef = [...null === ff.page ? [] : ff.page.split(" "), ...Lf.filter((tf => ff.undrawn[tf] > 0)).map((ff => `undrawn:${ff}`)), ...tf.canvasEmpty ? ["canvas:empty"] : []];
+      return Df([
+        ["", `first view unshown, ${tf.cause}, ended ${ff.end}`],
+        [", ", 0 === ff.visibleMs ? "visible none" : `visible ${df(ff.visibleMs)}`],
+        [", ", 0 === ff.frames ? "no frames" : `drew ${df(ff.drawnMs)}`], ...ef.map(((ff, tf) => [0 === tf ? ", " : " ", ff])), [", ", `waited ${df(ff.waitedMs)}`],
+        [", ", tf.bound ? "bound" : "unbound"], ...tf.preload ? [
           [", ", "preload"]
         ] : [],
-        [", ", Wr.startupLoaded ? "startup in" : "startup out"],
-        [", ", Wr.renderPending > 0 ? "render pending" : "render resolved"],
-        [", ", `lacked ${dr(Wr.wait)}${(null!==(or=null===(mr=Wr.wait)||void 0===mr?void 0:mr[4])&&void 0!==or?or:0)>0?" gapped":""}`]
+        [", ", tf.startupLoaded ? "startup in" : "startup out"],
+        [", ", tf.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${Ef(tf.wait)}${(null!==(If=null===(bf=tf.wait)||void 0===bf?void 0:bf[4])&&void 0!==If?If:0)>0?" gapped":""}`]
       ])
     }
 
-    function nr(rr) {
-      let Wr = "";
-      for (const [or, xr] of rr) {
-        const rr = Wr + or + xr;
-        if (rr.length > mr.Y) break;
-        Wr = rr
+    function Df(ff) {
+      let tf = "";
+      for (const [If, ef] of ff) {
+        const ff = tf + If + ef;
+        if (ff.length > bf.bb) break;
+        tf = ff
       }
-      return Wr
+      return tf
     }
   },
-  39879: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      h: () => zr,
-      i: () => Nr,
-      k: () => Ur,
-      m: () => Sr,
-      o: () => Er,
-      q: () => Xr,
-      s: () => nr,
-      t: () => Br
+  39900: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => Xf,
+      d: () => bf,
+      f: () => wf,
+      i: () => of,
+      m: () => Cf,
+      p: () => zf,
+      r: () => uf,
+      u: () => sf,
+      w: () => Df
     });
-    class mr extends Error {
-      constructor(rr) {
-        super(`the join's code did not load: ${rr instanceof Error?rr.message:String(rr)}`, {
-          cause: rr
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === rr || void 0 === rr ? void 0 : rr.request
+    class bf extends Error {
+      constructor(ff) {
+        super(`the join's code did not load: ${ff instanceof Error?ff.message:String(ff)}`, {
+          cause: ff
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ff || void 0 === ff ? void 0 : ff.request
       }
     }
-    let xr = null,
-      Vr = null,
-      Zr = null;
-    const dr = [];
-    let Rr = null;
+    let ef = null,
+      Lf = null,
+      nf = null;
+    const Ef = [];
+    let af = null;
 
-    function gr(rr, Wr) {
+    function df(ff, tf) {
       try {
-        rr(Wr)
-      } catch (or) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", or)
+        ff(tf)
+      } catch (If) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", If)
       }
     }
 
-    function Xr() {
-      return Rr
+    function sf() {
+      return af
     }
 
-    function nr(rr) {
-      null === Rr ? dr.push(rr) : gr(rr, Rr)
+    function Df(ff) {
+      null === af ? Ef.push(ff) : df(ff, af)
     }
 
-    function Sr(rr) {
-      return xr ??= Promise.all([or.e(97), or.e(131), or.e(190), or.e(104), or.e(253), or.e(284), or.e(129), or.e(272), or.e(308), or.e(125), or.e(309), or.e(118), or.e(251), or.e(107), or.e(56), or.e(122), or.e(198), or.e(290), or.e(152), or.e(310), or.e(79)]).then((() => or(44174))).then((Wr => {
-        Wr.loadAudio(rr), Rr = Wr;
-        for (const rr of dr.splice(0)) gr(rr, Wr);
-        return Wr
-      })).catch((rr => {
-        throw xr = null, rr
-      })), xr
+    function zf(ff) {
+      return ef ??= Promise.all([If.e(97), If.e(131), If.e(190), If.e(104), If.e(253), If.e(284), If.e(129), If.e(272), If.e(308), If.e(125), If.e(309), If.e(118), If.e(251), If.e(107), If.e(56), If.e(122), If.e(198), If.e(290), If.e(152), If.e(310), If.e(79)]).then((() => If(44191))).then((tf => {
+        tf.loadAudio(ff), af = tf;
+        for (const ff of Ef.splice(0)) df(ff, tf);
+        return tf
+      })).catch((ff => {
+        throw ef = null, ff
+      })), ef
     }
-    async function Er(rr, Wr) {
+    async function uf(ff, tf) {
       try {
-        const or = await Sr(rr);
-        await or.loadClientGame(Wr)
-      } catch (or) {
-        throw new mr(or)
+        const If = await zf(ff);
+        await If.loadClientGame(tf)
+      } catch (If) {
+        throw new bf(If)
       }
     }
 
-    function Br(rr, Wr) {
-      Vr = {
-        running: rr,
-        shell: Wr
+    function Xf(ff, tf) {
+      Lf = {
+        running: ff,
+        shell: tf
       }
     }
 
-    function Nr() {
-      return Zr
+    function of() {
+      return nf
     }
-    async function Ur(rr) {
-      const Wr = Vr;
-      if ((null === Wr || void 0 === Wr ? void 0 : Wr.running) !== rr) throw new Error("the core's session has ended");
-      const or = await Sr(Wr.shell.audio).catch((rr => {
-        throw new mr(rr)
+    async function Cf(ff) {
+      const tf = Lf;
+      if ((null === tf || void 0 === tf ? void 0 : tf.running) !== ff) throw new Error("the core's session has ended");
+      const If = await zf(tf.shell.audio).catch((ff => {
+        throw new bf(ff)
       }));
-      if (null !== Zr) return Zr;
-      if (Vr !== Wr || rr.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Zr = or.startGameHost(rr, Wr.shell), null === Zr) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Zr
+      if (null !== nf) return nf;
+      if (Lf !== tf || ff.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (nf = If.startGameHost(ff, tf.shell), null === nf) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return nf
     }
 
-    function zr() {
-      null !== Zr && (null !== Rr ? Rr.endGameHost(Zr) : Zr.closeGame()), Zr = null, Vr = null
+    function wf() {
+      null !== nf && (null !== af ? af.endGameHost(nf) : nf.closeGame()), nf = null, Lf = null
     }
   },
-  39740: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr
+  39759: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = {
+    const bf = {
       extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
       limits: {
         MAX_VERTEX_ATTRIBS: 16,
@@ -2621,302 +2621,302 @@ export const modules = {
       vertexHighFloatBits: 23
     }
   },
-  39747: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      f: () => Zr,
-      i: () => xr,
-      j: () => Vr
+  39773: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      g: () => nf,
+      j: () => ef,
+      l: () => Lf
     });
-    const mr = 1e4;
+    const bf = 1e4;
 
-    function xr(rr) {
-      return rr instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(rr.message)
+    function ef(ff) {
+      return ff instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(ff.message)
     }
 
-    function Vr(rr) {
-      return rr instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(rr.message)
+    function Lf(ff) {
+      return ff instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(ff.message)
     }
-    class Zr {
-      constructor(rr) {
-        var Wr, or;
-        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = rr => {
-          var Wr;
-          rr.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (Wr = this.wake) || void 0 === Wr || Wr.call(this)
+    class nf {
+      constructor(ff) {
+        var tf, If;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = ff => {
+          var tf;
+          ff.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (tf = this.wake) || void 0 === tf || tf.call(this)
         }, this.onRestored = () => {
-          var rr;
-          this.restoredSeen = !0, null === (rr = this.wake) || void 0 === rr || rr.call(this)
+          var ff;
+          this.restoredSeen = !0, null === (ff = this.wake) || void 0 === ff || ff.call(this)
         };
-        const mr = rr;
-        this.target = "function" === typeof(null === mr || void 0 === mr ? void 0 : mr.addEventListener) && "function" === typeof mr.removeEventListener ? mr : null, null === (Wr = this.target) || void 0 === Wr || Wr.addEventListener("webglcontextlost", this.onLost), null === (or = this.target) || void 0 === or || or.addEventListener("webglcontextrestored", this.onRestored)
+        const bf = ff;
+        this.target = "function" === typeof(null === bf || void 0 === bf ? void 0 : bf.addEventListener) && "function" === typeof bf.removeEventListener ? bf : null, null === (tf = this.target) || void 0 === tf || tf.addEventListener("webglcontextlost", this.onLost), null === (If = this.target) || void 0 === If || If.addEventListener("webglcontextrestored", this.onRestored)
       }
       waitForRestore() {
         if (null === this.target) return Promise.resolve("no_loss_event");
-        const rr = Date.now();
-        return new Promise((Wr => {
-          let or = null;
-          const xr = rr => {
-              this.wake = null, null !== or && clearTimeout(or), Wr(rr)
+        const ff = Date.now();
+        return new Promise((tf => {
+          let If = null;
+          const ef = ff => {
+              this.wake = null, null !== If && clearTimeout(If), tf(ff)
             },
-            Vr = () => {
-              if (this.restoredSeen) return void xr("restored");
-              null !== or && clearTimeout(or);
-              const Wr = Date.now() - rr,
-                Zr = this.lossSeen ? mr : 1e3;
-              Wr >= Zr ? xr(this.lossSeen ? "not_restored" : "no_loss_event") : or = setTimeout(Vr, Zr - Wr)
+            Lf = () => {
+              if (this.restoredSeen) return void ef("restored");
+              null !== If && clearTimeout(If);
+              const tf = Date.now() - ff,
+                nf = this.lossSeen ? bf : 1e3;
+              tf >= nf ? ef(this.lossSeen ? "not_restored" : "no_loss_event") : If = setTimeout(Lf, nf - tf)
             };
-          this.wake = Vr, Vr()
+          this.wake = Lf, Lf()
         }))
       }
       stop() {
-        var rr, Wr;
-        this.wake = null, null === (rr = this.target) || void 0 === rr || rr.removeEventListener("webglcontextlost", this.onLost), null === (Wr = this.target) || void 0 === Wr || Wr.removeEventListener("webglcontextrestored", this.onRestored)
+        var ff, tf;
+        this.wake = null, null === (ff = this.target) || void 0 === ff || ff.removeEventListener("webglcontextlost", this.onLost), null === (tf = this.target) || void 0 === tf || tf.removeEventListener("webglcontextrestored", this.onRestored)
       }
     }
   },
-  39763: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Xr,
-      g: () => Rr,
-      h: () => gr,
-      j: () => Sr,
-      l: () => nr,
-      o: () => Br,
-      s: () => Er
+  39784: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => sf,
+      g: () => af,
+      k: () => df,
+      l: () => zf,
+      o: () => Df,
+      p: () => Xf,
+      s: () => uf
     });
-    var mr = or(906),
-      xr = or(103);
-    const Vr = 1,
-      Zr = 2,
-      dr = 3,
-      Rr = 4,
-      gr = 8,
-      Xr = 16,
-      nr = 32,
-      Sr = 64;
+    var bf = If(944),
+      ef = If(99);
+    const Lf = 1,
+      nf = 2,
+      Ef = 3,
+      af = 4,
+      df = 8,
+      sf = 16,
+      Df = 32,
+      zf = 64;
 
-    function Er(rr, Wr) {
-      return 0 === Wr ? rr : (null !== rr && void 0 !== rr ? rr : 0) | Wr
+    function uf(ff, tf) {
+      return 0 === tf ? ff : (null !== ff && void 0 !== ff ? ff : 0) | tf
     }
 
-    function Br(rr) {
-      var Wr;
-      const or = (0, xr.pageOperatingSystem)();
-      return null !== (Wr = function(rr, Wr, or, mr) {
-        if ("android" === Wr && !or) return "flush" === mr ? "webgl" === rr ? Vr : void 0 : "pause_compiles" !== mr || "webgl" !== rr && "webgpu" !== rr ? void 0 : Zr
-      }(rr, or, (0, xr.isMobileApp)(), mr.b.android_held_frames_v1)) && void 0 !== Wr ? Wr : function(rr, Wr, or) {
-        return "windows" !== Wr || "webgl" !== rr && "webgpu" !== rr || "capped" !== or ? void 0 : dr
-      }(rr, or, mr.b.cpu_warm_links_v1)
+    function Xf(ff) {
+      var tf;
+      const If = (0, ef.pageOperatingSystem)();
+      return null !== (tf = function(ff, tf, If, bf) {
+        if ("android" === tf && !If) return "flush" === bf ? "webgl" === ff ? Lf : void 0 : "pause_compiles" !== bf || "webgl" !== ff && "webgpu" !== ff ? void 0 : nf
+      }(ff, If, (0, ef.isMobileApp)(), bf.d.android_held_frames_v1)) && void 0 !== tf ? tf : function(ff, tf, If) {
+        return "windows" !== tf || "webgl" !== ff && "webgpu" !== ff || "capped" !== If ? void 0 : Ef
+      }(ff, If, bf.d.cpu_warm_links_v1)
     }
   },
-  39887: (rr, Wr, or) => {
-    or.d(Wr, {
-      C: () => dr,
-      e: () => gr,
-      h: () => Vr,
-      l: () => Zr,
-      n: () => xr,
-      q: () => Er,
-      r: () => Xr,
-      t: () => Rr,
-      x: () => Sr,
-      z: () => nr
+  39904: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => df,
+      g: () => Lf,
+      i: () => nf,
+      l: () => ef,
+      m: () => uf,
+      o: () => sf,
+      p: () => af,
+      r: () => zf,
+      t: () => Df,
+      u: () => Ef
     });
-    var mr = or(2196);
-    const xr = new Uint8Array([12]),
-      Vr = 2e3,
-      Zr = 257;
+    var bf = If(2275);
+    const ef = new Uint8Array([12]),
+      Lf = 2e3,
+      nf = 257;
 
-    function dr(rr) {
-      const Wr = new Uint8Array(4);
-      return new DataView(Wr.buffer).setUint32(0, rr, !0), Wr
+    function Ef(ff) {
+      const tf = new Uint8Array(4);
+      return new DataView(tf.buffer).setUint32(0, ff, !0), tf
     }
-    class Rr extends Error {
+    class af extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class gr extends Error {
-      constructor(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          xr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(rr), this.stage = Wr, this.code = or, this.serverText = mr, this.socketOpened = xr, this.name = "JoinError"
+    class df extends Error {
+      constructor(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          ef = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(ff), this.stage = tf, this.code = If, this.serverText = bf, this.socketOpened = ef, this.name = "JoinError"
       }
     }
-    class Xr extends Error {
-      constructor(rr) {
-        super(rr), this.final = !0, this.name = "ResumeRefusedError"
+    class sf extends Error {
+      constructor(ff) {
+        super(ff), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class nr extends Error {
-      constructor(rr) {
-        super((0, mr.g)(rr), {
-          cause: rr
+    class Df extends Error {
+      constructor(ff) {
+        super((0, bf.g)(ff), {
+          cause: ff
         }), this.name = "TrafficCheckError"
       }
     }
-    class Sr extends Error {
-      constructor(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(rr, {
-          cause: or
-        }), this.networkLost = Wr, this.httpStatus = mr, this.name = "SeatRequestError"
+    class zf extends Error {
+      constructor(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(ff, {
+          cause: If
+        }), this.networkLost = tf, this.httpStatus = bf, this.name = "SeatRequestError"
       }
     }
-    class Er extends Error {
-      constructor(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(rr), this.code = Wr, this.serverText = or, this.name = "MatchmakeError"
+    class uf extends Error {
+      constructor(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ff), this.code = tf, this.serverText = If, this.name = "MatchmakeError"
       }
     }
   },
-  39894: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ur,
-      h: () => zr,
-      f: () => Nr
+  39907: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf,
+      h: () => wf,
+      f: () => of
     });
-    var mr = or(4485),
-      xr = or(3116),
-      Vr = or(11519),
-      Zr = or(8699),
-      dr = or(39903);
-    const Rr = {
+    var bf = If(4465),
+      ef = If(3138),
+      Lf = If(11489),
+      nf = If(8601),
+      Ef = If(39915);
+    const af = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      gr = {
+      df = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function Xr(rr, Wr) {
-      if (rr instanceof Zr.e) return {
-        at: Rr[Wr],
+    function sf(ff, tf) {
+      if (ff instanceof nf.d) return {
+        at: af[tf],
         code: 0
       };
-      const or = (0, Vr.j)(rr),
-        mr = "number" === typeof or ? or : 0;
-      return null !== (0, dr.g)(mr).name ? {
+      const If = (0, Lf.f)(ff),
+        bf = "number" === typeof If ? If : 0;
+      return null !== (0, Ef.f)(bf).name ? {
         at: "refused",
-        code: mr
+        code: bf
       } : {
-        at: gr[Wr],
-        code: mr
+        at: df[tf],
+        code: bf
       }
     }
-    var nr = or(39887),
-      Sr = or(39906);
-    const Er = "seat reservation expired.",
-      Br = "early_leave";
+    var Df = If(39904),
+      zf = If(39917);
+    const uf = "seat reservation expired.",
+      Xf = "early_leave";
 
-    function Nr(rr) {
-      if (rr instanceof Zr.e) return "expected";
-      if (rr instanceof nr.x) return rr.networkLost ? "expected" : "unrecognised";
-      if (rr instanceof nr.e) {
-        if ("closed" === rr.stage && (0 === rr.code || (0, xr.d)(rr.code))) return "expected";
-        if ("roomError" === rr.stage && (rr.serverText === Er || rr.serverText === Br)) return "expected"
+    function of(ff) {
+      if (ff instanceof nf.d) return "expected";
+      if (ff instanceof Df.r) return ff.networkLost ? "expected" : "unrecognised";
+      if (ff instanceof Df.d) {
+        if ("closed" === ff.stage && (0 === ff.code || (0, ef.g)(ff.code))) return "expected";
+        if ("roomError" === ff.stage && (ff.serverText === uf || ff.serverText === Xf)) return "expected"
       }
-      return rr instanceof nr.e || rr instanceof nr.q ? null === (0, dr.g)(rr.code).name ? "unrecognised" : "known" : (0, mr.d)(rr) ? "expected" : rr instanceof nr.z || rr instanceof Sr.b ? "known" : "unrecognised"
+      return ff instanceof Df.d || ff instanceof Df.m ? null === (0, Ef.f)(ff.code).name ? "unrecognised" : "known" : (0, bf.f)(ff) ? "expected" : ff instanceof Df.t || ff instanceof zf.e ? "known" : "unrecognised"
     }
 
-    function Ur(rr) {
-      return rr instanceof Zr.e ? "timedOut" : "expected" !== Nr(rr) || (0, mr.d)(rr) || rr instanceof nr.e && 1001 === rr.code ? void 0 : "failed"
+    function Cf(ff) {
+      return ff instanceof nf.d ? "timedOut" : "expected" !== of(ff) || (0, bf.f)(ff) || ff instanceof Df.d && 1001 === ff.code ? void 0 : "failed"
     }
 
-    function zr(rr) {
-      return rr instanceof nr.e && "attach" !== rr.stage ? Xr(rr, "closed" !== rr.stage || rr.socketOpened ? "socket" : "socket_unopened") : rr instanceof nr.x ? {
+    function wf(ff) {
+      return ff instanceof Df.d && "attach" !== ff.stage ? sf(ff, "closed" !== ff.stage || ff.socketOpened ? "socket" : "socket_unopened") : ff instanceof Df.r ? {
         at: "seat_lost",
-        code: rr.httpStatus
-      } : rr instanceof nr.q || rr instanceof Zr.e ? Xr(rr, rr instanceof Zr.e ? rr.leg : "seat") : void 0
+        code: ff.httpStatus
+      } : ff instanceof Df.m || ff instanceof nf.d ? sf(ff, ff instanceof nf.d ? ff.leg : "seat") : void 0
     }
   },
-  39913: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Xr,
-      e: () => Sr,
-      i: () => nr
+  39919: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      c: () => zf,
+      e: () => Df
     });
-    var mr = or(37);
-    const xr = "wasmJoinWarm",
-      Vr = 8,
-      Zr = 64;
+    var bf = If(36);
+    const ef = "wasmJoinWarm",
+      Lf = 8,
+      nf = 64;
 
-    function dr(rr) {
-      return "number" === typeof rr && Number.isInteger(rr) && rr >= 0 && rr <= 4294967295
+    function Ef(ff) {
+      return "number" === typeof ff && Number.isInteger(ff) && ff >= 0 && ff <= 4294967295
     }
 
-    function Rr(rr) {
-      if ("object" !== typeof rr || null === rr) return !1;
+    function af(ff) {
+      if ("object" !== typeof ff || null === ff) return !1;
       const {
-        game: Wr,
-        codes: or
-      } = rr;
-      return "string" === typeof Wr && "" !== Wr && Array.isArray(or) && or.every(dr)
+        game: tf,
+        codes: If
+      } = ff;
+      return "string" === typeof tf && "" !== tf && Array.isArray(If) && If.every(Ef)
     }
 
-    function gr(rr) {
-      const Wr = rr.getItem(xr);
-      return Array.isArray(Wr) ? Wr.filter(Rr).slice(0, Vr) : []
+    function df(ff) {
+      const tf = ff.getItem(ef);
+      return Array.isArray(tf) ? tf.filter(af).slice(0, Lf) : []
     }
 
-    function Xr(rr) {
-      var Wr;
-      const or = gr(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mr.g),
-        xr = null === rr ? or[0] : or.find((Wr => Wr.game === rr));
-      return Uint32Array.from(null !== (Wr = null === xr || void 0 === xr ? void 0 : xr.codes.slice(0, Zr)) && void 0 !== Wr ? Wr : [])
+    function sf(ff) {
+      var tf;
+      const If = df(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bf.l),
+        ef = null === ff ? If[0] : If.find((tf => tf.game === ff));
+      return Uint32Array.from(null !== (tf = null === ef || void 0 === ef ? void 0 : ef.codes.slice(0, nf)) && void 0 !== tf ? tf : [])
     }
 
-    function nr() {
-      var rr, Wr;
-      return null !== (rr = null === (Wr = gr(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mr.g)[0]) || void 0 === Wr ? void 0 : Wr.game) && void 0 !== rr ? rr : null
+    function Df() {
+      var ff, tf;
+      return null !== (ff = null === (tf = df(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bf.l)[0]) || void 0 === tf ? void 0 : tf.game) && void 0 !== ff ? ff : null
     }
 
-    function Sr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mr.g;
-      const Rr = Array.from(Wr).filter(dr).slice(0, Zr);
-      if ("" === rr || 0 === Rr.length) return;
-      const Xr = gr(or).filter((Wr => Wr.game !== rr));
-      or.setItem(xr, [{
-        game: rr,
-        codes: Rr
-      }, ...Xr].slice(0, Vr))
+    function zf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bf.l;
+      const af = Array.from(tf).filter(Ef).slice(0, nf);
+      if ("" === ff || 0 === af.length) return;
+      const sf = df(If).filter((tf => tf.game !== ff));
+      If.setItem(ef, [{
+        game: ff,
+        codes: af
+      }, ...sf].slice(0, Lf))
     }
   },
-  39928: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Rr,
-      i: () => gr,
-      l: () => Er,
-      p: () => nr
+  39929: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => af,
+      g: () => df,
+      i: () => uf,
+      m: () => Df
     });
-    var mr = or(3050),
-      xr = or(6995),
-      Vr = or(39934),
-      Zr = or(39937),
-      dr = or(39539);
-    const Rr = 395,
-      gr = 2147483648,
-      Xr = new Uint8Array(0);
-    class nr extends Error {
+    var bf = If(3091),
+      ef = If(6959),
+      Lf = If(39934),
+      nf = If(39941),
+      Ef = If(39544);
+    const af = 395,
+      df = 2147483648,
+      sf = new Uint8Array(0);
+    class Df extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class Sr extends Error {
+    class zf extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class Er {
-      constructor(rr, Wr, or) {
-        var mr, xr, Zr, dr;
-        let Rr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = rr, this.build = Wr, this.onFailure = or, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.pn = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (mr = Rr.fetchFile) && void 0 !== mr ? mr : rr => (0, Vr.k)(rr), this.onWritten = null !== (xr = Rr.onWritten) && void 0 !== xr ? xr : null, this.onTaken = null !== (Zr = Rr.onTaken) && void 0 !== Zr ? Zr : null, this.onPackFileFailed = null !== (dr = Rr.onPackFileFailed) && void 0 !== dr ? dr : null, this.startupLeft = new Set(rr.startup);
-        for (const Vr of rr.startup) this.request(Vr)
+    class uf {
+      constructor(ff, tf, If) {
+        var bf, ef, nf, Ef;
+        let af = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = ff, this.build = tf, this.onFailure = If, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.ls = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (bf = af.fetchFile) && void 0 !== bf ? bf : ff => (0, Lf.g)(ff), this.onWritten = null !== (ef = af.onWritten) && void 0 !== ef ? ef : null, this.onTaken = null !== (nf = af.onTaken) && void 0 !== nf ? nf : null, this.onPackFileFailed = null !== (Ef = af.onPackFileFailed) && void 0 !== Ef ? Ef : null, this.startupLeft = new Set(ff.startup);
+        for (const Lf of ff.startup) this.request(Lf)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2936,783 +2936,783 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(rr) {
-        return this.drawn.get(rr)
+      drawnUrl(ff) {
+        return this.drawn.get(ff)
       }
-      request(rr) {
-        const Wr = this.pending.get(rr);
-        if (!0 === (null === Wr || void 0 === Wr ? void 0 : Wr.ask)) return;
-        const or = this.vn(rr, !0);
-        or.recheck = void 0 !== Wr;
-        const mr = this.drawn.get(rr);
-        if (void 0 !== mr) return or.held = !0, or.recheck = !0, void this.fetch(rr, or, mr);
-        this.fetchWanted(rr, or)
+      request(ff) {
+        const tf = this.pending.get(ff);
+        if (!0 === (null === tf || void 0 === tf ? void 0 : tf.ask)) return;
+        const If = this.xs(ff, !0);
+        If.recheck = void 0 !== tf;
+        const bf = this.drawn.get(ff);
+        if (void 0 !== bf) return If.held = !0, If.recheck = !0, void this.fetch(ff, If, bf);
+        this.fetchWanted(ff, If)
       }
       async refresh() {
-        const rr = ++this.refreshes,
-          Wr = new Set;
-        for (const Zr of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const rr of Zr) 0 === (rr & Vr.h) && Wr.add(rr);
-        const or = [...Wr];
-        let mr;
+        const ff = ++this.refreshes,
+          tf = new Set;
+        for (const nf of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const ff of nf) 0 === (ff & Lf.f) && tf.add(ff);
+        const If = [...tf];
+        let bf;
         try {
-          mr = await Promise.all(or.map((rr => this.wanted(rr))))
+          bf = await Promise.all(If.map((ff => this.wanted(ff))))
         } catch {
           return null
         }
-        if (rr !== this.refreshes) return null;
-        const xr = {
+        if (ff !== this.refreshes) return null;
+        const ef = {
           resent: 0,
           refetched: 0,
-          delivered: or.filter((rr => this.drawn.has(rr))).length
+          delivered: If.filter((ff => this.drawn.has(ff))).length
         };
-        return or.forEach(((rr, Wr) => {
+        return If.forEach(((ff, tf) => {
           const {
-            url: or,
-            inPlaceOf: Vr
-          } = mr[Wr], Zr = this.pending.get(rr);
-          if (void 0 !== Zr) {
-            if (Zr.held || void 0 === Zr.url) return void(Zr.recheck = !0);
-            if (Zr.url === or) return;
-            xr.refetched++;
-            const Wr = this.vn(rr, Zr.ask);
-            return Wr.recheck = Zr.recheck, void this.fetch(rr, Wr, or, Vr)
+            url: If,
+            inPlaceOf: Lf
+          } = bf[tf], nf = this.pending.get(ff);
+          if (void 0 !== nf) {
+            if (nf.held || void 0 === nf.url) return void(nf.recheck = !0);
+            if (nf.url === If) return;
+            ef.refetched++;
+            const tf = this.xs(ff, nf.ask);
+            return tf.recheck = nf.recheck, void this.fetch(ff, tf, If, Lf)
           }
-          const dr = this.written.get(rr);
-          void 0 === dr ? this.drawn.get(rr) !== (null !== or && void 0 !== or ? or : void 0) && (xr.resent++, this.fetch(rr, this.vn(rr, !1), or, Vr)) : dr.url !== (null !== or && void 0 !== or ? or : "") && (dr.attempt.recheck = !0)
-        })), xr
+          const Ef = this.written.get(ff);
+          void 0 === Ef ? this.drawn.get(ff) !== (null !== If && void 0 !== If ? If : void 0) && (ef.resent++, this.fetch(ff, this.xs(ff, !1), If, Lf)) : Ef.url !== (null !== If && void 0 !== If ? If : "") && (Ef.attempt.recheck = !0)
+        })), ef
       }
-      taken(rr, Wr) {
-        const or = new Set,
-          mr = new Set;
-        for (const xr of Array.from(Wr)) 0 === (xr & gr) ? or.add(xr) : mr.add((xr & ~gr) >>> 0);
-        for (const [xr, Vr] of this.written) Vr.seq > rr || (this.written.delete(xr), or.has(Vr.seq) ? this.refusedFile(xr, Vr) : this.takenFile(xr, Vr, !Vr.empty && !mr.has(Vr.seq)))
+      taken(ff, tf) {
+        const If = new Set,
+          bf = new Set;
+        for (const ef of Array.from(tf)) 0 === (ef & df) ? If.add(ef) : bf.add((ef & ~df) >>> 0);
+        for (const [ef, Lf] of this.written) Lf.seq > ff || (this.written.delete(ef), If.has(Lf.seq) ? this.refusedFile(ef, Lf) : this.takenFile(ef, Lf, !Lf.empty && !bf.has(Lf.seq)))
       }
-      takenFile(rr, Wr, or) {
+      takenFile(ff, tf, If) {
         const {
-          attempt: mr
-        } = Wr;
-        if (or) {
-          var xr;
-          this.drawn.set(rr, Wr.url), this.undrawn.delete(rr), void 0 !== mr.inPlaceOf ? this.refusedPack.set(rr, mr.inPlaceOf) : mr.held || this.refusedPack.delete(rr), null === (xr = this.onTaken) || void 0 === xr || xr.call(this, rr, !0);
-          const or = this.pending.get(rr);
-          if (!0 === (null === or || void 0 === or ? void 0 : or.held) && or.url !== Wr.url) {
-            const or = this.vn(rr, !0);
-            or.held = !0, or.recheck = !0, this.fetch(rr, or, Wr.url)
+          attempt: bf
+        } = tf;
+        if (If) {
+          var ef;
+          this.drawn.set(ff, tf.url), this.undrawn.delete(ff), void 0 !== bf.inPlaceOf ? this.refusedPack.set(ff, bf.inPlaceOf) : bf.held || this.refusedPack.delete(ff), null === (ef = this.onTaken) || void 0 === ef || ef.call(this, ff, !0);
+          const If = this.pending.get(ff);
+          if (!0 === (null === If || void 0 === If ? void 0 : If.held) && If.url !== tf.url) {
+            const If = this.xs(ff, !0);
+            If.held = !0, If.recheck = !0, this.fetch(ff, If, tf.url)
           }
         } else {
-          var Vr;
-          this.drawn.has(rr) || this.undrawn.add(rr), null === (Vr = this.onTaken) || void 0 === Vr || Vr.call(this, rr, !1)
+          var Lf;
+          this.drawn.has(ff) || this.undrawn.add(ff), null === (Lf = this.onTaken) || void 0 === Lf || Lf.call(this, ff, !1)
         }
-        mr.recheck && this.resendIfChanged(rr)
+        bf.recheck && this.resendIfChanged(ff)
       }
-      refusedFile(rr, Wr) {
-        var or, mr;
-        if (null === (or = this.onTaken) || void 0 === or || or.call(this, rr, !1), this.refusedPack.set(rr, Wr.url), this.pending.has(rr)) return void(null === (mr = this.onPackFileFailed) || void 0 === mr || mr.call(this, rr, Br(Wr.url)));
-        const xr = this.vn(rr, Wr.attempt.ask);
-        xr.recheck = Wr.attempt.recheck, this.afterRefusal(rr, xr, Wr.url)
+      refusedFile(ff, tf) {
+        var If, bf;
+        if (null === (If = this.onTaken) || void 0 === If || If.call(this, ff, !1), this.refusedPack.set(ff, tf.url), this.pending.has(ff)) return void(null === (bf = this.onPackFileFailed) || void 0 === bf || bf.call(this, ff, Xf(tf.url)));
+        const ef = this.xs(ff, tf.attempt.ask);
+        ef.recheck = tf.attempt.recheck, this.afterRefusal(ff, ef, tf.url)
       }
-      async afterRefusal(rr, Wr, or) {
-        var mr;
-        let xr;
+      async afterRefusal(ff, tf, If) {
+        var bf;
+        let ef;
         try {
-          xr = await this.wanted(rr)
-        } catch (Vr) {
-          return void(this.pending.get(rr) === Wr && this.giveUp(rr, Wr, or, Vr))
+          ef = await this.wanted(ff)
+        } catch (Lf) {
+          return void(this.pending.get(ff) === tf && this.giveUp(ff, tf, If, Lf))
         }
-        this.pending.get(rr) === Wr && (xr.inPlaceOf !== or ? Wr.ask || (null !== (mr = xr.url) && void 0 !== mr ? mr : void 0) !== this.drawn.get(rr) ? this.fetch(rr, Wr, xr.url, xr.inPlaceOf) : this.pending.delete(rr) : this.fallBack(rr, Wr, or, Br(or)))
+        this.pending.get(ff) === tf && (ef.inPlaceOf !== If ? tf.ask || (null !== (bf = ef.url) && void 0 !== bf ? bf : void 0) !== this.drawn.get(ff) ? this.fetch(ff, tf, ef.url, ef.inPlaceOf) : this.pending.delete(ff) : this.fallBack(ff, tf, If, Xf(If)))
       }
-      vn(rr, Wr) {
-        const or = {
+      xs(ff, tf) {
+        const If = {
           url: void 0,
-          ask: Wr,
+          ask: tf,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(rr, or);
-        for (let mr = this.ready.length - 1; mr >= 0; mr--) this.ready[mr].file === rr && this.ready.splice(mr, 1);
-        return or
+        this.pending.set(ff, If);
+        for (let bf = this.ready.length - 1; bf >= 0; bf--) this.ready[bf].file === ff && this.ready.splice(bf, 1);
+        return If
       }
-      async wanted(rr) {
-        const Wr = await this.files.url(rr);
-        return null !== Wr && this.refusedPack.get(rr) === Wr ? {
-          url: await this.files.shippedUrl(rr),
-          inPlaceOf: Wr
+      async wanted(ff) {
+        const tf = await this.files.url(ff);
+        return null !== tf && this.refusedPack.get(ff) === tf ? {
+          url: await this.files.shippedUrl(ff),
+          inPlaceOf: tf
         } : {
-          url: Wr,
+          url: tf,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(rr, Wr) {
-        const or = this.files.url(rr);
-        or instanceof Promise ? or.then((or => {
-          this.fetchFound(rr, Wr, or)
-        }), (or => {
-          this.pending.get(rr) === Wr && this.giveUp(rr, Wr, "", or)
-        })) : this.fetchFound(rr, Wr, or)
+      fetchWanted(ff, tf) {
+        const If = this.files.url(ff);
+        If instanceof Promise ? If.then((If => {
+          this.fetchFound(ff, tf, If)
+        }), (If => {
+          this.pending.get(ff) === tf && this.giveUp(ff, tf, "", If)
+        })) : this.fetchFound(ff, tf, If)
       }
-      fetchFound(rr, Wr, or) {
-        null !== or && this.refusedPack.get(rr) === or ? Promise.resolve(this.files.shippedUrl(rr)).then((mr => {
-          this.fetch(rr, Wr, mr, or)
-        }), (mr => {
-          this.pending.get(rr) === Wr && this.giveUp(rr, Wr, or, mr)
-        })) : this.fetch(rr, Wr, or)
+      fetchFound(ff, tf, If) {
+        null !== If && this.refusedPack.get(ff) === If ? Promise.resolve(this.files.shippedUrl(ff)).then((bf => {
+          this.fetch(ff, tf, bf, If)
+        }), (bf => {
+          this.pending.get(ff) === tf && this.giveUp(ff, tf, If, bf)
+        })) : this.fetch(ff, tf, If)
       }
-      fetch(rr, Wr, or, mr) {
-        this.pending.get(rr) === Wr && (Wr.url = or, Wr.inPlaceOf = mr, null !== or ? this.load(rr, Wr, or) : this.buildFile(rr, Wr, "", Xr))
+      fetch(ff, tf, If, bf) {
+        this.pending.get(ff) === tf && (tf.url = If, tf.inPlaceOf = bf, null !== If ? this.load(ff, tf, If) : this.buildFile(ff, tf, "", sf))
       }
-      load(rr, Wr, or) {
-        const mr = this.pn.get(rr);
-        (null === mr || void 0 === mr ? void 0 : mr.url) !== or ? this.fetchFile(or).then((mr => {
-          var xr, Vr;
-          this.pending.get(rr) === Wr && (this.keptTotal += mr.byteLength - (null !== (xr = null === (Vr = this.pn.get(rr)) || void 0 === Vr ? void 0 : Vr.glb.byteLength) && void 0 !== xr ? xr : 0), this.pn.set(rr, {
-            url: or,
-            glb: mr
-          }), this.buildFile(rr, Wr, or, mr))
-        }), (mr => {
-          this.pending.get(rr) === Wr && this.fallBack(rr, Wr, or, mr)
-        })) : this.buildFile(rr, Wr, or, mr.glb)
+      load(ff, tf, If) {
+        const bf = this.ls.get(ff);
+        (null === bf || void 0 === bf ? void 0 : bf.url) !== If ? this.fetchFile(If).then((bf => {
+          var ef, Lf;
+          this.pending.get(ff) === tf && (this.keptTotal += bf.byteLength - (null !== (ef = null === (Lf = this.ls.get(ff)) || void 0 === Lf ? void 0 : Lf.glb.byteLength) && void 0 !== ef ? ef : 0), this.ls.set(ff, {
+            url: If,
+            glb: bf
+          }), this.buildFile(ff, tf, If, bf))
+        }), (bf => {
+          this.pending.get(ff) === tf && this.fallBack(ff, tf, If, bf)
+        })) : this.buildFile(ff, tf, If, bf.glb)
       }
-      buildFile(rr, Wr, or, mr) {
-        let xr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Zr = mr.byteLength > 0 && (0, Vr.n)(or) ? (rr | Vr.d) >>> 0 : rr;
-        this.queueRecord(rr, Wr, or, mr, this.build(Zr, mr), xr)
+      buildFile(ff, tf, If, bf) {
+        let ef = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const nf = bf.byteLength > 0 && (0, Lf.i)(If) ? (ff | Lf.c) >>> 0 : ff;
+        this.queueRecord(ff, tf, If, bf, this.build(nf, bf), ef)
       }
-      queueRecord(rr, Wr, or, mr, Vr, dr) {
-        Vr.then((Vr => {
-          if (this.pending.get(rr) !== Wr) return;
-          if (xr.t + (0, xr.Je)(Vr.byteLength) > xr.Wc) return void this.ringRefused(rr, Wr, or, new nr(`${Nr(or)}'s record is ${Vr.byteLength-Zr.d} bytes, past the cmd ring's ${xr.Wc}`), dr);
-          const Rr = {
-            file: rr,
-            url: or,
-            payload: Vr,
-            glb: mr,
-            attempt: Wr
+      queueRecord(ff, tf, If, bf, Lf, Ef) {
+        Lf.then((Lf => {
+          if (this.pending.get(ff) !== tf) return;
+          if (ef.t + (0, ef.le)(Lf.byteLength) > ef.Jc) return void this.ringRefused(ff, tf, If, new Df(`${of(If)}'s record is ${Lf.byteLength-nf.b} bytes, past the cmd ring's ${ef.Jc}`), Ef);
+          const af = {
+            file: ff,
+            url: If,
+            payload: Lf,
+            glb: bf,
+            attempt: tf
           };
-          dr ? this.ready.unshift(Rr) : this.ready.push(Rr)
+          Ef ? this.ready.unshift(af) : this.ready.push(af)
         }))
       }
-      async fallBack(rr, Wr, or, mr) {
-        var xr;
-        let Vr = null,
-          Zr = mr;
+      async fallBack(ff, tf, If, bf) {
+        var ef;
+        let Lf = null,
+          nf = bf;
         try {
-          Vr = await this.files.shippedUrl(rr)
-        } catch (dr) {
-          Zr = dr
+          Lf = await this.files.shippedUrl(ff)
+        } catch (Ef) {
+          nf = Ef
         }
-        this.pending.get(rr) === Wr && (null !== Vr && Vr !== or ? (null === (xr = this.onPackFileFailed) || void 0 === xr || xr.call(this, rr, mr), Wr.ask || this.drawn.get(rr) !== Vr ? (Wr.url = Vr, Wr.inPlaceOf = or, this.load(rr, Wr, Vr)) : this.pending.delete(rr)) : this.giveUp(rr, Wr, or, Zr))
+        this.pending.get(ff) === tf && (null !== Lf && Lf !== If ? (null === (ef = this.onPackFileFailed) || void 0 === ef || ef.call(this, ff, bf), tf.ask || this.drawn.get(ff) !== Lf ? (tf.url = Lf, tf.inPlaceOf = If, this.load(ff, tf, Lf)) : this.pending.delete(ff)) : this.giveUp(ff, tf, If, nf))
       }
-      ringRefused(rr, Wr, or, mr) {
-        let xr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, Vr.n)(or) ? this.fallBack(rr, Wr, or, mr): this.giveUp(rr, Wr, or, mr, xr)
+      ringRefused(ff, tf, If, bf) {
+        let ef = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, Lf.i)(If) ? this.fallBack(ff, tf, If, bf): this.giveUp(ff, tf, If, bf, ef)
       }
-      giveUp(rr, Wr, or, xr) {
-        let Vr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(ff, tf, If, ef) {
+        let Lf = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
-          file: rr,
-          url: Nr(or),
-          error: xr,
-          startup: this.startupLeft.has(rr)
-        }), Wr.ask || !this.drawn.has(rr) ? (0, mr.U)(xr) ? this.queueRecord(rr, Wr, or, Xr, Promise.resolve((0, Zr.l)(rr, (0, dr.j)(xr))), Vr) : this.buildFile(rr, Wr, or, Xr, Vr) : this.pending.delete(rr)
+          file: ff,
+          url: of(If),
+          error: ef,
+          startup: this.startupLeft.has(ff)
+        }), tf.ask || !this.drawn.has(ff) ? (0, bf.N)(ef) ? this.queueRecord(ff, tf, If, sf, Promise.resolve((0, nf.f)(ff, (0, Ef.f)(ef))), Lf) : this.buildFile(ff, tf, If, sf, Lf) : this.pending.delete(ff)
       }
-      async resendIfChanged(rr) {
-        var Wr;
-        if (0 !== (rr & Vr.h)) return;
-        let or;
+      async resendIfChanged(ff) {
+        var tf;
+        if (0 !== (ff & Lf.f)) return;
+        let If;
         try {
-          or = await this.wanted(rr)
+          If = await this.wanted(ff)
         } catch {
           return
-        }(null !== (Wr = or.url) && void 0 !== Wr ? Wr : void 0) === this.drawn.get(rr) || this.pending.has(rr) || this.written.has(rr) || this.fetch(rr, this.vn(rr, !1), or.url, or.inPlaceOf)
+        }(null !== (tf = If.url) && void 0 !== tf ? tf : void 0) === this.drawn.get(ff) || this.pending.has(ff) || this.written.has(ff) || this.fetch(ff, this.xs(ff, !1), If.url, If.inPlaceOf)
       }
-      drain(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === rr) return;
-        let or = 0,
-          mr = 0;
-        for (; mr < this.ready.length && or < 262144;) {
-          const dr = this.ready[mr];
-          if (this.written.has(dr.file)) {
-            mr++;
+      drain(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === ff) return;
+        let If = 0,
+          bf = 0;
+        for (; bf < this.ready.length && If < 262144;) {
+          const Ef = this.ready[bf];
+          if (this.written.has(Ef.file)) {
+            bf++;
             continue
           }
-          const Xr = this.nextSeq;
-          new DataView(dr.payload.buffer, dr.payload.byteOffset, dr.payload.byteLength).setUint32(Zr.g, Xr, !0);
-          const Sr = dr.attempt.held && dr.glb.byteLength > 0 && this.drawn.get(dr.file) === dr.url;
-          if (rr(Rr, Sr ? 1 : 0, dr.payload)) {
-            if (this.nextSeq = Xr >= gr - 1 ? 1 : Xr + 1, this.ready.splice(mr, 1), or += dr.payload.byteLength, this.pending.delete(dr.file), this.startupLeft.delete(dr.file), this.written.set(dr.file, {
-                seq: Xr,
-                url: dr.url,
-                empty: 0 === dr.glb.byteLength,
-                attempt: dr.attempt
-              }), dr.glb.byteLength > 0) try {
-              var xr;
-              null === (xr = this.onWritten) || void 0 === xr || xr.call(this, dr.file, dr.glb)
-            } catch (Vr) {
-              console.warn("ModelFeed: reading the file's images failed", Vr)
+          const sf = this.nextSeq;
+          new DataView(Ef.payload.buffer, Ef.payload.byteOffset, Ef.payload.byteLength).setUint32(nf.d, sf, !0);
+          const zf = Ef.attempt.held && Ef.glb.byteLength > 0 && this.drawn.get(Ef.file) === Ef.url;
+          if (ff(af, zf ? 1 : 0, Ef.payload)) {
+            if (this.nextSeq = sf >= df - 1 ? 1 : sf + 1, this.ready.splice(bf, 1), If += Ef.payload.byteLength, this.pending.delete(Ef.file), this.startupLeft.delete(Ef.file), this.written.set(Ef.file, {
+                seq: sf,
+                url: Ef.url,
+                empty: 0 === Ef.glb.byteLength,
+                attempt: Ef.attempt
+              }), Ef.glb.byteLength > 0) try {
+              var ef;
+              null === (ef = this.onWritten) || void 0 === ef || ef.call(this, Ef.file, Ef.glb)
+            } catch (Lf) {
+              console.warn("ModelFeed: reading the file's images failed", Lf)
             }
           } else {
-            if (null === Wr || 0 === dr.glb.byteLength || Wr(dr.payload.byteLength)) return;
-            this.ready.splice(mr, 1);
-            const rr = new nr(`${Nr(dr.url)}'s record is ${dr.payload.byteLength-Zr.d} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(dr.file, dr.attempt, dr.url, rr, !0)
+            if (null === tf || 0 === Ef.glb.byteLength || tf(Ef.payload.byteLength)) return;
+            this.ready.splice(bf, 1);
+            const ff = new Df(`${of(Ef.url)}'s record is ${Ef.payload.byteLength-nf.b} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(Ef.file, Ef.attempt, Ef.url, ff, !0)
           }
         }
       }
     }
 
-    function Br(rr) {
-      return new Sr(`presentation refused ${Nr(rr)}`)
+    function Xf(ff) {
+      return new zf(`presentation refused ${of(ff)}`)
     }
 
-    function Nr(rr) {
-      return rr.startsWith("data:") ? `${rr.slice(0,Math.min(Math.max(rr.indexOf(","),5),64))},...` : rr
+    function of(ff) {
+      return ff.startsWith("data:") ? `${ff.slice(0,Math.min(Math.max(ff.indexOf(","),5),64))},...` : ff
     }
   },
-  39934: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      h: () => Vr,
-      k: () => Xr,
-      n: () => dr,
-      o: () => gr,
-      r: () => Rr
+  39934: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => nf,
+      f: () => Lf,
+      g: () => sf,
+      i: () => Ef,
+      m: () => df,
+      q: () => af
     });
-    var mr = or(3050),
-      xr = or(5559);
-    const Vr = 2147483648,
-      Zr = 1073741824;
+    var bf = If(3091),
+      ef = If(5509);
+    const Lf = 2147483648,
+      nf = 1073741824;
 
-    function dr(rr) {
-      return rr.startsWith("data:")
+    function Ef(ff) {
+      return ff.startsWith("data:")
     }
 
-    function Rr(rr) {
+    function af(ff) {
       let {
-        onTableFailed: Wr,
-        packUrl: or
+        onTableFailed: tf,
+        packUrl: If
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const mr = gr();
-      mr.catch((rr => {
-        null === Wr || void 0 === Wr || Wr(rr)
+      const bf = df();
+      bf.catch((ff => {
+        null === tf || void 0 === tf || tf(ff)
       }));
-      const xr = async Wr => (await mr).fileUrl((Wr & ~Vr) >>> 0, rr);
+      const ef = async tf => (await bf).fileUrl((tf & ~Lf) >>> 0, ff);
       return {
         startup: [],
-        url: async rr => {
-          if (or && 0 === (rr & Vr)) {
-            const Wr = await mr,
-              xr = Wr.filePackName(rr),
-              Vr = null === xr || "lifeform" === Wr.fileSource(rr) ? null : or(xr);
-            if (null !== Vr) return Vr
+        url: async ff => {
+          if (If && 0 === (ff & Lf)) {
+            const tf = await bf,
+              ef = tf.filePackName(ff),
+              Lf = null === ef || "lifeform" === tf.fileSource(ff) ? null : If(ef);
+            if (null !== Lf) return Lf
           }
-          return xr(rr)
+          return ef(ff)
         },
-        shippedUrl: xr
+        shippedUrl: ef
       }
     }
 
-    function gr() {
-      return or.e(56).then((() => or(44189)))
+    function df() {
+      return If.e(56).then((() => If(44213)))
     }
-    async function Xr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return rr.startsWith("data:") ? (0, xr.b)(rr.slice(rr.indexOf(",") + 1), Wr) : (0, mr.G)(rr, {
-        spare: Wr
+    async function sf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return ff.startsWith("data:") ? (0, ef.e)(ff.slice(ff.indexOf(",") + 1), tf) : (0, bf.D)(ff, {
+        spare: tf
       })
     }
   },
-  39937: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      g: () => gr,
-      k: () => Br,
-      l: () => Sr,
-      n: () => nr,
-      q: () => Er
+  39941: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => af,
+      d: () => df,
+      e: () => Xf,
+      f: () => zf,
+      j: () => Df,
+      n: () => uf
     });
-    const mr = 826427981,
-      xr = 1,
-      Vr = 2,
-      Zr = 44,
-      dr = 58,
-      Rr = 8,
-      gr = 4;
+    const bf = 826427981,
+      ef = 1,
+      Lf = 2,
+      nf = 44,
+      Ef = 58,
+      af = 8,
+      df = 4;
 
-    function Xr(rr, Wr, or) {
-      const xr = (new TextEncoder).encode(or),
-        Vr = Rr + 4 * (Wr.length + 2),
-        Zr = new Uint8Array(Vr + (xr.byteLength + 3 & -4)),
-        dr = new DataView(Zr.buffer);
-      return dr.setUint32(0, rr, !0), dr.setUint32(Rr, mr, !0), Wr.forEach(((rr, Wr) => {
-        dr.setUint32(Rr + 4 * (Wr + 1), rr, !0)
-      })), dr.setUint32(Vr - 4, xr.byteLength, !0), Zr.set(xr, Vr), Zr
+    function sf(ff, tf, If) {
+      const ef = (new TextEncoder).encode(If),
+        Lf = af + 4 * (tf.length + 2),
+        nf = new Uint8Array(Lf + (ef.byteLength + 3 & -4)),
+        Ef = new DataView(nf.buffer);
+      return Ef.setUint32(0, ff, !0), Ef.setUint32(af, bf, !0), tf.forEach(((ff, tf) => {
+        Ef.setUint32(af + 4 * (tf + 1), ff, !0)
+      })), Ef.setUint32(Lf - 4, ef.byteLength, !0), nf.set(ef, Lf), nf
     }
 
-    function nr(rr, Wr) {
-      return Xr(rr, [Vr], Wr)
+    function Df(ff, tf) {
+      return sf(ff, [Lf], tf)
     }
 
-    function Sr(rr, Wr) {
-      return Xr(rr, [xr, dr], Wr)
+    function zf(ff, tf) {
+      return sf(ff, [ef, Ef], tf)
     }
 
-    function Er(rr, Wr) {
-      return Xr(rr, [xr, Zr], Wr)
+    function uf(ff, tf) {
+      return sf(ff, [ef, nf], tf)
     }
 
-    function Br(rr) {
-      const Wr = Rr;
-      if (rr.byteLength < Wr + 12) return !1;
-      const or = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
-      return or.getUint32(Wr, !0) === mr && or.getUint32(Wr + 4, !0) === xr && or.getUint32(Wr + 8, !0) === Zr
+    function Xf(ff) {
+      const tf = af;
+      if (ff.byteLength < tf + 12) return !1;
+      const If = new DataView(ff.buffer, ff.byteOffset, ff.byteLength);
+      return If.getUint32(tf, !0) === bf && If.getUint32(tf + 4, !0) === ef && If.getUint32(tf + 8, !0) === nf
     }
   },
-  39743: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => xr,
-      i: () => Xr,
-      m: () => Zr,
-      q: () => Rr
+  39767: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => ef,
+      h: () => sf,
+      j: () => nf,
+      l: () => af
     });
-    var mr = or(39539);
-    class xr extends Error {
-      constructor(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${rr}: the module trapped${or?" in an earlier call":""}: ${String(Wr)}`, {
-          cause: Wr
-        }), this.site = rr, this.trap = Wr, this.earlier = or, this.name = "ModuleTrapError", Wr instanceof Error && void 0 !== Wr.stack && (this.stack = `${this.name}: ${this.message}\n${Wr.stack}`)
+    var bf = If(39544);
+    class ef extends Error {
+      constructor(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${ff}: the module trapped${If?" in an earlier call":""}: ${String(tf)}`, {
+          cause: tf
+        }), this.site = ff, this.trap = tf, this.earlier = If, this.name = "ModuleTrapError", tf instanceof Error && void 0 !== tf.stack && (this.stack = `${this.name}: ${this.message}\n${tf.stack}`)
       }
     }
-    const Vr = new WeakMap;
+    const Lf = new WeakMap;
 
-    function Zr(rr) {
-      return Vr.has(rr)
+    function nf(ff) {
+      return Lf.has(ff)
     }
 
-    function dr(rr, Wr) {
-      Vr.has(rr) || Vr.set(rr, Wr)
+    function Ef(ff, tf) {
+      Lf.has(ff) || Lf.set(ff, tf)
     }
 
-    function Rr(rr, Wr) {
-      return !!(0, mr.g)(Wr) && (dr(rr, Wr), !0)
+    function af(ff, tf) {
+      return !!(0, bf.d)(tf) && (Ef(ff, tf), !0)
     }
-    const gr = [
-      ["error", rr => rr.error],
-      ["unhandledrejection", rr => rr.reason]
+    const df = [
+      ["error", ff => ff.error],
+      ["unhandledrejection", ff => ff.reason]
     ];
 
-    function Xr(rr, Wr, or) {
-      let Zr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return Vr.has(rr) ? Promise.reject(new xr(Wr, Vr.get(rr), !0)) : new Promise(((Vr, Rr) => {
-        const Xr = or => {
-            dr(rr, or), Er(), Rr(new xr(Wr, or))
+    function sf(ff, tf, If) {
+      let nf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return Lf.has(ff) ? Promise.reject(new ef(tf, Lf.get(ff), !0)) : new Promise(((Lf, af) => {
+        const sf = If => {
+            Ef(ff, If), uf(), af(new ef(tf, If))
           },
-          nr = rr => {
-            rr instanceof WebAssembly.RuntimeError ? Xr(rr) : (Er(), Rr(rr))
+          Df = ff => {
+            ff instanceof WebAssembly.RuntimeError ? sf(ff) : (uf(), af(ff))
           },
-          Sr = gr.map((rr => {
-            let [Wr, or] = rr;
-            return [Wr, rr => {
-              const Wr = or(rr);
-              (0, mr.g)(Wr) && Xr(Wr)
+          zf = df.map((ff => {
+            let [tf, If] = ff;
+            return [tf, ff => {
+              const tf = If(ff);
+              (0, bf.d)(tf) && sf(tf)
             }]
           })),
-          Er = () => {
-            for (const [rr, Wr] of Sr) null === Zr || void 0 === Zr || Zr.removeEventListener(rr, Wr)
+          uf = () => {
+            for (const [ff, tf] of zf) null === nf || void 0 === nf || nf.removeEventListener(ff, tf)
           };
-        for (const [rr, Wr] of Sr) null === Zr || void 0 === Zr || Zr.addEventListener(rr, Wr);
-        let Br;
+        for (const [ff, tf] of zf) null === nf || void 0 === nf || nf.addEventListener(ff, tf);
+        let Xf;
         try {
-          Br = or()
-        } catch (Nr) {
-          return void nr(Nr)
+          Xf = If()
+        } catch (of) {
+          return void Df(of)
         }
-        Br.then((rr => {
-          Er(), Vr(rr)
-        }), nr)
+        Xf.then((ff => {
+          uf(), Lf(ff)
+        }), Df)
       }))
     }
   },
-  39726: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => WW,
-      d: () => Yr,
-      f: () => dW,
-      i: () => Hr,
-      m: () => gW,
-      q: () => VW,
-      r: () => qr,
-      u: () => Tr,
-      x: () => Mr,
-      z: () => ir,
-      D: () => jr,
-      F: () => NW,
-      I: () => BW,
-      L: () => xW,
-      M: () => sr,
-      N: () => oW,
-      P: () => UW,
-      S: () => mW,
-      W: () => XW,
-      _: () => ZW,
-      cb: () => rW,
-      db: () => zW
+  39740: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bt,
+      f: () => gf,
+      j: () => ct,
+      n: () => Mf,
+      q: () => Dt,
+      t: () => Et,
+      v: () => xf,
+      z: () => qf,
+      A: () => Gf,
+      E: () => Hf,
+      I: () => tt,
+      M: () => wt,
+      Q: () => Ct,
+      S: () => nt,
+      U: () => pf,
+      Y: () => et,
+      _: () => Ut,
+      ab: () => Lt,
+      eb: () => zt,
+      ib: () => dt,
+      mb: () => It,
+      qb: () => Jt
     });
-    var mr = or(128),
-      xr = or(20),
-      Vr = or(5899),
-      Zr = or(103),
-      dr = or(765),
-      Rr = or(2192),
-      gr = or(964),
-      Xr = or(37),
-      nr = or(2184),
-      Sr = or(949),
-      Er = or(39731),
-      Br = or(39756),
-      Nr = or(39781),
-      Ur = or(39763),
-      zr = or(906),
-      Dr = or(39804);
-    const pr = 1,
-      Kr = new Set(["intel_gen7_8", "intel_gen9"]),
-      Lr = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
-      lr = Kr;
+    var bf = If(125),
+      ef = If(22),
+      Lf = If(5894),
+      nf = If(99),
+      Ef = If(791),
+      af = If(2267),
+      df = If(1004),
+      sf = If(36),
+      Df = If(2265),
+      zf = If(987),
+      uf = If(39749),
+      Xf = If(39776),
+      of = If(39803),
+      Cf = If(39784),
+      wf = If(944),
+      Uf = If(39829);
+    const Jf = 1,
+      rf = new Set(["intel_gen7_8", "intel_gen9"]),
+      Tf = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      Of = rf;
 
-    function Qr(rr) {
-      return function(rr, Wr, or, mr) {
-        if ("webgl" !== rr || "windows" !== Wr) return;
-        const xr = mr();
-        return null !== xr && (Kr.has(xr) || Lr.has(xr) && "capped" === or) ? pr : void 0
-      }(rr.backend, (0, Zr.pageOperatingSystem)(), zr.b.khr_warm_links_v1, (() => (0, Dr.b)(rr)))
+    function kf(ff) {
+      return function(ff, tf, If, bf) {
+        if ("webgl" !== ff || "windows" !== tf) return;
+        const ef = bf();
+        return null !== ef && (rf.has(ef) || Tf.has(ef) && "capped" === If) ? Jf : void 0
+      }(ff.backend, (0, nf.pageOperatingSystem)(), wf.d.khr_warm_links_v1, (() => (0, Uf.e)(ff)))
     }
 
-    function Fr(rr) {
-      return function(rr, Wr, or) {
-        if ("android" === Wr) return !1;
-        if ("webgl" !== rr || "windows" !== Wr) return;
-        const mr = or();
-        return (null === mr || !lr.has(mr)) && void 0
-      }(rr.backend, (0, Zr.pageOperatingSystem)(), (() => (0, Dr.b)(rr)))
+    function Kf(ff) {
+      return function(ff, tf, If) {
+        if ("android" === tf) return !1;
+        if ("webgl" !== ff || "windows" !== tf) return;
+        const bf = If();
+        return (null === bf || !Of.has(bf)) && void 0
+      }(ff.backend, (0, nf.pageOperatingSystem)(), (() => (0, Uf.e)(ff)))
     }
-    var ar = or(39812),
-      Cr = (or(39849), or(39964)),
-      Ar = or(896),
-      fr = or(899),
-      wr = or(773),
-      Or = or(826);
-    const kr = new Set(["windows", "macos", "chrome_os"]);
+    var lf = If(39832),
+      Bf = (If(39873), If(39963)),
+      Qf = If(922),
+      Yf = If(929),
+      Af = If(799),
+      Sf = If(839);
+    const Vf = new Set(["windows", "macos", "chrome_os"]);
 
-    function hr() {
-      const rr = (0, Zr.getOperatingSystem)();
-      if ((0, Zr.isWebKit)()) return {
+    function jf() {
+      const ff = (0, nf.getOperatingSystem)();
+      if ((0, nf.isWebKit)()) return {
         vendor: "apple",
         family: "apple",
-        gpuClass: "ios" === rr ? "ios" : "other",
-        os: rr
+        gpuClass: "ios" === ff ? "ios" : "other",
+        os: ff
       };
-      if (!(0, Zr.isBlink)() || !kr.has(rr)) return null;
-      const Wr = (0, dr.v)();
-      if (!Wr || "none" !== (0, Or.b)(Wr)) return null;
-      const or = (0, fr.j)(Wr.vendor, Wr.renderer),
-        mr = (0, Ar.n)("");
-      return "unknown" === or || "other" === or || null === mr ? null : {
-        vendor: (0, Zr.normaliseGpuVendor)(Wr.vendor),
-        family: or,
-        gpuClass: mr,
-        os: rr
+      if (!(0, nf.isBlink)() || !Vf.has(ff)) return null;
+      const tf = (0, Ef.w)();
+      if (!tf || "none" !== (0, Sf.d)(tf)) return null;
+      const If = (0, Yf.f)(tf.vendor, tf.renderer),
+        bf = (0, Qf.m)("");
+      return "unknown" === If || "other" === If || null === bf ? null : {
+        vendor: (0, nf.normaliseGpuVendor)(tf.vendor),
+        family: If,
+        gpuClass: bf,
+        os: ff
       }
     }
 
-    function cr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          ...(0, Er.g)(),
-          override: () => (0, Er.K)(!1)
+    function Rf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...(0, uf.h)(),
+          override: () => (0, uf.M)(!1)
         },
-        Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hr;
+        tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jf;
       try {
-        const or = Wr();
-        if (null === or) return !1;
-        const mr = (0, Er.Ab)(rr);
-        if (!("gpu" in mr) || mr.heldBack && (!rr.windows() || !(0, Er.r)(or.family))) return !1;
-        if ("windows" === or.os && "qualcomm" === or.vendor && void 0 === (0, Er.j)(rr, mr)) return !1;
-        const xr = "windows" === or.os && "intel_gen9" === or.family,
-          Vr = {
-            intelGen9: xr,
-            webGlArm: xr ? null : (0, Er.p)(or.gpuClass, or.family, wr.siteUsed),
-            webGlDefaultFamily: (0, Er.sb)(or.os, or.family)
+        const If = tf();
+        if (null === If) return !1;
+        const bf = (0, uf.zb)(ff);
+        if (!("gpu" in bf) || bf.heldBack && (!ff.windows() || !(0, uf.r)(If.family))) return !1;
+        if ("windows" === If.os && "qualcomm" === If.vendor && void 0 === (0, uf.j)(ff, bf)) return !1;
+        const ef = "windows" === If.os && "intel_gen9" === If.family,
+          Lf = {
+            intelGen9: ef,
+            webGlArm: ef ? null : (0, uf.p)(If.gpuClass, If.family, Af.siteUsed),
+            webGlDefaultFamily: (0, uf.ub)(If.os, If.family)
           };
-        return null === (0, Er.l)(mr.source, Vr, rr)
-      } catch (or) {
-        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", or), !1
+        return null === (0, uf.n)(bf.source, Lf, ff)
+      } catch (If) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", If), !1
       }
     }
-    var br = or(39828),
-      Gr = or(39766);
-    const tr = "wasmJoinBuild";
-    let er = null,
-      Ir = null,
-      vr = null;
+    var Pf = If(39854),
+      yf = If(39791);
+    const mf = "wasmJoinBuild";
+    let hf = null,
+      vf = null,
+      Nf = null;
 
-    function Mr(rr) {
-      vr = rr
+    function Gf(ff) {
+      Nf = ff
     }
-    let Jr = !1;
+    let Zf = !1;
 
-    function qr() {
-      Jr = !0
-    }
-
-    function Hr() {
-      return Jr
-    }
-    let ur = !1;
-
-    function Tr() {
-      ur = !0
+    function xf() {
+      Zf = !0
     }
 
-    function Yr() {
-      return ur
+    function Mf() {
+      return Zf
+    }
+    let Wf = !1;
+
+    function qf() {
+      Wf = !0
     }
 
-    function sr() {
-      return vr
-    }
-    let yr = null;
-
-    function ir(rr) {
-      yr = rr, (0, gr.b)(rr), nr.d.noteOpened()
-    }
-    const Pr = "wasmClientRenderLost";
-
-    function jr() {
-      Xr.j.setItem(Pr, !0)
+    function gf() {
+      return Wf
     }
 
-    function rW() {
-      return !0 === Xr.j.getItem(Pr)
+    function pf() {
+      return Nf
+    }
+    let Ff = null;
+
+    function Hf(ff) {
+      Ff = ff, (0, df.d)(ff), Df.d.noteOpened()
+    }
+    const ft = "wasmClientRenderLost";
+
+    function tt() {
+      sf.m.setItem(ft, !0)
     }
 
-    function WW() {
-      yr = null
+    function It() {
+      return !0 === sf.m.getItem(ft)
     }
 
-    function oW() {
-      return yr
+    function bt() {
+      Ff = null
     }
 
-    function mW() {
-      if (null === er) {
-        Xr.g.removeItem("wasmLastPick"), Xr.g.removeItem("wasmGuessVerdict");
+    function et() {
+      return Ff
+    }
+
+    function Lt() {
+      if (null === hf) {
+        sf.l.removeItem("wasmLastPick"), sf.l.removeItem("wasmGuessVerdict");
         try {
           localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
-        } catch {}(0, gr.l)(), er = (0, Sr.l)().then((() => (0, Er.E)(ar.g))).then((rr => (nr.d.notePick(rr, (0, Zr.pageOperatingSystem)()), null === rr || (0, Er.u)(rr) || (Ir = Cr.e[rr.backend], xr.d.followGameGpu("webgpu" === rr.backend ? rr.adapter : null), "webgpu" === rr.backend && (0, br.d)()), rr)))
+        } catch {}(0, df.l)(), hf = (0, zf.l)().then((() => (0, uf.I)(lf.g))).then((ff => (Df.d.notePick(ff, (0, nf.pageOperatingSystem)()), null === ff || (0, uf.z)(ff) || (vf = Bf.e[ff.backend], ef.c.followGameGpu("webgpu" === ff.backend ? ff.adapter : null), "webgpu" === ff.backend && (0, Pf.f)()), ff)))
       }
-      return er
+      return hf
     }
 
-    function xW() {
-      return Ir
+    function nt() {
+      return vf
     }
 
-    function VW(rr) {
-      return rr ? rr.load() : Promise.resolve().then((function() {
-        var rr = new Error("Cannot find module '@bloxd/wasm/client'");
-        throw rr.code = "MODULE_NOT_FOUND", rr
-      })).then((rr => rr.bloxdWasmClient))
+    function Et(ff) {
+      return ff ? ff.load() : Promise.resolve().then((function() {
+        var ff = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw ff.code = "MODULE_NOT_FOUND", ff
+      })).then((ff => ff.bloxdWasmClient))
     }
 
-    function ZW(rr) {
-      Xr.g.setItem(tr, rr)
+    function dt(ff) {
+      sf.l.setItem(mf, ff)
     }
 
-    function dW() {
-      return null !== Xr.g.getItem(tr)
+    function ct() {
+      return null !== sf.l.getItem(mf)
     }
 
-    function RW(rr, Wr) {
-      const or = Xr.g.getItem(tr);
-      return null === or ? function(rr) {
-        if (!1 === (0, dr.r)()) return "webgl1";
-        if (void 0 !== (0, mr.d)(rr, "webgpu") && cr()) return "webgpu";
+    function st(ff, tf) {
+      const If = sf.l.getItem(mf);
+      return null === If ? function(ff) {
+        if (!1 === (0, Ef.u)()) return "webgl1";
+        if (void 0 !== (0, bf.c)(ff, "webgpu") && Rf()) return "webgpu";
         return function() {
           try {
-            return (0, Er.vb)((0, Zr.getOperatingSystem)(), dr.n)
-          } catch (rr) {
-            return console.warn("[bloxd-wasm-client] the WebGL1 guess failed: guessing WebGL2", rr), !1
+            return (0, uf.wb)((0, nf.getOperatingSystem)(), Ef.o)
+          } catch (ff) {
+            return console.warn("[bloxd-wasm-client] the WebGL1 guess failed: guessing WebGL2", ff), !1
           }
         }() ? "webgl1" : "webgl"
-      }(rr) : "none" === or ? null : "string" === typeof or && void 0 !== (0, mr.d)(rr, or) ? or : (Wr && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(or)}, is none of this client's: guessing WebGL2's`), "webgl")
+      }(ff) : "none" === If ? null : "string" === typeof If && void 0 !== (0, bf.c)(ff, If) ? If : (tf && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(If)}, is none of this client's: guessing WebGL2's`), "webgl")
     }
-    async function gW() {
-      if (null === ar.g) return VW(null);
-      const rr = RW(ar.g, !0);
-      return null === rr ? null : ar.g[rr]()
+    async function Dt() {
+      if (null === lf.g) return Et(null);
+      const ff = st(lf.g, !0);
+      return null === ff ? null : lf.g[ff]()
     }
 
-    function XW() {
-      if (null !== er || null === ar.g) return;
-      const rr = RW(ar.g, !1);
-      ("webgl" === rr || "webgpu" === rr && (0, dr.q)()) && (0, Gr.e)()
+    function zt() {
+      if (null !== hf || null === lf.g) return;
+      const ff = st(lf.g, !1);
+      ("webgl" === ff || "webgpu" === ff && (0, Ef.s)()) && (0, yf.c)()
     }
-    let nW = null,
-      SW = null,
-      EW = null;
+    let ut = null,
+      Xt = null,
+      ot = null;
 
-    function BW() {
-      return nW ??= mW().then((async rr => {
-        const Wr = null !== rr && !(0, Er.u)(rr),
-          or = Wr ? Qr(rr) : void 0,
-          mr = {
-            indirectHangs: Wr && await (0, Er.U)(rr, window.location.search),
-            storagePullBreaks: Wr && (0, Er.eb)(rr, window.location.search),
-            splitPassBreaks: Wr && (0, Er.cb)(rr, window.location.search),
-            earlySky: Wr && (0, Er.S)(rr, window.location.search),
-            instancedTerrain: Wr ? (0, Er.X)(rr, window.location.search) : null,
-            cellLight: Wr && await (0, Vr.i)("cellLight"),
-            framesAhead: (0, Er.m)(window.location.search, Wr ? rr : null),
-            webGpuRestores: !Wr || (0, Er.ib)(rr, (0, Nr.d)()),
-            bufferCopiesCrash: Wr && (0, Er.O)(rr, window.location.search),
-            firstVertex: Wr ? (0, Br.g)(rr.backend, window.location.search) : void 0,
-            khrWarmLinks: or,
-            khrWarmGate: (xr = or, function(rr, Wr) {
-              return (void 0 === rr || "gate_off" !== Wr) && void 0
-            }(xr, zr.b.khr_warm_gate_v1)),
-            underwaterTwins: Wr ? Fr(rr) : void 0,
-            heldFrames: Wr ? (0, Ur.s)((0, Ur.o)(rr.backend), (0, Er.ab)(rr, window.location.search) | (0, Er.hb)(rr, window.location.search)) : void 0,
-            lifeformFold: Wr ? (0, Er.Y)(rr, window.location.search) : null,
-            iosWebKit15: Wr ? (0, Rr.c)() : void 0
+    function Ct() {
+      return ut ??= Lt().then((async ff => {
+        const tf = null !== ff && !(0, uf.z)(ff),
+          If = tf ? kf(ff) : void 0,
+          bf = {
+            indirectHangs: tf && await (0, uf.V)(ff, window.location.search),
+            storagePullBreaks: tf && (0, uf.ib)(ff, window.location.search),
+            splitPassBreaks: tf && (0, uf.fb)(ff, window.location.search),
+            earlySky: tf && (0, uf.S)(ff, window.location.search),
+            instancedTerrain: tf ? (0, uf.Y)(ff, window.location.search) : null,
+            cellLight: tf && await (0, Lf.k)("cellLight"),
+            framesAhead: (0, uf.o)(window.location.search, tf ? ff : null),
+            webGpuRestores: !tf || (0, uf.mb)(ff, (0, of.c)()),
+            bufferCopiesCrash: tf && (0, uf.P)(ff, window.location.search),
+            firstVertex: tf ? (0, Xf.e)(ff.backend, window.location.search) : void 0,
+            khrWarmLinks: If,
+            khrWarmGate: (ef = If, function(ff, tf) {
+              return (void 0 === ff || "gate_off" !== tf) && void 0
+            }(ef, wf.d.khr_warm_gate_v1)),
+            underwaterTwins: tf ? Kf(ff) : void 0,
+            heldFrames: tf ? (0, Cf.s)((0, Cf.p)(ff.backend), (0, uf.bb)(ff, window.location.search) | (0, uf.lb)(ff, window.location.search)) : void 0,
+            lifeformFold: tf ? (0, uf.$)(ff, window.location.search) : null,
+            iosWebKit15: tf ? (0, af.b)() : void 0
           };
-        var xr;
-        return SW = mr.indirectHangs, EW = !mr.webGpuRestores, mr
-      })), nW
+        var ef;
+        return Xt = bf.indirectHangs, ot = !bf.webGpuRestores, bf
+      })), ut
     }
 
-    function NW() {
-      return SW
+    function wt() {
+      return Xt
     }
 
-    function UW() {
-      return EW
+    function Ut() {
+      return ot
     }
-    async function zW() {
-      const rr = null === er ? null : await er;
-      return null !== rr && (0, Er.u)(rr) && (er = null, nW = null, SW = null, EW = null), mW()
+    async function Jt() {
+      const ff = null === hf ? null : await hf;
+      return null !== ff && (0, uf.z)(ff) && (hf = null, ut = null, Xt = null, ot = null), Lt()
     }
   },
-  39756: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      g: () => Vr
+  39776: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef,
+      e: () => Lf
     });
-    var mr = or(899);
-    const xr = "provokingVertex";
+    var bf = If(929);
+    const ef = "provokingVertex";
 
-    function Vr(rr, Wr) {
-      if ("webgl" !== rr) return;
-      const or = new URLSearchParams(Wr).get(xr);
-      return "first" === or || "last" !== or && null
+    function Lf(ff, tf) {
+      if ("webgl" !== ff) return;
+      const If = new URLSearchParams(tf).get(ef);
+      return "first" === If || "last" !== If && null
     }
-    const Zr = new WeakSet;
+    const nf = new WeakSet;
 
-    function dr(rr, Wr) {
-      var or, xr;
-      let Vr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (or = null === (xr = globalThis.navigator) || void 0 === xr ? void 0 : xr.userAgent) && void 0 !== or ? or : "";
+    function Ef(ff, tf) {
+      var If, ef;
+      let Lf = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (If = null === (ef = globalThis.navigator) || void 0 === ef ? void 0 : ef.userAgent) && void 0 !== If ? If : "";
       try {
-        !1 === Wr || Zr.has(rr) || (Zr.add(rr), rr.addEventListener("webglcontextrestored", (() => {
-          dr(rr, Wr, Vr)
+        !1 === tf || nf.has(ff) || (nf.add(ff), ff.addEventListener("webglcontextrestored", (() => {
+          Ef(ff, tf, Lf)
         })));
-        const or = rr.getContext("webgl2");
-        if (null === or || or.isContextLost()) return !1;
-        if (!(null !== Wr && void 0 !== Wr ? Wr : function(rr, Wr) {
-            var or, xr;
-            const Vr = rr.getExtension("WEBGL_debug_renderer_info");
-            if (null === Vr) return !1;
-            return function(rr, Wr, or) {
-              return or.includes("Windows") && "adreno_6" === (0, mr.j)(rr, Wr)
-            }(String(null !== (or = rr.getParameter(Vr.UNMASKED_VENDOR_WEBGL)) && void 0 !== or ? or : ""), String(null !== (xr = rr.getParameter(Vr.UNMASKED_RENDERER_WEBGL)) && void 0 !== xr ? xr : ""), Wr)
-          }(or, Vr))) return !1;
-        const xr = or.getExtension("WEBGL_provoking_vertex");
-        return null !== xr && (xr.provokingVertexWEBGL(xr.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
-      } catch (Rr) {
-        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", Rr), !1
+        const If = ff.getContext("webgl2");
+        if (null === If || If.isContextLost()) return !1;
+        if (!(null !== tf && void 0 !== tf ? tf : function(ff, tf) {
+            var If, ef;
+            const Lf = ff.getExtension("WEBGL_debug_renderer_info");
+            if (null === Lf) return !1;
+            return function(ff, tf, If) {
+              return If.includes("Windows") && "adreno_6" === (0, bf.f)(ff, tf)
+            }(String(null !== (If = ff.getParameter(Lf.UNMASKED_VENDOR_WEBGL)) && void 0 !== If ? If : ""), String(null !== (ef = ff.getParameter(Lf.UNMASKED_RENDERER_WEBGL)) && void 0 !== ef ? ef : ""), tf)
+          }(If, Lf))) return !1;
+        const ef = If.getExtension("WEBGL_provoking_vertex");
+        return null !== ef && (ef.provokingVertexWEBGL(ef.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (af) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", af), !1
       }
     }
   },
-  39772: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr,
-      f: () => dr,
-      j: () => Xr,
-      k: () => Zr
+  39794: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => df,
+      d: () => Ef,
+      h: () => sf,
+      i: () => nf
     });
-    var mr = or(971),
-      xr = or(982);
-    let Vr;
+    var bf = If(1012),
+      ef = If(1018);
+    let Lf;
 
-    function Zr(rr) {
-      var Wr;
-      const or = Vr;
-      return Vr = void 0, null !== (Wr = Rr(rr)) && void 0 !== Wr ? Wr : or
+    function nf(ff) {
+      var tf;
+      const If = Lf;
+      return Lf = void 0, null !== (tf = af(ff)) && void 0 !== tf ? tf : If
     }
 
-    function dr(rr) {
+    function Ef(ff) {
       try {
-        const Wr = Rr(rr);
-        void 0 !== Wr && (Vr = Wr, (0, xr.e)((0, mr.q)(Wr.reason, Wr.message)))
-      } catch (Wr) {
-        console.warn("Couldn't keep the WebGPU loss's cause", Wr)
+        const tf = af(ff);
+        void 0 !== tf && (Lf = tf, (0, ef.c)((0, bf.q)(tf.reason, tf.message)))
+      } catch (tf) {
+        console.warn("Couldn't keep the WebGPU loss's cause", tf)
       }
     }
 
-    function Rr(rr) {
-      var Wr;
-      const or = null === rr || void 0 === rr || null === (Wr = rr.j_) || void 0 === Wr ? void 0 : Wr.call(rr),
-        mr = null === rr || void 0 === rr ? void 0 : rr.P_();
-      if (void 0 === mr) return;
-      const xr = new Error(mr);
-      return void 0 !== or && (xr.reason = or), xr
+    function af(ff) {
+      var tf;
+      const If = null === ff || void 0 === ff || null === (tf = ff.YF) || void 0 === tf ? void 0 : tf.call(ff),
+        bf = null === ff || void 0 === ff ? void 0 : ff.lF();
+      if (void 0 === bf) return;
+      const ef = new Error(bf);
+      return void 0 !== If && (ef.reason = If), ef
     }
 
-    function gr(rr) {
-      return rr instanceof Error ? rr : void 0
+    function df(ff) {
+      return ff instanceof Error ? ff : void 0
     }
 
-    function Xr(rr, Wr) {
-      return "lost" !== rr && "frames_refused" !== rr ? {} : (0, mr.q)("frames_refused" === rr ? rr : null === Wr || void 0 === Wr ? void 0 : Wr.reason, null === Wr || void 0 === Wr ? void 0 : Wr.message)
+    function sf(ff, tf) {
+      return "lost" !== ff && "frames_refused" !== ff ? {} : (0, bf.q)("frames_refused" === ff ? ff : null === tf || void 0 === tf ? void 0 : tf.reason, null === tf || void 0 === tf ? void 0 : tf.message)
     }
   },
-  39826: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => br,
-      d: () => Or,
-      e: () => wr,
-      f: () => fr,
-      g: () => Cr,
-      k: () => Kr,
-      m: () => pr,
-      n: () => cr,
-      q: () => Ir,
-      r: () => er,
-      u: () => vr
+  39848: (ff, tf, If) => {
+    If.d(tf, {
+      C: () => Nf,
+      b: () => Pf,
+      e: () => Sf,
+      f: () => Af,
+      h: () => Yf,
+      l: () => Bf,
+      p: () => rf,
+      r: () => Jf,
+      t: () => Rf,
+      w: () => vf,
+      z: () => hf
     });
-    var mr = or(7003),
-      xr = or(39828),
-      Vr = or(37174);
-    const Zr = 1,
-      dr = 18,
-      Rr = 19,
-      gr = 20,
-      Xr = 21,
-      nr = 22,
-      Sr = 23,
-      Er = 24,
-      Br = {
-        [Zr]: "link",
+    var bf = If(6964),
+      ef = If(39854),
+      Lf = If(37179);
+    const nf = 1,
+      Ef = 18,
+      af = 19,
+      df = 20,
+      sf = 21,
+      Df = 22,
+      zf = 23,
+      uf = 24,
+      Xf = {
+        [nf]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -3726,41 +3726,41 @@ export const modules = {
         15: "draw no zero buffer",
         16: "draw feedback loop",
         17: "draw range past end",
-        [dr]: "retry linked",
-        [Rr]: "fallback linked",
-        [gr]: "fallback failed",
-        [Xr]: "link stalled",
-        [nr]: "link left pending",
-        [Sr]: "moved to general",
-        [Er]: "moved to unlit",
+        [Ef]: "retry linked",
+        [af]: "fallback linked",
+        [df]: "fallback failed",
+        [sf]: "link stalled",
+        [Df]: "link left pending",
+        [zf]: "moved to general",
+        [uf]: "moved to unlit",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function Nr(rr, Wr, or) {
-      return rr === dr ? "program retry" : rr === Zr ? "program link" : rr === Xr ? "program link stall" : rr === nr ? "program link pending" : rr === Rr || rr === gr || rr === Sr || rr === Er ? `program ${Wr} ${or}` : "program"
+    function of(ff, tf, If) {
+      return ff === Ef ? "program retry" : ff === nf ? "program link" : ff === sf ? "program link stall" : ff === Df ? "program link pending" : ff === af || ff === df || ff === zf || ff === uf ? `program ${tf} ${If}` : "program"
     }
-    const Ur = 6,
-      zr = 7,
-      Dr = {
+    const Cf = 6,
+      wf = 7,
+      Uf = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [Ur]: "meshes pack retry recovered",
-        [zr]: "meshes pack retry failed"
+        [Cf]: "meshes pack retry recovered",
+        [wf]: "meshes pack retry failed"
       };
 
-    function pr(rr, Wr) {
-      return rr !== mr.m.RenderInternal ? null : Wr === Ur ? "recovered" : Wr === zr ? "failed" : null
+    function Jf(ff, tf) {
+      return ff !== bf.p.RenderInternal ? null : tf === Cf ? "recovered" : tf === wf ? "failed" : null
     }
 
-    function Kr(rr) {
-      return "recovered" === rr ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function rf(ff) {
+      return "recovered" === ff ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const Lr = {
+    const Tf = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -3773,22 +3773,22 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      lr = {
+      Of = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      Qr = {
+      kf = {
         13: "underwater twins path",
         15: "underwater twins built"
       },
-      Fr = {
+      Kf = {
         11: "none read after view",
         12: "some read after view"
       },
-      ar = {
+      lf = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -3796,32 +3796,32 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...Fr,
-        ...Qr,
+        ...Kf,
+        ...kf,
         14: "underwater twins tripped"
       };
 
-    function Cr(rr, Wr) {
-      return rr === mr.m.RenderSerialLinks && void 0 !== Qr[Wr]
+    function Bf(ff, tf) {
+      return ff === bf.p.RenderSerialLinks && void 0 !== kf[tf]
     }
-    const Ar = {
+    const Qf = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function fr(rr, Wr) {
-      return rr === mr.m.RenderSerialLinks && void 0 !== Fr[Wr]
+    function Yf(ff, tf) {
+      return ff === bf.p.RenderSerialLinks && void 0 !== Kf[tf]
     }
 
-    function wr(rr, Wr) {
-      return rr === mr.m.RenderInternal && (Wr >>> 8 & 255) === nr
+    function Af(ff, tf) {
+      return ff === bf.p.RenderInternal && (tf >>> 8 & 255) === Df
     }
 
-    function Or(rr, Wr) {
-      return rr === mr.m.RenderSerialLinks && void 0 !== Ar[15 & Wr]
+    function Sf(ff, tf) {
+      return ff === bf.p.RenderSerialLinks && void 0 !== Qf[15 & tf]
     }
-    const kr = {
+    const Vf = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3830,99 +3830,99 @@ export const modules = {
       37442: "context lost"
     };
 
-    function hr(rr, Wr) {
-      var or;
-      return null !== (or = rr[Wr]) && void 0 !== or ? or : (0, Vr.b)(Wr)
+    function jf(ff, tf) {
+      var If;
+      return null !== (If = ff[tf]) && void 0 !== If ? If : (0, Lf.d)(tf)
     }
 
-    function cr() {
-      return (0, Vr.b)((0, xr.b)())
+    function Rf() {
+      return (0, Lf.d)((0, ef.c)())
     }
 
-    function br(rr, Wr) {
-      switch (rr) {
-        case mr.m.RenderSceneRowNotDrawn:
+    function Pf(ff, tf) {
+      switch (ff) {
+        case bf.p.RenderSceneRowNotDrawn:
           return {
-            words: ` ${hr(Lr,Wr)}`, instance: String(Wr), group: String(rr)
+            words: ` ${jf(Tf,tf)}`, instance: String(tf), group: String(ff)
           };
-        case mr.m.RenderChunkMeshNotDrawn: {
-          const or = 0 === (128 & Wr) ? "" : " shortage",
-            mr = Wr >>> 8;
+        case bf.p.RenderChunkMeshNotDrawn: {
+          const If = 0 === (128 & tf) ? "" : " shortage",
+            bf = tf >>> 8;
           return {
-            words: ` ${hr(lr,127&Wr)}${or}${0===mr?"":` kind ${(0,Vr.b)(mr)}`}`,
-            instance: String(Wr),
-            group: String(rr)
+            words: ` ${jf(Of,127&tf)}${If}${0===bf?"":` kind ${(0,Lf.d)(bf)}`}`,
+            instance: String(tf),
+            group: String(ff)
           }
         }
-        case mr.m.RenderInternal: {
-          const or = hr(Dr, 255 & Wr),
-            mr = Wr >>> 8 & 255;
-          if (0 === mr) {
-            const mr = pr(rr, Wr);
-            return null !== mr ? {
-              words: ` ${or}`,
-              instance: String(Wr),
+        case bf.p.RenderInternal: {
+          const If = jf(Uf, 255 & tf),
+            bf = tf >>> 8 & 255;
+          if (0 === bf) {
+            const bf = Jf(ff, tf);
+            return null !== bf ? {
+              words: ` ${If}`,
+              instance: String(tf),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: mr
+                modelPackRetry: bf
               }
             } : {
-              words: ` ${or}`,
-              instance: String(Wr),
-              group: String(rr)
+              words: ` ${If}`,
+              instance: String(tf),
+              group: String(ff)
             }
           }
-          const xr = hr(Br, mr),
-            Zr = Wr >>> 16;
+          const ef = jf(Xf, bf),
+            nf = tf >>> 16;
           return {
-            words: ` ${or} ${xr} program ${(0,Vr.b)(Zr)}`,
-            instance: `${or} ${xr} ${Zr}`,
-            group: Nr(mr, xr, or),
+            words: ` ${If} ${ef} program ${(0,Lf.d)(nf)}`,
+            instance: `${If} ${ef} ${nf}`,
+            group: of(bf, ef, If),
             gpuDetails: {
-              programFailure: xr,
-              program: String(Zr)
+              programFailure: ef,
+              program: String(nf)
             }
           }
         }
-        case mr.m.RenderSerialLinks: {
-          if (Or(rr, Wr)) {
-            const rr = function(rr) {
-              const Wr = (Wr, or) => (0, Vr.b)(rr >>> Wr & (1 << or) - 1),
-                or = rr >>> 30 & 1 ? " restored" : "";
-              return `link census ${Ar[15&rr]} linked ${Wr(22,8)} failed ${Wr(4,6)} retried ${Wr(10,6)} fallback ${Wr(16,6)}${or}`
-            }(Wr);
+        case bf.p.RenderSerialLinks: {
+          if (Sf(ff, tf)) {
+            const ff = function(ff) {
+              const tf = (tf, If) => (0, Lf.d)(ff >>> tf & (1 << If) - 1),
+                If = ff >>> 30 & 1 ? " restored" : "";
+              return `link census ${Qf[15&ff]} linked ${tf(22,8)} failed ${tf(4,6)} retried ${tf(10,6)} fallback ${tf(16,6)}${If}`
+            }(tf);
             return {
-              words: ` ${rr}`,
-              instance: String(15 & Wr),
+              words: ` ${ff}`,
+              instance: String(15 & tf),
               group: "link census",
               gpuDetails: {
-                linkCensus: rr
+                linkCensus: ff
               }
             }
           }
-          const or = hr(ar, Wr);
+          const If = jf(lf, tf);
           return {
-            words: ` ${or}`,
-            instance: String(Wr),
-            group: String(rr),
+            words: ` ${If}`,
+            instance: String(tf),
+            group: String(ff),
             gpuDetails: {
-              serialLinks: or
+              serialLinks: If
             }
           }
         }
-        case mr.m.RenderGlErrorAfterRestore: {
-          const or = hr(kr, 65535 & Wr),
-            mr = Wr >>> 16,
-            xr = 65535 !== mr;
+        case bf.p.RenderGlErrorAfterRestore: {
+          const If = jf(Vf, 65535 & tf),
+            bf = tf >>> 16,
+            ef = 65535 !== bf;
           return {
-            words: ` ${or}${xr?` program ${(0,Vr.b)(mr)}`:""}`,
-            instance: String(Wr),
-            group: String(rr),
-            gpuDetails: xr ? {
-              glError: or,
-              program: String(mr)
+            words: ` ${If}${ef?` program ${(0,Lf.d)(bf)}`:""}`,
+            instance: String(tf),
+            group: String(ff),
+            gpuDetails: ef ? {
+              glError: If,
+              program: String(bf)
             } : {
-              glError: or
+              glError: If
             }
           }
         }
@@ -3930,190 +3930,190 @@ export const modules = {
           return null
       }
     }
-    const Gr = 2,
-      tr = new Map;
+    const yf = 2,
+      mf = new Map;
 
-    function er(rr) {
+    function hf(ff) {
       let {
-        group: Wr,
-        instance: or
-      } = rr, mr = tr.get(Wr);
-      return void 0 === mr && (mr = [], tr.set(Wr, mr)), !mr.includes(or) && (mr.length >= Gr || (mr.push(or), !1))
+        group: tf,
+        instance: If
+      } = ff, bf = mf.get(tf);
+      return void 0 === bf && (bf = [], mf.set(tf, bf)), !bf.includes(If) && (bf.length >= yf || (bf.push(If), !1))
     }
 
-    function Ir() {
-      return tr.size > 0
+    function vf() {
+      return mf.size > 0
     }
 
-    function vr() {
-      tr.clear()
+    function Nf() {
+      mf.clear()
     }
   },
-  39812: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      g: () => Vr
+  39832: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => nf,
+      g: () => Lf
     });
-    var mr = or(39816);
-    const xr = new WeakSet;
-    const Vr = {
+    var bf = If(39841);
+    const ef = new WeakSet;
+    const Lf = {
         webgpu: async () => (function() {
-          let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
-          if (void 0 === rr || xr.has(rr.prototype)) return;
-          xr.add(rr.prototype);
-          const Wr = rr.prototype.requestDevice;
-          rr.prototype.requestDevice = function(rr) {
-            var or;
-            const xr = null !== (or = null === rr || void 0 === rr ? void 0 : rr.requiredLimits) && void 0 !== or ? or : {},
-              Vr = Object.keys(xr).filter((rr => !(rr in this.limits)));
-            if (0 === Vr.length) return Wr.call(this, rr);
-            const Zr = Object.fromEntries(Object.entries(xr).filter((rr => {
-              let [Wr] = rr;
-              return Wr in this.limits
+          let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === ff || ef.has(ff.prototype)) return;
+          ef.add(ff.prototype);
+          const tf = ff.prototype.requestDevice;
+          ff.prototype.requestDevice = function(ff) {
+            var If;
+            const ef = null !== (If = null === ff || void 0 === ff ? void 0 : ff.requiredLimits) && void 0 !== If ? If : {},
+              Lf = Object.keys(ef).filter((ff => !(ff in this.limits)));
+            if (0 === Lf.length) return tf.call(this, ff);
+            const nf = Object.fromEntries(Object.entries(ef).filter((ff => {
+              let [tf] = ff;
+              return tf in this.limits
             })));
-            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${Vr.join(", ")}`), (0, mr.reportDroppedRequiredLimits)(Vr), Wr.call(this, {
-              ...rr,
-              requiredLimits: Zr
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${Lf.join(", ")}`), (0, bf.reportDroppedRequiredLimits)(Lf), tf.call(this, {
+              ...ff,
+              requiredLimits: nf
             })
           }
-        }(), (await or.e(8).then((() => or(44116)))).bloxdWasmWebgpu),
-        webgl: async () => (await or.e(6).then((() => or(44131)))).bloxdWasmWebgl,
-        webgl1: async () => (await or.e(7).then((() => or(44148)))).bloxdWasmWebgl1
+        }(), (await If.e(8).then((() => If(44141)))).bloxdWasmWebgpu),
+        webgl: async () => (await If.e(6).then((() => If(44152)))).bloxdWasmWebgl,
+        webgl1: async () => (await If.e(7).then((() => If(44163)))).bloxdWasmWebgl1
       },
-      Zr = async () => (await or.e(5).then((() => or(44163)))).compileAnimationPackInWasm
+      nf = async () => (await If.e(5).then((() => If(44174)))).compileAnimationPackInWasm
   },
-  39804: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => gr
+  39829: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => df
     });
-    var mr = or(899),
-      xr = or(103),
-      Vr = or(765);
-    const Zr = new Set(["android", "ios"]);
-    let dr = null;
+    var bf = If(929),
+      ef = If(99),
+      Lf = If(791);
+    const nf = new Set(["android", "ios"]);
+    let Ef = null;
 
-    function Rr() {
-      return dr ??= function() {
-        let rr = null;
+    function af() {
+      return Ef ??= function() {
+        let ff = null;
         try {
-          var Wr, or, xr;
-          const Zr = document.createElement("canvas"),
-            dr = {
-              powerPreference: Vr.d
+          var tf, If, ef;
+          const nf = document.createElement("canvas"),
+            Ef = {
+              powerPreference: Lf.c
             };
-          if (rr = null !== (Wr = Zr.getContext("webgl2", dr)) && void 0 !== Wr ? Wr : Zr.getContext("webgl", dr), !rr) return null;
-          const Rr = rr.getExtension("WEBGL_debug_renderer_info");
-          if (!Rr) return "unknown";
-          const gr = String(null !== (or = rr.getParameter(Rr.UNMASKED_RENDERER_WEBGL)) && void 0 !== or ? or : "");
-          return "" === gr ? "unknown" : (0, mr.j)(String(null !== (xr = rr.getParameter(Rr.UNMASKED_VENDOR_WEBGL)) && void 0 !== xr ? xr : ""), gr)
+          if (ff = null !== (tf = nf.getContext("webgl2", Ef)) && void 0 !== tf ? tf : nf.getContext("webgl", Ef), !ff) return null;
+          const af = ff.getExtension("WEBGL_debug_renderer_info");
+          if (!af) return "unknown";
+          const df = String(null !== (If = ff.getParameter(af.UNMASKED_RENDERER_WEBGL)) && void 0 !== If ? If : "");
+          return "" === df ? "unknown" : (0, bf.f)(String(null !== (ef = ff.getParameter(af.UNMASKED_VENDOR_WEBGL)) && void 0 !== ef ? ef : ""), df)
         } catch {
           return null
         } finally {
           try {
-            var Zr, dr;
-            null === (Zr = rr) || void 0 === Zr || null === (dr = Zr.getExtension("WEBGL_lose_context")) || void 0 === dr || dr.loseContext()
+            var nf, Ef;
+            null === (nf = ff) || void 0 === nf || null === (Ef = nf.getExtension("WEBGL_lose_context")) || void 0 === Ef || Ef.loseContext()
           } catch {}
         }
-      }(), dr
+      }(), Ef
     }
 
-    function gr(rr) {
-      const Wr = (0, xr.pageOperatingSystem)();
-      return null === Wr ? null : function(rr, Wr, or) {
-        const xr = "software_adapter" === rr.reason ? null : rr.adapter,
-          Vr = null === xr || "" === xr.vendor ? null : (0, mr.h)(xr.vendor, xr.architecture);
-        return null !== Vr && "other_intel" !== Vr ? Vr : Zr.has(Wr) ? null : or()
-      }(rr, Wr, Rr)
+    function df(ff) {
+      const tf = (0, ef.pageOperatingSystem)();
+      return null === tf ? null : function(ff, tf, If) {
+        const ef = "software_adapter" === ff.reason ? null : ff.adapter,
+          Lf = null === ef || "" === ef.vendor ? null : (0, bf.e)(ef.vendor, ef.architecture);
+        return null !== Lf && "other_intel" !== Lf ? Lf : nf.has(tf) ? null : If()
+      }(ff, tf, af)
     }
   },
-  39906: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ur,
-      e: () => lr
+  39917: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf,
+      g: () => Of
     });
-    var mr = or(8851),
-      xr = or(25),
-      Vr = or(6004),
-      Zr = or(7003),
-      dr = or(39913),
-      Rr = or(8845),
-      gr = or(39920);
+    var bf = If(8776),
+      ef = If(28),
+      Lf = If(5996),
+      nf = If(6964),
+      Ef = If(39919),
+      af = If(8767),
+      df = If(39922);
 
-    function Xr(rr, Wr) {
-      const or = (0, Rr.b)(Wr.variants);
-      return rr.setShaderPack(or.variantFlags, or.hooks, or.moduleCodes, (0, gr.D)(Wr.layers), gr.k[Wr.policy], Wr.keepCircleShadows)
+    function sf(ff, tf) {
+      const If = (0, af.b)(tf.variants);
+      return ff.setShaderPack(If.variantFlags, If.hooks, If.moduleCodes, (0, df.K)(tf.layers), df.o[tf.policy], tf.keepCircleShadows)
     }
-    const nr = 0,
-      Sr = 1,
-      Er = 2,
-      Br = 4,
-      Nr = "shaderPack:failedToCompile";
-    class Ur extends Error {
-      constructor(rr) {
-        super(`the shader pack can't run in this game: ${rr}`), this.messageKey = rr, this.name = "ShaderPackJoinError"
+    const Df = 0,
+      zf = 1,
+      uf = 2,
+      Xf = 4,
+      of = "shaderPack:failedToCompile";
+    class Cf extends Error {
+      constructor(ff) {
+        super(`the shader pack can't run in this game: ${ff}`), this.messageKey = ff, this.name = "ShaderPackJoinError"
       }
     }
-    const zr = "strict";
+    const wf = "strict";
 
-    function Dr(rr) {
-      var Wr;
-      return null !== (Wr = rr.harnessPolicy) && void 0 !== Wr ? Wr : zr
+    function Uf(ff) {
+      var tf;
+      return null !== (tf = ff.harnessPolicy) && void 0 !== tf ? tf : wf
     }
-    class pr {
-      constructor(rr) {
-        this.deps = rr, this.pagePack = void 0, this.loaded = null, this.policy = zr, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = rr.load().catch((Wr => (rr.warn("the shader pack could not load: the game draws without it", Wr), {
+    class Jf {
+      constructor(ff) {
+        this.deps = ff, this.pagePack = void 0, this.loaded = null, this.policy = wf, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ff.load().catch((tf => (ff.warn("the shader pack could not load: the game draws without it", tf), {
           status: "none"
-        }))).then((async rr => (this.loaded = rr, "active" === rr.status && (this.handOverToPreviews(rr.pack, Dr(rr)), this.policy = await this.homePolicy(rr), this.handOver()), rr)))
+        }))).then((async ff => (this.loaded = ff, "active" === ff.status && (this.handOverToPreviews(ff.pack, Uf(ff)), this.policy = await this.homePolicy(ff), this.handOver()), ff)))
       }
-      async join(rr) {
+      async join(ff) {
         this.leave();
-        const Wr = this.game,
-          [or, xr] = await Promise.all([this.pagePack, this.policyOf(rr)]);
-        if (Wr !== this.game || "none" === or.status) return null;
-        const Vr = "active" === or.status ? or.pack.variants : or.variants,
-          Zr = (0, mr.r)(Vr, xr);
-        if (Zr && "active" === or.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (Zr) {
-          const rr = this.cantRun(or, xr);
-          if (null !== rr) return rr
-        } else if ("blocked" === or.status || null === this.deps.core) return null;
-        return this.policy = xr, this.handOver(), Zr && this.refused ? Nr : (this.joined = !0, this.offInThisGame = !Zr, null)
+        const tf = this.game,
+          [If, ef] = await Promise.all([this.pagePack, this.policyOf(ff)]);
+        if (tf !== this.game || "none" === If.status) return null;
+        const Lf = "active" === If.status ? If.pack.variants : If.variants,
+          nf = (0, bf.p)(Lf, ef);
+        if (nf && "active" === If.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (nf) {
+          const ff = this.cantRun(If, ef);
+          if (null !== ff) return ff
+        } else if ("blocked" === If.status || null === this.deps.core) return null;
+        return this.policy = ef, this.handOver(), nf && this.refused ? of : (this.joined = !0, this.offInThisGame = !nf, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const rr = await this.pagePack;
-        if ("active" !== rr.status) return;
-        const Wr = Dr(rr);
-        Wr !== this.policy && (this.policy = Wr, this.handOver())
+        const ff = await this.pagePack;
+        if ("active" !== ff.status) return;
+        const tf = Uf(ff);
+        tf !== this.policy && (this.policy = tf, this.handOver())
       }
-      async replay(rr) {
-        const Wr = this.join(rr);
+      async replay(ff) {
+        const tf = this.join(ff);
         this.replayGame = this.game;
-        const or = await Wr;
-        null === or ? this.playable() : this.deps.failInGame(or, !1)
+        const If = await tf;
+        null === If ? this.playable() : this.deps.failInGame(If, !1)
       }
-      cantRun(rr, Wr) {
+      cantRun(ff, tf) {
         const {
-          core: or,
-          noWebGpu: mr
+          core: If,
+          noWebGpu: bf
         } = this.deps;
-        if ("blocked" === rr.status) {
-          return "shaderPack:failedUnchecked" === rr.messageKey && null === or && mr.noAdapter ? mr.messageKey : rr.messageKey
+        if ("blocked" === ff.status) {
+          return "shaderPack:failedUnchecked" === ff.messageKey && null === If && bf.noAdapter ? bf.messageKey : ff.messageKey
         }
-        return this.refused || this.failedPolicies.has(Wr) ? Nr : null
+        return this.refused || this.failedPolicies.has(tf) ? of : null
       }
       runsInJoinedGame() {
         return this.joined && !this.offInThisGame
       }
       reachInJoinedGame() {
-        var rr;
-        return this.runsInJoinedGame() && "active" === (null === (rr = this.loaded) || void 0 === rr ? void 0 : rr.status) ? function(rr, Wr) {
-          const or = rr.filter((rr => (0, mr.r)([rr], Wr))),
-            xr = rr => or.some((Wr => Wr[rr]));
+        var ff;
+        return this.runsInJoinedGame() && "active" === (null === (ff = this.loaded) || void 0 === ff ? void 0 : ff.status) ? function(ff, tf) {
+          const If = ff.filter((ff => (0, bf.p)([ff], tf))),
+            ef = ff => If.some((tf => tf[ff]));
           return {
-            sceneDepth: xr("sceneDepth"),
-            sunShadow: xr("sunShadow"),
-            airShadow: xr("airShadow")
+            sceneDepth: ef("sceneDepth"),
+            sunShadow: ef("sunShadow"),
+            airShadow: ef("airShadow")
           }
         }(this.loaded.pack.variants, this.policy) : null
       }
@@ -4122,444 +4122,444 @@ export const modules = {
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(Nr);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(of);
           else {
-            null !== this.couldntRun ? this.notify(Vr.e, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [rr, Wr] of this.fallbackPolicies) Wr.has(this.policy) && this.notifyFallback(rr)
+            null !== this.couldntRun ? this.notify(Lf.c, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [ff, tf] of this.fallbackPolicies) tf.has(this.policy) && this.notifyFallback(ff)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(rr) {
+      coreErrors(ff) {
         for (const {
-            code: Wr,
-            detail: or
+            code: tf,
+            detail: If
           }
-          of rr) {
-          if (Wr !== Zr.m.RenderShaderPackNotRun) continue;
-          const rr = 255 & or;
-          switch (rr) {
-            case nr:
+          of ff) {
+          if (tf !== nf.p.RenderShaderPackNotRun) continue;
+          const ff = 255 & If;
+          switch (ff) {
+            case Df:
               this.refused = !0, this.failed();
               break;
-            case Sr:
+            case zf:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case Er:
-            case Br: {
-              const Wr = rr === Br ? "sky" : "model";
-              let or = this.fallbackPolicies.get(Wr);
-              or || (or = new Set, this.fallbackPolicies.set(Wr, or)), or.add(this.policy), this.playing && this.notifyFallback(Wr);
+            case uf:
+            case Xf: {
+              const tf = ff === Xf ? "sky" : "model";
+              let If = this.fallbackPolicies.get(tf);
+              If || (If = new Set, this.fallbackPolicies.set(tf, If)), If.add(this.policy), this.playing && this.notifyFallback(tf);
               break
             }
           }
         }
       }
       failed() {
-        this.joined && !this.offInThisGame && (this.playing ? this.fail(Nr) : this.failedWhileJoining = !0)
+        this.joined && !this.offInThisGame && (this.playing ? this.fail(of) : this.failedWhileJoining = !0)
       }
-      fail(rr) {
-        const Wr = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(rr, Wr)
+      fail(ff) {
+        const tf = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(ff, tf)
       }
-      notifyFallback(rr) {
-        this.notified.has(rr) || (this.notified.add(rr), this.notify(Vr.i[rr].notice))
+      notifyFallback(ff) {
+        this.notified.has(ff) || (this.notified.add(ff), this.notify(Lf.h[ff].notice))
       }
-      notify(rr, Wr) {
-        const or = this.game;
-        this.deps.notify(rr, (() => or === this.game && this.joined), Wr)
+      notify(ff, tf) {
+        const If = this.game;
+        this.deps.notify(ff, (() => If === this.game && this.joined), tf)
       }
       handOver() {
-        var rr;
+        var ff;
         const {
-          core: Wr
+          core: tf
         } = this.deps;
-        null !== Wr && "active" === (null === (rr = this.loaded) || void 0 === rr ? void 0 : rr.status) && (Xr(Wr, {
+        null !== tf && "active" === (null === (ff = this.loaded) || void 0 === ff ? void 0 : ff.status) && (sf(tf, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(rr, Wr) {
+      handOverToPreviews(ff, tf) {
         const {
-          previews: or
+          previews: If
         } = this.deps;
-        null !== or && Xr(or, {
-          ...rr,
-          policy: Wr
+        null !== If && sf(If, {
+          ...ff,
+          policy: tf
         })
       }
-      homePolicy(rr) {
-        const Wr = this.deps.likelyGame();
-        return null !== rr.harnessPolicy || null === Wr ? Promise.resolve(Dr(rr)) : this.policyOf(Wr)
+      homePolicy(ff) {
+        const tf = this.deps.likelyGame();
+        return null !== ff.harnessPolicy || null === tf ? Promise.resolve(Uf(ff)) : this.policyOf(tf)
       }
-      policyOf(rr) {
-        return this.deps.policyOf(rr).catch((rr => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", rr), zr)))
+      policyOf(ff) {
+        return this.deps.policyOf(ff).catch((ff => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ff), wf)))
       }
     }
-    const Kr = "wasmShaderPackNotice";
-    let Lr = !1;
+    const rf = "wasmShaderPackNotice";
+    let Tf = !1;
 
-    function lr(rr, Wr, mr, Zr) {
-      return Promise.resolve().then((() => or(5227))).then((Wr => {
+    function Of(ff, tf, bf, nf) {
+      return Promise.resolve().then((() => If(5201))).then((tf => {
         let {
-          noteShaderPackPresetRenderer: or
-        } = Wr;
-        or((() => Promise.resolve(null !== rr)))
-      })).catch((rr => {
-        Zr("the shader pack preset test could not load", rr)
-      })), Lr || (Lr = !0, xr.l.subscribe(Kr, (rr => {
+          noteShaderPackPresetRenderer: If
+        } = tf;
+        If((() => Promise.resolve(null !== ff)))
+      })).catch((ff => {
+        nf("the shader pack preset test could not load", ff)
+      })), Tf || (Tf = !0, ef.f.subscribe(rf, (ff => {
         let {
-          translationKey: Wr,
-          stillCurrent: or,
-          reasonKey: mr
-        } = rr;
-        or() && xr.l.Un("chat", (0, Vr.m)(Wr, mr))
-      }))), new pr({
-        load: Qr,
-        policyOf: Fr,
-        likelyGame: dr.i,
-        core: rr,
-        previews: Wr,
-        noWebGpu: mr,
-        notify: (rr, Wr, or) => {
-          const mr = {
-            translationKey: rr,
-            stillCurrent: Wr,
-            reasonKey: or
+          translationKey: tf,
+          stillCurrent: If,
+          reasonKey: bf
+        } = ff;
+        If() && ef.f.Os("chat", (0, Lf.j)(tf, bf))
+      }))), new Jf({
+        load: kf,
+        policyOf: Kf,
+        likelyGame: Ef.e,
+        core: ff,
+        previews: tf,
+        noWebGpu: bf,
+        notify: (ff, tf, If) => {
+          const bf = {
+            translationKey: ff,
+            stillCurrent: tf,
+            reasonKey: If
           };
-          xr.l.Un(Kr, mr, !0)
+          ef.f.Os(rf, bf, !0)
         },
-        failInGame: (rr, Wr) => {
-          Wr && or.e(289).then((() => or(42062))).then((rr => {
+        failInGame: (ff, tf) => {
+          tf && If.e(289).then((() => If(42028))).then((ff => {
             let {
-              reportShaderPackFailedInGame: Wr
-            } = rr;
-            Wr()
-          })).catch((rr => {
-            Zr("the shader pack's failure could not be reported", rr)
-          })), xr.l.Un(Vr.f, rr)
+              reportShaderPackFailedInGame: tf
+            } = ff;
+            tf()
+          })).catch((ff => {
+            nf("the shader pack's failure could not be reported", ff)
+          })), ef.f.Os(Lf.f, ff)
         },
-        warn: Zr
+        warn: nf
       })
     }
-    async function Qr() {
+    async function kf() {
       const [{
-        shaderPackPage: rr,
-        harnessShaderPackMode: Wr
+        shaderPackPage: ff,
+        harnessShaderPackMode: tf
       }, {
-        shaderPackTextures: mr
-      }] = await Promise.all([Promise.resolve().then((() => or(5189))), Promise.resolve().then((() => or(5236)))]), xr = await rr.load();
-      return "active" !== xr.status ? xr : {
+        shaderPackTextures: bf
+      }] = await Promise.all([Promise.resolve().then((() => If(5163))), Promise.resolve().then((() => If(5205)))]), ef = await ff.load();
+      return "active" !== ef.status ? ef : {
         status: "active",
         pack: {
-          variants: xr.pack.variants,
-          layers: mr().layers,
-          keepCircleShadows: xr.pack.keepCircleShadows
+          variants: ef.pack.variants,
+          layers: bf().layers,
+          keepCircleShadows: ef.pack.keepCircleShadows
         },
-        harnessPolicy: Wr()
+        harnessPolicy: tf()
       }
     }
-    async function Fr(rr) {
-      var Wr;
+    async function Kf(ff) {
+      var tf;
       const [{
-        shaderPackPage: mr,
-        harnessShaderPackMode: xr
+        shaderPackPage: bf,
+        harnessShaderPackMode: ef
       }, {
-        getShaderPackPolicy: Vr
-      }] = await Promise.all([Promise.resolve().then((() => or(5189))), or.e(124).then((() => or(52845)))]);
-      return await mr.load(), null !== (Wr = xr()) && void 0 !== Wr ? Wr : Vr(rr)
+        getShaderPackPolicy: Lf
+      }] = await Promise.all([Promise.resolve().then((() => If(5163))), If.e(124).then((() => If(52850)))]);
+      return await bf.load(), null !== (tf = ef()) && void 0 !== tf ? tf : Lf(ff)
     }
   },
-  39946: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr,
-      d: () => Ur,
-      g: () => Rr,
-      i: () => gr,
-      m: () => Xr,
-      q: () => Sr
+  39944: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef,
+      g: () => Cf,
+      k: () => af,
+      m: () => df,
+      q: () => sf,
+      s: () => zf
     });
-    var mr = or(39610),
-      xr = or(39955);
-    const Vr = "atlas:",
-      Zr = 3e4;
-    class dr extends Error {
-      constructor(rr, Wr) {
-        super(`fetching ${rr} answered HTTP ${Wr}`), this.url = rr, this.status = Wr, this.name = "TerrainTextureFetchError"
+    var bf = If(39628),
+      ef = If(39948);
+    const Lf = "atlas:",
+      nf = 3e4;
+    class Ef extends Error {
+      constructor(ff, tf) {
+        super(`fetching ${ff} answered HTTP ${tf}`), this.url = ff, this.status = tf, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function Rr(rr) {
-      if (!rr.startsWith(Vr)) return null;
-      const Wr = Number(rr.slice(Vr.length));
-      return Number.isInteger(Wr) && Wr >= 0 ? Wr : null
+    function af(ff) {
+      if (!ff.startsWith(Lf)) return null;
+      const tf = Number(ff.slice(Lf.length));
+      return Number.isInteger(tf) && tf >= 0 ? tf : null
     }
-    async function gr() {
-      const rr = await or.e(10).then((() => or(37635)));
+    async function df() {
+      const ff = await If.e(10).then((() => If(37617)));
       return {
-        atlasSheets: rr.blockAtlasUrls,
-        texture: Wr => {
-          var or, mr, Vr;
-          return null !== (or = null !== (mr = null !== (Vr = rr.animatedBlockTextures[Wr]) && void 0 !== Vr ? Vr : rr.rotatedBlockTextures[Wr]) && void 0 !== mr ? mr : xr.d[Wr]) && void 0 !== or ? or : null
+        atlasSheets: ff.blockAtlasUrls,
+        texture: tf => {
+          var If, bf, Lf;
+          return null !== (If = null !== (bf = null !== (Lf = ff.animatedBlockTextures[tf]) && void 0 !== Lf ? Lf : ff.rotatedBlockTextures[tf]) && void 0 !== bf ? bf : ef.b[tf]) && void 0 !== If ? If : null
         }
       }
     }
-    async function Xr(rr) {
-      const Wr = new AbortController,
-        or = setTimeout((() => {
-          Wr.abort(new DOMException(`${rr} took over ${Zr} ms`, "TimeoutError"))
-        }), Zr);
-      let mr;
+    async function sf(ff) {
+      const tf = new AbortController,
+        If = setTimeout((() => {
+          tf.abort(new DOMException(`${ff} took over ${nf} ms`, "TimeoutError"))
+        }), nf);
+      let bf;
       try {
-        const or = await fetch(rr, {
-          signal: Wr.signal
+        const If = await fetch(ff, {
+          signal: tf.signal
         });
-        if (!or.ok) throw new dr(rr, or.status);
-        mr = await or.blob()
+        if (!If.ok) throw new Ef(ff, If.status);
+        bf = await If.blob()
       } finally {
-        clearTimeout(or)
+        clearTimeout(If)
       }
-      const xr = await createImageBitmap(mr, {
+      const ef = await createImageBitmap(bf, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return Sr(xr)
+        return zf(ef)
       } finally {
-        xr.close()
+        ef.close()
       }
     }
-    const nr = 8192;
+    const Df = 8192;
 
-    function Sr(rr) {
+    function zf(ff) {
       const {
-        width: Wr,
-        height: or
-      } = rr, xr = Math.max(1, Math.min(or, nr)), Vr = (0, mr.e)(Wr, xr, {
+        width: tf,
+        height: If
+      } = ff, ef = Math.max(1, Math.min(If, Df)), Lf = (0, bf.f)(tf, ef, {
         willReadFrequently: !0
       });
-      if (!Vr) throw new Error("no 2D context to read the texture back");
-      Vr.globalCompositeOperation = "copy";
-      const Zr = new Uint8Array(Wr * or * 4);
-      for (let mr = 0; mr < or; mr += xr) {
-        const dr = Math.min(xr, or - mr);
-        Vr.drawImage(rr, 0, mr, Wr, dr, 0, 0, Wr, dr), Zr.set(Vr.getImageData(0, 0, Wr, dr).data, mr * Wr * 4)
+      if (!Lf) throw new Error("no 2D context to read the texture back");
+      Lf.globalCompositeOperation = "copy";
+      const nf = new Uint8Array(tf * If * 4);
+      for (let bf = 0; bf < If; bf += ef) {
+        const Ef = Math.min(ef, If - bf);
+        Lf.drawImage(ff, 0, bf, tf, Ef, 0, 0, tf, Ef), nf.set(Lf.getImageData(0, 0, tf, Ef).data, bf * tf * 4)
       }
       return {
-        width: Wr,
-        height: or,
-        pixels: Zr
+        width: tf,
+        height: If,
+        pixels: nf
       }
     }
-    async function Er(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xr;
-      const mr = [],
-        xr = await Promise.all(rr.map((async rr => {
-          var xr, Zr;
-          const dr = null !== (xr = null === (Zr = Wr.decoded) || void 0 === Zr ? void 0 : Zr.call(Wr, rr)) && void 0 !== xr ? xr : null,
-            gr = null === dr ? function(rr, Wr) {
-              if (rr.startsWith(Vr)) {
-                var or;
-                const mr = Rr(rr);
-                return null === mr ? null : null !== (or = Wr.atlasSheets[mr]) && void 0 !== or ? or : null
+    async function uf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sf;
+      const bf = [],
+        ef = await Promise.all(ff.map((async ff => {
+          var ef, nf;
+          const Ef = null !== (ef = null === (nf = tf.decoded) || void 0 === nf ? void 0 : nf.call(tf, ff)) && void 0 !== ef ? ef : null,
+            df = null === Ef ? function(ff, tf) {
+              if (ff.startsWith(Lf)) {
+                var If;
+                const bf = af(ff);
+                return null === bf ? null : null !== (If = tf.atlasSheets[bf]) && void 0 !== If ? If : null
               }
-              return Wr.texture(rr)
-            }(rr, Wr) : null,
-            Xr = null !== dr && void 0 !== dr ? dr : null === gr ? null : or(gr);
-          if (null === Xr) return mr.push({
-            name: rr,
-            url: gr,
-            error: new Error(`no URL for terrain texture ${rr}`)
+              return tf.texture(ff)
+            }(ff, tf) : null,
+            sf = null !== Ef && void 0 !== Ef ? Ef : null === df ? null : If(df);
+          if (null === sf) return bf.push({
+            name: ff,
+            url: df,
+            error: new Error(`no URL for terrain texture ${ff}`)
           }), null;
           try {
-            const Wr = await Xr;
-            if (Wr.pixels.byteLength !== Wr.width * Wr.height * 4) throw new Error(`decoded ${Wr.pixels.byteLength} bytes for ${Wr.width}x${Wr.height} texels`);
+            const tf = await sf;
+            if (tf.pixels.byteLength !== tf.width * tf.height * 4) throw new Error(`decoded ${tf.pixels.byteLength} bytes for ${tf.width}x${tf.height} texels`);
             return {
-              name: rr,
-              texture: Wr
+              name: ff,
+              texture: tf
             }
-          } catch (nr) {
-            return mr.push({
-              name: rr,
-              url: gr,
-              error: nr
+          } catch (Df) {
+            return bf.push({
+              name: ff,
+              url: df,
+              error: Df
             }), null
           }
         }))),
-        Zr = xr.filter((rr => null !== rr)),
-        dr = new Uint32Array(2 * Zr.length);
-      Zr.forEach(((rr, Wr) => {
+        nf = ef.filter((ff => null !== ff)),
+        Ef = new Uint32Array(2 * nf.length);
+      nf.forEach(((ff, tf) => {
         let {
-          texture: or
-        } = rr;
-        dr[2 * Wr] = or.width, dr[2 * Wr + 1] = or.height
+          texture: If
+        } = ff;
+        Ef[2 * tf] = If.width, Ef[2 * tf + 1] = If.height
       }));
       return {
         handOver: {
-          names: Zr.map((rr => {
+          names: nf.map((ff => {
             let {
-              name: Wr
-            } = rr;
-            return Wr
+              name: tf
+            } = ff;
+            return tf
           })),
-          textures: Zr.map((rr => {
+          textures: nf.map((ff => {
             let {
-              texture: Wr
-            } = rr;
-            return Wr.pixels
+              texture: tf
+            } = ff;
+            return tf.pixels
           })),
-          sizes: dr
+          sizes: Ef
         },
-        failures: mr
+        failures: bf
       }
     }
-    const Br = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const Xf = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function Nr() {}
-    class Ur {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Br,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = rr, this.retryMs = Wr, this.keepBelow = or, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function of() {}
+    class Cf {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xf,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = ff, this.retryMs = tf, this.keepBelow = If, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gr,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const mr = ++this.started,
-          xr = {
-            decode: or.decode,
-            wholeAtlas: or.wholeAtlas
+      async swap(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : df,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const bf = ++this.started,
+          ef = {
+            decode: If.decode,
+            wholeAtlas: If.wholeAtlas
           };
-        return this.loadAndHandOver(Wr, xr, rr, (() => {
-          var rr;
-          return mr < this.landed || !1 === (null === (rr = or.wanted) || void 0 === rr ? void 0 : rr.call(or))
+        return this.loadAndHandOver(tf, ef, ff, (() => {
+          var ff;
+          return bf < this.landed || !1 === (null === (ff = If.wanted) || void 0 === ff ? void 0 : ff.call(If))
         }), {
-          onTaken: (rr, or) => {
-            this.landed = mr, this.current = {
-              mine: mr,
-              sources: Wr,
-              load: xr,
-              pn: rr,
-              failed: or
+          onTaken: (ff, If) => {
+            this.landed = bf, this.current = {
+              mine: bf,
+              sources: tf,
+              load: ef,
+              ls: ff,
+              failed: If
             }
           }
         })
       }
-      restore(rr) {
-        var Wr;
-        const or = this.current;
-        if (null === or) return Promise.resolve(null);
-        if ((null === (Wr = this.restoring) || void 0 === Wr ? void 0 : Wr.mine) === or.mine) return this.restoring.done;
-        const mr = {
-          mine: or.mine,
-          done: this.restoreLanded(or, rr).finally((() => {
-            this.restoring === mr && (this.restoring = null)
+      restore(ff) {
+        var tf;
+        const If = this.current;
+        if (null === If) return Promise.resolve(null);
+        if ((null === (tf = this.restoring) || void 0 === tf ? void 0 : tf.mine) === If.mine) return this.restoring.done;
+        const bf = {
+          mine: If.mine,
+          done: this.restoreLanded(If, ff).finally((() => {
+            this.restoring === bf && (this.restoring = null)
           }))
         };
-        return this.restoring = mr, mr.done
+        return this.restoring = bf, bf.done
       }
-      async restoreLanded(rr, Wr) {
-        const or = () => this.landed !== rr.mine,
+      async restoreLanded(ff, tf) {
+        const If = () => this.landed !== ff.mine,
           {
-            pn: mr
-          } = rr;
-        if (null !== mr) return this.stopped() ? null : this.core.setTerrainTextures(mr.names, mr.textures, mr.sizes);
-        let xr = Wr;
-        for (let Vr = 0;; Vr++) {
-          const Wr = this.retryMs.at(Vr),
-            mr = {
-              allOrNothingExcept: void 0 === Wr ? void 0 : rr.failed
+            ls: bf
+          } = ff;
+        if (null !== bf) return this.stopped() ? null : this.core.setTerrainTextures(bf.names, bf.textures, bf.sizes);
+        let ef = tf;
+        for (let Lf = 0;; Lf++) {
+          const tf = this.retryMs.at(Lf),
+            bf = {
+              allOrNothingExcept: void 0 === tf ? void 0 : ff.failed
             },
-            Zr = await this.loadAndHandOver(rr.sources, rr.load, xr, or, mr);
-          if (!1 !== Zr || void 0 === Wr || this.stopped()) return Zr;
-          if (xr = Nr, await new Promise((rr => {
-              setTimeout(rr, Wr)
-            })), or()) return null
+            nf = await this.loadAndHandOver(ff.sources, ff.load, ef, If, bf);
+          if (!1 !== nf || void 0 === tf || this.stopped()) return nf;
+          if (ef = of, await new Promise((ff => {
+              setTimeout(ff, tf)
+            })), If()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(rr, Wr, or, mr) {
-        let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(ff, tf, If, bf) {
+        let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const Vr = this.core.terrainTextureNames();
-        var Zr;
-        if (0 === Vr.length) return null === (Zr = xr.onTaken) || void 0 === Zr || Zr.call(xr, null, new Set), !0;
-        let dr, gr;
+        const Lf = this.core.terrainTextureNames();
+        var nf;
+        if (0 === Lf.length) return null === (nf = ef.onTaken) || void 0 === nf || nf.call(ef, null, new Set), !0;
+        let Ef, df;
         try {
-          dr = await rr(), gr = await Er(Vr, dr, Wr.decode)
-        } catch (Ur) {
-          return mr() ? null : (or({
+          Ef = await ff(), df = await uf(Lf, Ef, tf.decode)
+        } catch (Cf) {
+          return bf() ? null : (If({
             name: null,
             url: null,
-            error: Ur
+            error: Cf
           }), !1)
         }
-        if (mr() || this.stopped()) return null;
-        for (const Rr of gr.failures) or(Rr);
-        const Xr = xr.allOrNothingExcept;
-        if (void 0 !== Xr && gr.failures.some((rr => {
+        if (bf() || this.stopped()) return null;
+        for (const af of df.failures) If(af);
+        const sf = ef.allOrNothingExcept;
+        if (void 0 !== sf && df.failures.some((ff => {
             let {
-              name: Wr
-            } = rr;
-            return null === Wr || !Xr.has(Wr)
-          })) || !0 === Wr.wholeAtlas && gr.failures.some((rr => {
+              name: tf
+            } = ff;
+            return null === tf || !sf.has(tf)
+          })) || !0 === tf.wholeAtlas && df.failures.some((ff => {
             let {
-              name: Wr
-            } = rr;
-            return null === Wr || null !== Rr(Wr)
+              name: tf
+            } = ff;
+            return null === tf || null !== af(tf)
           }))) return !1;
         const {
-          handOver: nr
-        } = gr, Sr = function(rr) {
-          return rr.textures.reduce(((rr, Wr) => rr + Wr.byteLength), 0)
-        }(nr) < this.keepBelow, Br = this.core.setTerrainTextures(nr.names, nr.textures, nr.sizes, Sr ? void 0 : () => {
-          !async function(rr, Wr) {
-            await Wr;
+          handOver: Df
+        } = df, zf = function(ff) {
+          return ff.textures.reduce(((ff, tf) => ff + tf.byteLength), 0)
+        }(Df) < this.keepBelow, Xf = this.core.setTerrainTextures(Df.names, Df.textures, Df.sizes, zf ? void 0 : () => {
+          !async function(ff, tf) {
+            await tf;
             for (const {
-                buffer: mr
+                buffer: bf
               }
-              of rr) {
-              const rr = mr;
-              var or;
-              if (!rr.detached) null === (or = rr.transfer) || void 0 === or || or.call(rr, 0)
+              of ff) {
+              const ff = bf;
+              var If;
+              if (!ff.detached) null === (If = ff.transfer) || void 0 === If || If.call(ff, 0)
             }
-          }(nr.textures, dr.heldUntil)
+          }(Df.textures, Ef.heldUntil)
         });
-        if (Br) {
-          var Nr;
-          const rr = new Set(gr.failures.flatMap((rr => {
+        if (Xf) {
+          var of;
+          const ff = new Set(df.failures.flatMap((ff => {
             let {
-              name: Wr
-            } = rr;
-            return null === Wr ? [] : [Wr]
+              name: tf
+            } = ff;
+            return null === tf ? [] : [tf]
           })));
-          null === (Nr = xr.onTaken) || void 0 === Nr || Nr.call(xr, Sr ? nr : null, rr)
+          null === (of = ef.onTaken) || void 0 === of || of.call(ef, zf ? Df : null, ff)
         }
-        return Br
+        return Xf
       }
     }
   },
-  39957: (rr, Wr, or) => {
-    function mr(rr) {
-      return "fetch" === rr || "timeout" === rr || "integrity" === rr ? "download" : "browser"
+  39957: (ff, tf, If) => {
+    function bf(ff) {
+      return "fetch" === ff || "timeout" === ff || "integrity" === ff ? "download" : "browser"
     }
-    or.d(Wr, {
-      b: () => xr,
-      f: () => Rr,
-      g: () => Xr,
-      h: () => dr,
-      j: () => Zr,
-      m: () => gr,
-      n: () => mr,
-      o: () => Vr
+    If.d(tf, {
+      b: () => ef,
+      d: () => af,
+      h: () => sf,
+      j: () => Ef,
+      l: () => nf,
+      n: () => df,
+      r: () => bf,
+      s: () => Lf
     });
-    const xr = "https://discord.gg/playbloxd";
+    const ef = "https://discord.gg/playbloxd";
 
-    function Vr(rr, Wr) {
-      return "download" === rr ? {
+    function Lf(ff, tf) {
+      return "download" === ff ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -4567,18 +4567,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === rr || "noContext" === rr || "graphicsLost" === rr ? {
+      } : "memory" === ff || "noContext" === ff || "graphicsLost" === ff ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${rr}Title`,
-        help: `wasmUnsupported:${rr}Help${Wr?"App":""}`,
+        title: `wasmUnsupported:${ff}Title`,
+        help: `wasmUnsupported:${ff}Help${tf?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: Wr ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Wr ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === rr ? "noWebAssemblyHelp" : "help"),
+        title: tf ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: tf ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ff ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -4586,17 +4586,17 @@ export const modules = {
       }
     }
 
-    function Zr(rr, Wr) {
+    function nf(ff, tf) {
       return {
-        ...Vr(rr, Wr),
-        help: Wr ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${rr}StillHelp`
+        ...Lf(ff, tf),
+        help: tf ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ff}StillHelp`
       }
     }
 
-    function dr(rr) {
+    function Ef(ff) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${rr}Title`,
+        title: `wasmUnsupported:${ff}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -4605,21 +4605,21 @@ export const modules = {
       }
     }
 
-    function Rr(rr, Wr) {
+    function af(ff, tf) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: Wr ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: tf ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: rr.code
+          code: ff.code
         },
-        discordLink: Wr,
+        discordLink: tf,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function gr() {
+    function df() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -4631,341 +4631,341 @@ export const modules = {
       }
     }
 
-    function Xr(rr, Wr, or) {
+    function sf(ff, tf, If) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: or ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: If ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: rr.reason
+          reason: ff.reason
         },
-        discordLink: null === rr.name,
-        confirm: Wr ? "general:reconnect" : rr.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ff.name,
+        confirm: tf ? "general:reconnect" : ff.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  37311: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr,
-      f: () => nr,
-      h: () => Xr
+  37314: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => df,
+      f: () => Df,
+      j: () => sf
     });
-    var mr = or(899),
-      xr = or(103),
-      Vr = or(756),
-      Zr = or(991);
-    const dr = new Set(["mali_bifrost"]);
+    var bf = If(929),
+      ef = If(99),
+      Lf = If(784),
+      nf = If(1026);
+    const Ef = new Set(["mali_bifrost"]);
 
-    function Rr() {
+    function af() {
       return !1
     }
 
-    function gr() {
-      if (Zr.d) return;
-      const rr = (0, xr.pageOperatingSystem)();
-      if ("android" !== rr && "windows" !== rr) return;
-      if ("windows" === rr) {
-        if ((0, Zr.b)("webgl_default")) return;
-        return rr => "qualcomm" === (0, xr.normaliseGpuVendor)((0, Vr.d)(rr).vendor)
+    function df() {
+      if (nf.f) return;
+      const ff = (0, ef.pageOperatingSystem)();
+      if ("android" !== ff && "windows" !== ff) return;
+      if ("windows" === ff) {
+        if ((0, nf.c)("webgl_default")) return;
+        return ff => "qualcomm" === (0, ef.normaliseGpuVendor)((0, Lf.c)(ff).vendor)
       }
-      const Wr = (0, mr.q)();
-      return null !== Wr && dr.has(Wr) ? (0, Zr.b)("bifrost_webgl2") ? void 0 : rr => (0, mr.n)((0, Vr.d)(rr).vendor, Wr) : (0, Zr.b)("webgl_default") ? void 0 : Rr
+      const tf = (0, bf.m)();
+      return null !== tf && Ef.has(tf) ? (0, nf.c)("bifrost_webgl2") ? void 0 : ff => (0, bf.j)((0, Lf.c)(ff).vendor, tf) : (0, nf.c)("webgl_default") ? void 0 : af
     }
 
-    function Xr(rr, Wr) {
-      if ("override" === rr) return () => !0;
-      const or = Wr();
-      return "setting" === rr && or === Rr ? void 0 : or
+    function sf(ff, tf) {
+      if ("override" === ff) return () => !0;
+      const If = tf();
+      return "setting" === ff && If === af ? void 0 : If
     }
-    async function nr() {
+    async function Df() {
       try {
-        const rr = gr(),
-          Wr = navigator.gpu;
-        if (void 0 === rr || rr === Rr || void 0 === Wr) return !1;
-        const or = await (0, Vr.q)(Wr, {
+        const ff = df(),
+          tf = navigator.gpu;
+        if (void 0 === ff || ff === af || void 0 === tf) return !1;
+        const If = await (0, Lf.n)(tf, {
           seed: !1,
-          compatibility: rr
+          compatibility: ff
         });
-        return "string" !== typeof or && or.compatibility && !(0, Vr.j)(or.adapter)
-      } catch (rr) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", rr), !1
+        return "string" !== typeof If && If.compatibility && !(0, Lf.i)(If.adapter)
+      } catch (ff) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", ff), !1
       }
     }
   },
-  39828: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr,
-      d: () => gr
+  39854: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af,
+      f: () => df
     });
-    var mr = or(103),
-      xr = or(6194);
-    const Vr = "webgpuPipeline";
+    var bf = If(99),
+      ef = If(6181);
+    const Lf = "webgpuPipeline";
 
-    function Zr(rr) {
-      return rr.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function nf(ff) {
+      return ff.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let dr = null;
+    let Ef = null;
 
-    function Rr() {
-      if (null === dr) try {
-        rr = (0, mr.getBrowserName)(), Wr = (0, mr.getBrowserVersion)(), or = (0, mr.getOperatingSystem)(), xr = (0, mr.getOperatingSystemVersion)(), dr = `${rr.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===Wr?"unknown":Zr(Wr)}-${or}${void 0===xr?"":`_${Zr(xr)}`}`
-      } catch (Vr) {
-        console.warn("The user agent couldn't be read for its browser code", Vr), dr = "unknown"
+    function af() {
+      if (null === Ef) try {
+        ff = (0, bf.getBrowserName)(), tf = (0, bf.getBrowserVersion)(), If = (0, bf.getOperatingSystem)(), ef = (0, bf.getOperatingSystemVersion)(), Ef = `${ff.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===tf?"unknown":nf(tf)}-${If}${void 0===ef?"":`_${nf(ef)}`}`
+      } catch (Lf) {
+        console.warn("The user agent couldn't be read for its browser code", Lf), Ef = "unknown"
       }
-      var rr, Wr, or, xr;
-      return dr
+      var ff, tf, If, ef;
+      return Ef
     }
 
-    function gr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const Wr = `WGPU-${Rr()}`,
-        mr = (rr, mr) => {
+    function df() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const tf = `WGPU-${af()}`,
+        bf = (ff, bf) => {
           const {
-            reason: Zr,
-            message: dr
-          } = mr, Rr = String(dr);
-          if ((0, xr.s)(Zr, Rr)) return;
-          const gr = {
-            pipeline: null !== rr && void 0 !== rr ? rr : "",
-            reason: String(Zr),
-            browserMessage: Rr
+            reason: nf,
+            message: Ef
+          } = bf, af = String(Ef);
+          if ((0, ef.w)(nf, af)) return;
+          const df = {
+            pipeline: null !== ff && void 0 !== ff ? ff : "",
+            reason: String(nf),
+            browserMessage: af
           };
-          Promise.resolve().then((() => or(39816))).then((rr => {
+          Promise.resolve().then((() => If(39841))).then((ff => {
             let {
-              reportCrash: or
-            } = rr;
-            or({
+              reportCrash: If
+            } = ff;
+            If({
               kind: "coreError",
-              code: Wr,
-              site: Vr,
+              code: tf,
+              site: Lf,
               fatal: !1,
-              message: `${gr.pipeline} ${gr.reason}: ${gr.browserMessage}`,
-              details: gr,
-              error: mr
+              message: `${df.pipeline} ${df.reason}: ${df.browserMessage}`,
+              details: df,
+              error: bf
             })
-          })).catch((rr => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", rr)
+          })).catch((ff => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", ff)
           }))
         },
-        Zr = rr.createRenderPipelineAsync;
-      rr.createRenderPipelineAsync = function(rr) {
-        return Zr.call(this, rr).catch((Wr => {
-          throw mr(rr.label, Wr), Wr
+        nf = ff.createRenderPipelineAsync;
+      ff.createRenderPipelineAsync = function(ff) {
+        return nf.call(this, ff).catch((tf => {
+          throw bf(ff.label, tf), tf
         }))
       };
-      const dr = rr.createComputePipelineAsync;
-      rr.createComputePipelineAsync = function(rr) {
-        return dr.call(this, rr).catch((Wr => {
-          throw mr(rr.label, Wr), Wr
+      const Ef = ff.createComputePipelineAsync;
+      ff.createComputePipelineAsync = function(ff) {
+        return Ef.call(this, ff).catch((tf => {
+          throw bf(ff.label, tf), tf
         }))
       }
     }
   },
-  39766: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      g: () => Rr
+  39791: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef,
+      g: () => af
     });
-    var mr = or(765);
-    let xr = !1;
+    var bf = If(791);
+    let ef = !1;
 
-    function Vr() {
-      let rr = null;
+    function Lf() {
+      let ff = null;
       try {
-        return rr = document.createElement("canvas").getContext("webgl2"), null !== rr
+        return ff = document.createElement("canvas").getContext("webgl2"), null !== ff
       } catch {
         return !1
       } finally {
         try {
-          var Wr, or;
-          null === (Wr = rr) || void 0 === Wr || null === (or = Wr.getExtension("WEBGL_lose_context")) || void 0 === or || or.loseContext()
+          var tf, If;
+          null === (tf = ff) || void 0 === tf || null === (If = tf.getExtension("WEBGL_lose_context")) || void 0 === If || If.loseContext()
         } catch {}
       }
     }
 
-    function Zr() {
-      "hidden" === document.visibilityState && (xr = !1, document.removeEventListener("visibilitychange", Zr))
+    function nf() {
+      "hidden" === document.visibilityState && (ef = !1, document.removeEventListener("visibilitychange", nf))
     }
 
-    function dr() {
-      xr || "visible" !== document.visibilityState || !(0, mr.q)() && !Vr() || (xr = !0, document.addEventListener("visibilitychange", Zr))
+    function Ef() {
+      ef || "visible" !== document.visibilityState || !(0, bf.s)() && !Lf() || (ef = !0, document.addEventListener("visibilitychange", nf))
     }
 
-    function Rr() {
-      return xr || Vr()
+    function af() {
+      return ef || Lf()
     }
   },
-  8845: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ar,
-      c: () => fr,
-      f: () => Fr,
-      j: () => Qr
+  8767: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Qf,
+      d: () => Yf,
+      g: () => Kf,
+      k: () => kf
     });
-    var mr = or(8851);
-    const xr = 8,
-      Vr = 3,
-      Zr = 1,
-      dr = 2,
-      Rr = 4,
-      gr = 8,
-      Xr = 16,
-      nr = 32,
-      Sr = 64,
-      Er = 128,
-      Br = 256,
-      Nr = 512,
-      Ur = 1024,
-      zr = 2048,
-      Dr = 16384,
-      pr = 32768,
-      Kr = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", mr.l, mr.k];
+    var bf = If(8776);
+    const ef = 8,
+      Lf = 3,
+      nf = 1,
+      Ef = 2,
+      af = 4,
+      df = 8,
+      sf = 16,
+      Df = 32,
+      zf = 64,
+      uf = 128,
+      Xf = 256,
+      of = 512,
+      Cf = 1024,
+      wf = 2048,
+      Uf = 16384,
+      Jf = 32768,
+      rf = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", bf.k, bf.i];
 
-    function Lr(rr) {
-      if (!rr) return 0;
-      const Wr = Kr.indexOf(rr);
-      if (Wr <= 0) throw new Error(`"${rr}" is not a shader pack hook function`);
-      return Wr
+    function Tf(ff) {
+      if (!ff) return 0;
+      const tf = rf.indexOf(ff);
+      if (tf <= 0) throw new Error(`"${ff}" is not a shader pack hook function`);
+      return tf
     }
 
-    function lr(rr) {
-      if (0 === rr) return null;
-      const Wr = Kr[rr];
-      if (void 0 === Wr) throw new Error(`${rr} is not a shader pack hook function id`);
-      return Wr
+    function Of(ff) {
+      if (0 === ff) return null;
+      const tf = rf[ff];
+      if (void 0 === tf) throw new Error(`${ff} is not a shader pack hook function id`);
+      return tf
     }
 
-    function Qr(rr) {
-      const Wr = mr.c.length;
+    function kf(ff) {
+      const tf = bf.c.length;
       return {
-        strict: rr >= Wr,
-        program: mr.c[rr % Wr]
+        strict: ff >= tf,
+        program: bf.c[ff % tf]
       }
     }
 
-    function Fr(rr) {
-      return Number(rr.strict) * mr.c.length + mr.c.indexOf(rr.program)
+    function Kf(ff) {
+      return Number(ff.strict) * bf.c.length + bf.c.indexOf(ff.program)
     }
 
-    function ar(rr) {
-      return "" === rr ? [] : rr.split(" ")
+    function lf(ff) {
+      return "" === ff ? [] : ff.split(" ")
     }
 
-    function Cr(rr) {
-      if (null === rr) return 0;
-      if (rr === mr.l) return Br;
-      if (rr === mr.k) return Nr;
-      throw new Error(`"${rr}" is not what bloxdSky calls`)
+    function Bf(ff) {
+      if (null === ff) return 0;
+      if (ff === bf.k) return Xf;
+      if (ff === bf.i) return of;
+      throw new Error(`"${ff}" is not what bloxdSky calls`)
     }
 
-    function Ar(rr) {
-      const Wr = {
-        variantFlags: new Uint16Array(xr),
-        hooks: new Uint8Array(xr * Vr),
-        moduleCodes: Array(xr).fill(""),
-        reads: Array(2 * xr).fill("")
+    function Qf(ff) {
+      const tf = {
+        variantFlags: new Uint16Array(ef),
+        hooks: new Uint8Array(ef * Lf),
+        moduleCodes: Array(ef).fill(""),
+        reads: Array(2 * ef).fill("")
       };
-      for (const or of rr) {
-        const rr = Fr(or.key),
-          mr = (rr, Wr) => null === or.hooks.surface || or.reads.fragment.includes(rr) ? 0 : Wr;
-        Wr.variantFlags[rr] = (or.sceneDepth ? Zr : 0) | (or.movesVertices ? dr : 0) | (or.sunShadow ? Rr : 0) | (or.airShadow ? gr : 0) | (or.discards ? Xr : 0) | mr("localPosition", nr) | mr("enchantSpeed", Sr) | mr("enchantTier", Er) | Cr(or.sky) | (or.noise ? Ur : 0) | (or.stars ? zr : 0) | (or.texel ? Dr : 0) | (or.skyCells ? pr : 0), Wr.hooks[rr * Vr] = Lr(or.hooks.vertex), Wr.hooks[rr * Vr + 1] = Lr(or.hooks.surface), Wr.hooks[rr * Vr + 2] = Lr(or.hooks.light), Wr.moduleCodes[rr] = or.moduleCode, Wr.reads[2 * rr] = or.reads.vertex.join(" "), Wr.reads[2 * rr + 1] = or.reads.fragment.join(" ")
+      for (const If of ff) {
+        const ff = Kf(If.key),
+          bf = (ff, tf) => null === If.hooks.surface || If.reads.fragment.includes(ff) ? 0 : tf;
+        tf.variantFlags[ff] = (If.sceneDepth ? nf : 0) | (If.movesVertices ? Ef : 0) | (If.sunShadow ? af : 0) | (If.airShadow ? df : 0) | (If.discards ? sf : 0) | bf("localPosition", Df) | bf("enchantSpeed", zf) | bf("enchantTier", uf) | Bf(If.sky) | (If.noise ? Cf : 0) | (If.stars ? wf : 0) | (If.texel ? Uf : 0) | (If.skyCells ? Jf : 0), tf.hooks[ff * Lf] = Tf(If.hooks.vertex), tf.hooks[ff * Lf + 1] = Tf(If.hooks.surface), tf.hooks[ff * Lf + 2] = Tf(If.hooks.light), tf.moduleCodes[ff] = If.moduleCode, tf.reads[2 * ff] = If.reads.vertex.join(" "), tf.reads[2 * ff + 1] = If.reads.fragment.join(" ")
       }
-      if (rr.some((rr => void 0 !== rr.retryModuleCode))) {
-        const or = Array(xr).fill("");
-        for (const Wr of rr) or[Fr(Wr.key)] = Wr.retryModuleCode ?? "";
-        Wr.moduleCodes.push(...or)
+      if (ff.some((ff => void 0 !== ff.retryModuleCode))) {
+        const If = Array(ef).fill("");
+        for (const tf of ff) If[Kf(tf.key)] = tf.retryModuleCode ?? "";
+        tf.moduleCodes.push(...If)
       }
-      return Wr
+      return tf
     }
 
-    function fr(rr) {
+    function Yf(ff) {
       const {
-        hooks: Wr,
-        moduleCodes: or,
-        reads: nr
-      } = rr;
-      return Array.from(rr.variantFlags, ((rr, Sr) => {
-        const Er = Sr * Vr,
-          Kr = or[xr + Sr];
+        hooks: tf,
+        moduleCodes: If,
+        reads: Df
+      } = ff;
+      return Array.from(ff.variantFlags, ((ff, zf) => {
+        const uf = zf * Lf,
+          rf = If[ef + zf];
         return {
-          key: Qr(Sr),
+          key: kf(zf),
           hooks: {
-            vertex: lr(Wr[Er]),
-            surface: lr(Wr[Er + 1]),
-            light: lr(Wr[Er + 2])
+            vertex: Of(tf[uf]),
+            surface: Of(tf[uf + 1]),
+            light: Of(tf[uf + 2])
           },
-          moduleCode: or[Sr],
-          sceneDepth: 0 !== (rr & Zr),
-          sunShadow: 0 !== (rr & Rr),
-          airShadow: 0 !== (rr & gr),
-          movesVertices: 0 !== (rr & dr),
-          discards: 0 !== (rr & Xr),
-          sky: 0 !== (rr & Br) ? mr.l : 0 !== (rr & Nr) ? mr.k : null,
-          noise: 0 !== (rr & Ur),
-          stars: 0 !== (rr & zr),
-          texel: 0 !== (rr & Dr),
-          skyCells: 0 !== (rr & pr),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(or[Sr]),
+          moduleCode: If[zf],
+          sceneDepth: 0 !== (ff & nf),
+          sunShadow: 0 !== (ff & af),
+          airShadow: 0 !== (ff & df),
+          movesVertices: 0 !== (ff & Ef),
+          discards: 0 !== (ff & sf),
+          sky: 0 !== (ff & Xf) ? bf.k : 0 !== (ff & of) ? bf.i : null,
+          noise: 0 !== (ff & Cf),
+          stars: 0 !== (ff & wf),
+          texel: 0 !== (ff & Uf),
+          skyCells: 0 !== (ff & Jf),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(If[zf]),
           reads: {
-            vertex: ar(nr[2 * Sr]),
-            fragment: ar(nr[2 * Sr + 1])
+            vertex: lf(Df[2 * zf]),
+            fragment: lf(Df[2 * zf + 1])
           },
-          ...Kr ? {
-            retryModuleCode: Kr
+          ...rf ? {
+            retryModuleCode: rf
           } : {}
         }
       }))
     }
   },
-  39920: (rr, Wr, or) => {
-    or.d(Wr, {
-      A: () => Rr,
-      B: () => Zr,
-      D: () => pr,
-      E: () => Ur,
-      H: () => zr,
-      I: () => Dr,
-      c: () => xr,
-      d: () => mr,
-      g: () => Nr,
-      h: () => Er,
-      k: () => Kr,
-      o: () => Xr,
-      s: () => nr,
-      t: () => Vr,
-      v: () => gr,
-      y: () => dr
+  39922: (ff, tf, If) => {
+    If.d(tf, {
+      B: () => Ef,
+      E: () => af,
+      H: () => nf,
+      K: () => Jf,
+      N: () => Cf,
+      O: () => wf,
+      R: () => Uf,
+      d: () => ef,
+      e: () => bf,
+      g: () => of,
+      k: () => uf,
+      o: () => rf,
+      p: () => sf,
+      q: () => Df,
+      t: () => Lf,
+      x: () => df
     });
-    const mr = 3,
-      xr = 0,
-      Vr = 1,
-      Zr = 2,
-      dr = {
+    const bf = 3,
+      ef = 0,
+      Lf = 1,
+      nf = 2,
+      Ef = {
         uniform: 3,
-        HS: 4,
+        hD: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      Rr = 10,
-      gr = {
+      af = 10,
+      df = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      Xr = {
+      sf = {
         texture: 14,
         sampler: 15
       },
-      nr = 256,
-      Sr = "BloxdPackInputs",
-      Er = "bloxdPackInputs",
-      Br = [{
+      Df = 256,
+      zf = "BloxdPackInputs",
+      uf = "bloxdPackInputs",
+      Xf = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4990,132 +4990,132 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Nr = 80;
+      of = 80;
 
-    function Ur() {
-      const rr = Br.map((rr => {
+    function Cf() {
+      const ff = Xf.map((ff => {
           let {
-            name: Wr,
-            type: or
-          } = rr;
-          return `    ${Wr}: ${or},\n`
+            name: tf,
+            type: If
+          } = ff;
+          return `    ${tf}: ${If},\n`
         })).join(""),
-        Wr = `@group(${mr})`,
-        or = Xr;
-      return `struct ${Sr} {\n${rr}}\n${Wr} @binding(${xr}) var<uniform> ${Er}: ${Sr};\n${Wr} @binding(${or.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Wr} @binding(${or.sampler}) var bloxdNoiseSampler: sampler;\n`
+        tf = `@group(${bf})`,
+        If = sf;
+      return `struct ${zf} {\n${ff}}\n${tf} @binding(${ef}) var<uniform> ${uf}: ${zf};\n${tf} @binding(${If.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${tf} @binding(${If.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function zr() {
-      const rr = new Uint8Array(nr * nr * 4);
-      for (let Wr = 0; Wr < rr.length; Wr++) {
-        let or = Wr ^ Wr >>> 16;
-        or = Math.imul(or, 2146121005), or ^= or >>> 15, or = Math.imul(or, 2221713035), rr[Wr] = (or ^ or >>> 16) >>> 24
+    function wf() {
+      const ff = new Uint8Array(Df * Df * 4);
+      for (let tf = 0; tf < ff.length; tf++) {
+        let If = tf ^ tf >>> 16;
+        If = Math.imul(If, 2146121005), If ^= If >>> 15, If = Math.imul(If, 2221713035), ff[tf] = (If ^ If >>> 16) >>> 24
       }
-      return rr
+      return ff
     }
 
-    function Dr(rr, Wr) {
-      const or = new DataView(rr, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Nr),
-        [mr, xr, Vr, Zr, dr, Rr] = Br;
-      or.setFloat32(mr.offset, Wr.seconds, !0), or.setUint32(xr.offset, Wr.lit ? 1 : 0, !0);
-      for (let gr = 0; gr < 3; gr++) or.setInt32(Vr.offset + 4 * gr, Wr.renderOffset[gr], !0), or.setFloat32(Zr.offset + 4 * gr, Wr.sunDirection[gr], !0), or.setFloat32(dr.offset + 4 * gr, Wr.eyePosition[gr], !0), or.setFloat32(Rr.offset + 4 * gr, Wr.shadowDirection[gr], !0)
+    function Uf(ff, tf) {
+      const If = new DataView(ff, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, of),
+        [bf, ef, Lf, nf, Ef, af] = Xf;
+      If.setFloat32(bf.offset, tf.seconds, !0), If.setUint32(ef.offset, tf.lit ? 1 : 0, !0);
+      for (let df = 0; df < 3; df++) If.setInt32(Lf.offset + 4 * df, tf.renderOffset[df], !0), If.setFloat32(nf.offset + 4 * df, tf.sunDirection[df], !0), If.setFloat32(Ef.offset + 4 * df, tf.eyePosition[df], !0), If.setFloat32(af.offset + 4 * df, tf.shadowDirection[df], !0)
     }
 
-    function pr(rr) {
-      const Wr = new Uint32Array(Math.max(1, rr.length));
-      return rr.forEach(((rr, or) => {
+    function Jf(ff) {
+      const tf = new Uint32Array(Math.max(1, ff.length));
+      return ff.forEach(((ff, If) => {
         let {
-          id: mr,
-          rotation: xr
-        } = rr;
-        Wr[or] = 65535 & mr | (3 & xr) << 16
-      })), Wr
+          id: bf,
+          rotation: ef
+        } = ff;
+        tf[If] = 65535 & bf | (3 & ef) << 16
+      })), tf
     }
-    const Kr = {
+    const rf = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  8851: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      g: () => Vr,
-      k: () => Zr,
-      l: () => xr,
-      o: () => gr,
-      r: () => Xr,
-      s: () => dr,
-      v: () => Rr
+  8776: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      e: () => Lf,
+      i: () => nf,
+      k: () => ef,
+      n: () => df,
+      p: () => sf,
+      t: () => Ef,
+      w: () => af
     });
-    const mr = ["terrain", "liquid", "model", "sky"],
-      xr = "bloxdSkyLight",
-      Vr = "bloxdSky",
-      Zr = "bloxdDefaultSkyLight";
+    const bf = ["terrain", "liquid", "model", "sky"],
+      ef = "bloxdSkyLight",
+      Lf = "bloxdSky",
+      nf = "bloxdDefaultSkyLight";
 
-    function dr() {
-      const rr = [];
-      for (const Wr of [!1, !0])
-        for (const or of mr) rr.push({
-          strict: Wr,
-          program: or
+    function Ef() {
+      const ff = [];
+      for (const tf of [!1, !0])
+        for (const If of bf) ff.push({
+          strict: tf,
+          program: If
         });
-      return rr
+      return ff
     }
 
-    function Rr(rr) {
-      return `${rr.strict?"strict":"allow"}.${rr.program}`
+    function af(ff) {
+      return `${ff.strict?"strict":"allow"}.${ff.program}`
     }
 
-    function gr(rr) {
-      return !rr.hooks.vertex && !rr.hooks.surface && !rr.hooks.light
+    function df(ff) {
+      return !ff.hooks.vertex && !ff.hooks.surface && !ff.hooks.light
     }
 
-    function Xr(rr, Wr) {
-      return "off" !== Wr && (null === rr || rr.some((rr => rr.key.strict === ("strict" === Wr) && !gr(rr))))
+    function sf(ff, tf) {
+      return "off" !== tf && (null === ff || ff.some((ff => ff.key.strict === ("strict" === tf) && !df(ff))))
     }
   },
-  39962: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr,
-      e: () => Vr,
-      h: () => Rr,
-      i: () => Zr,
-      m: () => xr
+  39961: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      g: () => Lf,
+      j: () => af,
+      k: () => nf,
+      m: () => ef
     });
-    const mr = /^alloc_failed (\d+) bytes$/;
+    const bf = /^alloc_failed (\d+) bytes$/;
 
-    function xr(rr, Wr) {
-      return Vr(rr, Wr) ? `trap=alloc_failed ${Wr} bytes` : `trap=${rr}`
+    function ef(ff, tf) {
+      return Lf(ff, tf) ? `trap=alloc_failed ${tf} bytes` : `trap=${ff}`
     }
 
-    function Vr(rr, Wr) {
-      return "unreachable" === rr && Wr > 0
+    function Lf(ff, tf) {
+      return "unreachable" === ff && tf > 0
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = function(rr) {
-        return rr instanceof WebAssembly.RuntimeError ? /unreachable/i.test(rr.message) ? "unreachable" : /out of bounds/i.test(rr.message) ? "out_of_bounds" : "runtime_error" : (rr instanceof RangeError || rr instanceof Error && "InternalError" === rr.name) && /call stack|recursion/i.test(rr.message) ? "stack_overflow" : "js_error"
-      }(rr);
-      if ("unreachable" !== mr) return {
-        kind: mr,
+    function nf(ff, tf, If) {
+      const bf = function(ff) {
+        return ff instanceof WebAssembly.RuntimeError ? /unreachable/i.test(ff.message) ? "unreachable" : /out of bounds/i.test(ff.message) ? "out_of_bounds" : "runtime_error" : (ff instanceof RangeError || ff instanceof Error && "InternalError" === ff.name) && /call stack|recursion/i.test(ff.message) ? "stack_overflow" : "js_error"
+      }(ff);
+      if ("unreachable" !== bf) return {
+        kind: bf,
         panic: null,
         refusedBytes: 0
       };
-      const xr = Wr(),
-        Vr = or();
+      const ef = tf(),
+        Lf = If();
       return {
-        kind: mr,
-        panic: Vr > 0 ? null : xr,
-        refusedBytes: Vr
+        kind: bf,
+        panic: Lf > 0 ? null : ef,
+        refusedBytes: Lf
       }
     }
-    const dr = 300;
+    const Ef = 300;
 
-    function Rr(rr) {
-      return rr.replace(/\s*\n\s*/g, " / ").slice(0, dr)
+    function af(ff) {
+      return ff.replace(/\s*\n\s*/g, " / ").slice(0, Ef)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,1603 +1,1597 @@
-/*! For license information please see u5xdw.298.cf3e1c83.chunk.js.LICENSE.txt */
+/*! For license information please see b4ruis.298.f84e5fcb.chunk.js.LICENSE.txt */
 export const id = 298;
 export const ids = [298];
 export const modules = {
-  43200: rr => {
-    rr.exports = function(rr) {
-      return null != rr && null != rr.constructor && "function" === typeof rr.constructor.isBuffer && rr.constructor.isBuffer(rr)
+  43219: ff => {
+    ff.exports = function(ff) {
+      return null != ff && null != ff.constructor && "function" === typeof ff.constructor.isBuffer && ff.constructor.isBuffer(ff)
     }
   },
-  43181: (rr, Wr, or) => {
-    var mr = or(43189),
-      xr = or(43191),
-      Vr = or(43200);
-    or.g.__TYPEDARRAY_POOL || (or.g.__TYPEDARRAY_POOL = {
-      UINT8: xr([32, 0]),
-      UINT16: xr([32, 0]),
-      UINT32: xr([32, 0]),
-      INT8: xr([32, 0]),
-      INT16: xr([32, 0]),
-      INT32: xr([32, 0]),
-      FLOAT: xr([32, 0]),
-      DOUBLE: xr([32, 0]),
-      DATA: xr([32, 0]),
-      UINT8C: xr([32, 0]),
-      BUFFER: xr([32, 0])
+  43203: (ff, tf, If) => {
+    var bf = If(43207),
+      ef = If(43214),
+      Lf = If(43219);
+    If.g.__TYPEDARRAY_POOL || (If.g.__TYPEDARRAY_POOL = {
+      UINT8: ef([32, 0]),
+      UINT16: ef([32, 0]),
+      UINT32: ef([32, 0]),
+      INT8: ef([32, 0]),
+      INT16: ef([32, 0]),
+      INT32: ef([32, 0]),
+      FLOAT: ef([32, 0]),
+      DOUBLE: ef([32, 0]),
+      DATA: ef([32, 0]),
+      UINT8C: ef([32, 0]),
+      BUFFER: ef([32, 0])
     });
-    var Zr = "undefined" !== typeof Uint8ClampedArray,
-      dr = or.g.__TYPEDARRAY_POOL;
-    dr.UINT8C || (dr.UINT8C = xr([32, 0])), dr.BUFFER || (dr.BUFFER = xr([32, 0]));
-    var Rr = dr.DATA,
-      gr = dr.BUFFER;
+    var nf = "undefined" !== typeof Uint8ClampedArray,
+      Ef = If.g.__TYPEDARRAY_POOL;
+    Ef.UINT8C || (Ef.UINT8C = ef([32, 0])), Ef.BUFFER || (Ef.BUFFER = ef([32, 0]));
+    var af = Ef.DATA,
+      df = Ef.BUFFER;
 
-    function Xr(rr) {
-      if (rr) {
-        var Wr = rr.length || rr.byteLength,
-          or = mr.log2(Wr);
-        Rr[or].push(rr)
+    function sf(ff) {
+      if (ff) {
+        var tf = ff.length || ff.byteLength,
+          If = bf.log2(tf);
+        af[If].push(ff)
       }
     }
 
-    function nr(rr) {
-      rr = mr.nextPow2(rr);
-      var Wr = mr.log2(rr),
-        or = Rr[Wr];
-      return or.length > 0 ? or.pop() : new ArrayBuffer(rr)
+    function Df(ff) {
+      ff = bf.nextPow2(ff);
+      var tf = bf.log2(ff),
+        If = af[tf];
+      return If.length > 0 ? If.pop() : new ArrayBuffer(ff)
     }
 
-    function Sr(rr) {
-      return new Uint8Array(nr(rr), 0, rr)
+    function zf(ff) {
+      return new Uint8Array(Df(ff), 0, ff)
     }
 
-    function Er(rr) {
-      return new Uint16Array(nr(2 * rr), 0, rr)
+    function uf(ff) {
+      return new Uint16Array(Df(2 * ff), 0, ff)
     }
 
-    function Br(rr) {
-      return new Uint32Array(nr(4 * rr), 0, rr)
+    function Xf(ff) {
+      return new Uint32Array(Df(4 * ff), 0, ff)
     }
 
-    function Nr(rr) {
-      return new Int8Array(nr(rr), 0, rr)
+    function of(ff) {
+      return new Int8Array(Df(ff), 0, ff)
     }
 
-    function Ur(rr) {
-      return new Int16Array(nr(2 * rr), 0, rr)
+    function Cf(ff) {
+      return new Int16Array(Df(2 * ff), 0, ff)
     }
 
-    function zr(rr) {
-      return new Int32Array(nr(4 * rr), 0, rr)
+    function wf(ff) {
+      return new Int32Array(Df(4 * ff), 0, ff)
     }
 
-    function Dr(rr) {
-      return new Float32Array(nr(4 * rr), 0, rr)
+    function Uf(ff) {
+      return new Float32Array(Df(4 * ff), 0, ff)
     }
 
-    function pr(rr) {
-      return new Float64Array(nr(8 * rr), 0, rr)
+    function Jf(ff) {
+      return new Float64Array(Df(8 * ff), 0, ff)
     }
 
-    function Kr(rr) {
-      return Zr ? new Uint8ClampedArray(nr(rr), 0, rr) : Sr(rr)
+    function rf(ff) {
+      return nf ? new Uint8ClampedArray(Df(ff), 0, ff) : zf(ff)
     }
 
-    function Lr(rr) {
-      return new DataView(nr(rr), 0, rr)
+    function Tf(ff) {
+      return new DataView(Df(ff), 0, ff)
     }
-    Wr.free = function(rr) {
-      if (Vr(rr)) gr[mr.log2(rr.length)].push(rr);
+    tf.free = function(ff) {
+      if (Lf(ff)) df[bf.log2(ff.length)].push(ff);
       else {
-        if ("[object ArrayBuffer]" !== Object.prototype.toString.call(rr) && (rr = rr.buffer), !rr) return;
-        var Wr = rr.length || rr.byteLength,
-          or = 0 | mr.log2(Wr);
-        Rr[or].push(rr)
+        if ("[object ArrayBuffer]" !== Object.prototype.toString.call(ff) && (ff = ff.buffer), !ff) return;
+        var tf = ff.length || ff.byteLength,
+          If = 0 | bf.log2(tf);
+        af[If].push(ff)
       }
-    }, Wr.freeUint8 = Wr.freeUint16 = Wr.freeUint32 = Wr.freeInt8 = Wr.freeInt16 = Wr.freeInt32 = Wr.freeFloat32 = Wr.freeFloat = Wr.freeFloat64 = Wr.freeDouble = Wr.freeUint8Clamped = Wr.freeDataView = function(rr) {
-      Xr(rr.buffer)
-    }, Wr.freeArrayBuffer = Xr, Wr.freeBuffer = function(rr) {
-      gr[mr.log2(rr.length)].push(rr)
-    }, Wr.malloc = function(rr, Wr) {
-      if (void 0 === Wr || "arraybuffer" === Wr) return nr(rr);
-      switch (Wr) {
+    }, tf.freeUint8 = tf.freeUint16 = tf.freeUint32 = tf.freeInt8 = tf.freeInt16 = tf.freeInt32 = tf.freeFloat32 = tf.freeFloat = tf.freeFloat64 = tf.freeDouble = tf.freeUint8Clamped = tf.freeDataView = function(ff) {
+      sf(ff.buffer)
+    }, tf.freeArrayBuffer = sf, tf.freeBuffer = function(ff) {
+      df[bf.log2(ff.length)].push(ff)
+    }, tf.malloc = function(ff, tf) {
+      if (void 0 === tf || "arraybuffer" === tf) return Df(ff);
+      switch (tf) {
         case "uint8":
-          return Sr(rr);
+          return zf(ff);
         case "uint16":
-          return Er(rr);
+          return uf(ff);
         case "uint32":
-          return Br(rr);
+          return Xf(ff);
         case "int8":
-          return Nr(rr);
+          return of(ff);
         case "int16":
-          return Ur(rr);
+          return Cf(ff);
         case "int32":
-          return zr(rr);
+          return wf(ff);
         case "float":
         case "float32":
-          return Dr(rr);
+          return Uf(ff);
         case "double":
         case "float64":
-          return pr(rr);
+          return Jf(ff);
         case "uint8_clamped":
-          return Kr(rr);
+          return rf(ff);
         case "buffer":
           throw "Buffer not supported";
         case "data":
         case "dataview":
-          return Lr(rr);
+          return Tf(ff);
         default:
           return null
       }
       return null
-    }, Wr.mallocArrayBuffer = nr, Wr.mallocUint8 = Sr, Wr.mallocUint16 = Er, Wr.mallocUint32 = Br, Wr.mallocInt8 = Nr, Wr.mallocInt16 = Ur, Wr.mallocInt32 = zr, Wr.mallocFloat32 = Wr.mallocFloat = Dr, Wr.mallocFloat64 = Wr.mallocDouble = pr, Wr.mallocUint8Clamped = Kr, Wr.mallocDataView = Lr, Wr.clearCache = function() {
-      for (var rr = 0; rr < 32; ++rr) dr.UINT8[rr].length = 0, dr.UINT16[rr].length = 0, dr.UINT32[rr].length = 0, dr.INT8[rr].length = 0, dr.INT16[rr].length = 0, dr.INT32[rr].length = 0, dr.FLOAT[rr].length = 0, dr.DOUBLE[rr].length = 0, dr.UINT8C[rr].length = 0, Rr[rr].length = 0, gr[rr].length = 0
+    }, tf.mallocArrayBuffer = Df, tf.mallocUint8 = zf, tf.mallocUint16 = uf, tf.mallocUint32 = Xf, tf.mallocInt8 = of, tf.mallocInt16 = Cf, tf.mallocInt32 = wf, tf.mallocFloat32 = tf.mallocFloat = Uf, tf.mallocFloat64 = tf.mallocDouble = Jf, tf.mallocUint8Clamped = rf, tf.mallocDataView = Tf, tf.clearCache = function() {
+      for (var ff = 0; ff < 32; ++ff) Ef.UINT8[ff].length = 0, Ef.UINT16[ff].length = 0, Ef.UINT32[ff].length = 0, Ef.INT8[ff].length = 0, Ef.INT16[ff].length = 0, Ef.INT32[ff].length = 0, Ef.FLOAT[ff].length = 0, Ef.DOUBLE[ff].length = 0, Ef.UINT8C[ff].length = 0, af[ff].length = 0, df[ff].length = 0
     }
   },
-  43189: (rr, Wr) => {
-    function or(rr) {
-      var Wr = 32;
-      return (rr &= -rr) && Wr--, 65535 & rr && (Wr -= 16), 16711935 & rr && (Wr -= 8), 252645135 & rr && (Wr -= 4), 858993459 & rr && (Wr -= 2), 1431655765 & rr && (Wr -= 1), Wr
+  43207: (ff, tf) => {
+    function If(ff) {
+      var tf = 32;
+      return (ff &= -ff) && tf--, 65535 & ff && (tf -= 16), 16711935 & ff && (tf -= 8), 252645135 & ff && (tf -= 4), 858993459 & ff && (tf -= 2), 1431655765 & ff && (tf -= 1), tf
     }
-    Wr.INT_BITS = 32, Wr.INT_MAX = 2147483647, Wr.INT_MIN = -1 << 31, Wr.sign = function(rr) {
-      return (rr > 0) - (rr < 0)
-    }, Wr.abs = function(rr) {
-      var Wr = rr >> 31;
-      return (rr ^ Wr) - Wr
-    }, Wr.min = function(rr, Wr) {
-      return Wr ^ (rr ^ Wr) & -(rr < Wr)
-    }, Wr.max = function(rr, Wr) {
-      return rr ^ (rr ^ Wr) & -(rr < Wr)
-    }, Wr.isPow2 = function(rr) {
-      return !(rr & rr - 1) && !!rr
-    }, Wr.log2 = function(rr) {
-      var Wr, or;
-      return Wr = (rr > 65535) << 4, Wr |= or = ((rr >>>= Wr) > 255) << 3, Wr |= or = ((rr >>>= or) > 15) << 2, (Wr |= or = ((rr >>>= or) > 3) << 1) | (rr >>>= or) >> 1
-    }, Wr.log10 = function(rr) {
-      return rr >= 1e9 ? 9 : rr >= 1e8 ? 8 : rr >= 1e7 ? 7 : rr >= 1e6 ? 6 : rr >= 1e5 ? 5 : rr >= 1e4 ? 4 : rr >= 1e3 ? 3 : rr >= 100 ? 2 : rr >= 10 ? 1 : 0
-    }, Wr.popCount = function(rr) {
-      return 16843009 * ((rr = (858993459 & (rr -= rr >>> 1 & 1431655765)) + (rr >>> 2 & 858993459)) + (rr >>> 4) & 252645135) >>> 24
-    }, Wr.countTrailingZeros = or, Wr.nextPow2 = function(rr) {
-      return rr += 0 === rr, --rr, rr |= rr >>> 1, rr |= rr >>> 2, rr |= rr >>> 4, rr |= rr >>> 8, (rr |= rr >>> 16) + 1
-    }, Wr.prevPow2 = function(rr) {
-      return rr |= rr >>> 1, rr |= rr >>> 2, rr |= rr >>> 4, rr |= rr >>> 8, (rr |= rr >>> 16) - (rr >>> 1)
-    }, Wr.parity = function(rr) {
-      return rr ^= rr >>> 16, rr ^= rr >>> 8, rr ^= rr >>> 4, 27030 >>> (rr &= 15) & 1
+    tf.INT_BITS = 32, tf.INT_MAX = 2147483647, tf.INT_MIN = -1 << 31, tf.sign = function(ff) {
+      return (ff > 0) - (ff < 0)
+    }, tf.abs = function(ff) {
+      var tf = ff >> 31;
+      return (ff ^ tf) - tf
+    }, tf.min = function(ff, tf) {
+      return tf ^ (ff ^ tf) & -(ff < tf)
+    }, tf.max = function(ff, tf) {
+      return ff ^ (ff ^ tf) & -(ff < tf)
+    }, tf.isPow2 = function(ff) {
+      return !(ff & ff - 1) && !!ff
+    }, tf.log2 = function(ff) {
+      var tf, If;
+      return tf = (ff > 65535) << 4, tf |= If = ((ff >>>= tf) > 255) << 3, tf |= If = ((ff >>>= If) > 15) << 2, (tf |= If = ((ff >>>= If) > 3) << 1) | (ff >>>= If) >> 1
+    }, tf.log10 = function(ff) {
+      return ff >= 1e9 ? 9 : ff >= 1e8 ? 8 : ff >= 1e7 ? 7 : ff >= 1e6 ? 6 : ff >= 1e5 ? 5 : ff >= 1e4 ? 4 : ff >= 1e3 ? 3 : ff >= 100 ? 2 : ff >= 10 ? 1 : 0
+    }, tf.popCount = function(ff) {
+      return 16843009 * ((ff = (858993459 & (ff -= ff >>> 1 & 1431655765)) + (ff >>> 2 & 858993459)) + (ff >>> 4) & 252645135) >>> 24
+    }, tf.countTrailingZeros = If, tf.nextPow2 = function(ff) {
+      return ff += 0 === ff, --ff, ff |= ff >>> 1, ff |= ff >>> 2, ff |= ff >>> 4, ff |= ff >>> 8, (ff |= ff >>> 16) + 1
+    }, tf.prevPow2 = function(ff) {
+      return ff |= ff >>> 1, ff |= ff >>> 2, ff |= ff >>> 4, ff |= ff >>> 8, (ff |= ff >>> 16) - (ff >>> 1)
+    }, tf.parity = function(ff) {
+      return ff ^= ff >>> 16, ff ^= ff >>> 8, ff ^= ff >>> 4, 27030 >>> (ff &= 15) & 1
     };
-    var mr = new Array(256);
-    ! function(rr) {
-      for (var Wr = 0; Wr < 256; ++Wr) {
-        var or = Wr,
-          mr = Wr,
-          xr = 7;
-        for (or >>>= 1; or; or >>>= 1) mr <<= 1, mr |= 1 & or, --xr;
-        rr[Wr] = mr << xr & 255
+    var bf = new Array(256);
+    ! function(ff) {
+      for (var tf = 0; tf < 256; ++tf) {
+        var If = tf,
+          bf = tf,
+          ef = 7;
+        for (If >>>= 1; If; If >>>= 1) bf <<= 1, bf |= 1 & If, --ef;
+        ff[tf] = bf << ef & 255
       }
-    }(mr), Wr.reverse = function(rr) {
-      return mr[255 & rr] << 24 | mr[rr >>> 8 & 255] << 16 | mr[rr >>> 16 & 255] << 8 | mr[rr >>> 24 & 255]
-    }, Wr.interleave2 = function(rr, Wr) {
-      return (rr = 1431655765 & ((rr = 858993459 & ((rr = 252645135 & ((rr = 16711935 & ((rr &= 65535) | rr << 8)) | rr << 4)) | rr << 2)) | rr << 1)) | (Wr = 1431655765 & ((Wr = 858993459 & ((Wr = 252645135 & ((Wr = 16711935 & ((Wr &= 65535) | Wr << 8)) | Wr << 4)) | Wr << 2)) | Wr << 1)) << 1
-    }, Wr.deinterleave2 = function(rr, Wr) {
-      return (rr = 65535 & ((rr = 16711935 & ((rr = 252645135 & ((rr = 858993459 & ((rr = rr >>> Wr & 1431655765) | rr >>> 1)) | rr >>> 2)) | rr >>> 4)) | rr >>> 16)) << 16 >> 16
-    }, Wr.interleave3 = function(rr, Wr, or) {
-      return rr = 1227133513 & ((rr = 3272356035 & ((rr = 251719695 & ((rr = 4278190335 & ((rr &= 1023) | rr << 16)) | rr << 8)) | rr << 4)) | rr << 2), (rr |= (Wr = 1227133513 & ((Wr = 3272356035 & ((Wr = 251719695 & ((Wr = 4278190335 & ((Wr &= 1023) | Wr << 16)) | Wr << 8)) | Wr << 4)) | Wr << 2)) << 1) | (or = 1227133513 & ((or = 3272356035 & ((or = 251719695 & ((or = 4278190335 & ((or &= 1023) | or << 16)) | or << 8)) | or << 4)) | or << 2)) << 2
-    }, Wr.deinterleave3 = function(rr, Wr) {
-      return (rr = 1023 & ((rr = 4278190335 & ((rr = 251719695 & ((rr = 3272356035 & ((rr = rr >>> Wr & 1227133513) | rr >>> 2)) | rr >>> 4)) | rr >>> 8)) | rr >>> 16)) << 22 >> 22
-    }, Wr.nextCombination = function(rr) {
-      var Wr = rr | rr - 1;
-      return Wr + 1 | (~Wr & -~Wr) - 1 >>> or(rr) + 1
+    }(bf), tf.reverse = function(ff) {
+      return bf[255 & ff] << 24 | bf[ff >>> 8 & 255] << 16 | bf[ff >>> 16 & 255] << 8 | bf[ff >>> 24 & 255]
+    }, tf.interleave2 = function(ff, tf) {
+      return (ff = 1431655765 & ((ff = 858993459 & ((ff = 252645135 & ((ff = 16711935 & ((ff &= 65535) | ff << 8)) | ff << 4)) | ff << 2)) | ff << 1)) | (tf = 1431655765 & ((tf = 858993459 & ((tf = 252645135 & ((tf = 16711935 & ((tf &= 65535) | tf << 8)) | tf << 4)) | tf << 2)) | tf << 1)) << 1
+    }, tf.deinterleave2 = function(ff, tf) {
+      return (ff = 65535 & ((ff = 16711935 & ((ff = 252645135 & ((ff = 858993459 & ((ff = ff >>> tf & 1431655765) | ff >>> 1)) | ff >>> 2)) | ff >>> 4)) | ff >>> 16)) << 16 >> 16
+    }, tf.interleave3 = function(ff, tf, If) {
+      return ff = 1227133513 & ((ff = 3272356035 & ((ff = 251719695 & ((ff = 4278190335 & ((ff &= 1023) | ff << 16)) | ff << 8)) | ff << 4)) | ff << 2), (ff |= (tf = 1227133513 & ((tf = 3272356035 & ((tf = 251719695 & ((tf = 4278190335 & ((tf &= 1023) | tf << 16)) | tf << 8)) | tf << 4)) | tf << 2)) << 1) | (If = 1227133513 & ((If = 3272356035 & ((If = 251719695 & ((If = 4278190335 & ((If &= 1023) | If << 16)) | If << 8)) | If << 4)) | If << 2)) << 2
+    }, tf.deinterleave3 = function(ff, tf) {
+      return (ff = 1023 & ((ff = 4278190335 & ((ff = 251719695 & ((ff = 3272356035 & ((ff = ff >>> tf & 1227133513) | ff >>> 2)) | ff >>> 4)) | ff >>> 8)) | ff >>> 16)) << 22 >> 22
+    }, tf.nextCombination = function(ff) {
+      var tf = ff | ff - 1;
+      return tf + 1 | (~tf & -~tf) - 1 >>> If(ff) + 1
     }
   },
-  43174: (rr, Wr, or) => {
-    rr.exports = function(rr, Wr, or) {
+  43197: (ff, tf, If) => {
+    ff.exports = function(ff, tf, If) {
       switch (arguments.length) {
         case 1:
-          return mr = [], gr(xr = rr, xr, Xr, !0), mr;
+          return bf = [], df(ef = ff, ef, sf, !0), bf;
         case 2:
-          return "function" === typeof Wr ? gr(rr, rr, Wr, !0) : function(rr, Wr) {
-            return mr = [], gr(rr, Wr, Xr, !1), mr
-          }(rr, Wr);
+          return "function" === typeof tf ? df(ff, ff, tf, !0) : function(ff, tf) {
+            return bf = [], df(ff, tf, sf, !1), bf
+          }(ff, tf);
         case 3:
-          return gr(rr, Wr, or, !1);
+          return df(ff, tf, If, !1);
         default:
           throw new Error("box-intersect: Invalid arguments")
       }
-      var xr
+      var ef
     };
-    var mr, xr = or(43181),
-      Vr = or(43206),
-      Zr = or(43211);
+    var bf, ef = If(43203),
+      Lf = If(43221),
+      nf = If(43236);
 
-    function dr(rr, Wr) {
-      for (var or = 0; or < rr; ++or)
-        if (!(Wr[or] <= Wr[or + rr])) return !0;
+    function Ef(ff, tf) {
+      for (var If = 0; If < ff; ++If)
+        if (!(tf[If] <= tf[If + ff])) return !0;
       return !1
     }
 
-    function Rr(rr, Wr, or, mr) {
-      for (var xr = 0, Vr = 0, Zr = 0, Rr = rr.length; Zr < Rr; ++Zr) {
-        var gr = rr[Zr];
-        if (!dr(Wr, gr)) {
-          for (var Xr = 0; Xr < 2 * Wr; ++Xr) or[xr++] = gr[Xr];
-          mr[Vr++] = Zr
+    function af(ff, tf, If, bf) {
+      for (var ef = 0, Lf = 0, nf = 0, af = ff.length; nf < af; ++nf) {
+        var df = ff[nf];
+        if (!Ef(tf, df)) {
+          for (var sf = 0; sf < 2 * tf; ++sf) If[ef++] = df[sf];
+          bf[Lf++] = nf
         }
       }
-      return Vr
+      return Lf
     }
 
-    function gr(rr, Wr, or, mr) {
-      var dr = rr.length,
-        gr = Wr.length;
-      if (!(dr <= 0 || gr <= 0)) {
-        var Xr = rr[0].length >>> 1;
-        if (!(Xr <= 0)) {
-          var nr, Sr = xr.mallocDouble(2 * Xr * dr),
-            Er = xr.mallocInt32(dr);
-          if ((dr = Rr(rr, Xr, Sr, Er)) > 0) {
-            if (1 === Xr && mr) Vr.init(dr), nr = Vr.sweepComplete(Xr, or, 0, dr, Sr, Er, 0, dr, Sr, Er);
+    function df(ff, tf, If, bf) {
+      var Ef = ff.length,
+        df = tf.length;
+      if (!(Ef <= 0 || df <= 0)) {
+        var sf = ff[0].length >>> 1;
+        if (!(sf <= 0)) {
+          var Df, zf = ef.mallocDouble(2 * sf * Ef),
+            uf = ef.mallocInt32(Ef);
+          if ((Ef = af(ff, sf, zf, uf)) > 0) {
+            if (1 === sf && bf) Lf.init(Ef), Df = Lf.sweepComplete(sf, If, 0, Ef, zf, uf, 0, Ef, zf, uf);
             else {
-              var Br = xr.mallocDouble(2 * Xr * gr),
-                Nr = xr.mallocInt32(gr);
-              (gr = Rr(Wr, Xr, Br, Nr)) > 0 && (Vr.init(dr + gr), nr = 1 === Xr ? Vr.sweepBipartite(Xr, or, 0, dr, Sr, Er, 0, gr, Br, Nr) : Zr(Xr, or, mr, dr, Sr, Er, gr, Br, Nr), xr.free(Br), xr.free(Nr))
+              var Xf = ef.mallocDouble(2 * sf * df),
+                of = ef.mallocInt32(df);
+              (df = af(tf, sf, Xf, of)) > 0 && (Lf.init(Ef + df), Df = 1 === sf ? Lf.sweepBipartite(sf, If, 0, Ef, zf, uf, 0, df, Xf, of) : nf(sf, If, bf, Ef, zf, uf, df, Xf, of), ef.free(Xf), ef.free(of))
             }
-            xr.free(Sr), xr.free(Er)
+            ef.free(zf), ef.free(uf)
           }
-          return nr
+          return Df
         }
       }
     }
 
-    function Xr(rr, Wr) {
-      mr.push([rr, Wr])
+    function sf(ff, tf) {
+      bf.push([ff, tf])
     }
   },
-  43215: (rr, Wr) => {
-    var or = "d",
-      mr = "ax",
-      xr = "fp",
-      Vr = "es",
-      Zr = "rs",
-      dr = "re",
-      Rr = "rb",
-      gr = "bs",
-      Xr = "be",
-      nr = "bb",
-      Sr = [or, mr, "vv", Zr, dr, Rr, "ri", gr, Xr, nr, "bi"];
+  43238: (ff, tf) => {
+    var If = "d",
+      bf = "ax",
+      ef = "fp",
+      Lf = "es",
+      nf = "rs",
+      Ef = "re",
+      af = "rb",
+      df = "bs",
+      sf = "be",
+      Df = "bb",
+      zf = [If, bf, "vv", nf, Ef, af, "ri", df, sf, Df, "bi"];
 
-    function Er(rr) {
-      var Wr = "bruteForce" + (rr ? "Full" : "Partial"),
-        mr = [],
-        Zr = Sr.slice();
-      rr || Zr.splice(3, 0, xr);
-      var dr = ["function " + Wr + "(" + Zr.join() + "){"];
+    function uf(ff) {
+      var tf = "bruteForce" + (ff ? "Full" : "Partial"),
+        bf = [],
+        nf = zf.slice();
+      ff || nf.splice(3, 0, ef);
+      var Ef = ["function " + tf + "(" + nf.join() + "){"];
 
-      function Rr(Wr, xr) {
-        var Zr = function(rr, Wr, mr) {
-          var xr = "bruteForce" + (rr ? "Red" : "Blue") + (Wr ? "Flip" : "") + (mr ? "Full" : ""),
-            Zr = ["function ", xr, "(", Sr.join(), "){", "var ", Vr, "=2*", or, ";"],
-            dr = "for(var i=rs,rp=es*rs;i<re;++i,rp+=es){var x0=rb[ax+rp],x1=rb[ax+rp+d],xi=ri[i];",
-            Rr = "for(var j=bs,bp=es*bs;j<be;++j,bp+=es){var y0=bb[ax+bp]," + (mr ? "y1=bb[ax+bp+d]," : "") + "yi=bi[j];";
-          return rr ? Zr.push(dr, "Q", ":", Rr) : Zr.push(Rr, "Q", ":", dr), mr ? Zr.push("if(y1<x0||x1<y0)continue;") : Wr ? Zr.push("if(y0<=x0||x1<y0)continue;") : Zr.push("if(y0<x0||x1<y0)continue;"), Zr.push("for(var k=ax+1;k<d;++k){var r0=rb[k+rp],r1=rb[k+d+rp],b0=bb[k+bp],b1=bb[k+d+bp];if(r1<b0||b1<r0)continue Q;}var rv=vv("), Wr ? Zr.push("yi,xi") : Zr.push("xi,yi"), Zr.push(");if(rv!==void 0)return rv;}}}"), {
-            name: xr,
-            code: Zr.join("")
+      function af(tf, ef) {
+        var nf = function(ff, tf, bf) {
+          var ef = "bruteForce" + (ff ? "Red" : "Blue") + (tf ? "Flip" : "") + (bf ? "Full" : ""),
+            nf = ["function ", ef, "(", zf.join(), "){", "var ", Lf, "=2*", If, ";"],
+            Ef = "for(var i=rs,rp=es*rs;i<re;++i,rp+=es){var x0=rb[ax+rp],x1=rb[ax+rp+d],xi=ri[i];",
+            af = "for(var j=bs,bp=es*bs;j<be;++j,bp+=es){var y0=bb[ax+bp]," + (bf ? "y1=bb[ax+bp+d]," : "") + "yi=bi[j];";
+          return ff ? nf.push(Ef, "Q", ":", af) : nf.push(af, "Q", ":", Ef), bf ? nf.push("if(y1<x0||x1<y0)continue;") : tf ? nf.push("if(y0<=x0||x1<y0)continue;") : nf.push("if(y0<x0||x1<y0)continue;"), nf.push("for(var k=ax+1;k<d;++k){var r0=rb[k+rp],r1=rb[k+d+rp],b0=bb[k+bp],b1=bb[k+d+bp];if(r1<b0||b1<r0)continue Q;}var rv=vv("), tf ? nf.push("yi,xi") : nf.push("xi,yi"), nf.push(");if(rv!==void 0)return rv;}}}"), {
+            name: ef,
+            code: nf.join("")
           }
-        }(Wr, xr, rr);
-        mr.push(Zr.code), dr.push("return " + Zr.name + "(" + Sr.join() + ");")
+        }(tf, ef, ff);
+        bf.push(nf.code), Ef.push("return " + nf.name + "(" + zf.join() + ");")
       }
-      dr.push("if(re-rs>be-bs){"), rr ? (Rr(!0, !1), dr.push("}else{"), Rr(!1, !1)) : (dr.push("if(fp){"), Rr(!0, !0), dr.push("}else{"), Rr(!0, !1), dr.push("}}else{if(fp){"), Rr(!1, !0), dr.push("}else{"), Rr(!1, !1), dr.push("}")), dr.push("}}return " + Wr);
-      var gr = mr.join("") + dr.join("");
-      return new Function(gr)()
+      Ef.push("if(re-rs>be-bs){"), ff ? (af(!0, !1), Ef.push("}else{"), af(!1, !1)) : (Ef.push("if(fp){"), af(!0, !0), Ef.push("}else{"), af(!0, !1), Ef.push("}}else{if(fp){"), af(!1, !0), Ef.push("}else{"), af(!1, !1), Ef.push("}")), Ef.push("}}return " + tf);
+      var df = bf.join("") + Ef.join("");
+      return new Function(df)()
     }
-    Wr.partial = Er(!1), Wr.full = Er(!0)
+    tf.partial = uf(!1), tf.full = uf(!0)
   },
-  43211: (rr, Wr, or) => {
-    rr.exports = function(rr, Wr, or, Vr, Xr, Ar, fr, wr, Or) {
-      ! function(rr, Wr) {
-        var or = 8 * xr.log2(Wr + 1) * (rr + 1) | 0,
-          Vr = xr.nextPow2(Kr * or);
-        lr.length < Vr && (mr.free(lr), lr = mr.mallocInt32(Vr));
-        var Zr = xr.nextPow2(Lr * or);
-        Qr.length < Zr && (mr.free(Qr), Qr = mr.mallocDouble(Zr))
-      }(rr, Vr + fr);
-      var kr, hr = 0,
-        cr = 2 * rr;
-      Fr(hr++, 0, 0, Vr, 0, fr, or ? 16 : 0, -1 / 0, 1 / 0), or || Fr(hr++, 0, 0, fr, 0, Vr, 1, -1 / 0, 1 / 0);
-      for (; hr > 0;) {
-        var br = (hr -= 1) * Kr,
-          Gr = lr[br],
-          tr = lr[br + 1],
-          er = lr[br + 2],
-          Ir = lr[br + 3],
-          vr = lr[br + 4],
-          Mr = lr[br + 5],
-          Jr = hr * Lr,
-          qr = Qr[Jr],
-          Hr = Qr[Jr + 1],
-          ur = 1 & Mr,
-          Tr = !!(16 & Mr),
-          Yr = Xr,
-          sr = Ar,
-          yr = wr,
-          ir = Or;
-        if (ur && (Yr = wr, sr = Or, yr = Xr, ir = Ar), !(2 & Mr && tr >= (er = Ur(rr, Gr, tr, er, Yr, sr, Hr))) && !(4 & Mr && (tr = zr(rr, Gr, tr, er, Yr, sr, qr)) >= er)) {
-          var Pr = er - tr,
-            jr = vr - Ir;
-          if (Tr) {
-            if (rr * Pr * (Pr + jr) < Er) {
-              if (void 0 !== (kr = Rr.scanComplete(rr, Gr, Wr, tr, er, Yr, sr, Ir, vr, yr, ir))) return kr;
+  43236: (ff, tf, If) => {
+    ff.exports = function(ff, tf, If, Lf, sf, Qf, Yf, Af, Sf) {
+      ! function(ff, tf) {
+        var If = 8 * ef.log2(tf + 1) * (ff + 1) | 0,
+          Lf = ef.nextPow2(rf * If);
+        Of.length < Lf && (bf.free(Of), Of = bf.mallocInt32(Lf));
+        var nf = ef.nextPow2(Tf * If);
+        kf.length < nf && (bf.free(kf), kf = bf.mallocDouble(nf))
+      }(ff, Lf + Yf);
+      var Vf, jf = 0,
+        Rf = 2 * ff;
+      Kf(jf++, 0, 0, Lf, 0, Yf, If ? 16 : 0, -1 / 0, 1 / 0), If || Kf(jf++, 0, 0, Yf, 0, Lf, 1, -1 / 0, 1 / 0);
+      for (; jf > 0;) {
+        var Pf = (jf -= 1) * rf,
+          yf = Of[Pf],
+          mf = Of[Pf + 1],
+          hf = Of[Pf + 2],
+          vf = Of[Pf + 3],
+          Nf = Of[Pf + 4],
+          Gf = Of[Pf + 5],
+          Zf = jf * Tf,
+          xf = kf[Zf],
+          Mf = kf[Zf + 1],
+          Wf = 1 & Gf,
+          qf = !!(16 & Gf),
+          gf = sf,
+          pf = Qf,
+          Ff = Af,
+          Hf = Sf;
+        if (Wf && (gf = Af, pf = Sf, Ff = sf, Hf = Qf), !(2 & Gf && mf >= (hf = Cf(ff, yf, mf, hf, gf, pf, Mf))) && !(4 & Gf && (mf = wf(ff, yf, mf, hf, gf, pf, xf)) >= hf)) {
+          var ft = hf - mf,
+            tt = Nf - vf;
+          if (qf) {
+            if (ff * ft * (ft + tt) < uf) {
+              if (void 0 !== (Vf = af.scanComplete(ff, yf, tf, mf, hf, gf, pf, vf, Nf, Ff, Hf))) return Vf;
               continue
             }
           } else {
-            if (rr * Math.min(Pr, jr) < nr) {
-              if (void 0 !== (kr = Zr(rr, Gr, Wr, ur, tr, er, Yr, sr, Ir, vr, yr, ir))) return kr;
+            if (ff * Math.min(ft, tt) < Df) {
+              if (void 0 !== (Vf = nf(ff, yf, tf, Wf, mf, hf, gf, pf, vf, Nf, Ff, Hf))) return Vf;
               continue
             }
-            if (rr * Pr * jr < Sr) {
-              if (void 0 !== (kr = Rr.scanBipartite(rr, Gr, Wr, ur, tr, er, Yr, sr, Ir, vr, yr, ir))) return kr;
+            if (ff * ft * tt < zf) {
+              if (void 0 !== (Vf = af.scanBipartite(ff, yf, tf, Wf, mf, hf, gf, pf, vf, Nf, Ff, Hf))) return Vf;
               continue
             }
           }
-          var rW = Br(rr, Gr, tr, er, Yr, sr, qr, Hr);
-          if (tr < rW)
-            if (rr * (rW - tr) < nr) {
-              if (void 0 !== (kr = dr(rr, Gr + 1, Wr, tr, rW, Yr, sr, Ir, vr, yr, ir))) return kr
-            } else if (Gr === rr - 2) {
-            if (void 0 !== (kr = ur ? Rr.sweepBipartite(rr, Wr, Ir, vr, yr, ir, tr, rW, Yr, sr) : Rr.sweepBipartite(rr, Wr, tr, rW, Yr, sr, Ir, vr, yr, ir))) return kr
-          } else Fr(hr++, Gr + 1, tr, rW, Ir, vr, ur, -1 / 0, 1 / 0), Fr(hr++, Gr + 1, Ir, vr, tr, rW, 1 ^ ur, -1 / 0, 1 / 0);
-          if (rW < er) {
-            var WW = gr(rr, Gr, Ir, vr, yr, ir),
-              oW = yr[cr * WW + Gr],
-              mW = Nr(rr, Gr, WW, vr, yr, ir, oW);
-            if (mW < vr && Fr(hr++, Gr, rW, er, mW, vr, (4 | ur) + (Tr ? 16 : 0), oW, Hr), Ir < WW && Fr(hr++, Gr, rW, er, Ir, WW, (2 | ur) + (Tr ? 16 : 0), qr, oW), WW + 1 === mW) {
-              if (void 0 !== (kr = Tr ? Cr(rr, Gr, Wr, rW, er, Yr, sr, WW, yr, ir[WW]) : ar(rr, Gr, Wr, ur, rW, er, Yr, sr, WW, yr, ir[WW]))) return kr
-            } else if (WW < mW) {
-              var xW;
-              if (Tr) {
-                if (rW < (xW = Dr(rr, Gr, rW, er, Yr, sr, oW))) {
-                  var VW = Nr(rr, Gr, rW, xW, Yr, sr, oW);
-                  if (Gr === rr - 2) {
-                    if (rW < VW && void 0 !== (kr = Rr.sweepComplete(rr, Wr, rW, VW, Yr, sr, WW, mW, yr, ir))) return kr;
-                    if (VW < xW && void 0 !== (kr = Rr.sweepBipartite(rr, Wr, VW, xW, Yr, sr, WW, mW, yr, ir))) return kr
-                  } else rW < VW && Fr(hr++, Gr + 1, rW, VW, WW, mW, 16, -1 / 0, 1 / 0), VW < xW && (Fr(hr++, Gr + 1, VW, xW, WW, mW, 0, -1 / 0, 1 / 0), Fr(hr++, Gr + 1, WW, mW, VW, xW, 1, -1 / 0, 1 / 0))
+          var It = Xf(ff, yf, mf, hf, gf, pf, xf, Mf);
+          if (mf < It)
+            if (ff * (It - mf) < Df) {
+              if (void 0 !== (Vf = Ef(ff, yf + 1, tf, mf, It, gf, pf, vf, Nf, Ff, Hf))) return Vf
+            } else if (yf === ff - 2) {
+            if (void 0 !== (Vf = Wf ? af.sweepBipartite(ff, tf, vf, Nf, Ff, Hf, mf, It, gf, pf) : af.sweepBipartite(ff, tf, mf, It, gf, pf, vf, Nf, Ff, Hf))) return Vf
+          } else Kf(jf++, yf + 1, mf, It, vf, Nf, Wf, -1 / 0, 1 / 0), Kf(jf++, yf + 1, vf, Nf, mf, It, 1 ^ Wf, -1 / 0, 1 / 0);
+          if (It < hf) {
+            var bt = df(ff, yf, vf, Nf, Ff, Hf),
+              et = Ff[Rf * bt + yf],
+              Lt = of(ff, yf, bt, Nf, Ff, Hf, et);
+            if (Lt < Nf && Kf(jf++, yf, It, hf, Lt, Nf, (4 | Wf) + (qf ? 16 : 0), et, Mf), vf < bt && Kf(jf++, yf, It, hf, vf, bt, (2 | Wf) + (qf ? 16 : 0), xf, et), bt + 1 === Lt) {
+              if (void 0 !== (Vf = qf ? Bf(ff, yf, tf, It, hf, gf, pf, bt, Ff, Hf[bt]) : lf(ff, yf, tf, Wf, It, hf, gf, pf, bt, Ff, Hf[bt]))) return Vf
+            } else if (bt < Lt) {
+              var nt;
+              if (qf) {
+                if (It < (nt = Uf(ff, yf, It, hf, gf, pf, et))) {
+                  var Et = of(ff, yf, It, nt, gf, pf, et);
+                  if (yf === ff - 2) {
+                    if (It < Et && void 0 !== (Vf = af.sweepComplete(ff, tf, It, Et, gf, pf, bt, Lt, Ff, Hf))) return Vf;
+                    if (Et < nt && void 0 !== (Vf = af.sweepBipartite(ff, tf, Et, nt, gf, pf, bt, Lt, Ff, Hf))) return Vf
+                  } else It < Et && Kf(jf++, yf + 1, It, Et, bt, Lt, 16, -1 / 0, 1 / 0), Et < nt && (Kf(jf++, yf + 1, Et, nt, bt, Lt, 0, -1 / 0, 1 / 0), Kf(jf++, yf + 1, bt, Lt, Et, nt, 1, -1 / 0, 1 / 0))
                 }
-              } else rW < (xW = ur ? pr(rr, Gr, rW, er, Yr, sr, oW) : Dr(rr, Gr, rW, er, Yr, sr, oW)) && (Gr === rr - 2 ? kr = ur ? Rr.sweepBipartite(rr, Wr, WW, mW, yr, ir, rW, xW, Yr, sr) : Rr.sweepBipartite(rr, Wr, rW, xW, Yr, sr, WW, mW, yr, ir) : (Fr(hr++, Gr + 1, rW, xW, WW, mW, ur, -1 / 0, 1 / 0), Fr(hr++, Gr + 1, WW, mW, rW, xW, 1 ^ ur, -1 / 0, 1 / 0)))
+              } else It < (nt = Wf ? Jf(ff, yf, It, hf, gf, pf, et) : Uf(ff, yf, It, hf, gf, pf, et)) && (yf === ff - 2 ? Vf = Wf ? af.sweepBipartite(ff, tf, bt, Lt, Ff, Hf, It, nt, gf, pf) : af.sweepBipartite(ff, tf, It, nt, gf, pf, bt, Lt, Ff, Hf) : (Kf(jf++, yf + 1, It, nt, bt, Lt, Wf, -1 / 0, 1 / 0), Kf(jf++, yf + 1, bt, Lt, It, nt, 1 ^ Wf, -1 / 0, 1 / 0)))
             }
           }
         }
       }
     };
-    var mr = or(43181),
-      xr = or(43189),
-      Vr = or(43215),
-      Zr = Vr.partial,
-      dr = Vr.full,
-      Rr = or(43206),
-      gr = or(43220),
-      Xr = or(43225),
-      nr = 128,
-      Sr = 1 << 22,
-      Er = 1 << 22,
-      Br = Xr("!(lo>=p0)&&!(p1>=hi)", ["p0", "p1"]),
-      Nr = Xr("lo===p0", ["p0"]),
-      Ur = Xr("lo<p0", ["p0"]),
-      zr = Xr("hi<=p0", ["p0"]),
-      Dr = Xr("lo<=p0&&p0<=hi", ["p0"]),
-      pr = Xr("lo<p0&&p0<=hi", ["p0"]),
-      Kr = 6,
-      Lr = 2,
-      lr = mr.mallocInt32(1024),
-      Qr = mr.mallocDouble(1024);
+    var bf = If(43203),
+      ef = If(43207),
+      Lf = If(43238),
+      nf = Lf.partial,
+      Ef = Lf.full,
+      af = If(43221),
+      df = If(43240),
+      sf = If(43242),
+      Df = 128,
+      zf = 1 << 22,
+      uf = 1 << 22,
+      Xf = sf("!(lo>=p0)&&!(p1>=hi)", ["p0", "p1"]),
+      of = sf("lo===p0", ["p0"]),
+      Cf = sf("lo<p0", ["p0"]),
+      wf = sf("hi<=p0", ["p0"]),
+      Uf = sf("lo<=p0&&p0<=hi", ["p0"]),
+      Jf = sf("lo<p0&&p0<=hi", ["p0"]),
+      rf = 6,
+      Tf = 2,
+      Of = bf.mallocInt32(1024),
+      kf = bf.mallocDouble(1024);
 
-    function Fr(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr) {
-      var gr = Kr * rr;
-      lr[gr] = Wr, lr[gr + 1] = or, lr[gr + 2] = mr, lr[gr + 3] = xr, lr[gr + 4] = Vr, lr[gr + 5] = Zr;
-      var Xr = Lr * rr;
-      Qr[Xr] = dr, Qr[Xr + 1] = Rr
+    function Kf(ff, tf, If, bf, ef, Lf, nf, Ef, af) {
+      var df = rf * ff;
+      Of[df] = tf, Of[df + 1] = If, Of[df + 2] = bf, Of[df + 3] = ef, Of[df + 4] = Lf, Of[df + 5] = nf;
+      var sf = Tf * ff;
+      kf[sf] = Ef, kf[sf + 1] = af
     }
 
-    function ar(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr, gr, Xr) {
-      var nr = 2 * rr,
-        Sr = Rr * nr,
-        Er = gr[Sr + Wr];
-      rr: for (var Br = xr, Nr = xr * nr; Br < Vr; ++Br, Nr += nr) {
-        var Ur = Zr[Nr + Wr],
-          zr = Zr[Nr + Wr + rr];
-        if (!(Er < Ur || zr < Er) && (!mr || Er !== Ur)) {
-          for (var Dr, pr = dr[Br], Kr = Wr + 1; Kr < rr; ++Kr) {
-            Ur = Zr[Nr + Kr], zr = Zr[Nr + Kr + rr];
-            var Lr = gr[Sr + Kr],
-              lr = gr[Sr + Kr + rr];
-            if (zr < Lr || lr < Ur) continue rr
+    function lf(ff, tf, If, bf, ef, Lf, nf, Ef, af, df, sf) {
+      var Df = 2 * ff,
+        zf = af * Df,
+        uf = df[zf + tf];
+      ff: for (var Xf = ef, of = ef * Df; Xf < Lf; ++Xf, of += Df) {
+        var Cf = nf[of + tf],
+          wf = nf[of + tf + ff];
+        if (!(uf < Cf || wf < uf) && (!bf || uf !== Cf)) {
+          for (var Uf, Jf = Ef[Xf], rf = tf + 1; rf < ff; ++rf) {
+            Cf = nf[of + rf], wf = nf[of + rf + ff];
+            var Tf = df[zf + rf],
+              Of = df[zf + rf + ff];
+            if (wf < Tf || Of < Cf) continue ff
           }
-          if (void 0 !== (Dr = mr ? or(Xr, pr) : or(pr, Xr))) return Dr
+          if (void 0 !== (Uf = bf ? If(sf, Jf) : If(Jf, sf))) return Uf
         }
       }
     }
 
-    function Cr(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr, gr) {
-      var Xr = 2 * rr,
-        nr = dr * Xr,
-        Sr = Rr[nr + Wr];
-      rr: for (var Er = mr, Br = mr * Xr; Er < xr; ++Er, Br += Xr) {
-        var Nr = Zr[Er];
-        if (Nr !== gr) {
-          var Ur = Vr[Br + Wr],
-            zr = Vr[Br + Wr + rr];
-          if (!(Sr < Ur || zr < Sr)) {
-            for (var Dr = Wr + 1; Dr < rr; ++Dr) {
-              Ur = Vr[Br + Dr], zr = Vr[Br + Dr + rr];
-              var pr = Rr[nr + Dr],
-                Kr = Rr[nr + Dr + rr];
-              if (zr < pr || Kr < Ur) continue rr
+    function Bf(ff, tf, If, bf, ef, Lf, nf, Ef, af, df) {
+      var sf = 2 * ff,
+        Df = Ef * sf,
+        zf = af[Df + tf];
+      ff: for (var uf = bf, Xf = bf * sf; uf < ef; ++uf, Xf += sf) {
+        var of = nf[uf];
+        if (of !== df) {
+          var Cf = Lf[Xf + tf],
+            wf = Lf[Xf + tf + ff];
+          if (!(zf < Cf || wf < zf)) {
+            for (var Uf = tf + 1; Uf < ff; ++Uf) {
+              Cf = Lf[Xf + Uf], wf = Lf[Xf + Uf + ff];
+              var Jf = af[Df + Uf],
+                rf = af[Df + Uf + ff];
+              if (wf < Jf || rf < Cf) continue ff
             }
-            var Lr = or(Nr, gr);
-            if (void 0 !== Lr) return Lr
+            var Tf = If(of, df);
+            if (void 0 !== Tf) return Tf
           }
         }
       }
     }
   },
-  43220: (rr, Wr, or) => {
-    rr.exports = function(rr, Wr, or, Zr, dr, Rr) {
-      if (Zr <= or + 1) return or;
-      var gr = or,
-        Xr = Zr,
-        nr = Zr + or >>> 1,
-        Sr = 2 * rr,
-        Er = nr,
-        Br = dr[Sr * nr + Wr];
-      for (; gr < Xr;) {
-        if (Xr - gr < xr) {
-          Vr(rr, Wr, gr, Xr, dr, Rr), Br = dr[Sr * nr + Wr];
+  43240: (ff, tf, If) => {
+    ff.exports = function(ff, tf, If, nf, Ef, af) {
+      if (nf <= If + 1) return If;
+      var df = If,
+        sf = nf,
+        Df = nf + If >>> 1,
+        zf = 2 * ff,
+        uf = Df,
+        Xf = Ef[zf * Df + tf];
+      for (; df < sf;) {
+        if (sf - df < ef) {
+          Lf(ff, tf, df, sf, Ef, af), Xf = Ef[zf * Df + tf];
           break
         }
-        var Nr = Xr - gr,
-          Ur = Math.random() * Nr + gr | 0,
-          zr = dr[Sr * Ur + Wr],
-          Dr = Math.random() * Nr + gr | 0,
-          pr = dr[Sr * Dr + Wr],
-          Kr = Math.random() * Nr + gr | 0,
-          Lr = dr[Sr * Kr + Wr];
-        zr <= pr ? Lr >= pr ? (Er = Dr, Br = pr) : zr >= Lr ? (Er = Ur, Br = zr) : (Er = Kr, Br = Lr) : pr >= Lr ? (Er = Dr, Br = pr) : Lr >= zr ? (Er = Ur, Br = zr) : (Er = Kr, Br = Lr);
-        for (var lr = Sr * (Xr - 1), Qr = Sr * Er, Fr = 0; Fr < Sr; ++Fr, ++lr, ++Qr) {
-          var ar = dr[lr];
-          dr[lr] = dr[Qr], dr[Qr] = ar
+        var of = sf - df, Cf = Math.random() * of + df | 0, wf = Ef[zf * Cf + tf], Uf = Math.random() * of + df | 0, Jf = Ef[zf * Uf + tf], rf = Math.random() * of + df | 0, Tf = Ef[zf * rf + tf];
+        wf <= Jf ? Tf >= Jf ? (uf = Uf, Xf = Jf) : wf >= Tf ? (uf = Cf, Xf = wf) : (uf = rf, Xf = Tf) : Jf >= Tf ? (uf = Uf, Xf = Jf) : Tf >= wf ? (uf = Cf, Xf = wf) : (uf = rf, Xf = Tf);
+        for (var Of = zf * (sf - 1), kf = zf * uf, Kf = 0; Kf < zf; ++Kf, ++Of, ++kf) {
+          var lf = Ef[Of];
+          Ef[Of] = Ef[kf], Ef[kf] = lf
         }
-        var Cr = Rr[Xr - 1];
-        Rr[Xr - 1] = Rr[Er], Rr[Er] = Cr;
-        for (lr = Sr * (Xr - 1), Qr = Sr * (Er = mr(rr, Wr, gr, Xr - 1, dr, Rr, Br)), Fr = 0; Fr < Sr; ++Fr, ++lr, ++Qr) {
-          ar = dr[lr];
-          dr[lr] = dr[Qr], dr[Qr] = ar
+        var Bf = af[sf - 1];
+        af[sf - 1] = af[uf], af[uf] = Bf;
+        for (Of = zf * (sf - 1), kf = zf * (uf = bf(ff, tf, df, sf - 1, Ef, af, Xf)), Kf = 0; Kf < zf; ++Kf, ++Of, ++kf) {
+          lf = Ef[Of];
+          Ef[Of] = Ef[kf], Ef[kf] = lf
         }
-        Cr = Rr[Xr - 1];
-        if (Rr[Xr - 1] = Rr[Er], Rr[Er] = Cr, nr < Er) {
-          for (Xr = Er - 1; gr < Xr && dr[Sr * (Xr - 1) + Wr] === Br;) Xr -= 1;
-          Xr += 1
+        Bf = af[sf - 1];
+        if (af[sf - 1] = af[uf], af[uf] = Bf, Df < uf) {
+          for (sf = uf - 1; df < sf && Ef[zf * (sf - 1) + tf] === Xf;) sf -= 1;
+          sf += 1
         } else {
-          if (!(Er < nr)) break;
-          for (gr = Er + 1; gr < Xr && dr[Sr * gr + Wr] === Br;) gr += 1
+          if (!(uf < Df)) break;
+          for (df = uf + 1; df < sf && Ef[zf * df + tf] === Xf;) df += 1
         }
       }
-      return mr(rr, Wr, or, nr, dr, Rr, dr[Sr * nr + Wr])
+      return bf(ff, tf, If, Df, Ef, af, Ef[zf * Df + tf])
     };
-    var mr = or(43225)("lo<p0", ["p0"]),
-      xr = 8;
+    var bf = If(43242)("lo<p0", ["p0"]),
+      ef = 8;
 
-    function Vr(rr, Wr, or, mr, xr, Vr) {
-      for (var Zr = 2 * rr, dr = Zr * (or + 1) + Wr, Rr = or + 1; Rr < mr; ++Rr, dr += Zr)
-        for (var gr = xr[dr], Xr = Rr, nr = Zr * (Rr - 1); Xr > or && xr[nr + Wr] > gr; --Xr, nr -= Zr) {
-          for (var Sr = nr, Er = nr + Zr, Br = 0; Br < Zr; ++Br, ++Sr, ++Er) {
-            var Nr = xr[Sr];
-            xr[Sr] = xr[Er], xr[Er] = Nr
+    function Lf(ff, tf, If, bf, ef, Lf) {
+      for (var nf = 2 * ff, Ef = nf * (If + 1) + tf, af = If + 1; af < bf; ++af, Ef += nf)
+        for (var df = ef[Ef], sf = af, Df = nf * (af - 1); sf > If && ef[Df + tf] > df; --sf, Df -= nf) {
+          for (var zf = Df, uf = Df + nf, Xf = 0; Xf < nf; ++Xf, ++zf, ++uf) {
+            var of = ef[zf];
+            ef[zf] = ef[uf], ef[uf] = of
           }
-          var Ur = Vr[Xr];
-          Vr[Xr] = Vr[Xr - 1], Vr[Xr - 1] = Ur
+          var Cf = Lf[sf];
+          Lf[sf] = Lf[sf - 1], Lf[sf - 1] = Cf
         }
     }
   },
-  43225: rr => {
-    rr.exports = function(rr, or) {
-      var mr = "abcdef".split("").concat(or),
-        xr = [];
-      rr.indexOf("lo") >= 0 && xr.push("lo=e[k+n]");
-      rr.indexOf("hi") >= 0 && xr.push("hi=e[k+o]");
-      return mr.push(Wr.replace("_", xr.join()).replace("$", rr)), Function.apply(void 0, mr)
+  43242: ff => {
+    ff.exports = function(ff, If) {
+      var bf = "abcdef".split("").concat(If),
+        ef = [];
+      ff.indexOf("lo") >= 0 && ef.push("lo=e[k+n]");
+      ff.indexOf("hi") >= 0 && ef.push("hi=e[k+o]");
+      return bf.push(tf.replace("_", ef.join()).replace("$", ff)), Function.apply(void 0, bf)
     };
-    var Wr = "for(var j=2*a,k=j*c,l=k,m=c,n=b,o=a+b,p=c;d>p;++p,k+=j){var _;if($)if(m===p)m+=1,l+=j;else{for(var s=0;j>s;++s){var t=e[k+s];e[k+s]=e[l],e[l++]=t}var u=f[p];f[p]=f[m],f[m++]=u}}return m"
+    var tf = "for(var j=2*a,k=j*c,l=k,m=c,n=b,o=a+b,p=c;d>p;++p,k+=j){var _;if($)if(m===p)m+=1,l+=j;else{for(var s=0;j>s;++s){var t=e[k+s];e[k+s]=e[l],e[l++]=t}var u=f[p];f[p]=f[m],f[m++]=u}}return m"
   },
-  43208: rr => {
-    rr.exports = function(rr, mr) {
-      mr <= 4 * Wr ? or(0, mr - 1, rr) : gr(0, mr - 1, rr)
+  43229: ff => {
+    ff.exports = function(ff, bf) {
+      bf <= 4 * tf ? If(0, bf - 1, ff) : df(0, bf - 1, ff)
     };
-    var Wr = 32;
+    var tf = 32;
 
-    function or(rr, Wr, or) {
-      for (var mr = 2 * (rr + 1), xr = rr + 1; xr <= Wr; ++xr) {
-        for (var Vr = or[mr++], Zr = or[mr++], dr = xr, Rr = mr - 2; dr-- > rr;) {
-          var gr = or[Rr - 2],
-            Xr = or[Rr - 1];
-          if (gr < Vr) break;
-          if (gr === Vr && Xr < Zr) break;
-          or[Rr] = gr, or[Rr + 1] = Xr, Rr -= 2
+    function If(ff, tf, If) {
+      for (var bf = 2 * (ff + 1), ef = ff + 1; ef <= tf; ++ef) {
+        for (var Lf = If[bf++], nf = If[bf++], Ef = ef, af = bf - 2; Ef-- > ff;) {
+          var df = If[af - 2],
+            sf = If[af - 1];
+          if (df < Lf) break;
+          if (df === Lf && sf < nf) break;
+          If[af] = df, If[af + 1] = sf, af -= 2
         }
-        or[Rr] = Vr, or[Rr + 1] = Zr
+        If[af] = Lf, If[af + 1] = nf
       }
     }
 
-    function mr(rr, Wr, or) {
-      Wr *= 2;
-      var mr = or[rr *= 2],
-        xr = or[rr + 1];
-      or[rr] = or[Wr], or[rr + 1] = or[Wr + 1], or[Wr] = mr, or[Wr + 1] = xr
+    function bf(ff, tf, If) {
+      tf *= 2;
+      var bf = If[ff *= 2],
+        ef = If[ff + 1];
+      If[ff] = If[tf], If[ff + 1] = If[tf + 1], If[tf] = bf, If[tf + 1] = ef
     }
 
-    function xr(rr, Wr, or) {
-      Wr *= 2, or[rr *= 2] = or[Wr], or[rr + 1] = or[Wr + 1]
+    function ef(ff, tf, If) {
+      tf *= 2, If[ff *= 2] = If[tf], If[ff + 1] = If[tf + 1]
     }
 
-    function Vr(rr, Wr, or, mr) {
-      Wr *= 2, or *= 2;
-      var xr = mr[rr *= 2],
-        Vr = mr[rr + 1];
-      mr[rr] = mr[Wr], mr[rr + 1] = mr[Wr + 1], mr[Wr] = mr[or], mr[Wr + 1] = mr[or + 1], mr[or] = xr, mr[or + 1] = Vr
+    function Lf(ff, tf, If, bf) {
+      tf *= 2, If *= 2;
+      var ef = bf[ff *= 2],
+        Lf = bf[ff + 1];
+      bf[ff] = bf[tf], bf[ff + 1] = bf[tf + 1], bf[tf] = bf[If], bf[tf + 1] = bf[If + 1], bf[If] = ef, bf[If + 1] = Lf
     }
 
-    function Zr(rr, Wr, or, mr, xr) {
-      Wr *= 2, xr[rr *= 2] = xr[Wr], xr[Wr] = or, xr[rr + 1] = xr[Wr + 1], xr[Wr + 1] = mr
+    function nf(ff, tf, If, bf, ef) {
+      tf *= 2, ef[ff *= 2] = ef[tf], ef[tf] = If, ef[ff + 1] = ef[tf + 1], ef[tf + 1] = bf
     }
 
-    function dr(rr, Wr, or) {
-      Wr *= 2;
-      var mr = or[rr *= 2],
-        xr = or[Wr];
-      return !(mr < xr) && (mr !== xr || or[rr + 1] > or[Wr + 1])
+    function Ef(ff, tf, If) {
+      tf *= 2;
+      var bf = If[ff *= 2],
+        ef = If[tf];
+      return !(bf < ef) && (bf !== ef || If[ff + 1] > If[tf + 1])
     }
 
-    function Rr(rr, Wr, or, mr) {
-      var xr = mr[rr *= 2];
-      return xr < Wr || xr === Wr && mr[rr + 1] < or
+    function af(ff, tf, If, bf) {
+      var ef = bf[ff *= 2];
+      return ef < tf || ef === tf && bf[ff + 1] < If
     }
 
-    function gr(rr, Xr, nr) {
-      var Sr = (Xr - rr + 1) / 6 | 0,
-        Er = rr + Sr,
-        Br = Xr - Sr,
-        Nr = rr + Xr >> 1,
-        Ur = Nr - Sr,
-        zr = Nr + Sr,
-        Dr = Er,
-        pr = Ur,
-        Kr = Nr,
-        Lr = zr,
-        lr = Br,
-        Qr = rr + 1,
-        Fr = Xr - 1,
-        ar = 0;
-      dr(Dr, pr, nr) && (ar = Dr, Dr = pr, pr = ar), dr(Lr, lr, nr) && (ar = Lr, Lr = lr, lr = ar), dr(Dr, Kr, nr) && (ar = Dr, Dr = Kr, Kr = ar), dr(pr, Kr, nr) && (ar = pr, pr = Kr, Kr = ar), dr(Dr, Lr, nr) && (ar = Dr, Dr = Lr, Lr = ar), dr(Kr, Lr, nr) && (ar = Kr, Kr = Lr, Lr = ar), dr(pr, lr, nr) && (ar = pr, pr = lr, lr = ar), dr(pr, Kr, nr) && (ar = pr, pr = Kr, Kr = ar), dr(Lr, lr, nr) && (ar = Lr, Lr = lr, lr = ar);
-      for (var Cr = nr[2 * pr], Ar = nr[2 * pr + 1], fr = nr[2 * Lr], wr = nr[2 * Lr + 1], Or = 2 * Dr, kr = 2 * Kr, hr = 2 * lr, cr = 2 * Er, br = 2 * Nr, Gr = 2 * Br, tr = 0; tr < 2; ++tr) {
-        var er = nr[Or + tr],
-          Ir = nr[kr + tr],
-          vr = nr[hr + tr];
-        nr[cr + tr] = er, nr[br + tr] = Ir, nr[Gr + tr] = vr
+    function df(ff, sf, Df) {
+      var zf = (sf - ff + 1) / 6 | 0,
+        uf = ff + zf,
+        Xf = sf - zf,
+        of = ff + sf >> 1,
+        Cf = of - zf,
+        wf = of + zf,
+        Uf = uf,
+        Jf = Cf,
+        rf = of,
+        Tf = wf,
+        Of = Xf,
+        kf = ff + 1,
+        Kf = sf - 1,
+        lf = 0;
+      Ef(Uf, Jf, Df) && (lf = Uf, Uf = Jf, Jf = lf), Ef(Tf, Of, Df) && (lf = Tf, Tf = Of, Of = lf), Ef(Uf, rf, Df) && (lf = Uf, Uf = rf, rf = lf), Ef(Jf, rf, Df) && (lf = Jf, Jf = rf, rf = lf), Ef(Uf, Tf, Df) && (lf = Uf, Uf = Tf, Tf = lf), Ef(rf, Tf, Df) && (lf = rf, rf = Tf, Tf = lf), Ef(Jf, Of, Df) && (lf = Jf, Jf = Of, Of = lf), Ef(Jf, rf, Df) && (lf = Jf, Jf = rf, rf = lf), Ef(Tf, Of, Df) && (lf = Tf, Tf = Of, Of = lf);
+      for (var Bf = Df[2 * Jf], Qf = Df[2 * Jf + 1], Yf = Df[2 * Tf], Af = Df[2 * Tf + 1], Sf = 2 * Uf, Vf = 2 * rf, jf = 2 * Of, Rf = 2 * uf, Pf = 2 * of, yf = 2 * Xf, mf = 0; mf < 2; ++mf) {
+        var hf = Df[Sf + mf],
+          vf = Df[Vf + mf],
+          Nf = Df[jf + mf];
+        Df[Rf + mf] = hf, Df[Pf + mf] = vf, Df[yf + mf] = Nf
       }
-      xr(Ur, rr, nr), xr(zr, Xr, nr);
-      for (var Mr = Qr; Mr <= Fr; ++Mr)
-        if (Rr(Mr, Cr, Ar, nr)) Mr !== Qr && mr(Mr, Qr, nr), ++Qr;
-        else if (!Rr(Mr, fr, wr, nr))
+      ef(Cf, ff, Df), ef(wf, sf, Df);
+      for (var Gf = kf; Gf <= Kf; ++Gf)
+        if (af(Gf, Bf, Qf, Df)) Gf !== kf && bf(Gf, kf, Df), ++kf;
+        else if (!af(Gf, Yf, Af, Df))
         for (;;) {
-          if (Rr(Fr, fr, wr, nr)) {
-            Rr(Fr, Cr, Ar, nr) ? (Vr(Mr, Qr, Fr, nr), ++Qr, --Fr) : (mr(Mr, Fr, nr), --Fr);
+          if (af(Kf, Yf, Af, Df)) {
+            af(Kf, Bf, Qf, Df) ? (Lf(Gf, kf, Kf, Df), ++kf, --Kf) : (bf(Gf, Kf, Df), --Kf);
             break
           }
-          if (--Fr < Mr) break
+          if (--Kf < Gf) break
         }
-      Zr(rr, Qr - 1, Cr, Ar, nr), Zr(Xr, Fr + 1, fr, wr, nr), Qr - 2 - rr <= Wr ? or(rr, Qr - 2, nr) : gr(rr, Qr - 2, nr), Xr - (Fr + 2) <= Wr ? or(Fr + 2, Xr, nr) : gr(Fr + 2, Xr, nr), Fr - Qr <= Wr ? or(Qr, Fr, nr) : gr(Qr, Fr, nr)
+      nf(ff, kf - 1, Bf, Qf, Df), nf(sf, Kf + 1, Yf, Af, Df), kf - 2 - ff <= tf ? If(ff, kf - 2, Df) : df(ff, kf - 2, Df), sf - (Kf + 2) <= tf ? If(Kf + 2, sf, Df) : df(Kf + 2, sf, Df), Kf - kf <= tf ? If(kf, Kf, Df) : df(kf, Kf, Df)
     }
   },
-  43206: (rr, Wr, or) => {
-    rr.exports = {
-      init: function(rr) {
-        var Wr = xr.nextPow2(rr);
-        Rr.length < Wr && (mr.free(Rr), Rr = mr.mallocInt32(Wr));
-        gr.length < Wr && (mr.free(gr), gr = mr.mallocInt32(Wr));
-        Xr.length < Wr && (mr.free(Xr), Xr = mr.mallocInt32(Wr));
-        nr.length < Wr && (mr.free(nr), nr = mr.mallocInt32(Wr));
-        Sr.length < Wr && (mr.free(Sr), Sr = mr.mallocInt32(Wr));
-        Er.length < Wr && (mr.free(Er), Er = mr.mallocInt32(Wr));
-        var or = 8 * Wr;
-        Br.length < or && (mr.free(Br), Br = mr.mallocDouble(or))
+  43221: (ff, tf, If) => {
+    ff.exports = {
+      init: function(ff) {
+        var tf = ef.nextPow2(ff);
+        af.length < tf && (bf.free(af), af = bf.mallocInt32(tf));
+        df.length < tf && (bf.free(df), df = bf.mallocInt32(tf));
+        sf.length < tf && (bf.free(sf), sf = bf.mallocInt32(tf));
+        Df.length < tf && (bf.free(Df), Df = bf.mallocInt32(tf));
+        zf.length < tf && (bf.free(zf), zf = bf.mallocInt32(tf));
+        uf.length < tf && (bf.free(uf), uf = bf.mallocInt32(tf));
+        var If = 8 * tf;
+        Xf.length < If && (bf.free(Xf), Xf = bf.mallocDouble(If))
       },
-      sweepBipartite: function(rr, Wr, or, mr, xr, dr, Sr, Er, zr, Dr) {
-        for (var pr = 0, Kr = 2 * rr, Lr = rr - 1, lr = Kr - 1, Qr = or; Qr < mr; ++Qr) {
-          var Fr = dr[Qr],
-            ar = Kr * Qr;
-          Br[pr++] = xr[ar + Lr], Br[pr++] = -(Fr + 1), Br[pr++] = xr[ar + lr], Br[pr++] = Fr
+      sweepBipartite: function(ff, tf, If, bf, ef, Ef, zf, uf, wf, Uf) {
+        for (var Jf = 0, rf = 2 * ff, Tf = ff - 1, Of = rf - 1, kf = If; kf < bf; ++kf) {
+          var Kf = Ef[kf],
+            lf = rf * kf;
+          Xf[Jf++] = ef[lf + Tf], Xf[Jf++] = -(Kf + 1), Xf[Jf++] = ef[lf + Of], Xf[Jf++] = Kf
         }
-        for (Qr = Sr; Qr < Er; ++Qr) {
-          Fr = Dr[Qr] + Zr;
-          var Cr = Kr * Qr;
-          Br[pr++] = zr[Cr + Lr], Br[pr++] = -Fr, Br[pr++] = zr[Cr + lr], Br[pr++] = Fr
+        for (kf = zf; kf < uf; ++kf) {
+          Kf = Uf[kf] + nf;
+          var Bf = rf * kf;
+          Xf[Jf++] = wf[Bf + Tf], Xf[Jf++] = -Kf, Xf[Jf++] = wf[Bf + Of], Xf[Jf++] = Kf
         }
-        var Ar = pr >>> 1;
-        Vr(Br, Ar);
-        var fr = 0,
-          wr = 0;
-        for (Qr = 0; Qr < Ar; ++Qr) {
-          var Or = 0 | Br[2 * Qr + 1];
-          if (Or >= Zr) Nr(Xr, nr, wr--, Or = Or - Zr | 0);
-          else if (Or >= 0) Nr(Rr, gr, fr--, Or);
-          else if (Or <= -Zr) {
-            Or = -Or - Zr | 0;
-            for (var kr = 0; kr < fr; ++kr) {
-              if (void 0 !== (hr = Wr(Rr[kr], Or))) return hr
+        var Qf = Jf >>> 1;
+        Lf(Xf, Qf);
+        var Yf = 0,
+          Af = 0;
+        for (kf = 0; kf < Qf; ++kf) {
+          var Sf = 0 | Xf[2 * kf + 1];
+          if (Sf >= nf) of(sf, Df, Af--, Sf = Sf - nf | 0);
+          else if (Sf >= 0) of(af, df, Yf--, Sf);
+          else if (Sf <= -nf) {
+            Sf = -Sf - nf | 0;
+            for (var Vf = 0; Vf < Yf; ++Vf) {
+              if (void 0 !== (jf = tf(af[Vf], Sf))) return jf
             }
-            Ur(Xr, nr, wr++, Or)
+            Cf(sf, Df, Af++, Sf)
           } else {
-            Or = -Or - 1 | 0;
-            for (kr = 0; kr < wr; ++kr) {
-              var hr;
-              if (void 0 !== (hr = Wr(Or, Xr[kr]))) return hr
+            Sf = -Sf - 1 | 0;
+            for (Vf = 0; Vf < Af; ++Vf) {
+              var jf;
+              if (void 0 !== (jf = tf(Sf, sf[Vf]))) return jf
             }
-            Ur(Rr, gr, fr++, Or)
+            Cf(af, df, Yf++, Sf)
           }
         }
       },
-      sweepComplete: function(rr, Wr, or, mr, xr, Zr, dr, zr, Dr, pr) {
-        for (var Kr = 0, Lr = 2 * rr, lr = rr - 1, Qr = Lr - 1, Fr = or; Fr < mr; ++Fr) {
-          var ar = Zr[Fr] + 1 << 1,
-            Cr = Lr * Fr;
-          Br[Kr++] = xr[Cr + lr], Br[Kr++] = -ar, Br[Kr++] = xr[Cr + Qr], Br[Kr++] = ar
+      sweepComplete: function(ff, tf, If, bf, ef, nf, Ef, wf, Uf, Jf) {
+        for (var rf = 0, Tf = 2 * ff, Of = ff - 1, kf = Tf - 1, Kf = If; Kf < bf; ++Kf) {
+          var lf = nf[Kf] + 1 << 1,
+            Bf = Tf * Kf;
+          Xf[rf++] = ef[Bf + Of], Xf[rf++] = -lf, Xf[rf++] = ef[Bf + kf], Xf[rf++] = lf
         }
-        for (Fr = dr; Fr < zr; ++Fr) {
-          ar = pr[Fr] + 1 << 1;
-          var Ar = Lr * Fr;
-          Br[Kr++] = Dr[Ar + lr], Br[Kr++] = 1 | -ar, Br[Kr++] = Dr[Ar + Qr], Br[Kr++] = 1 | ar
+        for (Kf = Ef; Kf < wf; ++Kf) {
+          lf = Jf[Kf] + 1 << 1;
+          var Qf = Tf * Kf;
+          Xf[rf++] = Uf[Qf + Of], Xf[rf++] = 1 | -lf, Xf[rf++] = Uf[Qf + kf], Xf[rf++] = 1 | lf
         }
-        var fr = Kr >>> 1;
-        Vr(Br, fr);
-        var wr = 0,
-          Or = 0,
-          kr = 0;
-        for (Fr = 0; Fr < fr; ++Fr) {
-          var hr = 0 | Br[2 * Fr + 1],
-            cr = 1 & hr;
-          if (Fr < fr - 1 && hr >> 1 === Br[2 * Fr + 3] >> 1 && (cr = 2, Fr += 1), hr < 0) {
-            for (var br = -(hr >> 1) - 1, Gr = 0; Gr < kr; ++Gr) {
-              if (void 0 !== (tr = Wr(Sr[Gr], br))) return tr
+        var Yf = rf >>> 1;
+        Lf(Xf, Yf);
+        var Af = 0,
+          Sf = 0,
+          Vf = 0;
+        for (Kf = 0; Kf < Yf; ++Kf) {
+          var jf = 0 | Xf[2 * Kf + 1],
+            Rf = 1 & jf;
+          if (Kf < Yf - 1 && jf >> 1 === Xf[2 * Kf + 3] >> 1 && (Rf = 2, Kf += 1), jf < 0) {
+            for (var Pf = -(jf >> 1) - 1, yf = 0; yf < Vf; ++yf) {
+              if (void 0 !== (mf = tf(zf[yf], Pf))) return mf
             }
-            if (0 !== cr)
-              for (Gr = 0; Gr < wr; ++Gr) {
-                if (void 0 !== (tr = Wr(Rr[Gr], br))) return tr
+            if (0 !== Rf)
+              for (yf = 0; yf < Af; ++yf) {
+                if (void 0 !== (mf = tf(af[yf], Pf))) return mf
               }
-            if (1 !== cr)
-              for (Gr = 0; Gr < Or; ++Gr) {
-                var tr;
-                if (void 0 !== (tr = Wr(Xr[Gr], br))) return tr
+            if (1 !== Rf)
+              for (yf = 0; yf < Sf; ++yf) {
+                var mf;
+                if (void 0 !== (mf = tf(sf[yf], Pf))) return mf
               }
-            0 === cr ? Ur(Rr, gr, wr++, br) : 1 === cr ? Ur(Xr, nr, Or++, br) : 2 === cr && Ur(Sr, Er, kr++, br)
+            0 === Rf ? Cf(af, df, Af++, Pf) : 1 === Rf ? Cf(sf, Df, Sf++, Pf) : 2 === Rf && Cf(zf, uf, Vf++, Pf)
           } else {
-            br = (hr >> 1) - 1;
-            0 === cr ? Nr(Rr, gr, wr--, br) : 1 === cr ? Nr(Xr, nr, Or--, br) : 2 === cr && Nr(Sr, Er, kr--, br)
+            Pf = (jf >> 1) - 1;
+            0 === Rf ? of(af, df, Af--, Pf) : 1 === Rf ? of(sf, Df, Sf--, Pf) : 2 === Rf && of(zf, uf, Vf--, Pf)
           }
         }
       },
-      scanBipartite: function(rr, Wr, or, mr, xr, dr, Xr, nr, Sr, Er, zr, Dr) {
-        var pr = 0,
-          Kr = 2 * rr,
-          Lr = Wr,
-          lr = Wr + rr,
-          Qr = 1,
-          Fr = 1;
-        mr ? Fr = Zr : Qr = Zr;
-        for (var ar = xr; ar < dr; ++ar) {
-          var Cr = ar + Qr,
-            Ar = Kr * ar;
-          Br[pr++] = Xr[Ar + Lr], Br[pr++] = -Cr, Br[pr++] = Xr[Ar + lr], Br[pr++] = Cr
+      scanBipartite: function(ff, tf, If, bf, ef, Ef, sf, Df, zf, uf, wf, Uf) {
+        var Jf = 0,
+          rf = 2 * ff,
+          Tf = tf,
+          Of = tf + ff,
+          kf = 1,
+          Kf = 1;
+        bf ? Kf = nf : kf = nf;
+        for (var lf = ef; lf < Ef; ++lf) {
+          var Bf = lf + kf,
+            Qf = rf * lf;
+          Xf[Jf++] = sf[Qf + Tf], Xf[Jf++] = -Bf, Xf[Jf++] = sf[Qf + Of], Xf[Jf++] = Bf
         }
-        for (ar = Sr; ar < Er; ++ar) {
-          Cr = ar + Fr;
-          var fr = Kr * ar;
-          Br[pr++] = zr[fr + Lr], Br[pr++] = -Cr
+        for (lf = zf; lf < uf; ++lf) {
+          Bf = lf + Kf;
+          var Yf = rf * lf;
+          Xf[Jf++] = wf[Yf + Tf], Xf[Jf++] = -Bf
         }
-        var wr = pr >>> 1;
-        Vr(Br, wr);
-        var Or = 0;
-        for (ar = 0; ar < wr; ++ar) {
-          var kr = 0 | Br[2 * ar + 1];
-          if (kr < 0) {
-            var hr = !1;
-            if ((Cr = -kr) >= Zr ? (hr = !mr, Cr -= Zr) : (hr = !!mr, Cr -= 1), hr) Ur(Rr, gr, Or++, Cr);
+        var Af = Jf >>> 1;
+        Lf(Xf, Af);
+        var Sf = 0;
+        for (lf = 0; lf < Af; ++lf) {
+          var Vf = 0 | Xf[2 * lf + 1];
+          if (Vf < 0) {
+            var jf = !1;
+            if ((Bf = -Vf) >= nf ? (jf = !bf, Bf -= nf) : (jf = !!bf, Bf -= 1), jf) Cf(af, df, Sf++, Bf);
             else {
-              var cr = Dr[Cr],
-                br = Kr * Cr,
-                Gr = zr[br + Wr + 1],
-                tr = zr[br + Wr + 1 + rr];
-              rr: for (var er = 0; er < Or; ++er) {
-                var Ir = Rr[er],
-                  vr = Kr * Ir;
-                if (!(tr < Xr[vr + Wr + 1] || Xr[vr + Wr + 1 + rr] < Gr)) {
-                  for (var Mr = Wr + 2; Mr < rr; ++Mr)
-                    if (zr[br + Mr + rr] < Xr[vr + Mr] || Xr[vr + Mr + rr] < zr[br + Mr]) continue rr;
-                  var Jr, qr = nr[Ir];
-                  if (void 0 !== (Jr = mr ? or(cr, qr) : or(qr, cr))) return Jr
+              var Rf = Uf[Bf],
+                Pf = rf * Bf,
+                yf = wf[Pf + tf + 1],
+                mf = wf[Pf + tf + 1 + ff];
+              ff: for (var hf = 0; hf < Sf; ++hf) {
+                var vf = af[hf],
+                  Nf = rf * vf;
+                if (!(mf < sf[Nf + tf + 1] || sf[Nf + tf + 1 + ff] < yf)) {
+                  for (var Gf = tf + 2; Gf < ff; ++Gf)
+                    if (wf[Pf + Gf + ff] < sf[Nf + Gf] || sf[Nf + Gf + ff] < wf[Pf + Gf]) continue ff;
+                  var Zf, xf = Df[vf];
+                  if (void 0 !== (Zf = bf ? If(Rf, xf) : If(xf, Rf))) return Zf
                 }
               }
             }
-          } else Nr(Rr, gr, Or--, kr - Qr)
+          } else of(af, df, Sf--, Vf - kf)
         }
       },
-      scanComplete: function(rr, Wr, or, mr, xr, dr, gr, Xr, nr, Sr, Er) {
-        for (var Nr = 0, Ur = 2 * rr, zr = Wr, Dr = Wr + rr, pr = mr; pr < xr; ++pr) {
-          var Kr = pr + Zr,
-            Lr = Ur * pr;
-          Br[Nr++] = dr[Lr + zr], Br[Nr++] = -Kr, Br[Nr++] = dr[Lr + Dr], Br[Nr++] = Kr
+      scanComplete: function(ff, tf, If, bf, ef, Ef, df, sf, Df, zf, uf) {
+        for (var of = 0, Cf = 2 * ff, wf = tf, Uf = tf + ff, Jf = bf; Jf < ef; ++Jf) {
+          var rf = Jf + nf,
+            Tf = Cf * Jf;
+          Xf[of ++] = Ef[Tf + wf], Xf[of ++] = -rf, Xf[of ++] = Ef[Tf + Uf], Xf[of ++] = rf
         }
-        for (pr = Xr; pr < nr; ++pr) {
-          Kr = pr + 1;
-          var lr = Ur * pr;
-          Br[Nr++] = Sr[lr + zr], Br[Nr++] = -Kr
+        for (Jf = sf; Jf < Df; ++Jf) {
+          rf = Jf + 1;
+          var Of = Cf * Jf;
+          Xf[of ++] = zf[Of + wf], Xf[of ++] = -rf
         }
-        var Qr = Nr >>> 1;
-        Vr(Br, Qr);
-        var Fr = 0;
-        for (pr = 0; pr < Qr; ++pr) {
-          var ar = 0 | Br[2 * pr + 1];
-          if (ar < 0) {
-            if ((Kr = -ar) >= Zr) Rr[Fr++] = Kr - Zr;
+        var kf = of >>> 1;
+        Lf(Xf, kf);
+        var Kf = 0;
+        for (Jf = 0; Jf < kf; ++Jf) {
+          var lf = 0 | Xf[2 * Jf + 1];
+          if (lf < 0) {
+            if ((rf = -lf) >= nf) af[Kf++] = rf - nf;
             else {
-              var Cr = Er[Kr -= 1],
-                Ar = Ur * Kr,
-                fr = Sr[Ar + Wr + 1],
-                wr = Sr[Ar + Wr + 1 + rr];
-              rr: for (var Or = 0; Or < Fr; ++Or) {
-                var kr = Rr[Or],
-                  hr = gr[kr];
-                if (hr === Cr) break;
-                var cr = Ur * kr;
-                if (!(wr < dr[cr + Wr + 1] || dr[cr + Wr + 1 + rr] < fr)) {
-                  for (var br = Wr + 2; br < rr; ++br)
-                    if (Sr[Ar + br + rr] < dr[cr + br] || dr[cr + br + rr] < Sr[Ar + br]) continue rr;
-                  var Gr = or(hr, Cr);
-                  if (void 0 !== Gr) return Gr
+              var Bf = uf[rf -= 1],
+                Qf = Cf * rf,
+                Yf = zf[Qf + tf + 1],
+                Af = zf[Qf + tf + 1 + ff];
+              ff: for (var Sf = 0; Sf < Kf; ++Sf) {
+                var Vf = af[Sf],
+                  jf = df[Vf];
+                if (jf === Bf) break;
+                var Rf = Cf * Vf;
+                if (!(Af < Ef[Rf + tf + 1] || Ef[Rf + tf + 1 + ff] < Yf)) {
+                  for (var Pf = tf + 2; Pf < ff; ++Pf)
+                    if (zf[Qf + Pf + ff] < Ef[Rf + Pf] || Ef[Rf + Pf + ff] < zf[Qf + Pf]) continue ff;
+                  var yf = If(jf, Bf);
+                  if (void 0 !== yf) return yf
                 }
               }
             }
           } else {
-            for (Kr = ar - Zr, Or = Fr - 1; Or >= 0; --Or)
-              if (Rr[Or] === Kr) {
-                for (br = Or + 1; br < Fr; ++br) Rr[br - 1] = Rr[br];
+            for (rf = lf - nf, Sf = Kf - 1; Sf >= 0; --Sf)
+              if (af[Sf] === rf) {
+                for (Pf = Sf + 1; Pf < Kf; ++Pf) af[Pf - 1] = af[Pf];
                 break
-              }-- Fr
+              }-- Kf
           }
         }
       }
     };
-    var mr = or(43181),
-      xr = or(43189),
-      Vr = or(43208),
-      Zr = 1 << 28,
-      dr = 1024,
-      Rr = mr.mallocInt32(dr),
-      gr = mr.mallocInt32(dr),
-      Xr = mr.mallocInt32(dr),
-      nr = mr.mallocInt32(dr),
-      Sr = mr.mallocInt32(dr),
-      Er = mr.mallocInt32(dr),
-      Br = mr.mallocDouble(8192);
+    var bf = If(43203),
+      ef = If(43207),
+      Lf = If(43229),
+      nf = 1 << 28,
+      Ef = 1024,
+      af = bf.mallocInt32(Ef),
+      df = bf.mallocInt32(Ef),
+      sf = bf.mallocInt32(Ef),
+      Df = bf.mallocInt32(Ef),
+      zf = bf.mallocInt32(Ef),
+      uf = bf.mallocInt32(Ef),
+      Xf = bf.mallocDouble(8192);
 
-    function Nr(rr, Wr, or, mr) {
-      var xr = Wr[mr],
-        Vr = rr[or - 1];
-      rr[xr] = Vr, Wr[Vr] = xr
+    function of(ff, tf, If, bf) {
+      var ef = tf[bf],
+        Lf = ff[If - 1];
+      ff[ef] = Lf, tf[Lf] = ef
     }
 
-    function Ur(rr, Wr, or, mr) {
-      rr[or] = mr, Wr[mr] = or
+    function Cf(ff, tf, If, bf) {
+      ff[If] = bf, tf[bf] = If
     }
   },
-  43191: rr => {
-    function Wr(rr, or, mr) {
-      var xr = 0 | rr[mr];
-      if (xr <= 0) return [];
-      var Vr, Zr = new Array(xr);
-      if (mr === rr.length - 1)
-        for (Vr = 0; Vr < xr; ++Vr) Zr[Vr] = or;
+  43214: ff => {
+    function tf(ff, If, bf) {
+      var ef = 0 | ff[bf];
+      if (ef <= 0) return [];
+      var Lf, nf = new Array(ef);
+      if (bf === ff.length - 1)
+        for (Lf = 0; Lf < ef; ++Lf) nf[Lf] = If;
       else
-        for (Vr = 0; Vr < xr; ++Vr) Zr[Vr] = Wr(rr, or, mr + 1);
-      return Zr
+        for (Lf = 0; Lf < ef; ++Lf) nf[Lf] = tf(ff, If, bf + 1);
+      return nf
     }
-    rr.exports = function(rr, or) {
-      switch ("undefined" === typeof or && (or = 0), typeof rr) {
+    ff.exports = function(ff, If) {
+      switch ("undefined" === typeof If && (If = 0), typeof ff) {
         case "number":
-          if (rr > 0) return function(rr, Wr) {
-            var or, mr;
-            for (or = new Array(rr), mr = 0; mr < rr; ++mr) or[mr] = Wr;
-            return or
-          }(0 | rr, or);
+          if (ff > 0) return function(ff, tf) {
+            var If, bf;
+            for (If = new Array(ff), bf = 0; bf < ff; ++bf) If[bf] = tf;
+            return If
+          }(0 | ff, If);
           break;
         case "object":
-          if ("number" === typeof rr.length) return Wr(rr, or, 0)
+          if ("number" === typeof ff.length) return tf(ff, If, 0)
       }
       return []
     }
   },
-  43147: (rr, Wr, or) => {
-    rr.exports = function() {
-      var rr = this;
+  43158: (ff, tf, If) => {
+    ff.exports = function() {
+      var ff = this;
       this.components = {}, this.comps = this.components;
-      var Wr = this.components,
-        or = 1,
-        xr = {},
-        Vr = [],
-        Zr = [],
-        dr = {
+      var tf = this.components,
+        If = 1,
+        ef = {},
+        Lf = [],
+        nf = [],
+        Ef = {
           timeout: !1,
           removals: [],
           multiComps: []
         };
 
-      function Rr(rr, or) {
-        var mr = Wr[or],
-          Vr = xr[or],
-          Zr = Vr.hash[rr];
-        Zr && (Vr.remove(rr), mr.XM && (mr.multi ? (Zr.forEach((Wr => {
-          Wr && mr.XM(rr, Wr)
-        })), Zr.length = 0) : mr.XM(rr, Zr)), dr.removals.push(Vr), gr())
+      function af(ff, If) {
+        var bf = tf[If],
+          Lf = ef[If],
+          nf = Lf.hash[ff];
+        nf && (Lf.remove(ff), bf.QV && (bf.multi ? (nf.forEach((tf => {
+          tf && bf.QV(ff, tf)
+        })), nf.length = 0) : bf.QV(ff, nf)), Ef.removals.push(Lf), df())
       }
 
-      function gr() {
-        dr.timeout || (dr.timeout = !0, setTimeout(Xr, 1))
+      function df() {
+        Ef.timeout || (Ef.timeout = !0, setTimeout(sf, 1))
       }
 
-      function Xr() {
-        dr.timeout = !1, nr()
+      function sf() {
+        Ef.timeout = !1, Df()
       }
 
-      function nr() {
-        dr.multiComps.length && function(rr) {
-          for (var Wr = 0; Wr < rr.length; Wr++) {
+      function Df() {
+        Ef.multiComps.length && function(ff) {
+          for (var tf = 0; tf < ff.length; tf++) {
             var {
-              entID: or,
-              data: mr
-            } = rr[Wr], xr = mr.hash[or];
-            if (xr) {
-              for (var Vr = 0; Vr < xr.length; Vr++) xr[Vr] || (xr.splice(Vr, 1), Vr--);
-              0 === xr.length && (mr.remove(or), dr.removals.push(mr))
+              entID: If,
+              data: bf
+            } = ff[tf], ef = bf.hash[If];
+            if (ef) {
+              for (var Lf = 0; Lf < ef.length; Lf++) ef[Lf] || (ef.splice(Lf, 1), Lf--);
+              0 === ef.length && (bf.remove(If), Ef.removals.push(bf))
             }
           }
-          rr.length = 0
-        }(dr.multiComps), dr.removals.length && function(rr) {
-          for (var Wr = 0; Wr < rr.length; Wr++) {
-            rr[Wr].flush()
+          ff.length = 0
+        }(Ef.multiComps), Ef.removals.length && function(ff) {
+          for (var tf = 0; tf < ff.length; tf++) {
+            ff[tf].flush()
           }
-          rr.length = 0
-        }(dr.removals)
+          ff.length = 0
+        }(Ef.removals)
       }
-      this.Mxr = xr, this._systems = Vr, this._renderSystems = Zr, this.qxr = function(Wr) {
-        var mr = or++;
-        return Array.isArray(Wr) && Wr.forEach((Wr => rr.A_(mr, Wr))), mr
-      }, this.deleteEntity = function(Wr) {
-        return Object.keys(xr).forEach((rr => {
-          xr[rr].hash[Wr] && Rr(Wr, rr)
-        })), rr
-      }, this.Jxr = function(rr) {
-        if (!rr) throw new Error("Missing component definition");
-        var or = rr.name;
-        if (!or) throw new Error("Component definition must have a name property.");
-        if ("string" !== typeof or) throw new Error("Component name must be a string.");
-        if ("" === or) throw new Error("Component name must be a non-empty string.");
-        if (xr[or]) throw new Error(`Component ${or} already exists.`);
-        var dr = {};
-        return dr.name = or, dr.multi = !!rr.multi, dr.order = isNaN(rr.order) ? 99 : rr.order, dr.stateConstructor = rr.stateConstructor || null, dr.state = rr.state || {}, dr.mw = rr.mw || null, dr.XM = rr.XM || null, dr.system = rr.system || null, dr.Zk = rr.Zk || null, Wr[or] = dr, xr[or] = new mr, xr[or]._pendingMultiCleanup = !1, xr[or]._multiCleanupIDs = dr.multi ? [] : null, dr.system && (Vr.push(or), Vr.sort(((rr, or) => Wr[rr].order - Wr[or].order))), dr.Zk && (Zr.push(or), Zr.sort(((rr, or) => Wr[rr].order - Wr[or].order))), or
-      }, this.overwriteComponent = function(rr, or) {
-        var mr = Wr[rr];
-        if (!mr) throw new Error(`Unknown component: ${rr}`);
-        if (!or) throw new Error("Missing component definition");
-        if (mr.name !== or.name) throw new Error("Overwriting component must use the same name property.");
-        var dr = {};
-        dr.name = rr, dr.multi = !!or.multi, dr.order = isNaN(or.order) ? 99 : or.order, dr.state = or.state || {}, dr.mw = or.mw || null, dr.XM = or.XM || null, dr.system = or.system || null, dr.Zk = or.Zk || null, Wr[rr] = dr, xr[rr]._pendingMultiCleanup = !1, xr[rr]._multiCleanupIDs = dr.multi ? [] : null;
-        var Rr = Vr.indexOf(rr);
-        dr.system && Rr < 0 && Vr.push(rr), !dr.system && Rr >= 0 && Vr.splice(Rr, 1), Vr.sort(((rr, or) => Wr[rr].order - Wr[or].order));
-        var gr = Zr.indexOf(rr);
-        dr.Zk && gr < 0 && Zr.push(rr), !dr.Zk && gr >= 0 && Zr.splice(gr, 1), Zr.sort(((rr, or) => Wr[rr].order - Wr[or].order));
-        var Xr = dr.state;
-        return this.uxr(rr).forEach((rr => {
-          for (var Wr in Xr) Wr in rr || (rr[Wr] = Xr[Wr]);
-          dr.mw && dr.mw(rr.Txr, rr)
-        })), rr
-      }, this.deleteComponent = function(or) {
-        var mr = xr[or];
-        if (!mr) throw new Error(`Unknown component: ${or}`);
-        mr.flush(), mr.list.forEach((rr => {
-          rr && Rr(rr.Txr || rr[0].Txr, or)
+      this.Kbf = ef, this._systems = Lf, this._renderSystems = nf, this.Bbf = function(tf) {
+        var bf = If++;
+        return Array.isArray(tf) && tf.forEach((tf => ff.Qq(bf, tf))), bf
+      }, this.deleteEntity = function(tf) {
+        return Object.keys(ef).forEach((ff => {
+          ef[ff].hash[tf] && af(tf, ff)
+        })), ff
+      }, this.lbf = function(ff) {
+        if (!ff) throw new Error("Missing component definition");
+        var If = ff.name;
+        if (!If) throw new Error("Component definition must have a name property.");
+        if ("string" !== typeof If) throw new Error("Component name must be a string.");
+        if ("" === If) throw new Error("Component name must be a non-empty string.");
+        if (ef[If]) throw new Error(`Component ${If} already exists.`);
+        var Ef = {};
+        return Ef.name = If, Ef.multi = !!ff.multi, Ef.order = isNaN(ff.order) ? 99 : ff.order, Ef.stateConstructor = ff.stateConstructor || null, Ef.state = ff.state || {}, Ef.aK = ff.aK || null, Ef.QV = ff.QV || null, Ef.system = ff.system || null, Ef.hK = ff.hK || null, tf[If] = Ef, ef[If] = new bf, ef[If]._pendingMultiCleanup = !1, ef[If]._multiCleanupIDs = Ef.multi ? [] : null, Ef.system && (Lf.push(If), Lf.sort(((ff, If) => tf[ff].order - tf[If].order))), Ef.hK && (nf.push(If), nf.sort(((ff, If) => tf[ff].order - tf[If].order))), If
+      }, this.overwriteComponent = function(ff, If) {
+        var bf = tf[ff];
+        if (!bf) throw new Error(`Unknown component: ${ff}`);
+        if (!If) throw new Error("Missing component definition");
+        if (bf.name !== If.name) throw new Error("Overwriting component must use the same name property.");
+        var Ef = {};
+        Ef.name = ff, Ef.multi = !!If.multi, Ef.order = isNaN(If.order) ? 99 : If.order, Ef.state = If.state || {}, Ef.aK = If.aK || null, Ef.QV = If.QV || null, Ef.system = If.system || null, Ef.hK = If.hK || null, tf[ff] = Ef, ef[ff]._pendingMultiCleanup = !1, ef[ff]._multiCleanupIDs = Ef.multi ? [] : null;
+        var af = Lf.indexOf(ff);
+        Ef.system && af < 0 && Lf.push(ff), !Ef.system && af >= 0 && Lf.splice(af, 1), Lf.sort(((ff, If) => tf[ff].order - tf[If].order));
+        var df = nf.indexOf(ff);
+        Ef.hK && df < 0 && nf.push(ff), !Ef.hK && df >= 0 && nf.splice(df, 1), nf.sort(((ff, If) => tf[ff].order - tf[If].order));
+        var sf = Ef.state;
+        return this.Abf(ff).forEach((ff => {
+          for (var tf in sf) tf in ff || (ff[tf] = sf[tf]);
+          Ef.aK && Ef.aK(ff.Sbf, ff)
+        })), ff
+      }, this.deleteComponent = function(If) {
+        var bf = ef[If];
+        if (!bf) throw new Error(`Unknown component: ${If}`);
+        bf.flush(), bf.list.forEach((ff => {
+          ff && af(ff.Sbf || ff[0].Sbf, If)
         }));
-        var dr = Vr.indexOf(or),
-          gr = Zr.indexOf(or);
-        return dr > -1 && Vr.splice(dr, 1), gr > -1 && Zr.splice(gr, 1), xr[or].dispose(), delete xr[or], delete Wr[or], rr
-      }, this.A_ = function(rr, or, mr) {
-        var Vr, Zr = Wr[or],
-          dr = xr[or];
-        if (!dr) throw new Error(`Unknown component: ${or}.`);
-        if (dr.hash[rr] && !Zr.multi) throw new Error(`Entity ${rr} already has component: ${or}.`);
-        if (Zr.stateConstructor) {
-          if (!(Vr = new Zr.stateConstructor).hasOwnProperty("Txr")) throw new Error(`Component ${Zr.name} stateConstructor type does not have property __id`);
-          Object.assign(Vr, Zr.state, mr)
-        } else Vr = {
-          Txr: rr,
-          ...Zr.state,
-          ...mr
+        var Ef = Lf.indexOf(If),
+          df = nf.indexOf(If);
+        return Ef > -1 && Lf.splice(Ef, 1), df > -1 && nf.splice(df, 1), ef[If].dispose(), delete ef[If], delete tf[If], ff
+      }, this.Qq = function(ff, If, bf) {
+        var Lf, nf = tf[If],
+          Ef = ef[If];
+        if (!Ef) throw new Error(`Unknown component: ${If}.`);
+        if (Ef.hash[ff] && !nf.multi) throw new Error(`Entity ${ff} already has component: ${If}.`);
+        if (nf.stateConstructor) {
+          if (!(Lf = new nf.stateConstructor).hasOwnProperty("Sbf")) throw new Error(`Component ${nf.name} stateConstructor type does not have property __id`);
+          Object.assign(Lf, nf.state, bf)
+        } else Lf = {
+          Sbf: ff,
+          ...nf.state,
+          ...bf
         };
-        if (Vr.Txr = rr, Zr.multi) {
-          var Rr = dr.hash[rr];
-          Rr || (Rr = [], dr.add(rr, Rr)), Rr.push(Vr)
-        } else dr.add(rr, Vr);
-        return Zr.mw && Zr.mw(rr, Vr), this
-      }, this.Yxr = function(rr, Wr) {
-        var or = xr[Wr];
-        if (!or) throw new Error(`Unknown component: ${Wr}.`);
-        return !!or.hash[rr]
-      }, this.Hxr = function(Wr, or) {
-        if (!xr[or]) throw new Error(`Unknown component: ${or}.`);
-        return Rr(Wr, or), rr
-      }, this.getState = function(rr, Wr) {
-        var or = xr[Wr];
-        if (!or) throw new Error(`Unknown component: ${Wr}.`);
-        return or.hash[rr]
-      }, this.uxr = function(rr) {
-        var Wr = xr[rr];
-        if (!Wr) throw new Error(`Unknown component: ${rr}.`);
-        return nr(), Wr.list
-      }, this.sxr = function(rr) {
-        if (!xr[rr]) throw new Error(`Unknown component: ${rr}.`);
-        var Wr = xr[rr].hash;
-        return rr => Wr[rr]
-      }, this.yxr = function(rr) {
-        if (!xr[rr]) throw new Error(`Unknown component: ${rr}.`);
-        var Wr = xr[rr].hash;
-        return rr => !!Wr[rr]
-      }, this.yn = function(or) {
-        nr();
-        for (var mr = 0; mr < Vr.length; mr++) {
-          var Zr = Vr[mr],
-            dr = Wr[Zr],
-            Rr = xr[Zr];
-          dr.system(or, Rr.list), nr()
+        if (Lf.Sbf = ff, nf.multi) {
+          var af = Ef.hash[ff];
+          af || (af = [], Ef.add(ff, af)), af.push(Lf)
+        } else Ef.add(ff, Lf);
+        return nf.aK && nf.aK(ff, Lf), this
+      }, this.Vbf = function(ff, tf) {
+        var If = ef[tf];
+        if (!If) throw new Error(`Unknown component: ${tf}.`);
+        return !!If.hash[ff]
+      }, this.Ybf = function(tf, If) {
+        if (!ef[If]) throw new Error(`Unknown component: ${If}.`);
+        return af(tf, If), ff
+      }, this.getState = function(ff, tf) {
+        var If = ef[tf];
+        if (!If) throw new Error(`Unknown component: ${tf}.`);
+        return If.hash[ff]
+      }, this.Abf = function(ff) {
+        var tf = ef[ff];
+        if (!tf) throw new Error(`Unknown component: ${ff}.`);
+        return Df(), tf.list
+      }, this.jbf = function(ff) {
+        if (!ef[ff]) throw new Error(`Unknown component: ${ff}.`);
+        var tf = ef[ff].hash;
+        return ff => tf[ff]
+      }, this.Rbf = function(ff) {
+        if (!ef[ff]) throw new Error(`Unknown component: ${ff}.`);
+        var tf = ef[ff].hash;
+        return ff => !!tf[ff]
+      }, this.tD = function(If) {
+        Df();
+        for (var bf = 0; bf < Lf.length; bf++) {
+          var nf = Lf[bf],
+            Ef = tf[nf],
+            af = ef[nf];
+          Ef.system(If, af.list), Df()
         }
-        return rr
-      }, this.render = function(or) {
-        nr();
-        for (var mr = 0; mr < Zr.length; mr++) {
-          var Vr = Zr[mr],
-            dr = Wr[Vr],
-            Rr = xr[Vr];
-          dr.Zk(or, Rr.list), nr()
+        return ff
+      }, this.render = function(If) {
+        Df();
+        for (var bf = 0; bf < nf.length; bf++) {
+          var Lf = nf[bf],
+            Ef = tf[Lf],
+            af = ef[Lf];
+          Ef.hK(If, af.list), Df()
         }
-        return rr
-      }, this.removeMultiComponent = function(or, mr, Vr) {
-        var Zr = Wr[mr],
-          Rr = xr[mr];
-        if (!Rr) throw new Error(`Unknown component: ${mr}.`);
-        if (!Zr.multi) throw new Error("removeMultiComponent called on non-multi component");
-        return function(rr, Wr, or, mr) {
-          var xr = or.hash[rr];
-          if (xr) {
-            var Vr = xr[mr];
-            Vr && (xr[mr] = null, Wr.XM && Wr.XM(rr, Vr), dr.multiComps.push({
-              entID: rr,
-              data: or
-            }), gr())
+        return ff
+      }, this.removeMultiComponent = function(If, bf, Lf) {
+        var nf = tf[bf],
+          af = ef[bf];
+        if (!af) throw new Error(`Unknown component: ${bf}.`);
+        if (!nf.multi) throw new Error("removeMultiComponent called on non-multi component");
+        return function(ff, tf, If, bf) {
+          var ef = If.hash[ff];
+          if (ef) {
+            var Lf = ef[bf];
+            Lf && (ef[bf] = null, tf.QV && tf.QV(ff, Lf), Ef.multiComps.push({
+              entID: ff,
+              data: If
+            }), df())
           }
-        }(or, Zr, Rr, Vr), rr
+        }(If, nf, af, Lf), ff
       }
     };
-    var mr = or(43156)
+    var bf = If(43161)
   },
-  43156: rr => {
-    function Wr(rr, Wr) {
-      var or = rr._map[Wr];
-      if (delete rr.hash[Wr], delete rr._map[Wr], or === rr.list.length - 1) rr.list.pop(), rr._idList.pop();
+  43161: ff => {
+    function tf(ff, tf) {
+      var If = ff._map[tf];
+      if (delete ff.hash[tf], delete ff._map[tf], If === ff.list.length - 1) ff.list.pop(), ff._idList.pop();
       else {
-        var mr = rr.list.pop();
-        rr.list[or] = mr;
-        var xr = rr._idList.pop();
-        rr._idList[or] = xr, rr._map[xr] = or
+        var bf = ff.list.pop();
+        ff.list[If] = bf;
+        var ef = ff._idList.pop();
+        ff._idList[If] = ef, ff._map[ef] = If
       }
     }
-    rr.exports = class {
+    ff.exports = class {
       constructor() {
         this.list = [], this.hash = {}, this._map = {}, this._idList = [], this._pendingRemovals = []
       }
-      add(rr, Wr) {
-        if ("number" === typeof this._map[rr]) {
-          var or = this._map[rr];
-          this.hash[rr] = Wr, this.list[or] = Wr, this._idList[or] = rr
-        } else this._map[rr] = this.list.length, this.hash[rr] = Wr, this.list.push(Wr), this._idList.push(rr)
+      add(ff, tf) {
+        if ("number" === typeof this._map[ff]) {
+          var If = this._map[ff];
+          this.hash[ff] = tf, this.list[If] = tf, this._idList[If] = ff
+        } else this._map[ff] = this.list.length, this.hash[ff] = tf, this.list.push(tf), this._idList.push(ff)
       }
-      remove(rr) {
-        var Wr = this._map[rr];
-        this.hash[rr] = null, this.list[Wr] = null, this._pendingRemovals.push(rr)
+      remove(ff) {
+        var tf = this._map[ff];
+        this.hash[ff] = null, this.list[tf] = null, this._pendingRemovals.push(ff)
       }
       dispose() {
         this.list = null, this.hash = null, this._map = null, this._idList = null, this._pendingRemovals.length = 0
       }
       flush() {
-        for (var rr = 0; rr < this._pendingRemovals.length; rr++) {
-          var or = this._pendingRemovals[rr];
-          null === this.hash[or] && Wr(this, or)
+        for (var ff = 0; ff < this._pendingRemovals.length; ff++) {
+          var If = this._pendingRemovals[ff];
+          null === this.hash[If] && tf(this, If)
         }
         this._pendingRemovals.length = 0
       }
     }
   },
-  43095: rr => {
-    rr.exports = function(rr) {
-      for (var Wr = new Array(rr), or = 0; or < rr; ++or) Wr[or] = or;
-      return Wr
+  43099: ff => {
+    ff.exports = function(ff) {
+      for (var tf = new Array(ff), If = 0; If < ff; ++If) tf[If] = If;
+      return tf
     }
   },
-  43101: rr => {
-    function Wr(rr) {
-      return !!rr.constructor && "function" === typeof rr.constructor.isBuffer && rr.constructor.isBuffer(rr)
+  43103: ff => {
+    function tf(ff) {
+      return !!ff.constructor && "function" === typeof ff.constructor.isBuffer && ff.constructor.isBuffer(ff)
     }
-    rr.exports = function(rr) {
-      return null != rr && (Wr(rr) || function(rr) {
-        return "function" === typeof rr.readFloatLE && "function" === typeof rr.slice && Wr(rr.slice(0, 0))
-      }(rr) || !!rr._isBuffer)
+    ff.exports = function(ff) {
+      return null != ff && (tf(ff) || function(ff) {
+        return "function" === typeof ff.readFloatLE && "function" === typeof ff.slice && tf(ff.slice(0, 0))
+      }(ff) || !!ff._isBuffer)
     }
   },
-  43286: (rr, Wr, or) => {
-    rr = or.nmd(rr);
-    var mr = "__lodash_hash_undefined__",
-      xr = 9007199254740991,
-      Vr = "[object Arguments]",
-      Zr = "[object Boolean]",
-      dr = "[object Date]",
-      Rr = "[object Function]",
-      gr = "[object GeneratorFunction]",
-      Xr = "[object Map]",
-      nr = "[object Number]",
-      Sr = "[object Object]",
-      Er = "[object Promise]",
-      Br = "[object RegExp]",
-      Nr = "[object Set]",
-      Ur = "[object String]",
-      zr = "[object Symbol]",
-      Dr = "[object WeakMap]",
-      pr = "[object ArrayBuffer]",
-      Kr = "[object DataView]",
-      Lr = "[object Float32Array]",
-      lr = "[object Float64Array]",
-      Qr = "[object Int8Array]",
-      Fr = "[object Int16Array]",
-      ar = "[object Int32Array]",
-      Cr = "[object Uint8Array]",
-      Ar = "[object Uint8ClampedArray]",
-      fr = "[object Uint16Array]",
-      wr = "[object Uint32Array]",
-      Or = /\w*$/,
-      kr = /^\[object .+?Constructor\]$/,
-      hr = /^(?:0|[1-9]\d*)$/,
-      cr = {};
-    cr[Vr] = cr["[object Array]"] = cr[pr] = cr[Kr] = cr[Zr] = cr[dr] = cr[Lr] = cr[lr] = cr[Qr] = cr[Fr] = cr[ar] = cr[Xr] = cr[nr] = cr[Sr] = cr[Br] = cr[Nr] = cr[Ur] = cr[zr] = cr[Cr] = cr[Ar] = cr[fr] = cr[wr] = !0, cr["[object Error]"] = cr[Rr] = cr[Dr] = !1;
-    var br = "object" == typeof or.g && or.g && or.g.Object === Object && or.g,
-      Gr = "object" == typeof self && self && self.Object === Object && self,
-      tr = br || Gr || Function("return this")(),
-      er = Wr && !Wr.nodeType && Wr,
-      Ir = er && rr && !rr.nodeType && rr,
-      vr = Ir && Ir.exports === er;
+  43299: (ff, tf, If) => {
+    ff = If.nmd(ff);
+    var bf = "__lodash_hash_undefined__",
+      ef = 9007199254740991,
+      Lf = "[object Arguments]",
+      nf = "[object Boolean]",
+      Ef = "[object Date]",
+      af = "[object Function]",
+      df = "[object GeneratorFunction]",
+      sf = "[object Map]",
+      Df = "[object Number]",
+      zf = "[object Object]",
+      uf = "[object Promise]",
+      Xf = "[object RegExp]",
+      of = "[object Set]",
+      Cf = "[object String]",
+      wf = "[object Symbol]",
+      Uf = "[object WeakMap]",
+      Jf = "[object ArrayBuffer]",
+      rf = "[object DataView]",
+      Tf = "[object Float32Array]",
+      Of = "[object Float64Array]",
+      kf = "[object Int8Array]",
+      Kf = "[object Int16Array]",
+      lf = "[object Int32Array]",
+      Bf = "[object Uint8Array]",
+      Qf = "[object Uint8ClampedArray]",
+      Yf = "[object Uint16Array]",
+      Af = "[object Uint32Array]",
+      Sf = /\w*$/,
+      Vf = /^\[object .+?Constructor\]$/,
+      jf = /^(?:0|[1-9]\d*)$/,
+      Rf = {};
+    Rf[Lf] = Rf["[object Array]"] = Rf[Jf] = Rf[rf] = Rf[nf] = Rf[Ef] = Rf[Tf] = Rf[Of] = Rf[kf] = Rf[Kf] = Rf[lf] = Rf[sf] = Rf[Df] = Rf[zf] = Rf[Xf] = Rf[of] = Rf[Cf] = Rf[wf] = Rf[Bf] = Rf[Qf] = Rf[Yf] = Rf[Af] = !0, Rf["[object Error]"] = Rf[af] = Rf[Uf] = !1;
+    var Pf = "object" == typeof If.g && If.g && If.g.Object === Object && If.g,
+      yf = "object" == typeof self && self && self.Object === Object && self,
+      mf = Pf || yf || Function("return this")(),
+      hf = tf && !tf.nodeType && tf,
+      vf = hf && ff && !ff.nodeType && ff,
+      Nf = vf && vf.exports === hf;
 
-    function Mr(rr, Wr) {
-      return rr.set(Wr[0], Wr[1]), rr
+    function Gf(ff, tf) {
+      return ff.set(tf[0], tf[1]), ff
     }
 
-    function Jr(rr, Wr) {
-      return rr.add(Wr), rr
+    function Zf(ff, tf) {
+      return ff.add(tf), ff
     }
 
-    function qr(rr, Wr, or, mr) {
-      var xr = -1,
-        Vr = rr ? rr.length : 0;
-      for (mr && Vr && (or = rr[++xr]); ++xr < Vr;) or = Wr(or, rr[xr], xr, rr);
-      return or
+    function xf(ff, tf, If, bf) {
+      var ef = -1,
+        Lf = ff ? ff.length : 0;
+      for (bf && Lf && (If = ff[++ef]); ++ef < Lf;) If = tf(If, ff[ef], ef, ff);
+      return If
     }
 
-    function Hr(rr) {
-      var Wr = !1;
-      if (null != rr && "function" != typeof rr.toString) try {
-        Wr = !!(rr + "")
-      } catch (or) {}
-      return Wr
+    function Mf(ff) {
+      var tf = !1;
+      if (null != ff && "function" != typeof ff.toString) try {
+        tf = !!(ff + "")
+      } catch (If) {}
+      return tf
     }
 
-    function ur(rr) {
-      var Wr = -1,
-        or = Array(rr.size);
-      return rr.forEach((function(rr, mr) {
-        or[++Wr] = [mr, rr]
-      })), or
+    function Wf(ff) {
+      var tf = -1,
+        If = Array(ff.size);
+      return ff.forEach((function(ff, bf) {
+        If[++tf] = [bf, ff]
+      })), If
     }
 
-    function Tr(rr, Wr) {
-      return function(or) {
-        return rr(Wr(or))
+    function qf(ff, tf) {
+      return function(If) {
+        return ff(tf(If))
       }
     }
 
-    function Yr(rr) {
-      var Wr = -1,
-        or = Array(rr.size);
-      return rr.forEach((function(rr) {
-        or[++Wr] = rr
-      })), or
+    function gf(ff) {
+      var tf = -1,
+        If = Array(ff.size);
+      return ff.forEach((function(ff) {
+        If[++tf] = ff
+      })), If
     }
-    var sr = Array.prototype,
-      yr = Function.prototype,
-      ir = Object.prototype,
-      Pr = tr["__core-js_shared__"],
-      jr = function() {
-        var rr = /[^.]+$/.exec(Pr && Pr.keys && Pr.keys.IE_PROTO || "");
-        return rr ? "Symbol(src)_1." + rr : ""
+    var pf = Array.prototype,
+      Ff = Function.prototype,
+      Hf = Object.prototype,
+      ft = mf["__core-js_shared__"],
+      tt = function() {
+        var ff = /[^.]+$/.exec(ft && ft.keys && ft.keys.IE_PROTO || "");
+        return ff ? "Symbol(src)_1." + ff : ""
       }(),
-      rW = yr.toString,
-      WW = ir.hasOwnProperty,
-      oW = ir.toString,
-      mW = RegExp("^" + rW.call(WW).replace(/[\\^$.*+?()[\]{}|]/g, "\\$&").replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, "$1.*?") + "$"),
-      xW = vr ? tr.zn : void 0,
-      VW = tr.Symbol,
-      ZW = tr.Uint8Array,
-      dW = Tr(Object.getPrototypeOf, Object),
-      RW = Object.create,
-      gW = ir.propertyIsEnumerable,
-      XW = sr.splice,
-      nW = Object.getOwnPropertySymbols,
-      SW = xW ? xW.isBuffer : void 0,
-      EW = Tr(Object.keys, Object),
-      BW = vW(tr, "DataView"),
-      NW = vW(tr, "Map"),
-      UW = vW(tr, "Promise"),
-      zW = vW(tr, "Set"),
-      DW = vW(tr, "WeakMap"),
-      pW = vW(Object, "create"),
-      KW = uW(BW),
-      LW = uW(NW),
-      lW = uW(UW),
-      QW = uW(zW),
-      FW = uW(DW),
-      aW = VW ? VW.prototype : void 0,
-      CW = aW ? aW.valueOf : void 0;
+      It = Ff.toString,
+      bt = Hf.hasOwnProperty,
+      et = Hf.toString,
+      Lt = RegExp("^" + It.call(bt).replace(/[\\^$.*+?()[\]{}|]/g, "\\$&").replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, "$1.*?") + "$"),
+      nt = Nf ? mf.ks : void 0,
+      Et = mf.Symbol,
+      dt = mf.Uint8Array,
+      ct = qf(Object.getPrototypeOf, Object),
+      st = Object.create,
+      Dt = Hf.propertyIsEnumerable,
+      zt = pf.splice,
+      ut = Object.getOwnPropertySymbols,
+      Xt = nt ? nt.isBuffer : void 0,
+      ot = qf(Object.keys, Object),
+      Ct = Zt(mf, "DataView"),
+      wt = Zt(mf, "Map"),
+      Ut = Zt(mf, "Promise"),
+      Jt = Zt(mf, "Set"),
+      rt = Zt(mf, "WeakMap"),
+      Tt = Zt(Object, "create"),
+      Ot = qt(Ct),
+      kt = qt(wt),
+      Kt = qt(Ut),
+      lt = qt(Jt),
+      Bt = qt(rt),
+      Qt = Et ? Et.prototype : void 0,
+      Yt = Qt ? Qt.valueOf : void 0;
 
-    function AW(rr) {
-      var Wr = -1,
-        or = rr ? rr.length : 0;
-      for (this.clear(); ++Wr < or;) {
-        var mr = rr[Wr];
-        this.set(mr[0], mr[1])
+    function At(ff) {
+      var tf = -1,
+        If = ff ? ff.length : 0;
+      for (this.clear(); ++tf < If;) {
+        var bf = ff[tf];
+        this.set(bf[0], bf[1])
       }
     }
 
-    function fW(rr) {
-      var Wr = -1,
-        or = rr ? rr.length : 0;
-      for (this.clear(); ++Wr < or;) {
-        var mr = rr[Wr];
-        this.set(mr[0], mr[1])
+    function St(ff) {
+      var tf = -1,
+        If = ff ? ff.length : 0;
+      for (this.clear(); ++tf < If;) {
+        var bf = ff[tf];
+        this.set(bf[0], bf[1])
       }
     }
 
-    function wW(rr) {
-      var Wr = -1,
-        or = rr ? rr.length : 0;
-      for (this.clear(); ++Wr < or;) {
-        var mr = rr[Wr];
-        this.set(mr[0], mr[1])
+    function Vt(ff) {
+      var tf = -1,
+        If = ff ? ff.length : 0;
+      for (this.clear(); ++tf < If;) {
+        var bf = ff[tf];
+        this.set(bf[0], bf[1])
       }
     }
 
-    function OW(rr) {
-      this.__data__ = new fW(rr)
+    function jt(ff) {
+      this.__data__ = new St(ff)
     }
 
-    function kW(rr, Wr) {
-      var or = YW(rr) || function(rr) {
-          return function(rr) {
-            return function(rr) {
-              return !!rr && "object" == typeof rr
-            }(rr) && sW(rr)
-          }(rr) && WW.call(rr, "callee") && (!gW.call(rr, "callee") || oW.call(rr) == Vr)
-        }(rr) ? function(rr, Wr) {
-          for (var or = -1, mr = Array(rr); ++or < rr;) mr[or] = Wr(or);
-          return mr
-        }(rr.length, String) : [],
-        mr = or.length,
-        xr = !!mr;
-      for (var Zr in rr) !Wr && !WW.call(rr, Zr) || xr && ("length" == Zr || qW(Zr, mr)) || or.push(Zr);
-      return or
+    function Rt(ff, tf) {
+      var If = pt(ff) || function(ff) {
+          return function(ff) {
+            return function(ff) {
+              return !!ff && "object" == typeof ff
+            }(ff) && Ft(ff)
+          }(ff) && bt.call(ff, "callee") && (!Dt.call(ff, "callee") || et.call(ff) == Lf)
+        }(ff) ? function(ff, tf) {
+          for (var If = -1, bf = Array(ff); ++If < ff;) bf[If] = tf(If);
+          return bf
+        }(ff.length, String) : [],
+        bf = If.length,
+        ef = !!bf;
+      for (var nf in ff) !tf && !bt.call(ff, nf) || ef && ("length" == nf || Mt(nf, bf)) || If.push(nf);
+      return If
     }
 
-    function hW(rr, Wr, or) {
-      var mr = rr[Wr];
-      WW.call(rr, Wr) && TW(mr, or) && (void 0 !== or || Wr in rr) || (rr[Wr] = or)
+    function Pt(ff, tf, If) {
+      var bf = ff[tf];
+      bt.call(ff, tf) && gt(bf, If) && (void 0 !== If || tf in ff) || (ff[tf] = If)
     }
 
-    function cW(rr, Wr) {
-      for (var or = rr.length; or--;)
-        if (TW(rr[or][0], Wr)) return or;
+    function yt(ff, tf) {
+      for (var If = ff.length; If--;)
+        if (gt(ff[If][0], tf)) return If;
       return -1
     }
 
-    function bW(rr, Wr, or, mr, xr, Er, Dr) {
-      var kr;
-      if (mr && (kr = Er ? mr(rr, xr, Er, Dr) : mr(rr)), void 0 !== kr) return kr;
-      if (!PW(rr)) return rr;
-      var hr = YW(rr);
-      if (hr) {
-        if (kr = function(rr) {
-            var Wr = rr.length,
-              or = rr.constructor(Wr);
-            Wr && "string" == typeof rr[0] && WW.call(rr, "index") && (or.index = rr.index, or.input = rr.input);
-            return or
-          }(rr), !Wr) return function(rr, Wr) {
-          var or = -1,
-            mr = rr.length;
-          Wr || (Wr = Array(mr));
-          for (; ++or < mr;) Wr[or] = rr[or];
-          return Wr
-        }(rr, kr)
+    function mt(ff, tf, If, bf, ef, uf, Uf) {
+      var Vf;
+      if (bf && (Vf = uf ? bf(ff, ef, uf, Uf) : bf(ff)), void 0 !== Vf) return Vf;
+      if (!tI(ff)) return ff;
+      var jf = pt(ff);
+      if (jf) {
+        if (Vf = function(ff) {
+            var tf = ff.length,
+              If = ff.constructor(tf);
+            tf && "string" == typeof ff[0] && bt.call(ff, "index") && (If.index = ff.index, If.input = ff.input);
+            return If
+          }(ff), !tf) return function(ff, tf) {
+          var If = -1,
+            bf = ff.length;
+          tf || (tf = Array(bf));
+          for (; ++If < bf;) tf[If] = ff[If];
+          return tf
+        }(ff, Vf)
       } else {
-        var br = JW(rr),
-          Gr = br == Rr || br == gr;
-        if (yW(rr)) return function(rr, Wr) {
-          if (Wr) return rr.slice();
-          var or = new rr.constructor(rr.length);
-          return rr.copy(or), or
-        }(rr, Wr);
-        if (br == Sr || br == Vr || Gr && !Er) {
-          if (Hr(rr)) return Er ? rr : {};
-          if (kr = function(rr) {
-              return "function" != typeof rr.constructor || HW(rr) ? {} : (Wr = dW(rr), PW(Wr) ? RW(Wr) : {});
-              var Wr
-            }(Gr ? {} : rr), !Wr) return function(rr, Wr) {
-            return eW(rr, MW(rr), Wr)
-          }(rr, function(rr, Wr) {
-            return rr && eW(Wr, jW(Wr), rr)
-          }(kr, rr))
+        var Pf = it(ff),
+          yf = Pf == af || Pf == df;
+        if (Ht(ff)) return function(ff, tf) {
+          if (tf) return ff.slice();
+          var If = new ff.constructor(ff.length);
+          return ff.copy(If), If
+        }(ff, tf);
+        if (Pf == zf || Pf == Lf || yf && !uf) {
+          if (Mf(ff)) return uf ? ff : {};
+          if (Vf = function(ff) {
+              return "function" != typeof ff.constructor || Wt(ff) ? {} : (tf = ct(ff), tI(tf) ? st(tf) : {});
+              var tf
+            }(yf ? {} : ff), !tf) return function(ff, tf) {
+            return Nt(ff, xt(ff), tf)
+          }(ff, function(ff, tf) {
+            return ff && Nt(tf, II(tf), ff)
+          }(Vf, ff))
         } else {
-          if (!cr[br]) return Er ? rr : {};
-          kr = function(rr, Wr, or, mr) {
-            var xr = rr.constructor;
-            switch (Wr) {
-              case pr:
-                return tW(rr);
-              case Zr:
-              case dr:
-                return new xr(+rr);
-              case Kr:
-                return function(rr, Wr) {
-                  var or = Wr ? tW(rr.buffer) : rr.buffer;
-                  return new rr.constructor(or, rr.byteOffset, rr.byteLength)
-                }(rr, mr);
-              case Lr:
-              case lr:
-              case Qr:
-              case Fr:
-              case ar:
-              case Cr:
-              case Ar:
-              case fr:
-              case wr:
-                return function(rr, Wr) {
-                  var or = Wr ? tW(rr.buffer) : rr.buffer;
-                  return new rr.constructor(or, rr.byteOffset, rr.length)
-                }(rr, mr);
-              case Xr:
-                return function(rr, Wr, or) {
-                  var mr = Wr ? or(ur(rr), !0) : ur(rr);
-                  return qr(mr, Mr, new rr.constructor)
-                }(rr, mr, or);
-              case nr:
-              case Ur:
-                return new xr(rr);
-              case Br:
-                return function(rr) {
-                  var Wr = new rr.constructor(rr.source, Or.exec(rr));
-                  return Wr.lastIndex = rr.lastIndex, Wr
-                }(rr);
-              case Nr:
-                return function(rr, Wr, or) {
-                  var mr = Wr ? or(Yr(rr), !0) : Yr(rr);
-                  return qr(mr, Jr, new rr.constructor)
-                }(rr, mr, or);
-              case zr:
-                return Vr = rr, CW ? Object(CW.call(Vr)) : {}
+          if (!Rf[Pf]) return uf ? ff : {};
+          Vf = function(ff, tf, If, bf) {
+            var ef = ff.constructor;
+            switch (tf) {
+              case Jf:
+                return vt(ff);
+              case nf:
+              case Ef:
+                return new ef(+ff);
+              case rf:
+                return function(ff, tf) {
+                  var If = tf ? vt(ff.buffer) : ff.buffer;
+                  return new ff.constructor(If, ff.byteOffset, ff.byteLength)
+                }(ff, bf);
+              case Tf:
+              case Of:
+              case kf:
+              case Kf:
+              case lf:
+              case Bf:
+              case Qf:
+              case Yf:
+              case Af:
+                return function(ff, tf) {
+                  var If = tf ? vt(ff.buffer) : ff.buffer;
+                  return new ff.constructor(If, ff.byteOffset, ff.length)
+                }(ff, bf);
+              case sf:
+                return function(ff, tf, If) {
+                  var bf = tf ? If(Wf(ff), !0) : Wf(ff);
+                  return xf(bf, Gf, new ff.constructor)
+                }(ff, bf, If);
+              case Df:
+              case Cf:
+                return new ef(ff);
+              case Xf:
+                return function(ff) {
+                  var tf = new ff.constructor(ff.source, Sf.exec(ff));
+                  return tf.lastIndex = ff.lastIndex, tf
+                }(ff);
+              case of:
+                return function(ff, tf, If) {
+                  var bf = tf ? If(gf(ff), !0) : gf(ff);
+                  return xf(bf, Zf, new ff.constructor)
+                }(ff, bf, If);
+              case wf:
+                return Lf = ff, Yt ? Object(Yt.call(Lf)) : {}
             }
-            var Vr
-          }(rr, br, bW, Wr)
+            var Lf
+          }(ff, Pf, mt, tf)
         }
       }
-      Dr || (Dr = new OW);
-      var tr = Dr.get(rr);
-      if (tr) return tr;
-      if (Dr.set(rr, kr), !hr) var er = or ? function(rr) {
-        return function(rr, Wr, or) {
-          var mr = Wr(rr);
-          return YW(rr) ? mr : function(rr, Wr) {
-            for (var or = -1, mr = Wr.length, xr = rr.length; ++or < mr;) rr[xr + or] = Wr[or];
-            return rr
-          }(mr, or(rr))
-        }(rr, jW, MW)
-      }(rr) : jW(rr);
-      return function(rr, Wr) {
-        for (var or = -1, mr = rr ? rr.length : 0; ++or < mr && !1 !== Wr(rr[or], or, rr););
-      }(er || rr, (function(xr, Vr) {
-        er && (xr = rr[Vr = xr]), hW(kr, Vr, bW(xr, Wr, or, mr, Vr, rr, Dr))
-      })), kr
+      Uf || (Uf = new jt);
+      var mf = Uf.get(ff);
+      if (mf) return mf;
+      if (Uf.set(ff, Vf), !jf) var hf = If ? function(ff) {
+        return function(ff, tf, If) {
+          var bf = tf(ff);
+          return pt(ff) ? bf : function(ff, tf) {
+            for (var If = -1, bf = tf.length, ef = ff.length; ++If < bf;) ff[ef + If] = tf[If];
+            return ff
+          }(bf, If(ff))
+        }(ff, II, xt)
+      }(ff) : II(ff);
+      return function(ff, tf) {
+        for (var If = -1, bf = ff ? ff.length : 0; ++If < bf && !1 !== tf(ff[If], If, ff););
+      }(hf || ff, (function(ef, Lf) {
+        hf && (ef = ff[Lf = ef]), Pt(Vf, Lf, mt(ef, tf, If, bf, Lf, ff, Uf))
+      })), Vf
     }
 
-    function GW(rr) {
-      return !(!PW(rr) || (Wr = rr, jr && jr in Wr)) && (iW(rr) || Hr(rr) ? mW : kr).test(uW(rr));
-      var Wr
+    function ht(ff) {
+      return !(!tI(ff) || (tf = ff, tt && tt in tf)) && (fI(ff) || Mf(ff) ? Lt : Vf).test(qt(ff));
+      var tf
     }
 
-    function tW(rr) {
-      var Wr = new rr.constructor(rr.byteLength);
-      return new ZW(Wr).set(new ZW(rr)), Wr
+    function vt(ff) {
+      var tf = new ff.constructor(ff.byteLength);
+      return new dt(tf).set(new dt(ff)), tf
     }
 
-    function eW(rr, Wr, or, mr) {
-      or || (or = {});
-      for (var xr = -1, Vr = Wr.length; ++xr < Vr;) {
-        var Zr = Wr[xr],
-          dr = mr ? mr(or[Zr], rr[Zr], Zr, or, rr) : void 0;
-        hW(or, Zr, void 0 === dr ? rr[Zr] : dr)
+    function Nt(ff, tf, If, bf) {
+      If || (If = {});
+      for (var ef = -1, Lf = tf.length; ++ef < Lf;) {
+        var nf = tf[ef],
+          Ef = bf ? bf(If[nf], ff[nf], nf, If, ff) : void 0;
+        Pt(If, nf, void 0 === Ef ? ff[nf] : Ef)
       }
-      return or
+      return If
     }
 
-    function IW(rr, Wr) {
-      var or = rr.__data__;
-      return function(rr) {
-        var Wr = typeof rr;
-        return "string" == Wr || "number" == Wr || "symbol" == Wr || "boolean" == Wr ? "__proto__" !== rr : null === rr
-      }(Wr) ? or["string" == typeof Wr ? "string" : "hash"] : or.map
+    function Gt(ff, tf) {
+      var If = ff.__data__;
+      return function(ff) {
+        var tf = typeof ff;
+        return "string" == tf || "number" == tf || "symbol" == tf || "boolean" == tf ? "__proto__" !== ff : null === ff
+      }(tf) ? If["string" == typeof tf ? "string" : "hash"] : If.map
     }
 
-    function vW(rr, Wr) {
-      var or = function(rr, Wr) {
-        return null == rr ? void 0 : rr[Wr]
-      }(rr, Wr);
-      return GW(or) ? or : void 0
+    function Zt(ff, tf) {
+      var If = function(ff, tf) {
+        return null == ff ? void 0 : ff[tf]
+      }(ff, tf);
+      return ht(If) ? If : void 0
     }
-    AW.prototype.clear = function() {
-      this.__data__ = pW ? pW(null) : {}
-    }, AW.prototype.delete = function(rr) {
-      return this.has(rr) && delete this.__data__[rr]
-    }, AW.prototype.get = function(rr) {
-      var Wr = this.__data__;
-      if (pW) {
-        var or = Wr[rr];
-        return or === mr ? void 0 : or
+    At.prototype.clear = function() {
+      this.__data__ = Tt ? Tt(null) : {}
+    }, At.prototype.delete = function(ff) {
+      return this.has(ff) && delete this.__data__[ff]
+    }, At.prototype.get = function(ff) {
+      var tf = this.__data__;
+      if (Tt) {
+        var If = tf[ff];
+        return If === bf ? void 0 : If
       }
-      return WW.call(Wr, rr) ? Wr[rr] : void 0
-    }, AW.prototype.has = function(rr) {
-      var Wr = this.__data__;
-      return pW ? void 0 !== Wr[rr] : WW.call(Wr, rr)
-    }, AW.prototype.set = function(rr, Wr) {
-      return this.__data__[rr] = pW && void 0 === Wr ? mr : Wr, this
-    }, fW.prototype.clear = function() {
+      return bt.call(tf, ff) ? tf[ff] : void 0
+    }, At.prototype.has = function(ff) {
+      var tf = this.__data__;
+      return Tt ? void 0 !== tf[ff] : bt.call(tf, ff)
+    }, At.prototype.set = function(ff, tf) {
+      return this.__data__[ff] = Tt && void 0 === tf ? bf : tf, this
+    }, St.prototype.clear = function() {
       this.__data__ = []
-    }, fW.prototype.delete = function(rr) {
-      var Wr = this.__data__,
-        or = cW(Wr, rr);
-      return !(or < 0) && (or == Wr.length - 1 ? Wr.pop() : XW.call(Wr, or, 1), !0)
-    }, fW.prototype.get = function(rr) {
-      var Wr = this.__data__,
-        or = cW(Wr, rr);
-      return or < 0 ? void 0 : Wr[or][1]
-    }, fW.prototype.has = function(rr) {
-      return cW(this.__data__, rr) > -1
-    }, fW.prototype.set = function(rr, Wr) {
-      var or = this.__data__,
-        mr = cW(or, rr);
-      return mr < 0 ? or.push([rr, Wr]) : or[mr][1] = Wr, this
-    }, wW.prototype.clear = function() {
+    }, St.prototype.delete = function(ff) {
+      var tf = this.__data__,
+        If = yt(tf, ff);
+      return !(If < 0) && (If == tf.length - 1 ? tf.pop() : zt.call(tf, If, 1), !0)
+    }, St.prototype.get = function(ff) {
+      var tf = this.__data__,
+        If = yt(tf, ff);
+      return If < 0 ? void 0 : tf[If][1]
+    }, St.prototype.has = function(ff) {
+      return yt(this.__data__, ff) > -1
+    }, St.prototype.set = function(ff, tf) {
+      var If = this.__data__,
+        bf = yt(If, ff);
+      return bf < 0 ? If.push([ff, tf]) : If[bf][1] = tf, this
+    }, Vt.prototype.clear = function() {
       this.__data__ = {
-        hash: new AW,
-        map: new(NW || fW),
-        string: new AW
+        hash: new At,
+        map: new(wt || St),
+        string: new At
       }
-    }, wW.prototype.delete = function(rr) {
-      return IW(this, rr).delete(rr)
-    }, wW.prototype.get = function(rr) {
-      return IW(this, rr).get(rr)
-    }, wW.prototype.has = function(rr) {
-      return IW(this, rr).has(rr)
-    }, wW.prototype.set = function(rr, Wr) {
-      return IW(this, rr).set(rr, Wr), this
-    }, OW.prototype.clear = function() {
-      this.__data__ = new fW
-    }, OW.prototype.delete = function(rr) {
-      return this.__data__.delete(rr)
-    }, OW.prototype.get = function(rr) {
-      return this.__data__.get(rr)
-    }, OW.prototype.has = function(rr) {
-      return this.__data__.has(rr)
-    }, OW.prototype.set = function(rr, Wr) {
-      var or = this.__data__;
-      if (or instanceof fW) {
-        var mr = or.__data__;
-        if (!NW || mr.length < 199) return mr.push([rr, Wr]), this;
-        or = this.__data__ = new wW(mr)
+    }, Vt.prototype.delete = function(ff) {
+      return Gt(this, ff).delete(ff)
+    }, Vt.prototype.get = function(ff) {
+      return Gt(this, ff).get(ff)
+    }, Vt.prototype.has = function(ff) {
+      return Gt(this, ff).has(ff)
+    }, Vt.prototype.set = function(ff, tf) {
+      return Gt(this, ff).set(ff, tf), this
+    }, jt.prototype.clear = function() {
+      this.__data__ = new St
+    }, jt.prototype.delete = function(ff) {
+      return this.__data__.delete(ff)
+    }, jt.prototype.get = function(ff) {
+      return this.__data__.get(ff)
+    }, jt.prototype.has = function(ff) {
+      return this.__data__.has(ff)
+    }, jt.prototype.set = function(ff, tf) {
+      var If = this.__data__;
+      if (If instanceof St) {
+        var bf = If.__data__;
+        if (!wt || bf.length < 199) return bf.push([ff, tf]), this;
+        If = this.__data__ = new Vt(bf)
       }
-      return or.set(rr, Wr), this
+      return If.set(ff, tf), this
     };
-    var MW = nW ? Tr(nW, Object) : function() {
+    var xt = ut ? qf(ut, Object) : function() {
         return []
       },
-      JW = function(rr) {
-        return oW.call(rr)
+      it = function(ff) {
+        return et.call(ff)
       };
 
-    function qW(rr, Wr) {
-      return !!(Wr = null == Wr ? xr : Wr) && ("number" == typeof rr || hr.test(rr)) && rr > -1 && rr % 1 == 0 && rr < Wr
+    function Mt(ff, tf) {
+      return !!(tf = null == tf ? ef : tf) && ("number" == typeof ff || jf.test(ff)) && ff > -1 && ff % 1 == 0 && ff < tf
     }
 
-    function HW(rr) {
-      var Wr = rr && rr.constructor;
-      return rr === ("function" == typeof Wr && Wr.prototype || ir)
+    function Wt(ff) {
+      var tf = ff && ff.constructor;
+      return ff === ("function" == typeof tf && tf.prototype || Hf)
     }
 
-    function uW(rr) {
-      if (null != rr) {
+    function qt(ff) {
+      if (null != ff) {
         try {
-          return rW.call(rr)
-        } catch (Wr) {}
+          return It.call(ff)
+        } catch (tf) {}
         try {
-          return rr + ""
-        } catch (Wr) {}
+          return ff + ""
+        } catch (tf) {}
       }
       return ""
     }
 
-    function TW(rr, Wr) {
-      return rr === Wr || rr !== rr && Wr !== Wr
-    }(BW && JW(new BW(new ArrayBuffer(1))) != Kr || NW && JW(new NW) != Xr || UW && JW(UW.resolve()) != Er || zW && JW(new zW) != Nr || DW && JW(new DW) != Dr) && (JW = function(rr) {
-      var Wr = oW.call(rr),
-        or = Wr == Sr ? rr.constructor : void 0,
-        mr = or ? uW(or) : void 0;
-      if (mr) switch (mr) {
-        case KW:
-          return Kr;
-        case LW:
-          return Xr;
-        case lW:
-          return Er;
-        case QW:
-          return Nr;
-        case FW:
-          return Dr
+    function gt(ff, tf) {
+      return ff === tf || ff !== ff && tf !== tf
+    }(Ct && it(new Ct(new ArrayBuffer(1))) != rf || wt && it(new wt) != sf || Ut && it(Ut.resolve()) != uf || Jt && it(new Jt) != of || rt && it(new rt) != Uf) && (it = function(ff) {
+      var tf = et.call(ff),
+        If = tf == zf ? ff.constructor : void 0,
+        bf = If ? qt(If) : void 0;
+      if (bf) switch (bf) {
+        case Ot:
+          return rf;
+        case kt:
+          return sf;
+        case Kt:
+          return uf;
+        case lt:
+          return of;
+        case Bt:
+          return Uf
       }
-      return Wr
+      return tf
     });
-    var YW = Array.isArray;
+    var pt = Array.isArray;
 
-    function sW(rr) {
-      return null != rr && function(rr) {
-        return "number" == typeof rr && rr > -1 && rr % 1 == 0 && rr <= xr
-      }(rr.length) && !iW(rr)
+    function Ft(ff) {
+      return null != ff && function(ff) {
+        return "number" == typeof ff && ff > -1 && ff % 1 == 0 && ff <= ef
+      }(ff.length) && !fI(ff)
     }
-    var yW = SW || function() {
+    var Ht = Xt || function() {
       return !1
     };
 
-    function iW(rr) {
-      var Wr = PW(rr) ? oW.call(rr) : "";
-      return Wr == Rr || Wr == gr
+    function fI(ff) {
+      var tf = tI(ff) ? et.call(ff) : "";
+      return tf == af || tf == df
     }
 
-    function PW(rr) {
-      var Wr = typeof rr;
-      return !!rr && ("object" == Wr || "function" == Wr)
+    function tI(ff) {
+      var tf = typeof ff;
+      return !!ff && ("object" == tf || "function" == tf)
     }
 
-    function jW(rr) {
-      return sW(rr) ? kW(rr) : function(rr) {
-        if (!HW(rr)) return EW(rr);
-        var Wr = [];
-        for (var or in Object(rr)) WW.call(rr, or) && "constructor" != or && Wr.push(or);
-        return Wr
-      }(rr)
+    function II(ff) {
+      return Ft(ff) ? Rt(ff) : function(ff) {
+        if (!Wt(ff)) return ot(ff);
+        var tf = [];
+        for (var If in Object(ff)) bt.call(ff, If) && "constructor" != If && tf.push(If);
+        return tf
+      }(ff)
     }
-    rr.exports = function(rr) {
-      return bW(rr, !0, !0)
+    ff.exports = function(ff) {
+      return mt(ff, !0, !0)
     }
   },
-  43090: (rr, Wr, or) => {
-    var mr = or(43095),
-      xr = or(43101),
-      Vr = "undefined" !== typeof Float64Array;
+  43096: (ff, tf, If) => {
+    var bf = If(43099),
+      ef = If(43103),
+      Lf = "undefined" !== typeof Float64Array;
 
-    function Zr(rr, Wr) {
-      return rr[0] - Wr[0]
+    function nf(ff, tf) {
+      return ff[0] - tf[0]
     }
 
-    function dr() {
-      var rr, Wr = this.stride,
-        or = new Array(Wr.length);
-      for (rr = 0; rr < or.length; ++rr) or[rr] = [Math.abs(Wr[rr]), rr];
-      or.sort(Zr);
-      var mr = new Array(or.length);
-      for (rr = 0; rr < mr.length; ++rr) mr[rr] = or[rr][1];
-      return mr
+    function Ef() {
+      var ff, tf = this.stride,
+        If = new Array(tf.length);
+      for (ff = 0; ff < If.length; ++ff) If[ff] = [Math.abs(tf[ff]), ff];
+      If.sort(nf);
+      var bf = new Array(If.length);
+      for (ff = 0; ff < bf.length; ++ff) bf[ff] = If[ff][1];
+      return bf
     }
 
-    function Rr(rr, Wr) {
-      var or = ["View", Wr, "d", rr].join("");
-      Wr < 0 && (or = "View_Nil" + rr);
-      var xr = "generic" === rr;
-      if (-1 === Wr) {
-        var Vr = "function " + or + "(a){this.data=a;};var proto=" + or + ".prototype;proto.dtype='" + rr + "';proto.index=function(){return -1};proto.size=0;proto.dimension=-1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function(){return new " + or + "(this.data);};proto.get=proto.set=function(){};proto.pick=function(){return null};return function construct_" + or + "(a){return new " + or + "(a);}";
-        return new Function(Vr)()
+    function af(ff, tf) {
+      var If = ["View", tf, "d", ff].join("");
+      tf < 0 && (If = "View_Nil" + ff);
+      var ef = "generic" === ff;
+      if (-1 === tf) {
+        var Lf = "function " + If + "(a){this.data=a;};var proto=" + If + ".prototype;proto.dtype='" + ff + "';proto.index=function(){return -1};proto.size=0;proto.dimension=-1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function(){return new " + If + "(this.data);};proto.get=proto.set=function(){};proto.pick=function(){return null};return function construct_" + If + "(a){return new " + If + "(a);}";
+        return new Function(Lf)()
       }
-      if (0 === Wr) {
-        Vr = "function " + or + "(a,d) {this.data = a;this.offset = d};var proto=" + or + ".prototype;proto.dtype='" + rr + "';proto.index=function(){return this.offset};proto.dimension=0;proto.size=1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function " + or + "_copy() {return new " + or + "(this.data,this.offset)};proto.pick=function " + or + "_pick(){return TrivialArray(this.data);};proto.valueOf=proto.get=function " + or + "_get(){return " + (xr ? "this.data.get(this.offset)" : "this.data[this.offset]") + "};proto.set=function " + or + "_set(v){return " + (xr ? "this.data.set(this.offset,v)" : "this.data[this.offset]=v") + "};return function construct_" + or + "(a,b,c,d){return new " + or + "(a,d)}";
-        return new Function("TrivialArray", Vr)(gr[rr][0])
+      if (0 === tf) {
+        Lf = "function " + If + "(a,d) {this.data = a;this.offset = d};var proto=" + If + ".prototype;proto.dtype='" + ff + "';proto.index=function(){return this.offset};proto.dimension=0;proto.size=1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function " + If + "_copy() {return new " + If + "(this.data,this.offset)};proto.pick=function " + If + "_pick(){return TrivialArray(this.data);};proto.valueOf=proto.get=function " + If + "_get(){return " + (ef ? "this.data.get(this.offset)" : "this.data[this.offset]") + "};proto.set=function " + If + "_set(v){return " + (ef ? "this.data.set(this.offset,v)" : "this.data[this.offset]=v") + "};return function construct_" + If + "(a,b,c,d){return new " + If + "(a,d)}";
+        return new Function("TrivialArray", Lf)(df[ff][0])
       }
-      Vr = ["'use strict'"];
-      var Zr = mr(Wr),
-        Rr = Zr.map((function(rr) {
-          return "i" + rr
+      Lf = ["'use strict'"];
+      var nf = bf(tf),
+        af = nf.map((function(ff) {
+          return "i" + ff
         })),
-        Xr = "this.offset+" + Zr.map((function(rr) {
-          return "this.stride[" + rr + "]*i" + rr
+        sf = "this.offset+" + nf.map((function(ff) {
+          return "this.stride[" + ff + "]*i" + ff
         })).join("+"),
-        nr = Zr.map((function(rr) {
-          return "b" + rr
+        Df = nf.map((function(ff) {
+          return "b" + ff
         })).join(","),
-        Sr = Zr.map((function(rr) {
-          return "c" + rr
+        zf = nf.map((function(ff) {
+          return "c" + ff
         })).join(",");
-      Vr.push("function " + or + "(a," + nr + "," + Sr + ",d){this.data=a", "this.shape=[" + nr + "]", "this.stride=[" + Sr + "]", "this.offset=d|0}", "var proto=" + or + ".prototype", "proto.dtype='" + rr + "'", "proto.dimension=" + Wr), Vr.push("Object.defineProperty(proto,'size',{get:function " + or + "_size(){return " + Zr.map((function(rr) {
-        return "this.shape[" + rr + "]"
-      })).join("*"), "}})"), 1 === Wr ? Vr.push("proto.order=[0]") : (Vr.push("Object.defineProperty(proto,'order',{get:"), Wr < 4 ? (Vr.push("function " + or + "_order(){"), 2 === Wr ? Vr.push("return (Math.abs(this.stride[0])>Math.abs(this.stride[1]))?[1,0]:[0,1]}})") : 3 === Wr && Vr.push("var s0=Math.abs(this.stride[0]),s1=Math.abs(this.stride[1]),s2=Math.abs(this.stride[2]);if(s0>s1){if(s1>s2){return [2,1,0];}else if(s0>s2){return [1,2,0];}else{return [1,0,2];}}else if(s0>s2){return [2,0,1];}else if(s2>s1){return [0,1,2];}else{return [0,2,1];}}})")) : Vr.push("ORDER})")), Vr.push("proto.set=function " + or + "_set(" + Rr.join(",") + ",v){"), xr ? Vr.push("return this.data.set(" + Xr + ",v)}") : Vr.push("return this.data[" + Xr + "]=v}"), Vr.push("proto.get=function " + or + "_get(" + Rr.join(",") + "){"), xr ? Vr.push("return this.data.get(" + Xr + ")}") : Vr.push("return this.data[" + Xr + "]}"), Vr.push("proto.index=function " + or + "_index(", Rr.join(), "){return " + Xr + "}"), Vr.push("proto.hi=function " + or + "_hi(" + Rr.join(",") + "){return new " + or + "(this.data," + Zr.map((function(rr) {
-        return ["(typeof i", rr, "!=='number'||i", rr, "<0)?this.shape[", rr, "]:i", rr, "|0"].join("")
-      })).join(",") + "," + Zr.map((function(rr) {
-        return "this.stride[" + rr + "]"
+      Lf.push("function " + If + "(a," + Df + "," + zf + ",d){this.data=a", "this.shape=[" + Df + "]", "this.stride=[" + zf + "]", "this.offset=d|0}", "var proto=" + If + ".prototype", "proto.dtype='" + ff + "'", "proto.dimension=" + tf), Lf.push("Object.defineProperty(proto,'size',{get:function " + If + "_size(){return " + nf.map((function(ff) {
+        return "this.shape[" + ff + "]"
+      })).join("*"), "}})"), 1 === tf ? Lf.push("proto.order=[0]") : (Lf.push("Object.defineProperty(proto,'order',{get:"), tf < 4 ? (Lf.push("function " + If + "_order(){"), 2 === tf ? Lf.push("return (Math.abs(this.stride[0])>Math.abs(this.stride[1]))?[1,0]:[0,1]}})") : 3 === tf && Lf.push("var s0=Math.abs(this.stride[0]),s1=Math.abs(this.stride[1]),s2=Math.abs(this.stride[2]);if(s0>s1){if(s1>s2){return [2,1,0];}else if(s0>s2){return [1,2,0];}else{return [1,0,2];}}else if(s0>s2){return [2,0,1];}else if(s2>s1){return [0,1,2];}else{return [0,2,1];}}})")) : Lf.push("ORDER})")), Lf.push("proto.set=function " + If + "_set(" + af.join(",") + ",v){"), ef ? Lf.push("return this.data.set(" + sf + ",v)}") : Lf.push("return this.data[" + sf + "]=v}"), Lf.push("proto.get=function " + If + "_get(" + af.join(",") + "){"), ef ? Lf.push("return this.data.get(" + sf + ")}") : Lf.push("return this.data[" + sf + "]}"), Lf.push("proto.index=function " + If + "_index(", af.join(), "){return " + sf + "}"), Lf.push("proto.hi=function " + If + "_hi(" + af.join(",") + "){return new " + If + "(this.data," + nf.map((function(ff) {
+        return ["(typeof i", ff, "!=='number'||i", ff, "<0)?this.shape[", ff, "]:i", ff, "|0"].join("")
+      })).join(",") + "," + nf.map((function(ff) {
+        return "this.stride[" + ff + "]"
       })).join(",") + ",this.offset)}");
-      var Er = Zr.map((function(rr) {
-          return "a" + rr + "=this.shape[" + rr + "]"
+      var uf = nf.map((function(ff) {
+          return "a" + ff + "=this.shape[" + ff + "]"
         })),
-        Br = Zr.map((function(rr) {
-          return "c" + rr + "=this.stride[" + rr + "]"
+        Xf = nf.map((function(ff) {
+          return "c" + ff + "=this.stride[" + ff + "]"
         }));
-      Vr.push("proto.lo=function " + or + "_lo(" + Rr.join(",") + "){var b=this.offset,d=0," + Er.join(",") + "," + Br.join(","));
-      for (var Nr = 0; Nr < Wr; ++Nr) Vr.push("if(typeof i" + Nr + "==='number'&&i" + Nr + ">=0){d=i" + Nr + "|0;b+=c" + Nr + "*d;a" + Nr + "-=d}");
-      Vr.push("return new " + or + "(this.data," + Zr.map((function(rr) {
-        return "a" + rr
-      })).join(",") + "," + Zr.map((function(rr) {
-        return "c" + rr
-      })).join(",") + ",b)}"), Vr.push("proto.step=function " + or + "_step(" + Rr.join(",") + "){var " + Zr.map((function(rr) {
-        return "a" + rr + "=this.shape[" + rr + "]"
-      })).join(",") + "," + Zr.map((function(rr) {
-        return "b" + rr + "=this.stride[" + rr + "]"
+      Lf.push("proto.lo=function " + If + "_lo(" + af.join(",") + "){var b=this.offset,d=0," + uf.join(",") + "," + Xf.join(","));
+      for (var of = 0; of < tf; ++of) Lf.push("if(typeof i" + of + "==='number'&&i" + of + ">=0){d=i" + of + "|0;b+=c" + of + "*d;a" + of + "-=d}");
+      Lf.push("return new " + If + "(this.data," + nf.map((function(ff) {
+        return "a" + ff
+      })).join(",") + "," + nf.map((function(ff) {
+        return "c" + ff
+      })).join(",") + ",b)}"), Lf.push("proto.step=function " + If + "_step(" + af.join(",") + "){var " + nf.map((function(ff) {
+        return "a" + ff + "=this.shape[" + ff + "]"
+      })).join(",") + "," + nf.map((function(ff) {
+        return "b" + ff + "=this.stride[" + ff + "]"
       })).join(",") + ",c=this.offset,d=0,ceil=Math.ceil");
-      for (Nr = 0; Nr < Wr; ++Nr) Vr.push("if(typeof i" + Nr + "==='number'){d=i" + Nr + "|0;if(d<0){c+=b" + Nr + "*(a" + Nr + "-1);a" + Nr + "=ceil(-a" + Nr + "/d)}else{a" + Nr + "=ceil(a" + Nr + "/d)}b" + Nr + "*=d}");
-      Vr.push("return new " + or + "(this.data," + Zr.map((function(rr) {
-        return "a" + rr
-      })).join(",") + "," + Zr.map((function(rr) {
-        return "b" + rr
+      for (of = 0; of < tf; ++of) Lf.push("if(typeof i" + of + "==='number'){d=i" + of + "|0;if(d<0){c+=b" + of + "*(a" + of + "-1);a" + of + "=ceil(-a" + of + "/d)}else{a" + of + "=ceil(a" + of + "/d)}b" + of + "*=d}");
+      Lf.push("return new " + If + "(this.data," + nf.map((function(ff) {
+        return "a" + ff
+      })).join(",") + "," + nf.map((function(ff) {
+        return "b" + ff
       })).join(",") + ",c)}");
-      var Ur = new Array(Wr),
-        zr = new Array(Wr);
-      for (Nr = 0; Nr < Wr; ++Nr) Ur[Nr] = "a[i" + Nr + "]", zr[Nr] = "b[i" + Nr + "]";
-      Vr.push("proto.transpose=function " + or + "_transpose(" + Rr + "){" + Rr.map((function(rr, Wr) {
-        return rr + "=(" + rr + "===undefined?" + Wr + ":" + rr + "|0)"
-      })).join(";"), "var a=this.shape,b=this.stride;return new " + or + "(this.data," + Ur.join(",") + "," + zr.join(",") + ",this.offset)}"), Vr.push("proto.pick=function " + or + "_pick(" + Rr + "){var a=[],b=[],c=this.offset");
-      for (Nr = 0; Nr < Wr; ++Nr) Vr.push("if(typeof i" + Nr + "==='number'&&i" + Nr + ">=0){c=(c+this.stride[" + Nr + "]*i" + Nr + ")|0}else{a.push(this.shape[" + Nr + "]);b.push(this.stride[" + Nr + "])}");
-      return Vr.push("var ctor=CTOR_LIST[a.length+1];return ctor(this.data,a,b,c)}"), Vr.push("return function construct_" + or + "(data,shape,stride,offset){return new " + or + "(data," + Zr.map((function(rr) {
-        return "shape[" + rr + "]"
-      })).join(",") + "," + Zr.map((function(rr) {
-        return "stride[" + rr + "]"
-      })).join(",") + ",offset)}"), new Function("CTOR_LIST", "ORDER", Vr.join("\n"))(gr[rr], dr)
+      var Cf = new Array(tf),
+        wf = new Array(tf);
+      for (of = 0; of < tf; ++of) Cf[of] = "a[i" + of + "]", wf[of] = "b[i" + of + "]";
+      Lf.push("proto.transpose=function " + If + "_transpose(" + af + "){" + af.map((function(ff, tf) {
+        return ff + "=(" + ff + "===undefined?" + tf + ":" + ff + "|0)"
+      })).join(";"), "var a=this.shape,b=this.stride;return new " + If + "(this.data," + Cf.join(",") + "," + wf.join(",") + ",this.offset)}"), Lf.push("proto.pick=function " + If + "_pick(" + af + "){var a=[],b=[],c=this.offset");
+      for (of = 0; of < tf; ++of) Lf.push("if(typeof i" + of + "==='number'&&i" + of + ">=0){c=(c+this.stride[" + of + "]*i" + of + ")|0}else{a.push(this.shape[" + of + "]);b.push(this.stride[" + of + "])}");
+      return Lf.push("var ctor=CTOR_LIST[a.length+1];return ctor(this.data,a,b,c)}"), Lf.push("return function construct_" + If + "(data,shape,stride,offset){return new " + If + "(data," + nf.map((function(ff) {
+        return "shape[" + ff + "]"
+      })).join(",") + "," + nf.map((function(ff) {
+        return "stride[" + ff + "]"
+      })).join(",") + ",offset)}"), new Function("CTOR_LIST", "ORDER", Lf.join("\n"))(df[ff], Ef)
     }
-    var gr = {
+    var df = {
       float32: [],
       float64: [],
       int8: [],
@@ -1613,21 +1607,21 @@ export const modules = {
       buffer: [],
       generic: []
     };
-    rr.exports = function(rr, Wr, or, mr) {
-      if (void 0 === rr) return (0, gr.array[0])([]);
-      "number" === typeof rr && (rr = [rr]), void 0 === Wr && (Wr = [rr.length]);
-      var Zr = Wr.length;
-      if (void 0 === or) {
-        or = new Array(Zr);
-        for (var dr = Zr - 1, Xr = 1; dr >= 0; --dr) or[dr] = Xr, Xr *= Wr[dr]
+    ff.exports = function(ff, tf, If, bf) {
+      if (void 0 === ff) return (0, df.array[0])([]);
+      "number" === typeof ff && (ff = [ff]), void 0 === tf && (tf = [ff.length]);
+      var nf = tf.length;
+      if (void 0 === If) {
+        If = new Array(nf);
+        for (var Ef = nf - 1, sf = 1; Ef >= 0; --Ef) If[Ef] = sf, sf *= tf[Ef]
       }
-      if (void 0 === mr) {
-        mr = 0;
-        for (dr = 0; dr < Zr; ++dr) or[dr] < 0 && (mr -= (Wr[dr] - 1) * or[dr])
+      if (void 0 === bf) {
+        bf = 0;
+        for (Ef = 0; Ef < nf; ++Ef) If[Ef] < 0 && (bf -= (tf[Ef] - 1) * If[Ef])
       }
-      for (var nr = function(rr) {
-          if (xr(rr)) return "buffer";
-          if (Vr) switch (Object.prototype.toString.call(rr)) {
+      for (var Df = function(ff) {
+          if (ef(ff)) return "buffer";
+          if (Lf) switch (Object.prototype.toString.call(ff)) {
             case "[object Float64Array]":
               return "float64";
             case "[object Float32Array]":
@@ -1651,532 +1645,532 @@ export const modules = {
             case "[object BigUint64Array]":
               return "biguint64"
           }
-          return Array.isArray(rr) ? "array" : "generic"
-        }(rr), Sr = gr[nr]; Sr.length <= Zr + 1;) Sr.push(Rr(nr, Sr.length - 1));
-      return (0, Sr[Zr + 1])(rr, Wr, or, mr)
+          return Array.isArray(ff) ? "array" : "generic"
+        }(ff), zf = df[Df]; zf.length <= nf + 1;) zf.push(af(Df, zf.length - 1));
+      return (0, zf[nf + 1])(ff, tf, If, bf)
     }
   },
-  43324: rr => {
-    function Wr(rr, Wr, or) {
-      for (var mr = rr.length, xr = -1 / 0, Vr = 1 / 0, Zr = 0; Zr < mr; Zr++) {
-        var dr = (or[0][Zr] - rr[Zr]) / Wr[Zr],
-          Rr = (or[1][Zr] - rr[Zr]) / Wr[Zr];
-        if (dr > Rr) {
-          var gr = dr;
-          dr = Rr, Rr = gr
+  43337: ff => {
+    function tf(ff, tf, If) {
+      for (var bf = ff.length, ef = -1 / 0, Lf = 1 / 0, nf = 0; nf < bf; nf++) {
+        var Ef = (If[0][nf] - ff[nf]) / tf[nf],
+          af = (If[1][nf] - ff[nf]) / tf[nf];
+        if (Ef > af) {
+          var df = Ef;
+          Ef = af, af = df
         }
-        if (Rr < xr || dr > Vr) return 1 / 0;
-        dr > xr && (xr = dr), Rr < Vr && (Vr = Rr)
+        if (af < ef || Ef > Lf) return 1 / 0;
+        Ef > ef && (ef = Ef), af < Lf && (Lf = af)
       }
-      return xr > Vr ? 1 / 0 : xr
+      return ef > Lf ? 1 / 0 : ef
     }
-    rr.exports = function(rr, or, mr, xr) {
-      var Vr = Wr(or, mr, xr);
-      if (Vr === 1 / 0) rr = null;
+    ff.exports = function(ff, If, bf, ef) {
+      var Lf = tf(If, bf, ef);
+      if (Lf === 1 / 0) ff = null;
       else {
-        rr = rr || [];
-        for (var Zr = 0; Zr < or.length; Zr++) rr[Zr] = or[Zr] + mr[Zr] * Vr
+        ff = ff || [];
+        for (var nf = 0; nf < If.length; nf++) ff[nf] = If[nf] + bf[nf] * Lf
       }
-      return rr
-    }, rr.exports.QS = Wr
+      return ff
+    }, ff.exports.UD = tf
   },
-  41164: (rr, Wr, or) => {
-    var mr = or(41173);
+  41126: (ff, tf, If) => {
+    var bf = If(41129);
 
-    function xr(rr) {
-      for (var Wr, or, xr = 0, Vr = rr.length, Zr = 0; Zr < rr.length;) {
-        for (Wr = rr[Zr], or = 0; Zr < Vr && rr[Zr] === Wr;) ++Zr, ++or;
-        xr += mr.log2(or) / 7 | 0, xr += mr.log2(Wr >>> 0) / 7 | 0, xr += 2
+    function ef(ff) {
+      for (var tf, If, ef = 0, Lf = ff.length, nf = 0; nf < ff.length;) {
+        for (tf = ff[nf], If = 0; nf < Lf && ff[nf] === tf;) ++nf, ++If;
+        ef += bf.log2(If) / 7 | 0, ef += bf.log2(tf >>> 0) / 7 | 0, ef += 2
       }
-      return xr
+      return ef
     }
-    Wr.size = xr, Wr.encode = function(rr, Wr) {
-      Wr || (Wr = new Uint8Array(xr(rr)));
-      for (var or, mr, Vr = 0, Zr = Wr.length, dr = 0; dr < rr.length;) {
-        for (or = rr[dr], mr = 0; dr < rr.length && rr[dr] === or;) ++dr, ++mr;
-        for (; Vr < Zr && mr >= 128;) Wr[Vr++] = 128 + (127 & mr), mr >>>= 7;
-        if (Vr >= Zr) throw new Error("RLE buffer overflow");
-        for (Wr[Vr++] = mr, or >>>= 0; Vr < Zr && or >= 128;) Wr[Vr++] = 128 + (127 & or), or >>>= 7;
-        if (Vr >= Zr) throw new Error("RLE buffer overflow");
-        Wr[Vr++] = or
+    tf.size = ef, tf.encode = function(ff, tf) {
+      tf || (tf = new Uint8Array(ef(ff)));
+      for (var If, bf, Lf = 0, nf = tf.length, Ef = 0; Ef < ff.length;) {
+        for (If = ff[Ef], bf = 0; Ef < ff.length && ff[Ef] === If;) ++Ef, ++bf;
+        for (; Lf < nf && bf >= 128;) tf[Lf++] = 128 + (127 & bf), bf >>>= 7;
+        if (Lf >= nf) throw new Error("RLE buffer overflow");
+        for (tf[Lf++] = bf, If >>>= 0; Lf < nf && If >= 128;) tf[Lf++] = 128 + (127 & If), If >>>= 7;
+        if (Lf >= nf) throw new Error("RLE buffer overflow");
+        tf[Lf++] = If
       }
-      return Wr
-    }, Wr.decode = function(rr, Wr) {
-      for (var or, mr, xr, Vr, Zr = Wr.length, dr = rr.length, Rr = 0, gr = 0; gr < dr;) {
-        for (or = 0, mr = 0; gr < dr && rr[gr] >= 128;) or += (127 & rr[gr++]) << mr, mr += 7;
-        if (or += rr[gr++] << mr, gr >= dr) throw new Error("RLE buffer underrun");
-        if (Rr + or > Zr) throw new Error("Chunk buffer overflow");
-        for (xr = 0, mr = 0; gr < dr && rr[gr] >= 128;) xr += (127 & rr[gr++]) << mr, mr += 7;
-        if (gr >= dr) throw new Error("RLE buffer underrun");
-        for (xr += rr[gr++] << mr, Vr = 0; Vr < or; ++Vr) Wr[Rr++] = xr
+      return tf
+    }, tf.decode = function(ff, tf) {
+      for (var If, bf, ef, Lf, nf = tf.length, Ef = ff.length, af = 0, df = 0; df < Ef;) {
+        for (If = 0, bf = 0; df < Ef && ff[df] >= 128;) If += (127 & ff[df++]) << bf, bf += 7;
+        if (If += ff[df++] << bf, df >= Ef) throw new Error("RLE buffer underrun");
+        if (af + If > nf) throw new Error("Chunk buffer overflow");
+        for (ef = 0, bf = 0; df < Ef && ff[df] >= 128;) ef += (127 & ff[df++]) << bf, bf += 7;
+        if (df >= Ef) throw new Error("RLE buffer underrun");
+        for (ef += ff[df++] << bf, Lf = 0; Lf < If; ++Lf) tf[af++] = ef
       }
-      return Wr
+      return tf
     }
   },
-  41173: (rr, Wr) => {
-    function or(rr) {
-      var Wr = 32;
-      return (rr &= -rr) && Wr--, 65535 & rr && (Wr -= 16), 16711935 & rr && (Wr -= 8), 252645135 & rr && (Wr -= 4), 858993459 & rr && (Wr -= 2), 1431655765 & rr && (Wr -= 1), Wr
+  41129: (ff, tf) => {
+    function If(ff) {
+      var tf = 32;
+      return (ff &= -ff) && tf--, 65535 & ff && (tf -= 16), 16711935 & ff && (tf -= 8), 252645135 & ff && (tf -= 4), 858993459 & ff && (tf -= 2), 1431655765 & ff && (tf -= 1), tf
     }
-    Wr.INT_BITS = 32, Wr.INT_MAX = 2147483647, Wr.INT_MIN = -1 << 31, Wr.sign = function(rr) {
-      return (rr > 0) - (rr < 0)
-    }, Wr.abs = function(rr) {
-      var Wr = rr >> 31;
-      return (rr ^ Wr) - Wr
-    }, Wr.min = function(rr, Wr) {
-      return Wr ^ (rr ^ Wr) & -(rr < Wr)
-    }, Wr.max = function(rr, Wr) {
-      return rr ^ (rr ^ Wr) & -(rr < Wr)
-    }, Wr.isPow2 = function(rr) {
-      return !(rr & rr - 1) && !!rr
-    }, Wr.log2 = function(rr) {
-      var Wr, or;
-      return Wr = (rr > 65535) << 4, Wr |= or = ((rr >>>= Wr) > 255) << 3, Wr |= or = ((rr >>>= or) > 15) << 2, (Wr |= or = ((rr >>>= or) > 3) << 1) | (rr >>>= or) >> 1
-    }, Wr.log10 = function(rr) {
-      return rr >= 1e9 ? 9 : rr >= 1e8 ? 8 : rr >= 1e7 ? 7 : rr >= 1e6 ? 6 : rr >= 1e5 ? 5 : rr >= 1e4 ? 4 : rr >= 1e3 ? 3 : rr >= 100 ? 2 : rr >= 10 ? 1 : 0
-    }, Wr.popCount = function(rr) {
-      return 16843009 * ((rr = (858993459 & (rr -= rr >>> 1 & 1431655765)) + (rr >>> 2 & 858993459)) + (rr >>> 4) & 252645135) >>> 24
-    }, Wr.countTrailingZeros = or, Wr.nextPow2 = function(rr) {
-      return rr += 0 === rr, --rr, rr |= rr >>> 1, rr |= rr >>> 2, rr |= rr >>> 4, rr |= rr >>> 8, (rr |= rr >>> 16) + 1
-    }, Wr.prevPow2 = function(rr) {
-      return rr |= rr >>> 1, rr |= rr >>> 2, rr |= rr >>> 4, rr |= rr >>> 8, (rr |= rr >>> 16) - (rr >>> 1)
-    }, Wr.parity = function(rr) {
-      return rr ^= rr >>> 16, rr ^= rr >>> 8, rr ^= rr >>> 4, 27030 >>> (rr &= 15) & 1
+    tf.INT_BITS = 32, tf.INT_MAX = 2147483647, tf.INT_MIN = -1 << 31, tf.sign = function(ff) {
+      return (ff > 0) - (ff < 0)
+    }, tf.abs = function(ff) {
+      var tf = ff >> 31;
+      return (ff ^ tf) - tf
+    }, tf.min = function(ff, tf) {
+      return tf ^ (ff ^ tf) & -(ff < tf)
+    }, tf.max = function(ff, tf) {
+      return ff ^ (ff ^ tf) & -(ff < tf)
+    }, tf.isPow2 = function(ff) {
+      return !(ff & ff - 1) && !!ff
+    }, tf.log2 = function(ff) {
+      var tf, If;
+      return tf = (ff > 65535) << 4, tf |= If = ((ff >>>= tf) > 255) << 3, tf |= If = ((ff >>>= If) > 15) << 2, (tf |= If = ((ff >>>= If) > 3) << 1) | (ff >>>= If) >> 1
+    }, tf.log10 = function(ff) {
+      return ff >= 1e9 ? 9 : ff >= 1e8 ? 8 : ff >= 1e7 ? 7 : ff >= 1e6 ? 6 : ff >= 1e5 ? 5 : ff >= 1e4 ? 4 : ff >= 1e3 ? 3 : ff >= 100 ? 2 : ff >= 10 ? 1 : 0
+    }, tf.popCount = function(ff) {
+      return 16843009 * ((ff = (858993459 & (ff -= ff >>> 1 & 1431655765)) + (ff >>> 2 & 858993459)) + (ff >>> 4) & 252645135) >>> 24
+    }, tf.countTrailingZeros = If, tf.nextPow2 = function(ff) {
+      return ff += 0 === ff, --ff, ff |= ff >>> 1, ff |= ff >>> 2, ff |= ff >>> 4, ff |= ff >>> 8, (ff |= ff >>> 16) + 1
+    }, tf.prevPow2 = function(ff) {
+      return ff |= ff >>> 1, ff |= ff >>> 2, ff |= ff >>> 4, ff |= ff >>> 8, (ff |= ff >>> 16) - (ff >>> 1)
+    }, tf.parity = function(ff) {
+      return ff ^= ff >>> 16, ff ^= ff >>> 8, ff ^= ff >>> 4, 27030 >>> (ff &= 15) & 1
     };
-    var mr = new Array(256);
-    ! function(rr) {
-      for (var Wr = 0; Wr < 256; ++Wr) {
-        var or = Wr,
-          mr = Wr,
-          xr = 7;
-        for (or >>>= 1; or; or >>>= 1) mr <<= 1, mr |= 1 & or, --xr;
-        rr[Wr] = mr << xr & 255
+    var bf = new Array(256);
+    ! function(ff) {
+      for (var tf = 0; tf < 256; ++tf) {
+        var If = tf,
+          bf = tf,
+          ef = 7;
+        for (If >>>= 1; If; If >>>= 1) bf <<= 1, bf |= 1 & If, --ef;
+        ff[tf] = bf << ef & 255
       }
-    }(mr), Wr.reverse = function(rr) {
-      return mr[255 & rr] << 24 | mr[rr >>> 8 & 255] << 16 | mr[rr >>> 16 & 255] << 8 | mr[rr >>> 24 & 255]
-    }, Wr.interleave2 = function(rr, Wr) {
-      return (rr = 1431655765 & ((rr = 858993459 & ((rr = 252645135 & ((rr = 16711935 & ((rr &= 65535) | rr << 8)) | rr << 4)) | rr << 2)) | rr << 1)) | (Wr = 1431655765 & ((Wr = 858993459 & ((Wr = 252645135 & ((Wr = 16711935 & ((Wr &= 65535) | Wr << 8)) | Wr << 4)) | Wr << 2)) | Wr << 1)) << 1
-    }, Wr.deinterleave2 = function(rr, Wr) {
-      return (rr = 65535 & ((rr = 16711935 & ((rr = 252645135 & ((rr = 858993459 & ((rr = rr >>> Wr & 1431655765) | rr >>> 1)) | rr >>> 2)) | rr >>> 4)) | rr >>> 16)) << 16 >> 16
-    }, Wr.interleave3 = function(rr, Wr, or) {
-      return rr = 1227133513 & ((rr = 3272356035 & ((rr = 251719695 & ((rr = 4278190335 & ((rr &= 1023) | rr << 16)) | rr << 8)) | rr << 4)) | rr << 2), (rr |= (Wr = 1227133513 & ((Wr = 3272356035 & ((Wr = 251719695 & ((Wr = 4278190335 & ((Wr &= 1023) | Wr << 16)) | Wr << 8)) | Wr << 4)) | Wr << 2)) << 1) | (or = 1227133513 & ((or = 3272356035 & ((or = 251719695 & ((or = 4278190335 & ((or &= 1023) | or << 16)) | or << 8)) | or << 4)) | or << 2)) << 2
-    }, Wr.deinterleave3 = function(rr, Wr) {
-      return (rr = 1023 & ((rr = 4278190335 & ((rr = 251719695 & ((rr = 3272356035 & ((rr = rr >>> Wr & 1227133513) | rr >>> 2)) | rr >>> 4)) | rr >>> 8)) | rr >>> 16)) << 22 >> 22
-    }, Wr.nextCombination = function(rr) {
-      var Wr = rr | rr - 1;
-      return Wr + 1 | (~Wr & -~Wr) - 1 >>> or(rr) + 1
+    }(bf), tf.reverse = function(ff) {
+      return bf[255 & ff] << 24 | bf[ff >>> 8 & 255] << 16 | bf[ff >>> 16 & 255] << 8 | bf[ff >>> 24 & 255]
+    }, tf.interleave2 = function(ff, tf) {
+      return (ff = 1431655765 & ((ff = 858993459 & ((ff = 252645135 & ((ff = 16711935 & ((ff &= 65535) | ff << 8)) | ff << 4)) | ff << 2)) | ff << 1)) | (tf = 1431655765 & ((tf = 858993459 & ((tf = 252645135 & ((tf = 16711935 & ((tf &= 65535) | tf << 8)) | tf << 4)) | tf << 2)) | tf << 1)) << 1
+    }, tf.deinterleave2 = function(ff, tf) {
+      return (ff = 65535 & ((ff = 16711935 & ((ff = 252645135 & ((ff = 858993459 & ((ff = ff >>> tf & 1431655765) | ff >>> 1)) | ff >>> 2)) | ff >>> 4)) | ff >>> 16)) << 16 >> 16
+    }, tf.interleave3 = function(ff, tf, If) {
+      return ff = 1227133513 & ((ff = 3272356035 & ((ff = 251719695 & ((ff = 4278190335 & ((ff &= 1023) | ff << 16)) | ff << 8)) | ff << 4)) | ff << 2), (ff |= (tf = 1227133513 & ((tf = 3272356035 & ((tf = 251719695 & ((tf = 4278190335 & ((tf &= 1023) | tf << 16)) | tf << 8)) | tf << 4)) | tf << 2)) << 1) | (If = 1227133513 & ((If = 3272356035 & ((If = 251719695 & ((If = 4278190335 & ((If &= 1023) | If << 16)) | If << 8)) | If << 4)) | If << 2)) << 2
+    }, tf.deinterleave3 = function(ff, tf) {
+      return (ff = 1023 & ((ff = 4278190335 & ((ff = 251719695 & ((ff = 3272356035 & ((ff = ff >>> tf & 1227133513) | ff >>> 2)) | ff >>> 4)) | ff >>> 8)) | ff >>> 16)) << 22 >> 22
+    }, tf.nextCombination = function(ff) {
+      var tf = ff | ff - 1;
+      return tf + 1 | (~tf & -~tf) - 1 >>> If(ff) + 1
     }
   },
-  42482: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Nr,
-      f: () => Sr,
-      i: () => Er,
-      m: () => Rr,
-      n: () => nr,
-      p: () => Xr,
-      q: () => gr
+  42452: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of,
+      i: () => zf,
+      l: () => uf,
+      o: () => af,
+      r: () => Df,
+      s: () => sf,
+      v: () => df
     });
-    var mr = or(41374),
-      xr = or(41457),
-      Vr = or(41396);
-    class Zr {
-      constructor(rr, Wr, or) {
-        this.name = rr, this.from = Wr, this.to = or
+    var bf = If(41332),
+      ef = If(41393),
+      Lf = If(41350);
+    class nf {
+      constructor(ff, tf, If) {
+        this.name = ff, this.from = tf, this.to = If
       }
       clone() {
-        return new Zr(this.name, this.from, this.to)
+        return new nf(this.name, this.from, this.to)
       }
     }
-    var dr = or(41437);
-    const Rr = Object.freeze(new mr.e(0, 0, 0, 0)),
-      gr = Object.freeze(mr.j.Zero()),
-      Xr = Object.freeze(mr.i.Zero()),
-      nr = Object.freeze(dr.b.Zero()),
-      Sr = Object.freeze(xr.d.Black()),
-      Er = Object.freeze(new xr.e(0, 0, 0, 0)),
-      Br = {
+    var Ef = If(41373);
+    const af = Object.freeze(new bf.h(0, 0, 0, 0)),
+      df = Object.freeze(bf.o.Zero()),
+      sf = Object.freeze(bf.m.Zero()),
+      Df = Object.freeze(Ef.c.Zero()),
+      zf = Object.freeze(ef.e.Black()),
+      uf = Object.freeze(new ef.f(0, 0, 0, 0)),
+      Xf = {
         key: 0,
         repeatCount: 0,
-        gZ: 2
+        fn: 2
       };
-    class Nr {
-      static _PrepareAnimation(rr, Wr, or, Vr, Zr, Rr, gr, Xr) {
-        let nr;
-        if (!isNaN(parseFloat(Zr)) && isFinite(Zr) ? nr = Nr.ANIMATIONTYPE_FLOAT : Zr instanceof mr.e ? nr = Nr.ANIMATIONTYPE_QUATERNION : Zr instanceof mr.j ? nr = Nr.ANIMATIONTYPE_VECTOR3 : Zr instanceof mr.i ? nr = Nr.ANIMATIONTYPE_VECTOR2 : Zr instanceof xr.d ? nr = Nr.ANIMATIONTYPE_COLOR3 : Zr instanceof xr.e ? nr = Nr.ANIMATIONTYPE_COLOR4 : Zr instanceof dr.b && (nr = Nr.ANIMATIONTYPE_SIZE), void 0 == nr) return null;
-        const Sr = new Nr(rr, Wr, or, nr, gr),
-          Er = [{
+    class of {
+      static _PrepareAnimation(ff, tf, If, Lf, nf, af, df, sf) {
+        let Df;
+        if (!isNaN(parseFloat(nf)) && isFinite(nf) ? Df = of.ANIMATIONTYPE_FLOAT : nf instanceof bf.h ? Df = of.ANIMATIONTYPE_QUATERNION : nf instanceof bf.o ? Df = of.ANIMATIONTYPE_VECTOR3 : nf instanceof bf.m ? Df = of.ANIMATIONTYPE_VECTOR2 : nf instanceof ef.e ? Df = of.ANIMATIONTYPE_COLOR3 : nf instanceof ef.f ? Df = of.ANIMATIONTYPE_COLOR4 : nf instanceof Ef.c && (Df = of.ANIMATIONTYPE_SIZE), void 0 == Df) return null;
+        const zf = new of(ff, tf, If, Df, df),
+          uf = [{
             frame: 0,
-            value: Zr
+            value: nf
           }, {
-            frame: Vr,
-            value: Rr
+            frame: Lf,
+            value: af
           }];
-        return Sr.setKeys(Er), void 0 !== Xr && Sr.setEasingFunction(Xr), Sr
+        return zf.setKeys(uf), void 0 !== sf && zf.setEasingFunction(sf), zf
       }
       get runtimeAnimations() {
         return this._runtimeAnimations
       }
       get hasRunningRuntimeAnimations() {
-        for (const rr of this._runtimeAnimations)
-          if (!rr.isStopped()) return !0;
+        for (const ff of this._runtimeAnimations)
+          if (!ff.isStopped()) return !0;
         return !1
       }
-      constructor(rr, Wr, or, mr, xr, Vr) {
-        this.name = rr, this.targetProperty = Wr, this.framePerSecond = or, this.dataType = mr, this.gZ = xr, this.enableBlending = Vr, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = Wr.split("."), this.dataType = mr, this.gZ = void 0 === xr ? Nr.ANIMATIONLOOPMODE_CYCLE : xr, this.uniqueId = Nr._UniqueIdGenerator++
+      constructor(ff, tf, If, bf, ef, Lf) {
+        this.name = ff, this.targetProperty = tf, this.framePerSecond = If, this.dataType = bf, this.fn = ef, this.enableBlending = Lf, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = tf.split("."), this.dataType = bf, this.fn = void 0 === ef ? of.ANIMATIONLOOPMODE_CYCLE : ef, this.uniqueId = of._UniqueIdGenerator++
       }
-      toString(rr) {
-        let Wr = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (Wr += ", datatype: " + ["Float", "uC", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], Wr += ", nKeys: " + (this._keys ? this._keys.length : "none"), Wr += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), rr) {
-          Wr += ", Ranges: {";
-          let rr = !0;
-          for (const or in this._ranges) rr || (Wr += ", "), rr = !1, Wr += or;
-          Wr += "}"
+      toString(ff) {
+        let tf = "Name: " + this.name + ", property: " + this.targetProperty;
+        if (tf += ", datatype: " + ["Float", "Wk", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], tf += ", nKeys: " + (this._keys ? this._keys.length : "none"), tf += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), ff) {
+          tf += ", Ranges: {";
+          let ff = !0;
+          for (const If in this._ranges) ff || (tf += ", "), ff = !1, tf += If;
+          tf += "}"
         }
-        return Wr
+        return tf
       }
-      addEvent(rr) {
-        this._events.push(rr), this._events.sort(((rr, Wr) => rr.frame - Wr.frame))
+      addEvent(ff) {
+        this._events.push(ff), this._events.sort(((ff, tf) => ff.frame - tf.frame))
       }
-      removeEvents(rr) {
-        for (let Wr = 0; Wr < this._events.length; Wr++) this._events[Wr].frame === rr && (this._events.splice(Wr, 1), Wr--)
+      removeEvents(ff) {
+        for (let tf = 0; tf < this._events.length; tf++) this._events[tf].frame === ff && (this._events.splice(tf, 1), tf--)
       }
       getEvents() {
         return this._events
       }
-      createRange(rr, Wr, or) {
-        this._ranges[rr] || (this._ranges[rr] = new Zr(rr, Wr, or))
+      createRange(ff, tf, If) {
+        this._ranges[ff] || (this._ranges[ff] = new nf(ff, tf, If))
       }
-      deleteRange(rr) {
-        let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const or = this._ranges[rr];
-        if (or) {
-          if (Wr) {
-            const rr = or.from,
-              Wr = or.to;
-            for (let or = this._keys.length - 1; or >= 0; or--) this._keys[or].frame >= rr && this._keys[or].frame <= Wr && this._keys.splice(or, 1)
+      deleteRange(ff) {
+        let tf = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const If = this._ranges[ff];
+        if (If) {
+          if (tf) {
+            const ff = If.from,
+              tf = If.to;
+            for (let If = this._keys.length - 1; If >= 0; If--) this._keys[If].frame >= ff && this._keys[If].frame <= tf && this._keys.splice(If, 1)
           }
-          this._ranges[rr] = null
+          this._ranges[ff] = null
         }
       }
-      getRange(rr) {
-        return this._ranges[rr]
+      getRange(ff) {
+        return this._ranges[ff]
       }
       getKeys() {
         return this._keys
       }
       getHighestFrame() {
-        let rr = 0;
-        for (let Wr = 0, or = this._keys.length; Wr < or; Wr++) rr < this._keys[Wr].frame && (rr = this._keys[Wr].frame);
-        return rr
+        let ff = 0;
+        for (let tf = 0, If = this._keys.length; tf < If; tf++) ff < this._keys[tf].frame && (ff = this._keys[tf].frame);
+        return ff
       }
       getEasingFunction() {
         return this._easingFunction
       }
-      setEasingFunction(rr) {
-        this._easingFunction = rr
+      setEasingFunction(ff) {
+        this._easingFunction = ff
       }
-      floatInterpolateFunction(rr, Wr, or) {
-        return (0, Vr.k)(rr, Wr, or)
+      floatInterpolateFunction(ff, tf, If) {
+        return (0, Lf.j)(ff, tf, If)
       }
-      floatInterpolateFunctionWithTangents(rr, Wr, or, mr, xr) {
-        return (0, Vr.e)(rr, Wr, or, mr, xr)
+      floatInterpolateFunctionWithTangents(ff, tf, If, bf, ef) {
+        return (0, Lf.e)(ff, tf, If, bf, ef)
       }
-      quaternionInterpolateFunction(rr, Wr, or) {
-        return mr.e.Slerp(rr, Wr, or)
+      quaternionInterpolateFunction(ff, tf, If) {
+        return bf.h.Slerp(ff, tf, If)
       }
-      quaternionInterpolateFunctionWithTangents(rr, Wr, or, xr, Vr) {
-        return mr.e.Hermite(rr, Wr, or, xr, Vr).normalize()
+      quaternionInterpolateFunctionWithTangents(ff, tf, If, ef, Lf) {
+        return bf.h.Hermite(ff, tf, If, ef, Lf).normalize()
       }
-      vector3InterpolateFunction(rr, Wr, or) {
-        return mr.j.Lerp(rr, Wr, or)
+      vector3InterpolateFunction(ff, tf, If) {
+        return bf.o.Lerp(ff, tf, If)
       }
-      vector3InterpolateFunctionWithTangents(rr, Wr, or, xr, Vr) {
-        return mr.j.Hermite(rr, Wr, or, xr, Vr)
+      vector3InterpolateFunctionWithTangents(ff, tf, If, ef, Lf) {
+        return bf.o.Hermite(ff, tf, If, ef, Lf)
       }
-      vector2InterpolateFunction(rr, Wr, or) {
-        return mr.i.Lerp(rr, Wr, or)
+      vector2InterpolateFunction(ff, tf, If) {
+        return bf.m.Lerp(ff, tf, If)
       }
-      vector2InterpolateFunctionWithTangents(rr, Wr, or, xr, Vr) {
-        return mr.i.Hermite(rr, Wr, or, xr, Vr)
+      vector2InterpolateFunctionWithTangents(ff, tf, If, ef, Lf) {
+        return bf.m.Hermite(ff, tf, If, ef, Lf)
       }
-      sizeInterpolateFunction(rr, Wr, or) {
-        return dr.b.Lerp(rr, Wr, or)
+      sizeInterpolateFunction(ff, tf, If) {
+        return Ef.c.Lerp(ff, tf, If)
       }
-      color3InterpolateFunction(rr, Wr, or) {
-        return xr.d.Lerp(rr, Wr, or)
+      color3InterpolateFunction(ff, tf, If) {
+        return ef.e.Lerp(ff, tf, If)
       }
-      color3InterpolateFunctionWithTangents(rr, Wr, or, mr, Vr) {
-        return xr.d.Hermite(rr, Wr, or, mr, Vr)
+      color3InterpolateFunctionWithTangents(ff, tf, If, bf, Lf) {
+        return ef.e.Hermite(ff, tf, If, bf, Lf)
       }
-      color4InterpolateFunction(rr, Wr, or) {
-        return xr.e.Lerp(rr, Wr, or)
+      color4InterpolateFunction(ff, tf, If) {
+        return ef.f.Lerp(ff, tf, If)
       }
-      color4InterpolateFunctionWithTangents(rr, Wr, or, mr, Vr) {
-        return xr.e.Hermite(rr, Wr, or, mr, Vr)
+      color4InterpolateFunctionWithTangents(ff, tf, If, bf, Lf) {
+        return ef.f.Hermite(ff, tf, If, bf, Lf)
       }
-      _getKeyValue(rr) {
-        return "function" === typeof rr ? rr() : rr
+      _getKeyValue(ff) {
+        return "function" === typeof ff ? ff() : ff
       }
-      evaluate(rr) {
-        return Br.key = 0, this._interpolate(rr, Br)
+      evaluate(ff) {
+        return Xf.key = 0, this._interpolate(ff, Xf)
       }
-      _interpolate(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (Wr.gZ === Nr.ANIMATIONLOOPMODE_CONSTANT && Wr.repeatCount > 0) return Wr.highLimitValue.clone ? Wr.highLimitValue.clone() : Wr.highLimitValue;
-        const mr = this._keys;
-        let xr;
-        if (this._coreAnimation) xr = this._coreAnimation._key;
+      _interpolate(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (tf.fn === of.ANIMATIONLOOPMODE_CONSTANT && tf.repeatCount > 0) return tf.highLimitValue.clone ? tf.highLimitValue.clone() : tf.highLimitValue;
+        const bf = this._keys;
+        let ef;
+        if (this._coreAnimation) ef = this._coreAnimation._key;
         else {
-          const Vr = mr.length;
-          for (xr = Wr.key; xr >= 0 && rr < mr[xr].frame;) --xr;
-          for (; xr + 1 <= Vr - 1 && rr >= mr[xr + 1].frame;) ++xr;
-          if (Wr.key = xr, xr < 0) return or ? void 0 : this._getKeyValue(mr[0].value);
-          if (xr + 1 > Vr - 1) return or ? void 0 : this._getKeyValue(mr[Vr - 1].value);
-          this._key = xr
+          const Lf = bf.length;
+          for (ef = tf.key; ef >= 0 && ff < bf[ef].frame;) --ef;
+          for (; ef + 1 <= Lf - 1 && ff >= bf[ef + 1].frame;) ++ef;
+          if (tf.key = ef, ef < 0) return If ? void 0 : this._getKeyValue(bf[0].value);
+          if (ef + 1 > Lf - 1) return If ? void 0 : this._getKeyValue(bf[Lf - 1].value);
+          this._key = ef
         }
-        const Vr = mr[xr],
-          Zr = mr[xr + 1];
-        if (or && (rr === Vr.frame || rr === Zr.frame)) return;
-        const dr = this._getKeyValue(Vr.value),
-          Br = this._getKeyValue(Zr.value);
-        if (1 === Vr.interpolation) return Zr.frame > rr ? dr : Br;
-        const Ur = void 0 !== Vr.outTangent && void 0 !== Zr.inTangent,
-          zr = Zr.frame - Vr.frame;
-        let Dr = (rr - Vr.frame) / zr;
-        const pr = Vr.easingFunction || this.getEasingFunction();
-        switch (pr && (Dr = pr.ease(Dr)), this.dataType) {
-          case Nr.ANIMATIONTYPE_FLOAT: {
-            const rr = Ur ? this.floatInterpolateFunctionWithTangents(dr, Vr.outTangent * zr, Br, Zr.inTangent * zr, Dr) : this.floatInterpolateFunction(dr, Br, Dr);
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return rr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (Wr.offsetValue ?? 0) * Wr.repeatCount + rr
+        const Lf = bf[ef],
+          nf = bf[ef + 1];
+        if (If && (ff === Lf.frame || ff === nf.frame)) return;
+        const Ef = this._getKeyValue(Lf.value),
+          Xf = this._getKeyValue(nf.value);
+        if (1 === Lf.interpolation) return nf.frame > ff ? Ef : Xf;
+        const Cf = void 0 !== Lf.outTangent && void 0 !== nf.inTangent,
+          wf = nf.frame - Lf.frame;
+        let Uf = (ff - Lf.frame) / wf;
+        const Jf = Lf.easingFunction || this.getEasingFunction();
+        switch (Jf && (Uf = Jf.ease(Uf)), this.dataType) {
+          case of.ANIMATIONTYPE_FLOAT: {
+            const ff = Cf ? this.floatInterpolateFunctionWithTangents(Ef, Lf.outTangent * wf, Xf, nf.inTangent * wf, Uf) : this.floatInterpolateFunction(Ef, Xf, Uf);
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return ff;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return (tf.offsetValue ?? 0) * tf.repeatCount + ff
             }
             break
           }
-          case Nr.ANIMATIONTYPE_QUATERNION: {
-            const rr = Ur ? this.quaternionInterpolateFunctionWithTangents(dr, Vr.outTangent.scale(zr), Br, Zr.inTangent.scale(zr), Dr) : this.quaternionInterpolateFunction(dr, Br, Dr);
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return rr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return rr.addInPlace((Wr.offsetValue || Rr).scale(Wr.repeatCount))
+          case of.ANIMATIONTYPE_QUATERNION: {
+            const ff = Cf ? this.quaternionInterpolateFunctionWithTangents(Ef, Lf.outTangent.scale(wf), Xf, nf.inTangent.scale(wf), Uf) : this.quaternionInterpolateFunction(Ef, Xf, Uf);
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return ff;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ff.addInPlace((tf.offsetValue || af).scale(tf.repeatCount))
             }
-            return rr
+            return ff
           }
-          case Nr.ANIMATIONTYPE_VECTOR3: {
-            const rr = Ur ? this.vector3InterpolateFunctionWithTangents(dr, Vr.outTangent.scale(zr), Br, Zr.inTangent.scale(zr), Dr) : this.vector3InterpolateFunction(dr, Br, Dr);
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return rr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return rr.add((Wr.offsetValue || gr).scale(Wr.repeatCount))
-            }
-            break
-          }
-          case Nr.ANIMATIONTYPE_VECTOR2: {
-            const rr = Ur ? this.vector2InterpolateFunctionWithTangents(dr, Vr.outTangent.scale(zr), Br, Zr.inTangent.scale(zr), Dr) : this.vector2InterpolateFunction(dr, Br, Dr);
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return rr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return rr.add((Wr.offsetValue || Xr).scale(Wr.repeatCount))
+          case of.ANIMATIONTYPE_VECTOR3: {
+            const ff = Cf ? this.vector3InterpolateFunctionWithTangents(Ef, Lf.outTangent.scale(wf), Xf, nf.inTangent.scale(wf), Uf) : this.vector3InterpolateFunction(Ef, Xf, Uf);
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return ff;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ff.add((tf.offsetValue || df).scale(tf.repeatCount))
             }
             break
           }
-          case Nr.ANIMATIONTYPE_SIZE:
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(dr, Br, Dr);
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(dr, Br, Dr).add((Wr.offsetValue || nr).scale(Wr.repeatCount))
+          case of.ANIMATIONTYPE_VECTOR2: {
+            const ff = Cf ? this.vector2InterpolateFunctionWithTangents(Ef, Lf.outTangent.scale(wf), Xf, nf.inTangent.scale(wf), Uf) : this.vector2InterpolateFunction(Ef, Xf, Uf);
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return ff;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ff.add((tf.offsetValue || sf).scale(tf.repeatCount))
+            }
+            break
+          }
+          case of.ANIMATIONTYPE_SIZE:
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return this.sizeInterpolateFunction(Ef, Xf, Uf);
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return this.sizeInterpolateFunction(Ef, Xf, Uf).add((tf.offsetValue || Df).scale(tf.repeatCount))
             }
             break;
-          case Nr.ANIMATIONTYPE_COLOR3: {
-            const rr = Ur ? this.color3InterpolateFunctionWithTangents(dr, Vr.outTangent.scale(zr), Br, Zr.inTangent.scale(zr), Dr) : this.color3InterpolateFunction(dr, Br, Dr);
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return rr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return rr.add((Wr.offsetValue || Sr).scale(Wr.repeatCount))
+          case of.ANIMATIONTYPE_COLOR3: {
+            const ff = Cf ? this.color3InterpolateFunctionWithTangents(Ef, Lf.outTangent.scale(wf), Xf, nf.inTangent.scale(wf), Uf) : this.color3InterpolateFunction(Ef, Xf, Uf);
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return ff;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ff.add((tf.offsetValue || zf).scale(tf.repeatCount))
             }
             break
           }
-          case Nr.ANIMATIONTYPE_COLOR4: {
-            const rr = Ur ? this.color4InterpolateFunctionWithTangents(dr, Vr.outTangent.scale(zr), Br, Zr.inTangent.scale(zr), Dr) : this.color4InterpolateFunction(dr, Br, Dr);
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return rr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return rr.add((Wr.offsetValue || Er).scale(Wr.repeatCount))
+          case of.ANIMATIONTYPE_COLOR4: {
+            const ff = Cf ? this.color4InterpolateFunctionWithTangents(Ef, Lf.outTangent.scale(wf), Xf, nf.inTangent.scale(wf), Uf) : this.color4InterpolateFunction(Ef, Xf, Uf);
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return ff;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ff.add((tf.offsetValue || uf).scale(tf.repeatCount))
             }
             break
           }
-          case Nr.ANIMATIONTYPE_MATRIX:
-            switch (Wr.gZ) {
-              case Nr.ANIMATIONLOOPMODE_CYCLE:
-              case Nr.ANIMATIONLOOPMODE_CONSTANT:
-              case Nr.ANIMATIONLOOPMODE_YOYO:
-                return Nr.AllowMatricesInterpolation ? this.matrixInterpolateFunction(dr, Br, Dr, Wr.workValue) : dr;
-              case Nr.ANIMATIONLOOPMODE_RELATIVE:
-              case Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return dr
+          case of.ANIMATIONTYPE_MATRIX:
+            switch (tf.fn) {
+              case of.ANIMATIONLOOPMODE_CYCLE:
+              case of.ANIMATIONLOOPMODE_CONSTANT:
+              case of.ANIMATIONLOOPMODE_YOYO:
+                return of.AllowMatricesInterpolation ? this.matrixInterpolateFunction(Ef, Xf, Uf, tf.workValue) : Ef;
+              case of.ANIMATIONLOOPMODE_RELATIVE:
+              case of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return Ef
             }
         }
         return 0
       }
-      matrixInterpolateFunction(rr, Wr, or, xr) {
-        return Nr.AllowMatrixDecomposeForInterpolation ? xr ? (mr.b.DecomposeLerpToRef(rr, Wr, or, xr), xr) : mr.b.DecomposeLerp(rr, Wr, or) : xr ? (mr.b.LerpToRef(rr, Wr, or, xr), xr) : mr.b.Lerp(rr, Wr, or)
+      matrixInterpolateFunction(ff, tf, If, ef) {
+        return of.AllowMatrixDecomposeForInterpolation ? ef ? (bf.e.DecomposeLerpToRef(ff, tf, If, ef), ef) : bf.e.DecomposeLerp(ff, tf, If) : ef ? (bf.e.LerpToRef(ff, tf, If, ef), ef) : bf.e.Lerp(ff, tf, If)
       }
       clone() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Wr = new Nr(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.gZ);
-        if (Wr.enableBlending = this.enableBlending, Wr.blendingSpeed = this.blendingSpeed, this._keys && Wr.setKeys(this._keys, !1, rr), this._ranges) {
-          Wr._ranges = {};
-          for (const rr in this._ranges) {
-            const or = this._ranges[rr];
-            or && (Wr._ranges[rr] = or.clone())
+        let ff = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const tf = new of(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.fn);
+        if (tf.enableBlending = this.enableBlending, tf.blendingSpeed = this.blendingSpeed, this._keys && tf.setKeys(this._keys, !1, ff), this._ranges) {
+          tf._ranges = {};
+          for (const ff in this._ranges) {
+            const If = this._ranges[ff];
+            If && (tf._ranges[ff] = If.clone())
           }
         }
-        return Wr
+        return tf
       }
-      setKeys(rr) {
-        let Wr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = rr;
-        else if (this._keys = rr.slice(0), Wr)
-          for (let or = 0; or < this._keys.length; or++) {
-            const rr = this._keys[or];
-            this._keys[or] = {
-              frame: rr.frame,
-              value: rr.value.clone ? rr.value.clone() : rr.value,
-              inTangent: rr.inTangent && rr.inTangent.clone ? rr.inTangent.clone() : rr.inTangent,
-              outTangent: rr.outTangent && rr.outTangent.clone ? rr.outTangent.clone() : rr.outTangent,
-              interpolation: rr.interpolation,
-              lockedTangent: rr.lockedTangent,
-              easingFunction: rr.easingFunction
+      setKeys(ff) {
+        let tf = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = ff;
+        else if (this._keys = ff.slice(0), tf)
+          for (let If = 0; If < this._keys.length; If++) {
+            const ff = this._keys[If];
+            this._keys[If] = {
+              frame: ff.frame,
+              value: ff.value.clone ? ff.value.clone() : ff.value,
+              inTangent: ff.inTangent && ff.inTangent.clone ? ff.inTangent.clone() : ff.inTangent,
+              outTangent: ff.outTangent && ff.outTangent.clone ? ff.outTangent.clone() : ff.outTangent,
+              interpolation: ff.interpolation,
+              lockedTangent: ff.lockedTangent,
+              easingFunction: ff.easingFunction
             }
           }
       }
-      createKeyForFrame(rr) {
-        Br.key = 0;
-        const Wr = this._interpolate(rr, Br, !0);
-        if (!Wr) return this._keys[Br.key].frame === rr ? Br.key : Br.key + 1;
-        const or = {
-          frame: rr,
-          value: Wr.clone ? Wr.clone() : Wr
+      createKeyForFrame(ff) {
+        Xf.key = 0;
+        const tf = this._interpolate(ff, Xf, !0);
+        if (!tf) return this._keys[Xf.key].frame === ff ? Xf.key : Xf.key + 1;
+        const If = {
+          frame: ff,
+          value: tf.clone ? tf.clone() : tf
         };
-        return this._keys.splice(Br.key + 1, 0, or), Br.key + 1
+        return this._keys.splice(Xf.key + 1, 0, If), Xf.key + 1
       }
       serialize() {
-        const rr = {};
-        rr.name = this.name, rr.property = this.targetProperty, rr.framePerSecond = this.framePerSecond, rr.dataType = this.dataType, rr.loopBehavior = this.gZ, rr.enableBlending = this.enableBlending, rr.blendingSpeed = this.blendingSpeed;
-        const Wr = this.dataType;
-        rr.keys = [];
-        const or = this.getKeys();
-        for (let mr = 0; mr < or.length; mr++) {
-          const xr = or[mr],
-            Vr = {};
-          switch (Vr.frame = xr.frame, Wr) {
-            case Nr.ANIMATIONTYPE_FLOAT:
-              Vr.values = [xr.value], void 0 !== xr.inTangent && Vr.values.push(xr.inTangent), void 0 !== xr.outTangent && (void 0 === xr.inTangent && Vr.values.push(void 0), Vr.values.push(xr.outTangent)), void 0 !== xr.interpolation && (void 0 === xr.inTangent && Vr.values.push(void 0), void 0 === xr.outTangent && Vr.values.push(void 0), Vr.values.push(xr.interpolation));
+        const ff = {};
+        ff.name = this.name, ff.property = this.targetProperty, ff.framePerSecond = this.framePerSecond, ff.dataType = this.dataType, ff.loopBehavior = this.fn, ff.enableBlending = this.enableBlending, ff.blendingSpeed = this.blendingSpeed;
+        const tf = this.dataType;
+        ff.keys = [];
+        const If = this.getKeys();
+        for (let bf = 0; bf < If.length; bf++) {
+          const ef = If[bf],
+            Lf = {};
+          switch (Lf.frame = ef.frame, tf) {
+            case of.ANIMATIONTYPE_FLOAT:
+              Lf.values = [ef.value], void 0 !== ef.inTangent && Lf.values.push(ef.inTangent), void 0 !== ef.outTangent && (void 0 === ef.inTangent && Lf.values.push(void 0), Lf.values.push(ef.outTangent)), void 0 !== ef.interpolation && (void 0 === ef.inTangent && Lf.values.push(void 0), void 0 === ef.outTangent && Lf.values.push(void 0), Lf.values.push(ef.interpolation));
               break;
-            case Nr.ANIMATIONTYPE_QUATERNION:
-            case Nr.ANIMATIONTYPE_MATRIX:
-            case Nr.ANIMATIONTYPE_VECTOR3:
-            case Nr.ANIMATIONTYPE_COLOR3:
-            case Nr.ANIMATIONTYPE_COLOR4:
-              Vr.values = xr.value.uor(), void 0 != xr.inTangent && Vr.values.push(xr.inTangent.uor()), void 0 != xr.outTangent && (void 0 === xr.inTangent && Vr.values.push(void 0), Vr.values.push(xr.outTangent.uor())), void 0 !== xr.interpolation && (void 0 === xr.inTangent && Vr.values.push(void 0), void 0 === xr.outTangent && Vr.values.push(void 0), Vr.values.push(xr.interpolation))
+            case of.ANIMATIONTYPE_QUATERNION:
+            case of.ANIMATIONTYPE_MATRIX:
+            case of.ANIMATIONTYPE_VECTOR3:
+            case of.ANIMATIONTYPE_COLOR3:
+            case of.ANIMATIONTYPE_COLOR4:
+              Lf.values = ef.value.Stf(), void 0 != ef.inTangent && Lf.values.push(ef.inTangent.Stf()), void 0 != ef.outTangent && (void 0 === ef.inTangent && Lf.values.push(void 0), Lf.values.push(ef.outTangent.Stf())), void 0 !== ef.interpolation && (void 0 === ef.inTangent && Lf.values.push(void 0), void 0 === ef.outTangent && Lf.values.push(void 0), Lf.values.push(ef.interpolation))
           }
-          rr.keys.push(Vr)
+          ff.keys.push(Lf)
         }
-        rr.zS = [];
-        for (const mr in this._ranges) {
-          const Wr = this._ranges[mr];
-          if (!Wr) continue;
-          const or = {};
-          or.name = mr, or.from = Wr.from, or.to = Wr.to, rr.zS.push(or)
+        ff.zD = [];
+        for (const bf in this._ranges) {
+          const tf = this._ranges[bf];
+          if (!tf) continue;
+          const If = {};
+          If.name = bf, If.from = tf.from, If.to = tf.to, ff.zD.push(If)
         }
-        return rr
+        return ff
       }
-      static _UniversalLerp(rr, Wr, or) {
-        const mr = rr.constructor;
-        return mr.Lerp ? mr.Lerp(rr, Wr, or) : mr.Slerp ? mr.Slerp(rr, Wr, or) : rr.toFixed ? rr * (1 - or) + or * Wr : Wr
+      static _UniversalLerp(ff, tf, If) {
+        const bf = ff.constructor;
+        return bf.Lerp ? bf.Lerp(ff, tf, If) : bf.Slerp ? bf.Slerp(ff, tf, If) : ff.toFixed ? ff * (1 - If) + If * tf : tf
       }
     }
-    Nr._UniqueIdGenerator = 0, Nr.AllowMatricesInterpolation = !1, Nr.AllowMatrixDecomposeForInterpolation = !0, Nr.InheritOriginalValueFromActiveAnimations = !1, Nr.SnippetUrl = "https://snippet.babylonjs.com", Nr.ANIMATIONTYPE_FLOAT = 0, Nr.ANIMATIONTYPE_VECTOR3 = 1, Nr.ANIMATIONTYPE_QUATERNION = 2, Nr.ANIMATIONTYPE_MATRIX = 3, Nr.ANIMATIONTYPE_COLOR3 = 4, Nr.ANIMATIONTYPE_COLOR4 = 7, Nr.ANIMATIONTYPE_VECTOR2 = 5, Nr.ANIMATIONTYPE_SIZE = 6, Nr.ANIMATIONLOOPMODE_RELATIVE = 0, Nr.ANIMATIONLOOPMODE_CYCLE = 1, Nr.ANIMATIONLOOPMODE_CONSTANT = 2, Nr.ANIMATIONLOOPMODE_YOYO = 4, Nr.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5
+    of._UniqueIdGenerator = 0, of.AllowMatricesInterpolation = !1, of.AllowMatrixDecomposeForInterpolation = !0, of.InheritOriginalValueFromActiveAnimations = !1, of.SnippetUrl = "https://snippet.babylonjs.com", of.ANIMATIONTYPE_FLOAT = 0, of.ANIMATIONTYPE_VECTOR3 = 1, of.ANIMATIONTYPE_QUATERNION = 2, of.ANIMATIONTYPE_MATRIX = 3, of.ANIMATIONTYPE_COLOR3 = 4, of.ANIMATIONTYPE_COLOR4 = 7, of.ANIMATIONTYPE_VECTOR2 = 5, of.ANIMATIONTYPE_SIZE = 6, of.ANIMATIONLOOPMODE_RELATIVE = 0, of.ANIMATIONLOOPMODE_CYCLE = 1, of.ANIMATIONLOOPMODE_CONSTANT = 2, of.ANIMATIONLOOPMODE_YOYO = 4, of.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5
   },
-  43404: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr.d,
-      f: () => mr.p
+  43419: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf.c,
+      h: () => bf.l
     });
-    var mr = or(41544);
-    (0, mr.h)()
+    var bf = If(41479);
+    (0, bf.e)()
   },
-  42477: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Mr
+  42449: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Gf
     });
-    var mr, xr = or(41414),
-      Vr = or(41421),
-      Zr = or(41203),
-      dr = or(41374),
-      Rr = or(41396),
-      gr = or(41633),
-      Xr = or(41794),
-      nr = or(41580),
-      Sr = or(41291),
-      Er = or(41379);
-    class Br {
+    var bf, ef = If(41363),
+      Lf = If(41365),
+      nf = If(41167),
+      Ef = If(41332),
+      af = If(41350),
+      df = If(41570),
+      sf = If(41739),
+      Df = If(41514),
+      zf = If(41259),
+      uf = If(41339);
+    class Xf {
       constructor() {
         this._zoomStopsAnimation = !1, this._idleRotationSpeed = .05, this._idleRotationWaitTime = 2e3, this._idleRotationSpinupTime = 2e3, this.targetAlpha = null, this._attachedCamera = null, this._isPointerDown = !1, this._lastFrameTime = null, this._lastInteractionTime = -1 / 0, this._cameraRotationSpeed = 0, this._lastFrameRadius = 0
       }
       get name() {
         return "AutoRotation"
       }
-      set zoomStopsAnimation(rr) {
-        this._zoomStopsAnimation = rr
+      set zoomStopsAnimation(ff) {
+        this._zoomStopsAnimation = ff
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set idleRotationSpeed(rr) {
-        this._idleRotationSpeed = rr
+      set idleRotationSpeed(ff) {
+        this._idleRotationSpeed = ff
       }
       get idleRotationSpeed() {
         return this._idleRotationSpeed
       }
-      set idleRotationWaitTime(rr) {
-        this._idleRotationWaitTime = rr
+      set idleRotationWaitTime(ff) {
+        this._idleRotationWaitTime = ff
       }
       get idleRotationWaitTime() {
         return this._idleRotationWaitTime
       }
-      set idleRotationSpinupTime(rr) {
-        this._idleRotationSpinupTime = rr
+      set idleRotationSpinupTime(ff) {
+        this._idleRotationSpinupTime = ff
       }
       get idleRotationSpinupTime() {
         return this._idleRotationSpinupTime
@@ -2188,76 +2182,76 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(rr) {
-        this._attachedCamera = rr;
-        const Wr = this._attachedCamera.U_();
-        this._onPrePointerObservableObserver = Wr.onPrePointerObservable.add((rr => {
-          rr.type !== nr.c.POINTERDOWN ? rr.type === nr.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onAfterCheckInputsObserver = rr.onAfterCheckInputsObservable.add((() => {
+      attach(ff) {
+        this._attachedCamera = ff;
+        const tf = this._attachedCamera.pW();
+        this._onPrePointerObservableObserver = tf.onPrePointerObservable.add((ff => {
+          ff.type !== Df.c.POINTERDOWN ? ff.type === Df.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onAfterCheckInputsObserver = ff.onAfterCheckInputsObservable.add((() => {
           if (this._reachTargetAlpha()) return;
-          const rr = Sr.e.Now;
-          let Wr = 0;
-          null != this._lastFrameTime && (Wr = rr - this._lastFrameTime), this._lastFrameTime = rr, this._applyUserInteraction();
-          const or = rr - this._lastInteractionTime - this._idleRotationWaitTime,
-            mr = Math.max(Math.min(or / this._idleRotationSpinupTime, 1), 0);
-          this._cameraRotationSpeed = this._idleRotationSpeed * mr, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (Wr / 1e3))
+          const ff = zf.e.Now;
+          let tf = 0;
+          null != this._lastFrameTime && (tf = ff - this._lastFrameTime), this._lastFrameTime = ff, this._applyUserInteraction();
+          const If = ff - this._lastInteractionTime - this._idleRotationWaitTime,
+            bf = Math.max(Math.min(If / this._idleRotationSpinupTime, 1), 0);
+          this._cameraRotationSpeed = this._idleRotationSpeed * bf, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (tf / 1e3))
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const rr = this._attachedCamera.U_();
-        this._onPrePointerObservableObserver && rr.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
+        const ff = this._attachedCamera.pW();
+        this._onPrePointerObservableObserver && ff.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
       }
-      resetLastInteractionTime(rr) {
-        this._lastInteractionTime = rr ?? Sr.e.Now
+      resetLastInteractionTime(ff) {
+        this._lastInteractionTime = ff ?? zf.e.Now
       }
       _reachTargetAlpha() {
-        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < Er.c
+        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < uf.c
       }
       _userIsZooming() {
         return !!this._attachedCamera && 0 !== this._attachedCamera.inertialRadiusOffset
       }
       _shouldAnimationStopForInteraction() {
         if (!this._attachedCamera) return !1;
-        let rr = !1;
-        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (rr = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? rr : this._userIsZooming()
+        let ff = !1;
+        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (ff = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? ff : this._userIsZooming()
       }
       _applyUserInteraction() {
-        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = Sr.e.Now)
+        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = zf.e.Now)
       }
       _userIsMoving() {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
-    }! function(rr) {
-      rr[rr.CW = 0] = "CW", rr[rr.CCW = 1] = "CCW"
-    }(mr || (mr = {}));
-    class Nr {
+    }! function(ff) {
+      ff[ff.CW = 0] = "CW", ff[ff.CCW = 1] = "CCW"
+    }(bf || (bf = {}));
+    class of {
       constructor() {
-        this._easingMode = Nr.EASINGMODE_EASEIN
+        this._easingMode = of.EASINGMODE_EASEIN
       }
-      setEasingMode(rr) {
-        const Wr = Math.min(Math.max(rr, 0), 2);
-        this._easingMode = Wr
+      setEasingMode(ff) {
+        const tf = Math.min(Math.max(ff, 0), 2);
+        this._easingMode = tf
       }
       getEasingMode() {
         return this._easingMode
       }
-      easeInCore(rr) {
+      easeInCore(ff) {
         throw new Error("You must implement this method")
       }
-      ease(rr) {
+      ease(ff) {
         switch (this._easingMode) {
-          case Nr.EASINGMODE_EASEIN:
-            return this.easeInCore(rr);
-          case Nr.EASINGMODE_EASEOUT:
-            return 1 - this.easeInCore(1 - rr)
+          case of.EASINGMODE_EASEIN:
+            return this.easeInCore(ff);
+          case of.EASINGMODE_EASEOUT:
+            return 1 - this.easeInCore(1 - ff)
         }
-        return rr >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - rr))) + .5 : .5 * this.easeInCore(2 * rr)
+        return ff >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - ff))) + .5 : .5 * this.easeInCore(2 * ff)
       }
     }
-    Nr.EASINGMODE_EASEIN = 0, Nr.EASINGMODE_EASEOUT = 1, Nr.EASINGMODE_EASEINOUT = 2;
-    var Ur = or(42482);
-    class zr {
+    of.EASINGMODE_EASEIN = 0, of.EASINGMODE_EASEOUT = 1, of.EASINGMODE_EASEINOUT = 2;
+    var Cf = If(42452);
+    class wf {
       constructor() {
         this.transitionDuration = 450, this.lowerRadiusTransitionRange = 2, this.upperRadiusTransitionRange = -2, this._autoTransitionRange = !1, this._attachedCamera = null, this._radiusIsAnimating = !1, this._radiusBounceTransition = null, this._animatables = new Array
       }
@@ -2267,37 +2261,37 @@ export const modules = {
       get autoTransitionRange() {
         return this._autoTransitionRange
       }
-      set autoTransitionRange(rr) {
-        if (this._autoTransitionRange === rr) return;
-        this._autoTransitionRange = rr;
-        const Wr = this._attachedCamera;
-        Wr && (rr ? this._onMeshTargetChangedObserver = Wr.onMeshTargetChangedObservable.add((rr => {
-          if (rr && (rr.computeWorldMatrix(!0), rr.p_)) {
-            const Wr = rr.p_().diagonalLength;
-            this.lowerRadiusTransitionRange = .05 * Wr, this.upperRadiusTransitionRange = .05 * Wr
+      set autoTransitionRange(ff) {
+        if (this._autoTransitionRange === ff) return;
+        this._autoTransitionRange = ff;
+        const tf = this._attachedCamera;
+        tf && (ff ? this._onMeshTargetChangedObserver = tf.onMeshTargetChangedObservable.add((ff => {
+          if (ff && (ff.computeWorldMatrix(!0), ff.FW)) {
+            const tf = ff.FW().diagonalLength;
+            this.lowerRadiusTransitionRange = .05 * tf, this.upperRadiusTransitionRange = .05 * tf
           }
-        })) : this._onMeshTargetChangedObserver && Wr.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
+        })) : this._onMeshTargetChangedObserver && tf.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
       }
       get attachedNode() {
         return this._attachedCamera
       }
       init() {}
-      attach(rr) {
-        this._attachedCamera = rr, this._onAfterCheckInputsObserver = rr.onAfterCheckInputsObservable.add((() => {
+      attach(ff) {
+        this._attachedCamera = ff, this._onAfterCheckInputsObserver = ff.onAfterCheckInputsObservable.add((() => {
           this._attachedCamera && (this._isRadiusAtLimit(this._attachedCamera.lowerRadiusLimit) && this._applyBoundRadiusAnimation(this.lowerRadiusTransitionRange), this._isRadiusAtLimit(this._attachedCamera.upperRadiusLimit) && this._applyBoundRadiusAnimation(this.upperRadiusTransitionRange))
         }))
       }
       detach() {
         this._attachedCamera && (this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null)
       }
-      _isRadiusAtLimit(rr) {
-        return !!this._attachedCamera && (this._attachedCamera.radius === rr && !this._radiusIsAnimating)
+      _isRadiusAtLimit(ff) {
+        return !!this._attachedCamera && (this._attachedCamera.radius === ff && !this._radiusIsAnimating)
       }
-      _applyBoundRadiusAnimation(rr) {
+      _applyBoundRadiusAnimation(ff) {
         if (!this._attachedCamera) return;
-        this._radiusBounceTransition || (zr.EasingFunction.setEasingMode(zr.EasingMode), this._radiusBounceTransition = Ur.d.CreateAnimation("radius", Ur.d.ANIMATIONTYPE_FLOAT, 60, zr.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
-        const Wr = Ur.d.TransitionTo("radius", this._attachedCamera.radius + rr, this._attachedCamera, this._attachedCamera.U_(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
-        Wr && this._animatables.push(Wr)
+        this._radiusBounceTransition || (wf.EasingFunction.setEasingMode(wf.EasingMode), this._radiusBounceTransition = Cf.e.CreateAnimation("radius", Cf.e.ANIMATIONTYPE_FLOAT, 60, wf.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
+        const tf = Cf.e.TransitionTo("radius", this._attachedCamera.radius + ff, this._attachedCamera, this._attachedCamera.pW(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
+        tf && this._animatables.push(tf)
       }
       _clearAnimationLocks() {
         this._radiusIsAnimating = !1, this._attachedCamera && (this._attachedCamera.wheelPrecision = this._cachedWheelPrecision)
@@ -2306,67 +2300,67 @@ export const modules = {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0].onAnimationEnd = null, this._animatables[0].stop(), this._animatables.shift()
       }
     }
-    zr.EasingFunction = new class extends Nr {
+    wf.EasingFunction = new class extends of {
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        super(), this.amplitude = rr
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        super(), this.amplitude = ff
       }
-      easeInCore(rr) {
-        const Wr = Math.max(0, this.amplitude);
-        return Math.pow(rr, 3) - rr * Wr * Math.sin(3.141592653589793 * rr)
+      easeInCore(ff) {
+        const tf = Math.max(0, this.amplitude);
+        return Math.pow(ff, 3) - ff * tf * Math.sin(3.141592653589793 * ff)
       }
-    }(.3), zr.EasingMode = Nr.EASINGMODE_EASEOUT;
-    class Dr {
+    }(.3), wf.EasingMode = of.EASINGMODE_EASEOUT;
+    class Uf {
       constructor() {
-        this.onTargetFramingAnimationEndObservable = new Zr.e, this._mode = Dr.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
+        this.onTargetFramingAnimationEndObservable = new nf.e, this._mode = Uf.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
       }
       get name() {
         return "Framing"
       }
-      set mode(rr) {
-        this._mode = rr
+      set mode(ff) {
+        this._mode = ff
       }
       get mode() {
         return this._mode
       }
-      set radiusScale(rr) {
-        this._radiusScale = rr
+      set radiusScale(ff) {
+        this._radiusScale = ff
       }
       get radiusScale() {
         return this._radiusScale
       }
-      set positionScale(rr) {
-        this._positionScale = rr
+      set positionScale(ff) {
+        this._positionScale = ff
       }
       get positionScale() {
         return this._positionScale
       }
-      set defaultElevation(rr) {
-        this._defaultElevation = rr
+      set defaultElevation(ff) {
+        this._defaultElevation = ff
       }
       get defaultElevation() {
         return this._defaultElevation
       }
-      set elevationReturnTime(rr) {
-        this._elevationReturnTime = rr
+      set elevationReturnTime(ff) {
+        this._elevationReturnTime = ff
       }
       get elevationReturnTime() {
         return this._elevationReturnTime
       }
-      set elevationReturnWaitTime(rr) {
-        this._elevationReturnWaitTime = rr
+      set elevationReturnWaitTime(ff) {
+        this._elevationReturnWaitTime = ff
       }
       get elevationReturnWaitTime() {
         return this._elevationReturnWaitTime
       }
-      set zoomStopsAnimation(rr) {
-        this._zoomStopsAnimation = rr
+      set zoomStopsAnimation(ff) {
+        this._zoomStopsAnimation = ff
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set framingTime(rr) {
-        this._framingTime = rr
+      set framingTime(ff) {
+        this._framingTime = ff
       }
       get framingTime() {
         return this._framingTime
@@ -2375,102 +2369,102 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(rr) {
-        this._attachedCamera = rr;
-        const Wr = this._attachedCamera.U_();
-        Dr.EasingFunction.setEasingMode(Dr.EasingMode), this._onPrePointerObservableObserver = Wr.onPrePointerObservable.add((rr => {
-          rr.type !== nr.c.POINTERDOWN ? rr.type === nr.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onMeshTargetChangedObserver = rr.onMeshTargetChangedObservable.add((rr => {
-          rr && rr.p_ && this.zoomOnMesh(rr, void 0, (() => {
+      attach(ff) {
+        this._attachedCamera = ff;
+        const tf = this._attachedCamera.pW();
+        Uf.EasingFunction.setEasingMode(Uf.EasingMode), this._onPrePointerObservableObserver = tf.onPrePointerObservable.add((ff => {
+          ff.type !== Df.c.POINTERDOWN ? ff.type === Df.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onMeshTargetChangedObserver = ff.onMeshTargetChangedObservable.add((ff => {
+          ff && ff.FW && this.zoomOnMesh(ff, void 0, (() => {
             this.onTargetFramingAnimationEndObservable.notifyObservers()
           }))
-        })), this._onAfterCheckInputsObserver = rr.onAfterCheckInputsObservable.add((() => {
+        })), this._onAfterCheckInputsObserver = ff.onAfterCheckInputsObservable.add((() => {
           this._applyUserInteraction(), this._maintainCameraAboveGround()
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const rr = this._attachedCamera.U_();
-        this._onPrePointerObservableObserver && rr.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
+        const ff = this._attachedCamera.pW();
+        this._onPrePointerObservableObserver && ff.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
       }
-      zoomOnMesh(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        rr.computeWorldMatrix(!0);
-        const mr = rr.p_().boundingBox;
-        this.zoomOnBoundingInfo(mr.minimumWorld, mr.maximumWorld, Wr, or)
+      zoomOnMesh(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        ff.computeWorldMatrix(!0);
+        const bf = ff.FW().boundingBox;
+        this.zoomOnBoundingInfo(bf.minimumWorld, bf.maximumWorld, tf, If)
       }
-      zoomOnMeshHierarchy(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        rr.computeWorldMatrix(!0);
-        const mr = rr.getHierarchyBoundingVectors(!0);
-        this.zoomOnBoundingInfo(mr.min, mr.max, Wr, or)
+      zoomOnMeshHierarchy(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        ff.computeWorldMatrix(!0);
+        const bf = ff.getHierarchyBoundingVectors(!0);
+        this.zoomOnBoundingInfo(bf.min, bf.max, tf, If)
       }
-      zoomOnMeshesHierarchy(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const mr = new dr.j(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          xr = new dr.j(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        for (let Vr = 0; Vr < rr.length; Vr++) {
-          const Wr = rr[Vr].getHierarchyBoundingVectors(!0);
-          dr.j.CheckExtends(Wr.min, mr, xr), dr.j.CheckExtends(Wr.max, mr, xr)
+      zoomOnMeshesHierarchy(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const bf = new Ef.o(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+          ef = new Ef.o(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+        for (let Lf = 0; Lf < ff.length; Lf++) {
+          const tf = ff[Lf].getHierarchyBoundingVectors(!0);
+          Ef.o.CheckExtends(tf.min, bf, ef), Ef.o.CheckExtends(tf.max, bf, ef)
         }
-        this.zoomOnBoundingInfo(mr, xr, Wr, or)
+        this.zoomOnBoundingInfo(bf, ef, tf, If)
       }
-      zoomOnBoundingInfo(rr, Wr) {
-        let or, mr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      zoomOnBoundingInfo(ff, tf) {
+        let If, bf = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
         if (!this._attachedCamera) return !1;
-        const Vr = rr.y,
-          Zr = Vr + (Wr.y - Vr) * this._positionScale,
-          Rr = Wr.subtract(rr).scale(.5);
-        if (!isFinite(Zr)) return !1;
-        if (mr) or = new dr.j(0, Zr, 0);
+        const Lf = ff.y,
+          nf = Lf + (tf.y - Lf) * this._positionScale,
+          af = tf.subtract(ff).scale(.5);
+        if (!isFinite(nf)) return !1;
+        if (bf) If = new Ef.o(0, nf, 0);
         else {
-          const Wr = rr.add(Rr);
-          or = new dr.j(Wr.x, Zr, Wr.z)
+          const tf = ff.add(af);
+          If = new Ef.o(tf.x, nf, tf.z)
         }
-        this._vectorTransition || (this._vectorTransition = Ur.d.CreateAnimation("target", Ur.d.ANIMATIONTYPE_VECTOR3, 60, Dr.EasingFunction)), this._betaIsAnimating = !0;
-        let gr = Ur.d.TransitionTo("target", or, this._attachedCamera, this._attachedCamera.U_(), 60, this._vectorTransition, this._framingTime);
-        gr && this._animatables.push(gr);
-        let Xr = 0;
-        if (this._mode === Dr.FitFrustumSidesMode) {
-          const or = this._calculateLowerRadiusFromModelBoundingSphere(rr, Wr);
-          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = Rr.length() + this._attachedCamera.minZ), Xr = or
-        } else this._mode === Dr.IgnoreBoundsSizeMode && (Xr = this._calculateLowerRadiusFromModelBoundingSphere(rr, Wr), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
+        this._vectorTransition || (this._vectorTransition = Cf.e.CreateAnimation("target", Cf.e.ANIMATIONTYPE_VECTOR3, 60, Uf.EasingFunction)), this._betaIsAnimating = !0;
+        let df = Cf.e.TransitionTo("target", If, this._attachedCamera, this._attachedCamera.pW(), 60, this._vectorTransition, this._framingTime);
+        df && this._animatables.push(df);
+        let sf = 0;
+        if (this._mode === Uf.FitFrustumSidesMode) {
+          const If = this._calculateLowerRadiusFromModelBoundingSphere(ff, tf);
+          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = af.length() + this._attachedCamera.minZ), sf = If
+        } else this._mode === Uf.IgnoreBoundsSizeMode && (sf = this._calculateLowerRadiusFromModelBoundingSphere(ff, tf), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
         if (this.autoCorrectCameraLimitsAndSensibility) {
-          const or = Wr.subtract(rr).length();
-          this._attachedCamera.panningSensibility = 5e3 / or, this._attachedCamera.wheelPrecision = 100 / Xr
+          const If = tf.subtract(ff).length();
+          this._attachedCamera.panningSensibility = 5e3 / If, this._attachedCamera.wheelPrecision = 100 / sf
         }
-        return this._radiusTransition || (this._radiusTransition = Ur.d.CreateAnimation("radius", Ur.d.ANIMATIONTYPE_FLOAT, 60, Dr.EasingFunction)), gr = Ur.d.TransitionTo("radius", Xr, this._attachedCamera, this._attachedCamera.U_(), 60, this._radiusTransition, this._framingTime, (() => {
-          this.stopAllAnimations(), xr && xr(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
-        })), gr && this._animatables.push(gr), !0
+        return this._radiusTransition || (this._radiusTransition = Cf.e.CreateAnimation("radius", Cf.e.ANIMATIONTYPE_FLOAT, 60, Uf.EasingFunction)), df = Cf.e.TransitionTo("radius", sf, this._attachedCamera, this._attachedCamera.pW(), 60, this._radiusTransition, this._framingTime, (() => {
+          this.stopAllAnimations(), ef && ef(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
+        })), df && this._animatables.push(df), !0
       }
-      _calculateLowerRadiusFromModelBoundingSphere(rr, Wr) {
-        const or = this._attachedCamera;
-        if (!or) return 0;
-        let mr = or._calculateLowerRadiusFromModelBoundingSphere(rr, Wr, this._radiusScale);
-        return or.lowerRadiusLimit && this._mode === Dr.IgnoreBoundsSizeMode && (mr = mr < or.lowerRadiusLimit ? or.lowerRadiusLimit : mr), or.upperRadiusLimit && (mr = mr > or.upperRadiusLimit ? or.upperRadiusLimit : mr), mr
+      _calculateLowerRadiusFromModelBoundingSphere(ff, tf) {
+        const If = this._attachedCamera;
+        if (!If) return 0;
+        let bf = If._calculateLowerRadiusFromModelBoundingSphere(ff, tf, this._radiusScale);
+        return If.lowerRadiusLimit && this._mode === Uf.IgnoreBoundsSizeMode && (bf = bf < If.lowerRadiusLimit ? If.lowerRadiusLimit : bf), If.upperRadiusLimit && (bf = bf > If.upperRadiusLimit ? If.upperRadiusLimit : bf), bf
       }
       _maintainCameraAboveGround() {
         if (this._elevationReturnTime < 0) return;
-        const rr = Sr.e.Now - this._lastInteractionTime,
-          Wr = .5 * Math.PI - this._defaultElevation,
-          or = .5 * Math.PI;
-        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > or && rr >= this._elevationReturnWaitTime) {
-          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = Ur.d.CreateAnimation("beta", Ur.d.ANIMATIONTYPE_FLOAT, 60, Dr.EasingFunction));
-          const rr = Ur.d.TransitionTo("beta", Wr, this._attachedCamera, this._attachedCamera.U_(), 60, this._betaTransition, this._elevationReturnTime, (() => {
+        const ff = zf.e.Now - this._lastInteractionTime,
+          tf = .5 * Math.PI - this._defaultElevation,
+          If = .5 * Math.PI;
+        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > If && ff >= this._elevationReturnWaitTime) {
+          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = Cf.e.CreateAnimation("beta", Cf.e.ANIMATIONTYPE_FLOAT, 60, Uf.EasingFunction));
+          const ff = Cf.e.TransitionTo("beta", tf, this._attachedCamera, this._attachedCamera.pW(), 60, this._betaTransition, this._elevationReturnTime, (() => {
             this._clearAnimationLocks(), this.stopAllAnimations()
           }));
-          rr && this._animatables.push(rr)
+          ff && this._animatables.push(ff)
         }
       }
       _clearAnimationLocks() {
         this._betaIsAnimating = !1
       }
       _applyUserInteraction() {
-        this.isUserIsMoving && (this._lastInteractionTime = Sr.e.Now, this.stopAllAnimations(), this._clearAnimationLocks())
+        this.isUserIsMoving && (this._lastInteractionTime = zf.e.Now, this.stopAllAnimations(), this._clearAnimationLocks())
       }
       stopAllAnimations() {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0] && (this._animatables[0].onAnimationEnd = null, this._animatables[0].stop()), this._animatables.shift()
@@ -2479,115 +2473,115 @@ export const modules = {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
     }
-    Dr.EasingFunction = new class extends Nr {
+    Uf.EasingFunction = new class extends of {
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
-        super(), this.exponent = rr
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
+        super(), this.exponent = ff
       }
-      easeInCore(rr) {
-        return this.exponent <= 0 ? rr : (Math.exp(this.exponent * rr) - 1) / (Math.exp(this.exponent) - 1)
+      easeInCore(ff) {
+        return this.exponent <= 0 ? ff : (Math.exp(this.exponent * ff) - 1) / (Math.exp(this.exponent) - 1)
       }
-    }, Dr.EasingMode = Nr.EASINGMODE_EASEINOUT, Dr.IgnoreBoundsSizeMode = 0, Dr.FitFrustumSidesMode = 1;
-    var pr = or(41630),
-      Kr = or(41621),
-      Lr = or(41657),
-      lr = or(41513);
-    let Qr = (() => {
-        var rr;
-        let Wr, or = [],
-          mr = [];
-        return rr = class {
+    }, Uf.EasingMode = of.EASINGMODE_EASEINOUT, Uf.IgnoreBoundsSizeMode = 0, Uf.FitFrustumSidesMode = 1;
+    var Jf = If(41564),
+      rf = If(41559),
+      Tf = If(41603),
+      Of = If(41438);
+    let kf = (() => {
+        var ff;
+        let tf, If = [],
+          bf = [];
+        return ff = class {
           constructor() {
-            this._currentMousePointerIdDown = -1, this.buttons = (0, xr.k)(this, or, [0, 1, 2]), this._pointerInput = (0, xr.k)(this, mr)
+            this._currentMousePointerIdDown = -1, this.buttons = (0, ef.l)(this, If, [0, 1, 2]), this._pointerInput = (0, ef.l)(this, bf)
           }
-          attachControl(rr) {
-            rr = lr.g.BackCompatCameraNoPreventDefault(arguments);
-            const Wr = this.camera.pD(),
-              or = Wr.getInputElement();
-            let mr = 0,
-              xr = null;
-            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = Vr => {
-              const Zr = Vr.event,
-                dr = "touch" === Zr.pointerType;
-              if (Vr.type !== nr.c.POINTERMOVE && -1 === this.buttons.indexOf(Zr.button)) return;
-              const Rr = Zr.target;
-              if (this._altKey = Zr.altKey, this._ctrlKey = Zr.ctrlKey, this._metaKey = Zr.metaKey, this._shiftKey = Zr.shiftKey, this._buttonsPressed = Zr.buttons, Wr.isPointerLock) {
-                const rr = Zr.movementX,
-                  Wr = Zr.movementY;
-                this.onTouch(null, rr, Wr), this._pointA = null, this._pointB = null
+          attachControl(ff) {
+            ff = Of.d.BackCompatCameraNoPreventDefault(arguments);
+            const tf = this.camera.mC(),
+              If = tf.getInputElement();
+            let bf = 0,
+              ef = null;
+            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = Lf => {
+              const nf = Lf.event,
+                Ef = "touch" === nf.pointerType;
+              if (Lf.type !== Df.c.POINTERMOVE && -1 === this.buttons.indexOf(nf.button)) return;
+              const af = nf.target;
+              if (this._altKey = nf.altKey, this._ctrlKey = nf.ctrlKey, this._metaKey = nf.metaKey, this._shiftKey = nf.shiftKey, this._buttonsPressed = nf.buttons, tf.isPointerLock) {
+                const ff = nf.movementX,
+                  tf = nf.movementY;
+                this.onTouch(null, ff, tf), this._pointA = null, this._pointB = null
               } else {
-                if (Vr.type !== nr.c.POINTERDOWN && Vr.type !== nr.c.POINTERDOUBLETAP && dr && this._pointA?.pointerId !== Zr.pointerId && this._pointB?.pointerId !== Zr.pointerId) return;
-                if (Vr.type !== nr.c.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !dr)
-                  if (Vr.type === nr.c.POINTERDOUBLETAP) this.onDoubleTap(Zr.pointerType, Zr);
-                  else if (Vr.type !== nr.c.POINTERUP || this._currentMousePointerIdDown !== Zr.pointerId && !dr) {
-                  if (Vr.type === nr.c.POINTERMOVE)
-                    if (rr || Zr.preventDefault(), this._pointA && null === this._pointB) {
-                      const rr = Zr.clientX - this._pointA.x,
-                        Wr = Zr.clientY - this._pointA.y;
-                      this._pointA.x = Zr.clientX, this._pointA.y = Zr.clientY, this.onTouch(this._pointA, rr, Wr)
+                if (Lf.type !== Df.c.POINTERDOWN && Lf.type !== Df.c.POINTERDOUBLETAP && Ef && this._pointA?.pointerId !== nf.pointerId && this._pointB?.pointerId !== nf.pointerId) return;
+                if (Lf.type !== Df.c.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !Ef)
+                  if (Lf.type === Df.c.POINTERDOUBLETAP) this.onDoubleTap(nf.pointerType, nf);
+                  else if (Lf.type !== Df.c.POINTERUP || this._currentMousePointerIdDown !== nf.pointerId && !Ef) {
+                  if (Lf.type === Df.c.POINTERMOVE)
+                    if (ff || nf.preventDefault(), this._pointA && null === this._pointB) {
+                      const ff = nf.clientX - this._pointA.x,
+                        tf = nf.clientY - this._pointA.y;
+                      this._pointA.x = nf.clientX, this._pointA.y = nf.clientY, this.onTouch(this._pointA, ff, tf)
                     } else if (this._pointA && this._pointB) {
-                    const rr = this._pointA.pointerId === Zr.pointerId ? this._pointA : this._pointB;
-                    rr.x = Zr.clientX, rr.y = Zr.clientY;
-                    const Wr = this._pointA.x - this._pointB.x,
-                      or = this._pointA.y - this._pointB.y,
-                      dr = Wr * Wr + or * or,
-                      Rr = {
+                    const ff = this._pointA.pointerId === nf.pointerId ? this._pointA : this._pointB;
+                    ff.x = nf.clientX, ff.y = nf.clientY;
+                    const tf = this._pointA.x - this._pointB.x,
+                      If = this._pointA.y - this._pointB.y,
+                      Ef = tf * tf + If * If,
+                      af = {
                         x: (this._pointA.x + this._pointB.x) / 2,
                         y: (this._pointA.y + this._pointB.y) / 2,
-                        pointerId: Zr.pointerId,
-                        type: Vr.type
+                        pointerId: nf.pointerId,
+                        type: Lf.type
                       };
-                    this.onMultiTouch(this._pointA, this._pointB, mr, dr, xr, Rr), xr = Rr, mr = dr
+                    this.onMultiTouch(this._pointA, this._pointB, bf, Ef, ef, af), ef = af, bf = Ef
                   }
                 } else {
                   try {
-                    Rr?.releasePointerCapture(Zr.pointerId)
-                  } catch (gr) {}
-                  dr || (this._pointB = null), Wr._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == Zr.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == Zr.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== mr || xr) && (this.onMultiTouch(this._pointA, this._pointB, mr, 0, xr, null), mr = 0, xr = null), this._currentMousePointerIdDown = -1, this.onButtonUp(Zr), rr || Zr.preventDefault()
+                    af?.releasePointerCapture(nf.pointerId)
+                  } catch (df) {}
+                  Ef || (this._pointB = null), tf._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == nf.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == nf.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== bf || ef) && (this.onMultiTouch(this._pointA, this._pointB, bf, 0, ef, null), bf = 0, ef = null), this._currentMousePointerIdDown = -1, this.onButtonUp(nf), ff || nf.preventDefault()
                 } else {
                   try {
-                    Rr?.setPointerCapture(Zr.pointerId)
-                  } catch (gr) {}
+                    af?.setPointerCapture(nf.pointerId)
+                  } catch (df) {}
                   if (null === this._pointA) this._pointA = {
-                    x: Zr.clientX,
-                    y: Zr.clientY,
-                    pointerId: Zr.pointerId,
-                    type: Zr.pointerType,
-                    button: Zr.button
+                    x: nf.clientX,
+                    y: nf.clientY,
+                    pointerId: nf.pointerId,
+                    type: nf.pointerType,
+                    button: nf.button
                   };
                   else {
                     if (null !== this._pointB) return;
                     this._pointB = {
-                      x: Zr.clientX,
-                      y: Zr.clientY,
-                      pointerId: Zr.pointerId,
-                      type: Zr.pointerType,
-                      button: Zr.button
+                      x: nf.clientX,
+                      y: nf.clientY,
+                      pointerId: nf.pointerId,
+                      type: nf.pointerType,
+                      button: nf.button
                     }
-                  } - 1 !== this._currentMousePointerIdDown || dr || (this._currentMousePointerIdDown = Zr.pointerId), this.onButtonDown(Zr), rr || (Zr.preventDefault(), or && or.focus())
+                  } - 1 !== this._currentMousePointerIdDown || Ef || (this._currentMousePointerIdDown = nf.pointerId), this.onButtonDown(nf), ff || (nf.preventDefault(), If && If.focus())
                 }
               }
-            }, this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._pointerInput, nr.c.POINTERDOWN | nr.c.POINTERUP | nr.c.POINTERMOVE | nr.c.POINTERDOUBLETAP), this._onLostFocus = () => {
-              this._pointA = this._pointB = null, mr = 0, xr = null, this.onLostFocus()
-            }, this._contextMenuBind = rr => this.onContextMenu(rr), or && or.addEventListener("contextmenu", this._contextMenuBind, !1);
-            const Vr = this.camera.U_().pD().getHostWindow();
-            Vr && lr.g.RegisterTopRootEvents(Vr, [{
+            }, this._observer = this.camera.pW()._inputManager._addCameraPointerObserver(this._pointerInput, Df.c.POINTERDOWN | Df.c.POINTERUP | Df.c.POINTERMOVE | Df.c.POINTERDOUBLETAP), this._onLostFocus = () => {
+              this._pointA = this._pointB = null, bf = 0, ef = null, this.onLostFocus()
+            }, this._contextMenuBind = ff => this.onContextMenu(ff), If && If.addEventListener("contextmenu", this._contextMenuBind, !1);
+            const Lf = this.camera.pW().mC().getHostWindow();
+            Lf && Of.d.RegisterTopRootEvents(Lf, [{
               name: "blur",
               handler: this._onLostFocus
             }])
           }
           detachControl() {
             if (this._onLostFocus) {
-              const rr = this.camera.U_().pD().getHostWindow();
-              rr && lr.g.UnregisterTopRootEvents(rr, [{
+              const ff = this.camera.pW().mC().getHostWindow();
+              ff && Of.d.UnregisterTopRootEvents(ff, [{
                 name: "blur",
                 handler: this._onLostFocus
               }])
             }
             if (this._observer) {
-              if (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
-                const rr = this.camera.U_().pD().getInputElement();
-                rr && rr.removeEventListener("contextmenu", this._contextMenuBind)
+              if (this.camera.pW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
+                const ff = this.camera.pW().mC().getInputElement();
+                ff && ff.removeEventListener("contextmenu", this._contextMenuBind)
               }
               this._onLostFocus = null
             }
@@ -2599,131 +2593,131 @@ export const modules = {
           getSimpleName() {
             return "pointers"
           }
-          onDoubleTap(rr, Wr) {}
-          onTouch(rr, Wr, or) {}
-          onMultiTouch(rr, Wr, or, mr, xr, Vr) {}
-          onContextMenu(rr) {
-            rr.preventDefault()
+          onDoubleTap(ff, tf) {}
+          onTouch(ff, tf, If) {}
+          onMultiTouch(ff, tf, If, bf, ef, Lf) {}
+          onContextMenu(ff) {
+            ff.preventDefault()
           }
-          onButtonDown(rr) {}
-          onButtonUp(rr) {}
+          onButtonDown(ff) {}
+          onButtonUp(ff) {}
           onLostFocus() {}
         }, (() => {
-          const Zr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          Wr = [(0, Vr.G)()], (0, xr.g)(null, null, Wr, {
+          const nf = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          tf = [(0, Lf.J)()], (0, ef.j)(null, null, tf, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: rr => "buttons" in rr,
-              get: rr => rr.buttons,
-              set: (rr, Wr) => {
-                rr.buttons = Wr
+              has: ff => "buttons" in ff,
+              get: ff => ff.buttons,
+              set: (ff, tf) => {
+                ff.buttons = tf
               }
             },
-            metadata: Zr
-          }, or, mr), Zr && Object.defineProperty(rr, Symbol.metadata, {
+            metadata: nf
+          }, If, bf), nf && Object.defineProperty(ff, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Zr
+            value: nf
           })
-        })(), rr
+        })(), ff
       })(),
-      Fr = (() => {
-        var rr;
-        let Wr, or, mr, Zr = Qr,
-          dr = [],
-          Rr = [],
-          gr = [],
-          Xr = [],
-          nr = [],
-          Sr = [];
-        return rr = class extends Zr {
+      Kf = (() => {
+        var ff;
+        let tf, If, bf, nf = kf,
+          Ef = [],
+          af = [],
+          df = [],
+          sf = [],
+          Df = [],
+          zf = [];
+        return ff = class extends nf {
           constructor() {
-            super(...arguments), this.pinchZoom = (0, xr.k)(this, dr, !0), this.multiTouchPanning = ((0, xr.k)(this, Rr), (0, xr.k)(this, gr, !0)), this.multiTouchPanAndZoom = ((0, xr.k)(this, Xr), (0, xr.k)(this, nr, !0)), this._isPinching = ((0, xr.k)(this, Sr), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
+            super(...arguments), this.pinchZoom = (0, ef.l)(this, Ef, !0), this.multiTouchPanning = ((0, ef.l)(this, af), (0, ef.l)(this, df, !0)), this.multiTouchPanAndZoom = ((0, ef.l)(this, sf), (0, ef.l)(this, Df, !0)), this._isPinching = ((0, ef.l)(this, zf), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
           }
-          _computePinchZoom(rr, Wr) {}
-          _computeMultiTouchPanning(rr, Wr) {}
-          onMultiTouch(rr, Wr, or, mr, xr, Vr) {
-            0 === or && null === xr || 0 === mr && null === Vr || (this.multiTouchPanAndZoom ? (this._computePinchZoom(or, mr), this._computeMultiTouchPanning(xr, Vr)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(or, mr), this._isPinching = !0) : this._computeMultiTouchPanning(xr, Vr)) : this.multiTouchPanning ? this._computeMultiTouchPanning(xr, Vr) : this.pinchZoom && this._computePinchZoom(or, mr))
+          _computePinchZoom(ff, tf) {}
+          _computeMultiTouchPanning(ff, tf) {}
+          onMultiTouch(ff, tf, If, bf, ef, Lf) {
+            0 === If && null === ef || 0 === bf && null === Lf || (this.multiTouchPanAndZoom ? (this._computePinchZoom(If, bf), this._computeMultiTouchPanning(ef, Lf)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(If, bf), this._isPinching = !0) : this._computeMultiTouchPanning(ef, Lf)) : this.multiTouchPanning ? this._computeMultiTouchPanning(ef, Lf) : this.pinchZoom && this._computePinchZoom(If, bf))
           }
-          onButtonUp(rr) {
+          onButtonUp(ff) {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
           onLostFocus() {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
         }, (() => {
-          const Er = "function" === typeof Symbol && Symbol.metadata ? Object.create(Zr[Symbol.metadata] ?? null) : void 0;
-          Wr = [(0, Vr.G)()], or = [(0, Vr.G)()], mr = [(0, Vr.G)()], (0, xr.g)(null, null, Wr, {
+          const uf = "function" === typeof Symbol && Symbol.metadata ? Object.create(nf[Symbol.metadata] ?? null) : void 0;
+          tf = [(0, Lf.J)()], If = [(0, Lf.J)()], bf = [(0, Lf.J)()], (0, ef.j)(null, null, tf, {
             kind: "field",
             name: "pinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: rr => "pinchZoom" in rr,
-              get: rr => rr.pinchZoom,
-              set: (rr, Wr) => {
-                rr.pinchZoom = Wr
+              has: ff => "pinchZoom" in ff,
+              get: ff => ff.pinchZoom,
+              set: (ff, tf) => {
+                ff.pinchZoom = tf
               }
             },
-            metadata: Er
-          }, dr, Rr), (0, xr.g)(null, null, or, {
+            metadata: uf
+          }, Ef, af), (0, ef.j)(null, null, If, {
             kind: "field",
             name: "multiTouchPanning",
             static: !1,
             private: !1,
             access: {
-              has: rr => "multiTouchPanning" in rr,
-              get: rr => rr.multiTouchPanning,
-              set: (rr, Wr) => {
-                rr.multiTouchPanning = Wr
+              has: ff => "multiTouchPanning" in ff,
+              get: ff => ff.multiTouchPanning,
+              set: (ff, tf) => {
+                ff.multiTouchPanning = tf
               }
             },
-            metadata: Er
-          }, gr, Xr), (0, xr.g)(null, null, mr, {
+            metadata: uf
+          }, df, sf), (0, ef.j)(null, null, bf, {
             kind: "field",
             name: "multiTouchPanAndZoom",
             static: !1,
             private: !1,
             access: {
-              has: rr => "multiTouchPanAndZoom" in rr,
-              get: rr => rr.multiTouchPanAndZoom,
-              set: (rr, Wr) => {
-                rr.multiTouchPanAndZoom = Wr
+              has: ff => "multiTouchPanAndZoom" in ff,
+              get: ff => ff.multiTouchPanAndZoom,
+              set: (ff, tf) => {
+                ff.multiTouchPanAndZoom = tf
               }
             },
-            metadata: Er
-          }, nr, Sr), Er && Object.defineProperty(rr, Symbol.metadata, {
+            metadata: uf
+          }, Df, zf), uf && Object.defineProperty(ff, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Er
+            value: uf
           })
-        })(), rr
+        })(), ff
       })(),
-      ar = (() => {
-        var rr;
-        let Wr, or, mr, Zr, dr, Rr, gr, Xr = Fr,
-          nr = [],
-          Sr = [],
-          Er = [],
-          Br = [],
-          Nr = [],
-          Ur = [],
-          zr = [],
-          Dr = [],
-          pr = [],
-          Kr = [],
-          Lr = [],
-          lr = [],
-          Qr = [],
-          ar = [];
-        return rr = class extends Xr {
+      lf = (() => {
+        var ff;
+        let tf, If, bf, nf, Ef, af, df, sf = Kf,
+          Df = [],
+          zf = [],
+          uf = [],
+          Xf = [],
+          of = [],
+          Cf = [],
+          wf = [],
+          Uf = [],
+          Jf = [],
+          rf = [],
+          Tf = [],
+          Of = [],
+          kf = [],
+          lf = [];
+        return ff = class extends sf {
           constructor() {
-            super(...arguments), this.buttons = (0, xr.k)(this, nr, [0, 1, 2]), this.angularSensibilityX = ((0, xr.k)(this, Sr), (0, xr.k)(this, Er, 1e3)), this.angularSensibilityY = ((0, xr.k)(this, Br), (0, xr.k)(this, Nr, 1e3)), this.pinchPrecision = ((0, xr.k)(this, Ur), (0, xr.k)(this, zr, 12)), this.pinchDeltaPercentage = ((0, xr.k)(this, Dr), (0, xr.k)(this, pr, 0)), this.useNaturalPinchZoom = ((0, xr.k)(this, Kr), (0, xr.k)(this, Lr, !1)), this.panningSensibility = ((0, xr.k)(this, lr), (0, xr.k)(this, Qr, 1e3)), this.pinchInwards = ((0, xr.k)(this, ar), !0), this._activeEntry = null, this._pointerLockConditions = {
+            super(...arguments), this.buttons = (0, ef.l)(this, Df, [0, 1, 2]), this.angularSensibilityX = ((0, ef.l)(this, zf), (0, ef.l)(this, uf, 1e3)), this.angularSensibilityY = ((0, ef.l)(this, Xf), (0, ef.l)(this, of, 1e3)), this.pinchPrecision = ((0, ef.l)(this, Cf), (0, ef.l)(this, wf, 12)), this.pinchDeltaPercentage = ((0, ef.l)(this, Uf), (0, ef.l)(this, Jf, 0)), this.useNaturalPinchZoom = ((0, ef.l)(this, rf), (0, ef.l)(this, Tf, !1)), this.panningSensibility = ((0, ef.l)(this, Of), (0, ef.l)(this, kf, 1e3)), this.pinchInwards = ((0, ef.l)(this, lf), !0), this._activeEntry = null, this._pointerLockConditions = {
               button: 0,
               modifiers: {}
             }, this._pointerModifiers = {
@@ -2737,203 +2731,203 @@ export const modules = {
           getClassName() {
             return "ArcRotateCameraPointersInput"
           }
-          _computeMultiTouchPanning(rr, Wr) {
-            if (rr && Wr) {
-              const or = Wr.x - rr.x,
-                mr = Wr.y - rr.y,
-                xr = this.camera.movement.input.getEntry("pointer", "pan"),
-                Vr = xr?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-              0 !== Vr && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -or * Vr, this.camera.movement.panAccumulatedPixels.y += mr * Vr)
+          _computeMultiTouchPanning(ff, tf) {
+            if (ff && tf) {
+              const If = tf.x - ff.x,
+                bf = tf.y - ff.y,
+                ef = this.camera.movement.input.getEntry("pointer", "pan"),
+                Lf = ef?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+              0 !== Lf && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -If * Lf, this.camera.movement.panAccumulatedPixels.y += bf * Lf)
             }
           }
-          _computePinchZoom(Wr, or) {
-            const mr = this.camera.radius || rr.MinimumRadiusForPinch;
-            if (this.useNaturalPinchZoom) this.camera.radius = mr * Math.sqrt(Wr) / Math.sqrt(or);
+          _computePinchZoom(tf, If) {
+            const bf = this.camera.radius || ff.MinimumRadiusForPinch;
+            if (this.useNaturalPinchZoom) this.camera.radius = bf * Math.sqrt(tf) / Math.sqrt(If);
             else if (this.pinchDeltaPercentage) {
-              const rr = .001 * (or - Wr) * mr * this.pinchDeltaPercentage;
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += rr
+              const ff = .001 * (If - tf) * bf * this.pinchDeltaPercentage;
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += ff
             } else {
-              const rr = (or - Wr) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += rr
+              const ff = (If - tf) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += ff
             }
           }
-          onTouch(rr, Wr, or) {
-            const mr = this._activeEntry ?? (this.camera.pD().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
-            if (mr)
-              if ("pan" === mr.interaction) {
-                const rr = mr.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-                0 !== rr && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -Wr * rr, this.camera.movement.panAccumulatedPixels.y += or * rr)
-              } else if ("rotate" === mr.interaction) {
-              const rr = mr.RY ?? mr.sensitivity ?? 1 / this.angularSensibilityX,
-                xr = mr.EY ?? mr.sensitivity ?? 1 / this.angularSensibilityY;
-              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -Wr * rr, this.camera.movement.rotationAccumulatedPixels.y += -or * xr
+          onTouch(ff, tf, If) {
+            const bf = this._activeEntry ?? (this.camera.mC().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
+            if (bf)
+              if ("pan" === bf.interaction) {
+                const ff = bf.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+                0 !== ff && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -tf * ff, this.camera.movement.panAccumulatedPixels.y += If * ff)
+              } else if ("rotate" === bf.interaction) {
+              const ff = bf.lN ?? bf.sensitivity ?? 1 / this.angularSensibilityX,
+                ef = bf.yN ?? bf.sensitivity ?? 1 / this.angularSensibilityY;
+              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -tf * ff, this.camera.movement.rotationAccumulatedPixels.y += -If * ef
             }
           }
           onDoubleTap() {
             this.camera.useInputToRestoreState && this.camera.restoreState()
           }
-          onMultiTouch(rr, Wr, or, mr, xr, Vr) {
-            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(mr) - Math.sqrt(or)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(rr, Wr, or, mr, xr, Vr)
+          onMultiTouch(ff, tf, If, bf, ef, Lf) {
+            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(bf) - Math.sqrt(If)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(ff, tf, If, bf, ef, Lf)
           }
-          onButtonDown(rr) {
-            this._pointerConditions.button = rr.button, this._pointerModifiers.ctrl = rr.ctrlKey, this._pointerModifiers.alt = rr.altKey, this._pointerModifiers.shift = rr.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(rr)
+          onButtonDown(ff) {
+            this._pointerConditions.button = ff.button, this._pointerModifiers.ctrl = ff.ctrlKey, this._pointerModifiers.alt = ff.altKey, this._pointerModifiers.shift = ff.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(ff)
           }
-          onButtonUp(rr) {
-            this._activeEntry = null, super.onButtonUp(rr)
+          onButtonUp(ff) {
+            this._activeEntry = null, super.onButtonUp(ff)
           }
           onLostFocus() {
             this._activeEntry = null, super.onLostFocus()
           }
         }, (() => {
-          const Fr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Xr[Symbol.metadata] ?? null) : void 0;
-          Wr = [(0, Vr.G)()], or = [(0, Vr.G)()], mr = [(0, Vr.G)()], Zr = [(0, Vr.G)()], dr = [(0, Vr.G)()], Rr = [(0, Vr.G)()], gr = [(0, Vr.G)()], (0, xr.g)(null, null, Wr, {
+          const Kf = "function" === typeof Symbol && Symbol.metadata ? Object.create(sf[Symbol.metadata] ?? null) : void 0;
+          tf = [(0, Lf.J)()], If = [(0, Lf.J)()], bf = [(0, Lf.J)()], nf = [(0, Lf.J)()], Ef = [(0, Lf.J)()], af = [(0, Lf.J)()], df = [(0, Lf.J)()], (0, ef.j)(null, null, tf, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: rr => "buttons" in rr,
-              get: rr => rr.buttons,
-              set: (rr, Wr) => {
-                rr.buttons = Wr
+              has: ff => "buttons" in ff,
+              get: ff => ff.buttons,
+              set: (ff, tf) => {
+                ff.buttons = tf
               }
             },
-            metadata: Fr
-          }, nr, Sr), (0, xr.g)(null, null, or, {
+            metadata: Kf
+          }, Df, zf), (0, ef.j)(null, null, If, {
             kind: "field",
             name: "angularSensibilityX",
             static: !1,
             private: !1,
             access: {
-              has: rr => "angularSensibilityX" in rr,
-              get: rr => rr.angularSensibilityX,
-              set: (rr, Wr) => {
-                rr.angularSensibilityX = Wr
+              has: ff => "angularSensibilityX" in ff,
+              get: ff => ff.angularSensibilityX,
+              set: (ff, tf) => {
+                ff.angularSensibilityX = tf
               }
             },
-            metadata: Fr
-          }, Er, Br), (0, xr.g)(null, null, mr, {
+            metadata: Kf
+          }, uf, Xf), (0, ef.j)(null, null, bf, {
             kind: "field",
             name: "angularSensibilityY",
             static: !1,
             private: !1,
             access: {
-              has: rr => "angularSensibilityY" in rr,
-              get: rr => rr.angularSensibilityY,
-              set: (rr, Wr) => {
-                rr.angularSensibilityY = Wr
+              has: ff => "angularSensibilityY" in ff,
+              get: ff => ff.angularSensibilityY,
+              set: (ff, tf) => {
+                ff.angularSensibilityY = tf
               }
             },
-            metadata: Fr
-          }, Nr, Ur), (0, xr.g)(null, null, Zr, {
+            metadata: Kf
+          }, of, Cf), (0, ef.j)(null, null, nf, {
             kind: "field",
             name: "pinchPrecision",
             static: !1,
             private: !1,
             access: {
-              has: rr => "pinchPrecision" in rr,
-              get: rr => rr.pinchPrecision,
-              set: (rr, Wr) => {
-                rr.pinchPrecision = Wr
+              has: ff => "pinchPrecision" in ff,
+              get: ff => ff.pinchPrecision,
+              set: (ff, tf) => {
+                ff.pinchPrecision = tf
               }
             },
-            metadata: Fr
-          }, zr, Dr), (0, xr.g)(null, null, dr, {
+            metadata: Kf
+          }, wf, Uf), (0, ef.j)(null, null, Ef, {
             kind: "field",
             name: "pinchDeltaPercentage",
             static: !1,
             private: !1,
             access: {
-              has: rr => "pinchDeltaPercentage" in rr,
-              get: rr => rr.pinchDeltaPercentage,
-              set: (rr, Wr) => {
-                rr.pinchDeltaPercentage = Wr
+              has: ff => "pinchDeltaPercentage" in ff,
+              get: ff => ff.pinchDeltaPercentage,
+              set: (ff, tf) => {
+                ff.pinchDeltaPercentage = tf
               }
             },
-            metadata: Fr
-          }, pr, Kr), (0, xr.g)(null, null, Rr, {
+            metadata: Kf
+          }, Jf, rf), (0, ef.j)(null, null, af, {
             kind: "field",
             name: "useNaturalPinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: rr => "useNaturalPinchZoom" in rr,
-              get: rr => rr.useNaturalPinchZoom,
-              set: (rr, Wr) => {
-                rr.useNaturalPinchZoom = Wr
+              has: ff => "useNaturalPinchZoom" in ff,
+              get: ff => ff.useNaturalPinchZoom,
+              set: (ff, tf) => {
+                ff.useNaturalPinchZoom = tf
               }
             },
-            metadata: Fr
-          }, Lr, lr), (0, xr.g)(null, null, gr, {
+            metadata: Kf
+          }, Tf, Of), (0, ef.j)(null, null, df, {
             kind: "field",
             name: "panningSensibility",
             static: !1,
             private: !1,
             access: {
-              has: rr => "panningSensibility" in rr,
-              get: rr => rr.panningSensibility,
-              set: (rr, Wr) => {
-                rr.panningSensibility = Wr
+              has: ff => "panningSensibility" in ff,
+              get: ff => ff.panningSensibility,
+              set: (ff, tf) => {
+                ff.panningSensibility = tf
               }
             },
-            metadata: Fr
-          }, Qr, ar), Fr && Object.defineProperty(rr, Symbol.metadata, {
+            metadata: Kf
+          }, kf, lf), Kf && Object.defineProperty(ff, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Fr
+            value: Kf
           })
-        })(), rr.MinimumRadiusForPinch = .001, rr
+        })(), ff.MinimumRadiusForPinch = .001, ff
       })();
-    Lr.d.ArcRotateCameraPointersInput = ar;
-    var Cr = or(41583);
-    let Ar = (() => {
-      var rr;
-      let Wr, or, mr, Zr, Rr, gr, Xr, nr, Sr, Er, Br, Nr = [],
-        Ur = [],
-        zr = [],
-        Dr = [],
-        pr = [],
-        Kr = [],
-        Lr = [],
-        Qr = [],
-        Fr = [],
-        ar = [],
-        Ar = [],
-        fr = [],
-        wr = [],
-        Or = [],
-        kr = [],
-        hr = [],
-        cr = [],
-        br = [],
-        Gr = [],
-        tr = [],
-        er = [];
-      return rr = class {
+    Tf.b.ArcRotateCameraPointersInput = lf;
+    var Bf = If(41519);
+    let Qf = (() => {
+      var ff;
+      let tf, If, bf, nf, af, df, sf, Df, zf, uf, Xf, of = [],
+        Cf = [],
+        wf = [],
+        Uf = [],
+        Jf = [],
+        rf = [],
+        Tf = [],
+        kf = [],
+        Kf = [],
+        lf = [],
+        Qf = [],
+        Yf = [],
+        Af = [],
+        Sf = [],
+        Vf = [],
+        jf = [],
+        Rf = [],
+        Pf = [],
+        yf = [],
+        mf = [],
+        hf = [];
+      return ff = class {
         constructor() {
-          this.camera = (0, xr.k)(this, Nr), this.keysUp = (0, xr.k)(this, Ur, [38]), this.keysDown = ((0, xr.k)(this, zr), (0, xr.k)(this, Dr, [40])), this.keysLeft = ((0, xr.k)(this, pr), (0, xr.k)(this, Kr, [37])), this.keysRight = ((0, xr.k)(this, Lr), (0, xr.k)(this, Qr, [39])), this.keysReset = ((0, xr.k)(this, Fr), (0, xr.k)(this, ar, [220])), this.keysZoomIn = ((0, xr.k)(this, Ar), (0, xr.k)(this, fr, [187, 107])), this.keysZoomOut = ((0, xr.k)(this, wr), (0, xr.k)(this, Or, [189, 109])), this.panningSensibility = ((0, xr.k)(this, kr), (0, xr.k)(this, hr, 50)), this.zoomingSensibility = ((0, xr.k)(this, cr), (0, xr.k)(this, br, 25)), this.angularSpeed = ((0, xr.k)(this, Gr), (0, xr.k)(this, tr, .01)), this._useAltToZoom = ((0, xr.k)(this, er), !0), this._keys = new Array, this._keyboardModifiers = {
+          this.camera = (0, ef.l)(this, of), this.keysUp = (0, ef.l)(this, Cf, [38]), this.keysDown = ((0, ef.l)(this, wf), (0, ef.l)(this, Uf, [40])), this.keysLeft = ((0, ef.l)(this, Jf), (0, ef.l)(this, rf, [37])), this.keysRight = ((0, ef.l)(this, Tf), (0, ef.l)(this, kf, [39])), this.keysReset = ((0, ef.l)(this, Kf), (0, ef.l)(this, lf, [220])), this.keysZoomIn = ((0, ef.l)(this, Qf), (0, ef.l)(this, Yf, [187, 107])), this.keysZoomOut = ((0, ef.l)(this, Af), (0, ef.l)(this, Sf, [189, 109])), this.panningSensibility = ((0, ef.l)(this, Vf), (0, ef.l)(this, jf, 50)), this.zoomingSensibility = ((0, ef.l)(this, Rf), (0, ef.l)(this, Pf, 25)), this.angularSpeed = ((0, ef.l)(this, yf), (0, ef.l)(this, mf, .01)), this._useAltToZoom = ((0, ef.l)(this, hf), !0), this._keys = new Array, this._keyboardModifiers = {
             ctrl: !1,
             alt: !1
           }, this._keyboardConditions = {
             modifiers: this._keyboardModifiers
-          }, this._rotateDirection = new dr.i, this._panDirection = new dr.i
+          }, this._rotateDirection = new Ef.m, this._panDirection = new Ef.m
         }
         get useAltToZoom() {
           return this._useAltToZoom
         }
-        set useAltToZoom(rr) {
-          this._useAltToZoom = rr, this._applyUseAltToZoomToInputMap()
+        set useAltToZoom(ff) {
+          this._useAltToZoom = ff, this._applyUseAltToZoomToInputMap()
         }
         _applyUseAltToZoomToInputMap() {
           if (!this.camera?.movement) return;
-          const rr = this.camera.movement.input,
-            Wr = rr.getEntry("keyboard", "zoom", {
+          const ff = this.camera.movement.input,
+            tf = ff.getEntry("keyboard", "zoom", {
               modifiers: {
                 alt: !0
               }
             });
-          !this._useAltToZoom && Wr ? rr.inputMap.splice(rr.inputMap.indexOf(Wr), 1) : this._useAltToZoom && !Wr && rr.addEntry({
+          !this._useAltToZoom && tf ? ff.inputMap.splice(ff.inputMap.indexOf(tf), 1) : this._useAltToZoom && !tf && ff.addEntry({
             source: "keyboard",
             modifiers: {
               alt: !0
@@ -2941,19 +2935,19 @@ export const modules = {
             interaction: "zoom"
           })
         }
-        attachControl(rr) {
-          rr = lr.g.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.U_(), this._engine = this._scene.pD(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(ff) {
+          ff = Of.d.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.pW(), this._engine = this._scene.mC(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((Wr => {
-            const or = Wr.event;
-            if (!or.metaKey)
-              if (Wr.type === Cr.c.KEYDOWN) {
-                if (this._ctrlPressed = or.ctrlKey, this._altPressed = or.altKey, -1 !== this.keysUp.indexOf(or.keyCode) || -1 !== this.keysDown.indexOf(or.keyCode) || -1 !== this.keysLeft.indexOf(or.keyCode) || -1 !== this.keysRight.indexOf(or.keyCode) || -1 !== this.keysReset.indexOf(or.keyCode) || -1 !== this.keysZoomIn.indexOf(or.keyCode) || -1 !== this.keysZoomOut.indexOf(or.keyCode)) {
-                  -1 === this._keys.indexOf(or.keyCode) && this._keys.push(or.keyCode), or.preventDefault && (rr || or.preventDefault())
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((tf => {
+            const If = tf.event;
+            if (!If.metaKey)
+              if (tf.type === Bf.c.KEYDOWN) {
+                if (this._ctrlPressed = If.ctrlKey, this._altPressed = If.altKey, -1 !== this.keysUp.indexOf(If.keyCode) || -1 !== this.keysDown.indexOf(If.keyCode) || -1 !== this.keysLeft.indexOf(If.keyCode) || -1 !== this.keysRight.indexOf(If.keyCode) || -1 !== this.keysReset.indexOf(If.keyCode) || -1 !== this.keysZoomIn.indexOf(If.keyCode) || -1 !== this.keysZoomOut.indexOf(If.keyCode)) {
+                  -1 === this._keys.indexOf(If.keyCode) && this._keys.push(If.keyCode), If.preventDefault && (ff || If.preventDefault())
                 }
-              } else if (-1 !== this.keysUp.indexOf(or.keyCode) || -1 !== this.keysDown.indexOf(or.keyCode) || -1 !== this.keysLeft.indexOf(or.keyCode) || -1 !== this.keysRight.indexOf(or.keyCode) || -1 !== this.keysReset.indexOf(or.keyCode) || -1 !== this.keysZoomIn.indexOf(or.keyCode) || -1 !== this.keysZoomOut.indexOf(or.keyCode)) {
-              const Wr = this._keys.indexOf(or.keyCode);
-              Wr >= 0 && this._keys.splice(Wr, 1), or.preventDefault && (rr || or.preventDefault())
+              } else if (-1 !== this.keysUp.indexOf(If.keyCode) || -1 !== this.keysDown.indexOf(If.keyCode) || -1 !== this.keysLeft.indexOf(If.keyCode) || -1 !== this.keysRight.indexOf(If.keyCode) || -1 !== this.keysReset.indexOf(If.keyCode) || -1 !== this.keysZoomIn.indexOf(If.keyCode) || -1 !== this.keysZoomOut.indexOf(If.keyCode)) {
+              const tf = this._keys.indexOf(If.keyCode);
+              tf >= 0 && this._keys.splice(tf, 1), If.preventDefault && (ff || If.preventDefault())
             }
           })))
         }
@@ -2962,25 +2956,25 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const rr = this.camera,
-              Wr = rr.movement.input;
+            const ff = this.camera,
+              tf = ff.movement.input;
             this._keyboardModifiers.ctrl = this._ctrlPressed, this._keyboardModifiers.alt = this._altPressed;
-            const or = this._rotateDirection.set(0, 0),
-              mr = this._panDirection.set(0, 0);
-            let xr = 0,
-              Vr = 0;
-            for (let Zr = 0; Zr < this._keys.length; Zr++) {
-              const dr = this._keys[Zr];
-              if (this._keyboardConditions.key = dr, -1 === this.keysReset.indexOf(dr)) {
-                const rr = Wr.resolveInteraction("keyboard", this._keyboardConditions);
-                if (rr)
-                  if ("pan" === rr.interaction) Vr = Math.max(Vr, rr.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(dr) ? mr.x -= 1 : -1 !== this.keysRight.indexOf(dr) ? mr.x += 1 : -1 !== this.keysUp.indexOf(dr) ? mr.y += 1 : -1 !== this.keysDown.indexOf(dr) && (mr.y -= 1);
-                  else if ("zoom" === rr.interaction) {
-                  const or = rr.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(dr) || -1 !== this.keysZoomIn.indexOf(dr) ? Wr.handlers.zoom(or) : -1 === this.keysDown.indexOf(dr) && -1 === this.keysZoomOut.indexOf(dr) || Wr.handlers.zoom(-or)
-                } else "rotate" === rr.interaction && (xr = Math.max(xr, rr.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(dr) ? or.x -= 1 : -1 !== this.keysRight.indexOf(dr) ? or.x += 1 : -1 !== this.keysUp.indexOf(dr) ? or.y -= 1 : -1 !== this.keysDown.indexOf(dr) && (or.y += 1))
-              } - 1 !== this.keysReset.indexOf(dr) && rr.useInputToRestoreState && rr.restoreState()
+            const If = this._rotateDirection.set(0, 0),
+              bf = this._panDirection.set(0, 0);
+            let ef = 0,
+              Lf = 0;
+            for (let nf = 0; nf < this._keys.length; nf++) {
+              const Ef = this._keys[nf];
+              if (this._keyboardConditions.key = Ef, -1 === this.keysReset.indexOf(Ef)) {
+                const ff = tf.resolveInteraction("keyboard", this._keyboardConditions);
+                if (ff)
+                  if ("pan" === ff.interaction) Lf = Math.max(Lf, ff.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(Ef) ? bf.x -= 1 : -1 !== this.keysRight.indexOf(Ef) ? bf.x += 1 : -1 !== this.keysUp.indexOf(Ef) ? bf.y += 1 : -1 !== this.keysDown.indexOf(Ef) && (bf.y -= 1);
+                  else if ("zoom" === ff.interaction) {
+                  const If = ff.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(Ef) || -1 !== this.keysZoomIn.indexOf(Ef) ? tf.handlers.zoom(If) : -1 === this.keysDown.indexOf(Ef) && -1 === this.keysZoomOut.indexOf(Ef) || tf.handlers.zoom(-If)
+                } else "rotate" === ff.interaction && (ef = Math.max(ef, ff.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(Ef) ? If.x -= 1 : -1 !== this.keysRight.indexOf(Ef) ? If.x += 1 : -1 !== this.keysUp.indexOf(Ef) ? If.y -= 1 : -1 !== this.keysDown.indexOf(Ef) && (If.y += 1))
+              } - 1 !== this.keysReset.indexOf(Ef) && ff.useInputToRestoreState && ff.restoreState()
             }
-            0 === or.x && 0 === or.y || (or.normalize().scaleInPlace(xr), Wr.handlers.rotate(or.x, or.y)), 0 === mr.x && 0 === mr.y || (mr.normalize().scaleInPlace(Vr), Wr.handlers.pan(mr.x, mr.y))
+            0 === If.x && 0 === If.y || (If.normalize().scaleInPlace(ef), tf.handlers.rotate(If.x, If.y)), 0 === bf.x && 0 === bf.y || (bf.normalize().scaleInPlace(Lf), tf.handlers.pan(bf.x, bf.y))
           }
         }
         getClassName() {
@@ -2990,208 +2984,208 @@ export const modules = {
           return "keyboard"
         }
       }, (() => {
-        const dr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, Vr.G)()], or = [(0, Vr.G)()], mr = [(0, Vr.G)()], Zr = [(0, Vr.G)()], Rr = [(0, Vr.G)()], gr = [(0, Vr.G)()], Xr = [(0, Vr.G)()], nr = [(0, Vr.G)()], Sr = [(0, Vr.G)()], Er = [(0, Vr.G)()], Br = [(0, Vr.G)()], (0, xr.g)(rr, null, Br, {
+        const Ef = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        tf = [(0, Lf.J)()], If = [(0, Lf.J)()], bf = [(0, Lf.J)()], nf = [(0, Lf.J)()], af = [(0, Lf.J)()], df = [(0, Lf.J)()], sf = [(0, Lf.J)()], Df = [(0, Lf.J)()], zf = [(0, Lf.J)()], uf = [(0, Lf.J)()], Xf = [(0, Lf.J)()], (0, ef.j)(ff, null, Xf, {
           kind: "getter",
           name: "useAltToZoom",
           static: !1,
           private: !1,
           access: {
-            has: rr => "useAltToZoom" in rr,
-            get: rr => rr.useAltToZoom
+            has: ff => "useAltToZoom" in ff,
+            get: ff => ff.useAltToZoom
           },
-          metadata: dr
-        }, null, Nr), (0, xr.g)(null, null, Wr, {
+          metadata: Ef
+        }, null, of), (0, ef.j)(null, null, tf, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysUp" in rr,
-            get: rr => rr.keysUp,
-            set: (rr, Wr) => {
-              rr.keysUp = Wr
+            has: ff => "keysUp" in ff,
+            get: ff => ff.keysUp,
+            set: (ff, tf) => {
+              ff.keysUp = tf
             }
           },
-          metadata: dr
-        }, Ur, zr), (0, xr.g)(null, null, or, {
+          metadata: Ef
+        }, Cf, wf), (0, ef.j)(null, null, If, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysDown" in rr,
-            get: rr => rr.keysDown,
-            set: (rr, Wr) => {
-              rr.keysDown = Wr
+            has: ff => "keysDown" in ff,
+            get: ff => ff.keysDown,
+            set: (ff, tf) => {
+              ff.keysDown = tf
             }
           },
-          metadata: dr
-        }, Dr, pr), (0, xr.g)(null, null, mr, {
+          metadata: Ef
+        }, Uf, Jf), (0, ef.j)(null, null, bf, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysLeft" in rr,
-            get: rr => rr.keysLeft,
-            set: (rr, Wr) => {
-              rr.keysLeft = Wr
+            has: ff => "keysLeft" in ff,
+            get: ff => ff.keysLeft,
+            set: (ff, tf) => {
+              ff.keysLeft = tf
             }
           },
-          metadata: dr
-        }, Kr, Lr), (0, xr.g)(null, null, Zr, {
+          metadata: Ef
+        }, rf, Tf), (0, ef.j)(null, null, nf, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysRight" in rr,
-            get: rr => rr.keysRight,
-            set: (rr, Wr) => {
-              rr.keysRight = Wr
+            has: ff => "keysRight" in ff,
+            get: ff => ff.keysRight,
+            set: (ff, tf) => {
+              ff.keysRight = tf
             }
           },
-          metadata: dr
-        }, Qr, Fr), (0, xr.g)(null, null, Rr, {
+          metadata: Ef
+        }, kf, Kf), (0, ef.j)(null, null, af, {
           kind: "field",
           name: "keysReset",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysReset" in rr,
-            get: rr => rr.keysReset,
-            set: (rr, Wr) => {
-              rr.keysReset = Wr
+            has: ff => "keysReset" in ff,
+            get: ff => ff.keysReset,
+            set: (ff, tf) => {
+              ff.keysReset = tf
             }
           },
-          metadata: dr
-        }, ar, Ar), (0, xr.g)(null, null, gr, {
+          metadata: Ef
+        }, lf, Qf), (0, ef.j)(null, null, df, {
           kind: "field",
           name: "keysZoomIn",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysZoomIn" in rr,
-            get: rr => rr.keysZoomIn,
-            set: (rr, Wr) => {
-              rr.keysZoomIn = Wr
+            has: ff => "keysZoomIn" in ff,
+            get: ff => ff.keysZoomIn,
+            set: (ff, tf) => {
+              ff.keysZoomIn = tf
             }
           },
-          metadata: dr
-        }, fr, wr), (0, xr.g)(null, null, Xr, {
+          metadata: Ef
+        }, Yf, Af), (0, ef.j)(null, null, sf, {
           kind: "field",
           name: "keysZoomOut",
           static: !1,
           private: !1,
           access: {
-            has: rr => "keysZoomOut" in rr,
-            get: rr => rr.keysZoomOut,
-            set: (rr, Wr) => {
-              rr.keysZoomOut = Wr
+            has: ff => "keysZoomOut" in ff,
+            get: ff => ff.keysZoomOut,
+            set: (ff, tf) => {
+              ff.keysZoomOut = tf
             }
           },
-          metadata: dr
-        }, Or, kr), (0, xr.g)(null, null, nr, {
+          metadata: Ef
+        }, Sf, Vf), (0, ef.j)(null, null, Df, {
           kind: "field",
           name: "panningSensibility",
           static: !1,
           private: !1,
           access: {
-            has: rr => "panningSensibility" in rr,
-            get: rr => rr.panningSensibility,
-            set: (rr, Wr) => {
-              rr.panningSensibility = Wr
+            has: ff => "panningSensibility" in ff,
+            get: ff => ff.panningSensibility,
+            set: (ff, tf) => {
+              ff.panningSensibility = tf
             }
           },
-          metadata: dr
-        }, hr, cr), (0, xr.g)(null, null, Sr, {
+          metadata: Ef
+        }, jf, Rf), (0, ef.j)(null, null, zf, {
           kind: "field",
           name: "zoomingSensibility",
           static: !1,
           private: !1,
           access: {
-            has: rr => "zoomingSensibility" in rr,
-            get: rr => rr.zoomingSensibility,
-            set: (rr, Wr) => {
-              rr.zoomingSensibility = Wr
+            has: ff => "zoomingSensibility" in ff,
+            get: ff => ff.zoomingSensibility,
+            set: (ff, tf) => {
+              ff.zoomingSensibility = tf
             }
           },
-          metadata: dr
-        }, br, Gr), (0, xr.g)(null, null, Er, {
+          metadata: Ef
+        }, Pf, yf), (0, ef.j)(null, null, uf, {
           kind: "field",
           name: "angularSpeed",
           static: !1,
           private: !1,
           access: {
-            has: rr => "angularSpeed" in rr,
-            get: rr => rr.angularSpeed,
-            set: (rr, Wr) => {
-              rr.angularSpeed = Wr
+            has: ff => "angularSpeed" in ff,
+            get: ff => ff.angularSpeed,
+            set: (ff, tf) => {
+              ff.angularSpeed = tf
             }
           },
-          metadata: dr
-        }, tr, er), dr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: Ef
+        }, mf, hf), Ef && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: dr
+          value: Ef
         })
-      })(), rr
+      })(), ff
     })();
-    Lr.d.ArcRotateCameraKeyboardMoveInput = Ar;
-    var fr = or(41603),
-      wr = or(41586);
-    let Or = (() => {
-      var rr;
-      let Wr, or, mr, Zr = [],
-        gr = [],
-        Xr = [],
-        Sr = [],
-        Br = [],
-        Nr = [];
-      return rr = class {
+    Tf.b.ArcRotateCameraKeyboardMoveInput = Qf;
+    var Yf = If(41545),
+      Af = If(41526);
+    let Sf = (() => {
+      var ff;
+      let tf, If, bf, nf = [],
+        df = [],
+        sf = [],
+        zf = [],
+        Xf = [],
+        of = [];
+      return ff = class {
         constructor() {
-          this.wheelPrecision = (0, xr.k)(this, Zr, 3), this.zoomToMouseLocation = ((0, xr.k)(this, gr), (0, xr.k)(this, Xr, !1)), this.wheelDeltaPercentage = ((0, xr.k)(this, Sr), (0, xr.k)(this, Br, 0)), this.customComputeDeltaFromMouseWheel = ((0, xr.k)(this, Nr), null), this._viewOffset = new dr.j(0, 0, 0), this._globalOffset = new dr.j(0, 0, 0), this._inertialPanning = dr.j.Zero(), this._zoomToMouseRadiusOffset = 0
+          this.wheelPrecision = (0, ef.l)(this, nf, 3), this.zoomToMouseLocation = ((0, ef.l)(this, df), (0, ef.l)(this, sf, !1)), this.wheelDeltaPercentage = ((0, ef.l)(this, zf), (0, ef.l)(this, Xf, 0)), this.customComputeDeltaFromMouseWheel = ((0, ef.l)(this, of), null), this._viewOffset = new Ef.o(0, 0, 0), this._globalOffset = new Ef.o(0, 0, 0), this._inertialPanning = Ef.o.Zero(), this._zoomToMouseRadiusOffset = 0
         }
-        _computeDeltaFromMouseWheelLegacyEvent(rr, Wr) {
-          let or;
-          const mr = .01 * rr * this.wheelDeltaPercentage * Wr;
-          return or = rr > 0 ? mr / (1 + this.wheelDeltaPercentage) : mr * (1 + this.wheelDeltaPercentage), or
+        _computeDeltaFromMouseWheelLegacyEvent(ff, tf) {
+          let If;
+          const bf = .01 * ff * this.wheelDeltaPercentage * tf;
+          return If = ff > 0 ? bf / (1 + this.wheelDeltaPercentage) : bf * (1 + this.wheelDeltaPercentage), If
         }
-        attachControl(rr) {
-          rr = lr.g.BackCompatCameraNoPreventDefault(arguments), this._wheel = Wr => {
-            if (Wr.type !== nr.c.POINTERWHEEL) return;
-            const or = Wr.event;
-            let mr;
-            const xr = or.deltaMode === wr.e.DOM_DELTA_LINE ? 40 : 1,
-              Vr = -or.deltaY * xr;
-            if (this.customComputeDeltaFromMouseWheel) mr = this.customComputeDeltaFromMouseWheel(Vr, this, or);
+        attachControl(ff) {
+          ff = Of.d.BackCompatCameraNoPreventDefault(arguments), this._wheel = tf => {
+            if (tf.type !== Df.c.POINTERWHEEL) return;
+            const If = tf.event;
+            let bf;
+            const ef = If.deltaMode === Af.d.DOM_DELTA_LINE ? 40 : 1,
+              Lf = -If.deltaY * ef;
+            if (this.customComputeDeltaFromMouseWheel) bf = this.customComputeDeltaFromMouseWheel(Lf, this, If);
             else if (this.wheelDeltaPercentage) {
-              if (mr = this._computeDeltaFromMouseWheelLegacyEvent(Vr, this.camera.radius), mr > 0) {
-                const rr = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
-                let Wr = this.camera.radius,
-                  or = rr + mr;
-                for (let mr = 0; mr < 20 && !(Wr <= or) && !(Math.abs(or * this.camera.inertia) < .001); mr++) Wr -= or, or *= this.camera.inertia;
-                Wr = (0, Rr.d)(Wr, 0, Number.MAX_VALUE), mr = this._computeDeltaFromMouseWheelLegacyEvent(Vr, Wr)
+              if (bf = this._computeDeltaFromMouseWheelLegacyEvent(Lf, this.camera.radius), bf > 0) {
+                const ff = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
+                let tf = this.camera.radius,
+                  If = ff + bf;
+                for (let bf = 0; bf < 20 && !(tf <= If) && !(Math.abs(If * this.camera.inertia) < .001); bf++) tf -= If, If *= this.camera.inertia;
+                tf = (0, af.b)(tf, 0, Number.MAX_VALUE), bf = this._computeDeltaFromMouseWheelLegacyEvent(Lf, tf)
               }
             } else {
-              const rr = this.camera.movement.input.getEntry("wheel", "zoom");
-              mr = Vr * (rr?.sensitivity ?? 1 / (40 * this.wheelPrecision))
+              const ff = this.camera.movement.input.getEntry("wheel", "zoom");
+              bf = Lf * (ff?.sensitivity ?? 1 / (40 * this.wheelPrecision))
             }
-            mr && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(mr)) : this.camera.movement.zoomAccumulatedPixels += mr), or.preventDefault && (rr || or.preventDefault())
-          }, this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._wheel, nr.c.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.H0(0)
+            bf && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(bf)) : this.camera.movement.zoomAccumulatedPixels += bf), If.preventDefault && (ff || If.preventDefault())
+          }, this._observer = this.camera.pW()._inputManager._addCameraPointerObserver(this._wheel, Df.c.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.YM(0)
         }
         detachControl() {
-          this._observer && (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
+          this._observer && (this.camera.pW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
         }
         checkInputs() {
           if (!this.zoomToMouseLocation) return;
-          const rr = this.camera;
-          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(rr.inertialAlphaOffset) + Math.abs(rr.inertialBetaOffset) + Math.abs(rr.inertialRadiusOffset)) {
-            this._updateHitPlane(), rr.target.addInPlace(this._inertialPanning), rr.radius -= this._zoomToMouseRadiusOffset;
-            const Wr = rr.movement.getFrameIndependentDecay(rr.inertia);
-            this._inertialPanning.scaleInPlace(Wr), this._zoomToMouseRadiusOffset *= Wr, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < Er.c && (this._zoomToMouseRadiusOffset = 0)
+          const ff = this.camera;
+          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(ff.inertialAlphaOffset) + Math.abs(ff.inertialBetaOffset) + Math.abs(ff.inertialRadiusOffset)) {
+            this._updateHitPlane(), ff.target.addInPlace(this._inertialPanning), ff.radius -= this._zoomToMouseRadiusOffset;
+            const tf = ff.movement.getFrameIndependentDecay(ff.inertia);
+            this._inertialPanning.scaleInPlace(tf), this._zoomToMouseRadiusOffset *= tf, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < uf.c && (this._zoomToMouseRadiusOffset = 0)
           }
         }
         getClassName() {
@@ -3201,117 +3195,117 @@ export const modules = {
           return "mousewheel"
         }
         _updateHitPlane() {
-          const rr = this.camera,
-            Wr = rr.target.subtract(rr.position);
-          this._hitPlane = fr.b.FromPositionAndNormal(rr.target, Wr)
+          const ff = this.camera,
+            tf = ff.target.subtract(ff.position);
+          this._hitPlane = Yf.d.FromPositionAndNormal(ff.target, tf)
         }
         _getPosition() {
-          const rr = this.camera,
-            Wr = rr.U_(),
-            or = Wr.createPickingRay(Wr.pointerX, Wr.pointerY, dr.b.Identity(), rr, !1);
-          0 === rr.targetScreenOffset.x && 0 === rr.targetScreenOffset.y || (this._viewOffset.set(rr.targetScreenOffset.x, rr.targetScreenOffset.y, 0), rr.getViewMatrix().invertToRef(rr._cameraTransformMatrix), this._globalOffset = dr.j.TransformNormal(this._viewOffset, rr._cameraTransformMatrix), or.origin.addInPlace(this._globalOffset));
-          let mr = 0;
-          return this._hitPlane && (mr = or.intersectsPlane(this._hitPlane) ?? 0), or.origin.addInPlace(or.direction.scaleInPlace(mr))
+          const ff = this.camera,
+            tf = ff.pW(),
+            If = tf.createPickingRay(tf.pointerX, tf.pointerY, Ef.e.Identity(), ff, !1);
+          0 === ff.targetScreenOffset.x && 0 === ff.targetScreenOffset.y || (this._viewOffset.set(ff.targetScreenOffset.x, ff.targetScreenOffset.y, 0), ff.getViewMatrix().invertToRef(ff._cameraTransformMatrix), this._globalOffset = Ef.o.TransformNormal(this._viewOffset, ff._cameraTransformMatrix), If.origin.addInPlace(this._globalOffset));
+          let bf = 0;
+          return this._hitPlane && (bf = If.intersectsPlane(this._hitPlane) ?? 0), If.origin.addInPlace(If.direction.scaleInPlace(bf))
         }
-        _zoomToMouse(rr) {
-          const Wr = this.camera,
-            or = 1 - Wr.inertia,
-            mr = Wr.movement.getFrameIndependentInputScale(Wr.inertia);
-          if (Wr.lowerRadiusLimit) {
-            const xr = Wr.lowerRadiusLimit ?? 0;
-            Wr.radius - (this._zoomToMouseRadiusOffset + rr * mr) / or < xr && (rr = ((Wr.radius - xr) * or - this._zoomToMouseRadiusOffset) / mr)
+        _zoomToMouse(ff) {
+          const tf = this.camera,
+            If = 1 - tf.inertia,
+            bf = tf.movement.getFrameIndependentInputScale(tf.inertia);
+          if (tf.lowerRadiusLimit) {
+            const ef = tf.lowerRadiusLimit ?? 0;
+            tf.radius - (this._zoomToMouseRadiusOffset + ff * bf) / If < ef && (ff = ((tf.radius - ef) * If - this._zoomToMouseRadiusOffset) / bf)
           }
-          if (Wr.upperRadiusLimit) {
-            const xr = Wr.upperRadiusLimit ?? 0;
-            Wr.radius - (this._zoomToMouseRadiusOffset + rr * mr) / or > xr && (rr = ((Wr.radius - xr) * or - this._zoomToMouseRadiusOffset) / mr)
+          if (tf.upperRadiusLimit) {
+            const ef = tf.upperRadiusLimit ?? 0;
+            tf.radius - (this._zoomToMouseRadiusOffset + ff * bf) / If > ef && (ff = ((tf.radius - ef) * If - this._zoomToMouseRadiusOffset) / bf)
           }
-          const xr = rr / or / Wr.radius,
-            Vr = this._getPosition(),
-            Zr = dr.h.uC[6];
-          Vr.subtractToRef(Wr.target, Zr), Zr.scaleInPlace(xr), Zr.scaleInPlace(or), Zr.scaleInPlace(mr), this._inertialPanning.addInPlace(Zr), this._zoomToMouseRadiusOffset += rr * mr
+          const ef = ff / If / tf.radius,
+            Lf = this._getPosition(),
+            nf = Ef.l.Wk[6];
+          Lf.subtractToRef(tf.target, nf), nf.scaleInPlace(ef), nf.scaleInPlace(If), nf.scaleInPlace(bf), this._inertialPanning.addInPlace(nf), this._zoomToMouseRadiusOffset += ff * bf
         }
-        _zeroIfClose(rr) {
-          Math.abs(rr.x) < Er.c && (rr.x = 0), Math.abs(rr.y) < Er.c && (rr.y = 0), Math.abs(rr.z) < Er.c && (rr.z = 0)
+        _zeroIfClose(ff) {
+          Math.abs(ff.x) < uf.c && (ff.x = 0), Math.abs(ff.y) < uf.c && (ff.y = 0), Math.abs(ff.z) < uf.c && (ff.z = 0)
         }
       }, (() => {
-        const dr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, Vr.G)()], or = [(0, Vr.G)()], mr = [(0, Vr.G)()], (0, xr.g)(null, null, Wr, {
+        const Ef = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        tf = [(0, Lf.J)()], If = [(0, Lf.J)()], bf = [(0, Lf.J)()], (0, ef.j)(null, null, tf, {
           kind: "field",
           name: "wheelPrecision",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelPrecision" in rr,
-            get: rr => rr.wheelPrecision,
-            set: (rr, Wr) => {
-              rr.wheelPrecision = Wr
+            has: ff => "wheelPrecision" in ff,
+            get: ff => ff.wheelPrecision,
+            set: (ff, tf) => {
+              ff.wheelPrecision = tf
             }
           },
-          metadata: dr
-        }, Zr, gr), (0, xr.g)(null, null, or, {
+          metadata: Ef
+        }, nf, df), (0, ef.j)(null, null, If, {
           kind: "field",
           name: "zoomToMouseLocation",
           static: !1,
           private: !1,
           access: {
-            has: rr => "zoomToMouseLocation" in rr,
-            get: rr => rr.zoomToMouseLocation,
-            set: (rr, Wr) => {
-              rr.zoomToMouseLocation = Wr
+            has: ff => "zoomToMouseLocation" in ff,
+            get: ff => ff.zoomToMouseLocation,
+            set: (ff, tf) => {
+              ff.zoomToMouseLocation = tf
             }
           },
-          metadata: dr
-        }, Xr, Sr), (0, xr.g)(null, null, mr, {
+          metadata: Ef
+        }, sf, zf), (0, ef.j)(null, null, bf, {
           kind: "field",
           name: "wheelDeltaPercentage",
           static: !1,
           private: !1,
           access: {
-            has: rr => "wheelDeltaPercentage" in rr,
-            get: rr => rr.wheelDeltaPercentage,
-            set: (rr, Wr) => {
-              rr.wheelDeltaPercentage = Wr
+            has: ff => "wheelDeltaPercentage" in ff,
+            get: ff => ff.wheelDeltaPercentage,
+            set: (ff, tf) => {
+              ff.wheelDeltaPercentage = tf
             }
           },
-          metadata: dr
-        }, Br, Nr), dr && Object.defineProperty(rr, Symbol.metadata, {
+          metadata: Ef
+        }, Xf, of), Ef && Object.defineProperty(ff, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: dr
+          value: Ef
         })
-      })(), rr
+      })(), ff
     })();
-    Lr.d.ArcRotateCameraMouseWheelInput = Or;
-    var kr, hr, cr = or(41263);
-    class br extends Lr.h {
-      constructor(rr) {
-        super(rr)
+    Tf.b.ArcRotateCameraMouseWheelInput = Sf;
+    var Vf, jf, Rf = If(41225);
+    class Pf extends Tf.d {
+      constructor(ff) {
+        super(ff)
       }
       addMouseWheel() {
-        return this.add(new Or), this
+        return this.add(new Sf), this
       }
       addPointers() {
-        return this.add(new ar), this
+        return this.add(new lf), this
       }
       addKeyboard() {
-        return this.add(new Ar), this
+        return this.add(new Qf), this
       }
-    }(kr = br.prototype).addVRDeviceOrientation ?? (kr.addVRDeviceOrientation = (0, cr.f)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (hr = br.prototype).addGamepad ?? (hr.addGamepad = (0, cr.f)("ArcRotateCameraInputsManager", "addGamepad"));
-    var Gr = or(41402),
-      tr = or(41645),
-      er = or(41651);
-    class Ir extends tr.e {
-      constructor(rr, Wr, or) {
-        super(rr, Wr, or), this.input = new er.d({
-          pan: (rr, Wr) => {
-            this.panAccumulatedPixels.x += rr, this.panAccumulatedPixels.y += Wr
+    }(Vf = Pf.prototype).addVRDeviceOrientation ?? (Vf.addVRDeviceOrientation = (0, Rf.f)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (jf = Pf.prototype).addGamepad ?? (jf.addGamepad = (0, Rf.f)("ArcRotateCameraInputsManager", "addGamepad"));
+    var yf = If(41357),
+      mf = If(41589),
+      hf = If(41598);
+    class vf extends mf.b {
+      constructor(ff, tf, If) {
+        super(ff, tf, If), this.input = new hf.d({
+          pan: (ff, tf) => {
+            this.panAccumulatedPixels.x += ff, this.panAccumulatedPixels.y += tf
           },
-          rotate: (rr, Wr) => {
-            this.rotationAccumulatedPixels.x += rr, this.rotationAccumulatedPixels.y += Wr
+          rotate: (ff, tf) => {
+            this.rotationAccumulatedPixels.x += ff, this.rotationAccumulatedPixels.y += tf
           },
-          zoom: rr => {
-            this.zoomAccumulatedPixels += rr
+          zoom: ff => {
+            this.zoomAccumulatedPixels += ff
           }
         }, (() => this._createDefaultInputMap()))
       }
@@ -3357,71 +3351,71 @@ export const modules = {
       }
     }
 
-    function vr(rr, Wr) {
-      return isNaN(rr) ? Wr : rr
+    function Nf(ff, tf) {
+      return isNaN(ff) ? tf : ff
     }
-    let Mr = (() => {
-        var rr;
-        let Wr, or, mr, gr, nr, Sr, Nr, Ur, Lr, Qr, Fr, ar, Cr, Ar, fr, wr, Or, kr, hr, cr, Gr, tr, er, Mr, Jr, qr, Hr, ur, Tr = Kr.e,
-          Yr = [],
-          sr = [],
-          yr = [],
-          ir = [],
-          Pr = [],
-          jr = [],
-          rW = [],
-          WW = [],
-          oW = [],
-          mW = [],
-          xW = [],
-          VW = [],
-          ZW = [],
-          dW = [],
-          RW = [],
-          gW = [],
-          XW = [],
-          nW = [],
-          SW = [],
-          EW = [],
-          BW = [],
-          NW = [],
-          UW = [],
-          zW = [],
-          DW = [],
-          pW = [],
-          KW = [],
-          LW = [],
-          lW = [],
-          QW = [],
-          FW = [],
-          aW = [],
-          CW = [],
-          AW = [],
-          fW = [],
-          wW = [],
-          OW = [],
-          kW = [],
-          hW = [],
-          cW = [],
-          bW = [],
-          GW = [],
-          tW = [],
-          eW = [],
-          IW = [],
-          vW = [],
-          MW = [];
-        return rr = class extends Tr {
+    let Gf = (() => {
+        var ff;
+        let tf, If, bf, df, Df, zf, of, Cf, Tf, kf, Kf, lf, Bf, Qf, Yf, Af, Sf, Vf, jf, Rf, yf, mf, hf, Gf, Zf, xf, Mf, Wf, qf = rf.c,
+          gf = [],
+          pf = [],
+          Ff = [],
+          Hf = [],
+          ft = [],
+          tt = [],
+          It = [],
+          bt = [],
+          et = [],
+          Lt = [],
+          nt = [],
+          Et = [],
+          dt = [],
+          ct = [],
+          st = [],
+          Dt = [],
+          zt = [],
+          ut = [],
+          Xt = [],
+          ot = [],
+          Ct = [],
+          wt = [],
+          Ut = [],
+          Jt = [],
+          rt = [],
+          Tt = [],
+          Ot = [],
+          kt = [],
+          Kt = [],
+          lt = [],
+          Bt = [],
+          Qt = [],
+          Yt = [],
+          At = [],
+          St = [],
+          Vt = [],
+          jt = [],
+          Rt = [],
+          Pt = [],
+          yt = [],
+          mt = [],
+          ht = [],
+          vt = [],
+          Nt = [],
+          Gt = [],
+          Zt = [],
+          xt = [];
+        return ff = class extends qf {
           get target() {
-            return this.Pn
+            return this.bD
           }
-          set target(rr) {
-            this.setTarget(rr)
+          set target(ff) {
+            this.setTarget(ff)
           }
           get targetHost() {
             return this._targetHost
           }
-          set targetHost(rr) {
-            rr && this.setTarget(rr)
+          set targetHost(ff) {
+            ff && this.setTarget(ff)
           }
           getTarget() {
             return this.target
@@ -3429,185 +3423,185 @@ export const modules = {
           get position() {
             return this._position
           }
-          set position(rr) {
-            this.setPosition(rr)
+          set position(ff) {
+            this.setPosition(ff)
           }
-          set upVector(rr) {
-            this._upToYMatrix || (this._yToUpMatrix = new dr.b, this._upToYMatrix = new dr.b, this._upVector = dr.j.Zero()), rr.normalize(), this._upVector.f4(rr), this.setMatUp()
+          set upVector(ff) {
+            this._upToYMatrix || (this._yToUpMatrix = new Ef.e, this._upToYMatrix = new Ef.e, this._upVector = Ef.o.Zero()), ff.normalize(), this._upVector.Bx(ff), this.setMatUp()
           }
           get upVector() {
             return this._upVector
           }
           setMatUp() {
-            dr.b.RotationAlignToRef(dr.j.UpReadOnly, this._upVector, this._yToUpMatrix), dr.b.RotationAlignToRef(this._upVector, dr.j.UpReadOnly, this._upToYMatrix)
+            Ef.e.RotationAlignToRef(Ef.o.UpReadOnly, this._upVector, this._yToUpMatrix), Ef.e.RotationAlignToRef(this._upVector, Ef.o.UpReadOnly, this._upToYMatrix)
           }
           get inertialAlphaOffset() {
             if (0 !== this._inertialAlphaOffset) return this._inertialAlphaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.x) return this.movement.rotationAccumulatedPixels.x;
-            const rr = this.movement.rotationDeltaCurrentFrame.x;
-            return Math.abs(rr) < this._rotationEpsilon ? 0 : rr
+            const ff = this.movement.rotationDeltaCurrentFrame.x;
+            return Math.abs(ff) < this._rotationEpsilon ? 0 : ff
           }
-          set inertialAlphaOffset(rr) {
-            this._inertialAlphaOffset = rr, 0 === rr && this.movement.resetRotationVelocity()
+          set inertialAlphaOffset(ff) {
+            this._inertialAlphaOffset = ff, 0 === ff && this.movement.resetRotationVelocity()
           }
           get inertialBetaOffset() {
             if (0 !== this._inertialBetaOffset) return this._inertialBetaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.y) return this.movement.rotationAccumulatedPixels.y;
-            const rr = this.movement.rotationDeltaCurrentFrame.y;
-            return Math.abs(rr) < this._rotationEpsilon ? 0 : rr
+            const ff = this.movement.rotationDeltaCurrentFrame.y;
+            return Math.abs(ff) < this._rotationEpsilon ? 0 : ff
           }
-          set inertialBetaOffset(rr) {
-            this._inertialBetaOffset = rr, 0 === rr && this.movement.resetRotationVelocity()
+          set inertialBetaOffset(ff) {
+            this._inertialBetaOffset = ff, 0 === ff && this.movement.resetRotationVelocity()
           }
           get inertialRadiusOffset() {
             if (0 !== this._inertialRadiusOffset) return this._inertialRadiusOffset;
             if (0 !== this.movement.zoomAccumulatedPixels) return this.movement.zoomAccumulatedPixels;
-            const rr = this.movement.zoomDeltaCurrentFrame;
-            return Math.abs(rr) < this._rotationEpsilon ? 0 : rr
+            const ff = this.movement.zoomDeltaCurrentFrame;
+            return Math.abs(ff) < this._rotationEpsilon ? 0 : ff
           }
-          set inertialRadiusOffset(rr) {
-            this._inertialRadiusOffset = rr, 0 === rr && this.movement.resetZoomVelocity()
+          set inertialRadiusOffset(ff) {
+            this._inertialRadiusOffset = ff, 0 === ff && this.movement.resetZoomVelocity()
           }
           get panningInertia() {
             return this._panningInertia
           }
-          set panningInertia(rr) {
-            this._panningInertia = rr, this.movement && (this.movement.panInertia = rr)
+          set panningInertia(ff) {
+            this._panningInertia = ff, this.movement && (this.movement.panInertia = ff)
           }
           get inertia() {
             return this._inertia
           }
-          set inertia(rr) {
-            this._inertia = rr, this.movement && (this.movement.rotationInertia = rr, this.movement.zoomInertia = rr)
+          set inertia(ff) {
+            this._inertia = ff, this.movement && (this.movement.rotationInertia = ff, this.movement.zoomInertia = ff)
           }
           get angularSensibilityX() {
-            const rr = this.inputs.attached.pointers;
-            return rr ? rr.angularSensibilityX : 0
+            const ff = this.inputs.attached.pointers;
+            return ff ? ff.angularSensibilityX : 0
           }
-          set angularSensibilityX(rr) {
-            const Wr = this.inputs.attached.pointers;
-            Wr && (Wr.angularSensibilityX = rr)
+          set angularSensibilityX(ff) {
+            const tf = this.inputs.attached.pointers;
+            tf && (tf.angularSensibilityX = ff)
           }
           get angularSensibilityY() {
-            const rr = this.inputs.attached.pointers;
-            return rr ? rr.angularSensibilityY : 0
+            const ff = this.inputs.attached.pointers;
+            return ff ? ff.angularSensibilityY : 0
           }
-          set angularSensibilityY(rr) {
-            const Wr = this.inputs.attached.pointers;
-            Wr && (Wr.angularSensibilityY = rr)
+          set angularSensibilityY(ff) {
+            const tf = this.inputs.attached.pointers;
+            tf && (tf.angularSensibilityY = ff)
           }
           get pinchPrecision() {
-            const rr = this.inputs.attached.pointers;
-            return rr ? rr.pinchPrecision : 0
+            const ff = this.inputs.attached.pointers;
+            return ff ? ff.pinchPrecision : 0
           }
-          set pinchPrecision(rr) {
-            const Wr = this.inputs.attached.pointers;
-            Wr && (Wr.pinchPrecision = rr)
+          set pinchPrecision(ff) {
+            const tf = this.inputs.attached.pointers;
+            tf && (tf.pinchPrecision = ff)
           }
           get pinchDeltaPercentage() {
-            const rr = this.inputs.attached.pointers;
-            return rr ? rr.pinchDeltaPercentage : 0
+            const ff = this.inputs.attached.pointers;
+            return ff ? ff.pinchDeltaPercentage : 0
           }
-          set pinchDeltaPercentage(rr) {
-            const Wr = this.inputs.attached.pointers;
-            Wr && (Wr.pinchDeltaPercentage = rr)
+          set pinchDeltaPercentage(ff) {
+            const tf = this.inputs.attached.pointers;
+            tf && (tf.pinchDeltaPercentage = ff)
           }
           get useNaturalPinchZoom() {
-            const rr = this.inputs.attached.pointers;
-            return !!rr && rr.useNaturalPinchZoom
+            const ff = this.inputs.attached.pointers;
+            return !!ff && ff.useNaturalPinchZoom
           }
-          set useNaturalPinchZoom(rr) {
-            const Wr = this.inputs.attached.pointers;
-            Wr && (Wr.useNaturalPinchZoom = rr)
+          set useNaturalPinchZoom(ff) {
+            const tf = this.inputs.attached.pointers;
+            tf && (tf.useNaturalPinchZoom = ff)
           }
           get panningSensibility() {
-            const rr = this.inputs.attached.pointers;
-            return rr ? rr.panningSensibility : 0
+            const ff = this.inputs.attached.pointers;
+            return ff ? ff.panningSensibility : 0
           }
-          set panningSensibility(rr) {
-            const Wr = this.inputs.attached.pointers;
-            Wr && (Wr.panningSensibility = rr)
+          set panningSensibility(ff) {
+            const tf = this.inputs.attached.pointers;
+            tf && (tf.panningSensibility = ff)
           }
           get keysUp() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysUp : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysUp : []
           }
-          set keysUp(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysUp = rr)
+          set keysUp(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysUp = ff)
           }
           get keysDown() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysDown : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysDown : []
           }
-          set keysDown(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysDown = rr)
+          set keysDown(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysDown = ff)
           }
           get keysLeft() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysLeft : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysLeft : []
           }
-          set keysLeft(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysLeft = rr)
+          set keysLeft(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysLeft = ff)
           }
           get keysRight() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRight : []
+            const ff = this.inputs.attached.keyboard;
+            return ff ? ff.keysRight : []
           }
-          set keysRight(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRight = rr)
+          set keysRight(ff) {
+            const tf = this.inputs.attached.keyboard;
+            tf && (tf.keysRight = ff)
           }
           get wheelPrecision() {
-            const rr = this.inputs.attached.mousewheel;
-            return rr ? rr.wheelPrecision : 0
+            const ff = this.inputs.attached.mousewheel;
+            return ff ? ff.wheelPrecision : 0
           }
-          set wheelPrecision(rr) {
-            const Wr = this.inputs.attached.mousewheel;
-            Wr && (Wr.wheelPrecision = rr)
+          set wheelPrecision(ff) {
+            const tf = this.inputs.attached.mousewheel;
+            tf && (tf.wheelPrecision = ff)
           }
           get zoomToMouseLocation() {
-            const rr = this.inputs.attached.mousewheel;
-            return !!rr && rr.zoomToMouseLocation
+            const ff = this.inputs.attached.mousewheel;
+            return !!ff && ff.zoomToMouseLocation
           }
-          set zoomToMouseLocation(rr) {
-            const Wr = this.inputs.attached.mousewheel;
-            Wr && (Wr.zoomToMouseLocation = rr)
+          set zoomToMouseLocation(ff) {
+            const tf = this.inputs.attached.mousewheel;
+            tf && (tf.zoomToMouseLocation = ff)
           }
           get wheelDeltaPercentage() {
-            const rr = this.inputs.attached.mousewheel;
-            return rr ? rr.wheelDeltaPercentage : 0
+            const ff = this.inputs.attached.mousewheel;
+            return ff ? ff.wheelDeltaPercentage : 0
           }
-          set wheelDeltaPercentage(rr) {
-            const Wr = this.inputs.attached.mousewheel;
-            Wr && (Wr.wheelDeltaPercentage = rr)
+          set wheelDeltaPercentage(ff) {
+            const tf = this.inputs.attached.mousewheel;
+            tf && (tf.wheelDeltaPercentage = ff)
           }
           get _useCtrlForPanning() {
             return this._useCtrlForPanningInternal
           }
-          set _useCtrlForPanning(rr) {
-            this._useCtrlForPanningInternal = rr;
-            const Wr = this.movement.input,
-              or = Wr.getEntry("keyboard", "pan", {
+          set _useCtrlForPanning(ff) {
+            this._useCtrlForPanningInternal = ff;
+            const tf = this.movement.input,
+              If = tf.getEntry("keyboard", "pan", {
                 modifiers: {
                   ctrl: !0
                 }
               });
-            !rr && or ? Wr.inputMap.splice(Wr.inputMap.indexOf(or), 1) : rr && !or && Wr.addEntry({
+            !ff && If ? tf.inputMap.splice(tf.inputMap.indexOf(If), 1) : ff && !If && tf.addEntry({
               source: "keyboard",
               modifiers: {
                 ctrl: !0
               },
               interaction: "pan"
             });
-            const mr = Wr.getEntry("pointer", "pan", {
+            const bf = tf.getEntry("pointer", "pan", {
               modifiers: {
                 ctrl: !0
               }
             });
-            !rr && mr ? Wr.inputMap.splice(Wr.inputMap.indexOf(mr), 1) : rr && !mr && Wr.addEntry({
+            !ff && bf ? tf.inputMap.splice(tf.inputMap.indexOf(bf), 1) : ff && !bf && tf.addEntry({
               source: "pointer",
               button: 0,
               modifiers: {
@@ -3619,12 +3613,12 @@ export const modules = {
           get _panningMouseButton() {
             return this._panningMouseButtonInternal
           }
-          set _panningMouseButton(rr) {
-            this._panningMouseButtonInternal = rr;
-            const Wr = this.movement.input.getEntry("pointer", "pan", {
+          set _panningMouseButton(ff) {
+            this._panningMouseButtonInternal = ff;
+            const tf = this.movement.input.getEntry("pointer", "pan", {
               modifiers: {}
             });
-            Wr && (Wr.button = rr)
+            tf && (tf.button = ff)
           }
           get isInterpolating() {
             return this._isInterpolating
@@ -3635,8 +3629,8 @@ export const modules = {
           get useBouncingBehavior() {
             return null != this._bouncingBehavior
           }
-          set useBouncingBehavior(rr) {
-            rr !== this.useBouncingBehavior && (rr ? (this._bouncingBehavior = new zr, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
+          set useBouncingBehavior(ff) {
+            ff !== this.useBouncingBehavior && (ff ? (this._bouncingBehavior = new wf, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
           }
           get framingBehavior() {
             return this._framingBehavior
@@ -3644,8 +3638,8 @@ export const modules = {
           get useFramingBehavior() {
             return null != this._framingBehavior
           }
-          set useFramingBehavior(rr) {
-            rr !== this.useFramingBehavior && (rr ? (this._framingBehavior = new Dr, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
+          set useFramingBehavior(ff) {
+            ff !== this.useFramingBehavior && (ff ? (this._framingBehavior = new Uf, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
           }
           get autoRotationBehavior() {
             return this._autoRotationBehavior
@@ -3653,136 +3647,136 @@ export const modules = {
           get useAutoRotationBehavior() {
             return null != this._autoRotationBehavior
           }
-          set useAutoRotationBehavior(rr) {
-            rr !== this.useAutoRotationBehavior && (rr ? (this._autoRotationBehavior = new Br, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
+          set useAutoRotationBehavior(ff) {
+            ff !== this.useAutoRotationBehavior && (ff ? (this._autoRotationBehavior = new Xf, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
           }
-          constructor(rr, Wr, or, mr, Vr, Rr) {
-            var gr;
-            let Xr = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-            super(rr, dr.j.Zero(), Rr, Xr), gr = this, this.alpha = ((0, xr.k)(this, Yr), (0, xr.k)(this, sr, void 0)), this.beta = ((0, xr.k)(this, yr), (0, xr.k)(this, ir, void 0)), this.radius = ((0, xr.k)(this, Pr), (0, xr.k)(this, jr, void 0)), this.overrideCloneAlphaBetaRadius = ((0, xr.k)(this, rW), (0, xr.k)(this, WW, void 0)), this.Pn = ((0, xr.k)(this, oW), (0, xr.k)(this, mW, void 0)), this._targetHost = ((0, xr.k)(this, xW), (0, xr.k)(this, VW, void 0)), this._upToYMatrix = (0, xr.k)(this, ZW), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, xr.k)(this, dW, null), this.upperAlphaLimit = ((0, xr.k)(this, RW), (0, xr.k)(this, gW, null)), this.lowerBetaLimit = ((0, xr.k)(this, XW), (0, xr.k)(this, nW, .01)), this.upperBetaLimit = ((0, xr.k)(this, SW), (0, xr.k)(this, EW, Math.PI - .01)), this.lowerRadiusLimit = ((0, xr.k)(this, BW), (0, xr.k)(this, NW, null)), this.upperRadiusLimit = ((0, xr.k)(this, UW), (0, xr.k)(this, zW, null)), this.lowerTargetYLimit = ((0, xr.k)(this, DW), (0, xr.k)(this, pW, -1 / 0)), this.inertialPanningX = ((0, xr.k)(this, KW), (0, xr.k)(this, LW, 0)), this.inertialPanningY = ((0, xr.k)(this, lW), (0, xr.k)(this, QW, 0)), this.pinchToPanMaxDistance = ((0, xr.k)(this, FW), (0, xr.k)(this, aW, 20)), this.panningDistanceLimit = ((0, xr.k)(this, CW), (0, xr.k)(this, AW, null)), this.panningOriginTarget = ((0, xr.k)(this, fW), (0, xr.k)(this, wW, dr.j.Zero())), this._panningInertia = ((0, xr.k)(this, OW), .9), this._inertia = .9, this.zoomOnFactor = (0, xr.k)(this, kW, 1), this.targetScreenOffset = ((0, xr.k)(this, hW), (0, xr.k)(this, cW, dr.i.Zero())), this.allowUpsideDown = ((0, xr.k)(this, bW), (0, xr.k)(this, GW, !0)), this.useInputToRestoreState = ((0, xr.k)(this, tW), (0, xr.k)(this, eW, !0)), this.restoreStateInterpolationFactor = ((0, xr.k)(this, IW), (0, xr.k)(this, vW, 0)), this._currentInterpolationFactor = ((0, xr.k)(this, MW), 0), this._viewMatrix = new dr.b, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new dr.j(1, 1, 0), this._transformedDirection = new dr.j, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new Zr.e, this.checkCollisions = !1, this.collisionRadius = new dr.j(.5, .5, .5), this._previousPosition = dr.j.Zero(), this._collisionVelocity = dr.j.Zero(), this._newPosition = dr.j.Zero(), this._computationVector = dr.j.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new dr.j(NaN, NaN, NaN), this._goalTargetScreenOffset = new dr.i(NaN, NaN), this._onCollisionPositionChange = function(rr, Wr) {
-              let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              or ? (gr.setPosition(Wr), gr.OB && gr.OB(or)) : gr._previousPosition.f4(gr._position);
-              const mr = Math.cos(gr.alpha),
-                xr = Math.sin(gr.alpha),
-                Vr = Math.cos(gr.beta);
-              let Zr = Math.sin(gr.beta);
-              0 === Zr && (Zr = 1e-4);
-              const dr = gr._getTargetPosition();
-              gr._computationVector.ior(gr.radius * mr * Zr, gr.radius * Vr, gr.radius * xr * Zr), dr.addToRef(gr._computationVector, gr._newPosition), gr._position.f4(gr._newPosition);
-              let Rr = gr.upVector;
-              gr.allowUpsideDown && gr.beta < 0 && (Rr = Rr.clone(), Rr = Rr.VE()), gr._computeViewMatrix(gr._position, dr, Rr), gr._viewMatrix.addAtIndex(12, gr.targetScreenOffset.x), gr._viewMatrix.addAtIndex(13, gr.targetScreenOffset.y), gr._collisionTriggered = !1
-            }, this.Pn = dr.j.Zero(), Vr && this.setTarget(Vr), this.alpha = Wr, this.beta = or, this.radius = mr, this.getViewMatrix(), this.inputs = new br(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new Ir(this.U_(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
+          constructor(ff, tf, If, bf, Lf, af) {
+            var df;
+            let sf = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+            super(ff, Ef.o.Zero(), af, sf), df = this, this.alpha = ((0, ef.l)(this, gf), (0, ef.l)(this, pf, void 0)), this.beta = ((0, ef.l)(this, Ff), (0, ef.l)(this, Hf, void 0)), this.radius = ((0, ef.l)(this, ft), (0, ef.l)(this, tt, void 0)), this.overrideCloneAlphaBetaRadius = ((0, ef.l)(this, It), (0, ef.l)(this, bt, void 0)), this.bD = ((0, ef.l)(this, et), (0, ef.l)(this, Lt, void 0)), this._targetHost = ((0, ef.l)(this, nt), (0, ef.l)(this, Et, void 0)), this._upToYMatrix = (0, ef.l)(this, dt), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, ef.l)(this, ct, null), this.upperAlphaLimit = ((0, ef.l)(this, st), (0, ef.l)(this, Dt, null)), this.lowerBetaLimit = ((0, ef.l)(this, zt), (0, ef.l)(this, ut, .01)), this.upperBetaLimit = ((0, ef.l)(this, Xt), (0, ef.l)(this, ot, Math.PI - .01)), this.lowerRadiusLimit = ((0, ef.l)(this, Ct), (0, ef.l)(this, wt, null)), this.upperRadiusLimit = ((0, ef.l)(this, Ut), (0, ef.l)(this, Jt, null)), this.lowerTargetYLimit = ((0, ef.l)(this, rt), (0, ef.l)(this, Tt, -1 / 0)), this.inertialPanningX = ((0, ef.l)(this, Ot), (0, ef.l)(this, kt, 0)), this.inertialPanningY = ((0, ef.l)(this, Kt), (0, ef.l)(this, lt, 0)), this.pinchToPanMaxDistance = ((0, ef.l)(this, Bt), (0, ef.l)(this, Qt, 20)), this.panningDistanceLimit = ((0, ef.l)(this, Yt), (0, ef.l)(this, At, null)), this.panningOriginTarget = ((0, ef.l)(this, St), (0, ef.l)(this, Vt, Ef.o.Zero())), this._panningInertia = ((0, ef.l)(this, jt), .9), this._inertia = .9, this.zoomOnFactor = (0, ef.l)(this, Rt, 1), this.targetScreenOffset = ((0, ef.l)(this, Pt), (0, ef.l)(this, yt, Ef.m.Zero())), this.allowUpsideDown = ((0, ef.l)(this, mt), (0, ef.l)(this, ht, !0)), this.useInputToRestoreState = ((0, ef.l)(this, vt), (0, ef.l)(this, Nt, !0)), this.restoreStateInterpolationFactor = ((0, ef.l)(this, Gt), (0, ef.l)(this, Zt, 0)), this._currentInterpolationFactor = ((0, ef.l)(this, xt), 0), this._viewMatrix = new Ef.e, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new Ef.o(1, 1, 0), this._transformedDirection = new Ef.o, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new nf.e, this.checkCollisions = !1, this.collisionRadius = new Ef.o(.5, .5, .5), this._previousPosition = Ef.o.Zero(), this._collisionVelocity = Ef.o.Zero(), this._newPosition = Ef.o.Zero(), this._computationVector = Ef.o.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new Ef.o(NaN, NaN, NaN), this._goalTargetScreenOffset = new Ef.m(NaN, NaN), this._onCollisionPositionChange = function(ff, tf) {
+              let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              If ? (df.setPosition(tf), df.Bu && df.Bu(If)) : df._previousPosition.Bx(df._position);
+              const bf = Math.cos(df.alpha),
+                ef = Math.sin(df.alpha),
+                Lf = Math.cos(df.beta);
+              let nf = Math.sin(df.beta);
+              0 === nf && (nf = 1e-4);
+              const Ef = df._getTargetPosition();
+              df._computationVector.Ptf(df.radius * bf * nf, df.radius * Lf, df.radius * ef * nf), Ef.addToRef(df._computationVector, df._newPosition), df._position.Bx(df._newPosition);
+              let af = df.upVector;
+              df.allowUpsideDown && df.beta < 0 && (af = af.clone(), af = af.MD()), df._computeViewMatrix(df._position, Ef, af), df._viewMatrix.addAtIndex(12, df.targetScreenOffset.x), df._viewMatrix.addAtIndex(13, df.targetScreenOffset.y), df._collisionTriggered = !1
+            }, this.bD = Ef.o.Zero(), Lf && this.setTarget(Lf), this.alpha = tf, this.beta = If, this.radius = bf, this.getViewMatrix(), this.inputs = new Pf(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new vf(this.pW(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
           }
           _initCache() {
-            super._initCache(), this._cache.Pn = new dr.j(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = dr.i.Zero()
+            super._initCache(), this._cache.bD = new Ef.o(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = Ef.m.Zero()
           }
-          _updateCache(rr) {
-            rr || super._updateCache(), this._cache.Pn.f4(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.f4(this.targetScreenOffset)
+          _updateCache(ff) {
+            ff || super._updateCache(), this._cache.bD.Bx(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.Bx(this.targetScreenOffset)
           }
           _getTargetPosition() {
             if (this._targetHost && this._targetHost.getAbsolutePosition) {
-              const rr = this._targetHost.getAbsolutePosition();
-              this._targetBoundingCenter ? rr.addToRef(this._targetBoundingCenter, this.Pn) : this.Pn.f4(rr)
+              const ff = this._targetHost.getAbsolutePosition();
+              this._targetBoundingCenter ? ff.addToRef(this._targetBoundingCenter, this.bD) : this.bD.Bx(ff)
             }
-            const rr = this._getLockedTargetPosition();
-            return rr || this.Pn
+            const ff = this._getLockedTargetPosition();
+            return ff || this.bD
           }
           storeState() {
             return this._storedAlpha = this.alpha, this._storedBeta = this.beta, this._storedRadius = this.radius, this._storedTarget = this._getTargetPosition().clone(), this._storedTargetScreenOffset = this.targetScreenOffset.clone(), super.storeState()
           }
           _restoreStateValues() {
-            return this.hasStateStored() && this.restoreStateInterpolationFactor > Er.c && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
+            return this.hasStateStored() && this.restoreStateInterpolationFactor > uf.c && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
           }
           stopInterpolation() {
             this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget.set(NaN, NaN, NaN), this._goalTargetScreenOffset.set(NaN, NaN)
           }
           interpolateTo() {
-            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
-              Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
-              or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
-              mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
-              xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
-              Vr = arguments.length > 5 ? arguments[5] : void 0;
-            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != Vr ? this._currentInterpolationFactor = Vr : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = vr(rr, this._goalAlpha), this._goalBeta = vr(Wr, this._goalBeta), this._goalRadius = vr(or, this._goalRadius), this._goalTarget.set(vr(mr.x, this._goalTarget.x), vr(mr.y, this._goalTarget.y), vr(mr.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(vr(xr.x, this._goalTargetScreenOffset.x), vr(xr.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, Rr.d)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, Rr.d)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, Rr.d)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, Rr.d)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
+            let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
+              tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
+              If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
+              bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
+              ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
+              Lf = arguments.length > 5 ? arguments[5] : void 0;
+            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != Lf ? this._currentInterpolationFactor = Lf : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = Nf(ff, this._goalAlpha), this._goalBeta = Nf(tf, this._goalBeta), this._goalRadius = Nf(If, this._goalRadius), this._goalTarget.set(Nf(bf.x, this._goalTarget.x), Nf(bf.y, this._goalTarget.y), Nf(bf.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(Nf(ef.x, this._goalTargetScreenOffset.x), Nf(ef.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, af.b)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, af.b)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, af.b)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, af.b)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
           }
           _isSynchronizedViewMatrix() {
-            return !!super._isSynchronizedViewMatrix() && (this._cache.Pn.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
+            return !!super._isSynchronizedViewMatrix() && (this._cache.bD.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
           }
-          attachControl(rr, Wr) {
-            let or = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-              mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
-            const xr = arguments;
-            Wr = lr.g.BackCompatCameraNoPreventDefault(xr), this._useCtrlForPanning = or, this._panningMouseButton = mr, "boolean" === typeof xr[0] && (xr.length > 1 && (this._useCtrlForPanning = xr[1]), xr.length > 2 && (this._panningMouseButton = xr[2])), this.inputs.attachElement(Wr), this._reset = () => {
+          attachControl(ff, tf) {
+            let If = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+              bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
+            const ef = arguments;
+            tf = Of.d.BackCompatCameraNoPreventDefault(ef), this._useCtrlForPanning = If, this._panningMouseButton = bf, "boolean" === typeof ef[0] && (ef.length > 1 && (this._useCtrlForPanning = ef[1]), ef.length > 2 && (this._panningMouseButton = ef[2])), this.inputs.attachElement(tf), this._reset = () => {
               this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0
             }
           }
           detachControl() {
             this.inputs.detachElement(), this._reset && this._reset()
           }
-          _applyRotationAndZoomDelta(rr, Wr, or) {
-            const mr = this.invertRotation ? -1 : 1;
-            let xr = rr * this._calculateHandednessMultiplier();
-            this.beta < 0 && (xr *= -1), this.alpha += xr * mr, this.beta += Wr * mr, this.radius -= or
+          _applyRotationAndZoomDelta(ff, tf, If) {
+            const bf = this.invertRotation ? -1 : 1;
+            let ef = ff * this._calculateHandednessMultiplier();
+            this.beta < 0 && (ef *= -1), this.alpha += ef * bf, this.beta += tf * bf, this.radius -= If
           }
-          _applyPanDelta(rr, Wr) {
-            const or = dr.h.uC[0].ior(rr, Wr, Wr);
-            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), or.multiplyInPlace(this.panningAxis), dr.j.TransformNormalToRef(or, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
-              const rr = this.upVector,
-                Wr = dr.j.CrossToRef(this._transformedDirection, rr, this._transformedDirection);
-              dr.j.CrossToRef(rr, Wr, this._transformedDirection)
+          _applyPanDelta(ff, tf) {
+            const If = Ef.l.Wk[0].Ptf(ff, tf, tf);
+            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), If.multiplyInPlace(this.panningAxis), Ef.o.TransformNormalToRef(If, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
+              const ff = this.upVector,
+                tf = Ef.o.CrossToRef(this._transformedDirection, ff, this._transformedDirection);
+              Ef.o.CrossToRef(ff, tf, this._transformedDirection)
             } else this.panningAxis.y || (this._transformedDirection.y = 0);
             if (!this._targetHost)
               if (null !== this.panningDistanceLimit) {
-                this._transformedDirection.addInPlace(this.Pn);
-                dr.j.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.Pn.f4(this._transformedDirection)
+                this._transformedDirection.addInPlace(this.bD);
+                Ef.o.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.bD.Bx(this._transformedDirection)
               } else {
                 if (this.parent) {
-                  const rr = dr.h.Matrix[0];
-                  this.parent.getWorldMatrix().getRotationMatrixToRef(rr), rr.transposeToRef(rr), dr.j.TransformCoordinatesToRef(this._transformedDirection, rr, this._transformedDirection)
+                  const ff = Ef.l.Matrix[0];
+                  this.parent.getWorldMatrix().getRotationMatrixToRef(ff), ff.transposeToRef(ff), Ef.o.TransformCoordinatesToRef(this._transformedDirection, ff, this._transformedDirection)
                 }
-                this.Pn.addInPlace(this._transformedDirection)
+                this.bD.addInPlace(this._transformedDirection)
               }
           }
           _checkInputs() {
             if (this._collisionTriggered) return;
             this.inputs.checkInputs();
-            let rr = !1;
+            let ff = !1;
             this.movement.computeCurrentFrameDeltas();
-            const Wr = this.movement.rotationDeltaCurrentFrame,
-              or = this.movement.zoomDeltaCurrentFrame,
-              mr = this.movement.panDeltaCurrentFrame;
-            if (0 === Wr.x && 0 === Wr.y && 0 === or && 0 === mr.x && 0 === mr.y || (rr = !0, 0 === Wr.x && 0 === Wr.y && 0 === or || this._applyRotationAndZoomDelta(Wr.x, Wr.y, or), 0 === mr.x && 0 === mr.y || this._applyPanDelta(mr.x, mr.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), rr = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
+            const tf = this.movement.rotationDeltaCurrentFrame,
+              If = this.movement.zoomDeltaCurrentFrame,
+              bf = this.movement.panDeltaCurrentFrame;
+            if (0 === tf.x && 0 === tf.y && 0 === If && 0 === bf.x && 0 === bf.y || (ff = !0, 0 === tf.x && 0 === tf.y && 0 === If || this._applyRotationAndZoomDelta(tf.x, tf.y, If), 0 === bf.x && 0 === bf.y || this._applyPanDelta(bf.x, bf.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), ff = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
               this._applyPanDelta(this.inertialPanningX, this.inertialPanningY), this.inertialPanningX *= this.panningInertia, this.inertialPanningY *= this.panningInertia;
-              const Wr = this._panningEpsilon;
-              Math.abs(this.inertialPanningX) < Wr && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < Wr && (this.inertialPanningY = 0), rr = !0
+              const tf = this._panningEpsilon;
+              Math.abs(this.inertialPanningX) < tf && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < tf && (this.inertialPanningY = 0), ff = !0
             }
-            if (rr) this.stopInterpolation();
+            if (ff) this.stopInterpolation();
             else if (this._isInterpolating) {
-              let rr = !1;
-              const Wr = this._scene.pD().getDeltaTime() / 1e3,
-                or = 1 - Math.pow(2, -Wr / this._currentInterpolationFactor),
-                mr = vr(this._goalRadius, this.radius);
+              let ff = !1;
+              const tf = this._scene.mC().getDeltaTime() / 1e3,
+                If = 1 - Math.pow(2, -tf / this._currentInterpolationFactor),
+                bf = Nf(this._goalRadius, this.radius);
               if (!isNaN(this._goalTarget.x) || !isNaN(this._goalTarget.y) || !isNaN(this._goalTarget.z)) {
-                const Wr = dr.h.uC[0].set(vr(this._goalTarget.x, this.Pn.x), vr(this._goalTarget.y, this.Pn.y), vr(this._goalTarget.z, this.Pn.z));
-                dr.j.LerpToRef(this.target, Wr, or, this.Pn), 10 * dr.j.Distance(this.target, Wr) / mr < Er.c ? (this._goalTarget.set(NaN, NaN, NaN), this.target.f4(Wr), this.setTarget(this.target, !1, !0, !0)) : rr = !0
+                const tf = Ef.l.Wk[0].set(Nf(this._goalTarget.x, this.bD.x), Nf(this._goalTarget.y, this.bD.y), Nf(this._goalTarget.z, this.bD.z));
+                Ef.o.LerpToRef(this.target, tf, If, this.bD), 10 * Ef.o.Distance(this.target, tf) / bf < uf.c ? (this._goalTarget.set(NaN, NaN, NaN), this.target.Bx(tf), this.setTarget(this.target, !1, !0, !0)) : ff = !0
               }
               if (!isNaN(this._goalAlpha) || !isNaN(this._goalBeta)) {
-                const Wr = dr.e.RotationAlphaBetaGammaToRef(vr(this._goalAlpha, this.alpha), vr(this._goalBeta, this.beta), 0, dr.h.Quaternion[0]),
-                  mr = dr.e.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, dr.h.Quaternion[1]),
-                  xr = dr.e.SlerpToRef(mr, Wr, or, dr.h.Quaternion[2]);
-                xr.normalize();
-                const Vr = xr.toAlphaBetaGammaToRef(dr.h.uC[0]);
-                if (this.alpha = Vr.x, this.beta = Vr.y, xr.isApprox(Wr, Er.c / 5)) {
+                const tf = Ef.h.RotationAlphaBetaGammaToRef(Nf(this._goalAlpha, this.alpha), Nf(this._goalBeta, this.beta), 0, Ef.l.Quaternion[0]),
+                  bf = Ef.h.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, Ef.l.Quaternion[1]),
+                  ef = Ef.h.SlerpToRef(bf, tf, If, Ef.l.Quaternion[2]);
+                ef.normalize();
+                const Lf = ef.toAlphaBetaGammaToRef(Ef.l.Wk[0]);
+                if (this.alpha = Lf.x, this.beta = Lf.y, ef.isApprox(tf, uf.c / 5)) {
                   this._goalAlpha = NaN, this._goalBeta = NaN;
-                  const rr = Wr.toAlphaBetaGammaToRef(dr.h.uC[0]);
-                  this.alpha = rr.x, this.beta = rr.y
-                } else rr = !0
+                  const ff = tf.toAlphaBetaGammaToRef(Ef.l.Wk[0]);
+                  this.alpha = ff.x, this.beta = ff.y
+                } else ff = !0
               }
-              if (isNaN(this._goalRadius) || (this.radius += (mr - this.radius) * or, Math.abs(mr / this.radius - 1) < Er.c ? (this._goalRadius = NaN, this.radius = mr) : rr = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
-                const Wr = dr.h.Vector2[0].set(vr(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), vr(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
-                dr.i.LerpToRef(this.targetScreenOffset, Wr, or, this.targetScreenOffset), dr.i.Distance(this.targetScreenOffset, Wr) < Er.c ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.f4(Wr)) : rr = !0
+              if (isNaN(this._goalRadius) || (this.radius += (bf - this.radius) * If, Math.abs(bf / this.radius - 1) < uf.c ? (this._goalRadius = NaN, this.radius = bf) : ff = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
+                const tf = Ef.l.Vector2[0].set(Nf(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), Nf(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
+                Ef.m.LerpToRef(this.targetScreenOffset, tf, If, this.targetScreenOffset), Ef.m.Distance(this.targetScreenOffset, tf) < uf.c ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.Bx(tf)) : ff = !0
               }
-              this._isInterpolating = rr
+              this._isInterpolating = ff
             }
             this._checkLimits(), super._checkInputs()
           }
@@ -3790,117 +3784,117 @@ export const modules = {
             null === this.lowerBetaLimit || void 0 === this.lowerBetaLimit ? this.allowUpsideDown && this.beta > Math.PI && (this.beta = this.beta - 2 * Math.PI) : this.beta < this.lowerBetaLimit && (this.beta = this.lowerBetaLimit), null === this.upperBetaLimit || void 0 === this.upperBetaLimit ? this.allowUpsideDown && this.beta < -Math.PI && (this.beta = this.beta + 2 * Math.PI) : this.beta > this.upperBetaLimit && (this.beta = this.upperBetaLimit), null !== this.lowerAlphaLimit && this.alpha < this.lowerAlphaLimit && (this.alpha = this.lowerAlphaLimit), null !== this.upperAlphaLimit && this.alpha > this.upperAlphaLimit && (this.alpha = this.upperAlphaLimit), null !== this.lowerRadiusLimit && this.radius < this.lowerRadiusLimit && (this.radius = this.lowerRadiusLimit, this.inertialRadiusOffset = 0), null !== this.upperRadiusLimit && this.radius > this.upperRadiusLimit && (this.radius = this.upperRadiusLimit, this.inertialRadiusOffset = 0), this.target.y = Math.max(this.target.y, this.lowerTargetYLimit)
           }
           rebuildAnglesAndRadius() {
-            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || dr.j.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
-            const rr = this.alpha;
-            var Wr, or;
-            this.alpha = function(rr) {
-              let Wr = Math.PI / 2;
-              return 0 === rr.x && 0 === rr.z || (Wr = Math.acos(rr.x / Math.sqrt(Math.pow(rr.x, 2) + Math.pow(rr.z, 2)))), rr.z < 0 && (Wr = 2 * Math.PI - Wr), Wr
-            }(this._computationVector), this.beta = (Wr = this._computationVector.y, or = this.radius, Math.acos(Wr / or));
-            const mr = Math.round((rr - this.alpha) / (2 * Math.PI));
-            this.alpha += 2 * mr * Math.PI, this._checkLimits()
+            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || Ef.o.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
+            const ff = this.alpha;
+            var tf, If;
+            this.alpha = function(ff) {
+              let tf = Math.PI / 2;
+              return 0 === ff.x && 0 === ff.z || (tf = Math.acos(ff.x / Math.sqrt(Math.pow(ff.x, 2) + Math.pow(ff.z, 2)))), ff.z < 0 && (tf = 2 * Math.PI - tf), tf
+            }(this._computationVector), this.beta = (tf = this._computationVector.y, If = this.radius, Math.acos(tf / If));
+            const bf = Math.round((ff - this.alpha) / (2 * Math.PI));
+            this.alpha += 2 * bf * Math.PI, this._checkLimits()
           }
-          setPosition(rr) {
-            this._position.equals(rr) || (this._position.f4(rr), this.rebuildAnglesAndRadius())
+          setPosition(ff) {
+            this._position.equals(ff) || (this._position.Bx(ff), this.rebuildAnglesAndRadius())
           }
-          setTarget(rr) {
-            let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-              mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (mr = this.overrideCloneAlphaBetaRadius ?? mr, rr.computeWorldMatrix) Wr && rr.p_ ? this._targetBoundingCenter = rr.p_().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, rr.computeWorldMatrix(), this._targetHost = rr, this.Pn = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
+          setTarget(ff) {
+            let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+              bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (bf = this.overrideCloneAlphaBetaRadius ?? bf, ff.computeWorldMatrix) tf && ff.FW ? this._targetBoundingCenter = ff.FW().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, ff.computeWorldMatrix(), this._targetHost = ff, this.bD = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
             else {
-              const Wr = rr,
-                mr = this._getTargetPosition();
-              if (mr && !or && mr.equals(Wr)) return;
-              this._targetHost = null, this.Pn = Wr, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
+              const tf = ff,
+                bf = this._getTargetPosition();
+              if (bf && !If && bf.equals(tf)) return;
+              this._targetHost = null, this.bD = tf, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
             }
-            mr || this.rebuildAnglesAndRadius()
+            bf || this.rebuildAnglesAndRadius()
           }
           _getViewMatrix() {
-            const rr = Math.cos(this.alpha),
-              Wr = Math.sin(this.alpha),
-              or = Math.cos(this.beta);
-            let mr = Math.sin(this.beta);
-            0 === mr && (mr = 1e-4), 0 === this.radius && (this.radius = 1e-4);
-            const xr = this._getTargetPosition();
-            if (this._computationVector.ior(this.radius * rr * mr, this.radius * or, this.radius * Wr * mr), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || dr.j.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), xr.addToRef(this._computationVector, this._newPosition), this.U_().collisionsEnabled && this.checkCollisions) {
-              const rr = this.U_().collisionCoordinator;
-              this._collider || (this._collider = rr.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, rr.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+            const ff = Math.cos(this.alpha),
+              tf = Math.sin(this.alpha),
+              If = Math.cos(this.beta);
+            let bf = Math.sin(this.beta);
+            0 === bf && (bf = 1e-4), 0 === this.radius && (this.radius = 1e-4);
+            const ef = this._getTargetPosition();
+            if (this._computationVector.Ptf(this.radius * ff * bf, this.radius * If, this.radius * tf * bf), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || Ef.o.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), ef.addToRef(this._computationVector, this._newPosition), this.pW().collisionsEnabled && this.checkCollisions) {
+              const ff = this.pW().collisionCoordinator;
+              this._collider || (this._collider = ff.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, ff.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
             } else {
-              this._position.f4(this._newPosition);
-              let rr = this.upVector;
-              this.allowUpsideDown && mr < 0 && (rr = rr.VE()), this._computeViewMatrix(this._position, xr, rr), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
+              this._position.Bx(this._newPosition);
+              let ff = this.upVector;
+              this.allowUpsideDown && bf < 0 && (ff = ff.MD()), this._computeViewMatrix(this._position, ef, ff), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
             }
-            return this._currentTarget.f4(xr), this._viewMatrix
+            return this._currentTarget.Bx(ef), this._viewMatrix
           }
-          zoomOn(rr) {
-            let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            rr = rr || this.U_().meshes;
-            const or = Xr.e.MinMax(rr);
-            let mr = this._calculateLowerRadiusFromModelBoundingSphere(or.min, or.max);
-            if (mr = Math.max(Math.min(mr, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = mr * this.zoomOnFactor, this.mode === pr.c.ORTHOGRAPHIC_CAMERA) {
-              const rr = this.U_().pD().getAspectRatio(this),
-                Wr = mr * this.zoomOnFactor / 2;
-              this.orthoLeft = -Wr * rr, this.orthoRight = Wr * rr, this.orthoBottom = -Wr, this.orthoTop = Wr
+          zoomOn(ff) {
+            let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            ff = ff || this.pW().meshes;
+            const If = sf.d.MinMax(ff);
+            let bf = this._calculateLowerRadiusFromModelBoundingSphere(If.min, If.max);
+            if (bf = Math.max(Math.min(bf, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = bf * this.zoomOnFactor, this.mode === Jf.d.ORTHOGRAPHIC_CAMERA) {
+              const ff = this.pW().mC().getAspectRatio(this),
+                tf = bf * this.zoomOnFactor / 2;
+              this.orthoLeft = -tf * ff, this.orthoRight = tf * ff, this.orthoBottom = -tf, this.orthoTop = tf
             }
             this.focusOn({
-              min: or.min,
-              max: or.max,
-              QS: mr
-            }, Wr)
+              min: If.min,
+              max: If.max,
+              UD: bf
+            }, tf)
           }
-          focusOn(rr) {
-            let Wr, or, mr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (void 0 === rr.min) {
-              const mr = rr || this.U_().meshes;
-              Wr = Xr.e.MinMax(mr), or = dr.j.Distance(Wr.min, Wr.max)
+          focusOn(ff) {
+            let tf, If, bf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (void 0 === ff.min) {
+              const bf = ff || this.pW().meshes;
+              tf = sf.d.MinMax(bf), If = Ef.o.Distance(tf.min, tf.max)
             } else {
-              Wr = rr, or = rr.QS
+              tf = ff, If = ff.UD
             }
-            this.Pn = Xr.e.Center(Wr), mr || (this.maxZ = 2 * or)
+            this.bD = sf.d.Center(tf), bf || (this.maxZ = 2 * If)
           }
-          createRigCamera(Wr, or) {
-            let mr = 0;
+          createRigCamera(tf, If) {
+            let bf = 0;
             switch (this.cameraRigMode) {
-              case pr.c.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case pr.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case pr.c.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case pr.c.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case pr.c.RIG_MODE_VR:
-                mr = this._cameraRigParams.stereoHalfAngle * (0 === or ? 1 : -1);
+              case Jf.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case Jf.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case Jf.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case Jf.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case Jf.d.RIG_MODE_VR:
+                bf = this._cameraRigParams.stereoHalfAngle * (0 === If ? 1 : -1);
                 break;
-              case pr.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                mr = this._cameraRigParams.stereoHalfAngle * (0 === or ? -1 : 1)
+              case Jf.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                bf = this._cameraRigParams.stereoHalfAngle * (0 === If ? -1 : 1)
             }
-            const xr = new rr(Wr, this.alpha + mr, this.beta, this.radius, this.Pn, this.U_());
-            return xr._cameraRigParams = {}, xr.isRigCamera = !0, xr.rigParent = this, xr.upVector = this.upVector, xr.mode = this.mode, xr.orthoLeft = this.orthoLeft, xr.orthoRight = this.orthoRight, xr.orthoBottom = this.orthoBottom, xr.orthoTop = this.orthoTop, xr
+            const ef = new ff(tf, this.alpha + bf, this.beta, this.radius, this.bD, this.pW());
+            return ef._cameraRigParams = {}, ef.isRigCamera = !0, ef.rigParent = this, ef.upVector = this.upVector, ef.mode = this.mode, ef.orthoLeft = this.orthoLeft, ef.orthoRight = this.orthoRight, ef.orthoBottom = this.orthoBottom, ef.orthoTop = this.orthoTop, ef
           }
           _updateRigCameras() {
-            const rr = this._rigCameras[0],
-              Wr = this._rigCameras[1];
-            switch (rr.beta = Wr.beta = this.beta, this.cameraRigMode) {
-              case pr.c.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case pr.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case pr.c.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case pr.c.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case pr.c.RIG_MODE_VR:
-                rr.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, Wr.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
+            const ff = this._rigCameras[0],
+              tf = this._rigCameras[1];
+            switch (ff.beta = tf.beta = this.beta, this.cameraRigMode) {
+              case Jf.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case Jf.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case Jf.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case Jf.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case Jf.d.RIG_MODE_VR:
+                ff.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, tf.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
                 break;
-              case pr.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                rr.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, Wr.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
+              case Jf.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                ff.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, tf.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
             }
             super._updateRigCameras()
           }
-          _calculateLowerRadiusFromModelBoundingSphere(rr, Wr) {
-            let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            const mr = dr.j.Distance(rr, Wr),
-              xr = this.U_().pD().getAspectRatio(this),
-              Vr = Math.tan(this.fov / 2),
-              Zr = Vr * xr,
-              Rr = .5 * mr * or,
-              gr = Rr * Math.sqrt(1 + 1 / (Zr * Zr)),
-              Xr = Rr * Math.sqrt(1 + 1 / (Vr * Vr));
-            return Math.max(gr, Xr)
+          _calculateLowerRadiusFromModelBoundingSphere(ff, tf) {
+            let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            const bf = Ef.o.Distance(ff, tf),
+              ef = this.pW().mC().getAspectRatio(this),
+              Lf = Math.tan(this.fov / 2),
+              nf = Lf * ef,
+              af = .5 * bf * If,
+              df = af * Math.sqrt(1 + 1 / (nf * nf)),
+              sf = af * Math.sqrt(1 + 1 / (Lf * Lf));
+            return Math.max(df, sf)
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -3909,417 +3903,417 @@ export const modules = {
             return "ArcRotateCamera"
           }
         }, (() => {
-          const Zr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Tr[Symbol.metadata] ?? null) : void 0;
-          Wr = [(0, Vr.G)()], or = [(0, Vr.G)()], mr = [(0, Vr.G)()], gr = [(0, Vr.G)()], nr = [(0, Vr.D)("target")], Sr = [(0, Vr.v)("targetHost")], Nr = [(0, Vr.G)()], Ur = [(0, Vr.G)()], Lr = [(0, Vr.G)()], Qr = [(0, Vr.G)()], Fr = [(0, Vr.G)()], ar = [(0, Vr.G)()], Cr = [(0, Vr.G)()], Ar = [(0, Vr.G)()], fr = [(0, Vr.G)()], wr = [(0, Vr.G)()], Or = [(0, Vr.G)()], kr = [(0, Vr.G)()], hr = [(0, Vr.G)()], cr = [(0, Vr.G)()], Gr = [(0, Vr.D)()], tr = [(0, Vr.G)()], er = [(0, Vr.G)()], Mr = [(0, Vr.G)()], Jr = [(0, Vr.C)()], qr = [(0, Vr.G)()], Hr = [(0, Vr.G)()], ur = [(0, Vr.G)()], (0, xr.g)(rr, null, Nr, {
+          const nf = "function" === typeof Symbol && Symbol.metadata ? Object.create(qf[Symbol.metadata] ?? null) : void 0;
+          tf = [(0, Lf.J)()], If = [(0, Lf.J)()], bf = [(0, Lf.J)()], df = [(0, Lf.J)()], Df = [(0, Lf.I)("target")], zf = [(0, Lf.w)("targetHost")], of = [(0, Lf.J)()], Cf = [(0, Lf.J)()], Tf = [(0, Lf.J)()], kf = [(0, Lf.J)()], Kf = [(0, Lf.J)()], lf = [(0, Lf.J)()], Bf = [(0, Lf.J)()], Qf = [(0, Lf.J)()], Yf = [(0, Lf.J)()], Af = [(0, Lf.J)()], Sf = [(0, Lf.J)()], Vf = [(0, Lf.J)()], jf = [(0, Lf.J)()], Rf = [(0, Lf.J)()], yf = [(0, Lf.I)()], mf = [(0, Lf.J)()], hf = [(0, Lf.J)()], Gf = [(0, Lf.J)()], Zf = [(0, Lf.F)()], xf = [(0, Lf.J)()], Mf = [(0, Lf.J)()], Wf = [(0, Lf.J)()], (0, ef.j)(ff, null, of, {
             kind: "getter",
             name: "inertialAlphaOffset",
             static: !1,
             private: !1,
             access: {
-              has: rr => "inertialAlphaOffset" in rr,
-              get: rr => rr.inertialAlphaOffset
+              has: ff => "inertialAlphaOffset" in ff,
+              get: ff => ff.inertialAlphaOffset
             },
-            metadata: Zr
-          }, null, Yr), (0, xr.g)(rr, null, Ur, {
+            metadata: nf
+          }, null, gf), (0, ef.j)(ff, null, Cf, {
             kind: "getter",
             name: "inertialBetaOffset",
             static: !1,
             private: !1,
             access: {
-              has: rr => "inertialBetaOffset" in rr,
-              get: rr => rr.inertialBetaOffset
+              has: ff => "inertialBetaOffset" in ff,
+              get: ff => ff.inertialBetaOffset
             },
-            metadata: Zr
-          }, null, Yr), (0, xr.g)(rr, null, Lr, {
+            metadata: nf
+          }, null, gf), (0, ef.j)(ff, null, Tf, {
             kind: "getter",
             name: "inertialRadiusOffset",
             static: !1,
             private: !1,
             access: {
-              has: rr => "inertialRadiusOffset" in rr,
-              get: rr => rr.inertialRadiusOffset
+              has: ff => "inertialRadiusOffset" in ff,
+              get: ff => ff.inertialRadiusOffset
             },
-            metadata: Zr
-          }, null, Yr), (0, xr.g)(rr, null, tr, {
+            metadata: nf
+          }, null, gf), (0, ef.j)(ff, null, mf, {
             kind: "getter",
             name: "panningInertia",
             static: !1,
             private: !1,
             access: {
-              has: rr => "panningInertia" in rr,
-              get: rr => rr.panningInertia
+              has: ff => "panningInertia" in ff,
+              get: ff => ff.panningInertia
             },
-            metadata: Zr
-          }, null, Yr), (0, xr.g)(rr, null, er, {
+            metadata: nf
+          }, null, gf), (0, ef.j)(ff, null, hf, {
             kind: "getter",
             name: "zoomToMouseLocation",
             static: !1,
             private: !1,
             access: {
-              has: rr => "zoomToMouseLocation" in rr,
-              get: rr => rr.zoomToMouseLocation
+              has: ff => "zoomToMouseLocation" in ff,
+              get: ff => ff.zoomToMouseLocation
             },
-            metadata: Zr
-          }, null, Yr), (0, xr.g)(null, null, Wr, {
+            metadata: nf
+          }, null, gf), (0, ef.j)(null, null, tf, {
             kind: "field",
             name: "alpha",
             static: !1,
             private: !1,
             access: {
-              has: rr => "alpha" in rr,
-              get: rr => rr.alpha,
-              set: (rr, Wr) => {
-                rr.alpha = Wr
+              has: ff => "alpha" in ff,
+              get: ff => ff.alpha,
+              set: (ff, tf) => {
+                ff.alpha = tf
               }
             },
-            metadata: Zr
-          }, sr, yr), (0, xr.g)(null, null, or, {
+            metadata: nf
+          }, pf, Ff), (0, ef.j)(null, null, If, {
             kind: "field",
             name: "beta",
             static: !1,
             private: !1,
             access: {
-              has: rr => "beta" in rr,
-              get: rr => rr.beta,
-              set: (rr, Wr) => {
-                rr.beta = Wr
+              has: ff => "beta" in ff,
+              get: ff => ff.beta,
+              set: (ff, tf) => {
+                ff.beta = tf
               }
             },
-            metadata: Zr
-          }, ir, Pr), (0, xr.g)(null, null, mr, {
+            metadata: nf
+          }, Hf, ft), (0, ef.j)(null, null, bf, {
             kind: "field",
             name: "radius",
             static: !1,
             private: !1,
             access: {
-              has: rr => "radius" in rr,
-              get: rr => rr.radius,
-              set: (rr, Wr) => {
-                rr.radius = Wr
+              has: ff => "radius" in ff,
+              get: ff => ff.radius,
+              set: (ff, tf) => {
+                ff.radius = tf
               }
             },
-            metadata: Zr
-          }, jr, rW), (0, xr.g)(null, null, gr, {
+            metadata: nf
+          }, tt, It), (0, ef.j)(null, null, df, {
             kind: "field",
             name: "overrideCloneAlphaBetaRadius",
             static: !1,
             private: !1,
             access: {
-              has: rr => "overrideCloneAlphaBetaRadius" in rr,
-              get: rr => rr.overrideCloneAlphaBetaRadius,
-              set: (rr, Wr) => {
-                rr.overrideCloneAlphaBetaRadius = Wr
+              has: ff => "overrideCloneAlphaBetaRadius" in ff,
+              get: ff => ff.overrideCloneAlphaBetaRadius,
+              set: (ff, tf) => {
+                ff.overrideCloneAlphaBetaRadius = tf
               }
             },
-            metadata: Zr
-          }, WW, oW), (0, xr.g)(null, null, nr, {
+            metadata: nf
+          }, bt, et), (0, ef.j)(null, null, Df, {
             kind: "field",
-            name: "Pn",
+            name: "bD",
             static: !1,
             private: !1,
             access: {
-              has: rr => "Pn" in rr,
-              get: rr => rr.Pn,
-              set: (rr, Wr) => {
-                rr.Pn = Wr
+              has: ff => "bD" in ff,
+              get: ff => ff.bD,
+              set: (ff, tf) => {
+                ff.bD = tf
               }
             },
-            metadata: Zr
-          }, mW, xW), (0, xr.g)(null, null, Sr, {
+            metadata: nf
+          }, Lt, nt), (0, ef.j)(null, null, zf, {
             kind: "field",
             name: "_targetHost",
             static: !1,
             private: !1,
             access: {
-              has: rr => "_targetHost" in rr,
-              get: rr => rr._targetHost,
-              set: (rr, Wr) => {
-                rr._targetHost = Wr
+              has: ff => "_targetHost" in ff,
+              get: ff => ff._targetHost,
+              set: (ff, tf) => {
+                ff._targetHost = tf
               }
             },
-            metadata: Zr
-          }, VW, ZW), (0, xr.g)(null, null, Qr, {
+            metadata: nf
+          }, Et, dt), (0, ef.j)(null, null, kf, {
             kind: "field",
             name: "lowerAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "lowerAlphaLimit" in rr,
-              get: rr => rr.lowerAlphaLimit,
-              set: (rr, Wr) => {
-                rr.lowerAlphaLimit = Wr
+              has: ff => "lowerAlphaLimit" in ff,
+              get: ff => ff.lowerAlphaLimit,
+              set: (ff, tf) => {
+                ff.lowerAlphaLimit = tf
               }
             },
-            metadata: Zr
-          }, dW, RW), (0, xr.g)(null, null, Fr, {
+            metadata: nf
+          }, ct, st), (0, ef.j)(null, null, Kf, {
             kind: "field",
             name: "upperAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "upperAlphaLimit" in rr,
-              get: rr => rr.upperAlphaLimit,
-              set: (rr, Wr) => {
-                rr.upperAlphaLimit = Wr
+              has: ff => "upperAlphaLimit" in ff,
+              get: ff => ff.upperAlphaLimit,
+              set: (ff, tf) => {
+                ff.upperAlphaLimit = tf
               }
             },
-            metadata: Zr
-          }, gW, XW), (0, xr.g)(null, null, ar, {
+            metadata: nf
+          }, Dt, zt), (0, ef.j)(null, null, lf, {
             kind: "field",
             name: "lowerBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "lowerBetaLimit" in rr,
-              get: rr => rr.lowerBetaLimit,
-              set: (rr, Wr) => {
-                rr.lowerBetaLimit = Wr
+              has: ff => "lowerBetaLimit" in ff,
+              get: ff => ff.lowerBetaLimit,
+              set: (ff, tf) => {
+                ff.lowerBetaLimit = tf
               }
             },
-            metadata: Zr
-          }, nW, SW), (0, xr.g)(null, null, Cr, {
+            metadata: nf
+          }, ut, Xt), (0, ef.j)(null, null, Bf, {
             kind: "field",
             name: "upperBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "upperBetaLimit" in rr,
-              get: rr => rr.upperBetaLimit,
-              set: (rr, Wr) => {
-                rr.upperBetaLimit = Wr
+              has: ff => "upperBetaLimit" in ff,
+              get: ff => ff.upperBetaLimit,
+              set: (ff, tf) => {
+                ff.upperBetaLimit = tf
               }
             },
-            metadata: Zr
-          }, EW, BW), (0, xr.g)(null, null, Ar, {
+            metadata: nf
+          }, ot, Ct), (0, ef.j)(null, null, Qf, {
             kind: "field",
             name: "lowerRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "lowerRadiusLimit" in rr,
-              get: rr => rr.lowerRadiusLimit,
-              set: (rr, Wr) => {
-                rr.lowerRadiusLimit = Wr
+              has: ff => "lowerRadiusLimit" in ff,
+              get: ff => ff.lowerRadiusLimit,
+              set: (ff, tf) => {
+                ff.lowerRadiusLimit = tf
               }
             },
-            metadata: Zr
-          }, NW, UW), (0, xr.g)(null, null, fr, {
+            metadata: nf
+          }, wt, Ut), (0, ef.j)(null, null, Yf, {
             kind: "field",
             name: "upperRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "upperRadiusLimit" in rr,
-              get: rr => rr.upperRadiusLimit,
-              set: (rr, Wr) => {
-                rr.upperRadiusLimit = Wr
+              has: ff => "upperRadiusLimit" in ff,
+              get: ff => ff.upperRadiusLimit,
+              set: (ff, tf) => {
+                ff.upperRadiusLimit = tf
               }
             },
-            metadata: Zr
-          }, zW, DW), (0, xr.g)(null, null, wr, {
+            metadata: nf
+          }, Jt, rt), (0, ef.j)(null, null, Af, {
             kind: "field",
             name: "lowerTargetYLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "lowerTargetYLimit" in rr,
-              get: rr => rr.lowerTargetYLimit,
-              set: (rr, Wr) => {
-                rr.lowerTargetYLimit = Wr
+              has: ff => "lowerTargetYLimit" in ff,
+              get: ff => ff.lowerTargetYLimit,
+              set: (ff, tf) => {
+                ff.lowerTargetYLimit = tf
               }
             },
-            metadata: Zr
-          }, pW, KW), (0, xr.g)(null, null, Or, {
+            metadata: nf
+          }, Tt, Ot), (0, ef.j)(null, null, Sf, {
             kind: "field",
             name: "inertialPanningX",
             static: !1,
             private: !1,
             access: {
-              has: rr => "inertialPanningX" in rr,
-              get: rr => rr.inertialPanningX,
-              set: (rr, Wr) => {
-                rr.inertialPanningX = Wr
+              has: ff => "inertialPanningX" in ff,
+              get: ff => ff.inertialPanningX,
+              set: (ff, tf) => {
+                ff.inertialPanningX = tf
               }
             },
-            metadata: Zr
-          }, LW, lW), (0, xr.g)(null, null, kr, {
+            metadata: nf
+          }, kt, Kt), (0, ef.j)(null, null, Vf, {
             kind: "field",
             name: "inertialPanningY",
             static: !1,
             private: !1,
             access: {
-              has: rr => "inertialPanningY" in rr,
-              get: rr => rr.inertialPanningY,
-              set: (rr, Wr) => {
-                rr.inertialPanningY = Wr
+              has: ff => "inertialPanningY" in ff,
+              get: ff => ff.inertialPanningY,
+              set: (ff, tf) => {
+                ff.inertialPanningY = tf
               }
             },
-            metadata: Zr
-          }, QW, FW), (0, xr.g)(null, null, hr, {
+            metadata: nf
+          }, lt, Bt), (0, ef.j)(null, null, jf, {
             kind: "field",
             name: "pinchToPanMaxDistance",
             static: !1,
             private: !1,
             access: {
-              has: rr => "pinchToPanMaxDistance" in rr,
-              get: rr => rr.pinchToPanMaxDistance,
-              set: (rr, Wr) => {
-                rr.pinchToPanMaxDistance = Wr
+              has: ff => "pinchToPanMaxDistance" in ff,
+              get: ff => ff.pinchToPanMaxDistance,
+              set: (ff, tf) => {
+                ff.pinchToPanMaxDistance = tf
               }
             },
-            metadata: Zr
-          }, aW, CW), (0, xr.g)(null, null, cr, {
+            metadata: nf
+          }, Qt, Yt), (0, ef.j)(null, null, Rf, {
             kind: "field",
             name: "panningDistanceLimit",
             static: !1,
             private: !1,
             access: {
-              has: rr => "panningDistanceLimit" in rr,
-              get: rr => rr.panningDistanceLimit,
-              set: (rr, Wr) => {
-                rr.panningDistanceLimit = Wr
+              has: ff => "panningDistanceLimit" in ff,
+              get: ff => ff.panningDistanceLimit,
+              set: (ff, tf) => {
+                ff.panningDistanceLimit = tf
               }
             },
-            metadata: Zr
-          }, AW, fW), (0, xr.g)(null, null, Gr, {
+            metadata: nf
+          }, At, St), (0, ef.j)(null, null, yf, {
             kind: "field",
             name: "panningOriginTarget",
             static: !1,
             private: !1,
             access: {
-              has: rr => "panningOriginTarget" in rr,
-              get: rr => rr.panningOriginTarget,
-              set: (rr, Wr) => {
-                rr.panningOriginTarget = Wr
+              has: ff => "panningOriginTarget" in ff,
+              get: ff => ff.panningOriginTarget,
+              set: (ff, tf) => {
+                ff.panningOriginTarget = tf
               }
             },
-            metadata: Zr
-          }, wW, OW), (0, xr.g)(null, null, Mr, {
+            metadata: nf
+          }, Vt, jt), (0, ef.j)(null, null, Gf, {
             kind: "field",
             name: "zoomOnFactor",
             static: !1,
             private: !1,
             access: {
-              has: rr => "zoomOnFactor" in rr,
-              get: rr => rr.zoomOnFactor,
-              set: (rr, Wr) => {
-                rr.zoomOnFactor = Wr
+              has: ff => "zoomOnFactor" in ff,
+              get: ff => ff.zoomOnFactor,
+              set: (ff, tf) => {
+                ff.zoomOnFactor = tf
               }
             },
-            metadata: Zr
-          }, kW, hW), (0, xr.g)(null, null, Jr, {
+            metadata: nf
+          }, Rt, Pt), (0, ef.j)(null, null, Zf, {
             kind: "field",
             name: "targetScreenOffset",
             static: !1,
             private: !1,
             access: {
-              has: rr => "targetScreenOffset" in rr,
-              get: rr => rr.targetScreenOffset,
-              set: (rr, Wr) => {
-                rr.targetScreenOffset = Wr
+              has: ff => "targetScreenOffset" in ff,
+              get: ff => ff.targetScreenOffset,
+              set: (ff, tf) => {
+                ff.targetScreenOffset = tf
               }
             },
-            metadata: Zr
-          }, cW, bW), (0, xr.g)(null, null, qr, {
+            metadata: nf
+          }, yt, mt), (0, ef.j)(null, null, xf, {
             kind: "field",
             name: "allowUpsideDown",
             static: !1,
             private: !1,
             access: {
-              has: rr => "allowUpsideDown" in rr,
-              get: rr => rr.allowUpsideDown,
-              set: (rr, Wr) => {
-                rr.allowUpsideDown = Wr
+              has: ff => "allowUpsideDown" in ff,
+              get: ff => ff.allowUpsideDown,
+              set: (ff, tf) => {
+                ff.allowUpsideDown = tf
               }
             },
-            metadata: Zr
-          }, GW, tW), (0, xr.g)(null, null, Hr, {
+            metadata: nf
+          }, ht, vt), (0, ef.j)(null, null, Mf, {
             kind: "field",
             name: "useInputToRestoreState",
             static: !1,
             private: !1,
             access: {
-              has: rr => "useInputToRestoreState" in rr,
-              get: rr => rr.useInputToRestoreState,
-              set: (rr, Wr) => {
-                rr.useInputToRestoreState = Wr
+              has: ff => "useInputToRestoreState" in ff,
+              get: ff => ff.useInputToRestoreState,
+              set: (ff, tf) => {
+                ff.useInputToRestoreState = tf
               }
             },
-            metadata: Zr
-          }, eW, IW), (0, xr.g)(null, null, ur, {
+            metadata: nf
+          }, Nt, Gt), (0, ef.j)(null, null, Wf, {
             kind: "field",
             name: "restoreStateInterpolationFactor",
             static: !1,
             private: !1,
             access: {
-              has: rr => "restoreStateInterpolationFactor" in rr,
-              get: rr => rr.restoreStateInterpolationFactor,
-              set: (rr, Wr) => {
-                rr.restoreStateInterpolationFactor = Wr
+              has: ff => "restoreStateInterpolationFactor" in ff,
+              get: ff => ff.restoreStateInterpolationFactor,
+              set: (ff, tf) => {
+                ff.restoreStateInterpolationFactor = tf
               }
             },
-            metadata: Zr
-          }, vW, MW), Zr && Object.defineProperty(rr, Symbol.metadata, {
+            metadata: nf
+          }, Zt, xt), nf && Object.defineProperty(ff, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Zr
+            value: nf
           })
-        })(), rr
+        })(), ff
       })(),
-      Jr = !1;
-    Jr || (Jr = !0, gr.e.AddNodeConstructor("ArcRotateCamera", ((rr, Wr) => () => new Mr(rr, 0, 0, 1, dr.j.Zero(), Wr))), (0, Gr.f)("BABYLON.ArcRotateCamera", Mr))
+      Zf = !1;
+    Zf || (Zf = !0, df.d.AddNodeConstructor("ArcRotateCamera", ((ff, tf) => () => new Gf(ff, 0, 0, 1, Ef.o.Zero(), tf))), (0, yf.d)("BABYLON.ArcRotateCamera", Gf))
   },
-  43378: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => pr
+  43395: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Jf
     });
-    var mr = or(41414),
-      xr = or(41421),
-      Vr = or(41274),
-      Zr = or(41374),
-      dr = or(41405),
-      Rr = or(43383),
-      gr = or(41402),
-      Xr = or(41203),
-      nr = or(41440),
-      Sr = or(41200),
-      Er = or(41230),
-      Br = or(41459),
-      Nr = or(41428),
-      Ur = or(41497);
-    var zr = or(41277);
-    let Dr = !1;
-    let pr = (() => {
-        var rr;
-        let Wr, or, gr, pr, Kr, Lr, lr, Qr, Fr, ar = dr.b,
-          Cr = [],
-          Ar = [],
-          fr = [],
-          wr = [],
-          Or = [],
-          kr = [],
-          hr = [],
-          cr = [],
-          br = [],
-          Gr = [],
-          tr = [],
-          er = [],
-          Ir = [],
-          vr = [],
-          Mr = [];
-        return rr = class extends ar {
-          set boundingBoxSize(rr) {
-            if (this._boundingBoxSize && this._boundingBoxSize.equals(rr)) return;
-            this._boundingBoxSize = rr;
-            const Wr = this.U_();
-            Wr && Wr.markAllMaterialsAsDirty(1)
+    var bf = If(41363),
+      ef = If(41365),
+      Lf = If(41233),
+      nf = If(41332),
+      Ef = If(41360),
+      af = If(43400),
+      df = If(41357),
+      sf = If(41167),
+      Df = If(41379),
+      zf = If(41162),
+      uf = If(41192),
+      Xf = If(41397),
+      of = If(41371),
+      Cf = If(41425);
+    var wf = If(41242);
+    let Uf = !1;
+    let Jf = (() => {
+        var ff;
+        let tf, If, df, Jf, rf, Tf, Of, kf, Kf, lf = Ef.d,
+          Bf = [],
+          Qf = [],
+          Yf = [],
+          Af = [],
+          Sf = [],
+          Vf = [],
+          jf = [],
+          Rf = [],
+          Pf = [],
+          yf = [],
+          mf = [],
+          hf = [],
+          vf = [],
+          Nf = [],
+          Gf = [];
+        return ff = class extends lf {
+          set boundingBoxSize(ff) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(ff)) return;
+            this._boundingBoxSize = ff;
+            const tf = this.pW();
+            tf && tf.markAllMaterialsAsDirty(1)
           }
           get boundingBoxSize() {
             return this._boundingBoxSize
           }
-          set rotationY(rr) {
-            this._rotationY = rr, this.setReflectionTextureMatrix(Zr.b.RotationY(this._rotationY))
+          set rotationY(ff) {
+            this._rotationY = ff, this.setReflectionTextureMatrix(nf.e.RotationY(this._rotationY))
           }
           get rotationY() {
             return this._rotationY
@@ -4330,362 +4324,362 @@ export const modules = {
           get forcedExtension() {
             return this._forcedExtension
           }
-          constructor(rr, Wr) {
-            let or, xr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              Vr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              dr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              gr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              nr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              pr = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
-              Kr = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              Lr = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              lr = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-              Qr = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
-              Fr = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
-              ar = arguments.length > 13 ? arguments[13] : void 0,
-              Jr = arguments.length > 14 ? arguments[14] : void 0;
-            super(Wr), this._delayedOnLoad = (0, mr.k)(this, Cr), this.onLoadObservable = new Xr.e, this.url = (0, mr.k)(this, Ar, void 0), this.boundingBoxPosition = ((0, mr.k)(this, fr), (0, mr.k)(this, wr, Zr.j.Zero())), this._boundingBoxSize = (0, mr.k)(this, Or), this._rotationY = 0, this._files = (0, mr.k)(this, kr, null), this._forcedExtension = ((0, mr.k)(this, hr), (0, mr.k)(this, cr, null)), this._extensions = ((0, mr.k)(this, br), (0, mr.k)(this, Gr, null)), this._textureMatrix = ((0, mr.k)(this, tr), (0, mr.k)(this, er, void 0)), this._textureMatrixRefraction = ((0, mr.k)(this, Ir), (0, mr.k)(this, vr, new Zr.b)), this._format = (0, mr.k)(this, Mr), this._buffer = null, Dr || (Dr = !0, zr.b.prototype._partialLoadFile = function(rr, Wr, or, mr) {
-              let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-              this._loadFile(rr, (rr => {
-                or[Wr] = rr, or._internalCount++, 6 === or._internalCount && mr(or)
-              }), void 0, void 0, !0, ((rr, Wr) => {
-                xr && rr && xr(rr.status + " " + rr.statusText, Wr)
+          constructor(ff, tf) {
+            let If, ef = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              Lf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              Ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              df = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              Df = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              Jf = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              rf = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              Tf = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              Of = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              kf = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              Kf = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              lf = arguments.length > 13 ? arguments[13] : void 0,
+              Zf = arguments.length > 14 ? arguments[14] : void 0;
+            super(tf), this._delayedOnLoad = (0, bf.l)(this, Bf), this.onLoadObservable = new sf.e, this.url = (0, bf.l)(this, Qf, void 0), this.boundingBoxPosition = ((0, bf.l)(this, Yf), (0, bf.l)(this, Af, nf.o.Zero())), this._boundingBoxSize = (0, bf.l)(this, Sf), this._rotationY = 0, this._files = (0, bf.l)(this, Vf, null), this._forcedExtension = ((0, bf.l)(this, jf), (0, bf.l)(this, Rf, null)), this._extensions = ((0, bf.l)(this, Pf), (0, bf.l)(this, yf, null)), this._textureMatrix = ((0, bf.l)(this, mf), (0, bf.l)(this, hf, void 0)), this._textureMatrixRefraction = ((0, bf.l)(this, vf), (0, bf.l)(this, Nf, new nf.e)), this._format = (0, bf.l)(this, Gf), this._buffer = null, Uf || (Uf = !0, wf.e.prototype._partialLoadFile = function(ff, tf, If, bf) {
+              let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(ff, (ff => {
+                If[tf] = ff, If._internalCount++, 6 === If._internalCount && bf(If)
+              }), void 0, void 0, !0, ((ff, tf) => {
+                ef && ff && ef(ff.status + " " + ff.statusText, tf)
               }))
-            }, zr.b.prototype._cascadeLoadFiles = function(rr, Wr, or) {
-              let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-              const xr = [];
-              xr._internalCount = 0;
-              for (let Vr = 0; Vr < 6; Vr++) this._partialLoadFile(or[Vr], Vr, xr, Wr, mr)
-            }, zr.b.prototype._cascadeLoadImgs = function(rr, Wr, or, mr) {
-              let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                Vr = arguments.length > 5 ? arguments[5] : void 0;
-              const Zr = [];
-              Zr._internalCount = 0;
-              for (let dr = 0; dr < 6; dr++) this._partialLoadImg(mr[dr], dr, Zr, rr, Wr, or, xr, Vr)
-            }, zr.b.prototype._partialLoadImg = function(rr, Wr, or, mr, xr, Vr) {
-              let Zr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-                dr = arguments.length > 7 ? arguments[7] : void 0;
-              const Rr = (0, Nr.b)();
-              (0, Br.k)(rr, (rr => {
-                or[Wr] = rr, or._internalCount++, mr && mr.removePendingData(Rr), 6 === or._internalCount && Vr && Vr(xr, or)
-              }), ((rr, Wr) => {
-                mr && mr.removePendingData(Rr), Zr && Zr(rr, Wr)
-              }), mr ? mr.offlineProvider : null, dr), mr && mr.addPendingData(Rr)
-            }, zr.b.prototype.createCubeTextureBase = function(rr, Wr, or, mr) {
-              let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                Vr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-                Zr = arguments.length > 6 ? arguments[6] : void 0,
-                dr = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-                Rr = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-                gr = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-                Xr = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-                nr = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-                Br = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-                Nr = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
-                zr = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
-                Dr = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
-              const pr = nr || new Sr.e(this, 7);
-              pr.isCube = !0, pr.url = rr, pr.generateMipMaps = !mr, pr._lodGenerationScale = gr, pr._lodGenerationOffset = Xr, pr._useSRGBBuffer = !!zr && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!mr), pr !== nr && (pr.label = rr.substring(0, 60)), this._doNotHandleContextLost || (pr._extension = dr, pr._files = or, pr._buffer = Dr);
-              const Kr = rr;
-              this._transformTextureUrl && !nr && (rr = this._transformTextureUrl(rr));
-              const Lr = dr ?? function(rr) {
-                  const Wr = rr.split("?")[0],
-                    or = Wr.lastIndexOf(".");
-                  return or > -1 ? Wr.substring(or).toLowerCase() : ""
-                }(rr),
-                lr = (0, Ur.e)(Lr),
-                Qr = (rr, Wr) => {
-                  pr.dispose(), Vr ? Vr(rr, Wr) : rr && Er.c.Warn(rr)
+            }, wf.e.prototype._cascadeLoadFiles = function(ff, tf, If) {
+              let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const ef = [];
+              ef._internalCount = 0;
+              for (let Lf = 0; Lf < 6; Lf++) this._partialLoadFile(If[Lf], Lf, ef, tf, bf)
+            }, wf.e.prototype._cascadeLoadImgs = function(ff, tf, If, bf) {
+              let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                Lf = arguments.length > 5 ? arguments[5] : void 0;
+              const nf = [];
+              nf._internalCount = 0;
+              for (let Ef = 0; Ef < 6; Ef++) this._partialLoadImg(bf[Ef], Ef, nf, ff, tf, If, ef, Lf)
+            }, wf.e.prototype._partialLoadImg = function(ff, tf, If, bf, ef, Lf) {
+              let nf = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                Ef = arguments.length > 7 ? arguments[7] : void 0;
+              const af = (0, of.b)();
+              (0, Xf.r)(ff, (ff => {
+                If[tf] = ff, If._internalCount++, bf && bf.removePendingData(af), 6 === If._internalCount && Lf && Lf(ef, If)
+              }), ((ff, tf) => {
+                bf && bf.removePendingData(af), nf && nf(ff, tf)
+              }), bf ? bf.offlineProvider : null, Ef), bf && bf.addPendingData(af)
+            }, wf.e.prototype.createCubeTextureBase = function(ff, tf, If, bf) {
+              let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                Lf = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                nf = arguments.length > 6 ? arguments[6] : void 0,
+                Ef = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                af = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                df = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                sf = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                Df = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                Xf = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                of = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                wf = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                Uf = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const Jf = Df || new zf.e(this, 7);
+              Jf.isCube = !0, Jf.url = ff, Jf.generateMipMaps = !bf, Jf._lodGenerationScale = df, Jf._lodGenerationOffset = sf, Jf._useSRGBBuffer = !!wf && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!bf), Jf !== Df && (Jf.label = ff.substring(0, 60)), this._doNotHandleContextLost || (Jf._extension = Ef, Jf._files = If, Jf._buffer = Uf);
+              const rf = ff;
+              this._transformTextureUrl && !Df && (ff = this._transformTextureUrl(ff));
+              const Tf = Ef ?? function(ff) {
+                  const tf = ff.split("?")[0],
+                    If = tf.lastIndexOf(".");
+                  return If > -1 ? tf.substring(If).toLowerCase() : ""
+                }(ff),
+                Of = (0, Cf.e)(Tf),
+                kf = (ff, tf) => {
+                  Jf.dispose(), Lf ? Lf(ff, tf) : ff && uf.c.Warn(ff)
                 },
-                Fr = (Vr, nr) => {
-                  rr === Kr ? Vr && Qr(Vr.status + " " + Vr.statusText, nr) : (Er.c.Warn(`Failed to load ${rr}, falling back to the ${Kr}`), this.createCubeTextureBase(Kr, Wr, or, !!mr, xr, Qr, Zr, dr, Rr, gr, Xr, pr, Br, Nr, zr, Dr))
+                Kf = (Lf, Df) => {
+                  ff === rf ? Lf && kf(Lf.status + " " + Lf.statusText, Df) : (uf.c.Warn(`Failed to load ${ff}, falling back to the ${rf}`), this.createCubeTextureBase(rf, tf, If, !!bf, ef, kf, nf, Ef, af, df, sf, Jf, Xf, of, wf, Uf))
                 };
-              if (lr) lr.then((mr => {
-                const Vr = rr => {
-                  Br && Br(pr, rr), mr.loadCubeData(rr, pr, Rr, xr, ((rr, Wr) => {
-                    Qr(rr, Wr)
+              if (Of) Of.then((bf => {
+                const Lf = ff => {
+                  Xf && Xf(Jf, ff), bf.loadCubeData(ff, Jf, af, ef, ((ff, tf) => {
+                    kf(ff, tf)
                   }))
                 };
-                Dr ? Vr(Dr) : or && 6 === or.length ? mr.supportCascades ? this._cascadeLoadFiles(Wr, (rr => Vr(rr.map((rr => new Uint8Array(rr))))), or, Qr) : Qr("Textures type does not support cascades.") : this._loadFile(rr, (rr => Vr(new Uint8Array(rr))), void 0, Wr ? Wr.offlineProvider || null : void 0, !0, Fr)
+                Uf ? Lf(Uf) : If && 6 === If.length ? bf.supportCascades ? this._cascadeLoadFiles(tf, (ff => Lf(ff.map((ff => new Uint8Array(ff))))), If, kf) : kf("Textures type does not support cascades.") : this._loadFile(ff, (ff => Lf(new Uint8Array(ff))), void 0, tf ? tf.offlineProvider || null : void 0, !0, Kf)
               }));
               else {
-                if (!or || 0 === or.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
-                this._cascadeLoadImgs(Wr, pr, ((rr, Wr) => {
-                  Nr && Nr(rr, Wr)
-                }), or, Qr)
+                if (!If || 0 === If.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(tf, Jf, ((ff, tf) => {
+                  of && of(ff, tf)
+                }), If, kf)
               }
-              return this._internalTexturesCache.push(pr), pr
-            }), this.name = rr, this.url = rr, this._noMipmap = Vr, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = Zr.b.Identity(), this.coordinatesMode = Rr.h.CUBIC_MODE;
-            let qr = null;
-            null === xr || Array.isArray(xr) ? (this._noMipmap = Vr, this._format = pr, this._createPolynomials = lr, or = xr, this._loaderOptions = ar, this._useSRGBBuffer = Jr, this._lodScale = Qr, this._lodOffset = Fr) : (or = xr.extensions ?? null, this._noMipmap = xr.noMipmap ?? !1, dr = xr.files ?? null, qr = xr.buffer ?? null, this._format = xr.format ?? 5, Kr = xr.prefiltered ?? !1, Lr = xr.forcedExtension ?? null, this._createPolynomials = xr.createPolynomials ?? !1, this._lodScale = xr.lodScale ?? .8, this._lodOffset = xr.lodOffset ?? 0, this._loaderOptions = xr.loaderOptions, this._useSRGBBuffer = xr.useSRGBBuffer, this._sphericalPolynomialTargetSize = xr.sphericalPolynomialTargetSize ?? 0, gr = xr.onLoad ?? null, nr = xr.onError ?? null), (rr || dr) && this.updateURL(rr, Lr, gr, Kr, nr, or, this.U_()?.useDelayedTextureLoading, dr, qr)
+              return this._internalTexturesCache.push(Jf), Jf
+            }), this.name = ff, this.url = ff, this._noMipmap = Lf, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = nf.e.Identity(), this.coordinatesMode = af.d.CUBIC_MODE;
+            let xf = null;
+            null === ef || Array.isArray(ef) ? (this._noMipmap = Lf, this._format = Jf, this._createPolynomials = Of, If = ef, this._loaderOptions = lf, this._useSRGBBuffer = Zf, this._lodScale = kf, this._lodOffset = Kf) : (If = ef.extensions ?? null, this._noMipmap = ef.noMipmap ?? !1, Ef = ef.files ?? null, xf = ef.buffer ?? null, this._format = ef.format ?? 5, rf = ef.prefiltered ?? !1, Tf = ef.forcedExtension ?? null, this._createPolynomials = ef.createPolynomials ?? !1, this._lodScale = ef.lodScale ?? .8, this._lodOffset = ef.lodOffset ?? 0, this._loaderOptions = ef.loaderOptions, this._useSRGBBuffer = ef.useSRGBBuffer, this._sphericalPolynomialTargetSize = ef.sphericalPolynomialTargetSize ?? 0, df = ef.onLoad ?? null, Df = ef.onError ?? null), (ff || Ef) && this.updateURL(ff, Tf, df, rf, Df, If, this.pW()?.useDelayedTextureLoading, Ef, xf)
           }
           getClassName() {
             return "CubeTexture"
           }
-          updateURL(rr) {
-            let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              Vr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              Zr = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-              dr = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              Rr = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-            this.name && !this.name.startsWith("data:") || (this.name = rr), this.url = rr, Wr && (this._forcedExtension = Wr);
-            const gr = rr.lastIndexOf("."),
-              Xr = Wr || (gr > -1 ? rr.substring(gr).toLowerCase() : ""),
-              nr = 0 === Xr.indexOf(".dds"),
-              Sr = 0 === Xr.indexOf(".env"),
-              Er = 0 === Xr.indexOf(".basis");
-            if (Sr ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = mr, mr && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), dr) this._files = dr;
-            else if (Er || Sr || nr || Vr || (Vr = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, Vr) {
-              for (let Wr = 0; Wr < Vr.length; Wr++) this._files.push(rr + Vr[Wr]);
-              this._extensions = Vr
+          updateURL(ff) {
+            let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              Lf = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              nf = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              Ef = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              af = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = ff), this.url = ff, tf && (this._forcedExtension = tf);
+            const df = ff.lastIndexOf("."),
+              sf = tf || (df > -1 ? ff.substring(df).toLowerCase() : ""),
+              Df = 0 === sf.indexOf(".dds"),
+              zf = 0 === sf.indexOf(".env"),
+              uf = 0 === sf.indexOf(".basis");
+            if (zf ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = bf, bf && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), Ef) this._files = Ef;
+            else if (uf || zf || Df || Lf || (Lf = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, Lf) {
+              for (let tf = 0; tf < Lf.length; tf++) this._files.push(ff + Lf[tf]);
+              this._extensions = Lf
             }
-            this._buffer = Rr, Zr ? (this.delayLoadState = 4, this._delayedOnLoad = or, this._delayedOnError = xr) : this._loadTexture(or, xr)
+            this._buffer = af, nf ? (this.delayLoadState = 4, this._delayedOnLoad = If, this._delayedOnError = ef) : this._loadTexture(If, ef)
           }
-          delayLoad(rr) {
-            4 === this.delayLoadState && (rr && (this._forcedExtension = rr), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          delayLoad(ff) {
+            4 === this.delayLoadState && (ff && (this._forcedExtension = ff), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
           }
           getReflectionTextureMatrix() {
             return this._textureMatrix
           }
-          setReflectionTextureMatrix(rr) {
-            if (rr.updateFlag === this._textureMatrix.updateFlag) return;
-            if (rr.isIdentity() !== this._textureMatrix.isIdentity() && this.U_()?.markAllMaterialsAsDirty(1, (rr => -1 !== rr.getActiveTextures().indexOf(this))), this._textureMatrix = rr, !this.U_()?.useRightHandedSystem) return;
-            const Wr = Zr.h.uC[0],
-              or = Zr.h.Quaternion[0],
-              mr = Zr.h.uC[1];
-            this._textureMatrix.decompose(Wr, or, mr), or.z *= -1, or.w *= -1, Zr.b.ComposeToRef(Wr, or, mr, this._textureMatrixRefraction)
+          setReflectionTextureMatrix(ff) {
+            if (ff.updateFlag === this._textureMatrix.updateFlag) return;
+            if (ff.isIdentity() !== this._textureMatrix.isIdentity() && this.pW()?.markAllMaterialsAsDirty(1, (ff => -1 !== ff.getActiveTextures().indexOf(this))), this._textureMatrix = ff, !this.pW()?.useRightHandedSystem) return;
+            const tf = nf.l.Wk[0],
+              If = nf.l.Quaternion[0],
+              bf = nf.l.Wk[1];
+            this._textureMatrix.decompose(tf, If, bf), If.z *= -1, If.w *= -1, nf.e.ComposeToRef(tf, If, bf, this._textureMatrixRefraction)
           }
           getRefractionTextureMatrix() {
-            return this.U_()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+            return this.pW()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
           }
           _loadTexture() {
-            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            const or = this.U_(),
-              mr = this._texture;
+            let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const If = this.pW(),
+              bf = this._texture;
             this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
-            const xr = () => {
-                this.onLoadObservable.notifyObservers(this), mr && (mr.dispose(), this.U_()?.markAllMaterialsAsDirty(1)), rr && rr()
+            const ef = () => {
+                this.onLoadObservable.notifyObservers(this), bf && (bf.dispose(), this.pW()?.markAllMaterialsAsDirty(1)), ff && ff()
               },
-              Zr = (rr, or) => {
+              nf = (ff, If) => {
                 this._loadingError = !0, this._errorObject = {
-                  message: rr,
-                  exception: or
-                }, Wr && Wr(rr, or), Rr.h.OnTextureLoadErrorObservable.notifyObservers(this)
+                  message: ff,
+                  exception: If
+                }, tf && tf(ff, If), af.d.OnTextureLoadErrorObservable.notifyObservers(this)
               };
-            this._texture ? this._texture.isReady ? Vr.c.SetImmediate((() => xr())) : this._texture.onLoadedObservable.add((() => xr())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, or, this._lodScale, this._lodOffset, rr, Zr, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, or, this._files, this._noMipmap, rr, Zr, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+            this._texture ? this._texture.isReady ? Lf.e.SetImmediate((() => ef())) : this._texture.onLoadedObservable.add((() => ef())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, If, this._lodScale, this._lodOffset, ff, nf, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, If, this._files, this._noMipmap, ff, nf, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
           }
           clone() {
-            let Wr = 0;
-            const or = this.irradianceTexture,
-              mr = nr.c.Clone((() => {
-                const or = new rr(this.url, this.U_() || this._getEngine(), this._extensions, this._noMipmap, this._files);
-                return Wr = or.uniqueId, or
+            let tf = 0;
+            const If = this.irradianceTexture,
+              bf = Df.e.Clone((() => {
+                const If = new ff(this.url, this.pW() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return tf = If.uniqueId, If
               }), this);
-            return mr.uniqueId = Wr, or && !this.irradianceTexture && (this.irradianceTexture = or), mr
+            return bf.uniqueId = tf, If && !this.irradianceTexture && (this.irradianceTexture = If), bf
           }
         }, (() => {
-          const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(ar[Symbol.metadata] ?? null) : void 0;
-          Wr = [(0, xr.G)()], or = [(0, xr.D)()], gr = [(0, xr.D)()], pr = [(0, xr.G)("rotationY")], Kr = [(0, xr.G)("files")], Lr = [(0, xr.G)("forcedExtension")], lr = [(0, xr.G)("extensions")], Qr = [(0, xr.r)("textureMatrix")], Fr = [(0, xr.r)("textureMatrixRefraction")], (0, mr.g)(rr, null, gr, {
+          const Lf = "function" === typeof Symbol && Symbol.metadata ? Object.create(lf[Symbol.metadata] ?? null) : void 0;
+          tf = [(0, ef.J)()], If = [(0, ef.I)()], df = [(0, ef.I)()], Jf = [(0, ef.J)("rotationY")], rf = [(0, ef.J)("files")], Tf = [(0, ef.J)("forcedExtension")], Of = [(0, ef.J)("extensions")], kf = [(0, ef.s)("textureMatrix")], Kf = [(0, ef.s)("textureMatrixRefraction")], (0, bf.j)(ff, null, df, {
             kind: "getter",
             name: "boundingBoxSize",
             static: !1,
             private: !1,
             access: {
-              has: rr => "boundingBoxSize" in rr,
-              get: rr => rr.boundingBoxSize
+              has: ff => "boundingBoxSize" in ff,
+              get: ff => ff.boundingBoxSize
             },
-            metadata: Vr
-          }, null, Cr), (0, mr.g)(rr, null, pr, {
+            metadata: Lf
+          }, null, Bf), (0, bf.j)(ff, null, Jf, {
             kind: "setter",
             name: "rotationY",
             static: !1,
             private: !1,
             access: {
-              has: rr => "rotationY" in rr,
-              set: (rr, Wr) => {
-                rr.rotationY = Wr
+              has: ff => "rotationY" in ff,
+              set: (ff, tf) => {
+                ff.rotationY = tf
               }
             },
-            metadata: Vr
-          }, null, Cr), (0, mr.g)(null, null, Wr, {
+            metadata: Lf
+          }, null, Bf), (0, bf.j)(null, null, tf, {
             kind: "field",
             name: "url",
             static: !1,
             private: !1,
             access: {
-              has: rr => "url" in rr,
-              get: rr => rr.url,
-              set: (rr, Wr) => {
-                rr.url = Wr
+              has: ff => "url" in ff,
+              get: ff => ff.url,
+              set: (ff, tf) => {
+                ff.url = tf
               }
             },
-            metadata: Vr
-          }, Ar, fr), (0, mr.g)(null, null, or, {
+            metadata: Lf
+          }, Qf, Yf), (0, bf.j)(null, null, If, {
             kind: "field",
             name: "boundingBoxPosition",
             static: !1,
             private: !1,
             access: {
-              has: rr => "boundingBoxPosition" in rr,
-              get: rr => rr.boundingBoxPosition,
-              set: (rr, Wr) => {
-                rr.boundingBoxPosition = Wr
+              has: ff => "boundingBoxPosition" in ff,
+              get: ff => ff.boundingBoxPosition,
+              set: (ff, tf) => {
+                ff.boundingBoxPosition = tf
               }
             },
-            metadata: Vr
-          }, wr, Or), (0, mr.g)(null, null, Kr, {
+            metadata: Lf
+          }, Af, Sf), (0, bf.j)(null, null, rf, {
             kind: "field",
             name: "_files",
             static: !1,
             private: !1,
             access: {
-              has: rr => "_files" in rr,
-              get: rr => rr._files,
-              set: (rr, Wr) => {
-                rr._files = Wr
+              has: ff => "_files" in ff,
+              get: ff => ff._files,
+              set: (ff, tf) => {
+                ff._files = tf
               }
             },
-            metadata: Vr
-          }, kr, hr), (0, mr.g)(null, null, Lr, {
+            metadata: Lf
+          }, Vf, jf), (0, bf.j)(null, null, Tf, {
             kind: "field",
             name: "_forcedExtension",
             static: !1,
             private: !1,
             access: {
-              has: rr => "_forcedExtension" in rr,
-              get: rr => rr._forcedExtension,
-              set: (rr, Wr) => {
-                rr._forcedExtension = Wr
+              has: ff => "_forcedExtension" in ff,
+              get: ff => ff._forcedExtension,
+              set: (ff, tf) => {
+                ff._forcedExtension = tf
               }
             },
-            metadata: Vr
-          }, cr, br), (0, mr.g)(null, null, lr, {
+            metadata: Lf
+          }, Rf, Pf), (0, bf.j)(null, null, Of, {
             kind: "field",
             name: "_extensions",
             static: !1,
             private: !1,
             access: {
-              has: rr => "_extensions" in rr,
-              get: rr => rr._extensions,
-              set: (rr, Wr) => {
-                rr._extensions = Wr
+              has: ff => "_extensions" in ff,
+              get: ff => ff._extensions,
+              set: (ff, tf) => {
+                ff._extensions = tf
               }
             },
-            metadata: Vr
-          }, Gr, tr), (0, mr.g)(null, null, Qr, {
+            metadata: Lf
+          }, yf, mf), (0, bf.j)(null, null, kf, {
             kind: "field",
             name: "_textureMatrix",
             static: !1,
             private: !1,
             access: {
-              has: rr => "_textureMatrix" in rr,
-              get: rr => rr._textureMatrix,
-              set: (rr, Wr) => {
-                rr._textureMatrix = Wr
+              has: ff => "_textureMatrix" in ff,
+              get: ff => ff._textureMatrix,
+              set: (ff, tf) => {
+                ff._textureMatrix = tf
               }
             },
-            metadata: Vr
-          }, er, Ir), (0, mr.g)(null, null, Fr, {
+            metadata: Lf
+          }, hf, vf), (0, bf.j)(null, null, Kf, {
             kind: "field",
             name: "_textureMatrixRefraction",
             static: !1,
             private: !1,
             access: {
-              has: rr => "_textureMatrixRefraction" in rr,
-              get: rr => rr._textureMatrixRefraction,
-              set: (rr, Wr) => {
-                rr._textureMatrixRefraction = Wr
+              has: ff => "_textureMatrixRefraction" in ff,
+              get: ff => ff._textureMatrixRefraction,
+              set: (ff, tf) => {
+                ff._textureMatrixRefraction = tf
               }
             },
-            metadata: Vr
-          }, vr, Mr), Vr && Object.defineProperty(rr, Symbol.metadata, {
+            metadata: Lf
+          }, Nf, Gf), Lf && Object.defineProperty(ff, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Vr
+            value: Lf
           })
-        })(), rr
+        })(), ff
       })(),
-      Kr = !1;
+      rf = !1;
 
-    function Lr(rr, Wr, or) {
-      let mr = "";
-      for (const xr of rr) mr += xr;
-      return new pr(mr, Wr, null, or, rr)
+    function Tf(ff, tf, If) {
+      let bf = "";
+      for (const ef of ff) bf += ef;
+      return new Jf(bf, tf, null, If, ff)
     }
 
-    function lr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        mr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const xr = Wr.useDelayedTextureLoading;
-      Wr.useDelayedTextureLoading = !1;
-      const Vr = new pr(rr, Wr, null, !1, null, null, null, void 0, !0, or, mr);
-      return Wr.useDelayedTextureLoading = xr, Vr
+    function Of(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        bf = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const ef = tf.useDelayedTextureLoading;
+      tf.useDelayedTextureLoading = !1;
+      const Lf = new Jf(ff, tf, null, !1, null, null, null, void 0, !0, If, bf);
+      return tf.useDelayedTextureLoading = ef, Lf
     }
 
-    function Qr(rr, Wr, or) {
-      const mr = nr.c.Parse((() => {
-        let mr = !1;
-        return rr.prefiltered && (mr = rr.prefiltered), new pr(or + (rr.url ?? rr.name), Wr, rr.extensions, !1, rr.files || null, null, null, void 0, mr, rr.forcedExtension)
-      }), rr, Wr);
-      if (rr.boundingBoxPosition && (mr.boundingBoxPosition = Zr.j.FromArray(rr.boundingBoxPosition)), rr.boundingBoxSize && (mr.boundingBoxSize = Zr.j.FromArray(rr.boundingBoxSize)), rr.animations)
-        for (let xr = 0; xr < rr.animations.length; xr++) {
-          const Wr = rr.animations[xr],
-            or = (0, gr.d)("BABYLON.Animation");
-          or && mr.animations.push(or.Parse(Wr))
+    function kf(ff, tf, If) {
+      const bf = Df.e.Parse((() => {
+        let bf = !1;
+        return ff.prefiltered && (bf = ff.prefiltered), new Jf(If + (ff.url ?? ff.name), tf, ff.extensions, !1, ff.files || null, null, null, void 0, bf, ff.forcedExtension)
+      }), ff, tf);
+      if (ff.boundingBoxPosition && (bf.boundingBoxPosition = nf.o.FromArray(ff.boundingBoxPosition)), ff.boundingBoxSize && (bf.boundingBoxSize = nf.o.FromArray(ff.boundingBoxSize)), ff.animations)
+        for (let ef = 0; ef < ff.animations.length; ef++) {
+          const tf = ff.animations[ef],
+            If = (0, df.b)("BABYLON.Animation");
+          If && bf.animations.push(If.Parse(tf))
         }
-      return mr
+      return bf
     }
-    Kr || (Kr = !0, pr.CreateFromImages = Lr, pr.CreateFromPrefilteredData = lr, pr.Parse = Qr, Rr.h._CubeTextureParser = Qr, (0, gr.f)("BABYLON.CubeTexture", pr))
+    rf || (rf = !0, Jf.CreateFromImages = Tf, Jf.CreateFromPrefilteredData = Of, Jf.Parse = kf, af.d._CubeTextureParser = kf, (0, df.d)("BABYLON.CubeTexture", Jf))
   },
-  43422: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => gr
+  43440: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => df
     });
-    var mr = or(41230),
-      xr = or(43383),
-      Vr = or(41317),
-      Zr = or(41214),
-      dr = or(41200);
-    let Rr = !1;
-    class gr extends xr.h {
-      constructor(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          gr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          Xr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
-          nr = arguments.length > 6 ? arguments[6] : void 0;
-        const Sr = !or || or._isScene;
-        super(null, Sr ? or : or?.xx, Sr ? !mr : or, nr, gr, void 0, void 0, void 0, void 0, Xr), Rr || (Rr = !0, Zr.ThinEngine.prototype.createDynamicTexture = function(rr, Wr, or, mr) {
-          const xr = new dr.e(this, 4);
-          return xr.baseWidth = rr, xr.baseHeight = Wr, or && (rr = this.needPOTTextures ? (0, Vr.d)(rr, this._caps.maxTextureSize) : rr, Wr = this.needPOTTextures ? (0, Vr.d)(Wr, this._caps.maxTextureSize) : Wr), xr.width = rr, xr.height = Wr, xr.isReady = !1, xr.generateMipMaps = or, xr.samplingMode = mr, this.updateTextureSamplingMode(mr, xr), this._internalTexturesCache.push(xr), xr
-        }, Zr.ThinEngine.prototype.updateDynamicTexture = function(rr, Wr, or) {
-          let mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-            xr = arguments.length > 4 ? arguments[4] : void 0,
-            Vr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-          if (!rr) return;
-          const Zr = this._gl,
-            dr = Zr.TEXTURE_2D,
-            Rr = this._bindTextureDirectly(dr, rr, !0, Vr);
-          this._unpackFlipY(void 0 === or ? rr.invertY : or), mr && Zr.pixelStorei(Zr.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
-          const gr = this._getWebGLTextureType(rr.type),
-            Xr = this._getInternalFormat(xr || rr.format),
-            nr = this._getRGBABufferInternalSizedFormat(rr.type, Xr);
-          Zr.texImage2D(dr, 0, nr, Xr, gr, Wr), rr.generateMipMaps && Zr.generateMipmap(dr), Rr || this._bindTextureDirectly(dr, null), mr && Zr.pixelStorei(Zr.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), xr && (rr.format = xr), rr._dynamicTextureSource = Wr, rr._premulAlpha = mr, rr.invertY = or || !1, rr.isReady = !0
-        }), this.name = rr, this.wrapU = xr.h.CLAMP_ADDRESSMODE, this.wrapV = xr.h.CLAMP_ADDRESSMODE, this._generateMipMaps = mr;
-        const Er = this._getEngine();
-        if (!Er) return;
-        if (Wr.getContext) this._canvas = Wr, this._ownCanvas = !1, this._texture = Er.createDynamicTexture(this._canvas.width, this._canvas.height, mr, gr);
+    var bf = If(41192),
+      ef = If(43400),
+      Lf = If(41290),
+      nf = If(41184),
+      Ef = If(41162);
+    let af = !1;
+    class df extends ef.d {
+      constructor(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          df = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          sf = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          Df = arguments.length > 6 ? arguments[6] : void 0;
+        const zf = !If || If._isScene;
+        super(null, zf ? If : If?.ED, zf ? !bf : If, Df, df, void 0, void 0, void 0, void 0, sf), af || (af = !0, nf.ThinEngine.prototype.createDynamicTexture = function(ff, tf, If, bf) {
+          const ef = new Ef.e(this, 4);
+          return ef.baseWidth = ff, ef.baseHeight = tf, If && (ff = this.needPOTTextures ? (0, Lf.d)(ff, this._caps.maxTextureSize) : ff, tf = this.needPOTTextures ? (0, Lf.d)(tf, this._caps.maxTextureSize) : tf), ef.width = ff, ef.height = tf, ef.isReady = !1, ef.generateMipMaps = If, ef.samplingMode = bf, this.updateTextureSamplingMode(bf, ef), this._internalTexturesCache.push(ef), ef
+        }, nf.ThinEngine.prototype.updateDynamicTexture = function(ff, tf, If) {
+          let bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            ef = arguments.length > 4 ? arguments[4] : void 0,
+            Lf = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!ff) return;
+          const nf = this._gl,
+            Ef = nf.TEXTURE_2D,
+            af = this._bindTextureDirectly(Ef, ff, !0, Lf);
+          this._unpackFlipY(void 0 === If ? ff.invertY : If), bf && nf.pixelStorei(nf.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const df = this._getWebGLTextureType(ff.type),
+            sf = this._getInternalFormat(ef || ff.format),
+            Df = this._getRGBABufferInternalSizedFormat(ff.type, sf);
+          nf.texImage2D(Ef, 0, Df, sf, df, tf), ff.generateMipMaps && nf.generateMipmap(Ef), af || this._bindTextureDirectly(Ef, null), bf && nf.pixelStorei(nf.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), ef && (ff.format = ef), ff._dynamicTextureSource = tf, ff._premulAlpha = bf, ff.invertY = If || !1, ff.isReady = !0
+        }), this.name = ff, this.wrapU = ef.d.CLAMP_ADDRESSMODE, this.wrapV = ef.d.CLAMP_ADDRESSMODE, this._generateMipMaps = bf;
+        const uf = this._getEngine();
+        if (!uf) return;
+        if (tf.getContext) this._canvas = tf, this._ownCanvas = !1, this._texture = uf.createDynamicTexture(this._canvas.width, this._canvas.height, bf, df);
         else {
-          this._canvas = Er.createCanvas(1, 1), this._ownCanvas = !0;
-          const rr = Wr;
-          rr.width || 0 === rr.width ? this._texture = Er.createDynamicTexture(rr.width, rr.height, mr, gr) : this._texture = Er.createDynamicTexture(Wr, Wr, mr, gr)
+          this._canvas = uf.createCanvas(1, 1), this._ownCanvas = !0;
+          const ff = tf;
+          ff.width || 0 === ff.width ? this._texture = uf.createDynamicTexture(ff.width, ff.height, bf, df) : this._texture = uf.createDynamicTexture(tf, tf, bf, df)
         }
-        const Br = this.getSize();
-        this._canvas.width !== Br.width && (this._canvas.width = Br.width), this._canvas.height !== Br.height && (this._canvas.height = Br.height), this._context = this._canvas.getContext("2d")
+        const Xf = this.getSize();
+        this._canvas.width !== Xf.width && (this._canvas.width = Xf.width), this._canvas.height !== Xf.height && (this._canvas.height = Xf.height), this._context = this._canvas.getContext("2d")
       }
       getClassName() {
         return "DynamicTexture"
@@ -4693,126 +4687,126 @@ export const modules = {
       get canRescale() {
         return !0
       }
-      _recreate(rr) {
-        this._canvas.width = rr.width, this._canvas.height = rr.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(rr.width, rr.height, this._generateMipMaps, this.samplingMode)
+      _recreate(ff) {
+        this._canvas.width = ff.width, this._canvas.height = ff.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(ff.width, ff.height, this._generateMipMaps, this.samplingMode)
       }
-      scale(rr) {
-        const Wr = this.getSize();
-        Wr.width *= rr, Wr.height *= rr, this._recreate(Wr)
+      scale(ff) {
+        const tf = this.getSize();
+        tf.width *= ff, tf.height *= ff, this._recreate(tf)
       }
-      scaleTo(rr, Wr) {
-        const or = this.getSize();
-        or.width = rr, or.height = Wr, this._recreate(or)
+      scaleTo(ff, tf) {
+        const If = this.getSize();
+        If.width = ff, If.height = tf, this._recreate(If)
       }
       getContext() {
         return this._context
       }
-      clear(rr) {
-        const Wr = this.getSize();
-        rr && (this._context.fillStyle = rr), this._context.clearRect(0, 0, Wr.width, Wr.height)
+      clear(ff) {
+        const tf = this.getSize();
+        ff && (this._context.fillStyle = ff), this._context.clearRect(0, 0, tf.width, tf.height)
       }
-      update(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === rr || rr, Wr, this._format || void 0, void 0, or)
+      update(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === ff || ff, tf, this._format || void 0, void 0, If)
       }
-      drawText(rr, Wr, or, mr, xr, Vr, Zr) {
-        let dr = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const Rr = this.getSize();
-        if (Vr && (this._context.fillStyle = Vr, this._context.fillRect(0, 0, Rr.width, Rr.height)), this._context.font = mr, null === Wr || void 0 === Wr) {
-          const or = this._context.measureText(rr);
-          Wr = (Rr.width - or.width) / 2
+      drawText(ff, tf, If, bf, ef, Lf, nf) {
+        let Ef = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const af = this.getSize();
+        if (Lf && (this._context.fillStyle = Lf, this._context.fillRect(0, 0, af.width, af.height)), this._context.font = bf, null === tf || void 0 === tf) {
+          const If = this._context.measureText(ff);
+          tf = (af.width - If.width) / 2
         }
-        if (null === or || void 0 === or) {
-          const rr = parseInt(mr.replace(/\D/g, ""));
-          or = Rr.height / 2 + rr / 3.65
+        if (null === If || void 0 === If) {
+          const ff = parseInt(bf.replace(/\D/g, ""));
+          If = af.height / 2 + ff / 3.65
         }
-        this._context.fillStyle = xr || "", this._context.fillText(rr, Wr, or), dr && this.update(Zr)
+        this._context.fillStyle = ef || "", this._context.fillText(ff, tf, If), Ef && this.update(nf)
       }
       dispose() {
         super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
       }
       clone() {
-        const rr = this.U_();
-        if (!rr) return this;
-        const Wr = this.getSize(),
-          or = new gr(this.name, Wr, rr, this._generateMipMaps);
-        return or.hasAlpha = this.hasAlpha, or.level = this.level, or.wrapU = this.wrapU, or.wrapV = this.wrapV, or
+        const ff = this.pW();
+        if (!ff) return this;
+        const tf = this.getSize(),
+          If = new df(this.name, tf, ff, this._generateMipMaps);
+        return If.hasAlpha = this.hasAlpha, If.level = this.level, If.wrapU = this.wrapU, If.wrapV = this.wrapV, If
       }
       serialize() {
-        const rr = this.U_();
-        rr && !rr.isReady() && mr.c.Warn("The scene must be ready before serializing the dynamic texture");
-        const Wr = super.serialize();
-        return gr._IsCanvasElement(this._canvas) && (Wr.base64String = this._canvas.toDataURL()), Wr.invertY = this._invertY, Wr.samplingMode = this.samplingMode, Wr
+        const ff = this.pW();
+        ff && !ff.isReady() && bf.c.Warn("The scene must be ready before serializing the dynamic texture");
+        const tf = super.serialize();
+        return df._IsCanvasElement(this._canvas) && (tf.base64String = this._canvas.toDataURL()), tf.invertY = this._invertY, tf.samplingMode = this.samplingMode, tf
       }
-      static _IsCanvasElement(rr) {
-        return void 0 !== rr.toDataURL
+      static _IsCanvasElement(ff) {
+        return void 0 !== ff.toDataURL
       }
       _rebuild() {
         this.update()
       }
     }
   },
-  43401: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr
+  43411: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => ef
     });
-    var mr = or(43383);
-    class xr extends mr.h {
+    var bf = If(43400);
+    class ef extends bf.d {
       get depth() {
         return this._depth
       }
-      constructor(rr, Wr, or, xr, Vr, Zr) {
-        let dr = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          Rr = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          gr = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : mr.h.TRILINEAR_SAMPLINGMODE,
-          Xr = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          nr = arguments.length > 10 ? arguments[10] : void 0,
-          Sr = arguments.length > 11 ? arguments[11] : void 0;
-        super(null, Zr, !dr, Rr), this.format = Vr, this._texture = Zr.pD().createRawTexture2DArray(rr, Wr, or, xr, Vr, dr, Rr, gr, null, Xr, nr ?? 0, Sr), this._depth = xr, this.is2DArray = !0
+      constructor(ff, tf, If, ef, Lf, nf) {
+        let Ef = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          af = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          df = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : bf.d.TRILINEAR_SAMPLINGMODE,
+          sf = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          Df = arguments.length > 10 ? arguments[10] : void 0,
+          zf = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, nf, !Ef, af), this.format = Lf, this._texture = nf.mC().createRawTexture2DArray(ff, tf, If, ef, Lf, Ef, af, df, null, sf, Df ?? 0, zf), this._depth = ef, this.is2DArray = !0
       }
-      update(rr) {
-        this.updateMipLevel(rr, 0)
+      update(ff) {
+        this.updateMipLevel(ff, 0)
       }
-      updateMipLevel(rr, Wr) {
-        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, rr, this._texture.format, this._texture.invertY, null, this._texture.type, Wr)
+      updateMipLevel(ff, tf) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, ff, this._texture.format, this._texture.invertY, null, this._texture.type, tf)
       }
-      static CreateRGBATexture(rr, Wr, or, mr, Vr) {
-        return new xr(rr, Wr, or, mr, 5, Vr, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      static CreateRGBATexture(ff, tf, If, bf, Lf) {
+        return new ef(ff, tf, If, bf, 5, Lf, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
       }
     }
   },
-  43386: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr.h
+  43402: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf.d
     });
-    var mr = or(43383);
-    (0, mr.e)()
+    var bf = If(43400);
+    (0, bf.b)()
   },
-  43395: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr.b
+  43406: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf.d
     });
-    var mr = or(41761);
-    (0, mr.e)()
+    var bf = If(41706);
+    (0, bf.e)()
   },
-  43359: (rr, Wr, or) => {
-    (0, or(41842).c)()
+  43376: (ff, tf, If) => {
+    (0, If(41783).f)()
   },
-  43411: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr.e
+  43428: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf.d
     });
-    var mr = or(41794);
-    (0, mr.f)()
+    var bf = If(41739);
+    (0, bf.g)()
   },
-  42484: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr.e
+  42459: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf.d
     });
-    var mr = or(41828);
-    (0, mr.d)()
+    var bf = If(41773);
+    (0, bf.b)()
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

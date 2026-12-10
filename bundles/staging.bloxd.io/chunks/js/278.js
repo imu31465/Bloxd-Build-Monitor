@@ -1,315 +1,315 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  41982: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr,
-      h: () => xr
+  41953: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => bf,
+      e: () => ef
     });
-    const mr = "The world isn't loaded, so no blocks can be seen.",
-      xr = "The world isn't loaded, so nothing in it can be seen."
+    const bf = "The world isn't loaded, so no blocks can be seen.",
+      ef = "The world isn't loaded, so nothing in it can be seen."
   },
-  42003: (rr, Wr, or) => {
-    function mr(rr) {
-      return !(!rr.lobbyLeaderboardInfo && !rr.lobbyManage)
+  41971: (ff, tf, If) => {
+    function bf(ff) {
+      return !(!ff.lobbyLeaderboardInfo && !ff.lobbyManage)
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      c: () => bf
     })
   },
-  41932: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Nr,
-      g: () => pr,
-      i: () => Dr,
-      l: () => Ur
+  41891: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => of,
+      e: () => Jf,
+      i: () => Uf,
+      k: () => Cf
     });
-    var mr = or(25),
-      xr = or(41939),
-      Vr = or(39879),
-      Zr = or(41947),
-      dr = or(41926),
-      Rr = or(41956),
-      gr = or(41967);
+    var bf = If(28),
+      ef = If(41900),
+      Lf = If(39900),
+      nf = If(41904),
+      Ef = If(41884),
+      af = If(41908),
+      df = If(41923);
 
-    function Xr(rr) {
-      var Wr, or;
-      const mr = (0, Vr.i)();
-      return mr ? null === (Wr = (0, xr.c)(mr.api, rr[0], rr[1], rr[2])) || void 0 === Wr || null === (or = Wr.persisted) || void 0 === or ? void 0 : or.shared : void 0
+    function sf(ff) {
+      var tf, If;
+      const bf = (0, Lf.i)();
+      return bf ? null === (tf = (0, ef.b)(bf.api, ff[0], ff[1], ff[2])) || void 0 === tf || null === (If = tf.persisted) || void 0 === If ? void 0 : If.shared : void 0
     }
 
-    function nr(rr) {
-      return `${rr[0]},${rr[1]},${rr[2]}`
+    function Df(ff) {
+      return `${ff[0]},${ff[1]},${ff[2]}`
     }
-    const Sr = new Map;
-    let Er = null,
-      Br = 0;
+    const zf = new Map;
+    let uf = null,
+      Xf = 0;
 
-    function Nr() {
-      return Br
+    function of() {
+      return Xf
     }
 
-    function Ur(rr) {
-      const Wr = null !== Er && Er.key === nr(rr.pos) ? Er.type : null;
-      if (null === Wr) return rr;
-      let or = null;
-      if ("Iron" === Wr) {
+    function Cf(ff) {
+      const tf = null !== uf && uf.key === Df(ff.pos) ? uf.type : null;
+      if (null === tf) return ff;
+      let If = null;
+      if ("Iron" === tf) {
         const {
-          cachedPasskey: Wr,
-          ...mr
-        } = zr(rr.pos);
-        or = {
-          tR: null !== Wr && void 0 !== Wr ? Wr : [0, 0, 0, 0],
-          ...mr
+          cachedPasskey: tf,
+          ...bf
+        } = wf(ff.pos);
+        If = {
+          Aa: null !== tf && void 0 !== tf ? tf : [0, 0, 0, 0],
+          ...bf
         }
       }
       return {
-        ...rr,
-        type: Wr,
-        ironChest: or
+        ...ff,
+        type: tf,
+        ironChest: If
       }
     }
 
-    function zr(rr) {
-      const Wr = Xr(rr),
-        or = null === Wr || void 0 === Wr ? void 0 : Wr.ownerDbId,
-        mr = function(rr) {
-          var Wr;
-          let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xr(rr);
-          const mr = nr(rr),
-            xr = Sr.get(mr);
-          return xr ? xr.lastOpened < (null !== (Wr = null === or || void 0 === or ? void 0 : or.passkeyLastUpdated) && void 0 !== Wr ? Wr : 0) ? (Sr.delete(mr), null) : [...xr.tR] : null
-        }(rr, Wr);
-      return void 0 === or ? {
-        cachedPasskey: mr
+    function wf(ff) {
+      const tf = sf(ff),
+        If = null === tf || void 0 === tf ? void 0 : tf.ownerDbId,
+        bf = function(ff) {
+          var tf;
+          let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sf(ff);
+          const bf = Df(ff),
+            ef = zf.get(bf);
+          return ef ? ef.lastOpened < (null !== (tf = null === If || void 0 === If ? void 0 : If.passkeyLastUpdated) && void 0 !== tf ? tf : 0) ? (zf.delete(bf), null) : [...ef.Aa] : null
+        }(ff, tf);
+      return void 0 === If ? {
+        cachedPasskey: bf
       } : {
-        ownerDbId: or,
-        cachedPasskey: mr
+        ownerDbId: If,
+        cachedPasskey: bf
       }
-    }(0, gr.m)(Zr.d, (rr => {
-      const Wr = (0, Rr.d)(Zr.d, rr);
-      if (!(0, Rr.b)(Wr) || Wr.hW) return;
-      if (Br++, !Wr.AW || null === Wr.OW) return void(Er = null);
-      const or = nr(Wr.OW);
-      Er = {
-        key: or,
-        type: Wr.wW
-      }, null !== Wr.kW && Sr.set(or, {
-        tR: [...Wr.kW],
+    }(0, df.g)(nf.d, (ff => {
+      const tf = (0, af.f)(nf.d, ff);
+      if (!(0, af.c)(tf) || tf.Pt) return;
+      if (Xf++, !tf.Yt || null === tf.jt) return void(uf = null);
+      const If = Df(tf.jt);
+      uf = {
+        key: If,
+        type: tf.Vt
+      }, null !== tf.Rt && zf.set(If, {
+        Aa: [...tf.Rt],
         lastOpened: Date.now()
       })
-    })), (0, gr.f)((() => {
-      Sr.clear(), Er = null, Br++
-    })), (0, gr.i)((() => {
-      null !== Er && (Er = null, Br++, mr.l.Un("chestToggleFromServer", !1, !0))
+    })), (0, df.d)((() => {
+      zf.clear(), uf = null, Xf++
+    })), (0, df.f)((() => {
+      null !== uf && (uf = null, Xf++, bf.f.Os("chestToggleFromServer", !1, !0))
     }));
-    const Dr = {
+    const Uf = {
         boardEditRequested: {
-          watch: rr => (0, mr.m)("EditBoard", (Wr => {
+          watch: ff => (0, bf.g)("EditBoard", (tf => {
             let {
-              pos: or
-            } = Wr;
-            if (null === or) return void rr(null);
-            const mr = (0, Vr.i)(),
-              xr = (0, Vr.q)();
-            mr && xr && rr(xr.readBoardToEdit(mr.api, mr.chunks, or))
+              pos: If
+            } = tf;
+            if (null === If) return void ff(null);
+            const bf = (0, Lf.i)(),
+              ef = (0, Lf.u)();
+            bf && ef && ff(ef.readBoardToEdit(bf.api, bf.chunks, If))
           }))
         },
         ironChestOpenRequested: {
-          watch: rr => (0, mr.m)("OpenIronChest", (Wr => {
+          watch: ff => (0, bf.g)("OpenIronChest", (tf => {
             let {
-              pos: or
-            } = Wr;
-            rr(function(rr) {
+              pos: If
+            } = tf;
+            ff(function(ff) {
               return {
-                pos: rr,
-                ...zr(rr)
+                pos: ff,
+                ...wf(ff)
               }
-            }(or))
+            }(If))
           }))
         }
       },
-      pr = {
-        writeOnBoard(rr) {
-          var Wr;
+      Jf = {
+        writeOnBoard(ff) {
+          var tf;
           let {
-            pos: or,
-            text: mr,
-            Dg: xr,
-            textSize: Zr
-          } = rr;
-          null === (Wr = (0, Vr.i)()) || void 0 === Wr || Wr.send(dr.d.UpdateBoard, (0, dr.R)({
-            Ug: or,
-            zg: mr,
-            Dg: xr,
-            pg: Zr
+            pos: If,
+            text: bf,
+            Xd: ef,
+            textSize: nf
+          } = ff;
+          null === (tf = (0, Lf.i)()) || void 0 === tf || tf.send(Ef.d.UpdateBoard, (0, Ef.db)({
+            zd: If,
+            ud: bf,
+            Xd: ef,
+            od: nf
           }))
         },
-        writeBook(rr) {
-          var Wr;
+        writeBook(ff) {
+          var tf;
           let {
-            pages: or,
-            title: mr,
-            published: xr
-          } = rr;
-          null === (Wr = (0, Vr.i)()) || void 0 === Wr || Wr.send(dr.d.UpdateBook, (0, dr.V)({
-            PX: or,
-            jX: mr,
-            rn: xr
+            pages: If,
+            title: bf,
+            published: ef
+          } = ff;
+          null === (tf = (0, Lf.i)()) || void 0 === tf || tf.send(Ef.d.UpdateBook, (0, Ef.eb)({
+            Is: If,
+            bs: bf,
+            es: ef
           }))
         },
-        writeNameTag(rr) {
-          var Wr;
-          null === (Wr = (0, Vr.i)()) || void 0 === Wr || Wr.send(dr.d.UpdateNameTag, rr)
+        writeNameTag(ff) {
+          var tf;
+          null === (tf = (0, Lf.i)()) || void 0 === tf || tf.send(Ef.d.UpdateNameTag, ff)
         },
-        setCustomLobbyBlock(rr) {
+        setCustomLobbyBlock(ff) {
           let {
-            pos: Wr,
-            blockName: or
-          } = rr;
-          const mr = (0, Vr.q)(),
-            xr = (0, Vr.i)();
-          mr && xr && xr.send(dr.d.SetCustomLobbyBlock, (0, dr.I)({
-            bX: mr.blockIdOf(or),
-            cX: Wr
+            pos: tf,
+            blockName: If
+          } = ff;
+          const bf = (0, Lf.u)(),
+            ef = (0, Lf.i)();
+          bf && ef && ef.send(Ef.d.SetCustomLobbyBlock, (0, Ef.Q)({
+            Rc: bf.blockIdOf(If),
+            jc: tf
           }))
         }
       }
   },
-  41972: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Rr,
-      i: () => Zr,
-      k: () => dr
+  41937: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => af,
+      e: () => nf,
+      g: () => Ef
     });
-    var mr = or(41910),
-      xr = or(6985),
-      Vr = or(39879);
+    var bf = If(41866),
+      ef = If(6953),
+      Lf = If(39900);
 
-    function Zr() {
-      var rr;
-      const Wr = null === (rr = (0, Vr.i)()) || void 0 === rr ? void 0 : rr.api.localId;
-      return void 0 === Wr || Wr === mr.ld ? null : String(Wr)
+    function nf() {
+      var ff;
+      const tf = null === (ff = (0, Lf.i)()) || void 0 === ff ? void 0 : ff.api.localId;
+      return void 0 === tf || tf === bf.sd ? null : String(tf)
     }
 
-    function dr(rr) {
-      const Wr = (0, Vr.i)();
-      if (null !== Wr) return rr(Wr);
-      let or = null;
-      const mr = (0, xr.D)((() => {
-        const Wr = (0, Vr.i)();
-        null !== Wr && null === or && (mr(), or = rr(Wr))
+    function Ef(ff) {
+      const tf = (0, Lf.i)();
+      if (null !== tf) return ff(tf);
+      let If = null;
+      const bf = (0, ef.q)((() => {
+        const tf = (0, Lf.i)();
+        null !== tf && null === If && (bf(), If = ff(tf))
       }));
       return () => {
-        var rr;
-        mr(), null === (rr = or) || void 0 === rr || rr()
+        var ff;
+        bf(), null === (ff = If) || void 0 === ff || ff()
       }
     }
 
-    function Rr(rr, Wr, or) {
+    function af(ff, tf, If) {
       return {
         current: () => {
-          const or = (0, Vr.i)();
-          return null === or ? Wr : rr(or)()
+          const If = (0, Lf.i)();
+          return null === If ? tf : ff(If)()
         },
-        watch: Wr => dr((mr => {
-          const xr = rr(mr);
-          let Vr = xr();
-          return Wr(Vr), or((() => {
-            const rr = xr();
-            rr !== Vr && (Vr = rr, Wr(rr))
+        watch: tf => Ef((bf => {
+          const ef = ff(bf);
+          let Lf = ef();
+          return tf(Lf), If((() => {
+            const ff = ef();
+            ff !== Lf && (Lf = ff, tf(ff))
           }))
         }))
       }
     }
   },
-  41970: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => gr
+  41932: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => df
     });
-    var mr = or(39879),
-      xr = or(41972),
-      Vr = or(41977);
+    var bf = If(39900),
+      ef = If(41937),
+      Lf = If(41945);
 
-    function Zr() {
-      var rr, Wr;
-      return null !== (rr = null === (Wr = (0, mr.i)()) || void 0 === Wr ? void 0 : Wr.itemBridgeSources) && void 0 !== rr ? rr : Vr.e
+    function nf() {
+      var ff, tf;
+      return null !== (ff = null === (tf = (0, bf.i)()) || void 0 === tf ? void 0 : tf.itemBridgeSources) && void 0 !== ff ? ff : Lf.b
     }
 
-    function dr(rr) {
+    function Ef(ff) {
       return {
-        current: () => Zr().states[rr].current(),
-        watch: Wr => (0, xr.k)((or => {
-          const mr = or.itemBridgeSources.states[rr];
-          return Wr(mr.current()), mr.watch(Wr)
+        current: () => nf().states[ff].current(),
+        watch: tf => (0, ef.g)((If => {
+          const bf = If.itemBridgeSources.states[ff];
+          return tf(bf.current()), bf.watch(tf)
         }))
       }
     }
 
-    function Rr(rr) {
+    function af(ff) {
       return {
-        watch: Wr => (0, xr.k)((or => or.itemBridgeSources.events[rr].watch(Wr)))
+        watch: tf => (0, ef.g)((If => If.itemBridgeSources.events[ff].watch(tf)))
       }
     }
-    const gr = {
+    const df = {
       states: {
-        inventory: dr("inventory"),
-        hotbar: dr("hotbar"),
-        crafting: dr("crafting"),
-        heldItemAim: dr("heldItemAim")
+        inventory: Ef("inventory"),
+        hotbar: Ef("hotbar"),
+        crafting: Ef("crafting"),
+        heldItemAim: Ef("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Rr("hotbarSlotRequested"),
-        hotbarScrolled: Rr("hotbarScrolled"),
-        numberKeyPressed: Rr("numberKeyPressed"),
-        inventoryDropRequested: Rr("inventoryDropRequested"),
-        chestToggled: Rr("chestToggled"),
-        chestRefreshed: Rr("chestRefreshed"),
-        inventorySynced: Rr("inventorySynced"),
-        enchantingTableOpened: Rr("enchantingTableOpened")
+        hotbarSlotRequested: af("hotbarSlotRequested"),
+        hotbarScrolled: af("hotbarScrolled"),
+        numberKeyPressed: af("numberKeyPressed"),
+        inventoryDropRequested: af("inventoryDropRequested"),
+        chestToggled: af("chestToggled"),
+        chestRefreshed: af("chestRefreshed"),
+        inventorySynced: af("inventorySynced"),
+        enchantingTableOpened: af("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: rr => Zr().commands.selectHotbarSlot(rr),
-        removeInventoryItem: rr => Zr().commands.removeInventoryItem(rr),
-        swapInventorySlots: rr => Zr().commands.swapInventorySlots(rr),
-        moveInventoryItem: rr => Zr().commands.moveInventoryItem(rr),
-        quickMoveInventoryItem: rr => Zr().commands.quickMoveInventoryItem(rr),
-        closeChest: rr => Zr().commands.closeChest(rr),
-        focusCrafting: rr => Zr().commands.focusCrafting(rr),
-        craftRecipe: rr => Zr().commands.craftRecipe(rr),
-        salvageItem: rr => Zr().commands.salvageItem(rr),
-        enchantItem: rr => Zr().commands.enchantItem(rr)
+        selectHotbarSlot: ff => nf().commands.selectHotbarSlot(ff),
+        removeInventoryItem: ff => nf().commands.removeInventoryItem(ff),
+        swapInventorySlots: ff => nf().commands.swapInventorySlots(ff),
+        moveInventoryItem: ff => nf().commands.moveInventoryItem(ff),
+        quickMoveInventoryItem: ff => nf().commands.quickMoveInventoryItem(ff),
+        closeChest: ff => nf().commands.closeChest(ff),
+        focusCrafting: ff => nf().commands.focusCrafting(ff),
+        craftRecipe: ff => nf().commands.craftRecipe(ff),
+        salvageItem: ff => nf().commands.salvageItem(ff),
+        enchantItem: ff => nf().commands.enchantItem(ff)
       },
       queries: {
-        enchantingOffer: rr => Zr().queries.enchantingOffer(rr)
+        enchantingOffer: ff => nf().queries.enchantingOffer(ff)
       }
     }
   },
-  41977: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Rr
+  41945: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => af
     });
-    var mr = or(41982),
-      xr = or(40599);
+    var bf = If(41953),
+      ef = If(40610);
 
-    function Vr(rr) {
+    function Lf(ff) {
       return {
-        current: () => rr,
+        current: () => ff,
         watch: () => () => {}
       }
     }
 
-    function Zr() {}
-    const dr = Object.freeze([0, 0, 0]),
-      Rr = {
+    function nf() {}
+    const Ef = Object.freeze([0, 0, 0]),
+      af = {
         states: {
-          health: Vr({
+          health: Lf({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: Vr({
+          inventory: Lf({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -317,58 +317,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: Vr({
+          hotbar: Lf({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: Vr({
+          stationItems: Lf({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: Vr({}),
-          creativeVisibility: Vr({
+          itemInfo: Lf({}),
+          creativeVisibility: Lf({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: Vr(null),
-          heldItemAim: Vr({
+          aura: Lf(null),
+          heldItemAim: Lf({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: Vr(!1),
-          gliderBoostFuel: Vr(0),
-          flight: Vr({
+          crouching: Lf(!1),
+          gliderBoostFuel: Lf(0),
+          flight: Lf({
             canFly: !1,
             flying: !1
           }),
-          crafting: Vr({
+          crafting: Lf({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: Vr({
+          players: Lf({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: Vr({}),
-          fullInventory: Vr(!1),
-          crosshairTarget: Vr({
+          lobbyLeaderboardRows: Lf({}),
+          fullInventory: Lf(!1),
+          crosshairTarget: Lf({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: Vr(!0),
-          freeCamera: Vr({
+          localPlayerAlive: Lf(!0),
+          freeCamera: Lf({
             allowed: !1,
             movesFly: !1
           }),
-          replay: Vr(null),
-          replayEdits: Vr(null),
-          replayRecorder: Vr(xr.c),
-          replayVideoExporting: Vr(!1)
+          replay: Lf(null),
+          replayEdits: Lf(null),
+          replayRecorder: Lf(ef.c),
+          replayVideoExporting: Lf(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -433,89 +433,89 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: Zr,
+          selectHotbarSlot: nf,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: Zr,
-          setInventoryOpen: Zr,
-          changeIronChestPasskey: Zr,
-          dragReplayCamera: Zr,
-          applyTemporaryThirdPerson: Zr,
-          holdEmoteWheel: Zr,
-          recordFlyingMiddleText: Zr,
-          focusCrafting: Zr,
+          closeChest: nf,
+          setInventoryOpen: nf,
+          changeIronChestPasskey: nf,
+          dragReplayCamera: nf,
+          applyTemporaryThirdPerson: nf,
+          holdEmoteWheel: nf,
+          recordFlyingMiddleText: nf,
+          focusCrafting: nf,
           craftRecipe: () => ({
-            Eg: 0,
-            EX: null,
+            dd: 0,
+            zc: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: Zr,
-          setShopOpen: Zr,
-          buyShopItem: Zr,
-          saveBedwarsQuickBuy: Zr,
-          lobbyManage: Zr,
+          enchantItem: nf,
+          setShopOpen: nf,
+          buyShopItem: nf,
+          saveBedwarsQuickBuy: nf,
+          lobbyManage: nf,
           sendChatMessage: () => !1,
-          ignorePlayer: Zr,
-          reportPlayer: Zr,
-          reportWorldCodeChat: Zr,
-          requestDiscordReportKey: Zr,
-          reportLobbyOrGame: Zr,
-          playEmote: Zr,
-          updateMyCosmetic: Zr,
-          writeOnBoard: Zr,
-          writeBook: Zr,
-          writeNameTag: Zr,
-          setCustomLobbyBlock: Zr,
-          openIronChest: Zr,
-          sendCodeCollab: Zr,
-          clickCodeBlock: Zr,
-          bindCustomButtonKeys: Zr,
-          pressCustomButton: Zr,
-          moveReplayFreecam: Zr,
-          holdReplayFreecamVertical: Zr,
-          respawn: Zr,
-          wakeUp: Zr,
-          requestLeaderboard: Zr,
-          completeTask: Zr,
-          setServerCookie: Zr,
-          achievementRequest: Zr,
-          answerUiRequest: Zr,
-          chooseRewardedAd: Zr,
-          setCameraZoom: Zr,
-          setFreeCameraMovesFly: Zr,
-          setBlockHighlight: Zr,
-          setCrosshairInteractPrompt: Zr,
-          setLookSensitivity: Zr,
-          replayAction: Zr,
-          setReplayPlaying: Zr,
-          seekReplay: Zr,
-          setReplayCameraMode: Zr,
-          syncReplayCameraMode: Zr,
-          setReplayCameraKeyframe: Zr,
-          moveReplayCameraKeyframe: Zr,
-          deleteReplayCameraKeyframes: Zr,
-          setReplayPlaybackMark: Zr,
+          ignorePlayer: nf,
+          reportPlayer: nf,
+          reportWorldCodeChat: nf,
+          requestDiscordReportKey: nf,
+          reportLobbyOrGame: nf,
+          playEmote: nf,
+          updateMyCosmetic: nf,
+          writeOnBoard: nf,
+          writeBook: nf,
+          writeNameTag: nf,
+          setCustomLobbyBlock: nf,
+          openIronChest: nf,
+          sendCodeCollab: nf,
+          clickCodeBlock: nf,
+          bindCustomButtonKeys: nf,
+          pressCustomButton: nf,
+          moveReplayFreecam: nf,
+          holdReplayFreecamVertical: nf,
+          respawn: nf,
+          wakeUp: nf,
+          requestLeaderboard: nf,
+          completeTask: nf,
+          setServerCookie: nf,
+          achievementRequest: nf,
+          answerUiRequest: nf,
+          chooseRewardedAd: nf,
+          setCameraZoom: nf,
+          setFreeCameraMovesFly: nf,
+          setBlockHighlight: nf,
+          setCrosshairInteractPrompt: nf,
+          setLookSensitivity: nf,
+          replayAction: nf,
+          setReplayPlaying: nf,
+          seekReplay: nf,
+          setReplayCameraMode: nf,
+          syncReplayCameraMode: nf,
+          setReplayCameraKeyframe: nf,
+          moveReplayCameraKeyframe: nf,
+          deleteReplayCameraKeyframes: nf,
+          setReplayPlaybackMark: nf,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Zr,
-          exportReplayVideo: Zr,
-          toggleRecording: Zr,
-          saveClip: Zr,
-          setRecorderPrefs: Zr,
-          setReplayViewerOpen: Zr
+          holdReplayForShaderPackFailure: nf,
+          exportReplayVideo: nf,
+          toggleRecording: nf,
+          saveClip: nf,
+          setRecorderPrefs: nf,
+          setReplayViewerOpen: nf
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => mr.d,
-          worldCodeAiGameState: () => mr.h
+          worldCodeAiChunk: () => bf.b,
+          worldCodeAiGameState: () => bf.e
         },
         lookups: {
-          localPos: () => dr,
+          localPos: () => Ef,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -533,316 +533,316 @@ export const modules = {
         }
       }
   },
-  41918: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => ar,
-      e: () => Fr,
-      g: () => Cr,
-      h: () => Qr,
-      k: () => Lr
+  41875: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => lf,
+      e: () => Kf,
+      h: () => Bf,
+      l: () => kf,
+      n: () => Tf
     });
-    var mr = or(41991),
-      xr = or(400),
-      Vr = or(2347),
-      Zr = or(2358),
-      dr = or(5636),
-      Rr = or(40608),
-      gr = or(1587),
-      Xr = or(39879),
-      nr = or(7020),
-      Sr = or(3903),
-      Er = or(41926),
-      Br = or(41932),
-      Nr = or(41970);
-    let Ur = null;
+    var bf = If(41959),
+      ef = If(429),
+      Lf = If(2439),
+      nf = If(2445),
+      Ef = If(5567),
+      af = If(40613),
+      df = If(1628),
+      sf = If(39900),
+      Df = If(6974),
+      zf = If(3924),
+      uf = If(41884),
+      Xf = If(41891),
+      of = If(41932);
+    let Cf = null;
 
-    function zr(rr) {
-      const Wr = new Map,
-        or = or => {
-          if ("string" !== typeof or) return;
-          let mr = Wr.get(or);
-          return void 0 === mr && (mr = rr(or), void 0 !== mr && Wr.set(or, mr)), mr
+    function wf(ff) {
+      const tf = new Map,
+        If = If => {
+          if ("string" !== typeof If) return;
+          let bf = tf.get(If);
+          return void 0 === bf && (bf = ff(If), void 0 !== bf && tf.set(If, bf)), bf
         };
       return new Proxy({}, {
-        get: (rr, Wr) => or(Wr),
-        has: (rr, Wr) => void 0 !== or(Wr)
+        get: (ff, tf) => If(tf),
+        has: (ff, tf) => void 0 !== If(tf)
       })
     }
 
-    function Dr(rr) {
-      const Wr = (0, dr.e)(rr);
-      return void 0 !== Wr && (0, dr.g)(Wr) === rr
+    function Uf(ff) {
+      const tf = (0, Ef.e)(ff);
+      return void 0 !== tf && (0, Ef.h)(tf) === ff
     }
 
-    function pr(rr) {
-      var Wr;
-      const or = null === (Wr = (0, Xr.i)()) || void 0 === Wr ? void 0 : Wr.tables;
-      if (void 0 === or || !Dr(rr)) return;
-      const mr = {
-          displayName: or.getDisplayName(rr)
+    function Jf(ff) {
+      var tf;
+      const If = null === (tf = (0, sf.i)()) || void 0 === tf ? void 0 : tf.tables;
+      if (void 0 === If || !Uf(ff)) return;
+      const bf = {
+          displayName: If.getDisplayName(ff)
         },
-        xr = or.getItemStat(rr, "description");
-      void 0 !== xr && null !== xr && (mr.description = xr);
+        ef = If.getItemStat(ff, "description");
+      void 0 !== ef && null !== ef && (bf.description = ef);
       const {
-        rootName: Vr
-      } = or.getMetaInfo(rr);
-      Vr !== rr && (mr.rootName = Vr);
-      const Zr = or.getItemStat(rr, "armourReduction");
-      return void 0 !== Zr && null !== Zr && (mr.armourReduction = Zr), mr
-    }(0, Xr.s)((rr => {
-      Ur = rr
+        rootName: Lf
+      } = If.getMetaInfo(ff);
+      Lf !== ff && (bf.rootName = Lf);
+      const nf = If.getItemStat(ff, "armourReduction");
+      return void 0 !== nf && null !== nf && (bf.armourReduction = nf), bf
+    }(0, sf.w)((ff => {
+      Cf = ff
     }));
-    const Kr = (0, Zr.e)("DisplayName", "Description");
+    const rf = (0, nf.e)("DisplayName", "Description");
 
-    function Lr() {
-      return Boolean(Vr.c.get("useInventory") && Vr.c.get("useFullInventory"))
+    function Tf() {
+      return Boolean(Lf.d.get("useInventory") && Lf.d.get("useFullInventory"))
     }
-    let lr = null;
-    const Qr = {
+    let Of = null;
+    const kf = {
         inventory: function() {
-          const rr = Nr.c.states.inventory;
-          let Wr = null;
-          const or = rr => {
-            var or;
-            return null === rr.chest ? rr : ((null === (or = Wr) || void 0 === or ? void 0 : or.from) === rr && Wr.chestVersion === (0, Br.e)() || (Wr = {
-              from: rr,
-              chestVersion: (0, Br.e)(),
+          const ff = of.e.states.inventory;
+          let tf = null;
+          const If = ff => {
+            var If;
+            return null === ff.chest ? ff : ((null === (If = tf) || void 0 === If ? void 0 : If.from) === ff && tf.chestVersion === (0, Xf.d)() || (tf = {
+              from: ff,
+              chestVersion: (0, Xf.d)(),
               view: {
-                ...rr,
-                chest: (0, Br.l)(rr.chest)
+                ...ff,
+                chest: (0, Xf.k)(ff.chest)
               }
-            }), Wr.view)
+            }), tf.view)
           };
           return {
-            current: () => or(rr.current()),
-            watch: Wr => rr.watch((rr => {
-              Wr(or(rr))
+            current: () => If(ff.current()),
+            watch: tf => ff.watch((ff => {
+              tf(If(ff))
             }))
           }
         }(),
-        crafting: Nr.c.states.crafting,
+        crafting: of.e.states.crafting,
         stationItems: {
           current() {
-            var rr;
-            return (null === (rr = lr) || void 0 === rr ? void 0 : rr.namesVersion) !== (0, dr.h)() && (lr = {
-              namesVersion: (0, dr.h)(),
+            var ff;
+            return (null === (ff = Of) || void 0 === ff ? void 0 : ff.namesVersion) !== (0, Ef.l)() && (Of = {
+              namesVersion: (0, Ef.l)(),
               items: {
-                enchantable: zr((rr => {
-                  const Wr = (0, dr.e)(rr);
-                  return void 0 !== Wr && null !== Ur && Ur.enchantmentPerksOf(Wr).length > 0 || void 0
+                enchantable: wf((ff => {
+                  const tf = (0, Ef.e)(ff);
+                  return void 0 !== tf && null !== Cf && Cf.enchantmentPerksOf(tf).length > 0 || void 0
                 })),
-                salvageable: zr((rr => !(!Dr(rr) || null === (0, Rr.e)(rr)) || void 0))
+                salvageable: wf((ff => !(!Uf(ff) || null === (0, af.d)(ff)) || void 0))
               }
-            }), lr.items
+            }), Of.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let rr = null;
-          const Wr = () => {
-            var Wr;
-            return (null === (Wr = rr) || void 0 === Wr ? void 0 : Wr.namesVersion) !== (0, dr.h)() && (rr = {
-              namesVersion: (0, dr.h)(),
-              infos: zr(pr)
-            }), rr.infos
+          let ff = null;
+          const tf = () => {
+            var tf;
+            return (null === (tf = ff) || void 0 === tf ? void 0 : tf.namesVersion) !== (0, Ef.l)() && (ff = {
+              namesVersion: (0, Ef.l)(),
+              infos: wf(Jf)
+            }), ff.infos
           };
           return {
-            current: Wr,
-            watch: or => (0, Zr.m)((mr => {
-              mr.some(Kr) && (rr = null, or(Wr()))
+            current: tf,
+            watch: If => (0, nf.p)((bf => {
+              bf.some(rf) && (ff = null, If(tf()))
             }))
           }
         }(),
-        creativeVisibility: (0, Zr.g)((function() {
-          const rr = {};
-          for (const xr of null !== (Wr = null === (or = Ur) || void 0 === or ? void 0 : or.creativeItemIds()) && void 0 !== Wr ? Wr : []) {
-            var Wr, or, Zr, Rr;
-            const gr = (0, dr.g)(xr);
-            if (void 0 === gr) continue;
-            const Xr = null !== (Zr = Vr.c.get((0, mr.f)(gr, "showInCreativeInven"))) && void 0 !== Zr ? Zr : null === (Rr = Ur) || void 0 === Rr ? void 0 : Rr.showInCreativeInvenOf(xr);
-            "boolean" === typeof Xr && (rr[gr] = Xr)
+        creativeVisibility: (0, nf.j)((function() {
+          const ff = {};
+          for (const ef of null !== (tf = null === (If = Cf) || void 0 === If ? void 0 : If.creativeItemIds()) && void 0 !== tf ? tf : []) {
+            var tf, If, nf, af;
+            const df = (0, Ef.h)(ef);
+            if (void 0 === df) continue;
+            const sf = null !== (nf = Lf.d.get((0, bf.g)(df, "showInCreativeInven"))) && void 0 !== nf ? nf : null === (af = Cf) || void 0 === af ? void 0 : af.showInCreativeInvenOf(ef);
+            "boolean" === typeof sf && (ff[df] = sf)
           }
           return {
-            publicLobby: (0, xr.w)((0, gr.c)().lobbyName),
-            shownInGame: rr
+            publicLobby: (0, ef.w)((0, df.c)().lobbyName),
+            shownInGame: ff
           }
-        }), ["connectedGameChanged"], (0, Zr.e)("ShowInCreativeInven")),
-        fullInventory: (0, Zr.g)(Lr, [], (0, Zr.f)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, nf.e)("ShowInCreativeInven")),
+        fullInventory: (0, nf.j)(Tf, [], (0, nf.h)("useInventory", "useFullInventory"))
       },
-      Fr = {
-        inventoryDropRequested: Nr.c.events.inventoryDropRequested,
-        chestToggled: Nr.c.events.chestToggled,
-        chestRefreshed: Nr.c.events.chestRefreshed,
-        inventorySynced: Nr.c.events.inventorySynced,
-        enchantingTableOpened: Nr.c.events.enchantingTableOpened
+      Kf = {
+        inventoryDropRequested: of.e.events.inventoryDropRequested,
+        chestToggled: of.e.events.chestToggled,
+        chestRefreshed: of.e.events.chestRefreshed,
+        inventorySynced: of.e.events.inventorySynced,
+        enchantingTableOpened: of.e.events.enchantingTableOpened
       },
-      ar = {
-        removeInventoryItem: Nr.c.commands.removeInventoryItem,
-        swapInventorySlots: Nr.c.commands.swapInventorySlots,
-        moveInventoryItem: Nr.c.commands.moveInventoryItem,
-        quickMoveInventoryItem: Nr.c.commands.quickMoveInventoryItem,
-        closeChest: Nr.c.commands.closeChest,
-        setInventoryOpen(rr) {
-          (0, nr.h)(Sr.y.InventoryOpen, rr ? Sr.y.InventoryOpen : 0)
+      lf = {
+        removeInventoryItem: of.e.commands.removeInventoryItem,
+        swapInventorySlots: of.e.commands.swapInventorySlots,
+        moveInventoryItem: of.e.commands.moveInventoryItem,
+        quickMoveInventoryItem: of.e.commands.quickMoveInventoryItem,
+        closeChest: of.e.commands.closeChest,
+        setInventoryOpen(ff) {
+          (0, Df.h)(zf.x.InventoryOpen, ff ? zf.x.InventoryOpen : 0)
         },
-        focusCrafting: Nr.c.commands.focusCrafting,
-        craftRecipe: Nr.c.commands.craftRecipe,
-        salvageItem: Nr.c.commands.salvageItem,
-        enchantItem: Nr.c.commands.enchantItem,
-        changeIronChestPasskey(rr) {
-          var Wr;
+        focusCrafting: of.e.commands.focusCrafting,
+        craftRecipe: of.e.commands.craftRecipe,
+        salvageItem: of.e.commands.salvageItem,
+        enchantItem: of.e.commands.enchantItem,
+        changeIronChestPasskey(ff) {
+          var tf;
           let {
-            pos: or,
-            tR: mr
-          } = rr;
-          null === (Wr = (0, Xr.i)()) || void 0 === Wr || Wr.send(Er.d.ChangeIronChestPasskey, (0, Er.h)({
-            OW: or,
-            tR: mr
+            pos: If,
+            Aa: bf
+          } = ff;
+          null === (tf = (0, sf.i)()) || void 0 === tf || tf.send(uf.d.ChangeIronChestPasskey, (0, uf.n)({
+            jt: If,
+            Aa: bf
           }))
         },
-        openIronChest(rr) {
-          var Wr;
+        openIronChest(ff) {
+          var tf;
           let {
-            pos: or,
-            tR: mr
-          } = rr;
-          null === (Wr = (0, Xr.i)()) || void 0 === Wr || Wr.send(Er.d.OpenIronChest, (0, Er.C)({
-            OW: or,
-            tR: mr
+            pos: If,
+            Aa: bf
+          } = ff;
+          null === (tf = (0, sf.i)()) || void 0 === tf || tf.send(uf.d.OpenIronChest, (0, uf.J)({
+            jt: If,
+            Aa: bf
           }))
         }
       },
-      Cr = {
-        enchantingOffer: Nr.c.queries.enchantingOffer
+      Bf = {
+        enchantingOffer: of.e.queries.enchantingOffer
       }
   },
-  39841: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      g: () => Xr,
-      h: () => Zr,
-      k: () => xr,
-      n: () => dr,
-      o: () => gr
+  39865: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => bf,
+      f: () => sf,
+      h: () => nf,
+      k: () => ef,
+      m: () => Ef,
+      o: () => df
     });
-    class mr extends Error {
+    class bf extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function xr(rr) {
-      return rr instanceof RangeError && /call stack/i.test(rr.message) || rr instanceof Error && "InternalError" === rr.name && /recursion/i.test(rr.message)
+    function ef(ff) {
+      return ff instanceof RangeError && /call stack/i.test(ff.message) || ff instanceof Error && "InternalError" === ff.name && /recursion/i.test(ff.message)
     }
-    const Vr = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const Lf = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Zr(rr) {
-      var Wr;
-      return rr instanceof WebAssembly.RuntimeError || rr instanceof mr || xr(rr) && Vr.test(null !== (Wr = rr.stack) && void 0 !== Wr ? Wr : "")
-    }
-
-    function dr(rr, Wr) {
-      if (Zr(rr)) throw rr;
-      console.error(Wr, rr)
+    function nf(ff) {
+      var tf;
+      return ff instanceof WebAssembly.RuntimeError || ff instanceof bf || ef(ff) && Lf.test(null !== (tf = ff.stack) && void 0 !== tf ? tf : "")
     }
 
-    function Rr(rr, Wr, or, xr, Vr) {
-      if (Wr % xr !== 0 || Wr + or > rr.byteLength) throw new mr(`${Vr}: ${or} bytes at ${Wr}, ${xr}-aligned, outside ${rr.byteLength} bytes of memory`)
+    function Ef(ff, tf) {
+      if (nf(ff)) throw ff;
+      console.error(tf, ff)
     }
 
-    function gr(rr, Wr, or, mr, xr) {
-      return 0 === or ? null : (Rr(Wr, or, mr * rr.BYTES_PER_ELEMENT, rr.BYTES_PER_ELEMENT, xr), new rr(Wr, or, mr))
+    function af(ff, tf, If, ef, Lf) {
+      if (tf % ef !== 0 || tf + If > ff.byteLength) throw new bf(`${Lf}: ${If} bytes at ${tf}, ${ef}-aligned, outside ${ff.byteLength} bytes of memory`)
     }
 
-    function Xr(rr, Wr, or, mr, xr) {
-      return 0 === Wr ? null : (Rr(rr, Wr, or, mr, xr), new DataView(rr, Wr, or))
+    function df(ff, tf, If, bf, ef) {
+      return 0 === If ? null : (af(tf, If, bf * ff.BYTES_PER_ELEMENT, ff.BYTES_PER_ELEMENT, ef), new ff(tf, If, bf))
+    }
+
+    function sf(ff, tf, If, bf, ef) {
+      return 0 === tf ? null : (af(ff, tf, If, bf, ef), new DataView(ff, tf, If))
     }
   },
-  39879: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      h: () => zr,
-      i: () => Nr,
-      k: () => Ur,
-      m: () => Sr,
-      o: () => Er,
-      q: () => Xr,
-      s: () => nr,
-      t: () => Br
+  39900: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => Xf,
+      d: () => bf,
+      f: () => wf,
+      i: () => of,
+      m: () => Cf,
+      p: () => zf,
+      r: () => uf,
+      u: () => sf,
+      w: () => Df
     });
-    class mr extends Error {
-      constructor(rr) {
-        super(`the join's code did not load: ${rr instanceof Error?rr.message:String(rr)}`, {
-          cause: rr
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === rr || void 0 === rr ? void 0 : rr.request
+    class bf extends Error {
+      constructor(ff) {
+        super(`the join's code did not load: ${ff instanceof Error?ff.message:String(ff)}`, {
+          cause: ff
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ff || void 0 === ff ? void 0 : ff.request
       }
     }
-    let xr = null,
-      Vr = null,
-      Zr = null;
-    const dr = [];
-    let Rr = null;
+    let ef = null,
+      Lf = null,
+      nf = null;
+    const Ef = [];
+    let af = null;
 
-    function gr(rr, Wr) {
+    function df(ff, tf) {
       try {
-        rr(Wr)
-      } catch (or) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", or)
+        ff(tf)
+      } catch (If) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", If)
       }
     }
 
-    function Xr() {
-      return Rr
+    function sf() {
+      return af
     }
 
-    function nr(rr) {
-      null === Rr ? dr.push(rr) : gr(rr, Rr)
+    function Df(ff) {
+      null === af ? Ef.push(ff) : df(ff, af)
     }
 
-    function Sr(rr) {
-      return xr ??= Promise.all([or.e(97), or.e(131), or.e(190), or.e(104), or.e(253), or.e(284), or.e(129), or.e(272), or.e(308), or.e(125), or.e(309), or.e(118), or.e(251), or.e(107), or.e(56), or.e(122), or.e(198), or.e(290), or.e(152), or.e(310), or.e(79)]).then((() => or(44174))).then((Wr => {
-        Wr.loadAudio(rr), Rr = Wr;
-        for (const rr of dr.splice(0)) gr(rr, Wr);
-        return Wr
-      })).catch((rr => {
-        throw xr = null, rr
-      })), xr
+    function zf(ff) {
+      return ef ??= Promise.all([If.e(97), If.e(131), If.e(190), If.e(104), If.e(253), If.e(284), If.e(129), If.e(272), If.e(308), If.e(125), If.e(309), If.e(118), If.e(251), If.e(107), If.e(56), If.e(122), If.e(198), If.e(290), If.e(152), If.e(310), If.e(79)]).then((() => If(44191))).then((tf => {
+        tf.loadAudio(ff), af = tf;
+        for (const ff of Ef.splice(0)) df(ff, tf);
+        return tf
+      })).catch((ff => {
+        throw ef = null, ff
+      })), ef
     }
-    async function Er(rr, Wr) {
+    async function uf(ff, tf) {
       try {
-        const or = await Sr(rr);
-        await or.loadClientGame(Wr)
-      } catch (or) {
-        throw new mr(or)
+        const If = await zf(ff);
+        await If.loadClientGame(tf)
+      } catch (If) {
+        throw new bf(If)
       }
     }
 
-    function Br(rr, Wr) {
-      Vr = {
-        running: rr,
-        shell: Wr
+    function Xf(ff, tf) {
+      Lf = {
+        running: ff,
+        shell: tf
       }
     }
 
-    function Nr() {
-      return Zr
+    function of() {
+      return nf
     }
-    async function Ur(rr) {
-      const Wr = Vr;
-      if ((null === Wr || void 0 === Wr ? void 0 : Wr.running) !== rr) throw new Error("the core's session has ended");
-      const or = await Sr(Wr.shell.audio).catch((rr => {
-        throw new mr(rr)
+    async function Cf(ff) {
+      const tf = Lf;
+      if ((null === tf || void 0 === tf ? void 0 : tf.running) !== ff) throw new Error("the core's session has ended");
+      const If = await zf(tf.shell.audio).catch((ff => {
+        throw new bf(ff)
       }));
-      if (null !== Zr) return Zr;
-      if (Vr !== Wr || rr.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Zr = or.startGameHost(rr, Wr.shell), null === Zr) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Zr
+      if (null !== nf) return nf;
+      if (Lf !== tf || ff.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (nf = If.startGameHost(ff, tf.shell), null === nf) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return nf
     }
 
-    function zr() {
-      null !== Zr && (null !== Rr ? Rr.endGameHost(Zr) : Zr.closeGame()), Zr = null, Vr = null
+    function wf() {
+      null !== nf && (null !== af ? af.endGameHost(nf) : nf.closeGame()), nf = null, Lf = null
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,11 +1,11 @@
 export const id = 152;
 export const ids = [152];
 export const modules = {
-  8672: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr
+  8585: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => bf
     });
-    const mr = {
+    const bf = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -167,7 +167,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: or(2356).b,
+      _shopVersion: If(2441).d,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -177,39 +177,39 @@ export const modules = {
       customButtons: null
     }
   },
-  8664: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      e: () => xr,
-      i: () => Rr,
-      j: () => Vr,
-      m: () => gr,
-      q: () => mr,
-      r: () => dr
+  8579: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      e: () => ef,
+      i: () => af,
+      m: () => Lf,
+      o: () => df,
+      p: () => bf,
+      q: () => Ef
     });
-    let mr = function(rr) {
-        return rr[rr.DEFAULT = 0] = "DEFAULT", rr[rr.BOAT = 1] = "BOAT", rr[rr.GLIDER = 2] = "GLIDER", rr[rr.BALLOON = 3] = "BALLOON", rr[rr.SLEEPING = 4] = "SLEEPING", rr[rr.RIDING_MOB = 5] = "RIDING_MOB", rr[rr.CAR = 6] = "CAR", rr[rr.HOVERCRAFT = 7] = "HOVERCRAFT", rr
+    let bf = function(ff) {
+        return ff[ff.DEFAULT = 0] = "DEFAULT", ff[ff.BOAT = 1] = "BOAT", ff[ff.GLIDER = 2] = "GLIDER", ff[ff.BALLOON = 3] = "BALLOON", ff[ff.SLEEPING = 4] = "SLEEPING", ff[ff.RIDING_MOB = 5] = "RIDING_MOB", ff[ff.CAR = 6] = "CAR", ff[ff.HOVERCRAFT = 7] = "HOVERCRAFT", ff
       }({}),
-      xr = function(rr) {
-        return rr[rr.WOOD = 0] = "WOOD", rr[rr.OBSIDIAN = 1] = "OBSIDIAN", rr[rr.SPEED = 2] = "SPEED", rr
+      ef = function(ff) {
+        return ff[ff.WOOD = 0] = "WOOD", ff[ff.OBSIDIAN = 1] = "OBSIDIAN", ff[ff.SPEED = 2] = "SPEED", ff
       }({}),
-      Vr = function(rr) {
-        return rr[rr.WOOD = 0] = "WOOD", rr[rr.IRON = 1] = "IRON", rr[rr.GOLD = 2] = "GOLD", rr[rr.DIAMOND = 3] = "DIAMOND", rr
+      Lf = function(ff) {
+        return ff[ff.WOOD = 0] = "WOOD", ff[ff.IRON = 1] = "IRON", ff[ff.GOLD = 2] = "GOLD", ff[ff.DIAMOND = 3] = "DIAMOND", ff
       }({}),
-      Zr = function(rr) {
-        return rr[rr.YELLOW = 0] = "YELLOW", rr[rr.WHITE = 1] = "WHITE", rr[rr.RED = 2] = "RED", rr[rr.PURPLE = 3] = "PURPLE", rr[rr.PINK = 4] = "PINK", rr[rr.ORANGE = 5] = "ORANGE", rr[rr.MAGENTA = 6] = "MAGENTA", rr[rr.LIME = 7] = "LIME", rr[rr.LIGHT_GRAY = 8] = "LIGHT_GRAY", rr[rr.LIGHT_BLUE = 9] = "LIGHT_BLUE", rr[rr.GREEN = 10] = "GREEN", rr[rr.GRAY = 11] = "GRAY", rr[rr.CYAN = 12] = "CYAN", rr[rr.BROWN = 13] = "BROWN", rr[rr.BLUE = 14] = "BLUE", rr[rr.BLACK = 15] = "BLACK", rr
+      nf = function(ff) {
+        return ff[ff.YELLOW = 0] = "YELLOW", ff[ff.WHITE = 1] = "WHITE", ff[ff.RED = 2] = "RED", ff[ff.PURPLE = 3] = "PURPLE", ff[ff.PINK = 4] = "PINK", ff[ff.ORANGE = 5] = "ORANGE", ff[ff.MAGENTA = 6] = "MAGENTA", ff[ff.LIME = 7] = "LIME", ff[ff.LIGHT_GRAY = 8] = "LIGHT_GRAY", ff[ff.LIGHT_BLUE = 9] = "LIGHT_BLUE", ff[ff.GREEN = 10] = "GREEN", ff[ff.GRAY = 11] = "GRAY", ff[ff.CYAN = 12] = "CYAN", ff[ff.BROWN = 13] = "BROWN", ff[ff.BLUE = 14] = "BLUE", ff[ff.BLACK = 15] = "BLACK", ff
       }({}),
-      dr = function(rr) {
-        return rr[rr.ROTATION_1 = 0] = "ROTATION_1", rr[rr.ROTATION_2 = 1] = "ROTATION_2", rr[rr.ROTATION_3 = 2] = "ROTATION_3", rr[rr.ROTATION_4 = 3] = "ROTATION_4", rr
+      Ef = function(ff) {
+        return ff[ff.ROTATION_1 = 0] = "ROTATION_1", ff[ff.ROTATION_2 = 1] = "ROTATION_2", ff[ff.ROTATION_3 = 2] = "ROTATION_3", ff[ff.ROTATION_4 = 3] = "ROTATION_4", ff
       }({}),
-      Rr = function(rr) {
-        return rr[rr.KART = 0] = "KART", rr[rr.OFF_ROADER = 1] = "OFF_ROADER", rr[rr.CAR = 2] = "CAR", rr[rr.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", rr[rr.ARMORED_CAR = 4] = "ARMORED_CAR", rr[rr.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", rr[rr.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", rr[rr.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", rr
+      af = function(ff) {
+        return ff[ff.KART = 0] = "KART", ff[ff.OFF_ROADER = 1] = "OFF_ROADER", ff[ff.CAR = 2] = "CAR", ff[ff.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ff[ff.ARMORED_CAR = 4] = "ARMORED_CAR", ff[ff.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ff[ff.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ff[ff.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ff
       }({});
-    mr.DEFAULT, mr.BOAT, xr.SPEED, mr.GLIDER, Vr.DIAMOND, mr.BALLOON, Zr.BLACK, mr.SLEEPING, dr.ROTATION_4, mr.RIDING_MOB, mr.CAR, Rr.MOONSTONE_MINING_DRILL, mr.HOVERCRAFT;
-    let gr = function(rr) {
-      return rr[rr.NORMAL = 0] = "NORMAL", rr[rr.GLIDING = 1] = "GLIDING", rr[rr.FLOATING = 2] = "FLOATING", rr
+    bf.DEFAULT, bf.BOAT, ef.SPEED, bf.GLIDER, Lf.DIAMOND, bf.BALLOON, nf.BLACK, bf.SLEEPING, Ef.ROTATION_4, bf.RIDING_MOB, bf.CAR, af.MOONSTONE_MINING_DRILL, bf.HOVERCRAFT;
+    let df = function(ff) {
+      return ff[ff.NORMAL = 0] = "NORMAL", ff[ff.GLIDING = 1] = "GLIDING", ff[ff.FLOATING = 2] = "FLOATING", ff
     }({})
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

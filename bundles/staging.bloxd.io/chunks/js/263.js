@@ -1,113 +1,113 @@
 export const id = 263;
 export const ids = [260, 263];
 export const modules = {
-  52854: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      GameAchievementsPanel: () => wr,
-      default: () => fr
+  52854: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      GameAchievementsPanel: () => Af,
+      default: () => Yf
     });
-    or(39999);
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1224),
-      dr = or(40019),
-      Rr = or(42329),
-      gr = or(1329),
-      Xr = or(42320),
-      nr = or(1733),
-      Sr = or(1644),
-      Er = or(42345),
-      Br = or(42388),
-      Nr = (or(42408), or(4129)),
-      Ur = or(40013),
-      zr = or(42374),
-      Dr = or(42381),
-      pr = or(42397),
-      Kr = or(40026),
-      Lr = or(1425);
+    If(40001);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1273),
+      Ef = If(40019),
+      af = If(42297),
+      df = If(1379),
+      sf = If(42284),
+      Df = If(1768),
+      zf = If(1686),
+      uf = If(42309),
+      Xf = If(42354),
+      of = (If(42374), If(4147)),
+      Cf = If(40014),
+      wf = If(42334),
+      Uf = If(42346),
+      Jf = If(42358),
+      rf = If(40035),
+      Tf = If(1474);
 
-    function lr(rr) {
+    function Of(ff) {
       let {
-        view: Wr,
-        className: or
-      } = rr;
+        view: tf,
+        className: If
+      } = ff;
       const {
-        t: mr
-      } = (0, gr.v)(), xr = (0, Kr.m)(mr, Wr);
-      return null !== xr && (0, Lr.jsx)("span", {
-        className: Vr()("AchievementProgressNote", or),
-        title: mr("achievements:progressLimitDetail"),
-        children: xr
+        t: bf
+      } = (0, df.B)(), ef = (0, rf.r)(bf, tf);
+      return null !== ef && (0, Tf.jsx)("span", {
+        className: Lf()("AchievementProgressNote", If),
+        title: bf("achievements:progressLimitDetail"),
+        children: ef
       })
     }
-    var Qr = or(42362);
+    var kf = If(42328);
 
-    function Fr(rr) {
+    function Kf(ff) {
       let {
-        view: Wr,
-        context: or
-      } = rr;
+        view: tf,
+        context: If
+      } = ff;
       const {
-        t: mr,
-        selectedLanguage: xr
-      } = (0, gr.v)(), Zr = null === Wr.unlockedAt, dr = (0, Kr.h)(mr, Wr), Rr = Zr || Wr.toClaim ? (0, Kr.P)(mr, xr.code, Wr.xp) : null, Xr = or.rarities.get(Wr.key), nr = (0, Dr.j)(mr, xr.code, Wr, Date.now()), Er = null === or.claims && Wr.scope !== Nr.lb ? mr("achievements:claimIn", {
-        game: (0, Kr.r)(mr, Wr.scope)
-      }) : mr("achievements:toClaimTag");
-      return (0, Lr.jsxs)("div", {
-        className: Vr()("AchievementRow", (0, zr.d)(Wr.difficulty), {
-          Locked: Zr
+        t: bf,
+        selectedLanguage: ef
+      } = (0, df.B)(), nf = null === tf.unlockedAt, Ef = (0, rf.h)(bf, tf), af = nf || tf.toClaim ? (0, rf.M)(bf, ef.code, tf.xp) : null, sf = If.rarities.get(tf.key), Df = (0, Uf.j)(bf, ef.code, tf, Date.now()), uf = null === If.claims && tf.scope !== of.bb ? bf("achievements:claimIn", {
+        game: (0, rf.u)(bf, tf.scope)
+      }) : bf("achievements:toClaimTag");
+      return (0, Tf.jsxs)("div", {
+        className: Lf()("AchievementRow", (0, wf.g)(tf.difficulty), {
+          Locked: nf
         }),
-        children: [(0, Lr.jsx)(Ur.c, {
+        children: [(0, Tf.jsx)(Cf.e, {
           className: "AchievementRowIcon",
-          scope: Wr.scope,
-          id: Wr.id,
-          locked: Zr,
-          hidden: Wr.hidden
-        }), (0, Lr.jsxs)("div", {
+          scope: tf.scope,
+          id: tf.id,
+          locked: nf,
+          hidden: tf.hidden
+        }), (0, Tf.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Lr.jsxs)("div", {
+          children: [(0, Tf.jsxs)("div", {
             className: "AchievementRowHeading",
-            children: [(0, Lr.jsxs)("span", {
+            children: [(0, Tf.jsxs)("span", {
               className: "AchievementRowTitle",
-              children: [(0, Kr.B)(mr, Wr), Wr.tier && (0, Lr.jsx)("span", {
+              children: [(0, rf.B)(bf, tf), tf.tier && (0, Tf.jsx)("span", {
                 className: "AchievementRowTier",
-                title: (0, Kr.u)(mr, Wr.tier),
-                children: `${(0,Qr.D)(Wr.tier.index)}/${(0,Qr.D)(Wr.tier.count)}`
+                title: (0, rf.x)(bf, tf.tier),
+                children: `${(0,kf.u)(tf.tier.index)}/${(0,kf.u)(tf.tier.count)}`
               })]
-            }), null !== Rr && (0, Lr.jsx)("span", {
+            }), null !== af && (0, Tf.jsx)("span", {
               className: "AchievementRowXp",
-              children: Rr
-            }), (0, Lr.jsx)(zr.c, {
-              difficulty: Wr.difficulty
+              children: af
+            }), (0, Tf.jsx)(wf.e, {
+              difficulty: tf.difficulty
             })]
-          }), dr && (0, Lr.jsx)("span", {
+          }), Ef && (0, Tf.jsx)("span", {
             className: "AchievementRowDescription",
-            children: dr
-          }), (0, Lr.jsx)(lr, {
-            view: Wr
-          }), (0, Lr.jsxs)("div", {
+            children: Ef
+          }), (0, Tf.jsx)(Of, {
+            view: tf
+          }), (0, Tf.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [Wr.progress && (0, Lr.jsx)(Br.b, {
-              value: Wr.progress.value,
-              target: Wr.progress.target
-            }), !Zr && (0, Lr.jsx)("span", {
-              children: mr("achievements:unlockedOn", {
-                date: (0, Kr.d)(xr.code, Wr.unlockedAt)
+            children: [tf.progress && (0, Tf.jsx)(Xf.b, {
+              value: tf.progress.value,
+              target: tf.progress.target
+            }), !nf && (0, Tf.jsx)("span", {
+              children: bf("achievements:unlockedOn", {
+                date: (0, rf.c)(ef.code, tf.unlockedAt)
               })
-            }), Wr.toClaim && (0, Lr.jsx)("span", {
+            }), tf.toClaim && (0, Tf.jsx)("span", {
               className: "AchievementRowToClaim",
-              children: Er
-            }), null !== nr && (0, Lr.jsx)("span", {
-              children: nr
-            }), Xr && (0, Lr.jsx)(pr.e, {
-              rarity: Xr
-            }), null !== Wr.companion && (0, Lr.jsxs)("span", {
+              children: uf
+            }), null !== Df && (0, Tf.jsx)("span", {
+              children: Df
+            }), sf && (0, Tf.jsx)(Jf.d, {
+              rarity: sf
+            }), null !== tf.companion && (0, Tf.jsxs)("span", {
               className: "AchievementRowCompanion",
-              children: [(0, Lr.jsx)(Sr.e, {
+              children: [(0, Tf.jsx)(zf.b, {
                 name: "user-group"
-              }), mr("achievements:earnedWith", {
-                name: Wr.companion
+              }), bf("achievements:earnedWith", {
+                name: tf.companion
               })]
             })]
           })]
@@ -115,148 +115,148 @@ export const modules = {
       })
     }
 
-    function ar(rr) {
+    function lf(ff) {
       let {
-        secrets: Wr
-      } = rr;
+        secrets: tf
+      } = ff;
       const {
-        t: or,
-        selectedLanguage: mr
-      } = (0, gr.v)();
-      return (0, Lr.jsxs)("div", {
+        t: If,
+        selectedLanguage: bf
+      } = (0, df.B)();
+      return (0, Tf.jsxs)("div", {
         className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Lr.jsx)(Ur.c, {
+        children: [(0, Tf.jsx)(Cf.e, {
           className: "AchievementRowIcon",
-          scope: Wr[0].scope,
-          id: Wr[0].id,
+          scope: tf[0].scope,
+          id: tf[0].id,
           locked: !0,
           hidden: !0
-        }), (0, Lr.jsxs)("div", {
+        }), (0, Tf.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Lr.jsx)("span", {
+          children: [(0, Tf.jsx)("span", {
             className: "AchievementRowTitle",
-            children: 1 === Wr.length ? or("achievements:secretCountOne") : or("achievements:secretCountMany", {
-              count: Wr.length.toLocaleString(mr.code)
+            children: 1 === tf.length ? If("achievements:secretCountOne") : If("achievements:secretCountMany", {
+              count: tf.length.toLocaleString(bf.code)
             })
-          }), (0, Qr.q)(Wr).map((rr => {
-            let [Wr, xr] = rr;
-            return (0, Lr.jsx)("span", {
+          }), (0, kf.k)(tf).map((ff => {
+            let [tf, ef] = ff;
+            return (0, Tf.jsx)("span", {
               className: "AchievementRowDescription",
-              children: 1 === xr ? or("achievements:secretHint", {
-                hint: Wr
-              }) : or("achievements:secretHintShared", {
-                hint: Wr,
-                count: xr.toLocaleString(mr.code)
+              children: 1 === ef ? If("achievements:secretHint", {
+                hint: tf
+              }) : If("achievements:secretHintShared", {
+                hint: tf,
+                count: ef.toLocaleString(bf.code)
               })
-            }, Wr)
+            }, tf)
           }))]
         })]
       })
     }
-    var Cr = or(40036);
-    const Ar = 6;
+    var Bf = If(40050);
+    const Qf = 6;
 
-    function fr(rr) {
-      var Wr;
+    function Yf(ff) {
+      var tf;
       let {
-        gameNameWithVariation: or,
-        inEventPanel: mr
-      } = rr;
-      const xr = function(rr) {
-          var Wr;
-          return null !== (Wr = dr.h.getAchievementSetsForGame((0, Zr.f)(rr, !0))[0]) && void 0 !== Wr ? Wr : null
-        }(or),
-        Vr = (0, Cr.h)(xr && {
-          achScope: xr.scope
+        gameNameWithVariation: If,
+        inEventPanel: bf
+      } = ff;
+      const ef = function(ff) {
+          var tf;
+          return null !== (tf = Ef.g.getAchievementSetsForGame((0, nf.h)(ff, !0))[0]) && void 0 !== tf ? tf : null
+        }(If),
+        Lf = (0, Bf.i)(ef && {
+          achScope: ef.scope
         }),
-        gr = "loaded" === Vr.status ? Vr.response : null;
-      return xr && null !== (null === gr || void 0 === gr ? void 0 : gr.achView) && (0, Rr.f)(null !== (Wr = null === gr || void 0 === gr ? void 0 : gr.achReleasedScopes) && void 0 !== Wr ? Wr : Rr.c.releasedSets, xr.scope) ? (0, Lr.jsx)(wr, {
-        set: xr,
-        response: gr,
-        inEventPanel: mr
+        df = "loaded" === Lf.status ? Lf.response : null;
+      return ef && null !== (null === df || void 0 === df ? void 0 : df.achView) && (0, af.h)(null !== (tf = null === df || void 0 === df ? void 0 : df.achReleasedScopes) && void 0 !== tf ? tf : af.c.releasedSets, ef.scope) ? (0, Tf.jsx)(Af, {
+        set: ef,
+        response: df,
+        inEventPanel: bf
       }) : null
     }
 
-    function wr(rr) {
+    function Af(ff) {
       let {
-        set: Wr,
-        response: or,
-        inEventPanel: xr
-      } = rr;
+        set: tf,
+        response: If,
+        inEventPanel: ef
+      } = ff;
       const {
-        t: Zr,
-        selectedLanguage: dr
-      } = (0, gr.v)(), [Nr, Ur] = (0, mr.useState)(!1), zr = (0, mr.useMemo)((() => function(rr) {
-        var Wr, or, mr, xr, Vr, Zr, dr, gr;
-        return (0, Xr.e)({
-          hasRecord: null !== rr,
-          releasedScopes: null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.achReleasedScopes) && void 0 !== Wr ? Wr : Rr.c.releasedSets,
+        t: nf,
+        selectedLanguage: Ef
+      } = (0, df.B)(), [of, Cf] = (0, bf.useState)(!1), wf = (0, bf.useMemo)((() => function(ff) {
+        var tf, If, bf, ef, Lf, nf, Ef, df;
+        return (0, sf.e)({
+          hasRecord: null !== ff,
+          releasedScopes: null !== (tf = null === ff || void 0 === ff ? void 0 : ff.achReleasedScopes) && void 0 !== tf ? tf : af.c.releasedSets,
           scopes: [],
           rewardScopes: [],
-          unlocks: null !== (or = null === rr || void 0 === rr || null === (mr = rr.achOwnSet) || void 0 === mr ? void 0 : mr.achUnlocks) && void 0 !== or ? or : {},
-          claims: null !== (xr = null === rr || void 0 === rr || null === (Vr = rr.achOwnSet) || void 0 === Vr ? void 0 : Vr.achClaims) && void 0 !== xr ? xr : {},
-          counters: null !== (Zr = null === rr || void 0 === rr || null === (dr = rr.achOwnSet) || void 0 === dr ? void 0 : dr.achCounters) && void 0 !== Zr ? Zr : {},
-          showcase: null !== (gr = null === rr || void 0 === rr ? void 0 : rr.achView.achShowcase) && void 0 !== gr ? gr : [],
+          unlocks: null !== (If = null === ff || void 0 === ff || null === (bf = ff.achOwnSet) || void 0 === bf ? void 0 : bf.achUnlocks) && void 0 !== If ? If : {},
+          claims: null !== (ef = null === ff || void 0 === ff || null === (Lf = ff.achOwnSet) || void 0 === Lf ? void 0 : Lf.achClaims) && void 0 !== ef ? ef : {},
+          counters: null !== (nf = null === ff || void 0 === ff || null === (Ef = ff.achOwnSet) || void 0 === Ef ? void 0 : Ef.achCounters) && void 0 !== nf ? nf : {},
+          showcase: null !== (df = null === ff || void 0 === ff ? void 0 : ff.achView.achShowcase) && void 0 !== df ? df : [],
           creatorGames: [],
           creatorSet: null,
           companions: {}
         })
-      }(or)), [or]), Dr = (0, Qr.t)(zr, Wr), pr = Dr.filter((rr => !rr.hidden)), Kr = Dr.filter((rr => rr.hidden)), lr = (0, Qr.z)(zr, Wr), Cr = {
+      }(If)), [If]), Uf = (0, kf.l)(wf, tf), Jf = Uf.filter((ff => !ff.hidden)), rf = Uf.filter((ff => ff.hidden)), Of = (0, kf.s)(wf, tf), Bf = {
         claims: null,
         saveShowcase: null,
-        rarities: (0, Er.c)(),
+        rarities: (0, uf.b)(),
         friends: null
-      }, fr = pr.length > Ar || Kr.length > 0;
-      return 0 === Dr.length ? null : (0, Lr.jsx)("section", {
-        className: Vr()("GameAchievementsPanel", {
-          InEventPanel: xr
+      }, Yf = Jf.length > Qf || rf.length > 0;
+      return 0 === Uf.length ? null : (0, Tf.jsx)("section", {
+        className: Lf()("GameAchievementsPanel", {
+          InEventPanel: ef
         }),
-        children: (0, Lr.jsxs)("div", {
+        children: (0, Tf.jsxs)("div", {
           className: "GameAchievementsPanelCard",
-          children: [(0, Lr.jsxs)("div", {
+          children: [(0, Tf.jsxs)("div", {
             className: "GameAchievementsPanelHeader",
-            children: [(0, Lr.jsxs)("h2", {
+            children: [(0, Tf.jsxs)("h2", {
               className: "GameAchievementsPanelTitle",
-              children: [(0, Lr.jsx)(Sr.e, {
+              children: [(0, Tf.jsx)(zf.b, {
                 name: "trophy"
-              }), Zr("achievements:tab")]
-            }), null !== or && lr.total > 0 && (0, Lr.jsx)(Br.b, {
-              value: lr.unlocked,
-              target: lr.total,
+              }), nf("achievements:tab")]
+            }), null !== If && Of.total > 0 && (0, Tf.jsx)(Xf.b, {
+              value: Of.unlocked,
+              target: Of.total,
               compact: !0
-            }), null === or && lr.total > 0 && (0, Lr.jsx)("span", {
+            }), null === If && Of.total > 0 && (0, Tf.jsx)("span", {
               className: "GameAchievementsPanelCount",
-              children: Zr("achievements:gameToEarn", {
-                count: lr.total.toLocaleString(dr.code)
+              children: nf("achievements:gameToEarn", {
+                count: Of.total.toLocaleString(Ef.code)
               })
             })]
-          }), (0, Lr.jsxs)("div", {
+          }), (0, Tf.jsxs)("div", {
             className: "GameAchievementsPanelList",
-            children: [(Nr ? pr : pr.slice(0, Ar)).map((rr => (0, Lr.jsx)(Fr, {
-              view: rr,
-              context: Cr
-            }, rr.key))), Nr && Kr.length > 0 && (0, Lr.jsx)(ar, {
-              secrets: Kr
+            children: [(of ? Jf : Jf.slice(0, Qf)).map((ff => (0, Tf.jsx)(Kf, {
+              view: ff,
+              context: Bf
+            }, ff.key))), of && rf.length > 0 && (0, Tf.jsx)(lf, {
+              secrets: rf
             })]
-          }), fr && (0, Lr.jsx)(nr.cb, {
+          }), Yf && (0, Tf.jsx)(Df.db, {
             className: "GameAchievementsPanelMore SmallTextLight",
             onClick: () => {
-              Ur(!Nr)
+              Cf(!of)
             },
-            children: Nr ? Zr("achievements:showLess") : Zr("achievements:showAll", {
-              count: Dr.length.toLocaleString(dr.code)
+            children: of ? nf("achievements:showLess") : nf("achievements:showAll", {
+              count: Uf.length.toLocaleString(Ef.code)
             })
           })]
         })
       })
     }
   },
-  37512: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  37492: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = 10
+    const bf = 10
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

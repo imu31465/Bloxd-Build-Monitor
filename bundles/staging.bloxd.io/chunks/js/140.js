@@ -1,199 +1,199 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  37084: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr
+  37081: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => af
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(68),
-      Zr = or(6318),
-      dr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(77),
+      nf = If(6326),
+      Ef = If(1474);
 
-    function Rr(rr) {
+    function af(ff) {
       let {
-        locked: Wr,
-        children: or
-      } = rr;
-      const mr = (0, Vr.useRef)(null),
-        Rr = (0, Zr.g)(mr, "y");
-      return (0, dr.jsx)("div", {
-        ref: mr,
-        className: xr()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Rr.before,
-          CreateCustomLobbyBodyMoreBelow: Rr.after
+        locked: tf,
+        children: If
+      } = ff;
+      const bf = (0, Lf.useRef)(null),
+        af = (0, nf.i)(bf, "y");
+      return (0, Ef.jsx)("div", {
+        ref: bf,
+        className: ef()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: af.before,
+          CreateCustomLobbyBodyMoreBelow: af.after
         }),
-        "data-pad-ignore": Wr || void 0,
-        children: or
+        "data-pad-ignore": tf || void 0,
+        children: If
       })
     }
   },
-  40175: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      showFirstWorldSetupPopup: () => Ur
+  40204: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      showFirstWorldSetupPopup: () => Cf
     });
-    or(7133), or(37071);
-    var mr = or(6364),
-      xr = or(68),
-      Vr = or(2713),
-      Zr = or(1329),
-      dr = or(1604),
-      Rr = or(37084),
-      gr = or(1644),
-      Xr = or(7139),
-      nr = or(1733),
-      Sr = or(2635),
-      Er = or(37081),
-      Br = or(6357),
-      Nr = or(1425);
+    If(7095), If(37063);
+    var bf = If(6368),
+      ef = If(77),
+      Lf = If(2802),
+      nf = If(1379),
+      Ef = If(1641),
+      af = If(37081),
+      df = If(1686),
+      sf = If(7100),
+      Df = If(1768),
+      zf = If(2728),
+      uf = If(37074),
+      Xf = If(6365),
+      of = If(1474);
 
-    function Ur(rr) {
-      const Wr = {
+    function Cf(ff) {
+      const tf = {
         requested: !1,
         closed: !1,
         requestClose: () => {}
       };
-      dr.NotificationProvider.showCustomPopup({
-        body: or => (0, Nr.jsx)(zr, {
-          flow: Wr,
-          close: or,
-          ...rr
+      Ef.NotificationProvider.showCustomPopup({
+        body: If => (0, of.jsx)(wf, {
+          flow: tf,
+          close: If,
+          ...ff
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         ignoreBackgroundPress: !0,
         onExitButton: () => {
-          Wr.requestClose("x")
+          tf.requestClose("x")
         },
         dismiss: () => {
-          Wr.requestClose("back")
+          tf.requestClose("back")
         },
         onClose: () => {
-          Wr.closed = !0, Wr.requested || (0, Br.p)("none")
+          tf.closed = !0, tf.requested || (0, Xf.k)("none")
         }
       })
     }
 
-    function zr(rr) {
+    function wf(ff) {
       let {
-        flow: Wr,
-        close: or,
-        onCreating: dr,
-        onCreated: Ur,
-        onFailedClosed: zr,
-        join: Dr
-      } = rr;
+        flow: tf,
+        close: If,
+        onCreating: Ef,
+        onCreated: Cf,
+        onFailedClosed: wf,
+        join: Uf
+      } = ff;
       const {
-        t: pr
-      } = (0, Zr.v)(), [Kr, Lr] = (0, xr.useState)(mr.v), [lr, Qr] = (0, xr.useState)(!1), [Fr, ar] = (0, xr.useState)(!1), [Cr, Ar] = (0, xr.useState)(""), fr = (0, xr.useRef)(performance.now()), wr = (0, Sr.d)();
-      (0, xr.useEffect)((() => {
-        (0, Br.v)()
+        t: Jf
+      } = (0, nf.B)(), [rf, Tf] = (0, ef.useState)(bf.v), [Of, kf] = (0, ef.useState)(!1), [Kf, lf] = (0, ef.useState)(!1), [Bf, Qf] = (0, ef.useState)(""), Yf = (0, ef.useRef)(performance.now()), Af = (0, zf.b)();
+      (0, ef.useEffect)((() => {
+        (0, Xf.s)()
       }), []);
-      const Or = () => (performance.now() - fr.current) / 1e3,
-        kr = rr => ({
-          isEnabled: () => Kr.plugins[rr],
-          YF: Wr => {
-            (0, Br.q)({
-              plugin: rr,
-              enabled: Wr
-            }), Lr({
-              ...Kr,
+      const Sf = () => (performance.now() - Yf.current) / 1e3,
+        Vf = ff => ({
+          isEnabled: () => rf.plugins[ff],
+          XT: tf => {
+            (0, Xf.o)({
+              plugin: ff,
+              enabled: tf
+            }), Tf({
+              ...rf,
               plugins: {
-                ...Kr.plugins,
-                [rr]: Wr
+                ...rf.plugins,
+                [ff]: tf
               }
             })
           }
         }),
-        hr = rr => {
-          (0, Br.i)(rr, Or()), Wr.requested = !0, ar(!0), dr(!0), Ar(""), (0, Br.r)(Kr), Vr.d.createPersonalWorld(Kr).then((rr => {
-            dr(!1);
-            const mr = Ur(rr);
-            !Wr.closed && wr.current ? (or(), Dr(rr)) : mr || (0, Br.p)("pn")
-          }), (rr => {
-            if (console.error("Failed to create personal world:", rr), dr(!1), Wr.requested = !1, Wr.closed || !wr.current) return (0, Br.p)("none"), void zr(rr);
-            Ar(rr.message), ar(!1)
+        jf = ff => {
+          (0, Xf.d)(ff, Sf()), tf.requested = !0, lf(!0), Ef(!0), Qf(""), (0, Xf.q)(rf), Lf.e.createPersonalWorld(rf).then((ff => {
+            Ef(!1);
+            const bf = Cf(ff);
+            !tf.closed && Af.current ? (If(), Uf(ff)) : bf || (0, Xf.k)("ls")
+          }), (ff => {
+            if (console.error("Failed to create personal world:", ff), Ef(!1), tf.requested = !1, tf.closed || !Af.current) return (0, Xf.k)("none"), void wf(ff);
+            Qf(ff.message), lf(!1)
           }))
         };
-      (0, xr.useLayoutEffect)((() => {
-        Wr.requestClose = rr => {
-          if (Wr.requested || Cr) return (0, Br.i)(rr, Or()), void or();
-          hr(rr)
+      (0, ef.useLayoutEffect)((() => {
+        tf.requestClose = ff => {
+          if (tf.requested || Bf) return (0, Xf.d)(ff, Sf()), void If();
+          jf(ff)
         }
       }));
-      const cr = (0, Br.e)(Kr, pr);
-      return (0, Nr.jsxs)("div", {
+      const Rf = (0, Xf.c)(rf, Jf);
+      return (0, of.jsxs)("div", {
         className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, Nr.jsx)("div", {
+        children: [(0, of.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, Nr.jsx)("div", {
+          children: (0, of.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: pr("homePage:myWorld")
+            children: Jf("homePage:myWorld")
           })
-        }), (0, Nr.jsxs)("div", {
+        }), (0, of.jsxs)("div", {
           className: "FirstWorldSetupLead",
-          children: [(0, Nr.jsx)("div", {
+          children: [(0, of.jsx)("div", {
             className: "FirstWorldSetupSummary",
-            children: cr
-          }), (0, Nr.jsx)(nr.n, {
+            children: Rf
+          }), (0, of.jsx)(Df.q, {
             className: "FirstWorldSetupPlay",
             padDefaultFocus: !0,
-            loading: Fr,
+            loading: Kf,
             onClick: () => {
-              hr("play")
+              jf("play")
             },
-            children: pr("general:play")
-          }), Cr && (0, Nr.jsx)("div", {
+            children: Jf("general:play")
+          }), Bf && (0, of.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Cr
-          }), (0, Nr.jsxs)("button", {
+            children: Bf
+          }), (0, of.jsxs)("button", {
             type: "button",
             className: "FirstWorldSetupCustomise",
-            "aria-expanded": lr,
-            disabled: Fr,
+            "aria-expanded": Of,
+            disabled: Kf,
             onClick: () => {
-              lr || (0, Br.m)(), Qr(!lr)
+              Of || (0, Xf.g)(), kf(!Of)
             },
-            children: [pr("general:customize"), (0, Nr.jsx)(gr.e, {
-              name: lr ? "caret-up" : "caret-down"
+            children: [Jf("general:customize"), (0, of.jsx)(df.b, {
+              name: Of ? "caret-up" : "caret-down"
             })]
           })]
-        }), lr && (0, Nr.jsx)(Rr.c, {
-          locked: Fr,
-          children: (0, Nr.jsxs)("div", {
+        }), Of && (0, of.jsx)(af.e, {
+          locked: Kf,
+          children: (0, of.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, Nr.jsx)(Er.d, {
-              value: Kr.defaultGamemode,
-              onChange: rr => {
-                (0, mr.w)(rr) && rr !== Kr.defaultGamemode && ((0, Br.q)({
-                  defaultGamemode: rr
-                }), Lr({
-                  ...Kr,
-                  defaultGamemode: rr
+            children: [(0, of.jsx)(uf.c, {
+              value: rf.defaultGamemode,
+              onChange: ff => {
+                (0, bf.y)(ff) && ff !== rf.defaultGamemode && ((0, Xf.o)({
+                  defaultGamemode: ff
+                }), Tf({
+                  ...rf,
+                  defaultGamemode: ff
                 }))
               },
               showAll: !1,
-              disabled: Fr
-            }), (0, Nr.jsx)(Er.g, {
-              mapTypes: mr.k,
-              value: Kr.mapType,
-              onChange: rr => {
-                (0, mr.z)(rr) && rr !== Kr.mapType && ((0, Br.q)({
-                  mapType: rr
-                }), Lr({
-                  ...Kr,
-                  mapType: rr
+              disabled: Kf
+            }), (0, of.jsx)(uf.e, {
+              mapTypes: bf.f,
+              value: rf.mapType,
+              onChange: ff => {
+                (0, bf.z)(ff) && ff !== rf.mapType && ((0, Xf.o)({
+                  mapType: ff
+                }), Tf({
+                  ...rf,
+                  mapType: ff
                 }))
               },
               showAll: !1,
-              disabled: Fr
-            }), (0, Nr.jsx)(Xr.c, {
+              disabled: Kf
+            }), (0, of.jsx)(sf.c, {
               callbacks: {
-                dayNight: kr("dayNight"),
-                fallDamage: kr("fallDamage"),
-                survivalGuns: kr("survivalGuns")
+                dayNight: Vf("dayNight"),
+                fallDamage: Vf("fallDamage"),
+                survivalGuns: Vf("survivalGuns")
               },
-              disabled: Fr,
+              disabled: Kf,
               advancedMode: !1
             })]
           })
@@ -201,89 +201,89 @@ export const modules = {
       })
     }
   },
-  7139: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => gr
+  7100: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(6364),
-      Zr = or(1329),
-      dr = or(1425);
-    const Rr = [...Vr.m, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(6368),
+      nf = If(1379),
+      Ef = If(1474);
+    const af = [...Lf.h, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function gr(rr) {
+    function df(ff) {
       const {
-        disabled: Wr,
-        hideWrapper: or
-      } = rr, {
-        t: mr
-      } = (0, Zr.v)(), gr = rr.advancedMode ? Rr.map((Wr => [Wr, rr.callbacks[Wr]])) : Vr.m.map((Wr => [Wr, rr.callbacks[Wr]])), nr = (0, dr.jsx)("div", {
-        className: xr()("PluginsGrid", {
-          SectionBody: !or
+        disabled: tf,
+        hideWrapper: If
+      } = ff, {
+        t: bf
+      } = (0, nf.B)(), df = ff.advancedMode ? af.map((tf => [tf, ff.callbacks[tf]])) : Lf.h.map((tf => [tf, ff.callbacks[tf]])), Df = (0, Ef.jsx)("div", {
+        className: ef()("PluginsGrid", {
+          SectionBody: !If
         }),
-        children: gr.map((rr => {
-          let [or, mr] = rr;
-          return (0, dr.jsx)(Xr, {
-            plugin: or,
-            callbacks: mr,
-            disabled: Wr
-          }, or)
+        children: df.map((ff => {
+          let [If, bf] = ff;
+          return (0, Ef.jsx)(sf, {
+            plugin: If,
+            callbacks: bf,
+            disabled: tf
+          }, If)
         }))
       });
-      return or ? nr : (0, dr.jsxs)("div", {
+      return If ? Df : (0, Ef.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, dr.jsx)("div", {
+        children: [(0, Ef.jsx)("div", {
           className: "SectionTitle",
-          children: mr("worldBuilder:pluginsSection")
-        }), nr]
+          children: bf("worldBuilder:pluginsSection")
+        }), Df]
       })
     }
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        plugin: Wr,
+        plugin: tf,
         callbacks: {
-          isEnabled: or,
-          YF: mr
+          isEnabled: If,
+          XT: bf
         },
-        disabled: Vr
-      } = rr;
+        disabled: Lf
+      } = ff;
       const {
-        t: Rr
-      } = (0, Zr.v)(), gr = or();
-      return (0, dr.jsxs)("div", {
-        className: xr()("PluginCard", {
-          PluginCardEnabled: gr,
-          PluginCardDisabledForm: Vr
+        t: af
+      } = (0, nf.B)(), df = If();
+      return (0, Ef.jsxs)("div", {
+        className: ef()("PluginCard", {
+          PluginCardEnabled: df,
+          PluginCardDisabledForm: Lf
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": Vr || void 0,
+        "aria-disabled": Lf || void 0,
         onClick: () => {
-          Vr || mr(!gr)
+          Lf || bf(!df)
         },
-        children: [(0, dr.jsx)("div", {
+        children: [(0, Ef.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, dr.jsx)("img", {
-            src: `/textures/games/classic/customGames/${Wr}.png`,
-            alt: Wr
+          children: (0, Ef.jsx)("img", {
+            src: `/textures/games/classic/customGames/${tf}.png`,
+            alt: tf
           })
-        }), (0, dr.jsxs)("div", {
+        }), (0, Ef.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, dr.jsx)("div", {
+          children: [(0, Ef.jsx)("div", {
             className: "PluginCardTitle",
-            children: Rr(nr[Wr])
-          }), (0, dr.jsx)("div", {
+            children: af(Df[tf])
+          }), (0, Ef.jsx)("div", {
             className: "PluginCardDescription",
-            children: Rr(Sr[Wr])
+            children: af(zf[tf])
           })]
-        }), (0, dr.jsx)("span", {
+        }), (0, Ef.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Rr(gr ? "general:on" : "general:off")
+          children: af(df ? "general:on" : "general:off")
         })]
       })
     }
-    const nr = {
+    const Df = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -292,7 +292,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Sr = {
+      zf = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -302,97 +302,97 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  37081: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => gr,
-      g: () => Xr
+  37074: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => df,
+      e: () => sf
     });
-    or(68);
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(6364),
-      Zr = or(412),
-      dr = or(1329),
-      Rr = or(1425);
+    If(77);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(6368),
+      nf = If(440),
+      Ef = If(1379),
+      af = If(1474);
 
-    function gr(rr) {
+    function df(ff) {
       let {
-        value: Wr,
-        onChange: or,
-        showAll: mr,
-        disabled: gr = !1
-      } = rr;
+        value: tf,
+        onChange: If,
+        showAll: bf,
+        disabled: df = !1
+      } = ff;
       const {
-        t: Xr
-      } = (0, dr.v)();
-      return (0, Rr.jsxs)("div", {
-        className: xr()("BloxdForm GamemodeForm", {
-          BasicOptions: !mr
+        t: sf
+      } = (0, Ef.B)();
+      return (0, af.jsxs)("div", {
+        className: ef()("BloxdForm GamemodeForm", {
+          BasicOptions: !bf
         }),
-        children: [(0, Rr.jsx)("div", {
+        children: [(0, af.jsx)("div", {
           className: "SectionTitle",
-          children: Xr("classic:defaultGamemode")
-        }), (0, Rr.jsx)("div", {
+          children: sf("classic:defaultGamemode")
+        }), (0, af.jsx)("div", {
           className: "SectionBody",
-          children: Vr.E.map((rr => mr || (0, Vr.w)(rr) ? (0, Rr.jsx)("button", {
+          children: Lf.B.map((ff => bf || (0, Lf.y)(ff) ? (0, af.jsx)("button", {
             type: "button",
-            className: xr()("WorldGamemode", {
-              Selected: Wr === rr
+            className: ef()("WorldGamemode", {
+              Selected: tf === ff
             }),
-            disabled: gr,
+            disabled: df,
             onClick: () => {
-              or(rr)
+              If(ff)
             },
             style: {
-              "--background-image": `url(${Zr.v[rr]})`
+              "--background-image": `url(${nf.v[ff]})`
             },
-            children: Zr.s[rr]
-          }, rr) : null))
+            children: nf.t[ff]
+          }, ff) : null))
         })]
       })
     }
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        mapTypes: Wr,
-        value: or,
-        onChange: mr,
-        showAll: gr,
-        disabled: Xr = !1,
-        children: nr
-      } = rr;
+        mapTypes: tf,
+        value: If,
+        onChange: bf,
+        showAll: df,
+        disabled: sf = !1,
+        children: Df
+      } = ff;
       const {
-        t: Sr
-      } = (0, dr.v)();
-      return (0, Rr.jsxs)("div", {
-        className: xr()("BloxdForm MapTypeForm", {
-          BasicOptions: !gr
+        t: zf
+      } = (0, Ef.B)();
+      return (0, af.jsxs)("div", {
+        className: ef()("BloxdForm MapTypeForm", {
+          BasicOptions: !df
         }),
-        children: [(0, Rr.jsx)("div", {
+        children: [(0, af.jsx)("div", {
           className: "SectionTitle",
-          children: Sr("customLobby:mapType")
-        }), (0, Rr.jsx)("div", {
+          children: zf("customLobby:mapType")
+        }), (0, af.jsx)("div", {
           className: "SectionBody",
-          children: Wr.map((rr => gr || (0, Vr.z)(rr) ? (0, Rr.jsx)("button", {
+          children: tf.map((ff => df || (0, Lf.z)(ff) ? (0, af.jsx)("button", {
             type: "button",
-            className: xr()("MapType", {
-              Selected: or === rr
+            className: ef()("MapType", {
+              Selected: If === ff
             }),
-            disabled: Xr,
+            disabled: sf,
             onClick: () => {
-              mr(rr)
+              bf(ff)
             },
             style: {
-              "--background-image": `url(${Zr.l[rr]})`
+              "--background-image": `url(${nf.o[ff]})`
             },
-            children: Zr.i[rr]
-          }, rr) : null))
-        }), nr]
+            children: nf.n[ff]
+          }, ff) : null))
+        }), Df]
       })
     }
   },
-  7133: () => {},
-  37071: () => {}
+  7095: () => {},
+  37063: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,121 +1,121 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  41956: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr,
-      d: () => dr,
-      h: () => Zr
+  41908: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af,
+      f: () => Ef,
+      h: () => nf
     });
-    var mr = or(41960),
-      xr = or(6995),
-      Vr = or(41963);
+    var bf = If(41911),
+      ef = If(6959),
+      Lf = If(41919);
 
-    function Zr(rr) {
-      return rr.payloadKind === xr.Ac.Msgpack ? (0, mr.d)(rr.payload) : void 0
+    function nf(ff) {
+      return ff.payloadKind === ef.ic.Msgpack ? (0, bf.e)(ff.payload) : void 0
     }
 
-    function dr(rr, Wr) {
-      if (Wr.payloadKind === xr.Ac.Bytes || Wr.payloadKind === xr.Ac.MsgpackBin) return (0, Vr.c)(rr, Wr.payload)
+    function Ef(ff, tf) {
+      if (tf.payloadKind === ef.ic.Bytes || tf.payloadKind === ef.ic.MsgpackBin) return (0, Lf.b)(ff, tf.payload)
     }
 
-    function Rr(rr) {
-      return null !== rr && "object" === typeof rr
+    function af(ff) {
+      return null !== ff && "object" === typeof ff
     }
   },
-  41967: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => nr,
-      f: () => Sr,
-      i: () => Er,
-      m: () => Xr,
-      n: () => Ur
+  41923: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Df,
+      d: () => zf,
+      f: () => uf,
+      g: () => sf,
+      k: () => Cf
     });
-    var mr = or(6995),
-      xr = or(39841);
-    const Vr = new Map,
-      Zr = new Set,
-      dr = new Set;
-    let Rr = 0,
-      gr = 0;
+    var bf = If(6959),
+      ef = If(39865);
+    const Lf = new Map,
+      nf = new Set,
+      Ef = new Set;
+    let af = 0,
+      df = 0;
 
-    function Xr(rr, Wr) {
-      let or = Vr.get(rr);
-      return or || (or = new Set, Vr.set(rr, or)), or.add(Wr), () => {
-        or.delete(Wr)
+    function sf(ff, tf) {
+      let If = Lf.get(ff);
+      return If || (If = new Set, Lf.set(ff, If)), If.add(tf), () => {
+        If.delete(tf)
       }
     }
 
-    function nr() {
-      return 0 !== Rr
+    function Df() {
+      return 0 !== af
     }
 
-    function Sr(rr) {
-      return Zr.add(rr), () => {
-        Zr.delete(rr)
+    function zf(ff) {
+      return nf.add(ff), () => {
+        nf.delete(ff)
       }
     }
 
-    function Er(rr) {
-      return dr.add(rr), () => {
-        dr.delete(rr)
+    function uf(ff) {
+      return Ef.add(ff), () => {
+        Ef.delete(ff)
       }
     }
-    const Br = "A raw message listener threw";
+    const Xf = "A raw message listener threw";
 
-    function Nr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr;
-      for (const mr of Wr) try {
-        mr()
-      } catch (or) {
-        rr ? (0, xr.n)(or, Br) : console.error(Br, or)
+    function of(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nf;
+      for (const bf of tf) try {
+        bf()
+      } catch (If) {
+        ff ? (0, ef.m)(If, Xf) : console.error(Xf, If)
       }
     }
-    const Ur = {
-      fire: function(rr) {
-        if ("connection" === rr.type) {
-          const Wr = rr.phase === mr.H.Activated && rr.conn !== Rr && rr.conn > gr,
-            or = (rr.phase === mr.H.Left || rr.phase === mr.H.Closed) && rr.conn === Rr;
-          return void(Wr || or ? (Rr = Wr ? rr.conn : 0, Nr(!0)) : rr.phase === mr.H.Resumed && 0 !== Rr && rr.conn > gr && (Rr = rr.conn, Nr(!0, dr)))
+    const Cf = {
+      fire: function(ff) {
+        if ("connection" === ff.type) {
+          const tf = ff.phase === bf.M.Activated && ff.conn !== af && ff.conn > df,
+            If = (ff.phase === bf.M.Left || ff.phase === bf.M.Closed) && ff.conn === af;
+          return void(tf || If ? (af = tf ? ff.conn : 0, of(!0)) : ff.phase === bf.M.Resumed && 0 !== af && ff.conn > df && (af = ff.conn, of(!0, Ef)))
         }
-        const Wr = Vr.get(rr.LZ);
-        if (Wr && rr.conn === Rr && 0 !== Rr)
-          for (const mr of Wr) try {
-            mr(rr)
-          } catch (or) {
-            (0, xr.n)(or, Br)
+        const tf = Lf.get(ff.Xn);
+        if (tf && ff.conn === af && 0 !== af)
+          for (const bf of tf) try {
+            bf(ff)
+          } catch (If) {
+            (0, ef.m)(If, Xf)
           }
       },
-      close: function(rr) {
-        gr = Math.max(gr, rr, Rr), 0 !== Rr && (Rr = 0, Nr(!1))
+      close: function(ff) {
+        df = Math.max(df, ff, af), 0 !== af && (af = 0, of(!1))
       }
     }
   },
-  41960: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      e: () => Xr
+  41911: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => ef,
+      g: () => sf
     });
-    const mr = new TextDecoder;
+    const bf = new TextDecoder;
 
-    function xr(rr) {
-      const Wr = new Vr(rr),
-        or = Wr.value();
-      if (Wr.at !== rr.length) throw new Error(`msgpack: ${rr.length-Wr.at} bytes after the value`);
-      return or
+    function ef(ff) {
+      const tf = new Lf(ff),
+        If = tf.value();
+      if (tf.at !== ff.length) throw new Error(`msgpack: ${ff.length-tf.at} bytes after the value`);
+      return If
     }
-    class Vr {
-      constructor(rr) {
-        this.bytes = rr, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(rr.buffer, rr.byteOffset, rr.byteLength)
+    class Lf {
+      constructor(ff) {
+        this.bytes = ff, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ff.buffer, ff.byteOffset, ff.byteLength)
       }
       value() {
-        const rr = this.u8();
-        if (rr <= 127) return rr;
-        if (rr >= 224) return rr - 256;
-        if (rr >= 128 && rr <= 143) return this.map(15 & rr);
-        if (rr >= 144 && rr <= 159) return this.array(15 & rr);
-        if (rr >= 160 && rr <= 191) return this.str(31 & rr);
-        switch (rr) {
+        const ff = this.u8();
+        if (ff <= 127) return ff;
+        if (ff >= 224) return ff - 256;
+        if (ff >= 128 && ff <= 143) return this.map(15 & ff);
+        if (ff >= 144 && ff <= 159) return this.array(15 & ff);
+        if (ff >= 160 && ff <= 191) return this.str(31 & ff);
+        switch (ff) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${rr.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ff.toString(16)} at ${this.at-1}`)
         }
       }
-      take(rr) {
-        const Wr = this.at;
-        if (Wr + rr > this.bytes.length) throw new Error(`msgpack: ${rr} bytes past the end at ${Wr}`);
-        return this.at = Wr + rr, Wr
+      take(ff) {
+        const tf = this.at;
+        if (tf + ff > this.bytes.length) throw new Error(`msgpack: ${ff} bytes past the end at ${tf}`);
+        return this.at = tf + ff, tf
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,931 +196,931 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(rr) {
-        const Wr = this.take(8);
-        return rr ? this.view.getBigInt64(Wr, !1) : this.view.getBigUint64(Wr, !1)
+      int64(ff) {
+        const tf = this.take(8);
+        return ff ? this.view.getBigInt64(tf, !1) : this.view.getBigUint64(tf, !1)
       }
-      str(rr) {
-        const Wr = this.take(rr),
-          or = this.bytes;
-        if (rr < 16) {
-          let xr = "";
-          for (let Vr = Wr; Vr < Wr + rr; Vr++) {
-            const Zr = or[Vr];
-            if (Zr >= 128) return mr.decode(or.subarray(Wr, Wr + rr));
-            xr += String.fromCharCode(Zr)
+      str(ff) {
+        const tf = this.take(ff),
+          If = this.bytes;
+        if (ff < 16) {
+          let ef = "";
+          for (let Lf = tf; Lf < tf + ff; Lf++) {
+            const nf = If[Lf];
+            if (nf >= 128) return bf.decode(If.subarray(tf, tf + ff));
+            ef += String.fromCharCode(nf)
           }
-          return xr
+          return ef
         }
-        return mr.decode(or.subarray(Wr, Wr + rr))
+        return bf.decode(If.subarray(tf, tf + ff))
       }
-      bin(rr) {
-        const Wr = this.take(rr);
-        return this.bytes.subarray(Wr, Wr + rr)
+      bin(ff) {
+        const tf = this.take(ff);
+        return this.bytes.subarray(tf, tf + ff)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(rr) {
+      array(ff) {
         this.enter();
-        const Wr = [];
-        for (let or = 0; or < rr; or++) Wr.push(this.value());
-        return this.depth--, Wr
+        const tf = [];
+        for (let If = 0; If < ff; If++) tf.push(this.value());
+        return this.depth--, tf
       }
-      map(rr) {
+      map(ff) {
         this.enter();
-        const Wr = {};
-        for (let or = 0; or < rr; or++) {
-          const rr = this.value(),
-            or = this.value();
-          Wr["__proto__" === rr ? "__proto_" : String(rr)] = or
+        const tf = {};
+        for (let If = 0; If < ff; If++) {
+          const ff = this.value(),
+            If = this.value();
+          tf["__proto__" === ff ? "__proto_" : String(ff)] = If
         }
-        return this.depth--, Wr
+        return this.depth--, tf
       }
-      ext(rr) {
-        const Wr = this.view.getInt8(this.take(1)),
-          or = this.take(rr);
-        if (0 !== Wr) {
-          if (-1 === Wr) {
-            if (1 === rr) return new Date(NaN);
-            if (4 === rr) return new Date(1e3 * this.view.getUint32(or, !1));
-            if (8 === rr) {
-              const rr = this.view.getUint32(or, !1),
-                Wr = rr >>> 2,
-                mr = 4294967296 * (3 & rr) + this.view.getUint32(or + 4, !1);
-              return new Date(1e3 * mr + Wr / 1e6)
+      ext(ff) {
+        const tf = this.view.getInt8(this.take(1)),
+          If = this.take(ff);
+        if (0 !== tf) {
+          if (-1 === tf) {
+            if (1 === ff) return new Date(NaN);
+            if (4 === ff) return new Date(1e3 * this.view.getUint32(If, !1));
+            if (8 === ff) {
+              const ff = this.view.getUint32(If, !1),
+                tf = ff >>> 2,
+                bf = 4294967296 * (3 & ff) + this.view.getUint32(If + 4, !1);
+              return new Date(1e3 * bf + tf / 1e6)
             }
-            if (12 === rr) {
-              const rr = this.view.getUint32(or, !1),
-                Wr = 4294967296 * this.view.getInt32(or + 4, !1) + this.view.getUint32(or + 8, !1);
-              return new Date(1e3 * Wr + rr / 1e6)
+            if (12 === ff) {
+              const ff = this.view.getUint32(If, !1),
+                tf = 4294967296 * this.view.getInt32(If + 4, !1) + this.view.getUint32(If + 8, !1);
+              return new Date(1e3 * tf + ff / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${Wr} of ${rr} bytes`)
+          throw new Error(`msgpack: ext type ${tf} of ${ff} bytes`)
         }
       }
     }
-    const Zr = new TextEncoder,
-      dr = -(2n ** 63n),
-      Rr = 2n ** 63n - 1n,
-      gr = 2n ** 64n - 1n;
+    const nf = new TextEncoder,
+      Ef = -(2n ** 63n),
+      af = 2n ** 63n - 1n,
+      df = 2n ** 64n - 1n;
 
-    function Xr(rr) {
-      const Wr = new nr;
-      return Wr.value(rr, 0), Wr.bytes()
+    function sf(ff) {
+      const tf = new Df;
+      return tf.value(ff, 0), tf.bytes()
     }
-    class nr {
+    class Df {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(rr, Wr) {
-        if (Wr > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof rr) {
+      value(ff, tf) {
+        if (tf > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ff) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(rr ? 195 : 194);
+            return void this.u8(ff ? 195 : 194);
           case "number":
-            return void this.number(rr);
+            return void this.number(ff);
           case "bigint":
-            return void this.bigint(rr);
+            return void this.bigint(ff);
           case "string":
-            return void this.string(rr);
+            return void this.string(ff);
           case "object":
-            if (null === rr) this.u8(192);
-            else if (rr instanceof Uint8Array) this.head(rr.length, 196, -1, 197, 198), this.room(rr.length), this.buf.set(rr, this.at), this.at += rr.length;
-            else if (Array.isArray(rr)) {
-              this.head(rr.length, 220, 144, 220, 221);
-              for (const or of rr) this.value(or, Wr + 1)
+            if (null === ff) this.u8(192);
+            else if (ff instanceof Uint8Array) this.head(ff.length, 196, -1, 197, 198), this.room(ff.length), this.buf.set(ff, this.at), this.at += ff.length;
+            else if (Array.isArray(ff)) {
+              this.head(ff.length, 220, 144, 220, 221);
+              for (const If of ff) this.value(If, tf + 1)
             } else {
-              var or, mr;
-              if (Object.getPrototypeOf(rr) !== Object.prototype && null !== Object.getPrototypeOf(rr)) throw new Error(`msgpack: can't encode a ${null!==(or=null===(mr=rr.constructor)||void 0===mr?void 0:mr.name)&&void 0!==or?or:"object"}`);
+              var If, bf;
+              if (Object.getPrototypeOf(ff) !== Object.prototype && null !== Object.getPrototypeOf(ff)) throw new Error(`msgpack: can't encode a ${null!==(If=null===(bf=ff.constructor)||void 0===bf?void 0:bf.name)&&void 0!==If?If:"object"}`);
               {
-                const or = Object.keys(rr);
-                this.head(or.length, 222, 128, 222, 223);
-                for (const mr of or) this.string(mr), this.value(rr[mr], Wr + 1)
+                const If = Object.keys(ff);
+                this.head(If.length, 222, 128, 222, 223);
+                for (const bf of If) this.string(bf), this.value(ff[bf], tf + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof rr)
+            throw new Error("msgpack: can't encode a " + typeof ff)
         }
       }
-      number(rr) {
-        Number.isInteger(rr) && rr >= -2147483648 && rr <= 4294967295 ? rr >= 0 ? rr < 128 ? this.u8(rr) : rr < 256 ? (this.u8(204), this.u8(rr)) : rr < 65536 ? (this.u8(205), this.u16(rr)) : (this.u8(206), this.u32(rr)) : rr >= -32 ? this.u8(rr + 256) : rr >= -128 ? (this.u8(208), this.u8(rr + 256)) : rr >= -32768 ? (this.u8(209), this.u16(rr + 65536)) : (this.u8(210), this.u32(rr >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, rr, !1), this.at += 8)
+      number(ff) {
+        Number.isInteger(ff) && ff >= -2147483648 && ff <= 4294967295 ? ff >= 0 ? ff < 128 ? this.u8(ff) : ff < 256 ? (this.u8(204), this.u8(ff)) : ff < 65536 ? (this.u8(205), this.u16(ff)) : (this.u8(206), this.u32(ff)) : ff >= -32 ? this.u8(ff + 256) : ff >= -128 ? (this.u8(208), this.u8(ff + 256)) : ff >= -32768 ? (this.u8(209), this.u16(ff + 65536)) : (this.u8(210), this.u32(ff >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ff, !1), this.at += 8)
       }
-      bigint(rr) {
-        const Wr = rr >= dr && rr <= Rr;
-        if (!Wr && (rr < 0n || rr > gr)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(Wr ? 211 : 207), this.room(8), Wr ? this.view.setBigInt64(this.at, rr, !1) : this.view.setBigUint64(this.at, rr, !1), this.at += 8
+      bigint(ff) {
+        const tf = ff >= Ef && ff <= af;
+        if (!tf && (ff < 0n || ff > df)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(tf ? 211 : 207), this.room(8), tf ? this.view.setBigInt64(this.at, ff, !1) : this.view.setBigUint64(this.at, ff, !1), this.at += 8
       }
-      string(rr) {
-        const Wr = Zr.encode(rr);
-        this.head(Wr.length, 217, 160, 218, 219), this.room(Wr.length), this.buf.set(Wr, this.at), this.at += Wr.length
+      string(ff) {
+        const tf = nf.encode(ff);
+        this.head(tf.length, 217, 160, 218, 219), this.room(tf.length), this.buf.set(tf, this.at), this.at += tf.length
       }
-      head(rr, Wr, or, mr, xr) {
-        or >= 0 && rr < (160 === or ? 32 : 16) ? this.u8(or | rr) : Wr !== mr && rr < 256 ? (this.u8(Wr), this.u8(rr)) : rr < 65536 ? (this.u8(mr), this.u16(rr)) : (this.u8(xr), this.u32(rr))
+      head(ff, tf, If, bf, ef) {
+        If >= 0 && ff < (160 === If ? 32 : 16) ? this.u8(If | ff) : tf !== bf && ff < 256 ? (this.u8(tf), this.u8(ff)) : ff < 65536 ? (this.u8(bf), this.u16(ff)) : (this.u8(ef), this.u32(ff))
       }
-      room(rr) {
-        if (this.at + rr <= this.buf.length) return;
-        let Wr = 2 * this.buf.length;
-        for (; Wr < this.at + rr;) Wr *= 2;
-        const or = new Uint8Array(Wr);
-        or.set(this.buf.subarray(0, this.at)), this.buf = or, this.view = new DataView(or.buffer)
+      room(ff) {
+        if (this.at + ff <= this.buf.length) return;
+        let tf = 2 * this.buf.length;
+        for (; tf < this.at + ff;) tf *= 2;
+        const If = new Uint8Array(tf);
+        If.set(this.buf.subarray(0, this.at)), this.buf = If, this.view = new DataView(If.buffer)
       }
-      u8(rr) {
-        this.room(1), this.buf[this.at++] = rr
+      u8(ff) {
+        this.room(1), this.buf[this.at++] = ff
       }
-      u16(rr) {
-        this.room(2), this.view.setUint16(this.at, rr, !1), this.at += 2
+      u16(ff) {
+        this.room(2), this.view.setUint16(this.at, ff, !1), this.at += 2
       }
-      u32(rr) {
-        this.room(4), this.view.setUint32(this.at, rr, !1), this.at += 4
+      u32(ff) {
+        this.room(4), this.view.setUint32(this.at, ff, !1), this.at += 4
       }
     }
   },
-  41963: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr
+  41919: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf
     });
-    var mr = or(41947);
-    const xr = new TextDecoder("utf-8", {
+    var bf = If(41904);
+    const ef = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class Vr {
-      constructor(rr) {
-        this.buf = rr, this.at = 0, this.view = null
+    class Lf {
+      constructor(ff) {
+        this.buf = ff, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let rr = this.u8(),
-          Wr = 127 & rr,
-          or = 128;
-        for (; 128 & rr;) {
-          if (or > 2 ** 63) throw new RangeError("avro: varint too long");
-          rr = this.u8(), Wr += (127 & rr) * or, or *= 128
+        let ff = this.u8(),
+          tf = 127 & ff,
+          If = 128;
+        for (; 128 & ff;) {
+          if (If > 2 ** 63) throw new RangeError("avro: varint too long");
+          ff = this.u8(), tf += (127 & ff) * If, If *= 128
         }
-        return Wr % 2 === 1 ? -(Wr + 1) / 2 : Wr / 2
+        return tf % 2 === 1 ? -(tf + 1) / 2 : tf / 2
       }
       float() {
-        const rr = this.take(4);
-        return this.floats().getFloat32(rr, !0)
+        const ff = this.take(4);
+        return this.floats().getFloat32(ff, !0)
       }
       double() {
-        const rr = this.take(8);
-        return this.floats().getFloat64(rr, !0)
+        const ff = this.take(8);
+        return this.floats().getFloat64(ff, !0)
       }
       str() {
-        const rr = this.size(),
-          Wr = this.take(rr),
-          or = Wr + rr;
-        if (rr <= 32) {
-          let rr = "";
-          for (let mr = Wr; mr < or; mr++) {
-            const Vr = this.buf[mr];
-            if (Vr >= 128) return xr.decode(this.buf.subarray(Wr, or));
-            rr += String.fromCharCode(Vr)
+        const ff = this.size(),
+          tf = this.take(ff),
+          If = tf + ff;
+        if (ff <= 32) {
+          let ff = "";
+          for (let bf = tf; bf < If; bf++) {
+            const Lf = this.buf[bf];
+            if (Lf >= 128) return ef.decode(this.buf.subarray(tf, If));
+            ff += String.fromCharCode(Lf)
           }
-          return rr
+          return ff
         }
-        return xr.decode(this.buf.subarray(Wr, or))
+        return ef.decode(this.buf.subarray(tf, If))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(rr) {
-        const Wr = this.take(rr);
-        return this.buf.slice(Wr, Wr + rr)
+      fixed(ff) {
+        const tf = this.take(ff);
+        return this.buf.slice(tf, tf + ff)
       }
-      index(rr) {
-        const Wr = this.long();
-        if (!(Wr >= 0 && Wr < rr)) throw new RangeError(`avro: index ${Wr} of ${rr}`);
-        return Wr
+      index(ff) {
+        const tf = this.long();
+        if (!(tf >= 0 && tf < ff)) throw new RangeError(`avro: index ${tf} of ${ff}`);
+        return tf
       }
-      Qn(rr) {
-        const Wr = [];
-        for (let or = this.long(); 0 !== or; or = this.long()) {
-          or = this.block(or);
-          for (let mr = 0; mr < or; mr++) Wr.push(rr(this))
+      Ys(ff) {
+        const tf = [];
+        for (let If = this.long(); 0 !== If; If = this.long()) {
+          If = this.block(If);
+          for (let bf = 0; bf < If; bf++) tf.push(ff(this))
         }
-        return Wr
+        return tf
       }
-      map(rr) {
-        const Wr = {};
-        for (let or = this.long(); 0 !== or; or = this.long()) {
-          or = this.block(or);
-          for (let mr = 0; mr < or; mr++) {
-            Wr[this.str()] = rr(this)
+      map(ff) {
+        const tf = {};
+        for (let If = this.long(); 0 !== If; If = this.long()) {
+          If = this.block(If);
+          for (let bf = 0; bf < If; bf++) {
+            tf[this.str()] = ff(this)
           }
         }
-        return Wr
+        return tf
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(rr) {
-        let Wr = rr;
-        if (Wr < 0 && (Wr = -Wr, this.long()), Wr > this.buf.length - this.at) throw new RangeError(`avro: block of ${Wr} items in ${this.buf.length-this.at} bytes`);
-        return Wr
+      block(ff) {
+        let tf = ff;
+        if (tf < 0 && (tf = -tf, this.long()), tf > this.buf.length - this.at) throw new RangeError(`avro: block of ${tf} items in ${this.buf.length-this.at} bytes`);
+        return tf
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const rr = this.long();
-        if (rr < 0) throw new RangeError(`avro: length ${rr}`);
-        return rr
+        const ff = this.long();
+        if (ff < 0) throw new RangeError(`avro: length ${ff}`);
+        return ff
       }
       u8() {
-        const rr = this.buf[this.at];
-        if (void 0 === rr) throw new RangeError("avro: truncated");
-        return this.at++, rr
+        const ff = this.buf[this.at];
+        if (void 0 === ff) throw new RangeError("avro: truncated");
+        return this.at++, ff
       }
-      take(rr) {
-        const Wr = this.at;
-        if (rr > this.buf.length - Wr) throw new RangeError("avro: truncated");
-        return this.at = Wr + rr, Wr
+      take(ff) {
+        const tf = this.at;
+        if (ff > this.buf.length - tf) throw new RangeError("avro: truncated");
+        return this.at = tf + ff, tf
       }
     }
 
-    function Zr(rr, Wr) {
-      const or = new Vr(Wr),
-        xr = (0, mr.ub)(rr, or);
-      return or.end(), xr
+    function nf(ff, tf) {
+      const If = new Lf(tf),
+        ef = (0, bf.lb)(ff, If);
+      return If.end(), ef
     }
   },
-  41947: (rr, Wr, or) => {
-    or.d(Wr, {
-      $: () => Xr,
-      B: () => gr,
-      E: () => Zr,
-      I: () => Ar,
-      K: () => xr,
-      O: () => dr,
-      Q: () => Er,
-      S: () => ar,
-      V: () => Fr,
-      X: () => lr,
-      d: () => Lr,
-      db: () => nr,
-      e: () => Ur,
-      gb: () => Cr,
-      i: () => zr,
-      ib: () => Br,
-      jb: () => pr,
-      l: () => Dr,
-      n: () => Qr,
-      nb: () => Nr,
-      o: () => mr,
-      q: () => Vr,
-      rb: () => Rr,
-      u: () => Kr,
-      ub: () => fr,
-      y: () => Sr
+  41904: (ff, tf, If) => {
+    If.d(tf, {
+      $: () => Xf,
+      B: () => df,
+      F: () => nf,
+      G: () => Qf,
+      H: () => ef,
+      L: () => Ef,
+      O: () => uf,
+      P: () => lf,
+      Q: () => Kf,
+      R: () => Of,
+      T: () => sf,
+      V: () => Df,
+      Z: () => Bf,
+      bb: () => Jf,
+      d: () => Tf,
+      f: () => Cf,
+      fb: () => of,
+      g: () => wf,
+      jb: () => af,
+      k: () => Uf,
+      l: () => kf,
+      lb: () => Yf,
+      n: () => bf,
+      q: () => Lf,
+      u: () => rf,
+      x: () => zf
     });
-    const mr = 2,
-      xr = 12,
-      Vr = 27,
-      Zr = 40,
-      dr = 52,
-      Rr = 59,
-      gr = 63,
-      Xr = 83,
-      nr = 84,
-      Sr = 89,
-      Er = 91,
-      Br = 93,
-      Nr = 94,
-      Ur = 95,
-      zr = 97,
-      Dr = 101,
-      pr = 102,
-      Kr = 73,
-      Lr = 16,
-      lr = 86,
-      Qr = 60,
-      Fr = 17,
-      ar = 56,
-      Cr = 100,
-      Ar = 81;
+    const bf = 2,
+      ef = 12,
+      Lf = 27,
+      nf = 40,
+      Ef = 52,
+      af = 59,
+      df = 63,
+      sf = 83,
+      Df = 84,
+      zf = 89,
+      uf = 91,
+      Xf = 93,
+      of = 94,
+      Cf = 95,
+      wf = 97,
+      Uf = 101,
+      Jf = 102,
+      rf = 73,
+      Tf = 16,
+      Of = 86,
+      kf = 60,
+      Kf = 17,
+      lf = 56,
+      Bf = 100,
+      Qf = 81;
 
-    function fr(rr, Wr) {
-      switch (rr) {
-        case mr:
-          return function(rr) {
+    function Yf(ff, tf) {
+      switch (ff) {
+        case bf:
+          return function(ff) {
             return {
-              IW: sr(rr),
-              JW: rr.float(),
-              qW: rr.long()
+              Zt: pf(ff),
+              Wt: ff.float(),
+              gt: ff.long()
             }
-          }(Wr);
-        case xr:
-          return function(rr) {
+          }(tf);
+        case ef:
+          return function(ff) {
             return {
-              zx: cr(rr),
-              Dx: cr(rr)
+              de: Rf(ff),
+              ce: Rf(ff)
             }
-          }(Wr);
-        case Vr:
-          return function(rr) {
+          }(tf);
+        case Lf:
+          return function(ff) {
             return {
-              Ir: rr.bool(),
-              vr: cr(rr)
+              mf: ff.bool(),
+              hf: Rf(ff)
             }
-          }(Wr);
-        case Zr:
-          return Wr.str();
-        case dr:
-          return function(rr) {
+          }(tf);
+        case nf:
+          return tf.str();
+        case Ef:
+          return function(ff) {
             return {
-              id: rr.long(),
-              Qx: ZW(rr)
+              id: ff.long(),
+              ue: dt(ff)
             }
-          }(Wr);
-        case Rr:
-          return function(rr) {
+          }(tf);
+        case af:
+          return function(ff) {
             return {
-              Bo: cr(rr),
-              Uo: RW(rr)
+              CI: Rf(ff),
+              wI: st(ff)
             }
-          }(Wr);
-        case gr:
-          return Wr.str();
-        case Xr:
-        case nr:
-          return Wr.long();
-        case Sr:
-          return function(rr) {
+          }(tf);
+        case df:
+          return tf.str();
+        case sf:
+        case Df:
+          return tf.long();
+        case zf:
+          return function(ff) {
             return {
-              aV: rr.long(),
-              CV: rr.bool(),
-              AV: rr.float()
+              XL: ff.long(),
+              oL: ff.bool(),
+              CL: ff.float()
             }
-          }(Wr);
-        case Er:
-          return Wr.long();
-        case Br:
-          return function(rr) {
+          }(tf);
+        case uf:
+          return tf.long();
+        case Xf:
+          return function(ff) {
             return {
-              VW: rr.bool(),
-              ZW: nW(rr)
+              Et: ff.bool(),
+              dt: ut(ff)
             }
-          }(Wr);
-        case Nr:
-          return function(rr) {
+          }(tf);
+        case of:
+          return function(ff) {
             return {
-              id: rr.str(),
-              position: XW(rr),
-              qo: SW(rr),
-              style: vr(rr),
-              uo: rr.bool()
+              id: ff.str(),
+              position: zt(ff),
+              GI: Xt(ff),
+              style: Nf(ff),
+              xI: ff.bool()
             }
-          }(Wr);
-        case Ur:
-          return function(rr) {
+          }(tf);
+        case Cf:
+          return function(ff) {
             return {
-              id: cr(rr)
+              id: Rf(ff)
             }
-          }(Wr);
-        case zr:
-          return function(rr) {
+          }(tf);
+        case wf:
+          return function(ff) {
             return {
-              po: rr.long(),
-              Ko: rr.str(),
-              Qo: xW(rr),
-              Fo: xW(rr),
-              ao: cr(rr),
-              Co: cr(rr),
-              Ao: cr(rr),
-              fo: cr(rr),
-              wo: cr(rr),
-              Oo: xW(rr),
-              ko: xW(rr),
-              ho: cr(rr),
-              co: cr(rr),
-              bo: cr(rr)
+              JI: ff.long(),
+              rI: ff.str(),
+              TI: nt(ff),
+              OI: nt(ff),
+              kI: Rf(ff),
+              KI: Rf(ff),
+              lI: Rf(ff),
+              BI: Rf(ff),
+              QI: Rf(ff),
+              YI: nt(ff),
+              AI: nt(ff),
+              SI: Rf(ff),
+              VI: Rf(ff),
+              jI: Rf(ff)
             }
-          }(Wr);
-        case Dr:
-          return Wr.str();
-        case pr:
-          return Wr.long();
-        case Kr:
-          return function(rr) {
+          }(tf);
+        case Uf:
+          return tf.str();
+        case Jf:
+          return tf.long();
+        case rf:
+          return function(ff) {
             return {
-              Pm: rr.long(),
-              jm: rr.str(),
-              Wx: rr.float()
+              ib: ff.long(),
+              Mb: ff.str(),
+              Wb: ff.float()
             }
-          }(Wr);
-        case Lr:
-          return function(rr) {
+          }(tf);
+        case Tf:
+          return function(ff) {
             return {
-              AW: rr.bool(),
-              fW: cr(rr),
-              wW: rr.str(),
-              OW: BW(rr),
-              kW: BW(rr),
-              hW: rr.bool(),
-              cW: rr.long(),
-              bW: NW(rr)
+              Yt: ff.bool(),
+              St: Rf(ff),
+              Vt: ff.str(),
+              jt: Ct(ff),
+              Rt: Ct(ff),
+              Pt: ff.bool(),
+              yt: ff.long(),
+              ht: wt(ff)
             }
-          }(Wr);
-        case lr:
-          return function(rr) {
+          }(tf);
+        case Of:
+          return function(ff) {
             return {
-              fV: cr(rr)
+              wL: Rf(ff)
             }
-          }(Wr);
-        case Qr:
-          return function(rr) {
+          }(tf);
+        case kf:
+          return function(ff) {
             return {
-              Ro: rr.str(),
-              Xo: rr.str(),
-              Eo: UW(rr),
-              SV: rr.str(),
-              EV: Pr(rr),
-              BV: rr.float()
+              uI: ff.str(),
+              XI: ff.str(),
+              oI: Ut(ff),
+              bL: ff.str(),
+              eL: ft(ff),
+              LL: ff.float()
             }
-          }(Wr);
-        case Fr:
-          return function(rr) {
+          }(tf);
+        case Kf:
+          return function(ff) {
             return {
-              Ro: rr.str(),
-              Xo: rr.str(),
-              Eo: UW(rr)
+              uI: ff.str(),
+              XI: ff.str(),
+              oI: Ut(ff)
             }
-          }(Wr);
-        case ar:
-          return function(rr) {
-            return rr.Qn(zW)
-          }(Wr);
-        case Cr:
-          return function(rr) {
+          }(tf);
+        case lf:
+          return function(ff) {
+            return ff.Ys(Jt)
+          }(tf);
+        case Bf:
+          return function(ff) {
             return {
-              sV: pW(rr),
-              rZ: qr(rr)
+              hL: Tt(ff),
+              xL: xf(ff)
             }
-          }(Wr);
-        case Ar:
-          return function(rr) {
+          }(tf);
+        case Qf:
+          return function(ff) {
             return {
-              Yo: rr.bool(),
-              yo: cr(rr),
-              Po: LW(rr),
-              rm: tW(rr)
+              iI: ff.bool(),
+              MI: Rf(ff),
+              WI: kt(ff),
+              gI: vt(ff)
             }
-          }(Wr);
+          }(tf);
         default:
-          throw new Error(`no reader for to-client message ${rr}`)
+          throw new Error(`no reader for to-client message ${ff}`)
       }
     }
 
-    function wr(rr) {
+    function Af(ff) {
       return {
-        entityName: rr.str()
+        entityName: ff.str()
       }
     }
 
-    function Or(rr) {
-      const Wr = rr.index(4);
-      return 0 === Wr ? rr.str() : 1 === Wr ? rr.long() : 2 === Wr ? rr.bool() : wr(rr)
+    function Sf(ff) {
+      const tf = ff.index(4);
+      return 0 === tf ? ff.str() : 1 === tf ? ff.long() : 2 === tf ? ff.bool() : Af(ff)
     }
 
-    function kr(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
-        return rr.map(Or)
-      }(rr)
+    function Vf(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
+        return ff.map(Sf)
+      }(ff)
     }
 
-    function hr(rr) {
+    function jf(ff) {
       return {
-        translationKey: rr.str(),
-        params: kr(rr)
+        translationKey: ff.str(),
+        params: Vf(ff)
       }
     }
 
-    function cr(rr) {
-      return 0 === rr.index(2) ? null : rr.str()
+    function Rf(ff) {
+      return 0 === ff.index(2) ? null : ff.str()
     }
 
-    function br(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function Pf(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          color: cr(rr),
-          colour: cr(rr),
-          fontSize: cr(rr)
+          color: Rf(ff),
+          colour: Rf(ff),
+          fontSize: Rf(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function Gr(rr) {
+    function yf(ff) {
       return {
-        icon: rr.str(),
-        style: br(rr)
+        icon: ff.str(),
+        style: Pf(ff)
       }
     }
 
-    function tr(rr) {
-      const Wr = rr.index(3);
-      return 0 === Wr ? {
-        string: rr.str()
-      } : 1 === Wr ? {
-        styledEntityName: wr(rr)
+    function mf(ff) {
+      const tf = ff.index(3);
+      return 0 === tf ? {
+        string: ff.str()
+      } : 1 === tf ? {
+        styledEntityName: Af(ff)
       } : {
-        styledTranslatedText: hr(rr)
+        styledTranslatedText: jf(ff)
       }
     }
 
-    function er(rr) {
-      const Wr = rr.index(3);
-      return 0 === Wr ? null : 1 === Wr ? rr.str() : rr.long()
+    function hf(ff) {
+      const tf = ff.index(3);
+      return 0 === tf ? null : 1 === tf ? ff.str() : ff.long()
     }
 
-    function Ir(rr) {
-      return 0 === rr.index(2) ? null : rr.float()
+    function vf(ff) {
+      return 0 === ff.index(2) ? null : ff.float()
     }
 
-    function vr(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function Nf(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          color: cr(rr),
-          colour: cr(rr),
-          fontWeight: er(rr),
-          fontStyle: cr(rr),
-          fontSize: cr(rr),
-          opacity: Ir(rr)
+          color: Rf(ff),
+          colour: Rf(ff),
+          fontWeight: hf(ff),
+          fontStyle: Rf(ff),
+          fontSize: Rf(ff),
+          opacity: vf(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function Mr(rr) {
+    function Gf(ff) {
       return {
-        str: tr(rr),
-        style: vr(rr),
-        clickableUrl: cr(rr)
+        str: mf(ff),
+        style: Nf(ff),
+        clickableUrl: Rf(ff)
       }
     }
 
-    function Jr(rr) {
-      return rr.str()
+    function Zf(ff) {
+      return ff.str()
     }
 
-    function qr(rr) {
-      return rr.Qn(Jr)
+    function xf(ff) {
+      return ff.Ys(Zf)
     }
 
-    function Hr(rr) {
-      return 0 === rr.index(2) ? null : qr(rr)
+    function Mf(ff) {
+      return 0 === ff.index(2) ? null : xf(ff)
     }
 
-    function ur(rr) {
+    function Wf(ff) {
       return {
-        type: rr.str(),
-        progress: rr.float(),
-        width: cr(rr),
-        height: cr(rr),
-        colours: Hr(rr),
-        backgroundColour: cr(rr)
+        type: ff.str(),
+        progress: ff.float(),
+        width: Rf(ff),
+        height: Rf(ff),
+        colours: Mf(ff),
+        backgroundColour: Rf(ff)
       }
     }
 
-    function Tr(rr) {
+    function qf(ff) {
       return {
-        type: rr.str(),
-        action: rr.str(),
-        style: vr(rr)
+        type: ff.str(),
+        action: ff.str(),
+        style: Nf(ff)
       }
     }
 
-    function Yr(rr) {
-      const Wr = rr.index(7);
-      return 0 === Wr ? {
-        string: rr.str()
-      } : 1 === Wr ? {
-        entityName: wr(rr)
-      } : 2 === Wr ? {
-        translatedText: hr(rr)
-      } : 3 === Wr ? {
-        styledIcon: Gr(rr)
-      } : 4 === Wr ? {
-        vW: Mr(rr)
-      } : 5 === Wr ? {
-        styledProgressBar: ur(rr)
+    function gf(ff) {
+      const tf = ff.index(7);
+      return 0 === tf ? {
+        string: ff.str()
+      } : 1 === tf ? {
+        entityName: Af(ff)
+      } : 2 === tf ? {
+        translatedText: jf(ff)
+      } : 3 === tf ? {
+        styledIcon: yf(ff)
+      } : 4 === tf ? {
+        xt: Gf(ff)
+      } : 5 === tf ? {
+        styledProgressBar: Wf(ff)
       } : {
-        styledKeyBinding: Tr(rr)
+        styledKeyBinding: qf(ff)
       }
     }
 
-    function sr(rr) {
-      return rr.Qn(Yr)
+    function pf(ff) {
+      return ff.Ys(gf)
     }
-    const yr = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const Ff = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function ir(rr) {
-      return yr[rr.index(5)]
-    }
-
-    function Pr(rr) {
-      return 0 === rr.index(2) ? null : rr.double()
+    function Hf(ff) {
+      return Ff[ff.index(5)]
     }
 
-    function jr(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function ft(ff) {
+      return 0 === ff.index(2) ? null : ff.double()
+    }
+
+    function tt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          wx: Pr(rr),
-          Ox: rr.double(),
-          kx: rr.double(),
-          hx: rr.bool(),
-          description: sr(rr),
-          bx: rr.str(),
-          scale: Pr(rr),
-          rotation: Pr(rr)
+          Ue: ft(ff),
+          Je: ff.double(),
+          Te: ff.double(),
+          Oe: ff.bool(),
+          description: pf(ff),
+          ke: ff.str(),
+          scale: ft(ff),
+          rotation: ft(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function rW(rr) {
-      return 0 === rr.index(2) ? null : rr.bool()
+    function It(ff) {
+      return 0 === ff.index(2) ? null : ff.bool()
     }
 
-    function WW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function bt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          Ix: rr.double(),
-          icon: rr.str(),
-          label: sr(rr),
-          vx: rr.bool(),
-          scale: Pr(rr),
-          rotation: Pr(rr),
-          Mx: rW(rr)
+          Be: ff.double(),
+          icon: ff.str(),
+          label: pf(ff),
+          Qe: ff.bool(),
+          scale: ft(ff),
+          rotation: ft(ff),
+          Ye: It(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function oW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function et(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          wx: Pr(rr),
-          qx: rr.double(),
-          Hx: rr.double(),
-          ux: rr.double(),
-          gravity: rr.double(),
-          Tx: rr.double(),
-          Yx: rr.double(),
-          yx: rr.double(),
-          hx: rr.bool(),
-          description: sr(rr),
-          icon: cr(rr)
+          Ue: ft(ff),
+          Se: ff.double(),
+          Ve: ff.double(),
+          je: ff.double(),
+          gravity: ff.double(),
+          Re: ff.double(),
+          Pe: ff.double(),
+          ye: ff.double(),
+          Oe: ff.bool(),
+          description: pf(ff),
+          icon: Rf(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function mW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function Lt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          speed: rr.double(),
-          Px: rr.double(),
-          label: sr(rr),
-          icon: cr(rr),
-          scale: Pr(rr),
-          rotation: Pr(rr)
+          speed: ff.double(),
+          Ne: ff.double(),
+          label: pf(ff),
+          icon: Rf(ff),
+          scale: ft(ff),
+          rotation: ft(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function xW(rr) {
-      return 0 === rr.index(2) ? null : rr.long()
+    function nt(ff) {
+      return 0 === ff.index(2) ? null : ff.long()
     }
 
-    function VW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function Et(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          rV: rr.long(),
-          WV: rr.double(),
-          oV: rr.double(),
-          mV: xW(rr),
-          label: sr(rr),
-          icon: cr(rr)
+          Ze: ff.long(),
+          xe: ff.double(),
+          ie: ff.double(),
+          Me: nt(ff),
+          label: pf(ff),
+          icon: Rf(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function ZW(rr) {
+    function dt(ff) {
       return {
-        type: ir(rr),
-        progressBar: jr(rr),
-        timedClick: WW(rr),
-        gravityBar: oW(rr),
-        precisionBar: mW(rr),
-        rhythmClick: VW(rr)
+        type: Hf(ff),
+        progressBar: tt(ff),
+        timedClick: bt(ff),
+        gravityBar: et(ff),
+        precisionBar: Lt(ff),
+        rhythmClick: Et(ff)
       }
     }
-    const dW = ["playerGone", "rateLimited"];
+    const ct = ["playerGone", "rateLimited"];
 
-    function RW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
-        return dW[rr.index(2)]
-      }(rr)
+    function st(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
+        return ct[ff.index(2)]
+      }(ff)
     }
 
-    function gW(rr) {
-      return rr.float()
+    function Dt(ff) {
+      return ff.float()
     }
 
-    function XW(rr) {
-      return rr.Qn(gW)
+    function zt(ff) {
+      return ff.Ys(Dt)
     }
 
-    function nW(rr) {
-      return 0 === rr.index(2) ? null : XW(rr)
+    function ut(ff) {
+      return 0 === ff.index(2) ? null : zt(ff)
     }
 
-    function SW(rr) {
-      return 0 === rr.index(2) ? null : sr(rr)
+    function Xt(ff) {
+      return 0 === ff.index(2) ? null : pf(ff)
     }
 
-    function EW(rr) {
-      return rr.long()
+    function ot(ff) {
+      return ff.long()
     }
 
-    function BW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
-        return rr.Qn(EW)
-      }(rr)
+    function Ct(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
+        return ff.Ys(ot)
+      }(ff)
     }
 
-    function NW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function wt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          tW: rr.str(),
-          eW: rr.long()
+          Nt: ff.str(),
+          Gt: ff.long()
         }
-      }(rr)
+      }(ff)
     }
 
-    function UW(rr) {
-      const Wr = rr.index(3);
-      return 0 === Wr ? null : 1 === Wr ? rr.str() : hr(rr)
+    function Ut(ff) {
+      const tf = ff.index(3);
+      return 0 === tf ? null : 1 === tf ? ff.str() : jf(ff)
     }
 
-    function zW(rr) {
+    function Jt(ff) {
       return {
-        wV: rr.str(),
-        OV: rr.str(),
-        kV: rr.str()
+        UL: ff.str(),
+        JL: ff.str(),
+        rL: ff.str()
       }
     }
 
-    function DW(rr) {
+    function rt(ff) {
       return {
-        yV: rr.str(),
-        iV: cr(rr),
-        PV: cr(rr),
-        jV: qr(rr)
+        vL: ff.str(),
+        NL: Rf(ff),
+        GL: Rf(ff),
+        ZL: xf(ff)
       }
     }
 
-    function pW(rr) {
-      return rr.Qn(DW)
+    function Tt(ff) {
+      return ff.Ys(rt)
     }
 
-    function KW(rr) {
+    function Ot(ff) {
       return {
-        jo: rr.str(),
-        x: rr.long(),
-        y: rr.long(),
-        z: rr.long()
+        qI: ff.str(),
+        x: ff.long(),
+        y: ff.long(),
+        z: ff.long()
       }
     }
 
-    function LW(rr) {
-      return rr.Qn(KW)
+    function kt(ff) {
+      return ff.Ys(Ot)
     }
 
-    function lW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function Kt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          Lm: rr.float(),
-          lm: rr.long(),
-          Qm: rr.long()
+          Cb: ff.float(),
+          wb: ff.long(),
+          Ub: ff.long()
         }
-      }(rr)
+      }(ff)
     }
 
-    function QW(rr) {
+    function lt(ff) {
       return {
-        blockName: rr.str(),
-        Em: rr.bool(),
-        Bm: rr.bool(),
-        Nm: rr.bool(),
-        Um: rr.float(),
-        zm: rr.float(),
-        Dm: rr.long(),
-        pm: lW(rr)
+        blockName: ff.str(),
+        ab: ff.bool(),
+        cb: ff.bool(),
+        sb: ff.bool(),
+        Db: ff.float(),
+        zb: ff.float(),
+        ub: ff.long(),
+        Xb: Kt(ff)
       }
     }
 
-    function FW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
-        return rr.Qn(QW)
-      }(rr)
+    function Bt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
+        return ff.Ys(lt)
+      }(ff)
     }
 
-    function aW(rr) {
+    function Qt(ff) {
       return {
-        Xm: rr.str(),
-        nm: FW(rr)
+        Lb: ff.str(),
+        nb: Bt(ff)
       }
     }
 
-    function CW(rr) {
+    function Yt(ff) {
       return {
-        blockName: rr.str(),
-        frequency: rr.float()
+        blockName: ff.str(),
+        frequency: ff.float()
       }
     }
 
-    function AW(rr) {
-      return rr.Qn(CW)
+    function At(ff) {
+      return ff.Ys(Yt)
     }
 
-    function fW(rr) {
+    function St(ff) {
       return {
-        Cm: rr.str(),
-        Am: rr.str(),
-        frequency: rr.float(),
-        fm: AW(rr)
+        Tb: ff.str(),
+        Ob: ff.str(),
+        frequency: ff.float(),
+        kb: At(ff)
       }
     }
 
-    function wW(rr) {
-      return rr.Qn(fW)
+    function Vt(ff) {
+      return ff.Ys(St)
     }
 
-    function OW(rr) {
+    function jt(ff) {
       return {
-        blockName: rr.str(),
-        radius: rr.long(),
-        hm: rr.long(),
-        xm: rr.long(),
-        Vm: rr.long(),
-        bm: rr.float()
+        blockName: ff.str(),
+        radius: ff.long(),
+        Qb: ff.long(),
+        HI: ff.long(),
+        fb: ff.long(),
+        Yb: ff.float()
       }
     }
 
-    function kW(rr) {
-      return rr.Qn(OW)
+    function Rt(ff) {
+      return ff.Ys(jt)
     }
 
-    function hW(rr) {
+    function Pt(ff) {
       return {
-        xm: rr.long(),
-        Vm: rr.long(),
-        Zm: rr.long(),
-        dm: rr.bool(),
-        Rm: aW(rr),
-        Fm: wW(rr),
-        Om: kW(rr)
+        HI: ff.long(),
+        fb: ff.long(),
+        tb: ff.long(),
+        Ib: ff.bool(),
+        bb: Qt(ff),
+        Jb: Vt(ff),
+        lb: Rt(ff)
       }
     }
 
-    function cW(rr) {
-      return rr.Qn(hW)
+    function yt(ff) {
+      return ff.Ys(Pt)
     }
 
-    function bW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function mt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          name: rr.str(),
-          Mm: cr(rr)
+          name: ff.str(),
+          jb: Rf(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function GW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function ht(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          terrain: bW(rr),
-          Jm: kW(rr)
+          terrain: mt(ff),
+          Rb: Rt(ff)
         }
-      }(rr)
+      }(ff)
     }
 
-    function tW(rr) {
-      return 0 === rr.index(2) ? null : function(rr) {
+    function vt(ff) {
+      return 0 === ff.index(2) ? null : function(ff) {
         return {
-          layers: cW(rr),
-          Gm: GW(rr)
+          layers: yt(ff),
+          Ab: ht(ff)
         }
-      }(rr)
+      }(ff)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

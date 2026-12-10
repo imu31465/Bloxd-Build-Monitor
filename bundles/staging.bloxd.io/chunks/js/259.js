@@ -1,662 +1,662 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  40074: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => oW
+  40100: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => et
     });
-    var mr = or(68);
-    const xr = "newPlayerDeal",
-      Vr = 36e5,
-      Zr = [4, 12, 20, 20, 30];
-    const dr = 12 * Vr;
+    var bf = If(77);
+    const ef = "newPlayerDeal",
+      Lf = 36e5,
+      nf = [4, 12, 20, 20, 30];
+    const Ef = 12 * Lf;
 
-    function Rr(rr) {
-      return rr - dr
+    function af(ff) {
+      return ff - Ef
     }
 
-    function gr(rr, Wr, or) {
-      const mr = Rr(or);
-      return Wr >= mr && Wr < or && (null === rr.lastShownAt || rr.lastShownAt < mr)
+    function df(ff, tf, If) {
+      const bf = af(If);
+      return tf >= bf && tf < If && (null === ff.lastShownAt || ff.lastShownAt < bf)
     }
 
-    function Xr(rr, Wr) {
+    function sf(ff, tf) {
       const {
-        arrival: or,
-        now: mr,
-        endsAt: xr,
-        playedOnDevice: dr
-      } = Wr;
-      return !(mr >= xr || !dr) && (!(!gr(rr, mr, xr) && 0 !== rr.shownCount && null !== rr.lastShownAt) || "open" === or && mr - rr.lastShownAt >= (Rr = rr.shownCount, Zr[Math.min(Math.max(Rr, 1), Zr.length) - 1] * Vr));
-      var Rr
+        arrival: If,
+        now: bf,
+        endsAt: ef,
+        playedOnDevice: Ef
+      } = tf;
+      return !(bf >= ef || !Ef) && (!(!df(ff, bf, ef) && 0 !== ff.shownCount && null !== ff.lastShownAt) || "open" === If && bf - ff.lastShownAt >= (af = ff.shownCount, nf[Math.min(Math.max(af, 1), nf.length) - 1] * Lf));
+      var af
     }
-    var nr = or(412),
-      Sr = or(1776),
-      Er = or(20),
-      Br = or(2406),
-      Nr = or(4362),
-      Ur = or(4369),
-      zr = or(2341),
-      Dr = or(1343),
-      pr = or(1270);
-    var Kr = or(1604),
-      Lr = or(37),
-      lr = or(1135),
-      Qr = or(4173),
-      Fr = or(1613),
-      ar = or(4181),
-      Cr = or(2865),
-      Ar = or(1267),
-      fr = or(6075),
-      wr = or(4236),
-      Or = or(4241),
-      kr = or(1329),
-      hr = or(1733),
-      cr = or(4596),
-      br = or(37495),
-      Gr = or(4250),
-      tr = or(37506),
-      er = or(1425);
+    var Df = If(440),
+      zf = If(1799),
+      uf = If(22),
+      Xf = If(2485),
+      of = If(4353),
+      Cf = If(4360),
+      wf = If(2430),
+      Uf = If(1387),
+      Jf = If(1303);
+    var rf = If(1641),
+      Tf = If(36),
+      Of = If(1198),
+      kf = If(4197),
+      Kf = If(1645),
+      lf = If(4202),
+      Bf = If(2939),
+      Qf = If(1299),
+      Yf = If(6065),
+      Af = If(4253),
+      Sf = If(4262),
+      Vf = If(1379),
+      jf = If(1768),
+      Rf = If(4555),
+      Pf = If(37483),
+      yf = If(4270),
+      mf = If(37488),
+      hf = If(1474);
 
-    function Ir(rr) {
+    function vf(ff) {
       let {
-        shownView: Wr,
-        close: or,
-        shownAt: xr
-      } = rr;
+        shownView: tf,
+        close: If,
+        shownAt: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, kr.v)(), Zr = (0, wr.M)(), {
-        purchaseUnderWay: dr,
-        notice: Rr,
-        needsLogin: gr,
-        buyPack: Xr
-      } = (0, tr.e)("popup", (() => {
-        or(!1)
-      })), nr = null === Zr;
-      (0, mr.useEffect)((() => {
-        nr && or(!1)
-      }), [nr, or]);
-      const Sr = null !== Zr && void 0 !== Zr ? Zr : Wr;
-      (0, mr.useLayoutEffect)((() => {
-        xr.current = performance.now()
-      }), [xr]);
-      const Er = rr => {
-        (0, Gr.i)(xr.current, performance.now()) || rr()
+        t: Lf
+      } = (0, Vf.B)(), nf = (0, Af.N)(), {
+        purchaseUnderWay: Ef,
+        notice: af,
+        needsLogin: df,
+        buyPack: sf
+      } = (0, mf.f)("popup", (() => {
+        If(!1)
+      })), Df = null === nf;
+      (0, bf.useEffect)((() => {
+        Df && If(!1)
+      }), [Df, If]);
+      const zf = null !== nf && void 0 !== nf ? nf : tf;
+      (0, bf.useLayoutEffect)((() => {
+        ef.current = performance.now()
+      }), [ef]);
+      const uf = ff => {
+        (0, yf.j)(ef.current, performance.now()) || ff()
       };
-      return (0, er.jsxs)("div", {
+      return (0, hf.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, er.jsx)("div", {
+        children: [(0, hf.jsx)("div", {
           className: "NewPlayerDealPopupTitle",
-          children: Vr("newPlayerDeal:title")
-        }), (0, er.jsx)("div", {
+          children: Lf("newPlayerDeal:title")
+        }), (0, hf.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: Vr("newPlayerDeal:samePrice")
-        }), (0, er.jsx)(br.e, {
+          children: Lf("newPlayerDeal:samePrice")
+        }), (0, hf.jsx)(Pf.d, {
           className: "NewPlayerDealClockBig",
-          endsAt: Sr.endsAt,
-          children: (0, er.jsx)("span", {
+          endsAt: zf.endsAt,
+          children: (0, hf.jsx)("span", {
             className: "NewPlayerDealClockLimit",
-            children: Vr("newPlayerDeal:limit")
+            children: Lf("newPlayerDeal:limit")
           })
-        }), (0, er.jsx)(br.f, {
-          view: Sr,
-          needsLogin: gr,
-          busy: dr,
+        }), (0, hf.jsx)(Pf.f, {
+          view: zf,
+          needsLogin: df,
+          busy: Ef,
           highlight: null,
           lit: !0,
           limitBelow: !1,
-          onBuy: rr => {
-            Er((() => {
-              Xr(Sr, rr)
+          onBuy: ff => {
+            uf((() => {
+              sf(zf, ff)
             }))
           }
-        }), (0, er.jsx)(cr.g, {
-          notice: Rr,
+        }), (0, hf.jsx)(Rf.f, {
+          notice: af,
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, er.jsx)(hr.g, {
+        }), (0, hf.jsx)(jf.k, {
           className: "NewPlayerDealNoThanks",
           padDestructive: !0,
           onClick: () => {
-            Er((() => {
-              or(!0)
+            uf((() => {
+              If(!0)
             }))
           },
-          children: Vr("newPlayerDeal:noThanks")
+          children: Lf("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function vr(rr) {
+    function Nf(ff) {
       let {
-        arm: Wr,
-        children: or
-      } = rr;
-      return (0, mr.useEffect)((() => {
-        (0, wr.D)(!0)
-      }), []), (0, wr.N)(Wr, "popup"), or
+        arm: tf,
+        children: If
+      } = ff;
+      return (0, bf.useEffect)((() => {
+        (0, Af.G)(!0)
+      }), []), (0, Af.Q)(tf, "popup"), If
     }
 
-    function Mr(rr) {
-      let Wr = null;
-      const or = {
+    function Gf(ff) {
+      let tf = null;
+      const If = {
         current: 1 / 0
       };
-      let mr = () => {};
-      Kr.NotificationProvider.showCustomPopup({
-        body: xr => (mr = xr, (0, er.jsx)(vr, {
-          arm: rr.arm,
-          children: (0, er.jsx)(Ir, {
-            shownView: rr,
-            close: rr => {
-              Wr ??= rr, xr()
+      let bf = () => {};
+      rf.NotificationProvider.showCustomPopup({
+        body: ef => (bf = ef, (0, hf.jsx)(Nf, {
+          arm: ff.arm,
+          children: (0, hf.jsx)(vf, {
+            shownView: ff,
+            close: ff => {
+              tf ??= ff, ef()
             },
-            shownAt: or
+            shownAt: If
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, Gr.i)(or.current, performance.now()) || mr()
+          (0, yf.j)(If.current, performance.now()) || bf()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((or => {
-        (0, wr.D)(!1), !1 !== Wr && "notificationTornDown" !== or && (0, wr.z)("new_player_deal.close", (0, Gr.d)(rr.arm, "popup"))
+      }).getResult().then((If => {
+        (0, Af.G)(!1), !1 !== tf && "notificationTornDown" !== If && (0, Af.z)("new_player_deal.close", (0, yf.e)(ff.arm, "popup"))
       }))
     }
-    const Jr = 2500,
-      qr = 6e4;
-    const Hr = 500,
-      ur = 6e4;
+    const Zf = 2500,
+      xf = 6e4;
+    const Mf = 500,
+      Wf = 6e4;
 
-    function Tr(rr) {
-      const Wr = Date.now() + ur;
-      return new Promise((or => {
-        const mr = () => {
-          rr() ? (0, ar.i)() || Kr.NotificationProvider.hasPopup() || (0, Fr.m)() || (0, wr.o)() || null !== Er.d.get("openEverythingMenuName") ? Date.now() > Wr ? or(!1) : setTimeout(mr, Hr) : or(!0) : or(!1)
+    function qf(ff) {
+      const tf = Date.now() + Wf;
+      return new Promise((If => {
+        const bf = () => {
+          ff() ? (0, lf.d)() || rf.NotificationProvider.hasPopup() || (0, Kf.n)() || (0, Af.s)() || null !== uf.c.get("openEverythingMenuName") ? Date.now() > tf ? If(!1) : setTimeout(bf, Mf) : If(!0) : If(!1)
         };
-        mr()
+        bf()
       }))
     }
-    const Yr = "newPlayerDealPointerDeferred_";
-    let sr = !1,
-      yr = null;
+    const gf = "newPlayerDealPointerDeferred_";
+    let pf = !1,
+      Ff = null;
 
-    function ir(rr, Wr) {
-      var or;
-      return (null === (or = yr) || void 0 === or ? void 0 : or.accountId) === Wr && yr.shownCount === rr.shownCount
+    function Hf(ff, tf) {
+      var If;
+      return (null === (If = Ff) || void 0 === If ? void 0 : If.accountId) === tf && Ff.shownCount === ff.shownCount
     }
 
-    function Pr(rr, Wr, or) {
-      return !!ir(Wr, or) && (yr = null, (0, wr.v)(or), Mr(rr), !0)
+    function ft(ff, tf, If) {
+      return !!Hf(tf, If) && (Ff = null, (0, Af.v)(If), Gf(ff), !0)
     }
-    async function jr(rr, Wr, or, mr) {
-      if (sr) return !1;
-      let xr;
-      sr = !0;
+    async function tt(ff, tf, If, bf) {
+      if (pf) return !1;
+      let ef;
+      pf = !0;
       try {
-        xr = await async function(rr) {
+        ef = await async function(ff) {
           const {
-            newPlayerDeal: Wr,
-            counted: or
-          } = await (0, pr.postJsonWithMetricsCookiesAndJsonResponse)(`${Dr.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: rr
+            newPlayerDeal: tf,
+            counted: If
+          } = await (0, Jf.postJsonWithMetricsCookiesAndJsonResponse)(`${Uf.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: ff
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: Wr,
-            counted: !0 === or
+            newPlayerDeal: tf,
+            counted: !0 === If
           }
-        }(Wr.shownCount)
-      } catch (Vr) {
-        return console.error("New player deal: counting a showing of its popup failed", Vr), !1
+        }(tf.shownCount)
+      } catch (Lf) {
+        return console.error("New player deal: counting a showing of its popup failed", Lf), !1
       } finally {
-        sr = !1
+        pf = !1
       }
-      return (0, wr.H)(or, xr.newPlayerDeal), xr.counted && null !== xr.newPlayerDeal && (yr = {
-        accountId: mr,
-        shownCount: xr.newPlayerDeal.shownCount
-      }, "landingPage" === Er.d.get("gameState") && Pr(rr, xr.newPlayerDeal, mr)), !0
+      return (0, Af.J)(If, ef.newPlayerDeal), ef.counted && null !== ef.newPlayerDeal && (Ff = {
+        accountId: bf,
+        shownCount: ef.newPlayerDeal.shownCount
+      }, "landingPage" === uf.c.get("gameState") && ft(ff, ef.newPlayerDeal, bf)), !0
     }
-    let rW = null;
+    let It = null;
 
-    function WW(rr, Wr, or, xr, Vr) {
-      var Zr;
+    function bt(ff, tf, If, ef, Lf) {
+      var nf;
       const {
-        gameState: dr
-      } = (0, Er.s)(["gameState"]), Sr = "landingPage" === dr, {
-        pointing: Br
-      } = (0, Qr.g)(), Nr = (0, mr.useRef)(Br);
-      Nr.current = Br;
-      const Ur = (0, mr.useRef)(rr);
-      Ur.current = rr;
-      const Dr = (0, mr.useRef)(Wr);
-      Dr.current = Wr;
-      const pr = (0, mr.useRef)(or);
-      pr.current = or;
-      const [Kr, Fr] = (0, mr.useState)(null), ar = (0, mr.useRef)(0), Cr = (0, mr.useRef)(0), Ar = (0, mr.useRef)(!1), fr = (0, mr.useCallback)((rr => {
-        "open" === function(rr) {
-          const Wr = rr ? (0, lr.getVisitSessionId)() : (0, lr.peekVisitSessionId)(),
-            or = null !== Wr && Wr === rW ? "return" : "open";
-          return rW = Wr, or
-        }(rr) && (Ar.current = !0), ar.current++, Fr({
-          seq: ar.current,
-          kind: Ar.current ? "open" : "return"
+        gameState: Ef
+      } = (0, uf.m)(["gameState"]), zf = "landingPage" === Ef, {
+        pointing: Xf
+      } = (0, kf.f)(), of = (0, bf.useRef)(Xf);
+      of.current = Xf;
+      const Cf = (0, bf.useRef)(ff);
+      Cf.current = ff;
+      const Uf = (0, bf.useRef)(tf);
+      Uf.current = tf;
+      const Jf = (0, bf.useRef)(If);
+      Jf.current = If;
+      const [rf, Kf] = (0, bf.useState)(null), lf = (0, bf.useRef)(0), Bf = (0, bf.useRef)(0), Qf = (0, bf.useRef)(!1), Yf = (0, bf.useCallback)((ff => {
+        "open" === function(ff) {
+          const tf = ff ? (0, Of.getVisitSessionId)() : (0, Of.peekVisitSessionId)(),
+            If = null !== tf && tf === It ? "return" : "open";
+          return It = tf, If
+        }(ff) && (Qf.current = !0), lf.current++, Kf({
+          seq: lf.current,
+          kind: Qf.current ? "open" : "return"
         })
       }), []);
-      (0, mr.useEffect)((() => {
-        if (!Sr) return void Fr(null);
-        fr(!0);
-        const rr = () => {
-          "visible" === document.visibilityState && fr(!0)
+      (0, bf.useEffect)((() => {
+        if (!zf) return void Kf(null);
+        Yf(!0);
+        const ff = () => {
+          "visible" === document.visibilityState && Yf(!0)
         };
-        return document.addEventListener("visibilitychange", rr), () => {
-          document.removeEventListener("visibilitychange", rr)
+        return document.addEventListener("visibilitychange", ff), () => {
+          document.removeEventListener("visibilitychange", ff)
         }
-      }), [Sr, fr]);
-      const wr = null !== (Zr = null === rr || void 0 === rr ? void 0 : rr.endsAt) && void 0 !== Zr ? Zr : null;
-      (0, mr.useEffect)((() => {
-        if (!Sr || null === wr) return;
-        const rr = Rr(wr) - Date.now();
-        if (rr <= 0 || rr > zr.e) return;
-        const Wr = setTimeout((() => {
-          fr(!1)
-        }), rr);
+      }), [zf, Yf]);
+      const Af = null !== (nf = null === ff || void 0 === ff ? void 0 : ff.endsAt) && void 0 !== nf ? nf : null;
+      (0, bf.useEffect)((() => {
+        if (!zf || null === Af) return;
+        const ff = af(Af) - Date.now();
+        if (ff <= 0 || ff > wf.b) return;
+        const tf = setTimeout((() => {
+          Yf(!1)
+        }), ff);
         return () => {
-          clearTimeout(Wr)
+          clearTimeout(tf)
         }
-      }), [Sr, wr, fr]);
-      const Or = null !== rr && null !== xr && null === Vr;
-      (0, mr.useEffect)((() => {
-        if (null === Kr || !Or || Cr.current >= Kr.seq) return;
-        const rr = () => ar.current === Kr.seq && "landingPage" === Er.d.get("gameState"),
-          Wr = setTimeout((() => {
-            const Wr = Ur.current,
-              or = Dr.current;
-            if (null === Wr || null === or || !rr()) return;
-            Cr.current = Kr.seq;
-            const mr = Date.now(),
-              Vr = ir(or, xr);
-            if (!(Vr || Xr(or, {
-                arrival: Kr.kind,
-                now: mr,
-                endsAt: Wr.endsAt,
-                playedOnDevice: Lr.g.getItem(nr.xb) > 0
-              }))) return void(Ar.current = !1);
-            const Zr = gr(or, mr, Wr.endsAt);
-            Tr(rr).then((async rr => {
-              const Wr = Ur.current;
-              rr && null !== Wr && Dr.current === or && (!Nr.current || Zr || function(rr, Wr) {
-                return Lr.g.getItem(Yr + rr) === Wr
-              }(xr, or.shownCount) ? Vr ? Pr(Wr, or, xr) && (Ar.current = !1) : await jr(Wr, or, pr.current, xr) && (Ar.current = !1) : function(rr, Wr) {
-                Lr.g.setItem(Yr + rr, Wr)
-              }(xr, or.shownCount))
+      }), [zf, Af, Yf]);
+      const Sf = null !== ff && null !== ef && null === Lf;
+      (0, bf.useEffect)((() => {
+        if (null === rf || !Sf || Bf.current >= rf.seq) return;
+        const ff = () => lf.current === rf.seq && "landingPage" === uf.c.get("gameState"),
+          tf = setTimeout((() => {
+            const tf = Cf.current,
+              If = Uf.current;
+            if (null === tf || null === If || !ff()) return;
+            Bf.current = rf.seq;
+            const bf = Date.now(),
+              Lf = Hf(If, ef);
+            if (!(Lf || sf(If, {
+                arrival: rf.kind,
+                now: bf,
+                endsAt: tf.endsAt,
+                playedOnDevice: Tf.l.getItem(Df.Pb) > 0
+              }))) return void(Qf.current = !1);
+            const nf = df(If, bf, tf.endsAt);
+            qf(ff).then((async ff => {
+              const tf = Cf.current;
+              ff && null !== tf && Uf.current === If && (!of.current || nf || function(ff, tf) {
+                return Tf.l.getItem(gf + ff) === tf
+              }(ef, If.shownCount) ? Lf ? ft(tf, If, ef) && (Qf.current = !1) : await tt(tf, If, Jf.current, ef) && (Qf.current = !1) : function(ff, tf) {
+                Tf.l.setItem(gf + ff, tf)
+              }(ef, If.shownCount))
             }))
-          }), Jr);
+          }), Zf);
         return () => {
-          clearTimeout(Wr)
+          clearTimeout(tf)
         }
-      }), [Kr, Or, xr])
+      }), [rf, Sf, ef])
     }
 
-    function oW() {
+    function et() {
       const {
-        userContext: rr
-      } = (0, Ar.d)(), Wr = (0, Br.usePurchasesAllowed)(), [or, Vr] = (0, mr.useState)(Or.j);
-      (0, mr.useEffect)((() => (Vr((0, Or.j)()), (0, Or.n)(Vr))), []);
-      const Zr = (0, wr.e)(rr);
-      ! function(rr, Wr, or) {
-        const [Vr, Zr] = (0, mr.useState)(0);
-        (0, mr.useEffect)((() => {
-          if (!Wr || null === rr) return;
-          if (null !== or) return void(0, wr.C)(rr, (0, Or.d)());
-          if (null !== (0, wr.j)(rr)) return;
-          let mr, Vr = !1;
-          return (0, Ur.getBillingClient)().getOfferings(xr).then((Wr => {
+        userContext: ff
+      } = (0, Qf.c)(), tf = (0, Xf.usePurchasesAllowed)(), [If, Lf] = (0, bf.useState)(Sf.i);
+      (0, bf.useEffect)((() => (Lf((0, Sf.i)()), (0, Sf.m)(Lf))), []);
+      const nf = (0, Af.e)(ff);
+      ! function(ff, tf, If) {
+        const [Lf, nf] = (0, bf.useState)(0);
+        (0, bf.useEffect)((() => {
+          if (!tf || null === ff) return;
+          if (null !== If) return void(0, Af.D)(ff, (0, Sf.c)());
+          if (null !== (0, Af.k)(ff)) return;
+          let bf, Lf = !1;
+          return (0, Cf.getBillingClient)().getOfferings(ef).then((tf => {
             let {
-              offering: or
-            } = Wr;
-            (0, wr.C)(rr, null === or ? [] : or.packages.filter(Nr.isPricedPackage))
-          }), (rr => {
-            console.error("New player deal: loading its prices failed", rr), Vr || (mr = setTimeout((() => {
-              Zr((rr => rr + 1))
-            }), qr))
+              offering: If
+            } = tf;
+            (0, Af.D)(ff, null === If ? [] : If.packages.filter(of.isPricedPackage))
+          }), (ff => {
+            console.error("New player deal: loading its prices failed", ff), Lf || (bf = setTimeout((() => {
+              nf((ff => ff + 1))
+            }), xf))
           })), () => {
-            Vr = !0, clearTimeout(mr)
+            Lf = !0, clearTimeout(bf)
           }
-        }), [rr, Wr, or, Vr])
-      }(Zr, null !== (0, wr.l)(rr) && (Wr || null !== or), or);
-      const dr = (0, wr.M)();
-      return WW(dr, (0, wr.l)(rr), rr, Zr, or),
+        }), [ff, tf, If, Lf])
+      }(nf, null !== (0, Af.n)(ff) && (tf || null !== If), If);
+      const Ef = (0, Af.N)();
+      return bt(Ef, (0, Af.n)(ff), ff, nf, If),
         function() {
           const {
-            userContext: rr
-          } = (0, Ar.d)(), {
-            gameState: Wr
-          } = (0, Er.s)(["gameState"]);
-          (0, mr.useEffect)((() => {
-            if ("landingPage" !== Wr || !rr.isLoggedIn()) return;
-            const or = (0, wr.g)(rr),
-              mr = (0, Cr.A)((rr => or.includes(rr.item)));
-            null !== mr && ((0, Sr.reportAnalyticsClick)({
+            userContext: ff
+          } = (0, Qf.c)(), {
+            gameState: tf
+          } = (0, uf.m)(["gameState"]);
+          (0, bf.useEffect)((() => {
+            if ("landingPage" !== tf || !ff.isLoggedIn()) return;
+            const If = (0, Af.h)(ff),
+              bf = (0, Bf.x)((ff => If.includes(ff.item)));
+            null !== bf && ((0, zf.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: mr.item
-            }), (0, Cr.n)({
+              value: bf.item
+            }), (0, Bf.k)({
               mode: "self",
               source: "loginResume",
-              highlight: mr.item
+              highlight: bf.item
             }))
-          }), [rr, Wr])
+          }), [ff, tf])
         }(),
-        function(rr, Wr, or) {
-          const xr = (0, mr.useRef)(null);
-          (0, mr.useEffect)((() => {
-            if (null === or || null === rr || null === Wr || xr.current === or) return;
-            xr.current = or;
-            const mr = rr.packs[0].pack;
-            switch (or.show) {
+        function(ff, tf, If) {
+          const ef = (0, bf.useRef)(null);
+          (0, bf.useEffect)((() => {
+            if (null === If || null === ff || null === tf || ef.current === If) return;
+            ef.current = If;
+            const bf = ff.packs[0].pack;
+            switch (If.show) {
               case "popup":
-                (0, wr.v)(Wr), Mr(rr);
+                (0, Af.v)(tf), Gf(ff);
                 break;
               case "store":
-                (0, Cr.n)({
+                (0, Bf.k)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, Cr.n)({
+                (0, Bf.k)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: mr.packageId
+                  highlight: bf.packageId
                 });
                 break;
               case "bought":
-                (0, Cr.n)({
+                (0, Bf.k)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, wr.s)(Wr), (0, tr.c)(mr.gems);
+                }), (0, Af.t)(tf), (0, mf.c)(bf.gems);
                 break;
               case "gift":
-                (0, Cr.n)({
+                (0, Bf.k)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, fr.f)()
+                (0, Yf.d)()
             }
-          }), [or, rr, Wr])
-        }(dr, Zr, or), null
+          }), [If, ff, tf])
+        }(Ef, nf, If), null
     }
   },
-  37495: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Br,
-      f: () => Ur
+  37483: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Xf,
+      f: () => Cf
     });
-    or(37502);
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1329),
-      dr = or(1733),
-      Rr = or(4262),
-      gr = or(1644),
-      Xr = or(3894),
-      nr = or(4583),
-      Sr = or(2873),
-      Er = or(1425);
+    If(37485);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1379),
+      Ef = If(1768),
+      af = If(4283),
+      df = If(1686),
+      sf = If(3920),
+      Df = If(4541),
+      zf = If(2945),
+      uf = If(1474);
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        endsAt: Wr,
-        className: or,
-        children: mr
-      } = rr;
-      return (0, Er.jsxs)("span", {
-        className: Vr()("NewPlayerDealClock", or),
-        children: [(0, Er.jsx)(gr.e, {
+        endsAt: tf,
+        className: If,
+        children: bf
+      } = ff;
+      return (0, uf.jsxs)("span", {
+        className: Lf()("NewPlayerDealClock", If),
+        children: [(0, uf.jsx)(df.b, {
           name: "hourglass"
-        }), (0, Er.jsx)(Rr.d, {
-          toTime: Wr
-        }), mr]
+        }), (0, uf.jsx)(af.d, {
+          toTime: tf
+        }), bf]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        offered: Wr,
-        needsLogin: or,
-        busy: mr,
-        highlight: xr,
-        lit: Rr,
-        onBuy: gr
-      } = rr;
+        offered: tf,
+        needsLogin: If,
+        busy: bf,
+        highlight: ef,
+        lit: af,
+        onBuy: df
+      } = ff;
       const {
-        t: Br
-      } = (0, Zr.v)(), {
-        pack: Nr
-      } = Wr, Ur = (0, nr.f)(Wr.package);
-      return (0, Er.jsxs)("div", {
-        className: Vr()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: xr
+        t: Xf
+      } = (0, nf.B)(), {
+        pack: of
+      } = tf, Cf = (0, Df.g)(tf.package);
+      return (0, uf.jsxs)("div", {
+        className: Lf()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: ef
         }),
-        children: [(0, Er.jsxs)("div", {
+        children: [(0, uf.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [Rr && (0, Er.jsxs)("span", {
+          children: [af && (0, uf.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, Er.jsx)("span", {
+            children: [(0, uf.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, Er.jsx)("i", {
+            }), (0, uf.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Er.jsx)("i", {
+            }), (0, uf.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Er.jsx)("i", {
+            }), (0, uf.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, Er.jsx)("img", {
-            src: Sr.e[Wr.tier],
+          }), (0, uf.jsx)("img", {
+            src: zf.e[tf.tier],
             alt: "",
             draggable: !1
-          }), (0, Er.jsx)("span", {
+          }), (0, uf.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: Br("newPlayerDeal:tag")
+            children: Xf("newPlayerDeal:tag")
           })]
-        }), (0, Er.jsxs)("div", {
+        }), (0, uf.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, Er.jsx)(Xr.e, {
+          children: [(0, uf.jsx)(sf.b, {
             className: "NewPlayerDealPackAmount",
-            amount: Nr.gems
-          }), (0, Er.jsx)("span", {
+            amount: of.gems
+          }), (0, uf.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: Br("newPlayerDeal:split", {
-              usual: Nr.usualGems.toLocaleString(),
-              bonus: (Nr.gems - Nr.usualGems).toLocaleString()
+            children: Xf("newPlayerDeal:split", {
+              usual: of.usualGems.toLocaleString(),
+              bonus: (of.gems - of.usualGems).toLocaleString()
             })
           })]
-        }), (0, Er.jsx)(dr.n, {
+        }), (0, uf.jsx)(Ef.q, {
           className: "NewPlayerDealBuy",
-          loading: mr,
-          onClick: gr,
-          ariaLabel: Br("newPlayerDeal:buyLabel", {
-            amount: Nr.gems.toLocaleString(),
-            price: Ur
+          loading: bf,
+          onClick: df,
+          ariaLabel: Xf("newPlayerDeal:buyLabel", {
+            amount: of.gems.toLocaleString(),
+            price: Cf
           }),
-          children: Br(or ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Ur
+          children: Xf(If ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Cf
           })
         })]
       })
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        view: Wr,
-        needsLogin: or,
-        busy: xr,
-        highlight: dr,
-        lit: Rr = !1,
-        limitBelow: gr = !0,
-        onBuy: Xr
-      } = rr;
+        view: tf,
+        needsLogin: If,
+        busy: ef,
+        highlight: Ef,
+        lit: af = !1,
+        limitBelow: df = !0,
+        onBuy: sf
+      } = ff;
       const {
-        t: nr
-      } = (0, Zr.v)();
-      return (0, Er.jsxs)("div", {
-        className: Vr()("NewPlayerDealPacks", Wr.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [Wr.packs.map(((rr, Wr) => (0, Er.jsxs)(mr.Fragment, {
-          children: [Wr > 0 && (0, Er.jsx)("div", {
+        t: Df
+      } = (0, nf.B)();
+      return (0, uf.jsxs)("div", {
+        className: Lf()("NewPlayerDealPacks", tf.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [tf.packs.map(((ff, tf) => (0, uf.jsxs)(bf.Fragment, {
+          children: [tf > 0 && (0, uf.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, Er.jsx)("i", {})
-          }), (0, Er.jsx)(Nr, {
-            offered: rr,
-            needsLogin: or,
-            busy: xr,
-            highlight: dr === rr.pack.packageId,
-            lit: Rr,
+            children: (0, uf.jsx)("i", {})
+          }), (0, uf.jsx)(of, {
+            offered: ff,
+            needsLogin: If,
+            busy: ef,
+            highlight: Ef === ff.pack.packageId,
+            lit: af,
             onBuy: () => {
-              Xr(rr)
+              sf(ff)
             }
           })]
-        }, rr.pack.packageId))), gr && (0, Er.jsx)("div", {
+        }, ff.pack.packageId))), df && (0, uf.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, Er.jsx)("span", {
+          children: (0, uf.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: nr("newPlayerDeal:limit")
+            children: Df("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  37506: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => lr,
-      e: () => Fr
+  37488: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Of,
+      f: () => Kf
     });
-    or(37502);
-    var mr = or(4355),
-      xr = or(1776),
-      Vr = or(4341),
-      Zr = or(4398),
-      dr = or(4427),
-      Rr = or(4369),
-      gr = or(1329),
-      Xr = or(1604),
-      nr = or(1267),
-      Sr = or(1733),
-      Er = or(1644),
-      Br = or(3894),
-      Nr = or(4276),
-      Ur = or(4236),
-      zr = or(4241),
-      Dr = or(4250),
-      pr = or(1425);
-    const Kr = new dr.d(Rr.getBillingClient, Rr.addPurchaseRecordListener);
+    If(37485);
+    var bf = If(4339),
+      ef = If(1799),
+      Lf = If(4333),
+      nf = If(4381),
+      Ef = If(4406),
+      af = If(4360),
+      df = If(1379),
+      sf = If(1641),
+      Df = If(1299),
+      zf = If(1768),
+      uf = If(1686),
+      Xf = If(3920),
+      of = If(4294),
+      Cf = If(4253),
+      wf = If(4262),
+      Uf = If(4270),
+      Jf = If(1474);
+    const rf = new Ef.e(af.getBillingClient, af.addPurchaseRecordListener);
 
-    function Lr(rr, Wr) {
-      null !== rr && (0, Ur.n)(rr) || ((0, xr.reportAnalyticsClick)({
+    function Tf(ff, tf) {
+      null !== ff && (0, Cf.q)(ff) || ((0, ef.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${Wr.pack.packageId}`
-      }), null !== rr && (0, Ur.s)(rr), lr(Wr.pack.gems))
+        value: `self:${tf.pack.packageId}`
+      }), null !== ff && (0, Cf.t)(ff), Of(tf.pack.gems))
     }
 
-    function lr(rr) {
-      Xr.NotificationProvider.showCustomPopup({
-        body: Wr => (0, pr.jsx)(Qr, {
-          gems: rr,
-          close: Wr
+    function Of(ff) {
+      sf.NotificationProvider.showCustomPopup({
+        body: tf => (0, Jf.jsx)(kf, {
+          gems: ff,
+          close: tf
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function Qr(rr) {
+    function kf(ff) {
       let {
-        gems: Wr,
-        close: or
-      } = rr;
+        gems: tf,
+        close: If
+      } = ff;
       const {
-        t: mr
-      } = (0, gr.v)();
-      return (0, pr.jsxs)("div", {
+        t: bf
+      } = (0, df.B)();
+      return (0, Jf.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, pr.jsxs)("div", {
+        children: [(0, Jf.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, pr.jsx)(Er.e, {
+          children: [(0, Jf.jsx)(uf.b, {
             name: "circle-check"
-          }), (0, pr.jsx)(Br.e, {
-            amount: Wr
-          }), (0, pr.jsx)("span", {
-            children: mr("newPlayerDeal:added")
+          }), (0, Jf.jsx)(Xf.b, {
+            amount: tf
+          }), (0, Jf.jsx)("span", {
+            children: bf("newPlayerDeal:added")
           })]
-        }), (0, pr.jsx)(Sr.n, {
+        }), (0, Jf.jsx)(zf.q, {
           className: "NewPlayerDealAddedOk",
-          onClick: or,
-          children: mr("general:ok")
+          onClick: If,
+          children: bf("general:ok")
         })]
       })
     }
 
-    function Fr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function Kf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: or
-      } = (0, nr.d)(), xr = (rr, or) => {
-        Wr(), (0, Vr.e)(rr, or, {
+        userContext: If
+      } = (0, Df.c)(), ef = (ff, If) => {
+        tf(), (0, Lf.d)(ff, If, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: dr,
-        notice: gr,
-        buy: Xr
-      } = (0, Zr.e)(xr), Sr = (0, Rr.usePageBillingEligible)(or), Er = (0, zr.j)(), Br = null === Er ? !Sr : Er.guest && !or.isLoggedIn();
+        purchaseUnderWay: Ef,
+        notice: df,
+        buy: sf
+      } = (0, nf.b)(ef), zf = (0, af.usePageBillingEligible)(If), uf = (0, wf.i)(), Xf = null === uf ? !zf : uf.guest && !If.isLoggedIn();
       return {
-        purchaseUnderWay: dr,
-        notice: gr,
-        needsLogin: Br,
-        buyPack: function(Wr, Vr) {
-          (0, Ur.z)("new_player_deal.buy", (0, Dr.d)(Wr.arm, rr, Vr.pack.packageId)), null === Er ? Xr(function(rr) {
+        purchaseUnderWay: Ef,
+        notice: df,
+        needsLogin: Xf,
+        buyPack: function(tf, Lf) {
+          (0, Cf.z)("new_player_deal.buy", (0, Uf.e)(tf.arm, ff, Lf.pack.packageId)), null === uf ? sf(function(ff) {
             return {
-              sku: rr.pack.packageId,
-              tier: rr.tier,
-              amount: rr.pack.gems,
+              sku: ff.pack.packageId,
+              tier: ff.tier,
+              amount: ff.pack.gems,
               bonusPercent: 0,
-              package: rr.package
+              package: ff.package
             }
-          }(Vr), null, "newPlayerDeal", {
+          }(Lf), null, "newPlayerDeal", {
             followPending: !1
-          }).then((rr => {
-            ! function(rr, Wr, or) {
-              const xr = (0, Ur.e)(Wr);
-              switch (rr.kind) {
+          }).then((ff => {
+            ! function(ff, tf, If) {
+              const ef = (0, Cf.e)(tf);
+              switch (ff.kind) {
                 case "completed":
-                  Lr(xr, or);
+                  Tf(ef, If);
                   break;
                 case "pending":
                 case "blocked":
-                  Kr.followForPage(rr.intentId, (() => {
-                    Nr.premiumCurrencyWalletStore.refresh(), Lr(xr, or)
+                  rf.followForPage(ff.intentId, (() => {
+                    of.premiumCurrencyWalletStore.refresh(), Tf(ef, If)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, Ur.H)(Wr, null);
+                  (0, Cf.J)(tf, null);
                   break;
                 case "failed":
-                  rr.errorKey === mr.c.newPlayerDealUnavailable && (0, Ur.H)(Wr, null)
+                  ff.errorKey === bf.b.newPlayerDealUnavailable && (0, Cf.J)(tf, null)
               }
-            }(rr, or, Vr)
-          })) : Br ? xr(Vr.pack.packageId, null) : Lr((0, Ur.e)(or), Vr)
+            }(ff, If, Lf)
+          })) : Xf ? ef(Lf.pack.packageId, null) : Tf((0, Cf.e)(If), Lf)
         }
       }
     }
   },
-  37502: () => {}
+  37485: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,809 +1,809 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  8823: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      loadPageShaderPackCompiler: () => BW
+  8747: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      loadPageShaderPackCompiler: () => Ct
     });
-    var mr = {};
-    or.r(mr), or.d(mr, {
-      Iy: () => xr,
-      PJ: () => Vr,
-      default: () => ur,
-      vy: () => Zr,
-      RP: () => dr,
-      initSync: () => Hr,
-      So: () => Rr,
-      qP: () => gr,
-      Z2: () => Xr,
-      R7: () => nr,
-      mG: () => Sr,
-      N7: () => Er,
-      mq: () => Br,
-      K9: () => Nr
+    var bf = {};
+    If.r(bf), If.d(bf, {
+      QG: () => ef,
+      rR: () => Lf,
+      default: () => Wf,
+      YG: () => nf,
+      mG: () => Ef,
+      initSync: () => Mf,
+      It: () => af,
+      vG: () => df,
+      xG: () => sf,
+      iG: () => Df,
+      pB: () => zf,
+      WG: () => uf,
+      jR: () => Xf,
+      pG: () => of
     });
-    class xr {
-      static __wrap(rr) {
-        const Wr = Object.create(xr.prototype);
-        return Wr.__wbg_ptr = rr, zr.register(Wr, Wr.__wbg_ptr, Wr), Wr
+    class ef {
+      static __wrap(ff) {
+        const tf = Object.create(ef.prototype);
+        return tf.__wbg_ptr = ff, wf.register(tf, tf.__wbg_ptr, tf), tf
       }
       __destroy_into_raw() {
-        const rr = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, zr.unregister(this), rr
+        const ff = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, wf.unregister(this), ff
       }
       free() {
-        const rr = this.__destroy_into_raw();
-        Mr.sLjC(rr, 0)
+        const ff = this.__destroy_into_raw();
+        Gf.mnOM(ff, 0)
       }
-      get I9() {
-        let rr, Wr;
+      get bZ() {
+        let ff, tf;
         try {
-          const or = Mr.XKL4(this.__wbg_ptr);
-          return rr = or[0], Wr = or[1], Qr(or[0], or[1])
+          const If = Gf.Ogax(this.__wbg_ptr);
+          return ff = If[0], tf = If[1], kf(If[0], If[1])
         } finally {
-          Mr.yc0V(rr, Wr, 1)
+          Gf.JmuZ(ff, tf, 1)
         }
       }
       get features() {
-        const rr = Mr.R8vd(this.__wbg_ptr);
-        var Wr = pr(rr[0], rr[1]);
-        return Mr.yc0V(rr[0], 4 * rr[1], 4), Wr
+        const ff = Gf.rYTH(this.__wbg_ptr);
+        var tf = Jf(ff[0], ff[1]);
+        return Gf.JmuZ(ff[0], 4 * ff[1], 4), tf
       }
       get hooks() {
-        const rr = Mr.JR6B(this.__wbg_ptr);
-        var Wr = Kr(rr[0], rr[1]).slice();
-        return Mr.yc0V(rr[0], 1 * rr[1], 1), Wr
+        const ff = Gf.SsBI(this.__wbg_ptr);
+        var tf = rf(ff[0], ff[1]).slice();
+        return Gf.JmuZ(ff[0], 1 * ff[1], 1), tf
       }
-      mapValidationMessage(rr, Wr, or, mr, xr) {
-        let Vr, Zr;
+      mapValidationMessage(ff, tf, If, bf, ef) {
+        let Lf, nf;
         try {
-          const gr = Mr.oZMW(this.__wbg_ptr, rr, Wr, or, Dr(mr), Dr(xr));
-          var dr = gr[0],
-            Rr = gr[1];
-          if (gr[3]) throw dr = 0, Rr = 0, cr(gr[2]);
-          return Vr = dr, Zr = Rr, Qr(dr, Rr)
+          const df = Gf.W8sG(this.__wbg_ptr, ff, tf, If, Uf(bf), Uf(ef));
+          var Ef = df[0],
+            af = df[1];
+          if (df[3]) throw Ef = 0, af = 0, Rf(df[2]);
+          return Lf = Ef, nf = af, kf(Ef, af)
         } finally {
-          Mr.yc0V(Vr, Zr, 1)
+          Gf.JmuZ(Lf, nf, 1)
         }
       }
       get moduleCodes() {
-        const rr = Mr.cGqU(this.__wbg_ptr);
-        var Wr = pr(rr[0], rr[1]);
-        return Mr.yc0V(rr[0], 4 * rr[1], 4), Wr
+        const ff = Gf.Twlc(this.__wbg_ptr);
+        var tf = Jf(ff[0], ff[1]);
+        return Gf.JmuZ(ff[0], 4 * ff[1], 4), tf
       }
-      get J9() {
-        let rr, Wr;
+      get eZ() {
+        let ff, tf;
         try {
-          const or = Mr.xcRS(this.__wbg_ptr);
-          return rr = or[0], Wr = or[1], Qr(or[0], or[1])
+          const If = Gf.cItQ(this.__wbg_ptr);
+          return ff = If[0], tf = If[1], kf(If[0], If[1])
         } finally {
-          Mr.yc0V(rr, Wr, 1)
+          Gf.JmuZ(ff, tf, 1)
         }
       }
       get reads() {
-        const rr = Mr.bXVL(this.__wbg_ptr);
-        var Wr = pr(rr[0], rr[1]);
-        return Mr.yc0V(rr[0], 4 * rr[1], 4), Wr
+        const ff = Gf.fX7O(this.__wbg_ptr);
+        var tf = Jf(ff[0], ff[1]);
+        return Gf.JmuZ(ff[0], 4 * ff[1], 4), tf
       }
       get validationModuleCodes() {
-        const rr = Mr.MbzW(this.__wbg_ptr);
-        var Wr = pr(rr[0], rr[1]);
-        return Mr.yc0V(rr[0], 4 * rr[1], 4), Wr
+        const ff = Gf.KYoU(this.__wbg_ptr);
+        var tf = Jf(ff[0], ff[1]);
+        return Gf.JmuZ(ff[0], 4 * ff[1], 4), tf
       }
       get validationModuleKeys() {
-        const rr = Mr.Fo1a(this.__wbg_ptr);
-        var Wr = Kr(rr[0], rr[1]).slice();
-        return Mr.yc0V(rr[0], 1 * rr[1], 1), Wr
+        const ff = Gf.nfPd(this.__wbg_ptr);
+        var tf = rf(ff[0], ff[1]).slice();
+        return Gf.JmuZ(ff[0], 1 * ff[1], 1), tf
       }
       get variantFlags() {
-        const rr = Mr.AyHp(this.__wbg_ptr);
-        var Wr, or, mr = (Wr = rr[0], or = rr[1], Wr >>>= 0, (null !== Fr && 0 !== Fr.byteLength || (Fr = new Uint16Array(Mr.memory.buffer)), Fr).subarray(Wr / 2, Wr / 2 + or)).slice();
-        return Mr.yc0V(rr[0], 2 * rr[1], 2), mr
+        const ff = Gf.jCVm(this.__wbg_ptr);
+        var tf, If, bf = (tf = ff[0], If = ff[1], tf >>>= 0, (null !== Kf && 0 !== Kf.byteLength || (Kf = new Uint16Array(Gf.memory.buffer)), Kf).subarray(tf / 2, tf / 2 + If)).slice();
+        return Gf.JmuZ(ff[0], 2 * ff[1], 2), bf
       }
-      get i9() {
-        let rr, Wr;
+      get sZ() {
+        let ff, tf;
         try {
-          const or = Mr.diOQ(this.__wbg_ptr);
-          return rr = or[0], Wr = or[1], Qr(or[0], or[1])
+          const If = Gf.lAoH(this.__wbg_ptr);
+          return ff = If[0], tf = If[1], kf(If[0], If[1])
         } finally {
-          Mr.yc0V(rr, Wr, 1)
+          Gf.JmuZ(ff, tf, 1)
         }
       }
     }
 
-    function Vr(rr, Wr, or, mr, Vr, Zr, dr) {
-      const Rr = hr(rr, Mr.VcSw),
-        gr = Jr,
-        Xr = hr(Wr, Mr.VcSw),
-        nr = Jr,
-        Sr = hr(or, Mr.VcSw),
-        Er = Jr,
-        Br = kr(mr, Mr.VcSw),
-        Nr = Jr,
-        Ur = hr(Vr, Mr.VcSw),
-        zr = Jr,
-        Dr = hr(Zr, Mr.VcSw),
-        pr = Jr,
-        Kr = hr(dr, Mr.VcSw),
-        Lr = Jr,
-        lr = Mr.MHYV(Rr, gr, Xr, nr, Sr, Er, Br, Nr, Ur, zr, Dr, pr, Kr, Lr);
-      if (lr[2]) throw cr(lr[1]);
-      return xr.__wrap(lr[0])
+    function Lf(ff, tf, If, bf, Lf, nf, Ef) {
+      const af = jf(ff, Gf.KoP5),
+        df = Zf,
+        sf = jf(tf, Gf.KoP5),
+        Df = Zf,
+        zf = jf(If, Gf.KoP5),
+        uf = Zf,
+        Xf = Vf(bf, Gf.KoP5),
+        of = Zf,
+        Cf = jf(Lf, Gf.KoP5),
+        wf = Zf,
+        Uf = jf(nf, Gf.KoP5),
+        Jf = Zf,
+        rf = jf(Ef, Gf.KoP5),
+        Tf = Zf,
+        Of = Gf.sypA(af, df, sf, Df, zf, uf, Xf, of, Cf, wf, Uf, Jf, rf, Tf);
+      if (Of[2]) throw Rf(Of[1]);
+      return ef.__wrap(Of[0])
     }
 
-    function Zr() {
-      const rr = Mr.HmQc();
-      var Wr = pr(rr[0], rr[1]);
-      return Mr.yc0V(rr[0], 4 * rr[1], 4), Wr
+    function nf() {
+      const ff = Gf.Q3Bt();
+      var tf = Jf(ff[0], ff[1]);
+      return Gf.JmuZ(ff[0], 4 * ff[1], 4), tf
     }
 
-    function dr() {
-      const rr = Mr.ewQa();
-      var Wr = pr(rr[0], rr[1]);
-      return Mr.yc0V(rr[0], 4 * rr[1], 4), Wr
+    function Ef() {
+      const ff = Gf.gXuA();
+      var tf = Jf(ff[0], ff[1]);
+      return Gf.JmuZ(ff[0], 4 * ff[1], 4), tf
     }
 
-    function Rr() {
-      Mr.vI94()
+    function af() {
+      Gf.q0e0()
     }
 
-    function gr(rr, Wr, or, mr, xr) {
-      let Vr, Zr;
+    function df(ff, tf, If, bf, ef) {
+      let Lf, nf;
       try {
-        const gr = hr(rr, Mr.VcSw),
-          Xr = Jr,
-          nr = kr(Wr, Mr.VcSw),
-          Sr = Jr,
-          Er = hr(or, Mr.VcSw),
-          Br = Jr,
-          Nr = kr(mr, Mr.VcSw),
-          Ur = Jr,
-          zr = function(rr, Wr) {
-            const or = Wr(1 * rr.length, 1) >>> 0;
-            return Ar().set(rr, or / 1), Jr = rr.length, or
-          }(xr, Mr.VcSw),
-          Dr = Jr,
-          pr = Mr.qTLO(gr, Xr, nr, Sr, Er, Br, Nr, Ur, zr, Dr);
-        var dr = pr[0],
-          Rr = pr[1];
-        if (pr[3]) throw dr = 0, Rr = 0, cr(pr[2]);
-        return Vr = dr, Zr = Rr, Qr(dr, Rr)
+        const df = jf(ff, Gf.KoP5),
+          sf = Zf,
+          Df = Vf(tf, Gf.KoP5),
+          zf = Zf,
+          uf = jf(If, Gf.KoP5),
+          Xf = Zf,
+          of = Vf(bf, Gf.KoP5),
+          Cf = Zf,
+          wf = function(ff, tf) {
+            const If = tf(1 * ff.length, 1) >>> 0;
+            return Qf().set(ff, If / 1), Zf = ff.length, If
+          }(ef, Gf.KoP5),
+          Uf = Zf,
+          Jf = Gf.SGhR(df, sf, Df, zf, uf, Xf, of, Cf, wf, Uf);
+        var Ef = Jf[0],
+          af = Jf[1];
+        if (Jf[3]) throw Ef = 0, af = 0, Rf(Jf[2]);
+        return Lf = Ef, nf = af, kf(Ef, af)
       } finally {
-        Mr.yc0V(Vr, Zr, 1)
+        Gf.JmuZ(Lf, nf, 1)
       }
     }
 
-    function Xr() {
-      let rr, Wr;
+    function sf() {
+      let ff, tf;
       try {
-        const or = Mr.ezwe();
-        return rr = or[0], Wr = or[1], Qr(or[0], or[1])
+        const If = Gf.kSJF();
+        return ff = If[0], tf = If[1], kf(If[0], If[1])
       } finally {
-        Mr.yc0V(rr, Wr, 1)
+        Gf.JmuZ(ff, tf, 1)
       }
     }
 
-    function nr(rr) {
-      let Wr, or;
+    function Df(ff) {
+      let tf, If;
       try {
-        const Vr = Mr.JcCY(rr);
-        var mr = Vr[0],
-          xr = Vr[1];
-        if (Vr[3]) throw mr = 0, xr = 0, cr(Vr[2]);
-        return Wr = mr, or = xr, Qr(mr, xr)
+        const Lf = Gf.qkUv(ff);
+        var bf = Lf[0],
+          ef = Lf[1];
+        if (Lf[3]) throw bf = 0, ef = 0, Rf(Lf[2]);
+        return tf = bf, If = ef, kf(bf, ef)
       } finally {
-        Mr.yc0V(Wr, or, 1)
+        Gf.JmuZ(tf, If, 1)
       }
     }
 
-    function Sr() {
-      return Mr.BeI3() >>> 0
+    function zf() {
+      return Gf.OPny() >>> 0
     }
 
-    function Er() {
-      let rr, Wr;
+    function uf() {
+      let ff, tf;
       try {
-        const or = Mr.xlSp();
-        return rr = or[0], Wr = or[1], Qr(or[0], or[1])
+        const If = Gf.zaKD();
+        return ff = If[0], tf = If[1], kf(If[0], If[1])
       } finally {
-        Mr.yc0V(rr, Wr, 1)
+        Gf.JmuZ(ff, tf, 1)
       }
     }
 
-    function Br(rr, Wr) {
-      let or, mr;
+    function Xf(ff, tf) {
+      let If, bf;
       try {
-        const Zr = hr(rr, Mr.VcSw),
-          dr = Jr,
-          Rr = kr(Wr, Mr.VcSw),
-          gr = Jr,
-          Xr = Mr.tGCX(Zr, dr, Rr, gr);
-        var xr = Xr[0],
-          Vr = Xr[1];
-        if (Xr[3]) throw xr = 0, Vr = 0, cr(Xr[2]);
-        return or = xr, mr = Vr, Qr(xr, Vr)
+        const nf = jf(ff, Gf.KoP5),
+          Ef = Zf,
+          af = Vf(tf, Gf.KoP5),
+          df = Zf,
+          sf = Gf.jPed(nf, Ef, af, df);
+        var ef = sf[0],
+          Lf = sf[1];
+        if (sf[3]) throw ef = 0, Lf = 0, Rf(sf[2]);
+        return If = ef, bf = Lf, kf(ef, Lf)
       } finally {
-        Mr.yc0V(or, mr, 1)
+        Gf.JmuZ(If, bf, 1)
       }
     }
 
-    function Nr(rr) {
-      let Wr, or;
+    function of(ff) {
+      let tf, If;
       try {
-        const Vr = Mr.H4tX(Dr(rr));
-        var mr = Vr[0],
-          xr = Vr[1];
-        if (Vr[3]) throw mr = 0, xr = 0, cr(Vr[2]);
-        return Wr = mr, or = xr, Qr(mr, xr)
+        const Lf = Gf.Q9jZ(Uf(ff));
+        var bf = Lf[0],
+          ef = Lf[1];
+        if (Lf[3]) throw bf = 0, ef = 0, Rf(Lf[2]);
+        return tf = bf, If = ef, kf(bf, ef)
       } finally {
-        Mr.yc0V(Wr, or, 1)
+        Gf.JmuZ(tf, If, 1)
       }
     }
 
-    function Ur() {
+    function Cf() {
       return {
         __proto__: null,
-        Vp8s: {
+        nTjs: {
           __proto__: null,
-          WVHC: function(rr, Wr) {
-            return Dr(Error(Qr(rr, Wr)))
+          ZNyC: function(ff, tf) {
+            return Uf(Error(kf(ff, tf)))
           },
-          MMXY: function(rr) {
-            return null === fr(rr)
+          v0mq: function(ff) {
+            return null === Yf(ff)
           },
-          vpl8: function(rr) {
-            return "string" === typeof fr(rr)
+          Dl9K: function(ff) {
+            return "string" === typeof Yf(ff)
           },
-          cjLE: function(rr, Wr) {
-            const or = fr(Wr),
-              mr = "string" === typeof or ? or : void 0;
-            var xr, Vr = void 0 === (xr = mr) || null === xr ? 0 : function(rr, Wr, or) {
-                if (void 0 === or) {
-                  const or = er.encode(rr),
-                    mr = Wr(or.length, 1) >>> 0;
-                  return Ar().subarray(mr, mr + or.length).set(or), Jr = or.length, mr
+          SEMP: function(ff, tf) {
+            const If = Yf(tf),
+              bf = "string" === typeof If ? If : void 0;
+            var ef, Lf = void 0 === (ef = bf) || null === ef ? 0 : function(ff, tf, If) {
+                if (void 0 === If) {
+                  const If = hf.encode(ff),
+                    bf = tf(If.length, 1) >>> 0;
+                  return Qf().subarray(bf, bf + If.length).set(If), Zf = If.length, bf
                 }
-                let mr = rr.length,
-                  xr = Wr(mr, 1) >>> 0;
-                const Vr = Ar();
-                let Zr = 0;
-                for (; Zr < mr; Zr++) {
-                  const Wr = rr.charCodeAt(Zr);
-                  if (Wr > 127) break;
-                  Vr[xr + Zr] = Wr
+                let bf = ff.length,
+                  ef = tf(bf, 1) >>> 0;
+                const Lf = Qf();
+                let nf = 0;
+                for (; nf < bf; nf++) {
+                  const tf = ff.charCodeAt(nf);
+                  if (tf > 127) break;
+                  Lf[ef + nf] = tf
                 }
-                if (Zr !== mr) {
-                  0 !== Zr && (rr = rr.slice(Zr)), xr = or(xr, mr, mr = Zr + 3 * rr.length, 1) >>> 0;
-                  const Wr = Ar().subarray(xr + Zr, xr + mr);
-                  Zr += er.encodeInto(rr, Wr).written, xr = or(xr, mr, Zr, 1) >>> 0
+                if (nf !== bf) {
+                  0 !== nf && (ff = ff.slice(nf)), ef = If(ef, bf, bf = nf + 3 * ff.length, 1) >>> 0;
+                  const tf = Qf().subarray(ef + nf, ef + bf);
+                  nf += hf.encodeInto(ff, tf).written, ef = If(ef, bf, nf, 1) >>> 0
                 }
-                return Jr = Zr, xr
-              }(mr, Mr.VcSw, Mr.qAu7),
-              Zr = Jr;
-            lr().setInt32(rr + 4, Zr, !0), lr().setInt32(rr + 0, Vr, !0)
+                return Zf = nf, ef
+              }(bf, Gf.KoP5, Gf.KlN7),
+              nf = Zf;
+            Of().setInt32(ff + 4, nf, !0), Of().setInt32(ff + 0, Lf, !0)
           },
-          lkE8: function(rr, Wr) {
-            throw new Error(Qr(rr, Wr))
+          he5g: function(ff, tf) {
+            throw new Error(kf(ff, tf))
           },
-          oozf: function(rr, Wr) {
-            return fr(rr).charCodeAt(Wr >>> 0)
+          YJ8S: function(ff, tf) {
+            return Yf(ff).charCodeAt(tf >>> 0)
           },
-          wlFC: function(rr, Wr) {
-            console.error(Qr(rr, Wr))
+          Ucel: function(ff, tf) {
+            console.error(kf(ff, tf))
           },
-          kLSP: function(rr) {
-            return fr(rr).length
+          TtEU: function(ff) {
+            return Yf(ff).length
           },
-          KEqZ: function(rr, Wr) {
-            return Dr(Qr(rr, Wr))
+          x4tS: function(ff, tf) {
+            return Uf(kf(ff, tf))
           },
-          d7e2: function(rr) {
-            cr(rr)
+          ImXj: function(ff) {
+            Rf(ff)
           }
         }
       }
     }
-    Symbol.dispose && (xr.prototype[Symbol.dispose] = xr.prototype.free);
-    const zr = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (ef.prototype[Symbol.dispose] = ef.prototype.free);
+    const wf = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((rr => Mr.sLjC(rr, 1)));
+    } : new FinalizationRegistry((ff => Gf.mnOM(ff, 1)));
 
-    function Dr(rr) {
-      Or === wr.length && wr.push(wr.length + 1);
-      const Wr = Or;
-      return Or = wr[Wr], wr[Wr] = rr, Wr
+    function Uf(ff) {
+      Sf === Af.length && Af.push(Af.length + 1);
+      const tf = Sf;
+      return Sf = Af[tf], Af[tf] = ff, tf
     }
 
-    function pr(rr, Wr) {
-      rr >>>= 0;
-      const or = lr(),
-        mr = [];
-      for (let xr = rr; xr < rr + 4 * Wr; xr += 4) mr.push(cr(or.getUint32(xr, !0)));
-      return mr
+    function Jf(ff, tf) {
+      ff >>>= 0;
+      const If = Of(),
+        bf = [];
+      for (let ef = ff; ef < ff + 4 * tf; ef += 4) bf.push(Rf(If.getUint32(ef, !0)));
+      return bf
     }
 
-    function Kr(rr, Wr) {
-      return rr >>>= 0, Ar().subarray(rr / 1, rr / 1 + Wr)
+    function rf(ff, tf) {
+      return ff >>>= 0, Qf().subarray(ff / 1, ff / 1 + tf)
     }
-    let Lr = null;
+    let Tf = null;
 
-    function lr() {
-      return null !== Lr && Lr.buffer === Mr.memory.buffer || (Lr = new DataView(Mr.memory.buffer)), Lr
+    function Of() {
+      return null !== Tf && Tf.buffer === Gf.memory.buffer || (Tf = new DataView(Gf.memory.buffer)), Tf
     }
 
-    function Qr(rr, Wr) {
-      return function(rr, Wr) {
-        tr += Wr, tr >= Gr && (br = new TextDecoder("utf-8", {
+    function kf(ff, tf) {
+      return function(ff, tf) {
+        mf += tf, mf >= yf && (Pf = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), br.decode(), tr = Wr);
-        return br.decode(Ar().subarray(rr, rr + Wr))
-      }(rr >>> 0, Wr)
+        }), Pf.decode(), mf = tf);
+        return Pf.decode(Qf().subarray(ff, ff + tf))
+      }(ff >>> 0, tf)
     }
-    let Fr = null;
-    let ar = null;
-    let Cr = null;
+    let Kf = null;
+    let lf = null;
+    let Bf = null;
 
-    function Ar() {
-      return null !== Cr && 0 !== Cr.byteLength || (Cr = new Uint8Array(Mr.memory.buffer)), Cr
-    }
-
-    function fr(rr) {
-      return wr[rr]
-    }
-    let wr = new Array(1024).fill(void 0);
-    wr.push(void 0, null, !0, !1);
-    let Or = wr.length;
-
-    function kr(rr, Wr) {
-      const or = Wr(4 * rr.length, 4) >>> 0;
-      return (null !== ar && 0 !== ar.byteLength || (ar = new Uint32Array(Mr.memory.buffer)), ar).set(rr, or / 4), Jr = rr.length, or
+    function Qf() {
+      return null !== Bf && 0 !== Bf.byteLength || (Bf = new Uint8Array(Gf.memory.buffer)), Bf
     }
 
-    function hr(rr, Wr) {
-      const or = Wr(4 * rr.length, 4) >>> 0,
-        mr = lr();
-      for (let xr = 0; xr < rr.length; xr++) mr.setUint32(or + 4 * xr, Dr(rr[xr]), !0);
-      return Jr = rr.length, or
+    function Yf(ff) {
+      return Af[ff]
+    }
+    let Af = new Array(1024).fill(void 0);
+    Af.push(void 0, null, !0, !1);
+    let Sf = Af.length;
+
+    function Vf(ff, tf) {
+      const If = tf(4 * ff.length, 4) >>> 0;
+      return (null !== lf && 0 !== lf.byteLength || (lf = new Uint32Array(Gf.memory.buffer)), lf).set(ff, If / 4), Zf = ff.length, If
     }
 
-    function cr(rr) {
-      const Wr = fr(rr);
-      return function(rr) {
-        rr < 1028 || (wr[rr] = Or, Or = rr)
-      }(rr), Wr
+    function jf(ff, tf) {
+      const If = tf(4 * ff.length, 4) >>> 0,
+        bf = Of();
+      for (let ef = 0; ef < ff.length; ef++) bf.setUint32(If + 4 * ef, Uf(ff[ef]), !0);
+      return Zf = ff.length, If
     }
-    let br = new TextDecoder("utf-8", {
+
+    function Rf(ff) {
+      const tf = Yf(ff);
+      return function(ff) {
+        ff < 1028 || (Af[ff] = Sf, Sf = ff)
+      }(ff), tf
+    }
+    let Pf = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    br.decode();
-    const Gr = 2146435072;
-    let tr = 0;
-    const er = new TextEncoder;
-    "encodeInto" in er || (er.encodeInto = function(rr, Wr) {
-      const or = er.encode(rr);
-      return Wr.set(or), {
-        read: rr.length,
-        written: or.length
+    Pf.decode();
+    const yf = 2146435072;
+    let mf = 0;
+    const hf = new TextEncoder;
+    "encodeInto" in hf || (hf.encodeInto = function(ff, tf) {
+      const If = hf.encode(ff);
+      return tf.set(If), {
+        read: ff.length,
+        written: If.length
       }
     });
-    let Ir, vr, Mr, Jr = 0;
+    let vf, Nf, Gf, Zf = 0;
 
-    function qr(rr, Wr) {
-      return vr = rr, Mr = rr.exports, Ir = Wr, Lr = null, Fr = null, ar = null, Cr = null, Mr.UL4w(), Mr
+    function xf(ff, tf) {
+      return Nf = ff, Gf = ff.exports, vf = tf, Tf = null, Kf = null, lf = null, Bf = null, Gf.G6x2(), Gf
     }
 
-    function Hr(rr) {
-      if (void 0 !== Mr) return Mr;
-      void 0 !== rr && (Object.getPrototypeOf(rr) === Object.prototype ? ({
-        module: rr
-      } = rr) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Wr = Ur();
-      rr instanceof WebAssembly.Module || (rr = new WebAssembly.Module(rr));
-      return qr(new WebAssembly.Instance(rr, Wr), rr)
+    function Mf(ff) {
+      if (void 0 !== Gf) return Gf;
+      void 0 !== ff && (Object.getPrototypeOf(ff) === Object.prototype ? ({
+        module: ff
+      } = ff) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const tf = Cf();
+      ff instanceof WebAssembly.Module || (ff = new WebAssembly.Module(ff));
+      return xf(new WebAssembly.Instance(ff, tf), ff)
     }
-    async function ur(rr) {
-      if (void 0 !== Mr) return Mr;
-      void 0 !== rr && (Object.getPrototypeOf(rr) === Object.prototype ? ({
-        module_or_path: rr
-      } = rr) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Wr = Ur();
-      ("string" === typeof rr || "function" === typeof Request && rr instanceof Request || "function" === typeof URL && rr instanceof URL) && (rr = fetch(rr));
+    async function Wf(ff) {
+      if (void 0 !== Gf) return Gf;
+      void 0 !== ff && (Object.getPrototypeOf(ff) === Object.prototype ? ({
+        module_or_path: ff
+      } = ff) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const tf = Cf();
+      ("string" === typeof ff || "function" === typeof Request && ff instanceof Request || "function" === typeof URL && ff instanceof URL) && (ff = fetch(ff));
       const {
-        instance: or,
-        module: mr
-      } = await async function(rr, Wr) {
-        if ("function" === typeof Response && rr instanceof Response) {
-          if (!rr.ok) throw new Error(`failed to fetch Wasm: ${rr.status} ${rr.statusText} fetching '${rr.url}'`);
+        instance: If,
+        module: bf
+      } = await async function(ff, tf) {
+        if ("function" === typeof Response && ff instanceof Response) {
+          if (!ff.ok) throw new Error(`failed to fetch Wasm: ${ff.status} ${ff.statusText} fetching '${ff.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(rr, Wr)
-          } catch (or) {
-            if (! function(rr) {
-                switch (rr) {
+            return await WebAssembly.instantiateStreaming(ff, tf)
+          } catch (If) {
+            if (! function(ff) {
+                switch (ff) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(rr.type) || "application/wasm" === rr.headers.get("Content-Type")) throw or;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", or)
+              }(ff.type) || "application/wasm" === ff.headers.get("Content-Type")) throw If;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", If)
           }
-          const mr = await rr.arrayBuffer();
-          return await WebAssembly.instantiate(mr, Wr)
+          const bf = await ff.arrayBuffer();
+          return await WebAssembly.instantiate(bf, tf)
         } {
-          const or = await WebAssembly.instantiate(rr, Wr);
-          return or instanceof WebAssembly.Instance ? {
-            instance: or,
-            module: rr
-          } : or
+          const If = await WebAssembly.instantiate(ff, tf);
+          return If instanceof WebAssembly.Instance ? {
+            instance: If,
+            module: ff
+          } : If
         }
-      }(await rr, Wr);
-      return qr(or, mr)
+      }(await ff, tf);
+      return xf(If, bf)
     }
-    var Tr = or(3050),
-      Yr = or(8829);
-    class sr extends Error {
+    var qf = If(3091),
+      gf = If(8754);
+    class pf extends Error {
       stage;
-      constructor(rr, Wr) {
-        super((0, Tr.D)(rr, Wr), {
-          cause: Wr
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = rr
+      constructor(ff, tf) {
+        super((0, qf.y)(ff, tf), {
+          cause: tf
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = ff
       }
     }
-    let yr = null,
-      ir = null;
+    let Ff = null,
+      Hf = null;
 
-    function Pr() {
-      return yr ? Promise.resolve(yr) : (ir || (ir = async function() {
-        let rr;
+    function ft() {
+      return Ff ? Promise.resolve(Ff) : (Hf || (Hf = async function() {
+        let ff;
         try {
-          rr = await (0, Tr.F)(new or.U(or(8837)), (0, Yr.b)("bloxd_wasm_shader_pack", "optional"))
-        } catch (Wr) {
-          throw new sr((0, Tr.K)(Wr), Wr)
+          ff = await (0, qf.C)(new If.U(If(8759)), (0, gf.e)("bloxd_wasm_shader_pack", "optional"))
+        } catch (tf) {
+          throw new pf((0, qf.G)(tf), tf)
         }
         try {
-          await ur({
-            module_or_path: rr
+          await Wf({
+            module_or_path: ff
           })
-        } catch (Wr) {
-          throw new sr("instantiate", Wr)
+        } catch (tf) {
+          throw new pf("instantiate", tf)
         }
-        return yr = mr, yr
-      }(), ir.then(void 0, (() => {
-        ir = null
-      }))), ir)
+        return Ff = bf, Ff
+      }(), Hf.then(void 0, (() => {
+        Hf = null
+      }))), Hf)
     }
-    var jr = or(8845);
+    var tt = If(8767);
 
-    function rW(rr) {
-      let [Wr, or, mr, xr] = rr;
-      const Vr = {
-        file: Wr,
-        line: or,
-        message: mr
+    function It(ff) {
+      let [tf, If, bf, ef] = ff;
+      const Lf = {
+        file: tf,
+        line: If,
+        message: bf
       };
-      return xr && (Vr.variants = xr.map(jr.j)), Vr
+      return ef && (Lf.variants = ef.map(tt.k)), Lf
     }
 
-    function WW(rr) {
-      return JSON.parse(rr).map(rW)
+    function bt(ff) {
+      return JSON.parse(ff).map(It)
     }
 
-    function oW(rr, Wr) {
-      if (!Number.isInteger(rr) || rr < 0 || rr > 4294967295) throw new Error(`${Wr} ${rr} is not a whole number from 0 to 4294967295`);
-      return rr
+    function et(ff, tf) {
+      if (!Number.isInteger(ff) || ff < 0 || ff > 4294967295) throw new Error(`${tf} ${ff} is not a whole number from 0 to 4294967295`);
+      return ff
     }
 
-    function mW(rr) {
-      return [rr.named.map((rr => rr.name)), Uint32Array.from(rr.named, (rr => oW(rr.id, "Texture ID")))]
+    function Lt(ff) {
+      return [ff.named.map((ff => ff.name)), Uint32Array.from(ff.named, (ff => et(ff.id, "Texture ID")))]
     }
-    const xW = new WeakMap;
-    const VW = new WeakMap,
-      ZW = new WeakSet;
+    const nt = new WeakMap;
+    const Et = new WeakMap,
+      dt = new WeakSet;
 
-    function dW(rr, Wr) {
-      if (ZW.has(rr)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function ct(ff, tf) {
+      if (dt.has(ff)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return Wr()
-      } catch (or) {
-        throw or instanceof WebAssembly.RuntimeError && ZW.add(rr), or
+        return tf()
+      } catch (If) {
+        throw If instanceof WebAssembly.RuntimeError && dt.add(ff), If
       }
     }
 
-    function RW(rr) {
-      let Wr = VW.get(rr);
-      if (!Wr) {
-        let or, mr;
-        Wr = {
-          PJ: (Wr, or) => dW(rr, (() => function(rr, Wr, or) {
-            const mr = rr.PJ(Wr.map((rr => rr.path)), Wr.map((rr => rr.source)), ...mW(or), or.aliases.map((rr => rr.name)), or.aliases.map((rr => rr.texture)), or.aliases.map((rr => rr.kind)));
-            let xr = !1;
+    function st(ff) {
+      let tf = Et.get(ff);
+      if (!tf) {
+        let If, bf;
+        tf = {
+          rR: (tf, If) => ct(ff, (() => function(ff, tf, If) {
+            const bf = ff.rR(tf.map((ff => ff.path)), tf.map((ff => ff.source)), ...Lt(If), If.aliases.map((ff => ff.name)), If.aliases.map((ff => ff.texture)), If.aliases.map((ff => ff.kind)));
+            let ef = !1;
             try {
-              const rr = mr.validationModuleCodes,
-                Wr = Array.from(mr.validationModuleKeys, ((Wr, or) => ({
-                  key: (0, jr.j)(Wr),
-                  code: rr[or]
+              const ff = bf.validationModuleCodes,
+                tf = Array.from(bf.validationModuleKeys, ((tf, If) => ({
+                  key: (0, tt.k)(tf),
+                  code: ff[If]
                 }))),
-                or = {
-                  errors: WW(mr.I9),
-                  offInStrict: WW(mr.J9),
-                  warnings: WW(mr.i9),
-                  variants: (0, jr.c)(mr),
-                  validationModules: Wr,
-                  features: mr.features
+                If = {
+                  errors: bt(bf.bZ),
+                  offInStrict: bt(bf.eZ),
+                  warnings: bt(bf.sZ),
+                  variants: (0, tt.d)(bf),
+                  validationModules: tf,
+                  features: bf.features
                 };
-              return Wr.forEach(((rr, Wr) => {
-                xW.set(rr, {
-                  pack: mr,
-                  index: Wr
+              return tf.forEach(((ff, tf) => {
+                nt.set(ff, {
+                  pack: bf,
+                  index: tf
                 })
-              })), xr = Wr.length > 0, or
+              })), ef = tf.length > 0, If
             } finally {
-              xr || mr.free()
+              ef || bf.free()
             }
-          }(rr, Wr, or))),
-          mapValidationMessage: (Wr, or) => {
-            const mr = xW.get(Wr);
-            if (!mr) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return rW(JSON.parse(dW(rr, (() => mr.pack.mapValidationMessage(mr.index, or.lineNum, or.linePos, or.message, or.type)))))
+          }(ff, tf, If))),
+          mapValidationMessage: (tf, If) => {
+            const bf = nt.get(tf);
+            if (!bf) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return It(JSON.parse(ct(ff, (() => bf.pack.mapValidationMessage(bf.index, If.lineNum, If.linePos, If.message, If.type)))))
           },
-          qP: Wr => dW(rr, (() => function(rr, Wr) {
-            const or = new Int32Array(Wr.length),
-              mr = [];
-            return Wr.forEach(((rr, Wr) => {
-              or[Wr] = rr.variants ? rr.variants.length : -1;
-              for (const or of rr.variants ?? []) mr.push((0, jr.f)(or))
-            })), WW(rr.qP(Wr.map((rr => rr.file)), Uint32Array.from(Wr, (rr => oW(rr.line, "Diagnostic line"))), Wr.map((rr => rr.message)), or, Uint8Array.from(mr)))
-          }(rr, Wr))),
-          mq: Wr => dW(rr, (() => rr.mq(...mW(Wr)))),
+          vG: tf => ct(ff, (() => function(ff, tf) {
+            const If = new Int32Array(tf.length),
+              bf = [];
+            return tf.forEach(((ff, tf) => {
+              If[tf] = ff.variants ? ff.variants.length : -1;
+              for (const If of ff.variants ?? []) bf.push((0, tt.g)(If))
+            })), bt(ff.vG(tf.map((ff => ff.file)), Uint32Array.from(tf, (ff => et(ff.line, "Diagnostic line"))), tf.map((ff => ff.message)), If, Uint8Array.from(bf)))
+          }(ff, tf))),
+          jR: tf => ct(ff, (() => ff.jR(...Lt(tf)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return or ??= dW(rr, (() => rr.N7())), or
+            return If ??= ct(ff, (() => ff.WG())), If
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return mr ??= dW(rr, (() => {
-              const Wr = rr.RP();
-              return rr.vy().map(((rr, or) => ({
-                path: rr,
-                source: Wr[or]
+            return bf ??= ct(ff, (() => {
+              const tf = ff.mG();
+              return ff.YG().map(((ff, If) => ({
+                path: ff,
+                source: tf[If]
               })))
-            })), mr
+            })), bf
           },
-          K9: Wr => dW(rr, (() => rr.K9(Wr))),
-          resolveHeader: Wr => dW(rr, (() => rr.R7((0, jr.f)(Wr)))),
-          Z2: () => dW(rr, (() => rr.Z2()))
-        }, VW.set(rr, Wr)
+          pG: tf => ct(ff, (() => ff.pG(tf))),
+          resolveHeader: tf => ct(ff, (() => ff.iG((0, tt.g)(tf)))),
+          xG: () => ct(ff, (() => ff.xG()))
+        }, Et.set(ff, tf)
       }
-      return Wr
+      return tf
     }
-    var gW = or(5576),
-      XW = or(949),
-      nW = or(5236);
-    const SW = "bloxdShaderPackWasmFailureReported";
-    let EW = null;
+    var Dt = If(5520),
+      zt = If(987),
+      ut = If(5205);
+    const Xt = "bloxdShaderPackWasmFailureReported";
+    let ot = null;
 
-    function BW() {
-      return EW ??= async function() {
-        if ("undefined" === typeof WebAssembly) return NW("unsupported", "This browser has no WebAssembly"), null;
-        const rr = (0, nW.loadShaderPackTextures)().then((() => !0), (rr => (console.error("Could not load the shader pack textures, so shader packs can't run", rr), !1)));
+    function Ct() {
+      return ot ??= async function() {
+        if ("undefined" === typeof WebAssembly) return wt("unsupported", "This browser has no WebAssembly"), null;
+        const ff = (0, ut.loadShaderPackTextures)().then((() => !0), (ff => (console.error("Could not load the shader pack textures, so shader packs can't run", ff), !1)));
         try {
-          await (0, XW.l)();
-          const Wr = await async function() {
-            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Pr;
-            return RW(await rr())
+          await (0, zt.l)();
+          const tf = await async function() {
+            let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ft;
+            return st(await ff())
           }();
-          return await rr ? Wr : null
-        } catch (Wr) {
-          const rr = Wr instanceof Error ? Wr.message : String(Wr);
-          return NW(gW.b[Wr instanceof sr ? Wr.stage : "instantiate"], rr), null
+          return await ff ? tf : null
+        } catch (tf) {
+          const ff = tf instanceof Error ? tf.message : String(tf);
+          return wt(Dt.e[tf instanceof pf ? tf.stage : "instantiate"], ff), null
         }
-      }(), EW
+      }(), ot
     }
 
-    function NW(rr, Wr) {
-      (0, gW.i)(SW, `Shader pack wasm ${rr}, so shader packs can't run: ${Wr}`, Wr, `shader_pack_${rr}`)
+    function wt(ff, tf) {
+      (0, Dt.i)(Xt, `Shader pack wasm ${ff}, so shader packs can't run: ${tf}`, tf, `shader_pack_${ff}`)
     }
   },
-  8837: (rr, Wr, or) => {
-    rr.exports = or.p + "static/media/bloxd_wasm_shader_pack_bg.84f46878ed5a3ef1f8ff.wasm"
+  8759: (ff, tf, If) => {
+    ff.exports = If.p + "static/media/bloxd_wasm_shader_pack_bg.4a912f96fa6c90f1f8c7.wasm"
   },
-  8829: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr
+  8754: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => nf
     });
-    var mr = or(3050);
-    const xr = {
-      bloxd_wasm: () => "a4c8704d29adfe0267e0d96530255885e198ec98940fa77e2aada430fbeacac3",
-      bloxd_wasm_client: () => "f830db2978ff6e58442eac4451b738b397013b41d2ea31cf3e49b66e2805757c",
-      bloxd_wasm_workers: () => "d1c52f34cc3f61aa7fae0ff5a866b0c43048422278f6387b9b910ac365b42b1f",
-      bloxd_wasm_models: () => "cc7a643c5649f6b29d2909e5d466e4576ce85365d3a693d25aa54e80e84a7952",
-      bloxd_wasm_webgpu: () => "a9b512bc8af0c995dd60b7c6475234bc72ddbdb19cc863e7885f074154aa799a",
-      bloxd_wasm_webgl: () => "aab589f7da56b5d09194fde2394bf9858eba8dac450560cf446b6d334cb0810e",
-      bloxd_wasm_webgl1: () => "f7df82f92f47441651e1e9df846117eeaa872aff64e72190b8506ebc7607de77",
-      bloxd_wasm_replay: () => "028e21db483a3e4bfa47cb07774b46a3d09b4b99f6c9e1b29031c305fa11559f",
-      bloxd_wasm_recorder: () => "0654b66492573bbd40e15fa85c311ff64969f0a131b872f1cc27e83d5230e88a",
-      bloxd_wasm_anim: () => "80ed336a09d71f06d680fd19a0c6f42a14c9ed7b4654129372c3ceaebe1db57f",
-      bloxd_wasm_textures: () => "e9d2e6ace2397773fbc010d29109d3ca1412086e83e6ce04ae5995578b106c18",
-      bloxd_wasm_shader_pack: () => "7257f78d4d2bf723e254e12433c400b4416fc4b2570ce0ed7847c6a27629180c"
+    var bf = If(3091);
+    const ef = {
+      bloxd_wasm: () => "42efe12087543225680282b7381b29361ba139b681d4fbe5ff47d8191db287a3",
+      bloxd_wasm_client: () => "49c3ec4dce4952cff658cdc4bf616bd5d3b4f4e713a3667fa598897ed366ebc4",
+      bloxd_wasm_workers: () => "eb64b18c163debb3cf64864c45cbb7bc645d5149074702526944a86b2a222a34",
+      bloxd_wasm_models: () => "c159119937ad5c92a089ac4aaff49085e17bad73fe563891a87f266f10b9577c",
+      bloxd_wasm_webgpu: () => "3de38877f89aaa9c2b623f3d63385f2b5d55eb296183cb3185295cf413330cc6",
+      bloxd_wasm_webgl: () => "90386e8b168c15dcd9213cb470f9ea27575e6a662b3b4656cd4cd34bd2664ad4",
+      bloxd_wasm_webgl1: () => "65218dad76e6aee51c0163041636b2354646515f06c297192f1474cfd2c4a0c2",
+      bloxd_wasm_replay: () => "c32a7f1c92d2ff0dec3132aaaeca6055ec7d70a45ba509d48da6d33a8d79d1f4",
+      bloxd_wasm_recorder: () => "b74096220506ae75770573e56410cbff435e71f14e930b185a28a395cae9c68a",
+      bloxd_wasm_anim: () => "14d6533a7b5453d9c25ee8ae114b8c0c4eeb30c6c22a6e660af3b595a0e5ee16",
+      bloxd_wasm_textures: () => "a696d858432541acb68125e21c4e68826e7d7cc96f271ee7677d0eba33096dae",
+      bloxd_wasm_shader_pack: () => "a3e8dcd68d77d94d4753dba7a7145e9c5dc74c54a40986ab068ffd49dc237c51"
     };
-    var Vr = or(6820);
+    var Lf = If(6818);
 
-    function Zr(rr, Wr) {
-      const or = Object.prototype.hasOwnProperty.call(xr, rr) ? xr[rr]() : void 0;
-      if (void 0 !== or) return {
-        sha256: or,
+    function nf(ff, tf) {
+      const If = Object.prototype.hasOwnProperty.call(ef, ff) ? ef[ff]() : void 0;
+      if (void 0 !== If) return {
+        sha256: If,
         onMismatch: () => {
-          (0, Vr.n)(rr, Wr)
+          (0, Lf.j)(ff, tf)
         },
         onReloaded: () => {
-          (0, Vr.n)(rr, "reload")
+          (0, Lf.j)(ff, "reload")
         }
       };
-      throw new mr.i(`${rr} has no release digest, so this build refuses it`)
+      throw new bf.k(`${ff} has no release digest, so this build refuses it`)
     }
   },
-  8845: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ar,
-      c: () => fr,
-      f: () => Fr,
-      j: () => Qr
+  8767: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Qf,
+      d: () => Yf,
+      g: () => Kf,
+      k: () => kf
     });
-    var mr = or(8851);
-    const xr = 8,
-      Vr = 3,
-      Zr = 1,
-      dr = 2,
-      Rr = 4,
-      gr = 8,
-      Xr = 16,
-      nr = 32,
-      Sr = 64,
-      Er = 128,
-      Br = 256,
-      Nr = 512,
-      Ur = 1024,
-      zr = 2048,
-      Dr = 16384,
-      pr = 32768,
-      Kr = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", mr.l, mr.k];
+    var bf = If(8776);
+    const ef = 8,
+      Lf = 3,
+      nf = 1,
+      Ef = 2,
+      af = 4,
+      df = 8,
+      sf = 16,
+      Df = 32,
+      zf = 64,
+      uf = 128,
+      Xf = 256,
+      of = 512,
+      Cf = 1024,
+      wf = 2048,
+      Uf = 16384,
+      Jf = 32768,
+      rf = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", bf.k, bf.i];
 
-    function Lr(rr) {
-      if (!rr) return 0;
-      const Wr = Kr.indexOf(rr);
-      if (Wr <= 0) throw new Error(`"${rr}" is not a shader pack hook function`);
-      return Wr
+    function Tf(ff) {
+      if (!ff) return 0;
+      const tf = rf.indexOf(ff);
+      if (tf <= 0) throw new Error(`"${ff}" is not a shader pack hook function`);
+      return tf
     }
 
-    function lr(rr) {
-      if (0 === rr) return null;
-      const Wr = Kr[rr];
-      if (void 0 === Wr) throw new Error(`${rr} is not a shader pack hook function id`);
-      return Wr
+    function Of(ff) {
+      if (0 === ff) return null;
+      const tf = rf[ff];
+      if (void 0 === tf) throw new Error(`${ff} is not a shader pack hook function id`);
+      return tf
     }
 
-    function Qr(rr) {
-      const Wr = mr.c.length;
+    function kf(ff) {
+      const tf = bf.c.length;
       return {
-        strict: rr >= Wr,
-        program: mr.c[rr % Wr]
+        strict: ff >= tf,
+        program: bf.c[ff % tf]
       }
     }
 
-    function Fr(rr) {
-      return Number(rr.strict) * mr.c.length + mr.c.indexOf(rr.program)
+    function Kf(ff) {
+      return Number(ff.strict) * bf.c.length + bf.c.indexOf(ff.program)
     }
 
-    function ar(rr) {
-      return "" === rr ? [] : rr.split(" ")
+    function lf(ff) {
+      return "" === ff ? [] : ff.split(" ")
     }
 
-    function Cr(rr) {
-      if (null === rr) return 0;
-      if (rr === mr.l) return Br;
-      if (rr === mr.k) return Nr;
-      throw new Error(`"${rr}" is not what bloxdSky calls`)
+    function Bf(ff) {
+      if (null === ff) return 0;
+      if (ff === bf.k) return Xf;
+      if (ff === bf.i) return of;
+      throw new Error(`"${ff}" is not what bloxdSky calls`)
     }
 
-    function Ar(rr) {
-      const Wr = {
-        variantFlags: new Uint16Array(xr),
-        hooks: new Uint8Array(xr * Vr),
-        moduleCodes: Array(xr).fill(""),
-        reads: Array(2 * xr).fill("")
+    function Qf(ff) {
+      const tf = {
+        variantFlags: new Uint16Array(ef),
+        hooks: new Uint8Array(ef * Lf),
+        moduleCodes: Array(ef).fill(""),
+        reads: Array(2 * ef).fill("")
       };
-      for (const or of rr) {
-        const rr = Fr(or.key),
-          mr = (rr, Wr) => null === or.hooks.surface || or.reads.fragment.includes(rr) ? 0 : Wr;
-        Wr.variantFlags[rr] = (or.sceneDepth ? Zr : 0) | (or.movesVertices ? dr : 0) | (or.sunShadow ? Rr : 0) | (or.airShadow ? gr : 0) | (or.discards ? Xr : 0) | mr("localPosition", nr) | mr("enchantSpeed", Sr) | mr("enchantTier", Er) | Cr(or.sky) | (or.noise ? Ur : 0) | (or.stars ? zr : 0) | (or.texel ? Dr : 0) | (or.skyCells ? pr : 0), Wr.hooks[rr * Vr] = Lr(or.hooks.vertex), Wr.hooks[rr * Vr + 1] = Lr(or.hooks.surface), Wr.hooks[rr * Vr + 2] = Lr(or.hooks.light), Wr.moduleCodes[rr] = or.moduleCode, Wr.reads[2 * rr] = or.reads.vertex.join(" "), Wr.reads[2 * rr + 1] = or.reads.fragment.join(" ")
+      for (const If of ff) {
+        const ff = Kf(If.key),
+          bf = (ff, tf) => null === If.hooks.surface || If.reads.fragment.includes(ff) ? 0 : tf;
+        tf.variantFlags[ff] = (If.sceneDepth ? nf : 0) | (If.movesVertices ? Ef : 0) | (If.sunShadow ? af : 0) | (If.airShadow ? df : 0) | (If.discards ? sf : 0) | bf("localPosition", Df) | bf("enchantSpeed", zf) | bf("enchantTier", uf) | Bf(If.sky) | (If.noise ? Cf : 0) | (If.stars ? wf : 0) | (If.texel ? Uf : 0) | (If.skyCells ? Jf : 0), tf.hooks[ff * Lf] = Tf(If.hooks.vertex), tf.hooks[ff * Lf + 1] = Tf(If.hooks.surface), tf.hooks[ff * Lf + 2] = Tf(If.hooks.light), tf.moduleCodes[ff] = If.moduleCode, tf.reads[2 * ff] = If.reads.vertex.join(" "), tf.reads[2 * ff + 1] = If.reads.fragment.join(" ")
       }
-      if (rr.some((rr => void 0 !== rr.retryModuleCode))) {
-        const or = Array(xr).fill("");
-        for (const Wr of rr) or[Fr(Wr.key)] = Wr.retryModuleCode ?? "";
-        Wr.moduleCodes.push(...or)
+      if (ff.some((ff => void 0 !== ff.retryModuleCode))) {
+        const If = Array(ef).fill("");
+        for (const tf of ff) If[Kf(tf.key)] = tf.retryModuleCode ?? "";
+        tf.moduleCodes.push(...If)
       }
-      return Wr
+      return tf
     }
 
-    function fr(rr) {
+    function Yf(ff) {
       const {
-        hooks: Wr,
-        moduleCodes: or,
-        reads: nr
-      } = rr;
-      return Array.from(rr.variantFlags, ((rr, Sr) => {
-        const Er = Sr * Vr,
-          Kr = or[xr + Sr];
+        hooks: tf,
+        moduleCodes: If,
+        reads: Df
+      } = ff;
+      return Array.from(ff.variantFlags, ((ff, zf) => {
+        const uf = zf * Lf,
+          rf = If[ef + zf];
         return {
-          key: Qr(Sr),
+          key: kf(zf),
           hooks: {
-            vertex: lr(Wr[Er]),
-            surface: lr(Wr[Er + 1]),
-            light: lr(Wr[Er + 2])
+            vertex: Of(tf[uf]),
+            surface: Of(tf[uf + 1]),
+            light: Of(tf[uf + 2])
           },
-          moduleCode: or[Sr],
-          sceneDepth: 0 !== (rr & Zr),
-          sunShadow: 0 !== (rr & Rr),
-          airShadow: 0 !== (rr & gr),
-          movesVertices: 0 !== (rr & dr),
-          discards: 0 !== (rr & Xr),
-          sky: 0 !== (rr & Br) ? mr.l : 0 !== (rr & Nr) ? mr.k : null,
-          noise: 0 !== (rr & Ur),
-          stars: 0 !== (rr & zr),
-          texel: 0 !== (rr & Dr),
-          skyCells: 0 !== (rr & pr),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(or[Sr]),
+          moduleCode: If[zf],
+          sceneDepth: 0 !== (ff & nf),
+          sunShadow: 0 !== (ff & af),
+          airShadow: 0 !== (ff & df),
+          movesVertices: 0 !== (ff & Ef),
+          discards: 0 !== (ff & sf),
+          sky: 0 !== (ff & Xf) ? bf.k : 0 !== (ff & of) ? bf.i : null,
+          noise: 0 !== (ff & Cf),
+          stars: 0 !== (ff & wf),
+          texel: 0 !== (ff & Uf),
+          skyCells: 0 !== (ff & Jf),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(If[zf]),
           reads: {
-            vertex: ar(nr[2 * Sr]),
-            fragment: ar(nr[2 * Sr + 1])
+            vertex: lf(Df[2 * zf]),
+            fragment: lf(Df[2 * zf + 1])
           },
-          ...Kr ? {
-            retryModuleCode: Kr
+          ...rf ? {
+            retryModuleCode: rf
           } : {}
         }
       }))
     }
   },
-  8851: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      g: () => Vr,
-      k: () => Zr,
-      l: () => xr,
-      o: () => gr,
-      r: () => Xr,
-      s: () => dr,
-      v: () => Rr
+  8776: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      e: () => Lf,
+      i: () => nf,
+      k: () => ef,
+      n: () => df,
+      p: () => sf,
+      t: () => Ef,
+      w: () => af
     });
-    const mr = ["terrain", "liquid", "model", "sky"],
-      xr = "bloxdSkyLight",
-      Vr = "bloxdSky",
-      Zr = "bloxdDefaultSkyLight";
+    const bf = ["terrain", "liquid", "model", "sky"],
+      ef = "bloxdSkyLight",
+      Lf = "bloxdSky",
+      nf = "bloxdDefaultSkyLight";
 
-    function dr() {
-      const rr = [];
-      for (const Wr of [!1, !0])
-        for (const or of mr) rr.push({
-          strict: Wr,
-          program: or
+    function Ef() {
+      const ff = [];
+      for (const tf of [!1, !0])
+        for (const If of bf) ff.push({
+          strict: tf,
+          program: If
         });
-      return rr
+      return ff
     }
 
-    function Rr(rr) {
-      return `${rr.strict?"strict":"allow"}.${rr.program}`
+    function af(ff) {
+      return `${ff.strict?"strict":"allow"}.${ff.program}`
     }
 
-    function gr(rr) {
-      return !rr.hooks.vertex && !rr.hooks.surface && !rr.hooks.light
+    function df(ff) {
+      return !ff.hooks.vertex && !ff.hooks.surface && !ff.hooks.light
     }
 
-    function Xr(rr, Wr) {
-      return "off" !== Wr && (null === rr || rr.some((rr => rr.key.strict === ("strict" === Wr) && !gr(rr))))
+    function sf(ff, tf) {
+      return "off" !== tf && (null === ff || ff.some((ff => ff.key.strict === ("strict" === tf) && !df(ff))))
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

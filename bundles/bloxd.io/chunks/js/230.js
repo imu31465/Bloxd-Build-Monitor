@@ -1,2445 +1,2444 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  11819: (rr, Wr) => {
-    Wr.discordURLBuilder = function(rr) {
-      var Wr;
-      const or = (null === (Wr = null === window || void 0 === window ? void 0 : window.location) || void 0 === Wr ? void 0 : Wr.hostname) || "localhost",
-        mr = rr.hostname.split("."),
-        xr = !rr.hostname.includes("trycloudflare.com") && !rr.hostname.includes("discordsays.com") && mr.length > 2 ? `/${mr[0]}` : "";
-      return rr.pathname.startsWith("/.proxy") ? `${rr.protocol}//${or}${xr}${rr.pathname}${rr.search}` : `${rr.protocol}//${or}/.proxy/colyseus${xr}${rr.pathname}${rr.search}`
+  11822: (ff, tf) => {
+    tf.discordURLBuilder = function(ff) {
+      var tf;
+      const If = (null === (tf = null === window || void 0 === window ? void 0 : window.location) || void 0 === tf ? void 0 : tf.hostname) || "localhost",
+        bf = ff.hostname.split("."),
+        ef = !ff.hostname.includes("trycloudflare.com") && !ff.hostname.includes("discordsays.com") && bf.length > 2 ? `/${bf[0]}` : "";
+      return ff.pathname.startsWith("/.proxy") ? `${ff.protocol}//${If}${ef}${ff.pathname}${ff.search}` : `${ff.protocol}//${If}/.proxy/colyseus${ef}${ff.pathname}${ff.search}`
     }
   },
-  11812: (rr, Wr, or) => {
-    var mr, xr, Vr, Zr, dr = or(11717),
-      Rr = or(11815),
-      gr = or(11775);
-    mr = new WeakMap, xr = new WeakMap, Vr = new WeakMap, Zr = new WeakMap, Wr.Auth = class {
-      constructor(rr) {
-        this.http = rr, this.settings = {
+  11817: (ff, tf, If) => {
+    var bf, ef, Lf, nf, Ef = If(11735),
+      af = If(11820),
+      df = If(11783);
+    bf = new WeakMap, ef = new WeakMap, Lf = new WeakMap, nf = new WeakMap, tf.Auth = class {
+      constructor(ff) {
+        this.http = ff, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, mr.set(this, !1), xr.set(this, void 0), Vr.set(this, void 0), Zr.set(this, gr.createNanoEvents()), Rr.getItem(this.settings.key, (rr => this.token = rr))
+        }, bf.set(this, !1), ef.set(this, void 0), Lf.set(this, void 0), nf.set(this, df.createNanoEvents()), af.getItem(this.settings.key, (ff => this.token = ff))
       }
-      set token(rr) {
-        this.http.authToken = rr
+      set token(ff) {
+        this.http.authToken = ff
       }
       get token() {
         return this.http.authToken
       }
-      onChange(rr) {
-        const Wr = dr.__classPrivateFieldGet(this, Zr, "f").on("change", rr);
-        return dr.__classPrivateFieldGet(this, mr, "f") || dr.__classPrivateFieldSet(this, xr, new Promise(((rr, Wr) => {
-          this.getUserData().then((rr => {
-            this.emitChange(Object.assign(Object.assign({}, rr), {
+      onChange(ff) {
+        const tf = Ef.__classPrivateFieldGet(this, nf, "f").on("change", ff);
+        return Ef.__classPrivateFieldGet(this, bf, "f") || Ef.__classPrivateFieldSet(this, ef, new Promise(((ff, tf) => {
+          this.getUserData().then((ff => {
+            this.emitChange(Object.assign(Object.assign({}, ff), {
               token: this.token
             }))
-          })).catch((rr => {
+          })).catch((ff => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            rr()
+            ff()
           }))
-        })), "f"), dr.__classPrivateFieldSet(this, mr, !0, "f"), Wr
+        })), "f"), Ef.__classPrivateFieldSet(this, bf, !0, "f"), tf
       }
       getUserData() {
-        return dr.__awaiter(this, void 0, void 0, (function*() {
+        return Ef.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(rr, Wr, or) {
-        return dr.__awaiter(this, void 0, void 0, (function*() {
-          const mr = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(ff, tf, If) {
+        return Ef.__awaiter(this, void 0, void 0, (function*() {
+          const bf = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: rr,
-              password: Wr,
-              options: or
+              email: ff,
+              password: tf,
+              options: If
             }
           })).data;
-          return this.emitChange(mr), mr
+          return this.emitChange(bf), bf
         }))
       }
-      signInWithEmailAndPassword(rr, Wr) {
-        return dr.__awaiter(this, void 0, void 0, (function*() {
-          const or = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(ff, tf) {
+        return Ef.__awaiter(this, void 0, void 0, (function*() {
+          const If = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: rr,
-              password: Wr
+              email: ff,
+              password: tf
             }
           })).data;
-          return this.emitChange(or), or
+          return this.emitChange(If), If
         }))
       }
-      signInAnonymously(rr) {
-        return dr.__awaiter(this, void 0, void 0, (function*() {
-          const Wr = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(ff) {
+        return Ef.__awaiter(this, void 0, void 0, (function*() {
+          const tf = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: rr
+              options: ff
             }
           })).data;
-          return this.emitChange(Wr), Wr
+          return this.emitChange(tf), tf
         }))
       }
-      sendPasswordResetEmail(rr) {
-        return dr.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(ff) {
+        return Ef.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: rr
+              email: ff
             }
           })).data
         }))
       }
-      signInWithProvider(rr) {
-        return dr.__awaiter(this, arguments, void 0, (function*(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((or, mr) => {
-            const xr = Wr.width || 480,
-              Zr = Wr.height || 768,
-              Rr = this.token ? `?token=${this.token}` : "",
-              gr = `Login with ${rr[0].toUpperCase()+rr.substring(1)}`,
-              Xr = this.http.client.getHttpEndpoint(`${Wr.prefix||`${this.settings.path}/provider`}/${rr}${Rr}`),
-              nr = screen.width / 2 - xr / 2,
-              Sr = screen.height / 2 - Zr / 2;
-            dr.__classPrivateFieldSet(this, Vr, window.open(Xr, gr, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + xr + ", height=" + Zr + ", top=" + Sr + ", left=" + nr), "f");
-            const Er = rr => {
-                void 0 === rr.data.user && void 0 === rr.data.token || (clearInterval(Br), dr.__classPrivateFieldGet(this, Vr, "f").close(), dr.__classPrivateFieldSet(this, Vr, void 0, "f"), window.removeEventListener("message", Er), void 0 !== rr.data.error ? mr(rr.data.error) : (or(rr.data), this.emitChange(rr.data)))
+      signInWithProvider(ff) {
+        return Ef.__awaiter(this, arguments, void 0, (function*(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((If, bf) => {
+            const ef = tf.width || 480,
+              nf = tf.height || 768,
+              af = this.token ? `?token=${this.token}` : "",
+              df = `Login with ${ff[0].toUpperCase()+ff.substring(1)}`,
+              sf = this.http.client.getHttpEndpoint(`${tf.prefix||`${this.settings.path}/provider`}/${ff}${af}`),
+              Df = screen.width / 2 - ef / 2,
+              zf = screen.height / 2 - nf / 2;
+            Ef.__classPrivateFieldSet(this, Lf, window.open(sf, df, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + ef + ", height=" + nf + ", top=" + zf + ", left=" + Df), "f");
+            const uf = ff => {
+                void 0 === ff.data.user && void 0 === ff.data.token || (clearInterval(Xf), Ef.__classPrivateFieldGet(this, Lf, "f").close(), Ef.__classPrivateFieldSet(this, Lf, void 0, "f"), window.removeEventListener("message", uf), void 0 !== ff.data.error ? bf(ff.data.error) : (If(ff.data), this.emitChange(ff.data)))
               },
-              Br = setInterval((() => {
-                dr.__classPrivateFieldGet(this, Vr, "f") && !dr.__classPrivateFieldGet(this, Vr, "f").closed || (dr.__classPrivateFieldSet(this, Vr, void 0, "f"), mr("uW"), window.removeEventListener("message", Er))
+              Xf = setInterval((() => {
+                Ef.__classPrivateFieldGet(this, Lf, "f") && !Ef.__classPrivateFieldGet(this, Lf, "f").closed || (Ef.__classPrivateFieldSet(this, Lf, void 0, "f"), bf("Ht"), window.removeEventListener("message", uf))
               }), 200);
-            window.addEventListener("message", Er)
+            window.addEventListener("message", uf)
           }))
         }))
       }
       signOut() {
-        return dr.__awaiter(this, void 0, void 0, (function*() {
+        return Ef.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(rr) {
-        void 0 !== rr.token && (this.token = rr.token, null === rr.token ? Rr.removeItem(this.settings.key) : Rr.setItem(this.settings.key, rr.token)), dr.__classPrivateFieldGet(this, Zr, "f").emit("change", rr)
+      emitChange(ff) {
+        void 0 !== ff.token && (this.token = ff.token, null === ff.token ? af.removeItem(this.settings.key) : af.setItem(this.settings.key, ff.token)), Ef.__classPrivateFieldGet(this, nf, "f").emit("change", ff)
       }
     }
   },
-  11712: (rr, Wr, or) => {
-    var mr, xr = or(11717),
-      Vr = or(11720),
-      Zr = or(11728),
-      dr = or(11803),
-      Rr = or(11812),
-      gr = or(11819);
-    class Xr extends Error {
-      constructor(rr, Wr) {
-        super(rr), this.code = Wr, this.name = "MatchMakeError", Object.setPrototypeOf(this, Xr.prototype)
+  11726: (ff, tf, If) => {
+    var bf, ef = If(11735),
+      Lf = If(11740),
+      nf = If(11744),
+      Ef = If(11806),
+      af = If(11817),
+      df = If(11822);
+    class sf extends Error {
+      constructor(ff, tf) {
+        super(ff), this.code = tf, this.name = "MatchMakeError", Object.setPrototypeOf(this, sf.prototype)
       }
     }
-    const nr = "undefined" !== typeof window && "undefined" !== typeof(null === (mr = null === window || void 0 === window ? void 0 : window.location) || void 0 === mr ? void 0 : mr.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class Sr {
+    const Df = "undefined" !== typeof window && "undefined" !== typeof(null === (bf = null === window || void 0 === window ? void 0 : window.location) || void 0 === bf ? void 0 : bf.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class zf {
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nr,
-          Wr = arguments.length > 1 ? arguments[1] : void 0;
-        var or, mr;
-        if ("string" === typeof rr) {
-          const Wr = rr.startsWith("/") ? new URL(rr, nr) : new URL(rr),
-            or = "https:" === Wr.protocol || "wss:" === Wr.protocol,
-            mr = Number(Wr.port || (or ? 443 : 80));
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Df,
+          tf = arguments.length > 1 ? arguments[1] : void 0;
+        var If, bf;
+        if ("string" === typeof ff) {
+          const tf = ff.startsWith("/") ? new URL(ff, Df) : new URL(ff),
+            If = "https:" === tf.protocol || "wss:" === tf.protocol,
+            bf = Number(tf.port || (If ? 443 : 80));
           this.settings = {
-            hostname: Wr.hostname,
-            pathname: Wr.pathname,
-            port: mr,
-            secure: or,
-            searchParams: Wr.searchParams.toString() || void 0
+            hostname: tf.hostname,
+            pathname: tf.pathname,
+            port: bf,
+            secure: If,
+            searchParams: tf.searchParams.toString() || void 0
           }
-        } else void 0 === rr.port && (rr.port = rr.secure ? 443 : 80), void 0 === rr.pathname && (rr.pathname = ""), this.settings = rr;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new dr.HTTP(this, (null === Wr || void 0 === Wr ? void 0 : Wr.headers) || {}), this.auth = new Rr.Auth(this.http), this.urlBuilder = null === Wr || void 0 === Wr ? void 0 : Wr.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (mr = null === (or = null === window || void 0 === window ? void 0 : window.location) || void 0 === or ? void 0 : or.hostname) || void 0 === mr ? void 0 : mr.includes("discordsays.com")) && (this.urlBuilder = gr.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === ff.port && (ff.port = ff.secure ? 443 : 80), void 0 === ff.pathname && (ff.pathname = ""), this.settings = ff;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new Ef.HTTP(this, (null === tf || void 0 === tf ? void 0 : tf.headers) || {}), this.auth = new af.Auth(this.http), this.urlBuilder = null === tf || void 0 === tf ? void 0 : tf.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (bf = null === (If = null === window || void 0 === window ? void 0 : window.location) || void 0 === If ? void 0 : If.hostname) || void 0 === bf ? void 0 : bf.includes("discordsays.com")) && (this.urlBuilder = df.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(rr) {
-        return xr.__awaiter(this, arguments, void 0, (function*(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            or = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", rr, Wr, or)
+      joinOrCreate(ff) {
+        return ef.__awaiter(this, arguments, void 0, (function*(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            If = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", ff, tf, If)
         }))
       }
-      create(rr) {
-        return xr.__awaiter(this, arguments, void 0, (function*(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            or = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", rr, Wr, or)
+      create(ff) {
+        return ef.__awaiter(this, arguments, void 0, (function*(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            If = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", ff, tf, If)
         }))
       }
-      join(rr) {
-        return xr.__awaiter(this, arguments, void 0, (function*(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            or = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", rr, Wr, or)
+      join(ff) {
+        return ef.__awaiter(this, arguments, void 0, (function*(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            If = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", ff, tf, If)
         }))
       }
-      joinById(rr) {
-        return xr.__awaiter(this, arguments, void 0, (function*(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            or = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", rr, Wr, or)
+      joinById(ff) {
+        return ef.__awaiter(this, arguments, void 0, (function*(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            If = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", ff, tf, If)
         }))
       }
-      reconnect(rr, Wr) {
-        return xr.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof rr && "string" === typeof Wr) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [or, mr] = rr.split(":");
-          if (!or || !mr) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", or, {
-            reconnectionToken: mr
-          }, Wr)
+      reconnect(ff, tf) {
+        return ef.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof ff && "string" === typeof tf) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [If, bf] = ff.split(":");
+          if (!If || !bf) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", If, {
+            reconnectionToken: bf
+          }, tf)
         }))
       }
-      consumeSeatReservation(rr, Wr, or) {
-        return xr.__awaiter(this, void 0, void 0, (function*() {
-          const mr = this.createRoom(rr.room.name, Wr);
-          mr.roomId = rr.room.roomId, mr.sessionId = rr.sessionId;
-          const Zr = {
-            sessionId: mr.sessionId
+      consumeSeatReservation(ff, tf, If) {
+        return ef.__awaiter(this, void 0, void 0, (function*() {
+          const bf = this.createRoom(ff.room.name, tf);
+          bf.roomId = ff.room.roomId, bf.sessionId = ff.sessionId;
+          const nf = {
+            sessionId: bf.sessionId
           };
-          rr.reconnectionToken && (Zr.reconnectionToken = rr.reconnectionToken);
-          const dr = or || mr;
-          return mr.connect(this.buildEndpoint(rr.room, Zr, rr.protocol), rr.devMode && (() => xr.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${mr.roomId}'...`);
-            let or = 0;
-            const Vr = () => xr.__awaiter(this, void 0, void 0, (function*() {
-              or++;
+          ff.reconnectionToken && (nf.reconnectionToken = ff.reconnectionToken);
+          const Ef = If || bf;
+          return bf.connect(this.buildEndpoint(ff.room, nf, ff.protocol), ff.devMode && (() => ef.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${bf.roomId}'...`);
+            let If = 0;
+            const Lf = () => ef.__awaiter(this, void 0, void 0, (function*() {
+              If++;
               try {
-                yield this.consumeSeatReservation(rr, Wr, dr), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${mr.roomId}'`)
-              } catch (xr) {
-                or < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${or} out of 8)`), setTimeout(Vr, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(ff, tf, Ef), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${bf.roomId}'`)
+              } catch (ef) {
+                If < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${If} out of 8)`), setTimeout(Lf, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(Vr, 2e3)
-          }))), dr, rr, this.http.headers), new Promise(((rr, Wr) => {
-            const or = (rr, or) => Wr(new Vr.ServerError(rr, or));
-            dr.onError.once(or), dr.onJoin.once((() => {
-              dr.onError.remove(or), setTimeout((() => {
+            setTimeout(Lf, 2e3)
+          }))), Ef, ff, this.http.headers), new Promise(((ff, tf) => {
+            const If = (ff, If) => tf(new Lf.ServerError(ff, If));
+            Ef.onError.once(If), Ef.onJoin.once((() => {
+              Ef.onError.remove(If), setTimeout((() => {
                 try {
-                  const rr = [10, 109, 124, 173, 192, 11, 183, 137, 235, 166, 220, 38, 149, 63, 104, 245, 8, 201, 157, 17];
-                  rr && dr.mF(128, new Uint8Array(rr))
+                  const ff = [10, 109, 124, 173, 192, 11, 183, 137, 235, 166, 220, 38, 149, 63, 104, 245, 8, 201, 157, 17];
+                  ff && Ef.WJ(128, new Uint8Array(ff))
                 } catch {}
-              }), 3e3), rr(dr)
+              }), 3e3), ff(Ef)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(rr, Wr) {
-        return xr.__awaiter(this, arguments, void 0, (function*(rr, Wr) {
-          let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            mr = arguments.length > 3 ? arguments[3] : void 0,
-            xr = arguments.length > 4 ? arguments[4] : void 0;
-          const Vr = (yield this.http.post(`matchmake/${rr}/${Wr}`, {
+      createMatchMakeRequest(ff, tf) {
+        return ef.__awaiter(this, arguments, void 0, (function*(ff, tf) {
+          let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            bf = arguments.length > 3 ? arguments[3] : void 0,
+            ef = arguments.length > 4 ? arguments[4] : void 0;
+          const Lf = (yield this.http.post(`matchmake/${ff}/${tf}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(or)
+            body: JSON.stringify(If)
           })).data;
-          if (Vr.error) throw new Xr(Vr.error, Vr.code);
-          return "reconnect" === rr && (Vr.reconnectionToken = or.reconnectionToken), yield this.consumeSeatReservation(Vr, mr, xr)
+          if (Lf.error) throw new sf(Lf.error, Lf.code);
+          return "reconnect" === ff && (Lf.reconnectionToken = If.reconnectionToken), yield this.consumeSeatReservation(Lf, bf, ef)
         }))
       }
-      createRoom(rr, Wr) {
-        return new Zr.fE(rr, Wr)
+      createRoom(ff, tf) {
+        return new nf.oz(ff, tf)
       }
-      buildEndpoint(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          mr = this.settings.searchParams || "";
-        this.http.authToken && (Wr._authToken = this.http.authToken);
-        for (const Zr in Wr) Wr.hasOwnProperty(Zr) && (mr += (mr ? "&" : "") + `${Zr}=${Wr[Zr]}`);
-        "h3" === or && (or = "http");
-        let xr = this.settings.secure ? `${or}s://` : `${or}://`;
-        rr.publicAddress ? xr += `${rr.publicAddress}` : xr += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const Vr = `${xr}/${rr.processId}/${rr.roomId}?${mr}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(Vr)) : Vr
+      buildEndpoint(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          bf = this.settings.searchParams || "";
+        this.http.authToken && (tf._authToken = this.http.authToken);
+        for (const nf in tf) tf.hasOwnProperty(nf) && (bf += (bf ? "&" : "") + `${nf}=${tf[nf]}`);
+        "h3" === If && (If = "http");
+        let ef = this.settings.secure ? `${If}s://` : `${If}://`;
+        ff.publicAddress ? ef += `${ff.publicAddress}` : ef += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const Lf = `${ef}/${ff.processId}/${ff.roomId}?${bf}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(Lf)) : Lf
       }
       getHttpEndpoint() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const Wr = rr.startsWith("/") ? rr : `/${rr}`;
-        let or = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${Wr}`;
-        return this.settings.searchParams && (or += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(or)) : or
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const tf = ff.startsWith("/") ? ff : `/${ff}`;
+        let If = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${tf}`;
+        return this.settings.searchParams && (If += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(If)) : If
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    Sr.VERSION = "0.16.22", Wr.Client = Sr, Wr.MatchMakeError = Xr
+    zf.VERSION = "0.16.22", tf.Client = zf, tf.MatchMakeError = sf
   },
-  11732: (rr, Wr, or) => {
-    var mr = or(11738),
-      xr = or(11753);
-    Wr.Connection = class {
-      constructor(rr) {
-        if (this.events = {}, "h3" === rr) this.transport = new mr.H3TransportTransport(this.events);
-        else this.transport = new xr.WebSocketTransport(this.events)
+  11746: (ff, tf, If) => {
+    var bf = If(11755),
+      ef = If(11765);
+    tf.Connection = class {
+      constructor(ff) {
+        if (this.events = {}, "h3" === ff) this.transport = new bf.H3TransportTransport(this.events);
+        else this.transport = new ef.WebSocketTransport(this.events)
       }
-      connect(rr, Wr) {
-        this.transport.connect.call(this.transport, rr, Wr)
+      connect(ff, tf) {
+        this.transport.connect.call(this.transport, ff, tf)
       }
-      send(rr) {
-        this.transport.send(rr)
+      send(ff) {
+        this.transport.send(ff)
       }
-      sendUnreliable(rr) {
-        this.transport.sendUnreliable(rr)
+      sendUnreliable(ff) {
+        this.transport.sendUnreliable(ff)
       }
-      close(rr, Wr) {
-        this.transport.close(rr, Wr)
+      close(ff, tf) {
+        this.transport.close(ff, tf)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  11803: (rr, Wr, or) => {
-    var mr = or(11720);
+  11806: (ff, tf, If) => {
+    var bf = If(11740);
 
-    function xr(rr) {
-      var Wr = Object.create(null);
-      return rr && Object.keys(rr).forEach((function(or) {
-        if ("default" !== or) {
-          var mr = Object.getOwnPropertyDescriptor(rr, or);
-          Object.defineProperty(Wr, or, mr.get ? mr : {
+    function ef(ff) {
+      var tf = Object.create(null);
+      return ff && Object.keys(ff).forEach((function(If) {
+        if ("default" !== If) {
+          var bf = Object.getOwnPropertyDescriptor(ff, If);
+          Object.defineProperty(tf, If, bf.get ? bf : {
             enumerable: !0,
             get: function() {
-              return rr[or]
+              return ff[If]
             }
           })
         }
-      })), Wr.default = rr, Object.freeze(Wr)
+      })), tf.default = ff, Object.freeze(tf)
     }
-    var Vr = xr(or(11809));
-    Wr.HTTP = class {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = rr, this.headers = Wr
+    var Lf = ef(If(11808));
+    tf.HTTP = class {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = ff, this.headers = tf
       }
-      get(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", rr, Wr)
+      get(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", ff, tf)
       }
-      post(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", rr, Wr)
+      post(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", ff, tf)
       }
-      del(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", rr, Wr)
+      del(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", ff, tf)
       }
-      put(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", rr, Wr)
+      put(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", ff, tf)
       }
-      request(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return Vr[rr](this.client.getHttpEndpoint(Wr), this.getOptions(or)).catch((rr => {
-          var Wr;
-          if (rr.aborted) throw new mr.AbortError("Request aborted");
-          const or = rr.statusCode,
-            xr = (null === (Wr = rr.data) || void 0 === Wr ? void 0 : Wr.error) || rr.statusMessage || rr.message;
-          if (!or && !xr) throw rr;
-          throw new mr.ServerError(or, xr)
+      request(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return Lf[ff](this.client.getHttpEndpoint(tf), this.getOptions(If)).catch((ff => {
+          var tf;
+          if (ff.aborted) throw new bf.AbortError("Request aborted");
+          const If = ff.statusCode,
+            ef = (null === (tf = ff.data) || void 0 === tf ? void 0 : tf.error) || ff.statusMessage || ff.message;
+          if (!If && !ef) throw ff;
+          throw new bf.ServerError(If, ef)
         }))
       }
-      getOptions(rr) {
-        return rr.headers = Object.assign({}, this.headers, rr.headers), this.authToken && (rr.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (rr.withCredentials = !0), rr
+      getOptions(ff) {
+        return ff.headers = Object.assign({}, this.headers, ff.headers), this.authToken && (ff.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (ff.withCredentials = !0), ff
       }
     }
   },
-  11761: (rr, Wr) => {
-    var or, mr;
-    Wr.Protocol = void 0, (or = Wr.Protocol || (Wr.Protocol = {}))[or.HANDSHAKE = 9] = "HANDSHAKE", or[or.JOIN_ROOM = 10] = "JOIN_ROOM", or[or.ERROR = 11] = "ERROR", or[or.LEAVE_ROOM = 12] = "LEAVE_ROOM", or[or.ROOM_DATA = 13] = "ROOM_DATA", or[or.ROOM_STATE = 14] = "ROOM_STATE", or[or.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", or[or.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", or[or.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", Wr.ErrorCode = void 0, (mr = Wr.ErrorCode || (Wr.ErrorCode = {}))[mr.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", mr[mr.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", mr[mr.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", mr[mr.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", mr[mr.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", mr[mr.AUTH_FAILED = 4215] = "AUTH_FAILED", mr[mr.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  11776: (ff, tf) => {
+    var If, bf;
+    tf.Protocol = void 0, (If = tf.Protocol || (tf.Protocol = {}))[If.HANDSHAKE = 9] = "HANDSHAKE", If[If.JOIN_ROOM = 10] = "JOIN_ROOM", If[If.ERROR = 11] = "ERROR", If[If.LEAVE_ROOM = 12] = "LEAVE_ROOM", If[If.ROOM_DATA = 13] = "ROOM_DATA", If[If.ROOM_STATE = 14] = "ROOM_STATE", If[If.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", If[If.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", If[If.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", tf.ErrorCode = void 0, (bf = tf.ErrorCode || (tf.ErrorCode = {}))[bf.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", bf[bf.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", bf[bf.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", bf[bf.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", bf[bf.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", bf[bf.AUTH_FAILED = 4215] = "AUTH_FAILED", bf[bf.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  11728: (rr, Wr, or) => {
-    var mr = or(11732),
-      xr = or(11761),
-      Vr = or(11769),
-      Zr = or(11775),
-      dr = or(11782),
-      Rr = or(11746),
-      gr = or(11788),
-      Xr = or(11720),
-      nr = or(11795);
-    class Sr {
-      constructor(rr, Wr) {
-        this.onStateChange = dr.createSignal(), this.onError = dr.createSignal(), this.iK = dr.createSignal(), this.onJoin = dr.createSignal(), this.hasJoined = !1, this.onMessageHandlers = Zr.createNanoEvents(), this.roomId = null, this.name = rr, this.packr = new nr.Packr, this.packr.encode(void 0), Wr && (this.zD = new(Vr.getSerializer("schema")), this.rootSchema = Wr, this.zD.state = new Wr), this.onError(((rr, Wr) => {
-          var or;
-          return null === (or = console.warn) || void 0 === or ? void 0 : or.call(console, `colyseus.js - onError => (${rr}) ${Wr}`)
-        })), this.iK((() => this.DS()))
+  11744: (ff, tf, If) => {
+    var bf = If(11746),
+      ef = If(11776),
+      Lf = If(11780),
+      nf = If(11783),
+      Ef = If(11788),
+      af = If(11758),
+      df = If(11792),
+      sf = If(11740),
+      Df = If(11800);
+    class zf {
+      constructor(ff, tf) {
+        this.onStateChange = Ef.createSignal(), this.onError = Ef.createSignal(), this.bJ = Ef.createSignal(), this.onJoin = Ef.createSignal(), this.hasJoined = !1, this.onMessageHandlers = nf.createNanoEvents(), this.roomId = null, this.name = ff, this.packr = new Df.Packr, this.packr.encode(void 0), tf && (this.YC = new(Lf.getSerializer("schema")), this.rootSchema = tf, this.YC.state = new tf), this.onError(((ff, tf) => {
+          var If;
+          return null === (If = console.warn) || void 0 === If ? void 0 : If.call(console, `colyseus.js - onError => (${ff}) ${tf}`)
+        })), this.bJ((() => this.uD()))
       }
-      connect(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          xr = arguments.length > 3 ? arguments[3] : void 0,
-          Vr = arguments.length > 4 ? arguments[4] : void 0;
-        const Zr = new mr.Connection(xr.protocol);
-        if (or.connection = Zr, Zr.events.onmessage = Sr.prototype.onMessageCallback.bind(or), Zr.events.onclose = function(rr) {
-            var mr;
-            if (!or.hasJoined) return null === (mr = console.warn) || void 0 === mr || mr.call(console, `Room connection was closed unexpectedly (${rr.code}): ${rr.reason}`), void or.onError.invoke(rr.code, rr.reason);
-            rr.code === Xr.CloseCode.DEVMODE_RESTART && Wr ? Wr() : (or.iK.invoke(rr.code, rr.reason), or.destroy())
-          }, Zr.events.onerror = function(rr) {
-            var Wr;
-            null === (Wr = console.warn) || void 0 === Wr || Wr.call(console, `Room, onError (${rr.code}): ${rr.reason}`), or.onError.invoke(rr.code, rr.reason)
-          }, "h3" === xr.protocol) {
-          const Wr = new URL(rr);
-          Zr.connect(Wr.origin, xr)
-        } else Zr.connect(rr, Vr)
+      connect(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          ef = arguments.length > 3 ? arguments[3] : void 0,
+          Lf = arguments.length > 4 ? arguments[4] : void 0;
+        const nf = new bf.Connection(ef.protocol);
+        if (If.connection = nf, nf.events.onmessage = zf.prototype.onMessageCallback.bind(If), nf.events.onclose = function(ff) {
+            var bf;
+            if (!If.hasJoined) return null === (bf = console.warn) || void 0 === bf || bf.call(console, `Room connection was closed unexpectedly (${ff.code}): ${ff.reason}`), void If.onError.invoke(ff.code, ff.reason);
+            ff.code === sf.CloseCode.DEVMODE_RESTART && tf ? tf() : (If.bJ.invoke(ff.code, ff.reason), If.destroy())
+          }, nf.events.onerror = function(ff) {
+            var tf;
+            null === (tf = console.warn) || void 0 === tf || tf.call(console, `Room, onError (${ff.code}): ${ff.reason}`), If.onError.invoke(ff.code, ff.reason)
+          }, "h3" === ef.protocol) {
+          const tf = new URL(ff);
+          nf.connect(tf.origin, ef)
+        } else nf.connect(ff, Lf)
       }
       leave() {
-        let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((Wr => {
-          this.iK((rr => Wr(rr))), this.connection ? rr ? (this.packr.buffer[0] = xr.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.iK.invoke(Xr.CloseCode.CONSENTED)
+        let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((tf => {
+          this.bJ((ff => tf(ff))), this.connection ? ff ? (this.packr.buffer[0] = ef.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.bJ.invoke(sf.CloseCode.CONSENTED)
         }))
       }
-      NS(rr, Wr) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(rr), Wr)
+      DD(ff, tf) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(ff), tf)
       }
-      send(rr, Wr) {
-        const or = {
+      send(ff, tf) {
+        const If = {
           offset: 1
         };
-        this.packr.buffer[0] = xr.Protocol.ROOM_DATA, "string" === typeof rr ? Rr.encode.string(this.packr.buffer, rr, or) : Rr.encode.number(this.packr.buffer, rr, or), this.packr.position = 0;
-        const mr = void 0 !== Wr ? this.packr.pack(Wr, 2048 + or.offset) : this.packr.buffer.subarray(0, or.offset);
-        this.connection.send(mr)
+        this.packr.buffer[0] = ef.Protocol.ROOM_DATA, "string" === typeof ff ? af.encode.string(this.packr.buffer, ff, If) : af.encode.number(this.packr.buffer, ff, If), this.packr.position = 0;
+        const bf = void 0 !== tf ? this.packr.pack(tf, 2048 + If.offset) : this.packr.buffer.subarray(0, If.offset);
+        this.connection.send(bf)
       }
-      sendUnreliable(rr, Wr) {
-        const or = {
+      sendUnreliable(ff, tf) {
+        const If = {
           offset: 1
         };
-        this.packr.buffer[0] = xr.Protocol.ROOM_DATA, "string" === typeof rr ? Rr.encode.string(this.packr.buffer, rr, or) : Rr.encode.number(this.packr.buffer, rr, or), this.packr.position = 0;
-        const mr = void 0 !== Wr ? this.packr.pack(Wr, 2048 + or.offset) : this.packr.buffer.subarray(0, or.offset);
-        this.connection.sendUnreliable(mr)
+        this.packr.buffer[0] = ef.Protocol.ROOM_DATA, "string" === typeof ff ? af.encode.string(this.packr.buffer, ff, If) : af.encode.number(this.packr.buffer, ff, If), this.packr.position = 0;
+        const bf = void 0 !== tf ? this.packr.pack(tf, 2048 + If.offset) : this.packr.buffer.subarray(0, If.offset);
+        this.connection.sendUnreliable(bf)
       }
-      mF(rr, Wr) {
-        const or = {
+      WJ(ff, tf) {
+        const If = {
           offset: 1
         };
-        if (this.packr.buffer[0] = xr.Protocol.ROOM_DATA_BYTES, "string" === typeof rr ? Rr.encode.string(this.packr.buffer, rr, or) : Rr.encode.number(this.packr.buffer, rr, or), Wr.byteLength + or.offset > this.packr.buffer.byteLength) {
-          const rr = new Uint8Array(or.offset + Wr.byteLength);
-          rr.set(this.packr.buffer), this.packr.useBuffer(rr)
+        if (this.packr.buffer[0] = ef.Protocol.ROOM_DATA_BYTES, "string" === typeof ff ? af.encode.string(this.packr.buffer, ff, If) : af.encode.number(this.packr.buffer, ff, If), tf.byteLength + If.offset > this.packr.buffer.byteLength) {
+          const ff = new Uint8Array(If.offset + tf.byteLength);
+          ff.set(this.packr.buffer), this.packr.useBuffer(ff)
         }
-        this.packr.buffer.set(Wr, or.offset), this.connection.send(this.packr.buffer.subarray(0, or.offset + Wr.byteLength))
+        this.packr.buffer.set(tf, If.offset), this.connection.send(this.packr.buffer.subarray(0, If.offset + tf.byteLength))
       }
       get state() {
-        return this.zD.getState()
+        return this.YC.getState()
       }
-      DS() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.iK.clear(), this.onMessageHandlers.events = {}, this.zD instanceof gr.QJ && (this.zD.fn.root.callbacks = {})
+      uD() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.bJ.clear(), this.onMessageHandlers.events = {}, this.YC instanceof df.GV && (this.YC.Rs.root.callbacks = {})
       }
-      onMessageCallback(rr) {
-        const Wr = new Uint8Array(rr.data),
-          or = {
+      onMessageCallback(ff) {
+        const tf = new Uint8Array(ff.data),
+          If = {
             offset: 1
           },
-          mr = Wr[0];
-        if (mr === xr.Protocol.JOIN_ROOM) {
-          const rr = Rr.decode.utf8Read(Wr, or, Wr[or.offset++]);
-          if (this.serializerId = Rr.decode.utf8Read(Wr, or, Wr[or.offset++]), !this.zD) {
-            const rr = Vr.getSerializer(this.serializerId);
-            this.zD = new rr
+          bf = tf[0];
+        if (bf === ef.Protocol.JOIN_ROOM) {
+          const ff = af.decode.utf8Read(tf, If, tf[If.offset++]);
+          if (this.serializerId = af.decode.utf8Read(tf, If, tf[If.offset++]), !this.YC) {
+            const ff = Lf.getSerializer(this.serializerId);
+            this.YC = new ff
           }
-          Wr.byteLength > or.offset && this.zD.handshake && this.zD.handshake(Wr, or), this.reconnectionToken = `${this.roomId}:${rr}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = xr.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (mr === xr.Protocol.ERROR) {
-          const rr = Rr.decode.number(Wr, or),
-            mr = Rr.decode.string(Wr, or);
-          this.onError.invoke(rr, mr)
-        } else if (mr === xr.Protocol.LEAVE_ROOM) this.leave();
-        else if (mr === xr.Protocol.ROOM_STATE) this.zD.setState(Wr, or), this.onStateChange.invoke(this.zD.getState());
-        else if (mr === xr.Protocol.ROOM_STATE_PATCH) this.zD.patch(Wr, or), this.onStateChange.invoke(this.zD.getState());
-        else if (mr === xr.Protocol.ROOM_DATA) {
-          const rr = Rr.decode.stringCheck(Wr, or) ? Rr.decode.string(Wr, or) : Rr.decode.number(Wr, or),
-            mr = Wr.byteLength > or.offset ? nr.unpack(Wr, {
-              start: or.offset
+          tf.byteLength > If.offset && this.YC.handshake && this.YC.handshake(tf, If), this.reconnectionToken = `${this.roomId}:${ff}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = ef.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (bf === ef.Protocol.ERROR) {
+          const ff = af.decode.number(tf, If),
+            bf = af.decode.string(tf, If);
+          this.onError.invoke(ff, bf)
+        } else if (bf === ef.Protocol.LEAVE_ROOM) this.leave();
+        else if (bf === ef.Protocol.ROOM_STATE) this.YC.setState(tf, If), this.onStateChange.invoke(this.YC.getState());
+        else if (bf === ef.Protocol.ROOM_STATE_PATCH) this.YC.patch(tf, If), this.onStateChange.invoke(this.YC.getState());
+        else if (bf === ef.Protocol.ROOM_DATA) {
+          const ff = af.decode.stringCheck(tf, If) ? af.decode.string(tf, If) : af.decode.number(tf, If),
+            bf = tf.byteLength > If.offset ? Df.unpack(tf, {
+              start: If.offset
             }) : void 0;
-          this.dispatchMessage(rr, mr)
-        } else if (mr === xr.Protocol.ROOM_DATA_BYTES) {
-          const rr = Rr.decode.stringCheck(Wr, or) ? Rr.decode.string(Wr, or) : Rr.decode.number(Wr, or);
-          this.dispatchMessage(rr, Wr.subarray(or.offset))
+          this.dispatchMessage(ff, bf)
+        } else if (bf === ef.Protocol.ROOM_DATA_BYTES) {
+          const ff = af.decode.stringCheck(tf, If) ? af.decode.string(tf, If) : af.decode.number(tf, If);
+          this.dispatchMessage(ff, tf.subarray(If.offset))
         }
       }
-      dispatchMessage(rr, Wr) {
-        var or;
-        const mr = this.getMessageHandlerKey(rr);
-        this.onMessageHandlers.events[mr] ? this.onMessageHandlers.emit(mr, Wr) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", rr, Wr) : null === (or = console.warn) || void 0 === or || or.call(console, `colyseus.js: onMessage() not registered for type '${rr}'.`)
+      dispatchMessage(ff, tf) {
+        var If;
+        const bf = this.getMessageHandlerKey(ff);
+        this.onMessageHandlers.events[bf] ? this.onMessageHandlers.emit(bf, tf) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", ff, tf) : null === (If = console.warn) || void 0 === If || If.call(console, `colyseus.js: onMessage() not registered for type '${ff}'.`)
       }
       destroy() {
-        this.zD && this.zD.teardown()
+        this.YC && this.YC.teardown()
       }
-      getMessageHandlerKey(rr) {
-        switch (typeof rr) {
+      getMessageHandlerKey(ff) {
+        switch (typeof ff) {
           case "string":
-            return rr;
+            return ff;
           case "number":
-            return `i${rr}`;
+            return `i${ff}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    Wr.fE = Sr
+    tf.oz = zf
   },
-  11815: (rr, Wr, or) => {
-    var mr = or(11717);
-    let xr;
+  11820: (ff, tf, If) => {
+    var bf = If(11735);
+    let ef;
 
-    function Vr() {
-      if (!xr) try {
-        xr = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (rr) {}
-      return xr || "undefined" === typeof globalThis.indexedDB || (xr = new Zr), xr || (xr = {
+    function Lf() {
+      if (!ef) try {
+        ef = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (ff) {}
+      return ef || "undefined" === typeof globalThis.indexedDB || (ef = new nf), ef || (ef = {
         cache: {},
-        setItem: function(rr, Wr) {
-          this.cache[rr] = Wr
+        setItem: function(ff, tf) {
+          this.cache[ff] = tf
         },
-        getItem: function(rr) {
-          this.cache[rr]
+        getItem: function(ff) {
+          this.cache[ff]
         },
-        removeItem: function(rr) {
-          delete this.cache[rr]
+        removeItem: function(ff) {
+          delete this.cache[ff]
         }
-      }), xr
+      }), ef
     }
-    class Zr {
+    class nf {
       constructor() {
-        this.dbPromise = new Promise((rr => {
-          const Wr = indexedDB.open("_colyseus_storage", 1);
-          Wr.onupgradeneeded = () => Wr.result.createObjectStore("store"), Wr.onsuccess = () => rr(Wr.result)
+        this.dbPromise = new Promise((ff => {
+          const tf = indexedDB.open("_colyseus_storage", 1);
+          tf.onupgradeneeded = () => tf.result.createObjectStore("store"), tf.onsuccess = () => ff(tf.result)
         }))
       }
-      tx(rr, Wr) {
-        return mr.__awaiter(this, void 0, void 0, (function*() {
-          const or = (yield this.dbPromise).transaction("store", rr).objectStore("store");
-          return Wr(or)
+      tx(ff, tf) {
+        return bf.__awaiter(this, void 0, void 0, (function*() {
+          const If = (yield this.dbPromise).transaction("store", ff).objectStore("store");
+          return tf(If)
         }))
       }
-      setItem(rr, Wr) {
-        return this.tx("readwrite", (or => or.put(Wr, rr))).then()
+      setItem(ff, tf) {
+        return this.tx("readwrite", (If => If.put(tf, ff))).then()
       }
-      getItem(rr) {
-        return mr.__awaiter(this, void 0, void 0, (function*() {
-          const Wr = yield this.tx("readonly", (Wr => Wr.get(rr)));
-          return new Promise((rr => {
-            Wr.onsuccess = () => rr(Wr.result)
+      getItem(ff) {
+        return bf.__awaiter(this, void 0, void 0, (function*() {
+          const tf = yield this.tx("readonly", (tf => tf.get(ff)));
+          return new Promise((ff => {
+            tf.onsuccess = () => ff(tf.result)
           }))
         }))
       }
-      removeItem(rr) {
-        return this.tx("readwrite", (Wr => Wr.delete(rr))).then()
+      removeItem(ff) {
+        return this.tx("readwrite", (tf => tf.delete(ff))).then()
       }
     }
-    Wr.getItem = function(rr, Wr) {
-      const or = Vr().getItem(rr);
-      "undefined" !== typeof Promise && or instanceof Promise ? or.then((rr => Wr(rr))) : Wr(or)
-    }, Wr.removeItem = function(rr) {
-      Vr().removeItem(rr)
-    }, Wr.setItem = function(rr, Wr) {
-      Vr().setItem(rr, Wr)
+    tf.getItem = function(ff, tf) {
+      const If = Lf().getItem(ff);
+      "undefined" !== typeof Promise && If instanceof Promise ? If.then((ff => tf(ff))) : tf(If)
+    }, tf.removeItem = function(ff) {
+      Lf().removeItem(ff)
+    }, tf.setItem = function(ff, tf) {
+      Lf().setItem(ff, tf)
     }
   },
-  11775: (rr, Wr) => {
-    Wr.createNanoEvents = () => ({
-      emit(rr) {
-        let Wr = this.events[rr] || [];
-        for (var or = arguments.length, mr = new Array(or > 1 ? or - 1 : 0), xr = 1; xr < or; xr++) mr[xr - 1] = arguments[xr];
-        for (let Vr = 0, Zr = Wr.length; Vr < Zr; Vr++) Wr[Vr](...mr)
+  11783: (ff, tf) => {
+    tf.createNanoEvents = () => ({
+      emit(ff) {
+        let tf = this.events[ff] || [];
+        for (var If = arguments.length, bf = new Array(If > 1 ? If - 1 : 0), ef = 1; ef < If; ef++) bf[ef - 1] = arguments[ef];
+        for (let Lf = 0, nf = tf.length; Lf < nf; Lf++) tf[Lf](...bf)
       },
       events: {},
-      on(rr, Wr) {
-        var or;
-        return (null === (or = this.events[rr]) || void 0 === or ? void 0 : or.push(Wr)) || (this.events[rr] = [Wr]), () => {
-          var or;
-          this.events[rr] = null === (or = this.events[rr]) || void 0 === or ? void 0 : or.filter((rr => Wr !== rr))
+      on(ff, tf) {
+        var If;
+        return (null === (If = this.events[ff]) || void 0 === If ? void 0 : If.push(tf)) || (this.events[ff] = [tf]), () => {
+          var If;
+          this.events[ff] = null === (If = this.events[ff]) || void 0 === If ? void 0 : If.filter((ff => tf !== ff))
         }
       }
     })
   },
-  11782: (rr, Wr) => {
-    class or {
+  11788: (ff, tf) => {
+    class If {
       constructor() {
         this.handlers = []
       }
-      register(rr) {
-        return this.handlers.push(rr), this
+      register(ff) {
+        return this.handlers.push(ff), this
       }
       invoke() {
-        for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-        this.handlers.forEach((rr => rr.apply(this, Wr)))
+        for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
+        this.handlers.forEach((ff => ff.apply(this, tf)))
       }
       invokeAsync() {
-        for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-        return Promise.all(this.handlers.map((rr => rr.apply(this, Wr))))
+        for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
+        return Promise.all(this.handlers.map((ff => ff.apply(this, tf))))
       }
-      remove(rr) {
-        const Wr = this.handlers.indexOf(rr);
-        this.handlers[Wr] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(ff) {
+        const tf = this.handlers.indexOf(ff);
+        this.handlers[tf] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    Wr.EventEmitter = or, Wr.createSignal = function() {
-      const rr = new or;
+    tf.EventEmitter = If, tf.createSignal = function() {
+      const ff = new If;
 
-      function Wr(Wr) {
-        return rr.register(Wr, null === this)
+      function tf(tf) {
+        return ff.register(tf, null === this)
       }
-      return Wr.once = Wr => {
-        const or = function() {
-          for (var mr = arguments.length, xr = new Array(mr), Vr = 0; Vr < mr; Vr++) xr[Vr] = arguments[Vr];
-          Wr.apply(this, xr), rr.remove(or)
+      return tf.once = tf => {
+        const If = function() {
+          for (var bf = arguments.length, ef = new Array(bf), Lf = 0; Lf < bf; Lf++) ef[Lf] = arguments[Lf];
+          tf.apply(this, ef), ff.remove(If)
         };
-        rr.register(or)
-      }, Wr.remove = Wr => rr.remove(Wr), Wr.invoke = function() {
-        return rr.invoke(...arguments)
-      }, Wr.invokeAsync = function() {
-        return rr.invokeAsync(...arguments)
-      }, Wr.clear = () => rr.clear(), Wr
+        ff.register(If)
+      }, tf.remove = tf => ff.remove(tf), tf.invoke = function() {
+        return ff.invoke(...arguments)
+      }, tf.invokeAsync = function() {
+        return ff.invokeAsync(...arguments)
+      }, tf.clear = () => ff.clear(), tf
     }
   },
-  11720: (rr, Wr) => {
-    var or;
-    Wr.CloseCode = void 0, (or = Wr.CloseCode || (Wr.CloseCode = {}))[or.CONSENTED = 4e3] = "CONSENTED", or[or.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class mr extends Error {
-      constructor(rr, Wr) {
-        super(Wr), this.name = "ServerError", this.code = rr
+  11740: (ff, tf) => {
+    var If;
+    tf.CloseCode = void 0, (If = tf.CloseCode || (tf.CloseCode = {}))[If.CONSENTED = 4e3] = "CONSENTED", If[If.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class bf extends Error {
+      constructor(ff, tf) {
+        super(tf), this.name = "ServerError", this.code = ff
       }
     }
-    class xr extends Error {
-      constructor(rr) {
-        super(rr), this.name = "AbortError"
+    class ef extends Error {
+      constructor(ff) {
+        super(ff), this.name = "AbortError"
       }
     }
-    Wr.AbortError = xr, Wr.ServerError = mr
+    tf.AbortError = ef, tf.ServerError = bf
   },
-  11699: (rr, Wr, or) => {
-    or(11703);
-    var mr = or(11712),
-      xr = or(11761),
-      Vr = or(11728),
-      Zr = or(11812),
-      dr = or(11720),
-      Rr = or(11788),
-      gr = or(11822),
-      Xr = or(11769);
-    Xr.registerSerializer("schema", Rr.QJ), Xr.registerSerializer("none", gr.NoneSerializer), Wr.Client = mr.Client, Wr.MatchMakeError = mr.MatchMakeError, Object.defineProperty(Wr, "ErrorCode", {
+  11713: (ff, tf, If) => {
+    If(11717);
+    var bf = If(11726),
+      ef = If(11776),
+      Lf = If(11744),
+      nf = If(11817),
+      Ef = If(11740),
+      af = If(11792),
+      df = If(11826),
+      sf = If(11780);
+    sf.registerSerializer("schema", af.GV), sf.registerSerializer("none", df.NoneSerializer), tf.Client = bf.Client, tf.MatchMakeError = bf.MatchMakeError, Object.defineProperty(tf, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return xr.ErrorCode
+        return ef.ErrorCode
       }
-    }), Object.defineProperty(Wr, "Protocol", {
+    }), Object.defineProperty(tf, "Protocol", {
       enumerable: !0,
       get: function() {
-        return xr.Protocol
+        return ef.Protocol
       }
-    }), Wr.fE = Vr.fE, Wr.Auth = Zr.Auth, Wr.ServerError = dr.ServerError, Wr.QJ = Rr.QJ, Wr.getStateCallbacks = Rr.getStateCallbacks, Wr.registerSerializer = Xr.registerSerializer
+    }), tf.oz = Lf.oz, tf.Auth = nf.Auth, tf.ServerError = Ef.ServerError, tf.GV = af.GV, tf.getStateCallbacks = af.getStateCallbacks, tf.registerSerializer = sf.registerSerializer
   },
-  11703: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = rr => null !== rr && "object" === typeof rr && rr.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  11717: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = ff => null !== ff && "object" === typeof ff && ff.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  11822: (rr, Wr) => {
-    Wr.NoneSerializer = class {
-      setState(rr) {}
+  11826: (ff, tf) => {
+    tf.NoneSerializer = class {
+      setState(ff) {}
       getState() {
         return null
       }
-      patch(rr) {}
+      patch(ff) {}
       teardown() {}
-      handshake(rr) {}
+      handshake(ff) {}
     }
   },
-  11788: (rr, Wr, or) => {
-    var mr = or(11746);
-    Wr.QJ = class {
-      setState(rr, Wr) {
-        this.fn.decode(rr, Wr)
+  11792: (ff, tf, If) => {
+    var bf = If(11758);
+    tf.GV = class {
+      setState(ff, tf) {
+        this.Rs.decode(ff, tf)
       }
       getState() {
         return this.state
       }
-      patch(rr, Wr) {
-        return this.fn.decode(rr, Wr)
+      patch(ff, tf) {
+        return this.Rs.decode(ff, tf)
       }
       teardown() {
-        this.fn.root.clearRefs()
+        this.Rs.root.clearRefs()
       }
-      handshake(rr, Wr) {
-        this.state ? (mr.Reflection.decode(rr, Wr), this.fn = new mr.Decoder(this.state)) : (this.fn = mr.Reflection.decode(rr, Wr), this.state = this.fn.state)
+      handshake(ff, tf) {
+        this.state ? (bf.Reflection.decode(ff, tf), this.Rs = new bf.Decoder(this.state)) : (this.Rs = bf.Reflection.decode(ff, tf), this.state = this.Rs.state)
       }
-    }, Wr.getStateCallbacks = function(rr) {
+    }, tf.getStateCallbacks = function(ff) {
       try {
-        return mr.getDecoderStateCallbacks(rr.zD.fn)
-      } catch (Wr) {
+        return bf.getDecoderStateCallbacks(ff.YC.Rs)
+      } catch (tf) {
         return
       }
     }
   },
-  11769: (rr, Wr) => {
-    const or = {};
-    Wr.getSerializer = function(rr) {
-      const Wr = or[rr];
-      if (!Wr) throw new Error("missing serializer: " + rr);
-      return Wr
-    }, Wr.registerSerializer = function(rr, Wr) {
-      or[rr] = Wr
+  11780: (ff, tf) => {
+    const If = {};
+    tf.getSerializer = function(ff) {
+      const tf = If[ff];
+      if (!tf) throw new Error("missing serializer: " + ff);
+      return tf
+    }, tf.registerSerializer = function(ff, tf) {
+      If[ff] = tf
     }
   },
-  11738: (rr, Wr, or) => {
-    var mr = or(11717),
-      xr = or(11746);
-    Wr.H3TransportTransport = class {
-      constructor(rr) {
-        this.events = rr, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  11755: (ff, tf, If) => {
+    var bf = If(11735),
+      ef = If(11758);
+    tf.H3TransportTransport = class {
+      constructor(ff) {
+        this.events = ff, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const or = Wr.fingerprint && {
+      connect(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const If = tf.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(Wr.fingerprint).buffer
+            value: new Uint8Array(tf.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(rr, or), this.wt.ready.then((rr => {
-          console.log("WebTransport ready!", rr), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((rr => {
-            this.reader = rr.value.readable.getReader(), this.writer = rr.value.writable.getWriter(), this.sendSeatReservation(Wr.room.roomId, Wr.sessionId, Wr.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((rr => {
-            console.error("failed to read incoming stream", rr), console.error("TODO: close the connection")
+        this.wt = new WebTransport(ff, If), this.wt.ready.then((ff => {
+          console.log("WebTransport ready!", ff), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((ff => {
+            this.reader = ff.value.readable.getReader(), this.writer = ff.value.writable.getWriter(), this.sendSeatReservation(tf.room.roomId, tf.sessionId, tf.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((ff => {
+            console.error("failed to read incoming stream", ff), console.error("TODO: close the connection")
           }))
-        })).catch((rr => {
-          console.log("WebTransport not ready!", rr), this._close()
-        })), this.wt.closed.then((rr => {
-          console.log("WebTransport closed w/ success", rr), this.events.onclose({
-            code: rr.closeCode,
-            reason: rr.reason
+        })).catch((ff => {
+          console.log("WebTransport not ready!", ff), this._close()
+        })), this.wt.closed.then((ff => {
+          console.log("WebTransport closed w/ success", ff), this.events.onclose({
+            code: ff.closeCode,
+            reason: ff.reason
           })
-        })).catch((rr => {
-          console.log("WebTransport closed w/ error", rr), this.events.onerror(rr), this.events.onclose({
-            code: rr.closeCode,
-            reason: rr.reason
+        })).catch((ff => {
+          console.log("WebTransport closed w/ error", ff), this.events.onerror(ff), this.events.onclose({
+            code: ff.closeCode,
+            reason: ff.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(rr) {
-        const Wr = xr.encode.number(this.lengthPrefixBuffer, rr.length, {
+      send(ff) {
+        const tf = ef.encode.number(this.lengthPrefixBuffer, ff.length, {
             offset: 0
           }),
-          or = new Uint8Array(Wr + rr.length);
-        or.set(this.lengthPrefixBuffer.subarray(0, Wr), 0), or.set(rr, Wr), this.writer.write(or)
+          If = new Uint8Array(tf + ff.length);
+        If.set(this.lengthPrefixBuffer.subarray(0, tf), 0), If.set(ff, tf), this.writer.write(If)
       }
-      sendUnreliable(rr) {
-        const Wr = xr.encode.number(this.lengthPrefixBuffer, rr.length, {
+      sendUnreliable(ff) {
+        const tf = ef.encode.number(this.lengthPrefixBuffer, ff.length, {
             offset: 0
           }),
-          or = new Uint8Array(Wr + rr.length);
-        or.set(this.lengthPrefixBuffer.subarray(0, Wr), 0), or.set(rr, Wr), this.unreliableWriter.write(or)
+          If = new Uint8Array(tf + ff.length);
+        If.set(this.lengthPrefixBuffer.subarray(0, tf), 0), If.set(ff, tf), this.unreliableWriter.write(If)
       }
-      close(rr, Wr) {
+      close(ff, tf) {
         try {
           this.wt.close({
-            closeCode: rr,
-            reason: Wr
+            closeCode: ff,
+            reason: tf
           })
-        } catch (or) {
-          console.error(or)
+        } catch (If) {
+          console.error(If)
         }
       }
       readIncomingData() {
-        return mr.__awaiter(this, void 0, void 0, (function*() {
-          let rr;
+        return bf.__awaiter(this, void 0, void 0, (function*() {
+          let ff;
           for (; this.isOpen;) {
             try {
-              rr = yield this.reader.read();
-              const Wr = rr.value,
-                or = {
+              ff = yield this.reader.read();
+              const tf = ff.value,
+                If = {
                   offset: 0
                 };
               do {
-                const rr = xr.decode.number(Wr, or);
+                const ff = ef.decode.number(tf, If);
                 this.events.onmessage({
-                  data: Wr.subarray(or.offset, or.offset + rr)
-                }), or.offset += rr
-              } while (or.offset < Wr.length)
-            } catch (Wr) {
-              -1 === Wr.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", Wr);
+                  data: tf.subarray(If.offset, If.offset + ff)
+                }), If.offset += ff
+              } while (If.offset < tf.length)
+            } catch (tf) {
+              -1 === tf.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", tf);
               break
             }
-            if (rr.done) break
+            if (ff.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return mr.__awaiter(this, void 0, void 0, (function*() {
-          let rr;
+        return bf.__awaiter(this, void 0, void 0, (function*() {
+          let ff;
           for (; this.isOpen;) {
             try {
-              rr = yield this.unreliableReader.read();
-              const Wr = rr.value,
-                or = {
+              ff = yield this.unreliableReader.read();
+              const tf = ff.value,
+                If = {
                   offset: 0
                 };
               do {
-                const rr = xr.decode.number(Wr, or);
+                const ff = ef.decode.number(tf, If);
                 this.events.onmessage({
-                  data: Wr.subarray(or.offset, or.offset + rr)
-                }), or.offset += rr
-              } while (or.offset < Wr.length)
-            } catch (Wr) {
-              -1 === Wr.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", Wr);
+                  data: tf.subarray(If.offset, If.offset + ff)
+                }), If.offset += ff
+              } while (If.offset < tf.length)
+            } catch (tf) {
+              -1 === tf.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", tf);
               break
             }
-            if (rr.done) break
+            if (ff.done) break
           }
         }))
       }
-      sendSeatReservation(rr, Wr, or) {
-        const mr = {
+      sendSeatReservation(ff, tf, If) {
+        const bf = {
             offset: 0
           },
-          Vr = [];
-        xr.encode.string(Vr, rr, mr), xr.encode.string(Vr, Wr, mr), or && xr.encode.string(Vr, or, mr), this.writer.write(new Uint8Array(Vr).buffer)
+          Lf = [];
+        ef.encode.string(Lf, ff, bf), ef.encode.string(Lf, tf, bf), If && ef.encode.string(Lf, If, bf), this.writer.write(new Uint8Array(Lf).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  11753: (rr, Wr, or) => {
-    var mr = or(11759);
-    const xr = globalThis.WebSocket || mr;
-    Wr.WebSocketTransport = class {
-      constructor(rr) {
-        this.events = rr
+  11765: (ff, tf, If) => {
+    var bf = If(11774);
+    const ef = globalThis.WebSocket || bf;
+    tf.WebSocketTransport = class {
+      constructor(ff) {
+        this.events = ff
       }
-      send(rr) {
-        this.ws.send(rr)
+      send(ff) {
+        this.ws.send(ff)
       }
-      sendUnreliable(rr) {
+      sendUnreliable(ff) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(rr, Wr) {
+      connect(ff, tf) {
         try {
-          this.ws = new xr(rr, {
-            headers: Wr,
+          this.ws = new ef(ff, {
+            headers: tf,
             protocols: this.protocols
           })
-        } catch (or) {
-          this.ws = new xr(rr, this.protocols)
+        } catch (If) {
+          this.ws = new ef(ff, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(rr, Wr) {
-        this.ws.close(rr, Wr)
+      close(ff, tf) {
+        this.ws.close(ff, tf)
       }
       get isOpen() {
-        return this.ws.readyState === xr.OPEN
+        return this.ws.readyState === ef.OPEN
       }
     }
   },
-  11759: rr => {
-    rr.exports = function() {
+  11774: ff => {
+    ff.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  11809: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      Wr.headers = rr.headers || {}, Wr.statusMessage = rr.statusText, Wr.statusCode = rr.status, Wr.data = rr.response
+  11808: (ff, tf, If) => {
+    function bf(ff, tf) {
+      tf.headers = ff.headers || {}, tf.statusMessage = ff.statusText, tf.statusCode = ff.status, tf.data = ff.response
     }
 
-    function xr(rr, Wr, or) {
-      return new Promise((function(xr, Vr) {
-        or = or || {};
-        var Zr, dr, Rr, gr = new XMLHttpRequest,
-          Xr = or.body,
-          nr = or.headers || {};
-        for (Zr in or.timeout && (gr.timeout = or.timeout), gr.ontimeout = gr.onerror = function(rr) {
-            rr.timeout = "timeout" == rr.type, Vr(rr)
-          }, gr.onabort = function(rr) {
-            rr.aborted = !0, Vr(rr)
-          }, gr.open(rr, Wr.href || Wr), gr.onload = function() {
-            for (Rr = gr.getAllResponseHeaders().trim().split(/[\r\n]+/), mr(gr, gr); dr = Rr.shift();) dr = dr.split(": "), gr.headers[dr.shift().toLowerCase()] = dr.join(": ");
-            if ((dr = gr.headers["content-type"]) && ~dr.indexOf("application/json")) try {
-              gr.data = JSON.parse(gr.data, or.reviver)
-            } catch (rr) {
-              return mr(gr, rr), Vr(rr)
-            }(gr.status >= 400 ? Vr : xr)(gr)
-          }, typeof FormData < "u" && Xr instanceof FormData || Xr && "object" == typeof Xr && (nr["content-type"] = "application/json", Xr = JSON.stringify(Xr)), gr.withCredentials = !!or.withCredentials, nr) gr.setRequestHeader(Zr, nr[Zr]);
-        gr.send(Xr), or.signal && or.signal.addEventListener("abort", (function() {
-          gr.abort()
+    function ef(ff, tf, If) {
+      return new Promise((function(ef, Lf) {
+        If = If || {};
+        var nf, Ef, af, df = new XMLHttpRequest,
+          sf = If.body,
+          Df = If.headers || {};
+        for (nf in If.timeout && (df.timeout = If.timeout), df.ontimeout = df.onerror = function(ff) {
+            ff.timeout = "timeout" == ff.type, Lf(ff)
+          }, df.onabort = function(ff) {
+            ff.aborted = !0, Lf(ff)
+          }, df.open(ff, tf.href || tf), df.onload = function() {
+            for (af = df.getAllResponseHeaders().trim().split(/[\r\n]+/), bf(df, df); Ef = af.shift();) Ef = Ef.split(": "), df.headers[Ef.shift().toLowerCase()] = Ef.join(": ");
+            if ((Ef = df.headers["content-type"]) && ~Ef.indexOf("application/json")) try {
+              df.data = JSON.parse(df.data, If.reviver)
+            } catch (ff) {
+              return bf(df, ff), Lf(ff)
+            }(df.status >= 400 ? Lf : ef)(df)
+          }, typeof FormData < "u" && sf instanceof FormData || sf && "object" == typeof sf && (Df["content-type"] = "application/json", sf = JSON.stringify(sf)), df.withCredentials = !!If.withCredentials, Df) df.setRequestHeader(nf, Df[nf]);
+        df.send(sf), If.signal && If.signal.addEventListener("abort", (function() {
+          df.abort()
         }))
       }))
     }
-    or.r(Wr), or.d(Wr, {
-      del: () => Rr,
-      get: () => Vr,
-      patch: () => dr,
-      post: () => Zr,
-      put: () => gr,
-      send: () => xr
+    If.r(tf), If.d(tf, {
+      del: () => af,
+      get: () => Lf,
+      patch: () => Ef,
+      post: () => nf,
+      put: () => df,
+      send: () => ef
     });
-    var Vr = xr.bind(xr, "GET"),
-      Zr = xr.bind(xr, "POST"),
-      dr = xr.bind(xr, "PATCH"),
-      Rr = xr.bind(xr, "DELETE"),
-      gr = xr.bind(xr, "PUT")
+    var Lf = ef.bind(ef, "GET"),
+      nf = ef.bind(ef, "POST"),
+      Ef = ef.bind(ef, "PATCH"),
+      af = ef.bind(ef, "DELETE"),
+      df = ef.bind(ef, "PUT")
   },
-  11795: (rr, Wr, or) => {
-    var mr, xr, Vr;
-    or.r(Wr), or.d(Wr, {
-      ALWAYS: () => TW,
-      C1: () => Lr,
-      DECIMAL_FIT: () => sW,
-      DECIMAL_ROUND: () => YW,
-      Decoder: () => RW,
-      Encoder: () => HW,
-      FLOAT32_OPTIONS: () => EW,
-      NEVER: () => uW,
-      Packr: () => cW,
-      RESERVE_START_SPACE: () => PW,
-      RESET_BUFFER_MODE: () => iW,
-      REUSE_BUFFER_MODE: () => yW,
-      Unpackr: () => Ar,
-      addExtension: () => IW,
-      clearSource: () => ZW,
-      decode: () => SW,
-      decodeIter: () => jW,
-      encode: () => qW,
-      encodeIter: () => ro,
-      isNativeAccelerationEnabled: () => vr,
-      mapsAsObjects: () => oo,
-      pack: () => JW,
-      roundFloat32: () => pW,
-      unpack: () => XW,
-      unpackMultiple: () => nW,
-      useRecords: () => Wo
+  11800: (ff, tf, If) => {
+    var bf, ef, Lf;
+    If.r(tf), If.d(tf, {
+      ALWAYS: () => gt,
+      C1: () => Tf,
+      DECIMAL_FIT: () => Ft,
+      DECIMAL_ROUND: () => pt,
+      Decoder: () => st,
+      Encoder: () => Wt,
+      FLOAT32_OPTIONS: () => ot,
+      NEVER: () => qt,
+      Packr: () => yt,
+      RESERVE_START_SPACE: () => tI,
+      RESET_BUFFER_MODE: () => fI,
+      REUSE_BUFFER_MODE: () => Ht,
+      Unpackr: () => Qf,
+      addExtension: () => Gt,
+      clearSource: () => dt,
+      decode: () => Xt,
+      decodeIter: () => II,
+      encode: () => Mt,
+      encodeIter: () => bI,
+      isNativeAccelerationEnabled: () => Nf,
+      mapsAsObjects: () => LI,
+      pack: () => it,
+      roundFloat32: () => Tt,
+      unpack: () => zt,
+      unpackMultiple: () => ut,
+      useRecords: () => eI
     });
     try {
-      mr = new TextDecoder
-    } catch (mo) {}
-    var Zr = 0;
-    const dr = [];
-    var Rr, gr, Xr, nr, Sr, Er = dr,
-      Br = 0,
-      Nr = {},
-      Ur = 0,
-      zr = 0,
-      Dr = [],
-      pr = {
+      bf = new TextDecoder
+    } catch (nI) {}
+    var nf = 0;
+    const Ef = [];
+    var af, df, sf, Df, zf, uf = Ef,
+      Xf = 0,
+      of = {},
+      Cf = 0,
+      wf = 0,
+      Uf = [],
+      Jf = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class Kr {}
-    const Lr = new Kr;
-    Lr.name = "MessagePack 0xC1";
-    var lr, Qr, Fr, ar = !1,
-      Cr = 2;
+    class rf {}
+    const Tf = new rf;
+    Tf.name = "MessagePack 0xC1";
+    var Of, kf, Kf, lf = !1,
+      Bf = 2;
     try {
       new Function("")
-    } catch (mo) {
-      Cr = 1 / 0
+    } catch (nI) {
+      Bf = 1 / 0
     }
-    class Ar {
-      constructor(rr) {
-        rr && (!1 === rr.useRecords && void 0 === rr.mapsAsObjects && (rr.mapsAsObjects = !0), rr.sequential && !1 !== rr.trusted && (rr.trusted = !0, rr.structures || 0 == rr.useRecords || (rr.structures = [], rr.maxSharedStructures || (rr.maxSharedStructures = 0))), rr.structures ? rr.structures.sharedLength = rr.structures.length : rr.getStructures && ((rr.structures = []).uninitialized = !0, rr.structures.sharedLength = 0), rr.int64AsNumber && (rr.int64AsType = "number")), Object.assign(this, rr)
+    class Qf {
+      constructor(ff) {
+        ff && (!1 === ff.useRecords && void 0 === ff.mapsAsObjects && (ff.mapsAsObjects = !0), ff.sequential && !1 !== ff.trusted && (ff.trusted = !0, ff.structures || 0 == ff.useRecords || (ff.structures = [], ff.maxSharedStructures || (ff.maxSharedStructures = 0))), ff.structures ? ff.structures.sharedLength = ff.structures.length : ff.getStructures && ((ff.structures = []).uninitialized = !0, ff.structures.sharedLength = 0), ff.int64AsNumber && (ff.int64AsType = "number")), Object.assign(this, ff)
       }
-      unpack(rr, Wr) {
-        if (xr) return VW((() => (ZW(), this ? this.unpack(rr, Wr) : Ar.prototype.unpack.call(pr, rr, Wr))));
-        rr.buffer || rr.constructor !== ArrayBuffer || (rr = "undefined" !== typeof Buffer ? Buffer.from(rr) : new Uint8Array(rr)), "object" === typeof Wr ? (Vr = Wr.end || rr.length, Zr = Wr.start || 0) : (Zr = 0, Vr = Wr > -1 ? Wr : rr.length), Br = 0, zr = 0, gr = null, Er = dr, Xr = null, xr = rr;
+      unpack(ff, tf) {
+        if (ef) return Et((() => (dt(), this ? this.unpack(ff, tf) : Qf.prototype.unpack.call(Jf, ff, tf))));
+        ff.buffer || ff.constructor !== ArrayBuffer || (ff = "undefined" !== typeof Buffer ? Buffer.from(ff) : new Uint8Array(ff)), "object" === typeof tf ? (Lf = tf.end || ff.length, nf = tf.start || 0) : (nf = 0, Lf = tf > -1 ? tf : ff.length), Xf = 0, wf = 0, df = null, uf = Ef, sf = null, ef = ff;
         try {
-          Sr = rr.dataView || (rr.dataView = new DataView(rr.buffer, rr.byteOffset, rr.byteLength))
-        } catch (mo) {
-          if (xr = null, rr instanceof Uint8Array) throw mo;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (rr && "object" == typeof rr ? rr.constructor.name : typeof rr))
+          zf = ff.dataView || (ff.dataView = new DataView(ff.buffer, ff.byteOffset, ff.byteLength))
+        } catch (nI) {
+          if (ef = null, ff instanceof Uint8Array) throw nI;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (ff && "object" == typeof ff ? ff.constructor.name : typeof ff))
         }
-        if (this instanceof Ar) {
-          if (Nr = this, this.structures) return Rr = this.structures, fr(Wr);
-          (!Rr || Rr.length > 0) && (Rr = [])
-        } else Nr = pr, (!Rr || Rr.length > 0) && (Rr = []);
-        return fr(Wr)
+        if (this instanceof Qf) {
+          if (of = this, this.structures) return af = this.structures, Yf(tf);
+          (!af || af.length > 0) && (af = [])
+        } else of = Jf, (!af || af.length > 0) && (af = []);
+        return Yf(tf)
       }
-      unpackMultiple(rr, Wr) {
-        let or, mr = 0;
+      unpackMultiple(ff, tf) {
+        let If, bf = 0;
         try {
-          ar = !0;
-          let xr = rr.length,
-            Vr = this ? this.unpack(rr, xr) : gW.unpack(rr, xr);
-          if (!Wr) {
-            for (or = [Vr]; Zr < xr;) mr = Zr, or.push(fr());
-            return or
+          lf = !0;
+          let ef = ff.length,
+            Lf = this ? this.unpack(ff, ef) : Dt.unpack(ff, ef);
+          if (!tf) {
+            for (If = [Lf]; nf < ef;) bf = nf, If.push(Yf());
+            return If
           }
-          if (!1 === Wr(Vr, mr, Zr)) return;
-          for (; Zr < xr;)
-            if (mr = Zr, !1 === Wr(fr(), mr, Zr)) return
-        } catch (mo) {
-          throw mo.lastPosition = mr, mo.values = or, mo
+          if (!1 === tf(Lf, bf, nf)) return;
+          for (; nf < ef;)
+            if (bf = nf, !1 === tf(Yf(), bf, nf)) return
+        } catch (nI) {
+          throw nI.lastPosition = bf, nI.values = If, nI
         } finally {
-          ar = !1, ZW()
+          lf = !1, dt()
         }
       }
-      _mergeStructures(rr, Wr) {
-        Qr && (rr = Qr.call(this, rr)), rr = rr || [], Object.isFrozen(rr) && (rr = rr.map((rr => rr.slice(0))));
-        for (let or = 0, mr = rr.length; or < mr; or++) {
-          let Wr = rr[or];
-          Wr && (Wr.isShared = !0, or >= 32 && (Wr.highByte = or - 32 >> 5))
+      _mergeStructures(ff, tf) {
+        kf && (ff = kf.call(this, ff)), ff = ff || [], Object.isFrozen(ff) && (ff = ff.map((ff => ff.slice(0))));
+        for (let If = 0, bf = ff.length; If < bf; If++) {
+          let tf = ff[If];
+          tf && (tf.isShared = !0, If >= 32 && (tf.highByte = If - 32 >> 5))
         }
-        rr.sharedLength = rr.length;
-        for (let or in Wr || [])
-          if (or >= 0) {
-            let mr = rr[or],
-              xr = Wr[or];
-            xr && (mr && ((rr.restoreStructures || (rr.restoreStructures = []))[or] = mr), rr[or] = xr)
-          } return this.structures = rr
+        ff.sharedLength = ff.length;
+        for (let If in tf || [])
+          if (If >= 0) {
+            let bf = ff[If],
+              ef = tf[If];
+            ef && (bf && ((ff.restoreStructures || (ff.restoreStructures = []))[If] = bf), ff[If] = ef)
+          } return this.structures = ff
       }
-      decode(rr, Wr) {
-        return this.unpack(rr, Wr)
+      decode(ff, tf) {
+        return this.unpack(ff, tf)
       }
     }
 
-    function fr(rr) {
+    function Yf(ff) {
       try {
-        if (!Nr.trusted && !ar) {
-          let rr = Rr.sharedLength || 0;
-          rr < Rr.length && (Rr.length = rr)
+        if (!of.trusted && !lf) {
+          let ff = af.sharedLength || 0;
+          ff < af.length && (af.length = ff)
         }
-        let Wr;
-        if (Nr.randomAccessStructure && xr[Zr] < 64 && xr[Zr] >= 32 && lr ? (Wr = lr(xr, Zr, Vr, Nr), xr = null, rr && rr.lazy || !Wr || (Wr = Wr.toJSON()), Zr = Vr) : Wr = Or(), Xr && (Zr = Xr.postBundlePosition, Xr = null), ar && (Rr.restoreStructures = null), Zr == Vr) Rr && Rr.restoreStructures && wr(), Rr = null, xr = null, nr && (nr = null);
+        let tf;
+        if (of.randomAccessStructure && ef[nf] < 64 && ef[nf] >= 32 && Of ? (tf = Of(ef, nf, Lf, of), ef = null, ff && ff.lazy || !tf || (tf = tf.toJSON()), nf = Lf) : tf = Sf(), sf && (nf = sf.postBundlePosition, sf = null), lf && (af.restoreStructures = null), nf == Lf) af && af.restoreStructures && Af(), af = null, ef = null, Df && (Df = null);
         else {
-          if (Zr > Vr) throw new Error("Unexpected end of MessagePack data");
-          if (!ar) {
-            let rr;
+          if (nf > Lf) throw new Error("Unexpected end of MessagePack data");
+          if (!lf) {
+            let ff;
             try {
-              rr = JSON.stringify(Wr, ((rr, Wr) => "bigint" === typeof Wr ? `${Wr}n` : Wr)).slice(0, 100)
-            } catch (mo) {
-              rr = "(JSON view not available " + mo + ")"
+              ff = JSON.stringify(tf, ((ff, tf) => "bigint" === typeof tf ? `${tf}n` : tf)).slice(0, 100)
+            } catch (nI) {
+              ff = "(JSON view not available " + nI + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + rr)
+            throw new Error("Data read, but end of buffer not reached " + ff)
           }
         }
-        return Wr
-      } catch (mo) {
-        throw Rr && Rr.restoreStructures && wr(), ZW(), (mo instanceof RangeError || mo.message.startsWith("Unexpected end of buffer") || Zr > Vr) && (mo.incomplete = !0), mo
+        return tf
+      } catch (nI) {
+        throw af && af.restoreStructures && Af(), dt(), (nI instanceof RangeError || nI.message.startsWith("Unexpected end of buffer") || nf > Lf) && (nI.incomplete = !0), nI
       }
     }
 
-    function wr() {
-      for (let rr in Rr.restoreStructures) Rr[rr] = Rr.restoreStructures[rr];
-      Rr.restoreStructures = null
+    function Af() {
+      for (let ff in af.restoreStructures) af[ff] = af.restoreStructures[ff];
+      af.restoreStructures = null
     }
 
-    function Or() {
-      let rr = xr[Zr++];
-      if (rr < 160) {
-        if (rr < 128) {
-          if (rr < 64) return rr;
+    function Sf() {
+      let ff = ef[nf++];
+      if (ff < 160) {
+        if (ff < 128) {
+          if (ff < 64) return ff;
           {
-            let Wr = Rr[63 & rr] || Nr.getStructures && br()[63 & rr];
-            return Wr ? (Wr.read || (Wr.read = hr(Wr, 63 & rr)), Wr.read()) : rr
+            let tf = af[63 & ff] || of.getStructures && Pf()[63 & ff];
+            return tf ? (tf.read || (tf.read = jf(tf, 63 & ff)), tf.read()) : ff
           }
         }
-        if (rr < 144) {
-          if (rr -= 128, Nr.mapsAsObjects) {
-            let Wr = {};
-            for (let or = 0; or < rr; or++) {
-              let rr = Pr();
-              "__proto__" === rr && (rr = "__proto_"), Wr[rr] = Or()
+        if (ff < 144) {
+          if (ff -= 128, of.mapsAsObjects) {
+            let tf = {};
+            for (let If = 0; If < ff; If++) {
+              let ff = ft();
+              "__proto__" === ff && (ff = "__proto_"), tf[ff] = Sf()
             }
-            return Wr
+            return tf
           } {
-            let Wr = new Map;
-            for (let or = 0; or < rr; or++) Wr.set(Or(), Or());
-            return Wr
+            let tf = new Map;
+            for (let If = 0; If < ff; If++) tf.set(Sf(), Sf());
+            return tf
           }
         } {
-          rr -= 144;
-          let Wr = new Array(rr);
-          for (let or = 0; or < rr; or++) Wr[or] = Or();
-          return Nr.freezeData ? Object.freeze(Wr) : Wr
+          ff -= 144;
+          let tf = new Array(ff);
+          for (let If = 0; If < ff; If++) tf[If] = Sf();
+          return of.freezeData ? Object.freeze(tf) : tf
         }
       }
-      if (rr < 192) {
-        let Wr = rr - 160;
-        if (zr >= Zr) return gr.slice(Zr - Ur, (Zr += Wr) - Ur);
-        if (0 == zr && Vr < 140) {
-          let rr = Wr < 16 ? Tr(Wr) : ur(Wr);
-          if (null != rr) return rr
+      if (ff < 192) {
+        let tf = ff - 160;
+        if (wf >= nf) return df.slice(nf - Cf, (nf += tf) - Cf);
+        if (0 == wf && Lf < 140) {
+          let ff = tf < 16 ? qf(tf) : Wf(tf);
+          if (null != ff) return ff
         }
-        return Gr(Wr)
+        return yf(tf)
       } {
-        let Wr;
-        switch (rr) {
+        let tf;
+        switch (ff) {
           case 192:
             return null;
           case 193:
-            return Xr ? (Wr = Or(), Wr > 0 ? Xr[1].slice(Xr.position1, Xr.position1 += Wr) : Xr[0].slice(Xr.position0, Xr.position0 -= Wr)) : Lr;
+            return sf ? (tf = Sf(), tf > 0 ? sf[1].slice(sf.position1, sf.position1 += tf) : sf[0].slice(sf.position0, sf.position0 -= tf)) : Tf;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (Wr = xr[Zr++], void 0 === Wr) throw new Error("Unexpected end of buffer");
-            return sr(Wr);
+            if (tf = ef[nf++], void 0 === tf) throw new Error("Unexpected end of buffer");
+            return pf(tf);
           case 197:
-            return Wr = Sr.getUint16(Zr), Zr += 2, sr(Wr);
+            return tf = zf.getUint16(nf), nf += 2, pf(tf);
           case 198:
-            return Wr = Sr.getUint32(Zr), Zr += 4, sr(Wr);
+            return tf = zf.getUint32(nf), nf += 4, pf(tf);
           case 199:
-            return yr(xr[Zr++]);
+            return Ff(ef[nf++]);
           case 200:
-            return Wr = Sr.getUint16(Zr), Zr += 2, yr(Wr);
+            return tf = zf.getUint16(nf), nf += 2, Ff(tf);
           case 201:
-            return Wr = Sr.getUint32(Zr), Zr += 4, yr(Wr);
+            return tf = zf.getUint32(nf), nf += 4, Ff(tf);
           case 202:
-            if (Wr = Sr.getFloat32(Zr), Nr.useFloat32 > 2) {
-              let rr = dW[(127 & xr[Zr]) << 1 | xr[Zr + 1] >> 7];
-              return Zr += 4, (rr * Wr + (Wr > 0 ? .5 : -.5) | 0) / rr
+            if (tf = zf.getFloat32(nf), of.useFloat32 > 2) {
+              let ff = ct[(127 & ef[nf]) << 1 | ef[nf + 1] >> 7];
+              return nf += 4, (ff * tf + (tf > 0 ? .5 : -.5) | 0) / ff
             }
-            return Zr += 4, Wr;
+            return nf += 4, tf;
           case 203:
-            return Wr = Sr.getFloat64(Zr), Zr += 8, Wr;
+            return tf = zf.getFloat64(nf), nf += 8, tf;
           case 204:
-            return xr[Zr++];
+            return ef[nf++];
           case 205:
-            return Wr = Sr.getUint16(Zr), Zr += 2, Wr;
+            return tf = zf.getUint16(nf), nf += 2, tf;
           case 206:
-            return Wr = Sr.getUint32(Zr), Zr += 4, Wr;
+            return tf = zf.getUint32(nf), nf += 4, tf;
           case 207:
-            return "number" === Nr.int64AsType ? (Wr = 4294967296 * Sr.getUint32(Zr), Wr += Sr.getUint32(Zr + 4)) : "string" === Nr.int64AsType ? Wr = Sr.getBigUint64(Zr).toString() : "auto" === Nr.int64AsType ? (Wr = Sr.getBigUint64(Zr), Wr <= BigInt(2) << BigInt(52) && (Wr = Number(Wr))) : Wr = Sr.getBigUint64(Zr), Zr += 8, Wr;
+            return "number" === of.int64AsType ? (tf = 4294967296 * zf.getUint32(nf), tf += zf.getUint32(nf + 4)) : "string" === of.int64AsType ? tf = zf.getBigUint64(nf).toString() : "auto" === of.int64AsType ? (tf = zf.getBigUint64(nf), tf <= BigInt(2) << BigInt(52) && (tf = Number(tf))) : tf = zf.getBigUint64(nf), nf += 8, tf;
           case 208:
-            return Sr.getInt8(Zr++);
+            return zf.getInt8(nf++);
           case 209:
-            return Wr = Sr.getInt16(Zr), Zr += 2, Wr;
+            return tf = zf.getInt16(nf), nf += 2, tf;
           case 210:
-            return Wr = Sr.getInt32(Zr), Zr += 4, Wr;
+            return tf = zf.getInt32(nf), nf += 4, tf;
           case 211:
-            return "number" === Nr.int64AsType ? (Wr = 4294967296 * Sr.getInt32(Zr), Wr += Sr.getUint32(Zr + 4)) : "string" === Nr.int64AsType ? Wr = Sr.getBigInt64(Zr).toString() : "auto" === Nr.int64AsType ? (Wr = Sr.getBigInt64(Zr), Wr >= BigInt(-2) << BigInt(52) && Wr <= BigInt(2) << BigInt(52) && (Wr = Number(Wr))) : Wr = Sr.getBigInt64(Zr), Zr += 8, Wr;
+            return "number" === of.int64AsType ? (tf = 4294967296 * zf.getInt32(nf), tf += zf.getUint32(nf + 4)) : "string" === of.int64AsType ? tf = zf.getBigInt64(nf).toString() : "auto" === of.int64AsType ? (tf = zf.getBigInt64(nf), tf >= BigInt(-2) << BigInt(52) && tf <= BigInt(2) << BigInt(52) && (tf = Number(tf))) : tf = zf.getBigInt64(nf), nf += 8, tf;
           case 212:
-            if (Wr = xr[Zr++], 114 == Wr) return rW(63 & xr[Zr++]);
+            if (tf = ef[nf++], 114 == tf) return It(63 & ef[nf++]);
             {
-              let rr = Dr[Wr];
-              if (rr) return rr.read ? (Zr++, rr.read(Or())) : rr.noBuffer ? (Zr++, rr()) : rr(xr.subarray(Zr, ++Zr));
-              throw new Error("Unknown extension " + Wr)
+              let ff = Uf[tf];
+              if (ff) return ff.read ? (nf++, ff.read(Sf())) : ff.noBuffer ? (nf++, ff()) : ff(ef.subarray(nf, ++nf));
+              throw new Error("Unknown extension " + tf)
             }
           case 213:
-            return Wr = xr[Zr], 114 == Wr ? (Zr++, rW(63 & xr[Zr++], xr[Zr++])) : yr(2);
+            return tf = ef[nf], 114 == tf ? (nf++, It(63 & ef[nf++], ef[nf++])) : Ff(2);
           case 214:
-            return yr(4);
+            return Ff(4);
           case 215:
-            return yr(8);
+            return Ff(8);
           case 216:
-            return yr(16);
+            return Ff(16);
           case 217:
-            return Wr = xr[Zr++], zr >= Zr ? gr.slice(Zr - Ur, (Zr += Wr) - Ur) : tr(Wr);
+            return tf = ef[nf++], wf >= nf ? df.slice(nf - Cf, (nf += tf) - Cf) : mf(tf);
           case 218:
-            return Wr = Sr.getUint16(Zr), zr >= (Zr += 2) ? gr.slice(Zr - Ur, (Zr += Wr) - Ur) : er(Wr);
+            return tf = zf.getUint16(nf), wf >= (nf += 2) ? df.slice(nf - Cf, (nf += tf) - Cf) : hf(tf);
           case 219:
-            return Wr = Sr.getUint32(Zr), zr >= (Zr += 4) ? gr.slice(Zr - Ur, (Zr += Wr) - Ur) : Ir(Wr);
+            return tf = zf.getUint32(nf), wf >= (nf += 4) ? df.slice(nf - Cf, (nf += tf) - Cf) : vf(tf);
           case 220:
-            return Wr = Sr.getUint16(Zr), Zr += 2, Jr(Wr);
+            return tf = zf.getUint16(nf), nf += 2, Zf(tf);
           case 221:
-            return Wr = Sr.getUint32(Zr), Zr += 4, Jr(Wr);
+            return tf = zf.getUint32(nf), nf += 4, Zf(tf);
           case 222:
-            return Wr = Sr.getUint16(Zr), Zr += 2, qr(Wr);
+            return tf = zf.getUint16(nf), nf += 2, xf(tf);
           case 223:
-            return Wr = Sr.getUint32(Zr), Zr += 4, qr(Wr);
+            return tf = zf.getUint32(nf), nf += 4, xf(tf);
           default:
-            if (rr >= 224) return rr - 256;
-            if (void 0 === rr) {
-              let rr = new Error("Unexpected end of MessagePack data");
-              throw rr.incomplete = !0, rr
+            if (ff >= 224) return ff - 256;
+            if (void 0 === ff) {
+              let ff = new Error("Unexpected end of MessagePack data");
+              throw ff.incomplete = !0, ff
             }
-            throw new Error("Unknown MessagePack token " + rr)
+            throw new Error("Unknown MessagePack token " + ff)
         }
       }
     }
-    const kr = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const Vf = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function hr(rr, Wr) {
-      function or() {
-        if (or.count++ > Cr) {
-          let or = rr.read = new Function("r", "return function(){return " + (Nr.freezeData ? "Object.freeze" : "") + "({" + rr.map((rr => "__proto__" === rr ? "__proto_:r()" : kr.test(rr) ? rr + ":r()" : "[" + JSON.stringify(rr) + "]:r()")).join(",") + "})}")(Or);
-          return 0 === rr.highByte && (rr.read = cr(Wr, rr.read)), or()
+    function jf(ff, tf) {
+      function If() {
+        if (If.count++ > Bf) {
+          let If = ff.read = new Function("r", "return function(){return " + (of.freezeData ? "Object.freeze" : "") + "({" + ff.map((ff => "__proto__" === ff ? "__proto_:r()" : Vf.test(ff) ? ff + ":r()" : "[" + JSON.stringify(ff) + "]:r()")).join(",") + "})}")(Sf);
+          return 0 === ff.highByte && (ff.read = Rf(tf, ff.read)), If()
         }
-        let mr = {};
-        for (let Wr = 0, or = rr.length; Wr < or; Wr++) {
-          let or = rr[Wr];
-          "__proto__" === or && (or = "__proto_"), mr[or] = Or()
+        let bf = {};
+        for (let tf = 0, If = ff.length; tf < If; tf++) {
+          let If = ff[tf];
+          "__proto__" === If && (If = "__proto_"), bf[If] = Sf()
         }
-        return Nr.freezeData ? Object.freeze(mr) : mr
+        return of.freezeData ? Object.freeze(bf) : bf
       }
-      return or.count = 0, 0 === rr.highByte ? cr(Wr, or) : or
+      return If.count = 0, 0 === ff.highByte ? Rf(tf, If) : If
     }
-    const cr = (rr, Wr) => function() {
-      let or = xr[Zr++];
-      if (0 === or) return Wr();
-      let mr = rr < 32 ? -(rr + (or << 5)) : rr + (or << 5),
-        Vr = Rr[mr] || br()[mr];
-      if (!Vr) throw new Error("Record id is not defined for " + mr);
-      return Vr.read || (Vr.read = hr(Vr, rr)), Vr.read()
+    const Rf = (ff, tf) => function() {
+      let If = ef[nf++];
+      if (0 === If) return tf();
+      let bf = ff < 32 ? -(ff + (If << 5)) : ff + (If << 5),
+        Lf = af[bf] || Pf()[bf];
+      if (!Lf) throw new Error("Record id is not defined for " + bf);
+      return Lf.read || (Lf.read = jf(Lf, ff)), Lf.read()
     };
 
-    function br() {
-      let rr = VW((() => (xr = null, Nr.getStructures())));
-      return Rr = Nr._mergeStructures(rr, Rr)
+    function Pf() {
+      let ff = Et((() => (ef = null, of.getStructures())));
+      return af = of._mergeStructures(ff, af)
     }
-    var Gr = Mr,
-      tr = Mr,
-      er = Mr,
-      Ir = Mr;
-    let vr = !1;
+    var yf = Gf,
+      mf = Gf,
+      hf = Gf,
+      vf = Gf;
+    let Nf = !1;
 
-    function Mr(rr) {
-      let Wr;
-      if (rr < 16 && (Wr = Tr(rr))) return Wr;
-      if (rr > 64 && mr) return mr.decode(xr.subarray(Zr, Zr += rr));
-      const or = Zr + rr,
-        Vr = [];
-      for (Wr = ""; Zr < or;) {
-        const rr = xr[Zr++];
-        if (0 === (128 & rr)) Vr.push(rr);
-        else if (192 === (224 & rr)) {
-          const Wr = 63 & xr[Zr++];
-          Vr.push((31 & rr) << 6 | Wr)
-        } else if (224 === (240 & rr)) {
-          const Wr = 63 & xr[Zr++],
-            or = 63 & xr[Zr++];
-          Vr.push((31 & rr) << 12 | Wr << 6 | or)
-        } else if (240 === (248 & rr)) {
-          let Wr = (7 & rr) << 18 | (63 & xr[Zr++]) << 12 | (63 & xr[Zr++]) << 6 | 63 & xr[Zr++];
-          Wr > 65535 && (Wr -= 65536, Vr.push(Wr >>> 10 & 1023 | 55296), Wr = 56320 | 1023 & Wr), Vr.push(Wr)
-        } else Vr.push(rr);
-        Vr.length >= 4096 && (Wr += Hr.apply(String, Vr), Vr.length = 0)
+    function Gf(ff) {
+      let tf;
+      if (ff < 16 && (tf = qf(ff))) return tf;
+      if (ff > 64 && bf) return bf.decode(ef.subarray(nf, nf += ff));
+      const If = nf + ff,
+        Lf = [];
+      for (tf = ""; nf < If;) {
+        const ff = ef[nf++];
+        if (0 === (128 & ff)) Lf.push(ff);
+        else if (192 === (224 & ff)) {
+          const tf = 63 & ef[nf++];
+          Lf.push((31 & ff) << 6 | tf)
+        } else if (224 === (240 & ff)) {
+          const tf = 63 & ef[nf++],
+            If = 63 & ef[nf++];
+          Lf.push((31 & ff) << 12 | tf << 6 | If)
+        } else if (240 === (248 & ff)) {
+          let tf = (7 & ff) << 18 | (63 & ef[nf++]) << 12 | (63 & ef[nf++]) << 6 | 63 & ef[nf++];
+          tf > 65535 && (tf -= 65536, Lf.push(tf >>> 10 & 1023 | 55296), tf = 56320 | 1023 & tf), Lf.push(tf)
+        } else Lf.push(ff);
+        Lf.length >= 4096 && (tf += Mf.apply(String, Lf), Lf.length = 0)
       }
-      return Vr.length > 0 && (Wr += Hr.apply(String, Vr)), Wr
+      return Lf.length > 0 && (tf += Mf.apply(String, Lf)), tf
     }
 
-    function Jr(rr) {
-      let Wr = new Array(rr);
-      for (let or = 0; or < rr; or++) Wr[or] = Or();
-      return Nr.freezeData ? Object.freeze(Wr) : Wr
+    function Zf(ff) {
+      let tf = new Array(ff);
+      for (let If = 0; If < ff; If++) tf[If] = Sf();
+      return of.freezeData ? Object.freeze(tf) : tf
     }
 
-    function qr(rr) {
-      if (Nr.mapsAsObjects) {
-        let Wr = {};
-        for (let or = 0; or < rr; or++) {
-          let rr = Pr();
-          "__proto__" === rr && (rr = "__proto_"), Wr[rr] = Or()
+    function xf(ff) {
+      if (of.mapsAsObjects) {
+        let tf = {};
+        for (let If = 0; If < ff; If++) {
+          let ff = ft();
+          "__proto__" === ff && (ff = "__proto_"), tf[ff] = Sf()
         }
-        return Wr
+        return tf
       } {
-        let Wr = new Map;
-        for (let or = 0; or < rr; or++) Wr.set(Or(), Or());
-        return Wr
+        let tf = new Map;
+        for (let If = 0; If < ff; If++) tf.set(Sf(), Sf());
+        return tf
       }
     }
-    var Hr = String.fromCharCode;
+    var Mf = String.fromCharCode;
 
-    function ur(rr) {
-      let Wr = Zr,
-        or = new Array(rr);
-      for (let mr = 0; mr < rr; mr++) {
-        const rr = xr[Zr++];
-        if ((128 & rr) > 0) return void(Zr = Wr);
-        or[mr] = rr
+    function Wf(ff) {
+      let tf = nf,
+        If = new Array(ff);
+      for (let bf = 0; bf < ff; bf++) {
+        const ff = ef[nf++];
+        if ((128 & ff) > 0) return void(nf = tf);
+        If[bf] = ff
       }
-      return Hr.apply(String, or)
+      return Mf.apply(String, If)
     }
 
-    function Tr(rr) {
-      if (rr < 4) {
-        if (rr < 2) {
-          if (0 === rr) return "";
+    function qf(ff) {
+      if (ff < 4) {
+        if (ff < 2) {
+          if (0 === ff) return "";
           {
-            let rr = xr[Zr++];
-            return (128 & rr) > 1 ? void(Zr -= 1) : Hr(rr)
+            let ff = ef[nf++];
+            return (128 & ff) > 1 ? void(nf -= 1) : Mf(ff)
           }
         } {
-          let Wr = xr[Zr++],
-            or = xr[Zr++];
-          if ((128 & Wr) > 0 || (128 & or) > 0) return void(Zr -= 2);
-          if (rr < 3) return Hr(Wr, or);
-          let mr = xr[Zr++];
-          return (128 & mr) > 0 ? void(Zr -= 3) : Hr(Wr, or, mr)
+          let tf = ef[nf++],
+            If = ef[nf++];
+          if ((128 & tf) > 0 || (128 & If) > 0) return void(nf -= 2);
+          if (ff < 3) return Mf(tf, If);
+          let bf = ef[nf++];
+          return (128 & bf) > 0 ? void(nf -= 3) : Mf(tf, If, bf)
         }
       } {
-        let Wr = xr[Zr++],
-          or = xr[Zr++],
-          mr = xr[Zr++],
-          Vr = xr[Zr++];
-        if ((128 & Wr) > 0 || (128 & or) > 0 || (128 & mr) > 0 || (128 & Vr) > 0) return void(Zr -= 4);
-        if (rr < 6) {
-          if (4 === rr) return Hr(Wr, or, mr, Vr);
+        let tf = ef[nf++],
+          If = ef[nf++],
+          bf = ef[nf++],
+          Lf = ef[nf++];
+        if ((128 & tf) > 0 || (128 & If) > 0 || (128 & bf) > 0 || (128 & Lf) > 0) return void(nf -= 4);
+        if (ff < 6) {
+          if (4 === ff) return Mf(tf, If, bf, Lf);
           {
-            let rr = xr[Zr++];
-            return (128 & rr) > 0 ? void(Zr -= 5) : Hr(Wr, or, mr, Vr, rr)
+            let ff = ef[nf++];
+            return (128 & ff) > 0 ? void(nf -= 5) : Mf(tf, If, bf, Lf, ff)
           }
         }
-        if (rr < 8) {
-          let dr = xr[Zr++],
-            Rr = xr[Zr++];
-          if ((128 & dr) > 0 || (128 & Rr) > 0) return void(Zr -= 6);
-          if (rr < 7) return Hr(Wr, or, mr, Vr, dr, Rr);
-          let gr = xr[Zr++];
-          return (128 & gr) > 0 ? void(Zr -= 7) : Hr(Wr, or, mr, Vr, dr, Rr, gr)
+        if (ff < 8) {
+          let Ef = ef[nf++],
+            af = ef[nf++];
+          if ((128 & Ef) > 0 || (128 & af) > 0) return void(nf -= 6);
+          if (ff < 7) return Mf(tf, If, bf, Lf, Ef, af);
+          let df = ef[nf++];
+          return (128 & df) > 0 ? void(nf -= 7) : Mf(tf, If, bf, Lf, Ef, af, df)
         } {
-          let dr = xr[Zr++],
-            Rr = xr[Zr++],
-            gr = xr[Zr++],
-            Xr = xr[Zr++];
-          if ((128 & dr) > 0 || (128 & Rr) > 0 || (128 & gr) > 0 || (128 & Xr) > 0) return void(Zr -= 8);
-          if (rr < 10) {
-            if (8 === rr) return Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr);
+          let Ef = ef[nf++],
+            af = ef[nf++],
+            df = ef[nf++],
+            sf = ef[nf++];
+          if ((128 & Ef) > 0 || (128 & af) > 0 || (128 & df) > 0 || (128 & sf) > 0) return void(nf -= 8);
+          if (ff < 10) {
+            if (8 === ff) return Mf(tf, If, bf, Lf, Ef, af, df, sf);
             {
-              let rr = xr[Zr++];
-              return (128 & rr) > 0 ? void(Zr -= 9) : Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, rr)
+              let ff = ef[nf++];
+              return (128 & ff) > 0 ? void(nf -= 9) : Mf(tf, If, bf, Lf, Ef, af, df, sf, ff)
             }
           }
-          if (rr < 12) {
-            let nr = xr[Zr++],
-              Sr = xr[Zr++];
-            if ((128 & nr) > 0 || (128 & Sr) > 0) return void(Zr -= 10);
-            if (rr < 11) return Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, nr, Sr);
-            let Er = xr[Zr++];
-            return (128 & Er) > 0 ? void(Zr -= 11) : Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, nr, Sr, Er)
+          if (ff < 12) {
+            let Df = ef[nf++],
+              zf = ef[nf++];
+            if ((128 & Df) > 0 || (128 & zf) > 0) return void(nf -= 10);
+            if (ff < 11) return Mf(tf, If, bf, Lf, Ef, af, df, sf, Df, zf);
+            let uf = ef[nf++];
+            return (128 & uf) > 0 ? void(nf -= 11) : Mf(tf, If, bf, Lf, Ef, af, df, sf, Df, zf, uf)
           } {
-            let nr = xr[Zr++],
-              Sr = xr[Zr++],
-              Er = xr[Zr++],
-              Br = xr[Zr++];
-            if ((128 & nr) > 0 || (128 & Sr) > 0 || (128 & Er) > 0 || (128 & Br) > 0) return void(Zr -= 12);
-            if (rr < 14) {
-              if (12 === rr) return Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, nr, Sr, Er, Br);
+            let Df = ef[nf++],
+              zf = ef[nf++],
+              uf = ef[nf++],
+              Xf = ef[nf++];
+            if ((128 & Df) > 0 || (128 & zf) > 0 || (128 & uf) > 0 || (128 & Xf) > 0) return void(nf -= 12);
+            if (ff < 14) {
+              if (12 === ff) return Mf(tf, If, bf, Lf, Ef, af, df, sf, Df, zf, uf, Xf);
               {
-                let rr = xr[Zr++];
-                return (128 & rr) > 0 ? void(Zr -= 13) : Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, nr, Sr, Er, Br, rr)
+                let ff = ef[nf++];
+                return (128 & ff) > 0 ? void(nf -= 13) : Mf(tf, If, bf, Lf, Ef, af, df, sf, Df, zf, uf, Xf, ff)
               }
             } {
-              let Nr = xr[Zr++],
-                Ur = xr[Zr++];
-              if ((128 & Nr) > 0 || (128 & Ur) > 0) return void(Zr -= 14);
-              if (rr < 15) return Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, nr, Sr, Er, Br, Nr, Ur);
-              let zr = xr[Zr++];
-              return (128 & zr) > 0 ? void(Zr -= 15) : Hr(Wr, or, mr, Vr, dr, Rr, gr, Xr, nr, Sr, Er, Br, Nr, Ur, zr)
+              let of = ef[nf++], Cf = ef[nf++];
+              if ((128 & of) > 0 || (128 & Cf) > 0) return void(nf -= 14);
+              if (ff < 15) return Mf(tf, If, bf, Lf, Ef, af, df, sf, Df, zf, uf, Xf, of, Cf);
+              let wf = ef[nf++];
+              return (128 & wf) > 0 ? void(nf -= 15) : Mf(tf, If, bf, Lf, Ef, af, df, sf, Df, zf, uf, Xf, of, Cf, wf)
             }
           }
         }
       }
     }
 
-    function Yr() {
-      let rr, Wr = xr[Zr++];
-      if (Wr < 192) rr = Wr - 160;
-      else switch (Wr) {
+    function gf() {
+      let ff, tf = ef[nf++];
+      if (tf < 192) ff = tf - 160;
+      else switch (tf) {
         case 217:
-          rr = xr[Zr++];
+          ff = ef[nf++];
           break;
         case 218:
-          rr = Sr.getUint16(Zr), Zr += 2;
+          ff = zf.getUint16(nf), nf += 2;
           break;
         case 219:
-          rr = Sr.getUint32(Zr), Zr += 4;
+          ff = zf.getUint32(nf), nf += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return Mr(rr)
+      return Gf(ff)
     }
 
-    function sr(rr) {
-      return Nr.copyBuffers ? Uint8Array.prototype.slice.call(xr, Zr, Zr += rr) : xr.subarray(Zr, Zr += rr)
+    function pf(ff) {
+      return of.copyBuffers ? Uint8Array.prototype.slice.call(ef, nf, nf += ff) : ef.subarray(nf, nf += ff)
     }
 
-    function yr(rr) {
-      let Wr = xr[Zr++];
-      if (Dr[Wr]) {
-        let or;
-        return Dr[Wr](xr.subarray(Zr, or = Zr += rr), (rr => {
-          Zr = rr;
+    function Ff(ff) {
+      let tf = ef[nf++];
+      if (Uf[tf]) {
+        let If;
+        return Uf[tf](ef.subarray(nf, If = nf += ff), (ff => {
+          nf = ff;
           try {
-            return Or()
+            return Sf()
           } finally {
-            Zr = or
+            nf = If
           }
         }))
       }
-      throw new Error("Unknown extension type " + Wr)
+      throw new Error("Unknown extension type " + tf)
     }
-    var ir = new Array(4096);
+    var Hf = new Array(4096);
 
-    function Pr() {
-      let rr = xr[Zr++];
-      if (!(rr >= 160 && rr < 192)) return Zr--, jr(Or());
-      if (rr -= 160, zr >= Zr) return gr.slice(Zr - Ur, (Zr += rr) - Ur);
-      if (!(0 == zr && Vr < 180)) return Gr(rr);
-      let Wr, or = 4095 & (rr << 5 ^ (rr > 1 ? Sr.getUint16(Zr) : rr > 0 ? xr[Zr] : 0)),
-        mr = ir[or],
-        dr = Zr,
-        Rr = Zr + rr - 3,
-        Xr = 0;
-      if (mr && mr.bytes == rr) {
-        for (; dr < Rr;) {
-          if (Wr = Sr.getUint32(dr), Wr != mr[Xr++]) {
-            dr = 1879048192;
+    function ft() {
+      let ff = ef[nf++];
+      if (!(ff >= 160 && ff < 192)) return nf--, tt(Sf());
+      if (ff -= 160, wf >= nf) return df.slice(nf - Cf, (nf += ff) - Cf);
+      if (!(0 == wf && Lf < 180)) return yf(ff);
+      let tf, If = 4095 & (ff << 5 ^ (ff > 1 ? zf.getUint16(nf) : ff > 0 ? ef[nf] : 0)),
+        bf = Hf[If],
+        Ef = nf,
+        af = nf + ff - 3,
+        sf = 0;
+      if (bf && bf.bytes == ff) {
+        for (; Ef < af;) {
+          if (tf = zf.getUint32(Ef), tf != bf[sf++]) {
+            Ef = 1879048192;
             break
           }
-          dr += 4
+          Ef += 4
         }
-        for (Rr += 3; dr < Rr;)
-          if (Wr = xr[dr++], Wr != mr[Xr++]) {
-            dr = 1879048192;
+        for (af += 3; Ef < af;)
+          if (tf = ef[Ef++], tf != bf[sf++]) {
+            Ef = 1879048192;
             break
-          } if (dr === Rr) return Zr = dr, mr.string;
-        Rr -= 3, dr = Zr
+          } if (Ef === af) return nf = Ef, bf.string;
+        af -= 3, Ef = nf
       }
-      for (mr = [], ir[or] = mr, mr.bytes = rr; dr < Rr;) Wr = Sr.getUint32(dr), mr.push(Wr), dr += 4;
-      for (Rr += 3; dr < Rr;) Wr = xr[dr++], mr.push(Wr);
-      let nr = rr < 16 ? Tr(rr) : ur(rr);
-      return mr.string = null != nr ? nr : Gr(rr)
+      for (bf = [], Hf[If] = bf, bf.bytes = ff; Ef < af;) tf = zf.getUint32(Ef), bf.push(tf), Ef += 4;
+      for (af += 3; Ef < af;) tf = ef[Ef++], bf.push(tf);
+      let Df = ff < 16 ? qf(ff) : Wf(ff);
+      return bf.string = null != Df ? Df : yf(ff)
     }
 
-    function jr(rr) {
-      if ("string" === typeof rr) return rr;
-      if ("number" === typeof rr || "boolean" === typeof rr || "bigint" === typeof rr) return rr.toString();
-      if (null == rr) return rr + "";
-      if (Nr.allowArraysInMapKeys && Array.isArray(rr) && rr.flat().every((rr => ["string", "number", "boolean", "bigint"].includes(typeof rr)))) return rr.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof rr)
+    function tt(ff) {
+      if ("string" === typeof ff) return ff;
+      if ("number" === typeof ff || "boolean" === typeof ff || "bigint" === typeof ff) return ff.toString();
+      if (null == ff) return ff + "";
+      if (of.allowArraysInMapKeys && Array.isArray(ff) && ff.flat().every((ff => ["string", "number", "boolean", "bigint"].includes(typeof ff)))) return ff.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof ff)
     }
-    const rW = (rr, Wr) => {
-      let or = Or().map(jr),
-        mr = rr;
-      void 0 !== Wr && (rr = rr < 32 ? -((Wr << 5) + rr) : (Wr << 5) + rr, or.highByte = Wr);
-      let xr = Rr[rr];
-      return xr && (xr.isShared || ar) && ((Rr.restoreStructures || (Rr.restoreStructures = []))[rr] = xr), Rr[rr] = or, or.read = hr(or, mr), or.read()
+    const It = (ff, tf) => {
+      let If = Sf().map(tt),
+        bf = ff;
+      void 0 !== tf && (ff = ff < 32 ? -((tf << 5) + ff) : (tf << 5) + ff, If.highByte = tf);
+      let ef = af[ff];
+      return ef && (ef.isShared || lf) && ((af.restoreStructures || (af.restoreStructures = []))[ff] = ef), af[ff] = If, If.read = jf(If, bf), If.read()
     };
-    Dr[0] = () => {}, Dr[0].noBuffer = !0, Dr[66] = rr => {
-      let Wr = rr.length,
-        or = BigInt(128 & rr[0] ? rr[0] - 256 : rr[0]);
-      for (let mr = 1; mr < Wr; mr++) or <<= BigInt(8), or += BigInt(rr[mr]);
-      return or
+    Uf[0] = () => {}, Uf[0].noBuffer = !0, Uf[66] = ff => {
+      let tf = ff.length,
+        If = BigInt(128 & ff[0] ? ff[0] - 256 : ff[0]);
+      for (let bf = 1; bf < tf; bf++) If <<= BigInt(8), If += BigInt(ff[bf]);
+      return If
     };
-    let WW = {
+    let bt = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    Dr[101] = () => {
-      let rr = Or();
-      return (WW[rr[0]] || Error)(rr[1], {
-        cause: rr[2]
+    Uf[101] = () => {
+      let ff = Sf();
+      return (bt[ff[0]] || Error)(ff[1], {
+        cause: ff[2]
       })
-    }, Dr[105] = rr => {
-      if (!1 === Nr.structuredClone) throw new Error("Structured clone extension is disabled");
-      let Wr = Sr.getUint32(Zr - 4);
-      nr || (nr = new Map);
-      let or, mr = xr[Zr];
-      or = mr >= 144 && mr < 160 || 220 == mr || 221 == mr ? [] : {};
-      let Vr = {
-        target: or
+    }, Uf[105] = ff => {
+      if (!1 === of.structuredClone) throw new Error("Structured clone extension is disabled");
+      let tf = zf.getUint32(nf - 4);
+      Df || (Df = new Map);
+      let If, bf = ef[nf];
+      If = bf >= 144 && bf < 160 || 220 == bf || 221 == bf ? [] : {};
+      let Lf = {
+        target: If
       };
-      nr.set(Wr, Vr);
-      let dr = Or();
-      return Vr.used ? Object.assign(or, dr) : (Vr.target = dr, dr)
-    }, Dr[112] = rr => {
-      if (!1 === Nr.structuredClone) throw new Error("Structured clone extension is disabled");
-      let Wr = Sr.getUint32(Zr - 4),
-        or = nr.get(Wr);
-      return or.used = !0, or.target
-    }, Dr[115] = () => new Set(Or());
-    const oW = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((rr => rr + "Array"));
-    let mW = "object" === typeof globalThis ? globalThis : window;
-    Dr[116] = rr => {
-      let Wr = rr[0],
-        or = oW[Wr];
-      if (!or) {
-        if (16 === Wr) {
-          let Wr = new ArrayBuffer(rr.length - 1);
-          return new Uint8Array(Wr).set(rr.subarray(1)), Wr
+      Df.set(tf, Lf);
+      let Ef = Sf();
+      return Lf.used ? Object.assign(If, Ef) : (Lf.target = Ef, Ef)
+    }, Uf[112] = ff => {
+      if (!1 === of.structuredClone) throw new Error("Structured clone extension is disabled");
+      let tf = zf.getUint32(nf - 4),
+        If = Df.get(tf);
+      return If.used = !0, If.target
+    }, Uf[115] = () => new Set(Sf());
+    const et = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((ff => ff + "Array"));
+    let Lt = "object" === typeof globalThis ? globalThis : window;
+    Uf[116] = ff => {
+      let tf = ff[0],
+        If = et[tf];
+      if (!If) {
+        if (16 === tf) {
+          let tf = new ArrayBuffer(ff.length - 1);
+          return new Uint8Array(tf).set(ff.subarray(1)), tf
         }
-        throw new Error("Could not find typed array for code " + Wr)
+        throw new Error("Could not find typed array for code " + tf)
       }
-      return new mW[or](Uint8Array.prototype.slice.call(rr, 1).buffer)
-    }, Dr[120] = () => {
-      let rr = Or();
-      return new RegExp(rr[0], rr[1])
+      return new Lt[If](Uint8Array.prototype.slice.call(ff, 1).buffer)
+    }, Uf[120] = () => {
+      let ff = Sf();
+      return new RegExp(ff[0], ff[1])
     };
-    const xW = [];
+    const nt = [];
 
-    function VW(rr) {
-      Fr && Fr();
-      let Wr = Vr,
-        or = Zr,
-        mr = Br,
-        dr = Ur,
-        Dr = zr,
-        pr = gr,
-        Kr = Er,
-        Lr = nr,
-        lr = Xr,
-        Qr = new Uint8Array(xr.slice(0, Vr)),
-        Cr = Rr,
-        Ar = Rr.slice(0, Rr.length),
-        fr = Nr,
-        wr = ar,
-        Or = rr();
-      return Vr = Wr, Zr = or, Br = mr, Ur = dr, zr = Dr, gr = pr, Er = Kr, nr = Lr, Xr = lr, xr = Qr, ar = wr, (Rr = Cr).splice(0, Rr.length, ...Ar), Nr = fr, Sr = new DataView(xr.buffer, xr.byteOffset, xr.byteLength), Or
+    function Et(ff) {
+      Kf && Kf();
+      let tf = Lf,
+        If = nf,
+        bf = Xf,
+        Ef = Cf,
+        Uf = wf,
+        Jf = df,
+        rf = uf,
+        Tf = Df,
+        Of = sf,
+        kf = new Uint8Array(ef.slice(0, Lf)),
+        Bf = af,
+        Qf = af.slice(0, af.length),
+        Yf = of,
+        Af = lf,
+        Sf = ff();
+      return Lf = tf, nf = If, Xf = bf, Cf = Ef, wf = Uf, df = Jf, uf = rf, Df = Tf, sf = Of, ef = kf, lf = Af, (af = Bf).splice(0, af.length, ...Qf), of = Yf, zf = new DataView(ef.buffer, ef.byteOffset, ef.byteLength), Sf
     }
 
-    function ZW() {
-      xr = null, nr = null, Rr = null
+    function dt() {
+      ef = null, Df = null, af = null
     }
-    Dr[98] = rr => {
-      let Wr = (rr[0] << 24) + (rr[1] << 16) + (rr[2] << 8) + rr[3],
-        or = Zr;
-      return Zr += Wr - rr.length, Xr = xW, (Xr = [Yr(), Yr()]).position0 = 0, Xr.position1 = 0, Xr.postBundlePosition = Zr, Zr = or, Or()
-    }, Dr[255] = rr => 4 == rr.length ? new Date(1e3 * (16777216 * rr[0] + (rr[1] << 16) + (rr[2] << 8) + rr[3])) : 8 == rr.length ? new Date(((rr[0] << 22) + (rr[1] << 14) + (rr[2] << 6) + (rr[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & rr[3]) + 16777216 * rr[4] + (rr[5] << 16) + (rr[6] << 8) + rr[7])) : 12 == rr.length ? new Date(((rr[0] << 24) + (rr[1] << 16) + (rr[2] << 8) + rr[3]) / 1e6 + 1e3 * ((128 & rr[4] ? -281474976710656 : 0) + 1099511627776 * rr[6] + 4294967296 * rr[7] + 16777216 * rr[8] + (rr[9] << 16) + (rr[10] << 8) + rr[11])) : new Date("invalid");
-    const dW = new Array(147);
-    for (let xo = 0; xo < 256; xo++) dW[xo] = +("1e" + Math.floor(45.15 - .30103 * xo));
-    const RW = Ar;
-    var gW = new Ar({
+    Uf[98] = ff => {
+      let tf = (ff[0] << 24) + (ff[1] << 16) + (ff[2] << 8) + ff[3],
+        If = nf;
+      return nf += tf - ff.length, sf = nt, (sf = [gf(), gf()]).position0 = 0, sf.position1 = 0, sf.postBundlePosition = nf, nf = If, Sf()
+    }, Uf[255] = ff => 4 == ff.length ? new Date(1e3 * (16777216 * ff[0] + (ff[1] << 16) + (ff[2] << 8) + ff[3])) : 8 == ff.length ? new Date(((ff[0] << 22) + (ff[1] << 14) + (ff[2] << 6) + (ff[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & ff[3]) + 16777216 * ff[4] + (ff[5] << 16) + (ff[6] << 8) + ff[7])) : 12 == ff.length ? new Date(((ff[0] << 24) + (ff[1] << 16) + (ff[2] << 8) + ff[3]) / 1e6 + 1e3 * ((128 & ff[4] ? -281474976710656 : 0) + 1099511627776 * ff[6] + 4294967296 * ff[7] + 16777216 * ff[8] + (ff[9] << 16) + (ff[10] << 8) + ff[11])) : new Date("invalid");
+    const ct = new Array(147);
+    for (let EI = 0; EI < 256; EI++) ct[EI] = +("1e" + Math.floor(45.15 - .30103 * EI));
+    const st = Qf;
+    var Dt = new Qf({
       useRecords: !1
     });
-    const XW = gW.unpack,
-      nW = gW.unpackMultiple,
-      SW = gW.unpack,
-      EW = {
+    const zt = Dt.unpack,
+      ut = Dt.unpackMultiple,
+      Xt = Dt.unpack,
+      ot = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let BW, NW, UW, zW = new Float32Array(1),
-      DW = new Uint8Array(zW.buffer, 0, 4);
+    let Ct, wt, Ut, Jt = new Float32Array(1),
+      rt = new Uint8Array(Jt.buffer, 0, 4);
 
-    function pW(rr) {
-      zW[0] = rr;
-      let Wr = dW[(127 & DW[3]) << 1 | DW[2] >> 7];
-      return (Wr * rr + (rr > 0 ? .5 : -.5) | 0) / Wr
+    function Tt(ff) {
+      Jt[0] = ff;
+      let tf = ct[(127 & rt[3]) << 1 | rt[2] >> 7];
+      return (tf * ff + (ff > 0 ? .5 : -.5) | 0) / tf
     }
     try {
-      BW = new TextEncoder
-    } catch (mo) {}
-    const KW = "undefined" !== typeof Buffer,
-      LW = KW ? function(rr) {
-        return Buffer.allocUnsafeSlow(rr)
+      Ct = new TextEncoder
+    } catch (nI) {}
+    const Ot = "undefined" !== typeof Buffer,
+      kt = Ot ? function(ff) {
+        return Buffer.allocUnsafeSlow(ff)
       } : Uint8Array,
-      lW = KW ? Buffer : Uint8Array,
-      QW = KW ? 4294967296 : 2144337920;
-    let FW, aW, CW, AW, fW, wW = 0,
-      OW = null;
-    const kW = /[\u0080-\uFFFF]/,
-      hW = Symbol("record-id");
-    class cW extends Ar {
-      constructor(rr) {
-        let Wr, or, mr, xr;
-        super(rr), this.offset = 0;
-        let Vr = lW.prototype.utf8Write ? function(rr, Wr) {
-            return FW.utf8Write(rr, Wr, FW.byteLength - Wr)
-          } : !(!BW || !BW.encodeInto) && function(rr, Wr) {
-            return BW.encodeInto(rr, FW.subarray(Wr)).written
+      Kt = Ot ? Buffer : Uint8Array,
+      lt = Ot ? 4294967296 : 2144337920;
+    let Bt, Qt, Yt, At, St, Vt = 0,
+      jt = null;
+    const Rt = /[\u0080-\uFFFF]/,
+      Pt = Symbol("record-id");
+    class yt extends Qf {
+      constructor(ff) {
+        let tf, If, bf, ef;
+        super(ff), this.offset = 0;
+        let Lf = Kt.prototype.utf8Write ? function(ff, tf) {
+            return Bt.utf8Write(ff, tf, Bt.byteLength - tf)
+          } : !(!Ct || !Ct.encodeInto) && function(ff, tf) {
+            return Ct.encodeInto(ff, Bt.subarray(tf)).written
           },
-          Zr = this;
-        rr || (rr = {});
-        let dr = rr && rr.sequential,
-          Rr = rr.structures || rr.saveStructures,
-          gr = rr.maxSharedStructures;
-        if (null == gr && (gr = Rr ? 32 : 0), gr > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        rr.structuredClone && void 0 == rr.moreTypes && (this.moreTypes = !0);
-        let Xr = rr.maxOwnStructures;
-        null == Xr && (Xr = Rr ? 32 : 64), this.structures || 0 == rr.useRecords || (this.structures = []);
-        let nr = gr > 32 || Xr + gr > 64,
-          Sr = gr + 64,
-          Er = gr + Xr + 64;
-        if (Er > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let Br = [],
-          Nr = 0,
-          Ur = 0;
-        this.pack = this.encode = function(rr, Vr) {
-          if (FW || (FW = new LW(8192), CW = FW.dataView || (FW.dataView = new DataView(FW.buffer, 0, 8192)), wW = 0), AW = FW.length - 10, AW - wW < 2048 ? (FW = new LW(FW.length), CW = FW.dataView || (FW.dataView = new DataView(FW.buffer, 0, FW.length)), AW = FW.length - 10, wW = 0) : wW = wW + 7 & 2147483640, Wr = wW, Vr & PW && (wW += 255 & Vr), xr = Zr.structuredClone ? new Map : null, Zr.bundleStrings && "string" !== typeof rr ? (OW = [], OW.size = 1 / 0) : OW = null, mr = Zr.structures, mr) {
-            mr.uninitialized && (mr = Zr._mergeStructures(Zr.getStructures()));
-            let rr = mr.sharedLength || 0;
-            if (rr > gr) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + mr.sharedLength);
-            if (!mr.transitions) {
-              mr.transitions = Object.create(null);
-              for (let Wr = 0; Wr < rr; Wr++) {
-                let rr = mr[Wr];
-                if (!rr) continue;
-                let or, xr = mr.transitions;
-                for (let Wr = 0, mr = rr.length; Wr < mr; Wr++) {
-                  let mr = rr[Wr];
-                  or = xr[mr], or || (or = xr[mr] = Object.create(null)), xr = or
+          nf = this;
+        ff || (ff = {});
+        let Ef = ff && ff.sequential,
+          af = ff.structures || ff.saveStructures,
+          df = ff.maxSharedStructures;
+        if (null == df && (df = af ? 32 : 0), df > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        ff.structuredClone && void 0 == ff.moreTypes && (this.moreTypes = !0);
+        let sf = ff.maxOwnStructures;
+        null == sf && (sf = af ? 32 : 64), this.structures || 0 == ff.useRecords || (this.structures = []);
+        let Df = df > 32 || sf + df > 64,
+          zf = df + 64,
+          uf = df + sf + 64;
+        if (uf > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let Xf = [],
+          of = 0,
+          Cf = 0;
+        this.pack = this.encode = function(ff, Lf) {
+          if (Bt || (Bt = new kt(8192), Yt = Bt.dataView || (Bt.dataView = new DataView(Bt.buffer, 0, 8192)), Vt = 0), At = Bt.length - 10, At - Vt < 2048 ? (Bt = new kt(Bt.length), Yt = Bt.dataView || (Bt.dataView = new DataView(Bt.buffer, 0, Bt.length)), At = Bt.length - 10, Vt = 0) : Vt = Vt + 7 & 2147483640, tf = Vt, Lf & tI && (Vt += 255 & Lf), ef = nf.structuredClone ? new Map : null, nf.bundleStrings && "string" !== typeof ff ? (jt = [], jt.size = 1 / 0) : jt = null, bf = nf.structures, bf) {
+            bf.uninitialized && (bf = nf._mergeStructures(nf.getStructures()));
+            let ff = bf.sharedLength || 0;
+            if (ff > df) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + bf.sharedLength);
+            if (!bf.transitions) {
+              bf.transitions = Object.create(null);
+              for (let tf = 0; tf < ff; tf++) {
+                let ff = bf[tf];
+                if (!ff) continue;
+                let If, ef = bf.transitions;
+                for (let tf = 0, bf = ff.length; tf < bf; tf++) {
+                  let bf = ff[tf];
+                  If = ef[bf], If || (If = ef[bf] = Object.create(null)), ef = If
                 }
-                xr[hW] = Wr + 64
+                ef[Pt] = tf + 64
               }
-              this.lastNamedStructuresLength = rr
+              this.lastNamedStructuresLength = ff
             }
-            dr || (mr.nextId = rr + 64)
+            Ef || (bf.nextId = ff + 64)
           }
-          let Rr;
-          or && (or = !1);
+          let af;
+          If && (If = !1);
           try {
-            Zr.randomAccessStructure && rr && rr.constructor && rr.constructor === Object ? Ar(rr) : pr(rr);
-            let or = OW;
-            if (OW && eW(Wr, pr, 0), xr && xr.idsToInsert) {
-              let rr = xr.idsToInsert.sort(((rr, Wr) => rr.offset > Wr.offset ? 1 : -1)),
-                mr = rr.length,
-                Vr = -1;
-              for (; or && mr > 0;) {
-                let xr = rr[--mr].offset + Wr;
-                xr < or.stringsPosition + Wr && -1 === Vr && (Vr = 0), xr > or.position + Wr ? Vr >= 0 && (Vr += 6) : (Vr >= 0 && (CW.setUint32(or.position + Wr, CW.getUint32(or.position + Wr) + Vr), Vr = -1), or = or.previous, mr++)
+            nf.randomAccessStructure && ff && ff.constructor && ff.constructor === Object ? Qf(ff) : Jf(ff);
+            let If = jt;
+            if (jt && Nt(tf, Jf, 0), ef && ef.idsToInsert) {
+              let ff = ef.idsToInsert.sort(((ff, tf) => ff.offset > tf.offset ? 1 : -1)),
+                bf = ff.length,
+                Lf = -1;
+              for (; If && bf > 0;) {
+                let ef = ff[--bf].offset + tf;
+                ef < If.stringsPosition + tf && -1 === Lf && (Lf = 0), ef > If.position + tf ? Lf >= 0 && (Lf += 6) : (Lf >= 0 && (Yt.setUint32(If.position + tf, Yt.getUint32(If.position + tf) + Lf), Lf = -1), If = If.previous, bf++)
               }
-              Vr >= 0 && or && CW.setUint32(or.position + Wr, CW.getUint32(or.position + Wr) + Vr), wW += 6 * rr.length, wW > AW && Fr(wW), Zr.offset = wW;
-              let dr = function(rr, Wr) {
-                let or, mr = 6 * Wr.length,
-                  xr = rr.length - mr;
-                for (; or = Wr.pop();) {
-                  let Wr = or.offset,
-                    Vr = or.id;
-                  rr.copyWithin(Wr + mr, Wr, xr), mr -= 6;
-                  let Zr = Wr + mr;
-                  rr[Zr++] = 214, rr[Zr++] = 105, rr[Zr++] = Vr >> 24, rr[Zr++] = Vr >> 16 & 255, rr[Zr++] = Vr >> 8 & 255, rr[Zr++] = 255 & Vr, xr = Wr
+              Lf >= 0 && If && Yt.setUint32(If.position + tf, Yt.getUint32(If.position + tf) + Lf), Vt += 6 * ff.length, Vt > At && Kf(Vt), nf.offset = Vt;
+              let Ef = function(ff, tf) {
+                let If, bf = 6 * tf.length,
+                  ef = ff.length - bf;
+                for (; If = tf.pop();) {
+                  let tf = If.offset,
+                    Lf = If.id;
+                  ff.copyWithin(tf + bf, tf, ef), bf -= 6;
+                  let nf = tf + bf;
+                  ff[nf++] = 214, ff[nf++] = 105, ff[nf++] = Lf >> 24, ff[nf++] = Lf >> 16 & 255, ff[nf++] = Lf >> 8 & 255, ff[nf++] = 255 & Lf, ef = tf
                 }
-                return rr
-              }(FW.subarray(Wr, wW), rr);
-              return xr = null, dr
+                return ff
+              }(Bt.subarray(tf, Vt), ff);
+              return ef = null, Ef
             }
-            return Zr.offset = wW, Vr & yW ? (FW.start = Wr, FW.end = wW, FW) : FW.subarray(Wr, wW)
-          } catch (mo) {
-            throw Rr = mo, mo
+            return nf.offset = Vt, Lf & Ht ? (Bt.start = tf, Bt.end = Vt, Bt) : Bt.subarray(tf, Vt)
+          } catch (nI) {
+            throw af = nI, nI
           } finally {
-            if (mr && (zr(), or && Zr.saveStructures)) {
-              let or = mr.sharedLength || 0,
-                xr = FW.subarray(Wr, wW),
-                dr = vW(mr, Zr);
-              if (!Rr) return !1 === Zr.saveStructures(dr, dr.isCompatible) ? Zr.pack(rr, Vr) : (Zr.lastNamedStructuresLength = or, FW.length > 1073741824 && (FW = null), xr)
+            if (bf && (wf(), If && nf.saveStructures)) {
+              let If = bf.sharedLength || 0,
+                ef = Bt.subarray(tf, Vt),
+                Ef = Zt(bf, nf);
+              if (!af) return !1 === nf.saveStructures(Ef, Ef.isCompatible) ? nf.pack(ff, Lf) : (nf.lastNamedStructuresLength = If, Bt.length > 1073741824 && (Bt = null), ef)
             }
-            FW.length > 1073741824 && (FW = null), Vr & iW && (wW = Wr)
+            Bt.length > 1073741824 && (Bt = null), Lf & fI && (Vt = tf)
           }
         };
-        const zr = () => {
-            Ur < 10 && Ur++;
-            let rr = mr.sharedLength || 0;
-            if (mr.length > rr && !dr && (mr.length = rr), Nr > 1e4) mr.transitions = null, Ur = 0, Nr = 0, Br.length > 0 && (Br = []);
-            else if (Br.length > 0 && !dr) {
-              for (let rr = 0, Wr = Br.length; rr < Wr; rr++) Br[rr][hW] = 0;
-              Br = []
+        const wf = () => {
+            Cf < 10 && Cf++;
+            let ff = bf.sharedLength || 0;
+            if (bf.length > ff && !Ef && (bf.length = ff), of > 1e4) bf.transitions = null, Cf = 0, of = 0, Xf.length > 0 && (Xf = []);
+            else if (Xf.length > 0 && !Ef) {
+              for (let ff = 0, tf = Xf.length; ff < tf; ff++) Xf[ff][Pt] = 0;
+              Xf = []
             }
           },
-          Dr = rr => {
-            var Wr = rr.length;
-            Wr < 16 ? FW[wW++] = 144 | Wr : Wr < 65536 ? (FW[wW++] = 220, FW[wW++] = Wr >> 8, FW[wW++] = 255 & Wr) : (FW[wW++] = 221, CW.setUint32(wW, Wr), wW += 4);
-            for (let or = 0; or < Wr; or++) pr(rr[or])
+          Uf = ff => {
+            var tf = ff.length;
+            tf < 16 ? Bt[Vt++] = 144 | tf : tf < 65536 ? (Bt[Vt++] = 220, Bt[Vt++] = tf >> 8, Bt[Vt++] = 255 & tf) : (Bt[Vt++] = 221, Yt.setUint32(Vt, tf), Vt += 4);
+            for (let If = 0; If < tf; If++) Jf(ff[If])
           },
-          pr = rr => {
-            wW > AW && (FW = Fr(wW));
-            var or, mr = typeof rr;
-            if ("string" === mr) {
-              let mr, xr = rr.length;
-              if (OW && xr >= 4 && xr < 4096) {
-                if ((OW.size += xr) > 21760) {
-                  let rr, or, mr = (OW[0] ? 3 * OW[0].length + OW[1].length : 0) + 10;
-                  wW + mr > AW && (FW = Fr(wW + mr)), OW.position ? (or = OW, FW[wW] = 200, wW += 3, FW[wW++] = 98, rr = wW - Wr, wW += 4, eW(Wr, pr, 0), CW.setUint16(rr + Wr - 3, wW - Wr - rr)) : (FW[wW++] = 214, FW[wW++] = 98, rr = wW - Wr, wW += 4), OW = ["", ""], OW.previous = or, OW.size = 0, OW.position = rr
+          Jf = ff => {
+            Vt > At && (Bt = Kf(Vt));
+            var If, bf = typeof ff;
+            if ("string" === bf) {
+              let bf, ef = ff.length;
+              if (jt && ef >= 4 && ef < 4096) {
+                if ((jt.size += ef) > 21760) {
+                  let ff, If, bf = (jt[0] ? 3 * jt[0].length + jt[1].length : 0) + 10;
+                  Vt + bf > At && (Bt = Kf(Vt + bf)), jt.position ? (If = jt, Bt[Vt] = 200, Vt += 3, Bt[Vt++] = 98, ff = Vt - tf, Vt += 4, Nt(tf, Jf, 0), Yt.setUint16(ff + tf - 3, Vt - tf - ff)) : (Bt[Vt++] = 214, Bt[Vt++] = 98, ff = Vt - tf, Vt += 4), jt = ["", ""], jt.previous = If, jt.size = 0, jt.position = ff
                 }
-                let or = kW.test(rr);
-                return OW[or ? 0 : 1] += rr, FW[wW++] = 193, void pr(or ? -xr : xr)
+                let If = Rt.test(ff);
+                return jt[If ? 0 : 1] += ff, Bt[Vt++] = 193, void Jf(If ? -ef : ef)
               }
-              mr = xr < 32 ? 1 : xr < 256 ? 2 : xr < 65536 ? 3 : 5;
-              let Zr = 3 * xr;
-              if (wW + Zr > AW && (FW = Fr(wW + Zr)), xr < 64 || !Vr) {
-                let Wr, Vr, Zr, dr = wW + mr;
-                for (Wr = 0; Wr < xr; Wr++) Vr = rr.charCodeAt(Wr), Vr < 128 ? FW[dr++] = Vr : Vr < 2048 ? (FW[dr++] = Vr >> 6 | 192, FW[dr++] = 63 & Vr | 128) : 55296 === (64512 & Vr) && 56320 === (64512 & (Zr = rr.charCodeAt(Wr + 1))) ? (Vr = 65536 + ((1023 & Vr) << 10) + (1023 & Zr), Wr++, FW[dr++] = Vr >> 18 | 240, FW[dr++] = Vr >> 12 & 63 | 128, FW[dr++] = Vr >> 6 & 63 | 128, FW[dr++] = 63 & Vr | 128) : (FW[dr++] = Vr >> 12 | 224, FW[dr++] = Vr >> 6 & 63 | 128, FW[dr++] = 63 & Vr | 128);
-                or = dr - wW - mr
-              } else or = Vr(rr, wW + mr);
-              or < 32 ? FW[wW++] = 160 | or : or < 256 ? (mr < 2 && FW.copyWithin(wW + 2, wW + 1, wW + 1 + or), FW[wW++] = 217, FW[wW++] = or) : or < 65536 ? (mr < 3 && FW.copyWithin(wW + 3, wW + 2, wW + 2 + or), FW[wW++] = 218, FW[wW++] = or >> 8, FW[wW++] = 255 & or) : (mr < 5 && FW.copyWithin(wW + 5, wW + 3, wW + 3 + or), FW[wW++] = 219, CW.setUint32(wW, or), wW += 4), wW += or
-            } else if ("number" === mr)
-              if (rr >>> 0 === rr) rr < 32 || rr < 128 && !1 === this.useRecords || rr < 64 && !this.randomAccessStructure ? FW[wW++] = rr : rr < 256 ? (FW[wW++] = 204, FW[wW++] = rr) : rr < 65536 ? (FW[wW++] = 205, FW[wW++] = rr >> 8, FW[wW++] = 255 & rr) : (FW[wW++] = 206, CW.setUint32(wW, rr), wW += 4);
-              else if ((rr | 0) === rr) rr >= -32 ? FW[wW++] = 256 + rr : rr >= -128 ? (FW[wW++] = 208, FW[wW++] = rr + 256) : rr >= -32768 ? (FW[wW++] = 209, CW.setInt16(wW, rr), wW += 2) : (FW[wW++] = 210, CW.setInt32(wW, rr), wW += 4);
+              bf = ef < 32 ? 1 : ef < 256 ? 2 : ef < 65536 ? 3 : 5;
+              let nf = 3 * ef;
+              if (Vt + nf > At && (Bt = Kf(Vt + nf)), ef < 64 || !Lf) {
+                let tf, Lf, nf, Ef = Vt + bf;
+                for (tf = 0; tf < ef; tf++) Lf = ff.charCodeAt(tf), Lf < 128 ? Bt[Ef++] = Lf : Lf < 2048 ? (Bt[Ef++] = Lf >> 6 | 192, Bt[Ef++] = 63 & Lf | 128) : 55296 === (64512 & Lf) && 56320 === (64512 & (nf = ff.charCodeAt(tf + 1))) ? (Lf = 65536 + ((1023 & Lf) << 10) + (1023 & nf), tf++, Bt[Ef++] = Lf >> 18 | 240, Bt[Ef++] = Lf >> 12 & 63 | 128, Bt[Ef++] = Lf >> 6 & 63 | 128, Bt[Ef++] = 63 & Lf | 128) : (Bt[Ef++] = Lf >> 12 | 224, Bt[Ef++] = Lf >> 6 & 63 | 128, Bt[Ef++] = 63 & Lf | 128);
+                If = Ef - Vt - bf
+              } else If = Lf(ff, Vt + bf);
+              If < 32 ? Bt[Vt++] = 160 | If : If < 256 ? (bf < 2 && Bt.copyWithin(Vt + 2, Vt + 1, Vt + 1 + If), Bt[Vt++] = 217, Bt[Vt++] = If) : If < 65536 ? (bf < 3 && Bt.copyWithin(Vt + 3, Vt + 2, Vt + 2 + If), Bt[Vt++] = 218, Bt[Vt++] = If >> 8, Bt[Vt++] = 255 & If) : (bf < 5 && Bt.copyWithin(Vt + 5, Vt + 3, Vt + 3 + If), Bt[Vt++] = 219, Yt.setUint32(Vt, If), Vt += 4), Vt += If
+            } else if ("number" === bf)
+              if (ff >>> 0 === ff) ff < 32 || ff < 128 && !1 === this.useRecords || ff < 64 && !this.randomAccessStructure ? Bt[Vt++] = ff : ff < 256 ? (Bt[Vt++] = 204, Bt[Vt++] = ff) : ff < 65536 ? (Bt[Vt++] = 205, Bt[Vt++] = ff >> 8, Bt[Vt++] = 255 & ff) : (Bt[Vt++] = 206, Yt.setUint32(Vt, ff), Vt += 4);
+              else if ((ff | 0) === ff) ff >= -32 ? Bt[Vt++] = 256 + ff : ff >= -128 ? (Bt[Vt++] = 208, Bt[Vt++] = ff + 256) : ff >= -32768 ? (Bt[Vt++] = 209, Yt.setInt16(Vt, ff), Vt += 2) : (Bt[Vt++] = 210, Yt.setInt32(Vt, ff), Vt += 4);
             else {
-              let Wr;
-              if ((Wr = this.useFloat32) > 0 && rr < 4294967296 && rr >= -2147483648) {
-                let or;
-                if (FW[wW++] = 202, CW.setFloat32(wW, rr), Wr < 4 || ((or = rr * dW[(127 & FW[wW]) << 1 | FW[wW + 1] >> 7]) | 0) === or) return void(wW += 4);
-                wW--
+              let tf;
+              if ((tf = this.useFloat32) > 0 && ff < 4294967296 && ff >= -2147483648) {
+                let If;
+                if (Bt[Vt++] = 202, Yt.setFloat32(Vt, ff), tf < 4 || ((If = ff * ct[(127 & Bt[Vt]) << 1 | Bt[Vt + 1] >> 7]) | 0) === If) return void(Vt += 4);
+                Vt--
               }
-              FW[wW++] = 203, CW.setFloat64(wW, rr), wW += 8
-            } else if ("object" === mr || "function" === mr)
-              if (rr) {
-                if (xr) {
-                  let or = xr.get(rr);
-                  if (or) {
-                    if (!or.id) {
-                      let rr = xr.idsToInsert || (xr.idsToInsert = []);
-                      or.id = rr.push(or)
+              Bt[Vt++] = 203, Yt.setFloat64(Vt, ff), Vt += 8
+            } else if ("object" === bf || "function" === bf)
+              if (ff) {
+                if (ef) {
+                  let If = ef.get(ff);
+                  if (If) {
+                    if (!If.id) {
+                      let ff = ef.idsToInsert || (ef.idsToInsert = []);
+                      If.id = ff.push(If)
                     }
-                    return FW[wW++] = 214, FW[wW++] = 112, CW.setUint32(wW, or.id), void(wW += 4)
+                    return Bt[Vt++] = 214, Bt[Vt++] = 112, Yt.setUint32(Vt, If.id), void(Vt += 4)
                   }
-                  xr.set(rr, {
-                    offset: wW - Wr
+                  ef.set(ff, {
+                    offset: Vt - tf
                   })
                 }
-                let Vr = rr.constructor;
-                if (Vr === Object) Qr(rr);
-                else if (Vr === Array) Dr(rr);
-                else if (Vr === Map)
-                  if (this.mapAsEmptyObject) FW[wW++] = 128;
+                let Lf = ff.constructor;
+                if (Lf === Object) kf(ff);
+                else if (Lf === Array) Uf(ff);
+                else if (Lf === Map)
+                  if (this.mapAsEmptyObject) Bt[Vt++] = 128;
                   else {
-                    (or = rr.size) < 16 ? FW[wW++] = 128 | or : or < 65536 ? (FW[wW++] = 222, FW[wW++] = or >> 8, FW[wW++] = 255 & or) : (FW[wW++] = 223, CW.setUint32(wW, or), wW += 4);
-                    for (let [Wr, or] of rr) pr(Wr), pr(or)
+                    (If = ff.size) < 16 ? Bt[Vt++] = 128 | If : If < 65536 ? (Bt[Vt++] = 222, Bt[Vt++] = If >> 8, Bt[Vt++] = 255 & If) : (Bt[Vt++] = 223, Yt.setUint32(Vt, If), Vt += 4);
+                    for (let [tf, If] of ff) Jf(tf), Jf(If)
                   }
                 else {
-                  for (let Wr = 0, or = NW.length; Wr < or; Wr++) {
-                    if (rr instanceof UW[Wr]) {
-                      let or = NW[Wr];
-                      if (or.write) {
-                        or.type && (FW[wW++] = 212, FW[wW++] = or.type, FW[wW++] = 0);
-                        let Wr = or.write.call(this, rr);
-                        return void(Wr === rr ? Array.isArray(rr) ? Dr(rr) : Qr(rr) : pr(Wr))
+                  for (let tf = 0, If = wt.length; tf < If; tf++) {
+                    if (ff instanceof Ut[tf]) {
+                      let If = wt[tf];
+                      if (If.write) {
+                        If.type && (Bt[Vt++] = 212, Bt[Vt++] = If.type, Bt[Vt++] = 0);
+                        let tf = If.write.call(this, ff);
+                        return void(tf === ff ? Array.isArray(ff) ? Uf(ff) : kf(ff) : Jf(tf))
                       }
-                      let mr, xr = FW,
-                        Vr = CW,
-                        Zr = wW;
-                      FW = null;
+                      let bf, ef = Bt,
+                        Lf = Yt,
+                        nf = Vt;
+                      Bt = null;
                       try {
-                        mr = or.pack.call(this, rr, (rr => (FW = xr, xr = null, wW += rr, wW > AW && Fr(wW), {
-                          target: FW,
-                          targetView: CW,
-                          position: wW - rr
-                        })), pr)
+                        bf = If.pack.call(this, ff, (ff => (Bt = ef, ef = null, Vt += ff, Vt > At && Kf(Vt), {
+                          target: Bt,
+                          targetView: Yt,
+                          position: Vt - ff
+                        })), Jf)
                       } finally {
-                        xr && (FW = xr, CW = Vr, wW = Zr, AW = FW.length - 10)
+                        ef && (Bt = ef, Yt = Lf, Vt = nf, At = Bt.length - 10)
                       }
-                      return void(mr && (mr.length + wW > AW && Fr(mr.length + wW), wW = tW(mr, FW, wW, or.type)))
+                      return void(bf && (bf.length + Vt > At && Kf(bf.length + Vt), Vt = vt(bf, Bt, Vt, If.type)))
                     }
                   }
-                  if (Array.isArray(rr)) Dr(rr);
+                  if (Array.isArray(ff)) Uf(ff);
                   else {
-                    if (rr.toJSON) {
-                      const Wr = rr.toJSON();
-                      if (Wr !== rr) return pr(Wr)
+                    if (ff.toJSON) {
+                      const tf = ff.toJSON();
+                      if (tf !== ff) return Jf(tf)
                     }
-                    if ("function" === mr) return pr(this.writeFunction && this.writeFunction(rr));
-                    Qr(rr)
+                    if ("function" === bf) return Jf(this.writeFunction && this.writeFunction(ff));
+                    kf(ff)
                   }
                 }
-              } else FW[wW++] = 192;
-            else if ("boolean" === mr) FW[wW++] = rr ? 195 : 194;
-            else if ("bigint" === mr) {
-              if (rr < BigInt(1) << BigInt(63) && rr >= -(BigInt(1) << BigInt(63))) FW[wW++] = 211, CW.setBigInt64(wW, rr);
-              else if (rr < BigInt(1) << BigInt(64) && rr > 0) FW[wW++] = 207, CW.setBigUint64(wW, rr);
+              } else Bt[Vt++] = 192;
+            else if ("boolean" === bf) Bt[Vt++] = ff ? 195 : 194;
+            else if ("bigint" === bf) {
+              if (ff < BigInt(1) << BigInt(63) && ff >= -(BigInt(1) << BigInt(63))) Bt[Vt++] = 211, Yt.setBigInt64(Vt, ff);
+              else if (ff < BigInt(1) << BigInt(64) && ff > 0) Bt[Vt++] = 207, Yt.setBigUint64(Vt, ff);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return pr(rr.toString());
-                  if (this.useBigIntExtension && rr < BigInt(2) ** BigInt(1023) && rr > -(BigInt(2) ** BigInt(1023))) {
-                    FW[wW++] = 199, wW++, FW[wW++] = 66;
-                    let Wr, or = [];
+                  if (this.largeBigIntToString) return Jf(ff.toString());
+                  if (this.useBigIntExtension && ff < BigInt(2) ** BigInt(1023) && ff > -(BigInt(2) ** BigInt(1023))) {
+                    Bt[Vt++] = 199, Vt++, Bt[Vt++] = 66;
+                    let tf, If = [];
                     do {
-                      let mr = rr & BigInt(255);
-                      Wr = (mr & BigInt(128)) === (rr < BigInt(0) ? BigInt(128) : BigInt(0)), or.push(mr), rr >>= BigInt(8)
-                    } while (rr !== BigInt(0) && rr !== BigInt(-1) || !Wr);
-                    FW[wW - 2] = or.length;
-                    for (let rr = or.length; rr > 0;) FW[wW++] = Number(or[--rr]);
+                      let bf = ff & BigInt(255);
+                      tf = (bf & BigInt(128)) === (ff < BigInt(0) ? BigInt(128) : BigInt(0)), If.push(bf), ff >>= BigInt(8)
+                    } while (ff !== BigInt(0) && ff !== BigInt(-1) || !tf);
+                    Bt[Vt - 2] = If.length;
+                    for (let ff = If.length; ff > 0;) Bt[Vt++] = Number(If[--ff]);
                     return
                   }
-                  throw new RangeError(rr + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(ff + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                FW[wW++] = 203, CW.setFloat64(wW, Number(rr))
+                Bt[Vt++] = 203, Yt.setFloat64(Vt, Number(ff))
               }
-              wW += 8
+              Vt += 8
             } else {
-              if ("undefined" !== mr) throw new Error("Unknown type: " + mr);
-              this.encodeUndefinedAsNil ? FW[wW++] = 192 : (FW[wW++] = 212, FW[wW++] = 0, FW[wW++] = 0)
+              if ("undefined" !== bf) throw new Error("Unknown type: " + bf);
+              this.encodeUndefinedAsNil ? Bt[Vt++] = 192 : (Bt[Vt++] = 212, Bt[Vt++] = 0, Bt[Vt++] = 0)
             }
           },
-          Kr = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? rr => {
-            let Wr;
+          rf = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? ff => {
+            let tf;
             if (this.skipValues) {
-              Wr = [];
-              for (let or in rr) "function" === typeof rr.hasOwnProperty && !rr.hasOwnProperty(or) || this.skipValues.includes(rr[or]) || Wr.push(or)
-            } else Wr = Object.keys(rr);
-            let or, mr = Wr.length;
-            if (mr < 16 ? FW[wW++] = 128 | mr : mr < 65536 ? (FW[wW++] = 222, FW[wW++] = mr >> 8, FW[wW++] = 255 & mr) : (FW[wW++] = 223, CW.setUint32(wW, mr), wW += 4), this.coercibleKeyAsNumber)
-              for (let xr = 0; xr < mr; xr++) {
-                or = Wr[xr];
-                let mr = Number(or);
-                pr(isNaN(mr) ? or : mr), pr(rr[or])
+              tf = [];
+              for (let If in ff) "function" === typeof ff.hasOwnProperty && !ff.hasOwnProperty(If) || this.skipValues.includes(ff[If]) || tf.push(If)
+            } else tf = Object.keys(ff);
+            let If, bf = tf.length;
+            if (bf < 16 ? Bt[Vt++] = 128 | bf : bf < 65536 ? (Bt[Vt++] = 222, Bt[Vt++] = bf >> 8, Bt[Vt++] = 255 & bf) : (Bt[Vt++] = 223, Yt.setUint32(Vt, bf), Vt += 4), this.coercibleKeyAsNumber)
+              for (let ef = 0; ef < bf; ef++) {
+                If = tf[ef];
+                let bf = Number(If);
+                Jf(isNaN(bf) ? If : bf), Jf(ff[If])
               } else
-                for (let xr = 0; xr < mr; xr++) pr(or = Wr[xr]), pr(rr[or])
-          } : rr => {
-            FW[wW++] = 222;
-            let or = wW - Wr;
-            wW += 2;
-            let mr = 0;
-            for (let Wr in rr)("function" !== typeof rr.hasOwnProperty || rr.hasOwnProperty(Wr)) && (pr(Wr), pr(rr[Wr]), mr++);
-            if (mr > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            FW[or++ + Wr] = mr >> 8, FW[or + Wr] = 255 & mr
+                for (let ef = 0; ef < bf; ef++) Jf(If = tf[ef]), Jf(ff[If])
+          } : ff => {
+            Bt[Vt++] = 222;
+            let If = Vt - tf;
+            Vt += 2;
+            let bf = 0;
+            for (let tf in ff)("function" !== typeof ff.hasOwnProperty || ff.hasOwnProperty(tf)) && (Jf(tf), Jf(ff[tf]), bf++);
+            if (bf > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            Bt[If++ + tf] = bf >> 8, Bt[If + tf] = 255 & bf
           },
-          Lr = !1 === this.useRecords ? Kr : rr.progressiveRecords && !nr ? rr => {
-            let or, xr, Vr = mr.transitions || (mr.transitions = Object.create(null)),
-              Zr = wW++ - Wr;
-            for (let dr in rr)
-              if ("function" !== typeof rr.hasOwnProperty || rr.hasOwnProperty(dr)) {
-                if (or = Vr[dr], or) Vr = or;
+          Tf = !1 === this.useRecords ? rf : ff.progressiveRecords && !Df ? ff => {
+            let If, ef, Lf = bf.transitions || (bf.transitions = Object.create(null)),
+              nf = Vt++ - tf;
+            for (let Ef in ff)
+              if ("function" !== typeof ff.hasOwnProperty || ff.hasOwnProperty(Ef)) {
+                if (If = Lf[Ef], If) Lf = If;
                 else {
-                  let Rr = Object.keys(rr),
-                    gr = Vr;
-                  Vr = mr.transitions;
-                  let Xr = 0;
-                  for (let rr = 0, Wr = Rr.length; rr < Wr; rr++) {
-                    let Wr = Rr[rr];
-                    or = Vr[Wr], or || (or = Vr[Wr] = Object.create(null), Xr++), Vr = or
+                  let af = Object.keys(ff),
+                    df = Lf;
+                  Lf = bf.transitions;
+                  let sf = 0;
+                  for (let ff = 0, tf = af.length; ff < tf; ff++) {
+                    let tf = af[ff];
+                    If = Lf[tf], If || (If = Lf[tf] = Object.create(null), sf++), Lf = If
                   }
-                  Zr + Wr + 1 == wW ? (wW--, ar(Vr, Rr, Xr)) : Cr(Vr, Rr, Zr, Xr), xr = !0, Vr = gr[dr]
+                  nf + tf + 1 == Vt ? (Vt--, lf(Lf, af, sf)) : Bf(Lf, af, nf, sf), ef = !0, Lf = df[Ef]
                 }
-                pr(rr[dr])
-              } if (!xr) {
-              let or = Vr[hW];
-              or ? FW[Zr + Wr] = or : Cr(Vr, Object.keys(rr), Zr, 0)
+                Jf(ff[Ef])
+              } if (!ef) {
+              let If = Lf[Pt];
+              If ? Bt[nf + tf] = If : Bf(Lf, Object.keys(ff), nf, 0)
             }
-          } : rr => {
-            let Wr, or = mr.transitions || (mr.transitions = Object.create(null)),
-              xr = 0;
-            for (let mr in rr)("function" !== typeof rr.hasOwnProperty || rr.hasOwnProperty(mr)) && (Wr = or[mr], Wr || (Wr = or[mr] = Object.create(null), xr++), or = Wr);
-            let Vr = or[hW];
-            Vr ? Vr >= 96 && nr ? (FW[wW++] = 96 + (31 & (Vr -= 96)), FW[wW++] = Vr >> 5) : FW[wW++] = Vr : ar(or, or.__keys__ || Object.keys(rr), xr);
-            for (let mr in rr)("function" !== typeof rr.hasOwnProperty || rr.hasOwnProperty(mr)) && pr(rr[mr])
+          } : ff => {
+            let tf, If = bf.transitions || (bf.transitions = Object.create(null)),
+              ef = 0;
+            for (let bf in ff)("function" !== typeof ff.hasOwnProperty || ff.hasOwnProperty(bf)) && (tf = If[bf], tf || (tf = If[bf] = Object.create(null), ef++), If = tf);
+            let Lf = If[Pt];
+            Lf ? Lf >= 96 && Df ? (Bt[Vt++] = 96 + (31 & (Lf -= 96)), Bt[Vt++] = Lf >> 5) : Bt[Vt++] = Lf : lf(If, If.__keys__ || Object.keys(ff), ef);
+            for (let bf in ff)("function" !== typeof ff.hasOwnProperty || ff.hasOwnProperty(bf)) && Jf(ff[bf])
           },
-          lr = "function" == typeof this.useRecords && this.useRecords,
-          Qr = lr ? rr => {
-            lr(rr) ? Lr(rr) : Kr(rr)
-          } : Lr,
-          Fr = rr => {
-            let or;
-            if (rr > 16777216) {
-              if (rr - Wr > QW) throw new Error("Packed buffer would be larger than maximum buffer size");
-              or = Math.min(QW, 4096 * Math.round(Math.max((rr - Wr) * (rr > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else or = 1 + (Math.max(rr - Wr << 2, FW.length - 1) >> 12) << 12;
-            let mr = new LW(or);
-            return CW = mr.dataView || (mr.dataView = new DataView(mr.buffer, 0, or)), rr = Math.min(rr, FW.length), FW.copy ? FW.copy(mr, 0, Wr, rr) : mr.set(FW.slice(Wr, rr)), wW -= Wr, Wr = 0, AW = mr.length - 10, FW = mr
+          Of = "function" == typeof this.useRecords && this.useRecords,
+          kf = Of ? ff => {
+            Of(ff) ? Tf(ff) : rf(ff)
+          } : Tf,
+          Kf = ff => {
+            let If;
+            if (ff > 16777216) {
+              if (ff - tf > lt) throw new Error("Packed buffer would be larger than maximum buffer size");
+              If = Math.min(lt, 4096 * Math.round(Math.max((ff - tf) * (ff > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else If = 1 + (Math.max(ff - tf << 2, Bt.length - 1) >> 12) << 12;
+            let bf = new kt(If);
+            return Yt = bf.dataView || (bf.dataView = new DataView(bf.buffer, 0, If)), ff = Math.min(ff, Bt.length), Bt.copy ? Bt.copy(bf, 0, tf, ff) : bf.set(Bt.slice(tf, ff)), Vt -= tf, tf = 0, At = bf.length - 10, Bt = bf
           },
-          ar = (rr, Wr, xr) => {
-            let Vr = mr.nextId;
-            Vr || (Vr = 64), Vr < Sr && this.shouldShareStructure && !this.shouldShareStructure(Wr) ? (Vr = mr.nextOwnId, Vr < Er || (Vr = Sr), mr.nextOwnId = Vr + 1) : (Vr >= Er && (Vr = Sr), mr.nextId = Vr + 1);
-            let Zr = Wr.highByte = Vr >= 96 && nr ? Vr - 96 >> 5 : -1;
-            rr[hW] = Vr, rr.__keys__ = Wr, mr[Vr - 64] = Wr, Vr < Sr ? (Wr.isShared = !0, mr.sharedLength = Vr - 63, or = !0, Zr >= 0 ? (FW[wW++] = 96 + (31 & Vr), FW[wW++] = Zr) : FW[wW++] = Vr) : (Zr >= 0 ? (FW[wW++] = 213, FW[wW++] = 114, FW[wW++] = 96 + (31 & Vr), FW[wW++] = Zr) : (FW[wW++] = 212, FW[wW++] = 114, FW[wW++] = Vr), xr && (Nr += Ur * xr), Br.length >= Xr && (Br.shift()[hW] = 0), Br.push(rr), pr(Wr))
+          lf = (ff, tf, ef) => {
+            let Lf = bf.nextId;
+            Lf || (Lf = 64), Lf < zf && this.shouldShareStructure && !this.shouldShareStructure(tf) ? (Lf = bf.nextOwnId, Lf < uf || (Lf = zf), bf.nextOwnId = Lf + 1) : (Lf >= uf && (Lf = zf), bf.nextId = Lf + 1);
+            let nf = tf.highByte = Lf >= 96 && Df ? Lf - 96 >> 5 : -1;
+            ff[Pt] = Lf, ff.__keys__ = tf, bf[Lf - 64] = tf, Lf < zf ? (tf.isShared = !0, bf.sharedLength = Lf - 63, If = !0, nf >= 0 ? (Bt[Vt++] = 96 + (31 & Lf), Bt[Vt++] = nf) : Bt[Vt++] = Lf) : (nf >= 0 ? (Bt[Vt++] = 213, Bt[Vt++] = 114, Bt[Vt++] = 96 + (31 & Lf), Bt[Vt++] = nf) : (Bt[Vt++] = 212, Bt[Vt++] = 114, Bt[Vt++] = Lf), ef && (of += Cf * ef), Xf.length >= sf && (Xf.shift()[Pt] = 0), Xf.push(ff), Jf(tf))
           },
-          Cr = (rr, or, mr, xr) => {
-            let Vr = FW,
-              Zr = wW,
-              dr = AW,
-              Rr = Wr;
-            FW = aW, wW = 0, Wr = 0, FW || (aW = FW = new LW(8192)), AW = FW.length - 10, ar(rr, or, xr), aW = FW;
-            let gr = wW;
-            if (FW = Vr, wW = Zr, AW = dr, Wr = Rr, gr > 1) {
-              let rr = wW + gr - 1;
-              rr > AW && Fr(rr);
-              let or = mr + Wr;
-              FW.copyWithin(or + gr, or + 1, wW), FW.set(aW.slice(0, gr), or), wW = rr
-            } else FW[mr + Wr] = aW[0]
+          Bf = (ff, If, bf, ef) => {
+            let Lf = Bt,
+              nf = Vt,
+              Ef = At,
+              af = tf;
+            Bt = Qt, Vt = 0, tf = 0, Bt || (Qt = Bt = new kt(8192)), At = Bt.length - 10, lf(ff, If, ef), Qt = Bt;
+            let df = Vt;
+            if (Bt = Lf, Vt = nf, At = Ef, tf = af, df > 1) {
+              let ff = Vt + df - 1;
+              ff > At && Kf(ff);
+              let If = bf + tf;
+              Bt.copyWithin(If + df, If + 1, Vt), Bt.set(Qt.slice(0, df), If), Vt = ff
+            } else Bt[bf + tf] = Qt[0]
           },
-          Ar = rr => {
-            let xr = fW(rr, FW, Wr, wW, mr, Fr, ((rr, Wr, mr) => {
-              if (mr) return or = !0;
-              wW = Wr;
-              let xr = FW;
-              return pr(rr), zr(), xr !== FW ? {
-                position: wW,
-                targetView: CW,
-                target: FW
-              } : wW
+          Qf = ff => {
+            let ef = St(ff, Bt, tf, Vt, bf, Kf, ((ff, tf, bf) => {
+              if (bf) return If = !0;
+              Vt = tf;
+              let ef = Bt;
+              return Jf(ff), wf(), ef !== Bt ? {
+                position: Vt,
+                targetView: Yt,
+                target: Bt
+              } : Vt
             }), this);
-            if (0 === xr) return Qr(rr);
-            wW = xr
+            if (0 === ef) return kf(ff);
+            Vt = ef
           }
       }
-      useBuffer(rr) {
-        FW = rr, CW = FW.dataView || (FW.dataView = new DataView(FW.buffer, FW.byteOffset, FW.byteLength)), wW = 0
+      useBuffer(ff) {
+        Bt = ff, Yt = Bt.dataView || (Bt.dataView = new DataView(Bt.buffer, Bt.byteOffset, Bt.byteLength)), Vt = 0
       }
-      set position(rr) {
-        wW = rr
+      set position(ff) {
+        Vt = ff
       }
       get position() {
-        return wW
+        return Vt
       }
-      set buffer(rr) {
-        FW = rr
+      set buffer(ff) {
+        Bt = ff
       }
       get buffer() {
-        return FW
+        return Bt
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function bW(rr, Wr, or, mr) {
-      let xr = rr.byteLength;
-      if (xr + 1 < 256) {
+    function mt(ff, tf, If, bf) {
+      let ef = ff.byteLength;
+      if (ef + 1 < 256) {
         var {
-          target: Vr,
-          position: Zr
-        } = or(4 + xr);
-        Vr[Zr++] = 199, Vr[Zr++] = xr + 1
-      } else if (xr + 1 < 65536) {
+          target: Lf,
+          position: nf
+        } = If(4 + ef);
+        Lf[nf++] = 199, Lf[nf++] = ef + 1
+      } else if (ef + 1 < 65536) {
         var {
-          target: Vr,
-          position: Zr
-        } = or(5 + xr);
-        Vr[Zr++] = 200, Vr[Zr++] = xr + 1 >> 8, Vr[Zr++] = xr + 1 & 255
+          target: Lf,
+          position: nf
+        } = If(5 + ef);
+        Lf[nf++] = 200, Lf[nf++] = ef + 1 >> 8, Lf[nf++] = ef + 1 & 255
       } else {
         var {
-          target: Vr,
-          position: Zr,
-          targetView: dr
-        } = or(7 + xr);
-        Vr[Zr++] = 201, dr.setUint32(Zr, xr + 1), Zr += 4
+          target: Lf,
+          position: nf,
+          targetView: Ef
+        } = If(7 + ef);
+        Lf[nf++] = 201, Ef.setUint32(nf, ef + 1), nf += 4
       }
-      Vr[Zr++] = 116, Vr[Zr++] = Wr, rr.buffer || (rr = new Uint8Array(rr)), Vr.set(new Uint8Array(rr.buffer, rr.byteOffset, rr.byteLength), Zr)
+      Lf[nf++] = 116, Lf[nf++] = tf, ff.buffer || (ff = new Uint8Array(ff)), Lf.set(new Uint8Array(ff.buffer, ff.byteOffset, ff.byteLength), nf)
     }
 
-    function GW(rr, Wr) {
-      let or = rr.byteLength;
-      var mr, xr;
-      if (or < 256) {
+    function ht(ff, tf) {
+      let If = ff.byteLength;
+      var bf, ef;
+      if (If < 256) {
         var {
-          target: mr,
-          position: xr
-        } = Wr(or + 2);
-        mr[xr++] = 196, mr[xr++] = or
-      } else if (or < 65536) {
+          target: bf,
+          position: ef
+        } = tf(If + 2);
+        bf[ef++] = 196, bf[ef++] = If
+      } else if (If < 65536) {
         var {
-          target: mr,
-          position: xr
-        } = Wr(or + 3);
-        mr[xr++] = 197, mr[xr++] = or >> 8, mr[xr++] = 255 & or
+          target: bf,
+          position: ef
+        } = tf(If + 3);
+        bf[ef++] = 197, bf[ef++] = If >> 8, bf[ef++] = 255 & If
       } else {
         var {
-          target: mr,
-          position: xr,
-          targetView: Vr
-        } = Wr(or + 5);
-        mr[xr++] = 198, Vr.setUint32(xr, or), xr += 4
+          target: bf,
+          position: ef,
+          targetView: Lf
+        } = tf(If + 5);
+        bf[ef++] = 198, Lf.setUint32(ef, If), ef += 4
       }
-      mr.set(rr, xr)
+      bf.set(ff, ef)
     }
 
-    function tW(rr, Wr, or, mr) {
-      let xr = rr.length;
-      switch (xr) {
+    function vt(ff, tf, If, bf) {
+      let ef = ff.length;
+      switch (ef) {
         case 1:
-          Wr[or++] = 212;
+          tf[If++] = 212;
           break;
         case 2:
-          Wr[or++] = 213;
+          tf[If++] = 213;
           break;
         case 4:
-          Wr[or++] = 214;
+          tf[If++] = 214;
           break;
         case 8:
-          Wr[or++] = 215;
+          tf[If++] = 215;
           break;
         case 16:
-          Wr[or++] = 216;
+          tf[If++] = 216;
           break;
         default:
-          xr < 256 ? (Wr[or++] = 199, Wr[or++] = xr) : xr < 65536 ? (Wr[or++] = 200, Wr[or++] = xr >> 8, Wr[or++] = 255 & xr) : (Wr[or++] = 201, Wr[or++] = xr >> 24, Wr[or++] = xr >> 16 & 255, Wr[or++] = xr >> 8 & 255, Wr[or++] = 255 & xr)
+          ef < 256 ? (tf[If++] = 199, tf[If++] = ef) : ef < 65536 ? (tf[If++] = 200, tf[If++] = ef >> 8, tf[If++] = 255 & ef) : (tf[If++] = 201, tf[If++] = ef >> 24, tf[If++] = ef >> 16 & 255, tf[If++] = ef >> 8 & 255, tf[If++] = 255 & ef)
       }
-      return Wr[or++] = mr, Wr.set(rr, or), or += xr
+      return tf[If++] = bf, tf.set(ff, If), If += ef
     }
 
-    function eW(rr, Wr, or) {
-      if (OW.length > 0) {
-        CW.setUint32(OW.position + rr, wW + or - OW.position - rr), OW.stringsPosition = wW - rr;
-        let mr = OW;
-        OW = null, Wr(mr[0]), Wr(mr[1])
+    function Nt(ff, tf, If) {
+      if (jt.length > 0) {
+        Yt.setUint32(jt.position + ff, Vt + If - jt.position - ff), jt.stringsPosition = Vt - ff;
+        let bf = jt;
+        jt = null, tf(bf[0]), tf(bf[1])
       }
     }
 
-    function IW(rr) {
-      if (rr.Class) {
-        if (!rr.pack && !rr.write) throw new Error("Extension has no pack or write function");
-        if (rr.pack && !rr.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        UW.unshift(rr.Class), NW.unshift(rr)
-      }! function(rr) {
-        rr.unpack ? Dr[rr.type] = rr.unpack : Dr[rr.type] = rr
-      }(rr)
+    function Gt(ff) {
+      if (ff.Class) {
+        if (!ff.pack && !ff.write) throw new Error("Extension has no pack or write function");
+        if (ff.pack && !ff.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        Ut.unshift(ff.Class), wt.unshift(ff)
+      }! function(ff) {
+        ff.unpack ? Uf[ff.type] = ff.unpack : Uf[ff.type] = ff
+      }(ff)
     }
 
-    function vW(rr, Wr) {
-      return rr.isCompatible = rr => {
-        let or = !rr || (Wr.lastNamedStructuresLength || 0) === rr.length;
-        return or || Wr._mergeStructures(rr), or
-      }, rr
+    function Zt(ff, tf) {
+      return ff.isCompatible = ff => {
+        let If = !ff || (tf.lastNamedStructuresLength || 0) === ff.length;
+        return If || tf._mergeStructures(ff), If
+      }, ff
     }
-    UW = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, Kr], NW = [{
-      pack(rr, Wr, or) {
-        let mr = rr.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === rr.getMilliseconds()) && mr >= 0 && mr < 4294967296) {
+    Ut = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, rf], wt = [{
+      pack(ff, tf, If) {
+        let bf = ff.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === ff.getMilliseconds()) && bf >= 0 && bf < 4294967296) {
           let {
-            target: rr,
-            targetView: or,
-            position: xr
-          } = Wr(6);
-          rr[xr++] = 214, rr[xr++] = 255, or.setUint32(xr, mr)
-        } else if (mr > 0 && mr < 4294967296) {
+            target: ff,
+            targetView: If,
+            position: ef
+          } = tf(6);
+          ff[ef++] = 214, ff[ef++] = 255, If.setUint32(ef, bf)
+        } else if (bf > 0 && bf < 4294967296) {
           let {
-            target: or,
-            targetView: xr,
-            position: Vr
-          } = Wr(10);
-          or[Vr++] = 215, or[Vr++] = 255, xr.setUint32(Vr, 4e6 * rr.getMilliseconds() + (mr / 1e3 / 4294967296 | 0)), xr.setUint32(Vr + 4, mr)
-        } else if (isNaN(mr)) {
-          if (this.onInvalidDate) return Wr(0), or(this.onInvalidDate());
+            target: If,
+            targetView: ef,
+            position: Lf
+          } = tf(10);
+          If[Lf++] = 215, If[Lf++] = 255, ef.setUint32(Lf, 4e6 * ff.getMilliseconds() + (bf / 1e3 / 4294967296 | 0)), ef.setUint32(Lf + 4, bf)
+        } else if (isNaN(bf)) {
+          if (this.onInvalidDate) return tf(0), If(this.onInvalidDate());
           let {
-            target: rr,
-            targetView: mr,
-            position: xr
-          } = Wr(3);
-          rr[xr++] = 212, rr[xr++] = 255, rr[xr++] = 255
+            target: ff,
+            targetView: bf,
+            position: ef
+          } = tf(3);
+          ff[ef++] = 212, ff[ef++] = 255, ff[ef++] = 255
         } else {
           let {
-            target: or,
-            targetView: xr,
-            position: Vr
-          } = Wr(15);
-          or[Vr++] = 199, or[Vr++] = 12, or[Vr++] = 255, xr.setUint32(Vr, 1e6 * rr.getMilliseconds()), xr.setBigInt64(Vr + 4, BigInt(Math.floor(mr)))
+            target: If,
+            targetView: ef,
+            position: Lf
+          } = tf(15);
+          If[Lf++] = 199, If[Lf++] = 12, If[Lf++] = 255, ef.setUint32(Lf, 1e6 * ff.getMilliseconds()), ef.setBigInt64(Lf + 4, BigInt(Math.floor(bf)))
         }
       }
     }, {
-      pack(rr, Wr, or) {
-        if (this.setAsEmptyObject) return Wr(0), or({});
-        let mr = Array.from(rr),
+      pack(ff, tf, If) {
+        if (this.setAsEmptyObject) return tf(0), If({});
+        let bf = Array.from(ff),
           {
-            target: xr,
-            position: Vr
-          } = Wr(this.moreTypes ? 3 : 0);
-        this.moreTypes && (xr[Vr++] = 212, xr[Vr++] = 115, xr[Vr++] = 0), or(mr)
+            target: ef,
+            position: Lf
+          } = tf(this.moreTypes ? 3 : 0);
+        this.moreTypes && (ef[Lf++] = 212, ef[Lf++] = 115, ef[Lf++] = 0), If(bf)
       }
     }, {
-      pack(rr, Wr, or) {
+      pack(ff, tf, If) {
         let {
-          target: mr,
-          position: xr
-        } = Wr(this.moreTypes ? 3 : 0);
-        this.moreTypes && (mr[xr++] = 212, mr[xr++] = 101, mr[xr++] = 0), or([rr.name, rr.message, rr.cause])
+          target: bf,
+          position: ef
+        } = tf(this.moreTypes ? 3 : 0);
+        this.moreTypes && (bf[ef++] = 212, bf[ef++] = 101, bf[ef++] = 0), If([ff.name, ff.message, ff.cause])
       }
     }, {
-      pack(rr, Wr, or) {
+      pack(ff, tf, If) {
         let {
-          target: mr,
-          position: xr
-        } = Wr(this.moreTypes ? 3 : 0);
-        this.moreTypes && (mr[xr++] = 212, mr[xr++] = 120, mr[xr++] = 0), or([rr.source, rr.flags])
+          target: bf,
+          position: ef
+        } = tf(this.moreTypes ? 3 : 0);
+        this.moreTypes && (bf[ef++] = 212, bf[ef++] = 120, bf[ef++] = 0), If([ff.source, ff.flags])
       }
     }, {
-      pack(rr, Wr) {
-        this.moreTypes ? bW(rr, 16, Wr) : GW(KW ? Buffer.from(rr) : new Uint8Array(rr), Wr)
+      pack(ff, tf) {
+        this.moreTypes ? mt(ff, 16, tf) : ht(Ot ? Buffer.from(ff) : new Uint8Array(ff), tf)
       }
     }, {
-      pack(rr, Wr) {
-        let or = rr.constructor;
-        or !== lW && this.moreTypes ? bW(rr, oW.indexOf(or.name), Wr) : GW(rr, Wr)
+      pack(ff, tf) {
+        let If = ff.constructor;
+        If !== Kt && this.moreTypes ? mt(ff, et.indexOf(If.name), tf) : ht(ff, tf)
       }
     }, {
-      pack(rr, Wr) {
+      pack(ff, tf) {
         let {
-          target: or,
-          position: mr
-        } = Wr(1);
-        or[mr] = 193
+          target: If,
+          position: bf
+        } = tf(1);
+        If[bf] = 193
       }
     }];
-    let MW = new cW({
+    let xt = new yt({
       useRecords: !1
     });
-    const JW = MW.pack,
-      qW = MW.pack,
-      HW = cW,
+    const it = xt.pack,
+      Mt = xt.pack,
+      Wt = yt,
       {
-        NEVER: uW,
-        ALWAYS: TW,
-        DECIMAL_ROUND: YW,
-        DECIMAL_FIT: sW
-      } = EW,
-      yW = 512,
-      iW = 1024,
-      PW = 2048;
-    const jW = function(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!rr || "object" !== typeof rr) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const or = new Ar(Wr);
-        let mr;
-        const xr = rr => {
-          let Wr;
-          mr && (rr = Buffer.concat([mr, rr]), mr = void 0);
+        NEVER: qt,
+        ALWAYS: gt,
+        DECIMAL_ROUND: pt,
+        DECIMAL_FIT: Ft
+      } = ot,
+      Ht = 512,
+      fI = 1024,
+      tI = 2048;
+    const II = function(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!ff || "object" !== typeof ff) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const If = new Qf(tf);
+        let bf;
+        const ef = ff => {
+          let tf;
+          bf && (ff = Buffer.concat([bf, ff]), bf = void 0);
           try {
-            Wr = or.unpackMultiple(rr)
-          } catch (xr) {
-            if (!xr.incomplete) throw xr;
-            mr = rr.slice(xr.lastPosition), Wr = xr.values
+            tf = If.unpackMultiple(ff)
+          } catch (ef) {
+            if (!ef.incomplete) throw ef;
+            bf = ff.slice(ef.lastPosition), tf = ef.values
           }
-          return Wr
+          return tf
         };
-        return "function" === typeof rr[Symbol.iterator] ? function*() {
-          for (const Wr of rr) yield* xr(Wr)
-        }() : "function" === typeof rr[Symbol.asyncIterator] ? async function*() {
-          for await (const Wr of rr) yield* xr(Wr)
+        return "function" === typeof ff[Symbol.iterator] ? function*() {
+          for (const tf of ff) yield* ef(tf)
+        }() : "function" === typeof ff[Symbol.asyncIterator] ? async function*() {
+          for await (const tf of ff) yield* ef(tf)
         }(): void 0
       },
-      ro = function(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (rr && "object" === typeof rr) {
-          if ("function" === typeof rr[Symbol.iterator]) return function*(rr, Wr) {
-            const or = new cW(Wr);
-            for (const mr of rr) yield or.pack(mr)
-          }(rr, Wr);
-          if ("function" === typeof rr.then || "function" === typeof rr[Symbol.asyncIterator]) return async function*(rr, Wr) {
-            const or = new cW(Wr);
-            for await (const mr of rr) yield or.pack(mr)
-          }(rr, Wr);
+      bI = function(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (ff && "object" === typeof ff) {
+          if ("function" === typeof ff[Symbol.iterator]) return function*(ff, tf) {
+            const If = new yt(tf);
+            for (const bf of ff) yield If.pack(bf)
+          }(ff, tf);
+          if ("function" === typeof ff.then || "function" === typeof ff[Symbol.asyncIterator]) return async function*(ff, tf) {
+            const If = new yt(tf);
+            for await (const bf of ff) yield If.pack(bf)
+          }(ff, tf);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      Wo = !1,
-      oo = !0
+      eI = !1,
+      LI = !0
   },
-  11746: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      $changes: () => Nr,
-      $childType: () => Ur,
-      $decoder: () => Xr,
-      $deleteByIndex: () => Er,
-      $encoder: () => gr,
-      $filter: () => nr,
-      $getByIndex: () => Sr,
-      $numFields: () => Cr,
-      $refId: () => dr,
-      $track: () => Rr,
-      $values: () => Lr,
-      ArraySchema: () => xm,
-      Callbacks: () => Vx,
-      ChangeTree: () => ko,
-      CollectionSchema: () => dm,
-      Decoder: () => im,
-      Encoder: () => Tm,
-      FieldBuilder: () => Xm,
-      MapSchema: () => Zm,
-      Metadata: () => YW,
-      OPERATION: () => xr,
-      Reflection: () => Wx,
-      ReflectionField: () => jm,
-      ReflectionType: () => rx,
-      Root: () => hm,
-      Schema: () => Om,
-      SetSchema: () => Rm,
-      StateCallbackStrategy: () => xx,
-      StateView: () => em,
-      StreamSchema: () => gm,
-      TypeContext: () => vW,
-      createPool: () => dx,
-      decode: () => pW,
-      decodeKeyValueOperation: () => Po,
-      decodeSchemaOperation: () => io,
-      defineCustomTypes: () => QW,
-      defineTypes: () => Am,
-      deprecated: () => am,
-      dumpChanges: () => wm,
-      encode: () => WW,
-      encodeArray: () => vo,
-      encodeIndexedEntry: () => eo,
-      encodeKeyValueOperation: () => Io,
-      encodeMapEntry: () => to,
-      encodeSchemaOperation: () => Go,
-      pS: () => zm,
-      fullStateOnly: () => Lm,
-      getDecoderStateCallbacks: () => ox,
-      getEncodeDescriptor: () => ro,
-      getRawChangesCallback: () => mx,
-      isBuilder: () => nm,
-      patchOnly: () => Km,
-      registerType: () => lW,
-      schema: () => fm,
-      t: () => Nm,
-      type: () => lm,
-      unreliable: () => pm,
-      view: () => Dm
+  11758: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      $changes: () => of,
+      $childType: () => Cf,
+      $decoder: () => sf,
+      $deleteByIndex: () => uf,
+      $encoder: () => df,
+      $filter: () => Df,
+      $getByIndex: () => zf,
+      $numFields: () => Bf,
+      $refId: () => Ef,
+      $track: () => af,
+      $values: () => Tf,
+      ArraySchema: () => Lb,
+      Callbacks: () => Le,
+      ChangeTree: () => VI,
+      CollectionSchema: () => ab,
+      Decoder: () => pb,
+      Encoder: () => Mb,
+      FieldBuilder: () => sb,
+      MapSchema: () => Eb,
+      Metadata: () => pt,
+      OPERATION: () => ef,
+      Reflection: () => te,
+      ReflectionField: () => Hb,
+      ReflectionType: () => fe,
+      Root: () => jb,
+      Schema: () => Sb,
+      SetSchema: () => db,
+      StateCallbackStrategy: () => ee,
+      StateView: () => hb,
+      StreamSchema: () => cb,
+      TypeContext: () => Zt,
+      createPool: () => Ee,
+      decode: () => Tt,
+      decodeKeyValueOperation: () => HI,
+      decodeSchemaOperation: () => FI,
+      defineCustomTypes: () => lt,
+      defineTypes: () => Qb,
+      deprecated: () => lb,
+      dumpChanges: () => Ab,
+      encode: () => bt,
+      encodeArray: () => NI,
+      encodeIndexedEntry: () => hI,
+      encodeKeyValueOperation: () => vI,
+      encodeMapEntry: () => mI,
+      encodeSchemaOperation: () => yI,
+      XD: () => wb,
+      fullStateOnly: () => Tb,
+      getDecoderStateCallbacks: () => Ie,
+      getEncodeDescriptor: () => bI,
+      getRawChangesCallback: () => be,
+      isBuilder: () => Db,
+      patchOnly: () => rb,
+      registerType: () => Kt,
+      schema: () => Yb,
+      t: () => ob,
+      type: () => Ob,
+      unreliable: () => Jb,
+      view: () => Ub
     });
-    const mr = 255;
-    var xr;
+    const bf = 255;
+    var ef;
 
-    function Vr(rr) {
-      Object.defineProperty(rr, Symbol.metadata, {
+    function Lf(ff) {
+      Object.defineProperty(ff, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(rr) {
-      rr[rr.ADD = 128] = "ADD", rr[rr.REPLACE = 0] = "REPLACE", rr[rr.DELETE = 64] = "DELETE", rr[rr.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", rr[rr.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", rr[rr.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", rr[rr.CLEAR = 10] = "CLEAR", rr[rr.REVERSE = 15] = "REVERSE", rr[rr.MOVE = 32] = "MOVE", rr[rr.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", rr[rr.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(xr || (xr = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const Zr = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(ff) {
+      ff[ff.ADD = 128] = "ADD", ff[ff.REPLACE = 0] = "REPLACE", ff[ff.DELETE = 64] = "DELETE", ff[ff.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", ff[ff.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", ff[ff.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", ff[ff.CLEAR = 10] = "CLEAR", ff[ff.REVERSE = 15] = "REVERSE", ff[ff.MOVE = 32] = "MOVE", ff[ff.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", ff[ff.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(ef || (ef = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const nf = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const rr = "colyseus.symbolRegistry",
-        Wr = Zr[rr] || (Zr[rr] = Object.create(null));
-      Symbol.for = function(rr) {
-        return Wr[rr] || (Wr[rr] = Symbol(rr))
-      }, Symbol.keyFor = function(rr) {
-        for (const or in Wr)
-          if (Wr[or] === rr) return or
+      const ff = "colyseus.symbolRegistry",
+        tf = nf[ff] || (nf[ff] = Object.create(null));
+      Symbol.for = function(ff) {
+        return tf[ff] || (tf[ff] = Symbol(ff))
+      }, Symbol.keyFor = function(ff) {
+        for (const If in tf)
+          if (tf[If] === ff) return If
       }
     }
-    const dr = Symbol.for("$refId"),
-      Rr = "~track",
-      gr = "~encoder",
-      Xr = "~decoder",
-      nr = "~filter",
-      Sr = "~getByIndex",
-      Er = "~deleteByIndex",
-      Br = "~resyncPrune",
-      Nr = Symbol.for("$changes"),
-      Ur = Symbol.for("$childType"),
-      zr = Symbol.for("$proxyTarget"),
-      Dr = "~onEncodeEnd",
-      pr = "~reset",
-      Kr = "~onDecodeEnd",
-      Lr = Symbol.for("$values"),
-      lr = "~builder",
-      Qr = "~descriptors",
-      Fr = "~__encodeDescriptor",
-      ar = "~encoders",
-      Cr = "~__numFields",
-      Ar = "~__refTypeFieldIndexes",
-      fr = "~__viewFieldIndexes",
-      wr = "$__fieldIndexesByViewTag",
-      Or = "~__unreliableFieldIndexes",
-      kr = "~__patchOnlyFieldIndexes",
-      hr = "~__fullSyncSkipIndexes",
-      cr = "~__fullStateOnlyFieldIndexes",
-      br = "~__streamFieldIndexes",
-      Gr = "~__streamPriorities";
-    let tr;
+    const Ef = Symbol.for("$refId"),
+      af = "~track",
+      df = "~encoder",
+      sf = "~decoder",
+      Df = "~filter",
+      zf = "~getByIndex",
+      uf = "~deleteByIndex",
+      Xf = "~resyncPrune",
+      of = Symbol.for("$changes"),
+      Cf = Symbol.for("$childType"),
+      wf = Symbol.for("$proxyTarget"),
+      Uf = "~onEncodeEnd",
+      Jf = "~reset",
+      rf = "~onDecodeEnd",
+      Tf = Symbol.for("$values"),
+      Of = "~builder",
+      kf = "~descriptors",
+      Kf = "~__encodeDescriptor",
+      lf = "~encoders",
+      Bf = "~__numFields",
+      Qf = "~__refTypeFieldIndexes",
+      Yf = "~__viewFieldIndexes",
+      Af = "$__fieldIndexesByViewTag",
+      Sf = "~__unreliableFieldIndexes",
+      Vf = "~__patchOnlyFieldIndexes",
+      jf = "~__fullSyncSkipIndexes",
+      Rf = "~__fullStateOnlyFieldIndexes",
+      Pf = "~__streamFieldIndexes",
+      yf = "~__streamPriorities";
+    let mf;
     try {
-      tr = new TextEncoder
-    } catch (Rx) {}
-    const er = new ArrayBuffer(8),
-      Ir = new Int32Array(er),
-      vr = new Float32Array(er),
-      Mr = new Float64Array(er),
-      Jr = new BigInt64Array(er),
-      qr = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(rr, Wr) {
-        for (var or = 0, mr = 0, xr = 0, Vr = rr.length; xr < Vr; xr++)(or = rr.charCodeAt(xr)) < 128 ? mr += 1 : or < 2048 ? mr += 2 : or < 55296 || or >= 57344 ? mr += 3 : (xr++, mr += 4);
-        return mr
+      mf = new TextEncoder
+    } catch (ae) {}
+    const hf = new ArrayBuffer(8),
+      vf = new Int32Array(hf),
+      Nf = new Float32Array(hf),
+      Gf = new Float64Array(hf),
+      Zf = new BigInt64Array(hf),
+      xf = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(ff, tf) {
+        for (var If = 0, bf = 0, ef = 0, Lf = ff.length; ef < Lf; ef++)(If = ff.charCodeAt(ef)) < 128 ? bf += 1 : If < 2048 ? bf += 2 : If < 55296 || If >= 57344 ? bf += 3 : (ef++, bf += 4);
+        return bf
       };
 
-    function Hr(rr, Wr, or) {
-      for (var mr = 0, xr = 0, Vr = Wr.length; xr < Vr; xr++)(mr = Wr.charCodeAt(xr)) < 128 ? rr[or.offset++] = mr : mr < 2048 ? (rr[or.offset] = 192 | mr >> 6, rr[or.offset + 1] = 128 | 63 & mr, or.offset += 2) : mr < 55296 || mr >= 57344 ? (rr[or.offset] = 224 | mr >> 12, rr[or.offset + 1] = 128 | mr >> 6 & 63, rr[or.offset + 2] = 128 | 63 & mr, or.offset += 3) : (xr++, mr = 65536 + ((1023 & mr) << 10 | 1023 & Wr.charCodeAt(xr)), rr[or.offset] = 240 | mr >> 18, rr[or.offset + 1] = 128 | mr >> 12 & 63, rr[or.offset + 2] = 128 | mr >> 6 & 63, rr[or.offset + 3] = 128 | 63 & mr, or.offset += 4)
+    function Mf(ff, tf, If) {
+      for (var bf = 0, ef = 0, Lf = tf.length; ef < Lf; ef++)(bf = tf.charCodeAt(ef)) < 128 ? ff[If.offset++] = bf : bf < 2048 ? (ff[If.offset] = 192 | bf >> 6, ff[If.offset + 1] = 128 | 63 & bf, If.offset += 2) : bf < 55296 || bf >= 57344 ? (ff[If.offset] = 224 | bf >> 12, ff[If.offset + 1] = 128 | bf >> 6 & 63, ff[If.offset + 2] = 128 | 63 & bf, If.offset += 3) : (ef++, bf = 65536 + ((1023 & bf) << 10 | 1023 & tf.charCodeAt(ef)), ff[If.offset] = 240 | bf >> 18, ff[If.offset + 1] = 128 | bf >> 12 & 63, ff[If.offset + 2] = 128 | bf >> 6 & 63, ff[If.offset + 3] = 128 | 63 & bf, If.offset += 4)
     }
 
-    function ur(rr, Wr, or) {
-      rr[or.offset++] = 255 & Wr
+    function Wf(ff, tf, If) {
+      ff[If.offset++] = 255 & tf
     }
 
-    function Tr(rr, Wr, or) {
-      rr[or.offset++] = 255 & Wr, rr[or.offset++] = Wr >> 8 & 255
+    function qf(ff, tf, If) {
+      ff[If.offset++] = 255 & tf, ff[If.offset++] = tf >> 8 & 255
     }
 
-    function Yr(rr, Wr, or) {
-      rr[or.offset++] = 255 & Wr, rr[or.offset++] = Wr >> 8 & 255
+    function gf(ff, tf, If) {
+      ff[If.offset++] = 255 & tf, ff[If.offset++] = tf >> 8 & 255
     }
 
-    function sr(rr, Wr, or) {
-      rr[or.offset++] = 255 & Wr, rr[or.offset++] = Wr >> 8 & 255, rr[or.offset++] = Wr >> 16 & 255, rr[or.offset++] = Wr >> 24 & 255
+    function pf(ff, tf, If) {
+      ff[If.offset++] = 255 & tf, ff[If.offset++] = tf >> 8 & 255, ff[If.offset++] = tf >> 16 & 255, ff[If.offset++] = tf >> 24 & 255
     }
 
-    function yr(rr, Wr, or) {
-      const mr = Wr >> 24,
-        xr = Wr >> 16,
-        Vr = Wr >> 8,
-        Zr = Wr;
-      rr[or.offset++] = 255 & Zr, rr[or.offset++] = 255 & Vr, rr[or.offset++] = 255 & xr, rr[or.offset++] = 255 & mr
+    function Ff(ff, tf, If) {
+      const bf = tf >> 24,
+        ef = tf >> 16,
+        Lf = tf >> 8,
+        nf = tf;
+      ff[If.offset++] = 255 & nf, ff[If.offset++] = 255 & Lf, ff[If.offset++] = 255 & ef, ff[If.offset++] = 255 & bf
     }
 
-    function ir(rr, Wr, or) {
-      const mr = Math.floor(Wr / Math.pow(2, 32));
-      yr(rr, Wr >>> 0, or), yr(rr, mr, or)
+    function Hf(ff, tf, If) {
+      const bf = Math.floor(tf / Math.pow(2, 32));
+      Ff(ff, tf >>> 0, If), Ff(ff, bf, If)
     }
 
-    function Pr(rr, Wr, or) {
-      const mr = Wr / Math.pow(2, 32) | 0;
-      yr(rr, Wr >>> 0, or), yr(rr, mr, or)
+    function ft(ff, tf, If) {
+      const bf = tf / Math.pow(2, 32) | 0;
+      Ff(ff, tf >>> 0, If), Ff(ff, bf, If)
     }
 
-    function jr(rr, Wr, or) {
-      vr[0] = Wr, sr(rr, Ir[0], or)
+    function tt(ff, tf, If) {
+      Nf[0] = tf, pf(ff, vf[0], If)
     }
 
-    function rW(rr, Wr, or) {
-      Mr[0] = Wr, sr(rr, Ir[0], or), sr(rr, Ir[1], or)
+    function It(ff, tf, If) {
+      Gf[0] = tf, pf(ff, vf[0], If), pf(ff, vf[1], If)
     }
-    const WW = {
-        int8: ur,
-        uint8: function(rr, Wr, or) {
-          rr[or.offset++] = 255 & Wr
+    const bt = {
+        int8: Wf,
+        uint8: function(ff, tf, If) {
+          ff[If.offset++] = 255 & tf
         },
-        int16: Tr,
-        uint16: Yr,
-        int32: sr,
-        uint32: yr,
-        int64: ir,
-        uint64: Pr,
-        bigint64: function(rr, Wr, or) {
-          Jr[0] = BigInt.asIntN(64, Wr), sr(rr, Ir[0], or), sr(rr, Ir[1], or)
+        int16: qf,
+        uint16: gf,
+        int32: pf,
+        uint32: Ff,
+        int64: Hf,
+        uint64: ft,
+        bigint64: function(ff, tf, If) {
+          Zf[0] = BigInt.asIntN(64, tf), pf(ff, vf[0], If), pf(ff, vf[1], If)
         },
-        biguint64: function(rr, Wr, or) {
-          Jr[0] = BigInt.asIntN(64, Wr), sr(rr, Ir[0], or), sr(rr, Ir[1], or)
+        biguint64: function(ff, tf, If) {
+          Zf[0] = BigInt.asIntN(64, tf), pf(ff, vf[0], If), pf(ff, vf[1], If)
         },
-        float32: jr,
-        float64: rW,
-        boolean: function(rr, Wr, or) {
-          rr[or.offset++] = Wr ? 1 : 0
+        float32: tt,
+        float64: It,
+        boolean: function(ff, tf, If) {
+          ff[If.offset++] = tf ? 1 : 0
         },
-        string: function(rr, Wr, or) {
-          Wr || (Wr = "");
-          let mr = qr(Wr, "utf8"),
-            xr = 0;
-          if (mr < 32) rr[or.offset++] = 160 | mr, xr = 1;
-          else if (mr < 256) rr[or.offset++] = 217, rr[or.offset++] = mr, xr = 2;
-          else if (mr < 65536) rr[or.offset++] = 218, Yr(rr, mr, or), xr = 3;
+        string: function(ff, tf, If) {
+          tf || (tf = "");
+          let bf = xf(tf, "utf8"),
+            ef = 0;
+          if (bf < 32) ff[If.offset++] = 160 | bf, ef = 1;
+          else if (bf < 256) ff[If.offset++] = 217, ff[If.offset++] = bf, ef = 2;
+          else if (bf < 65536) ff[If.offset++] = 218, gf(ff, bf, If), ef = 3;
           else {
-            if (!(mr < 4294967296)) throw new Error("String too long");
-            rr[or.offset++] = 219, yr(rr, mr, or), xr = 5
+            if (!(bf < 4294967296)) throw new Error("String too long");
+            ff[If.offset++] = 219, Ff(ff, bf, If), ef = 5
           }
-          return Hr(rr, Wr, or), xr + mr
+          return Mf(ff, tf, If), ef + bf
         },
-        number: function rr(Wr, or, mr) {
-          return isNaN(or) ? rr(Wr, 0, mr) : isFinite(or) ? or !== (0 | or) ? Math.abs(or) <= 34028235e31 && (vr[0] = or, Math.abs(Math.abs(vr[0]) - Math.abs(or)) < 1e-4) ? (Wr[mr.offset++] = 202, jr(Wr, or, mr), 5) : (Wr[mr.offset++] = 203, rW(Wr, or, mr), 9) : or >= 0 ? or < 128 ? (Wr[mr.offset++] = 255 & or, 1) : or < 256 ? (Wr[mr.offset++] = 204, Wr[mr.offset++] = 255 & or, 2) : or < 65536 ? (Wr[mr.offset++] = 205, Yr(Wr, or, mr), 3) : or < 4294967296 ? (Wr[mr.offset++] = 206, yr(Wr, or, mr), 5) : (Wr[mr.offset++] = 207, Pr(Wr, or, mr), 9) : or >= -32 ? (Wr[mr.offset++] = 224 | or + 32, 1) : or >= -128 ? (Wr[mr.offset++] = 208, ur(Wr, or, mr), 2) : or >= -32768 ? (Wr[mr.offset++] = 209, Tr(Wr, or, mr), 3) : or >= -2147483648 ? (Wr[mr.offset++] = 210, sr(Wr, or, mr), 5) : (Wr[mr.offset++] = 211, ir(Wr, or, mr), 9) : rr(Wr, or > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, mr)
+        number: function ff(tf, If, bf) {
+          return isNaN(If) ? ff(tf, 0, bf) : isFinite(If) ? If !== (0 | If) ? Math.abs(If) <= 34028235e31 && (Nf[0] = If, Math.abs(Math.abs(Nf[0]) - Math.abs(If)) < 1e-4) ? (tf[bf.offset++] = 202, tt(tf, If, bf), 5) : (tf[bf.offset++] = 203, It(tf, If, bf), 9) : If >= 0 ? If < 128 ? (tf[bf.offset++] = 255 & If, 1) : If < 256 ? (tf[bf.offset++] = 204, tf[bf.offset++] = 255 & If, 2) : If < 65536 ? (tf[bf.offset++] = 205, gf(tf, If, bf), 3) : If < 4294967296 ? (tf[bf.offset++] = 206, Ff(tf, If, bf), 5) : (tf[bf.offset++] = 207, ft(tf, If, bf), 9) : If >= -32 ? (tf[bf.offset++] = 224 | If + 32, 1) : If >= -128 ? (tf[bf.offset++] = 208, Wf(tf, If, bf), 2) : If >= -32768 ? (tf[bf.offset++] = 209, qf(tf, If, bf), 3) : If >= -2147483648 ? (tf[bf.offset++] = 210, pf(tf, If, bf), 5) : (tf[bf.offset++] = 211, Hf(tf, If, bf), 9) : ff(tf, If > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, bf)
         },
-        utf8Write: Hr,
-        utf8Length: qr
+        utf8Write: Mf,
+        utf8Length: xf
       },
-      oW = new ArrayBuffer(8),
-      mW = new Int32Array(oW),
-      xW = new Float32Array(oW),
-      VW = new Float64Array(oW),
-      ZW = new BigUint64Array(oW),
-      dW = new BigInt64Array(oW);
+      et = new ArrayBuffer(8),
+      Lt = new Int32Array(et),
+      nt = new Float32Array(et),
+      Et = new Float64Array(et),
+      dt = new BigUint64Array(et),
+      ct = new BigInt64Array(et);
 
-    function RW(rr, Wr, or) {
-      or > rr.length - Wr.offset && (or = rr.length - Wr.offset);
-      for (var mr = "", xr = 0, Vr = Wr.offset, Zr = Wr.offset + or; Vr < Zr; Vr++) {
-        var dr = rr[Vr];
-        if (0 !== (128 & dr))
-          if (192 !== (224 & dr))
-            if (224 !== (240 & dr)) {
-              if (240 !== (248 & dr)) {
-                console.error("decode.utf8Read(): Invalid byte " + dr + " at offset " + Vr + ". Skip to end of string: " + (Wr.offset + or));
+    function st(ff, tf, If) {
+      If > ff.length - tf.offset && (If = ff.length - tf.offset);
+      for (var bf = "", ef = 0, Lf = tf.offset, nf = tf.offset + If; Lf < nf; Lf++) {
+        var Ef = ff[Lf];
+        if (0 !== (128 & Ef))
+          if (192 !== (224 & Ef))
+            if (224 !== (240 & Ef)) {
+              if (240 !== (248 & Ef)) {
+                console.error("decode.utf8Read(): Invalid byte " + Ef + " at offset " + Lf + ". Skip to end of string: " + (tf.offset + If));
                 break
-              }(xr = (7 & dr) << 18 | (63 & rr[++Vr]) << 12 | (63 & rr[++Vr]) << 6 | 63 & rr[++Vr]) >= 65536 ? (xr -= 65536, mr += String.fromCharCode(55296 + (xr >>> 10), 56320 + (1023 & xr))) : mr += String.fromCharCode(xr)
-            } else mr += String.fromCharCode((15 & dr) << 12 | (63 & rr[++Vr]) << 6 | 63 & rr[++Vr]);
-        else mr += String.fromCharCode((31 & dr) << 6 | 63 & rr[++Vr]);
-        else mr += String.fromCharCode(dr)
+              }(ef = (7 & Ef) << 18 | (63 & ff[++Lf]) << 12 | (63 & ff[++Lf]) << 6 | 63 & ff[++Lf]) >= 65536 ? (ef -= 65536, bf += String.fromCharCode(55296 + (ef >>> 10), 56320 + (1023 & ef))) : bf += String.fromCharCode(ef)
+            } else bf += String.fromCharCode((15 & Ef) << 12 | (63 & ff[++Lf]) << 6 | 63 & ff[++Lf]);
+        else bf += String.fromCharCode((31 & Ef) << 6 | 63 & ff[++Lf]);
+        else bf += String.fromCharCode(Ef)
       }
-      return Wr.offset += or, mr
+      return tf.offset += If, bf
     }
 
-    function gW(rr, Wr) {
-      return XW(rr, Wr) << 24 >> 24
+    function Dt(ff, tf) {
+      return zt(ff, tf) << 24 >> 24
     }
 
-    function XW(rr, Wr) {
-      return rr[Wr.offset++]
+    function zt(ff, tf) {
+      return ff[tf.offset++]
     }
 
-    function nW(rr, Wr) {
-      return SW(rr, Wr) << 16 >> 16
+    function ut(ff, tf) {
+      return Xt(ff, tf) << 16 >> 16
     }
 
-    function SW(rr, Wr) {
-      return rr[Wr.offset++] | rr[Wr.offset++] << 8
+    function Xt(ff, tf) {
+      return ff[tf.offset++] | ff[tf.offset++] << 8
     }
 
-    function EW(rr, Wr) {
-      return rr[Wr.offset++] | rr[Wr.offset++] << 8 | rr[Wr.offset++] << 16 | rr[Wr.offset++] << 24
+    function ot(ff, tf) {
+      return ff[tf.offset++] | ff[tf.offset++] << 8 | ff[tf.offset++] << 16 | ff[tf.offset++] << 24
     }
 
-    function BW(rr, Wr) {
-      return EW(rr, Wr) >>> 0
+    function Ct(ff, tf) {
+      return ot(ff, tf) >>> 0
     }
 
-    function NW(rr, Wr) {
-      return mW[0] = EW(rr, Wr), xW[0]
+    function wt(ff, tf) {
+      return Lt[0] = ot(ff, tf), nt[0]
     }
 
-    function UW(rr, Wr) {
-      return mW[0] = EW(rr, Wr), mW[1] = EW(rr, Wr), VW[0]
+    function Ut(ff, tf) {
+      return Lt[0] = ot(ff, tf), Lt[1] = ot(ff, tf), Et[0]
     }
 
-    function zW(rr, Wr) {
-      const or = BW(rr, Wr);
-      return EW(rr, Wr) * Math.pow(2, 32) + or
+    function Jt(ff, tf) {
+      const If = Ct(ff, tf);
+      return ot(ff, tf) * Math.pow(2, 32) + If
     }
 
-    function DW(rr, Wr) {
-      const or = BW(rr, Wr);
-      return BW(rr, Wr) * Math.pow(2, 32) + or
+    function rt(ff, tf) {
+      const If = Ct(ff, tf);
+      return Ct(ff, tf) * Math.pow(2, 32) + If
     }
-    const pW = {
-        utf8Read: RW,
-        int8: gW,
-        uint8: XW,
-        int16: nW,
-        uint16: SW,
-        int32: EW,
-        uint32: BW,
-        float32: NW,
-        float64: UW,
-        int64: zW,
-        uint64: DW,
-        bigint64: function(rr, Wr) {
-          return mW[0] = EW(rr, Wr), mW[1] = EW(rr, Wr), dW[0]
+    const Tt = {
+        utf8Read: st,
+        int8: Dt,
+        uint8: zt,
+        int16: ut,
+        uint16: Xt,
+        int32: ot,
+        uint32: Ct,
+        float32: wt,
+        float64: Ut,
+        int64: Jt,
+        uint64: rt,
+        bigint64: function(ff, tf) {
+          return Lt[0] = ot(ff, tf), Lt[1] = ot(ff, tf), ct[0]
         },
-        biguint64: function(rr, Wr) {
-          return mW[0] = EW(rr, Wr), mW[1] = EW(rr, Wr), ZW[0]
+        biguint64: function(ff, tf) {
+          return Lt[0] = ot(ff, tf), Lt[1] = ot(ff, tf), dt[0]
         },
-        boolean: function(rr, Wr) {
-          return XW(rr, Wr) > 0
+        boolean: function(ff, tf) {
+          return zt(ff, tf) > 0
         },
-        string: function(rr, Wr) {
-          const or = rr[Wr.offset++];
-          let mr;
-          return or < 192 ? mr = 31 & or : 217 === or ? mr = XW(rr, Wr) : 218 === or ? mr = SW(rr, Wr) : 219 === or && (mr = BW(rr, Wr)), RW(rr, Wr, mr)
+        string: function(ff, tf) {
+          const If = ff[tf.offset++];
+          let bf;
+          return If < 192 ? bf = 31 & If : 217 === If ? bf = zt(ff, tf) : 218 === If ? bf = Xt(ff, tf) : 219 === If && (bf = Ct(ff, tf)), st(ff, tf, bf)
         },
-        number: function(rr, Wr) {
-          const or = rr[Wr.offset++];
-          return or < 128 ? or : 202 === or ? NW(rr, Wr) : 203 === or ? UW(rr, Wr) : 204 === or ? XW(rr, Wr) : 205 === or ? SW(rr, Wr) : 206 === or ? BW(rr, Wr) : 207 === or ? DW(rr, Wr) : 208 === or ? gW(rr, Wr) : 209 === or ? nW(rr, Wr) : 210 === or ? EW(rr, Wr) : 211 === or ? zW(rr, Wr) : or > 223 ? -1 * (255 - or + 1) : void 0
+        number: function(ff, tf) {
+          const If = ff[tf.offset++];
+          return If < 128 ? If : 202 === If ? wt(ff, tf) : 203 === If ? Ut(ff, tf) : 204 === If ? zt(ff, tf) : 205 === If ? Xt(ff, tf) : 206 === If ? Ct(ff, tf) : 207 === If ? rt(ff, tf) : 208 === If ? Dt(ff, tf) : 209 === If ? ut(ff, tf) : 210 === If ? ot(ff, tf) : 211 === If ? Jt(ff, tf) : If > 223 ? -1 * (255 - If + 1) : void 0
         },
-        stringCheck: function(rr, Wr) {
-          const or = rr[Wr.offset];
-          return or < 192 && or > 160 || 217 === or || 218 === or || 219 === or
+        stringCheck: function(ff, tf) {
+          const If = ff[tf.offset];
+          return If < 192 && If > 160 || 217 === If || 218 === If || 219 === If
         }
       },
-      KW = {},
-      LW = new Map;
+      Ot = {},
+      kt = new Map;
 
-    function lW(rr, Wr) {
-      Wr.constructor && (Object.prototype.hasOwnProperty.call(Wr, "constructor") && null == Wr.constructor[Symbol.metadata] && Vr(Wr.constructor), LW.set(Wr.constructor, rr), KW[rr] = Wr), Wr.encode && (WW[rr] = Wr.encode), Wr.decode && (pW[rr] = Wr.decode)
+    function Kt(ff, tf) {
+      tf.constructor && (Object.prototype.hasOwnProperty.call(tf, "constructor") && null == tf.constructor[Symbol.metadata] && Lf(tf.constructor), kt.set(tf.constructor, ff), Ot[ff] = tf), tf.encode && (bt[ff] = tf.encode), tf.decode && (Tt[ff] = tf.decode)
     }
 
-    function QW(rr) {
-      for (const Wr in rr) lW(Wr, rr[Wr]);
-      return rr => lm(rr)
+    function lt(ff) {
+      for (const tf in ff) Kt(tf, ff[tf]);
+      return ff => Ob(ff)
     }
-    const FW = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const Bt = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function aW() {
+    function Qt() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2450,160 +2449,160 @@ export const modules = {
       }
     }
 
-    function CW(rr) {
-      return rr._stream ??= aW()
+    function Yt(ff) {
+      return ff._stream ??= Qt()
     }
 
-    function AW(rr, Wr, or) {
-      0 === Wr.activeViews.size && CW(rr).broadcastPending.add(or)
+    function At(ff, tf, If) {
+      0 === tf.activeViews.size && Yt(ff).broadcastPending.add(If)
     }
 
-    function fW(rr, Wr, or, mr) {
-      const Vr = rr._stream;
-      if (void 0 === Vr) return !0;
-      let Zr = !1;
-      return Vr.broadcastPending.delete(mr) ? Zr = !0 : Vr.sentBroadcast.delete(mr) && Vr.broadcastDeletes.add(mr), Wr.forEachActiveView((rr => {
-        const Wr = Vr.pendingByView.get(rr.id);
-        if (Wr?.has(mr)) return Wr.delete(mr), void(Zr = !0);
-        const dr = Vr.sentByView.get(rr.id);
-        if (dr?.has(mr)) {
-          dr.delete(mr);
-          let Wr = rr.changes.get(or);
-          void 0 === Wr && (Wr = new Map, rr.changes.set(or, Wr)), Wr.set(mr, xr.DELETE)
+    function St(ff, tf, If, bf) {
+      const Lf = ff._stream;
+      if (void 0 === Lf) return !0;
+      let nf = !1;
+      return Lf.broadcastPending.delete(bf) ? nf = !0 : Lf.sentBroadcast.delete(bf) && Lf.broadcastDeletes.add(bf), tf.forEachActiveView((ff => {
+        const tf = Lf.pendingByView.get(ff.id);
+        if (tf?.has(bf)) return tf.delete(bf), void(nf = !0);
+        const Ef = Lf.sentByView.get(ff.id);
+        if (Ef?.has(bf)) {
+          Ef.delete(bf);
+          let tf = ff.changes.get(If);
+          void 0 === tf && (tf = new Map, ff.changes.set(If, tf)), tf.set(bf, ef.DELETE)
         }
-      })), Zr
+      })), nf
     }
 
-    function wW(rr, Wr) {
-      const or = rr._stream?.pendingByView;
-      if (void 0 === or) return !1;
-      for (const [mr, xr] of or)
-        if (xr.size > 0 && void 0 !== Wr.activeViews.get(mr)?.deref()) return !0;
+    function Vt(ff, tf) {
+      const If = ff._stream?.pendingByView;
+      if (void 0 === If) return !1;
+      for (const [bf, ef] of If)
+        if (ef.size > 0 && void 0 !== tf.activeViews.get(bf)?.deref()) return !0;
       return !1
     }
 
-    function OW(rr) {
-      const Wr = rr._stream;
-      return void 0 !== Wr && (Wr.broadcastPending.size > 0 || Wr.broadcastDeletes.size > 0)
+    function jt(ff) {
+      const tf = ff._stream;
+      return void 0 !== tf && (tf.broadcastPending.size > 0 || tf.broadcastDeletes.size > 0)
     }
 
-    function kW(rr, Wr, or) {
-      const mr = CW(rr);
-      let xr = mr.pendingByView.get(Wr);
-      void 0 === xr && (xr = new Set, mr.pendingByView.set(Wr, xr)), xr.add(or)
+    function Rt(ff, tf, If) {
+      const bf = Yt(ff);
+      let ef = bf.pendingByView.get(tf);
+      void 0 === ef && (ef = new Set, bf.pendingByView.set(tf, ef)), ef.add(If)
     }
 
-    function hW(rr, Wr) {
-      const or = rr._stream;
-      void 0 !== or && (or.pendingByView.delete(Wr), or.sentByView.delete(Wr), or.priorityByView?.delete(Wr))
+    function Pt(ff, tf) {
+      const If = ff._stream;
+      void 0 !== If && (If.pendingByView.delete(tf), If.sentByView.delete(tf), If.priorityByView?.delete(tf))
     }
-    const cW = {
+    const yt = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function bW(rr) {
-      if (null == rr || "object" !== typeof rr) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function mt(ff) {
+      if (null == ff || "object" !== typeof ff) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: Wr,
-        max: or
-      } = rr;
-      if ("number" !== typeof Wr || "number" !== typeof or || !(or > Wr) || !Number.isFinite(Wr) || !Number.isFinite(or)) throw new Error(`t.quantized(): require finite min < max (got min=${Wr}, max=${or}).`);
-      const mr = rr.bits ?? 16;
-      if (8 !== mr && 16 !== mr && 32 !== mr) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${mr}).`);
-      const xr = rr.mode ?? "clamp";
-      if ("clamp" !== xr && "wrap" !== xr) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(xr)}).`);
-      const Vr = "wrap" === xr,
-        Zr = Math.pow(2, mr);
+        min: tf,
+        max: If
+      } = ff;
+      if ("number" !== typeof tf || "number" !== typeof If || !(If > tf) || !Number.isFinite(tf) || !Number.isFinite(If)) throw new Error(`t.quantized(): require finite min < max (got min=${tf}, max=${If}).`);
+      const bf = ff.bits ?? 16;
+      if (8 !== bf && 16 !== bf && 32 !== bf) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${bf}).`);
+      const ef = ff.mode ?? "clamp";
+      if ("clamp" !== ef && "wrap" !== ef) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(ef)}).`);
+      const Lf = "wrap" === ef,
+        nf = Math.pow(2, bf);
       return {
-        min: Wr,
-        max: or,
-        bits: mr,
-        wrap: Vr,
-        wire: cW[mr],
-        range: or - Wr,
-        span: Vr ? Zr : Wr === -or ? Zr - 2 : Zr - 1
+        min: tf,
+        max: If,
+        bits: bf,
+        wrap: Lf,
+        wire: yt[bf],
+        range: If - tf,
+        span: Lf ? nf : tf === -If ? nf - 2 : nf - 1
       }
     }
 
-    function GW(rr) {
-      return null !== rr && "object" === typeof rr && void 0 !== rr.quantized
+    function ht(ff) {
+      return null !== ff && "object" === typeof ff && void 0 !== ff.quantized
     }
 
-    function tW(rr, Wr) {
-      if (rr.wrap) {
-        if (!Number.isFinite(Wr)) return 0;
-        const or = rr.range;
-        let mr = (Wr - rr.min) % or;
-        mr < 0 && (mr += or);
-        const xr = rr.span;
-        return Math.floor(mr / or * xr + .5) % xr
+    function vt(ff, tf) {
+      if (ff.wrap) {
+        if (!Number.isFinite(tf)) return 0;
+        const If = ff.range;
+        let bf = (tf - ff.min) % If;
+        bf < 0 && (bf += If);
+        const ef = ff.span;
+        return Math.floor(bf / If * ef + .5) % ef
       }
-      if (Wr !== Wr) return 0;
-      const or = Wr < rr.min ? rr.min : Wr > rr.max ? rr.max : Wr;
-      return Math.floor((or - rr.min) / rr.range * rr.span + .5)
+      if (tf !== tf) return 0;
+      const If = tf < ff.min ? ff.min : tf > ff.max ? ff.max : tf;
+      return Math.floor((If - ff.min) / ff.range * ff.span + .5)
     }
 
-    function eW(rr, Wr) {
-      return rr.min + Wr / rr.span * rr.range
+    function Nt(ff, tf) {
+      return ff.min + tf / ff.span * ff.range
     }
 
-    function IW(rr) {
-      const Wr = WW[rr.wire];
-      return (or, mr, xr) => Wr(or, tW(rr, mr), xr)
+    function Gt(ff) {
+      const tf = bt[ff.wire];
+      return (If, bf, ef) => tf(If, vt(ff, bf), ef)
     }
-    class vW {
+    class Zt {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(rr) {
-        const Wr = Object.getPrototypeOf(rr);
-        if (Wr !== Om) {
-          let or = vW.inheritedTypes.get(Wr);
-          or || (or = new Set, vW.inheritedTypes.set(Wr, or)), or.add(rr)
+      static register(ff) {
+        const tf = Object.getPrototypeOf(ff);
+        if (tf !== Sb) {
+          let If = Zt.inheritedTypes.get(tf);
+          If || (If = new Set, Zt.inheritedTypes.set(tf, If)), If.add(ff)
         }
       }
-      static cache(rr) {
-        let Wr = vW.cachedContexts.get(rr);
-        return Wr || (Wr = new vW(rr), vW.cachedContexts.set(rr, Wr)), Wr
+      static cache(ff) {
+        let tf = Zt.cachedContexts.get(ff);
+        return tf || (tf = new Zt(ff), Zt.cachedContexts.set(ff, tf)), tf
       }
-      constructor(rr) {
-        rr && this.discoverTypes(rr)
+      constructor(ff) {
+        ff && this.discoverTypes(ff)
       }
-      has(rr) {
-        return this.schemas.has(rr)
+      has(ff) {
+        return this.schemas.has(ff)
       }
-      get(rr) {
-        return this.types[rr]
+      get(ff) {
+        return this.types[ff]
       }
-      add(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(rr) && (this.types[Wr] = rr, null == rr[Symbol.metadata] && YW.initialize(rr), this.schemas.set(rr, Wr), !0)
+      add(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(ff) && (this.types[tf] = ff, null == ff[Symbol.metadata] && pt.initialize(ff), this.schemas.set(ff, tf), !0)
       }
-      getTypeId(rr) {
-        return this.schemas.get(rr)
+      getTypeId(ff) {
+        return this.schemas.get(ff)
       }
-      discoverTypes(rr) {
-        if (!this.add(rr)) return;
-        vW.inheritedTypes.get(rr)?.forEach((rr => {
-          this.discoverTypes(rr)
+      discoverTypes(ff) {
+        if (!this.add(ff)) return;
+        Zt.inheritedTypes.get(ff)?.forEach((ff => {
+          this.discoverTypes(ff)
         }));
-        let Wr = rr;
+        let tf = ff;
         for (;
-          (Wr = Object.getPrototypeOf(Wr)) && Wr !== Om && Wr !== Function.prototype;) this.discoverTypes(Wr);
-        const or = rr[Symbol.metadata];
-        (or[fr] || or[br]) && (this.hasFilters = !0);
-        for (const mr in or) {
-          const rr = or[mr].type;
-          if ("string" !== typeof rr && !GW(rr))
-            if ("function" === typeof rr) this.discoverTypes(rr);
+          (tf = Object.getPrototypeOf(tf)) && tf !== Sb && tf !== Function.prototype;) this.discoverTypes(tf);
+        const If = ff[Symbol.metadata];
+        (If[Yf] || If[Pf]) && (this.hasFilters = !0);
+        for (const bf in If) {
+          const ff = If[bf].type;
+          if ("string" !== typeof ff && !ht(ff))
+            if ("function" === typeof ff) this.discoverTypes(ff);
             else {
-              const Wr = Object.values(rr)[0];
-              if ("string" === typeof Wr) continue;
-              this.discoverTypes(Wr)
+              const tf = Object.values(ff)[0];
+              if ("string" === typeof tf) continue;
+              this.discoverTypes(tf)
             }
         }
       }
@@ -2612,303 +2611,303 @@ export const modules = {
       }
     }
 
-    function MW(rr) {
-      const Wr = qW(rr);
-      return Wr ? {
-        complexTypeKlass: KW[Wr],
-        childType: rr[Wr]
+    function xt(ff) {
+      const tf = Mt(ff);
+      return tf ? {
+        complexTypeKlass: Ot[tf],
+        childType: ff[tf]
       } : {
         complexTypeKlass: !1,
-        childType: rr
+        childType: ff
       }
     }
 
-    function JW(rr, Wr) {
-      const or = HW(rr),
-        mr = qW(or),
-        xr = mr && qW(or[mr]);
-      if (xr) throw new Error(`${Wr?`${Wr}: `:""}@colyseus/schema: nested collections are not supported ("${mr}" of "${xr}"). Collections can only hold primitive types or Schema classes, wrap the inner ${xr} in a Schema class.`);
-      return or
+    function it(ff, tf) {
+      const If = Wt(ff),
+        bf = Mt(If),
+        ef = bf && Mt(If[bf]);
+      if (ef) throw new Error(`${tf?`${tf}: `:""}@colyseus/schema: nested collections are not supported ("${bf}" of "${ef}"). Collections can only hold primitive types or Schema classes, wrap the inner ${ef} in a Schema class.`);
+      return If
     }
 
-    function qW(rr) {
-      return "object" === typeof rr && null !== rr ? Object.keys(rr).find((rr => void 0 !== KW[rr])) : void 0
+    function Mt(ff) {
+      return "object" === typeof ff && null !== ff ? Object.keys(ff).find((ff => void 0 !== Ot[ff])) : void 0
     }
 
-    function HW(rr) {
-      if ("object" !== typeof rr || null === rr) return rr;
-      if (Array.isArray(rr)) return {
-        array: HW(rr[0])
+    function Wt(ff) {
+      if ("object" !== typeof ff || null === ff) return ff;
+      if (Array.isArray(ff)) return {
+        array: Wt(ff[0])
       };
-      const Wr = function(rr) {
-        const Wr = Object.keys(rr),
-          or = Wr.filter((rr => /\d+/.test(rr)));
-        if (or.length > 0 && or.length === Wr.length / 2 && rr[rr[or[0]]] == or[0]) return "number";
-        if (Wr.length > 0 && Wr.every((Wr => rr[Wr] === Wr))) return "string"
-      }(rr);
-      if (Wr) return Wr;
-      if (GW(rr)) return "string" === typeof rr.quantized.wire ? rr : {
-        quantized: bW(rr.quantized)
+      const tf = function(ff) {
+        const tf = Object.keys(ff),
+          If = tf.filter((ff => /\d+/.test(ff)));
+        if (If.length > 0 && If.length === tf.length / 2 && ff[ff[If[0]]] == If[0]) return "number";
+        if (tf.length > 0 && tf.every((tf => ff[tf] === tf))) return "string"
+      }(ff);
+      if (tf) return tf;
+      if (ht(ff)) return "string" === typeof ff.quantized.wire ? ff : {
+        quantized: mt(ff.quantized)
       };
-      if (void 0 !== rr.type) return HW(rr.type);
-      const or = qW(rr);
-      return or && (rr[or] = HW(rr[or])), rr
+      if (void 0 !== ff.type) return Wt(ff.type);
+      const If = Mt(ff);
+      return If && (ff[If] = Wt(ff[If])), ff
     }
-    const uW = [Ar, Or, kr, hr, cr, br, ar];
+    const qt = [Qf, Sf, Vf, jf, Rf, Pf, lf];
 
-    function TW(rr, Wr, or) {
-      rr[Wr] || Object.defineProperty(rr, Wr, {
+    function gt(ff, tf, If) {
+      ff[tf] || Object.defineProperty(ff, tf, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), rr[Wr].push(or)
+      }), ff[tf].push(If)
     }
-    const YW = {
-        addField(rr, Wr, or, mr, xr) {
-          if (Wr >= 63) throw new Error(`Can't define field '${or}'.\nSchema instances may only have up to 63 fields.`);
-          rr[Wr] = Object.assign(rr[Wr] || {}, {
-            type: mr,
-            index: Wr,
-            name: or
-          }), Object.defineProperty(rr, Qr, {
-            value: rr[Qr] || {},
+    const pt = {
+        addField(ff, tf, If, bf, ef) {
+          if (tf >= 63) throw new Error(`Can't define field '${If}'.\nSchema instances may only have up to 63 fields.`);
+          ff[tf] = Object.assign(ff[tf] || {}, {
+            type: bf,
+            index: tf,
+            name: If
+          }), Object.defineProperty(ff, kf, {
+            value: ff[kf] || {},
             enumerable: !1,
             configurable: !0
-          }), rr[Qr][or] = xr || {
+          }), ff[kf][If] = ef || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(rr, Cr, {
-            value: Wr,
+          }, Object.defineProperty(ff, Bf, {
+            value: tf,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(rr, or, {
-            value: Wr,
+          }), Object.defineProperty(ff, If, {
+            value: tf,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof rr[Wr].type || GW(rr[Wr].type) || (void 0 === rr[Ar] && Object.defineProperty(rr, Ar, {
+          }), "string" === typeof ff[tf].type || ht(ff[tf].type) || (void 0 === ff[Qf] && Object.defineProperty(ff, Qf, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), rr[Ar].push(Wr));
-          const Vr = rr[Wr].type;
-          if (Vr && "object" === typeof Vr && void 0 !== Vr.stream) {
-            if (void 0 !== Vr.array) throw new Error(FW);
-            rr[Wr].stream = !0, rr[br] || Object.defineProperty(rr, br, {
+          }), ff[Qf].push(tf));
+          const Lf = ff[tf].type;
+          if (Lf && "object" === typeof Lf && void 0 !== Lf.stream) {
+            if (void 0 !== Lf.array) throw new Error(Bt);
+            ff[tf].stream = !0, ff[Pf] || Object.defineProperty(ff, Pf, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), rr[br].includes(Wr) || rr[br].push(Wr);
-            const xr = mr?.priority;
-            "function" === typeof xr && YW.setStreamPriority(rr, or, xr)
+            }), ff[Pf].includes(tf) || ff[Pf].push(tf);
+            const ef = bf?.priority;
+            "function" === typeof ef && pt.setStreamPriority(ff, If, ef)
           }
         },
-        setTag(rr, Wr, or) {
-          const mr = rr[Wr];
-          if (rr[mr].tag = or, rr[fr] || (Object.defineProperty(rr, fr, {
+        setTag(ff, tf, If) {
+          const bf = ff[tf];
+          if (ff[bf].tag = If, ff[Yf] || (Object.defineProperty(ff, Yf, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(rr, wr, {
+            }), Object.defineProperty(ff, Af, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), rr[fr].push(mr), or < 0) rr[wr][or] || (rr[wr][or] = []), rr[wr][or].push(mr);
+            })), ff[Yf].push(bf), If < 0) ff[Af][If] || (ff[Af][If] = []), ff[Af][If].push(bf);
           else
-            for (let xr = or; xr > 0; xr &= xr - 1) {
-              const Wr = xr & -xr;
-              rr[wr][Wr] || (rr[wr][Wr] = []), rr[wr][Wr].push(mr)
+            for (let ef = If; ef > 0; ef &= ef - 1) {
+              const tf = ef & -ef;
+              ff[Af][tf] || (ff[Af][tf] = []), ff[Af][tf].push(bf)
             }
         },
-        setUnreliable(rr, Wr) {
-          const or = rr[Wr];
-          if ("string" !== typeof rr[or].type) throw new Error(`@unreliable cannot be applied to ref-type field "${Wr}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          rr[or].unreliable = !0, rr[Or] || Object.defineProperty(rr, Or, {
+        setUnreliable(ff, tf) {
+          const If = ff[tf];
+          if ("string" !== typeof ff[If].type) throw new Error(`@unreliable cannot be applied to ref-type field "${tf}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          ff[If].unreliable = !0, ff[Sf] || Object.defineProperty(ff, Sf, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), rr[Or].push(or)
+          }), ff[Sf].push(If)
         },
-        setPatchOnly(rr, Wr) {
-          const or = rr[Wr];
-          if (rr[or].fullStateOnly) throw new Error(`field "${Wr}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          rr[or].patchOnly = !0, TW(rr, kr, or), TW(rr, hr, or)
+        setPatchOnly(ff, tf) {
+          const If = ff[tf];
+          if (ff[If].fullStateOnly) throw new Error(`field "${tf}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          ff[If].patchOnly = !0, gt(ff, Vf, If), gt(ff, jf, If)
         },
-        setDeprecated(rr, Wr) {
-          const or = rr[Wr];
-          rr[or].deprecated = !0, TW(rr, hr, or), Object.defineProperty(rr, or, {
-            value: rr[or],
+        setDeprecated(ff, tf) {
+          const If = ff[tf];
+          ff[If].deprecated = !0, gt(ff, jf, If), Object.defineProperty(ff, If, {
+            value: ff[If],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(rr, Wr) {
-          const or = rr[Wr];
-          if (rr[or].patchOnly) throw new Error(`field "${Wr}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          rr[or].fullStateOnly = !0, TW(rr, cr, or)
+        setFullStateOnly(ff, tf) {
+          const If = ff[tf];
+          if (ff[If].patchOnly) throw new Error(`field "${tf}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          ff[If].fullStateOnly = !0, gt(ff, Rf, If)
         },
-        setStream(rr, Wr) {
-          const or = rr[Wr];
-          rr[or].stream = !0, rr[br] || Object.defineProperty(rr, br, {
+        setStream(ff, tf) {
+          const If = ff[tf];
+          ff[If].stream = !0, ff[Pf] || Object.defineProperty(ff, Pf, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), rr[br].push(or)
+          }), ff[Pf].push(If)
         },
-        setStreamPriority(rr, Wr, or) {
-          const mr = rr[Wr];
-          rr[Gr] || Object.defineProperty(rr, Gr, {
+        setStreamPriority(ff, tf, If) {
+          const bf = ff[tf];
+          ff[yf] || Object.defineProperty(ff, yf, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), rr[Gr][mr] = or
+          }), ff[yf][bf] = If
         },
-        getStreamPriority: (rr, Wr) => rr?.[Gr]?.[Wr],
-        defineField(rr, Wr, or, mr, xr) {
-          const Vr = JW(xr, `${rr.name}.${mr}`),
+        getStreamPriority: (ff, tf) => ff?.[yf]?.[tf],
+        defineField(ff, tf, If, bf, ef) {
+          const Lf = it(ef, `${ff.name}.${bf}`),
             {
-              complexTypeKlass: Zr,
-              childType: dr
-            } = MW(Vr);
-          YW.addField(Wr, or, mr, Vr, Fm(mr, or, dr, Zr)), Wr[Qr][mr] && Object.defineProperty(rr.prototype, mr, Wr[Qr][mr]), ("string" === typeof Vr || GW(Vr)) && (Wr[ar] || Object.defineProperty(Wr, ar, {
+              complexTypeKlass: nf,
+              childType: Ef
+            } = xt(Lf);
+          pt.addField(tf, If, bf, Lf, Kb(bf, If, Ef, nf)), tf[kf][bf] && Object.defineProperty(ff.prototype, bf, tf[kf][bf]), ("string" === typeof Lf || ht(Lf)) && (tf[lf] || Object.defineProperty(tf, lf, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), Wr[ar][or] = "string" === typeof Vr ? WW[Vr] : IW(Vr.quantized))
+          }), tf[lf][If] = "string" === typeof Lf ? bt[Lf] : Gt(Lf.quantized))
         },
-        setFields(rr, Wr) {
-          const or = rr.prototype.constructor;
-          vW.register(or);
-          const mr = Object.getPrototypeOf(or),
-            xr = mr && mr[Symbol.metadata],
-            Vr = YW.initialize(or);
-          or[Rr] || (or[Rr] = Om[Rr]), or[gr] || (or[gr] = Om[gr]), or[Xr] || (or[Xr] = Om[Xr]), or.prototype.toJSON || (or.prototype.toJSON = Om.prototype.toJSON);
-          let Zr = Vr[Cr] ?? (xr && xr[Cr]) ?? -1;
-          Zr++, Vr[ar] || Object.defineProperty(Vr, ar, {
-            value: xr?.[ar] ? [...xr[ar]] : [],
+        setFields(ff, tf) {
+          const If = ff.prototype.constructor;
+          Zt.register(If);
+          const bf = Object.getPrototypeOf(If),
+            ef = bf && bf[Symbol.metadata],
+            Lf = pt.initialize(If);
+          If[af] || (If[af] = Sb[af]), If[df] || (If[df] = Sb[df]), If[sf] || (If[sf] = Sb[sf]), If.prototype.toJSON || (If.prototype.toJSON = Sb.prototype.toJSON);
+          let nf = Lf[Bf] ?? (ef && ef[Bf]) ?? -1;
+          nf++, Lf[lf] || Object.defineProperty(Lf, lf, {
+            value: ef?.[lf] ? [...ef[lf]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const dr in Wr) {
-            if (void 0 !== Vr[dr]) throw new Error(`@colyseus/schema: Duplicate '${dr}' definition on '${or.name||"(anonymous)"}'.`);
-            YW.defineField(or, Vr, Zr, dr, Wr[dr]), Zr++
+          for (const Ef in tf) {
+            if (void 0 !== Lf[Ef]) throw new Error(`@colyseus/schema: Duplicate '${Ef}' definition on '${If.name||"(anonymous)"}'.`);
+            pt.defineField(If, Lf, nf, Ef, tf[Ef]), nf++
           }
-          return rr
+          return ff
         },
-        isDeprecated: (rr, Wr) => !0 === rr[Wr].deprecated,
-        initialize(rr) {
-          const Wr = Object.getPrototypeOf(rr),
-            or = Wr[Symbol.metadata];
-          let mr = rr[Symbol.metadata] ?? Object.create(null);
-          if (Wr !== Om && mr === or && (mr = Object.create(null), or)) {
-            Object.setPrototypeOf(mr, or), Object.defineProperty(mr, Cr, {
-              value: or[Cr],
+        isDeprecated: (ff, tf) => !0 === ff[tf].deprecated,
+        initialize(ff) {
+          const tf = Object.getPrototypeOf(ff),
+            If = tf[Symbol.metadata];
+          let bf = ff[Symbol.metadata] ?? Object.create(null);
+          if (tf !== Sb && bf === If && (bf = Object.create(null), If)) {
+            Object.setPrototypeOf(bf, If), Object.defineProperty(bf, Bf, {
+              value: If[Bf],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== or[fr] && (Object.defineProperty(mr, fr, {
-              value: [...or[fr]],
+            }), void 0 !== If[Yf] && (Object.defineProperty(bf, Yf, {
+              value: [...If[Yf]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(mr, wr, {
+            }), Object.defineProperty(bf, Af, {
               value: {
-                ...or[wr]
+                ...If[Af]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const rr of uW) {
-              const Wr = or[rr];
-              void 0 !== Wr && Object.defineProperty(mr, rr, {
-                value: [...Wr],
+            for (const ff of qt) {
+              const tf = If[ff];
+              void 0 !== tf && Object.defineProperty(bf, ff, {
+                value: [...tf],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(mr, Qr, {
+            Object.defineProperty(bf, kf, {
               value: {
-                ...or[Qr]
+                ...If[kf]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(rr, Symbol.metadata, {
-            value: mr,
+          return Object.defineProperty(ff, Symbol.metadata, {
+            value: bf,
             writable: !1,
             configurable: !0
-          }), mr
+          }), bf
         },
-        isValidInstance: rr => rr.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(rr.constructor[Symbol.metadata], Cr),
-        getFields(rr) {
-          const Wr = rr[Symbol.metadata],
-            or = {};
-          for (let mr = 0; mr <= Wr[Cr]; mr++) or[Wr[mr].name] = Wr[mr].type;
-          return or
+        isValidInstance: ff => ff.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(ff.constructor[Symbol.metadata], Bf),
+        getFields(ff) {
+          const tf = ff[Symbol.metadata],
+            If = {};
+          for (let bf = 0; bf <= tf[Bf]; bf++) If[tf[bf].name] = tf[bf].type;
+          return If
         },
-        hasViewTagAtIndex: (rr, Wr) => rr?.[fr]?.includes(Wr),
-        hasUnreliableAtIndex: (rr, Wr) => rr?.[Or]?.includes(Wr),
-        hasPatchOnlyAtIndex: (rr, Wr) => rr?.[kr]?.includes(Wr),
-        hasFullStateOnlyAtIndex: (rr, Wr) => rr?.[cr]?.includes(Wr),
-        hasStreamAtIndex: (rr, Wr) => rr?.[br]?.includes(Wr)
+        hasViewTagAtIndex: (ff, tf) => ff?.[Yf]?.includes(tf),
+        hasUnreliableAtIndex: (ff, tf) => ff?.[Sf]?.includes(tf),
+        hasPatchOnlyAtIndex: (ff, tf) => ff?.[Vf]?.includes(tf),
+        hasFullStateOnlyAtIndex: (ff, tf) => ff?.[Rf]?.includes(tf),
+        hasStreamAtIndex: (ff, tf) => ff?.[Pf]?.includes(tf)
       },
-      sW = (rr, Wr, or) => rr(Wr, or);
-    class yW {
+      Ft = (ff, tf, If) => ff(tf, If);
+    class Ht {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(rr) {
-        this.ops = new Uint8Array(Math.max(rr + 1, 1))
+      constructor(ff) {
+        this.ops = new Uint8Array(Math.max(ff + 1, 1))
       }
-      record(rr, Wr) {
-        const or = this.ops[rr];
-        0 === or ? this.ops[rr] = Wr : (or === xr.DELETE || or === xr.ADD && Wr === xr.DELETE_AND_ADD) && (this.ops[rr] = xr.DELETE_AND_ADD), rr < 32 ? this.dirtyLow |= 1 << rr : this.dirtyHigh |= 1 << rr - 32
+      record(ff, tf) {
+        const If = this.ops[ff];
+        0 === If ? this.ops[ff] = tf : (If === ef.DELETE || If === ef.ADD && tf === ef.DELETE_AND_ADD) && (this.ops[ff] = ef.DELETE_AND_ADD), ff < 32 ? this.dirtyLow |= 1 << ff : this.dirtyHigh |= 1 << ff - 32
       }
-      recordDelete(rr, Wr) {
-        this.ops[rr] = Wr, rr < 32 ? this.dirtyLow |= 1 << rr : this.dirtyHigh |= 1 << rr - 32
+      recordDelete(ff, tf) {
+        this.ops[ff] = tf, ff < 32 ? this.dirtyLow |= 1 << ff : this.dirtyHigh |= 1 << ff - 32
       }
-      recordRaw(rr, Wr) {
-        this.record(rr, Wr)
+      recordRaw(ff, tf) {
+        this.record(ff, tf)
       }
-      operationAt(rr) {
-        const Wr = this.ops[rr];
-        return 0 === Wr ? void 0 : Wr
+      operationAt(ff) {
+        const tf = this.ops[ff];
+        return 0 === tf ? void 0 : tf
       }
-      setOperationAt(rr, Wr) {
-        this.ops[rr] = Wr
+      setOperationAt(ff, tf) {
+        this.ops[ff] = tf
       }
-      forEach(rr) {
-        this.forEachWithCtx(rr, sW)
+      forEach(ff) {
+        this.forEachWithCtx(ff, Ft)
       }
-      forEachWithCtx(rr, Wr) {
-        let or = this.dirtyLow,
-          mr = this.dirtyHigh;
-        const xr = this.ops;
-        for (; 0 !== or;) {
-          const mr = or & -or,
-            Vr = 31 - Math.clz32(mr);
-          or ^= mr, Wr(rr, Vr, xr[Vr])
+      forEachWithCtx(ff, tf) {
+        let If = this.dirtyLow,
+          bf = this.dirtyHigh;
+        const ef = this.ops;
+        for (; 0 !== If;) {
+          const bf = If & -If,
+            Lf = 31 - Math.clz32(bf);
+          If ^= bf, tf(ff, Lf, ef[Lf])
         }
-        for (; 0 !== mr;) {
-          const or = mr & -mr,
-            Vr = 31 - Math.clz32(or) + 32;
-          mr ^= or, Wr(rr, Vr, xr[Vr])
+        for (; 0 !== bf;) {
+          const If = bf & -bf,
+            Lf = 31 - Math.clz32(If) + 32;
+          bf ^= If, tf(ff, Lf, ef[Lf])
         }
       }
       size() {
-        return PW(this.dirtyLow) + PW(this.dirtyHigh)
+        return tI(this.dirtyLow) + tI(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2917,359 +2916,359 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class iW {
-      YG = new Map;
+    class fI {
+      bS = new Map;
       pureOps = [];
-      record(rr, Wr) {
-        const or = this.YG.get(rr);
-        void 0 === or ? this.YG.set(rr, Wr) : (or === xr.DELETE || or === xr.ADD && Wr === xr.DELETE_AND_ADD) && this.YG.set(rr, xr.DELETE_AND_ADD)
+      record(ff, tf) {
+        const If = this.bS.get(ff);
+        void 0 === If ? this.bS.set(ff, tf) : (If === ef.DELETE || If === ef.ADD && tf === ef.DELETE_AND_ADD) && this.bS.set(ff, ef.DELETE_AND_ADD)
       }
-      recordDelete(rr, Wr) {
-        this.YG.set(rr, Wr)
+      recordDelete(ff, tf) {
+        this.bS.set(ff, tf)
       }
-      recordRaw(rr, Wr) {
-        this.YG.set(rr, Wr)
+      recordRaw(ff, tf) {
+        this.bS.set(ff, tf)
       }
-      recordPure(rr) {
-        this.pureOps.push([this.YG.size, rr])
+      recordPure(ff) {
+        this.pureOps.push([this.bS.size, ff])
       }
-      operationAt(rr) {
-        return this.YG.get(rr)
+      operationAt(ff) {
+        return this.bS.get(ff)
       }
-      setOperationAt(rr, Wr) {
-        this.YG.has(rr) && this.YG.set(rr, Wr)
+      setOperationAt(ff, tf) {
+        this.bS.has(ff) && this.bS.set(ff, tf)
       }
-      forEach(rr) {
-        this.forEachWithCtx(rr, sW)
+      forEach(ff) {
+        this.forEachWithCtx(ff, Ft)
       }
-      forEachWithCtx(rr, Wr) {
-        const or = this.pureOps;
-        if (or.length > 0) {
-          let mr = 0,
-            xr = 0;
-          for (const [Vr, Zr] of this.YG) {
-            for (; mr < or.length && or[mr][0] <= xr;) {
-              const xr = or[mr++][1];
-              Wr(rr, -xr, xr)
+      forEachWithCtx(ff, tf) {
+        const If = this.pureOps;
+        if (If.length > 0) {
+          let bf = 0,
+            ef = 0;
+          for (const [Lf, nf] of this.bS) {
+            for (; bf < If.length && If[bf][0] <= ef;) {
+              const ef = If[bf++][1];
+              tf(ff, -ef, ef)
             }
-            Wr(rr, Vr, Zr), xr++
+            tf(ff, Lf, nf), ef++
           }
-          for (; mr < or.length;) {
-            const xr = or[mr++][1];
-            Wr(rr, -xr, xr)
+          for (; bf < If.length;) {
+            const ef = If[bf++][1];
+            tf(ff, -ef, ef)
           }
         } else
-          for (const [mr, xr] of this.YG) Wr(rr, mr, xr)
+          for (const [bf, ef] of this.bS) tf(ff, bf, ef)
       }
       size() {
-        return this.YG.size + this.pureOps.length
+        return this.bS.size + this.pureOps.length
       }
       has() {
-        return this.YG.size > 0 || this.pureOps.length > 0
+        return this.bS.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.YG.clear(), this.pureOps.length = 0
+        this.bS.clear(), this.pureOps.length = 0
       }
-      shift(rr) {
-        const Wr = new Map;
-        for (const [or, mr] of this.YG) Wr.set(or + rr, mr);
-        this.YG = Wr
+      shift(ff) {
+        const tf = new Map;
+        for (const [If, bf] of this.bS) tf.set(If + ff, bf);
+        this.bS = tf
       }
     }
 
-    function PW(rr) {
-      return 16843009 * ((rr = (858993459 & (rr -= rr >>> 1 & 1431655765)) + (rr >>> 2 & 858993459)) + (rr >>> 4) & 252645135) >>> 24
+    function tI(ff) {
+      return 16843009 * ((ff = (858993459 & (ff -= ff >>> 1 & 1431655765)) + (ff >>> 2 & 858993459)) + (ff >>> 4) & 252645135) >>> 24
     }
 
-    function jW(rr) {
-      if (void 0 === rr) return 0;
-      let Wr = 0;
-      for (let or = 0, mr = rr.length; or < mr; or++) {
-        const mr = rr[or];
-        mr < 32 && (Wr |= 1 << mr)
+    function II(ff) {
+      if (void 0 === ff) return 0;
+      let tf = 0;
+      for (let If = 0, bf = ff.length; If < bf; If++) {
+        const bf = ff[If];
+        bf < 32 && (tf |= 1 << bf)
       }
-      return Wr
+      return tf
     }
 
-    function ro(rr) {
-      const Wr = rr.constructor;
-      if (Object.prototype.hasOwnProperty.call(Wr, Fr)) return Wr[Fr];
-      const or = Wr[Symbol.metadata],
-        mr = YW.isValidInstance(rr),
-        xr = (or?.[fr]?.length ?? 0) > 0,
-        Vr = function(rr) {
-          const Wr = [],
-            or = [],
-            mr = [],
-            xr = [],
-            Vr = rr?.[Cr];
-          if (void 0 === Vr) return {
-            names: Wr,
-            types: or,
-            tags: mr,
-            encoders: xr
+    function bI(ff) {
+      const tf = ff.constructor;
+      if (Object.prototype.hasOwnProperty.call(tf, Kf)) return tf[Kf];
+      const If = tf[Symbol.metadata],
+        bf = pt.isValidInstance(ff),
+        ef = (If?.[Yf]?.length ?? 0) > 0,
+        Lf = function(ff) {
+          const tf = [],
+            If = [],
+            bf = [],
+            ef = [],
+            Lf = ff?.[Bf];
+          if (void 0 === Lf) return {
+            names: tf,
+            types: If,
+            tags: bf,
+            encoders: ef
           };
-          const Zr = rr[ar];
-          for (let dr = 0; dr <= Vr; dr++) {
-            const Vr = rr[dr];
-            void 0 !== Vr ? (Wr[dr] = Vr.name, or[dr] = Vr.type, mr[dr] = Vr.tag, xr[dr] = Zr?.[dr]) : (Wr[dr] = void 0, or[dr] = void 0, mr[dr] = void 0, xr[dr] = void 0)
+          const nf = ff[lf];
+          for (let Ef = 0; Ef <= Lf; Ef++) {
+            const Lf = ff[Ef];
+            void 0 !== Lf ? (tf[Ef] = Lf.name, If[Ef] = Lf.type, bf[Ef] = Lf.tag, ef[Ef] = nf?.[Ef]) : (tf[Ef] = void 0, If[Ef] = void 0, bf[Ef] = void 0, ef[Ef] = void 0)
           }
           return {
-            names: Wr,
-            types: or,
-            tags: mr,
-            encoders: xr
+            names: tf,
+            types: If,
+            tags: bf,
+            encoders: ef
           }
-        }(or),
-        Zr = mr && !xr ? void 0 : Wr[nr],
-        dr = {
-          encoder: Wr[gr],
-          filter: Zr,
-          metadata: or,
-          isSchema: mr,
-          filterBitmask: mr ? jW(or?.[fr]) : 0,
-          hasAnyFullStateOnly: (or?.[cr]?.length ?? 0) > 0,
-          hasAnyUnreliable: (or?.[Or]?.length ?? 0) > 0,
-          hasAnyStream: (or?.[br]?.length ?? 0) > 0,
-          hasAnyView: xr,
-          fullStateOnlyBitmask: jW(or?.[cr]),
-          unreliableBitmask: jW(or?.[Or]),
-          streamBitmask: jW(or?.[br]),
-          names: Vr.names,
-          types: Vr.types,
-          tags: Vr.tags,
-          encoders: Vr.encoders
+        }(If),
+        nf = bf && !ef ? void 0 : tf[Df],
+        Ef = {
+          encoder: tf[df],
+          filter: nf,
+          metadata: If,
+          isSchema: bf,
+          filterBitmask: bf ? II(If?.[Yf]) : 0,
+          hasAnyFullStateOnly: (If?.[Rf]?.length ?? 0) > 0,
+          hasAnyUnreliable: (If?.[Sf]?.length ?? 0) > 0,
+          hasAnyStream: (If?.[Pf]?.length ?? 0) > 0,
+          hasAnyView: ef,
+          fullStateOnlyBitmask: II(If?.[Rf]),
+          unreliableBitmask: II(If?.[Sf]),
+          streamBitmask: II(If?.[Pf]),
+          names: Lf.names,
+          types: Lf.types,
+          tags: Lf.tags,
+          encoders: Lf.encoders
         };
-      return Object.defineProperty(Wr, Fr, {
-        value: dr,
+      return Object.defineProperty(tf, Kf, {
+        value: Ef,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), dr
+      }), Ef
     }
 
-    function Wo(rr, Wr) {
-      if (void 0 !== rr.parentRef && Wr(rr.parentRef, rr._parentIndex)) return !0;
-      for (let or = rr.extraParents; void 0 !== or; or = or.next)
-        if (Wr(or.ref, or.index)) return !0;
+    function eI(ff, tf) {
+      if (void 0 !== ff.parentRef && tf(ff.parentRef, ff._parentIndex)) return !0;
+      for (let If = ff.extraParents; void 0 !== If; If = If.next)
+        if (tf(If.ref, If.index)) return !0;
       return !1
     }
-    const oo = (rr, Wr) => {
-        rr.isFieldUnreliable(Wr) ? rr.ensureUnreliableRecorder().record(Wr, xr.ADD) : rr.record(Wr, xr.ADD)
+    const LI = (ff, tf) => {
+        ff.isFieldUnreliable(tf) ? ff.ensureUnreliableRecorder().record(tf, ef.ADD) : ff.record(tf, ef.ADD)
       },
-      mo = (rr, Wr) => rr(Wr);
+      nI = (ff, tf) => ff(tf);
 
-    function xo(rr, Wr, or) {
-      const mr = rr.refTarget;
-      if (void 0 !== mr[Ur]) {
-        if (rr.isPatchOnly) return;
-        if (Array.isArray(mr.items)) {
-          const rr = mr.items;
-          for (let mr = 0, xr = rr.length; mr < xr; mr++) void 0 !== rr[mr] && or(Wr, mr)
-        } else if (void 0 !== mr.journal)
-          for (const [rr, xr] of mr.journal.keyByIndex) mr.$items.has(xr) && or(Wr, rr);
-        else if (void 0 !== mr.$items)
-          for (const rr of mr.$items.keys()) or(Wr, rr)
+    function EI(ff, tf, If) {
+      const bf = ff.refTarget;
+      if (void 0 !== bf[Cf]) {
+        if (ff.isPatchOnly) return;
+        if (Array.isArray(bf.items)) {
+          const ff = bf.items;
+          for (let bf = 0, ef = ff.length; bf < ef; bf++) void 0 !== ff[bf] && If(tf, bf)
+        } else if (void 0 !== bf.journal)
+          for (const [ff, ef] of bf.journal.keyByIndex) bf.$items.has(ef) && If(tf, ff);
+        else if (void 0 !== bf.$items)
+          for (const ff of bf.$items.keys()) If(tf, ff)
       } else {
-        const xr = rr.metadata;
-        if (!xr) return;
-        const Vr = xr[Cr] ?? -1,
-          Zr = xr[hr],
-          dr = rr.encDescriptor.names;
-        for (let rr = 0; rr <= Vr; rr++) {
-          const xr = dr[rr];
-          if (void 0 === xr) continue;
-          if (Zr && Zr.includes(rr)) continue;
-          const Vr = mr[xr];
-          void 0 !== Vr && null !== Vr && or(Wr, rr)
+        const ef = ff.metadata;
+        if (!ef) return;
+        const Lf = ef[Bf] ?? -1,
+          nf = ef[jf],
+          Ef = ff.encDescriptor.names;
+        for (let ff = 0; ff <= Lf; ff++) {
+          const ef = Ef[ff];
+          if (void 0 === ef) continue;
+          if (nf && nf.includes(ff)) continue;
+          const Lf = bf[ef];
+          void 0 !== Lf && null !== Lf && If(tf, ff)
         }
       }
     }
 
-    function Vo(rr, Wr, or, mr) {
-      ! function(rr, Wr, or) {
-        if (!Wr) return;
-        const mr = Wr[Nr],
-          xr = !mr._isSchema;
-        let Vr;
-        xr ? (Wr = mr.parent, or = mr.parentIndex, Vr = Wr?.[Nr].metadata) : Vr = mr.metadata;
-        const Zr = (Vr?.[kr]?.includes(or) ? Co : 0) | (Vr?.[cr]?.includes(or) ? Ao : 0),
-          dr = mr.flags & Oo | Zr,
-          Rr = rr.flags;
-        rr.flags = Rr | dr;
-        dr & ~Rr & Ao && (rr.reset(), rr.unreliableRecorder?.reset());
-        const gr = rr.root?.types;
-        if (!gr?.hasFilters) return;
-        const Xr = Vr?.[fr]?.includes(or) ?? !1,
-          nr = Vr?.[br]?.includes(or) ?? !1,
-          Sr = mr.isFiltered || Xr || nr;
-        if (rr.isFiltered = Sr, nr && !xr) {
-          rr.isStreamCollection = !0;
-          const Wr = CW(rr.ref);
-          if (void 0 === Wr.priority) {
-            const rr = YW.getStreamPriority(Vr, or);
-            void 0 !== rr && (Wr.priority = rr)
+    function aI(ff, tf, If, bf) {
+      ! function(ff, tf, If) {
+        if (!tf) return;
+        const bf = tf[of],
+          ef = !bf._isSchema;
+        let Lf;
+        ef ? (tf = bf.parent, If = bf.parentIndex, Lf = tf?.[of].metadata) : Lf = bf.metadata;
+        const nf = (Lf?.[Vf]?.includes(If) ? BI : 0) | (Lf?.[Rf]?.includes(If) ? QI : 0),
+          Ef = bf.flags & SI | nf,
+          af = ff.flags;
+        ff.flags = af | Ef;
+        Ef & ~af & QI && (ff.reset(), ff.unreliableRecorder?.reset());
+        const df = ff.root?.types;
+        if (!df?.hasFilters) return;
+        const sf = Lf?.[Yf]?.includes(If) ?? !1,
+          Df = Lf?.[Pf]?.includes(If) ?? !1,
+          zf = bf.isFiltered || sf || Df;
+        if (ff.isFiltered = zf, Df && !ef) {
+          ff.isStreamCollection = !0;
+          const tf = Yt(ff.ref);
+          if (void 0 === tf.priority) {
+            const ff = pt.getStreamPriority(Lf, If);
+            void 0 !== ff && (tf.priority = ff)
           }
-          rr.root?.registerStream(rr.ref)
+          ff.root?.registerStream(ff.ref)
         }
-        if (Sr) {
-          const Wr = Ro(rr);
-          rr.isVisibilitySharedWithParent = mr.isFiltered && Wr && !nr && (!Xr || xr && Vr[or].tag !== Um)
+        if (zf) {
+          const tf = cI(ff);
+          ff.isVisibilitySharedWithParent = bf.isFiltered && tf && !Df && (!sf || ef && Lf[If].tag !== Cb)
         }
-      }(rr, Wr, or), rr.isFullStateOnly || (rr.has() && rr.root?.enqueueChangeTree(rr), rr.unreliableRecorder?.has() && rr.root?.enqueueUnreliable(rr), rr.has() || rr.unreliableRecorder?.has() || rr.root?.enqueueChangeTree(rr))
+      }(ff, tf, If), ff.isFullStateOnly || (ff.has() && ff.root?.enqueueChangeTree(ff), ff.unreliableRecorder?.has() && ff.root?.enqueueUnreliable(ff), ff.has() || ff.unreliableRecorder?.has() || ff.root?.enqueueChangeTree(ff))
     }
 
-    function Zo(rr) {
-      const Wr = rr.pendingFilterRefresh;
-      for (let or = 0; or < Wr.length; or++) {
-        const rr = Wr[or];
-        0 !== (rr.flags & wo) && go(rr)
+    function dI(ff) {
+      const tf = ff.pendingFilterRefresh;
+      for (let If = 0; If < tf.length; If++) {
+        const ff = tf[If];
+        0 !== (ff.flags & AI) && sI(ff)
       }
-      Wr.length = 0
+      tf.length = 0
     }
 
-    function Ro(rr) {
-      return rr._isSchema || "string" !== typeof rr.refTarget[Ur]
+    function cI(ff) {
+      return ff._isSchema || "string" !== typeof ff.refTarget[Cf]
     }
 
-    function go(rr) {
-      rr.flags &= ~wo;
-      const Wr = rr.root;
-      if (void 0 === Wr || void 0 === rr.parentRef) return;
-      const or = Ro(rr);
-      let mr = Bo(rr, rr.parentRef, rr._parentIndex, or);
-      for (let Vr = rr.extraParents; void 0 !== Vr && mr !== Eo; Vr = Vr.next) mr |= Bo(rr, Vr.ref, Vr.index, or);
-      if (0 === mr) return;
-      rr.isVisibilitySharedWithParent = 0 !== (mr & So);
-      const xr = 0 === (mr & no);
-      xr !== rr.isFiltered && (rr.isFiltered = xr, xr || rr.isFullStateOnly || (rr.forEachLiveWithCtx(rr, oo), rr.has() && Wr.enqueueChangeTree(rr), rr.unreliableRecorder?.has() && Wr.enqueueUnreliable(rr)), rr.forEachChildWithCtx(rr, No))
+    function sI(ff) {
+      ff.flags &= ~AI;
+      const tf = ff.root;
+      if (void 0 === tf || void 0 === ff.parentRef) return;
+      const If = cI(ff);
+      let bf = oI(ff, ff.parentRef, ff._parentIndex, If);
+      for (let Lf = ff.extraParents; void 0 !== Lf && bf !== XI; Lf = Lf.next) bf |= oI(ff, Lf.ref, Lf.index, If);
+      if (0 === bf) return;
+      ff.isVisibilitySharedWithParent = 0 !== (bf & uI);
+      const ef = 0 === (bf & zI);
+      ef !== ff.isFiltered && (ff.isFiltered = ef, ef || ff.isFullStateOnly || (ff.forEachLiveWithCtx(ff, LI), ff.has() && tf.enqueueChangeTree(ff), ff.unreliableRecorder?.has() && tf.enqueueUnreliable(ff)), ff.forEachChildWithCtx(ff, CI))
     }
-    const Xo = 1,
-      no = 2,
-      So = 4,
-      Eo = Xo | no | So;
+    const DI = 1,
+      zI = 2,
+      uI = 4,
+      XI = DI | zI | uI;
 
-    function Bo(rr, Wr, or, mr) {
-      const xr = Wr[Nr];
-      if (xr.root !== rr.root || ! function(rr, Wr, or) {
-          const mr = Wr.refTarget;
-          if (Wr.isArray) {
-            const Wr = mr.items,
-              xr = Wr[or];
-            if (void 0 !== xr && xr[Nr] === rr) return !0;
-            for (let or = 0, mr = Wr.length; or < mr; or++) {
-              const mr = Wr[or];
-              if (void 0 !== mr && mr[Nr] === rr) return !0
+    function oI(ff, tf, If, bf) {
+      const ef = tf[of];
+      if (ef.root !== ff.root || ! function(ff, tf, If) {
+          const bf = tf.refTarget;
+          if (tf.isArray) {
+            const tf = bf.items,
+              ef = tf[If];
+            if (void 0 !== ef && ef[of] === ff) return !0;
+            for (let If = 0, bf = tf.length; If < bf; If++) {
+              const bf = tf[If];
+              if (void 0 !== bf && bf[of] === ff) return !0
             }
             return !1
           }
-          const xr = Wr.getValue(or);
-          return void 0 !== xr && xr[Nr] === rr
-        }(rr, xr, or)) return 0;
-      xr.flags & wo && go(xr);
-      let Vr = Xo;
-      if (xr._isSchema) {
-        void 0 !== xr.encDescriptor.tags[or] || xr.isFieldStream(or) || (xr.isFiltered ? mr && (Vr |= So) : Vr |= no)
-      } else if (xr.isFiltered) {
-        if (mr && !xr.isStreamCollection) {
-          const rr = xr.parent?.[Nr];
-          (rr?._isSchema ? rr.encDescriptor.tags[xr.parentIndex] : void 0) !== Um && (Vr |= So)
+          const ef = tf.getValue(If);
+          return void 0 !== ef && ef[of] === ff
+        }(ff, ef, If)) return 0;
+      ef.flags & AI && sI(ef);
+      let Lf = DI;
+      if (ef._isSchema) {
+        void 0 !== ef.encDescriptor.tags[If] || ef.isFieldStream(If) || (ef.isFiltered ? bf && (Lf |= uI) : Lf |= zI)
+      } else if (ef.isFiltered) {
+        if (bf && !ef.isStreamCollection) {
+          const ff = ef.parent?.[of];
+          (ff?._isSchema ? ff.encDescriptor.tags[ef.parentIndex] : void 0) !== Cb && (Lf |= uI)
         }
-      } else Vr |= no;
-      return Vr
+      } else Lf |= zI;
+      return Lf
     }
-    const No = (rr, Wr, or) => {
-      go(Wr)
+    const CI = (ff, tf, If) => {
+      sI(tf)
     };
 
-    function Uo(rr, Wr, or, mr) {
-      if (rr.addParent(Wr, mr), !or) return;
-      const xr = or.add(rr);
-      or !== rr.root && (rr.root = or, Vo(rr, Wr, mr));
-      const Vr = Wr?.[Nr];
-      if (void 0 !== Vr && void 0 !== Vr.subscribedViews && void 0 !== Wr[Ur] && function(rr, Wr, or, mr) {
-          const xr = rr.subscribedViews;
-          if (void 0 === xr) return;
-          const Vr = rr.isStreamCollection,
-            Zr = Vr ? rr.ref : void 0,
-            dr = Vr ? void 0 : or[Nr];
-          for (let Rr = 0, gr = xr.length; Rr < gr; Rr++) {
-            let rr = xr[Rr];
-            for (; 0 !== rr;) {
-              const or = rr & -rr;
-              rr ^= or;
-              const gr = 32 * Rr + (31 - Math.clz32(or)),
-                Xr = mr.activeViews.get(gr),
-                nr = Xr?.deref();
-              void 0 !== nr ? Vr ? kW(Zr, gr, Wr) : void 0 !== dr && nr.markVisible(dr) : xr[Rr] &= ~or
+    function wI(ff, tf, If, bf) {
+      if (ff.addParent(tf, bf), !If) return;
+      const ef = If.add(ff);
+      If !== ff.root && (ff.root = If, aI(ff, tf, bf));
+      const Lf = tf?.[of];
+      if (void 0 !== Lf && void 0 !== Lf.subscribedViews && void 0 !== tf[Cf] && function(ff, tf, If, bf) {
+          const ef = ff.subscribedViews;
+          if (void 0 === ef) return;
+          const Lf = ff.isStreamCollection,
+            nf = Lf ? ff.ref : void 0,
+            Ef = Lf ? void 0 : If[of];
+          for (let af = 0, df = ef.length; af < df; af++) {
+            let ff = ef[af];
+            for (; 0 !== ff;) {
+              const If = ff & -ff;
+              ff ^= If;
+              const df = 32 * af + (31 - Math.clz32(If)),
+                sf = bf.activeViews.get(df),
+                Df = sf?.deref();
+              void 0 !== Df ? Lf ? Rt(nf, df, tf) : void 0 !== Ef && Df.markVisible(Ef) : ef[af] &= ~If
             }
           }
-        }(Vr, mr, rr.ref, or), xr) {
-        let Wr = Ko[Lo];
-        void 0 === Wr && (Wr = {
+        }(Lf, bf, ff.ref, If), ef) {
+        let tf = TI[OI];
+        void 0 === tf && (tf = {
           parentRef: void 0,
           root: void 0
-        }, Ko[Lo] = Wr), Wr.parentRef = rr.ref, Wr.root = or, Lo++, Do(rr, Wr, Qo), Lo--
+        }, TI[OI] = tf), tf.parentRef = ff.ref, tf.root = If, OI++, JI(ff, tf, kI), OI--
       }
     }
 
-    function zo(rr, Wr, or) {
-      rr(Wr, or)
+    function UI(ff, tf, If) {
+      ff(tf, If)
     }
 
-    function Do(rr, Wr, or) {
-      const mr = rr.refTarget;
-      if (mr[Ur]) {
-        if ("string" !== typeof mr[Ur]) {
-          const rr = mr.items;
-          if (void 0 !== rr)
-            for (let mr = 0, xr = rr.length; mr < xr; mr++) {
-              const xr = rr[mr];
-              xr && or(Wr, xr[Nr], mr)
+    function JI(ff, tf, If) {
+      const bf = ff.refTarget;
+      if (bf[Cf]) {
+        if ("string" !== typeof bf[Cf]) {
+          const ff = bf.items;
+          if (void 0 !== ff)
+            for (let bf = 0, ef = ff.length; bf < ef; bf++) {
+              const ef = ff[bf];
+              ef && If(tf, ef[of], bf)
             } else {
-              const rr = mr.$items,
-                xr = mr._collectionIndexes;
-              for (const mr of rr.keys()) {
-                const Vr = rr.get(mr);
-                Vr && or(Wr, Vr[Nr], xr?.[mr] ?? mr)
+              const ff = bf.$items,
+                ef = bf._collectionIndexes;
+              for (const bf of ff.keys()) {
+                const Lf = ff.get(bf);
+                Lf && If(tf, Lf[of], ef?.[bf] ?? bf)
               }
             }
         }
       } else {
-        const xr = rr.metadata,
-          Vr = xr?.[Ar];
-        if (!Vr) return;
-        const Zr = rr.encDescriptor.names;
-        for (let rr = 0, dr = Vr.length; rr < dr; rr++) {
-          const xr = Vr[rr],
-            dr = mr[Zr[xr]];
-          dr && or(Wr, dr[Nr], xr)
+        const ef = ff.metadata,
+          Lf = ef?.[Qf];
+        if (!Lf) return;
+        const nf = ff.encDescriptor.names;
+        for (let ff = 0, Ef = Lf.length; ff < Ef; ff++) {
+          const ef = Lf[ff],
+            Ef = bf[nf[ef]];
+          Ef && If(tf, Ef[of], ef)
         }
       }
     }
 
-    function po(rr, Wr, or) {
-      Wr.root !== rr ? Wr.setRoot(rr) : rr.add(Wr)
+    function rI(ff, tf, If) {
+      tf.root !== ff ? tf.setRoot(ff) : ff.add(tf)
     }
-    const Ko = [];
-    let Lo = 0;
+    const TI = [];
+    let OI = 0;
 
-    function Qo(rr, Wr, or) {
-      if (Wr.root === rr.root) return rr.root.add(Wr), void rr.root.moveNextToParent(Wr);
-      Wr.setParent(rr.parentRef, rr.root, or)
+    function kI(ff, tf, If) {
+      if (tf.root === ff.root) return ff.root.add(tf), void ff.root.moveNextToParent(tf);
+      tf.setParent(ff.parentRef, ff.root, If)
     }
 
-    function Fo(rr, Wr, or) {
-      const mr = (3 & or) << 3;
-      return or < 4 ? rr >>> mr & 255 : Wr >>> mr & 255
+    function KI(ff, tf, If) {
+      const bf = (3 & If) << 3;
+      return If < 4 ? ff >>> bf & 255 : tf >>> bf & 255
     }
-    const ao = (rr, Wr, or) => rr(Wr, or);
-    const Co = 16,
-      Ao = 32,
-      fo = 128,
-      wo = 256,
-      Oo = Co | Ao;
-    class ko {
+    const lI = (ff, tf, If) => ff(tf, If);
+    const BI = 16,
+      QI = 32,
+      YI = 128,
+      AI = 256,
+      SI = BI | QI;
+    class VI {
       ref;
       refTarget;
       get isArray() {
@@ -3302,183 +3301,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(rr) {
-        this.flags = rr ? 1 | this.flags : -2 & this.flags
+      set isFiltered(ff) {
+        this.flags = ff ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(rr) {
-        this.flags = rr ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(ff) {
+        this.flags = ff ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(rr) {
-        this.flags = rr ? 4 | this.flags : -5 & this.flags
+      set isNew(ff) {
+        this.flags = ff ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(rr) {
-        this.flags = rr ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(ff) {
+        this.flags = ff ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & Co)
+        return 0 !== (this.flags & BI)
       }
-      set isPatchOnly(rr) {
-        this.flags = rr ? this.flags | Co : this.flags & ~Co
+      set isPatchOnly(ff) {
+        this.flags = ff ? this.flags | BI : this.flags & ~BI
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & Ao)
+        return 0 !== (this.flags & QI)
       }
-      set isFullStateOnly(rr) {
-        this.flags = rr ? this.flags | Ao : this.flags & ~Ao
+      set isFullStateOnly(ff) {
+        this.flags = ff ? this.flags | QI : this.flags & ~QI
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(rr) {
-        this.flags = rr ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(ff) {
+        this.flags = ff ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & fo)
+        return 0 !== (this.flags & YI)
       }
-      set needsRestage(rr) {
-        this.flags = rr ? this.flags | fo : -129 & this.flags
+      set needsRestage(ff) {
+        this.flags = ff ? this.flags | YI : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new yW(this.metadata?.[Cr] ?? 0) : new iW), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new Ht(this.metadata?.[Bf] ?? 0) : new fI), this.unreliableRecorder
       }
-      isFieldUnreliable(rr) {
-        const Wr = this.encDescriptor;
-        return !!Wr.hasAnyUnreliable && (rr < 32 ? 0 !== (Wr.unreliableBitmask & 1 << rr) : YW.hasUnreliableAtIndex(this.metadata, rr))
+      isFieldUnreliable(ff) {
+        const tf = this.encDescriptor;
+        return !!tf.hasAnyUnreliable && (ff < 32 ? 0 !== (tf.unreliableBitmask & 1 << ff) : pt.hasUnreliableAtIndex(this.metadata, ff))
       }
-      isFieldFullStateOnly(rr) {
+      isFieldFullStateOnly(ff) {
         if (this.isFullStateOnly) return !0;
-        const Wr = this.encDescriptor;
-        return !!Wr.hasAnyFullStateOnly && (rr < 32 ? 0 !== (Wr.fullStateOnlyBitmask & 1 << rr) : YW.hasFullStateOnlyAtIndex(this.metadata, rr))
+        const tf = this.encDescriptor;
+        return !!tf.hasAnyFullStateOnly && (ff < 32 ? 0 !== (tf.fullStateOnlyBitmask & 1 << ff) : pt.hasFullStateOnlyAtIndex(this.metadata, ff))
       }
-      isFieldStream(rr) {
-        const Wr = this.encDescriptor;
-        return !!Wr.hasAnyStream && (rr < 32 ? 0 !== (Wr.streamBitmask & 1 << rr) : YW.hasStreamAtIndex(this.metadata, rr))
+      isFieldStream(ff) {
+        const tf = this.encDescriptor;
+        return !!tf.hasAnyStream && (ff < 32 ? 0 !== (tf.streamBitmask & 1 << ff) : pt.hasStreamAtIndex(this.metadata, ff))
       }
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr;
-        this.ref = rr, this.refTarget = Wr;
-        const or = ro(rr);
-        this.encDescriptor = or, this.metadata = or.metadata;
-        const mr = or.isSchema;
-        if (this._isSchema = mr, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, mr) {
-          const rr = this.metadata?.[Cr] ?? 0;
-          rr > 7 && (this.ops = new Uint8Array(rr + 1))
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff;
+        this.ref = ff, this.refTarget = tf;
+        const If = bI(ff);
+        this.encDescriptor = If, this.metadata = If.metadata;
+        const bf = If.isSchema;
+        if (this._isSchema = bf, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, bf) {
+          const ff = this.metadata?.[Bf] ?? 0;
+          ff > 7 && (this.ops = new Uint8Array(ff + 1))
         } else this.collDirty = new Map
       }
-      _opAt(rr) {
-        const Wr = this.ops;
-        if (void 0 !== Wr) return Wr[rr];
-        const or = (3 & rr) << 3;
-        return rr < 4 ? this.opsLow >>> or & 255 : this.opsHigh >>> or & 255
+      _opAt(ff) {
+        const tf = this.ops;
+        if (void 0 !== tf) return tf[ff];
+        const If = (3 & ff) << 3;
+        return ff < 4 ? this.opsLow >>> If & 255 : this.opsHigh >>> If & 255
       }
-      _opPut(rr, Wr) {
-        const or = this.ops;
-        if (void 0 !== or) return void(or[rr] = Wr);
-        const mr = (3 & rr) << 3,
-          xr = ~(255 << mr);
-        rr < 4 ? this.opsLow = this.opsLow & xr | Wr << mr : this.opsHigh = this.opsHigh & xr | Wr << mr
+      _opPut(ff, tf) {
+        const If = this.ops;
+        if (void 0 !== If) return void(If[ff] = tf);
+        const bf = (3 & ff) << 3,
+          ef = ~(255 << bf);
+        ff < 4 ? this.opsLow = this.opsLow & ef | tf << bf : this.opsHigh = this.opsHigh & ef | tf << bf
       }
-      _markDirty(rr) {
-        rr < 32 ? this.dirtyLow |= 1 << rr : this.dirtyHigh |= 1 << rr - 32
+      _markDirty(ff) {
+        ff < 32 ? this.dirtyLow |= 1 << ff : this.dirtyHigh |= 1 << ff - 32
       }
-      record(rr, Wr) {
+      record(ff, tf) {
         if (this._isSchema) {
-          const or = this._opAt(rr);
-          0 === or ? this._opPut(rr, Wr) : (or === xr.DELETE || or === xr.ADD && Wr === xr.DELETE_AND_ADD) && this._opPut(rr, xr.DELETE_AND_ADD), this._markDirty(rr)
+          const If = this._opAt(ff);
+          0 === If ? this._opPut(ff, tf) : (If === ef.DELETE || If === ef.ADD && tf === ef.DELETE_AND_ADD) && this._opPut(ff, ef.DELETE_AND_ADD), this._markDirty(ff)
         } else {
-          const or = this.collDirty,
-            mr = or.get(rr);
-          let Vr;
-          Vr = void 0 === mr ? Wr : mr === xr.DELETE || mr === xr.ADD && Wr === xr.DELETE_AND_ADD ? xr.DELETE_AND_ADD : mr, or.set(rr, Vr)
+          const If = this.collDirty,
+            bf = If.get(ff);
+          let Lf;
+          Lf = void 0 === bf ? tf : bf === ef.DELETE || bf === ef.ADD && tf === ef.DELETE_AND_ADD ? ef.DELETE_AND_ADD : bf, If.set(ff, Lf)
         }
       }
-      recordDelete(rr, Wr) {
-        this._isSchema ? (this._opPut(rr, Wr), this._markDirty(rr)) : this.collDirty.set(rr, Wr)
+      recordDelete(ff, tf) {
+        this._isSchema ? (this._opPut(ff, tf), this._markDirty(ff)) : this.collDirty.set(ff, tf)
       }
-      recordRaw(rr, Wr) {
-        this._isSchema ? (this._opPut(rr, Wr), this._markDirty(rr)) : this.collDirty.set(rr, Wr)
+      recordRaw(ff, tf) {
+        this._isSchema ? (this._opPut(ff, tf), this._markDirty(ff)) : this.collDirty.set(ff, tf)
       }
-      recordPure(rr) {
+      recordPure(ff) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, rr])
+        (this.collPureOps ??= []).push([this.collDirty.size, ff])
       }
-      operationAt(rr) {
+      operationAt(ff) {
         if (this._isSchema) {
-          const Wr = this._opAt(rr);
-          return 0 === Wr ? void 0 : Wr
+          const tf = this._opAt(ff);
+          return 0 === tf ? void 0 : tf
         }
-        return this.collDirty.get(rr)
+        return this.collDirty.get(ff)
       }
-      setOperationAt(rr, Wr) {
-        if (this._isSchema) this._opPut(rr, Wr);
+      setOperationAt(ff, tf) {
+        if (this._isSchema) this._opPut(ff, tf);
         else {
-          const or = this.collDirty;
-          or.has(rr) && or.set(rr, Wr)
+          const If = this.collDirty;
+          If.has(ff) && If.set(ff, tf)
         }
       }
-      forEach(rr) {
-        this.forEachWithCtx(rr, ao)
+      forEach(ff) {
+        this.forEachWithCtx(ff, lI)
       }
-      forEachWithCtx(rr, Wr) {
+      forEachWithCtx(ff, tf) {
         if (this._isSchema) {
-          let or = this.dirtyLow,
-            mr = this.dirtyHigh;
-          const xr = this.ops;
-          if (void 0 !== xr) {
-            for (; 0 !== or;) {
-              const mr = or & -or,
-                Vr = 31 - Math.clz32(mr);
-              or ^= mr, Wr(rr, Vr, xr[Vr])
+          let If = this.dirtyLow,
+            bf = this.dirtyHigh;
+          const ef = this.ops;
+          if (void 0 !== ef) {
+            for (; 0 !== If;) {
+              const bf = If & -If,
+                Lf = 31 - Math.clz32(bf);
+              If ^= bf, tf(ff, Lf, ef[Lf])
             }
-            for (; 0 !== mr;) {
-              const or = mr & -mr,
-                Vr = 31 - Math.clz32(or) + 32;
-              mr ^= or, Wr(rr, Vr, xr[Vr])
+            for (; 0 !== bf;) {
+              const If = bf & -bf,
+                Lf = 31 - Math.clz32(If) + 32;
+              bf ^= If, tf(ff, Lf, ef[Lf])
             }
           } else {
-            const mr = this.opsLow,
-              xr = this.opsHigh;
-            for (; 0 !== or;) {
-              const Vr = or & -or,
-                Zr = 31 - Math.clz32(Vr);
-              or ^= Vr, Wr(rr, Zr, Fo(mr, xr, Zr))
+            const bf = this.opsLow,
+              ef = this.opsHigh;
+            for (; 0 !== If;) {
+              const Lf = If & -If,
+                nf = 31 - Math.clz32(Lf);
+              If ^= Lf, tf(ff, nf, KI(bf, ef, nf))
             }
           }
           return
         }
-        const or = this.collDirty,
-          mr = this.collPureOps;
-        if (void 0 !== mr && mr.length > 0) {
-          let xr = 0,
-            Vr = 0;
-          for (const [Zr, dr] of or) {
-            for (; xr < mr.length && mr[xr][0] <= Vr;) {
-              const or = mr[xr++][1];
-              Wr(rr, -or, or)
+        const If = this.collDirty,
+          bf = this.collPureOps;
+        if (void 0 !== bf && bf.length > 0) {
+          let ef = 0,
+            Lf = 0;
+          for (const [nf, Ef] of If) {
+            for (; ef < bf.length && bf[ef][0] <= Lf;) {
+              const If = bf[ef++][1];
+              tf(ff, -If, If)
             }
-            Wr(rr, Zr, dr), Vr++
+            tf(ff, nf, Ef), Lf++
           }
-          for (; xr < mr.length;) {
-            const or = mr[xr++][1];
-            Wr(rr, -or, or)
+          for (; ef < bf.length;) {
+            const If = bf[ef++][1];
+            tf(ff, -If, If)
           }
         } else
-          for (const [xr, Vr] of or) Wr(rr, xr, Vr)
+          for (const [ef, Lf] of If) tf(ff, ef, Lf)
       }
       size() {
-        return this._isSchema ? PW(this.dirtyLow) + PW(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? tI(this.dirtyLow) + tI(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3491,81 +3490,81 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(rr, Wr) {
+      insertAt(ff, tf) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const or = this.collDirty,
-          mr = new Map,
-          Vr = !this.paused && !this.isFullStateOnly;
-        if (rr > 0)
-          for (const [xr, Zr] of or) xr < rr && mr.set(xr, Zr);
-        if (Vr)
-          for (let Zr = 0; Zr < Wr; Zr++) mr.set(rr + Zr, xr.ADD);
-        for (const [xr, Zr] of or) xr >= rr && mr.set(xr + Wr, Zr);
-        this.collDirty = mr, Vr && this.root?.enqueueChangeTree(this)
+        const If = this.collDirty,
+          bf = new Map,
+          Lf = !this.paused && !this.isFullStateOnly;
+        if (ff > 0)
+          for (const [ef, nf] of If) ef < ff && bf.set(ef, nf);
+        if (Lf)
+          for (let nf = 0; nf < tf; nf++) bf.set(ff + nf, ef.ADD);
+        for (const [ef, nf] of If) ef >= ff && bf.set(ef + tf, nf);
+        this.collDirty = bf, Lf && this.root?.enqueueChangeTree(this)
       }
-      removeAt(rr, Wr) {
+      removeAt(ff, tf) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const or = this.collDirty,
-          mr = rr + Wr;
-        let xr = !1;
-        for (const Zr of or.keys())
-          if (Zr >= mr) {
-            xr = !0;
+        const If = this.collDirty,
+          bf = ff + tf;
+        let ef = !1;
+        for (const nf of If.keys())
+          if (nf >= bf) {
+            ef = !0;
             break
-          } if (!xr) {
-          for (let Wr = rr; Wr < mr; Wr++) or.delete(Wr);
+          } if (!ef) {
+          for (let tf = ff; tf < bf; tf++) If.delete(tf);
           return
         }
-        const Vr = new Map;
-        for (const [Zr, dr] of or) Zr < rr ? Vr.set(Zr, dr) : Zr >= mr && Vr.set(Zr - Wr, dr);
-        this.collDirty = Vr
+        const Lf = new Map;
+        for (const [nf, Ef] of If) nf < ff ? Lf.set(nf, Ef) : nf >= bf && Lf.set(nf - tf, Ef);
+        this.collDirty = Lf
       }
-      unshift(rr) {
-        this.insertAt(0, rr)
+      unshift(ff) {
+        this.insertAt(0, ff)
       }
-      setRoot(rr) {
-        ! function(rr, Wr) {
-          rr.root = Wr;
-          const or = Wr.add(rr);
-          Vo(rr, rr.parent, rr.parentIndex), or && Do(rr, Wr, po)
-        }(this, rr)
+      setRoot(ff) {
+        ! function(ff, tf) {
+          ff.root = tf;
+          const If = tf.add(ff);
+          aI(ff, ff.parent, ff.parentIndex), If && JI(ff, tf, rI)
+        }(this, ff)
       }
-      setParent(rr, Wr, or) {
-        Uo(this, rr, Wr, or)
+      setParent(ff, tf, If) {
+        wI(this, ff, tf, If)
       }
-      forEachChild(rr) {
-        Do(this, rr, zo)
+      forEachChild(ff) {
+        JI(this, ff, UI)
       }
-      forEachChildWithCtx(rr, Wr) {
-        Do(this, rr, Wr)
+      forEachChildWithCtx(ff, tf) {
+        JI(this, ff, tf)
       }
-      forEachLive(rr) {
-        xo(this, rr, mo)
+      forEachLive(ff) {
+        EI(this, ff, nI)
       }
-      forEachLiveWithCtx(rr, Wr) {
-        xo(this, rr, Wr)
+      forEachLiveWithCtx(ff, tf) {
+        EI(this, ff, tf)
       }
-      operation(rr) {
-        this.paused || this.isFullStateOnly || (this.recordPure(rr), this.root?.enqueueChangeTree(this))
+      operation(ff) {
+        this.paused || this.isFullStateOnly || (this.recordPure(ff), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(rr, Wr, or) {
-        if (!this.paused && !this.isFieldFullStateOnly(rr)) {
-          if (this.isFieldUnreliable(rr) && !this.isNew) {
-            const mr = this.ensureUnreliableRecorder();
-            return or ? mr.recordRaw(rr, Wr) : mr.record(rr, Wr), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(ff, tf, If) {
+        if (!this.paused && !this.isFieldFullStateOnly(ff)) {
+          if (this.isFieldUnreliable(ff) && !this.isNew) {
+            const bf = this.ensureUnreliableRecorder();
+            return If ? bf.recordRaw(ff, tf) : bf.record(ff, tf), void this.root?.enqueueUnreliable(this)
           }
-          or ? this.recordRaw(rr, Wr) : this.record(rr, Wr), this.root?.enqueueChangeTree(this)
+          If ? this.recordRaw(ff, tf) : this.record(ff, tf), this.root?.enqueueChangeTree(this)
         }
       }
-      change(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xr.ADD;
-        this._routeAndRecord(rr, Wr, !1)
+      change(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ef.ADD;
+        this._routeAndRecord(ff, tf, !1)
       }
-      indexedOperation(rr, Wr) {
-        this._routeAndRecord(rr, Wr, !0)
+      indexedOperation(ff, tf) {
+        this._routeAndRecord(ff, tf, !0)
       }
-      getChange(rr) {
-        return this.operationAt(rr)
+      getChange(ff) {
+        return this.operationAt(ff)
       }
       pause() {
         this.paused = !0
@@ -3573,60 +3572,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(rr) {
-        const Wr = this.paused;
+      untracked(ff) {
+        const tf = this.paused;
         this.paused = !0;
         try {
-          return rr()
+          return ff()
         } finally {
-          this.paused = Wr
+          this.paused = tf
         }
       }
-      markDirty(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xr.ADD;
-        const or = this.paused;
+      markDirty(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ef.ADD;
+        const If = this.paused;
         this.paused = !1;
         try {
-          this.change(rr, Wr)
+          this.change(ff, tf)
         } finally {
-          this.paused = or
+          this.paused = If
         }
       }
-      getValue(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[Sr](rr, Wr)
+      getValue(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[zf](ff, tf)
       }
-      delete(rr, Wr) {
-        if (void 0 === rr) {
+      delete(ff, tf) {
+        if (void 0 === ff) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${rr}'`)
-          } catch (Rx) {
-            console.warn(Rx)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${ff}'`)
+          } catch (ae) {
+            console.warn(ae)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(rr)) return this.getValue(rr);
-        const or = this.isFieldUnreliable(rr) && !this.isNew;
-        or ? this.ensureUnreliableRecorder().recordDelete(rr, Wr ?? xr.DELETE) : this.recordDelete(rr, Wr ?? xr.DELETE);
-        const mr = this.getValue(rr);
-        return mr && mr[Nr] && this.root?.remove(mr[Nr]), or ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), mr
+        if (this.paused || this.isFieldFullStateOnly(ff)) return this.getValue(ff);
+        const If = this.isFieldUnreliable(ff) && !this.isNew;
+        If ? this.ensureUnreliableRecorder().recordDelete(ff, tf ?? ef.DELETE) : this.recordDelete(ff, tf ?? ef.DELETE);
+        const bf = this.getValue(ff);
+        return bf && bf[of] && this.root?.remove(bf[of]), If ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), bf
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[Dr]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[Uf]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[Dr]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[Uf]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[Dr]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[Uf]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const rr = rr => {
-          if (rr < 0) return;
-          const Wr = this.getValue(rr);
-          Wr && Wr[Nr] && Wr[Nr].discardAll()
+        const ff = ff => {
+          if (ff < 0) return;
+          const tf = this.getValue(ff);
+          tf && tf[of] && tf[of].discardAll()
         };
-        this.forEach(rr), this.unreliableRecorder?.forEach(rr), this.discard()
+        this.forEach(ff), this.unreliableRecorder?.forEach(ff), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3637,89 +3636,89 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(rr, Wr) {
-        ! function(rr, Wr, or) {
-          if (rr.parentRef) {
-            if (rr.parentRef[Nr] === Wr[Nr]) return void(rr._parentIndex = or);
-            if (Wo(rr, ((rr, or) => rr[Nr] === Wr[Nr]))) return void(rr._parentIndex = or)
+      addParent(ff, tf) {
+        ! function(ff, tf, If) {
+          if (ff.parentRef) {
+            if (ff.parentRef[of] === tf[of]) return void(ff._parentIndex = If);
+            if (eI(ff, ((ff, If) => ff[of] === tf[of]))) return void(ff._parentIndex = If)
           }
-          void 0 === rr.parentRef ? (rr.parentRef = Wr, rr._parentIndex = or) : (rr.extraParents = {
-            ref: rr.parentRef,
-            index: rr._parentIndex,
-            next: rr.extraParents
-          }, rr.parentRef = Wr, rr._parentIndex = or)
-        }(this, rr, Wr)
+          void 0 === ff.parentRef ? (ff.parentRef = tf, ff._parentIndex = If) : (ff.extraParents = {
+            ref: ff.parentRef,
+            index: ff._parentIndex,
+            next: ff.extraParents
+          }, ff.parentRef = tf, ff._parentIndex = If)
+        }(this, ff, tf)
       }
-      setParentIndex(rr, Wr) {
-        ! function(rr, Wr, or) {
-          if (void 0 !== rr.extraParents)
-            if (rr.parentRef[Nr] !== Wr[Nr]) {
-              for (let mr = rr.extraParents; void 0 !== mr; mr = mr.next)
-                if (mr.ref[Nr] === Wr[Nr]) return void(mr.index = or)
-            } else rr._parentIndex = or;
-          else rr._parentIndex = or
-        }(this, rr, Wr)
+      setParentIndex(ff, tf) {
+        ! function(ff, tf, If) {
+          if (void 0 !== ff.extraParents)
+            if (ff.parentRef[of] !== tf[of]) {
+              for (let bf = ff.extraParents; void 0 !== bf; bf = bf.next)
+                if (bf.ref[of] === tf[of]) return void(bf.index = If)
+            } else ff._parentIndex = If;
+          else ff._parentIndex = If
+        }(this, ff, tf)
       }
       removeParent() {
-        return function(rr, Wr) {
-          if (rr.parentRef && rr.parentRef[Nr] === Wr[Nr]) return rr.extraParents ? (rr.parentRef = rr.extraParents.ref, rr._parentIndex = rr.extraParents.index, rr.extraParents = rr.extraParents.next) : (rr.parentRef = void 0, rr._parentIndex = void 0), !0;
-          let or = rr.extraParents,
-            mr = null;
-          for (; or;) {
-            if (or.ref[Nr] === Wr[Nr]) return mr ? mr.next = or.next : rr.extraParents = or.next, !0;
-            mr = or, or = or.next
+        return function(ff, tf) {
+          if (ff.parentRef && ff.parentRef[of] === tf[of]) return ff.extraParents ? (ff.parentRef = ff.extraParents.ref, ff._parentIndex = ff.extraParents.index, ff.extraParents = ff.extraParents.next) : (ff.parentRef = void 0, ff._parentIndex = void 0), !0;
+          let If = ff.extraParents,
+            bf = null;
+          for (; If;) {
+            if (If.ref[of] === tf[of]) return bf ? bf.next = If.next : ff.extraParents = If.next, !0;
+            bf = If, If = If.next
           }
-          return void 0 === rr.parentRef
+          return void 0 === ff.parentRef
         }(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(rr) {
-        return function(rr, Wr) {
-          if (void 0 !== rr.parentRef && Wr(rr.parentRef, rr._parentIndex)) return {
-            ref: rr.parentRef,
-            index: rr._parentIndex
+      findParent(ff) {
+        return function(ff, tf) {
+          if (void 0 !== ff.parentRef && tf(ff.parentRef, ff._parentIndex)) return {
+            ref: ff.parentRef,
+            index: ff._parentIndex
           };
-          for (let or = rr.extraParents; void 0 !== or; or = or.next)
-            if (Wr(or.ref, or.index)) return {
-              ref: or.ref,
-              index: or.index
+          for (let If = ff.extraParents; void 0 !== If; If = If.next)
+            if (tf(If.ref, If.index)) return {
+              ref: If.ref,
+              index: If.index
             }
-        }(this, rr)
+        }(this, ff)
       }
-      hasParent(rr) {
-        return Wo(this, rr)
+      hasParent(ff) {
+        return eI(this, ff)
       }
-      indexInParent(rr) {
-        return function(rr, Wr) {
-          if (rr.parentRef && rr.parentRef[Nr] === Wr[Nr]) return rr._parentIndex;
-          for (let or = rr.extraParents; void 0 !== or; or = or.next)
-            if (or.ref[Nr] === Wr[Nr]) return or.index
-        }(this, rr)
+      indexInParent(ff) {
+        return function(ff, tf) {
+          if (ff.parentRef && ff.parentRef[of] === tf[of]) return ff._parentIndex;
+          for (let If = ff.extraParents; void 0 !== If; If = If.next)
+            if (If.ref[of] === tf[of]) return If.index
+        }(this, ff)
       }
       getAllParents() {
-        return function(rr) {
-          const Wr = [];
-          rr.parentRef && Wr.push({
-            ref: rr.parentRef,
-            index: rr._parentIndex
+        return function(ff) {
+          const tf = [];
+          ff.parentRef && tf.push({
+            ref: ff.parentRef,
+            index: ff._parentIndex
           });
-          let or = rr.extraParents;
-          for (; or;) Wr.push({
-            ref: or.ref,
-            index: or.index
-          }), or = or.next;
-          return Wr
+          let If = ff.extraParents;
+          for (; If;) tf.push({
+            ref: If.ref,
+            index: If.index
+          }), If = If.next;
+          return tf
         }(this)
       }
     }
-    class ho {
+    class jI {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(rr) {
-        this.ref = rr
+      constructor(ff) {
+        this.ref = ff
       }
       change() {}
       delete() {}
@@ -3738,606 +3737,606 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(rr) {
-        return rr()
+      untracked(ff) {
+        return ff()
       }
       markDirty() {}
-      forEachChild(rr) {
-        const Wr = this.ref;
-        if (Wr[Ur]) {
-          if ("string" !== typeof Wr[Ur])
-            for (const [or, mr] of Wr.entries()) mr && rr(mr[Nr], Wr._collectionIndexes?.[or] ?? or);
+      forEachChild(ff) {
+        const tf = this.ref;
+        if (tf[Cf]) {
+          if ("string" !== typeof tf[Cf])
+            for (const [If, bf] of tf.entries()) bf && ff(bf[of], tf._collectionIndexes?.[If] ?? If);
           return
         }
-        const or = Wr.constructor,
-          mr = or?.[Symbol.metadata];
-        if (!mr) return;
-        const xr = mr[Ar] ?? [];
-        for (let Vr = 0; Vr < xr.length; Vr++) {
-          const or = xr[Vr],
-            Zr = Wr[mr[or].name];
-          Zr && rr(Zr[Nr], or)
+        const If = tf.constructor,
+          bf = If?.[Symbol.metadata];
+        if (!bf) return;
+        const ef = bf[Qf] ?? [];
+        for (let Lf = 0; Lf < ef.length; Lf++) {
+          const If = ef[Lf],
+            nf = tf[bf[If].name];
+          nf && ff(nf[of], If)
         }
       }
-      forEachChildWithCtx(rr, Wr) {
-        this.forEachChild(((or, mr) => Wr(rr, or, mr)))
+      forEachChildWithCtx(ff, tf) {
+        this.forEachChild(((If, bf) => tf(ff, If, bf)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function co(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr;
-      var or;
-      Object.defineProperty(rr, Nr, {
-        value: (or = Wr, new ho(or)),
+    function RI(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff;
+      var If;
+      Object.defineProperty(ff, of, {
+        value: (If = tf, new jI(If)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function bo(rr, Wr, or, mr, Vr, Zr, Rr) {
-      void 0 !== Rr ? Rr(Wr, mr, Zr) : "string" === typeof or ? WW[or]?.(Wr, mr, Zr) : null != or[Symbol.metadata] ? (WW.number(Wr, mr[dr], Zr), (Vr & xr.ADD) === xr.ADD && rr.tryEncodeTypeId(Wr, or, mr.constructor, Zr)) : WW.number(Wr, mr[dr], Zr)
+    function PI(ff, tf, If, bf, Lf, nf, af) {
+      void 0 !== af ? af(tf, bf, nf) : "string" === typeof If ? bt[If]?.(tf, bf, nf) : null != If[Symbol.metadata] ? (bt.number(tf, bf[Ef], nf), (Lf & ef.ADD) === ef.ADD && ff.tryEncodeTypeId(tf, If, bf.constructor, nf)) : bt.number(tf, bf[Ef], nf)
     }
-    const Go = function(rr, Wr, or, mr, Vr, Zr, dr, Rr) {
-        if (Wr[Zr.offset++] = 255 & (mr | Vr), Vr === xr.DELETE) return;
-        const gr = or.encDescriptor,
-          Xr = or.ref,
-          nr = Xr[Lr][mr] ?? Xr[gr.names[mr]];
-        bo(rr, Wr, gr.types[mr], nr, Vr, Zr, gr.encoders[mr])
+    const yI = function(ff, tf, If, bf, Lf, nf, Ef, af) {
+        if (tf[nf.offset++] = 255 & (bf | Lf), Lf === ef.DELETE) return;
+        const df = If.encDescriptor,
+          sf = If.ref,
+          Df = sf[Tf][bf] ?? sf[df.names[bf]];
+        PI(ff, tf, df.types[bf], Df, Lf, nf, df.encoders[bf])
       },
-      to = function(rr, Wr, or, mr, Vr, Zr) {
-        if (Wr[Zr.offset++] = 255 & Vr, WW.number(Wr, mr, Zr), Vr === xr.DELETE) return;
-        const dr = or.ref;
-        if ((Vr & xr.ADD) === xr.ADD) {
-          const rr = dr.$indexes.get(mr);
-          WW.string(Wr, rr, Zr)
+      mI = function(ff, tf, If, bf, Lf, nf) {
+        if (tf[nf.offset++] = 255 & Lf, bt.number(tf, bf, nf), Lf === ef.DELETE) return;
+        const Ef = If.ref;
+        if ((Lf & ef.ADD) === ef.ADD) {
+          const ff = Ef.$indexes.get(bf);
+          bt.string(tf, ff, nf)
         }
-        bo(rr, Wr, dr[Ur], dr[Sr](mr), Vr, Zr)
+        PI(ff, tf, Ef[Cf], Ef[zf](bf), Lf, nf)
       },
-      eo = function(rr, Wr, or, mr, Vr, Zr) {
-        if (Wr[Zr.offset++] = 255 & Vr, WW.number(Wr, mr, Zr), Vr === xr.DELETE) return;
-        const dr = or.ref;
-        bo(rr, Wr, dr[Ur], dr[Sr](mr), Vr, Zr)
+      hI = function(ff, tf, If, bf, Lf, nf) {
+        if (tf[nf.offset++] = 255 & Lf, bt.number(tf, bf, nf), Lf === ef.DELETE) return;
+        const Ef = If.ref;
+        PI(ff, tf, Ef[Cf], Ef[zf](bf), Lf, nf)
       },
-      Io = function(rr, Wr, or, mr, Vr, Zr) {
-        const dr = or.ref;
-        (Vr & xr.ADD) === xr.ADD && "function" === typeof dr.set ? to(rr, Wr, or, mr, Vr, Zr) : eo(rr, Wr, or, mr, Vr, Zr)
+      vI = function(ff, tf, If, bf, Lf, nf) {
+        const Ef = If.ref;
+        (Lf & ef.ADD) === ef.ADD && "function" === typeof Ef.set ? mI(ff, tf, If, bf, Lf, nf) : hI(ff, tf, If, bf, Lf, nf)
       },
-      vo = function(rr, Wr, or, mr, Vr, Zr, Rr, gr) {
-        const Xr = or.refTarget,
-          nr = Xr[Ur],
-          Er = "string" !== typeof nr;
-        let Br;
-        if (gr && or.isFiltered && Er) {
-          const rr = Xr.tmpItems[mr];
-          if (!rr) return;
-          if (Br = rr[dr], Vr === xr.DELETE) Vr = xr.DELETE_BY_REFID;
-          else if ((Vr & xr.ADD) === xr.ADD) Vr = xr.ADD_BY_REFID;
-          else if ((Vr & xr.MOVE) === xr.MOVE) return
-        } else if (Vr === xr.DELETE && Er) {
-          const rr = Xr.tmpItems[mr];
-          if (!rr) return;
-          Br = rr[dr], Vr = xr.DELETE_BY_REFID
-        } else Br = mr;
-        if (Wr[Zr.offset++] = 255 & Vr, WW.number(Wr, Br, Zr), Vr === xr.DELETE || Vr === xr.DELETE_BY_REFID) return;
-        bo(rr, Wr, nr, Xr[Sr](mr, Rr), Vr, Zr)
+      NI = function(ff, tf, If, bf, Lf, nf, af, df) {
+        const sf = If.refTarget,
+          Df = sf[Cf],
+          uf = "string" !== typeof Df;
+        let Xf;
+        if (df && If.isFiltered && uf) {
+          const ff = sf.tmpItems[bf];
+          if (!ff) return;
+          if (Xf = ff[Ef], Lf === ef.DELETE) Lf = ef.DELETE_BY_REFID;
+          else if ((Lf & ef.ADD) === ef.ADD) Lf = ef.ADD_BY_REFID;
+          else if ((Lf & ef.MOVE) === ef.MOVE) return
+        } else if (Lf === ef.DELETE && uf) {
+          const ff = sf.tmpItems[bf];
+          if (!ff) return;
+          Xf = ff[Ef], Lf = ef.DELETE_BY_REFID
+        } else Xf = bf;
+        if (tf[nf.offset++] = 255 & Lf, bt.number(tf, Xf, nf), Lf === ef.DELETE || Lf === ef.DELETE_BY_REFID) return;
+        PI(ff, tf, Df, sf[zf](bf, af), Lf, nf)
       };
 
-    function Mo(rr, Wr, or, mr, Vr, Zr, Rr) {
-      const gr = rr.resyncVisited;
-      let Xr = gr.get(rr.currentRefId);
-      if (void 0 === Xr && gr.set(rr.currentRefId, Xr = new Set), Xr.add(mr), void 0 !== Vr && or === xr.ADD && Vr !== Zr) {
-        const or = Vr[dr];
-        void 0 !== or && (rr.root.removeRef(or), Rr?.push({
-          ref: Wr,
-          refId: rr.currentRefId,
-          op: xr.DELETE,
-          dynamicIndex: mr,
+    function GI(ff, tf, If, bf, Lf, nf, af) {
+      const df = ff.resyncVisited;
+      let sf = df.get(ff.currentRefId);
+      if (void 0 === sf && df.set(ff.currentRefId, sf = new Set), sf.add(bf), void 0 !== Lf && If === ef.ADD && Lf !== nf) {
+        const If = Lf[Ef];
+        void 0 !== If && (ff.root.removeRef(If), af?.push({
+          ref: tf,
+          refId: ff.currentRefId,
+          op: ef.DELETE,
+          dynamicIndex: bf,
           value: void 0,
-          previousValue: Vr
+          previousValue: Lf
         }))
       }
     }
 
-    function Jo(rr, Wr, or, mr) {
-      const xr = Wr[dr];
-      if (void 0 === xr || or.has(xr)) return;
-      or.add(xr);
-      const Vr = Wr.constructor[Symbol.metadata],
-        Zr = Vr?.[Ar];
-      if (void 0 === Zr) return;
-      const Rr = Vr[kr];
-      for (let dr = 0; dr < Zr.length; dr++) {
-        const xr = Zr[dr];
-        if (void 0 !== Rr && Rr.includes(xr)) continue;
-        const gr = Vr[xr],
-          Xr = Wr[gr.name];
-        Xr && (Om.is(gr.type) ? Jo(rr, Xr, or, mr) : qo(rr, Xr, or, mr))
+    function ZI(ff, tf, If, bf) {
+      const ef = tf[Ef];
+      if (void 0 === ef || If.has(ef)) return;
+      If.add(ef);
+      const Lf = tf.constructor[Symbol.metadata],
+        nf = Lf?.[Qf];
+      if (void 0 === nf) return;
+      const af = Lf[Vf];
+      for (let Ef = 0; Ef < nf.length; Ef++) {
+        const ef = nf[Ef];
+        if (void 0 !== af && af.includes(ef)) continue;
+        const df = Lf[ef],
+          sf = tf[df.name];
+        sf && (Sb.is(df.type) ? ZI(ff, sf, If, bf) : xI(ff, sf, If, bf))
       }
     }
 
-    function qo(rr, Wr, or, mr) {
-      const Vr = Wr[zr] ?? Wr,
-        Zr = Vr[dr];
-      if (void 0 === Zr || or.has(Zr)) return;
-      or.add(Zr);
-      const Rr = rr.resyncVisited.get(Zr);
-      if (void 0 === Rr) return;
-      const gr = rr.root;
-      Vr[Br](Rr, ((rr, or) => {
-        mr?.push({
-          ref: Wr,
-          refId: Zr,
-          op: xr.DELETE,
-          dynamicIndex: or,
+    function xI(ff, tf, If, bf) {
+      const Lf = tf[wf] ?? tf,
+        nf = Lf[Ef];
+      if (void 0 === nf || If.has(nf)) return;
+      If.add(nf);
+      const af = ff.resyncVisited.get(nf);
+      if (void 0 === af) return;
+      const df = ff.root;
+      Lf[Xf](af, ((ff, If) => {
+        bf?.push({
+          ref: tf,
+          refId: nf,
+          op: ef.DELETE,
+          dynamicIndex: If,
           value: void 0,
-          previousValue: rr
+          previousValue: ff
         });
-        const Vr = rr?.[dr];
-        void 0 !== Vr && gr.removeRef(Vr)
-      }), (Wr => {
-        Om.isSchema(Wr) && Jo(rr, Wr, or, mr)
+        const Lf = ff?.[Ef];
+        void 0 !== Lf && df.removeRef(Lf)
+      }), (tf => {
+        Sb.isSchema(tf) && ZI(ff, tf, If, bf)
       }))
     }
-    const Ho = 1,
-      uo = 2,
-      To = 3,
-      Yo = 4,
-      so = 5;
+    const iI = 1,
+      MI = 2,
+      WI = 3,
+      qI = 4,
+      gI = 5;
 
-    function yo(rr, Wr, or, mr, Vr, Zr, Rr, gr, Xr) {
-      const nr = rr.root;
-      let Sr;
-      if ((Wr & xr.DELETE) === xr.DELETE) {
-        const rr = Vr?.[dr];
-        void 0 !== rr && nr.removeRef(rr), Wr !== xr.DELETE_AND_ADD && or[Er](mr), Sr = void 0
+    function pI(ff, tf, If, bf, Lf, nf, af, df, sf) {
+      const Df = ff.root;
+      let zf;
+      if ((tf & ef.DELETE) === ef.DELETE) {
+        const ff = Lf?.[Ef];
+        void 0 !== ff && Df.removeRef(ff), tf !== ef.DELETE_AND_ADD && If[uf](bf), zf = void 0
       }
-      if (Wr === xr.DELETE);
-      else if ("string" === typeof Zr) Sr = pW[Zr](Rr, gr);
-      else if (GW(Zr)) Sr = function(rr, Wr, or) {
-        return eW(rr, (0, pW[rr.wire])(Wr, or))
-      }(Zr.quantized, Rr, gr);
-      else if (Om.is(Zr)) {
-        const or = pW.number(Rr, gr);
-        if (Sr = nr.refs.get(or), (Wr & xr.ADD) === xr.ADD) {
-          const mr = rr.getInstanceType(Rr, gr, Zr);
-          Sr || (Sr = rr.createInstanceOfType(mr)), nr.addRef(or, Sr, Sr !== Vr || Wr === xr.DELETE_AND_ADD && Sr === Vr)
+      if (tf === ef.DELETE);
+      else if ("string" === typeof nf) zf = Tt[nf](af, df);
+      else if (ht(nf)) zf = function(ff, tf, If) {
+        return Nt(ff, (0, Tt[ff.wire])(tf, If))
+      }(nf.quantized, af, df);
+      else if (Sb.is(nf)) {
+        const If = Tt.number(af, df);
+        if (zf = Df.refs.get(If), (tf & ef.ADD) === ef.ADD) {
+          const bf = ff.getInstanceType(af, df, nf);
+          zf || (zf = ff.createInstanceOfType(bf)), Df.addRef(If, zf, zf !== Lf || tf === ef.DELETE_AND_ADD && zf === Lf)
         }
       } else {
-        const or = (Br = Object.keys(Zr)[0], KW[Br]),
-          mr = pW.number(Rr, gr);
-        null !== rr.resyncVisited && function(rr, Wr) {
-          const or = rr.resyncVisited;
-          or.has(Wr) || or.set(Wr, new Set)
-        }(rr, mr);
-        const Er = nr.refs.has(mr) ? Vr || nr.refs.get(mr) : or.constructor.initializeForDecoder();
-        if (Sr = Er.clone(!0), Sr[Ur] = Object.values(Zr)[0], Vr) {
-          let rr = Vr[dr];
-          if (void 0 !== rr && mr !== rr) {
-            (Wr & xr.DELETE) !== xr.DELETE && nr.removeRef(rr);
-            const or = Vr.entries();
-            let mr;
+        const If = (Xf = Object.keys(nf)[0], Ot[Xf]),
+          bf = Tt.number(af, df);
+        null !== ff.resyncVisited && function(ff, tf) {
+          const If = ff.resyncVisited;
+          If.has(tf) || If.set(tf, new Set)
+        }(ff, bf);
+        const uf = Df.refs.has(bf) ? Lf || Df.refs.get(bf) : If.constructor.initializeForDecoder();
+        if (zf = uf.clone(!0), zf[Cf] = Object.values(nf)[0], Lf) {
+          let ff = Lf[Ef];
+          if (void 0 !== ff && bf !== ff) {
+            (tf & ef.DELETE) !== ef.DELETE && Df.removeRef(ff);
+            const If = Lf.entries();
+            let bf;
             for (;
-              (mr = or.next()) && !mr.done;) {
-              const [Wr, or] = mr.value;
-              "object" === typeof or && (rr = or[dr]), Xr?.push({
-                ref: Vr,
-                refId: rr,
-                op: xr.DELETE,
-                field: Wr,
+              (bf = If.next()) && !bf.done;) {
+              const [tf, If] = bf.value;
+              "object" === typeof If && (ff = If[Ef]), sf?.push({
+                ref: Lf,
+                refId: ff,
+                op: ef.DELETE,
+                field: tf,
                 value: void 0,
-                previousValue: or
+                previousValue: If
               })
             }
           }
         }
-        nr.addRef(mr, Sr, Er !== Vr || Wr === xr.DELETE_AND_ADD && Er === Vr)
+        Df.addRef(bf, zf, uf !== Lf || tf === ef.DELETE_AND_ADD && uf === Lf)
       }
-      var Br;
-      return Sr
+      var Xf;
+      return zf
     }
-    const io = function(rr, Wr, or, mr, xr) {
-        const Vr = Wr[or.offset++],
-          Zr = mr.constructor[Symbol.metadata],
-          dr = Vr >> 6 << 6,
-          Rr = Vr % (dr || 255),
-          gr = Zr[Rr];
-        if (void 0 === gr) return console.warn("@colyseus/schema: field not defined at", {
-          index: Rr,
-          ref: mr.constructor.name,
-          metadata: Zr
+    const FI = function(ff, tf, If, bf, ef) {
+        const Lf = tf[If.offset++],
+          nf = bf.constructor[Symbol.metadata],
+          Ef = Lf >> 6 << 6,
+          af = Lf % (Ef || 255),
+          df = nf[af];
+        if (void 0 === df) return console.warn("@colyseus/schema: field not defined at", {
+          index: af,
+          ref: bf.constructor.name,
+          metadata: nf
         }), -1;
-        const Xr = !0 === gr.deprecated,
-          nr = Xr ? void 0 : mr[Sr](Rr),
-          Er = yo(rr, dr, mr, Rr, nr, gr.type, Wr, or, xr);
-        Xr || (null !== Er && void 0 !== Er && (mr[gr.name] = Er), nr !== Er && xr?.push({
-          ref: mr,
-          refId: rr.currentRefId,
-          op: dr,
-          field: gr.name,
-          value: Er,
-          previousValue: nr
+        const sf = !0 === df.deprecated,
+          Df = sf ? void 0 : bf[zf](af),
+          uf = pI(ff, Ef, bf, af, Df, df.type, tf, If, ef);
+        sf || (null !== uf && void 0 !== uf && (bf[df.name] = uf), Df !== uf && ef?.push({
+          ref: bf,
+          refId: ff.currentRefId,
+          op: Ef,
+          field: df.name,
+          value: uf,
+          previousValue: Df
         }))
       },
-      Po = function(rr, Wr, or, mr, Vr) {
-        const Zr = mr[zr] ?? mr,
-          dr = Wr[or.offset++];
-        if (dr === xr.CLEAR) return rr.removeChildRefs(Zr, Vr), void Zr.clear();
-        const Rr = pW.number(Wr, or),
-          gr = Zr[Ur],
-          Xr = Zr.constructor.COLLECTION_KIND;
-        let nr;
-        (dr & xr.ADD) === xr.ADD ? Xr === Ho ? (nr = pW.string(Wr, or), Zr.setIndex(Rr, nr)) : nr = Rr : nr = Zr.getIndex(Rr);
-        const Er = Zr[Sr](Rr),
-          Br = yo(rr, dr, mr, Rr, Er, gr, Wr, or, Vr);
-        if (null !== rr.resyncVisited && Mo(rr, mr, dr, nr, Er, Br, Vr), null !== Br && void 0 !== Br) switch (Xr) {
-          case Ho:
-            Zr.$items.set(nr, Br);
+      HI = function(ff, tf, If, bf, Lf) {
+        const nf = bf[wf] ?? bf,
+          Ef = tf[If.offset++];
+        if (Ef === ef.CLEAR) return ff.removeChildRefs(nf, Lf), void nf.clear();
+        const af = Tt.number(tf, If),
+          df = nf[Cf],
+          sf = nf.constructor.COLLECTION_KIND;
+        let Df;
+        (Ef & ef.ADD) === ef.ADD ? sf === iI ? (Df = Tt.string(tf, If), nf.setIndex(af, Df)) : Df = af : Df = nf.getIndex(af);
+        const uf = nf[zf](af),
+          Xf = pI(ff, Ef, bf, af, uf, df, tf, If, Lf);
+        if (null !== ff.resyncVisited && GI(ff, bf, Ef, Df, uf, Xf, Lf), null !== Xf && void 0 !== Xf) switch (sf) {
+          case iI:
+            nf.$items.set(Df, Xf);
             break;
-          case uo:
-            Zr.$setAt(Rr, Br, null !== rr.resyncVisited && dr === xr.ADD ? xr.REPLACE : dr);
+          case MI:
+            nf.$setAt(af, Xf, null !== ff.resyncVisited && Ef === ef.ADD ? ef.REPLACE : Ef);
             break;
-          case To:
-          case Yo:
-          case so:
-            Zr.$items.has(Rr) || (Zr.$items.set(Rr, Br), "number" === typeof Zr.$refId && Rr >= Zr.$refId && (Zr.$refId = Rr + 1));
+          case WI:
+          case qI:
+          case gI:
+            nf.$items.has(af) || (nf.$items.set(af, Xf), "number" === typeof nf.$refId && af >= nf.$refId && (nf.$refId = af + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${Zr.constructor?.name} \u2014 item at index ${Rr} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${nf.constructor?.name} \u2014 item at index ${af} was not stored.`)
         }
-        Er !== Br && Vr?.push({
-          ref: mr,
-          refId: rr.currentRefId,
-          op: dr,
-          dynamicIndex: nr,
-          value: Br,
-          previousValue: Er
+        uf !== Xf && Lf?.push({
+          ref: bf,
+          refId: ff.currentRefId,
+          op: Ef,
+          dynamicIndex: Df,
+          value: Xf,
+          previousValue: uf
         })
       },
-      jo = function(rr, Wr, or, mr, Vr) {
-        const Zr = mr[zr] ?? mr;
-        let dr, Rr = Wr[or.offset++];
-        if (Rr === xr.CLEAR) return rr.removeChildRefs(Zr, Vr), void Zr.clear();
-        if (Rr === xr.REVERSE) return void Zr.items.reverse();
-        if (Rr === xr.DELETE_BY_REFID) {
-          const Rr = pW.number(Wr, or),
-            gr = rr.root.refs.get(Rr);
-          if (void 0 === gr) return;
-          if (rr.root.removeRef(Rr), dr = Zr.findIndex((rr => rr === gr)), -1 === dr) return;
-          return Zr[Er](dr), void Vr?.push({
-            ref: mr,
-            refId: rr.currentRefId,
-            op: xr.DELETE,
-            dynamicIndex: dr,
+      fb = function(ff, tf, If, bf, Lf) {
+        const nf = bf[wf] ?? bf;
+        let Ef, af = tf[If.offset++];
+        if (af === ef.CLEAR) return ff.removeChildRefs(nf, Lf), void nf.clear();
+        if (af === ef.REVERSE) return void nf.items.reverse();
+        if (af === ef.DELETE_BY_REFID) {
+          const af = Tt.number(tf, If),
+            df = ff.root.refs.get(af);
+          if (void 0 === df) return;
+          if (ff.root.removeRef(af), Ef = nf.findIndex((ff => ff === df)), -1 === Ef) return;
+          return nf[uf](Ef), void Lf?.push({
+            ref: bf,
+            refId: ff.currentRefId,
+            op: ef.DELETE,
+            dynamicIndex: Ef,
             value: void 0,
-            previousValue: gr
+            previousValue: df
           })
         }
-        if (Rr === xr.ADD_BY_REFID) {
-          const mr = pW.number(Wr, or),
-            xr = rr.root.refs.get(mr);
-          xr && (dr = Zr.findIndex((rr => rr === xr))), -1 !== dr && void 0 !== dr || (dr = Zr.length)
-        } else dr = pW.number(Wr, or);
-        const gr = Zr[Ur];
-        let Xr = dr;
-        const nr = Zr.items[dr],
-          Sr = yo(rr, Rr, mr, dr, nr, gr, Wr, or, Vr);
-        null !== rr.resyncVisited && Mo(rr, mr, Rr, dr, nr, Sr, Vr), null !== Sr && void 0 !== Sr && Sr !== nr && Zr.$setAt(dr, Sr, null !== rr.resyncVisited && Rr === xr.ADD ? xr.REPLACE : Rr), nr !== Sr && Vr?.push({
-          ref: mr,
-          refId: rr.currentRefId,
-          op: Rr,
-          dynamicIndex: Xr,
-          value: Sr,
-          previousValue: nr
+        if (af === ef.ADD_BY_REFID) {
+          const bf = Tt.number(tf, If),
+            ef = ff.root.refs.get(bf);
+          ef && (Ef = nf.findIndex((ff => ff === ef))), -1 !== Ef && void 0 !== Ef || (Ef = nf.length)
+        } else Ef = Tt.number(tf, If);
+        const df = nf[Cf];
+        let sf = Ef;
+        const Df = nf.items[Ef],
+          zf = pI(ff, af, bf, Ef, Df, df, tf, If, Lf);
+        null !== ff.resyncVisited && GI(ff, bf, af, Ef, Df, zf, Lf), null !== zf && void 0 !== zf && zf !== Df && nf.$setAt(Ef, zf, null !== ff.resyncVisited && af === ef.ADD ? ef.REPLACE : af), Df !== zf && Lf?.push({
+          ref: bf,
+          refId: ff.currentRefId,
+          op: af,
+          dynamicIndex: sf,
+          value: zf,
+          previousValue: Df
         })
       };
-    class rm extends Error {}
+    class tb extends Error {}
 
-    function Wm(rr, Wr, or, mr) {
-      if (!(rr instanceof Wr)) throw new rm(`a '${Wr.name}' was expected, but '${rr&&rr.constructor.name}' was provided in ${or.constructor.name}#${mr}`)
+    function Ib(ff, tf, If, bf) {
+      if (!(ff instanceof tf)) throw new tb(`a '${tf.name}' was expected, but '${ff&&ff.constructor.name}' was provided in ${If.constructor.name}#${bf}`)
     }
-    const om = (rr, Wr) => {
-        const or = rr.toString(),
-          mr = Wr.toString();
-        return or < mr ? -1 : or > mr ? 1 : 0
+    const bb = (ff, tf) => {
+        const If = ff.toString(),
+          bf = tf.toString();
+        return If < bf ? -1 : If > bf ? 1 : 0
       },
-      mm = {
-        get: (rr, Wr) => "symbol" === typeof Wr || isNaN(Wr) ? Reflect.get(rr, Wr) : rr.items[Wr],
-        set: (rr, Wr, or) => {
-          if ("symbol" !== typeof Wr && !isNaN(Wr)) {
-            if (void 0 === or || null === or) rr.$deleteAt(Wr);
+      eb = {
+        get: (ff, tf) => "symbol" === typeof tf || isNaN(tf) ? Reflect.get(ff, tf) : ff.items[tf],
+        set: (ff, tf, If) => {
+          if ("symbol" !== typeof tf && !isNaN(tf)) {
+            if (void 0 === If || null === If) ff.$deleteAt(tf);
             else {
-              let mr;
-              if (or[Nr]) {
-                Wm(or, rr[Ur], rr, Wr);
-                const Vr = rr.items[Wr];
-                rr.isMovingItems ? (mr = rr.$wireIndex(Number(Wr)), void 0 !== Vr ? or[Nr].isNew ? rr[Nr].indexedOperation(mr, xr.MOVE_AND_ADD) : (rr[Nr].getChange(mr) & xr.DELETE) === xr.DELETE ? rr[Nr].indexedOperation(mr, xr.DELETE_AND_MOVE) : rr[Nr].indexedOperation(mr, xr.MOVE) : or[Nr].isNew && rr[Nr].indexedOperation(mr, xr.ADD), or[Nr].setParent(rr, rr[Nr].root, mr)) : mr = rr.$changeAt(Number(Wr), or), void 0 !== Vr && Vr[Nr].root?.remove(Vr[Nr])
-              } else mr = rr.$changeAt(Number(Wr), or);
-              rr.items[Wr] = or, void 0 !== mr && (rr.tmpItems[mr] = or)
+              let bf;
+              if (If[of]) {
+                Ib(If, ff[Cf], ff, tf);
+                const Lf = ff.items[tf];
+                ff.isMovingItems ? (bf = ff.$wireIndex(Number(tf)), void 0 !== Lf ? If[of].isNew ? ff[of].indexedOperation(bf, ef.MOVE_AND_ADD) : (ff[of].getChange(bf) & ef.DELETE) === ef.DELETE ? ff[of].indexedOperation(bf, ef.DELETE_AND_MOVE) : ff[of].indexedOperation(bf, ef.MOVE) : If[of].isNew && ff[of].indexedOperation(bf, ef.ADD), If[of].setParent(ff, ff[of].root, bf)) : bf = ff.$changeAt(Number(tf), If), void 0 !== Lf && Lf[of].root?.remove(Lf[of])
+              } else bf = ff.$changeAt(Number(tf), If);
+              ff.items[tf] = If, void 0 !== bf && (ff.tmpItems[bf] = If)
             }
             return !0
           }
-          return Reflect.set(rr, Wr, or)
+          return Reflect.set(ff, tf, If)
         },
-        deleteProperty: (rr, Wr) => ("number" === typeof Wr ? rr.$deleteAt(Wr) : delete rr[Wr], !0),
-        has: (rr, Wr) => "symbol" === typeof Wr || isNaN(Number(Wr)) ? Reflect.has(rr, Wr) : Reflect.has(rr.items, Wr)
+        deleteProperty: (ff, tf) => ("number" === typeof tf ? ff.$deleteAt(tf) : delete ff[tf], !0),
+        has: (ff, tf) => "symbol" === typeof tf || isNaN(Number(tf)) ? Reflect.has(ff, tf) : Reflect.has(ff.items, tf)
       };
-    class xm {
-      [Nr];
-      [dr];
-      [zr];
-      [Ur];
+    class Lb {
+      [of];
+      [Ef];
+      [wf];
+      [Cf];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[gr] = vo;
-      static[Xr] = jo;
-      static COLLECTION_KIND = uo;
-      static[nr](rr, Wr, or) {
-        if (!or) return !0;
-        const mr = rr[zr] ?? rr;
-        return "string" === typeof mr[Ur] || or.isChangeTreeVisible(mr.tmpItems[Wr]?.[Nr])
+      static[df] = NI;
+      static[sf] = fb;
+      static COLLECTION_KIND = MI;
+      static[Df](ff, tf, If) {
+        if (!If) return !0;
+        const bf = ff[wf] ?? ff;
+        return "string" === typeof bf[Cf] || If.isChangeTreeVisible(bf.tmpItems[tf]?.[of])
       }
-      static is(rr) {
-        return Array.isArray(rr) || void 0 !== rr.array
+      static is(ff) {
+        return Array.isArray(ff) || void 0 !== ff.array
       }
-      static from(rr) {
-        return new xm(...Array.from(rr))
+      static from(ff) {
+        return new Lb(...Array.from(ff))
       }
       constructor() {
-        this[Ur] = void 0, this[zr] = this;
-        const rr = new Proxy(this, mm);
-        return Object.defineProperty(this, Nr, {
-          value: new ko(rr, this),
+        this[Cf] = void 0, this[wf] = this;
+        const ff = new Proxy(this, eb);
+        return Object.defineProperty(this, of, {
+          value: new VI(ff, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), rr
+        }), arguments.length > 0 && this.push(...arguments), ff
       }
       static initializeForDecoder() {
-        const rr = Object.create(xm.prototype);
-        rr.items = [], rr.isMovingItems = !1, rr._needsCompaction = !1, rr[Ur] = void 0, rr[zr] = rr;
-        const Wr = new Proxy(rr, mm);
-        return co(rr, Wr), Wr
+        const ff = Object.create(Lb.prototype);
+        ff.items = [], ff.isMovingItems = !1, ff._needsCompaction = !1, ff[Cf] = void 0, ff[wf] = ff;
+        const tf = new Proxy(ff, eb);
+        return RI(ff, tf), tf
       }
-      set length(rr) {
-        0 === rr ? this.clear() : rr < this.items.length ? this.splice(rr, this.length - rr) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(ff) {
+        0 === ff ? this.clear() : ff < this.items.length ? this.splice(ff, this.length - ff) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[Nr].pause()
+        this[of].pause()
       }
       resumeTracking() {
-        this[Nr].resume()
+        this[of].resume()
       }
-      untracked(rr) {
-        return this[Nr].untracked(rr)
+      untracked(ff) {
+        return this[of].untracked(ff)
       }
       get isTrackingPaused() {
-        return this[Nr].paused
+        return this[of].paused
       }
       push() {
-        const rr = this[zr],
-          Wr = rr.items,
-          or = rr.tmpItems,
-          mr = rr[Nr],
-          Vr = rr[Ur];
-        let Zr = or.length;
-        for (let dr = 0, Rr = arguments.length; dr < Rr; dr++, Zr++) {
-          const Rr = dr < 0 || arguments.length <= dr ? void 0 : arguments[dr];
-          if (void 0 === Rr || null === Rr) return;
-          "object" === typeof Rr && Vr && Wm(Rr, Vr, rr, dr), mr.indexedOperation(Zr, xr.ADD), Wr.push(Rr), or.push(Rr), Rr[Nr]?.setParent(this, mr.root, Zr)
+        const ff = this[wf],
+          tf = ff.items,
+          If = ff.tmpItems,
+          bf = ff[of],
+          Lf = ff[Cf];
+        let nf = If.length;
+        for (let Ef = 0, af = arguments.length; Ef < af; Ef++, nf++) {
+          const af = Ef < 0 || arguments.length <= Ef ? void 0 : arguments[Ef];
+          if (void 0 === af || null === af) return;
+          "object" === typeof af && Lf && Ib(af, Lf, ff, Ef), bf.indexedOperation(nf, ef.ADD), tf.push(af), If.push(af), af[of]?.setParent(this, bf.root, nf)
         }
-        return Zr
+        return nf
       }
       pop() {
-        const rr = this[zr],
-          Wr = rr.tmpItems,
-          or = rr.deletedIndexes;
-        let mr = -1;
-        for (let Vr = Wr.length - 1; Vr >= 0; Vr--)
-          if (!0 !== or[Vr]) {
-            mr = Vr;
+        const ff = this[wf],
+          tf = ff.tmpItems,
+          If = ff.deletedIndexes;
+        let bf = -1;
+        for (let Lf = tf.length - 1; Lf >= 0; Lf--)
+          if (!0 !== If[Lf]) {
+            bf = Lf;
             break
-          } if (mr < 0) return;
-        const xr = rr.$isUnsentAdd(mr);
-        return rr[Nr].delete(mr), xr ? rr.$cancelAdd(mr) : or[mr] = !0, rr.items.pop()
+          } if (bf < 0) return;
+        const ef = ff.$isUnsentAdd(bf);
+        return ff[of].delete(bf), ef ? ff.$cancelAdd(bf) : If[bf] = !0, ff.items.pop()
       }
-      at(rr) {
-        return rr < 0 && (rr += this.length), this.items[rr]
+      at(ff) {
+        return ff < 0 && (ff += this.length), this.items[ff]
       }
-      $wireIndex(rr) {
-        const Wr = this.deletedIndexes;
-        if (0 === Wr.length) return rr;
-        const or = this.tmpItems;
-        let mr = 0;
-        for (let xr = 0; xr < or.length; xr++)
-          if (!0 !== Wr[xr]) {
-            if (mr === rr) return xr;
-            mr++
-          } return or.length + (rr - mr)
+      $wireIndex(ff) {
+        const tf = this.deletedIndexes;
+        if (0 === tf.length) return ff;
+        const If = this.tmpItems;
+        let bf = 0;
+        for (let ef = 0; ef < If.length; ef++)
+          if (!0 !== tf[ef]) {
+            if (bf === ff) return ef;
+            bf++
+          } return If.length + (ff - bf)
       }
-      $isUnsentAdd(rr) {
-        const Wr = this[Nr];
-        return 0 === (576 & Wr.flags) && !Wr.paused && "string" !== typeof this[Ur] && Wr.operationAt(rr) === xr.ADD
+      $isUnsentAdd(ff) {
+        const tf = this[of];
+        return 0 === (576 & tf.flags) && !tf.paused && "string" !== typeof this[Cf] && tf.operationAt(ff) === ef.ADD
       }
-      $cancelAdd(rr) {
-        let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const or = this[Nr],
-          mr = this.tmpItems[rr];
-        this.tmpItems.splice(rr, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(rr, 1), or.removeAt(rr, 1);
-        const xr = mr?.[Nr];
-        void 0 !== xr && void 0 === xr.root && xr.removeParent(this), Wr && this.$reindexChildren(rr)
+      $cancelAdd(ff) {
+        let tf = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const If = this[of],
+          bf = this.tmpItems[ff];
+        this.tmpItems.splice(ff, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(ff, 1), If.removeAt(ff, 1);
+        const ef = bf?.[of];
+        void 0 !== ef && void 0 === ef.root && ef.removeParent(this), tf && this.$reindexChildren(ff)
       }
-      $reindexChildren(rr, Wr) {
-        if (!this[Nr].hasFilteredFields) return;
-        if ("string" === typeof this[Ur]) return;
-        const or = this.tmpItems,
-          mr = or.length;
-        if (void 0 !== Wr)
-          for (; rr < mr && or[rr] === Wr[rr];) rr++;
-        for (let xr = rr; xr < mr; xr++) or[xr]?.[Nr]?.setParentIndex(this, xr)
+      $reindexChildren(ff, tf) {
+        if (!this[of].hasFilteredFields) return;
+        if ("string" === typeof this[Cf]) return;
+        const If = this.tmpItems,
+          bf = If.length;
+        if (void 0 !== tf)
+          for (; ff < bf && If[ff] === tf[ff];) ff++;
+        for (let ef = ff; ef < bf; ef++) If[ef]?.[of]?.setParentIndex(this, ef)
       }
-      $changeAt(rr, Wr) {
-        if (void 0 === Wr || null === Wr) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[rr] === Wr) return;
-        const or = void 0 !== this.items[rr] ? "object" === typeof Wr ? xr.DELETE_AND_ADD : xr.REPLACE : xr.ADD,
-          mr = this.$wireIndex(rr),
-          Vr = this[Nr];
-        return Vr.change(mr, or), Wr[Nr]?.setParent(this, Vr.root, mr), mr
+      $changeAt(ff, tf) {
+        if (void 0 === tf || null === tf) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[ff] === tf) return;
+        const If = void 0 !== this.items[ff] ? "object" === typeof tf ? ef.DELETE_AND_ADD : ef.REPLACE : ef.ADD,
+          bf = this.$wireIndex(ff),
+          Lf = this[of];
+        return Lf.change(bf, If), tf[of]?.setParent(this, Lf.root, bf), bf
       }
-      $deleteAt(rr, Wr) {
-        this[Nr].delete(this.$wireIndex(rr), Wr)
+      $deleteAt(ff, tf) {
+        this[of].delete(this.$wireIndex(ff), tf)
       }
-      $setAt(rr, Wr, or) {
-        or === xr.ADD && void 0 !== this.items[rr] ? this.items.splice(rr, 0, Wr) : or === xr.DELETE_AND_MOVE ? (this.items.splice(rr, 1), this.items[rr] = Wr) : (rr > this.items.length && (this._needsCompaction = !0), this.items[rr] = Wr)
+      $setAt(ff, tf, If) {
+        If === ef.ADD && void 0 !== this.items[ff] ? this.items.splice(ff, 0, tf) : If === ef.DELETE_AND_MOVE ? (this.items.splice(ff, 1), this.items[ff] = tf) : (ff > this.items.length && (this._needsCompaction = !0), this.items[ff] = tf)
       }
       clear() {
-        const rr = this[zr];
-        if (0 === rr.items.length) return;
-        const Wr = rr[Nr];
-        Wr.forEachChild(((rr, or) => {
-          Wr.root?.remove(rr)
-        })), Wr.discard(), Wr.operation(xr.CLEAR), rr.items.length = 0, rr.tmpItems.length = 0
-      } [pr]() {
-        const rr = this[zr] ?? this,
-          Wr = rr[Nr];
-        if (Wr.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const or = rr.items;
-        for (let mr = 0; mr < or.length; mr++) or[mr]?.[pr]?.();
-        rr.items.length = 0, rr.tmpItems.length = 0, rr.deletedIndexes.length = 0, Wr.recycle(), rr[dr] = void 0
+        const ff = this[wf];
+        if (0 === ff.items.length) return;
+        const tf = ff[of];
+        tf.forEachChild(((ff, If) => {
+          tf.root?.remove(ff)
+        })), tf.discard(), tf.operation(ef.CLEAR), ff.items.length = 0, ff.tmpItems.length = 0
+      } [Jf]() {
+        const ff = this[wf] ?? this,
+          tf = ff[of];
+        if (tf.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const If = ff.items;
+        for (let bf = 0; bf < If.length; bf++) If[bf]?.[Jf]?.();
+        ff.items.length = 0, ff.tmpItems.length = 0, ff.deletedIndexes.length = 0, tf.recycle(), ff[Ef] = void 0
       }
       concat() {
-        return new xm(...this.items.concat(...arguments))
+        return new Lb(...this.items.concat(...arguments))
       }
-      join(rr) {
-        return this.items.join(rr)
+      join(ff) {
+        return this.items.join(ff)
       }
       reverse() {
-        const rr = this[zr],
-          Wr = rr[Nr];
-        if (Wr.has() || rr.deletedIndexes.length > 0) {
-          const Wr = rr.items.slice().reverse();
-          return this.clear(), this.push(...Wr), this
+        const ff = this[wf],
+          tf = ff[of];
+        if (tf.has() || ff.deletedIndexes.length > 0) {
+          const tf = ff.items.slice().reverse();
+          return this.clear(), this.push(...tf), this
         }
-        return Wr.operation(xr.REVERSE), rr.items.reverse(), rr.tmpItems.reverse(), rr.$reindexChildren(0), this
+        return tf.operation(ef.REVERSE), ff.items.reverse(), ff.tmpItems.reverse(), ff.$reindexChildren(0), this
       }
       shift() {
-        const rr = this[zr],
-          Wr = rr.items;
-        if (0 === Wr.length) return;
-        const or = rr[Nr],
-          mr = rr.deletedIndexes;
-        let Vr = 0;
-        for (; !0 === mr[Vr];) Vr++;
-        const Zr = rr.$isUnsentAdd(Vr);
-        return or.delete(Vr, xr.DELETE), Zr ? rr.$cancelAdd(Vr) : mr[Vr] = !0, Wr.shift()
+        const ff = this[wf],
+          tf = ff.items;
+        if (0 === tf.length) return;
+        const If = ff[of],
+          bf = ff.deletedIndexes;
+        let Lf = 0;
+        for (; !0 === bf[Lf];) Lf++;
+        const nf = ff.$isUnsentAdd(Lf);
+        return If.delete(Lf, ef.DELETE), nf ? ff.$cancelAdd(Lf) : bf[Lf] = !0, tf.shift()
       }
-      slice(rr, Wr) {
-        const or = new xm;
-        return or.push(...this.items.slice(rr, Wr)), or
+      slice(ff, tf) {
+        const If = new Lb;
+        return If.push(...this.items.slice(ff, tf)), If
       }
       sort() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : om;
-        const Wr = this[zr];
-        Wr.isMovingItems = !0;
-        const or = Wr[Nr];
-        return Wr.items.sort(rr).forEach(((rr, Wr) => or.change(Wr, xr.REPLACE))), Wr.tmpItems.sort(rr), Wr.$reindexChildren(0), Wr.isMovingItems = !1, this
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bb;
+        const tf = this[wf];
+        tf.isMovingItems = !0;
+        const If = tf[of];
+        return tf.items.sort(ff).forEach(((ff, tf) => If.change(tf, ef.REPLACE))), tf.tmpItems.sort(ff), tf.$reindexChildren(0), tf.isMovingItems = !1, this
       }
-      splice(rr, Wr) {
-        const or = this[zr],
-          mr = or[Nr],
-          Vr = or.items,
-          Zr = or.tmpItems,
-          dr = or.deletedIndexes,
-          Rr = Vr.length,
-          gr = Zr.length;
-        for (var Xr = arguments.length, nr = new Array(Xr > 2 ? Xr - 2 : 0), Sr = 2; Sr < Xr; Sr++) nr[Sr - 2] = arguments[Sr];
-        const Er = nr.length,
-          Br = [];
-        for (let xr = 0; xr < gr; xr++) !0 !== dr[xr] && Br.push(xr);
-        let Ur;
-        if (Rr > rr) {
-          void 0 === Wr && (Wr = Rr - rr);
-          for (let Vr = rr; Vr < rr + Wr; Vr++) {
-            const rr = Br[Vr],
-              Wr = or.$isUnsentAdd(rr);
-            mr.delete(rr, xr.DELETE), Wr ? (Ur ??= []).push(rr) : dr[rr] = !0
+      splice(ff, tf) {
+        const If = this[wf],
+          bf = If[of],
+          Lf = If.items,
+          nf = If.tmpItems,
+          Ef = If.deletedIndexes,
+          af = Lf.length,
+          df = nf.length;
+        for (var sf = arguments.length, Df = new Array(sf > 2 ? sf - 2 : 0), zf = 2; zf < sf; zf++) Df[zf - 2] = arguments[zf];
+        const uf = Df.length,
+          Xf = [];
+        for (let ef = 0; ef < df; ef++) !0 !== Ef[ef] && Xf.push(ef);
+        let Cf;
+        if (af > ff) {
+          void 0 === tf && (tf = af - ff);
+          for (let Lf = ff; Lf < ff + tf; Lf++) {
+            const ff = Xf[Lf],
+              tf = If.$isUnsentAdd(ff);
+            bf.delete(ff, ef.DELETE), tf ? (Cf ??= []).push(ff) : Ef[ff] = !0
           }
-        } else Wr = 0;
-        if (Er > 0) {
-          const Vr = Br[rr] ?? Rr,
-            gr = Math.min(Er, Wr);
-          for (let rr = 0; rr < gr; rr++) {
-            const Wr = Vr + rr;
-            let or;
-            const Rr = void 0 !== Ur ? Ur.indexOf(Wr) : -1; - 1 !== Rr ? (Ur.splice(Rr, 1), or = xr.ADD) : or = dr[Wr] ? xr.DELETE_AND_ADD : xr.ADD, mr.indexedOperation(Wr, or), Zr[Wr] = nr[rr], dr[Wr] = !1, nr[rr][Nr]?.setParent(this, mr.root, Wr)
+        } else tf = 0;
+        if (uf > 0) {
+          const Lf = Xf[ff] ?? af,
+            df = Math.min(uf, tf);
+          for (let ff = 0; ff < df; ff++) {
+            const tf = Lf + ff;
+            let If;
+            const af = void 0 !== Cf ? Cf.indexOf(tf) : -1; - 1 !== af ? (Cf.splice(af, 1), If = ef.ADD) : If = Ef[tf] ? ef.DELETE_AND_ADD : ef.ADD, bf.indexedOperation(tf, If), nf[tf] = Df[ff], Ef[tf] = !1, Df[ff][of]?.setParent(this, bf.root, tf)
           }
-          const Xr = Er - gr;
-          if (Xr > 0) {
-            const rr = Vr + gr;
-            mr.insertAt(rr, Xr);
-            for (let Wr = 0; Wr < Xr; Wr++) nr[gr + Wr][Nr]?.setParent(this, mr.root, rr + Wr);
-            dr.length > 0 && dr.splice(rr, 0, ...new Array(Xr).fill(!1)), Zr.splice(rr, 0, ...nr.slice(gr)), or.$reindexChildren(rr + Xr)
+          const sf = uf - df;
+          if (sf > 0) {
+            const ff = Lf + df;
+            bf.insertAt(ff, sf);
+            for (let tf = 0; tf < sf; tf++) Df[df + tf][of]?.setParent(this, bf.root, ff + tf);
+            Ef.length > 0 && Ef.splice(ff, 0, ...new Array(sf).fill(!1)), nf.splice(ff, 0, ...Df.slice(df)), If.$reindexChildren(ff + sf)
           }
         }
-        if (void 0 !== Ur && Ur.length > 0) {
-          for (let rr = Ur.length - 1; rr >= 0; rr--) or.$cancelAdd(Ur[rr], !1);
-          or.$reindexChildren(Ur[0])
+        if (void 0 !== Cf && Cf.length > 0) {
+          for (let ff = Cf.length - 1; ff >= 0; ff--) If.$cancelAdd(Cf[ff], !1);
+          If.$reindexChildren(Cf[0])
         }
-        return mr.root?.enqueueChangeTree(mr), Vr.splice(rr, Wr, ...nr)
+        return bf.root?.enqueueChangeTree(bf), Lf.splice(ff, tf, ...Df)
       }
       unshift() {
-        const rr = this[zr],
-          Wr = rr[Nr];
-        Wr.unshift(arguments.length);
-        for (let mr = 0; mr < arguments.length; mr++)(mr < 0 || arguments.length <= mr ? void 0 : arguments[mr])?.[Nr]?.setParent(this, Wr.root, mr);
-        const or = rr.deletedIndexes;
-        return or.length > 0 && or.unshift(...new Array(arguments.length).fill(!1)), rr.tmpItems.unshift(...arguments), rr.$reindexChildren(arguments.length), rr.items.unshift(...arguments)
+        const ff = this[wf],
+          tf = ff[of];
+        tf.unshift(arguments.length);
+        for (let bf = 0; bf < arguments.length; bf++)(bf < 0 || arguments.length <= bf ? void 0 : arguments[bf])?.[of]?.setParent(this, tf.root, bf);
+        const If = ff.deletedIndexes;
+        return If.length > 0 && If.unshift(...new Array(arguments.length).fill(!1)), ff.tmpItems.unshift(...arguments), ff.$reindexChildren(arguments.length), ff.items.unshift(...arguments)
       }
-      indexOf(rr, Wr) {
-        return this.items.indexOf(rr, Wr)
+      indexOf(ff, tf) {
+        return this.items.indexOf(ff, tf)
       }
-      lastIndexOf(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(rr, Wr)
+      lastIndexOf(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(ff, tf)
       }
-      every(rr, Wr) {
-        return this.items.every(rr, Wr)
+      every(ff, tf) {
+        return this.items.every(ff, tf)
       }
-      some(rr, Wr) {
-        return this.items.some(rr, Wr)
+      some(ff, tf) {
+        return this.items.some(ff, tf)
       }
-      forEach(rr, Wr) {
-        return this.items.forEach(rr, Wr)
+      forEach(ff, tf) {
+        return this.items.forEach(ff, tf)
       }
-      map(rr, Wr) {
-        return this.items.map(rr, Wr)
+      map(ff, tf) {
+        return this.items.map(ff, tf)
       }
-      filter(rr, Wr) {
-        return this.items.filter(rr, Wr)
+      filter(ff, tf) {
+        return this.items.filter(ff, tf)
       }
-      reduce(rr, Wr) {
+      reduce(ff, tf) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(rr, Wr) {
+      reduceRight(ff, tf) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(rr, Wr) {
-        return this.items.find(rr, Wr)
+      find(ff, tf) {
+        return this.items.find(ff, tf)
       }
-      findIndex(rr, Wr) {
-        return this.items.findIndex(rr, Wr)
+      findIndex(ff, tf) {
+        return this.items.findIndex(ff, tf)
       }
-      fill(rr, Wr, or) {
+      fill(ff, tf, If) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(rr, Wr, or) {
+      copyWithin(ff, tf, If) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4349,7 +4348,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return xm
+        return Lb
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4360,118 +4359,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(rr, Wr) {
-        return this.items.includes(rr, Wr)
+      includes(ff, tf) {
+        return this.items.includes(ff, tf)
       }
-      flatMap(rr, Wr) {
+      flatMap(ff, tf) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(rr) {
+      flat(ff) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+        for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(rr, Wr) {
-        const or = this.items.slice();
-        return rr < 0 && (rr += this.length), or[rr] = Wr, new xm(...or)
+      with(ff, tf) {
+        const If = this.items.slice();
+        return ff < 0 && (ff += this.length), If[ff] = tf, new Lb(...If)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(rr) {
-        return this.items.slice().sort(rr)
+      toSorted(ff) {
+        return this.items.slice().sort(ff)
       }
-      toSpliced(rr, Wr) {
-        for (var or = arguments.length, mr = new Array(or > 2 ? or - 2 : 0), xr = 2; xr < or; xr++) mr[xr - 2] = arguments[xr];
-        const Vr = this.items.slice();
-        return Vr.splice.apply(Vr, arguments), Vr
+      toSpliced(ff, tf) {
+        for (var If = arguments.length, bf = new Array(If > 2 ? If - 2 : 0), ef = 2; ef < If; ef++) bf[ef - 2] = arguments[ef];
+        const Lf = this.items.slice();
+        return Lf.splice.apply(Lf, arguments), Lf
       }
       shuffle() {
-        return this.move((rr => {
-          let Wr = this.items.length;
-          for (; 0 != Wr;) {
-            let rr = Math.floor(Math.random() * Wr);
-            Wr--, [this[Wr], this[rr]] = [this[rr], this[Wr]]
+        return this.move((ff => {
+          let tf = this.items.length;
+          for (; 0 != tf;) {
+            let ff = Math.floor(Math.random() * tf);
+            tf--, [this[tf], this[ff]] = [this[ff], this[tf]]
           }
         }))
       }
-      move(rr) {
-        return this.isMovingItems = !0, rr(this), this.isMovingItems = !1, this
-      } [Sr](rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const or = this[zr] ?? this;
-        return Wr || or.deletedIndexes[rr] ? or.items[rr] : or.tmpItems[rr] || or.items[rr]
-      } [Er](rr) {
-        const Wr = this[zr] ?? this;
-        Wr.items[rr] = void 0, Wr._needsCompaction = !0
-      } [Dr]() {
-        const rr = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, rr), this.deletedIndexes.length = 0)
-      } [Kr]() {
-        const rr = this[zr] ?? this;
-        rr._needsCompaction && (rr._needsCompaction = !1, rr.items = rr.items.filter((rr => void 0 !== rr)))
-      } [Br](rr, Wr, or) {
-        const mr = this[zr] ?? this,
-          xr = mr.items;
-        let Vr = !1;
-        for (let Zr = 0; Zr < xr.length; Zr++) {
-          const dr = xr[Zr];
-          rr.has(Zr) ? or(dr) : (Vr = !0, Wr(dr, Zr), mr[Er](Zr))
+      move(ff) {
+        return this.isMovingItems = !0, ff(this), this.isMovingItems = !1, this
+      } [zf](ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const If = this[wf] ?? this;
+        return tf || If.deletedIndexes[ff] ? If.items[ff] : If.tmpItems[ff] || If.items[ff]
+      } [uf](ff) {
+        const tf = this[wf] ?? this;
+        tf.items[ff] = void 0, tf._needsCompaction = !0
+      } [Uf]() {
+        const ff = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, ff), this.deletedIndexes.length = 0)
+      } [rf]() {
+        const ff = this[wf] ?? this;
+        ff._needsCompaction && (ff._needsCompaction = !1, ff.items = ff.items.filter((ff => void 0 !== ff)))
+      } [Xf](ff, tf, If) {
+        const bf = this[wf] ?? this,
+          ef = bf.items;
+        let Lf = !1;
+        for (let nf = 0; nf < ef.length; nf++) {
+          const Ef = ef[nf];
+          ff.has(nf) ? If(Ef) : (Lf = !0, tf(Ef, nf), bf[uf](nf))
         }
-        Vr && mr[Kr]()
+        Lf && bf[rf]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((rr => "function" === typeof rr.toJSON ? rr.toJSON() : rr))
+        return this.toArray().map((ff => "function" === typeof ff.toJSON ? ff.toJSON() : ff))
       }
-      clone(rr) {
-        let Wr;
-        return rr ? (Wr = new xm, Wr.push(...this.items)) : Wr = new xm(...this.map((rr => rr[Nr] ? rr.clone() : rr))), Wr
+      clone(ff) {
+        let tf;
+        return ff ? (tf = new Lb, tf.push(...this.items)) : tf = new Lb(...this.map((ff => ff[of] ? ff.clone() : ff))), tf
       }
     }
-    lW("array", {
-      constructor: xm
+    Kt("array", {
+      constructor: Lb
     });
-    class Vm {
+    class nb {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(rr) {
-        const Wr = this.indexByKey[rr];
-        return void 0 === Wr ? void 0 : Wr
+      indexOf(ff) {
+        const tf = this.indexByKey[ff];
+        return void 0 === tf ? void 0 : tf
       }
-      assign(rr) {
-        const Wr = this.nextIndex++;
-        return this.indexByKey[rr] = Wr, this.keyByIndex.set(Wr, rr), Wr
+      assign(ff) {
+        const tf = this.nextIndex++;
+        return this.indexByKey[ff] = tf, this.keyByIndex.set(tf, ff), tf
       }
-      snapshot(rr, Wr) {
-        (this.snapshots ??= new Map).set(rr, Wr)
+      snapshot(ff, tf) {
+        (this.snapshots ??= new Map).set(ff, tf)
       }
-      forgetSnapshot(rr) {
-        this.snapshots?.delete(rr)
+      forgetSnapshot(ff) {
+        this.snapshots?.delete(ff)
       }
-      snapshotAt(rr) {
-        return this.snapshots?.get(rr)
+      snapshotAt(ff) {
+        return this.snapshots?.get(ff)
       }
-      setIndex(rr, Wr) {
-        this.keyByIndex.set(rr, Wr), this.indexByKey[Wr] = rr
+      setIndex(ff, tf) {
+        this.keyByIndex.set(ff, tf), this.indexByKey[tf] = ff
       }
-      keyOf(rr) {
-        return this.keyByIndex.get(rr)
+      keyOf(ff) {
+        return this.keyByIndex.get(ff)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [rr] of this.snapshots) {
-            const Wr = this.keyByIndex.get(rr);
-            void 0 !== Wr && (delete this.indexByKey[Wr], this.keyByIndex.delete(rr))
+          for (const [ff] of this.snapshots) {
+            const tf = this.keyByIndex.get(ff);
+            void 0 !== tf && (delete this.indexByKey[tf], this.keyByIndex.delete(ff))
           }
           this.snapshots.clear()
         }
@@ -4480,25 +4479,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class Zm {
-      [Nr];
-      [dr];
+    class Eb {
+      [of];
+      [Ef];
       childType;
-      [Ur];
+      [Cf];
       $items = new Map;
-      journal = new Vm;
+      journal = new nb;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(rr) {
-        (this._stream ??= aW()).maxPerTick = rr
+      set maxPerTick(ff) {
+        (this._stream ??= Qt()).maxPerTick = ff
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(rr) {
-        (this._stream ??= aW()).priority = rr
+      set priority(ff) {
+        (this._stream ??= Qt()).priority = ff
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4506,30 +4505,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[gr] = to;
-      static[Xr] = Po;
-      static COLLECTION_KIND = Ho;
-      static[nr](rr, Wr, or) {
-        if (!or || "string" === typeof rr[Ur]) return !0;
-        const mr = rr[Sr](Wr) ?? rr.journal.snapshotAt(Wr);
-        return or.isChangeTreeVisible(mr[Nr])
+      static[df] = mI;
+      static[sf] = HI;
+      static COLLECTION_KIND = iI;
+      static[Df](ff, tf, If) {
+        if (!If || "string" === typeof ff[Cf]) return !0;
+        const bf = ff[zf](tf) ?? ff.journal.snapshotAt(tf);
+        return If.isChangeTreeVisible(bf[of])
       }
-      static is(rr) {
-        return void 0 !== rr.map
+      static is(ff) {
+        return void 0 !== ff.map
       }
-      constructor(rr) {
-        if (Object.defineProperty(this, Nr, {
-            value: new ko(this),
+      constructor(ff) {
+        if (Object.defineProperty(this, of, {
+            value: new VI(this),
             enumerable: !1,
             writable: !0
-          }), this[Ur] = void 0, rr)
-          if (rr instanceof Map || rr instanceof Zm) rr.forEach(((rr, Wr) => this.set(Wr, rr)));
+          }), this[Cf] = void 0, ff)
+          if (ff instanceof Map || ff instanceof Eb) ff.forEach(((ff, tf) => this.set(tf, ff)));
           else
-            for (const Wr in rr) this.set(Wr, rr[Wr])
+            for (const tf in ff) this.set(tf, ff[tf])
       }
       static initializeForDecoder() {
-        const rr = Object.create(Zm.prototype);
-        return rr.$items = new Map, rr.journal = new Vm, rr[Ur] = void 0, co(rr), rr
+        const ff = Object.create(Eb.prototype);
+        return ff.$items = new Map, ff.journal = new nb, ff[Cf] = void 0, RI(ff), ff
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4537,61 +4536,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return Zm
+        return Eb
       }
-      set(rr, Wr) {
-        if (void 0 === Wr || null === Wr) throw new Error(`MapSchema#set('${rr}', ${Wr}): trying to set ${Wr} value on '${rr}'.`);
-        "object" === typeof Wr && this[Ur] && Wm(Wr, this[Ur], this, rr), rr = rr.toString();
-        const or = this[Nr],
-          mr = void 0 !== Wr[Nr],
-          Vr = this.journal;
-        let Zr, dr = Vr.indexOf(rr);
-        if (void 0 !== dr) {
-          Zr = xr.REPLACE;
-          const or = this.$items.get(rr);
-          if (or === Wr) return;
-          mr && (Zr = xr.DELETE_AND_ADD, void 0 !== or && or[Nr].root?.remove(or[Nr])), void 0 !== Vr.snapshotAt(dr) && Vr.forgetSnapshot(dr)
-        } else dr = Vr.assign(rr), Zr = xr.ADD;
-        return this.$items.set(rr, Wr), Zr === xr.ADD && or.isStreamCollection ? void 0 !== or.root && AW(this, or.root, dr) : or.change(dr, Zr), mr && Wr[Nr].setParent(this, or.root, dr), this
+      set(ff, tf) {
+        if (void 0 === tf || null === tf) throw new Error(`MapSchema#set('${ff}', ${tf}): trying to set ${tf} value on '${ff}'.`);
+        "object" === typeof tf && this[Cf] && Ib(tf, this[Cf], this, ff), ff = ff.toString();
+        const If = this[of],
+          bf = void 0 !== tf[of],
+          Lf = this.journal;
+        let nf, Ef = Lf.indexOf(ff);
+        if (void 0 !== Ef) {
+          nf = ef.REPLACE;
+          const If = this.$items.get(ff);
+          if (If === tf) return;
+          bf && (nf = ef.DELETE_AND_ADD, void 0 !== If && If[of].root?.remove(If[of])), void 0 !== Lf.snapshotAt(Ef) && Lf.forgetSnapshot(Ef)
+        } else Ef = Lf.assign(ff), nf = ef.ADD;
+        return this.$items.set(ff, tf), nf === ef.ADD && If.isStreamCollection ? void 0 !== If.root && At(this, If.root, Ef) : If.change(Ef, nf), bf && tf[of].setParent(this, If.root, Ef), this
       }
-      get(rr) {
-        return this.$items.get(rr)
+      get(ff) {
+        return this.$items.get(ff)
       }
-      getOrInsert(rr, Wr) {
-        return this.$items.has(rr) ? this.$items.get(rr) : (this.set(rr, Wr), Wr)
+      getOrInsert(ff, tf) {
+        return this.$items.has(ff) ? this.$items.get(ff) : (this.set(ff, tf), tf)
       }
-      getOrInsertComputed(rr, Wr) {
-        if (this.$items.has(rr)) return this.$items.get(rr);
-        const or = Wr(rr);
-        return this.set(rr, or), or
+      getOrInsertComputed(ff, tf) {
+        if (this.$items.has(ff)) return this.$items.get(ff);
+        const If = tf(ff);
+        return this.set(ff, If), If
       }
-      delete(rr) {
-        if (!this.$items.has(rr)) return !1;
-        const Wr = this.journal.indexOf(rr),
-          or = this.$items.get(rr),
-          mr = this[Nr];
-        if (mr.isStreamCollection) {
-          const xr = mr.root;
-          let Vr = !1;
-          return void 0 !== xr && (Vr = fW(this, xr, this[dr], Wr)), void 0 !== or?.[Nr] && xr?.remove(or[Nr]), this.$items.delete(rr), Vr || this.journal.snapshot(Wr, or), !0
+      delete(ff) {
+        if (!this.$items.has(ff)) return !1;
+        const tf = this.journal.indexOf(ff),
+          If = this.$items.get(ff),
+          bf = this[of];
+        if (bf.isStreamCollection) {
+          const ef = bf.root;
+          let Lf = !1;
+          return void 0 !== ef && (Lf = St(this, ef, this[Ef], tf)), void 0 !== If?.[of] && ef?.remove(If[of]), this.$items.delete(ff), Lf || this.journal.snapshot(tf, If), !0
         }
-        return this.journal.snapshot(Wr, or), mr.delete(Wr), this.$items.delete(rr)
+        return this.journal.snapshot(tf, If), bf.delete(tf), this.$items.delete(ff)
       }
       clear() {
-        const rr = this[Nr];
-        rr.discard(), rr.forEachChild(((Wr, or) => {
-          rr.root?.remove(Wr)
-        })), this.journal.reset(), this.$items.clear(), rr.operation(xr.CLEAR)
-      } [pr]() {
-        const rr = this[Nr];
-        if (rr.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((rr => rr?.[pr]?.())), this.$items.clear(), this.journal.reset(), rr.recycle(), this[dr] = void 0
+        const ff = this[of];
+        ff.discard(), ff.forEachChild(((tf, If) => {
+          ff.root?.remove(tf)
+        })), this.journal.reset(), this.$items.clear(), ff.operation(ef.CLEAR)
+      } [Jf]() {
+        const ff = this[of];
+        if (ff.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((ff => ff?.[Jf]?.())), this.$items.clear(), this.journal.reset(), ff.recycle(), this[Ef] = void 0
       }
-      has(rr) {
-        return this.$items.has(rr)
+      has(ff) {
+        return this.$items.has(ff)
       }
-      forEach(rr) {
-        this.$items.forEach(rr)
+      forEach(ff) {
+        this.$items.forEach(ff)
       }
       entries() {
         return this.$items.entries()
@@ -4606,69 +4605,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Nr].pause()
+        this[of].pause()
       }
       resumeTracking() {
-        this[Nr].resume()
+        this[of].resume()
       }
-      untracked(rr) {
-        return this[Nr].untracked(rr)
+      untracked(ff) {
+        return this[of].untracked(ff)
       }
       get isTrackingPaused() {
-        return this[Nr].paused
+        return this[of].paused
       }
-      setIndex(rr, Wr) {
-        this.journal.setIndex(rr, Wr)
+      setIndex(ff, tf) {
+        this.journal.setIndex(ff, tf)
       }
-      getIndex(rr) {
-        return this.journal.keyOf(rr)
-      } [Sr](rr) {
-        const Wr = this.journal.keyOf(rr);
-        return void 0 !== Wr ? this.$items.get(Wr) : void 0
-      } [Er](rr) {
-        const Wr = this.journal.keyOf(rr);
-        void 0 !== Wr && (this.$items.delete(Wr), this.journal.keyByIndex.delete(rr))
-      } [Br](rr, Wr, or) {
-        let mr = null;
-        if (this.$items.forEach(((xr, Vr) => {
-            rr.has(Vr) ? or(xr) : ((mr ??= new Set).add(Vr), Wr(xr, Vr))
-          })), null !== mr) {
-          mr.forEach((rr => {
-            this.$items.delete(rr), delete this.journal.indexByKey[rr]
+      getIndex(ff) {
+        return this.journal.keyOf(ff)
+      } [zf](ff) {
+        const tf = this.journal.keyOf(ff);
+        return void 0 !== tf ? this.$items.get(tf) : void 0
+      } [uf](ff) {
+        const tf = this.journal.keyOf(ff);
+        void 0 !== tf && (this.$items.delete(tf), this.journal.keyByIndex.delete(ff))
+      } [Xf](ff, tf, If) {
+        let bf = null;
+        if (this.$items.forEach(((ef, Lf) => {
+            ff.has(Lf) ? If(ef) : ((bf ??= new Set).add(Lf), tf(ef, Lf))
+          })), null !== bf) {
+          bf.forEach((ff => {
+            this.$items.delete(ff), delete this.journal.indexByKey[ff]
           }));
-          const rr = [];
-          this.journal.keyByIndex.forEach(((Wr, or) => {
-            mr.has(Wr) && rr.push(or)
+          const ff = [];
+          this.journal.keyByIndex.forEach(((tf, If) => {
+            bf.has(tf) && ff.push(If)
           }));
-          for (let Wr = 0; Wr < rr.length; Wr++) this.journal.keyByIndex.delete(rr[Wr])
+          for (let tf = 0; tf < ff.length; tf++) this.journal.keyByIndex.delete(ff[tf])
         }
-      } [Dr]() {
+      } [Uf]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(rr) {
-        hW(this, rr)
+      _dropView(ff) {
+        Pt(this, ff)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (rr => {
-          let [Wr, or] = rr;
-          return [Wr, "function" === typeof or.toJSON ? or.toJSON() : or]
+        return Object.fromEntries(Array.from(this, (ff => {
+          let [tf, If] = ff;
+          return [tf, "function" === typeof If.toJSON ? If.toJSON() : If]
         })))
       }
-      clone(rr) {
-        let Wr;
-        return rr ? Wr = Object.assign(new Zm, this) : (Wr = new Zm, this.forEach(((rr, or) => {
-          rr[Nr] ? Wr.set(or, rr.clone()) : Wr.set(or, rr)
-        }))), Wr
+      clone(ff) {
+        let tf;
+        return ff ? tf = Object.assign(new Eb, this) : (tf = new Eb, this.forEach(((ff, If) => {
+          ff[of] ? tf.set(If, ff.clone()) : tf.set(If, ff)
+        }))), tf
       }
     }
-    lW("map", {
-      constructor: Zm
+    Kt("map", {
+      constructor: Eb
     });
-    class dm {
-      [Nr];
-      [dr];
-      [Ur];
+    class ab {
+      [of];
+      [Ef];
+      [Cf];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4676,79 +4675,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(rr) {
-        (this._stream ??= aW()).maxPerTick = rr
+      set maxPerTick(ff) {
+        (this._stream ??= Qt()).maxPerTick = ff
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(rr) {
-        (this._stream ??= aW()).priority = rr
+      set priority(ff) {
+        (this._stream ??= Qt()).priority = ff
       }
-      static[gr] = eo;
-      static[Xr] = Po;
-      static COLLECTION_KIND = Yo;
-      static[nr](rr, Wr, or) {
-        return !or || "string" === typeof rr[Ur] || or.isChangeTreeVisible((rr[Sr](Wr) ?? rr.deletedItems[Wr])[Nr])
+      static[df] = hI;
+      static[sf] = HI;
+      static COLLECTION_KIND = qI;
+      static[Df](ff, tf, If) {
+        return !If || "string" === typeof ff[Cf] || If.isChangeTreeVisible((ff[zf](tf) ?? ff.deletedItems[tf])[of])
       }
-      static is(rr) {
-        return void 0 !== rr.collection
+      static is(ff) {
+        return void 0 !== ff.collection
       }
-      constructor(rr) {
-        Object.defineProperty(this, Nr, {
-          value: new ko(this),
+      constructor(ff) {
+        Object.defineProperty(this, of, {
+          value: new VI(this),
           enumerable: !1,
           writable: !0
-        }), this[Ur] = void 0, rr && rr.forEach((rr => this.add(rr)))
+        }), this[Cf] = void 0, ff && ff.forEach((ff => this.add(ff)))
       }
       static initializeForDecoder() {
-        const rr = Object.create(dm.prototype);
-        return rr.$items = new Map, rr.deletedItems = {}, rr.$refId = 0, rr[Ur] = void 0, co(rr), rr
+        const ff = Object.create(ab.prototype);
+        return ff.$items = new Map, ff.deletedItems = {}, ff.$refId = 0, ff[Cf] = void 0, RI(ff), ff
       }
-      add(rr) {
-        const Wr = this.$refId++,
-          or = this[Nr];
-        return this.$items.set(Wr, rr), or.isStreamCollection ? void 0 !== or.root && AW(this, or.root, Wr) : or.change(Wr), void 0 !== rr[Nr] && rr[Nr].setParent(this, or.root, Wr), Wr
+      add(ff) {
+        const tf = this.$refId++,
+          If = this[of];
+        return this.$items.set(tf, ff), If.isStreamCollection ? void 0 !== If.root && At(this, If.root, tf) : If.change(tf), void 0 !== ff[of] && ff[of].setParent(this, If.root, tf), tf
       }
-      at(rr) {
-        const Wr = Array.from(this.$items.keys())[rr];
-        return this.$items.get(Wr)
+      at(ff) {
+        const tf = Array.from(this.$items.keys())[ff];
+        return this.$items.get(tf)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(rr) {
-        const Wr = this.$items.entries();
-        let or, mr;
+      delete(ff) {
+        const tf = this.$items.entries();
+        let If, bf;
         for (;
-          (mr = Wr.next()) && !mr.done;)
-          if (rr === mr.value[1]) {
-            or = mr.value[0];
+          (bf = tf.next()) && !bf.done;)
+          if (ff === bf.value[1]) {
+            If = bf.value[0];
             break
-          } if (void 0 === or) return !1;
-        const xr = this[Nr];
-        if (xr.isStreamCollection) {
-          const rr = xr.root,
-            Wr = this.$items.get(or);
-          return void 0 !== rr && fW(this, rr, this[dr], or), void 0 !== Wr?.[Nr] && rr?.remove(Wr[Nr]), this.deletedItems[or] = Wr, this.$items.delete(or)
+          } if (void 0 === If) return !1;
+        const ef = this[of];
+        if (ef.isStreamCollection) {
+          const ff = ef.root,
+            tf = this.$items.get(If);
+          return void 0 !== ff && St(this, ff, this[Ef], If), void 0 !== tf?.[of] && ff?.remove(tf[of]), this.deletedItems[If] = tf, this.$items.delete(If)
         }
-        return this.deletedItems[or] = xr.delete(or), this.$items.delete(or)
+        return this.deletedItems[If] = ef.delete(If), this.$items.delete(If)
       }
       clear() {
-        const rr = this[Nr];
-        rr.discard(), rr.forEachChild(((Wr, or) => {
-          rr.root?.remove(Wr)
-        })), this.$items.clear(), rr.operation(xr.CLEAR)
-      } [pr]() {
-        const rr = this[Nr];
-        if (rr.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((rr => rr?.[pr]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, rr.recycle(), this[dr] = void 0
+        const ff = this[of];
+        ff.discard(), ff.forEachChild(((tf, If) => {
+          ff.root?.remove(tf)
+        })), this.$items.clear(), ff.operation(ef.CLEAR)
+      } [Jf]() {
+        const ff = this[of];
+        if (ff.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((ff => ff?.[Jf]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, ff.recycle(), this[Ef] = void 0
       }
-      has(rr) {
-        return Array.from(this.$items.values()).some((Wr => Wr === rr))
+      has(ff) {
+        return Array.from(this.$items.values()).some((tf => tf === ff))
       }
-      forEach(rr) {
-        this.$items.forEach(((Wr, or, mr) => rr(Wr, or, this)))
+      forEach(ff) {
+        this.$items.forEach(((tf, If, bf) => ff(tf, If, this)))
       }
       values() {
         return this.$items.values()
@@ -4757,62 +4756,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Nr].pause()
+        this[of].pause()
       }
       resumeTracking() {
-        this[Nr].resume()
+        this[of].resume()
       }
-      untracked(rr) {
-        return this[Nr].untracked(rr)
+      untracked(ff) {
+        return this[of].untracked(ff)
       }
       get isTrackingPaused() {
-        return this[Nr].paused
+        return this[of].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(rr, Wr) {}
-      getIndex(rr) {
-        return rr
-      } [Sr](rr) {
-        return this.$items.get(rr)
-      } [Er](rr) {
-        this.$items.delete(rr)
-      } [Br](rr, Wr, or) {
-        let mr = null;
-        if (this.$items.forEach(((xr, Vr) => {
-            rr.has(Vr) ? or(xr) : ((mr ??= []).push(Vr), Wr(xr, Vr))
-          })), null !== mr)
-          for (let xr = 0; xr < mr.length; xr++) this[Er](mr[xr])
-      } [Dr]() {
-        for (const rr in this.deletedItems) delete this.deletedItems[rr]
+      setIndex(ff, tf) {}
+      getIndex(ff) {
+        return ff
+      } [zf](ff) {
+        return this.$items.get(ff)
+      } [uf](ff) {
+        this.$items.delete(ff)
+      } [Xf](ff, tf, If) {
+        let bf = null;
+        if (this.$items.forEach(((ef, Lf) => {
+            ff.has(Lf) ? If(ef) : ((bf ??= []).push(Lf), tf(ef, Lf))
+          })), null !== bf)
+          for (let ef = 0; ef < bf.length; ef++) this[uf](bf[ef])
+      } [Uf]() {
+        for (const ff in this.deletedItems) delete this.deletedItems[ff]
       }
-      _dropView(rr) {
-        hW(this, rr)
+      _dropView(ff) {
+        Pt(this, ff)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const rr = [];
-        return this.forEach(((Wr, or) => {
-          rr.push("function" === typeof Wr.toJSON ? Wr.toJSON() : Wr)
-        })), rr
+        const ff = [];
+        return this.forEach(((tf, If) => {
+          ff.push("function" === typeof tf.toJSON ? tf.toJSON() : tf)
+        })), ff
       }
-      clone(rr) {
-        let Wr;
-        return rr ? Wr = Object.assign(new dm, this) : (Wr = new dm, this.forEach((rr => {
-          rr[Nr] ? Wr.add(rr.clone()) : Wr.add(rr)
-        }))), Wr
+      clone(ff) {
+        let tf;
+        return ff ? tf = Object.assign(new ab, this) : (tf = new ab, this.forEach((ff => {
+          ff[of] ? tf.add(ff.clone()) : tf.add(ff)
+        }))), tf
       }
     }
-    lW("collection", {
-      constructor: dm
+    Kt("collection", {
+      constructor: ab
     });
-    class Rm {
-      [Nr];
-      [dr];
-      [Ur];
+    class db {
+      [of];
+      [Ef];
+      [Cf];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4820,81 +4819,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(rr) {
-        (this._stream ??= aW()).maxPerTick = rr
+      set maxPerTick(ff) {
+        (this._stream ??= Qt()).maxPerTick = ff
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(rr) {
-        (this._stream ??= aW()).priority = rr
+      set priority(ff) {
+        (this._stream ??= Qt()).priority = ff
       }
-      static[gr] = eo;
-      static[Xr] = Po;
-      static COLLECTION_KIND = To;
-      static[nr](rr, Wr, or) {
-        return !or || "string" === typeof rr[Ur] || or.isVisible((rr[Sr](Wr) ?? rr.deletedItems[Wr])[Nr])
+      static[df] = hI;
+      static[sf] = HI;
+      static COLLECTION_KIND = WI;
+      static[Df](ff, tf, If) {
+        return !If || "string" === typeof ff[Cf] || If.isVisible((ff[zf](tf) ?? ff.deletedItems[tf])[of])
       }
-      static is(rr) {
-        return void 0 !== rr.set
+      static is(ff) {
+        return void 0 !== ff.set
       }
-      constructor(rr) {
-        Object.defineProperty(this, Nr, {
-          value: new ko(this),
+      constructor(ff) {
+        Object.defineProperty(this, of, {
+          value: new VI(this),
           enumerable: !1,
           writable: !0
-        }), this[Ur] = void 0, rr && rr.forEach((rr => this.add(rr)))
+        }), this[Cf] = void 0, ff && ff.forEach((ff => this.add(ff)))
       }
       static initializeForDecoder() {
-        const rr = Object.create(Rm.prototype);
-        return rr.$items = new Map, rr.deletedItems = {}, rr.$refId = 0, rr[Ur] = void 0, co(rr), rr
+        const ff = Object.create(db.prototype);
+        return ff.$items = new Map, ff.deletedItems = {}, ff.$refId = 0, ff[Cf] = void 0, RI(ff), ff
       }
-      add(rr) {
-        if (this.has(rr)) return !1;
-        const Wr = this.$refId++,
-          or = this[Nr];
-        return this.$items.set(Wr, rr), or.isStreamCollection ? void 0 !== or.root && AW(this, or.root, Wr) : or.change(Wr, xr.ADD), void 0 !== rr[Nr] && rr[Nr].setParent(this, or.root, Wr), Wr
+      add(ff) {
+        if (this.has(ff)) return !1;
+        const tf = this.$refId++,
+          If = this[of];
+        return this.$items.set(tf, ff), If.isStreamCollection ? void 0 !== If.root && At(this, If.root, tf) : If.change(tf, ef.ADD), void 0 !== ff[of] && ff[of].setParent(this, If.root, tf), tf
       }
       entries() {
         return this.$items.entries()
       }
-      delete(rr) {
-        const Wr = this.$items.entries();
-        let or, mr;
+      delete(ff) {
+        const tf = this.$items.entries();
+        let If, bf;
         for (;
-          (mr = Wr.next()) && !mr.done;)
-          if (rr === mr.value[1]) {
-            or = mr.value[0];
+          (bf = tf.next()) && !bf.done;)
+          if (ff === bf.value[1]) {
+            If = bf.value[0];
             break
-          } if (void 0 === or) return !1;
-        const xr = this[Nr];
-        if (xr.isStreamCollection) {
-          const rr = xr.root,
-            Wr = this.$items.get(or);
-          return void 0 !== rr && fW(this, rr, this[dr], or), void 0 !== Wr?.[Nr] && rr?.remove(Wr[Nr]), this.deletedItems[or] = Wr, this.$items.delete(or)
+          } if (void 0 === If) return !1;
+        const ef = this[of];
+        if (ef.isStreamCollection) {
+          const ff = ef.root,
+            tf = this.$items.get(If);
+          return void 0 !== ff && St(this, ff, this[Ef], If), void 0 !== tf?.[of] && ff?.remove(tf[of]), this.deletedItems[If] = tf, this.$items.delete(If)
         }
-        return this.deletedItems[or] = xr.delete(or), this.$items.delete(or)
+        return this.deletedItems[If] = ef.delete(If), this.$items.delete(If)
       }
       clear() {
-        const rr = this[Nr];
-        rr.discard(), this.$items.clear(), rr.operation(xr.CLEAR)
-      } [pr]() {
-        const rr = this[Nr];
-        if (rr.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((rr => rr?.[pr]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, rr.recycle(), this[dr] = void 0
+        const ff = this[of];
+        ff.discard(), this.$items.clear(), ff.operation(ef.CLEAR)
+      } [Jf]() {
+        const ff = this[of];
+        if (ff.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((ff => ff?.[Jf]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, ff.recycle(), this[Ef] = void 0
       }
-      has(rr) {
-        const Wr = this.$items.values();
-        let or, mr = !1;
+      has(ff) {
+        const tf = this.$items.values();
+        let If, bf = !1;
         for (;
-          (or = Wr.next()) && !or.done;)
-          if (rr === or.value) {
-            mr = !0;
+          (If = tf.next()) && !If.done;)
+          if (ff === If.value) {
+            bf = !0;
             break
-          } return mr
+          } return bf
       }
-      forEach(rr) {
-        this.$items.forEach(((Wr, or, mr) => rr(Wr, or, this)))
+      forEach(ff) {
+        this.$items.forEach(((tf, If, bf) => ff(tf, If, this)))
       }
       values() {
         return this.$items.values()
@@ -4903,62 +4902,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Nr].pause()
+        this[of].pause()
       }
       resumeTracking() {
-        this[Nr].resume()
+        this[of].resume()
       }
-      untracked(rr) {
-        return this[Nr].untracked(rr)
+      untracked(ff) {
+        return this[of].untracked(ff)
       }
       get isTrackingPaused() {
-        return this[Nr].paused
+        return this[of].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(rr, Wr) {}
-      getIndex(rr) {
-        return rr
-      } [Sr](rr) {
-        return this.$items.get(rr)
-      } [Er](rr) {
-        this.$items.delete(rr)
-      } [Br](rr, Wr, or) {
-        let mr = null;
-        if (this.$items.forEach(((xr, Vr) => {
-            rr.has(Vr) ? or(xr) : ((mr ??= []).push(Vr), Wr(xr, Vr))
-          })), null !== mr)
-          for (let xr = 0; xr < mr.length; xr++) this[Er](mr[xr])
-      } [Dr]() {
-        for (const rr in this.deletedItems) delete this.deletedItems[rr]
+      setIndex(ff, tf) {}
+      getIndex(ff) {
+        return ff
+      } [zf](ff) {
+        return this.$items.get(ff)
+      } [uf](ff) {
+        this.$items.delete(ff)
+      } [Xf](ff, tf, If) {
+        let bf = null;
+        if (this.$items.forEach(((ef, Lf) => {
+            ff.has(Lf) ? If(ef) : ((bf ??= []).push(Lf), tf(ef, Lf))
+          })), null !== bf)
+          for (let ef = 0; ef < bf.length; ef++) this[uf](bf[ef])
+      } [Uf]() {
+        for (const ff in this.deletedItems) delete this.deletedItems[ff]
       }
-      _dropView(rr) {
-        hW(this, rr)
+      _dropView(ff) {
+        Pt(this, ff)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const rr = [];
-        return this.forEach(((Wr, or) => {
-          rr.push("function" === typeof Wr.toJSON ? Wr.toJSON() : Wr)
-        })), rr
+        const ff = [];
+        return this.forEach(((tf, If) => {
+          ff.push("function" === typeof tf.toJSON ? tf.toJSON() : tf)
+        })), ff
       }
-      clone(rr) {
-        let Wr;
-        return rr ? Wr = Object.assign(new Rm, this) : (Wr = new Rm, this.forEach((rr => {
-          rr[Nr] ? Wr.add(rr.clone()) : Wr.add(rr)
-        }))), Wr
+      clone(ff) {
+        let tf;
+        return ff ? tf = Object.assign(new db, this) : (tf = new db, this.forEach((ff => {
+          ff[of] ? tf.add(ff.clone()) : tf.add(ff)
+        }))), tf
       }
     }
-    lW("set", {
-      constructor: Rm
+    Kt("set", {
+      constructor: db
     });
-    class gm {
-      [Nr];
-      [dr];
-      [Ur];
+    class cb {
+      [of];
+      [Ef];
+      [Cf];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -4966,81 +4965,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(rr) {
-        (this._stream ??= aW()).maxPerTick = rr
+      set maxPerTick(ff) {
+        (this._stream ??= Qt()).maxPerTick = ff
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(rr) {
-        (this._stream ??= aW()).priority = rr
+      set priority(ff) {
+        (this._stream ??= Qt()).priority = ff
       }
       static $isStream = !0;
-      static[gr] = eo;
-      static[Xr] = Po;
-      static COLLECTION_KIND = so;
-      static[nr](rr, Wr, or) {
-        if (!or) return !0;
-        const mr = rr[Sr](Wr);
-        return void 0 !== mr && or.isVisible(mr[Nr])
+      static[df] = hI;
+      static[sf] = HI;
+      static COLLECTION_KIND = gI;
+      static[Df](ff, tf, If) {
+        if (!If) return !0;
+        const bf = ff[zf](tf);
+        return void 0 !== bf && If.isVisible(bf[of])
       }
-      static is(rr) {
-        return rr && void 0 !== rr.stream
+      static is(ff) {
+        return ff && void 0 !== ff.stream
       }
       constructor() {
-        Object.defineProperty(this, Nr, {
-          value: new ko(this),
+        Object.defineProperty(this, of, {
+          value: new VI(this),
           enumerable: !1,
           writable: !0
-        }), this[Ur] = void 0
+        }), this[Cf] = void 0
       }
       static initializeForDecoder() {
-        const rr = Object.create(gm.prototype);
-        return rr.$items = new Map, rr.$nextPosition = 0, rr._itemIndex = new Map, rr[Ur] = void 0, co(rr), rr
+        const ff = Object.create(cb.prototype);
+        return ff.$items = new Map, ff.$nextPosition = 0, ff._itemIndex = new Map, ff[Cf] = void 0, RI(ff), ff
       }
-      add(rr) {
-        if (this._itemIndex.has(rr)) return -1;
-        const Wr = this.$nextPosition++;
-        this.$items.set(Wr, rr), this._itemIndex.set(rr, Wr);
-        const or = this[Nr].root;
-        return void 0 !== rr[Nr] && rr[Nr].setParent(this, or, Wr), void 0 !== or && AW(this, or, Wr), Wr
+      add(ff) {
+        if (this._itemIndex.has(ff)) return -1;
+        const tf = this.$nextPosition++;
+        this.$items.set(tf, ff), this._itemIndex.set(ff, tf);
+        const If = this[of].root;
+        return void 0 !== ff[of] && ff[of].setParent(this, If, tf), void 0 !== If && At(this, If, tf), tf
       }
-      remove(rr) {
-        const Wr = this._itemIndex.get(rr);
-        if (void 0 === Wr) return !1;
-        this._itemIndex.delete(rr), this.$items.delete(Wr);
-        const or = this[Nr].root;
-        return void 0 !== or && (fW(this, or, this[dr], Wr), void 0 !== rr[Nr] && or.remove(rr[Nr])), !0
+      remove(ff) {
+        const tf = this._itemIndex.get(ff);
+        if (void 0 === tf) return !1;
+        this._itemIndex.delete(ff), this.$items.delete(tf);
+        const If = this[of].root;
+        return void 0 !== If && (St(this, If, this[Ef], tf), void 0 !== ff[of] && If.remove(ff[of])), !0
       }
-      has(rr) {
-        return this._itemIndex.has(rr)
+      has(ff) {
+        return this._itemIndex.has(ff)
       }
       clear() {
-        const rr = this[Nr].root;
-        if (void 0 !== rr) {
-          ! function(rr, Wr, or) {
-            const mr = rr._stream;
-            if (void 0 !== mr) {
-              mr.broadcastPending.clear();
-              for (const rr of mr.sentBroadcast) mr.broadcastDeletes.add(rr);
-              mr.sentBroadcast.clear(), Wr.forEachActiveView((rr => {
-                mr.pendingByView.get(rr.id)?.clear();
-                const Wr = mr.sentByView.get(rr.id);
-                if (void 0 !== Wr && Wr.size > 0) {
-                  let mr = rr.changes.get(or);
-                  void 0 === mr && (mr = new Map, rr.changes.set(or, mr));
-                  for (const rr of Wr) mr.set(rr, xr.DELETE);
-                  Wr.clear()
+        const ff = this[of].root;
+        if (void 0 !== ff) {
+          ! function(ff, tf, If) {
+            const bf = ff._stream;
+            if (void 0 !== bf) {
+              bf.broadcastPending.clear();
+              for (const ff of bf.sentBroadcast) bf.broadcastDeletes.add(ff);
+              bf.sentBroadcast.clear(), tf.forEachActiveView((ff => {
+                bf.pendingByView.get(ff.id)?.clear();
+                const tf = bf.sentByView.get(ff.id);
+                if (void 0 !== tf && tf.size > 0) {
+                  let bf = ff.changes.get(If);
+                  void 0 === bf && (bf = new Map, ff.changes.set(If, bf));
+                  for (const ff of tf) bf.set(ff, ef.DELETE);
+                  tf.clear()
                 }
               }))
             }
-          }(this, rr, this[dr]);
-          for (const Wr of this.$items.values()) void 0 !== Wr[Nr] && rr.remove(Wr[Nr])
+          }(this, ff, this[Ef]);
+          for (const tf of this.$items.values()) void 0 !== tf[of] && ff.remove(tf[of])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(rr) {
-        for (const [Wr, or] of this.$items) rr(or, Wr, this)
+      forEach(ff) {
+        for (const [tf, If] of this.$items) ff(If, tf, this)
       }
       values() {
         return this.$items.values()
@@ -5056,43 +5055,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(rr, Wr) {}
-      getIndex(rr) {
-        return rr
-      } [Sr](rr) {
-        return this.$items.get(rr)
-      } [Er](rr) {
-        const Wr = this.$items.get(rr);
-        void 0 !== Wr && (this._itemIndex.delete(Wr), this.$items.delete(rr))
-      } [Br]() {} [Dr]() {}
+      setIndex(ff, tf) {}
+      getIndex(ff) {
+        return ff
+      } [zf](ff) {
+        return this.$items.get(ff)
+      } [uf](ff) {
+        const tf = this.$items.get(ff);
+        void 0 !== tf && (this._itemIndex.delete(tf), this.$items.delete(ff))
+      } [Xf]() {} [Uf]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const rr = [];
-        return this.forEach((Wr => {
-          rr.push("function" === typeof Wr?.toJSON ? Wr.toJSON() : Wr)
-        })), rr
+        const ff = [];
+        return this.forEach((tf => {
+          ff.push("function" === typeof tf?.toJSON ? tf.toJSON() : tf)
+        })), ff
       }
-      clone(rr) {
-        if (rr) {
-          return Object.assign(new gm, this)
+      clone(ff) {
+        if (ff) {
+          return Object.assign(new cb, this)
         }
-        const Wr = new gm;
-        return Wr.maxPerTick = this.maxPerTick, this.forEach((rr => {
-          Wr.add("function" === typeof rr?.clone ? rr.clone() : rr)
-        })), Wr
+        const tf = new cb;
+        return tf.maxPerTick = this.maxPerTick, this.forEach((ff => {
+          tf.add("function" === typeof ff?.clone ? ff.clone() : ff)
+        })), tf
       }
-      _dropView(rr) {
-        hW(this, rr)
+      _dropView(ff) {
+        Pt(this, ff)
       }
       _unregister() {}
     }
-    lW("stream", {
-      constructor: gm
+    Kt("stream", {
+      constructor: cb
     });
-    class Xm {
-      [lr] = !0;
+    class sb {
+      [Of] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5106,14 +5105,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(rr) {
-        this._type = rr
+      constructor(ff) {
+        this._type = ff
       }
-      default (rr) {
-        return this._default = rr, this._hasDefault = !0, this
+      default (ff) {
+        return this._default = ff, this._hasDefault = !0, this
       }
-      view(rr) {
-        return this._view = rr ?? -1, this
+      view(ff) {
+        return this._view = ff ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5128,16 +5127,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const rr = this._type;
-        if (rr && "object" === typeof rr && void 0 !== rr.array) throw new Error(FW);
+        const ff = this._type;
+        if (ff && "object" === typeof ff && void 0 !== ff.array) throw new Error(Bt);
         return this._stream = !0, this
       }
-      priority(rr) {
-        return this._streamPriority = rr, this
+      priority(ff) {
+        return this._streamPriority = ff, this
       }
       deprecated() {
-        let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = rr, this
+        let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = ff, this
       }
       optional() {
         return this._optional = !0, this
@@ -5161,135 +5160,135 @@ export const modules = {
       }
     }
 
-    function nm(rr) {
-      return null != rr && !0 === rr[lr]
+    function Db(ff) {
+      return null != ff && !0 === ff[Of]
     }
 
-    function Sm(rr) {
-      return () => new Xm(rr)
+    function zb(ff) {
+      return () => new sb(ff)
     }
 
-    function Em(rr) {
-      if (nm(rr)) {
-        const Wr = rr._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof Wr?`use the type name instead: t.array("${Wr}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function ub(ff) {
+      if (Db(ff)) {
+        const tf = ff._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof tf?`use the type name instead: t.array("${tf}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return rr
+      return ff
     }
 
-    function Bm(rr) {
-      return new Xm({
-        quantized: bW(rr)
+    function Xb(ff) {
+      return new sb({
+        quantized: mt(ff)
       })
     }
-    const Nm = Object.freeze({
-        string: Sm("string"),
-        number: Sm("number"),
-        boolean: Sm("boolean"),
-        int8: Sm("int8"),
-        uint8: Sm("uint8"),
-        int16: Sm("int16"),
-        uint16: Sm("uint16"),
-        int32: Sm("int32"),
-        uint32: Sm("uint32"),
-        int64: Sm("int64"),
-        uint64: Sm("uint64"),
-        float32: Sm("float32"),
-        float64: Sm("float64"),
-        bigint64: Sm("bigint64"),
-        biguint64: Sm("biguint64"),
-        ref: rr => new Xm(rr),
-        array: rr => new Xm({
-          array: Em(rr)
+    const ob = Object.freeze({
+        string: zb("string"),
+        number: zb("number"),
+        boolean: zb("boolean"),
+        int8: zb("int8"),
+        uint8: zb("uint8"),
+        int16: zb("int16"),
+        uint16: zb("uint16"),
+        int32: zb("int32"),
+        uint32: zb("uint32"),
+        int64: zb("int64"),
+        uint64: zb("uint64"),
+        float32: zb("float32"),
+        float64: zb("float64"),
+        bigint64: zb("bigint64"),
+        biguint64: zb("biguint64"),
+        ref: ff => new sb(ff),
+        array: ff => new sb({
+          array: ub(ff)
         }),
-        map: rr => new Xm({
-          map: Em(rr)
+        map: ff => new sb({
+          map: ub(ff)
         }),
-        set: rr => new Xm({
-          set: Em(rr)
+        set: ff => new sb({
+          set: ub(ff)
         }),
-        collection: rr => new Xm({
-          collection: Em(rr)
+        collection: ff => new sb({
+          collection: ub(ff)
         }),
-        stream: rr => {
-          const Wr = new Xm({
-            stream: Em(rr)
+        stream: ff => {
+          const tf = new sb({
+            stream: ub(ff)
           });
-          return Wr._stream = !0, Wr
+          return tf._stream = !0, tf
         },
-        quantized: Bm,
-        angle: rr => Bm({
+        quantized: Xb,
+        angle: ff => Xb({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: rr?.bits ?? 16
+          bits: ff?.bits ?? 16
         })
       }),
-      Um = -1;
+      Cb = -1;
 
-    function zm(rr) {
-      return vW.register(rr), rr
+    function wb(ff) {
+      return Zt.register(ff), ff
     }
 
-    function Dm() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Um;
-      return function(Wr, or) {
-        const mr = YW.initialize(Wr.constructor);
-        YW.setTag(mr, or, rr)
+    function Ub() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cb;
+      return function(tf, If) {
+        const bf = pt.initialize(tf.constructor);
+        pt.setTag(bf, If, ff)
       }
     }
 
-    function pm(rr, Wr) {
-      const or = YW.initialize(rr.constructor);
-      YW.setUnreliable(or, Wr)
+    function Jb(ff, tf) {
+      const If = pt.initialize(ff.constructor);
+      pt.setUnreliable(If, tf)
     }
 
-    function Km(rr, Wr) {
-      const or = YW.initialize(rr.constructor);
-      YW.setPatchOnly(or, Wr)
+    function rb(ff, tf) {
+      const If = pt.initialize(ff.constructor);
+      pt.setPatchOnly(If, tf)
     }
 
-    function Lm(rr, Wr) {
-      const or = YW.initialize(rr.constructor);
-      YW.setFullStateOnly(or, Wr)
+    function Tb(ff, tf) {
+      const If = pt.initialize(ff.constructor);
+      pt.setFullStateOnly(If, tf)
     }
 
-    function lm(rr, Wr) {
-      return function(or, mr) {
-        const xr = or.constructor;
-        if (!rr) throw new Error(`${xr.name}: @type() reference provided for "${mr}" is undefined. Make sure you don't have any circular dependencies.`);
-        rr = JW(rr, `${xr.name}.${mr}`), vW.register(xr);
-        const Vr = Object.getPrototypeOf(xr)[Symbol.metadata],
-          Zr = YW.initialize(xr);
-        let dr = Zr[mr];
-        if (void 0 !== Zr[dr]) {
-          if (Zr[dr].deprecated) return;
-          if (void 0 !== Zr[dr].type) {
-            const rr = new Error(`@colyseus/schema: Duplicate '${mr}' definition on '${xr.name}'.\nCheck @type() annotation`);
-            throw new Error(`${rr.message} ${rr.stack.split("\n")[4].trim()}`)
+    function Ob(ff, tf) {
+      return function(If, bf) {
+        const ef = If.constructor;
+        if (!ff) throw new Error(`${ef.name}: @type() reference provided for "${bf}" is undefined. Make sure you don't have any circular dependencies.`);
+        ff = it(ff, `${ef.name}.${bf}`), Zt.register(ef);
+        const Lf = Object.getPrototypeOf(ef)[Symbol.metadata],
+          nf = pt.initialize(ef);
+        let Ef = nf[bf];
+        if (void 0 !== nf[Ef]) {
+          if (nf[Ef].deprecated) return;
+          if (void 0 !== nf[Ef].type) {
+            const ff = new Error(`@colyseus/schema: Duplicate '${bf}' definition on '${ef.name}'.\nCheck @type() annotation`);
+            throw new Error(`${ff.message} ${ff.stack.split("\n")[4].trim()}`)
           }
-        } else dr = Zr[Cr] ?? (Vr && Vr[Cr]) ?? -1, dr++;
-        if (Wr && Wr.manual) YW.addField(Zr, dr, mr, rr, {
+        } else Ef = nf[Bf] ?? (Lf && Lf[Bf]) ?? -1, Ef++;
+        if (tf && tf.manual) pt.addField(nf, Ef, bf, ff, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: Wr,
-            childType: or
-          } = MW(rr);
-          YW.addField(Zr, dr, mr, rr, Fm(mr, dr, or, Wr))
+            complexTypeKlass: tf,
+            childType: If
+          } = xt(ff);
+          pt.addField(nf, Ef, bf, ff, Kb(bf, Ef, If, tf))
         }
-        Zr[Qr][mr] && Object.defineProperty(or, mr, Zr[Qr][mr]), ("string" === typeof rr || GW(rr)) && (Zr[ar] || Object.defineProperty(Zr, ar, {
+        nf[kf][bf] && Object.defineProperty(If, bf, nf[kf][bf]), ("string" === typeof ff || ht(ff)) && (nf[lf] || Object.defineProperty(nf, lf, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), Zr[ar][dr] = "string" === typeof rr ? WW[rr] : IW(rr.quantized))
+        }), nf[lf][Ef] = "string" === typeof ff ? bt[ff] : Gt(ff.quantized))
       }
     }
-    const Qm = {
+    const kb = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5307,432 +5306,432 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function Fm(rr, Wr, or, mr) {
-      let Vr;
-      return Vr = mr ? function(rr, Wr, or, mr) {
-        const Vr = mr.constructor === xm,
-          Zr = mr.constructor === Zm;
-        return function(rr) {
-          const mr = this[Lr],
-            dr = mr[Wr];
-          if (rr !== dr) {
-            if (void 0 !== rr && null !== rr) {
-              if (!Vr || rr instanceof xm)
-                if (!Zr || rr instanceof Zm) rr[Ur] = or;
+    function Kb(ff, tf, If, bf) {
+      let Lf;
+      return Lf = bf ? function(ff, tf, If, bf) {
+        const Lf = bf.constructor === Lb,
+          nf = bf.constructor === Eb;
+        return function(ff) {
+          const bf = this[Tf],
+            Ef = bf[tf];
+          if (ff !== Ef) {
+            if (void 0 !== ff && null !== ff) {
+              if (!Lf || ff instanceof Lb)
+                if (!nf || ff instanceof Eb) ff[Cf] = If;
                 else {
-                  const Wr = new Zm;
-                  if (Wr[Ur] = or, rr instanceof Map) rr.forEach(((rr, or) => Wr.set(or, rr)));
+                  const tf = new Eb;
+                  if (tf[Cf] = If, ff instanceof Map) ff.forEach(((ff, If) => tf.set(If, ff)));
                   else
-                    for (const or in rr) Wr.set(or, rr[or]);
-                  rr = Wr
+                    for (const If in ff) tf.set(If, ff[If]);
+                  ff = tf
                 }
               else {
-                const Wr = new xm;
-                Wr[Ur] = or, Wr.push(...rr), rr = Wr
+                const tf = new Lb;
+                tf[Cf] = If, tf.push(...ff), ff = tf
               }
-              const mr = this[Nr],
-                gr = this.constructor;
-              void 0 !== dr && null !== dr && dr[Nr] ? (mr.root?.remove(dr[Nr]), gr[Rr](mr, Wr, xr.DELETE_AND_ADD)) : gr[Rr](mr, Wr, xr.ADD), rr[Nr]?.setParent(this, mr.root, Wr)
-            } else void 0 !== dr && null !== dr && this[Nr].delete(Wr);
-            mr[Wr] = rr
+              const bf = this[of],
+                df = this.constructor;
+              void 0 !== Ef && null !== Ef && Ef[of] ? (bf.root?.remove(Ef[of]), df[af](bf, tf, ef.DELETE_AND_ADD)) : df[af](bf, tf, ef.ADD), ff[of]?.setParent(this, bf.root, tf)
+            } else void 0 !== Ef && null !== Ef && this[of].delete(tf);
+            bf[tf] = ff
           }
         }
-      }(0, Wr, or, mr) : "string" === typeof or ? function(rr, Wr, or) {
-        const mr = Qm[or],
-          Vr = "string" === or,
-          Zr = "boolean" === or;
-        return function(or) {
-          const dr = this[Lr],
-            gr = dr[Wr];
-          if (or !== gr) {
-            if (void 0 !== or && null !== or) {
-              if (!Zr && void 0 !== mr && typeof or !== mr && (!Vr || null !== or)) {
-                const Wr = or && or.constructor ? ` (${or.constructor.name})` : "";
-                throw new rm(`a '${mr}' was expected, but '${JSON.stringify(or)}'${Wr} was provided in ${this.constructor.name}#${rr}`)
+      }(0, tf, If, bf) : "string" === typeof If ? function(ff, tf, If) {
+        const bf = kb[If],
+          Lf = "string" === If,
+          nf = "boolean" === If;
+        return function(If) {
+          const Ef = this[Tf],
+            df = Ef[tf];
+          if (If !== df) {
+            if (void 0 !== If && null !== If) {
+              if (!nf && void 0 !== bf && typeof If !== bf && (!Lf || null !== If)) {
+                const tf = If && If.constructor ? ` (${If.constructor.name})` : "";
+                throw new tb(`a '${bf}' was expected, but '${JSON.stringify(If)}'${tf} was provided in ${this.constructor.name}#${ff}`)
               }
-              this.constructor[Rr](this[Nr], Wr, xr.ADD)
-            } else void 0 !== gr && null !== gr && this[Nr].delete(Wr);
-            dr[Wr] = or
+              this.constructor[af](this[of], tf, ef.ADD)
+            } else void 0 !== df && null !== df && this[of].delete(tf);
+            Ef[tf] = If
           }
         }
-      }(rr, Wr, or) : GW(or) ? function(rr, Wr, or) {
-        return function(mr) {
-          const Vr = this[Lr],
-            Zr = Vr[Wr];
-          if (void 0 !== mr && null !== mr) {
-            if ("number" !== typeof mr) throw new rm(`a 'number' was expected, but '${JSON.stringify(mr)}' was provided in ${this.constructor.name}#${rr}`);
-            if ((mr = eW(or, tW(or, mr))) === Zr) return;
-            this.constructor[Rr](this[Nr], Wr, xr.ADD)
+      }(ff, tf, If) : ht(If) ? function(ff, tf, If) {
+        return function(bf) {
+          const Lf = this[Tf],
+            nf = Lf[tf];
+          if (void 0 !== bf && null !== bf) {
+            if ("number" !== typeof bf) throw new tb(`a 'number' was expected, but '${JSON.stringify(bf)}' was provided in ${this.constructor.name}#${ff}`);
+            if ((bf = Nt(If, vt(If, bf))) === nf) return;
+            this.constructor[af](this[of], tf, ef.ADD)
           } else {
-            if (mr === Zr) return;
-            void 0 !== Zr && null !== Zr && this[Nr].delete(Wr)
+            if (bf === nf) return;
+            void 0 !== nf && null !== nf && this[of].delete(tf)
           }
-          Vr[Wr] = mr
+          Lf[tf] = bf
         }
-      }(rr, Wr, or.quantized) : function(rr, Wr, or) {
-        return function(mr) {
-          const Vr = this[Lr],
-            Zr = Vr[Wr];
-          if (mr !== Zr) {
-            if (void 0 !== mr && null !== mr) {
-              Wm(mr, or, this, rr);
-              const Vr = this[Nr],
-                dr = this.constructor;
-              void 0 !== Zr && null !== Zr && Zr[Nr] ? (Vr.root?.remove(Zr[Nr]), dr[Rr](Vr, Wr, xr.DELETE_AND_ADD)) : dr[Rr](Vr, Wr, xr.ADD), mr[Nr]?.setParent(this, Vr.root, Wr)
-            } else void 0 !== Zr && null !== Zr && this[Nr].delete(Wr);
-            Vr[Wr] = mr
+      }(ff, tf, If.quantized) : function(ff, tf, If) {
+        return function(bf) {
+          const Lf = this[Tf],
+            nf = Lf[tf];
+          if (bf !== nf) {
+            if (void 0 !== bf && null !== bf) {
+              Ib(bf, If, this, ff);
+              const Lf = this[of],
+                Ef = this.constructor;
+              void 0 !== nf && null !== nf && nf[of] ? (Lf.root?.remove(nf[of]), Ef[af](Lf, tf, ef.DELETE_AND_ADD)) : Ef[af](Lf, tf, ef.ADD), bf[of]?.setParent(this, Lf.root, tf)
+            } else void 0 !== nf && null !== nf && this[of].delete(tf);
+            Lf[tf] = bf
           }
         }
-      }(rr, Wr, or), {
+      }(ff, tf, If), {
         get: function() {
-          return this[Lr][Wr]
+          return this[Tf][tf]
         },
-        set: Vr,
+        set: Lf,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function am() {
-      let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(Wr, or) {
-        const mr = YW.initialize(Wr.constructor);
-        YW.setDeprecated(mr, or), rr && (mr[Qr] ??= {}, mr[Qr][or] = {
+    function lb() {
+      let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(tf, If) {
+        const bf = pt.initialize(tf.constructor);
+        pt.setDeprecated(bf, If), ff && (bf[kf] ??= {}, bf[kf][If] = {
           get: function() {
-            throw new Error(`${or} is deprecated.`)
+            throw new Error(`${If} is deprecated.`)
           },
-          set: function(rr) {},
+          set: function(ff) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(Wr, or, mr[Qr][or]))
+        }, Object.defineProperty(tf, If, bf[kf][If]))
       }
     }
-    let Cm = !1;
+    let Bb = !1;
 
-    function Am(rr, Wr, or) {
-      Cm || (Cm = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let mr in Wr) lm(Wr[mr], or)(rr.prototype, mr);
-      return rr
+    function Qb(ff, tf, If) {
+      Bb || (Bb = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let bf in tf) Ob(tf[bf], If)(ff.prototype, bf);
+      return ff
     }
 
-    function fm(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Om;
-      if (null == rr || "object" !== typeof rr) throw new Error(`schema(): first argument must be a fields object (got ${typeof rr}).`);
-      const mr = {},
-        xr = {},
-        Vr = {},
-        Zr = {},
-        dr = (rr, Wr) => {
-          if (Wr.hasDefault)((rr, Wr) => {
-            "function" === typeof Wr ? Zr[rr] = Wr : Wr && "function" === typeof Wr.clone ? Zr[rr] = () => Wr.clone() : Vr[rr] = Wr
-          })(rr, Wr.default);
-          else if (!Wr.optional) {
-            const or = function(rr) {
-              if (rr && "object" === typeof rr) {
-                if (void 0 !== rr.array) return () => new xm;
-                if (void 0 !== rr.map) return () => new Zm;
-                if (void 0 !== rr.set) return () => new Rm;
-                if (void 0 !== rr.collection) return () => new dm;
-                if (void 0 !== rr.stream) return () => new gm
-              } else if ("function" === typeof rr && Om.is(rr) && (!rr.prototype.initialize || 0 === rr.prototype.initialize.length)) return () => new rr
-            }(Wr.type);
-            or && (Zr[rr] = or)
+    function Yb(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Sb;
+      if (null == ff || "object" !== typeof ff) throw new Error(`schema(): first argument must be a fields object (got ${typeof ff}).`);
+      const bf = {},
+        ef = {},
+        Lf = {},
+        nf = {},
+        Ef = (ff, tf) => {
+          if (tf.hasDefault)((ff, tf) => {
+            "function" === typeof tf ? nf[ff] = tf : tf && "function" === typeof tf.clone ? nf[ff] = () => tf.clone() : Lf[ff] = tf
+          })(ff, tf.default);
+          else if (!tf.optional) {
+            const If = function(ff) {
+              if (ff && "object" === typeof ff) {
+                if (void 0 !== ff.array) return () => new Lb;
+                if (void 0 !== ff.map) return () => new Eb;
+                if (void 0 !== ff.set) return () => new db;
+                if (void 0 !== ff.collection) return () => new ab;
+                if (void 0 !== ff.stream) return () => new cb
+              } else if ("function" === typeof ff && Sb.is(ff) && (!ff.prototype.initialize || 0 === ff.prototype.initialize.length)) return () => new ff
+            }(tf.type);
+            If && (nf[ff] = If)
           }
         },
-        Rr = {},
-        gr = [],
-        Xr = [],
-        nr = {},
-        Sr = [],
-        Er = [],
-        Br = {},
-        Nr = [];
-      for (const Lr in rr) {
-        const or = rr[Lr],
-          Vr = `schema(${Wr?`'${Wr}'`:""}): field '${Lr}'`;
-        if (nm(or)) {
-          const rr = or.toDefinition();
-          if (rr.noSync) {
-            if (void 0 !== rr.view || rr.unreliable || rr.patchOnly || rr.fullStateOnly || rr.stream) throw new Error(`${Vr} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            dr(Lr, rr);
+        af = {},
+        df = [],
+        sf = [],
+        Df = {},
+        zf = [],
+        uf = [],
+        Xf = {},
+        of = [];
+      for (const Tf in ff) {
+        const If = ff[Tf],
+          Lf = `schema(${tf?`'${tf}'`:""}): field '${Tf}'`;
+        if (Db(If)) {
+          const ff = If.toDefinition();
+          if (ff.noSync) {
+            if (void 0 !== ff.view || ff.unreliable || ff.patchOnly || ff.fullStateOnly || ff.stream) throw new Error(`${Lf} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            Ef(Tf, ff);
             continue
           }
-          if (rr.patchOnly && rr.fullStateOnly) throw new Error(`${Vr} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const Wr = JW(rr.type, Vr);
-          if ("function" === typeof Wr && !Om.is(Wr)) throw new Error(`${Vr} is a synced ref to non-Schema class '${Wr.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          mr[Lr] = Wr, void 0 !== rr.view && (Rr[Lr] = rr.view), rr.unreliable && gr.push(Lr), rr.patchOnly && Xr.push(Lr), rr.deprecated && (nr[Lr] = rr.deprecatedThrows), rr.fullStateOnly && Sr.push(Lr), rr.stream && Er.push(Lr), void 0 !== rr.streamPriority && (Br[Lr] = rr.streamPriority), rr.optional && Nr.push(Lr), dr(Lr, rr)
+          if (ff.patchOnly && ff.fullStateOnly) throw new Error(`${Lf} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const tf = it(ff.type, Lf);
+          if ("function" === typeof tf && !Sb.is(tf)) throw new Error(`${Lf} is a synced ref to non-Schema class '${tf.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          bf[Tf] = tf, void 0 !== ff.view && (af[Tf] = ff.view), ff.unreliable && df.push(Tf), ff.patchOnly && sf.push(Tf), ff.deprecated && (Df[Tf] = ff.deprecatedThrows), ff.fullStateOnly && zf.push(Tf), ff.stream && uf.push(Tf), void 0 !== ff.streamPriority && (Xf[Tf] = ff.streamPriority), ff.optional && of.push(Tf), Ef(Tf, ff)
         } else {
-          if ("function" !== typeof or) throw new Error(`${Vr} must be a t.* builder, Schema subclass, or method (got ${typeof or}).`);
-          Om.is(or) ? (mr[Lr] = or, or.prototype.initialize && 0 !== or.prototype.initialize.length || (Zr[Lr] = () => new or)) : xr[Lr] = or
+          if ("function" !== typeof If) throw new Error(`${Lf} must be a t.* builder, Schema subclass, or method (got ${typeof If}).`);
+          Sb.is(If) ? (bf[Tf] = If, If.prototype.initialize && 0 !== If.prototype.initialize.length || (nf[Tf] = () => new If)) : ef[Tf] = If
         }
       }
-      const Ur = rr => {
-          for (const Wr in Vr) rr[Wr] = Vr[Wr];
-          for (const Wr in Zr) rr[Wr] = Zr[Wr]()
+      const Cf = ff => {
+          for (const tf in Lf) ff[tf] = Lf[tf];
+          for (const tf in nf) ff[tf] = nf[tf]()
         },
-        zr = () => {
-          const rr = {};
-          return Ur(rr), rr
+        wf = () => {
+          const ff = {};
+          return Cf(ff), ff
         },
-        Dr = "function" === typeof xr.initialize,
-        pr = xr.initialize ?? or._initialize,
-        Kr = class extends or {
+        Uf = "function" === typeof ef.initialize,
+        Jf = ef.initialize ?? If._initialize,
+        rf = class extends If {
           constructor() {
-            for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-            const xr = Wr[0];
-            void 0 === xr ? (super(), Ur(this)) : super(Object.assign(zr(), Dr ? (rr => {
-              const Wr = Object.keys(mr),
-                or = {};
-              for (const mr in rr) Wr.includes(mr) || (or[mr] = rr[mr]);
-              return or
-            })(xr) : xr)), pr && new.target === Kr && pr.apply(this, Wr)
+            for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
+            const ef = tf[0];
+            void 0 === ef ? (super(), Cf(this)) : super(Object.assign(wf(), Uf ? (ff => {
+              const tf = Object.keys(bf),
+                If = {};
+              for (const bf in ff) tf.includes(bf) || (If[bf] = ff[bf]);
+              return If
+            })(ef) : ef)), Jf && new.target === rf && Jf.apply(this, tf)
           }
         };
-      Wr && Object.defineProperty(Kr, "name", {
-        value: Wr
-      }), YW.setFields(Kr, mr), Kr._getDefaultValues = zr, Kr._initialize = pr, Object.assign(Kr.prototype, xr);
-      for (const Lr in Rr) Dm(Rr[Lr])(Kr.prototype, Lr);
-      for (const Lr of gr) pm(Kr.prototype, Lr);
-      for (const Lr of Xr) Km(Kr.prototype, Lr);
-      for (const Lr in nr) am(nr[Lr])(Kr.prototype, Lr);
-      if (Sr.length > 0 || Er.length > 0) {
-        const rr = Kr[Symbol.metadata];
-        for (const Wr of Sr) YW.setFullStateOnly(rr, Wr);
-        for (const Wr of Er) YW.setStream(rr, Wr);
-        for (const Wr in Br) YW.setStreamPriority(rr, Wr, Br[Wr])
+      tf && Object.defineProperty(rf, "name", {
+        value: tf
+      }), pt.setFields(rf, bf), rf._getDefaultValues = wf, rf._initialize = Jf, Object.assign(rf.prototype, ef);
+      for (const Tf in af) Ub(af[Tf])(rf.prototype, Tf);
+      for (const Tf of df) Jb(rf.prototype, Tf);
+      for (const Tf of sf) rb(rf.prototype, Tf);
+      for (const Tf in Df) lb(Df[Tf])(rf.prototype, Tf);
+      if (zf.length > 0 || uf.length > 0) {
+        const ff = rf[Symbol.metadata];
+        for (const tf of zf) pt.setFullStateOnly(ff, tf);
+        for (const tf of uf) pt.setStream(ff, tf);
+        for (const tf in Xf) pt.setStreamPriority(ff, tf, Xf[tf])
       }
-      if (Nr.length > 0) {
-        const rr = Kr[Symbol.metadata];
-        for (const Wr of Nr) rr[rr[Wr]].optional = !0
+      if (of.length > 0) {
+        const ff = rf[Symbol.metadata];
+        for (const tf of of) ff[ff[tf]].optional = !0
       }
-      return Kr.extend = (rr, Wr) => fm(rr, Wr, Kr), Kr
+      return rf.extend = (ff, tf) => Yb(ff, tf, rf), rf
     }
 
-    function wm(rr) {
-      const Wr = rr[Nr].root,
-        or = {
+    function Ab(ff) {
+      const tf = ff[of].root,
+        If = {
           ops: {},
           refs: []
         };
-      let mr = Wr.changes.next;
-      for (; mr;) {
-        const rr = mr.changeTree;
-        void 0 !== rr ? (or.refs.push(`refId#${rr.ref[dr]}`), rr.forEach(((rr, Wr) => {
-          if (rr < 0 || !Wr) return;
-          const mr = xr[Wr];
-          or.ops[mr] || (or.ops[mr] = 0), or.ops[mr]++
-        })), mr = mr.next) : mr = mr.next
+      let bf = tf.changes.next;
+      for (; bf;) {
+        const ff = bf.changeTree;
+        void 0 !== ff ? (If.refs.push(`refId#${ff.ref[Ef]}`), ff.forEach(((ff, tf) => {
+          if (ff < 0 || !tf) return;
+          const bf = ef[tf];
+          If.ops[bf] || (If.ops[bf] = 0), If.ops[bf]++
+        })), bf = bf.next) : bf = bf.next
       }
-      return or
+      return If
     }
-    class Om {
-      static[gr] = Go;
-      static[Xr] = io;
-      [dr];
-      [Lr];
-      static initialize(rr) {
-        Object.defineProperty(rr, Nr, {
-          value: new ko(rr),
+    class Sb {
+      static[df] = yI;
+      static[sf] = FI;
+      [Ef];
+      [Tf];
+      static initialize(ff) {
+        Object.defineProperty(ff, of, {
+          value: new VI(ff),
           enumerable: !1,
           writable: !0
-        }), rr[Lr] = []
+        }), ff[Tf] = []
       }
       static initializeForDecoder() {
-        const rr = Object.create(this.prototype);
-        return co(rr), rr[Lr] = [], rr
+        const ff = Object.create(this.prototype);
+        return RI(ff), ff[Tf] = [], ff
       }
-      static reset(rr) {
-        const Wr = rr?.[Nr];
-        if (void 0 === Wr || "function" !== typeof Wr.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== Wr.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${rr.constructor.name}) with multiple parents.`);
-        rr[pr]()
-      } [pr]() {
-        const rr = this.constructor[Symbol.metadata],
-          Wr = rr?.[Ar] ?? [],
-          or = this[Lr];
-        for (let mr = 0; mr < Wr.length; mr++) {
-          const rr = or[Wr[mr]];
-          rr?.[pr]?.()
+      static reset(ff) {
+        const tf = ff?.[of];
+        if (void 0 === tf || "function" !== typeof tf.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== tf.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${ff.constructor.name}) with multiple parents.`);
+        ff[Jf]()
+      } [Jf]() {
+        const ff = this.constructor[Symbol.metadata],
+          tf = ff?.[Qf] ?? [],
+          If = this[Tf];
+        for (let bf = 0; bf < tf.length; bf++) {
+          const ff = If[tf[bf]];
+          ff?.[Jf]?.()
         }
-        this[Nr].recycle(), this[dr] = void 0
+        this[of].recycle(), this[Ef] = void 0
       }
-      static is(rr) {
-        const Wr = rr[Symbol.metadata];
-        return "object" === typeof Wr && null !== Wr
+      static is(ff) {
+        const tf = ff[Symbol.metadata];
+        return "object" === typeof tf && null !== tf
       }
-      static isSchema(rr) {
-        return "function" === typeof rr?.assign
+      static isSchema(ff) {
+        return "function" === typeof ff?.assign
       }
-      static[Rr](rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xr.ADD;
-        rr.change(Wr, or)
+      static[af](ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ef.ADD;
+        ff.change(tf, If)
       }
-      static[nr](rr, Wr, or) {
-        const mr = rr.constructor[Symbol.metadata],
-          xr = mr[Wr]?.tag;
-        return void 0 === or ? void 0 === xr : void 0 === xr || (xr === Um ? or.isChangeTreeVisible(rr[Nr]) : or.hasTagOnTree(rr[Nr], xr))
+      static[Df](ff, tf, If) {
+        const bf = ff.constructor[Symbol.metadata],
+          ef = bf[tf]?.tag;
+        return void 0 === If ? void 0 === ef : void 0 === ef || (ef === Cb ? If.isChangeTreeVisible(ff[of]) : If.hasTagOnTree(ff[of], ef))
       }
-      constructor(rr) {
-        Om.initialize(this), rr && Om.assignProps(this, rr)
+      constructor(ff) {
+        Sb.initialize(this), ff && Sb.assignProps(this, ff)
       }
-      assign(rr) {
-        return Om.assignProps(this, rr), this
+      assign(ff) {
+        return Sb.assignProps(this, ff), this
       }
-      static assignProps(rr, Wr) {
-        const or = rr.constructor[Symbol.metadata];
-        if (or && void 0 !== or[Cr])
-          for (let xr = 0; xr <= or[Cr]; xr++) {
-            const mr = or[xr];
-            if (!mr) continue;
-            const Vr = Wr[mr.name];
-            void 0 !== Vr && (rr[mr.name] = Vr)
+      static assignProps(ff, tf) {
+        const If = ff.constructor[Symbol.metadata];
+        if (If && void 0 !== If[Bf])
+          for (let ef = 0; ef <= If[Bf]; ef++) {
+            const bf = If[ef];
+            if (!bf) continue;
+            const Lf = tf[bf.name];
+            void 0 !== Lf && (ff[bf.name] = Lf)
           }
-        const mr = Object.keys(Wr);
-        for (let xr = 0; xr < mr.length; xr++) {
-          const Vr = mr[xr];
-          or && void 0 !== or[Vr] || (rr[Vr] = Wr[Vr])
+        const bf = Object.keys(tf);
+        for (let ef = 0; ef < bf.length; ef++) {
+          const Lf = bf[ef];
+          If && void 0 !== If[Lf] || (ff[Lf] = tf[Lf])
         }
       }
-      restore(rr) {
-        const Wr = this.constructor[Symbol.metadata];
-        for (const or in Wr) {
-          const mr = Wr[or],
-            xr = mr.name,
-            Vr = mr.type,
-            Zr = rr[xr];
-          if (void 0 !== Zr && null !== Zr)
-            if ("string" === typeof Vr) this[xr] = Zr;
-            else if (Om.is(Vr)) {
-            const rr = new Vr;
-            rr.restore(Zr), this[xr] = rr
-          } else if ("object" === typeof Vr) {
-            const rr = Object.keys(Vr)[0],
-              Wr = Vr[rr];
-            if ("map" === rr) {
-              const rr = this[xr];
-              for (const or in Zr)
-                if (Om.is(Wr)) {
-                  const mr = new Wr;
-                  mr.restore(Zr[or]), rr.set(or, mr)
-                } else rr.set(or, Zr[or])
-            } else if ("array" === rr) {
-              const rr = this[xr];
-              for (let or = 0; or < Zr.length; or++)
-                if (Om.is(Wr)) {
-                  const mr = new Wr;
-                  mr.restore(Zr[or]), rr.push(mr)
-                } else rr.push(Zr[or])
+      restore(ff) {
+        const tf = this.constructor[Symbol.metadata];
+        for (const If in tf) {
+          const bf = tf[If],
+            ef = bf.name,
+            Lf = bf.type,
+            nf = ff[ef];
+          if (void 0 !== nf && null !== nf)
+            if ("string" === typeof Lf) this[ef] = nf;
+            else if (Sb.is(Lf)) {
+            const ff = new Lf;
+            ff.restore(nf), this[ef] = ff
+          } else if ("object" === typeof Lf) {
+            const ff = Object.keys(Lf)[0],
+              tf = Lf[ff];
+            if ("map" === ff) {
+              const ff = this[ef];
+              for (const If in nf)
+                if (Sb.is(tf)) {
+                  const bf = new tf;
+                  bf.restore(nf[If]), ff.set(If, bf)
+                } else ff.set(If, nf[If])
+            } else if ("array" === ff) {
+              const ff = this[ef];
+              for (let If = 0; If < nf.length; If++)
+                if (Sb.is(tf)) {
+                  const bf = new tf;
+                  bf.restore(nf[If]), ff.push(bf)
+                } else ff.push(nf[If])
             }
           }
         }
         return this
       }
-      setDirty(rr, Wr) {
-        const or = this.constructor[Symbol.metadata];
-        this[Nr].change(or[or[rr]].index, Wr)
+      setDirty(ff, tf) {
+        const If = this.constructor[Symbol.metadata];
+        this[of].change(If[If[ff]].index, tf)
       }
       pauseTracking() {
-        this[Nr].pause()
+        this[of].pause()
       }
       resumeTracking() {
-        this[Nr].resume()
+        this[of].resume()
       }
-      untracked(rr) {
-        return this[Nr].untracked(rr)
+      untracked(ff) {
+        return this[of].untracked(ff)
       }
       get isTrackingPaused() {
-        return this[Nr].paused
+        return this[of].paused
       }
       clone() {
-        const rr = Object.create(this.constructor.prototype);
-        Om.initialize(rr);
-        const Wr = this.constructor[Symbol.metadata];
-        for (const or in Wr) {
-          const mr = Wr[or].name;
-          "object" === typeof this[mr] && "function" === typeof this[mr]?.clone ? rr[mr] = this[mr].clone() : rr[mr] = this[mr]
+        const ff = Object.create(this.constructor.prototype);
+        Sb.initialize(ff);
+        const tf = this.constructor[Symbol.metadata];
+        for (const If in tf) {
+          const bf = tf[If].name;
+          "object" === typeof this[bf] && "function" === typeof this[bf]?.clone ? ff[bf] = this[bf].clone() : ff[bf] = this[bf]
         }
-        return rr
+        return ff
       }
       toJSON() {
-        const rr = {},
-          Wr = this.constructor[Symbol.metadata];
-        for (const or in Wr) {
-          const mr = Wr[or],
-            xr = mr.name;
-          mr.deprecated || null === this[xr] || "undefined" === typeof this[xr] || (rr[xr] = "function" === typeof this[xr].toJSON ? this[xr].toJSON() : this[xr])
+        const ff = {},
+          tf = this.constructor[Symbol.metadata];
+        for (const If in tf) {
+          const bf = tf[If],
+            ef = bf.name;
+          bf.deprecated || null === this[ef] || "undefined" === typeof this[ef] || (ff[ef] = "function" === typeof this[ef].toJSON ? this[ef].toJSON() : this[ef])
         }
-        return rr
+        return ff
       }
       discardAllChanges() {
-        this[Nr].discardAll()
-      } [Sr](rr) {
-        return this[this.constructor[Symbol.metadata][rr].name]
-      } [Er](rr) {
-        this[this.constructor[Symbol.metadata][rr].name] = void 0
+        this[of].discardAll()
+      } [zf](ff) {
+        return this[this.constructor[Symbol.metadata][ff].name]
+      } [uf](ff) {
+        this[this.constructor[Symbol.metadata][ff].name] = void 0
       }
-      static debugRefIds(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          mr = arguments.length > 3 ? arguments[3] : void 0,
-          xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const Vr = Wr ? ` - ${JSON.stringify(rr.toJSON())}` : "",
-          Zr = rr[Nr],
-          Rr = rr[dr],
-          gr = mr ? mr.root.refCount[Rr] : Zr.refCount,
-          Xr = gr > 1 ? ` [\xd7${gr}]` : "";
-        let nr = `${function(rr){return new Array(rr).fill(0).map(((Wr,or)=>or===rr-1?"\u2514\u2500 ":"   ")).join("")}(or)}${xr}${rr.constructor.name} (refId: ${Rr})${Xr}${Vr}\n`;
-        return Zr.forEachChild(((xr, Vr) => {
-          let Zr = Vr;
-          "number" === typeof Vr && rr.$indexes && (Zr = rr.$indexes.get(Vr) ?? Vr);
-          const dr = void 0 !== rr.forEach && void 0 !== Zr ? `["${Zr}"]: ` : "";
-          nr += this.debugRefIds(xr.ref, Wr, or + 1, mr, dr)
-        })), nr
+      static debugRefIds(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          bf = arguments.length > 3 ? arguments[3] : void 0,
+          ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const Lf = tf ? ` - ${JSON.stringify(ff.toJSON())}` : "",
+          nf = ff[of],
+          af = ff[Ef],
+          df = bf ? bf.root.refCount[af] : nf.refCount,
+          sf = df > 1 ? ` [\xd7${df}]` : "";
+        let Df = `${function(ff){return new Array(ff).fill(0).map(((tf,If)=>If===ff-1?"\u2514\u2500 ":"   ")).join("")}(If)}${ef}${ff.constructor.name} (refId: ${af})${sf}${Lf}\n`;
+        return nf.forEachChild(((ef, Lf) => {
+          let nf = Lf;
+          "number" === typeof Lf && ff.$indexes && (nf = ff.$indexes.get(Lf) ?? Lf);
+          const Ef = void 0 !== ff.forEach && void 0 !== nf ? `["${nf}"]: ` : "";
+          Df += this.debugRefIds(ef.ref, tf, If + 1, bf, Ef)
+        })), Df
       }
-      static debugRefIdEncodingOrder(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const or = [],
-          mr = rr[Nr];
-        if ("changes" === Wr) {
-          let rr = mr.root.changes?.next;
-          for (; rr;) rr.changeTree && or.push(rr.changeTree.ref[dr]), rr = rr.next;
-          return or
+      static debugRefIdEncodingOrder(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const If = [],
+          bf = ff[of];
+        if ("changes" === tf) {
+          let ff = bf.root.changes?.next;
+          for (; ff;) ff.changeTree && If.push(ff.changeTree.ref[Ef]), ff = ff.next;
+          return If
         }
-        const xr = "allFilteredChanges" === Wr,
-          Vr = new Set,
-          Zr = rr => {
-            Vr.has(rr) || (Vr.add(rr), rr.isFiltered === xr && or.push(rr.ref[dr]), rr.forEachChild(((rr, Wr) => Zr(rr))))
+        const ef = "allFilteredChanges" === tf,
+          Lf = new Set,
+          nf = ff => {
+            Lf.has(ff) || (Lf.add(ff), ff.isFiltered === ef && If.push(ff.ref[Ef]), ff.forEachChild(((ff, tf) => nf(ff))))
           };
-        return Zr(mr), or
+        return nf(bf), If
       }
-      static debugRefIdsFromDecoder(rr) {
-        return this.debugRefIds(rr.state, !1, 0, rr)
+      static debugRefIdsFromDecoder(ff) {
+        return this.debugRefIds(ff.state, !1, 0, ff)
       }
-      static debugChanges(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const or = rr[Nr],
-          mr = Wr ? "allChanges" : "changes";
-        let Vr = `${rr.constructor.name} (${rr[dr]}) -> .${mr}:\n`;
-        return Wr ? or.forEachLive((rr => {
-          Vr += `- [${rr}]: ADD (${JSON.stringify(or.getValue(Number(rr),!0))})\n`
-        })) : or.forEach(((rr, Wr) => {
-          rr < 0 || !Wr || (Vr += `- [${rr}]: ${xr[Wr]} (${JSON.stringify(or.getValue(Number(rr),!1))})\n`)
-        })), Vr
+      static debugChanges(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const If = ff[of],
+          bf = tf ? "allChanges" : "changes";
+        let Lf = `${ff.constructor.name} (${ff[Ef]}) -> .${bf}:\n`;
+        return tf ? If.forEachLive((ff => {
+          Lf += `- [${ff}]: ADD (${JSON.stringify(If.getValue(Number(ff),!0))})\n`
+        })) : If.forEach(((ff, tf) => {
+          ff < 0 || !tf || (Lf += `- [${ff}]: ${ef[tf]} (${JSON.stringify(If.getValue(Number(ff),!1))})\n`)
+        })), Lf
       }
     }
-    Vr(Om);
-    const km = {
+    Lf(Sb);
+    const Vb = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class hm {
+    class jb {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const rr = {};
-        for (const Wr in this.changeTrees) rr[Wr] = this.changeTrees[Wr].refCount;
-        return rr
+        const ff = {};
+        for (const tf in this.changeTrees) ff[tf] = this.changeTrees[tf].refCount;
+        return ff
       }
       changes = {
         next: void 0,
@@ -5745,8 +5744,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(rr) {
-        this.types.hasFilters && (rr.flags & wo || (rr.flags |= wo, this.pendingFilterRefresh.push(rr)))
+      enqueueFilterRefresh(ff) {
+        this.types.hasFilters && (ff.flags & AI || (ff.flags |= AI, this.pendingFilterRefresh.push(ff)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5754,144 +5753,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(rr) {
-        this._freeViewIds.push(rr)
+      releaseViewId(ff) {
+        this._freeViewIds.push(ff)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(rr) {
-        this.activeViews.set(rr.id, new WeakRef(rr))
+      registerView(ff) {
+        this.activeViews.set(ff.id, new WeakRef(ff))
       }
-      unregisterView(rr) {
-        this.activeViews.delete(rr.id);
-        const Wr = rr.id;
-        for (const or of this.streamTrees) or._dropView(Wr)
+      unregisterView(ff) {
+        this.activeViews.delete(ff.id);
+        const tf = ff.id;
+        for (const If of this.streamTrees) If._dropView(tf)
       }
-      forEachActiveView(rr) {
-        for (const [Wr, or] of this.activeViews) {
-          const mr = or.deref();
-          if (void 0 !== mr) rr(mr);
+      forEachActiveView(ff) {
+        for (const [tf, If] of this.activeViews) {
+          const bf = If.deref();
+          if (void 0 !== bf) ff(bf);
           else {
-            this.activeViews.delete(Wr);
-            for (const rr of this.streamTrees) rr._dropView(Wr)
+            this.activeViews.delete(tf);
+            for (const ff of this.streamTrees) ff._dropView(tf)
           }
         }
       }
-      registerStream(rr) {
-        this.streamTrees.add(rr)
+      registerStream(ff) {
+        this.streamTrees.add(ff)
       }
-      unregisterStream(rr) {
-        this.streamTrees.delete(rr)
+      unregisterStream(ff) {
+        this.streamTrees.delete(ff)
       }
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = rr, this.nextUniqueId = Wr
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = ff, this.nextUniqueId = tf
       }
-      add(rr) {
-        const Wr = rr.ref;
-        void 0 === Wr[dr] && (km.value = this.nextUniqueId++, Object.defineProperty(Wr, dr, km));
-        const or = Wr[dr],
-          mr = void 0 === this.changeTrees[or];
-        mr && (this.changeTrees[or] = rr), rr.needsRestage && (rr.needsRestage = !1, rr.forEachLiveWithCtx(rr, oo));
-        const xr = mr ? 0 : rr.refCount;
-        return rr.refCount = xr + 1, xr > 0 && this.enqueueFilterRefresh(rr), mr
+      add(ff) {
+        const tf = ff.ref;
+        void 0 === tf[Ef] && (Vb.value = this.nextUniqueId++, Object.defineProperty(tf, Ef, Vb));
+        const If = tf[Ef],
+          bf = void 0 === this.changeTrees[If];
+        bf && (this.changeTrees[If] = ff), ff.needsRestage && (ff.needsRestage = !1, ff.forEachLiveWithCtx(ff, LI));
+        const ef = bf ? 0 : ff.refCount;
+        return ff.refCount = ef + 1, ef > 0 && this.enqueueFilterRefresh(ff), bf
       }
-      remove(rr) {
-        const Wr = rr.refCount - 1;
-        if (Wr <= 0) {
-          if (rr.root = void 0, delete this.changeTrees[rr.ref[dr]], rr.isStreamCollection) {
-            const Wr = rr.ref;
-            Wr._unregister?.(), this.unregisterStream(Wr)
+      remove(ff) {
+        const tf = ff.refCount - 1;
+        if (tf <= 0) {
+          if (ff.root = void 0, delete this.changeTrees[ff.ref[Ef]], ff.isStreamCollection) {
+            const tf = ff.ref;
+            tf._unregister?.(), this.unregisterStream(tf)
           }
-          this.removeFromQueue(rr), this.removeFromUnreliableQueue(rr), rr.refCount = 0, rr.needsRestage = !0, rr.forEachChild(((Wr, or) => {
-            Wr.removeParent(rr.ref) && (void 0 === Wr.parentRef || Wr.refCount > 0 ? this.remove(Wr) : this.moveNextToParent(Wr))
+          this.removeFromQueue(ff), this.removeFromUnreliableQueue(ff), ff.refCount = 0, ff.needsRestage = !0, ff.forEachChild(((tf, If) => {
+            tf.removeParent(ff.ref) && (void 0 === tf.parentRef || tf.refCount > 0 ? this.remove(tf) : this.moveNextToParent(tf))
           }))
-        } else rr.refCount = Wr, this.enqueueFilterRefresh(rr), this.recursivelyMoveNextToParent(rr);
-        return Wr
+        } else ff.refCount = tf, this.enqueueFilterRefresh(ff), this.recursivelyMoveNextToParent(ff);
+        return tf
       }
-      recursivelyMoveNextToParent(rr) {
-        this.moveNextToParent(rr), rr.forEachChild(((rr, Wr) => this.recursivelyMoveNextToParent(rr)))
+      recursivelyMoveNextToParent(ff) {
+        this.moveNextToParent(ff), ff.forEachChild(((ff, tf) => this.recursivelyMoveNextToParent(ff)))
       }
-      moveNextToParent(rr) {
-        rr.changesNode && this._moveNextToParentInList(this.changes, rr, rr.changesNode, "changesNode"), rr.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, rr, rr.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(ff) {
+        ff.changesNode && this._moveNextToParentInList(this.changes, ff, ff.changesNode, "changesNode"), ff.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, ff, ff.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(rr, Wr, or, mr) {
-        const xr = Wr.parent;
-        if (!xr || !xr[Nr]) return;
-        const Vr = xr[Nr][mr];
-        Vr && Vr !== or && (or.position > Vr.position || (or.prev ? or.prev.next = or.next : rr.next = or.next, or.next ? or.next.prev = or.prev : rr.tail = or.prev, or.prev = rr.tail, or.next = void 0, rr.tail.next = or, rr.tail = or, or.position = rr.nextPosition++))
+      _moveNextToParentInList(ff, tf, If, bf) {
+        const ef = tf.parent;
+        if (!ef || !ef[of]) return;
+        const Lf = ef[of][bf];
+        Lf && Lf !== If && (If.position > Lf.position || (If.prev ? If.prev.next = If.next : ff.next = If.next, If.next ? If.next.prev = If.prev : ff.tail = If.prev, If.prev = ff.tail, If.next = void 0, ff.tail.next = If, ff.tail = If, If.position = ff.nextPosition++))
       }
-      enqueueChangeTree(rr) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr.changesNode) || (rr.changesNode = this._appendToList(this.changes, rr))
+      enqueueChangeTree(ff) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff.changesNode) || (ff.changesNode = this._appendToList(this.changes, ff))
       }
-      enqueueUnreliable(rr) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr.unreliableChangesNode) || (rr.unreliableChangesNode = this._appendToList(this.unreliableChanges, rr))
+      enqueueUnreliable(ff) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff.unreliableChangesNode) || (ff.unreliableChangesNode = this._appendToList(this.unreliableChanges, ff))
       }
-      _appendToList(rr, Wr) {
-        const or = this._nodePool;
-        let mr;
-        return or.length > 0 ? (mr = or.pop(), mr.changeTree = Wr, mr.next = void 0, mr.prev = void 0) : mr = {
-          changeTree: Wr,
+      _appendToList(ff, tf) {
+        const If = this._nodePool;
+        let bf;
+        return If.length > 0 ? (bf = If.pop(), bf.changeTree = tf, bf.next = void 0, bf.prev = void 0) : bf = {
+          changeTree: tf,
           next: void 0,
           prev: void 0,
           position: 0
-        }, rr.next ? (mr.prev = rr.tail, rr.tail.next = mr, rr.tail = mr) : (rr.nextPosition = 0, rr.next = mr, rr.tail = mr), mr.position = rr.nextPosition++, mr
+        }, ff.next ? (bf.prev = ff.tail, ff.tail.next = bf, ff.tail = bf) : (ff.nextPosition = 0, ff.next = bf, ff.tail = bf), bf.position = ff.nextPosition++, bf
       }
-      releaseNode(rr) {
-        rr.changeTree = void 0, rr.prev = void 0, rr.next = void 0, this._nodePool.push(rr)
+      releaseNode(ff) {
+        ff.changeTree = void 0, ff.prev = void 0, ff.next = void 0, this._nodePool.push(ff)
       }
-      removeFromQueue(rr) {
-        return this._removeNode(this.changes, rr, rr.changesNode, "changesNode")
+      removeFromQueue(ff) {
+        return this._removeNode(this.changes, ff, ff.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(rr) {
-        return this._removeNode(this.unreliableChanges, rr, rr.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(ff) {
+        return this._removeNode(this.unreliableChanges, ff, ff.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(rr, Wr, or, mr) {
-        return !(!or || or.changeTree !== Wr) && (or.prev ? or.prev.next = or.next : rr.next = or.next, or.next ? or.next.prev = or.prev : rr.tail = or.prev, Wr[mr] = void 0, this.releaseNode(or), !0)
+      _removeNode(ff, tf, If, bf) {
+        return !(!If || If.changeTree !== tf) && (If.prev ? If.prev.next = If.next : ff.next = If.next, If.next ? If.next.prev = If.prev : ff.tail = If.prev, tf[bf] = void 0, this.releaseNode(If), !0)
       }
     }
 
-    function cm(rr, Wr) {
-      if (-1 === Wr || Wr >= rr.length) return !1;
-      const or = rr.length - 1;
-      for (let mr = Wr; mr < or; mr++) rr[mr] = rr[mr + 1];
-      return rr.length = or, !0
+    function Rb(ff, tf) {
+      if (-1 === tf || tf >= ff.length) return !1;
+      const If = ff.length - 1;
+      for (let bf = tf; bf < If; bf++) ff[bf] = ff[bf + 1];
+      return ff.length = If, !0
     }
 
-    function bm(rr, Wr, or) {
-      const mr = ~or,
-        xr = rr.changeTrees;
-      for (const Vr in xr) {
-        const rr = xr[Vr],
-          or = rr.visibleViews;
-        void 0 !== or && Wr < or.length && (or[Wr] &= mr);
-        const Zr = rr.subscribedViews;
-        void 0 !== Zr && Wr < Zr.length && (Zr[Wr] &= mr);
-        const dr = rr.tagViews;
-        void 0 !== dr && dr.forEach((rr => {
-          Wr < rr.length && (rr[Wr] &= mr)
+    function Pb(ff, tf, If) {
+      const bf = ~If,
+        ef = ff.changeTrees;
+      for (const Lf in ef) {
+        const ff = ef[Lf],
+          If = ff.visibleViews;
+        void 0 !== If && tf < If.length && (If[tf] &= bf);
+        const nf = ff.subscribedViews;
+        void 0 !== nf && tf < nf.length && (nf[tf] &= bf);
+        const Ef = ff.tagViews;
+        void 0 !== Ef && Ef.forEach((ff => {
+          tf < ff.length && (ff[tf] &= bf)
         }))
       }
     }
-    const Gm = new FinalizationRegistry((rr => {
+    const yb = new FinalizationRegistry((ff => {
       let {
-        root: Wr,
-        id: or,
-        slot: mr,
-        bit: xr
-      } = rr;
-      bm(Wr, mr, xr), Wr.activeViews.delete(or);
-      for (const Vr of Wr.streamTrees) Vr._dropView(or);
-      Wr.releaseViewId(or)
+        root: tf,
+        id: If,
+        slot: bf,
+        bit: ef
+      } = ff;
+      Pb(tf, bf, ef), tf.activeViews.delete(If);
+      for (const Lf of tf.streamTrees) Lf._dropView(If);
+      tf.releaseViewId(If)
     }));
 
-    function tm(rr) {
-      if (void 0 === rr) return "undefined";
-      if (null === rr) return "null";
-      const Wr = typeof rr;
-      return "string" === Wr ? JSON.stringify(rr.length > 30 ? `${rr.slice(0,30)}\u2026` : rr) : "object" !== Wr && "function" !== Wr ? `${Wr} ${String(rr)}` : Array.isArray(rr) ? `Array(${rr.length})` : rr.constructor?.name ?? "Object"
+    function mb(ff) {
+      if (void 0 === ff) return "undefined";
+      if (null === ff) return "null";
+      const tf = typeof ff;
+      return "string" === tf ? JSON.stringify(ff.length > 30 ? `${ff.slice(0,30)}\u2026` : ff) : "object" !== tf && "function" !== tf ? `${tf} ${String(ff)}` : Array.isArray(ff) ? `Array(${ff.length})` : ff.constructor?.name ?? "Object"
     }
-    class em {
+    class hb {
       iterable;
       items;
       id = -1;
@@ -5900,385 +5899,385 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = rr, rr && (this.items = [])
+        let ff = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = ff, ff && (this.items = [])
       }
-      _bindRoot(rr) {
-        void 0 === this._root && (this._root = rr, this.id = rr.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), rr.registerView(this), Gm.register(this, {
-          root: rr,
+      _bindRoot(ff) {
+        void 0 === this._root && (this._root = ff, this.id = ff.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), ff.registerView(this), yb.register(this, {
+          root: ff,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), bm(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), Gm.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), Pb(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), yb.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(rr) {
-        const Wr = rr.visibleViews,
-          or = this._slot;
-        return void 0 !== Wr && or < Wr.length && 0 !== (Wr[or] & this._bit)
+      isVisible(ff) {
+        const tf = ff.visibleViews,
+          If = this._slot;
+        return void 0 !== tf && If < tf.length && 0 !== (tf[If] & this._bit)
       }
-      markVisible(rr) {
-        const Wr = this._slot;
-        let or = rr.visibleViews;
-        for (void 0 === or && (or = rr.visibleViews = []); or.length <= Wr;) or.push(0);
-        or[Wr] |= this._bit
+      markVisible(ff) {
+        const tf = this._slot;
+        let If = ff.visibleViews;
+        for (void 0 === If && (If = ff.visibleViews = []); If.length <= tf;) If.push(0);
+        If[tf] |= this._bit
       }
-      unmarkVisible(rr) {
-        const Wr = rr.visibleViews;
-        if (void 0 === Wr) return;
-        const or = this._slot;
-        or < Wr.length && (Wr[or] &= ~this._bit)
+      unmarkVisible(ff) {
+        const tf = ff.visibleViews;
+        if (void 0 === tf) return;
+        const If = this._slot;
+        If < tf.length && (tf[If] &= ~this._bit)
       }
-      isSubscribed(rr) {
-        const Wr = rr.subscribedViews,
-          or = this._slot;
-        return void 0 !== Wr && or < Wr.length && 0 !== (Wr[or] & this._bit)
+      isSubscribed(ff) {
+        const tf = ff.subscribedViews,
+          If = this._slot;
+        return void 0 !== tf && If < tf.length && 0 !== (tf[If] & this._bit)
       }
-      _setSubscribed(rr) {
-        const Wr = this._slot;
-        let or = rr.subscribedViews;
-        for (void 0 === or && (or = rr.subscribedViews = []); or.length <= Wr;) or.push(0);
-        or[Wr] |= this._bit
+      _setSubscribed(ff) {
+        const tf = this._slot;
+        let If = ff.subscribedViews;
+        for (void 0 === If && (If = ff.subscribedViews = []); If.length <= tf;) If.push(0);
+        If[tf] |= this._bit
       }
-      _clearSubscribed(rr) {
-        const Wr = rr.subscribedViews;
-        if (void 0 === Wr) return;
-        const or = this._slot;
-        or < Wr.length && (Wr[or] &= ~this._bit)
+      _clearSubscribed(ff) {
+        const tf = ff.subscribedViews;
+        if (void 0 === tf) return;
+        const If = this._slot;
+        If < tf.length && (tf[If] &= ~this._bit)
       }
-      hasTagOnTree(rr, Wr) {
-        const or = rr.tagViews;
-        if (void 0 === or) return !1;
-        const mr = this._slot,
-          xr = this._bit;
-        for (let Vr = Wr; 0 !== Vr; Vr &= Vr - 1) {
-          const rr = or.get(Vr & -Vr);
-          if (void 0 !== rr && mr < rr.length && 0 !== (rr[mr] & xr)) return !0
+      hasTagOnTree(ff, tf) {
+        const If = ff.tagViews;
+        if (void 0 === If) return !1;
+        const bf = this._slot,
+          ef = this._bit;
+        for (let Lf = tf; 0 !== Lf; Lf &= Lf - 1) {
+          const ff = If.get(Lf & -Lf);
+          if (void 0 !== ff && bf < ff.length && 0 !== (ff[bf] & ef)) return !0
         }
         return !1
       }
-      addTag(rr, Wr) {
-        if (Wr === Um) return;
-        let or = rr.tagViews;
-        void 0 === or && (or = rr.tagViews = new Map);
-        const mr = this._slot,
-          xr = this._bit;
-        for (let Vr = Wr; Vr > 0; Vr &= Vr - 1) {
-          const rr = Vr & -Vr;
-          let Wr = or.get(rr);
-          for (void 0 === Wr && (Wr = [], or.set(rr, Wr)); Wr.length <= mr;) Wr.push(0);
-          Wr[mr] |= xr
+      addTag(ff, tf) {
+        if (tf === Cb) return;
+        let If = ff.tagViews;
+        void 0 === If && (If = ff.tagViews = new Map);
+        const bf = this._slot,
+          ef = this._bit;
+        for (let Lf = tf; Lf > 0; Lf &= Lf - 1) {
+          const ff = Lf & -Lf;
+          let tf = If.get(ff);
+          for (void 0 === tf && (tf = [], If.set(ff, tf)); tf.length <= bf;) tf.push(0);
+          tf[bf] |= ef
         }
       }
-      removeTag(rr, Wr) {
-        if (Wr === Um) return;
-        const or = rr.tagViews;
-        if (void 0 === or) return;
-        const mr = this._slot,
-          xr = ~this._bit;
-        for (let Vr = Wr; Vr > 0; Vr &= Vr - 1) {
-          const rr = or.get(Vr & -Vr);
-          void 0 !== rr && mr < rr.length && (rr[mr] &= xr)
+      removeTag(ff, tf) {
+        if (tf === Cb) return;
+        const If = ff.tagViews;
+        if (void 0 === If) return;
+        const bf = this._slot,
+          ef = ~this._bit;
+        for (let Lf = tf; Lf > 0; Lf &= Lf - 1) {
+          const ff = If.get(Lf & -Lf);
+          void 0 !== ff && bf < ff.length && (ff[bf] &= ef)
         }
       }
-      removeAllTagsOnTree(rr) {
-        const Wr = rr.tagViews;
-        if (void 0 === Wr) return;
-        const or = this._slot,
-          mr = ~this._bit;
-        Wr.forEach((rr => {
-          or < rr.length && (rr[or] &= mr)
+      removeAllTagsOnTree(ff) {
+        const tf = ff.tagViews;
+        if (void 0 === tf) return;
+        const If = this._slot,
+          bf = ~this._bit;
+        tf.forEach((ff => {
+          If < ff.length && (ff[If] &= bf)
         }))
       }
-      add(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Um,
-          or = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(rr, Wr, or, !1)
+      add(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cb,
+          If = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(ff, tf, If, !1)
       }
-      _addImmediate(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Um;
-        this._add(rr, Wr, !0, !0)
+      _addImmediate(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cb;
+        this._add(ff, tf, !0, !0)
       }
-      _add(rr, Wr, or, mr) {
-        const Vr = rr?.[Nr];
-        if (!Vr) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${tm(rr)}`), !1;
-        const Zr = Vr.parent;
-        if (!Zr && 0 !== rr[dr]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${Vr.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== Vr.root && this._bindRoot(Vr.root);
-        const Rr = Zr?.[Nr];
-        if (!mr && Rr?.isStreamCollection) return kW(Zr, this.id, Vr.parentIndex), !0;
-        const gr = rr.constructor[Symbol.metadata],
-          Xr = this.isVisible(Vr);
-        if (!this.iterable || !or || Xr && -1 !== this.items.indexOf(rr) || this.items.push(rr), this.markVisible(Vr), or && Zr && this.addParentOf(Vr, Wr), !mr && Vr.isStreamCollection) return !0;
-        if (Wr === Um && Vr.isNew) return this._markSubtreeVisible(Vr, Wr), !1;
-        let nr = this.changes.get(rr[dr]);
-        void 0 === nr && (nr = new Map, this.changes.set(rr[dr], nr));
-        let Sr = !1;
-        const Er = Vr.encDescriptor.tags;
-        if (Vr.forEachChild(((rr, or) => {
-            const mr = Er[or];
-            if (void 0 !== mr) {
-              if (!(mr === Um || Wr !== Um && 0 !== (mr & Wr))) return
+      _add(ff, tf, If, bf) {
+        const Lf = ff?.[of];
+        if (!Lf) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${mb(ff)}`), !1;
+        const nf = Lf.parent;
+        if (!nf && 0 !== ff[Ef]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${Lf.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== Lf.root && this._bindRoot(Lf.root);
+        const af = nf?.[of];
+        if (!bf && af?.isStreamCollection) return Rt(nf, this.id, Lf.parentIndex), !0;
+        const df = ff.constructor[Symbol.metadata],
+          sf = this.isVisible(Lf);
+        if (!this.iterable || !If || sf && -1 !== this.items.indexOf(ff) || this.items.push(ff), this.markVisible(Lf), If && nf && this.addParentOf(Lf, tf), !bf && Lf.isStreamCollection) return !0;
+        if (tf === Cb && Lf.isNew) return this._markSubtreeVisible(Lf, tf), !1;
+        let Df = this.changes.get(ff[Ef]);
+        void 0 === Df && (Df = new Map, this.changes.set(ff[Ef], Df));
+        let zf = !1;
+        const uf = Lf.encDescriptor.tags;
+        if (Lf.forEachChild(((ff, If) => {
+            const bf = uf[If];
+            if (void 0 !== bf) {
+              if (!(bf === Cb || tf !== Cb && 0 !== (bf & tf))) return
             }
-            this.add(rr.ref, Wr, !1) && (Sr = !0)
-          })), Wr !== Um) {
-          this.addTag(Vr, Wr);
-          const rr = gr?.[wr];
-          if (void 0 !== rr)
-            for (let or = Wr; or > 0; or &= or - 1) rr[or & -or]?.forEach((rr => {
-              Vr.getChange(rr) !== xr.DELETE && nr.set(rr, xr.ADD)
+            this.add(ff.ref, tf, !1) && (zf = !0)
+          })), tf !== Cb) {
+          this.addTag(Lf, tf);
+          const ff = df?.[Af];
+          if (void 0 !== ff)
+            for (let If = tf; If > 0; If &= If - 1) ff[If & -If]?.forEach((ff => {
+              Lf.getChange(ff) !== ef.DELETE && Df.set(ff, ef.ADD)
             }))
         }
-        if ((Wr === Um || !Xr) && (!Vr.isNew || Sr))
-          if (Vr.isArray && "string" !== typeof Vr.refTarget[Ur]) Vr.refTarget.items.length > 0 && (nr.set(-1, xr.ADD), Sr = !0);
+        if ((tf === Cb || !sf) && (!Lf.isNew || zf))
+          if (Lf.isArray && "string" !== typeof Lf.refTarget[Cf]) Lf.refTarget.items.length > 0 && (Df.set(-1, ef.ADD), zf = !0);
           else {
-            const rr = Vr.encDescriptor.tags;
-            Vr.forEachLive((or => {
-              const mr = rr[or];
-              (void 0 === mr || mr === Um || Wr !== Um && 0 !== (mr & Wr)) && (nr.set(or, xr.ADD), Sr = !0)
+            const ff = Lf.encDescriptor.tags;
+            Lf.forEachLive((If => {
+              const bf = ff[If];
+              (void 0 === bf || bf === Cb || tf !== Cb && 0 !== (bf & tf)) && (Df.set(If, ef.ADD), zf = !0)
             }))
-          } return Sr
+          } return zf
       }
-      _markSubtreeVisible(rr, Wr) {
-        const or = rr.encDescriptor.tags;
-        rr.forEachChild(((rr, mr) => {
-          const xr = or[mr];
-          if (void 0 !== xr) {
-            if (!(xr === Um || Wr !== Um && 0 !== (xr & Wr))) return
+      _markSubtreeVisible(ff, tf) {
+        const If = ff.encDescriptor.tags;
+        ff.forEachChild(((ff, bf) => {
+          const ef = If[bf];
+          if (void 0 !== ef) {
+            if (!(ef === Cb || tf !== Cb && 0 !== (ef & tf))) return
           }
-          rr.isNew ? (this.markVisible(rr), this._markSubtreeVisible(rr, Wr)) : this._add(rr.ref, Wr, !1, !1)
+          ff.isNew ? (this.markVisible(ff), this._markSubtreeVisible(ff, tf)) : this._add(ff.ref, tf, !1, !1)
         }))
       }
-      addParentOf(rr, Wr) {
-        const or = rr.parent[Nr],
-          mr = rr.parentIndex;
-        this.isVisible(or) || this.markVisible(or);
-        const Vr = or.parent?.[Nr];
-        if (Vr && this.addParentOf(or, Wr), or.hasFilteredFields && or.getChange(mr) !== xr.DELETE) {
-          let Vr = this.changes.get(or.ref[dr]);
-          void 0 === Vr && (Vr = new Map, this.changes.set(or.ref[dr], Vr));
-          const Zr = or.encDescriptor.tags[mr];
-          void 0 !== Zr && Zr !== Um && 0 !== (Zr & Wr) && this.addTag(or, Wr), Vr.set(or.isArray ? rr : mr, xr.ADD)
+      addParentOf(ff, tf) {
+        const If = ff.parent[of],
+          bf = ff.parentIndex;
+        this.isVisible(If) || this.markVisible(If);
+        const Lf = If.parent?.[of];
+        if (Lf && this.addParentOf(If, tf), If.hasFilteredFields && If.getChange(bf) !== ef.DELETE) {
+          let Lf = this.changes.get(If.ref[Ef]);
+          void 0 === Lf && (Lf = new Map, this.changes.set(If.ref[Ef], Lf));
+          const nf = If.encDescriptor.tags[bf];
+          void 0 !== nf && nf !== Cb && 0 !== (nf & tf) && this.addTag(If, tf), Lf.set(If.isArray ? ff : bf, ef.ADD)
         }
       }
-      _touchAncestorsOf(rr) {
-        let Wr = rr.parent?.[Nr];
-        if (void 0 === Wr) return;
-        const or = [];
-        for (; void 0 !== Wr;) {
-          if (Wr.hasFilteredFields) {
-            const rr = Wr.ref[dr];
-            if (this.changes.has(rr)) break;
-            or.push(Wr)
+      _touchAncestorsOf(ff) {
+        let tf = ff.parent?.[of];
+        if (void 0 === tf) return;
+        const If = [];
+        for (; void 0 !== tf;) {
+          if (tf.hasFilteredFields) {
+            const ff = tf.ref[Ef];
+            if (this.changes.has(ff)) break;
+            If.push(tf)
           }
-          Wr = Wr.parent?.[Nr]
+          tf = tf.parent?.[of]
         }
-        for (let mr = or.length - 1; mr >= 0; mr--) this.changes.set(or[mr].ref[dr], new Map)
+        for (let bf = If.length - 1; bf >= 0; bf--) this.changes.set(If[bf].ref[Ef], new Map)
       }
-      remove(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Um,
-          or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const mr = rr?.[Nr];
-        if (!mr) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${tm(rr)}`), this;
-        const Vr = mr.parent?.[Nr];
-        if (Vr?.isStreamCollection) return this.unmarkVisible(mr), this.iterable && !or && cm(this.items, this.items.indexOf(rr)),
-          function(rr, Wr, or, mr, Vr) {
-            const Zr = rr._stream;
-            if (void 0 === Zr) return !1;
-            const dr = Zr.pendingByView.get(Wr);
-            if (dr?.has(mr)) return dr.delete(mr), !1;
-            const Rr = Zr.sentByView.get(Wr);
-            if (Rr?.has(mr)) {
-              Rr.delete(mr);
-              let rr = Vr.get(or);
-              return void 0 === rr && (rr = new Map, Vr.set(or, rr)), rr.set(mr, xr.DELETE), !0
+      remove(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cb,
+          If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const bf = ff?.[of];
+        if (!bf) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${mb(ff)}`), this;
+        const Lf = bf.parent?.[of];
+        if (Lf?.isStreamCollection) return this.unmarkVisible(bf), this.iterable && !If && Rb(this.items, this.items.indexOf(ff)),
+          function(ff, tf, If, bf, Lf) {
+            const nf = ff._stream;
+            if (void 0 === nf) return !1;
+            const Ef = nf.pendingByView.get(tf);
+            if (Ef?.has(bf)) return Ef.delete(bf), !1;
+            const af = nf.sentByView.get(tf);
+            if (af?.has(bf)) {
+              af.delete(bf);
+              let ff = Lf.get(If);
+              return void 0 === ff && (ff = new Map, Lf.set(If, ff)), ff.set(bf, ef.DELETE), !0
             }
-          }(mr.parent, this.id, mr.parent[dr], mr.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(mr), this;
-        if (mr.isStreamCollection) {
-          this.unmarkVisible(mr), this.iterable && !or && cm(this.items, this.items.indexOf(rr));
-          const Wr = mr.ref,
-            Vr = Wr._stream;
-          if (void 0 !== Vr) {
-            Vr.pendingByView.get(this.id)?.clear();
-            const rr = Vr.sentByView.get(this.id);
-            if (void 0 !== rr && rr.size > 0) {
-              const or = Wr[dr];
-              let mr = this.changes.get(or);
-              void 0 === mr && (mr = new Map, this.changes.set(or, mr));
-              for (const Wr of rr) mr.set(Wr, xr.DELETE);
-              rr.clear()
+          }(bf.parent, this.id, bf.parent[Ef], bf.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(bf), this;
+        if (bf.isStreamCollection) {
+          this.unmarkVisible(bf), this.iterable && !If && Rb(this.items, this.items.indexOf(ff));
+          const tf = bf.ref,
+            Lf = tf._stream;
+          if (void 0 !== Lf) {
+            Lf.pendingByView.get(this.id)?.clear();
+            const ff = Lf.sentByView.get(this.id);
+            if (void 0 !== ff && ff.size > 0) {
+              const If = tf[Ef];
+              let bf = this.changes.get(If);
+              void 0 === bf && (bf = new Map, this.changes.set(If, bf));
+              for (const tf of ff) bf.set(tf, ef.DELETE);
+              ff.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(mr), this.iterable && !or && cm(this.items, this.items.indexOf(rr));
-        const Zr = mr.ref,
-          Rr = Zr.constructor[Symbol.metadata],
-          gr = Zr[dr];
-        this._touchAncestorsOf(mr);
-        let Xr = this.changes.get(gr);
-        if (void 0 === Xr && (Xr = new Map, this.changes.set(gr, Xr)), Wr === Um) {
-          const rr = mr.parent;
-          if (rr && !YW.isValidInstance(rr) && mr.isFiltered) {
-            const Wr = Vr.isArray ? mr : mr.parentIndex,
-              or = rr[dr];
-            let Zr = this.changes.get(or);
-            void 0 === Zr ? (Zr = new Map, this.changes.set(or, Zr)) : Zr.get(Wr) === xr.ADD && this._dropPendingEntries(mr), Zr.set(Wr, xr.DELETE), this._recursiveDeleteVisibleChangeTree(mr)
-          } else Rr?.[fr]?.forEach((rr => this._removeViewField(mr, Xr, rr)))
+        this.unmarkVisible(bf), this.iterable && !If && Rb(this.items, this.items.indexOf(ff));
+        const nf = bf.ref,
+          af = nf.constructor[Symbol.metadata],
+          df = nf[Ef];
+        this._touchAncestorsOf(bf);
+        let sf = this.changes.get(df);
+        if (void 0 === sf && (sf = new Map, this.changes.set(df, sf)), tf === Cb) {
+          const ff = bf.parent;
+          if (ff && !pt.isValidInstance(ff) && bf.isFiltered) {
+            const tf = Lf.isArray ? bf : bf.parentIndex,
+              If = ff[Ef];
+            let nf = this.changes.get(If);
+            void 0 === nf ? (nf = new Map, this.changes.set(If, nf)) : nf.get(tf) === ef.ADD && this._dropPendingEntries(bf), nf.set(tf, ef.DELETE), this._recursiveDeleteVisibleChangeTree(bf)
+          } else af?.[Yf]?.forEach((ff => this._removeViewField(bf, sf, ff)))
         } else {
-          const rr = Rr?.[wr];
-          if (void 0 !== rr)
-            for (let or = Wr; or > 0; or &= or - 1) rr[or & -or]?.forEach((rr => this._removeViewField(mr, Xr, rr)))
+          const ff = af?.[Af];
+          if (void 0 !== ff)
+            for (let If = tf; If > 0; If &= If - 1) ff[If & -If]?.forEach((ff => this._removeViewField(bf, sf, ff)))
         }
-        return void 0 === Wr ? this.removeAllTagsOnTree(mr) : this.removeTag(mr, Wr), this
+        return void 0 === tf ? this.removeAllTagsOnTree(bf) : this.removeTag(bf, tf), this
       }
-      has(rr) {
-        return this.isVisible(rr[Nr])
+      has(ff) {
+        return this.isVisible(ff[of])
       }
-      hasTag(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Um;
-        return this.hasTagOnTree(rr[Nr], Wr)
+      hasTag(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cb;
+        return this.hasTagOnTree(ff[of], tf)
       }
-      subscribe(rr, Wr) {
-        const or = rr?.[Nr];
-        if (!or) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${tm(rr)}`), this;
-        if (void 0 === this._root && void 0 !== or.root && this._bindRoot(or.root), void 0 !== Wr)
-          if (or.isStreamCollection) {
-            const or = CW(rr);
-            null === Wr ? or.priorityByView?.delete(this.id) : (or.priorityByView ??= new Map).set(this.id, Wr)
+      subscribe(ff, tf) {
+        const If = ff?.[of];
+        if (!If) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${mb(ff)}`), this;
+        if (void 0 === this._root && void 0 !== If.root && this._bindRoot(If.root), void 0 !== tf)
+          if (If.isStreamCollection) {
+            const If = Yt(ff);
+            null === tf ? If.priorityByView?.delete(this.id) : (If.priorityByView ??= new Map).set(this.id, tf)
           } else {
-            const Wr = rr?.constructor?.name ?? "collection",
-              mr = or.parent;
-            if (void 0 === mr) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${Wr} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const tf = ff?.constructor?.name ?? "collection",
+              bf = If.parent;
+            if (void 0 === bf) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${tf} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const rr = mr?.constructor?.[Symbol.metadata]?.[or.parentIndex]?.name,
-                xr = rr ? `${mr.constructor.name}#${rr}` : Wr;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${xr} is a ${Wr}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const ff = bf?.constructor?.[Symbol.metadata]?.[If.parentIndex]?.name,
+                ef = ff ? `${bf.constructor.name}#${ff}` : tf;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${ef} is a ${tf}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(or)) return this;
-        const mr = void 0 !== or.parent && !this.isVisible(or);
-        if (mr ? (this.addParentOf(or, Um), this._add(rr, Um, !1, !1)) : this.markVisible(or), this._setSubscribed(or), or.isStreamCollection) {
-          const Wr = rr;
-          or.forEachChild(((rr, or) => {
-            kW(Wr, this.id, or)
+          } if (this.isSubscribed(If)) return this;
+        const bf = void 0 !== If.parent && !this.isVisible(If);
+        if (bf ? (this.addParentOf(If, Cb), this._add(ff, Cb, !1, !1)) : this.markVisible(If), this._setSubscribed(If), If.isStreamCollection) {
+          const tf = ff;
+          If.forEachChild(((ff, If) => {
+            Rt(tf, this.id, If)
           }))
-        } else mr || or.forEachChild((rr => {
-          this.markVisible(rr)
+        } else bf || If.forEachChild((ff => {
+          this.markVisible(ff)
         }));
         return this
       }
-      unsubscribe(rr) {
-        const Wr = rr?.[Nr];
-        if (!Wr) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${tm(rr)}`), this;
-        if (!this.isSubscribed(Wr)) return this;
-        this._clearSubscribed(Wr);
-        const or = Wr.ref[dr];
-        if (Wr.isStreamCollection) {
-          const Wr = rr._stream;
-          if (void 0 !== Wr) {
-            Wr.pendingByView.get(this.id)?.clear();
-            const rr = Wr.sentByView.get(this.id);
-            if (void 0 !== rr && rr.size > 0) {
-              let Wr = this.changes.get(or);
-              void 0 === Wr && (Wr = new Map, this.changes.set(or, Wr));
-              for (const or of rr) Wr.set(or, xr.DELETE);
-              rr.clear()
+      unsubscribe(ff) {
+        const tf = ff?.[of];
+        if (!tf) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${mb(ff)}`), this;
+        if (!this.isSubscribed(tf)) return this;
+        this._clearSubscribed(tf);
+        const If = tf.ref[Ef];
+        if (tf.isStreamCollection) {
+          const tf = ff._stream;
+          if (void 0 !== tf) {
+            tf.pendingByView.get(this.id)?.clear();
+            const ff = tf.sentByView.get(this.id);
+            if (void 0 !== ff && ff.size > 0) {
+              let tf = this.changes.get(If);
+              void 0 === tf && (tf = new Map, this.changes.set(If, tf));
+              for (const If of ff) tf.set(If, ef.DELETE);
+              ff.clear()
             }
           }
         } else {
-          const rr = Wr.isArray;
-          let mr = this.changes.get(or);
-          Wr.forEachChild(((Wr, Vr) => {
-            void 0 === mr && (mr = new Map, this.changes.set(or, mr)), mr.set(rr ? Wr : Vr, xr.DELETE), this.unmarkVisible(Wr)
+          const ff = tf.isArray;
+          let bf = this.changes.get(If);
+          tf.forEachChild(((tf, Lf) => {
+            void 0 === bf && (bf = new Map, this.changes.set(If, bf)), bf.set(ff ? tf : Lf, ef.DELETE), this.unmarkVisible(tf)
           }))
         }
-        return this.unmarkVisible(Wr), this
+        return this.unmarkVisible(tf), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let rr = 0, Wr = this.items.length; rr < Wr; rr++) this.remove(this.items[rr], Um, !0);
+        for (let ff = 0, tf = this.items.length; ff < tf; ff++) this.remove(this.items[ff], Cb, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(rr) {
-        let Wr = this.isVisible(rr);
-        if (!Wr && rr.isVisibilitySharedWithParent)
-          if (this.isVisible(rr.parent[Nr])) this.markVisible(rr), Wr = !0;
+      isChangeTreeVisible(ff) {
+        let tf = this.isVisible(ff);
+        if (!tf && ff.isVisibilitySharedWithParent)
+          if (this.isVisible(ff.parent[of])) this.markVisible(ff), tf = !0;
           else
-            for (let or = rr.extraParents; void 0 !== or; or = or.next) {
-              const mr = or.ref[Nr];
-              if (mr.isFiltered && this.isVisible(mr)) {
-                this.markVisible(rr), Wr = !0;
+            for (let If = ff.extraParents; void 0 !== If; If = If.next) {
+              const bf = If.ref[of];
+              if (bf.isFiltered && this.isVisible(bf)) {
+                this.markVisible(ff), tf = !0;
                 break
               }
             }
-        return Wr
+        return tf
       }
-      _recursiveDeleteVisibleChangeTree(rr) {
-        rr.forEachChild((rr => {
-          this.unmarkVisible(rr), this._recursiveDeleteVisibleChangeTree(rr)
+      _recursiveDeleteVisibleChangeTree(ff) {
+        ff.forEachChild((ff => {
+          this.unmarkVisible(ff), this._recursiveDeleteVisibleChangeTree(ff)
         }))
       }
-      _dropPendingEntries(rr) {
-        this.changes.delete(rr.ref[dr]), rr.forEachChild((rr => this._dropPendingEntries(rr)))
+      _dropPendingEntries(ff) {
+        this.changes.delete(ff.ref[Ef]), ff.forEachChild((ff => this._dropPendingEntries(ff)))
       }
-      _removeViewField(rr, Wr, or) {
-        const mr = Wr.get(or) === xr.ADD;
-        Wr.set(or, xr.DELETE);
-        const Vr = rr.ref[rr.encDescriptor.names[or]],
-          Zr = Vr?.[Nr];
-        Zr && (this.unmarkVisible(Zr), this._recursiveDeleteVisibleChangeTree(Zr), mr && this._dropPendingEntries(Zr))
+      _removeViewField(ff, tf, If) {
+        const bf = tf.get(If) === ef.ADD;
+        tf.set(If, ef.DELETE);
+        const Lf = ff.ref[ff.encDescriptor.names[If]],
+          nf = Lf?.[of];
+        nf && (this.unmarkVisible(nf), this._recursiveDeleteVisibleChangeTree(nf), bf && this._dropPendingEntries(nf))
       }
     }
 
-    function Im(rr) {
-      rr.structSwitchEmitted || (rr.shouldEmitSwitch && (rr.buffer[rr.it.offset++] = 255, WW.number(rr.buffer, rr.ref[dr], rr.it)), rr.structSwitchEmitted = !0)
+    function vb(ff) {
+      ff.structSwitchEmitted || (ff.shouldEmitSwitch && (ff.buffer[ff.it.offset++] = 255, bt.number(ff.buffer, ff.ref[Ef], ff.it)), ff.structSwitchEmitted = !0)
     }
 
-    function Mm(rr, Wr) {
-      Hm(rr, Wr, xr.ADD)
+    function Nb(ff, tf) {
+      xb(ff, tf, ef.ADD)
     }
 
-    function Jm(rr, Wr) {
-      if (Wr._fullSyncGen === rr.gen) return;
-      Wr._fullSyncGen = rr.gen;
-      if (!rr.hasView || rr.view.isChangeTreeVisible(Wr)) {
-        const or = Wr.encDescriptor;
-        rr.changeTree = Wr, rr.ref = Wr.ref, rr.encoder = or.encoder, rr.filter = or.filter, rr.metadata = or.metadata, rr.treeIsFiltered = Wr.isFiltered, rr.isSchema = or.isSchema, rr.filterBitmask = or.filterBitmask, rr.tags = or.tags, rr.structSwitchEmitted = !1, rr.shouldEmitSwitch = rr.hasView || rr.it.offset > rr.initialOffset || Wr !== rr.rootChangeTree, Wr.isArray && Wr.collDirty.size > 0 && (Wr.flags |= 512), xo(Wr, rr, Mm)
+    function Gb(ff, tf) {
+      if (tf._fullSyncGen === ff.gen) return;
+      tf._fullSyncGen = ff.gen;
+      if (!ff.hasView || ff.view.isChangeTreeVisible(tf)) {
+        const If = tf.encDescriptor;
+        ff.changeTree = tf, ff.ref = tf.ref, ff.encoder = If.encoder, ff.filter = If.filter, ff.metadata = If.metadata, ff.treeIsFiltered = tf.isFiltered, ff.isSchema = If.isSchema, ff.filterBitmask = If.filterBitmask, ff.tags = If.tags, ff.structSwitchEmitted = !1, ff.shouldEmitSwitch = ff.hasView || ff.it.offset > ff.initialOffset || tf !== ff.rootChangeTree, tf.isArray && tf.collDirty.size > 0 && (tf.flags |= 512), EI(tf, ff, Nb)
       }
-      Do(Wr, rr, qm)
+      JI(tf, ff, Zb)
     }
 
-    function qm(rr, Wr, or) {
-      Jm(rr, Wr)
+    function Zb(ff, tf, If) {
+      Gb(ff, tf)
     }
 
-    function Hm(rr, Wr, or) {
-      if (Wr < 0) {
-        if (rr.treeIsFiltered !== rr.emitFiltered) return;
-        return Im(rr), void(rr.buffer[rr.it.offset++] = 255 & Math.abs(Wr))
+    function xb(ff, tf, If) {
+      if (tf < 0) {
+        if (ff.treeIsFiltered !== ff.emitFiltered) return;
+        return vb(ff), void(ff.buffer[ff.it.offset++] = 255 & Math.abs(tf))
       }
-      if ((rr.isSchema ? rr.treeIsFiltered || (Wr < 32 ? 0 !== (rr.filterBitmask & 1 << Wr) : void 0 !== rr.tags[Wr]) : rr.treeIsFiltered) !== rr.emitFiltered) return;
-      const mr = rr.isEncodeAll ? xr.ADD : or;
-      void 0 !== mr && (void 0 === rr.filter || rr.filter(rr.ref, Wr, rr.view)) && (Im(rr), rr.encoder(rr.self, rr.buffer, rr.changeTree, Wr, mr, rr.it, rr.isEncodeAll, rr.hasView, rr.metadata))
+      if ((ff.isSchema ? ff.treeIsFiltered || (tf < 32 ? 0 !== (ff.filterBitmask & 1 << tf) : void 0 !== ff.tags[tf]) : ff.treeIsFiltered) !== ff.emitFiltered) return;
+      const bf = ff.isEncodeAll ? ef.ADD : If;
+      void 0 !== bf && (void 0 === ff.filter || ff.filter(ff.ref, tf, ff.view)) && (vb(ff), ff.encoder(ff.self, ff.buffer, ff.changeTree, tf, bf, ff.it, ff.isEncodeAll, ff.hasView, ff.metadata))
     }
 
-    function um(rr, Wr) {
-      const or = new Uint8Array(rr.length + Wr.length);
-      return or.set(rr, 0), or.set(Wr, rr.length), or
+    function ib(ff, tf) {
+      const If = new Uint8Array(ff.length + tf.length);
+      return If.set(ff, 0), If.set(tf, ff.length), If
     }
-    class Tm {
+    class Mb {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(Tm.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(Mb.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(rr, Wr) {
-        this.context = vW.cache(rr.constructor), this.root = Wr ?? new hm(this.context), this.setState(rr)
+      constructor(ff, tf) {
+        this.context = Zt.cache(ff.constructor), this.root = tf ?? new jb(this.context), this.setState(ff)
       }
-      setState(rr) {
-        this.state = rr, this.state[Nr].setRoot(this.root)
+      setState(ff) {
+        this.state = ff, this.state[of].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6306,271 +6305,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          Wr = arguments.length > 1 ? arguments[1] : void 0,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rr.offset;
-        return this._encodeChannel(rr, Wr, or, mr, !1)
+          tf = arguments.length > 1 ? arguments[1] : void 0,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ff.offset;
+        return this._encodeChannel(ff, tf, If, bf, !1)
       }
       encodeUnreliable() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          Wr = arguments.length > 1 ? arguments[1] : void 0,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rr.offset;
-        return this._encodeChannel(rr, Wr, or, mr, !0)
+          tf = arguments.length > 1 ? arguments[1] : void 0,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ff.offset;
+        return this._encodeChannel(ff, tf, If, bf, !0)
       }
-      _encodeChannel(rr, Wr, or, mr, xr) {
-        this.root.pendingFilterRefresh.length > 0 && Zo(this.root);
-        const Vr = void 0 !== Wr,
-          Zr = this.state[Nr],
-          dr = this._encodeCtx;
-        dr.self = this, dr.buffer = or, dr.it = rr, dr.view = Wr, dr.isEncodeAll = !1, dr.hasView = Vr, dr.emitFiltered = Vr;
-        let Rr = xr ? this.root.unreliableChanges : this.root.changes;
-        for (; Rr = Rr.next;) {
-          const or = Rr.changeTree;
-          if (Vr && !Wr.isChangeTreeVisible(or)) continue;
-          const gr = xr ? or.unreliableRecorder : or;
-          if (!gr || !gr.has()) continue;
-          const Xr = or.encDescriptor;
-          dr.changeTree = or, dr.ref = or.ref, dr.encoder = Xr.encoder, dr.filter = Xr.filter, dr.metadata = Xr.metadata, dr.treeIsFiltered = or.isFiltered, dr.isSchema = Xr.isSchema, dr.filterBitmask = Xr.filterBitmask, dr.tags = Xr.tags, dr.structSwitchEmitted = !1, dr.isRootTree = or === Zr, dr.shouldEmitSwitch = Vr || rr.offset > mr || !dr.isRootTree, gr.forEachWithCtx(dr, Hm)
+      _encodeChannel(ff, tf, If, bf, ef) {
+        this.root.pendingFilterRefresh.length > 0 && dI(this.root);
+        const Lf = void 0 !== tf,
+          nf = this.state[of],
+          Ef = this._encodeCtx;
+        Ef.self = this, Ef.buffer = If, Ef.it = ff, Ef.view = tf, Ef.isEncodeAll = !1, Ef.hasView = Lf, Ef.emitFiltered = Lf;
+        let af = ef ? this.root.unreliableChanges : this.root.changes;
+        for (; af = af.next;) {
+          const If = af.changeTree;
+          if (Lf && !tf.isChangeTreeVisible(If)) continue;
+          const df = ef ? If.unreliableRecorder : If;
+          if (!df || !df.has()) continue;
+          const sf = If.encDescriptor;
+          Ef.changeTree = If, Ef.ref = If.ref, Ef.encoder = sf.encoder, Ef.filter = sf.filter, Ef.metadata = sf.metadata, Ef.treeIsFiltered = If.isFiltered, Ef.isSchema = sf.isSchema, Ef.filterBitmask = sf.filterBitmask, Ef.tags = sf.tags, Ef.structSwitchEmitted = !1, Ef.isRootTree = If === nf, Ef.shouldEmitSwitch = Lf || ff.offset > bf || !Ef.isRootTree, df.forEachWithCtx(Ef, xb)
         }
-        return xr || Vr || !this._isStreamBroadcastMode || this._emitStreamBroadcast(or, rr), rr.offset > or.byteLength ? (or = this._resizeBuffer(or, rr.offset), rr.offset = mr, this._encodeChannel(rr, Wr, or, mr, xr)) : or.subarray(0, rr.offset)
+        return ef || Lf || !this._isStreamBroadcastMode || this._emitStreamBroadcast(If, ff), ff.offset > If.byteLength ? (If = this._resizeBuffer(If, ff.offset), ff.offset = bf, this._encodeChannel(ff, tf, If, bf, ef)) : If.subarray(0, ff.offset)
       }
-      encodeFullSync(rr, Wr, or, mr) {
-        let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : rr.offset;
-        this.root.pendingFilterRefresh.length > 0 && Zo(this.root);
-        const Vr = void 0 !== mr,
-          Zr = this.state[Nr],
-          dr = this._encodeCtx;
-        return dr.self = this, dr.buffer = Wr, dr.it = rr, dr.view = mr, dr.isEncodeAll = !0, dr.hasView = Vr, dr.emitFiltered = or, dr.gen = ++this._fullSyncGen, dr.initialOffset = xr, dr.rootChangeTree = Zr, Jm(dr, Zr), rr.offset > Wr.byteLength ? (Wr = this._resizeBuffer(Wr, rr.offset), rr.offset = xr, this.encodeFullSync(rr, Wr, or, mr, xr)) : Wr.subarray(0, rr.offset)
+      encodeFullSync(ff, tf, If, bf) {
+        let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ff.offset;
+        this.root.pendingFilterRefresh.length > 0 && dI(this.root);
+        const Lf = void 0 !== bf,
+          nf = this.state[of],
+          Ef = this._encodeCtx;
+        return Ef.self = this, Ef.buffer = tf, Ef.it = ff, Ef.view = bf, Ef.isEncodeAll = !0, Ef.hasView = Lf, Ef.emitFiltered = If, Ef.gen = ++this._fullSyncGen, Ef.initialOffset = ef, Ef.rootChangeTree = nf, Gb(Ef, nf), ff.offset > tf.byteLength ? (tf = this._resizeBuffer(tf, ff.offset), ff.offset = ef, this.encodeFullSync(ff, tf, If, bf, ef)) : tf.subarray(0, ff.offset)
       }
-      _resizeBuffer(rr, Wr) {
-        const or = Math.ceil(Wr / Tm.BUFFER_SIZE) * Tm.BUFFER_SIZE,
-          mr = new Uint8Array(or);
-        return mr.set(rr), rr === this.sharedBuffer && (this.sharedBuffer = mr), mr
+      _resizeBuffer(ff, tf) {
+        const If = Math.ceil(tf / Mb.BUFFER_SIZE) * Mb.BUFFER_SIZE,
+          bf = new Uint8Array(If);
+        return bf.set(ff), ff === this.sharedBuffer && (this.sharedBuffer = bf), bf
       }
       encodeAll() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(rr, Wr, !1)
+          tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(ff, tf, !1)
       }
-      encodeAllView(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const xr = or.offset;
-        return mr = this.encodeFullSync(or, mr, !0, rr, xr), um(mr.subarray(0, Wr), mr.subarray(xr, or.offset))
+      encodeAllView(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const ef = If.offset;
+        return bf = this.encodeFullSync(If, bf, !0, ff, ef), ib(bf.subarray(0, tf), bf.subarray(ef, If.offset))
       }
-      ensureCapacity(rr, Wr) {
-        if (Wr + Tm.BUFFER_SIZE <= rr.byteLength) return rr;
-        const or = Math.ceil((Wr + Tm.BUFFER_SIZE) / Tm.BUFFER_SIZE) * Tm.BUFFER_SIZE,
-          mr = new Uint8Array(or);
-        return mr.set(rr.subarray(0, Wr)), rr === this.sharedBuffer && (this.sharedBuffer = mr), mr
+      ensureCapacity(ff, tf) {
+        if (tf + Mb.BUFFER_SIZE <= ff.byteLength) return ff;
+        const If = Math.ceil((tf + Mb.BUFFER_SIZE) / Mb.BUFFER_SIZE) * Mb.BUFFER_SIZE,
+          bf = new Uint8Array(If);
+        return bf.set(ff.subarray(0, tf)), ff === this.sharedBuffer && (this.sharedBuffer = bf), bf
       }
-      encodeView(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          Vr = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const Zr = or.offset;
-        this._emitStreamPriority(rr);
-        for (const Rr of rr.changes.keys()) {
-          const Wr = rr.changes.get(Rr),
-            Vr = this.root.changeTrees[Rr];
-          if (void 0 === Vr) {
-            rr.changes.delete(Rr);
+      encodeView(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          Lf = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const nf = If.offset;
+        this._emitStreamPriority(ff);
+        for (const af of ff.changes.keys()) {
+          const tf = ff.changes.get(af),
+            Lf = this.root.changeTrees[af];
+          if (void 0 === Lf) {
+            ff.changes.delete(af);
             continue
           }
-          if (0 === Wr.size) continue;
-          const Zr = Vr.encDescriptor,
-            gr = Zr.encoder,
-            Xr = Zr.metadata,
-            nr = Vr.ref,
-            Er = Vr.refTarget;
-          mr = this.ensureCapacity(mr, or.offset), mr[or.offset++] = 255, WW.number(mr, nr[dr], or);
-          for (const [Rr, Br] of Wr) {
-            let Wr;
-            if (-1 === Rr) {
-              const rr = Er.tmpItems,
-                Wr = Er.deletedIndexes;
-              for (let Zr = 0; Zr < rr.length; Zr++) void 0 !== rr[Zr] && !0 !== Wr[Zr] && gr(this, mr, Vr, Zr, xr.ADD, or, !1, !0, Xr);
+          if (0 === tf.size) continue;
+          const nf = Lf.encDescriptor,
+            df = nf.encoder,
+            sf = nf.metadata,
+            Df = Lf.ref,
+            uf = Lf.refTarget;
+          bf = this.ensureCapacity(bf, If.offset), bf[If.offset++] = 255, bt.number(bf, Df[Ef], If);
+          for (const [af, Xf] of tf) {
+            let tf;
+            if (-1 === af) {
+              const ff = uf.tmpItems,
+                tf = uf.deletedIndexes;
+              for (let nf = 0; nf < ff.length; nf++) void 0 !== ff[nf] && !0 !== tf[nf] && df(this, bf, Lf, nf, ef.ADD, If, !1, !0, sf);
               continue
             }
-            if ("number" === typeof Rr) Wr = Rr;
+            if ("number" === typeof af) tf = af;
             else {
-              const or = Rr.indexInParent(nr);
-              if (void 0 === or) continue;
-              if (Wr = or, Br === xr.ADD && Vr.getChange(Wr) === xr.DELETE) {
-                rr.changes.delete(Rr.ref[dr]);
+              const If = af.indexInParent(Df);
+              if (void 0 === If) continue;
+              if (tf = If, Xf === ef.ADD && Lf.getChange(tf) === ef.DELETE) {
+                ff.changes.delete(af.ref[Ef]);
                 continue
               }
             }
-            gr(this, mr, Vr, Wr, void 0 !== Er[Sr](Wr) && Br || xr.DELETE, or, !1, !0, Xr)
+            df(this, bf, Lf, tf, void 0 !== uf[zf](tf) && Xf || ef.DELETE, If, !1, !0, sf)
           }
         }
-        return rr.changes.clear(), mr = this.encode(or, rr, mr), Vr ? um(mr.subarray(0, Wr), mr.subarray(Zr, or.offset)) : mr.subarray(Zr, or.offset)
+        return ff.changes.clear(), bf = this.encode(If, ff, bf), Lf ? ib(bf.subarray(0, tf), bf.subarray(nf, If.offset)) : bf.subarray(nf, If.offset)
       }
-      encodeUnreliableView(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const xr = or.offset;
-        return mr = this.encodeUnreliable(or, rr, mr, xr), um(mr.subarray(0, Wr), mr.subarray(xr, or.offset))
+      encodeUnreliableView(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const ef = If.offset;
+        return bf = this.encodeUnreliable(If, ff, bf, ef), ib(bf.subarray(0, tf), bf.subarray(ef, If.offset))
       }
-      _emitStreamBroadcast(rr, Wr) {
-        const or = this.root.streamTrees;
-        for (const mr of or) {
-          const or = mr,
-            Vr = or[Nr],
-            Zr = or[dr];
-          if (void 0 === Zr) continue;
-          const Rr = or._stream,
-            gr = Rr.broadcastDeletes,
-            Xr = Rr.broadcastPending,
-            nr = Rr.sentBroadcast,
-            Er = gr.size > 0,
-            Br = Xr.size > 0,
-            Ur = Vr.encDescriptor,
-            zr = Ur.encoder,
-            Dr = Ur.metadata;
-          if (Er || Br) {
-            if (rr[Wr.offset++] = 255, WW.number(rr, Zr, Wr), Er) {
-              for (const or of gr) zr(this, rr, Vr, or, xr.DELETE, Wr, !1, !1, Dr);
-              gr.clear()
+      _emitStreamBroadcast(ff, tf) {
+        const If = this.root.streamTrees;
+        for (const bf of If) {
+          const If = bf,
+            Lf = If[of],
+            nf = If[Ef];
+          if (void 0 === nf) continue;
+          const af = If._stream,
+            df = af.broadcastDeletes,
+            sf = af.broadcastPending,
+            Df = af.sentBroadcast,
+            uf = df.size > 0,
+            Xf = sf.size > 0,
+            Cf = Lf.encDescriptor,
+            wf = Cf.encoder,
+            Uf = Cf.metadata;
+          if (uf || Xf) {
+            if (ff[tf.offset++] = 255, bt.number(ff, nf, tf), uf) {
+              for (const If of df) wf(this, ff, Lf, If, ef.DELETE, tf, !1, !1, Uf);
+              df.clear()
             }
-            const mr = Rr.maxPerTick,
-              Br = [];
-            let Ur = 0;
-            const pr = [];
-            for (const Zr of Xr) {
-              if (Ur >= mr) break;
-              const dr = or[Sr](Zr);
-              void 0 !== dr ? (zr(this, rr, Vr, Zr, xr.ADD, Wr, !1, !1, Dr), nr.add(Zr), Br.push(dr), pr.push(Zr), Ur++) : pr.push(Zr)
+            const bf = af.maxPerTick,
+              Xf = [];
+            let Cf = 0;
+            const Jf = [];
+            for (const nf of sf) {
+              if (Cf >= bf) break;
+              const Ef = If[zf](nf);
+              void 0 !== Ef ? (wf(this, ff, Lf, nf, ef.ADD, tf, !1, !1, Uf), Df.add(nf), Xf.push(Ef), Jf.push(nf), Cf++) : Jf.push(nf)
             }
-            for (const rr of pr) Xr.delete(rr);
-            for (const or of Br) {
-              const mr = or[Nr];
-              if (void 0 === mr) continue;
-              const Vr = or[dr];
-              if (void 0 === Vr) continue;
-              rr[Wr.offset++] = 255, WW.number(rr, Vr, Wr);
-              const Zr = mr.encDescriptor,
-                Rr = Zr.encoder,
-                gr = Zr.metadata;
-              mr.forEachLive((or => {
-                YW.hasUnreliableAtIndex(gr, or) || Rr(this, rr, mr, or, xr.ADD, Wr, !1, !1, gr)
+            for (const ff of Jf) sf.delete(ff);
+            for (const If of Xf) {
+              const bf = If[of];
+              if (void 0 === bf) continue;
+              const Lf = If[Ef];
+              if (void 0 === Lf) continue;
+              ff[tf.offset++] = 255, bt.number(ff, Lf, tf);
+              const nf = bf.encDescriptor,
+                af = nf.encoder,
+                df = nf.metadata;
+              bf.forEachLive((If => {
+                pt.hasUnreliableAtIndex(df, If) || af(this, ff, bf, If, ef.ADD, tf, !1, !1, df)
               }))
             }
           }
-          for (const mr of nr) {
-            const xr = or[Sr](mr);
-            if (void 0 === xr) continue;
-            const Vr = xr[Nr];
-            if (void 0 === Vr || !Vr.has()) continue;
-            const Zr = xr[dr];
-            if (void 0 === Zr) continue;
-            rr[Wr.offset++] = 255, WW.number(rr, Zr, Wr);
-            const Rr = Vr.encDescriptor,
-              gr = Rr.encoder,
-              Xr = Rr.metadata;
-            Vr.forEach(((or, mr) => {
-              or < 0 || YW.hasUnreliableAtIndex(Xr, or) || gr(this, rr, Vr, or, mr, Wr, !1, !1, Xr)
+          for (const bf of Df) {
+            const ef = If[zf](bf);
+            if (void 0 === ef) continue;
+            const Lf = ef[of];
+            if (void 0 === Lf || !Lf.has()) continue;
+            const nf = ef[Ef];
+            if (void 0 === nf) continue;
+            ff[tf.offset++] = 255, bt.number(ff, nf, tf);
+            const af = Lf.encDescriptor,
+              df = af.encoder,
+              sf = af.metadata;
+            Lf.forEach(((If, bf) => {
+              If < 0 || pt.hasUnreliableAtIndex(sf, If) || df(this, ff, Lf, If, bf, tf, !1, !1, sf)
             }))
           }
         }
       }
-      _emitStreamPriority(rr) {
-        const Wr = this.root.streamTrees;
-        if (0 === Wr.size) return;
-        const or = rr.id;
-        for (const mr of Wr) {
-          const Wr = mr,
-            Vr = Wr._stream,
-            Zr = Vr.pendingByView.get(or);
-          if (void 0 === Zr || 0 === Zr.size) continue;
-          const Rr = Vr.priorityByView?.get(or),
-            gr = void 0 !== Rr,
-            Xr = Vr.priority,
-            nr = Vr.maxPerTick,
-            Er = [],
-            Br = [];
-          if (gr || void 0 !== Xr) {
-            const or = [],
-              mr = [];
-            let xr = 0;
-            for (const Vr of Zr) {
-              const Zr = Wr[Sr](Vr);
-              if (void 0 === Zr) {
-                Br.push(Vr);
+      _emitStreamPriority(ff) {
+        const tf = this.root.streamTrees;
+        if (0 === tf.size) return;
+        const If = ff.id;
+        for (const bf of tf) {
+          const tf = bf,
+            Lf = tf._stream,
+            nf = Lf.pendingByView.get(If);
+          if (void 0 === nf || 0 === nf.size) continue;
+          const af = Lf.priorityByView?.get(If),
+            df = void 0 !== af,
+            sf = Lf.priority,
+            Df = Lf.maxPerTick,
+            uf = [],
+            Xf = [];
+          if (df || void 0 !== sf) {
+            const If = [],
+              bf = [];
+            let ef = 0;
+            for (const Lf of nf) {
+              const nf = tf[zf](Lf);
+              if (void 0 === nf) {
+                Xf.push(Lf);
                 continue
               }
-              const dr = gr ? Rr(Zr) : Xr(rr, Zr);
-              if (xr < nr) {
-                let rr = xr++;
-                for (; rr > 0 && mr[rr - 1] < dr;) mr[rr] = mr[rr - 1], or[rr] = or[rr - 1], rr--;
-                mr[rr] = dr, or[rr] = Vr
-              } else if (dr > mr[nr - 1]) {
-                let rr = nr - 1;
-                for (; rr > 0 && mr[rr - 1] < dr;) mr[rr] = mr[rr - 1], or[rr] = or[rr - 1], rr--;
-                mr[rr] = dr, or[rr] = Vr
+              const Ef = df ? af(nf) : sf(ff, nf);
+              if (ef < Df) {
+                let ff = ef++;
+                for (; ff > 0 && bf[ff - 1] < Ef;) bf[ff] = bf[ff - 1], If[ff] = If[ff - 1], ff--;
+                bf[ff] = Ef, If[ff] = Lf
+              } else if (Ef > bf[Df - 1]) {
+                let ff = Df - 1;
+                for (; ff > 0 && bf[ff - 1] < Ef;) bf[ff] = bf[ff - 1], If[ff] = If[ff - 1], ff--;
+                bf[ff] = Ef, If[ff] = Lf
               }
             }
-            for (let rr = 0; rr < xr; rr++) Er.push(or[rr])
+            for (let ff = 0; ff < ef; ff++) uf.push(If[ff])
           } else
-            for (const rr of Zr) {
-              if (Er.length >= nr) break;
-              Er.push(rr)
+            for (const ff of nf) {
+              if (uf.length >= Df) break;
+              uf.push(ff)
             }
-          for (const rr of Br) Zr.delete(rr);
-          const Ur = Er.length;
-          let zr = Vr.sentByView.get(or);
-          void 0 === zr && (zr = new Set, Vr.sentByView.set(or, zr));
-          for (let or = 0; or < Ur; or++) {
-            const mr = Er[or],
-              Vr = Wr[Sr](mr);
-            if (void 0 === Vr) {
-              Zr.delete(mr);
+          for (const ff of Xf) nf.delete(ff);
+          const Cf = uf.length;
+          let wf = Lf.sentByView.get(If);
+          void 0 === wf && (wf = new Set, Lf.sentByView.set(If, wf));
+          for (let If = 0; If < Cf; If++) {
+            const bf = uf[If],
+              Lf = tf[zf](bf);
+            if (void 0 === Lf) {
+              nf.delete(bf);
               continue
             }
-            rr._addImmediate(Vr);
-            const Rr = Vr[Nr];
-            if (void 0 !== Rr) {
-              const Wr = Vr[dr];
-              let or = rr.changes.get(Wr);
-              void 0 === or && (or = new Map, rr.changes.set(Wr, or));
-              const mr = Rr.metadata;
-              Rr.forEachLive((rr => {
-                YW.hasUnreliableAtIndex(mr, rr) || or.set(rr, xr.ADD)
+            ff._addImmediate(Lf);
+            const af = Lf[of];
+            if (void 0 !== af) {
+              const tf = Lf[Ef];
+              let If = ff.changes.get(tf);
+              void 0 === If && (If = new Map, ff.changes.set(tf, If));
+              const bf = af.metadata;
+              af.forEachLive((ff => {
+                pt.hasUnreliableAtIndex(bf, ff) || If.set(ff, ef.ADD)
               }))
             }
-            Zr.delete(mr), zr.add(mr)
+            nf.delete(bf), wf.add(bf)
           }
         }
       }
       discardChanges() {
-        const rr = this.root.changes;
-        let Wr = rr.next;
-        const or = this.root;
-        for (; Wr;) {
-          const rr = Wr.next;
-          Wr.changeTree.endEncode(), or.releaseNode(Wr), Wr = rr
+        const ff = this.root.changes;
+        let tf = ff.next;
+        const If = this.root;
+        for (; tf;) {
+          const ff = tf.next;
+          tf.changeTree.endEncode(), If.releaseNode(tf), tf = ff
         }
-        rr.next = void 0, rr.tail = void 0
+        ff.next = void 0, ff.tail = void 0
       }
       discardUnreliableChanges() {
-        const rr = this.root.unreliableChanges;
-        let Wr = rr.next;
-        const or = this.root;
-        for (; Wr;) {
-          const rr = Wr.next;
-          Wr.changeTree.endEncodeUnreliable(), or.releaseNode(Wr), Wr = rr
+        const ff = this.root.unreliableChanges;
+        let tf = ff.next;
+        const If = this.root;
+        for (; tf;) {
+          const ff = tf.next;
+          tf.changeTree.endEncodeUnreliable(), If.releaseNode(tf), tf = ff
         }
-        rr.next = void 0, rr.tail = void 0
+        ff.next = void 0, ff.tail = void 0
       }
-      tryEncodeTypeId(rr, Wr, or, mr) {
-        const xr = this.context.getTypeId(Wr),
-          Vr = this.context.getTypeId(or);
-        void 0 !== Vr ? xr !== Vr && (rr[mr.offset++] = 213, WW.number(rr, Vr, mr)) : console.warn(`@colyseus/schema WARNING: Class "${or.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(ff, tf, If, bf) {
+        const ef = this.context.getTypeId(tf),
+          Lf = this.context.getTypeId(If);
+        void 0 !== Lf ? ef !== Lf && (ff[bf.offset++] = 213, bt.number(ff, Lf, bf)) : console.warn(`@colyseus/schema WARNING: Class "${If.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6579,28 +6578,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const rr = this.root;
-        if (0 === rr.streamTrees.size) return !1;
-        const Wr = 0 === rr.activeViews.size;
-        for (const or of rr.streamTrees)
-          if (Wr ? OW(or) : wW(or, rr)) return !0;
+        const ff = this.root;
+        if (0 === ff.streamTrees.size) return !1;
+        const tf = 0 === ff.activeViews.size;
+        for (const If of ff.streamTrees)
+          if (tf ? jt(If) : Vt(If, ff)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class Ym extends Error {
-      constructor(rr) {
-        super(rr), this.name = "DecodingWarning"
+    class Wb extends Error {
+      constructor(ff) {
+        super(ff), this.name = "DecodingWarning"
       }
     }
-    const sm = {
+    const qb = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class ym {
+    class gb {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6609,1181 +6608,1181 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(rr, Wr) {
-        let or = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(rr, Wr), void 0 === Wr[dr] ? (sm.value = rr, Object.defineProperty(Wr, dr, sm)) : Wr[dr] !== rr && (Wr[dr] = rr), or && (this.refCount[rr] = (this.refCount[rr] || 0) + 1), this.deletedRefs.has(rr) && this.deletedRefs.delete(rr)
+      addRef(ff, tf) {
+        let If = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(ff, tf), void 0 === tf[Ef] ? (qb.value = ff, Object.defineProperty(tf, Ef, qb)) : tf[Ef] !== ff && (tf[Ef] = ff), If && (this.refCount[ff] = (this.refCount[ff] || 0) + 1), this.deletedRefs.has(ff) && this.deletedRefs.delete(ff)
       }
-      removeRef(rr) {
-        const Wr = this.refCount[rr];
-        if (void 0 !== Wr)
-          if (0 !== Wr)(this.refCount[rr] = Wr - 1) <= 0 && this.deletedRefs.add(rr);
+      removeRef(ff) {
+        const tf = this.refCount[ff];
+        if (void 0 !== tf)
+          if (0 !== tf)(this.refCount[ff] = tf - 1) <= 0 && this.deletedRefs.add(ff);
           else try {
-            const Wr = this.refs.get(rr);
-            throw new Ym(`trying to remove refId '${rr}' with 0 refCount (${Wr.constructor.name}: ${JSON.stringify(Wr)})`)
-          } catch (Rx) {
-            console.warn(Rx)
+            const tf = this.refs.get(ff);
+            throw new Wb(`trying to remove refId '${ff}' with 0 refCount (${tf.constructor.name}: ${JSON.stringify(tf)})`)
+          } catch (ae) {
+            console.warn(ae)
           } else try {
-            throw new Ym("trying to remove refId that doesn't exist: " + rr)
-          } catch (Rx) {
-            console.warn(Rx)
+            throw new Wb("trying to remove refId that doesn't exist: " + ff)
+          } catch (ae) {
+            console.warn(ae)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((rr => {
-          if (this.refCount[rr] > 0) return;
-          const Wr = this.refs.get(rr),
-            or = Wr.constructor[Symbol.metadata];
-          if (null != or)
-            for (const mr in or) {
-              const rr = Wr[or[mr].name];
-              if ("object" === typeof rr && rr) {
-                const Wr = rr[dr];
-                void 0 === Wr || this.deletedRefs.has(Wr) || this.removeRef(Wr)
+        this.deletedRefs.forEach((ff => {
+          if (this.refCount[ff] > 0) return;
+          const tf = this.refs.get(ff),
+            If = tf.constructor[Symbol.metadata];
+          if (null != If)
+            for (const bf in If) {
+              const ff = tf[If[bf].name];
+              if ("object" === typeof ff && ff) {
+                const tf = ff[Ef];
+                void 0 === tf || this.deletedRefs.has(tf) || this.removeRef(tf)
               }
-            } else "function" === typeof Wr[Ur] && Array.from(Wr.values()).forEach((rr => {
-              const Wr = rr[dr];
-              void 0 === Wr || this.deletedRefs.has(Wr) || this.removeRef(Wr)
+            } else "function" === typeof tf[Cf] && Array.from(tf.values()).forEach((ff => {
+              const tf = ff[Ef];
+              void 0 === tf || this.deletedRefs.has(tf) || this.removeRef(tf)
             }));
-          this.refs.delete(rr), delete this.refCount[rr], delete this.callbacks[rr]
+          this.refs.delete(ff), delete this.refCount[ff], delete this.callbacks[ff]
         })), this.deletedRefs.clear()
       }
-      addCallback(rr, Wr, or) {
-        if (void 0 === rr) {
-          const rr = "number" === typeof Wr ? xr[Wr] : Wr;
-          throw new Error(`Can't addCallback on '${rr}' (refId is undefined)`)
+      addCallback(ff, tf, If) {
+        if (void 0 === ff) {
+          const ff = "number" === typeof tf ? ef[tf] : tf;
+          throw new Error(`Can't addCallback on '${ff}' (refId is undefined)`)
         }
-        return this.callbacks[rr] || (this.callbacks[rr] = {}), this.callbacks[rr][Wr] || (this.callbacks[rr][Wr] = []), this.callbacks[rr][Wr].push(or), () => this.removeCallback(rr, Wr, or)
+        return this.callbacks[ff] || (this.callbacks[ff] = {}), this.callbacks[ff][tf] || (this.callbacks[ff][tf] = []), this.callbacks[ff][tf].push(If), () => this.removeCallback(ff, tf, If)
       }
-      removeCallback(rr, Wr, or) {
-        const mr = this.callbacks?.[rr]?.[Wr]?.indexOf(or);
-        void 0 !== mr && -1 !== mr && cm(this.callbacks[rr][Wr], mr)
+      removeCallback(ff, tf, If) {
+        const bf = this.callbacks?.[ff]?.[tf]?.indexOf(If);
+        void 0 !== bf && -1 !== bf && Rb(this.callbacks[ff][tf], bf)
       }
     }
-    class im {
+    class pb {
       context;
       state;
       root;
       currentRefId = 0;
-      bJ;
+      fR;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(rr, Wr) {
-        this.setState(rr), this.context = Wr || new vW(rr.constructor)
+      constructor(ff, tf) {
+        this.setState(ff), this.context = tf || new Zt(ff.constructor)
       }
-      setState(rr) {
-        this.state = rr, this.root = new ym, this.root.addRef(0, rr)
+      setState(ff) {
+        this.state = ff, this.root = new gb, this.root.addRef(0, ff)
       }
-      decode(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const xr = void 0 !== this.bJ ? [] : null,
-          Vr = this.root,
-          Zr = rr.byteLength;
-        let dr = or.constructor[Xr];
-        for (this.currentRefId = 0; Wr.offset < Zr;) {
-          if (rr[Wr.offset] == mr) {
-            Wr.offset++, or[Kr]?.();
-            const mr = pW.number(rr, Wr),
-              xr = Vr.refs.get(mr);
-            xr ? (or = xr, dr = or.constructor[Xr], this.currentRefId = mr) : (console.error(`"refId" not found: ${mr}`, {
-              previousRef: or,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const ef = void 0 !== this.fR ? [] : null,
+          Lf = this.root,
+          nf = ff.byteLength;
+        let Ef = If.constructor[sf];
+        for (this.currentRefId = 0; tf.offset < nf;) {
+          if (ff[tf.offset] == bf) {
+            tf.offset++, If[rf]?.();
+            const bf = Tt.number(ff, tf),
+              ef = Lf.refs.get(bf);
+            ef ? (If = ef, Ef = If.constructor[sf], this.currentRefId = bf) : (console.error(`"refId" not found: ${bf}`, {
+              previousRef: If,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(rr, Wr, Zr));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(ff, tf, nf));
             continue
-          } - 1 !== dr(this, rr, Wr, or, xr) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(rr, Wr, Zr))
+          } - 1 !== Ef(this, ff, tf, If, ef) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(ff, tf, nf))
         }
-        return or[Kr]?.(), null !== this.resyncVisited && function(rr, Wr) {
-          rr.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : Jo(rr, rr.state, new Set, Wr)
-        }(this, xr), null !== xr && this.bJ?.(xr), Vr.garbageCollectDeletedRefs(), xr
+        return If[rf]?.(), null !== this.resyncVisited && function(ff, tf) {
+          ff.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : ZI(ff, ff.state, new Set, tf)
+        }(this, ef), null !== ef && this.fR?.(ef), Lf.garbageCollectDeletedRefs(), ef
       }
-      decodeResync(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(rr, Wr)
+          return this.decode(ff, tf)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(rr, Wr, or) {
+      skipCurrentStructure(ff, tf, If) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const xr = {
-          offset: Wr.offset
+        const ef = {
+          offset: tf.offset
         };
-        for (; Wr.offset < or && (rr[Wr.offset] !== mr || (xr.offset = Wr.offset + 1, !this.root.refs.has(pW.number(rr, xr))));) Wr.offset++
+        for (; tf.offset < If && (ff[tf.offset] !== bf || (ef.offset = tf.offset + 1, !this.root.refs.has(Tt.number(ff, ef))));) tf.offset++
       }
-      getInstanceType(rr, Wr, or) {
-        let mr;
-        if (213 === rr[Wr.offset]) {
-          Wr.offset++;
-          const or = pW.number(rr, Wr);
-          mr = this.context.get(or)
+      getInstanceType(ff, tf, If) {
+        let bf;
+        if (213 === ff[tf.offset]) {
+          tf.offset++;
+          const If = Tt.number(ff, tf);
+          bf = this.context.get(If)
         }
-        return mr || or
+        return bf || If
       }
-      createInstanceOfType(rr) {
-        return rr.initializeForDecoder()
+      createInstanceOfType(ff) {
+        return ff.initializeForDecoder()
       }
-      removeChildRefs(rr, Wr) {
-        const or = "string" !== typeof rr[Ur],
-          mr = rr[dr];
-        rr.forEach(((Vr, Zr) => {
-          Wr?.push({
-            ref: rr,
-            refId: mr,
-            op: xr.DELETE,
-            field: Zr,
+      removeChildRefs(ff, tf) {
+        const If = "string" !== typeof ff[Cf],
+          bf = ff[Ef];
+        ff.forEach(((Lf, nf) => {
+          tf?.push({
+            ref: ff,
+            refId: bf,
+            op: ef.DELETE,
+            field: nf,
             value: void 0,
-            previousValue: Vr
-          }), or && this.root.removeRef(Vr[dr])
+            previousValue: Lf
+          }), If && this.root.removeRef(Lf[Ef])
         }))
       }
     }
-    const Pm = fm({
-        min: Nm.float64(),
-        max: Nm.float64(),
-        bits: Nm.uint8(),
-        mode: Nm.uint8()
+    const Fb = Yb({
+        min: ob.float64(),
+        max: ob.float64(),
+        bits: ob.uint8(),
+        mode: ob.uint8()
       }, "QuantizedDescriptor"),
-      jm = fm({
-        name: Nm.string(),
-        type: Nm.string(),
-        referencedType: Nm.number(),
-        childPrimitive: Nm.string(),
-        quantized: Nm.ref(Pm).optional()
+      Hb = Yb({
+        name: ob.string(),
+        type: ob.string(),
+        referencedType: ob.number(),
+        childPrimitive: ob.string(),
+        quantized: ob.ref(Fb).optional()
       }, "ReflectionField"),
-      rx = fm({
-        id: Nm.number(),
-        extendsId: Nm.number(),
-        fields: Nm.array(jm)
+      fe = Yb({
+        id: ob.number(),
+        extendsId: ob.number(),
+        fields: ob.array(Hb)
       }, "ReflectionType"),
-      Wx = fm({
-        types: Nm.array(rx),
-        rootType: Nm.number()
+      te = Yb({
+        types: ob.array(fe),
+        rootType: ob.number()
       }, "Reflection");
 
-    function ox(rr) {
-      const Wr = rr.root,
-        or = Wr.callbacks,
-        mr = new WeakMap;
-      let Vr;
+    function Ie(ff) {
+      const tf = ff.root,
+        If = tf.callbacks,
+        bf = new WeakMap;
+      let Lf;
 
-      function Zr(rr, or) {
-        let gr = or.instance?.constructor[Symbol.metadata] || rr,
-          Xr = or.instance && "function" === typeof or.instance.forEach || rr && !Om.is(rr);
-        if (gr && !Xr) {
-          const rr = function(rr, xr, Zr, Rr) {
-            return Rr && void 0 !== or.instance[xr] && !mr.has(Vr) && Zr(or.instance[xr], void 0), Wr.addCallback(rr[dr], xr, Zr)
+      function nf(ff, If) {
+        let df = If.instance?.constructor[Symbol.metadata] || ff,
+          sf = If.instance && "function" === typeof If.instance.forEach || ff && !Sb.is(ff);
+        if (df && !sf) {
+          const ff = function(ff, ef, nf, af) {
+            return af && void 0 !== If.instance[ef] && !bf.has(Lf) && nf(If.instance[ef], void 0), tf.addCallback(ff[Ef], ef, nf)
           };
           return new Proxy({
-            listen: function(Wr, xr) {
-              let Zr = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (or.instance) return rr(or.instance, Wr, xr, Zr);
+            listen: function(tf, ef) {
+              let nf = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (If.instance) return ff(If.instance, tf, ef, nf);
               {
-                let dr = () => {};
-                return or.onInstanceAvailable(((or, Rr) => {
-                  dr = rr(or, Wr, xr, Zr && Rr && !mr.has(Vr))
-                })), () => dr()
+                let Ef = () => {};
+                return If.onInstanceAvailable(((If, af) => {
+                  Ef = ff(If, tf, ef, nf && af && !bf.has(Lf))
+                })), () => Ef()
               }
             },
-            onChange: function(rr) {
-              return Wr.addCallback(or.instance[dr], xr.REPLACE, rr)
+            onChange: function(ff) {
+              return tf.addCallback(If.instance[Ef], ef.REPLACE, ff)
             },
-            bindTo: function(rr, mr) {
-              return mr || (mr = Object.keys(gr).map((rr => gr[rr].name))), Wr.addCallback(or.instance[dr], xr.REPLACE, (() => {
-                mr.forEach((Wr => rr[Wr] = or.instance[Wr]))
+            bindTo: function(ff, bf) {
+              return bf || (bf = Object.keys(df).map((ff => df[ff].name))), tf.addCallback(If.instance[Ef], ef.REPLACE, (() => {
+                bf.forEach((tf => ff[tf] = If.instance[tf]))
               }))
             }
           }, {
-            get(rr, Wr) {
-              const mr = gr[gr[Wr]];
-              if (mr) {
-                const rr = or.instance?.[Wr],
-                  xr = mr => {
-                    const xr = Rr(or.instance).listen(Wr, ((rr, Wr) => {
-                      mr(rr, !1), xr?.()
+            get(ff, tf) {
+              const bf = df[df[tf]];
+              if (bf) {
+                const ff = If.instance?.[tf],
+                  ef = bf => {
+                    const ef = af(If.instance).listen(tf, ((ff, tf) => {
+                      bf(ff, !1), ef?.()
                     }), !1);
-                    void 0 !== rr?.[dr] && mr(rr, !0)
+                    void 0 !== ff?.[Ef] && bf(ff, !0)
                   };
-                return Zr(mr.type, {
-                  instance: void 0 !== rr?.[dr] && rr,
-                  parentInstance: or.instance,
-                  onInstanceAvailable: xr
+                return nf(bf.type, {
+                  instance: void 0 !== ff?.[Ef] && ff,
+                  parentInstance: If.instance,
+                  onInstanceAvailable: ef
                 })
               }
-              return rr[Wr]
+              return ff[tf]
             },
-            has: (rr, Wr) => void 0 !== gr[Wr],
-            set(rr, Wr, or) {
+            has: (ff, tf) => void 0 !== df[tf],
+            set(ff, tf, If) {
               throw new Error("not allowed")
             },
-            deleteProperty(rr, Wr) {
+            deleteProperty(ff, tf) {
               throw new Error("not allowed")
             }
           })
         } {
-          const rr = function(rr, or, Zr) {
-              return Zr && rr.forEach(((rr, Wr) => or(rr, Wr))), Wr.addCallback(rr[dr], xr.ADD, ((rr, Wr) => {
-                mr.set(or, !0), Vr = or, or(rr, Wr), mr.delete(or), Vr = void 0
+          const ff = function(ff, If, nf) {
+              return nf && ff.forEach(((ff, tf) => If(ff, tf))), tf.addCallback(ff[Ef], ef.ADD, ((ff, tf) => {
+                bf.set(If, !0), Lf = If, If(ff, tf), bf.delete(If), Lf = void 0
               }))
             },
-            Zr = function(rr, or) {
-              return Wr.addCallback(rr[dr], xr.DELETE, or)
+            nf = function(ff, If) {
+              return tf.addCallback(ff[Ef], ef.DELETE, If)
             },
-            Rr = function(rr, or) {
-              return Wr.addCallback(rr[dr], xr.REPLACE, or)
+            af = function(ff, If) {
+              return tf.addCallback(ff[Ef], ef.REPLACE, If)
             };
           return new Proxy({
-            mw: function(Wr) {
-              let xr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (or.instance) return rr(or.instance, Wr, xr && !mr.has(Vr));
-              if (or.onInstanceAvailable) {
-                let Zr = () => {};
-                return or.onInstanceAvailable(((or, dr) => {
-                  Zr = rr(or, Wr, xr && dr && !mr.has(Vr))
-                })), () => Zr()
+            aK: function(tf) {
+              let ef = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (If.instance) return ff(If.instance, tf, ef && !bf.has(Lf));
+              if (If.onInstanceAvailable) {
+                let nf = () => {};
+                return If.onInstanceAvailable(((If, Ef) => {
+                  nf = ff(If, tf, ef && Ef && !bf.has(Lf))
+                })), () => nf()
               }
             },
-            XM: function(rr) {
-              if (or.instance) return Zr(or.instance, rr);
-              if (or.onInstanceAvailable) {
-                let Wr = () => {};
-                return or.onInstanceAvailable((or => {
-                  Wr = Zr(or, rr)
-                })), () => Wr()
+            QV: function(ff) {
+              if (If.instance) return nf(If.instance, ff);
+              if (If.onInstanceAvailable) {
+                let tf = () => {};
+                return If.onInstanceAvailable((If => {
+                  tf = nf(If, ff)
+                })), () => tf()
               }
             },
-            onChange: function(rr) {
-              if (or.instance) return Rr(or.instance, rr);
-              if (or.onInstanceAvailable) {
-                let Wr = () => {};
-                return or.onInstanceAvailable((or => {
-                  Wr = Rr(or, rr)
-                })), () => Wr()
+            onChange: function(ff) {
+              if (If.instance) return af(If.instance, ff);
+              if (If.onInstanceAvailable) {
+                let tf = () => {};
+                return If.onInstanceAvailable((If => {
+                  tf = af(If, ff)
+                })), () => tf()
               }
             }
           }, {
-            get(rr, Wr) {
-              if (!rr[Wr]) throw new Error(`Can't access '${Wr}' through callback proxy. access the instance directly.`);
-              return rr[Wr]
+            get(ff, tf) {
+              if (!ff[tf]) throw new Error(`Can't access '${tf}' through callback proxy. access the instance directly.`);
+              return ff[tf]
             },
-            has: (rr, Wr) => void 0 !== rr[Wr],
-            set(rr, Wr, or) {
+            has: (ff, tf) => void 0 !== ff[tf],
+            set(ff, tf, If) {
               throw new Error("not allowed")
             },
-            deleteProperty(rr, Wr) {
+            deleteProperty(ff, tf) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function Rr(rr) {
-        return Zr(void 0, {
-          instance: rr
+      function af(ff) {
+        return nf(void 0, {
+          instance: ff
         })
       }
-      return rr.bJ = function(rr) {
-        const Wr = new Set;
-        for (let mr = 0, Vr = rr.length; mr < Vr; mr++) {
-          const Vr = rr[mr],
-            Zr = Vr.refId,
-            Rr = Vr.ref,
-            gr = or[Zr];
-          if (gr) {
-            if ((Vr.op & xr.DELETE) === xr.DELETE && Om.isSchema(Vr.previousValue)) {
-              const rr = or[Vr.previousValue[dr]]?.[xr.DELETE];
-              for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr]()
+      return ff.fR = function(ff) {
+        const tf = new Set;
+        for (let bf = 0, Lf = ff.length; bf < Lf; bf++) {
+          const Lf = ff[bf],
+            nf = Lf.refId,
+            af = Lf.ref,
+            df = If[nf];
+          if (df) {
+            if ((Lf.op & ef.DELETE) === ef.DELETE && Sb.isSchema(Lf.previousValue)) {
+              const ff = If[Lf.previousValue[Ef]]?.[ef.DELETE];
+              for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf]()
             }
-            if (Om.isSchema(Rr)) {
-              if (!Wr.has(Zr)) {
-                const rr = gr?.[xr.REPLACE];
-                for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr]()
+            if (Sb.isSchema(af)) {
+              if (!tf.has(nf)) {
+                const ff = df?.[ef.REPLACE];
+                for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf]()
               }
-              if (gr.hasOwnProperty(Vr.field)) {
-                const rr = gr[Vr.field];
-                for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr](Vr.value, Vr.previousValue)
+              if (df.hasOwnProperty(Lf.field)) {
+                const ff = df[Lf.field];
+                for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf](Lf.value, Lf.previousValue)
               }
             } else {
-              if ((Vr.op & xr.DELETE) === xr.DELETE) {
-                if (void 0 !== Vr.previousValue) {
-                  const rr = gr[xr.DELETE];
-                  for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr](Vr.previousValue, Vr.dynamicIndex ?? Vr.field)
+              if ((Lf.op & ef.DELETE) === ef.DELETE) {
+                if (void 0 !== Lf.previousValue) {
+                  const ff = df[ef.DELETE];
+                  for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf](Lf.previousValue, Lf.dynamicIndex ?? Lf.field)
                 }
-                if ((Vr.op & xr.ADD) === xr.ADD) {
-                  const rr = gr[xr.ADD];
-                  for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr](Vr.value, Vr.dynamicIndex ?? Vr.field)
+                if ((Lf.op & ef.ADD) === ef.ADD) {
+                  const ff = df[ef.ADD];
+                  for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf](Lf.value, Lf.dynamicIndex ?? Lf.field)
                 }
-              } else if ((Vr.op & xr.ADD) === xr.ADD && Vr.previousValue !== Vr.value) {
-                const rr = gr[xr.ADD];
-                for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr](Vr.value, Vr.dynamicIndex ?? Vr.field)
+              } else if ((Lf.op & ef.ADD) === ef.ADD && Lf.previousValue !== Lf.value) {
+                const ff = df[ef.ADD];
+                for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf](Lf.value, Lf.dynamicIndex ?? Lf.field)
               }
-              if (Vr.value !== Vr.previousValue && (void 0 !== Vr.value || void 0 !== Vr.previousValue)) {
-                const rr = gr[xr.REPLACE];
-                for (let Wr = rr?.length - 1; Wr >= 0; Wr--) rr[Wr](Vr.value, Vr.dynamicIndex ?? Vr.field)
+              if (Lf.value !== Lf.previousValue && (void 0 !== Lf.value || void 0 !== Lf.previousValue)) {
+                const ff = df[ef.REPLACE];
+                for (let tf = ff?.length - 1; tf >= 0; tf--) ff[tf](Lf.value, Lf.dynamicIndex ?? Lf.field)
               }
             }
-            Wr.add(Zr)
+            tf.add(nf)
           }
         }
-      }, Rr
+      }, af
     }
 
-    function mx(rr, Wr) {
-      rr.bJ = Wr
+    function be(ff, tf) {
+      ff.fR = tf
     }
-    Wx.encode = function(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    te.encode = function(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const or = rr.context,
-        mr = new Wx,
-        xr = new Tm(mr),
-        Vr = or.schemas.get(rr.state.constructor);
-      Vr > 0 && (mr.rootType = Vr);
-      const Zr = new Set,
-        dr = {},
-        Rr = rr => {
-          if (void 0 === rr.extendsId || Zr.has(rr.extendsId)) {
-            Zr.add(rr.id), mr.types.push(rr);
-            const Wr = dr[rr.id];
-            void 0 !== Wr && (delete dr[rr.id], Wr.forEach((rr => Rr(rr))))
-          } else void 0 === dr[rr.extendsId] && (dr[rr.extendsId] = []), dr[rr.extendsId].push(rr)
+      const If = ff.context,
+        bf = new te,
+        ef = new Mb(bf),
+        Lf = If.schemas.get(ff.state.constructor);
+      Lf > 0 && (bf.rootType = Lf);
+      const nf = new Set,
+        Ef = {},
+        af = ff => {
+          if (void 0 === ff.extendsId || nf.has(ff.extendsId)) {
+            nf.add(ff.id), bf.types.push(ff);
+            const tf = Ef[ff.id];
+            void 0 !== tf && (delete Ef[ff.id], tf.forEach((ff => af(ff))))
+          } else void 0 === Ef[ff.extendsId] && (Ef[ff.extendsId] = []), Ef[ff.extendsId].push(ff)
         };
-      or.schemas.forEach(((rr, Wr) => {
-        const mr = new rx;
-        mr.id = Number(rr);
-        const xr = Object.getPrototypeOf(Wr);
-        xr !== Om && (mr.extendsId = or.schemas.get(xr));
-        const Vr = Wr[Symbol.metadata];
-        if (Vr !== xr[Symbol.metadata]) {
-          const rr = Vr[Cr] ?? -1;
-          for (let Wr = 0; Wr <= rr; Wr++) {
-            const rr = Vr[Wr];
-            if (void 0 === rr) continue;
-            const xr = rr.name;
-            if (!Object.prototype.hasOwnProperty.call(Vr, xr)) continue;
-            const Zr = new jm;
-            let dr;
-            if (Zr.name = xr, "string" === typeof rr.type) dr = rr.type;
-            else if (GW(rr.type)) {
-              const Wr = rr.type.quantized;
-              dr = "quantized";
-              const or = new Pm;
-              or.min = Wr.min, or.max = Wr.max, or.bits = Wr.bits, or.mode = Wr.wrap ? 1 : 0, Zr.quantized = or
+      If.schemas.forEach(((ff, tf) => {
+        const bf = new fe;
+        bf.id = Number(ff);
+        const ef = Object.getPrototypeOf(tf);
+        ef !== Sb && (bf.extendsId = If.schemas.get(ef));
+        const Lf = tf[Symbol.metadata];
+        if (Lf !== ef[Symbol.metadata]) {
+          const ff = Lf[Bf] ?? -1;
+          for (let tf = 0; tf <= ff; tf++) {
+            const ff = Lf[tf];
+            if (void 0 === ff) continue;
+            const ef = ff.name;
+            if (!Object.prototype.hasOwnProperty.call(Lf, ef)) continue;
+            const nf = new Hb;
+            let Ef;
+            if (nf.name = ef, "string" === typeof ff.type) Ef = ff.type;
+            else if (ht(ff.type)) {
+              const tf = ff.type.quantized;
+              Ef = "quantized";
+              const If = new Fb;
+              If.min = tf.min, If.max = tf.max, If.bits = tf.bits, If.mode = tf.wrap ? 1 : 0, nf.quantized = If
             } else {
-              let Wr;
-              Om.is(rr.type) ? (dr = "ref", Wr = rr.type) : (dr = Object.keys(rr.type)[0], "string" === typeof rr.type[dr] ? Zr.childPrimitive = rr.type[dr] : Wr = rr.type[dr]), Zr.referencedType = Wr ? or.getTypeId(Wr) : -1
+              let tf;
+              Sb.is(ff.type) ? (Ef = "ref", tf = ff.type) : (Ef = Object.keys(ff.type)[0], "string" === typeof ff.type[Ef] ? nf.childPrimitive = ff.type[Ef] : tf = ff.type[Ef]), nf.referencedType = tf ? If.getTypeId(tf) : -1
             }
-            Zr.type = dr, mr.fields.push(Zr)
+            nf.type = Ef, bf.fields.push(nf)
           }
         }
-        Rr(mr)
+        af(bf)
       }));
-      for (const gr in dr) dr[gr].forEach((rr => mr.types.push(rr)));
-      return xr.encodeAll(Wr).slice(0, Wr.offset)
-    }, Wx.decode = function(rr, Wr) {
-      const or = new Wx;
-      new im(or).decode(rr, Wr);
-      const mr = new vW;
-      or.types.forEach((rr => {
-        const Wr = mr.get(rr.extendsId) ?? Om,
-          or = class extends Wr {};
-        vW.register(or), mr.add(or, rr.id)
+      for (const df in Ef) Ef[df].forEach((ff => bf.types.push(ff)));
+      return ef.encodeAll(tf).slice(0, tf.offset)
+    }, te.decode = function(ff, tf) {
+      const If = new te;
+      new pb(If).decode(ff, tf);
+      const bf = new Zt;
+      If.types.forEach((ff => {
+        const tf = bf.get(ff.extendsId) ?? Sb,
+          If = class extends tf {};
+        Zt.register(If), bf.add(If, ff.id)
       }), {});
-      or.types.forEach((rr => {
-        const Wr = mr.get(rr.id),
-          xr = YW.initialize(Wr),
-          Vr = [];
-        let Zr = rr;
+      If.types.forEach((ff => {
+        const tf = bf.get(ff.id),
+          ef = pt.initialize(tf),
+          Lf = [];
+        let nf = ff;
         do {
-          Vr.push(Zr), Zr = or.types.find((rr => rr.id === Zr.extendsId))
-        } while (Zr);
-        let dr = 0;
-        Vr.reverse().forEach((rr => {
-          ((rr, Wr, or) => {
-            Wr.fields.forEach(((Wr, xr) => {
-              const Vr = or + xr;
-              if (void 0 !== Wr.quantized) {
-                const or = Wr.quantized;
-                YW.addField(rr, Vr, Wr.name, {
-                  quantized: bW({
-                    min: or.min,
-                    max: or.max,
-                    bits: or.bits,
-                    mode: 1 === or.mode ? "wrap" : "clamp"
+          Lf.push(nf), nf = If.types.find((ff => ff.id === nf.extendsId))
+        } while (nf);
+        let Ef = 0;
+        Lf.reverse().forEach((ff => {
+          ((ff, tf, If) => {
+            tf.fields.forEach(((tf, ef) => {
+              const Lf = If + ef;
+              if (void 0 !== tf.quantized) {
+                const If = tf.quantized;
+                pt.addField(ff, Lf, tf.name, {
+                  quantized: mt({
+                    min: If.min,
+                    max: If.max,
+                    bits: If.bits,
+                    mode: 1 === If.mode ? "wrap" : "clamp"
                   })
                 })
-              } else if (void 0 !== Wr.referencedType) {
-                const or = Wr.type,
-                  xr = mr.get(Wr.referencedType) ?? Wr.childPrimitive;
-                "ref" === or ? YW.addField(rr, Vr, Wr.name, xr) : YW.addField(rr, Vr, Wr.name, {
-                  [or]: xr
+              } else if (void 0 !== tf.referencedType) {
+                const If = tf.type,
+                  ef = bf.get(tf.referencedType) ?? tf.childPrimitive;
+                "ref" === If ? pt.addField(ff, Lf, tf.name, ef) : pt.addField(ff, Lf, tf.name, {
+                  [If]: ef
                 })
-              } else YW.addField(rr, Vr, Wr.name, Wr.type)
+              } else pt.addField(ff, Lf, tf.name, tf.type)
             }))
-          })(xr, rr, dr), dr += rr.fields.length
+          })(ef, ff, Ef), Ef += ff.fields.length
         }))
       }));
-      const xr = new(mr.get(or.rootType || 0));
-      return new im(xr, mr)
-    }, Wx.makeEncodable = function(rr) {
-      const Wr = rr[Symbol.metadata];
-      if (!Wr) return rr;
-      const or = Wr[Cr];
-      if (void 0 === or) return rr;
-      for (let mr = 0; mr <= or; mr++) {
-        const or = Wr[mr];
-        or && YW.defineField(rr, Wr, mr, or.name, or.type)
+      const ef = new(bf.get(If.rootType || 0));
+      return new pb(ef, bf)
+    }, te.makeEncodable = function(ff) {
+      const tf = ff[Symbol.metadata];
+      if (!tf) return ff;
+      const If = tf[Bf];
+      if (void 0 === If) return ff;
+      for (let bf = 0; bf <= If; bf++) {
+        const If = tf[bf];
+        If && pt.defineField(ff, tf, bf, If.name, If.type)
       }
-      return Object.prototype.hasOwnProperty.call(rr, Fr) && delete rr[Fr], rr
+      return Object.prototype.hasOwnProperty.call(ff, Kf) && delete ff[Kf], ff
     };
-    class xx {
-      fn;
+    class ee {
+      Rs;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(rr) {
-        this.fn = rr, this.fn.bJ = this.bJ.bind(this)
+      constructor(ff) {
+        this.Rs = ff, this.Rs.fR = this.fR.bind(this)
       }
       get callbacks() {
-        return this.fn.root.callbacks
+        return this.Rs.root.callbacks
       }
       get state() {
-        return this.fn.state
+        return this.Rs.state
       }
-      addCallback(rr, Wr, or) {
-        return this.fn.root.addCallback(rr, Wr, or)
+      addCallback(ff, tf, If) {
+        return this.Rs.root.addCallback(ff, tf, If)
       }
-      addCallbackOrWaitCollectionAvailable(rr, Wr, or, mr) {
-        let Vr = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Zr = () => {};
-        const Rr = () => Zr(),
-          gr = rr[Wr];
-        if (gr && void 0 !== gr[dr]) return Vr = Vr && !1 === this.isTriggering, or === xr.ADD && Vr && gr.forEach(((rr, Wr) => {
-          mr(rr, Wr)
-        })), this.addCallback(gr[dr], or, mr);
+      addCallbackOrWaitCollectionAvailable(ff, tf, If, bf) {
+        let Lf = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          nf = () => {};
+        const af = () => nf(),
+          df = ff[tf];
+        if (df && void 0 !== df[Ef]) return Lf = Lf && !1 === this.isTriggering, If === ef.ADD && Lf && df.forEach(((ff, tf) => {
+          bf(ff, tf)
+        })), this.addCallback(df[Ef], If, bf);
         {
-          let xr;
-          return xr = this.addCallback(rr[dr], Wr, ((rr, Wr) => {
-            null !== rr && void 0 !== rr && (xr(), Zr = this.addCallback(rr[dr], or, mr))
-          })), Zr = xr, Rr
+          let ef;
+          return ef = this.addCallback(ff[Ef], tf, ((ff, tf) => {
+            null !== ff && void 0 !== ff && (ef(), nf = this.addCallback(ff[Ef], If, bf))
+          })), nf = ef, af
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(rr, Wr, or) {
-        let mr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        mr = mr && !1 === this.isTriggering;
-        const xr = rr[Wr];
-        return mr && null !== xr && void 0 !== xr && or(xr, void 0), this.addCallback(rr[dr], Wr, or)
+      listenInstance(ff, tf, If) {
+        let bf = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        bf = bf && !1 === this.isTriggering;
+        const ef = ff[tf];
+        return bf && null !== ef && void 0 !== ef && If(ef, void 0), this.addCallback(ff[Ef], tf, If)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const rr = arguments.length <= 0 ? void 0 : arguments[0],
-            Wr = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(rr[dr], xr.REPLACE, Wr)
+          const ff = arguments.length <= 0 ? void 0 : arguments[0],
+            tf = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(ff[Ef], ef.REPLACE, tf)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], xr.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], xr.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], ef.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], ef.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      mw() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], xr.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], xr.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      aK() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], ef.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], ef.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      XM() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], xr.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], xr.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      QV() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], ef.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], ef.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(rr, Wr, or) {
-        let mr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const Vr = rr.constructor[Symbol.metadata];
-        or || (or = Object.keys(Vr).filter((rr => !isNaN(Number(rr)))).map((rr => Vr[rr].name)));
-        const Zr = () => {
-          for (const mr of or) {
-            const or = rr[mr];
-            void 0 !== or && (Wr[mr] = or)
+      bindTo(ff, tf, If) {
+        let bf = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const Lf = ff.constructor[Symbol.metadata];
+        If || (If = Object.keys(Lf).filter((ff => !isNaN(Number(ff)))).map((ff => Lf[ff].name)));
+        const nf = () => {
+          for (const bf of If) {
+            const If = ff[bf];
+            void 0 !== If && (tf[bf] = If)
           }
         };
-        return mr && Zr(), this.addCallback(rr[dr], xr.REPLACE, Zr)
+        return bf && nf(), this.addCallback(ff[Ef], ef.REPLACE, nf)
       }
-      bJ(rr) {
+      fR(ff) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let Wr = 0, or = rr.length; Wr < or; Wr++) {
-          const or = rr[Wr],
-            mr = or.refId,
-            Vr = or.ref,
-            Zr = this.callbacks[mr];
-          if (Zr) {
-            if ((or.op & xr.DELETE) === xr.DELETE && Om.isSchema(or.previousValue)) {
-              const rr = or.previousValue[dr],
-                Wr = this.callbacks[rr]?.[xr.DELETE];
-              if (Wr)
-                for (let or = Wr.length - 1; or >= 0; or--) try {
-                  Wr[or]()
-                } catch (Rx) {
-                  console.error(Rx)
+        for (let tf = 0, If = ff.length; tf < If; tf++) {
+          const If = ff[tf],
+            bf = If.refId,
+            Lf = If.ref,
+            nf = this.callbacks[bf];
+          if (nf) {
+            if ((If.op & ef.DELETE) === ef.DELETE && Sb.isSchema(If.previousValue)) {
+              const ff = If.previousValue[Ef],
+                tf = this.callbacks[ff]?.[ef.DELETE];
+              if (tf)
+                for (let If = tf.length - 1; If >= 0; If--) try {
+                  tf[If]()
+                } catch (ae) {
+                  console.error(ae)
                 }
             }
-            if (Om.isSchema(Vr)) {
-              if (!this.uniqueRefIds.has(mr)) {
-                const rr = Zr[xr.REPLACE];
-                if (rr)
-                  for (let Wr = rr.length - 1; Wr >= 0; Wr--) try {
-                    rr[Wr]()
-                  } catch (Rx) {
-                    console.error(Rx)
+            if (Sb.isSchema(Lf)) {
+              if (!this.uniqueRefIds.has(bf)) {
+                const ff = nf[ef.REPLACE];
+                if (ff)
+                  for (let tf = ff.length - 1; tf >= 0; tf--) try {
+                    ff[tf]()
+                  } catch (ae) {
+                    console.error(ae)
                   }
               }
-              const rr = Zr[or.field];
-              if (rr)
-                for (let Wr = rr.length - 1; Wr >= 0; Wr--) try {
-                  rr[Wr](or.value, or.previousValue)
-                } catch (Rx) {
-                  console.error(Rx)
+              const ff = nf[If.field];
+              if (ff)
+                for (let tf = ff.length - 1; tf >= 0; tf--) try {
+                  ff[tf](If.value, If.previousValue)
+                } catch (ae) {
+                  console.error(ae)
                 }
             } else {
-              const rr = or.dynamicIndex ?? or.field;
-              if ((or.op & xr.DELETE) === xr.DELETE) {
-                if (void 0 !== or.previousValue) {
-                  const Wr = Zr[xr.DELETE];
-                  if (Wr)
-                    for (let mr = Wr.length - 1; mr >= 0; mr--) try {
-                      Wr[mr](or.previousValue, rr)
-                    } catch (Rx) {
-                      console.error(Rx)
+              const ff = If.dynamicIndex ?? If.field;
+              if ((If.op & ef.DELETE) === ef.DELETE) {
+                if (void 0 !== If.previousValue) {
+                  const tf = nf[ef.DELETE];
+                  if (tf)
+                    for (let bf = tf.length - 1; bf >= 0; bf--) try {
+                      tf[bf](If.previousValue, ff)
+                    } catch (ae) {
+                      console.error(ae)
                     }
                 }
-                if ((or.op & xr.ADD) === xr.ADD) {
-                  const Wr = Zr[xr.ADD];
-                  if (Wr)
-                    for (let mr = Wr.length - 1; mr >= 0; mr--) try {
-                      Wr[mr](or.value, rr)
-                    } catch (Rx) {
-                      console.error(Rx)
+                if ((If.op & ef.ADD) === ef.ADD) {
+                  const tf = nf[ef.ADD];
+                  if (tf)
+                    for (let bf = tf.length - 1; bf >= 0; bf--) try {
+                      tf[bf](If.value, ff)
+                    } catch (ae) {
+                      console.error(ae)
                     }
                 }
-              } else if ((or.op & xr.ADD) === xr.ADD && or.previousValue !== or.value) {
-                const Wr = Zr[xr.ADD];
-                if (Wr)
-                  for (let mr = Wr.length - 1; mr >= 0; mr--) try {
-                    Wr[mr](or.value, rr)
-                  } catch (Rx) {
-                    console.error(Rx)
+              } else if ((If.op & ef.ADD) === ef.ADD && If.previousValue !== If.value) {
+                const tf = nf[ef.ADD];
+                if (tf)
+                  for (let bf = tf.length - 1; bf >= 0; bf--) try {
+                    tf[bf](If.value, ff)
+                  } catch (ae) {
+                    console.error(ae)
                   }
               }
-              if (or.value !== or.previousValue) {
-                const Wr = Zr[xr.REPLACE];
-                if (Wr)
-                  for (let mr = Wr.length - 1; mr >= 0; mr--) try {
-                    Wr[mr](rr, or.value)
-                  } catch (Rx) {
-                    console.error(Rx)
+              if (If.value !== If.previousValue) {
+                const tf = nf[ef.REPLACE];
+                if (tf)
+                  for (let bf = tf.length - 1; bf >= 0; bf--) try {
+                    tf[bf](ff, If.value)
+                  } catch (ae) {
+                    console.error(ae)
                   }
               }
             }
-            this.uniqueRefIds.add(mr)
+            this.uniqueRefIds.add(bf)
           }
         }
         this.isTriggering = !1
       }
     }
-    const Vx = {
-      get(rr) {
-        if (rr instanceof im) return new xx(rr);
-        if ("fn" in rr.zD) return new xx(rr.zD.fn);
+    const Le = {
+      get(ff) {
+        if (ff instanceof pb) return new ee(ff);
+        if ("Rs" in ff.YC) return new ee(ff.YC.Rs);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(rr) {
-        if (rr instanceof im) return ox(rr);
-        if ("fn" in rr.zD) return ox(rr.zD.fn);
+      getLegacy(ff) {
+        if (ff instanceof pb) return Ie(ff);
+        if ("Rs" in ff.YC) return Ie(ff.YC.Rs);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (rr, Wr) => mx(rr, Wr)
+      getRawChanges: (ff, tf) => be(ff, tf)
     };
-    class Zx {
+    class ne {
       _free = [];
       _factory;
       _maxSize;
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = rr, this._maxSize = Wr.maxSize ?? 1 / 0;
-        const or = Wr.preallocate ?? 0;
-        for (let mr = 0; mr < or; mr++) this._free.push(rr())
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = ff, this._maxSize = tf.maxSize ?? 1 / 0;
+        const If = tf.preallocate ?? 0;
+        for (let bf = 0; bf < If; bf++) this._free.push(ff())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(rr) {
-        Om.reset(rr), this._free.length < this._maxSize && this._free.push(rr)
+      release(ff) {
+        Sb.reset(ff), this._free.length < this._maxSize && this._free.push(ff)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function dx(rr) {
-      return new Zx((() => new rr), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function Ee(ff) {
+      return new ne((() => new ff), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    lW("map", {
-      constructor: Zm
-    }), lW("array", {
-      constructor: xm
-    }), lW("set", {
-      constructor: Rm
-    }), lW("collection", {
-      constructor: dm
+    Kt("map", {
+      constructor: Eb
+    }), Kt("array", {
+      constructor: Lb
+    }), Kt("set", {
+      constructor: db
+    }), Kt("collection", {
+      constructor: ab
     })
   },
-  11717: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      __addDisposableResource: () => Gr,
-      __assign: () => Vr,
-      __asyncDelegator: () => ar,
-      __asyncGenerator: () => Fr,
-      __asyncValues: () => Cr,
-      __await: () => Qr,
-      __awaiter: () => Br,
-      __classPrivateFieldGet: () => hr,
-      __classPrivateFieldIn: () => br,
-      __classPrivateFieldSet: () => cr,
-      __createBinding: () => Ur,
-      __decorate: () => dr,
-      __disposeResources: () => er,
-      __esDecorate: () => gr,
-      __exportStar: () => zr,
-      __extends: () => xr,
-      __generator: () => Nr,
-      __importDefault: () => kr,
-      __importStar: () => Or,
-      __makeTemplateObject: () => Ar,
-      __metadata: () => Er,
-      __param: () => Rr,
-      __propKey: () => nr,
-      __read: () => pr,
-      __rest: () => Zr,
-      __rewriteRelativeImportExtension: () => Ir,
-      __runInitializers: () => Xr,
-      __setFunctionName: () => Sr,
-      __spread: () => Kr,
-      __spreadArray: () => lr,
-      __spreadArrays: () => Lr,
-      __values: () => Dr,
-      default: () => vr
+  11735: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      __addDisposableResource: () => yf,
+      __assign: () => Lf,
+      __asyncDelegator: () => lf,
+      __asyncGenerator: () => Kf,
+      __asyncValues: () => Bf,
+      __await: () => kf,
+      __awaiter: () => Xf,
+      __classPrivateFieldGet: () => jf,
+      __classPrivateFieldIn: () => Pf,
+      __classPrivateFieldSet: () => Rf,
+      __createBinding: () => Cf,
+      __decorate: () => Ef,
+      __disposeResources: () => hf,
+      __esDecorate: () => df,
+      __exportStar: () => wf,
+      __extends: () => ef,
+      __generator: () => of,
+      __importDefault: () => Vf,
+      __importStar: () => Sf,
+      __makeTemplateObject: () => Qf,
+      __metadata: () => uf,
+      __param: () => af,
+      __propKey: () => Df,
+      __read: () => Jf,
+      __rest: () => nf,
+      __rewriteRelativeImportExtension: () => vf,
+      __runInitializers: () => sf,
+      __setFunctionName: () => zf,
+      __spread: () => rf,
+      __spreadArray: () => Of,
+      __spreadArrays: () => Tf,
+      __values: () => Uf,
+      default: () => Nf
     });
-    var mr = function(rr, Wr) {
-      return mr = Object.setPrototypeOf || {
+    var bf = function(ff, tf) {
+      return bf = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(rr, Wr) {
-        rr.__proto__ = Wr
-      } || function(rr, Wr) {
-        for (var or in Wr) Object.prototype.hasOwnProperty.call(Wr, or) && (rr[or] = Wr[or])
-      }, mr(rr, Wr)
+      instanceof Array && function(ff, tf) {
+        ff.__proto__ = tf
+      } || function(ff, tf) {
+        for (var If in tf) Object.prototype.hasOwnProperty.call(tf, If) && (ff[If] = tf[If])
+      }, bf(ff, tf)
     };
 
-    function xr(rr, Wr) {
-      if ("function" !== typeof Wr && null !== Wr) throw new TypeError("Class extends value " + String(Wr) + " is not a constructor or null");
+    function ef(ff, tf) {
+      if ("function" !== typeof tf && null !== tf) throw new TypeError("Class extends value " + String(tf) + " is not a constructor or null");
 
-      function or() {
-        this.constructor = rr
+      function If() {
+        this.constructor = ff
       }
-      mr(rr, Wr), rr.prototype = null === Wr ? Object.create(Wr) : (or.prototype = Wr.prototype, new or)
+      bf(ff, tf), ff.prototype = null === tf ? Object.create(tf) : (If.prototype = tf.prototype, new If)
     }
-    var Vr = function() {
-      return Vr = Object.assign || function(rr) {
-        for (var Wr, or = 1, mr = arguments.length; or < mr; or++)
-          for (var xr in Wr = arguments[or]) Object.prototype.hasOwnProperty.call(Wr, xr) && (rr[xr] = Wr[xr]);
-        return rr
-      }, Vr.apply(this, arguments)
+    var Lf = function() {
+      return Lf = Object.assign || function(ff) {
+        for (var tf, If = 1, bf = arguments.length; If < bf; If++)
+          for (var ef in tf = arguments[If]) Object.prototype.hasOwnProperty.call(tf, ef) && (ff[ef] = tf[ef]);
+        return ff
+      }, Lf.apply(this, arguments)
     };
 
-    function Zr(rr, Wr) {
-      var or = {};
-      for (var mr in rr) Object.prototype.hasOwnProperty.call(rr, mr) && Wr.indexOf(mr) < 0 && (or[mr] = rr[mr]);
-      if (null != rr && "function" === typeof Object.getOwnPropertySymbols) {
-        var xr = 0;
-        for (mr = Object.getOwnPropertySymbols(rr); xr < mr.length; xr++) Wr.indexOf(mr[xr]) < 0 && Object.prototype.propertyIsEnumerable.call(rr, mr[xr]) && (or[mr[xr]] = rr[mr[xr]])
+    function nf(ff, tf) {
+      var If = {};
+      for (var bf in ff) Object.prototype.hasOwnProperty.call(ff, bf) && tf.indexOf(bf) < 0 && (If[bf] = ff[bf]);
+      if (null != ff && "function" === typeof Object.getOwnPropertySymbols) {
+        var ef = 0;
+        for (bf = Object.getOwnPropertySymbols(ff); ef < bf.length; ef++) tf.indexOf(bf[ef]) < 0 && Object.prototype.propertyIsEnumerable.call(ff, bf[ef]) && (If[bf[ef]] = ff[bf[ef]])
       }
-      return or
+      return If
     }
 
-    function dr(rr, Wr, or, mr) {
-      var xr, Vr = arguments.length,
-        Zr = Vr < 3 ? Wr : null === mr ? mr = Object.getOwnPropertyDescriptor(Wr, or) : mr;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) Zr = Reflect.decorate(rr, Wr, or, mr);
+    function Ef(ff, tf, If, bf) {
+      var ef, Lf = arguments.length,
+        nf = Lf < 3 ? tf : null === bf ? bf = Object.getOwnPropertyDescriptor(tf, If) : bf;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) nf = Reflect.decorate(ff, tf, If, bf);
       else
-        for (var dr = rr.length - 1; dr >= 0; dr--)(xr = rr[dr]) && (Zr = (Vr < 3 ? xr(Zr) : Vr > 3 ? xr(Wr, or, Zr) : xr(Wr, or)) || Zr);
-      return Vr > 3 && Zr && Object.defineProperty(Wr, or, Zr), Zr
+        for (var Ef = ff.length - 1; Ef >= 0; Ef--)(ef = ff[Ef]) && (nf = (Lf < 3 ? ef(nf) : Lf > 3 ? ef(tf, If, nf) : ef(tf, If)) || nf);
+      return Lf > 3 && nf && Object.defineProperty(tf, If, nf), nf
     }
 
-    function Rr(rr, Wr) {
-      return function(or, mr) {
-        Wr(or, mr, rr)
+    function af(ff, tf) {
+      return function(If, bf) {
+        tf(If, bf, ff)
       }
     }
 
-    function gr(rr, Wr, or, mr, xr, Vr) {
-      function Zr(rr) {
-        if (void 0 !== rr && "function" !== typeof rr) throw new TypeError("Function expected");
-        return rr
+    function df(ff, tf, If, bf, ef, Lf) {
+      function nf(ff) {
+        if (void 0 !== ff && "function" !== typeof ff) throw new TypeError("Function expected");
+        return ff
       }
-      for (var dr, Rr = mr.kind, gr = "getter" === Rr ? "get" : "setter" === Rr ? "set" : "value", Xr = !Wr && rr ? mr.static ? rr : rr.prototype : null, nr = Wr || (Xr ? Object.getOwnPropertyDescriptor(Xr, mr.name) : {}), Sr = !1, Er = or.length - 1; Er >= 0; Er--) {
-        var Br = {};
-        for (var Nr in mr) Br[Nr] = "access" === Nr ? {} : mr[Nr];
-        for (var Nr in mr.access) Br.access[Nr] = mr.access[Nr];
-        Br.addInitializer = function(rr) {
-          if (Sr) throw new TypeError("Cannot add initializers after decoration has completed");
-          Vr.push(Zr(rr || null))
+      for (var Ef, af = bf.kind, df = "getter" === af ? "get" : "setter" === af ? "set" : "value", sf = !tf && ff ? bf.static ? ff : ff.prototype : null, Df = tf || (sf ? Object.getOwnPropertyDescriptor(sf, bf.name) : {}), zf = !1, uf = If.length - 1; uf >= 0; uf--) {
+        var Xf = {};
+        for (var of in bf) Xf[of] = "access" === of ? {} : bf[of];
+        for (var of in bf.access) Xf.access[of] = bf.access[of];
+        Xf.addInitializer = function(ff) {
+          if (zf) throw new TypeError("Cannot add initializers after decoration has completed");
+          Lf.push(nf(ff || null))
         };
-        var Ur = (0, or[Er])("accessor" === Rr ? {
-          get: nr.get,
-          set: nr.set
-        } : nr[gr], Br);
-        if ("accessor" === Rr) {
-          if (void 0 === Ur) continue;
-          if (null === Ur || "object" !== typeof Ur) throw new TypeError("Object expected");
-          (dr = Zr(Ur.get)) && (nr.get = dr), (dr = Zr(Ur.set)) && (nr.set = dr), (dr = Zr(Ur.init)) && xr.unshift(dr)
-        } else(dr = Zr(Ur)) && ("field" === Rr ? xr.unshift(dr) : nr[gr] = dr)
+        var Cf = (0, If[uf])("accessor" === af ? {
+          get: Df.get,
+          set: Df.set
+        } : Df[df], Xf);
+        if ("accessor" === af) {
+          if (void 0 === Cf) continue;
+          if (null === Cf || "object" !== typeof Cf) throw new TypeError("Object expected");
+          (Ef = nf(Cf.get)) && (Df.get = Ef), (Ef = nf(Cf.set)) && (Df.set = Ef), (Ef = nf(Cf.init)) && ef.unshift(Ef)
+        } else(Ef = nf(Cf)) && ("field" === af ? ef.unshift(Ef) : Df[df] = Ef)
       }
-      Xr && Object.defineProperty(Xr, mr.name, nr), Sr = !0
+      sf && Object.defineProperty(sf, bf.name, Df), zf = !0
     }
 
-    function Xr(rr, Wr, or) {
-      for (var mr = arguments.length > 2, xr = 0; xr < Wr.length; xr++) or = mr ? Wr[xr].call(rr, or) : Wr[xr].call(rr);
-      return mr ? or : void 0
+    function sf(ff, tf, If) {
+      for (var bf = arguments.length > 2, ef = 0; ef < tf.length; ef++) If = bf ? tf[ef].call(ff, If) : tf[ef].call(ff);
+      return bf ? If : void 0
     }
 
-    function nr(rr) {
-      return "symbol" === typeof rr ? rr : "".concat(rr)
+    function Df(ff) {
+      return "symbol" === typeof ff ? ff : "".concat(ff)
     }
 
-    function Sr(rr, Wr, or) {
-      return "symbol" === typeof Wr && (Wr = Wr.description ? "[".concat(Wr.description, "]") : ""), Object.defineProperty(rr, "name", {
+    function zf(ff, tf, If) {
+      return "symbol" === typeof tf && (tf = tf.description ? "[".concat(tf.description, "]") : ""), Object.defineProperty(ff, "name", {
         configurable: !0,
-        value: or ? "".concat(or, " ", Wr) : Wr
+        value: If ? "".concat(If, " ", tf) : tf
       })
     }
 
-    function Er(rr, Wr) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(rr, Wr)
+    function uf(ff, tf) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(ff, tf)
     }
 
-    function Br(rr, Wr, or, mr) {
-      return new(or || (or = Promise))((function(xr, Vr) {
-        function Zr(rr) {
+    function Xf(ff, tf, If, bf) {
+      return new(If || (If = Promise))((function(ef, Lf) {
+        function nf(ff) {
           try {
-            Rr(mr.next(rr))
-          } catch (Wr) {
-            Vr(Wr)
+            af(bf.next(ff))
+          } catch (tf) {
+            Lf(tf)
           }
         }
 
-        function dr(rr) {
+        function Ef(ff) {
           try {
-            Rr(mr.throw(rr))
-          } catch (Wr) {
-            Vr(Wr)
+            af(bf.throw(ff))
+          } catch (tf) {
+            Lf(tf)
           }
         }
 
-        function Rr(rr) {
-          var Wr;
-          rr.done ? xr(rr.value) : (Wr = rr.value, Wr instanceof or ? Wr : new or((function(rr) {
-            rr(Wr)
-          }))).then(Zr, dr)
+        function af(ff) {
+          var tf;
+          ff.done ? ef(ff.value) : (tf = ff.value, tf instanceof If ? tf : new If((function(ff) {
+            ff(tf)
+          }))).then(nf, Ef)
         }
-        Rr((mr = mr.apply(rr, Wr || [])).next())
+        af((bf = bf.apply(ff, tf || [])).next())
       }))
     }
 
-    function Nr(rr, Wr) {
-      var or, mr, xr, Vr = {
+    function of(ff, tf) {
+      var If, bf, ef, Lf = {
           label: 0,
           sent: function() {
-            if (1 & xr[0]) throw xr[1];
-            return xr[1]
+            if (1 & ef[0]) throw ef[1];
+            return ef[1]
           },
           trys: [],
           ops: []
         },
-        Zr = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return Zr.next = dr(0), Zr.throw = dr(1), Zr.return = dr(2), "function" === typeof Symbol && (Zr[Symbol.iterator] = function() {
+        nf = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return nf.next = Ef(0), nf.throw = Ef(1), nf.return = Ef(2), "function" === typeof Symbol && (nf[Symbol.iterator] = function() {
         return this
-      }), Zr;
+      }), nf;
 
-      function dr(dr) {
-        return function(Rr) {
-          return function(dr) {
-            if (or) throw new TypeError("Generator is already executing.");
-            for (; Zr && (Zr = 0, dr[0] && (Vr = 0)), Vr;) try {
-              if (or = 1, mr && (xr = 2 & dr[0] ? mr.return : dr[0] ? mr.throw || ((xr = mr.return) && xr.call(mr), 0) : mr.next) && !(xr = xr.call(mr, dr[1])).done) return xr;
-              switch (mr = 0, xr && (dr = [2 & dr[0], xr.value]), dr[0]) {
+      function Ef(Ef) {
+        return function(af) {
+          return function(Ef) {
+            if (If) throw new TypeError("Generator is already executing.");
+            for (; nf && (nf = 0, Ef[0] && (Lf = 0)), Lf;) try {
+              if (If = 1, bf && (ef = 2 & Ef[0] ? bf.return : Ef[0] ? bf.throw || ((ef = bf.return) && ef.call(bf), 0) : bf.next) && !(ef = ef.call(bf, Ef[1])).done) return ef;
+              switch (bf = 0, ef && (Ef = [2 & Ef[0], ef.value]), Ef[0]) {
                 case 0:
                 case 1:
-                  xr = dr;
+                  ef = Ef;
                   break;
                 case 4:
-                  return Vr.label++, {
-                    value: dr[1],
+                  return Lf.label++, {
+                    value: Ef[1],
                     done: !1
                   };
                 case 5:
-                  Vr.label++, mr = dr[1], dr = [0];
+                  Lf.label++, bf = Ef[1], Ef = [0];
                   continue;
                 case 7:
-                  dr = Vr.ops.pop(), Vr.trys.pop();
+                  Ef = Lf.ops.pop(), Lf.trys.pop();
                   continue;
                 default:
-                  if (!(xr = (xr = Vr.trys).length > 0 && xr[xr.length - 1]) && (6 === dr[0] || 2 === dr[0])) {
-                    Vr = 0;
+                  if (!(ef = (ef = Lf.trys).length > 0 && ef[ef.length - 1]) && (6 === Ef[0] || 2 === Ef[0])) {
+                    Lf = 0;
                     continue
                   }
-                  if (3 === dr[0] && (!xr || dr[1] > xr[0] && dr[1] < xr[3])) {
-                    Vr.label = dr[1];
+                  if (3 === Ef[0] && (!ef || Ef[1] > ef[0] && Ef[1] < ef[3])) {
+                    Lf.label = Ef[1];
                     break
                   }
-                  if (6 === dr[0] && Vr.label < xr[1]) {
-                    Vr.label = xr[1], xr = dr;
+                  if (6 === Ef[0] && Lf.label < ef[1]) {
+                    Lf.label = ef[1], ef = Ef;
                     break
                   }
-                  if (xr && Vr.label < xr[2]) {
-                    Vr.label = xr[2], Vr.ops.push(dr);
+                  if (ef && Lf.label < ef[2]) {
+                    Lf.label = ef[2], Lf.ops.push(Ef);
                     break
                   }
-                  xr[2] && Vr.ops.pop(), Vr.trys.pop();
+                  ef[2] && Lf.ops.pop(), Lf.trys.pop();
                   continue
               }
-              dr = Wr.call(rr, Vr)
-            } catch (Rr) {
-              dr = [6, Rr], mr = 0
+              Ef = tf.call(ff, Lf)
+            } catch (af) {
+              Ef = [6, af], bf = 0
             } finally {
-              or = xr = 0
+              If = ef = 0
             }
-            if (5 & dr[0]) throw dr[1];
+            if (5 & Ef[0]) throw Ef[1];
             return {
-              value: dr[0] ? dr[1] : void 0,
+              value: Ef[0] ? Ef[1] : void 0,
               done: !0
             }
-          }([dr, Rr])
+          }([Ef, af])
         }
       }
     }
-    var Ur = Object.create ? function(rr, Wr, or, mr) {
-      void 0 === mr && (mr = or);
-      var xr = Object.getOwnPropertyDescriptor(Wr, or);
-      xr && !("get" in xr ? !Wr.__esModule : xr.writable || xr.configurable) || (xr = {
+    var Cf = Object.create ? function(ff, tf, If, bf) {
+      void 0 === bf && (bf = If);
+      var ef = Object.getOwnPropertyDescriptor(tf, If);
+      ef && !("get" in ef ? !tf.__esModule : ef.writable || ef.configurable) || (ef = {
         enumerable: !0,
         get: function() {
-          return Wr[or]
+          return tf[If]
         }
-      }), Object.defineProperty(rr, mr, xr)
-    } : function(rr, Wr, or, mr) {
-      void 0 === mr && (mr = or), rr[mr] = Wr[or]
+      }), Object.defineProperty(ff, bf, ef)
+    } : function(ff, tf, If, bf) {
+      void 0 === bf && (bf = If), ff[bf] = tf[If]
     };
 
-    function zr(rr, Wr) {
-      for (var or in rr) "default" === or || Object.prototype.hasOwnProperty.call(Wr, or) || Ur(Wr, rr, or)
+    function wf(ff, tf) {
+      for (var If in ff) "default" === If || Object.prototype.hasOwnProperty.call(tf, If) || Cf(tf, ff, If)
     }
 
-    function Dr(rr) {
-      var Wr = "function" === typeof Symbol && Symbol.iterator,
-        or = Wr && rr[Wr],
-        mr = 0;
-      if (or) return or.call(rr);
-      if (rr && "number" === typeof rr.length) return {
+    function Uf(ff) {
+      var tf = "function" === typeof Symbol && Symbol.iterator,
+        If = tf && ff[tf],
+        bf = 0;
+      if (If) return If.call(ff);
+      if (ff && "number" === typeof ff.length) return {
         next: function() {
-          return rr && mr >= rr.length && (rr = void 0), {
-            value: rr && rr[mr++],
-            done: !rr
+          return ff && bf >= ff.length && (ff = void 0), {
+            value: ff && ff[bf++],
+            done: !ff
           }
         }
       };
-      throw new TypeError(Wr ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(tf ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function pr(rr, Wr) {
-      var or = "function" === typeof Symbol && rr[Symbol.iterator];
-      if (!or) return rr;
-      var mr, xr, Vr = or.call(rr),
-        Zr = [];
+    function Jf(ff, tf) {
+      var If = "function" === typeof Symbol && ff[Symbol.iterator];
+      if (!If) return ff;
+      var bf, ef, Lf = If.call(ff),
+        nf = [];
       try {
         for (;
-          (void 0 === Wr || Wr-- > 0) && !(mr = Vr.next()).done;) Zr.push(mr.value)
-      } catch (dr) {
-        xr = {
-          error: dr
+          (void 0 === tf || tf-- > 0) && !(bf = Lf.next()).done;) nf.push(bf.value)
+      } catch (Ef) {
+        ef = {
+          error: Ef
         }
       } finally {
         try {
-          mr && !mr.done && (or = Vr.return) && or.call(Vr)
+          bf && !bf.done && (If = Lf.return) && If.call(Lf)
         } finally {
-          if (xr) throw xr.error
+          if (ef) throw ef.error
         }
       }
-      return Zr
+      return nf
     }
 
-    function Kr() {
-      for (var rr = [], Wr = 0; Wr < arguments.length; Wr++) rr = rr.concat(pr(arguments[Wr]));
-      return rr
+    function rf() {
+      for (var ff = [], tf = 0; tf < arguments.length; tf++) ff = ff.concat(Jf(arguments[tf]));
+      return ff
     }
 
-    function Lr() {
-      for (var rr = 0, Wr = 0, or = arguments.length; Wr < or; Wr++) rr += arguments[Wr].length;
-      var mr = Array(rr),
-        xr = 0;
-      for (Wr = 0; Wr < or; Wr++)
-        for (var Vr = arguments[Wr], Zr = 0, dr = Vr.length; Zr < dr; Zr++, xr++) mr[xr] = Vr[Zr];
-      return mr
+    function Tf() {
+      for (var ff = 0, tf = 0, If = arguments.length; tf < If; tf++) ff += arguments[tf].length;
+      var bf = Array(ff),
+        ef = 0;
+      for (tf = 0; tf < If; tf++)
+        for (var Lf = arguments[tf], nf = 0, Ef = Lf.length; nf < Ef; nf++, ef++) bf[ef] = Lf[nf];
+      return bf
     }
 
-    function lr(rr, Wr, or) {
-      if (or || 2 === arguments.length)
-        for (var mr, xr = 0, Vr = Wr.length; xr < Vr; xr++) !mr && xr in Wr || (mr || (mr = Array.prototype.slice.call(Wr, 0, xr)), mr[xr] = Wr[xr]);
-      return rr.concat(mr || Array.prototype.slice.call(Wr))
+    function Of(ff, tf, If) {
+      if (If || 2 === arguments.length)
+        for (var bf, ef = 0, Lf = tf.length; ef < Lf; ef++) !bf && ef in tf || (bf || (bf = Array.prototype.slice.call(tf, 0, ef)), bf[ef] = tf[ef]);
+      return ff.concat(bf || Array.prototype.slice.call(tf))
     }
 
-    function Qr(rr) {
-      return this instanceof Qr ? (this.v = rr, this) : new Qr(rr)
+    function kf(ff) {
+      return this instanceof kf ? (this.v = ff, this) : new kf(ff)
     }
 
-    function Fr(rr, Wr, or) {
+    function Kf(ff, tf, If) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var mr, xr = or.apply(rr, Wr || []),
-        Vr = [];
-      return mr = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), Zr("next"), Zr("throw"), Zr("return", (function(rr) {
-        return function(Wr) {
-          return Promise.resolve(Wr).then(rr, gr)
+      var bf, ef = If.apply(ff, tf || []),
+        Lf = [];
+      return bf = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), nf("next"), nf("throw"), nf("return", (function(ff) {
+        return function(tf) {
+          return Promise.resolve(tf).then(ff, df)
         }
-      })), mr[Symbol.asyncIterator] = function() {
+      })), bf[Symbol.asyncIterator] = function() {
         return this
-      }, mr;
+      }, bf;
 
-      function Zr(rr, Wr) {
-        xr[rr] && (mr[rr] = function(Wr) {
-          return new Promise((function(or, mr) {
-            Vr.push([rr, Wr, or, mr]) > 1 || dr(rr, Wr)
+      function nf(ff, tf) {
+        ef[ff] && (bf[ff] = function(tf) {
+          return new Promise((function(If, bf) {
+            Lf.push([ff, tf, If, bf]) > 1 || Ef(ff, tf)
           }))
-        }, Wr && (mr[rr] = Wr(mr[rr])))
+        }, tf && (bf[ff] = tf(bf[ff])))
       }
 
-      function dr(rr, Wr) {
+      function Ef(ff, tf) {
         try {
-          (or = xr[rr](Wr)).value instanceof Qr ? Promise.resolve(or.value.v).then(Rr, gr) : Xr(Vr[0][2], or)
-        } catch (mr) {
-          Xr(Vr[0][3], mr)
+          (If = ef[ff](tf)).value instanceof kf ? Promise.resolve(If.value.v).then(af, df) : sf(Lf[0][2], If)
+        } catch (bf) {
+          sf(Lf[0][3], bf)
         }
-        var or
+        var If
       }
 
-      function Rr(rr) {
-        dr("next", rr)
+      function af(ff) {
+        Ef("next", ff)
       }
 
-      function gr(rr) {
-        dr("throw", rr)
+      function df(ff) {
+        Ef("throw", ff)
       }
 
-      function Xr(rr, Wr) {
-        rr(Wr), Vr.shift(), Vr.length && dr(Vr[0][0], Vr[0][1])
+      function sf(ff, tf) {
+        ff(tf), Lf.shift(), Lf.length && Ef(Lf[0][0], Lf[0][1])
       }
     }
 
-    function ar(rr) {
-      var Wr, or;
-      return Wr = {}, mr("next"), mr("throw", (function(rr) {
-        throw rr
-      })), mr("return"), Wr[Symbol.iterator] = function() {
+    function lf(ff) {
+      var tf, If;
+      return tf = {}, bf("next"), bf("throw", (function(ff) {
+        throw ff
+      })), bf("return"), tf[Symbol.iterator] = function() {
         return this
-      }, Wr;
+      }, tf;
 
-      function mr(mr, xr) {
-        Wr[mr] = rr[mr] ? function(Wr) {
-          return (or = !or) ? {
-            value: Qr(rr[mr](Wr)),
+      function bf(bf, ef) {
+        tf[bf] = ff[bf] ? function(tf) {
+          return (If = !If) ? {
+            value: kf(ff[bf](tf)),
             done: !1
-          } : xr ? xr(Wr) : Wr
-        } : xr
+          } : ef ? ef(tf) : tf
+        } : ef
       }
     }
 
-    function Cr(rr) {
+    function Bf(ff) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var Wr, or = rr[Symbol.asyncIterator];
-      return or ? or.call(rr) : (rr = Dr(rr), Wr = {}, mr("next"), mr("throw"), mr("return"), Wr[Symbol.asyncIterator] = function() {
+      var tf, If = ff[Symbol.asyncIterator];
+      return If ? If.call(ff) : (ff = Uf(ff), tf = {}, bf("next"), bf("throw"), bf("return"), tf[Symbol.asyncIterator] = function() {
         return this
-      }, Wr);
+      }, tf);
 
-      function mr(or) {
-        Wr[or] = rr[or] && function(Wr) {
-          return new Promise((function(mr, xr) {
-            (function(rr, Wr, or, mr) {
-              Promise.resolve(mr).then((function(Wr) {
-                rr({
-                  value: Wr,
-                  done: or
+      function bf(If) {
+        tf[If] = ff[If] && function(tf) {
+          return new Promise((function(bf, ef) {
+            (function(ff, tf, If, bf) {
+              Promise.resolve(bf).then((function(tf) {
+                ff({
+                  value: tf,
+                  done: If
                 })
-              }), Wr)
-            })(mr, xr, (Wr = rr[or](Wr)).done, Wr.value)
+              }), tf)
+            })(bf, ef, (tf = ff[If](tf)).done, tf.value)
           }))
         }
       }
     }
 
-    function Ar(rr, Wr) {
-      return Object.defineProperty ? Object.defineProperty(rr, "raw", {
-        value: Wr
-      }) : rr.raw = Wr, rr
+    function Qf(ff, tf) {
+      return Object.defineProperty ? Object.defineProperty(ff, "raw", {
+        value: tf
+      }) : ff.raw = tf, ff
     }
-    var fr = Object.create ? function(rr, Wr) {
-        Object.defineProperty(rr, "default", {
+    var Yf = Object.create ? function(ff, tf) {
+        Object.defineProperty(ff, "default", {
           enumerable: !0,
-          value: Wr
+          value: tf
         })
-      } : function(rr, Wr) {
-        rr.default = Wr
+      } : function(ff, tf) {
+        ff.default = tf
       },
-      wr = function(rr) {
-        return wr = Object.getOwnPropertyNames || function(rr) {
-          var Wr = [];
-          for (var or in rr) Object.prototype.hasOwnProperty.call(rr, or) && (Wr[Wr.length] = or);
-          return Wr
-        }, wr(rr)
+      Af = function(ff) {
+        return Af = Object.getOwnPropertyNames || function(ff) {
+          var tf = [];
+          for (var If in ff) Object.prototype.hasOwnProperty.call(ff, If) && (tf[tf.length] = If);
+          return tf
+        }, Af(ff)
       };
 
-    function Or(rr) {
-      if (rr && rr.__esModule) return rr;
-      var Wr = {};
-      if (null != rr)
-        for (var or = wr(rr), mr = 0; mr < or.length; mr++) "default" !== or[mr] && Ur(Wr, rr, or[mr]);
-      return fr(Wr, rr), Wr
+    function Sf(ff) {
+      if (ff && ff.__esModule) return ff;
+      var tf = {};
+      if (null != ff)
+        for (var If = Af(ff), bf = 0; bf < If.length; bf++) "default" !== If[bf] && Cf(tf, ff, If[bf]);
+      return Yf(tf, ff), tf
     }
 
-    function kr(rr) {
-      return rr && rr.__esModule ? rr : {
-        default: rr
+    function Vf(ff) {
+      return ff && ff.__esModule ? ff : {
+        default: ff
       }
     }
 
-    function hr(rr, Wr, or, mr) {
-      if ("a" === or && !mr) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof Wr ? rr !== Wr || !mr : !Wr.has(rr)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === or ? mr : "a" === or ? mr.call(rr) : mr ? mr.value : Wr.get(rr)
+    function jf(ff, tf, If, bf) {
+      if ("a" === If && !bf) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof tf ? ff !== tf || !bf : !tf.has(ff)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === If ? bf : "a" === If ? bf.call(ff) : bf ? bf.value : tf.get(ff)
     }
 
-    function cr(rr, Wr, or, mr, xr) {
-      if ("m" === mr) throw new TypeError("Private method is not writable");
-      if ("a" === mr && !xr) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof Wr ? rr !== Wr || !xr : !Wr.has(rr)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === mr ? xr.call(rr, or) : xr ? xr.value = or : Wr.set(rr, or), or
+    function Rf(ff, tf, If, bf, ef) {
+      if ("m" === bf) throw new TypeError("Private method is not writable");
+      if ("a" === bf && !ef) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof tf ? ff !== tf || !ef : !tf.has(ff)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === bf ? ef.call(ff, If) : ef ? ef.value = If : tf.set(ff, If), If
     }
 
-    function br(rr, Wr) {
-      if (null === Wr || "object" !== typeof Wr && "function" !== typeof Wr) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof rr ? Wr === rr : rr.has(Wr)
+    function Pf(ff, tf) {
+      if (null === tf || "object" !== typeof tf && "function" !== typeof tf) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof ff ? tf === ff : ff.has(tf)
     }
 
-    function Gr(rr, Wr, or) {
-      if (null !== Wr && void 0 !== Wr) {
-        if ("object" !== typeof Wr && "function" !== typeof Wr) throw new TypeError("Object expected.");
-        var mr, xr;
-        if (or) {
+    function yf(ff, tf, If) {
+      if (null !== tf && void 0 !== tf) {
+        if ("object" !== typeof tf && "function" !== typeof tf) throw new TypeError("Object expected.");
+        var bf, ef;
+        if (If) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          mr = Wr[Symbol.asyncDispose]
+          bf = tf[Symbol.asyncDispose]
         }
-        if (void 0 === mr) {
+        if (void 0 === bf) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          mr = Wr[Symbol.dispose], or && (xr = mr)
+          bf = tf[Symbol.dispose], If && (ef = bf)
         }
-        if ("function" !== typeof mr) throw new TypeError("Object not disposable.");
-        xr && (mr = function() {
+        if ("function" !== typeof bf) throw new TypeError("Object not disposable.");
+        ef && (bf = function() {
           try {
-            xr.call(this)
-          } catch (rr) {
-            return Promise.reject(rr)
+            ef.call(this)
+          } catch (ff) {
+            return Promise.reject(ff)
           }
-        }), rr.stack.push({
-          value: Wr,
-          dispose: mr,
-          async: or
+        }), ff.stack.push({
+          value: tf,
+          dispose: bf,
+          async: If
         })
-      } else or && rr.stack.push({
+      } else If && ff.stack.push({
         async: !0
       });
-      return Wr
+      return tf
     }
-    var tr = "function" === typeof SuppressedError ? SuppressedError : function(rr, Wr, or) {
-      var mr = new Error(or);
-      return mr.name = "SuppressedError", mr.error = rr, mr.suppressed = Wr, mr
+    var mf = "function" === typeof SuppressedError ? SuppressedError : function(ff, tf, If) {
+      var bf = new Error(If);
+      return bf.name = "SuppressedError", bf.error = ff, bf.suppressed = tf, bf
     };
 
-    function er(rr) {
-      function Wr(Wr) {
-        rr.error = rr.hasError ? new tr(Wr, rr.error, "An error was suppressed during disposal.") : Wr, rr.hasError = !0
+    function hf(ff) {
+      function tf(tf) {
+        ff.error = ff.hasError ? new mf(tf, ff.error, "An error was suppressed during disposal.") : tf, ff.hasError = !0
       }
-      var or, mr = 0;
-      return function xr() {
-        for (; or = rr.stack.pop();) try {
-          if (!or.async && 1 === mr) return mr = 0, rr.stack.push(or), Promise.resolve().then(xr);
-          if (or.dispose) {
-            var Vr = or.dispose.call(or.value);
-            if (or.async) return mr |= 2, Promise.resolve(Vr).then(xr, (function(rr) {
-              return Wr(rr), xr()
+      var If, bf = 0;
+      return function ef() {
+        for (; If = ff.stack.pop();) try {
+          if (!If.async && 1 === bf) return bf = 0, ff.stack.push(If), Promise.resolve().then(ef);
+          if (If.dispose) {
+            var Lf = If.dispose.call(If.value);
+            if (If.async) return bf |= 2, Promise.resolve(Lf).then(ef, (function(ff) {
+              return tf(ff), ef()
             }))
-          } else mr |= 1
-        } catch (Zr) {
-          Wr(Zr)
+          } else bf |= 1
+        } catch (nf) {
+          tf(nf)
         }
-        if (1 === mr) return rr.hasError ? Promise.reject(rr.error) : Promise.resolve();
-        if (rr.hasError) throw rr.error
+        if (1 === bf) return ff.hasError ? Promise.reject(ff.error) : Promise.resolve();
+        if (ff.hasError) throw ff.error
       }()
     }
 
-    function Ir(rr, Wr) {
-      return "string" === typeof rr && /^\.\.?\//.test(rr) ? rr.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(rr, or, mr, xr, Vr) {
-        return or ? Wr ? ".jsx" : ".js" : !mr || xr && Vr ? mr + xr + "." + Vr.toLowerCase() + "js" : rr
-      })) : rr
+    function vf(ff, tf) {
+      return "string" === typeof ff && /^\.\.?\//.test(ff) ? ff.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(ff, If, bf, ef, Lf) {
+        return If ? tf ? ".jsx" : ".js" : !bf || ef && Lf ? bf + ef + "." + Lf.toLowerCase() + "js" : ff
+      })) : ff
     }
-    const vr = {
-      __extends: xr,
-      __assign: Vr,
-      __rest: Zr,
-      __decorate: dr,
-      __param: Rr,
-      __esDecorate: gr,
-      __runInitializers: Xr,
-      __propKey: nr,
-      __setFunctionName: Sr,
-      __metadata: Er,
-      __awaiter: Br,
-      __generator: Nr,
-      __createBinding: Ur,
-      __exportStar: zr,
-      __values: Dr,
-      __read: pr,
-      __spread: Kr,
-      __spreadArrays: Lr,
-      __spreadArray: lr,
-      __await: Qr,
-      __asyncGenerator: Fr,
-      __asyncDelegator: ar,
-      __asyncValues: Cr,
-      __makeTemplateObject: Ar,
-      __importStar: Or,
-      __importDefault: kr,
-      __classPrivateFieldGet: hr,
-      __classPrivateFieldSet: cr,
-      __classPrivateFieldIn: br,
-      __addDisposableResource: Gr,
-      __disposeResources: er,
-      __rewriteRelativeImportExtension: Ir
+    const Nf = {
+      __extends: ef,
+      __assign: Lf,
+      __rest: nf,
+      __decorate: Ef,
+      __param: af,
+      __esDecorate: df,
+      __runInitializers: sf,
+      __propKey: Df,
+      __setFunctionName: zf,
+      __metadata: uf,
+      __awaiter: Xf,
+      __generator: of,
+      __createBinding: Cf,
+      __exportStar: wf,
+      __values: Uf,
+      __read: Jf,
+      __spread: rf,
+      __spreadArrays: Tf,
+      __spreadArray: Of,
+      __await: kf,
+      __asyncGenerator: Kf,
+      __asyncDelegator: lf,
+      __asyncValues: Bf,
+      __makeTemplateObject: Qf,
+      __importStar: Sf,
+      __importDefault: Vf,
+      __classPrivateFieldGet: jf,
+      __classPrivateFieldSet: Rf,
+      __classPrivateFieldIn: Pf,
+      __addDisposableResource: yf,
+      __disposeResources: hf,
+      __rewriteRelativeImportExtension: vf
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

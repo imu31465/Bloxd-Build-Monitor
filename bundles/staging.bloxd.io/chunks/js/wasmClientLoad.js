@@ -1,182 +1,182 @@
 export const id = 81;
 export const ids = [81];
 export const modules = {
-  40136: (rr, Wr, or) => {
-    async function mr(rr) {
-      const Wr = await fetch(rr, {
+  40157: (ff, tf, If) => {
+    async function bf(ff) {
+      const tf = await fetch(ff, {
         priority: "low"
       });
-      if (!Wr.ok) throw new Error(`Fetching ${rr} failed: HTTP ${Wr.status}`);
-      const or = Wr.body.getReader();
-      for (; !(await or.read()).done;);
+      if (!tf.ok) throw new Error(`Fetching ${ff} failed: HTTP ${tf.status}`);
+      const If = tf.body.getReader();
+      for (; !(await If.read()).done;);
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      d: () => bf
     })
   },
-  42006: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      prefetchWasmClient: () => Ar,
-      probeWebgl2AheadOfJoin: () => Br.W,
-      startJoinLoad: () => Qr,
-      startLoadAheadOfJoin: () => ar
+  41979: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      prefetchWasmClient: () => Qf,
+      probeWebgl2AheadOfJoin: () => Xf.eb,
+      startJoinLoad: () => kf,
+      startLoadAheadOfJoin: () => lf
     });
-    var mr = or(3042),
-      xr = or(42044),
-      Vr = or(42030),
-      Zr = or(42011),
-      dr = or(1452),
-      Rr = or(39731),
-      gr = (or(39849), or(42026)),
-      Xr = or(40276),
-      nr = or(40136),
-      Sr = or(2770),
-      Er = or(2667),
-      Br = or(39726),
-      Nr = or(42042),
-      Ur = or(39689);
-    const zr = "[bloxd-wasm-client]";
-    let Dr = null,
-      pr = null,
-      Kr = null,
-      Lr = null,
-      lr = null;
+    var bf = If(3087),
+      ef = If(42022),
+      Lf = If(42e3),
+      nf = If(41984),
+      Ef = If(1494),
+      af = If(39749),
+      df = (If(39873), If(41998)),
+      sf = If(40290),
+      Df = If(40157),
+      zf = If(2850),
+      uf = If(2757),
+      Xf = If(39740),
+      of = If(42015),
+      Cf = If(39705);
+    const wf = "[bloxd-wasm-client]";
+    let Uf = null,
+      Jf = null,
+      rf = null,
+      Tf = null,
+      Of = null;
 
-    function Qr() {
-      return Lr ??= (async () => {
+    function kf() {
+      return Tf ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const rr = await (0, Br.S)();
-        if (null === rr) return;
-        if ((0, Rr.u)(rr)) return (0, Br._)("none"), void Fr("none");
-        (0, Br._)(rr.backend);
-        const Wr = await rr.load();
-        Fr(Wr.name);
-        const or = "unloaded" === (0, mr.B)();
-        if (or && (0, Br.r)(), !await (0, Nr.e)(Wr)) return void console.warn(`${zr} the join's early wasm load failed: the boot loads the client itself`);
-        if (!or) return;
-        const Vr = (0, xr.p)(Wr.name);
-        void 0 !== Vr ? (0, dr.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(Vr.ms)
+        const ff = await (0, Xf.ab)();
+        if (null === ff) return;
+        if ((0, af.z)(ff)) return (0, Xf.ib)("none"), void Kf("none");
+        (0, Xf.ib)(ff.backend);
+        const tf = await ff.load();
+        Kf(tf.name);
+        const If = "unloaded" === (0, bf.t)();
+        if (If && (0, Xf.v)(), !await (0, of.c)(tf)) return void console.warn(`${wf} the join's early wasm load failed: the boot loads the client itself`);
+        if (!If) return;
+        const Lf = (0, ef.o)(tf.name);
+        void 0 !== Lf ? (0, Ef.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(Lf.ms)
         }, {
-          path: Vr.path,
-          build: Wr.name
-        }) : console.warn(`${zr} the join's wasm load left no record of how it compiled ${Wr.name}`)
-      })().catch((rr => {
-        console.warn(`${zr} the join's early wasm load did not start: the boot loads the client itself`, rr)
-      })), Lr
+          path: Lf.path,
+          build: tf.name
+        }) : console.warn(`${wf} the join's wasm load left no record of how it compiled ${tf.name}`)
+      })().catch((ff => {
+        console.warn(`${wf} the join's early wasm load did not start: the boot loads the client itself`, ff)
+      })), Tf
     }
 
-    function Fr(rr) {
-      null !== lr && (0, dr.logClientMeasurement)("wasm_compile_ahead", {
-        hit: lr.name === rr ? 1 : 0
+    function Kf(ff) {
+      null !== Of && (0, Ef.logClientMeasurement)("wasm_compile_ahead", {
+        hit: Of.name === ff ? 1 : 0
       }, {
-        guessed: lr.name,
-        loaded: rr,
-        basis: lr.first ? "first" : "recorded"
+        guessed: Of.name,
+        loaded: ff,
+        basis: Of.first ? "first" : "recorded"
       })
     }
 
-    function ar() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === Kr) {
-        var Wr;
-        const or = performance.now();
-        (0, Xr.c)({
+    function lf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === rf) {
+        var tf;
+        const If = performance.now();
+        (0, sf.c)({
           step: "start"
         });
-        const mr = null !== (Wr = rr.joinStarted) && void 0 !== Wr ? Wr : () => !1;
-        Kr = Promise.all([Ar(rr), Cr(mr)]).then((rr => {
-          let [Wr, mr] = rr;
-          (0, Xr.c)({
+        const bf = null !== (tf = ff.joinStarted) && void 0 !== tf ? tf : () => !1;
+        rf = Promise.all([Qf(ff), Bf(bf)]).then((ff => {
+          let [tf, bf] = ff;
+          (0, sf.c)({
             step: "finish",
-            compile: mr,
-            files: Wr,
-            ahead: (0, xr.l)(),
-            tookMs: performance.now() - or
+            compile: bf,
+            files: tf,
+            ahead: (0, ef.l)(),
+            tookMs: performance.now() - If
           })
         }))
       }
-      return Kr
+      return rf
     }
 
-    function Cr(rr) {
-      return pr ??= (async () => {
+    function Bf(ff) {
+      return Jf ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, Sr.k)()) return "ios_low_memory";
-        const Wr = !(0, Br.f)(),
-          or = await (0, Br.m)();
-        return null === or ? "no_build" : rr() ? "join_first" : "unloaded" !== (0, mr.B)() ? "load_started" : (lr = {
-          name: or.name,
-          first: Wr
-        }, await (0, xr.h)([or, Zr.d], "low"), or.name)
-      })().catch((rr => (console.warn(`${zr} the compile ahead of the join did not start: the join loads the client itself`, rr), "failed"))), pr
+        if ((0, zf.h)()) return "ios_low_memory";
+        const tf = !(0, Xf.j)(),
+          If = await (0, Xf.q)();
+        return null === If ? "no_build" : ff() ? "join_first" : "unloaded" !== (0, bf.t)() ? "load_started" : (Of = {
+          name: If.name,
+          first: tf
+        }, await (0, ef.h)([If, nf.h], "low"), If.name)
+      })().catch((ff => (console.warn(`${wf} the compile ahead of the join did not start: the join loads the client itself`, ff), "failed"))), Jf
     }
 
-    function Ar() {
+    function Qf() {
       let {
-        joinStarted: rr = () => !1,
-        language: Wr = ""
+        joinStarted: ff = () => !1,
+        language: tf = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return Dr ??= async function(rr, Wr) {
-        const or = await async function(rr) {
-          if (rr()) return "join_first";
-          let Wr;
+      return Uf ??= async function(ff, tf) {
+        const If = await async function(ff) {
+          if (ff()) return "join_first";
+          let tf;
           try {
-            var or;
-            const rr = await fetch((0, Er.d)("static/js/u5xdw.wasmJoinFiles.json"), {
-              ...Er.c,
+            var If;
+            const ff = await fetch((0, uf.i)("static/js/b4ruis.wasmJoinFiles.json"), {
+              ...uf.e,
               priority: "low"
             });
-            if (rr.ok && /\bno-store\b/.test(null !== (or = rr.headers.get("Cache-Control")) && void 0 !== or ? or : "")) return "no_store";
-            Wr = await (0, Er.g)(rr)
-          } catch (xr) {
-            return console.warn(`${zr} the join's chunk list did not load: the join downloads its chunks itself`, xr), rr() ? "join_first" : "list_failed"
+            if (ff.ok && /\bno-store\b/.test(null !== (If = ff.headers.get("Cache-Control")) && void 0 !== If ? If : "")) return "no_store";
+            tf = await (0, uf.m)(ff)
+          } catch (ef) {
+            return console.warn(`${wf} the join's chunk list did not load: the join downloads its chunks itself`, ef), ff() ? "join_first" : "list_failed"
           }
-          if (rr()) return "join_first";
-          const mr = document.createElement("link").relList.supports("prefetch");
-          for (const Vr of Wr) {
-            const rr = (0, Er.d)(Vr);
-            mr ? fr(rr) : (0, nr.b)(rr).catch((Wr => {
-              console.warn(`${zr} prefetching ${rr} failed`, Wr)
+          if (ff()) return "join_first";
+          const bf = document.createElement("link").relList.supports("prefetch");
+          for (const Lf of tf) {
+            const ff = (0, uf.i)(Lf);
+            bf ? Yf(ff) : (0, Df.d)(ff).catch((tf => {
+              console.warn(`${wf} prefetching ${ff} failed`, tf)
             }))
           }
           return "done"
-        }(rr);
-        if ("done" !== or && "list_failed" !== or) return or;
-        const mr = [(0, nr.b)((0, Ur.d)())];
-        (0, Ur.c)(Wr) && mr.push((0, nr.b)((0, Ur.g)()));
-        "undefined" !== typeof WebAssembly && ((0, gr.h)(), mr.push((0, Vr.e)(Zr.b)));
-        return await Promise.all(mr), or
-      }(rr, Wr).catch((rr => (console.warn(`${zr} the prefetch failed: the join downloads the client itself`, rr), "failed"))), Dr
+        }(ff);
+        if ("done" !== If && "list_failed" !== If) return If;
+        const bf = [(0, Df.d)((0, Cf.h)())];
+        (0, Cf.d)(tf) && bf.push((0, Df.d)((0, Cf.l)()));
+        "undefined" !== typeof WebAssembly && ((0, df.e)(), bf.push((0, Lf.g)(nf.d)));
+        return await Promise.all(bf), If
+      }(ff, tf).catch((ff => (console.warn(`${wf} the prefetch failed: the join downloads the client itself`, ff), "failed"))), Uf
     }
 
-    function fr(rr) {
-      const Wr = document.createElement("link");
-      Wr.rel = "prefetch", Wr.href = rr, rr.endsWith(".js") && (Wr.crossOrigin = "anonymous"), document.head.appendChild(Wr)
+    function Yf(ff) {
+      const tf = document.createElement("link");
+      tf.rel = "prefetch", tf.href = ff, ff.endsWith(".js") && (tf.crossOrigin = "anonymous"), document.head.appendChild(tf)
     }
   },
-  40276: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr
+  40290: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    var mr = or(1452);
+    var bf = If(1494);
 
-    function xr(rr) {
-      const Wr = Math.round(performance.now());
-      if ("finish" === rr.step) {
+    function ef(ff) {
+      const tf = Math.round(performance.now());
+      if ("finish" === ff.step) {
         const {
-          tookMs: or,
-          ...xr
-        } = rr;
-        (0, mr.logClientMeasurement)("wasm_load_ahead", {
-          ms: Wr,
-          took: Math.round(or)
-        }, xr)
-      } else(0, mr.logClientMeasurement)("wasm_load_ahead", {
-        ms: Wr
-      }, rr)
+          tookMs: If,
+          ...ef
+        } = ff;
+        (0, bf.logClientMeasurement)("wasm_load_ahead", {
+          ms: tf,
+          took: Math.round(If)
+        }, ef)
+      } else(0, bf.logClientMeasurement)("wasm_load_ahead", {
+        ms: tf
+      }, ff)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

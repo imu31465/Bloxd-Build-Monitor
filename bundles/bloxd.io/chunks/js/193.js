@@ -1,486 +1,486 @@
 export const id = 193;
 export const ids = [193];
 export const modules = {
-  40486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Ur,
-      d: () => Dr,
-      h: () => Er,
-      j: () => Kr,
-      k: () => Sr,
-      n: () => pr,
-      r: () => zr
+  40495: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf,
+      i: () => Uf,
+      j: () => uf,
+      k: () => rf,
+      o: () => zf,
+      q: () => Jf,
+      s: () => wf
     });
-    var mr = or(37380),
-      xr = or(3976),
-      Vr = or(3978),
-      Zr = or(11231),
-      dr = or(1725),
-      Rr = or(40055),
-      gr = or(68),
-      Xr = or(79),
-      nr = or(1425);
+    var bf = If(37375),
+      ef = If(3982),
+      Lf = If(3984),
+      nf = If(11211),
+      Ef = If(1761),
+      af = If(40070),
+      df = If(77),
+      sf = If(88),
+      Df = If(1474);
 
-    function Sr() {
-      var rr;
-      return (0, dr.i)(xr.h, (0, xr.y)()), (0, nr.jsx)(nr.Fragment, {
-        children: null === (rr = (0, xr.y)()) || void 0 === rr ? void 0 : rr.content
+    function zf() {
+      var ff;
+      return (0, Ef.f)(ef.h, (0, ef.D)()), (0, Df.jsx)(Df.Fragment, {
+        children: null === (ff = (0, ef.D)()) || void 0 === ff ? void 0 : ff.content
       })
     }
 
-    function Er(rr) {
-      var Wr;
+    function uf(ff) {
+      var tf;
       let {
-        show: or
-      } = rr;
-      (0, dr.i)(xr.h, (0, xr.y)());
-      const Rr = null === (Wr = (0, xr.y)()) || void 0 === Wr ? void 0 : Wr.menu;
-      return (0, gr.useEffect)((() => {
-        var rr;
-        or || (null === Rr || void 0 === Rr || null === (rr = Rr.onClose) || void 0 === rr || rr.call(Rr), (0, Vr.n)())
-      }), [or, Rr]), (0, gr.useEffect)((() => or ? (0, Zr.f)(Vr.w, Vr.e) : void 0), [or]), (0, nr.jsx)(mr.b, {
-        showing: or,
+        show: If
+      } = ff;
+      (0, Ef.f)(ef.h, (0, ef.D)());
+      const af = null === (tf = (0, ef.D)()) || void 0 === tf ? void 0 : tf.menu;
+      return (0, df.useEffect)((() => {
+        var ff;
+        If || (null === af || void 0 === af || null === (ff = af.onClose) || void 0 === ff || ff.call(af), (0, Lf.o)())
+      }), [If, af]), (0, df.useEffect)((() => If ? (0, nf.e)(Lf.w, Lf.h) : void 0), [If]), (0, Df.jsx)(bf.c, {
+        showing: If,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Rr || void 0 === Rr ? void 0 : Rr.content
+        children: null === af || void 0 === af ? void 0 : af.content
       })
     }
-    const Br = new Map;
+    const Xf = new Map;
 
-    function Nr(rr) {
-      let Wr = Br.get(rr);
-      return Wr || (Wr = new Rr.d, Br.set(rr, Wr)), Wr
+    function of(ff) {
+      let tf = Xf.get(ff);
+      return tf || (tf = new af.d, Xf.set(ff, tf)), tf
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        placement: Wr = "bottom"
-      } = rr;
-      const or = (0, gr.useRef)(null);
-      return (0, gr.useLayoutEffect)((() => Nr(Wr).claim(or.current)), [Wr]), (0, nr.jsx)("div", {
-        ref: or,
-        id: `clientGameHud-${Wr}`,
+        placement: tf = "bottom"
+      } = ff;
+      const If = (0, df.useRef)(null);
+      return (0, df.useLayoutEffect)((() => of(tf).claim(If.current)), [tf]), (0, Df.jsx)("div", {
+        ref: If,
+        id: `clientGameHud-${tf}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zr(rr) {
-      return (0, Rr.h)(Nr(rr))
+    function wf(ff) {
+      return (0, af.g)(of(ff))
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        children: Wr,
-        placement: or = "bottom"
-      } = rr;
-      const mr = zr(or);
-      return mr ? (0, Xr.createPortal)(Wr, mr) : null
+        children: tf,
+        placement: If = "bottom"
+      } = ff;
+      const bf = wf(If);
+      return bf ? (0, sf.createPortal)(tf, bf) : null
     }
-    const pr = new Rr.d;
+    const Jf = new af.d;
 
-    function Kr() {
-      const rr = (0, Rr.h)(pr);
-      return (0, nr.jsx)("div", {
+    function rf() {
+      const ff = (0, af.g)(Jf);
+      return (0, Df.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === rr ? void 0 : {
-          "--top-hud-floor": `${rr}px`
+        style: null === ff ? void 0 : {
+          "--top-hud-floor": `${ff}px`
         },
-        children: (0, nr.jsx)(Ur, {
+        children: (0, Df.jsx)(Cf, {
           placement: "topCentre"
         })
       })
     }
   },
-  37380: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr
+  37375: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(6273),
-      xr = or(6278);
+    var bf = If(6279),
+      ef = If(6282);
 
-    function Vr(rr) {
+    function Lf(ff) {
       let {
-        children: Wr,
-        showing: or,
-        globallyUniqueKey: Vr,
-        alwaysMountChildren: Zr = !1,
-        doGameplayStartStopOnShow: dr = !0,
-        keepsMovement: Rr = !1
-      } = rr;
-      return (0, xr.b)(!0, or, Vr, Rr), (0, mr.d)(dr, or), or || Zr ? Wr : null
+        children: tf,
+        showing: If,
+        globallyUniqueKey: Lf,
+        alwaysMountChildren: nf = !1,
+        doGameplayStartStopOnShow: Ef = !0,
+        keepsMovement: af = !1
+      } = ff;
+      return (0, ef.d)(!0, If, Lf, af), (0, bf.b)(Ef, If), If || nf ? tf : null
     }
   },
-  37595: (rr, Wr, or) => {
-    or.d(Wr, {
-      A: () => Lr,
-      E: () => Sr,
-      G: () => ar,
-      e: () => Dr,
-      h: () => zr,
-      k: () => Nr,
-      o: () => Ur,
-      p: () => Rr,
-      q: () => gr,
-      r: () => Xr,
-      u: () => nr,
-      x: () => pr,
-      z: () => Kr
+  37571: (ff, tf, If) => {
+    If.d(tf, {
+      D: () => zf,
+      G: () => lf,
+      e: () => Uf,
+      g: () => wf,
+      k: () => of,
+      l: () => Cf,
+      m: () => af,
+      n: () => df,
+      q: () => sf,
+      r: () => Df,
+      s: () => Jf,
+      v: () => rf,
+      z: () => Tf
     });
-    var mr = or(68),
-      xr = or(4571),
-      Vr = or(4074),
-      Zr = or(25),
-      dr = or(5974);
-    const Rr = 8,
-      gr = "InGameHeaderContainer",
-      Xr = "TopRightElements",
-      nr = "TopRightAlerts";
+    var bf = If(77),
+      ef = If(4531),
+      Lf = If(4089),
+      nf = If(28),
+      Ef = If(5975);
+    const af = 8,
+      df = "InGameHeaderContainer",
+      sf = "TopRightElements",
+      Df = "TopRightAlerts";
 
-    function Sr(rr) {
-      const [Wr] = (0, xr.e)(), [or, Vr] = (0, mr.useState)(!1);
-      return (0, mr.useLayoutEffect)((() => {
-        if (!rr) return;
-        const Wr = document.querySelector(`.${gr}`),
-          or = document.querySelector(`.${Xr}`),
-          mr = () => {
-            const mr = rr.getBoundingClientRect(),
-              xr = Wr ? Wr.getBoundingClientRect().right : 0,
-              Zr = or ? or.getBoundingClientRect().left : window.innerWidth,
-              dr = mr.left < xr + Rr,
-              gr = mr.right > Zr - Rr;
-            Vr(dr || gr)
+    function zf(ff) {
+      const [tf] = (0, ef.b)(), [If, Lf] = (0, bf.useState)(!1);
+      return (0, bf.useLayoutEffect)((() => {
+        if (!ff) return;
+        const tf = document.querySelector(`.${df}`),
+          If = document.querySelector(`.${sf}`),
+          bf = () => {
+            const bf = ff.getBoundingClientRect(),
+              ef = tf ? tf.getBoundingClientRect().right : 0,
+              nf = If ? If.getBoundingClientRect().left : window.innerWidth,
+              Ef = bf.left < ef + af,
+              df = bf.right > nf - af;
+            Lf(Ef || df)
           };
-        mr();
-        const xr = new ResizeObserver(mr);
-        return xr.observe(rr), Wr && xr.observe(Wr), or && xr.observe(or), () => {
-          xr.disconnect()
+        bf();
+        const ef = new ResizeObserver(bf);
+        return ef.observe(ff), tf && ef.observe(tf), If && ef.observe(If), () => {
+          ef.disconnect()
         }
-      }), [rr, Wr]), or
+      }), [ff, tf]), If
     }
-    const Er = `.InGameUi .${gr}`,
-      Br = [Er, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Nr = `.InGameUi .${Xr}`,
-      Ur = `${Nr} .${dr.c}`,
-      zr = "cornerPushed",
-      Dr = 1e3;
+    const uf = `.InGameUi .${df}`,
+      Xf = [uf, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      of = `.InGameUi .${sf}`,
+      Cf = `${of} .${Ef.d}`,
+      wf = "cornerPushed",
+      Uf = 1e3;
 
-    function pr(rr, Wr, or) {
-      for (const mr of or) Wr.includes(mr) || rr.observe(mr);
-      for (const mr of Wr) or.includes(mr) || rr.unobserve(mr);
-      return or
-    }
-
-    function Kr(rr, Wr) {
-      return lr(rr).some((rr => Qr(rr, Wr)))
+    function Jf(ff, tf, If) {
+      for (const bf of If) tf.includes(bf) || ff.observe(bf);
+      for (const bf of tf) If.includes(bf) || ff.unobserve(bf);
+      return If
     }
 
-    function Lr(rr, Wr) {
-      return lr(rr).some((rr => {
-        var or;
-        return rr.getBoundingClientRect().bottom > Wr.top && 0 !== (null === (or = rr.closest(`.${dr.h}-exit`)) || void 0 === or ? void 0 : or.getBoundingClientRect().height) && Qr(rr, Wr)
+    function rf(ff, tf) {
+      return Of(ff).some((ff => kf(ff, tf)))
+    }
+
+    function Tf(ff, tf) {
+      return Of(ff).some((ff => {
+        var If;
+        return ff.getBoundingClientRect().bottom > tf.top && 0 !== (null === (If = ff.closest(`.${Ef.g}-exit`)) || void 0 === If ? void 0 : If.getBoundingClientRect().height) && kf(ff, tf)
       }))
     }
 
-    function lr(rr) {
-      return Array.from(rr.querySelectorAll(`:scope > .${dr.h} .NotificationToast`))
+    function Of(ff) {
+      return Array.from(ff.querySelectorAll(`:scope > .${Ef.g} .NotificationToast`))
     }
 
-    function Qr(rr, Wr) {
-      const or = rr.getBoundingClientRect(),
-        mr = new DOMMatrixReadOnly(getComputedStyle(rr).transform).m41;
-      return or.width > 0 && Wr.left < or.right - mr + Rr && Wr.right > or.left - mr - Rr
+    function kf(ff, tf) {
+      const If = ff.getBoundingClientRect(),
+        bf = new DOMMatrixReadOnly(getComputedStyle(ff).transform).m41;
+      return If.width > 0 && tf.left < If.right - bf + af && tf.right > If.left - bf - af
     }
-    const Fr = {
+    const Kf = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function ar(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr,
-        or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        xr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [dr, gr] = (0, mr.useState)(Fr), Xr = (0, mr.useRef)(null);
-      return (0, mr.useLayoutEffect)((() => {
-        if (!rr) return;
-        const mr = new ResizeObserver((() => {
-          lr()
+    function lf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff,
+        If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        ef = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [Ef, df] = (0, bf.useState)(Kf), sf = (0, bf.useRef)(null);
+      return (0, bf.useLayoutEffect)((() => {
+        if (!ff) return;
+        const bf = new ResizeObserver((() => {
+          Of()
         }));
-        mr.observe(rr), Wr && Wr !== rr && mr.observe(Wr);
-        let dr = [],
-          Sr = null;
+        bf.observe(ff), tf && tf !== ff && bf.observe(tf);
+        let Ef = [],
+          zf = null;
 
-        function zr(rr, Wr, or) {
-          gr((mr => mr.top === rr && mr.bottom === Wr && mr.belowToasts === or ? mr : {
-            top: rr,
-            bottom: Wr,
-            belowToasts: or
+        function wf(ff, tf, If) {
+          df((bf => bf.top === ff && bf.bottom === tf && bf.belowToasts === If ? bf : {
+            top: ff,
+            bottom: tf,
+            belowToasts: If
           }))
         }
 
-        function Lr(rr) {
-          var or, mr;
-          const xr = null !== (or = null === Wr || void 0 === Wr || null === (mr = Wr.offsetParent) || void 0 === mr ? void 0 : mr.getBoundingClientRect().top) && void 0 !== or ? or : 0;
-          return Math.ceil(rr + Rr / 2) - Math.round(xr)
+        function Tf(ff) {
+          var If, bf;
+          const ef = null !== (If = null === tf || void 0 === tf || null === (bf = tf.offsetParent) || void 0 === bf ? void 0 : bf.getBoundingClientRect().top) && void 0 !== If ? If : 0;
+          return Math.ceil(ff + af / 2) - Math.round(ef)
         }
 
-        function lr() {
-          var Wr;
-          const Vr = rr.getBoundingClientRect(),
-            Zr = Math.ceil(Vr.bottom),
-            gr = function() {
-              var rr, Wr;
-              const or = Br.map((rr => document.querySelector(rr))).filter((rr => null !== rr));
-              Sr = xr ? document.querySelector(Ur) : null;
-              const Vr = null === (rr = Sr) || void 0 === rr ? void 0 : rr.closest(Nr),
-                Zr = null === (Wr = Sr) || void 0 === Wr ? void 0 : Wr.closest(`.${nr}`);
-              return dr = pr(mr, dr, Sr && Vr && Zr ? [...or, Sr, Vr, Zr] : or), or
+        function Of() {
+          var tf;
+          const Lf = ff.getBoundingClientRect(),
+            nf = Math.ceil(Lf.bottom),
+            df = function() {
+              var ff, tf;
+              const If = Xf.map((ff => document.querySelector(ff))).filter((ff => null !== ff));
+              zf = ef ? document.querySelector(Cf) : null;
+              const Lf = null === (ff = zf) || void 0 === ff ? void 0 : ff.closest(of),
+                nf = null === (tf = zf) || void 0 === tf ? void 0 : tf.closest(`.${Df}`);
+              return Ef = Jf(bf, Ef, zf && Lf && nf ? [...If, zf, Lf, nf] : If), If
             }(),
-            Xr = function(rr) {
-              if (!Sr) return null;
-              const Wr = Sr.getBoundingClientRect();
-              return Wr.height <= 0 ? null : Kr(Sr, rr) ? Lr(Wr.bottom) : null
-            }(Vr),
-            Dr = gr.filter((rr => {
-              const Wr = rr.getBoundingClientRect();
-              return Wr.width > 0 && Wr.height > 0 && Vr.left < Wr.right + Rr && Vr.right > Wr.left - Rr
+            sf = function(ff) {
+              if (!zf) return null;
+              const tf = zf.getBoundingClientRect();
+              return tf.height <= 0 ? null : rf(zf, ff) ? Tf(tf.bottom) : null
+            }(Lf),
+            Uf = df.filter((ff => {
+              const tf = ff.getBoundingClientRect();
+              return tf.width > 0 && tf.height > 0 && Lf.left < tf.right + af && Lf.right > tf.left - af
             }));
-          if (0 === Dr.length && !or) return void zr(null, Zr, Xr);
-          const lr = gr.find((rr => rr.matches(Er)));
-          zr(Lr(Math.max(null !== (Wr = null === lr || void 0 === lr ? void 0 : lr.getBoundingClientRect().bottom) && void 0 !== Wr ? Wr : 0, ...Dr.map((rr => rr.getBoundingClientRect().bottom)))), Zr, Xr)
+          if (0 === Uf.length && !If) return void wf(null, nf, sf);
+          const Of = df.find((ff => ff.matches(uf)));
+          wf(Tf(Math.max(null !== (tf = null === Of || void 0 === Of ? void 0 : Of.getBoundingClientRect().bottom) && void 0 !== tf ? tf : 0, ...Uf.map((ff => ff.getBoundingClientRect().bottom)))), nf, sf)
         }
-        Xr.current = lr;
-        const Qr = setInterval(lr, Dr);
-        lr(), window.addEventListener("resize", lr);
-        const Fr = (0, Zr.m)(Vr.c, lr);
+        sf.current = Of;
+        const kf = setInterval(Of, Uf);
+        Of(), window.addEventListener("resize", Of);
+        const Kf = (0, nf.g)(Lf.i, Of);
         return () => {
-          Xr.current = null, mr.disconnect(), clearInterval(Qr), window.removeEventListener("resize", lr), Fr()
+          sf.current = null, bf.disconnect(), clearInterval(kf), window.removeEventListener("resize", Of), Kf()
         }
-      }), [rr, Wr, or, xr]), (0, mr.useLayoutEffect)((() => {
-        var rr;
-        null === (rr = Xr.current) || void 0 === rr || rr.call(Xr)
-      }), [dr.top, dr.belowToasts]), dr
+      }), [ff, tf, If, ef]), (0, bf.useLayoutEffect)((() => {
+        var ff;
+        null === (ff = sf.current) || void 0 === ff || ff.call(sf)
+      }), [Ef.top, Ef.belowToasts]), Ef
     }
   },
-  40518: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      g: () => xr,
-      i: () => Vr
+  40519: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      e: () => ef,
+      f: () => Lf
     });
-    var mr = or(68);
+    var bf = If(77);
 
-    function xr(rr) {
-      return dr(rr, Rr)
+    function ef(ff) {
+      return Ef(ff, af)
     }
 
-    function Vr(rr) {
-      return dr(rr, gr)
+    function Lf(ff) {
+      return Ef(ff, df)
     }
 
-    function Zr(rr) {
-      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
+    function nf(ff) {
+      return `${Math.floor(ff/60)}:${String(ff%60).padStart(2,"0")}`
     }
 
-    function dr(rr, Wr) {
-      const [, or] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        if (0 === rr) return;
-        const mr = window.setInterval((() => {
-          const mr = Wr(rr);
-          or((Wr => (null === Wr || void 0 === Wr ? void 0 : Wr.endsAt) === rr && Wr.value === mr ? Wr : {
-            endsAt: rr,
-            value: mr
+    function Ef(ff, tf) {
+      const [, If] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        if (0 === ff) return;
+        const bf = window.setInterval((() => {
+          const bf = tf(ff);
+          If((tf => (null === tf || void 0 === tf ? void 0 : tf.endsAt) === ff && tf.value === bf ? tf : {
+            endsAt: ff,
+            value: bf
           }))
         }), 250);
         return () => {
-          window.clearInterval(mr)
+          window.clearInterval(bf)
         }
-      }), [rr, Wr]), Wr(rr)
+      }), [ff, tf]), tf(ff)
     }
 
-    function Rr(rr) {
-      return (rr - performance.now()) / 1e3
+    function af(ff) {
+      return (ff - performance.now()) / 1e3
     }
 
-    function gr(rr) {
-      return Math.max(0, Math.ceil(Rr(rr)))
+    function df(ff) {
+      return Math.max(0, Math.ceil(af(ff)))
     }
   },
-  11231: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      f: () => xr
+  11211: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      e: () => ef
     });
-    let mr = null;
-    const xr = function(rr) {
-        const Wr = {
-          cycle: rr,
+    let bf = null;
+    const ef = function(ff) {
+        const tf = {
+          cycle: ff,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mr = Wr, () => {
-          mr === Wr && (mr = null)
+        return bf = tf, () => {
+          bf === tf && (bf = null)
         }
       },
-      Vr = () => {
-        var rr;
-        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
+      Lf = () => {
+        var ff;
+        return null !== (ff = bf) && void 0 !== ff && ff.canCycle() ? bf.cycle : null
       }
   },
-  63884: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      f: () => Vr
+  64095: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => bf,
+      h: () => Lf
     });
-    const mr = 1 / .6,
-      xr = {
+    const bf = 1 / .6,
+      ef = {
         kind: "smokePuff"
       };
-    class Vr {
-      constructor(rr, Wr, or) {
-        this.style = rr, this.capacity = Wr, this.half = or, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class Lf {
+      constructor(ff, tf, If) {
+        this.style = ff, this.capacity = tf, this.half = If, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(rr, Wr, or) {
-        var mr;
-        let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (or === this.lastFrame) return !1;
-        if (this.lastFrame = or, this.hidden) return !0;
+      emit(ff, tf, If) {
+        var bf;
+        let ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (If === this.lastFrame) return !1;
+        if (this.lastFrame = If, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const Vr = null !== (mr = this.particles) && void 0 !== mr ? mr : this.make(rr, Wr, or);
-        return Vr && (Vr.moveTo(Wr, this.half), Vr.emit(xr)), !0
+        const Lf = null !== (bf = this.particles) && void 0 !== bf ? bf : this.make(ff, tf, If);
+        return Lf && (Lf.moveTo(tf, this.half), Lf.emit(ef)), !0
       }
-      make(rr, Wr, or) {
-        if (or - this.failedFrame < this.retryFrames && or >= this.failedFrame) return null;
-        const Vr = rr.createParticles(function(rr, Wr) {
-          var or;
+      make(ff, tf, If) {
+        if (If - this.failedFrame < this.retryFrames && If >= this.failedFrame) return null;
+        const Lf = ff.createParticles(function(ff, tf) {
+          var If;
           const [
-            [Vr, Zr, dr],
-            [Rr, gr, Xr]
-          ] = rr.colours, [nr, Sr] = "number" === typeof rr.alpha ? [rr.alpha, rr.alpha] : rr.alpha;
+            [Lf, nf, Ef],
+            [af, df, sf]
+          ] = ff.colours, [Df, zf] = "number" === typeof ff.alpha ? [ff.alpha, ff.alpha] : ff.alpha;
           return {
-            texture: null !== (or = rr.texture) && void 0 !== or ? or : rr.soft ? xr : "square_particle",
-            capacity: Wr,
-            minLifeTime: rr.life[0] / mr,
-            maxLifeTime: rr.life[1] / mr,
-            minEmitPower: rr.power[0] * mr,
-            maxEmitPower: rr.power[1] * mr,
-            minSize: rr.size[0],
-            maxSize: rr.size[1],
+            texture: null !== (If = ff.texture) && void 0 !== If ? If : ff.soft ? ef : "square_particle",
+            capacity: tf,
+            minLifeTime: ff.life[0] / bf,
+            maxLifeTime: ff.life[1] / bf,
+            minEmitPower: ff.power[0] * bf,
+            maxEmitPower: ff.power[1] * bf,
+            minSize: ff.size[0],
+            maxSize: ff.size[1],
             emitRate: 0,
-            gravity: [0, rr.lift * mr * mr, 0],
-            dir1: [-rr.spread, 1, -rr.spread],
-            dir2: [rr.spread, 1, rr.spread],
+            gravity: [0, ff.lift * bf * bf, 0],
+            dir1: [-ff.spread, 1, -ff.spread],
+            dir2: [ff.spread, 1, ff.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [Vr, Zr, dr, nr],
-              maxColor: [Rr, gr, Xr, Sr]
+              minColor: [Lf, nf, Ef, Df],
+              maxColor: [af, df, sf, zf]
             }, {
               timeFraction: 1,
-              minColor: [Vr, Zr, dr, 0],
-              maxColor: [Rr, gr, Xr, 0]
+              minColor: [Lf, nf, Ef, 0],
+              maxColor: [af, df, sf, 0]
             }],
-            blendMode: rr.blendMode
+            blendMode: ff.blendMode
           }
         }(this.style, this.capacity), {
-          pos: Wr,
+          pos: tf,
           half: this.half
         });
-        return Vr.isLive() ? (this.retryFrames = 0, this.particles = Vr, Vr) : (Vr.dispose(), this.failedFrame = or, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return Lf.isLive() ? (this.retryFrames = 0, this.particles = Lf, Lf) : (Lf.dispose(), this.failedFrame = If, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var rr;
-        null === (rr = this.particles) || void 0 === rr || rr.stop(), this.particles = null, this.retryFrames = 0
+        var ff;
+        null === (ff = this.particles) || void 0 === ff || ff.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  64402: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr
+  64607: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    var mr = or(103);
-    class xr {
-      constructor(rr, Wr) {
-        this.api = rr, this.style = Wr, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, mr.isMobile)() ? Wr.touch : Wr.desktop;
+    var bf = If(99);
+    class ef {
+      constructor(ff, tf) {
+        this.api = ff, this.style = tf, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, bf.isMobile)() ? tf.touch : tf.desktop;
         const {
-          half: or,
-          low: xr,
-          high: Vr
-        } = Wr.box;
-        this.boxHalfExtents = [or, (Vr - xr) / 2, or]
+          half: If,
+          low: ef,
+          high: Lf
+        } = tf.box;
+        this.boxHalfExtents = [If, (Lf - ef) / 2, If]
       }
-      onAfterRender(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const or = performance.now(),
-          mr = 0 === this.lastMs ? 0 : Math.min(or - this.lastMs, 250) / 1e3;
-        this.lastMs = or;
+      onAfterRender(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const If = performance.now(),
+          bf = 0 === this.lastMs ? 0 : Math.min(If - this.lastMs, 250) / 1e3;
+        this.lastMs = If;
         const {
-          half: xr,
-          low: Vr,
-          high: Zr
-        } = this.style.box, dr = Math.hypot(rr[0] - this.last[0], rr[1] - this.last[1], rr[2] - this.last[2]) > xr;
-        if (this.last[0] = rr[0], this.last[1] = rr[1], this.last[2] = rr[2], dr && this.dispose(), (dr || or >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = or + 250, this.roofed = this.hasRoof(rr)), !this.api.particlesEnabled()) return void this.dispose();
-        const Rr = this.tier.perS * Wr;
-        if (this.roofed || Rr <= 0) return void(this.budget = 0);
-        const gr = this.at;
-        let Xr;
-        gr[0] = rr[0], gr[1] = rr[1] + (Vr + Zr) / 2, gr[2] = rr[2], this.system ? (this.budget = Math.min(this.budget + Rr * mr, Rr / 4), Xr = Math.floor(this.budget), this.budget -= Xr) : (this.system = this.api.createParticles({
+          half: ef,
+          low: Lf,
+          high: nf
+        } = this.style.box, Ef = Math.hypot(ff[0] - this.last[0], ff[1] - this.last[1], ff[2] - this.last[2]) > ef;
+        if (this.last[0] = ff[0], this.last[1] = ff[1], this.last[2] = ff[2], Ef && this.dispose(), (Ef || If >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = If + 250, this.roofed = this.hasRoof(ff)), !this.api.particlesEnabled()) return void this.dispose();
+        const af = this.tier.perS * tf;
+        if (this.roofed || af <= 0) return void(this.budget = 0);
+        const df = this.at;
+        let sf;
+        df[0] = ff[0], df[1] = ff[1] + (Lf + nf) / 2, df[2] = ff[2], this.system ? (this.budget = Math.min(this.budget + af * bf, af / 4), sf = Math.floor(this.budget), this.budget -= sf) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: gr,
+          pos: df,
           half: this.boxHalfExtents
-        }), Xr = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Xr > 0 && (this.system.moveTo(gr, this.boxHalfExtents), this.system.emit(Xr))
+        }), sf = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), sf > 0 && (this.system.moveTo(df, this.boxHalfExtents), this.system.emit(sf))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var rr;
-        null === (rr = this.system) || void 0 === rr || rr.dispose(), this.system = null
+        var ff;
+        null === (ff = this.system) || void 0 === ff || ff.dispose(), this.system = null
       }
-      hasRoof(rr) {
-        let [Wr, or, mr] = rr;
-        const xr = Math.floor(Wr),
-          Vr = Math.floor(mr);
-        let Zr = 0;
-        for (let dr = Math.floor(or) + 1; dr <= Math.floor(or) + this.style.box.high; dr++)
-          if (Zr = this.api.isSolidToPlayerBlockId(this.api.getBlockId(xr, dr, Vr)) ? Zr + 1 : 0, Zr >= this.style.roofThickness) return !0;
+      hasRoof(ff) {
+        let [tf, If, bf] = ff;
+        const ef = Math.floor(tf),
+          Lf = Math.floor(bf);
+        let nf = 0;
+        for (let Ef = Math.floor(If) + 1; Ef <= Math.floor(If) + this.style.box.high; Ef++)
+          if (nf = this.api.isSolidToPlayerBlockId(this.api.getBlockId(ef, Ef, Lf)) ? nf + 1 : 0, nf >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  64410: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => nr,
-      d: () => Rr
+  64612: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Df,
+      d: () => af
     });
-    var mr = or(3673),
-      xr = or(63884);
+    var bf = If(3658),
+      ef = If(64095);
 
-    function Vr(rr, Wr, or, mr) {
-      let [xr, Vr, Zr] = rr;
+    function Lf(ff, tf, If, bf) {
+      let [ef, Lf, nf] = ff;
       return [{
         timeFraction: 0,
-        minColor: [xr, Vr, Zr, 0]
+        minColor: [ef, Lf, nf, 0]
       }, {
-        timeFraction: or,
-        minColor: [xr, Vr, Zr, Wr]
+        timeFraction: If,
+        minColor: [ef, Lf, nf, tf]
       }, {
-        timeFraction: mr,
-        minColor: [xr, Vr, Zr, Wr]
+        timeFraction: bf,
+        minColor: [ef, Lf, nf, tf]
       }, {
         timeFraction: 1,
-        minColor: [xr, Vr, Zr, 0]
+        minColor: [ef, Lf, nf, 0]
       }]
     }
-    const Zr = [8, 12],
-      dr = .3,
-      Rr = {
+    const nf = [8, 12],
+      Ef = .3,
+      af = {
         box: {
           half: 20,
           low: -2,
@@ -498,24 +498,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: Zr[0] / xr.b,
-          maxLifeTime: Zr[1] / xr.b,
-          minEmitPower: 1.1 * xr.b * .8,
-          maxEmitPower: 1.1 * xr.b * 1.2,
+          minLifeTime: nf[0] / ef.d,
+          maxLifeTime: nf[1] / ef.d,
+          minEmitPower: 1.1 * ef.d * .8,
+          maxEmitPower: 1.1 * ef.d * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [dr, -1, dr],
-          colorGradients: Vr([245, 250, 255], .9, .12, .85),
-          blendMode: mr.e.Standard
+          dir2: [Ef, -1, Ef],
+          colorGradients: Lf([245, 250, 255], .9, .12, .85),
+          blendMode: bf.f.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      gr = [.9, 1.2],
-      Xr = [.04, .1],
-      nr = {
+      df = [.9, 1.2],
+      sf = [.04, .1],
+      Df = {
         box: {
           half: 16,
           low: -2,
@@ -531,60 +531,60 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: gr[0] / xr.b,
-          maxLifeTime: gr[1] / xr.b,
-          minEmitPower: 14 * xr.b * .9,
-          maxEmitPower: 14 * xr.b * 1.1,
+          minLifeTime: df[0] / ef.d,
+          maxLifeTime: df[1] / ef.d,
+          minEmitPower: 14 * ef.d * .9,
+          maxEmitPower: 14 * ef.d * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [Xr[0], -1, Xr[0]],
-          dir2: [Xr[1], -1, Xr[1]],
-          colorGradients: Vr([190, 210, 235], .6, .08, .9),
-          blendMode: mr.e.Standard
+          dir1: [sf[0], -1, sf[0]],
+          dir2: [sf[1], -1, sf[1]],
+          colorGradients: Lf([190, 210, 235], .6, .08, .9),
+          blendMode: bf.f.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  40055: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      h: () => Vr
+  40070: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      g: () => Lf
     });
-    var mr = or(68);
-    class xr {
+    var bf = If(77);
+    class ef {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(rr) {
-        if (rr !== this.value) {
-          this.value = rr;
-          for (const rr of this.listeners) rr()
+      set(ff) {
+        if (ff !== this.value) {
+          this.value = ff;
+          for (const ff of this.listeners) ff()
         }
       }
-      claim(rr) {
-        return this.set(rr), () => {
-          this.value === rr && this.set(null)
+      claim(ff) {
+        return this.set(ff), () => {
+          this.value === ff && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
     }
 
-    function Vr(rr) {
-      const [Wr, or] = (0, mr.useState)((() => rr.get()));
-      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
-        or(rr.get())
-      })))), [rr]), Wr
+    function Lf(ff) {
+      const [tf, If] = (0, bf.useState)((() => ff.get()));
+      return (0, bf.useEffect)((() => (If(ff.get()), ff.subscribe((() => {
+        If(ff.get())
+      })))), [ff]), tf
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

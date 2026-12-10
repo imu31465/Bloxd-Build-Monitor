@@ -1,263 +1,263 @@
 export const id = 97;
 export const ids = [97];
 export const modules = {
-  11849: (rr, Wr) => {
-    Wr.c = function(rr) {
-      for (var Wr = [], or = 0; or < rr.length; or++) {
-        var mr = rr[or];
-        if (2 !== mr.length || 3 !== mr[0].length || 3 !== mr[1].length) throw new Error("Subvoxel boxes must contain two three-dimensional bounds");
-        for (var xr = 0; xr < 3; xr++) {
-          var Vr = mr[0][xr],
-            Zr = mr[1][xr];
-          if (!Number.isInteger(Vr) || !Number.isInteger(Zr) || Vr < 0 || Zr > 8 || Vr >= Zr) throw new Error("Subvoxel bounds must be integers satisfying 0 <= start < end <= 8");
-          Wr[6 * or + xr] = Vr / 8, Wr[6 * or + xr + 3] = Zr / 8
+  11852: (ff, tf) => {
+    tf.b = function(ff) {
+      for (var tf = [], If = 0; If < ff.length; If++) {
+        var bf = ff[If];
+        if (2 !== bf.length || 3 !== bf[0].length || 3 !== bf[1].length) throw new Error("Subvoxel boxes must contain two three-dimensional bounds");
+        for (var ef = 0; ef < 3; ef++) {
+          var Lf = bf[0][ef],
+            nf = bf[1][ef];
+          if (!Number.isInteger(Lf) || !Number.isInteger(nf) || Lf < 0 || nf > 8 || Lf >= nf) throw new Error("Subvoxel bounds must be integers satisfying 0 <= start < end <= 8");
+          tf[6 * If + ef] = Lf / 8, tf[6 * If + ef + 3] = nf / 8
         }
       }
-      return Wr
+      return tf
     }
   },
-  11920: (rr, Wr, or) => {
-    or.d(Wr, {
-      C: () => Er,
-      E: () => Nr,
-      H: () => Br,
-      L: () => gr,
-      M: () => Sr,
-      e: () => mr,
-      i: () => xr,
-      k: () => Ur,
-      o: () => Rr,
-      s: () => zr,
-      u: () => dr,
-      w: () => Zr,
-      z: () => Vr
+  11912: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => of,
+      D: () => Xf,
+      H: () => df,
+      K: () => zf,
+      e: () => bf,
+      i: () => ef,
+      l: () => Cf,
+      p: () => af,
+      q: () => wf,
+      t: () => Ef,
+      u: () => nf,
+      v: () => Lf,
+      x: () => uf
     });
-    const mr = 52 == or.j ? ["Conveyor Belt", "Splitter", "Sorting Gate", "Belt Loader", "Fast Belt", "Belt Lift", "Belt Drop", "Belt Tunnel", "Express Belt", "Fast Loader"] : null,
-      xr = .002,
-      Vr = 2,
-      Zr = 3,
-      dr = .5,
-      Rr = 200;
+    const bf = 52 == If.j ? ["Conveyor Belt", "Splitter", "Sorting Gate", "Belt Loader", "Fast Belt", "Belt Lift", "Belt Drop", "Belt Tunnel", "Express Belt", "Fast Loader"] : null,
+      ef = .002,
+      Lf = 2,
+      nf = 3,
+      Ef = .5,
+      af = 200;
 
-    function gr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xr;
-      return Math.max(0, Math.min((or - rr) * mr, Wr))
+    function df(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ef;
+      return Math.max(0, Math.min((If - ff) * bf, tf))
     }
 
-    function Xr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xr;
-      const Vr = [];
-      let Zr = Wr;
-      for (const xr of rr) {
-        const rr = gr(xr.at, Zr, or, mr);
-        Vr.push(rr), Zr = rr - dr
+    function sf(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ef;
+      const Lf = [];
+      let nf = tf;
+      for (const ef of ff) {
+        const ff = df(ef.at, nf, If, bf);
+        Lf.push(ff), nf = ff - Ef
       }
-      return Vr
+      return Lf
     }
 
-    function nr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xr;
-      return 0 === rr.length ? 1 / 0 : rr[0].at + Wr / or
+    function Df(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ef;
+      return 0 === ff.length ? 1 / 0 : ff[0].at + tf / If
     }
 
-    function Sr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xr,
-        Vr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      const Zr = Xr(rr, Wr, or, mr),
-        [dr] = rr.splice(Vr, 1);
-      return Zr.splice(Vr, 1), rr.forEach(((rr, Wr) => {
-        rr.at = or - Zr[Wr] / mr
-      })), dr
+    function zf(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ef,
+        Lf = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      const nf = sf(ff, tf, If, bf),
+        [Ef] = ff.splice(Lf, 1);
+      return nf.splice(Lf, 1), ff.forEach(((ff, tf) => {
+        ff.at = If - nf[tf] / bf
+      })), Ef
     }
 
-    function Er(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xr;
-      for (let xr = nr(rr, Wr, mr); xr <= or; xr = nr(rr, Wr, mr)) {
-        const or = Sr(rr, Wr, xr, mr);
-        or.at = xr, rr.push(or)
+    function uf(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ef;
+      for (let ef = Df(ff, tf, bf); ef <= If; ef = Df(ff, tf, bf)) {
+        const If = zf(ff, tf, ef, bf);
+        If.at = ef, ff.push(If)
       }
     }
 
-    function Br(rr, Wr, or) {
+    function Xf(ff, tf, If) {
       return {
-        name: rr,
-        at: or - Wr / (arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xr)
+        name: ff,
+        at: If - tf / (arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ef)
       }
     }
 
-    function Nr(rr, Wr, or, mr, Vr) {
-      let Zr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : xr;
-      const dr = Xr(rr, Wr, Vr, Zr);
-      let Rr = 0;
-      rr.forEach(((rr, Wr) => {
-        rr.at = Vr - dr[Wr] / Zr, dr[Wr] > mr && (Rr = Wr + 1)
-      })), or.at = Vr - mr / Zr, rr.splice(Rr, 0, or)
+    function of(ff, tf, If, bf, Lf) {
+      let nf = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ef;
+      const Ef = sf(ff, tf, Lf, nf);
+      let af = 0;
+      ff.forEach(((ff, tf) => {
+        ff.at = Lf - Ef[tf] / nf, Ef[tf] > bf && (af = tf + 1)
+      })), If.at = Lf - bf / nf, ff.splice(af, 0, If)
     }
-    const Ur = "baf2BeltLines",
-      zr = "baf2BeltMoves"
+    const Cf = "baf2BeltLines",
+      wf = "baf2BeltMoves"
   },
-  11959: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      e: () => Vr,
-      f: () => mr,
-      i: () => Rr,
-      m: () => dr,
-      p: () => Zr
+  11951: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef,
+      e: () => Lf,
+      f: () => bf,
+      g: () => af,
+      h: () => Ef,
+      k: () => nf
     });
-    const mr = [12, 14, 16, 18, 20, 22, 24, 26, 28, 30],
-      xr = [32, 34, 36, 38, 40, 42, 44],
-      Vr = {
+    const bf = [12, 14, 16, 18, 20, 22, 24, 26, 28, 30],
+      ef = [32, 34, 36, 38, 40, 42, 44],
+      Lf = {
         road: "Dash Road",
         line: "Dash Lane Line",
         centre: "Dash Centre Line"
       };
 
-    function Zr(rr) {
-      return `${Vr.road} ${rr}`
+    function nf(ff) {
+      return `${Lf.road} ${ff}`
     }
 
-    function dr(rr) {
-      return `${Vr.line} ${rr}`
+    function Ef(ff) {
+      return `${Lf.line} ${ff}`
     }
 
-    function Rr(rr) {
-      return `${Vr.centre} ${rr}`
+    function af(ff) {
+      return `${Lf.centre} ${ff}`
     }
   },
-  11927: (rr, Wr, or) => {
-    or.d(Wr, {
-      B: () => Fr,
-      C: () => Sr,
-      D: () => nr,
-      F: () => Er,
-      H: () => Zr,
-      I: () => Kr,
-      L: () => lr,
-      N: () => pr,
-      Q: () => Dr,
-      S: () => gr,
-      V: () => Ur,
-      Z: () => zr,
-      _: () => Rr,
-      d: () => xr,
-      e: () => Xr,
-      i: () => Vr,
-      l: () => Lr,
-      o: () => Nr,
-      s: () => ar,
-      v: () => Cr,
-      z: () => Qr
+  11918: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => Df,
+      D: () => uf,
+      G: () => nf,
+      I: () => rf,
+      J: () => Of,
+      N: () => Jf,
+      P: () => Uf,
+      S: () => df,
+      T: () => Cf,
+      X: () => wf,
+      Z: () => af,
+      d: () => ef,
+      f: () => sf,
+      j: () => Lf,
+      m: () => Tf,
+      o: () => of,
+      q: () => lf,
+      s: () => Bf,
+      v: () => kf,
+      y: () => Kf,
+      z: () => zf
     });
-    var mr = or(699);
-    const xr = {
+    var bf = If(730);
+    const ef = {
         "Belt Lift": 1,
         "Belt Drop": -1
       },
-      Vr = "Belt Tunnel",
-      Zr = 5,
-      dr = "|exit";
+      Lf = "Belt Tunnel",
+      nf = 5,
+      Ef = "|exit";
 
-    function Rr(rr, Wr) {
-      return Wr ? `${Vr}|meta|rot${rr}${dr}` : 1 === rr ? Vr : `${Vr}|meta|rot${rr}`
+    function af(ff, tf) {
+      return tf ? `${Lf}|meta|rot${ff}${Ef}` : 1 === ff ? Lf : `${Lf}|meta|rot${ff}`
     }
 
-    function gr(rr) {
-      return rr.endsWith(dr) && rr.startsWith(`${Vr}|`)
+    function df(ff) {
+      return ff.endsWith(Ef) && ff.startsWith(`${Lf}|`)
     }
-    const Xr = [
+    const sf = [
         [0, -1],
         [-1, 0],
         [0, 1],
         [1, 0]
       ],
-      nr = "Splitter",
-      Sr = "Sorting Gate",
-      Er = {
+      Df = "Splitter",
+      zf = "Sorting Gate",
+      uf = {
         leftRight: "",
         leftFront: "|leftFront",
         frontRight: "|frontRight"
       },
-      Br = {
+      Xf = {
         leftRight: ["right", "left"],
         leftFront: ["left", "front"],
         frontRight: ["front", "right"]
       },
-      Nr = "|right";
+      of = "|right";
 
-    function Ur(rr) {
-      return rr.split("|")[0] !== nr ? null : rr.endsWith(Er.leftFront) ? "leftFront" : rr.endsWith(Er.frontRight) ? "frontRight" : "leftRight"
+    function Cf(ff) {
+      return ff.split("|")[0] !== Df ? null : ff.endsWith(uf.leftFront) ? "leftFront" : ff.endsWith(uf.frontRight) ? "frontRight" : "leftRight"
     }
 
-    function zr(rr, Wr, or) {
-      return function(rr) {
-        const Wr = Ur(rr);
-        return null === Wr ? [] : Br[Wr]
-      }(rr).map((rr => "right" === rr ? [or, -Wr] : "left" === rr ? [-or, Wr] : [Wr, or]))
+    function wf(ff, tf, If) {
+      return function(ff) {
+        const tf = Cf(ff);
+        return null === tf ? [] : Xf[tf]
+      }(ff).map((ff => "right" === ff ? [If, -tf] : "left" === ff ? [-If, tf] : [tf, If]))
     }
 
-    function Dr(rr) {
-      return rr.split("|")[0] === Sr && rr.endsWith(Nr)
+    function Uf(ff) {
+      return ff.split("|")[0] === zf && ff.endsWith(of)
     }
 
-    function pr(rr, Wr, or) {
-      return Dr(rr) ? [or, -Wr] : [-or, Wr]
+    function Jf(ff, tf, If) {
+      return Uf(ff) ? [If, -tf] : [-If, tf]
     }
-    const Kr = 52 == or.j ? ["Conveyor Belt", "Fast Belt", "Express Belt"] : null,
-      Lr = ["turnLeft", "turnRight"];
+    const rf = 52 == If.j ? ["Conveyor Belt", "Fast Belt", "Express Belt"] : null,
+      Tf = ["turnLeft", "turnRight"];
 
-    function lr(rr, Wr, or) {
-      return null !== or ? `${rr}|meta|rot${Wr}|${or}` : 1 === Wr ? rr : `${rr}|meta|rot${Wr}`
+    function Of(ff, tf, If) {
+      return null !== If ? `${ff}|meta|rot${tf}|${If}` : 1 === tf ? ff : `${ff}|meta|rot${tf}`
     }
-    const Qr = 52 == or.j ? ["Burner Drill", "Crusher", "Smelter", "Press", "Wire Mill", "Alloy Kiln", "Electric Drill", "Assembler", "Tree Cutter", "Deep Drill", "Shatter Mill", "Sky Tap", "Crystal Vat", "Recycler", "Crop Harvester", "Centrifuge", "Synthesizer", "Mob Farm"] : null,
-      Fr = 192,
-      ar = 7 * mr.t,
-      Cr = 4 * mr.t
+    const kf = 52 == If.j ? ["Burner Drill", "Crusher", "Smelter", "Press", "Wire Mill", "Alloy Kiln", "Electric Drill", "Assembler", "Tree Cutter", "Deep Drill", "Shatter Mill", "Sky Tap", "Crystal Vat", "Recycler", "Crop Harvester", "Centrifuge", "Synthesizer", "Mob Farm"] : null,
+      Kf = 192,
+      lf = 7 * bf.v,
+      Bf = 4 * bf.v
   },
-  11887: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr
+  11878: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = {
+    const bf = {
       1: [1, 0],
       2: [0, -1],
       3: [-1, 0],
       4: [0, 1]
     }
   },
-  11845: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => ir,
-      e: () => sr,
-      g: () => Jr,
-      i: () => Yr,
-      k: () => Hr,
-      m: () => yr,
-      q: () => tr,
-      t: () => Gr
+  11847: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Hf,
+      f: () => pf,
+      i: () => Zf,
+      l: () => gf,
+      m: () => Mf,
+      n: () => Ff,
+      p: () => mf,
+      r: () => yf
     });
-    var mr = or(11849);
-    if (52 == or.j) var xr = or(128);
-    var Vr = or(11851),
-      Zr = or(11934),
-      dr = or(11937),
-      Rr = or(11946),
-      gr = or(11954),
-      Xr = or(11965),
-      nr = or(11871),
-      Sr = or(5537),
-      Er = or(423),
-      Br = or(11931),
-      Nr = or(11896),
-      Ur = or(697),
-      zr = or(3668),
-      Dr = or(11863),
-      pr = or(11907);
-    if (52 == or.j) var Kr = or(11969);
-    var Lr = or(11972),
-      lr = or(11983),
-      Qr = or(11980);
-    const Fr = {
+    var bf = If(11852);
+    if (52 == If.j) var ef = If(125);
+    var Lf = If(11854),
+      nf = If(11925),
+      Ef = If(11931),
+      af = If(11937),
+      df = If(11944),
+      sf = If(11960),
+      Df = If(11866),
+      zf = If(5497),
+      uf = If(452),
+      Xf = If(11921),
+      of = If(11880),
+      Cf = If(728),
+      wf = If(3656),
+      Uf = If(11860),
+      Jf = If(11900);
+    if (52 == If.j) var rf = If(11963);
+    var Tf = If(11970),
+      Of = If(11981),
+      kf = If(11972);
+    const Kf = {
       ttb: 200,
       harvestType: "cuttable",
       soundType: {
@@ -276,327 +276,327 @@ export const modules = {
       blockModel: "slime_trail",
       heldItemGlb: "Slime Trail",
       unlitStandaloneMesh: !0,
-      RU: [14, 8, 11],
+      Eo: [14, 8, 11],
       drops: null,
       specialToolDrop: {
-        tool: [...Er.Md],
+        tool: [...uf.Jd],
         drops: "Slime Trail"
       }
     };
 
-    function ar(rr, Wr) {
+    function lf(ff, tf) {
       let {
-        textureAnimation: or,
-        rotatable: mr = !0
+        textureAnimation: If,
+        rotatable: bf = !0
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       return {
-        model: mr ? "rotatable" : "CustomModel",
+        model: bf ? "rotatable" : "CustomModel",
         modelScale: 8,
-        blockModel: rr,
+        blockModel: ff,
         blockModelItem: !0,
         heldItemScale: 4,
-        itemTexture: Wr,
+        itemTexture: tf,
         customModelInfo: {
           yOffset: -.5,
-          yRotOffset: mr ? Math.PI : void 0,
-          textureAnimation: or
+          yRotOffset: bf ? Math.PI : void 0,
+          textureAnimation: If
         }
       }
     }
-    const Cr = (0, mr.c)([
+    const Bf = (0, bf.b)([
         [
           [0, 0, 0],
           [8, 1, 8]
         ]
       ]),
-      Ar = [(0, Dr.jc)("Maple Stairs", {
+      Qf = [(0, Uf.ic)("Maple Stairs", {
         displayName: {
           translationKey: "item:mapleStairs"
         },
         ttb: 1800,
         textureInfo: "planks_maple",
         harvestType: "wood"
-      }), (0, Dr.jc)("Pine Stairs", {
+      }), (0, Uf.ic)("Pine Stairs", {
         displayName: {
           translationKey: "item:pineStairs"
         },
         ttb: 1800,
         textureInfo: "planks_pine",
         harvestType: "wood"
-      }), (0, Dr.jc)("Plum Stairs", {
+      }), (0, Uf.ic)("Plum Stairs", {
         displayName: {
           translationKey: "item:plumStairs"
         },
         ttb: 1800,
         textureInfo: "planks_plum",
         harvestType: "wood"
-      }), (0, Dr.jc)("Cedar Stairs", {
+      }), (0, Uf.ic)("Cedar Stairs", {
         displayName: {
           translationKey: "item:cedarStairs"
         },
         ttb: 1800,
         textureInfo: "planks_cedar",
         harvestType: "wood"
-      }), (0, Dr.jc)("Aspen Stairs", {
+      }), (0, Uf.ic)("Aspen Stairs", {
         displayName: {
           translationKey: "item:aspenStairs"
         },
         ttb: 1800,
         textureInfo: "planks_aspen",
         harvestType: "wood"
-      }), (0, Dr.jc)("Jungle Stairs", {
+      }), (0, Uf.ic)("Jungle Stairs", {
         displayName: {
           translationKey: "item:jungleStairs"
         },
         ttb: 1800,
         textureInfo: "planks_jungle",
         harvestType: "wood"
-      }), (0, Dr.jc)("Palm Stairs", {
+      }), (0, Uf.ic)("Palm Stairs", {
         displayName: {
           translationKey: "item:palmStairs"
         },
         ttb: 1800,
         textureInfo: "planks_palm",
         harvestType: "wood"
-      }), (0, Dr.jc)("Pear Stairs", {
+      }), (0, Uf.ic)("Pear Stairs", {
         displayName: {
           translationKey: "item:pearStairs"
         },
         ttb: 1800,
         textureInfo: "planks_pear",
         harvestType: "wood"
-      }), (0, Dr.jc)("Cherry Stairs", {
+      }), (0, Uf.ic)("Cherry Stairs", {
         displayName: {
           translationKey: "item:cherryStairs"
         },
         ttb: 1800,
         textureInfo: "planks_cherry",
         harvestType: "wood"
-      }), (0, Dr.jc)("Spectral Stairs", {
+      }), (0, Uf.ic)("Spectral Stairs", {
         displayName: {
           translationKey: "item:spectralStairs"
         },
         ttb: 1800,
         textureInfo: "planks_spectral",
         harvestType: "wood"
-      }), (0, Dr.jc)("Mango Stairs", {
+      }), (0, Uf.ic)("Mango Stairs", {
         displayName: {
           translationKey: "item:mangoStairs"
         },
         ttb: 1800,
         textureInfo: "planks_mango",
         harvestType: "wood"
-      }), (0, Dr.jc)("Messy Stone Stairs", {
+      }), (0, Uf.ic)("Messy Stone Stairs", {
         displayName: {
           translationKey: "item:messyStoneStairs"
         },
         ttb: 1800,
         textureInfo: "messy_stone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Stone Stairs", {
+      }), (0, Uf.ic)("Stone Stairs", {
         displayName: {
           translationKey: "item:stoneStairs"
         },
         ttb: 1800,
         textureInfo: "stone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Smooth Stone Stairs", {
+      }), (0, Uf.ic)("Smooth Stone Stairs", {
         displayName: {
           translationKey: "item:smoothStoneStairs"
         },
         ttb: 1800,
         textureInfo: "smooth_stone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Engraved Stone Stairs", {
+      }), (0, Uf.ic)("Engraved Stone Stairs", {
         displayName: {
           translationKey: "item:engravedStoneStairs"
         },
         ttb: 1800,
         textureInfo: "stonebrick_carved",
         harvestType: "rock"
-      }), (0, Dr.jc)("Stone Bricks Stairs", {
+      }), (0, Uf.ic)("Stone Bricks Stairs", {
         displayName: {
           translationKey: "item:stoneBricksStairs"
         },
         ttb: 1800,
         textureInfo: "stonebrick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Mossy Stone Stairs", {
+      }), (0, Uf.ic)("Mossy Stone Stairs", {
         displayName: {
           translationKey: "item:mossyStoneStairs"
         },
         ttb: 1800,
         textureInfo: "mossy_cobblestone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Mossy Stone Bricks Stairs", {
+      }), (0, Uf.ic)("Mossy Stone Bricks Stairs", {
         displayName: {
           translationKey: "item:mossyStoneBricksStairs"
         },
         ttb: 1800,
         textureInfo: "stonebrick_mossy",
         harvestType: "rock"
-      }), (0, Dr.jc)("Andesite Stairs", {
+      }), (0, Uf.ic)("Andesite Stairs", {
         displayName: {
           translationKey: "item:andesiteStairs"
         },
         ttb: 1800,
         textureInfo: "stone_andesite",
         harvestType: "rock"
-      }), (0, Dr.jc)("Smooth Andesite Stairs", {
+      }), (0, Uf.ic)("Smooth Andesite Stairs", {
         displayName: {
           translationKey: "item:smoothAndesiteStairs"
         },
         ttb: 1800,
         textureInfo: "stone_andesite_smooth",
         harvestType: "rock"
-      }), (0, Dr.jc)("Engraved Andesite Stairs", {
+      }), (0, Uf.ic)("Engraved Andesite Stairs", {
         displayName: {
           translationKey: "item:engravedAndesiteStairs"
         },
         ttb: 1800,
         textureInfo: "engraved_andesite",
         harvestType: "rock"
-      }), (0, Dr.jc)("Andesite Bricks Stairs", {
+      }), (0, Uf.ic)("Andesite Bricks Stairs", {
         displayName: {
           translationKey: "item:andesiteBricksStairs"
         },
         ttb: 1800,
         textureInfo: "andesite_brick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Diorite Stairs", {
+      }), (0, Uf.ic)("Diorite Stairs", {
         displayName: {
           translationKey: "item:dioriteStairs"
         },
         ttb: 1800,
         textureInfo: "stone_diorite",
         harvestType: "rock"
-      }), (0, Dr.jc)("Smooth Diorite Stairs", {
+      }), (0, Uf.ic)("Smooth Diorite Stairs", {
         displayName: {
           translationKey: "item:smoothDioriteStairs"
         },
         ttb: 1800,
         textureInfo: "stone_diorite_smooth",
         harvestType: "rock"
-      }), (0, Dr.jc)("Engraved Diorite Stairs", {
+      }), (0, Uf.ic)("Engraved Diorite Stairs", {
         displayName: {
           translationKey: "item:engravedDioriteStairs"
         },
         ttb: 1800,
         textureInfo: "engraved_diorite",
         harvestType: "rock"
-      }), (0, Dr.jc)("Diorite Bricks Stairs", {
+      }), (0, Uf.ic)("Diorite Bricks Stairs", {
         displayName: {
           translationKey: "item:dioriteBricksStairs"
         },
         ttb: 1800,
         textureInfo: "diorite_brick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Granite Stairs", {
+      }), (0, Uf.ic)("Granite Stairs", {
         displayName: {
           translationKey: "item:graniteStairs"
         },
         ttb: 1800,
         textureInfo: "stone_granite",
         harvestType: "rock"
-      }), (0, Dr.jc)("Smooth Granite Stairs", {
+      }), (0, Uf.ic)("Smooth Granite Stairs", {
         displayName: {
           translationKey: "item:smoothGraniteStairs"
         },
         ttb: 1800,
         textureInfo: "stone_granite_smooth",
         harvestType: "rock"
-      }), (0, Dr.jc)("Engraved Granite Stairs", {
+      }), (0, Uf.ic)("Engraved Granite Stairs", {
         displayName: {
           translationKey: "item:engravedGraniteStairs"
         },
         ttb: 1800,
         textureInfo: "engraved_granite",
         harvestType: "rock"
-      }), (0, Dr.jc)("Granite Bricks Stairs", {
+      }), (0, Uf.ic)("Granite Bricks Stairs", {
         displayName: {
           translationKey: "item:graniteBricksStairs"
         },
         ttb: 1800,
         textureInfo: "granite_brick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Sandstone Stairs", {
+      }), (0, Uf.ic)("Sandstone Stairs", {
         displayName: {
           translationKey: "item:sandstoneStairs"
         },
         ttb: 960,
         textureInfo: "sandstone_normal",
         harvestType: "rock"
-      }), (0, Dr.jc)("Smooth Sandstone Stairs", {
+      }), (0, Uf.ic)("Smooth Sandstone Stairs", {
         displayName: {
           translationKey: "item:smoothSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "sandstone_top",
         harvestType: "rock"
-      }), (0, Dr.jc)("Engraved Sandstone Stairs", {
+      }), (0, Uf.ic)("Engraved Sandstone Stairs", {
         displayName: {
           translationKey: "item:engravedSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "chiseled_sandstone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Marked Sandstone Stairs", {
+      }), (0, Uf.ic)("Marked Sandstone Stairs", {
         displayName: {
           translationKey: "item:markedSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "cut_sandstone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Sandstone Bricks Stairs", {
+      }), (0, Uf.ic)("Sandstone Bricks Stairs", {
         displayName: {
           translationKey: "item:sandstoneBricksStairs"
         },
         ttb: 960,
         textureInfo: "sandstone_brick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Red Sandstone Stairs", {
+      }), (0, Uf.ic)("Red Sandstone Stairs", {
         displayName: {
           translationKey: "item:redSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "red_sandstone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Smooth Red Sandstone Stairs", {
+      }), (0, Uf.ic)("Smooth Red Sandstone Stairs", {
         displayName: {
           translationKey: "item:smoothRedSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "red_sandstone_top",
         harvestType: "rock"
-      }), (0, Dr.jc)("Engraved Red Sandstone Stairs", {
+      }), (0, Uf.ic)("Engraved Red Sandstone Stairs", {
         displayName: {
           translationKey: "item:engravedRedSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "chiseled_red_sandstone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Marked Red Sandstone Stairs", {
+      }), (0, Uf.ic)("Marked Red Sandstone Stairs", {
         displayName: {
           translationKey: "item:markedRedSandstoneStairs"
         },
         ttb: 960,
         textureInfo: "cut_red_sandstone",
         harvestType: "rock"
-      }), (0, Dr.jc)("Red Sandstone Bricks Stairs", {
+      }), (0, Uf.ic)("Red Sandstone Bricks Stairs", {
         displayName: {
           translationKey: "item:redSandstoneBricksStairs"
         },
         ttb: 960,
         textureInfo: "red_sandstone_brick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Bricks Stairs", {
+      }), (0, Uf.ic)("Bricks Stairs", {
         displayName: {
           translationKey: "item:bricksStairs"
         },
         ttb: 2400,
         textureInfo: "brick",
         harvestType: "rock"
-      }), (0, Dr.jc)("Ice Bricks Stairs", {
+      }), (0, Uf.ic)("Ice Bricks Stairs", {
         displayName: {
           translationKey: "item:iceBricksStairs"
         },
@@ -605,56 +605,56 @@ export const modules = {
         harvestType: "rock",
         harvestLevel: 0,
         stoodOnSpeedMultiplier: 1.4
-      }), ...(0, Dr.r)("Concrete", (rr => ({
+      }), ...(0, Uf.t)("Concrete", (ff => ({
         displayName: {
-          translationKey: `item:${(0,Er.Td)(rr)}ConcreteStairs`
+          translationKey: `item:${(0,uf.Md)(ff)}ConcreteStairs`
         },
         ttb: 2160,
-        textureInfo: `${(0,Er.Xd)(rr)}_concrete`,
+        textureInfo: `${(0,uf.Od)(ff)}_concrete`,
         harvestType: "rock"
-      }))), ...(0, Dr.r)("Chalk", (rr => {
-        const Wr = {
-          colour: `$t(colour:${(0,Er.Xd)(rr)})`
+      }))), ...(0, Uf.t)("Chalk", (ff => {
+        const tf = {
+          colour: `$t(colour:${(0,uf.Od)(ff)})`
         };
         return {
           displayName: {
             translationKey: "item:colouredChalkStairs",
-            params: Wr
+            params: tf
           },
           description: {
             translationKey: "item:colouredChalkStairsDescription",
-            params: Wr
+            params: tf
           },
           ttb: 850,
-          textureInfo: `chalk_${(0,Er.Xd)(rr)}`,
+          textureInfo: `chalk_${(0,uf.Od)(ff)}`,
           harvestType: "rock"
         }
-      })), ...(0, Dr.r)("Chalk Bricks", (rr => {
-        const Wr = {
-          colour: `$t(colour:${(0,Er.Xd)(rr)})`
+      })), ...(0, Uf.t)("Chalk Bricks", (ff => {
+        const tf = {
+          colour: `$t(colour:${(0,uf.Od)(ff)})`
         };
         return {
           displayName: {
             translationKey: "item:colouredChalkBricksStairs",
-            params: Wr
+            params: tf
           },
           description: {
             translationKey: "item:colouredChalkBricksStairsDescription",
-            params: Wr
+            params: tf
           },
           ttb: 850,
-          textureInfo: `chalk_bricks_${(0,Er.Xd)(rr)}`,
+          textureInfo: `chalk_bricks_${(0,uf.Od)(ff)}`,
           harvestType: "rock"
         }
       }))],
-      fr = {
+      Yf = {
         displayName: {
           translationKey: "item:chest"
         },
         ttb: 3e3,
         harvestType: "wood"
       },
-      wr = {
+      Af = {
         Glass: {
           displayName: {
             translationKey: "item:glass"
@@ -894,7 +894,7 @@ export const modules = {
           }
         }
       },
-      Or = {
+      Sf = {
         Unloaded: {
           ttb: 100,
           textureInfo: "unloaded",
@@ -1229,7 +1229,7 @@ export const modules = {
             drops: "Coal Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           description: {
             translationKey: "item:coalOreDescription"
@@ -1249,7 +1249,7 @@ export const modules = {
             drops: "Iron Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           harvestLevel: 2,
           onMinedAura: 15
@@ -1267,11 +1267,11 @@ export const modules = {
             drops: "Gold Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           harvestLevel: 3,
           onMinedAura: 30,
-          RU: [4, 4, 0]
+          Eo: [4, 4, 0]
         },
         "Lapis Lazuli Ore": {
           displayName: {
@@ -1281,7 +1281,7 @@ export const modules = {
           textureInfo: "lapis_ore",
           harvestType: "rock",
           harvestLevel: 3,
-          RU: [0, 0, 2]
+          Eo: [0, 0, 2]
         },
         "Emerald Ore": {
           displayName: {
@@ -1291,7 +1291,7 @@ export const modules = {
           textureInfo: "emerald_ore",
           harvestType: "rock",
           harvestLevel: 3,
-          RU: [1, 3, 1]
+          Eo: [1, 3, 1]
         },
         "Diamond Ore": {
           displayName: {
@@ -1307,13 +1307,13 @@ export const modules = {
             drops: "Diamond Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           description: {
             translationKey: "item:diamondOreDescription"
           },
           onMinedAura: 40,
-          RU: [2, 5, 5]
+          Eo: [2, 5, 5]
         },
         "Block of Coal": {
           displayName: {
@@ -1847,7 +1847,7 @@ export const modules = {
           ttb: 1200,
           textureInfo: "pumpkin_face_on",
           harvestType: "wood",
-          RU: [14, 10, 4]
+          Eo: [14, 10, 4]
         },
         Watermelon: {
           displayName: {
@@ -1858,7 +1858,7 @@ export const modules = {
           texturePerSide: [0, 0, 1, 1, 0, 0],
           harvestType: "wood"
         },
-        ...wr,
+        ...Af,
         "UNUSED BLOCK TYPE": {
           ttb: 450,
           textureInfo: "glass_silver",
@@ -1873,7 +1873,7 @@ export const modules = {
           ttb: 450,
           textureInfo: "redstone_lamp_on",
           harvestType: "rock",
-          RU: [14, 14, 14]
+          Eo: [14, 14, 14]
         },
         "Dim Lamp Off": {
           ttb: 450,
@@ -1884,8 +1884,8 @@ export const modules = {
           displayName: {
             translationKey: "item:water"
           },
-          textureInfo: (0, Rr.s)(),
-          ES: !0,
+          textureInfo: (0, af.p)(),
+          sD: !0,
           drops: null,
           harvestType: "rock"
         },
@@ -2025,7 +2025,7 @@ export const modules = {
           ttb: 3600,
           textureInfo: "beacon",
           harvestType: "rock",
-          RU: [5, 14, 14]
+          Eo: [5, 14, 14]
         },
         temp: {
           ttb: 1e3,
@@ -2038,7 +2038,7 @@ export const modules = {
           ttb: 1e3,
           textureInfo: "glowstone",
           harvestType: "rock",
-          RU: [15, 15, 13]
+          Eo: [15, 15, 13]
         },
         "Moonstone Explosive": {
           displayName: {
@@ -2252,7 +2252,7 @@ export const modules = {
           harvestType: "cuttable",
           itemTexture: "shadow_rose"
         },
-        ...(0, Dr.Kb)("Furnace", {
+        ...(0, Uf.Lb)("Furnace", {
           displayName: {
             translationKey: "item:furnace"
           },
@@ -2262,10 +2262,10 @@ export const modules = {
           description: {
             translationKey: "item:furnaceDescription"
           },
-          RU: [8, 5, 2],
-          ...ar("Furnace", "furnace")
+          Eo: [8, 5, 2],
+          ...lf("Furnace", "furnace")
         }),
-        ...(0, Dr.Kb)("Workbench", {
+        ...(0, Uf.Lb)("Workbench", {
           displayName: {
             translationKey: "item:workbench"
           },
@@ -2275,7 +2275,7 @@ export const modules = {
           description: {
             translationKey: "item:workbenchDescription"
           },
-          ...ar("Workbench", "workbench")
+          ...lf("Workbench", "workbench")
         }),
         "Block of Diamond": {
           displayName: {
@@ -2487,8 +2487,8 @@ export const modules = {
           harvestType: "wood",
           drops: "Maple Log"
         },
-        ...(0, Dr.Lb)("Chest", {
-          ...fr,
+        ...(0, Uf.Nb)("Chest", {
+          ...Yf,
           textureInfo: ["chest_front", "chest_side", "chest_top[rot[1", "chest_top[rot[2", "chest_top[rot[3", "chest_top[rot[4", "chest_back"],
           rootMetaDesc: "Chest|meta|rot1"
         }, [
@@ -2551,7 +2551,7 @@ export const modules = {
           harvestType: "cuttable",
           damage: 27
         },
-        ...(0, Dr.Kb)("Maple Ladder", {
+        ...(0, Uf.Lb)("Maple Ladder", {
           displayName: {
             translationKey: "item:ladder"
           },
@@ -2564,7 +2564,7 @@ export const modules = {
           blockModel: "Maple Ladder",
           blockModelItem: !0
         }),
-        ...(0, Dr.Kb)("Vines", {
+        ...(0, Uf.Lb)("Vines", {
           displayName: {
             translationKey: "item:vines"
           },
@@ -2585,7 +2585,7 @@ export const modules = {
           textureInfo: "dirt",
           harvestType: "granule"
         },
-        ...(0, Dr.Kb)("Iron Ladder", {
+        ...(0, Uf.Lb)("Iron Ladder", {
           displayName: {
             translationKey: "item:ironLadder"
           },
@@ -2736,7 +2736,7 @@ export const modules = {
           description: {
             translationKey: "item:artisanBenchDescription"
           },
-          ...ar("Artisan Bench", "artisan_bench", {
+          ...lf("Artisan Bench", "artisan_bench", {
             rotatable: !1
           })
         },
@@ -3202,7 +3202,7 @@ export const modules = {
             translationKey: "item:wheatSeedsDescription"
           }
         },
-        ...(0, Dr.Cb)("Wheat", {
+        ...(0, Uf.Ab)("Wheat", {
           displayName: {
             translationKey: "item:wheat"
           },
@@ -3388,7 +3388,7 @@ export const modules = {
           harvestType: "cuttable",
           itemTexture: "shadow_rose"
         },
-        ...(0, Dr.Kb)("White Bed", {
+        ...(0, Uf.Lb)("White Bed", {
           displayName: {
             translationKey: "item:whiteBed"
           },
@@ -3401,7 +3401,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "White Bed"
         }),
-        ...(0, Dr.Kb)("_White Bed Head", {
+        ...(0, Uf.Lb)("_White Bed Head", {
           ttb: 240,
           itemTexture: "white_bed",
           model: "rotatable",
@@ -3412,7 +3412,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_White Bed Head"
         }),
-        ...(0, Dr.Kb)("Orange Bed", {
+        ...(0, Uf.Lb)("Orange Bed", {
           displayName: {
             translationKey: "item:orangeBed"
           },
@@ -3425,7 +3425,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Orange Bed"
         }),
-        ...(0, Dr.Kb)("_Orange Bed Head", {
+        ...(0, Uf.Lb)("_Orange Bed Head", {
           ttb: 240,
           itemTexture: "orange_bed",
           model: "rotatable",
@@ -3436,7 +3436,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Orange Bed Head"
         }),
-        ...(0, Dr.Kb)("Magenta Bed", {
+        ...(0, Uf.Lb)("Magenta Bed", {
           displayName: {
             translationKey: "item:magentaBed"
           },
@@ -3449,7 +3449,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Magenta Bed"
         }),
-        ...(0, Dr.Kb)("_Magenta Bed Head", {
+        ...(0, Uf.Lb)("_Magenta Bed Head", {
           ttb: 240,
           itemTexture: "magenta_bed",
           model: "rotatable",
@@ -3460,7 +3460,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Magenta Bed Head"
         }),
-        ...(0, Dr.Kb)("Light Blue Bed", {
+        ...(0, Uf.Lb)("Light Blue Bed", {
           displayName: {
             translationKey: "item:lightBlueBed"
           },
@@ -3473,7 +3473,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Light Blue Bed"
         }),
-        ...(0, Dr.Kb)("_Light Blue Bed Head", {
+        ...(0, Uf.Lb)("_Light Blue Bed Head", {
           ttb: 240,
           itemTexture: "light_blue_bed",
           model: "rotatable",
@@ -3484,7 +3484,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Light Blue Bed Head"
         }),
-        ...(0, Dr.Kb)("Yellow Bed", {
+        ...(0, Uf.Lb)("Yellow Bed", {
           displayName: {
             translationKey: "item:yellowBed"
           },
@@ -3497,7 +3497,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Yellow Bed"
         }),
-        ...(0, Dr.Kb)("_Yellow Bed Head", {
+        ...(0, Uf.Lb)("_Yellow Bed Head", {
           ttb: 240,
           itemTexture: "yellow_bed",
           model: "rotatable",
@@ -3508,7 +3508,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Yellow Bed Head"
         }),
-        ...(0, Dr.Kb)("Lime Bed", {
+        ...(0, Uf.Lb)("Lime Bed", {
           displayName: {
             translationKey: "item:limeBed"
           },
@@ -3521,7 +3521,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Lime Bed"
         }),
-        ...(0, Dr.Kb)("_Lime Bed Head", {
+        ...(0, Uf.Lb)("_Lime Bed Head", {
           ttb: 240,
           itemTexture: "lime_bed",
           model: "rotatable",
@@ -3532,7 +3532,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Lime Bed Head"
         }),
-        ...(0, Dr.Kb)("Pink Bed", {
+        ...(0, Uf.Lb)("Pink Bed", {
           displayName: {
             translationKey: "item:pinkBed"
           },
@@ -3545,7 +3545,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Pink Bed"
         }),
-        ...(0, Dr.Kb)("_Pink Bed Head", {
+        ...(0, Uf.Lb)("_Pink Bed Head", {
           ttb: 240,
           itemTexture: "pink_bed",
           model: "rotatable",
@@ -3556,7 +3556,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Pink Bed Head"
         }),
-        ...(0, Dr.Kb)("Gray Bed", {
+        ...(0, Uf.Lb)("Gray Bed", {
           displayName: {
             translationKey: "item:grayBed"
           },
@@ -3569,7 +3569,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Gray Bed"
         }),
-        ...(0, Dr.Kb)("_Gray Bed Head", {
+        ...(0, Uf.Lb)("_Gray Bed Head", {
           ttb: 240,
           itemTexture: "gray_bed",
           model: "rotatable",
@@ -3580,7 +3580,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Gray Bed Head"
         }),
-        ...(0, Dr.Kb)("Light Gray Bed", {
+        ...(0, Uf.Lb)("Light Gray Bed", {
           displayName: {
             translationKey: "item:lightGrayBed"
           },
@@ -3593,7 +3593,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Light Gray Bed"
         }),
-        ...(0, Dr.Kb)("_Light Gray Bed Head", {
+        ...(0, Uf.Lb)("_Light Gray Bed Head", {
           ttb: 240,
           itemTexture: "light_gray_bed",
           model: "rotatable",
@@ -3604,7 +3604,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Light Gray Bed Head"
         }),
-        ...(0, Dr.Kb)("Cyan Bed", {
+        ...(0, Uf.Lb)("Cyan Bed", {
           displayName: {
             translationKey: "item:cyanBed"
           },
@@ -3617,7 +3617,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Cyan Bed"
         }),
-        ...(0, Dr.Kb)("_Cyan Bed Head", {
+        ...(0, Uf.Lb)("_Cyan Bed Head", {
           ttb: 240,
           itemTexture: "cyan_bed",
           model: "rotatable",
@@ -3628,7 +3628,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Cyan Bed Head"
         }),
-        ...(0, Dr.Kb)("Purple Bed", {
+        ...(0, Uf.Lb)("Purple Bed", {
           displayName: {
             translationKey: "item:purpleBed"
           },
@@ -3641,7 +3641,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Purple Bed"
         }),
-        ...(0, Dr.Kb)("_Purple Bed Head", {
+        ...(0, Uf.Lb)("_Purple Bed Head", {
           ttb: 240,
           itemTexture: "purple_bed",
           model: "rotatable",
@@ -3652,7 +3652,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Purple Bed Head"
         }),
-        ...(0, Dr.Kb)("Blue Bed", {
+        ...(0, Uf.Lb)("Blue Bed", {
           displayName: {
             translationKey: "item:blueBed"
           },
@@ -3665,7 +3665,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Blue Bed"
         }),
-        ...(0, Dr.Kb)("_Blue Bed Head", {
+        ...(0, Uf.Lb)("_Blue Bed Head", {
           ttb: 240,
           itemTexture: "blue_bed",
           model: "rotatable",
@@ -3676,7 +3676,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Blue Bed Head"
         }),
-        ...(0, Dr.Kb)("Brown Bed", {
+        ...(0, Uf.Lb)("Brown Bed", {
           displayName: {
             translationKey: "item:brownBed"
           },
@@ -3689,7 +3689,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Brown Bed"
         }),
-        ...(0, Dr.Kb)("_Brown Bed Head", {
+        ...(0, Uf.Lb)("_Brown Bed Head", {
           ttb: 240,
           itemTexture: "brown_bed",
           model: "rotatable",
@@ -3700,7 +3700,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Brown Bed Head"
         }),
-        ...(0, Dr.Kb)("Green Bed", {
+        ...(0, Uf.Lb)("Green Bed", {
           displayName: {
             translationKey: "item:greenBed"
           },
@@ -3713,7 +3713,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Green Bed"
         }),
-        ...(0, Dr.Kb)("_Green Bed Head", {
+        ...(0, Uf.Lb)("_Green Bed Head", {
           ttb: 240,
           itemTexture: "green_bed",
           model: "rotatable",
@@ -3724,7 +3724,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Green Bed Head"
         }),
-        ...(0, Dr.Kb)("Red Bed", {
+        ...(0, Uf.Lb)("Red Bed", {
           displayName: {
             translationKey: "item:redBed"
           },
@@ -3737,7 +3737,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Red Bed"
         }),
-        ...(0, Dr.Kb)("_Red Bed Head", {
+        ...(0, Uf.Lb)("_Red Bed Head", {
           ttb: 240,
           itemTexture: "red_bed",
           model: "rotatable",
@@ -3748,7 +3748,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Red Bed Head"
         }),
-        ...(0, Dr.Kb)("Black Bed", {
+        ...(0, Uf.Lb)("Black Bed", {
           displayName: {
             translationKey: "item:blackBed"
           },
@@ -3761,7 +3761,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Black Bed"
         }),
-        ...(0, Dr.Kb)("_Black Bed Head", {
+        ...(0, Uf.Lb)("_Black Bed Head", {
           ttb: 240,
           itemTexture: "black_bed",
           model: "rotatable",
@@ -3795,15 +3795,15 @@ export const modules = {
             drops: "Moonstone Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           description: {
             translationKey: "item:moonstoneOreDescription"
           },
           onMinedAura: 50,
-          RU: [6, 6, 6]
+          Eo: [6, 6, 6]
         },
-        ...(0, Dr.Lb)("Moonstone Chest", {
+        ...(0, Uf.Nb)("Moonstone Chest", {
           displayName: {
             translationKey: "item:moonstoneChest"
           },
@@ -3835,7 +3835,7 @@ export const modules = {
           ttb: 600,
           textureInfo: "magma",
           harvestType: "rock",
-          RU: [9, 3, 1]
+          Eo: [9, 3, 1]
         },
         "Useless Soil": {
           displayName: {
@@ -4916,7 +4916,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Autumn Maple Leaves"
         },
-        ...(0, Dr.Nb)("Fallen Maple Leaves", {
+        ...(0, Uf.Pb)("Fallen Maple Leaves", {
           displayName: {
             translationKey: "item:fallenMapleLeaves"
           },
@@ -4928,7 +4928,7 @@ export const modules = {
           harvestType: "cuttable",
           rootMetaDesc: "Fallen Maple Leaves|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Maple Slab", {
+        ...(0, Uf.Pb)("Maple Slab", {
           displayName: {
             translationKey: "item:mapleSlab"
           },
@@ -4940,7 +4940,7 @@ export const modules = {
           slabFullBlock: "Maple Wood Planks",
           rootMetaDesc: "Maple Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Pine Slab", {
+        ...(0, Uf.Pb)("Pine Slab", {
           displayName: {
             translationKey: "item:pineSlab"
           },
@@ -4952,7 +4952,7 @@ export const modules = {
           slabFullBlock: "Pine Wood Planks",
           rootMetaDesc: "Pine Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Plum Slab", {
+        ...(0, Uf.Pb)("Plum Slab", {
           displayName: {
             translationKey: "item:plumSlab"
           },
@@ -4964,7 +4964,7 @@ export const modules = {
           slabFullBlock: "Plum Wood Planks",
           rootMetaDesc: "Plum Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Cedar Slab", {
+        ...(0, Uf.Pb)("Cedar Slab", {
           displayName: {
             translationKey: "item:cedarSlab"
           },
@@ -4976,7 +4976,7 @@ export const modules = {
           slabFullBlock: "Cedar Wood Planks",
           rootMetaDesc: "Cedar Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Aspen Slab", {
+        ...(0, Uf.Pb)("Aspen Slab", {
           displayName: {
             translationKey: "item:aspenSlab"
           },
@@ -4988,7 +4988,7 @@ export const modules = {
           slabFullBlock: "Aspen Wood Planks",
           rootMetaDesc: "Aspen Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Jungle Slab", {
+        ...(0, Uf.Pb)("Jungle Slab", {
           displayName: {
             translationKey: "item:jungleSlab"
           },
@@ -5000,7 +5000,7 @@ export const modules = {
           slabFullBlock: "Jungle Wood Planks",
           rootMetaDesc: "Jungle Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Palm Slab", {
+        ...(0, Uf.Pb)("Palm Slab", {
           displayName: {
             translationKey: "item:palmSlab"
           },
@@ -5012,7 +5012,7 @@ export const modules = {
           slabFullBlock: "Palm Wood Planks",
           rootMetaDesc: "Palm Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Dirt Slab", {
+        ...(0, Uf.Pb)("Dirt Slab", {
           displayName: {
             translationKey: "item:dirtSlab"
           },
@@ -5024,7 +5024,7 @@ export const modules = {
           slabFullBlock: "Dirt",
           rootMetaDesc: "Dirt Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Grass Slab", {
+        ...(0, Uf.Pb)("Grass Slab", {
           displayName: {
             translationKey: "item:grassSlab"
           },
@@ -5036,7 +5036,7 @@ export const modules = {
           slabFullBlock: "Grass Block",
           rootMetaDesc: "Grass Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Messy Stone Slab", {
+        ...(0, Uf.Pb)("Messy Stone Slab", {
           displayName: {
             translationKey: "item:messyStoneSlab"
           },
@@ -5048,7 +5048,7 @@ export const modules = {
           slabFullBlock: "Messy Stone",
           rootMetaDesc: "Messy Stone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Stone Slab", {
+        ...(0, Uf.Pb)("Stone Slab", {
           displayName: {
             translationKey: "item:stoneSlab"
           },
@@ -5060,7 +5060,7 @@ export const modules = {
           slabFullBlock: "Stone",
           rootMetaDesc: "Stone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Smooth Stone Slab", {
+        ...(0, Uf.Pb)("Smooth Stone Slab", {
           displayName: {
             translationKey: "item:smoothStoneSlab"
           },
@@ -5072,7 +5072,7 @@ export const modules = {
           slabFullBlock: "Smooth Stone",
           rootMetaDesc: "Smooth Stone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Engraved Stone Slab", {
+        ...(0, Uf.Pb)("Engraved Stone Slab", {
           displayName: {
             translationKey: "item:engravedStoneSlab"
           },
@@ -5084,7 +5084,7 @@ export const modules = {
           slabFullBlock: "Engraved Stone",
           rootMetaDesc: "Engraved Stone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Stone Bricks Slab", {
+        ...(0, Uf.Pb)("Stone Bricks Slab", {
           displayName: {
             translationKey: "item:stoneBricksSlab"
           },
@@ -5096,7 +5096,7 @@ export const modules = {
           slabFullBlock: "Stone Bricks",
           rootMetaDesc: "Stone Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Mossy Stone Slab", {
+        ...(0, Uf.Pb)("Mossy Stone Slab", {
           displayName: {
             translationKey: "item:mossyStoneSlab"
           },
@@ -5108,7 +5108,7 @@ export const modules = {
           slabFullBlock: "Mossy Messy Stone",
           rootMetaDesc: "Mossy Stone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Mossy Stone Bricks Slab", {
+        ...(0, Uf.Pb)("Mossy Stone Bricks Slab", {
           displayName: {
             translationKey: "item:mossyStoneBricksSlab"
           },
@@ -5120,7 +5120,7 @@ export const modules = {
           slabFullBlock: "Mossy Stone Bricks",
           rootMetaDesc: "Mossy Stone Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Andesite Slab", {
+        ...(0, Uf.Pb)("Andesite Slab", {
           displayName: {
             translationKey: "item:andesiteSlab"
           },
@@ -5132,7 +5132,7 @@ export const modules = {
           slabFullBlock: "Andesite",
           rootMetaDesc: "Andesite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Smooth Andesite Slab", {
+        ...(0, Uf.Pb)("Smooth Andesite Slab", {
           displayName: {
             translationKey: "item:smoothAndesiteSlab"
           },
@@ -5144,7 +5144,7 @@ export const modules = {
           slabFullBlock: "Smooth Andesite",
           rootMetaDesc: "Smooth Andesite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Engraved Andesite Slab", {
+        ...(0, Uf.Pb)("Engraved Andesite Slab", {
           displayName: {
             translationKey: "item:engravedAndesiteSlab"
           },
@@ -5156,7 +5156,7 @@ export const modules = {
           slabFullBlock: "Engraved Andesite",
           rootMetaDesc: "Engraved Andesite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Andesite Bricks Slab", {
+        ...(0, Uf.Pb)("Andesite Bricks Slab", {
           displayName: {
             translationKey: "item:andesiteBricksSlab"
           },
@@ -5168,7 +5168,7 @@ export const modules = {
           slabFullBlock: "Andesite Bricks",
           rootMetaDesc: "Andesite Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Diorite Slab", {
+        ...(0, Uf.Pb)("Diorite Slab", {
           displayName: {
             translationKey: "item:dioriteSlab"
           },
@@ -5180,7 +5180,7 @@ export const modules = {
           slabFullBlock: "Diorite",
           rootMetaDesc: "Diorite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Smooth Diorite Slab", {
+        ...(0, Uf.Pb)("Smooth Diorite Slab", {
           displayName: {
             translationKey: "item:smoothDioriteSlab"
           },
@@ -5192,7 +5192,7 @@ export const modules = {
           slabFullBlock: "Smooth Diorite",
           rootMetaDesc: "Smooth Diorite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Engraved Diorite Slab", {
+        ...(0, Uf.Pb)("Engraved Diorite Slab", {
           displayName: {
             translationKey: "item:engravedDioriteSlab"
           },
@@ -5204,7 +5204,7 @@ export const modules = {
           slabFullBlock: "Engraved Diorite",
           rootMetaDesc: "Engraved Diorite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Diorite Bricks Slab", {
+        ...(0, Uf.Pb)("Diorite Bricks Slab", {
           displayName: {
             translationKey: "item:dioriteBricksSlab"
           },
@@ -5216,7 +5216,7 @@ export const modules = {
           slabFullBlock: "Diorite Bricks",
           rootMetaDesc: "Diorite Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Granite Slab", {
+        ...(0, Uf.Pb)("Granite Slab", {
           displayName: {
             translationKey: "item:graniteSlab"
           },
@@ -5228,7 +5228,7 @@ export const modules = {
           slabFullBlock: "Granite",
           rootMetaDesc: "Granite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Smooth Granite Slab", {
+        ...(0, Uf.Pb)("Smooth Granite Slab", {
           displayName: {
             translationKey: "item:smoothGraniteSlab"
           },
@@ -5240,7 +5240,7 @@ export const modules = {
           slabFullBlock: "Smooth Granite",
           rootMetaDesc: "Smooth Granite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Engraved Granite Slab", {
+        ...(0, Uf.Pb)("Engraved Granite Slab", {
           displayName: {
             translationKey: "item:engravedGraniteSlab"
           },
@@ -5252,7 +5252,7 @@ export const modules = {
           slabFullBlock: "Engraved Granite",
           rootMetaDesc: "Engraved Granite Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Granite Bricks Slab", {
+        ...(0, Uf.Pb)("Granite Bricks Slab", {
           displayName: {
             translationKey: "item:graniteBricksSlab"
           },
@@ -5264,7 +5264,7 @@ export const modules = {
           slabFullBlock: "Granite Bricks",
           rootMetaDesc: "Granite Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Sandstone Slab", {
+        ...(0, Uf.Pb)("Sandstone Slab", {
           displayName: {
             translationKey: "item:sandstoneSlab"
           },
@@ -5276,7 +5276,7 @@ export const modules = {
           slabFullBlock: "Sandstone",
           rootMetaDesc: "Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Smooth Sandstone Slab", {
+        ...(0, Uf.Pb)("Smooth Sandstone Slab", {
           displayName: {
             translationKey: "item:smoothSandstoneSlab"
           },
@@ -5287,7 +5287,7 @@ export const modules = {
           slabFullBlock: "Smooth Sandstone",
           rootMetaDesc: "Smooth Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Engraved Sandstone Slab", {
+        ...(0, Uf.Pb)("Engraved Sandstone Slab", {
           displayName: {
             translationKey: "item:engravedSandstoneSlab"
           },
@@ -5299,7 +5299,7 @@ export const modules = {
           slabFullBlock: "Engraved Sandstone",
           rootMetaDesc: "Engraved Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Marked Sandstone Slab", {
+        ...(0, Uf.Pb)("Marked Sandstone Slab", {
           displayName: {
             translationKey: "item:markedSandstoneSlab"
           },
@@ -5311,7 +5311,7 @@ export const modules = {
           slabFullBlock: "Marked Sandstone",
           rootMetaDesc: "Marked Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Sandstone Bricks Slab", {
+        ...(0, Uf.Pb)("Sandstone Bricks Slab", {
           displayName: {
             translationKey: "item:sandstoneBricksSlab"
           },
@@ -5323,7 +5323,7 @@ export const modules = {
           slabFullBlock: "Sandstone Bricks",
           rootMetaDesc: "Sandstone Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Red Sandstone Slab", {
+        ...(0, Uf.Pb)("Red Sandstone Slab", {
           displayName: {
             translationKey: "item:redSandstoneSlab"
           },
@@ -5335,7 +5335,7 @@ export const modules = {
           slabFullBlock: "Red Sandstone",
           rootMetaDesc: "Red Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Smooth Red Sandstone Slab", {
+        ...(0, Uf.Pb)("Smooth Red Sandstone Slab", {
           displayName: {
             translationKey: "item:smoothRedSandstoneSlab"
           },
@@ -5346,7 +5346,7 @@ export const modules = {
           slabFullBlock: "Smooth Red Sandstone",
           rootMetaDesc: "Smooth Red Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Engraved Red Sandstone Slab", {
+        ...(0, Uf.Pb)("Engraved Red Sandstone Slab", {
           displayName: {
             translationKey: "item:engravedRedSandstoneSlab"
           },
@@ -5358,7 +5358,7 @@ export const modules = {
           slabFullBlock: "Engraved Red Sandstone",
           rootMetaDesc: "Engraved Red Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Marked Red Sandstone Slab", {
+        ...(0, Uf.Pb)("Marked Red Sandstone Slab", {
           displayName: {
             translationKey: "item:markedRedSandstoneSlab"
           },
@@ -5370,7 +5370,7 @@ export const modules = {
           slabFullBlock: "Marked Red Sandstone",
           rootMetaDesc: "Marked Red Sandstone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Red Sandstone Bricks Slab", {
+        ...(0, Uf.Pb)("Red Sandstone Bricks Slab", {
           displayName: {
             translationKey: "item:redSandstoneBricksSlab"
           },
@@ -5382,7 +5382,7 @@ export const modules = {
           slabFullBlock: "Red Sandstone Bricks",
           rootMetaDesc: "Red Sandstone Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Bricks Slab", {
+        ...(0, Uf.Pb)("Bricks Slab", {
           displayName: {
             translationKey: "item:bricksSlab"
           },
@@ -5394,7 +5394,7 @@ export const modules = {
           slabFullBlock: "Bricks",
           rootMetaDesc: "Bricks Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Nb)("Ice Bricks Slab", {
+        ...(0, Uf.Pb)("Ice Bricks Slab", {
           displayName: {
             translationKey: "item:iceBricksSlab"
           },
@@ -5657,7 +5657,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Pear Leaves"
         },
-        ...(0, Dr.Nb)("Pear Slab", {
+        ...(0, Uf.Pb)("Pear Slab", {
           displayName: {
             translationKey: "item:pearSlab"
           },
@@ -5726,7 +5726,7 @@ export const modules = {
           textureInfo: "mega_compressed_messy_stone",
           harvestType: "rock"
         },
-        ...(0, Dr.Kb)("Board", {
+        ...(0, Uf.Lb)("Board", {
           displayName: {
             translationKey: "item:board"
           },
@@ -5834,7 +5834,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Watermelon Seeds"
         },
-        ...(0, Dr.Kb)("Attached Watermelon Stem", {
+        ...(0, Uf.Lb)("Attached Watermelon Stem", {
           displayName: {
             translationKey: "item:attachedWatermelonStem"
           },
@@ -5878,7 +5878,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Pumpkin Seeds"
         },
-        ...(0, Dr.Kb)("Attached Pumpkin Stem", {
+        ...(0, Uf.Lb)("Attached Pumpkin Stem", {
           displayName: {
             translationKey: "item:attachedPumpkinStem"
           },
@@ -5909,7 +5909,7 @@ export const modules = {
           texturePerSide: [0, 0, 1, 1, 0, 0],
           harvestType: "wood"
         },
-        ...(0, Dr.Lb)("Carved Pumpkin", {
+        ...(0, Uf.Nb)("Carved Pumpkin", {
           displayName: {
             translationKey: "item:carvedPumpkin"
           },
@@ -5918,7 +5918,7 @@ export const modules = {
           harvestType: "wood",
           rootMetaDesc: "Carved Pumpkin|meta|rot1"
         }),
-        ...(0, Dr.Lb)("Jack o'Lantern", {
+        ...(0, Uf.Nb)("Jack o'Lantern", {
           displayName: {
             translationKey: "item:jackO'Lantern"
           },
@@ -5926,7 +5926,7 @@ export const modules = {
           textureInfo: ["pumpkin_face_on", "pumpkin_side", "pumpkin_top"],
           harvestType: "wood",
           rootMetaDesc: "Jack o'Lantern|meta|rot1",
-          RU: [14, 10, 4]
+          Eo: [14, 10, 4]
         }),
         "Melon Seeds": {
           displayName: {
@@ -5950,7 +5950,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Melon Seeds"
         },
-        ...(0, Dr.Kb)("Attached Melon Stem", {
+        ...(0, Uf.Lb)("Attached Melon Stem", {
           displayName: {
             translationKey: "item:attachedMelonStem"
           },
@@ -6198,7 +6198,7 @@ export const modules = {
             place: "stone"
           }
         },
-        ...(0, Dr.Kb)("Potion Table", {
+        ...(0, Uf.Lb)("Potion Table", {
           displayName: {
             translationKey: "item:potionTable"
           },
@@ -6208,14 +6208,14 @@ export const modules = {
           description: {
             translationKey: "item:potionTableDescription"
           },
-          ...ar("Potion Table", "potion_table", {
+          ...lf("Potion Table", "potion_table", {
             textureAnimation: {
               frames: 4,
               animationInterval: 200
             }
           })
         }),
-        ...(0, Dr.Kb)("Pine Ladder", {
+        ...(0, Uf.Lb)("Pine Ladder", {
           displayName: {
             translationKey: "item:pineLadder"
           },
@@ -6231,7 +6231,7 @@ export const modules = {
           blockModelItem: !0,
           rotatableOffsetAmt: .375
         }),
-        ...(0, Dr.Kb)("Plum Ladder", {
+        ...(0, Uf.Lb)("Plum Ladder", {
           displayName: {
             translationKey: "item:plumLadder"
           },
@@ -6247,7 +6247,7 @@ export const modules = {
           blockModelItem: !0,
           rotatableOffsetAmt: .375
         }),
-        ...(0, Dr.Kb)("Cedar Ladder", {
+        ...(0, Uf.Lb)("Cedar Ladder", {
           displayName: {
             translationKey: "item:cedarLadder"
           },
@@ -6262,7 +6262,7 @@ export const modules = {
           heldItemScale: 10,
           blockModelItem: !0
         }),
-        ...(0, Dr.Kb)("Aspen Ladder", {
+        ...(0, Uf.Lb)("Aspen Ladder", {
           displayName: {
             translationKey: "item:aspenLadder"
           },
@@ -6277,7 +6277,7 @@ export const modules = {
           heldItemScale: 10,
           blockModelItem: !0
         }),
-        ...(0, Dr.Kb)("Jungle Ladder", {
+        ...(0, Uf.Lb)("Jungle Ladder", {
           displayName: {
             translationKey: "item:jungleLadder"
           },
@@ -6293,7 +6293,7 @@ export const modules = {
           blockModelItem: !0,
           rotatableOffsetAmt: .375
         }),
-        ...(0, Dr.Kb)("Palm Ladder", {
+        ...(0, Uf.Lb)("Palm Ladder", {
           displayName: {
             translationKey: "item:palmLadder"
           },
@@ -6308,7 +6308,7 @@ export const modules = {
           heldItemScale: 10,
           blockModelItem: !0
         }),
-        ...(0, Dr.Kb)("Pear Ladder", {
+        ...(0, Uf.Lb)("Pear Ladder", {
           displayName: {
             translationKey: "item:pearLadder"
           },
@@ -6332,7 +6332,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_black_model",
           modelScale: 10,
           customModelInfo: {
@@ -6349,7 +6349,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_blue_model",
           modelScale: 10,
           customModelInfo: {
@@ -6366,7 +6366,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_brown_model",
           modelScale: 10,
           customModelInfo: {
@@ -6383,7 +6383,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_cyan_model",
           modelScale: 10,
           customModelInfo: {
@@ -6400,7 +6400,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_gray_model",
           modelScale: 10,
           customModelInfo: {
@@ -6417,7 +6417,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_light_gray_model",
           modelScale: 10,
           customModelInfo: {
@@ -6434,7 +6434,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_green_model",
           modelScale: 10,
           customModelInfo: {
@@ -6451,7 +6451,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_light_blue_model",
           modelScale: 10,
           customModelInfo: {
@@ -6468,7 +6468,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_lime_model",
           modelScale: 10,
           customModelInfo: {
@@ -6485,7 +6485,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_magenta_model",
           modelScale: 10,
           customModelInfo: {
@@ -6502,7 +6502,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_orange_model",
           modelScale: 10,
           customModelInfo: {
@@ -6519,7 +6519,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_pink_model",
           modelScale: 10,
           customModelInfo: {
@@ -6536,7 +6536,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_purple_model",
           modelScale: 10,
           customModelInfo: {
@@ -6553,7 +6553,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_red_model",
           modelScale: 10,
           customModelInfo: {
@@ -6570,7 +6570,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_white_model",
           modelScale: 10,
           customModelInfo: {
@@ -6587,7 +6587,7 @@ export const modules = {
           model: "CustomModel",
           harvestType: "cuttable",
           solid: !1,
-          dU: Cr,
+          Lo: Bf,
           blockModel: "carpet_yellow_model",
           modelScale: 10,
           customModelInfo: {
@@ -6595,7 +6595,7 @@ export const modules = {
           },
           particlesIgnoreBlack: !0
         },
-        ...(0, Dr.A)("Bookshelf", {
+        ...(0, Uf.C)("Bookshelf", {
           displayName: {
             translationKey: "item:bookshelf"
           },
@@ -6606,7 +6606,7 @@ export const modules = {
           drops: null,
           rootMetaDesc: "Bookshelf|meta|rot1|books6"
         }),
-        ...(0, Dr.gb)("Mailbox", {
+        ...(0, Uf.hb)("Mailbox", {
           displayName: {
             translationKey: "item:mailbox"
           },
@@ -6633,7 +6633,7 @@ export const modules = {
             translationKey: "item:riceDescription"
           }
         },
-        ...(0, Dr.Cb)("Rice", {
+        ...(0, Uf.Ab)("Rice", {
           displayName: {
             translationKey: "item:rice"
           },
@@ -6665,7 +6665,7 @@ export const modules = {
             translationKey: "item:cranberriesDescription"
           }
         },
-        ...(0, Dr.Cb)("Cranberries", {
+        ...(0, Uf.Ab)("Cranberries", {
           ttb: 400,
           model: "CentreCross",
           solid: !1,
@@ -6712,7 +6712,7 @@ export const modules = {
             translationKey: "item:cottonSeedsDescription"
           }
         },
-        ...(0, Dr.Cb)("Cotton", {
+        ...(0, Uf.Ab)("Cotton", {
           displayName: {
             translationKey: "item:cotton"
           },
@@ -6866,7 +6866,7 @@ export const modules = {
           harvestType: "rock",
           unlitStandaloneMesh: !0
         },
-        ...(0, Dr.Q)(),
+        ...(0, Uf.N)(),
         Grenade: {
           displayName: {
             translationKey: "item:grenade"
@@ -6914,7 +6914,7 @@ export const modules = {
           textureInfo: "leaves_cherry",
           harvestType: "cuttable"
         },
-        ...(0, Dr.Nb)("Fallen Cherry Leaves", {
+        ...(0, Uf.Pb)("Fallen Cherry Leaves", {
           displayName: {
             translationKey: "item:fallenCherryLeaves"
           },
@@ -7079,7 +7079,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Cherry Leaves"
         },
-        ...(0, Dr.Nb)("Cherry Slab", {
+        ...(0, Uf.Pb)("Cherry Slab", {
           displayName: {
             translationKey: "item:cherrySlab"
           },
@@ -7091,7 +7091,7 @@ export const modules = {
           slabFullBlock: "Cherry Wood Planks",
           rootMetaDesc: "Cherry Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Kb)("Cherry Ladder", {
+        ...(0, Uf.Lb)("Cherry Ladder", {
           displayName: {
             translationKey: "item:cherryLadder"
           },
@@ -7264,7 +7264,7 @@ export const modules = {
             translationKey: "item:cornSeedsDescription"
           }
         },
-        ...(0, Dr.Cb)("Corn Seeds", {
+        ...(0, Uf.Ab)("Corn Seeds", {
           displayName: {
             translationKey: "item:cornSeeds"
           },
@@ -7290,7 +7290,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Corn Seeds"
         },
-        ...(0, Dr.Cb)("Corn Plant", {
+        ...(0, Uf.Ab)("Corn Plant", {
           displayName: {
             translationKey: "item:corn"
           },
@@ -7320,7 +7320,7 @@ export const modules = {
           drops: "Corn Seeds",
           onMinedAura: 10
         },
-        ...(0, Dr.Lb)("Loot Chest", {
+        ...(0, Uf.Nb)("Loot Chest", {
           displayName: {
             translationKey: "item:chest"
           },
@@ -7354,28 +7354,28 @@ export const modules = {
           stoodOnSpeedMultiplier: 1.4,
           drops: null
         },
-        ...(0, Dr.H)((rr => `${rr} Paintball Explosive`), {
-          textureInfo: rr => [`explosive_paint_${(0,Er.Xd)(rr)}_side`, `explosive_paint_${(0,Er.Xd)(rr)}_top`],
+        ...(0, Uf.F)((ff => `${ff} Paintball Explosive`), {
+          textureInfo: ff => [`explosive_paint_${(0,uf.Od)(ff)}_side`, `explosive_paint_${(0,uf.Od)(ff)}_top`],
           texturePerSide: [0, 0, 1, 1, 0, 0],
           harvestType: "cuttable",
           ttb: 50
         }),
-        ...(0, Dr.H)((rr => `${rr} Quick Paintball Explosive`), {
-          textureInfo: rr => `explosive_paint_quick_${(0,Er.Xd)(rr)}`,
+        ...(0, Uf.F)((ff => `${ff} Quick Paintball Explosive`), {
+          textureInfo: ff => `explosive_paint_quick_${(0,uf.Od)(ff)}`,
           harvestType: "cuttable",
           ttb: 50
         }),
-        ...(0, Dr.H)((rr => `${rr} Seeking Paintball Explosive`), {
-          textureInfo: rr => `explosive_paint_seeking_${(0,Er.Xd)(rr)}`,
+        ...(0, Uf.F)((ff => `${ff} Seeking Paintball Explosive`), {
+          textureInfo: ff => `explosive_paint_seeking_${(0,uf.Od)(ff)}`,
           harvestType: "cuttable",
           ttb: 50
         }),
-        ...(0, Dr.H)((rr => `${rr} Sticky Paintball Explosive`), {
-          textureInfo: rr => `explosive_paint_sticky_${(0,Er.Xd)(rr)}`,
+        ...(0, Uf.F)((ff => `${ff} Sticky Paintball Explosive`), {
+          textureInfo: ff => `explosive_paint_sticky_${(0,uf.Od)(ff)}`,
           harvestType: "cuttable",
           ttb: 50
         }),
-        ...(0, Dr.Kb)("White Strongbed", {
+        ...(0, Uf.Lb)("White Strongbed", {
           displayName: {
             translationKey: "item:whiteStrongbed"
           },
@@ -7388,7 +7388,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "White Strongbed"
         }),
-        ...(0, Dr.Kb)("_White Strongbed Head", {
+        ...(0, Uf.Lb)("_White Strongbed Head", {
           ttb: 480,
           itemTexture: "white_strongbed",
           model: "rotatable",
@@ -7399,7 +7399,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_White Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Orange Strongbed", {
+        ...(0, Uf.Lb)("Orange Strongbed", {
           displayName: {
             translationKey: "item:orangeStrongbed"
           },
@@ -7412,7 +7412,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Orange Strongbed"
         }),
-        ...(0, Dr.Kb)("_Orange Strongbed Head", {
+        ...(0, Uf.Lb)("_Orange Strongbed Head", {
           ttb: 480,
           itemTexture: "orange_strongbed",
           model: "rotatable",
@@ -7423,7 +7423,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Orange Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Magenta Strongbed", {
+        ...(0, Uf.Lb)("Magenta Strongbed", {
           displayName: {
             translationKey: "item:magentaStrongbed"
           },
@@ -7436,7 +7436,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Magenta Strongbed"
         }),
-        ...(0, Dr.Kb)("_Magenta Strongbed Head", {
+        ...(0, Uf.Lb)("_Magenta Strongbed Head", {
           ttb: 480,
           itemTexture: "magenta_strongbed",
           model: "rotatable",
@@ -7447,7 +7447,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Magenta Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Light Blue Strongbed", {
+        ...(0, Uf.Lb)("Light Blue Strongbed", {
           displayName: {
             translationKey: "item:lightBlueStrongbed"
           },
@@ -7460,7 +7460,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Light Blue Strongbed"
         }),
-        ...(0, Dr.Kb)("_Light Blue Strongbed Head", {
+        ...(0, Uf.Lb)("_Light Blue Strongbed Head", {
           ttb: 480,
           itemTexture: "light_blue_strongbed",
           model: "rotatable",
@@ -7471,7 +7471,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Light Blue Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Yellow Strongbed", {
+        ...(0, Uf.Lb)("Yellow Strongbed", {
           displayName: {
             translationKey: "item:yellowStrongbed"
           },
@@ -7484,7 +7484,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Yellow Strongbed"
         }),
-        ...(0, Dr.Kb)("_Yellow Strongbed Head", {
+        ...(0, Uf.Lb)("_Yellow Strongbed Head", {
           ttb: 480,
           itemTexture: "yellow_strongbed",
           model: "rotatable",
@@ -7495,7 +7495,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Yellow Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Lime Strongbed", {
+        ...(0, Uf.Lb)("Lime Strongbed", {
           displayName: {
             translationKey: "item:limeStrongbed"
           },
@@ -7508,7 +7508,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Lime Strongbed"
         }),
-        ...(0, Dr.Kb)("_Lime Strongbed Head", {
+        ...(0, Uf.Lb)("_Lime Strongbed Head", {
           ttb: 480,
           itemTexture: "lime_strongbed",
           model: "rotatable",
@@ -7519,7 +7519,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Lime Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Pink Strongbed", {
+        ...(0, Uf.Lb)("Pink Strongbed", {
           displayName: {
             translationKey: "item:pinkStrongbed"
           },
@@ -7532,7 +7532,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Pink Strongbed"
         }),
-        ...(0, Dr.Kb)("_Pink Strongbed Head", {
+        ...(0, Uf.Lb)("_Pink Strongbed Head", {
           ttb: 480,
           itemTexture: "pink_strongbed",
           model: "rotatable",
@@ -7543,7 +7543,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Pink Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Gray Strongbed", {
+        ...(0, Uf.Lb)("Gray Strongbed", {
           displayName: {
             translationKey: "item:grayStrongbed"
           },
@@ -7556,7 +7556,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Gray Strongbed"
         }),
-        ...(0, Dr.Kb)("_Gray Strongbed Head", {
+        ...(0, Uf.Lb)("_Gray Strongbed Head", {
           ttb: 480,
           itemTexture: "gray_strongbed",
           model: "rotatable",
@@ -7567,7 +7567,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Gray Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Light Gray Strongbed", {
+        ...(0, Uf.Lb)("Light Gray Strongbed", {
           displayName: {
             translationKey: "item:lightGrayStrongbed"
           },
@@ -7580,7 +7580,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Light Gray Strongbed"
         }),
-        ...(0, Dr.Kb)("_Light Gray Strongbed Head", {
+        ...(0, Uf.Lb)("_Light Gray Strongbed Head", {
           ttb: 480,
           itemTexture: "light_gray_strongbed",
           model: "rotatable",
@@ -7591,7 +7591,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Light Gray Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Cyan Strongbed", {
+        ...(0, Uf.Lb)("Cyan Strongbed", {
           displayName: {
             translationKey: "item:cyanStrongbed"
           },
@@ -7604,7 +7604,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Cyan Strongbed"
         }),
-        ...(0, Dr.Kb)("_Cyan Strongbed Head", {
+        ...(0, Uf.Lb)("_Cyan Strongbed Head", {
           ttb: 480,
           itemTexture: "cyan_strongbed",
           model: "rotatable",
@@ -7615,7 +7615,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Cyan Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Purple Strongbed", {
+        ...(0, Uf.Lb)("Purple Strongbed", {
           displayName: {
             translationKey: "item:purpleStrongbed"
           },
@@ -7628,7 +7628,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Purple Strongbed"
         }),
-        ...(0, Dr.Kb)("_Purple Strongbed Head", {
+        ...(0, Uf.Lb)("_Purple Strongbed Head", {
           ttb: 480,
           itemTexture: "purple_strongbed",
           model: "rotatable",
@@ -7639,7 +7639,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Purple Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Blue Strongbed", {
+        ...(0, Uf.Lb)("Blue Strongbed", {
           displayName: {
             translationKey: "item:blueStrongbed"
           },
@@ -7652,7 +7652,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Blue Strongbed"
         }),
-        ...(0, Dr.Kb)("_Blue Strongbed Head", {
+        ...(0, Uf.Lb)("_Blue Strongbed Head", {
           ttb: 480,
           itemTexture: "blue_strongbed",
           model: "rotatable",
@@ -7663,7 +7663,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Blue Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Brown Strongbed", {
+        ...(0, Uf.Lb)("Brown Strongbed", {
           displayName: {
             translationKey: "item:brownStrongbed"
           },
@@ -7676,7 +7676,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Brown Strongbed"
         }),
-        ...(0, Dr.Kb)("_Brown Strongbed Head", {
+        ...(0, Uf.Lb)("_Brown Strongbed Head", {
           ttb: 480,
           itemTexture: "brown_strongbed",
           model: "rotatable",
@@ -7687,7 +7687,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Brown Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Green Strongbed", {
+        ...(0, Uf.Lb)("Green Strongbed", {
           displayName: {
             translationKey: "item:greenStrongbed"
           },
@@ -7700,7 +7700,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Green Strongbed"
         }),
-        ...(0, Dr.Kb)("_Green Strongbed Head", {
+        ...(0, Uf.Lb)("_Green Strongbed Head", {
           ttb: 480,
           itemTexture: "green_strongbed",
           model: "rotatable",
@@ -7711,7 +7711,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Green Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Red Strongbed", {
+        ...(0, Uf.Lb)("Red Strongbed", {
           displayName: {
             translationKey: "item:redStrongbed"
           },
@@ -7724,7 +7724,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Red Strongbed"
         }),
-        ...(0, Dr.Kb)("_Red Strongbed Head", {
+        ...(0, Uf.Lb)("_Red Strongbed Head", {
           ttb: 480,
           itemTexture: "red_strongbed",
           model: "rotatable",
@@ -7735,7 +7735,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "_Red Strongbed Head"
         }),
-        ...(0, Dr.Kb)("Black Strongbed", {
+        ...(0, Uf.Lb)("Black Strongbed", {
           displayName: {
             translationKey: "item:blackStrongbed"
           },
@@ -7748,7 +7748,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Black Strongbed"
         }),
-        ...(0, Dr.Kb)("_Black Strongbed Head", {
+        ...(0, Uf.Lb)("_Black Strongbed Head", {
           ttb: 480,
           itemTexture: "black_strongbed",
           model: "rotatable",
@@ -7791,10 +7791,10 @@ export const modules = {
             animTextures: ["lava0", "lava1", "lava2", "lava3", "lava4", "lava5", "lava6", "lava7"],
             animationInterval: 800
           },
-          ES: !0,
+          sD: !0,
           drops: null,
           harvestType: "rock",
-          RU: [14, 8, 2]
+          Eo: [14, 8, 2]
         },
         "Fat Brown Mushroom": {
           displayName: {
@@ -8052,38 +8052,38 @@ export const modules = {
           harvestType: "rock",
           unlitStandaloneMesh: !0
         },
-        ...(0, Dr.H)((rr => `Spawn Block (${rr})`), {
-          displayName: rr => ({
-            translationKey: `item:${(0,Er.Td)(rr)}SpawnBlock`
+        ...(0, Uf.F)((ff => `Spawn Block (${ff})`), {
+          displayName: ff => ({
+            translationKey: `item:${(0,uf.Md)(ff)}SpawnBlock`
           }),
           ttb: 1500,
-          textureInfo: rr => [`${(0,Er.Xd)(rr)}_spawn_block_top[rot[1`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[2`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[3`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[4`, `${(0,Er.Xd)(rr)}_spawn_block_side`],
+          textureInfo: ff => [`${(0,uf.Od)(ff)}_spawn_block_top[rot[1`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[2`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[3`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[4`, `${(0,uf.Od)(ff)}_spawn_block_side`],
           texturePerSide: [4, 4, 2, 4, 4, 4],
           harvestType: "rock",
-          rootMetaDesc: rr => `Spawn Block (${rr})|meta|rot1`,
+          rootMetaDesc: ff => `Spawn Block (${ff})|meta|rot1`,
           description: {
             translationKey: "item:spawnBlockDescription"
           }
         }),
-        ...(0, Dr.H)((rr => `Spawn Block (${rr})|meta|rot2`), {
+        ...(0, Uf.F)((ff => `Spawn Block (${ff})|meta|rot2`), {
           ttb: 1500,
-          textureInfo: rr => [`${(0,Er.Xd)(rr)}_spawn_block_top[rot[1`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[2`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[3`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[4`, `${(0,Er.Xd)(rr)}_spawn_block_side`],
+          textureInfo: ff => [`${(0,uf.Od)(ff)}_spawn_block_top[rot[1`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[2`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[3`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[4`, `${(0,uf.Od)(ff)}_spawn_block_side`],
           texturePerSide: [4, 4, 3, 4, 4, 4],
           harvestType: "rock"
         }),
-        ...(0, Dr.H)((rr => `Spawn Block (${rr})|meta|rot3`), {
+        ...(0, Uf.F)((ff => `Spawn Block (${ff})|meta|rot3`), {
           ttb: 1500,
-          textureInfo: rr => [`${(0,Er.Xd)(rr)}_spawn_block_top[rot[1`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[2`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[3`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[4`, `${(0,Er.Xd)(rr)}_spawn_block_side`],
+          textureInfo: ff => [`${(0,uf.Od)(ff)}_spawn_block_top[rot[1`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[2`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[3`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[4`, `${(0,uf.Od)(ff)}_spawn_block_side`],
           texturePerSide: [4, 4, 0, 4, 4, 4],
           harvestType: "rock"
         }),
-        ...(0, Dr.H)((rr => `Spawn Block (${rr})|meta|rot4`), {
+        ...(0, Uf.F)((ff => `Spawn Block (${ff})|meta|rot4`), {
           ttb: 1500,
-          textureInfo: rr => [`${(0,Er.Xd)(rr)}_spawn_block_top[rot[1`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[2`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[3`, `${(0,Er.Xd)(rr)}_spawn_block_top[rot[4`, `${(0,Er.Xd)(rr)}_spawn_block_side`],
+          textureInfo: ff => [`${(0,uf.Od)(ff)}_spawn_block_top[rot[1`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[2`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[3`, `${(0,uf.Od)(ff)}_spawn_block_top[rot[4`, `${(0,uf.Od)(ff)}_spawn_block_side`],
           texturePerSide: [4, 4, 1, 4, 4, 4],
           harvestType: "rock"
         }),
-        ...(0, Dr.Lb)("Checkpoint Block", {
+        ...(0, Uf.Nb)("Checkpoint Block", {
           displayName: {
             translationKey: "item:checkpointBlock"
           },
@@ -8100,7 +8100,7 @@ export const modules = {
           [0, 0, 0, 0, 0, 0],
           [0, 0, 1, 0, 0, 0]
         ]),
-        ...(0, Dr.Lb)("Custom Lobby Block", {
+        ...(0, Uf.Nb)("Custom Lobby Block", {
           displayName: {
             translationKey: "item:customLobbyBlock"
           },
@@ -8117,19 +8117,19 @@ export const modules = {
           [4, 4, 0, 4, 4, 4],
           [4, 4, 1, 4, 4, 4]
         ]),
-        ...(0, Dr.H)((rr => `Generator Spawn Block (${rr})`), {
-          displayName: rr => ({
-            translationKey: `item:${(0,Er.Td)(rr)}GeneratorSpawnBlock`
+        ...(0, Uf.F)((ff => `Generator Spawn Block (${ff})`), {
+          displayName: ff => ({
+            translationKey: `item:${(0,uf.Md)(ff)}GeneratorSpawnBlock`
           }),
           ttb: 1500,
-          textureInfo: rr => [`${(0,Er.Xd)(rr)}_gen_spawn_top`, `${(0,Er.Xd)(rr)}_gen_spawn_coal`, `${(0,Er.Xd)(rr)}_gen_spawn_iron`],
+          textureInfo: ff => [`${(0,uf.Od)(ff)}_gen_spawn_top`, `${(0,uf.Od)(ff)}_gen_spawn_coal`, `${(0,uf.Od)(ff)}_gen_spawn_iron`],
           texturePerSide: [2, 2, 0, 0, 1, 1],
           harvestType: "rock",
           description: {
             translationKey: "item:teamGeneratorSpawnBlockDescription"
           }
         }, ["Red", "Blue", "Lime", "Yellow", "Cyan", "White", "Pink", "Gray"]),
-        ...(0, Dr.Lb)("Trader Shop Spawn Block", {
+        ...(0, Uf.Nb)("Trader Shop Spawn Block", {
           displayName: {
             translationKey: "item:traderShopSpawnBlock"
           },
@@ -8146,7 +8146,7 @@ export const modules = {
           [5, 5, 0, 4, 4, 4],
           [5, 5, 1, 4, 4, 4]
         ]),
-        ...(0, Dr.Lb)("Wizard Shop Spawn Block", {
+        ...(0, Uf.Nb)("Wizard Shop Spawn Block", {
           displayName: {
             translationKey: "item:wizardShopSpawnBlock"
           },
@@ -8288,12 +8288,12 @@ export const modules = {
           texturePerSide: [0, 0, 1, 1, 0, 0],
           harvestType: "rock"
         },
-        ...(0, Dr.rb)("Pig"),
-        ...(0, Dr.rb)("Cow"),
-        ...(0, Dr.rb)("Sheep"),
-        ...(0, Dr.rb)("Cave Golem"),
-        ...(0, Dr.rb)("Draugr Zombie"),
-        ...(0, Dr.rb)("Draugr Skeleton"),
+        ...(0, Uf.pb)("Pig"),
+        ...(0, Uf.pb)("Cow"),
+        ...(0, Uf.pb)("Sheep"),
+        ...(0, Uf.pb)("Cave Golem"),
+        ...(0, Uf.pb)("Draugr Zombie"),
+        ...(0, Uf.pb)("Draugr Skeleton"),
         "Empty Spawner Block": {
           displayName: {
             translationKey: "item:emptyMobSpawnerBlock"
@@ -8315,9 +8315,9 @@ export const modules = {
           particlesIgnoreBlack: !0,
           twoDBlockItem: !0
         },
-        ...(0, Dr.rb)("Frost Golem"),
-        ...(0, Dr.rb)("Frost Zombie"),
-        ...(0, Dr.rb)("Frost Skeleton"),
+        ...(0, Uf.pb)("Frost Golem"),
+        ...(0, Uf.pb)("Frost Zombie"),
+        ...(0, Uf.pb)("Frost Skeleton"),
         "Snowy Messy Stone": {
           displayName: {
             translationKey: "item:snowyMessyStone"
@@ -8326,7 +8326,7 @@ export const modules = {
           textureInfo: "snowy_messy_stone",
           harvestType: "rock"
         },
-        ...(0, Dr.Nb)("Snowy Stone Slab", {
+        ...(0, Uf.Pb)("Snowy Stone Slab", {
           displayName: {
             translationKey: "item:snowyStoneSlab"
           },
@@ -8338,7 +8338,7 @@ export const modules = {
           slabFullBlock: "Snowy Messy Stone",
           rootMetaDesc: "Snowy Stone Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.rb)("Draugr Knight"),
+        ...(0, Uf.pb)("Draugr Knight"),
         "Packed Snow": {
           displayName: {
             translationKey: "item:packedSnow"
@@ -8566,7 +8566,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Spectral Leaves"
         },
-        ...(0, Dr.Nb)("Spectral Slab", {
+        ...(0, Uf.Pb)("Spectral Slab", {
           displayName: {
             translationKey: "item:spectralSlab"
           },
@@ -8578,7 +8578,7 @@ export const modules = {
           slabFullBlock: "Spectral Wood Planks",
           rootMetaDesc: "Spectral Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Kb)("Spectral Ladder", {
+        ...(0, Uf.Lb)("Spectral Ladder", {
           displayName: {
             translationKey: "item:spectralLadder"
           },
@@ -8593,7 +8593,7 @@ export const modules = {
           heldItemScale: 1,
           blockModelItem: !0
         }),
-        ...(0, Dr.Kb)("Wood Enchanting Table", {
+        ...(0, Uf.Lb)("Wood Enchanting Table", {
           displayName: {
             translationKey: "item:woodEnchantingTable"
           },
@@ -8607,9 +8607,9 @@ export const modules = {
           description: {
             translationKey: "item:enchantingTableDescription"
           },
-          RU: [2, 0, 2]
+          Eo: [2, 0, 2]
         }),
-        ...(0, Dr.Kb)("Stone Enchanting Table", {
+        ...(0, Uf.Lb)("Stone Enchanting Table", {
           displayName: {
             translationKey: "item:stoneEnchantingTable"
           },
@@ -8623,9 +8623,9 @@ export const modules = {
           description: {
             translationKey: "item:enchantingTableDescription"
           },
-          RU: [4, 0, 4]
+          Eo: [4, 0, 4]
         }),
-        ...(0, Dr.Kb)("Iron Enchanting Table", {
+        ...(0, Uf.Lb)("Iron Enchanting Table", {
           displayName: {
             translationKey: "item:ironEnchantingTable"
           },
@@ -8639,9 +8639,9 @@ export const modules = {
           description: {
             translationKey: "item:enchantingTableDescription"
           },
-          RU: [6, 0, 6]
+          Eo: [6, 0, 6]
         }),
-        ...(0, Dr.Kb)("Gold Enchanting Table", {
+        ...(0, Uf.Lb)("Gold Enchanting Table", {
           displayName: {
             translationKey: "item:goldEnchantingTable"
           },
@@ -8655,9 +8655,9 @@ export const modules = {
           description: {
             translationKey: "item:enchantingTableDescription"
           },
-          RU: [8, 0, 8]
+          Eo: [8, 0, 8]
         }),
-        ...(0, Dr.Kb)("Diamond Enchanting Table", {
+        ...(0, Uf.Lb)("Diamond Enchanting Table", {
           displayName: {
             translationKey: "item:diamondEnchantingTable"
           },
@@ -8671,7 +8671,7 @@ export const modules = {
           description: {
             translationKey: "item:enchantingTableDescription"
           },
-          RU: [10, 0, 10]
+          Eo: [10, 0, 10]
         }),
         "Pine Grass Block": {
           displayName: {
@@ -8686,7 +8686,7 @@ export const modules = {
             place: "grass"
           }
         },
-        ...(0, Dr.Nb)("Pine Grass Slab", {
+        ...(0, Uf.Pb)("Pine Grass Slab", {
           displayName: {
             translationKey: "item:pineGrassSlab"
           },
@@ -8749,11 +8749,11 @@ export const modules = {
           texturePerSide: [0, 0, 1, 1, 0, 0],
           harvestType: "wood"
         },
-        ...(0, Dr.rb)("Wolf"),
-        ...(0, Dr.rb)("Bear"),
-        ...(0, Dr.rb)("Deer"),
-        ...(0, Dr.rb)("Stag"),
-        ...(0, Dr.Kb)("Bone Antlers", {
+        ...(0, Uf.pb)("Wolf"),
+        ...(0, Uf.pb)("Bear"),
+        ...(0, Uf.pb)("Deer"),
+        ...(0, Uf.pb)("Stag"),
+        ...(0, Uf.Lb)("Bone Antlers", {
           displayName: {
             translationKey: "item:boneAntlers"
           },
@@ -8770,7 +8770,7 @@ export const modules = {
           modelScale: 10,
           particlesIgnoreBlack: !0
         }),
-        ...(0, Dr.Kb)("Gold Antlers", {
+        ...(0, Uf.Lb)("Gold Antlers", {
           displayName: {
             translationKey: "item:goldAntlers"
           },
@@ -8786,10 +8786,10 @@ export const modules = {
           blockModel: "gold_antlers_model",
           modelScale: 10,
           particlesIgnoreBlack: !0,
-          RU: [7, 7, 2]
+          Eo: [7, 7, 2]
         }),
-        ...(0, Dr.rb)("Gold Watermelon Stag"),
-        ...(0, Dr.Kb)("Salvaging Table", {
+        ...(0, Uf.pb)("Gold Watermelon Stag"),
+        ...(0, Uf.Lb)("Salvaging Table", {
           displayName: {
             translationKey: "item:salvagingTable"
           },
@@ -8799,7 +8799,7 @@ export const modules = {
           description: {
             translationKey: "item:salvagingTableDescription"
           },
-          ...ar("Salvaging Table", "salvaging_table")
+          ...lf("Salvaging Table", "salvaging_table")
         }),
         Chalk: {
           displayName: {
@@ -8812,49 +8812,49 @@ export const modules = {
           textureInfo: "chalk",
           harvestType: "rock"
         },
-        ...(0, Dr.H)((rr => `${rr} Chalk`), {
-          displayName: rr => ({
+        ...(0, Uf.F)((ff => `${ff} Chalk`), {
+          displayName: ff => ({
             translationKey: "item:colouredChalk",
             params: {
-              colour: `$t(colour:${(0,Er.Xd)(rr)})`
+              colour: `$t(colour:${(0,uf.Od)(ff)})`
             }
           }),
-          description: rr => ({
+          description: ff => ({
             translationKey: "item:colouredChalkDescription",
             params: {
-              colour: `$t(colour:${(0,Er.Xd)(rr)})`
+              colour: `$t(colour:${(0,uf.Od)(ff)})`
             }
           }),
           ttb: 850,
-          textureInfo: rr => `chalk_${(0,Er.Xd)(rr)}`,
+          textureInfo: ff => `chalk_${(0,uf.Od)(ff)}`,
           harvestType: "rock"
         }),
-        ...(0, Dr.H)((rr => `${rr} Chalk Bricks`), {
-          displayName: rr => ({
+        ...(0, Uf.F)((ff => `${ff} Chalk Bricks`), {
+          displayName: ff => ({
             translationKey: "item:colouredChalkBricks",
             params: {
-              colour: `$t(colour:${(0,Er.Xd)(rr)})`
+              colour: `$t(colour:${(0,uf.Od)(ff)})`
             }
           }),
-          description: rr => ({
+          description: ff => ({
             translationKey: "item:colouredChalkBricksDescription",
             params: {
-              colour: `$t(colour:${(0,Er.Xd)(rr)})`
+              colour: `$t(colour:${(0,uf.Od)(ff)})`
             }
           }),
           ttb: 850,
-          textureInfo: rr => `chalk_bricks_${(0,Er.Xd)(rr)}`,
+          textureInfo: ff => `chalk_bricks_${(0,uf.Od)(ff)}`,
           harvestType: "rock"
         }),
-        ...(0, Dr.P)("$colour$ Chalk Slab", "$colour$ Chalk", "chalk_$colour$", "item:colouredChalkSlab", "item:colouredChalkSlabDescription", {
+        ...(0, Uf.K)("$colour$ Chalk Slab", "$colour$ Chalk", "chalk_$colour$", "item:colouredChalkSlab", "item:colouredChalkSlabDescription", {
           ttb: 550,
           harvestType: "rock"
         }),
-        ...(0, Dr.P)("$colour$ Chalk Bricks Slab", "$colour$ Chalk Bricks", ["chalk_bricks_slab_side_$colour$", "chalk_bricks_$colour$"], "item:colouredChalkBricksSlab", "item:colouredChalkBricksSlabDescription", {
+        ...(0, Uf.K)("$colour$ Chalk Bricks Slab", "$colour$ Chalk Bricks", ["chalk_bricks_slab_side_$colour$", "chalk_bricks_$colour$"], "item:colouredChalkBricksSlab", "item:colouredChalkBricksSlabDescription", {
           ttb: 550,
           harvestType: "rock"
         }),
-        ...(0, Dr.Kb)("Leaf Bed", {
+        ...(0, Uf.Lb)("Leaf Bed", {
           displayName: {
             translationKey: "item:leafBed"
           },
@@ -8867,7 +8867,7 @@ export const modules = {
           modelScale: 5,
           blockModel: "Leaf Bed"
         }),
-        ...(0, Dr.Kb)("_Leaf Bed Head", {
+        ...(0, Uf.Lb)("_Leaf Bed Head", {
           ttb: 240,
           itemTexture: "leaf_bed",
           model: "rotatable",
@@ -8891,7 +8891,7 @@ export const modules = {
             place: "grass"
           }
         },
-        ...(0, Dr.Nb)("Jungle Grass Slab", {
+        ...(0, Uf.Pb)("Jungle Grass Slab", {
           displayName: {
             translationKey: "item:jungleGrassSlab"
           },
@@ -9144,7 +9144,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Mango Leaves"
         },
-        ...(0, Dr.Nb)("Mango Slab", {
+        ...(0, Uf.Pb)("Mango Slab", {
           displayName: {
             translationKey: "item:mangoSlab"
           },
@@ -9156,7 +9156,7 @@ export const modules = {
           slabFullBlock: "Mango Wood Planks",
           rootMetaDesc: "Mango Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.Kb)("Mango Ladder", {
+        ...(0, Uf.Lb)("Mango Ladder", {
           displayName: {
             translationKey: "item:mangoLadder"
           },
@@ -9211,7 +9211,7 @@ export const modules = {
           harvestType: "cuttable",
           drops: "Banana Seeds"
         },
-        ...(0, Dr.Kb)("Attached Banana Stem", {
+        ...(0, Uf.Lb)("Attached Banana Stem", {
           displayName: {
             translationKey: "item:attachedBananaStem"
           },
@@ -9277,8 +9277,8 @@ export const modules = {
             upForceScalar: .95
           }
         },
-        ...(0, Dr.rb)("Gorilla"),
-        ...(0, Dr.rb)("Wildcat"),
+        ...(0, Uf.pb)("Gorilla"),
+        ...(0, Uf.pb)("Wildcat"),
         "Fruity Maple Leaves": {
           displayName: {
             translationKey: "item:fruityMapleLeaves"
@@ -9370,8 +9370,8 @@ export const modules = {
             drops: "Fruity Mango Leaves"
           }
         },
-        ...(0, Dr.rb)("Draugr Huntress"),
-        ...(0, Dr.rb)("Magma Golem"),
+        ...(0, Uf.pb)("Draugr Huntress"),
+        ...(0, Uf.pb)("Magma Golem"),
         "Black Portal": {
           displayName: {
             translationKey: "item:blackPortal"
@@ -9384,7 +9384,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Black")
+          Eo: (0, Uf.Eb)("Black")
         },
         "Blue Portal": {
           displayName: {
@@ -9398,7 +9398,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Blue")
+          Eo: (0, Uf.Eb)("Blue")
         },
         "Brown Portal": {
           displayName: {
@@ -9412,7 +9412,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Brown")
+          Eo: (0, Uf.Eb)("Brown")
         },
         "Cyan Portal": {
           displayName: {
@@ -9426,7 +9426,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Cyan")
+          Eo: (0, Uf.Eb)("Cyan")
         },
         "Gray Portal": {
           displayName: {
@@ -9440,7 +9440,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Gray")
+          Eo: (0, Uf.Eb)("Gray")
         },
         "Green Portal": {
           displayName: {
@@ -9454,7 +9454,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Green")
+          Eo: (0, Uf.Eb)("Green")
         },
         "Grey Portal": {
           displayName: {
@@ -9468,7 +9468,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Grey")
+          Eo: (0, Uf.Eb)("Grey")
         },
         "Light Blue Portal": {
           displayName: {
@@ -9482,7 +9482,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Light Blue")
+          Eo: (0, Uf.Eb)("Light Blue")
         },
         "Light Gray Portal": {
           displayName: {
@@ -9496,7 +9496,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Light Gray")
+          Eo: (0, Uf.Eb)("Light Gray")
         },
         "Lime Portal": {
           displayName: {
@@ -9510,7 +9510,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Lime")
+          Eo: (0, Uf.Eb)("Lime")
         },
         "Magenta Portal": {
           displayName: {
@@ -9524,7 +9524,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Magenta")
+          Eo: (0, Uf.Eb)("Magenta")
         },
         "Orange Portal": {
           displayName: {
@@ -9538,7 +9538,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Orange")
+          Eo: (0, Uf.Eb)("Orange")
         },
         "Pink Portal": {
           displayName: {
@@ -9552,7 +9552,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Pink")
+          Eo: (0, Uf.Eb)("Pink")
         },
         "Purple Portal": {
           displayName: {
@@ -9566,7 +9566,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Purple")
+          Eo: (0, Uf.Eb)("Purple")
         },
         "Red Portal": {
           displayName: {
@@ -9580,7 +9580,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Red")
+          Eo: (0, Uf.Eb)("Red")
         },
         "White Portal": {
           displayName: {
@@ -9594,7 +9594,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("White")
+          Eo: (0, Uf.Eb)("White")
         },
         "Yellow Portal": {
           displayName: {
@@ -9608,7 +9608,7 @@ export const modules = {
           drops: null,
           harvestType: "rock",
           solid: !0,
-          RU: (0, Dr.Fb)("Yellow")
+          Eo: (0, Uf.Eb)("Yellow")
         },
         "Leather Block": {
           displayName: {
@@ -9623,7 +9623,7 @@ export const modules = {
             place: "cloth"
           }
         },
-        ...(0, Dr.rb)("Horse"),
+        ...(0, Uf.pb)("Horse"),
         "Tomato Plant": {
           displayName: {
             translationKey: "item:tomato"
@@ -9635,7 +9635,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Tomato Plant", {
+        ...(0, Uf.Ab)("Tomato Plant", {
           displayName: {
             translationKey: "item:tomato"
           },
@@ -9688,7 +9688,7 @@ export const modules = {
             translationKey: "item:carrotSeedsDescription"
           }
         },
-        ...(0, Dr.Cb)("Carrot Plant", {
+        ...(0, Uf.Ab)("Carrot Plant", {
           displayName: {
             translationKey: "item:carrotSeeds"
           },
@@ -9732,7 +9732,7 @@ export const modules = {
             translationKey: "item:potatoSeedsDescription"
           }
         },
-        ...(0, Dr.Cb)("Potato Plant", {
+        ...(0, Uf.Ab)("Potato Plant", {
           displayName: {
             translationKey: "item:potatoSeeds"
           },
@@ -9772,7 +9772,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Strawberry Bush", {
+        ...(0, Uf.Ab)("Strawberry Bush", {
           displayName: {
             translationKey: "item:strawberries"
           },
@@ -9801,7 +9801,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Sugar Cane Plant", {
+        ...(0, Uf.Ab)("Sugar Cane Plant", {
           displayName: {
             translationKey: "item:sugarCane"
           },
@@ -9850,7 +9850,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Lettuce Plant", {
+        ...(0, Uf.Ab)("Lettuce Plant", {
           displayName: {
             translationKey: "item:lettuce"
           },
@@ -9887,7 +9887,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Coffee Plant", {
+        ...(0, Uf.Ab)("Coffee Plant", {
           displayName: {
             translationKey: "item:coffeeBean"
           },
@@ -9924,7 +9924,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Cauliflower Plant", {
+        ...(0, Uf.Ab)("Cauliflower Plant", {
           displayName: {
             translationKey: "item:cauliflower"
           },
@@ -9961,7 +9961,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Parsnip Plant", {
+        ...(0, Uf.Ab)("Parsnip Plant", {
           displayName: {
             translationKey: "item:parsnip"
           },
@@ -9998,7 +9998,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Blueberry Bush", {
+        ...(0, Uf.Ab)("Blueberry Bush", {
           displayName: {
             translationKey: "item:blueberries"
           },
@@ -10027,7 +10027,7 @@ export const modules = {
           solid: !1,
           harvestType: "cuttable"
         },
-        ...(0, Dr.Cb)("Red Cabbage Plant", {
+        ...(0, Uf.Ab)("Red Cabbage Plant", {
           displayName: {
             translationKey: "item:redCabbage"
           },
@@ -10068,7 +10068,7 @@ export const modules = {
             translationKey: "item:beetrootSeedsDescription"
           }
         },
-        ...(0, Dr.Cb)("Beetroot Plant", {
+        ...(0, Uf.Ab)("Beetroot Plant", {
           displayName: {
             translationKey: "item:beetrootSeeds"
           },
@@ -10128,7 +10128,7 @@ export const modules = {
           },
           canBePlacedOver: !0
         },
-        ...(0, Dr.Lb)("Iron Chest", {
+        ...(0, Uf.Nb)("Iron Chest", {
           displayName: {
             translationKey: "item:ironChest"
           },
@@ -10221,7 +10221,7 @@ export const modules = {
             translationKey: "item:beetrootSeedsDescription"
           }
         },
-        ...(0, Dr.x)("White Banner", {
+        ...(0, Uf.B)("White Banner", {
           displayName: {
             translationKey: "item:whiteBanner"
           },
@@ -10242,7 +10242,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Orange Banner", {
+        ...(0, Uf.B)("Orange Banner", {
           displayName: {
             translationKey: "item:orangeBanner"
           },
@@ -10263,7 +10263,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Magenta Banner", {
+        ...(0, Uf.B)("Magenta Banner", {
           displayName: {
             translationKey: "item:magentaBanner"
           },
@@ -10284,7 +10284,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Light Blue Banner", {
+        ...(0, Uf.B)("Light Blue Banner", {
           displayName: {
             translationKey: "item:lightBlueBanner"
           },
@@ -10305,7 +10305,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Yellow Banner", {
+        ...(0, Uf.B)("Yellow Banner", {
           displayName: {
             translationKey: "item:yellowBanner"
           },
@@ -10326,7 +10326,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Lime Banner", {
+        ...(0, Uf.B)("Lime Banner", {
           displayName: {
             translationKey: "item:limeBanner"
           },
@@ -10347,7 +10347,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Pink Banner", {
+        ...(0, Uf.B)("Pink Banner", {
           displayName: {
             translationKey: "item:pinkBanner"
           },
@@ -10368,7 +10368,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Gray Banner", {
+        ...(0, Uf.B)("Gray Banner", {
           displayName: {
             translationKey: "item:grayBanner"
           },
@@ -10389,7 +10389,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Light Gray Banner", {
+        ...(0, Uf.B)("Light Gray Banner", {
           displayName: {
             translationKey: "item:lightGrayBanner"
           },
@@ -10410,7 +10410,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Cyan Banner", {
+        ...(0, Uf.B)("Cyan Banner", {
           displayName: {
             translationKey: "item:cyanBanner"
           },
@@ -10431,7 +10431,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Purple Banner", {
+        ...(0, Uf.B)("Purple Banner", {
           displayName: {
             translationKey: "item:purpleBanner"
           },
@@ -10452,7 +10452,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Blue Banner", {
+        ...(0, Uf.B)("Blue Banner", {
           displayName: {
             translationKey: "item:blueBanner"
           },
@@ -10473,7 +10473,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Brown Banner", {
+        ...(0, Uf.B)("Brown Banner", {
           displayName: {
             translationKey: "item:brownBanner"
           },
@@ -10494,7 +10494,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Green Banner", {
+        ...(0, Uf.B)("Green Banner", {
           displayName: {
             translationKey: "item:greenBanner"
           },
@@ -10515,7 +10515,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Red Banner", {
+        ...(0, Uf.B)("Red Banner", {
           displayName: {
             translationKey: "item:redBanner"
           },
@@ -10536,7 +10536,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Black Banner", {
+        ...(0, Uf.B)("Black Banner", {
           displayName: {
             translationKey: "item:blackBanner"
           },
@@ -10557,7 +10557,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Draugr Banner", {
+        ...(0, Uf.B)("Draugr Banner", {
           displayName: {
             translationKey: "item:draugrBanner"
           },
@@ -10578,11 +10578,11 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.rb)("Spirit Golem"),
-        ...(0, Dr.rb)("Spirit Wolf"),
-        ...(0, Dr.rb)("Spirit Bear"),
-        ...(0, Dr.rb)("Spirit Stag"),
-        ...(0, Dr.rb)("Spirit Gorilla"),
+        ...(0, Uf.pb)("Spirit Golem"),
+        ...(0, Uf.pb)("Spirit Wolf"),
+        ...(0, Uf.pb)("Spirit Bear"),
+        ...(0, Uf.pb)("Spirit Stag"),
+        ...(0, Uf.pb)("Spirit Gorilla"),
         "Fertilised Soil": {
           displayName: {
             translationKey: "item:fertilisedSoil"
@@ -10592,13 +10592,13 @@ export const modules = {
           harvestType: "granule",
           drops: "Tilled Soil"
         },
-        ...(0, Dr.nb)("Sheep"),
-        ...(0, Dr.nb)("Cow"),
-        ...(0, Dr.nb)("Pig"),
-        ...(0, Dr.nb)("Horse"),
-        ...(0, Dr.nb)("Wolf"),
-        ...(0, Dr.nb)("Deer"),
-        ...(0, Dr.nb)("Wildcat"),
+        ...(0, Uf.mb)("Sheep"),
+        ...(0, Uf.mb)("Cow"),
+        ...(0, Uf.mb)("Pig"),
+        ...(0, Uf.mb)("Horse"),
+        ...(0, Uf.mb)("Wolf"),
+        ...(0, Uf.mb)("Deer"),
+        ...(0, Uf.mb)("Wildcat"),
         "Hollow Crate": {
           displayName: {
             translationKey: "item:hollowCrate"
@@ -10608,10 +10608,10 @@ export const modules = {
           harvestType: "wood",
           solid: !1
         },
-        ...(0, Dr.rb)("Draugr Warper"),
-        ...(0, Dr.Hb)("Radar", "_Radar Dish Up", "active_radar", "radar_side_active", "radar_top_active"),
-        ...(0, Dr.Hb)("Inactive Radar", "_Radar Dish Down", "inactive_radar", "radar_side_inactive", "radar_top_inactive"),
-        ...(0, Dr.Hb)("Active Radar", "_Radar Dish Up", "active_radar", "radar_side_active", {
+        ...(0, Uf.pb)("Draugr Warper"),
+        ...(0, Uf.Gb)("Radar", "_Radar Dish Up", "active_radar", "radar_side_active", "radar_top_active"),
+        ...(0, Uf.Gb)("Inactive Radar", "_Radar Dish Down", "inactive_radar", "radar_side_inactive", "radar_top_inactive"),
+        ...(0, Uf.Gb)("Active Radar", "_Radar Dish Up", "active_radar", "radar_side_active", {
           textureInfo: ["radar_side_active", "radar_bottom", {
             animTextures: ["radar_screen0[rot[1", "radar_screen1[rot[1", "radar_screen2[rot[1", "radar_screen3[rot[1"],
             animationInterval: 275
@@ -10648,7 +10648,7 @@ export const modules = {
           textureInfo: "light_blue_lucky_block",
           harvestType: "rock"
         },
-        ...(0, Dr.Kb)("Gold Trophy", {
+        ...(0, Uf.Lb)("Gold Trophy", {
           displayName: {
             translationKey: "item:goldTrophy"
           },
@@ -10663,9 +10663,9 @@ export const modules = {
           },
           blockModel: "Gold Trophy"
         }),
-        ...(0, Dr.Ob)("Magenta"),
-        ...(0, Dr.Ob)("Light Gray"),
-        ...(0, Dr.Ob)("Red"),
+        ...(0, Uf.Tb)("Magenta"),
+        ...(0, Uf.Tb)("Light Gray"),
+        ...(0, Uf.Tb)("Red"),
         "INTERNAL_MESH_Gold Trophy": {
           ttb: 2e3,
           harvestType: "rock",
@@ -10674,22 +10674,22 @@ export const modules = {
           twoDBlockItem: !0,
           modelScale: 1
         },
-        ...(0, Dr.rb)("Frost Wraith"),
-        ...(0, Dr.rb)("Draugr Reaver"),
-        ...(0, Dr.Ob)("White"),
-        ...(0, Dr.Ob)("Orange"),
-        ...(0, Dr.Ob)("Light Blue"),
-        ...(0, Dr.Ob)("Yellow"),
-        ...(0, Dr.Ob)("Lime"),
-        ...(0, Dr.Ob)("Pink"),
-        ...(0, Dr.Ob)("Gray"),
-        ...(0, Dr.Ob)("Cyan"),
-        ...(0, Dr.Ob)("Purple"),
-        ...(0, Dr.Ob)("Blue"),
-        ...(0, Dr.Ob)("Brown"),
-        ...(0, Dr.Ob)("Green"),
-        ...(0, Dr.Ob)("Black"),
-        ...(0, Dr.x)("Skull Banner", {
+        ...(0, Uf.pb)("Frost Wraith"),
+        ...(0, Uf.pb)("Draugr Reaver"),
+        ...(0, Uf.Tb)("White"),
+        ...(0, Uf.Tb)("Orange"),
+        ...(0, Uf.Tb)("Light Blue"),
+        ...(0, Uf.Tb)("Yellow"),
+        ...(0, Uf.Tb)("Lime"),
+        ...(0, Uf.Tb)("Pink"),
+        ...(0, Uf.Tb)("Gray"),
+        ...(0, Uf.Tb)("Cyan"),
+        ...(0, Uf.Tb)("Purple"),
+        ...(0, Uf.Tb)("Blue"),
+        ...(0, Uf.Tb)("Brown"),
+        ...(0, Uf.Tb)("Green"),
+        ...(0, Uf.Tb)("Black"),
+        ...(0, Uf.B)("Skull Banner", {
           displayName: {
             translationKey: "item:skullBanner"
           },
@@ -10710,7 +10710,7 @@ export const modules = {
             place: "cloth"
           }
         }),
-        ...(0, Dr.x)("Rainbow Banner", {
+        ...(0, Uf.B)("Rainbow Banner", {
           displayName: {
             translationKey: "item:rainbowBanner"
           },
@@ -10987,7 +10987,7 @@ export const modules = {
             yOffset: -.5
           }
         },
-        ...(0, Dr.Kb)("Wood Trophy", {
+        ...(0, Uf.Lb)("Wood Trophy", {
           displayName: {
             translationKey: "item:woodTrophy"
           },
@@ -11010,7 +11010,7 @@ export const modules = {
           twoDBlockItem: !0,
           modelScale: 1
         },
-        ...(0, Dr.Kb)("Stone Trophy", {
+        ...(0, Uf.Lb)("Stone Trophy", {
           displayName: {
             translationKey: "item:stoneTrophy"
           },
@@ -11033,7 +11033,7 @@ export const modules = {
           twoDBlockItem: !0,
           modelScale: 1
         },
-        ...(0, Dr.Kb)("Iron Trophy", {
+        ...(0, Uf.Lb)("Iron Trophy", {
           displayName: {
             translationKey: "item:ironTrophy"
           },
@@ -11056,7 +11056,7 @@ export const modules = {
           twoDBlockItem: !0,
           modelScale: 1
         },
-        ...(0, Dr.Kb)("Diamond Trophy", {
+        ...(0, Uf.Lb)("Diamond Trophy", {
           displayName: {
             translationKey: "item:diamondTrophy"
           },
@@ -11079,7 +11079,7 @@ export const modules = {
           twoDBlockItem: !0,
           modelScale: 1
         },
-        ...(0, Dr.Kb)("Moonstone Trophy", {
+        ...(0, Uf.Lb)("Moonstone Trophy", {
           displayName: {
             translationKey: "item:moonstoneTrophy"
           },
@@ -11093,7 +11093,7 @@ export const modules = {
             yOffset: -.5
           },
           blockModel: "Moonstone Trophy",
-          RU: [5, 6, 8]
+          Eo: [5, 6, 8]
         }),
         "INTERNAL_MESH_Moonstone Trophy": {
           ttb: 2e3,
@@ -11295,7 +11295,7 @@ export const modules = {
             yOffset: -.5
           }
         },
-        ...(0, Dr.Kb)("White Directional Arrow", {
+        ...(0, Uf.Lb)("White Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11314,7 +11314,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Orange Directional Arrow", {
+        ...(0, Uf.Lb)("Orange Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11333,7 +11333,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Magenta Directional Arrow", {
+        ...(0, Uf.Lb)("Magenta Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11352,7 +11352,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Light Blue Directional Arrow", {
+        ...(0, Uf.Lb)("Light Blue Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11371,7 +11371,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Yellow Directional Arrow", {
+        ...(0, Uf.Lb)("Yellow Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11390,7 +11390,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Lime Directional Arrow", {
+        ...(0, Uf.Lb)("Lime Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11409,7 +11409,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Pink Directional Arrow", {
+        ...(0, Uf.Lb)("Pink Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11428,7 +11428,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Grey Directional Arrow", {
+        ...(0, Uf.Lb)("Grey Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11447,7 +11447,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Light Grey Directional Arrow", {
+        ...(0, Uf.Lb)("Light Grey Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11466,7 +11466,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Cyan Directional Arrow", {
+        ...(0, Uf.Lb)("Cyan Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11485,7 +11485,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Purple Directional Arrow", {
+        ...(0, Uf.Lb)("Purple Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11504,7 +11504,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Blue Directional Arrow", {
+        ...(0, Uf.Lb)("Blue Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11523,7 +11523,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Brown Directional Arrow", {
+        ...(0, Uf.Lb)("Brown Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11542,7 +11542,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Green Directional Arrow", {
+        ...(0, Uf.Lb)("Green Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11561,7 +11561,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Red Directional Arrow", {
+        ...(0, Uf.Lb)("Red Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11580,7 +11580,7 @@ export const modules = {
             yOffset: -.5
           }
         }),
-        ...(0, Dr.Kb)("Black Directional Arrow", {
+        ...(0, Uf.Lb)("Black Directional Arrow", {
           displayName: {
             translationKey: "item:directionalArrow",
             params: {
@@ -11612,7 +11612,7 @@ export const modules = {
           },
           heldItemScale: 4
         },
-        ...(0, Dr.Kb)("Vending Machine", {
+        ...(0, Uf.Lb)("Vending Machine", {
           ttb: 2e3,
           harvestType: "rock",
           model: "rotatable",
@@ -11624,7 +11624,7 @@ export const modules = {
           },
           rootMetaDesc: "Vending Machine|meta|rot1"
         }),
-        ...(0, Dr.Kb)("_Vending Machine Top", {
+        ...(0, Uf.Lb)("_Vending Machine Top", {
           ttb: 2e3,
           harvestType: "rock",
           model: "rotatable",
@@ -11697,7 +11697,7 @@ export const modules = {
           twoDBlockItem: !0,
           modelScale: 1
         },
-        ...(0, Dr.ub)("Torch", {
+        ...(0, Uf.tb)("Torch", {
           ttb: 300,
           harvestType: "cuttable",
           itemTexture: "torch",
@@ -11713,14 +11713,14 @@ export const modules = {
           heldItemScale: 8,
           unlitStandaloneMesh: !0,
           rootMetaDesc: "Torch|meta|rot1|bot",
-          RU: [14, 14, 12]
+          Eo: [14, 14, 12]
         }, {
           wallBlockModel: "torch_wall"
         }),
-        ...(0, Dr.L)((rr => `${rr} Torch`), {
+        ...(0, Uf.J)((ff => `${ff} Torch`), {
           ttb: 300,
           harvestType: "cuttable",
-          itemTexture: rr => `torch_${(0,Er.Xd)(rr)}`,
+          itemTexture: ff => `torch_${(0,uf.Od)(ff)}`,
           solid: !1,
           model: "CustomModel",
           modelScale: 8,
@@ -11728,26 +11728,26 @@ export const modules = {
             yOffset: -.5,
             unlit: !0
           }),
-          blockModel: rr => `torch_${(0,Er.Xd)(rr)}`,
+          blockModel: ff => `torch_${(0,uf.Od)(ff)}`,
           blockModelItem: !0,
           heldItemScale: 8,
           unlitStandaloneMesh: !0,
-          rootMetaDesc: rr => `${rr} Torch|meta|rot1|bot`,
-          RU: rr => Er.H[rr]
-        }, (rr => `torch_wall_${(0,Er.Xd)(rr)}`)),
-        ...(0, Dr.H)((rr => `${rr} Neon`), {
+          rootMetaDesc: ff => `${ff} Torch|meta|rot1|bot`,
+          Eo: ff => uf.B[ff]
+        }, (ff => `torch_wall_${(0,uf.Od)(ff)}`)),
+        ...(0, Uf.F)((ff => `${ff} Neon`), {
           ttb: 200,
           harvestType: "granule",
           soundType: {
             break: "glass",
             place: "stone"
           },
-          textureInfo: rr => `neon_${(0,Er.Xd)(rr)}`,
+          textureInfo: ff => `neon_${(0,uf.Od)(ff)}`,
           unlitStandaloneMesh: !0,
-          RU: rr => Er.H[rr]
+          Eo: ff => uf.B[ff]
         }),
-        ...(0, Dr.cb)(),
-        ...(0, Dr.H)((rr => `Invisible ${rr} Light`), {
+        ...(0, Uf.cb)(),
+        ...(0, Uf.F)((ff => `Invisible ${ff} Light`), {
           ttb: 3e3,
           harvestType: "rock",
           soundType: {
@@ -11757,7 +11757,7 @@ export const modules = {
           textureInfo: "invisible_solid",
           transTex: !0,
           solid: !1,
-          RU: rr => Er.H[rr],
+          Eo: ff => uf.B[ff],
           drops: null
         }),
         "Invisible Sky Light": {
@@ -11770,7 +11770,7 @@ export const modules = {
           textureInfo: "invisible_solid",
           transTex: !0,
           solid: !1,
-          gU: 15,
+          ao: 15,
           drops: null
         },
         "Dirt|PineGrassRoots": {
@@ -11840,7 +11840,7 @@ export const modules = {
           texturePerSide: [1, 1, 0, 0, 0, 0],
           harvestType: "rock"
         },
-        ...(0, Dr.ub)("Glowing Mushroom", {
+        ...(0, Uf.tb)("Glowing Mushroom", {
           ttb: 240,
           harvestType: "cuttable",
           soundType: {
@@ -11859,12 +11859,12 @@ export const modules = {
           heldItemScale: 6,
           unlitStandaloneMesh: !0,
           rootMetaDesc: "Glowing Mushroom|meta|rot1|bot",
-          RU: [8, 15, 15]
+          Eo: [8, 15, 15]
         }, {
           wallBlockModel: "glowing_mushroom_wall",
           yRotOffset: Math.PI / 2
         }),
-        ...(0, Dr.ub)("Crystal", {
+        ...(0, Uf.tb)("Crystal", {
           ttb: 600,
           harvestType: "rock",
           soundType: {
@@ -11883,7 +11883,7 @@ export const modules = {
           heldItemScale: 6,
           unlitStandaloneMesh: !0,
           rootMetaDesc: "Crystal|meta|rot1|bot",
-          RU: [8, 15, 7],
+          Eo: [8, 15, 7],
           drops: null,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
@@ -11893,8 +11893,8 @@ export const modules = {
         }, {
           xRotOffset: -Math.PI / 2
         }),
-        ...(0, Dr.Kb)("Slime Trail", {
-          ...Fr,
+        ...(0, Uf.Lb)("Slime Trail", {
+          ...Kf,
           rootMetaDesc: "Slime Trail|meta|rot1"
         }),
         "Overgrown Grass Block": {
@@ -11945,7 +11945,7 @@ export const modules = {
           drops: null,
           harvestType: "cuttable"
         },
-        ...(0, Dr.zb)("Pipe", "pipe", {
+        ...(0, Uf.yb)("Pipe", "pipe", {
           displayName: {
             translationKey: "item:pipe"
           },
@@ -11963,7 +11963,7 @@ export const modules = {
           particlesIgnoreBlack: !0,
           rootMetaDesc: "Pipe|meta|conn|none"
         }),
-        ...(0, Dr.v)(),
+        ...(0, Uf.z)(),
         "Auto Crafter": {
           displayName: {
             translationKey: "item:autoCrafter"
@@ -11978,8 +11978,8 @@ export const modules = {
           particlesIgnoreBlack: !0,
           altActionable: !0
         },
-        ...(0, Dr.Jb)(),
-        ...(0, Dr.zb)("Extractor Pipe", "extractor_pipe", {
+        ...(0, Uf.Kb)(),
+        ...(0, Uf.yb)("Extractor Pipe", "extractor_pipe", {
           displayName: {
             translationKey: "item:extractorPipe"
           },
@@ -12015,8 +12015,8 @@ export const modules = {
           heldItemScale: 6,
           particlesIgnoreBlack: !0
         },
-        ...(0, Dr.Sb)(),
-        ...(0, Dr.zb)("Wire", "wire", {
+        ...(0, Uf.Vb)(),
+        ...(0, Uf.yb)("Wire", "wire", {
           displayName: {
             translationKey: "item:wire"
           },
@@ -12034,7 +12034,7 @@ export const modules = {
           particlesIgnoreBlack: !0,
           rootMetaDesc: "Wire|meta|conn|none"
         }),
-        ...(0, Dr._)("Filter Pipe", "filter_pipe", "pz", {
+        ...(0, Uf._)("Filter Pipe", "filter_pipe", "pz", {
           displayName: {
             translationKey: "item:filterPipe"
           },
@@ -12053,7 +12053,7 @@ export const modules = {
           altActionable: !0,
           rootMetaDesc: "Filter Pipe|meta|input|none"
         }),
-        ...(0, Dr.jb)("Merger Pipe", "merger_pipe", "pz", {
+        ...(0, Uf.kb)("Merger Pipe", "merger_pipe", "pz", {
           displayName: {
             translationKey: "item:mergerPipe"
           },
@@ -12086,7 +12086,7 @@ export const modules = {
           particlesIgnoreBlack: !0,
           altActionable: !0
         },
-        ...(0, Dr.rb)("Stalker"),
+        ...(0, Uf.pb)("Stalker"),
         "Lunite Ore": {
           displayName: {
             translationKey: "item:luniteOre"
@@ -12101,13 +12101,13 @@ export const modules = {
             drops: "Lunite Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           description: {
             translationKey: "item:luniteOreDescription"
           },
           onMinedAura: 40,
-          RU: [10, 3, 12]
+          Eo: [10, 3, 12]
         },
         "Block of Lunite": {
           displayName: {
@@ -12120,7 +12120,7 @@ export const modules = {
           textureInfo: "lunite_block",
           harvestType: "rock"
         },
-        ...(0, Dr.fb)(),
+        ...(0, Uf.db)(),
         "Lunite Auto Crafter": {
           displayName: {
             translationKey: "item:luniteAutoCrafter"
@@ -12161,24 +12161,24 @@ export const modules = {
             place: "cloth"
           }
         },
-        ...(0, Dr.rb)("Crone"),
-        ...(0, Dr.rb)("Slime"),
+        ...(0, Uf.pb)("Crone"),
+        ...(0, Uf.pb)("Slime"),
         "Slime Trail|meta|rot1|Decaying": {
-          ...Fr
+          ...Kf
         },
         "Slime Trail|meta|rot2|Decaying": {
-          ...Fr
+          ...Kf
         },
         "Slime Trail|meta|rot3|Decaying": {
-          ...Fr
+          ...Kf
         },
         "Slime Trail|meta|rot4|Decaying": {
-          ...Fr
+          ...Kf
         },
-        ...(0, Dr.rb)("Iron Guardian"),
-        ...(0, Dr.rb)("Gold Guardian"),
-        ...(0, Dr.rb)("Diamond Guardian"),
-        ...(0, Dr.rb)("Moonstone Guardian"),
+        ...(0, Uf.pb)("Iron Guardian"),
+        ...(0, Uf.pb)("Gold Guardian"),
+        ...(0, Uf.pb)("Diamond Guardian"),
+        ...(0, Uf.pb)("Moonstone Guardian"),
         "Dry Grass Block": {
           displayName: {
             translationKey: "item:dryGrassBlock"
@@ -12226,7 +12226,7 @@ export const modules = {
           textureInfo: "dirt",
           harvestType: "granule"
         },
-        ...(0, Dr.Nb)("Dry Grass Slab", {
+        ...(0, Uf.Pb)("Dry Grass Slab", {
           displayName: {
             translationKey: "item:dryGrassSlab"
           },
@@ -12238,7 +12238,7 @@ export const modules = {
           slabFullBlock: "Dry Grass Block",
           rootMetaDesc: "Dry Grass Slab|meta|rot1|bot"
         }),
-        ...(0, Dr.ub)("Lantern", {
+        ...(0, Uf.tb)("Lantern", {
           displayName: {
             translationKey: "item:lantern"
           },
@@ -12260,13 +12260,13 @@ export const modules = {
           heldItemScale: 8,
           unlitStandaloneMesh: !0,
           rootMetaDesc: "Lantern|meta|rot1|bot",
-          RU: [15, 15, 13]
+          Eo: [15, 15, 13]
         }, {
           wallBlockModel: "lantern_wall",
           yRotOffset: -Math.PI,
           noCeilingVariant: !0
         }),
-        ...(0, Dr.Kb)("Lily Pad", {
+        ...(0, Uf.Lb)("Lily Pad", {
           rootMetaDesc: "Lily Pad|meta|rot1",
           displayName: {
             translationKey: "item:lilyPad"
@@ -12276,7 +12276,7 @@ export const modules = {
           model: "rotatable",
           harvestType: "cuttable",
           solid: !0,
-          dU: (0, mr.c)([
+          Lo: (0, bf.b)([
             [
               [0, 0, 0],
               [8, 1, 8]
@@ -12289,8 +12289,8 @@ export const modules = {
           },
           particlesIgnoreBlack: !0
         }),
-        ...(0, Dr.rb)("Camel"),
-        ...(0, Dr.nb)("Camel", 8),
+        ...(0, Uf.pb)("Camel"),
+        ...(0, Uf.mb)("Camel", 8),
         "Rare Lucky Block": {
           displayName: "Rare Lucky Block",
           ttb: 1200,
@@ -12430,7 +12430,7 @@ export const modules = {
           harvestType: "cuttable",
           description: "Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive."
         },
-        ...(0, Dr.u)(Ar),
+        ...(0, Uf.w)(Qf),
         "Toxic Waste Barrel": {
           displayName: {
             translationKey: "item:toxicWasteBarrel"
@@ -12453,10 +12453,10 @@ export const modules = {
             animTextures: ["toxic_waste0", "toxic_waste1", "toxic_waste2", "toxic_waste3", "toxic_waste4", "toxic_waste5", "toxic_waste6", "toxic_waste7"],
             animationInterval: 800
           },
-          ES: !0,
+          sD: !0,
           drops: null,
           harvestType: "rock",
-          RU: [6, 14, 4]
+          Eo: [6, 14, 4]
         },
         "Ancient Maple Log": {
           displayName: {
@@ -12481,7 +12481,7 @@ export const modules = {
             translationKey: "item:evilLuckyBlockDescription"
           }
         },
-        ...(0, Dr.Vb)(Ar),
+        ...(0, Uf.Zb)(Qf),
         "INTERNAL_MESH_Small Twin Icicle": {
           ttb: 2e3,
           harvestType: "rock",
@@ -12518,10 +12518,10 @@ export const modules = {
           modelScale: 1,
           drops: null
         },
-        ...(0, Dr.vb)(),
-        ...(0, Dr.rb)("Tiki Terror"),
-        ...(0, Dr.cc)(Qr.d),
-        ...(0, Dr.R)(),
+        ...(0, Uf.xb)(),
+        ...(0, Uf.pb)("Tiki Terror"),
+        ...(0, Uf.cc)(kf.c),
+        ...(0, Uf.R)(),
         "Pure Coal Ore": {
           displayName: {
             translationKey: "item:pureCoalOre"
@@ -12530,16 +12530,16 @@ export const modules = {
           textureInfo: "pure_coal_ore",
           harvestType: "rock",
           drops: "Coal",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Coal Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           onMinedAura: 45,
-          RU: [6, 6, 6]
+          Eo: [6, 6, 6]
         },
         "Pure Iron Ore": {
           displayName: {
@@ -12550,16 +12550,16 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 2,
           drops: "Raw Iron",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Iron Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           onMinedAura: 135,
-          RU: [6, 6, 6]
+          Eo: [6, 6, 6]
         },
         "Pure Gold Ore": {
           displayName: {
@@ -12570,16 +12570,16 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: "Raw Gold",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Gold Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           onMinedAura: 270,
-          RU: [6, 6, 0]
+          Eo: [6, 6, 0]
         },
         "Pure Diamond Ore": {
           displayName: {
@@ -12590,16 +12590,16 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: "Diamond",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Diamond Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           onMinedAura: 360,
-          RU: [2, 6, 6]
+          Eo: [2, 6, 6]
         },
         "Pure Moonstone Ore": {
           displayName: {
@@ -12610,23 +12610,23 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: "Moonstone",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Moonstone Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": Br.p
+            "Golem Pickaxe": Xf.t
           },
           onMinedAura: 450,
-          RU: [6, 6, 6]
+          Eo: [6, 6, 6]
         },
-        ...(0, Dr._b)(Qr.d),
-        ...(0, Dr.rb)("Iron Goofy Golem"),
-        ...(0, Dr.rb)("Gold Goofy Golem"),
-        ...(0, Dr.rb)("Diamond Goofy Golem"),
-        ...(0, Dr.rb)("Moonstone Goofy Golem"),
-        ...(0, Dr.D)(),
+        ...(0, Uf.bc)(kf.c),
+        ...(0, Uf.pb)("Iron Goofy Golem"),
+        ...(0, Uf.pb)("Gold Goofy Golem"),
+        ...(0, Uf.pb)("Diamond Goofy Golem"),
+        ...(0, Uf.pb)("Moonstone Goofy Golem"),
+        ...(0, Uf.D)(),
         "Crystal Block": {
           displayName: {
             translationKey: "item:crystalBlock"
@@ -12638,7 +12638,7 @@ export const modules = {
             break: "glass",
             place: "stone"
           },
-          RU: [9, 15, 5]
+          Eo: [9, 15, 5]
         },
         "Rope Block": {
           displayName: {
@@ -12664,7 +12664,7 @@ export const modules = {
             place: "sand"
           }
         },
-        ...(0, Vr.h)(),
+        ...(0, Lf.h)(),
         Darkstone: {
           displayName: {
             translationKey: "item:darkstone"
@@ -12696,7 +12696,7 @@ export const modules = {
           ttb: 1800,
           textureInfo: "darkstone_bricks_lava",
           harvestType: "rock",
-          RU: [9, 3, 1]
+          Eo: [9, 3, 1]
         },
         "Engraved Darkstone": {
           displayName: {
@@ -12714,7 +12714,7 @@ export const modules = {
           textureInfo: "darkstone_smooth",
           harvestType: "rock"
         },
-        ...(0, Dr.Y)(pr.i, fr),
+        ...(0, Uf.W)(Jf.l, Yf),
         "INTERNAL_MESH_Floor Quarters": {
           ttb: 2e3,
           harvestType: "rock",
@@ -12797,7 +12797,7 @@ export const modules = {
           meshEntityBones: ["Cannon", "LeftArm", "RightArm"],
           drops: null
         },
-        ...(0, Dr.Lb)("Trading Terminal", {
+        ...(0, Uf.Nb)("Trading Terminal", {
           displayName: {
             translationKey: "item:tradingTerminal"
           },
@@ -12806,7 +12806,7 @@ export const modules = {
           },
           ttb: 3e3,
           textureInfo: [{
-            animTextures: [0, 1, 2, 3, 4, 5, 6, 7].map((rr => `trading_terminal_front${rr}`)),
+            animTextures: [0, 1, 2, 3, 4, 5, 6, 7].map((ff => `trading_terminal_front${ff}`)),
             animationInterval: 400,
             interpolateFrames: !1
           }, "trading_terminal_side", "trading_terminal_top"],
@@ -12871,176 +12871,176 @@ export const modules = {
           altActionable: !0
         },
         ... function() {
-          const rr = {};
+          const ff = {};
           for (const {
-              wood: Wr,
-              block: or
+              wood: tf,
+              block: If
             }
-            of Lr.c) rr[or] = {
+            of Tf.b) ff[If] = {
             displayName: {
-              translationKey: `item:${(0,Er.Td)(or)}`
+              translationKey: `item:${(0,uf.Md)(If)}`
             },
             ttb: 960,
             harvestType: "wood",
-            ..."Maple" === Wr ? {
+            ..."Maple" === tf ? {
               showInCreativeInven: !1
             } : {},
-            ...ar(or, (0, Er.Xd)(or), {
+            ...lf(If, (0, uf.Od)(If), {
               rotatable: !1
             })
           };
-          return rr
+          return ff
         }(),
-        ...(0, Zr.q)(),
-        ...(0, dr.d)(),
-        ...(0, Rr.p)(),
+        ...(0, nf.t)(),
+        ...(0, Ef.b)(),
+        ...(0, af.o)(),
         ... function() {
-          const rr = {};
-          for (const Wr of lr.d) rr[Wr] = {
+          const ff = {};
+          for (const tf of Of.c) ff[tf] = {
             displayName: {
-              translationKey: `item:${(0,Er.Td)(Wr)}`
+              translationKey: `item:${(0,uf.Md)(tf)}`
             },
-            textureInfo: `${(0,Er.Xd)(Wr)}_top`,
+            textureInfo: `${(0,uf.Od)(tf)}_top`,
             ttb: 600,
             harvestType: "wood",
             soundType: {
               break: "cloth",
               place: "cloth"
             },
-            ...ar(Wr, (0, Er.Xd)(Wr), {
+            ...lf(tf, (0, uf.Od)(tf), {
               rotatable: !1
             })
           };
-          return rr
+          return ff
         }(),
-        ...(0, gr.c)(),
-        ...(0, Xr.b)(wr)
+        ...(0, df.c)(),
+        ...(0, sf.d)(Af)
       };
-    for (const oW of Object.values(Or))
-      for (const rr of Array.isArray(oW.textureInfo) ? oW.textureInfo : [oW.textureInfo]) "object" === typeof rr && null !== rr && "animTextures" in rr && (0, Sr.c)(rr);
-    let kr = 1,
-      hr = 0;
-    const cr = [],
-      br = [],
-      Gr = {},
-      tr = [];
-    for (const oW in Or) {
-      if (kr > 65535) throw new Error(`block ID was ${kr}, which is over 65535 - there is a limit of 65535 block types!`);
-      const rr = Or[oW];
-      if (rr.id = kr, Or[kr] = rr, rr.name = oW, rr.stackable = !0, (0, Nr.g)(Or, rr), "door" === Or[rr.meta.rootName].model) rr.dU = (0, Dr.U)(rr.meta.rot, rr.meta.open);
-      else if ("trapdoor" === Or[rr.meta.rootName].model) rr.dU = (0, Dr.Yb)(rr.meta.rot, rr.meta.open);
+    for (const et of Object.values(Sf))
+      for (const ff of Array.isArray(et.textureInfo) ? et.textureInfo : [et.textureInfo]) "object" === typeof ff && null !== ff && "animTextures" in ff && (0, zf.b)(ff);
+    let Vf = 1,
+      jf = 0;
+    const Rf = [],
+      Pf = [],
+      yf = {},
+      mf = [];
+    for (const et in Sf) {
+      if (Vf > 65535) throw new Error(`block ID was ${Vf}, which is over 65535 - there is a limit of 65535 block types!`);
+      const ff = Sf[et];
+      if (ff.id = Vf, Sf[Vf] = ff, ff.name = et, ff.stackable = !0, (0, of.f)(Sf, ff), "door" === Sf[ff.meta.rootName].model) ff.Lo = (0, Uf.V)(ff.meta.rot, ff.meta.open);
+      else if ("trapdoor" === Sf[ff.meta.rootName].model) ff.Lo = (0, Uf._b)(ff.meta.rot, ff.meta.open);
       else {
-        const Wr = (0, nr.e)(rr, Or[rr.meta.rootName]);
-        Wr && (rr.dU = Wr)
+        const tf = (0, Df.f)(ff, Sf[ff.meta.rootName]);
+        tf && (ff.Lo = tf)
       }
-      if ("object" === typeof rr.textureInfo && "animTextures" in rr.textureInfo) {
-        var er;
-        const Wr = [];
-        rr.atlasIdx = Wr, cr.push({
-          blockName: oW,
-          animTextures: rr.textureInfo.animTextures,
-          atlasIndices: Wr,
-          animationInterval: null !== (er = rr.textureInfo.animationInterval) && void 0 !== er ? er : 200
+      if ("object" === typeof ff.textureInfo && "animTextures" in ff.textureInfo) {
+        var hf;
+        const tf = [];
+        ff.atlasIdx = tf, Rf.push({
+          blockName: et,
+          animTextures: ff.textureInfo.animTextures,
+          atlasIndices: tf,
+          animationInterval: null !== (hf = ff.textureInfo.animationInterval) && void 0 !== hf ? hf : 200
         })
-      } else if (Array.isArray(rr.textureInfo)) {
-        for (const Wr of rr.textureInfo) {
-          var Ir;
-          if ("object" !== typeof Wr || !("animTextures" in Wr)) continue;
-          const rr = [];
-          cr.push({
-            blockName: oW,
-            animTextures: Wr.animTextures,
-            atlasIndices: rr,
-            animationInterval: null !== (Ir = Wr.animationInterval) && void 0 !== Ir ? Ir : 200
+      } else if (Array.isArray(ff.textureInfo)) {
+        for (const tf of ff.textureInfo) {
+          var vf;
+          if ("object" !== typeof tf || !("animTextures" in tf)) continue;
+          const ff = [];
+          Rf.push({
+            blockName: et,
+            animTextures: tf.animTextures,
+            atlasIndices: ff,
+            animationInterval: null !== (vf = tf.animationInterval) && void 0 !== vf ? vf : 200
           })
         }
-        br.push(oW)
-      } else br.push(oW);
-      kr++
+        Pf.push(et)
+      } else Pf.push(et);
+      Vf++
     }
     for (const {
-        blockName: oW,
-        animTextures: mW,
-        atlasIndices: xW
+        blockName: et,
+        animTextures: Lt,
+        atlasIndices: nt
       }
-      of cr) {
-      const rr = mW.length;
-      if (Math.log(rr) / Math.log(2) % 1 !== 0) throw new Error(`${oW} has ${rr} animation states, which is not a power of 2`);
-      Gr[mW[0]] ??= hr++, xW.push(Gr[mW[0]])
+      of Rf) {
+      const ff = Lt.length;
+      if (Math.log(ff) / Math.log(2) % 1 !== 0) throw new Error(`${et} has ${ff} animation states, which is not a power of 2`);
+      yf[Lt[0]] ??= jf++, nt.push(yf[Lt[0]])
     }
     for (const {
-        animTextures: oW,
-        atlasIndices: mW,
-        animationInterval: xW
+        animTextures: et,
+        atlasIndices: Lt,
+        animationInterval: nt
       }
-      of cr) {
-      tr[mW[0]] ??= {
-        numAnimStates: oW.length,
-        animStartIdx: hr,
-        animationInterval: xW
+      of Rf) {
+      mf[Lt[0]] ??= {
+        numAnimStates: et.length,
+        animStartIdx: jf,
+        animationInterval: nt
       };
-      for (let rr = 1; rr < oW.length; rr++) {
-        var vr;
-        const Wr = oW[rr],
-          or = null !== (vr = Gr[Wr]) && void 0 !== vr ? vr : hr++;
-        Gr[Wr] = or, mW.push(or)
+      for (let ff = 1; ff < et.length; ff++) {
+        var Nf;
+        const tf = et[ff],
+          If = null !== (Nf = yf[tf]) && void 0 !== Nf ? Nf : jf++;
+        yf[tf] = If, Lt.push(If)
       }
     }
-    for (const oW of br) {
-      var Mr;
-      const rr = Or[oW];
-      rr.stackable = !0;
-      const Wr = Or[rr.meta.rootName],
-        or = null === (Mr = Wr.model) || void 0 === Mr ? void 0 : Mr.split("|")[0];
-      if (rr.textureInfo && !Wr.blockModel && (!or || "Slab" === or || "Stairs" === or || "fence" === or || "fenceGate" === or))
-        if ("string" === typeof rr.textureInfo) {
-          const Wr = rr.textureInfo;
-          let or = Gr[Wr];
-          void 0 === or && (or = hr++, Gr[Wr] = or), rr.atlasIdx = or
-        } else if (!Array.isArray(rr.textureInfo) || "number" !== typeof rr.textureInfo[0]) {
-        const Wr = rr.textureInfo;
-        rr.atlasIdx = [];
-        for (let or = 0; or < Wr.length; or++) {
-          const mr = Wr[or],
-            xr = "string" === typeof mr ? mr : mr.animTextures[0];
-          let Vr = Gr[xr];
-          void 0 === Vr && (Vr = hr++, Gr[xr] = Vr), rr.atlasIdx.push(Vr)
+    for (const et of Pf) {
+      var Gf;
+      const ff = Sf[et];
+      ff.stackable = !0;
+      const tf = Sf[ff.meta.rootName],
+        If = null === (Gf = tf.model) || void 0 === Gf ? void 0 : Gf.split("|")[0];
+      if (ff.textureInfo && !tf.blockModel && (!If || "Slab" === If || "Stairs" === If || "fence" === If || "fenceGate" === If))
+        if ("string" === typeof ff.textureInfo) {
+          const tf = ff.textureInfo;
+          let If = yf[tf];
+          void 0 === If && (If = jf++, yf[tf] = If), ff.atlasIdx = If
+        } else if (!Array.isArray(ff.textureInfo) || "number" !== typeof ff.textureInfo[0]) {
+        const tf = ff.textureInfo;
+        ff.atlasIdx = [];
+        for (let If = 0; If < tf.length; If++) {
+          const bf = tf[If],
+            ef = "string" === typeof bf ? bf : bf.animTextures[0];
+          let Lf = yf[ef];
+          void 0 === Lf && (Lf = jf++, yf[ef] = Lf), ff.atlasIdx.push(Lf)
         }
       }
     }
-    const Jr = {};
-    for (const oW in Or) {
-      var qr;
-      const rr = Or[oW];
-      Jr[oW] = null !== (qr = Jr[rr.id]) && void 0 !== qr ? qr : new Br.c(rr)
+    const Zf = {};
+    for (const et in Sf) {
+      var xf;
+      const ff = Sf[et];
+      Zf[et] = null !== (xf = Zf[ff.id]) && void 0 !== xf ? xf : new Xf.e(ff)
     }
-    const Hr = 52 == or.j ? Jr : null,
-      ur = {};
-    for (const oW in Jr) {
-      const rr = oW.split("|");
-      if ("meta" === rr[1]) {
-        var Tr;
-        const Wr = null !== (Tr = ur[rr[0]]) && void 0 !== Tr ? Tr : [];
-        Wr.push(oW), ur[rr[0]] = Wr
+    const Mf = 52 == If.j ? Zf : null,
+      Wf = {};
+    for (const et in Zf) {
+      const ff = et.split("|");
+      if ("meta" === ff[1]) {
+        var qf;
+        const tf = null !== (qf = Wf[ff[0]]) && void 0 !== qf ? qf : [];
+        tf.push(et), Wf[ff[0]] = tf
       }
     }
-    const Yr = function(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (rr === Kr.e) return 0;
-        const or = (0, xr.d)(Jr, rr);
-        if (or) return or.id;
-        const mr = (0, xr.d)(Jr, rr.split("|")[0]);
-        if (mr && rr === mr.rootMetaDesc) return mr.id;
-        if (!Wr) throw new Error(`Invalid block name. You sent ${rr}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`);
+    const gf = function(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (ff === rf.b) return 0;
+        const If = (0, ef.c)(Zf, ff);
+        if (If) return If.id;
+        const bf = (0, ef.c)(Zf, ff.split("|")[0]);
+        if (bf && ff === bf.rootMetaDesc) return bf.id;
+        if (!tf) throw new Error(`Invalid block name. You sent ${ff}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`);
         return null
       },
-      sr = rr => 0 === rr ? Kr.e : Jr[rr].name;
+      pf = ff => 0 === ff ? rf.b : Zf[ff].name;
 
-    function yr(rr) {
-      return null !== Jr[rr].meta.open
+    function Ff(ff) {
+      return null !== Zf[ff].meta.open
     }
-    const ir = Jr.Unloaded.id,
-      Pr = {
+    const Hf = Zf.Unloaded.id,
+      ft = {
         "Patterned Yellow Glass": 1007,
         "Black Concrete Slab|meta|rot4|side": 1220,
         Grenade: 1221,
@@ -13280,172 +13280,172 @@ export const modules = {
         "Dash Centre Line 44": 8629,
         "Yellow Glass|meta|single": 8646
       },
-      [jr, rW] = Object.entries(Jr).at(-1);
-    if (jr !== Object.keys(Pr).at(-1)) throw new Error(`You have added new blocks. Please add the following to knownMetadataIds:\n"${jr}": ${rW.id},\nRemember that new blocks must come after existing blocks in blockInitInfo.`);
-    Object.entries(Pr).forEach((rr => {
-      let [Wr, or] = rr;
-      if (Jr[Wr].id !== or) throw new Error(`${Wr} id is not ${or}. This means you added a block _before_ other blocks. Blocks can only be added at the end of blockMetadata.ts`)
+      [tt, It] = Object.entries(Zf).at(-1);
+    if (tt !== Object.keys(ft).at(-1)) throw new Error(`You have added new blocks. Please add the following to knownMetadataIds:\n"${tt}": ${It.id},\nRemember that new blocks must come after existing blocks in blockInitInfo.`);
+    Object.entries(ft).forEach((ff => {
+      let [tf, If] = ff;
+      if (Zf[tf].id !== If) throw new Error(`${tf} id is not ${If}. This means you added a block _before_ other blocks. Blocks can only be added at the end of blockMetadata.ts`)
     }));
-    for (const oW of Ur.o) {
-      const rr = (0, Er.lc)(oW);
-      if (!Jr[rr]) throw new Error(`Missing Mob Spawner Block for mob type ${oW}: please add '...getMobSpawnerBlock("${oW}"),' to the end of blockInitInfo.ts`)
+    for (const et of Cf.p) {
+      const ff = (0, uf.fc)(et);
+      if (!Zf[ff]) throw new Error(`Missing Mob Spawner Block for mob type ${et}: please add '...getMobSpawnerBlock("${et}"),' to the end of blockInitInfo.ts`)
     }
-    for (const oW of zr.i) {
-      var WW;
-      if (null === (WW = zr.g[oW]) || void 0 === WW || !WW.supportsFriendship) continue;
-      const rr = (0, Er.dc)(oW);
-      if (!Jr[rr]) throw new Error(`Missing Mob Painting Block for mob type ${oW}: please add '...getMobPaintingBlock("${oW}"),' to the end of blockInitInfo`)
+    for (const et of wf.j) {
+      var bt;
+      if (null === (bt = wf.g[et]) || void 0 === bt || !bt.supportsFriendship) continue;
+      const ff = (0, uf.ac)(et);
+      if (!Zf[ff]) throw new Error(`Missing Mob Painting Block for mob type ${et}: please add '...getMobPaintingBlock("${et}"),' to the end of blockInitInfo`)
     }
   },
-  11863: (rr, Wr, or) => {
-    or.d(Wr, {
-      A: () => Br,
-      Cb: () => Sr,
-      D: () => mW,
-      Fb: () => pW,
-      H: () => NW,
-      Hb: () => yr,
-      Jb: () => SW,
-      Kb: () => Mr,
-      L: () => zW,
-      Lb: () => ur,
-      Nb: () => lr,
-      Ob: () => EW,
-      P: () => Ur,
-      Q: () => Nr,
-      R: () => Hr,
-      Sb: () => ir,
-      U: () => pr,
-      Vb: () => Ar,
-      Y: () => Tr,
-      Yb: () => Lr,
-      _: () => er,
-      _b: () => Or,
-      cb: () => DW,
-      cc: () => wr,
-      e: () => oW,
-      ec: () => XW,
-      fb: () => rW,
-      gb: () => Er,
-      h: () => hr,
-      i: () => VW,
-      ic: () => nW,
-      j: () => gW,
-      jb: () => Ir,
-      jc: () => Fr,
-      l: () => dW,
-      nb: () => sr,
-      p: () => RW,
-      r: () => ar,
-      rb: () => Yr,
-      u: () => Cr,
-      ub: () => UW,
-      v: () => jr,
-      vb: () => qr,
-      x: () => kr,
-      zb: () => vr
+  11860: (ff, tf, If) => {
+    If.d(tf, {
+      Ab: () => zf,
+      B: () => Vf,
+      C: () => Xf,
+      D: () => Lt,
+      Eb: () => Tt,
+      F: () => wt,
+      Gb: () => Ff,
+      J: () => Jt,
+      K: () => Cf,
+      Kb: () => Xt,
+      Lb: () => Gf,
+      N: () => of,
+      Nb: () => Wf,
+      Pb: () => Of,
+      R: () => Mf,
+      Tb: () => ot,
+      V: () => Jf,
+      Vb: () => Hf,
+      W: () => qf,
+      Zb: () => Qf,
+      _: () => hf,
+      _b: () => Tf,
+      bc: () => Sf,
+      cb: () => rt,
+      cc: () => Af,
+      d: () => et,
+      db: () => It,
+      f: () => jf,
+      fc: () => zt,
+      hb: () => uf,
+      hc: () => ut,
+      i: () => Et,
+      ic: () => Kf,
+      kb: () => vf,
+      l: () => Dt,
+      m: () => ct,
+      mb: () => pf,
+      pb: () => gf,
+      q: () => st,
+      t: () => lf,
+      tb: () => Ut,
+      w: () => Bf,
+      xb: () => xf,
+      yb: () => Nf,
+      z: () => tt
     });
-    var mr = or(11849),
-      xr = or(11871),
-      Vr = or(11879),
-      Zr = or(11899),
-      dr = or(11903),
-      Rr = or(11907),
-      gr = or(423),
-      Xr = or(11896),
-      nr = or(697);
+    var bf = If(11852),
+      ef = If(11866),
+      Lf = If(11869),
+      nf = If(11888),
+      Ef = If(11897),
+      af = If(11900),
+      df = If(452),
+      sf = If(11880),
+      Df = If(728);
 
-    function Sr(rr, Wr, or, mr) {
-      const xr = {
-          ...Wr
+    function zf(ff, tf, If, bf) {
+      const ef = {
+          ...tf
         },
-        Vr = {};
-      for (let dr = 0; dr < or.length; dr++) {
-        var Zr;
-        Object.assign(Vr, {
-          [`${rr}_stage${dr+1}`]: Object.assign({
-            ...xr
+        Lf = {};
+      for (let Ef = 0; Ef < If.length; Ef++) {
+        var nf;
+        Object.assign(Lf, {
+          [`${ff}_stage${Ef+1}`]: Object.assign({
+            ...ef
           }, {
-            textureInfo: or[dr]
-          }, null !== (Zr = null === mr || void 0 === mr ? void 0 : mr[dr + 1]) && void 0 !== Zr ? Zr : {})
+            textureInfo: If[Ef]
+          }, null !== (nf = null === bf || void 0 === bf ? void 0 : bf[Ef + 1]) && void 0 !== nf ? nf : {})
         })
       }
-      return Vr
+      return Lf
     }
 
-    function Er(rr, Wr) {
-      console.assert("meta|rot1|empty" === Wr.rootMetaDesc.split("|").slice(1).join("|"), "mailbox root block .rootMetaDesc must be |meta|rot1|empty");
-      const or = {
-        ...Wr
+    function uf(ff, tf) {
+      console.assert("meta|rot1|empty" === tf.rootMetaDesc.split("|").slice(1).join("|"), "mailbox root block .rootMetaDesc must be |meta|rot1|empty");
+      const If = {
+        ...tf
       };
-      delete or.rootMetaDesc;
-      const mr = {
-          ...or
+      delete If.rootMetaDesc;
+      const bf = {
+          ...If
         },
-        xr = {
-          ...or
+        ef = {
+          ...If
         },
-        Vr = {
-          ...or
+        Lf = {
+          ...If
         };
-      Object.assign(mr, {
+      Object.assign(bf, {
         texturePerSide: [0, 1, 1, 1, 1, 1]
-      }), Object.assign(xr, {
+      }), Object.assign(ef, {
         texturePerSide: [1, 1, 1, 1, 1, 0]
-      }), Object.assign(Vr, {
+      }), Object.assign(Lf, {
         texturePerSide: [1, 0, 1, 1, 1, 1]
       });
-      const Zr = ["mailbox_front_full", "mailbox_side"];
+      const nf = ["mailbox_front_full", "mailbox_side"];
       return {
-        [rr]: Wr,
-        [`${rr}|meta|rot2|empty`]: {
-          ...mr
+        [ff]: tf,
+        [`${ff}|meta|rot2|empty`]: {
+          ...bf
         },
-        [`${rr}|meta|rot3|empty`]: {
-          ...xr
+        [`${ff}|meta|rot3|empty`]: {
+          ...ef
         },
-        [`${rr}|meta|rot4|empty`]: {
-          ...Vr
+        [`${ff}|meta|rot4|empty`]: {
+          ...Lf
         },
-        [`${rr}|meta|rot1|full`]: Object.assign({
-          ...or
+        [`${ff}|meta|rot1|full`]: Object.assign({
+          ...If
         }, {
-          textureInfo: Zr
+          textureInfo: nf
         }),
-        [`${rr}|meta|rot2|full`]: Object.assign({
-          ...mr
+        [`${ff}|meta|rot2|full`]: Object.assign({
+          ...bf
         }, {
-          textureInfo: Zr
+          textureInfo: nf
         }),
-        [`${rr}|meta|rot3|full`]: Object.assign({
-          ...xr
+        [`${ff}|meta|rot3|full`]: Object.assign({
+          ...ef
         }, {
-          textureInfo: Zr
+          textureInfo: nf
         }),
-        [`${rr}|meta|rot4|full`]: Object.assign({
-          ...Vr
+        [`${ff}|meta|rot4|full`]: Object.assign({
+          ...Lf
         }, {
-          textureInfo: Zr
+          textureInfo: nf
         })
       }
     }
 
-    function Br(rr, Wr) {
-      console.assert("meta|rot1|books6" === Wr.rootMetaDesc.split("|").slice(1).join("|"), "bookshelf root block .rootMetaDesc must be |meta|rot1|books6");
-      const or = {
-        ...Wr
+    function Xf(ff, tf) {
+      console.assert("meta|rot1|books6" === tf.rootMetaDesc.split("|").slice(1).join("|"), "bookshelf root block .rootMetaDesc must be |meta|rot1|books6");
+      const If = {
+        ...tf
       };
-      delete or.rootMetaDesc;
-      const mr = {
-          ...or
+      delete If.rootMetaDesc;
+      const bf = {
+          ...If
         },
-        xr = {
-          ...or
+        ef = {
+          ...If
         },
-        Vr = {
-          ...or
+        Lf = {
+          ...If
         },
-        Zr = {
+        nf = {
           0: ["bookshelf_empty", "planks_maple"],
           1: ["bookshelf_1", "planks_maple"],
           2: ["bookshelf_2", "planks_maple"],
@@ -13453,562 +13453,562 @@ export const modules = {
           4: ["bookshelf_4", "planks_maple"],
           5: ["bookshelf_5", "planks_maple"]
         };
-      Object.assign(mr, {
+      Object.assign(bf, {
         texturePerSide: [0, 0, 1, 1, 1, 1]
-      }), Object.assign(xr, {
+      }), Object.assign(ef, {
         texturePerSide: [1, 1, 1, 1, 0, 0]
-      }), Object.assign(Vr, {
+      }), Object.assign(Lf, {
         texturePerSide: [0, 0, 1, 1, 1, 1]
       });
-      const dr = {
-        [rr]: Wr,
-        [`${rr}|meta|rot2|books6`]: {
-          ...mr
+      const Ef = {
+        [ff]: tf,
+        [`${ff}|meta|rot2|books6`]: {
+          ...bf
         },
-        [`${rr}|meta|rot3|books6`]: {
-          ...xr
+        [`${ff}|meta|rot3|books6`]: {
+          ...ef
         },
-        [`${rr}|meta|rot4|books6`]: {
-          ...Vr
+        [`${ff}|meta|rot4|books6`]: {
+          ...Lf
         },
-        [`Empty ${rr}`]: Object.assign({
-          ...or
+        [`Empty ${ff}`]: Object.assign({
+          ...If
         }, {
-          textureInfo: Zr[0],
+          textureInfo: nf[0],
           description: {
             translationKey: "item:emptyBookshelfDescription"
           },
-          rootMetaDesc: `Empty ${rr}|meta|rot1|books0`
+          rootMetaDesc: `Empty ${ff}|meta|rot1|books0`
         }),
-        [`Empty ${rr}|meta|rot2|books0`]: Object.assign({
-          ...mr
+        [`Empty ${ff}|meta|rot2|books0`]: Object.assign({
+          ...bf
         }, {
-          textureInfo: Zr[0]
+          textureInfo: nf[0]
         }),
-        [`Empty ${rr}|meta|rot3|books0`]: Object.assign({
-          ...xr
+        [`Empty ${ff}|meta|rot3|books0`]: Object.assign({
+          ...ef
         }, {
-          textureInfo: Zr[0]
+          textureInfo: nf[0]
         }),
-        [`Empty ${rr}|meta|rot4|books0`]: Object.assign({
-          ...Vr
+        [`Empty ${ff}|meta|rot4|books0`]: Object.assign({
+          ...Lf
         }, {
-          textureInfo: Zr[0]
+          textureInfo: nf[0]
         })
       };
-      for (let Rr = 1; Rr <= 5; Rr++) Object.assign(dr, {
-        [`${rr}|meta|rot1|books${Rr}`]: Object.assign({
-          ...or
+      for (let af = 1; af <= 5; af++) Object.assign(Ef, {
+        [`${ff}|meta|rot1|books${af}`]: Object.assign({
+          ...If
         }, {
-          textureInfo: Zr[Rr]
+          textureInfo: nf[af]
         })
-      }), Object.assign(dr, {
-        [`${rr}|meta|rot2|books${Rr}`]: Object.assign({
-          ...mr
+      }), Object.assign(Ef, {
+        [`${ff}|meta|rot2|books${af}`]: Object.assign({
+          ...bf
         }, {
-          textureInfo: Zr[Rr]
+          textureInfo: nf[af]
         })
-      }), Object.assign(dr, {
-        [`${rr}|meta|rot3|books${Rr}`]: Object.assign({
-          ...xr
+      }), Object.assign(Ef, {
+        [`${ff}|meta|rot3|books${af}`]: Object.assign({
+          ...ef
         }, {
-          textureInfo: Zr[Rr]
+          textureInfo: nf[af]
         })
-      }), Object.assign(dr, {
-        [`${rr}|meta|rot4|books${Rr}`]: Object.assign({
-          ...Vr
+      }), Object.assign(Ef, {
+        [`${ff}|meta|rot4|books${af}`]: Object.assign({
+          ...Lf
         }, {
-          textureInfo: Zr[Rr]
+          textureInfo: nf[af]
         })
       });
-      return dr
+      return Ef
     }
 
-    function Nr() {
-      const rr = {};
-      for (const Wr of gr.Oc) {
-        const or = `${Wr.toLowerCase().split(" ").join("_")}_concrete`;
-        Object.assign(rr, lr(`${Wr} Concrete Slab`, {
+    function of() {
+      const ff = {};
+      for (const tf of df.Mc) {
+        const If = `${tf.toLowerCase().split(" ").join("_")}_concrete`;
+        Object.assign(ff, Of(`${tf} Concrete Slab`, {
           displayName: {
-            translationKey: `item:${(0,gr.Td)(Wr)}ConcreteSlab`
+            translationKey: `item:${(0,df.Md)(tf)}ConcreteSlab`
           },
           ttb: 1080,
-          textureInfo: or,
+          textureInfo: If,
           model: "Slab",
           harvestType: "rock",
-          slabFullBlock: `${Wr} Concrete`,
-          rootMetaDesc: `${Wr} Concrete Slab|meta|rot1|bot`
+          slabFullBlock: `${tf} Concrete`,
+          rootMetaDesc: `${tf} Concrete Slab|meta|rot1|bot`
         }))
       }
-      return rr
+      return ff
     }
 
-    function Ur(rr, Wr, or, mr, xr, Vr) {
-      const Zr = {};
-      for (const dr of gr.Oc) {
-        const Rr = rr.replace("$colour$", dr);
-        let Xr;
-        Xr = Array.isArray(or) ? {
-          textureInfo: or.map((rr => rr.replace("$colour$", (0, gr.Xd)(dr)))),
+    function Cf(ff, tf, If, bf, ef, Lf) {
+      const nf = {};
+      for (const Ef of df.Mc) {
+        const af = ff.replace("$colour$", Ef);
+        let sf;
+        sf = Array.isArray(If) ? {
+          textureInfo: If.map((ff => ff.replace("$colour$", (0, df.Od)(Ef)))),
           texturePerSide: [0, 0, 1, 1, 0, 0]
         } : {
-          textureInfo: or.replace("$colour$", (0, gr.Xd)(dr))
-        }, Object.assign(Zr, lr(Rr, {
+          textureInfo: If.replace("$colour$", (0, df.Od)(Ef))
+        }, Object.assign(nf, Of(af, {
           displayName: {
-            translationKey: mr,
+            translationKey: bf,
             params: {
-              colour: `$t(colour:${(0,gr.Xd)(dr)})`
+              colour: `$t(colour:${(0,df.Od)(Ef)})`
             }
           },
           description: {
-            translationKey: xr,
+            translationKey: ef,
             params: {
-              colour: `$t(colour:${(0,gr.Xd)(dr)})`
+              colour: `$t(colour:${(0,df.Od)(Ef)})`
             }
           },
           model: "Slab",
-          slabFullBlock: Wr.replace("$colour$", dr),
-          ...Xr,
-          rootMetaDesc: `${Rr}|meta|rot1|bot`,
-          ...Vr
+          slabFullBlock: tf.replace("$colour$", Ef),
+          ...sf,
+          rootMetaDesc: `${af}|meta|rot1|bot`,
+          ...Lf
         }))
       }
-      return Zr
+      return nf
     }
-    const zr = {
-        bot: (0, mr.c)([
+    const wf = {
+        bot: (0, bf.b)([
           [
             [0, 0, 0],
             [8, 4, 8]
           ]
         ]),
-        top: (0, mr.c)([
+        top: (0, bf.b)([
           [
             [0, 4, 0],
             [8, 8, 8]
           ]
         ]),
-        side1: (0, mr.c)([
+        side1: (0, bf.b)([
           [
             [0, 0, 0],
             [8, 8, 4]
           ]
         ]),
-        side2: (0, mr.c)([
+        side2: (0, bf.b)([
           [
             [0, 0, 0],
             [4, 8, 8]
           ]
         ]),
-        side3: (0, mr.c)([
+        side3: (0, bf.b)([
           [
             [0, 0, 4],
             [8, 8, 8]
           ]
         ]),
-        side4: (0, mr.c)([
+        side4: (0, bf.b)([
           [
             [4, 0, 0],
             [8, 8, 8]
           ]
         ])
       },
-      Dr = [(0, mr.c)([
+      Uf = [(0, bf.b)([
         [
           [0, 0, 7],
           [8, 8, 8]
         ]
-      ]), (0, mr.c)([
+      ]), (0, bf.b)([
         [
           [7, 0, 0],
           [8, 8, 8]
         ]
-      ]), (0, mr.c)([
+      ]), (0, bf.b)([
         [
           [0, 0, 0],
           [8, 8, 1]
         ]
-      ]), (0, mr.c)([
+      ]), (0, bf.b)([
         [
           [0, 0, 0],
           [1, 8, 8]
         ]
       ])];
 
-    function pr(rr, Wr) {
-      return Dr[(rr - 1 + Number(Wr)) % 4]
+    function Jf(ff, tf) {
+      return Uf[(ff - 1 + Number(tf)) % 4]
     }
-    const Kr = (0, mr.c)([
+    const rf = (0, bf.b)([
       [
         [0, 7, 0],
         [8, 8, 8]
       ]
     ]);
 
-    function Lr(rr, Wr) {
-      return Wr ? Dr[(rr + 1) % 4] : Kr
+    function Tf(ff, tf) {
+      return tf ? Uf[(ff + 1) % 4] : rf
     }
 
-    function lr(rr, Wr) {
-      console.assert("meta|rot1|bot" === Wr.rootMetaDesc.split("|").slice(1).join("|"), "slab root block .rootMetaDesc must be |meta|rot1|bot");
-      const or = {
-        ...Wr
+    function Of(ff, tf) {
+      console.assert("meta|rot1|bot" === tf.rootMetaDesc.split("|").slice(1).join("|"), "slab root block .rootMetaDesc must be |meta|rot1|bot");
+      const If = {
+        ...tf
       };
-      return delete or.rootMetaDesc, {
-        [rr]: {
-          ...Wr,
-          dU: zr.bot
+      return delete If.rootMetaDesc, {
+        [ff]: {
+          ...tf,
+          Lo: wf.bot
         },
-        [`${rr}|meta|rot1|top`]: {
-          ...or,
-          dU: zr.top
+        [`${ff}|meta|rot1|top`]: {
+          ...If,
+          Lo: wf.top
         },
-        [`${rr}|meta|rot1|side`]: {
-          ...or,
-          dU: zr.side1
+        [`${ff}|meta|rot1|side`]: {
+          ...If,
+          Lo: wf.side1
         },
-        [`${rr}|meta|rot2|side`]: {
-          ...or,
-          dU: zr.side2
+        [`${ff}|meta|rot2|side`]: {
+          ...If,
+          Lo: wf.side2
         },
-        [`${rr}|meta|rot3|side`]: {
-          ...or,
-          dU: zr.side3
+        [`${ff}|meta|rot3|side`]: {
+          ...If,
+          Lo: wf.side3
         },
-        [`${rr}|meta|rot4|side`]: {
-          ...or,
-          dU: zr.side4
+        [`${ff}|meta|rot4|side`]: {
+          ...If,
+          Lo: wf.side4
         }
       }
     }
 
-    function Qr(rr, Wr) {
-      const or = {
-          ...Wr,
+    function kf(ff, tf) {
+      const If = {
+          ...tf,
           model: "Stairs"
         },
-        mr = {};
-      for (const Vr of ["bot", "top"])
-        for (let Wr = 1; Wr <= 4; Wr++) {
-          const Zr = xr.f[Vr][Wr - 1];
-          1 === Wr && "bot" === Vr ? mr[rr] = {
-            ...or,
-            rootMetaDesc: `${rr}|meta|rot1|bot`,
-            dU: Zr
-          } : mr[`${rr}|meta|rot${Wr}|${Vr}`] = {
-            ...or,
-            dU: Zr
+        bf = {};
+      for (const Lf of ["bot", "top"])
+        for (let tf = 1; tf <= 4; tf++) {
+          const nf = ef.g[Lf][tf - 1];
+          1 === tf && "bot" === Lf ? bf[ff] = {
+            ...If,
+            rootMetaDesc: `${ff}|meta|rot1|bot`,
+            Lo: nf
+          } : bf[`${ff}|meta|rot${tf}|${Lf}`] = {
+            ...If,
+            Lo: nf
           }
         }
-      return mr
+      return bf
     }
 
-    function Fr(rr, Wr) {
+    function Kf(ff, tf) {
       return {
-        name: rr,
-        data: Wr
+        name: ff,
+        data: tf
       }
     }
 
-    function ar(rr, Wr) {
-      return gr.Oc.map((or => Fr(`${or} ${rr} Stairs`, Wr(or))))
+    function lf(ff, tf) {
+      return df.Mc.map((If => Kf(`${If} ${ff} Stairs`, tf(If))))
     }
 
-    function Cr(rr) {
-      const Wr = {};
+    function Bf(ff) {
+      const tf = {};
       for (const {
-          name: or,
-          data: mr
+          name: If,
+          data: bf
         }
-        of rr) Object.assign(Wr, Qr(or, mr));
-      return Wr
+        of ff) Object.assign(tf, kf(If, bf));
+      return tf
     }
 
-    function Ar(rr) {
-      const Wr = {};
+    function Qf(ff) {
+      const tf = {};
       for (const {
-          name: or,
-          data: mr
+          name: If,
+          data: bf
         }
-        of rr) {
-        const rr = {
-          ...mr,
+        of ff) {
+        const ff = {
+          ...bf,
           model: "Stairs"
         };
-        for (const mr of ["bot", "top"])
-          for (const Vr of Xr.j)
-            for (let Zr = 1; Zr <= 4; Zr++) Wr[`${or}|meta|rot${Zr}|${mr}|${Vr}`] = {
-              ...rr,
-              dU: xr.h[mr][Vr][Zr - 1]
+        for (const bf of ["bot", "top"])
+          for (const Lf of sf.k)
+            for (let nf = 1; nf <= 4; nf++) tf[`${If}|meta|rot${nf}|${bf}|${Lf}`] = {
+              ...ff,
+              Lo: ef.k[bf][Lf][nf - 1]
             }
       }
-      return Wr
+      return tf
     }
 
-    function fr(rr, Wr) {
-      const or = `_${rr} Top`,
-        mr = {};
-      for (const xr of [0, Zr.g])
-        for (const Vr of Zr.e) mr[(0, Zr.h)(rr, Vr | xr)] = {
-          ...Wr,
+    function Yf(ff, tf) {
+      const If = `_${ff} Top`,
+        bf = {};
+      for (const ef of [0, nf.g])
+        for (const Lf of nf.d) bf[(0, nf.h)(ff, Lf | ef)] = {
+          ...tf,
           model: "fence",
-          dU: Zr.q[Vr],
-          attachedTop: (0, Zr.h)(or, Vr)
+          Lo: nf.r[Lf],
+          attachedTop: (0, nf.h)(If, Lf)
         };
-      for (const xr of Zr.e) mr[(0, Zr.h)(or, xr)] = {
-        ...Wr,
+      for (const ef of nf.d) bf[(0, nf.h)(If, ef)] = {
+        ...tf,
         model: "fence",
-        dU: Zr.r[xr],
+        Lo: nf.v[ef],
         canBePlacedOver: !0,
         drops: null
       };
-      return mr
+      return bf
     }
 
-    function wr(rr) {
-      const Wr = {};
-      for (const or of rr) {
-        const rr = `${or} Fence`;
-        Object.assign(Wr, fr(rr, {
+    function Af(ff) {
+      const tf = {};
+      for (const If of ff) {
+        const ff = `${If} Fence`;
+        Object.assign(tf, Yf(ff, {
           displayName: {
-            translationKey: `item:${(0,gr.Td)(rr)}`
+            translationKey: `item:${(0,df.Md)(ff)}`
           },
           ttb: 1800,
-          textureInfo: `planks_${or.toLowerCase()}`,
-          itemTexture: `${or.toLowerCase()}_fence`,
+          textureInfo: `planks_${If.toLowerCase()}`,
+          itemTexture: `${If.toLowerCase()}_fence`,
           harvestType: "wood"
         }))
       }
-      return Wr
+      return tf
     }
 
-    function Or(rr) {
-      const Wr = {};
-      for (const or of rr) {
-        const rr = `${or} Fence Gate`,
-          mr = `_${rr} Top`,
-          xr = {
+    function Sf(ff) {
+      const tf = {};
+      for (const If of ff) {
+        const ff = `${If} Fence Gate`,
+          bf = `_${ff} Top`,
+          ef = {
             displayName: {
-              translationKey: `item:${(0,gr.Td)(rr)}`
+              translationKey: `item:${(0,df.Md)(ff)}`
             },
             ttb: 1800,
-            textureInfo: `planks_${or.toLowerCase()}`,
-            itemTexture: `${or.toLowerCase()}_fence_gate`,
+            textureInfo: `planks_${If.toLowerCase()}`,
+            itemTexture: `${If.toLowerCase()}_fence_gate`,
             harvestType: "wood",
-            model: dr.c
+            model: Ef.g
           };
         for (const {
-            rot: or,
-            open: Vr
+            rot: If,
+            open: Lf
           }
-          of dr.f) Wr[(0, dr.j)(rr, or, Vr)] = {
-          ...xr,
-          ...1 !== or || Vr ? {} : {
-            rootMetaDesc: `${rr}|meta|rot1|closed`
+          of Ef.i) tf[(0, Ef.k)(ff, If, Lf)] = {
+          ...ef,
+          ...1 !== If || Lf ? {} : {
+            rootMetaDesc: `${ff}|meta|rot1|closed`
           },
-          dU: (0, dr.u)(!1, or, Vr),
-          attachedTop: (0, dr.j)(mr, or, Vr)
+          Lo: (0, Ef.r)(!1, If, Lf),
+          attachedTop: (0, Ef.k)(bf, If, Lf)
         };
         for (const {
-            rot: or,
-            open: Vr
+            rot: If,
+            open: Lf
           }
-          of dr.f) Wr[(0, dr.j)(mr, or, Vr)] = {
-          ...xr,
-          ...1 !== or || Vr ? {} : {
-            rootMetaDesc: `${mr}|meta|rot1|closed`
+          of Ef.i) tf[(0, Ef.k)(bf, If, Lf)] = {
+          ...ef,
+          ...1 !== If || Lf ? {} : {
+            rootMetaDesc: `${bf}|meta|rot1|closed`
           },
-          dU: (0, dr.u)(!0, or, Vr),
+          Lo: (0, Ef.r)(!0, If, Lf),
           canBePlacedOver: !0,
           drops: null
         }
       }
-      return Wr
+      return tf
     }
 
-    function kr(rr, Wr) {
-      console.assert("meta|rot1|bot" === Wr.rootMetaDesc.split("|").slice(1).join("|"), "banner root block .rootMetaDesc must be |meta|rot1|bot");
-      const or = {
-        ...Wr
+    function Vf(ff, tf) {
+      console.assert("meta|rot1|bot" === tf.rootMetaDesc.split("|").slice(1).join("|"), "banner root block .rootMetaDesc must be |meta|rot1|bot");
+      const If = {
+        ...tf
       };
-      delete or.rootMetaDesc;
-      const mr = {
-          ...or,
-          blockModel: `_${rr} Hanging`
+      delete If.rootMetaDesc;
+      const bf = {
+          ...If,
+          blockModel: `_${ff} Hanging`
         },
-        xr = `_${rr} Flag`,
-        Vr = {
-          ...Wr,
-          drops: rr,
-          rootMetaDesc: `${xr}|meta|rot1|top`,
-          blockModel: `${xr} Hanging`
+        ef = `_${ff} Flag`,
+        Lf = {
+          ...tf,
+          drops: ff,
+          rootMetaDesc: `${ef}|meta|rot1|top`,
+          blockModel: `${ef} Hanging`
         },
-        Zr = {
-          ...Vr
+        nf = {
+          ...Lf
         };
-      delete Zr.rootMetaDesc;
-      const dr = {
-        ...Zr,
-        blockModel: xr
+      delete nf.rootMetaDesc;
+      const Ef = {
+        ...nf,
+        blockModel: ef
       };
       return {
-        [rr]: Wr,
-        [`${rr}|meta|rot2|bot`]: {
-          ...or
+        [ff]: tf,
+        [`${ff}|meta|rot2|bot`]: {
+          ...If
         },
-        [`${rr}|meta|rot3|bot`]: {
-          ...or
+        [`${ff}|meta|rot3|bot`]: {
+          ...If
         },
-        [`${rr}|meta|rot4|bot`]: {
-          ...or
+        [`${ff}|meta|rot4|bot`]: {
+          ...If
         },
-        [xr]: Vr,
-        [`${xr}|meta|rot2|top`]: {
-          ...Zr
+        [ef]: Lf,
+        [`${ef}|meta|rot2|top`]: {
+          ...nf
         },
-        [`${xr}|meta|rot3|top`]: {
-          ...Zr
+        [`${ef}|meta|rot3|top`]: {
+          ...nf
         },
-        [`${xr}|meta|rot4|top`]: {
-          ...Zr
+        [`${ef}|meta|rot4|top`]: {
+          ...nf
         },
-        [`${xr}|meta|rot1|side`]: {
-          ...Zr
+        [`${ef}|meta|rot1|side`]: {
+          ...nf
         },
-        [`${xr}|meta|rot2|side`]: {
-          ...Zr
+        [`${ef}|meta|rot2|side`]: {
+          ...nf
         },
-        [`${xr}|meta|rot3|side`]: {
-          ...Zr
+        [`${ef}|meta|rot3|side`]: {
+          ...nf
         },
-        [`${xr}|meta|rot4|side`]: {
-          ...Zr
+        [`${ef}|meta|rot4|side`]: {
+          ...nf
         },
-        [`${xr}|meta|rot1|bot`]: {
-          ...dr
+        [`${ef}|meta|rot1|bot`]: {
+          ...Ef
         },
-        [`${xr}|meta|rot2|bot`]: {
-          ...dr
+        [`${ef}|meta|rot2|bot`]: {
+          ...Ef
         },
-        [`${xr}|meta|rot3|bot`]: {
-          ...dr
+        [`${ef}|meta|rot3|bot`]: {
+          ...Ef
         },
-        [`${xr}|meta|rot4|bot`]: {
-          ...dr
+        [`${ef}|meta|rot4|bot`]: {
+          ...Ef
         },
-        [`${rr}|meta|rot1|top`]: {
-          ...mr
+        [`${ff}|meta|rot1|top`]: {
+          ...bf
         },
-        [`${rr}|meta|rot2|top`]: {
-          ...mr
+        [`${ff}|meta|rot2|top`]: {
+          ...bf
         },
-        [`${rr}|meta|rot3|top`]: {
-          ...mr
+        [`${ff}|meta|rot3|top`]: {
+          ...bf
         },
-        [`${rr}|meta|rot4|top`]: {
-          ...mr
+        [`${ff}|meta|rot4|top`]: {
+          ...bf
         },
-        [`${rr}|meta|rot1|side`]: {
-          ...mr
+        [`${ff}|meta|rot1|side`]: {
+          ...bf
         },
-        [`${rr}|meta|rot2|side`]: {
-          ...mr
+        [`${ff}|meta|rot2|side`]: {
+          ...bf
         },
-        [`${rr}|meta|rot3|side`]: {
-          ...mr
+        [`${ff}|meta|rot3|side`]: {
+          ...bf
         },
-        [`${rr}|meta|rot4|side`]: {
-          ...mr
+        [`${ff}|meta|rot4|side`]: {
+          ...bf
         }
       }
     }
-    const hr = ["nx", "ny", "nz", "px", "py", "pz"];
+    const jf = ["nx", "ny", "nz", "px", "py", "pz"];
 
-    function cr(rr, Wr) {
-      const [or, mr] = rr < Wr ? [rr, Wr] : [Wr, rr];
-      return `${or}_${mr}`
+    function Rf(ff, tf) {
+      const [If, bf] = ff < tf ? [ff, tf] : [tf, ff];
+      return `${If}_${bf}`
     }
 
-    function br(rr) {
-      return rr[1]
+    function Pf(ff) {
+      return ff[1]
     }
 
-    function Gr(rr, Wr, or) {
-      return br(Wr) === br(or) ? `${rr}_straight_${br(Wr)}` : `${rr}_elbow_${cr(Wr,or)}`
+    function yf(ff, tf, If) {
+      return Pf(tf) === Pf(If) ? `${ff}_straight_${Pf(tf)}` : `${ff}_elbow_${Rf(tf,If)}`
     }
 
-    function tr(rr, Wr, or, mr, xr) {
-      const Vr = `meta|${mr}|none`;
-      if (xr.rootMetaDesc.split("|").slice(1).join("|") !== Vr) throw new Error(`${rr} root hub pipe .rootMetaDesc must be |${Vr}, got "${xr.rootMetaDesc}"`);
-      if (void 0 !== xr.blockModel) throw new Error(`${rr} root hub pipe data must NOT set blockModel - the builder fills it per-variant`);
-      const Zr = rr => {
-          const Wr = {
-            ...xr,
-            blockModel: rr
+    function mf(ff, tf, If, bf, ef) {
+      const Lf = `meta|${bf}|none`;
+      if (ef.rootMetaDesc.split("|").slice(1).join("|") !== Lf) throw new Error(`${ff} root hub pipe .rootMetaDesc must be |${Lf}, got "${ef.rootMetaDesc}"`);
+      if (void 0 !== ef.blockModel) throw new Error(`${ff} root hub pipe data must NOT set blockModel - the builder fills it per-variant`);
+      const nf = ff => {
+          const tf = {
+            ...ef,
+            blockModel: ff
           };
-          return delete Wr.rootMetaDesc, Wr
+          return delete tf.rootMetaDesc, tf
         },
-        dr = {
-          [rr]: {
-            ...xr,
-            blockModel: `${Wr}_${mr}_${or}`
+        Ef = {
+          [ff]: {
+            ...ef,
+            blockModel: `${tf}_${bf}_${If}`
           }
         };
-      for (const Rr of hr) Rr !== or && (dr[`${rr}|meta|${mr}|${Rr}`] = Zr(`${Wr}_${mr}_${Rr}`));
-      return dr
+      for (const af of jf) af !== If && (Ef[`${ff}|meta|${bf}|${af}`] = nf(`${tf}_${bf}_${af}`));
+      return Ef
     }
 
-    function er(rr, Wr, or, mr) {
-      return tr(rr, Wr, or, "input", mr)
+    function hf(ff, tf, If, bf) {
+      return mf(ff, tf, If, "input", bf)
     }
 
-    function Ir(rr, Wr, or, mr) {
-      return tr(rr, Wr, or, "output", mr)
+    function vf(ff, tf, If, bf) {
+      return mf(ff, tf, If, "output", bf)
     }
 
-    function vr(rr, Wr, or) {
-      console.assert("meta|conn|none" === or.rootMetaDesc.split("|").slice(1).join("|"), `${rr} root pipe .rootMetaDesc must be |meta|conn|none`), console.assert(void 0 === or.blockModel, `${rr} root pipe data must NOT set blockModel - the builder fills it per-variant`);
-      const mr = rr => {
-          const Wr = {
-            ...or,
-            blockModel: rr
+    function Nf(ff, tf, If) {
+      console.assert("meta|conn|none" === If.rootMetaDesc.split("|").slice(1).join("|"), `${ff} root pipe .rootMetaDesc must be |meta|conn|none`), console.assert(void 0 === If.blockModel, `${ff} root pipe data must NOT set blockModel - the builder fills it per-variant`);
+      const bf = ff => {
+          const tf = {
+            ...If,
+            blockModel: ff
           };
-          return delete Wr.rootMetaDesc, Wr
+          return delete tf.rootMetaDesc, tf
         },
-        xr = {
-          [rr]: {
-            ...or,
-            blockModel: `${Wr}_isolated`
+        ef = {
+          [ff]: {
+            ...If,
+            blockModel: `${tf}_isolated`
           }
         };
-      for (const Vr of hr) xr[`${rr}|meta|conn|${Vr}`] = mr(`${Wr}_end_${Vr}`);
-      for (let Vr = 0; Vr < hr.length; Vr++)
-        for (let or = Vr + 1; or < hr.length; or++) {
-          const [Zr, dr] = [hr[Vr], hr[or]];
-          xr[`${rr}|meta|conn|${cr(Zr,dr)}`] = mr(Gr(Wr, Zr, dr))
+      for (const Lf of jf) ef[`${ff}|meta|conn|${Lf}`] = bf(`${tf}_end_${Lf}`);
+      for (let Lf = 0; Lf < jf.length; Lf++)
+        for (let If = Lf + 1; If < jf.length; If++) {
+          const [nf, Ef] = [jf[Lf], jf[If]];
+          ef[`${ff}|meta|conn|${Rf(nf,Ef)}`] = bf(yf(tf, nf, Ef))
         }
-      return xr
+      return ef
     }
 
-    function Mr(rr, Wr) {
-      console.assert("meta|rot1" === Wr.rootMetaDesc.split("|").slice(1).join("|"), `${rr} root block .rootMetaDesc must be |meta|rot1`);
-      const or = {
-        ...Wr
+    function Gf(ff, tf) {
+      console.assert("meta|rot1" === tf.rootMetaDesc.split("|").slice(1).join("|"), `${ff} root block .rootMetaDesc must be |meta|rot1`);
+      const If = {
+        ...tf
       };
-      return delete or.rootMetaDesc, {
-        [rr]: Wr,
-        [`${rr}|meta|rot2`]: {
-          ...or
+      return delete If.rootMetaDesc, {
+        [ff]: tf,
+        [`${ff}|meta|rot2`]: {
+          ...If
         },
-        [`${rr}|meta|rot3`]: {
-          ...or
+        [`${ff}|meta|rot3`]: {
+          ...If
         },
-        [`${rr}|meta|rot4`]: {
-          ...or
+        [`${ff}|meta|rot4`]: {
+          ...If
         }
       }
     }
-    const Jr = {
+    const Zf = {
       ttb: 1800,
       harvestType: "wood",
       solid: !0,
@@ -14021,95 +14021,95 @@ export const modules = {
       }
     };
 
-    function qr() {
-      const rr = {},
-        Wr = ["", "Top", "Bottom", "Left", "Right", "Top Left", "Top Right", "Bottom Left", "Bottom Right"];
-      for (const or of ["Standing", "Wall"])
-        for (const mr of "Standing" === or ? [...Wr, "Leg"] : Wr) {
-          const Wr = `Noticeboard ${or}${mr?` ${mr}`:""}`;
-          Object.assign(rr, Mr(Wr, {
-            ...Jr,
+    function xf() {
+      const ff = {},
+        tf = ["", "Top", "Bottom", "Left", "Right", "Top Left", "Top Right", "Bottom Left", "Bottom Right"];
+      for (const If of ["Standing", "Wall"])
+        for (const bf of "Standing" === If ? [...tf, "Leg"] : tf) {
+          const tf = `Noticeboard ${If}${bf?` ${bf}`:""}`;
+          Object.assign(ff, Gf(tf, {
+            ...Zf,
             displayName: {
-              translationKey: `item:${(0,gr.Td)(Wr)}`
+              translationKey: `item:${(0,df.Md)(tf)}`
             },
-            rootMetaDesc: `${Wr}|meta|rot1`,
-            blockModel: (0, gr.Xd)(Wr),
-            itemTexture: (0, gr.Xd)(Wr)
+            rootMetaDesc: `${tf}|meta|rot1`,
+            blockModel: (0, df.Od)(tf),
+            itemTexture: (0, df.Od)(tf)
           }))
         }
-      return rr
+      return ff
     }
 
-    function Hr() {
-      const rr = {};
+    function Mf() {
+      const ff = {};
       for (const {
-          root: Wr,
-          blockModelPrefix: or
+          root: tf,
+          blockModelPrefix: If
         }
-        of Vr.g) {
-        const mr = {
-          ...Jr,
+        of Lf.i) {
+        const bf = {
+          ...Zf,
           displayName: {
-            translationKey: `item:${(0,gr.Td)(Vr.k)}`
+            translationKey: `item:${(0,df.Md)(Lf.l)}`
           },
-          drops: Vr.k,
+          drops: Lf.l,
           itemTexture: "noticeboard",
           customModelInfo: {
             yOffset: -.5,
             yRotOffset: Math.PI
           }
         };
-        for (let xr = 1; xr <= 4; xr++)
-          for (const Zr of Vr.b) {
-            const dr = (0, Vr.c)(Wr, xr, Zr),
-              Rr = `${or}${Vr.o[Zr]}`;
-            rr[dr] = dr === Wr ? {
-              ...mr,
-              rootMetaDesc: `${Wr}|meta|rot1`,
-              blockModel: Rr
+        for (let ef = 1; ef <= 4; ef++)
+          for (const nf of Lf.b) {
+            const Ef = (0, Lf.e)(tf, ef, nf),
+              af = `${If}${Lf.q[nf]}`;
+            ff[Ef] = Ef === tf ? {
+              ...bf,
+              rootMetaDesc: `${tf}|meta|rot1`,
+              blockModel: af
             } : {
-              ...mr,
-              blockModel: Rr
+              ...bf,
+              blockModel: af
             }
           }
       }
-      return rr
+      return ff
     }
 
-    function ur(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [
+    function Wf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [
         [1, 1, 2, 2, 0, 1],
         [0, 1, 2, 2, 1, 1],
         [1, 1, 2, 2, 1, 0],
         [1, 0, 2, 2, 1, 1]
       ];
-      console.assert("meta|rot1" === Wr.rootMetaDesc.split("|").slice(1).join("|"), "threeTexRotBlock root block .rootMetaDesc must be |meta|rot1");
-      const mr = {
-        ...Wr
+      console.assert("meta|rot1" === tf.rootMetaDesc.split("|").slice(1).join("|"), "threeTexRotBlock root block .rootMetaDesc must be |meta|rot1");
+      const bf = {
+        ...tf
       };
-      return delete mr.rootMetaDesc, {
-        [rr]: {
-          ...Wr,
-          texturePerSide: or[0]
+      return delete bf.rootMetaDesc, {
+        [ff]: {
+          ...tf,
+          texturePerSide: If[0]
         },
-        [`${rr}|meta|rot2`]: {
-          ...mr,
-          texturePerSide: or[1]
+        [`${ff}|meta|rot2`]: {
+          ...bf,
+          texturePerSide: If[1]
         },
-        [`${rr}|meta|rot3`]: {
-          ...mr,
-          texturePerSide: or[2]
+        [`${ff}|meta|rot3`]: {
+          ...bf,
+          texturePerSide: If[2]
         },
-        [`${rr}|meta|rot4`]: {
-          ...mr,
-          texturePerSide: or[3]
+        [`${ff}|meta|rot4`]: {
+          ...bf,
+          texturePerSide: If[3]
         }
       }
     }
 
-    function Tr(rr, Wr) {
-      const or = ["chest_double_front_lo", "chest_double_front_hi", "chest_side", "chest_double_top_1_lo", "chest_double_top_1_hi", "chest_double_top_2_lo", "chest_double_top_2_hi", "chest_double_back_lo", "chest_double_back_hi"],
-        mr = {
+    function qf(ff, tf) {
+      const If = ["chest_double_front_lo", "chest_double_front_hi", "chest_side", "chest_double_top_1_lo", "chest_double_top_1_hi", "chest_double_top_2_lo", "chest_double_top_2_hi", "chest_double_back_lo", "chest_double_back_hi"],
+        bf = {
           left: [
             [2, 2, 6, 5, 0, 8],
             [0, 8, 4, 4, 2, 2],
@@ -14123,37 +14123,37 @@ export const modules = {
             [7, 1, 4, 4, 2, 2]
           ]
         },
-        xr = {};
-      for (const Vr of Rr.e)
-        for (let Zr = 1; Zr <= 4; Zr++) xr[(0, Rr.b)(rr, Zr, Vr)] = {
-          ...Wr,
-          textureInfo: or,
-          texturePerSide: mr[Vr][Zr - 1]
+        ef = {};
+      for (const Lf of af.i)
+        for (let nf = 1; nf <= 4; nf++) ef[(0, af.c)(ff, nf, Lf)] = {
+          ...tf,
+          textureInfo: If,
+          texturePerSide: bf[Lf][nf - 1]
         };
-      return xr
+      return ef
     }
 
-    function Yr(rr) {
-      const Wr = (0, gr.lc)(rr),
-        or = nr.r.includes(rr) || nr.e.includes(rr) ? "passive" : nr.v.has(rr) ? "hostile" : "neutral";
+    function gf(ff) {
+      const tf = (0, df.fc)(ff),
+        If = Df.t.includes(ff) || Df.e.includes(ff) ? "passive" : Df.u.has(ff) ? "hostile" : "neutral";
       return {
-        [Wr]: {
+        [tf]: {
           displayName: {
-            translationKey: `item:${(0,gr.Td)(rr)}MobSpawnerBlock`
+            translationKey: `item:${(0,df.Md)(ff)}MobSpawnerBlock`
           },
           description: {
-            translationKey: `item:${(0,gr.Td)(rr)}MobSpawnerBlockDescription`
+            translationKey: `item:${(0,df.Md)(ff)}MobSpawnerBlockDescription`
           },
-          itemTexture: `${(0,gr.Xd)(rr)}_spawner_block_icon`,
+          itemTexture: `${(0,df.Od)(ff)}_spawner_block_icon`,
           ttb: 5e3,
-          textureInfo: [`mob_spawner_${or}_block_side`, "mob_spawner_block_top"],
+          textureInfo: [`mob_spawner_${If}_block_side`, "mob_spawner_block_top"],
           texturePerSide: [0, 0, 1, 1, 0, 0],
           transTex: !0,
           harvestType: "rock",
           drops: null,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
-            drops: Wr
+            drops: tf
           },
           particlesIgnoreBlack: !0,
           onMinedAura: 75,
@@ -14162,128 +14162,128 @@ export const modules = {
       }
     }
 
-    function sr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
-      const or = (0, gr.dc)(rr),
-        mr = `${(0,gr.Xd)(rr)}_painting`,
-        xr = rr.replaceAll(" ", "_") + " Painting";
+    function pf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+      const If = (0, df.ac)(ff),
+        bf = `${(0,df.Od)(ff)}_painting`,
+        ef = ff.replaceAll(" ", "_") + " Painting";
       return {
-        ...Mr(`_${or} Top Left`, {
+        ...Gf(`_${If} Top Left`, {
           ttb: 240,
-          itemTexture: mr,
+          itemTexture: bf,
           model: "rotatable",
           harvestType: "wood",
-          rootMetaDesc: `_${or} Top Left|meta|rot1`,
+          rootMetaDesc: `_${If} Top Left|meta|rot1`,
           particlesIgnoreBlack: !0,
           solid: !1,
-          modelScale: Wr,
-          blockModel: `_${xr} Top Left`,
-          heldItemGlb: xr,
-          drops: or
+          modelScale: tf,
+          blockModel: `_${ef} Top Left`,
+          heldItemGlb: ef,
+          drops: If
         }),
-        ...Mr(`_${or} Top Right`, {
+        ...Gf(`_${If} Top Right`, {
           ttb: 240,
-          itemTexture: mr,
+          itemTexture: bf,
           model: "rotatable",
           harvestType: "wood",
-          rootMetaDesc: `_${or} Top Right|meta|rot1`,
+          rootMetaDesc: `_${If} Top Right|meta|rot1`,
           particlesIgnoreBlack: !0,
           solid: !1,
-          modelScale: Wr,
-          blockModel: `_${xr} Top Right`,
-          heldItemGlb: xr,
-          drops: or
+          modelScale: tf,
+          blockModel: `_${ef} Top Right`,
+          heldItemGlb: ef,
+          drops: If
         }),
-        ...Mr(`${or}`, {
+        ...Gf(`${If}`, {
           ttb: 240,
-          itemTexture: mr,
+          itemTexture: bf,
           model: "rotatable",
           harvestType: "wood",
-          rootMetaDesc: `${or}|meta|rot1`,
+          rootMetaDesc: `${If}|meta|rot1`,
           particlesIgnoreBlack: !0,
           solid: !1,
-          modelScale: Wr,
-          blockModel: `_${xr} Bottom Left`,
-          heldItemGlb: xr,
-          drops: or
+          modelScale: tf,
+          blockModel: `_${ef} Bottom Left`,
+          heldItemGlb: ef,
+          drops: If
         }),
-        ...Mr(`_${or} Bottom Right`, {
+        ...Gf(`_${If} Bottom Right`, {
           ttb: 240,
-          itemTexture: mr,
+          itemTexture: bf,
           model: "rotatable",
           harvestType: "wood",
-          rootMetaDesc: `_${or} Bottom Right|meta|rot1`,
+          rootMetaDesc: `_${If} Bottom Right|meta|rot1`,
           particlesIgnoreBlack: !0,
           solid: !1,
-          modelScale: Wr,
-          blockModel: `_${xr} Bottom Right`,
-          heldItemGlb: xr,
-          drops: or
+          modelScale: tf,
+          blockModel: `_${ef} Bottom Right`,
+          heldItemGlb: ef,
+          drops: If
         })
       }
     }
 
-    function yr(rr, Wr, or, mr, xr) {
-      const Vr = `_${rr} Back`,
-        Zr = `_${rr} Dish`,
-        dr = 3e3,
-        Rr = "rock",
-        Xr = "Radar";
+    function Ff(ff, tf, If, bf, ef) {
+      const Lf = `_${ff} Back`,
+        nf = `_${ff} Dish`,
+        Ef = 3e3,
+        af = "rock",
+        sf = "Radar";
       return {
-        ...ur(rr, {
+        ...Wf(ff, {
           displayName: {
-            translationKey: `item:${(0,gr.Td)(rr)}`
+            translationKey: `item:${(0,df.Md)(ff)}`
           },
-          ttb: dr,
-          itemTexture: or,
-          textureInfo: "string" === typeof xr ? [mr, xr, "radar_bottom"] : xr.textureInfo,
-          harvestType: Rr,
-          drops: Xr,
+          ttb: Ef,
+          itemTexture: If,
+          textureInfo: "string" === typeof ef ? [bf, ef, "radar_bottom"] : ef.textureInfo,
+          harvestType: af,
+          drops: sf,
           twoDBlockItem: !0,
-          rootMetaDesc: `${rr}|meta|rot1`
-        }, "object" === typeof xr ? xr.texturesPerSide : [
+          rootMetaDesc: `${ff}|meta|rot1`
+        }, "object" === typeof ef ? ef.texturesPerSide : [
           [0, 0, 1, 2, 0, 0],
           [0, 0, 1, 2, 0, 0],
           [0, 0, 1, 2, 0, 0],
           [0, 0, 1, 2, 0, 0]
         ]),
-        ...Mr(Vr, {
-          ttb: dr,
-          textureInfo: [mr, "radar_bottom"],
+        ...Gf(Lf, {
+          ttb: Ef,
+          textureInfo: [bf, "radar_bottom"],
           texturePerSide: [0, 0, 1, 1, 0, 0],
-          harvestType: Rr,
-          drops: Xr,
-          rootMetaDesc: `${Vr}|meta|rot1`
+          harvestType: af,
+          drops: sf,
+          rootMetaDesc: `${Lf}|meta|rot1`
         }),
-        ...Mr(Zr, {
-          ttb: dr,
+        ...Gf(nf, {
+          ttb: Ef,
           model: "rotatable",
-          harvestType: Rr,
-          drops: Xr,
-          rootMetaDesc: `${Zr}|meta|rot1`,
+          harvestType: af,
+          drops: sf,
+          rootMetaDesc: `${nf}|meta|rot1`,
           particlesIgnoreBlack: !0,
           modelScale: 8,
           customModelInfo: {
             yOffset: -.5
           },
           solid: !1,
-          blockModel: Wr
+          blockModel: tf
         })
       }
     }
 
-    function ir() {
-      const rr = "Solar Panel",
-        Wr = [rr, "_Solar Panel SE", "_Solar Panel NW", "_Solar Panel NE"],
-        or = {
+    function Hf() {
+      const ff = "Solar Panel",
+        tf = [ff, "_Solar Panel SE", "_Solar Panel NW", "_Solar Panel NE"],
+        If = {
           ttb: 2400,
           textureInfo: ["solar_panel_side", "solar_panel_top", "solar_panel_bottom"],
           texturePerSide: [0, 0, 1, 2, 0, 0],
           harvestType: "rock"
         },
-        mr = {};
-      for (const xr of Wr) {
-        const Wr = xr === rr ? {
+        bf = {};
+      for (const ef of tf) {
+        const tf = ef === ff ? {
           displayName: {
             translationKey: "item:solarPanel"
           },
@@ -14292,56 +14292,56 @@ export const modules = {
           },
           itemTexture: "solar_panel"
         } : {
-          drops: rr
+          drops: ff
         };
-        Object.assign(mr, Mr(xr, {
-          ...or,
-          rootMetaDesc: `${xr}|meta|rot1`,
-          ...Wr
+        Object.assign(bf, Gf(ef, {
+          ...If,
+          rootMetaDesc: `${ef}|meta|rot1`,
+          ...tf
         }))
       }
-      return mr
+      return bf
     }
 
-    function Pr(rr) {
+    function ft(ff) {
       const {
-        root: Wr,
-        cells: or,
-        displayNameKey: mr,
-        descriptionKey: xr,
-        itemTexture: Vr
-      } = rr, Zr = {
+        root: tf,
+        cells: If,
+        displayNameKey: bf,
+        descriptionKey: ef,
+        itemTexture: Lf
+      } = ff, nf = {
         ttb: 3600,
         model: "rotatable",
         modelScale: 8,
         harvestType: "rock",
         particlesIgnoreBlack: !0,
         altActionable: !0
-      }, dr = {};
-      for (const [Rr, gr] of or) {
-        const rr = Rr === Wr ? {
+      }, Ef = {};
+      for (const [af, df] of If) {
+        const ff = af === tf ? {
           displayName: {
-            translationKey: mr
+            translationKey: bf
           },
           description: {
-            translationKey: xr
+            translationKey: ef
           },
-          itemTexture: Vr
+          itemTexture: Lf
         } : {
-          drops: Wr
+          drops: tf
         };
-        Object.assign(dr, Mr(Rr, {
-          ...Zr,
-          blockModel: gr,
-          rootMetaDesc: `${Rr}|meta|rot1`,
-          ...rr
+        Object.assign(Ef, Gf(af, {
+          ...nf,
+          blockModel: df,
+          rootMetaDesc: `${af}|meta|rot1`,
+          ...ff
         }))
       }
-      return dr
+      return Ef
     }
 
-    function jr() {
-      return Pr({
+    function tt() {
+      return ft({
         root: "Auto Miner",
         cells: [
           ["Auto Miner", "auto_miner_foot_back"],
@@ -14356,8 +14356,8 @@ export const modules = {
       })
     }
 
-    function rW() {
-      return Pr({
+    function It() {
+      return ft({
         root: "Lunite Auto Miner",
         cells: [
           ["Lunite Auto Miner", "auto_miner_lunite_foot_back"],
@@ -14371,9 +14371,9 @@ export const modules = {
         itemTexture: "autominer_lunite"
       })
     }
-    const WW = "Cannon",
-      oW = [{
-        block: WW,
+    const bt = "Cannon",
+      et = [{
+        block: bt,
         blockModel: "cannon_bottom_back",
         x: 0,
         y: 0,
@@ -14410,8 +14410,8 @@ export const modules = {
         z: -1
       }];
 
-    function mW() {
-      const rr = {
+    function Lt() {
+      const ff = {
           ttb: 3600,
           model: "rotatable",
           modelScale: 8,
@@ -14421,38 +14421,38 @@ export const modules = {
             yOffset: -.5
           }
         },
-        Wr = {};
+        tf = {};
       for (const {
-          block: or,
-          blockModel: mr
+          block: If,
+          blockModel: bf
         }
-        of oW) {
-        const xr = or === WW ? {
+        of et) {
+        const ef = If === bt ? {
           displayName: {
             translationKey: "item:cannon"
           },
           blockModelItem: !0,
           heldItemScale: 4
         } : {
-          drops: WW
+          drops: bt
         };
-        Object.assign(Wr, Mr(or, {
-          ...rr,
-          blockModel: mr,
-          rootMetaDesc: `${or}|meta|rot1`,
-          ...xr
+        Object.assign(tf, Gf(If, {
+          ...ff,
+          blockModel: bf,
+          rootMetaDesc: `${If}|meta|rot1`,
+          ...ef
         }))
       }
-      return Wr
+      return tf
     }
-    const xW = "Rocket Ship",
-      VW = ["southwest", "southeast", "northwest", "northeast"],
-      ZW = 5,
-      dW = ZW,
-      RW = Array.from({
-        length: ZW
-      }, ((rr, Wr) => Wr + 1)),
-      gW = {
+    const nt = "Rocket Ship",
+      Et = ["southwest", "southeast", "northwest", "northeast"],
+      dt = 5,
+      ct = dt,
+      st = Array.from({
+        length: dt
+      }, ((ff, tf) => tf + 1)),
+      Dt = {
         southwest: {
           x: 0,
           z: 0
@@ -14471,17 +14471,17 @@ export const modules = {
         }
       };
 
-    function XW(rr, Wr) {
-      const or = rr[0].toUpperCase() + rr.slice(1);
-      return `_${xW} ${or} L${Wr}`
+    function zt(ff, tf) {
+      const If = ff[0].toUpperCase() + ff.slice(1);
+      return `_${nt} ${If} L${tf}`
     }
 
-    function nW(rr) {
-      return 1 === rr ? xW : `${xW} S${rr}`
+    function ut(ff) {
+      return 1 === ff ? nt : `${nt} S${ff}`
     }
 
-    function SW() {
-      const rr = {
+    function Xt() {
+      const ff = {
           ttb: 3600,
           model: "CustomModel",
           modelScale: 8,
@@ -14489,11 +14489,11 @@ export const modules = {
           particlesIgnoreBlack: !0,
           altActionable: !0
         },
-        Wr = Wr => ({
-          ...rr,
+        tf = tf => ({
+          ...ff,
           blockModel: "rocket_southwest_1",
           displayName: {
-            translationKey: 1 === Wr ? "item:rocketShip" : `item:rocketShipS${Wr}`
+            translationKey: 1 === tf ? "item:rocketShip" : `item:rocketShipS${tf}`
           },
           description: {
             translationKey: "item:rocketShipDescription"
@@ -14501,20 +14501,20 @@ export const modules = {
           itemTexture: "rocket",
           drops: null
         }),
-        or = {
-          [xW]: Wr(1)
+        If = {
+          [nt]: tf(1)
         };
-      for (const mr of VW)
-        for (let Wr = 1; Wr <= ZW; Wr++) "southwest" === mr && 1 === Wr || (or[XW(mr, Wr)] = {
-          ...rr,
-          blockModel: `rocket_${mr}_${Wr}`,
+      for (const bf of Et)
+        for (let tf = 1; tf <= dt; tf++) "southwest" === bf && 1 === tf || (If[zt(bf, tf)] = {
+          ...ff,
+          blockModel: `rocket_${bf}_${tf}`,
           drops: null
         });
-      for (let mr = 2; mr <= dW; mr++) or[nW(mr)] = {
-        ...Wr(mr),
-        heldItemGlb: xW
+      for (let bf = 2; bf <= ct; bf++) If[ut(bf)] = {
+        ...tf(bf),
+        heldItemGlb: nt
       };
-      return or["INTERNAL_MESH_Rocket Ship Full"] = {
+      return If["INTERNAL_MESH_Rocket Ship Full"] = {
         ttb: 3600,
         harvestType: "rock",
         blockModel: "rocket_full",
@@ -14522,16 +14522,16 @@ export const modules = {
         twoDBlockItem: !0,
         modelScale: 8,
         drops: null
-      }, or
+      }, If
     }
 
-    function EW(rr) {
-      const Wr = {
+    function ot(ff) {
+      const tf = {
         displayName: {
-          translationKey: `item:small${rr.replaceAll(" ","")}Pod`
+          translationKey: `item:small${ff.replaceAll(" ","")}Pod`
         },
         ttb: 300,
-        itemTexture: `small_pod_${(0,gr.Xd)(rr)}_icon`,
+        itemTexture: `small_pod_${(0,df.Od)(ff)}_icon`,
         model: "CustomModel",
         harvestType: "rock",
         solid: !1,
@@ -14542,96 +14542,96 @@ export const modules = {
         particlesIgnoreBlack: !0
       };
       return {
-        [`Small ${rr} Pod`]: {
-          ...Wr,
-          blockModel: `Small ${rr} Pod`
+        [`Small ${ff} Pod`]: {
+          ...tf,
+          blockModel: `Small ${ff} Pod`
         },
-        [`_Small ${rr} Pod Mid`]: {
-          ...Wr,
-          blockModel: `_Small ${rr} Pod Mid`
+        [`_Small ${ff} Pod Mid`]: {
+          ...tf,
+          blockModel: `_Small ${ff} Pod Mid`
         },
-        [`_Small ${rr} Pod Top`]: {
-          ...Wr,
-          blockModel: `_Small ${rr} Pod Top`
+        [`_Small ${ff} Pod Top`]: {
+          ...tf,
+          blockModel: `_Small ${ff} Pod Top`
         }
       }
     }
 
-    function BW(rr, Wr) {
-      const or = {};
-      for (const mr in rr) {
-        const xr = rr[mr];
-        or[mr] = "function" === typeof xr ? xr(Wr) : xr
+    function Ct(ff, tf) {
+      const If = {};
+      for (const bf in ff) {
+        const ef = ff[bf];
+        If[bf] = "function" === typeof ef ? ef(tf) : ef
       }
-      return or
+      return If
     }
 
-    function NW(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : gr.Oc;
-      const mr = {};
-      for (const xr of or) mr[rr(xr)] = BW(Wr, xr);
-      return mr
+    function wt(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : df.Mc;
+      const bf = {};
+      for (const ef of If) bf[ff(ef)] = Ct(tf, ef);
+      return bf
     }
 
-    function UW(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      console.assert("meta|rot1|bot" === Wr.rootMetaDesc.split("|").slice(1).join("|"), `${rr} root block .rootMetaDesc must be |meta|rot1|bot`), console.assert("string" === typeof Wr.blockModel, `${rr} root block .blockModel must be a string`);
-      const mr = {
-        ...Wr
+    function Ut(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      console.assert("meta|rot1|bot" === tf.rootMetaDesc.split("|").slice(1).join("|"), `${ff} root block .rootMetaDesc must be |meta|rot1|bot`), console.assert("string" === typeof tf.blockModel, `${ff} root block .blockModel must be a string`);
+      const bf = {
+        ...tf
       };
-      delete mr.rootMetaDesc;
+      delete bf.rootMetaDesc;
       const {
-        wallBlockModel: xr,
-        yRotOffset: Vr,
-        xRotOffset: Zr,
-        noCeilingVariant: dr
-      } = or, Rr = {
-        ...mr,
-        ...xr ? {
-          blockModel: xr
+        wallBlockModel: ef,
+        yRotOffset: Lf,
+        xRotOffset: nf,
+        noCeilingVariant: Ef
+      } = If, af = {
+        ...bf,
+        ...ef ? {
+          blockModel: ef
         } : {},
         model: "rotatable",
         customModelInfo: {
-          ...mr.customModelInfo,
-          yRotOffset: Math.PI + (null !== Vr && void 0 !== Vr ? Vr : 0),
-          ...void 0 !== Zr ? {
-            xRotOffset: Zr
+          ...bf.customModelInfo,
+          yRotOffset: Math.PI + (null !== Lf && void 0 !== Lf ? Lf : 0),
+          ...void 0 !== nf ? {
+            xRotOffset: nf
           } : {}
         }
       };
       return {
-        [rr]: Wr,
-        ...dr ? {} : {
-          [`${rr}|meta|rot1|top`]: {
-            ...mr
+        [ff]: tf,
+        ...Ef ? {} : {
+          [`${ff}|meta|rot1|top`]: {
+            ...bf
           }
         },
-        [`${rr}|meta|rot1|side`]: {
-          ...Rr
+        [`${ff}|meta|rot1|side`]: {
+          ...af
         },
-        [`${rr}|meta|rot2|side`]: {
-          ...Rr
+        [`${ff}|meta|rot2|side`]: {
+          ...af
         },
-        [`${rr}|meta|rot3|side`]: {
-          ...Rr
+        [`${ff}|meta|rot3|side`]: {
+          ...af
         },
-        [`${rr}|meta|rot4|side`]: {
-          ...Rr
+        [`${ff}|meta|rot4|side`]: {
+          ...af
         }
       }
     }
 
-    function zW(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : gr.Oc;
-      const xr = {};
-      for (const Vr of mr) Object.assign(xr, UW(rr(Vr), BW(Wr, Vr), {
-        wallBlockModel: or(Vr)
+    function Jt(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : df.Mc;
+      const ef = {};
+      for (const Lf of bf) Object.assign(ef, Ut(ff(Lf), Ct(tf, Lf), {
+        wallBlockModel: If(Lf)
       }));
-      return xr
+      return ef
     }
 
-    function DW() {
-      const rr = {
+    function rt() {
+      const ff = {
         ttb: 300,
         model: "CustomModel",
         harvestType: "cuttable",
@@ -14645,7 +14645,7 @@ export const modules = {
       };
       return {
         "Landing Pad": {
-          ...rr,
+          ...ff,
           displayName: {
             translationKey: "item:landingPad"
           },
@@ -14656,7 +14656,7 @@ export const modules = {
           blockModel: "landing_pad"
         },
         "Weak Jump Pad": {
-          ...rr,
+          ...ff,
           displayName: {
             translationKey: "item:weakJumpPad"
           },
@@ -14667,7 +14667,7 @@ export const modules = {
           blockModel: "jump_pad_weak"
         },
         "Jump Pad": {
-          ...rr,
+          ...ff,
           displayName: {
             translationKey: "item:jumpPad"
           },
@@ -14678,7 +14678,7 @@ export const modules = {
           blockModel: "jump_pad"
         },
         "Strong Jump Pad": {
-          ...rr,
+          ...ff,
           displayName: {
             translationKey: "item:strongJumpPad"
           },
@@ -14689,7 +14689,7 @@ export const modules = {
           blockModel: "jump_pad_strong"
         },
         "Super Jump Pad": {
-          ...rr,
+          ...ff,
           displayName: {
             translationKey: "item:superJumpPad"
           },
@@ -14702,132 +14702,131 @@ export const modules = {
       }
     }
 
-    function pW(rr) {
-      const Wr = "Grey" === rr ? "Gray" : rr;
-      return gr.H[Wr].map((rr => Math.floor(rr / 2) + 2))
+    function Tt(ff) {
+      const tf = "Grey" === ff ? "Gray" : ff;
+      return df.B[tf].map((ff => Math.floor(ff / 2) + 2))
     }
   },
-  11856: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr,
-      f: () => Xr,
-      i: () => nr,
-      k: () => Er,
-      n: () => zr,
-      o: () => Br,
-      p: () => Sr
+  11856: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af,
+      e: () => sf,
+      i: () => Df,
+      m: () => uf,
+      q: () => wf,
+      t: () => Xf,
+      x: () => zf
     });
-    var mr = or(11849),
-      xr = or(11863),
-      Vr = or(11911),
-      Zr = or(11920),
-      dr = or(11927);
-    const Rr = [1, 1, 0, 2, 1, 1],
-      gr = (0, mr.c)([
+    var bf = If(11852),
+      ef = If(11860),
+      Lf = If(11906),
+      nf = If(11912),
+      Ef = If(11918);
+    const af = [1, 1, 0, 2, 1, 1],
+      df = (0, bf.b)([
         [
           [0, 0, 0],
           [8, 4, 8]
         ]
       ]),
-      Xr = 1e3 * Zr.i;
+      sf = 1e3 * nf.i;
 
-    function nr(rr, Wr) {
+    function Df(ff, tf) {
       return {
         displayName: {
-          translationKey: `item:${rr}`
+          translationKey: `item:${ff}`
         },
         description: {
-          translationKey: `item:${rr}Description`
+          translationKey: `item:${ff}Description`
         },
         ttb: 600,
-        textureInfo: Wr,
+        textureInfo: tf,
         model: "Slab|rotatable",
         customModelInfo: {
           yOffset: -.25
         },
-        dU: gr,
+        Lo: df,
         harvestType: "rock",
         harvestLevel: 0,
         showInCreativeInven: !1
       }
     }
 
-    function Sr(rr, Wr) {
-      const [or, mr] = dr.e[rr - 1];
-      return [or * Wr, 0, mr * Wr]
+    function zf(ff, tf) {
+      const [If, bf] = Ef.f[ff - 1];
+      return [If * tf, 0, bf * tf]
     }
 
-    function Er(rr, Wr, or, mr) {
-      let Vr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Xr;
-      const Zr = (0, xr.Lb)(rr, {
-        ...nr(Wr, or),
-        rootMetaDesc: `${rr}|meta|rot1`
-      }, [mr, mr, mr, mr]);
-      for (let xr = 1; xr <= 4; xr++) Zr[1 === xr ? rr : `${rr}|meta|rot${xr}`].surfaceVelocity = Sr(xr, Vr);
-      return Zr
+    function uf(ff, tf, If, bf) {
+      let Lf = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : sf;
+      const nf = (0, ef.Nb)(ff, {
+        ...Df(tf, If),
+        rootMetaDesc: `${ff}|meta|rot1`
+      }, [bf, bf, bf, bf]);
+      for (let ef = 1; ef <= 4; ef++) nf[1 === ef ? ff : `${ff}|meta|rot${ef}`].surfaceVelocity = zf(ef, Lf);
+      return nf
     }
 
-    function Br(rr, Wr, or, mr) {
-      let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Xr;
-      const Vr = {};
-      for (const Zr of dr.l) {
-        const gr = `${or}_${"turnLeft"===Zr?"turn_left":"turn_right"}`;
-        for (let or = 1; or <= 4; or++) Vr[(0, dr.L)(rr, or, Zr)] = {
-          ...nr(Wr, [gr, ...mr]),
-          texturePerSide: Rr,
-          surfaceVelocity: Sr(or, xr)
+    function Xf(ff, tf, If, bf) {
+      let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : sf;
+      const Lf = {};
+      for (const nf of Ef.m) {
+        const df = `${If}_${"turnLeft"===nf?"turn_left":"turn_right"}`;
+        for (let If = 1; If <= 4; If++) Lf[(0, Ef.J)(ff, If, nf)] = {
+          ...Df(tf, [df, ...bf]),
+          texturePerSide: af,
+          surfaceVelocity: zf(If, ef)
         }
       }
-      return Vr
+      return Lf
     }
-    const Nr = Vr.o,
-      Ur = Nr.map((rr => rr.map((rr => 0 === rr ? 7 : 7 === rr ? 0 : rr))));
+    const of = Lf.v, Cf = of.map((ff => ff.map((ff => 0 === ff ? 7 : 7 === ff ? 0 : ff))));
 
-    function zr(rr, Wr) {
-      const or = rr => ({
+    function wf(ff, tf) {
+      const If = ff => ({
           displayName: {
-            translationKey: `item:${Wr}`
+            translationKey: `item:${tf}`
           },
           description: {
-            translationKey: `item:${Wr}Description`
+            translationKey: `item:${tf}Description`
           },
           ttb: 600,
-          textureInfo: ["belt_tunnel_mouth", "belt_tunnel_side", ...[1, 2, 3, 4].map((Wr => `${rr}[rot[${Wr}`)), "conveyor_belt_bottom", "belt_tunnel_back"],
+          textureInfo: ["belt_tunnel_mouth", "belt_tunnel_side", ...[1, 2, 3, 4].map((tf => `${ff}[rot[${tf}`)), "conveyor_belt_bottom", "belt_tunnel_back"],
           harvestType: "rock",
           harvestLevel: 0,
           showInCreativeInven: !1
         }),
-        mr = (0, xr.Lb)(rr, {
-          ...or("belt_tunnel_top"),
-          rootMetaDesc: `${rr}|meta|rot1`
-        }, Nr);
-      return Ur.forEach(((Wr, xr) => {
-        mr[`${rr}|meta|rot${xr+1}|exit`] = {
-          ...or("belt_tunnel_exit_top"),
-          texturePerSide: Wr
+        bf = (0, ef.Nb)(ff, {
+          ...If("belt_tunnel_top"),
+          rootMetaDesc: `${ff}|meta|rot1`
+        }, of);
+      return Cf.forEach(((tf, ef) => {
+        bf[`${ff}|meta|rot${ef+1}|exit`] = {
+          ...If("belt_tunnel_exit_top"),
+          texturePerSide: tf
         }
-      })), mr
+      })), bf
     }
   },
-  11851: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Sr,
-      e: () => nr,
-      h: () => dr,
-      i: () => Xr
+  11854: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => zf,
+      f: () => Df,
+      h: () => Ef,
+      l: () => sf
     });
-    var mr = or(11931),
-      xr = or(11856),
-      Vr = or(11911),
-      Zr = or(11920);
+    var bf = If(11921),
+      ef = If(11856),
+      Lf = If(11906),
+      nf = If(11912);
 
-    function dr() {
+    function Ef() {
       return {
-        ...Sr("Coal Deposit", "coalDeposit", "coal_deposit"),
-        ...Sr("Iron Deposit", "ironDeposit", "iron_deposit"),
-        ...Sr("Stone Deposit", "stoneDeposit", "stone_deposit"),
-        ...Sr("Copper Deposit", "copperDeposit", "copper_deposit"),
-        ...Sr("Gold Deposit", "goldDeposit", "gold_deposit"),
+        ...zf("Coal Deposit", "coalDeposit", "coal_deposit"),
+        ...zf("Iron Deposit", "ironDeposit", "iron_deposit"),
+        ...zf("Stone Deposit", "stoneDeposit", "stone_deposit"),
+        ...zf("Copper Deposit", "copperDeposit", "copper_deposit"),
+        ...zf("Gold Deposit", "goldDeposit", "gold_deposit"),
         "Homestead Core": {
           displayName: {
             translationKey: "item:homesteadCore"
@@ -14840,7 +14839,7 @@ export const modules = {
           harvestType: "rock",
           drops: null,
           altActionable: !0,
-          RU: [4, 12, 14],
+          Eo: [4, 12, 14],
           showInCreativeInven: !1
         },
         "Drop Pad": {
@@ -14870,14 +14869,14 @@ export const modules = {
           drops: "Raw Copper",
           showInCreativeInven: !1
         },
-        ...(0, Vr.F)("Burner Drill", "burnerDrill", "burner_drill", Vr.b),
-        ...(0, Vr.F)("Crusher", "crusher", "crusher"),
-        ...(0, Vr.F)("Smelter", "smelter", "smelter"),
-        ...(0, Vr.F)("Generator", "generator", "generator", Vr.q),
-        ...(0, Vr.F)("Press", "press", "press"),
-        ...(0, Vr.F)("Wire Mill", "wireMill", "wire_mill"),
-        ...(0, xr.k)("Conveyor Belt", "conveyorBelt", ["conveyor_belt_top", "conveyor_belt_slab_side", "conveyor_belt_bottom"], xr.c),
-        ...(0, xr.k)("Splitter", "splitter", ["splitter_top", "splitter_slab_side", "conveyor_belt_bottom"], xr.c),
+        ...(0, Lf.G)("Burner Drill", "burnerDrill", "burner_drill", Lf.d),
+        ...(0, Lf.G)("Crusher", "crusher", "crusher"),
+        ...(0, Lf.G)("Smelter", "smelter", "smelter"),
+        ...(0, Lf.G)("Generator", "generator", "generator", Lf.x),
+        ...(0, Lf.G)("Press", "press", "press"),
+        ...(0, Lf.G)("Wire Mill", "wireMill", "wire_mill"),
+        ...(0, ef.m)("Conveyor Belt", "conveyorBelt", ["conveyor_belt_top", "conveyor_belt_slab_side", "conveyor_belt_bottom"], ef.c),
+        ...(0, ef.m)("Splitter", "splitter", ["splitter_top", "splitter_slab_side", "conveyor_belt_bottom"], ef.c),
         "Voltite Ore": {
           displayName: {
             translationKey: "item:voltiteOre"
@@ -14890,48 +14889,48 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: "Raw Voltite",
-          RU: [2, 6, 6],
+          Eo: [2, 6, 6],
           showInCreativeInven: !1
         },
-        ...(0, Vr.F)("Alloy Kiln", "alloyKiln", "alloy_kiln"),
-        ...(0, Vr.F)("Electric Drill", "electricDrill", "electric_drill", Vr.l),
-        ...(0, Vr.F)("Assembler", "autoBench", "auto_bench"),
-        ...(0, xr.k)("Sorting Gate", "sortingGate", ["sorting_gate_top", "sorting_gate_slab_side", "conveyor_belt_bottom"], xr.c),
-        ...(0, xr.k)("Belt Loader", "beltLoader", ["belt_loader_top", "conveyor_belt_slab_side", "conveyor_belt_bottom", "belt_loader_slab_front"], [1, 1, 0, 2, 3, 1]),
-        ...nr("Storage Silo", "storageSilo", "storage_silo"),
-        ...nr("Charge Vault", "chargeVault", "charge_vault"),
-        ...Xr("Machine Bench", "machineBench", "machine_bench"),
-        ...Xr("Parts Bench", "partsBench", "parts_bench"),
-        ...Xr("Tool Bench", "toolBench", "tool_bench"),
-        "_Homestead Core Mid": gr([{
+        ...(0, Lf.G)("Alloy Kiln", "alloyKiln", "alloy_kiln"),
+        ...(0, Lf.G)("Electric Drill", "electricDrill", "electric_drill", Lf.r),
+        ...(0, Lf.G)("Assembler", "autoBench", "auto_bench"),
+        ...(0, ef.m)("Sorting Gate", "sortingGate", ["sorting_gate_top", "sorting_gate_slab_side", "conveyor_belt_bottom"], ef.c),
+        ...(0, ef.m)("Belt Loader", "beltLoader", ["belt_loader_top", "conveyor_belt_slab_side", "conveyor_belt_bottom", "belt_loader_slab_front"], [1, 1, 0, 2, 3, 1]),
+        ...Df("Storage Silo", "storageSilo", "storage_silo"),
+        ...Df("Charge Vault", "chargeVault", "charge_vault"),
+        ...sf("Machine Bench", "machineBench", "machine_bench"),
+        ...sf("Parts Bench", "partsBench", "parts_bench"),
+        ...sf("Tool Bench", "toolBench", "tool_bench"),
+        "_Homestead Core Mid": df([{
           animTextures: ["homestead_core_mid0", "homestead_core_mid1", "homestead_core_mid2", "homestead_core_mid3"],
           animationInterval: 250
         }], [0, 0, 0, 0, 0, 0], [3, 10, 12]),
-        "_Homestead Core Top": gr(["homestead_core_crown", "homestead_core_cap"], [0, 0, 1, 0, 0, 0], [4, 12, 14]),
-        ...(0, Vr.H)("Burner Drill", "burnerDrill", "burner_drill", Vr.B, Vr.b),
-        ...(0, Vr.H)("Crusher", "crusher", "crusher", Vr.B),
-        ...(0, Vr.H)("Smelter", "smelter", "smelter", Vr.B),
-        ...(0, Vr.H)("Generator", "generator", "generator", Vr.B, Vr.q),
-        ...(0, Vr.H)("Press", "press", "press", Vr.d),
-        ...(0, Vr.H)("Wire Mill", "wireMill", "wire_mill", Vr.d),
-        ...(0, Vr.H)("Alloy Kiln", "alloyKiln", "alloy_kiln", Vr.B),
-        ...(0, Vr.H)("Electric Drill", "electricDrill", "electric_drill", Vr.d, Vr.l),
-        ...(0, Vr.H)("Assembler", "autoBench", "auto_bench", Vr.d),
-        ...(0, Vr.F)("Tree Cutter", "treeCutter", "tree_cutter", Vr.y),
-        ...(0, Vr.H)("Tree Cutter", "treeCutter", "tree_cutter", Vr.B, Vr.y),
-        ...Sr("Voltite Deposit", "voltiteDeposit", "voltite_deposit", [2, 6, 6]),
-        ...(0, Vr.F)("Volt Engine", "voltEngine", "volt_engine", Vr.q),
-        ...(0, Vr.H)("Volt Engine", "voltEngine", "volt_engine", [2, 6, 8], Vr.q),
-        ...(0, Vr.F)("Deep Drill", "deepDrill", "deep_drill", Vr.i),
-        ...(0, Vr.H)("Deep Drill", "deepDrill", "deep_drill", [6, 4, 2], Vr.i),
-        ...(0, Vr.F)("Shatter Mill", "shatterMill", "shatter_mill"),
-        ...(0, Vr.H)("Shatter Mill", "shatterMill", "shatter_mill", [6, 4, 2]),
-        ...(0, Vr.F)("Sky Tap", "skyTap", "sky_tap", Vr.u),
-        ...(0, Vr.H)("Sky Tap", "skyTap", "sky_tap", [4, 6, 8], Vr.u),
-        ...(0, xr.k)("Fast Belt", "fastBelt", ["fast_belt_top", "fast_belt_slab_side", "conveyor_belt_bottom"], xr.c, 1e3 * Zr.i * Zr.z),
-        ...nr("Charging Pad", "chargingPad", "charging_pad"),
-        ...(0, Vr.F)("Crystal Vat", "crystalVat", "crystal_vat"),
-        ...(0, Vr.H)("Crystal Vat", "crystalVat", "crystal_vat", [6, 3, 9]),
+        "_Homestead Core Top": df(["homestead_core_crown", "homestead_core_cap"], [0, 0, 1, 0, 0, 0], [4, 12, 14]),
+        ...(0, Lf.H)("Burner Drill", "burnerDrill", "burner_drill", Lf.C, Lf.d),
+        ...(0, Lf.H)("Crusher", "crusher", "crusher", Lf.C),
+        ...(0, Lf.H)("Smelter", "smelter", "smelter", Lf.C),
+        ...(0, Lf.H)("Generator", "generator", "generator", Lf.C, Lf.x),
+        ...(0, Lf.H)("Press", "press", "press", Lf.h),
+        ...(0, Lf.H)("Wire Mill", "wireMill", "wire_mill", Lf.h),
+        ...(0, Lf.H)("Alloy Kiln", "alloyKiln", "alloy_kiln", Lf.C),
+        ...(0, Lf.H)("Electric Drill", "electricDrill", "electric_drill", Lf.h, Lf.r),
+        ...(0, Lf.H)("Assembler", "autoBench", "auto_bench", Lf.h),
+        ...(0, Lf.G)("Tree Cutter", "treeCutter", "tree_cutter", Lf.B),
+        ...(0, Lf.H)("Tree Cutter", "treeCutter", "tree_cutter", Lf.C, Lf.B),
+        ...zf("Voltite Deposit", "voltiteDeposit", "voltite_deposit", [2, 6, 6]),
+        ...(0, Lf.G)("Volt Engine", "voltEngine", "volt_engine", Lf.x),
+        ...(0, Lf.H)("Volt Engine", "voltEngine", "volt_engine", [2, 6, 8], Lf.x),
+        ...(0, Lf.G)("Deep Drill", "deepDrill", "deep_drill", Lf.o),
+        ...(0, Lf.H)("Deep Drill", "deepDrill", "deep_drill", [6, 4, 2], Lf.o),
+        ...(0, Lf.G)("Shatter Mill", "shatterMill", "shatter_mill"),
+        ...(0, Lf.H)("Shatter Mill", "shatterMill", "shatter_mill", [6, 4, 2]),
+        ...(0, Lf.G)("Sky Tap", "skyTap", "sky_tap", Lf.A),
+        ...(0, Lf.H)("Sky Tap", "skyTap", "sky_tap", [4, 6, 8], Lf.A),
+        ...(0, ef.m)("Fast Belt", "fastBelt", ["fast_belt_top", "fast_belt_slab_side", "conveyor_belt_bottom"], ef.c, 1e3 * nf.i * nf.v),
+        ...Df("Charging Pad", "chargingPad", "charging_pad"),
+        ...(0, Lf.G)("Crystal Vat", "crystalVat", "crystal_vat"),
+        ...(0, Lf.H)("Crystal Vat", "crystalVat", "crystal_vat", [6, 3, 9]),
         Starframe: {
           displayName: {
             translationKey: "item:starframe"
@@ -14943,10 +14942,10 @@ export const modules = {
           textureInfo: "starframe",
           harvestType: "rock",
           harvestLevel: 0,
-          RU: [6, 6, 10],
+          Eo: [6, 6, 10],
           showInCreativeInven: !1
         },
-        ...nr("Forge Hopper", "forgeHopper", "forge_hopper", "machine_side"),
+        ...Df("Forge Hopper", "forgeHopper", "forge_hopper", "machine_side"),
         "Comet Ore": {
           displayName: {
             translationKey: "item:cometOre"
@@ -14959,7 +14958,7 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: null,
-          RU: [8, 6, 10],
+          Eo: [8, 6, 10],
           showInCreativeInven: !1
         },
         "Comet Heart": {
@@ -14974,7 +14973,7 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: null,
-          RU: [12, 10, 14],
+          Eo: [12, 10, 14],
           showInCreativeInven: !1
         },
         "_Starframe Spire": {
@@ -14988,18 +14987,18 @@ export const modules = {
           textureInfo: "starframe",
           harvestType: "rock",
           drops: null,
-          RU: [6, 6, 10],
+          Eo: [6, 6, 10],
           showInCreativeInven: !1
         },
-        ...(0, xr.o)("Conveyor Belt", "conveyorBelt", "conveyor_belt", ["conveyor_belt_slab_side", "conveyor_belt_bottom"]),
-        ...(0, xr.o)("Fast Belt", "fastBelt", "fast_belt", ["fast_belt_slab_side", "conveyor_belt_bottom"], 1e3 * Zr.i * Zr.z),
-        ...(0, Vr.F)("Recycler", "recycler", "recycler"),
-        ...(0, Vr.H)("Recycler", "recycler", "recycler", [3, 8, 4]),
-        ...Rr("Belt Lift", "beltLift", "belt_lift"),
-        ...Rr("Belt Drop", "beltDrop", "belt_drop"),
-        ...(0, Vr.F)("Crop Harvester", "cropHarvester", "crop_harvester", Vr.h),
-        ...(0, Vr.H)("Crop Harvester", "cropHarvester", "crop_harvester", Vr.d, Vr.h),
-        ...(0, xr.n)("Belt Tunnel", "beltTunnel"),
+        ...(0, ef.t)("Conveyor Belt", "conveyorBelt", "conveyor_belt", ["conveyor_belt_slab_side", "conveyor_belt_bottom"]),
+        ...(0, ef.t)("Fast Belt", "fastBelt", "fast_belt", ["fast_belt_slab_side", "conveyor_belt_bottom"], 1e3 * nf.i * nf.v),
+        ...(0, Lf.G)("Recycler", "recycler", "recycler"),
+        ...(0, Lf.H)("Recycler", "recycler", "recycler", [3, 8, 4]),
+        ...af("Belt Lift", "beltLift", "belt_lift"),
+        ...af("Belt Drop", "beltDrop", "belt_drop"),
+        ...(0, Lf.G)("Crop Harvester", "cropHarvester", "crop_harvester", Lf.l),
+        ...(0, Lf.H)("Crop Harvester", "cropHarvester", "crop_harvester", Lf.h, Lf.l),
+        ...(0, ef.q)("Belt Tunnel", "beltTunnel"),
         "Pure Copper Ore": {
           displayName: {
             translationKey: "item:pureCopperOre"
@@ -15008,15 +15007,15 @@ export const modules = {
           textureInfo: "pure_copper_ore",
           harvestType: "rock",
           drops: "Raw Copper",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Copper Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": mr.p
+            "Golem Pickaxe": bf.t
           },
-          RU: [6, 6, 6],
+          Eo: [6, 6, 6],
           showInCreativeInven: !1
         },
         "Pure Voltite Ore": {
@@ -15028,41 +15027,41 @@ export const modules = {
           harvestType: "rock",
           harvestLevel: 3,
           drops: "Raw Voltite",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Voltite Ore"
           },
           specialToolBonusDrops: {
-            "Golem Pickaxe": mr.p
+            "Golem Pickaxe": bf.t
           },
-          RU: [2, 6, 6],
+          Eo: [2, 6, 6],
           showInCreativeInven: !1
         }
       }
     }
 
-    function Rr(rr, Wr, or) {
-      const mr = {
+    function af(ff, tf, If) {
+      const bf = {
         displayName: {
-          translationKey: `item:${Wr}`
+          translationKey: `item:${tf}`
         },
         description: {
-          translationKey: `item:${Wr}Description`
+          translationKey: `item:${tf}Description`
         },
         ttb: 600,
-        textureInfo: [`${or}_top`, `${or}_side`, "conveyor_belt_bottom"],
+        textureInfo: [`${If}_top`, `${If}_side`, "conveyor_belt_bottom"],
         texturePerSide: [1, 1, 0, 2, 1, 1],
         harvestType: "rock",
         harvestLevel: 0,
         showInCreativeInven: !1
       };
       return {
-        [rr]: mr
+        [ff]: bf
       }
     }
 
-    function gr(rr, Wr, or) {
+    function df(ff, tf, If) {
       return {
         displayName: {
           translationKey: "item:homesteadCore"
@@ -15071,46 +15070,46 @@ export const modules = {
           translationKey: "item:homesteadCoreDescription"
         },
         ttb: 5e11,
-        textureInfo: rr,
-        texturePerSide: Wr,
+        textureInfo: ff,
+        texturePerSide: tf,
         harvestType: "rock",
         drops: null,
         altActionable: !0,
-        RU: or,
+        Eo: If,
         showInCreativeInven: !1
       }
     }
 
-    function Xr(rr, Wr, or) {
-      const mr = {
+    function sf(ff, tf, If) {
+      const bf = {
         displayName: {
-          translationKey: `item:${Wr}`
+          translationKey: `item:${tf}`
         },
         description: {
-          translationKey: `item:${Wr}Description`
+          translationKey: `item:${tf}Description`
         },
         ttb: 3e3,
-        textureInfo: [`${or}_side`, `${or}_top`],
+        textureInfo: [`${If}_side`, `${If}_top`],
         texturePerSide: [0, 0, 1, 1, 0, 0],
         harvestType: "wood",
         altActionable: !0,
         showInCreativeInven: !1
       };
       return {
-        [rr]: mr
+        [ff]: bf
       }
     }
 
-    function nr(rr, Wr, or) {
-      const mr = {
+    function Df(ff, tf, If) {
+      const bf = {
         displayName: {
-          translationKey: `item:${Wr}`
+          translationKey: `item:${tf}`
         },
         description: {
-          translationKey: `item:${Wr}Description`
+          translationKey: `item:${tf}Description`
         },
         ttb: 1500,
-        textureInfo: [`${or}_top`, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : `${or}_side`],
+        textureInfo: [`${If}_top`, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : `${If}_side`],
         texturePerSide: [1, 1, 0, 0, 1, 1],
         harvestType: "rock",
         harvestLevel: 0,
@@ -15118,86 +15117,86 @@ export const modules = {
         showInCreativeInven: !1
       };
       return {
-        [rr]: mr
+        [ff]: bf
       }
     }
 
-    function Sr(rr, Wr, or, mr) {
-      const xr = {
+    function zf(ff, tf, If, bf) {
+      const ef = {
         displayName: {
-          translationKey: `item:${Wr}`
+          translationKey: `item:${tf}`
         },
         description: {
-          translationKey: `item:${Wr}Description`
+          translationKey: `item:${tf}Description`
         },
         ttb: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 6e3,
-        textureInfo: or,
+        textureInfo: If,
         harvestType: "rock",
         harvestLevel: 0,
         drops: null,
         showInCreativeInven: !1,
-        ...mr ? {
-          RU: mr
+        ...bf ? {
+          Eo: bf
         } : {}
       };
       return {
-        [rr]: xr
+        [ff]: ef
       }
     }
   },
-  11911: (rr, Wr, or) => {
-    or.d(Wr, {
-      B: () => dr,
-      F: () => Kr,
-      H: () => Lr,
-      b: () => gr,
-      d: () => Rr,
-      h: () => Er,
-      i: () => nr,
-      l: () => Xr,
-      o: () => xr,
-      q: () => Nr,
-      u: () => Br,
-      y: () => Sr
+  11906: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => Xf,
+      B: () => zf,
+      C: () => Ef,
+      G: () => rf,
+      H: () => Tf,
+      d: () => df,
+      h: () => af,
+      l: () => uf,
+      o: () => Df,
+      r: () => sf,
+      v: () => ef,
+      x: () => of
     });
-    var mr = or(11863);
-    const xr = [
+    var bf = If(11860);
+    const ef = [
         [1, 1, 2, 6, 0, 7],
         [0, 7, 3, 6, 1, 1],
         [1, 1, 4, 6, 7, 0],
         [7, 0, 5, 6, 1, 1]
       ],
-      Vr = [
+      Lf = [
         [1, 8, 2, 6, 0, 7],
         [0, 7, 3, 6, 8, 1],
         [8, 1, 4, 6, 7, 0],
         [7, 0, 5, 6, 1, 8]
       ],
-      Zr = [0, 0, 1, 2, 0, 0],
-      dr = [9, 6, 3],
-      Rr = [3, 7, 9],
-      gr = {
+      nf = [0, 0, 1, 2, 0, 0],
+      Ef = [9, 6, 3],
+      af = [3, 7, 9],
+      df = {
         underside: "burner_drill_bottom"
       },
-      Xr = {
+      sf = {
         underside: "electric_drill_bottom"
       },
-      nr = {
+      Df = {
         underside: "deep_drill_bottom"
       },
-      Sr = {
+      zf = {
         backRuns: !0
       },
-      Er = {
+      uf = {
         backRuns: !0
       },
-      Br = {
+      Xf = {
         underside: "sky_tap_bottom"
       },
-      Nr = {
+      of = {
         uniform: !0
       },
-      Ur = {
+      Cf = {
         burner_drill_side: {
           animationInterval: 200
         },
@@ -15256,48 +15255,48 @@ export const modules = {
         }
       };
 
-    function zr(rr) {
+    function wf(ff) {
       return {
-        animTextures: [0, 1, 2, 3].map((Wr => `${rr}_running${Wr}`)),
+        animTextures: [0, 1, 2, 3].map((tf => `${ff}_running${tf}`)),
         animationInterval: 250,
-        ...Ur[rr]
+        ...Cf[ff]
       }
     }
 
-    function Dr(rr, Wr, or) {
-      var mr, dr;
-      const Rr = or ? zr(`${rr}_side`) : `${rr}_side`,
-        gr = null !== (mr = Wr.underside) && void 0 !== mr ? mr : "machine_side";
-      if (Wr.uniform) return {
-        textureInfo: [Rr, `${rr}_top`, gr],
-        faces: [Zr, Zr, Zr, Zr]
+    function Uf(ff, tf, If) {
+      var bf, Ef;
+      const af = If ? wf(`${ff}_side`) : `${ff}_side`,
+        df = null !== (bf = tf.underside) && void 0 !== bf ? bf : "machine_side";
+      if (tf.uniform) return {
+        textureInfo: [af, `${ff}_top`, df],
+        faces: [nf, nf, nf, nf]
       };
-      const Xr = or && Wr.backRuns ? zr(`${rr}_back`) : `${rr}_back`,
-        nr = [1, 2, 3, 4].map((Wr => `${rr}_top[rot[${Wr}`)),
-        Sr = [null !== (dr = Wr.front) && void 0 !== dr ? dr : `${rr}_front`, Rr, ...nr, gr, Xr];
-      if (Wr.mirroredSides) {
-        const Wr = or ? zr(`${rr}_side_flip`) : `${rr}_side_flip`;
+      const sf = If && tf.backRuns ? wf(`${ff}_back`) : `${ff}_back`,
+        Df = [1, 2, 3, 4].map((tf => `${ff}_top[rot[${tf}`)),
+        zf = [null !== (Ef = tf.front) && void 0 !== Ef ? Ef : `${ff}_front`, af, ...Df, df, sf];
+      if (tf.mirroredSides) {
+        const tf = If ? wf(`${ff}_side_flip`) : `${ff}_side_flip`;
         return {
-          textureInfo: [...Sr, Wr],
-          faces: Vr
+          textureInfo: [...zf, tf],
+          faces: Lf
         }
       }
       return {
-        textureInfo: Sr,
-        faces: xr
+        textureInfo: zf,
+        faces: ef
       }
     }
 
-    function pr(rr, Wr) {
+    function Jf(ff, tf) {
       return {
         displayName: {
-          translationKey: `item:${rr}`
+          translationKey: `item:${ff}`
         },
         description: {
-          translationKey: `item:${rr}Description`
+          translationKey: `item:${ff}Description`
         },
         ttb: 1500,
-        textureInfo: Wr,
+        textureInfo: tf,
         harvestType: "rock",
         harvestLevel: 0,
         altActionable: !0,
@@ -15305,92 +15304,92 @@ export const modules = {
       }
     }
 
-    function Kr(rr, Wr, or) {
-      let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function rf(ff, tf, If) {
+      let ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        textureInfo: Vr,
-        faces: Zr
-      } = Dr(or, xr, !1);
-      return (0, mr.Lb)(rr, {
-        ...pr(Wr, Vr),
-        rootMetaDesc: `${rr}|meta|rot1`
-      }, Zr)
+        textureInfo: Lf,
+        faces: nf
+      } = Uf(If, ef, !1);
+      return (0, bf.Nb)(ff, {
+        ...Jf(tf, Lf),
+        rootMetaDesc: `${ff}|meta|rot1`
+      }, nf)
     }
 
-    function Lr(rr, Wr, or, mr) {
-      let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+    function Tf(ff, tf, If, bf) {
+      let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
       const {
-        textureInfo: Vr,
-        faces: Zr
-      } = Dr(or, xr, !0), dr = {};
-      return Zr.forEach(((or, xr) => {
-        dr[`${rr}|meta|rot${xr+1}|Running`] = {
-          ...pr(Wr, Vr),
-          texturePerSide: or,
-          RU: mr
+        textureInfo: Lf,
+        faces: nf
+      } = Uf(If, ef, !0), Ef = {};
+      return nf.forEach(((If, ef) => {
+        Ef[`${ff}|meta|rot${ef+1}|Running`] = {
+          ...Jf(tf, Lf),
+          texturePerSide: If,
+          Eo: bf
         }
-      })), dr
+      })), Ef
     }
   },
-  11934: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => nr,
-      f: () => Xr,
-      g: () => Dr,
-      h: () => Sr,
-      k: () => Ur,
-      m: () => pr,
-      q: () => gW
+  11925: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Df,
+      h: () => sf,
+      l: () => Uf,
+      n: () => zf,
+      p: () => Cf,
+      s: () => Jf,
+      t: () => Dt
     });
-    var mr = or(11863),
-      xr = or(11851),
-      Vr = or(11856),
-      Zr = or(11911),
-      dr = or(11920);
-    const Rr = {
+    var bf = If(11860),
+      ef = If(11854),
+      Lf = If(11856),
+      nf = If(11906),
+      Ef = If(11912);
+    const af = {
       uniform: !0,
       underside: "pump_bottom"
     };
 
-    function gr(rr) {
+    function df(ff) {
       return {
         front: "output",
-        underside: `${rr}_bottom`,
+        underside: `${ff}_bottom`,
         mirroredSides: !0,
         backRuns: !0
       }
     }
-    const Xr = "Fluid Pipe",
-      nr = "Coolant Pipe";
+    const sf = "Fluid Pipe",
+      Df = "Coolant Pipe";
 
-    function Sr(rr) {
-      return rr === Xr || rr === nr
+    function zf(ff) {
+      return ff === sf || ff === Df
     }
-    const Er = "Full",
-      Br = 2,
-      Nr = 350;
+    const uf = "Full",
+      Xf = 2,
+      of = 350;
 
-    function Ur(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const mr = "cryo" === rr ? nr : Xr;
-      return or || 0 !== Wr ? `${mr}|meta|conn|${Kr(Wr)}${or?`|${Er}`:""}` : mr
+    function Cf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const bf = "cryo" === ff ? Df : sf;
+      return If || 0 !== tf ? `${bf}|meta|conn|${rf(tf)}${If?`|${uf}`:""}` : bf
     }
-    const zr = "Fluid Tank",
-      Dr = 4;
+    const wf = "Fluid Tank",
+      Uf = 4;
 
-    function pr(rr) {
-      return 0 === rr ? zr : `${zr}|meta|rot1|Fill${rr}`
-    }
-
-    function Kr(rr) {
-      const Wr = mr.h.filter(((Wr, or) => rr >> or & 1));
-      return Wr.length ? Wr.join("_") : "none"
+    function Jf(ff) {
+      return 0 === ff ? wf : `${wf}|meta|rot1|Fill${ff}`
     }
 
-    function Lr(rr, Wr, or, mr) {
-      const xr = {
+    function rf(ff) {
+      const tf = bf.f.filter(((tf, If) => ff >> If & 1));
+      return tf.length ? tf.join("_") : "none"
+    }
+
+    function Tf(ff, tf, If, bf) {
+      const ef = {
           displayName: {
-            translationKey: `item:${or}`
+            translationKey: `item:${If}`
           },
           description: {
             translationKey: "item:fluidPipeDescription"
@@ -15405,50 +15404,50 @@ export const modules = {
           modelScale: 8,
           particlesIgnoreBlack: !0
         },
-        Vr = {};
-      for (let Zr = 0; Zr < 64; Zr++) {
-        const or = Ur(rr, Zr, Wr);
-        Vr[or] = {
-          ...xr,
-          blockModel: `${mr}_${Kr(Zr)}`,
-          ...Sr(or) ? {
-            rootMetaDesc: `${or}|meta|conn|none`
+        Lf = {};
+      for (let nf = 0; nf < 64; nf++) {
+        const If = Cf(ff, nf, tf);
+        Lf[If] = {
+          ...ef,
+          blockModel: `${bf}_${rf(nf)}`,
+          ...zf(If) ? {
+            rootMetaDesc: `${If}|meta|conn|none`
           } : {},
-          ..."cryo" === rr ? {
-            drops: Xr
+          ..."cryo" === ff ? {
+            drops: sf
           } : {},
-          ...Wr ? {
+          ...tf ? {
             customModelInfo: {
               textureAnimation: {
-                frames: Br,
-                animationInterval: Nr
+                frames: Xf,
+                animationInterval: of
               }
             }
           } : {}
         }
       }
-      return Vr
+      return Lf
     }
-    const lr = 300;
+    const Of = 300;
 
-    function Qr() {
-      const rr = {};
-      for (let Wr = 1; Wr <= Dr; Wr++) {
-        const or = br(`fluid_tank_fill${Wr}`, 4, "_", lr),
-          mr = Wr === Dr;
-        rr[pr(Wr)] = er("fluidTank", [or.animTextures[0], or, ...mr ? [] : ["fluid_tank"]], {
-          ...vr,
-          texturePerSide: mr ? [1, 1, 1, 1, 1, 1] : [1, 1, 2, 1, 1, 1]
+    function kf() {
+      const ff = {};
+      for (let tf = 1; tf <= Uf; tf++) {
+        const If = Pf(`fluid_tank_fill${tf}`, 4, "_", Of),
+          bf = tf === Uf;
+        ff[Jf(tf)] = hf("fluidTank", [If.animTextures[0], If, ...bf ? [] : ["fluid_tank"]], {
+          ...Nf,
+          texturePerSide: bf ? [1, 1, 1, 1, 1, 1] : [1, 1, 2, 1, 1, 1]
         })
       }
-      return rr
+      return ff
     }
-    const Fr = Zr.o.map((rr => rr.map((rr => 0 === rr ? 0 : 1))));
-    const ar = [0, 0, 0, 0, 0, 0],
-      Cr = [1, 1, 1, 1, 1, 1],
-      Ar = ["reactor_base", "reactor_base_top"],
-      fr = [0, 0, 1, 1, 0, 0],
-      wr = {
+    const Kf = nf.v.map((ff => ff.map((ff => 0 === ff ? 0 : 1))));
+    const lf = [0, 0, 0, 0, 0, 0],
+      Bf = [1, 1, 1, 1, 1, 1],
+      Qf = ["reactor_base", "reactor_base_top"],
+      Yf = [0, 0, 1, 1, 0, 0],
+      Af = {
         Calm: {
           texture: "reactor_controller_green",
           ms: 800,
@@ -15470,332 +15469,332 @@ export const modules = {
           light: [13, 1, 1]
         }
       },
-      Or = "reactor_frame",
-      kr = 4,
-      hr = 4,
-      cr = 400;
+      Sf = "reactor_frame",
+      Vf = 4,
+      jf = 4,
+      Rf = 400;
 
-    function br(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4,
-        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "_running",
-        mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 250;
+    function Pf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4,
+        If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "_running",
+        bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 250;
       return {
         animTextures: Array.from({
-          length: Wr
-        }, ((Wr, mr) => `${rr}${or}${mr}`)),
-        animationInterval: mr
+          length: tf
+        }, ((tf, bf) => `${ff}${If}${bf}`)),
+        animationInterval: bf
       }
     }
 
-    function Gr(rr, Wr) {
-      return [`${rr}0`, br(rr, Wr, "")]
+    function yf(ff, tf) {
+      return [`${ff}0`, Pf(ff, tf, "")]
     }
 
-    function tr(rr) {
-      return [1, 2, 3, 4].map((Wr => `${rr}[rot[${Wr}`))
+    function mf(ff) {
+      return [1, 2, 3, 4].map((tf => `${ff}[rot[${tf}`))
     }
 
-    function er(rr, Wr) {
+    function hf(ff, tf) {
       return {
         displayName: {
-          translationKey: `item:${rr}`
+          translationKey: `item:${ff}`
         },
         description: {
-          translationKey: `item:${rr}Description`
+          translationKey: `item:${ff}Description`
         },
         ttb: 1500,
-        textureInfo: Wr,
+        textureInfo: tf,
         harvestType: "rock",
         harvestLevel: 0,
         showInCreativeInven: !1,
         ...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}
       }
     }
-    const Ir = {
+    const vf = {
         transTex: !0,
         soundType: {
           break: "glass",
           place: "stone"
         }
       },
-      vr = {
-        ...Ir,
+      Nf = {
+        ...vf,
         altActionable: !0
       },
-      Mr = {
+      Gf = {
         ttb: 5e11,
         drops: null
       };
 
-    function Jr(rr, Wr, or, mr) {
+    function Zf(ff, tf, If, bf) {
       return {
-        [rr]: Wr,
-        [`${rr}|meta|rot1|${or}`]: {
-          ...Wr,
-          ...mr
+        [ff]: tf,
+        [`${ff}|meta|rot1|${If}`]: {
+          ...tf,
+          ...bf
         }
       }
     }
 
-    function qr(rr, Wr, or) {
-      return (0, mr.Lb)(rr, {
-        ...Wr,
-        rootMetaDesc: `${rr}|meta|rot1`
-      }, or)
+    function xf(ff, tf, If) {
+      return (0, bf.Nb)(ff, {
+        ...tf,
+        rootMetaDesc: `${ff}|meta|rot1`
+      }, If)
     }
 
-    function Hr(rr, Wr, or, mr) {
-      const xr = {};
-      return mr.forEach(((mr, Vr) => {
-        xr[`${rr}|meta|rot${Vr+1}|${Wr}`] = {
-          ...or,
-          texturePerSide: mr
+    function Mf(ff, tf, If, bf) {
+      const ef = {};
+      return bf.forEach(((bf, Lf) => {
+        ef[`${ff}|meta|rot${Lf+1}|${tf}`] = {
+          ...If,
+          texturePerSide: bf
         }
-      })), xr
+      })), ef
     }
 
-    function ur(rr, Wr, or, mr) {
-      const xr = {};
-      for (let Zr = 1; Zr <= 4; Zr++) xr[`${rr}|meta|rot${Zr}|${or}`] = {
-        ...(0, Vr.i)(Wr, mr),
-        texturePerSide: Vr.c,
-        surfaceVelocity: (0, Vr.p)(Zr, Vr.f),
-        drops: rr
+    function Wf(ff, tf, If, bf) {
+      const ef = {};
+      for (let nf = 1; nf <= 4; nf++) ef[`${ff}|meta|rot${nf}|${If}`] = {
+        ...(0, Lf.i)(tf, bf),
+        texturePerSide: Lf.c,
+        surfaceVelocity: (0, Lf.x)(nf, Lf.e),
+        drops: ff
       };
-      return xr
+      return ef
     }
 
-    function Tr() {
-      const rr = "Reactor Controller",
-        Wr = [ar, ar, ar, ar],
-        or = (rr, Wr) => er("reactorFrame", [rr], {
+    function qf() {
+      const ff = "Reactor Controller",
+        tf = [lf, lf, lf, lf],
+        If = (ff, tf) => hf("reactorFrame", [ff], {
           drops: "Reactor Frame",
-          ...Wr ? {
-            RU: Wr
+          ...tf ? {
+            Eo: tf
           } : {}
         });
-      let mr = qr(rr, or(Or), Wr);
-      for (const [xr, Vr] of Object.entries(wr)) {
-        const Zr = {
-          animTextures: [`${Vr.texture}0`, `${Vr.texture}1`],
-          animationInterval: Vr.ms
+      let bf = xf(ff, If(Sf), tf);
+      for (const [ef, Lf] of Object.entries(Af)) {
+        const nf = {
+          animTextures: [`${Lf.texture}0`, `${Lf.texture}1`],
+          animationInterval: Lf.ms
         };
-        mr = {
-          ...mr,
-          ...Hr(rr, xr, or(Zr, Vr.light), Wr)
+        bf = {
+          ...bf,
+          ...Mf(ff, ef, If(nf, Lf.light), tf)
         }
       }
-      return mr
+      return bf
     }
 
-    function Yr() {
-      const rr = "Battery Controller",
-        Wr = er("batteryController", ["battery_controller_front", "battery_casing"], {
+    function gf() {
+      const ff = "Battery Controller",
+        tf = hf("batteryController", ["battery_controller_front", "battery_casing"], {
           altActionable: !0
         }),
-        or = er("batteryController", [br("battery_controller_front"), "battery_casing"], {
+        If = hf("batteryController", [Pf("battery_controller_front"), "battery_casing"], {
           altActionable: !0,
-          RU: Zr.d
+          Eo: nf.h
         });
       return {
-        ...qr(rr, Wr, Fr),
-        ...Hr(rr, "Running", or, Fr)
+        ...xf(ff, tf, Kf),
+        ...Mf(ff, "Running", If, Kf)
       }
     }
-    const sr = "collider_side_off",
-      yr = 16,
-      ir = 200,
-      Pr = [...tr("collider_top"), "collider_bottom"],
-      jr = "collider_top[rot[1",
-      rW = [0, 0, 1, 2, 0, 0];
+    const pf = "collider_side_off",
+      Ff = 16,
+      Hf = 200,
+      ft = [...mf("collider_top"), "collider_bottom"],
+      tt = "collider_top[rot[1",
+      It = [0, 0, 1, 2, 0, 0];
 
-    function WW(rr) {
-      return rr ? br("collider_side", yr, "_running", ir) : sr
+    function bt(ff) {
+      return ff ? Pf("collider_side", Ff, "_running", Hf) : pf
     }
 
-    function oW(rr) {
-      const Wr = WW(rr);
-      return ["output", Wr, ...Pr, Wr]
+    function et(ff) {
+      const tf = bt(ff);
+      return ["output", tf, ...ft, tf]
     }
 
-    function mW(rr) {
-      return rr ? {
-        textureInfo: [sr, WW(!0), jr, "collider_bottom"],
+    function Lt(ff) {
+      return ff ? {
+        textureInfo: [pf, bt(!0), tt, "collider_bottom"],
         texturePerSide: [1, 1, 2, 3, 1, 1]
       } : {
-        textureInfo: [sr, jr, "collider_bottom"],
-        texturePerSide: rW
+        textureInfo: [pf, tt, "collider_bottom"],
+        texturePerSide: It
       }
     }
 
-    function xW() {
-      const rr = mW(!1),
-        Wr = [rr.texturePerSide, rr.texturePerSide, rr.texturePerSide, rr.texturePerSide];
+    function nt() {
+      const ff = Lt(!1),
+        tf = [ff.texturePerSide, ff.texturePerSide, ff.texturePerSide, ff.texturePerSide];
       return {
-        ...qr("Collider", er("collider", oW(!1), {
+        ...xf("Collider", hf("collider", et(!1), {
           altActionable: !0,
           drops: null
-        }), Zr.o),
-        ...qr("_Collider Focus", er("collider", rr.textureInfo, {
+        }), nf.v),
+        ...xf("_Collider Focus", hf("collider", ff.textureInfo, {
           altActionable: !0,
           drops: null
-        }), Wr),
-        ...qr("_Collider Output", er("collider", rr.textureInfo, {
+        }), tf),
+        ...xf("_Collider Output", hf("collider", ff.textureInfo, {
           altActionable: !0,
           drops: null
-        }), Wr)
+        }), tf)
       }
     }
-    const VW = ["laser_front", "laser_side", ...Array(4).fill("laser_side"), "laser_side", "laser_back"];
+    const Et = ["laser_front", "laser_side", ...Array(4).fill("laser_side"), "laser_side", "laser_back"];
 
-    function ZW() {
+    function dt() {
       const {
-        textureInfo: rr,
-        texturePerSide: Wr
-      } = mW(!0);
-      return Hr("_Collider Focus", "Running", er("collider", rr, {
+        textureInfo: ff,
+        texturePerSide: tf
+      } = Lt(!0);
+      return Mf("_Collider Focus", "Running", hf("collider", ff, {
         altActionable: !0,
         drops: null,
-        RU: [8, 3, 8]
-      }), [Wr, Wr, Wr, Wr])
+        Eo: [8, 3, 8]
+      }), [tf, tf, tf, tf])
     }
 
-    function dW() {
-      const rr = "wireless_terminal_top[rot[1";
-      return qr("Wireless Terminal", er("wirelessTerminal", ["wireless_terminal_front", rr, ...tr("wireless_terminal_top"), "wireless_terminal_bottom", rr], {
+    function ct() {
+      const ff = "wireless_terminal_top[rot[1";
+      return xf("Wireless Terminal", hf("wirelessTerminal", ["wireless_terminal_front", ff, ...mf("wireless_terminal_top"), "wireless_terminal_bottom", ff], {
         altActionable: !0,
-        RU: [2, 6, 3]
-      }), Zr.o)
+        Eo: [2, 6, 3]
+      }), nf.v)
     }
 
-    function RW(rr, Wr, or) {
-      return er(rr, Wr, {
-        ttb: or,
+    function st(ff, tf, If) {
+      return hf(ff, tf, {
+        ttb: If,
         harvestLevel: 3,
         drops: null,
-        RU: [6, 10, 2]
+        Eo: [6, 10, 2]
       })
     }
 
-    function gW() {
+    function Dt() {
       return {
-        "Uranium Ore": er("uraniumOre", "uranium_ore", {
+        "Uranium Ore": hf("uraniumOre", "uranium_ore", {
           ttb: 5400,
           harvestLevel: 3,
           drops: "Raw Uranium",
-          RU: [5, 8, 1]
+          Eo: [5, 8, 1]
         }),
-        ...(0, xr.b)("Uranium Deposit", "uraniumDeposit", "uranium_deposit", [5, 8, 1], 36e3),
+        ...(0, ef.c)("Uranium Deposit", "uraniumDeposit", "uranium_deposit", [5, 8, 1], 36e3),
         "Sky Spring": {
-          ...(0, xr.b)("Sky Spring", "skySpring", "stone")["Sky Spring"],
+          ...(0, ef.c)("Sky Spring", "skySpring", "stone")["Sky Spring"],
           textureInfo: [{
             animTextures: ["sky_spring0", "sky_spring1", "sky_spring2", "sky_spring3"],
             animationInterval: 800
           }, "stone"],
           texturePerSide: [1, 1, 0, 1, 1, 1]
         },
-        ...(0, xr.i)("Atomic Bench", "atomicBench", "atomic_bench"),
-        ...nW((0, Zr.F)("Pump", "pump", "pump", Rr)),
-        ...nW((0, Zr.H)("Pump", "pump", "pump", Zr.d, Rr)),
-        ...(0, Zr.F)("Condenser", "condenser", "condenser", gr("condenser")),
-        ...(0, Zr.H)("Condenser", "condenser", "condenser", Zr.d, gr("condenser")),
-        ...(0, Zr.F)("Centrifuge", "centrifuge", "centrifuge", gr("centrifuge")),
-        ...(0, Zr.H)("Centrifuge", "centrifuge", "centrifuge", [6, 9, 2], gr("centrifuge")),
-        ...(0, Zr.F)("Synthesizer", "synthesizer", "synthesizer", gr("synthesizer")),
-        ...(0, Zr.H)("Synthesizer", "synthesizer", "synthesizer", [3, 8, 3], gr("synthesizer")),
-        ...(0, Zr.F)("Mob Farm", "mobFarm", "mob_farm"),
-        ...(0, Zr.H)("Mob Farm", "mobFarm", "mob_farm", Zr.B),
-        "Fluid Tank": er("fluidTank", "fluid_tank", vr),
-        ...Tr(),
-        "Reactor Frame": er("reactorFrame", "reactor_frame"),
-        "Reactor Casing": er("reactorCasing", "reactor_casing"),
-        "Reactor Glass": er("reactorGlass", "reactor_glass", Ir),
-        ...Jr("Reactor Port", er("reactorPort", "fuel_port"), "Water", {
+        ...(0, ef.l)("Atomic Bench", "atomicBench", "atomic_bench"),
+        ...ut((0, nf.G)("Pump", "pump", "pump", af)),
+        ...ut((0, nf.H)("Pump", "pump", "pump", nf.h, af)),
+        ...(0, nf.G)("Condenser", "condenser", "condenser", df("condenser")),
+        ...(0, nf.H)("Condenser", "condenser", "condenser", nf.h, df("condenser")),
+        ...(0, nf.G)("Centrifuge", "centrifuge", "centrifuge", df("centrifuge")),
+        ...(0, nf.H)("Centrifuge", "centrifuge", "centrifuge", [6, 9, 2], df("centrifuge")),
+        ...(0, nf.G)("Synthesizer", "synthesizer", "synthesizer", df("synthesizer")),
+        ...(0, nf.H)("Synthesizer", "synthesizer", "synthesizer", [3, 8, 3], df("synthesizer")),
+        ...(0, nf.G)("Mob Farm", "mobFarm", "mob_farm"),
+        ...(0, nf.H)("Mob Farm", "mobFarm", "mob_farm", nf.C),
+        "Fluid Tank": hf("fluidTank", "fluid_tank", Nf),
+        ...qf(),
+        "Reactor Frame": hf("reactorFrame", "reactor_frame"),
+        "Reactor Casing": hf("reactorCasing", "reactor_casing"),
+        "Reactor Glass": hf("reactorGlass", "reactor_glass", vf),
+        ...Zf("Reactor Port", hf("reactorPort", "fuel_port"), "Water", {
           textureInfo: "water_port"
         }),
-        "Reactor Port|meta|rot1|Waste": er("reactorPort", "output"),
-        ...Jr("Fuel Rod", er("fuelRod", "fuel_rod0"), "Running", {
-          textureInfo: Gr("fuel_rod", kr),
-          texturePerSide: Cr,
-          RU: [5, 9, 2]
+        "Reactor Port|meta|rot1|Waste": hf("reactorPort", "output"),
+        ...Zf("Fuel Rod", hf("fuelRod", "fuel_rod0"), "Running", {
+          textureInfo: yf("fuel_rod", Vf),
+          texturePerSide: Bf,
+          Eo: [5, 9, 2]
         }),
-        "Graphite Block": er("graphiteBlock", "graphite_block"),
-        ...Jr("Coolant Channel", er("coolantChannel", "coolant_channel0"), "Running", {
-          textureInfo: Gr("coolant_channel", hr),
-          texturePerSide: Cr
+        "Graphite Block": hf("graphiteBlock", "graphite_block"),
+        ...Zf("Coolant Channel", hf("coolantChannel", "coolant_channel0"), "Running", {
+          textureInfo: yf("coolant_channel", jf),
+          texturePerSide: Bf
         }),
-        "Reactor Slag": er("reactorSlag", "reactor_slag", {
+        "Reactor Slag": hf("reactorSlag", "reactor_slag", {
           drops: null,
-          RU: [3, 5, 1]
+          Eo: [3, 5, 1]
         }),
-        "Atomic Bomb": XW("atomicBomb", "atomic_bomb"),
-        ...Yr(),
-        "Battery Casing": er("batteryCasing", "battery_casing"),
-        ...Jr("Battery Cell", er("batteryCell", ["battery_cell", "battery_cell_top", "battery_cell_bottom"], {
+        "Atomic Bomb": zt("atomicBomb", "atomic_bomb"),
+        ...gf(),
+        "Battery Casing": hf("batteryCasing", "battery_casing"),
+        ...Zf("Battery Cell", hf("batteryCell", ["battery_cell", "battery_cell_top", "battery_cell_bottom"], {
           texturePerSide: [0, 0, 1, 2, 0, 0]
         }), "Running", {
-          textureInfo: ["battery_cell", br("battery_cell", 4, "_running", cr), "battery_cell_top", "battery_cell_bottom"],
+          textureInfo: ["battery_cell", Pf("battery_cell", 4, "_running", Rf), "battery_cell_top", "battery_cell_bottom"],
           texturePerSide: [1, 1, 2, 3, 1, 1],
-          RU: Zr.d
+          Eo: nf.h
         }),
-        ...xW(),
-        ...qr("Laser", er("laser", VW, {
+        ...nt(),
+        ...xf("Laser", hf("laser", Et, {
           altActionable: !0
-        }), Zr.o),
-        ...dW(),
-        ...(0, xr.e)("Dense Silo", "denseSilo", "dense_silo"),
-        ...(0, Vr.k)("Express Belt", "expressBelt", ["express_belt_top", "express_belt_slab_side", "conveyor_belt_bottom"], Vr.c, 1e3 * dr.i * dr.w),
-        ...(0, Vr.o)("Express Belt", "expressBelt", "express_belt", ["express_belt_slab_side", "conveyor_belt_bottom"], 1e3 * dr.i * dr.w),
-        ...(0, Vr.k)("Fast Loader", "fastLoader", ["fast_loader_top", "fast_belt_slab_side", "conveyor_belt_bottom", "fast_loader_slab_front"], [1, 1, 0, 2, 3, 1]),
-        ...ur("Splitter", "splitter", "leftFront", ["splitter_top_left_front", "splitter_slab_side", "conveyor_belt_bottom"]),
-        ...ur("Splitter", "splitter", "frontRight", ["splitter_top_front_right", "splitter_slab_side", "conveyor_belt_bottom"]),
-        ...ur("Sorting Gate", "sortingGate", "right", ["sorting_gate_top_right", "sorting_gate_slab_side", "conveyor_belt_bottom"]),
-        "Uranium Glass": er("uraniumGlass", "uranium_glass", {
-          ...Ir,
+        }), nf.v),
+        ...ct(),
+        ...(0, ef.f)("Dense Silo", "denseSilo", "dense_silo"),
+        ...(0, Lf.m)("Express Belt", "expressBelt", ["express_belt_top", "express_belt_slab_side", "conveyor_belt_bottom"], Lf.c, 1e3 * Ef.i * Ef.u),
+        ...(0, Lf.t)("Express Belt", "expressBelt", "express_belt", ["express_belt_slab_side", "conveyor_belt_bottom"], 1e3 * Ef.i * Ef.u),
+        ...(0, Lf.m)("Fast Loader", "fastLoader", ["fast_loader_top", "fast_belt_slab_side", "conveyor_belt_bottom", "fast_loader_slab_front"], [1, 1, 0, 2, 3, 1]),
+        ...Wf("Splitter", "splitter", "leftFront", ["splitter_top_left_front", "splitter_slab_side", "conveyor_belt_bottom"]),
+        ...Wf("Splitter", "splitter", "frontRight", ["splitter_top_front_right", "splitter_slab_side", "conveyor_belt_bottom"]),
+        ...Wf("Sorting Gate", "sortingGate", "right", ["sorting_gate_top_right", "sorting_gate_slab_side", "conveyor_belt_bottom"]),
+        "Uranium Glass": hf("uraniumGlass", "uranium_glass", {
+          ...vf,
           harvestType: "wood",
           ttb: 450,
-          RU: [4, 7, 1]
+          Eo: [4, 7, 1]
         }),
-        "Glow Lamp": er("glowLamp", "glow_lamp", {
+        "Glow Lamp": hf("glowLamp", "glow_lamp", {
           harvestType: "wood",
           ttb: 450,
-          RU: [8, 12, 13]
+          Eo: [8, 12, 13]
         }),
-        "_Jetpack Back": er("jetChestplate", "jetpack_back", Mr),
-        "_Atomic Spire": er("atomicSpire", "atomic_spire", {
-          ...Mr,
-          RU: [5, 9, 2]
+        "_Jetpack Back": hf("jetChestplate", "jetpack_back", Gf),
+        "_Atomic Spire": hf("atomicSpire", "atomic_spire", {
+          ...Gf,
+          Eo: [5, 9, 2]
         }),
-        "Isotope Comet Ore": RW("isotopeCometOre", "isotope_comet_ore", 5e3),
-        "Isotope Comet Heart": RW("isotopeCometHeart", "isotope_comet_heart", 18e3),
-        ...Hr("Laser", "Running", er("laser", VW, {
+        "Isotope Comet Ore": st("isotopeCometOre", "isotope_comet_ore", 5e3),
+        "Isotope Comet Heart": st("isotopeCometHeart", "isotope_comet_heart", 18e3),
+        ...Mf("Laser", "Running", hf("laser", Et, {
           altActionable: !0,
-          RU: [9, 3, 9]
-        }), Zr.o),
-        ...ZW(),
-        ...Lr("water", !1, "fluidPipe", "baf2_fluid_pipe"),
-        ...(0, Zr.F)("Coolant Mixer", "coolantMixer", "coolant_mixer", gr("coolant_mixer")),
-        ...(0, Zr.H)("Coolant Mixer", "coolantMixer", "coolant_mixer", Zr.d, gr("coolant_mixer")),
-        ...Lr("cryo", !1, "fluidPipe", "baf2_fluid_pipe"),
-        ...Qr(),
-        ...Lr("water", !0, "waterPipe", "baf2_water_pipe"),
-        ...Lr("cryo", !0, "coolantPipe", "baf2_coolant_pipe"),
-        "Reactor Frame|meta|rot1|Formed": er("reactorFrame", Ar, {
-          texturePerSide: fr
+          Eo: [9, 3, 9]
+        }), nf.v),
+        ...dt(),
+        ...Tf("water", !1, "fluidPipe", "baf2_fluid_pipe"),
+        ...(0, nf.G)("Coolant Mixer", "coolantMixer", "coolant_mixer", df("coolant_mixer")),
+        ...(0, nf.H)("Coolant Mixer", "coolantMixer", "coolant_mixer", nf.h, df("coolant_mixer")),
+        ...Tf("cryo", !1, "fluidPipe", "baf2_fluid_pipe"),
+        ...kf(),
+        ...Tf("water", !0, "waterPipe", "baf2_water_pipe"),
+        ...Tf("cryo", !0, "coolantPipe", "baf2_coolant_pipe"),
+        "Reactor Frame|meta|rot1|Formed": hf("reactorFrame", Qf, {
+          texturePerSide: Yf
         }),
-        "Reactor Glass|meta|rot1|Formed": er("reactorGlass", Ar, {
-          texturePerSide: fr,
-          soundType: Ir.soundType
+        "Reactor Glass|meta|rot1|Formed": hf("reactorGlass", Qf, {
+          texturePerSide: Yf,
+          soundType: vf.soundType
         }),
-        "Reactor Port|meta|rot1|Formed": er("reactorPort", "fuel_port"),
-        "Reactor Port|meta|rot1|Formed|Water": er("reactorPort", "water_port"),
-        "Reactor Port|meta|rot1|Formed|Waste": er("reactorPort", "output"),
-        ...Hr("Collider", "Running", er("collider", oW(!0), {
+        "Reactor Port|meta|rot1|Formed": hf("reactorPort", "fuel_port"),
+        "Reactor Port|meta|rot1|Formed|Water": hf("reactorPort", "water_port"),
+        "Reactor Port|meta|rot1|Formed|Waste": hf("reactorPort", "output"),
+        ...Mf("Collider", "Running", hf("collider", et(!0), {
           altActionable: !0,
           drops: null,
-          RU: [8, 3, 8]
-        }), Zr.o),
-        Scaffolding: er("scaffolding", "scaffolding", {
+          Eo: [8, 3, 8]
+        }), nf.v),
+        Scaffolding: hf("scaffolding", "scaffolding", {
           transTex: !0,
           ttb: 300,
           solid: !1,
@@ -15803,7 +15802,7 @@ export const modules = {
             upForceScalar: 1.05
           }
         }),
-        ...(0, mr.Kb)("Nova Trophy", {
+        ...(0, bf.Lb)("Nova Trophy", {
           displayName: {
             translationKey: "item:novaTrophy"
           },
@@ -15821,66 +15820,66 @@ export const modules = {
             yOffset: -.5
           },
           blockModel: "Nova Trophy",
-          RU: [4, 10, 5]
+          Eo: [4, 10, 5]
         }),
-        "Uranium Block": er("uraniumBlock", "uranium_block", {
+        "Uranium Block": hf("uraniumBlock", "uranium_block", {
           ttb: 3e3,
-          RU: [5, 9, 2]
+          Eo: [5, 9, 2]
         }),
-        "Pure Uranium Ore": er("pureUraniumOre", "pure_uranium_ore", {
+        "Pure Uranium Ore": hf("pureUraniumOre", "pure_uranium_ore", {
           ttb: 48600,
           harvestLevel: 3,
           drops: "Raw Uranium",
-          vg: 9,
+          Rd: 9,
           specialToolDrop: {
             tool: "Moonstone Pickaxe",
             drops: "Pure Uranium Ore"
           },
-          RU: [6, 10, 2]
+          Eo: [6, 10, 2]
         }),
-        "Copper Block": er("copperBlock", "copper_block", {
+        "Copper Block": hf("copperBlock", "copper_block", {
           ttb: 3e3
         }),
-        "Voltite Block": er("voltiteBlock", "voltite_block", {
+        "Voltite Block": hf("voltiteBlock", "voltite_block", {
           ttb: 3e3,
-          RU: [2, 6, 6]
+          Eo: [2, 6, 6]
         }),
-        "Nova Bomb": XW("novaBomb", "nova_bomb")
+        "Nova Bomb": zt("novaBomb", "nova_bomb")
       }
     }
 
-    function XW(rr, Wr) {
-      return er(rr, [`${Wr}_side`, `${Wr}_top`], {
+    function zt(ff, tf) {
+      return hf(ff, [`${tf}_side`, `${tf}_top`], {
         ttb: 50,
         texturePerSide: [0, 0, 1, 0, 0, 0],
         harvestType: "cuttable"
       })
     }
 
-    function nW(rr) {
-      for (const Wr of Object.values(rr)) Wr.drops = "Condenser";
-      return rr
+    function ut(ff) {
+      for (const tf of Object.values(ff)) tf.drops = "Condenser";
+      return ff
     }
   },
-  11954: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr
+  11944: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    var mr = or(11959);
+    var bf = If(11951);
 
-    function xr() {
-      const rr = {};
-      for (const Wr of mr.f) rr[(0, mr.p)(Wr)] = Vr(mr.e.road, "gray_concrete", Wr), rr[(0, mr.m)(Wr)] = Vr(mr.e.line, "white_concrete", Wr);
-      for (const Wr of mr.f) rr[(0, mr.i)(Wr)] = Vr(mr.e.centre, "yellow_concrete", Wr);
-      for (const Wr of mr.d) rr[(0, mr.p)(Wr)] = Vr(mr.e.road, "gray_concrete", Wr), rr[(0, mr.m)(Wr)] = Vr(mr.e.line, "white_concrete", Wr), rr[(0, mr.i)(Wr)] = Vr(mr.e.centre, "yellow_concrete", Wr);
-      return rr
+    function ef() {
+      const ff = {};
+      for (const tf of bf.f) ff[(0, bf.k)(tf)] = Lf(bf.e.road, "gray_concrete", tf), ff[(0, bf.h)(tf)] = Lf(bf.e.line, "white_concrete", tf);
+      for (const tf of bf.f) ff[(0, bf.g)(tf)] = Lf(bf.e.centre, "yellow_concrete", tf);
+      for (const tf of bf.c) ff[(0, bf.k)(tf)] = Lf(bf.e.road, "gray_concrete", tf), ff[(0, bf.h)(tf)] = Lf(bf.e.line, "white_concrete", tf), ff[(0, bf.g)(tf)] = Lf(bf.e.centre, "yellow_concrete", tf);
+      return ff
     }
 
-    function Vr(rr, Wr, or) {
+    function Lf(ff, tf, If) {
       return {
-        displayName: rr,
+        displayName: ff,
         ttb: 5e11,
-        textureInfo: Wr,
+        textureInfo: tf,
         harvestType: "rock",
         drops: null,
         showInCreativeInven: !1,
@@ -15888,131 +15887,131 @@ export const modules = {
           break: "glass",
           place: "glass"
         },
-        surfaceVelocity: [0, 0, or]
+        surfaceVelocity: [0, 0, If]
       }
     }
   },
-  11965: (rr, Wr, or) => {
-    function mr(rr) {
-      return `${rr}|meta|single`
+  11960: (ff, tf, If) => {
+    function bf(ff) {
+      return `${ff}|meta|single`
     }
 
-    function xr(rr) {
-      const Wr = {};
-      for (const [or, xr] of Object.entries(rr)) {
-        const rr = {
-          ...xr
+    function ef(ff) {
+      const tf = {};
+      for (const [If, ef] of Object.entries(ff)) {
+        const ff = {
+          ...ef
         };
-        delete rr.connectedTexture, Wr[mr(or)] = rr
+        delete ff.connectedTexture, tf[bf(If)] = ff
       }
-      return Wr
+      return tf
     }
-    or.d(Wr, {
-      b: () => xr,
-      e: () => mr
+    If.d(tf, {
+      d: () => ef,
+      g: () => bf
     })
   },
-  11879: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ur,
-      c: () => Kr,
-      d: () => dr,
-      g: () => Zr,
-      h: () => Dr,
-      k: () => Xr,
-      m: () => Lr,
-      o: () => zr,
-      p: () => pr,
-      t: () => gr,
-      u: () => Rr
+  11869: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Cf,
+      e: () => rf,
+      h: () => Ef,
+      i: () => nf,
+      k: () => Uf,
+      l: () => sf,
+      p: () => Tf,
+      q: () => wf,
+      s: () => Jf,
+      u: () => df,
+      y: () => af
     });
-    var mr = or(11887);
-    const xr = {
+    var bf = If(11878);
+    const ef = {
         root: "Noticeboard",
         blockModelPrefix: "noticeboard_wall",
         faceOffset: -.25
       },
-      Vr = {
+      Lf = {
         root: "Standing Noticeboard",
         blockModelPrefix: "noticeboard_standing",
         faceOffset: .125
       },
-      Zr = [xr, Vr],
-      dr = Zr.map((rr => {
+      nf = [ef, Lf],
+      Ef = nf.map((ff => {
         let {
-          root: Wr
-        } = rr;
-        return Wr
+          root: tf
+        } = ff;
+        return tf
       })),
-      Rr = xr.root,
-      gr = Vr.root,
-      Xr = Rr,
-      nr = ["l", "r", "u", "d"],
-      [Sr, Er, Br, Nr] = nr.map(((rr, Wr) => 1 << Wr)),
-      Ur = Array.from({
-        length: 1 << nr.length
-      }, ((rr, Wr) => Wr)),
-      zr = {
+      af = ef.root,
+      df = Lf.root,
+      sf = af,
+      Df = ["l", "r", "u", "d"],
+      [zf, uf, Xf, of] = Df.map(((ff, tf) => 1 << tf)),
+      Cf = Array.from({
+        length: 1 << Df.length
+      }, ((ff, tf) => tf)),
+      wf = {
         0: "_single",
-        [Sr]: "_horizontal_right",
-        [Er]: "_horizontal_left",
-        [Sr | Er]: "_horizontal",
-        [Br]: "_vertical_bottom",
-        [Nr]: "_vertical_top",
-        [Br | Nr]: "_vertical",
-        [Er | Nr]: "_top_left",
-        [Sr | Nr]: "_top_right",
-        [Er | Br]: "_bottom_left",
-        [Sr | Br]: "_bottom_right",
-        [Sr | Er | Nr]: "_top",
-        [Sr | Er | Br]: "_bottom",
-        [Er | Br | Nr]: "_left",
-        [Sr | Br | Nr]: "_right",
-        [Sr | Er | Br | Nr]: ""
+        [zf]: "_horizontal_right",
+        [uf]: "_horizontal_left",
+        [zf | uf]: "_horizontal",
+        [Xf]: "_vertical_bottom",
+        [of]: "_vertical_top",
+        [Xf | of]: "_vertical",
+        [uf | of]: "_top_left",
+        [zf | of]: "_top_right",
+        [uf | Xf]: "_bottom_left",
+        [zf | Xf]: "_bottom_right",
+        [zf | uf | of]: "_top",
+        [zf | uf | Xf]: "_bottom",
+        [uf | Xf | of]: "_left",
+        [zf | Xf | of]: "_right",
+        [zf | uf | Xf | of]: ""
       },
-      Dr = Object.fromEntries(Object.entries(mr.b).map((rr => {
-        let [Wr, [or, mr]] = rr;
-        return [Wr, [-mr, or]]
+      Uf = Object.fromEntries(Object.entries(bf.e).map((ff => {
+        let [tf, [If, bf]] = ff;
+        return [tf, [-bf, If]]
       }))),
-      pr = Object.fromEntries(Object.entries(mr.b).map((rr => {
-        let [Wr, [or, mr]] = rr;
-        return [Wr, [
-          [or, 0, mr],
-          [-or, 0, -mr],
+      Jf = Object.fromEntries(Object.entries(bf.e).map((ff => {
+        let [tf, [If, bf]] = ff;
+        return [tf, [
+          [If, 0, bf],
+          [-If, 0, -bf],
           [0, 1, 0],
           [0, -1, 0]
         ]]
       })));
 
-    function Kr(rr, Wr, or) {
-      const mr = nr.filter(((rr, Wr) => or & 1 << Wr)).join("");
-      return "" === mr ? 1 === Wr ? rr : `${rr}|meta|rot${Wr}` : `${rr}|meta|rot${Wr}|${mr}`
+    function rf(ff, tf, If) {
+      const bf = Df.filter(((ff, tf) => If & 1 << tf)).join("");
+      return "" === bf ? 1 === tf ? ff : `${ff}|meta|rot${tf}` : `${ff}|meta|rot${tf}|${bf}`
     }
 
-    function Lr(rr) {
-      var Wr;
-      const or = null !== (Wr = rr.split("|")[2]) && void 0 !== Wr ? Wr : "";
-      let mr = 0;
-      return nr.forEach(((rr, Wr) => {
-        or.includes(rr) && (mr |= 1 << Wr)
-      })), mr
+    function Tf(ff) {
+      var tf;
+      const If = null !== (tf = ff.split("|")[2]) && void 0 !== tf ? tf : "";
+      let bf = 0;
+      return Df.forEach(((ff, tf) => {
+        If.includes(ff) && (bf |= 1 << tf)
+      })), bf
     }
   },
-  11899: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      e: () => dr,
-      g: () => Rr,
-      h: () => nr,
-      k: () => Ur,
-      m: () => xr,
-      o: () => Nr,
-      q: () => Er,
-      r: () => Br,
-      t: () => Zr
+  11888: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Lf,
+      d: () => Ef,
+      g: () => af,
+      h: () => Df,
+      i: () => Cf,
+      k: () => ef,
+      n: () => of,
+      r: () => uf,
+      v: () => Xf,
+      y: () => nf
     });
-    var mr = or(11849);
-    const xr = [{
+    var bf = If(11852);
+    const ef = [{
         letter: "n",
         name: "North",
         dx: 0,
@@ -16033,168 +16032,168 @@ export const modules = {
         dx: -1,
         dz: 0
       }],
-      Vr = 52 == or.j ? ["fence"] : null;
+      Lf = 52 == If.j ? ["fence"] : null;
 
-    function Zr(rr) {
-      return Vr.includes(rr.model)
+    function nf(ff) {
+      return Lf.includes(ff.model)
     }
-    const dr = Array.from({
-        length: 1 << xr.length
-      }, ((rr, Wr) => Wr)),
-      Rr = 1 << xr.length,
-      gr = "Stacked";
+    const Ef = Array.from({
+        length: 1 << ef.length
+      }, ((ff, tf) => tf)),
+      af = 1 << ef.length,
+      df = "Stacked";
 
-    function Xr(rr) {
-      return xr.filter(((Wr, or) => rr & 1 << or)).map((rr => {
+    function sf(ff) {
+      return ef.filter(((tf, If) => ff & 1 << If)).map((ff => {
         let {
-          letter: Wr
-        } = rr;
-        return Wr
+          letter: tf
+        } = ff;
+        return tf
       })).join("")
     }
 
-    function nr(rr, Wr) {
-      const or = [Xr(Wr), Wr & Rr ? gr : ""].filter(Boolean);
-      return or.length ? `${rr}|meta|${or.join("|")}` : rr
+    function Df(ff, tf) {
+      const If = [sf(tf), tf & af ? df : ""].filter(Boolean);
+      return If.length ? `${ff}|meta|${If.join("|")}` : ff
     }
 
-    function Sr(rr) {
-      return dr.map((Wr => (0, mr.c)(function(rr, Wr) {
+    function zf(ff) {
+      return Ef.map((tf => (0, bf.b)(function(ff, tf) {
         let {
-          post: or,
-          northArm: mr
-        } = rr;
-        const Vr = [or];
-        let Zr = mr;
-        return xr.forEach(((rr, or) => {
-          Wr & 1 << or && Vr.push(Zr), Zr = function(rr) {
-            let [Wr, or, mr, xr, Vr, Zr] = rr;
-            return [8 - Zr, or, Wr, 8 - mr, Vr, xr]
-          }(Zr)
-        })), Vr
-      }(rr, Wr).map((rr => {
-        let [Wr, or, mr, xr, Vr, Zr] = rr;
+          post: If,
+          northArm: bf
+        } = ff;
+        const Lf = [If];
+        let nf = bf;
+        return ef.forEach(((ff, If) => {
+          tf & 1 << If && Lf.push(nf), nf = function(ff) {
+            let [tf, If, bf, ef, Lf, nf] = ff;
+            return [8 - nf, If, tf, 8 - bf, Lf, ef]
+          }(nf)
+        })), Lf
+      }(ff, tf).map((ff => {
+        let [tf, If, bf, ef, Lf, nf] = ff;
         return [
-          [Wr, or, mr],
-          [xr, Vr, Zr]
+          [tf, If, bf],
+          [ef, Lf, nf]
         ]
       })))))
     }
-    const Er = Sr({
+    const uf = zf({
         post: [3, 0, 3, 5, 8, 5],
         northArm: [3, 0, 0, 5, 8, 3]
       }),
-      Br = Sr({
+      Xf = zf({
         post: [3, 0, 3, 5, 4, 5],
         northArm: [3, 0, 0, 5, 4, 3]
       }),
-      Nr = {
+      of = {
         glb: "Fence",
         postPiece: "Bottom",
         topPiece: "Top"
       };
-    Nr.glb;
+    of.glb;
 
-    function Ur(rr, Wr) {
-      return `${rr}${null===Wr?"Post":xr[Wr].name}`
+    function Cf(ff, tf) {
+      return `${ff}${null===tf?"Post":ef[tf].name}`
     }
   },
-  11907: (rr, Wr, or) => {
-    if (or.d(Wr, {
-        b: () => Zr,
-        d: () => dr,
-        e: () => Vr,
-        h: () => gr,
-        i: () => xr,
-        j: () => Rr
-      }), 52 == or.j) var mr = or(11887);
-    const xr = "Chest",
-      Vr = ["left", "right"];
+  11900: (ff, tf, If) => {
+    if (If.d(tf, {
+        c: () => nf,
+        g: () => Ef,
+        i: () => Lf,
+        k: () => df,
+        l: () => ef,
+        m: () => af
+      }), 52 == If.j) var bf = If(11878);
+    const ef = "Chest",
+      Lf = ["left", "right"];
 
-    function Zr(rr, Wr, or) {
-      return `${rr}|meta|rot${Wr}|${or}`
+    function nf(ff, tf, If) {
+      return `${ff}|meta|rot${tf}|${If}`
     }
 
-    function dr(rr, Wr) {
-      var or;
-      return rr !== xr ? null : null !== (or = Vr.find((rr => Wr.endsWith(`|${rr}`)))) && void 0 !== or ? or : null
+    function Ef(ff, tf) {
+      var If;
+      return ff !== ef ? null : null !== (If = Lf.find((ff => tf.endsWith(`|${ff}`)))) && void 0 !== If ? If : null
     }
-    const Rr = {
+    const af = {
       left: "right",
       right: "left"
     };
 
-    function gr(rr, Wr) {
-      const [or, xr] = mr.b[rr];
-      return "left" === Wr ? [-or, -xr] : [or, xr]
+    function df(ff, tf) {
+      const [If, ef] = bf.e[ff];
+      return "left" === tf ? [-If, -ef] : [If, ef]
     }
   },
-  11903: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Sr,
-      c: () => xr,
-      f: () => Xr,
-      j: () => nr,
-      n: () => Er,
-      q: () => dr,
-      u: () => gr,
-      w: () => Zr,
-      z: () => Vr
+  11897: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => zf,
+      g: () => ef,
+      i: () => sf,
+      k: () => Df,
+      l: () => uf,
+      n: () => Ef,
+      r: () => df,
+      v: () => nf,
+      x: () => Lf
     });
-    var mr = or(11871);
-    const xr = "fenceGate";
+    var bf = If(11866);
+    const ef = "fenceGate";
 
-    function Vr(rr) {
-      return (null === rr || void 0 === rr ? void 0 : rr.model) === xr
+    function Lf(ff) {
+      return (null === ff || void 0 === ff ? void 0 : ff.model) === ef
     }
 
-    function Zr(rr) {
-      return Vr(rr) && void 0 !== rr.attachedTop
+    function nf(ff) {
+      return Lf(ff) && void 0 !== ff.attachedTop
     }
 
-    function dr(rr) {
-      return rr % 2 === 1
+    function Ef(ff) {
+      return ff % 2 === 1
     }
-    const Rr = new Map;
+    const af = new Map;
 
-    function gr(rr, Wr, or) {
-      const xr = `${rr}|${Wr}|${or}`;
-      return Rr.has(xr) || Rr.set(xr, (0, mr.d)(function(rr, Wr, or) {
-        return (0, mr.i)(function(rr, Wr) {
-          return Wr ? [
-            [0, 0, 0, 1, rr, 5],
-            [7, 0, 0, 8, rr, 5]
+    function df(ff, tf, If) {
+      const ef = `${ff}|${tf}|${If}`;
+      return af.has(ef) || af.set(ef, (0, bf.c)(function(ff, tf, If) {
+        return (0, bf.n)(function(ff, tf) {
+          return tf ? [
+            [0, 0, 0, 1, ff, 5],
+            [7, 0, 0, 8, ff, 5]
           ] : [
-            [0, 0, 3, 8, rr, 5]
+            [0, 0, 3, 8, ff, 5]
           ]
-        }(rr ? 4 : 8, or), Wr - 1)
-      }(rr, Wr, or))), Rr.get(xr)
+        }(ff ? 4 : 8, If), tf - 1)
+      }(ff, tf, If))), af.get(ef)
     }
-    const Xr = [1, 2, 3, 4].flatMap((rr => [!1, !0].map((Wr => ({
-      rot: rr,
-      open: Wr
+    const sf = [1, 2, 3, 4].flatMap((ff => [!1, !0].map((tf => ({
+      rot: ff,
+      open: tf
     })))));
 
-    function nr(rr, Wr, or) {
-      return 1 !== Wr || or ? `${rr}|meta|rot${Wr}|${or?"open":"closed"}` : rr
+    function Df(ff, tf, If) {
+      return 1 !== tf || If ? `${ff}|meta|rot${tf}|${If?"open":"closed"}` : ff
     }
-    const Sr = "FenceGate",
-      Er = {
+    const zf = "FenceGate",
+      uf = {
         bottom: ["BottomLeft", "BottomRight"],
         top: ["TopLeft", "TopRight"]
       }
   },
-  11946: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      g: () => Zr,
-      i: () => Vr,
-      m: () => xr,
-      p: () => Er,
-      s: () => nr
+  11937: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      g: () => nf,
+      i: () => Lf,
+      k: () => ef,
+      o: () => uf,
+      p: () => Df
     });
-    const mr = !1,
-      xr = [{
+    const bf = !1,
+      ef = [{
         kind: "placedWater",
         source: "Placed Water",
         family: "water",
@@ -16208,90 +16207,90 @@ export const modules = {
         still: "Lava"
       }];
 
-    function Vr(rr, Wr) {
-      return `${rr}|Flow${Wr}`
+    function Lf(ff, tf) {
+      return `${ff}|Flow${tf}`
     }
 
-    function Zr(rr, Wr) {
-      const or = [];
-      for (let mr = 1; mr <= Wr; mr++) or.push(Vr(rr, mr));
-      return or
+    function nf(ff, tf) {
+      const If = [];
+      for (let bf = 1; bf <= tf; bf++) If.push(Lf(ff, bf));
+      return If
     }
 
-    function dr(rr) {
-      return `${rr}|Falling`
+    function Ef(ff) {
+      return `${ff}|Falling`
     }
-    const Rr = [.42, .56, .86, .9],
-      gr = [.5, .5, .8, .9];
+    const af = [.42, .56, .86, .9],
+      df = [.5, .5, .8, .9];
 
-    function Xr() {
+    function sf() {
       return {
-        colour: [...Rr],
+        colour: [...af],
         animTextures: ["flowing_water0", "flowing_water1", "flowing_water2", "flowing_water3", "flowing_water4", "flowing_water5", "flowing_water6", "flowing_water7"],
         animationInterval: 300
       }
     }
 
-    function nr() {
-      return (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mr) ? Xr() : [...gr]
+    function Df() {
+      return (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bf) ? sf() : [...df]
     }
 
-    function Sr(rr) {
+    function zf(ff) {
       return {
-        textureInfo: "water" === rr ? Xr() : {
+        textureInfo: "water" === ff ? sf() : {
           colour: [.95, .4, .05, .95],
           animTextures: ["lava0", "lava1", "lava2", "lava3", "lava4", "lava5", "lava6", "lava7"],
           animationInterval: 800
         },
-        ES: !0,
+        sD: !0,
         drops: null,
         harvestType: "rock",
-        ..."lava" === rr ? {
-          RU: [14, 8, 2]
+        ..."lava" === ff ? {
+          Eo: [14, 8, 2]
         } : {}
       }
     }
 
-    function Er() {
-      const rr = {};
-      rr["Placed Water"] = {
+    function uf() {
+      const ff = {};
+      ff["Placed Water"] = {
         displayName: {
           translationKey: "item:placedWater"
         },
-        ...Sr("water")
-      }, rr["Placed Lava"] = {
+        ...zf("water")
+      }, ff["Placed Lava"] = {
         displayName: {
           translationKey: "item:placedLava"
         },
-        ...Sr("lava")
+        ...zf("lava")
       };
       for (const {
-          source: Wr,
-          family: or,
-          reach: mr
+          source: tf,
+          family: If,
+          reach: bf
         }
-        of xr) {
-        for (const xr of Zr(Wr, mr)) rr[xr] = {
-          ...Sr(or),
+        of ef) {
+        for (const ef of nf(tf, bf)) ff[ef] = {
+          ...zf(If),
           canBePlacedOver: !0
         };
-        rr[dr(Wr)] = {
-          ...Sr(or),
+        ff[Ef(tf)] = {
+          ...zf(If),
           canBePlacedOver: !0
         }
       }
-      return rr
+      return ff
     }
   },
-  11937: (rr, Wr, or) => {
-    function mr() {
-      const rr = {};
-      for (const Wr of ["White", "Light Grey", "Light Blue", "Cyan", "Green", "Lime", "Yellow", "Orange", "Magenta", "Red"]) rr[`INTERNAL_MESH_${Wr} Directional Arrow`] = {
+  11931: (ff, tf, If) => {
+    function bf() {
+      const ff = {};
+      for (const tf of ["White", "Light Grey", "Light Blue", "Cyan", "Green", "Lime", "Yellow", "Orange", "Magenta", "Red"]) ff[`INTERNAL_MESH_${tf} Directional Arrow`] = {
         ttb: 400,
         harvestType: "cuttable",
         model: "rotatable",
         solid: !1,
-        blockModel: `${Wr} Directional Arrow`,
+        blockModel: `${tf} Directional Arrow`,
         blockModelItem: !0,
         twoDBlockItem: !0,
         modelScale: 8,
@@ -16300,242 +16299,242 @@ export const modules = {
         },
         drops: null
       };
-      return rr
+      return ff
     }
-    or.d(Wr, {
-      d: () => mr
+    If.d(tf, {
+      b: () => bf
     })
   },
-  11972: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      g: () => Vr
+  11970: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => bf,
+      c: () => Lf
     });
-    const mr = or(11980).d.map((rr => ({
-        wood: rr,
-        block: "Maple" === rr ? "Showcase" : `${rr} Item Pedestal`
+    const bf = If(11972).c.map((ff => ({
+        wood: ff,
+        block: "Maple" === ff ? "Showcase" : `${ff} Item Pedestal`
       }))),
-      xr = new Set(mr.map((rr => {
+      ef = new Set(bf.map((ff => {
         let {
-          block: Wr
-        } = rr;
-        return Wr
+          block: tf
+        } = ff;
+        return tf
       })));
 
-    function Vr(rr) {
-      return xr.has(rr)
+    function Lf(ff) {
+      return ef.has(ff)
     }
   },
-  11983: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  11981: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf
     });
-    const mr = ["Red", "Green", "Blue", "Yellow"].map((rr => `${rr} Present`));
-    new Set(mr)
+    const bf = ["Red", "Green", "Blue", "Yellow"].map((ff => `${ff} Present`));
+    new Set(bf)
   },
-  11871: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      e: () => tr,
-      f: () => Br,
-      h: () => Dr,
-      i: () => Zr,
-      k: () => Sr,
-      n: () => Ur,
-      r: () => Er,
-      v: () => zr
+  11866: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef,
+      f: () => mf,
+      g: () => Xf,
+      k: () => Uf,
+      n: () => nf,
+      q: () => zf,
+      s: () => Cf,
+      v: () => uf,
+      x: () => wf
     });
-    var mr = or(11849),
-      xr = or(11896),
-      Vr = or(11879);
+    var bf = If(11852),
+      ef = If(11880),
+      Lf = If(11869);
 
-    function Zr(rr, Wr) {
-      let or = [...rr];
-      for (let mr = 0; mr < Wr; mr++) or = or.map((rr => {
-        let [Wr, or, mr, xr, Vr, Zr] = rr;
-        return [mr, or, 8 - xr, Zr, Vr, 8 - Wr]
+    function nf(ff, tf) {
+      let If = [...ff];
+      for (let bf = 0; bf < tf; bf++) If = If.map((ff => {
+        let [tf, If, bf, ef, Lf, nf] = ff;
+        return [bf, If, 8 - ef, nf, Lf, 8 - tf]
       }));
-      return or
+      return If
     }
 
-    function dr(rr) {
-      return (0, mr.c)(rr.map((rr => {
-        let [Wr, or, mr, xr, Vr, Zr] = rr;
+    function Ef(ff) {
+      return (0, bf.b)(ff.map((ff => {
+        let [tf, If, bf, ef, Lf, nf] = ff;
         return [
-          [Wr, or, mr],
-          [xr, Vr, Zr]
+          [tf, If, bf],
+          [ef, Lf, nf]
         ]
       })))
     }
 
-    function Rr() {
-      for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-      return [0, 1, 2, 3].map((rr => dr(Zr(Wr, rr))))
+    function af() {
+      for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
+      return [0, 1, 2, 3].map((ff => Ef(nf(tf, ff))))
     }
 
-    function gr(rr) {
-      return rr.map((rr => {
-        let [Wr, or, mr, xr, Vr, Zr] = rr;
-        return [Wr, 8 - Vr, mr, xr, 8 - or, Zr]
+    function df(ff) {
+      return ff.map((ff => {
+        let [tf, If, bf, ef, Lf, nf] = ff;
+        return [tf, 8 - Lf, bf, ef, 8 - If, nf]
       }))
     }
-    const Xr = [0, 0, 0, 8, 4, 8],
-      nr = [0, 4, 0, 8, 8, 4],
-      Sr = [Xr, nr],
-      Er = gr(Sr),
-      Br = {
-        bot: Rr(...Sr),
-        top: Rr(...Er)
+    const sf = [0, 0, 0, 8, 4, 8],
+      Df = [0, 4, 0, 8, 8, 4],
+      zf = [sf, Df],
+      uf = df(zf),
+      Xf = {
+        bot: af(...zf),
+        top: af(...uf)
       };
 
-    function Nr(rr) {
-      return Object.fromEntries(xr.j.map((Wr => [Wr, rr(Wr)])))
+    function of(ff) {
+      return Object.fromEntries(ef.k.map((tf => [tf, ff(tf)])))
     }
-    const Ur = {
-        innerLeft: [Xr, nr, [4, 4, 4, 8, 8, 8]],
-        innerRight: [Xr, nr, [0, 4, 4, 4, 8, 8]],
-        outerLeft: [Xr, [4, 4, 0, 8, 8, 4]],
-        outerRight: [Xr, [0, 4, 0, 4, 8, 4]]
+    const Cf = {
+        innerLeft: [sf, Df, [4, 4, 4, 8, 8, 8]],
+        innerRight: [sf, Df, [0, 4, 4, 4, 8, 8]],
+        outerLeft: [sf, [4, 4, 0, 8, 8, 4]],
+        outerRight: [sf, [0, 4, 0, 4, 8, 4]]
       },
-      zr = Nr((rr => gr(Ur[rr]))),
-      Dr = {
-        bot: Nr((rr => Rr(...Ur[rr]))),
-        top: Nr((rr => Rr(...zr[rr])))
+      wf = of((ff => df(Cf[ff]))),
+      Uf = {
+        bot: of((ff => af(...Cf[ff]))),
+        top: of((ff => af(...wf[ff])))
       },
-      pr = Rr([0, 0, 0, 8, 8, 1]),
-      Kr = Rr([0, 0, 0, 8, 1, 8]),
-      Lr = Rr([0, 0, 0, 8, 6, 8]),
-      lr = Rr([0, 0, 0, 8, 3, 8]),
-      Qr = Rr([0, 0, 3, 8, 8, 6]),
-      Fr = Rr([0, 0, 0, 8, 8, 2]),
-      ar = Rr([0, 0, 2, 8, 8, 3]),
-      Cr = Rr([1, 0, 0, 7, 8, 6]),
-      Ar = Rr([0, 0, 0, 8, 8, 2]),
-      fr = Rr([0, 0, 3, 8, 8, 5]),
-      wr = Rr([0, 0, 6, 8, 8, 8]),
-      Or = Rr([3, 0, 3, 5, 8, 5]),
-      kr = [0, 0, 0, 8, 6, 8],
-      hr = Rr(kr),
-      cr = Rr(kr, [0, 6, 7, 8, 7, 8]),
-      br = Rr(kr, [0, 6, 0, 8, 8, 1]),
-      Gr = {
-        "Dangling Rope": Rr([3, 0, 3, 5, 8, 5]),
-        "Dangling Vine": Rr([2, 0, 2, 6, 8, 6]),
-        Vines: pr,
-        Board: pr,
-        "Slime Trail": Kr,
-        "Wood Spikes": Lr,
-        "Stone Spikes": Lr,
-        "Iron Spikes": Lr,
-        "Gold Spikes": Lr,
-        "Diamond Spikes": Lr,
-        "Kill Spikes": Lr,
-        "Landing Pad": lr,
-        "Weak Jump Pad": lr,
-        "Jump Pad": lr,
-        "Strong Jump Pad": lr,
-        "Super Jump Pad": lr,
-        "Slicing Board": Rr([1, 0, 1, 7, 2, 7]),
-        Football: Rr([2, 0, 2, 6, 4, 6]),
-        "Coloured Wheel": Rr([0, 0, 3, 8, 8, 5]),
-        Lantern: Rr([1, 0, 1, 7, 8, 7])
+      Jf = af([0, 0, 0, 8, 8, 1]),
+      rf = af([0, 0, 0, 8, 1, 8]),
+      Tf = af([0, 0, 0, 8, 6, 8]),
+      Of = af([0, 0, 0, 8, 3, 8]),
+      kf = af([0, 0, 3, 8, 8, 6]),
+      Kf = af([0, 0, 0, 8, 8, 2]),
+      lf = af([0, 0, 2, 8, 8, 3]),
+      Bf = af([1, 0, 0, 7, 8, 6]),
+      Qf = af([0, 0, 0, 8, 8, 2]),
+      Yf = af([0, 0, 3, 8, 8, 5]),
+      Af = af([0, 0, 6, 8, 8, 8]),
+      Sf = af([3, 0, 3, 5, 8, 5]),
+      Vf = [0, 0, 0, 8, 6, 8],
+      jf = af(Vf),
+      Rf = af(Vf, [0, 6, 7, 8, 7, 8]),
+      Pf = af(Vf, [0, 6, 0, 8, 8, 1]),
+      yf = {
+        "Dangling Rope": af([3, 0, 3, 5, 8, 5]),
+        "Dangling Vine": af([2, 0, 2, 6, 8, 6]),
+        Vines: Jf,
+        Board: Jf,
+        "Slime Trail": rf,
+        "Wood Spikes": Tf,
+        "Stone Spikes": Tf,
+        "Iron Spikes": Tf,
+        "Gold Spikes": Tf,
+        "Diamond Spikes": Tf,
+        "Kill Spikes": Tf,
+        "Landing Pad": Of,
+        "Weak Jump Pad": Of,
+        "Jump Pad": Of,
+        "Strong Jump Pad": Of,
+        "Super Jump Pad": Of,
+        "Slicing Board": af([1, 0, 1, 7, 2, 7]),
+        Football: af([2, 0, 2, 6, 4, 6]),
+        "Coloured Wheel": af([0, 0, 3, 8, 8, 5]),
+        Lantern: af([1, 0, 1, 7, 8, 7])
       };
 
-    function tr(rr, Wr) {
-      var or, mr, xr, Zr;
-      let dr = Gr[rr.meta.rootName];
-      const Rr = null !== (or = null !== (mr = rr.blockModel) && void 0 !== mr ? mr : Wr.blockModel) && void 0 !== or ? or : "";
-      "noticeboard_standing_leg" === Rr ? dr = Or : Rr.startsWith("noticeboard_standing") ? dr = fr : Rr.startsWith("noticeboard_wall") ? dr = wr : rr.meta.rootName.endsWith(" Directional Arrow") ? dr = Kr : rr.meta.rootName.endsWith(" Ladder") ? dr = Ar : rr.meta.rootName.endsWith(" Strongbed Head") ? dr = br : rr.meta.rootName.endsWith(" Strongbed") ? dr = cr : / Bed(?: Head)?$/.test(rr.meta.rootName) ? dr = hr : /^_(Sheep|Cow|Pig|Horse|Wolf|Deer|Wildcat|Camel) Painting /.test(Rr) ? dr = pr : / Banner(?: Flag)?(?: Hanging)?$/.test(Rr) ? dr = Rr.endsWith(" Flag Hanging") ? ar : Rr.endsWith(" Hanging") ? Fr : Qr : "lantern_wall" === Rr && (dr = Cr);
-      const gr = Vr.d.includes(rr.meta.rootName) ? 2 : 0;
-      return null === (xr = dr) || void 0 === xr ? void 0 : xr[((null !== (Zr = rr.meta.rot) && void 0 !== Zr ? Zr : 1) - 1 + gr) % 4]
+    function mf(ff, tf) {
+      var If, bf, ef, nf;
+      let Ef = yf[ff.meta.rootName];
+      const af = null !== (If = null !== (bf = ff.blockModel) && void 0 !== bf ? bf : tf.blockModel) && void 0 !== If ? If : "";
+      "noticeboard_standing_leg" === af ? Ef = Sf : af.startsWith("noticeboard_standing") ? Ef = Yf : af.startsWith("noticeboard_wall") ? Ef = Af : ff.meta.rootName.endsWith(" Directional Arrow") ? Ef = rf : ff.meta.rootName.endsWith(" Ladder") ? Ef = Qf : ff.meta.rootName.endsWith(" Strongbed Head") ? Ef = Pf : ff.meta.rootName.endsWith(" Strongbed") ? Ef = Rf : / Bed(?: Head)?$/.test(ff.meta.rootName) ? Ef = jf : /^_(Sheep|Cow|Pig|Horse|Wolf|Deer|Wildcat|Camel) Painting /.test(af) ? Ef = Jf : / Banner(?: Flag)?(?: Hanging)?$/.test(af) ? Ef = af.endsWith(" Flag Hanging") ? lf : af.endsWith(" Hanging") ? Kf : kf : "lantern_wall" === af && (Ef = Bf);
+      const df = Lf.h.includes(ff.meta.rootName) ? 2 : 0;
+      return null === (ef = Ef) || void 0 === ef ? void 0 : ef[((null !== (nf = ff.meta.rot) && void 0 !== nf ? nf : 1) - 1 + df) % 4]
     }
   },
-  11980: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  11972: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf
     });
-    const mr = ["Maple", "Pine", "Plum", "Cedar", "Aspen", "Jungle", "Palm", "Pear", "Cherry", "Spectral", "Mango"]
+    const bf = ["Maple", "Pine", "Plum", "Cedar", "Aspen", "Jungle", "Palm", "Pear", "Cherry", "Spectral", "Mango"]
   },
-  11896: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      f: () => Vr,
-      g: () => Zr,
-      h: () => dr,
-      j: () => xr
+  11880: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => bf,
+      d: () => Lf,
+      f: () => nf,
+      j: () => Ef,
+      k: () => ef
     });
-    let mr = function(rr) {
-      return rr[rr.bot = 0] = "bot", rr[rr.top = 1] = "top", rr[rr.side = 2] = "side", rr
+    let bf = function(ff) {
+      return ff[ff.bot = 0] = "bot", ff[ff.top = 1] = "top", ff[ff.side = 2] = "side", ff
     }({});
-    const xr = ["innerLeft", "innerRight", "outerLeft", "outerRight"];
-    class Vr {
-      constructor(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr, gr, Xr, nr, Sr, Er, Br, Nr, Ur, zr, Dr, pr, Kr, Lr, lr) {
-        this.rootName = rr, this.rootId = Wr, this.metaStr = or, this.rot = mr, this.open = xr, this.halfblockPlacement = Vr, this.qV = Zr, this.treeBase = dr, this.treeCanopy = Rr, this.books = gr, this.freshlyGrown = Xr, this.roots = nr, this.lava = Sr, this.top = Er, this.grassRoots = Br, this.breaking = Nr, this.flashing = Ur, this.stairsCorner = zr, this.charging = Dr, this.direction = pr, this.requiresAmmo = Kr, this.woodType = Lr, this.caughtMobType = lr
+    const ef = ["innerLeft", "innerRight", "outerLeft", "outerRight"];
+    class Lf {
+      constructor(ff, tf, If, bf, ef, Lf, nf, Ef, af, df, sf, Df, zf, uf, Xf, of, Cf, wf, Uf, Jf, rf, Tf, Of) {
+        this.rootName = ff, this.rootId = tf, this.metaStr = If, this.rot = bf, this.open = ef, this.halfblockPlacement = Lf, this.jL = nf, this.treeBase = Ef, this.treeCanopy = af, this.books = df, this.freshlyGrown = sf, this.roots = Df, this.lava = zf, this.top = uf, this.grassRoots = Xf, this.breaking = of, this.flashing = Cf, this.stairsCorner = wf, this.charging = Uf, this.direction = Jf, this.requiresAmmo = rf, this.woodType = Tf, this.caughtMobType = Of
       }
     }
     new Set(["metaStr", "rot", "halfblockPlacement", "stairsCorner"]);
 
-    function Zr(rr, Wr) {
-      Wr.meta = dr(Wr.name, Wr.id, (Wr => rr[Wr].id), Wr.rootMetaDesc)
+    function nf(ff, tf) {
+      tf.meta = Ef(tf.name, tf.id, (tf => ff[tf].id), tf.rootMetaDesc)
     }
 
-    function dr(rr, Wr, or, Zr) {
-      const dr = null !== Zr && void 0 !== Zr ? Zr : rr;
-      if (dr.split("|").length > 1 || dr.startsWith("Caught Mob")) {
-        var Rr;
-        const rr = dr.split("|")[0],
-          Wr = dr.split("|").slice(1).join("|"),
-          Zr = Wr.includes("rot") ? parseInt(Wr.split("rot")[1][0]) : null;
-        let gr = !!Wr.includes("open") || null;
-        Wr.includes("closed") && (gr = !1);
-        let Xr = Wr.includes("bot") ? mr.bot : null;
-        Wr.includes("top") ? Xr = mr.top : Wr.includes("side") && (Xr = mr.side);
-        const nr = !!Wr.includes("Growing") || null,
-          Sr = !!Wr.includes("TreeBase") || null,
-          Er = !!Wr.includes("TreeCanopy") || null,
-          Br = Wr.includes("books") ? parseInt(Wr.split("books")[1][0]) : null,
-          Nr = !!Wr.includes("FreshlyGrown") || null,
-          Ur = !(!Wr.includes("Roots") || Wr.includes("GrassRoots")) || null,
-          zr = !!Wr.includes("Lava") || null,
-          Dr = !("Top" !== Wr && !Wr.includes("|Top") && !Wr.startsWith("Top|")) || null,
-          pr = !!Wr.includes("GrassRoots") || null,
-          Kr = !!Wr.includes("Breaking") || null,
-          Lr = !!Wr.includes("Flashing") || null,
-          lr = null !== (Rr = xr.find((rr => Wr.endsWith(`|${rr}`)))) && void 0 !== Rr ? Rr : null,
-          Qr = Wr.includes("charging") ? parseInt(Wr.split("charging")[1][0]) : null,
-          Fr = Wr.includes("dir") ? parseInt(Wr.split("dir")[1][0]) : null,
-          ar = !!Wr.includes("RequiresAmmo") || null,
-          Cr = Sr ? Wr.split("|")[1] : null,
-          Ar = dr.startsWith("Caught Mob") ? dr.split(" ")[2].replaceAll("_", " ") : null;
-        return Object.freeze(new Vr(rr, or(rr), Wr, Zr, gr, Xr, nr, Sr, Er, Br, Nr, Ur, zr, Dr, pr, Kr, Lr, lr, Qr, Fr, ar, Cr, Ar))
+    function Ef(ff, tf, If, nf) {
+      const Ef = null !== nf && void 0 !== nf ? nf : ff;
+      if (Ef.split("|").length > 1 || Ef.startsWith("Caught Mob")) {
+        var af;
+        const ff = Ef.split("|")[0],
+          tf = Ef.split("|").slice(1).join("|"),
+          nf = tf.includes("rot") ? parseInt(tf.split("rot")[1][0]) : null;
+        let df = !!tf.includes("open") || null;
+        tf.includes("closed") && (df = !1);
+        let sf = tf.includes("bot") ? bf.bot : null;
+        tf.includes("top") ? sf = bf.top : tf.includes("side") && (sf = bf.side);
+        const Df = !!tf.includes("Growing") || null,
+          zf = !!tf.includes("TreeBase") || null,
+          uf = !!tf.includes("TreeCanopy") || null,
+          Xf = tf.includes("books") ? parseInt(tf.split("books")[1][0]) : null,
+          of = !!tf.includes("FreshlyGrown") || null,
+          Cf = !(!tf.includes("Roots") || tf.includes("GrassRoots")) || null,
+          wf = !!tf.includes("Lava") || null,
+          Uf = !("Top" !== tf && !tf.includes("|Top") && !tf.startsWith("Top|")) || null,
+          Jf = !!tf.includes("GrassRoots") || null,
+          rf = !!tf.includes("Breaking") || null,
+          Tf = !!tf.includes("Flashing") || null,
+          Of = null !== (af = ef.find((ff => tf.endsWith(`|${ff}`)))) && void 0 !== af ? af : null,
+          kf = tf.includes("charging") ? parseInt(tf.split("charging")[1][0]) : null,
+          Kf = tf.includes("dir") ? parseInt(tf.split("dir")[1][0]) : null,
+          lf = !!tf.includes("RequiresAmmo") || null,
+          Bf = zf ? tf.split("|")[1] : null,
+          Qf = Ef.startsWith("Caught Mob") ? Ef.split(" ")[2].replaceAll("_", " ") : null;
+        return Object.freeze(new Lf(ff, If(ff), tf, nf, df, sf, Df, zf, uf, Xf, of, Cf, wf, Uf, Jf, rf, Tf, Of, kf, Kf, lf, Bf, Qf))
       }
-      return Object.freeze(new Vr(rr, Wr, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+      return Object.freeze(new Lf(ff, tf, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
     }
   },
-  11931: (rr, Wr, or) => {
-    function mr(rr) {
-      return "string" === typeof rr ? rr : rr.animTextures[0]
+  11921: (ff, tf, If) => {
+    function bf(ff) {
+      return "string" === typeof ff ? ff : ff.animTextures[0]
     }
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => xr,
-      h: () => Zr,
-      l: () => mr,
-      m: () => Rr,
-      p: () => dr
+    If.d(tf, {
+      e: () => Lf,
+      h: () => ef,
+      k: () => nf,
+      l: () => bf,
+      p: () => af,
+      t: () => Ef
     });
-    const xr = 52 == or.j ? ["CustomModel", "door", "trapdoor", "rotatableOffset", "rotatable"] : null;
-    class Vr {
-      constructor(rr) {
-        Object.assign(this, rr)
+    const ef = 52 == If.j ? ["CustomModel", "door", "trapdoor", "rotatableOffset", "rotatable"] : null;
+    class Lf {
+      constructor(ff) {
+        Object.assign(this, ff)
       }
     }
-    class Zr {
-      constructor(rr) {
-        Object.assign(this, rr)
+    class nf {
+      constructor(ff) {
+        Object.assign(this, ff)
       }
     }
-    const dr = [{
+    const Ef = [{
         bonusDrop: "Iron Fragment",
         probabilityOfDrop: 1 / 3
       }, {
@@ -16551,8 +16550,8 @@ export const modules = {
         bonusDrop: "Coal",
         probabilityOfDrop: 1 / 7
       }],
-      Rr = 52 == or.j ? ["ttb", "displayName", "harvestLevel", "stoodOnSpeedMultiplier", "specialToolDrop", "specialToolBonusDrops", "drops", "onMinedAura", "description", "altActionable", "eatHealAmt", "eatShieldAmt", "afterEatenItem", "minChargeStateToUse", "damage", "attackRange", "attackCooldownMs", "abilityCooldownMs", "dashImpulse", "knockbackHorizontalScalar", "knockbackVerticalScalar", "comboInfo", "velocityMultiplier", "fishingRodInfo", "secondaryDamage", "absorbThrowable", "armourReduction", "knockbackReduction", "CrosshairText", "gunStats", "showInCreativeInven", "bridgeLength", "fireInterval"] : null
+      af = 52 == If.j ? ["ttb", "displayName", "harvestLevel", "stoodOnSpeedMultiplier", "specialToolDrop", "specialToolBonusDrops", "drops", "onMinedAura", "description", "altActionable", "eatHealAmt", "eatShieldAmt", "afterEatenItem", "minChargeStateToUse", "damage", "attackRange", "attackCooldownMs", "abilityCooldownMs", "dashImpulse", "knockbackHorizontalScalar", "knockbackVerticalScalar", "comboInfo", "velocityMultiplier", "fishingRodInfo", "secondaryDamage", "absorbThrowable", "armourReduction", "knockbackReduction", "CrosshairText", "gunStats", "showInCreativeInven", "bridgeLength", "fireInterval"] : null
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

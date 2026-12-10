@@ -1,26 +1,26 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  7083: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => Kr
+  7052: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => rf
     });
-    var mr = or(1820),
-      xr = or(68),
-      Vr = or(1329),
-      Zr = or(1267),
-      dr = or(1259),
-      Rr = or(2527),
-      gr = or(1806),
-      Xr = or(1743),
-      nr = or(1255),
-      Sr = or(20),
-      Er = or(1733),
-      Br = or(1644),
-      Nr = or(4862),
-      Ur = or(1839),
-      zr = or(1425);
-    const Dr = [{
+    var bf = If(1853),
+      ef = If(77),
+      Lf = If(1379),
+      nf = If(1299),
+      Ef = If(1297),
+      af = If(2619),
+      df = If(1845),
+      sf = If(1776),
+      Df = If(1295),
+      zf = If(22),
+      uf = If(1768),
+      Xf = If(1686),
+      of = If(4822),
+      Cf = If(1873),
+      wf = If(1474);
+    const Uf = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,77 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      pr = {
+      Jf = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function Kr() {
+    function rf() {
       const {
-        t: rr
-      } = (0, Vr.v)(), Wr = (0, gr.useNavigatePreserveSearch)(), or = (0, mr.n)(), {
-        isUserContextUpdating: Kr
-      } = (0, Zr.d)(), Lr = (0, Rr.f)("studio"), lr = (0, dr.h)(), Qr = (Fr = or.pathname).startsWith(Ur.t) ? null : Fr.startsWith(pr.docs) ? "docs" : Fr.startsWith(pr.leaderboard) ? "leaderboard" : "myGames";
-      var Fr;
-      const ar = function(rr) {
-        return rr.startsWith(Ur.t) ? {
+        t: ff
+      } = (0, Lf.B)(), tf = (0, df.useNavigatePreserveSearch)(), If = (0, bf.p)(), {
+        isUserContextUpdating: rf
+      } = (0, nf.c)(), Tf = (0, af.h)("studio"), Of = (0, Ef.p)(), kf = (Kf = If.pathname).startsWith(Cf.v) ? null : Kf.startsWith(Jf.docs) ? "docs" : Kf.startsWith(Jf.leaderboard) ? "leaderboard" : "myGames";
+      var Kf;
+      const lf = function(ff) {
+        return ff.startsWith(Cf.v) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: pr.myGames
+          to: Jf.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(or.pathname);
-      return (0, xr.useEffect)((() => {
-        Sr.d.set({
+      }(If.pathname);
+      return (0, ef.useEffect)((() => {
+        zf.c.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, zr.jsxs)("div", {
+      }), []), (0, wf.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [Lr && (0, zr.jsx)("aside", {
+        children: [Tf && (0, wf.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, zr.jsx)(Nr.e, {})
-        }), (0, zr.jsxs)("div", {
+          children: (0, wf.jsx)(of.b, {})
+        }), (0, wf.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, zr.jsxs)("div", {
+          children: [(0, wf.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, zr.jsx)(nr.b, {
+            children: [(0, wf.jsx)(Df.b, {
               show: !0,
-              socialBarIsDocked: Lr
-            }), (0, zr.jsxs)("nav", {
+              socialBarIsDocked: Tf
+            }), (0, wf.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, zr.jsx)(Er.b, {
-                icon: ar.icon,
+              children: [(0, wf.jsx)(uf.e, {
+                icon: lf.icon,
                 onClick: () => {
-                  Wr(ar.to)
+                  tf(lf.to)
                 },
-                children: rr(ar.title)
-              }), (0, zr.jsx)("div", {
+                children: ff(lf.title)
+              }), (0, wf.jsx)("div", {
                 className: "StudioNavTabs",
-                children: Dr.map((or => (0, zr.jsxs)(Er.cb, {
-                  active: Qr === or.id,
-                  href: pr[or.id],
+                children: Uf.map((If => (0, wf.jsxs)(uf.db, {
+                  active: kf === If.id,
+                  href: Jf[If.id],
                   onClick: () => {
-                    Wr(pr[or.id])
+                    tf(Jf[If.id])
                   },
-                  children: [(0, zr.jsx)(Br.e, {
-                    name: or.icon
-                  }), !lr && rr(or.title)]
-                }, or.id)))
+                  children: [(0, wf.jsx)(Xf.b, {
+                    name: If.icon
+                  }), !Of && ff(If.title)]
+                }, If.id)))
               })]
             })]
-          }), (0, zr.jsxs)("main", {
+          }), (0, wf.jsxs)("main", {
             className: "StudioBottom",
-            children: [Kr && (0, zr.jsx)("div", {
+            children: [rf && (0, wf.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, zr.jsx)(Xr.d, {})
-            }), !Kr && (0, zr.jsx)("div", {
+              children: (0, wf.jsx)(sf.d, {})
+            }), !rf && (0, wf.jsx)("div", {
               className: "StudioContent",
-              children: (0, zr.jsx)(mr.c, {})
+              children: (0, wf.jsx)(bf.d, {})
             })]
           })]
         })]
@@ -112,4 +112,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

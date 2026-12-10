@@ -1,135 +1,135 @@
 export const id = 105;
 export const ids = [105, 248, 249];
 export const modules = {
-  37387: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr
+  37384: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Lf
     });
-    var mr = or(423),
-      xr = or(37396);
+    var bf = If(452),
+      ef = If(37386);
 
-    function Vr(rr, Wr, or) {
-      const Vr = Object.entries(Wr).sort(((rr, Wr) => Wr[1] - rr[1])),
-        Zr = (0, mr.Bb)(rr);
-      Zr.push(rr ? "\n\n" : "\n");
-      for (const [xr, Br] of Vr) {
-        var dr, Rr, gr;
-        const rr = null !== (dr = null === or || void 0 === or || null === (Rr = or[xr]) || void 0 === Rr ? void 0 : Rr.icon) && void 0 !== dr ? dr : `${xr} Enchantment`;
-        Zr.push({
-          icon: rr,
+    function Lf(ff, tf, If) {
+      const Lf = Object.entries(tf).sort(((ff, tf) => tf[1] - ff[1])),
+        nf = (0, bf.wb)(ff);
+      nf.push(ff ? "\n\n" : "\n");
+      for (const [ef, Xf] of Lf) {
+        var Ef, af, df;
+        const ff = null !== (Ef = null === If || void 0 === If || null === (af = If[ef]) || void 0 === af ? void 0 : af.icon) && void 0 !== Ef ? Ef : `${ef} Enchantment`;
+        nf.push({
+          icon: ff,
           style: {
             fontSize: "1.5rem"
           }
-        }), Zr.push({
-          str: `${xr} ${null!==(gr=(0,mr.S)(Br))&&void 0!==gr?gr:Br}\n`
+        }), nf.push({
+          str: `${ef} ${null!==(df=(0,bf.L)(Xf))&&void 0!==df?df:Xf}\n`
         })
       }
-      Zr.push({
+      nf.push({
         str: "\n"
       });
-      for (const [mr, Br] of Vr) {
-        var Xr, nr, Sr, Er;
-        const rr = null !== (Xr = null === or || void 0 === or || null === (nr = or[mr]) || void 0 === nr ? void 0 : nr.icon) && void 0 !== Xr ? Xr : `${mr} Enchantment`,
-          Wr = null !== (Sr = null === or || void 0 === or || null === (Er = or[mr]) || void 0 === Er ? void 0 : Er.description) && void 0 !== Sr ? Sr : (0, xr.g)(mr);
-        Zr.push({
-          icon: rr,
+      for (const [bf, Xf] of Lf) {
+        var sf, Df, zf, uf;
+        const ff = null !== (sf = null === If || void 0 === If || null === (Df = If[bf]) || void 0 === Df ? void 0 : Df.icon) && void 0 !== sf ? sf : `${bf} Enchantment`,
+          tf = null !== (zf = null === If || void 0 === If || null === (uf = If[bf]) || void 0 === uf ? void 0 : uf.description) && void 0 !== zf ? zf : (0, ef.g)(bf);
+        nf.push({
+          icon: ff,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Zr.push({
-          str: Wr,
+        }), nf.push({
+          str: tf,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Zr.push({
+        }), nf.push({
           str: "\n"
         })
       }
-      return Zr
+      return nf
     }
   },
-  37404: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr,
-      h: () => Dr,
-      j: () => Ur,
-      k: () => Rr,
-      l: () => zr,
-      o: () => Xr,
-      s: () => Sr,
-      w: () => Nr,
-      x: () => nr
+  37395: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => df,
+      g: () => Uf,
+      j: () => Cf,
+      l: () => af,
+      n: () => wf,
+      o: () => sf,
+      r: () => zf,
+      v: () => of,
+      y: () => Df
     });
-    var mr = or(412),
-      xr = or(699),
-      Vr = or(423),
-      Zr = or(3665),
-      dr = or(37387);
+    var bf = If(440),
+      ef = If(730),
+      Lf = If(452),
+      nf = If(3651),
+      Ef = If(37384);
 
-    function Rr(rr, Wr) {
-      var or;
+    function af(ff, tf) {
+      var If;
       let {
-        player: mr,
-        chestOrCreative: xr
-      } = rr;
-      var Vr;
-      return Wr < mr.length ? null !== (Vr = mr[Wr]) && void 0 !== Vr ? Vr : null : null !== (or = xr[Wr - mr.length]) && void 0 !== or ? or : null
+        player: bf,
+        chestOrCreative: ef
+      } = ff;
+      var Lf;
+      return tf < bf.length ? null !== (Lf = bf[tf]) && void 0 !== Lf ? Lf : null : null !== (If = ef[tf - bf.length]) && void 0 !== If ? If : null
     }
 
-    function gr(rr) {
-      var Wr;
-      return null !== (Wr = rr.amount) && void 0 !== Wr ? Wr : 0
+    function df(ff) {
+      var tf;
+      return null !== (tf = ff.amount) && void 0 !== tf ? tf : 0
     }
 
-    function Xr(rr) {
-      return 0 === rr.button || void 0 === rr.button
+    function sf(ff) {
+      return 0 === ff.button || void 0 === ff.button
     }
 
-    function nr(rr) {
-      return !!rr.shiftKey
+    function Df(ff) {
+      return !!ff.shiftKey
     }
 
-    function Sr(rr) {
-      return "touches" in rr || "touch" === rr.pointerType || "pen" === rr.pointerType
+    function zf(ff) {
+      return "touches" in ff || "touch" === ff.pointerType || "pen" === ff.pointerType
     }
-    const Er = new Set,
-      Br = 50;
+    const uf = new Set,
+      Xf = 50;
 
-    function Nr(rr, Wr) {
-      var or;
-      const mr = null === (or = rr[Wr]) || void 0 === or ? void 0 : or.displayName;
-      return (0, xr.E)(mr) ? "string" !== typeof Wr ? "" : (!Er.has(Wr) && Er.size < Br && (Er.add(Wr), console.warn(`No item called "${Wr}", so its hover shows the name as given`)), Wr) : mr
+    function of(ff, tf) {
+      var If;
+      const bf = null === (If = ff[tf]) || void 0 === If ? void 0 : If.displayName;
+      return (0, ef.D)(bf) ? "string" !== typeof tf ? "" : (!uf.has(tf) && uf.size < Xf && (uf.add(tf), console.warn(`No item called "${tf}", so its hover shows the name as given`)), tf) : bf
     }
 
-    function Ur(rr, Wr, or) {
-      var Rr, gr, Xr, nr, Sr, Er, Br, Ur, zr, Dr, pr, Kr, Lr, lr;
-      const Qr = rr.attributes,
-        Fr = null !== (Rr = null === (gr = Wr[rr.name]) || void 0 === gr ? void 0 : gr.rootName) && void 0 !== Rr ? Rr : rr.name,
-        ar = null !== (Xr = null !== (nr = Qr.customDisplayName) && void 0 !== nr ? nr : null === (Sr = Wr[rr.name]) || void 0 === Sr ? void 0 : Sr.displayName) && void 0 !== Xr ? Xr : Nr(Wr, Fr);
-      let Cr = ar;
-      const Ar = null === (Er = Qr.customAttributes) || void 0 === Er ? void 0 : Er.enchantmentTier;
-      Ar && (Cr = (0, Vr.Bb)(ar, {
-        colour: Vr.tb[Ar]
+    function Cf(ff, tf, If) {
+      var af, df, sf, Df, zf, uf, Xf, Cf, wf, Uf, Jf, rf, Tf, Of;
+      const kf = ff.attributes,
+        Kf = null !== (af = null === (df = tf[ff.name]) || void 0 === df ? void 0 : df.rootName) && void 0 !== af ? af : ff.name,
+        lf = null !== (sf = null !== (Df = kf.customDisplayName) && void 0 !== Df ? Df : null === (zf = tf[ff.name]) || void 0 === zf ? void 0 : zf.displayName) && void 0 !== sf ? sf : of(tf, Kf);
+      let Bf = lf;
+      const Qf = null === (uf = kf.customAttributes) || void 0 === uf ? void 0 : uf.enchantmentTier;
+      Qf && (Bf = (0, Lf.wb)(lf, {
+        colour: Lf.nb[Qf]
       }));
-      const fr = null !== (Br = null !== (Ur = null !== (zr = function(rr, Wr) {
-        var or;
-        if (void 0 === rr || null !== (or = Wr.customAttributes) && void 0 !== or && or.author) return rr;
-        const xr = (0, mr._b)(rr);
-        return xr.every((rr => "string" === typeof rr)) ? rr : xr.map((rr => "string" === typeof rr ? rr : {
-          icon: rr.icon,
+      const Yf = null !== (Xf = null !== (Cf = null !== (wf = function(ff, tf) {
+        var If;
+        if (void 0 === ff || null !== (If = tf.customAttributes) && void 0 !== If && If.author) return ff;
+        const ef = (0, bf.rc)(ff);
+        return ef.every((ff => "string" === typeof ff)) ? ff : ef.map((ff => "string" === typeof ff ? ff : {
+          icon: ff.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(Qr.customDescription, Qr)) && void 0 !== zr ? zr : null === (Dr = Wr[rr.name]) || void 0 === Dr ? void 0 : Dr.description) && void 0 !== Ur ? Ur : null === (pr = Wr[Fr]) || void 0 === pr ? void 0 : pr.description) && void 0 !== Br ? Br : "";
-      let wr = fr;
-      if (null !== (Kr = Qr.customAttributes) && void 0 !== Kr && Kr.enchantments) wr = (0, dr.c)(fr, Qr.customAttributes.enchantments, Qr.customAttributes.enchantmentData);
-      else if (or[Fr]) wr = (0, Vr.Bb)(fr), wr.push({
+      }(kf.customDescription, kf)) && void 0 !== wf ? wf : null === (Uf = tf[ff.name]) || void 0 === Uf ? void 0 : Uf.description) && void 0 !== Cf ? Cf : null === (Jf = tf[Kf]) || void 0 === Jf ? void 0 : Jf.description) && void 0 !== Xf ? Xf : "";
+      let Af = Yf;
+      if (null !== (rf = kf.customAttributes) && void 0 !== rf && rf.enchantments) Af = (0, Ef.b)(Yf, kf.customAttributes.enchantments, kf.customAttributes.enchantmentData);
+      else if (If[Kf]) Af = (0, Lf.wb)(Yf), Af.push({
         str: "\n"
-      }), wr.push({
+      }), Af.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -137,895 +137,895 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (Lr = Qr.customAttributes) && void 0 !== Lr && Lr.mobSettings) {
-        var Or, kr;
-        const rr = Qr.customAttributes.mobSettings;
-        var hr, cr;
-        if (wr = [], (0, xr.E)(Qr.customAttributes.health) || (wr.push({
+      else if (null !== (Tf = kf.customAttributes) && void 0 !== Tf && Tf.mobSettings) {
+        var Sf, Vf;
+        const ff = kf.customAttributes.mobSettings;
+        var jf, Rf;
+        if (Af = [], (0, ef.D)(kf.customAttributes.health) || (Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
-          }), wr.push({
-            str: Qr.customAttributes.health.toString()
-          }), (0, xr.E)(rr.maxHealth) || (wr.push({
+          }), Af.push({
+            str: kf.customAttributes.health.toString()
+          }), (0, ef.D)(ff.maxHealth) || (Af.push({
             str: "/"
-          }), wr.push({
-            str: rr.maxHealth.toString()
-          }))), !(0, xr.E)(rr.attackDamage) && rr.attackDamage > 0 && (wr.push({
+          }), Af.push({
+            str: ff.maxHealth.toString()
+          }))), !(0, ef.D)(ff.attackDamage) && ff.attackDamage > 0 && (Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
-          }), wr.push({
-            str: rr.attackDamage.toString()
-          })), !(0, xr.E)(rr.secondaryAttackDamage) && rr.secondaryAttackDamage > 0 && (wr.push({
+          }), Af.push({
+            str: ff.attackDamage.toString()
+          })), !(0, ef.D)(ff.secondaryAttackDamage) && ff.secondaryAttackDamage > 0 && (Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
-          }), wr.push({
-            str: rr.secondaryAttackDamage.toString()
-          })), (0, xr.E)(rr.baseRunningSpeed) || (wr.push({
+          }), Af.push({
+            str: ff.secondaryAttackDamage.toString()
+          })), (0, ef.D)(ff.baseRunningSpeed) || (Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
-          }), wr.push({
-            str: rr.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === rr.metaInfo) wr.push({
+          }), Af.push({
+            str: ff.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === ff.metaInfo) Af.push({
           str: "\n"
-        }), wr.push({
+        }), Af.push({
           str: {
             translationKey: "general:has"
           }
-        }), wr.push({
+        }), Af.push({
           str: " "
-        }), wr.push({
-          icon: null !== (hr = null === (cr = rr.tameInfo) || void 0 === cr ? void 0 : cr.saddleItemName) && void 0 !== hr ? hr : "Saddle",
+        }), Af.push({
+          icon: null !== (jf = null === (Rf = ff.tameInfo) || void 0 === Rf ? void 0 : Rf.saddleItemName) && void 0 !== jf ? jf : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (wr.push({
+        if (Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             str: "\n"
-          }), rr.petInfo && null !== (Or = rr.tameInfo) && void 0 !== Or && Or.supportsFriendship) {
-          const Wr = Zr.b.getIconsFromFriendshipPoints(rr.petInfo.friendshipPoints);
-          for (const rr of Wr) wr.push({
-            icon: rr,
+          }), ff.petInfo && null !== (Sf = ff.tameInfo) && void 0 !== Sf && Sf.supportsFriendship) {
+          const tf = nf.b.getIconsFromFriendshipPoints(ff.petInfo.friendshipPoints);
+          for (const ff of tf) Af.push({
+            icon: ff,
             style: {
               fontSize: "1.5em"
             }
           });
-          wr.push({
+          Af.push({
             str: "\n"
           });
-          const or = Zr.b.getMobHungerLevel(rr.petInfo.lastFedAt);
-          for (const rr of Zr.b.hungerLevelIcons[or]) wr.push({
-            icon: rr,
+          const If = nf.b.getMobHungerLevel(ff.petInfo.lastFedAt);
+          for (const ff of nf.b.hungerLevelIcons[If]) Af.push({
+            icon: ff,
             style: {
               fontSize: "1.5em"
             }
           });
-          wr.push({
+          Af.push({
             str: " "
-          }), wr.push({
-            str: Zr.b.hungerLevelTranslations[or],
+          }), Af.push({
+            str: nf.b.hungerLevelTranslations[If],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (rr.tameInfo && null !== (kr = rr.tameInfo) && void 0 !== kr && kr.supportsFriendship) {
-          var br, Gr;
-          let Wr = null !== (br = rr.tameInfo.likedFoods) && void 0 !== br ? br : [];
-          wr.push({
+        if (ff.tameInfo && null !== (Vf = ff.tameInfo) && void 0 !== Vf && Vf.supportsFriendship) {
+          var Pf, yf;
+          let tf = null !== (Pf = ff.tameInfo.likedFoods) && void 0 !== Pf ? Pf : [];
+          Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Zr.b.feedTextColours[Zr.b.MobFoodType.Superliked]
+              color: nf.b.feedTextColours[nf.b.MobFoodType.Superliked]
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
-          }), null !== (Gr = rr.petInfo) && void 0 !== Gr && Gr.superlikedFoodKnown ? (wr.push({
-            icon: rr.petInfo.superlikedFood,
+          }), null !== (yf = ff.petInfo) && void 0 !== yf && yf.superlikedFoodKnown ? (Af.push({
+            icon: ff.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), Wr = Wr.filter((Wr => Wr !== rr.petInfo.superlikedFood))) : wr.push({
+          }), tf = tf.filter((tf => tf !== ff.petInfo.superlikedFood))) : Af.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), wr.push({
+          }), Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Zr.b.feedTextColours[Zr.b.MobFoodType.Liked]
+              color: nf.b.feedTextColours[nf.b.MobFoodType.Liked]
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
           });
-          for (const rr of Wr) wr.push({
-            icon: rr,
+          for (const ff of tf) Af.push({
+            icon: ff,
             style: {
               fontSize: "1.5em"
             }
           });
-          wr.push({
+          Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Zr.b.feedTextColours[Zr.b.MobFoodType.Neutral]
+              color: nf.b.feedTextColours[nf.b.MobFoodType.Neutral]
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
           });
-          for (const or of null !== (tr = rr.tameInfo.neutralFoods) && void 0 !== tr ? tr : []) {
-            var tr;
-            wr.push({
-              icon: or,
+          for (const If of null !== (mf = ff.tameInfo.neutralFoods) && void 0 !== mf ? mf : []) {
+            var mf;
+            Af.push({
+              icon: If,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          wr.push({
+          Af.push({
             str: "\n"
-          }), wr.push({
+          }), Af.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Zr.b.feedTextColours[Zr.b.MobFoodType.Disliked]
+              color: nf.b.feedTextColours[nf.b.MobFoodType.Disliked]
             }
-          }), wr.push({
+          }), Af.push({
             str: " "
           });
-          for (const or of null !== (er = rr.tameInfo.dislikedFoods) && void 0 !== er ? er : []) {
-            var er;
-            wr.push({
-              icon: or,
+          for (const If of null !== (hf = ff.tameInfo.dislikedFoods) && void 0 !== hf ? hf : []) {
+            var hf;
+            Af.push({
+              icon: If,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        wr.length > 0 ? (wr.shift(), wr.unshift(...(0, Vr.Bb)(fr))) : wr = (0, Vr.Bb)(fr)
+        Af.length > 0 ? (Af.shift(), Af.unshift(...(0, Lf.wb)(Yf))) : Af = (0, Lf.wb)(Yf)
       }
       return {
-        name: Cr,
-        desc: wr,
-        fontStyle: null !== (lr = Qr.customAttributes) && void 0 !== lr && lr.author ? "italic" : "normal"
+        name: Bf,
+        desc: Af,
+        fontStyle: null !== (Of = kf.customAttributes) && void 0 !== Of && Of.author ? "italic" : "normal"
       }
     }
 
-    function zr(rr, Wr, or, mr) {
-      const xr = Rr(rr, or),
-        Vr = Rr(rr, mr);
-      if (!xr) return !1;
-      const Zr = Wr[xr.name].armourReduction,
-        dr = Wr[Vr.name].armourReduction;
-      if (dr === Zr) {
-        var gr, Xr, nr, Sr;
-        const rr = null !== (gr = null === (Xr = xr.attributes.customAttributes) || void 0 === Xr ? void 0 : Xr.enchantmentTier) && void 0 !== gr ? gr : "Tier 0",
-          Wr = null !== (nr = null === (Sr = Vr.attributes.customAttributes) || void 0 === Sr ? void 0 : Sr.enchantmentTier) && void 0 !== nr ? nr : "Tier 0";
-        return parseInt(rr.replace("Tier ", "")) >= parseInt(Wr.replace("Tier ", ""))
+    function wf(ff, tf, If, bf) {
+      const ef = af(ff, If),
+        Lf = af(ff, bf);
+      if (!ef) return !1;
+      const nf = tf[ef.name].armourReduction,
+        Ef = tf[Lf.name].armourReduction;
+      if (Ef === nf) {
+        var df, sf, Df, zf;
+        const ff = null !== (df = null === (sf = ef.attributes.customAttributes) || void 0 === sf ? void 0 : sf.enchantmentTier) && void 0 !== df ? df : "Tier 0",
+          tf = null !== (Df = null === (zf = Lf.attributes.customAttributes) || void 0 === zf ? void 0 : zf.enchantmentTier) && void 0 !== Df ? Df : "Tier 0";
+        return parseInt(ff.replace("Tier ", "")) >= parseInt(tf.replace("Tier ", ""))
       }
-      return Zr > dr
+      return nf > Ef
     }
 
-    function Dr(rr) {
-      let Wr;
-      if ("number" === typeof rr) {
-        const or = document.querySelector(`[data-inven-idx="${rr}"]`);
-        if (!or) return null;
-        Wr = or.getBoundingClientRect()
-      } else Wr = rr.getBoundingClientRect();
+    function Uf(ff) {
+      let tf;
+      if ("number" === typeof ff) {
+        const If = document.querySelector(`[data-inven-idx="${ff}"]`);
+        if (!If) return null;
+        tf = If.getBoundingClientRect()
+      } else tf = ff.getBoundingClientRect();
       return {
-        x: Wr.left + Wr.width / 2,
-        y: Wr.top + Wr.height / 2
+        x: tf.left + tf.width / 2,
+        y: tf.top + tf.height / 2
       }
     }
   },
-  37237: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Sr,
-      c: () => Er,
-      f: () => Br
+  37238: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => zf,
+      f: () => uf,
+      i: () => Xf
     });
-    var mr = or(68),
-      xr = or(37246),
-      Vr = or(1574),
-      Zr = or(6268),
-      dr = or(3877),
-      Rr = or(103),
-      gr = or(2376),
-      Xr = or(1743),
-      nr = or(1425);
+    var bf = If(77),
+      ef = If(37245),
+      Lf = If(1622),
+      nf = If(6271),
+      Ef = If(3910),
+      af = If(99),
+      df = If(2455),
+      sf = If(1776),
+      Df = If(1474);
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        show: Wr,
-        onClose: or
-      } = rr;
+        show: tf,
+        onClose: If
+      } = ff;
       const {
-        requestedGameNameWithVariation: mr,
-        lobbyName: xr,
-        shownLobbyName: Vr
-      } = (0, gr.j)("connectedGame"), Sr = (0, dr.b)(mr, xr, !1);
-      return Rr.featureFlags.canUseInviteLinks && (0, nr.jsx)(Zr.c, {
+        requestedGameNameWithVariation: bf,
+        lobbyName: ef,
+        shownLobbyName: Lf
+      } = (0, df.i)("connectedGame"), zf = (0, Ef.c)(bf, ef, !1);
+      return af.featureFlags.canUseInviteLinks && (0, Df.jsx)(nf.e, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: Wr,
-        close: or,
+        show: tf,
+        close: If,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, nr.jsxs)("div", {
+        children: (0, Df.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, nr.jsx)("div", {
+          children: [(0, Df.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, nr.jsxs)("div", {
+          }), (0, Df.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, nr.jsx)("div", {
+            children: [(0, Df.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Sr ? (0, nr.jsx)(Xr.d, {}) : Sr, (0, nr.jsx)("br", {}), "Lobby Name: ", Vr, (0, nr.jsx)("br", {}), (0, nr.jsx)("br", {}), (0, nr.jsx)("br", {}), (0, nr.jsx)("div", {
+            }), "Game: ", null === zf ? (0, Df.jsx)(sf.d, {}) : zf, (0, Df.jsx)("br", {}), "Lobby Name: ", Lf, (0, Df.jsx)("br", {}), (0, Df.jsx)("br", {}), (0, Df.jsx)("br", {}), (0, Df.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, nr.jsx)(Er, {})]
+          }), (0, Df.jsx)(uf, {})]
         })
       })
     }
 
-    function Er() {
-      var rr;
-      const Wr = null !== (rr = Br(Rr.featureFlags.canUseInviteLinks)) && void 0 !== rr ? rr : "Loading Link...";
-      return Rr.featureFlags.canUseInviteLinks && (0, nr.jsx)(xr.e, {
-        text: Wr
+    function uf() {
+      var ff;
+      const tf = null !== (ff = Xf(af.featureFlags.canUseInviteLinks)) && void 0 !== ff ? ff : "Loading Link...";
+      return af.featureFlags.canUseInviteLinks && (0, Df.jsx)(ef.c, {
+        text: tf
       })
     }
 
-    function Br(rr) {
-      const [Wr, or] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        if (!rr) return;
-        let Wr = !0;
-        return (0, Vr.x)().then((rr => {
-          Wr && or(rr)
-        })).catch((rr => {
-          console.error("Failed to get invite link:", rr)
+    function Xf(ff) {
+      const [tf, If] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        if (!ff) return;
+        let tf = !0;
+        return (0, Lf.A)().then((ff => {
+          tf && If(ff)
+        })).catch((ff => {
+          console.error("Failed to get invite link:", ff)
         })), () => {
-          Wr = !1
+          tf = !1
         }
-      }), [rr]), Wr
+      }), [ff]), tf
     }
   },
-  37352: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr
+  37348: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => df
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(2376),
-      dr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(2455),
+      Ef = If(1474);
 
-    function Rr(rr) {
-      const Wr = Math.floor(rr / 3600),
-        or = Math.floor(rr % 3600 / 60),
-        mr = Math.floor(rr % 60),
-        xr = `${or.toString().padStart(2,"0")}:${mr.toString().padStart(2,"0")}`;
-      return Wr > 0 ? `${Wr}:${xr}` : xr
+    function af(ff) {
+      const tf = Math.floor(ff / 3600),
+        If = Math.floor(ff % 3600 / 60),
+        bf = Math.floor(ff % 60),
+        ef = `${If.toString().padStart(2,"0")}:${bf.toString().padStart(2,"0")}`;
+      return tf > 0 ? `${tf}:${ef}` : ef
     }
-    const gr = (0, mr.memo)((function(rr) {
+    const df = (0, bf.memo)((function(ff) {
       let {
-        className: Wr
-      } = rr;
+        className: tf
+      } = ff;
       const {
-        recording: or,
-        seconds: mr
-      } = (0, Zr.j)("replayRecorder");
-      return or ? (0, dr.jsxs)("div", {
-        className: Vr()("RecordingIndicator", Wr),
+        recording: If,
+        seconds: bf
+      } = (0, nf.i)("replayRecorder");
+      return If ? (0, Ef.jsxs)("div", {
+        className: Lf()("RecordingIndicator", tf),
         "data-camera-keeper": "",
-        children: [(0, dr.jsx)("span", {
+        children: [(0, Ef.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, dr.jsx)("span", {
+        }), (0, Ef.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, dr.jsx)("span", {
+        }), (0, Ef.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Rr(mr)
+          children: af(bf)
         })]
       }) : null
     }))
   },
-  37524: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr
+  37508: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => af
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1425);
-    const Zr = 21,
-      dr = 2 * Math.PI * Zr;
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1474);
+    const nf = 21,
+      Ef = 2 * Math.PI * nf;
 
-    function Rr(rr) {
+    function af(ff) {
       let {
-        tier: Wr,
-        state: or,
-        progress: mr,
-        size: Rr = "large"
-      } = rr;
-      const gr = xr()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Rr,
-        SeasonPassTierNodeLarge: "large" === Rr,
-        SeasonPassTierNodeReached: "reached" === or,
-        SeasonPassTierNodeEarning: "earning" === or
+        tier: tf,
+        state: If,
+        progress: bf,
+        size: af = "large"
+      } = ff;
+      const df = ef()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === af,
+        SeasonPassTierNodeLarge: "large" === af,
+        SeasonPassTierNodeReached: "reached" === If,
+        SeasonPassTierNodeEarning: "earning" === If
       });
-      if ("earning" !== or || "large" === Rr) return (0, Vr.jsx)("span", {
-        className: gr,
-        children: (0, Vr.jsx)("span", {
+      if ("earning" !== If || "large" === af) return (0, Lf.jsx)("span", {
+        className: df,
+        children: (0, Lf.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: Wr
+          children: tf
         })
       });
-      const Xr = Math.max(0, Math.min(1, mr));
-      return (0, Vr.jsxs)("span", {
-        className: gr,
+      const sf = Math.max(0, Math.min(1, bf));
+      return (0, Lf.jsxs)("span", {
+        className: df,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Xr),
-        children: [(0, Vr.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * sf),
+        children: [(0, Lf.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Vr.jsx)("circle", {
+          children: [(0, Lf.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Vr.jsx)("circle", {
+          }), (0, Lf.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: Zr
-          }), (0, Vr.jsx)("circle", {
+            r: nf
+          }), (0, Lf.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: Zr,
-            strokeDasharray: `${Xr*dr} ${dr}`,
+            r: nf,
+            strokeDasharray: `${sf*Ef} ${Ef}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Vr.jsx)("circle", {
+          }), (0, Lf.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Vr.jsx)("span", {
+        }), (0, Lf.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: Wr
+          children: tf
         })]
       })
     }
   },
-  37246: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Rr
+  37245: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af
     });
-    var mr = or(4904),
-      xr = or(1329),
-      Vr = or(4936),
-      Zr = or(1733),
-      dr = or(1425);
+    var bf = If(4856),
+      ef = If(1379),
+      Lf = If(4901),
+      nf = If(1768),
+      Ef = If(1474);
 
-    function Rr(rr) {
+    function af(ff) {
       let {
-        text: Wr,
-        shareLabel: or
-      } = rr;
+        text: tf,
+        shareLabel: If
+      } = ff;
       const {
-        t: Rr
-      } = (0, xr.v)(), [gr, Xr] = (0, Vr.j)(), nr = void 0 !== or && (0, Vr.c)();
-      return (0, dr.jsxs)("div", {
+        t: af
+      } = (0, ef.B)(), [df, sf] = (0, Lf.g)(), Df = void 0 !== If && (0, Lf.c)();
+      return (0, Ef.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, dr.jsx)("div", {
+        children: [(0, Ef.jsx)("div", {
           className: "CopyTextRowText",
-          children: Wr
-        }), (0, dr.jsx)(Zr.e, {
+          children: tf
+        }), (0, Ef.jsx)(nf.i, {
           className: "CopyTextRowButton",
           onClick: () => {
-            nr ? (0, Vr.f)(Wr, {
+            Df ? (0, Lf.e)(tf, {
               useShareSheet: !0,
-              onOutcome: rr => {
-                "copied" === rr && Xr()
+              onOutcome: ff => {
+                "copied" === ff && sf()
               }
-            }) : ((0, mr.f)(Wr).catch((rr => {
-              console.error("Failed to copy text:", rr)
-            })), Xr())
+            }) : ((0, bf.f)(tf).catch((ff => {
+              console.error("Failed to copy text:", ff)
+            })), sf())
           },
-          disabled: gr,
-          children: gr ? Rr("general:copied") : nr ? or : Rr("general:copy")
+          disabled: df,
+          children: df ? af("general:copied") : Df ? If : af("general:copy")
         })]
       })
     }
   },
-  8793: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr
+  8710: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf
     });
-    var mr = or(68),
-      xr = or(37);
+    var bf = If(77),
+      ef = If(36);
 
-    function Vr(rr, Wr) {
-      var or;
-      const [Vr, Zr] = (0, mr.useState)(null !== (or = xr.g.getItem(rr)) && void 0 !== or ? or : Wr);
-      return [Vr, Wr => {
-        xr.g.setItem(rr, Wr), Zr(Wr)
+    function Lf(ff, tf) {
+      var If;
+      const [Lf, nf] = (0, bf.useState)(null !== (If = ef.l.getItem(ff)) && void 0 !== If ? If : tf);
+      return [Lf, tf => {
+        ef.l.setItem(ff, tf), nf(tf)
       }]
     }
   },
-  37439: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Xr,
-      g: () => nr
+  37430: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => sf,
+      g: () => Df
     });
-    var mr = or(11297),
-      xr = or(25),
-      Vr = or(1725),
-      Zr = or(37412),
-      dr = or(37425);
-    const Rr = "bedwarsShopKey";
-    let gr = null;
+    var bf = If(11267),
+      ef = If(28),
+      Lf = If(1761),
+      nf = If(37405),
+      Ef = If(37421);
+    const af = "bedwarsShopKey";
+    let df = null;
 
-    function Xr(rr, Wr) {
-      const or = (0, dr.t)(rr, (rr => (0, Zr.h)(Wr, rr, (0, mr.b)(rr, null))));
-      JSON.stringify(or) !== JSON.stringify(gr) && (gr = or, xr.l.Un(Rr, or, !0))
+    function sf(ff, tf) {
+      const If = (0, Ef.C)(ff, (ff => (0, nf.f)(tf, ff, (0, bf.d)(ff, null))));
+      JSON.stringify(If) !== JSON.stringify(df) && (df = If, ef.f.Os(af, If, !0))
     }
 
-    function nr() {
-      return (0, Vr.i)(Rr, gr)
+    function Df() {
+      return (0, Lf.f)(af, df)
     }
   },
-  37425: (rr, Wr, or) => {
-    or.d(Wr, {
-      A: () => nr,
-      d: () => Zr,
-      e: () => Vr,
-      g: () => Rr,
-      i: () => Er,
-      m: () => gr,
-      q: () => dr,
-      r: () => Br,
-      t: () => Ur,
-      x: () => Sr
+  37421: (ff, tf, If) => {
+    If.d(tf, {
+      C: () => Cf,
+      E: () => zf,
+      G: () => Df,
+      e: () => nf,
+      i: () => Lf,
+      l: () => af,
+      p: () => uf,
+      t: () => df,
+      w: () => Ef,
+      z: () => Xf
     });
-    var mr = or(37434),
-      xr = or(37412);
-    const Vr = {
+    var bf = If(37428),
+      ef = If(37405);
+    const Lf = {
         columns: 6,
         maxRows: 3
       },
-      Zr = {
+      nf = {
         columns: 4,
         maxRows: 4
       };
 
-    function dr(rr) {
-      return Object.keys(rr).some((Wr => !!rr[Wr].bedwars))
+    function Ef(ff) {
+      return Object.keys(ff).some((tf => !!ff[tf].bedwars))
     }
 
-    function Rr(rr) {
-      const Wr = [],
-        or = [];
-      for (const mr of (0, xr.n)(rr)) {
-        const xr = rr[mr].bedwars;
-        xr ? Wr.push({
-          categoryKey: mr,
-          tab: xr.tab
-        }) : or.push({
-          categoryKey: mr,
+    function af(ff) {
+      const tf = [],
+        If = [];
+      for (const bf of (0, ef.n)(ff)) {
+        const ef = ff[bf].bedwars;
+        ef ? tf.push({
+          categoryKey: bf,
+          tab: ef.tab
+        }) : If.push({
+          categoryKey: bf,
           tab: null
         })
       }
-      return [...Wr, ...or]
+      return [...tf, ...If]
     }
 
-    function gr(rr) {
-      return Rr(rr).map((rr => {
+    function df(ff) {
+      return af(ff).map((ff => {
         let {
-          categoryKey: Wr
-        } = rr;
-        return Wr
+          categoryKey: tf
+        } = ff;
+        return tf
       }))
     }
 
-    function Xr(rr, Wr) {
-      var or, mr;
-      return null !== (or = null === (mr = Rr(rr).find((rr => rr.tab === Wr))) || void 0 === mr ? void 0 : mr.categoryKey) && void 0 !== or ? or : null
+    function sf(ff, tf) {
+      var If, bf;
+      return null !== (If = null === (bf = af(ff).find((ff => ff.tab === tf))) || void 0 === bf ? void 0 : bf.categoryKey) && void 0 !== If ? If : null
     }
 
-    function nr(rr, Wr) {
-      const or = rr.bedwars;
-      return null !== or && void 0 !== or && or.lost ? "lost" : !1 === rr.canBuy || null !== or && void 0 !== or && or.tiers && or.tiers.owned >= or.tiers.total ? "done" : Wr ? "buy" : "short"
+    function Df(ff, tf) {
+      const If = ff.bedwars;
+      return null !== If && void 0 !== If && If.lost ? "lost" : !1 === ff.canBuy || null !== If && void 0 !== If && If.tiers && If.tiers.owned >= If.tiers.total ? "done" : tf ? "buy" : "short"
     }
 
-    function Sr(rr) {
-      return (0, xr.n)(rr).filter((Wr => {
-        var or;
-        return !(null !== (or = rr[Wr].bedwars) && void 0 !== or && or.board)
+    function zf(ff) {
+      return (0, ef.n)(ff).filter((tf => {
+        var If;
+        return !(null !== (If = ff[tf].bedwars) && void 0 !== If && If.board)
       }))
     }
 
-    function Er(rr) {
-      const Wr = [];
-      for (const xr of mr.i)
-        for (const mr in rr) {
-          var or;
-          (null === (or = rr[mr].bedwars) || void 0 === or ? void 0 : or.board) === xr && Wr.push({
-            stat: xr,
-            itemKey: mr
+    function uf(ff) {
+      const tf = [];
+      for (const ef of bf.g)
+        for (const bf in ff) {
+          var If;
+          (null === (If = ff[bf].bedwars) || void 0 === If ? void 0 : If.board) === ef && tf.push({
+            stat: ef,
+            itemKey: bf
           })
         }
-      return Wr
+      return tf
     }
 
-    function Br(rr, Wr) {
+    function Xf(ff, tf) {
       let {
-        columns: or
-      } = Wr, mr = 1;
+        columns: If
+      } = tf, bf = 1;
       for (const {
-          categoryKey: xr,
-          tab: Vr
+          categoryKey: ef,
+          tab: Lf
         }
-        of Rr(rr)) {
-        if (null === Vr) continue;
-        const Wr = rr[xr].items,
-          Zr = Math.ceil(Sr(Wr).length / or);
-        mr = Math.max(mr, Er(Wr).length > 0 ? Zr + 1 : Zr)
+        of af(ff)) {
+        if (null === Lf) continue;
+        const tf = ff[ef].items,
+          nf = Math.ceil(zf(tf).length / If);
+        bf = Math.max(bf, uf(tf).length > 0 ? nf + 1 : nf)
       }
-      return mr
+      return bf
     }
 
-    function Nr(rr, Wr) {
-      const or = Xr(rr, "quickBuy");
-      return null !== or && Object.values(rr[or].items).some(Wr)
+    function of(ff, tf) {
+      const If = sf(ff, "quickBuy");
+      return null !== If && Object.values(ff[If].items).some(tf)
     }
 
-    function Ur(rr, Wr) {
-      if (!dr(rr)) return null;
-      const or = function(rr) {
-        return null !== Xr(rr, "quickBuy") ? "quickBuy" : null !== Xr(rr, "upgrades") ? "upgrades" : null
-      }(rr);
+    function Cf(ff, tf) {
+      if (!Ef(ff)) return null;
+      const If = function(ff) {
+        return null !== sf(ff, "quickBuy") ? "quickBuy" : null !== sf(ff, "upgrades") ? "upgrades" : null
+      }(ff);
       return {
-        opens: or && Xr(rr, or),
-        goldDot: Nr(rr, Wr)
+        opens: If && sf(ff, If),
+        goldDot: of(ff, tf)
       }
     }
   },
-  37271: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr,
-      e: () => mr
+  37261: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef,
+      g: () => bf
     });
-    const mr = "image/jpeg",
-      xr = "jpg"
+    const bf = "image/jpeg",
+      ef = "jpg"
   },
-  37280: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      e: () => gr,
-      g: () => Xr
+  37265: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => af,
+      e: () => df,
+      f: () => sf
     });
-    var mr = or(2031),
-      xr = or(5559),
-      Vr = or(103),
-      Zr = or(2106),
-      dr = or(37271);
+    var bf = If(2078),
+      ef = If(5509),
+      Lf = If(99),
+      nf = If(2164),
+      Ef = If(37261);
 
-    function Rr() {
-      return !(0, Vr.isMobileApp)() || mr.appBridge.supports("photos")
+    function af() {
+      return !(0, Lf.isMobileApp)() || bf.appBridge.supports("photos")
     }
-    async function gr(rr) {
-      var Wr, or;
-      if ((0, Vr.isMobileApp)()) {
+    async function df(ff) {
+      var tf, If;
+      if ((0, Lf.isMobileApp)()) {
         const {
-          saved: Wr
-        } = await mr.appBridge.request("photos.save", {
-          data: await (0, xr.d)(rr),
-          mimeType: dr.e
+          saved: tf
+        } = await bf.appBridge.request("photos.save", {
+          data: await (0, ef.f)(ff),
+          mimeType: Ef.g
         });
-        return Wr ? "saved" : "denied"
+        return tf ? "saved" : "denied"
       }
-      return (0, Vr.isIOS)() && null !== (Wr = (or = navigator).canShare) && void 0 !== Wr && Wr.call(or, {
-        files: [rr]
-      }) ? Xr(rr) : ((0, Zr.d)(rr, rr.name), "saved")
+      return (0, Lf.isIOS)() && null !== (tf = (If = navigator).canShare) && void 0 !== tf && tf.call(If, {
+        files: [ff]
+      }) ? sf(ff) : ((0, nf.c)(ff, ff.name), "saved")
     }
-    async function Xr(rr) {
+    async function sf(ff) {
       try {
         return await navigator.share({
-          files: [rr]
+          files: [ff]
         }), "shared"
-      } catch (Wr) {
-        if (Wr instanceof DOMException && "AbortError" === Wr.name) return "uW";
-        if (Wr instanceof DOMException && "NotAllowedError" === Wr.name) return "needsTap";
-        throw Wr
+      } catch (tf) {
+        if (tf instanceof DOMException && "AbortError" === tf.name) return "Ht";
+        if (tf instanceof DOMException && "NotAllowedError" === tf.name) return "needsTap";
+        throw tf
       }
     }
   },
-  37255: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Br,
-      h: () => Nr,
-      i: () => Ur,
-      j: () => zr
+  37252: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Xf,
+      e: () => of,
+      g: () => Cf,
+      k: () => wf
     });
-    var mr = or(20),
-      xr = or(37214),
-      Vr = or(1920),
-      Zr = or(37262);
-    const dr = 64,
-      Rr = 8;
-    async function gr(rr) {
+    var bf = If(22),
+      ef = If(37213),
+      Lf = If(1975),
+      nf = If(37255);
+    const Ef = 64,
+      af = 8;
+    async function df(ff) {
       try {
-        const Wr = await createImageBitmap(rr, {
-          resizeWidth: dr,
-          resizeHeight: dr,
+        const tf = await createImageBitmap(ff, {
+          resizeWidth: Ef,
+          resizeHeight: Ef,
           resizeQuality: "high"
         });
         try {
-          const rr = document.createElement("canvas");
-          rr.width = dr, rr.height = dr;
-          const or = rr.getContext("2d", {
+          const ff = document.createElement("canvas");
+          ff.width = Ef, ff.height = Ef;
+          const If = ff.getContext("2d", {
             willReadFrequently: !0
           });
-          return or.drawImage(Wr, 0, 0, dr, dr),
-            function(rr) {
-              for (let Wr = 0; Wr < rr.length; Wr += 4)
-                if (rr[Wr] > Rr || rr[Wr + 1] > Rr || rr[Wr + 2] > Rr) return !1;
+          return If.drawImage(tf, 0, 0, Ef, Ef),
+            function(ff) {
+              for (let tf = 0; tf < ff.length; tf += 4)
+                if (ff[tf] > af || ff[tf + 1] > af || ff[tf + 2] > af) return !1;
               return !0
-            }(or.getImageData(0, 0, dr, dr).data)
+            }(If.getImageData(0, 0, Ef, Ef).data)
         } finally {
-          Wr.close()
+          tf.close()
         }
-      } catch (Wr) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", Wr), !1
+      } catch (tf) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", tf), !1
       }
     }
-    var Xr = or(37271);
-    const nr = 8294400,
-      Sr = .92,
-      Er = 3;
-    class Br extends Error {
-      constructor(rr) {
-        super(`The photo came out blank ${rr} times`), this.name = "BlankPhotoError"
+    var sf = If(37261);
+    const Df = 8294400,
+      zf = .92,
+      uf = 3;
+    class Xf extends Error {
+      constructor(ff) {
+        super(`The photo came out blank ${ff} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Nr() {
-      (0, Vr.f)(), mr.d.set({
+    function of() {
+      (0, Lf.d)(), bf.c.set({
         screenshotMode: !0
       })
     }
 
-    function Ur() {
-      mr.d.set({
+    function Cf() {
+      bf.c.set({
         screenshotMode: !1
       })
     }
-    async function zr() {
-      const rr = performance.now(),
-        Wr = await async function(rr, Wr) {
-          let or = 0;
-          for (; or < Er;) {
-            let xr;
+    async function wf() {
+      const ff = performance.now(),
+        tf = await async function(ff, tf) {
+          let If = 0;
+          for (; If < uf;) {
+            let ef;
             try {
-              xr = await rr()
-            } catch (mr) {
-              if (0 === or) throw mr;
+              ef = await ff()
+            } catch (bf) {
+              if (0 === If) throw bf;
               return {
                 outcome: "failed",
-                error: mr,
-                blanks: or
+                error: bf,
+                blanks: If
               }
             }
-            if (!await Wr(xr)) return {
+            if (!await tf(ef)) return {
               outcome: "saved",
-              blob: xr,
-              blanks: or
+              blob: ef,
+              blanks: If
             };
-            or++
+            If++
           }
           return {
             outcome: "refused",
-            blanks: or
+            blanks: If
           }
         }((async () => {
           const {
-            width: rr,
-            height: Wr,
-            scale: or
-          } = function(rr, Wr, or) {
-            const mr = Math.max(1, rr),
-              xr = Math.max(1, Wr),
-              Vr = Math.min(Math.max(1, or), Math.sqrt(nr / (mr * xr)));
+            width: ff,
+            height: tf,
+            scale: If
+          } = function(ff, tf, If) {
+            const bf = Math.max(1, ff),
+              ef = Math.max(1, tf),
+              Lf = Math.min(Math.max(1, If), Math.sqrt(Df / (bf * ef)));
             return {
-              width: Math.round(mr * Vr),
-              height: Math.round(xr * Vr),
-              scale: Vr
+              width: Math.round(bf * Lf),
+              height: Math.round(ef * Lf),
+              scale: Lf
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await xr.devTools.capturePhoto(rr, Wr, {
-            scale: or,
-            type: Xr.e,
-            quality: Sr
+          return (await ef.devTools.capturePhoto(ff, tf, {
+            scale: If,
+            type: sf.g,
+            quality: zf
           })).blob
-        }), gr);
-      if (Wr.blanks > 0) {
-        const mr = (0, Zr.b)();
-        or.e(316).then((() => or(42450))).then((or => {
+        }), df);
+      if (tf.blanks > 0) {
+        const bf = (0, nf.d)();
+        If.e(316).then((() => If(42419))).then((If => {
           let {
-            reportBlankPhoto: xr
-          } = or;
-          xr(Wr.blanks, Wr.outcome, rr, mr)
-        })).catch((rr => {
-          console.warn("Screenshot mode: couldn't report a blank photo", rr)
+            reportBlankPhoto: ef
+          } = If;
+          ef(tf.blanks, tf.outcome, ff, bf)
+        })).catch((ff => {
+          console.warn("Screenshot mode: couldn't report a blank photo", ff)
         }))
       }
-      switch (Wr.outcome) {
+      switch (tf.outcome) {
         case "saved":
-          return new File([Wr.blob], function(rr) {
-            const Wr = rr => String(rr).padStart(2, "0"),
-              or = `${rr.getFullYear()}${Wr(rr.getMonth()+1)}${Wr(rr.getDate())}`,
-              mr = `${Wr(rr.getHours())}${Wr(rr.getMinutes())}${Wr(rr.getSeconds())}`;
-            return `bloxd-${or}-${mr}.${Xr.c}`
+          return new File([tf.blob], function(ff) {
+            const tf = ff => String(ff).padStart(2, "0"),
+              If = `${ff.getFullYear()}${tf(ff.getMonth()+1)}${tf(ff.getDate())}`,
+              bf = `${tf(ff.getHours())}${tf(ff.getMinutes())}${tf(ff.getSeconds())}`;
+            return `bloxd-${If}-${bf}.${sf.c}`
           }(new Date), {
-            type: Xr.e
+            type: sf.g
           });
         case "refused":
-          throw new Br(Wr.blanks);
+          throw new Xf(tf.blanks);
         case "failed":
-          throw Wr.error
+          throw tf.error
       }
     }
   },
-  37412: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      h: () => Vr,
-      i: () => xr,
-      m: () => Rr,
-      n: () => Zr
+  37405: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef,
+      f: () => Lf,
+      i: () => ef,
+      j: () => af,
+      n: () => nf
     });
-    var mr = or(699);
+    var bf = If(730);
 
-    function xr(rr, Wr) {
-      return !(0, mr.E)(Wr) && !(0, mr.E)(rr) && Wr in rr
+    function ef(ff, tf) {
+      return !(0, bf.D)(tf) && !(0, bf.D)(ff) && tf in ff
     }
 
-    function Vr(rr, Wr, or) {
-      var xr, Vr;
-      return (isNaN(or) || (0, mr.E)(Wr.currency) || !(0, mr.E)(rr) && Wr.currency in rr && or <= rr[Wr.currency].amount) && (null === (xr = Wr.canBuy) || void 0 === xr || xr) && !(null !== (Vr = Wr.hidden) && void 0 !== Vr && Vr)
+    function Lf(ff, tf, If) {
+      var ef, Lf;
+      return (isNaN(If) || (0, bf.D)(tf.currency) || !(0, bf.D)(ff) && tf.currency in ff && If <= ff[tf.currency].amount) && (null === (ef = tf.canBuy) || void 0 === ef || ef) && !(null !== (Lf = tf.hidden) && void 0 !== Lf && Lf)
     }
 
-    function Zr(rr) {
-      return rr ? Object.keys(rr).sort(((Wr, or) => {
-        var mr, xr, Vr, Zr;
-        const dr = (null !== (mr = null === (xr = rr[or]) || void 0 === xr ? void 0 : xr.sortPriority) && void 0 !== mr ? mr : 0) - (null !== (Vr = null === (Zr = rr[Wr]) || void 0 === Zr ? void 0 : Zr.sortPriority) && void 0 !== Vr ? Vr : 0);
-        return 0 !== dr ? dr : Wr.localeCompare(or)
+    function nf(ff) {
+      return ff ? Object.keys(ff).sort(((tf, If) => {
+        var bf, ef, Lf, nf;
+        const Ef = (null !== (bf = null === (ef = ff[If]) || void 0 === ef ? void 0 : ef.sortPriority) && void 0 !== bf ? bf : 0) - (null !== (Lf = null === (nf = ff[tf]) || void 0 === nf ? void 0 : nf.sortPriority) && void 0 !== Lf ? Lf : 0);
+        return 0 !== Ef ? Ef : tf.localeCompare(If)
       })) : []
     }
-    const dr = 3e3,
-      Rr = "openShopOnCategory"
+    const Ef = 3e3,
+      af = "openShopOnCategory"
   },
-  37530: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr,
-      d: () => dr
+  37513: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => af,
+      f: () => Ef
     });
-    var mr = or(68),
-      xr = or(6835),
-      Vr = or(103),
-      Zr = or(2376);
+    var bf = If(77),
+      ef = If(6836),
+      Lf = If(99),
+      nf = If(2455);
 
-    function dr(rr, Wr, or, Zr) {
-      (0, mr.useEffect)((() => {
-        var mr;
-        const dr = (0, xr.e)();
-        if (!Wr || null === dr || (0, Vr.isMobileApp)()) return;
-        const Rr = null === (mr = rr.current) || void 0 === mr ? void 0 : mr.querySelector(or);
-        return Rr ? dr(Rr, Zr) : void 0
-      }), [rr, Wr, or, Zr])
+    function Ef(ff, tf, If, nf) {
+      (0, bf.useEffect)((() => {
+        var bf;
+        const Ef = (0, ef.c)();
+        if (!tf || null === Ef || (0, Lf.isMobileApp)()) return;
+        const af = null === (bf = ff.current) || void 0 === bf ? void 0 : bf.querySelector(If);
+        return af ? Ef(af, nf) : void 0
+      }), [ff, tf, If, nf])
     }
 
-    function Rr(rr) {
-      const Wr = (0, mr.useRef)(null);
-      return dr(Wr, rr, ".InvenBody", (0, Zr.h)("inventory", (rr => null !== rr.chest)) ? "chest" : "inventory"), Wr
-    }
-  },
-  6835: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Vr,
-      g: () => xr
-    });
-    let mr = null;
-
-    function xr(rr) {
-      mr = rr
-    }
-
-    function Vr() {
-      return mr
+    function af(ff) {
+      const tf = (0, bf.useRef)(null);
+      return Ef(tf, ff, ".InvenBody", (0, nf.g)("inventory", (ff => null !== ff.chest)) ? "chest" : "inventory"), tf
     }
   },
-  37486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr
+  6836: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf,
+      e: () => ef
     });
-    const mr = {
+    let bf = null;
+
+    function ef(ff) {
+      bf = ff
+    }
+
+    function Lf() {
+      return bf
+    }
+  },
+  37471: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Lf
+    });
+    const bf = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      xr = {
-        ...mr,
+      ef = {
+        ...bf,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Vr = {
-        player: mr,
-        store: xr,
+      Lf = {
+        player: bf,
+        store: ef,
         showcase: {
-          ...xr,
+          ...ef,
           target: [0, 1.9, 0]
         }
       }
   },
-  37222: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr
+  37222: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => bf
     });
-    const mr = new Set(["chunkBorders"])
+    const bf = new Set(["chunkBorders"])
   },
-  37214: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      coreDevTools: () => xr,
-      devTools: () => Vr
+  37213: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      coreDevTools: () => ef,
+      devTools: () => Lf
     });
-    var mr = or(1443);
-    const xr = {
-      tools: or(37222).e,
+    var bf = If(1490);
+    const ef = {
+      tools: If(37222).d,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -1039,84 +1039,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Vr = new class {
+    const Lf = new class {
       constructor() {
-        this.host = xr
+        this.host = ef
       }
-      setHost(rr) {
-        this.host = null !== rr && void 0 !== rr ? rr : xr
+      setHost(ff) {
+        this.host = null !== ff && void 0 !== ff ? ff : ef
       }
-      supports(rr) {
-        return this.host.tools.has(rr)
+      supports(ff) {
+        return this.host.tools.has(ff)
       }
-      downloadScene(rr, Wr) {
-        return this.host.downloadScene(rr, Wr)
+      downloadScene(ff, tf) {
+        return this.host.downloadScene(ff, tf)
       }
-      setAmbientLightIntensity(rr) {
-        return this.host.setAmbientLightIntensity(rr)
+      setAmbientLightIntensity(ff) {
+        return this.host.setAmbientLightIntensity(ff)
       }
-      capturePhoto(rr, Wr, or) {
-        return this.host.capturePhoto(rr, Wr, or)
+      capturePhoto(ff, tf, If) {
+        return this.host.capturePhoto(ff, tf, If)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, mr.T)((() => {
-      Vr.setHost(xr)
+    (0, bf.K)((() => {
+      Lf.setHost(ef)
     }))
   },
-  37478: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => gr
+  37467: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Lf,
+      d: () => df
     });
-    var mr = or(1856),
-      xr = or(37486);
+    var bf = If(1903),
+      ef = If(37471);
 
-    function Vr(rr) {
-      var Wr;
+    function Lf(ff) {
+      var tf;
       return {
-        ...xr.c.store,
-        yaw: xr.c.store.yaw + (null !== (Wr = mr.b[rr].previewYaw) && void 0 !== Wr ? Wr : 0)
+        ...ef.e.store,
+        yaw: ef.e.store.yaw + (null !== (tf = bf.b[ff].previewYaw) && void 0 !== tf ? tf : 0)
       }
     }
 
-    function Zr(rr, Wr) {
-      rr instanceof Promise ? rr.then(Wr).catch((rr => {
-        console.error("Couldn't open the preview", rr)
-      })) : Wr(rr)
+    function nf(ff, tf) {
+      ff instanceof Promise ? ff.then(tf).catch((ff => {
+        console.error("Couldn't open the preview", ff)
+      })) : tf(ff)
     }
-    class dr {
-      constructor(rr) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Zr(rr, (rr => {
-          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(this.size.width, this.size.height), null !== this.view && rr.show(this.view))
+    class Ef {
+      constructor(ff) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, nf(ff, (ff => {
+          this.closed ? ff.close() : (this.opened = ff, null !== this.size && ff.resize(this.size.width, this.size.height), null !== this.view && ff.show(this.view))
         }))
       }
-      show(rr) {
-        var Wr;
-        this.view = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.show(rr)
+      show(ff) {
+        var tf;
+        this.view = ff, null === (tf = this.opened) || void 0 === tf || tf.show(ff)
       }
-      resize(rr, Wr) {
-        var or;
+      resize(ff, tf) {
+        var If;
         this.size = {
-          width: rr,
-          height: Wr
-        }, null === (or = this.opened) || void 0 === or || or.resize(rr, Wr)
+          width: ff,
+          height: tf
+        }, null === (If = this.opened) || void 0 === If || If.resize(ff, tf)
       }
       close() {
-        var rr;
-        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
+        var ff;
+        this.closed = !0, null === (ff = this.opened) || void 0 === ff || ff.close(), this.opened = null
       }
     }
-    class Rr {
-      constructor(rr) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(rr).then((rr => rr.ready)), Zr(rr, (rr => {
-          if (this.closed) rr.close();
+    class af {
+      constructor(ff) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(ff).then((ff => ff.ready)), nf(ff, (ff => {
+          if (this.closed) ff.close();
           else {
-            this.opened = rr, null !== this.size && rr.resize(...this.size);
-            for (const [Wr, or] of this.cosmetics) rr.setCosmetic(Wr, or);
-            null !== this.armour && rr.setArmour(this.armour), this.still && rr.setStill(!0), this.parked && rr.setParked(!0)
+            this.opened = ff, null !== this.size && ff.resize(...this.size);
+            for (const [tf, If] of this.cosmetics) ff.setCosmetic(tf, If);
+            null !== this.armour && ff.setArmour(this.armour), this.still && ff.setStill(!0), this.parked && ff.setParked(!0)
           }
         }))
       }
@@ -1124,63 +1124,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var rr, Wr;
-        return null !== (rr = null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.isReady()) && void 0 !== rr && rr
+        var ff, tf;
+        return null !== (ff = null === (tf = this.opened) || void 0 === tf ? void 0 : tf.isReady()) && void 0 !== ff && ff
       }
-      setCosmetic(rr, Wr) {
-        var or;
-        this.cosmetics.set(rr, Wr), null === (or = this.opened) || void 0 === or || or.setCosmetic(rr, Wr)
+      setCosmetic(ff, tf) {
+        var If;
+        this.cosmetics.set(ff, tf), null === (If = this.opened) || void 0 === If || If.setCosmetic(ff, tf)
       }
-      setNametag(rr) {
-        var Wr;
-        null === (Wr = this.opened) || void 0 === Wr || Wr.setNametag(rr)
+      setNametag(ff) {
+        var tf;
+        null === (tf = this.opened) || void 0 === tf || tf.setNametag(ff)
       }
-      playEmote(rr) {
-        var Wr;
-        null === (Wr = this.opened) || void 0 === Wr || Wr.playEmote(rr)
+      playEmote(ff) {
+        var tf;
+        null === (tf = this.opened) || void 0 === tf || tf.playEmote(ff)
       }
-      setArmour(rr) {
-        var Wr;
-        this.armour = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setArmour(rr)
+      setArmour(ff) {
+        var tf;
+        this.armour = ff, null === (tf = this.opened) || void 0 === tf || tf.setArmour(ff)
       }
-      setParked(rr) {
-        var Wr;
-        this.parked = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setParked(rr)
+      setParked(ff) {
+        var tf;
+        this.parked = ff, null === (tf = this.opened) || void 0 === tf || tf.setParked(ff)
       }
-      setStill(rr) {
-        var Wr;
-        this.still = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setStill(rr)
+      setStill(ff) {
+        var tf;
+        this.still = ff, null === (tf = this.opened) || void 0 === tf || tf.setStill(ff)
       }
-      setOrbit(rr) {
-        var Wr;
-        null === (Wr = this.opened) || void 0 === Wr || Wr.setOrbit(rr)
+      setOrbit(ff) {
+        var tf;
+        null === (tf = this.opened) || void 0 === tf || tf.setOrbit(ff)
       }
       resetCamera() {
-        var rr;
-        null === (rr = this.opened) || void 0 === rr || rr.resetCamera()
+        var ff;
+        null === (ff = this.opened) || void 0 === ff || ff.resetCamera()
       }
-      async untilDrawn(rr) {
-        var Wr;
-        await this.ready, await (null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.untilDrawn(rr))
+      async untilDrawn(ff) {
+        var tf;
+        await this.ready, await (null === (tf = this.opened) || void 0 === tf ? void 0 : tf.untilDrawn(ff))
       }
       resize() {
-        for (var rr, Wr = arguments.length, or = new Array(Wr), mr = 0; mr < Wr; mr++) or[mr] = arguments[mr];
-        this.size = or, null === (rr = this.opened) || void 0 === rr || rr.resize(...or)
+        for (var ff, tf = arguments.length, If = new Array(tf), bf = 0; bf < tf; bf++) If[bf] = arguments[bf];
+        this.size = If, null === (ff = this.opened) || void 0 === ff || ff.resize(...If)
       }
       close() {
-        var rr;
-        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
+        var ff;
+        this.closed = !0, null === (ff = this.opened) || void 0 === ff || ff.close(), this.opened = null
       }
     }
-    const gr = new class {
+    const df = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(rr) {
-        this.host = rr
+      setHost(ff) {
+        this.host = ff
       }
-      setDefaultHost(rr) {
-        this.makeDefault = rr
+      setDefaultHost(ff) {
+        this.makeDefault = ff
       }
       current() {
         if (null === this.host) {
@@ -1189,14 +1189,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(rr) {
-        return new dr(this.current().openMob(rr))
+      openMob(ff) {
+        return new Ef(this.current().openMob(ff))
       }
-      openPet(rr) {
-        return new dr(this.current().openPet(rr))
+      openPet(ff) {
+        return new Ef(this.current().openPet(ff))
       }
-      openMobLineup(rr) {
-        return new dr(this.current().openMobLineup(rr))
+      openMobLineup(ff) {
+        return new Ef(this.current().openMobLineup(ff))
       }
       client() {
         return this.current().client
@@ -1204,74 +1204,74 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(rr, Wr) {
-        return new Rr(this.current().openCharacter(rr, Wr))
+      openCharacter(ff, tf) {
+        return new af(this.current().openCharacter(ff, tf))
       }
     }
   },
-  37476: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr.c,
-      f: () => Zr,
-      j: () => mr.d
+  37459: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => bf.b,
+      c: () => nf,
+      e: () => bf.d
     });
-    var mr = or(37478);
-    class xr {
-      constructor(rr) {
-        this.load = rr, this.loaded = null, this.loading = null
+    var bf = If(37467);
+    class ef {
+      constructor(ff) {
+        this.load = ff, this.loaded = null, this.loading = null
       }
-      run(rr) {
-        return null !== this.loaded ? rr(this.loaded) : (this.loading ??= this.load().then((rr => (this.loaded = rr, rr)), (rr => {
-          throw this.loading = null, rr
-        })), this.loading.then(rr))
+      run(ff) {
+        return null !== this.loaded ? ff(this.loaded) : (this.loading ??= this.load().then((ff => (this.loaded = ff, ff)), (ff => {
+          throw this.loading = null, ff
+        })), this.loading.then(ff))
       }
     }
-    class Vr {
+    class Lf {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new xr((() => Promise.all([or.e(97), or.e(131), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(319), or.e(299), or.e(298), or.e(104), or.e(284), or.e(129), or.e(287), or.e(233), or.e(153), or.e(198), or.e(103), or.e(318), or.e(121), or.e(277)]).then((() => or(42472))))), this.characterScene = new xr((() => Promise.all([or.e(97), or.e(131), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(190), or.e(319), or.e(299), or.e(298), or.e(104), or.e(253), or.e(284), or.e(129), or.e(287), or.e(125), or.e(233), or.e(153), or.e(198), or.e(103), or.e(318), or.e(121), or.e(197)]).then((() => or(43432)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new ef((() => Promise.all([If.e(97), If.e(131), If.e(101), If.e(98), If.e(100), If.e(102), If.e(99), If.e(319), If.e(299), If.e(298), If.e(104), If.e(284), If.e(129), If.e(287), If.e(233), If.e(153), If.e(198), If.e(103), If.e(318), If.e(121), If.e(277)]).then((() => If(42441))))), this.characterScene = new ef((() => Promise.all([If.e(97), If.e(131), If.e(101), If.e(98), If.e(100), If.e(102), If.e(99), If.e(190), If.e(319), If.e(299), If.e(298), If.e(104), If.e(253), If.e(284), If.e(129), If.e(287), If.e(125), If.e(233), If.e(153), If.e(198), If.e(103), If.e(318), If.e(121), If.e(197)]).then((() => If(43457)))))
       }
-      openMob(rr) {
-        return this.mobScene.run((Wr => Wr.openMobPreview(rr)))
+      openMob(ff) {
+        return this.mobScene.run((tf => tf.openMobPreview(ff)))
       }
-      openPet(rr) {
-        return this.mobScene.run((Wr => Wr.openPetPreview(rr)))
+      openPet(ff) {
+        return this.mobScene.run((tf => tf.openPetPreview(ff)))
       }
-      openMobLineup(rr) {
-        return this.mobScene.run((Wr => Wr.openMobLineupPreview(rr)))
+      openMobLineup(ff) {
+        return this.mobScene.run((tf => tf.openMobLineupPreview(ff)))
       }
-      openCharacter(rr, Wr) {
-        return this.characterScene.run((or => or.openCharacterPreview(rr, Wr)))
+      openCharacter(ff, tf) {
+        return this.characterScene.run((If => If.openCharacterPreview(ff, tf)))
       }
     }
 
-    function Zr(rr) {
-      return mr.d.openMobLineup(rr)
+    function nf(ff) {
+      return bf.d.openMobLineup(ff)
     }
-    mr.d.setDefaultHost((() => new Vr))
+    bf.d.setDefaultHost((() => new Lf))
   },
-  37262: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      c: () => xr
+  37255: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      g: () => ef
     });
-    let mr = null;
+    let bf = null;
 
-    function xr() {
-      mr = performance.now()
+    function ef() {
+      bf = performance.now()
     }
 
-    function Vr() {
-      return mr
+    function Lf() {
+      return bf
     }
   },
-  37434: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      i: () => xr
+  37428: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf,
+      g: () => ef
     });
-    const mr = "bedwarsQuickBuy",
-      xr = ["damage", "protection", "generator"]
+    const bf = "bedwarsQuickBuy",
+      ef = ["damage", "protection", "generator"]
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

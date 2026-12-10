@@ -1,248 +1,248 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  40083: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      GiftOpening: () => ZW
+  40104: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      GiftOpening: () => dt
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1329),
-      dr = or(20),
-      Rr = or(1776),
-      gr = or(37486),
-      Xr = or(6268),
-      nr = or(1733),
-      Sr = or(1644),
-      Er = or(3894),
-      Br = or(4475),
-      Nr = or(3880),
-      Ur = or(1267),
-      zr = or(5468),
-      Dr = or(1425);
-    const pr = {
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1379),
+      Ef = If(22),
+      af = If(1799),
+      df = If(37471),
+      sf = If(6271),
+      Df = If(1768),
+      zf = If(1686),
+      uf = If(3920),
+      Xf = If(4458),
+      of = If(3914),
+      Cf = If(1299),
+      wf = If(5433),
+      Uf = If(1474);
+    const Jf = {
       festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
       sweater: "\u2744"
     };
 
-    function Kr(rr) {
+    function rf(ff) {
       let {
-        wrap: Wr,
-        className: or,
-        rootRef: mr,
-        bodyRef: xr,
-        lidRef: Zr,
-        seamRef: dr
-      } = rr;
-      const Rr = pr[Wr];
-      return (0, Dr.jsxs)("div", {
-        className: Vr()("GiftBox", `GiftBoxWrap_${Wr}`, or),
-        ref: mr,
-        children: [(0, Dr.jsx)("div", {
+        wrap: tf,
+        className: If,
+        rootRef: bf,
+        bodyRef: ef,
+        lidRef: nf,
+        seamRef: Ef
+      } = ff;
+      const af = Jf[tf];
+      return (0, Uf.jsxs)("div", {
+        className: Lf()("GiftBox", `GiftBoxWrap_${tf}`, If),
+        ref: bf,
+        children: [(0, Uf.jsx)("div", {
           className: "GiftBoxPlinth"
-        }), (0, Dr.jsxs)("div", {
+        }), (0, Uf.jsxs)("div", {
           className: "GiftBoxBody",
-          ref: xr,
-          children: [(0, Dr.jsxs)("div", {
+          ref: ef,
+          children: [(0, Uf.jsxs)("div", {
             className: "GiftBoxCube",
-            children: [(0, Dr.jsxs)("div", {
+            children: [(0, Uf.jsxs)("div", {
               className: "GiftBoxFace GiftBoxFront",
-              children: [Rr && (0, Dr.jsx)("span", {
+              children: [af && (0, Uf.jsx)("span", {
                 className: "GiftBoxPrint",
-                children: Rr
-              }), "blocks" === Wr && (0, Dr.jsxs)("svg", {
+                children: af
+              }), "blocks" === tf && (0, Uf.jsxs)("svg", {
                 className: "GiftBoxCracks",
                 viewBox: "0 0 100 80",
                 "aria-hidden": !0,
-                children: [(0, Dr.jsx)("polyline", {
+                children: [(0, Uf.jsx)("polyline", {
                   points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, Dr.jsx)("polyline", {
+                }), (0, Uf.jsx)("polyline", {
                   points: "44,18 24,26 14,44"
-                }), (0, Dr.jsx)("polyline", {
+                }), (0, Uf.jsx)("polyline", {
                   points: "56,30 78,36 90,58"
                 })]
               })]
-            }), (0, Dr.jsx)("div", {
+            }), (0, Uf.jsx)("div", {
               className: "GiftBoxFace GiftBoxSide"
-            }), (0, Dr.jsxs)("div", {
+            }), (0, Uf.jsxs)("div", {
               className: "GiftBoxLid",
-              ref: Zr,
-              children: [(0, Dr.jsx)("div", {
+              ref: nf,
+              children: [(0, Uf.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, Dr.jsx)("div", {
+              }), (0, Uf.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, Dr.jsx)("div", {
+              }), (0, Uf.jsx)("div", {
                 className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, Dr.jsxs)("div", {
+              }), (0, Uf.jsxs)("div", {
                 className: "GiftBoxBow",
-                children: [(0, Dr.jsx)("div", {
+                children: [(0, Uf.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, Dr.jsx)("div", {
+                }), (0, Uf.jsx)("div", {
                   className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, Dr.jsx)("div", {
+                }), (0, Uf.jsx)("div", {
                   className: "GiftBoxBowKnot"
                 })]
               })]
             })]
-          }), (0, Dr.jsx)("div", {
+          }), (0, Uf.jsx)("div", {
             className: "GiftBoxSeam",
-            ref: dr
+            ref: Ef
           })]
         })]
       })
     }
-    var Lr = or(6109),
-      lr = or(4636),
-      Qr = or(3746);
+    var Tf = If(6085),
+      Of = If(4593),
+      kf = If(3737);
 
-    function Fr(rr, Wr) {
-      const [or] = Wr.cosmeticPacks;
-      return void 0 !== or ? (0, Qr.j)(or) : Wr.superDays > 0 ? rr("paymentHistory:superRankDays", {
-        count: Wr.superDays
-      }) : Wr.hyperDays > 0 ? rr("paymentHistory:hyperRankDays", {
-        count: Wr.hyperDays
-      }) : void 0 !== Wr.seasonPassLevel ? rr("paymentHistory:seasonPassLevel", {
-        level: Wr.seasonPassLevel
-      }) : rr("paymentHistory:premiumCurrency", {
-        count: Wr.premiumCurrency
+    function Kf(ff, tf) {
+      const [If] = tf.cosmeticPacks;
+      return void 0 !== If ? (0, kf.j)(If) : tf.superDays > 0 ? ff("paymentHistory:superRankDays", {
+        count: tf.superDays
+      }) : tf.hyperDays > 0 ? ff("paymentHistory:hyperRankDays", {
+        count: tf.hyperDays
+      }) : void 0 !== tf.seasonPassLevel ? ff("paymentHistory:seasonPassLevel", {
+        level: tf.seasonPassLevel
+      }) : ff("paymentHistory:premiumCurrency", {
+        count: tf.premiumCurrency
       })
     }
 
-    function ar(rr) {
-      var Wr, or;
+    function lf(ff) {
+      var tf, If;
       const {
-        t: mr
-      } = (0, Zr.v)(), xr = (0, lr.e)(null !== (Wr = rr.message) && void 0 !== Wr ? Wr : "");
-      return null === xr ? null : mr(xr.key, {
-        name: rr.recipientName,
-        tier: null !== (or = rr.tierLabel) && void 0 !== or ? or : ""
+        t: bf
+      } = (0, nf.B)(), ef = (0, Of.g)(null !== (tf = ff.message) && void 0 !== tf ? tf : "");
+      return null === ef ? null : bf(ef.key, {
+        name: ff.recipientName,
+        tier: null !== (If = ff.tierLabel) && void 0 !== If ? If : ""
       })
     }
 
-    function Cr(rr) {
+    function Bf(ff) {
       let {
-        gift: Wr,
-        shown: or
-      } = rr;
+        gift: tf,
+        shown: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Zr.v)(), xr = ar(Wr);
-      return (0, Dr.jsxs)("div", {
-        className: Vr()("GiftOpeningCard", {
-          GiftOpeningCardShown: or
+        t: bf
+      } = (0, nf.B)(), ef = lf(tf);
+      return (0, Uf.jsxs)("div", {
+        className: Lf()("GiftOpeningCard", {
+          GiftOpeningCardShown: If
         }),
-        children: [(0, Dr.jsx)("div", {
+        children: [(0, Uf.jsx)("div", {
           className: "GiftOpeningItem SmallTextBold",
-          children: Fr(mr, Wr.items)
-        }), null !== xr && (0, Dr.jsx)("div", {
+          children: Kf(bf, tf.items)
+        }), null !== ef && (0, Uf.jsx)("div", {
           className: "GiftOpeningCardMessage SmallTextLight",
-          children: xr
-        }), (0, Dr.jsx)("div", {
+          children: ef
+        }), (0, Uf.jsx)("div", {
           className: "GiftOpeningFrom SmallTextLight",
-          children: Wr.senderName
+          children: tf.senderName
         })]
       })
     }
 
-    function Ar(rr) {
+    function Qf(ff) {
       let {
-        gift: Wr
-      } = rr;
-      const or = ar(Wr);
-      return null === or ? null : (0, Dr.jsx)("div", {
+        gift: tf
+      } = ff;
+      const If = lf(tf);
+      return null === If ? null : (0, Uf.jsx)("div", {
         className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${or}"`
+        children: `"${If}"`
       })
     }
 
-    function fr(rr) {
+    function Yf(ff) {
       let {
-        gift: Wr,
-        preview: or,
-        analyticsValue: mr,
-        onReplay: xr,
-        onClose: Vr
-      } = rr;
+        gift: tf,
+        preview: If,
+        analyticsValue: bf,
+        onReplay: ef,
+        onClose: Lf
+      } = ff;
       const {
-        t: gr
-      } = (0, Zr.v)(), {
-        gameState: Xr
-      } = (0, dr.s)(["gameState"]), Er = !or && Wr.items.cosmeticPacks.length > 0 && !(0, dr.h)(Xr);
-      return (0, Dr.jsxs)("div", {
+        t: df
+      } = (0, nf.B)(), {
+        gameState: sf
+      } = (0, Ef.m)(["gameState"]), uf = !If && tf.items.cosmeticPacks.length > 0 && !(0, Ef.d)(sf);
+      return (0, Uf.jsxs)("div", {
         className: "GiftOpeningButtons",
-        children: [or && (0, Dr.jsxs)(nr.e, {
+        children: [If && (0, Uf.jsxs)(Df.i, {
           className: "GiftOpeningButton",
           touchPressOn: "pointerup",
-          onClick: xr,
-          children: [(0, Dr.jsx)(Sr.e, {
+          onClick: ef,
+          children: [(0, Uf.jsx)(zf.b, {
             name: "rotate-right"
-          }), " ", gr("giftOpening:replay")]
-        }), Er && (0, Dr.jsx)(nr.e, {
+          }), " ", df("giftOpening:replay")]
+        }), uf && (0, Uf.jsx)(Df.i, {
           className: "GiftOpeningButton",
           padDefaultFocus: !0,
           touchPressOn: "pointerup",
           onClick: () => {
-            (0, Rr.reportAnalyticsClick)({
+            (0, af.reportAnalyticsClick)({
               id: "gift.open_customise",
-              value: mr
-            }), (0, Qr.l)(), Vr()
+              value: bf
+            }), (0, kf.m)(), Lf()
           },
-          children: gr("general:customize")
-        }), (0, Dr.jsx)(nr.e, {
+          children: df("general:customize")
+        }), (0, Uf.jsx)(Df.i, {
           className: "GiftOpeningButton",
-          padDefaultFocus: !Er,
+          padDefaultFocus: !uf,
           touchPressOn: "pointerup",
-          onClick: Vr,
-          children: gr(or ? "giftOpening:back" : "giftOpening:done")
+          onClick: Lf,
+          children: df(If ? "giftOpening:back" : "giftOpening:done")
         })]
       })
     }
-    var wr = or(40089);
-    const Or = {
+    var Af = If(40107);
+    const Sf = {
         1: "harp_pling",
         2: "exp_levelup",
         3: "trumpetFlare"
       },
-      kr = {
+      Vf = {
         wobble: "chestClose",
         pop: "chestOpen",
         sparkle: "exp_collect"
       },
-      hr = {
+      jf = {
         wobble: .55,
         pop: .8,
         sparkle: .4,
         sting: .7
       };
 
-    function cr(rr, Wr) {
-      return "sting" === rr ? Or[Wr] : kr[rr]
+    function Rf(ff, tf) {
+      return "sting" === ff ? Sf[tf] : Vf[ff]
     }
 
-    function br(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+    function Pf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
       try {
-        wr.e.play(cr(rr, Wr), hr[rr]).rate(Math.pow(2, 2 * or / 12))
-      } catch (mr) {
-        console.warn("[gift-opening] a sound failed to play", mr)
+        Af.c.play(Rf(ff, tf), jf[ff]).rate(Math.pow(2, 2 * If / 12))
+      } catch (bf) {
+        console.warn("[gift-opening] a sound failed to play", bf)
       }
     }
-    const Gr = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class tr {
-      constructor(rr, Wr) {
-        this.parts = rr, this.options = Wr, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+    const yf = "cubic-bezier(0.22, 1, 0.36, 1)";
+    class mf {
+      constructor(ff, tf) {
+        this.parts = ff, this.options = tf, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
       }
-      setPhase(rr) {
-        this.phase = rr, this.options.onPhase(rr)
+      setPhase(ff) {
+        this.phase = ff, this.options.onPhase(ff)
       }
-      at(rr, Wr) {
-        this.timers.push(setTimeout(Wr, rr))
+      at(ff, tf) {
+        this.timers.push(setTimeout(tf, ff))
       }
-      animate(rr, Wr, or) {
-        this.animations.push(rr.animate(Wr, {
+      animate(ff, tf, If) {
+        this.animations.push(ff.animate(tf, {
           fill: "forwards",
-          ...or
+          ...If
         }))
       }
       markOpened() {
@@ -250,9 +250,9 @@ export const modules = {
       }
       arrive() {
         const {
-          timeline: rr,
-          reducedMotion: Wr
-        } = this.options, or = Wr ? [{
+          timeline: ff,
+          reducedMotion: tf
+        } = this.options, If = tf ? [{
           opacity: 0
         }, {
           opacity: 1
@@ -270,10 +270,10 @@ export const modules = {
         }, {
           transform: "none"
         }];
-        this.animate(this.parts.body, or, {
-          duration: Wr ? 200 : rr.arriveMs,
+        this.animate(this.parts.body, If, {
+          duration: tf ? 200 : ff.arriveMs,
           fill: "none"
-        }), this.at(Wr ? 200 : rr.arriveMs, (() => {
+        }), this.at(tf ? 200 : ff.arriveMs, (() => {
           this.setPhase("wait")
         }))
       }
@@ -303,105 +303,105 @@ export const modules = {
           transform: "none"
         }], {
           duration: 300
-        }), br("sting", this.options.tier), this.at(300, (() => {
+        }), Pf("sting", this.options.tier), this.at(300, (() => {
           this.setPhase("done")
         }))
       }
       charge() {
         const {
-          timeline: rr,
-          tier: Wr,
-          fx: or
+          timeline: ff,
+          tier: tf,
+          fx: If
         } = this.options;
         this.setPhase("charge");
-        const mr = rr.wobbles,
-          xr = rr.burstAt,
-          Vr = (rr.chargeMs - 80) / mr.length,
-          Zr = [{
+        const bf = ff.wobbles,
+          ef = ff.burstAt,
+          Lf = (ff.chargeMs - 80) / bf.length,
+          nf = [{
             transform: "none",
             offset: 0
           }, {
             transform: "scale(1.06, 0.92)",
-            offset: 80 / xr
+            offset: 80 / ef
           }];
-        mr.forEach(((rr, or) => {
-          const mr = 80 + or * Vr;
-          Zr.push({
-            transform: `rotate(${rr}deg) translateX(${.3*rr}px)`,
-            offset: (mr + .3 * Vr) / xr
-          }), Zr.push({
-            transform: `rotate(${-rr}deg) translateX(${.3*-rr}px)`,
-            offset: (mr + .75 * Vr) / xr
-          }), this.at(mr, (() => {
-            br("wobble", Wr, or)
+        bf.forEach(((ff, If) => {
+          const bf = 80 + If * Lf;
+          nf.push({
+            transform: `rotate(${ff}deg) translateX(${.3*ff}px)`,
+            offset: (bf + .3 * Lf) / ef
+          }), nf.push({
+            transform: `rotate(${-ff}deg) translateX(${.3*-ff}px)`,
+            offset: (bf + .75 * Lf) / ef
+          }), this.at(bf, (() => {
+            Pf("wobble", tf, If)
           }))
-        })), Zr.push({
+        })), nf.push({
           transform: "rotate(0deg)",
-          offset: rr.chargeMs / xr
-        }), Zr.push({
+          offset: ff.chargeMs / ef
+        }), nf.push({
           transform: "scale(1.12, 0.84)",
-          offset: (rr.chargeMs + 40) / xr
-        }), Zr.push({
+          offset: (ff.chargeMs + 40) / ef
+        }), nf.push({
           transform: "scale(1.12, 0.84)",
           offset: 1
-        }), this.animate(this.parts.body, Zr, {
-          duration: xr
+        }), this.animate(this.parts.body, nf, {
+          duration: ef
         });
-        const dr = [{
+        const Ef = [{
           opacity: 0,
           transform: "translate(-50%, -50%) scale(0.6)"
         }];
-        mr.forEach(((rr, Wr) => {
-          const or = (Wr + 1) / (mr.length + .5);
-          dr.push({
-            opacity: or,
-            transform: `translate(-50%, -50%) scale(${.7+.5*or})`,
-            offset: (80 + (Wr + 1) * Vr) / xr
+        bf.forEach(((ff, tf) => {
+          const If = (tf + 1) / (bf.length + .5);
+          Ef.push({
+            opacity: If,
+            transform: `translate(-50%, -50%) scale(${.7+.5*If})`,
+            offset: (80 + (tf + 1) * Lf) / ef
           })
-        })), dr.push({
+        })), Ef.push({
           opacity: 1,
           transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, dr, {
-          duration: xr,
+        }), this.animate(this.parts.seam, Ef, {
+          duration: ef,
           easing: "linear"
         });
-        const Rr = this.parts.box.querySelector(".GiftBoxCracks");
-        Rr && this.animate(Rr, [{
+        const af = this.parts.box.querySelector(".GiftBoxCracks");
+        af && this.animate(af, [{
           opacity: 0
         }, {
           opacity: 1
         }], {
-          duration: xr,
+          duration: ef,
           easing: "steps(3, end)"
         });
         const {
-          x: gr,
-          y: Xr
+          x: df,
+          y: sf
         } = this.boxCentre();
-        null === or || void 0 === or || or.charge(gr, Xr, rr.chargeMs), this.at(xr, (() => {
-          this.burst(xr)
+        null === If || void 0 === If || If.charge(df, sf, ff.chargeMs), this.at(ef, (() => {
+          this.burst(ef)
         }))
       }
       boxCentre() {
-        const rr = this.parts.box.getBoundingClientRect();
+        const ff = this.parts.box.getBoundingClientRect();
         return {
-          x: rr.left + rr.width / 2,
-          y: rr.top + .45 * rr.height,
-          floorY: rr.bottom
+          x: ff.left + ff.width / 2,
+          y: ff.top + .45 * ff.height,
+          floorY: ff.bottom
         }
       }
-      burst(rr) {
+      burst(ff) {
         const {
-          timeline: Wr,
-          tier: or,
-          fx: mr
+          timeline: tf,
+          tier: If,
+          fx: bf
         } = this.options;
         if (this.popped) return;
         this.popped = !0, this.markOpened();
-        const xr = Wr => Math.max(0, Wr - rr),
-          Vr = {
+        const ef = tf => Math.max(0, tf - ff),
+          Lf = {
             duration: 620,
-            easing: Gr
+            easing: yf
           };
         this.animate(this.parts.lid, [{
           transform: "translateY(-0.36em)"
@@ -410,15 +410,15 @@ export const modules = {
           offset: .55
         }, {
           transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], Vr);
-        for (const gr of this.parts.lid.querySelectorAll(":scope > *")) this.animate(gr, [{
+        }], Lf);
+        for (const df of this.parts.lid.querySelectorAll(":scope > *")) this.animate(df, [{
           opacity: 1
         }, {
           opacity: 1,
           offset: .55
         }, {
           opacity: 0
-        }], Vr);
+        }], Lf);
         if (this.animate(this.parts.body, [{
             transform: "scale(1.12, 0.84)"
           }, {
@@ -437,11 +437,11 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3)"
           }], {
             duration: 380,
-            easing: Gr
-          }), Wr.flashAlpha > 0 && this.animate(this.parts.flash, [{
+            easing: yf
+          }), tf.flashAlpha > 0 && this.animate(this.parts.flash, [{
             opacity: 0
           }, {
-            opacity: Wr.flashAlpha,
+            opacity: tf.flashAlpha,
             offset: .2
           }, {
             opacity: 0
@@ -456,7 +456,7 @@ export const modules = {
             transform: "translate(-50%, -50%) scale(3.6)"
           }], {
             duration: 520,
-            easing: Gr
+            easing: yf
           }), this.animate(this.parts.beam, [{
             opacity: 0,
             transform: "translateX(-50%) scaleY(0)"
@@ -469,17 +469,17 @@ export const modules = {
             transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
           }], {
             duration: 900,
-            easing: Gr
-          }), Wr.kickPx > 0) {
-          const rr = Wr.kickPx;
+            easing: yf
+          }), tf.kickPx > 0) {
+          const ff = tf.kickPx;
           this.animate(this.parts.shake, [{
             transform: "none"
           }, {
-            transform: `translate(${rr}px, ${-rr}px)`
+            transform: `translate(${ff}px, ${-ff}px)`
           }, {
-            transform: `translate(${.7*-rr}px, ${.5*rr}px)`
+            transform: `translate(${.7*-ff}px, ${.5*ff}px)`
           }, {
-            transform: `translate(${.4*rr}px, ${.3*rr}px)`
+            transform: `translate(${.4*ff}px, ${.3*ff}px)`
           }, {
             transform: "none"
           }], {
@@ -488,25 +488,25 @@ export const modules = {
             fill: "none"
           })
         }
-        br("pop", or), br("sparkle", or, 2);
+        Pf("pop", If), Pf("sparkle", If, 2);
         const {
-          x: Zr,
-          y: dr,
-          floorY: Rr
+          x: nf,
+          y: Ef,
+          floorY: af
         } = this.boxCentre();
-        null === mr || void 0 === mr || mr.burst(Zr, dr, Wr.burstParticles, Rr), this.at(xr(Wr.revealAt), (() => {
+        null === bf || void 0 === bf || bf.burst(nf, Ef, tf.burstParticles, af), this.at(ef(tf.revealAt), (() => {
           this.reveal()
-        })), this.at(xr(Wr.cardAt), (() => {
+        })), this.at(ef(tf.cardAt), (() => {
           this.setPhase("card")
-        })), this.at(xr(Wr.buttonsAt), (() => {
+        })), this.at(ef(tf.buttonsAt), (() => {
           this.setPhase("done")
         }))
       }
       reveal() {
         const {
-          timeline: rr,
-          tier: Wr,
-          fx: or
+          timeline: ff,
+          tier: tf,
+          fx: If
         } = this.options;
         this.setPhase("reveal"), this.animate(this.parts.character, [{
           opacity: 0,
@@ -520,7 +520,7 @@ export const modules = {
           transform: "none"
         }], {
           duration: 520,
-          easing: Gr
+          easing: yf
         }), this.animate(this.parts.body, [{
           opacity: 1,
           transform: "none"
@@ -531,31 +531,31 @@ export const modules = {
           duration: 420,
           delay: 120,
           easing: "ease-in"
-        }), br("sting", Wr), null === or || void 0 === or || or.linger(this.boxCentre().x, rr.buttonsAt - rr.revealAt + 1500, rr.rain)
+        }), Pf("sting", tf), null === If || void 0 === If || If.linger(this.boxCentre().x, ff.buttonsAt - ff.revealAt + 1500, ff.rain)
       }
       skip() {
-        var rr;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (rr = this.options.fx) || void 0 === rr || rr.clear());
+        var ff;
+        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (ff = this.options.fx) || void 0 === ff || ff.clear());
         this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
       }
       cancelAnimations() {
-        for (const rr of this.animations) rr.cancel();
+        for (const ff of this.animations) ff.cancel();
         this.animations = []
       }
       clearTimers() {
-        for (const rr of this.timers) clearTimeout(rr);
+        for (const ff of this.timers) clearTimeout(ff);
         this.timers = []
       }
       dispose() {
         this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
       }
     }
-    var er = or(4638);
-    const Ir = {
+    var hf = If(4599);
+    const vf = {
       2: 500,
       3: 1200
     };
-    const vr = {
+    const Nf = {
       1: {
         arriveMs: 450,
         wobbles: [5, 9],
@@ -597,71 +597,71 @@ export const modules = {
       }
     };
 
-    function Mr(rr) {
-      const Wr = vr[rr];
+    function Gf(ff) {
+      const tf = Nf[ff];
       return {
-        ...Wr,
-        burstAt: Wr.chargeMs + Wr.hitStopMs
+        ...tf,
+        burstAt: tf.chargeMs + tf.hitStopMs
       }
     }
-    const Jr = {
+    const Zf = {
       1: "#5ab8ff",
       2: "#b673ff",
       3: "#ffc83d"
     };
 
-    function qr(rr, Wr, or) {
-      const mr = document.createElement("canvas"),
-        xr = Math.ceil(rr * Wr);
-      mr.width = xr, mr.height = xr;
-      const Vr = mr.getContext("2d");
-      return Vr && or(Vr, xr), {
-        image: mr
+    function xf(ff, tf, If) {
+      const bf = document.createElement("canvas"),
+        ef = Math.ceil(ff * tf);
+      bf.width = ef, bf.height = ef;
+      const Lf = bf.getContext("2d");
+      return Lf && If(Lf, ef), {
+        image: bf
       }
     }
 
-    function Hr(rr, Wr) {
-      return qr(16, Wr, ((Wr, or) => {
-        Wr.fillStyle = rr, Wr.fillRect(.3 * or, 0, .4 * or, or)
+    function Mf(ff, tf) {
+      return xf(16, tf, ((tf, If) => {
+        tf.fillStyle = ff, tf.fillRect(.3 * If, 0, .4 * If, If)
       }))
     }
 
-    function ur(rr, Wr, or) {
-      return qr(14, or, ((or, mr) => {
-        or.fillStyle = Wr, or.fillRect(0, 0, mr, mr), or.fillStyle = rr, or.fillRect(0, 0, mr, .35 * mr)
+    function Wf(ff, tf, If) {
+      return xf(14, If, ((If, bf) => {
+        If.fillStyle = tf, If.fillRect(0, 0, bf, bf), If.fillStyle = ff, If.fillRect(0, 0, bf, .35 * bf)
       }))
     }
 
-    function Tr(rr, Wr) {
-      return qr(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, Wr, ((Wr, or) => {
-        const mr = or / 2;
-        Wr.fillStyle = rr, Wr.beginPath();
-        for (let rr = 0; rr < 10; rr++) {
-          const or = rr % 2 === 0 ? mr : .45 * mr,
-            xr = -Math.PI / 2 + rr * Math.PI / 5;
-          Wr.lineTo(mr + Math.cos(xr) * or, mr + Math.sin(xr) * or)
+    function qf(ff, tf) {
+      return xf(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, tf, ((tf, If) => {
+        const bf = If / 2;
+        tf.fillStyle = ff, tf.beginPath();
+        for (let ff = 0; ff < 10; ff++) {
+          const If = ff % 2 === 0 ? bf : .45 * bf,
+            ef = -Math.PI / 2 + ff * Math.PI / 5;
+          tf.lineTo(bf + Math.cos(ef) * If, bf + Math.sin(ef) * If)
         }
-        Wr.closePath(), Wr.fill()
+        tf.closePath(), tf.fill()
       }))
     }
 
-    function Yr(rr, Wr) {
-      return qr(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, Wr, ((Wr, or) => {
-        const mr = Wr.createRadialGradient(or / 2, or / 2, 0, or / 2, or / 2, or / 2);
-        mr.addColorStop(0, "rgba(255,255,255,1)"), mr.addColorStop(.25, rr), mr.addColorStop(1, "rgba(0,0,0,0)"), Wr.fillStyle = mr, Wr.fillRect(0, 0, or, or)
+    function gf(ff, tf) {
+      return xf(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, tf, ((tf, If) => {
+        const bf = tf.createRadialGradient(If / 2, If / 2, 0, If / 2, If / 2, If / 2);
+        bf.addColorStop(0, "rgba(255,255,255,1)"), bf.addColorStop(.25, ff), bf.addColorStop(1, "rgba(0,0,0,0)"), tf.fillStyle = bf, tf.fillRect(0, 0, If, If)
       }))
     }
-    const sr = {
-      classic: rr => [Hr("#e63946", rr), Hr("#ffffff", rr), Hr("#ffd166", rr), Hr("#2a9d8f", rr), Tr("#ffd166", rr, 14)],
-      blocks: rr => [ur("#6abe30", "#8a5a33", rr), ur("#8a5a33", "#6d4426", rr), ur("#9da3a6", "#7b8083", rr), ur("#7ff3f0", "#3fb7c0", rr)],
-      sweater: rr => [Yr("#ffffff", rr, 18), Yr("#dff3ff", rr, 12), Tr("#ffffff", rr, 12)],
-      festive: rr => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((Wr => function(rr, Wr) {
-        return qr(26, Wr, ((Wr, or) => {
-          Wr.font = `${Math.round(.8*or)}px sans-serif`, Wr.textAlign = "center", Wr.textBaseline = "middle", Wr.fillText(rr, or / 2, or / 2 + .05 * or)
+    const pf = {
+      classic: ff => [Mf("#e63946", ff), Mf("#ffffff", ff), Mf("#ffd166", ff), Mf("#2a9d8f", ff), qf("#ffd166", ff, 14)],
+      blocks: ff => [Wf("#6abe30", "#8a5a33", ff), Wf("#8a5a33", "#6d4426", ff), Wf("#9da3a6", "#7b8083", ff), Wf("#7ff3f0", "#3fb7c0", ff)],
+      sweater: ff => [gf("#ffffff", ff, 18), gf("#dff3ff", ff, 12), qf("#ffffff", ff, 12)],
+      festive: ff => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((tf => function(ff, tf) {
+        return xf(26, tf, ((tf, If) => {
+          tf.font = `${Math.round(.8*If)}px sans-serif`, tf.textAlign = "center", tf.textBaseline = "middle", tf.fillText(ff, If / 2, If / 2 + .05 * If)
         }))
-      }(Wr, rr)))
+      }(tf, ff)))
     };
-    const yr = {
+    const Ff = {
       classic: {
         gravity: 1e3,
         speed: [380, 760],
@@ -696,603 +696,603 @@ export const modules = {
       }
     };
 
-    function ir(rr) {
-      let [Wr, or] = rr;
-      return Wr + Math.random() * (or - Wr)
+    function Hf(ff) {
+      let [tf, If] = ff;
+      return tf + Math.random() * (If - tf)
     }
 
-    function Pr(rr) {
-      return rr[Math.floor(Math.random() * rr.length)]
+    function ft(ff) {
+      return ff[Math.floor(Math.random() * ff.length)]
     }
-    class jr {
-      constructor(rr, Wr) {
-        var or, mr, xr;
-        this.canvas = rr, this.options = Wr, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.yn = rr => {
-          const Wr = Math.min(rr - this.lastAt, 50);
-          this.lastAt = rr, this.spawnLingering(Wr), this.step(Wr), this.draw();
-          const or = rr < this.embersUntil || rr < this.rainUntil;
-          this.frame = this.particles.length > 0 || or ? requestAnimationFrame(this.yn) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = rr.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, Wr.phone ? 1.5 : 2), this.sprites = (or = Wr.wrap, mr = Jr[Wr.tier], xr = this.scale, {
-          burst: sr[or](xr),
-          spark: Yr(mr, xr),
-          rain: [Tr("#ffc83d", xr, 16), Hr("#ffc83d", xr), Hr("#fff1b8", xr)]
+    class tt {
+      constructor(ff, tf) {
+        var If, bf, ef;
+        this.canvas = ff, this.options = tf, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.tD = ff => {
+          const tf = Math.min(ff - this.lastAt, 50);
+          this.lastAt = ff, this.spawnLingering(tf), this.step(tf), this.draw();
+          const If = ff < this.embersUntil || ff < this.rainUntil;
+          this.frame = this.particles.length > 0 || If ? requestAnimationFrame(this.tD) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
+        }, this.context = ff.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, tf.phone ? 1.5 : 2), this.sprites = (If = tf.wrap, bf = Zf[tf.tier], ef = this.scale, {
+          burst: pf[If](ef),
+          spark: gf(bf, ef),
+          rain: [qf("#ffc83d", ef, 16), Mf("#ffc83d", ef), Mf("#fff1b8", ef)]
         }), this.resize()
       }
       resize() {
         const {
-          clientWidth: rr,
-          clientHeight: Wr
+          clientWidth: ff,
+          clientHeight: tf
         } = this.canvas;
-        this.canvas.width = Math.round(rr * this.scale), this.canvas.height = Math.round(Wr * this.scale)
+        this.canvas.width = Math.round(ff * this.scale), this.canvas.height = Math.round(tf * this.scale)
       }
-      count(rr) {
-        return Math.round(this.options.phone ? rr / 2 : rr)
+      count(ff) {
+        return Math.round(this.options.phone ? ff / 2 : ff)
       }
-      add(rr) {
+      add(ff) {
         this.particles.push({
           motion: "fall",
-          vx: 0,
-          iG: 0,
+          tV: 0,
+          kS: 0,
           gravity: 0,
           drag: 0,
           rotation: Math.random() * Math.PI * 2,
           spin: 0,
           flutterSpeed: 0,
-          fromX: rr.x,
-          fromY: rr.y,
-          toX: rr.x,
-          toY: rr.y,
+          fromX: ff.x,
+          fromY: ff.y,
+          toX: ff.x,
+          toY: ff.y,
           floorY: 1 / 0,
           additive: !1,
-          ...rr,
+          ...ff,
           flutter: Math.random() * Math.PI * 2,
           ageMs: 0
         }), this.wake()
       }
-      charge(rr, Wr, or) {
-        for (let mr = 0; mr < this.count(18 + 8 * this.options.tier); mr++) {
-          const mr = Math.random() * Math.PI * 2,
-            xr = ir([120, 240]);
+      charge(ff, tf, If) {
+        for (let bf = 0; bf < this.count(18 + 8 * this.options.tier); bf++) {
+          const bf = Math.random() * Math.PI * 2,
+            ef = Hf([120, 240]);
           this.add({
             sprite: this.sprites.spark,
             motion: "converge",
-            x: rr,
-            y: Wr,
-            fromX: rr + Math.cos(mr) * xr,
-            fromY: Wr + Math.sin(mr) * xr,
-            size: ir([.5, 1]),
-            lifeMs: or * ir([.55, 1]),
+            x: ff,
+            y: tf,
+            fromX: ff + Math.cos(bf) * ef,
+            fromY: tf + Math.sin(bf) * ef,
+            size: Hf([.5, 1]),
+            lifeMs: If * Hf([.55, 1]),
             additive: !0
           })
         }
       }
-      burst(rr, Wr, or, mr) {
-        const xr = yr[this.options.wrap];
-        for (let Vr = 0; Vr < this.count(or); Vr++) {
-          const or = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            Vr = ir(xr.speed);
+      burst(ff, tf, If, bf) {
+        const ef = Ff[this.options.wrap];
+        for (let Lf = 0; Lf < this.count(If); Lf++) {
+          const If = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
+            Lf = Hf(ef.speed);
           this.add({
-            sprite: Pr(this.sprites.burst),
-            x: rr + 30 * (Math.random() - .5),
-            y: Wr,
-            vx: Math.cos(or) * Vr,
-            iG: Math.sin(or) * Vr,
-            gravity: xr.gravity,
-            drag: xr.drag,
+            sprite: ft(this.sprites.burst),
+            x: ff + 30 * (Math.random() - .5),
+            y: tf,
+            tV: Math.cos(If) * Lf,
+            kS: Math.sin(If) * Lf,
+            gravity: ef.gravity,
+            drag: ef.drag,
             spin: 14 * (Math.random() - .5),
-            flutterSpeed: xr.flutter ? ir([8, 16]) : 0,
-            size: ir([.7, 1.15]),
-            lifeMs: ir(xr.lifeMs),
-            floorY: xr.bounce ? mr : 1 / 0
+            flutterSpeed: ef.flutter ? Hf([8, 16]) : 0,
+            size: Hf([.7, 1.15]),
+            lifeMs: Hf(ef.lifeMs),
+            floorY: ef.bounce ? bf : 1 / 0
           })
         }
-        for (let Vr = 0; Vr < this.count(16 + 8 * this.options.tier); Vr++) {
-          const or = Math.random() * Math.PI * 2,
-            mr = ir([300, 900]);
+        for (let Lf = 0; Lf < this.count(16 + 8 * this.options.tier); Lf++) {
+          const If = Math.random() * Math.PI * 2,
+            bf = Hf([300, 900]);
           this.add({
             sprite: this.sprites.spark,
-            x: rr,
-            y: Wr,
-            vx: Math.cos(or) * mr,
-            iG: Math.sin(or) * mr,
+            x: ff,
+            y: tf,
+            tV: Math.cos(If) * bf,
+            kS: Math.sin(If) * bf,
             gravity: 200,
             drag: .05,
-            size: ir([.4, .9]),
-            lifeMs: ir([350, 700]),
+            size: Hf([.4, .9]),
+            lifeMs: Hf([350, 700]),
             additive: !0
           })
         }
       }
-      linger(rr, Wr, or) {
-        const mr = performance.now();
-        this.embersX = rr, this.embersUntil = mr + Wr, this.rainUntil = or ? mr + Math.min(Wr, 1800) : 0, this.wake()
+      linger(ff, tf, If) {
+        const bf = performance.now();
+        this.embersX = ff, this.embersUntil = bf + tf, this.rainUntil = If ? bf + Math.min(tf, 1800) : 0, this.wake()
       }
-      spawnLingering(rr) {
+      spawnLingering(ff) {
         const {
-          clientWidth: Wr,
-          clientHeight: or
-        } = this.canvas, mr = performance.now(), xr = (mr < this.embersUntil ? this.count(14) : 0) + (mr < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += xr * rr / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, mr < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: Pr(this.sprites.rain),
-          x: Math.random() * Wr,
+          clientWidth: tf,
+          clientHeight: If
+        } = this.canvas, bf = performance.now(), ef = (bf < this.embersUntil ? this.count(14) : 0) + (bf < this.rainUntil ? this.count(50) : 0);
+        for (this.spawnCarry += ef * ff / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, bf < this.rainUntil && Math.random() < .75 ? this.add({
+          sprite: ft(this.sprites.rain),
+          x: Math.random() * tf,
           y: -20,
-          vx: 60 * (Math.random() - .5),
-          iG: ir([160, 320]),
+          tV: 60 * (Math.random() - .5),
+          kS: Hf([160, 320]),
           gravity: 500,
           drag: .2,
           spin: 8 * (Math.random() - .5),
-          flutterSpeed: ir([6, 12]),
-          size: ir([.6, 1]),
+          flutterSpeed: Hf([6, 12]),
+          size: Hf([.6, 1]),
           lifeMs: 2200
         }) : this.add({
           sprite: this.sprites.spark,
           motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(Wr, 420),
-          y: or * ir([.55, .8]),
-          vx: 20 * (Math.random() - .5),
-          iG: -ir([30, 70]),
+          x: this.embersX + (Math.random() - .5) * Math.min(tf, 420),
+          y: If * Hf([.55, .8]),
+          tV: 20 * (Math.random() - .5),
+          kS: -Hf([30, 70]),
           drag: .6,
-          size: ir([.3, .6]),
-          lifeMs: ir([1200, 2e3]),
+          size: Hf([.3, .6]),
+          lifeMs: Hf([1200, 2e3]),
           additive: !0
         })
       }
       clear() {
-        var rr;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (rr = this.context) || void 0 === rr || rr.clearRect(0, 0, this.canvas.width, this.canvas.height)
+        var ff;
+        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (ff = this.context) || void 0 === ff || ff.clearRect(0, 0, this.canvas.width, this.canvas.height)
       }
       stop() {
         this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
       }
       wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.yn), this.canvas.style.visibility = "visible")
+        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.tD), this.canvas.style.visibility = "visible")
       }
-      step(rr) {
-        const Wr = rr / 1e3;
-        let or = 0;
-        for (const mr of this.particles)
-          if (mr.ageMs += rr, !(mr.ageMs >= mr.lifeMs)) {
-            if ("converge" === mr.motion) {
-              const rr = mr.ageMs / mr.lifeMs,
-                Wr = rr * rr * rr;
-              mr.x = mr.fromX + (mr.toX - mr.fromX) * Wr, mr.y = mr.fromY + (mr.toY - mr.fromY) * Wr
+      step(ff) {
+        const tf = ff / 1e3;
+        let If = 0;
+        for (const bf of this.particles)
+          if (bf.ageMs += ff, !(bf.ageMs >= bf.lifeMs)) {
+            if ("converge" === bf.motion) {
+              const ff = bf.ageMs / bf.lifeMs,
+                tf = ff * ff * ff;
+              bf.x = bf.fromX + (bf.toX - bf.fromX) * tf, bf.y = bf.fromY + (bf.toY - bf.fromY) * tf
             } else {
-              const rr = Math.pow(1 - mr.drag, Wr);
-              mr.vx *= rr, mr.iG = mr.iG * rr + mr.gravity * Wr, mr.x += mr.vx * Wr, mr.y += mr.iG * Wr, mr.y > mr.floorY && mr.iG > 0 && (mr.y = mr.floorY, mr.iG *= -.35, mr.vx *= .6, mr.floorY = 1 / 0)
+              const ff = Math.pow(1 - bf.drag, tf);
+              bf.tV *= ff, bf.kS = bf.kS * ff + bf.gravity * tf, bf.x += bf.tV * tf, bf.y += bf.kS * tf, bf.y > bf.floorY && bf.kS > 0 && (bf.y = bf.floorY, bf.kS *= -.35, bf.tV *= .6, bf.floorY = 1 / 0)
             }
-            mr.rotation += mr.spin * Wr, mr.flutter += mr.flutterSpeed * Wr, this.particles[or++] = mr
-          } this.particles.length = or
+            bf.rotation += bf.spin * tf, bf.flutter += bf.flutterSpeed * tf, this.particles[If++] = bf
+          } this.particles.length = If
       }
       draw() {
-        const rr = this.context;
-        if (rr) {
-          rr.setTransform(1, 0, 0, 1, 0, 0), rr.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const Wr of this.particles) {
-            const or = Wr.ageMs / Wr.lifeMs,
-              mr = "converge" === Wr.motion ? .35 + .65 * or : Math.min(1, 4 * (1 - or)),
-              xr = Wr.size,
-              Vr = Math.cos(Wr.rotation) * xr,
-              Zr = Math.sin(Wr.rotation) * xr,
-              dr = 0 === Wr.flutterSpeed ? 1 : Math.cos(Wr.flutter);
-            rr.globalAlpha = mr, rr.globalCompositeOperation = Wr.additive ? "lighter" : "source-over", rr.setTransform(Vr * dr, Zr * dr, -Zr, Vr, Wr.x * this.scale, Wr.y * this.scale);
+        const ff = this.context;
+        if (ff) {
+          ff.setTransform(1, 0, 0, 1, 0, 0), ff.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          for (const tf of this.particles) {
+            const If = tf.ageMs / tf.lifeMs,
+              bf = "converge" === tf.motion ? .35 + .65 * If : Math.min(1, 4 * (1 - If)),
+              ef = tf.size,
+              Lf = Math.cos(tf.rotation) * ef,
+              nf = Math.sin(tf.rotation) * ef,
+              Ef = 0 === tf.flutterSpeed ? 1 : Math.cos(tf.flutter);
+            ff.globalAlpha = bf, ff.globalCompositeOperation = tf.additive ? "lighter" : "source-over", ff.setTransform(Lf * Ef, nf * Ef, -nf, Lf, tf.x * this.scale, tf.y * this.scale);
             const {
-              image: Rr
-            } = Wr.sprite;
-            rr.drawImage(Rr, -Rr.width / 2, -Rr.height / 2)
+              image: af
+            } = tf.sprite;
+            ff.drawImage(af, -af.width / 2, -af.height / 2)
           }
-          rr.globalAlpha = 1, rr.globalCompositeOperation = "source-over"
+          ff.globalAlpha = 1, ff.globalCompositeOperation = "source-over"
         }
       }
     }
-    var rW = or(3868),
-      WW = or(1854),
-      oW = or(1856),
-      mW = or(2944);
-    var xW = or(4575);
-    const VW = 5e3;
+    var It = If(3897),
+      bt = If(1894),
+      et = If(1903),
+      Lt = If(3013);
+    var nt = If(4534);
+    const Et = 5e3;
 
-    function ZW(rr) {
+    function dt(ff) {
       let {
-        request: Wr
-      } = rr;
+        request: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Zr.v)(), {
-        userContext: xr
-      } = (0, Ur.d)(), {
-        gift: pr,
-        preview: lr
-      } = Wr, {
-        isTouchScreen: Qr
-      } = (0, dr.s)(["isTouchScreen"]), Fr = function(rr) {
-        var Wr;
-        const or = er.k.find((Wr => Wr.id === rr));
-        return null !== (Wr = null === or || void 0 === or ? void 0 : or.id) && void 0 !== Wr ? Wr : "classic"
-      }(pr.wrap), ar = (Or = pr.gems) >= Ir[3] ? 3 : Or >= Ir[2] ? 2 : 1;
-      var Or;
-      const kr = `${Fr}:t${ar}`,
-        [hr] = (0, mr.useState)((() => function(rr, Wr) {
-          const [or] = rr.cosmeticPacks;
-          let mr = null;
-          if ((0, rW.e)(rr) ? mr = "rank" : void 0 === or && rr.premiumCurrency > 0 && (mr = "gems"), void 0 === or) return {
-            cosmetics: Wr,
-            badge: mr
+        t: If
+      } = (0, nf.B)(), {
+        userContext: ef
+      } = (0, Cf.c)(), {
+        gift: Jf,
+        preview: Of
+      } = tf, {
+        isTouchScreen: kf
+      } = (0, Ef.m)(["isTouchScreen"]), Kf = function(ff) {
+        var tf;
+        const If = hf.k.find((tf => tf.id === ff));
+        return null !== (tf = null === If || void 0 === If ? void 0 : If.id) && void 0 !== tf ? tf : "classic"
+      }(Jf.wrap), lf = (Sf = Jf.gems) >= vf[3] ? 3 : Sf >= vf[2] ? 2 : 1;
+      var Sf;
+      const Vf = `${Kf}:t${lf}`,
+        [jf] = (0, bf.useState)((() => function(ff, tf) {
+          const [If] = ff.cosmeticPacks;
+          let bf = null;
+          if ((0, It.g)(ff) ? bf = "rank" : void 0 === If && ff.premiumCurrency > 0 && (bf = "gems"), void 0 === If) return {
+            cosmetics: tf,
+            badge: bf
           };
-          const xr = (0, WW.h)(or),
-            Vr = void 0 === xr ? void 0 : oW.b[xr];
-          if (void 0 !== Vr) return {
-            cosmetics: Vr.cosmetics,
-            badge: mr
+          const ef = (0, bt.f)(If),
+            Lf = void 0 === ef ? void 0 : et.b[ef];
+          if (void 0 !== Lf) return {
+            cosmetics: Lf.cosmetics,
+            badge: bf
           };
-          const Zr = {
-              ...Wr
+          const nf = {
+              ...tf
             },
-            dr = new Set;
-          for (const Rr of (0, mW.h)(or)) {
-            const [rr, Wr] = Rr.split("|");
-            dr.has(rr) || (dr.add(rr), Zr[rr] = Wr)
+            Ef = new Set;
+          for (const af of (0, Lt.k)(If)) {
+            const [ff, tf] = af.split("|");
+            Ef.has(ff) || (Ef.add(ff), nf[ff] = tf)
           }
           return {
-            cosmetics: Zr,
-            badge: mr
+            cosmetics: nf,
+            badge: bf
           }
-        }(pr.items, {
-          ...xr.getPlayerCosmetics()
+        }(Jf.items, {
+          ...ef.getPlayerCosmetics()
         }))),
-        [br, Gr] = (0, mr.useState)("arrive"),
-        [vr, qr] = (0, mr.useState)(0),
-        [Hr, ur] = (0, mr.useState)(!1),
-        [Tr, Yr] = (0, mr.useState)(!1),
-        sr = (0, mr.useRef)(null),
-        yr = (0, mr.useRef)(null),
-        ir = {
-          box: (0, mr.useRef)(null),
-          body: (0, mr.useRef)(null),
-          lid: (0, mr.useRef)(null),
-          seam: (0, mr.useRef)(null),
-          character: (0, mr.useRef)(null),
-          ring: (0, mr.useRef)(null),
-          beam: (0, mr.useRef)(null),
-          flash: (0, mr.useRef)(null),
-          shake: (0, mr.useRef)(null),
-          canvas: (0, mr.useRef)(null)
+        [Pf, yf] = (0, bf.useState)("arrive"),
+        [Nf, xf] = (0, bf.useState)(0),
+        [Mf, Wf] = (0, bf.useState)(!1),
+        [qf, gf] = (0, bf.useState)(!1),
+        pf = (0, bf.useRef)(null),
+        Ff = (0, bf.useRef)(null),
+        Hf = {
+          box: (0, bf.useRef)(null),
+          body: (0, bf.useRef)(null),
+          lid: (0, bf.useRef)(null),
+          seam: (0, bf.useRef)(null),
+          character: (0, bf.useRef)(null),
+          ring: (0, bf.useRef)(null),
+          beam: (0, bf.useRef)(null),
+          flash: (0, bf.useRef)(null),
+          shake: (0, bf.useRef)(null),
+          canvas: (0, bf.useRef)(null)
         };
-      (0, zr.f)("paused"), (0, mr.useEffect)((() => {
-        const rr = setTimeout((() => {
-          Yr(!0)
-        }), VW);
+      (0, wf.e)("paused"), (0, bf.useEffect)((() => {
+        const ff = setTimeout((() => {
+          gf(!0)
+        }), Et);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), []), (0, mr.useEffect)((() => {
-        const rr = (0, xW.e)(),
-          or = ir.canvas.current,
-          mr = or && !rr ? new jr(or, {
-            wrap: Fr,
-            tier: ar,
-            phone: Qr
+      }), []), (0, bf.useEffect)((() => {
+        const ff = (0, nt.d)(),
+          If = Hf.canvas.current,
+          bf = If && !ff ? new tt(If, {
+            wrap: Kf,
+            tier: lf,
+            phone: kf
           }) : null,
-          xr = () => {
-            null === mr || void 0 === mr || mr.resize()
+          ef = () => {
+            null === bf || void 0 === bf || bf.resize()
           };
-        window.addEventListener("resize", xr),
-          function(rr) {
-            for (const Wr of ["wobble", "pop", "sparkle", "sting"]) wr.e.preload(cr(Wr, rr))
-          }(ar), Gr("arrive");
-        const Vr = new tr({
-          box: ir.box.current,
-          body: ir.body.current,
-          lid: ir.lid.current,
-          seam: ir.seam.current,
-          character: ir.character.current,
-          ring: ir.ring.current,
-          beam: ir.beam.current,
-          flash: ir.flash.current,
-          shake: ir.shake.current
+        window.addEventListener("resize", ef),
+          function(ff) {
+            for (const tf of ["wobble", "pop", "sparkle", "sting"]) Af.c.preload(Rf(tf, ff))
+          }(lf), yf("arrive");
+        const Lf = new mf({
+          box: Hf.box.current,
+          body: Hf.body.current,
+          lid: Hf.lid.current,
+          seam: Hf.seam.current,
+          character: Hf.character.current,
+          ring: Hf.ring.current,
+          beam: Hf.beam.current,
+          flash: Hf.flash.current,
+          shake: Hf.shake.current
         }, {
-          tier: ar,
-          timeline: Mr(ar),
-          reducedMotion: rr,
-          fx: mr,
-          onPhase: Gr,
+          tier: lf,
+          timeline: Gf(lf),
+          reducedMotion: ff,
+          fx: bf,
+          onPhase: yf,
           onOpened: () => {
-            var rr;
-            lr || ((0, Rr.reportAnalyticsClick)({
+            var ff;
+            Of || ((0, af.reportAnalyticsClick)({
               id: "gift.open_anim",
-              value: kr
-            }), null === (rr = Wr.onOpened) || void 0 === rr || rr.call(Wr))
+              value: Vf
+            }), null === (ff = tf.onOpened) || void 0 === ff || ff.call(tf))
           }
         });
-        return yr.current = Vr, Vr.arrive(), () => {
-          window.removeEventListener("resize", xr), Vr.dispose(), mr && (! function(rr) {
-            if (rr.frameMs.length < 10) return;
-            const Wr = [...rr.frameMs].sort(((rr, Wr) => rr - Wr)),
-              or = {
-                frames: Wr.length,
-                medianFps: Math.round(1e3 / Math.max(Wr[Math.floor(Wr.length / 2)], 1)),
-                p95FrameMs: Math.round(Wr[Math.floor(.95 * Wr.length)])
+        return Ff.current = Lf, Lf.arrive(), () => {
+          window.removeEventListener("resize", ef), Lf.dispose(), bf && (! function(ff) {
+            if (ff.frameMs.length < 10) return;
+            const tf = [...ff.frameMs].sort(((ff, tf) => ff - tf)),
+              If = {
+                frames: tf.length,
+                medianFps: Math.round(1e3 / Math.max(tf[Math.floor(tf.length / 2)], 1)),
+                p95FrameMs: Math.round(tf[Math.floor(.95 * tf.length)])
               };
-            window.giftOpeningFrames = or, console.info("[gift-opening] frames", or)
-          }(mr), mr.stop())
+            window.giftOpeningFrames = If, console.info("[gift-opening] frames", If)
+          }(bf), bf.stop())
         }
-      }), [vr]);
-      const Pr = () => {
-          (0, Lr.c)(Wr)
+      }), [Nf]);
+      const ft = () => {
+          (0, Tf.b)(tf)
         },
-        ZW = () => {
-          var rr;
-          lr || (0, Rr.reportAnalyticsClick)({
+        dt = () => {
+          var ff;
+          Of || (0, af.reportAnalyticsClick)({
             id: "gift.open_skip",
-            value: `${kr}:${br}`
-          }), null === (rr = yr.current) || void 0 === rr || rr.skip()
+            value: `${Vf}:${Pf}`
+          }), null === (ff = Ff.current) || void 0 === ff || ff.skip()
         },
-        dW = Hr || Tr,
-        RW = "arrive" === br || "wait" === br || "charge" === br,
-        gW = "charge" === br || "reveal" === br || "card" === br || "wait" === br && dW,
-        XW = {
-          "--gift-tier": Jr[ar]
+        ct = Mf || qf,
+        st = "arrive" === Pf || "wait" === Pf || "charge" === Pf,
+        Dt = "charge" === Pf || "reveal" === Pf || "card" === Pf || "wait" === Pf && ct,
+        zt = {
+          "--gift-tier": Zf[lf]
         };
-      return (0, Dr.jsx)(Xr.c, {
+      return (0, Uf.jsx)(sf.e, {
         className: "GiftOpeningScreen",
-        close: "done" === br ? Pr : gW ? ZW : () => {},
+        close: "done" === Pf ? ft : Dt ? dt : () => {},
         togglePointerLock: !0,
         forcePointerUnlock: !0,
         globallyUniqueKey: "giftOpening",
         closeOnPressBackground: !1,
-        children: (0, Dr.jsxs)("div", {
-          className: Vr()("GiftOpening", `GiftOpeningTier${ar}`, `GiftOpeningPhase_${br}`, {
-            GiftOpeningDrawn: Hr
+        children: (0, Uf.jsxs)("div", {
+          className: Lf()("GiftOpening", `GiftOpeningTier${lf}`, `GiftOpeningPhase_${Pf}`, {
+            GiftOpeningDrawn: Mf
           }),
-          style: XW,
-          ref: ir.shake,
-          children: [(0, Dr.jsx)("div", {
+          style: zt,
+          ref: Hf.shake,
+          children: [(0, Uf.jsx)("div", {
             className: "GiftOpeningBackdrop"
-          }), (0, Dr.jsx)("div", {
+          }), (0, Uf.jsx)("div", {
             className: "GiftOpeningRays"
-          }), (0, Dr.jsxs)("div", {
+          }), (0, Uf.jsxs)("div", {
             className: "GiftOpeningStage",
-            children: [(0, Dr.jsx)("div", {
+            children: [(0, Uf.jsx)("div", {
               className: "GiftOpeningBeam",
-              ref: ir.beam
-            }), (0, Dr.jsxs)("div", {
+              ref: Hf.beam
+            }), (0, Uf.jsxs)("div", {
               className: "GiftOpeningCharacter",
-              ref: ir.character,
-              children: [(0, Dr.jsx)(mr.Suspense, {
+              ref: Hf.character,
+              children: [(0, Uf.jsx)(bf.Suspense, {
                 fallback: null,
-                children: (0, Dr.jsx)(Br.b, {
-                  ref: sr,
+                children: (0, Uf.jsx)(Xf.e, {
+                  ref: pf,
                   framing: "store",
                   owner: "other",
-                  turntableFromYaw: RW ? null : gr.c.store.yaw,
+                  turntableFromYaw: st ? null : df.e.store.yaw,
                   onReady: () => {
-                    var rr, Wr;
-                    null === (rr = sr.current) || void 0 === rr || rr.resetCamera(), null === (Wr = sr.current) || void 0 === Wr || Wr.setAllCosmetics(hr.cosmetics)
+                    var ff, tf;
+                    null === (ff = pf.current) || void 0 === ff || ff.resetCamera(), null === (tf = pf.current) || void 0 === tf || tf.setAllCosmetics(jf.cosmetics)
                   },
                   onDrawn: () => {
-                    ur(!0)
+                    Wf(!0)
                   }
                 })
-              }), !RW && !Hr && (0, Dr.jsx)("div", {
+              }), !st && !Mf && (0, Uf.jsx)("div", {
                 className: "GiftOpeningHead",
-                children: (0, Dr.jsx)(Nr.e, {
-                  cosmetics: hr.cosmetics
+                children: (0, Uf.jsx)(of.b, {
+                  cosmetics: jf.cosmetics
                 })
-              }), hr.badge && (0, Dr.jsx)("div", {
+              }), jf.badge && (0, Uf.jsx)("div", {
                 className: "GiftOpeningBadge",
-                children: "gems" === hr.badge ? (0, Dr.jsx)(Er.f, {}) : (0, Dr.jsx)(Sr.e, {
+                children: "gems" === jf.badge ? (0, Uf.jsx)(uf.c, {}) : (0, Uf.jsx)(zf.b, {
                   name: "bolt"
                 })
               })]
-            }), (0, Dr.jsx)(Kr, {
-              wrap: Fr,
-              className: Vr()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === br
+            }), (0, Uf.jsx)(rf, {
+              wrap: Kf,
+              className: Lf()("GiftOpeningBox", {
+                GiftOpeningBoxIdle: "wait" === Pf
               }),
-              rootRef: ir.box,
-              bodyRef: ir.body,
-              lidRef: ir.lid,
-              seamRef: ir.seam
-            }), (0, Dr.jsx)("div", {
+              rootRef: Hf.box,
+              bodyRef: Hf.body,
+              lidRef: Hf.lid,
+              seamRef: Hf.seam
+            }), (0, Uf.jsx)("div", {
               className: "GiftOpeningRing",
-              ref: ir.ring
+              ref: Hf.ring
             })]
-          }), (0, Dr.jsx)("canvas", {
+          }), (0, Uf.jsx)("canvas", {
             className: "GiftOpeningFx",
-            ref: ir.canvas
-          }), (0, Dr.jsx)("div", {
+            ref: Hf.canvas
+          }), (0, Uf.jsx)("div", {
             className: "GiftOpeningFlash",
-            ref: ir.flash
-          }), RW && (0, Dr.jsxs)("div", {
+            ref: Hf.flash
+          }), st && (0, Uf.jsxs)("div", {
             className: "GiftOpeningTitle",
-            children: [(0, Dr.jsx)("div", {
+            children: [(0, Uf.jsx)("div", {
               className: "SmallTextBold",
-              children: or("giftOpening:sentYou", {
-                name: pr.senderName
+              children: If("giftOpening:sentYou", {
+                name: Jf.senderName
               })
-            }), (0, Dr.jsx)(Ar, {
-              gift: pr
+            }), (0, Uf.jsx)(Qf, {
+              gift: Jf
             })]
-          }), "wait" === br && dW && (0, Dr.jsx)("div", {
+          }), "wait" === Pf && ct && (0, Uf.jsx)("div", {
             className: "GiftOpeningHint SmallTextBold",
-            children: or("giftOpening:tapToOpen")
-          }), (0, Dr.jsx)(Cr, {
-            gift: pr,
-            shown: "card" === br || "done" === br
-          }), "done" !== br && (0, Dr.jsx)("button", {
+            children: If("giftOpening:tapToOpen")
+          }), (0, Uf.jsx)(Bf, {
+            gift: Jf,
+            shown: "card" === Pf || "done" === Pf
+          }), "done" !== Pf && (0, Uf.jsx)("button", {
             type: "button",
             className: "GiftOpeningTap",
             "data-pad-default-focus": !0,
-            "aria-label": or("giftOpening:tapToOpen"),
+            "aria-label": If("giftOpening:tapToOpen"),
             onClick: () => {
-              var rr;
-              ("wait" !== br || dW) && (null === (rr = yr.current) || void 0 === rr || rr.tap())
+              var ff;
+              ("wait" !== Pf || ct) && (null === (ff = Ff.current) || void 0 === ff || ff.tap())
             }
-          }), gW && (0, Dr.jsxs)(nr.g, {
+          }), Dt && (0, Uf.jsxs)(Df.k, {
             className: "GiftOpeningSkip",
-            onClick: ZW,
-            children: [or("giftOpening:skip"), " ", (0, Dr.jsx)(Sr.e, {
+            onClick: dt,
+            children: [If("giftOpening:skip"), " ", (0, Uf.jsx)(zf.b, {
               name: "arrow-right"
             })]
-          }), "done" === br && (0, Dr.jsx)(fr, {
-            gift: pr,
-            preview: lr,
-            analyticsValue: kr,
+          }), "done" === Pf && (0, Uf.jsx)(Yf, {
+            gift: Jf,
+            preview: Of,
+            analyticsValue: Vf,
             onReplay: () => {
-              qr(vr + 1)
+              xf(Nf + 1)
             },
-            onClose: Pr
+            onClose: ft
           })]
         })
       })
     }
   },
-  37486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr
+  37471: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Lf
     });
-    const mr = {
+    const bf = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      xr = {
-        ...mr,
+      ef = {
+        ...bf,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Vr = {
-        player: mr,
-        store: xr,
+      Lf = {
+        player: bf,
+        store: ef,
         showcase: {
-          ...xr,
+          ...ef,
           target: [0, 1.9, 0]
         }
       }
   },
-  40112: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr
+  40130: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef
     });
-    var mr = or(3030);
+    var bf = If(3082);
 
-    function xr(rr) {
-      return rr === (0, mr.f)().WH ? (0, mr.f)().ZH : rr
+    function ef(ff) {
+      return ff === (0, bf.i)().qP ? (0, bf.i)().Iy : ff
     }
   },
-  40089: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Cr
+  40107: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Bf
     });
-    var mr = or(40094),
-      xr = or(860),
-      Vr = or(7071),
-      Zr = or(40100),
-      dr = or(40105),
-      Rr = or(40157),
-      gr = or(40112),
-      Xr = or(440),
-      nr = or.n(Xr),
-      Sr = or(3030),
-      Er = or(40151),
-      Br = or(25),
-      Nr = or(20),
-      Ur = or(40118),
-      zr = or(40123),
-      Dr = or(40129),
-      pr = or(40132),
-      Kr = or(40139),
-      Lr = or(40141),
-      lr = or(40149);
-    const Qr = new Set(["note"]);
-    const Fr = {
-      stop: () => Fr,
-      fade: () => Fr,
-      rate: () => Fr,
+    var bf = If(40113),
+      ef = If(876),
+      Lf = If(7033),
+      nf = If(40118),
+      Ef = If(40122),
+      af = If(40183),
+      df = If(40130),
+      sf = If(459),
+      Df = If.n(sf),
+      zf = If(3082),
+      uf = If(40181),
+      Xf = If(28),
+      of = If(22),
+      Cf = If(40138),
+      wf = If(40142),
+      Uf = If(40146),
+      Jf = If(40153),
+      rf = If(40164),
+      Tf = If(40167),
+      Of = If(40173);
+    const kf = new Set(["note"]);
+    const Kf = {
+      stop: () => Kf,
+      fade: () => Kf,
+      rate: () => Kf,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Fr,
-      setPannerAttr: () => Fr,
-      setPosition: () => Fr,
-      setMuffle: () => Fr
+      setRelativeVolume: () => Kf,
+      setPannerAttr: () => Kf,
+      setPosition: () => Kf,
+      setMuffle: () => Kf
     };
-    class ar {
-      constructor(rr) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new Rr.f, this._howl = (0, dr.countDecodesAs)(new Vr.Howl({
-          src: [...(0, mr.u)(rr).src],
+    class lf {
+      constructor(ff) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new af.g, this._howl = (0, Ef.countDecodesAs)(new Lf.Howl({
+          src: [...(0, bf.z)(ff).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Wr = this._howl.play(Zr.e);
-        rr && this._howl.loop(!0, Wr);
-        let or = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Wr);
-        const mr = {
+        let ff = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const tf = this._howl.play(nf.d);
+        ff && this._howl.loop(!0, tf);
+        let If = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), tf);
+        const bf = {
           stop: () => {
-            var rr;
-            return null === (rr = this.liveHowl()) || void 0 === rr || rr.stop(Wr), mr
+            var ff;
+            return null === (ff = this.liveHowl()) || void 0 === ff || ff.stop(tf), bf
           },
-          fade: (rr, or, xr) => {
-            var Vr;
-            return null === (Vr = this.liveHowl()) || void 0 === Vr || Vr.fade(rr, or, xr, Wr), mr
+          fade: (ff, If, ef) => {
+            var Lf;
+            return null === (Lf = this.liveHowl()) || void 0 === Lf || Lf.fade(ff, If, ef, tf), bf
           },
-          rate: rr => {
-            var or;
-            return null === (or = this.liveHowl()) || void 0 === or || or.rate(rr, Wr), mr
+          rate: ff => {
+            var If;
+            return null === (If = this.liveHowl()) || void 0 === If || If.rate(ff, tf), bf
           },
-          stopsAtOnce: () => this._howl.playing(Wr) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(tf) && !this._howl._playLock,
           isAlive: () => {
-            const rr = this._howl._soundById(Wr);
-            return !this._loadFailed && !!rr && !rr._ended
+            const ff = this._howl._soundById(tf);
+            return !this._loadFailed && !!ff && !ff._ended
           },
-          getDurationMs: () => this._howl._soundById(Wr) ? 1e3 * this._howl.duration(Wr) / this._howl.rate(Wr) : 0,
-          getVolume: () => or * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => or,
-          setRelativeVolume: rr => {
-            var xr;
-            if (rr > 1) throw new Error("Volume should be <= 1");
-            return or = Nr.d.get("soundOnFromAd") ? rr : 0, null === (xr = this.liveHowl()) || void 0 === xr || xr.volume(Math.min(1, or * this._volumeMultiplier.getTotalMultipliedVal()), Wr), mr
+          getDurationMs: () => this._howl._soundById(tf) ? 1e3 * this._howl.duration(tf) / this._howl.rate(tf) : 0,
+          getVolume: () => If * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => If,
+          setRelativeVolume: ff => {
+            var ef;
+            if (ff > 1) throw new Error("Volume should be <= 1");
+            return If = of.c.get("soundOnFromAd") ? ff : 0, null === (ef = this.liveHowl()) || void 0 === ef || ef.volume(Math.min(1, If * this._volumeMultiplier.getTotalMultipliedVal()), tf), bf
           },
-          setPannerAttr: rr => {
+          setPannerAttr: ff => {
             let {
-              coneInnerAngle: or,
-              coneOuterAngle: xr = 360,
-              coneOuterGain: Vr,
-              distanceModel: Zr,
-              maxDistance: dr,
-              panningModel: Rr,
-              refDistance: gr,
-              rolloffFactor: Xr
-            } = rr;
+              coneInnerAngle: If,
+              coneOuterAngle: ef = 360,
+              coneOuterGain: Lf,
+              distanceModel: nf,
+              maxDistance: Ef,
+              panningModel: af,
+              refDistance: df,
+              rolloffFactor: sf
+            } = ff;
             return this._setPannerAttr({
-              id: Wr,
-              coneInnerAngle: or,
-              coneOuterAngle: xr,
-              coneOuterGain: Vr,
-              distanceModel: Zr,
-              maxDistance: dr,
-              panningModel: Rr,
-              refDistance: gr,
-              rolloffFactor: Xr
-            }), mr
+              id: tf,
+              coneInnerAngle: If,
+              coneOuterAngle: ef,
+              coneOuterGain: Lf,
+              distanceModel: nf,
+              maxDistance: Ef,
+              panningModel: af,
+              refDistance: df,
+              rolloffFactor: sf
+            }), bf
           },
-          setPosition: rr => {
-            var or;
-            return null === (or = this.liveHowl()) || void 0 === or || or.pos(rr[2], rr[1], rr[0], Wr), mr
+          setPosition: ff => {
+            var If;
+            return null === (If = this.liveHowl()) || void 0 === If || If.pos(ff[2], ff[1], ff[0], tf), bf
           },
-          setMuffle: rr => {
-            const or = this.liveHowl();
-            return or && (0, lr.c)(or, Wr, rr), mr
+          setMuffle: ff => {
+            const If = this.liveHowl();
+            return If && (0, Of.c)(If, tf, ff), bf
           }
         };
-        return mr
+        return bf
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1301,143 +1301,142 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Zr.g)(this._howl, (() => {
+        (0, nf.f)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(rr) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", rr), this._howl.volume(rr)
+      setGlobalVolume(ff) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ff), this._howl.volume(ff)
       }
-      _setPannerAttr(rr) {
+      _setPannerAttr(ff) {
         let {
-          id: Wr,
-          coneInnerAngle: or = 360,
-          coneOuterAngle: mr = 360,
-          coneOuterGain: xr = 0,
-          distanceModel: Vr = "inverse",
-          maxDistance: Zr = 1e3,
-          panningModel: dr = "HRTF",
-          refDistance: Rr = Er.i,
-          rolloffFactor: gr = 1
-        } = rr;
-        const Xr = this.liveHowl();
-        if (null === Xr) return;
-        Xr.pannerAttr({
-          coneOuterAngle: mr
-        }, Wr);
-        const nr = {
-          coneInnerAngle: or,
-          coneOuterAngle: mr,
-          coneOuterGain: xr,
-          distanceModel: Vr,
-          maxDistance: Zr,
-          panningModel: dr,
-          refDistance: Rr,
-          rolloffFactor: gr
+          id: tf,
+          coneInnerAngle: If = 360,
+          coneOuterAngle: bf = 360,
+          coneOuterGain: ef = 0,
+          distanceModel: Lf = "inverse",
+          maxDistance: nf = 1e3,
+          panningModel: Ef = "HRTF",
+          refDistance: af = uf.g,
+          rolloffFactor: df = 1
+        } = ff;
+        const sf = this.liveHowl();
+        if (null === sf) return;
+        sf.pannerAttr({
+          coneOuterAngle: bf
+        }, tf);
+        const Df = {
+          coneInnerAngle: If,
+          coneOuterAngle: bf,
+          coneOuterGain: ef,
+          distanceModel: Lf,
+          maxDistance: nf,
+          panningModel: Ef,
+          refDistance: af,
+          rolloffFactor: df
         };
-        Xr.pannerAttr(nr, Wr)
+        sf.pannerAttr(Df, tf)
       }
     }
-    const Cr = new class {
+    const Bf = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Ur.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Br.l.subscribe("appManagerUpdated|soundVolume", (rr => {
-          const Wr = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const or of Wr) or.setGlobalVolume(rr)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Cf.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Xf.f.subscribe("appManagerUpdated|soundVolume", (ff => {
+          const tf = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const If of tf) If.setGlobalVolume(ff)
         }))
       }
-      play(rr, Wr) {
-        var or;
-        let Vr, Zr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (or = (0, Sr.f)()) || void 0 === or ? void 0 : or.ZH,
-          dr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Er.e,
-          Rr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Er.i,
-          Xr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Br;
-        (0, Sr.f)() ? Vr = !!Array.isArray(Zr) || (0, gr.d)(Zr) !== (null === (Br = (0, Sr.f)()) || void 0 === Br ? void 0 : Br.ZH): Vr = !1;
-        const Nr = (0, mr.l)(rr),
-          zr = this.loadSound(Vr ? this.spatialSounds : this.stereoSounds, rr);
-        if (!Vr) {
-          const rr = zr.play(Xr);
-          return rr.setRelativeVolume(Wr), rr
+      play(ff, tf) {
+        var If;
+        let Lf, nf = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (If = (0, zf.i)()) || void 0 === If ? void 0 : If.Iy,
+          Ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : uf.d,
+          af = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : uf.g,
+          sf = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var Xf;
+        (0, zf.i)() ? Lf = !!Array.isArray(nf) || (0, df.d)(nf) !== (null === (Xf = (0, zf.i)()) || void 0 === Xf ? void 0 : Xf.Iy): Lf = !1;
+        const of = (0, bf.o)(ff), wf = this.loadSound(Lf ? this.spatialSounds : this.stereoSounds, ff);
+        if (!Lf) {
+          const ff = wf.play(sf);
+          return ff.setRelativeVolume(tf), ff
         }
-        const Dr = (0, Sr.f)(),
-          pr = Array.isArray(Zr) ? Zr : Dr.Vk.GK(Zr),
-          Kr = Dr.Vk.GK(Dr.ZH);
-        if (!pr || nr().sqrDist(pr, Kr) > dr * dr) return Fr;
-        let lr;
-        if (!Xr) {
+        const Uf = (0, zf.i)(),
+          Jf = Array.isArray(nf) ? nf : Uf.jK.PU(nf),
+          rf = Uf.jK.PU(Uf.Iy);
+        if (!Jf || Df().sqrDist(Jf, rf) > Ef * Ef) return Kf;
+        let Of;
+        if (!sf) {
           if (!this.spatialVoices.admit({
-              group: Qr.has(Nr) ? null : (0, Ur.h)(rr),
-              loudness: (0, Ur.g)(Wr, nr().Cg(pr, Kr), Rr),
+              group: kf.has(of) ? null : (0, Cf.l)(ff),
+              loudness: (0, Cf.h)(tf, Df().Od(Jf, rf), af),
               startMs: performance.now(),
               getDurationMs: () => {
-                var rr, Wr;
-                return null !== (rr = null === (Wr = lr) || void 0 === Wr ? void 0 : Wr.getDurationMs()) && void 0 !== rr ? rr : 0
+                var ff, tf;
+                return null !== (ff = null === (tf = Of) || void 0 === tf ? void 0 : tf.getDurationMs()) && void 0 !== ff ? ff : 0
               },
               isAlive: () => {
-                var rr, Wr;
-                return null !== (rr = null === (Wr = lr) || void 0 === Wr ? void 0 : Wr.isAlive()) && void 0 !== rr && rr
+                var ff, tf;
+                return null !== (ff = null === (tf = Of) || void 0 === tf ? void 0 : tf.isAlive()) && void 0 !== ff && ff
               },
               canStop: () => {
-                var rr, Wr;
-                return null !== (rr = null === (Wr = lr) || void 0 === Wr ? void 0 : Wr.stopsAtOnce()) && void 0 !== rr && rr
+                var ff, tf;
+                return null !== (ff = null === (tf = Of) || void 0 === tf ? void 0 : tf.stopsAtOnce()) && void 0 !== ff && ff
               },
               stop: () => {
-                var rr;
-                null === (rr = lr) || void 0 === rr || rr.stop()
+                var ff;
+                null === (ff = Of) || void 0 === ff || ff.stop()
               }
-            })) return Fr
+            })) return Kf
         }
-        return lr = zr.play(Xr), lr.setRelativeVolume(Wr), lr.setPannerAttr({
-          refDistance: Rr
-        }), lr.setPosition([pr[0], pr[1] + xr.c.QE * xr.c.playerEyeToHeightRatio, pr[2]]), !Xr && (0, Lr.k)() && (0, Lr.i)(Nr, rr, pr[0] - Kr[0], pr[2] - Kr[2]), lr
+        return Of = wf.play(sf), Of.setRelativeVolume(tf), Of.setPannerAttr({
+          refDistance: af
+        }), Of.setPosition([Jf[0], Jf[1] + ef.d.Dz * ef.d.playerEyeToHeightRatio, Jf[2]]), !sf && (0, Tf.g)() && (0, Tf.f)(of, ff, Jf[0] - rf[0], Jf[2] - rf[2]), Of
       }
-      preload(rr) {
-        const Wr = (0, mr.q)(rr) ? [rr] : (0, mr.v)(rr);
-        if (0 === Wr.length) throw new Error(`Invalid sound name ${rr} (no sound has it or starts with it)`);
-        for (const or of Wr) this.loadSound(this.stereoSounds, or)
+      preload(ff) {
+        const tf = (0, bf.u)(ff) ? [ff] : (0, bf.D)(ff);
+        if (0 === tf.length) throw new Error(`Invalid sound name ${ff} (no sound has it or starts with it)`);
+        for (const If of tf) this.loadSound(this.stereoSounds, If)
       }
-      preloadAtIdle(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pr.b;
-        const or = rr.filter((rr => !this.idlePreloads.has(rr)));
-        for (const xr of or) this.idlePreloads.add(xr);
-        const mr = this.idlePreloadGeneration;
-        (0, Dr.c)(or, {
-          ...Wr,
-          uW: () => mr !== this.idlePreloadGeneration,
-          fetchFile: rr => {
-            this.idlePreloads.delete(rr);
+      preloadAtIdle(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jf.e;
+        const If = ff.filter((ff => !this.idlePreloads.has(ff)));
+        for (const ef of If) this.idlePreloads.add(ef);
+        const bf = this.idlePreloadGeneration;
+        (0, Uf.c)(If, {
+          ...tf,
+          Ht: () => bf !== this.idlePreloadGeneration,
+          fetchFile: ff => {
+            this.idlePreloads.delete(ff);
             try {
-              return this.preload(rr), Promise.resolve()
-            } catch (Wr) {
-              return Promise.reject(Wr)
+              return this.preload(ff), Promise.resolve()
+            } catch (tf) {
+              return Promise.reject(tf)
             }
           }
         })
       }
-      loadSound(rr, Wr) {
-        const or = rr[Wr];
-        if (or) return or;
-        const xr = this.makeSound(rr, Wr);
-        for (const Zr of null !== (Vr = (0, mr.t)(Wr)) && void 0 !== Vr ? Vr : []) {
-          var Vr;
-          rr[Zr] || this.makeSound(rr, Zr)
+      loadSound(ff, tf) {
+        const If = ff[tf];
+        if (If) return If;
+        const ef = this.makeSound(ff, tf);
+        for (const nf of null !== (Lf = (0, bf.w)(tf)) && void 0 !== Lf ? Lf : []) {
+          var Lf;
+          ff[nf] || this.makeSound(ff, nf)
         }
-        return xr
+        return ef
       }
-      makeSound(rr, Wr) {
-        (0, pr.e)(Wr);
-        const or = new ar(Wr);
-        return or.setGlobalVolume(Nr.d.get("soundVolume")), rr[Wr] = or, or
+      makeSound(ff, tf) {
+        (0, Jf.i)(tf);
+        const If = new lf(tf);
+        return If.setGlobalVolume(of.c.get("soundVolume")), ff[tf] = If, If
       }
       freeSoundsAfterGame() {
-        (0, Kr.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, rf.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const rr of [this.stereoSounds, this.spatialSounds])
-          for (const [Wr, or] of Object.entries(rr)) !zr.c.has((0, mr.l)(Wr)) && or.loaded() && (or.unloadOnceIdle(), delete rr[Wr])
+        for (const ff of [this.stereoSounds, this.spatialSounds])
+          for (const [tf, If] of Object.entries(ff)) !wf.c.has((0, bf.o)(tf)) && If.loaded() && (If.unloadOnceIdle(), delete ff[tf])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

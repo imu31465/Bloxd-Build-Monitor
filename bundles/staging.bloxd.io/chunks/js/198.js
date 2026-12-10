@@ -1,38 +1,38 @@
 export const id = 198;
 export const ids = [198];
 export const modules = {
-  11417: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      g: () => Zr,
-      i: () => dr,
-      l: () => Rr
+  11391: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      g: () => nf,
+      i: () => Ef,
+      k: () => af
     });
-    var mr = or(25);
-    const xr = "touchSprintChanged";
-    let Vr = !0;
+    var bf = If(28);
+    const ef = "touchSprintChanged";
+    let Lf = !0;
 
-    function Zr() {
-      return Vr
+    function nf() {
+      return Lf
     }
 
-    function dr(rr) {
-      rr !== Vr && (Vr = rr, mr.l.Un(xr, rr))
+    function Ef(ff) {
+      ff !== Lf && (Lf = ff, bf.f.Os(ef, ff))
     }
 
-    function Rr(rr, Wr) {
-      return null !== rr && null !== Wr && rr > Wr
+    function af(ff, tf) {
+      return null !== ff && null !== tf && ff > tf
     }
   },
-  42997: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => nr,
-      e: () => Zr
+  42988: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Df,
+      f: () => nf
     });
-    var mr = or(11863),
-      xr = or(11845),
-      Vr = or(423);
-    const Zr = {
+    var bf = If(11860),
+      ef = If(11847),
+      Lf = If(452);
+    const nf = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -2971,52 +2971,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...dr("White"),
-      ...dr("Orange"),
-      ...dr("Magenta"),
-      ...dr("Light Blue"),
-      ...dr("Yellow"),
-      ...dr("Lime"),
-      ...dr("Pink"),
-      ...dr("Gray"),
-      ...dr("Light Gray"),
-      ...dr("Cyan"),
-      ...dr("Purple"),
-      ...dr("Blue"),
-      ...dr("Brown"),
-      ...dr("Green"),
-      ...dr("Red"),
-      ...dr("Black"),
-      ...dr("Draugr"),
-      ...dr("Skull"),
-      ...dr("Rainbow"),
-      ...Rr("Sheep"),
-      ...Rr("Cow"),
-      ...Rr("Pig"),
-      ...Rr("Horse"),
-      ...Rr("Camel"),
-      ...Rr("Wolf"),
-      ...Rr("Deer"),
-      ...Rr("Wildcat"),
-      ...gr("Radar"),
-      ...gr("Inactive Radar"),
-      ...gr("Active Radar"),
-      ...Xr("Magenta"),
-      ...Xr("Light Gray"),
-      ...Xr("Red"),
-      ...Xr("White"),
-      ...Xr("Orange"),
-      ...Xr("Light Blue"),
-      ...Xr("Yellow"),
-      ...Xr("Lime"),
-      ...Xr("Pink"),
-      ...Xr("Gray"),
-      ...Xr("Cyan"),
-      ...Xr("Purple"),
-      ...Xr("Blue"),
-      ...Xr("Brown"),
-      ...Xr("Green"),
-      ...Xr("Black"),
+      ...Ef("White"),
+      ...Ef("Orange"),
+      ...Ef("Magenta"),
+      ...Ef("Light Blue"),
+      ...Ef("Yellow"),
+      ...Ef("Lime"),
+      ...Ef("Pink"),
+      ...Ef("Gray"),
+      ...Ef("Light Gray"),
+      ...Ef("Cyan"),
+      ...Ef("Purple"),
+      ...Ef("Blue"),
+      ...Ef("Brown"),
+      ...Ef("Green"),
+      ...Ef("Red"),
+      ...Ef("Black"),
+      ...Ef("Draugr"),
+      ...Ef("Skull"),
+      ...Ef("Rainbow"),
+      ...af("Sheep"),
+      ...af("Cow"),
+      ...af("Pig"),
+      ...af("Horse"),
+      ...af("Camel"),
+      ...af("Wolf"),
+      ...af("Deer"),
+      ...af("Wildcat"),
+      ...df("Radar"),
+      ...df("Inactive Radar"),
+      ...df("Active Radar"),
+      ...sf("Magenta"),
+      ...sf("Light Gray"),
+      ...sf("Red"),
+      ...sf("White"),
+      ...sf("Orange"),
+      ...sf("Light Blue"),
+      ...sf("Yellow"),
+      ...sf("Lime"),
+      ...sf("Pink"),
+      ...sf("Gray"),
+      ...sf("Cyan"),
+      ...sf("Purple"),
+      ...sf("Blue"),
+      ...sf("Brown"),
+      ...sf("Green"),
+      ...sf("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3130,11 +3130,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const rr = "Lunite Auto Miner";
+        const ff = "Lunite Auto Miner";
         return {
-          [rr]: {
+          [ff]: {
             positions: [{
-              block: rr,
+              block: ff,
               x: 0,
               y: 0,
               z: 0
@@ -3160,9 +3160,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${rr}|meta|rot2`]: {
+          [`${ff}|meta|rot2`]: {
             positions: [{
-              block: `${rr}|meta|rot2`,
+              block: `${ff}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3188,9 +3188,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${rr}|meta|rot3`]: {
+          [`${ff}|meta|rot3`]: {
             positions: [{
-              block: `${rr}|meta|rot3`,
+              block: `${ff}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3216,9 +3216,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${rr}|meta|rot4`]: {
+          [`${ff}|meta|rot4`]: {
             positions: [{
-              block: `${rr}|meta|rot4`,
+              block: `${ff}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3247,74 +3247,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const rr = {
-            1: rr => ({
+        const ff = {
+            1: ff => ({
               x: 0,
-              z: rr
+              z: ff
             }),
-            2: rr => ({
-              x: rr,
+            2: ff => ({
+              x: ff,
               z: 0
             }),
-            3: rr => ({
+            3: ff => ({
               x: 0,
-              z: -rr
+              z: -ff
             }),
-            4: rr => ({
-              x: -rr,
+            4: ff => ({
+              x: -ff,
               z: 0
             })
           },
-          Wr = {};
-        for (let or = 1; or <= 4; or++) {
-          const xr = 1 === or ? "" : `|meta|rot${or}`;
-          Wr[`${mr.e[0].block}${xr}`] = {
-            positions: mr.e.map((Wr => {
+          tf = {};
+        for (let If = 1; If <= 4; If++) {
+          const ef = 1 === If ? "" : `|meta|rot${If}`;
+          tf[`${bf.d[0].block}${ef}`] = {
+            positions: bf.d.map((tf => {
               let {
-                block: mr,
-                y: Vr,
-                z: Zr
-              } = Wr;
+                block: bf,
+                y: Lf,
+                z: nf
+              } = tf;
               return {
-                block: `${mr}${xr}`,
-                y: Vr,
-                ...rr[or](Zr)
+                block: `${bf}${ef}`,
+                y: Lf,
+                ...ff[If](nf)
               }
             }))
           }
         }
-        return Wr
+        return tf
       }(),
       ... function() {
-        const rr = {};
-        for (let Wr = 1; Wr <= mr.l; Wr++) {
-          const or = (0, mr.ic)(Wr),
-            xr = mr.p[Wr - 1],
-            Vr = [{
-              block: or,
+        const ff = {};
+        for (let tf = 1; tf <= bf.m; tf++) {
+          const If = (0, bf.hc)(tf),
+            ef = bf.q[tf - 1],
+            Lf = [{
+              block: If,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const rr of mr.i)
-            for (let Wr = 1; Wr <= xr; Wr++) {
-              if ("southwest" === rr && 1 === Wr) continue;
+          for (const ff of bf.i)
+            for (let tf = 1; tf <= ef; tf++) {
+              if ("southwest" === ff && 1 === tf) continue;
               const {
-                x: or,
-                z: xr
-              } = mr.j[rr];
-              Vr.push({
-                block: (0, mr.ec)(rr, Wr),
-                x: or,
-                y: Wr - 1,
-                z: xr
+                x: If,
+                z: ef
+              } = bf.l[ff];
+              Lf.push({
+                block: (0, bf.fc)(ff, tf),
+                x: If,
+                y: tf - 1,
+                z: ef
               })
             }
-          rr[or] = {
-            positions: Vr
+          ff[If] = {
+            positions: Lf
           }
         }
-        return rr
+        return ff
       }(),
       "Solar Panel": {
         positions: [{
@@ -3428,159 +3428,159 @@ export const modules = {
       }
     };
 
-    function dr(rr) {
+    function Ef(ff) {
       return {
-        [`${rr} Banner`]: {
+        [`${ff} Banner`]: {
           positions: [{
-            block: `${rr} Banner`,
+            block: `${ff} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot1|bot`,
+            block: `_${ff} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot2|bot`]: {
+        [`${ff} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot2|bot`,
+            block: `${ff} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot2|bot`,
+            block: `_${ff} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot3|bot`]: {
+        [`${ff} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot3|bot`,
+            block: `${ff} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot3|bot`,
+            block: `_${ff} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot4|bot`]: {
+        [`${ff} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot4|bot`,
+            block: `${ff} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot4|bot`,
+            block: `_${ff} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot1|side`]: {
+        [`${ff} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot1|side`,
+            block: `${ff} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot1|side`,
+            block: `_${ff} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot2|side`]: {
+        [`${ff} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot2|side`,
+            block: `${ff} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot2|side`,
+            block: `_${ff} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot3|side`]: {
+        [`${ff} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot3|side`,
+            block: `${ff} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot3|side`,
+            block: `_${ff} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot4|side`]: {
+        [`${ff} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot4|side`,
+            block: `${ff} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot4|side`,
+            block: `_${ff} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot1|top`]: {
+        [`${ff} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot1|top`,
+            block: `${ff} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag`,
+            block: `_${ff} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot2|top`]: {
+        [`${ff} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot2|top`,
+            block: `${ff} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot2|top`,
+            block: `_${ff} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot3|top`]: {
+        [`${ff} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot3|top`,
+            block: `${ff} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot3|top`,
+            block: `_${ff} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${rr} Banner|meta|rot4|top`]: {
+        [`${ff} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${rr} Banner|meta|rot4|top`,
+            block: `${ff} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${rr} Banner Flag|meta|rot4|top`,
+            block: `_${ff} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3589,96 +3589,96 @@ export const modules = {
       }
     }
 
-    function Rr(rr) {
-      const Wr = (0, Vr.dc)(rr);
+    function af(ff) {
+      const tf = (0, Lf.ac)(ff);
       return {
-        [Wr]: {
+        [tf]: {
           positions: [{
-            block: Wr,
+            block: tf,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Wr} Top Left`,
+            block: `_${tf} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Wr} Top Right`,
+            block: `_${tf} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${Wr} Bottom Right`,
+            block: `_${tf} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${Wr}|meta|rot2`]: {
+        [`${tf}|meta|rot2`]: {
           positions: [{
-            block: `${Wr}|meta|rot2`,
+            block: `${tf}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Wr} Top Left|meta|rot2`,
+            block: `_${tf} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Wr} Top Right|meta|rot2`,
+            block: `_${tf} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${Wr} Bottom Right|meta|rot2`,
+            block: `_${tf} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${Wr}|meta|rot3`]: {
+        [`${tf}|meta|rot3`]: {
           positions: [{
-            block: `${Wr}|meta|rot3`,
+            block: `${tf}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Wr} Top Left|meta|rot3`,
+            block: `_${tf} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Wr} Top Right|meta|rot3`,
+            block: `_${tf} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${Wr} Bottom Right|meta|rot3`,
+            block: `_${tf} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${Wr}|meta|rot4`]: {
+        [`${tf}|meta|rot4`]: {
           positions: [{
-            block: `${Wr}|meta|rot4`,
+            block: `${tf}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Wr} Top Left|meta|rot4`,
+            block: `_${tf} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Wr} Top Right|meta|rot4`,
+            block: `_${tf} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${Wr} Bottom Right|meta|rot4`,
+            block: `_${tf} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3687,77 +3687,77 @@ export const modules = {
       }
     }
 
-    function gr(rr) {
-      const Wr = `_${rr} Back`,
-        or = `_${rr} Dish`;
+    function df(ff) {
+      const tf = `_${ff} Back`,
+        If = `_${ff} Dish`;
       return {
-        [rr]: {
+        [ff]: {
           positions: [{
-            block: rr,
+            block: ff,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: Wr,
+            block: tf,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: or,
+            block: If,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${rr}|meta|rot2`]: {
+        [`${ff}|meta|rot2`]: {
           positions: [{
-            block: `${rr}|meta|rot2`,
+            block: `${ff}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Wr}|meta|rot2`,
+            block: `${tf}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${or}|meta|rot2`,
+            block: `${If}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${rr}|meta|rot3`]: {
+        [`${ff}|meta|rot3`]: {
           positions: [{
-            block: `${rr}|meta|rot3`,
+            block: `${ff}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Wr}|meta|rot3`,
+            block: `${tf}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${or}|meta|rot3`,
+            block: `${If}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${rr}|meta|rot4`]: {
+        [`${ff}|meta|rot4`]: {
           positions: [{
-            block: `${rr}|meta|rot4`,
+            block: `${ff}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Wr}|meta|rot4`,
+            block: `${tf}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${or}|meta|rot4`,
+            block: `${If}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3766,22 +3766,22 @@ export const modules = {
       }
     }
 
-    function Xr(rr) {
-      const Wr = `Small ${rr} Pod`;
+    function sf(ff) {
+      const tf = `Small ${ff} Pod`;
       return {
-        [Wr]: {
+        [tf]: {
           positions: [{
-            block: Wr,
+            block: tf,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${rr} Pod Mid`,
+            block: `_Small ${ff} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${rr} Pod Top`,
+            block: `_Small ${ff} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3789,257 +3789,257 @@ export const modules = {
         }
       }
     }
-    for (const Sr in Zr) {
-      for (const rr of Zr[Sr].positions)
-        if (rr.id = xr.g[rr.block].id, Sr === rr.block && (0 !== rr.x || 0 !== rr.y || 0 !== rr.z)) throw new Error(`Multiblock "${Sr}" has main block "${rr.block}" at non-origin position (${rr.x}, ${rr.y}, ${rr.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      Zr[xr.g[Sr].id] = Zr[Sr]
+    for (const zf in nf) {
+      for (const ff of nf[zf].positions)
+        if (ff.id = ef.i[ff.block].id, zf === ff.block && (0 !== ff.x || 0 !== ff.y || 0 !== ff.z)) throw new Error(`Multiblock "${zf}" has main block "${ff.block}" at non-origin position (${ff.x}, ${ff.y}, ${ff.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      nf[ef.i[zf].id] = nf[zf]
     }
-    const nr = {};
-    for (const Sr in Zr)
+    const Df = {};
+    for (const zf in nf)
       for (const {
-          block: rr,
-          x: Wr,
-          y: or,
-          z: mr
+          block: ff,
+          x: tf,
+          y: If,
+          z: bf
         }
-        of Zr[Sr].positions) {
-        const Vr = {
-          mainMultiblock: Sr,
-          compX: Wr,
-          compY: or,
-          compZ: mr
+        of nf[zf].positions) {
+        const Lf = {
+          mainMultiblock: zf,
+          compX: tf,
+          compY: If,
+          compZ: bf
         };
-        nr[rr] = Vr, nr[xr.g[rr].id] = Vr
+        Df[ff] = Lf, Df[ef.i[ff].id] = Lf
       }
   },
-  43140: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Rr,
-      h: () => dr
+  43147: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af,
+      e: () => Ef
     });
-    var mr = or(11845),
-      xr = or(11899),
-      Vr = or(11903);
-    const Zr = xr.m.map((rr => {
+    var bf = If(11847),
+      ef = If(11888),
+      Lf = If(11897);
+    const nf = ef.k.map((ff => {
       let {
-        dx: Wr,
-        dz: or
-      } = rr;
-      return [Wr, 0, or]
+        dx: tf,
+        dz: If
+      } = ff;
+      return [tf, 0, If]
     }));
 
-    function dr(rr) {
-      const Wr = mr.g[rr];
-      return !!Wr && rr !== mr.d && !Wr.model && !Wr.ES && !1 !== Wr.solid && !Wr.dU
+    function Ef(ff) {
+      const tf = bf.i[ff];
+      return !!tf && ff !== bf.b && !tf.model && !tf.sD && !1 !== tf.solid && !tf.Lo
     }
-    class Rr {
-      constructor(rr) {
-        this.model = rr, this.reshapeOffsets = [...Zr, [0, -1, 0]]
+    class af {
+      constructor(ff) {
+        this.model = ff, this.reshapeOffsets = [...nf, [0, -1, 0]]
       }
-      handles(rr) {
-        const Wr = mr.g[rr];
-        return (null === Wr || void 0 === Wr ? void 0 : Wr.model) === this.model && void 0 !== Wr.attachedTop
+      handles(ff) {
+        const tf = bf.i[ff];
+        return (null === tf || void 0 === tf ? void 0 : tf.model) === this.model && void 0 !== tf.attachedTop
       }
-      affects(rr) {
-        return this.handles(rr) || dr(rr) || (0, Vr.w)(mr.g[rr])
+      affects(ff) {
+        return this.handles(ff) || Ef(ff) || (0, Lf.v)(bf.i[ff])
       }
-      shape(rr, Wr, or, Zr, Rr) {
-        let gr = this.handles(rr(Wr, or + 1, Zr)) ? xr.g : 0;
-        return xr.m.forEach(((Rr, Xr) => {
+      shape(ff, tf, If, nf, af) {
+        let df = this.handles(ff(tf, If + 1, nf)) ? ef.g : 0;
+        return ef.k.forEach(((af, sf) => {
           let {
-            dx: nr,
-            dz: Sr
-          } = Rr;
-          const Er = rr(Wr + nr, or, Zr + Sr);
-          (this.handles(Er) || dr(Er) || function(rr, Wr) {
-            const or = mr.g[rr];
-            return (0, Vr.w)(or) && (0, Vr.q)(or.meta.rot) === (0 !== xr.m[Wr].dx)
-          }(Er, Xr)) && (gr |= 1 << Xr)
-        })), (0, mr.i)((0, xr.h)(mr.g[Rr].meta.rootName, gr))
+            dx: Df,
+            dz: zf
+          } = af;
+          const uf = ff(tf + Df, If, nf + zf);
+          (this.handles(uf) || Ef(uf) || function(ff, tf) {
+            const If = bf.i[ff];
+            return (0, Lf.v)(If) && (0, Lf.n)(If.meta.rot) === (0 !== ef.k[tf].dx)
+          }(uf, sf)) && (df |= 1 << sf)
+        })), (0, bf.l)((0, ef.h)(bf.i[af].meta.rootName, df))
       }
     }
   },
-  43113: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      var or;
-      Wr || (Wr = {});
-      const mr = null !== (or = Wr.customAttributes) && void 0 !== or ? or : {};
-      var xr, Vr, Zr;
-      "Gun" === (null === rr || void 0 === rr ? void 0 : rr.type) && (mr.shotsLeft = null !== (xr = null !== (Vr = mr.shotsLeft) && void 0 !== Vr ? Vr : null === (Zr = mr.gunStats) || void 0 === Zr ? void 0 : Zr.clipSize) && void 0 !== xr ? xr : rr.clipSize);
-      if (mr.enchantmentTier && (mr.enchantmentTier = mr.enchantmentTier.toString()), mr.enchantments)
-        for (const nr in mr.enchantments) {
-          const rr = mr.enchantments[nr];
-          if ("number" !== typeof rr) {
-            const Wr = parseInt(rr);
-            isNaN(Wr) || Wr < 0 ? mr.enchantments[nr] = void 0 : mr.enchantments[nr] = Wr > 1e9 ? 1e9 : Wr
+  43114: (ff, tf, If) => {
+    function bf(ff, tf) {
+      var If;
+      tf || (tf = {});
+      const bf = null !== (If = tf.customAttributes) && void 0 !== If ? If : {};
+      var ef, Lf, nf;
+      "Gun" === (null === ff || void 0 === ff ? void 0 : ff.type) && (bf.shotsLeft = null !== (ef = null !== (Lf = bf.shotsLeft) && void 0 !== Lf ? Lf : null === (nf = bf.gunStats) || void 0 === nf ? void 0 : nf.clipSize) && void 0 !== ef ? ef : ff.clipSize);
+      if (bf.enchantmentTier && (bf.enchantmentTier = bf.enchantmentTier.toString()), bf.enchantments)
+        for (const Df in bf.enchantments) {
+          const ff = bf.enchantments[Df];
+          if ("number" !== typeof ff) {
+            const tf = parseInt(ff);
+            isNaN(tf) || tf < 0 ? bf.enchantments[Df] = void 0 : bf.enchantments[Df] = tf > 1e9 ? 1e9 : tf
           }
         }
-      if (mr.enchantmentData)
-        for (const nr in mr.enchantmentData) {
-          const rr = mr.enchantmentData[nr];
-          if (!rr) continue;
-          if ("object" !== typeof rr) {
-            mr.enchantmentData[nr] = void 0;
+      if (bf.enchantmentData)
+        for (const Df in bf.enchantmentData) {
+          const ff = bf.enchantmentData[Df];
+          if (!ff) continue;
+          if ("object" !== typeof ff) {
+            bf.enchantmentData[Df] = void 0;
             continue
           }
-          const Wr = rr.icon,
-            or = rr.description;
-          var dr, Rr, gr, Xr;
-          if ("string" !== typeof Wr) mr.enchantmentData[nr].icon = null !== (dr = null === Wr || void 0 === Wr || null === (Rr = Wr.toString) || void 0 === Rr ? void 0 : Rr.call(Wr)) && void 0 !== dr ? dr : void 0;
-          if ("string" !== typeof or) mr.enchantmentData[nr].description = null !== (gr = null === or || void 0 === or || null === (Xr = or.toString) || void 0 === Xr ? void 0 : Xr.call(or)) && void 0 !== gr ? gr : void 0
+          const tf = ff.icon,
+            If = ff.description;
+          var Ef, af, df, sf;
+          if ("string" !== typeof tf) bf.enchantmentData[Df].icon = null !== (Ef = null === tf || void 0 === tf || null === (af = tf.toString) || void 0 === af ? void 0 : af.call(tf)) && void 0 !== Ef ? Ef : void 0;
+          if ("string" !== typeof If) bf.enchantmentData[Df].description = null !== (df = null === If || void 0 === If || null === (sf = If.toString) || void 0 === sf ? void 0 : sf.call(If)) && void 0 !== df ? df : void 0
         }
-      return Wr.customAttributes = mr, Wr
+      return tf.customAttributes = bf, tf
     }
-    or.d(Wr, {
-      c: () => mr
+    If.d(tf, {
+      d: () => bf
     })
   },
-  43131: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => lr,
-      h: () => Rr,
-      j: () => Qr
+  43142: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Of,
+      d: () => af,
+      h: () => kf
     });
-    var mr = or(11845),
-      xr = or(11879),
-      Vr = or(43140);
-    const Zr = (0, mr.i)("Noticeboard"),
-      dr = (0, mr.i)("Standing Noticeboard|meta|rot4|lrud");
+    var bf = If(11847),
+      ef = If(11869),
+      Lf = If(43147);
+    const nf = (0, bf.l)("Noticeboard"),
+      Ef = (0, bf.l)("Standing Noticeboard|meta|rot4|lrud");
 
-    function Rr(rr) {
-      return Zr <= rr && rr <= dr
+    function af(ff) {
+      return nf <= ff && ff <= Ef
     }
-    const gr = new Uint8Array(dr - Zr + 1);
-    for (let Fr = Zr; Fr <= dr; Fr++) gr[Fr - Zr] = (0, xr.m)(mr.g[Fr].meta.metaStr);
-    const Xr = 64,
-      nr = Xr * Xr,
-      [Sr, Er, Br, Nr] = [0, 1, 2, 3];
+    const df = new Uint8Array(Ef - nf + 1);
+    for (let Kf = nf; Kf <= Ef; Kf++) df[Kf - nf] = (0, ef.p)(bf.i[Kf].meta.metaStr);
+    const sf = 64,
+      Df = sf * sf,
+      [zf, uf, Xf, of] = [0, 1, 2, 3];
 
-    function Ur(rr) {
-      var Wr, or;
-      return "string" === typeof(null === rr || void 0 === rr || null === (Wr = rr.persisted) || void 0 === Wr || null === (or = Wr.shared) || void 0 === or ? void 0 : or.text)
-    }
-
-    function zr(rr, Wr) {
-      let [or, , mr] = Wr;
-      const [Vr, , Zr] = xr.p[rr][Er];
-      return or * Vr + mr * Zr
+    function Cf(ff) {
+      var tf, If;
+      return "string" === typeof(null === ff || void 0 === ff || null === (tf = ff.persisted) || void 0 === tf || null === (If = tf.shared) || void 0 === If ? void 0 : If.text)
     }
 
-    function Dr(rr, Wr, or) {
-      return or[1] - Wr[1] || zr(rr, Wr) - zr(rr, or)
+    function wf(ff, tf) {
+      let [If, , bf] = tf;
+      const [Lf, , nf] = ef.s[ff][uf];
+      return If * Lf + bf * nf
     }
 
-    function pr(rr, Wr, or, Vr, dr) {
-      var Rr;
-      let Xr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : rr(Wr[0], Wr[1], Wr[2]);
-      if (!(gr[Xr - Zr] & 1 << or)) return null;
-      const [nr, Sr, Er] = xr.p[dr][or], Br = [Wr[0] + nr, Wr[1] + Sr, Wr[2] + Er], Nr = rr(Br[0], Br[1], Br[2]), Ur = null === (Rr = mr.g[Nr]) || void 0 === Rr ? void 0 : Rr.meta;
-      return (null === Ur || void 0 === Ur ? void 0 : Ur.rootId) === Vr && Ur.rot === dr && gr[Nr - Zr] & 1 << (1 ^ or) ? Br : null
+    function Uf(ff, tf, If) {
+      return If[1] - tf[1] || wf(ff, tf) - wf(ff, If)
     }
 
-    function Kr(rr, Wr, or, Vr) {
-      const Zr = rr(Wr, or, Vr);
-      if (!Rr(Zr)) return null;
+    function Jf(ff, tf, If, Lf, Ef) {
+      var af;
+      let sf = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ff(tf[0], tf[1], tf[2]);
+      if (!(df[sf - nf] & 1 << If)) return null;
+      const [Df, zf, uf] = ef.s[Ef][If], Xf = [tf[0] + Df, tf[1] + zf, tf[2] + uf], of = ff(Xf[0], Xf[1], Xf[2]), Cf = null === (af = bf.i[of]) || void 0 === af ? void 0 : af.meta;
+      return (null === Cf || void 0 === Cf ? void 0 : Cf.rootId) === Lf && Cf.rot === Ef && df[of - nf] & 1 << (1 ^ If) ? Xf : null
+    }
+
+    function rf(ff, tf, If, Lf) {
+      const nf = ff(tf, If, Lf);
+      if (!af(nf)) return null;
       const {
-        rootId: dr,
-        rot: gr
-      } = mr.g[Zr].meta, nr = (Wr, or) => {
-        let mr = Wr,
-          xr = 1;
-        for (let Vr = pr(rr, mr, or, dr, gr); Vr && xr < Xr; Vr = pr(rr, mr, or, dr, gr)) mr = Vr, xr++;
+        rootId: Ef,
+        rot: df
+      } = bf.i[nf].meta, Df = (tf, If) => {
+        let bf = tf,
+          ef = 1;
+        for (let Lf = Jf(ff, bf, If, Ef, df); Lf && ef < sf; Lf = Jf(ff, bf, If, Ef, df)) bf = Lf, ef++;
         return {
-          end: mr,
-          cells: xr
+          end: bf,
+          cells: ef
         }
-      }, Ur = nr(nr([Wr, or, Vr], Sr).end, Br).end, zr = nr(Ur, Er).cells, [Dr, , Kr] = xr.p[gr][Er];
-      let Lr = 1;
-      rr: for (; Lr < Xr; Lr++)
-        for (let Wr = 0; Wr < zr; Wr++)
-          if (!pr(rr, [Ur[0] + Dr * Wr, Ur[1] - Lr + 1, Ur[2] + Kr * Wr], Nr, dr, gr)) break rr;
+      }, Cf = Df(Df([tf, If, Lf], zf).end, Xf).end, wf = Df(Cf, uf).cells, [Uf, , rf] = ef.s[df][uf];
+      let Tf = 1;
+      ff: for (; Tf < sf; Tf++)
+        for (let tf = 0; tf < wf; tf++)
+          if (!Jf(ff, [Cf[0] + Uf * tf, Cf[1] - Tf + 1, Cf[2] + rf * tf], of, Ef, df)) break ff;
       return {
-        anchor: Ur,
-        rootId: dr,
-        rot: gr,
-        width: zr,
-        height: Lr
+        anchor: Cf,
+        rootId: Ef,
+        rot: df,
+        width: wf,
+        height: Tf
       }
     }
 
-    function Lr(rr, Wr) {
-      for (const or of function(rr) {
+    function Tf(ff, tf) {
+      for (const If of function(ff) {
           let {
-            anchor: Wr,
-            rot: or,
-            width: mr,
-            height: Vr
-          } = rr;
-          const [Zr, , dr] = xr.p[or][Er], Rr = [];
-          for (let xr = 0; xr < Vr; xr++)
-            for (let rr = 0; rr < mr; rr++) Rr.push([Wr[0] + Zr * rr, Wr[1] - xr, Wr[2] + dr * rr]);
-          return Rr
-        }(rr))
-        if (Ur(Wr(or[0], or[1], or[2]))) return or;
+            anchor: tf,
+            rot: If,
+            width: bf,
+            height: Lf
+          } = ff;
+          const [nf, , Ef] = ef.s[If][uf], af = [];
+          for (let ef = 0; ef < Lf; ef++)
+            for (let ff = 0; ff < bf; ff++) af.push([tf[0] + nf * ff, tf[1] - ef, tf[2] + Ef * ff]);
+          return af
+        }(ff))
+        if (Cf(tf(If[0], If[1], If[2]))) return If;
       return null
     }
 
-    function lr(rr, Wr, or, xr, Vr) {
-      const Zr = rr(or, xr, Vr);
-      if (!Rr(Zr)) return null;
+    function Of(ff, tf, If, ef, Lf) {
+      const nf = ff(If, ef, Lf);
+      if (!af(nf)) return null;
       const {
-        rootId: dr,
-        rot: gr
-      } = mr.g[Zr].meta, Xr = [
-        [or, xr, Vr]
-      ], Sr = new Set([Xr[0].join()]);
-      let Er = Xr[0],
-        Br = null;
-      for (let mr = 0; mr < Xr.length; mr++) {
-        const or = Xr[mr];
-        if (Dr(gr, or, Er) < 0 && (Er = or), Ur(Wr(or[0], or[1], or[2]))) {
-          const Wr = Kr(rr, or[0], or[1], or[2]);
-          (!Br || Dr(gr, Wr.anchor, Br.anchor) < 0) && (Br = Wr)
+        rootId: Ef,
+        rot: df
+      } = bf.i[nf].meta, sf = [
+        [If, ef, Lf]
+      ], zf = new Set([sf[0].join()]);
+      let uf = sf[0],
+        Xf = null;
+      for (let bf = 0; bf < sf.length; bf++) {
+        const If = sf[bf];
+        if (Uf(df, If, uf) < 0 && (uf = If), Cf(tf(If[0], If[1], If[2]))) {
+          const tf = rf(ff, If[0], If[1], If[2]);
+          (!Xf || Uf(df, tf.anchor, Xf.anchor) < 0) && (Xf = tf)
         }
-        for (let Wr = 0; Wr < 4 && Xr.length < nr; Wr++) {
-          const mr = pr(rr, or, Wr, dr, gr);
-          mr && !Sr.has(mr.join()) && (Sr.add(mr.join()), Xr.push(mr))
+        for (let tf = 0; tf < 4 && sf.length < Df; tf++) {
+          const bf = Jf(ff, If, tf, Ef, df);
+          bf && !zf.has(bf.join()) && (zf.add(bf.join()), sf.push(bf))
         }
       }
-      return Br ??= Kr(rr, Er[0], Er[1], Er[2]), {
-        cells: Xr,
-        topLeft: Er,
-        rect: Br,
-        textCell: Lr(Br, Wr)
+      return Xf ??= rf(ff, uf[0], uf[1], uf[2]), {
+        cells: sf,
+        topLeft: uf,
+        rect: Xf,
+        textCell: Tf(Xf, tf)
       }
     }
 
-    function Qr(rr, Wr, or, Zr, dr) {
-      if (null !== or && Rr(or)) {
+    function kf(ff, tf, If, nf, Ef) {
+      if (null !== If && af(If)) {
         const {
-          rootName: rr,
-          rot: Wr
-        } = mr.g[or].meta;
-        if (xr.p[Wr].some((rr => {
-            let [Wr, or, mr] = rr;
-            return Wr === Zr[0] && or === Zr[1] && mr === Zr[2]
+          rootName: ff,
+          rot: tf
+        } = bf.i[If].meta;
+        if (ef.s[tf].some((ff => {
+            let [tf, If, bf] = ff;
+            return tf === nf[0] && If === nf[1] && bf === nf[2]
           }))) return {
-          root: rr,
-          rot: Wr
+          root: ff,
+          rot: tf
         }
       }
-      const [gr, Xr] = xr.h[dr], nr = rr(Wr[0] - gr, Wr[1], Wr[2] - Xr);
+      const [df, sf] = ef.k[Ef], Df = ff(tf[0] - df, tf[1], tf[2] - sf);
       return {
-        root: (0, Vr.h)(nr) ? xr.u : xr.t,
-        rot: dr
+        root: (0, Lf.e)(Df) ? ef.y : ef.u,
+        rot: Ef
       }
     }
   },
-  43127: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr
+  43133: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = {
-      nn: 1,
+    const bf = {
+      Cs: 1,
       fluidDrag: -1,
       fluidDragHorizontal: -1,
       fluidDragVertical: -1,
@@ -4078,20 +4078,20 @@ export const modules = {
       airborneFallSpeedLimit: null
     }
   },
-  43125: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Mr,
-      d: () => er,
-      f: () => cr,
-      h: () => Yr,
-      i: () => tr
+  43125: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Gf,
+      c: () => hf,
+      g: () => Rf,
+      k: () => gf,
+      o: () => mf
     });
-    var mr = or(8664),
-      xr = or(11845),
-      Vr = or(43127),
-      Zr = or(423);
-    const dr = {
-        nn: .25,
+    var bf = If(8579),
+      ef = If(11847),
+      Lf = If(43133),
+      nf = If(452);
+    const Ef = {
+        Cs: .25,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4101,7 +4101,7 @@ export const modules = {
         canRun: !1,
         jumpMultiplier: 0,
         canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(Zr.zc.map((rr => [rr, !0]))),
+        canAutoStepByBlock: Object.fromEntries(nf.xc.map((ff => [ff, !0]))),
         pose: "sitting",
         effect: {
           name: "Boating",
@@ -4110,21 +4110,21 @@ export const modules = {
         speedMultiplier: .25,
         fluidSpeedMultiplier: 40,
         airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(Zr.zc.map((rr => [rr, 40]))),
+        speedMultiplierByBlock: Object.fromEntries(nf.xc.map((ff => [ff, 40]))),
         movementForceMultiplier: .03,
         maxPushDistance: 7.3,
         standingFriction: .4,
         disableFootstepSounds: !0
       },
-      Rr = {
-        [mr.e.WOOD]: {},
-        [mr.e.OBSIDIAN]: {
+      af = {
+        [bf.e.WOOD]: {},
+        [bf.e.OBSIDIAN]: {
           effect: {
             name: "Boating",
             icon: "Obsidian Boating"
           }
         },
-        [mr.e.SPEED]: {
+        [bf.e.SPEED]: {
           fluidSpeedMultiplier: 60,
           airSpeedMultiplier: 56,
           movementForceMultiplier: .07,
@@ -4143,14 +4143,14 @@ export const modules = {
           }
         }
       },
-      gr = {
+      df = {
         turnRate: 3,
         corneringSpeedDamping: .25,
         gripStrength: 10,
         gripInFluid: !1
       },
-      Xr = {
-        nn: 2.5,
+      sf = {
+        Cs: 2.5,
         fluidDrag: 1,
         fluidDragHorizontal: 1,
         fluidDragVertical: 0,
@@ -4173,15 +4173,15 @@ export const modules = {
         standingFriction: 2,
         disableFootstepSounds: !0,
         horizontalBounciness: .6,
-        steering: gr
+        steering: df
       },
-      nr = {
-        ...gr,
+      Df = {
+        ...df,
         gripStrength: 5,
         turnRate: 2.2
       },
-      Sr = {
-        nn: 3,
+      zf = {
+        Cs: 3,
         gravityMultiplier: 4,
         jumpMultiplier: 3,
         speedMultiplier: 10,
@@ -4193,7 +4193,7 @@ export const modules = {
         },
         horizontalBounciness: .3,
         verticalBounciness: .4,
-        steering: nr,
+        steering: Df,
         minVerticalSpeedToBounce: 2,
         verticalImpactCameraShake: {
           minSpeed: 4,
@@ -4203,27 +4203,27 @@ export const modules = {
         }
       };
 
-    function Er(rr, Wr) {
+    function uf(ff, tf) {
       return {
-        ...Sr,
-        speedMultiplier: Wr,
+        ...zf,
+        speedMultiplier: tf,
         fluidSpeedMultiplier: .02,
         effect: {
           name: "Driving",
-          icon: rr
+          icon: ff
         },
         horizontalBounciness: 0,
         steering: {
-          ...nr,
+          ...Df,
           turnRate: 1.65
         }
       }
     }
-    const Br = {
-      [mr.i.KART]: {},
-      [mr.i.OFF_ROADER]: Sr,
-      [mr.i.CAR]: {
-        nn: 2.75,
+    const Xf = {
+      [bf.i.KART]: {},
+      [bf.i.OFF_ROADER]: zf,
+      [bf.i.CAR]: {
+        Cs: 2.75,
         gravityMultiplier: 3.5,
         jumpMultiplier: 2.625,
         speedMultiplier: 11,
@@ -4235,7 +4235,7 @@ export const modules = {
         },
         horizontalBounciness: .45,
         steering: {
-          ...gr,
+          ...df,
           gripStrength: 7.5,
           turnRate: 2.6
         },
@@ -4246,14 +4246,14 @@ export const modules = {
           maxIntensity: .25,
           durationMs: 250
         },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((rr => [rr, .6])))
+        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((ff => [ff, .6])))
       },
-      [mr.i.GOLD_MINING_DRILL]: Er("Gold Mining Drill", 5),
-      [mr.i.IRON_MINING_DRILL]: Er("Iron Mining Drill", 4),
-      [mr.i.DIAMOND_MINING_DRILL]: Er("Diamond Mining Drill", 6),
-      [mr.i.MOONSTONE_MINING_DRILL]: Er("Moonstone Mining Drill", 7),
-      [mr.i.ARMORED_CAR]: {
-        nn: 4.5,
+      [bf.i.GOLD_MINING_DRILL]: uf("Gold Mining Drill", 5),
+      [bf.i.IRON_MINING_DRILL]: uf("Iron Mining Drill", 4),
+      [bf.i.DIAMOND_MINING_DRILL]: uf("Diamond Mining Drill", 6),
+      [bf.i.MOONSTONE_MINING_DRILL]: uf("Moonstone Mining Drill", 7),
+      [bf.i.ARMORED_CAR]: {
+        Cs: 4.5,
         gravityMultiplier: 4,
         jumpMultiplier: 2.5,
         speedMultiplier: 9,
@@ -4267,7 +4267,7 @@ export const modules = {
         horizontalBounciness: .15,
         verticalBounciness: .15,
         steering: {
-          ...gr,
+          ...df,
           gripStrength: 6,
           turnRate: 1.6,
           corneringSpeedDamping: .35
@@ -4282,10 +4282,10 @@ export const modules = {
       }
     };
 
-    function Nr(rr) {
+    function of(ff) {
       return {
         model: "cameraDirection",
-        maxSpeed: rr,
+        maxSpeed: ff,
         minSpeed: .5,
         pitchAcceleration: .0125,
         friction: 0,
@@ -4294,7 +4294,7 @@ export const modules = {
         excessVelocityBleedPerTick: .5
       }
     }
-    const Ur = {
+    const Cf = {
         gravityMultiplier: 0,
         width: .5,
         height: 1.4,
@@ -4306,30 +4306,30 @@ export const modules = {
           icon: "Gliding"
         },
         airborneMode: {
-          activeMovementType: mr.m.GLIDING,
+          activeMovementType: bf.o.GLIDING,
           durationMs: null,
           exitsVehicleOnEnd: !1
         },
-        airborneMovement: Nr(13)
+        airborneMovement: of(13)
       },
-      zr = {
-        [mr.j.WOOD]: {},
-        [mr.j.IRON]: {
-          airborneMovement: Nr(17)
+      wf = {
+        [bf.m.WOOD]: {},
+        [bf.m.IRON]: {
+          airborneMovement: of(17)
         },
-        [mr.j.GOLD]: {
-          airborneMovement: Nr(21)
+        [bf.m.GOLD]: {
+          airborneMovement: of(21)
         },
-        [mr.j.DIAMOND]: {
-          airborneMovement: Nr(25)
+        [bf.m.DIAMOND]: {
+          airborneMovement: of(25)
         }
       },
-      Dr = {
+      Uf = {
         gravityMultiplier: 0,
         upwardImpulseOnUse: 20,
-        ...Kr("Red"),
+        ...rf("Red"),
         airborneMode: {
-          activeMovementType: mr.m.FLOATING,
+          activeMovementType: bf.o.FLOATING,
           durationMs: 16e3,
           exitsVehicleOnEnd: !0
         },
@@ -4342,149 +4342,149 @@ export const modules = {
           compensateGravity: !0
         }
       },
-      pr = {
-        [mr.c.YELLOW]: Kr("Yellow"),
-        [mr.c.WHITE]: Kr("White"),
-        [mr.c.RED]: Kr("Red"),
-        [mr.c.PURPLE]: Kr("Purple"),
-        [mr.c.PINK]: Kr("Pink"),
-        [mr.c.ORANGE]: Kr("Orange"),
-        [mr.c.MAGENTA]: Kr("Magenta"),
-        [mr.c.LIME]: Kr("Lime"),
-        [mr.c.LIGHT_GRAY]: Kr("Light Gray"),
-        [mr.c.LIGHT_BLUE]: Kr("Light Blue"),
-        [mr.c.GREEN]: Kr("Green"),
-        [mr.c.GRAY]: Kr("Gray"),
-        [mr.c.CYAN]: Kr("Cyan"),
-        [mr.c.BROWN]: Kr("Brown"),
-        [mr.c.BLUE]: Kr("Blue"),
-        [mr.c.BLACK]: Kr("Black")
+      Jf = {
+        [bf.b.YELLOW]: rf("Yellow"),
+        [bf.b.WHITE]: rf("White"),
+        [bf.b.RED]: rf("Red"),
+        [bf.b.PURPLE]: rf("Purple"),
+        [bf.b.PINK]: rf("Pink"),
+        [bf.b.ORANGE]: rf("Orange"),
+        [bf.b.MAGENTA]: rf("Magenta"),
+        [bf.b.LIME]: rf("Lime"),
+        [bf.b.LIGHT_GRAY]: rf("Light Gray"),
+        [bf.b.LIGHT_BLUE]: rf("Light Blue"),
+        [bf.b.GREEN]: rf("Green"),
+        [bf.b.GRAY]: rf("Gray"),
+        [bf.b.CYAN]: rf("Cyan"),
+        [bf.b.BROWN]: rf("Brown"),
+        [bf.b.BLUE]: rf("Blue"),
+        [bf.b.BLACK]: rf("Black")
       };
 
-    function Kr(rr) {
+    function rf(ff) {
       return {
         effect: {
           name: "Floating",
-          icon: `${rr} Balloon`,
+          icon: `${ff} Balloon`,
           duration: 16e3
         }
       }
     }
-    const Lr = {
-      [mr.r.ROTATION_1]: {
+    const Tf = {
+      [bf.q.ROTATION_1]: {
         fixedHeading: 0
       },
-      [mr.r.ROTATION_2]: {
+      [bf.q.ROTATION_2]: {
         fixedHeading: Math.PI / 2
       },
-      [mr.r.ROTATION_3]: {
+      [bf.q.ROTATION_3]: {
         fixedHeading: Math.PI
       },
-      [mr.r.ROTATION_4]: {
+      [bf.q.ROTATION_4]: {
         fixedHeading: -Math.PI / 2
       }
     };
-    var lr = function(rr) {
-      return rr[rr.Unset = 0] = "Unset", rr[rr.Off = 1] = "Off", rr[rr.On = 2] = "On", rr
-    }(lr || {});
-    class Qr {
-      constructor(rr, Wr) {
+    var Of = function(ff) {
+      return ff[ff.Unset = 0] = "Unset", ff[ff.Off = 1] = "Off", ff[ff.On = 2] = "On", ff
+    }(Of || {});
+    class kf {
+      constructor(ff, tf) {
         this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...Vr.e,
-          ...rr
+          ...Lf.e,
+          ...ff
         };
-        const or = {};
-        for (const Vr in Wr) {
-          const rr = Number(Vr);
-          or[rr] = {
+        const If = {};
+        for (const Lf in tf) {
+          const ff = Number(Lf);
+          If[ff] = {
             ...this.baseSettings,
-            ...Wr[rr]
+            ...tf[ff]
           }
         }
         this.tierSettings = {
-          ...or
+          ...If
         };
-        const mr = {},
-          xr = {};
-        for (const Vr in this.baseSettings) {
-          const rr = this.baseSettings[Vr];
-          if ("number" !== typeof rr) continue;
-          let Wr = rr,
-            or = rr;
-          for (const mr in this.tierSettings) {
-            const rr = this.tierSettings[mr][Vr];
-            "number" === typeof rr && (rr > or && (or = rr), rr < Wr && (Wr = rr))
+        const bf = {},
+          ef = {};
+        for (const Lf in this.baseSettings) {
+          const ff = this.baseSettings[Lf];
+          if ("number" !== typeof ff) continue;
+          let tf = ff,
+            If = ff;
+          for (const bf in this.tierSettings) {
+            const ff = this.tierSettings[bf][Lf];
+            "number" === typeof ff && (ff > If && (If = ff), ff < tf && (tf = ff))
           }
-          mr[Vr] = Wr, xr[Vr] = or
+          bf[Lf] = tf, ef[Lf] = If
         }
         this.minSettings = {
-          ...mr
+          ...bf
         }, this.maxSettings = {
-          ...xr
+          ...ef
         };
-        const Zr = this.buildTierLookups((rr => rr.speedMultiplierByBlock), Fr),
-          dr = this.buildTierLookups((rr => rr.canAutoStepByBlock), ar);
+        const nf = this.buildTierLookups((ff => ff.speedMultiplierByBlock), Kf),
+          Ef = this.buildTierLookups((ff => ff.canAutoStepByBlock), lf);
         this.baseBlockLookups = {
-          speedMultiplier: Zr.base,
-          canAutoStep: dr.base
+          speedMultiplier: nf.base,
+          canAutoStep: Ef.base
         };
-        const Rr = {};
-        for (const Vr in this.tierSettings) {
-          const rr = Number(Vr);
-          Rr[rr] = {
-            speedMultiplier: Zr.tiers[rr],
-            canAutoStep: dr.tiers[rr]
+        const af = {};
+        for (const Lf in this.tierSettings) {
+          const ff = Number(Lf);
+          af[ff] = {
+            speedMultiplier: nf.tiers[ff],
+            canAutoStep: Ef.tiers[ff]
           }
         }
-        this.tierBlockLookups = Rr
+        this.tierBlockLookups = af
       }
-      getAllSettingsForTier(rr) {
-        return null === rr ? this.baseSettings : this.tierSettings[rr]
+      getAllSettingsForTier(ff) {
+        return null === ff ? this.baseSettings : this.tierSettings[ff]
       }
-      getBlockLookupsForTier(rr) {
-        return null === rr ? this.baseBlockLookups : this.tierBlockLookups[rr]
+      getBlockLookupsForTier(ff) {
+        return null === ff ? this.baseBlockLookups : this.tierBlockLookups[ff]
       }
-      getMinSetting(rr) {
-        return this.minSettings[rr]
+      getMinSetting(ff) {
+        return this.minSettings[ff]
       }
-      getMaxSetting(rr) {
-        return this.maxSettings[rr]
+      getMaxSetting(ff) {
+        return this.maxSettings[ff]
       }
-      buildTierLookups(rr, Wr) {
-        const or = rr(this.baseSettings),
-          mr = Wr(or),
-          xr = {};
-        for (const Vr in this.tierSettings) {
-          const Zr = Number(Vr),
-            dr = rr(this.tierSettings[Zr]);
-          xr[Zr] = dr === or ? mr : Wr(dr)
+      buildTierLookups(ff, tf) {
+        const If = ff(this.baseSettings),
+          bf = tf(If),
+          ef = {};
+        for (const Lf in this.tierSettings) {
+          const nf = Number(Lf),
+            Ef = ff(this.tierSettings[nf]);
+          ef[nf] = Ef === If ? bf : tf(Ef)
         }
         return {
-          base: mr,
-          tiers: xr
+          base: bf,
+          tiers: ef
         }
       }
     }
 
-    function Fr(rr) {
-      return (0, Zr.Gc)(rr) ? null : (0, Zr.fb)(xr.k, (Wr => {
-        var or;
-        return null !== (or = rr[(0, xr.e)(Wr)]) && void 0 !== or ? or : 1
+    function Kf(ff) {
+      return (0, nf.Cc)(ff) ? null : (0, nf.Z)(ef.m, (tf => {
+        var If;
+        return null !== (If = ff[(0, ef.f)(tf)]) && void 0 !== If ? If : 1
       }), Float64Array)
     }
 
-    function ar(rr) {
-      return (0, Zr.Gc)(rr) ? null : (0, Zr.fb)(xr.k, (Wr => {
-        const or = rr[(0, xr.e)(Wr)];
-        return void 0 === or ? lr.Unset : or ? lr.On : lr.Off
+    function lf(ff) {
+      return (0, nf.Cc)(ff) ? null : (0, nf.Z)(ef.m, (tf => {
+        const If = ff[(0, ef.f)(tf)];
+        return void 0 === If ? Of.Unset : If ? Of.On : Of.Off
       }), Uint8Array)
     }
-    const Cr = {
-      [mr.q.DEFAULT]: new Qr(Vr.e, {}),
-      [mr.q.BOAT]: new Qr(dr, Rr),
-      [mr.q.GLIDER]: new Qr(Ur, zr),
-      [mr.q.BALLOON]: new Qr(Dr, pr),
-      [mr.q.SLEEPING]: new Qr({
+    const Bf = {
+      [bf.p.DEFAULT]: new kf(Lf.e, {}),
+      [bf.p.BOAT]: new kf(Ef, af),
+      [bf.p.GLIDER]: new kf(Cf, wf),
+      [bf.p.BALLOON]: new kf(Uf, Jf),
+      [bf.p.SLEEPING]: new kf({
         canRun: !1,
         jumpMultiplier: 0,
         speedMultiplier: 0,
@@ -4495,9 +4495,9 @@ export const modules = {
         },
         movementForceMultiplier: 0,
         disableBaseMovement: !0
-      }, Lr),
-      [mr.q.RIDING_MOB]: new Qr({
-        nn: 1,
+      }, Tf),
+      [bf.p.RIDING_MOB]: new kf({
+        Cs: 1,
         fluidDrag: 4,
         gravityMultiplier: 6,
         canRun: !0,
@@ -4512,9 +4512,9 @@ export const modules = {
         speedMultiplier: 2.25,
         movementForceMultiplier: .9
       }, {}),
-      [mr.q.CAR]: new Qr(Xr, Br),
-      [mr.q.HOVERCRAFT]: new Qr({
-        nn: .5,
+      [bf.p.CAR]: new kf(sf, Xf),
+      [bf.p.HOVERCRAFT]: new kf({
+        Cs: .5,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4537,19 +4537,19 @@ export const modules = {
         disableFootstepSounds: !0
       }, {})
     };
-    const Ar = (0, xr.i)("Water"),
-      fr = (0, xr.i)("Lava"),
-      wr = (0, xr.i)("Air"),
-      Or = {
+    const Qf = (0, ef.l)("Water"),
+      Yf = (0, ef.l)("Lava"),
+      Af = (0, ef.l)("Air"),
+      Sf = {
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.KART
+          type: bf.p.CAR,
+          tier: bf.i.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      kr = {
+      Vf = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4559,12 +4559,12 @@ export const modules = {
         }]
       };
 
-    function hr(rr, Wr, or) {
+    function jf(ff, tf, If) {
       return {
-        meshItemName: `INTERNAL_MESH_${rr}`,
+        meshItemName: `INTERNAL_MESH_${ff}`,
         physicsState: {
-          type: mr.q.CAR,
-          tier: Wr
+          type: bf.p.CAR,
+          tier: tf
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4576,47 +4576,47 @@ export const modules = {
         settings: {
           effect: {
             name: "Driving",
-            icon: rr
+            icon: ff
           },
-          ...or
+          ...If
         }
       }
     }
-    const cr = {
+    const Rf = {
       Boat: {
         meshItemName: "INTERNAL_MESH_Boat",
         physicsState: {
-          type: mr.q.BOAT,
-          tier: mr.e.WOOD
+          type: bf.p.BOAT,
+          tier: bf.e.WOOD
         },
-        validBlockIds: [Ar, fr],
+        validBlockIds: [Qf, Yf],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       "Obsidian Boat": {
         meshItemName: "INTERNAL_MESH_Obsidian Boat",
         physicsState: {
-          type: mr.q.BOAT,
-          tier: mr.e.OBSIDIAN
+          type: bf.p.BOAT,
+          tier: bf.e.OBSIDIAN
         },
-        validBlockIds: [Ar, fr],
+        validBlockIds: [Qf, Yf],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       Speedboat: {
         meshItemName: "INTERNAL_MESH_Speedboat",
         physicsState: {
-          type: mr.q.BOAT,
-          tier: mr.e.SPEED
+          type: bf.p.BOAT,
+          tier: bf.e.SPEED
         },
-        validBlockIds: [Ar],
+        validBlockIds: [Qf],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       Hovercraft: {
         meshItemName: "INTERNAL_MESH_Hovercraft",
         physicsState: {
-          type: mr.q.HOVERCRAFT,
+          type: bf.p.HOVERCRAFT,
           tier: null
         },
         validBlockIds: "solidBlocksOrFluid",
@@ -4624,74 +4624,74 @@ export const modules = {
         placeSound: null
       },
       "Yellow Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Yellow Kart"
       },
       "White Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_White Kart"
       },
       "Red Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Red Kart"
       },
       "Purple Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Purple Kart"
       },
       "Pink Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Pink Kart"
       },
       "Orange Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Orange Kart"
       },
       "Magenta Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Magenta Kart"
       },
       "Lime Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Lime Kart"
       },
       "Light Gray Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Light Gray Kart"
       },
       "Light Blue Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Light Blue Kart"
       },
       "Green Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Green Kart"
       },
       "Gray Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Gray Kart"
       },
       "Cyan Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Cyan Kart"
       },
       "Brown Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Brown Kart"
       },
       "Blue Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Blue Kart"
       },
       "Black Kart": {
-        ...Or,
+        ...Sf,
         meshItemName: "INTERNAL_MESH_Black Kart"
       },
       "Off Roader": {
         meshItemName: "INTERNAL_MESH_Off Roader",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.OFF_ROADER
+          type: bf.p.CAR,
+          tier: bf.i.OFF_ROADER
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4705,42 +4705,42 @@ export const modules = {
         }]
       },
       "Gold Mining Drill": {
-        ...kr,
+        ...Vf,
         meshItemName: "INTERNAL_MESH_Gold Mining Drill",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.GOLD_MINING_DRILL
+          type: bf.p.CAR,
+          tier: bf.i.GOLD_MINING_DRILL
         }
       },
       "Iron Mining Drill": {
-        ...kr,
+        ...Vf,
         meshItemName: "INTERNAL_MESH_Iron Mining Drill",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.IRON_MINING_DRILL
+          type: bf.p.CAR,
+          tier: bf.i.IRON_MINING_DRILL
         }
       },
       "Diamond Mining Drill": {
-        ...kr,
+        ...Vf,
         meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.DIAMOND_MINING_DRILL
+          type: bf.p.CAR,
+          tier: bf.i.DIAMOND_MINING_DRILL
         }
       },
       "Moonstone Mining Drill": {
-        ...kr,
+        ...Vf,
         meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.MOONSTONE_MINING_DRILL
+          type: bf.p.CAR,
+          tier: bf.i.MOONSTONE_MINING_DRILL
         }
       },
       "Armored Car": {
         meshItemName: "INTERNAL_MESH_Armored Car",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.ARMORED_CAR
+          type: bf.p.CAR,
+          tier: bf.i.ARMORED_CAR
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4756,27 +4756,27 @@ export const modules = {
       "Light Blue Car": {
         meshItemName: "INTERNAL_MESH_Car",
         physicsState: {
-          type: mr.q.CAR,
-          tier: mr.i.CAR
+          type: bf.p.CAR,
+          tier: bf.i.CAR
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      "City Mini": hr("City Mini", mr.i.CAR),
-      "Muscle Car": hr("Muscle Car", mr.i.CAR),
-      "Police Car": hr("Police Car", mr.i.CAR),
-      "F1 Racer": hr("F1 Racer", mr.i.KART),
-      Truck: hr("Truck", mr.i.ARMORED_CAR),
-      "Monster Truck": hr("Monster Truck", mr.i.OFF_ROADER),
+      "City Mini": jf("City Mini", bf.i.CAR),
+      "Muscle Car": jf("Muscle Car", bf.i.CAR),
+      "Police Car": jf("Police Car", bf.i.CAR),
+      "F1 Racer": jf("F1 Racer", bf.i.KART),
+      Truck: jf("Truck", bf.i.ARMORED_CAR),
+      "Monster Truck": jf("Monster Truck", bf.i.OFF_ROADER),
       "Amphibious Buggy": {
-        ...hr("Amphibious Buggy", mr.i.OFF_ROADER, {
-          nn: .5,
+        ...jf("Amphibious Buggy", bf.i.OFF_ROADER, {
+          Cs: .5,
           fluidDragVertical: 2,
           fluidDragHorizontal: .5,
           fluidSpeedMultiplier: .6,
           steering: {
-            ...(br = mr.q.CAR, Gr = mr.i.OFF_ROADER, Cr[br].getAllSettingsForTier(Gr)).steering,
+            ...(Pf = bf.p.CAR, yf = bf.i.OFF_ROADER, Bf[Pf].getAllSettingsForTier(yf)).steering,
             gripInFluid: !0
           }
         }),
@@ -4786,218 +4786,218 @@ export const modules = {
           height: 1.2
         }
       },
-      Motorcycle: hr("Motorcycle", mr.i.KART)
+      Motorcycle: jf("Motorcycle", bf.i.KART)
     };
-    var br, Gr;
-    const tr = Object.values(cr).map((rr => rr.meshItemName));
+    var Pf, yf;
+    const mf = Object.values(Rf).map((ff => ff.meshItemName));
 
-    function er(rr, Wr) {
-      const or = rr.validBlockIds;
-      if (Array.isArray(or)) return or.includes(Wr);
-      if (Wr === wr) return !1;
-      if ("solidBlocks" === or) return !0 !== xr.g[Wr].ES;
-      if ("solidBlocksOrFluid" === or) return !0;
-      throw new Error(`Unsupported validBlockIds for ${Wr}: ${JSON.stringify(or)}`)
+    function hf(ff, tf) {
+      const If = ff.validBlockIds;
+      if (Array.isArray(If)) return If.includes(tf);
+      if (tf === Af) return !1;
+      if ("solidBlocks" === If) return !0 !== ef.i[tf].sD;
+      if ("solidBlocksOrFluid" === If) return !0;
+      throw new Error(`Unsupported validBlockIds for ${tf}: ${JSON.stringify(If)}`)
     }
-    const Ir = {
+    const vf = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      vr = {
+      Nf = {
         "Yellow Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.YELLOW
+            type: bf.p.BALLOON,
+            tier: bf.b.YELLOW
           }
         },
         "White Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.WHITE
+            type: bf.p.BALLOON,
+            tier: bf.b.WHITE
           }
         },
         "Red Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.RED
+            type: bf.p.BALLOON,
+            tier: bf.b.RED
           }
         },
         "Purple Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.PURPLE
+            type: bf.p.BALLOON,
+            tier: bf.b.PURPLE
           }
         },
         "Pink Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.PINK
+            type: bf.p.BALLOON,
+            tier: bf.b.PINK
           }
         },
         "Orange Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.ORANGE
+            type: bf.p.BALLOON,
+            tier: bf.b.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.MAGENTA
+            type: bf.p.BALLOON,
+            tier: bf.b.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.LIME
+            type: bf.p.BALLOON,
+            tier: bf.b.LIME
           }
         },
         "Light Gray Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.LIGHT_GRAY
+            type: bf.p.BALLOON,
+            tier: bf.b.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.LIGHT_BLUE
+            type: bf.p.BALLOON,
+            tier: bf.b.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.GREEN
+            type: bf.p.BALLOON,
+            tier: bf.b.GREEN
           }
         },
         "Gray Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.GRAY
+            type: bf.p.BALLOON,
+            tier: bf.b.GRAY
           }
         },
         "Cyan Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.CYAN
+            type: bf.p.BALLOON,
+            tier: bf.b.CYAN
           }
         },
         "Brown Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.BROWN
+            type: bf.p.BALLOON,
+            tier: bf.b.BROWN
           }
         },
         "Blue Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.BLUE
+            type: bf.p.BALLOON,
+            tier: bf.b.BLUE
           }
         },
         "Black Balloon": {
-          ...Ir,
+          ...vf,
           physicsState: {
-            type: mr.q.BALLOON,
-            tier: mr.c.BLACK
+            type: bf.p.BALLOON,
+            tier: bf.b.BLACK
           }
         }
       };
 
-    function Mr(rr) {
-      var Wr;
-      return null === rr || void 0 === rr ? null : null !== (Wr = vr[rr]) && void 0 !== Wr ? Wr : null
+    function Gf(ff) {
+      var tf;
+      return null === ff || void 0 === ff ? null : null !== (tf = Nf[ff]) && void 0 !== tf ? tf : null
     }
-    const Jr = {
+    const Zf = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      qr = {
+      xf = {
         "Wood Hang Glider": {
-          ...Jr,
+          ...Zf,
           physicsState: {
-            type: mr.q.GLIDER,
-            tier: mr.j.WOOD
+            type: bf.p.GLIDER,
+            tier: bf.m.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...Jr,
+          ...Zf,
           physicsState: {
-            type: mr.q.GLIDER,
-            tier: mr.j.IRON
+            type: bf.p.GLIDER,
+            tier: bf.m.IRON
           }
         },
         "Gold Hang Glider": {
-          ...Jr,
+          ...Zf,
           physicsState: {
-            type: mr.q.GLIDER,
-            tier: mr.j.GOLD
+            type: bf.p.GLIDER,
+            tier: bf.m.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...Jr,
+          ...Zf,
           physicsState: {
-            type: mr.q.GLIDER,
-            tier: mr.j.DIAMOND
+            type: bf.p.GLIDER,
+            tier: bf.m.DIAMOND
           }
         }
       };
-    const Hr = new Set(Object.values(vr).map((rr => rr.physicsState.type))),
-      ur = new Set(Object.values(qr).map((rr => rr.physicsState.type)));
+    const Mf = new Set(Object.values(Nf).map((ff => ff.physicsState.type))),
+      Wf = new Set(Object.values(xf).map((ff => ff.physicsState.type)));
 
-    function Tr(rr) {
-      return rr === mr.q.DEFAULT || function(rr) {
-        return Hr.has(rr) || ur.has(rr)
-      }(rr)
+    function qf(ff) {
+      return ff === bf.p.DEFAULT || function(ff) {
+        return Mf.has(ff) || Wf.has(ff)
+      }(ff)
     }
 
-    function Yr(rr) {
-      return !Tr(rr) && rr !== mr.q.SLEEPING
+    function gf(ff) {
+      return !qf(ff) && ff !== bf.p.SLEEPING
     }
   },
-  43143: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr,
-      g: () => Zr,
-      j: () => xr,
-      m: () => dr
+  43151: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      h: () => nf,
+      j: () => ef,
+      m: () => Ef
     });
-    var mr = or(431);
-    const xr = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...or(697).o.map((rr => `${rr} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...mr.e, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      Vr = ["Obby RPG"];
+    var bf = If(455);
+    const ef = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...If(728).p.map((ff => `${ff} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...bf.e, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Lf = ["Obby RPG"];
 
-    function Zr(rr) {
-      const Wr = rr.indexOf("|");
-      return -1 === Wr ? {
-        item: rr,
+    function nf(ff) {
+      const tf = ff.indexOf("|");
+      return -1 === tf ? {
+        item: ff,
         clientPredictedThrower: null
       } : {
-        item: rr.slice(0, Wr),
-        clientPredictedThrower: rr.slice(Wr + 1)
+        item: ff.slice(0, tf),
+        clientPredictedThrower: ff.slice(tf + 1)
       }
     }
-    const dr = [...xr, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const Ef = [...ef, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,92 +1,92 @@
 export const id = 281;
 export const ids = [281];
 export const modules = {
-  40021: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Xr,
-      c: () => Sr,
-      f: () => nr
+  40028: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      c: () => zf,
+      e: () => Df
     });
-    var mr = or(4129);
+    var bf = If(4147);
 
-    function xr(rr) {
-      return Number.isInteger(rr) && rr > 0 && rr <= mr.p
+    function ef(ff) {
+      return Number.isInteger(ff) && ff > 0 && ff <= bf.r
     }
 
-    function Vr(rr, Wr, or, Vr) {
-      const Rr = (0, mr.wb)(Wr);
-      return void 0 === Wr.reward || Vr && xr(Wr.reward) || Rr.push(`reward must be an integer 1-${mr.p}, in a set with a reward`), (0, mr.rb)(rr) || Rr.push(`id must match ${mr.f} and not be a prototype key`), Wr.progress && (Object.hasOwn(or, Wr.progress.counter) || Rr.push(`progress counter "${Wr.progress.counter}" is not declared`), (0, mr.vb)(Wr.progress.target, mr.E) || Rr.push(`progress target must be an integer ${mr.E}-${mr.n}`)), void 0 === Wr.xp || Number.isInteger(Wr.xp) && Wr.xp > 0 && Wr.xp <= mr.x || Rr.push(`xp must be an integer 1-${mr.x}`), void 0 === Wr.category || mr.d.includes(Wr.category) || Rr.push(`category must be one of ${mr.d.join(", ")}`), void 0 !== Wr.addedAt && Number.isNaN(Date.parse(Wr.addedAt)) && Rr.push("addedAt must be an ISO date"), dr(Wr.retiresAt) || Rr.push(Zr), Rr.map((Wr => `${rr}: ${Wr}`))
+    function Lf(ff, tf, If, Lf) {
+      const af = (0, bf.pb)(tf);
+      return void 0 === tf.reward || Lf && ef(tf.reward) || af.push(`reward must be an integer 1-${bf.r}, in a set with a reward`), (0, bf.ib)(ff) || af.push(`id must match ${bf.i} and not be a prototype key`), tf.progress && (Object.hasOwn(If, tf.progress.counter) || af.push(`progress counter "${tf.progress.counter}" is not declared`), (0, bf.lb)(tf.progress.target, bf.F) || af.push(`progress target must be an integer ${bf.F}-${bf.n}`)), void 0 === tf.xp || Number.isInteger(tf.xp) && tf.xp > 0 && tf.xp <= bf.y || af.push(`xp must be an integer 1-${bf.y}`), void 0 === tf.category || bf.e.includes(tf.category) || af.push(`category must be one of ${bf.e.join(", ")}`), void 0 !== tf.addedAt && Number.isNaN(Date.parse(tf.addedAt)) && af.push("addedAt must be an ISO date"), Ef(tf.retiresAt) || af.push(nf), af.map((tf => `${ff}: ${tf}`))
     }
-    const Zr = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const nf = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function dr(rr) {
-      return void 0 === rr || /(Z|[+-]\d\d:\d\d)$/.test(rr) && !Number.isNaN(Date.parse(rr))
+    function Ef(ff) {
+      return void 0 === ff || /(Z|[+-]\d\d:\d\d)$/.test(ff) && !Number.isNaN(Date.parse(ff))
     }
 
-    function Rr(rr, Wr) {
-      return void 0 === Wr || void 0 !== rr.retiresAt && Date.parse(rr.retiresAt) <= Date.parse(Wr) ? rr : {
-        ...rr,
-        retiresAt: Wr
+    function af(ff, tf) {
+      return void 0 === tf || void 0 !== ff.retiresAt && Date.parse(ff.retiresAt) <= Date.parse(tf) ? ff : {
+        ...ff,
+        retiresAt: tf
       }
     }
-    const gr = function(rr) {
-        var Wr, or, gr, Xr, nr;
-        const Sr = null !== (Wr = rr.counters) && void 0 !== Wr ? Wr : {},
-          Er = function(rr) {
-            const Wr = [],
-              or = rr.scope === mr.lb;
-            (0, mr.rb)(rr.scope) || Wr.push(`scope must match ${mr.f} and not be a prototype key`), or !== (rr.games === mr.A) ? Wr.push(`games is "${mr.A}" exactly for the ${mr.lb} set`) : 0 === rr.games.length && Wr.push("games must list at least one analytics id"), Number.isNaN(Date.parse(rr.launchedAt)) && Wr.push("launchedAt must be an ISO date"), dr(rr.retiresAt) || Wr.push(Zr), void 0 === rr.killsPerVictim || Number.isInteger(rr.killsPerVictim) && rr.killsPerVictim > 0 || Wr.push("killsPerVictim must be a positive integer");
+    const df = function(ff) {
+        var tf, If, df, sf, Df;
+        const zf = null !== (tf = ff.counters) && void 0 !== tf ? tf : {},
+          uf = function(ff) {
+            const tf = [],
+              If = ff.scope === bf.bb;
+            (0, bf.ib)(ff.scope) || tf.push(`scope must match ${bf.i} and not be a prototype key`), If !== (ff.games === bf.B) ? tf.push(`games is "${bf.B}" exactly for the ${bf.bb} set`) : 0 === ff.games.length && tf.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ff.launchedAt)) && tf.push("launchedAt must be an ISO date"), Ef(ff.retiresAt) || tf.push(nf), void 0 === ff.killsPerVictim || Number.isInteger(ff.killsPerVictim) && ff.killsPerVictim > 0 || tf.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: xr = null
-            } = rr;
-            null === xr || Number.isInteger(xr) && xr > 0 || Wr.push("seedVersion must be a positive integer");
-            for (const Vr in rr.counters) {
-              (0, mr.rb)(Vr) || Wr.push(`counter ${Vr} must match ${mr.f} and not be a prototype key`);
+              seedVersion: ef = null
+            } = ff;
+            null === ef || Number.isInteger(ef) && ef > 0 || tf.push("seedVersion must be a positive integer");
+            for (const Lf in ff.counters) {
+              (0, bf.ib)(Lf) || tf.push(`counter ${Lf} must match ${bf.i} and not be a prototype key`);
               const {
-                kind: xr = "sum",
-                mirrorsStat: Zr,
-                mirrorsMatch: dr,
-                maxPerMinute: Rr,
-                counts: gr,
-                skipsCreative: Xr,
-                showsMaxPerMinute: nr
-              } = rr.counters[Vr];
-              Xr && !or && Wr.push(`counter ${Vr}: only the ${mr.lb} set's counters skip creative (achievementsPlugin)`), "derived" !== xr || or && mr.B.includes(Vr) || Wr.push(`counter ${Vr}: only the ${mr.lb} set has derived counters, named ${mr.B.join(", ")}`), void 0 === Zr || !or && "derived" !== xr && 0 !== Zr.length || Wr.push(`counter ${Vr}: only a game set's stored counters mirror a stat`), void 0 === dr || !or && "sum" === xr && "won" === dr === ("matchResults" === gr) || Wr.push(`counter ${Vr}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === Rr ? or && "sum" === xr : "sum" !== xr || !(Number.isInteger(Rr) && Rr > 0)) && Wr.push(`counter ${Vr}: the ${mr.lb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), nr && void 0 === Rr && Wr.push(`counter ${Vr}: only a counter with a maxPerMinute shows it`), void 0 !== gr && "sum" !== xr && Wr.push(`counter ${Vr}: only a "sum" counter counts events`)
+                kind: ef = "sum",
+                mirrorsStat: nf,
+                mirrorsMatch: Ef,
+                maxPerMinute: af,
+                counts: df,
+                skipsCreative: sf,
+                showsMaxPerMinute: Df
+              } = ff.counters[Lf];
+              sf && !If && tf.push(`counter ${Lf}: only the ${bf.bb} set's counters skip creative (achievementsPlugin)`), "derived" !== ef || If && bf.C.includes(Lf) || tf.push(`counter ${Lf}: only the ${bf.bb} set has derived counters, named ${bf.C.join(", ")}`), void 0 === nf || !If && "derived" !== ef && 0 !== nf.length || tf.push(`counter ${Lf}: only a game set's stored counters mirror a stat`), void 0 === Ef || !If && "sum" === ef && "won" === Ef === ("matchResults" === df) || tf.push(`counter ${Lf}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === af ? If && "sum" === ef : "sum" !== ef || !(Number.isInteger(af) && af > 0)) && tf.push(`counter ${Lf}: the ${bf.bb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), Df && void 0 === af && tf.push(`counter ${Lf}: only a counter with a maxPerMinute shows it`), void 0 !== df && "sum" !== ef && tf.push(`counter ${Lf}: only a "sum" counter counts events`)
             }
-            return Wr
-          }(rr),
-          Br = null !== (or = rr.reward) && void 0 !== or ? or : null,
-          Nr = Br && function(rr, Wr) {
-            return !Wr && mr.t.includes(rr.currency) && mr.e.every((Wr => {
-              var or;
-              return xr(null === (or = rr.byDifficulty) || void 0 === or ? void 0 : or[Wr])
+            return tf
+          }(ff),
+          Xf = null !== (If = ff.reward) && void 0 !== If ? If : null,
+          of = Xf && function(ff, tf) {
+            return !tf && bf.u.includes(ff.currency) && bf.h.every((tf => {
+              var If;
+              return ef(null === (If = ff.byDifficulty) || void 0 === If ? void 0 : If[tf])
             }))
-          }(Br, rr.scope === mr.lb) ? Br : null;
-        null !== Br && null === Nr && Er.push(`reward: only a game set pays one, in a known currency, an integer 1-${mr.p} for each difficulty`);
-        const Ur = dr(rr.retiresAt) ? rr.retiresAt : void 0,
-          zr = {};
-        for (const mr in rr.achievements) {
-          const Wr = Vr(mr, rr.achievements[mr], Sr, null !== Br);
-          0 === Wr.length && (zr[mr] = Rr(rr.achievements[mr], Ur)), Er.push(...Wr)
+          }(Xf, ff.scope === bf.bb) ? Xf : null;
+        null !== Xf && null === of && uf.push(`reward: only a game set pays one, in a known currency, an integer 1-${bf.r} for each difficulty`);
+        const Cf = Ef(ff.retiresAt) ? ff.retiresAt : void 0,
+          wf = {};
+        for (const bf in ff.achievements) {
+          const tf = Lf(bf, ff.achievements[bf], zf, null !== Xf);
+          0 === tf.length && (wf[bf] = af(ff.achievements[bf], Cf)), uf.push(...tf)
         }
-        if (Er.length > 0) {
-          const Wr = `Invalid achievement set "${rr.scope}":\n${Er.join("\n")}`;
-          0, console.error(Wr)
+        if (uf.length > 0) {
+          const tf = `Invalid achievement set "${ff.scope}":\n${uf.join("\n")}`;
+          0, console.error(tf)
         }
         return {
-          scope: rr.scope,
-          games: rr.games,
-          earnIn: null !== (gr = rr.earnIn) && void 0 !== gr ? gr : "publicLobbies",
-          seedVersion: null !== (Xr = rr.seedVersion) && void 0 !== Xr ? Xr : null,
-          killsPerVictim: null !== (nr = rr.killsPerVictim) && void 0 !== nr ? nr : 3,
-          reward: Nr,
-          launchedAt: rr.launchedAt,
-          counters: Sr,
-          achievements: zr
+          scope: ff.scope,
+          games: ff.games,
+          earnIn: null !== (df = ff.earnIn) && void 0 !== df ? df : "publicLobbies",
+          seedVersion: null !== (sf = ff.seedVersion) && void 0 !== sf ? sf : null,
+          killsPerVictim: null !== (Df = ff.killsPerVictim) && void 0 !== Df ? Df : 3,
+          reward: of,
+          launchedAt: ff.launchedAt,
+          counters: zf,
+          achievements: wf
         }
       }({
-        scope: mr.lb,
-        games: mr.A,
+        scope: bf.bb,
+        games: bf.B,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,62 +683,62 @@ export const modules = {
           }
         }
       }),
-      Xr = [{
-        set: gr
+      sf = [{
+        set: df
       }],
-      nr = Xr.map((rr => {
+      Df = sf.map((ff => {
         let {
-          set: Wr
-        } = rr;
-        return Wr.scope
+          set: tf
+        } = ff;
+        return tf.scope
       }));
 
-    function Sr(rr, Wr) {
-      var or;
-      let mr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const xr = null === (or = Xr.find((Wr => Wr.set.scope === rr))) || void 0 === or ? void 0 : or.set;
-      return void 0 !== xr && Object.hasOwn("achievement" === mr ? xr.achievements : xr.counters, Wr)
+    function zf(ff, tf) {
+      var If;
+      let bf = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const ef = null === (If = sf.find((tf => tf.set.scope === ff))) || void 0 === If ? void 0 : If.set;
+      return void 0 !== ef && Object.hasOwn("achievement" === bf ? ef.achievements : ef.counters, tf)
     }
   },
-  40043: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      f: () => Br,
-      g: () => nr
+  40063: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      e: () => Xf,
+      f: () => Df
     });
-    var mr = or(37512);
-    const xr = !1,
-      Vr = 12e3,
-      Zr = 101,
-      dr = mr.d,
-      Rr = (() => {
-        const rr = (Vr / 1e3) ** (1 / (Zr - 2)),
-          Wr = 1e3 / dr,
-          or = [0, 0];
-        for (let mr = 2; mr <= Zr; mr++) or.push(or[mr - 1] + Math.round(Wr * rr ** (mr - 2)) * dr);
-        return or
+    var bf = If(37492);
+    const ef = !1,
+      Lf = 12e3,
+      nf = 101,
+      Ef = bf.e,
+      af = (() => {
+        const ff = (Lf / 1e3) ** (1 / (nf - 2)),
+          tf = 1e3 / Ef,
+          If = [0, 0];
+        for (let bf = 2; bf <= nf; bf++) If.push(If[bf - 1] + Math.round(tf * ff ** (bf - 2)) * Ef);
+        return If
       })();
 
-    function gr(rr) {
-      return rr < Zr ? Rr[rr + 1] - Rr[rr] : Vr
+    function df(ff) {
+      return ff < nf ? af[ff + 1] - af[ff] : Lf
     }
 
-    function Xr(rr) {
-      return rr <= Zr ? Rr[Math.max(rr, 1)] : Rr[Zr] + (rr - Zr) * Vr
+    function sf(ff) {
+      return ff <= nf ? af[Math.max(ff, 1)] : af[nf] + (ff - nf) * Lf
     }
 
-    function nr(rr) {
-      let Wr;
-      if (rr >= Rr[Zr]) Wr = Zr + Math.floor((rr - Rr[Zr]) / Vr);
+    function Df(ff) {
+      let tf;
+      if (ff >= af[nf]) tf = nf + Math.floor((ff - af[nf]) / Lf);
       else
-        for (Wr = 1; Rr[Wr + 1] <= rr;) Wr++;
+        for (tf = 1; af[tf + 1] <= ff;) tf++;
       return {
-        level: Wr,
-        xpIntoLevel: rr - Xr(Wr),
-        xpForNextLevel: gr(Wr)
+        level: tf,
+        xpIntoLevel: ff - sf(tf),
+        xpForNextLevel: df(tf)
       }
     }
-    const Sr = [
+    const zf = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -748,7 +748,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Er = {
+      uf = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -759,126 +759,126 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function Br(rr) {
-      return Er[function(rr) {
-        var Wr;
-        return (null !== (Wr = Sr.findLast((Wr => {
-          let [, or] = Wr;
-          return rr >= or
-        }))) && void 0 !== Wr ? Wr : Sr[0])[0]
-      }(rr)]
+    function Xf(ff) {
+      return uf[function(ff) {
+        var tf;
+        return (null !== (tf = zf.findLast((tf => {
+          let [, If] = tf;
+          return ff >= If
+        }))) && void 0 !== tf ? tf : zf[0])[0]
+      }(ff)]
     }
   },
-  40032: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr,
-      f: () => dr,
-      i: () => Sr,
-      l: () => gr,
-      o: () => Er
+  40044: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => af,
+      e: () => Ef,
+      i: () => zf,
+      m: () => df,
+      p: () => uf
     });
-    var mr = or(128),
-      xr = or(4122),
-      Vr = or(4129),
-      Zr = or(4119);
-    const dr = 3,
-      Rr = 64,
-      gr = 20,
-      Xr = 64,
-      nr = 1;
+    var bf = If(125),
+      ef = If(4145),
+      Lf = If(4147),
+      nf = If(4136);
+    const Ef = 3,
+      af = 64,
+      df = 20,
+      sf = 64,
+      Df = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function Sr() {
+    function zf() {
       return {
-        unlocks: (0, mr.j)(),
-        claims: (0, mr.j)(),
-        counters: (0, mr.j)(),
+        unlocks: (0, bf.j)(),
+        claims: (0, bf.j)(),
+        counters: (0, bf.j)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, mr.j)(),
-        companions: (0, mr.j)(),
+        seeds: (0, bf.j)(),
+        companions: (0, bf.j)(),
         announcedOutOfGame: [],
-        schema: nr,
-        unknownFields: (0, mr.j)()
+        schema: Df,
+        unknownFields: (0, bf.j)()
       }
     }
 
-    function Er(rr) {
-      const Wr = new Set(rr.filter((rr => {
-          var Wr;
-          return "string" === typeof rr && (null === (Wr = (0, xr.k)(rr)) || void 0 === Wr ? void 0 : Wr.scope) === Vr.lb
+    function uf(ff) {
+      const tf = new Set(ff.filter((ff => {
+          var tf;
+          return "string" === typeof ff && (null === (tf = (0, ef.o)(ff)) || void 0 === tf ? void 0 : tf.scope) === Lf.bb
         }))),
-        or = Zr.i.filter((rr => Wr.has(rr)));
-      return [...new Set([...or, ...Wr])].slice(0, Xr)
+        If = nf.e.filter((ff => tf.has(ff)));
+      return [...new Set([...If, ...tf])].slice(0, sf)
     }
   },
-  40019: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      h: () => dr
+  40019: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => nf,
+      g: () => Ef
     });
-    var mr = or(4122),
-      xr = or(4129),
-      Vr = or(40021);
-    class Zr {
-      constructor(rr) {
-        this.sets = rr, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const Wr = rr.filter((rr => rr.games === xr.A));
-        if (1 !== Wr.length) throw new Error(`Expected one global achievement set, got ${Wr.length}`);
-        this.globalSet = Wr[0];
-        for (const or of rr) this.add(or);
-        for (const or of this.setsByGame.values()) or.sort(((rr, Wr) => rr.games.length - Wr.games.length))
+    var bf = If(4145),
+      ef = If(4147),
+      Lf = If(40028);
+    class nf {
+      constructor(ff) {
+        this.sets = ff, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const tf = ff.filter((ff => ff.games === ef.B));
+        if (1 !== tf.length) throw new Error(`Expected one global achievement set, got ${tf.length}`);
+        this.globalSet = tf[0];
+        for (const If of ff) this.add(If);
+        for (const If of this.setsByGame.values()) If.sort(((ff, tf) => ff.games.length - tf.games.length))
       }
-      add(rr) {
-        if (this.setByScope.has(rr.scope) || (0, mr.j)(rr.scope)) throw new Error(`Achievement set scope ${rr.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(rr.scope, rr), rr.games !== xr.A)
-          for (const or of rr.games) {
-            var Wr;
-            const mr = null !== (Wr = this.setsByGame.get(or)) && void 0 !== Wr ? Wr : [];
-            mr.push(rr), this.setsByGame.set(or, mr)
+      add(ff) {
+        if (this.setByScope.has(ff.scope) || (0, bf.m)(ff.scope)) throw new Error(`Achievement set scope ${ff.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(ff.scope, ff), ff.games !== ef.B)
+          for (const If of ff.games) {
+            var tf;
+            const bf = null !== (tf = this.setsByGame.get(If)) && void 0 !== tf ? tf : [];
+            bf.push(ff), this.setsByGame.set(If, bf)
           }
       }
-      getAchievementSet(rr) {
-        var Wr;
-        return null !== (Wr = this.setByScope.get(rr)) && void 0 !== Wr ? Wr : null
+      getAchievementSet(ff) {
+        var tf;
+        return null !== (tf = this.setByScope.get(ff)) && void 0 !== tf ? tf : null
       }
-      getAchievementSetsForGame(rr) {
-        var Wr;
-        return null !== (Wr = this.setsByGame.get(rr)) && void 0 !== Wr ? Wr : []
+      getAchievementSetsForGame(ff) {
+        var tf;
+        return null !== (tf = this.setsByGame.get(ff)) && void 0 !== tf ? tf : []
       }
-      getModeKey(rr) {
-        var Wr, or;
-        return null !== (Wr = null === (or = this.getAchievementSetsForGame(rr)[0]) || void 0 === or ? void 0 : or.scope) && void 0 !== Wr ? Wr : rr
+      getModeKey(ff) {
+        var tf, If;
+        return null !== (tf = null === (If = this.getAchievementSetsForGame(ff)[0]) || void 0 === If ? void 0 : If.scope) && void 0 !== tf ? tf : ff
       }
-      getDefinition(rr) {
-        const Wr = (0, mr.k)(rr),
-          or = Wr && this.getAchievementSet(Wr.scope);
-        return or && Object.hasOwn(or.achievements, Wr.name) ? or.achievements[Wr.name] : null
+      getDefinition(ff) {
+        const tf = (0, bf.o)(ff),
+          If = tf && this.getAchievementSet(tf.scope);
+        return If && Object.hasOwn(If.achievements, tf.name) ? If.achievements[tf.name] : null
       }
-      getReward(rr) {
-        const Wr = (0, mr.k)(rr),
-          or = Wr && this.getAchievementSet(Wr.scope);
-        return or ? (0, xr._)(or, Wr.name) : null
+      getReward(ff) {
+        const tf = (0, bf.o)(ff),
+          If = tf && this.getAchievementSet(tf.scope);
+        return If ? (0, ef.V)(If, tf.name) : null
       }
-      isClaimableIn(rr, Wr) {
-        var or;
-        if (null === this.getReward(rr)) return !0;
-        const xr = null === (or = (0, mr.k)(rr)) || void 0 === or ? void 0 : or.scope;
-        return void 0 !== xr && Wr.includes(xr)
+      isClaimableIn(ff, tf) {
+        var If;
+        if (null === this.getReward(ff)) return !0;
+        const ef = null === (If = (0, bf.o)(ff)) || void 0 === If ? void 0 : If.scope;
+        return void 0 !== ef && tf.includes(ef)
       }
-      getKnownKeys(rr) {
-        return rr.filter((rr => null !== this.getDefinition(rr)))
+      getKnownKeys(ff) {
+        return ff.filter((ff => null !== this.getDefinition(ff)))
       }
     }
-    const dr = new Zr(Vr.b.map((rr => {
+    const Ef = new nf(Lf.b.map((ff => {
       let {
-        set: Wr
-      } = rr;
-      return Wr
-    })).sort(((rr, Wr) => Number(Wr.games === xr.A) - Number(rr.games === xr.A) || (rr.scope < Wr.scope ? -1 : rr.scope > Wr.scope ? 1 : 0))))
+        set: tf
+      } = ff;
+      return tf
+    })).sort(((ff, tf) => Number(tf.games === ef.B) - Number(ff.games === ef.B) || (ff.scope < tf.scope ? -1 : ff.scope > tf.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

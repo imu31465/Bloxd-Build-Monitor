@@ -1,83 +1,83 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  64303: (rr, Wr, or) => {
-    function mr(rr, Wr, or) {
-      var mr;
+  64530: (ff, tf, If) => {
+    function bf(ff, tf, If) {
+      var bf;
       const {
-        width: xr,
-        height: Vr
-      } = or, Zr = null !== (mr = rr.text) && void 0 !== mr ? mr : rr, dr = (Zr.x / 100 - .5) * xr, Rr = (Zr.y / 100 - .5) * Vr, gr = xr / 2 - Wr.x;
-      if (null !== rr.text && Math.abs(dr) <= gr && Rr >= Wr.top - Vr / 2 && Rr <= Vr / 2 - Wr.bottom) return {
-        x: Zr.x,
-        y: Zr.y
+        width: ef,
+        height: Lf
+      } = If, nf = null !== (bf = ff.text) && void 0 !== bf ? bf : ff, Ef = (nf.x / 100 - .5) * ef, af = (nf.y / 100 - .5) * Lf, df = ef / 2 - tf.x;
+      if (null !== ff.text && Math.abs(Ef) <= df && af >= tf.top - Lf / 2 && af <= Lf / 2 - tf.bottom) return {
+        x: nf.x,
+        y: nf.y
       };
-      const Xr = Math.min(0 === dr ? 1 / 0 : gr / Math.abs(dr), Rr > 0 ? (Vr / 2 - Wr.bottom) / Rr : Rr < 0 ? (Wr.top - Vr / 2) / Rr : 1 / 0);
-      return !Number.isFinite(Xr) || Xr < 0 ? {
+      const sf = Math.min(0 === Ef ? 1 / 0 : df / Math.abs(Ef), af > 0 ? (Lf / 2 - tf.bottom) / af : af < 0 ? (tf.top - Lf / 2) / af : 1 / 0);
+      return !Number.isFinite(sf) || sf < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + dr * Xr / xr * 100,
-        y: 50 + Rr * Xr / Vr * 100
+        x: 50 + Ef * sf / ef * 100,
+        y: 50 + af * sf / Lf * 100
       }
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      c: () => bf
     })
   },
-  63976: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr
+  64191: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    const mr = 1e3;
+    const bf = 1e3;
 
-    function xr(rr, Wr) {
-      const or = performance.now() + rr;
-      return 0 !== Wr && Math.abs(or - Wr) < mr ? Wr : or
+    function ef(ff, tf) {
+      const If = performance.now() + ff;
+      return 0 !== tf && Math.abs(If - tf) < bf ? tf : If
     }
   },
-  64651: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => uW
+  64838: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => qt
     });
-    let mr = function(rr) {
-      return rr[rr.Info = 0] = "Info", rr[rr.Own = 1] = "Own", rr[rr.Present = 2] = "Present", rr[rr.Urgent = 3] = "Urgent", rr
+    let bf = function(ff) {
+      return ff[ff.Info = 0] = "Info", ff[ff.Own = 1] = "Own", ff[ff.Present = 2] = "Present", ff[ff.Urgent = 3] = "Urgent", ff
     }({});
-    const xr = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      Vr = 2.5,
-      Zr = 1500,
-      dr = {
+    const ef = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      Lf = 2.5,
+      nf = 1500,
+      Ef = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var Rr = or(68),
-      gr = or(3976),
-      Xr = or(64402),
-      nr = or(64410),
-      Sr = or(1247),
-      Er = or.n(Sr),
-      Br = or(40486),
-      Nr = or(1329),
-      Ur = or(37595),
-      zr = or(1725);
+    var af = If(77),
+      df = If(3982),
+      sf = If(64607),
+      Df = If(64612),
+      zf = If(1293),
+      uf = If.n(zf),
+      Xf = If(40495),
+      of = If(1379),
+      Cf = If(37571),
+      wf = If(1761);
 
-    function Dr(rr, Wr) {
-      (0, Rr.useLayoutEffect)((() => {
-        if (!Wr) return;
-        const or = document.documentElement.classList;
-        return or.add(rr), () => {
-          or.remove(rr)
+    function Uf(ff, tf) {
+      (0, af.useLayoutEffect)((() => {
+        if (!tf) return;
+        const If = document.documentElement.classList;
+        return If.add(ff), () => {
+          If.remove(ff)
         }
-      }), [rr, Wr])
+      }), [ff, tf])
     }
-    var pr = or(40518),
-      Kr = or(25),
-      Lr = or(37),
-      lr = or(63976);
-    const Qr = 180,
-      Fr = {
+    var Jf = If(40519),
+      rf = If(28),
+      Tf = If(36),
+      Of = If(64191);
+    const kf = 180,
+      Kf = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -85,80 +85,80 @@ export const modules = {
         waiting: []
       };
 
-    function ar(rr, Wr, or) {
-      const [, , ...mr] = rr;
-      return [Wr, or, ...mr]
+    function lf(ff, tf, If) {
+      const [, , ...bf] = ff;
+      return [tf, If, ...bf]
     }
 
-    function Cr(rr, Wr, or) {
-      const mr = JSON.stringify(Wr.wire[1]),
-        xr = rr.waiting.filter((rr => JSON.stringify(rr.wire[1]) !== mr)),
-        Vr = Wr.wire[5],
-        Zr = xr.findIndex((rr => rr.wire[5] < Vr)),
-        dr = -1 === Zr ? [...xr, Wr] : [...xr.slice(0, Zr), Wr, ...xr.slice(Zr)];
-      if (dr.length > 4) {
-        const rr = dr[dr.length - 1].wire[5];
-        dr.splice(dr.findIndex((Wr => Wr.wire[5] === rr)), 1)
+    function Bf(ff, tf, If) {
+      const bf = JSON.stringify(tf.wire[1]),
+        ef = ff.waiting.filter((ff => JSON.stringify(ff.wire[1]) !== bf)),
+        Lf = tf.wire[5],
+        nf = ef.findIndex((ff => ff.wire[5] < Lf)),
+        Ef = -1 === nf ? [...ef, tf] : [...ef.slice(0, nf), tf, ...ef.slice(nf)];
+      if (Ef.length > 4) {
+        const ff = Ef[Ef.length - 1].wire[5];
+        Ef.splice(Ef.findIndex((tf => tf.wire[5] === ff)), 1)
       }
       const {
-        plate: Rr
-      } = rr, gr = null !== Rr && Rr.until > or ? {
-        ...Rr,
-        until: Math.max(or, Math.min(Rr.until, rr.plateShownAt + 1800))
-      } : Rr;
+        plate: af
+      } = ff, df = null !== af && af.until > If ? {
+        ...af,
+        until: Math.max(If, Math.min(af.until, ff.plateShownAt + 1800))
+      } : af;
       return {
-        ...rr,
-        plate: gr,
-        waiting: dr
+        ...ff,
+        plate: df,
+        waiting: Ef
       }
     }
 
-    function Ar(rr, Wr) {
-      let or = rr;
-      if (or.big && Wr >= or.big.until + Qr && (or = {
-          ...or,
+    function Qf(ff, tf) {
+      let If = ff;
+      if (If.big && tf >= If.big.until + kf && (If = {
+          ...If,
           big: null
-        }), or.plate && Wr < or.plate.until + Qr) return or;
-      const mr = or.waiting.filter((rr => Wr - rr.at < 8e3));
-      if (0 === mr.length) return null === or.plate && 0 === or.waiting.length ? or : {
-        ...or,
+        }), If.plate && tf < If.plate.until + kf) return If;
+      const bf = If.waiting.filter((ff => tf - ff.at < 8e3));
+      if (0 === bf.length) return null === If.plate && 0 === If.waiting.length ? If : {
+        ...If,
         plate: null,
         waiting: []
       };
-      const [xr, ...Vr] = mr, Zr = Vr.length > 0 ? Math.min(xr.wire[3], 1800) : xr.wire[3];
+      const [ef, ...Lf] = bf, nf = Lf.length > 0 ? Math.min(ef.wire[3], 1800) : ef.wire[3];
       return {
-        ...or,
+        ...If,
         plate: {
-          ...xr,
-          until: Wr + Zr
+          ...ef,
+          until: tf + nf
         },
-        plateShownAt: Wr,
-        waiting: Vr
+        plateShownAt: tf,
+        waiting: Lf
       }
     }
-    const fr = "fortsRoundChanged",
-      wr = "fortsSelfChanged",
-      Or = "fortsToastChanged",
-      kr = "fortsMarkersChanged",
-      hr = "fortsRoundEndChanged",
-      cr = "fortsFrozenByChanged",
-      br = "fortsItemChanged",
-      Gr = "fortsBoardChanged",
-      tr = "fortsIntroChanged",
-      er = ["", !1, 0, 0, []],
-      Ir = "snowballFortsHintsSeen";
+    const Yf = "fortsRoundChanged",
+      Af = "fortsSelfChanged",
+      Sf = "fortsToastChanged",
+      Vf = "fortsMarkersChanged",
+      jf = "fortsRoundEndChanged",
+      Rf = "fortsFrozenByChanged",
+      Pf = "fortsItemChanged",
+      yf = "fortsBoardChanged",
+      mf = "fortsIntroChanged",
+      hf = ["", !1, 0, 0, []],
+      vf = "snowballFortsHintsSeen";
 
-    function vr() {
-      var rr;
-      return null !== (rr = Lr.g.getItem(Ir)) && void 0 !== rr ? rr : []
+    function Nf() {
+      var ff;
+      return null !== (ff = Tf.l.getItem(vf)) && void 0 !== ff ? ff : []
     }
 
-    function Mr(rr) {
-      var Wr;
-      const or = rr[1][0];
-      return null !== (Wr = xr.find((rr => rr === or))) && void 0 !== Wr ? Wr : null
+    function Gf(ff) {
+      var tf;
+      const If = ff[1][0];
+      return null !== (tf = ef.find((ff => ff === If))) && void 0 !== tf ? tf : null
     }
-    class Jr {
+    class Zf {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -168,7 +168,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = Fr, this.intro = {
+        }, this.toasts = Kf, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -184,137 +184,137 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: er,
+          wire: hf,
           startsAt: 0
         }, this.toastKey = 0, this.toastTimer = 0
       }
-      receiveRound(rr) {
-        const Wr = "round" === rr[0] && "starting" !== rr[5] ? (0, lr.d)(rr[4], this.round.endsAt) : 0;
+      receiveRound(ff) {
+        const tf = "round" === ff[0] && "starting" !== ff[5] ? (0, Of.c)(ff[4], this.round.endsAt) : 0;
         this.round = {
-          wire: rr,
-          endsAt: Wr
-        }, "round" === rr[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === rr[0] && this.receiveBoard(er), Kr.l.Un(fr, this.round, !0)
+          wire: ff,
+          endsAt: tf
+        }, "round" === ff[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === ff[0] && this.receiveBoard(hf), rf.f.Os(Yf, this.round, !0)
       }
-      receiveSelf(rr) {
-        let [, , Wr, or, mr] = rr;
-        const xr = performance.now(),
-          Vr = this.self.frozenEndsAt > xr;
+      receiveSelf(ff) {
+        let [, , tf, If, bf] = ff;
+        const ef = performance.now(),
+          Lf = this.self.frozenEndsAt > ef;
         this.self = {
-          frozenEndsAt: Wr > 0 ? xr + Wr : 0,
-          frozenMs: Wr > 0 ? Vr ? this.self.frozenMs : Wr : 1,
-          thawing: or,
-          protectedEndsAt: mr > 0 ? xr + mr : 0
-        }, Kr.l.Un(wr, this.self, !0)
+          frozenEndsAt: tf > 0 ? ef + tf : 0,
+          frozenMs: tf > 0 ? Lf ? this.self.frozenMs : tf : 1,
+          thawing: If,
+          protectedEndsAt: bf > 0 ? ef + bf : 0
+        }, rf.f.Os(Af, this.self, !0)
       }
-      receiveToast(rr) {
-        const Wr = this.unseenOnly(rr);
-        Wr && this.setToasts(function(rr, Wr, or, xr) {
-          const Vr = {
-            wire: Wr,
-            key: or,
-            at: xr,
-            until: xr + Wr[3]
+      receiveToast(ff) {
+        const tf = this.unseenOnly(ff);
+        tf && this.setToasts(function(ff, tf, If, ef) {
+          const Lf = {
+            wire: tf,
+            key: If,
+            at: ef,
+            until: ef + tf[3]
           };
-          if ("big" === Wr[0]) {
-            if (Wr[5] === mr.Urgent || xr - rr.lastBigAt >= 15e3) {
+          if ("big" === tf[0]) {
+            if (tf[5] === bf.Urgent || ef - ff.lastBigAt >= 15e3) {
               const {
-                big: Wr
-              } = rr;
-              return Ar({
-                ...null !== Wr && Wr.until - xr > Wr.wire[3] / 2 && Wr.wire[5] !== mr.Urgent ? Cr(rr, {
-                  ...Wr,
-                  at: xr,
-                  wire: ar(Wr.wire, "plate", Wr.wire[1])
-                }, xr) : rr,
-                big: Vr,
-                lastBigAt: xr
-              }, xr)
+                big: tf
+              } = ff;
+              return Qf({
+                ...null !== tf && tf.until - ef > tf.wire[3] / 2 && tf.wire[5] !== bf.Urgent ? Bf(ff, {
+                  ...tf,
+                  at: ef,
+                  wire: lf(tf.wire, "plate", tf.wire[1])
+                }, ef) : ff,
+                big: Lf,
+                lastBigAt: ef
+              }, ef)
             }
-            return Ar(Cr(rr, {
-              ...Vr,
-              wire: ar(Wr, "plate", Wr[1])
-            }, xr), xr)
+            return Qf(Bf(ff, {
+              ...Lf,
+              wire: lf(tf, "plate", tf[1])
+            }, ef), ef)
           }
-          return Ar(Cr(rr, Vr, xr), xr)
-        }(this.toasts, Wr, ++this.toastKey, performance.now()))
+          return Qf(Bf(ff, Lf, ef), ef)
+        }(this.toasts, tf, ++this.toastKey, performance.now()))
       }
-      receiveIntro(rr) {
-        let [Wr, or, mr, xr] = rr;
+      receiveIntro(ff) {
+        let [tf, If, bf, ef] = ff;
         this.intro = {
-          map: Wr,
-          isNew: or,
-          modifier: mr,
+          map: tf,
+          isNew: If,
+          modifier: bf,
           key: this.intro.key + 1,
-          until: performance.now() + xr
-        }, Kr.l.Un(tr, this.intro, !0)
+          until: performance.now() + ef
+        }, rf.f.Os(mf, this.intro, !0)
       }
-      receiveMarkers(rr) {
-        this.markers = rr, this.markersAt = performance.now(), Kr.l.Un(kr, this.markers, !0)
+      receiveMarkers(ff) {
+        this.markers = ff, this.markersAt = performance.now(), rf.f.Os(Vf, this.markers, !0)
       }
-      receiveRoundEnd(rr) {
-        const Wr = "roundEnd" === rr[0] ? performance.now() + rr[6] : 0;
+      receiveRoundEnd(ff) {
+        const tf = "roundEnd" === ff[0] ? performance.now() + ff[6] : 0;
         this.roundEnd = {
-          wire: rr,
+          wire: ff,
           key: this.roundEnd.key + 1,
-          closesAt: Wr
-        }, Kr.l.Un(hr, this.roundEnd, !0)
+          closesAt: tf
+        }, rf.f.Os(jf, this.roundEnd, !0)
       }
-      receiveItem(rr) {
-        let [Wr, or, mr, xr] = rr;
+      receiveItem(ff) {
+        let [tf, If, bf, ef] = ff;
         this.item = {
-          item: Wr,
-          charges: or,
-          endsAt: performance.now() + mr,
-          ms: Math.max(1, xr)
-        }, Kr.l.Un(br, this.item, !0)
+          item: tf,
+          charges: If,
+          endsAt: performance.now() + bf,
+          ms: Math.max(1, ef)
+        }, rf.f.Os(Pf, this.item, !0)
       }
-      receiveBoard(rr) {
+      receiveBoard(ff) {
         this.board = {
-          wire: rr,
-          startsAt: (0, lr.d)(rr[2], this.board.startsAt)
-        }, Kr.l.Un(Gr, this.board, !0)
+          wire: ff,
+          startsAt: (0, Of.c)(ff[2], this.board.startsAt)
+        }, rf.f.Os(yf, this.board, !0)
       }
-      receiveFrozenBy(rr) {
-        this.frozenBy = rr, Kr.l.Un(cr, this.frozenBy, !0)
+      receiveFrozenBy(ff) {
+        this.frozenBy = ff, rf.f.Os(Rf, this.frozenBy, !0)
       }
-      unseenOnly(rr) {
-        const Wr = Mr(rr);
-        return Wr && vr().includes(Wr) ? "warmGot" === Wr ? ar(rr, rr[0], ["warmReady"]) : null : rr
+      unseenOnly(ff) {
+        const tf = Gf(ff);
+        return tf && Nf().includes(tf) ? "warmGot" === tf ? lf(ff, ff[0], ["warmReady"]) : null : ff
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(rr) {
-        var Wr;
+      setToasts(ff) {
+        var tf;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: or
-        } = rr;
-        or && or.key !== (null === (Wr = this.toasts.plate) || void 0 === Wr ? void 0 : Wr.key) && function(rr) {
-          const Wr = Mr(rr),
-            or = vr();
-          Wr && !or.includes(Wr) && Lr.g.setItem(Ir, [...or, Wr])
-        }(or.wire), rr !== this.toasts && (this.toasts = rr, Kr.l.Un(Or, this.toasts, !0));
-        const mr = function(rr) {
-          const Wr = [rr.big, rr.plate].filter((rr => null !== rr)).map((rr => rr.until + Qr));
-          return Wr.length > 0 ? Math.min(...Wr) : null
-        }(rr);
-        null !== mr && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(Ar(this.toasts, performance.now()))
-        }), Math.max(0, mr - performance.now())))
+          plate: If
+        } = ff;
+        If && If.key !== (null === (tf = this.toasts.plate) || void 0 === tf ? void 0 : tf.key) && function(ff) {
+          const tf = Gf(ff),
+            If = Nf();
+          tf && !If.includes(tf) && Tf.l.setItem(vf, [...If, tf])
+        }(If.wire), ff !== this.toasts && (this.toasts = ff, rf.f.Os(Sf, this.toasts, !0));
+        const bf = function(ff) {
+          const tf = [ff.big, ff.plate].filter((ff => null !== ff)).map((ff => ff.until + kf));
+          return tf.length > 0 ? Math.min(...tf) : null
+        }(ff);
+        null !== bf && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(Qf(this.toasts, performance.now()))
+        }), Math.max(0, bf - performance.now())))
       }
     }
-    const qr = {
+    const xf = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      Hr = {
+      Mf = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      ur = {
+      Wf = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -328,7 +328,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      Tr = {
+      qf = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -398,7 +398,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      Yr = {
+      gf = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -416,12 +416,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      sr = {
+      pf = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      yr = {
+      Ff = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -429,79 +429,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function ir(rr) {
-      return rr.length > 12 ? `${rr.slice(0,12)}\u2026` : rr
+    function Hf(ff) {
+      return ff.length > 12 ? `${ff.slice(0,12)}\u2026` : ff
     }
-    var Pr = or(1425);
+    var ft = If(1474);
 
-    function jr(rr) {
+    function tt(ff) {
       let {
-        className: Wr
-      } = rr;
-      return (0, Pr.jsx)("svg", {
-        className: Wr,
+        className: tf
+      } = ff;
+      return (0, ft.jsx)("svg", {
+        className: tf,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, Pr.jsx)("g", {
+        children: (0, ft.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((rr => (0, Pr.jsxs)("g", {
-            transform: `rotate(${rr})`,
-            children: [(0, Pr.jsx)("line", {
+          children: [0, 60, 120].map((ff => (0, ft.jsxs)("g", {
+            transform: `rotate(${ff})`,
+            children: [(0, ft.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, Pr.jsx)("polyline", {
+            }), (0, ft.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, Pr.jsx)("polyline", {
+            }), (0, ft.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, rr)))
+          }, ff)))
         })
       })
     }
 
-    function rW(rr) {
+    function It(ff) {
       let {
-        className: Wr
-      } = rr;
-      return (0, Pr.jsxs)("svg", {
-        className: Wr,
+        className: tf
+      } = ff;
+      return (0, ft.jsxs)("svg", {
+        className: tf,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, Pr.jsx)("circle", {
+        children: [(0, ft.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, Pr.jsx)("circle", {
+        }), (0, ft.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, Pr.jsx)("rect", {
+        }), (0, ft.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, Pr.jsx)("circle", {
+        }), (0, ft.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, Pr.jsx)("circle", {
+        }), (0, ft.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, Pr.jsx)("path", {
+        }), (0, ft.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, Pr.jsx)("rect", {
+        }), (0, ft.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -511,48 +511,48 @@ export const modules = {
       })
     }
 
-    function WW(rr) {
+    function bt(ff) {
       let {
-        className: Wr
-      } = rr;
-      return (0, Pr.jsxs)("svg", {
-        className: Wr,
+        className: tf
+      } = ff;
+      return (0, ft.jsxs)("svg", {
+        className: tf,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, Pr.jsx)("rect", {
+        children: [(0, ft.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, Pr.jsx)("rect", {
+        }), (0, ft.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, Pr.jsx)("rect", {
+        }), (0, ft.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, Pr.jsx)("path", {
+        }), (0, ft.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function oW(rr) {
+    function et(ff) {
       let {
-        className: Wr
-      } = rr;
-      return (0, Pr.jsx)("svg", {
-        className: Wr,
+        className: tf
+      } = ff;
+      return (0, ft.jsx)("svg", {
+        className: tf,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, Pr.jsx)("path", {
+        children: (0, ft.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -561,12 +561,12 @@ export const modules = {
         })
       })
     }
-    const mW = {
+    const Lt = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      xW = {
+      nt = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -576,105 +576,105 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      VW = (0, Rr.memo)((function(rr) {
+      Et = (0, af.memo)((function(ff) {
         let {
-          store: Wr
-        } = rr;
+          store: tf
+        } = ff;
         const {
-          t: or
-        } = (0, Nr.v)(), mr = (0, zr.i)(hr, Wr.roundEnd), xr = Math.max(0, Math.ceil((0, pr.g)(mr.closesAt))), Vr = "roundEnd" === mr.wire[0];
-        if (Dr("FortsStateRoundOver", Vr), !Vr) return null;
-        const [, Zr, dr, Rr, gr, Xr, , nr, Sr, Br] = mr.wire;
-        return (0, Pr.jsxs)("div", {
-          className: Er()("FortsRoundEnd", `Result-${Zr}`, dr && `Winner-${dr}`),
-          children: [(0, Pr.jsx)("div", {
+          t: If
+        } = (0, of.B)(), bf = (0, wf.f)(jf, tf.roundEnd), ef = Math.max(0, Math.ceil((0, Jf.e)(bf.closesAt))), Lf = "roundEnd" === bf.wire[0];
+        if (Uf("FortsStateRoundOver", Lf), !Lf) return null;
+        const [, nf, Ef, af, df, sf, , Df, zf, Xf] = bf.wire;
+        return (0, ft.jsxs)("div", {
+          className: uf()("FortsRoundEnd", `Result-${nf}`, Ef && `Winner-${Ef}`),
+          children: [(0, ft.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, Pr.jsx)("div", {
+            children: (0, ft.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, Pr.jsx)("span", {
-                children: or(mW[Zr])
+              children: (0, ft.jsx)("span", {
+                children: If(Lt[nf])
               })
             })
-          }), dr && (0, Pr.jsx)("div", {
+          }), Ef && (0, ft.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: or("snowballFortsHud:teamWins", {
-              team: or(qr[dr])
+            children: If("snowballFortsHud:teamWins", {
+              team: If(xf[Ef])
             })
-          }), (0, Pr.jsxs)("div", {
+          }), (0, ft.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, Pr.jsx)(jr, {
+            children: [(0, ft.jsx)(tt, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, Pr.jsxs)("div", {
+            }), (0, ft.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, Pr.jsx)("i", {
+              children: [(0, ft.jsx)("i", {
                 style: {
-                  width: Rr / gr * 100 + "%"
+                  width: af / df * 100 + "%"
                 }
-              }), (0, Pr.jsx)("b", {
+              }), (0, ft.jsx)("b", {
                 style: {
-                  left: Rr / gr * 100 + "%"
+                  left: af / df * 100 + "%"
                 }
               })]
-            }), (0, Pr.jsx)(rW, {
+            }), (0, ft.jsx)(It, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, Pr.jsx)("div", {
+          }), (0, ft.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: or("snowballFortsHud:youStats", {
-              freezes: Sr,
-              thaws: Br
+            children: If("snowballFortsHud:youStats", {
+              freezes: zf,
+              thaws: Xf
             })
-          }), Xr.length > 0 && (0, Pr.jsx)("div", {
+          }), sf.length > 0 && (0, ft.jsx)("div", {
             className: "FortsAwards",
-            children: Xr.map((rr => {
-              let [Wr, mr, xr, Vr] = rr;
-              return (0, Pr.jsxs)("div", {
-                className: Er()("FortsAward", `Team-${Vr}`),
-                children: [(0, Pr.jsx)("div", {
+            children: sf.map((ff => {
+              let [tf, bf, ef, Lf] = ff;
+              return (0, ft.jsxs)("div", {
+                className: uf()("FortsAward", `Team-${Lf}`),
+                children: [(0, ft.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: or(xW[Wr].title)
-                }), (0, Pr.jsx)("div", {
-                  className: Er()("FortsAwardName", {
-                    Long: mr.length > 14
+                  children: If(nt[tf].title)
+                }), (0, ft.jsx)("div", {
+                  className: uf()("FortsAwardName", {
+                    Long: bf.length > 14
                   }),
-                  children: mr
-                }), (0, Pr.jsx)("div", {
+                  children: bf
+                }), (0, ft.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: or(xW[Wr].count, {
-                    count: xr
+                  children: If(nt[tf].count, {
+                    count: ef
                   })
                 })]
-              }, Wr)
+              }, tf)
             }))
-          }), (0, Pr.jsxs)("div", {
+          }), (0, ft.jsxs)("div", {
             className: "FortsNextRound",
-            children: [or("snowballFortsHud:toLobby", {
-              seconds: xr
-            }), nr && (0, Pr.jsx)("b", {
-              children: or("snowballFortsHud:nextMap", {
-                map: nr
+            children: [If("snowballFortsHud:toLobby", {
+              seconds: ef
+            }), Df && (0, ft.jsx)("b", {
+              children: If("snowballFortsHud:nextMap", {
+                map: Df
               })
             })]
           })]
-        }, mr.key)
+        }, bf.key)
       }));
-    var ZW = or(20),
-      dW = or(1667);
-    const RW = {
+    var dt = If(22),
+      ct = If(1708);
+    const st = {
       gift: {
-        Icon: WW,
+        Icon: bt,
         fill: "Gold"
       },
       crate: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsx)("rect", {
+            children: [(0, ft.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -682,11 +682,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, Pr.jsx)("rect", {
+            }), (0, ft.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -695,7 +695,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, Pr.jsx)("rect", {
+            }), (0, ft.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -707,34 +707,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsx)("path", {
+            children: [(0, ft.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, Pr.jsx)("circle", {
+            }), (0, ft.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -746,27 +746,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsx)("path", {
+            children: [(0, ft.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -778,25 +778,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsxs)("g", {
+            children: [(0, ft.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, Pr.jsx)("path", {
+              children: [(0, ft.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, Pr.jsx)("path", {
+              }), (0, ft.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, Pr.jsx)("ellipse", {
+            }), (0, ft.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -804,19 +804,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, Pr.jsx)("circle", {
+            }), (0, ft.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, Pr.jsx)("circle", {
+            }), (0, ft.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, Pr.jsx)("circle", {
+            }), (0, ft.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -827,45 +827,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsx)("path", {
+            children: [(0, ft.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, Pr.jsx)("circle", {
+            }), (0, ft.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, Pr.jsx)("circle", {
+            }), (0, ft.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -878,21 +878,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsx)("path", {
+            children: [(0, ft.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -901,27 +901,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: jr,
+        Icon: tt,
         fill: "Ice"
       },
       snowman: {
-        Icon: rW,
+        Icon: It,
         fill: "Ice"
       },
       star: {
-        Icon: oW,
+        Icon: et,
         fill: "Pine"
       },
       wall: {
-        Icon: function(rr) {
+        Icon: function(ff) {
           let {
-            className: Wr
-          } = rr;
-          return (0, Pr.jsxs)("svg", {
-            className: Wr,
+            className: tf
+          } = ff;
+          return (0, ft.jsxs)("svg", {
+            className: tf,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, Pr.jsx)("rect", {
+            children: [(0, ft.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -929,7 +929,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, Pr.jsx)("path", {
+            }), (0, ft.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -940,209 +940,209 @@ export const modules = {
       }
     };
 
-    function gW(rr) {
+    function Dt(ff) {
       let {
-        icon: Wr,
-        className: or
-      } = rr;
-      if (!Wr || !(Wr in RW)) return null;
+        icon: tf,
+        className: If
+      } = ff;
+      if (!tf || !(tf in st)) return null;
       const {
-        Icon: mr,
-        fill: xr
-      } = RW[Wr];
-      return (0, Pr.jsx)("div", {
-        className: `FortsBadge Fill-${xr}${or?` ${or}`:""}`,
-        children: (0, Pr.jsx)(mr, {})
+        Icon: bf,
+        fill: ef
+      } = st[tf];
+      return (0, ft.jsx)("div", {
+        className: `FortsBadge Fill-${ef}${If?` ${If}`:""}`,
+        children: (0, ft.jsx)(bf, {})
       })
     }
-    const XW = "snowballFortsIntroShown";
+    const zt = "snowballFortsIntroShown";
 
-    function nW(rr) {
-      var Wr;
-      const or = (0, zr.i)(tr, rr.intro),
-        [mr, xr] = (0, Rr.useState)(null);
-      (0, Rr.useEffect)((() => {
-        var rr;
-        const Wr = performance.now();
-        if (or.until <= Wr) return;
-        const mr = null !== (rr = Lr.g.getItem(XW)) && void 0 !== rr ? rr : 0;
-        Lr.g.setItem(XW, mr + 1);
-        const Vr = mr < 3;
-        xr({
-          view: or,
-          card: Vr,
-          until: Vr ? Wr + 11e3 : or.until,
-          closableAt: Wr + 1e3
+    function ut(ff) {
+      var tf;
+      const If = (0, wf.f)(mf, ff.intro),
+        [bf, ef] = (0, af.useState)(null);
+      (0, af.useEffect)((() => {
+        var ff;
+        const tf = performance.now();
+        if (If.until <= tf) return;
+        const bf = null !== (ff = Tf.l.getItem(zt)) && void 0 !== ff ? ff : 0;
+        Tf.l.setItem(zt, bf + 1);
+        const Lf = bf < 3;
+        ef({
+          view: If,
+          card: Lf,
+          until: Lf ? tf + 11e3 : If.until,
+          closableAt: tf + 1e3
         })
-      }), [or]);
+      }), [If]);
       return {
-        shown: function(rr) {
-          const [, Wr] = (0, Rr.useState)(0);
-          return (0, Rr.useEffect)((() => {
-            const or = rr - performance.now();
-            if (or <= 0) return;
-            const mr = window.setTimeout((() => {
-              Wr((rr => rr + 1))
-            }), or);
+        shown: function(ff) {
+          const [, tf] = (0, af.useState)(0);
+          return (0, af.useEffect)((() => {
+            const If = ff - performance.now();
+            if (If <= 0) return;
+            const bf = window.setTimeout((() => {
+              tf((ff => ff + 1))
+            }), If);
             return () => {
-              window.clearTimeout(mr)
+              window.clearTimeout(bf)
             }
-          }), [rr]), rr > performance.now()
-        }(null !== (Wr = null === mr || void 0 === mr ? void 0 : mr.until) && void 0 !== Wr ? Wr : 0) ? mr : null,
-        close: (0, Rr.useCallback)((() => {
-          xr(null)
+          }), [ff]), ff > performance.now()
+        }(null !== (tf = null === bf || void 0 === bf ? void 0 : bf.until) && void 0 !== tf ? tf : 0) ? bf : null,
+        close: (0, af.useCallback)((() => {
+          ef(null)
         }), [])
       }
     }
 
-    function SW(rr) {
+    function Xt(ff) {
       let {
-        view: Wr
-      } = rr;
+        view: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Nr.v)();
-      return (0, Pr.jsxs)(Pr.Fragment, {
-        children: [Wr.map, Wr.isNew && (0, Pr.jsx)("span", {
+        t: If
+      } = (0, of.B)();
+      return (0, ft.jsxs)(ft.Fragment, {
+        children: [tf.map, tf.isNew && (0, ft.jsx)("span", {
           className: "FortsNewMap",
-          children: or("clientGameLobby:new")
-        }), Wr.modifier && `${Wr.map?" \xb7 ":""}${or(ur[Wr.modifier].name)}`]
+          children: If("clientGameLobby:new")
+        }), tf.modifier && `${tf.map?" \xb7 ":""}${If(Wf[tf.modifier].name)}`]
       })
     }
 
-    function EW(rr) {
-      var Wr, or;
+    function ot(ff) {
+      var tf, If;
       let {
-        shown: mr,
-        team: xr,
-        close: Vr
-      } = rr;
+        shown: bf,
+        team: ef,
+        close: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, Nr.v)(), {
-        isTouchScreen: dr
-      } = (0, ZW.s)(["isTouchScreen"]), gr = (0, dW.v)(), [Xr, nr] = (0, Rr.useState)(null), {
-        top: Sr
-      } = (0, Ur.G)(Xr), Br = null !== (Wr = null === mr || void 0 === mr ? void 0 : mr.card) && void 0 !== Wr && Wr;
-      Dr("FortsStateIntro", Br);
-      const zr = null !== (or = null === mr || void 0 === mr ? void 0 : mr.closableAt) && void 0 !== or ? or : 0;
-      if ((0, Rr.useEffect)((() => {
-          if (!Br) return;
-          const rr = () => {
-            performance.now() >= zr && Vr()
+        t: nf
+      } = (0, of.B)(), {
+        isTouchScreen: Ef
+      } = (0, dt.m)(["isTouchScreen"]), df = (0, ct.u)(), [sf, Df] = (0, af.useState)(null), {
+        top: zf
+      } = (0, Cf.G)(sf), Xf = null !== (tf = null === bf || void 0 === bf ? void 0 : bf.card) && void 0 !== tf && tf;
+      Uf("FortsStateIntro", Xf);
+      const wf = null !== (If = null === bf || void 0 === bf ? void 0 : bf.closableAt) && void 0 !== If ? If : 0;
+      if ((0, af.useEffect)((() => {
+          if (!Xf) return;
+          const ff = () => {
+            performance.now() >= wf && Lf()
           };
-          return window.addEventListener("pointerdown", rr, !0), () => {
-            window.removeEventListener("pointerdown", rr, !0)
+          return window.addEventListener("pointerdown", ff, !0), () => {
+            window.removeEventListener("pointerdown", ff, !0)
           }
-        }), [Br, zr, Vr]), !Br || !mr) return null;
-      const pr = Boolean(mr.view.map || mr.view.modifier);
-      return (0, Pr.jsxs)("div", {
-        ref: nr,
-        className: Er()("FortsIntro", `Team-${xr}`),
-        style: null === Sr ? void 0 : {
-          top: `max(${Sr}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [Xf, wf, Lf]), !Xf || !bf) return null;
+      const Jf = Boolean(bf.view.map || bf.view.modifier);
+      return (0, ft.jsxs)("div", {
+        ref: Df,
+        className: uf()("FortsIntro", `Team-${ef}`),
+        style: null === zf ? void 0 : {
+          top: `max(${zf}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [pr && (0, Pr.jsx)("div", {
+        children: [Jf && (0, ft.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, Pr.jsx)(SW, {
-            view: mr.view
+          children: (0, ft.jsx)(Xt, {
+            view: bf.view
           })
-        }), (0, Pr.jsx)("div", {
+        }), (0, ft.jsx)("div", {
           className: "FortsIntroLead",
-          children: Zr("snowballFortsHud:youreOn")
-        }), (0, Pr.jsxs)("div", {
+          children: nf("snowballFortsHud:youreOn")
+        }), (0, ft.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === xr ? (0, Pr.jsx)(jr, {
+          children: ["Ice" === ef ? (0, ft.jsx)(tt, {
             className: "FortsIntroCrest"
-          }) : (0, Pr.jsx)(rW, {
+          }) : (0, ft.jsx)(It, {
             className: "FortsIntroCrest"
-          }), Zr(qr[xr])]
-        }), (0, Pr.jsx)("div", {
+          }), nf(xf[ef])]
+        }), (0, ft.jsx)("div", {
           className: "FortsIntroGoal",
-          children: Zr("snowballFortsHud:introGoal")
-        }), (0, Pr.jsxs)("div", {
+          children: nf("snowballFortsHud:introGoal")
+        }), (0, ft.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, Pr.jsx)(NW, {
+          children: [(0, ft.jsx)(wt, {
             icon: "snowflake",
-            text: Zr("snowballFortsHud:stepThrow")
-          }), (0, Pr.jsx)(NW, {
+            text: nf("snowballFortsHud:stepThrow")
+          }), (0, ft.jsx)(wt, {
             icon: "wall",
-            text: Zr("snowballFortsHud:stepBuild")
-          }), (0, Pr.jsx)(NW, {
+            text: nf("snowballFortsHud:stepBuild")
+          }), (0, ft.jsx)(wt, {
             icon: "snowman",
-            text: Zr("snowballFortsHud:stepThaw")
+            text: nf("snowballFortsHud:stepThaw")
           })]
-        }), !gr && (0, Pr.jsx)("div", {
+        }), !df && (0, ft.jsx)("div", {
           className: "FortsIntroClose",
-          children: Zr(dr ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: nf(Ef ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, mr.view.key)
+      }, bf.view.key)
     }
 
-    function BW(rr) {
+    function Ct(ff) {
       let {
-        shown: Wr,
-        team: or
-      } = rr;
+        shown: tf,
+        team: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Nr.v)();
-      if (!Wr || Wr.card) return null;
-      const xr = Boolean(Wr.view.map || Wr.view.modifier);
-      return (0, Pr.jsxs)("div", {
-        className: Er()("FortsTeamChip", `Team-${or}`),
-        children: ["Ice" === or ? (0, Pr.jsx)(jr, {
+        t: bf
+      } = (0, of.B)();
+      if (!tf || tf.card) return null;
+      const ef = Boolean(tf.view.map || tf.view.modifier);
+      return (0, ft.jsxs)("div", {
+        className: uf()("FortsTeamChip", `Team-${If}`),
+        children: ["Ice" === If ? (0, ft.jsx)(tt, {
           className: "FortsTeamChipCrest"
-        }) : (0, Pr.jsx)(rW, {
+        }) : (0, ft.jsx)(It, {
           className: "FortsTeamChipCrest"
-        }), (0, Pr.jsx)("b", {
-          children: mr(qr[or])
-        }), xr && (0, Pr.jsx)("span", {
-          children: (0, Pr.jsx)(SW, {
-            view: Wr.view
+        }), (0, ft.jsx)("b", {
+          children: bf(xf[If])
+        }), ef && (0, ft.jsx)("span", {
+          children: (0, ft.jsx)(Xt, {
+            view: tf.view
           })
         })]
-      }, Wr.view.key)
+      }, tf.view.key)
     }
 
-    function NW(rr) {
+    function wt(ff) {
       let {
-        icon: Wr,
-        text: or
-      } = rr;
-      return (0, Pr.jsxs)("div", {
+        icon: tf,
+        text: If
+      } = ff;
+      return (0, ft.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, Pr.jsx)(gW, {
-          icon: Wr,
+        children: [(0, ft.jsx)(Dt, {
+          icon: tf,
           className: "FortsStepBadge"
-        }), (0, Pr.jsx)("span", {
-          children: or
+        }), (0, ft.jsx)("span", {
+          children: If
         })]
       })
     }
-    var UW = or(63983),
-      zW = or(63986);
+    var Ut = If(64197),
+      Jt = If(64206);
 
-    function DW(rr) {
+    function rt(ff) {
       let {
-        store: Wr,
-        roundOver: or
-      } = rr;
+        store: tf,
+        roundOver: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Nr.v)(), {
-        wire: xr,
-        startsAt: Vr
-      } = (0, zr.i)(Gr, Wr.board), [Zr, dr, , Rr] = xr, gr = Rr > 0;
-      return !Zr || or && !gr ? null : (0, Pr.jsx)(UW.c, {
-        status: (0, Pr.jsx)(zW.g, {
-          waiting: gr,
-          waitingFor: Rr,
-          startsAt: Vr,
-          lead: (0, Pr.jsxs)(Pr.Fragment, {
-            children: [Zr, dr && (0, Pr.jsx)("span", {
+        t: bf
+      } = (0, of.B)(), {
+        wire: ef,
+        startsAt: Lf
+      } = (0, wf.f)(yf, tf.board), [nf, Ef, , af] = ef, df = af > 0;
+      return !nf || If && !df ? null : (0, ft.jsx)(Ut.b, {
+        status: (0, ft.jsx)(Jt.l, {
+          waiting: df,
+          waitingFor: af,
+          startsAt: Lf,
+          lead: (0, ft.jsxs)(ft.Fragment, {
+            children: [nf, Ef && (0, ft.jsx)("span", {
               className: "FortsNewMap",
-              children: mr("clientGameLobby:new")
+              children: bf("clientGameLobby:new")
             })]
           })
         }),
@@ -1150,428 +1150,428 @@ export const modules = {
       })
     }
 
-    function pW(rr) {
+    function Tt(ff) {
       let {
-        store: Wr
-      } = rr;
+        store: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Nr.v)(), mr = (0, zr.i)(Gr, Wr.board).wire[4];
-      return 0 === mr.length ? null : (0, Pr.jsxs)("div", {
+        t: If
+      } = (0, of.B)(), bf = (0, wf.f)(yf, tf.board).wire[4];
+      return 0 === bf.length ? null : (0, ft.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, Pr.jsxs)("div", {
+        children: [(0, ft.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, Pr.jsx)(oW, {
+          children: [(0, ft.jsx)(et, {
             className: "FortsStarBoardIcon"
-          }), or("snowballFortsHud:starBoard")]
-        }), mr.map(((rr, Wr) => {
-          let [or, mr] = rr;
-          return (0, Pr.jsxs)("div", {
+          }), If("snowballFortsHud:starBoard")]
+        }), bf.map(((ff, tf) => {
+          let [If, bf] = ff;
+          return (0, ft.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, Pr.jsx)("b", {
-              children: Wr + 1
-            }), (0, Pr.jsx)("span", {
-              children: or
-            }), (0, Pr.jsxs)("em", {
-              children: ["\u2b50 ", mr]
+            children: [(0, ft.jsx)("b", {
+              children: tf + 1
+            }), (0, ft.jsx)("span", {
+              children: If
+            }), (0, ft.jsxs)("em", {
+              children: ["\u2b50 ", bf]
             })]
-          }, or)
-        })), (0, Pr.jsx)("div", {
+          }, If)
+        })), (0, ft.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: or("snowballFortsHud:starBoardHint")
+          children: If("snowballFortsHud:starBoardHint")
         })]
       })
     }
-    const KW = {
+    const Ot = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function LW(rr) {
+    function kt(ff) {
       let {
-        store: Wr
-      } = rr;
+        store: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Nr.v)(), mr = (0, zr.i)(br, Wr.item), xr = (0, pr.g)(mr.endsAt);
-      if (!mr.item || xr <= 0) return null;
-      const Vr = dr[mr.item];
-      return (0, Pr.jsxs)("div", {
-        className: Er()("FortsItemChip", `Item-${mr.item}`),
-        children: [(0, Pr.jsx)(gW, {
-          icon: mr.item,
+        t: If
+      } = (0, of.B)(), bf = (0, wf.f)(Pf, tf.item), ef = (0, Jf.e)(bf.endsAt);
+      if (!bf.item || ef <= 0) return null;
+      const Lf = Ef[bf.item];
+      return (0, ft.jsxs)("div", {
+        className: uf()("FortsItemChip", `Item-${bf.item}`),
+        children: [(0, ft.jsx)(Dt, {
+          icon: bf.item,
           className: "FortsItemBadge"
-        }), (0, Pr.jsxs)("div", {
+        }), (0, ft.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, Pr.jsxs)("div", {
+          children: [(0, ft.jsxs)("div", {
             className: "FortsItemName",
-            children: [or(Hr[mr.item]), Vr > 0 && (0, Pr.jsx)("span", {
+            children: [If(Mf[bf.item]), Lf > 0 && (0, ft.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: Vr
-              }, ((rr, Wr) => (0, Pr.jsx)("i", {
-                className: Er()({
-                  Spent: Wr >= mr.charges
+                length: Lf
+              }, ((ff, tf) => (0, ft.jsx)("i", {
+                className: uf()({
+                  Spent: tf >= bf.charges
                 })
-              }, Wr)))
+              }, tf)))
             })]
-          }), (0, Pr.jsx)("div", {
+          }), (0, ft.jsx)("div", {
             className: "FortsItemHint",
-            children: or(KW[mr.item])
-          }), (0, Pr.jsx)("div", {
+            children: If(Ot[bf.item])
+          }), (0, ft.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, Pr.jsx)("i", {
+            children: (0, ft.jsx)("i", {
               style: {
-                animationDuration: `${mr.ms}ms`,
-                animationDelay: `${Math.round(1e3*xr-mr.ms)}ms`
+                animationDuration: `${bf.ms}ms`,
+                animationDelay: `${Math.round(1e3*ef-bf.ms)}ms`
               }
             })
           })]
         })]
-      }, `${mr.item}${mr.endsAt}`)
+      }, `${bf.item}${bf.endsAt}`)
     }
-    const lW = (0, Rr.forwardRef)((function(rr, Wr) {
+    const Kt = (0, af.forwardRef)((function(ff, tf) {
         let {
-          item: or
-        } = rr;
+          item: If
+        } = ff;
         const {
-          t: mr
-        } = (0, Nr.v)(), {
-          Icon: xr,
-          fill: Vr
-        } = RW[or && or in RW ? or : "crate"];
-        return (0, Pr.jsxs)("div", {
-          ref: Wr,
+          t: bf
+        } = (0, of.B)(), {
+          Icon: ef,
+          fill: Lf
+        } = st[If && If in st ? If : "crate"];
+        return (0, ft.jsxs)("div", {
+          ref: tf,
           className: "FortsMarker Kind-crate",
-          children: [(0, Pr.jsx)("div", {
-            className: `FortsCrateBadge Fill-${Vr}`,
-            children: (0, Pr.jsx)(xr, {
+          children: [(0, ft.jsx)("div", {
+            className: `FortsCrateBadge Fill-${Lf}`,
+            children: (0, ft.jsx)(ef, {
               className: "FortsMarkerIcon"
             })
-          }), (0, Pr.jsx)("span", {
-            children: mr(or && or in Hr ? Hr[or] : "snowballFortsHud:grab")
+          }), (0, ft.jsx)("span", {
+            children: bf(If && If in Mf ? Mf[If] : "snowballFortsHud:grab")
           })]
         })
       })),
-      QW = "--fortsTopBarBottom",
-      FW = 2 * Math.PI * 15;
+      lt = "--fortsTopBarBottom",
+      Bt = 2 * Math.PI * 15;
 
-    function aW(rr) {
+    function Qt(ff) {
       let {
-        store: Wr,
-        reticle: or,
-        markers: mr
-      } = rr;
-      const xr = (0, zr.i)(fr, Wr.round),
-        Vr = (0, zr.i)(wr, Wr.self),
-        Zr = (0, zr.i)(Or, Wr.toasts),
-        dr = (0, zr.i)(kr, Wr.markers),
-        Rr = (0, zr.i)(cr, Wr.frozenBy),
-        gr = "roundEnd" === (0, zr.i)(hr, Wr.roundEnd).wire[0],
-        Xr = "round" === xr.wire[0] ? xr.wire[1] : null,
-        nr = nW(Wr);
-      return (0, Pr.jsxs)(Pr.Fragment, {
-        children: [(0, Pr.jsx)(OW, {
-          wire: dr,
-          markers: mr
-        }), (0, Pr.jsx)(wW, {
-          self: Vr,
-          frozenByName: Rr[0],
-          markers: mr
-        }), (0, Pr.jsx)(fW, {
-          reticle: or
-        }), Xr && (0, Pr.jsx)(EW, {
-          shown: nr.shown,
-          team: Xr,
-          close: nr.close
-        }), (0, Pr.jsx)(VW, {
-          store: Wr
-        }), (0, Pr.jsx)(kW, {
-          toast: Zr.big,
+        store: tf,
+        reticle: If,
+        markers: bf
+      } = ff;
+      const ef = (0, wf.f)(Yf, tf.round),
+        Lf = (0, wf.f)(Af, tf.self),
+        nf = (0, wf.f)(Sf, tf.toasts),
+        Ef = (0, wf.f)(Vf, tf.markers),
+        af = (0, wf.f)(Rf, tf.frozenBy),
+        df = "roundEnd" === (0, wf.f)(jf, tf.roundEnd).wire[0],
+        sf = "round" === ef.wire[0] ? ef.wire[1] : null,
+        Df = ut(tf);
+      return (0, ft.jsxs)(ft.Fragment, {
+        children: [(0, ft.jsx)(jt, {
+          wire: Ef,
+          markers: bf
+        }), (0, ft.jsx)(Vt, {
+          self: Lf,
+          frozenByName: af[0],
+          markers: bf
+        }), (0, ft.jsx)(St, {
+          reticle: If
+        }), sf && (0, ft.jsx)(ot, {
+          shown: Df.shown,
+          team: sf,
+          close: Df.close
+        }), (0, ft.jsx)(Et, {
+          store: tf
+        }), (0, ft.jsx)(Rt, {
+          toast: nf.big,
           className: "FortsBig"
-        }), !gr && (0, Pr.jsx)(CW, {
-          round: xr,
-          markers: mr,
-          intro: nr.shown
-        }), !Xr && (0, Pr.jsx)(DW, {
-          store: Wr,
-          roundOver: gr
-        }), !Xr && !gr && (0, Pr.jsx)(pW, {
-          store: Wr
-        }), (0, Pr.jsxs)(Br.d, {
-          children: [(0, Pr.jsx)(LW, {
-            store: Wr
-          }), (0, Pr.jsx)(kW, {
-            toast: Zr.plate,
+        }), !df && (0, ft.jsx)(Yt, {
+          round: ef,
+          markers: bf,
+          intro: Df.shown
+        }), !sf && (0, ft.jsx)(rt, {
+          store: tf,
+          roundOver: df
+        }), !sf && !df && (0, ft.jsx)(Tt, {
+          store: tf
+        }), (0, ft.jsxs)(Xf.i, {
+          children: [(0, ft.jsx)(kt, {
+            store: tf
+          }), (0, ft.jsx)(Rt, {
+            toast: nf.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const CW = (0, Rr.memo)((function(rr) {
+    const Yt = (0, af.memo)((function(ff) {
       let {
-        round: Wr,
-        markers: or,
-        intro: mr
-      } = rr;
+        round: tf,
+        markers: If,
+        intro: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Nr.v)(), [Vr, Zr] = (0, Rr.useState)(null), {
-        top: dr
-      } = (0, Ur.G)(Vr), gr = "round" === Wr.wire[0] ? Wr.wire[5] : null;
-      if ((0, Rr.useLayoutEffect)((() => {
-          if (!Vr) return;
-          const rr = Vr.querySelector(".FortsClock"),
-            Wr = () => {
-              var Wr, mr;
-              const xr = (null !== rr && void 0 !== rr ? rr : Vr).getBoundingClientRect().bottom;
-              or.setTopBarBottom(xr), or.refreshRootFont();
-              const Zr = null !== (Wr = null === (mr = Vr.offsetParent) || void 0 === mr ? void 0 : mr.getBoundingClientRect().top) && void 0 !== Wr ? Wr : 0;
-              document.documentElement.style.setProperty(QW, `${Math.ceil(xr-Zr)}px`)
+        t: ef
+      } = (0, of.B)(), [Lf, nf] = (0, af.useState)(null), {
+        top: Ef
+      } = (0, Cf.G)(Lf), df = "round" === tf.wire[0] ? tf.wire[5] : null;
+      if ((0, af.useLayoutEffect)((() => {
+          if (!Lf) return;
+          const ff = Lf.querySelector(".FortsClock"),
+            tf = () => {
+              var tf, bf;
+              const ef = (null !== ff && void 0 !== ff ? ff : Lf).getBoundingClientRect().bottom;
+              If.setTopBarBottom(ef), If.refreshRootFont();
+              const nf = null !== (tf = null === (bf = Lf.offsetParent) || void 0 === bf ? void 0 : bf.getBoundingClientRect().top) && void 0 !== tf ? tf : 0;
+              document.documentElement.style.setProperty(lt, `${Math.ceil(ef-nf)}px`)
             };
-          Wr();
-          const mr = new ResizeObserver(Wr);
-          return mr.observe(Vr), null === rr || void 0 === rr || rr.addEventListener("transitionend", Wr), rr && mr.observe(rr), () => {
-            mr.disconnect(), null === rr || void 0 === rr || rr.removeEventListener("transitionend", Wr), or.setTopBarBottom(0), document.documentElement.style.removeProperty(QW)
+          tf();
+          const bf = new ResizeObserver(tf);
+          return bf.observe(Lf), null === ff || void 0 === ff || ff.addEventListener("transitionend", tf), ff && bf.observe(ff), () => {
+            bf.disconnect(), null === ff || void 0 === ff || ff.removeEventListener("transitionend", tf), If.setTopBarBottom(0), document.documentElement.style.removeProperty(lt)
           }
-        }), [Vr, dr, gr, or]), "round" !== Wr.wire[0]) return null;
-      const [, Xr, nr, Sr, , Br] = Wr.wire, zr = nr / Sr * 100;
-      return (0, Pr.jsxs)("div", {
-        ref: Zr,
-        className: Er()("FortsTopBar", `You-${Xr}`, `Phase-${Br}`),
-        style: null === dr ? void 0 : {
-          top: dr
+        }), [Lf, Ef, df, If]), "round" !== tf.wire[0]) return null;
+      const [, sf, Df, zf, , Xf] = tf.wire, wf = Df / zf * 100;
+      return (0, ft.jsxs)("div", {
+        ref: nf,
+        className: uf()("FortsTopBar", `You-${sf}`, `Phase-${Xf}`),
+        style: null === Ef ? void 0 : {
+          top: Ef
         },
-        children: [(0, Pr.jsxs)("div", {
+        children: [(0, ft.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, Pr.jsx)(jr, {
+          children: [(0, ft.jsx)(tt, {
             className: "FortsCrestIcon"
-          }), (0, Pr.jsx)("span", {
-            children: xr("snowballFortsHud:ice")
-          }), "Ice" === Xr && (0, Pr.jsx)("em", {
-            children: xr("snowballFortsHud:you")
+          }), (0, ft.jsx)("span", {
+            children: ef("snowballFortsHud:ice")
+          }), "Ice" === sf && (0, ft.jsx)("em", {
+            children: ef("snowballFortsHud:you")
           })]
-        }), (0, Pr.jsxs)("div", {
+        }), (0, ft.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, Pr.jsx)("div", {
+          children: [(0, ft.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${zr}%`
+              width: `${wf}%`
             }
-          }), (0, Pr.jsx)("div", {
+          }), (0, ft.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${zr}%`
+              left: `${wf}%`
             }
-          }, nr)]
-        }), (0, Pr.jsxs)("div", {
+          }, Df)]
+        }), (0, ft.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, Pr.jsx)(rW, {
+          children: [(0, ft.jsx)(It, {
             className: "FortsCrestIcon"
-          }), (0, Pr.jsx)("span", {
-            children: xr("snowballFortsHud:snow")
-          }), "Snow" === Xr && (0, Pr.jsx)("em", {
-            children: xr("snowballFortsHud:you")
+          }), (0, ft.jsx)("span", {
+            children: ef("snowballFortsHud:snow")
+          }), "Snow" === sf && (0, ft.jsx)("em", {
+            children: ef("snowballFortsHud:you")
           })]
-        }), (0, Pr.jsx)(AW, {
-          round: Wr
-        }), (0, Pr.jsx)(BW, {
-          shown: mr,
-          team: Xr
+        }), (0, ft.jsx)(At, {
+          round: tf
+        }), (0, ft.jsx)(Ct, {
+          shown: bf,
+          team: sf
         })]
       })
     }));
 
-    function AW(rr) {
+    function At(ff) {
       let {
-        round: Wr
-      } = rr;
+        round: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Nr.v)(), mr = Math.max(0, Math.ceil((0, pr.g)(Wr.endsAt)));
-      if ("round" !== Wr.wire[0]) return null;
-      const xr = Wr.wire[5],
-        Vr = "starting" === xr ? Math.ceil(Wr.wire[4] / 1e3) : mr,
-        Zr = "starting" !== xr && mr <= 10;
-      return (0, Pr.jsxs)("div", {
-        className: Er()("FortsClock", {
-          Urgent: Zr
+        t: If
+      } = (0, of.B)(), bf = Math.max(0, Math.ceil((0, Jf.e)(tf.endsAt)));
+      if ("round" !== tf.wire[0]) return null;
+      const ef = tf.wire[5],
+        Lf = "starting" === ef ? Math.ceil(tf.wire[4] / 1e3) : bf,
+        nf = "starting" !== ef && bf <= 10;
+      return (0, ft.jsxs)("div", {
+        className: uf()("FortsClock", {
+          Urgent: nf
         }),
-        children: ["blizzard" === xr && (0, Pr.jsx)("span", {
+        children: ["blizzard" === ef && (0, ft.jsx)("span", {
           className: "FortsClockTag",
-          children: or("snowballFortsHud:blizzard")
-        }), "suddenDeath" === xr && (0, Pr.jsx)("span", {
+          children: If("snowballFortsHud:blizzard")
+        }), "suddenDeath" === ef && (0, ft.jsx)("span", {
           className: "FortsClockTag",
-          children: or("snowballFortsHud:suddenDeath")
-        }), (0, Pr.jsxs)("span", {
+          children: If("snowballFortsHud:suddenDeath")
+        }), (0, ft.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(Vr / 60), ":", String(Vr % 60).padStart(2, "0")]
-        }, Zr ? Vr : "time")]
+          children: [Math.floor(Lf / 60), ":", String(Lf % 60).padStart(2, "0")]
+        }, nf ? Lf : "time")]
       })
     }
-    const fW = (0, Rr.memo)((function(rr) {
+    const St = (0, af.memo)((function(ff) {
       let {
-        reticle: Wr
-      } = rr;
-      return (0, Pr.jsxs)("div", {
+        reticle: tf
+      } = ff;
+      return (0, ft.jsxs)("div", {
         className: "FortsReticle",
-        ref: Wr.bindElement,
-        children: [(0, Pr.jsxs)("svg", {
+        ref: tf.bindElement,
+        children: [(0, ft.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, Pr.jsx)("circle", {
+          children: [(0, ft.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, Pr.jsx)("circle", {
+          }), (0, ft.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: FW
+              strokeDasharray: Bt
             }
-          }), (0, Pr.jsx)("circle", {
+          }), (0, ft.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, Pr.jsx)("path", {
+          }), (0, ft.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, Pr.jsx)(jr, {
+        }), (0, ft.jsx)(tt, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function wW(rr) {
+    function Vt(ff) {
       let {
-        self: Wr,
-        frozenByName: or,
-        markers: mr
-      } = rr;
+        self: tf,
+        frozenByName: If,
+        markers: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Nr.v)(), Vr = (0, pr.g)(Wr.frozenEndsAt), Zr = 0 !== Wr.frozenEndsAt && Vr > 0, dr = (0, pr.g)(Wr.protectedEndsAt) > 0 && 0 !== Wr.protectedEndsAt;
-      return Dr("FortsStateFrozen", Zr), Zr ? (0, Pr.jsxs)("div", {
-        className: Er()("FortsFrozen", {
-          Thawing: Wr.thawing
+        t: ef
+      } = (0, of.B)(), Lf = (0, Jf.e)(tf.frozenEndsAt), nf = 0 !== tf.frozenEndsAt && Lf > 0, Ef = (0, Jf.e)(tf.protectedEndsAt) > 0 && 0 !== tf.protectedEndsAt;
+      return Uf("FortsStateFrozen", nf), nf ? (0, ft.jsxs)("div", {
+        className: uf()("FortsFrozen", {
+          Thawing: tf.thawing
         }),
-        children: [(0, Pr.jsx)("div", {
+        children: [(0, ft.jsx)("div", {
           className: "FortsFrost"
-        }), (0, Pr.jsxs)("div", {
+        }), (0, ft.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, Pr.jsxs)("div", {
+          children: [(0, ft.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, Pr.jsx)(jr, {
+            children: [(0, ft.jsx)(tt, {
               className: "FortsFrozenIcon"
-            }), xr("snowballFortsHud:frozen")]
-          }), or && (0, Pr.jsxs)("div", {
+            }), ef("snowballFortsHud:frozen")]
+          }), If && (0, ft.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, Pr.jsx)("span", {
+            children: [(0, ft.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: mr.bindArrow,
+              ref: bf.bindArrow,
               children: "\u25b2"
-            }), xr("snowballFortsHud:frozenBy", {
-              name: ir(or)
+            }), ef("snowballFortsHud:frozenBy", {
+              name: Hf(If)
             })]
-          }), (0, Pr.jsxs)("div", {
+          }), (0, ft.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, Pr.jsx)("div", {
+            children: [(0, ft.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, Pr.jsx)("i", {
+              children: (0, ft.jsx)("i", {
                 style: {
-                  animationDuration: `${Wr.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*Vr-Wr.frozenMs)}ms`
+                  animationDuration: `${tf.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*Lf-tf.frozenMs)}ms`
                 }
-              }, Wr.frozenEndsAt)
-            }), (0, Pr.jsx)("b", {
+              }, tf.frozenEndsAt)
+            }), (0, ft.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(Vr)
+              children: Math.ceil(Lf)
             })]
-          }), (0, Pr.jsx)("div", {
+          }), (0, ft.jsx)("div", {
             className: "FortsFrozenHint",
-            children: Wr.thawing ? xr("snowballFortsHud:thawing") : xr("snowballFortsHud:friendCanThawFaster")
+            children: tf.thawing ? ef("snowballFortsHud:thawing") : ef("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : dr ? (0, Pr.jsx)("div", {
+      }) : Ef ? (0, ft.jsx)("div", {
         className: "FortsSafe",
-        children: xr("snowballFortsHud:safe")
+        children: ef("snowballFortsHud:safe")
       }) : null
     }
-    const OW = (0, Rr.memo)((function(rr) {
+    const jt = (0, af.memo)((function(ff) {
       let {
-        wire: Wr,
-        markers: or
-      } = rr;
+        wire: tf,
+        markers: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Nr.v)();
-      return (0, Pr.jsxs)("div", {
-        ref: or.bindRoot,
+        t: bf
+      } = (0, of.B)();
+      return (0, ft.jsxs)("div", {
+        ref: If.bindRoot,
         className: "FortsMarkers",
-        children: [(0, Pr.jsxs)("div", {
-          ref: or.bindThawBar,
+        children: [(0, ft.jsxs)("div", {
+          ref: If.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, Pr.jsx)("span", {
-            children: mr("snowballFortsHud:thawingFriend")
-          }), (0, Pr.jsx)("div", {
+          children: [(0, ft.jsx)("span", {
+            children: bf("snowballFortsHud:thawingFriend")
+          }), (0, ft.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, Pr.jsx)("div", {
+            children: (0, ft.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, Pr.jsx)("b", {
+          }), (0, ft.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, Pr.jsx)("svg", {
+        }), (0, ft.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: Wr.map(((rr, Wr) => {
-            let [mr] = rr;
-            return "frozenFriend" === mr ? (0, Pr.jsxs)("g", {
-              ref: or.bindRing(Wr),
-              children: [(0, Pr.jsx)("path", {
+          children: tf.map(((ff, tf) => {
+            let [bf] = ff;
+            return "frozenFriend" === bf ? (0, ft.jsxs)("g", {
+              ref: If.bindRing(tf),
+              children: [(0, ft.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, Pr.jsx)("path", {
+              }), (0, ft.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${mr}${Wr}`) : null
+            }, `${bf}${tf}`) : null
           }))
-        }), Wr.map(((rr, Wr) => {
-          let [xr, , , , Vr, , Zr] = rr;
-          return "streak" === xr ? (0, Pr.jsxs)("div", {
-            ref: or.bindMarker(Wr),
+        }), tf.map(((ff, tf) => {
+          let [ef, , , , Lf, , nf] = ff;
+          return "streak" === ef ? (0, ft.jsxs)("div", {
+            ref: If.bindMarker(tf),
             className: "FortsMarker Kind-streak",
-            children: [(0, Pr.jsx)(oW, {
+            children: [(0, ft.jsx)(et, {
               className: "FortsMarkerIcon"
-            }), (0, Pr.jsx)("span", {
-              children: mr("snowballFortsHud:streak", {
-                count: Vr
+            }), (0, ft.jsx)("span", {
+              children: bf("snowballFortsHud:streak", {
+                count: Lf
               })
             })]
-          }, `${xr}${Wr}`) : "crate" === xr ? (0, Pr.jsx)(lW, {
-            ref: or.bindMarker(Wr),
-            item: null !== Zr && void 0 !== Zr ? Zr : ""
-          }, `${xr}${Wr}`) : "present" === xr ? (0, Pr.jsxs)("div", {
-            ref: or.bindMarker(Wr),
+          }, `${ef}${tf}`) : "crate" === ef ? (0, ft.jsx)(Kt, {
+            ref: If.bindMarker(tf),
+            item: null !== nf && void 0 !== nf ? nf : ""
+          }, `${ef}${tf}`) : "present" === ef ? (0, ft.jsxs)("div", {
+            ref: If.bindMarker(tf),
             className: "FortsMarker Kind-present",
-            children: [(0, Pr.jsx)(WW, {
+            children: [(0, ft.jsx)(bt, {
               className: "FortsMarkerIcon"
-            }), (0, Pr.jsx)("span", {
-              children: mr("snowballFortsHud:grab")
+            }), (0, ft.jsx)("span", {
+              children: bf("snowballFortsHud:grab")
             })]
-          }, `${xr}${Wr}`) : (0, Pr.jsxs)("div", {
-            ref: or.bindMarker(Wr),
+          }, `${ef}${tf}`) : (0, ft.jsxs)("div", {
+            ref: If.bindMarker(tf),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, Pr.jsxs)("div", {
+            children: [(0, ft.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, Pr.jsx)(jr, {
+              children: [(0, ft.jsx)(tt, {
                 className: "FortsMarkerIcon"
-              }), (0, Pr.jsx)("svg", {
+              }), (0, ft.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, Pr.jsx)("circle", {
+                children: (0, ft.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1579,152 +1579,152 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, Pr.jsx)("span", {
+            }), (0, ft.jsx)("span", {
               className: "FortsThawOut",
-              children: mr("snowballFortsHud:thaw")
-            }), (0, Pr.jsx)("span", {
+              children: bf("snowballFortsHud:thaw")
+            }), (0, ft.jsx)("span", {
               className: "FortsThawBlocked",
-              children: mr("snowballFortsHud:thawBlocked")
-            }), (0, Pr.jsxs)("span", {
+              children: bf("snowballFortsHud:thawBlocked")
+            }), (0, ft.jsxs)("span", {
               className: "FortsThawIn",
-              children: [mr("snowballFortsHud:thawStay"), " ", (0, Pr.jsx)("b", {
+              children: [bf("snowballFortsHud:thawStay"), " ", (0, ft.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${xr}${Wr}`)
+          }, `${ef}${tf}`)
         }))]
       })
     }));
 
-    function kW(rr) {
+    function Rt(ff) {
       let {
-        toast: Wr,
-        className: or
-      } = rr;
+        toast: tf,
+        className: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Nr.v)(), xr = function(rr) {
-        const [, Wr] = (0, Rr.useState)(0);
-        (0, Rr.useEffect)((() => {
-          if (!rr) return;
-          const or = [rr.until, rr.until + Qr].map((rr => window.setTimeout((() => {
-            Wr((rr => rr + 1))
-          }), Math.max(0, rr - performance.now()))));
+        t: bf
+      } = (0, of.B)(), ef = function(ff) {
+        const [, tf] = (0, af.useState)(0);
+        (0, af.useEffect)((() => {
+          if (!ff) return;
+          const If = [ff.until, ff.until + kf].map((ff => window.setTimeout((() => {
+            tf((ff => ff + 1))
+          }), Math.max(0, ff - performance.now()))));
           return () => {
-            for (const rr of or) window.clearTimeout(rr)
+            for (const ff of If) window.clearTimeout(ff)
           }
-        }), [rr]);
-        const or = performance.now();
-        if (!rr || or >= rr.until + Qr) return "hidden";
-        return or >= rr.until ? "leaving" : "shown"
-      }(Wr);
-      if ("hidden" === xr || !Wr) return null;
-      const [, Vr, Zr, , dr] = Wr.wire, {
-        title: gr,
-        detail: Xr
-      } = function(rr, Wr) {
-        switch (Wr[0]) {
+        }), [ff]);
+        const If = performance.now();
+        if (!ff || If >= ff.until + kf) return "hidden";
+        return If >= ff.until ? "leaving" : "shown"
+      }(tf);
+      if ("hidden" === ef || !tf) return null;
+      const [, Lf, nf, , Ef] = tf.wire, {
+        title: df,
+        detail: sf
+      } = function(ff, tf) {
+        switch (tf[0]) {
           case "countdown":
             return {
-              title: String(Wr[1]), detail: ""
+              title: String(tf[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: rr(Tr[Wr[1]].title), detail: rr("snowballFortsHud:toastMomentSoon", {
-                seconds: Wr[2]
+              title: ff(qf[tf[1]].title), detail: ff("snowballFortsHud:toastMomentSoon", {
+                seconds: tf[2]
               })
             };
           case "moment":
             return {
-              title: rr(Tr[Wr[1]].title), detail: rr(Tr[Wr[1]].detail)
+              title: ff(qf[tf[1]].title), detail: ff(qf[tf[1]].detail)
             };
           case "modifier": {
-            const or = ur[Wr[1]];
+            const If = Wf[tf[1]];
             return {
-              title: rr("snowballFortsHud:toastModifier", {
-                name: rr(or.name)
+              title: ff("snowballFortsHud:toastModifier", {
+                name: ff(If.name)
               }),
-              detail: rr(or.detail)
+              detail: ff(If.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: rr("streakLost" === Wr[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: rr("snowballFortsHud:toastStreakEnded", {
-                by: ir(Wr[1]),
-                name: ir(Wr[2]),
-                rows: Wr[3]
+              title: ff("streakLost" === tf[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: ff("snowballFortsHud:toastStreakEnded", {
+                by: Hf(tf[1]),
+                name: Hf(tf[2]),
+                rows: tf[3]
               })
             };
           case "streakYou":
             return {
-              title: rr("snowballFortsHud:toastStreakYou", {
-                count: Wr[1]
-              }), detail: rr("snowballFortsHud:toastStreakYouDetail")
+              title: ff("snowballFortsHud:toastStreakYou", {
+                count: tf[1]
+              }), detail: ff("snowballFortsHud:toastStreakYouDetail")
             };
           case "streakEnemy":
             return {
-              title: rr("snowballFortsHud:toastStreakEnemy", {
-                name: ir(Wr[1])
-              }), detail: rr("snowballFortsHud:toastStreakEnemyDetail", {
-                rows: Wr[2]
+              title: ff("snowballFortsHud:toastStreakEnemy", {
+                name: Hf(tf[1])
+              }), detail: ff("snowballFortsHud:toastStreakEnemyDetail", {
+                rows: tf[2]
               })
             };
           case "crateDrop":
             return {
-              title: Wr[1] ? rr("snowballFortsHud:toastCrateFor", {
-                team: rr(qr[Wr[1]])
-              }) : rr("snowballFortsHud:toastCrateDrop"), detail: rr(Wr[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: tf[1] ? ff("snowballFortsHud:toastCrateFor", {
+                team: ff(xf[tf[1]])
+              }) : ff("snowballFortsHud:toastCrateDrop"), detail: ff(tf[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: rr("snowballFortsHud:toastAlreadyHaveItem", {
-                item: rr(Hr[Wr[1]])
-              }), detail: rr("snowballFortsHud:toastLeaveForTeammate")
+              title: ff("snowballFortsHud:toastAlreadyHaveItem", {
+                item: ff(Mf[tf[1]])
+              }), detail: ff("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: rr(sr[Wr[0]], {
-                item: rr(Hr[Wr[1]])
+              title: ff(pf[tf[0]], {
+                item: ff(Mf[tf[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: rr("snowballFortsHud:toastEnemyHasItem", {
-                name: ir(Wr[1]),
-                item: rr(Hr[Wr[2]])
-              }), detail: rr("snowballFortsHud:toastFreezeBeforeUse")
+              title: ff("snowballFortsHud:toastEnemyHasItem", {
+                name: Hf(tf[1]),
+                item: ff(Mf[tf[2]])
+              }), detail: ff("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === Wr[1] ? rr("snowballFortsHud:toastMistletoeThawedOne") : rr("snowballFortsHud:toastMistletoeThawedMany", {
-                count: Wr[1]
-              }), detail: rr("snowballFortsHud:toastTeamwork")
+              title: 1 === tf[1] ? ff("snowballFortsHud:toastMistletoeThawedOne") : ff("snowballFortsHud:toastMistletoeThawedMany", {
+                count: tf[1]
+              }), detail: ff("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return Wr[2] ? {
-              title: rr("snowballFortsHud:toastPresentForYou"),
-              detail: rr("snowballFortsHud:toastPresentGrab", {
-                rows: Wr[3]
+            return tf[2] ? {
+              title: ff("snowballFortsHud:toastPresentForYou"),
+              detail: ff("snowballFortsHud:toastPresentGrab", {
+                rows: tf[3]
               })
             } : {
-              title: rr("snowballFortsHud:toastPresentFor", {
-                team: rr(qr[Wr[1]])
+              title: ff("snowballFortsHud:toastPresentFor", {
+                team: ff(xf[tf[1]])
               }),
-              detail: rr("snowballFortsHud:toastPresentHeadStart")
+              detail: ff("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: rr("snowballFortsHud:toastGotPresent"), detail: rr("snowballFortsHud:toastPresentMoves", {
-                rows: Wr[1]
+              title: ff("snowballFortsHud:toastGotPresent"), detail: ff("snowballFortsHud:toastPresentMoves", {
+                rows: tf[1]
               })
             };
           case "almostThere":
             return {
-              title: rr("snowballFortsHud:toastAlmostThere"), detail: rr("snowballFortsHud:toastPushInto", {
-                team: rr(qr[Wr[1]])
+              title: ff("snowballFortsHud:toastAlmostThere"), detail: ff("snowballFortsHud:toastPushInto", {
+                team: ff(xf[tf[1]])
               })
             };
           case "thawedYou":
@@ -1732,362 +1732,362 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [or, mr] = yr[Wr[0]];
+            const [If, bf] = Ff[tf[0]];
             return {
-              title: rr(or, {
-                name: ir(Wr[1])
+              title: ff(If, {
+                name: Hf(tf[1])
               }),
-              detail: rr(mr)
+              detail: ff(bf)
             }
           }
           default: {
-            const [or, mr] = Yr[Wr[0]];
+            const [If, bf] = gf[tf[0]];
             return {
-              title: rr(or),
-              detail: mr ? rr(mr) : ""
+              title: ff(If),
+              detail: bf ? ff(bf) : ""
             }
           }
         }
-      }(mr, Vr), nr = (0, Pr.jsxs)("div", {
-        className: Er()(or, `Tone-${Zr}`, {
-          Leaving: "leaving" === xr,
-          HasIcon: !!dr
+      }(bf, Lf), Df = (0, ft.jsxs)("div", {
+        className: uf()(If, `Tone-${nf}`, {
+          Leaving: "leaving" === ef,
+          HasIcon: !!Ef
         }),
-        children: [(0, Pr.jsx)(gW, {
-          icon: dr,
-          className: `${or}Badge`
-        }), (0, Pr.jsxs)("div", {
-          className: `${or}Text`,
-          children: [(0, Pr.jsx)("div", {
-            className: `${or}Title`,
-            children: gr
-          }), Xr && (0, Pr.jsx)("div", {
-            className: `${or}Detail`,
-            children: Xr
+        children: [(0, ft.jsx)(Dt, {
+          icon: Ef,
+          className: `${If}Badge`
+        }), (0, ft.jsxs)("div", {
+          className: `${If}Text`,
+          children: [(0, ft.jsx)("div", {
+            className: `${If}Title`,
+            children: df
+          }), sf && (0, ft.jsx)("div", {
+            className: `${If}Detail`,
+            children: sf
           })]
         })]
-      }, Wr.key);
-      return "FortsPlate" === or ? (0, Pr.jsx)("div", {
-        className: Er()("FortsPlateWrap", {
-          Leaving: "leaving" === xr
+      }, tf.key);
+      return "FortsPlate" === If ? (0, ft.jsx)("div", {
+        className: uf()("FortsPlateWrap", {
+          Leaving: "leaving" === ef
         }),
-        children: nr
-      }, Wr.key) : nr
+        children: Df
+      }, tf.key) : Df
     }
-    var hW = or(64064),
-      cW = or(64303);
-    const bW = {
+    var Pt = If(64294),
+      yt = If(64530);
+    const mt = {
       frozenFriend: 0,
       crate: 1,
       present: 2,
       streak: 3
     };
-    class GW {
-      constructor(rr, Wr, or) {
-        this.api = rr, this.localPlayerId = Wr, this.store = or, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class ht {
+      constructor(ff, tf, If) {
+        this.api = ff, this.localPlayerId = tf, this.store = If, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = tW(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = rr => {
-          this.bar = rr ? {
-            root: rr,
-            fill: rr.querySelector(".FortsThawBarFill"),
-            seconds: rr.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = vt(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = ff => {
+          this.bar = ff ? {
+            root: ff,
+            fill: ff.querySelector(".FortsThawBarFill"),
+            seconds: ff.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = rr => {
-          this.root = rr, this.shownSelfFrozen = !1
-        }, this.bindArrow = rr => {
-          this.arrow = rr, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.Dp = () => {
+        }, this.bindRoot = ff => {
+          this.root = ff, this.shownSelfFrozen = !1
+        }, this.bindArrow = ff => {
+          this.arrow = ff, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.Iw = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = tW()
-        }, window.addEventListener("resize", this.Dp)
+          }, this.rootFontPx = vt()
+        }, window.addEventListener("resize", this.Iw)
       }
-      bindMarker(rr) {
-        let Wr = this.refs.get(rr);
-        return Wr || (Wr = Wr => {
-          this.shownFlags.delete(rr), this.shownEdgeDeg.delete(rr), Wr ? this.markers.set(rr, {
-            marker: Wr,
-            meter: Wr.querySelector(".FortsThawMeterFill"),
-            seconds: Wr.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(rr)
-        }, this.refs.set(rr, Wr)), Wr
+      bindMarker(ff) {
+        let tf = this.refs.get(ff);
+        return tf || (tf = tf => {
+          this.shownFlags.delete(ff), this.shownEdgeDeg.delete(ff), tf ? this.markers.set(ff, {
+            marker: tf,
+            meter: tf.querySelector(".FortsThawMeterFill"),
+            seconds: tf.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(ff)
+        }, this.refs.set(ff, tf)), tf
       }
-      bindRing(rr) {
-        let Wr = this.ringRefs.get(rr);
-        return Wr || (Wr = Wr => {
-          Wr ? this.rings.set(rr, {
-            group: Wr,
-            paths: [...Wr.querySelectorAll("path")]
-          }) : this.rings.delete(rr)
-        }, this.ringRefs.set(rr, Wr)), Wr
+      bindRing(ff) {
+        let tf = this.ringRefs.get(ff);
+        return tf || (tf = tf => {
+          tf ? this.rings.set(ff, {
+            group: tf,
+            paths: [...tf.querySelectorAll("path")]
+          }) : this.rings.delete(ff)
+        }, this.ringRefs.set(ff, tf)), tf
       }
-      setTopBarBottom(rr) {
-        this.topBarBottom = rr
+      setTopBarBottom(ff) {
+        this.topBarBottom = ff
       }
       refreshRootFont() {
-        this.rootFontPx = tW()
+        this.rootFontPx = vt()
       }
-      frame(rr) {
-        const Wr = (50 - rr.screenBandPct.y) / 100 * this.viewport.height,
-          or = {
+      frame(ff) {
+        const tf = (50 - ff.screenBandPct.y) / 100 * this.viewport.height,
+          If = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + Wr
+            bottom: 22 + tf
           },
-          mr = this.api.checkValid(this.localPlayerId) ? this.api.GK(this.localPlayerId) : null,
-          xr = performance.now(),
-          Zr = this.store.self.frozenEndsAt > xr;
-        this.root && Zr !== this.shownSelfFrozen && (this.shownSelfFrozen = Zr, this.root.classList.toggle("SelfFrozen", Zr)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((rr => {
-          let [Wr] = rr;
-          return "frozenFriend" === Wr
+          bf = this.api.checkValid(this.localPlayerId) ? this.api.PU(this.localPlayerId) : null,
+          ef = performance.now(),
+          nf = this.store.self.frozenEndsAt > ef;
+        this.root && nf !== this.shownSelfFrozen && (this.shownSelfFrozen = nf, this.root.classList.toggle("SelfFrozen", nf)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((ff => {
+          let [tf] = ff;
+          return "frozenFriend" === tf
         })).length));
-        let dr = -1;
+        let Ef = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const Rr = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          gr = this.store.markers.map(((rr, Wr) => Wr)).sort(((rr, Wr) => {
-            var or, mr;
-            return (null !== (or = bW[this.store.markers[rr][0]]) && void 0 !== or ? or : 9) - (null !== (mr = bW[this.store.markers[Wr][0]]) && void 0 !== mr ? mr : 9)
+        const af = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          df = this.store.markers.map(((ff, tf) => tf)).sort(((ff, tf) => {
+            var If, bf;
+            return (null !== (If = mt[this.store.markers[ff][0]]) && void 0 !== If ? If : 9) - (null !== (bf = mt[this.store.markers[tf][0]]) && void 0 !== bf ? bf : 9)
           }));
-        for (const Xr of gr) {
-          const [Wr, gr, nr, Sr, Er, Br] = this.store.markers[Xr], Nr = this.markers.get(Xr);
-          if (!Nr) continue;
-          this.target[0] = gr, this.target[1] = nr + 3.3, this.target[2] = Sr;
-          const Ur = rr.projectWorldPosToViewport(this.target),
-            zr = null !== Ur && void 0 !== Ur ? Ur : rr.projectWorldPosToScreenPos(this.target),
-            Dr = (0, cW.b)({
-              x: zr.x,
-              y: zr.y,
-              text: Ur
-            }, or, this.viewport),
-            pr = !Ur || Dr.x !== zr.x || Dr.y !== zr.y;
-          if (pr && this.touch && Dr.y > 55 && (Dr.x = Math.min(Dr.x, 78)), pr) {
-            this.spreadOnEdge(Dr);
-            const rr = Math.round(180 * Math.atan2((Dr.y - 50) / 100 * this.viewport.height, (Dr.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(Xr) !== rr && (this.shownEdgeDeg.set(Xr, rr), Nr.marker.style.setProperty("--edgeDeg", 5 * rr + "deg"))
+        for (const sf of df) {
+          const [tf, df, Df, zf, uf, Xf] = this.store.markers[sf], of = this.markers.get(sf);
+          if (!of) continue;
+          this.target[0] = df, this.target[1] = Df + 3.3, this.target[2] = zf;
+          const Cf = ff.projectWorldPosToViewport(this.target),
+            wf = null !== Cf && void 0 !== Cf ? Cf : ff.projectWorldPosToScreenPos(this.target),
+            Uf = (0, yt.c)({
+              x: wf.x,
+              y: wf.y,
+              text: Cf
+            }, If, this.viewport),
+            Jf = !Cf || Uf.x !== wf.x || Uf.y !== wf.y;
+          if (Jf && this.touch && Uf.y > 55 && (Uf.x = Math.min(Uf.x, 78)), Jf) {
+            this.spreadOnEdge(Uf);
+            const ff = Math.round(180 * Math.atan2((Uf.y - 50) / 100 * this.viewport.height, (Uf.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(sf) !== ff && (this.shownEdgeDeg.set(sf, ff), of.marker.style.setProperty("--edgeDeg", 5 * ff + "deg"))
           }
-          pr || this.spreadOnScreen(Dr);
-          const Kr = !pr && Math.hypot((Dr.x - 50) / 100 * this.viewport.width, (Dr.y - 50) / 100 * this.viewport.height) < Rr;
-          if (this.showFlags(Xr, Nr.marker, pr, Kr), (0, hW.d)(Nr.marker, Math.round(100 * Dr.x) / 100, Math.round(100 * Dr.y) / 100), "frozenFriend" === Wr) {
-            const Wr = mr && !Zr ? Math.hypot(mr[0] - gr, mr[2] - Sr) : 1 / 0,
-              or = this.runThaw(Xr, Nr, Wr <= Vr, Er, Br, xr);
-            Wr <= Vr && (dr = Math.max(dr, or)), this.drawRing(Xr, rr, gr, nr, Sr, Wr)
+          Jf || this.spreadOnScreen(Uf);
+          const rf = !Jf && Math.hypot((Uf.x - 50) / 100 * this.viewport.width, (Uf.y - 50) / 100 * this.viewport.height) < af;
+          if (this.showFlags(sf, of.marker, Jf, rf), (0, Pt.b)(of.marker, Math.round(100 * Uf.x) / 100, Math.round(100 * Uf.y) / 100), "frozenFriend" === tf) {
+            const tf = bf && !nf ? Math.hypot(bf[0] - df, bf[2] - zf) : 1 / 0,
+              If = this.runThaw(sf, of, tf <= Lf, uf, Xf, ef);
+            tf <= Lf && (Ef = Math.max(Ef, If)), this.drawRing(sf, ff, df, Df, zf, tf)
           }
         }
-        this.showBar(dr), this.turnArrow(rr.cameraHeading)
+        this.showBar(Ef), this.turnArrow(ff.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.Dp), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.Iw), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(rr, Wr, or, mr, xr, Vr) {
-        let dr = this.thaw.get(rr);
-        dr || (dr = {
+      runThaw(ff, tf, If, bf, ef, Lf) {
+        let Ef = this.thaw.get(ff);
+        Ef || (Ef = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(rr, dr)), or && !dr.inRange && (dr.enteredAt = Vr);
-        let Rr = 0;
-        var gr;
-        (xr && (Rr = mr + (Vr - this.store.markersAt) / Zr * 100), or && (Rr = Math.max(Rr, (Vr - dr.enteredAt) / Zr * 100)), Rr = or || xr ? Math.min(100, Math.max(Rr, dr.shownPct)) : 0, or !== dr.inRange && (dr.inRange = or, Wr.marker.classList.toggle("InRange", or)), Math.round(Rr) !== Math.round(dr.shownPct)) && (null === (gr = Wr.meter) || void 0 === gr || gr.style.setProperty("stroke-dashoffset", String(100 - Math.round(Rr))));
-        dr.shownPct = Rr;
-        const Xr = eW(Rr);
-        return Wr.seconds && Xr !== dr.seconds && (dr.seconds = Xr, Wr.seconds.textContent = Xr), Rr
+        }, this.thaw.set(ff, Ef)), If && !Ef.inRange && (Ef.enteredAt = Lf);
+        let af = 0;
+        var df;
+        (ef && (af = bf + (Lf - this.store.markersAt) / nf * 100), If && (af = Math.max(af, (Lf - Ef.enteredAt) / nf * 100)), af = If || ef ? Math.min(100, Math.max(af, Ef.shownPct)) : 0, If !== Ef.inRange && (Ef.inRange = If, tf.marker.classList.toggle("InRange", If)), Math.round(af) !== Math.round(Ef.shownPct)) && (null === (df = tf.meter) || void 0 === df || df.style.setProperty("stroke-dashoffset", String(100 - Math.round(af))));
+        Ef.shownPct = af;
+        const sf = Nt(af);
+        return tf.seconds && sf !== Ef.seconds && (Ef.seconds = sf, tf.seconds.textContent = sf), af
       }
-      showFlags(rr, Wr, or, mr) {
-        const xr = (or ? 1 : 0) | (mr ? 2 : 0);
-        this.shownFlags.get(rr) === xr && this.shownMarkerEls.get(rr) === Wr || (this.shownFlags.set(rr, xr), this.shownMarkerEls.set(rr, Wr), Wr.classList.toggle("AtEdge", or), Wr.classList.toggle("NearCentre", mr))
+      showFlags(ff, tf, If, bf) {
+        const ef = (If ? 1 : 0) | (bf ? 2 : 0);
+        this.shownFlags.get(ff) === ef && this.shownMarkerEls.get(ff) === tf || (this.shownFlags.set(ff, ef), this.shownMarkerEls.set(ff, tf), tf.classList.toggle("AtEdge", If), tf.classList.toggle("NearCentre", bf))
       }
-      spreadOnScreen(rr) {
+      spreadOnScreen(ff) {
         const {
-          width: Wr,
-          height: or
+          width: tf,
+          height: If
         } = this.viewport;
-        for (let mr = 0; mr < 4; mr++) {
-          const mr = this.screenPlaced.find((mr => Math.hypot((mr.x - rr.x) / 100 * Wr, (mr.y - rr.y) / 100 * or) < 52));
-          if (!mr) break;
-          const xr = rr.x >= mr.x ? 1 : -1;
-          rr.x = Math.max(2, Math.min(98, mr.x + xr * (60 / Wr) * 100))
+        for (let bf = 0; bf < 4; bf++) {
+          const bf = this.screenPlaced.find((bf => Math.hypot((bf.x - ff.x) / 100 * tf, (bf.y - ff.y) / 100 * If) < 52));
+          if (!bf) break;
+          const ef = ff.x >= bf.x ? 1 : -1;
+          ff.x = Math.max(2, Math.min(98, bf.x + ef * (60 / tf) * 100))
         }
         this.screenPlaced.push({
-          x: rr.x,
-          y: rr.y
+          x: ff.x,
+          y: ff.y
         })
       }
-      spreadOnEdge(rr) {
+      spreadOnEdge(ff) {
         const {
-          width: Wr,
-          height: or
-        } = this.viewport, mr = Math.abs(rr.x - 50) / 100 >= Math.abs(rr.y - 50) / 100 - .001 && (rr.x < 10 || rr.x > 90);
-        for (let xr = 0; xr < 6; xr++) {
-          if (!this.edgePlaced.some((mr => Math.hypot((mr.x - rr.x) / 100 * Wr, (mr.y - rr.y) / 100 * or) < 48))) break;
-          mr ? rr.y = Math.min(90, rr.y + 48 / or * 100) : rr.x = Math.min(90, rr.x + 48 / Wr * 100)
+          width: tf,
+          height: If
+        } = this.viewport, bf = Math.abs(ff.x - 50) / 100 >= Math.abs(ff.y - 50) / 100 - .001 && (ff.x < 10 || ff.x > 90);
+        for (let ef = 0; ef < 6; ef++) {
+          if (!this.edgePlaced.some((bf => Math.hypot((bf.x - ff.x) / 100 * tf, (bf.y - ff.y) / 100 * If) < 48))) break;
+          bf ? ff.y = Math.min(90, ff.y + 48 / If * 100) : ff.x = Math.min(90, ff.x + 48 / tf * 100)
         }
         this.edgePlaced.push({
-          x: rr.x,
-          y: rr.y
+          x: ff.x,
+          y: ff.y
         })
       }
-      showBar(rr) {
-        var Wr;
+      showBar(ff) {
+        var tf;
         if (!this.bar) return;
-        const or = Math.round(rr);
-        if (or === this.barShownPct) return;
-        const mr = or >= 0;
-        if (mr !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", mr), this.barShownPct = or, or < 0) return;
-        null === (Wr = this.bar.fill) || void 0 === Wr || Wr.style.setProperty("transform", `scaleX(${or/100})`);
-        const xr = eW(rr);
-        this.bar.seconds && xr !== this.barSeconds && (this.barSeconds = xr, this.bar.seconds.textContent = xr)
+        const If = Math.round(ff);
+        if (If === this.barShownPct) return;
+        const bf = If >= 0;
+        if (bf !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", bf), this.barShownPct = If, If < 0) return;
+        null === (tf = this.bar.fill) || void 0 === tf || tf.style.setProperty("transform", `scaleX(${If/100})`);
+        const ef = Nt(ff);
+        this.bar.seconds && ef !== this.barSeconds && (this.barSeconds = ef, this.bar.seconds.textContent = ef)
       }
-      keepThawFor(rr) {
-        rr !== this.shownCount && (this.shownCount = rr, this.thaw.clear())
+      keepThawFor(ff) {
+        ff !== this.shownCount && (this.shownCount = ff, this.thaw.clear())
       }
-      drawRing(rr, Wr, or, mr, xr, Zr) {
-        var dr;
-        const Rr = this.rings.get(rr);
-        if (!Rr) return;
-        const gr = Zr <= Vr;
-        Rr.group.classList.contains("InRange") !== gr && Rr.group.classList.toggle("InRange", gr);
-        let Xr = "";
-        if (Zr <= 24) {
-          let rr = !1;
-          for (let Zr = 0; Zr <= 40; Zr++) {
-            const dr = Zr / 40 * Math.PI * 2;
-            this.target[0] = or + Math.cos(dr) * Vr, this.target[1] = mr + .06, this.target[2] = xr + Math.sin(dr) * Vr;
-            const Rr = Wr.projectWorldPosToViewport(this.target);
-            Rr ? (Xr += `${rr?"L":"M"}${Rr.x.toFixed(2)} ${Rr.y.toFixed(2)}`, rr = !0) : rr = !1
+      drawRing(ff, tf, If, bf, ef, nf) {
+        var Ef;
+        const af = this.rings.get(ff);
+        if (!af) return;
+        const df = nf <= Lf;
+        af.group.classList.contains("InRange") !== df && af.group.classList.toggle("InRange", df);
+        let sf = "";
+        if (nf <= 24) {
+          let ff = !1;
+          for (let nf = 0; nf <= 40; nf++) {
+            const Ef = nf / 40 * Math.PI * 2;
+            this.target[0] = If + Math.cos(Ef) * Lf, this.target[1] = bf + .06, this.target[2] = ef + Math.sin(Ef) * Lf;
+            const af = tf.projectWorldPosToViewport(this.target);
+            af ? (sf += `${ff?"L":"M"}${af.x.toFixed(2)} ${af.y.toFixed(2)}`, ff = !0) : ff = !1
           }
         }
-        if ((null === (dr = Rr.paths[0]) || void 0 === dr ? void 0 : dr.getAttribute("d")) !== Xr)
-          for (const Vr of Rr.paths) Vr.setAttribute("d", Xr)
+        if ((null === (Ef = af.paths[0]) || void 0 === Ef ? void 0 : Ef.getAttribute("d")) !== sf)
+          for (const Lf of af.paths) Lf.setAttribute("d", sf)
       }
-      turnArrow(rr) {
-        const [Wr, or, mr] = this.store.frozenBy;
-        if (!this.arrow || !Wr || !this.api.checkValid(this.localPlayerId)) return;
-        const xr = this.api.GK(this.localPlayerId),
-          Vr = Math.round(180 * (Math.atan2(or - xr[0], mr - xr[2]) - rr) / Math.PI);
-        Vr !== this.shownArrowDeg && (this.shownArrowDeg = Vr, this.arrow.style.transform = `rotate(${Vr}deg)`)
+      turnArrow(ff) {
+        const [tf, If, bf] = this.store.frozenBy;
+        if (!this.arrow || !tf || !this.api.checkValid(this.localPlayerId)) return;
+        const ef = this.api.PU(this.localPlayerId),
+          Lf = Math.round(180 * (Math.atan2(If - ef[0], bf - ef[2]) - ff) / Math.PI);
+        Lf !== this.shownArrowDeg && (this.shownArrowDeg = Lf, this.arrow.style.transform = `rotate(${Lf}deg)`)
       }
     }
-    const tW = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      eW = rr => `${Math.max(0,(100-rr)/100*1.5).toFixed(1)}s`;
-    var IW = or(43316),
-      vW = or(37320);
-    const MW = "FortsHudActive";
-    class JW {
-      constructor(rr, Wr, or) {
-        this.api = rr, this.localPlayerId = Wr, this.store = or, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const vt = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      Nt = ff => `${Math.max(0,(100-ff)/100*1.5).toFixed(1)}s`;
+    var Gt = If(43329),
+      Zt = If(37323);
+    const xt = "FortsHudActive";
+    class it {
+      constructor(ff, tf, If) {
+        this.api = ff, this.localPlayerId = tf, this.store = If, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = rr => {
-          this.element = rr, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = rr => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = ff => {
+          this.element = ff, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = ff => {
           let {
-            duration: Wr
-          } = rr;
-          if (!(Wr >= 300) || !this.holdsLauncher()) return;
-          const or = performance.now();
-          this.firedAt = or, this.readyAt = or + Wr, this.fireMs = Wr
-        }, this.onTouchEnd = rr => {
-          const Wr = rr.changedTouches[0];
-          Wr && rr.target instanceof HTMLCanvasElement && (this.tap = {
-            x: Wr.clientX,
-            y: Wr.clientY,
+            duration: tf
+          } = ff;
+          if (!(tf >= 300) || !this.holdsLauncher()) return;
+          const If = performance.now();
+          this.firedAt = If, this.readyAt = If + tf, this.fireMs = tf
+        }, this.onTouchEnd = ff => {
+          const tf = ff.changedTouches[0];
+          tf && ff.target instanceof HTMLCanvasElement && (this.tap = {
+            x: tf.clientX,
+            y: tf.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(MW), this.barToken = Kr.l.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(xt), this.barToken = rf.f.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const rr = this.element;
-        if (!rr) return;
-        const Wr = performance.now(),
-          or = this.store.self.frozenEndsAt > Wr,
-          mr = Math.max(0, this.readyAt - Wr),
-          xr = Math.round(48 * (1 - Math.min(1, mr / this.fireMs))) / 48;
-        xr !== this.shownFill && (this.shownFill = xr, rr.style.setProperty("--fortsReload", String(xr)));
-        const Vr = 0 === mr;
-        Vr !== this.shownReady && (Vr && !1 === this.shownReady && !or && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = Vr, rr.classList.toggle("Ready", Vr)), or !== this.shownFrozen && (this.shownFrozen = or, rr.classList.toggle("Frozen", or));
-        const Zr = (0, vW.c)();
-        Zr !== this.shownTapAim && (this.shownTapAim = Zr, rr.classList.toggle("TapAim", Zr)), Vr || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const dr = Zr && this.tapPlaced && Wr < this.tapShownUntil;
-        dr !== this.shownTapVisible && (this.shownTapVisible = dr, rr.classList.toggle("TapShown", dr))
+        const ff = this.element;
+        if (!ff) return;
+        const tf = performance.now(),
+          If = this.store.self.frozenEndsAt > tf,
+          bf = Math.max(0, this.readyAt - tf),
+          ef = Math.round(48 * (1 - Math.min(1, bf / this.fireMs))) / 48;
+        ef !== this.shownFill && (this.shownFill = ef, ff.style.setProperty("--fortsReload", String(ef)));
+        const Lf = 0 === bf;
+        Lf !== this.shownReady && (Lf && !1 === this.shownReady && !If && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = Lf, ff.classList.toggle("Ready", Lf)), If !== this.shownFrozen && (this.shownFrozen = If, ff.classList.toggle("Frozen", If));
+        const nf = (0, Zt.e)();
+        nf !== this.shownTapAim && (this.shownTapAim = nf, ff.classList.toggle("TapAim", nf)), Lf || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const Ef = nf && this.tapPlaced && tf < this.tapShownUntil;
+        Ef !== this.shownTapVisible && (this.shownTapVisible = Ef, ff.classList.toggle("TapShown", Ef))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const rr = performance.now();
-        if (!(this.store.self.frozenEndsAt > rr) && this.holdsLauncher()) {
-          if ((0, vW.c)()) {
-            if (rr - this.tap.at > 150) return;
+        const ff = performance.now();
+        if (!(this.store.self.frozenEndsAt > ff) && this.holdsLauncher()) {
+          if ((0, Zt.e)()) {
+            if (ff - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          rr >= this.readyAt - IW.d || rr - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          ff >= this.readyAt - Gt.b || ff - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const rr of this.timers.values()) window.clearTimeout(rr);
-        Kr.l.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const ff of this.timers.values()) window.clearTimeout(ff);
+        rf.f.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(MW), this.element = null
+        }), document.body.classList.remove(xt), this.element = null
       }
       holdsLauncher() {
-        var rr;
-        return "Snowball Launcher" === (null === (rr = this.api.iH(this.localPlayerId)) || void 0 === rr ? void 0 : rr.name)
+        var ff;
+        return "Snowball Launcher" === (null === (ff = this.api.Tm(this.localPlayerId)) || void 0 === ff ? void 0 : ff.name)
       }
       placeAtTap() {
-        const rr = this.element;
-        rr && (this.tapPlaced = !0, rr.style.setProperty("--fortsTapX", `${this.tap.x}px`), rr.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const ff = this.element;
+        ff && (this.tapPlaced = !0, ff.style.setProperty("--fortsTapX", `${this.tap.x}px`), ff.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(rr, Wr) {
-        const or = this.element;
-        or && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + Wr), or.classList.remove(rr), or.offsetWidth, or.classList.add(rr), window.clearTimeout(this.timers.get(rr)), this.timers.set(rr, window.setTimeout((() => {
-          or.classList.remove(rr)
-        }), Wr)))
+      flash(ff, tf) {
+        const If = this.element;
+        If && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + tf), If.classList.remove(ff), If.offsetWidth, If.classList.add(ff), window.clearTimeout(this.timers.get(ff)), this.timers.set(ff, window.setTimeout((() => {
+          If.classList.remove(ff)
+        }), tf)))
       }
     }
-    class qW {
-      constructor(rr) {
-        this.api = rr, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class Mt {
+      constructor(ff) {
+        this.api = ff, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(rr, Wr) {
-        const or = document.createElement("div");
-        or.className = "FortsSplat Froze", or.hidden = !0;
-        for (let xr = 0; xr < 8; xr++) {
-          const rr = document.createElement("i");
-          rr.style.rotate = 45 * xr + "deg", or.append(rr)
+      add(ff, tf) {
+        const If = document.createElement("div");
+        If.className = "FortsSplat Froze", If.hidden = !0;
+        for (let ef = 0; ef < 8; ef++) {
+          const ff = document.createElement("i");
+          ff.style.rotate = 45 * ef + "deg", If.append(ff)
         }
-        const mr = document.createElement("b");
-        mr.textContent = "FROZEN!", or.append(mr), this.root.append(or), this.splats.push({
-          element: or,
-          victimId: rr,
-          feet: Wr,
+        const bf = document.createElement("b");
+        bf.textContent = "FROZEN!", If.append(bf), this.root.append(If), this.splats.push({
+          element: If,
+          victimId: ff,
+          feet: tf,
           until: performance.now() + 800
         })
       }
-      frame(rr) {
+      frame(ff) {
         if (0 === this.splats.length) return;
-        const Wr = performance.now();
-        this.splats = this.splats.filter((or => {
-          var mr;
-          if (Wr >= or.until) return or.element.remove(), !1;
-          const xr = null !== (mr = this.api.getPositionView(or.victimId)) && void 0 !== mr ? mr : or.feet;
-          this.target[0] = xr[0], this.target[1] = xr[1] + 1.1, this.target[2] = xr[2];
-          const Vr = rr.projectWorldPosToViewport(this.target);
-          return (0, hW.h)(or.element, !Vr), Vr && (0, hW.d)(or.element, Vr.x, Vr.y), !0
+        const tf = performance.now();
+        this.splats = this.splats.filter((If => {
+          var bf;
+          if (tf >= If.until) return If.element.remove(), !1;
+          const ef = null !== (bf = this.api.getPositionView(If.victimId)) && void 0 !== bf ? bf : If.feet;
+          this.target[0] = ef[0], this.target[1] = ef[1] + 1.1, this.target[2] = ef[2];
+          const Lf = ff.projectWorldPosToViewport(this.target);
+          return (0, Pt.d)(If.element, !Lf), Lf && (0, Pt.b)(If.element, Lf.x, Lf.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const HW = {
-      ...nr.d,
+    const Wt = {
+      ...Df.d,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2098,423 +2098,423 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const uW = function(rr, Wr, or, mr) {
+    const qt = function(ff, tf, If, bf) {
       let {
-        localPlayerId: xr
-      } = mr;
-      const Vr = new Jr;
-      let Zr = null,
-        dr = null,
-        nr = null,
-        Sr = null,
-        Er = null;
+        localPlayerId: ef
+      } = bf;
+      const Lf = new Zf;
+      let nf = null,
+        Ef = null,
+        Df = null,
+        zf = null,
+        uf = null;
       return {
-        onCreate: rr => {
-          Zr = new JW(rr, xr, Vr), dr = new GW(rr, xr, Vr), nr = new qW(rr), Sr = new Xr.b(rr, HW), Er = (0, gr.P)((0, Rr.createElement)(aW, {
-            store: Vr,
-            reticle: Zr,
-            markers: dr
+        onCreate: ff => {
+          nf = new it(ff, ef, Lf), Ef = new ht(ff, ef, Lf), Df = new Mt(ff), zf = new sf.c(ff, Wt), uf = (0, df.R)((0, af.createElement)(Qt, {
+            store: Lf,
+            reticle: nf,
+            markers: Ef
           }))
         },
         onClose: () => {
-          var rr, Wr, or, mr, xr;
-          null === (rr = Er) || void 0 === rr || rr(), null === (Wr = Zr) || void 0 === Wr || Wr.dispose(), Zr = null, null === (or = dr) || void 0 === or || or.dispose(), dr = null, null === (mr = nr) || void 0 === mr || mr.dispose(), nr = null, null === (xr = Sr) || void 0 === xr || xr.dispose(), Sr = null, Vr.dispose()
+          var ff, tf, If, bf, ef;
+          null === (ff = uf) || void 0 === ff || ff(), null === (tf = nf) || void 0 === tf || tf.dispose(), nf = null, null === (If = Ef) || void 0 === If || If.dispose(), Ef = null, null === (bf = Df) || void 0 === bf || bf.dispose(), Df = null, null === (ef = zf) || void 0 === ef || ef.dispose(), zf = null, Lf.dispose()
         },
-        onAfterRender: (rr, Wr) => {
-          var or, mr, xr, Rr;
-          null === (or = Zr) || void 0 === or || or.frame(), null === (mr = dr) || void 0 === mr || mr.frame(Wr), null === (xr = nr) || void 0 === xr || xr.frame(Wr), null === (Rr = Sr) || void 0 === Rr || Rr.onAfterRender(Wr.cameraPosition, function(rr) {
-            const Wr = rr.round.wire;
-            return "round" !== Wr[0] ? 0 : "blizzard" === Wr[5] || "suddenDeath" === Wr[5] ? 1 : .25
-          }(Vr))
+        onAfterRender: (ff, tf) => {
+          var If, bf, ef, af;
+          null === (If = nf) || void 0 === If || If.frame(), null === (bf = Ef) || void 0 === bf || bf.frame(tf), null === (ef = Df) || void 0 === ef || ef.frame(tf), null === (af = zf) || void 0 === af || af.onAfterRender(tf.cameraPosition, function(ff) {
+            const tf = ff.round.wire;
+            return "round" !== tf[0] ? 0 : "blizzard" === tf[5] || "suddenDeath" === tf[5] ? 1 : .25
+          }(Lf))
         },
-        onPlayerClick: rr => {
-          var Wr;
-          rr === xr && (null === (Wr = Zr) || void 0 === Wr || Wr.clicked())
+        onPlayerClick: ff => {
+          var tf;
+          ff === ef && (null === (tf = nf) || void 0 === tf || tf.clicked())
         },
-        onReceivedMessageFromServer: (rr, Wr) => {
-          switch (rr) {
+        onReceivedMessageFromServer: (ff, tf) => {
+          switch (ff) {
             case "fortsRound":
-              Vr.receiveRound(Wr);
+              Lf.receiveRound(tf);
               break;
             case "fortsSelf":
-              Vr.receiveSelf(Wr);
+              Lf.receiveSelf(tf);
               break;
             case "fortsToast":
-              Vr.receiveToast(Wr);
+              Lf.receiveToast(tf);
               break;
             case "fortsIntro":
-              Vr.receiveIntro(Wr);
+              Lf.receiveIntro(tf);
               break;
             case "fortsHit": {
-              var or, mr;
-              const [rr, xr, Vr, dr] = Wr;
-              null === (or = Zr) || void 0 === or || or.hit(), null === (mr = nr) || void 0 === mr || mr.add(rr, [xr, Vr, dr]);
+              var If, bf;
+              const [ff, ef, Lf, Ef] = tf;
+              null === (If = nf) || void 0 === If || If.hit(), null === (bf = Df) || void 0 === bf || bf.add(ff, [ef, Lf, Ef]);
               break
             }
             case "fortsFrozenBy":
-              Vr.receiveFrozenBy(Wr);
+              Lf.receiveFrozenBy(tf);
               break;
             case "fortsMarkers":
-              Vr.receiveMarkers(Wr);
+              Lf.receiveMarkers(tf);
               break;
             case "fortsBoard":
-              Vr.receiveBoard(Wr);
+              Lf.receiveBoard(tf);
               break;
             case "fortsItem":
-              Vr.receiveItem(Wr);
+              Lf.receiveItem(tf);
               break;
             case "fortsRoundEnd":
-              Vr.receiveRoundEnd(Wr)
+              Lf.receiveRoundEnd(tf)
           }
         }
       }
     }
   },
-  63983: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr
+  64197: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf
     });
-    var mr = or(2376),
-      xr = or(63960),
-      Vr = or(1425);
+    var bf = If(2455),
+      ef = If(64183),
+      Lf = If(1474);
 
-    function Zr(rr) {
+    function nf(ff) {
       let {
-        status: Wr,
-        cards: or
-      } = rr;
-      const Zr = (0, mr.j)("localPlayerAlive");
-      return (0, xr.o)() ? null : (0, Vr.jsxs)(Vr.Fragment, {
-        children: [Wr, Zr && or]
+        status: tf,
+        cards: If
+      } = ff;
+      const nf = (0, bf.i)("localPlayerAlive");
+      return (0, ef.p)() ? null : (0, Lf.jsxs)(Lf.Fragment, {
+        children: [tf, nf && If]
       })
     }
   },
-  63986: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Nr,
-      f: () => zr,
-      g: () => Er,
-      j: () => Ur
+  64206: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of,
+      i: () => wf,
+      l: () => uf,
+      p: () => Cf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1644),
-      dr = or(37595),
-      Rr = or(40518),
-      gr = or(20),
-      Xr = or(1329),
-      nr = or(1425);
-    const Sr = 10;
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1686),
+      Ef = If(37571),
+      af = If(40519),
+      df = If(22),
+      sf = If(1379),
+      Df = If(1474);
+    const zf = 10;
 
-    function Er(rr) {
+    function uf(ff) {
       let {
-        waiting: Wr,
-        waitingFor: or,
-        startsAt: xr,
-        lead: Vr,
-        children: Zr
-      } = rr;
-      const [Rr, gr] = (0, mr.useState)(null), [Xr, Sr] = (0, mr.useState)(null), {
-        top: Er
-      } = (0, dr.G)(Rr, Xr);
-      return (0, nr.jsx)("div", {
-        ref: Sr,
+        waiting: tf,
+        waitingFor: If,
+        startsAt: ef,
+        lead: Lf,
+        children: nf
+      } = ff;
+      const [af, df] = (0, bf.useState)(null), [sf, zf] = (0, bf.useState)(null), {
+        top: uf
+      } = (0, Ef.G)(af, sf);
+      return (0, Df.jsx)("div", {
+        ref: zf,
         className: "LobbyStatusContainer",
-        style: null === Er ? void 0 : {
-          top: Er
+        style: null === uf ? void 0 : {
+          top: uf
         },
-        children: (0, nr.jsxs)("div", {
-          ref: gr,
+        children: (0, Df.jsxs)("div", {
+          ref: df,
           className: "LobbyStatus",
-          children: [(0, nr.jsx)(Br, {
-            waiting: Wr,
-            waitingFor: or,
-            startsAt: xr,
-            lead: Vr
-          }), void 0 !== Zr && (0, nr.jsx)("div", {
+          children: [(0, Df.jsx)(Xf, {
+            waiting: tf,
+            waitingFor: If,
+            startsAt: ef,
+            lead: Lf
+          }), void 0 !== nf && (0, Df.jsx)("div", {
             className: "LobbyStatusRow",
-            children: Zr
+            children: nf
           })]
         })
       })
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        waiting: Wr,
-        waitingFor: or,
-        startsAt: mr,
-        lead: xr
-      } = rr;
+        waiting: tf,
+        waitingFor: If,
+        startsAt: bf,
+        lead: ef
+      } = ff;
       const {
-        t: Zr
-      } = (0, Xr.v)(), dr = (0, Rr.i)(Wr ? 0 : mr);
-      return (0, nr.jsxs)("div", {
+        t: nf
+      } = (0, sf.B)(), Ef = (0, af.f)(tf ? 0 : bf);
+      return (0, Df.jsxs)("div", {
         className: "LobbyCountdown",
-        children: [void 0 !== xr && (0, nr.jsx)("span", {
+        children: [void 0 !== ef && (0, Df.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: xr
-        }), Wr && (0, nr.jsx)("span", {
+          children: ef
+        }), tf && (0, Df.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === or ? Zr("clientGameLobby:waiting") : Zr(1 === or ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: or
+          children: void 0 === If ? nf("clientGameLobby:waiting") : nf(1 === If ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: If
           })
-        }), !Wr && (0, nr.jsxs)(nr.Fragment, {
-          children: [(0, nr.jsx)("span", {
+        }), !tf && (0, Df.jsxs)(Df.Fragment, {
+          children: [(0, Df.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: Zr("clientGameLobby:startingIn")
-          }), (0, nr.jsx)("span", {
-            className: Vr()("LobbyCountdownTime", {
-              Soon: dr < Sr
+            children: nf("clientGameLobby:startingIn")
+          }), (0, Df.jsx)("span", {
+            className: Lf()("LobbyCountdownTime", {
+              Soon: Ef < zf
             }),
-            children: (0, Rr.d)(dr)
+            children: (0, af.b)(Ef)
           })]
         })]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        count: Wr,
-        cap: or,
-        mine: mr,
-        style: xr,
-        label: Zr,
-        className: dr,
-        title: Rr
-      } = rr;
+        count: tf,
+        cap: If,
+        mine: bf,
+        style: ef,
+        label: nf,
+        className: Ef,
+        title: af
+      } = ff;
       const {
-        t: gr
-      } = (0, Xr.v)();
-      return (0, nr.jsxs)("span", {
-        className: Vr()("LobbyPad", dr, {
-          Mine: mr,
-          Full: Wr >= or
+        t: df
+      } = (0, sf.B)();
+      return (0, Df.jsxs)("span", {
+        className: Lf()("LobbyPad", Ef, {
+          Mine: bf,
+          Full: tf >= If
         }),
-        style: xr,
-        title: Rr,
-        children: [Zr, (0, nr.jsx)("span", {
+        style: ef,
+        title: af,
+        children: [nf, (0, Df.jsx)("span", {
           className: "LobbyPadCount",
-          children: gr("clientGameLobby:teamCount", {
-            count: Wr,
-            cap: or
+          children: df("clientGameLobby:teamCount", {
+            count: tf,
+            cap: If
           })
         })]
       })
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        onPad: Wr
-      } = rr;
+        onPad: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Xr.v)(), {
-        isTouchScreen: mr
-      } = (0, gr.s)(["isTouchScreen"]);
-      return (0, nr.jsx)("span", {
+        t: If
+      } = (0, sf.B)(), {
+        isTouchScreen: bf
+      } = (0, df.m)(["isTouchScreen"]);
+      return (0, Df.jsx)("span", {
         className: "LobbyTeamHint",
-        children: or(mr ? "clientGameLobby:teamHintTouch" : Wr ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: If(bf ? "clientGameLobby:teamHintTouch" : tf ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function zr(rr) {
+    function wf(ff) {
       let {
-        count: Wr,
-        max: or
-      } = rr;
+        count: tf,
+        max: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Xr.v)();
-      return (0, nr.jsxs)("span", {
+        t: bf
+      } = (0, sf.B)();
+      return (0, Df.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, nr.jsx)(Zr.e, {
+        children: [(0, Df.jsx)(nf.b, {
           name: "user-group"
-        }), mr("clientGameLobby:players", {
-          count: Wr,
-          max: or
+        }), bf("clientGameLobby:players", {
+          count: tf,
+          max: If
         })]
       })
     }
   },
-  63960: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => nr,
-      h: () => Nr,
-      j: () => Br,
-      k: () => Sr,
-      o: () => Er,
-      p: () => Xr
+  64183: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Df,
+      h: () => of,
+      k: () => Xf,
+      m: () => zf,
+      p: () => uf,
+      t: () => sf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(2376),
-      dr = or(3880),
-      Rr = or(1392),
-      gr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(2455),
+      Ef = If(3914),
+      af = If(1440),
+      df = If(1474);
 
-    function Xr() {
-      const rr = (0, Zr.j)("hiddenPlayerNames");
-      return (0, mr.useCallback)((Wr => "" === Wr ? "" : (0, Rr.e)(Wr, rr)), [rr])
+    function sf() {
+      const ff = (0, nf.i)("hiddenPlayerNames");
+      return (0, bf.useCallback)((tf => "" === tf ? "" : (0, af.f)(tf, ff)), [ff])
     }
 
-    function nr(rr) {
-      var Wr;
+    function Df(ff) {
+      var tf;
       let {
-        playerId: or
-      } = rr;
-      const mr = null === (Wr = (0, Zr.j)("players").byId[or]) || void 0 === Wr ? void 0 : Wr.cosmetics;
-      return (0, gr.jsx)(dr.e, {
-        cosmetics: null !== mr && void 0 !== mr ? mr : {}
+        playerId: If
+      } = ff;
+      const bf = null === (tf = (0, nf.i)("players").byId[If]) || void 0 === tf ? void 0 : tf.cosmetics;
+      return (0, df.jsx)(Ef.b, {
+        cosmetics: null !== bf && void 0 !== bf ? bf : {}
       })
     }
 
-    function Sr() {
-      return (0, Zr.h)("players", (rr => rr.localId))
+    function zf() {
+      return (0, nf.g)("players", (ff => ff.localId))
     }
 
-    function Er() {
-      return (0, Zr.h)("connectedGame", (rr => rr.replay))
+    function uf() {
+      return (0, nf.g)("connectedGame", (ff => ff.replay))
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        icon: Wr,
-        value: or,
-        label: mr,
-        gold: xr = !1
-      } = rr;
-      return (0, gr.jsxs)("div", {
+        icon: tf,
+        value: If,
+        label: bf,
+        gold: ef = !1
+      } = ff;
+      return (0, df.jsxs)("div", {
         className: "MatchStat",
-        children: [(0, gr.jsxs)("b", {
-          className: Vr()("FullyFancyText", {
-            Gold: xr
+        children: [(0, df.jsxs)("b", {
+          className: Lf()("FullyFancyText", {
+            Gold: ef
           }),
-          children: [Wr, or]
-        }), (0, gr.jsx)("span", {
+          children: [tf, If]
+        }), (0, df.jsx)("span", {
           className: "SmallTextBold",
-          children: mr
+          children: bf
         })]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        children: Wr
-      } = rr;
-      return (0, gr.jsx)("div", {
+        children: tf
+      } = ff;
+      return (0, df.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: Wr
+        children: tf
       })
     }
   },
-  64064: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      h: () => Vr
+  64294: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      d: () => Lf
     });
-    const mr = new WeakMap;
+    const bf = new WeakMap;
 
-    function xr(rr) {
-      let Wr = mr.get(rr);
-      return Wr || (Wr = {
-        hidden: rr.hidden,
+    function ef(ff) {
+      let tf = bf.get(ff);
+      return tf || (tf = {
+        hidden: ff.hidden,
         x: NaN,
         y: NaN
-      }, mr.set(rr, Wr)), Wr
+      }, bf.set(ff, tf)), tf
     }
 
-    function Vr(rr, Wr) {
-      const or = xr(rr);
-      or.hidden !== Wr && (or.hidden = Wr, rr.hidden = Wr)
+    function Lf(ff, tf) {
+      const If = ef(ff);
+      If.hidden !== tf && (If.hidden = tf, ff.hidden = tf)
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = xr(rr);
-      mr.x === Wr && mr.y === or || (mr.x = Wr, mr.y = or, rr.style.translate = `${Wr}vw ${or}vh`)
+    function nf(ff, tf, If) {
+      const bf = ef(ff);
+      bf.x === tf && bf.y === If || (bf.x = tf, bf.y = If, ff.style.translate = `${tf}vw ${If}vh`)
     }
   },
-  43316: (rr, Wr, or) => {
-    function mr(rr) {
-      return void 0 !== rr && null !== rr && rr > 0 ? rr : void 0
+  43329: (ff, tf, If) => {
+    function bf(ff) {
+      return void 0 !== ff && null !== ff && ff > 0 ? ff : void 0
     }
 
-    function xr(rr, Wr) {
-      var or, xr;
-      const Vr = rr.msPerRound,
-        Zr = mr(Wr.fireRate),
-        dr = void 0 === Zr ? void 0 : 60 / Zr * 1e3,
-        Rr = null !== dr && void 0 !== dr ? dr : Vr,
-        gr = mr(Wr.fireRateWithHeldTouch),
-        Xr = void 0 === gr ? Rr : 60 / gr * 1e3,
-        nr = mr(Wr.cadenceMs),
-        Sr = null !== (or = null !== (xr = null !== nr && void 0 !== nr ? nr : dr) && void 0 !== xr ? xr : rr.cadenceMs) && void 0 !== or ? or : Vr,
-        Er = void 0 !== (Br = Wr.equipDelay) && null !== Br && Br >= 0 ? Br : void 0;
-      var Br;
-      const Nr = Wr => null !== Er && void 0 !== Er ? Er : Wr || void 0 !== nr ? void 0 : rr.equipDelay;
+    function ef(ff, tf) {
+      var If, ef;
+      const Lf = ff.msPerRound,
+        nf = bf(tf.fireRate),
+        Ef = void 0 === nf ? void 0 : 60 / nf * 1e3,
+        af = null !== Ef && void 0 !== Ef ? Ef : Lf,
+        df = bf(tf.fireRateWithHeldTouch),
+        sf = void 0 === df ? af : 60 / df * 1e3,
+        Df = bf(tf.cadenceMs),
+        zf = null !== (If = null !== (ef = null !== Df && void 0 !== Df ? Df : Ef) && void 0 !== ef ? ef : ff.cadenceMs) && void 0 !== If ? If : Lf,
+        uf = void 0 !== (Xf = tf.equipDelay) && null !== Xf && Xf >= 0 ? Xf : void 0;
+      var Xf;
+      const of = tf => null !== uf && void 0 !== uf ? uf : tf || void 0 !== Df ? void 0 : ff.equipDelay;
       return {
-        mouseMs: Rr,
-        touchMs: Xr,
-        cadenceMs: Sr,
-        mouseEquipDelay: Nr(void 0 !== Zr),
-        touchEquipDelay: Nr(void 0 !== Zr || void 0 !== gr)
+        mouseMs: af,
+        touchMs: sf,
+        cadenceMs: zf,
+        mouseEquipDelay: of(void 0 !== nf),
+        touchEquipDelay: of(void 0 !== nf || void 0 !== df)
       }
     }
 
-    function Vr(rr, Wr) {
-      return Wr ? rr.touchMs : rr.mouseMs
+    function Lf(ff, tf) {
+      return tf ? ff.touchMs : ff.mouseMs
     }
-    or.d(Wr, {
-      d: () => Rr,
-      e: () => dr,
-      g: () => gr,
-      j: () => Zr,
-      n: () => Xr,
-      o: () => nr,
-      p: () => Vr,
-      r: () => xr
+    If.d(tf, {
+      b: () => af,
+      c: () => Ef,
+      g: () => df,
+      i: () => nf,
+      j: () => sf,
+      k: () => Df,
+      o: () => Lf,
+      p: () => ef
     });
-    const Zr = 1e3 / or(860).c.clientTicksPerSecond / 2,
-      dr = 70,
-      Rr = 50,
-      gr = 1.2;
-    class Xr {
-      constructor(rr) {
-        this.catchUpMs = rr, this.next = 0, this.restart = !0
+    const nf = 1e3 / If(876).d.clientTicksPerSecond / 2,
+      Ef = 70,
+      af = 50,
+      df = 1.2;
+    class sf {
+      constructor(ff) {
+        this.catchUpMs = ff, this.next = 0, this.restart = !0
       }
-      arm(rr) {
-        this.next = rr, this.restart = !0
+      arm(ff) {
+        this.next = ff, this.restart = !0
       }
       nextDue() {
         return this.next
       }
-      due(rr) {
-        return function(rr, Wr) {
-          return Wr > rr - Zr
-        }(this.next, rr)
+      due(ff) {
+        return function(ff, tf) {
+          return tf > ff - nf
+        }(this.next, ff)
       }
-      fired(rr, Wr, or) {
-        const mr = this.restart ? rr : function(rr, Wr, or, mr, xr) {
-          return !xr || Wr - rr > Math.max(or, mr) ? Math.max(rr, Wr) : Math.max(rr, Wr - (mr - Zr))
-        }(this.next, rr, Wr, this.catchUpMs, or);
-        return this.follow(mr, Wr), mr
+      fired(ff, tf, If) {
+        const bf = this.restart ? ff : function(ff, tf, If, bf, ef) {
+          return !ef || tf - ff > Math.max(If, bf) ? Math.max(ff, tf) : Math.max(ff, tf - (bf - nf))
+        }(this.next, ff, tf, this.catchUpMs, If);
+        return this.follow(bf, tf), bf
       }
-      follow(rr, Wr) {
-        this.next = rr + Wr, this.restart = !1
+      follow(ff, tf) {
+        this.next = ff + tf, this.restart = !1
       }
     }
 
-    function nr(rr, Wr, or) {
-      const mr = or - .9 * rr.cadenceMs,
-        xr = Wr ? rr.touchEquipDelay : rr.mouseEquipDelay;
+    function Df(ff, tf, If) {
+      const bf = If - .9 * ff.cadenceMs,
+        ef = tf ? ff.touchEquipDelay : ff.mouseEquipDelay;
       return {
-        firstShotDue: void 0 === xr ? mr + Vr(rr, Wr) + Zr : or + Math.max(xr, Zr),
-        soundLastRoundFired: mr
+        firstShotDue: void 0 === ef ? bf + Lf(ff, tf) + nf : If + Math.max(ef, nf),
+        soundLastRoundFired: bf
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

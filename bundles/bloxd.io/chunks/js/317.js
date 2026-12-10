@@ -1,380 +1,380 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  42463: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      LobbyManageView: () => pW
+  42432: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      LobbyManageView: () => Tt
     });
-    var mr = or(68),
-      xr = or(1776),
-      Vr = or(40804),
-      Zr = or(3967),
-      dr = or(3971),
-      Rr = or(3951),
-      gr = or(40329);
+    var bf = If(77),
+      ef = If(1799),
+      Lf = If(40800),
+      nf = If(3977),
+      Ef = If(3979),
+      af = If(3952),
+      df = If(40347);
 
-    function Xr() {
-      const [rr, Wr] = (0, mr.useState)(new Map);
+    function sf() {
+      const [ff, tf] = (0, bf.useState)(new Map);
       return {
-        get: Wr => rr.get(Wr),
-        hold: (0, mr.useCallback)(((rr, or, mr) => {
-          Wr((Wr => new Map(Wr).set(rr, or))), mr.then((() => {
-            Wr((Wr => {
-              const or = new Map(Wr);
-              return or.delete(rr), or
+        get: tf => ff.get(tf),
+        hold: (0, bf.useCallback)(((ff, If, bf) => {
+          tf((tf => new Map(tf).set(ff, If))), bf.then((() => {
+            tf((tf => {
+              const If = new Map(tf);
+              return If.delete(ff), If
             }))
           }))
         }), [])
       }
     }
-    var nr = or(1247),
-      Sr = or.n(nr),
-      Er = or(1329),
-      Br = or(1644),
-      Nr = or(1743),
-      Ur = or(5002),
-      zr = or(4618),
-      Dr = or(5761);
-    var pr = or(2376),
-      Kr = or(1733),
-      Lr = or(40336),
-      lr = or(4895),
-      Qr = or(5006),
-      Fr = or(40582),
-      ar = or(5452),
-      Cr = or(423);
+    var Df = If(1293),
+      zf = If.n(Df),
+      uf = If(1379),
+      Xf = If(1686),
+      of = If(1776),
+      Cf = If(4988),
+      wf = If(4573),
+      Uf = If(5750);
+    var Jf = If(2455),
+      rf = If(1768),
+      Tf = If(40355),
+      Of = If(4850),
+      kf = If(4994),
+      Kf = If(40589),
+      lf = If(5414),
+      Bf = If(452);
 
-    function Ar(rr, Wr, or) {
-      return Wr.map((Wr => {
-        if ("string" === typeof Wr) return Wr;
-        const mr = "str" in Wr ? Wr.str : Wr;
-        return "string" === typeof mr ? mr : "entityName" in mr ? mr.entityName : "translationKey" in mr ? rr(mr.translationKey, (0, Er.n)(mr.params, or)) : ""
+    function Qf(ff, tf, If) {
+      return tf.map((tf => {
+        if ("string" === typeof tf) return tf;
+        const bf = "str" in tf ? tf.str : tf;
+        return "string" === typeof bf ? bf : "entityName" in bf ? bf.entityName : "translationKey" in bf ? ff(bf.translationKey, (0, uf.r)(bf.params, If)) : ""
       })).join("")
     }
 
-    function fr(rr, Wr, or, mr, xr) {
-      return xr - mr < 6e4 ? rr(`${or}JustNow`) : rr(or, {
-        time: (0, Cr.hb)((0, Er.l)(Wr, or), mr, xr)
+    function Yf(ff, tf, If, bf, ef) {
+      return ef - bf < 6e4 ? ff(`${If}JustNow`) : ff(If, {
+        time: (0, Bf.cb)((0, uf.q)(tf, If), bf, ef)
       })
     }
-    var wr = or(2286),
-      Or = or(2016),
-      kr = or(1425);
+    var Af = If(2373),
+      Sf = If(2061),
+      Vf = If(1474);
 
-    function hr(rr) {
+    function jf(ff) {
       let {
-        status: Wr
-      } = rr;
-      return (0, kr.jsx)("span", {
-        className: Sr()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !Wr.ok
+        status: tf
+      } = ff;
+      return (0, Vf.jsx)("span", {
+        className: zf()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !tf.ok
         }),
-        children: (0, kr.jsx)(wr.d, {
-          text: Wr.text
+        children: (0, Vf.jsx)(Af.d, {
+          text: tf.text
         })
       })
     }
 
-    function cr(rr) {
+    function Rf(ff) {
       let {
-        names: Wr,
-        cap: or,
-        filterFrom: xr,
-        moreLabel: Vr,
-        reveal: Zr = null,
-        renderRow: dr
-      } = rr;
+        names: tf,
+        cap: If,
+        filterFrom: ef,
+        moreLabel: Lf,
+        reveal: nf = null,
+        renderRow: Ef
+      } = ff;
       const {
-        t: Rr
-      } = (0, Er.v)(), [gr, Xr] = (0, mr.useState)(!1), [nr, Sr] = (0, mr.useState)(""), Nr = gr || null !== Zr && Wr.indexOf(Zr) >= or, zr = (Nr || Wr.length <= or) && null !== xr && Wr.length > xr, Dr = nr.trim().toLowerCase();
-      let pr = Nr ? Wr : Wr.slice(0, or);
-      return zr && "" !== Dr && (pr = pr.filter((rr => rr.toLowerCase().includes(Dr)))), (0, kr.jsxs)(kr.Fragment, {
-        children: [zr && (0, kr.jsx)(Or.e, {
+        t: af
+      } = (0, uf.B)(), [df, sf] = (0, bf.useState)(!1), [Df, zf] = (0, bf.useState)(""), of = df || null !== nf && tf.indexOf(nf) >= If, wf = (of || tf.length <= If) && null !== ef && tf.length > ef, Uf = Df.trim().toLowerCase();
+      let Jf = of ? tf : tf.slice(0, If);
+      return wf && "" !== Uf && (Jf = Jf.filter((ff => ff.toLowerCase().includes(Uf)))), (0, Vf.jsxs)(Vf.Fragment, {
+        children: [wf && (0, Vf.jsx)(Sf.d, {
           className: "LobbyManageFilter",
-          placeholderText: Rr("lobbyManage:findName"),
-          ariaLabel: Rr("lobbyManage:findName"),
-          onValueChange: rr => {
-            Sr(rr)
+          placeholderText: af("lobbyManage:findName"),
+          ariaLabel: af("lobbyManage:findName"),
+          onValueChange: ff => {
+            zf(ff)
           }
-        }), pr.length > 0 && (0, kr.jsx)("div", {
+        }), Jf.length > 0 && (0, Vf.jsx)("div", {
           className: "PlayerRows",
-          children: pr.map(((rr, Wr) => dr(rr, pr.length - Wr)))
-        }), !Nr && Wr.length > or && (0, kr.jsx)("div", {
+          children: Jf.map(((ff, tf) => Ef(ff, Jf.length - tf)))
+        }), !of && tf.length > If && (0, Vf.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, kr.jsx)(Ur.c, {
-            label: (0, kr.jsxs)(kr.Fragment, {
-              children: [Vr, " ", (0, kr.jsx)(Br.e, {
+          children: (0, Vf.jsx)(Cf.b, {
+            label: (0, Vf.jsxs)(Vf.Fragment, {
+              children: [Lf, " ", (0, Vf.jsx)(Xf.b, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              Xr(!0)
+              sf(!0)
             }
           })
         })]
       })
     }
 
-    function br(rr) {
+    function Pf(ff) {
       let {
-        value: Wr,
-        placeholder: or,
-        ariaLabel: xr,
-        maxLength: Vr,
-        wide: Zr = !1,
-        onSave: dr
-      } = rr;
-      const Rr = (0, mr.useRef)(null),
-        [gr, Xr] = (0, mr.useState)(0),
-        nr = (0, mr.useRef)(!0),
-        Er = (0, mr.useRef)(null),
-        Br = (0, mr.useRef)({
-          value: Wr,
-          onSave: dr
+        value: tf,
+        placeholder: If,
+        ariaLabel: ef,
+        maxLength: Lf,
+        wide: nf = !1,
+        onSave: Ef
+      } = ff;
+      const af = (0, bf.useRef)(null),
+        [df, sf] = (0, bf.useState)(0),
+        Df = (0, bf.useRef)(!0),
+        uf = (0, bf.useRef)(null),
+        Xf = (0, bf.useRef)({
+          value: tf,
+          onSave: Ef
         });
-      Br.current = {
-        value: Wr,
-        onSave: dr
+      Xf.current = {
+        value: tf,
+        onSave: Ef
       };
-      const Nr = () => {
-        const rr = Er.current;
-        Er.current = null, null !== rr && rr !== Br.current.value && Br.current.onSave(rr).then((() => {
-          nr.current && Xr((rr => rr + 1))
+      const of = () => {
+        const ff = uf.current;
+        uf.current = null, null !== ff && ff !== Xf.current.value && Xf.current.onSave(ff).then((() => {
+          Df.current && sf((ff => ff + 1))
         }))
       };
-      return (0, mr.useEffect)((() => {
-        null === Er.current && Rr.current && (Rr.current.value = Wr)
-      }), [Wr, gr]), (0, mr.useEffect)((() => () => {
-        nr.current = !1, Nr()
-      }), []), (0, kr.jsx)("div", {
-        className: Sr()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: Zr
+      return (0, bf.useEffect)((() => {
+        null === uf.current && af.current && (af.current.value = tf)
+      }), [tf, df]), (0, bf.useEffect)((() => () => {
+        Df.current = !1, of()
+      }), []), (0, Vf.jsx)("div", {
+        className: zf()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: nf
         }),
-        onBlur: Nr,
-        children: (0, kr.jsx)(Or.e, {
-          domRef: Rr,
-          defaultValue: Wr,
-          placeholderText: or,
-          ariaLabel: xr,
-          maxLength: Vr,
-          onValueChange: rr => {
-            Er.current = rr
+        onBlur: of,
+        children: (0, Vf.jsx)(Sf.d, {
+          domRef: af,
+          defaultValue: tf,
+          placeholderText: If,
+          ariaLabel: ef,
+          maxLength: Lf,
+          onValueChange: ff => {
+            uf.current = ff
           },
-          onEnter: Nr
+          onEnter: of
         })
       })
     }
-    const Gr = ["mod", "coOwner"],
-      tr = {
+    const yf = ["mod", "coOwner"],
+      mf = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function er(rr) {
-      var Wr, or, Vr;
+    function hf(ff) {
+      var tf, If, Lf;
       let {
-        name: Zr,
-        place: dr,
-        openedIn: Rr,
-        isYou: gr,
-        manage: nr,
-        hiddenNames: Sr,
-        zIndex: Nr
-      } = rr;
+        name: nf,
+        place: Ef,
+        openedIn: af,
+        isYou: df,
+        manage: Df,
+        hiddenNames: zf,
+        zIndex: of
+      } = ff;
       const {
-        t: Ur,
-        selectedLanguage: zr
-      } = (0, Er.v)(), [Dr, pr] = (0, mr.useState)(null), {
-        state: Cr
-      } = nr, wr = `player:${Zr}`, Or = (0, Lr.j)(dr, null !== Cr.gamemodes), cr = nr.statusOf(wr), br = nr.isPending(wr), er = Xr(), Ir = Date.now(), vr = rr => {
-        var Wr, or;
-        return null !== (Wr = null === (or = (rr => Cr.roles.find((Wr => Wr.role === rr)))(rr)) || void 0 === or ? void 0 : or.label) && void 0 !== Wr ? Wr : rr
-      }, Mr = rr => {
-        const Wr = tr[rr];
-        return void 0 === Wr ? void 0 : Ur(Wr)
-      }, Jr = "here" === dr.section || "away" === dr.section ? dr.player : null, qr = null !== (Wr = er.get("role")) && void 0 !== Wr ? Wr : null === Jr || void 0 === Jr ? void 0 : Jr.role, Hr = "here" === dr.section ? dr.player.id : null, {
-        playerSocialPreview: ur,
-        isFriend: Tr
-      } = null === Hr ? {
-        playerSocialPreview: (0, Fr.e)(Zr, null),
+        t: Cf,
+        selectedLanguage: wf
+      } = (0, uf.B)(), [Uf, Jf] = (0, bf.useState)(null), {
+        state: Bf
+      } = Df, Af = `player:${nf}`, Sf = (0, Tf.g)(Ef, null !== Bf.gamemodes), Rf = Df.statusOf(Af), Pf = Df.isPending(Af), hf = sf(), vf = Date.now(), Nf = ff => {
+        var tf, If;
+        return null !== (tf = null === (If = (ff => Bf.roles.find((tf => tf.role === ff)))(ff)) || void 0 === If ? void 0 : If.label) && void 0 !== tf ? tf : ff
+      }, Gf = ff => {
+        const tf = mf[ff];
+        return void 0 === tf ? void 0 : Cf(tf)
+      }, Zf = "here" === Ef.section || "away" === Ef.section ? Ef.player : null, xf = null !== (tf = hf.get("role")) && void 0 !== tf ? tf : null === Zf || void 0 === Zf ? void 0 : Zf.role, Mf = "here" === Ef.section ? Ef.player.id : null, {
+        playerSocialPreview: Wf,
+        isFriend: qf
+      } = null === Mf ? {
+        playerSocialPreview: (0, Kf.f)(nf, null),
         isFriend: !1
-      } : (0, Qr.g)(Hr, Zr), Yr = function() {
-        nr.send(...arguments)
-      }, sr = (rr, Wr) => {
-        er.hold("role", rr, nr.send({
+      } : (0, kf.l)(Mf, nf), gf = function() {
+        Df.send(...arguments)
+      }, pf = (ff, tf) => {
+        hf.hold("role", ff, Df.send({
           type: "setRole",
-          name: Zr,
-          role: rr
-        }, wr, Wr))
+          name: nf,
+          role: ff
+        }, Af, tf))
       };
-      let yr = null;
-      if ("ban" === (null === Dr || void 0 === Dr ? void 0 : Dr.kind)) yr = Ur("lobbyManageEntry:banConfirm", {
-        playerName: Zr
+      let Ff = null;
+      if ("ban" === (null === Uf || void 0 === Uf ? void 0 : Uf.kind)) Ff = Cf("lobbyManageEntry:banConfirm", {
+        playerName: nf
       });
-      else if ("role" === (null === Dr || void 0 === Dr ? void 0 : Dr.kind)) {
-        var ir;
-        yr = `${Ur("lobbyManage:roleConfirm",{playerName:Zr,role:vr(Dr.role)})} ${null!==(ir=Mr(Dr.role))&&void 0!==ir?ir:""}`
-      } else if (cr) yr = (0, kr.jsx)(hr, {
-        status: cr
+      else if ("role" === (null === Uf || void 0 === Uf ? void 0 : Uf.kind)) {
+        var Hf;
+        Ff = `${Cf("lobbyManage:roleConfirm",{playerName:nf,role:Nf(Uf.role)})} ${null!==(Hf=Gf(Uf.role))&&void 0!==Hf?Hf:""}`
+      } else if (Rf) Ff = (0, Vf.jsx)(jf, {
+        status: Rf
       });
-      else if (gr) yr = Ur("lobbyManage:you");
-      else if ("here" === dr.section) "none" === dr.player.role && Ir - dr.player.at < 6e5 && (yr = fr(Ur, zr.code, "lobbyManage:joinedAgo", dr.player.at, Ir));
-      else if ("away" === dr.section) {
-        if (dr.player.at > 0) {
-          const rr = "kicked" === dr.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          yr = fr(Ur, zr.code, rr, dr.player.at, Ir)
+      else if (df) Ff = Cf("lobbyManage:you");
+      else if ("here" === Ef.section) "none" === Ef.player.role && vf - Ef.player.at < 6e5 && (Ff = Yf(Cf, wf.code, "lobbyManage:joinedAgo", Ef.player.at, vf));
+      else if ("away" === Ef.section) {
+        if (Ef.player.at > 0) {
+          const ff = "kicked" === Ef.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          Ff = Yf(Cf, wf.code, ff, Ef.player.at, vf)
         }
-      } else "banned" === dr.section ? null !== dr.bannedAt && (yr = fr(Ur, zr.code, "lobbyManage:bannedAgo", dr.bannedAt, Ir)) : "banned" === Rr && (yr = Ur("lobbyManageEntry:unbanned"));
-      return (0, kr.jsx)("div", {
+      } else "banned" === Ef.section ? null !== Ef.bannedAt && (Ff = Yf(Cf, wf.code, "lobbyManage:bannedAgo", Ef.bannedAt, vf)) : "banned" === af && (Ff = Cf("lobbyManageEntry:unbanned"));
+      return (0, Vf.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": Zr,
-        children: (0, kr.jsxs)(lr.h, {
-          playerSocialPreview: ur,
-          isFriend: Tr,
-          status: yr,
-          opensProfileCard: !gr && (0, Qr.i)(!0, Zr, Sr),
-          zIndex: Nr,
-          children: [null !== Dr && (0, kr.jsxs)("div", {
+        "data-lobby-manage-row": nf,
+        children: (0, Vf.jsxs)(Of.e, {
+          playerSocialPreview: Wf,
+          isFriend: qf,
+          status: Ff,
+          opensProfileCard: !df && (0, kf.m)(!0, nf, zf),
+          zIndex: of,
+          children: [null !== Uf && (0, Vf.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === Dr.kind && (0, kr.jsxs)(Kr.T, {
+            children: ["ban" === Uf.kind && (0, Vf.jsxs)(rf.V, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                pr(null), Yr({
+                Jf(null), gf({
                   type: "ban",
-                  name: Zr
-                }, wr)
+                  name: nf
+                }, Af)
               },
-              children: [(0, kr.jsx)(Br.e, {
+              children: [(0, Vf.jsx)(Xf.b, {
                 name: "gavel"
-              }), (0, kr.jsx)("span", {
+              }), (0, Vf.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: Ur("lobbyManageEntry:ban")
+                children: Cf("lobbyManageEntry:ban")
               })]
-            }), "role" === Dr.kind && (0, kr.jsx)(Kr.e, {
+            }), "role" === Uf.kind && (0, Vf.jsx)(rf.i, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: Dr.role
+                value: Uf.role
               },
               onClick: () => {
-                pr(null), sr(Dr.role)
+                Jf(null), pf(Uf.role)
               },
-              children: Ur("lobbyManage:makeRole", {
-                role: vr(Dr.role)
+              children: Cf("lobbyManage:makeRole", {
+                role: Nf(Uf.role)
               })
-            }), (0, kr.jsx)(Kr.g, {
+            }), (0, Vf.jsx)(rf.k, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                pr(null)
+                Jf(null)
               },
-              children: Ur("general:cancel")
+              children: Cf("general:cancel")
             })]
-          }), null === Dr && (0, kr.jsxs)(kr.Fragment, {
-            children: [(0, kr.jsxs)("div", {
+          }), null === Uf && (0, Vf.jsxs)(Vf.Fragment, {
+            children: [(0, Vf.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [Or.gamemode && null !== Jr && (0, kr.jsx)(ar.e, {
-                options: (null !== (or = Cr.gamemodes) && void 0 !== or ? or : []).map((rr => ({
-                  value: rr.value,
-                  label: Ar(Ur, rr.label, Sr)
+              children: [Sf.gamemode && null !== Zf && (0, Vf.jsx)(lf.d, {
+                options: (null !== (If = Bf.gamemodes) && void 0 !== If ? If : []).map((ff => ({
+                  value: ff.value,
+                  label: Qf(Cf, ff.label, zf)
                 }))),
-                value: null !== (Vr = er.get("gamemode")) && void 0 !== Vr ? Vr : Jr.gamemode,
-                disabled: br,
+                value: null !== (Lf = hf.get("gamemode")) && void 0 !== Lf ? Lf : Zf.gamemode,
+                disabled: Pf,
                 revealOnOpen: !0,
-                onChange: rr => {
-                  (0, xr.reportAnalyticsClick)({
+                onChange: ff => {
+                  (0, ef.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: rr.value
-                  }), er.hold("gamemode", rr.value, nr.send({
+                    value: ff.value
+                  }), hf.hold("gamemode", ff.value, Df.send({
                     type: "setGamemode",
-                    name: Zr,
-                    gamemode: rr.value
-                  }, wr))
+                    name: nf,
+                    gamemode: ff.value
+                  }, Af))
                 }
-              }), Or.roles.length > 0 && null !== Jr && (0, kr.jsx)(ar.e, {
-                options: [...Cr.roles].reverse().filter((rr => Or.roles.includes(rr.role))).map((rr => ({
-                  value: rr.role,
-                  label: rr.label
+              }), Sf.roles.length > 0 && null !== Zf && (0, Vf.jsx)(lf.d, {
+                options: [...Bf.roles].reverse().filter((ff => Sf.roles.includes(ff.role))).map((ff => ({
+                  value: ff.role,
+                  label: ff.label
                 }))),
-                value: "none" === qr ? void 0 : qr,
-                placeholder: Ur("lobbyManageEntry:giveRole"),
-                disabled: br,
+                value: "none" === xf ? void 0 : xf,
+                placeholder: Cf("lobbyManageEntry:giveRole"),
+                disabled: Pf,
                 revealOnOpen: !0,
-                onChange: rr => {
-                  var Wr;
-                  (Wr = rr.value) !== (null === Jr || void 0 === Jr ? void 0 : Jr.role) && (Gr.includes(Wr) ? pr({
+                onChange: ff => {
+                  var tf;
+                  (tf = ff.value) !== (null === Zf || void 0 === Zf ? void 0 : Zf.role) && (yf.includes(tf) ? Jf({
                     kind: "role",
-                    role: Wr
-                  }) : ((0, xr.reportAnalyticsClick)({
+                    role: tf
+                  }) : ((0, ef.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: Wr
-                  }), sr(Wr, Mr(Wr))))
+                    value: tf
+                  }), pf(tf, Gf(tf))))
                 }
-              }), null !== Or.fixedRole && (0, kr.jsx)("div", {
+              }), null !== Sf.fixedRole && (0, Vf.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: vr(Or.fixedRole)
+                children: Nf(Sf.fixedRole)
               })]
-            }), (0, kr.jsxs)("div", {
+            }), (0, Vf.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [Or.kick && (0, kr.jsxs)(Kr.g, {
+              children: [Sf.kick && (0, Vf.jsxs)(rf.k, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Ur("lobbyManageEntry:kick")} ${Zr}`,
-                disabled: br,
+                ariaLabel: `${Cf("lobbyManageEntry:kick")} ${nf}`,
+                disabled: Pf,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  Yr({
+                  gf({
                     type: "kick",
-                    name: Zr
-                  }, wr)
+                    name: nf
+                  }, Af)
                 },
-                children: [(0, kr.jsx)(Br.e, {
+                children: [(0, Vf.jsx)(Xf.b, {
                   name: "person-falling-burst"
-                }), (0, kr.jsx)("span", {
+                }), (0, Vf.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Ur("lobbyManageEntry:kick")
+                  children: Cf("lobbyManageEntry:kick")
                 })]
-              }), Or.ban && (0, kr.jsxs)(Kr.X, {
+              }), Sf.ban && (0, Vf.jsxs)(rf.X, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${Ur("lobbyManageEntry:ban")} ${Zr}`,
-                disabled: br,
+                ariaLabel: `${Cf("lobbyManageEntry:ban")} ${nf}`,
+                disabled: Pf,
                 padDestructive: !0,
                 onClick: () => {
-                  pr({
+                  Jf({
                     kind: "ban"
                   })
                 },
-                children: [(0, kr.jsx)(Br.e, {
+                children: [(0, Vf.jsx)(Xf.b, {
                   name: "gavel"
-                }), (0, kr.jsx)("span", {
+                }), (0, Vf.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Ur("lobbyManageEntry:ban")
+                  children: Cf("lobbyManageEntry:ban")
                 })]
-              }), Or.unban && (0, kr.jsxs)(Kr.g, {
+              }), Sf.unban && (0, Vf.jsxs)(rf.k, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Ur("lobbyManageEntry:unban")} ${Zr}`,
-                disabled: br,
+                ariaLabel: `${Cf("lobbyManageEntry:unban")} ${nf}`,
+                disabled: Pf,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  Yr({
+                  gf({
                     type: "unban",
-                    name: Zr
-                  }, wr)
+                    name: nf
+                  }, Af)
                 },
-                children: [(0, kr.jsx)(Br.e, {
+                children: [(0, Vf.jsx)(Xf.b, {
                   name: "user-unlock"
-                }), (0, kr.jsx)("span", {
+                }), (0, Vf.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: Ur("lobbyManageEntry:unban")
+                  children: Cf("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -383,771 +383,771 @@ export const modules = {
       })
     }
 
-    function Ir(rr) {
-      var Wr, or, xr, Vr;
+    function vf(ff) {
+      var tf, If, ef, Lf;
       let {
-        manage: Zr,
-        focusRequest: dr,
-        onFocused: Rr
-      } = rr;
+        manage: nf,
+        focusRequest: Ef,
+        onFocused: af
+      } = ff;
       const {
-        t: gr
-      } = (0, Er.v)(), Xr = (0, pr.j)("players"), nr = (0, pr.j)("hiddenPlayerNames"), Sr = (0, mr.useRef)(null), {
-        state: Nr
-      } = Zr, zr = null === Xr.localId ? null : null !== (Wr = null === (or = Xr.byId[Xr.localId]) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : null, [Dr] = (0, mr.useState)((() => (0, Lr.u)(Nr, zr))), lr = (0, Lr.n)(Dr, Nr, zr), [Qr, Fr] = (0, mr.useState)(!1), ar = (0, Lr.h)(Nr, zr), Cr = Zr.statusOf("kickAll");
-      (0, mr.useEffect)((() => {
-        var rr, Wr;
-        if (null === dr) return;
-        const or = null === (rr = Sr.current) || void 0 === rr ? void 0 : rr.querySelector(`[data-lobby-manage-row="${CSS.escape(dr.name)}"]`);
-        null === or || void 0 === or || or.scrollIntoView({
+        t: df
+      } = (0, uf.B)(), sf = (0, Jf.i)("players"), Df = (0, Jf.i)("hiddenPlayerNames"), zf = (0, bf.useRef)(null), {
+        state: of
+      } = nf, wf = null === sf.localId ? null : null !== (tf = null === (If = sf.byId[sf.localId]) || void 0 === If ? void 0 : If.name) && void 0 !== tf ? tf : null, [Uf] = (0, bf.useState)((() => (0, Tf.s)(of, wf))), Of = (0, Tf.l)(Uf, of, wf), [kf, Kf] = (0, bf.useState)(!1), lf = (0, Tf.e)(of, wf), Bf = nf.statusOf("kickAll");
+      (0, bf.useEffect)((() => {
+        var ff, tf;
+        if (null === Ef) return;
+        const If = null === (ff = zf.current) || void 0 === ff ? void 0 : ff.querySelector(`[data-lobby-manage-row="${CSS.escape(Ef.name)}"]`);
+        null === If || void 0 === If || If.scrollIntoView({
           block: "center"
-        }), null === or || void 0 === or || null === (Wr = or.querySelector(".ProfilePreview")) || void 0 === Wr || Wr.focus({
+        }), null === If || void 0 === If || null === (tf = If.querySelector(".ProfilePreview")) || void 0 === tf || tf.focus({
           preventScroll: !0
-        }), Rr(dr.seq)
-      }), [null === dr || void 0 === dr ? void 0 : dr.seq]);
-      const Ar = rr => (Wr, or) => (0, kr.jsx)(er, {
-        name: Wr,
-        place: (0, Lr.e)(Nr, Wr),
-        openedIn: rr,
-        isYou: Wr === zr,
-        manage: Zr,
-        hiddenNames: nr,
-        zIndex: or
-      }, Wr);
-      return (0, kr.jsxs)("div", {
-        ref: Sr,
+        }), af(Ef.seq)
+      }), [null === Ef || void 0 === Ef ? void 0 : Ef.seq]);
+      const Qf = ff => (tf, If) => (0, Vf.jsx)(hf, {
+        name: tf,
+        place: (0, Tf.c)(of, tf),
+        openedIn: ff,
+        isYou: tf === wf,
+        manage: nf,
+        hiddenNames: Df,
+        zIndex: If
+      }, tf);
+      return (0, Vf.jsxs)("div", {
+        ref: zf,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [lr.here.length > 0 && (0, kr.jsxs)("div", {
+        children: [Of.here.length > 0 && (0, Vf.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, kr.jsxs)("div", {
+          children: [(0, Vf.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, kr.jsx)(Ur.c, {
-              label: gr("lobbyManage:here"),
-              meta: Nr.here.length
-            }), ar >= Lr.q && !Qr && (0, kr.jsxs)(Kr.X, {
+            children: [(0, Vf.jsx)(Cf.b, {
+              label: df("lobbyManage:here"),
+              meta: of.here.length
+            }), lf >= Tf.p && !kf && (0, Vf.jsxs)(rf.X, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: Zr.isPending("kickAll"),
+              disabled: nf.isPending("kickAll"),
               onClick: () => {
-                Fr(!0)
+                Kf(!0)
               },
-              children: [(0, kr.jsx)(Br.e, {
+              children: [(0, Vf.jsx)(Xf.b, {
                 name: "person-falling-burst"
-              }), " ", gr("lobbyManage:kickAll")]
+              }), " ", df("lobbyManage:kickAll")]
             })]
-          }), Qr && ar >= Lr.q && (0, kr.jsxs)("div", {
+          }), kf && lf >= Tf.p && (0, Vf.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, kr.jsx)("span", {
+            children: [(0, Vf.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: gr("lobbyManage:kickAllConfirm", {
-                count: ar
+              children: df("lobbyManage:kickAllConfirm", {
+                count: lf
               })
-            }), (0, kr.jsxs)("div", {
+            }), (0, Vf.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, kr.jsx)(Kr.T, {
+              children: [(0, Vf.jsx)(rf.V, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  Fr(!1), Zr.send({
+                  Kf(!1), nf.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: gr("lobbyManage:kickAll")
-              }), (0, kr.jsx)(Kr.g, {
+                children: df("lobbyManage:kickAll")
+              }), (0, Vf.jsx)(rf.k, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  Fr(!1)
+                  Kf(!1)
                 },
-                children: gr("general:cancel")
+                children: df("general:cancel")
               })]
             })]
-          }), Cr && (0, kr.jsx)("div", {
+          }), Bf && (0, Vf.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, kr.jsx)(hr, {
-              status: Cr
+            children: (0, Vf.jsx)(jf, {
+              status: Bf
             })
-          }), (0, kr.jsx)(cr, {
-            names: lr.here,
-            cap: lr.here.length,
+          }), (0, Vf.jsx)(Rf, {
+            names: Of.here,
+            cap: Of.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: Ar("here")
+            renderRow: Qf("here")
           })]
-        }), lr.away.length > 0 && (0, kr.jsxs)("div", {
+        }), Of.away.length > 0 && (0, Vf.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, kr.jsx)(Ur.c, {
-            label: gr("lobbyManage:notHere"),
-            meta: lr.away.length
-          }), (0, kr.jsx)(cr, {
-            names: lr.away,
+          children: [(0, Vf.jsx)(Cf.b, {
+            label: df("lobbyManage:notHere"),
+            meta: Of.away.length
+          }), (0, Vf.jsx)(Rf, {
+            names: Of.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: gr("lobbyManage:allCount", {
-              count: lr.away.length
+            moreLabel: df("lobbyManage:allCount", {
+              count: Of.away.length
             }),
-            reveal: null !== (xr = null === dr || void 0 === dr ? void 0 : dr.name) && void 0 !== xr ? xr : null,
-            renderRow: Ar("away")
+            reveal: null !== (ef = null === Ef || void 0 === Ef ? void 0 : Ef.name) && void 0 !== ef ? ef : null,
+            renderRow: Qf("away")
           })]
-        }), lr.banned.length > 0 && (0, kr.jsxs)("div", {
+        }), Of.banned.length > 0 && (0, Vf.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, kr.jsx)(Ur.c, {
-            label: gr("lobbyManage:banned"),
-            meta: lr.banned.length
-          }), (0, kr.jsx)(cr, {
-            names: lr.banned,
+          children: [(0, Vf.jsx)(Cf.b, {
+            label: df("lobbyManage:banned"),
+            meta: Of.banned.length
+          }), (0, Vf.jsx)(Rf, {
+            names: Of.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: gr("lobbyManage:allCount", {
-              count: lr.banned.length
+            moreLabel: df("lobbyManage:allCount", {
+              count: Of.banned.length
             }),
-            reveal: null !== (Vr = null === dr || void 0 === dr ? void 0 : dr.name) && void 0 !== Vr ? Vr : null,
-            renderRow: Ar("banned")
+            reveal: null !== (Lf = null === Ef || void 0 === Ef ? void 0 : Ef.name) && void 0 !== Lf ? Lf : null,
+            renderRow: Qf("banned")
           })]
         })]
       })
     }
-    var vr = or(6364),
-      Mr = or(1928),
-      Jr = or(40553),
-      qr = or(40574),
-      Hr = or(40566),
-      ur = or(40559),
-      Tr = or(2694),
-      Yr = or(40589),
-      sr = or(40593);
+    var Nf = If(6368),
+      Gf = If(1987),
+      Zf = If(40565),
+      xf = If(40583),
+      Mf = If(40575),
+      Wf = If(40573),
+      qf = If(2791),
+      gf = If(40597),
+      pf = If(40601);
 
-    function yr(rr) {
-      const Wr = new Set;
-      for (const or of rr) Wr.add(or.toLowerCase());
-      return Wr
+    function Ff(ff) {
+      const tf = new Set;
+      for (const If of ff) tf.add(If.toLowerCase());
+      return tf
     }
 
-    function ir(rr) {
-      var Wr, or;
+    function Hf(ff) {
+      var tf, If;
       let {
-        state: xr,
-        lobbyName: Vr,
-        listed: Zr,
-        isListed: dr,
-        hK: Rr,
-        mw: gr,
-        statusOf: Xr
-      } = rr;
+        state: ef,
+        lobbyName: Lf,
+        listed: nf,
+        isListed: Ef,
+        aU: af,
+        aK: df,
+        statusOf: sf
+      } = ff;
       const {
-        t: nr,
-        selectedLanguage: Sr
-      } = (0, Er.v)(), Br = (0, Mr.k)(), Nr = (0, pr.j)("players"), zr = null === Nr.localId ? null : null !== (Wr = null === (or = Nr.byId[Nr.localId]) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : null, Dr = (0, mr.useMemo)((() => (0, ur.h)(Br.friends, Vr, xr.here.map((rr => rr.name)))), [Br.friends, Vr, xr.here]), Kr = new Map(Dr.map((rr => [rr.friend.name.toLowerCase(), rr]))), Lr = function(rr) {
+        t: Df,
+        selectedLanguage: zf
+      } = (0, uf.B)(), Xf = (0, Gf.i)(), of = (0, Jf.i)("players"), wf = null === of.localId ? null : null !== (tf = null === (If = of.byId[of.localId]) || void 0 === If ? void 0 : If.name) && void 0 !== tf ? tf : null, Uf = (0, bf.useMemo)((() => (0, Wf.j)(Xf.friends, Lf, ef.here.map((ff => ff.name)))), [Xf.friends, Lf, ef.here]), rf = new Map(Uf.map((ff => [ff.friend.name.toLowerCase(), ff]))), Tf = function(ff) {
         let {
-          refused: Wr,
-          listed: or,
-          here: mr,
-          friends: xr,
-          excluded: Vr
-        } = rr;
-        const Zr = yr(Vr),
-          dr = rr => rr.filter((rr => {
-            const Wr = rr.toLowerCase();
-            return !Zr.has(Wr) && (Zr.add(Wr), !0)
+          refused: tf,
+          listed: If,
+          here: bf,
+          friends: ef,
+          excluded: Lf
+        } = ff;
+        const nf = Ff(Lf),
+          Ef = ff => ff.filter((ff => {
+            const tf = ff.toLowerCase();
+            return !nf.has(tf) && (nf.add(tf), !0)
           }));
         return {
           added: [],
-          refused: dr(Wr),
-          listed: dr(or),
-          suggested: dr([...mr, ...xr])
+          refused: Ef(tf),
+          listed: Ef(If),
+          suggested: Ef([...bf, ...ef])
         }
       }({
-        refused: xr.refused.map((rr => rr.name)),
-        listed: Zr,
-        here: xr.here.map((rr => rr.name)),
-        friends: Dr.flatMap((rr => "here" === rr.place ? [] : [rr.friend.name])),
-        excluded: [...null === zr ? [] : [zr], ...[...xr.here, ...xr.away].flatMap((rr => "none" === rr.role || (0, ur.k)(Zr, rr.name) ? [] : [rr.name]))]
-      }), [lr] = (0, mr.useState)(Lr), [ar, Cr] = (0, mr.useState)([]), Ar = function(rr, Wr, or) {
-        const mr = yr(or),
-          xr = yr([...or, ...rr.refused, ...rr.listed, ...rr.suggested]),
-          Vr = or => [...rr[or].filter((rr => !mr.has(rr.toLowerCase()))), ...Wr[or].filter((rr => {
-            const Wr = rr.toLowerCase();
-            return !xr.has(Wr) && (xr.add(Wr), !0)
+        refused: ef.refused.map((ff => ff.name)),
+        listed: nf,
+        here: ef.here.map((ff => ff.name)),
+        friends: Uf.flatMap((ff => "here" === ff.place ? [] : [ff.friend.name])),
+        excluded: [...null === wf ? [] : [wf], ...[...ef.here, ...ef.away].flatMap((ff => "none" === ff.role || (0, Wf.n)(nf, ff.name) ? [] : [ff.name]))]
+      }), [Of] = (0, bf.useState)(Tf), [lf, Bf] = (0, bf.useState)([]), Qf = function(ff, tf, If) {
+        const bf = Ff(If),
+          ef = Ff([...If, ...ff.refused, ...ff.listed, ...ff.suggested]),
+          Lf = If => [...ff[If].filter((ff => !bf.has(ff.toLowerCase()))), ...tf[If].filter((ff => {
+            const tf = ff.toLowerCase();
+            return !ef.has(tf) && (ef.add(tf), !0)
           }))];
         return {
-          added: [...or],
-          refused: Vr("refused"),
-          listed: Vr("listed"),
-          suggested: Vr("suggested")
+          added: [...If],
+          refused: Lf("refused"),
+          listed: Lf("listed"),
+          suggested: Lf("suggested")
         }
-      }(lr, Lr, ar), wr = (rr, Wr) => {
-        var or, mr;
-        const Vr = rr.toLowerCase(),
-          Zr = Kr.get(Vr),
-          gr = xr.here.find((rr => rr.name.toLowerCase() === Vr)),
-          Er = xr.refused.find((rr => rr.name.toLowerCase() === Vr)),
-          Br = null !== (or = null === Xr || void 0 === Xr ? void 0 : Xr(rr)) && void 0 !== or ? or : null;
-        let Nr = null;
-        Br ? Nr = (0, kr.jsx)(hr, {
-          status: Br
-        }) : Er ? Nr = fr(nr, Sr.code, "lobbyManage:triedToJoinAgo", Er.at, Date.now()) : Zr && gr ? Nr = nr("lobbyManage:friendHere") : Zr ? Nr = "online" === Zr.place ? nr("lobbyManage:friendOnline") : nr("lobbyManage:friend") : gr && (Nr = nr("lobbyManage:hereStatus"));
-        let Ur = null !== (mr = null === Zr || void 0 === Zr ? void 0 : Zr.friend) && void 0 !== mr ? mr : (0, Fr.e)(rr, null);
-        return !Zr && null !== gr && void 0 !== gr && gr.id && (Ur = (0, Qr.g)(gr.id, gr.name).playerSocialPreview), (0, kr.jsx)(Yr.b, {
-          playerSocialPreview: Ur,
-          isFriend: void 0 !== Zr,
+      }(Of, Tf, lf), Af = (ff, tf) => {
+        var If, bf;
+        const Lf = ff.toLowerCase(),
+          nf = rf.get(Lf),
+          df = ef.here.find((ff => ff.name.toLowerCase() === Lf)),
+          uf = ef.refused.find((ff => ff.name.toLowerCase() === Lf)),
+          Xf = null !== (If = null === sf || void 0 === sf ? void 0 : sf(ff)) && void 0 !== If ? If : null;
+        let of = null;
+        Xf ? of = (0, Vf.jsx)(jf, {
+          status: Xf
+        }) : uf ? of = Yf(Df, zf.code, "lobbyManage:triedToJoinAgo", uf.at, Date.now()) : nf && df ? of = Df("lobbyManage:friendHere") : nf ? of = "online" === nf.place ? Df("lobbyManage:friendOnline") : Df("lobbyManage:friend") : df && (of = Df("lobbyManage:hereStatus"));
+        let Cf = null !== (bf = null === nf || void 0 === nf ? void 0 : nf.friend) && void 0 !== bf ? bf : (0, Kf.f)(ff, null);
+        return !nf && null !== df && void 0 !== df && df.id && (Cf = (0, kf.l)(df.id, df.name).playerSocialPreview), (0, Vf.jsx)(gf.d, {
+          playerSocialPreview: Cf,
+          isFriend: void 0 !== nf,
           hideFriendBadge: !0,
-          status: Nr,
-          zIndex: Wr,
-          yn: {
-            on: dr(rr),
-            onChange: Wr => {
-              Rr(rr, Wr)
+          status: of,
+          zIndex: tf,
+          tD: {
+            on: Ef(ff),
+            onChange: tf => {
+              af(ff, tf)
             }
           }
-        }, Vr)
-      }, Or = [...Ar.added, ...Ar.refused];
-      return (0, kr.jsxs)("div", {
+        }, Lf)
+      }, Sf = [...Qf.added, ...Qf.refused];
+      return (0, Vf.jsxs)("div", {
         className: "LobbyManageBox",
-        children: [(0, kr.jsx)(Ur.c, {
-          label: nr("worldSocial:whitelist"),
-          meta: Zr.length
-        }), (0, kr.jsx)(sr.c, {
-          label: nr("lobbyManage:add"),
+        children: [(0, Vf.jsx)(Cf.b, {
+          label: Df("worldSocial:whitelist"),
+          meta: nf.length
+        }), (0, Vf.jsx)(pf.e, {
+          label: Df("lobbyManage:add"),
           icon: "user-check",
-          placeholder: nr("socialBar:enterPlayerName"),
-          onSubmit: async rr => {
-            const Wr = await gr(rr);
-            return Wr.ok && Cr((Wr => [rr, ...Wr])), Wr
+          placeholder: Df("socialBar:enterPlayerName"),
+          onSubmit: async ff => {
+            const tf = await df(ff);
+            return tf.ok && Bf((tf => [ff, ...tf])), tf
           }
-        }), Or.length > 0 && (0, kr.jsx)("div", {
+        }), Sf.length > 0 && (0, Vf.jsx)("div", {
           className: "PlayerRows",
-          children: Or.map(((rr, Wr) => wr(rr, Or.length - Wr)))
-        }), (0, kr.jsx)(cr, {
-          names: Ar.listed,
+          children: Sf.map(((ff, tf) => Af(ff, Sf.length - tf)))
+        }), (0, Vf.jsx)(Rf, {
+          names: Qf.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: nr("lobbyManage:allOnWhitelist", {
-            count: Ar.listed.length
+          moreLabel: Df("lobbyManage:allOnWhitelist", {
+            count: Qf.listed.length
           }),
-          renderRow: wr
-        }), (0, kr.jsx)(cr, {
-          names: Ar.suggested,
+          renderRow: Af
+        }), (0, Vf.jsx)(Rf, {
+          names: Qf.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: nr("lobbyManage:allCount", {
-            count: Ar.suggested.length
+          moreLabel: Df("lobbyManage:allCount", {
+            count: Qf.suggested.length
           }),
-          renderRow: wr
+          renderRow: Af
         })]
       })
     }
 
-    function Pr(rr) {
+    function ft(ff) {
       let {
-        manage: Wr,
-        listing: or
-      } = rr;
+        manage: tf,
+        listing: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Er.v)(), Vr = (rr, or) => ((0, xr.reportAnalyticsClick)({
+        t: bf
+      } = (0, uf.B)(), Lf = (ff, If) => ((0, ef.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: rr
-      }), Wr.send({
+        value: ff
+      }), tf.send({
         type: "setListing",
-        field: rr,
-        value: or
-      }, `listing:${rr}`)), Zr = rr => {
-        const or = Wr.statusOf(`listing:${rr}`);
-        return or && !or.ok && (0, kr.jsx)("div", {
+        field: ff,
+        value: If
+      }, `listing:${ff}`)), nf = ff => {
+        const If = tf.statusOf(`listing:${ff}`);
+        return If && !If.ok && (0, Vf.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, kr.jsx)(hr, {
-            status: or
+          children: (0, Vf.jsx)(jf, {
+            status: If
           })
         })
       };
-      return (0, kr.jsxs)("div", {
+      return (0, Vf.jsxs)("div", {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, kr.jsx)(Ur.c, {
-          label: mr("lobbyManage:inWorldsList")
-        }), (0, kr.jsxs)("div", {
+        children: [(0, Vf.jsx)(Cf.b, {
+          label: bf("lobbyManage:inWorldsList")
+        }), (0, Vf.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)("div", {
             className: "SliderText",
-            children: mr("lobbyManage:description")
-          }), (0, kr.jsx)(br, {
-            value: or.description,
-            ariaLabel: mr("lobbyManage:description"),
+            children: bf("lobbyManage:description")
+          }), (0, Vf.jsx)(Pf, {
+            value: If.description,
+            ariaLabel: bf("lobbyManage:description"),
             wide: !0,
-            onSave: rr => Vr("description", rr)
+            onSave: ff => Lf("description", ff)
           })]
-        }), Zr("description"), (0, kr.jsxs)("div", {
+        }), nf("description"), (0, Vf.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)("div", {
             className: "SliderText",
-            children: mr("lobbyManage:emojis")
-          }), (0, kr.jsx)(br, {
-            value: or.emojis,
-            ariaLabel: mr("lobbyManage:emojis"),
-            onSave: rr => Vr("emojis", rr)
+            children: bf("lobbyManage:emojis")
+          }), (0, Vf.jsx)(Pf, {
+            value: If.emojis,
+            ariaLabel: bf("lobbyManage:emojis"),
+            onSave: ff => Lf("emojis", ff)
           })]
-        }), Zr("emojis"), (0, kr.jsxs)("div", {
+        }), nf("emojis"), (0, Vf.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)("div", {
             className: "SliderText",
-            children: mr("lobbyManage:colour")
-          }), (0, kr.jsx)(jr, {
-            value: or.colour,
-            ariaLabel: mr("lobbyManage:colour"),
-            onSave: rr => {
-              Vr("colour", rr)
+            children: bf("lobbyManage:colour")
+          }), (0, Vf.jsx)(tt, {
+            value: If.colour,
+            ariaLabel: bf("lobbyManage:colour"),
+            onSave: ff => {
+              Lf("colour", ff)
             }
           })]
-        }), Zr("colour")]
+        }), nf("colour")]
       })
     }
 
-    function jr(rr) {
+    function tt(ff) {
       let {
-        value: Wr,
-        ariaLabel: or,
-        onSave: xr
-      } = rr;
-      const Vr = (0, mr.useRef)(null),
-        Zr = (0, mr.useRef)({
-          value: Wr,
-          onSave: xr
+        value: tf,
+        ariaLabel: If,
+        onSave: ef
+      } = ff;
+      const Lf = (0, bf.useRef)(null),
+        nf = (0, bf.useRef)({
+          value: tf,
+          onSave: ef
         });
-      Zr.current = {
-        value: Wr,
-        onSave: xr
+      nf.current = {
+        value: tf,
+        onSave: ef
       };
-      const dr = (0, mr.useRef)(null),
-        Rr = (0, mr.useRef)(!1),
-        gr = rr => {
-          Rr.current && rr.value !== Zr.current.value && rr.value !== dr.current && (dr.current = rr.value, Zr.current.onSave(rr.value))
+      const Ef = (0, bf.useRef)(null),
+        af = (0, bf.useRef)(!1),
+        df = ff => {
+          af.current && ff.value !== nf.current.value && ff.value !== Ef.current && (Ef.current = ff.value, nf.current.onSave(ff.value))
         };
-      return (0, mr.useEffect)((() => {
-        Vr.current && document.activeElement !== Vr.current && (Vr.current.value = Wr)
-      }), [Wr]), (0, mr.useEffect)((() => {
-        const rr = Vr.current,
-          Wr = () => {
-            gr(rr)
+      return (0, bf.useEffect)((() => {
+        Lf.current && document.activeElement !== Lf.current && (Lf.current.value = tf)
+      }), [tf]), (0, bf.useEffect)((() => {
+        const ff = Lf.current,
+          tf = () => {
+            df(ff)
           };
-        return rr.addEventListener("change", Wr), () => {
-          rr.removeEventListener("change", Wr), gr(rr)
+        return ff.addEventListener("change", tf), () => {
+          ff.removeEventListener("change", tf), df(ff)
         }
-      }), []), (0, kr.jsx)("input", {
-        ref: Vr,
+      }), []), (0, Vf.jsx)("input", {
+        ref: Lf,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: Wr,
-        "aria-label": or,
+        defaultValue: tf,
+        "aria-label": If,
         onInput: () => {
-          Rr.current = !0
+          af.current = !0
         },
-        onBlur: rr => {
-          gr(rr.currentTarget)
+        onBlur: ff => {
+          df(ff.currentTarget)
         }
       })
     }
 
-    function rW(rr) {
+    function It(ff) {
       let {
-        manage: Wr
-      } = rr;
+        manage: tf
+      } = ff;
       const {
-        lobbyName: or,
-        shownLobbyName: mr
-      } = (0, pr.j)("connectedGame");
-      return Wr.state.you.canSetVisibility && null !== or ? (0, kr.jsx)(oW, {
-        manage: Wr,
-        lobbyName: or,
-        worldCode: null !== mr && void 0 !== mr ? mr : or
-      }, or) : (0, kr.jsx)(mW, {
-        manage: Wr,
-        lobbyName: null !== or && void 0 !== or ? or : ""
+        lobbyName: If,
+        shownLobbyName: bf
+      } = (0, Jf.i)("connectedGame");
+      return tf.state.you.canSetVisibility && null !== If ? (0, Vf.jsx)(et, {
+        manage: tf,
+        lobbyName: If,
+        worldCode: null !== bf && void 0 !== bf ? bf : If
+      }, If) : (0, Vf.jsx)(Lt, {
+        manage: tf,
+        lobbyName: null !== If && void 0 !== If ? If : ""
       })
     }
 
-    function WW(rr) {
-      return rr.map((rr => rr.toLowerCase())).sort().join(",")
+    function bt(ff) {
+      return ff.map((ff => ff.toLowerCase())).sort().join(",")
     }
 
-    function oW(rr) {
-      var Wr;
+    function et(ff) {
+      var tf;
       let {
-        manage: or,
-        lobbyName: Vr,
-        worldCode: Zr
-      } = rr;
+        manage: If,
+        lobbyName: Lf,
+        worldCode: nf
+      } = ff;
       const {
-        t: dr
-      } = (0, Er.v)(), {
-        settings: Rr,
-        loading: gr,
-        change: Xr,
-        retry: nr,
-        refresh: Sr
-      } = (0, Jr.f)(Vr), Br = (0, Mr.k)(), {
-        state: zr
-      } = or, Dr = (0, mr.useRef)(Rr);
-      Dr.current = Rr;
-      const pr = WW(null !== (Wr = zr.whitelist) && void 0 !== Wr ? Wr : []),
-        Lr = null !== zr.whitelist;
-      (0, mr.useEffect)((() => {
-        const rr = Dr.current;
-        null !== rr && (rr.visibility !== zr.visibility || Lr && WW(rr.whitelist) !== pr) && Sr()
-      }), [zr.visibility, pr, Lr, Sr]);
-      const lr = async (rr, Wr) => {
-        let or = null;
-        return await Xr(rr, Wr, {
+        t: Ef
+      } = (0, uf.B)(), {
+        settings: af,
+        loading: df,
+        change: sf,
+        retry: Df,
+        refresh: zf
+      } = (0, Zf.g)(Lf), Xf = (0, Gf.i)(), {
+        state: wf
+      } = If, Uf = (0, bf.useRef)(af);
+      Uf.current = af;
+      const Jf = bt(null !== (tf = wf.whitelist) && void 0 !== tf ? tf : []),
+        Tf = null !== wf.whitelist;
+      (0, bf.useEffect)((() => {
+        const ff = Uf.current;
+        null !== ff && (ff.visibility !== wf.visibility || Tf && bt(ff.whitelist) !== Jf) && zf()
+      }), [wf.visibility, Jf, Tf, zf]);
+      const Of = async (ff, tf) => {
+        let If = null;
+        return await sf(ff, tf, {
           quiet: !0,
-          onAnswer: rr => {
-            or = rr
+          onAnswer: ff => {
+            If = ff
           }
-        }), or
-      }, Qr = (rr, Wr) => {
-        null !== Wr && "error" in Wr && or.showStatus(rr, {
+        }), If
+      }, kf = (ff, tf) => {
+        null !== tf && "error" in tf && If.showStatus(ff, {
           ok: !1,
-          text: [dr(Wr.error)]
+          text: [Ef(tf.error)]
         })
-      }, Fr = async rr => {
-        if (null === Rr || rr === Rr.visibility) return;
-        (0, xr.reportAnalyticsClick)({
+      }, Kf = async ff => {
+        if (null === af || ff === af.visibility) return;
+        (0, ef.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: rr
+          value: ff
         });
-        const Wr = "whitelist" === rr ? (0, ur.f)((0, ur.h)(Br.friends, Vr, zr.here.map((rr => rr.name))), Tr.g.getRecentlyInvited(Vr), Rr.whitelist) : [],
-          or = await lr({
-            setVisibility: rr
-          }, (Wr => ({
-            ...Wr,
-            visibility: rr
+        const tf = "whitelist" === ff ? (0, Wf.h)((0, Wf.j)(Xf.friends, Lf, wf.here.map((ff => ff.name))), qf.f.getRecentlyInvited(Lf), af.whitelist) : [],
+          If = await Of({
+            setVisibility: ff
+          }, (tf => ({
+            ...tf,
+            visibility: ff
           })));
-        Qr("mode", or), null === or || "error" in or || await (async rr => {
-          for (const Wr of (0, ur.l)(rr, vr.B))
-            if (!await Xr({
-                whitelistAdd: Wr
-              }, (rr => (0, ur.s)(rr, Wr, !0)))) return !1;
+        kf("mode", If), null === If || "error" in If || await (async ff => {
+          for (const tf of (0, Wf.q)(ff, Nf.A))
+            if (!await sf({
+                whitelistAdd: tf
+              }, (ff => (0, Wf.v)(ff, tf, !0)))) return !1;
           return !0
-        })(Wr)
-      }, ar = (0, mr.useMemo)((() => {
-        var rr;
-        if (null === Rr) return [];
-        const Wr = null !== (rr = zr.whitelist) && void 0 !== rr ? rr : [];
-        return [...Wr.filter((rr => (0, ur.k)(Rr.whitelist, rr))), ...Rr.whitelist.filter((rr => !(0, ur.k)(Wr, rr)))]
-      }), [Rr, zr.whitelist]), Cr = or.statusOf("mode");
-      return (0, kr.jsxs)("div", {
+        })(tf)
+      }, lf = (0, bf.useMemo)((() => {
+        var ff;
+        if (null === af) return [];
+        const tf = null !== (ff = wf.whitelist) && void 0 !== ff ? ff : [];
+        return [...tf.filter((ff => (0, Wf.n)(af.whitelist, ff))), ...af.whitelist.filter((ff => !(0, Wf.n)(tf, ff)))]
+      }), [af, wf.whitelist]), Bf = If.statusOf("mode");
+      return (0, Vf.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, kr.jsxs)("div", {
+        children: [(0, Vf.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, kr.jsx)(Ur.c, {
-            label: dr("worldSocial:whoCanJoin")
-          }), null === Rr && gr && (0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)(Cf.b, {
+            label: Ef("worldSocial:whoCanJoin")
+          }), null === af && df && (0, Vf.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, kr.jsx)(Nr.d, {})
-          }), null === Rr && !gr && (0, kr.jsx)(Kr.g, {
+            children: (0, Vf.jsx)(of.d, {})
+          }), null === af && !df && (0, Vf.jsx)(rf.k, {
             className: "SmallTextLight",
-            onClick: nr,
-            children: dr("worldSocial:loadFailed")
-          }), null !== Rr && (0, kr.jsx)(qr.d, {
-            visibility: Rr.visibility,
-            onPick: rr => {
-              Fr(rr)
+            onClick: Df,
+            children: Ef("worldSocial:loadFailed")
+          }), null !== af && (0, Vf.jsx)(xf.d, {
+            visibility: af.visibility,
+            onPick: ff => {
+              Kf(ff)
             }
-          }), Cr && (0, kr.jsx)("div", {
+          }), Bf && (0, Vf.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, kr.jsx)(hr, {
-              status: Cr
+            children: (0, Vf.jsx)(jf, {
+              status: Bf
             })
-          }), null !== Rr && "private" !== Rr.visibility && (0, kr.jsx)(Hr.c, {
-            worldCode: Zr,
+          }), null !== af && "private" !== af.visibility && (0, Vf.jsx)(Mf.e, {
+            worldCode: nf,
             message: null,
             discordInvite: !1
           })]
-        }), "whitelist" === (null === Rr || void 0 === Rr ? void 0 : Rr.visibility) && (0, kr.jsx)(ir, {
-          state: zr,
-          lobbyName: Vr,
-          listed: ar,
-          isListed: rr => (0, ur.k)(Rr.whitelist, rr),
-          hK: (rr, Wr) => {
-            (0, xr.reportAnalyticsClick)(Wr ? {
+        }), "whitelist" === (null === af || void 0 === af ? void 0 : af.visibility) && (0, Vf.jsx)(Hf, {
+          state: wf,
+          lobbyName: Lf,
+          listed: lf,
+          isListed: ff => (0, Wf.n)(af.whitelist, ff),
+          aU: (ff, tf) => {
+            (0, ef.reportAnalyticsClick)(tf ? {
               id: "lobby_manage.whitelist_add",
-              value: "yn"
+              value: "tD"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), lr(Wr ? {
-              whitelistAdd: [rr]
+            }), Of(tf ? {
+              whitelistAdd: [ff]
             } : {
-              whitelistRemove: rr
-            }, (or => (0, ur.s)(or, [rr], Wr))).then((Wr => {
-              Qr(`whitelist:${rr.toLowerCase()}`, Wr)
+              whitelistRemove: ff
+            }, (If => (0, Wf.v)(If, [ff], tf))).then((tf => {
+              kf(`whitelist:${ff.toLowerCase()}`, tf)
             }))
           },
-          mw: async rr => {
-            (0, xr.reportAnalyticsClick)({
+          aK: async ff => {
+            (0, ef.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const Wr = await lr({
-              whitelistAdd: [rr]
-            }, (Wr => (0, ur.s)(Wr, [rr], !0)));
-            return null === Wr ? {
+            const tf = await Of({
+              whitelistAdd: [ff]
+            }, (tf => (0, Wf.v)(tf, [ff], !0)));
+            return null === tf ? {
               ok: !1,
-              error: dr("worldSocial:changeFailed")
-            } : "error" in Wr ? {
+              error: Ef("worldSocial:changeFailed")
+            } : "error" in tf ? {
               ok: !1,
-              error: dr(Wr.error)
-            } : (0, ur.k)(Wr.notFound, rr) ? {
+              error: Ef(tf.error)
+            } : (0, Wf.n)(tf.notFound, ff) ? {
               ok: !1,
-              error: dr("lobbyManage:noPlayerCalled", {
-                playerName: rr
+              error: Ef("lobbyManage:noPlayerCalled", {
+                playerName: ff
               })
             } : {
               ok: !0
             }
           },
-          statusOf: rr => or.statusOf(`whitelist:${rr.toLowerCase()}`)
-        }), "public" === (null === Rr || void 0 === Rr ? void 0 : Rr.visibility) && null !== zr.listing && (0, kr.jsx)(Pr, {
-          manage: or,
-          listing: zr.listing
+          statusOf: ff => If.statusOf(`whitelist:${ff.toLowerCase()}`)
+        }), "public" === (null === af || void 0 === af ? void 0 : af.visibility) && null !== wf.listing && (0, Vf.jsx)(ft, {
+          manage: If,
+          listing: wf.listing
         })]
       })
     }
 
-    function mW(rr) {
-      var Wr;
+    function Lt(ff) {
+      var tf;
       let {
-        manage: or,
-        lobbyName: mr
-      } = rr;
+        manage: If,
+        lobbyName: bf
+      } = ff;
       const {
-        t: Vr
-      } = (0, Er.v)(), {
-        state: Zr
-      } = or, dr = Xr(), Rr = null !== (Wr = Zr.whitelist) && void 0 !== Wr ? Wr : [];
-      return (0, kr.jsxs)("div", {
+        t: Lf
+      } = (0, uf.B)(), {
+        state: nf
+      } = If, Ef = sf(), af = null !== (tf = nf.whitelist) && void 0 !== tf ? tf : [];
+      return (0, Vf.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, kr.jsxs)("div", {
+        children: [(0, Vf.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, kr.jsx)(Ur.c, {
-            label: Vr("worldSocial:whoCanJoin")
-          }), (0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)(Cf.b, {
+            label: Lf("worldSocial:whoCanJoin")
+          }), (0, Vf.jsx)("div", {
             className: "LobbyManageModeText",
-            children: Vr(`worldSocial:${Zr.visibility}`)
+            children: Lf(`worldSocial:${nf.visibility}`)
           })]
-        }), "whitelist" === Zr.visibility && Zr.you.canEditWhitelist && (0, kr.jsx)(ir, {
-          state: Zr,
-          lobbyName: mr,
-          listed: Rr,
-          isListed: rr => {
-            var Wr;
-            return null !== (Wr = dr.get(rr.toLowerCase())) && void 0 !== Wr ? Wr : (0, ur.k)(Rr, rr)
+        }), "whitelist" === nf.visibility && nf.you.canEditWhitelist && (0, Vf.jsx)(Hf, {
+          state: nf,
+          lobbyName: bf,
+          listed: af,
+          isListed: ff => {
+            var tf;
+            return null !== (tf = Ef.get(ff.toLowerCase())) && void 0 !== tf ? tf : (0, Wf.n)(af, ff)
           },
-          hK: (rr, Wr) => {
-            (0, xr.reportAnalyticsClick)(Wr ? {
+          aU: (ff, tf) => {
+            (0, ef.reportAnalyticsClick)(tf ? {
               id: "lobby_manage.whitelist_add",
-              value: "yn"
+              value: "tD"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const mr = rr.toLowerCase();
-            dr.hold(mr, Wr, or.send(Wr ? {
+            const bf = ff.toLowerCase();
+            Ef.hold(bf, tf, If.send(tf ? {
               type: "whitelistAdd",
-              names: [rr]
+              names: [ff]
             } : {
               type: "whitelistRemove",
-              name: rr
-            }, `whitelist:${mr}`))
+              name: ff
+            }, `whitelist:${bf}`))
           },
-          mw: async rr => {
-            (0, xr.reportAnalyticsClick)({
+          aK: async ff => {
+            (0, ef.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const Wr = await or.send({
+            const tf = await If.send({
               type: "whitelistAdd",
-              names: [rr]
+              names: [ff]
             }, "whitelist-field");
-            return Wr.ok ? {
+            return tf.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, kr.jsx)(wr.d, {
-                text: Wr.message
+              error: (0, Vf.jsx)(Af.d, {
+                text: tf.message
               })
             }
           },
-          statusOf: rr => or.statusOf(`whitelist:${rr.toLowerCase()}`)
-        }), "public" === Zr.visibility && null !== Zr.listing && (0, kr.jsx)(Pr, {
-          manage: or,
-          listing: Zr.listing
+          statusOf: ff => If.statusOf(`whitelist:${ff.toLowerCase()}`)
+        }), "public" === nf.visibility && null !== nf.listing && (0, Vf.jsx)(ft, {
+          manage: If,
+          listing: nf.listing
         })]
       })
     }
-    var xW = or(8896),
-      VW = or(1618);
-    const ZW = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const dW = (0, mr.memo)((function(rr) {
-      var Wr;
+    var nt = If(8814),
+      Et = If(1651);
+    const dt = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const ct = (0, bf.memo)((function(ff) {
+      var tf;
       let {
-        rule: or,
-        value: mr,
-        status: xr,
-        pending: Vr,
-        hiddenNames: Zr,
-        I6: dr,
-        onAction: Rr
-      } = rr;
+        rule: If,
+        value: bf,
+        status: ef,
+        pending: Lf,
+        hiddenNames: nf,
+        VZ: Ef,
+        onAction: af
+      } = ff;
       const {
-        t: gr
-      } = (0, Er.v)(), Xr = rr => dr(or, rr), nr = (rr, Wr) => {
-        Rr(or, rr, Wr)
-      }, Sr = Ar(gr, or.label, Zr), Br = or.info ? Ar(gr, or.info, Zr) : void 0, Nr = or.placeholder ? Ar(gr, or.placeholder, Zr) : void 0, Ur = (null !== (Wr = or.options) && void 0 !== Wr ? Wr : []).map((rr => ({
-        value: rr.value,
-        label: Ar(gr, rr.label, Zr)
-      }))), zr = Math.max(0, ...Ur.map((rr => function(rr) {
-        let Wr = 0;
-        for (const or of rr) Wr += ZW.test(or) ? 2 : 1;
-        return Wr
-      }(rr.label)))), Dr = xr && (0, kr.jsx)("div", {
+        t: df
+      } = (0, uf.B)(), sf = ff => Ef(If, ff), Df = (ff, tf) => {
+        af(If, ff, tf)
+      }, zf = Qf(df, If.label, nf), Xf = If.info ? Qf(df, If.info, nf) : void 0, of = If.placeholder ? Qf(df, If.placeholder, nf) : void 0, Cf = (null !== (tf = If.options) && void 0 !== tf ? tf : []).map((ff => ({
+        value: ff.value,
+        label: Qf(df, ff.label, nf)
+      }))), wf = Math.max(0, ...Cf.map((ff => function(ff) {
+        let tf = 0;
+        for (const If of ff) tf += dt.test(If) ? 2 : 1;
+        return tf
+      }(ff.label)))), Uf = ef && (0, Vf.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, kr.jsx)(hr, {
-          status: xr
+        children: (0, Vf.jsx)(jf, {
+          status: ef
         })
-      }), pr = (0, kr.jsxs)("div", {
+      }), Jf = (0, Vf.jsxs)("div", {
         className: "SliderText",
-        children: [Sr, void 0 !== Br && (0, kr.jsx)(VW.c, {
+        children: [zf, void 0 !== Xf && (0, Vf.jsx)(Et.b, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: Br
+          hoverInfo: Xf
         })]
       });
-      return "toggle" === or.kind ? (0, kr.jsxs)(kr.Fragment, {
-        children: [(0, kr.jsx)(xW.b, {
-          label: Sr,
-          checked: !0 === mr,
-          circleInfoText: Br,
-          disabled: Vr,
-          onClick: Xr
-        }), Dr]
-      }) : "choice" === or.kind && Ur.length <= 3 ? (0, kr.jsxs)(kr.Fragment, {
-        children: [(0, kr.jsx)(xW.f, {
-          label: Sr,
-          options: Ur,
-          value: String(mr),
-          circleInfoText: Br,
-          onChange: Xr
-        }), Dr]
-      }) : (0, kr.jsxs)("div", {
+      return "toggle" === If.kind ? (0, Vf.jsxs)(Vf.Fragment, {
+        children: [(0, Vf.jsx)(nt.e, {
+          label: zf,
+          checked: !0 === bf,
+          circleInfoText: Xf,
+          disabled: Lf,
+          onClick: sf
+        }), Uf]
+      }) : "choice" === If.kind && Cf.length <= 3 ? (0, Vf.jsxs)(Vf.Fragment, {
+        children: [(0, Vf.jsx)(nt.i, {
+          label: zf,
+          options: Cf,
+          value: String(bf),
+          circleInfoText: Xf,
+          onChange: sf
+        }), Uf]
+      }) : (0, Vf.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [pr, "choice" === or.kind && (0, kr.jsx)("span", {
+        children: [Jf, "choice" === If.kind && (0, Vf.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": zr
+            "--lobby-choice-chars": wf
           },
-          children: (0, kr.jsx)(ar.e, {
-            options: Ur,
-            value: String(mr),
-            disabled: Vr,
+          children: (0, Vf.jsx)(lf.d, {
+            options: Cf,
+            value: String(bf),
+            disabled: Lf,
             revealOnOpen: !0,
-            onChange: rr => {
-              Xr(rr.value)
+            onChange: ff => {
+              sf(ff.value)
             }
           })
-        }), ("number" === or.kind || "text" === or.kind) && (0, kr.jsx)(br, {
-          value: null === mr ? "" : String(mr),
-          placeholder: Nr,
-          ariaLabel: Sr,
-          onSave: rr => {
-            const Wr = rr.trim(),
-              mr = Number(Wr);
-            return Xr("number" === or.kind && "" !== Wr && Number.isFinite(mr) ? mr : Wr)
+        }), ("number" === If.kind || "text" === If.kind) && (0, Vf.jsx)(Pf, {
+          value: null === bf ? "" : String(bf),
+          placeholder: of,
+          ariaLabel: zf,
+          onSave: ff => {
+            const tf = ff.trim(),
+              bf = Number(tf);
+            return sf("number" === If.kind && "" !== tf && Number.isFinite(bf) ? bf : tf)
           }
-        }), "action" === or.kind && (0, kr.jsxs)("div", {
+        }), "action" === If.kind && (0, Vf.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [Ur.length > 3 && (0, kr.jsx)(ar.e, {
-            options: Ur,
+          children: [Cf.length > 3 && (0, Vf.jsx)(lf.d, {
+            options: Cf,
             value: {
               value: "",
-              label: null !== Nr && void 0 !== Nr ? Nr : Sr
+              label: null !== of && void 0 !== of ? of : zf
             },
-            disabled: Vr,
+            disabled: Lf,
             revealOnOpen: !0,
-            onChange: rr => {
-              nr(rr.value)
+            onChange: ff => {
+              Df(ff.value)
             }
-          }), Ur.length > 0 && Ur.length <= 3 && Ur.map((rr => (0, kr.jsx)(Kr.g, {
+          }), Cf.length > 0 && Cf.length <= 3 && Cf.map((ff => (0, Vf.jsx)(rf.k, {
             className: "SmallTextLight",
-            disabled: Vr,
+            disabled: Lf,
             onClick: () => {
-              nr(rr.value)
+              Df(ff.value)
             },
-            children: rr.label
-          }, rr.value))), 0 === Ur.length && (0, kr.jsx)(Kr.g, {
+            children: ff.label
+          }, ff.value))), 0 === Cf.length && (0, Vf.jsx)(rf.k, {
             className: "SmallTextLight",
-            disabled: Vr,
+            disabled: Lf,
             onClick: () => {
-              nr()
+              Df()
             },
-            children: null !== Nr && void 0 !== Nr ? Nr : Sr
+            children: null !== of && void 0 !== of ? of : zf
           })]
-        }), "names" === or.kind && (0, kr.jsx)(RW, {
-          names: Array.isArray(mr) ? mr : [],
-          pending: Vr,
-          onAction: nr
-        }), Dr]
+        }), "names" === If.kind && (0, Vf.jsx)(st, {
+          names: Array.isArray(bf) ? bf : [],
+          pending: Lf,
+          onAction: Df
+        }), Uf]
       })
     }));
 
-    function RW(rr) {
+    function st(ff) {
       let {
-        names: Wr,
-        pending: or,
-        onAction: xr
-      } = rr;
+        names: tf,
+        pending: If,
+        onAction: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Er.v)(), Zr = (0, mr.useRef)(null), [dr, Rr] = (0, mr.useState)(""), gr = () => {
-        const rr = dr.trim();
-        "" !== rr && (xr(rr, "add"), Zr.current && (Zr.current.value = ""), Rr(""))
+        t: Lf
+      } = (0, uf.B)(), nf = (0, bf.useRef)(null), [Ef, af] = (0, bf.useState)(""), df = () => {
+        const ff = Ef.trim();
+        "" !== ff && (ef(ff, "add"), nf.current && (nf.current.value = ""), af(""))
       };
-      return (0, kr.jsxs)("div", {
+      return (0, Vf.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [Wr.map((rr => (0, kr.jsxs)("div", {
+        children: [tf.map((ff => (0, Vf.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, kr.jsx)("span", {
+          children: [(0, Vf.jsx)("span", {
             className: "LobbyManageNameText",
-            children: rr
-          }), (0, kr.jsx)(Kr.g, {
+            children: ff
+          }), (0, Vf.jsx)(rf.k, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: Vr("lobbyManage:removeName", {
-              name: rr
+            ariaLabel: Lf("lobbyManage:removeName", {
+              name: ff
             }),
-            disabled: or,
+            disabled: If,
             onClick: () => {
-              xr(rr, "remove")
+              ef(ff, "remove")
             },
-            children: (0, kr.jsx)(Br.e, {
+            children: (0, Vf.jsx)(Xf.b, {
               name: "xmark"
             })
           })]
-        }, rr))), (0, kr.jsxs)("div", {
+        }, ff))), (0, Vf.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, kr.jsx)(Or.e, {
-            domRef: Zr,
-            placeholderText: Vr("lobbyManage:namePlaceholder"),
-            ariaLabel: Vr("lobbyManage:namePlaceholder"),
+          children: [(0, Vf.jsx)(Sf.d, {
+            domRef: nf,
+            placeholderText: Lf("lobbyManage:namePlaceholder"),
+            ariaLabel: Lf("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: rr => {
-              Rr(rr)
+            onValueChange: ff => {
+              af(ff)
             },
-            onEnter: gr
-          }), (0, kr.jsx)(Kr.g, {
+            onEnter: df
+          }), (0, Vf.jsx)(rf.k, {
             className: "SmallTextLight",
-            disabled: or || "" === dr.trim(),
-            onClick: gr,
-            children: Vr("lobbyManage:addHere")
+            disabled: If || "" === Ef.trim(),
+            onClick: df,
+            children: Lf("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const gW = [{
+    const Dt = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1155,125 +1155,125 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function XW(rr, Wr) {
-      return gW.map((or => {
+    function zt(ff, tf) {
+      return Dt.map((If => {
         let {
-          group: mr,
-          title: xr
-        } = or;
-        const Vr = rr.filter((rr => rr.group === mr && void 0 === rr.parent)).map((or => {
-          const mr = !0 === Wr(or) ? rr.filter((rr => rr.parent === or.key)) : [];
+          group: bf,
+          title: ef
+        } = If;
+        const Lf = ff.filter((ff => ff.group === bf && void 0 === ff.parent)).map((If => {
+          const bf = !0 === tf(If) ? ff.filter((ff => ff.parent === If.key)) : [];
           return {
-            rule: or,
-            children: mr
+            rule: If,
+            children: bf
           }
         }));
         return {
-          group: mr,
-          title: xr,
-          items: Vr
+          group: bf,
+          title: ef,
+          items: Lf
         }
       }))
     }
 
-    function nW(rr) {
-      return rr.flatMap((rr => {
+    function ut(ff) {
+      return ff.flatMap((ff => {
         let {
-          items: Wr
-        } = rr;
-        return Wr.flatMap((rr => {
+          items: tf
+        } = ff;
+        return tf.flatMap((ff => {
           let {
-            rule: Wr,
-            children: or
-          } = rr;
-          return [Wr, ...or]
+            rule: tf,
+            children: If
+          } = ff;
+          return [tf, ...If]
         }))
       }))
     }
 
-    function SW(rr) {
+    function Xt(ff) {
       let {
-        manage: Wr,
-        rowsShown: or
-      } = rr;
+        manage: tf,
+        rowsShown: If
+      } = ff;
       const {
-        t: Vr
-      } = (0, Er.v)(), Zr = (0, pr.j)("hiddenPlayerNames"), {
-        rules: dr
-      } = Wr.state, Rr = Xr(), gr = rr => {
-        const Wr = Rr.get(rr.key);
-        return void 0 === Wr ? rr.value : Wr
-      }, nr = XW(dr, gr), [Sr] = (0, mr.useState)((() => nW(nr).map((rr => rr.key)))), Br = or === 1 / 0 ? null : new Set(Sr.slice(0, or)), Nr = rr => null === Br || Br.has(rr.key), {
-        hold: zr
-      } = Rr, Dr = (0, mr.useCallback)(((rr, or) => {
-        (0, xr.reportAnalyticsClick)({
+        t: Lf
+      } = (0, uf.B)(), nf = (0, Jf.i)("hiddenPlayerNames"), {
+        rules: Ef
+      } = tf.state, af = sf(), df = ff => {
+        const tf = af.get(ff.key);
+        return void 0 === tf ? ff.value : tf
+      }, Df = zt(Ef, df), [zf] = (0, bf.useState)((() => ut(Df).map((ff => ff.key)))), Xf = If === 1 / 0 ? null : new Set(zf.slice(0, If)), of = ff => null === Xf || Xf.has(ff.key), {
+        hold: wf
+      } = af, Uf = (0, bf.useCallback)(((ff, If) => {
+        (0, ef.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: rr.key
+          value: ff.key
         });
-        const mr = Wr.send({
+        const bf = tf.send({
           type: "setRule",
-          key: rr.key,
-          value: or
-        }, `rule:${rr.key}`);
-        return zr(rr.key, or, mr), mr
-      }), [Wr, zr]), Kr = (0, mr.useCallback)(((rr, or, mr) => {
-        (0, xr.reportAnalyticsClick)({
+          key: ff.key,
+          value: If
+        }, `rule:${ff.key}`);
+        return wf(ff.key, If, bf), bf
+      }), [tf, wf]), rf = (0, bf.useCallback)(((ff, If, bf) => {
+        (0, ef.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: rr.key
-        }), Wr.send({
+          value: ff.key
+        }), tf.send({
           type: "ruleAction",
-          key: rr.key,
-          ...void 0 === or ? {} : {
-            arg: or
+          key: ff.key,
+          ...void 0 === If ? {} : {
+            arg: If
           },
-          ...void 0 === mr ? {} : {
-            op: mr
+          ...void 0 === bf ? {} : {
+            op: bf
           }
-        }, `rule:${rr.key}`, void 0 === mr ? Vr("lobbyManage:setJustNow") : void 0)
-      }), [Wr, Vr]), Lr = rr => {
-        const or = `rule:${rr.key}`;
-        return (0, kr.jsx)(dW, {
-          rule: rr,
-          value: gr(rr),
-          status: Wr.statusOf(or),
-          pending: Wr.isPending(or),
-          hiddenNames: Zr,
-          I6: Dr,
-          onAction: Kr
-        }, rr.key)
+        }, `rule:${ff.key}`, void 0 === bf ? Lf("lobbyManage:setJustNow") : void 0)
+      }), [tf, Lf]), Tf = ff => {
+        const If = `rule:${ff.key}`;
+        return (0, Vf.jsx)(ct, {
+          rule: ff,
+          value: df(ff),
+          status: tf.statusOf(If),
+          pending: tf.isPending(If),
+          hiddenNames: nf,
+          VZ: Uf,
+          onAction: rf
+        }, ff.key)
       };
-      return (0, kr.jsx)("div", {
+      return (0, Vf.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: nr.map((rr => {
+        children: Df.map((ff => {
           let {
-            group: Wr,
-            title: or,
-            items: xr
-          } = rr;
-          const Zr = xr.filter((rr => {
+            group: tf,
+            title: If,
+            items: ef
+          } = ff;
+          const nf = ef.filter((ff => {
             let {
-              rule: Wr
-            } = rr;
-            return Nr(Wr)
+              rule: tf
+            } = ff;
+            return of(tf)
           }));
-          return 0 === Zr.length ? null : (0, kr.jsxs)(mr.Fragment, {
-            children: [(0, kr.jsx)(Ur.c, {
-              label: Vr(or)
-            }), Zr.map((rr => {
+          return 0 === nf.length ? null : (0, Vf.jsxs)(bf.Fragment, {
+            children: [(0, Vf.jsx)(Cf.b, {
+              label: Lf(If)
+            }), nf.map((ff => {
               let {
-                rule: Wr,
-                children: or
-              } = rr;
-              return 0 === or.length ? Lr(Wr) : (0, kr.jsxs)("div", {
+                rule: tf,
+                children: If
+              } = ff;
+              return 0 === If.length ? Tf(tf) : (0, Vf.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [Lr(Wr), or.filter(Nr).map(Lr)]
-              }, Wr.key)
+                children: [Tf(tf), If.filter(of).map(Tf)]
+              }, tf.key)
             }))]
-          }, Wr)
+          }, tf)
         }))
       })
     }
-    const EW = {
+    const ot = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1291,271 +1291,271 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      BW = 5,
-      NW = (0, mr.memo)((function(rr) {
+      Ct = 5,
+      wt = (0, bf.memo)((function(ff) {
         let {
-          page: Wr,
-          manage: or,
-          leaderboard: xr,
-          focusRequest: Vr,
-          onFocused: Zr,
-          ruleRowsShown: dr
-        } = rr;
-        return "leaderboard" === Wr ? (0, kr.jsx)(mr.Suspense, {
-          fallback: (0, kr.jsx)("div", {
+          page: tf,
+          manage: If,
+          leaderboard: ef,
+          focusRequest: Lf,
+          onFocused: nf,
+          ruleRowsShown: Ef
+        } = ff;
+        return "leaderboard" === tf ? (0, Vf.jsx)(bf.Suspense, {
+          fallback: (0, Vf.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, kr.jsx)(Nr.d, {})
+            children: (0, Vf.jsx)(of.d, {})
           }),
-          children: xr
-        }) : "joining" === Wr ? (0, kr.jsx)(rW, {
-          manage: or
-        }) : "rules" === Wr ? (0, kr.jsx)(SW, {
-          manage: or,
-          rowsShown: dr
-        }) : (0, kr.jsx)(Ir, {
-          manage: or,
-          focusRequest: Vr,
-          onFocused: Zr
+          children: ef
+        }) : "joining" === tf ? (0, Vf.jsx)(It, {
+          manage: If
+        }) : "rules" === tf ? (0, Vf.jsx)(Xt, {
+          manage: If,
+          rowsShown: Ef
+        }) : (0, Vf.jsx)(vf, {
+          manage: If,
+          focusRequest: Lf,
+          onFocused: nf
         })
       }));
 
-    function UW(rr) {
+    function Ut(ff) {
       let {
-        page: Wr
-      } = rr;
+        page: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Er.v)(), mr = EW[Wr];
-      return (0, kr.jsxs)(kr.Fragment, {
-        children: [(0, kr.jsx)(Br.e, {
-          name: mr.icon
-        }), " ", (0, kr.jsx)("span", {
+        t: If
+      } = (0, uf.B)(), bf = ot[tf];
+      return (0, Vf.jsxs)(Vf.Fragment, {
+        children: [(0, Vf.jsx)(Xf.b, {
+          name: bf.icon
+        }), " ", (0, Vf.jsx)("span", {
           className: "LobbyManagePageTitle",
-          children: or(mr.title)
+          children: If(bf.title)
         })]
       })
     }
 
-    function zW(rr) {
-      var Wr;
+    function Jt(ff) {
+      var tf;
       const {
-        t: or
-      } = (0, Er.v)(), {
-        pages: Vr,
-        landing: Zr
-      } = rr, Rr = (0, mr.useRef)(null), gr = (0, mr.useRef)(null), Xr = (0, mr.useRef)(null), nr = (0, mr.useRef)(new Map), [Br, Nr] = (0, mr.useState)(null), pr = (0, mr.useRef)(Br), Kr = (0, mr.useRef)(0), [Lr, lr] = (0, mr.useState)(Vr[0]), Qr = null !== Br && void 0 !== Br ? Br : Vr.includes(Lr) ? Lr : Vr[0], [Fr] = (0, mr.useState)(null !== (Wr = null === Zr || void 0 === Zr ? void 0 : Zr.page) && void 0 !== Wr ? Wr : null), ar = null !== Fr && Vr.includes(Fr) ? [Fr, ...Vr.filter((rr => rr !== Fr))] : Vr, [Cr] = (0, mr.useState)((() => {
-        const Wr = nW(XW(rr.manage.state.rules, (rr => rr.value)));
-        return Math.max(1, Math.ceil(Wr.length / BW))
-      })), Ar = ar.flatMap((rr => "rules" === rr ? Array(Cr).fill(rr) : [rr])), fr = function(rr, Wr) {
-        const [or, xr] = (0, mr.useState)(rr), Vr = or >= Wr;
-        return Vr && or !== 1 / 0 && xr(1 / 0), (0, mr.useLayoutEffect)((() => {
-          if (Vr) return;
-          let rr = !0;
-          return (0, Dr.f)().then((() => {
-            rr && xr((rr => rr + 1))
+        t: If
+      } = (0, uf.B)(), {
+        pages: Lf,
+        landing: nf
+      } = ff, af = (0, bf.useRef)(null), df = (0, bf.useRef)(null), sf = (0, bf.useRef)(null), Df = (0, bf.useRef)(new Map), [Xf, of] = (0, bf.useState)(null), Jf = (0, bf.useRef)(Xf), rf = (0, bf.useRef)(0), [Tf, Of] = (0, bf.useState)(Lf[0]), kf = null !== Xf && void 0 !== Xf ? Xf : Lf.includes(Tf) ? Tf : Lf[0], [Kf] = (0, bf.useState)(null !== (tf = null === nf || void 0 === nf ? void 0 : nf.page) && void 0 !== tf ? tf : null), lf = null !== Kf && Lf.includes(Kf) ? [Kf, ...Lf.filter((ff => ff !== Kf))] : Lf, [Bf] = (0, bf.useState)((() => {
+        const tf = ut(zt(ff.manage.state.rules, (ff => ff.value)));
+        return Math.max(1, Math.ceil(tf.length / Ct))
+      })), Qf = lf.flatMap((ff => "rules" === ff ? Array(Bf).fill(ff) : [ff])), Yf = function(ff, tf) {
+        const [If, ef] = (0, bf.useState)(ff), Lf = If >= tf;
+        return Lf && If !== 1 / 0 && ef(1 / 0), (0, bf.useLayoutEffect)((() => {
+          if (Lf) return;
+          let ff = !0;
+          return (0, Uf.f)().then((() => {
+            ff && ef((ff => ff + 1))
           })), () => {
-            rr = !1
+            ff = !1
           }
-        }), [or, Vr]), Vr ? 1 / 0 : or
-      }(1, Ar.length), wr = Ar.slice(0, fr), Or = new Set(wr), hr = fr < Ar.length, cr = hr ? wr.filter((rr => "rules" === rr)).length * BW : 1 / 0, br = (0, mr.useRef)(rr.focusRequest);
-      br.current = rr.focusRequest;
-      const Gr = rr => {
-          pr.current = rr, Nr(rr)
+        }), [If, Lf]), Lf ? 1 / 0 : If
+      }(1, Qf.length), Af = Qf.slice(0, Yf), Sf = new Set(Af), jf = Yf < Qf.length, Rf = jf ? Af.filter((ff => "rules" === ff)).length * Ct : 1 / 0, Pf = (0, bf.useRef)(ff.focusRequest);
+      Pf.current = ff.focusRequest;
+      const yf = ff => {
+          Jf.current = ff, of(ff)
         },
-        tr = () => {
-          var rr, Wr;
-          Rr.current.style.scrollPaddingTop = `${null!==(rr=null===(Wr=Xr.current)||void 0===Wr?void 0:Wr.offsetHeight)&&void 0!==rr?rr:0}px`
+        mf = () => {
+          var ff, tf;
+          af.current.style.scrollPaddingTop = `${null!==(ff=null===(tf=sf.current)||void 0===tf?void 0:tf.offsetHeight)&&void 0!==ff?ff:0}px`
         },
-        er = rr => {
-          const Wr = Rr.current,
-            or = nr.current.get(rr);
-          if (void 0 === or) return;
-          const mr = document.activeElement,
-            xr = br.current,
-            Vr = null === xr ? null : or.querySelector(`[data-lobby-manage-row="${CSS.escape(xr.name)}"]`);
-          tr(), mr instanceof HTMLElement && null !== Vr && void 0 !== Vr && Vr.contains(mr) ? mr.scrollIntoView({
+        hf = ff => {
+          const tf = af.current,
+            If = Df.current.get(ff);
+          if (void 0 === If) return;
+          const bf = document.activeElement,
+            ef = Pf.current,
+            Lf = null === ef ? null : If.querySelector(`[data-lobby-manage-row="${CSS.escape(ef.name)}"]`);
+          mf(), bf instanceof HTMLElement && null !== Lf && void 0 !== Lf && Lf.contains(bf) ? bf.scrollIntoView({
             block: "center"
-          }) : null === or.previousElementSibling ? Wr.scrollTop = 0 : or.scrollIntoView({
+          }) : null === If.previousElementSibling ? tf.scrollTop = 0 : If.scrollIntoView({
             block: "start"
-          }), Kr.current = Wr.scrollTop
+          }), rf.current = tf.scrollTop
         },
-        Ir = rr => {
-          (0, xr.reportAnalyticsClick)({
+        vf = ff => {
+          (0, ef.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: rr
-          }), Gr(rr), er(rr)
+            value: ff
+          }), yf(ff), hf(ff)
         },
-        vr = () => {
-          var rr, Wr;
-          const or = Rr.current,
-            mr = or.getBoundingClientRect().top + (null !== (rr = null === (Wr = Xr.current) || void 0 === Wr ? void 0 : Wr.offsetHeight) && void 0 !== rr ? rr : 0),
-            xr = Vr.map((rr => {
-              var Wr, or;
-              return (null !== (Wr = null === (or = nr.current.get(rr)) || void 0 === or ? void 0 : or.getBoundingClientRect().top) && void 0 !== Wr ? Wr : 1 / 0) - mr
+        Nf = () => {
+          var ff, tf;
+          const If = af.current,
+            bf = If.getBoundingClientRect().top + (null !== (ff = null === (tf = sf.current) || void 0 === tf ? void 0 : tf.offsetHeight) && void 0 !== ff ? ff : 0),
+            ef = Lf.map((ff => {
+              var tf, If;
+              return (null !== (tf = null === (If = Df.current.get(ff)) || void 0 === If ? void 0 : If.getBoundingClientRect().top) && void 0 !== tf ? tf : 1 / 0) - bf
             })),
-            Zr = !hr && or.scrollTop + or.clientHeight >= or.scrollHeight - 1;
-          lr(Vr[(0, dr.f)(xr, Zr)])
+            nf = !jf && If.scrollTop + If.clientHeight >= If.scrollHeight - 1;
+          Of(Lf[(0, Ef.k)(ef, nf)])
         },
-        Mr = () => {
-          null !== pr.current && (Gr(null), vr())
+        Gf = () => {
+          null !== Jf.current && (yf(null), Nf())
         };
-      (0, mr.useLayoutEffect)((() => {
-        null !== Zr && Vr.includes(Zr.page) && Ir(Zr.page)
-      }), [null === Zr || void 0 === Zr ? void 0 : Zr.seq]), (0, mr.useLayoutEffect)((() => {
-        null === pr.current || Vr.includes(pr.current) || Mr()
+      (0, bf.useLayoutEffect)((() => {
+        null !== nf && Lf.includes(nf.page) && vf(nf.page)
+      }), [null === nf || void 0 === nf ? void 0 : nf.seq]), (0, bf.useLayoutEffect)((() => {
+        null === Jf.current || Lf.includes(Jf.current) || Gf()
       }));
       const {
-        onFocused: Jr
-      } = rr, qr = (0, mr.useCallback)((rr => {
-        null !== pr.current && er(pr.current), Jr(rr)
-      }), [Jr]);
-      (0, mr.useLayoutEffect)((() => {
-        const rr = pr.current;
-        null !== rr && (!hr || Vr.indexOf(Ar[fr - 1]) < Vr.indexOf(rr)) && er(rr)
-      }), [fr]), (0, mr.useEffect)((() => {
-        const rr = new ResizeObserver((() => {
-          null !== pr.current ? er(pr.current) : tr()
+        onFocused: Zf
+      } = ff, xf = (0, bf.useCallback)((ff => {
+        null !== Jf.current && hf(Jf.current), Zf(ff)
+      }), [Zf]);
+      (0, bf.useLayoutEffect)((() => {
+        const ff = Jf.current;
+        null !== ff && (!jf || Lf.indexOf(Qf[Yf - 1]) < Lf.indexOf(ff)) && hf(ff)
+      }), [Yf]), (0, bf.useEffect)((() => {
+        const ff = new ResizeObserver((() => {
+          null !== Jf.current ? hf(Jf.current) : mf()
         }));
-        return rr.observe(Rr.current), rr.observe(gr.current), () => {
-          rr.disconnect()
+        return ff.observe(af.current), ff.observe(df.current), () => {
+          ff.disconnect()
         }
-      }), []), (0, mr.useLayoutEffect)((() => {
-        const rr = Xr.current,
-          Wr = null === rr || void 0 === rr ? void 0 : rr.querySelector(".SegmentedToggleOptionSelected");
-        Wr && (rr.scrollLeft = Math.min(Wr.offsetLeft, Math.max(rr.scrollLeft, Wr.offsetLeft + Wr.offsetWidth - rr.clientWidth)))
-      }), [Qr]);
-      return (0, kr.jsxs)("div", {
-        ref: Rr,
+      }), []), (0, bf.useLayoutEffect)((() => {
+        const ff = sf.current,
+          tf = null === ff || void 0 === ff ? void 0 : ff.querySelector(".SegmentedToggleOptionSelected");
+        tf && (ff.scrollLeft = Math.min(tf.offsetLeft, Math.max(ff.scrollLeft, tf.offsetLeft + tf.offsetWidth - ff.clientWidth)))
+      }), [kf]);
+      return (0, Vf.jsxs)("div", {
+        ref: af,
         className: "MenuBody LobbyManageBody",
         onScroll: () => {
-          null === pr.current ? vr() : Math.abs(Rr.current.scrollTop - Kr.current) > 1 && Mr()
+          null === Jf.current ? Nf() : Math.abs(af.current.scrollTop - rf.current) > 1 && Gf()
         },
-        onClick: rr => {
-          var Wr;
-          null !== (Wr = Xr.current) && void 0 !== Wr && Wr.contains(rr.target) || Mr()
+        onClick: ff => {
+          var tf;
+          null !== (tf = sf.current) && void 0 !== tf && tf.contains(ff.target) || Gf()
         },
-        onFocus: rr => {
-          var Wr;
-          const or = null === pr.current ? null : nr.current.get(pr.current);
-          !or || or.contains(rr.target) || null !== (Wr = Xr.current) && void 0 !== Wr && Wr.contains(rr.target) || Mr()
+        onFocus: ff => {
+          var tf;
+          const If = null === Jf.current ? null : Df.current.get(Jf.current);
+          !If || If.contains(ff.target) || null !== (tf = sf.current) && void 0 !== tf && tf.contains(ff.target) || Gf()
         },
-        children: [Vr.length > 1 && (0, kr.jsx)("div", {
-          ref: Xr,
+        children: [Lf.length > 1 && (0, Vf.jsx)("div", {
+          ref: sf,
           className: "LobbyManageChips",
-          children: (0, kr.jsx)(zr.e, {
-            options: Vr.map((rr => ({
-              value: rr,
-              label: (0, kr.jsx)(UW, {
-                page: rr
+          children: (0, Vf.jsx)(wf.b, {
+            options: Lf.map((ff => ({
+              value: ff,
+              label: (0, Vf.jsx)(Ut, {
+                page: ff
               }),
-              ariaLabel: or(EW[rr].title)
+              ariaLabel: If(ot[ff].title)
             }))),
-            value: Qr,
+            value: kf,
             padTabs: "2",
-            ariaLabel: or("lobbyManageEntry:manageLobby"),
+            ariaLabel: If("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: Ir
+            onChange: vf
           })
-        }), (0, kr.jsx)("div", {
-          ref: gr,
-          className: Sr()("LobbyManageInner", {
-            Staging: hr
+        }), (0, Vf.jsx)("div", {
+          ref: df,
+          className: zf()("LobbyManageInner", {
+            Staging: jf
           }),
-          children: Vr.filter((rr => Or.has(rr))).map((Wr => {
-            const or = Wr === Br;
-            return (0, kr.jsxs)("section", {
-              ref: rr => {
-                rr ? nr.current.set(Wr, rr) : nr.current.delete(Wr)
+          children: Lf.filter((ff => Sf.has(ff))).map((tf => {
+            const If = tf === Xf;
+            return (0, Vf.jsxs)("section", {
+              ref: ff => {
+                ff ? Df.current.set(tf, ff) : Df.current.delete(tf)
               },
               className: "LobbyManageSection",
-              "data-pad-initial-area": or || void 0,
-              children: [Vr.length > 1 && (0, kr.jsx)("div", {
+              "data-pad-initial-area": If || void 0,
+              children: [Lf.length > 1 && (0, Vf.jsx)("div", {
                 className: "LobbyManageSectionHeading",
-                "data-pad-focusable": or || void 0,
-                "data-pad-unavailable": or || void 0,
-                children: (0, kr.jsx)(Ur.c, {
-                  label: (0, kr.jsx)(UW, {
-                    page: Wr
+                "data-pad-focusable": If || void 0,
+                "data-pad-unavailable": If || void 0,
+                children: (0, Vf.jsx)(Cf.b, {
+                  label: (0, Vf.jsx)(Ut, {
+                    page: tf
                   })
                 })
-              }), (0, kr.jsx)(NW, {
-                page: Wr,
-                manage: rr.manage,
-                leaderboard: rr.leaderboard,
-                focusRequest: rr.focusRequest,
-                onFocused: qr,
-                ruleRowsShown: "rules" === Wr ? cr : 1 / 0
+              }), (0, Vf.jsx)(wt, {
+                page: tf,
+                manage: ff.manage,
+                leaderboard: ff.leaderboard,
+                focusRequest: ff.focusRequest,
+                onFocused: xf,
+                ruleRowsShown: "rules" === tf ? Rf : 1 / 0
               })]
-            }, Wr)
+            }, tf)
           }))
         })]
       })
     }
 
-    function DW(rr) {
-      return void 0 === (null === rr || void 0 === rr ? void 0 : rr.page) ? null : {
-        page: rr.page,
-        seq: rr.seq
+    function rt(ff) {
+      return void 0 === (null === ff || void 0 === ff ? void 0 : ff.page) ? null : {
+        page: ff.page,
+        seq: ff.seq
       }
     }
 
-    function pW(rr) {
+    function Tt(ff) {
       let {
-        leaderboard: Wr
-      } = rr;
-      const or = function() {
-          const rr = (0, Rr.n)("lobbyManage"),
-            [Wr, or] = (0, mr.useReducer)((rr => rr + 1), 0),
-            [xr] = (0, mr.useState)((() => new gr.b(or)));
-          return (0, mr.useEffect)((() => {
-            const rr = xr.nextDeadline();
-            if (null === rr) return;
-            const Wr = setTimeout((() => {
-              xr.expire(Date.now()), or()
-            }), Math.max(0, rr - Date.now()));
+        leaderboard: tf
+      } = ff;
+      const If = function() {
+          const ff = (0, af.j)("lobbyManage"),
+            [tf, If] = (0, bf.useReducer)((ff => ff + 1), 0),
+            [ef] = (0, bf.useState)((() => new df.d(If)));
+          return (0, bf.useEffect)((() => {
+            const ff = ef.nextDeadline();
+            if (null === ff) return;
+            const tf = setTimeout((() => {
+              ef.expire(Date.now()), If()
+            }), Math.max(0, ff - Date.now()));
             return () => {
-              clearTimeout(Wr)
+              clearTimeout(tf)
             }
-          })), (0, mr.useMemo)((() => null === rr ? null : {
-            state: rr,
-            send: (rr, Wr, mr) => {
-              const Vr = xr.send(rr, Wr, null !== mr && void 0 !== mr ? mr : null);
-              return or(), Vr
+          })), (0, bf.useMemo)((() => null === ff ? null : {
+            state: ff,
+            send: (ff, tf, bf) => {
+              const Lf = ef.send(ff, tf, null !== bf && void 0 !== bf ? bf : null);
+              return If(), Lf
             },
-            statusOf: rr => xr.statusOf(rr, Date.now()),
-            showStatus: (rr, Wr) => {
-              xr.show(rr, Wr)
+            statusOf: ff => ef.statusOf(ff, Date.now()),
+            showStatus: (ff, tf) => {
+              ef.show(ff, tf)
             },
-            isPending: rr => xr.isPending(rr)
-          }), [rr, Wr, xr])
+            isPending: ff => ef.isPending(ff)
+          }), [ff, tf, ef])
         }(),
-        Xr = (0, dr.j)((0, Vr.b)()),
-        nr = (0, Zr.j)(),
-        [Sr, Er] = (0, mr.useState)((() => DW(nr))),
-        [Br, Nr] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        null === nr && (0, xr.reportAnalyticsClick)({
+        sf = (0, Ef.m)((0, Lf.c)()),
+        Df = (0, nf.l)(),
+        [zf, uf] = (0, bf.useState)((() => rt(Df))),
+        [Xf, of] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        null === Df && (0, ef.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, mr.useEffect)((() => {
-        null !== nr && (Er((rr => (null === rr || void 0 === rr ? void 0 : rr.seq) === nr.seq ? rr : DW(nr))), void 0 !== nr.focusName && "players" === nr.page ? Nr({
-          name: nr.focusName,
-          seq: nr.seq
-        }) : (0, Zr.h)(nr.seq))
-      }), [null === nr || void 0 === nr ? void 0 : nr.seq]), null === or ? null : (0, kr.jsx)("div", {
+      }), []), (0, bf.useEffect)((() => {
+        null !== Df && (uf((ff => (null === ff || void 0 === ff ? void 0 : ff.seq) === Df.seq ? ff : rt(Df))), void 0 !== Df.focusName && "players" === Df.page ? of({
+          name: Df.focusName,
+          seq: Df.seq
+        }) : (0, nf.j)(Df.seq))
+      }), [null === Df || void 0 === Df ? void 0 : Df.seq]), null === If ? null : (0, Vf.jsx)("div", {
         className: "LobbyManage Menu",
-        children: (0, kr.jsx)(zW, {
-          pages: (0, dr.c)(or.state, Xr),
-          manage: or,
-          leaderboard: Wr,
-          focusRequest: Br,
-          onFocused: Zr.h,
-          landing: Sr
+        children: (0, Vf.jsx)(Jt, {
+          pages: (0, Ef.i)(If.state, sf),
+          manage: If,
+          leaderboard: tf,
+          focusRequest: Xf,
+          onFocused: nf.j,
+          landing: zf
         })
       })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

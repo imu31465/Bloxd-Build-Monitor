@@ -1,223 +1,222 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  39599: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      rasterNametag: () => Zr
+  39619: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      rasterNametag: () => nf
     });
-    var mr = or(39603),
-      xr = or(39607),
-      Vr = or(39682);
-    async function Zr(rr) {
-      var Wr;
-      await Vr.m.load();
-      const or = {
-          name: rr.name,
+    var bf = If(39622),
+      ef = If(39625),
+      Lf = If(39697);
+    async function nf(ff) {
+      var tf;
+      await Lf.j.load();
+      const If = {
+          name: ff.name,
           info: null,
-          colour: null !== (Wr = rr.nameColour) && void 0 !== Wr ? Wr : "default",
-          ranks: rr.ranks,
+          colour: null !== (tf = ff.nameColour) && void 0 !== tf ? tf : "default",
+          ranks: ff.ranks,
           effects: [],
           health: null,
-          Cg: null,
+          Od: null,
           hideNameSeed: null,
-          player: !rr.isYou && void 0 === rr.relation
+          player: !ff.isYou && void 0 === ff.relation
         },
-        Zr = document.createElement("canvas");
-      Zr.getContext("2d", {
+        nf = document.createElement("canvas");
+      nf.getContext("2d", {
         willReadFrequently: !0
       });
-      const [dr, Rr] = (0, xr.b)((0, xr.d)(mr.e.Nametag, or), Zr, !0);
-      return 0 === dr || 0 === Rr ? null : {
-        src: Zr.toDataURL("image/png"),
-        width: dr,
-        height: Rr
+      const [Ef, af] = (0, ef.c)((0, ef.d)(bf.e.Nametag, If), nf, !0);
+      return 0 === Ef || 0 === af ? null : {
+        src: nf.toDataURL("image/png"),
+        width: Ef,
+        height: af
       }
     }
   },
-  39563: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      capturePreviewPicture: () => ar,
-      holdPreviewsLow: () => Vr.d,
-      openLiveFigure: () => Fr,
-      pageRenderBackend: () => Kr.L,
-      rasterNametag: () => pr.rasterNametag,
-      yoursOnly: () => Lr
+  39573: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      capturePreviewPicture: () => lf,
+      holdPreviewsLow: () => Lf.f,
+      openLiveFigure: () => Kf,
+      pageRenderBackend: () => rf.S,
+      rasterNametag: () => Jf.rasterNametag,
+      yoursOnly: () => Tf
     });
-    var mr = or(37486),
-      xr = or(37476),
-      Vr = or(39570),
-      Zr = or(39574),
-      dr = or(5110),
-      Rr = or(5793);
-    var gr = or(39577),
-      Xr = or(39586);
-    const nr = 16,
-      Sr = 40;
-    let Er = null;
+    var bf = If(37471),
+      ef = If(37459),
+      Lf = If(39580),
+      nf = If(39589),
+      Ef = If(5080),
+      af = If(5785);
+    var df = If(39595),
+      sf = If(39602);
+    const Df = 16,
+      zf = 40;
+    let uf = null;
 
-    function Br(rr, Wr) {
+    function Xf(ff, tf) {
       let {
-        canvas: or,
-        x: mr,
-        width: xr
-      } = rr;
-      if (0 === xr || 0 === or.height) return null;
-      if (Er ??= document.createElement("canvas").getContext("2d", {
+        canvas: If,
+        x: bf,
+        width: ef
+      } = ff;
+      if (0 === ef || 0 === If.height) return null;
+      if (uf ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === Er) return null;
-      const Vr = Er.canvas;
-      Vr.height = Math.min(or.height, Wr), Vr.width = Math.max(1, Math.round(xr * Vr.height / or.height));
-      const Zr = Er;
-      return Zr.imageSmoothingQuality = "high", Zr.drawImage(or, mr, 0, xr, or.height, 0, 0, Vr.width, Vr.height), {
-        cols: Vr.width,
-        rows: Vr.height,
-        pixels: Zr.getImageData(0, 0, Vr.width, Vr.height).data
+        }), null === uf) return null;
+      const Lf = uf.canvas;
+      Lf.height = Math.min(If.height, tf), Lf.width = Math.max(1, Math.round(ef * Lf.height / If.height));
+      const nf = uf;
+      return nf.imageSmoothingQuality = "high", nf.drawImage(If, bf, 0, ef, If.height, 0, 0, Lf.width, Lf.height), {
+        cols: Lf.width,
+        rows: Lf.height,
+        pixels: nf.getImageData(0, 0, Lf.width, Lf.height).data
       }
     }
-    var Nr = or(727),
-      Ur = or(4217);
-    const zr = 30,
-      Dr = 1e4;
-    var pr = or(39599),
-      Kr = or(39726);
-    const Lr = !1,
-      lr = {
+    var of = If(755), Cf = If(4240);
+    const wf = 30,
+      Uf = 1e4;
+    var Jf = If(39619),
+      rf = If(39740);
+    const Tf = !1,
+      Of = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: Vr.x
+        skip: Lf.x
       },
-      Qr = Zr.e * Rr.f / Rr.e;
+      kf = nf.c * af.g / af.c;
 
-    function Fr(rr, Wr, or, Rr) {
-      const Er = xr.j.openCharacter(rr, "player");
-      let pr = !1,
-        Kr = !1,
-        Lr = null,
-        Fr = {
-          alpha: mr.c.player.yaw,
-          beta: mr.c.player.pitch
+    function Kf(ff, tf, If, af) {
+      const uf = ef.e.openCharacter(ff, "player");
+      let Jf = !1,
+        rf = !1,
+        Tf = null,
+        Kf = {
+          alpha: bf.e.player.yaw,
+          beta: bf.e.player.pitch
         };
-      let ar = null,
-        Cr = null;
-      const Ar = async () => {
-        const rr = Er.dev.canvas(),
-          Wr = await (mr = () => rr.isConnected && function(rr) {
-            const Wr = Br((0, gr.e)(rr), nr);
-            return null !== Wr && (0, Xr.c)(Wr.pixels)
-          }(rr), xr = Vr.b, Zr = () => !pr && Er.isReady(), dr = lr, new Promise((rr => {
-            let Wr = Number.NEGATIVE_INFINITY;
-            const or = () => {
-              xr((() => {
+      let lf = null,
+        Bf = null;
+      const Qf = async () => {
+        const ff = uf.dev.canvas(),
+          tf = await (bf = () => ff.isConnected && function(ff) {
+            const tf = Xf((0, df.c)(ff), Df);
+            return null !== tf && (0, sf.b)(tf.pixels)
+          }(ff), ef = Lf.c, nf = () => !Jf && uf.isReady(), Ef = Of, new Promise((ff => {
+            let tf = Number.NEGATIVE_INFINITY;
+            const If = () => {
+              ef((() => {
                 try {
-                  if (!Zr()) return void rr(!1);
-                  if (dr.skip()) return void rr(!0);
-                  const xr = dr.now();
-                  if (xr - Wr >= dr.minGapMs && (Wr = xr, mr())) return void rr(!0);
-                  or()
-                } catch (xr) {
-                  console.warn("[loading-character] couldn't read a figure's frame", xr), rr(!1)
+                  if (!nf()) return void ff(!1);
+                  if (Ef.skip()) return void ff(!0);
+                  const ef = Ef.now();
+                  if (ef - tf >= Ef.minGapMs && (tf = ef, bf())) return void ff(!0);
+                  If()
+                } catch (ef) {
+                  console.warn("[loading-character] couldn't read a figure's frame", ef), ff(!1)
                 }
               }))
             };
-            or()
+            If()
           })));
-        var mr, xr, Zr, dr;
-        return !Wr || pr || Kr || (Kr = !0, or(!0)), Wr
+        var bf, ef, nf, Ef;
+        return !tf || Jf || rf || (rf = !0, If(!0)), tf
       };
-      return Er.ready.then((() => !pr && function(rr, Wr, or) {
-        for (const Zr of Nr.p) {
-          var mr;
-          rr.setCosmetic(Zr, null !== (mr = Wr.cosmetics[Zr]) && void 0 !== mr ? mr : (0, Ur.b)(Zr))
+      return uf.ready.then((() => !Jf && function(ff, tf, If) {
+        for (const nf of of.t) {
+          var bf;
+          ff.setCosmetic(nf, null !== (bf = tf.cosmetics[nf]) && void 0 !== bf ? bf : (0, Cf.c)(nf))
         }
-        const xr = Promise.all(Nr.p.map((Wr => rr.untilDrawn(Wr)))).then((() => !0)),
-          Vr = new Promise((rr => {
+        const ef = Promise.all(of.t.map((tf => ff.untilDrawn(tf)))).then((() => !0)),
+          Lf = new Promise((ff => {
             setTimeout((() => {
-              or((() => {
-                rr(!1)
+              If((() => {
+                ff(!1)
               }))
-            }), Dr)
+            }), Uf)
           }));
-        return Promise.race([xr, Vr])
-      }(Er, Wr, Vr.b))).then((async rr => {
-        if (!pr && Er.isReady() && await Ar() && rr) return (0, gr.h)(Er.dev.canvas(), (() => !pr && Er.isReady()), Rr, zr)
-      })).catch((rr => {
-        console.warn("[loading-character] a figure couldn't draw", rr)
+        return Promise.race([ef, Lf])
+      }(uf, tf, Lf.c))).then((async ff => {
+        if (!Jf && uf.isReady() && await Qf() && ff) return (0, df.e)(uf.dev.canvas(), (() => !Jf && uf.isReady()), af, wf)
+      })).catch((ff => {
+        console.warn("[loading-character] a figure couldn't draw", ff)
       })), {
-        resize: (rr, Wr) => {
-          const mr = (0, Zr.h)(rr, Wr, window.devicePixelRatio, void 0, Qr),
-            xr = null !== Lr && (Lr[0] !== mr[0] || Lr[1] !== mr[1]);
-          Lr = mr, Er.resize(rr, Wr, Qr), xr && Kr && (Kr = !1, or(!1), Ar())
+        resize: (ff, tf) => {
+          const bf = (0, nf.f)(ff, tf, window.devicePixelRatio, void 0, kf),
+            ef = null !== Tf && (Tf[0] !== bf[0] || Tf[1] !== bf[1]);
+          Tf = bf, uf.resize(ff, tf, kf), ef && rf && (rf = !1, If(!1), Qf())
         },
-        turn: (rr, Wr) => {
-          !pr && Er.isReady() && ((rr, Wr) => {
-            Fr = (0, dr.j)(Fr, rr, Wr), Er.setOrbit({
-              yaw: Fr.alpha,
-              pitch: Fr.beta
+        turn: (ff, tf) => {
+          !Jf && uf.isReady() && ((ff, tf) => {
+            Kf = (0, Ef.m)(Kf, ff, tf), uf.setOrbit({
+              yaw: Kf.alpha,
+              pitch: Kf.beta
             })
-          })(rr, Wr)
+          })(ff, tf)
         },
         readHitMask: () => {
-          var rr;
-          null === (rr = Cr) || void 0 === rr || rr();
-          const Wr = rr => {
-            Cr = (0, Vr.b)((() => {
-              Cr = null;
-              const or = Er.dev.canvas(),
-                mr = !pr && Er.isReady() && or.isConnected ? function(rr) {
-                  const Wr = Br({
-                    canvas: rr,
+          var ff;
+          null === (ff = Bf) || void 0 === ff || ff();
+          const tf = ff => {
+            Bf = (0, Lf.c)((() => {
+              Bf = null;
+              const If = uf.dev.canvas(),
+                bf = !Jf && uf.isReady() && If.isConnected ? function(ff) {
+                  const tf = Xf({
+                    canvas: ff,
                     x: 0,
-                    width: rr.width
-                  }, Sr);
-                  if (null === Wr || !(0, Xr.c)(Wr.pixels)) return null;
-                  const or = new Uint8Array(Wr.cols * Wr.rows);
-                  for (let mr = 0; mr < or.length; mr++) or[mr] = 0 !== Wr.pixels[4 * mr + 3] ? 1 : 0;
+                    width: ff.width
+                  }, zf);
+                  if (null === tf || !(0, sf.b)(tf.pixels)) return null;
+                  const If = new Uint8Array(tf.cols * tf.rows);
+                  for (let bf = 0; bf < If.length; bf++) If[bf] = 0 !== tf.pixels[4 * bf + 3] ? 1 : 0;
                   return {
-                    cols: Wr.cols,
-                    rows: Wr.rows,
-                    drawn: or
+                    cols: tf.cols,
+                    rows: tf.rows,
+                    drawn: If
                   }
-                }(or) : null;
-              null !== mr ? ar = mr : rr > 1 && !pr && Wr(rr - 1)
+                }(If) : null;
+              null !== bf ? lf = bf : ff > 1 && !Jf && tf(ff - 1)
             }))
           };
-          Wr(zr)
+          tf(wf)
         },
-        hitMask: () => ar,
+        hitMask: () => lf,
         close: () => {
-          var rr;
-          pr = !0, null === (rr = Cr) || void 0 === rr || rr(), Er.close()
+          var ff;
+          Jf = !0, null === (ff = Bf) || void 0 === ff || ff(), uf.close()
         }
       }
     }
 
-    function ar(rr, Wr) {
-      return new Promise((or => {
-        const mr = xr => {
-          (0, Vr.b)((() => {
-            if (!Wr()) return void or(null);
-            const Vr = rr.isConnected ? (0, gr.i)((0, gr.e)(rr)) : null;
-            null !== Vr || xr <= 1 || !rr.isConnected ? or(Vr) : mr(xr - 1)
+    function lf(ff, tf) {
+      return new Promise((If => {
+        const bf = ef => {
+          (0, Lf.c)((() => {
+            if (!tf()) return void If(null);
+            const Lf = ff.isConnected ? (0, df.g)((0, df.c)(ff)) : null;
+            null !== Lf || ef <= 1 || !ff.isConnected ? If(Lf) : bf(ef - 1)
           }))
         };
-        mr(zr)
+        bf(wf)
       }))
     }
   },
-  39574: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      h: () => Vr
+  39589: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      f: () => Lf
     });
-    const mr = 4e5,
-      xr = 2;
+    const bf = 4e5,
+      ef = 2;
 
-    function Vr(rr, Wr, or) {
-      let [Vr, Zr] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [rr, Wr], dr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : mr, Rr = Math.min(Number.isFinite(or) && or > 0 ? or : 1, xr);
-      const gr = Math.max(0, Vr, rr) * Math.max(0, Zr, Wr) * Rr * Rr;
-      return gr > dr && (Rr *= Math.sqrt(dr / gr)), [Math.max(1, Math.floor(Math.max(0, rr) * Rr)), Math.max(1, Math.floor(Math.max(0, Wr) * Rr))]
+    function Lf(ff, tf, If) {
+      let [Lf, nf] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ff, tf], Ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : bf, af = Math.min(Number.isFinite(If) && If > 0 ? If : 1, ef);
+      const df = Math.max(0, Lf, ff) * Math.max(0, nf, tf) * af * af;
+      return df > Ef && (af *= Math.sqrt(Ef / df)), [Math.max(1, Math.floor(Math.max(0, ff) * af)), Math.max(1, Math.floor(Math.max(0, tf) * af))]
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

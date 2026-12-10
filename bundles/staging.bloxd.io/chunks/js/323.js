@@ -1,181 +1,181 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  53231: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => DW,
-      g: () => kr,
-      ChangeSet: () => hr,
-      j: () => wW,
-      n: () => Mr,
-      q: () => cW,
-      r: () => Hr,
-      v: () => Or,
-      y: () => xW,
-      E: () => MW,
-      A: () => JW,
-      F: () => GW,
-      H: () => LW,
-      I: () => Pr,
-      M: () => Nr,
-      P: () => lW,
-      R: () => Cr,
-      V: () => fr,
-      X: () => bW,
-      Z: () => ro,
-      _: () => ar,
-      bb: () => Wo,
-      cb: () => Ar
+  53258: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => rt,
+      e: () => Vf,
+      ChangeSet: () => jf,
+      i: () => Vt,
+      k: () => Gf,
+      l: () => yt,
+      p: () => Mf,
+      q: () => Sf,
+      r: () => nt,
+      y: () => xt,
+      u: () => it,
+      C: () => ht,
+      F: () => kt,
+      G: () => ft,
+      J: () => of,
+      N: () => Kt,
+      P: () => Bf,
+      Q: () => Yf,
+      R: () => mt,
+      V: () => bI,
+      Y: () => lf,
+      $: () => eI,
+      bb: () => Qf
     });
-    let mr = [],
-      xr = [];
+    let bf = [],
+      ef = [];
 
-    function Vr(rr) {
-      if (rr < 768) return !1;
-      for (let Wr = 0, or = mr.length;;) {
-        let Vr = Wr + or >> 1;
-        if (rr < mr[Vr]) or = Vr;
+    function Lf(ff) {
+      if (ff < 768) return !1;
+      for (let tf = 0, If = bf.length;;) {
+        let Lf = tf + If >> 1;
+        if (ff < bf[Lf]) If = Lf;
         else {
-          if (!(rr >= xr[Vr])) return !0;
-          Wr = Vr + 1
+          if (!(ff >= ef[Lf])) return !0;
+          tf = Lf + 1
         }
-        if (Wr == or) return !1
+        if (tf == If) return !1
       }
     }
 
-    function Zr(rr) {
-      return rr >= 127462 && rr <= 127487
+    function nf(ff) {
+      return ff >= 127462 && ff <= 127487
     }(() => {
-      let rr = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((rr => rr ? parseInt(rr, 36) : 1));
-      for (let Wr = 0, or = 0; Wr < rr.length; Wr++)(Wr % 2 ? xr : mr).push(or += rr[Wr])
+      let ff = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ff => ff ? parseInt(ff, 36) : 1));
+      for (let tf = 0, If = 0; tf < ff.length; tf++)(tf % 2 ? ef : bf).push(If += ff[tf])
     })();
-    const dr = 8205;
+    const Ef = 8205;
 
-    function Rr(rr, Wr) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? gr : Xr)(rr, Wr, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function af(ff, tf) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? df : sf)(ff, tf, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function gr(rr, Wr, or) {
-      if (Wr == rr.length) return Wr;
-      Wr && Sr(rr.charCodeAt(Wr)) && Er(rr.charCodeAt(Wr - 1)) && Wr--;
-      let mr = nr(rr, Wr);
-      for (Wr += Br(mr); Wr < rr.length;) {
-        let xr = nr(rr, Wr);
-        if (mr == dr || xr == dr || or && Vr(xr)) Wr += Br(xr), mr = xr;
+    function df(ff, tf, If) {
+      if (tf == ff.length) return tf;
+      tf && zf(ff.charCodeAt(tf)) && uf(ff.charCodeAt(tf - 1)) && tf--;
+      let bf = Df(ff, tf);
+      for (tf += Xf(bf); tf < ff.length;) {
+        let ef = Df(ff, tf);
+        if (bf == Ef || ef == Ef || If && Lf(ef)) tf += Xf(ef), bf = ef;
         else {
-          if (!Zr(xr)) break;
+          if (!nf(ef)) break;
           {
-            let or = 0,
-              mr = Wr - 2;
-            for (; mr >= 0 && Zr(nr(rr, mr));) or++, mr -= 2;
-            if (or % 2 == 0) break;
-            Wr += 2
+            let If = 0,
+              bf = tf - 2;
+            for (; bf >= 0 && nf(Df(ff, bf));) If++, bf -= 2;
+            if (If % 2 == 0) break;
+            tf += 2
           }
         }
       }
-      return Wr
+      return tf
     }
 
-    function Xr(rr, Wr, or) {
-      for (; Wr > 0;) {
-        let mr = gr(rr, Wr - 2, or);
-        if (mr < Wr) return mr;
-        Wr--
+    function sf(ff, tf, If) {
+      for (; tf > 0;) {
+        let bf = df(ff, tf - 2, If);
+        if (bf < tf) return bf;
+        tf--
       }
       return 0
     }
 
-    function nr(rr, Wr) {
-      let or = rr.charCodeAt(Wr);
-      if (!Er(or) || Wr + 1 == rr.length) return or;
-      let mr = rr.charCodeAt(Wr + 1);
-      return Sr(mr) ? mr - 56320 + (or - 55296 << 10) + 65536 : or
+    function Df(ff, tf) {
+      let If = ff.charCodeAt(tf);
+      if (!uf(If) || tf + 1 == ff.length) return If;
+      let bf = ff.charCodeAt(tf + 1);
+      return zf(bf) ? bf - 56320 + (If - 55296 << 10) + 65536 : If
     }
 
-    function Sr(rr) {
-      return rr >= 56320 && rr < 57344
+    function zf(ff) {
+      return ff >= 56320 && ff < 57344
     }
 
-    function Er(rr) {
-      return rr >= 55296 && rr < 56320
+    function uf(ff) {
+      return ff >= 55296 && ff < 56320
     }
 
-    function Br(rr) {
-      return rr < 65536 ? 1 : 2
+    function Xf(ff) {
+      return ff < 65536 ? 1 : 2
     }
-    class Nr {
-      lineAt(rr) {
-        if (rr < 0 || rr > this.length) throw new RangeError(`Invalid position ${rr} in document of length ${this.length}`);
-        return this.lineInner(rr, !1, 1, 0)
+    class of {
+      lineAt(ff) {
+        if (ff < 0 || ff > this.length) throw new RangeError(`Invalid position ${ff} in document of length ${this.length}`);
+        return this.lineInner(ff, !1, 1, 0)
       }
-      line(rr) {
-        if (rr < 1 || rr > this.lines) throw new RangeError(`Invalid line number ${rr} in ${this.lines}-line document`);
-        return this.lineInner(rr, !0, 1, 0)
+      line(ff) {
+        if (ff < 1 || ff > this.lines) throw new RangeError(`Invalid line number ${ff} in ${this.lines}-line document`);
+        return this.lineInner(ff, !0, 1, 0)
       }
-      replace(rr, Wr, or) {
-        [rr, Wr] = Fr(this, rr, Wr);
-        let mr = [];
-        return this.decompose(0, rr, mr, 2), or.length && or.decompose(0, or.length, mr, 3), this.decompose(Wr, this.length, mr, 1), zr.from(mr, this.length - (Wr - rr) + or.length)
+      replace(ff, tf, If) {
+        [ff, tf] = Kf(this, ff, tf);
+        let bf = [];
+        return this.decompose(0, ff, bf, 2), If.length && If.decompose(0, If.length, bf, 3), this.decompose(tf, this.length, bf, 1), wf.from(bf, this.length - (tf - ff) + If.length)
       }
-      append(rr) {
-        return this.replace(this.length, this.length, rr)
+      append(ff) {
+        return this.replace(this.length, this.length, ff)
       }
-      slice(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [rr, Wr] = Fr(this, rr, Wr);
-        let or = [];
-        return this.decompose(rr, Wr, or, 0), zr.from(or, Wr - rr)
+      slice(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [ff, tf] = Kf(this, ff, tf);
+        let If = [];
+        return this.decompose(ff, tf, If, 0), wf.from(If, tf - ff)
       }
-      eq(rr) {
-        if (rr == this) return !0;
-        if (rr.length != this.length || rr.lines != this.lines) return !1;
-        let Wr = this.scanIdentical(rr, 1),
-          or = this.length - this.scanIdentical(rr, -1),
-          mr = new Kr(this),
-          xr = new Kr(rr);
-        for (let Vr = Wr, Zr = Wr;;) {
-          if (mr.next(Vr), xr.next(Vr), Vr = 0, mr.lineBreak != xr.lineBreak || mr.done != xr.done || mr.value != xr.value) return !1;
-          if (Zr += mr.value.length, mr.done || Zr >= or) return !0
+      eq(ff) {
+        if (ff == this) return !0;
+        if (ff.length != this.length || ff.lines != this.lines) return !1;
+        let tf = this.scanIdentical(ff, 1),
+          If = this.length - this.scanIdentical(ff, -1),
+          bf = new rf(this),
+          ef = new rf(ff);
+        for (let Lf = tf, nf = tf;;) {
+          if (bf.next(Lf), ef.next(Lf), Lf = 0, bf.lineBreak != ef.lineBreak || bf.done != ef.done || bf.value != ef.value) return !1;
+          if (nf += bf.value.length, bf.done || nf >= If) return !0
         }
       }
       iter() {
-        return new Kr(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new rf(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new Lr(this, rr, Wr)
+      iterRange(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new Tf(this, ff, tf)
       }
-      iterLines(rr, Wr) {
-        let or;
-        if (null == rr) or = this.iter();
+      iterLines(ff, tf) {
+        let If;
+        if (null == ff) If = this.iter();
         else {
-          null == Wr && (Wr = this.lines + 1);
-          let mr = this.line(rr).from;
-          or = this.iterRange(mr, Math.max(mr, Wr == this.lines + 1 ? this.length : Wr <= 1 ? 0 : this.line(Wr - 1).to))
+          null == tf && (tf = this.lines + 1);
+          let bf = this.line(ff).from;
+          If = this.iterRange(bf, Math.max(bf, tf == this.lines + 1 ? this.length : tf <= 1 ? 0 : this.line(tf - 1).to))
         }
-        return new lr(or)
+        return new Of(If)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let rr = [];
-        return this.flatten(rr), rr
+        let ff = [];
+        return this.flatten(ff), ff
       }
       constructor() {}
-      static of (rr) {
-        if (0 == rr.length) throw new RangeError("A document must have at least one line");
-        return 1 != rr.length || rr[0] ? rr.length <= 32 ? new Ur(rr) : zr.from(Ur.split(rr, [])) : Nr.empty
+      static of (ff) {
+        if (0 == ff.length) throw new RangeError("A document must have at least one line");
+        return 1 != ff.length || ff[0] ? ff.length <= 32 ? new Cf(ff) : wf.from(Cf.split(ff, [])) : of.empty
       }
     }
-    class Ur extends Nr {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(rr) {
-          let Wr = -1;
-          for (let or of rr) Wr += or.length + 1;
-          return Wr
-        }(rr);
-        super(), this.text = rr, this.length = Wr
+    class Cf extends of {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ff) {
+          let tf = -1;
+          for (let If of ff) tf += If.length + 1;
+          return tf
+        }(ff);
+        super(), this.text = ff, this.length = tf
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(rr, Wr, or, mr) {
-        for (let xr = 0;; xr++) {
-          let Vr = this.text[xr],
-            Zr = mr + Vr.length;
-          if ((Wr ? or : Zr) >= rr) return new Qr(mr, Zr, or, Vr);
-          mr = Zr + 1, or++
+      lineInner(ff, tf, If, bf) {
+        for (let ef = 0;; ef++) {
+          let Lf = this.text[ef],
+            nf = bf + Lf.length;
+          if ((tf ? If : nf) >= ff) return new kf(bf, nf, If, Lf);
+          bf = nf + 1, If++
         }
       }
-      decompose(rr, Wr, or, mr) {
-        let xr = rr <= 0 && Wr >= this.length ? this : new Ur(pr(this.text, rr, Wr), Math.min(Wr, this.length) - Math.max(0, rr));
-        if (1 & mr) {
-          let rr = or.pop(),
-            Wr = Dr(xr.text, rr.text.slice(), 0, xr.length);
-          if (Wr.length <= 32) or.push(new Ur(Wr, rr.length + xr.length));
+      decompose(ff, tf, If, bf) {
+        let ef = ff <= 0 && tf >= this.length ? this : new Cf(Jf(this.text, ff, tf), Math.min(tf, this.length) - Math.max(0, ff));
+        if (1 & bf) {
+          let ff = If.pop(),
+            tf = Uf(ef.text, ff.text.slice(), 0, ef.length);
+          if (tf.length <= 32) If.push(new Cf(tf, ff.length + ef.length));
           else {
-            let rr = Wr.length >> 1;
-            or.push(new Ur(Wr.slice(0, rr)), new Ur(Wr.slice(rr)))
+            let ff = tf.length >> 1;
+            If.push(new Cf(tf.slice(0, ff)), new Cf(tf.slice(ff)))
           }
-        } else or.push(xr)
+        } else If.push(ef)
       }
-      replace(rr, Wr, or) {
-        if (!(or instanceof Ur)) return super.replace(rr, Wr, or);
-        [rr, Wr] = Fr(this, rr, Wr);
-        let mr = Dr(this.text, Dr(or.text, pr(this.text, 0, rr)), Wr),
-          xr = this.length + or.length - (Wr - rr);
-        return mr.length <= 32 ? new Ur(mr, xr) : zr.from(Ur.split(mr, []), xr)
+      replace(ff, tf, If) {
+        if (!(If instanceof Cf)) return super.replace(ff, tf, If);
+        [ff, tf] = Kf(this, ff, tf);
+        let bf = Uf(this.text, Uf(If.text, Jf(this.text, 0, ff)), tf),
+          ef = this.length + If.length - (tf - ff);
+        return bf.length <= 32 ? new Cf(bf, ef) : wf.from(Cf.split(bf, []), ef)
       }
-      sliceString(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [rr, Wr] = Fr(this, rr, Wr);
-        let mr = "";
-        for (let xr = 0, Vr = 0; xr <= Wr && Vr < this.text.length; Vr++) {
-          let Zr = this.text[Vr],
-            dr = xr + Zr.length;
-          xr > rr && Vr && (mr += or), rr < dr && Wr > xr && (mr += Zr.slice(Math.max(0, rr - xr), Wr - xr)), xr = dr + 1
+      sliceString(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ff, tf] = Kf(this, ff, tf);
+        let bf = "";
+        for (let ef = 0, Lf = 0; ef <= tf && Lf < this.text.length; Lf++) {
+          let nf = this.text[Lf],
+            Ef = ef + nf.length;
+          ef > ff && Lf && (bf += If), ff < Ef && tf > ef && (bf += nf.slice(Math.max(0, ff - ef), tf - ef)), ef = Ef + 1
         }
-        return mr
+        return bf
       }
-      flatten(rr) {
-        for (let Wr of this.text) rr.push(Wr)
+      flatten(ff) {
+        for (let tf of this.text) ff.push(tf)
       }
       scanIdentical() {
         return 0
       }
-      static split(rr, Wr) {
-        let or = [],
-          mr = -1;
-        for (let xr of rr) or.push(xr), mr += xr.length + 1, 32 == or.length && (Wr.push(new Ur(or, mr)), or = [], mr = -1);
-        return mr > -1 && Wr.push(new Ur(or, mr)), Wr
+      static split(ff, tf) {
+        let If = [],
+          bf = -1;
+        for (let ef of ff) If.push(ef), bf += ef.length + 1, 32 == If.length && (tf.push(new Cf(If, bf)), If = [], bf = -1);
+        return bf > -1 && tf.push(new Cf(If, bf)), tf
       }
     }
-    class zr extends Nr {
-      constructor(rr, Wr) {
-        super(), this.children = rr, this.length = Wr, this.lines = 0;
-        for (let or of rr) this.lines += or.lines
+    class wf extends of {
+      constructor(ff, tf) {
+        super(), this.children = ff, this.length = tf, this.lines = 0;
+        for (let If of ff) this.lines += If.lines
       }
-      lineInner(rr, Wr, or, mr) {
-        for (let xr = 0;; xr++) {
-          let Vr = this.children[xr],
-            Zr = mr + Vr.length,
-            dr = or + Vr.lines - 1;
-          if ((Wr ? dr : Zr) >= rr) return Vr.lineInner(rr, Wr, or, mr);
-          mr = Zr + 1, or = dr + 1
+      lineInner(ff, tf, If, bf) {
+        for (let ef = 0;; ef++) {
+          let Lf = this.children[ef],
+            nf = bf + Lf.length,
+            Ef = If + Lf.lines - 1;
+          if ((tf ? Ef : nf) >= ff) return Lf.lineInner(ff, tf, If, bf);
+          bf = nf + 1, If = Ef + 1
         }
       }
-      decompose(rr, Wr, or, mr) {
-        for (let xr = 0, Vr = 0; Vr <= Wr && xr < this.children.length; xr++) {
-          let Zr = this.children[xr],
-            dr = Vr + Zr.length;
-          if (rr <= dr && Wr >= Vr) {
-            let xr = mr & ((Vr <= rr ? 1 : 0) | (dr >= Wr ? 2 : 0));
-            Vr >= rr && dr <= Wr && !xr ? or.push(Zr) : Zr.decompose(rr - Vr, Wr - Vr, or, xr)
+      decompose(ff, tf, If, bf) {
+        for (let ef = 0, Lf = 0; Lf <= tf && ef < this.children.length; ef++) {
+          let nf = this.children[ef],
+            Ef = Lf + nf.length;
+          if (ff <= Ef && tf >= Lf) {
+            let ef = bf & ((Lf <= ff ? 1 : 0) | (Ef >= tf ? 2 : 0));
+            Lf >= ff && Ef <= tf && !ef ? If.push(nf) : nf.decompose(ff - Lf, tf - Lf, If, ef)
           }
-          Vr = dr + 1
+          Lf = Ef + 1
         }
       }
-      replace(rr, Wr, or) {
-        if ([rr, Wr] = Fr(this, rr, Wr), or.lines < this.lines)
-          for (let mr = 0, xr = 0; mr < this.children.length; mr++) {
-            let Vr = this.children[mr],
-              Zr = xr + Vr.length;
-            if (rr >= xr && Wr <= Zr) {
-              let dr = Vr.replace(rr - xr, Wr - xr, or),
-                Rr = this.lines - Vr.lines + dr.lines;
-              if (dr.lines < Rr >> 4 && dr.lines > Rr >> 6) {
-                let xr = this.children.slice();
-                return xr[mr] = dr, new zr(xr, this.length - (Wr - rr) + or.length)
+      replace(ff, tf, If) {
+        if ([ff, tf] = Kf(this, ff, tf), If.lines < this.lines)
+          for (let bf = 0, ef = 0; bf < this.children.length; bf++) {
+            let Lf = this.children[bf],
+              nf = ef + Lf.length;
+            if (ff >= ef && tf <= nf) {
+              let Ef = Lf.replace(ff - ef, tf - ef, If),
+                af = this.lines - Lf.lines + Ef.lines;
+              if (Ef.lines < af >> 4 && Ef.lines > af >> 6) {
+                let ef = this.children.slice();
+                return ef[bf] = Ef, new wf(ef, this.length - (tf - ff) + If.length)
               }
-              return super.replace(xr, Zr, dr)
+              return super.replace(ef, nf, Ef)
             }
-            xr = Zr + 1
+            ef = nf + 1
           }
-        return super.replace(rr, Wr, or)
+        return super.replace(ff, tf, If)
       }
-      sliceString(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [rr, Wr] = Fr(this, rr, Wr);
-        let mr = "";
-        for (let xr = 0, Vr = 0; xr < this.children.length && Vr <= Wr; xr++) {
-          let Zr = this.children[xr],
-            dr = Vr + Zr.length;
-          Vr > rr && xr && (mr += or), rr < dr && Wr > Vr && (mr += Zr.sliceString(rr - Vr, Wr - Vr, or)), Vr = dr + 1
+      sliceString(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ff, tf] = Kf(this, ff, tf);
+        let bf = "";
+        for (let ef = 0, Lf = 0; ef < this.children.length && Lf <= tf; ef++) {
+          let nf = this.children[ef],
+            Ef = Lf + nf.length;
+          Lf > ff && ef && (bf += If), ff < Ef && tf > Lf && (bf += nf.sliceString(ff - Lf, tf - Lf, If)), Lf = Ef + 1
         }
-        return mr
+        return bf
       }
-      flatten(rr) {
-        for (let Wr of this.children) Wr.flatten(rr)
+      flatten(ff) {
+        for (let tf of this.children) tf.flatten(ff)
       }
-      scanIdentical(rr, Wr) {
-        if (!(rr instanceof zr)) return 0;
-        let or = 0,
-          [mr, xr, Vr, Zr] = Wr > 0 ? [0, 0, this.children.length, rr.children.length] : [this.children.length - 1, rr.children.length - 1, -1, -1];
-        for (;; mr += Wr, xr += Wr) {
-          if (mr == Vr || xr == Zr) return or;
-          let dr = this.children[mr],
-            Rr = rr.children[xr];
-          if (dr != Rr) return or + dr.scanIdentical(Rr, Wr);
-          or += dr.length + 1
+      scanIdentical(ff, tf) {
+        if (!(ff instanceof wf)) return 0;
+        let If = 0,
+          [bf, ef, Lf, nf] = tf > 0 ? [0, 0, this.children.length, ff.children.length] : [this.children.length - 1, ff.children.length - 1, -1, -1];
+        for (;; bf += tf, ef += tf) {
+          if (bf == Lf || ef == nf) return If;
+          let Ef = this.children[bf],
+            af = ff.children[ef];
+          if (Ef != af) return If + Ef.scanIdentical(af, tf);
+          If += Ef.length + 1
         }
       }
-      static from(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr.reduce(((rr, Wr) => rr + Wr.length + 1), -1),
-          or = 0;
-        for (let Sr of rr) or += Sr.lines;
-        if (or < 32) {
-          let or = [];
-          for (let Wr of rr) Wr.flatten(or);
-          return new Ur(or, Wr)
+      static from(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff.reduce(((ff, tf) => ff + tf.length + 1), -1),
+          If = 0;
+        for (let zf of ff) If += zf.lines;
+        if (If < 32) {
+          let If = [];
+          for (let tf of ff) tf.flatten(If);
+          return new Cf(If, tf)
         }
-        let mr = Math.max(32, or >> 5),
-          xr = mr << 1,
-          Vr = mr >> 1,
-          Zr = [],
-          dr = 0,
-          Rr = -1,
-          gr = [];
+        let bf = Math.max(32, If >> 5),
+          ef = bf << 1,
+          Lf = bf >> 1,
+          nf = [],
+          Ef = 0,
+          af = -1,
+          df = [];
 
-        function Xr(rr) {
-          let Wr;
-          if (rr.lines > xr && rr instanceof zr)
-            for (let or of rr.children) Xr(or);
-          else rr.lines > Vr && (dr > Vr || !dr) ? (nr(), Zr.push(rr)) : rr instanceof Ur && dr && (Wr = gr[gr.length - 1]) instanceof Ur && rr.lines + Wr.lines <= 32 ? (dr += rr.lines, Rr += rr.length + 1, gr[gr.length - 1] = new Ur(Wr.text.concat(rr.text), Wr.length + 1 + rr.length)) : (dr + rr.lines > mr && nr(), dr += rr.lines, Rr += rr.length + 1, gr.push(rr))
+        function sf(ff) {
+          let tf;
+          if (ff.lines > ef && ff instanceof wf)
+            for (let If of ff.children) sf(If);
+          else ff.lines > Lf && (Ef > Lf || !Ef) ? (Df(), nf.push(ff)) : ff instanceof Cf && Ef && (tf = df[df.length - 1]) instanceof Cf && ff.lines + tf.lines <= 32 ? (Ef += ff.lines, af += ff.length + 1, df[df.length - 1] = new Cf(tf.text.concat(ff.text), tf.length + 1 + ff.length)) : (Ef + ff.lines > bf && Df(), Ef += ff.lines, af += ff.length + 1, df.push(ff))
         }
 
-        function nr() {
-          0 != dr && (Zr.push(1 == gr.length ? gr[0] : zr.from(gr, Rr)), Rr = -1, dr = gr.length = 0)
+        function Df() {
+          0 != Ef && (nf.push(1 == df.length ? df[0] : wf.from(df, af)), af = -1, Ef = df.length = 0)
         }
-        for (let Sr of rr) Xr(Sr);
-        return nr(), 1 == Zr.length ? Zr[0] : new zr(Zr, Wr)
+        for (let zf of ff) sf(zf);
+        return Df(), 1 == nf.length ? nf[0] : new wf(nf, tf)
       }
     }
 
-    function Dr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let xr = 0, Vr = 0, Zr = !0; Vr < rr.length && xr <= mr; Vr++) {
-        let dr = rr[Vr],
-          Rr = xr + dr.length;
-        Rr >= or && (Rr > mr && (dr = dr.slice(0, mr - xr)), xr < or && (dr = dr.slice(or - xr)), Zr ? (Wr[Wr.length - 1] += dr, Zr = !1) : Wr.push(dr)), xr = Rr + 1
+    function Uf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let ef = 0, Lf = 0, nf = !0; Lf < ff.length && ef <= bf; Lf++) {
+        let Ef = ff[Lf],
+          af = ef + Ef.length;
+        af >= If && (af > bf && (Ef = Ef.slice(0, bf - ef)), ef < If && (Ef = Ef.slice(If - ef)), nf ? (tf[tf.length - 1] += Ef, nf = !1) : tf.push(Ef)), ef = af + 1
       }
-      return Wr
+      return tf
     }
 
-    function pr(rr, Wr, or) {
-      return Dr(rr, [""], Wr, or)
+    function Jf(ff, tf, If) {
+      return Uf(ff, [""], tf, If)
     }
-    Nr.empty = new Ur([""], 0);
-    class Kr {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = Wr, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [rr], this.offsets = [Wr > 0 ? 1 : (rr instanceof Ur ? rr.text.length : rr.children.length) << 1]
+    of.empty = new Cf([""], 0);
+    class rf {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = tf, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ff], this.offsets = [tf > 0 ? 1 : (ff instanceof Cf ? ff.text.length : ff.children.length) << 1]
       }
-      nextInner(rr, Wr) {
+      nextInner(ff, tf) {
         for (this.done = this.lineBreak = !1;;) {
-          let or = this.nodes.length - 1,
-            mr = this.nodes[or],
-            xr = this.offsets[or],
-            Vr = xr >> 1,
-            Zr = mr instanceof Ur ? mr.text.length : mr.children.length;
-          if (Vr == (Wr > 0 ? Zr : 0)) {
-            if (0 == or) return this.done = !0, this.value = "", this;
-            Wr > 0 && this.offsets[or - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & xr) == (Wr > 0 ? 0 : 1)) {
-            if (this.offsets[or] += Wr, 0 == rr) return this.lineBreak = !0, this.value = "\n", this;
-            rr--
-          } else if (mr instanceof Ur) {
-            let xr = mr.text[Vr + (Wr < 0 ? -1 : 0)];
-            if (this.offsets[or] += Wr, xr.length > Math.max(0, rr)) return this.value = 0 == rr ? xr : Wr > 0 ? xr.slice(rr) : xr.slice(0, xr.length - rr), this;
-            rr -= xr.length
+          let If = this.nodes.length - 1,
+            bf = this.nodes[If],
+            ef = this.offsets[If],
+            Lf = ef >> 1,
+            nf = bf instanceof Cf ? bf.text.length : bf.children.length;
+          if (Lf == (tf > 0 ? nf : 0)) {
+            if (0 == If) return this.done = !0, this.value = "", this;
+            tf > 0 && this.offsets[If - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & ef) == (tf > 0 ? 0 : 1)) {
+            if (this.offsets[If] += tf, 0 == ff) return this.lineBreak = !0, this.value = "\n", this;
+            ff--
+          } else if (bf instanceof Cf) {
+            let ef = bf.text[Lf + (tf < 0 ? -1 : 0)];
+            if (this.offsets[If] += tf, ef.length > Math.max(0, ff)) return this.value = 0 == ff ? ef : tf > 0 ? ef.slice(ff) : ef.slice(0, ef.length - ff), this;
+            ff -= ef.length
           } else {
-            let xr = mr.children[Vr + (Wr < 0 ? -1 : 0)];
-            rr > xr.length ? (rr -= xr.length, this.offsets[or] += Wr) : (Wr < 0 && this.offsets[or]--, this.nodes.push(xr), this.offsets.push(Wr > 0 ? 1 : (xr instanceof Ur ? xr.text.length : xr.children.length) << 1))
+            let ef = bf.children[Lf + (tf < 0 ? -1 : 0)];
+            ff > ef.length ? (ff -= ef.length, this.offsets[If] += tf) : (tf < 0 && this.offsets[If]--, this.nodes.push(ef), this.offsets.push(tf > 0 ? 1 : (ef instanceof Cf ? ef.text.length : ef.children.length) << 1))
           }
         }
       }
       next() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return rr < 0 && (this.nextInner(-rr, -this.dir), rr = this.value.length), this.nextInner(rr, this.dir)
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ff < 0 && (this.nextInner(-ff, -this.dir), ff = this.value.length), this.nextInner(ff, this.dir)
       }
     }
-    class Lr {
-      constructor(rr, Wr, or) {
-        this.value = "", this.done = !1, this.cursor = new Kr(rr, Wr > or ? -1 : 1), this.pos = Wr > or ? rr.length : 0, this.from = Math.min(Wr, or), this.to = Math.max(Wr, or)
+    class Tf {
+      constructor(ff, tf, If) {
+        this.value = "", this.done = !1, this.cursor = new rf(ff, tf > If ? -1 : 1), this.pos = tf > If ? ff.length : 0, this.from = Math.min(tf, If), this.to = Math.max(tf, If)
       }
-      nextInner(rr, Wr) {
-        if (Wr < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        rr += Math.max(0, Wr < 0 ? this.pos - this.to : this.from - this.pos);
-        let or = Wr < 0 ? this.pos - this.from : this.to - this.pos;
-        rr > or && (rr = or), or -= rr;
+      nextInner(ff, tf) {
+        if (tf < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        ff += Math.max(0, tf < 0 ? this.pos - this.to : this.from - this.pos);
+        let If = tf < 0 ? this.pos - this.from : this.to - this.pos;
+        ff > If && (ff = If), If -= ff;
         let {
-          value: mr
-        } = this.cursor.next(rr);
-        return this.pos += (mr.length + rr) * Wr, this.value = mr.length <= or ? mr : Wr < 0 ? mr.slice(mr.length - or) : mr.slice(0, or), this.done = !this.value, this
+          value: bf
+        } = this.cursor.next(ff);
+        return this.pos += (bf.length + ff) * tf, this.value = bf.length <= If ? bf : tf < 0 ? bf.slice(bf.length - If) : bf.slice(0, If), this.done = !this.value, this
       }
       next() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return rr < 0 ? rr = Math.max(rr, this.from - this.pos) : rr > 0 && (rr = Math.min(rr, this.to - this.pos)), this.nextInner(rr, this.cursor.dir)
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ff < 0 ? ff = Math.max(ff, this.from - this.pos) : ff > 0 && (ff = Math.min(ff, this.to - this.pos)), this.nextInner(ff, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class lr {
-      constructor(rr) {
-        this.inner = rr, this.afterBreak = !0, this.value = "", this.done = !1
+    class Of {
+      constructor(ff) {
+        this.inner = ff, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: Wr,
-            lineBreak: or,
-            value: mr
-          } = this.inner.next(rr);
-        return Wr && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Wr ? (this.done = !0, this.value = "") : or ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = mr, this.afterBreak = !1), this
+            done: tf,
+            lineBreak: If,
+            value: bf
+          } = this.inner.next(ff);
+        return tf && this.afterBreak ? (this.value = "", this.afterBreak = !1) : tf ? (this.done = !0, this.value = "") : If ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = bf, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (Nr.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (of.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, Kr.prototype[Symbol.iterator] = Lr.prototype[Symbol.iterator] = lr.prototype[Symbol.iterator] = function() {
+    }, rf.prototype[Symbol.iterator] = Tf.prototype[Symbol.iterator] = Of.prototype[Symbol.iterator] = function() {
       return this
     });
-    class Qr {
-      constructor(rr, Wr, or, mr) {
-        this.from = rr, this.to = Wr, this.number = or, this.text = mr
+    class kf {
+      constructor(ff, tf, If, bf) {
+        this.from = ff, this.to = tf, this.number = If, this.text = bf
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function Fr(rr, Wr, or) {
-      return [Wr = Math.max(0, Math.min(rr.length, Wr)), Math.max(Wr, Math.min(rr.length, or))]
+    function Kf(ff, tf, If) {
+      return [tf = Math.max(0, Math.min(ff.length, tf)), Math.max(tf, Math.min(ff.length, If))]
     }
 
-    function ar(rr, Wr) {
-      return Rr(rr, Wr, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function lf(ff, tf) {
+      return af(ff, tf, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function Cr(rr, Wr) {
-      let or = rr.charCodeAt(Wr);
-      if (!((mr = or) >= 55296 && mr < 56320) || Wr + 1 == rr.length) return or;
-      var mr;
-      let xr = rr.charCodeAt(Wr + 1);
-      return function(rr) {
-        return rr >= 56320 && rr < 57344
-      }(xr) ? xr - 56320 + (or - 55296 << 10) + 65536 : or
+    function Bf(ff, tf) {
+      let If = ff.charCodeAt(tf);
+      if (!((bf = If) >= 55296 && bf < 56320) || tf + 1 == ff.length) return If;
+      var bf;
+      let ef = ff.charCodeAt(tf + 1);
+      return function(ff) {
+        return ff >= 56320 && ff < 57344
+      }(ef) ? ef - 56320 + (If - 55296 << 10) + 65536 : If
     }
 
-    function Ar(rr) {
-      return rr <= 65535 ? String.fromCharCode(rr) : (rr -= 65536, String.fromCharCode(55296 + (rr >> 10), 56320 + (1023 & rr)))
+    function Qf(ff) {
+      return ff <= 65535 ? String.fromCharCode(ff) : (ff -= 65536, String.fromCharCode(55296 + (ff >> 10), 56320 + (1023 & ff)))
     }
 
-    function fr(rr) {
-      return rr < 65536 ? 1 : 2
+    function Yf(ff) {
+      return ff < 65536 ? 1 : 2
     }
-    const wr = /\r\n?|\n/;
-    var Or = function(rr) {
-      return rr[rr.Simple = 0] = "Simple", rr[rr.TrackDel = 1] = "TrackDel", rr[rr.TrackBefore = 2] = "TrackBefore", rr[rr.TrackAfter = 3] = "TrackAfter", rr
-    }(Or || (Or = {}));
-    class kr {
-      constructor(rr) {
-        this.sections = rr
+    const Af = /\r\n?|\n/;
+    var Sf = function(ff) {
+      return ff[ff.Simple = 0] = "Simple", ff[ff.TrackDel = 1] = "TrackDel", ff[ff.TrackBefore = 2] = "TrackBefore", ff[ff.TrackAfter = 3] = "TrackAfter", ff
+    }(Sf || (Sf = {}));
+    class Vf {
+      constructor(ff) {
+        this.sections = ff
       }
       get length() {
-        let rr = 0;
-        for (let Wr = 0; Wr < this.sections.length; Wr += 2) rr += this.sections[Wr];
-        return rr
+        let ff = 0;
+        for (let tf = 0; tf < this.sections.length; tf += 2) ff += this.sections[tf];
+        return ff
       }
       get newLength() {
-        let rr = 0;
-        for (let Wr = 0; Wr < this.sections.length; Wr += 2) {
-          let or = this.sections[Wr + 1];
-          rr += or < 0 ? this.sections[Wr] : or
+        let ff = 0;
+        for (let tf = 0; tf < this.sections.length; tf += 2) {
+          let If = this.sections[tf + 1];
+          ff += If < 0 ? this.sections[tf] : If
         }
-        return rr
+        return ff
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(rr) {
-        for (let Wr = 0, or = 0, mr = 0; Wr < this.sections.length;) {
-          let xr = this.sections[Wr++],
-            Vr = this.sections[Wr++];
-          Vr < 0 ? (rr(or, mr, xr), mr += xr) : mr += Vr, or += xr
+      iterGaps(ff) {
+        for (let tf = 0, If = 0, bf = 0; tf < this.sections.length;) {
+          let ef = this.sections[tf++],
+            Lf = this.sections[tf++];
+          Lf < 0 ? (ff(If, bf, ef), bf += ef) : bf += Lf, If += ef
         }
       }
-      iterChangedRanges(rr) {
-        Gr(this, rr, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(ff) {
+        yf(this, ff, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let rr = [];
-        for (let Wr = 0; Wr < this.sections.length;) {
-          let or = this.sections[Wr++],
-            mr = this.sections[Wr++];
-          mr < 0 ? rr.push(or, mr) : rr.push(mr, or)
+        let ff = [];
+        for (let tf = 0; tf < this.sections.length;) {
+          let If = this.sections[tf++],
+            bf = this.sections[tf++];
+          bf < 0 ? ff.push(If, bf) : ff.push(bf, If)
         }
-        return new kr(rr)
+        return new Vf(ff)
       }
-      composeDesc(rr) {
-        return this.empty ? rr : rr.empty ? this : er(this, rr)
+      composeDesc(ff) {
+        return this.empty ? ff : ff.empty ? this : hf(this, ff)
       }
-      mapDesc(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return rr.empty ? this : tr(this, rr, Wr)
+      mapDesc(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ff.empty ? this : mf(this, ff, tf)
       }
-      mapPos(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Or.Simple,
-          mr = 0,
-          xr = 0;
-        for (let Vr = 0; Vr < this.sections.length;) {
-          let Zr = this.sections[Vr++],
-            dr = this.sections[Vr++],
-            Rr = mr + Zr;
-          if (dr < 0) {
-            if (Rr > rr) return xr + (rr - mr);
-            xr += Zr
+      mapPos(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Sf.Simple,
+          bf = 0,
+          ef = 0;
+        for (let Lf = 0; Lf < this.sections.length;) {
+          let nf = this.sections[Lf++],
+            Ef = this.sections[Lf++],
+            af = bf + nf;
+          if (Ef < 0) {
+            if (af > ff) return ef + (ff - bf);
+            ef += nf
           } else {
-            if (or != Or.Simple && Rr >= rr && (or == Or.TrackDel && mr < rr && Rr > rr || or == Or.TrackBefore && mr < rr || or == Or.TrackAfter && Rr > rr)) return null;
-            if (Rr > rr || Rr == rr && Wr < 0 && !Zr) return rr == mr || Wr < 0 ? xr : xr + dr;
-            xr += dr
+            if (If != Sf.Simple && af >= ff && (If == Sf.TrackDel && bf < ff && af > ff || If == Sf.TrackBefore && bf < ff || If == Sf.TrackAfter && af > ff)) return null;
+            if (af > ff || af == ff && tf < 0 && !nf) return ff == bf || tf < 0 ? ef : ef + Ef;
+            ef += Ef
           }
-          mr = Rr
+          bf = af
         }
-        if (rr > mr) throw new RangeError(`Position ${rr} is out of range for changeset of length ${mr}`);
-        return xr
+        if (ff > bf) throw new RangeError(`Position ${ff} is out of range for changeset of length ${bf}`);
+        return ef
       }
-      touchesRange(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr;
-        for (let or = 0, mr = 0; or < this.sections.length && mr <= Wr;) {
-          let xr = mr + this.sections[or++];
-          if (this.sections[or++] >= 0 && mr <= Wr && xr >= rr) return !(mr < rr && xr > Wr) || "cover";
-          mr = xr
+      touchesRange(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff;
+        for (let If = 0, bf = 0; If < this.sections.length && bf <= tf;) {
+          let ef = bf + this.sections[If++];
+          if (this.sections[If++] >= 0 && bf <= tf && ef >= ff) return !(bf < ff && ef > tf) || "cover";
+          bf = ef
         }
         return !1
       }
       toString() {
-        let rr = "";
-        for (let Wr = 0; Wr < this.sections.length;) {
-          let or = this.sections[Wr++],
-            mr = this.sections[Wr++];
-          rr += (rr ? " " : "") + or + (mr >= 0 ? ":" + mr : "")
+        let ff = "";
+        for (let tf = 0; tf < this.sections.length;) {
+          let If = this.sections[tf++],
+            bf = this.sections[tf++];
+          ff += (ff ? " " : "") + If + (bf >= 0 ? ":" + bf : "")
         }
-        return rr
+        return ff
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(rr) {
-        if (!Array.isArray(rr) || rr.length % 2 || rr.some((rr => "number" != typeof rr))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new kr(rr)
+      static fromJSON(ff) {
+        if (!Array.isArray(ff) || ff.length % 2 || ff.some((ff => "number" != typeof ff))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new Vf(ff)
       }
-      static create(rr) {
-        return new kr(rr)
+      static create(ff) {
+        return new Vf(ff)
       }
     }
-    class hr extends kr {
-      constructor(rr, Wr) {
-        super(rr), this.inserted = Wr
+    class jf extends Vf {
+      constructor(ff, tf) {
+        super(ff), this.inserted = tf
       }
-      apply(rr) {
-        if (this.length != rr.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return Gr(this, ((Wr, or, mr, xr, Vr) => rr = rr.replace(mr, mr + (or - Wr), Vr)), !1), rr
+      apply(ff) {
+        if (this.length != ff.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return yf(this, ((tf, If, bf, ef, Lf) => ff = ff.replace(bf, bf + (If - tf), Lf)), !1), ff
       }
-      mapDesc(rr) {
-        return tr(this, rr, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(ff) {
+        return mf(this, ff, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(rr) {
-        let Wr = this.sections.slice(),
-          or = [];
-        for (let mr = 0, xr = 0; mr < Wr.length; mr += 2) {
-          let Vr = Wr[mr],
-            Zr = Wr[mr + 1];
-          if (Zr >= 0) {
-            Wr[mr] = Zr, Wr[mr + 1] = Vr;
-            let dr = mr >> 1;
-            for (; or.length < dr;) or.push(Nr.empty);
-            or.push(Vr ? rr.slice(xr, xr + Vr) : Nr.empty)
+      invert(ff) {
+        let tf = this.sections.slice(),
+          If = [];
+        for (let bf = 0, ef = 0; bf < tf.length; bf += 2) {
+          let Lf = tf[bf],
+            nf = tf[bf + 1];
+          if (nf >= 0) {
+            tf[bf] = nf, tf[bf + 1] = Lf;
+            let Ef = bf >> 1;
+            for (; If.length < Ef;) If.push(of.empty);
+            If.push(Lf ? ff.slice(ef, ef + Lf) : of.empty)
           }
-          xr += Vr
+          ef += Lf
         }
-        return new hr(Wr, or)
+        return new jf(tf, If)
       }
-      compose(rr) {
-        return this.empty ? rr : rr.empty ? this : er(this, rr, !0)
+      compose(ff) {
+        return this.empty ? ff : ff.empty ? this : hf(this, ff, !0)
       }
-      map(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return rr.empty ? this : tr(this, rr, Wr, !0)
+      map(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ff.empty ? this : mf(this, ff, tf, !0)
       }
-      iterChanges(rr) {
-        Gr(this, rr, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(ff) {
+        yf(this, ff, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return kr.create(this.sections)
+        return Vf.create(this.sections)
       }
-      filter(rr) {
-        let Wr = [],
-          or = [],
-          mr = [],
-          xr = new Ir(this);
-        rr: for (let Vr = 0, Zr = 0;;) {
-          let dr = Vr == rr.length ? 1e9 : rr[Vr++];
-          for (; Zr < dr || Zr == dr && 0 == xr.len;) {
-            if (xr.done) break rr;
-            let rr = Math.min(xr.len, dr - Zr);
-            cr(mr, rr, -1);
-            let Vr = -1 == xr.ins ? -1 : 0 == xr.off ? xr.ins : 0;
-            cr(Wr, rr, Vr), Vr > 0 && br(or, Wr, xr.text), xr.forward(rr), Zr += rr
+      filter(ff) {
+        let tf = [],
+          If = [],
+          bf = [],
+          ef = new vf(this);
+        ff: for (let Lf = 0, nf = 0;;) {
+          let Ef = Lf == ff.length ? 1e9 : ff[Lf++];
+          for (; nf < Ef || nf == Ef && 0 == ef.len;) {
+            if (ef.done) break ff;
+            let ff = Math.min(ef.len, Ef - nf);
+            Rf(bf, ff, -1);
+            let Lf = -1 == ef.ins ? -1 : 0 == ef.off ? ef.ins : 0;
+            Rf(tf, ff, Lf), Lf > 0 && Pf(If, tf, ef.text), ef.forward(ff), nf += ff
           }
-          let Rr = rr[Vr++];
-          for (; Zr < Rr;) {
-            if (xr.done) break rr;
-            let rr = Math.min(xr.len, Rr - Zr);
-            cr(Wr, rr, -1), cr(mr, rr, -1 == xr.ins ? -1 : 0 == xr.off ? xr.ins : 0), xr.forward(rr), Zr += rr
+          let af = ff[Lf++];
+          for (; nf < af;) {
+            if (ef.done) break ff;
+            let ff = Math.min(ef.len, af - nf);
+            Rf(tf, ff, -1), Rf(bf, ff, -1 == ef.ins ? -1 : 0 == ef.off ? ef.ins : 0), ef.forward(ff), nf += ff
           }
         }
         return {
-          changes: new hr(Wr, or),
-          filtered: kr.create(mr)
+          changes: new jf(tf, If),
+          filtered: Vf.create(bf)
         }
       }
       toJSON() {
-        let rr = [];
-        for (let Wr = 0; Wr < this.sections.length; Wr += 2) {
-          let or = this.sections[Wr],
-            mr = this.sections[Wr + 1];
-          mr < 0 ? rr.push(or) : 0 == mr ? rr.push([or]) : rr.push([or].concat(this.inserted[Wr >> 1].toJSON()))
+        let ff = [];
+        for (let tf = 0; tf < this.sections.length; tf += 2) {
+          let If = this.sections[tf],
+            bf = this.sections[tf + 1];
+          bf < 0 ? ff.push(If) : 0 == bf ? ff.push([If]) : ff.push([If].concat(this.inserted[tf >> 1].toJSON()))
         }
-        return rr
+        return ff
       }
-      static of (rr, Wr, or) {
-        let mr = [],
-          xr = [],
-          Vr = 0,
-          Zr = null;
+      static of (ff, tf, If) {
+        let bf = [],
+          ef = [],
+          Lf = 0,
+          nf = null;
 
-        function dr() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !mr.length) return;
-          Vr < Wr && cr(mr, Wr - Vr, -1);
-          let rr = new hr(mr, xr);
-          Zr = Zr ? Zr.compose(rr.map(Zr)) : rr, mr = [], xr = [], Vr = 0
+        function Ef() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !bf.length) return;
+          Lf < tf && Rf(bf, tf - Lf, -1);
+          let ff = new jf(bf, ef);
+          nf = nf ? nf.compose(ff.map(nf)) : ff, bf = [], ef = [], Lf = 0
         }
-        return function rr(Rr) {
-          if (Array.isArray(Rr))
-            for (let Wr of Rr) rr(Wr);
-          else if (Rr instanceof hr) {
-            if (Rr.length != Wr) throw new RangeError(`Mismatched change set length (got ${Rr.length}, expected ${Wr})`);
-            dr(), Zr = Zr ? Zr.compose(Rr.map(Zr)) : Rr
+        return function ff(af) {
+          if (Array.isArray(af))
+            for (let tf of af) ff(tf);
+          else if (af instanceof jf) {
+            if (af.length != tf) throw new RangeError(`Mismatched change set length (got ${af.length}, expected ${tf})`);
+            Ef(), nf = nf ? nf.compose(af.map(nf)) : af
           } else {
             let {
-              from: rr,
-              to: Zr = rr,
-              insert: gr
-            } = Rr;
-            if (rr > Zr || rr < 0 || Zr > Wr) throw new RangeError(`Invalid change range ${rr} to ${Zr} (in doc of length ${Wr})`);
-            let Xr = gr ? "string" == typeof gr ? Nr.of(gr.split(or || wr)) : gr : Nr.empty,
-              nr = Xr.length;
-            if (rr == Zr && 0 == nr) return;
-            rr < Vr && dr(), rr > Vr && cr(mr, rr - Vr, -1), cr(mr, Zr - rr, nr), br(xr, mr, Xr), Vr = Zr
+              from: ff,
+              to: nf = ff,
+              insert: df
+            } = af;
+            if (ff > nf || ff < 0 || nf > tf) throw new RangeError(`Invalid change range ${ff} to ${nf} (in doc of length ${tf})`);
+            let sf = df ? "string" == typeof df ? of.of(df.split(If || Af)) : df : of.empty,
+              Df = sf.length;
+            if (ff == nf && 0 == Df) return;
+            ff < Lf && Ef(), ff > Lf && Rf(bf, ff - Lf, -1), Rf(bf, nf - ff, Df), Pf(ef, bf, sf), Lf = nf
           }
-        }(rr), dr(!Zr), Zr
+        }(ff), Ef(!nf), nf
       }
-      static empty(rr) {
-        return new hr(rr ? [rr, -1] : [], [])
+      static empty(ff) {
+        return new jf(ff ? [ff, -1] : [], [])
       }
-      static fromJSON(rr) {
-        if (!Array.isArray(rr)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let Wr = [],
-          or = [];
-        for (let mr = 0; mr < rr.length; mr++) {
-          let xr = rr[mr];
-          if ("number" == typeof xr) Wr.push(xr, -1);
+      static fromJSON(ff) {
+        if (!Array.isArray(ff)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let tf = [],
+          If = [];
+        for (let bf = 0; bf < ff.length; bf++) {
+          let ef = ff[bf];
+          if ("number" == typeof ef) tf.push(ef, -1);
           else {
-            if (!Array.isArray(xr) || "number" != typeof xr[0] || xr.some(((rr, Wr) => Wr && "string" != typeof rr))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == xr.length) Wr.push(xr[0], 0);
+            if (!Array.isArray(ef) || "number" != typeof ef[0] || ef.some(((ff, tf) => tf && "string" != typeof ff))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == ef.length) tf.push(ef[0], 0);
             else {
-              for (; or.length < mr;) or.push(Nr.empty);
-              or[mr] = Nr.of(xr.slice(1)), Wr.push(xr[0], or[mr].length)
+              for (; If.length < bf;) If.push(of.empty);
+              If[bf] = of.of(ef.slice(1)), tf.push(ef[0], If[bf].length)
             }
           }
         }
-        return new hr(Wr, or)
+        return new jf(tf, If)
       }
-      static createSet(rr, Wr) {
-        return new hr(rr, Wr)
+      static createSet(ff, tf) {
+        return new jf(ff, tf)
       }
     }
 
-    function cr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == Wr && or <= 0) return;
-      let xr = rr.length - 2;
-      xr >= 0 && or <= 0 && or == rr[xr + 1] ? rr[xr] += Wr : xr >= 0 && 0 == Wr && 0 == rr[xr] ? rr[xr + 1] += or : mr ? (rr[xr] += Wr, rr[xr + 1] += or) : rr.push(Wr, or)
+    function Rf(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == tf && If <= 0) return;
+      let ef = ff.length - 2;
+      ef >= 0 && If <= 0 && If == ff[ef + 1] ? ff[ef] += tf : ef >= 0 && 0 == tf && 0 == ff[ef] ? ff[ef + 1] += If : bf ? (ff[ef] += tf, ff[ef + 1] += If) : ff.push(tf, If)
     }
 
-    function br(rr, Wr, or) {
-      if (0 == or.length) return;
-      let mr = Wr.length - 2 >> 1;
-      if (mr < rr.length) rr[rr.length - 1] = rr[rr.length - 1].append(or);
+    function Pf(ff, tf, If) {
+      if (0 == If.length) return;
+      let bf = tf.length - 2 >> 1;
+      if (bf < ff.length) ff[ff.length - 1] = ff[ff.length - 1].append(If);
       else {
-        for (; rr.length < mr;) rr.push(Nr.empty);
-        rr.push(or)
+        for (; ff.length < bf;) ff.push(of.empty);
+        ff.push(If)
       }
     }
 
-    function Gr(rr, Wr, or) {
-      let mr = rr.inserted;
-      for (let xr = 0, Vr = 0, Zr = 0; Zr < rr.sections.length;) {
-        let dr = rr.sections[Zr++],
-          Rr = rr.sections[Zr++];
-        if (Rr < 0) xr += dr, Vr += dr;
+    function yf(ff, tf, If) {
+      let bf = ff.inserted;
+      for (let ef = 0, Lf = 0, nf = 0; nf < ff.sections.length;) {
+        let Ef = ff.sections[nf++],
+          af = ff.sections[nf++];
+        if (af < 0) ef += Ef, Lf += Ef;
         else {
-          let gr = xr,
-            Xr = Vr,
-            nr = Nr.empty;
-          for (; gr += dr, Xr += Rr, Rr && mr && (nr = nr.append(mr[Zr - 2 >> 1])), !(or || Zr == rr.sections.length || rr.sections[Zr + 1] < 0);) dr = rr.sections[Zr++], Rr = rr.sections[Zr++];
-          Wr(xr, gr, Vr, Xr, nr), xr = gr, Vr = Xr
+          let df = ef,
+            sf = Lf,
+            Df = of.empty;
+          for (; df += Ef, sf += af, af && bf && (Df = Df.append(bf[nf - 2 >> 1])), !(If || nf == ff.sections.length || ff.sections[nf + 1] < 0);) Ef = ff.sections[nf++], af = ff.sections[nf++];
+          tf(ef, df, Lf, sf, Df), ef = df, Lf = sf
         }
       }
     }
 
-    function tr(rr, Wr, or) {
-      let mr = [],
-        xr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        Vr = new Ir(rr),
-        Zr = new Ir(Wr),
-        dr = 0;
-      for (let Rr = -1;;) {
-        if (++dr > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (Vr.done && Zr.len || Zr.done && Vr.len) throw new Error("Mismatched change set lengths");
-        if (-1 == Vr.ins && -1 == Zr.ins) {
-          let rr = Math.min(Vr.len, Zr.len);
-          cr(mr, rr, -1), Vr.forward(rr), Zr.forward(rr)
-        } else if (Zr.ins >= 0 && (Vr.ins < 0 || Rr == Vr.i || 0 == Vr.off && (Zr.len < Vr.len || Zr.len == Vr.len && !or))) {
-          let rr = Zr.len;
-          for (cr(mr, Zr.ins, -1); rr;) {
-            if (++dr > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let Wr = Math.min(Vr.len, rr);
-            Vr.ins >= 0 && Rr < Vr.i && Vr.len <= Wr && (cr(mr, 0, Vr.ins), xr && br(xr, mr, Vr.text), Rr = Vr.i), Vr.forward(Wr), rr -= Wr
+    function mf(ff, tf, If) {
+      let bf = [],
+        ef = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        Lf = new vf(ff),
+        nf = new vf(tf),
+        Ef = 0;
+      for (let af = -1;;) {
+        if (++Ef > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (Lf.done && nf.len || nf.done && Lf.len) throw new Error("Mismatched change set lengths");
+        if (-1 == Lf.ins && -1 == nf.ins) {
+          let ff = Math.min(Lf.len, nf.len);
+          Rf(bf, ff, -1), Lf.forward(ff), nf.forward(ff)
+        } else if (nf.ins >= 0 && (Lf.ins < 0 || af == Lf.i || 0 == Lf.off && (nf.len < Lf.len || nf.len == Lf.len && !If))) {
+          let ff = nf.len;
+          for (Rf(bf, nf.ins, -1); ff;) {
+            if (++Ef > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let tf = Math.min(Lf.len, ff);
+            Lf.ins >= 0 && af < Lf.i && Lf.len <= tf && (Rf(bf, 0, Lf.ins), ef && Pf(ef, bf, Lf.text), af = Lf.i), Lf.forward(tf), ff -= tf
           }
-          Zr.next()
+          nf.next()
         } else {
-          if (!(Vr.ins >= 0)) {
-            if (Vr.done && Zr.done) return xr ? hr.createSet(mr, xr) : kr.create(mr);
+          if (!(Lf.ins >= 0)) {
+            if (Lf.done && nf.done) return ef ? jf.createSet(bf, ef) : Vf.create(bf);
             throw new Error("Mismatched change set lengths")
           } {
-            let rr = 0,
-              Wr = Vr.len;
-            for (; Wr;) {
-              if (++dr > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == Zr.ins) {
-                let or = Math.min(Wr, Zr.len);
-                rr += or, Wr -= or, Zr.forward(or)
+            let ff = 0,
+              tf = Lf.len;
+            for (; tf;) {
+              if (++Ef > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == nf.ins) {
+                let If = Math.min(tf, nf.len);
+                ff += If, tf -= If, nf.forward(If)
               } else {
-                if (!(0 == Zr.ins && Zr.len < Wr)) break;
-                Wr -= Zr.len, Zr.next()
+                if (!(0 == nf.ins && nf.len < tf)) break;
+                tf -= nf.len, nf.next()
               }
             }
-            cr(mr, rr, Rr < Vr.i ? Vr.ins : 0), xr && Rr < Vr.i && br(xr, mr, Vr.text), Rr = Vr.i, Vr.forward(Vr.len - Wr)
+            Rf(bf, ff, af < Lf.i ? Lf.ins : 0), ef && af < Lf.i && Pf(ef, bf, Lf.text), af = Lf.i, Lf.forward(Lf.len - tf)
           }
         }
       }
     }
 
-    function er(rr, Wr) {
-      let or = [],
-        mr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        xr = new Ir(rr),
-        Vr = new Ir(Wr),
-        Zr = 0;
-      for (let dr = !1;;) {
-        if (++Zr > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (xr.done && Vr.done) return mr ? hr.createSet(or, mr) : kr.create(or);
-        if (0 == xr.ins) cr(or, xr.len, 0, dr), xr.next();
-        else if (0 != Vr.len || Vr.done) {
-          if (xr.done || Vr.done) throw new Error("Mismatched change set lengths");
+    function hf(ff, tf) {
+      let If = [],
+        bf = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        ef = new vf(ff),
+        Lf = new vf(tf),
+        nf = 0;
+      for (let Ef = !1;;) {
+        if (++nf > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (ef.done && Lf.done) return bf ? jf.createSet(If, bf) : Vf.create(If);
+        if (0 == ef.ins) Rf(If, ef.len, 0, Ef), ef.next();
+        else if (0 != Lf.len || Lf.done) {
+          if (ef.done || Lf.done) throw new Error("Mismatched change set lengths");
           {
-            let rr = Math.min(xr.len2, Vr.len),
-              Wr = or.length;
-            if (-1 == xr.ins) {
-              let Wr = -1 == Vr.ins ? -1 : Vr.off ? 0 : Vr.ins;
-              cr(or, rr, Wr, dr), mr && Wr && br(mr, or, Vr.text)
-            } else - 1 == Vr.ins ? (cr(or, xr.off ? 0 : xr.len, rr, dr), mr && br(mr, or, xr.textBit(rr))) : (cr(or, xr.off ? 0 : xr.len, Vr.off ? 0 : Vr.ins, dr), mr && !Vr.off && br(mr, or, Vr.text));
-            dr = (xr.ins > rr || Vr.ins >= 0 && Vr.len > rr) && (dr || or.length > Wr), xr.forward2(rr), Vr.forward(rr)
+            let ff = Math.min(ef.len2, Lf.len),
+              tf = If.length;
+            if (-1 == ef.ins) {
+              let tf = -1 == Lf.ins ? -1 : Lf.off ? 0 : Lf.ins;
+              Rf(If, ff, tf, Ef), bf && tf && Pf(bf, If, Lf.text)
+            } else - 1 == Lf.ins ? (Rf(If, ef.off ? 0 : ef.len, ff, Ef), bf && Pf(bf, If, ef.textBit(ff))) : (Rf(If, ef.off ? 0 : ef.len, Lf.off ? 0 : Lf.ins, Ef), bf && !Lf.off && Pf(bf, If, Lf.text));
+            Ef = (ef.ins > ff || Lf.ins >= 0 && Lf.len > ff) && (Ef || If.length > tf), ef.forward2(ff), Lf.forward(ff)
           }
-        } else cr(or, 0, Vr.ins, dr), mr && br(mr, or, Vr.text), Vr.next()
+        } else Rf(If, 0, Lf.ins, Ef), bf && Pf(bf, If, Lf.text), Lf.next()
       }
     }
-    class Ir {
-      constructor(rr) {
-        this.set = rr, this.i = 0, this.next()
+    class vf {
+      constructor(ff) {
+        this.set = ff, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: rr
+          sections: ff
         } = this.set;
-        this.i < rr.length ? (this.len = rr[this.i++], this.ins = rr[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < ff.length ? (this.len = ff[this.i++], this.ins = ff[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: rr
-        } = this.set, Wr = this.i - 2 >> 1;
-        return Wr >= rr.length ? Nr.empty : rr[Wr]
+          inserted: ff
+        } = this.set, tf = this.i - 2 >> 1;
+        return tf >= ff.length ? of.empty : ff[tf]
       }
-      textBit(rr) {
+      textBit(ff) {
         let {
-          inserted: Wr
-        } = this.set, or = this.i - 2 >> 1;
-        return or >= Wr.length && !rr ? Nr.empty : Wr[or].slice(this.off, null == rr ? void 0 : this.off + rr)
+          inserted: tf
+        } = this.set, If = this.i - 2 >> 1;
+        return If >= tf.length && !ff ? of.empty : tf[If].slice(this.off, null == ff ? void 0 : this.off + ff)
       }
-      forward(rr) {
-        rr == this.len ? this.next() : (this.len -= rr, this.off += rr)
+      forward(ff) {
+        ff == this.len ? this.next() : (this.len -= ff, this.off += ff)
       }
-      forward2(rr) {
-        -1 == this.ins ? this.forward(rr) : rr == this.ins ? this.next() : (this.ins -= rr, this.off += rr)
+      forward2(ff) {
+        -1 == this.ins ? this.forward(ff) : ff == this.ins ? this.next() : (this.ins -= ff, this.off += ff)
       }
     }
-    class vr {
-      constructor(rr, Wr, or) {
-        this.from = rr, this.to = Wr, this.flags = or
+    class Nf {
+      constructor(ff, tf, If) {
+        this.from = ff, this.to = tf, this.flags = If
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let rr = 7 & this.flags;
-        return 7 == rr ? null : rr
+        let ff = 7 & this.flags;
+        return 7 == ff ? null : ff
       }
       get goalColumn() {
-        let rr = this.flags >> 6;
-        return 16777215 == rr ? void 0 : rr
+        let ff = this.flags >> 6;
+        return 16777215 == ff ? void 0 : ff
       }
-      map(rr) {
-        let Wr, or, mr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? Wr = or = rr.mapPos(this.from, mr) : (Wr = rr.mapPos(this.from, 1), or = rr.mapPos(this.to, -1)), Wr == this.from && or == this.to ? this : new vr(Wr, or, this.flags)
+      map(ff) {
+        let tf, If, bf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? tf = If = ff.mapPos(this.from, bf) : (tf = ff.mapPos(this.from, 1), If = ff.mapPos(this.to, -1)), tf == this.from && If == this.to ? this : new Nf(tf, If, this.flags)
       }
-      extend(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (rr <= this.anchor && Wr >= this.anchor) return Mr.range(rr, Wr, void 0, void 0, or);
-        let mr = Math.abs(rr - this.anchor) > Math.abs(Wr - this.anchor) ? rr : Wr;
-        return Mr.range(this.anchor, mr, void 0, void 0, or)
+      extend(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ff <= this.anchor && tf >= this.anchor) return Gf.range(ff, tf, void 0, void 0, If);
+        let bf = Math.abs(ff - this.anchor) > Math.abs(tf - this.anchor) ? ff : tf;
+        return Gf.range(this.anchor, bf, void 0, void 0, If)
       }
-      eq(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == rr.anchor && this.head == rr.head && this.goalColumn == rr.goalColumn && (!Wr || !this.empty || this.assoc == rr.assoc)
+      eq(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == ff.anchor && this.head == ff.head && this.goalColumn == ff.goalColumn && (!tf || !this.empty || this.assoc == ff.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(rr) {
-        if (!rr || "number" != typeof rr.anchor || "number" != typeof rr.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return Mr.range(rr.anchor, rr.head)
+      static fromJSON(ff) {
+        if (!ff || "number" != typeof ff.anchor || "number" != typeof ff.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return Gf.range(ff.anchor, ff.head)
       }
-      static create(rr, Wr, or) {
-        return new vr(rr, Wr, or)
+      static create(ff, tf, If) {
+        return new Nf(ff, tf, If)
       }
     }
-    class Mr {
-      constructor(rr, Wr) {
-        this.zS = rr, this.mainIndex = Wr
+    class Gf {
+      constructor(ff, tf) {
+        this.zD = ff, this.mainIndex = tf
       }
-      map(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return rr.empty ? this : Mr.create(this.zS.map((or => or.map(rr, Wr))), this.mainIndex)
+      map(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return ff.empty ? this : Gf.create(this.zD.map((If => If.map(ff, tf))), this.mainIndex)
       }
-      eq(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.zS.length != rr.zS.length || this.mainIndex != rr.mainIndex) return !1;
-        for (let or = 0; or < this.zS.length; or++)
-          if (!this.zS[or].eq(rr.zS[or], Wr)) return !1;
+      eq(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.zD.length != ff.zD.length || this.mainIndex != ff.mainIndex) return !1;
+        for (let If = 0; If < this.zD.length; If++)
+          if (!this.zD[If].eq(ff.zD[If], tf)) return !1;
         return !0
       }
       get main() {
-        return this.zS[this.mainIndex]
+        return this.zD[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.zS.length ? this : new Mr([this.main], 0)
+        return 1 == this.zD.length ? this : new Gf([this.main], 0)
       }
-      addRange(rr) {
-        let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return Mr.create([rr].concat(this.zS), Wr ? 0 : this.mainIndex + 1)
+      addRange(ff) {
+        let tf = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return Gf.create([ff].concat(this.zD), tf ? 0 : this.mainIndex + 1)
       }
-      replaceRange(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          or = this.zS.slice();
-        return or[Wr] = rr, Mr.create(or, this.mainIndex)
+      replaceRange(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          If = this.zD.slice();
+        return If[tf] = ff, Gf.create(If, this.mainIndex)
       }
       toJSON() {
         return {
-          zS: this.zS.map((rr => rr.toJSON())),
+          zD: this.zD.map((ff => ff.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(rr) {
-        if (!rr || !Array.isArray(rr.zS) || "number" != typeof rr.main || rr.main >= rr.zS.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new Mr(rr.zS.map((rr => vr.fromJSON(rr))), rr.main)
+      static fromJSON(ff) {
+        if (!ff || !Array.isArray(ff.zD) || "number" != typeof ff.main || ff.main >= ff.zD.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new Gf(ff.zD.map((ff => Nf.fromJSON(ff))), ff.main)
       }
-      static single(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr;
-        return new Mr([Mr.range(rr, Wr)], 0)
+      static single(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff;
+        return new Gf([Gf.range(ff, tf)], 0)
       }
-      static create(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == rr.length) throw new RangeError("A selection needs at least one range");
-        for (let or = 0, mr = 0; mr < rr.length; mr++) {
-          let xr = rr[mr];
-          if (xr.empty ? xr.from <= or : xr.from < or) return Mr.normalized(rr.slice(), Wr);
-          or = xr.to
+      static create(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == ff.length) throw new RangeError("A selection needs at least one range");
+        for (let If = 0, bf = 0; bf < ff.length; bf++) {
+          let ef = ff[bf];
+          if (ef.empty ? ef.from <= If : ef.from < If) return Gf.normalized(ff.slice(), tf);
+          If = ef.to
         }
-        return new Mr(rr, Wr)
+        return new Gf(ff, tf)
       }
-      static cursor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          or = arguments.length > 2 ? arguments[2] : void 0,
-          mr = arguments.length > 3 ? arguments[3] : void 0;
-        return vr.create(rr, rr, (0 == Wr ? 0 : Wr < 0 ? 8 : 16) | (null == or ? 7 : Math.min(6, or)) | (null !== mr && void 0 !== mr ? mr : 16777215) << 6)
+      static cursor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          If = arguments.length > 2 ? arguments[2] : void 0,
+          bf = arguments.length > 3 ? arguments[3] : void 0;
+        return Nf.create(ff, ff, (0 == tf ? 0 : tf < 0 ? 8 : 16) | (null == If ? 7 : Math.min(6, If)) | (null !== bf && void 0 !== bf ? bf : 16777215) << 6)
       }
-      static range(rr, Wr, or, mr, xr) {
-        let Vr = (null !== or && void 0 !== or ? or : 16777215) << 6 | (null == mr ? 7 : Math.min(6, mr));
-        return xr || rr == Wr || (xr = Wr < rr ? 1 : -1), Wr < rr ? vr.create(Wr, rr, 48 | Vr) : vr.create(rr, Wr, (xr ? xr < 0 ? 8 : 16 : 0) | Vr)
+      static range(ff, tf, If, bf, ef) {
+        let Lf = (null !== If && void 0 !== If ? If : 16777215) << 6 | (null == bf ? 7 : Math.min(6, bf));
+        return ef || ff == tf || (ef = tf < ff ? 1 : -1), tf < ff ? Nf.create(tf, ff, 48 | Lf) : Nf.create(ff, tf, (ef ? ef < 0 ? 8 : 16 : 0) | Lf)
       }
-      static normalized(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          or = rr[Wr];
-        rr.sort(((rr, Wr) => rr.from - Wr.from)), Wr = rr.indexOf(or);
-        for (let mr = 1; mr < rr.length; mr++) {
-          let or = rr[mr],
-            xr = rr[mr - 1];
-          if (or.empty ? or.from <= xr.to : or.from < xr.to) {
-            let Vr = xr.from,
-              Zr = Math.max(or.to, xr.to);
-            mr <= Wr && Wr--, rr.splice(--mr, 2, or.anchor > or.head ? Mr.range(Zr, Vr) : Mr.range(Vr, Zr))
+      static normalized(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          If = ff[tf];
+        ff.sort(((ff, tf) => ff.from - tf.from)), tf = ff.indexOf(If);
+        for (let bf = 1; bf < ff.length; bf++) {
+          let If = ff[bf],
+            ef = ff[bf - 1];
+          if (If.empty ? If.from <= ef.to : If.from < ef.to) {
+            let Lf = ef.from,
+              nf = Math.max(If.to, ef.to);
+            bf <= tf && tf--, ff.splice(--bf, 2, If.anchor > If.head ? Gf.range(nf, Lf) : Gf.range(Lf, nf))
           }
         }
-        return new Mr(rr, Wr)
+        return new Gf(ff, tf)
       }
     }
 
-    function Jr(rr, Wr) {
-      for (let or of rr.zS)
-        if (or.to > Wr) throw new RangeError("Selection points outside of document")
+    function Zf(ff, tf) {
+      for (let If of ff.zD)
+        if (If.to > tf) throw new RangeError("Selection points outside of document")
     }
-    let qr = 0;
-    class Hr {
-      constructor(rr, Wr, or, mr, xr) {
-        this.combine = rr, this.compareInput = Wr, this.compare = or, this.isStatic = mr, this.id = qr++, this.default = rr([]), this.extensions = "function" == typeof xr ? xr(this) : xr
+    let xf = 0;
+    class Mf {
+      constructor(ff, tf, If, bf, ef) {
+        this.combine = ff, this.compareInput = tf, this.compare = If, this.isStatic = bf, this.id = xf++, this.default = ff([]), this.extensions = "function" == typeof ef ? ef(this) : ef
       }
       get reader() {
         return this
       }
       static define() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new Hr(rr.combine || (rr => rr), rr.compareInput || ((rr, Wr) => rr === Wr), rr.compare || (rr.combine ? (rr, Wr) => rr === Wr : ur), !!rr.static, rr.enables)
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new Mf(ff.combine || (ff => ff), ff.compareInput || ((ff, tf) => ff === tf), ff.compare || (ff.combine ? (ff, tf) => ff === tf : Wf), !!ff.static, ff.enables)
       }
-      of(rr) {
-        return new Tr([], this, 0, rr)
+      of(ff) {
+        return new qf([], this, 0, ff)
       }
-      compute(rr, Wr) {
+      compute(ff, tf) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Tr(rr, this, 1, Wr)
+        return new qf(ff, this, 1, tf)
       }
-      computeN(rr, Wr) {
+      computeN(ff, tf) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Tr(rr, this, 2, Wr)
+        return new qf(ff, this, 2, tf)
       }
-      from(rr, Wr) {
-        return Wr || (Wr = rr => rr), this.compute([rr], (or => Wr(or.field(rr))))
+      from(ff, tf) {
+        return tf || (tf = ff => ff), this.compute([ff], (If => tf(If.field(ff))))
       }
     }
 
-    function ur(rr, Wr) {
-      return rr == Wr || rr.length == Wr.length && rr.every(((rr, or) => rr === Wr[or]))
+    function Wf(ff, tf) {
+      return ff == tf || ff.length == tf.length && ff.every(((ff, If) => ff === tf[If]))
     }
-    class Tr {
-      constructor(rr, Wr, or, mr) {
-        this.dependencies = rr, this.facet = Wr, this.type = or, this.value = mr, this.id = qr++
+    class qf {
+      constructor(ff, tf, If, bf) {
+        this.dependencies = ff, this.facet = tf, this.type = If, this.value = bf, this.id = xf++
       }
-      dynamicSlot(rr) {
-        var Wr;
-        let or = this.value,
-          mr = this.facet.compareInput,
-          xr = this.id,
-          Vr = rr[xr] >> 1,
-          Zr = 2 == this.type,
-          dr = !1,
-          Rr = !1,
-          gr = [];
-        for (let Xr of this.dependencies) "doc" == Xr ? dr = !0 : "selection" == Xr ? Rr = !0 : 0 == (1 & (null !== (Wr = rr[Xr.id]) && void 0 !== Wr ? Wr : 1)) && gr.push(rr[Xr.id]);
+      dynamicSlot(ff) {
+        var tf;
+        let If = this.value,
+          bf = this.facet.compareInput,
+          ef = this.id,
+          Lf = ff[ef] >> 1,
+          nf = 2 == this.type,
+          Ef = !1,
+          af = !1,
+          df = [];
+        for (let sf of this.dependencies) "doc" == sf ? Ef = !0 : "selection" == sf ? af = !0 : 0 == (1 & (null !== (tf = ff[sf.id]) && void 0 !== tf ? tf : 1)) && df.push(ff[sf.id]);
         return {
-          create: rr => (rr.values[Vr] = or(rr), 1),
-          update(rr, Wr) {
-            if (dr && Wr.docChanged || Rr && (Wr.docChanged || Wr.selection) || sr(rr, gr)) {
-              let Wr = or(rr);
-              if (Zr ? !Yr(Wr, rr.values[Vr], mr) : !mr(Wr, rr.values[Vr])) return rr.values[Vr] = Wr, 1
+          create: ff => (ff.values[Lf] = If(ff), 1),
+          update(ff, tf) {
+            if (Ef && tf.docChanged || af && (tf.docChanged || tf.selection) || pf(ff, df)) {
+              let tf = If(ff);
+              if (nf ? !gf(tf, ff.values[Lf], bf) : !bf(tf, ff.values[Lf])) return ff.values[Lf] = tf, 1
             }
             return 0
           },
-          reconfigure: (rr, Wr) => {
-            let dr, Rr = Wr.config.address[xr];
-            if (null != Rr) {
-              let xr = XW(Wr, Rr);
-              if (this.dependencies.every((or => or instanceof Hr ? Wr.facet(or) === rr.facet(or) : !(or instanceof Pr) || Wr.field(or, !1) == rr.field(or, !1))) || (Zr ? Yr(dr = or(rr), xr, mr) : mr(dr = or(rr), xr))) return rr.values[Vr] = xr, 0
-            } else dr = or(rr);
-            return rr.values[Vr] = dr, 1
+          reconfigure: (ff, tf) => {
+            let Ef, af = tf.config.address[ef];
+            if (null != af) {
+              let ef = zt(tf, af);
+              if (this.dependencies.every((If => If instanceof Mf ? tf.facet(If) === ff.facet(If) : !(If instanceof ft) || tf.field(If, !1) == ff.field(If, !1))) || (nf ? gf(Ef = If(ff), ef, bf) : bf(Ef = If(ff), ef))) return ff.values[Lf] = ef, 0
+            } else Ef = If(ff);
+            return ff.values[Lf] = Ef, 1
           }
         }
       }
     }
 
-    function Yr(rr, Wr, or) {
-      if (rr.length != Wr.length) return !1;
-      for (let mr = 0; mr < rr.length; mr++)
-        if (!or(rr[mr], Wr[mr])) return !1;
+    function gf(ff, tf, If) {
+      if (ff.length != tf.length) return !1;
+      for (let bf = 0; bf < ff.length; bf++)
+        if (!If(ff[bf], tf[bf])) return !1;
       return !0
     }
 
-    function sr(rr, Wr) {
-      let or = !1;
-      for (let mr of Wr) 1 & gW(rr, mr) && (or = !0);
-      return or
+    function pf(ff, tf) {
+      let If = !1;
+      for (let bf of tf) 1 & Dt(ff, bf) && (If = !0);
+      return If
     }
 
-    function yr(rr, Wr, or) {
-      let mr = or.map((Wr => rr[Wr.id])),
-        xr = or.map((rr => rr.type)),
-        Vr = mr.filter((rr => !(1 & rr))),
-        Zr = rr[Wr.id] >> 1;
+    function Ff(ff, tf, If) {
+      let bf = If.map((tf => ff[tf.id])),
+        ef = If.map((ff => ff.type)),
+        Lf = bf.filter((ff => !(1 & ff))),
+        nf = ff[tf.id] >> 1;
 
-      function dr(rr) {
-        let or = [];
-        for (let Wr = 0; Wr < mr.length; Wr++) {
-          let Vr = XW(rr, mr[Wr]);
-          if (2 == xr[Wr])
-            for (let rr of Vr) or.push(rr);
-          else or.push(Vr)
+      function Ef(ff) {
+        let If = [];
+        for (let tf = 0; tf < bf.length; tf++) {
+          let Lf = zt(ff, bf[tf]);
+          if (2 == ef[tf])
+            for (let ff of Lf) If.push(ff);
+          else If.push(Lf)
         }
-        return Wr.combine(or)
+        return tf.combine(If)
       }
       return {
-        create(rr) {
-          for (let Wr of mr) gW(rr, Wr);
-          return rr.values[Zr] = dr(rr), 1
+        create(ff) {
+          for (let tf of bf) Dt(ff, tf);
+          return ff.values[nf] = Ef(ff), 1
         },
-        update(rr, or) {
-          if (!sr(rr, Vr)) return 0;
-          let mr = dr(rr);
-          return Wr.compare(mr, rr.values[Zr]) ? 0 : (rr.values[Zr] = mr, 1)
+        update(ff, If) {
+          if (!pf(ff, Lf)) return 0;
+          let bf = Ef(ff);
+          return tf.compare(bf, ff.values[nf]) ? 0 : (ff.values[nf] = bf, 1)
         },
-        reconfigure(rr, xr) {
-          let Vr = sr(rr, mr),
-            Rr = xr.config.facets[Wr.id],
-            gr = xr.facet(Wr);
-          if (Rr && !Vr && ur(or, Rr)) return rr.values[Zr] = gr, 0;
-          let Xr = dr(rr);
-          return Wr.compare(Xr, gr) ? (rr.values[Zr] = gr, 0) : (rr.values[Zr] = Xr, 1)
+        reconfigure(ff, ef) {
+          let Lf = pf(ff, bf),
+            af = ef.config.facets[tf.id],
+            df = ef.facet(tf);
+          if (af && !Lf && Wf(If, af)) return ff.values[nf] = df, 0;
+          let sf = Ef(ff);
+          return tf.compare(sf, df) ? (ff.values[nf] = df, 0) : (ff.values[nf] = sf, 1)
         }
       }
     }
-    const ir = Hr.define({
+    const Hf = Mf.define({
       static: !0
     });
-    class Pr {
-      constructor(rr, Wr, or, mr, xr) {
-        this.id = rr, this.createF = Wr, this.updateF = or, this.compareF = mr, this.spec = xr, this.provides = void 0
+    class ft {
+      constructor(ff, tf, If, bf, ef) {
+        this.id = ff, this.createF = tf, this.updateF = If, this.compareF = bf, this.spec = ef, this.provides = void 0
       }
-      static define(rr) {
-        let Wr = new Pr(qr++, rr.create, rr.update, rr.compare || ((rr, Wr) => rr === Wr), rr);
-        return rr.provide && (Wr.provides = rr.provide(Wr)), Wr
+      static define(ff) {
+        let tf = new ft(xf++, ff.create, ff.update, ff.compare || ((ff, tf) => ff === tf), ff);
+        return ff.provide && (tf.provides = ff.provide(tf)), tf
       }
-      create(rr) {
-        let Wr = rr.facet(ir).find((rr => rr.field == this));
-        return ((null === Wr || void 0 === Wr ? void 0 : Wr.create) || this.createF)(rr)
+      create(ff) {
+        let tf = ff.facet(Hf).find((ff => ff.field == this));
+        return ((null === tf || void 0 === tf ? void 0 : tf.create) || this.createF)(ff)
       }
-      slot(rr) {
-        let Wr = rr[this.id] >> 1;
+      slot(ff) {
+        let tf = ff[this.id] >> 1;
         return {
-          create: rr => (rr.values[Wr] = this.create(rr), 1),
-          update: (rr, or) => {
-            let mr = rr.values[Wr],
-              xr = this.updateF(mr, or);
-            return this.compareF(mr, xr) ? 0 : (rr.values[Wr] = xr, 1)
+          create: ff => (ff.values[tf] = this.create(ff), 1),
+          update: (ff, If) => {
+            let bf = ff.values[tf],
+              ef = this.updateF(bf, If);
+            return this.compareF(bf, ef) ? 0 : (ff.values[tf] = ef, 1)
           },
-          reconfigure: (rr, or) => {
-            let mr, xr = rr.facet(ir),
-              Vr = or.facet(ir);
-            return (mr = xr.find((rr => rr.field == this))) && mr != Vr.find((rr => rr.field == this)) ? (rr.values[Wr] = mr.create(rr), 1) : null != or.config.address[this.id] ? (rr.values[Wr] = or.field(this), 0) : (rr.values[Wr] = this.create(rr), 1)
+          reconfigure: (ff, If) => {
+            let bf, ef = ff.facet(Hf),
+              Lf = If.facet(Hf);
+            return (bf = ef.find((ff => ff.field == this))) && bf != Lf.find((ff => ff.field == this)) ? (ff.values[tf] = bf.create(ff), 1) : null != If.config.address[this.id] ? (ff.values[tf] = If.field(this), 0) : (ff.values[tf] = this.create(ff), 1)
           }
         }
       }
-      init(rr) {
-        return [this, ir.of({
+      init(ff) {
+        return [this, Hf.of({
           field: this,
-          create: rr
+          create: ff
         })]
       }
       get extension() {
         return this
       }
     }
-    const jr = 4,
-      rW = 3,
-      WW = 2,
-      oW = 1;
+    const tt = 4,
+      It = 3,
+      bt = 2,
+      et = 1;
 
-    function mW(rr) {
-      return Wr => new VW(Wr, rr)
+    function Lt(ff) {
+      return tf => new Et(tf, ff)
     }
-    const xW = {
-      highest: mW(0),
-      high: mW(oW),
-      default: mW(WW),
-      low: mW(rW),
-      lowest: mW(jr)
+    const nt = {
+      highest: Lt(0),
+      high: Lt(et),
+      default: Lt(bt),
+      low: Lt(It),
+      lowest: Lt(tt)
     };
-    class VW {
-      constructor(rr, Wr) {
-        this.inner = rr, this.prec = Wr
+    class Et {
+      constructor(ff, tf) {
+        this.inner = ff, this.prec = tf
       }
     }
-    class ZW {
-      of(rr) {
-        return new dW(this, rr)
+    class dt {
+      of(ff) {
+        return new ct(this, ff)
       }
-      reconfigure(rr) {
-        return ZW.reconfigure.of({
+      reconfigure(ff) {
+        return dt.reconfigure.of({
           compartment: this,
-          extension: rr
+          extension: ff
         })
       }
-      get(rr) {
-        return rr.config.compartments.get(this)
+      get(ff) {
+        return ff.config.compartments.get(this)
       }
     }
-    class dW {
-      constructor(rr, Wr) {
-        this.compartment = rr, this.inner = Wr
+    class ct {
+      constructor(ff, tf) {
+        this.compartment = ff, this.inner = tf
       }
     }
-    class RW {
-      constructor(rr, Wr, or, mr, xr, Vr) {
-        for (this.base = rr, this.compartments = Wr, this.dynamicSlots = or, this.address = mr, this.staticValues = xr, this.facets = Vr, this.statusTemplate = []; this.statusTemplate.length < or.length;) this.statusTemplate.push(0)
+    class st {
+      constructor(ff, tf, If, bf, ef, Lf) {
+        for (this.base = ff, this.compartments = tf, this.dynamicSlots = If, this.address = bf, this.staticValues = ef, this.facets = Lf, this.statusTemplate = []; this.statusTemplate.length < If.length;) this.statusTemplate.push(0)
       }
-      staticFacet(rr) {
-        let Wr = this.address[rr.id];
-        return null == Wr ? rr.default : this.staticValues[Wr >> 1]
+      staticFacet(ff) {
+        let tf = this.address[ff.id];
+        return null == tf ? ff.default : this.staticValues[tf >> 1]
       }
-      static resolve(rr, Wr, or) {
-        let mr = [],
-          xr = Object.create(null),
-          Vr = new Map;
-        for (let nr of function(rr, Wr, or) {
-            let mr = [
+      static resolve(ff, tf, If) {
+        let bf = [],
+          ef = Object.create(null),
+          Lf = new Map;
+        for (let Df of function(ff, tf, If) {
+            let bf = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              xr = new Map;
+              ef = new Map;
 
-            function Vr(rr, Zr) {
-              let dr = xr.get(rr);
-              if (null != dr) {
-                if (dr <= Zr) return;
-                let Wr = mr[dr].indexOf(rr);
-                Wr > -1 && mr[dr].splice(Wr, 1), rr instanceof dW && or.delete(rr.compartment)
+            function Lf(ff, nf) {
+              let Ef = ef.get(ff);
+              if (null != Ef) {
+                if (Ef <= nf) return;
+                let tf = bf[Ef].indexOf(ff);
+                tf > -1 && bf[Ef].splice(tf, 1), ff instanceof ct && If.delete(ff.compartment)
               }
-              if (xr.set(rr, Zr), Array.isArray(rr))
-                for (let Wr of rr) Vr(Wr, Zr);
-              else if (rr instanceof dW) {
-                if (or.has(rr.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let mr = Wr.get(rr.compartment) || rr.inner;
-                or.set(rr.compartment, mr), Vr(mr, Zr)
-              } else if (rr instanceof VW) Vr(rr.inner, rr.prec);
-              else if (rr instanceof Pr) mr[Zr].push(rr), rr.provides && Vr(rr.provides, Zr);
-              else if (rr instanceof Tr) mr[Zr].push(rr), rr.facet.extensions && Vr(rr.facet.extensions, WW);
+              if (ef.set(ff, nf), Array.isArray(ff))
+                for (let tf of ff) Lf(tf, nf);
+              else if (ff instanceof ct) {
+                if (If.has(ff.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let bf = tf.get(ff.compartment) || ff.inner;
+                If.set(ff.compartment, bf), Lf(bf, nf)
+              } else if (ff instanceof Et) Lf(ff.inner, ff.prec);
+              else if (ff instanceof ft) bf[nf].push(ff), ff.provides && Lf(ff.provides, nf);
+              else if (ff instanceof qf) bf[nf].push(ff), ff.facet.extensions && Lf(ff.facet.extensions, bt);
               else {
-                let Wr = rr.extension;
-                if (!Wr) throw new Error(`Unrecognized extension value in extension set (${rr}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                Vr(Wr, Zr)
+                let tf = ff.extension;
+                if (!tf) throw new Error(`Unrecognized extension value in extension set (${ff}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                Lf(tf, nf)
               }
             }
-            return Vr(rr, WW), mr.reduce(((rr, Wr) => rr.concat(Wr)))
-          }(rr, Wr, Vr)) nr instanceof Pr ? mr.push(nr) : (xr[nr.facet.id] || (xr[nr.facet.id] = [])).push(nr);
-        let Zr = Object.create(null),
-          dr = [],
-          Rr = [];
-        for (let nr of mr) Zr[nr.id] = Rr.length << 1, Rr.push((rr => nr.slot(rr)));
-        let gr = null === or || void 0 === or ? void 0 : or.config.facets;
-        for (let nr in xr) {
-          let rr = xr[nr],
-            Wr = rr[0].facet,
-            mr = gr && gr[nr] || [];
-          if (rr.every((rr => 0 == rr.type)))
-            if (Zr[Wr.id] = dr.length << 1 | 1, ur(mr, rr)) dr.push(or.facet(Wr));
+            return Lf(ff, bt), bf.reduce(((ff, tf) => ff.concat(tf)))
+          }(ff, tf, Lf)) Df instanceof ft ? bf.push(Df) : (ef[Df.facet.id] || (ef[Df.facet.id] = [])).push(Df);
+        let nf = Object.create(null),
+          Ef = [],
+          af = [];
+        for (let Df of bf) nf[Df.id] = af.length << 1, af.push((ff => Df.slot(ff)));
+        let df = null === If || void 0 === If ? void 0 : If.config.facets;
+        for (let Df in ef) {
+          let ff = ef[Df],
+            tf = ff[0].facet,
+            bf = df && df[Df] || [];
+          if (ff.every((ff => 0 == ff.type)))
+            if (nf[tf.id] = Ef.length << 1 | 1, Wf(bf, ff)) Ef.push(If.facet(tf));
             else {
-              let mr = Wr.combine(rr.map((rr => rr.value)));
-              dr.push(or && Wr.compare(mr, or.facet(Wr)) ? or.facet(Wr) : mr)
+              let bf = tf.combine(ff.map((ff => ff.value)));
+              Ef.push(If && tf.compare(bf, If.facet(tf)) ? If.facet(tf) : bf)
             }
           else {
-            for (let Wr of rr) 0 == Wr.type ? (Zr[Wr.id] = dr.length << 1 | 1, dr.push(Wr.value)) : (Zr[Wr.id] = Rr.length << 1, Rr.push((rr => Wr.dynamicSlot(rr))));
-            Zr[Wr.id] = Rr.length << 1, Rr.push((or => yr(or, Wr, rr)))
+            for (let tf of ff) 0 == tf.type ? (nf[tf.id] = Ef.length << 1 | 1, Ef.push(tf.value)) : (nf[tf.id] = af.length << 1, af.push((ff => tf.dynamicSlot(ff))));
+            nf[tf.id] = af.length << 1, af.push((If => Ff(If, tf, ff)))
           }
         }
-        let Xr = Rr.map((rr => rr(Zr)));
-        return new RW(rr, Vr, Xr, Zr, dr, xr)
+        let sf = af.map((ff => ff(nf)));
+        return new st(ff, Lf, sf, nf, Ef, ef)
       }
     }
 
-    function gW(rr, Wr) {
-      if (1 & Wr) return 2;
-      let or = Wr >> 1,
-        mr = rr.status[or];
-      if (4 == mr) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & mr) return mr;
-      rr.status[or] = 4;
-      let xr = rr.computeSlot(rr, rr.config.dynamicSlots[or]);
-      return rr.status[or] = 2 | xr
+    function Dt(ff, tf) {
+      if (1 & tf) return 2;
+      let If = tf >> 1,
+        bf = ff.status[If];
+      if (4 == bf) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & bf) return bf;
+      ff.status[If] = 4;
+      let ef = ff.computeSlot(ff, ff.config.dynamicSlots[If]);
+      return ff.status[If] = 2 | ef
     }
 
-    function XW(rr, Wr) {
-      return 1 & Wr ? rr.config.staticValues[Wr >> 1] : rr.values[Wr >> 1]
+    function zt(ff, tf) {
+      return 1 & tf ? ff.config.staticValues[tf >> 1] : ff.values[tf >> 1]
     }
-    const nW = Hr.define(),
-      SW = Hr.define({
-        combine: rr => rr.some((rr => rr)),
+    const ut = Mf.define(),
+      Xt = Mf.define({
+        combine: ff => ff.some((ff => ff)),
         static: !0
       }),
-      EW = Hr.define({
-        combine: rr => rr.length ? rr[0] : void 0,
+      ot = Mf.define({
+        combine: ff => ff.length ? ff[0] : void 0,
         static: !0
       }),
-      BW = Hr.define(),
-      NW = Hr.define(),
-      UW = Hr.define(),
-      zW = Hr.define({
-        combine: rr => !!rr.length && rr[0]
+      Ct = Mf.define(),
+      wt = Mf.define(),
+      Ut = Mf.define(),
+      Jt = Mf.define({
+        combine: ff => !!ff.length && ff[0]
       });
-    class DW {
-      constructor(rr, Wr) {
-        this.type = rr, this.value = Wr
+    class rt {
+      constructor(ff, tf) {
+        this.type = ff, this.value = tf
       }
       static define() {
-        return new pW
+        return new Tt
       }
     }
-    class pW {
-      of(rr) {
-        return new DW(this, rr)
+    class Tt {
+      of(ff) {
+        return new rt(this, ff)
       }
     }
-    class KW {
-      constructor(rr) {
-        this.map = rr
+    class Ot {
+      constructor(ff) {
+        this.map = ff
       }
-      of(rr) {
-        return new LW(this, rr)
+      of(ff) {
+        return new kt(this, ff)
       }
     }
-    class LW {
-      constructor(rr, Wr) {
-        this.type = rr, this.value = Wr
+    class kt {
+      constructor(ff, tf) {
+        this.type = ff, this.value = tf
       }
-      map(rr) {
-        let Wr = this.type.map(this.value, rr);
-        return void 0 === Wr ? void 0 : Wr == this.value ? this : new LW(this.type, Wr)
+      map(ff) {
+        let tf = this.type.map(this.value, ff);
+        return void 0 === tf ? void 0 : tf == this.value ? this : new kt(this.type, tf)
       }
-      is(rr) {
-        return this.type == rr
+      is(ff) {
+        return this.type == ff
       }
       static define() {
-        return new KW((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (rr => rr))
+        return new Ot((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ff => ff))
       }
-      static mapEffects(rr, Wr) {
-        if (!rr.length) return rr;
-        let or = [];
-        for (let mr of rr) {
-          let rr = mr.map(Wr);
-          rr && or.push(rr)
+      static mapEffects(ff, tf) {
+        if (!ff.length) return ff;
+        let If = [];
+        for (let bf of ff) {
+          let ff = bf.map(tf);
+          ff && If.push(ff)
         }
-        return or
+        return If
       }
     }
-    LW.reconfigure = LW.define(), LW.appendConfig = LW.define();
-    class lW {
-      constructor(rr, Wr, or, mr, xr, Vr) {
-        this.startState = rr, this.changes = Wr, this.selection = or, this.effects = mr, this.annotations = xr, this.scrollIntoView = Vr, this._doc = null, this._state = null, or && Jr(or, Wr.newLength), xr.some((rr => rr.type == lW.time)) || (this.annotations = xr.concat(lW.time.of(Date.now())))
+    kt.reconfigure = kt.define(), kt.appendConfig = kt.define();
+    class Kt {
+      constructor(ff, tf, If, bf, ef, Lf) {
+        this.startState = ff, this.changes = tf, this.selection = If, this.effects = bf, this.annotations = ef, this.scrollIntoView = Lf, this._doc = null, this._state = null, If && Zf(If, tf.newLength), ef.some((ff => ff.type == Kt.time)) || (this.annotations = ef.concat(Kt.time.of(Date.now())))
       }
-      static create(rr, Wr, or, mr, xr, Vr) {
-        return new lW(rr, Wr, or, mr, xr, Vr)
+      static create(ff, tf, If, bf, ef, Lf) {
+        return new Kt(ff, tf, If, bf, ef, Lf)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(rr) {
-        for (let Wr of this.annotations)
-          if (Wr.type == rr) return Wr.value
+      annotation(ff) {
+        for (let tf of this.annotations)
+          if (tf.type == ff) return tf.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(rr) {
-        let Wr = this.annotation(lW.userEvent);
-        return !(!Wr || !(Wr == rr || Wr.length > rr.length && Wr.slice(0, rr.length) == rr && "." == Wr[rr.length]))
+      isUserEvent(ff) {
+        let tf = this.annotation(Kt.userEvent);
+        return !(!tf || !(tf == ff || tf.length > ff.length && tf.slice(0, ff.length) == ff && "." == tf[ff.length]))
       }
     }
 
-    function QW(rr, Wr) {
-      let or = [];
-      for (let mr = 0, xr = 0;;) {
-        let Vr, Zr;
-        if (mr < rr.length && (xr == Wr.length || Wr[xr] >= rr[mr])) Vr = rr[mr++], Zr = rr[mr++];
+    function lt(ff, tf) {
+      let If = [];
+      for (let bf = 0, ef = 0;;) {
+        let Lf, nf;
+        if (bf < ff.length && (ef == tf.length || tf[ef] >= ff[bf])) Lf = ff[bf++], nf = ff[bf++];
         else {
-          if (!(xr < Wr.length)) return or;
-          Vr = Wr[xr++], Zr = Wr[xr++]
-        }!or.length || or[or.length - 1] < Vr ? or.push(Vr, Zr) : or[or.length - 1] < Zr && (or[or.length - 1] = Zr)
+          if (!(ef < tf.length)) return If;
+          Lf = tf[ef++], nf = tf[ef++]
+        }!If.length || If[If.length - 1] < Lf ? If.push(Lf, nf) : If[If.length - 1] < nf && (If[If.length - 1] = nf)
       }
     }
 
-    function FW(rr, Wr, or) {
-      var mr;
-      let xr, Vr, Zr;
-      return or ? (xr = Wr.changes, Vr = hr.empty(Wr.changes.length), Zr = rr.changes.compose(Wr.changes)) : (xr = Wr.changes.map(rr.changes), Vr = rr.changes.mapDesc(Wr.changes, !0), Zr = rr.changes.compose(xr)), {
-        changes: Zr,
-        selection: Wr.selection ? Wr.selection.map(Vr) : null === (mr = rr.selection) || void 0 === mr ? void 0 : mr.map(xr),
-        effects: LW.mapEffects(rr.effects, xr).concat(LW.mapEffects(Wr.effects, Vr)),
-        annotations: rr.annotations.length ? rr.annotations.concat(Wr.annotations) : Wr.annotations,
-        scrollIntoView: rr.scrollIntoView || Wr.scrollIntoView
+    function Bt(ff, tf, If) {
+      var bf;
+      let ef, Lf, nf;
+      return If ? (ef = tf.changes, Lf = jf.empty(tf.changes.length), nf = ff.changes.compose(tf.changes)) : (ef = tf.changes.map(ff.changes), Lf = ff.changes.mapDesc(tf.changes, !0), nf = ff.changes.compose(ef)), {
+        changes: nf,
+        selection: tf.selection ? tf.selection.map(Lf) : null === (bf = ff.selection) || void 0 === bf ? void 0 : bf.map(ef),
+        effects: kt.mapEffects(ff.effects, ef).concat(kt.mapEffects(tf.effects, Lf)),
+        annotations: ff.annotations.length ? ff.annotations.concat(tf.annotations) : tf.annotations,
+        scrollIntoView: ff.scrollIntoView || tf.scrollIntoView
       }
     }
 
-    function aW(rr, Wr, or) {
-      let mr = Wr.selection,
-        xr = fW(Wr.annotations);
-      return Wr.userEvent && (xr = xr.concat(lW.userEvent.of(Wr.userEvent))), {
-        changes: Wr.changes instanceof hr ? Wr.changes : hr.of(Wr.changes || [], or, rr.facet(EW)),
-        selection: mr && (mr instanceof Mr ? mr : Mr.single(mr.anchor, mr.head)),
-        effects: fW(Wr.effects),
-        annotations: xr,
-        scrollIntoView: !!Wr.scrollIntoView
+    function Qt(ff, tf, If) {
+      let bf = tf.selection,
+        ef = St(tf.annotations);
+      return tf.userEvent && (ef = ef.concat(Kt.userEvent.of(tf.userEvent))), {
+        changes: tf.changes instanceof jf ? tf.changes : jf.of(tf.changes || [], If, ff.facet(ot)),
+        selection: bf && (bf instanceof Gf ? bf : Gf.single(bf.anchor, bf.head)),
+        effects: St(tf.effects),
+        annotations: ef,
+        scrollIntoView: !!tf.scrollIntoView
       }
     }
 
-    function CW(rr, Wr, or) {
-      let mr = aW(rr, Wr.length ? Wr[0] : {}, rr.doc.length);
-      Wr.length && !1 === Wr[0].filter && (or = !1);
-      for (let Vr = 1; Vr < Wr.length; Vr++) {
-        !1 === Wr[Vr].filter && (or = !1);
-        let xr = !!Wr[Vr].sequential;
-        mr = FW(mr, aW(rr, Wr[Vr], xr ? mr.changes.newLength : rr.doc.length), xr)
+    function Yt(ff, tf, If) {
+      let bf = Qt(ff, tf.length ? tf[0] : {}, ff.doc.length);
+      tf.length && !1 === tf[0].filter && (If = !1);
+      for (let Lf = 1; Lf < tf.length; Lf++) {
+        !1 === tf[Lf].filter && (If = !1);
+        let ef = !!tf[Lf].sequential;
+        bf = Bt(bf, Qt(ff, tf[Lf], ef ? bf.changes.newLength : ff.doc.length), ef)
       }
-      let xr = lW.create(rr, mr.changes, mr.selection, mr.effects, mr.annotations, mr.scrollIntoView);
-      return function(rr) {
-        let Wr = rr.startState,
-          or = Wr.facet(UW),
-          mr = rr;
-        for (let xr = or.length - 1; xr >= 0; xr--) {
-          let Vr = or[xr](rr);
-          Vr && Object.keys(Vr).length && (mr = FW(mr, aW(Wr, Vr, rr.changes.newLength), !0))
+      let ef = Kt.create(ff, bf.changes, bf.selection, bf.effects, bf.annotations, bf.scrollIntoView);
+      return function(ff) {
+        let tf = ff.startState,
+          If = tf.facet(Ut),
+          bf = ff;
+        for (let ef = If.length - 1; ef >= 0; ef--) {
+          let Lf = If[ef](ff);
+          Lf && Object.keys(Lf).length && (bf = Bt(bf, Qt(tf, Lf, ff.changes.newLength), !0))
         }
-        return mr == rr ? rr : lW.create(Wr, rr.changes, rr.selection, mr.effects, mr.annotations, mr.scrollIntoView)
-      }(or ? function(rr) {
-        let Wr = rr.startState,
-          or = !0;
-        for (let xr of Wr.facet(BW)) {
-          let Wr = xr(rr);
-          if (!1 === Wr) {
-            or = !1;
+        return bf == ff ? ff : Kt.create(tf, ff.changes, ff.selection, bf.effects, bf.annotations, bf.scrollIntoView)
+      }(If ? function(ff) {
+        let tf = ff.startState,
+          If = !0;
+        for (let ef of tf.facet(Ct)) {
+          let tf = ef(ff);
+          if (!1 === tf) {
+            If = !1;
             break
           }
-          Array.isArray(Wr) && (or = !0 === or ? Wr : QW(or, Wr))
+          Array.isArray(tf) && (If = !0 === If ? tf : lt(If, tf))
         }
-        if (!0 !== or) {
-          let mr, xr;
-          if (!1 === or) xr = rr.changes.invertedDesc, mr = hr.empty(Wr.doc.length);
+        if (!0 !== If) {
+          let bf, ef;
+          if (!1 === If) ef = ff.changes.invertedDesc, bf = jf.empty(tf.doc.length);
           else {
-            let Wr = rr.changes.filter(or);
-            mr = Wr.changes, xr = Wr.filtered.mapDesc(Wr.changes).invertedDesc
+            let tf = ff.changes.filter(If);
+            bf = tf.changes, ef = tf.filtered.mapDesc(tf.changes).invertedDesc
           }
-          rr = lW.create(Wr, mr, rr.selection && rr.selection.map(xr), LW.mapEffects(rr.effects, xr), rr.annotations, rr.scrollIntoView)
+          ff = Kt.create(tf, bf, ff.selection && ff.selection.map(ef), kt.mapEffects(ff.effects, ef), ff.annotations, ff.scrollIntoView)
         }
-        let mr = Wr.facet(NW);
-        for (let xr = mr.length - 1; xr >= 0; xr--) {
-          let or = mr[xr](rr);
-          rr = or instanceof lW ? or : Array.isArray(or) && 1 == or.length && or[0] instanceof lW ? or[0] : CW(Wr, fW(or), !1)
+        let bf = tf.facet(wt);
+        for (let ef = bf.length - 1; ef >= 0; ef--) {
+          let If = bf[ef](ff);
+          ff = If instanceof Kt ? If : Array.isArray(If) && 1 == If.length && If[0] instanceof Kt ? If[0] : Yt(tf, St(If), !1)
         }
-        return rr
-      }(xr) : xr)
+        return ff
+      }(ef) : ef)
     }
-    lW.time = DW.define(), lW.userEvent = DW.define(), lW.addToHistory = DW.define(), lW.remote = DW.define();
-    const AW = [];
+    Kt.time = rt.define(), Kt.userEvent = rt.define(), Kt.addToHistory = rt.define(), Kt.remote = rt.define();
+    const At = [];
 
-    function fW(rr) {
-      return null == rr ? AW : Array.isArray(rr) ? rr : [rr]
+    function St(ff) {
+      return null == ff ? At : Array.isArray(ff) ? ff : [ff]
     }
-    var wW = function(rr) {
-      return rr[rr.Word = 0] = "Word", rr[rr.Space = 1] = "Space", rr[rr.Other = 2] = "Other", rr
-    }(wW || (wW = {}));
-    const OW = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let kW;
+    var Vt = function(ff) {
+      return ff[ff.Word = 0] = "Word", ff[ff.Space = 1] = "Space", ff[ff.Other = 2] = "Other", ff
+    }(Vt || (Vt = {}));
+    const jt = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let Rt;
     try {
-      kW = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (oo) {}
+      Rt = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (LI) {}
 
-    function hW(rr) {
-      return Wr => {
-        if (!/\S/.test(Wr)) return wW.Space;
-        if (function(rr) {
-            if (kW) return kW.test(rr);
-            for (let Wr = 0; Wr < rr.length; Wr++) {
-              let or = rr[Wr];
-              if (/\w/.test(or) || or > "\x80" && (or.toUpperCase() != or.toLowerCase() || OW.test(or))) return !0
+    function Pt(ff) {
+      return tf => {
+        if (!/\S/.test(tf)) return Vt.Space;
+        if (function(ff) {
+            if (Rt) return Rt.test(ff);
+            for (let tf = 0; tf < ff.length; tf++) {
+              let If = ff[tf];
+              if (/\w/.test(If) || If > "\x80" && (If.toUpperCase() != If.toLowerCase() || jt.test(If))) return !0
             }
             return !1
-          }(Wr)) return wW.Word;
-        for (let or = 0; or < rr.length; or++)
-          if (Wr.indexOf(rr[or]) > -1) return wW.Word;
-        return wW.Other
+          }(tf)) return Vt.Word;
+        for (let If = 0; If < ff.length; If++)
+          if (tf.indexOf(ff[If]) > -1) return Vt.Word;
+        return Vt.Other
       }
     }
-    class cW {
-      constructor(rr, Wr, or, mr, xr, Vr) {
-        this.config = rr, this.doc = Wr, this.selection = or, this.values = mr, this.status = rr.statusTemplate.slice(), this.computeSlot = xr, Vr && (Vr._state = this);
-        for (let Zr = 0; Zr < this.config.dynamicSlots.length; Zr++) gW(this, Zr << 1);
+    class yt {
+      constructor(ff, tf, If, bf, ef, Lf) {
+        this.config = ff, this.doc = tf, this.selection = If, this.values = bf, this.status = ff.statusTemplate.slice(), this.computeSlot = ef, Lf && (Lf._state = this);
+        for (let nf = 0; nf < this.config.dynamicSlots.length; nf++) Dt(this, nf << 1);
         this.computeSlot = null
       }
-      field(rr) {
-        let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          or = this.config.address[rr.id];
-        if (null != or) return gW(this, or), XW(this, or);
-        if (Wr) throw new RangeError("Field is not present in this state")
+      field(ff) {
+        let tf = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          If = this.config.address[ff.id];
+        if (null != If) return Dt(this, If), zt(this, If);
+        if (tf) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-        return CW(this, Wr, !0)
+        for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
+        return Yt(this, tf, !0)
       }
-      applyTransaction(rr) {
-        let Wr, or = this.config,
+      applyTransaction(ff) {
+        let tf, If = this.config,
           {
-            base: mr,
-            compartments: xr
-          } = or;
-        for (let Zr of rr.effects) Zr.is(ZW.reconfigure) ? (or && (xr = new Map, or.compartments.forEach(((rr, Wr) => xr.set(Wr, rr))), or = null), xr.set(Zr.value.compartment, Zr.value.extension)) : Zr.is(LW.reconfigure) ? (or = null, mr = Zr.value) : Zr.is(LW.appendConfig) && (or = null, mr = fW(mr).concat(Zr.value));
-        if (or) Wr = rr.startState.values.slice();
+            base: bf,
+            compartments: ef
+          } = If;
+        for (let nf of ff.effects) nf.is(dt.reconfigure) ? (If && (ef = new Map, If.compartments.forEach(((ff, tf) => ef.set(tf, ff))), If = null), ef.set(nf.value.compartment, nf.value.extension)) : nf.is(kt.reconfigure) ? (If = null, bf = nf.value) : nf.is(kt.appendConfig) && (If = null, bf = St(bf).concat(nf.value));
+        if (If) tf = ff.startState.values.slice();
         else {
-          or = RW.resolve(mr, xr, this), Wr = new cW(or, this.doc, this.selection, or.dynamicSlots.map((() => null)), ((rr, Wr) => Wr.reconfigure(rr, this)), null).values
+          If = st.resolve(bf, ef, this), tf = new yt(If, this.doc, this.selection, If.dynamicSlots.map((() => null)), ((ff, tf) => tf.reconfigure(ff, this)), null).values
         }
-        let Vr = rr.startState.facet(SW) ? rr.newSelection : rr.newSelection.asSingle();
-        new cW(or, rr.newDoc, Vr, Wr, ((Wr, or) => or.update(Wr, rr)), rr)
+        let Lf = ff.startState.facet(Xt) ? ff.newSelection : ff.newSelection.asSingle();
+        new yt(If, ff.newDoc, Lf, tf, ((tf, If) => If.update(tf, ff)), ff)
       }
-      replaceSelection(rr) {
-        return "string" == typeof rr && (rr = this.toText(rr)), this.changeByRange((Wr => ({
+      replaceSelection(ff) {
+        return "string" == typeof ff && (ff = this.toText(ff)), this.changeByRange((tf => ({
           changes: {
-            from: Wr.from,
-            to: Wr.to,
-            insert: rr
+            from: tf.from,
+            to: tf.to,
+            insert: ff
           },
-          range: Mr.cursor(Wr.from + rr.length)
+          range: Gf.cursor(tf.from + ff.length)
         })))
       }
-      changeByRange(rr) {
-        let Wr = this.selection,
-          or = rr(Wr.zS[0]),
-          mr = this.changes(or.changes),
-          xr = [or.range],
-          Vr = fW(or.effects);
-        for (let Zr = 1; Zr < Wr.zS.length; Zr++) {
-          let or = rr(Wr.zS[Zr]),
-            dr = this.changes(or.changes),
-            Rr = dr.map(mr);
-          for (let rr = 0; rr < Zr; rr++) xr[rr] = xr[rr].map(Rr);
-          let gr = mr.mapDesc(dr, !0);
-          xr.push(or.range.map(gr)), mr = mr.compose(Rr), Vr = LW.mapEffects(Vr, Rr).concat(LW.mapEffects(fW(or.effects), gr))
+      changeByRange(ff) {
+        let tf = this.selection,
+          If = ff(tf.zD[0]),
+          bf = this.changes(If.changes),
+          ef = [If.range],
+          Lf = St(If.effects);
+        for (let nf = 1; nf < tf.zD.length; nf++) {
+          let If = ff(tf.zD[nf]),
+            Ef = this.changes(If.changes),
+            af = Ef.map(bf);
+          for (let ff = 0; ff < nf; ff++) ef[ff] = ef[ff].map(af);
+          let df = bf.mapDesc(Ef, !0);
+          ef.push(If.range.map(df)), bf = bf.compose(af), Lf = kt.mapEffects(Lf, af).concat(kt.mapEffects(St(If.effects), df))
         }
         return {
-          changes: mr,
-          selection: Mr.create(xr, Wr.mainIndex),
-          effects: Vr
+          changes: bf,
+          selection: Gf.create(ef, tf.mainIndex),
+          effects: Lf
         }
       }
       changes() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return rr instanceof hr ? rr : hr.of(rr, this.doc.length, this.facet(cW.lineSeparator))
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return ff instanceof jf ? ff : jf.of(ff, this.doc.length, this.facet(yt.lineSeparator))
       }
-      toText(rr) {
-        return Nr.of(rr.split(this.facet(cW.lineSeparator) || wr))
+      toText(ff) {
+        return of.of(ff.split(this.facet(yt.lineSeparator) || Af))
       }
       sliceDoc() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(rr, Wr, this.lineBreak)
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(ff, tf, this.lineBreak)
       }
-      facet(rr) {
-        let Wr = this.config.address[rr.id];
-        return null == Wr ? rr.default : (gW(this, Wr), XW(this, Wr))
+      facet(ff) {
+        let tf = this.config.address[ff.id];
+        return null == tf ? ff.default : (Dt(this, tf), zt(this, tf))
       }
-      toJSON(rr) {
-        let Wr = {
+      toJSON(ff) {
+        let tf = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (rr)
-          for (let or in rr) {
-            let mr = rr[or];
-            mr instanceof Pr && null != this.config.address[mr.id] && (Wr[or] = mr.spec.toJSON(this.field(rr[or]), this))
+        if (ff)
+          for (let If in ff) {
+            let bf = ff[If];
+            bf instanceof ft && null != this.config.address[bf.id] && (tf[If] = bf.spec.toJSON(this.field(ff[If]), this))
           }
-        return Wr
+        return tf
       }
-      static fromJSON(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          or = arguments.length > 2 ? arguments[2] : void 0;
-        if (!rr || "string" != typeof rr.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let mr = [];
-        if (or)
-          for (let xr in or)
-            if (Object.prototype.hasOwnProperty.call(rr, xr)) {
-              let Wr = or[xr],
-                Vr = rr[xr];
-              mr.push(Wr.init((rr => Wr.spec.fromJSON(Vr, rr))))
-            } return cW.create({
-          doc: rr.doc,
-          selection: Mr.fromJSON(rr.selection),
-          extensions: Wr.extensions ? mr.concat([Wr.extensions]) : mr
+      static fromJSON(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          If = arguments.length > 2 ? arguments[2] : void 0;
+        if (!ff || "string" != typeof ff.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let bf = [];
+        if (If)
+          for (let ef in If)
+            if (Object.prototype.hasOwnProperty.call(ff, ef)) {
+              let tf = If[ef],
+                Lf = ff[ef];
+              bf.push(tf.init((ff => tf.spec.fromJSON(Lf, ff))))
+            } return yt.create({
+          doc: ff.doc,
+          selection: Gf.fromJSON(ff.selection),
+          extensions: tf.extensions ? bf.concat([tf.extensions]) : bf
         })
       }
       static create() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Wr = RW.resolve(rr.extensions || [], new Map),
-          or = rr.doc instanceof Nr ? rr.doc : Nr.of((rr.doc || "").split(Wr.staticFacet(cW.lineSeparator) || wr)),
-          mr = rr.selection ? rr.selection instanceof Mr ? rr.selection : Mr.single(rr.selection.anchor, rr.selection.head) : Mr.single(0);
-        return Jr(mr, or.length), Wr.staticFacet(SW) || (mr = mr.asSingle()), new cW(Wr, or, mr, Wr.dynamicSlots.map((() => null)), ((rr, Wr) => Wr.create(rr)), null)
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          tf = st.resolve(ff.extensions || [], new Map),
+          If = ff.doc instanceof of ? ff.doc : of.of((ff.doc || "").split(tf.staticFacet(yt.lineSeparator) || Af)),
+          bf = ff.selection ? ff.selection instanceof Gf ? ff.selection : Gf.single(ff.selection.anchor, ff.selection.head) : Gf.single(0);
+        return Zf(bf, If.length), tf.staticFacet(Xt) || (bf = bf.asSingle()), new yt(tf, If, bf, tf.dynamicSlots.map((() => null)), ((ff, tf) => tf.create(ff)), null)
       }
       get tabSize() {
-        return this.facet(cW.tabSize)
+        return this.facet(yt.tabSize)
       }
       get lineBreak() {
-        return this.facet(cW.lineSeparator) || "\n"
+        return this.facet(yt.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(zW)
+        return this.facet(Jt)
       }
-      phrase(rr) {
-        for (var Wr = arguments.length, or = new Array(Wr > 1 ? Wr - 1 : 0), mr = 1; mr < Wr; mr++) or[mr - 1] = arguments[mr];
-        for (let xr of this.facet(cW.phrases))
-          if (Object.prototype.hasOwnProperty.call(xr, rr)) {
-            rr = xr[rr];
+      phrase(ff) {
+        for (var tf = arguments.length, If = new Array(tf > 1 ? tf - 1 : 0), bf = 1; bf < tf; bf++) If[bf - 1] = arguments[bf];
+        for (let ef of this.facet(yt.phrases))
+          if (Object.prototype.hasOwnProperty.call(ef, ff)) {
+            ff = ef[ff];
             break
-          } return or.length && (rr = rr.replace(/\$(\$|\d*)/g, ((rr, Wr) => {
-          if ("$" == Wr) return "$";
-          let mr = +(Wr || 1);
-          return !mr || mr > or.length ? rr : or[mr - 1]
-        }))), rr
+          } return If.length && (ff = ff.replace(/\$(\$|\d*)/g, ((ff, tf) => {
+          if ("$" == tf) return "$";
+          let bf = +(tf || 1);
+          return !bf || bf > If.length ? ff : If[bf - 1]
+        }))), ff
       }
-      languageDataAt(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          mr = [];
-        for (let xr of this.facet(nW))
-          for (let Vr of xr(this, Wr, or)) Object.prototype.hasOwnProperty.call(Vr, rr) && mr.push(Vr[rr]);
-        return mr
+      languageDataAt(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          bf = [];
+        for (let ef of this.facet(ut))
+          for (let Lf of ef(this, tf, If)) Object.prototype.hasOwnProperty.call(Lf, ff) && bf.push(Lf[ff]);
+        return bf
       }
-      charCategorizer(rr) {
-        let Wr = this.languageDataAt("wordChars", rr);
-        return hW(Wr.length ? Wr[0] : "")
+      charCategorizer(ff) {
+        let tf = this.languageDataAt("wordChars", ff);
+        return Pt(tf.length ? tf[0] : "")
       }
-      wordAt(rr) {
+      wordAt(ff) {
         let {
-          text: Wr,
-          from: or,
-          length: mr
-        } = this.doc.lineAt(rr), xr = this.charCategorizer(rr), Vr = rr - or, Zr = rr - or;
-        for (; Vr > 0;) {
-          let rr = ar(Wr, Vr, !1);
-          if (xr(Wr.slice(rr, Vr)) != wW.Word) break;
-          Vr = rr
+          text: tf,
+          from: If,
+          length: bf
+        } = this.doc.lineAt(ff), ef = this.charCategorizer(ff), Lf = ff - If, nf = ff - If;
+        for (; Lf > 0;) {
+          let ff = lf(tf, Lf, !1);
+          if (ef(tf.slice(ff, Lf)) != Vt.Word) break;
+          Lf = ff
         }
-        for (; Zr < mr;) {
-          let rr = ar(Wr, Zr);
-          if (xr(Wr.slice(Zr, rr)) != wW.Word) break;
-          Zr = rr
+        for (; nf < bf;) {
+          let ff = lf(tf, nf);
+          if (ef(tf.slice(nf, ff)) != Vt.Word) break;
+          nf = ff
         }
-        return Vr == Zr ? null : Mr.range(Vr + or, Zr + or)
+        return Lf == nf ? null : Gf.range(Lf + If, nf + If)
       }
     }
 
-    function bW(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        mr = {};
-      for (let xr of rr)
-        for (let rr of Object.keys(xr)) {
-          let Wr = xr[rr],
-            Vr = mr[rr];
-          if (void 0 === Vr) mr[rr] = Wr;
-          else if (Vr === Wr || void 0 === Wr);
+    function mt(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        bf = {};
+      for (let ef of ff)
+        for (let ff of Object.keys(ef)) {
+          let tf = ef[ff],
+            Lf = bf[ff];
+          if (void 0 === Lf) bf[ff] = tf;
+          else if (Lf === tf || void 0 === tf);
           else {
-            if (!Object.hasOwnProperty.call(or, rr)) throw new Error("Config merge conflict for field " + rr);
-            mr[rr] = or[rr](Vr, Wr)
+            if (!Object.hasOwnProperty.call(If, ff)) throw new Error("Config merge conflict for field " + ff);
+            bf[ff] = If[ff](Lf, tf)
           }
         }
-      for (let xr in Wr) void 0 === mr[xr] && (mr[xr] = Wr[xr]);
-      return mr
+      for (let ef in tf) void 0 === bf[ef] && (bf[ef] = tf[ef]);
+      return bf
     }
-    cW.allowMultipleSelections = SW, cW.tabSize = Hr.define({
-      combine: rr => rr.length ? rr[0] : 4
-    }), cW.lineSeparator = EW, cW.readOnly = zW, cW.phrases = Hr.define({
-      compare(rr, Wr) {
-        let or = Object.keys(rr),
-          mr = Object.keys(Wr);
-        return or.length == mr.length && or.every((or => rr[or] == Wr[or]))
+    yt.allowMultipleSelections = Xt, yt.tabSize = Mf.define({
+      combine: ff => ff.length ? ff[0] : 4
+    }), yt.lineSeparator = ot, yt.readOnly = Jt, yt.phrases = Mf.define({
+      compare(ff, tf) {
+        let If = Object.keys(ff),
+          bf = Object.keys(tf);
+        return If.length == bf.length && If.every((If => ff[If] == tf[If]))
       }
-    }), cW.languageData = nW, cW.changeFilter = BW, cW.transactionFilter = NW, cW.transactionExtender = UW, ZW.reconfigure = LW.define();
-    class GW {
-      eq(rr) {
-        return this == rr
+    }), yt.languageData = ut, yt.changeFilter = Ct, yt.transactionFilter = wt, yt.transactionExtender = Ut, dt.reconfigure = kt.define();
+    class ht {
+      eq(ff) {
+        return this == ff
       }
-      range(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr;
-        return eW.create(rr, Wr, this)
-      }
-    }
-
-    function tW(rr, Wr) {
-      return rr == Wr || rr.constructor == Wr.constructor && rr.eq(Wr)
-    }
-    GW.prototype.startSide = GW.prototype.endSide = 0, GW.prototype.point = !1, GW.prototype.mapMode = Or.TrackDel;
-    class eW {
-      constructor(rr, Wr, or) {
-        this.from = rr, this.to = Wr, this.value = or
-      }
-      static create(rr, Wr, or) {
-        return new eW(rr, Wr, or)
+      range(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff;
+        return Nt.create(ff, tf, this)
       }
     }
 
-    function IW(rr, Wr) {
-      return rr.from - Wr.from || rr.value.startSide - Wr.value.startSide
+    function vt(ff, tf) {
+      return ff == tf || ff.constructor == tf.constructor && ff.eq(tf)
     }
-    class vW {
-      constructor(rr, Wr, or, mr) {
-        this.from = rr, this.to = Wr, this.value = or, this.Tor = mr
+    ht.prototype.startSide = ht.prototype.endSide = 0, ht.prototype.point = !1, ht.prototype.mapMode = Sf.TrackDel;
+    class Nt {
+      constructor(ff, tf, If) {
+        this.from = ff, this.to = tf, this.value = If
+      }
+      static create(ff, tf, If) {
+        return new Nt(ff, tf, If)
+      }
+    }
+
+    function Gt(ff, tf) {
+      return ff.from - tf.from || ff.value.startSide - tf.value.startSide
+    }
+    class Zt {
+      constructor(ff, tf, If, bf) {
+        this.from = ff, this.to = tf, this.value = If, this.Vtf = bf
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          xr = or ? this.to : this.from;
-        for (let Vr = mr, Zr = xr.length;;) {
-          if (Vr == Zr) return Vr;
-          let mr = Vr + Zr >> 1,
-            dr = xr[mr] - rr || (or ? this.value[mr].endSide : this.value[mr].startSide) - Wr;
-          if (mr == Vr) return dr >= 0 ? Vr : Zr;
-          dr >= 0 ? Zr = mr : Vr = mr + 1
+      findIndex(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          ef = If ? this.to : this.from;
+        for (let Lf = bf, nf = ef.length;;) {
+          if (Lf == nf) return Lf;
+          let bf = Lf + nf >> 1,
+            Ef = ef[bf] - ff || (If ? this.value[bf].endSide : this.value[bf].startSide) - tf;
+          if (bf == Lf) return Ef >= 0 ? Lf : nf;
+          Ef >= 0 ? nf = bf : Lf = bf + 1
         }
       }
-      between(rr, Wr, or, mr) {
-        for (let xr = this.findIndex(Wr, -1e9, !0), Vr = this.findIndex(or, 1e9, !1, xr); xr < Vr; xr++)
-          if (!1 === mr(this.from[xr] + rr, this.to[xr] + rr, this.value[xr])) return !1
+      between(ff, tf, If, bf) {
+        for (let ef = this.findIndex(tf, -1e9, !0), Lf = this.findIndex(If, 1e9, !1, ef); ef < Lf; ef++)
+          if (!1 === bf(this.from[ef] + ff, this.to[ef] + ff, this.value[ef])) return !1
       }
-      map(rr, Wr) {
-        let or = [],
-          mr = [],
-          xr = [],
-          Vr = -1,
-          Zr = -1;
-        for (let dr = 0; dr < this.value.length; dr++) {
-          let Rr, gr, Xr = this.value[dr],
-            nr = this.from[dr] + rr,
-            Sr = this.to[dr] + rr;
-          if (nr == Sr) {
-            let rr = Wr.mapPos(nr, Xr.startSide, Xr.mapMode);
-            if (null == rr) continue;
-            if (Rr = gr = rr, Xr.startSide != Xr.endSide && (gr = Wr.mapPos(nr, Xr.endSide), gr < Rr)) continue
-          } else if (Rr = Wr.mapPos(nr, Xr.startSide), gr = Wr.mapPos(Sr, Xr.endSide), Rr > gr || Rr == gr && Xr.startSide > 0 && Xr.endSide <= 0) continue;
-          (gr - Rr || Xr.endSide - Xr.startSide) < 0 || (Vr < 0 && (Vr = Rr), Xr.point && (Zr = Math.max(Zr, gr - Rr)), or.push(Xr), mr.push(Rr - Vr), xr.push(gr - Vr))
+      map(ff, tf) {
+        let If = [],
+          bf = [],
+          ef = [],
+          Lf = -1,
+          nf = -1;
+        for (let Ef = 0; Ef < this.value.length; Ef++) {
+          let af, df, sf = this.value[Ef],
+            Df = this.from[Ef] + ff,
+            zf = this.to[Ef] + ff;
+          if (Df == zf) {
+            let ff = tf.mapPos(Df, sf.startSide, sf.mapMode);
+            if (null == ff) continue;
+            if (af = df = ff, sf.startSide != sf.endSide && (df = tf.mapPos(Df, sf.endSide), df < af)) continue
+          } else if (af = tf.mapPos(Df, sf.startSide), df = tf.mapPos(zf, sf.endSide), af > df || af == df && sf.startSide > 0 && sf.endSide <= 0) continue;
+          (df - af || sf.endSide - sf.startSide) < 0 || (Lf < 0 && (Lf = af), sf.point && (nf = Math.max(nf, df - af)), If.push(sf), bf.push(af - Lf), ef.push(df - Lf))
         }
         return {
-          mapped: or.length ? new vW(mr, xr, or, Zr) : null,
-          pos: Vr
+          mapped: If.length ? new Zt(bf, ef, If, nf) : null,
+          pos: Lf
         }
       }
     }
-    class MW {
-      constructor(rr, Wr, or, mr) {
-        this.chunkPos = rr, this.chunk = Wr, this.nextLayer = or, this.Tor = mr
+    class xt {
+      constructor(ff, tf, If, bf) {
+        this.chunkPos = ff, this.chunk = tf, this.nextLayer = If, this.Vtf = bf
       }
-      static create(rr, Wr, or, mr) {
-        return new MW(rr, Wr, or, mr)
+      static create(ff, tf, If, bf) {
+        return new xt(ff, tf, If, bf)
       }
       get length() {
-        let rr = this.chunk.length - 1;
-        return rr < 0 ? 0 : Math.max(this.chunkEnd(rr), this.nextLayer.length)
+        let ff = this.chunk.length - 1;
+        return ff < 0 ? 0 : Math.max(this.chunkEnd(ff), this.nextLayer.length)
       }
       get size() {
-        if (this.Mn) return 0;
-        let rr = this.nextLayer.size;
-        for (let Wr of this.chunk) rr += Wr.value.length;
-        return rr
+        if (this.Ms) return 0;
+        let ff = this.nextLayer.size;
+        for (let tf of this.chunk) ff += tf.value.length;
+        return ff
       }
-      chunkEnd(rr) {
-        return this.chunkPos[rr] + this.chunk[rr].length
+      chunkEnd(ff) {
+        return this.chunkPos[ff] + this.chunk[ff].length
       }
-      update(rr) {
+      update(ff) {
         let {
-          add: Wr = [],
-          sort: or = !1,
-          filterFrom: mr = 0,
-          filterTo: xr = this.length
-        } = rr, Vr = rr.filter;
-        if (0 == Wr.length && !Vr) return this;
-        if (or && (Wr = Wr.slice().sort(IW)), this.Mn) return Wr.length ? MW.of(Wr) : this;
-        let Zr = new HW(this, null, -1).goto(0),
-          dr = 0,
-          Rr = [],
-          gr = new JW;
-        for (; Zr.value || dr < Wr.length;)
-          if (dr < Wr.length && (Zr.from - Wr[dr].from || Zr.startSide - Wr[dr].value.startSide) >= 0) {
-            let rr = Wr[dr++];
-            gr.addInner(rr.from, rr.to, rr.value) || Rr.push(rr)
-          } else 1 == Zr.rangeIndex && Zr.chunkIndex < this.chunk.length && (dr == Wr.length || this.chunkEnd(Zr.chunkIndex) < Wr[dr].from) && (!Vr || mr > this.chunkEnd(Zr.chunkIndex) || xr < this.chunkPos[Zr.chunkIndex]) && gr.addChunk(this.chunkPos[Zr.chunkIndex], this.chunk[Zr.chunkIndex]) ? Zr.nextChunk() : ((!Vr || mr > Zr.to || xr < Zr.from || Vr(Zr.from, Zr.to, Zr.value)) && (gr.addInner(Zr.from, Zr.to, Zr.value) || Rr.push(eW.create(Zr.from, Zr.to, Zr.value))), Zr.next());
-        return gr.finishInner(this.nextLayer.Mn && !Rr.length ? MW.empty : this.nextLayer.update({
-          add: Rr,
-          filter: Vr,
-          filterFrom: mr,
-          filterTo: xr
+          add: tf = [],
+          sort: If = !1,
+          filterFrom: bf = 0,
+          filterTo: ef = this.length
+        } = ff, Lf = ff.filter;
+        if (0 == tf.length && !Lf) return this;
+        if (If && (tf = tf.slice().sort(Gt)), this.Ms) return tf.length ? xt.of(tf) : this;
+        let nf = new Wt(this, null, -1).goto(0),
+          Ef = 0,
+          af = [],
+          df = new it;
+        for (; nf.value || Ef < tf.length;)
+          if (Ef < tf.length && (nf.from - tf[Ef].from || nf.startSide - tf[Ef].value.startSide) >= 0) {
+            let ff = tf[Ef++];
+            df.addInner(ff.from, ff.to, ff.value) || af.push(ff)
+          } else 1 == nf.rangeIndex && nf.chunkIndex < this.chunk.length && (Ef == tf.length || this.chunkEnd(nf.chunkIndex) < tf[Ef].from) && (!Lf || bf > this.chunkEnd(nf.chunkIndex) || ef < this.chunkPos[nf.chunkIndex]) && df.addChunk(this.chunkPos[nf.chunkIndex], this.chunk[nf.chunkIndex]) ? nf.nextChunk() : ((!Lf || bf > nf.to || ef < nf.from || Lf(nf.from, nf.to, nf.value)) && (df.addInner(nf.from, nf.to, nf.value) || af.push(Nt.create(nf.from, nf.to, nf.value))), nf.next());
+        return df.finishInner(this.nextLayer.Ms && !af.length ? xt.empty : this.nextLayer.update({
+          add: af,
+          filter: Lf,
+          filterFrom: bf,
+          filterTo: ef
         }))
       }
-      map(rr) {
-        if (rr.empty || this.Mn) return this;
-        let Wr = [],
-          or = [],
-          mr = -1;
-        for (let Vr = 0; Vr < this.chunk.length; Vr++) {
-          let xr = this.chunkPos[Vr],
-            Zr = this.chunk[Vr],
-            dr = rr.touchesRange(xr, xr + Zr.length);
-          if (!1 === dr) mr = Math.max(mr, Zr.Tor), Wr.push(Zr), or.push(rr.mapPos(xr));
-          else if (!0 === dr) {
+      map(ff) {
+        if (ff.empty || this.Ms) return this;
+        let tf = [],
+          If = [],
+          bf = -1;
+        for (let Lf = 0; Lf < this.chunk.length; Lf++) {
+          let ef = this.chunkPos[Lf],
+            nf = this.chunk[Lf],
+            Ef = ff.touchesRange(ef, ef + nf.length);
+          if (!1 === Ef) bf = Math.max(bf, nf.Vtf), tf.push(nf), If.push(ff.mapPos(ef));
+          else if (!0 === Ef) {
             let {
-              mapped: Vr,
-              pos: dr
-            } = Zr.map(xr, rr);
-            Vr && (mr = Math.max(mr, Vr.Tor), Wr.push(Vr), or.push(dr))
+              mapped: Lf,
+              pos: Ef
+            } = nf.map(ef, ff);
+            Lf && (bf = Math.max(bf, Lf.Vtf), tf.push(Lf), If.push(Ef))
           }
         }
-        let xr = this.nextLayer.map(rr);
-        return 0 == Wr.length ? xr : new MW(or, Wr, xr || MW.empty, mr)
+        let ef = this.nextLayer.map(ff);
+        return 0 == tf.length ? ef : new xt(If, tf, ef || xt.empty, bf)
       }
-      between(rr, Wr, or) {
-        if (!this.Mn) {
-          for (let mr = 0; mr < this.chunk.length; mr++) {
-            let xr = this.chunkPos[mr],
-              Vr = this.chunk[mr];
-            if (Wr >= xr && rr <= xr + Vr.length && !1 === Vr.between(xr, rr - xr, Wr - xr, or)) return
+      between(ff, tf, If) {
+        if (!this.Ms) {
+          for (let bf = 0; bf < this.chunk.length; bf++) {
+            let ef = this.chunkPos[bf],
+              Lf = this.chunk[bf];
+            if (tf >= ef && ff <= ef + Lf.length && !1 === Lf.between(ef, ff - ef, tf - ef, If)) return
           }
-          this.nextLayer.between(rr, Wr, or)
+          this.nextLayer.between(ff, tf, If)
         }
       }
       iter() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return uW.from([this]).goto(rr)
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return qt.from([this]).goto(ff)
       }
-      get Mn() {
+      get Ms() {
         return this.nextLayer == this
       }
-      static iter(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return uW.from(rr).goto(Wr)
+      static iter(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return qt.from(ff).goto(tf)
       }
-      static compare(rr, Wr, or, mr) {
-        let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          Vr = rr.filter((rr => rr.Tor > 0 || !rr.Mn && rr.Tor >= xr)),
-          Zr = Wr.filter((rr => rr.Tor > 0 || !rr.Mn && rr.Tor >= xr)),
-          dr = qW(Vr, Zr, or),
-          Rr = new YW(Vr, dr, xr),
-          gr = new YW(Zr, dr, xr);
-        or.iterGaps(((rr, Wr, or) => sW(Rr, rr, gr, Wr, or, mr))), or.empty && 0 == or.length && sW(Rr, 0, gr, 0, 0, mr)
+      static compare(ff, tf, If, bf) {
+        let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Lf = ff.filter((ff => ff.Vtf > 0 || !ff.Ms && ff.Vtf >= ef)),
+          nf = tf.filter((ff => ff.Vtf > 0 || !ff.Ms && ff.Vtf >= ef)),
+          Ef = Mt(Lf, nf, If),
+          af = new pt(Lf, Ef, ef),
+          df = new pt(nf, Ef, ef);
+        If.iterGaps(((ff, tf, If) => Ft(af, ff, df, tf, If, bf))), If.empty && 0 == If.length && Ft(af, 0, df, 0, 0, bf)
       }
-      static eq(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          mr = arguments.length > 3 ? arguments[3] : void 0;
-        null == mr && (mr = 999999999);
-        let xr = rr.filter((rr => !rr.Mn && Wr.indexOf(rr) < 0)),
-          Vr = Wr.filter((Wr => !Wr.Mn && rr.indexOf(Wr) < 0));
-        if (xr.length != Vr.length) return !1;
-        if (!xr.length) return !0;
-        let Zr = qW(xr, Vr),
-          dr = new YW(xr, Zr, 0).goto(or),
-          Rr = new YW(Vr, Zr, 0).goto(or);
+      static eq(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          bf = arguments.length > 3 ? arguments[3] : void 0;
+        null == bf && (bf = 999999999);
+        let ef = ff.filter((ff => !ff.Ms && tf.indexOf(ff) < 0)),
+          Lf = tf.filter((tf => !tf.Ms && ff.indexOf(tf) < 0));
+        if (ef.length != Lf.length) return !1;
+        if (!ef.length) return !0;
+        let nf = Mt(ef, Lf),
+          Ef = new pt(ef, nf, 0).goto(If),
+          af = new pt(Lf, nf, 0).goto(If);
         for (;;) {
-          if (dr.to != Rr.to || !yW(dr.active, Rr.active) || dr.point && (!Rr.point || !tW(dr.point, Rr.point))) return !1;
-          if (dr.to > mr) return !0;
-          dr.next(), Rr.next()
+          if (Ef.to != af.to || !Ht(Ef.active, af.active) || Ef.point && (!af.point || !vt(Ef.point, af.point))) return !1;
+          if (Ef.to > bf) return !0;
+          Ef.next(), af.next()
         }
       }
-      static spans(rr, Wr, or, mr) {
-        let xr = new YW(rr, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Wr),
-          Vr = Wr,
-          Zr = xr.openStart;
+      static spans(ff, tf, If, bf) {
+        let ef = new pt(ff, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(tf),
+          Lf = tf,
+          nf = ef.openStart;
         for (;;) {
-          let rr = Math.min(xr.to, or);
-          if (xr.point) {
-            let or = xr.activeForPoint(xr.to),
-              dr = xr.pointFrom < Wr ? or.length + 1 : xr.point.startSide < 0 ? or.length : Math.min(or.length, Zr);
-            mr.point(Vr, rr, xr.point, or, dr, xr.pointRank), Zr = Math.min(xr.openEnd(rr), or.length)
-          } else rr > Vr && (mr.span(Vr, rr, xr.active, Zr), Zr = xr.openEnd(rr));
-          if (xr.to > or) return Zr + (xr.point && xr.to > or ? 1 : 0);
-          Vr = xr.to, xr.next()
+          let ff = Math.min(ef.to, If);
+          if (ef.point) {
+            let If = ef.activeForPoint(ef.to),
+              Ef = ef.pointFrom < tf ? If.length + 1 : ef.point.startSide < 0 ? If.length : Math.min(If.length, nf);
+            bf.point(Lf, ff, ef.point, If, Ef, ef.pointRank), nf = Math.min(ef.openEnd(ff), If.length)
+          } else ff > Lf && (bf.span(Lf, ff, ef.active, nf), nf = ef.openEnd(ff));
+          if (ef.to > If) return nf + (ef.point && ef.to > If ? 1 : 0);
+          Lf = ef.to, ef.next()
         }
       }
-      static of (rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          or = new JW;
-        for (let mr of rr instanceof eW ? [rr] : Wr ? function(rr) {
-            if (rr.length > 1)
-              for (let Wr = rr[0], or = 1; or < rr.length; or++) {
-                let mr = rr[or];
-                if (IW(Wr, mr) > 0) return rr.slice().sort(IW);
-                Wr = mr
+      static of (ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          If = new it;
+        for (let bf of ff instanceof Nt ? [ff] : tf ? function(ff) {
+            if (ff.length > 1)
+              for (let tf = ff[0], If = 1; If < ff.length; If++) {
+                let bf = ff[If];
+                if (Gt(tf, bf) > 0) return ff.slice().sort(Gt);
+                tf = bf
               }
-            return rr
-          }(rr) : rr) or.add(mr.from, mr.to, mr.value);
-        return or.finish()
+            return ff
+          }(ff) : ff) If.add(bf.from, bf.to, bf.value);
+        return If.finish()
       }
-      static join(rr) {
-        if (!rr.length) return MW.empty;
-        let Wr = rr[rr.length - 1];
-        for (let or = rr.length - 2; or >= 0; or--)
-          for (let mr = rr[or]; mr != MW.empty; mr = mr.nextLayer) Wr = new MW(mr.chunkPos, mr.chunk, Wr, Math.max(mr.Tor, Wr.Tor));
-        return Wr
+      static join(ff) {
+        if (!ff.length) return xt.empty;
+        let tf = ff[ff.length - 1];
+        for (let If = ff.length - 2; If >= 0; If--)
+          for (let bf = ff[If]; bf != xt.empty; bf = bf.nextLayer) tf = new xt(bf.chunkPos, bf.chunk, tf, Math.max(bf.Vtf, tf.Vtf));
+        return tf
       }
     }
-    MW.empty = new MW([], [], null, -1), MW.empty.nextLayer = MW.empty;
-    class JW {
-      finishChunk(rr) {
-        this.chunks.push(new vW(this.from, this.to, this.value, this.Tor)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.Tor), this.Tor = -1, rr && (this.from = [], this.to = [], this.value = [])
+    xt.empty = new xt([], [], null, -1), xt.empty.nextLayer = xt.empty;
+    class it {
+      finishChunk(ff) {
+        this.chunks.push(new Zt(this.from, this.to, this.value, this.Vtf)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.Vtf), this.Vtf = -1, ff && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.Tor = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.Vtf = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(rr, Wr, or) {
-        this.addInner(rr, Wr, or) || (this.nextLayer || (this.nextLayer = new JW)).add(rr, Wr, or)
+      add(ff, tf, If) {
+        this.addInner(ff, tf, If) || (this.nextLayer || (this.nextLayer = new it)).add(ff, tf, If)
       }
-      addInner(rr, Wr, or) {
-        let mr = rr - this.lastTo || or.startSide - this.last.endSide;
-        if (mr <= 0 && (rr - this.lastFrom || or.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(mr < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = rr), this.from.push(rr - this.chunkStart), this.to.push(Wr - this.chunkStart), this.last = or, this.lastFrom = rr, this.lastTo = Wr, this.value.push(or), or.point && (this.Tor = Math.max(this.Tor, Wr - rr)), !0)
+      addInner(ff, tf, If) {
+        let bf = ff - this.lastTo || If.startSide - this.last.endSide;
+        if (bf <= 0 && (ff - this.lastFrom || If.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(bf < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ff), this.from.push(ff - this.chunkStart), this.to.push(tf - this.chunkStart), this.last = If, this.lastFrom = ff, this.lastTo = tf, this.value.push(If), If.point && (this.Vtf = Math.max(this.Vtf, tf - ff)), !0)
       }
-      addChunk(rr, Wr) {
-        if ((rr - this.lastTo || Wr.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Wr.Tor), this.chunks.push(Wr), this.chunkPos.push(rr);
-        let or = Wr.value.length - 1;
-        return this.last = Wr.value[or], this.lastFrom = Wr.from[or] + rr, this.lastTo = Wr.to[or] + rr, !0
+      addChunk(ff, tf) {
+        if ((ff - this.lastTo || tf.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, tf.Vtf), this.chunks.push(tf), this.chunkPos.push(ff);
+        let If = tf.value.length - 1;
+        return this.last = tf.value[If], this.lastFrom = tf.from[If] + ff, this.lastTo = tf.to[If] + ff, !0
       }
       finish() {
-        return this.finishInner(MW.empty)
+        return this.finishInner(xt.empty)
       }
-      finishInner(rr) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return rr;
-        let Wr = MW.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(rr) : rr, this.setMaxPoint);
-        return this.from = null, Wr
+      finishInner(ff) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ff;
+        let tf = xt.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ff) : ff, this.setMaxPoint);
+        return this.from = null, tf
       }
     }
 
-    function qW(rr, Wr, or) {
-      let mr = new Map;
-      for (let Vr of rr)
-        for (let rr = 0; rr < Vr.chunk.length; rr++) Vr.chunk[rr].Tor <= 0 && mr.set(Vr.chunk[rr], Vr.chunkPos[rr]);
-      let xr = new Set;
-      for (let Vr of Wr)
-        for (let rr = 0; rr < Vr.chunk.length; rr++) {
-          let Wr = mr.get(Vr.chunk[rr]);
-          null == Wr || (or ? or.mapPos(Wr) : Wr) != Vr.chunkPos[rr] || (null === or || void 0 === or ? void 0 : or.touchesRange(Wr, Wr + Vr.chunk[rr].length)) || xr.add(Vr.chunk[rr])
+    function Mt(ff, tf, If) {
+      let bf = new Map;
+      for (let Lf of ff)
+        for (let ff = 0; ff < Lf.chunk.length; ff++) Lf.chunk[ff].Vtf <= 0 && bf.set(Lf.chunk[ff], Lf.chunkPos[ff]);
+      let ef = new Set;
+      for (let Lf of tf)
+        for (let ff = 0; ff < Lf.chunk.length; ff++) {
+          let tf = bf.get(Lf.chunk[ff]);
+          null == tf || (If ? If.mapPos(tf) : tf) != Lf.chunkPos[ff] || (null === If || void 0 === If ? void 0 : If.touchesRange(tf, tf + Lf.chunk[ff].length)) || ef.add(Lf.chunk[ff])
         }
-      return xr
+      return ef
     }
-    class HW {
-      constructor(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = rr, this.skip = Wr, this.Yor = or, this.rank = mr
+    class Wt {
+      constructor(ff, tf, If) {
+        let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = ff, this.skip = tf, this.jtf = If, this.rank = bf
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(rr, Wr, !1), this
+      goto(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ff, tf, !1), this
       }
-      gotoInner(rr, Wr, or) {
+      gotoInner(ff, tf, If) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let Wr = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(Wr) || this.layer.chunkEnd(this.chunkIndex) < rr || Wr.Tor < this.Yor)) break;
-          this.chunkIndex++, or = !1
+          let tf = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(tf) || this.layer.chunkEnd(this.chunkIndex) < ff || tf.Vtf < this.jtf)) break;
+          this.chunkIndex++, If = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let mr = this.layer.chunk[this.chunkIndex].findIndex(rr - this.layer.chunkPos[this.chunkIndex], Wr, !0);
-          (!or || this.rangeIndex < mr) && this.setRangeIndex(mr)
+          let bf = this.layer.chunk[this.chunkIndex].findIndex(ff - this.layer.chunkPos[this.chunkIndex], tf, !0);
+          (!If || this.rangeIndex < bf) && this.setRangeIndex(bf)
         }
         this.next()
       }
-      forward(rr, Wr) {
-        (this.to - rr || this.endSide - Wr) < 0 && this.gotoInner(rr, Wr, !0)
+      forward(ff, tf) {
+        (this.to - ff || this.endSide - tf) < 0 && this.gotoInner(ff, tf, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let rr = this.layer.chunkPos[this.chunkIndex],
-              Wr = this.layer.chunk[this.chunkIndex],
-              or = rr + Wr.from[this.rangeIndex];
-            if (this.from = or, this.to = rr + Wr.to[this.rangeIndex], this.value = Wr.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.Yor < 0 || this.value.point && this.to - this.from >= this.Yor) break
+            let ff = this.layer.chunkPos[this.chunkIndex],
+              tf = this.layer.chunk[this.chunkIndex],
+              If = ff + tf.from[this.rangeIndex];
+            if (this.from = If, this.to = ff + tf.to[this.rangeIndex], this.value = tf.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.jtf < 0 || this.value.point && this.to - this.from >= this.jtf) break
           }
         }
       }
-      setRangeIndex(rr) {
-        if (rr == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(ff) {
+        if (ff == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = rr
+        } else this.rangeIndex = ff
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(rr) {
-        return this.from - rr.from || this.startSide - rr.startSide || this.rank - rr.rank || this.to - rr.to || this.endSide - rr.endSide
+      compare(ff) {
+        return this.from - ff.from || this.startSide - ff.startSide || this.rank - ff.rank || this.to - ff.to || this.endSide - ff.endSide
       }
     }
-    class uW {
-      constructor(rr) {
-        this.heap = rr
+    class qt {
+      constructor(ff) {
+        this.heap = ff
       }
-      static from(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          mr = [];
-        for (let xr = 0; xr < rr.length; xr++)
-          for (let Vr = rr[xr]; !Vr.Mn; Vr = Vr.nextLayer) Vr.Tor >= or && mr.push(new HW(Vr, Wr, or, xr));
-        return 1 == mr.length ? mr[0] : new uW(mr)
+      static from(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          bf = [];
+        for (let ef = 0; ef < ff.length; ef++)
+          for (let Lf = ff[ef]; !Lf.Ms; Lf = Lf.nextLayer) Lf.Vtf >= If && bf.push(new Wt(Lf, tf, If, ef));
+        return 1 == bf.length ? bf[0] : new qt(bf)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let or of this.heap) or.goto(rr, Wr);
-        for (let or = this.heap.length >> 1; or >= 0; or--) TW(this.heap, or);
+      goto(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let If of this.heap) If.goto(ff, tf);
+        for (let If = this.heap.length >> 1; If >= 0; If--) gt(this.heap, If);
         return this.next(), this
       }
-      forward(rr, Wr) {
-        for (let or of this.heap) or.forward(rr, Wr);
-        for (let or = this.heap.length >> 1; or >= 0; or--) TW(this.heap, or);
-        (this.to - rr || this.value.endSide - Wr) < 0 && this.next()
+      forward(ff, tf) {
+        for (let If of this.heap) If.forward(ff, tf);
+        for (let If = this.heap.length >> 1; If >= 0; If--) gt(this.heap, If);
+        (this.to - ff || this.value.endSide - tf) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let rr = this.heap[0];
-          this.from = rr.from, this.to = rr.to, this.value = rr.value, this.rank = rr.rank, rr.value && rr.next(), TW(this.heap, 0)
+          let ff = this.heap[0];
+          this.from = ff.from, this.to = ff.to, this.value = ff.value, this.rank = ff.rank, ff.value && ff.next(), gt(this.heap, 0)
         }
       }
     }
 
-    function TW(rr, Wr) {
-      for (let or = rr[Wr];;) {
-        let mr = 1 + (Wr << 1);
-        if (mr >= rr.length) break;
-        let xr = rr[mr];
-        if (mr + 1 < rr.length && xr.compare(rr[mr + 1]) >= 0 && (xr = rr[mr + 1], mr++), or.compare(xr) < 0) break;
-        rr[mr] = or, rr[Wr] = xr, Wr = mr
+    function gt(ff, tf) {
+      for (let If = ff[tf];;) {
+        let bf = 1 + (tf << 1);
+        if (bf >= ff.length) break;
+        let ef = ff[bf];
+        if (bf + 1 < ff.length && ef.compare(ff[bf + 1]) >= 0 && (ef = ff[bf + 1], bf++), If.compare(ef) < 0) break;
+        ff[bf] = If, ff[tf] = ef, tf = bf
       }
     }
-    class YW {
-      constructor(rr, Wr, or) {
-        this.Yor = or, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = uW.from(rr, Wr, or)
+    class pt {
+      constructor(ff, tf, If) {
+        this.jtf = If, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = qt.from(ff, tf, If)
       }
-      goto(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(rr, Wr), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = rr, this.endSide = Wr, this.openStart = -1, this.next(), this
+      goto(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(ff, tf), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ff, this.endSide = tf, this.openStart = -1, this.next(), this
       }
-      forward(rr, Wr) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - rr || this.active[this.minActive].endSide - Wr) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(rr, Wr)
+      forward(ff, tf) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ff || this.active[this.minActive].endSide - tf) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(ff, tf)
       }
-      removeActive(rr) {
-        iW(this.active, rr), iW(this.activeTo, rr), iW(this.activeRank, rr), this.minActive = jW(this.active, this.activeTo)
+      removeActive(ff) {
+        fI(this.active, ff), fI(this.activeTo, ff), fI(this.activeRank, ff), this.minActive = II(this.active, this.activeTo)
       }
-      addActive(rr) {
-        let Wr = 0,
+      addActive(ff) {
+        let tf = 0,
           {
-            value: or,
-            to: mr,
-            rank: xr
+            value: If,
+            to: bf,
+            rank: ef
           } = this.cursor;
-        for (; Wr < this.activeRank.length && (xr - this.activeRank[Wr] || mr - this.activeTo[Wr]) > 0;) Wr++;
-        PW(this.active, Wr, or), PW(this.activeTo, Wr, mr), PW(this.activeRank, Wr, xr), rr && PW(rr, Wr, this.cursor.from), this.minActive = jW(this.active, this.activeTo)
+        for (; tf < this.activeRank.length && (ef - this.activeRank[tf] || bf - this.activeTo[tf]) > 0;) tf++;
+        tI(this.active, tf, If), tI(this.activeTo, tf, bf), tI(this.activeRank, tf, ef), ff && tI(ff, tf, this.cursor.from), this.minActive = II(this.active, this.activeTo)
       }
       next() {
-        let rr = this.to,
-          Wr = this.point;
+        let ff = this.to,
+          tf = this.point;
         this.point = null;
-        let or = this.openStart < 0 ? [] : null;
+        let If = this.openStart < 0 ? [] : null;
         for (;;) {
-          let mr = this.minActive;
-          if (mr > -1 && (this.activeTo[mr] - this.cursor.from || this.active[mr].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[mr] > rr) {
-              this.to = this.activeTo[mr], this.endSide = this.active[mr].endSide;
+          let bf = this.minActive;
+          if (bf > -1 && (this.activeTo[bf] - this.cursor.from || this.active[bf].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[bf] > ff) {
+              this.to = this.activeTo[bf], this.endSide = this.active[bf].endSide;
               break
             }
-            this.removeActive(mr), or && iW(or, mr)
+            this.removeActive(bf), If && fI(If, bf)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > rr) {
+            if (this.cursor.from > ff) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let rr = this.cursor.value;
-              if (rr.point) {
-                if (!(Wr && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = rr, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = rr.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let ff = this.cursor.value;
+              if (ff.point) {
+                if (!(tf && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = ff, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ff.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(or), this.cursor.next()
+              } else this.addActive(If), this.cursor.next()
             }
           }
         }
-        if (or) {
+        if (If) {
           this.openStart = 0;
-          for (let Wr = or.length - 1; Wr >= 0 && or[Wr] < rr; Wr--) this.openStart++
+          for (let tf = If.length - 1; tf >= 0 && If[tf] < ff; tf--) this.openStart++
         }
       }
-      activeForPoint(rr) {
+      activeForPoint(ff) {
         if (!this.active.length) return this.active;
-        let Wr = [];
-        for (let or = this.active.length - 1; or >= 0 && !(this.activeRank[or] < this.pointRank); or--)(this.activeTo[or] > rr || this.activeTo[or] == rr && this.active[or].endSide >= this.point.endSide) && Wr.push(this.active[or]);
-        return Wr.reverse()
+        let tf = [];
+        for (let If = this.active.length - 1; If >= 0 && !(this.activeRank[If] < this.pointRank); If--)(this.activeTo[If] > ff || this.activeTo[If] == ff && this.active[If].endSide >= this.point.endSide) && tf.push(this.active[If]);
+        return tf.reverse()
       }
-      openEnd(rr) {
-        let Wr = 0;
-        for (let or = this.activeTo.length - 1; or >= 0 && this.activeTo[or] > rr; or--) Wr++;
-        return Wr
-      }
-    }
-
-    function sW(rr, Wr, or, mr, xr, Vr) {
-      rr.goto(Wr), or.goto(mr);
-      let Zr = mr + xr,
-        dr = mr,
-        Rr = mr - Wr,
-        gr = !!Vr.boundChange;
-      for (let Xr = !1;;) {
-        let Wr = rr.to + Rr - or.to,
-          mr = Wr || rr.endSide - or.endSide,
-          xr = mr < 0 ? rr.to + Rr : or.to,
-          nr = Math.min(xr, Zr);
-        if (rr.point || or.point ? (rr.point && or.point && tW(rr.point, or.point) && yW(rr.activeForPoint(rr.to), or.activeForPoint(or.to)) || Vr.comparePoint(dr, nr, rr.point, or.point), Xr = !1) : (Xr && Vr.boundChange(dr), nr > dr && !yW(rr.active, or.active) && Vr.compareRange(dr, nr, rr.active, or.active), gr && nr < Zr && (Wr || rr.openEnd(xr) != or.openEnd(xr)) && (Xr = !0)), xr > Zr) break;
-        dr = xr, mr <= 0 && rr.next(), mr >= 0 && or.next()
+      openEnd(ff) {
+        let tf = 0;
+        for (let If = this.activeTo.length - 1; If >= 0 && this.activeTo[If] > ff; If--) tf++;
+        return tf
       }
     }
 
-    function yW(rr, Wr) {
-      if (rr.length != Wr.length) return !1;
-      for (let or = 0; or < rr.length; or++)
-        if (rr[or] != Wr[or] && !tW(rr[or], Wr[or])) return !1;
+    function Ft(ff, tf, If, bf, ef, Lf) {
+      ff.goto(tf), If.goto(bf);
+      let nf = bf + ef,
+        Ef = bf,
+        af = bf - tf,
+        df = !!Lf.boundChange;
+      for (let sf = !1;;) {
+        let tf = ff.to + af - If.to,
+          bf = tf || ff.endSide - If.endSide,
+          ef = bf < 0 ? ff.to + af : If.to,
+          Df = Math.min(ef, nf);
+        if (ff.point || If.point ? (ff.point && If.point && vt(ff.point, If.point) && Ht(ff.activeForPoint(ff.to), If.activeForPoint(If.to)) || Lf.comparePoint(Ef, Df, ff.point, If.point), sf = !1) : (sf && Lf.boundChange(Ef), Df > Ef && !Ht(ff.active, If.active) && Lf.compareRange(Ef, Df, ff.active, If.active), df && Df < nf && (tf || ff.openEnd(ef) != If.openEnd(ef)) && (sf = !0)), ef > nf) break;
+        Ef = ef, bf <= 0 && ff.next(), bf >= 0 && If.next()
+      }
+    }
+
+    function Ht(ff, tf) {
+      if (ff.length != tf.length) return !1;
+      for (let If = 0; If < ff.length; If++)
+        if (ff[If] != tf[If] && !vt(ff[If], tf[If])) return !1;
       return !0
     }
 
-    function iW(rr, Wr) {
-      for (let or = Wr, mr = rr.length - 1; or < mr; or++) rr[or] = rr[or + 1];
-      rr.pop()
+    function fI(ff, tf) {
+      for (let If = tf, bf = ff.length - 1; If < bf; If++) ff[If] = ff[If + 1];
+      ff.pop()
     }
 
-    function PW(rr, Wr, or) {
-      for (let mr = rr.length - 1; mr >= Wr; mr--) rr[mr + 1] = rr[mr];
-      rr[Wr] = or
+    function tI(ff, tf, If) {
+      for (let bf = ff.length - 1; bf >= tf; bf--) ff[bf + 1] = ff[bf];
+      ff[tf] = If
     }
 
-    function jW(rr, Wr) {
-      let or = -1,
-        mr = 1e9;
-      for (let xr = 0; xr < Wr.length; xr++)(Wr[xr] - mr || rr[xr].endSide - rr[or].endSide) < 0 && (or = xr, mr = Wr[xr]);
-      return or
+    function II(ff, tf) {
+      let If = -1,
+        bf = 1e9;
+      for (let ef = 0; ef < tf.length; ef++)(tf[ef] - bf || ff[ef].endSide - ff[If].endSide) < 0 && (If = ef, bf = tf[ef]);
+      return If
     }
 
-    function ro(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rr.length,
-        mr = 0;
-      for (let xr = 0; xr < or && xr < rr.length;) 9 == rr.charCodeAt(xr) ? (mr += Wr - mr % Wr, xr++) : (mr++, xr = ar(rr, xr));
-      return mr
+    function bI(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ff.length,
+        bf = 0;
+      for (let ef = 0; ef < If && ef < ff.length;) 9 == ff.charCodeAt(ef) ? (bf += tf - bf % tf, ef++) : (bf++, ef = lf(ff, ef));
+      return bf
     }
 
-    function Wo(rr, Wr, or, mr) {
-      for (let xr = 0, Vr = 0;;) {
-        if (Vr >= Wr) return xr;
-        if (xr == rr.length) break;
-        Vr += 9 == rr.charCodeAt(xr) ? or - Vr % or : 1, xr = ar(rr, xr)
+    function eI(ff, tf, If, bf) {
+      for (let ef = 0, Lf = 0;;) {
+        if (Lf >= tf) return ef;
+        if (ef == ff.length) break;
+        Lf += 9 == ff.charCodeAt(ef) ? If - Lf % If : 1, ef = lf(ff, ef)
       }
-      return !0 === mr ? -1 : rr.length
+      return !0 === bf ? -1 : ff.length
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

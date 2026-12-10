@@ -1,14 +1,14 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  37619: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => kr,
-      g: () => Or,
-      j: () => wr
+  37608: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Vf,
+      f: () => Sf,
+      g: () => Af
     });
-    var mr = or(37626);
-    const xr = {
+    var bf = If(37614);
+    const ef = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      Vr = {
+      Lf = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,373 +28,373 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      Zr = 1048576,
-      dr = "is not a binary glTF 2.0 file",
-      Rr = "loads data from outside the file",
-      gr = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      Xr = {
+      nf = 1048576,
+      Ef = "is not a binary glTF 2.0 file",
+      af = "loads data from outside the file",
+      df = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      sf = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      nr = {
+      Df = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      Sr = {
+      zf = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: nr,
-        TEXCOORD_2: nr,
-        TEXCOORD_3: nr,
-        TEXCOORD_4: nr,
-        TEXCOORD_5: nr
+        TEXCOORD_1: Df,
+        TEXCOORD_2: Df,
+        TEXCOORD_3: Df,
+        TEXCOORD_4: Df,
+        TEXCOORD_5: Df
       },
-      Er = new Set(mr.h.map((rr => {
-        let [Wr] = rr;
-        return Wr
+      uf = new Set(bf.l.map((ff => {
+        let [tf] = ff;
+        return tf
       }))),
-      Br = {
+      Xf = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      Nr = 5126;
+      of = 5126;
 
-    function Ur(rr) {
-      return rr.toLocaleString("en-US")
+    function Cf(ff) {
+      return ff.toLocaleString("en-US")
     }
 
-    function zr(rr, Wr, or) {
-      return rr > Wr ? `has ${Ur(rr)} ${or} (the limit is ${Ur(Wr)})` : null
+    function wf(ff, tf, If) {
+      return ff > tf ? `has ${Cf(ff)} ${If} (the limit is ${Cf(tf)})` : null
     }
 
-    function Dr(rr, Wr) {
-      return Number.isInteger(rr) && rr >= 0 && rr < (null !== Wr && void 0 !== Wr ? Wr : 0)
+    function Uf(ff, tf) {
+      return Number.isInteger(ff) && ff >= 0 && ff < (null !== tf && void 0 !== tf ? tf : 0)
     }
 
-    function pr(rr) {
-      return Number.isInteger(rr) && rr >= 0
+    function Jf(ff) {
+      return Number.isInteger(ff) && ff >= 0
     }
 
-    function Kr(rr, Wr) {
-      return void 0 !== rr && (!Array.isArray(rr) || rr.length > Wr)
+    function rf(ff, tf) {
+      return void 0 !== ff && (!Array.isArray(ff) || ff.length > tf)
     }
 
-    function Lr(rr, Wr) {
-      return "object" === typeof rr && null !== rr && Object.keys(rr).length > Wr
+    function Tf(ff, tf) {
+      return "object" === typeof ff && null !== ff && Object.keys(ff).length > tf
     }
 
-    function lr(rr) {
-      var Wr;
-      return `${rr.normalized?"normalized ":""}${null!==(Wr=mr.d[rr.componentType])&&void 0!==Wr?Wr:rr.componentType} ${rr.type}`
+    function Of(ff) {
+      var tf;
+      return `${ff.normalized?"normalized ":""}${null!==(tf=bf.i[ff.componentType])&&void 0!==tf?tf:ff.componentType} ${ff.type}`
     }
 
-    function Qr(rr) {
-      const Wr = Wr => {
-        var or;
-        return null !== (or = rr[Wr]) && void 0 !== or ? or : -1
+    function kf(ff) {
+      const tf = tf => {
+        var If;
+        return null !== (If = ff[tf]) && void 0 !== If ? If : -1
       };
-      return 255 === Wr(0) && 216 === Wr(1) ? "JPEG" : 82 === Wr(0) && 73 === Wr(1) && 87 === Wr(8) && 69 === Wr(9) ? "WebP" : 171 === Wr(0) && 75 === Wr(1) && 84 === Wr(2) && 88 === Wr(3) ? "KTX2" : "non-PNG"
+      return 255 === tf(0) && 216 === tf(1) ? "JPEG" : 82 === tf(0) && 73 === tf(1) && 87 === tf(8) && 69 === tf(9) ? "WebP" : 171 === tf(0) && 75 === tf(1) && 84 === tf(2) && 88 === tf(3) ? "KTX2" : "non-PNG"
     }
 
-    function Fr(rr) {
-      return rr.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((Wr, or) => rr[or] === Wr)) && 73 === rr[12] && 72 === rr[13] && 68 === rr[14] && 82 === rr[15]
+    function Kf(ff) {
+      return ff.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((tf, If) => ff[If] === tf)) && 73 === ff[12] && 72 === ff[13] && 68 === ff[14] && 82 === ff[15]
     }
 
-    function ar(rr) {
-      return /^[aeiou]/i.test(rr) ? `an ${rr}` : `a ${rr}`
+    function lf(ff) {
+      return /^[aeiou]/i.test(ff) ? `an ${ff}` : `a ${ff}`
     }
 
-    function Cr(rr) {
-      const Wr = rr.byteStride;
-      return void 0 === Wr || Number.isInteger(Wr) && Wr >= 4 && Wr <= 252 && Wr % 4 === 0
+    function Bf(ff) {
+      const tf = ff.byteStride;
+      return void 0 === tf || Number.isInteger(tf) && tf >= 4 && tf <= 252 && tf % 4 === 0
     }
 
-    function Ar(rr, Wr, or) {
-      var mr, xr;
-      const Vr = null === (mr = rr.bufferViews) || void 0 === mr ? void 0 : mr[or];
-      if (!Vr || !Wr || 0 !== Vr.buffer) return null;
-      const Zr = null !== (xr = Vr.byteOffset) && void 0 !== xr ? xr : 0;
-      return !pr(Zr) || !pr(Vr.byteLength) || Zr + Vr.byteLength > Wr.byteLength ? null : Wr.subarray(Zr, Zr + Vr.byteLength)
+    function Qf(ff, tf, If) {
+      var bf, ef;
+      const Lf = null === (bf = ff.bufferViews) || void 0 === bf ? void 0 : bf[If];
+      if (!Lf || !tf || 0 !== Lf.buffer) return null;
+      const nf = null !== (ef = Lf.byteOffset) && void 0 !== ef ? ef : 0;
+      return !Jf(nf) || !Jf(Lf.byteLength) || nf + Lf.byteLength > tf.byteLength ? null : tf.subarray(nf, nf + Lf.byteLength)
     }
 
-    function fr(rr, Wr) {
-      var or, xr, Vr;
-      const Zr = mr.q[Wr.type],
-        dr = mr.b[Wr.componentType];
-      if (!Zr || !dr || !Number.isInteger(Wr.count) || Wr.count < 0) return !1;
-      if (void 0 === Wr.bufferView) return !0;
-      const Rr = null === (or = rr.bufferViews) || void 0 === or ? void 0 : or[Wr.bufferView],
-        gr = null !== (xr = Wr.byteOffset) && void 0 !== xr ? xr : 0;
-      if (!Rr || !pr(gr) || gr % dr !== 0) return !1;
-      const Xr = Zr * dr,
-        nr = null !== (Vr = Rr.byteStride) && void 0 !== Vr ? Vr : Xr;
-      if (nr < Xr) return !1;
-      return (0 === Wr.count ? 0 : gr + nr * (Wr.count - 1) + Xr) <= Rr.byteLength
+    function Yf(ff, tf) {
+      var If, ef, Lf;
+      const nf = bf.y[tf.type],
+        Ef = bf.e[tf.componentType];
+      if (!nf || !Ef || !Number.isInteger(tf.count) || tf.count < 0) return !1;
+      if (void 0 === tf.bufferView) return !0;
+      const af = null === (If = ff.bufferViews) || void 0 === If ? void 0 : If[tf.bufferView],
+        df = null !== (ef = tf.byteOffset) && void 0 !== ef ? ef : 0;
+      if (!af || !Jf(df) || df % Ef !== 0) return !1;
+      const sf = nf * Ef,
+        Df = null !== (Lf = af.byteStride) && void 0 !== Lf ? Lf : sf;
+      if (Df < sf) return !1;
+      return (0 === tf.count ? 0 : df + Df * (tf.count - 1) + sf) <= af.byteLength
     }
 
-    function wr(rr) {
-      return rr > xr.fileBytes ? `is ${(rr/Zr).toFixed(1)} MiB (the limit is ${xr.fileBytes/Zr} MiB)` : null
+    function Af(ff) {
+      return ff > ef.fileBytes ? `is ${(ff/nf).toFixed(1)} MiB (the limit is ${ef.fileBytes/nf} MiB)` : null
     }
 
-    function Or(rr, Wr) {
+    function Sf(ff, tf) {
       try {
-        return function(rr, Wr) {
-          var or, Zr, nr, Ur, pr, wr, Or, kr, hr, cr, br, Gr, tr, er, Ir, vr, Mr;
-          const Jr = Array.isArray(rr.extensionsUsed) && rr.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(rr, Wr) {
-              var or, mr;
+        return function(ff, tf) {
+          var If, nf, Df, Cf, Jf, Af, Sf, Vf, jf, Rf, Pf, yf, mf, hf, vf, Nf, Gf;
+          const Zf = Array.isArray(ff.extensionsUsed) && ff.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(ff, tf) {
+              var If, bf;
               const {
-                items: xr,
-                perFile: Zr,
-                surfaces: dr,
-                few: Rr,
-                bounds: gr,
-                attributeMembers: Xr
-              } = Vr;
-              if (Kr(rr.extensionsRequired, Rr) || Kr(rr.animations, 1 / 0) || Kr(rr.skins, 1 / 0)) return !0;
-              if (null !== (or = rr.animations) && void 0 !== or && or.length || null !== (mr = rr.skins) && void 0 !== mr && mr.length) return !1;
+                items: ef,
+                perFile: nf,
+                surfaces: Ef,
+                few: af,
+                bounds: df,
+                attributeMembers: sf
+              } = Lf;
+              if (rf(ff.extensionsRequired, af) || rf(ff.animations, 1 / 0) || rf(ff.skins, 1 / 0)) return !0;
+              if (null !== (If = ff.animations) && void 0 !== If && If.length || null !== (bf = ff.skins) && void 0 !== bf && bf.length) return !1;
               if ([
-                  [rr.buffers, Rr],
-                  [rr.scenes, Rr],
-                  [rr.bufferViews, xr],
-                  [rr.accessors, xr],
-                  [rr.nodes, xr],
-                  [rr.meshes, xr],
-                  [rr.materials, dr],
-                  [rr.textures, dr],
-                  [rr.samplers, dr],
-                  [rr.images, dr]
-                ].some((rr => {
-                  let [Wr, or] = rr;
-                  return Kr(Wr, or)
+                  [ff.buffers, af],
+                  [ff.scenes, af],
+                  [ff.bufferViews, ef],
+                  [ff.accessors, ef],
+                  [ff.nodes, ef],
+                  [ff.meshes, ef],
+                  [ff.materials, Ef],
+                  [ff.textures, Ef],
+                  [ff.samplers, Ef],
+                  [ff.images, Ef]
+                ].some((ff => {
+                  let [tf, If] = ff;
+                  return rf(tf, If)
                 }))) return !0;
-              for (const Vr of null !== (nr = rr.accessors) && void 0 !== nr ? nr : []) {
-                var nr, Sr, Er;
-                if (Number.isInteger(Vr.count) && (!Number.isSafeInteger(Vr.count) || Object.is(Vr.count, -0)) || Kr(null !== (Sr = Vr.min) && void 0 !== Sr ? Sr : void 0, gr) || Kr(null !== (Er = Vr.max) && void 0 !== Er ? Er : void 0, gr)) return !0
+              for (const Lf of null !== (Df = ff.accessors) && void 0 !== Df ? Df : []) {
+                var Df, zf, uf;
+                if (Number.isInteger(Lf.count) && (!Number.isSafeInteger(Lf.count) || Object.is(Lf.count, -0)) || rf(null !== (zf = Lf.min) && void 0 !== zf ? zf : void 0, df) || rf(null !== (uf = Lf.max) && void 0 !== uf ? uf : void 0, df)) return !0
               }
-              for (const Vr of null !== (Br = rr.scenes) && void 0 !== Br ? Br : []) {
-                var Br;
-                if (Kr(Vr.nodes, xr)) return !0
+              for (const Lf of null !== (Xf = ff.scenes) && void 0 !== Xf ? Xf : []) {
+                var Xf;
+                if (rf(Lf.nodes, ef)) return !0
               }
-              let Nr = 0;
-              for (const Vr of null !== (Ur = rr.nodes) && void 0 !== Ur ? Ur : []) {
-                var Ur, zr, Dr;
-                if (Kr(Vr.children, Zr)) return !0;
-                Nr += null !== (zr = null === (Dr = Vr.children) || void 0 === Dr ? void 0 : Dr.length) && void 0 !== zr ? zr : 0
+              let of = 0;
+              for (const Lf of null !== (Cf = ff.nodes) && void 0 !== Cf ? Cf : []) {
+                var Cf, wf, Uf;
+                if (rf(Lf.children, nf)) return !0;
+                of += null !== (wf = null === (Uf = Lf.children) || void 0 === Uf ? void 0 : Uf.length) && void 0 !== wf ? wf : 0
               }
-              if (Nr > Zr) return !0;
-              let pr = 0;
-              for (const Vr of null !== (lr = rr.meshes) && void 0 !== lr ? lr : []) {
-                var lr;
-                if (!Array.isArray(Vr.primitives)) return !0;
-                if (pr += Vr.primitives.length, pr > Zr) return !0;
-                for (const rr of Vr.primitives) {
-                  var Qr;
-                  const or = Wr ? null === (Qr = rr.extensions) || void 0 === Qr ? void 0 : Qr.KHR_draco_mesh_compression : void 0;
-                  if (Lr(rr.attributes, Xr) || Lr(null === or || void 0 === or ? void 0 : or.attributes, Xr)) return !0
+              if (of > nf) return !0;
+              let Jf = 0;
+              for (const Lf of null !== (Of = ff.meshes) && void 0 !== Of ? Of : []) {
+                var Of;
+                if (!Array.isArray(Lf.primitives)) return !0;
+                if (Jf += Lf.primitives.length, Jf > nf) return !0;
+                for (const ff of Lf.primitives) {
+                  var kf;
+                  const If = tf ? null === (kf = ff.extensions) || void 0 === kf ? void 0 : kf.KHR_draco_mesh_compression : void 0;
+                  if (Tf(ff.attributes, sf) || Tf(null === If || void 0 === If ? void 0 : If.attributes, sf)) return !0
                 }
               }
               return !1
-            }(rr, Jr)) return dr;
-          const qr = null === (or = rr.asset) || void 0 === or ? void 0 : or.version;
-          if ("string" !== typeof qr || !/^2\.\d+/.test(qr)) return `uses glTF version ${null!==qr&&void 0!==qr?qr:"(none)"}`;
-          const Hr = null === (Zr = rr.asset) || void 0 === Zr ? void 0 : Zr.minVersion;
-          if (void 0 !== Hr && "2.0" !== Hr) return `uses glTF version ${Hr}`;
-          for (const mr of null !== (ur = rr.extensionsRequired) && void 0 !== ur ? ur : []) {
-            var ur;
-            if (!gr.has(mr)) return `requires the glTF extension ${mr}`
+            }(ff, Zf)) return Ef;
+          const xf = null === (If = ff.asset) || void 0 === If ? void 0 : If.version;
+          if ("string" !== typeof xf || !/^2\.\d+/.test(xf)) return `uses glTF version ${null!==xf&&void 0!==xf?xf:"(none)"}`;
+          const Mf = null === (nf = ff.asset) || void 0 === nf ? void 0 : nf.minVersion;
+          if (void 0 !== Mf && "2.0" !== Mf) return `uses glTF version ${Mf}`;
+          for (const bf of null !== (Wf = ff.extensionsRequired) && void 0 !== Wf ? Wf : []) {
+            var Wf;
+            if (!df.has(bf)) return `requires the glTF extension ${bf}`
           }
-          if (null !== (nr = rr.animations) && void 0 !== nr && nr.length) return "has animations";
-          if (null !== (Ur = rr.skins) && void 0 !== Ur && Ur.length) return "uses skins";
-          const Tr = null !== (pr = rr.buffers) && void 0 !== pr ? pr : [];
-          for (const [mr, xr] of Tr.entries()) {
-            if (void 0 !== xr.uri) return Rr;
-            if (mr > 0 || !Wr) return dr
+          if (null !== (Df = ff.animations) && void 0 !== Df && Df.length) return "has animations";
+          if (null !== (Cf = ff.skins) && void 0 !== Cf && Cf.length) return "uses skins";
+          const qf = null !== (Jf = ff.buffers) && void 0 !== Jf ? Jf : [];
+          for (const [bf, ef] of qf.entries()) {
+            if (void 0 !== ef.uri) return af;
+            if (bf > 0 || !tf) return Ef
           }
-          for (const [mr, xr] of(null !== (Yr = rr.bufferViews) && void 0 !== Yr ? Yr : []).entries()) {
-            var Yr;
-            if (!Ar(rr, Wr, mr) || !Cr(xr)) return dr
+          for (const [bf, ef] of(null !== (gf = ff.bufferViews) && void 0 !== gf ? gf : []).entries()) {
+            var gf;
+            if (!Qf(ff, tf, bf) || !Bf(ef)) return Ef
           }
-          const sr = null !== (wr = rr.accessors) && void 0 !== wr ? wr : [];
-          for (const mr of sr) {
-            if (void 0 !== mr.sparse) return "uses sparse accessors";
-            const Wr = Number.isInteger(mr.count) ? zr(mr.count, xr.accessorElements, "elements in an accessor") : null;
-            if (Wr) return Wr;
-            if (!fr(rr, mr)) return dr
+          const pf = null !== (Af = ff.accessors) && void 0 !== Af ? Af : [];
+          for (const bf of pf) {
+            if (void 0 !== bf.sparse) return "uses sparse accessors";
+            const tf = Number.isInteger(bf.count) ? wf(bf.count, ef.accessorElements, "elements in an accessor") : null;
+            if (tf) return tf;
+            if (!Yf(ff, bf)) return Ef
           }
-          const yr = null !== (Or = rr.scenes) && void 0 !== Or ? Or : [];
-          if (1 !== yr.length) return `has ${yr.length} scenes`;
-          const ir = (0, mr.A)(rr);
-          if (void 0 !== ir && 0 !== ir) return dr;
-          const Pr = null !== (kr = rr.nodes) && void 0 !== kr ? kr : [],
-            jr = null !== (hr = rr.meshes) && void 0 !== hr ? hr : [],
-            rW = null !== (cr = rr.materials) && void 0 !== cr ? cr : [],
-            WW = null !== (br = rr.textures) && void 0 !== br ? br : [],
-            oW = null !== (Gr = rr.images) && void 0 !== Gr ? Gr : [],
-            mW = null !== (tr = null !== (er = null !== (Ir = zr(Pr.length, xr.nodes, "nodes")) && void 0 !== Ir ? Ir : zr(jr.length, xr.meshes, "meshes")) && void 0 !== er ? er : zr(rW.length, xr.materials, "materials")) && void 0 !== tr ? tr : zr(oW.length, xr.images, "images");
-          if (mW) return mW;
-          const xW = new Set;
-          for (const mr of Pr)
-            for (const rr of null !== (VW = mr.children) && void 0 !== VW ? VW : []) {
-              var VW;
-              if (!Dr(rr, Pr.length) || xW.has(rr)) return dr;
-              xW.add(rr)
+          const Ff = null !== (Sf = ff.scenes) && void 0 !== Sf ? Sf : [];
+          if (1 !== Ff.length) return `has ${Ff.length} scenes`;
+          const Hf = (0, bf.H)(ff);
+          if (void 0 !== Hf && 0 !== Hf) return Ef;
+          const ft = null !== (Vf = ff.nodes) && void 0 !== Vf ? Vf : [],
+            tt = null !== (jf = ff.meshes) && void 0 !== jf ? jf : [],
+            It = null !== (Rf = ff.materials) && void 0 !== Rf ? Rf : [],
+            bt = null !== (Pf = ff.textures) && void 0 !== Pf ? Pf : [],
+            et = null !== (yf = ff.images) && void 0 !== yf ? yf : [],
+            Lt = null !== (mf = null !== (hf = null !== (vf = wf(ft.length, ef.nodes, "nodes")) && void 0 !== vf ? vf : wf(tt.length, ef.meshes, "meshes")) && void 0 !== hf ? hf : wf(It.length, ef.materials, "materials")) && void 0 !== mf ? mf : wf(et.length, ef.images, "images");
+          if (Lt) return Lt;
+          const nt = new Set;
+          for (const bf of ft)
+            for (const ff of null !== (Et = bf.children) && void 0 !== Et ? Et : []) {
+              var Et;
+              if (!Uf(ff, ft.length) || nt.has(ff)) return Ef;
+              nt.add(ff)
             }
-          const ZW = new Set,
-            dW = rr => {
-              var Wr;
-              return !ZW.has(rr) && (ZW.add(rr), (null !== (Wr = Pr[rr].children) && void 0 !== Wr ? Wr : []).every(dW))
+          const dt = new Set,
+            ct = ff => {
+              var tf;
+              return !dt.has(ff) && (dt.add(ff), (null !== (tf = ft[ff].children) && void 0 !== tf ? tf : []).every(ct))
             };
-          for (const mr of null !== (RW = yr[0].nodes) && void 0 !== RW ? RW : []) {
-            var RW;
-            if (!Dr(mr, Pr.length) || xW.has(mr) || !dW(mr)) return dr
+          for (const bf of null !== (st = Ff[0].nodes) && void 0 !== st ? st : []) {
+            var st;
+            if (!Uf(bf, ft.length) || nt.has(bf) || !ct(bf)) return Ef
           }
-          for (const mr of Pr) {
-            if (void 0 !== mr.matrix) return "uses node matrices";
-            if (void 0 !== mr.skin) return "uses skins";
-            if (void 0 !== mr.weights) return "uses morph targets";
-            if (void 0 !== mr.mesh && !Dr(mr.mesh, jr.length)) return dr;
-            const rr = [
-              [mr.translation, 3],
-              [mr.rotation, 4],
-              [mr.scale, 3]
+          for (const bf of ft) {
+            if (void 0 !== bf.matrix) return "uses node matrices";
+            if (void 0 !== bf.skin) return "uses skins";
+            if (void 0 !== bf.weights) return "uses morph targets";
+            if (void 0 !== bf.mesh && !Uf(bf.mesh, tt.length)) return Ef;
+            const ff = [
+              [bf.translation, 3],
+              [bf.rotation, 4],
+              [bf.scale, 3]
             ];
-            for (const [Wr, or] of rr)
-              if (void 0 !== Wr && (!Array.isArray(Wr) || Wr.length !== or || !Wr.every((rr => Number.isFinite(rr))))) return dr
+            for (const [tf, If] of ff)
+              if (void 0 !== tf && (!Array.isArray(tf) || tf.length !== If || !tf.every((ff => Number.isFinite(ff))))) return Ef
           }
-          let gW = -1,
-            XW = 0,
-            nW = 0,
-            SW = null;
-          for (const xr of jr) {
-            if (void 0 !== xr.weights) return "uses morph targets";
-            if (0 === xr.primitives.length) return dr;
-            for (const or of xr.primitives) {
-              var EW, BW;
-              const xr = null !== (EW = or.mode) && void 0 !== EW ? EW : 4;
-              var NW;
-              if (4 !== xr && 0 !== xr) return `uses ${null!==(NW=Br[xr])&&void 0!==NW?NW:`mode ${xr}`} primitives`;
-              if (void 0 !== or.targets) return "uses morph targets";
-              if (void 0 !== or.material && !Dr(or.material, rW.length)) return dr;
-              const Vr = Jr ? null === (BW = or.extensions) || void 0 === BW ? void 0 : BW.KHR_draco_mesh_compression : void 0;
-              if (Vr) {
-                if (4 !== xr) return "uses Draco-compressed points";
-                if (!Ar(rr, Wr, Vr.bufferView) || "object" !== typeof Vr.attributes) return dr
+          let Dt = -1,
+            zt = 0,
+            ut = 0,
+            Xt = null;
+          for (const ef of tt) {
+            if (void 0 !== ef.weights) return "uses morph targets";
+            if (0 === ef.primitives.length) return Ef;
+            for (const If of ef.primitives) {
+              var ot, Ct;
+              const ef = null !== (ot = If.mode) && void 0 !== ot ? ot : 4;
+              var wt;
+              if (4 !== ef && 0 !== ef) return `uses ${null!==(wt=Xf[ef])&&void 0!==wt?wt:`mode ${ef}`} primitives`;
+              if (void 0 !== If.targets) return "uses morph targets";
+              if (void 0 !== If.material && !Uf(If.material, It.length)) return Ef;
+              const Lf = Zf ? null === (Ct = If.extensions) || void 0 === Ct ? void 0 : Ct.KHR_draco_mesh_compression : void 0;
+              if (Lf) {
+                if (4 !== ef) return "uses Draco-compressed points";
+                if (!Qf(ff, tf, Lf.bufferView) || "object" !== typeof Lf.attributes) return Ef
               }
-              const Zr = or.attributes;
-              if ("object" !== typeof Zr || null === Zr) return dr;
-              if (void 0 === Zr.POSITION) return "has a primitive with no positions";
-              if (!Dr(Zr.POSITION, sr.length)) return dr;
-              const Rr = sr[Zr.POSITION].count;
-              for (const [rr, Wr] of Object.entries(Zr)) {
-                if (!Dr(Wr, sr.length)) return dr;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(rr)) return "uses skins";
-                const or = sr[Wr],
-                  mr = Xr[rr];
-                if (mr && (or.componentType !== Nr || or.normalized || or.type !== mr)) return `stores ${rr} as ${lr(or)}`;
-                const xr = Sr[rr];
-                if (xr && (or.type !== xr.type || !xr.componentTypes.includes(or.componentType) || or.componentType === Nr === !!or.normalized)) return `stores ${rr} as ${lr(or)}`;
-                if (Er.has(rr) && or.count !== Rr) return "has vertex attributes of different lengths"
+              const nf = If.attributes;
+              if ("object" !== typeof nf || null === nf) return Ef;
+              if (void 0 === nf.POSITION) return "has a primitive with no positions";
+              if (!Uf(nf.POSITION, pf.length)) return Ef;
+              const af = pf[nf.POSITION].count;
+              for (const [ff, tf] of Object.entries(nf)) {
+                if (!Uf(tf, pf.length)) return Ef;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(ff)) return "uses skins";
+                const If = pf[tf],
+                  bf = sf[ff];
+                if (bf && (If.componentType !== of || If.normalized || If.type !== bf)) return `stores ${ff} as ${Of(If)}`;
+                const ef = zf[ff];
+                if (ef && (If.type !== ef.type || !ef.componentTypes.includes(If.componentType) || If.componentType === of === !!If.normalized)) return `stores ${ff} as ${Of(If)}`;
+                if (uf.has(ff) && If.count !== af) return "has vertex attributes of different lengths"
               }
-              if (Vr) {
-                if (void 0 === or.indices) return dr;
-                for (const Wr in Vr.attributes)
-                  if (Er.has(Wr) && void 0 === Zr[Wr]) return dr;
-                if (void 0 === Vr.attributes.POSITION) return dr;
-                const rr = Dr(or.indices, sr.length) ? sr[or.indices].count : -1;
-                if (0 === rr) return dr;
-                if (-1 === gW) gW = Vr.bufferView, XW = Rr, nW = rr;
+              if (Lf) {
+                if (void 0 === If.indices) return Ef;
+                for (const tf in Lf.attributes)
+                  if (uf.has(tf) && void 0 === nf[tf]) return Ef;
+                if (void 0 === Lf.attributes.POSITION) return Ef;
+                const ff = Uf(If.indices, pf.length) ? pf[If.indices].count : -1;
+                if (0 === ff) return Ef;
+                if (-1 === Dt) Dt = Lf.bufferView, zt = af, ut = ff;
                 else {
-                  SW ??= new Map([
-                    [gW, [XW, nW]]
+                  Xt ??= new Map([
+                    [Dt, [zt, ut]]
                   ]);
-                  const Wr = SW.get(Vr.bufferView);
-                  if (Wr && (Wr[0] !== Rr || Wr[1] !== rr)) return dr;
-                  SW.set(Vr.bufferView, null !== Wr && void 0 !== Wr ? Wr : [Rr, rr])
+                  const tf = Xt.get(Lf.bufferView);
+                  if (tf && (tf[0] !== af || tf[1] !== ff)) return Ef;
+                  Xt.set(Lf.bufferView, null !== tf && void 0 !== tf ? tf : [af, ff])
                 }
               }
-              let gr = Rr;
-              if (void 0 !== or.indices) {
-                if (!Dr(or.indices, sr.length)) return dr;
-                const rr = sr[or.indices];
-                if ("SCALAR" !== rr.type) return dr;
-                if (5121 === rr.componentType) return "uses 8-bit indices";
-                var UW;
-                if (5123 !== rr.componentType && 5125 !== rr.componentType) return `stores indices as ${null!==(UW=mr.d[rr.componentType])&&void 0!==UW?UW:rr.componentType}`;
-                if (!Vr && void 0 === rr.bufferView) return dr;
-                gr = rr.count
+              let df = af;
+              if (void 0 !== If.indices) {
+                if (!Uf(If.indices, pf.length)) return Ef;
+                const ff = pf[If.indices];
+                if ("SCALAR" !== ff.type) return Ef;
+                if (5121 === ff.componentType) return "uses 8-bit indices";
+                var Ut;
+                if (5123 !== ff.componentType && 5125 !== ff.componentType) return `stores indices as ${null!==(Ut=bf.i[ff.componentType])&&void 0!==Ut?Ut:ff.componentType}`;
+                if (!Lf && void 0 === ff.bufferView) return Ef;
+                df = ff.count
               }
-              if (4 === xr && gr % 3 !== 0) return dr
+              if (4 === ef && df % 3 !== 0) return Ef
             }
           }
-          let zW = 0,
-            DW = 0,
-            pW = 0;
-          for (let mr = 0; mr < Pr.length; mr++) {
-            const rr = Pr[mr].mesh;
-            if (void 0 !== rr && ZW.has(mr))
-              for (const Wr of jr[rr].primitives) pW++, zW += sr[Wr.attributes.POSITION].count, void 0 !== Wr.indices && (DW += sr[Wr.indices].count)
+          let Jt = 0,
+            rt = 0,
+            Tt = 0;
+          for (let bf = 0; bf < ft.length; bf++) {
+            const ff = ft[bf].mesh;
+            if (void 0 !== ff && dt.has(bf))
+              for (const tf of tt[ff].primitives) Tt++, Jt += pf[tf.attributes.POSITION].count, void 0 !== tf.indices && (rt += pf[tf.indices].count)
           }
-          const KW = null !== (vr = null !== (Mr = zr(zW, xr.vertices, "vertices")) && void 0 !== Mr ? Mr : zr(DW, xr.indices, "indices")) && void 0 !== vr ? vr : zr(pW, xr.primitives, "primitives");
-          if (KW) return KW;
-          for (const mr of rW) {
-            var LW, lW;
-            if (void 0 !== mr.emissiveTexture) return "uses an emissive texture";
-            const Wr = null !== (LW = mr.alphaMode) && void 0 !== LW ? LW : "OPAQUE";
-            if ("OPAQUE" !== Wr && "MASK" !== Wr && "BLEND" !== Wr) return dr;
-            const or = null === (lW = mr.pbrMetallicRoughness) || void 0 === lW ? void 0 : lW.baseColorTexture;
-            if (or) {
-              var QW, FW, aW, CW, AW;
-              const Wr = null !== (QW = rr.extensionsUsed) && void 0 !== QW && QW.includes("KHR_texture_transform") ? null === (FW = or.extensions) || void 0 === FW ? void 0 : FW.KHR_texture_transform : void 0;
-              if (0 !== (null !== (aW = or.texCoord) && void 0 !== aW ? aW : 0) || 0 !== (null !== (CW = null === Wr || void 0 === Wr ? void 0 : Wr.texCoord) && void 0 !== CW ? CW : 0)) return "uses a second UV set";
-              const mr = WW[or.index];
-              if (!mr || !Dr(mr.source, oW.length) || void 0 !== mr.sampler && !Dr(mr.sampler, null === (AW = rr.samplers) || void 0 === AW ? void 0 : AW.length)) return dr
+          const Ot = null !== (Nf = null !== (Gf = wf(Jt, ef.vertices, "vertices")) && void 0 !== Gf ? Gf : wf(rt, ef.indices, "indices")) && void 0 !== Nf ? Nf : wf(Tt, ef.primitives, "primitives");
+          if (Ot) return Ot;
+          for (const bf of It) {
+            var kt, Kt;
+            if (void 0 !== bf.emissiveTexture) return "uses an emissive texture";
+            const tf = null !== (kt = bf.alphaMode) && void 0 !== kt ? kt : "OPAQUE";
+            if ("OPAQUE" !== tf && "MASK" !== tf && "BLEND" !== tf) return Ef;
+            const If = null === (Kt = bf.pbrMetallicRoughness) || void 0 === Kt ? void 0 : Kt.baseColorTexture;
+            if (If) {
+              var lt, Bt, Qt, Yt, At;
+              const tf = null !== (lt = ff.extensionsUsed) && void 0 !== lt && lt.includes("KHR_texture_transform") ? null === (Bt = If.extensions) || void 0 === Bt ? void 0 : Bt.KHR_texture_transform : void 0;
+              if (0 !== (null !== (Qt = If.texCoord) && void 0 !== Qt ? Qt : 0) || 0 !== (null !== (Yt = null === tf || void 0 === tf ? void 0 : tf.texCoord) && void 0 !== Yt ? Yt : 0)) return "uses a second UV set";
+              const bf = bt[If.index];
+              if (!bf || !Uf(bf.source, et.length) || void 0 !== bf.sampler && !Uf(bf.sampler, null === (At = ff.samplers) || void 0 === At ? void 0 : At.length)) return Ef
             }
           }
-          for (const mr of oW) {
-            if (void 0 !== mr.uri) return Rr;
-            if (void 0 === mr.bufferView) return dr;
-            const or = Ar(rr, Wr, mr.bufferView);
-            if (!or) return dr;
-            if ("image/png" !== mr.mimeType) {
-              var fW, wW, OW;
-              return `has ${ar(null!==(fW=null!==(wW={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(OW=mr.mimeType)&&void 0!==OW?OW:""])&&void 0!==wW?wW:mr.mimeType)&&void 0!==fW?fW:"untyped")} image`
+          for (const bf of et) {
+            if (void 0 !== bf.uri) return af;
+            if (void 0 === bf.bufferView) return Ef;
+            const If = Qf(ff, tf, bf.bufferView);
+            if (!If) return Ef;
+            if ("image/png" !== bf.mimeType) {
+              var St, Vt, jt;
+              return `has ${lf(null!==(St=null!==(Vt={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(jt=bf.mimeType)&&void 0!==jt?jt:""])&&void 0!==Vt?Vt:bf.mimeType)&&void 0!==St?St:"untyped")} image`
             }
-            if (!Fr(or)) return `has ${ar(Qr(or))} image`;
-            const Vr = new DataView(or.buffer, or.byteOffset, or.byteLength),
-              Zr = Vr.getUint32(16),
-              gr = Vr.getUint32(20);
-            if (Zr > xr.imageSide || gr > xr.imageSide) return `has a ${Zr} \xd7 ${gr} image (the limit is ${xr.imageSide})`
+            if (!Kf(If)) return `has ${lf(kf(If))} image`;
+            const Lf = new DataView(If.buffer, If.byteOffset, If.byteLength),
+              nf = Lf.getUint32(16),
+              df = Lf.getUint32(20);
+            if (nf > ef.imageSide || df > ef.imageSide) return `has a ${nf} \xd7 ${df} image (the limit is ${ef.imageSide})`
           }
           return null
-        }(rr, Wr)
+        }(ff, tf)
       } catch {
-        return dr
+        return Ef
       }
     }
 
-    function kr(rr) {
-      const Wr = wr(rr.byteLength);
-      if (Wr) return Wr;
+    function Vf(ff) {
+      const tf = Af(ff.byteLength);
+      if (tf) return tf;
       try {
         const {
-          json: Wr,
-          bin: or
-        } = (0, mr.C)(rr);
-        return Or(Wr, or)
-      } catch (or) {
-        if (or instanceof mr.n) return or.reason;
-        throw or
+          json: tf,
+          bin: If
+        } = (0, bf.L)(ff);
+        return Sf(tf, If)
+      } catch (If) {
+        if (If instanceof bf.x) return If.reason;
+        throw If
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

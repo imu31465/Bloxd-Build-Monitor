@@ -1,269 +1,269 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  40069: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      isMoreOptionsInFooter: () => Tr,
-      isOnboardingShort: () => Yr,
-      showOnboardingPopup: () => sr
+  40090: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      isMoreOptionsInFooter: () => qf,
+      isOnboardingShort: () => gf,
+      showOnboardingPopup: () => pf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1329),
-      dr = or(1415),
-      Rr = or(1604),
-      gr = or(2585),
-      Xr = or(1733),
-      nr = or(1090),
-      Sr = or(6046),
-      Er = or(1856),
-      Br = or(423),
-      Nr = or(1854),
-      Ur = or(2950),
-      zr = or(1270),
-      Dr = or(37520),
-      pr = or(3880),
-      Kr = or(2635),
-      Lr = or(1267),
-      lr = or(1644),
-      Qr = or(1425);
-    const Fr = "OnboardingMorePanel";
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1379),
+      Ef = If(1464),
+      af = If(1641),
+      df = If(2674),
+      sf = If(1768),
+      Df = If(1153),
+      zf = If(6039),
+      uf = If(1903),
+      Xf = If(452),
+      of = If(1894),
+      Cf = If(3019),
+      wf = If(1303),
+      Uf = If(37501),
+      Jf = If(3914),
+      rf = If(2728),
+      Tf = If(1299),
+      Of = If(1686),
+      kf = If(1474);
+    const Kf = "OnboardingMorePanel";
 
-    function ar(rr) {
+    function lf(ff) {
       let {
-        open: Wr,
-        onToggle: or
-      } = rr;
+        open: tf,
+        onToggle: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Zr.v)();
-      return (0, Qr.jsxs)("button", {
+        t: bf
+      } = (0, nf.B)();
+      return (0, kf.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": Wr,
-        "aria-controls": Wr ? Fr : void 0,
+        "aria-expanded": tf,
+        "aria-controls": tf ? Kf : void 0,
         onClick: () => {
-          Wr || (0, Sr.n)("more"), or()
+          tf || (0, zf.i)("more"), If()
         },
-        children: [mr("homePage:onboardingMoreOptions"), (0, Qr.jsx)(lr.e, {
-          name: Wr ? "caret-up" : "caret-down"
+        children: [bf("homePage:onboardingMoreOptions"), (0, kf.jsx)(Of.b, {
+          name: tf ? "caret-up" : "caret-down"
         })]
       })
     }
-    const Cr = Object.entries(Er.b).filter((rr => {
-      let [, Wr] = rr;
-      return "default" === Wr.cosmeticPack
+    const Bf = Object.entries(uf.b).filter((ff => {
+      let [, tf] = ff;
+      return "default" === tf.cosmeticPack
     }));
 
-    function Ar(rr) {
-      return Nr.d.default.colourGroups[rr].colours.map(((rr, Wr) => {
+    function Qf(ff) {
+      return of.c.default.colourGroups[ff].colours.map(((ff, tf) => {
         let {
-          rbg: or,
-          order: mr
-        } = rr;
+          rbg: If,
+          order: bf
+        } = ff;
         return {
-          rbg: or,
-          order: mr,
-          index: Wr
+          rbg: If,
+          order: bf,
+          index: tf
         }
-      })).sort(((rr, Wr) => rr.order - Wr.order))
+      })).sort(((ff, tf) => ff.order - tf.order))
     }
-    const fr = Ar("eyes"),
-      wr = Ar("skin");
+    const Yf = Qf("eyes"),
+      Af = Qf("skin");
 
-    function Or(rr, Wr) {
-      var or;
-      if (void 0 === Wr || "default" !== (null === (or = (0, Ur.m)(rr, Wr)) || void 0 === or ? void 0 : or.cosmeticPack)) return null;
-      const mr = (0, Ur.i)(Wr);
-      return mr && [mr[0], Number(mr[1])]
-    }
-
-    function kr(rr, Wr, or) {
-      return `${rr}_${Wr}_${or}`
+    function Sf(ff, tf) {
+      var If;
+      if (void 0 === tf || "default" !== (null === (If = (0, Cf.i)(ff, tf)) || void 0 === If ? void 0 : If.cosmeticPack)) return null;
+      const bf = (0, Cf.h)(tf);
+      return bf && [bf[0], Number(bf[1])]
     }
 
-    function hr(rr) {
+    function Vf(ff, tf, If) {
+      return `${ff}_${tf}_${If}`
+    }
+
+    function jf(ff) {
       let {
-        label: Wr,
-        colours: or,
-        picked: mr,
-        onPick: xr
-      } = rr;
+        label: tf,
+        colours: If,
+        picked: bf,
+        onPick: ef
+      } = ff;
       const {
-        t: dr
-      } = (0, Zr.v)();
-      return (0, Qr.jsxs)("div", {
+        t: Ef
+      } = (0, nf.B)();
+      return (0, kf.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, Qr.jsx)("div", {
+        children: [(0, kf.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: Wr
-        }), (0, Qr.jsx)("div", {
+          children: tf
+        }), (0, kf.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": Wr,
-          children: or.map(((rr, Wr) => {
+          "aria-label": tf,
+          children: If.map(((ff, tf) => {
             let {
-              rbg: or,
-              index: Zr
-            } = rr;
-            return (0, Qr.jsx)("button", {
+              rbg: If,
+              index: nf
+            } = ff;
+            return (0, kf.jsx)("button", {
               type: "button",
-              className: Vr()("OnboardingSwatch", {
-                OnboardingSwatchSelected: Zr === mr
+              className: Lf()("OnboardingSwatch", {
+                OnboardingSwatchSelected: nf === bf
               }),
               style: {
-                backgroundColor: `rgb(${or.join(",")})`
+                backgroundColor: `rgb(${If.join(",")})`
               },
               role: "radio",
-              "aria-checked": Zr === mr,
-              "aria-label": dr("homePage:onboardingColour", {
-                number: Wr + 1
+              "aria-checked": nf === bf,
+              "aria-label": Ef("homePage:onboardingColour", {
+                number: tf + 1
               }),
               onClick: () => {
-                xr(Zr)
+                ef(nf)
               }
-            }, Zr)
+            }, nf)
           }))
         })]
       })
     }
 
-    function cr(rr) {
+    function Rf(ff) {
       let {
-        moreOptions: Wr,
-        onToggleMoreOptions: or,
-        moreOptionsBelowPresets: xr
-      } = rr;
+        moreOptions: tf,
+        onToggleMoreOptions: If,
+        moreOptionsBelowPresets: ef
+      } = ff;
       const {
-        t: dr
-      } = (0, Zr.v)(), {
-        userContext: Rr,
-        isUserContextUpdating: gr
-      } = (0, Lr.d)(), [, Xr] = (0, mr.useReducer)((rr => rr + 1), 0), nr = (0, mr.useRef)({}), Er = (0, mr.useRef)(null), Nr = (0, mr.useRef)({}), Ur = (0, Kr.d)(), lr = {
-        ...Rr.getPlayerCosmetics(),
-        ...Er.current
-      }, Ar = (0, mr.useRef)(null);
-      (0, mr.useEffect)((() => {
-        var rr;
-        Wr && (null === (rr = Ar.current) || void 0 === rr || rr.scrollIntoView({
+        t: Ef
+      } = (0, nf.B)(), {
+        userContext: af,
+        isUserContextUpdating: df
+      } = (0, Tf.c)(), [, sf] = (0, bf.useReducer)((ff => ff + 1), 0), Df = (0, bf.useRef)({}), uf = (0, bf.useRef)(null), of = (0, bf.useRef)({}), Cf = (0, rf.b)(), Of = {
+        ...af.getPlayerCosmetics(),
+        ...uf.current
+      }, Qf = (0, bf.useRef)(null);
+      (0, bf.useEffect)((() => {
+        var ff;
+        tf && (null === (ff = Qf.current) || void 0 === ff || ff.scrollIntoView({
           block: "nearest"
         }))
-      }), [Wr]);
-      const cr = (rr, Wr) => {
-          (0, Dr.d)(rr, Object.entries(Wr)), Ur.current ? Xr() : rr.publishUpdateIfCurrent()
+      }), [tf]);
+      const Rf = (ff, tf) => {
+          (0, Uf.d)(ff, Object.entries(tf)), Cf.current ? sf() : ff.publishUpdateIfCurrent()
         },
-        br = function(rr) {
+        Pf = function(ff) {
           let {
-            isDefault: Wr = !1
+            isDefault: tf = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const or = {
-            ...!gr && Rr.isLoggedIn() ? Nr.current : Er.current,
-            ...rr
+          const If = {
+            ...!df && af.isLoggedIn() ? of.current : uf.current,
+            ...ff
           };
-          if (!gr) return Er.current = null, Nr.current = {}, void cr(Rr, or);
-          Er.current = or, Wr || (Nr.current = {
-            ...Nr.current,
-            ...rr
-          }), Xr(), zr.userContextManager.getCurrentUserContext().then((rr => {
-            if (Er.current !== or) return;
-            Er.current = null;
-            const Wr = Nr.current;
-            Nr.current = {};
-            const mr = rr.isLoggedIn() ? Wr : or;
-            0 !== Object.keys(mr).length ? cr(rr, mr) : Ur.current && Xr()
-          })).catch((rr => {
-            console.warn("Couldn't put on the onboarding look held for the account", rr), Er.current === or && (Er.current = null, Nr.current = {}, Ur.current && Xr())
+          if (!df) return uf.current = null, of.current = {}, void Rf(af, If);
+          uf.current = If, tf || (of.current = {
+            ...of.current,
+            ...ff
+          }), sf(), wf.userContextManager.getCurrentUserContext().then((ff => {
+            if (uf.current !== If) return;
+            uf.current = null;
+            const tf = of.current;
+            of.current = {};
+            const bf = ff.isLoggedIn() ? tf : If;
+            0 !== Object.keys(bf).length ? Rf(ff, bf) : Cf.current && sf()
+          })).catch((ff => {
+            console.warn("Couldn't put on the onboarding look held for the account", ff), uf.current === If && (uf.current = null, of.current = {}, Cf.current && sf())
           }))
         },
-        Gr = (0, mr.useRef)(!1);
-      (0, mr.useEffect)((() => {
-        Gr.current || (Gr.current = !0, !gr && Rr.isLoggedIn() || br((0, Br.mc)(Cr)[1].cosmetics, {
+        yf = (0, bf.useRef)(!1);
+      (0, bf.useEffect)((() => {
+        yf.current || (yf.current = !0, !df && af.isLoggedIn() || Pf((0, Xf.gc)(Bf)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, mr.useEffect)((() => () => {
-        Rr.publishUpdateIfCurrent()
-      }), [Rr]);
-      const tr = Or("eyes", lr.eyes),
-        er = Or("skin", lr.skin);
-      return (0, Qr.jsxs)(Qr.Fragment, {
-        children: [(0, Qr.jsx)("div", {
+      }), []), (0, bf.useEffect)((() => () => {
+        af.publishUpdateIfCurrent()
+      }), [af]);
+      const mf = Sf("eyes", Of.eyes),
+        hf = Sf("skin", Of.skin);
+      return (0, kf.jsxs)(kf.Fragment, {
+        children: [(0, kf.jsx)("div", {
           className: "OnboardingPresets",
-          children: Cr.map(((rr, Wr) => {
-            let [or, {
-              cosmetics: mr
-            }] = rr;
-            const xr = function(rr, Wr) {
-              return Object.entries(Wr).every((Wr => {
-                let [or, mr] = Wr;
-                return "skin" === or || ("eyes" === or ? (null === (xr = Or("eyes", rr.eyes)) || void 0 === xr ? void 0 : xr[0]) === (null === (Vr = Or("eyes", mr)) || void 0 === Vr ? void 0 : Vr[0]) : rr[or] === mr);
-                var xr, Vr
+          children: Bf.map(((ff, tf) => {
+            let [If, {
+              cosmetics: bf
+            }] = ff;
+            const ef = function(ff, tf) {
+              return Object.entries(tf).every((tf => {
+                let [If, bf] = tf;
+                return "skin" === If || ("eyes" === If ? (null === (ef = Sf("eyes", ff.eyes)) || void 0 === ef ? void 0 : ef[0]) === (null === (Lf = Sf("eyes", bf)) || void 0 === Lf ? void 0 : Lf[0]) : ff[If] === bf);
+                var ef, Lf
               }))
-            }(lr, mr);
-            return (0, Qr.jsx)("button", {
+            }(Of, bf);
+            return (0, kf.jsx)("button", {
               type: "button",
-              className: Vr()("OnboardingPreset", {
-                OnboardingPresetSelected: xr
+              className: Lf()("OnboardingPreset", {
+                OnboardingPresetSelected: ef
               }),
-              "aria-label": dr("homePage:onboardingPreset", {
-                number: Wr + 1
+              "aria-label": Ef("homePage:onboardingPreset", {
+                number: tf + 1
               }),
-              "aria-pressed": xr,
+              "aria-pressed": ef,
               onClick: () => {
-                (0, Sr.n)(`preset.${or}`);
+                (0, zf.i)(`preset.${If}`);
                 const {
-                  eyes: rr,
-                  skin: Wr
-                } = nr.current;
-                br({
-                  ...mr,
-                  ...void 0 !== rr && {
-                    eyes: kr("eyes", Or("eyes", mr.eyes)[0], rr)
+                  eyes: ff,
+                  skin: tf
+                } = Df.current;
+                Pf({
+                  ...bf,
+                  ...void 0 !== ff && {
+                    eyes: Vf("eyes", Sf("eyes", bf.eyes)[0], ff)
                   },
-                  ...void 0 !== Wr && {
-                    skin: kr("skin", "0", Wr)
+                  ...void 0 !== tf && {
+                    skin: Vf("skin", "0", tf)
                   }
                 })
               },
-              children: (0, Qr.jsx)("div", {
+              children: (0, kf.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${or}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${If}_preview.png)`
                 }
               })
-            }, or)
+            }, If)
           }))
-        }), xr && (0, Qr.jsx)(ar, {
-          open: Wr,
-          onToggle: or
-        }), Wr && (0, Qr.jsxs)("div", {
-          ref: Ar,
-          id: Fr,
+        }), ef && (0, kf.jsx)(lf, {
+          open: tf,
+          onToggle: If
+        }), tf && (0, kf.jsxs)("div", {
+          ref: Qf,
+          id: Kf,
           className: "OnboardingMore",
-          children: [(0, Qr.jsx)("div", {
+          children: [(0, kf.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, Qr.jsx)(pr.e, {
-              cosmetics: lr
+            children: (0, kf.jsx)(Jf.b, {
+              cosmetics: Of
             })
-          }), (0, Qr.jsxs)("div", {
+          }), (0, kf.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, Qr.jsx)(hr, {
-              label: dr("homePage:onboardingEyeColour"),
-              colours: fr,
-              picked: null === tr || void 0 === tr ? void 0 : tr[1],
-              onPick: rr => {
-                var Wr;
-                (0, Sr.n)("eyes"), nr.current.eyes = rr, br({
-                  eyes: kr("eyes", null !== (Wr = null === tr || void 0 === tr ? void 0 : tr[0]) && void 0 !== Wr ? Wr : "0", rr)
+            children: [(0, kf.jsx)(jf, {
+              label: Ef("homePage:onboardingEyeColour"),
+              colours: Yf,
+              picked: null === mf || void 0 === mf ? void 0 : mf[1],
+              onPick: ff => {
+                var tf;
+                (0, zf.i)("eyes"), Df.current.eyes = ff, Pf({
+                  eyes: Vf("eyes", null !== (tf = null === mf || void 0 === mf ? void 0 : mf[0]) && void 0 !== tf ? tf : "0", ff)
                 })
               }
-            }), (0, Qr.jsx)(hr, {
-              label: dr("homePage:onboardingSkinColour"),
-              colours: wr,
-              picked: null === er || void 0 === er ? void 0 : er[1],
-              onPick: rr => {
-                (0, Sr.n)("skin"), nr.current.skin = rr, br({
-                  skin: kr("skin", "0", rr)
+            }), (0, kf.jsx)(jf, {
+              label: Ef("homePage:onboardingSkinColour"),
+              colours: Af,
+              picked: null === hf || void 0 === hf ? void 0 : hf[1],
+              onPick: ff => {
+                (0, zf.i)("skin"), Df.current.skin = ff, Pf({
+                  skin: Vf("skin", "0", ff)
                 })
               }
             })]
@@ -271,495 +271,495 @@ export const modules = {
         })]
       })
     }
-    var br = or(906),
-      Gr = or(103),
-      tr = or(2568);
+    var Pf = If(944),
+      yf = If(99),
+      mf = If(2661);
 
-    function er(rr) {
+    function hf(ff) {
       let {
-        disabled: Wr,
-        loading: or,
-        onPress: mr,
-        withIcon: xr
-      } = rr;
+        disabled: tf,
+        loading: If,
+        onPress: bf,
+        withIcon: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Zr.v)();
-      return (0, Qr.jsxs)(Xr.e, {
+        t: Lf
+      } = (0, nf.B)();
+      return (0, kf.jsxs)(sf.i, {
         className: "OnboardingSignInButton",
-        disabled: Wr,
-        loading: or,
-        onClick: mr,
-        children: [xr && (0, Qr.jsx)(lr.e, {
+        disabled: tf,
+        loading: If,
+        onClick: bf,
+        children: [ef && (0, kf.jsx)(Of.b, {
           name: "user"
-        }), Vr("appPrompts:signInAction")]
+        }), Lf("appPrompts:signInAction")]
       })
     }
 
-    function Ir(rr) {
+    function vf(ff) {
       const {
-        t: Wr
-      } = (0, Zr.v)();
-      return (0, Qr.jsxs)("div", {
+        t: tf
+      } = (0, nf.B)();
+      return (0, kf.jsxs)("div", {
         className: "OnboardingSignIn",
-        children: [(0, Qr.jsx)(lr.e, {
+        children: [(0, kf.jsx)(Of.b, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, Qr.jsxs)("div", {
+        }), (0, kf.jsxs)("div", {
           className: "OnboardingSignInText",
-          children: [(0, Qr.jsx)("span", {
-            children: Wr("appPrompts:signInTitle")
-          }), (0, Qr.jsx)("span", {
+          children: [(0, kf.jsx)("span", {
+            children: tf("appPrompts:signInTitle")
+          }), (0, kf.jsx)("span", {
             className: "OnboardingSignInOptional",
-            children: Wr("appPrompts:optional")
+            children: tf("appPrompts:optional")
           })]
-        }), (0, Qr.jsx)(er, {
-          ...rr,
+        }), (0, kf.jsx)(hf, {
+          ...ff,
           withIcon: !1
         })]
       })
     }
-    var vr = or(1398),
-      Mr = or(20),
-      Jr = or(37225),
-      qr = or(1743),
-      Hr = or(2016);
+    var Nf = If(1447),
+      Gf = If(22),
+      Zf = If(37229),
+      xf = If(1776),
+      Mf = If(2061);
 
-    function ur(rr) {
+    function Wf(ff) {
       const {
-        t: Wr
-      } = (0, Zr.v)(), {
-        userContext: or,
-        isUserContextUpdating: xr
-      } = (0, Lr.d)(), Vr = xr ? null : or.getPlayerName(), dr = (0, mr.useRef)(null), [Rr, gr] = (0, mr.useState)((() => null === Vr ? (0, vr.h)() : null)), [nr, Er] = (0, mr.useState)(null), [Br, Nr] = (0, mr.useState)(!1), [Ur, zr] = (0, mr.useState)(!1), Dr = (0, mr.useRef)("pn"), pr = (0, Kr.d)(), Fr = (0, mr.useRef)(null !== Rr), ar = (0, mr.useRef)(!1), Cr = (0, mr.useRef)(null), Ar = null !== Rr && void 0 !== Rr ? Rr : Vr, fr = (0, mr.useRef)(null), wr = rr => {
-        dr.current && (dr.current.value = rr), gr(rr)
-      }, Or = (0, mr.useRef)(!1);
-      (0, mr.useEffect)((() => {
-        var rr, Wr;
-        !Ur && Or.current && (Or.current = !1, null === (rr = dr.current) || void 0 === rr || rr.focus(), null === (Wr = dr.current) || void 0 === Wr || Wr.select())
-      }), [Ur]);
-      const kr = (0, mr.useRef)(null);
-      (0, mr.useEffect)((() => {
-        var rr;
-        null !== nr && (null === (rr = kr.current) || void 0 === rr || rr.scrollIntoView({
+        t: tf
+      } = (0, nf.B)(), {
+        userContext: If,
+        isUserContextUpdating: ef
+      } = (0, Tf.c)(), Lf = ef ? null : If.getPlayerName(), Ef = (0, bf.useRef)(null), [af, df] = (0, bf.useState)((() => null === Lf ? (0, Nf.d)() : null)), [Df, uf] = (0, bf.useState)(null), [Xf, of] = (0, bf.useState)(!1), [Cf, wf] = (0, bf.useState)(!1), Uf = (0, bf.useRef)("ls"), Jf = (0, rf.b)(), Kf = (0, bf.useRef)(null !== af), lf = (0, bf.useRef)(!1), Bf = (0, bf.useRef)(null), Qf = null !== af && void 0 !== af ? af : Lf, Yf = (0, bf.useRef)(null), Af = ff => {
+        Ef.current && (Ef.current.value = ff), df(ff)
+      }, Sf = (0, bf.useRef)(!1);
+      (0, bf.useEffect)((() => {
+        var ff, tf;
+        !Cf && Sf.current && (Sf.current = !1, null === (ff = Ef.current) || void 0 === ff || ff.focus(), null === (tf = Ef.current) || void 0 === tf || tf.select())
+      }), [Cf]);
+      const Vf = (0, bf.useRef)(null);
+      (0, bf.useEffect)((() => {
+        var ff;
+        null !== Df && (null === (ff = Vf.current) || void 0 === ff || ff.scrollIntoView({
           block: "nearest"
         }))
-      }), [nr]);
-      const hr = (rr, Wr) => {
-        const or = document.activeElement === dr.current || Or.current;
-        zr(!0), Er(null), rr.then((rr => {
-          pr.current && (zr(!1), Or.current = or, Wr(rr))
+      }), [Df]);
+      const jf = (ff, tf) => {
+        const If = document.activeElement === Ef.current || Sf.current;
+        wf(!0), uf(null), ff.then((ff => {
+          Jf.current && (wf(!1), Sf.current = If, tf(ff))
         }))
       };
-      (0, mr.useEffect)((() => {
-        var rr, Wr;
-        Mr.d.get("isTouchScreen") || (null === (rr = dr.current) || void 0 === rr || rr.focus(), null === (Wr = dr.current) || void 0 === Wr || Wr.select())
+      (0, bf.useEffect)((() => {
+        var ff, tf;
+        Gf.c.get("isTouchScreen") || (null === (ff = Ef.current) || void 0 === ff || ff.focus(), null === (tf = Ef.current) || void 0 === tf || tf.select())
       }), []);
-      const cr = () => {
-          (0, Sr.p)(Dr.current), rr()
+      const Rf = () => {
+          (0, zf.m)(Uf.current), ff()
         },
-        br = (rr, Wr) => {
-          var or, mr;
-          if (Cr.current === rr) return Dr.current = null !== (or = null === (mr = fr.current) || void 0 === mr ? void 0 : mr.outcome) && void 0 !== or ? or : "pn", void cr();
-          Cr.current = rr, Er(Wr)
+        Pf = (ff, tf) => {
+          var If, bf;
+          if (Bf.current === ff) return Uf.current = null !== (If = null === (bf = Yf.current) || void 0 === bf ? void 0 : bf.outcome) && void 0 !== If ? If : "ls", void Rf();
+          Bf.current = ff, uf(tf)
         },
-        Gr = rr => "refused" === rr.outcome ? rr.message : Wr((0, Jr.g)(rr.failure)),
-        tr = rr => !(rr.length >= vr.n) && (Er({
+        yf = ff => "refused" === ff.outcome ? ff.message : tf((0, Zf.f)(ff.failure)),
+        mf = ff => !(ff.length >= Nf.j) && (uf({
           kind: "error",
-          message: Wr("homePage:changeNameMinLengthError", {
-            length: vr.n
+          message: tf("homePage:changeNameMinLengthError", {
+            length: Nf.j
           })
         }), !0),
-        er = rr => {
-          var mr, xr, Zr;
-          rr.toLowerCase() !== (null === (mr = null !== (xr = null === (Zr = fr.current) || void 0 === Zr ? void 0 : Zr.name) && void 0 !== xr ? xr : Vr) || void 0 === mr ? void 0 : mr.toLowerCase()) ? tr(rr) || hr((0, Jr.c)(or, rr), (or => {
-            "taken" !== or.outcome ? "refused" !== or.outcome && "failed" !== or.outcome ? or.name !== rr ? (Dr.current = "suffixed", fr.current = {
-              name: or.name,
-              outcome: Dr.current
-            }, wr(or.name), Er({
+        hf = ff => {
+          var bf, ef, nf;
+          ff.toLowerCase() !== (null === (bf = null !== (ef = null === (nf = Yf.current) || void 0 === nf ? void 0 : nf.name) && void 0 !== ef ? ef : Lf) || void 0 === bf ? void 0 : bf.toLowerCase()) ? mf(ff) || jf((0, Zf.c)(If, ff), (If => {
+            "taken" !== If.outcome ? "refused" !== If.outcome && "failed" !== If.outcome ? If.name !== ff ? (Uf.current = "suffixed", Yf.current = {
+              name: If.name,
+              outcome: Uf.current
+            }, Af(If.name), uf({
               kind: "suffixed",
-              taken: rr,
-              name: or.name
-            })) : cr() : br(rr, {
+              taken: ff,
+              name: If.name
+            })) : Rf() : Pf(ff, {
               kind: "error",
-              message: Gr(or)
-            }) : br(rr, {
+              message: yf(If)
+            }) : Pf(ff, {
               kind: "error",
-              message: Wr("homePage:onboardingNameAllTaken")
+              message: tf("homePage:onboardingNameAllTaken")
             })
-          })) : cr()
+          })) : Rf()
         };
-      (0, mr.useEffect)((() => {
-        if (!Ur || null !== Vr || !ar.current) return;
-        const rr = setTimeout((() => {
-          ar.current = !1, zr(!1), br(Ar, {
+      (0, bf.useEffect)((() => {
+        if (!Cf || null !== Lf || !lf.current) return;
+        const ff = setTimeout((() => {
+          lf.current = !1, wf(!1), Pf(Qf, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [Ur, Vr]), (0, mr.useEffect)((() => {
-        if (null === Vr) return;
-        const rr = Fr.current && "pn" === Dr.current && or.isLoggedIn();
-        Fr.current = !1, Cr.current = null, "noAccount" === (null === nr || void 0 === nr ? void 0 : nr.kind) && Er(null), rr && wr(Vr), ar.current && (ar.current = !1, zr(!1), er(rr ? Vr : Ar))
-      }), [Vr]);
-      const Ir = "error" === (null === nr || void 0 === nr ? void 0 : nr.kind) ? nr.message : "noAccount" === (null === nr || void 0 === nr ? void 0 : nr.kind) ? Wr("homePage:onboardingNameNoAccount") : null;
+      }), [Cf, Lf]), (0, bf.useEffect)((() => {
+        if (null === Lf) return;
+        const ff = Kf.current && "ls" === Uf.current && If.isLoggedIn();
+        Kf.current = !1, Bf.current = null, "noAccount" === (null === Df || void 0 === Df ? void 0 : Df.kind) && uf(null), ff && Af(Lf), lf.current && (lf.current = !1, wf(!1), hf(ff ? Lf : Qf))
+      }), [Lf]);
+      const vf = "error" === (null === Df || void 0 === Df ? void 0 : Df.kind) ? Df.message : "noAccount" === (null === Df || void 0 === Df ? void 0 : Df.kind) ? tf("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, Qr.jsxs)("div", {
+        field: (0, kf.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: kr,
-          onFocus: rr => {
-            rr.target === dr.current && Nr(!0)
+          ref: Vf,
+          onFocus: ff => {
+            ff.target === Ef.current && of(!0)
           },
-          children: [(0, Qr.jsx)("div", {
+          children: [(0, kf.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: Wr("general:name")
-          }), null === Ar && (0, Qr.jsx)(qr.d, {}), null !== Ar && (0, Qr.jsxs)("div", {
+            children: tf("general:name")
+          }), null === Qf && (0, kf.jsx)(xf.d, {}), null !== Qf && (0, kf.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, Qr.jsx)(Hr.e, {
+            children: [(0, kf.jsx)(Mf.d, {
               className: "OnboardingNameInput",
-              ariaLabel: Wr("general:name"),
-              maxLength: vr.l,
-              defaultValue: Ar,
-              domRef: dr,
-              forcedText: Ur ? Ar : null,
+              ariaLabel: tf("general:name"),
+              maxLength: Nf.h,
+              defaultValue: Qf,
+              domRef: Ef,
+              forcedText: Cf ? Qf : null,
               onEnter: () => {
-                var rr;
-                null === (rr = dr.current) || void 0 === rr || rr.blur()
+                var ff;
+                null === (ff = Ef.current) || void 0 === ff || ff.blur()
               },
-              onValueChange: rr => {
-                const or = (0, vr.r)(rr);
-                or !== rr && dr.current && (dr.current.value = or), Er(or !== rr ? {
+              onValueChange: ff => {
+                const If = (0, Nf.o)(ff);
+                If !== ff && Ef.current && (Ef.current.value = If), uf(If !== ff ? {
                   kind: "error",
-                  message: Wr("homePage:nameCharacters")
-                } : null), or !== Ar && (Dr.current = "changed"), gr(or)
+                  message: tf("homePage:nameCharacters")
+                } : null), If !== Qf && (Uf.current = "changed"), df(If)
               }
-            }), (0, Qr.jsx)(Xr.e, {
+            }), (0, kf.jsx)(sf.i, {
               className: "OnboardingRandomName",
-              ariaLabel: Wr("homePage:onboardingRandomName"),
-              disabled: Ur,
+              ariaLabel: tf("homePage:onboardingRandomName"),
+              disabled: Cf,
               onClick: () => {
                 (() => {
-                  if (Er(null), null === Vr || or.isLoggedIn()) return wr((0, vr.h)()), void(Dr.current = "rolled");
-                  hr((0, Jr.l)(or), (rr => {
-                    var Wr, mr;
-                    if ("refused" === rr.outcome || "failed" === rr.outcome) return wr(or.getPlayerName()), Dr.current = null !== (Wr = null === (mr = fr.current) || void 0 === mr ? void 0 : mr.outcome) && void 0 !== Wr ? Wr : "pn", void Er({
+                  if (uf(null), null === Lf || If.isLoggedIn()) return Af((0, Nf.d)()), void(Uf.current = "rolled");
+                  jf((0, Zf.j)(If), (ff => {
+                    var tf, bf;
+                    if ("refused" === ff.outcome || "failed" === ff.outcome) return Af(If.getPlayerName()), Uf.current = null !== (tf = null === (bf = Yf.current) || void 0 === bf ? void 0 : bf.outcome) && void 0 !== tf ? tf : "ls", void uf({
                       kind: "error",
-                      message: Gr(rr)
+                      message: yf(ff)
                     });
-                    Dr.current = "rolled", fr.current = {
-                      name: rr.name,
+                    Uf.current = "rolled", Yf.current = {
+                      name: ff.name,
                       outcome: "rolled"
-                    }, wr(rr.name)
+                    }, Af(ff.name)
                   }))
                 })()
               },
-              children: (0, Qr.jsx)(lr.e, {
+              children: (0, kf.jsx)(Of.b, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === nr || void 0 === nr ? void 0 : nr.kind) && (0, Qr.jsx)("div", {
+          }), "suffixed" === (null === Df || void 0 === Df ? void 0 : Df.kind) && (0, kf.jsx)("div", {
             className: "OnboardingNameNote",
-            children: Wr("homePage:onboardingNameSuffixed", {
-              taken: nr.taken,
-              name: nr.name
+            children: tf("homePage:onboardingNameSuffixed", {
+              taken: Df.taken,
+              name: Df.name
             })
-          }), null !== Ir && (0, Qr.jsx)("div", {
+          }), null !== vf && (0, kf.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: Ir
+            children: vf
           })]
         }),
         submit: () => {
-          if (!Ur && null !== Ar) {
-            if (null === Vr) {
-              if (tr(Ar)) return;
-              return Or.current = document.activeElement === dr.current, ar.current = !0, zr(!0), void Er(null)
+          if (!Cf && null !== Qf) {
+            if (null === Lf) {
+              if (mf(Qf)) return;
+              return Sf.current = document.activeElement === Ef.current, lf.current = !0, wf(!0), void uf(null)
             }
-            er(Ar)
+            hf(Qf)
           }
         },
-        busy: Ur,
-        ready: null !== Ar,
-        hadFocus: Br
+        busy: Cf,
+        ready: null !== Qf,
+        hadFocus: Xf
       }
     }
 
-    function Tr(rr) {
-      return rr < 500
+    function qf(ff) {
+      return ff < 500
     }
 
-    function Yr(rr) {
-      return rr < 320
+    function gf(ff) {
+      return ff < 320
     }
 
-    function sr() {
-      const rr = {
+    function pf() {
+      const ff = {
           finished: !1,
           signIn: !1
         },
-        Wr = {
+        tf = {
           press: null
         };
-      return Rr.NotificationProvider.showCustomPopup({
-        body: or => (0, Qr.jsx)(yr, {
-          onFinish: Wr => {
-            rr.finished || ((0, Sr.j)(), Wr && (0, Sr.w)(), rr.finished = !0, rr.signIn = Wr, or())
+      return af.NotificationProvider.showCustomPopup({
+        body: If => (0, kf.jsx)(Ff, {
+          onFinish: tf => {
+            ff.finished || ((0, zf.f)(), tf && (0, zf.s)(), ff.finished = !0, ff.signIn = tf, If())
           },
-          doneRef: Wr
+          doneRef: tf
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var rr;
-          null === (rr = Wr.press) || void 0 === rr || rr.call(Wr)
+          var ff;
+          null === (ff = tf.press) || void 0 === ff || ff.call(tf)
         },
         onClose: () => {
-          rr.finished || (0, Sr.f)(), rr.signIn && (0, gr.h)()
+          ff.finished || (0, zf.c)(), ff.signIn && (0, df.i)()
         }
       })
     }
 
-    function yr(rr) {
+    function Ff(ff) {
       let {
-        onFinish: Wr,
-        doneRef: or
-      } = rr;
+        onFinish: tf,
+        doneRef: If
+      } = ff;
       const {
-        t: xr
-      } = (0, Zr.v)(), [Rr, gr] = (0, mr.useState)(!1), Er = (0, mr.useRef)(!1), Br = ur((() => {
-        Wr(Er.current)
-      })), Nr = rr => {
-        Er.current = rr, gr(rr), Br.submit()
+        t: ef
+      } = (0, nf.B)(), [af, df] = (0, bf.useState)(!1), uf = (0, bf.useRef)(!1), Xf = Wf((() => {
+        tf(uf.current)
+      })), of = ff => {
+        uf.current = ff, df(ff), Xf.submit()
       };
-      (0, mr.useEffect)((() => {
-        !Br.busy && Rr && gr(!1)
-      }), [Br.busy, Rr]);
-      const Ur = Br.busy ? Rr ? "signIn" : "done" : null,
-        zr = rr => ({
-          loading: Ur === rr,
-          disabled: !Br.ready || null !== Ur && Ur !== rr
+      (0, bf.useEffect)((() => {
+        !Xf.busy && af && df(!1)
+      }), [Xf.busy, af]);
+      const Cf = Xf.busy ? af ? "signIn" : "done" : null,
+        wf = ff => ({
+          loading: Cf === ff,
+          disabled: !Xf.ready || null !== Cf && Cf !== ff
         }),
-        Dr = Br.ready && !Br.busy ? () => {
-          Nr(!1)
+        Uf = Xf.ready && !Xf.busy ? () => {
+          of(!1)
         } : null,
-        pr = function() {
-          const rr = "one_screen_signin" === br.b.onboarding_popup_v1 && (0, Gr.isMobileApp)(),
-            [Wr, or] = (0, mr.useState)(!1),
-            xr = (0, Kr.d)();
-          (0, mr.useEffect)((() => {
-            rr && (0, tr.g)().then((rr => {
-              xr.current && or(rr)
+        Jf = function() {
+          const ff = "one_screen_signin" === Pf.d.onboarding_popup_v1 && (0, yf.isMobileApp)(),
+            [tf, If] = (0, bf.useState)(!1),
+            ef = (0, rf.b)();
+          (0, bf.useEffect)((() => {
+            ff && (0, mf.d)().then((ff => {
+              ef.current && If(ff)
             }))
-          }), [rr, xr]);
+          }), [ff, ef]);
           const {
-            userContext: Vr,
-            isUserContextUpdating: Zr
-          } = (0, Lr.d)(), [dr, Rr] = (0, mr.useState)(!Zr);
-          (0, mr.useEffect)((() => {
-            Zr || Rr(!0)
-          }), [Zr]);
-          const gr = rr && Wr && dr && !Vr.isLoggedIn(),
-            Xr = (0, mr.useRef)(!1);
-          return (0, mr.useEffect)((() => {
-            gr && !Xr.current && (Xr.current = !0, (0, Sr.v)())
-          }), [gr]), gr
+            userContext: Lf,
+            isUserContextUpdating: nf
+          } = (0, Tf.c)(), [Ef, af] = (0, bf.useState)(!nf);
+          (0, bf.useEffect)((() => {
+            nf || af(!0)
+          }), [nf]);
+          const df = ff && tf && Ef && !Lf.isLoggedIn(),
+            sf = (0, bf.useRef)(!1);
+          return (0, bf.useEffect)((() => {
+            df && !sf.current && (sf.current = !0, (0, zf.p)())
+          }), [df]), df
         }(),
-        lr = () => {
-          Nr(!0)
+        Of = () => {
+          of(!0)
         };
-      (0, mr.useEffect)((() => (or.press = Dr, () => {
-        or.press = null
+      (0, bf.useEffect)((() => (If.press = Uf, () => {
+        If.press = null
       })));
-      const [Fr, Cr] = (0, mr.useState)(!1), Ar = function(rr) {
-        const [Wr, or] = (0, mr.useState)(!1);
-        return (0, mr.useLayoutEffect)((() => {
-          if (rr) return (0, dr.d)((rr => {
+      const [Kf, Bf] = (0, bf.useState)(!1), Qf = function(ff) {
+        const [tf, If] = (0, bf.useState)(!1);
+        return (0, bf.useLayoutEffect)((() => {
+          if (ff) return (0, Ef.d)((ff => {
             let {
-              height: Wr
-            } = rr;
-            or(Yr(Wr))
+              height: tf
+            } = ff;
+            If(gf(tf))
           }))
-        }), [rr]), rr && Wr
-      }(Br.hadFocus), fr = (0, mr.useRef)(null);
-      (0, mr.useLayoutEffect)((() => {
-        Ar && fr.current && (fr.current.scrollTop = 0)
-      }), [Ar]);
-      const wr = (0, nr.i)(((rr, Wr) => Tr(Wr))) || Ar,
-        Or = () => {
-          Cr(!Fr)
+        }), [ff]), ff && tf
+      }(Xf.hadFocus), Yf = (0, bf.useRef)(null);
+      (0, bf.useLayoutEffect)((() => {
+        Qf && Yf.current && (Yf.current.scrollTop = 0)
+      }), [Qf]);
+      const Af = (0, Df.k)(((ff, tf) => qf(tf))) || Qf,
+        Sf = () => {
+          Bf(!Kf)
         };
-      return (0, mr.useEffect)((() => {
-        (0, Sr.s)()
-      }), []), (0, Qr.jsxs)("div", {
-        className: Vr()("Onboarding", {
-          OnboardingShort: Ar
+      return (0, bf.useEffect)((() => {
+        (0, zf.n)()
+      }), []), (0, kf.jsxs)("div", {
+        className: Lf()("Onboarding", {
+          OnboardingShort: Qf
         }),
-        children: [(0, Qr.jsx)("div", {
+        children: [(0, kf.jsx)("div", {
           className: "OnboardingTitle",
-          children: xr("homePage:onboardingTitle")
-        }), (0, Qr.jsxs)("div", {
+          children: ef("homePage:onboardingTitle")
+        }), (0, kf.jsxs)("div", {
           className: "OnboardingBody",
-          ref: fr,
-          children: [Br.field, (0, Qr.jsx)(cr, {
-            moreOptions: Fr,
-            onToggleMoreOptions: Or,
-            moreOptionsBelowPresets: !wr
+          ref: Yf,
+          children: [Xf.field, (0, kf.jsx)(Rf, {
+            moreOptions: Kf,
+            onToggleMoreOptions: Sf,
+            moreOptionsBelowPresets: !Af
           })]
-        }), pr && !wr && (0, Qr.jsx)(Ir, {
-          ...zr("signIn"),
-          onPress: lr
-        }), (0, Qr.jsxs)("div", {
+        }), Jf && !Af && (0, kf.jsx)(vf, {
+          ...wf("signIn"),
+          onPress: Of
+        }), (0, kf.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [wr && (0, Qr.jsx)(ar, {
-            open: Fr,
-            onToggle: Or
-          }), pr && wr && (0, Qr.jsx)(er, {
-            ...zr("signIn"),
-            onPress: lr,
+          children: [Af && (0, kf.jsx)(lf, {
+            open: Kf,
+            onToggle: Sf
+          }), Jf && Af && (0, kf.jsx)(hf, {
+            ...wf("signIn"),
+            onPress: Of,
             withIcon: !0
-          }), (0, Qr.jsx)(Xr.n, {
+          }), (0, kf.jsx)(sf.q, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...zr("done"),
+            ...wf("done"),
             onClick: () => {
-              Nr(!1)
+              of(!1)
             },
-            children: xr("homePage:onboardingDone")
+            children: ef("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  37520: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr
+  37501: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => nf
     });
-    var mr = or(2321),
-      xr = or(1793);
-    const Vr = new class {
+    var bf = If(2412),
+      ef = If(1827);
+    const Lf = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(rr, Wr) {
-        rr !== this.userContext && this.sendHeld(), this.userContext = rr;
-        for (const [mr, xr] of Wr) this.pending.set(mr, xr);
+      save(ff, tf) {
+        ff !== this.userContext && this.sendHeld(), this.userContext = ff;
+        for (const [bf, ef] of tf) this.pending.set(bf, ef);
         if (null !== this.timer) return;
-        const or = this.lastSentAt + 1100 - Date.now();
-        or <= 0 ? this.send(rr) : (this.timer = setTimeout((() => {
+        const If = this.lastSentAt + 1100 - Date.now();
+        If <= 0 ? this.send(ff) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), or), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), If), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(rr) {
-        const Wr = Array.from(this.pending, (rr => {
-          let [Wr, or] = rr;
+      send(ff) {
+        const tf = Array.from(this.pending, (ff => {
+          let [tf, If] = ff;
           return {
-            OV: Wr,
-            kV: or
+            JL: tf,
+            rL: If
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), xr.e.updateCosmetics(rr, Wr).catch((rr => {
-          console.error("Failed to update cosmetics", rr)
+        this.pending.clear(), this.lastSentAt = Date.now(), ef.d.updateCosmetics(ff, tf).catch((ff => {
+          console.error("Failed to update cosmetics", ff)
         }))
       }
     };
 
-    function Zr(rr, Wr) {
-      for (const [or, mr] of Wr) rr.setPlayerCosmetics(or, mr);
-      if (null === mr.gameBridge.latest("connectedGame").websocketUrl) Vr.save(rr, Wr);
+    function nf(ff, tf) {
+      for (const [If, bf] of tf) ff.setPlayerCosmetics(If, bf);
+      if (null === bf.gameBridge.latest("connectedGame").websocketUrl) Lf.save(ff, tf);
       else
-        for (const [or, xr] of Wr) mr.gameBridge.send("updateMyCosmetic", {
-          OV: or,
-          kV: xr
+        for (const [If, ef] of tf) bf.gameBridge.send("updateMyCosmetic", {
+          JL: If,
+          rL: ef
         })
     }
   },
-  37225: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Dr,
-      g: () => gr,
-      h: () => Nr,
-      l: () => Br
+  37229: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Uf,
+      f: () => df,
+      h: () => of,
+      j: () => Xf
     });
-    var mr = or(684),
-      xr = or(1398),
-      Vr = or(1343),
-      Zr = or(1270),
-      dr = or(2078);
-    const Rr = {
+    var bf = If(723),
+      ef = If(1447),
+      Lf = If(1387),
+      nf = If(1303),
+      Ef = If(2134);
+    const af = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function gr(rr) {
-      return Rr[rr]
+    function df(ff) {
+      return af[ff]
     }
 
-    function Xr(rr) {
-      return (0, dr.e)(rr) ? "outdated" : rr instanceof mr.e ? 429 === rr.httpCode ? "busy" : "server" : "offline"
+    function sf(ff) {
+      return (0, Ef.b)(ff) ? "outdated" : ff instanceof bf.d ? 429 === ff.httpCode ? "busy" : "server" : "offline"
     }
 
-    function nr(rr, Wr, or) {
-      return (0, Zr.postJsonWithMetricsCookiesAndJsonResponse)(`${Vr.clientSideServerUrls.indexUrl}${Wr}`, or, {
+    function Df(ff, tf, If) {
+      return (0, nf.postJsonWithMetricsCookiesAndJsonResponse)(`${Lf.clientSideServerUrls.indexUrl}${tf}`, If, {
         retries: 3
-      }, rr.getMetricsCookies()).catch((rr => (console.error("Bad response from the server when trying to change name:", Wr, rr), {
+      }, ff.getMetricsCookies()).catch((ff => (console.error("Bad response from the server when trying to change name:", tf, ff), {
         outcome: "failed",
-        failure: Xr(rr)
+        failure: sf(ff)
       })))
     }
 
-    function Sr(rr) {
-      return "outcome" in rr && "failed" === rr.outcome
+    function zf(ff) {
+      return "outcome" in ff && "failed" === ff.outcome
     }
 
-    function Er(rr) {
-      return console.error("Error when trying to get with new name from DB", rr), {
+    function uf(ff) {
+      return console.error("Error when trying to get with new name from DB", ff), {
         outcome: "refused",
-        message: rr
+        message: ff
       }
     }
-    async function Br(rr) {
-      const Wr = await nr(rr, "/index/name/random", {});
-      return Sr(Wr) ? Wr : "err" in Wr ? Er(Wr.err) : (rr.setPlayerName(Wr.name), {
+    async function Xf(ff) {
+      const tf = await Df(ff, "/index/name/random", {});
+      return zf(tf) ? tf : "err" in tf ? uf(tf.err) : (ff.setPlayerName(tf.name), {
         outcome: "changed",
-        name: Wr.name
+        name: tf.name
       })
     }
-    async function Nr(rr, Wr) {
-      const or = await nr(rr, "/index/name/update", {
-        name: Wr
+    async function of(ff, tf) {
+      const If = await Df(ff, "/index/name/update", {
+        name: tf
       });
-      return Sr(or) ? or : "err" in or ? Er(or.err) : or.nameExists ? {
+      return zf(If) ? If : "err" in If ? uf(If.err) : If.nameExists ? {
         outcome: "taken"
-      } : (rr.setPlayerName(Wr), {
+      } : (ff.setPlayerName(tf), {
         outcome: "changed",
-        name: Wr
+        name: tf
       })
     }
 
-    function Ur(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const mr = 1 === Wr ? 1 : 10 ** (Wr - 1),
-        Vr = String(mr + Math.floor(or() * (10 ** Wr - mr)));
-      return `${rr.slice(0,xr.l-Wr)}${Vr}`
+    function Cf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const bf = 1 === tf ? 1 : 10 ** (tf - 1),
+        Lf = String(bf + Math.floor(If() * (10 ** tf - bf)));
+      return `${ff.slice(0,ef.h-tf)}${Lf}`
     }
-    const zr = [1, 2, 3, 4];
-    async function Dr(rr, Wr) {
-      const or = await Nr(rr, Wr);
-      if ("taken" !== or.outcome) return or;
-      for (const mr of zr) {
-        const or = Ur(Wr, mr),
-          xr = await Nr(rr, or);
-        if ("taken" !== xr.outcome) return xr
+    const wf = [1, 2, 3, 4];
+    async function Uf(ff, tf) {
+      const If = await of(ff, tf);
+      if ("taken" !== If.outcome) return If;
+      for (const bf of wf) {
+        const If = Cf(tf, bf),
+          ef = await of(ff, If);
+        if ("taken" !== ef.outcome) return ef
       }
       return {
         outcome: "taken"
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

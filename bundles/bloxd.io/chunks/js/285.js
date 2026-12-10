@@ -1,68 +1,68 @@
 export const id = 285;
 export const ids = [285];
 export const modules = {
-  40181: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      PartyStripFigures: () => Nr
+  40210: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      PartyStripFigures: () => of
     });
-    var mr = or(68),
-      xr = or(6422),
-      Vr = or(37476),
-      Zr = or(40189),
-      dr = or(40216),
-      Rr = or(6405),
-      gr = or(39570),
-      Xr = or(39577),
-      nr = or(6413);
+    var bf = If(77),
+      ef = If(6439),
+      Lf = If(37459),
+      nf = If(40216),
+      Ef = If(40238),
+      af = If(6428),
+      df = If(39580),
+      sf = If(39595),
+      Df = If(6436);
 
-    function Sr(rr) {
-      return (0, gr.b)(rr)
+    function zf(ff) {
+      return (0, df.c)(ff)
     }
-    class Er {
-      constructor(rr, Wr, or) {
-        this.container = rr, this.onDone = or, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.yn = () => {
+    class uf {
+      constructor(ff, tf, If) {
+        this.container = ff, this.onDone = If, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.tD = () => {
           this.frame++;
-          let rr = !1,
-            Wr = 0;
-          if (this.keys.forEach(((or, mr) => {
-              var xr;
-              if (void 0 !== nr.e.current().still(or)) return;
-              Wr++;
-              const Vr = function(rr, Wr, or) {
-                const mr = rr.getBoundingClientRect(),
-                  xr = mr.left + Wr * mr.width / or,
-                  Vr = mr.left + (Wr + 1) * mr.width / or,
-                  Zr = (xr + Vr) / 2;
-                let dr = null;
-                for (const Nr of rr.querySelectorAll("canvas")) {
-                  const rr = Nr.getBoundingClientRect();
-                  "hidden" === Nr.style.visibility || 0 === rr.width || Zr < rr.left || Zr >= rr.right || (null === dr || Math.abs(rr.left + rr.width / 2 - Zr) < Math.abs(dr.rect.left + dr.rect.width / 2 - Zr)) && (dr = {
-                    canvas: Nr,
-                    rect: rr
+          let ff = !1,
+            tf = 0;
+          if (this.keys.forEach(((If, bf) => {
+              var ef;
+              if (void 0 !== Df.f.current().still(If)) return;
+              tf++;
+              const Lf = function(ff, tf, If) {
+                const bf = ff.getBoundingClientRect(),
+                  ef = bf.left + tf * bf.width / If,
+                  Lf = bf.left + (tf + 1) * bf.width / If,
+                  nf = (ef + Lf) / 2;
+                let Ef = null;
+                for (const of of ff.querySelectorAll("canvas")) {
+                  const ff = of.getBoundingClientRect();
+                  "hidden" === of.style.visibility || 0 === ff.width || nf < ff.left || nf >= ff.right || (null === Ef || Math.abs(ff.left + ff.width / 2 - nf) < Math.abs(Ef.rect.left + Ef.rect.width / 2 - nf)) && (Ef = {
+                    canvas: of,
+                    rect: ff
                   })
                 }
-                if (null === dr) return null;
+                if (null === Ef) return null;
                 const {
-                  canvas: Rr,
-                  rect: gr
-                } = dr, Xr = Rr.width / gr.width, nr = Math.max(gr.top, mr.top), Sr = Math.min(gr.bottom, mr.bottom), Er = Math.round((Math.max(gr.left, xr) - gr.left) * Xr), Br = Math.round((nr - gr.top) * Xr);
+                  canvas: af,
+                  rect: df
+                } = Ef, sf = af.width / df.width, Df = Math.max(df.top, bf.top), zf = Math.min(df.bottom, bf.bottom), uf = Math.round((Math.max(df.left, ef) - df.left) * sf), Xf = Math.round((Df - df.top) * sf);
                 return {
-                  canvas: Rr,
-                  x: Er,
-                  y: Br,
-                  width: Math.round((Math.min(gr.right, Vr) - gr.left) * Xr) - Er,
-                  height: Math.round((Sr - gr.top) * Xr) - Br
+                  canvas: af,
+                  x: uf,
+                  y: Xf,
+                  width: Math.round((Math.min(df.right, Lf) - df.left) * sf) - uf,
+                  height: Math.round((zf - df.top) * sf) - Xf
                 }
-              }(this.container, mr, this.keys.length);
-              if (null === Vr) return void this.shownSince.delete(mr);
-              const Zr = null !== (xr = this.shownSince.get(mr)) && void 0 !== xr ? xr : this.frame;
-              if (this.shownSince.set(mr, Zr), rr || this.frame - Zr < 20) return;
-              rr = !0;
-              const dr = (0, Xr.i)(Vr);
-              null !== dr ? (nr.e.keep(or, dr), Wr--) : this.shownSince.set(mr, this.frame)
-            })), 0 === Wr) return this.stop(), void this.onDone();
-          this.cancelFrame = Sr(this.yn)
-        }, this.keys = (0, nr.b)(Wr), this.endAfter(6e4), this.cancelFrame = Sr(this.yn)
+              }(this.container, bf, this.keys.length);
+              if (null === Lf) return void this.shownSince.delete(bf);
+              const nf = null !== (ef = this.shownSince.get(bf)) && void 0 !== ef ? ef : this.frame;
+              if (this.shownSince.set(bf, nf), ff || this.frame - nf < 20) return;
+              ff = !0;
+              const Ef = (0, sf.g)(Lf);
+              null !== Ef ? (Df.f.keep(If, Ef), tf--) : this.shownSince.set(bf, this.frame)
+            })), 0 === tf) return this.stop(), void this.onDone();
+          this.cancelFrame = zf(this.tD)
+        }, this.keys = (0, Df.b)(tf), this.endAfter(6e4), this.cancelFrame = zf(this.tD)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,160 +70,160 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(rr) {
+      endAfter(ff) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), rr))
+        }), ff))
       }
     }
-    var Br = or(1425);
-    const Nr = (0, mr.memo)((function(rr) {
+    var Xf = If(1474);
+    const of = (0, bf.memo)((function(ff) {
       let {
-        people: Wr,
-        onShown: or,
-        onStills: gr
-      } = rr;
-      const Xr = (0, mr.useRef)(null),
-        nr = (0, mr.useRef)(or);
-      nr.current = or;
-      const Sr = (0, mr.useRef)(!1),
-        Nr = (0, mr.useRef)(null),
-        Ur = Wr.map((rr => Object.entries((0, xr.j)(rr.cosmetics)))),
-        zr = JSON.stringify(Ur),
-        Dr = (0, mr.useMemo)((() => {
-          const rr = Ur.map(((rr, Wr) => ({
-            cosmetics: rr,
-            size: 0 === Wr ? Rr.h : Rr.k,
-            eC: null,
-            animation: Zr.h,
-            lift: Rr.e
+        people: tf,
+        onShown: If,
+        onStills: df
+      } = ff;
+      const sf = (0, bf.useRef)(null),
+        Df = (0, bf.useRef)(If);
+      Df.current = If;
+      const zf = (0, bf.useRef)(!1),
+        of = (0, bf.useRef)(null),
+        Cf = tf.map((ff => Object.entries((0, ef.l)(ff.cosmetics)))),
+        wf = JSON.stringify(Cf),
+        Uf = (0, bf.useMemo)((() => {
+          const ff = Cf.map(((ff, tf) => ({
+            cosmetics: ff,
+            size: 0 === tf ? af.e : af.h,
+            Gk: null,
+            animation: nf.i,
+            lift: af.c
           })));
           return {
-            figures: rr,
-            shown: rr.map((() => !0)),
+            figures: ff,
+            shown: ff.map((() => !0)),
             onDrawn: () => {
-              var rr, Wr;
-              Sr.current = !0, null === (rr = Nr.current) || void 0 === rr || rr.drawn(), null === (Wr = nr.current) || void 0 === Wr || Wr.call(nr, !0)
+              var ff, tf;
+              zf.current = !0, null === (ff = of.current) || void 0 === ff || ff.drawn(), null === (tf = Df.current) || void 0 === tf || tf.call(Df, !0)
             }
           }
-        }), [zr]);
-      (0, dr.d)(Xr, Vr.f, Dr), (0, mr.useEffect)((() => {
-        var rr;
-        Sr.current = !1, null === (rr = nr.current) || void 0 === rr || rr.call(nr, !1)
-      }), [Dr]);
-      const pr = void 0 !== gr;
-      return (0, mr.useEffect)((() => {
-        if (!pr) return;
-        const rr = new Er(Xr.current, Wr, gr);
-        return Sr.current && rr.drawn(), Nr.current = rr, () => {
-          rr.stop(), Nr.current = null
+        }), [wf]);
+      (0, Ef.c)(sf, Lf.c, Uf), (0, bf.useEffect)((() => {
+        var ff;
+        zf.current = !1, null === (ff = Df.current) || void 0 === ff || ff.call(Df, !1)
+      }), [Uf]);
+      const Jf = void 0 !== df;
+      return (0, bf.useEffect)((() => {
+        if (!Jf) return;
+        const ff = new uf(sf.current, tf, df);
+        return zf.current && ff.drawn(), of.current = ff, () => {
+          ff.stop(), of.current = null
         }
-      }), [pr, zr]), (0, Br.jsx)("div", {
+      }), [Jf, wf]), (0, Xf.jsx)("div", {
         className: "PartyStripFigures",
-        ref: Xr
+        ref: sf
       })
     }))
   },
-  40216: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr
+  40238: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(68),
-      xr = or(5164);
+    var bf = If(77),
+      ef = If(5132);
 
-    function Vr(rr, Wr, or) {
-      const Vr = (0, mr.useRef)(null),
+    function Lf(ff, tf, If) {
+      const Lf = (0, bf.useRef)(null),
         {
-          width: Zr,
-          height: dr
-        } = (0, xr.d)(rr);
-      (0, mr.useEffect)((() => {
-        const or = Wr(rr.current);
-        return Vr.current = or, () => {
-          or.close(), Vr.current = null
+          width: nf,
+          height: Ef
+        } = (0, ef.b)(ff);
+      (0, bf.useEffect)((() => {
+        const If = tf(ff.current);
+        return Lf.current = If, () => {
+          If.close(), Lf.current = null
         }
-      }), [rr, Wr]), (0, mr.useEffect)((() => {
-        Zr <= 0 || dr <= 0 || Vr.current.resize(Zr, dr)
-      }), [Zr, dr]), (0, mr.useEffect)((() => {
-        Vr.current.show(or)
-      }), [or])
+      }), [ff, tf]), (0, bf.useEffect)((() => {
+        nf <= 0 || Ef <= 0 || Lf.current.resize(nf, Ef)
+      }), [nf, Ef]), (0, bf.useEffect)((() => {
+        Lf.current.show(If)
+      }), [If])
     }
   },
-  40189: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      g: () => nr,
-      h: () => Rr
+  40216: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => zf,
+      f: () => Df,
+      i: () => af
     });
-    var mr = or(40200),
-      xr = or(40192);
+    var bf = If(40228),
+      ef = If(40223);
 
-    function Vr(rr, Wr) {
-      let [or, mr, xr] = rr;
-      return [0, .5, 1].map((rr => ({
-        timeFraction: rr,
+    function Lf(ff, tf) {
+      let [If, bf, ef] = ff;
+      return [0, .5, 1].map((ff => ({
+        timeFraction: ff,
         rotation: {
-          EZ: "catmull-rom-spline",
-          point: [or, mr, xr + (.5 === rr ? Wr : 0)]
+          nn: "catmull-rom-spline",
+          point: [If, bf, ef + (.5 === ff ? tf : 0)]
         }
       })))
     }
 
-    function Zr(rr, Wr, or) {
+    function nf(ff, tf, If) {
       return {
-        RZ: 3200,
+        HL: 3200,
         loop: !0,
-        XZ: {
+        tn: {
           Root: {
-            timeline: [0, .5, 1].map((rr => ({
-              timeFraction: rr,
+            timeline: [0, .5, 1].map((ff => ({
+              timeFraction: ff,
               position: {
-                EZ: "catmull-rom-spline",
-                point: [0, .5 === rr ? .18 : 0, 0]
+                nn: "catmull-rom-spline",
+                point: [0, .5 === ff ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((rr => ({
-              timeFraction: rr,
+            timeline: [0, .25, .75, 1].map((ff => ({
+              timeFraction: ff,
               rotation: {
-                EZ: "catmull-rom-spline",
-                point: [0, .25 === rr ? .12 : .75 === rr ? -.12 : 0, 0]
+                nn: "catmull-rom-spline",
+                point: [0, .25 === ff ? .12 : .75 === ff ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Vr(rr, or)
+            timeline: Lf(ff, If)
           },
           ArmRightMesh: {
-            timeline: Vr(Wr, -or)
+            timeline: Lf(tf, -If)
           }
         }
       }
     }
-    const dr = Zr([0, 0, 0], [0, 0, 0], .07),
-      Rr = (0, xr.e)((0, mr.e)(dr), "mobIdle"),
-      gr = Zr([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Xr = Zr([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      nr = (0, xr.e)((0, mr.e)(gr), "gunReady"),
-      Sr = (0, xr.e)((0, mr.e)(Xr), "gunAimed")
+    const Ef = nf([0, 0, 0], [0, 0, 0], .07),
+      af = (0, ef.c)((0, bf.e)(Ef), "mobIdle"),
+      df = nf([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      sf = nf([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Df = (0, ef.c)((0, bf.e)(df), "gunReady"),
+      zf = (0, ef.c)((0, bf.e)(sf), "gunAimed")
   },
-  40192: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => xr,
-      f: () => Vr
+  40223: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef,
+      e: () => Lf
     });
-    const mr = new WeakMap;
+    const bf = new WeakMap;
 
-    function xr(rr, Wr) {
-      return mr.set(rr, Wr), rr
+    function ef(ff, tf) {
+      return bf.set(ff, tf), ff
     }
 
-    function Vr(rr) {
-      var Wr;
-      return null !== (Wr = mr.get(rr)) && void 0 !== Wr ? Wr : null
+    function Lf(ff) {
+      var tf;
+      return null !== (tf = bf.get(ff)) && void 0 !== tf ? tf : null
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

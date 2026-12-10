@@ -1,705 +1,705 @@
 export const id = 137;
 export const ids = [137, 260];
 export const modules = {
-  37205: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      EverythingMenu: () => GE
+  37210: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      EverythingMenu: () => mz
     });
-    var mr = or(68),
-      xr = or(79),
-      Vr = or(1247),
-      Zr = or.n(Vr),
-      dr = or(1644),
-      Rr = or(1329),
-      gr = or(2517),
-      Xr = or(1733),
-      nr = or(1259),
-      Sr = or(1425);
+    var bf = If(77),
+      ef = If(88),
+      Lf = If(1293),
+      nf = If.n(Lf),
+      Ef = If(1686),
+      af = If(1379),
+      df = If(2610),
+      sf = If(1768),
+      Df = If(1297),
+      zf = If(1474);
 
-    function Er(rr) {
-      return !!rr.iconElement || !!rr.faIcon
+    function uf(ff) {
+      return !!ff.iconElement || !!ff.faIcon
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        items: Wr,
-        link: or,
-        onClick: mr,
-        selectedItemId: xr,
-        className: Vr,
-        padStartsOnTab: Br = !0
-      } = rr;
+        items: tf,
+        link: If,
+        onClick: bf,
+        selectedItemId: ef,
+        className: Lf,
+        padStartsOnTab: Xf = !0
+      } = ff;
       const {
-        t: Nr
-      } = (0, Rr.v)(), Ur = (0, nr.h)(), zr = [];
-      for (const Zr of Wr) {
-        var Dr;
-        const rr = zr[zr.length - 1];
-        var pr;
-        if (rr && rr.title === (null !== (Dr = Zr.section) && void 0 !== Dr ? Dr : null)) rr.items.push(Zr);
-        else zr.push({
-          title: null !== (pr = Zr.section) && void 0 !== pr ? pr : null,
-          items: [Zr]
+        t: of
+      } = (0, af.B)(), Cf = (0, Df.p)(), wf = [];
+      for (const nf of tf) {
+        var Uf;
+        const ff = wf[wf.length - 1];
+        var Jf;
+        if (ff && ff.title === (null !== (Uf = nf.section) && void 0 !== Uf ? Uf : null)) ff.items.push(nf);
+        else wf.push({
+          title: null !== (Jf = nf.section) && void 0 !== Jf ? Jf : null,
+          items: [nf]
         })
       }
-      const Kr = Ur && Wr.every(Er);
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("MenuSideBarBody", Vr),
+      const rf = Cf && tf.every(uf);
+      return (0, zf.jsxs)("div", {
+        className: nf()("MenuSideBarBody", Lf),
         "data-pad-tabs": "2",
-        children: [zr.map(((rr, Wr) => {
-          var or;
-          return (0, Sr.jsxs)("div", {
+        children: [wf.map(((ff, tf) => {
+          var If;
+          return (0, zf.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [rr.title && (0, Sr.jsx)("div", {
+            children: [ff.title && (0, zf.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: Nr(rr.title)
-            }), rr.items.map((rr => {
-              var Wr;
-              const or = Er(rr);
-              return (0, Sr.jsxs)("div", {
+              children: of(ff.title)
+            }), ff.items.map((ff => {
+              var tf;
+              const If = uf(ff);
+              return (0, zf.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-pad-selected": xr === rr.id ? "true" : void 0,
-                "data-pad-default-focus": Br && xr === rr.id || void 0,
-                className: Zr()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: xr === rr.id
+                "data-pad-selected": ef === ff.id ? "true" : void 0,
+                "data-pad-default-focus": Xf && ef === ff.id || void 0,
+                className: nf()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: ef === ff.id
                 }),
                 onClick: () => {
-                  mr(rr.id)
+                  bf(ff.id)
                 },
-                children: [or && (0, Sr.jsx)("div", {
+                children: [If && (0, zf.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (Wr = rr.iconElement) && void 0 !== Wr ? Wr : (0, Sr.jsx)(dr.e, {
-                    name: rr.faIcon
+                  children: null !== (tf = ff.iconElement) && void 0 !== tf ? tf : (0, zf.jsx)(Ef.b, {
+                    name: ff.faIcon
                   })
-                }), (!Ur || !or) && (0, Sr.jsx)("div", {
-                  children: Nr(rr.title)
-                }), rr.redDot && (0, Sr.jsx)(gr.b, {
+                }), (!Cf || !If) && (0, zf.jsx)("div", {
+                  children: of(ff.title)
+                }), ff.redDot && (0, zf.jsx)(df.d, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, rr.id)
+              }, ff.id)
             }))]
-          }, null !== (or = rr.title) && void 0 !== or ? or : Wr)
-        })), or && (0, Sr.jsxs)("div", {
-          ...(0, Xr.lb)(),
+          }, null !== (If = ff.title) && void 0 !== If ? If : tf)
+        })), If && (0, zf.jsxs)("div", {
+          ...(0, sf.mb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          "aria-label": Kr ? Nr(or.title) : void 0,
-          title: Kr ? Nr(or.title) : void 0,
-          onClick: or.onClick,
-          children: [(0, Sr.jsx)("div", {
+          "aria-label": rf ? of(If.title) : void 0,
+          title: rf ? of(If.title) : void 0,
+          onClick: If.onClick,
+          children: [(0, zf.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Sr.jsx)(dr.e, {
-              name: or.faIcon
+            children: (0, zf.jsx)(Ef.b, {
+              name: If.faIcon
             })
-          }), !Kr && (0, Sr.jsx)("div", {
-            children: Nr(or.title)
-          }), !Kr && (0, Sr.jsx)(dr.e, {
+          }), !rf && (0, zf.jsx)("div", {
+            children: of(If.title)
+          }), !rf && (0, zf.jsx)(Ef.b, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var Nr = or(6318);
+    var of = If(6326);
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        columnRef: Wr,
-        shown: or = !0,
-        ...xr
-      } = rr;
-      const Vr = (0, mr.useRef)(null),
+        columnRef: tf,
+        shown: If = !0,
+        ...ef
+      } = ff;
+      const Lf = (0, bf.useRef)(null),
         {
-          before: Rr,
-          after: gr
-        } = (0, Nr.g)(Vr, "y");
-      return (0, mr.useLayoutEffect)((() => {
-        const rr = Vr.current,
-          Wr = rr.querySelector(".ActiveMenuSideBarBodyTab");
-        if (!Wr || 0 === rr.clientHeight) return;
-        const or = parseFloat(getComputedStyle(rr).scrollPaddingTop) || 0,
-          mr = rr.getBoundingClientRect(),
-          xr = Wr.getBoundingClientRect();
-        xr.top < mr.top + or ? rr.scrollTop -= mr.top + or - xr.top : xr.bottom > mr.bottom - or && (rr.scrollTop += xr.bottom - (mr.bottom - or))
-      }), [xr.selectedItemId, or]), (0, Sr.jsxs)("div", {
-        ref: Wr,
+          before: af,
+          after: df
+        } = (0, of.i)(Lf, "y");
+      return (0, bf.useLayoutEffect)((() => {
+        const ff = Lf.current,
+          tf = ff.querySelector(".ActiveMenuSideBarBodyTab");
+        if (!tf || 0 === ff.clientHeight) return;
+        const If = parseFloat(getComputedStyle(ff).scrollPaddingTop) || 0,
+          bf = ff.getBoundingClientRect(),
+          ef = tf.getBoundingClientRect();
+        ef.top < bf.top + If ? ff.scrollTop -= bf.top + If - ef.top : ef.bottom > bf.bottom - If && (ff.scrollTop += ef.bottom - (bf.bottom - If))
+      }), [ef.selectedItemId, If]), (0, zf.jsxs)("div", {
+        ref: tf,
         className: "MenuSideBar MenuSidebarScrollColumn",
-        children: [(0, Sr.jsx)("div", {
-          ref: Vr,
-          className: Zr()("MenuSideBarBody MenuSidebarScroll", {
-            MenuSidebarScrollMoreAbove: Rr,
-            MenuSidebarScrollMoreBelow: gr
+        children: [(0, zf.jsx)("div", {
+          ref: Lf,
+          className: nf()("MenuSideBarBody MenuSidebarScroll", {
+            MenuSidebarScrollMoreAbove: af,
+            MenuSidebarScrollMoreBelow: df
           }),
-          children: (0, Sr.jsx)(Br, {
-            ...xr
+          children: (0, zf.jsx)(Xf, {
+            ...ef
           })
-        }), gr && (0, Sr.jsx)("div", {
+        }), df && (0, zf.jsx)("div", {
           className: "MenuSidebarMoreBelowCue",
           "aria-hidden": "true",
-          children: (0, Sr.jsx)(dr.e, {
+          children: (0, zf.jsx)(Ef.b, {
             name: "angle-down"
           })
         })]
       })
     }
-    var zr = or(3695),
-      Dr = or(1267),
-      pr = or(6457),
-      Kr = or(3951),
-      Lr = or(4571),
-      lr = or(103),
-      Qr = or(2321),
-      Fr = or(3842),
-      ar = or(3848),
-      Cr = or(2016),
-      Ar = or(1743),
-      fr = or(8896),
-      wr = or(20),
-      Or = or(37214);
+    var wf = If(3678),
+      Uf = If(1299),
+      Jf = If(6467),
+      rf = If(3952),
+      Tf = If(4531),
+      Of = If(99),
+      kf = If(2412),
+      Kf = If(3876),
+      lf = If(3885),
+      Bf = If(2061),
+      Qf = If(1776),
+      Yf = If(8814),
+      Af = If(22),
+      Sf = If(37213);
 
-    function kr(rr) {
+    function Vf(ff) {
       let {
-        setApplySettingsCallback: Wr
-      } = rr;
+        setApplySettingsCallback: tf
+      } = ff;
       const {
-        clientEscMenuOptions: or
-      } = (0, wr.s)(["clientEscMenuOptions"]), [xr, Vr] = (0, mr.useState)(!1), [Zr, dr] = (0, mr.useState)(!1), [Rr, gr] = (0, mr.useState)(6400), [nr, Er] = (0, mr.useState)(3600), [Br, Nr] = (0, mr.useState)(!1), [Ur, zr] = (0, mr.useState)(!1);
+        clientEscMenuOptions: If
+      } = (0, Af.m)(["clientEscMenuOptions"]), [ef, Lf] = (0, bf.useState)(!1), [nf, Ef] = (0, bf.useState)(!1), [af, df] = (0, bf.useState)(6400), [Df, uf] = (0, bf.useState)(3600), [Xf, of] = (0, bf.useState)(!1), [Cf, wf] = (0, bf.useState)(!1);
 
-      function Dr(rr) {
-        const Wr = "screenshot" === rr ? dr : Vr;
-        Wr(!0);
-        const or = Br ? "normals" : Ur ? "depth" : null;
-        Or.devTools.downloadScene(rr, {
-          width: Rr,
-          height: nr,
-          colouring: or
-        }).catch((rr => {
-          console.error("Couldn't download the scene", rr)
+      function Uf(ff) {
+        const tf = "screenshot" === ff ? Ef : Lf;
+        tf(!0);
+        const If = Xf ? "normals" : Cf ? "depth" : null;
+        Sf.devTools.downloadScene(ff, {
+          width: af,
+          height: Df,
+          colouring: If
+        }).catch((ff => {
+          console.error("Couldn't download the scene", ff)
         })).finally((() => {
-          Wr(!1)
+          tf(!1)
         }))
       }
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, Sr.jsx)(fr.b, {
+        children: [(0, zf.jsx)(Yf.e, {
           label: "Disable Ambient Occlusion",
-          checked: or.disableAmbientOcclusion,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              disableAmbientOcclusion: rr
-            }), Wr((() => fr.l))
+          checked: If.disableAmbientOcclusion,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              disableAmbientOcclusion: ff
+            }), tf((() => Yf.m))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), Or.devTools.supports("ambientLight") && (0, Sr.jsx)(fr.i, {
+        }), Sf.devTools.supports("ambientLight") && (0, zf.jsx)(Yf.k, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: or.ambientLightIntensity,
-          onChange: rr => {
-            Or.devTools.setAmbientLightIntensity(rr).then((() => {
-              wr.d.setClientEscMenuOptions({
-                ambientLightIntensity: rr
+          initValue: If.ambientLightIntensity,
+          onChange: ff => {
+            Sf.devTools.setAmbientLightIntensity(ff).then((() => {
+              Af.c.setClientEscMenuOptions({
+                ambientLightIntensity: ff
               })
-            })).catch((rr => {
-              console.error("Couldn't set the ambient light", rr)
+            })).catch((ff => {
+              console.error("Couldn't set the ambient light", ff)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), Or.devTools.supports("weaponRaycasts") && (0, Sr.jsx)(fr.b, {
+        }), Sf.devTools.supports("weaponRaycasts") && (0, zf.jsx)(Yf.e, {
           label: "Show Weapon Raycasts",
-          checked: or.showWeaponRaycasts,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              showWeaponRaycasts: rr
+          checked: If.showWeaponRaycasts,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              showWeaponRaycasts: ff
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), (0, Sr.jsx)(fr.b, {
+        }), (0, zf.jsx)(Yf.e, {
           label: "Hide Nametags",
-          checked: or.hideNametags,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              hideNametags: rr
+          checked: If.hideNametags,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              hideNametags: ff
             })
           },
           circleInfoText: "Hides nametags and the text boxes over entities, as the Hide UI key does with Hide UI Toggle on, whatever the replay viewer's Nametags box says. Stays on, across reloads, until unticked."
-        }), Or.devTools.supports("sceneDownload") && (0, Sr.jsxs)("div", {
+        }), Sf.devTools.supports("sceneDownload") && (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, Sr.jsx)(fr.b, {
+            children: [(0, zf.jsx)(Yf.e, {
               label: "Apply normal-based coloring",
-              checked: Br,
-              onClick: rr => {
-                Nr(rr), rr && zr(!1)
+              checked: Xf,
+              onClick: ff => {
+                of(ff), ff && wf(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, Sr.jsx)(fr.b, {
+            }), (0, zf.jsx)(Yf.e, {
               label: "Apply depth-based coloring",
-              checked: Ur,
-              onClick: rr => {
-                zr(rr), rr && Nr(!1)
+              checked: Cf,
+              onClick: ff => {
+                wf(ff), ff && of(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, Sr.jsx)(Cr.e, {
+              }), (0, zf.jsx)(Bf.d, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (rr, Wr) => {
-                  const or = parseInt(rr) || 6400;
-                  gr(or)
+                onValueChange: (ff, tf) => {
+                  const If = parseInt(ff) || 6400;
+                  df(If)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: Rr.toString()
-              }), (0, Sr.jsx)("span", {
+                defaultValue: af.toString()
+              }), (0, zf.jsx)("span", {
                 children: "X"
-              }), (0, Sr.jsx)(Cr.e, {
+              }), (0, zf.jsx)(Bf.d, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (rr, Wr) => {
-                  const or = parseInt(rr) || 3600;
-                  Er(or)
+                onValueChange: (ff, tf) => {
+                  const If = parseInt(ff) || 3600;
+                  uf(If)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: nr.toString()
+                defaultValue: Df.toString()
               })]
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, Sr.jsxs)(Xr.e, {
+              children: [(0, zf.jsxs)(sf.i, {
                 onClick: () => {
-                  Dr("screenshot")
+                  Uf("screenshot")
                 },
-                disabled: Zr,
-                children: [Zr && (0, Sr.jsx)(Ar.d, {}), "Download Screenshot"]
-              }), (0, Sr.jsxs)(Xr.e, {
+                disabled: nf,
+                children: [nf && (0, zf.jsx)(Qf.d, {}), "Download Screenshot"]
+              }), (0, zf.jsxs)(sf.i, {
                 onClick: () => {
-                  Dr("glb")
+                  Uf("glb")
                 },
-                disabled: xr,
-                children: [xr && (0, Sr.jsx)(Ar.d, {}), "Download GLB"]
+                disabled: ef,
+                children: [ef && (0, zf.jsx)(Qf.d, {}), "Download GLB"]
               })]
             })]
-          }), (0, Sr.jsx)("div", {
+          }), (0, zf.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    var hr = or(5170),
-      cr = or(773),
-      br = or(1270),
-      Gr = or(6460),
-      tr = or(37225),
-      er = or(4449),
-      Ir = or(4471),
-      vr = or(1806),
-      Mr = or(1398),
-      Jr = or(721),
-      qr = or(2475),
-      Hr = or(2592),
-      ur = or(1793),
-      Tr = or(423),
-      Yr = or(675),
-      sr = or(3855),
-      yr = or(2426),
-      ir = or(6100),
-      Pr = or(1363),
-      jr = or(684),
-      rW = or(4348),
-      WW = or(1604),
-      oW = or(4276),
-      mW = or(4653);
+    var jf = If(5135),
+      Rf = If(799),
+      Pf = If(1303),
+      yf = If(6474),
+      mf = If(37229),
+      hf = If(4437),
+      vf = If(4456),
+      Nf = If(1845),
+      Gf = If(1447),
+      Zf = If(753),
+      xf = If(2567),
+      Mf = If(2686),
+      Wf = If(1827),
+      qf = If(452),
+      gf = If(709),
+      pf = If(3887),
+      Ff = If(2513),
+      Hf = If(6081),
+      ft = If(1409),
+      tt = If(723),
+      It = If(4337),
+      bt = If(1641),
+      et = If(4294),
+      Lt = If(4614);
 
-    function xW(rr) {
+    function nt(ff) {
       let {
-        preview: Wr
-      } = rr;
+        preview: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), mr = (0, mW.l)(Wr, "store:retiredRankRefundText"), xr = Wr.premiumCurrency.toLocaleString();
-      return (0, Sr.jsx)(Sr.Fragment, {
-        children: or("store:retiredRankRefundText", {
-          time: mr,
-          amount: xr,
-          superFriendLimit: (0, Pr.b)([Yr.v.rank]),
-          friendLimit: (0, Pr.b)([])
+        t: If
+      } = (0, af.B)(), bf = (0, Lt.h)(tf, "store:retiredRankRefundText"), ef = tf.premiumCurrency.toLocaleString();
+      return (0, zf.jsx)(zf.Fragment, {
+        children: If("store:retiredRankRefundText", {
+          time: bf,
+          amount: ef,
+          superFriendLimit: (0, ft.b)([gf.p.rank]),
+          friendLimit: (0, ft.b)([])
         })
       })
     }
 
-    function VW(rr, Wr) {
-      WW.NotificationProvider.showAlertPopup({
-        title: rr,
-        textOpts: Wr,
+    function Et(ff, tf) {
+      bt.NotificationProvider.showAlertPopup({
+        title: ff,
+        textOpts: tf,
         confirmText: "general:ok",
         unlockPointerKey: "retiredRankRefund"
       })
     }
 
-    function ZW(rr, Wr, or) {
-      const mr = Wr instanceof jr.e ? Wr.errorMessageForUser : null;
-      null === mr && console.error(`Retired rank refund: ${rr} failed:`, Wr), VW(null !== mr && void 0 !== mr ? mr : or)
+    function dt(ff, tf, If) {
+      const bf = tf instanceof tt.d ? tf.errorMessageForUser : null;
+      null === bf && console.error(`Retired rank refund: ${ff} failed:`, tf), Et(null !== bf && void 0 !== bf ? bf : If)
     }
 
-    function dW(rr) {
+    function ct(ff) {
       let {
-        className: Wr
-      } = rr;
+        className: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), [xr, Vr] = (0, mr.useState)(!1);
-      return (0, Sr.jsx)(Xr.g, {
-        className: Wr,
-        loading: xr,
+        t: If
+      } = (0, af.B)(), [ef, Lf] = (0, bf.useState)(!1);
+      return (0, zf.jsx)(sf.k, {
+        className: tf,
+        loading: ef,
         analyticsClick: {
           id: "store.retired_rank_refund"
         },
         onClick: () => {
-          Vr(!0), async function() {
-            let rr;
+          Lf(!0), async function() {
+            let ff;
             try {
-              rr = await (0, rW.g)()
-            } catch (Wr) {
-              return void ZW("loading the preview", Wr, "store:rankCheckFailed")
+              ff = await (0, It.f)()
+            } catch (tf) {
+              return void dt("loading the preview", tf, "store:rankCheckFailed")
             }
-            if (!0 === await WW.NotificationProvider.showPromptPopup({
+            if (!0 === await bt.NotificationProvider.showPromptPopup({
                 title: "store:retiredRankRefundTitle",
-                subtitle: (0, Sr.jsx)(xW, {
-                  preview: rr
+                subtitle: (0, zf.jsx)(nt, {
+                  preview: ff
                 }),
                 confirmText: "store:retiredRankRefundConfirm",
                 cancelText: "general:cancel",
                 unlockPointerKey: "retiredRankRefundConfirm"
               }).getResult()) try {
-              const rr = await (0, rW.k)();
-              (await br.userContextManager.getCurrentUserContext()).setRanks(rr.ranks), oW.premiumCurrencyWalletStore.refresh(), VW("store:retiredRankRefunded", {
+              const ff = await (0, It.l)();
+              (await Pf.userContextManager.getCurrentUserContext()).setRanks(ff.ranks), et.premiumCurrencyWalletStore.refresh(), Et("store:retiredRankRefunded", {
                 title: {
-                  amount: rr.premiumCurrency.toLocaleString()
+                  amount: ff.premiumCurrency.toLocaleString()
                 }
               })
-            } catch (Wr) {
-              ZW("refunding", Wr, "store:retiredRankRefundFailed")
+            } catch (tf) {
+              dt("refunding", tf, "store:retiredRankRefundFailed")
             }
           }().finally((() => {
-            Vr(!1)
+            Lf(!1)
           }))
         },
-        children: or("store:retiredRankRefund")
+        children: If("store:retiredRankRefund")
       })
     }
-    var RW = or(936),
-      gW = or(1533);
+    var st = If(977),
+      Dt = If(1578);
 
-    function XW(rr) {
-      let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      const [or, xr] = (0, mr.useState)((() => Wr && !0 === (0, gW.f)(rr)));
-      return (0, mr.useEffect)((() => {
-        if (!Wr) return;
-        let or = !0;
-        return (0, gW.i)(rr).then((rr => {
-          or && null !== rr && xr(rr)
+    function zt(ff) {
+      let tf = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      const [If, ef] = (0, bf.useState)((() => tf && !0 === (0, Dt.e)(ff)));
+      return (0, bf.useEffect)((() => {
+        if (!tf) return;
+        let If = !0;
+        return (0, Dt.j)(ff).then((ff => {
+          If && null !== ff && ef(ff)
         })), () => {
-          or = !1
+          If = !1
         }
-      }), [rr, Wr]), Wr && or
+      }), [ff, tf]), tf && If
     }
-    var nW = or(6083),
-      SW = or(6091);
-    var EW = or(5964),
-      BW = or(4458),
-      NW = or(2406),
-      UW = or(4384),
-      zW = or(2414),
-      DW = or(1079),
-      pW = or(4369);
-    const KW = {
+    var ut = If(6073),
+      Xt = If(6076);
+    var ot = If(5958),
+      Ct = If(4439),
+      wt = If(2485),
+      Ut = If(4371),
+      Jt = If(2492),
+      rt = If(1128),
+      Tt = If(4360);
+    const Ot = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function LW(rr, Wr) {
-      return null !== Wr && void 0 !== Wr ? Wr : UW.n[rr]
+    function kt(ff, tf) {
+      return null !== tf && void 0 !== tf ? tf : Ut.h[ff]
     }
 
-    function lW(rr, Wr) {
+    function Kt(ff, tf) {
       let {
-        store: or,
-        managementUrl: mr
-      } = rr;
-      if (!(0, UW.i)(or)) return null;
+        store: If,
+        managementUrl: bf
+      } = ff;
+      if (!(0, Ut.e)(If)) return null;
       return {
-        store: or,
-        url: or === Wr || !(0, zW.b)(Wr) ? LW(or, mr) : null
+        store: If,
+        url: If === tf || !(0, Jt.b)(tf) ? kt(If, bf) : null
       }
     }
-    async function QW() {
+    async function lt() {
       try {
-        return function(rr) {
-          const Wr = new Map;
+        return function(ff) {
+          const tf = new Map;
           for (const {
-              store: or,
-              status: mr,
-              autoRenewStatus: xr,
-              managementUrl: Vr
+              store: If,
+              status: bf,
+              autoRenewStatus: ef,
+              managementUrl: Lf
             }
-            of Object.values(rr.subscriptions)) !(0, UW.i)(or) || (0, UW.m)(mr) || "willNotRenew" === xr || Wr.has(or) || Wr.set(or, LW(or, Vr));
-          return Array.from(Wr, (rr => {
-            let [Wr, or] = rr;
+            of Object.values(ff.subscriptions)) !(0, Ut.e)(If) || (0, Ut.g)(bf) || "willNotRenew" === ef || tf.has(If) || tf.set(If, kt(If, Lf));
+          return Array.from(tf, (ff => {
+            let [tf, If] = ff;
             return {
-              store: Wr,
-              managementUrl: or
+              store: tf,
+              managementUrl: If
             }
           }))
-        }(await (0, DW.k)((0, pW.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (rr) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", rr), null
+        }(await (0, rt.j)((0, Tt.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (ff) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", ff), null
       }
     }
-    var FW = or(4393),
-      aW = or(128),
-      CW = or(2585),
-      AW = or(1928),
-      fW = or(1383),
-      wW = or(4141),
-      OW = or(4410);
+    var Bt = If(4374),
+      Qt = If(125),
+      Yt = If(2674),
+      At = If(1987),
+      St = If(1431),
+      Vt = If(4158),
+      jt = If(4393);
 
-    function kW(rr, Wr, or) {
-      const mr = Yr.s[(0, Yr.n)(Yr.s, Wr)],
-        xr = void 0 === mr ? void 0 : (0, aW.d)(rr.entitlements, mr.entitlementId);
-      return void 0 === xr || null === xr.expiresAt || (0, UW.g)(xr) <= or ? null : xr.willRenew && null === xr.billingIssueDetectedAt ? {
+    function Rt(ff, tf, If) {
+      const bf = gf.l[(0, gf.h)(gf.l, tf)],
+        ef = void 0 === bf ? void 0 : (0, Qt.c)(ff.entitlements, bf.entitlementId);
+      return void 0 === ef || null === ef.expiresAt || (0, Ut.d)(ef) <= If ? null : ef.willRenew && null === ef.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(xr.expiresAt, or)
+        at: Math.max(ef.expiresAt, If)
       } : {
         renews: !1,
-        at: (0, UW.g)(xr)
+        at: (0, Ut.d)(ef)
       }
     }
-    var hW = or(4362);
-    const cW = {
+    var Pt = If(4353);
+    const yt = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function bW() {
-      (0, CW.h)({
+    function mt() {
+      (0, Yt.i)({
         titleKey: "payments:logInToManageSubscription"
       })
     }
-    async function GW() {
+    async function ht() {
       try {
-        var rr;
+        var ff;
         const {
-          offering: Wr
-        } = await (0, pW.getBillingClient)().getOfferings((0, sr.q)(Yr.f.id).placementId);
-        return null !== (rr = null === Wr || void 0 === Wr ? void 0 : Wr.packages.find(hW.isPricedPackage)) && void 0 !== rr ? rr : null
-      } catch (Wr) {
-        return console.warn("Billing: loading the rank plan's price failed:", Wr), null
+          offering: tf
+        } = await (0, Tt.getBillingClient)().getOfferings((0, pf.r)(gf.e.id).placementId);
+        return null !== (ff = null === tf || void 0 === tf ? void 0 : tf.packages.find(Pt.isPricedPackage)) && void 0 !== ff ? ff : null
+      } catch (tf) {
+        return console.warn("Billing: loading the rank plan's price failed:", tf), null
       }
     }
 
-    function tW(rr) {
+    function vt(ff) {
       const {
-        userContext: Wr
-      } = (0, Dr.d)(), {
-        superRankInfo: or
-      } = Wr, xr = (0, NW.usePurchasesAllowed)(), Vr = (0, Tr.Ic)(or), Zr = rr && xr && (Vr || Wr.ranksMayChange), [dr, Rr] = (0, mr.useState)(null), [gr, Xr] = (0, mr.useState)(!1), [nr, Sr] = (0, mr.useState)(!1), [Er, Br] = (0, mr.useState)(null);
-      (0, mr.useEffect)((() => {
-        if (!Zr) return;
-        let rr = !1;
-        const or = () => {
-          Promise.all([(0, pW.getBillingClient)().getSubscriptions(), GW()]).then((or => {
-            let [mr, xr] = or;
-            rr || (Rr({
-              for: Wr,
-              answer: mr,
-              pkg: xr
-            }), Xr(!1))
-          }), (Wr => {
-            console.error("Billing: loading the player's subscriptions failed:", Wr), rr || Xr(!0)
+        userContext: tf
+      } = (0, Uf.c)(), {
+        superRankInfo: If
+      } = tf, ef = (0, wt.usePurchasesAllowed)(), Lf = (0, qf.Ec)(If), nf = ff && ef && (Lf || tf.ranksMayChange), [Ef, af] = (0, bf.useState)(null), [df, sf] = (0, bf.useState)(!1), [Df, zf] = (0, bf.useState)(!1), [uf, Xf] = (0, bf.useState)(null);
+      (0, bf.useEffect)((() => {
+        if (!nf) return;
+        let ff = !1;
+        const If = () => {
+          Promise.all([(0, Tt.getBillingClient)().getSubscriptions(), ht()]).then((If => {
+            let [bf, ef] = If;
+            ff || (af({
+              for: tf,
+              answer: bf,
+              pkg: ef
+            }), sf(!1))
+          }), (tf => {
+            console.error("Billing: loading the player's subscriptions failed:", tf), ff || sf(!0)
           }))
         };
-        or();
-        const mr = AW.e.addRefetchListener("billing", or);
+        If();
+        const bf = At.c.addRefetchListener("billing", If);
         return () => {
-          rr = !0, mr()
+          ff = !0, bf()
         }
-      }), [Zr, Wr]);
-      const Nr = Zr && Vr && null !== dr && dr.for === Wr ? function(rr, Wr, or, mr) {
-        var xr;
+      }), [nf, tf]);
+      const of = nf && Lf && null !== Ef && Ef.for === tf ? function(ff, tf, If, bf) {
+        var ef;
         const {
-          customerInfo: Vr,
-          actions: Zr
-        } = rr, dr = Yr.s[(0, Yr.n)(Yr.s, Wr)], Rr = void 0 === dr ? void 0 : (0, aW.d)(Vr.entitlements, dr.entitlementId), gr = kW(Vr, Wr, mr);
-        if (void 0 === Rr || null === gr) return null;
-        const Xr = Object.entries(Vr.subscriptions).find((rr => {
-          let [, Wr] = rr;
-          return Wr.productId === Rr.productId && Wr.store === Rr.store && !(0, UW.m)(Wr.status)
+          customerInfo: Lf,
+          actions: nf
+        } = ff, Ef = gf.l[(0, gf.h)(gf.l, tf)], af = void 0 === Ef ? void 0 : (0, Qt.c)(Lf.entitlements, Ef.entitlementId), df = Rt(Lf, tf, bf);
+        if (void 0 === af || null === df) return null;
+        const sf = Object.entries(Lf.subscriptions).find((ff => {
+          let [, tf] = ff;
+          return tf.productId === af.productId && tf.store === af.store && !(0, Ut.g)(tf.status)
         }));
-        if (void 0 === Xr) return null;
-        const [nr, Sr] = Xr, Er = (0, NW.getBillingStore)(), Br = (null === or || void 0 === or ? void 0 : or.productId) === Sr.productId && Sr.store === Er;
+        if (void 0 === sf) return null;
+        const [Df, zf] = sf, uf = (0, wt.getBillingStore)(), Xf = (null === If || void 0 === If ? void 0 : If.productId) === zf.productId && zf.store === uf;
         return {
-          key: nr,
-          tierId: Wr,
-          info: Sr,
-          actions: null !== (xr = (0, aW.d)(Zr, nr)) && void 0 !== xr ? xr : cW,
-          date: gr,
-          pkg: Br ? or : null,
-          storePage: lW(Sr, Er)
+          key: Df,
+          tierId: tf,
+          info: zf,
+          actions: null !== (ef = (0, Qt.c)(nf, Df)) && void 0 !== ef ? ef : yt,
+          date: df,
+          pkg: Xf ? If : null,
+          storePage: Kt(zf, uf)
         }
-      }(dr.answer, or.tier, dr.pkg, Date.now()) : null;
+      }(Ef.answer, If.tier, Ef.pkg, Date.now()) : null;
 
-      function Ur() {
-        return !(0, NW.sessionActsForAccount)(Wr) && (bW(), !0)
+      function Cf() {
+        return !(0, wt.sessionActsForAccount)(tf) && (mt(), !0)
       }
 
-      function zr(rr) {
-        rr instanceof FW.c && "loginRequired" === rr.code ? bW() : Br(function(rr) {
-          return rr instanceof FW.c && "storeUnavailable" === rr.code ? (console.warn("Billing: the store didn't take a subscription change:", rr), "store:subscriptionStoreUnavailable") : rr instanceof FW.c && "subscriptionActionUnavailable" === rr.code ? (console.warn("Billing: a subscription action billing no longer offers:", rr), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", rr), "store:subscriptionChangeFailed")
-        }(rr))
+      function wf(ff) {
+        ff instanceof Bt.b && "loginRequired" === ff.code ? mt() : Xf(function(ff) {
+          return ff instanceof Bt.b && "storeUnavailable" === ff.code ? (console.warn("Billing: the store didn't take a subscription change:", ff), "store:subscriptionStoreUnavailable") : ff instanceof Bt.b && "subscriptionActionUnavailable" === ff.code ? (console.warn("Billing: a subscription action billing no longer offers:", ff), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", ff), "store:subscriptionChangeFailed")
+        }(ff))
       }
       return {
-        subscription: Nr,
-        loadFailed: Zr && Vr && gr,
-        busy: nr,
-        errorKey: Er,
-        change: async function(rr, or) {
-          if (null === Nr || nr || Ur()) return;
-          if (void 0 !== or && !await or()) return;
-          Sr(!0), Br(null);
-          const mr = (0, pW.getBillingClient)();
+        subscription: of,
+        loadFailed: nf && Lf && df,
+        busy: Df,
+        errorKey: uf,
+        change: async function(ff, If) {
+          if (null === of || Df || Cf()) return;
+          if (void 0 !== If && !await If()) return;
+          zf(!0), Xf(null);
+          const bf = (0, Tt.getBillingClient)();
           try {
-            const or = await ("cancel" === rr ? mr.cancelSubscription(Nr.key) : mr.resumeSubscription(Nr.key));
-            Rr({
-              for: Wr,
-              answer: or,
-              pkg: Nr.pkg
-            }), (0, OW.c)()
-          } catch (xr) {
-            zr(xr)
+            const If = await ("cancel" === ff ? bf.cancelSubscription(of.key) : bf.resumeSubscription(of.key));
+            af({
+              for: tf,
+              answer: If,
+              pkg: of.pkg
+            }), (0, jt.f)()
+          } catch (ef) {
+            wf(ef)
           } finally {
-            Sr(!1)
+            zf(!1)
           }
         },
         openManagePage: async function() {
-          if (null === Nr || nr || Ur()) return;
-          const rr = (0, cr.isDiscordClient)() ? null : window.open("", "_blank");
-          Sr(!0), Br(null);
+          if (null === of || Df || Cf()) return;
+          const ff = (0, Rf.isDiscordClient)() ? null : window.open("", "_blank");
+          zf(!0), Xf(null);
           try {
-            const Wr = await (0, pW.getBillingClient)().subscriptionManagementUrl(Nr.key, fW.h.get().getCurrentLanguageCode());
-            null === rr ? await (0, wW.h)(Wr) : (rr.opener = null, rr.location.href = Wr)
-          } catch (Wr) {
-            null === rr || void 0 === rr || rr.close(), zr(Wr)
+            const tf = await (0, Tt.getBillingClient)().subscriptionManagementUrl(of.key, St.f.get().getCurrentLanguageCode());
+            null === ff ? await (0, Vt.g)(tf) : (ff.opener = null, ff.location.href = tf)
+          } catch (tf) {
+            null === ff || void 0 === ff || ff.close(), wf(tf)
           } finally {
-            Sr(!1)
+            zf(!1)
           }
         }
       }
     }
-    var eW = or(4583);
+    var Nt = If(4541);
 
-    function IW(rr, Wr) {
-      return new Date(rr).toLocaleDateString(Wr, {
+    function Gt(ff, tf) {
+      return new Date(ff).toLocaleDateString(tf, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function vW(rr) {
-      var Wr;
+    function Zt(ff) {
+      var tf;
       let {
-        showing: or,
-        className: mr
-      } = rr;
+        showing: If,
+        className: bf
+      } = ff;
       const {
-        t: xr,
-        selectedLanguage: Vr
-      } = (0, Rr.v)(), {
-        subscription: gr,
-        loadFailed: nr,
-        busy: Er,
-        errorKey: Br,
-        change: Nr,
-        openManagePage: Ur
-      } = tW(or);
-      if (nr) return (0, Sr.jsx)("div", {
-        className: Zr()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", mr),
-        children: xr("store:subscriptionLoadFailed")
+        t: ef,
+        selectedLanguage: Lf
+      } = (0, af.B)(), {
+        subscription: df,
+        loadFailed: Df,
+        busy: uf,
+        errorKey: Xf,
+        change: of,
+        openManagePage: Cf
+      } = vt(If);
+      if (Df) return (0, zf.jsx)("div", {
+        className: nf()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", bf),
+        children: ef("store:subscriptionLoadFailed")
       });
-      if (null === gr) return null;
+      if (null === df) return null;
       const {
-        date: zr,
-        info: Dr,
-        actions: pr,
-        pkg: Kr,
-        storePage: Lr
-      } = gr, lr = zr.renews ? "store:renewsOn" : "store:endsOn", Qr = IW(zr.at, (0, Rr.l)(Vr.code, lr)), Fr = xr((0, sr.q)(gr.tierId).nameKey), ar = null !== Dr.billingIssueDetectedAt, Cr = null === Lr ? null : xr("store:manageInStore", {
-        store: KW[Lr.store]
-      }), Ar = null !== (Wr = null === Lr || void 0 === Lr ? void 0 : Lr.url) && void 0 !== Wr ? Wr : null;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("RankSubscriptionManage", mr),
-        children: [(0, Sr.jsxs)("div", {
+        date: wf,
+        info: Uf,
+        actions: Jf,
+        pkg: rf,
+        storePage: Tf
+      } = df, Of = wf.renews ? "store:renewsOn" : "store:endsOn", kf = Gt(wf.at, (0, af.q)(Lf.code, Of)), Kf = ef((0, pf.r)(df.tierId).nameKey), lf = null !== Uf.billingIssueDetectedAt, Bf = null === Tf ? null : ef("store:manageInStore", {
+        store: Ot[Tf.store]
+      }), Qf = null !== (tf = null === Tf || void 0 === Tf ? void 0 : Tf.url) && void 0 !== tf ? tf : null;
+      return (0, zf.jsxs)("div", {
+        className: nf()("RankSubscriptionManage", bf),
+        children: [(0, zf.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [xr(lr, {
-            date: Qr
-          }), zr.renews && null !== Kr && (0, NW.subscriptionsSold)() && (0, Sr.jsxs)(Sr.Fragment, {
-            children: [" \xb7 ", xr("store:pricePerMonth", {
-              price: (0, eW.f)(Kr)
+          children: [ef(Of, {
+            date: kf
+          }), wf.renews && null !== rf && (0, wt.subscriptionsSold)() && (0, zf.jsxs)(zf.Fragment, {
+            children: [" \xb7 ", ef("store:pricePerMonth", {
+              price: (0, Nt.g)(rf)
             })]
           })]
-        }), ar && (0, Sr.jsxs)("div", {
+        }), lf && (0, zf.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, Sr.jsx)(dr.e, {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "triangle-exclamation"
-          }), " ", xr("store:paymentFailing", {
-            rank: Fr
+          }), " ", ef("store:paymentFailing", {
+            rank: Kf
           })]
-        }), null !== Cr && null === Ar && (0, Sr.jsx)("div", {
+        }), null !== Bf && null === Qf && (0, zf.jsx)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: Cr
-        }), (0, Sr.jsxs)("div", {
+          children: Bf
+        }), (0, zf.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [null !== Ar && (0, Sr.jsx)(Xr.g, {
+          children: [null !== Qf && (0, zf.jsx)(sf.k, {
             onClick: () => {
-              (0, wW.h)(Ar).catch((() => {}))
+              (0, Vt.g)(Qf).catch((() => {}))
             },
-            children: Cr
-          }), pr.manage && (0, Sr.jsx)(Xr.g, {
-            disabled: Er,
+            children: Bf
+          }), Jf.manage && (0, zf.jsx)(sf.k, {
+            disabled: uf,
             onClick: () => {
-              Ur()
+              Cf()
             },
-            children: xr(ar ? "store:updatePayment" : "payments:manageSubscription")
-          }), pr.resume && (0, Sr.jsx)(Xr.e, {
-            loading: Er,
+            children: ef(lf ? "store:updatePayment" : "payments:manageSubscription")
+          }), Jf.resume && (0, zf.jsx)(sf.i, {
+            loading: uf,
             onClick: () => {
-              Nr("resume")
+              of("resume")
             },
-            children: xr("store:resumeSubscription")
-          }), pr.cancel && (0, Sr.jsx)(Xr.T, {
-            loading: Er,
+            children: ef("store:resumeSubscription")
+          }), Jf.cancel && (0, zf.jsx)(sf.V, {
+            loading: uf,
             onClick: () => {
-              Nr("cancel", (() => async function(rr, Wr, or) {
-                const mr = Date.now() >= rr.info.currentPeriodEnd;
-                return !0 === await WW.NotificationProvider.showPromptPopup({
+              of("cancel", (() => async function(ff, tf, If) {
+                const bf = Date.now() >= ff.info.currentPeriodEnd;
+                return !0 === await bt.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: mr ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: bf ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: Wr
+                      rank: tf
                     },
                     subtitle: {
-                      rank: Wr,
-                      date: or
+                      rank: tf,
+                      date: If
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -709,186 +709,186 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              }(gr, Fr, IW(Dr.currentPeriodEnd, (0, Rr.l)(Vr.code, "store:cancelKeepsUntil")))))
+              }(df, Kf, Gt(Uf.currentPeriodEnd, (0, af.q)(Lf.code, "store:cancelKeepsUntil")))))
             },
-            children: xr("store:cancelSubscription")
+            children: ef("store:cancelSubscription")
           })]
-        }), null !== Br && (0, Sr.jsx)("div", {
+        }), null !== Xf && (0, zf.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: xr(Br)
+          children: ef(Xf)
         })]
       })
     }
-    var MW = or(2865),
-      JW = or(4312),
-      qW = or(4282);
+    var xt = If(2939),
+      it = If(4316),
+      Mt = If(4300);
 
-    function HW(rr) {
+    function Wt(ff) {
       const {
-        t: Wr,
-        selectedLanguage: or
-      } = (0, Rr.v)(), {
-        userContext: xr
-      } = (0, Dr.d)(), {
-        superRankInfo: Vr
-      } = xr, Zr = (0, NW.usePurchasesAllowed)(), dr = rr && ((0, Tr.Ic)(Vr) || xr.ranksMayChange) && Zr, {
-        accountId: gr,
-        data: Xr
-      } = (0, qW.h)(OW.b, dr);
-      if ((0, mr.useEffect)((() => {
-          if (dr) return OW.b.watchAccount(), AW.e.addRefetchListener("billing", ((rr, Wr) => {
-            "reconnected" === rr ? OW.b.refreshAfterReconnect(Wr) : OW.b.refresh()
+        t: tf,
+        selectedLanguage: If
+      } = (0, af.B)(), {
+        userContext: ef
+      } = (0, Uf.c)(), {
+        superRankInfo: Lf
+      } = ef, nf = (0, wt.usePurchasesAllowed)(), Ef = ff && ((0, qf.Ec)(Lf) || ef.ranksMayChange) && nf, {
+        accountId: df,
+        data: sf
+      } = (0, Mt.h)(jt.d, Ef);
+      if ((0, bf.useEffect)((() => {
+          if (Ef) return jt.d.watchAccount(), At.c.addRefetchListener("billing", ((ff, tf) => {
+            "reconnected" === ff ? jt.d.refreshAfterReconnect(tf) : jt.d.refresh()
           }))
-        }), [dr]), !dr || !(0, Tr.Ic)(Vr) || null === Xr || gr !== xr.whamm) return null;
-      const nr = kW(Xr, Vr.tier, Date.now());
-      if (null === nr) return null;
-      const Sr = nr.renews ? "store:renewsOn" : "store:endsOn",
-        Er = (0, Rr.d)(or.code, Sr, nr.at, {
+        }), [Ef]), !Ef || !(0, qf.Ec)(Lf) || null === sf || df !== ef.whamm) return null;
+      const Df = Rt(sf, Lf.tier, Date.now());
+      if (null === Df) return null;
+      const zf = Df.renews ? "store:renewsOn" : "store:endsOn",
+        uf = (0, af.e)(If.code, zf, Df.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        Br = (0, NW.getBillingStore)(),
-        Nr = null !== Br && (0, UW.i)(Br) ? function(rr, Wr) {
-          const or = Object.values(rr.subscriptions).find((rr => rr.store === Wr && !(0, UW.m)(rr.status)));
-          return void 0 === or ? null : LW(Wr, or.managementUrl)
-        }(Xr, Br) : null;
+        Xf = (0, wt.getBillingStore)(),
+        of = null !== Xf && (0, Ut.e)(Xf) ? function(ff, tf) {
+          const If = Object.values(ff.subscriptions).find((ff => ff.store === tf && !(0, Ut.g)(ff.status)));
+          return void 0 === If ? null : kt(tf, If.managementUrl)
+        }(sf, Xf) : null;
       return {
-        text: Wr(Sr, {
-          date: Er
+        text: tf(zf, {
+          date: uf
         }),
-        manageUrl: Nr
+        manageUrl: of
       }
     }
-    var uW = or(4741),
-      TW = or(4796);
+    var qt = If(4705),
+      gt = If(4761);
 
-    function YW(rr) {
+    function pt(ff) {
       let {
-        subscribable: Wr,
-        days: or,
-        price: xr,
-        buying: Vr,
-        onBuyDays: Zr
-      } = rr;
+        subscribable: tf,
+        days: If,
+        price: ef,
+        buying: Lf,
+        onBuyDays: nf
+      } = ff;
       const {
-        t: dr
-      } = (0, Rr.v)(), [gr, nr] = (0, mr.useState)(NW.subscriptionsSold), Er = Wr && gr;
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [Wr && (0, Sr.jsx)("div", {
+        t: Ef
+      } = (0, af.B)(), [df, Df] = (0, bf.useState)(wt.subscriptionsSold), uf = tf && df;
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [tf && (0, zf.jsx)("div", {
           className: "AccountSettingsSuperRankSubscribe",
-          children: (0, Sr.jsx)(TW.b, {
-            onOfferedChange: nr,
+          children: (0, zf.jsx)(gt.c, {
+            onOfferedChange: Df,
             source: "accountSettings"
           })
-        }), Er && (0, Sr.jsx)(uW.d, {
-          days: or,
-          price: xr,
-          disabled: Vr,
-          onClick: Zr
-        }), !Er && (0, Sr.jsxs)(Xr.n, {
+        }), uf && (0, zf.jsx)(qt.d, {
+          days: If,
+          price: ef,
+          disabled: Lf,
+          onClick: nf
+        }), !uf && (0, zf.jsxs)(sf.q, {
           className: "AccountSettingsSuperRankProlong",
-          loading: Vr,
-          onClick: Zr,
-          children: [(0, Sr.jsx)(sr.k, {}), dr("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-            days: or,
-            price: xr
+          loading: Lf,
+          onClick: nf,
+          children: [(0, zf.jsx)(pf.k, {}), Ef("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+            days: If,
+            price: ef
           })]
         })]
       })
     }
-    var sW = or(37228),
-      yW = or(1776),
-      iW = or(5093),
-      PW = or(3888);
+    var Ft = If(37236),
+      Ht = If(1799),
+      fI = If(5063),
+      tI = If(3917);
 
-    function jW(rr) {
+    function II(ff) {
       let {
-        showing: Wr
-      } = rr;
+        showing: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), {
-        data: mr,
-        failed: xr
-      } = (0, qW.h)(iW.f, Wr);
-      return 0 === (null === mr || void 0 === mr ? void 0 : mr.length) || null === mr && !xr ? null : (0, Sr.jsxs)("div", {
+        t: If
+      } = (0, af.B)(), {
+        data: bf,
+        failed: ef
+      } = (0, Mt.h)(fI.g, tf);
+      return 0 === (null === bf || void 0 === bf ? void 0 : bf.length) || null === bf && !ef ? null : (0, zf.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: or("paymentHistory:title")
-        }), null === mr && xr && (0, Sr.jsx)("div", {
+          children: If("paymentHistory:title")
+        }), null === bf && ef && (0, zf.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: or("paymentHistory:loadFailed")
-        }), null !== mr && (0, Sr.jsx)("ul", {
+          children: If("paymentHistory:loadFailed")
+        }), null !== bf && (0, zf.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: mr.map((rr => (0, Sr.jsxs)("li", {
+          children: bf.map((ff => (0, zf.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, Sr.jsx)(PW.e, {
-              entry: rr
-            }), (0, Sr.jsxs)("div", {
+            children: [(0, zf.jsx)(tI.b, {
+              entry: ff
+            }), (0, zf.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, Sr.jsx)("div", {
-                children: (0, PW.k)(or, rr)
-              }), (0, Sr.jsxs)("div", {
+              children: [(0, zf.jsx)("div", {
+                children: (0, tI.g)(If, ff)
+              }), (0, zf.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(rr.at).toLocaleDateString(), "number" === typeof rr.orderId && ` \xb7 ${or("paymentHistory:order",{orderId:rr.orderId})}`]
+                children: [new Date(ff.at).toLocaleDateString(), "number" === typeof ff.orderId && ` \xb7 ${If("paymentHistory:order",{orderId:ff.orderId})}`]
               })]
             })]
-          }, (0, iW.e)(rr))))
+          }, (0, fI.c)(ff))))
         })]
       })
     }
-    var ro = or(4801),
-      Wo = or(1374),
-      oo = or(1343),
-      mo = or(1574),
-      xo = or(412),
-      Vo = or(4102);
-    const Zo = {
+    var bI = If(4770),
+      eI = If(1425),
+      LI = If(1387),
+      nI = If(1622),
+      EI = If(440),
+      aI = If(4116);
+    const dI = {
       appStore: {
-        name: KW.appStore,
-        ...xo.Pb.appStore
+        name: Ot.appStore,
+        ...EI.gc.appStore
       },
       googlePlay: {
-        name: KW.googlePlay,
-        ...xo.Pb.googlePlay
+        name: Ot.googlePlay,
+        ...EI.gc.googlePlay
       },
       discord: {
-        name: KW.discord,
-        ...xo.Pb.discord
+        name: Ot.discord,
+        ...EI.gc.discord
       }
     };
 
-    function Ro(rr) {
+    function cI(ff) {
       let {
-        warning: Wr,
-        subscriptions: or
-      } = rr;
+        warning: tf,
+        subscriptions: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return null !== or && 0 === or.length ? (0, Sr.jsx)(Sr.Fragment, {
-        children: mr(Wr)
-      }) : (0, Sr.jsxs)("div", {
+        t: bf
+      } = (0, af.B)();
+      return null !== If && 0 === If.length ? (0, zf.jsx)(zf.Fragment, {
+        children: bf(tf)
+      }) : (0, zf.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [mr(Wr), null === or && (0, Sr.jsx)("div", {
+        children: [bf(tf), null === If && (0, zf.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: mr("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== or && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)("div", {
+          children: bf("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== If && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: mr("auth:deleteAccountStoreSubscriptions")
-          }), (0, Sr.jsx)(Vo.c, {
+            children: bf("auth:deleteAccountStoreSubscriptions")
+          }), (0, zf.jsx)(aI.e, {
             className: "DeleteAccountSubtitleLinks",
-            links: or.map((rr => {
+            links: If.map((ff => {
               let {
-                store: Wr,
-                managementUrl: or
-              } = rr;
+                store: tf,
+                managementUrl: If
+              } = ff;
               return {
-                ...Zo[Wr],
-                url: or
+                ...dI[tf],
+                url: If
               }
             }))
           })]
@@ -896,845 +896,845 @@ export const modules = {
       })
     }
 
-    function go(rr) {
+    function sI(ff) {
       let {
-        deletion: Wr
-      } = rr;
+        deletion: tf
+      } = ff;
       const {
-        t: or,
-        selectedLanguage: mr
-      } = (0, Rr.v)(), xr = rr => null === rr ? "" : (0, Rr.d)(mr.code, Wr.message, rr, {
+        t: If,
+        selectedLanguage: bf
+      } = (0, af.B)(), ef = ff => null === ff ? "" : (0, af.e)(bf.code, tf.message, ff, {
         dateStyle: "medium"
       });
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [or(Wr.message, {
-          date: xr(Wr.erasesAt),
-          until: xr(Wr.keptUntil),
-          reviewDate: xr(Wr.reviewAt)
-        }), (0, Sr.jsx)("div", {
+        children: [If(tf.message, {
+          date: ef(tf.erasesAt),
+          until: ef(tf.keptUntil),
+          reviewDate: ef(tf.reviewAt)
+        }), (0, zf.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: or("auth:accountDeletionFooter")
+          children: If("auth:accountDeletionFooter")
         })]
       })
     }
-    var Xo = or(6486);
+    var DI = If(6504);
 
-    function no(rr) {
+    function zI(ff) {
       let {
-        showing: Wr
-      } = rr;
+        showing: tf
+      } = ff;
       const {
-        userContext: or,
-        isUserContextUpdating: xr
-      } = (0, Dr.d)(), {
-        t: Vr
-      } = (0, Rr.v)(), [Zr, dr] = (0, mr.useState)(!1), [gr, nr] = (0, mr.useState)(null), [Er, Br] = (0, mr.useState)(null), Nr = (0, mr.useRef)(Wr);
-      (0, mr.useEffect)((() => (Nr.current = Wr, () => {
-        Nr.current = !1
-      })), [Wr]);
-      const Ur = xr || Zr,
-        zr = Zr || xr && (null === Er || void 0 === Er ? void 0 : Er.account) === or.whamm;
-      return (0, Sr.jsxs)("div", {
+        userContext: If,
+        isUserContextUpdating: ef
+      } = (0, Uf.c)(), {
+        t: Lf
+      } = (0, af.B)(), [nf, Ef] = (0, bf.useState)(!1), [df, Df] = (0, bf.useState)(null), [uf, Xf] = (0, bf.useState)(null), of = (0, bf.useRef)(tf);
+      (0, bf.useEffect)((() => (of.current = tf, () => {
+        of.current = !1
+      })), [tf]);
+      const Cf = ef || nf,
+        wf = nf || ef && (null === uf || void 0 === uf ? void 0 : uf.account) === If.whamm;
+      return (0, zf.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, Sr.jsxs)(Xr.T, {
+        children: [(0, zf.jsxs)(sf.V, {
           onClick: async function() {
-            if (!Zr) {
-              dr(!0);
+            if (!nf) {
+              Ef(!0);
               try {
-                const rr = await async function() {
-                  const [rr, Wr] = await Promise.all([QW(), Eo(or)]);
-                  if (!Nr.current) return Wo.b.ok();
-                  const mr = (0, Mr.d)(or.getPlayerName(), !lr.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await WW.NotificationProvider.showPromptPopup({
+                const ff = await async function() {
+                  const [ff, tf] = await Promise.all([lt(), XI(If)]);
+                  if (!of.current) return eI.b.ok();
+                  const bf = (0, Gf.c)(If.getPlayerName(), !Of.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await bt.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: mr
+                          playerName: bf
                         }
                       },
-                      subtitle: (0, Sr.jsx)(Ro, {
-                        warning: So(or.hasLogin(), Wr),
-                        subscriptions: rr
+                      subtitle: (0, zf.jsx)(cI, {
+                        warning: uI(If.hasLogin(), tf),
+                        subscriptions: ff
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: Wr ? Vr("auth:deleteAccountTypedConfirm", {
-                        playerName: mr
+                      typedConfirm: tf ? Lf("auth:deleteAccountTypedConfirm", {
+                        playerName: bf
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return Wo.b.ok();
-                  const xr = await (0, br.postJsonWithMetricsCookiesAndJsonResponse)(`${oo.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: wr.d.get("gameState")
+                    }).getResult()) return eI.b.ok();
+                  const ef = await (0, Pf.postJsonWithMetricsCookiesAndJsonResponse)(`${LI.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: Af.c.get("gameState")
                   }, {
                     retries: 3
-                  }, or.getMetricsCookies());
-                  if (xr.error) return Wo.b.error(xr.error);
+                  }, If.getMetricsCookies());
+                  if (ef.error) return eI.b.error(ef.error);
                   const {
-                    deletion: Zr
-                  } = xr;
-                  await WW.NotificationProvider.showAlertPopup({
+                    deletion: nf
+                  } = ef;
+                  await bt.NotificationProvider.showAlertPopup({
                     title: "auth:accountDeletionTitle",
-                    subtitle: (0, Sr.jsx)(go, {
-                      deletion: Zr
+                    subtitle: (0, zf.jsx)(sI, {
+                      deletion: nf
                     }),
                     confirmText: "general:ok"
-                  }).getResult(), (0, cr.isDiscordClient)() && (await mo.bloxdSdkManager.discordActivity()).exit("User deleted their account");
-                  return Xo.b.stopRecordingHere("the player deleted their account", {
+                  }).getResult(), (0, Rf.isDiscordClient)() && (await nI.bloxdSdkManager.discordActivity()).exit("User deleted their account");
+                  return DI.d.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), Br({
-                    account: or.whamm
-                  }), (0, Gr.e)(or.whamm, {
+                  }), Xf({
+                    account: If.whamm
+                  }), (0, yf.d)(If.whamm, {
                     keepStoredGuest: !0
-                  }), Wo.b.ok()
-                }(), Wr = rr.isError() ? rr.asError().message : null;
-                nr(Wr)
-              } catch (rr) {
-                console.error("Failed to delete account:", rr), nr(Vr("auth:genericDeleteAccountError"))
+                  }), eI.b.ok()
+                }(), tf = ff.isError() ? ff.asError().message : null;
+                Df(tf)
+              } catch (ff) {
+                console.error("Failed to delete account:", ff), Df(Lf("auth:genericDeleteAccountError"))
               }
-              dr(!1)
+              Ef(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: Ur,
-          children: [zr && (0, Sr.jsx)("div", {
+          disabled: Cf,
+          children: [wf && (0, zf.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, Sr.jsx)(Ar.d, {})
-          }), Vr("auth:deleteAccount")]
-        }), gr && (0, Sr.jsx)("div", {
+            children: (0, zf.jsx)(Qf.d, {})
+          }), Lf("auth:deleteAccount")]
+        }), df && (0, zf.jsx)("div", {
           className: "DeleteAccountError",
-          children: gr
+          children: df
         })]
       })
     }
 
-    function So(rr, Wr) {
-      return (0, cr.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : rr ? "auth:deleteAccountLossWarning" : Wr ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function uI(ff, tf) {
+      return (0, Rf.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : ff ? "auth:deleteAccountLossWarning" : tf ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function Eo(rr) {
+    async function XI(ff) {
       try {
         const {
-          accountCreatedAt: Wr
-        } = await (0, DW.k)(ur.e.getPlayerProfile(rr, {
-          lowerCaseName: rr.getPlayerName().toLowerCase()
+          accountCreatedAt: tf
+        } = await (0, rt.j)(Wf.d.getPlayerProfile(ff, {
+          lowerCaseName: ff.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== Wr && Date.now() - Wr >= 7 * Tr.i
-      } catch (Wr) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", Wr), !0
+        return null !== tf && Date.now() - tf >= 7 * qf.j
+      } catch (tf) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", tf), !0
       }
     }
-    var Bo = or(4912),
-      No = or(5933),
-      Uo = or(5928);
+    var oI = If(4862),
+      CI = If(5921),
+      wI = If(5917);
 
-    function zo(rr) {
+    function UI(ff) {
       let {
-        showing: Wr
-      } = rr;
+        showing: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), {
-        data: mr,
-        failed: xr
-      } = (0, qW.h)(Bo.b, Wr), Vr = null === mr ? null : (0, Bo.d)(mr);
-      return (0, Sr.jsxs)("div", {
+        t: If
+      } = (0, af.B)(), {
+        data: bf,
+        failed: ef
+      } = (0, Mt.h)(oI.c, tf), Lf = null === bf ? null : (0, oI.g)(bf);
+      return (0, zf.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: or("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === Vr && !xr && (0, Sr.jsx)(Ar.d, {}), null === Vr && xr && (0, Sr.jsxs)("div", {
+          children: If("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === Lf && !ef && (0, zf.jsx)(Qf.d, {}), null === Lf && ef && (0, zf.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [or("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, Sr.jsx)(Xr.e, {
+          children: [If("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, zf.jsx)(sf.i, {
             className: "SmallTextLight",
             onClick: () => {
-              Bo.b.refresh()
+              oI.c.refresh()
             },
-            children: or("general:tryAgain")
+            children: If("general:tryAgain")
           })]
-        }), 0 === (null === Vr || void 0 === Vr ? void 0 : Vr.length) && (0, Sr.jsx)("div", {
+        }), 0 === (null === Lf || void 0 === Lf ? void 0 : Lf.length) && (0, zf.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: or("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== Vr && Vr.length > 0 && (0, Sr.jsx)("ul", {
+          children: If("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== Lf && Lf.length > 0 && (0, zf.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: Vr.map((rr => {
+          children: Lf.map((ff => {
             let {
-              name: Wr,
-              exclusion: mr
-            } = rr;
-            const xr = Uo.g[mr];
-            return (0, Sr.jsxs)("li", {
+              name: tf,
+              exclusion: bf
+            } = ff;
+            const ef = wI.f[bf];
+            return (0, zf.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: Wr
-              }), (0, Sr.jsx)(Xr.g, {
+                children: tf
+              }), (0, zf.jsx)(sf.k, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, No.e)(xr, Wr, {
+                  (0, CI.e)(ef, tf, {
                     chatMessage: null
                   })
                 },
-                children: or(Uo.i[xr].text)
+                children: If(wI.h[ef].text)
               })]
-            }, Wr)
+            }, tf)
           }))
         })]
       })
     }
-    const Do = (0, mr.memo)((function(rr) {
-      var Wr, or;
+    const JI = (0, bf.memo)((function(ff) {
+      var tf, If;
       let {
-        showing: xr,
-        inGame: Vr
-      } = rr;
+        showing: ef,
+        inGame: Lf
+      } = ff;
       const {
-        t: gr,
-        selectedLanguage: nr
-      } = (0, Rr.v)(), {
-        hideSocialLocationFrom: Er
-      } = (0, wr.s)(["hideSocialLocationFrom"]), Br = (0, NW.usePurchasesAllowed)(), Nr = (0, ro.i)();
-      (0, BW.i)();
-      const Ur = (0, zr.d)(),
+        t: df,
+        selectedLanguage: Df
+      } = (0, af.B)(), {
+        hideSocialLocationFrom: uf
+      } = (0, Af.m)(["hideSocialLocationFrom"]), Xf = (0, wt.usePurchasesAllowed)(), of = (0, bI.l)();
+      (0, Ct.k)();
+      const Cf = (0, wf.e)(),
         {
-          userContext: pr,
-          isUserContextUpdating: Kr
-        } = (0, Dr.d)(),
-        [Lr, Qr] = (0, mr.useState)(null !== (Wr = pr.getPlayerName()) && void 0 !== Wr ? Wr : ""),
-        [Fr, ar] = (0, mr.useState)(null),
-        Or = (0, Tr.rc)((0, Rr.l)(nr.code, "general:timeLeft"), pr.superRankInfo),
-        kr = null === (or = HW(xr)) || void 0 === or ? void 0 : or.text,
-        jr = Date.now(),
-        rW = (0, yr.g)(jr),
-        WW = (0, sr.y)(jr),
-        oW = (0, yr.d)(jr),
-        mW = (0, sr.q)(rW.id),
+          userContext: Jf,
+          isUserContextUpdating: rf
+        } = (0, Uf.c)(),
+        [Tf, kf] = (0, bf.useState)(null !== (tf = Jf.getPlayerName()) && void 0 !== tf ? tf : ""),
+        [Kf, lf] = (0, bf.useState)(null),
+        Sf = (0, qf.jc)((0, af.q)(Df.code, "general:timeLeft"), Jf.superRankInfo),
+        Vf = null === (If = Wt(ef)) || void 0 === If ? void 0 : If.text,
+        tt = Date.now(),
+        It = (0, Ff.k)(tt),
+        bt = (0, pf.x)(tt),
+        et = (0, Ff.h)(tt),
+        Lt = (0, pf.r)(It.id),
         {
-          purchasing: xW,
-          error: VW,
-          purchase: ZW
-        } = (0, er.d)(Ir.d),
-        gW = oW && (0, Sr.jsxs)(Xr.n, {
+          purchasing: nt,
+          error: Et,
+          purchase: dt
+        } = (0, hf.b)(vf.b),
+        Dt = et && (0, zf.jsxs)(sf.q, {
           className: "AccountSettingsSuperRankProlong",
           onClick: () => {
-            (0, JW.c)({
-              productId: WW.id,
+            (0, it.b)({
+              productId: bt.id,
               start: "ask",
               source: "accountSettings"
             })
           },
-          children: [(0, Sr.jsx)(sr.k, {}), gr(mW.giftKey)]
+          children: [(0, zf.jsx)(pf.k, {}), df(Lt.giftKey)]
         }),
-        UW = (0, sr.o)(pr.getPlayerRanks(), jr),
-        zW = (0, sr.s)(pr.superRankInfo, jr),
-        DW = function() {
-          var rr;
-          return XW(RW.E, (null !== (rr = (0, SW.e)()) && void 0 !== rr ? rr : nW.k).settingsLine)
+        Ut = (0, pf.o)(Jf.getPlayerRanks(), tt),
+        Jt = (0, pf.t)(Jf.superRankInfo, tt),
+        rt = function() {
+          var ff;
+          return zt(st.N, (null !== (ff = (0, Xt.e)()) && void 0 !== ff ? ff : ut.j).settingsLine)
         }(),
-        pW = (0, EW.c)(null !== zW && void 0 !== zW ? zW : jr, "superRankEnds:settingsLine"),
-        KW = rW.id !== Yr.v.id || (0, Tr.Ic)(pr.superRankInfo),
-        LW = KW && !UW && (0, Tr.Ic)(pr.superRankInfo) ? pr.superRankInfo : null,
-        lW = Or ? gr("general:timeLeft", {
-          time: Or
-        }) : !(KW && Br) && kr,
-        [QW, FW] = (0, mr.useState)(!1),
-        [aW, CW] = (0, mr.useState)(!1),
-        AW = (0, mr.useRef)(null),
-        fW = (0, mr.useRef)(null);
-      (0, hr.b)(fW, Vr);
-      const wW = (0, mr.useRef)(null),
-        OW = (0, qr.g)({
+        Tt = (0, ot.c)(null !== Jt && void 0 !== Jt ? Jt : tt, "superRankEnds:settingsLine"),
+        Ot = It.id !== gf.p.id || (0, qf.Ec)(Jf.superRankInfo),
+        kt = Ot && !Ut && (0, qf.Ec)(Jf.superRankInfo) ? Jf.superRankInfo : null,
+        Kt = Sf ? df("general:timeLeft", {
+          time: Sf
+        }) : !(Ot && Xf) && Vf,
+        [lt, Bt] = (0, bf.useState)(!1),
+        [Qt, Yt] = (0, bf.useState)(!1),
+        At = (0, bf.useRef)(null),
+        St = (0, bf.useRef)(null);
+      (0, jf.d)(St, Lf);
+      const Vt = (0, bf.useRef)(null),
+        jt = (0, xf.g)({
           showProgressUpdateMessage: !0,
           enabled: !0
         }),
-        kW = pr !== br.NULL_USER_CONTEXT && !pr.isLoggedIn(),
-        hW = kW && 0 !== (null === OW || void 0 === OW ? void 0 : OW.length),
-        cW = kW && !pr.hasLogin(),
-        [bW, GW] = (0, mr.useState)([]),
-        [tW, eW] = (0, mr.useState)(!1),
-        IW = pr.playerHasRank("youtuber"),
-        qW = (0, mr.useCallback)((() => ur.e.getPlayerProfile(pr, {
-          lowerCaseName: pr.getPlayerName().toLowerCase()
-        }).then((rr => {
-          GW(rr.socialLinks)
-        })).catch((rr => {
-          console.error("Failed to refresh social links", rr)
-        }))), [pr]);
+        Rt = Jf !== Pf.NULL_USER_CONTEXT && !Jf.isLoggedIn(),
+        Pt = Rt && 0 !== (null === jt || void 0 === jt ? void 0 : jt.length),
+        yt = Rt && !Jf.hasLogin(),
+        [mt, ht] = (0, bf.useState)([]),
+        [vt, Nt] = (0, bf.useState)(!1),
+        Gt = Jf.playerHasRank("youtuber"),
+        Mt = (0, bf.useCallback)((() => Wf.d.getPlayerProfile(Jf, {
+          lowerCaseName: Jf.getPlayerName().toLowerCase()
+        }).then((ff => {
+          ht(ff.socialLinks)
+        })).catch((ff => {
+          console.error("Failed to refresh social links", ff)
+        }))), [Jf]);
 
-      function uW(rr) {
-        rr !== Lr && ((0, Mr.q)(rr) ? (rr = (0, Mr.r)(rr), ar(gr("homePage:nameCharacters"))) : ar(null), AW.current && (AW.current.value = rr), Qr(rr))
+      function qt(ff) {
+        ff !== Tf && ((0, Gf.l)(ff) ? (ff = (0, Gf.o)(ff), lf(df("homePage:nameCharacters"))) : lf(null), At.current && (At.current.value = ff), kf(ff))
       }
-      return (0, mr.useEffect)((() => (!0 === xr ? (clearInterval(wW.current), wW.current = setInterval(Ur, 1e3)) : clearInterval(wW.current), () => {
-        clearInterval(wW.current)
-      })), [xr, Ur]), (0, mr.useEffect)((() => {
-        var rr;
-        Qr(null !== (rr = pr.getPlayerName()) && void 0 !== rr ? rr : "")
-      }), [pr]), (0, mr.useEffect)((() => {
-        if (!xr || !IW || Kr) return;
-        let rr = !1;
-        return eW(!0), GW([]), ur.e.getPlayerProfile(pr, {
-          lowerCaseName: pr.getPlayerName().toLowerCase()
-        }).then((Wr => {
-          rr || GW(Wr.socialLinks)
-        })).catch((rr => {
-          console.error("Failed to load social links", rr)
+      return (0, bf.useEffect)((() => (!0 === ef ? (clearInterval(Vt.current), Vt.current = setInterval(Cf, 1e3)) : clearInterval(Vt.current), () => {
+        clearInterval(Vt.current)
+      })), [ef, Cf]), (0, bf.useEffect)((() => {
+        var ff;
+        kf(null !== (ff = Jf.getPlayerName()) && void 0 !== ff ? ff : "")
+      }), [Jf]), (0, bf.useEffect)((() => {
+        if (!ef || !Gt || rf) return;
+        let ff = !1;
+        return Nt(!0), ht([]), Wf.d.getPlayerProfile(Jf, {
+          lowerCaseName: Jf.getPlayerName().toLowerCase()
+        }).then((tf => {
+          ff || ht(tf.socialLinks)
+        })).catch((ff => {
+          console.error("Failed to load social links", ff)
         })).finally((() => {
-          rr || eW(!1)
+          ff || Nt(!1)
         })), () => {
-          rr = !0
+          ff = !0
         }
-      }), [xr, IW, Kr, pr]), (0, Sr.jsxs)("div", {
+      }), [ef, Gt, rf, Jf]), (0, zf.jsxs)("div", {
         className: "SettingsMenuRightInner AccountSettings",
-        children: [Vr && (0, Sr.jsx)("div", {
+        children: [Lf && (0, zf.jsx)("div", {
           className: "AccountSettingsInGameWarning",
-          children: gr("settingsMenu:accountSettingsInGameWarning")
-        }), (0, Sr.jsxs)("div", {
-          ref: fW,
-          className: Zr()("AccountSettingsLockable", {
-            AccountSettingsLocked: Vr
+          children: df("settingsMenu:accountSettingsInGameWarning")
+        }), (0, zf.jsxs)("div", {
+          ref: St,
+          className: nf()("AccountSettingsLockable", {
+            AccountSettingsLocked: Lf
           }),
-          "data-pad-ignore": Vr || void 0,
-          children: [(0, Sr.jsxs)("div", {
+          "data-pad-ignore": Lf || void 0,
+          children: [(0, zf.jsxs)("div", {
             className: "SettingBox SetAccountNameDiv SmallTextLight",
-            children: [(0, Sr.jsxs)("div", {
+            children: [(0, zf.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsNameLabel",
-              children: [gr("homePage:discordNamePopupTitle"), (0, Sr.jsxs)(vr.LinkPreserveSearch, {
+              children: [df("homePage:discordNamePopupTitle"), (0, zf.jsxs)(Nf.LinkPreserveSearch, {
                 className: "AccountSettingsViewProfile",
-                to: (0, Jr.f)({
-                  name: pr.getPlayerName()
+                to: (0, Zf.h)({
+                  name: Jf.getPlayerName()
                 }),
                 onClick: () => {
-                  wr.d.set({
+                  Af.c.set({
                     openEverythingMenuName: null
                   })
                 },
-                children: [(0, Sr.jsx)(dr.e, {
+                children: [(0, zf.jsx)(Ef.b, {
                   name: "arrow-up-right-from-square"
-                }), " ", gr("profileCard:viewProfile")]
+                }), " ", df("profileCard:viewProfile")]
               })]
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "EnterAccNameDivWrapper",
               "data-pad-initial-area": !0,
-              children: [(0, Sr.jsxs)("div", {
+              children: [(0, zf.jsxs)("div", {
                 className: "EnterAccNameInputRow",
-                children: [lr.featureFlags.canChangeName && (0, Sr.jsx)(Cr.e, {
+                children: [Of.featureFlags.canChangeName && (0, zf.jsx)(Bf.d, {
                   className: "EnterName",
-                  placeholderText: gr("homePage:enterName"),
-                  maxLength: Mr.l,
-                  defaultValue: Lr,
-                  onValueChange: rr => {
-                    uW(rr)
+                  placeholderText: df("homePage:enterName"),
+                  maxLength: Gf.h,
+                  defaultValue: Tf,
+                  onValueChange: ff => {
+                    qt(ff)
                   },
-                  forcedText: QW || !lr.featureFlags.canChangeName ? Lr : null,
+                  forcedText: lt || !Of.featureFlags.canChangeName ? Tf : null,
                   blurOnEnter: !0,
-                  domRef: AW
-                }), (0, Sr.jsx)(Xr.e, {
+                  domRef: At
+                }), (0, zf.jsx)(sf.i, {
                   className: "ChooseRandomNameButton",
                   onClick: () => {
-                    uW((0, Mr.h)())
+                    qt((0, Gf.d)())
                   },
-                  children: (0, Sr.jsx)(dr.e, {
+                  children: (0, zf.jsx)(Ef.b, {
                     name: "dice",
                     className: "ChooseRandomNameIcon"
                   })
-                }), !lr.featureFlags.canChangeName && (0, Sr.jsx)("div", {
+                }), !Of.featureFlags.canChangeName && (0, zf.jsx)("div", {
                   className: "EnterName NoInput",
-                  children: (0, Mr.d)(Lr, !lr.featureFlags.canSeeRealPlayerNames)
+                  children: (0, Gf.c)(Tf, !Of.featureFlags.canSeeRealPlayerNames)
                 })]
-              }), (0, Sr.jsx)(Xr.e, {
+              }), (0, zf.jsx)(sf.i, {
                 className: "ChooseNameButton",
-                disabled: QW || Lr === pr.getPlayerName(),
+                disabled: lt || Tf === Jf.getPlayerName(),
                 onClick: () => {
-                  Lr.length < Mr.n ? ar(gr("homePage:changeNameMinLengthError", {
-                    length: Mr.n
-                  })) : Lr.length > Mr.l ? ar(gr("homePage:changeNameMaxLengthError", {
-                    length: Mr.l
-                  })) : (FW(!0), ar(null), (0, tr.h)(pr, Lr).then((rr => {
-                    FW(!1), "taken" === rr.outcome ? ar(gr("homePage:nameTaken")) : "refused" === rr.outcome ? ar(rr.message) : "failed" === rr.outcome && ar(gr((0, tr.g)(rr.failure)))
+                  Tf.length < Gf.j ? lf(df("homePage:changeNameMinLengthError", {
+                    length: Gf.j
+                  })) : Tf.length > Gf.h ? lf(df("homePage:changeNameMaxLengthError", {
+                    length: Gf.h
+                  })) : (Bt(!0), lf(null), (0, mf.h)(Jf, Tf).then((ff => {
+                    Bt(!1), "taken" === ff.outcome ? lf(df("homePage:nameTaken")) : "refused" === ff.outcome ? lf(ff.message) : "failed" === ff.outcome && lf(df((0, mf.f)(ff.failure)))
                   })))
                 },
-                children: gr("general:choose")
+                children: df("general:choose")
               })]
-            }), Fr && (0, Sr.jsx)("div", {
+            }), Kf && (0, zf.jsx)("div", {
               className: "ChooseAccNameError",
-              children: Fr
+              children: Kf
             })]
-          }), (0, Sr.jsx)(fr.b, {
+          }), (0, zf.jsx)(Yf.e, {
             label: (() => {
-              if ((0, Pr.m)(Er)) {
-                const rr = (0, Rr.l)(nr.code, "general:timeLeft"),
-                  Wr = (0, Tr.hb)(rr, Date.now(), Er + Pr.k);
-                return `${gr("settingsMenu:hideSocialLocation")} (${gr("general:timeLeft",{time:Wr})})`
+              if ((0, ft.l)(uf)) {
+                const ff = (0, af.q)(Df.code, "general:timeLeft"),
+                  tf = (0, qf.cb)(ff, Date.now(), uf + ft.j);
+                return `${df("settingsMenu:hideSocialLocation")} (${df("general:timeLeft",{time:tf})})`
               }
-              return gr("settingsMenu:hideSocialLocation")
+              return df("settingsMenu:hideSocialLocation")
             })(),
             onClick: () => {
-              const rr = !(0, Pr.m)(Er);
-              (0, yW.reportAnalyticsClick)({
+              const ff = !(0, ft.l)(uf);
+              (0, Ht.reportAnalyticsClick)({
                 id: "social.hide_location",
-                value: rr ? "on" : "off"
-              }), CW(!0), ur.e.setHideSocialLocation(pr, rr).then((() => {
-                wr.d.set({
-                  hideSocialLocationFrom: rr ? Date.now() : null
+                value: ff ? "on" : "off"
+              }), Yt(!0), Wf.d.setHideSocialLocation(Jf, ff).then((() => {
+                Af.c.set({
+                  hideSocialLocationFrom: ff ? Date.now() : null
                 })
               })).finally((() => {
-                CW(!1)
+                Yt(!1)
               }))
             },
-            checked: (0, Pr.m)(Er),
-            disabled: aW
-          }), IW && (0, Sr.jsxs)("div", {
+            checked: (0, ft.l)(uf),
+            disabled: Qt
+          }), Gt && (0, zf.jsxs)("div", {
             className: "SettingBox AccountSettingsSocialLinks",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: gr("settingsMenu:socialLinks")
-            }), tW && (0, Sr.jsx)(Ar.d, {}), !tW && (0, Sr.jsx)(sW.d, {
-              socialLinks: bW,
+              children: df("settingsMenu:socialLinks")
+            }), vt && (0, zf.jsx)(Qf.d, {}), !vt && (0, zf.jsx)(Ft.e, {
+              socialLinks: mt,
               editable: !0,
-              userContext: pr,
-              onLinksUpdated: qW
+              userContext: Jf,
+              onLinksUpdated: Mt
             })]
-          }), (0, Sr.jsxs)("div", {
+          }), (0, zf.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: gr(hW ? "auth:loginOrSwitchAccount" : "auth:login")
-            }), (0, Sr.jsx)(Hr.d, {
+              children: df(Pt ? "auth:loginOrSwitchAccount" : "auth:login")
+            }), (0, zf.jsx)(Mf.d, {
               showProgressUpdateMessage: !0,
               screenLocksInGame: !0,
               withLostAccountLink: !0
-            }), lr.featureFlags.useLogin && (null !== pr.loggedInInfo || pr.isLoggedIn()) && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [(0, Sr.jsx)("div", {
+            }), Of.featureFlags.useLogin && (null !== Jf.loggedInInfo || Jf.isLoggedIn()) && (0, zf.jsxs)(zf.Fragment, {
+              children: [(0, zf.jsx)("div", {
                 className: "AccountSettingsLoginDivider"
-              }), (0, Sr.jsxs)(Xr.T, {
+              }), (0, zf.jsxs)(sf.V, {
                 onClick: () => {
-                  (0, Gr.e)(pr.whamm)
+                  (0, yf.d)(Jf.whamm)
                 },
                 analyticsClick: {
                   id: "auth.sign_out",
-                  value: pr.type
+                  value: Jf.type
                 },
                 className: "AccountSettingsSignedInButton",
-                children: [(0, Sr.jsx)(dr.e, {
+                children: [(0, zf.jsx)(Ef.b, {
                   name: "right-from-bracket"
-                }), gr("auth:signOut")]
+                }), df("auth:signOut")]
               })]
             })]
-          }), null !== LW && (0, Sr.jsxs)("div", {
+          }), null !== kt && (0, zf.jsxs)("div", {
             className: "SettingBox AccountSettingsSuperRank",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-              children: (0, Sr.jsx)(sr.i, {
-                tierId: LW.tier
+              children: (0, zf.jsx)(pf.g, {
+                tierId: kt.tier
               })
-            }), (0, Sr.jsx)(vW, {
-              showing: xr
+            }), (0, zf.jsx)(Zt, {
+              showing: ef
             })]
-          }), !UW && Br && (0, Sr.jsxs)("div", {
+          }), !Ut && Xf && (0, zf.jsxs)("div", {
             className: "SettingBox AccountSettingsSuperRank",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-              children: (0, Sr.jsx)(sr.i, {
-                tierId: rW.id
+              children: (0, zf.jsx)(pf.g, {
+                tierId: It.id
               })
-            }), null !== zW && (0, Sr.jsx)(ir.c, {
+            }), null !== Jt && (0, zf.jsx)(Hf.d, {
               className: "AccountSettingsSuperRankRetired SmallTextBold",
-              until: zW,
-              timeLeft: DW ? pW : void 0
-            }), (0, Sr.jsxs)("div", {
+              until: Jt,
+              timeLeft: rt ? Tt : void 0
+            }), (0, zf.jsxs)("div", {
               className: "AccountSettingsSuperRankProlongContainer",
-              children: [(0, Sr.jsxs)(Xr.n, {
+              children: [(0, zf.jsxs)(sf.q, {
                 className: "AccountSettingsSuperRankProlong",
                 onClick: () => {
-                  (0, MW.n)({
+                  (0, xt.k)({
                     mode: "self",
                     source: "accountSettings",
                     openItem: "superRank"
                   })
                 },
-                children: [(0, Sr.jsx)(sr.k, {}), gr(null !== zW ? "store:upgradeToHyperRank" : mW.getKey)]
-              }), null !== zW && (0, Sr.jsx)(dW, {
+                children: [(0, zf.jsx)(pf.k, {}), df(null !== Jt ? "store:upgradeToHyperRank" : Lt.getKey)]
+              }), null !== Jt && (0, zf.jsx)(ct, {
                 className: "AccountSettingsSuperRankProlong"
-              }), gW]
-            }), (0, Sr.jsx)(ro.e, {
-              ...Nr
+              }), Dt]
+            }), (0, zf.jsx)(bI.d, {
+              ...of
             })]
-          }), UW && (0, Sr.jsxs)("div", {
+          }), Ut && (0, zf.jsxs)("div", {
             className: "SettingBox AccountSettingsSuperRank",
-            children: [(0, Sr.jsxs)("div", {
+            children: [(0, zf.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-              children: [(0, Sr.jsx)(sr.i, {
-                tierId: rW.id
-              }), lW && (0, Sr.jsxs)("div", {
+              children: [(0, zf.jsx)(pf.g, {
+                tierId: It.id
+              }), Kt && (0, zf.jsxs)("div", {
                 className: "AccountSettingsSuperRankTimeLeft",
-                children: ["(", lW, ")"]
+                children: ["(", Kt, ")"]
               })]
-            }), KW && (0, Sr.jsx)(vW, {
-              showing: xr
-            }), Br && oW && (0, Sr.jsxs)("div", {
+            }), Ot && (0, zf.jsx)(Zt, {
+              showing: ef
+            }), Xf && et && (0, zf.jsxs)("div", {
               className: "AccountSettingsSuperRankProlongContainer",
-              children: [!(0, Tr.Ic)(pr.superRankInfo) && (0, Sr.jsx)(YW, {
-                subscribable: rW.id === Yr.f.id,
-                days: WW.product.days,
-                price: WW.price,
-                buying: xW,
+              children: [!(0, qf.Ec)(Jf.superRankInfo) && (0, zf.jsx)(pt, {
+                subscribable: It.id === gf.e.id,
+                days: bt.product.days,
+                price: bt.price,
+                buying: nt,
                 onBuyDays: () => {
-                  ZW(WW.id, "accountSettings")
+                  dt(bt.id, "accountSettings")
                 }
-              }), gW]
-            }), VW && (0, Sr.jsx)("div", {
+              }), Dt]
+            }), Et && (0, zf.jsx)("div", {
               className: "AccountSettingsSuperRankProlongError SmallTextBold",
-              children: gr(VW)
-            }), (0, Sr.jsx)(ro.e, {
-              ...Nr
+              children: df(Et)
+            }), (0, zf.jsx)(bI.d, {
+              ...of
             })]
-          }), (0, Sr.jsx)(jW, {
-            showing: xr
-          }), lr.featureFlags.useSocialFeatures && (0, Sr.jsx)(zo, {
-            showing: xr
-          }), (0, Sr.jsxs)("div", {
+          }), (0, zf.jsx)(II, {
+            showing: ef
+          }), Of.featureFlags.useSocialFeatures && (0, zf.jsx)(UI, {
+            showing: ef
+          }), (0, zf.jsxs)("div", {
             className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-            children: [(0, Sr.jsxs)("div", {
+            children: [(0, zf.jsxs)("div", {
               className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: gr(po(cW, hW))
-              }), (0, cr.isDiscordClient)() && (0, Sr.jsx)("div", {
+                children: df(rI(yt, Pt))
+              }), (0, Rf.isDiscordClient)() && (0, zf.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: gr("auth:discordActivityKickWarning")
-              }), (0, Sr.jsx)(no, {
-                showing: xr
+                children: df("auth:discordActivityKickWarning")
+              }), (0, zf.jsx)(zI, {
+                showing: ef
               })]
-            }), (0, Sr.jsx)("div", {
+            }), (0, zf.jsx)("div", {
               className: "SettingBox SettingsBoxWarning",
-              children: gr(cW ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
+              children: df(yt ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
             })]
           })]
         })]
       })
     }));
 
-    function po(rr, Wr) {
-      return rr ? Wr ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
+    function rI(ff, tf) {
+      return ff ? tf ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
     }
-    var Ko = or(37237),
-      Lo = or(5452),
-      Qo = or(1718),
-      Fo = or(2376),
-      ao = or(11430),
-      Co = or(37255);
+    var TI = If(37238),
+      OI = If(5414),
+      kI = If(1748),
+      KI = If(2455),
+      lI = If(11406),
+      BI = If(37252);
 
-    function Ao() {
+    function QI() {
       const {
-        t: rr
-      } = (0, Rr.v)();
-      return (0, Fo.j)("localPlayerAlive") ? (0, Sr.jsx)(ao.b, {
+        t: ff
+      } = (0, af.B)();
+      return (0, KI.i)("localPlayerAlive") ? (0, zf.jsx)(lI.b, {
         icon: "camera-alt",
-        title: rr("screenshotMode:title"),
-        sub: rr("screenshotMode:entrySub"),
-        onClick: Co.h
+        title: ff("screenshotMode:title"),
+        sub: ff("screenshotMode:entrySub"),
+        onClick: BI.e
       }) : null
     }
-    var fo = or(37280);
-    const wo = (0, mr.memo)((function(rr) {
+    var YI = If(37265);
+    const AI = (0, bf.memo)((function(ff) {
         let {
-          inGame: Wr
-        } = rr;
+          inGame: tf
+        } = ff;
         const {
-          t: or,
-          selectedLanguage: mr
-        } = (0, Rr.v)(), {
-          clientEscMenuOptions: xr,
-          showDebugOverlay: Vr,
-          isTouchScreen: Zr
-        } = (0, wr.s)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), dr = (0, Kr.n)("hideCoordinates");
-        let gr = "settingsMenu:showCoordinates",
-          Xr = "settingsMenu:showChunkCoordinates";
+          t: If,
+          selectedLanguage: bf
+        } = (0, af.B)(), {
+          clientEscMenuOptions: ef,
+          showDebugOverlay: Lf,
+          isTouchScreen: nf
+        } = (0, Af.m)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), Ef = (0, rf.j)("hideCoordinates");
+        let df = "settingsMenu:showCoordinates",
+          sf = "settingsMenu:showChunkCoordinates";
 
-        function nr(rr) {
-          const Wr = new Intl.DisplayNames([rr], {
+        function Df(ff) {
+          const tf = new Intl.DisplayNames([ff], {
             type: "language"
-          }).of(rr);
-          return Wr.charAt(0).toUpperCase() + Wr.slice(1)
+          }).of(ff);
+          return tf.charAt(0).toUpperCase() + tf.slice(1)
         }
-        return dr && (gr = "settingsMenu:showCoordinatesHidden", Xr = "settingsMenu:showChunkCoordinatesHidden"), (0, Sr.jsxs)("div", {
+        return Ef && (df = "settingsMenu:showCoordinatesHidden", sf = "settingsMenu:showChunkCoordinatesHidden"), (0, zf.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [Wr && lr.featureFlags.canUseInviteLinks && (0, Sr.jsxs)("div", {
+          children: [tf && Of.featureFlags.canUseInviteLinks && (0, zf.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: or("settingsMenu:inviteLink")
-            }), (0, Sr.jsx)(Ko.c, {})]
-          }), (0, Sr.jsxs)("div", {
+              children: If("settingsMenu:inviteLink")
+            }), (0, zf.jsx)(TI.f, {})]
+          }), (0, zf.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: or("settingsMenu:language")
-            }), (0, Sr.jsx)(Lo.e, {
-              options: Object.entries(Rr.g).map((rr => {
-                let [Wr, or] = rr;
+              children: If("settingsMenu:language")
+            }), (0, zf.jsx)(OI.d, {
+              options: Object.entries(af.k).map((ff => {
+                let [tf, If] = ff;
                 return {
-                  label: (0, Sr.jsxs)("div", {
+                  label: (0, zf.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, Sr.jsx)("img", {
-                      src: or.flagImg,
+                    children: [(0, zf.jsx)("img", {
+                      src: If.flagImg,
                       alt: "flag"
-                    }), (0, Sr.jsxs)("span", {
-                      children: [nr(Wr), " ", (0, Sr.jsxs)("span", {
+                    }), (0, zf.jsxs)("span", {
+                      children: [Df(tf), " ", (0, zf.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", Wr, ")"]
+                        children: ["(", tf, ")"]
                       })]
                     })]
                   }),
-                  value: Wr
+                  value: tf
                 }
               })),
-              value: mr.code,
-              onChange: rr => {
-                fW.h.get().setCurrentLanguage(rr.value)
+              value: bf.code,
+              onChange: ff => {
+                St.f.get().setCurrentLanguage(ff.value)
               }
             })]
-          }), Wr && Zr && (0, fo.d)() && (0, Sr.jsx)(Ao, {}), !(0, lr.isMobileApp)() && (0, Qo.k)() && lr.featureFlags.useForceRotateForceFullscreenOverlay && (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:disableFullscreenMode"),
-            checked: xr.disableFullscreen,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                disableFullscreen: rr
+          }), tf && nf && (0, YI.b)() && (0, zf.jsx)(QI, {}), !(0, Of.isMobileApp)() && (0, kI.j)() && Of.featureFlags.useForceRotateForceFullscreenOverlay && (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:disableFullscreenMode"),
+            checked: ef.disableFullscreen,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                disableFullscreen: ff
               })
             }
-          }), (0, Sr.jsx)(fr.b, {
-            label: or(gr),
-            checked: xr.showCoordinates,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showCoordinates: rr
+          }), (0, zf.jsx)(Yf.e, {
+            label: If(df),
+            checked: ef.showCoordinates,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showCoordinates: ff
               })
             },
-            disabled: dr
-          }), (0, Sr.jsx)(fr.b, {
-            label: or(Xr),
-            checked: xr.showChunkCoordinates,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showChunkCoordinates: rr
+            disabled: Ef
+          }), (0, zf.jsx)(Yf.e, {
+            label: If(sf),
+            checked: ef.showChunkCoordinates,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showChunkCoordinates: ff
               })
             },
-            disabled: dr
-          }), (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:showFps"),
-            checked: xr.showFPS,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showFPS: rr
+            disabled: Ef
+          }), (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:showFps"),
+            checked: ef.showFPS,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showFPS: ff
               })
             }
-          }), (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:disableBunnyHopping"),
-            checked: xr.disableBunnyHopping,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                disableBunnyHopping: rr
+          }), (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:disableBunnyHopping"),
+            checked: ef.disableBunnyHopping,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                disableBunnyHopping: ff
               })
             }
-          }), (0, mo.t)() && (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:showChat"),
-            checked: xr.showChat,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showChat: rr
+          }), (0, nI.y)() && (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:showChat"),
+            checked: ef.showChat,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showChat: ff
               })
             }
-          }), (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:showDebugOverlay"),
-            checked: Vr,
-            onClick: rr => {
-              wr.d.set({
-                showDebugOverlay: rr
+          }), (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:showDebugOverlay"),
+            checked: Lf,
+            onClick: ff => {
+              Af.c.set({
+                showDebugOverlay: ff
               })
             }
-          }), lr.featureFlags.useSocialFeatures && (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:showFriendOnlineToasts"),
-            checked: xr.showFriendOnlineToasts,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showFriendOnlineToasts: rr
+          }), Of.featureFlags.useSocialFeatures && (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:showFriendOnlineToasts"),
+            checked: ef.showFriendOnlineToasts,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showFriendOnlineToasts: ff
               })
             }
-          }), (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:showNewItemIndicator"),
-            checked: xr.showNewItemIndicator,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showNewItemIndicator: rr
+          }), (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:showNewItemIndicator"),
+            checked: ef.showNewItemIndicator,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showNewItemIndicator: ff
               })
             }
-          }), (0, Sr.jsx)(fr.b, {
-            label: or("settingsMenu:showTeamSymbols"),
-            checked: xr.showTeamSymbols,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showTeamSymbols: rr
+          }), (0, zf.jsx)(Yf.e, {
+            label: If("settingsMenu:showTeamSymbols"),
+            checked: ef.showTeamSymbols,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showTeamSymbols: ff
               })
             },
-            circleInfoText: or("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: If("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      Oo = (0, mr.memo)((function() {
+      SI = (0, bf.memo)((function() {
         const {
-          t: rr
-        } = (0, Rr.v)(), {
-          soundVolume: Wr,
-          musicVolume: or,
-          clientEscMenuOptions: mr
-        } = (0, wr.s)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, Sr.jsxs)("div", {
+          t: ff
+        } = (0, af.B)(), {
+          soundVolume: tf,
+          musicVolume: If,
+          clientEscMenuOptions: bf
+        } = (0, Af.m)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, zf.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, Sr.jsx)(fr.i, {
-            name: rr("settingsMenu:musicVolume"),
+          children: [(0, zf.jsx)(Yf.k, {
+            name: ff("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: or,
-            onChange: rr => {
-              wr.d.set({
-                musicVolume: Math.round(100 * rr) / 100
+            initValue: If,
+            onChange: ff => {
+              Af.c.set({
+                musicVolume: Math.round(100 * ff) / 100
               })
             },
-            format: rr => rr.toFixed(2)
-          }), (0, Sr.jsx)(fr.i, {
-            name: rr("settingsMenu:soundEffectsVolume"),
+            format: ff => ff.toFixed(2)
+          }), (0, zf.jsx)(Yf.k, {
+            name: ff("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: Wr,
-            onChange: rr => {
-              wr.d.set({
-                soundVolume: Math.round(100 * rr) / 100
+            initValue: tf,
+            onChange: ff => {
+              Af.c.set({
+                soundVolume: Math.round(100 * ff) / 100
               })
             },
-            format: rr => rr.toFixed(2)
-          }), (0, Sr.jsx)(fr.b, {
-            label: rr("settingsMenu:showSoundDirections"),
-            checked: mr.showSoundDirections,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showSoundDirections: rr
+            format: ff => ff.toFixed(2)
+          }), (0, zf.jsx)(Yf.e, {
+            label: ff("settingsMenu:showSoundDirections"),
+            checked: bf.showSoundDirections,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showSoundDirections: ff
               })
             },
-            circleInfoText: rr("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: ff("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var ko = or(1048),
-      ho = or(1725),
-      co = or(2821),
-      bo = or(2804),
-      Go = or(2635);
-    const to = {
+    var VI = If(1075),
+      jI = If(1761),
+      RI = If(2903),
+      PI = If(2892),
+      yI = If(2728);
+    const mI = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function eo() {
+    function hI() {
       const {
-        t: rr
-      } = (0, Rr.v)(), Wr = (0, Go.d)(), {
-        mobilePushNotificationsCanAsk: or
-      } = (0, wr.s)(["mobilePushNotificationsCanAsk"]), [xr, Vr] = (0, mr.useState)(null), [Zr, dr] = (0, mr.useState)(!1), [gr, nr] = (0, mr.useState)(null), [Er, Br] = (0, mr.useState)(!1), Nr = (0, mr.useCallback)((() => {
-        (0, co.d)().then((rr => {
-          Wr.current && (Vr(rr), dr(!1))
-        })).catch((rr => {
-          console.error("Failed to load push notification targets:", rr), Wr.current && dr(!0)
+        t: ff
+      } = (0, af.B)(), tf = (0, yI.b)(), {
+        mobilePushNotificationsCanAsk: If
+      } = (0, Af.m)(["mobilePushNotificationsCanAsk"]), [ef, Lf] = (0, bf.useState)(null), [nf, Ef] = (0, bf.useState)(!1), [df, Df] = (0, bf.useState)(null), [uf, Xf] = (0, bf.useState)(!1), of = (0, bf.useCallback)((() => {
+        (0, RI.d)().then((ff => {
+          tf.current && (Lf(ff), Ef(!1))
+        })).catch((ff => {
+          console.error("Failed to load push notification targets:", ff), tf.current && Ef(!0)
         }))
-      }), [Wr]), Ur = (0, mr.useCallback)((() => {
-        (0, bo.g)().then((rr => {
-          Wr.current && nr((() => rr))
+      }), [tf]), Cf = (0, bf.useCallback)((() => {
+        (0, PI.d)().then((ff => {
+          tf.current && Df((() => ff))
         }))
-      }), [Wr]);
-      (0, mr.useEffect)((() => {
-        Nr()
-      }), [Nr]), (0, mr.useEffect)((() => {
-        Ur()
-      }), [Ur, or]), (0, ho.e)(co.j, Nr);
-      const zr = null === xr ? [] : Object.keys(to).filter((rr => xr[rr] > 0));
-      return (0, Sr.jsxs)("div", {
+      }), [tf]);
+      (0, bf.useEffect)((() => {
+        of()
+      }), [of]), (0, bf.useEffect)((() => {
+        Cf()
+      }), [Cf, If]), (0, jI.e)(RI.h, of);
+      const wf = null === ef ? [] : Object.keys(mI).filter((ff => ef[ff] > 0));
+      return (0, zf.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "SliderText",
-          children: rr("notificationSettings:pushNotifications")
-        }), null === xr && Zr && (0, Sr.jsx)("div", {
+          children: ff("notificationSettings:pushNotifications")
+        }), null === ef && nf && (0, zf.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: rr("notificationSettings:pushTargetsLoadFailed")
-        }), null !== xr && 0 === zr.length && (0, Sr.jsx)("div", {
+          children: ff("notificationSettings:pushTargetsLoadFailed")
+        }), null !== ef && 0 === wf.length && (0, zf.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: rr("notificationSettings:pushTargetsNone")
-        }), zr.length > 0 && (0, Sr.jsx)("ul", {
+          children: ff("notificationSettings:pushTargetsNone")
+        }), wf.length > 0 && (0, zf.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: zr.map((Wr => {
-            var or;
-            return (0, Sr.jsx)("li", {
-              children: rr(to[Wr], {
-                count: null !== (or = null === xr || void 0 === xr ? void 0 : xr[Wr]) && void 0 !== or ? or : 0
+          children: wf.map((tf => {
+            var If;
+            return (0, zf.jsx)("li", {
+              children: ff(mI[tf], {
+                count: null !== (If = null === ef || void 0 === ef ? void 0 : ef[tf]) && void 0 !== If ? If : 0
               })
-            }, Wr)
+            }, tf)
           }))
-        }), null !== gr && (0, Sr.jsx)(Xr.e, {
+        }), null !== df && (0, zf.jsx)(sf.i, {
           className: "PushNotificationSettingsButton",
-          loading: Er,
+          loading: uf,
           onClick: () => {
-            Br(!0), gr().catch((rr => {
-              console.error("Failed to turn on push notifications:", rr)
+            Xf(!0), df().catch((ff => {
+              console.error("Failed to turn on push notifications:", ff)
             })).finally((() => {
-              Wr.current && (Br(!1), Ur())
+              tf.current && (Xf(!1), Cf())
             }))
           },
-          children: rr("notificationSettings:pushTurnOn")
+          children: ff("notificationSettings:pushTurnOn")
         })]
       })
     }
-    var Io = or(4187),
-      vo = or(2792),
-      Mo = or(1933),
-      Jo = or(37);
-    async function qo() {
-      return "dailyDropReminderAsked_" + (await br.userContextManager.getCurrentUserContext()).whamm
+    var vI = If(4209),
+      NI = If(2876),
+      GI = If(1990),
+      ZI = If(36);
+    async function xI() {
+      return "dailyDropReminderAsked_" + (await Pf.userContextManager.getCurrentUserContext()).whamm
     }
 
-    function Ho(rr) {
-      return async function(rr) {
-        if (rr.remindersOn || (0, wr.h)(wr.d.get("gameState"))) return null;
-        const Wr = await qo();
-        if (null !== Jo.g.getItem(Wr)) return null;
-        const [or, mr] = await Promise.all([(0, bo.g)().catch((rr => (console.error("Couldn't tell whether this device can take push notifications:", rr), null))), uo()]);
-        if (null === or && !mr) return null;
-        if (null !== or && ((0, vo.d)() || (0, bo.j)())) return null;
+    function iI(ff) {
+      return async function(ff) {
+        if (ff.remindersOn || (0, Af.d)(Af.c.get("gameState"))) return null;
+        const tf = await xI();
+        if (null !== ZI.l.getItem(tf)) return null;
+        const [If, bf] = await Promise.all([(0, PI.d)().catch((ff => (console.error("Couldn't tell whether this device can take push notifications:", ff), null))), MI()]);
+        if (null === If && !bf) return null;
+        if (null !== If && ((0, NI.e)() || (0, PI.f)())) return null;
         return {
-          askedKey: Wr,
-          requester: or
+          askedKey: tf,
+          requester: If
         }
-      }(rr).catch((rr => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", rr), null)))
+      }(ff).catch((ff => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", ff), null)))
     }
 
-    function uo() {
-      return (0, co.d)().then((rr => rr.app + rr.browser + rr.msnPlay > 0), (rr => (console.error("Couldn't tell where push notifications reach this account:", rr), !0)))
+    function MI() {
+      return (0, RI.d)().then((ff => ff.app + ff.browser + ff.msnPlay > 0), (ff => (console.error("Couldn't tell where push notifications reach this account:", ff), !0)))
     }
-    async function To(rr) {
-      const Wr = (0, Io.w)({
+    async function WI(ff) {
+      const tf = (0, vI.s)({
           remindersOn: !0
         }),
-        or = null === rr ? Promise.resolve() : rr(),
-        [mr, xr] = await Promise.allSettled([Wr, or]);
-      "rejected" === mr.status && console.error("Failed to turn on Lucky Skin Block reminders:", mr.reason), "rejected" === xr.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", xr.reason), "rejected" !== mr.status && "rejected" !== xr.status || Mo.i.showMessage({
+        If = null === ff ? Promise.resolve() : ff(),
+        [bf, ef] = await Promise.allSettled([tf, If]);
+      "rejected" === bf.status && console.error("Failed to turn on Lucky Skin Block reminders:", bf.reason), "rejected" === ef.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", ef.reason), "rejected" !== bf.status && "rejected" !== ef.status || GI.j.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
-    const Yo = {
+    const qI = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1748,7 +1748,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      so = {
+      gI = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1759,486 +1759,486 @@ export const modules = {
         }
       };
 
-    function yo(rr) {
+    function pI(ff) {
       let {
-        setting: Wr,
-        value: or
-      } = rr;
+        setting: tf,
+        value: If
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = (0, Go.d)(), [dr, gr] = (0, mr.useState)(null), [Xr, nr] = (0, mr.useState)(!1), [Er, Br] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        "remindersOn" === Wr && (0, bo.g)().then((rr => {
-          Vr.current && Br((() => rr))
-        }), (rr => {
-          console.error("Couldn't tell whether this device can take push notifications:", rr)
+        t: ef
+      } = (0, af.B)(), Lf = (0, yI.b)(), [Ef, df] = (0, bf.useState)(null), [sf, Df] = (0, bf.useState)(!1), [uf, Xf] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        "remindersOn" === tf && (0, PI.d)().then((ff => {
+          Lf.current && Xf((() => ff))
+        }), (ff => {
+          console.error("Couldn't tell whether this device can take push notifications:", ff)
         }))
-      }), [Wr, Vr]), (0, Sr.jsx)(fr.b, {
-        className: Zr()({
-          DailyDropSettingFailed: Xr
+      }), [tf, Lf]), (0, zf.jsx)(Yf.e, {
+        className: nf()({
+          DailyDropSettingFailed: sf
         }),
-        label: xr(so[Wr].label),
-        checked: null !== dr && void 0 !== dr ? dr : or,
-        note: Xr ? xr("dailyDrop:settingFailed") : void 0,
-        onClick: rr => {
-          null === dr && (gr(rr), nr(!1), rr && null !== Er && Er().catch((rr => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", rr)
-          })), (0, Io.s)("daily_drop.setting", `${so[Wr].reportAs}_${rr?"on":"off"}`), "remindersOn" === Wr && qo().then((rr => {
-            Jo.g.setItem(rr, !0)
-          }), (rr => {
-            console.error("Failed to keep the Lucky Skin Block reminders choice:", rr)
-          })), (0, Io.w)("hidden" === Wr ? {
-            hidden: rr
+        label: ef(gI[tf].label),
+        checked: null !== Ef && void 0 !== Ef ? Ef : If,
+        note: sf ? ef("dailyDrop:settingFailed") : void 0,
+        onClick: ff => {
+          null === Ef && (df(ff), Df(!1), ff && null !== uf && uf().catch((ff => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", ff)
+          })), (0, vI.p)("daily_drop.setting", `${gI[tf].reportAs}_${ff?"on":"off"}`), "remindersOn" === tf && xI().then((ff => {
+            ZI.l.setItem(ff, !0)
+          }), (ff => {
+            console.error("Failed to keep the Lucky Skin Block reminders choice:", ff)
+          })), (0, vI.s)("hidden" === tf ? {
+            hidden: ff
           } : {
-            remindersOn: rr
-          }).catch((rr => {
-            console.error(`Failed to save the Lucky Skin Block's ${Wr} setting:`, rr), Vr.current && nr(!0)
+            remindersOn: ff
+          }).catch((ff => {
+            console.error(`Failed to save the Lucky Skin Block's ${tf} setting:`, ff), Lf.current && Df(!0)
           })).finally((() => {
-            Vr.current && gr(null)
+            Lf.current && df(null)
           })))
         }
       })
     }
-    const io = (0, mr.memo)((function() {
+    const FI = (0, bf.memo)((function() {
       const {
-        t: rr
-      } = (0, Rr.v)(), {
-        clientEscMenuOptions: Wr
-      } = (0, wr.s)(["clientEscMenuOptions"]), {
-        userContext: or
-      } = (0, Dr.d)(), mr = or.dailyDrop;
-      return (0, Sr.jsxs)("div", {
+        t: ff
+      } = (0, af.B)(), {
+        clientEscMenuOptions: tf
+      } = (0, Af.m)(["clientEscMenuOptions"]), {
+        userContext: If
+      } = (0, Uf.c)(), bf = If.dailyDrop;
+      return (0, zf.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [lr.featureFlags.useSocialFeatures && (0, Sr.jsx)(fr.f, {
-          label: rr("notificationSettings:friendRequests"),
-          options: ko.e.map((Wr => ({
-            value: Wr,
-            label: rr(Yo[Wr].label)
+        children: [Of.featureFlags.useSocialFeatures && (0, zf.jsx)(Yf.i, {
+          label: ff("notificationSettings:friendRequests"),
+          options: VI.e.map((tf => ({
+            value: tf,
+            label: ff(qI[tf].label)
           }))),
-          value: Wr.friendRequestNotifications,
-          onChange: rr => {
-            wr.d.setClientEscMenuOptions({
-              friendRequestNotifications: rr
+          value: tf.friendRequestNotifications,
+          onChange: ff => {
+            Af.c.setClientEscMenuOptions({
+              friendRequestNotifications: ff
             })
           },
-          circleInfoText: (0, Sr.jsx)("div", {
+          circleInfoText: (0, zf.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: ko.e.map((Wr => (0, Sr.jsxs)("div", {
-              children: [(0, Sr.jsx)("b", {
-                children: rr(Yo[Wr].label)
-              }), ": ", rr(Yo[Wr].info)]
-            }, Wr)))
+            children: VI.e.map((tf => (0, zf.jsxs)("div", {
+              children: [(0, zf.jsx)("b", {
+                children: ff(qI[tf].label)
+              }), ": ", ff(qI[tf].info)]
+            }, tf)))
           })
-        }), null !== mr && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)(yo, {
+        }), null !== bf && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)(pI, {
             setting: "remindersOn",
-            value: mr.remindersOn
-          }), (0, Sr.jsx)(yo, {
+            value: bf.remindersOn
+          }), (0, zf.jsx)(pI, {
             setting: "hidden",
-            value: mr.hidden
+            value: bf.hidden
           })]
-        }), (0, Sr.jsx)(eo, {})]
+        }), (0, zf.jsx)(hI, {})]
       })
     }));
-    var Po = or(37284),
-      jo = or(860),
-      rm = or(958),
-      Wm = or(1008),
-      om = or(5223),
-      mm = or(5215),
-      xm = or(699),
-      Vm = or(25),
-      Zm = or(1087),
-      dm = or(1106),
-      Rm = or(1090);
+    var HI = If(37274),
+      fb = If(876),
+      tb = If(998),
+      Ib = If(1038),
+      bb = If(5194),
+      eb = If(5190),
+      Lb = If(730),
+      nb = If(28),
+      Eb = If(1144),
+      ab = If(1167),
+      db = If(1153);
 
-    function gm() {
+    function cb() {
       const {
-        t: rr
-      } = (0, Rr.v)(), {
-        clientEscMenuOptions: Wr
-      } = (0, wr.s)(["clientEscMenuOptions"]), or = (0, Rm.i)(Zm.q), xr = (0, mr.useRef)({
+        t: ff
+      } = (0, af.B)(), {
+        clientEscMenuOptions: tf
+      } = (0, Af.m)(["clientEscMenuOptions"]), If = (0, db.k)(Eb.i), ef = (0, bf.useRef)({
         landscape: !1,
         portrait: !1
       });
-      xr.current.landscape ||= (0, dm.c)(), xr.current.portrait ||= (0, dm.d)();
-      const Vr = function(rr, Wr, or) {
-        return rr ? Wr ? ["portrait", "landscape"] : ["portrait"] : or ? ["landscape", "portrait"] : ["landscape"]
-      }(or, xr.current.landscape, xr.current.portrait);
-      return (0, Sr.jsx)(Sr.Fragment, {
-        children: Vr.map((or => {
-          const mr = function(rr) {
-              return "portrait" === rr ? "cameraFOVPortrait" : "cameraFOV"
-            }(or),
-            xr = "portrait" === or || Vr.length > 1,
-            Zr = rr("portrait" === or ? "fovSettings:portrait" : "fovSettings:landscape");
-          return (0, Sr.jsx)(fr.i, {
-            name: xr ? `${rr("settingsMenu:fieldOfView")} (${Zr})` : rr("settingsMenu:fieldOfView"),
-            min: Zm.k,
-            max: Zm.h,
+      ef.current.landscape ||= (0, ab.b)(), ef.current.portrait ||= (0, ab.e)();
+      const Lf = function(ff, tf, If) {
+        return ff ? tf ? ["portrait", "landscape"] : ["portrait"] : If ? ["landscape", "portrait"] : ["landscape"]
+      }(If, ef.current.landscape, ef.current.portrait);
+      return (0, zf.jsx)(zf.Fragment, {
+        children: Lf.map((If => {
+          const bf = function(ff) {
+              return "portrait" === ff ? "cameraFOVPortrait" : "cameraFOV"
+            }(If),
+            ef = "portrait" === If || Lf.length > 1,
+            nf = ff("portrait" === If ? "fovSettings:portrait" : "fovSettings:landscape");
+          return (0, zf.jsx)(Yf.k, {
+            name: ef ? `${ff("settingsMenu:fieldOfView")} (${nf})` : ff("settingsMenu:fieldOfView"),
+            min: Eb.e,
+            max: Eb.d,
             step: 1,
-            initValue: Wr[mr],
-            onChange: rr => {
-              wr.d.setClientEscMenuOptions("cameraFOVPortrait" === mr ? {
-                cameraFOVPortrait: rr
+            initValue: tf[bf],
+            onChange: ff => {
+              Af.c.setClientEscMenuOptions("cameraFOVPortrait" === bf ? {
+                cameraFOVPortrait: ff
               } : {
-                cameraFOV: rr
+                cameraFOV: ff
               })
             }
-          }, or)
+          }, If)
         }))
       })
     }
-    var Xm = or(37282);
-    var nm = or(2280),
-      Sm = or(6241),
-      Em = or(6144);
-    const Bm = new Map([
+    var sb = If(37271);
+    var Db = If(2364),
+      zb = If(6227),
+      ub = If(6123);
+    const Xb = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function Nm(rr) {
-      return Bm.has(rr) ? Qr.gameBridge.lookup("qL", null) : null
+    function ob(ff) {
+      return Xb.has(ff) ? kf.gameBridge.lookup("RJ", null) : null
     }
 
-    function Um(rr) {
-      if (!(0, xm.E)(wr.d.get("clientEscMenuOptions")[rr])) return wr.d.get("clientEscMenuOptions")[rr];
-      const Wr = Nm(rr);
-      return null !== Wr ? Wr[Bm.get(rr)] : Jo.g.getItem(rr)
+    function Cb(ff) {
+      if (!(0, Lb.D)(Af.c.get("clientEscMenuOptions")[ff])) return Af.c.get("clientEscMenuOptions")[ff];
+      const tf = ob(ff);
+      return null !== tf ? tf[Xb.get(ff)] : ZI.l.getItem(ff)
     }
 
-    function zm(rr, Wr, or) {
-      return null !== or && rr >= Wr && or > rr
+    function wb(ff, tf, If) {
+      return null !== If && ff >= tf && If > ff
     }
 
-    function Dm(rr) {
-      let Wr, or = null;
-      const mr = {
-        own(mr) {
-          const xr = function(rr, Wr) {
-            if ((0, xm.E)(Jo.g.getItem(rr))) return null;
-            const or = "vertical" === Bm.get(rr) ? 1 : 0;
-            return (0, nm.h)((0, Sm.f)()[or], Wr[or], (0, Po.c)(Wr)[or])
-          }(rr, mr);
-          return void 0 !== Wr && xr === Wr || (or = xr), or
+    function Ub(ff) {
+      let tf, If = null;
+      const bf = {
+        own(bf) {
+          const ef = function(ff, tf) {
+            if ((0, Lb.D)(ZI.l.getItem(ff))) return null;
+            const If = "vertical" === Xb.get(ff) ? 1 : 0;
+            return (0, Db.d)((0, zb.g)()[If], tf[If], (0, HI.c)(tf)[If])
+          }(ff, bf);
+          return void 0 !== tf && ef === tf || (If = ef), If
         },
-        toSave(rr, or, xr) {
-          const Vr = mr.own(xr);
-          return Wr = zm(rr, or, Vr) ? Vr : rr, Wr
+        toSave(ff, If, ef) {
+          const Lf = bf.own(ef);
+          return tf = wb(ff, If, Lf) ? Lf : ff, tf
         }
       };
-      return mr
+      return bf
     }
 
-    function pm(rr, Wr, or) {
-      return mr => {
-        const xr = Wr.own(or);
-        return zm(mr, rr, xr) ? `\u2066${`${xr}\xa0\u2192\xa0${mr}`}\u2069` : String(mr)
+    function Jb(ff, tf, If) {
+      return bf => {
+        const ef = tf.own(If);
+        return wb(bf, ff, ef) ? `\u2066${`${ef}\xa0\u2192\xa0${bf}`}\u2069` : String(bf)
       }
     }
 
-    function Km(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Wr;
-      if ("useTouchControls" === rr) return void(0, Em.e)(Wr);
-      rr in wr.d.get("clientEscMenuOptions") && wr.d.setClientEscMenuOptions({
-        [rr]: Wr
+    function rb(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tf;
+      if ("useTouchControls" === ff) return void(0, ub.b)(tf);
+      ff in Af.c.get("clientEscMenuOptions") && Af.c.setClientEscMenuOptions({
+        [ff]: tf
       });
-      const mr = Nm(rr);
-      null !== mr && Qr.gameBridge.send("setChunkAddDistance", {
-        ...mr,
-        [Bm.get(rr)]: Wr
-      }), Jo.g.setItem(rr, or)
+      const bf = ob(ff);
+      null !== bf && kf.gameBridge.send("setChunkAddDistance", {
+        ...bf,
+        [Xb.get(ff)]: tf
+      }), ZI.l.setItem(ff, If)
     }
-    var Lm = or(6249),
-      lm = or(37293);
+    var Tb = If(6233),
+      Ob = If(37282);
 
-    function Qm() {
-      var rr;
+    function kb() {
+      var ff;
       const {
-        t: Wr
-      } = (0, Rr.v)(), {
-        clientEscMenuOptions: or
-      } = (0, wr.s)(["clientEscMenuOptions"]), [xr, Vr] = (0, mr.useState)(!1), [Zr, dr] = (0, mr.useState)(!1), gr = () => {
-        Vr((0, lm.t)()), dr((0, Lm.d)("pixelScale"))
+        t: tf
+      } = (0, af.B)(), {
+        clientEscMenuOptions: If
+      } = (0, Af.m)(["clientEscMenuOptions"]), [ef, Lf] = (0, bf.useState)(!1), [nf, Ef] = (0, bf.useState)(!1), df = () => {
+        Lf((0, Ob.t)()), Ef((0, Tb.e)("pixelScale"))
       };
-      (0, mr.useEffect)((() => (gr(), (0, lm.C)(gr))), []), (0, ho.e)("appManagerUpdated|clientEscMenuOptions", gr);
-      const Xr = or.pixelSmoothing && (Zr || xr) ? (0, Sr.jsx)(Fm, {
-        on: !Zr
+      (0, bf.useEffect)((() => (df(), (0, Ob.z)(df))), []), (0, jI.e)("appManagerUpdated|clientEscMenuOptions", df);
+      const sf = If.pixelSmoothing && (nf || ef) ? (0, zf.jsx)(Kb, {
+        on: !nf
       }) : null;
-      return (0, Sr.jsx)(fr.i, {
-        name: Wr("settingsMenu:pixelScale"),
+      return (0, zf.jsx)(Yf.k, {
+        name: tf("settingsMenu:pixelScale"),
         min: 1,
         max: 8,
         step: 1,
-        initValue: null !== (rr = or.pixelScale) && void 0 !== rr ? rr : 1,
-        onChange: rr => {
-          const Wr = rr !== wr.d.get("clientEscMenuOptions").pixelScale || (0, lm.r)();
-          Wr && (0, Lm.g)("pixelScale"), wr.d.setClientEscMenuOptions({
-            pixelScale: rr
-          }), Wr && (0, lm.d)()
+        initValue: null !== (ff = If.pixelScale) && void 0 !== ff ? ff : 1,
+        onChange: ff => {
+          const tf = ff !== Af.c.get("clientEscMenuOptions").pixelScale || (0, Ob.q)();
+          tf && (0, Tb.g)("pixelScale"), Af.c.setClientEscMenuOptions({
+            pixelScale: ff
+          }), tf && (0, Ob.e)()
         },
-        circleInfoText: Wr("settingsMenu:pixelScaleInfo"),
-        note: xr ? Wr("settingsMenu:pixelScaleLowered") : void 0,
-        format: rr => `${rr}x`,
-        labelAction: Xr
+        circleInfoText: tf("settingsMenu:pixelScaleInfo"),
+        note: ef ? tf("settingsMenu:pixelScaleLowered") : void 0,
+        format: ff => `${ff}x`,
+        labelAction: sf
       })
     }
 
-    function Fm(rr) {
+    function Kb(ff) {
       let {
-        on: Wr
-      } = rr;
+        on: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)();
-      return (0, Sr.jsx)(Xr.cb, {
-        ariaLabel: or("settingsMenu:pixelScaleAutoLabel"),
-        active: Wr,
-        pressed: Wr,
+        t: If
+      } = (0, af.B)();
+      return (0, zf.jsx)(sf.db, {
+        ariaLabel: If("settingsMenu:pixelScaleAutoLabel"),
+        active: tf,
+        pressed: tf,
         onClick: () => {
-          Wr ? (0, Lm.g)("pixelScale") : ((0, Lm.b)("pixelScale"), wr.d.setClientEscMenuOptions({
-            pixelScale: (0, lr.getDeviceDefaultPixelScale)()
-          })), (0, lm.d)()
+          tf ? (0, Tb.g)("pixelScale") : ((0, Tb.b)("pixelScale"), Af.c.setClientEscMenuOptions({
+            pixelScale: (0, Of.getDeviceDefaultPixelScale)()
+          })), (0, Ob.e)()
         },
-        children: or("settingsMenu:pixelScaleAuto")
+        children: If("settingsMenu:pixelScaleAuto")
       })
     }
-    var am = or(37305),
-      Cm = or(37307),
-      Am = or(37311);
+    var lb = If(37300),
+      Bb = If(37307),
+      Qb = If(37314);
 
-    function fm(rr) {
-      var Wr, xr, Vr;
+    function Yb(ff) {
+      var tf, ef, Lf;
       let {
-        minChunkAddDist: dr,
-        getValue: gr,
-        onChange: Xr,
-        setApplySettingsCallback: nr
-      } = rr;
+        minChunkAddDist: Ef,
+        getValue: df,
+        onChange: sf,
+        setApplySettingsCallback: Df
+      } = ff;
       const {
-        t: Er
-      } = (0, Rr.v)(), {
-        clientEscMenuOptions: Br
-      } = (0, wr.s)(["clientEscMenuOptions", "showDistantNametags"]), Nr = (0, mr.useRef)(Br.antiAliasing), Ur = (0, mr.useRef)(Br.useWebGpu), [zr, Dr] = (0, mr.useState)(null), [pr, Lr] = (0, mr.useState)(!1), [Qr, Fr] = (0, mr.useState)((() => (0, mm.g)(lr.featureFlags.settings.canUseShaderPacks))), [ar] = (0, mr.useState)((() => wr.d.isWebGpuDefaultOff())), [Cr] = (0, mr.useState)(rm.k), [Ar] = (0, mr.useState)(Wm.i), [kr] = (0, mr.useState)((() => !0 === Jo.g.getItem(xo.fc)));
-      (0, mr.useEffect)((() => {
-        let rr = !1;
-        return (0, lr.hasUsableWebGpuAdapter)().then((async Wr => {
-          const or = !Wr && await (0, Am.f)();
-          rr || (Dr(Wr || or), Lr(or))
-        })), (0, mm.j)(lr.featureFlags.settings.canUseShaderPacks) && (0, om.f)().then((async Wr => {
-          const mr = null !== Wr && await async function(rr) {
+        t: uf
+      } = (0, af.B)(), {
+        clientEscMenuOptions: Xf
+      } = (0, Af.m)(["clientEscMenuOptions", "showDistantNametags"]), of = (0, bf.useRef)(Xf.antiAliasing), Cf = (0, bf.useRef)(Xf.useWebGpu), [wf, Uf] = (0, bf.useState)(null), [Jf, Tf] = (0, bf.useState)(!1), [kf, Kf] = (0, bf.useState)((() => (0, eb.g)(Of.featureFlags.settings.canUseShaderPacks))), [lf] = (0, bf.useState)((() => Af.c.isWebGpuDefaultOff())), [Bf] = (0, bf.useState)(tb.l), [Qf] = (0, bf.useState)(Ib.g), [Vf] = (0, bf.useState)((() => !0 === ZI.l.getItem(EI.vc)));
+      (0, bf.useEffect)((() => {
+        let ff = !1;
+        return (0, Of.hasUsableWebGpuAdapter)().then((async tf => {
+          const If = !tf && await (0, Qb.f)();
+          ff || (Uf(tf || If), Tf(If))
+        })), (0, eb.n)(Of.featureFlags.settings.canUseShaderPacks) && (0, bb.e)().then((async tf => {
+          const bf = null !== tf && await async function(ff) {
             const [{
-              isShaderPackActive: Wr
+              isShaderPackActive: tf
             }, {
-              loadPageShaderPackCompiler: mr
-            }] = await Promise.all([or.e(176).then((() => or(8866))), Promise.all([or.e(104), or.e(171)]).then((() => or(8823)))]);
-            return Wr(rr, await mr())
-          }(Wr);
-          rr || Fr(mr)
+              loadPageShaderPackCompiler: bf
+            }] = await Promise.all([If.e(176).then((() => If(8794))), Promise.all([If.e(104), If.e(171)]).then((() => If(8747)))]);
+            return tf(ff, await bf())
+          }(tf);
+          ff || Kf(bf)
         })), () => {
-          rr = !0
+          ff = !0
         }
       }), []);
-      const hr = (!(Qr && !kr) || !pr) && zr,
-        cr = function(rr, Wr, or, mr, xr, Vr) {
-          return Vr ? {
+      const jf = (!(kf && !Vf) || !Jf) && wf,
+        Rf = function(ff, tf, If, bf, ef, Lf) {
+          return Lf ? {
             translationKey: "ios27WebGpuPause:graphicsLabel",
             checked: !1,
             disabled: !0
-          } : (0, Xm.d)(or, mr) && !0 === Wr ? {
+          } : (0, sb.e)(If, bf) && !0 === tf ? {
             translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
             checked: !0,
             disabled: !0
           } : {
-            translationKey: !1 !== Wr ? "settingsMenu:newWebGpu" : xr ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-            checked: rr && !1 !== Wr,
-            disabled: !0 !== Wr
+            translationKey: !1 !== tf ? "settingsMenu:newWebGpu" : ef ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+            checked: ff && !1 !== tf,
+            disabled: !0 !== tf
           }
-        }(Br.useWebGpu, hr, Qr, ar, Cr, Ar),
-        br = (0, Kr.n)("lightingOverride"),
-        Gr = !(0, xm.E)(br);
-      let tr = "settingsMenu:enableLighting";
-      Gr && (tr = br ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const er = rr => {
-          var Wr, or;
-          const mr = null !== (Wr = rr.antiAliasing) && void 0 !== Wr ? Wr : Br.antiAliasing,
-            xr = null !== (or = rr.useWebGpu) && void 0 !== or ? or : Br.useWebGpu,
-            Vr = mr !== Nr.current || xr !== Ur.current;
-          nr(Vr ? () => fr.l : null)
+        }(Xf.useWebGpu, jf, kf, lf, Bf, Qf),
+        Pf = (0, rf.j)("lightingOverride"),
+        yf = !(0, Lb.D)(Pf);
+      let mf = "settingsMenu:enableLighting";
+      yf && (mf = Pf ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const hf = ff => {
+          var tf, If;
+          const bf = null !== (tf = ff.antiAliasing) && void 0 !== tf ? tf : Xf.antiAliasing,
+            ef = null !== (If = ff.useWebGpu) && void 0 !== If ? If : Xf.useWebGpu,
+            Lf = bf !== of.current || ef !== Cf.current;
+          Df(Lf ? () => Yf.m : null)
         },
-        Ir = (0, Kr.n)("fogChunkDistanceOverride"),
-        vr = (0, Kr.n)("fogBlockDistanceOverride"),
-        Mr = !(0, xm.E)(Ir) || !(0, xm.E)(vr),
-        Jr = Mr ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [qr, Hr] = (0, Po.c)(dr),
-        [ur, Tr] = (0, Cm.b)(dr),
-        Yr = Er("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        sr = Math.min(null !== (Wr = gr("chunkHorizAddDist")) && void 0 !== Wr ? Wr : dr[0], ur),
-        [yr] = (0, mr.useState)((() => Dm("chunkHorizAddDist"))),
-        [ir] = (0, mr.useState)((() => Dm("chunkVertAddDist"))),
-        Pr = !Mr && function(rr, Wr) {
-          return !0 === rr.showFog && rr.fogChunkDistance > Wr
-        }(Br, sr);
-      return (0, Sr.jsxs)("div", {
+        vf = (0, rf.j)("fogChunkDistanceOverride"),
+        Nf = (0, rf.j)("fogBlockDistanceOverride"),
+        Gf = !(0, Lb.D)(vf) || !(0, Lb.D)(Nf),
+        Zf = Gf ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [xf, Mf] = (0, HI.c)(Ef),
+        [Wf, qf] = (0, Bb.d)(Ef),
+        gf = uf("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        pf = Math.min(null !== (tf = df("chunkHorizAddDist")) && void 0 !== tf ? tf : Ef[0], Wf),
+        [Ff] = (0, bf.useState)((() => Ub("chunkHorizAddDist"))),
+        [Hf] = (0, bf.useState)((() => Ub("chunkVertAddDist"))),
+        ft = !Gf && function(ff, tf) {
+          return !0 === ff.showFog && ff.fogChunkDistance > tf
+        }(Xf, pf);
+      return (0, zf.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, Sr.jsx)(fr.i, {
-          name: Er("settingsMenu:horizontalChunkLoadDistance"),
-          min: dr[0],
-          max: qr,
-          selectableMax: ur,
-          cappedNote: Yr,
+        children: [(0, zf.jsx)(Yf.k, {
+          name: uf("settingsMenu:horizontalChunkLoadDistance"),
+          min: Ef[0],
+          max: xf,
+          selectableMax: Wf,
+          cappedNote: gf,
           cappedNoteOnPush: !0,
-          formatLabel: pm(ur, yr, dr),
+          formatLabel: Jb(Wf, Ff, Ef),
           step: 1,
-          initValue: sr,
-          onChange: rr => {
-            !0 === gr("showFog") && rr < gr("fogChunkDistance") && Xr("fogChunkDistance", rr), Xr("chunkHorizAddDist", rr, yr.toSave(rr, ur, dr)), Vm.l.Un("updatedChunkLoadDist")
+          initValue: pf,
+          onChange: ff => {
+            !0 === df("showFog") && ff < df("fogChunkDistance") && sf("fogChunkDistance", ff), sf("chunkHorizAddDist", ff, Ff.toSave(ff, Wf, Ef)), nb.f.Os("updatedChunkLoadDist")
           },
-          circleInfoText: Er("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, Sr.jsx)(fr.i, {
-          name: Er("settingsMenu:verticalChunkLoadDistance"),
-          min: dr[1],
-          max: Hr,
-          selectableMax: Tr,
-          cappedNote: Yr,
+          circleInfoText: uf("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, zf.jsx)(Yf.k, {
+          name: uf("settingsMenu:verticalChunkLoadDistance"),
+          min: Ef[1],
+          max: Mf,
+          selectableMax: qf,
+          cappedNote: gf,
           cappedNoteOnPush: !0,
-          formatLabel: pm(Tr, ir, dr),
+          formatLabel: Jb(qf, Hf, Ef),
           step: 1,
-          initValue: Math.min(null !== (xr = gr("chunkVertAddDist")) && void 0 !== xr ? xr : dr[1], Tr),
-          onChange: rr => {
-            Xr("chunkVertAddDist", rr, ir.toSave(rr, Tr, dr)), Vm.l.Un("updatedChunkLoadDist")
+          initValue: Math.min(null !== (ef = df("chunkVertAddDist")) && void 0 !== ef ? ef : Ef[1], qf),
+          onChange: ff => {
+            sf("chunkVertAddDist", ff, Hf.toSave(ff, qf, Ef)), nb.f.Os("updatedChunkLoadDist")
           },
-          circleInfoText: Er("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: uf("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, Sr.jsx)(fr.b, {
-          label: Er("settingsMenu:chunkFadeIn"),
-          checked: Br.chunkFadeIn,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              chunkFadeIn: rr
+        }), (0, zf.jsx)(Yf.e, {
+          label: uf("settingsMenu:chunkFadeIn"),
+          checked: Xf.chunkFadeIn,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              chunkFadeIn: ff
             })
           },
-          circleInfoText: Er("settingsMenu:chunkFadeInInfo")
-        }), Or.devTools.supports("chunkBorders") && (0, Sr.jsx)(fr.b, {
-          label: Er("settingsMenu:showChunkBorders"),
-          checked: Br.showChunkBorders,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              showChunkBorders: rr
+          circleInfoText: uf("settingsMenu:chunkFadeInInfo")
+        }), Sf.devTools.supports("chunkBorders") && (0, zf.jsx)(Yf.e, {
+          label: uf("settingsMenu:showChunkBorders"),
+          checked: Xf.showChunkBorders,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              showChunkBorders: ff
             })
           },
-          circleInfoText: Er("settingsMenu:showChunkBordersInfo")
-        }), (0, Sr.jsx)(fr.b, {
-          label: Er(tr),
-          checked: Br.enableLighting,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              enableLighting: rr
+          circleInfoText: uf("settingsMenu:showChunkBordersInfo")
+        }), (0, zf.jsx)(Yf.e, {
+          label: uf(mf),
+          checked: Xf.enableLighting,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              enableLighting: ff
             })
           },
-          disabled: Gr
-        }), (0, Sr.jsxs)("div", {
+          disabled: yf
+        }), (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Sr.jsx)(fr.b, {
-            label: Er(Jr),
-            checked: Br.showFog,
-            onClick: rr => {
-              wr.d.setClientEscMenuOptions({
-                showFog: rr
+          children: [(0, zf.jsx)(Yf.e, {
+            label: uf(Zf),
+            checked: Xf.showFog,
+            onClick: ff => {
+              Af.c.setClientEscMenuOptions({
+                showFog: ff
               })
             },
-            disabled: Mr,
-            className: Zr()({
-              SettingBoxWarning: Pr
+            disabled: Gf,
+            className: nf()({
+              SettingBoxWarning: ft
             })
-          }), (0, Sr.jsx)(fr.i, {
-            name: Er("settingsMenu:fogChunkDistance"),
-            min: dr[0],
-            max: jo.c.maxChunkHorizAddDistance,
+          }), (0, zf.jsx)(Yf.k, {
+            name: uf("settingsMenu:fogChunkDistance"),
+            min: Ef[0],
+            max: fb.d.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (Vr = Br.fogChunkDistance) && void 0 !== Vr ? Vr : dr[0],
-            onChange: rr => {
-              wr.d.setClientEscMenuOptions({
-                fogChunkDistance: rr
-              }), Vm.l.Un("fogChunkDistanceChanged", rr)
+            initValue: null !== (Lf = Xf.fogChunkDistance) && void 0 !== Lf ? Lf : Ef[0],
+            onChange: ff => {
+              Af.c.setClientEscMenuOptions({
+                fogChunkDistance: ff
+              }), nb.f.Os("fogChunkDistanceChanged", ff)
             },
-            circleInfoText: Er("settingsMenu:fogChunkDistanceInfo"),
-            disabled: Mr || !1 === gr("showFog"),
-            className: Zr()({
-              SettingBoxWarning: Pr
+            circleInfoText: uf("settingsMenu:fogChunkDistanceInfo"),
+            disabled: Gf || !1 === df("showFog"),
+            className: nf()({
+              SettingBoxWarning: ft
             })
-          }), Pr && (0, Sr.jsx)("div", {
+          }), ft && (0, zf.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: Er("settingsMenu:fogChunkDistanceInfo")
+            children: uf("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), (0, Sr.jsx)(gm, {}), (0, Sr.jsx)(fr.b, {
-          label: Er("settingsMenu:disableViewBobbing"),
-          checked: Br.disableBobbing,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              disableBobbing: rr
+        }), (0, zf.jsx)(cb, {}), (0, zf.jsx)(Yf.e, {
+          label: uf("settingsMenu:disableViewBobbing"),
+          checked: Xf.disableBobbing,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              disableBobbing: ff
             })
           },
-          circleInfoText: Er("settingsMenu:disableViewBobbingInfo")
-        }), (0, Sr.jsx)(fr.b, {
-          label: Er("settingsMenu:antiAliasing"),
-          checked: Br.antiAliasing,
-          onClick: rr => {
-            er({
-              antiAliasing: rr
-            }), (0, Lm.g)("antiAliasing"), wr.d.setClientEscMenuOptions({
-              antiAliasing: rr
+          circleInfoText: uf("settingsMenu:disableViewBobbingInfo")
+        }), (0, zf.jsx)(Yf.e, {
+          label: uf("settingsMenu:antiAliasing"),
+          checked: Xf.antiAliasing,
+          onClick: ff => {
+            hf({
+              antiAliasing: ff
+            }), (0, Tb.g)("antiAliasing"), Af.c.setClientEscMenuOptions({
+              antiAliasing: ff
             })
           },
-          circleInfoText: Er("settingsMenu:antiAliasingInfo")
-        }), (0, Sr.jsx)(Qm, {}), (0, Sr.jsx)(fr.b, {
-          label: Er("settingsMenu:pixelSmoothing"),
-          checked: Br.pixelSmoothing,
-          onClick: rr => {
-            wr.d.setClientEscMenuOptions({
-              pixelSmoothing: rr
+          circleInfoText: uf("settingsMenu:antiAliasingInfo")
+        }), (0, zf.jsx)(kb, {}), (0, zf.jsx)(Yf.e, {
+          label: uf("settingsMenu:pixelSmoothing"),
+          checked: Xf.pixelSmoothing,
+          onClick: ff => {
+            Af.c.setClientEscMenuOptions({
+              pixelSmoothing: ff
             })
           },
-          circleInfoText: Er("settingsMenu:pixelSmoothingInfo")
-        }), (0, Sr.jsx)(fr.b, {
-          label: Er("settingsMenu:distantNametags"),
-          checked: (0, am.e)(),
-          onClick: rr => {
-            wr.d.set({
-              showDistantNametags: rr
+          circleInfoText: uf("settingsMenu:pixelSmoothingInfo")
+        }), (0, zf.jsx)(Yf.e, {
+          label: uf("settingsMenu:distantNametags"),
+          checked: (0, lb.b)(),
+          onClick: ff => {
+            Af.c.set({
+              showDistantNametags: ff
             })
           },
-          circleInfoText: Er("settingsMenu:distantNametagsInfo")
-        }), (0, Sr.jsx)(fr.b, {
-          label: Er(cr.translationKey),
-          checked: cr.checked,
-          onClick: rr => {
-            er({
-              useWebGpu: rr
-            }), wr.d.setClientEscMenuOptions({
-              useWebGpu: rr
+          circleInfoText: uf("settingsMenu:distantNametagsInfo")
+        }), (0, zf.jsx)(Yf.e, {
+          label: uf(Rf.translationKey),
+          checked: Rf.checked,
+          onClick: ff => {
+            hf({
+              useWebGpu: ff
+            }), Af.c.setClientEscMenuOptions({
+              useWebGpu: ff
             })
           },
-          circleInfoText: Er("settingsMenu:newWebGpuInfo"),
-          disabled: cr.disabled
+          circleInfoText: uf("settingsMenu:newWebGpuInfo"),
+          disabled: Rf.disabled
         })]
       })
     }
-    var wm = or(11404),
-      Om = or(37320),
-      km = or(11413),
-      hm = or(11499),
-      cm = or(37326);
-    const bm = {
+    var Ab = If(11375),
+      Sb = If(37323),
+      Vb = If(11387),
+      jb = If(11476),
+      Rb = If(37330);
+    const Pb = {
         color: 16777215,
         name: "white"
       },
-      Gm = {
+      yb = {
         color: 0,
         name: "black"
       },
-      tm = [bm, {
+      mb = [Pb, {
         color: 5046092,
         name: "green"
       }, {
@@ -2253,133 +2253,133 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, Gm],
-      em = [Gm, bm];
+      }, yb],
+      hb = [yb, Pb];
 
-    function Im(rr) {
-      return `${rr} px`
+    function vb(ff) {
+      return `${ff} px`
     }
 
-    function Mm(rr) {
-      return `${rr}%`
+    function Nb(ff) {
+      return `${ff}%`
     }
 
-    function Jm(rr) {
+    function Gb(ff) {
       let {
-        settings: Wr,
-        onChange: or
-      } = rr;
+        settings: tf,
+        onChange: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)(), xr = (rr, mr) => {
-        or((0, cm.v)(Wr, rr, mr))
-      }, Vr = function(rr, or) {
-        let mr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Im;
+        t: bf
+      } = (0, af.B)(), ef = (ff, bf) => {
+        If((0, Rb.s)(tf, ff, bf))
+      }, Lf = function(ff, If) {
+        let bf = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vb;
         const {
-          min: Vr,
-          max: Zr,
-          step: dr
-        } = cm.d[rr];
-        return (0, Sr.jsx)(fr.i, {
-          name: or,
-          min: Vr,
-          max: Zr,
-          step: dr,
-          initValue: Wr[rr],
-          format: mr,
-          onChange: Wr => {
-            xr(rr, Wr)
+          min: Lf,
+          max: nf,
+          step: Ef
+        } = Rb.e[ff];
+        return (0, zf.jsx)(Yf.k, {
+          name: If,
+          min: Lf,
+          max: nf,
+          step: Ef,
+          initValue: tf[ff],
+          format: bf,
+          onChange: tf => {
+            ef(ff, tf)
           }
-        }, rr)
-      }, Zr = (rr, or, Vr) => (0, Sr.jsx)(hm.e, {
-        label: rr,
-        value: (0, cm.j)(Wr[or]),
-        swatches: Vr.map((rr => {
+        }, ff)
+      }, nf = (ff, If, Lf) => (0, zf.jsx)(jb.b, {
+        label: ff,
+        value: (0, Rb.m)(tf[If]),
+        swatches: Lf.map((ff => {
           let {
-            color: Wr,
-            name: or
-          } = rr;
+            color: tf,
+            name: If
+          } = ff;
           return {
-            colour: (0, cm.j)(Wr),
-            label: mr(`crosshairSettings:color_${or}`)
+            colour: (0, Rb.m)(tf),
+            label: bf(`crosshairSettings:color_${If}`)
           }
         })),
-        customLabel: mr("crosshairSettings:customColor"),
-        onChange: rr => {
-          const Wr = (0, cm.o)(rr);
-          null !== Wr && xr(or, Wr)
+        customLabel: bf("crosshairSettings:customColor"),
+        onChange: ff => {
+          const tf = (0, Rb.o)(ff);
+          null !== tf && ef(If, tf)
         }
-      }), dr = ["lines", "dot", "circle"].filter((rr => Wr[rr])), gr = (rr, or, mr) => (0, Sr.jsx)(fr.b, {
-        label: or,
-        checked: Wr[rr],
-        disabled: 1 === dr.length && dr[0] === rr,
-        circleInfoText: mr,
-        onClick: Wr => {
-          xr(rr, Wr)
+      }), Ef = ["lines", "dot", "circle"].filter((ff => tf[ff])), df = (ff, If, bf) => (0, zf.jsx)(Yf.e, {
+        label: If,
+        checked: tf[ff],
+        disabled: 1 === Ef.length && Ef[0] === ff,
+        circleInfoText: bf,
+        onClick: tf => {
+          ef(ff, tf)
         }
-      }, rr), Xr = "shapes" === Wr.style;
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [(0, Sr.jsx)(fr.f, {
-          label: mr("crosshairSettings:style"),
+      }, ff), sf = "shapes" === tf.style;
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [(0, zf.jsx)(Yf.i, {
+          label: bf("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: mr("crosshairSettings:styleClassic")
+            label: bf("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: mr("crosshairSettings:styleShapes")
+            label: bf("crosshairSettings:styleShapes")
           }],
-          value: Wr.style,
-          onChange: rr => {
-            xr("style", rr)
+          value: tf.style,
+          onChange: ff => {
+            ef("style", ff)
           }
-        }), Zr(mr("crosshairSettings:color"), "color", tm), Vr("opacity", mr("crosshairSettings:opacity"), Mm), !Xr && Vr("size", mr("crosshairSettings:size"), Mm), Xr && (0, Sr.jsxs)("div", {
+        }), nf(bf("crosshairSettings:color"), "color", mb), Lf("opacity", bf("crosshairSettings:opacity"), Nb), !sf && Lf("size", bf("crosshairSettings:size"), Nb), sf && (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [gr("lines", mr("crosshairSettings:lines")), Wr.lines && Vr("lineLength", mr("crosshairSettings:lineLength")), Wr.lines && Vr("lineThickness", mr("crosshairSettings:lineThickness")), Wr.lines && Vr("gap", mr("crosshairSettings:gap")), Wr.lines && gr("tStyle", mr("crosshairSettings:tStyle"))]
-        }), Xr && (0, Sr.jsxs)("div", {
+          children: [df("lines", bf("crosshairSettings:lines")), tf.lines && Lf("lineLength", bf("crosshairSettings:lineLength")), tf.lines && Lf("lineThickness", bf("crosshairSettings:lineThickness")), tf.lines && Lf("gap", bf("crosshairSettings:gap")), tf.lines && df("tStyle", bf("crosshairSettings:tStyle"))]
+        }), sf && (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [gr("dot", mr("crosshairSettings:dot")), Wr.dot && Vr("dotSize", mr("crosshairSettings:dotSize"))]
-        }), Xr && (0, Sr.jsxs)("div", {
+          children: [df("dot", bf("crosshairSettings:dot")), tf.dot && Lf("dotSize", bf("crosshairSettings:dotSize"))]
+        }), sf && (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [gr("circle", mr("crosshairSettings:circle")), Wr.circle && Vr("circleRadius", mr("crosshairSettings:circleRadius")), Wr.circle && Vr("circleThickness", mr("crosshairSettings:circleThickness"))]
-        }), (0, Sr.jsxs)("div", {
+          children: [df("circle", bf("crosshairSettings:circle")), tf.circle && Lf("circleRadius", bf("crosshairSettings:circleRadius")), tf.circle && Lf("circleThickness", bf("crosshairSettings:circleThickness"))]
+        }), (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Vr("outline", mr("crosshairSettings:outline"), (rr => rr > 0 ? Im(rr) : mr("crosshairSettings:off"))), Wr.outline > 0 && Zr(mr("crosshairSettings:outlineColor"), "outlineColor", em)]
-        }), gr("growOnClick", mr("crosshairSettings:growOnClick")), Xr && gr("forGuns", mr("crosshairSettings:forGuns"), mr("crosshairSettings:forGunsInfo"))]
+          children: [Lf("outline", bf("crosshairSettings:outline"), (ff => ff > 0 ? vb(ff) : bf("crosshairSettings:off"))), tf.outline > 0 && nf(bf("crosshairSettings:outlineColor"), "outlineColor", hb)]
+        }), df("growOnClick", bf("crosshairSettings:growOnClick")), sf && df("forGuns", bf("crosshairSettings:forGuns"), bf("crosshairSettings:forGunsInfo"))]
       })
     }
-    var qm = or(1407),
-      Hm = or(6588),
-      um = or(6710),
-      Tm = or(6753),
-      Ym = or(6760);
-    const sm = ["sky", "grass", "stone", "sand", "snow", "night"],
-      ym = "4rem";
+    var Zb = If(1460),
+      xb = If(6595),
+      ib = If(6707),
+      Mb = If(6752),
+      Wb = If(6756);
+    const qb = ["sky", "grass", "stone", "sand", "snow", "night"],
+      gb = "4rem";
 
-    function im(rr) {
+    function pb(ff) {
       return {
-        backgroundImage: `url(${rr})`,
-        backgroundSize: `${ym} ${ym}`,
+        backgroundImage: `url(${ff})`,
+        backgroundSize: `${gb} ${gb}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function Pm(rr) {
+    function Fb(ff) {
       return {
         ...(() => {
-          switch (rr) {
+          switch (ff) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return im(Hm);
+              return pb(xb);
             case "stone":
-              return im(um);
+              return pb(ib);
             case "sand":
-              return im(Tm);
+              return pb(Mb);
             case "snow":
-              return im(Ym);
+              return pb(Wb);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -2390,21 +2390,21 @@ export const modules = {
       }
     }
 
-    function jm(rr) {
+    function Hb(ff) {
       return Object.freeze({
-        ...cm.h,
+        ...Rb.g,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...rr
+        ...ff
       })
     }
-    const rx = [{
+    const fe = [{
         id: "default",
-        settings: cm.h
+        settings: Rb.g
       }, {
         id: "cross",
-        settings: jm({
+        settings: Hb({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -2413,7 +2413,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: jm({
+        settings: Hb({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -2424,13 +2424,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: jm({
+        settings: Hb({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: jm({
+        settings: Hb({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -2439,7 +2439,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: jm({
+        settings: Hb({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -2449,7 +2449,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: jm({
+        settings: Hb({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -2458,7 +2458,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: jm({
+        settings: Hb({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -2466,575 +2466,575 @@ export const modules = {
           outline: 1.5
         })
       }],
-      Wx = ["growOnClick", "forGuns"];
-    var ox = or(37328);
+      te = ["growOnClick", "forGuns"];
+    var Ie = If(37333);
 
-    function mx(rr) {
+    function be(ff) {
       let {
-        label: Wr,
-        selected: or,
-        onClick: mr,
-        className: xr,
-        style: Vr,
-        children: dr
-      } = rr;
-      return (0, Sr.jsx)("button", {
+        label: tf,
+        selected: If,
+        onClick: bf,
+        className: ef,
+        style: Lf,
+        children: Ef
+      } = ff;
+      return (0, zf.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": or,
-        title: Wr,
-        "aria-label": Wr,
+        "aria-checked": If,
+        title: tf,
+        "aria-label": tf,
         "data-pad-focusable": !0,
-        className: Zr()("CrosshairBackdropSwatch", xr, {
-          Selected: or
+        className: nf()("CrosshairBackdropSwatch", ef, {
+          Selected: If
         }),
-        style: Vr,
-        onClick: mr,
-        children: dr
+        style: Lf,
+        onClick: bf,
+        children: Ef
       })
     }
 
-    function xx(rr) {
+    function ee(ff) {
       let {
-        backdrop: Wr,
-        onChange: or,
-        game: mr
-      } = rr;
+        backdrop: tf,
+        onChange: If,
+        game: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("div", {
+        t: ef
+      } = (0, af.B)();
+      return (0, zf.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": xr("crosshairSettings:background"),
-        children: [mr && (0, Sr.jsx)(mx, {
-          label: xr("crosshairSettings:bg_game"),
-          selected: mr.selected,
-          onClick: mr.onSelect,
+        "aria-label": ef("crosshairSettings:background"),
+        children: [bf && (0, zf.jsx)(be, {
+          label: ef("crosshairSettings:bg_game"),
+          selected: bf.selected,
+          onClick: bf.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, Sr.jsx)(dr.e, {
+          children: (0, zf.jsx)(Ef.b, {
             name: "cube"
           })
-        }), sm.map((rr => (0, Sr.jsx)(mx, {
-          label: xr(`crosshairSettings:bg_${rr}`),
-          selected: !(null !== mr && void 0 !== mr && mr.selected) && rr === Wr,
-          style: Pm(rr),
+        }), qb.map((ff => (0, zf.jsx)(be, {
+          label: ef(`crosshairSettings:bg_${ff}`),
+          selected: !(null !== bf && void 0 !== bf && bf.selected) && ff === tf,
+          style: Fb(ff),
           onClick: () => {
-            or(rr)
+            If(ff)
           }
-        }, rr)))]
+        }, ff)))]
       })
     }
 
-    function Vx(rr) {
+    function Le(ff) {
       let {
-        settings: Wr,
-        touch: or,
-        backdrop: mr,
-        onChange: xr
-      } = rr;
+        settings: tf,
+        touch: If,
+        backdrop: bf,
+        onChange: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Rr.v)(), dr = function(rr) {
-        var Wr;
-        return null !== (Wr = rx.find((Wr => (0, cm.s)(Wr.settings, rr, Wx)))) && void 0 !== Wr ? Wr : null
-      }(Wr);
-      return (0, Sr.jsx)("div", {
+        t: Lf
+      } = (0, af.B)(), Ef = function(ff) {
+        var tf;
+        return null !== (tf = fe.find((tf => (0, Rb.q)(tf.settings, ff, te)))) && void 0 !== tf ? tf : null
+      }(tf);
+      return (0, zf.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": Vr("crosshairSettings:presets"),
-        children: rx.map((rr => {
-          const Rr = (null === dr || void 0 === dr ? void 0 : dr.id) === rr.id;
-          return (0, Sr.jsxs)("button", {
+        "aria-label": Lf("crosshairSettings:presets"),
+        children: fe.map((ff => {
+          const af = (null === Ef || void 0 === Ef ? void 0 : Ef.id) === ff.id;
+          return (0, zf.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": Rr,
+            "aria-checked": af,
             "data-pad-focusable": !0,
-            className: Zr()("CrosshairPreset", {
-              Selected: Rr
+            className: nf()("CrosshairPreset", {
+              Selected: af
             }),
             onClick: () => {
-              xr(function(rr, Wr) {
+              ef(function(ff, tf) {
                 return {
-                  ...Wr.settings,
-                  growOnClick: rr.growOnClick,
-                  forGuns: rr.forGuns
+                  ...tf.settings,
+                  growOnClick: ff.growOnClick,
+                  forGuns: ff.forGuns
                 }
-              }(Wr, rr))
+              }(tf, ff))
             },
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: Pm(mr),
-              children: (0, Sr.jsx)(ox.c, {
-                settings: rr.settings,
-                touch: or,
+              style: Fb(bf),
+              children: (0, zf.jsx)(Ie.e, {
+                settings: ff.settings,
+                touch: If,
                 inPreview: !0
               })
-            }), (0, Sr.jsx)("div", {
+            }), (0, zf.jsx)("div", {
               className: "CrosshairPresetName",
-              children: Vr(`crosshairSettings:preset_${rr.id}`)
+              children: Lf(`crosshairSettings:preset_${ff.id}`)
             })]
-          }, rr.id)
+          }, ff.id)
         }))
       })
     }
-    var Zx = or(2009);
+    var ne = If(2052);
 
-    function dx(rr, Wr) {
-      const [or, xr] = (0, mr.useState)(!1), Vr = () => {
-        xr(!1)
-      }, [Zr, dr] = (0, mr.useState)(!1), Rr = (0, mr.useRef)({
-        growOnClick: rr.growOnClick,
-        forGuns: rr.forGuns
+    function Ee(ff, tf) {
+      const [If, ef] = (0, bf.useState)(!1), Lf = () => {
+        ef(!1)
+      }, [nf, Ef] = (0, bf.useState)(!1), af = (0, bf.useRef)({
+        growOnClick: ff.growOnClick,
+        forGuns: ff.forGuns
       });
-      (0, mr.useEffect)((() => {
-        const Wr = Rr.current;
-        Rr.current = {
-          growOnClick: rr.growOnClick,
-          forGuns: rr.forGuns
-        }, (rr.growOnClick && !Wr.growOnClick || rr.forGuns && !Wr.forGuns) && dr(!0)
-      }), [rr.growOnClick, rr.forGuns]), (0, mr.useEffect)((() => {
-        if (!Zr) return;
-        const rr = setTimeout((() => {
-          dr(!1)
+      (0, bf.useEffect)((() => {
+        const tf = af.current;
+        af.current = {
+          growOnClick: ff.growOnClick,
+          forGuns: ff.forGuns
+        }, (ff.growOnClick && !tf.growOnClick || ff.forGuns && !tf.forGuns) && Ef(!0)
+      }), [ff.growOnClick, ff.forGuns]), (0, bf.useEffect)((() => {
+        if (!nf) return;
+        const ff = setTimeout((() => {
+          Ef(!1)
         }), 600);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [Zr]);
-      const gr = or || Zr;
+      }), [nf]);
+      const df = If || nf;
       return {
         view: {
-          pressed: gr,
-          spread: gr && rr.forGuns && !rr.growOnClick ? 6 : 0
+          pressed: df,
+          spread: df && ff.forGuns && !ff.growOnClick ? 6 : 0
         },
         handlers: {
-          onPointerDown: rr => {
-            !rr.target.closest(Wr) && (0, Zx.b)(rr.currentTarget, rr.pointerId) && xr(!0)
+          onPointerDown: ff => {
+            !ff.target.closest(tf) && (0, ne.c)(ff.currentTarget, ff.pointerId) && ef(!0)
           },
-          onPointerUp: Vr,
-          onPointerCancel: Vr,
-          onLostPointerCapture: Vr
+          onPointerUp: Lf,
+          onPointerCancel: Lf,
+          onLostPointerCapture: Lf
         }
       }
     }
 
-    function Rx(rr) {
+    function ae(ff) {
       let {
-        settings: Wr,
-        touch: or,
-        backdrop: mr,
-        className: xr,
-        children: Vr,
-        label: dr
-      } = rr;
-      const Rr = dx(Wr, ".CrosshairStageControls");
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("CrosshairStage", xr),
-        style: Pm(mr),
-        ...Rr.handlers,
-        children: [(0, Sr.jsx)("div", {
+        settings: tf,
+        touch: If,
+        backdrop: bf,
+        className: ef,
+        children: Lf,
+        label: Ef
+      } = ff;
+      const af = Ee(tf, ".CrosshairStageControls");
+      return (0, zf.jsxs)("div", {
+        className: nf()("CrosshairStage", ef),
+        style: Fb(bf),
+        ...af.handlers,
+        children: [(0, zf.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": dr,
-          children: (0, Sr.jsx)(ox.c, {
-            settings: Wr,
-            touch: or,
+          "aria-label": Ef,
+          children: (0, zf.jsx)(Ie.e, {
+            settings: tf,
+            touch: If,
             inPreview: !0,
-            ...Rr.view
+            ...af.view
           })
-        }), Vr]
+        }), Lf]
       })
     }
-    const gx = "crosshairFullScreen";
+    const de = "crosshairFullScreen";
 
-    function Xx(rr) {
+    function ce(ff) {
       let {
-        settings: Wr,
-        touch: or,
-        backdrop: Vr,
-        onBackdrop: gr,
-        inGame: nr,
-        onChange: Er,
-        onClose: Br
-      } = rr;
+        settings: tf,
+        touch: If,
+        backdrop: Lf,
+        onBackdrop: df,
+        inGame: Df,
+        onChange: uf,
+        onClose: Xf
+      } = ff;
       const {
-        t: Nr
-      } = (0, Rr.v)(), Ur = (0, mr.useRef)(null);
-      (0, qm.s)("popup", Ur, Br),
-      function(rr) {
-        const Wr = (0, mr.useRef)(rr);
-        Wr.current = rr, (0, mr.useEffect)((() => {
+        t: of
+      } = (0, af.B)(), Cf = (0, bf.useRef)(null);
+      (0, Zb.r)("popup", Cf, Xf),
+      function(ff) {
+        const tf = (0, bf.useRef)(ff);
+        tf.current = ff, (0, bf.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [gx]: !0
+            [de]: !0
           }, "");
-          let rr = !1;
-          const or = () => {
-            rr = !0, Wr.current()
+          let ff = !1;
+          const If = () => {
+            ff = !0, tf.current()
           };
-          return window.addEventListener("popstate", or), () => {
-            var Wr;
-            window.removeEventListener("popstate", or), !rr && null !== (Wr = window.history.state) && void 0 !== Wr && Wr[gx] && window.history.back()
+          return window.addEventListener("popstate", If), () => {
+            var tf;
+            window.removeEventListener("popstate", If), !ff && null !== (tf = window.history.state) && void 0 !== tf && tf[de] && window.history.back()
           }
         }), [])
-      }(Br);
-      const zr = (0, mr.useRef)(Br);
-      zr.current = Br, (0, mr.useEffect)((() => {
-        function rr(rr) {
-          "Escape" === rr.key && (rr.stopPropagation(), zr.current())
+      }(Xf);
+      const wf = (0, bf.useRef)(Xf);
+      wf.current = Xf, (0, bf.useEffect)((() => {
+        function ff(ff) {
+          "Escape" === ff.key && (ff.stopPropagation(), wf.current())
         }
-        return window.addEventListener("keydown", rr, !0), () => {
-          window.removeEventListener("keydown", rr, !0)
+        return window.addEventListener("keydown", ff, !0), () => {
+          window.removeEventListener("keydown", ff, !0)
         }
       }), []);
-      const Dr = dx(Wr, ".CrosshairFullScreenPanel"),
-        [pr, Kr] = (0, mr.useState)(!0),
-        Lr = pr && nr;
-      (0, mr.useEffect)((() => {
-        if (Lr) return wr.d.set({
+      const Uf = Ee(tf, ".CrosshairFullScreenPanel"),
+        [Jf, rf] = (0, bf.useState)(!0),
+        Tf = Jf && Df;
+      (0, bf.useEffect)((() => {
+        if (Tf) return Af.c.set({
           crosshairGameView: !0
         }), () => {
-          wr.d.set({
+          Af.c.set({
             crosshairGameView: !1
           })
         }
-      }), [Lr]);
-      const [lr, Qr] = (0, mr.useState)(!0);
-      return (0, xr.createPortal)((0, Sr.jsxs)("div", {
-        ref: Ur,
+      }), [Tf]);
+      const [Of, kf] = (0, bf.useState)(!0);
+      return (0, ef.createPortal)((0, zf.jsxs)("div", {
+        ref: Cf,
         className: "CrosshairFullScreen",
-        style: Lr ? void 0 : Pm(Vr),
-        ...Dr.handlers,
-        children: [(0, Sr.jsx)(ox.c, {
-          settings: Wr,
-          touch: or,
+        style: Tf ? void 0 : Fb(Lf),
+        ...Uf.handlers,
+        children: [(0, zf.jsx)(Ie.e, {
+          settings: tf,
+          touch: If,
           inEditor: !0,
-          ...Dr.view
-        }), (0, Sr.jsxs)("div", {
-          className: Zr()("CrosshairFullScreenPanel", {
-            Collapsed: !lr
+          ...Uf.view
+        }), (0, zf.jsxs)("div", {
+          className: nf()("CrosshairFullScreenPanel", {
+            Collapsed: !Of
           }),
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, Sr.jsx)(xx, {
-              backdrop: Vr,
-              onChange: rr => {
-                Kr(!1), gr(rr)
+            children: [(0, zf.jsx)(ee, {
+              backdrop: Lf,
+              onChange: ff => {
+                rf(!1), df(ff)
               },
-              game: nr ? {
-                selected: Lr,
+              game: Df ? {
+                selected: Tf,
                 onSelect: () => {
-                  Kr(!0)
+                  rf(!0)
                 }
               } : void 0
-            }), (0, Sr.jsx)(Xr.cb, {
+            }), (0, zf.jsx)(sf.db, {
               className: "CrosshairPanelToggle",
-              ariaLabel: Nr(lr ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: of(Of ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                Qr(!lr)
+                kf(!Of)
               },
-              children: (0, Sr.jsx)(dr.e, {
-                name: lr ? "caret-up" : "pen"
+              children: (0, zf.jsx)(Ef.b, {
+                name: Of ? "caret-up" : "pen"
               })
-            }), (0, Sr.jsx)(Xr.e, {
+            }), (0, zf.jsx)(sf.i, {
               className: "CrosshairFullScreenDone",
-              onClick: Br,
+              onClick: Xf,
               padDefaultFocus: !0,
-              children: Nr("crosshairSettings:done")
+              children: of("crosshairSettings:done")
             })]
-          }), lr && (0, Sr.jsxs)("div", {
+          }), Of && (0, zf.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, Sr.jsx)(Vx, {
-              settings: Wr,
-              touch: or,
-              backdrop: Vr,
-              onChange: Er
-            }), (0, Sr.jsx)(Jm, {
-              settings: Wr,
-              onChange: Er
+            children: [(0, zf.jsx)(Le, {
+              settings: tf,
+              touch: If,
+              backdrop: Lf,
+              onChange: uf
+            }), (0, zf.jsx)(Gb, {
+              settings: tf,
+              onChange: uf
             })]
           })]
         })]
       }), document.body)
     }
-    var nx = or(4936),
-      Sx = or(37342);
+    var se = If(4901),
+      De = If(37343);
 
-    function Ex(rr) {
+    function ze(ff) {
       let {
-        settings: Wr,
-        onChange: or
-      } = rr;
+        settings: tf,
+        onChange: If
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = (0, Sx.j)(Wr), [gr, nr] = (0, nx.j)(), [Er, Br] = (0, mr.useState)(!1), Nr = (0, mr.useRef)(null), [Ur, zr] = (0, nx.j)(), [Dr, pr] = (0, mr.useState)(!1);
-      return (0, Sr.jsxs)("div", {
+        t: ef
+      } = (0, af.B)(), Lf = (0, De.i)(tf), [df, Df] = (0, se.g)(), [uf, Xf] = (0, bf.useState)(!1), of = (0, bf.useRef)(null), [Cf, wf] = (0, se.g)(), [Uf, Jf] = (0, bf.useState)(!1);
+      return (0, zf.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, Sr.jsxs)(Xr.cb, {
-            className: Zr()("CrosshairCopy", {
-              ActiveSecondaryButton: gr
+          children: [(0, zf.jsxs)(sf.db, {
+            className: nf()("CrosshairCopy", {
+              ActiveSecondaryButton: df
             }),
             onClick: () => {
-              (0, nx.f)(Vr, {
+              (0, se.e)(Lf, {
                 useShareSheet: !1,
-                onOutcome: rr => {
-                  Br("failed" === rr), "copied" === rr && nr()
+                onOutcome: ff => {
+                  Xf("failed" === ff), "copied" === ff && Df()
                 }
               })
             },
-            children: [(0, Sr.jsx)(dr.e, {
-              name: gr ? "check" : "copy"
-            }), " ", xr(gr ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, Sr.jsx)(Cr.e, {
+            children: [(0, zf.jsx)(Ef.b, {
+              name: df ? "check" : "copy"
+            }), " ", ef(df ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, zf.jsx)(Bf.d, {
             className: "CrosshairPaste",
-            domRef: Nr,
-            ariaLabel: xr("crosshairSettings:paste"),
-            placeholderText: xr("crosshairSettings:paste"),
-            onValueChange: rr => {
-              const Wr = (0, Sx.g)(rr);
-              pr(!Wr && rr.trim().length >= Sx.e), Wr && (or(Wr), Nr.current.value = "", zr())
+            domRef: of,
+            ariaLabel: ef("crosshairSettings:paste"),
+            placeholderText: ef("crosshairSettings:paste"),
+            onValueChange: ff => {
+              const tf = (0, De.f)(ff);
+              Jf(!tf && ff.trim().length >= De.b), tf && (If(tf), of.current.value = "", wf())
             }
           })]
-        }), Er && (0, Sr.jsx)("input", {
+        }), uf && (0, zf.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: Vr,
-          "aria-label": xr("crosshairSettings:copy"),
-          onFocus: rr => {
-            rr.currentTarget.select()
+          value: Lf,
+          "aria-label": ef("crosshairSettings:copy"),
+          onFocus: ff => {
+            ff.currentTarget.select()
           }
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           "aria-live": "polite",
-          children: [Dr && (0, Sr.jsx)("div", {
+          children: [Uf && (0, zf.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: xr("crosshairSettings:pasteInvalid")
-          }), Ur && !Dr && (0, Sr.jsx)("div", {
+            children: ef("crosshairSettings:pasteInvalid")
+          }), Cf && !Uf && (0, zf.jsx)("div", {
             className: "CrosshairShareNote",
-            children: xr("crosshairSettings:applied")
+            children: ef("crosshairSettings:applied")
           })]
         })]
       })
     }
-    var Bx = or(37346);
-    let Nx = "sky";
+    var ue = If(37346);
+    let Xe = "sky";
 
-    function Ux(rr) {
+    function oe(ff) {
       let {
-        showing: Wr
-      } = rr;
+        showing: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), {
-        isTouchScreen: xr,
-        gameState: Vr,
-        clientEscMenuOptions: Zr
-      } = (0, wr.s)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), gr = (0, Bx.m)(), [nr, Er] = (0, mr.useState)(Nx), Br = rr => {
-        Nx = rr, Er(rr)
-      }, [Nr, Ur] = (0, mr.useState)(!1);
-      return (0, mr.useEffect)((() => {
-        Wr || Ur(!1)
-      }), [Wr]), (0, Sr.jsxs)("div", {
+        t: If
+      } = (0, af.B)(), {
+        isTouchScreen: ef,
+        gameState: Lf,
+        clientEscMenuOptions: nf
+      } = (0, Af.m)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), df = (0, ue.l)(), [Df, uf] = (0, bf.useState)(Xe), Xf = ff => {
+        Xe = ff, uf(ff)
+      }, [of, Cf] = (0, bf.useState)(!1);
+      return (0, bf.useEffect)((() => {
+        tf || Cf(!1)
+      }), [tf]), (0, zf.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, Sr.jsx)(Rx, {
+          children: (0, zf.jsx)(ae, {
             className: "CrosshairPreviewStage",
-            settings: gr,
-            touch: xr,
-            backdrop: nr,
-            label: or("crosshairSettings:preview"),
-            children: (0, Sr.jsxs)("div", {
+            settings: df,
+            touch: ef,
+            backdrop: Df,
+            label: If("crosshairSettings:preview"),
+            children: (0, zf.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, Sr.jsx)(xx, {
-                backdrop: nr,
-                onChange: Br
-              }), (0, Sr.jsxs)(Xr.cb, {
+              children: [(0, zf.jsx)(ee, {
+                backdrop: Df,
+                onChange: Xf
+              }), (0, zf.jsxs)(sf.db, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  Ur(!0)
+                  Cf(!0)
                 },
-                children: [(0, Sr.jsx)(dr.e, {
+                children: [(0, zf.jsx)(Ef.b, {
                   name: "expand"
-                }), " ", or("crosshairSettings:fullScreen")]
+                }), " ", If("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "SettingBox",
-          children: (0, Sr.jsx)(Vx, {
-            settings: gr,
-            touch: xr,
-            backdrop: nr,
-            onChange: Bx.f
+          children: (0, zf.jsx)(Le, {
+            settings: df,
+            touch: ef,
+            backdrop: Df,
+            onChange: ue.e
           })
-        }), (0, Sr.jsx)(Ex, {
-          settings: gr,
-          onChange: Bx.f
-        }), xr && (0, Sr.jsx)(km.e, {
-          note: (0, Om.d)(xr, Zr.touchActionButtons) ? or("crosshairSettings:touchNote") : void 0
-        }), (0, Sr.jsx)(Jm, {
-          settings: gr,
-          onChange: Bx.f
-        }), Nr && (0, Sr.jsx)(Xx, {
-          settings: gr,
-          touch: xr,
-          backdrop: nr,
-          onBackdrop: Br,
-          inGame: "inGame" === Vr,
-          onChange: Bx.f,
+        }), (0, zf.jsx)(ze, {
+          settings: df,
+          onChange: ue.e
+        }), ef && (0, zf.jsx)(Vb.c, {
+          note: (0, Sb.h)(ef, nf.touchActionButtons) ? If("crosshairSettings:touchNote") : void 0
+        }), (0, zf.jsx)(Gb, {
+          settings: df,
+          onChange: ue.e
+        }), of && (0, zf.jsx)(ce, {
+          settings: df,
+          touch: ef,
+          backdrop: Df,
+          onBackdrop: Xf,
+          inGame: "inGame" === Lf,
+          onChange: ue.e,
           onClose: () => {
-            Ur(!1)
+            Cf(!1)
           }
         })]
       })
     }
-    var zx = or(11410),
-      Dx = or(1681),
-      px = or(7198),
-      Kx = or(37352),
-      Lx = or(5953),
-      lx = or(2289),
-      Qx = or(37360),
-      Fx = or(11536),
-      ax = or(1050);
-    const Cx = (0, mr.memo)((function() {
+    var Ce = If(11382),
+      we = If(1716),
+      Ue = If(7167),
+      Je = If(37348),
+      re = If(5946),
+      Te = If(2375),
+      Oe = If(37352),
+      ke = If(11505),
+      Ke = If(1081);
+    const le = (0, bf.memo)((function() {
       const {
-        clientEscMenuOptions: rr
-      } = (0, wr.s)(["clientEscMenuOptions"]), {
-        recording: Wr,
-        clipping: or,
-        hasClipBuffer: xr
-      } = (0, Fo.j)("replayRecorder"), Vr = (0, Fo.h)("connectedGame", (rr => rr.replay)), dr = (0, Lx.m)(), Rr = !1 === (0, Kr.n)("canRecordReplays"), gr = !(0, Qx.f)();
-      (0, mr.useEffect)((() => {
-        Qr.gameBridge.send("setRecorderPrefs", {
-          clipping: rr.enableClipping,
-          clipSeconds: rr.clipDurationSeconds
+        clientEscMenuOptions: ff
+      } = (0, Af.m)(["clientEscMenuOptions"]), {
+        recording: tf,
+        clipping: If,
+        hasClipBuffer: ef
+      } = (0, KI.i)("replayRecorder"), Lf = (0, KI.g)("connectedGame", (ff => ff.replay)), Ef = (0, re.o)(), af = !1 === (0, rf.j)("canRecordReplays"), df = !(0, Oe.h)();
+      (0, bf.useEffect)((() => {
+        kf.gameBridge.send("setRecorderPrefs", {
+          clipping: ff.enableClipping,
+          clipSeconds: ff.clipDurationSeconds
         })
-      }), [rr.enableClipping, rr.clipDurationSeconds]);
-      const nr = dr || Vr,
-        Er = !nr && !Rr && !gr,
-        Br = Wr || Er,
-        Nr = Er,
-        Ur = Nr && or && !Wr;
+      }), [ff.enableClipping, ff.clipDurationSeconds]);
+      const Df = Ef || Lf,
+        uf = !Df && !af && !df,
+        Xf = tf || uf,
+        of = uf,
+        Cf = of && If && !tf;
 
-      function zr() {
-        Br && Qr.gameBridge.send("toggleRecording", null)
+      function wf() {
+        Xf && kf.gameBridge.send("toggleRecording", null)
       }
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Sr.jsx)("div", {
+          children: [(0, zf.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: Wr ? (0, Sr.jsxs)(Sr.Fragment, {
-              children: [(0, Sr.jsxs)(Xr.T, {
+            children: tf ? (0, zf.jsxs)(zf.Fragment, {
+              children: [(0, zf.jsxs)(sf.V, {
                 className: "ReplayViewerCategoryButton",
-                onClick: zr,
-                disabled: !Br,
-                children: [(0, Sr.jsx)("span", {
+                onClick: wf,
+                disabled: !Xf,
+                children: [(0, zf.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, Sr.jsx)(lx.e, {
+                }), (0, zf.jsx)(Te.b, {
                   noaAction: "recordGame"
                 })]
-              }), (0, Sr.jsx)(Kx.e, {
+              }), (0, zf.jsx)(Je.b, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, Sr.jsxs)(Xr.e, {
+            }) : (0, zf.jsxs)(sf.i, {
               className: "ReplayViewerCategoryButton",
-              onClick: zr,
-              disabled: !Br,
-              children: [(0, Sr.jsx)("span", {
+              onClick: wf,
+              disabled: !Xf,
+              children: [(0, zf.jsx)("span", {
                 children: "Start Recording"
-              }), (0, Sr.jsx)(lx.e, {
+              }), (0, zf.jsx)(Te.b, {
                 noaAction: "recordGame"
               })]
             })
-          }), gr && (0, Sr.jsx)("div", {
+          }), df && (0, zf.jsx)("div", {
             className: "ReplayViewerCategoryHint",
-            children: Fx.c.appCantSave.text
-          }), Rr && !gr && (0, Sr.jsx)("div", {
+            children: ke.c.appCantSave.text
+          }), af && !df && (0, zf.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), nr && !Wr && !gr && (0, Sr.jsx)("div", {
+          }), Df && !tf && !df && (0, zf.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Sr.jsx)(fr.b, {
+          children: [(0, zf.jsx)(Yf.e, {
             label: "Enable clipping",
-            checked: rr.enableClipping,
-            disabled: !Nr,
-            onClick: function(rr) {
-              Nr && wr.d.setClientEscMenuOptions({
-                enableClipping: rr
+            checked: ff.enableClipping,
+            disabled: !of,
+            onClick: function(ff) {
+              of && Af.c.setClientEscMenuOptions({
+                enableClipping: ff
               })
             },
-            className: Zr()({
-              SettingBoxDisabled: !Nr
+            className: nf()({
+              SettingBoxDisabled: !of
             })
-          }), (0, Sr.jsx)(fr.i, {
+          }), (0, zf.jsx)(Yf.k, {
             name: "Clip duration (seconds)",
-            min: ax.m,
-            max: ax.k,
-            step: ax.e,
-            initValue: rr.clipDurationSeconds,
-            onChange: function(rr) {
-              wr.d.setClientEscMenuOptions({
-                clipDurationSeconds: rr
+            min: Ke.l,
+            max: Ke.i,
+            step: Ke.c,
+            initValue: ff.clipDurationSeconds,
+            onChange: function(ff) {
+              Af.c.setClientEscMenuOptions({
+                clipDurationSeconds: ff
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !Nr || !rr.enableClipping
+            disabled: !of || !ff.enableClipping
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Sr.jsxs)(Xr.e, {
+          children: [(0, zf.jsxs)(sf.i, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              Ur && Qr.gameBridge.send("saveClip", null)
+              Cf && kf.gameBridge.send("saveClip", null)
             },
-            disabled: !Ur,
-            children: [(0, Sr.jsx)("span", {
+            disabled: !Cf,
+            children: [(0, zf.jsx)("span", {
               children: "Record clip"
-            }), (0, Sr.jsx)(lx.e, {
+            }), (0, zf.jsx)(Te.b, {
               noaAction: "recordClip"
             })]
-          }), rr.enableClipping && !xr && Nr && !Wr && (0, Sr.jsx)("div", {
+          }), ff.enableClipping && !ef && of && !tf && (0, zf.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), Wr && (0, Sr.jsx)("div", {
+          }), tf && (0, zf.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Sr.jsxs)(Xr.e, {
+          children: [(0, zf.jsxs)(sf.i, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, Lx.k)(!0), wr.d.set({
+              (0, re.l)(!0), Af.c.set({
                 openEverythingMenuName: null
               })
             },
-            disabled: dr,
-            children: [(0, Sr.jsx)("span", {
+            disabled: Ef,
+            children: [(0, zf.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, Sr.jsx)(lx.e, {
+            }), (0, zf.jsx)(Te.b, {
               noaAction: "replayViewerOpen"
             })]
-          }), dr && (0, Sr.jsx)("div", {
+          }), Ef && (0, zf.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Sr.jsx)("div", {
+          children: [(0, zf.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, Sr.jsx)("iframe", {
+          }), (0, zf.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -3045,120 +3045,120 @@ export const modules = {
         })]
       })
     }));
-    var Ax = or(4667);
+    var Be = If(4625);
 
-    function fx() {
-      return Promise.all([or.e(104), or.e(171), or.e(169), or.e(165)]).then((() => or(42459))).then((rr => ({
-        default: rr.ShaderPackCategory
-      })), (rr => (console.error("Failed to load the shader pack settings", rr), {
-        default: wx
+    function Qe() {
+      return Promise.all([If.e(104), If.e(171), If.e(169), If.e(165)]).then((() => If(42426))).then((ff => ({
+        default: ff.ShaderPackCategory
+      })), (ff => (console.error("Failed to load the shader pack settings", ff), {
+        default: Ye
       })))
     }
 
-    function wx() {
+    function Ye() {
       const {
-        t: rr
-      } = (0, Rr.v)();
-      return (0, Sr.jsx)("div", {
+        t: ff
+      } = (0, af.B)();
+      return (0, zf.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: rr("shaderPack:tabLoadFailed")
+        children: ff("shaderPack:tabLoadFailed")
       })
     }
-    var Ox = or(1667),
-      kx = or(852);
-    const hx = /party\s*voice/i;
-    let cx = !1;
+    var Ae = If(1708),
+      Se = If(861);
+    const Ve = /party\s*voice/i;
+    let je = !1;
 
-    function bx(rr) {
-      return Object.keys(rr).some((rr => rr.startsWith("__reactFiber$")))
+    function Re(ff) {
+      return Object.keys(ff).some((ff => ff.startsWith("__reactFiber$")))
     }
-    const Gx = ".MenuSideBarBody, .MenuSideBarSection";
+    const Pe = ".MenuSideBarBody, .MenuSideBarSection";
 
-    function tx(rr) {
-      var Wr;
-      return (null !== (Wr = rr.textContent) && void 0 !== Wr ? Wr : "").replace(/\s+/g, " ").trim()
+    function ye(ff) {
+      var tf;
+      return (null !== (tf = ff.textContent) && void 0 !== tf ? tf : "").replace(/\s+/g, " ").trim()
     }
 
-    function ex(rr) {
-      for (const Wr of function(rr) {
-          const Wr = new Set;
-          for (const or of rr.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) Wr.add(or);
-          for (const or of [rr, ...rr.querySelectorAll(Gx)])
-            for (const rr of or.children) Wr.add(rr);
-          return [...Wr]
-        }(rr))
-        if (!bx(Wr) || !Wr.matches(Gx) && hx.test(tx(Wr))) return Wr;
+    function me(ff) {
+      for (const tf of function(ff) {
+          const tf = new Set;
+          for (const If of ff.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) tf.add(If);
+          for (const If of [ff, ...ff.querySelectorAll(Pe)])
+            for (const ff of If.children) tf.add(ff);
+          return [...tf]
+        }(ff))
+        if (!Re(tf) || !tf.matches(Pe) && Ve.test(ye(tf))) return tf;
       return null
     }
 
-    function Ix(rr) {
-      return rr.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function he(ff) {
+      return ff.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const vx = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const ve = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function Mx(rr) {
-      const Wr = document.createTreeWalker(rr, NodeFilter.SHOW_TEXT, {
-        acceptNode: rr => {
-          var Wr, or;
-          return vx.has(null !== (Wr = null === (or = rr.parentElement) || void 0 === or ? void 0 : or.tagName.toUpperCase()) && void 0 !== Wr ? Wr : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function Ne(ff) {
+      const tf = document.createTreeWalker(ff, NodeFilter.SHOW_TEXT, {
+        acceptNode: ff => {
+          var tf, If;
+          return ve.has(null !== (tf = null === (If = ff.parentElement) || void 0 === If ? void 0 : If.tagName.toUpperCase()) && void 0 !== tf ? tf : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let Vr = Wr.nextNode(); null !== Vr; Vr = Wr.nextNode()) {
-        var or;
-        const rr = (null !== (or = Vr.textContent) && void 0 !== or ? or : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== rr) {
-          var mr, xr;
-          return (null !== (mr = null === (xr = rr.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === xr ? void 0 : xr[0]) && void 0 !== mr ? mr : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let Lf = tf.nextNode(); null !== Lf; Lf = tf.nextNode()) {
+        var If;
+        const ff = (null !== (If = Lf.textContent) && void 0 !== If ? If : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== ff) {
+          var bf, ef;
+          return (null !== (bf = null === (ef = ff.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === ef ? void 0 : ef[0]) && void 0 !== bf ? bf : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function Jx(rr, Wr) {
-      const or = Ix(Wr).slice(0, 40) || "blank";
-      return `${(Ix(rr.toLowerCase())||"none").slice(0,Math.max(23,kx.U-1-or.length))}:${or}`.slice(0, kx.U)
+    function Ge(ff, tf) {
+      const If = he(tf).slice(0, 40) || "blank";
+      return `${(he(ff.toLowerCase())||"none").slice(0,Math.max(23,Se.Z-1-If.length))}:${If}`.slice(0, Se.Z)
     }
 
-    function qx(rr, Wr) {
-      const or = 10 ** Wr;
-      return Math.round(rr * or) / or
+    function Ze(ff, tf) {
+      const If = 10 ** tf;
+      return Math.round(ff * If) / If
     }
 
-    function Hx(rr, Wr) {
-      return `${qx(rr,1)}x${qx(Wr,1)}`
+    function xe(ff, tf) {
+      return `${Ze(ff,1)}x${Ze(tf,1)}`
     }
 
-    function ux(rr, Wr, or, mr) {
-      return `${Hx(rr,Wr)}+${qx(or,1)}+${qx(mr,1)}`
+    function ie(ff, tf, If, bf) {
+      return `${xe(ff,tf)}+${Ze(If,1)}+${Ze(bf,1)}`
     }
 
-    function Tx() {
-      var rr, Wr;
-      const or = [`inner ${Hx(window.innerWidth,window.innerHeight)}`, `screen ${Hx(window.screen.width,window.screen.height)}`],
-        mr = window.visualViewport;
-      mr && or.push(`visual ${ux(mr.width,mr.height,mr.offsetLeft,mr.offsetTop)}@${qx(mr.scale,2)}`), or.push(`dpr ${qx(window.devicePixelRatio,2)}`, "fullscreen " + ((0, Qo.v)() ? "yes" : "no"));
-      const xr = null === (rr = window.screen.orientation) || void 0 === rr ? void 0 : rr.type;
-      xr && or.push(`orientation ${xr}`);
-      const Vr = null !== (Wr = document.getElementById("wasm-game-canvas")) && void 0 !== Wr ? Wr : document.getElementById("noa-canvas");
-      if (Vr) {
-        const rr = Vr.getBoundingClientRect(),
-          Wr = "hidden" === getComputedStyle(Vr).visibility ? " hidden" : "";
-        or.push(`canvas ${ux(rr.width,rr.height,rr.left,rr.top)}${Wr}`)
-      } else or.push("canvas none");
-      return or.join(" ")
+    function Me() {
+      var ff, tf;
+      const If = [`inner ${xe(window.innerWidth,window.innerHeight)}`, `screen ${xe(window.screen.width,window.screen.height)}`],
+        bf = window.visualViewport;
+      bf && If.push(`visual ${ie(bf.width,bf.height,bf.offsetLeft,bf.offsetTop)}@${Ze(bf.scale,2)}`), If.push(`dpr ${Ze(window.devicePixelRatio,2)}`, "fullscreen " + ((0, kI.n)() ? "yes" : "no"));
+      const ef = null === (ff = window.screen.orientation) || void 0 === ff ? void 0 : ff.type;
+      ef && If.push(`orientation ${ef}`);
+      const Lf = null !== (tf = document.getElementById("wasm-game-canvas")) && void 0 !== tf ? tf : document.getElementById("noa-canvas");
+      if (Lf) {
+        const ff = Lf.getBoundingClientRect(),
+          tf = "hidden" === getComputedStyle(Lf).visibility ? " hidden" : "";
+        If.push(`canvas ${ie(ff.width,ff.height,ff.left,ff.top)}${tf}`)
+      } else If.push("canvas none");
+      return If.join(" ")
     }
-    let Yx = null;
-    const sx = ["bug", "feedback"],
-      yx = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
-      ix = ["idea", "balance", "like", "dislike", "other"],
-      Px = {
-        bug: yx,
-        feedback: ix
+    let We = null;
+    const qe = ["bug", "feedback"],
+      ge = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
+      pe = ["idea", "balance", "like", "dislike", "other"],
+      Fe = {
+        bug: ge,
+        feedback: pe
       },
-      jx = ["minor", "moderate", "urgent"];
-    const rV = ["image/png", "image/jpeg", "image/webp"],
-      WV = [...rV, "video/mp4", "video/webm"];
-    const oV = {
+      He = ["minor", "moderate", "urgent"];
+    const fL = ["image/png", "image/jpeg", "image/webp"],
+      tL = [...fL, "video/mp4", "video/webm"];
+    const IL = {
         stringLength: 200,
         userAgentLength: 500,
         routeLength: 300,
@@ -3168,264 +3168,264 @@ export const modules = {
         recentErrorMessageLength: 300,
         recentErrorFieldLength: 100
       },
-      mV = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
-    var xV = or(37367),
-      VV = or(1354);
-    const ZV = 1024 * Number.parseInt("32KB", 10),
-      dV = ["recentErrors", "deviceLines"];
+      bL = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
+    var eL = If(37358),
+      LL = If(1404);
+    const nL = 1024 * Number.parseInt("32KB", 10),
+      EL = ["recentErrors", "deviceLines"];
 
-    function RV(rr) {
-      var Wr;
-      return (new TextEncoder).encode(null !== (Wr = JSON.stringify(rr)) && void 0 !== Wr ? Wr : "").length
+    function aL(ff) {
+      var tf;
+      return (new TextEncoder).encode(null !== (tf = JSON.stringify(ff)) && void 0 !== tf ? tf : "").length
     }
 
-    function gV(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
-          var rr, Wr;
-          const or = null !== (rr = null === (Wr = br.userContextManager.peekCurrentUserContext()) || void 0 === Wr ? void 0 : Wr.getMetricsCookies()) && void 0 !== rr ? rr : null;
-          return ZV - (null === or ? 4096 : RV(or) + 512)
+    function dL(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
+          var ff, tf;
+          const If = null !== (ff = null === (tf = Pf.userContextManager.peekCurrentUserContext()) || void 0 === tf ? void 0 : tf.getMetricsCookies()) && void 0 !== ff ? ff : null;
+          return nL - (null === If ? 4096 : aL(If) + 512)
         }(),
-        or = rr;
-      for (const mr of dV) {
-        if (RV(or) <= Wr) break;
-        const rr = {
-          ...or.context
+        If = ff;
+      for (const bf of EL) {
+        if (aL(If) <= tf) break;
+        const ff = {
+          ...If.context
         };
-        delete rr[mr], or = {
-          ...or,
-          context: rr
+        delete ff[bf], If = {
+          ...If,
+          context: ff
         }
       }
-      return or
+      return If
     }
-    var XV = or(705),
-      nV = or(400),
-      SV = or(1778),
-      EV = or(2031),
-      BV = or(5411),
-      NV = or(2181),
-      UV = or(1587),
-      zV = or(1144);
-    async function DV(rr, Wr) {
-      let or;
-      const mr = new Promise((rr => {
-        or = setTimeout((() => {
-          rr(!1)
-        }), Wr)
+    var cL = If(736),
+      sL = If(429),
+      DL = If(1805),
+      zL = If(2078),
+      uL = If(5371),
+      XL = If(2256),
+      oL = If(1628),
+      CL = If(1204);
+    async function wL(ff, tf) {
+      let If;
+      const bf = new Promise((ff => {
+        If = setTimeout((() => {
+          ff(!1)
+        }), tf)
       }));
       try {
-        return await Promise.race([rr.then((() => !0)), mr])
+        return await Promise.race([ff.then((() => !0)), bf])
       } finally {
-        clearTimeout(or)
+        clearTimeout(If)
       }
     }
-    var pV = or(1135),
-      KV = or(1595),
-      LV = or(2158);
-    async function lV(rr) {
-      const Wr = oV,
-        mr = (0, zV.g)(),
-        xr = {
-          build: "" === mr ? String(XV.b) : `${XV.b}+${mr}`,
-          client: NV.o.client,
-          site: cr.siteUsed,
-          userAgent: navigator.userAgent.slice(0, Wr.userAgentLength),
-          language: fW.h.get().getCurrentLanguageCode()
+    var UL = If(1198),
+      JL = If(1632),
+      rL = If(2222);
+    async function TL(ff) {
+      const tf = IL,
+        bf = (0, CL.f)(),
+        ef = {
+          build: "" === bf ? String(cL.e) : `${cL.e}+${bf}`,
+          client: XL.n.client,
+          site: Rf.siteUsed,
+          userAgent: navigator.userAgent.slice(0, tf.userAgentLength),
+          language: St.f.get().getCurrentLanguageCode()
         },
-        Vr = (0, pV.peekVisitSessionId)();
-      null !== Vr && (xr.visitSessionId = Vr);
-      const Zr = (0, SV.b)().route.slice(0, Wr.routeLength);
-      "" !== Zr && (xr.route = Zr), xr.viewport = function() {
-        var rr;
-        return null !== (rr = Yx) && void 0 !== rr ? rr : Tx()
-      }().slice(0, Wr.stringLength);
-      const dr = (0, BV.i)();
-      null !== dr && (xr.replayRecordingId = dr);
-      const Rr = EV.appBridge.appHello;
-      if (Rr) {
-        xr.app = {
-          platform: Rr.platform
+        Lf = (0, UL.peekVisitSessionId)();
+      null !== Lf && (ef.visitSessionId = Lf);
+      const nf = (0, DL.d)().route.slice(0, tf.routeLength);
+      "" !== nf && (ef.route = nf), ef.viewport = function() {
+        var ff;
+        return null !== (ff = We) && void 0 !== ff ? ff : Me()
+      }().slice(0, tf.stringLength);
+      const Ef = (0, uL.g)();
+      null !== Ef && (ef.replayRecordingId = Ef);
+      const af = zL.appBridge.appHello;
+      if (af) {
+        ef.app = {
+          platform: af.platform
         };
-        const rr = [Rr.appVersion, "" === Rr.build ? "" : `(${Rr.build})`].filter(Boolean).join(" ");
-        "" !== rr && (xr.app.version = rr.slice(0, Wr.stringLength))
+        const ff = [af.appVersion, "" === af.build ? "" : `(${af.build})`].filter(Boolean).join(" ");
+        "" !== ff && (ef.app.version = ff.slice(0, tf.stringLength))
       }
-      const gr = (0, KV.j)();
-      null !== gr.renderBackend && (xr.renderBackend = gr.renderBackend.slice(0, Wr.stringLength));
-      const Xr = (0, UV.c)();
-      if (null !== Xr.gameNameWithVariation) {
-        xr.game = Xr.gameNameWithVariation, null !== Xr.lobbyName && (xr.lobby = (0, nV.w)(Xr.lobbyName) ? String(Xr.lobbyName) : "private");
-        const rr = function(rr) {
-          if (null !== rr) try {
-            return new URL(rr).host || void 0
+      const df = (0, JL.i)();
+      null !== df.renderBackend && (ef.renderBackend = df.renderBackend.slice(0, tf.stringLength));
+      const sf = (0, oL.c)();
+      if (null !== sf.gameNameWithVariation) {
+        ef.game = sf.gameNameWithVariation, null !== sf.lobbyName && (ef.lobby = (0, sL.w)(sf.lobbyName) ? String(sf.lobbyName) : "private");
+        const ff = function(ff) {
+          if (null !== ff) try {
+            return new URL(ff).host || void 0
           } catch {
             return
           }
-        }(Xr.websocketUrl);
-        void 0 !== rr && (xr.serverId = rr.slice(0, Wr.stringLength)), null !== gr.fps && (xr.fps = Math.round(10 * gr.fps) / 10), null !== gr.pingMs && (xr.pingMs = Math.round(gr.pingMs))
-      } else void 0 !== rr && "" !== rr && (xr.game = rr.slice(0, Wr.stringLength));
-      const nr = function() {
-        const rr = oV.recentErrorFieldLength;
-        return (0, LV.m)().slice(-oV.recentErrors).map((Wr => {
+        }(sf.websocketUrl);
+        void 0 !== ff && (ef.serverId = ff.slice(0, tf.stringLength)), null !== df.fps && (ef.fps = Math.round(10 * df.fps) / 10), null !== df.pingMs && (ef.pingMs = Math.round(df.pingMs))
+      } else void 0 !== ff && "" !== ff && (ef.game = ff.slice(0, tf.stringLength));
+      const Df = function() {
+        const ff = IL.recentErrorFieldLength;
+        return (0, rL.n)().slice(-IL.recentErrors).map((tf => {
           let {
-            atMs: or,
-            kind: mr,
-            code: xr,
-            message: Vr,
-            fingerprint: Zr
-          } = Wr;
-          const dr = {
-            atMs: Math.round(or),
-            kind: mr.slice(0, rr),
-            code: xr.slice(0, rr),
-            message: Vr
+            atMs: If,
+            kind: bf,
+            code: ef,
+            message: Lf,
+            fingerprint: nf
+          } = tf;
+          const Ef = {
+            atMs: Math.round(If),
+            kind: bf.slice(0, ff),
+            code: ef.slice(0, ff),
+            message: Lf
           };
-          return null !== Zr && (dr.fingerprint = Zr), dr
+          return null !== nf && (Ef.fingerprint = nf), Ef
         }))
       }();
-      nr.length > 0 && (xr.recentErrors = nr);
-      const Sr = await async function() {
-        let rr;
-        return await DV((async () => {
-          const Wr = await or.e(39).then((() => or(37090)));
-          await DV(Wr.clientHintsRead, 300), rr = Wr.debugDeviceLines().slice(0, oV.deviceLines).map((rr => rr.slice(0, oV.deviceLineLength)))
-        })().catch((rr => {
-          console.warn("The player report's device lines didn't load", rr)
-        })), 1500), rr
+      Df.length > 0 && (ef.recentErrors = Df);
+      const zf = await async function() {
+        let ff;
+        return await wL((async () => {
+          const tf = await If.e(39).then((() => If(37085)));
+          await wL(tf.clientHintsRead, 300), ff = tf.debugDeviceLines().slice(0, IL.deviceLines).map((ff => ff.slice(0, IL.deviceLineLength)))
+        })().catch((ff => {
+          console.warn("The player report's device lines didn't load", ff)
+        })), 1500), ff
       }();
-      return void 0 !== Sr && (xr.deviceLines = Sr), xr
+      return void 0 !== zf && (ef.deviceLines = zf), ef
     }
-    let QV = null,
-      FV = !1,
-      aV = null,
-      CV = 0;
-    const AV = new Set;
+    let OL = null,
+      kL = !1,
+      KL = null,
+      lL = 0;
+    const BL = new Set;
 
-    function fV() {
-      return !0 === QV && !FV
+    function QL() {
+      return !0 === OL && !kL
     }
 
-    function wV() {
-      for (const Wr of [...AV]) try {
-        Wr()
-      } catch (rr) {
-        console.warn("A player report listener threw", rr)
+    function YL() {
+      for (const tf of [...BL]) try {
+        tf()
+      } catch (ff) {
+        console.warn("A player report listener threw", ff)
       }
     }
 
-    function OV() {
-      return null !== aV || null !== QV || performance.now() < CV || (aV = (0, gW.i)(RW.y).catch((rr => (console.warn("The player reports flag couldn't be read", rr), null))).then((rr => {
-        if (aV = null, null === rr) return void(CV = performance.now() + 6e4);
-        const Wr = fV();
-        QV = rr, fV() !== Wr && wV()
-      }))), fV()
+    function AL() {
+      return null !== KL || null !== OL || performance.now() < lL || (KL = (0, Dt.j)(st.x).catch((ff => (console.warn("The player reports flag couldn't be read", ff), null))).then((ff => {
+        if (KL = null, null === ff) return void(lL = performance.now() + 6e4);
+        const tf = QL();
+        OL = ff, QL() !== tf && YL()
+      }))), QL()
     }
 
-    function kV(rr) {
+    function SL(ff) {
       const {
-        maxAttachments: Wr,
-        contentTypes: or
-      } = function(rr) {
-        return rr ? {
+        maxAttachments: tf,
+        contentTypes: If
+      } = function(ff) {
+        return ff ? {
           maxAttachments: 2,
-          contentTypes: rV
+          contentTypes: fL
         } : {
           maxAttachments: 5,
-          contentTypes: WV
+          contentTypes: tL
         }
-      }(rr);
+      }(ff);
       return {
-        maxFiles: Wr,
-        contentTypes: or,
+        maxFiles: tf,
+        contentTypes: If,
         maxFileBytes: 10485760,
         minTextLength: 10,
         maxTextLength: 1e3
       }
     }
 
-    function hV() {
-      return kV(function() {
-        var rr;
-        const Wr = null === (rr = br.userContextManager.peekCurrentUserContext()) || void 0 === rr ? void 0 : rr.signedInAccountId();
-        return void 0 === Wr || null === Wr
+    function VL() {
+      return SL(function() {
+        var ff;
+        const tf = null === (ff = Pf.userContextManager.peekCurrentUserContext()) || void 0 === ff ? void 0 : ff.signedInAccountId();
+        return void 0 === tf || null === tf
       }())
     }
 
-    function cV(rr, Wr) {
+    function jL(ff, tf) {
       let {
-        kind: or,
-        category: mr,
-        severity: xr,
-        text: Vr,
-        files: Zr
-      } = rr;
-      if (!(or in Px)) return "invalid";
-      if (!Px[or].includes(mr)) return "badCategory";
-      if (! function(rr, Wr) {
-          return void 0 === Wr || null === Wr ? "bug" !== rr : jx.includes(Wr)
-        }(or, xr)) return "badSeverity";
-      if (Vr.length < Wr.minTextLength) return "textTooShort";
-      if (Vr.length > Wr.maxTextLength) return "textTooLong";
-      if (Zr.length > Wr.maxFiles) return "tooManyAttachments";
-      for (const dr of Zr) {
-        if (!Wr.contentTypes.includes(dr.type)) return "attachmentTypeNotAllowed";
-        if (dr.size < 1) return "invalid";
-        if (dr.size > Wr.maxFileBytes) return "attachmentTooLarge"
+        kind: If,
+        category: bf,
+        severity: ef,
+        text: Lf,
+        files: nf
+      } = ff;
+      if (!(If in Fe)) return "invalid";
+      if (!Fe[If].includes(bf)) return "badCategory";
+      if (! function(ff, tf) {
+          return void 0 === tf || null === tf ? "bug" !== ff : He.includes(tf)
+        }(If, ef)) return "badSeverity";
+      if (Lf.length < tf.minTextLength) return "textTooShort";
+      if (Lf.length > tf.maxTextLength) return "textTooLong";
+      if (nf.length > tf.maxFiles) return "tooManyAttachments";
+      for (const Ef of nf) {
+        if (!tf.contentTypes.includes(Ef.type)) return "attachmentTypeNotAllowed";
+        if (Ef.size < 1) return "invalid";
+        if (Ef.size > tf.maxFileBytes) return "attachmentTooLarge"
       }
       return null
     }
-    async function bV(rr, Wr) {
-      const or = new Set,
-        mr = new Set;
-      return await Promise.all(rr.map((async rr => {
-        const xr = Wr[rr.index];
-        void 0 === xr || mr.has(rr.index) || (mr.add(rr.index), await async function(rr, Wr) {
+    async function RL(ff, tf) {
+      const If = new Set,
+        bf = new Set;
+      return await Promise.all(ff.map((async ff => {
+        const ef = tf[ff.index];
+        void 0 === ef || bf.has(ff.index) || (bf.add(ff.index), await async function(ff, tf) {
           try {
-            const or = await fetch(rr.uploadUrl, {
+            const If = await fetch(ff.uploadUrl, {
                 method: "PUT",
-                headers: rr.headers,
-                body: Wr,
+                headers: ff.headers,
+                body: tf,
                 credentials: "omit",
                 referrerPolicy: "no-referrer",
-                signal: (0, VV.u)(xV.q + (0, xV.s)(Wr.size))
+                signal: (0, LL.t)(eL.s + (0, eL.t)(tf.size))
               }),
-              mr = or.ok || 412 === or.status;
-            return mr || console.warn(`A player report attachment's upload was answered ${or.status}`), mr
-          } catch (or) {
-            return console.warn("A player report attachment didn't upload", or instanceof Error ? or.name : ""), !1
+              bf = If.ok || 412 === If.status;
+            return bf || console.warn(`A player report attachment's upload was answered ${If.status}`), bf
+          } catch (If) {
+            return console.warn("A player report attachment didn't upload", If instanceof Error ? If.name : ""), !1
           }
-        }(rr, xr) && or.add(rr.index))
-      }))), Wr.flatMap(((rr, Wr) => or.has(Wr) ? [] : [Wr]))
+        }(ff, ef) && If.add(ff.index))
+      }))), tf.flatMap(((ff, tf) => If.has(tf) ? [] : [tf]))
     }
 
-    function GV(rr) {
-      if (!(rr instanceof jr.e)) return {
+    function PL(ff) {
+      if (!(ff instanceof tt.d)) return {
         ok: !1,
         reason: "failed"
       };
-      if (435 === rr.httpCode) {
-        const Wr = rr.responseBody,
-          or = function(rr) {
-            return "string" === typeof rr && mV.includes(rr)
-          }(null === Wr || void 0 === Wr ? void 0 : Wr.reason) ? Wr.reason : "invalid";
-        return "disabled" === or ? (function() {
-          const rr = fV();
-          FV = !0, rr && wV()
+      if (435 === ff.httpCode) {
+        const tf = ff.responseBody,
+          If = function(ff) {
+            return "string" === typeof ff && bL.includes(ff)
+          }(null === tf || void 0 === tf ? void 0 : tf.reason) ? tf.reason : "invalid";
+        return "disabled" === If ? (function() {
+          const ff = QL();
+          kL = !0, ff && YL()
         }(), {
           ok: !1,
-          reason: or
-        }) : "rateLimited" === or ? {
+          reason: If
+        }) : "rateLimited" === If ? {
           ok: !1,
-          reason: or
+          reason: If
         } : {
           ok: !1,
           reason: "refused",
-          refusal: or
+          refusal: If
         }
       }
-      return 429 === rr.httpCode ? {
+      return 429 === ff.httpCode ? {
         ok: !1,
         reason: "rateLimited"
-      } : 413 === rr.httpCode || 400 === rr.httpCode ? {
+      } : 413 === ff.httpCode || 400 === ff.httpCode ? {
         ok: !1,
         reason: "refused",
         refusal: "invalid"
@@ -3435,73 +3435,73 @@ export const modules = {
       }
     }
 
-    function tV(rr) {
-      return (0, br.postJsonWithMetricsCookiesAndJsonResponse)(`${oo.clientSideServerUrls.indexUrl}/index/player-report/submit`, rr, {
+    function yL(ff) {
+      return (0, Pf.postJsonWithMetricsCookiesAndJsonResponse)(`${LI.clientSideServerUrls.indexUrl}/index/player-report/submit`, ff, {
         retries: 0
       })
     }
-    async function eV(rr) {
+    async function mL(ff) {
       try {
-        if (!1 === QV || FV) return {
+        if (!1 === OL || kL) return {
           ok: !1,
           reason: "disabled"
         };
-        const or = {
-            ...rr,
-            text: rr.text.trim(),
-            files: [...rr.files]
+        const If = {
+            ...ff,
+            text: ff.text.trim(),
+            files: [...ff.files]
           },
-          mr = cV(or, hV());
-        if (null !== mr) return {
+          bf = jL(If, VL());
+        if (null !== bf) return {
           ok: !1,
           reason: "refused",
-          refusal: mr
+          refusal: bf
         };
-        const xr = or.files.map((rr => ({
-            contentType: rr.type,
-            byteLength: rr.size
+        const ef = If.files.map((ff => ({
+            contentType: ff.type,
+            byteLength: ff.size
           }))),
-          Vr = await lV(or.game).catch((rr => (console.warn("A player report's context couldn't be read", rr), {}))),
-          Zr = {
-            kind: or.kind,
-            category: or.category,
-            text: or.text,
-            attachments: xr,
-            context: Vr
+          Lf = await TL(If.game).catch((ff => (console.warn("A player report's context couldn't be read", ff), {}))),
+          nf = {
+            kind: If.kind,
+            category: If.category,
+            text: If.text,
+            attachments: ef,
+            context: Lf
           };
-        let dr;
-        void 0 !== or.severity && (Zr.severity = or.severity);
+        let Ef;
+        void 0 !== If.severity && (nf.severity = If.severity);
         try {
-          dr = await async function(rr) {
-            const Wr = gV(rr);
+          Ef = await async function(ff) {
+            const tf = dL(ff);
             try {
-              return await tV(Wr)
-            } catch (or) {
-              const mr = gV(rr, 0);
-              if (!(or instanceof jr.e) || 413 !== or.httpCode || JSON.stringify(mr) === JSON.stringify(Wr)) throw or;
-              return await tV(mr)
+              return await yL(tf)
+            } catch (If) {
+              const bf = dL(ff, 0);
+              if (!(If instanceof tt.d) || 413 !== If.httpCode || JSON.stringify(bf) === JSON.stringify(tf)) throw If;
+              return await yL(bf)
             }
-          }(Zr)
-        } catch (Wr) {
-          return GV(Wr)
+          }(nf)
+        } catch (tf) {
+          return PL(tf)
         }
-        const Rr = !0 === dr.attachmentsRefused,
-          gr = Rr ? [] : await bV(Array.isArray(dr.uploads) ? dr.uploads : [], or.files);
+        const af = !0 === Ef.attachmentsRefused,
+          df = af ? [] : await RL(Array.isArray(Ef.uploads) ? Ef.uploads : [], If.files);
         return {
           ok: !0,
-          reportId: String(dr.reportId),
-          attachmentsFailed: gr.length,
-          attachmentsRefused: Rr
+          reportId: String(Ef.reportId),
+          attachmentsFailed: df.length,
+          attachmentsRefused: af
         }
-      } catch (or) {
-        return console.warn("A player report couldn't be sent", or instanceof Error ? or.name : ""), {
+      } catch (If) {
+        return console.warn("A player report couldn't be sent", If instanceof Error ? If.name : ""), {
           ok: !1,
           reason: "failed"
         }
       }
     }
-    var IV = or(4618);
-    const vV = {
+    var hL = If(4573);
+    const vL = {
       kind: "bug",
       categories: {
         bug: null,
@@ -3514,48 +3514,48 @@ export const modules = {
       text: "",
       game: ""
     };
-    let MV = vV,
-      JV = null,
-      qV = 0;
+    let NL = vL,
+      GL = null,
+      ZL = 0;
 
-    function HV() {
-      var rr;
-      const Wr = br.userContextManager.peekCurrentUserContextOwner();
-      return null === Wr ? null : null !== (rr = Wr.signedInAccountId()) && void 0 !== rr ? rr : "guest"
+    function xL() {
+      var ff;
+      const tf = Pf.userContextManager.peekCurrentUserContextOwner();
+      return null === tf ? null : null !== (ff = tf.signedInAccountId()) && void 0 !== ff ? ff : "guest"
     }
 
-    function uV(rr, Wr) {
-      return rr.kind === Wr.kind && rr.categories.bug === Wr.categories.bug && rr.categories.feedback === Wr.categories.feedback && rr.severities.bug === Wr.severities.bug && rr.severities.feedback === Wr.severities.feedback && rr.text === Wr.text && rr.game === Wr.game
+    function iL(ff, tf) {
+      return ff.kind === tf.kind && ff.categories.bug === tf.categories.bug && ff.categories.feedback === tf.categories.feedback && ff.severities.bug === tf.severities.bug && ff.severities.feedback === tf.severities.feedback && ff.text === tf.text && ff.game === tf.game
     }
 
-    function TV() {
-      const rr = HV();
-      return null !== rr && null !== JV && rr !== JV && sV(), {
-        opened: MV,
-        owner: null !== rr && void 0 !== rr ? rr : JV,
-        confirmedSends: qV
+    function ML() {
+      const ff = xL();
+      return null !== ff && null !== GL && ff !== GL && qL(), {
+        opened: NL,
+        owner: null !== ff && void 0 !== ff ? ff : GL,
+        confirmedSends: ZL
       }
     }
 
-    function YV(rr, Wr) {
-      MV = function(rr) {
+    function WL(ff, tf) {
+      NL = function(ff) {
         let {
-          categories: Wr,
-          text: or,
-          game: mr
-        } = rr;
-        return null === Wr.bug && null === Wr.feedback && "" === or && "" === mr
-      }(rr) ? vV : rr, JV = null !== Wr && void 0 !== Wr ? Wr : HV()
+          categories: tf,
+          text: If,
+          game: bf
+        } = ff;
+        return null === tf.bug && null === tf.feedback && "" === If && "" === bf
+      }(ff) ? vL : ff, GL = null !== tf && void 0 !== tf ? tf : xL()
     }
 
-    function sV() {
-      MV = vV, JV = null
+    function qL() {
+      NL = vL, GL = null
     }
-    const yV = {
+    const gL = {
         bug: "feedback:kindBug",
         feedback: "feedback:kindFeedback"
       },
-      iV = {
+      pL = {
         performance: "feedback:bugPerformance",
         connection: "feedback:bugConnection",
         gameplay: "feedback:bugGameplay",
@@ -3569,36 +3569,36 @@ export const modules = {
         social: "feedback:bugSocial",
         other: "feedback:other"
       },
-      PV = {
+      FL = {
         idea: "feedback:feedbackIdea",
         balance: "feedback:feedbackBalance",
         like: "feedback:feedbackLike",
         dislike: "feedback:feedbackDislike",
         other: "feedback:other"
       },
-      jV = {
+      HL = {
         minor: "feedback:severityMinor",
         moderate: "feedback:severityModerate",
         urgent: "feedback:severityUrgent"
       },
-      rZ = {
+      fn = {
         bug: "feedback:describeBug",
         feedback: "feedback:describeFeedback"
       },
-      WZ = 1048576;
+      tn = 1048576;
 
-    function oZ(rr) {
-      return rr.contentTypes.some((rr => rr.startsWith("video/")))
+    function In(ff) {
+      return ff.contentTypes.some((ff => ff.startsWith("video/")))
     }
 
-    function mZ(rr) {
+    function bn(ff) {
       return {
-        min: String(rr.minTextLength),
-        max: String(rr.maxFiles),
-        size: String(Math.floor(rr.maxFileBytes / WZ))
+        min: String(ff.minTextLength),
+        max: String(ff.maxFiles),
+        size: String(Math.floor(ff.maxFileBytes / tn))
       }
     }
-    const xZ = {
+    const en = {
       textTooShort: "feedback:tooShort",
       textTooLong: "feedback:invalid",
       badCategory: "feedback:invalid",
@@ -3609,11 +3609,11 @@ export const modules = {
       invalid: "feedback:invalid"
     };
 
-    function VZ(rr, Wr) {
-      return "attachmentTypeNotAllowed" !== rr || oZ(Wr) ? xZ[rr] : "feedback:fileTypeImages"
+    function Ln(ff, tf) {
+      return "attachmentTypeNotAllowed" !== ff || In(tf) ? en[ff] : "feedback:fileTypeImages"
     }
-    var ZZ = or(5465);
-    const dZ = {
+    var nn = If(5427);
+    const En = {
       png: "image/png",
       jpg: "image/jpeg",
       jpeg: "image/jpeg",
@@ -3622,738 +3622,738 @@ export const modules = {
       webm: "video/webm"
     };
 
-    function RZ(rr) {
-      var Wr;
-      const or = null === (Wr = /\.([a-z0-9]+)$/i.exec(rr.name)) || void 0 === Wr ? void 0 : Wr[1].toLowerCase(),
-        mr = "" === rr.type && void 0 !== or ? dZ[or] : void 0;
-      return void 0 === mr ? rr : new File([rr], rr.name, {
-        type: mr,
-        lastModified: rr.lastModified
+    function an(ff) {
+      var tf;
+      const If = null === (tf = /\.([a-z0-9]+)$/i.exec(ff.name)) || void 0 === tf ? void 0 : tf[1].toLowerCase(),
+        bf = "" === ff.type && void 0 !== If ? En[If] : void 0;
+      return void 0 === bf ? ff : new File([ff], ff.name, {
+        type: bf,
+        lastModified: ff.lastModified
       })
     }
 
-    function gZ(rr, Wr) {
-      return rr.contentTypes.some((rr => rr === Wr))
+    function dn(ff, tf) {
+      return ff.contentTypes.some((ff => ff === tf))
     }
 
-    function XZ(rr) {
+    function cn(ff) {
       let {
-        files: Wr,
-        onChange: or,
-        limits: xr,
-        disabled: Vr
-      } = rr;
+        files: tf,
+        onChange: If,
+        limits: ef,
+        disabled: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, Rr.v)(), gr = (0, mr.useRef)(null), [nr, Er] = (0, mr.useState)(null), Br = mZ(xr);
-      return (0, Sr.jsxs)("div", {
+        t: nf
+      } = (0, af.B)(), df = (0, bf.useRef)(null), [Df, uf] = (0, bf.useState)(null), Xf = bn(ef);
+      return (0, zf.jsxs)("div", {
         className: "PlayerFeedbackAttachments",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "PlayerFeedbackAttachRow",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "PlayerFeedbackHint",
-            children: [oZ(xr) && Zr("feedback:attachHintClips", Br), !oZ(xr) && Zr("feedback:attachHintImages", Br)]
-          }), (0, Sr.jsx)("input", {
-            ref: gr,
+            children: [In(ef) && nf("feedback:attachHintClips", Xf), !In(ef) && nf("feedback:attachHintImages", Xf)]
+          }), (0, zf.jsx)("input", {
+            ref: df,
             type: "file",
-            accept: xr.contentTypes.join(","),
+            accept: ef.contentTypes.join(","),
             multiple: !0,
             hidden: !0,
-            onChange: rr => {
-              var mr;
-              const Vr = Array.from(null !== (mr = rr.target.files) && void 0 !== mr ? mr : []);
-              rr.target.value = "";
-              const Zr = function(rr, Wr, or) {
-                const mr = [...rr];
-                let xr = null;
-                for (const Vr of Wr.map(RZ)) {
-                  let rr = null;
-                  gZ(or, Vr.type) ? 0 === Vr.size ? rr = "invalid" : Vr.size > or.maxFileBytes ? rr = "attachmentTooLarge" : mr.length >= or.maxFiles && (rr = "tooManyAttachments") : rr = "attachmentTypeNotAllowed", null === rr ? mr.push(Vr) : xr ??= rr
+            onChange: ff => {
+              var bf;
+              const Lf = Array.from(null !== (bf = ff.target.files) && void 0 !== bf ? bf : []);
+              ff.target.value = "";
+              const nf = function(ff, tf, If) {
+                const bf = [...ff];
+                let ef = null;
+                for (const Lf of tf.map(an)) {
+                  let ff = null;
+                  dn(If, Lf.type) ? 0 === Lf.size ? ff = "invalid" : Lf.size > If.maxFileBytes ? ff = "attachmentTooLarge" : bf.length >= If.maxFiles && (ff = "tooManyAttachments") : ff = "attachmentTypeNotAllowed", null === ff ? bf.push(Lf) : ef ??= ff
                 }
                 return {
-                  files: mr,
-                  refusal: xr
+                  files: bf,
+                  refusal: ef
                 }
-              }(Wr, Vr, xr);
-              Er(Zr.refusal), or(Zr.files)
+              }(tf, Lf, ef);
+              uf(nf.refusal), If(nf.files)
             }
-          }), (0, Sr.jsx)(Xr.e, {
+          }), (0, zf.jsx)(sf.i, {
             className: "PlayerFeedbackAttachButton",
-            disabled: Vr || Wr.length >= xr.maxFiles,
+            disabled: Lf || tf.length >= ef.maxFiles,
             padMouseOnly: !0,
             onClick: () => {
-              (0, ZZ.g)(gr.current)
+              (0, nn.e)(df.current)
             },
-            children: Zr("feedback:attach")
+            children: nf("feedback:attach")
           })]
-        }), Wr.length > 0 && (0, Sr.jsx)("ul", {
+        }), tf.length > 0 && (0, zf.jsx)("ul", {
           className: "PlayerFeedbackFiles",
           "data-replay-redact": !0,
-          children: Wr.map(((rr, mr) => {
-            return (0, Sr.jsxs)("li", {
+          children: tf.map(((ff, bf) => {
+            return (0, zf.jsxs)("li", {
               className: "PlayerFeedbackFile",
-              children: [(0, Sr.jsx)("span", {
+              children: [(0, zf.jsx)("span", {
                 className: "PlayerFeedbackFileName",
-                children: rr.name
-              }), (0, Sr.jsx)("span", {
+                children: ff.name
+              }), (0, zf.jsx)("span", {
                 className: "PlayerFeedbackFileSize",
-                children: (xr = rr.size, xr >= WZ ? `${(xr/WZ).toFixed(1)} MB` : `${Math.max(1,Math.round(xr/1024))} KB`)
-              }), (0, Sr.jsx)("button", {
+                children: (ef = ff.size, ef >= tn ? `${(ef/tn).toFixed(1)} MB` : `${Math.max(1,Math.round(ef/1024))} KB`)
+              }), (0, zf.jsx)("button", {
                 type: "button",
                 className: "PlayerFeedbackFileRemove",
-                "aria-label": Zr("feedback:removeFile", {
-                  name: rr.name
+                "aria-label": nf("feedback:removeFile", {
+                  name: ff.name
                 }),
                 onClick: () => {
-                  Er(null), or(Wr.filter(((rr, Wr) => Wr !== mr)))
+                  uf(null), If(tf.filter(((ff, tf) => tf !== bf)))
                 },
-                children: (0, Sr.jsx)(dr.e, {
+                children: (0, zf.jsx)(Ef.b, {
                   name: "xmark"
                 })
               })]
-            }, `${mr}:${rr.name}`);
-            var xr
+            }, `${bf}:${ff.name}`);
+            var ef
           }))
-        }), null !== nr && (0, Sr.jsx)("div", {
+        }), null !== Df && (0, zf.jsx)("div", {
           className: "PlayerFeedbackFileRefusal",
           role: "alert",
-          children: Zr(VZ(nr, xr), Br)
+          children: nf(Ln(Df, ef), Xf)
         })]
       })
     }
 
-    function nZ(rr, Wr) {
-      return rr.attachmentsRefused && Wr > 0 ? "feedback:sentWithoutAttachments" : rr.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : "feedback:sent"
+    function sn(ff, tf) {
+      return ff.attachmentsRefused && tf > 0 ? "feedback:sentWithoutAttachments" : ff.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : "feedback:sent"
     }
 
-    function SZ(rr) {
+    function Dn(ff) {
       let {
-        shown: Wr,
-        onSent: or
-      } = rr;
+        shown: tf,
+        onSent: If
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), {
-        gameState: Vr
-      } = (0, wr.s)(["gameState"]), Zr = hV(), [dr] = (0, mr.useState)(TV), {
-        opened: gr
-      } = dr, [nr, Er] = (0, mr.useState)(gr.kind), [Br, Nr] = (0, mr.useState)(gr.categories), [Ur, zr] = (0, mr.useState)(gr.severities), [Dr, pr] = (0, mr.useState)(gr.text), [Kr, Lr] = (0, mr.useState)(gr.game), [Qr, Fr] = (0, mr.useState)([]), [ar, Ar] = (0, mr.useState)(!1), [fr, Or] = (0, mr.useState)(null), [kr, hr] = (0, mr.useState)(0), cr = (0, mr.useRef)(!0), br = (0, mr.useRef)(Wr);
-      br.current = Wr;
-      const Gr = (0, mr.useRef)(!1),
-        tr = (0, mr.useRef)(gr);
-      tr.current = {
-        kind: nr,
-        categories: Br,
-        severities: Ur,
-        text: Dr,
-        game: Kr
-      }, (0, mr.useEffect)((() => () => {
-        cr.current = !1, Gr.current || function(rr, Wr) {
-          Wr.confirmedSends !== qV && uV(rr, Wr.opened) || YV(rr, Wr.owner)
-        }(tr.current, dr)
-      }), [dr]);
-      const er = "bug" === nr,
-        Ir = Br[nr],
-        vr = Ur[nr],
-        Mr = Dr.trim(),
-        Jr = Mr.length >= Zr.minTextLength,
-        qr = null !== Ir && Jr && !ar,
-        Hr = "inGame" !== Vr,
-        ur = !(0, lr.isMobileApp)(),
-        Tr = mZ(Zr),
-        Yr = async () => {
-          if (null === Ir || !qr) return;
-          Ar(!0), Or(null);
-          const rr = Kr.trim(),
-            Wr = {
-              kind: nr,
-              category: Ir,
-              ...null === vr ? {} : {
-                severity: vr
+        t: ef
+      } = (0, af.B)(), {
+        gameState: Lf
+      } = (0, Af.m)(["gameState"]), nf = VL(), [Ef] = (0, bf.useState)(ML), {
+        opened: df
+      } = Ef, [Df, uf] = (0, bf.useState)(df.kind), [Xf, of] = (0, bf.useState)(df.categories), [Cf, wf] = (0, bf.useState)(df.severities), [Uf, Jf] = (0, bf.useState)(df.text), [rf, Tf] = (0, bf.useState)(df.game), [kf, Kf] = (0, bf.useState)([]), [lf, Qf] = (0, bf.useState)(!1), [Yf, Sf] = (0, bf.useState)(null), [Vf, jf] = (0, bf.useState)(0), Rf = (0, bf.useRef)(!0), Pf = (0, bf.useRef)(tf);
+      Pf.current = tf;
+      const yf = (0, bf.useRef)(!1),
+        mf = (0, bf.useRef)(df);
+      mf.current = {
+        kind: Df,
+        categories: Xf,
+        severities: Cf,
+        text: Uf,
+        game: rf
+      }, (0, bf.useEffect)((() => () => {
+        Rf.current = !1, yf.current || function(ff, tf) {
+          tf.confirmedSends !== ZL && iL(ff, tf.opened) || WL(ff, tf.owner)
+        }(mf.current, Ef)
+      }), [Ef]);
+      const hf = "bug" === Df,
+        vf = Xf[Df],
+        Nf = Cf[Df],
+        Gf = Uf.trim(),
+        Zf = Gf.length >= nf.minTextLength,
+        xf = null !== vf && Zf && !lf,
+        Mf = "inGame" !== Lf,
+        Wf = !(0, Of.isMobileApp)(),
+        qf = bn(nf),
+        gf = async () => {
+          if (null === vf || !xf) return;
+          Qf(!0), Sf(null);
+          const ff = rf.trim(),
+            tf = {
+              kind: Df,
+              category: vf,
+              ...null === Nf ? {} : {
+                severity: Nf
               },
-              text: Mr,
-              files: Qr,
-              ...Hr && "" !== rr ? {
-                game: rr
+              text: Gf,
+              files: kf,
+              ...Mf && "" !== ff ? {
+                game: ff
               } : {}
             },
-            mr = tr.current;
-          let xr;
-          Gr.current = !0, YV(mr, dr.owner);
+            bf = mf.current;
+          let ef;
+          yf.current = !0, WL(bf, Ef.owner);
           try {
-            xr = await eV(Wr)
-          } catch (Rr) {
-            console.warn("The feedback form's report threw", Rr), xr = {
+            ef = await mL(tf)
+          } catch (af) {
+            console.warn("The feedback form's report threw", af), ef = {
               ok: !1,
               reason: "failed"
             }
           }
-          if (!0 === xr.ok) return qV++, uV(MV, mr) && sV(), Mo.i.showMessage({
-            translationKey: nZ(xr, Qr.length)
-          }), void or();
-          if (!cr.current || !br.current) {
-            const rr = "disabled" === xr.reason ? "feedback:disabled" : function(rr) {
-              const Wr = HV();
-              return uV(MV, rr) && (null === Wr || null === JV || Wr === JV)
-            }(mr) ? "feedback:failedKept" : "feedback:failed";
-            Mo.i.showMessage({
-              translationKey: rr
+          if (!0 === ef.ok) return ZL++, iL(NL, bf) && qL(), GI.j.showMessage({
+            translationKey: sn(ef, kf.length)
+          }), void If();
+          if (!Rf.current || !Pf.current) {
+            const ff = "disabled" === ef.reason ? "feedback:disabled" : function(ff) {
+              const tf = xL();
+              return iL(NL, ff) && (null === tf || null === GL || tf === GL)
+            }(bf) ? "feedback:failedKept" : "feedback:failed";
+            GI.j.showMessage({
+              translationKey: ff
             })
           }
-          if (!cr.current) return;
-          const Vr = function(rr, Wr) {
-            switch (rr.reason) {
+          if (!Rf.current) return;
+          const Lf = function(ff, tf) {
+            switch (ff.reason) {
               case "rateLimited":
                 return "feedback:rateLimited";
               case "disabled":
                 return "feedback:disabled";
               case "refused":
-                return VZ(rr.refusal, Wr);
+                return Ln(ff.refusal, tf);
               default:
                 return "feedback:failed"
             }
-          }(xr, Zr);
-          Gr.current = !1, Ar(!1), Or(Vr)
-        }, sr = er ? yx.map((rr => ({
-          value: rr,
-          label: xr(iV[rr])
-        }))) : ix.map((rr => ({
-          value: rr,
-          label: xr(PV[rr])
+          }(ef, nf);
+          yf.current = !1, Qf(!1), Sf(Lf)
+        }, pf = hf ? ge.map((ff => ({
+          value: ff,
+          label: ef(pL[ff])
+        }))) : pe.map((ff => ({
+          value: ff,
+          label: ef(FL[ff])
         })));
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "PlayerFeedbackForm",
-        children: [(0, Sr.jsx)("fieldset", {
+        children: [(0, zf.jsx)("fieldset", {
           className: "PlayerFeedbackFieldset",
-          disabled: ar,
-          children: (0, Sr.jsxs)("div", {
+          disabled: lf,
+          children: (0, zf.jsxs)("div", {
             className: "PlayerFeedbackFields",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "PlayerFeedbackRow",
-              children: (0, Sr.jsx)(IV.e, {
+              children: (0, zf.jsx)(hL.b, {
                 className: "PlayerFeedbackKind",
-                ariaLabel: xr("feedback:title"),
-                options: sx.map((rr => ({
-                  value: rr,
-                  label: xr(yV[rr])
+                ariaLabel: ef("feedback:title"),
+                options: qe.map((ff => ({
+                  value: ff,
+                  label: ef(gL[ff])
                 }))),
-                value: nr,
-                onChange: Er
+                value: Df,
+                onChange: uf
               })
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: xr("feedback:type")
-              }), (0, Sr.jsx)(Lo.e, {
-                options: sr,
-                value: null !== Ir && void 0 !== Ir ? Ir : "",
-                placeholder: xr("feedback:chooseType"),
-                disabled: ar,
+                children: ef("feedback:type")
+              }), (0, zf.jsx)(OI.d, {
+                options: pf,
+                value: null !== vf && void 0 !== vf ? vf : "",
+                placeholder: ef("feedback:chooseType"),
+                disabled: lf,
                 revealOnOpen: !0,
                 keyboard: !0,
-                onChange: rr => {
-                  if (er && "social" === rr.value) return hr(kr + 1), void
-                  function(rr) {
-                    "inGame" === rr ? (wr.d.set({
-                      openEverythingMenuName: xo.o.LOBBY_LEADERBOARD
-                    }), Mo.i.showMessage({
+                onChange: ff => {
+                  if (hf && "social" === ff.value) return jf(Vf + 1), void
+                  function(ff) {
+                    "inGame" === ff ? (Af.c.set({
+                      openEverythingMenuName: EI.r.LOBBY_LEADERBOARD
+                    }), GI.j.showMessage({
                       translationKey: "feedback:reportPlayerInGame"
-                    })) : lr.featureFlags.useSocialFeatures ? (wr.d.set({
-                      openEverythingMenuName: xo.o.SOCIAL
-                    }), Mo.i.showMessage({
+                    })) : Of.featureFlags.useSocialFeatures ? (Af.c.set({
+                      openEverythingMenuName: EI.r.SOCIAL
+                    }), GI.j.showMessage({
                       translationKey: "feedback:reportPlayerOutOfGame"
-                    })) : Mo.i.showMessage({
+                    })) : GI.j.showMessage({
                       translationKey: "general:reportFromGame"
                     })
-                  }(Vr);
-                  Nr(er ? {
-                    ...Br,
-                    bug: rr.value
+                  }(Lf);
+                  of(hf ? {
+                    ...Xf,
+                    bug: ff.value
                   } : {
-                    ...Br,
-                    feedback: rr.value
+                    ...Xf,
+                    feedback: ff.value
                   })
                 }
-              }, `${nr}-${kr}`)]
-            }), (0, Sr.jsxs)("div", {
+              }, `${Df}-${Vf}`)]
+            }), (0, zf.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: xr("feedback:howBad")
-              }), (0, Sr.jsx)(IV.e, {
+                children: ef("feedback:howBad")
+              }), (0, zf.jsx)(hL.b, {
                 className: "PlayerFeedbackSeverity",
-                ariaLabel: xr("feedback:howBad"),
-                options: jx.map((rr => ({
-                  value: rr,
-                  label: xr(jV[rr])
+                ariaLabel: ef("feedback:howBad"),
+                options: He.map((ff => ({
+                  value: ff,
+                  label: ef(HL[ff])
                 }))),
-                value: vr,
-                onChange: rr => {
-                  zr({
-                    ...Ur,
-                    [nr]: rr
+                value: Nf,
+                onChange: ff => {
+                  wf({
+                    ...Cf,
+                    [Df]: ff
                   })
                 }
               })]
-            }), Hr && (0, Sr.jsxs)("div", {
+            }), Mf && (0, zf.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: xr("general:game")
-              }), (0, Sr.jsx)(Cr.e, {
+                children: ef("general:game")
+              }), (0, zf.jsx)(Bf.d, {
                 className: "PlayerFeedbackGame",
                 maxLength: 40,
-                defaultValue: gr.game,
-                placeholderText: xr("feedback:gamePlaceholder"),
-                ariaLabel: xr("feedback:gamePlaceholder"),
-                onValueChange: Lr
+                defaultValue: df.game,
+                placeholderText: ef("feedback:gamePlaceholder"),
+                ariaLabel: ef("feedback:gamePlaceholder"),
+                onValueChange: Tf
               })]
-            }), (0, Sr.jsx)(Cr.e, {
+            }), (0, zf.jsx)(Bf.d, {
               className: "PlayerFeedbackText",
               useTextarea: !0,
-              maxLength: Zr.maxTextLength,
-              defaultValue: gr.text,
-              placeholderText: xr(rZ[nr]),
-              ariaLabel: xr(rZ[nr]),
-              onValueChange: pr
-            }), (0, Sr.jsxs)("div", {
+              maxLength: nf.maxTextLength,
+              defaultValue: df.text,
+              placeholderText: ef(fn[Df]),
+              ariaLabel: ef(fn[Df]),
+              onValueChange: Jf
+            }), (0, zf.jsxs)("div", {
               className: "PlayerFeedbackUnderText",
-              children: [(0, Sr.jsxs)("div", {
+              children: [(0, zf.jsxs)("div", {
                 className: "PlayerFeedbackHint",
-                children: [!Jr && xr("feedback:tooShort", Tr), Jr && null === Ir && xr("feedback:chooseTypeToSend")]
-              }), (0, Sr.jsx)("div", {
+                children: [!Zf && ef("feedback:tooShort", qf), Zf && null === vf && ef("feedback:chooseTypeToSend")]
+              }), (0, zf.jsx)("div", {
                 className: "PlayerFeedbackCount",
-                children: `${Dr.length} / ${Zr.maxTextLength}`
+                children: `${Uf.length} / ${nf.maxTextLength}`
               })]
-            }), ur && (0, Sr.jsx)(XZ, {
-              files: Qr,
-              onChange: Fr,
-              limits: Zr,
-              disabled: ar
-            }), er && (0, Sr.jsx)("div", {
+            }), Wf && (0, zf.jsx)(cn, {
+              files: kf,
+              onChange: Kf,
+              limits: nf,
+              disabled: lf
+            }), hf && (0, zf.jsx)("div", {
               className: "PlayerFeedbackHint",
-              children: xr("feedback:playerReportNote")
+              children: ef("feedback:playerReportNote")
             })]
           })
-        }), null !== fr && (0, Sr.jsx)("div", {
+        }), null !== Yf && (0, zf.jsx)("div", {
           className: "PlayerFeedbackError",
           role: "alert",
-          children: xr(fr, Tr)
-        }), (0, Sr.jsx)("div", {
+          children: ef(Yf, qf)
+        }), (0, zf.jsx)("div", {
           className: "PlayerFeedbackActions",
-          children: (0, Sr.jsx)(Xr.e, {
+          children: (0, zf.jsx)(sf.i, {
             className: "PlayerFeedbackSend",
             onClick: () => {
-              Yr()
+              gf()
             },
-            disabled: !qr,
-            loading: ar,
-            children: xr("feedback:send")
+            disabled: !xf,
+            loading: lf,
+            children: ef("feedback:send")
           })
         })]
       })
     }
 
-    function EZ(rr) {
+    function zn(ff) {
       let {
-        showing: Wr
-      } = rr;
-      const [or, xr] = (0, mr.useState)(0);
-      return (0, mr.useEffect)((() => {
-        Wr && function() {
+        showing: tf
+      } = ff;
+      const [If, ef] = (0, bf.useState)(0);
+      return (0, bf.useEffect)((() => {
+        tf && function() {
           try {
-            Yx = Tx()
-          } catch (rr) {
-            Yx = null, console.warn("The player report's viewport wasn't read", rr)
+            We = Me()
+          } catch (ff) {
+            We = null, console.warn("The player report's viewport wasn't read", ff)
           }
         }()
-      }), [Wr]), (0, Sr.jsx)("div", {
+      }), [tf]), (0, zf.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, Sr.jsx)(SZ, {
-          shown: Wr,
+        children: (0, zf.jsx)(Dn, {
+          shown: tf,
           onSent: () => {
-            xr((rr => rr + 1))
+            ef((ff => ff + 1))
           }
-        }, or)
+        }, If)
       })
     }
 
-    function BZ() {
-      const [rr, Wr] = (0, mr.useState)(OV);
-      return (0, mr.useEffect)((() => {
-        const rr = () => {
-          Wr(OV())
+    function un() {
+      const [ff, tf] = (0, bf.useState)(AL);
+      return (0, bf.useEffect)((() => {
+        const ff = () => {
+          tf(AL())
         };
-        return rr(), or = rr, AV.add(or), () => {
-          AV.delete(or)
+        return ff(), If = ff, BL.add(If), () => {
+          BL.delete(If)
         };
-        var or
-      }), []), rr
+        var If
+      }), []), ff
     }
-    const NZ = (0, mr.lazy)((() => or.e(315).then((() => or(42446))).then((rr => ({
-        default: rr.BloxdInformation
+    const Xn = (0, bf.lazy)((() => If.e(315).then((() => If(42415))).then((ff => ({
+        default: ff.BloxdInformation
       }))))),
-      UZ = (0, mr.lazy)(fx);
+      Cn = (0, bf.lazy)(Qe);
 
-    function zZ(rr) {
-      return rr ? "general" : "account"
+    function wn(ff) {
+      return ff ? "general" : "account"
     }
-    const DZ = new Map,
-      pZ = (0, mr.memo)((function(rr) {
+    const Un = new Map,
+      Jn = (0, bf.memo)((function(ff) {
         let {
-          show: Wr,
-          setBeforeResumeCallback: or
-        } = rr;
-        (0, Lr.e)();
+          show: tf,
+          setBeforeResumeCallback: If
+        } = ff;
+        (0, Tf.b)();
         const {
-          gameState: xr,
-          openSettingsCategory: Vr
-        } = (0, wr.s)(["gameState", "openSettingsCategory"]), {
-          userContext: Zr
-        } = (0, Dr.d)(), {
-          t: gr
-        } = (0, Rr.v)(), nr = (0, zr.d)(), Er = BZ(), Br = (0, Kr.n)("minChunkAddDist"), Nr = "inGame" === xr, [Cr, Ar] = (0, mr.useState)(zZ(Nr)), [fr, Or] = (0, mr.useState)(null), [hr, br] = (0, mr.useState)([]), Gr = (0, mr.useRef)(function() {
-          const rr = new Date,
-            Wr = 6 * (rr.getMonth() + rr.getDate()) % xo.x.length;
-          return [...xo.x, ...xo.x].slice(Wr, Wr + 6)
-        }()), tr = (0, mr.useRef)(null), er = (0, mr.useRef)(null), Ir = (0, ho.i)(Dx.k, (0, Dx.e)()), vr = Object.keys(Ax.b).filter((rr => {
-          switch (rr) {
+          gameState: ef,
+          openSettingsCategory: Lf
+        } = (0, Af.m)(["gameState", "openSettingsCategory"]), {
+          userContext: nf
+        } = (0, Uf.c)(), {
+          t: df
+        } = (0, af.B)(), Df = (0, wf.e)(), uf = un(), Xf = (0, rf.j)("minChunkAddDist"), of = "inGame" === ef, [Bf, Qf] = (0, bf.useState)(wn(of)), [Yf, Sf] = (0, bf.useState)(null), [jf, Pf] = (0, bf.useState)([]), yf = (0, bf.useRef)(function() {
+          const ff = new Date,
+            tf = 6 * (ff.getMonth() + ff.getDate()) % EI.A.length;
+          return [...EI.A, ...EI.A].slice(tf, tf + 6)
+        }()), mf = (0, bf.useRef)(null), hf = (0, bf.useRef)(null), vf = (0, jI.f)(we.i, (0, we.d)()), Nf = Object.keys(Be.b).filter((ff => {
+          switch (ff) {
             case "replayViewer":
-              return Nr;
+              return of;
             case "developerTools":
-              return (0, pr.i)(Zr);
+              return (0, Jf.f)(nf);
             case "texturePack":
-              return lr.featureFlags.settings.canChangeTexturePack;
-            case "vS":
-              return lr.featureFlags.settings.canUseShaderPacks;
+              return Of.featureFlags.settings.canChangeTexturePack;
+            case "yD":
+              return Of.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return lr.featureFlags.useSocialFeatures || null !== Zr.dailyDrop;
+              return Of.featureFlags.useSocialFeatures || null !== nf.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== cr.siteUsed;
+              return "crazygames" !== Rf.siteUsed;
             case "controller":
-              return lr.featureFlags.useControllerSupport && (Ir || "controller" === Cr);
+              return Of.featureFlags.useControllerSupport && (vf || "controller" === Bf);
             case "feedback":
-              return Er;
+              return uf;
             default:
               return !0
           }
         }));
-        (0, ho.e)("toggleFullCoordinateOverlay", (() => {
-          const rr = Um("showCoordinates") && Um("showChunkCoordinates") && Um("showFPS");
-          Km("showCoordinates", !rr), Km("showChunkCoordinates", !rr), Km("showFPS", !rr), nr()
-        })), (0, ho.e)("updatedChunkLoadDist", (() => {
-          nr()
-        })), (0, mr.useEffect)((() => {
-          if (Or(null), null === wr.d.get("openSettingsCategory")) {
-            const rr = (0, Ox.k)() ? DZ.get(Nr) : void 0;
-            Ar(rr && vr.includes(rr) ? rr : zZ(Nr))
+        (0, jI.e)("toggleFullCoordinateOverlay", (() => {
+          const ff = Cb("showCoordinates") && Cb("showChunkCoordinates") && Cb("showFPS");
+          rb("showCoordinates", !ff), rb("showChunkCoordinates", !ff), rb("showFPS", !ff), Df()
+        })), (0, jI.e)("updatedChunkLoadDist", (() => {
+          Df()
+        })), (0, bf.useEffect)((() => {
+          if (Sf(null), null === Af.c.get("openSettingsCategory")) {
+            const ff = (0, Ae.i)() ? Un.get(of) : void 0;
+            Qf(ff && Nf.includes(ff) ? ff : wn(of))
           }
-        }), [Wr]), (0, mr.useEffect)((() => {
-          if (Wr && er.current) return function(rr) {
-            if (cx) return () => {};
-            let Wr = null,
-              or = null;
-            const mr = () => {
-                var rr;
-                null !== or && (clearTimeout(or), or = null), null === (rr = Wr) || void 0 === rr || rr.disconnect(), Wr = null
+        }), [tf]), (0, bf.useEffect)((() => {
+          if (tf && hf.current) return function(ff) {
+            if (je) return () => {};
+            let tf = null,
+              If = null;
+            const bf = () => {
+                var ff;
+                null !== If && (clearTimeout(If), If = null), null === (ff = tf) || void 0 === ff || ff.disconnect(), tf = null
               },
-              xr = () => {
-                const Wr = ex(rr);
-                null !== Wr && (cx = !0, mr(), (0, yW.reportAnalyticsClick)({
+              ef = () => {
+                const tf = me(ff);
+                null !== tf && (je = !0, bf(), (0, Ht.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: Jx(window.location.hostname, Mx(Wr))
+                  value: Ge(window.location.hostname, Ne(tf))
                 }))
               };
-            return or = setTimeout((() => {
-              or = null, xr(), cx || (Wr = new MutationObserver(xr), Wr.observe(rr, {
+            return If = setTimeout((() => {
+              If = null, ef(), je || (tf = new MutationObserver(ef), tf.observe(ff, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), mr
-          }(er.current)
-        }), [Wr]), (0, mr.useEffect)((() => {
-          null !== Vr && (Ar(Vr), DZ.set(Nr, Vr), wr.d.set({
+            }), 2e3), bf
+          }(hf.current)
+        }), [tf]), (0, bf.useEffect)((() => {
+          null !== Lf && (Qf(Lf), Un.set(of, Lf), Af.c.set({
             openSettingsCategory: null
           }))
-        }), [Vr, Nr]), (0, mr.useLayoutEffect)((() => {
-          tr.current && (tr.current.scrollTop = 0)
-        }), [Cr, Wr]), (0, mr.useEffect)((() => {
-          "updateLog" === Cr && (0, ar.b)().then(br)
-        }), [Cr]), (0, mr.useEffect)((() => {
-          if ((0, xm.E)(Br)) return;
-          const [rr, Wr] = (0, Sm.f)(), [or, mr] = (0, Po.c)(Br), xr = (0, nm.h)(Br[0], rr, or), Vr = (0, nm.h)(Br[1], Wr, mr);
-          Qr.gameBridge.send("setChunkAddDistance", {
-            horizontal: xr,
-            vertical: Vr
+        }), [Lf, of]), (0, bf.useLayoutEffect)((() => {
+          mf.current && (mf.current.scrollTop = 0)
+        }), [Bf, tf]), (0, bf.useEffect)((() => {
+          "updateLog" === Bf && (0, lf.b)().then(Pf)
+        }), [Bf]), (0, bf.useEffect)((() => {
+          if ((0, Lb.D)(Xf)) return;
+          const [ff, tf] = (0, zb.g)(), [If, bf] = (0, HI.c)(Xf), ef = (0, Db.d)(Xf[0], ff, If), Lf = (0, Db.d)(Xf[1], tf, bf);
+          kf.gameBridge.send("setChunkAddDistance", {
+            horizontal: ef,
+            vertical: Lf
           })
-        }), [Br]);
-        const Mr = (0, mr.useCallback)((async () => {
-          fr && (await fr(), Or(null))
-        }), [fr]);
+        }), [Xf]);
+        const Gf = (0, bf.useCallback)((async () => {
+          Yf && (await Yf(), Sf(null))
+        }), [Yf]);
 
-        function Jr() {
-          wr.d.set({
+        function Zf() {
+          Af.c.set({
             openEverythingMenuName: null
           })
         }
-        return (0, mr.useEffect)((() => {
-          or((() => Mr))
-        }), [Mr, or]), (0, Sr.jsxs)("div", {
+        return (0, bf.useEffect)((() => {
+          If((() => Gf))
+        }), [Gf, If]), (0, zf.jsxs)("div", {
           className: "SettingsMenu Menu",
-          style: Wr ? {} : {
+          style: tf ? {} : {
             display: "none"
           },
-          children: [(0, Sr.jsx)(Ur, {
-            columnRef: er,
-            shown: Wr,
-            items: vr.map((rr => {
-              const Wr = Ax.b[rr].icon;
+          children: [(0, zf.jsx)(Cf, {
+            columnRef: hf,
+            shown: tf,
+            items: Nf.map((ff => {
+              const tf = Be.b[ff].icon;
               return {
-                id: rr,
-                faIcon: "string" === typeof Wr ? Wr : void 0,
-                iconElement: "string" === typeof Wr ? void 0 : (0, Sr.jsx)(Wr, {}),
-                title: gr(Ax.b[rr].displayName),
+                id: ff,
+                faIcon: "string" === typeof tf ? tf : void 0,
+                iconElement: "string" === typeof tf ? void 0 : (0, zf.jsx)(tf, {}),
+                title: df(Be.b[ff].displayName),
                 redDot: !1
               }
             })),
-            selectedItemId: Cr,
-            onClick: rr => {
-              !async function(rr) {
-                await Mr(), Ar(rr), DZ.set(Nr, rr)
-              }(rr)
+            selectedItemId: Bf,
+            onClick: ff => {
+              !async function(ff) {
+                await Gf(), Qf(ff), Un.set(of, ff)
+              }(ff)
             }
-          }), (0, Sr.jsxs)("div", {
-            ref: tr,
+          }), (0, zf.jsxs)("div", {
+            ref: mf,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === Cr && (0, Sr.jsx)(Do, {
-              showing: Wr,
-              inGame: Nr
-            }), "general" === Cr && (0, Sr.jsx)(wo, {
-              inGame: Nr
-            }), "audio" === Cr && (0, Sr.jsx)(Oo, {}), "notifications" === Cr && (0, Sr.jsx)(io, {}), "graphics" === Cr && (0, Sr.jsx)(fm, {
-              minChunkAddDist: null !== Br && void 0 !== Br ? Br : [2, 2],
-              getValue: Um,
-              onChange: Km,
-              setApplySettingsCallback: Or
-            }), "controls" === Cr && (0, Sr.jsx)(wm.e, {}), "crosshair" === Cr && (0, Sr.jsx)(Ux, {
-              showing: Wr
-            }), "controller" === Cr && lr.featureFlags.useControllerSupport && (0, Sr.jsx)(zx.d, {}), lr.featureFlags.settings.canChangeTexturePack && "texturePack" === Cr && (0, Sr.jsx)(px.b, {}), lr.featureFlags.settings.canUseShaderPacks && "vS" === Cr && (0, Sr.jsx)(mr.Suspense, {
+            children: ["account" === Bf && (0, zf.jsx)(JI, {
+              showing: tf,
+              inGame: of
+            }), "general" === Bf && (0, zf.jsx)(AI, {
+              inGame: of
+            }), "audio" === Bf && (0, zf.jsx)(SI, {}), "notifications" === Bf && (0, zf.jsx)(FI, {}), "graphics" === Bf && (0, zf.jsx)(Yb, {
+              minChunkAddDist: null !== Xf && void 0 !== Xf ? Xf : [2, 2],
+              getValue: Cb,
+              onChange: rb,
+              setApplySettingsCallback: Sf
+            }), "controls" === Bf && (0, zf.jsx)(Ab.i, {}), "crosshair" === Bf && (0, zf.jsx)(oe, {
+              showing: tf
+            }), "controller" === Bf && Of.featureFlags.useControllerSupport && (0, zf.jsx)(Ce.b, {}), Of.featureFlags.settings.canChangeTexturePack && "texturePack" === Bf && (0, zf.jsx)(Ue.d, {}), Of.featureFlags.settings.canUseShaderPacks && "yD" === Bf && (0, zf.jsx)(bf.Suspense, {
               fallback: null,
-              children: (0, Sr.jsx)(UZ, {
-                setApplySettingsCallback: Or
+              children: (0, zf.jsx)(Cn, {
+                setApplySettingsCallback: Sf
               })
-            }), "updateLog" === Cr && (0, Sr.jsx)("div", {
+            }), "updateLog" === Bf && (0, zf.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Sr.jsx)("div", {
+              children: (0, zf.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: hr.map(((rr, Wr) => (0, Sr.jsx)(Fr.e, {
-                  updateLog: rr,
-                  index: Wr,
-                  close: Jr
-                }, Wr)))
+                children: jf.map(((ff, tf) => (0, zf.jsx)(Kf.c, {
+                  updateLog: ff,
+                  index: tf,
+                  close: Zf
+                }, tf)))
               })
-            }), "information" === Cr && (0, Sr.jsx)("div", {
+            }), "information" === Bf && (0, zf.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Sr.jsx)(mr.Suspense, {
+              children: (0, zf.jsx)(bf.Suspense, {
                 fallback: null,
-                children: (0, Sr.jsx)(NZ, {})
+                children: (0, zf.jsx)(Xn, {})
               })
-            }), "alternativeDomains" === Cr && (0, Sr.jsxs)("div", {
+            }), "alternativeDomains" === Bf && (0, zf.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: gr("settingsMenu:unblockedDomainsDescription")
-              }), (0, Sr.jsx)("div", {
+                children: df("settingsMenu:unblockedDomainsDescription")
+              }), (0, zf.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: Gr.current.map((rr => (0, Sr.jsxs)(Xr.e, {
+                children: yf.current.map((ff => (0, zf.jsxs)(sf.i, {
                   onClick: () => {
-                    window.open(`https://${rr}`)
+                    window.open(`https://${ff}`)
                   },
-                  children: [(0, Sr.jsx)(dr.e, {
+                  children: [(0, zf.jsx)(Ef.b, {
                     name: "arrow-up-right-from-square"
-                  }), " ", rr]
-                }, rr)))
+                  }), " ", ff]
+                }, ff)))
               })]
-            }), "replayViewer" === Cr && (0, Sr.jsx)(Cx, {}), "developerTools" === Cr && (0, Sr.jsx)("div", {
+            }), "replayViewer" === Bf && (0, zf.jsx)(le, {}), "developerTools" === Bf && (0, zf.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Sr.jsx)(kr, {
-                setApplySettingsCallback: Or
+              children: (0, zf.jsx)(Vf, {
+                setApplySettingsCallback: Sf
               })
-            }), "feedback" === Cr && (0, Sr.jsx)(EZ, {
-              showing: Wr
-            }), null !== fr && (0, Sr.jsx)("div", {
+            }), "feedback" === Bf && (0, zf.jsx)(zn, {
+              showing: tf
+            }), null !== Yf && (0, zf.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, Sr.jsx)(Xr.e, {
+              children: (0, zf.jsx)(sf.i, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: Mr,
-                children: gr("general:apply")
+                onClick: Gf,
+                children: df("general:apply")
               })
             })]
           })]
         })
       }));
-    var KZ = or(4481),
-      LZ = or(2944),
-      lZ = or(4859);
-    const QZ = (0, mr.lazy)((() => (0, KZ.b)((rr => rr.loadCharacterCustomisationUI()), (rr => rr.CharacterCustomisationUI)))),
-      FZ = "openCustomisationTab";
+    var rn = If(4461),
+      Tn = If(3013),
+      On = If(4820);
+    const kn = (0, bf.lazy)((() => (0, rn.d)((ff => ff.loadCharacterCustomisationUI()), (ff => ff.CharacterCustomisationUI)))),
+      Kn = "openCustomisationTab";
 
-    function aZ(rr) {
-      var Wr, or, xr;
+    function Bn(ff) {
+      var tf, If, ef;
       let {
-        show: Vr
-      } = rr;
+        show: Lf
+      } = ff;
       const {
-        userContext: Zr
-      } = (0, Dr.d)(), dr = (0, NW.usePurchasesAllowed)(), Rr = (0, mr.useRef)(null);
-      var gr, Xr;
-      Zr !== br.NULL_USER_CONTEXT && (null === (Wr = Rr.current) || void 0 === Wr ? void 0 : Wr.whamm) !== Zr.whamm && (Rr.current = {
-        whamm: Zr.whamm,
-        mountKey: (null !== (gr = null === (Xr = Rr.current) || void 0 === Xr ? void 0 : Xr.mountKey) && void 0 !== gr ? gr : -1) + 1
+        userContext: nf
+      } = (0, Uf.c)(), Ef = (0, wt.usePurchasesAllowed)(), af = (0, bf.useRef)(null);
+      var df, sf;
+      nf !== Pf.NULL_USER_CONTEXT && (null === (tf = af.current) || void 0 === tf ? void 0 : tf.whamm) !== nf.whamm && (af.current = {
+        whamm: nf.whamm,
+        mountKey: (null !== (df = null === (sf = af.current) || void 0 === sf ? void 0 : sf.mountKey) && void 0 !== df ? df : -1) + 1
       });
-      const [nr, Er] = (0, mr.useState)("characters"), [Br, Nr] = (0, mr.useState)({
+      const [Df, uf] = (0, bf.useState)("characters"), [Xf, of] = (0, bf.useState)({
         tab: "characters",
         seq: 0
-      }), zr = rr => {
-        Nr((Wr => ({
-          tab: rr,
-          seq: Wr.seq + 1
+      }), wf = ff => {
+        of((tf => ({
+          tab: ff,
+          seq: tf.seq + 1
         })))
       };
-      (0, ho.e)(FZ, zr);
-      const pr = null !== (0, lZ.k)(),
-        Kr = Zr.getOwnedCosmeticPacks(),
-        Lr = xo.Hb.filter((rr => "pet" === rr || "aura" === rr || "hands" === rr || "walk" === rr ? pr || (0, LZ.p)(rr).some((Wr => Wr !== `${rr}_none` && (0, LZ.F)(rr, Wr, Kr))) : "cape" !== rr && "nameColour" !== rr || ((0, Yr.c)(Zr.getPlayerRanks()) || dr || "cape" === rr && (0, LZ.p)(rr).some((Wr => !(0, LZ.t)(rr, Wr) && (0, LZ.F)(rr, Wr, Kr)))))).join(),
-        lr = (0, mr.useMemo)((() => Lr.split(",")), [Lr]);
-      if (!Vr) return null;
-      const Qr = lr.map((rr => ({
-        id: rr,
-        faIcon: xo.B[rr],
-        title: xo.C[rr],
+      (0, jI.e)(Kn, wf);
+      const Jf = null !== (0, On.h)(),
+        rf = nf.getOwnedCosmeticPacks(),
+        Tf = EI.Wb.filter((ff => "pet" === ff || "aura" === ff || "hands" === ff || "walk" === ff ? Jf || (0, Tn.u)(ff).some((tf => tf !== `${ff}_none` && (0, Tn.M)(ff, tf, rf))) : "cape" !== ff && "nameColour" !== ff || ((0, gf.c)(nf.getPlayerRanks()) || Ef || "cape" === ff && (0, Tn.u)(ff).some((tf => !(0, Tn.B)(ff, tf) && (0, Tn.M)(ff, tf, rf)))))).join(),
+        Of = (0, bf.useMemo)((() => Tf.split(",")), [Tf]);
+      if (!Lf) return null;
+      const kf = Of.map((ff => ({
+        id: ff,
+        faIcon: EI.K[ff],
+        title: EI.M[ff],
         redDot: !1
       })));
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "Menu CharCustomisation",
-        children: [(0, Sr.jsx)(Ur, {
-          items: Qr,
-          selectedItemId: nr,
-          onClick: rr => {
-            zr(rr)
+        children: [(0, zf.jsx)(Cf, {
+          items: kf,
+          selectedItemId: Df,
+          onClick: ff => {
+            wf(ff)
           }
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "MenuBody",
-          children: (0, Sr.jsx)(mr.Suspense, {
-            fallback: (0, Sr.jsx)("div", {
+          children: (0, zf.jsx)(bf.Suspense, {
+            fallback: (0, zf.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, Sr.jsx)(Ar.d, {})
+              children: (0, zf.jsx)(Qf.d, {})
             }),
-            children: (0, Sr.jsx)(QZ, {
-              sections: lr,
-              jump: Br,
-              onSectionShown: Er
-            }, null !== (or = null === (xr = Rr.current) || void 0 === xr ? void 0 : xr.mountKey) && void 0 !== or ? or : 0)
+            children: (0, zf.jsx)(kn, {
+              sections: Of,
+              jump: Xf,
+              onSectionShown: uf
+            }, null !== (If = null === (ef = af.current) || void 0 === ef ? void 0 : ef.mountKey) && void 0 !== If ? If : 0)
           })
         })]
       })
     }
-    var CZ = or(1760),
-      AZ = or(1767),
-      fZ = or(37380),
-      wZ = or(6268),
-      OZ = or(5737),
-      kZ = or(5824),
-      hZ = or(11297),
-      cZ = or(37387),
-      bZ = or(37404),
-      GZ = or(2439),
-      tZ = or(7106);
+    var Qn = If(1788),
+      Yn = If(1794),
+      An = If(37375),
+      Sn = If(6271),
+      Vn = If(5727),
+      jn = If(5814),
+      Rn = If(11267),
+      Pn = If(37384),
+      yn = If(37395),
+      mn = If(2535),
+      hn = If(7069);
 
-    function eZ(rr) {
+    function vn(ff) {
       let {
-        item: Wr,
-        size: or
-      } = rr;
+        item: tf,
+        size: If
+      } = ff;
       const {
-        image: mr,
-        schematicId: xr,
-        imageColour: Vr
-      } = Wr;
-      if (xr) return (0, Sr.jsx)("div", {
+        image: bf,
+        schematicId: ef,
+        imageColour: Lf
+      } = tf;
+      if (ef) return (0, zf.jsx)("div", {
         className: "ShopSchematic",
-        style: or && {
-          width: `${or.width}rem`,
-          height: `${or.height}rem`
+        style: If && {
+          width: `${If.width}rem`,
+          height: `${If.height}rem`
         },
-        children: (0, Sr.jsx)(tZ.e, {
+        children: (0, zf.jsx)(hn.e, {
           game: {
-            schematicId: xr
+            schematicId: ef
           }
         })
       });
-      var Zr, Rr, gr;
-      if ((0, GZ.d)(mr)) return or ? (0, Sr.jsx)("div", {
+      var nf, af, df;
+      if ((0, mn.g)(bf)) return If ? (0, zf.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${or.width}rem`,
+          minWidth: `${If.width}rem`,
           height: "0",
-          minHeight: `${or.height}rem`
+          minHeight: `${If.height}rem`
         },
-        children: (0, Sr.jsx)(GZ.b, {
-          itemName: mr,
-          amount: null !== (Zr = Wr.amount) && void 0 !== Zr ? Zr : 0,
-          amountFontSize: or.height / 4 + "rem",
-          enchantmentTier: null === (Rr = Wr.enchant) || void 0 === Rr ? void 0 : Rr.tier
+        children: (0, zf.jsx)(mn.c, {
+          itemName: bf,
+          amount: null !== (nf = tf.amount) && void 0 !== nf ? nf : 0,
+          amountFontSize: If.height / 4 + "rem",
+          enchantmentTier: null === (af = tf.enchant) || void 0 === af ? void 0 : af.tier
         })
-      }) : (0, Sr.jsx)(GZ.b, {
-        itemName: mr,
+      }) : (0, zf.jsx)(mn.c, {
+        itemName: bf,
         amount: 0,
-        enchantmentTier: null === (gr = Wr.enchant) || void 0 === gr ? void 0 : gr.tier
+        enchantmentTier: null === (df = tf.enchant) || void 0 === df ? void 0 : df.tier
       });
-      const Xr = mr.slice(-4);
-      return ".jpg" === Xr || ".png" === Xr ? (0, Sr.jsx)(IZ, {
-        image: mr,
-        width: null === or || void 0 === or ? void 0 : or.width
-      }) : (0, Sr.jsx)(dr.e, {
-        name: mr,
+      const sf = bf.slice(-4);
+      return ".jpg" === sf || ".png" === sf ? (0, zf.jsx)(Nn, {
+        image: bf,
+        width: null === If || void 0 === If ? void 0 : If.width
+      }) : (0, zf.jsx)(Ef.b, {
+        name: bf,
         className: "SelectedItemImage",
         style: {
-          color: Vr
+          color: Lf
         }
       })
     }
 
-    function IZ(rr) {
+    function Nn(ff) {
       let {
-        image: Wr,
-        width: or
-      } = rr;
+        image: tf,
+        width: If
+      } = ff;
       const {
-        gameNameWithVariation: mr
-      } = (0, Fo.j)("connectedGame"), xr = Wr.endsWith(".jpg");
-      return (0, Sr.jsx)("img", {
-        className: Zr()({
-          ShopPixelImage: !xr
+        gameNameWithVariation: bf
+      } = (0, KI.i)("connectedGame"), ef = tf.endsWith(".jpg");
+      return (0, zf.jsx)("img", {
+        className: nf()({
+          ShopPixelImage: !ef
         }),
-        style: void 0 === or ? void 0 : {
-          width: `${xr?1.6*or:or}rem`,
+        style: void 0 === If ? void 0 : {
+          width: `${ef?1.6*If:If}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,Tr.Zb)(mr)}/${Wr}`,
-        alt: Wr,
+        src: `/textures/games/${(0,qf.Tb)(bf)}/${tf}`,
+        alt: tf,
         draggable: !1
       })
     }
-    var vZ = or(2286),
-      MZ = or(37407),
-      JZ = or(1392),
-      qZ = or(2e3),
-      HZ = or(11380),
-      uZ = or(3962),
-      TZ = or(3967),
-      YZ = or(37412);
-    const sZ = [{
+    var Gn = If(2373),
+      Zn = If(37403),
+      xn = If(1440),
+      Mn = If(2047),
+      Wn = If(11362),
+      qn = If(3968),
+      gn = If(3977),
+      pn = If(37405);
+    const Fn = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -4367,240 +4367,240 @@ export const modules = {
       suffix: "K"
     }];
 
-    function yZ(rr) {
+    function Hn(ff) {
       for (const {
-          threshold: Wr,
-          suffix: or
+          threshold: tf,
+          suffix: If
         }
-        of sZ)
-        if (rr >= Wr) {
-          const mr = rr / Wr;
-          return mr >= 100 ? `${Math.floor(mr)}${or}` : mr >= 10 ? `${mr.toFixed(1).replace(/\.0$/,"")}${or}` : `${mr.toFixed(2).replace(/\.?0+$/,"")}${or}`
-        } return String(rr)
+        of Fn)
+        if (ff >= tf) {
+          const bf = ff / tf;
+          return bf >= 100 ? `${Math.floor(bf)}${If}` : bf >= 10 ? `${bf.toFixed(1).replace(/\.0$/,"")}${If}` : `${bf.toFixed(2).replace(/\.?0+$/,"")}${If}`
+        } return String(ff)
     }
-    const iZ = {
+    const fE = {
         normal: "0.8em",
         big: "1em"
       },
-      PZ = (0, mr.memo)((function(rr) {
+      tE = (0, bf.memo)((function(ff) {
         let {
-          item: Wr,
-          amount: or = 0,
-          size: mr = "normal",
-          tier: xr = null
-        } = rr;
-        return (0, Sr.jsx)("div", {
-          className: Zr()("SmpSlot", `SmpSlot-${mr}`),
-          children: Wr && (0, Sr.jsx)(GZ.b, {
-            itemName: Wr,
-            amount: or > 1 ? or : 0,
-            amountFontSize: iZ[mr],
-            enchantmentTier: xr
+          item: tf,
+          amount: If = 0,
+          size: bf = "normal",
+          tier: ef = null
+        } = ff;
+        return (0, zf.jsx)("div", {
+          className: nf()("SmpSlot", `SmpSlot-${bf}`),
+          children: tf && (0, zf.jsx)(mn.c, {
+            itemName: tf,
+            amount: If > 1 ? If : 0,
+            amountFontSize: fE[bf],
+            enchantmentTier: ef
           })
         })
       }));
 
-    function jZ(rr) {
+    function IE(ff) {
       let {
-        amount: Wr,
-        exact: or = !1,
-        className: mr
-      } = rr;
-      return (0, Sr.jsxs)("span", {
-        className: Zr()("SmpGold", mr),
-        children: [(0, Sr.jsx)("span", {
+        amount: tf,
+        exact: If = !1,
+        className: bf
+      } = ff;
+      return (0, zf.jsxs)("span", {
+        className: nf()("SmpGold", bf),
+        children: [(0, zf.jsx)("span", {
           className: "SmpCoin",
-          children: (0, Sr.jsx)(GZ.b, {
+          children: (0, zf.jsx)(mn.c, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), or ? Wr.toLocaleString("en-US") : yZ(Wr)]
+        }), If ? tf.toLocaleString("en-US") : Hn(tf)]
       })
     }
 
-    function rd(rr) {
+    function bE(ff) {
       let {
-        count: Wr = 5,
-        grid: or = !1
-      } = rr;
-      return (0, Sr.jsx)("div", {
-        className: or ? "SmpCardGrid" : "SmpList",
+        count: tf = 5,
+        grid: If = !1
+      } = ff;
+      return (0, zf.jsx)("div", {
+        className: If ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: Wr
-        }, ((rr, Wr) => (0, Sr.jsxs)("div", {
-          className: Zr()(or ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, Sr.jsx)("div", {
-            className: Zr()("SmpSlot", or ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, Sr.jsxs)("div", {
+          length: tf
+        }, ((ff, tf) => (0, zf.jsxs)("div", {
+          className: nf()(If ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, zf.jsx)("div", {
+            className: nf()("SmpSlot", If ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, zf.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, Sr.jsx)("b", {}), (0, Sr.jsx)("small", {})]
-          }), (0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("b", {}), (0, zf.jsx)("small", {})]
+          }), (0, zf.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, Wr)))
+        }, tf)))
       })
     }
 
-    function Wd(rr) {
+    function eE(ff) {
       let {
-        title: Wr,
-        children: or
-      } = rr;
-      return (0, Sr.jsxs)("div", {
+        title: tf,
+        children: If
+      } = ff;
+      return (0, zf.jsxs)("div", {
         className: "SmpEmpty",
-        children: [(0, Sr.jsx)("b", {
-          children: Wr
-        }), or && (0, Sr.jsx)("small", {
-          children: or
+        children: [(0, zf.jsx)("b", {
+          children: tf
+        }), If && (0, zf.jsx)("small", {
+          children: If
         })]
       })
     }
 
-    function od(rr) {
+    function LE(ff) {
       let {
-        entry: Wr
-      } = rr;
-      return (0, Sr.jsx)(Wd, {
-        title: (0, Sr.jsx)(vZ.d, {
-          text: Wr.item.customTitle
+        entry: tf
+      } = ff;
+      return (0, zf.jsx)(eE, {
+        title: (0, zf.jsx)(Gn.d, {
+          text: tf.item.customTitle
         }),
-        children: (0, Sr.jsx)(vZ.d, {
-          text: Wr.item.description
+        children: (0, zf.jsx)(Gn.d, {
+          text: tf.item.description
         })
       })
     }
 
-    function md(rr) {
-      return (0, Sr.jsx)(IV.e, {
-        ...rr,
-        className: Zr()("SmpChoice", rr.className),
+    function nE(ff) {
+      return (0, zf.jsx)(hL.b, {
+        ...ff,
+        className: nf()("SmpChoice", ff.className),
         reselectable: !0
       })
     }
 
-    function xd() {
-      return (0, Sr.jsx)("span", {
+    function EE() {
+      return (0, zf.jsx)("span", {
         className: "SmpLoader",
-        children: (0, Sr.jsx)(Ar.d, {})
+        children: (0, zf.jsx)(Qf.d, {})
       })
     }
 
-    function Vd(rr) {
+    function aE(ff) {
       let {
-        value: Wr,
-        onChange: or,
-        min: xr = 1,
-        max: Vr,
-        step: Zr = 1,
-        label: dr
-      } = rr;
-      const Rr = (0, mr.useRef)(null),
-        gr = (0, mr.useRef)(Wr);
-      gr.current = Wr;
-      const [Xr, nr] = (0, mr.useState)(null), Er = rr => Math.max(xr, Math.min(Vr, Math.floor(rr))), Br = rr => {
-        const Wr = gr.current,
-          mr = "function" === typeof Zr ? Zr(Wr, rr) : Zr,
-          xr = Er(Wr + mr * rr);
-        gr.current = xr, or(xr)
+        value: tf,
+        onChange: If,
+        min: ef = 1,
+        max: Lf,
+        step: nf = 1,
+        label: Ef
+      } = ff;
+      const af = (0, bf.useRef)(null),
+        df = (0, bf.useRef)(tf);
+      df.current = tf;
+      const [sf, Df] = (0, bf.useState)(null), uf = ff => Math.max(ef, Math.min(Lf, Math.floor(ff))), Xf = ff => {
+        const tf = df.current,
+          bf = "function" === typeof nf ? nf(tf, ff) : nf,
+          ef = uf(tf + bf * ff);
+        df.current = ef, If(ef)
       };
-      (0, mr.useEffect)((() => {
-        if (null === Xr) return;
-        let rr;
-        const Wr = () => {
-            nr(null)
+      (0, bf.useEffect)((() => {
+        if (null === sf) return;
+        let ff;
+        const tf = () => {
+            Df(null)
           },
-          or = setTimeout((() => {
-            rr = setInterval((() => {
-              Br(Xr);
-              const rr = gr.current;
-              (Xr > 0 ? rr >= Vr : rr <= xr) && Wr()
+          If = setTimeout((() => {
+            ff = setInterval((() => {
+              Xf(sf);
+              const ff = df.current;
+              (sf > 0 ? ff >= Lf : ff <= ef) && tf()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", Wr), window.addEventListener("pointercancel", Wr), window.addEventListener("blur", Wr), () => {
-          clearTimeout(or), clearInterval(rr), window.removeEventListener("pointerup", Wr), window.removeEventListener("pointercancel", Wr), window.removeEventListener("blur", Wr)
+        return window.addEventListener("pointerup", tf), window.addEventListener("pointercancel", tf), window.addEventListener("blur", tf), () => {
+          clearTimeout(If), clearInterval(ff), window.removeEventListener("pointerup", tf), window.removeEventListener("pointercancel", tf), window.removeEventListener("blur", tf)
         }
-      }), [Xr]), (0, mr.useEffect)((() => {
-        const rr = Rr.current;
-        rr && document.activeElement !== rr && rr.value !== String(Wr) && (rr.value = String(Wr))
-      }), [Wr]), (0, mr.useEffect)((() => {
-        const rr = Rr.current;
-        if (!rr) return;
-        const Wr = () => {
-          rr.value = String(gr.current)
+      }), [sf]), (0, bf.useEffect)((() => {
+        const ff = af.current;
+        ff && document.activeElement !== ff && ff.value !== String(tf) && (ff.value = String(tf))
+      }), [tf]), (0, bf.useEffect)((() => {
+        const ff = af.current;
+        if (!ff) return;
+        const tf = () => {
+          ff.value = String(df.current)
         };
-        return rr.addEventListener("blur", Wr), () => {
-          rr.removeEventListener("blur", Wr)
+        return ff.addEventListener("blur", tf), () => {
+          ff.removeEventListener("blur", tf)
         }
       }), []);
-      const Nr = rr => (0, Sr.jsx)("button", {
+      const of = ff => (0, zf.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${rr>0?"More":"Less"} ${dr}`,
-        disabled: rr > 0 ? Wr >= Vr : Wr <= xr,
-        onPointerDown: Wr => {
-          0 === Wr.button && (Br(rr), nr(rr))
+        "aria-label": `${ff>0?"More":"Less"} ${Ef}`,
+        disabled: ff > 0 ? tf >= Lf : tf <= ef,
+        onPointerDown: tf => {
+          0 === tf.button && (Xf(ff), Df(ff))
         },
-        onKeyDown: Wr => {
-          "Enter" !== Wr.key && " " !== Wr.key || Br(rr)
+        onKeyDown: tf => {
+          "Enter" !== tf.key && " " !== tf.key || Xf(ff)
         },
-        onContextMenu: rr => {
-          rr.preventDefault()
+        onContextMenu: ff => {
+          ff.preventDefault()
         },
-        children: rr > 0 ? "+" : "\u2212"
+        children: ff > 0 ? "+" : "\u2212"
       });
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "SmpStepper",
-        children: [Nr(-1), (0, Sr.jsx)(Cr.e, {
+        children: [of(-1), (0, zf.jsx)(Bf.d, {
           className: "SmpStepperInput",
-          domRef: Rr,
-          defaultValue: String(Wr),
-          ariaLabel: dr,
+          domRef: af,
+          defaultValue: String(tf),
+          ariaLabel: Ef,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: rr => {
-            const Wr = rr.replace(/[^\d]/g, "");
-            Rr.current && Wr !== rr && (Rr.current.value = Wr), "" !== Wr && or(Er(Number(Wr)))
+          onValueChange: ff => {
+            const tf = ff.replace(/[^\d]/g, "");
+            af.current && tf !== ff && (af.current.value = tf), "" !== tf && If(uf(Number(tf)))
           }
-        }), Nr(1)]
+        }), of(1)]
       })
     }
 
-    function Zd(rr) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, rr))) - 1))
+    function dE(ff) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, ff))) - 1))
     }
-    var dd = or(37416),
-      Rd = or(727);
-    const gd = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    Rd.s, Tr.Oc.length;
+    var cE = If(37411),
+      sE = If(755);
+    const DE = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    sE.w, qf.Mc.length;
     new Map;
-    var Xd = or(5636);
+    var zE = If(5567);
 
-    function nd(rr, Wr) {
-      var or;
-      return Wr && (null === (or = rr[Wr]) || void 0 === or ? void 0 : or.smp) || null
+    function uE(ff, tf) {
+      var If;
+      return tf && (null === (If = ff[tf]) || void 0 === If ? void 0 : If.smp) || null
     }
 
-    function Sd(rr, Wr) {
-      const or = [];
-      for (const xr of (0, YZ.n)(rr)) {
-        var mr;
-        const Vr = rr[xr];
-        (null === (mr = Vr.smp) || void 0 === mr ? void 0 : mr.kind) === Wr && or.push({
-          key: xr,
-          item: Vr,
-          meta: Vr.smp
+    function XE(ff, tf) {
+      const If = [];
+      for (const ef of (0, pn.n)(ff)) {
+        var bf;
+        const Lf = ff[ef];
+        (null === (bf = Lf.smp) || void 0 === bf ? void 0 : bf.kind) === tf && If.push({
+          key: ef,
+          item: Lf,
+          meta: Lf.smp
         })
       }
-      return or
+      return If
     }
 
-    function Ed(rr, Wr) {
-      var or;
-      return null !== (or = Sd(rr, Wr)[0]) && void 0 !== or ? or : null
+    function oE(ff, tf) {
+      var If;
+      return null !== (If = XE(ff, tf)[0]) && void 0 !== If ? If : null
     }
-    const Bd = "50% 0% 50% 0%",
-      Nd = [{
+    const CE = "50% 0% 50% 0%",
+      wE = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -4614,746 +4614,746 @@ export const modules = {
         suffix: "s"
       }];
 
-    function Ud(rr) {
-      const Wr = rr - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function UE(ff) {
+      const tf = ff - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: or,
-          suffix: mr
+          divisor: If,
+          suffix: bf
         }
-        of Nd)
-        if (Wr >= or) return `${Math.floor(Wr/or)}${mr}`;
+        of wE)
+        if (tf >= If) return `${Math.floor(tf/If)}${bf}`;
       return "<1s"
     }
 
-    function zd(rr) {
-      const Wr = rr.map(hZ.c),
-        or = [];
-      return Wr.forEach(((rr, mr) => {
-        const xr = function(rr) {
-            const Wr = rr.match(/\d+/);
-            return Wr ? Number(Wr[0]) : 0
-          }(rr),
-          Vr = mr === Wr.length - 1;
-        (Vr || 1 === xr || 10 === xr || 100 === xr) && or.push({
-          label: rr,
-          quantity: xr,
-          isAll: Vr
+    function JE(ff) {
+      const tf = ff.map(Rn.e),
+        If = [];
+      return tf.forEach(((ff, bf) => {
+        const ef = function(ff) {
+            const tf = ff.match(/\d+/);
+            return tf ? Number(tf[0]) : 0
+          }(ff),
+          Lf = bf === tf.length - 1;
+        (Lf || 1 === ef || 10 === ef || 100 === ef) && If.push({
+          label: ff,
+          quantity: ef,
+          isAll: Lf
         })
-      })), or
+      })), If
     }
-    let Dd = null;
+    let rE = null;
 
-    function pd(rr, Wr) {
-      const or = Wr.trim().toLowerCase();
-      if (!or) return [];
-      const mr = rr => {
-          if (rr === or) return 0;
-          if (rr.startsWith(or)) return 1;
-          const Wr = rr.indexOf(or);
-          return -1 === Wr ? -1 : 2 + Wr
+    function TE(ff, tf) {
+      const If = tf.trim().toLowerCase();
+      if (!If) return [];
+      const bf = ff => {
+          if (ff === If) return 0;
+          if (ff.startsWith(If)) return 1;
+          const tf = ff.indexOf(If);
+          return -1 === tf ? -1 : 2 + tf
         },
-        xr = [];
-      for (const dr of rr) {
-        const rr = [mr(dr.lowerLabel), mr(dr.lowerName)].filter((rr => -1 !== rr));
-        rr.length && xr.push({
-          item: dr,
-          rank: Math.min(...rr)
+        ef = [];
+      for (const Ef of ff) {
+        const ff = [bf(Ef.lowerLabel), bf(Ef.lowerName)].filter((ff => -1 !== ff));
+        ff.length && ef.push({
+          item: Ef,
+          rank: Math.min(...ff)
         })
       }
-      if (xr.length > 0) return xr.sort(((rr, Wr) => rr.rank - Wr.rank)).map((rr => rr.item));
-      const Vr = [...or],
-        Zr = rr => {
-          let Wr = 0;
-          for (const or of Vr) {
-            if (Wr = rr.indexOf(or, Wr), -1 === Wr) return !1;
-            Wr++
+      if (ef.length > 0) return ef.sort(((ff, tf) => ff.rank - tf.rank)).map((ff => ff.item));
+      const Lf = [...If],
+        nf = ff => {
+          let tf = 0;
+          for (const If of Lf) {
+            if (tf = ff.indexOf(If, tf), -1 === tf) return !1;
+            tf++
           }
           return !0
         };
-      return rr.filter((rr => Zr(rr.lowerLabel) || Zr(rr.lowerName)))
+      return ff.filter((ff => nf(ff.lowerLabel) || nf(ff.lowerName)))
     }
 
-    function Kd(rr, Wr) {
-      var or;
-      return null !== (or = null === rr || void 0 === rr ? void 0 : rr[Wr]) && void 0 !== or ? or : Wr
+    function OE(ff, tf) {
+      var If;
+      return null !== (If = null === ff || void 0 === ff ? void 0 : ff[tf]) && void 0 !== If ? If : tf
     }
 
-    function Ld(rr, Wr) {
-      const or = rr.userInput;
-      return void 0 !== Wr && "dropdown" === (null === or || void 0 === or ? void 0 : or.type) && or.dropdownOptions.map(hZ.c).includes(Wr) ? Wr : function(rr) {
-        const Wr = rr.userInput;
-        if ("dropdown" !== (null === Wr || void 0 === Wr ? void 0 : Wr.type) || 0 === Wr.dropdownOptions.length) return null;
-        const or = Wr.dropdownOptions.map(hZ.c);
-        return Wr.initialValue && or.includes(Wr.initialValue) ? Wr.initialValue : or[or.length - 1]
-      }(rr)
+    function kE(ff, tf) {
+      const If = ff.userInput;
+      return void 0 !== tf && "dropdown" === (null === If || void 0 === If ? void 0 : If.type) && If.dropdownOptions.map(Rn.e).includes(tf) ? tf : function(ff) {
+        const tf = ff.userInput;
+        if ("dropdown" !== (null === tf || void 0 === tf ? void 0 : tf.type) || 0 === tf.dropdownOptions.length) return null;
+        const If = tf.dropdownOptions.map(Rn.e);
+        return tf.initialValue && If.includes(tf.initialValue) ? tf.initialValue : If[If.length - 1]
+      }(ff)
     }
 
-    function ld(rr) {
-      return void 0 === rr ? "" : JSON.stringify(rr)
+    function KE(ff) {
+      return void 0 === ff ? "" : JSON.stringify(ff)
     }
-    const Qd = (0, mr.createContext)(null);
+    const lE = (0, bf.createContext)(null);
 
-    function Fd() {
-      return (0, mr.useContext)(Qd)
+    function BE() {
+      return (0, bf.useContext)(lE)
     }
-    var Cd = or(4998);
-    const Ad = (0, mr.memo)((function(rr) {
+    var QE = If(4979);
+    const YE = (0, bf.memo)((function(ff) {
         let {
-          name: Wr,
-          label: or,
-          onPick: mr
-        } = rr;
-        return (0, Sr.jsxs)("button", {
+          name: tf,
+          label: If,
+          onPick: bf
+        } = ff;
+        return (0, zf.jsxs)("button", {
           type: "button",
           className: "SmpCatalogueTile",
-          title: or,
+          title: If,
           onClick: () => {
-            mr(Wr)
+            bf(tf)
           },
-          children: [(0, Sr.jsx)(PZ, {
-            item: Wr,
+          children: [(0, zf.jsx)(tE, {
+            item: tf,
             size: "big"
-          }), (0, Sr.jsx)("span", {
-            children: or
+          }), (0, zf.jsx)("span", {
+            children: If
           })]
         })
       })),
-      fd = (0, mr.memo)((function(rr) {
+      AE = (0, bf.memo)((function(ff) {
         let {
-          items: Wr,
-          query: or,
-          onPick: xr
-        } = rr;
+          items: tf,
+          query: If,
+          onPick: ef
+        } = ff;
         const {
-          t: Vr
-        } = (0, Rr.v)(), [Zr, dr] = (0, mr.useState)(new Set), gr = (0, mr.useMemo)((() => function(rr) {
-          const Wr = new Map;
-          for (const or of rr) {
-            let rr = Wr.get(or.category);
-            rr || (rr = [], Wr.set(or.category, rr)), rr.push(or)
+          t: Lf
+        } = (0, af.B)(), [nf, Ef] = (0, bf.useState)(new Set), df = (0, bf.useMemo)((() => function(ff) {
+          const tf = new Map;
+          for (const If of ff) {
+            let ff = tf.get(If.category);
+            ff || (ff = [], tf.set(If.category, ff)), ff.push(If)
           }
-          return [...gd, "other"].filter((rr => Wr.has(rr))).map((rr => ({
-            category: rr,
-            items: Wr.get(rr)
+          return [...DE, "other"].filter((ff => tf.has(ff))).map((ff => ({
+            category: ff,
+            items: tf.get(ff)
           })))
-        }(Wr)), [Wr]), Xr = (0, mr.useMemo)((() => pd(Wr, or).slice(0, 60)), [Wr, or]);
-        return or.trim() ? 0 === Xr.length ? (0, Sr.jsx)(Wd, {
-          title: Vr("smpShop:noItemsFound", {
-            query: or.trim()
+        }(tf)), [tf]), sf = (0, bf.useMemo)((() => TE(tf, If).slice(0, 60)), [tf, If]);
+        return If.trim() ? 0 === sf.length ? (0, zf.jsx)(eE, {
+          title: Lf("smpShop:noItemsFound", {
+            query: If.trim()
           }),
-          children: Vr("smpShop:tryShorterName")
-        }) : (0, Sr.jsx)(Cd.c, {
+          children: Lf("smpShop:tryShorterName")
+        }) : (0, zf.jsx)(QE.e, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: Bd,
-          observerUpdateDeps: [or],
-          children: Xr.map((rr => (0, Sr.jsx)(Ad, {
-            name: rr.name,
-            label: rr.label,
-            onPick: xr
-          }, rr.name)))
-        }) : (0, Sr.jsx)(Sr.Fragment, {
-          children: gr.map((rr => {
+          rootMargin: CE,
+          observerUpdateDeps: [If],
+          children: sf.map((ff => (0, zf.jsx)(YE, {
+            name: ff.name,
+            label: ff.label,
+            onPick: ef
+          }, ff.name)))
+        }) : (0, zf.jsx)(zf.Fragment, {
+          children: df.map((ff => {
             let {
-              category: Wr,
-              items: or
-            } = rr;
-            const mr = Zr.has(Wr) || or.length <= 48,
-              Rr = mr ? or : or.slice(0, 48);
-            return (0, Sr.jsxs)("section", {
+              category: tf,
+              items: If
+            } = ff;
+            const bf = nf.has(tf) || If.length <= 48,
+              af = bf ? If : If.slice(0, 48);
+            return (0, zf.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, Sr.jsxs)("h4", {
-                children: [Vr("other" === Wr ? "smpShop:otherItems" : `creativeInventory:${Wr}`), !mr && (0, Sr.jsx)("button", {
+              children: [(0, zf.jsxs)("h4", {
+                children: [Lf("other" === tf ? "smpShop:otherItems" : `creativeInventory:${tf}`), !bf && (0, zf.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    dr(new Set([...Zr, Wr]))
+                    Ef(new Set([...nf, tf]))
                   },
-                  children: Vr("smpShop:showAll", {
-                    count: or.length
+                  children: Lf("smpShop:showAll", {
+                    count: If.length
                   })
                 })]
-              }), (0, Sr.jsx)(Cd.c, {
+              }), (0, zf.jsx)(QE.e, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: Bd,
-                observerUpdateDeps: [mr],
-                children: Rr.map((rr => (0, Sr.jsx)(Ad, {
-                  name: rr.name,
-                  label: rr.label,
-                  onPick: xr
-                }, rr.name)))
+                rootMargin: CE,
+                observerUpdateDeps: [bf],
+                children: af.map((ff => (0, zf.jsx)(YE, {
+                  name: ff.name,
+                  label: ff.label,
+                  onPick: ef
+                }, ff.name)))
               })]
-            }, Wr)
+            }, tf)
           }))
         })
       }));
 
-    function wd(rr, Wr) {
+    function SE(ff, tf) {
       const {
-        searched: or,
-        shown: xr,
-        searchFor: Vr,
-        loading: Zr
-      } = function(rr, Wr) {
-        var or;
-        const xr = Fd(),
-          [Vr, Zr] = (0, mr.useState)(void 0),
-          dr = (0, mr.useRef)(void 0),
-          Rr = (0, mr.useRef)(0),
-          gr = (0, mr.useRef)(void 0),
-          Xr = null !== (or = null === rr || void 0 === rr ? void 0 : rr.meta.item) && void 0 !== or ? or : null,
-          nr = !!rr && xr.isPending(rr.key);
-        (0, mr.useEffect)((() => {
-          if (!rr || nr || !Wr || void 0 === Vr || Vr === Xr) return;
-          const or = Vr === dr.current && xr.gaveUpAt(rr.key) > Rr.current && gr.current !== Vr;
-          (Vr !== dr.current || or) && xr.act(rr.key, null !== Vr && void 0 !== Vr ? Vr : "*", or) && (or && (gr.current = Vr), dr.current = Vr, Rr.current = Date.now())
-        }), [rr, nr, Wr, Vr, Xr, xr]);
-        const Sr = (0, mr.useCallback)((rr => {
-            dr.current = void 0, gr.current = void 0, Zr(rr)
+        searched: If,
+        shown: ef,
+        searchFor: Lf,
+        loading: nf
+      } = function(ff, tf) {
+        var If;
+        const ef = BE(),
+          [Lf, nf] = (0, bf.useState)(void 0),
+          Ef = (0, bf.useRef)(void 0),
+          af = (0, bf.useRef)(0),
+          df = (0, bf.useRef)(void 0),
+          sf = null !== (If = null === ff || void 0 === ff ? void 0 : ff.meta.item) && void 0 !== If ? If : null,
+          Df = !!ff && ef.isPending(ff.key);
+        (0, bf.useEffect)((() => {
+          if (!ff || Df || !tf || void 0 === Lf || Lf === sf) return;
+          const If = Lf === Ef.current && ef.gaveUpAt(ff.key) > af.current && df.current !== Lf;
+          (Lf !== Ef.current || If) && ef.act(ff.key, null !== Lf && void 0 !== Lf ? Lf : "*", If) && (If && (df.current = Lf), Ef.current = Lf, af.current = Date.now())
+        }), [ff, Df, tf, Lf, sf, ef]);
+        const zf = (0, bf.useCallback)((ff => {
+            Ef.current = void 0, df.current = void 0, nf(ff)
           }), []),
-          Er = void 0 !== Vr && Vr !== Xr && (nr || dr.current !== Vr);
+          uf = void 0 !== Lf && Lf !== sf && (Df || Ef.current !== Lf);
         return {
-          searched: Xr,
-          shown: Er ? Vr : Xr,
-          searchFor: Sr,
-          loading: Er || nr || null !== Xr && !Wr
+          searched: sf,
+          shown: uf ? Lf : sf,
+          searchFor: zf,
+          loading: uf || Df || null !== sf && !tf
         }
-      }(rr, Wr), dr = (0, mr.useMemo)((() => function() {
-        var rr;
-        let Wr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          mr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const xr = `${(0,Xd.h)()}\x1f${Wr.join("\x1e")}\x1f${or.join("\x1e")}\x1f${JSON.stringify(mr)}`;
-        if ((null === (rr = Dd) || void 0 === rr ? void 0 : rr.key) === xr) return Dd.items;
-        const Vr = new Set(or),
-          Zr = new Set,
-          dr = [],
-          Rr = (rr, Wr) => {
-            var or;
-            if (!rr || Zr.has(rr) || Vr.has(rr)) return;
-            Zr.add(rr);
-            const xr = null !== (or = mr[rr]) && void 0 !== or ? or : rr;
-            dr.push({
-              name: rr,
-              label: xr,
-              lowerLabel: xr.toLowerCase(),
-              lowerName: rr.toLowerCase(),
-              category: Wr
+      }(ff, tf), Ef = (0, bf.useMemo)((() => function() {
+        var ff;
+        let tf = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          bf = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const ef = `${(0,zE.l)()}\x1f${tf.join("\x1e")}\x1f${If.join("\x1e")}\x1f${JSON.stringify(bf)}`;
+        if ((null === (ff = rE) || void 0 === ff ? void 0 : ff.key) === ef) return rE.items;
+        const Lf = new Set(If),
+          nf = new Set,
+          Ef = [],
+          af = (ff, tf) => {
+            var If;
+            if (!ff || nf.has(ff) || Lf.has(ff)) return;
+            nf.add(ff);
+            const ef = null !== (If = bf[ff]) && void 0 !== If ? If : ff;
+            Ef.push({
+              name: ff,
+              label: ef,
+              lowerLabel: ef.toLowerCase(),
+              lowerName: ff.toLowerCase(),
+              category: tf
             })
           };
-        for (const Xr of (0, dd.creativeItemIds)()) {
-          var gr;
-          (0, dd.itemIsDisabled)(Xr, !0, !0, !1) || (0, dd.showOnlyInCreativeSearch)(Xr) || Rr((0, Xd.g)(Xr), null !== (gr = (0, dd.creativeCategoryOf)(Xr)) && void 0 !== gr ? gr : "other")
+        for (const sf of (0, cE.creativeItemIds)()) {
+          var df;
+          (0, cE.itemIsDisabled)(sf, !0, !0, !1) || (0, cE.showOnlyInCreativeSearch)(sf) || af((0, zE.h)(sf), null !== (df = (0, cE.creativeCategoryOf)(sf)) && void 0 !== df ? df : "other")
         }
-        for (const Xr of Wr) Rr(Xr, "other");
-        return Dd = {
-          key: xr,
-          items: dr
-        }, dr
-      }(null === rr || void 0 === rr ? void 0 : rr.meta.extra, null === rr || void 0 === rr ? void 0 : rr.meta.excluded, null === rr || void 0 === rr ? void 0 : rr.meta.names)), [null === rr || void 0 === rr ? void 0 : rr.meta.extra, null === rr || void 0 === rr ? void 0 : rr.meta.excluded, null === rr || void 0 === rr ? void 0 : rr.meta.names]), [Rr, gr] = (0, mr.useState)(""), [Xr, nr] = (0, mr.useState)(0), [Sr, Er] = (0, mr.useState)("recent"), Br = (0, mr.useCallback)((rr => {
-        gr(""), nr((rr => rr + 1)), Vr(rr)
-      }), [Vr]), Nr = "browse" === Sr || "" !== Rr.trim();
+        for (const sf of tf) af(sf, "other");
+        return rE = {
+          key: ef,
+          items: Ef
+        }, Ef
+      }(null === ff || void 0 === ff ? void 0 : ff.meta.extra, null === ff || void 0 === ff ? void 0 : ff.meta.excluded, null === ff || void 0 === ff ? void 0 : ff.meta.names)), [null === ff || void 0 === ff ? void 0 : ff.meta.extra, null === ff || void 0 === ff ? void 0 : ff.meta.excluded, null === ff || void 0 === ff ? void 0 : ff.meta.names]), [af, df] = (0, bf.useState)(""), [sf, Df] = (0, bf.useState)(0), [zf, uf] = (0, bf.useState)("recent"), Xf = (0, bf.useCallback)((ff => {
+        df(""), Df((ff => ff + 1)), Lf(ff)
+      }), [Lf]), of = "browse" === zf || "" !== af.trim();
       return {
-        searched: or,
-        shown: xr,
-        searchFor: Vr,
-        loading: Zr,
-        catalogue: dr,
-        names: null === rr || void 0 === rr ? void 0 : rr.meta.names,
-        query: Rr,
-        setQuery: gr,
-        searchBoxKey: Xr,
-        pickItem: Br,
-        setView: Er,
-        browsing: Nr
+        searched: If,
+        shown: ef,
+        searchFor: Lf,
+        loading: nf,
+        catalogue: Ef,
+        names: null === ff || void 0 === ff ? void 0 : ff.meta.names,
+        query: af,
+        setQuery: df,
+        searchBoxKey: sf,
+        pickItem: Xf,
+        setView: uf,
+        browsing: of
       }
     }
 
-    function Od(rr) {
+    function VE(ff) {
       let {
-        browser: Wr,
-        children: or
-      } = rr;
+        browser: tf,
+        children: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)(), xr = Fd();
-      return (0, Sr.jsxs)("div", {
+        t: bf
+      } = (0, af.B)(), ef = BE();
+      return (0, zf.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "SmpSearch",
-          children: (0, Sr.jsx)(Cr.e, {
+          children: (0, zf.jsx)(Bf.d, {
             className: "SmpSearchInput",
-            placeholderText: mr("smpShop:searchPlaceholder"),
-            defaultValue: Wr.query,
-            onValueChange: rr => {
-              Wr.setQuery(rr), Wr.searched && rr.trim() && Wr.searchFor(null)
+            placeholderText: bf("smpShop:searchPlaceholder"),
+            defaultValue: tf.query,
+            onValueChange: ff => {
+              tf.setQuery(ff), tf.searched && ff.trim() && tf.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const rr = pd(Wr.catalogue, Wr.query)[0];
-              rr ? Wr.pickItem(rr.name) : Wr.query.trim() && xr.notify(mr("smpShop:noItemsFound", {
-                query: Wr.query.trim()
+              const ff = TE(tf.catalogue, tf.query)[0];
+              ff ? tf.pickItem(ff.name) : tf.query.trim() && ef.notify(bf("smpShop:noItemsFound", {
+                query: tf.query.trim()
               }))
             }
-          }, Wr.searchBoxKey)
-        }), or]
+          }, tf.searchBoxKey)
+        }), If]
       })
     }
 
-    function kd(rr) {
+    function jE(ff) {
       let {
-        browser: Wr,
-        recentLabel: or,
-        children: mr
-      } = rr;
+        browser: tf,
+        recentLabel: If,
+        children: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("div", {
+        t: ef
+      } = (0, af.B)();
+      return (0, zf.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, Sr.jsx)(md, {
+        children: [(0, zf.jsx)(nE, {
           options: [{
             value: "recent",
-            label: or
+            label: If
           }, {
             value: "browse",
-            label: xr("smpShop:browseItems")
+            label: ef("smpShop:browseItems")
           }],
-          value: Wr.browsing ? "browse" : "recent",
-          onChange: Wr.setView,
-          ariaLabel: xr("smpShop:show")
-        }), !Wr.browsing && mr]
+          value: tf.browsing ? "browse" : "recent",
+          onChange: tf.setView,
+          ariaLabel: ef("smpShop:show")
+        }), !tf.browsing && bf]
       })
     }
 
-    function hd(rr) {
+    function RE(ff) {
       let {
-        item: Wr,
-        names: or,
-        summary: mr,
-        onBack: xr,
-        children: Vr
-      } = rr;
+        item: tf,
+        names: If,
+        summary: bf,
+        onBack: ef,
+        children: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("div", {
+        t: nf
+      } = (0, af.B)();
+      return (0, zf.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, Sr.jsx)(Xr.b, {
+        children: [(0, zf.jsx)(sf.e, {
           className: "SmpBackButton",
-          onClick: xr,
-          children: Zr("general:back")
-        }), (0, Sr.jsx)(PZ, {
-          item: Wr,
+          onClick: ef,
+          children: nf("general:back")
+        }), (0, zf.jsx)(tE, {
+          item: tf,
           size: "big"
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, Sr.jsx)("b", {
-            children: Kd(or, Wr)
-          }), mr && (0, Sr.jsx)("small", {
-            children: mr
+          children: [(0, zf.jsx)("b", {
+            children: OE(If, tf)
+          }), bf && (0, zf.jsx)("small", {
+            children: bf
           })]
-        }), Vr]
+        }), Lf]
       })
     }
 
-    function cd(rr) {
+    function PE(ff) {
       let {
-        browser: Wr,
-        className: or,
-        action: mr,
-        above: xr,
-        list: Vr,
-        summary: dr,
-        recentLabel: Rr,
-        listControls: gr,
-        onBack: Xr
-      } = rr;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("SmpScreen", or),
-        children: [(0, Sr.jsx)(Od, {
-          browser: Wr,
-          children: mr
-        }), Wr.shown && (0, Sr.jsx)(hd, {
-          item: Wr.shown,
-          names: Wr.names,
-          summary: !Wr.loading && dr,
+        browser: tf,
+        className: If,
+        action: bf,
+        above: ef,
+        list: Lf,
+        summary: Ef,
+        recentLabel: af,
+        listControls: df,
+        onBack: sf
+      } = ff;
+      return (0, zf.jsxs)("div", {
+        className: nf()("SmpScreen", If),
+        children: [(0, zf.jsx)(VE, {
+          browser: tf,
+          children: bf
+        }), tf.shown && (0, zf.jsx)(RE, {
+          item: tf.shown,
+          names: tf.names,
+          summary: !tf.loading && Ef,
           onBack: () => {
-            null === Xr || void 0 === Xr || Xr(), Wr.searchFor(null)
+            null === sf || void 0 === sf || sf(), tf.searchFor(null)
           },
-          children: gr
-        }), xr, Wr.shown ? Vr : (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)(kd, {
-            browser: Wr,
-            recentLabel: Rr,
-            children: gr
-          }), Wr.browsing ? (0, Sr.jsx)(fd, {
-            items: Wr.catalogue,
-            query: Wr.query,
-            onPick: Wr.pickItem
-          }) : Vr]
+          children: df
+        }), ef, tf.shown ? Lf : (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)(jE, {
+            browser: tf,
+            recentLabel: af,
+            children: df
+          }), tf.browsing ? (0, zf.jsx)(AE, {
+            items: tf.catalogue,
+            query: tf.query,
+            onPick: tf.pickItem
+          }) : Lf]
         })]
       })
     }
 
-    function bd(rr, Wr) {
-      const or = rr.map((rr => {
+    function yE(ff, tf) {
+      const If = ff.map((ff => {
         let {
-          meta: Wr
-        } = rr;
-        return Wr.pricePerItem
+          meta: tf
+        } = ff;
+        return tf.pricePerItem
       }));
-      return "min" === Wr ? Math.min(...or) : Math.max(...or)
+      return "min" === tf ? Math.min(...If) : Math.max(...If)
     }
-    var Gd = or(8793);
-    const td = (0, mr.memo)((function(rr) {
-      var Wr;
+    var mE = If(8710);
+    const hE = (0, bf.memo)((function(ff) {
+      var tf;
       const {
-        t: or
-      } = (0, Rr.v)(), mr = null === rr.seller, xr = rr.quantity * rr.pricePerItem;
-      return (0, Sr.jsxs)("div", {
-        className: rr.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, Sr.jsx)(PZ, {
-          item: rr.item,
-          amount: rr.quantity,
-          size: rr.grid ? "big" : "normal",
-          tier: rr.tier
-        }), (0, Sr.jsxs)("div", {
+        t: If
+      } = (0, af.B)(), bf = null === ff.seller, ef = ff.quantity * ff.pricePerItem;
+      return (0, zf.jsxs)("div", {
+        className: ff.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, zf.jsx)(tE, {
+          item: ff.item,
+          amount: ff.quantity,
+          size: ff.grid ? "big" : "normal",
+          tier: ff.tier
+        }), (0, zf.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, Sr.jsx)("b", {
-            children: (0, Sr.jsx)(vZ.d, {
-              text: null !== (Wr = rr.title) && void 0 !== Wr ? Wr : `${rr.quantity}x ${rr.item}`
+          children: [(0, zf.jsx)("b", {
+            children: (0, zf.jsx)(Gn.d, {
+              text: null !== (tf = ff.title) && void 0 !== tf ? tf : `${ff.quantity}x ${ff.item}`
             })
-          }), (0, Sr.jsxs)("small", {
+          }), (0, zf.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, Sr.jsx)("span", {
-              children: mr ? or("smpShop:you") : (0, Sr.jsx)(vZ.d, {
+            children: [(0, zf.jsx)("span", {
+              children: bf ? If("smpShop:you") : (0, zf.jsx)(Gn.d, {
                 text: [{
-                  entityName: rr.seller
+                  entityName: ff.seller
                 }]
               })
-            }), (0, Sr.jsx)("span", {
-              children: or("smpShop:timeLeft", {
-                time: Ud(rr.expiresAt)
+            }), (0, zf.jsx)("span", {
+              children: If("smpShop:timeLeft", {
+                time: UE(ff.expiresAt)
               })
             })]
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, Sr.jsx)(jZ, {
-            amount: rr.pricePerItem
-          }), (0, Sr.jsx)("small", {
-            children: or("smpShop:each")
+          children: [(0, zf.jsx)(IE, {
+            amount: ff.pricePerItem
+          }), (0, zf.jsx)("small", {
+            children: If("smpShop:each")
           })]
-        }), (0, Sr.jsx)(Xr.e, {
+        }), (0, zf.jsx)(sf.i, {
           className: "SmpBuyButton",
-          disabled: mr || !rr.canAfford && !rr.busy,
-          loading: rr.busy,
+          disabled: bf || !ff.canAfford && !ff.busy,
+          loading: ff.busy,
           onClick: () => {
-            rr.onBuy(rr.itemKey)
+            ff.onBuy(ff.itemKey)
           },
-          children: mr ? or("smpShop:yours") : (0, Sr.jsx)(jZ, {
-            amount: xr
+          children: bf ? If("smpShop:yours") : (0, zf.jsx)(IE, {
+            amount: ef
           })
         })]
       })
     }));
 
-    function ed(rr) {
+    function vE(ff) {
       let {
-        view: Wr,
-        onChange: or
-      } = rr;
+        view: tf,
+        onChange: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return (0, Sr.jsx)(IV.e, {
+        t: bf
+      } = (0, af.B)();
+      return (0, zf.jsx)(hL.b, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: mr("smpShop:layout"),
+        ariaLabel: bf("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, Sr.jsx)(dr.e, {
+          label: (0, zf.jsx)(Ef.b, {
             name: "list"
           }),
-          ariaLabel: mr("smpShop:listView")
+          ariaLabel: bf("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, Sr.jsx)(dr.e, {
+          label: (0, zf.jsx)(Ef.b, {
             name: "grid-2"
           }),
-          ariaLabel: mr("smpShop:gridView")
+          ariaLabel: bf("smpShop:gridView")
         }],
-        value: Wr,
-        onChange: or
+        value: tf,
+        onChange: If
       })
     }
 
-    function Id(rr) {
+    function NE(ff) {
       let {
-        entries: Wr,
-        view: or
-      } = rr;
+        entries: tf,
+        view: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)(), xr = Fd(), Vr = "grid" === or;
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [!Vr && (0, Sr.jsxs)("div", {
+        t: bf
+      } = (0, af.B)(), ef = BE(), Lf = "grid" === If;
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [!Lf && (0, zf.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, Sr.jsx)("span", {}), (0, Sr.jsx)("span", {
-            children: mr("smpShop:columnItem")
-          }), (0, Sr.jsx)("span", {
-            children: mr("smpShop:columnPriceEach")
-          }), (0, Sr.jsx)("span", {
-            children: mr("smpShop:columnTotal")
+          children: [(0, zf.jsx)("span", {}), (0, zf.jsx)("span", {
+            children: bf("smpShop:columnItem")
+          }), (0, zf.jsx)("span", {
+            children: bf("smpShop:columnPriceEach")
+          }), (0, zf.jsx)("span", {
+            children: bf("smpShop:columnTotal")
           })]
-        }), (0, Sr.jsx)(Cd.c, {
-          lazyLoadedClassName: Vr ? "SmpCardGrid" : "SmpList",
+        }), (0, zf.jsx)(QE.e, {
+          lazyLoadedClassName: Lf ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: Bd,
-          observerUpdateDeps: [Wr.length],
-          children: Wr.map((rr => {
-            var Wr, or;
+          rootMargin: CE,
+          observerUpdateDeps: [tf.length],
+          children: tf.map((ff => {
+            var tf, If;
             let {
-              key: mr,
-              item: Zr,
-              meta: dr
-            } = rr;
-            const Rr = dr.quantity * dr.pricePerItem;
-            return (0, Sr.jsx)(td, {
-              itemKey: mr,
-              item: dr.item,
-              title: Zr.customTitle,
-              quantity: dr.quantity,
-              pricePerItem: dr.pricePerItem,
-              seller: dr.seller,
-              expiresAt: dr.expiresAt,
-              tier: null !== (Wr = null === (or = Zr.enchant) || void 0 === or ? void 0 : or.tier) && void 0 !== Wr ? Wr : null,
-              busy: xr.isPending(mr) || null !== dr.seller && !1 === Zr.canBuy,
-              canAfford: xr.canAfford(Zr, Rr),
-              grid: Vr,
-              onBuy: xr.act
-            }, mr)
+              key: bf,
+              item: nf,
+              meta: Ef
+            } = ff;
+            const af = Ef.quantity * Ef.pricePerItem;
+            return (0, zf.jsx)(hE, {
+              itemKey: bf,
+              item: Ef.item,
+              title: nf.customTitle,
+              quantity: Ef.quantity,
+              pricePerItem: Ef.pricePerItem,
+              seller: Ef.seller,
+              expiresAt: Ef.expiresAt,
+              tier: null !== (tf = null === (If = nf.enchant) || void 0 === If ? void 0 : If.tier) && void 0 !== tf ? tf : null,
+              busy: ef.isPending(bf) || null !== Ef.seller && !1 === nf.canBuy,
+              canAfford: ef.canAfford(nf, af),
+              grid: Lf,
+              onBuy: ef.act
+            }, bf)
           }))
-        }, or)]
+        }, If)]
       })
     }
-    const vd = [1, 10, 100],
-      Md = [1, 10, 100, 999];
+    const GE = [1, 10, 100],
+      ZE = [1, 10, 100, 999];
 
-    function Jd(rr) {
-      var Wr, or, xr, Vr, gr, nr, Er, Br, Nr, Ur;
+    function xE(ff) {
+      var tf, If, ef, Lf, df, Df, uf, Xf, of, Cf;
       const {
-        t: zr
-      } = (0, Rr.v)(), Dr = Fd(), {
-        creator: pr,
-        mode: Kr
-      } = rr, [Lr, lr] = (0, mr.useState)(null !== (Wr = null === pr || void 0 === pr ? void 0 : pr.meta.item) && void 0 !== Wr ? Wr : null), [Qr, Fr] = (0, mr.useState)(1), [ar, Ar] = (0, mr.useState)(0), [fr, wr] = (0, mr.useState)(""), [Or, kr] = (0, mr.useState)(0), hr = (0, mr.useRef)(Lr), cr = (0, mr.useRef)(!1), [br, Gr] = (0, mr.useState)(!1), tr = null !== (or = null === pr || void 0 === pr ? void 0 : pr.meta.item) && void 0 !== or ? or : null, er = null !== (xr = null === pr || void 0 === pr ? void 0 : pr.meta.owned) && void 0 !== xr ? xr : 0;
-      (0, mr.useEffect)((() => {
-        rr.searching || null === tr || tr === hr.current || (hr.current = tr, cr.current = !1, lr(tr), Ar(0), Fr("list" === Kr ? Math.max(1, er) : 1))
-      }), [tr, rr.searching]);
-      const Ir = !!pr && !!Lr && pr.meta.item === Lr,
-        vr = Ir ? pr.meta.owned : null !== (Vr = null === (gr = rr.inventory) || void 0 === gr || null === (nr = gr.find((rr => rr.item === Lr))) || void 0 === nr ? void 0 : nr.quantity) && void 0 !== Vr ? Vr : 0,
-        Mr = "list" === Kr ? Math.max(1, vr) : 45954,
-        Jr = null !== (Er = rr.prices[0]) && void 0 !== Er ? Er : null,
-        qr = rr.prices.length ? Math.round(rr.prices.reduce(((rr, Wr) => rr + Wr), 0) / rr.prices.length) : null,
-        Hr = null === (Br = rr.inventory) || void 0 === Br || null === (Nr = Br.find((rr => rr.item === Lr))) || void 0 === Nr ? void 0 : Nr.sellPrice;
-      (0, mr.useEffect)((() => {
-        var rr;
-        Ir && (Fr((rr => "list" === Kr ? Math.min(Math.max(1, rr), Math.max(1, vr)) : rr)), cr.current || Ar(null !== (rr = null !== Jr && void 0 !== Jr ? Jr : qr) && void 0 !== rr ? rr : Math.max(1, null !== Hr && void 0 !== Hr ? Hr : 1)))
-      }), [Ir, vr, Lr, Jr, qr]);
-      const ur = rr => {
-          cr.current = !0, Ar(rr)
+        t: wf
+      } = (0, af.B)(), Uf = BE(), {
+        creator: Jf,
+        mode: rf
+      } = ff, [Tf, Of] = (0, bf.useState)(null !== (tf = null === Jf || void 0 === Jf ? void 0 : Jf.meta.item) && void 0 !== tf ? tf : null), [kf, Kf] = (0, bf.useState)(1), [lf, Qf] = (0, bf.useState)(0), [Yf, Af] = (0, bf.useState)(""), [Sf, Vf] = (0, bf.useState)(0), jf = (0, bf.useRef)(Tf), Rf = (0, bf.useRef)(!1), [Pf, yf] = (0, bf.useState)(!1), mf = null !== (If = null === Jf || void 0 === Jf ? void 0 : Jf.meta.item) && void 0 !== If ? If : null, hf = null !== (ef = null === Jf || void 0 === Jf ? void 0 : Jf.meta.owned) && void 0 !== ef ? ef : 0;
+      (0, bf.useEffect)((() => {
+        ff.searching || null === mf || mf === jf.current || (jf.current = mf, Rf.current = !1, Of(mf), Qf(0), Kf("list" === rf ? Math.max(1, hf) : 1))
+      }), [mf, ff.searching]);
+      const vf = !!Jf && !!Tf && Jf.meta.item === Tf,
+        Nf = vf ? Jf.meta.owned : null !== (Lf = null === (df = ff.inventory) || void 0 === df || null === (Df = df.find((ff => ff.item === Tf))) || void 0 === Df ? void 0 : Df.quantity) && void 0 !== Lf ? Lf : 0,
+        Gf = "list" === rf ? Math.max(1, Nf) : 45954,
+        Zf = null !== (uf = ff.prices[0]) && void 0 !== uf ? uf : null,
+        xf = ff.prices.length ? Math.round(ff.prices.reduce(((ff, tf) => ff + tf), 0) / ff.prices.length) : null,
+        Mf = null === (Xf = ff.inventory) || void 0 === Xf || null === (of = Xf.find((ff => ff.item === Tf))) || void 0 === of ? void 0 : of.sellPrice;
+      (0, bf.useEffect)((() => {
+        var ff;
+        vf && (Kf((ff => "list" === rf ? Math.min(Math.max(1, ff), Math.max(1, Nf)) : ff)), Rf.current || Qf(null !== (ff = null !== Zf && void 0 !== Zf ? Zf : xf) && void 0 !== ff ? ff : Math.max(1, null !== Mf && void 0 !== Mf ? Mf : 1)))
+      }), [vf, Nf, Tf, Zf, xf]);
+      const Wf = ff => {
+          Rf.current = !0, Qf(ff)
         },
-        Tr = Wr => {
-          var or, mr, xr;
-          hr.current = Wr, cr.current = !1, Gr(!1), wr(""), kr((rr => rr + 1)), lr(Wr), Ar(0), Fr("list" === Kr && null !== (or = null === (mr = rr.inventory) || void 0 === mr || null === (xr = mr.find((rr => rr.item === Wr))) || void 0 === xr ? void 0 : xr.quantity) && void 0 !== or ? or : 1), (null === pr || void 0 === pr ? void 0 : pr.meta.item) !== Wr && rr.onPickItem(Wr)
+        qf = tf => {
+          var If, bf, ef;
+          jf.current = tf, Rf.current = !1, yf(!1), Af(""), Vf((ff => ff + 1)), Of(tf), Qf(0), Kf("list" === rf && null !== (If = null === (bf = ff.inventory) || void 0 === bf || null === (ef = bf.find((ff => ff.item === tf))) || void 0 === ef ? void 0 : ef.quantity) && void 0 !== If ? If : 1), (null === Jf || void 0 === Jf ? void 0 : Jf.meta.item) !== tf && ff.onPickItem(tf)
         },
-        Yr = Qr * ar,
-        sr = "list" === Kr && null !== pr && void 0 !== pr && pr.meta.fee ? function(rr, Wr) {
-          const or = Math.max(0, Wr - rr.taxFreeAllowance);
-          return Math.ceil(Math.round(or * rr.rate * 1e6) / 1e6)
-        }(pr.meta.fee, Yr) : 0,
-        yr = !!pr && Dr.isPending(pr.key),
-        ir = Ir && !rr.searching && Qr >= 1 && ar >= 1 && ("order" === Kr || vr >= Qr) && !yr,
-        Pr = !!Lr && !Ir && !rr.searching && Qr >= 1 && ar >= 1,
-        jr = () => {
-          ir ? Dr.act(pr.key, `${Qr}|${ar}`) : Pr && (rr.onPickItem(Lr), Gr(!0))
+        gf = kf * lf,
+        pf = "list" === rf && null !== Jf && void 0 !== Jf && Jf.meta.fee ? function(ff, tf) {
+          const If = Math.max(0, tf - ff.taxFreeAllowance);
+          return Math.ceil(Math.round(If * ff.rate * 1e6) / 1e6)
+        }(Jf.meta.fee, gf) : 0,
+        Ff = !!Jf && Uf.isPending(Jf.key),
+        Hf = vf && !ff.searching && kf >= 1 && lf >= 1 && ("order" === rf || Nf >= kf) && !Ff,
+        ft = !!Tf && !vf && !ff.searching && kf >= 1 && lf >= 1,
+        tt = () => {
+          Hf ? Uf.act(Jf.key, `${kf}|${lf}`) : ft && (ff.onPickItem(Tf), yf(!0))
         };
-      (0, mr.useEffect)((() => {
-        br && Ir && !rr.searching && (Gr(!1), jr())
-      }), [br, Ir, rr.searching]);
-      const rW = !!Lr && !Ir && (rr.searching || br),
-        WW = Lr ? Kd(rr.names, Lr) : "",
-        oW = (0, mr.useMemo)((() => pd(rr.catalogue, fr).slice(0, 8)), [rr.catalogue, fr]),
-        mW = ("list" === Kr ? vd.filter((rr => rr < vr)) : Md).map((rr => ({
-          value: rr,
-          label: String(rr)
+      (0, bf.useEffect)((() => {
+        Pf && vf && !ff.searching && (yf(!1), tt())
+      }), [Pf, vf, ff.searching]);
+      const It = !!Tf && !vf && (ff.searching || Pf),
+        bt = Tf ? OE(ff.names, Tf) : "",
+        et = (0, bf.useMemo)((() => TE(ff.catalogue, Yf).slice(0, 8)), [ff.catalogue, Yf]),
+        Lt = ("list" === rf ? GE.filter((ff => ff < Nf)) : ZE).map((ff => ({
+          value: ff,
+          label: String(ff)
         })));
-      "list" === Kr && vr > 0 && mW.push({
-        value: vr,
-        label: zr("smpShop:all", {
-          count: vr
+      "list" === rf && Nf > 0 && Lt.push({
+        value: Nf,
+        label: wf("smpShop:all", {
+          count: Nf
         })
       });
-      const xW = [];
-      return null !== Jr && (Jr > 1 && xW.push({
-        value: Jr - 1,
-        label: zr("smpShop:undercut", {
-          price: yZ(Jr - 1)
+      const nt = [];
+      return null !== Zf && (Zf > 1 && nt.push({
+        value: Zf - 1,
+        label: wf("smpShop:undercut", {
+          price: Hn(Zf - 1)
         })
-      }), xW.push({
-        value: Jr,
-        label: zr("smpShop:lowest", {
-          price: yZ(Jr)
+      }), nt.push({
+        value: Zf,
+        label: wf("smpShop:lowest", {
+          price: Hn(Zf)
         })
-      })), null !== qr && qr !== Jr && xW.push({
-        value: qr,
-        label: zr("smpShop:average", {
-          price: yZ(qr)
+      })), null !== xf && xf !== Zf && nt.push({
+        value: xf,
+        label: wf("smpShop:average", {
+          price: Hn(xf)
         })
-      }), (0, Sr.jsxs)("div", {
+      }), (0, zf.jsxs)("div", {
         className: "SmpTradeForm",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, Sr.jsx)("b", {
-            children: zr("list" === Kr ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, Sr.jsx)("button", {
+          children: [(0, zf.jsx)("b", {
+            children: wf("list" === rf ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, zf.jsx)("button", {
             type: "button",
             className: "SmpIconButton",
-            "aria-label": zr("smpShop:close"),
-            onClick: rr.onClose,
-            children: (0, Sr.jsx)(dr.e, {
+            "aria-label": wf("smpShop:close"),
+            onClick: ff.onClose,
+            children: (0, zf.jsx)(Ef.b, {
               name: "xmark"
             })
           })]
-        }), "list" === Kr && (0, Sr.jsx)("div", {
+        }), "list" === rf && (0, zf.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (Ur = rr.inventory) && void 0 !== Ur && Ur.length ? rr.inventory.map((rr => {
+          children: null !== (Cf = ff.inventory) && void 0 !== Cf && Cf.length ? ff.inventory.map((ff => {
             let {
-              item: Wr,
-              quantity: or
-            } = rr;
-            return (0, Sr.jsx)("button", {
+              item: tf,
+              quantity: If
+            } = ff;
+            return (0, zf.jsx)("button", {
               type: "button",
-              title: Wr,
-              className: Zr()("SmpPickerSlot", {
-                SmpPickerSlotOn: Wr === Lr
+              title: tf,
+              className: nf()("SmpPickerSlot", {
+                SmpPickerSlotOn: tf === Tf
               }),
               onClick: () => {
-                Tr(Wr)
+                qf(tf)
               },
-              children: (0, Sr.jsx)(PZ, {
-                item: Wr,
-                amount: or
+              children: (0, zf.jsx)(tE, {
+                item: tf,
+                amount: If
               })
-            }, Wr)
-          })) : (0, Sr.jsx)("span", {
+            }, tf)
+          })) : (0, zf.jsx)("span", {
             className: "SmpMuted",
-            children: zr("smpShop:nothingToList")
+            children: wf("smpShop:nothingToList")
           })
-        }), ("list" === Kr || !Lr) && (0, Sr.jsxs)("div", {
+        }), ("list" === rf || !Tf) && (0, zf.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, Sr.jsx)(Cr.e, {
+          children: [(0, zf.jsx)(Bf.d, {
             className: "SmpSearchInput",
-            placeholderText: zr("list" === Kr ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: fr,
-            onValueChange: wr,
+            placeholderText: wf("list" === rf ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: Yf,
+            onValueChange: Af,
             blurOnEnter: !0,
             onEnter: () => {
-              oW[0] && Tr(oW[0].name)
+              et[0] && qf(et[0].name)
             }
-          }, Or), oW.length > 0 && (0, Sr.jsx)("div", {
+          }, Sf), et.length > 0 && (0, zf.jsx)("div", {
             className: "SmpPicker",
-            children: oW.map((rr => {
+            children: et.map((ff => {
               let {
-                name: Wr
-              } = rr;
-              return (0, Sr.jsx)("button", {
+                name: tf
+              } = ff;
+              return (0, zf.jsx)("button", {
                 type: "button",
-                title: Wr,
-                className: Zr()("SmpPickerSlot", {
-                  SmpPickerSlotOn: Wr === Lr
+                title: tf,
+                className: nf()("SmpPickerSlot", {
+                  SmpPickerSlotOn: tf === Tf
                 }),
                 onClick: () => {
-                  Tr(Wr)
+                  qf(tf)
                 },
-                children: (0, Sr.jsx)(PZ, {
-                  item: Wr
+                children: (0, zf.jsx)(tE, {
+                  item: tf
                 })
-              }, Wr)
+              }, tf)
             }))
           })]
-        }), Lr && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsxs)("div", {
+        }), Tf && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsxs)("div", {
             className: "SmpPickedName",
-            children: [WW, rW && (0, Sr.jsx)(xd, {})]
-          }), (0, Sr.jsxs)("div", {
+            children: [bt, It && (0, zf.jsx)(EE, {})]
+          }), (0, zf.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, Sr.jsxs)("div", {
+            children: [(0, zf.jsxs)("div", {
               className: "SmpField",
-              children: [(0, Sr.jsxs)("span", {
-                children: [zr("smpShop:quantity"), "list" === Kr && Ir && (0, Sr.jsx)("small", {
-                  children: zr("smpShop:youHave", {
-                    count: vr
+              children: [(0, zf.jsxs)("span", {
+                children: [wf("smpShop:quantity"), "list" === rf && vf && (0, zf.jsx)("small", {
+                  children: wf("smpShop:youHave", {
+                    count: Nf
                   })
                 })]
-              }), (0, Sr.jsx)(Vd, {
-                value: Qr,
-                onChange: Fr,
-                max: Mr,
-                label: zr("smpShop:quantity")
-              }), (0, Sr.jsx)(md, {
-                options: mW,
-                value: Qr,
-                onChange: Fr,
-                ariaLabel: zr("smpShop:quantity")
+              }), (0, zf.jsx)(aE, {
+                value: kf,
+                onChange: Kf,
+                max: Gf,
+                label: wf("smpShop:quantity")
+              }), (0, zf.jsx)(nE, {
+                options: Lt,
+                value: kf,
+                onChange: Kf,
+                ariaLabel: wf("smpShop:quantity")
               })]
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "SmpField",
-              children: [(0, Sr.jsx)("span", {
-                children: zr("smpShop:pricePerItem")
-              }), (0, Sr.jsx)(Vd, {
-                value: Math.max(1, ar),
-                onChange: ur,
+              children: [(0, zf.jsx)("span", {
+                children: wf("smpShop:pricePerItem")
+              }), (0, zf.jsx)(aE, {
+                value: Math.max(1, lf),
+                onChange: Wf,
                 max: 9999999,
-                step: Zd,
-                label: zr("smpShop:pricePerItem")
-              }), (0, Sr.jsx)(md, {
-                options: xW,
-                value: ar,
-                onChange: ur,
-                ariaLabel: zr("smpShop:pricePerItem")
+                step: dE,
+                label: wf("smpShop:pricePerItem")
+              }), (0, zf.jsx)(nE, {
+                options: nt,
+                value: lf,
+                onChange: Wf,
+                ariaLabel: wf("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === Kr && (0, Sr.jsxs)("div", {
+          }), "list" === rf && (0, zf.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, Sr.jsxs)("span", {
-              children: [zr("smpShop:youGet"), " ", (0, Sr.jsx)(jZ, {
-                amount: Math.max(0, Yr - sr),
+            children: [(0, zf.jsxs)("span", {
+              children: [wf("smpShop:youGet"), " ", (0, zf.jsx)(IE, {
+                amount: Math.max(0, gf - pf),
                 exact: !0
               })]
-            }), (0, Sr.jsx)("small", {
-              children: sr > 0 ? zr("smpShop:listingFee", {
-                fee: sr.toLocaleString("en-US")
-              }) : zr("smpShop:listingRules")
+            }), (0, zf.jsx)("small", {
+              children: pf > 0 ? wf("smpShop:listingFee", {
+                fee: pf.toLocaleString("en-US")
+              }) : wf("smpShop:listingRules")
             })]
-          }), (0, Sr.jsx)(Xr.v, {
+          }), (0, zf.jsx)(sf.y, {
             className: "SmpSubmit",
-            disabled: !ir && !Pr && !yr,
-            loading: yr || rW || Ir && rr.searching,
-            onClick: jr,
-            children: "list" === Kr ? zr("smpShop:listButton", {
-              count: Qr,
-              item: WW
-            }) : (0, Sr.jsxs)(Sr.Fragment, {
-              children: [zr("smpShop:orderButton", {
-                count: Qr,
-                item: WW
-              }), " ", ar >= 1 && (0, Sr.jsx)(jZ, {
-                amount: Yr
+            disabled: !Hf && !ft && !Ff,
+            loading: Ff || It || vf && ff.searching,
+            onClick: tt,
+            children: "list" === rf ? wf("smpShop:listButton", {
+              count: kf,
+              item: bt
+            }) : (0, zf.jsxs)(zf.Fragment, {
+              children: [wf("smpShop:orderButton", {
+                count: kf,
+                item: bt
+              }), " ", lf >= 1 && (0, zf.jsx)(IE, {
+                amount: gf
               })]
             })
           })]
@@ -5361,653 +5361,653 @@ export const modules = {
       })
     }
 
-    function qd() {
-      var rr;
+    function iE() {
+      var ff;
       const {
-        t: Wr
-      } = (0, Rr.v)(), or = Fd(), xr = null === (rr = or.shopInfo[or.categoryKey]) || void 0 === rr ? void 0 : rr.items, Vr = Ed(xr, "search"), Zr = Ed(xr, "creator"), dr = Sd(xr, "enchantedCreator"), gr = Sd(xr, "listing"), nr = Ed(xr, "empty"), Er = wd(Vr, gr.length > 0 || null !== nr), {
-        searched: Br,
-        shown: Nr,
-        loading: Ur
-      } = Er, [zr, Dr] = (0, mr.useState)(!1), [pr, Kr] = function() {
-        const [rr, Wr] = (0, Gd.d)("smpMarketView", "list");
-        return ["grid" === rr ? "grid" : "list", Wr]
-      }(), Lr = "grid" === pr, lr = (0, mr.useMemo)((() => gr.filter((rr => {
+        t: tf
+      } = (0, af.B)(), If = BE(), ef = null === (ff = If.shopInfo[If.categoryKey]) || void 0 === ff ? void 0 : ff.items, Lf = oE(ef, "search"), nf = oE(ef, "creator"), Ef = XE(ef, "enchantedCreator"), df = XE(ef, "listing"), Df = oE(ef, "empty"), uf = SE(Lf, df.length > 0 || null !== Df), {
+        searched: Xf,
+        shown: of,
+        loading: Cf
+      } = uf, [wf, Uf] = (0, bf.useState)(!1), [Jf, rf] = function() {
+        const [ff, tf] = (0, mE.d)("smpMarketView", "list");
+        return ["grid" === ff ? "grid" : "list", tf]
+      }(), Tf = "grid" === Jf, Of = (0, bf.useMemo)((() => df.filter((ff => {
         let {
-          meta: Wr
-        } = rr;
-        return null !== Wr.seller && Wr.item === Br
-      })).map((rr => {
+          meta: tf
+        } = ff;
+        return null !== tf.seller && tf.item === Xf
+      })).map((ff => {
         let {
-          meta: Wr
-        } = rr;
-        return Wr.pricePerItem
-      })).sort(((rr, Wr) => rr - Wr))), [gr, Br]), Qr = (0, mr.useMemo)((() => {
-        const rr = new Set(Er.catalogue.map((rr => {
+          meta: tf
+        } = ff;
+        return tf.pricePerItem
+      })).sort(((ff, tf) => ff - tf))), [df, Xf]), kf = (0, bf.useMemo)((() => {
+        const ff = new Set(uf.catalogue.map((ff => {
           let {
-            name: Wr
-          } = rr;
-          return Wr
+            name: tf
+          } = ff;
+          return tf
         })));
-        return function(rr) {
-          for (const Wr in rr)
-            if ("sell" === rr[Wr].smp) return Sd(rr[Wr].items, "sell").filter((rr => {
+        return function(ff) {
+          for (const tf in ff)
+            if ("sell" === ff[tf].smp) return XE(ff[tf].items, "sell").filter((ff => {
               let {
-                item: Wr
-              } = rr;
-              return !Wr.enchant
-            })).map((rr => {
+                item: tf
+              } = ff;
+              return !tf.enchant
+            })).map((ff => {
               let {
-                meta: Wr
-              } = rr;
+                meta: tf
+              } = ff;
               return {
-                item: Wr.item,
-                quantity: Wr.quantity,
-                sellPrice: Wr.pricePerItem
+                item: tf.item,
+                quantity: tf.quantity,
+                sellPrice: tf.pricePerItem
               }
             }));
           return []
-        }(or.shopInfo).filter((Wr => {
+        }(If.shopInfo).filter((tf => {
           let {
-            item: or
-          } = Wr;
-          return rr.has(or)
+            item: If
+          } = tf;
+          return ff.has(If)
         }))
-      }), [or.shopInfo, Er.catalogue]);
-      return (0, Sr.jsx)(cd, {
-        browser: Er,
+      }), [If.shopInfo, uf.catalogue]);
+      return (0, zf.jsx)(PE, {
+        browser: uf,
         className: "SmpMarketTab",
-        recentLabel: Wr("smpShop:recentlyListed"),
-        action: (0, Sr.jsx)(Xr.v, {
+        recentLabel: tf("smpShop:recentlyListed"),
+        action: (0, zf.jsx)(sf.y, {
           className: "SmpSellButton",
           onClick: () => {
-            Dr((rr => !rr))
+            Uf((ff => !ff))
           },
-          children: Wr("smpShop:sell")
+          children: tf("smpShop:sell")
         }),
-        above: zr && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)(Jd, {
+        above: wf && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)(xE, {
             mode: "list",
-            creator: Zr,
-            inventory: Qr,
-            catalogue: Er.catalogue,
-            names: Er.names,
-            searching: Ur,
-            prices: lr,
-            onPickItem: Er.searchFor,
+            creator: nf,
+            inventory: kf,
+            catalogue: uf.catalogue,
+            names: uf.names,
+            searching: Cf,
+            prices: Of,
+            onPickItem: uf.searchFor,
             onClose: () => {
-              Dr(!1)
+              Uf(!1)
             }
-          }), dr.length > 0 && (0, Sr.jsx)(Hd, {
-            entries: dr
+          }), Ef.length > 0 && (0, zf.jsx)(ME, {
+            entries: Ef
           })]
         }),
-        listControls: (0, Sr.jsx)(ed, {
-          view: pr,
-          onChange: Kr
+        listControls: (0, zf.jsx)(vE, {
+          view: Jf,
+          onChange: rf
         }),
-        summary: Nr && (gr.length > 0 ? Wr(1 === gr.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: gr.length,
-          price: yZ(bd(gr, "min"))
-        }) : Wr("smpShop:noOneSelling", {
-          item: Kd(Er.names, Nr)
+        summary: of && (df.length > 0 ? tf(1 === df.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: df.length,
+          price: Hn(yE(df, "min"))
+        }) : tf("smpShop:noOneSelling", {
+          item: OE(uf.names, of)
         })),
-        list: Ur ? (0, Sr.jsx)(rd, {
-          grid: Lr
-        }) : gr.length > 0 ? (0, Sr.jsx)(Id, {
-          entries: gr,
-          view: pr
-        }) : nr ? (0, Sr.jsx)(od, {
-          entry: nr
-        }) : (0, Sr.jsx)(rd, {
+        list: Cf ? (0, zf.jsx)(bE, {
+          grid: Tf
+        }) : df.length > 0 ? (0, zf.jsx)(NE, {
+          entries: df,
+          view: Jf
+        }) : Df ? (0, zf.jsx)(LE, {
+          entry: Df
+        }) : (0, zf.jsx)(bE, {
           count: 3,
-          grid: Lr
+          grid: Tf
         })
       })
     }
 
-    function Hd(rr) {
+    function ME(ff) {
       let {
-        entries: Wr
-      } = rr;
+        entries: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), xr = Fd(), [Vr, Zr] = (0, mr.useState)({});
-      return (0, Sr.jsx)("div", {
+        t: If
+      } = (0, af.B)(), ef = BE(), [Lf, nf] = (0, bf.useState)({});
+      return (0, zf.jsx)("div", {
         className: "SmpList",
-        children: Wr.map((rr => {
-          var Wr, mr, dr;
+        children: tf.map((ff => {
+          var tf, bf, Ef;
           let {
-            key: Rr,
-            item: gr,
-            meta: nr
-          } = rr;
-          const Er = null !== (Wr = Vr[Rr]) && void 0 !== Wr ? Wr : 1;
-          return (0, Sr.jsxs)("div", {
+            key: af,
+            item: df,
+            meta: Df
+          } = ff;
+          const uf = null !== (tf = Lf[af]) && void 0 !== tf ? tf : 1;
+          return (0, zf.jsxs)("div", {
             className: "SmpRow",
-            children: [(0, Sr.jsx)(PZ, {
-              item: nr.item,
-              amount: nr.quantity,
-              tier: null !== (mr = null === (dr = gr.enchant) || void 0 === dr ? void 0 : dr.tier) && void 0 !== mr ? mr : null
-            }), (0, Sr.jsxs)("div", {
+            children: [(0, zf.jsx)(tE, {
+              item: Df.item,
+              amount: Df.quantity,
+              tier: null !== (bf = null === (Ef = df.enchant) || void 0 === Ef ? void 0 : Ef.tier) && void 0 !== bf ? bf : null
+            }), (0, zf.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, Sr.jsx)("b", {
-                children: (0, Sr.jsx)(vZ.d, {
-                  text: gr.customTitle
+              children: [(0, zf.jsx)("b", {
+                children: (0, zf.jsx)(Gn.d, {
+                  text: df.customTitle
                 })
-              }), (0, Sr.jsx)("small", {
-                children: or("smpShop:enchantedListing")
+              }), (0, zf.jsx)("small", {
+                children: If("smpShop:enchantedListing")
               })]
-            }), (0, Sr.jsx)(Vd, {
-              value: Er,
-              onChange: rr => {
-                Zr({
-                  ...Vr,
-                  [Rr]: rr
+            }), (0, zf.jsx)(aE, {
+              value: uf,
+              onChange: ff => {
+                nf({
+                  ...Lf,
+                  [af]: ff
                 })
               },
               max: 9999999,
-              step: Zd,
-              label: or("smpShop:pricePerItem")
-            }), (0, Sr.jsxs)(Xr.v, {
-              loading: xr.isPending(Rr),
+              step: dE,
+              label: If("smpShop:pricePerItem")
+            }), (0, zf.jsxs)(sf.y, {
+              loading: ef.isPending(af),
               onClick: () => {
-                xr.act(Rr, String(Er))
+                ef.act(af, String(uf))
               },
-              children: [or("smpShop:list"), " ", (0, Sr.jsx)(jZ, {
-                amount: Er
+              children: [If("smpShop:list"), " ", (0, zf.jsx)(IE, {
+                amount: uf
               })]
             })]
-          }, Rr)
+          }, af)
         }))
       })
     }
-    const ud = (0, mr.memo)((function(rr) {
+    const WE = (0, bf.memo)((function(ff) {
       let {
-        itemKey: Wr,
-        item: or,
-        quantity: mr,
-        pricePerItem: xr,
-        tier: Vr,
-        selected: dr,
-        onSelect: Rr
-      } = rr;
-      return (0, Sr.jsxs)("button", {
+        itemKey: tf,
+        item: If,
+        quantity: bf,
+        pricePerItem: ef,
+        tier: Lf,
+        selected: Ef,
+        onSelect: af
+      } = ff;
+      return (0, zf.jsxs)("button", {
         type: "button",
-        className: Zr()("SmpInventorySlot", {
-          SmpInventorySlotOn: dr
+        className: nf()("SmpInventorySlot", {
+          SmpInventorySlotOn: Ef
         }),
-        title: or,
+        title: If,
         onClick: () => {
-          Rr(Wr)
+          af(tf)
         },
-        children: [(0, Sr.jsx)(PZ, {
-          item: or,
-          amount: mr,
-          tier: Vr
-        }), (0, Sr.jsx)(jZ, {
-          amount: xr
+        children: [(0, zf.jsx)(tE, {
+          item: If,
+          amount: bf,
+          tier: Lf
+        }), (0, zf.jsx)(IE, {
+          amount: ef
         })]
       })
     }));
 
-    function Td() {
-      var rr;
+    function qE() {
+      var ff;
       const {
-        t: Wr
-      } = (0, Rr.v)(), or = Fd(), xr = null === (rr = or.shopInfo[or.categoryKey]) || void 0 === rr ? void 0 : rr.items, Vr = Sd(xr, "sell"), dr = Ed(xr, "empty"), [gr, Xr] = (0, mr.useState)(null), [nr, Er] = (0, mr.useState)({}), Br = Vr.find((rr => {
+        t: tf
+      } = (0, af.B)(), If = BE(), ef = null === (ff = If.shopInfo[If.categoryKey]) || void 0 === ff ? void 0 : ff.items, Lf = XE(ef, "sell"), Ef = oE(ef, "empty"), [df, sf] = (0, bf.useState)(null), [Df, uf] = (0, bf.useState)({}), Xf = Lf.find((ff => {
         let {
-          key: Wr
-        } = rr;
-        return Wr === gr
+          key: tf
+        } = ff;
+        return tf === df
       }));
-      return 0 === Vr.length ? (0, Sr.jsx)("div", {
+      return 0 === Lf.length ? (0, zf.jsx)("div", {
         className: "SmpScreen",
-        children: (0, Sr.jsx)(Wd, {
-          title: dr ? (0, Sr.jsx)(vZ.d, {
-            text: dr.item.customTitle
-          }) : Wr("smpShop:nothingToSell"),
-          children: dr && (0, Sr.jsx)(vZ.d, {
-            text: dr.item.description
+        children: (0, zf.jsx)(eE, {
+          title: Ef ? (0, zf.jsx)(Gn.d, {
+            text: Ef.item.customTitle
+          }) : tf("smpShop:nothingToSell"),
+          children: Ef && (0, zf.jsx)(Gn.d, {
+            text: Ef.item.description
           })
         })
-      }) : (0, Sr.jsxs)("div", {
+      }) : (0, zf.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, Sr.jsx)("div", {
+        children: [(0, zf.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: Vr.map((rr => {
-            var Wr, or;
+          children: Lf.map((ff => {
+            var tf, If;
             let {
-              key: mr,
-              item: xr,
-              meta: Vr
-            } = rr;
-            return (0, Sr.jsx)(ud, {
-              itemKey: mr,
-              item: Vr.item,
-              quantity: Vr.quantity,
-              pricePerItem: Vr.pricePerItem,
-              tier: null !== (Wr = null === (or = xr.enchant) || void 0 === or ? void 0 : or.tier) && void 0 !== Wr ? Wr : null,
-              selected: mr === gr,
-              onSelect: Xr
-            }, mr)
+              key: bf,
+              item: ef,
+              meta: Lf
+            } = ff;
+            return (0, zf.jsx)(WE, {
+              itemKey: bf,
+              item: Lf.item,
+              quantity: Lf.quantity,
+              pricePerItem: Lf.pricePerItem,
+              tier: null !== (tf = null === (If = ef.enchant) || void 0 === If ? void 0 : If.tier) && void 0 !== tf ? tf : null,
+              selected: bf === df,
+              onSelect: sf
+            }, bf)
           }))
-        }), (0, Sr.jsx)("div", {
-          className: Zr()("SmpSellBar", {
-            SmpSellBarIdle: !Br
+        }), (0, zf.jsx)("div", {
+          className: nf()("SmpSellBar", {
+            SmpSellBarIdle: !Xf
           }),
-          children: Br ? (0, Sr.jsx)(Yd, {
-            entry: Br,
-            choice: Ld(Br.item, nr[Br.key]),
-            onChoose: rr => {
-              Er({
-                ...nr,
-                [Br.key]: rr
+          children: Xf ? (0, zf.jsx)(gE, {
+            entry: Xf,
+            choice: kE(Xf.item, Df[Xf.key]),
+            onChoose: ff => {
+              uf({
+                ...Df,
+                [Xf.key]: ff
               })
             }
-          }) : (0, Sr.jsx)("span", {
+          }) : (0, zf.jsx)("span", {
             className: "SmpMuted",
-            children: Wr("smpShop:tapToSell")
+            children: tf("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function Yd(rr) {
-      var Wr, or, mr, xr;
+    function gE(ff) {
+      var tf, If, bf, ef;
       let {
-        entry: Vr,
-        choice: Zr,
-        onChoose: dr
-      } = rr;
+        entry: Lf,
+        choice: nf,
+        onChoose: Ef
+      } = ff;
       const {
-        t: gr
-      } = (0, Rr.v)(), nr = Fd(), {
-        key: Er,
-        item: Br,
-        meta: Nr
-      } = Vr, Ur = zd("dropdown" === (null === (Wr = Br.userInput) || void 0 === Wr ? void 0 : Wr.type) ? Br.userInput.dropdownOptions : []), zr = null === Zr ? 0 : -(0, hZ.b)(Br, Zr);
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [(0, Sr.jsx)(PZ, {
-          item: Nr.item,
-          amount: Nr.quantity,
-          tier: null !== (or = null === (mr = Br.enchant) || void 0 === mr ? void 0 : mr.tier) && void 0 !== or ? or : null
-        }), (0, Sr.jsxs)("div", {
+        t: df
+      } = (0, af.B)(), Df = BE(), {
+        key: uf,
+        item: Xf,
+        meta: of
+      } = Lf, Cf = JE("dropdown" === (null === (tf = Xf.userInput) || void 0 === tf ? void 0 : tf.type) ? Xf.userInput.dropdownOptions : []), wf = null === nf ? 0 : -(0, Rn.d)(Xf, nf);
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [(0, zf.jsx)(tE, {
+          item: of.item,
+          amount: of.quantity,
+          tier: null !== (If = null === (bf = Xf.enchant) || void 0 === bf ? void 0 : bf.tier) && void 0 !== If ? If : null
+        }), (0, zf.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, Sr.jsx)("b", {
-            children: (0, Sr.jsx)(vZ.d, {
-              text: null !== (xr = Br.customTitle) && void 0 !== xr ? xr : Nr.item
+          children: [(0, zf.jsx)("b", {
+            children: (0, zf.jsx)(Gn.d, {
+              text: null !== (ef = Xf.customTitle) && void 0 !== ef ? ef : of.item
             })
-          }), (0, Sr.jsx)("small", {
-            children: gr("smpShop:sellEach", {
-              count: Nr.quantity
+          }), (0, zf.jsx)("small", {
+            children: df("smpShop:sellEach", {
+              count: of.quantity
             })
           })]
-        }), (0, Sr.jsx)(md, {
-          options: Ur.map((rr => {
+        }), (0, zf.jsx)(nE, {
+          options: Cf.map((ff => {
             let {
-              label: Wr,
-              quantity: or,
-              isAll: mr
-            } = rr;
+              label: tf,
+              quantity: If,
+              isAll: bf
+            } = ff;
             return {
-              value: Wr,
-              label: mr ? gr("smpShop:all", {
-                count: or
-              }) : String(or)
+              value: tf,
+              label: bf ? df("smpShop:all", {
+                count: If
+              }) : String(If)
             }
           })),
-          value: Zr,
-          onChange: dr,
-          ariaLabel: gr("smpShop:quantity")
-        }), (0, Sr.jsxs)(Xr.v, {
-          loading: nr.isPending(Er),
-          disabled: null === Zr,
+          value: nf,
+          onChange: Ef,
+          ariaLabel: df("smpShop:quantity")
+        }), (0, zf.jsxs)(sf.y, {
+          loading: Df.isPending(uf),
+          disabled: null === nf,
           onClick: () => {
-            nr.act(Er, Zr)
+            Df.act(uf, nf)
           },
-          children: [gr("smpShop:sellButton"), " ", (0, Sr.jsx)(jZ, {
-            amount: zr
+          children: [df("smpShop:sellButton"), " ", (0, zf.jsx)(IE, {
+            amount: wf
           })]
         })]
       })
     }
-    var sd = or(3709),
-      yd = or(2463),
-      Pd = or(2402),
-      jd = or(3702);
+    var pE = If(3689),
+      FE = If(2554),
+      HE = If(2482),
+      fa = If(3681);
 
-    function rR(rr) {
+    function ta(ff) {
       let {
-        count: Wr
-      } = rr;
+        count: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), mr = (0, Dr.d)().userContext.getPlayerRanks().includes(Yr.f.rank), xr = (0, Pd.d)(), Vr = mr ? sd.m : sd.e;
-      return (0, Sr.jsxs)("h3", {
+        t: If
+      } = (0, af.B)(), bf = (0, Uf.c)().userContext.getPlayerRanks().includes(gf.e.rank), ef = (0, HE.e)(), Lf = bf ? pE.m : pE.f;
+      return (0, zf.jsxs)("h3", {
         className: "SmpSectionTitle SmpListingsTitle",
-        children: [or(Wr > Vr ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
-          count: Wr,
-          limit: Vr
-        }), !mr && xr && (0, Sr.jsxs)("button", {
+        children: [If(tf > Lf ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
+          count: tf,
+          limit: Lf
+        }), !bf && ef && (0, zf.jsxs)("button", {
           type: "button",
           className: "SmpLink SmpHyperLimit",
           onClick: () => {
-            (0, jd.s)("smpListings", "hyperLimit")
+            (0, fa.s)("smpListings", "hyperLimit")
           },
-          children: [(0, Sr.jsx)(yd.b, {}), " ", or("smpShop:hyperRankUpTo", {
-            count: sd.m
+          children: [(0, zf.jsx)(FE.c, {}), " ", If("smpShop:hyperRankUpTo", {
+            count: pE.m
           })]
         })]
       })
     }
 
-    function WR() {
-      var rr;
+    function Ia() {
+      var ff;
       const {
-        t: Wr
-      } = (0, Rr.v)(), or = Fd(), mr = null === (rr = or.shopInfo[or.categoryKey]) || void 0 === rr ? void 0 : rr.items, xr = Sd(mr, "collect"), Vr = Sd(mr, "myListing"), Zr = (rr, Wr) => or.isPending(rr) || !1 === Wr.canBuy;
-      return (0, Sr.jsxs)("div", {
+        t: tf
+      } = (0, af.B)(), If = BE(), bf = null === (ff = If.shopInfo[If.categoryKey]) || void 0 === ff ? void 0 : ff.items, ef = XE(bf, "collect"), Lf = XE(bf, "myListing"), nf = (ff, tf) => If.isPending(ff) || !1 === tf.canBuy;
+      return (0, zf.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, Sr.jsx)("h3", {
+        children: [(0, zf.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: Wr("smpShop:readyToCollect")
-        }), xr.length > 0 ? (0, Sr.jsx)("div", {
+          children: tf("smpShop:readyToCollect")
+        }), ef.length > 0 ? (0, zf.jsx)("div", {
           className: "SmpList",
-          children: xr.map((rr => {
-            var mr, xr;
+          children: ef.map((ff => {
+            var bf, ef;
             let {
-              key: Vr,
-              item: dr,
-              meta: Rr
-            } = rr;
-            return (0, Sr.jsxs)("div", {
+              key: Lf,
+              item: Ef,
+              meta: af
+            } = ff;
+            return (0, zf.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, Sr.jsx)(PZ, {
-                item: "sold" === Rr.type ? "Gold Coin" : Rr.item,
-                amount: "sold" === Rr.type ? 0 : Rr.quantity,
-                tier: null !== (mr = null === (xr = dr.enchant) || void 0 === xr ? void 0 : xr.tier) && void 0 !== mr ? mr : null
-              }), (0, Sr.jsxs)("div", {
+              children: [(0, zf.jsx)(tE, {
+                item: "sold" === af.type ? "Gold Coin" : af.item,
+                amount: "sold" === af.type ? 0 : af.quantity,
+                tier: null !== (bf = null === (ef = Ef.enchant) || void 0 === ef ? void 0 : ef.tier) && void 0 !== bf ? bf : null
+              }), (0, zf.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, Sr.jsx)("b", {
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: dr.customTitle
+                children: [(0, zf.jsx)("b", {
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: Ef.customTitle
                   })
-                }), (0, Sr.jsx)("small", {
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: dr.description
+                }), (0, zf.jsx)("small", {
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: Ef.description
                   })
                 })]
-              }), (0, Sr.jsx)(Xr.n, {
-                loading: Zr(Vr, dr),
+              }), (0, zf.jsx)(sf.q, {
+                loading: nf(Lf, Ef),
                 onClick: () => {
-                  or.act(Vr)
+                  If.act(Lf)
                 },
-                children: Wr("smpShop:collect")
+                children: tf("smpShop:collect")
               })]
-            }, Vr)
+            }, Lf)
           }))
-        }) : (0, Sr.jsx)(Wd, {
-          title: Wr("smpShop:nothingToCollect"),
-          children: Wr("smpShop:nothingToCollectHint")
-        }), (0, Sr.jsx)(rR, {
-          count: Vr.length
-        }), Vr.length > 0 ? (0, Sr.jsx)("div", {
+        }) : (0, zf.jsx)(eE, {
+          title: tf("smpShop:nothingToCollect"),
+          children: tf("smpShop:nothingToCollectHint")
+        }), (0, zf.jsx)(ta, {
+          count: Lf.length
+        }), Lf.length > 0 ? (0, zf.jsx)("div", {
           className: "SmpList",
-          children: Vr.map((rr => {
-            var mr, xr;
+          children: Lf.map((ff => {
+            var bf, ef;
             let {
-              key: Vr,
-              item: dr,
-              meta: Rr
-            } = rr;
-            return (0, Sr.jsxs)("div", {
+              key: Lf,
+              item: Ef,
+              meta: af
+            } = ff;
+            return (0, zf.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, Sr.jsx)(PZ, {
-                item: Rr.item,
-                amount: Rr.quantity,
-                tier: null !== (mr = null === (xr = dr.enchant) || void 0 === xr ? void 0 : xr.tier) && void 0 !== mr ? mr : null
-              }), (0, Sr.jsxs)("div", {
+              children: [(0, zf.jsx)(tE, {
+                item: af.item,
+                amount: af.quantity,
+                tier: null !== (bf = null === (ef = Ef.enchant) || void 0 === ef ? void 0 : ef.tier) && void 0 !== bf ? bf : null
+              }), (0, zf.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, Sr.jsx)("b", {
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: dr.customTitle
+                children: [(0, zf.jsx)("b", {
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: Ef.customTitle
                   })
-                }), (0, Sr.jsx)("small", {
-                  children: Wr("smpShop:timeLeft", {
-                    time: Ud(Rr.expiresAt)
+                }), (0, zf.jsx)("small", {
+                  children: tf("smpShop:timeLeft", {
+                    time: UE(af.expiresAt)
                   })
                 })]
-              }), (0, Sr.jsxs)("div", {
+              }), (0, zf.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, Sr.jsx)(jZ, {
-                  amount: Rr.pricePerItem
-                }), (0, Sr.jsx)("small", {
-                  children: Wr("smpShop:each")
+                children: [(0, zf.jsx)(IE, {
+                  amount: af.pricePerItem
+                }), (0, zf.jsx)("small", {
+                  children: tf("smpShop:each")
                 })]
-              }), (0, Sr.jsx)(Xr.T, {
-                loading: Zr(Vr, dr),
+              }), (0, zf.jsx)(sf.V, {
+                loading: nf(Lf, Ef),
                 onClick: () => {
-                  or.act(Vr)
+                  If.act(Lf)
                 },
-                children: Wr("smpShop:cancel")
+                children: tf("smpShop:cancel")
               })]
-            }, Vr)
+            }, Lf)
           }))
-        }) : (0, Sr.jsx)(Wd, {
-          title: Wr("smpShop:noActiveListings"),
-          children: Wr("smpShop:noActiveListingsHint")
+        }) : (0, zf.jsx)(eE, {
+          title: tf("smpShop:noActiveListings"),
+          children: tf("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function oR(rr) {
+    function ba(ff) {
       let {
-        done: Wr,
-        of: or
-      } = rr;
-      return (0, Sr.jsx)("span", {
+        done: tf,
+        of: If
+      } = ff;
+      return (0, zf.jsx)("span", {
         className: "SmpProgress",
-        children: (0, Sr.jsx)("i", {
+        children: (0, zf.jsx)("i", {
           style: {
-            width: `${Math.min(100,Wr/Math.max(1,or)*100)}%`
+            width: `${Math.min(100,tf/Math.max(1,If)*100)}%`
           }
         })
       })
     }
 
-    function mR(rr) {
-      var Wr, or, mr;
+    function ea(ff) {
+      var tf, If, bf;
       let {
-        entry: xr,
-        choice: Vr,
-        onChoose: Zr
-      } = rr;
+        entry: ef,
+        choice: Lf,
+        onChoose: nf
+      } = ff;
       const {
-        t: dr
-      } = (0, Rr.v)(), gr = Fd(), {
-        key: nr,
-        item: Er,
-        meta: Br
-      } = xr, Nr = "dropdown" === (null === (Wr = Er.userInput) || void 0 === Wr ? void 0 : Wr.type) ? Er.userInput.dropdownOptions : [], Ur = !0 === Br.processing, zr = null !== Br.creator && (Br.owned > 0 || Ur), Dr = zr && Br.owned > 0 ? zd(Nr) : [], pr = null === Vr ? 0 : null !== (or = null === (mr = Dr.find((rr => rr.label === Vr))) || void 0 === mr ? void 0 : mr.quantity) && void 0 !== or ? or : 0;
-      return (0, Sr.jsxs)("div", {
+        t: Ef
+      } = (0, af.B)(), df = BE(), {
+        key: Df,
+        item: uf,
+        meta: Xf
+      } = ef, of = "dropdown" === (null === (tf = uf.userInput) || void 0 === tf ? void 0 : tf.type) ? uf.userInput.dropdownOptions : [], Cf = !0 === Xf.processing, wf = null !== Xf.creator && (Xf.owned > 0 || Cf), Uf = wf && Xf.owned > 0 ? JE(of) : [], Jf = null === Lf ? 0 : null !== (If = null === (bf = Uf.find((ff => ff.label === Lf))) || void 0 === bf ? void 0 : bf.quantity) && void 0 !== If ? If : 0;
+      return (0, zf.jsxs)("div", {
         className: "SmpRow SmpOrderRow",
-        children: [(0, Sr.jsx)(PZ, {
-          item: Br.item
-        }), (0, Sr.jsxs)("div", {
+        children: [(0, zf.jsx)(tE, {
+          item: Xf.item
+        }), (0, zf.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, Sr.jsx)("b", {
-            children: (0, Sr.jsx)(vZ.d, {
-              text: Er.customTitle
+          children: [(0, zf.jsx)("b", {
+            children: (0, zf.jsx)(Gn.d, {
+              text: uf.customTitle
             })
-          }), (0, Sr.jsxs)("small", {
-            children: [(0, Sr.jsx)(jZ, {
-              amount: Br.pricePerItem
-            }), " ", dr("smpShop:each"), " \xb7", " ", null === Br.creator ? dr("smpShop:you") : (0, Sr.jsx)(vZ.d, {
+          }), (0, zf.jsxs)("small", {
+            children: [(0, zf.jsx)(IE, {
+              amount: Xf.pricePerItem
+            }), " ", Ef("smpShop:each"), " \xb7", " ", null === Xf.creator ? Ef("smpShop:you") : (0, zf.jsx)(Gn.d, {
               text: [{
-                entityName: Br.creator
+                entityName: Xf.creator
               }]
             })]
-          }), (0, Sr.jsx)(oR, {
-            done: Br.delivered,
-            of: Br.wanted
+          }), (0, zf.jsx)(ba, {
+            done: Xf.delivered,
+            of: Xf.wanted
           })]
-        }), zr ? (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)(md, {
-            options: Dr.map((rr => {
+        }), wf ? (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)(nE, {
+            options: Uf.map((ff => {
               let {
-                label: Wr,
-                quantity: or,
-                isAll: mr
-              } = rr;
+                label: tf,
+                quantity: If,
+                isAll: bf
+              } = ff;
               return {
-                value: Wr,
-                label: mr ? dr("smpShop:max", {
-                  count: or
-                }) : String(or)
+                value: tf,
+                label: bf ? Ef("smpShop:max", {
+                  count: If
+                }) : String(If)
               }
             })),
-            value: Vr,
-            onChange: Zr,
-            ariaLabel: dr("smpShop:quantity")
-          }), (0, Sr.jsxs)(Xr.v, {
-            loading: gr.isPending(nr) || Ur,
-            disabled: null === Vr,
+            value: Lf,
+            onChange: nf,
+            ariaLabel: Ef("smpShop:quantity")
+          }), (0, zf.jsxs)(sf.y, {
+            loading: df.isPending(Df) || Cf,
+            disabled: null === Lf,
             onClick: () => {
-              gr.act(nr, Vr)
+              df.act(Df, Lf)
             },
-            children: [dr("smpShop:deliver"), " ", (0, Sr.jsx)(jZ, {
-              amount: pr * Br.pricePerItem
+            children: [Ef("smpShop:deliver"), " ", (0, zf.jsx)(IE, {
+              amount: Jf * Xf.pricePerItem
             })]
           })]
-        }) : (0, Sr.jsx)("span", {
+        }) : (0, zf.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === Br.creator ? dr("smpShop:yourOrder") : dr("smpShop:youHave", {
+          children: null === Xf.creator ? Ef("smpShop:yourOrder") : Ef("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function xR() {
-      var rr;
+    function La() {
+      var ff;
       const {
-        t: Wr
-      } = (0, Rr.v)(), or = Fd(), xr = null === (rr = or.shopInfo[or.categoryKey]) || void 0 === rr ? void 0 : rr.items, Vr = Ed(xr, "search"), Zr = Ed(xr, "creator"), dr = Sd(xr, "order"), gr = Ed(xr, "empty"), nr = wd(Vr, dr.length > 0 || null !== gr), [Er, Br] = (0, mr.useState)(!1), [Nr, Ur] = (0, mr.useState)({});
-      return (0, Sr.jsx)(cd, {
-        browser: nr,
-        recentLabel: Wr("smpShop:recentOrders"),
-        action: (0, Sr.jsx)(Xr.v, {
+        t: tf
+      } = (0, af.B)(), If = BE(), ef = null === (ff = If.shopInfo[If.categoryKey]) || void 0 === ff ? void 0 : ff.items, Lf = oE(ef, "search"), nf = oE(ef, "creator"), Ef = XE(ef, "order"), df = oE(ef, "empty"), Df = SE(Lf, Ef.length > 0 || null !== df), [uf, Xf] = (0, bf.useState)(!1), [of, Cf] = (0, bf.useState)({});
+      return (0, zf.jsx)(PE, {
+        browser: Df,
+        recentLabel: tf("smpShop:recentOrders"),
+        action: (0, zf.jsx)(sf.y, {
           onClick: () => {
-            Br((rr => !rr))
+            Xf((ff => !ff))
           },
-          children: Wr("smpShop:createOrder")
+          children: tf("smpShop:createOrder")
         }),
-        above: Er && (0, Sr.jsx)(Jd, {
+        above: uf && (0, zf.jsx)(xE, {
           mode: "order",
-          creator: Zr,
-          catalogue: nr.catalogue,
-          names: nr.names,
-          searching: nr.loading,
+          creator: nf,
+          catalogue: Df.catalogue,
+          names: Df.names,
+          searching: Df.loading,
           prices: [],
-          onPickItem: nr.searchFor,
+          onPickItem: Df.searchFor,
           onClose: () => {
-            Br(!1)
+            Xf(!1)
           }
         }),
         onBack: () => {
-          Br(!1)
+          Xf(!1)
         },
-        summary: dr.length > 0 && Wr(1 === dr.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: dr.length,
-          price: yZ(bd(dr, "max"))
+        summary: Ef.length > 0 && tf(1 === Ef.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: Ef.length,
+          price: Hn(yE(Ef, "max"))
         }),
-        list: nr.loading ? (0, Sr.jsx)(rd, {}) : dr.length > 0 ? (0, Sr.jsx)(Cd.c, {
+        list: Df.loading ? (0, zf.jsx)(bE, {}) : Ef.length > 0 ? (0, zf.jsx)(QE.e, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: Bd,
-          observerUpdateDeps: [dr.length],
-          children: dr.map((rr => (0, Sr.jsx)(mR, {
-            entry: rr,
-            choice: Ld(rr.item, Nr[rr.key]),
-            onChoose: Wr => {
-              Ur({
-                ...Nr,
-                [rr.key]: Wr
+          rootMargin: CE,
+          observerUpdateDeps: [Ef.length],
+          children: Ef.map((ff => (0, zf.jsx)(ea, {
+            entry: ff,
+            choice: kE(ff.item, of [ff.key]),
+            onChoose: tf => {
+              Cf({
+                ...of,
+                [ff.key]: tf
               })
             }
-          }, rr.key)))
-        }) : gr ? (0, Sr.jsx)(od, {
-          entry: gr
-        }) : (0, Sr.jsx)(rd, {
+          }, ff.key)))
+        }) : df ? (0, zf.jsx)(LE, {
+          entry: df
+        }) : (0, zf.jsx)(bE, {
           count: 3
         })
       })
     }
 
-    function VR() {
-      var rr;
+    function na() {
+      var ff;
       const {
-        t: Wr
-      } = (0, Rr.v)(), or = Fd(), mr = Sd(null === (rr = or.shopInfo[or.categoryKey]) || void 0 === rr ? void 0 : rr.items, "myOrder");
-      return 0 === mr.length ? (0, Sr.jsx)("div", {
+        t: tf
+      } = (0, af.B)(), If = BE(), bf = XE(null === (ff = If.shopInfo[If.categoryKey]) || void 0 === ff ? void 0 : ff.items, "myOrder");
+      return 0 === bf.length ? (0, zf.jsx)("div", {
         className: "SmpScreen",
-        children: (0, Sr.jsx)(Wd, {
-          title: Wr("smpShop:noOrders"),
-          children: Wr("smpShop:noOrdersHint")
+        children: (0, zf.jsx)(eE, {
+          title: tf("smpShop:noOrders"),
+          children: tf("smpShop:noOrdersHint")
         })
-      }) : (0, Sr.jsx)("div", {
+      }) : (0, zf.jsx)("div", {
         className: "SmpScreen",
-        children: (0, Sr.jsx)("div", {
+        children: (0, zf.jsx)("div", {
           className: "SmpList",
-          children: mr.map((rr => {
+          children: bf.map((ff => {
             let {
-              key: mr,
-              item: xr,
-              meta: Vr
-            } = rr;
-            const Zr = or.isPending(mr) || !1 === xr.canBuy;
-            return (0, Sr.jsxs)("div", {
+              key: bf,
+              item: ef,
+              meta: Lf
+            } = ff;
+            const nf = If.isPending(bf) || !1 === ef.canBuy;
+            return (0, zf.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, Sr.jsx)(PZ, {
-                item: Vr.item,
-                amount: Vr.collectable
-              }), (0, Sr.jsxs)("div", {
+              children: [(0, zf.jsx)(tE, {
+                item: Lf.item,
+                amount: Lf.collectable
+              }), (0, zf.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, Sr.jsx)("b", {
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: xr.customTitle
+                children: [(0, zf.jsx)("b", {
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: ef.customTitle
                   })
-                }), (0, Sr.jsxs)("small", {
-                  children: [(0, Sr.jsx)(jZ, {
-                    amount: Vr.pricePerItem
-                  }), " ", Wr("smpShop:each"), Vr.collectable > 0 && ` \xb7 ${Wr("smpShop:readyCount",{count:Vr.collectable})}`]
-                }), (0, Sr.jsx)(oR, {
-                  done: Vr.delivered,
-                  of: Vr.wanted
+                }), (0, zf.jsxs)("small", {
+                  children: [(0, zf.jsx)(IE, {
+                    amount: Lf.pricePerItem
+                  }), " ", tf("smpShop:each"), Lf.collectable > 0 && ` \xb7 ${tf("smpShop:readyCount",{count:Lf.collectable})}`]
+                }), (0, zf.jsx)(ba, {
+                  done: Lf.delivered,
+                  of: Lf.wanted
                 })]
-              }), Vr.collectable > 0 ? (0, Sr.jsx)(Xr.n, {
-                loading: Zr,
+              }), Lf.collectable > 0 ? (0, zf.jsx)(sf.q, {
+                loading: nf,
                 onClick: () => {
-                  or.act(mr)
+                  If.act(bf)
                 },
-                children: Wr("smpShop:collectCount", {
-                  count: Vr.collectable
+                children: tf("smpShop:collectCount", {
+                  count: Lf.collectable
                 })
-              }) : (0, Sr.jsx)(Xr.T, {
-                loading: Zr,
+              }) : (0, zf.jsx)(sf.V, {
+                loading: nf,
                 onClick: () => {
-                  or.act(mr)
+                  If.act(bf)
                 },
-                children: Wr("smpShop:cancel")
+                children: tf("smpShop:cancel")
               })]
-            }, mr)
+            }, bf)
           }))
         })
       })
     }
-    const ZR = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      dR = {
+    const Ea = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      aa = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -6015,311 +6015,311 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function RR(rr, Wr) {
-      let or = !1;
-      const mr = {};
-      for (const xr in rr) Wr(xr, rr[xr]) ? mr[xr] = rr[xr] : or = !0;
-      return or ? mr : rr
+    function da(ff, tf) {
+      let If = !1;
+      const bf = {};
+      for (const ef in ff) tf(ef, ff[ef]) ? bf[ef] = ff[ef] : If = !0;
+      return If ? bf : ff
     }
 
-    function gR(rr) {
-      var Wr, or, xr, Vr;
+    function ca(ff) {
+      var tf, If, ef, Lf;
       const {
-        show: gr,
-        shopInfo: Xr,
-        selectedCategoryKey: nr
-      } = rr, {
-        t: Er
-      } = (0, Rr.v)(), Br = null !== nr && void 0 !== nr ? nr : "", Nr = nd(Xr, Br), Ur = null === (Wr = Xr[Br]) || void 0 === Wr ? void 0 : Wr.items, zr = null !== Nr, [Dr, pr] = (0, mr.useState)({}), [Kr, Lr] = (0, mr.useState)([]), [lr, Qr] = (0, mr.useState)(!1), [Fr, ar] = (0, mr.useState)(null), [, Cr] = (0, mr.useState)(0), Ar = (0, mr.useRef)(0), fr = (0, mr.useRef)({}), wr = (0, mr.useRef)({
-        items: Ur,
-        pending: Dr,
-        shopInfo: Xr,
-        active: zr,
-        show: gr,
-        canAfford: rr.canAfford,
-        buy: rr.buy
+        show: df,
+        shopInfo: sf,
+        selectedCategoryKey: Df
+      } = ff, {
+        t: uf
+      } = (0, af.B)(), Xf = null !== Df && void 0 !== Df ? Df : "", of = uE(sf, Xf), Cf = null === (tf = sf[Xf]) || void 0 === tf ? void 0 : tf.items, wf = null !== of, [Uf, Jf] = (0, bf.useState)({}), [rf, Tf] = (0, bf.useState)([]), [Of, kf] = (0, bf.useState)(!1), [Kf, lf] = (0, bf.useState)(null), [, Bf] = (0, bf.useState)(0), Qf = (0, bf.useRef)(0), Yf = (0, bf.useRef)({}), Af = (0, bf.useRef)({
+        items: Cf,
+        pending: Uf,
+        shopInfo: sf,
+        active: wf,
+        show: df,
+        canAfford: ff.canAfford,
+        buy: ff.buy
       });
-      wr.current = {
-        items: Ur,
-        pending: Dr,
-        shopInfo: Xr,
-        active: zr,
-        show: gr,
-        canAfford: rr.canAfford,
-        buy: rr.buy
+      Af.current = {
+        items: Cf,
+        pending: Uf,
+        shopInfo: sf,
+        active: wf,
+        show: df,
+        canAfford: ff.canAfford,
+        buy: ff.buy
       };
-      const Or = (0, mr.useCallback)((rr => {
-        Ar.current++;
-        const Wr = Ar.current;
-        Lr((or => [{
-          id: Wr,
-          text: rr
-        }, ...or].slice(0, 8))), ar(Wr)
+      const Sf = (0, bf.useCallback)((ff => {
+        Qf.current++;
+        const tf = Qf.current;
+        Tf((If => [{
+          id: tf,
+          text: ff
+        }, ...If].slice(0, 8))), lf(tf)
       }), []);
-      (0, mr.useEffect)((() => {
-        if (null === Fr) return;
-        const rr = setTimeout((() => {
-          ar(null)
-        }), YZ.e);
+      (0, bf.useEffect)((() => {
+        if (null === Kf) return;
+        const ff = setTimeout((() => {
+          lf(null)
+        }), pn.d);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [Fr]), (0, mr.useEffect)((() => {
-        const Wr = rr.message;
-        if (!Wr) return;
+      }), [Kf]), (0, bf.useEffect)((() => {
+        const tf = ff.message;
+        if (!tf) return;
         const {
-          shopInfo: or,
-          active: mr,
-          items: xr
-        } = wr.current, Vr = null !== Wr.categoryKey ? null !== nd(or, Wr.categoryKey) : mr;
-        (Vr || mr) && Or(Wr.text), Vr && pr((rr => RR(rr, (rr => {
-          var Wr, or;
-          return !ZR.has(null === xr || void 0 === xr || null === (Wr = xr[rr]) || void 0 === Wr || null === (or = Wr.smp) || void 0 === or ? void 0 : or.kind)
+          shopInfo: If,
+          active: bf,
+          items: ef
+        } = Af.current, Lf = null !== tf.categoryKey ? null !== uE(If, tf.categoryKey) : bf;
+        (Lf || bf) && Sf(tf.text), Lf && Jf((ff => da(ff, (ff => {
+          var tf, If;
+          return !Ea.has(null === ef || void 0 === ef || null === (tf = ef[ff]) || void 0 === tf || null === (If = tf.smp) || void 0 === If ? void 0 : If.kind)
         }))))
-      }), [rr.message, Or]), (0, mr.useEffect)((() => {
-        pr((rr => RR(rr, ((rr, Wr) => ld(null === Ur || void 0 === Ur ? void 0 : Ur[rr]) === Wr.snapshot))))
-      }), [Xr, Ur]);
-      const kr = Object.keys(Dr).length > 0;
-      (0, mr.useEffect)((() => {
-        if (!kr) return;
-        const rr = setInterval((() => {
+      }), [ff.message, Sf]), (0, bf.useEffect)((() => {
+        Jf((ff => da(ff, ((ff, tf) => KE(null === Cf || void 0 === Cf ? void 0 : Cf[ff]) === tf.snapshot))))
+      }), [sf, Cf]);
+      const Vf = Object.keys(Uf).length > 0;
+      (0, bf.useEffect)((() => {
+        if (!Vf) return;
+        const ff = setInterval((() => {
           const {
-            pending: rr,
-            items: Wr,
-            show: or
-          } = wr.current;
-          if (!or) return;
-          Cr((rr => rr + 1));
-          const mr = Date.now(),
-            xr = Object.keys(rr).filter((or => mr - rr[or].at >= 12e3 && ld(null === Wr || void 0 === Wr ? void 0 : Wr[or]) === rr[or].snapshot));
-          if (0 === xr.length) return;
-          const Vr = xr.some((or => {
-            var mr, xr;
-            return "search" !== (null === Wr || void 0 === Wr || null === (mr = Wr[or]) || void 0 === mr || null === (xr = mr.smp) || void 0 === xr ? void 0 : xr.kind) || rr[or].resend
+            pending: ff,
+            items: tf,
+            show: If
+          } = Af.current;
+          if (!If) return;
+          Bf((ff => ff + 1));
+          const bf = Date.now(),
+            ef = Object.keys(ff).filter((If => bf - ff[If].at >= 12e3 && KE(null === tf || void 0 === tf ? void 0 : tf[If]) === ff[If].snapshot));
+          if (0 === ef.length) return;
+          const Lf = ef.some((If => {
+            var bf, ef;
+            return "search" !== (null === tf || void 0 === tf || null === (bf = tf[If]) || void 0 === bf || null === (ef = bf.smp) || void 0 === ef ? void 0 : ef.kind) || ff[If].resend
           }));
-          for (const Zr of xr) fr.current[Zr] = mr;
-          pr((rr => RR(rr, (rr => !xr.includes(rr))))), Vr && Or(Er("smpShop:noAnswer"))
+          for (const nf of ef) Yf.current[nf] = bf;
+          Jf((ff => da(ff, (ff => !ef.includes(ff))))), Lf && Sf(uf("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(rr)
+          clearInterval(ff)
         }
-      }), [kr]), (0, mr.useEffect)((() => {
-        pr({})
-      }), [Br]), (0, mr.useEffect)((() => {
-        gr || Qr(!1)
-      }), [gr]);
-      const hr = (0, mr.useCallback)((function(rr, Wr) {
-          let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [Vf]), (0, bf.useEffect)((() => {
+        Jf({})
+      }), [Xf]), (0, bf.useEffect)((() => {
+        df || kf(!1)
+      }), [df]);
+      const jf = (0, bf.useCallback)((function(ff, tf) {
+          let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: mr,
-            pending: xr,
-            canAfford: Vr,
-            buy: Zr
-          } = wr.current, dr = null === mr || void 0 === mr ? void 0 : mr[rr];
-          if (!dr || rr in xr || !1 === dr.canBuy) return !1;
-          if (!Vr(dr, (0, hZ.b)(dr, Wr))) return !1;
-          Zr(rr, dr, Wr);
-          const Rr = {
-            snapshot: ld(dr),
+            items: bf,
+            pending: ef,
+            canAfford: Lf,
+            buy: nf
+          } = Af.current, Ef = null === bf || void 0 === bf ? void 0 : bf[ff];
+          if (!Ef || ff in ef || !1 === Ef.canBuy) return !1;
+          if (!Lf(Ef, (0, Rn.d)(Ef, tf))) return !1;
+          nf(ff, Ef, tf);
+          const af = {
+            snapshot: KE(Ef),
             at: Date.now(),
-            resend: or
+            resend: If
           };
-          return wr.current.pending = {
-            ...wr.current.pending,
-            [rr]: Rr
-          }, pr((Wr => ({
-            ...Wr,
-            [rr]: Rr
+          return Af.current.pending = {
+            ...Af.current.pending,
+            [ff]: af
+          }, Jf((tf => ({
+            ...tf,
+            [ff]: af
           }))), !0
         }), []),
-        cr = (0, mr.useMemo)((() => ({
-          shopInfo: Xr,
-          categoryKey: Br,
-          canAfford: rr.canAfford,
-          isPending: rr => rr in Dr,
-          gaveUpAt: rr => {
-            var Wr;
-            return null !== (Wr = fr.current[rr]) && void 0 !== Wr ? Wr : 0
+        Rf = (0, bf.useMemo)((() => ({
+          shopInfo: sf,
+          categoryKey: Xf,
+          canAfford: ff.canAfford,
+          isPending: ff => ff in Uf,
+          gaveUpAt: ff => {
+            var tf;
+            return null !== (tf = Yf.current[ff]) && void 0 !== tf ? tf : 0
           },
-          act: hr,
-          notify: Or
-        })), [Xr, Br, rr.canAfford, Dr, hr, Or]),
-        br = Math.min(...Object.values(Dr).map((rr => rr.at))),
-        Gr = kr && Date.now() - br > 1500,
-        tr = Kr.length > 1,
-        er = null !== (or = null === (xr = Xr[Br]) || void 0 === xr ? void 0 : xr.customTitle) && void 0 !== or ? or : Br,
-        Ir = null === (Vr = Xr[Br]) || void 0 === Vr ? void 0 : Vr.description;
-      let vr = null;
-      return "market" === Nr ? vr = (0, Sr.jsx)(qd, {}) : "sell" === Nr ? vr = (0, Sr.jsx)(Td, {}) : "collect" === Nr ? vr = (0, Sr.jsx)(WR, {}) : "orders" === Nr ? vr = (0, Sr.jsx)(xR, {}) : "myOrders" === Nr && (vr = (0, Sr.jsx)(VR, {})), (0, Sr.jsx)(Qd.Provider, {
-        value: cr,
-        children: (0, Sr.jsx)("div", {
+          act: jf,
+          notify: Sf
+        })), [sf, Xf, ff.canAfford, Uf, jf, Sf]),
+        Pf = Math.min(...Object.values(Uf).map((ff => ff.at))),
+        yf = Vf && Date.now() - Pf > 1500,
+        mf = rf.length > 1,
+        hf = null !== (If = null === (ef = sf[Xf]) || void 0 === ef ? void 0 : ef.customTitle) && void 0 !== If ? If : Xf,
+        vf = null === (Lf = sf[Xf]) || void 0 === Lf ? void 0 : Lf.description;
+      let Nf = null;
+      return "market" === of ? Nf = (0, zf.jsx)(iE, {}) : "sell" === of ? Nf = (0, zf.jsx)(qE, {}) : "collect" === of ? Nf = (0, zf.jsx)(Ia, {}) : "orders" === of ? Nf = (0, zf.jsx)(La, {}) : "myOrders" === of && (Nf = (0, zf.jsx)(na, {})), (0, zf.jsx)(lE.Provider, {
+        value: Rf,
+        children: (0, zf.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !zr,
-          children: (0, Sr.jsxs)("div", {
+          hidden: !wf,
+          children: (0, zf.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, Sr.jsx)("header", {
+            children: [(0, zf.jsx)("header", {
               className: "SmpHeader",
-              children: (0, Sr.jsxs)("div", {
+              children: (0, zf.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, Sr.jsxs)("h2", {
-                  children: [Nr && (0, Sr.jsx)(dr.e, {
-                    name: dR[Nr]
-                  }), Er(er)]
-                }), Ir && (0, Sr.jsx)("p", {
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: Ir
+                children: [(0, zf.jsxs)("h2", {
+                  children: [of && (0, zf.jsx)(Ef.b, {
+                    name: aa[of]
+                  }), uf(hf)]
+                }), vf && (0, zf.jsx)("p", {
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: vf
                   })
                 })]
               })
-            }), (0, Sr.jsx)("main", {
+            }), (0, zf.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: gr && vr
-            }), (0, Sr.jsxs)("button", {
+              children: df && Nf
+            }), (0, zf.jsxs)("button", {
               type: "button",
-              className: Zr()("SmpStatus", {
-                SmpStatusWaiting: kr,
-                SmpStatusFresh: !kr && null !== Fr,
-                SmpStatusHasHistory: tr
+              className: nf()("SmpStatus", {
+                SmpStatusWaiting: Vf,
+                SmpStatusFresh: !Vf && null !== Kf,
+                SmpStatusHasHistory: mf
               }),
               "aria-live": "polite",
-              "aria-expanded": tr ? lr : void 0,
+              "aria-expanded": mf ? Of : void 0,
               onClick: () => {
-                tr && Qr((rr => !rr))
+                mf && kf((ff => !ff))
               },
-              children: [kr ? (0, Sr.jsxs)("span", {
+              children: [Vf ? (0, zf.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, Sr.jsx)(xd, {}), Er(Gr ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : Kr[0] ? (0, Sr.jsx)("span", {
+                children: [(0, zf.jsx)(EE, {}), uf(yf ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : rf[0] ? (0, zf.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, Sr.jsx)(vZ.d, {
-                  text: Kr[0].text
+                children: (0, zf.jsx)(Gn.d, {
+                  text: rf[0].text
                 })
-              }, Kr[0].id) : (0, Sr.jsx)("span", {
+              }, rf[0].id) : (0, zf.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: Er("smpShop:ready")
-              }), tr && (0, Sr.jsx)("small", {
-                children: Er("smpShop:recentMessages", {
-                  count: Kr.length
+                children: uf("smpShop:ready")
+              }), mf && (0, zf.jsx)("small", {
+                children: uf("smpShop:recentMessages", {
+                  count: rf.length
                 })
               })]
-            }), lr && tr && (0, Sr.jsx)("div", {
+            }), Of && mf && (0, zf.jsx)("div", {
               className: "SmpStatusHistory",
-              children: Kr.map((rr => (0, Sr.jsx)("div", {
-                children: (0, Sr.jsx)(vZ.d, {
-                  text: rr.text
+              children: rf.map((ff => (0, zf.jsx)("div", {
+                children: (0, zf.jsx)(Gn.d, {
+                  text: ff.text
                 })
-              }, rr.id)))
+              }, ff.id)))
             })]
           })
         })
       })
     }
-    var XR = or(2347),
-      nR = or(37418);
-    const SR = "\x1floadout";
+    var sa = If(2439),
+      Da = If(37419);
+    const za = "\x1floadout";
 
-    function ER(rr) {
-      const Wr = [];
-      for (const or in rr) {
-        const mr = rr[or].loadout;
-        mr && Wr.push({
-          categoryKey: or,
-          config: mr
+    function ua(ff) {
+      const tf = [];
+      for (const If in ff) {
+        const bf = ff[If].loadout;
+        bf && tf.push({
+          categoryKey: If,
+          config: bf
         })
       }
-      return Wr.sort(((rr, Wr) => BR(rr.config) - BR(Wr.config)))
+      return tf.sort(((ff, tf) => Xa(ff.config) - Xa(tf.config)))
     }
 
-    function BR(rr) {
-      return "gun" === rr.slot ? 0 : rr.tier
+    function Xa(ff) {
+      return "gun" === ff.slot ? 0 : ff.tier
     }
 
-    function NR(rr) {
-      const Wr = [];
-      for (const or of (0, YZ.n)(rr)) rr[or].loadout ? Wr.includes(SR) || Wr.push(SR) : Wr.push(or);
-      return Wr
+    function oa(ff) {
+      const tf = [];
+      for (const If of (0, pn.n)(ff)) ff[If].loadout ? tf.includes(za) || tf.push(za) : tf.push(If);
+      return tf
     }
 
-    function UR(rr, Wr) {
-      const or = [];
-      for (const mr in rr) {
-        const xr = rr[mr].loadout;
-        (null === xr || void 0 === xr ? void 0 : xr.kind) === Wr && or.push({
-          key: mr,
-          item: rr[mr],
-          meta: xr
+    function Ca(ff, tf) {
+      const If = [];
+      for (const bf in ff) {
+        const ef = ff[bf].loadout;
+        (null === ef || void 0 === ef ? void 0 : ef.kind) === tf && If.push({
+          key: bf,
+          item: ff[bf],
+          meta: ef
         })
       }
-      return or.sort(((rr, Wr) => {
-        const or = DR(rr.meta) - DR(Wr.meta);
-        return 0 !== or ? or : rr.meta.free !== Wr.meta.free ? rr.meta.free ? -1 : 1 : rr.key.localeCompare(Wr.key)
+      return If.sort(((ff, tf) => {
+        const If = Ua(ff.meta) - Ua(tf.meta);
+        return 0 !== If ? If : ff.meta.free !== tf.meta.free ? ff.meta.free ? -1 : 1 : ff.key.localeCompare(tf.key)
       }))
     }
-    const zR = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const wa = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function DR(rr) {
-      return "gun" === rr.kind ? zR.indexOf(rr.gunClass) : 0
+    function Ua(ff) {
+      return "gun" === ff.kind ? wa.indexOf(ff.gunClass) : 0
     }
-    const pR = ["damage", "fireRate", "accuracy"];
+    const Ja = ["damage", "fireRate", "accuracy"];
 
-    function KR(rr, Wr) {
-      var or, mr, xr;
-      const Vr = nR.c[rr];
-      if (!Vr) return null;
-      const Zr = {
-        ...Vr,
-        ...Wr
+    function ra(ff, tf) {
+      var If, bf, ef;
+      const Lf = Da.b[ff];
+      if (!Lf) return null;
+      const nf = {
+        ...Lf,
+        ...tf
       };
       return {
-        damage: Zr.damage * (null !== (or = Zr.shotPelletCount) && void 0 !== or ? or : 1),
-        fireRate: LR(Zr.fireRate, null !== (mr = Zr.burstCount) && void 0 !== mr ? mr : 1, null !== (xr = Zr.burstDelay) && void 0 !== xr ? xr : 0),
-        accuracy: -(Zr.altInaccuracyStanding + Zr.altInaccuracyFromShot),
-        clipSize: Zr.clipSize
+        damage: nf.damage * (null !== (If = nf.shotPelletCount) && void 0 !== If ? If : 1),
+        fireRate: Ta(nf.fireRate, null !== (bf = nf.burstCount) && void 0 !== bf ? bf : 1, null !== (ef = nf.burstDelay) && void 0 !== ef ? ef : 0),
+        accuracy: -(nf.altInaccuracyStanding + nf.altInaccuracyFromShot),
+        clipSize: nf.clipSize
       }
     }
 
-    function LR(rr, Wr, or) {
-      return 6e4 * Wr / (6e4 / rr + (Wr - 1) * or)
+    function Ta(ff, tf, If) {
+      return 6e4 * tf / (6e4 / ff + (tf - 1) * If)
     }
 
-    function lR(rr, Wr, or, mr) {
-      if ("accuracy" !== rr) return or <= 0 ? 1 : Wr / or;
-      const xr = Math.sqrt(-mr) - Math.sqrt(-or);
-      return xr <= 0 ? 1 : 1 - (Math.sqrt(-Wr) - Math.sqrt(-or)) / xr * .94
+    function Oa(ff, tf, If, bf) {
+      if ("accuracy" !== ff) return If <= 0 ? 1 : tf / If;
+      const ef = Math.sqrt(-bf) - Math.sqrt(-If);
+      return ef <= 0 ? 1 : 1 - (Math.sqrt(-tf) - Math.sqrt(-If)) / ef * .94
     }
 
-    function QR(rr) {
+    function ka(ff) {
       let {
-        iconName: Wr
-      } = rr;
-      return Qr.gameBridge.lookup("isItemName", Wr) ? (0, Sr.jsx)(GZ.b, {
-        itemName: Wr,
+        iconName: tf
+      } = ff;
+      return kf.gameBridge.lookup("isItemName", tf) ? (0, zf.jsx)(mn.c, {
+        itemName: tf,
         amount: 1
-      }) : (0, Sr.jsx)(dr.e, {
-        name: Wr,
+      }) : (0, zf.jsx)(Ef.b, {
+        name: tf,
         className: "2x"
       })
     }
 
-    function FR(rr) {
+    function Ka(ff) {
       let {
-        currency: Wr,
-        className: or,
-        iconRef: mr
-      } = rr;
-      return (0, Sr.jsx)("span", {
-        ref: mr,
-        className: or,
+        currency: tf,
+        className: If,
+        iconRef: bf
+      } = ff;
+      return (0, zf.jsx)("span", {
+        ref: bf,
+        className: If,
         style: {
-          color: Wr.iconColour
+          color: tf.iconColour
         },
-        children: (0, Sr.jsx)(QR, {
-          iconName: Wr.icon
+        children: (0, zf.jsx)(ka, {
+          iconName: tf.icon
         })
       })
     }
-    const aR = {
+    const la = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -6331,246 +6331,246 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function CR(rr) {
+    function Ba(ff) {
       let {
-        entry: Wr,
-        stats: or,
-        bars: mr,
-        compared: xr,
-        buy: Vr,
-        canAfford: gr,
-        currency: Xr
-      } = rr;
+        entry: tf,
+        stats: If,
+        bars: bf,
+        compared: ef,
+        buy: Lf,
+        canAfford: df,
+        currency: sf
+      } = ff;
       const {
-        t: nr
-      } = (0, Rr.v)(), {
-        meta: Er
-      } = Wr;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: Er.equipped,
-          LoadoutCardLocked: !Er.unlocked
+        t: Df
+      } = (0, af.B)(), {
+        meta: uf
+      } = tf;
+      return (0, zf.jsxs)("div", {
+        className: nf()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: uf.equipped,
+          LoadoutCardLocked: !uf.unlocked
         }),
-        children: [!Er.unlocked && (0, Sr.jsx)(dr.e, {
+        children: [!uf.unlocked && (0, zf.jsx)(Ef.b, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, Sr.jsx)(GZ.b, {
-            itemName: Er.gun,
+          children: (0, zf.jsx)(mn.c, {
+            itemName: uf.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, Sr.jsx)("b", {
-            children: Wr.key
-          }), (0, Sr.jsxs)("small", {
-            children: [nr(aR[Er.gunClass]), or && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [" \xb7 ", nr("loadoutShop:rounds", {
-                count: or.clipSize
+          children: [(0, zf.jsx)("b", {
+            children: tf.key
+          }), (0, zf.jsxs)("small", {
+            children: [Df(la[uf.gunClass]), If && (0, zf.jsxs)(zf.Fragment, {
+              children: [" \xb7 ", Df("loadoutShop:rounds", {
+                count: If.clipSize
               })]
             })]
           })]
-        }), or && mr && (0, Sr.jsx)("div", {
+        }), If && bf && (0, zf.jsx)("div", {
           className: "LoadoutStats",
-          children: pR.map((rr => {
-            const Wr = xr ? function(rr, Wr) {
-              const or = Math.max(Math.abs(rr), Math.abs(Wr), 1);
-              return Math.abs(rr - Wr) / or < .05 ? null : rr > Wr ? "better" : "worse"
-            }(or[rr], xr[rr]) : null;
-            return (0, Sr.jsxs)("div", {
+          children: Ja.map((ff => {
+            const tf = ef ? function(ff, tf) {
+              const If = Math.max(Math.abs(ff), Math.abs(tf), 1);
+              return Math.abs(ff - tf) / If < .05 ? null : ff > tf ? "better" : "worse"
+            }(If[ff], ef[ff]) : null;
+            return (0, zf.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, Sr.jsx)("span", {
-                children: nr(`loadoutShop:${rr}`)
-              }), (0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("span", {
+                children: Df(`loadoutShop:${ff}`)
+              }), (0, zf.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, Sr.jsx)("i", {
-                  className: Zr()({
-                    LoadoutBarBetter: "better" === Wr,
-                    LoadoutBarWorse: "worse" === Wr
+                children: (0, zf.jsx)("i", {
+                  className: nf()({
+                    LoadoutBarBetter: "better" === tf,
+                    LoadoutBarWorse: "worse" === tf
                   }),
                   style: {
-                    width: 100 * mr[rr] + "%"
+                    width: 100 * bf[ff] + "%"
                   }
                 })
               })]
-            }, rr)
+            }, ff)
           }))
-        }), (0, Sr.jsx)(fR, {
-          entry: Wr,
-          buy: Vr,
-          canAfford: gr,
-          currency: Xr
+        }), (0, zf.jsx)(Ya, {
+          entry: tf,
+          buy: Lf,
+          canAfford: df,
+          currency: sf
         })]
       })
     }
 
-    function AR(rr) {
+    function Qa(ff) {
       let {
-        entry: Wr,
-        buy: or,
-        canAfford: mr,
-        currency: xr
-      } = rr;
+        entry: tf,
+        buy: If,
+        canAfford: bf,
+        currency: ef
+      } = ff;
       const {
-        meta: Vr
-      } = Wr;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: Vr.equipped,
-          LoadoutCardLocked: !Vr.unlocked
+        meta: Lf
+      } = tf;
+      return (0, zf.jsxs)("div", {
+        className: nf()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: Lf.equipped,
+          LoadoutCardLocked: !Lf.unlocked
         }),
-        children: [!Vr.unlocked && (0, Sr.jsx)(dr.e, {
+        children: [!Lf.unlocked && (0, zf.jsx)(Ef.b, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, Sr.jsx)(dr.e, {
-            name: Vr.icon
+          children: (0, zf.jsx)(Ef.b, {
+            name: Lf.icon
           })
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, Sr.jsx)("b", {
-            children: Wr.key
-          }), (0, Sr.jsx)("small", {
-            children: Vr.description
+          children: [(0, zf.jsx)("b", {
+            children: tf.key
+          }), (0, zf.jsx)("small", {
+            children: Lf.description
           })]
-        }), (0, Sr.jsx)(fR, {
-          entry: Wr,
-          buy: or,
-          canAfford: mr,
-          currency: xr
+        }), (0, zf.jsx)(Ya, {
+          entry: tf,
+          buy: If,
+          canAfford: bf,
+          currency: ef
         })]
       })
     }
 
-    function fR(rr) {
+    function Ya(ff) {
       let {
-        entry: Wr,
-        buy: or,
-        canAfford: mr,
-        currency: xr
-      } = rr;
+        entry: tf,
+        buy: If,
+        canAfford: bf,
+        currency: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Rr.v)(), {
-        meta: gr,
-        item: nr
-      } = Wr, Er = () => {
-        or(Wr.key, nr)
+        t: Lf
+      } = (0, af.B)(), {
+        meta: df,
+        item: Df
+      } = tf, uf = () => {
+        If(tf.key, Df)
       };
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [gr.equipped && (0, Sr.jsxs)("span", {
+        children: [df.equipped && (0, zf.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, Sr.jsx)(dr.e, {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "check"
-          }), Vr("loadoutShop:equipped")]
-        }), gr.unlocked && !gr.equipped && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)("span", {
+          }), Lf("loadoutShop:equipped")]
+        }), df.unlocked && !df.equipped && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)("span", {
             className: "LoadoutCardState",
-            children: gr.free ? Vr("loadoutShop:free") : Vr("loadoutShop:owned")
-          }), (0, Sr.jsx)(Xr.e, {
+            children: df.free ? Lf("loadoutShop:free") : Lf("loadoutShop:owned")
+          }), (0, zf.jsx)(sf.i, {
             className: "LoadoutCardButton",
-            disabled: !mr,
-            onClick: Er,
-            children: Vr("loadoutShop:equip")
+            disabled: !bf,
+            onClick: uf,
+            children: Lf("loadoutShop:equip")
           })]
-        }), !gr.unlocked && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsxs)("span", {
-            className: Zr()("LoadoutPrice", {
-              LoadoutPriceShort: !mr
+        }), !df.unlocked && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsxs)("span", {
+            className: nf()("LoadoutPrice", {
+              LoadoutPriceShort: !bf
             }),
-            children: [xr && (0, Sr.jsx)(FR, {
-              currency: xr,
+            children: [ef && (0, zf.jsx)(Ka, {
+              currency: ef,
               className: "LoadoutPriceIcon"
-            }), nr.cost]
-          }), (0, Sr.jsx)(Xr.n, {
+            }), Df.cost]
+          }), (0, zf.jsx)(sf.q, {
             className: "LoadoutCardButton",
-            disabled: !mr,
-            onClick: Er,
-            children: Vr("loadoutShop:unlock")
+            disabled: !bf,
+            onClick: uf,
+            children: Lf("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function wR(rr) {
+    function Aa(ff) {
       let {
-        shopInfo: Wr,
-        selectedCategoryKey: or,
-        selectCategory: xr,
-        buy: Vr,
-        canAfford: Zr,
-        currencyAmounts: dr
-      } = rr;
+        shopInfo: tf,
+        selectedCategoryKey: If,
+        selectCategory: ef,
+        buy: Lf,
+        canAfford: nf,
+        currencyAmounts: Ef
+      } = ff;
       const {
-        t: gr
-      } = (0, Rr.v)(), Xr = ER(Wr), {
-        loadout: nr,
-        items: Er
-      } = Wr[or], Br = rr => Zr(rr, (0, hZ.b)(rr, null)), Nr = {
-        buy: (rr, Wr) => {
-          Br(Wr) && Vr(rr, Wr)
+        t: df
+      } = (0, af.B)(), sf = ua(tf), {
+        loadout: Df,
+        items: uf
+      } = tf[If], Xf = ff => nf(ff, (0, Rn.d)(ff, null)), of = {
+        buy: (ff, tf) => {
+          Xf(tf) && Lf(ff, tf)
         },
-        affordable: Br,
-        currencyAmounts: dr
+        affordable: Xf,
+        currencyAmounts: Ef
       };
-      return (0, Sr.jsx)("div", {
+      return (0, zf.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, Sr.jsxs)("div", {
+        children: (0, zf.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, Sr.jsxs)("header", {
+          children: [(0, zf.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, Sr.jsx)("h2", {
-              children: gr("loadoutShop:title")
-            }), (0, Sr.jsx)("p", {
-              children: gr("loadoutShop:subtitle")
+            children: [(0, zf.jsx)("h2", {
+              children: df("loadoutShop:title")
+            }), (0, zf.jsx)("p", {
+              children: df("loadoutShop:subtitle")
             })]
-          }), (0, Sr.jsx)("nav", {
+          }), (0, zf.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: Xr.map((rr => {
-              var Vr, Zr;
+            children: sf.map((ff => {
+              var Lf, nf;
               const {
-                config: Rr
-              } = rr;
-              return (0, Sr.jsxs)(mr.Fragment, {
-                children: ["perk" === Rr.slot && (0, Sr.jsx)(kR, {
-                  points: Rr.points,
-                  reached: (null !== (Vr = null === dr || void 0 === dr || null === (Zr = dr[Rr.pointsCurrency]) || void 0 === Zr ? void 0 : Zr.amount) && void 0 !== Vr ? Vr : 0) >= Rr.points
-                }), (0, Sr.jsx)(hR, {
-                  slot: rr,
-                  items: Wr[rr.categoryKey].items,
-                  selected: rr.categoryKey === or,
+                config: af
+              } = ff;
+              return (0, zf.jsxs)(bf.Fragment, {
+                children: ["perk" === af.slot && (0, zf.jsx)(Va, {
+                  points: af.points,
+                  reached: (null !== (Lf = null === Ef || void 0 === Ef || null === (nf = Ef[af.pointsCurrency]) || void 0 === nf ? void 0 : nf.amount) && void 0 !== Lf ? Lf : 0) >= af.points
+                }), (0, zf.jsx)(ja, {
+                  slot: ff,
+                  items: tf[ff.categoryKey].items,
+                  selected: ff.categoryKey === If,
                   onClick: () => {
-                    xr(rr.categoryKey)
+                    ef(ff.categoryKey)
                   }
                 })]
-              }, rr.categoryKey)
+              }, ff.categoryKey)
             }))
-          }), (0, Sr.jsxs)("main", {
+          }), (0, zf.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === nr || void 0 === nr ? void 0 : nr.slot) && (0, Sr.jsx)(bR, {
-              items: Er,
-              ...Nr
-            }), "perk" === (null === nr || void 0 === nr ? void 0 : nr.slot) && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [(0, Sr.jsx)("p", {
+            children: ["gun" === (null === Df || void 0 === Df ? void 0 : Df.slot) && (0, zf.jsx)(Pa, {
+              items: uf,
+              ...of
+            }), "perk" === (null === Df || void 0 === Df ? void 0 : Df.slot) && (0, zf.jsxs)(zf.Fragment, {
+              children: [(0, zf.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: gr("loadoutShop:tierPicker", {
-                  tier: nr.tier,
-                  points: nr.points
+                children: df("loadoutShop:tierPicker", {
+                  tier: Df.tier,
+                  points: Df.points
                 })
-              }), (0, Sr.jsx)("div", {
+              }), (0, zf.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: UR(Er, "perk").map((rr => (0, Sr.jsx)(AR, {
-                  entry: rr,
-                  buy: Nr.buy,
-                  canAfford: Br(rr.item),
-                  currency: OR(dr, rr.item)
-                }, rr.key)))
+                children: Ca(uf, "perk").map((ff => (0, zf.jsx)(Qa, {
+                  entry: ff,
+                  buy: of.buy,
+                  canAfford: Xf(ff.item),
+                  currency: Sa(Ef, ff.item)
+                }, ff.key)))
               })]
             })]
           })]
@@ -6578,420 +6578,420 @@ export const modules = {
       })
     }
 
-    function OR(rr, Wr) {
-      return Wr.currency ? null === rr || void 0 === rr ? void 0 : rr[Wr.currency] : void 0
+    function Sa(ff, tf) {
+      return tf.currency ? null === ff || void 0 === ff ? void 0 : ff[tf.currency] : void 0
     }
 
-    function kR(rr) {
+    function Va(ff) {
       let {
-        points: Wr,
-        reached: or
-      } = rr;
+        points: tf,
+        reached: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("LoadoutStep", {
-          LoadoutStepReached: or
+        t: bf
+      } = (0, af.B)();
+      return (0, zf.jsxs)("div", {
+        className: nf()("LoadoutStep", {
+          LoadoutStepReached: If
         }),
-        title: mr("loadoutShop:pointsTooltip", {
-          points: Wr
+        title: bf("loadoutShop:pointsTooltip", {
+          points: tf
         }),
-        children: [(0, Sr.jsx)(dr.e, {
+        children: [(0, zf.jsx)(Ef.b, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, Sr.jsxs)("span", {
-          children: [or && (0, Sr.jsx)(dr.e, {
+        }), (0, zf.jsxs)("span", {
+          children: [If && (0, zf.jsx)(Ef.b, {
             name: "check"
-          }), mr("loadoutShop:points", {
-            points: Wr
+          }), bf("loadoutShop:points", {
+            points: tf
           })]
         })]
       })
     }
 
-    function hR(rr) {
+    function ja(ff) {
       let {
-        slot: Wr,
-        items: or,
-        selected: mr,
-        onClick: xr
-      } = rr;
+        slot: tf,
+        items: If,
+        selected: bf,
+        onClick: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Rr.v)(), {
-        config: gr
-      } = Wr, Xr = "gun" === gr.slot ? cR(UR(or, "gun")) : cR(UR(or, "perk")), nr = "gun" === gr.slot ? Vr("loadoutShop:gun") : Vr("loadoutShop:tier", {
-        tier: gr.tier
+        t: Lf
+      } = (0, af.B)(), {
+        config: df
+      } = tf, sf = "gun" === df.slot ? Ra(Ca(If, "gun")) : Ra(Ca(If, "perk")), Df = "gun" === df.slot ? Lf("loadoutShop:gun") : Lf("loadoutShop:tier", {
+        tier: df.tier
       });
-      return (0, Sr.jsxs)("button", {
+      return (0, zf.jsxs)("button", {
         type: "button",
-        className: Zr()("LoadoutSlot", {
-          LoadoutSlotSelected: mr,
-          LoadoutSlotEmpty: !Xr
+        className: nf()("LoadoutSlot", {
+          LoadoutSlotSelected: bf,
+          LoadoutSlotEmpty: !sf
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": mr ? "true" : void 0,
-        "aria-pressed": mr,
-        onClick: xr,
-        children: [(0, Sr.jsxs)("span", {
+        "data-pad-selected": bf ? "true" : void 0,
+        "aria-pressed": bf,
+        onClick: ef,
+        children: [(0, zf.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === Xr || void 0 === Xr ? void 0 : Xr.meta.kind) && (0, Sr.jsx)(GZ.b, {
-            itemName: Xr.meta.gun,
+          children: ["gun" === (null === sf || void 0 === sf ? void 0 : sf.meta.kind) && (0, zf.jsx)(mn.c, {
+            itemName: sf.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === Xr || void 0 === Xr ? void 0 : Xr.meta.kind) && (0, Sr.jsx)(dr.e, {
-            name: Xr.meta.icon
-          }), !Xr && (0, Sr.jsx)(dr.e, {
+          }), "perk" === (null === sf || void 0 === sf ? void 0 : sf.meta.kind) && (0, zf.jsx)(Ef.b, {
+            name: sf.meta.icon
+          }), !sf && (0, zf.jsx)(Ef.b, {
             name: "plus"
           })]
-        }), (0, Sr.jsxs)("span", {
+        }), (0, zf.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, Sr.jsx)("small", {
-            children: nr
-          }), (0, Sr.jsx)("b", {
-            children: Xr ? Xr.key : Vr("gun" === gr.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, zf.jsx)("small", {
+            children: Df
+          }), (0, zf.jsx)("b", {
+            children: sf ? sf.key : Lf("gun" === df.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function cR(rr) {
-      var Wr;
-      return null !== (Wr = rr.find((rr => rr.meta.equipped))) && void 0 !== Wr ? Wr : null
+    function Ra(ff) {
+      var tf;
+      return null !== (tf = ff.find((ff => ff.meta.equipped))) && void 0 !== tf ? tf : null
     }
 
-    function bR(rr) {
+    function Pa(ff) {
       let {
-        items: Wr,
-        buy: or,
-        affordable: mr,
-        currencyAmounts: xr
-      } = rr;
+        items: tf,
+        buy: If,
+        affordable: bf,
+        currencyAmounts: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Rr.v)(), Zr = UR(Wr, "gun"), dr = cR(Zr), gr = {};
+        t: Lf
+      } = (0, af.B)(), nf = Ca(tf, "gun"), Ef = Ra(nf), df = {};
       for (const {
-          meta: Rr
+          meta: af
         }
-        of Zr) {
-        const rr = XR.c.get(`${Rr.gun}GunStats`),
-          Wr = KR(Rr.gun, rr);
-        Wr && (gr[Rr.gun] = Wr)
+        of nf) {
+        const ff = sa.d.get(`${af.gun}GunStats`),
+          tf = ra(af.gun, ff);
+        tf && (df[af.gun] = tf)
       }
-      const Xr = function(rr) {
-          const Wr = {},
-            or = {};
-          for (const xr of pR) {
-            Wr[xr] = -1 / 0, or[xr] = 1 / 0;
-            for (const mr in rr) Wr[xr] = Math.max(Wr[xr], rr[mr][xr]), or[xr] = Math.min(or[xr], rr[mr][xr])
+      const sf = function(ff) {
+          const tf = {},
+            If = {};
+          for (const ef of Ja) {
+            tf[ef] = -1 / 0, If[ef] = 1 / 0;
+            for (const bf in ff) tf[ef] = Math.max(tf[ef], ff[bf][ef]), If[ef] = Math.min(If[ef], ff[bf][ef])
           }
-          const mr = {};
-          for (const xr in rr) {
-            mr[xr] = {};
-            for (const Vr of pR) mr[xr][Vr] = Math.max(.06, lR(Vr, rr[xr][Vr], Wr[Vr], or[Vr]))
+          const bf = {};
+          for (const ef in ff) {
+            bf[ef] = {};
+            for (const Lf of Ja) bf[ef][Lf] = Math.max(.06, Oa(Lf, ff[ef][Lf], tf[Lf], If[Lf]))
           }
-          return mr
-        }(gr),
-        nr = dr ? gr[dr.meta.gun] : void 0,
-        [Er, Br] = Vr("loadoutShop:comparing", {
+          return bf
+        }(df),
+        Df = Ef ? df[Ef.meta.gun] : void 0,
+        [uf, Xf] = Lf("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [dr && (0, Sr.jsxs)("p", {
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [Ef && (0, zf.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [Er, (0, Sr.jsx)("b", {
+          children: [uf, (0, zf.jsx)("b", {
             className: "LoadoutGold",
-            children: dr.key
-          }), Br]
-        }), (0, Sr.jsx)("div", {
+            children: Ef.key
+          }), Xf]
+        }), (0, zf.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: Zr.map((rr => (0, Sr.jsx)(CR, {
-            entry: rr,
-            stats: gr[rr.meta.gun],
-            bars: Xr[rr.meta.gun],
-            compared: rr.meta.equipped ? void 0 : nr,
-            buy: or,
-            canAfford: mr(rr.item),
-            currency: OR(xr, rr.item)
-          }, rr.key)))
+          children: nf.map((ff => (0, zf.jsx)(Ba, {
+            entry: ff,
+            stats: df[ff.meta.gun],
+            bars: sf[ff.meta.gun],
+            compared: ff.meta.equipped ? void 0 : Df,
+            buy: If,
+            canAfford: bf(ff.item),
+            currency: Sa(ef, ff.item)
+          }, ff.key)))
         })]
       })
     }
-    var GR = or(2083);
-    const tR = (0, mr.createContext)((() => {
+    var ya = If(2142);
+    const ma = (0, bf.createContext)((() => {
       console.warn("MenuCloseSlotContext used outside EverythingMenu")
     }));
-    var eR = or(5732),
-      IR = or(37425);
+    var ha = If(5719),
+      va = If(37421);
 
-    function vR(rr, Wr, or) {
-      const mr = rr.filter((rr => rr !== Wr));
-      return mr.splice(or, 0, Wr), mr
+    function Na(ff, tf, If) {
+      const bf = ff.filter((ff => ff !== tf));
+      return bf.splice(If, 0, tf), bf
     }
 
-    function MR(rr, Wr) {
-      return rr.length === Wr.length && rr.every(((rr, or) => rr === Wr[or]))
+    function Ga(ff, tf) {
+      return ff.length === tf.length && ff.every(((ff, If) => ff === tf[If]))
     }
-    var JR = or(37439);
+    var Za = If(37430);
 
-    function qR(rr) {
+    function xa(ff) {
       let {
-        count: Wr,
-        max: or,
-        canReset: xr,
-        onReset: Vr,
-        onDone: gr
-      } = rr;
+        count: tf,
+        max: If,
+        canReset: ef,
+        onReset: Lf,
+        onDone: df
+      } = ff;
       const {
-        t: Xr
-      } = (0, Rr.v)(), [nr, Er] = (0, mr.useState)(!1);
-      return (0, mr.useEffect)((() => {
-        if (!nr) return;
-        const rr = window.setTimeout((() => {
-          Er(!1)
+        t: sf
+      } = (0, af.B)(), [Df, uf] = (0, bf.useState)(!1);
+      return (0, bf.useEffect)((() => {
+        if (!Df) return;
+        const ff = window.setTimeout((() => {
+          uf(!1)
         }), 3e3);
         return () => {
-          window.clearTimeout(rr)
+          window.clearTimeout(ff)
         }
-      }), [nr]), (0, Sr.jsxs)("div", {
+      }), [Df]), (0, zf.jsxs)("div", {
         className: "BedwarsQuickBuyEditBar",
-        children: [(0, Sr.jsx)("span", {
+        children: [(0, zf.jsx)("span", {
           className: "BedwarsQuickBuyEditLabel",
-          children: Xr("bedwarsShop:editing")
-        }), (0, Sr.jsxs)("span", {
-          className: Zr()("BedwarsQuickBuyEditCount", {
-            BedwarsQuickBuyEditCountFull: Wr >= or
+          children: sf("bedwarsShop:editing")
+        }), (0, zf.jsxs)("span", {
+          className: nf()("BedwarsQuickBuyEditCount", {
+            BedwarsQuickBuyEditCountFull: tf >= If
           }),
-          title: Xr("bedwarsShop:pinnedCount", {
-            pinned: Wr,
-            max: or
+          title: sf("bedwarsShop:pinnedCount", {
+            pinned: tf,
+            max: If
           }),
-          children: [(0, Sr.jsx)(dr.e, {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "thumbs-up"
-          }), Wr, "/", or]
-        }), (0, Sr.jsxs)("button", {
+          }), tf, "/", If]
+        }), (0, zf.jsxs)("button", {
           type: "button",
-          className: Zr()("BedwarsQuickBuyEditButton", {
-            BedwarsQuickBuyEditResetArmed: nr
+          className: nf()("BedwarsQuickBuyEditButton", {
+            BedwarsQuickBuyEditResetArmed: Df
           }),
-          disabled: !xr,
-          "aria-label": Xr("bedwarsShop:resetQuickBuy"),
-          title: Xr("bedwarsShop:resetQuickBuy"),
+          disabled: !ef,
+          "aria-label": sf("bedwarsShop:resetQuickBuy"),
+          title: sf("bedwarsShop:resetQuickBuy"),
           onClick: () => {
-            nr ? (Er(!1), Vr()) : Er(!0)
+            Df ? (uf(!1), Lf()) : uf(!0)
           },
-          children: [(0, Sr.jsx)(dr.e, {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "rotate-left"
-          }), nr && Xr("bedwarsShop:resetConfirm")]
-        }), (0, Sr.jsxs)("button", {
+          }), Df && sf("bedwarsShop:resetConfirm")]
+        }), (0, zf.jsxs)("button", {
           type: "button",
           className: "BedwarsQuickBuyEditButton BedwarsQuickBuyEditDone",
-          onClick: gr,
-          children: [(0, Sr.jsx)(dr.e, {
+          onClick: df,
+          children: [(0, zf.jsx)(Ef.b, {
             name: "check"
-          }), Xr("bedwarsShop:done")]
+          }), sf("bedwarsShop:done")]
         })]
       })
     }
-    var HR = or(37444);
+    var ia = If(37438);
 
-    function uR(rr) {
+    function Ma(ff) {
       let {
-        item: Wr,
-        state: or,
-        currency: mr
-      } = rr;
+        item: tf,
+        state: If,
+        currency: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)();
-      if ("done" === or || "lost" === or) {
-        var Vr;
-        const rr = null === (Vr = Wr.bedwars) || void 0 === Vr ? void 0 : Vr.tiers,
-          mr = void 0 !== rr && rr.owned >= rr.total;
-        return (0, Sr.jsxs)("span", {
+        t: ef
+      } = (0, af.B)();
+      if ("done" === If || "lost" === If) {
+        var Lf;
+        const ff = null === (Lf = tf.bedwars) || void 0 === Lf ? void 0 : Lf.tiers,
+          bf = void 0 !== ff && ff.owned >= ff.total;
+        return (0, zf.jsxs)("span", {
           className: "BedwarsTilePrice",
-          children: [(0, Sr.jsx)(dr.e, {
-            name: "done" === or ? "check" : "xmark"
-          }), mr && xr("bedwarsShop:max"), !mr && Wr.buyButtonText && (0, Sr.jsx)(vZ.d, {
-            text: Wr.buyButtonText
+          children: [(0, zf.jsx)(Ef.b, {
+            name: "done" === If ? "check" : "xmark"
+          }), bf && ef("bedwarsShop:max"), !bf && tf.buyButtonText && (0, zf.jsx)(Gn.d, {
+            text: tf.buyButtonText
           })]
         })
       }
-      return (0, Sr.jsxs)("span", {
+      return (0, zf.jsxs)("span", {
         className: "BedwarsTilePrice",
-        children: [mr && (0, Sr.jsx)(FR, {
-          currency: mr,
+        children: [bf && (0, zf.jsx)(Ka, {
+          currency: bf,
           className: "BedwarsTilePriceIcon"
-        }), (0, Sr.jsx)("b", {
-          children: (0, hZ.b)(Wr, null)
-        }), "short" === or && (0, Sr.jsx)(dr.e, {
+        }), (0, zf.jsx)("b", {
+          children: (0, Rn.d)(tf, null)
+        }), "short" === If && (0, zf.jsx)(Ef.b, {
           name: "lock"
         })]
       })
     }
 
-    function TR(rr) {
-      var Wr;
+    function Wa(ff) {
+      var tf;
       let {
-        item: or
-      } = rr;
-      return (0, Sr.jsx)("span", {
+        item: If
+      } = ff;
+      return (0, zf.jsx)("span", {
         className: "BedwarsTileArt",
-        children: (0, Sr.jsxs)("span", {
+        children: (0, zf.jsxs)("span", {
           className: "BedwarsTileArtBox",
-          children: [or.image && (0, Sr.jsx)(eZ, {
-            item: or
-          }), (null !== (Wr = or.amount) && void 0 !== Wr ? Wr : 0) > 1 && (0, Sr.jsx)("b", {
+          children: [If.image && (0, zf.jsx)(vn, {
+            item: If
+          }), (null !== (tf = If.amount) && void 0 !== tf ? tf : 0) > 1 && (0, zf.jsx)("b", {
             className: "BedwarsTileAmount",
-            children: or.amount
+            children: If.amount
           })]
         })
       })
     }
 
-    function YR(rr) {
-      var Wr, or, xr, Vr, gr;
+    function qa(ff) {
+      var tf, If, ef, Lf, df;
       let {
-        itemKey: Xr,
-        keyCode: nr,
-        touch: Er,
-        item: Br,
-        state: Nr,
-        currency: Ur,
-        waiting: zr,
-        actions: Dr
-      } = rr;
+        itemKey: sf,
+        keyCode: Df,
+        touch: uf,
+        item: Xf,
+        state: of,
+        currency: Cf,
+        waiting: wf,
+        actions: Uf
+      } = ff;
       const {
-        t: pr
-      } = (0, Rr.v)(), Kr = (0, mr.useRef)(null), Lr = (0, mr.useRef)({
-        itemKey: Xr,
-        state: Nr,
-        actions: Dr
+        t: Jf
+      } = (0, af.B)(), rf = (0, bf.useRef)(null), Tf = (0, bf.useRef)({
+        itemKey: sf,
+        state: of,
+        actions: Uf
       });
-      Lr.current = {
-        itemKey: Xr,
-        state: Nr,
-        actions: Dr
+      Tf.current = {
+        itemKey: sf,
+        state: of,
+        actions: Uf
       };
-      const lr = (0, mr.useRef)(null),
-        Qr = (0, mr.useRef)(0),
-        Fr = (0, mr.useRef)(0),
-        ar = (0, mr.useRef)(null),
-        Cr = (0, mr.useRef)(!1),
-        Ar = !0 === (null === (Wr = Br.bedwars) || void 0 === Wr ? void 0 : Wr.stackable),
-        fr = null === (or = Br.bedwars) || void 0 === or ? void 0 : or.board,
-        wr = () => {
-          var rr, Wr;
-          window.clearTimeout(Qr.current), window.clearInterval(Fr.current), null === (rr = ar.current) || void 0 === rr || rr.abort(), ar.current = null, lr.current = null, null === (Wr = Kr.current) || void 0 === Wr || Wr.classList.remove("BedwarsTileHolding")
+      const Of = (0, bf.useRef)(null),
+        kf = (0, bf.useRef)(0),
+        Kf = (0, bf.useRef)(0),
+        lf = (0, bf.useRef)(null),
+        Bf = (0, bf.useRef)(!1),
+        Qf = !0 === (null === (tf = Xf.bedwars) || void 0 === tf ? void 0 : tf.stackable),
+        Yf = null === (If = Xf.bedwars) || void 0 === If ? void 0 : If.board,
+        Af = () => {
+          var ff, tf;
+          window.clearTimeout(kf.current), window.clearInterval(Kf.current), null === (ff = lf.current) || void 0 === ff || ff.abort(), lf.current = null, Of.current = null, null === (tf = rf.current) || void 0 === tf || tf.classList.remove("BedwarsTileHolding")
         };
-      (0, mr.useEffect)((() => wr), []);
-      return (0, Sr.jsxs)("button", {
-        ref: Kr,
+      (0, bf.useEffect)((() => Af), []);
+      return (0, zf.jsxs)("button", {
+        ref: rf,
         type: "button",
-        className: Zr()("BedwarsTile", `BedwarsTile-${Nr}`),
-        "data-key-code": null !== nr && void 0 !== nr ? nr : void 0,
-        "aria-disabled": "done" === Nr || "lost" === Nr || void 0,
-        "data-pad-repeat": null !== (xr = (0, HZ.c)(Br)) && void 0 !== xr ? xr : void 0,
-        "data-pad-repeat-wait": zr || void 0,
-        onPointerDown: rr => {
-          if (rr.button > 0 || (0, qZ.q)(rr.nativeEvent)) return;
-          wr(), Cr.current = !1, lr.current = {
-            x: rr.clientX,
-            y: rr.clientY
+        className: nf()("BedwarsTile", `BedwarsTile-${of}`),
+        "data-key-code": null !== Df && void 0 !== Df ? Df : void 0,
+        "aria-disabled": "done" === of || "lost" === of || void 0,
+        "data-pad-repeat": null !== (ef = (0, Wn.e)(Xf)) && void 0 !== ef ? ef : void 0,
+        "data-pad-repeat-wait": wf || void 0,
+        onPointerDown: ff => {
+          if (ff.button > 0 || (0, Mn.p)(ff.nativeEvent)) return;
+          Af(), Bf.current = !1, Of.current = {
+            x: ff.clientX,
+            y: ff.clientY
           };
-          const Wr = "mouse" !== rr.pointerType;
-          Qr.current = window.setTimeout((() => {
-            (rr => {
-              const Wr = Kr.current;
-              if (!lr.current || !Wr) return;
-              const or = Ar && "buy" === Lr.current.state;
-              if ((or || rr) && (Cr.current = !0, rr && Lr.current.actions.showTip(Lr.current.itemKey, Wr), or && Lr.current.actions.attempt(Lr.current.itemKey, Wr, !1))) {
-                Wr.classList.add("BedwarsTileHolding");
-                const rr = new AbortController;
-                window.addEventListener("pointerdown", wr, {
+          const tf = "mouse" !== ff.pointerType;
+          kf.current = window.setTimeout((() => {
+            (ff => {
+              const tf = rf.current;
+              if (!Of.current || !tf) return;
+              const If = Qf && "buy" === Tf.current.state;
+              if ((If || ff) && (Bf.current = !0, ff && Tf.current.actions.showTip(Tf.current.itemKey, tf), If && Tf.current.actions.attempt(Tf.current.itemKey, tf, !1))) {
+                tf.classList.add("BedwarsTileHolding");
+                const ff = new AbortController;
+                window.addEventListener("pointerdown", Af, {
                   capture: !0,
-                  signal: rr.signal
-                }), window.addEventListener("blur", wr, {
-                  signal: rr.signal
-                }), document.addEventListener("visibilitychange", wr, {
-                  signal: rr.signal
-                }), ar.current = rr;
-                let or = 0;
-                Fr.current = window.setInterval((() => {
-                  (++or > 16 || !Lr.current.actions.attempt(Lr.current.itemKey, Wr, !0)) && wr()
+                  signal: ff.signal
+                }), window.addEventListener("blur", Af, {
+                  signal: ff.signal
+                }), document.addEventListener("visibilitychange", Af, {
+                  signal: ff.signal
+                }), lf.current = ff;
+                let If = 0;
+                Kf.current = window.setInterval((() => {
+                  (++If > 16 || !Tf.current.actions.attempt(Tf.current.itemKey, tf, !0)) && Af()
                 }), 250)
               }
-            })(Wr)
+            })(tf)
           }), 380)
         },
-        onPointerMove: rr => {
-          const Wr = lr.current;
-          !Wr || Cr.current || (0, AZ.b)(Wr, rr) || window.clearTimeout(Qr.current)
+        onPointerMove: ff => {
+          const tf = Of.current;
+          !tf || Bf.current || (0, Yn.b)(tf, ff) || window.clearTimeout(kf.current)
         },
-        onPointerUp: wr,
-        onPointerCancel: wr,
-        onPointerLeave: rr => {
-          wr(), "mouse" === rr.pointerType && Dr.showTip(null, null)
+        onPointerUp: Af,
+        onPointerCancel: Af,
+        onPointerLeave: ff => {
+          Af(), "mouse" === ff.pointerType && Uf.showTip(null, null)
         },
-        onPointerEnter: rr => {
-          "mouse" === rr.pointerType && Kr.current && Dr.showTip(Xr, Kr.current)
+        onPointerEnter: ff => {
+          "mouse" === ff.pointerType && rf.current && Uf.showTip(sf, rf.current)
         },
-        onContextMenu: rr => {
-          rr.preventDefault()
+        onContextMenu: ff => {
+          ff.preventDefault()
         },
-        onClick: rr => {
-          const Wr = Cr.current && rr.detail > 0;
-          rr.detail > 0 && (Cr.current = !1), Wr || Kr.current && Dr.attempt(Xr, Kr.current, !1)
+        onClick: ff => {
+          const tf = Bf.current && ff.detail > 0;
+          ff.detail > 0 && (Bf.current = !1), tf || rf.current && Uf.attempt(sf, rf.current, !1)
         },
-        children: [(nr || Er || Br.badge) && (0, Sr.jsxs)("span", {
+        children: [(Df || uf || Xf.badge) && (0, zf.jsxs)("span", {
           className: "BedwarsTileCorner",
-          children: [nr && (0, Sr.jsx)(lx.e, {
-            keyCode: nr,
+          children: [Df && (0, zf.jsx)(Te.b, {
+            keyCode: Df,
             padHidesKey: !0
-          }), Er && (0, Sr.jsx)("span", {
+          }), uf && (0, zf.jsx)("span", {
             className: "BedwarsTileInfo",
             "aria-hidden": "true",
-            onPointerDown: rr => {
-              rr.stopPropagation()
+            onPointerDown: ff => {
+              ff.stopPropagation()
             },
-            onClick: rr => {
-              rr.stopPropagation(), Dr.showTip(Xr, Kr.current)
+            onClick: ff => {
+              ff.stopPropagation(), Uf.showTip(sf, rf.current)
             },
-            children: (0, Sr.jsx)(dr.e, {
+            children: (0, zf.jsx)(Ef.b, {
               name: "circle-info"
             })
-          }), Br.badge && (0, Sr.jsx)("span", {
+          }), Xf.badge && (0, zf.jsx)("span", {
             className: "BedwarsTileBadge",
-            children: (0, Sr.jsx)(vZ.d, {
-              text: Br.badge.text
+            children: (0, zf.jsx)(Gn.d, {
+              text: Xf.badge.text
             })
           })]
-        }), (null === (Vr = Br.bedwars) || void 0 === Vr ? void 0 : Vr.tiers) && (0, Sr.jsx)(HR.b, {
-          owned: Br.bedwars.tiers.owned,
-          total: Br.bedwars.tiers.total
-        }), (0, Sr.jsx)(TR, {
-          item: Br
-        }), (0, Sr.jsxs)("span", {
+        }), (null === (Lf = Xf.bedwars) || void 0 === Lf ? void 0 : Lf.tiers) && (0, zf.jsx)(ia.b, {
+          owned: Xf.bedwars.tiers.owned,
+          total: Xf.bedwars.tiers.total
+        }), (0, zf.jsx)(Wa, {
+          item: Xf
+        }), (0, zf.jsxs)("span", {
           className: "BedwarsTileName",
-          children: [fr && pr(`bedwarsShop:${fr}`), !fr && (0, Sr.jsx)(vZ.d, {
-            text: null !== (gr = Br.customTitle) && void 0 !== gr ? gr : Xr
+          children: [Yf && Jf(`bedwarsShop:${Yf}`), !Yf && (0, zf.jsx)(Gn.d, {
+            text: null !== (df = Xf.customTitle) && void 0 !== df ? df : sf
           })]
-        }), fr && (0, Sr.jsx)("span", {
+        }), Yf && (0, zf.jsx)("span", {
           className: "BedwarsTileText",
-          children: (0, Sr.jsx)(vZ.d, {
-            text: Br.description
+          children: (0, zf.jsx)(Gn.d, {
+            text: Xf.description
           })
-        }), (0, Sr.jsx)(uR, {
-          item: Br,
-          state: Nr,
-          currency: Ur
+        }), (0, zf.jsx)(Ma, {
+          item: Xf,
+          state: of,
+          currency: Cf
         })]
       })
     }
 
-    function sR(rr) {
-      rr.animate([{
+    function ga(ff) {
+      ff.animate([{
         translate: "0"
       }, {
         translate: "-6px"
@@ -7008,290 +7008,290 @@ export const modules = {
       })
     }
 
-    function yR(rr) {
-      var Wr, or;
+    function pa(ff) {
+      var tf, If;
       let {
-        itemKey: mr,
-        item: xr,
-        className: Vr,
-        corner: dr,
-        extra: Rr,
-        bar: gr,
-        ...Xr
-      } = rr;
-      return (0, Sr.jsxs)("button", {
+        itemKey: bf,
+        item: ef,
+        className: Lf,
+        corner: Ef,
+        extra: af,
+        bar: df,
+        ...sf
+      } = ff;
+      return (0, zf.jsxs)("button", {
         type: "button",
-        className: Zr()("BedwarsTile", "BedwarsEditTile", Vr),
-        onContextMenu: rr => {
-          rr.preventDefault()
+        className: nf()("BedwarsTile", "BedwarsEditTile", Lf),
+        onContextMenu: ff => {
+          ff.preventDefault()
         },
-        ...Xr,
-        children: [(0, Sr.jsx)("span", {
+        ...sf,
+        children: [(0, zf.jsx)("span", {
           className: "BedwarsTileCorner",
-          children: dr
-        }), Rr, (null === (Wr = xr.bedwars) || void 0 === Wr ? void 0 : Wr.tiers) && (0, Sr.jsx)(HR.b, {
-          owned: xr.bedwars.tiers.owned,
-          total: xr.bedwars.tiers.total
-        }), (0, Sr.jsx)(TR, {
-          item: xr
-        }), (0, Sr.jsx)("span", {
+          children: Ef
+        }), af, (null === (tf = ef.bedwars) || void 0 === tf ? void 0 : tf.tiers) && (0, zf.jsx)(ia.b, {
+          owned: ef.bedwars.tiers.owned,
+          total: ef.bedwars.tiers.total
+        }), (0, zf.jsx)(Wa, {
+          item: ef
+        }), (0, zf.jsx)("span", {
           className: "BedwarsTileName",
-          children: (0, Sr.jsx)(vZ.d, {
-            text: null !== (or = xr.customTitle) && void 0 !== or ? or : mr
+          children: (0, zf.jsx)(Gn.d, {
+            text: null !== (If = ef.customTitle) && void 0 !== If ? If : bf
           })
-        }), gr]
+        }), df]
       })
     }
 
-    function iR(rr) {
+    function Fa(ff) {
       let {
-        shopInfo: Wr,
-        categoryKey: or,
-        editable: xr,
-        draft: Vr,
-        setDraft: gr,
-        touch: Xr,
-        tileStateOf: nr,
-        currencyOf: Er,
-        keyCodes: Br
-      } = rr;
+        shopInfo: tf,
+        categoryKey: If,
+        editable: ef,
+        draft: Lf,
+        setDraft: df,
+        touch: sf,
+        tileStateOf: Df,
+        currencyOf: uf,
+        keyCodes: Xf
+      } = ff;
       const {
-        t: Nr
-      } = (0, Rr.v)(), Ur = xr.maxPins, [zr, Dr] = (0, mr.useState)(null), pr = null !== zr && Vr.includes(zr) ? zr : null, Kr = function(rr) {
-        const [Wr, or] = (0, mr.useState)(null), xr = (0, mr.useRef)(null), Vr = (0, mr.useRef)(null), Zr = (0, mr.useRef)(!1), dr = (0, mr.useRef)(rr);
-        return dr.current = rr, (0, mr.useEffect)((() => () => {
-          var rr;
-          null === (rr = Vr.current) || void 0 === rr || rr.abort()
+        t: of
+      } = (0, af.B)(), Cf = ef.maxPins, [wf, Uf] = (0, bf.useState)(null), Jf = null !== wf && Lf.includes(wf) ? wf : null, rf = function(ff) {
+        const [tf, If] = (0, bf.useState)(null), ef = (0, bf.useRef)(null), Lf = (0, bf.useRef)(null), nf = (0, bf.useRef)(!1), Ef = (0, bf.useRef)(ff);
+        return Ef.current = ff, (0, bf.useEffect)((() => () => {
+          var ff;
+          null === (ff = Lf.current) || void 0 === ff || ff.abort()
         }), []), {
-          dragging: Wr,
-          ghostRef: xr,
-          onPointerDown: (rr, Wr) => {
-            var mr;
-            if (Zr.current = !1, Wr.button > 0 || (0, qZ.q)(Wr.nativeEvent)) return;
-            null === (mr = Vr.current) || void 0 === mr || mr.abort();
-            const Rr = new AbortController;
-            Vr.current = Rr;
-            const gr = {
-                x: Wr.clientX,
-                y: Wr.clientY
+          dragging: tf,
+          ghostRef: ef,
+          onPointerDown: (ff, tf) => {
+            var bf;
+            if (nf.current = !1, tf.button > 0 || (0, Mn.p)(tf.nativeEvent)) return;
+            null === (bf = Lf.current) || void 0 === bf || bf.abort();
+            const af = new AbortController;
+            Lf.current = af;
+            const df = {
+                x: tf.clientX,
+                y: tf.clientY
               },
-              Xr = Wr.pointerId;
-            let nr = !1;
-            window.addEventListener("pointermove", (Wr => {
-              if (Wr.pointerId !== Xr || !nr && (0, AZ.b)(gr, Wr)) return;
-              nr || (nr = !0, or({
-                pin: rr,
-                x: Wr.clientX,
-                y: Wr.clientY
+              sf = tf.pointerId;
+            let Df = !1;
+            window.addEventListener("pointermove", (tf => {
+              if (tf.pointerId !== sf || !Df && (0, Yn.b)(df, tf)) return;
+              Df || (Df = !0, If({
+                pin: ff,
+                x: tf.clientX,
+                y: tf.clientY
               }));
-              const mr = xr.current;
-              mr && (mr.style.left = `${Wr.clientX}px`, mr.style.top = `${Wr.clientY}px`), dr.current(rr, Wr.clientX, Wr.clientY)
+              const bf = ef.current;
+              bf && (bf.style.left = `${tf.clientX}px`, bf.style.top = `${tf.clientY}px`), Ef.current(ff, tf.clientX, tf.clientY)
             }), {
-              signal: Rr.signal
+              signal: af.signal
             });
-            const Sr = rr => {
-              rr.pointerId === Xr && (Rr.abort(), nr && (Zr.current = !0, or(null)))
+            const zf = ff => {
+              ff.pointerId === sf && (af.abort(), Df && (nf.current = !0, If(null)))
             };
-            window.addEventListener("pointerup", Sr, {
-              signal: Rr.signal
-            }), window.addEventListener("pointercancel", Sr, {
-              signal: Rr.signal
+            window.addEventListener("pointerup", zf, {
+              signal: af.signal
+            }), window.addEventListener("pointercancel", zf, {
+              signal: af.signal
             })
           },
           endsDrag: () => {
-            const rr = Zr.current;
-            return Zr.current = !1, rr
+            const ff = nf.current;
+            return nf.current = !1, ff
           }
         }
-      }(((rr, Wr, or) => {
-        var mr;
-        const xr = null === (mr = document.elementFromPoint(Wr, or)) || void 0 === mr ? void 0 : mr.closest("[data-qb-slot]"),
-          Zr = xr ? Math.min(Number(xr.dataset.qbSlot), Vr.length - 1) : -1; - 1 !== Zr && Vr[Zr] !== rr && gr(vR(Vr, rr, Zr))
-      })), Lr = Wr[or].items;
-      if (or !== xr.categoryKey) return (0, Sr.jsx)("div", {
+      }(((ff, tf, If) => {
+        var bf;
+        const ef = null === (bf = document.elementFromPoint(tf, If)) || void 0 === bf ? void 0 : bf.closest("[data-qb-slot]"),
+          nf = ef ? Math.min(Number(ef.dataset.qbSlot), Lf.length - 1) : -1; - 1 !== nf && Lf[nf] !== ff && df(Na(Lf, ff, nf))
+      })), Tf = tf[If].items;
+      if (If !== ef.categoryKey) return (0, zf.jsx)("div", {
         className: "BedwarsShopGrid",
-        children: (0, IR.x)(Lr).map((rr => {
-          var Wr;
-          const or = Lr[rr],
-            mr = null === (Wr = or.bedwars) || void 0 === Wr ? void 0 : Wr.pin,
-            xr = void 0 !== mr && Vr.includes(mr);
-          return (0, Sr.jsx)(yR, {
-            itemKey: rr,
-            item: or,
-            className: Zr()({
-              BedwarsEditTilePinned: xr,
-              BedwarsEditTileOff: void 0 === mr || !xr && Vr.length >= Ur
+        children: (0, va.E)(Tf).map((ff => {
+          var tf;
+          const If = Tf[ff],
+            bf = null === (tf = If.bedwars) || void 0 === tf ? void 0 : tf.pin,
+            ef = void 0 !== bf && Lf.includes(bf);
+          return (0, zf.jsx)(pa, {
+            itemKey: ff,
+            item: If,
+            className: nf()({
+              BedwarsEditTilePinned: ef,
+              BedwarsEditTileOff: void 0 === bf || !ef && Lf.length >= Cf
             }),
-            "aria-disabled": void 0 === mr || void 0,
-            "aria-pressed": xr,
+            "aria-disabled": void 0 === bf || void 0,
+            "aria-pressed": ef,
             corner: null,
-            bar: (0, Sr.jsxs)("span", {
+            bar: (0, zf.jsxs)("span", {
               className: "BedwarsTilePrice",
-              children: [(0, Sr.jsx)(dr.e, {
-                name: xr ? "check" : "plus"
-              }), Nr(xr ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
+              children: [(0, zf.jsx)(Ef.b, {
+                name: ef ? "check" : "plus"
+              }), of(ef ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
             }),
-            onClick: rr => {
-              const Wr = void 0 === mr ? null : function(rr, Wr, or) {
-                return rr.includes(Wr) ? rr.filter((rr => rr !== Wr)) : rr.length < or ? [...rr, Wr] : null
-              }(Vr, mr, Ur);
-              Wr ? gr(Wr) : sR(rr.currentTarget)
+            onClick: ff => {
+              const tf = void 0 === bf ? null : function(ff, tf, If) {
+                return ff.includes(tf) ? ff.filter((ff => ff !== tf)) : ff.length < If ? [...ff, tf] : null
+              }(Lf, bf, Cf);
+              tf ? df(tf) : ga(ff.currentTarget)
             }
-          }, rr)
+          }, ff)
         }))
       });
-      const lr = function(rr) {
-          const Wr = new Map;
+      const Of = function(ff) {
+          const tf = new Map;
           for (const {
-              categoryKey: mr,
-              tab: xr
+              categoryKey: bf,
+              tab: ef
             }
-            of(0, IR.g)(rr)) {
-            if (null === xr || "quickBuy" === xr) continue;
-            const Vr = rr[mr].items;
-            for (const rr in Vr) {
-              var or;
-              const xr = null === (or = Vr[rr].bedwars) || void 0 === or ? void 0 : or.pin;
-              void 0 === xr || Wr.has(xr) || Wr.set(xr, {
-                categoryKey: mr,
-                itemKey: rr
+            of(0, va.l)(ff)) {
+            if (null === ef || "quickBuy" === ef) continue;
+            const Lf = ff[bf].items;
+            for (const ff in Lf) {
+              var If;
+              const ef = null === (If = Lf[ff].bedwars) || void 0 === If ? void 0 : If.pin;
+              void 0 === ef || tf.has(ef) || tf.set(ef, {
+                categoryKey: bf,
+                itemKey: ff
               })
             }
           }
-          return Wr
-        }(Wr),
-        Qr = Vr.flatMap((rr => {
-          const or = lr.get(rr);
-          return or ? [{
-            pin: rr,
-            ...or,
-            item: Wr[or.categoryKey].items[or.itemKey]
+          return tf
+        }(tf),
+        kf = Lf.flatMap((ff => {
+          const If = Of.get(ff);
+          return If ? [{
+            pin: ff,
+            ...If,
+            item: tf[If.categoryKey].items[If.itemKey]
           }] : []
         })),
-        Fr = function(rr) {
-          return (0, IR.x)(rr).filter((Wr => {
-            var or;
-            return void 0 === (null === (or = rr[Wr].bedwars) || void 0 === or ? void 0 : or.pin)
+        Kf = function(ff) {
+          return (0, va.E)(ff).filter((tf => {
+            var If;
+            return void 0 === (null === (If = ff[tf].bedwars) || void 0 === If ? void 0 : If.pin)
           }))
-        }(Lr),
-        ar = Math.max(0, Ur - Qr.length),
-        Cr = Kr.dragging && lr.get(Kr.dragging.pin),
-        Ar = rr => {
-          null !== pr && gr(vR(Vr, pr, Math.min(rr, Vr.length - 1))), Dr(null)
+        }(Tf),
+        lf = Math.max(0, Cf - kf.length),
+        Bf = rf.dragging && Of.get(rf.dragging.pin),
+        Qf = ff => {
+          null !== Jf && df(Na(Lf, Jf, Math.min(ff, Lf.length - 1))), Uf(null)
         };
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "BedwarsShopGrid BedwarsQuickBuyEditGrid",
-        children: [Qr.map(((rr, Wr) => {
-          var or, mr;
+        children: [kf.map(((ff, tf) => {
+          var If, bf;
           let {
-            pin: xr,
-            itemKey: Rr,
-            item: Ur
-          } = rr;
-          const zr = Xr ? null : null !== (or = Br[Wr]) && void 0 !== or ? or : null;
-          return (0, Sr.jsx)(yR, {
-            itemKey: Rr,
-            item: Ur,
-            className: Zr()("BedwarsEditTileMovable", `BedwarsTile-${nr(Ur)}`, {
-              BedwarsEditTileSelected: pr === xr,
-              BedwarsEditTileDragging: (null === (mr = Kr.dragging) || void 0 === mr ? void 0 : mr.pin) === xr
+            pin: ef,
+            itemKey: af,
+            item: Cf
+          } = ff;
+          const wf = sf ? null : null !== (If = Xf[tf]) && void 0 !== If ? If : null;
+          return (0, zf.jsx)(pa, {
+            itemKey: af,
+            item: Cf,
+            className: nf()("BedwarsEditTileMovable", `BedwarsTile-${Df(Cf)}`, {
+              BedwarsEditTileSelected: Jf === ef,
+              BedwarsEditTileDragging: (null === (bf = rf.dragging) || void 0 === bf ? void 0 : bf.pin) === ef
             }),
-            "data-qb-slot": Wr,
-            "data-pad-key": `quickBuy-${xr}`,
-            "aria-pressed": pr === xr,
-            corner: (0, Sr.jsxs)(Sr.Fragment, {
-              children: [zr && (0, Sr.jsx)(lx.e, {
-                keyCode: zr,
+            "data-qb-slot": tf,
+            "data-pad-key": `quickBuy-${ef}`,
+            "aria-pressed": Jf === ef,
+            corner: (0, zf.jsxs)(zf.Fragment, {
+              children: [wf && (0, zf.jsx)(Te.b, {
+                keyCode: wf,
                 padHidesKey: !0
-              }), Xr && (0, Sr.jsx)(dr.e, {
+              }), sf && (0, zf.jsx)(Ef.b, {
                 name: "grip-dots-vertical"
               })]
             }),
-            extra: (0, Sr.jsx)("span", {
+            extra: (0, zf.jsx)("span", {
               className: "BedwarsEditRemove",
-              "aria-label": Nr("bedwarsShop:removePin"),
+              "aria-label": of("bedwarsShop:removePin"),
               "data-pad-secondary": "bedwarsShop:removePin",
-              onPointerDown: rr => {
-                rr.stopPropagation()
+              onPointerDown: ff => {
+                ff.stopPropagation()
               },
-              onClick: rr => {
-                rr.stopPropagation(), Dr(null), gr(Vr.filter((rr => rr !== xr)))
+              onClick: ff => {
+                ff.stopPropagation(), Uf(null), df(Lf.filter((ff => ff !== ef)))
               },
-              children: (0, Sr.jsx)(dr.e, {
+              children: (0, zf.jsx)(Ef.b, {
                 name: "xmark"
               })
             }),
-            bar: (0, Sr.jsx)(uR, {
-              item: Ur,
-              state: nr(Ur),
-              currency: Er(Ur)
+            bar: (0, zf.jsx)(Ma, {
+              item: Cf,
+              state: Df(Cf),
+              currency: uf(Cf)
             }),
-            onPointerDown: rr => {
-              Kr.onPointerDown(xr, rr)
+            onPointerDown: ff => {
+              rf.onPointerDown(ef, ff)
             },
             onClick: () => {
-              Kr.endsDrag() || (null === pr || pr === xr ? Dr(pr === xr ? null : xr) : Ar(Wr))
+              rf.endsDrag() || (null === Jf || Jf === ef ? Uf(Jf === ef ? null : ef) : Qf(tf))
             }
-          }, xr)
-        })), Fr.map(((rr, Wr) => {
-          var or;
-          const mr = Lr[rr],
-            xr = Xr ? null : null !== (or = Br[Qr.length + Wr]) && void 0 !== or ? or : null;
-          return (0, Sr.jsx)(yR, {
-            itemKey: rr,
-            item: mr,
-            className: Zr()("BedwarsEditTileLocked", `BedwarsTile-${nr(mr)}`),
-            "data-qb-slot": Qr.length + Wr,
-            title: Nr("bedwarsShop:luckyLocked"),
-            corner: (0, Sr.jsxs)(Sr.Fragment, {
-              children: [xr && (0, Sr.jsx)(lx.e, {
-                keyCode: xr,
+          }, ef)
+        })), Kf.map(((ff, tf) => {
+          var If;
+          const bf = Tf[ff],
+            ef = sf ? null : null !== (If = Xf[kf.length + tf]) && void 0 !== If ? If : null;
+          return (0, zf.jsx)(pa, {
+            itemKey: ff,
+            item: bf,
+            className: nf()("BedwarsEditTileLocked", `BedwarsTile-${Df(bf)}`),
+            "data-qb-slot": kf.length + tf,
+            title: of("bedwarsShop:luckyLocked"),
+            corner: (0, zf.jsxs)(zf.Fragment, {
+              children: [ef && (0, zf.jsx)(Te.b, {
+                keyCode: ef,
                 padHidesKey: !0
-              }), mr.badge && (0, Sr.jsx)("span", {
+              }), bf.badge && (0, zf.jsx)("span", {
                 className: "BedwarsTileBadge",
-                children: (0, Sr.jsx)(vZ.d, {
-                  text: mr.badge.text
+                children: (0, zf.jsx)(Gn.d, {
+                  text: bf.badge.text
                 })
               })]
             }),
-            extra: (0, Sr.jsx)("span", {
+            extra: (0, zf.jsx)("span", {
               className: "BedwarsEditLock",
-              children: (0, Sr.jsx)(dr.e, {
+              children: (0, zf.jsx)(Ef.b, {
                 name: "lock"
               })
             }),
-            bar: (0, Sr.jsx)(uR, {
-              item: mr,
-              state: nr(mr),
-              currency: Er(mr)
+            bar: (0, zf.jsx)(Ma, {
+              item: bf,
+              state: Df(bf),
+              currency: uf(bf)
             }),
-            onClick: rr => {
-              null === pr ? sR(rr.currentTarget) : Ar(Vr.length - 1)
+            onClick: ff => {
+              null === Jf ? ga(ff.currentTarget) : Qf(Lf.length - 1)
             }
-          }, rr)
+          }, ff)
         })), Array.from({
-          length: ar
-        }, ((rr, Wr) => (0, Sr.jsx)("span", {
+          length: lf
+        }, ((ff, tf) => (0, zf.jsx)("span", {
           className: "BedwarsEditFree",
-          "data-qb-slot": Qr.length + Fr.length + Wr,
-          children: (0, Sr.jsx)(dr.e, {
+          "data-qb-slot": kf.length + Kf.length + tf,
+          children: (0, zf.jsx)(Ef.b, {
             name: "plus"
           })
-        }, Wr))), Kr.dragging && Cr && (0, Sr.jsx)("span", {
-          ref: Kr.ghostRef,
+        }, tf))), rf.dragging && Bf && (0, zf.jsx)("span", {
+          ref: rf.ghostRef,
           className: "BedwarsEditGhost",
           style: {
-            left: Kr.dragging.x,
-            top: Kr.dragging.y
+            left: rf.dragging.x,
+            top: rf.dragging.y
           },
-          children: (0, Sr.jsx)(eZ, {
-            item: Wr[Cr.categoryKey].items[Cr.itemKey]
+          children: (0, zf.jsx)(vn, {
+            item: tf[Bf.categoryKey].items[Bf.itemKey]
           })
         })]
       })
     }
-    var PR = or(2356);
-    const jR = {
+    var Ha = If(2441);
+    const fd = {
         quickBuy: "thumbs-up",
         blocks: "cubes",
         combat: "sword",
@@ -7300,262 +7300,262 @@ export const modules = {
         lucky: "clover",
         luckyUpgrades: "angles-up"
       },
-      rg = new Map([
-        [PR.f, "shield-halved"],
-        [PR.i, "gavel"],
-        [PR.j, "hammer"]
+      td = new Map([
+        [Ha.i, "shield-halved"],
+        [Ha.j, "gavel"],
+        [Ha.n, "hammer"]
       ]);
 
-    function Wg(rr) {
+    function Id(ff) {
       let {
-        tabs: Wr,
-        labels: or,
-        named: mr,
-        selectedCategoryKey: xr,
-        selectCategory: Vr,
-        quickBuyDot: Xr,
-        disabled: nr,
-        editKey: Er,
-        manageLobby: Br
-      } = rr;
+        tabs: tf,
+        labels: If,
+        named: bf,
+        selectedCategoryKey: ef,
+        selectCategory: Lf,
+        quickBuyDot: sf,
+        disabled: Df,
+        editKey: uf,
+        manageLobby: Xf
+      } = ff;
       const {
-        t: Nr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("nav", {
-        className: Zr()("BedwarsShopTabs", {
-          BedwarsShopTabsNamed: mr
+        t: of
+      } = (0, af.B)();
+      return (0, zf.jsxs)("nav", {
+        className: nf()("BedwarsShopTabs", {
+          BedwarsShopTabsNamed: bf
         }),
         "data-pad-tabs": "2",
-        children: [Wr.map(((rr, Wr) => {
-          var Rr;
+        children: [tf.map(((ff, tf) => {
+          var af;
           const {
-            categoryKey: Er,
-            tab: Br
-          } = rr, Nr = Er === xr, Ur = or[Wr];
-          return (0, Sr.jsxs)("button", {
+            categoryKey: uf,
+            tab: Xf
+          } = ff, of = uf === ef, Cf = If[tf];
+          return (0, zf.jsxs)("button", {
             type: "button",
-            className: Zr()("BedwarsShopTab", {
-              BedwarsShopTabSelected: Nr
+            className: nf()("BedwarsShopTab", {
+              BedwarsShopTabSelected: of
             }),
-            "aria-label": mr ? void 0 : Ur,
-            title: mr ? void 0 : Ur,
-            "aria-pressed": Nr,
-            disabled: nr(rr),
+            "aria-label": bf ? void 0 : Cf,
+            title: bf ? void 0 : Cf,
+            "aria-pressed": of,
+            disabled: Df(ff),
             "data-pad-tab": !0,
-            "data-pad-selected": Nr ? "true" : void 0,
-            "data-pad-default-focus": Nr && (0, HZ.g)(Er) || void 0,
+            "data-pad-selected": of ? "true" : void 0,
+            "data-pad-default-focus": of && (0, Wn.h)(uf) || void 0,
             onClick: () => {
-              Vr(Er)
+              Lf(uf)
             },
-            children: [(0, Sr.jsx)(dr.e, {
-              name: null === Br ? null !== (Rr = rg.get(Er)) && void 0 !== Rr ? Rr : "list" : jR[Br]
-            }), mr && (0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)(Ef.b, {
+              name: null === Xf ? null !== (af = td.get(uf)) && void 0 !== af ? af : "list" : fd[Xf]
+            }), bf && (0, zf.jsx)("span", {
               className: "BedwarsShopTabName",
-              children: Ur
-            }), "quickBuy" === Br && !Nr && Xr && (0, Sr.jsx)(gr.b, {
+              children: Cf
+            }), "quickBuy" === Xf && !of && sf && (0, zf.jsx)(df.d, {
               gold: !0,
               top: "3px",
               right: "3px"
             })]
-          }, Er)
-        })), Er && (0, Sr.jsx)("button", {
+          }, uf)
+        })), uf && (0, zf.jsx)("button", {
           type: "button",
-          className: Zr()("BedwarsShopTab", {
-            BedwarsShopTabSelected: Er.editing
+          className: nf()("BedwarsShopTab", {
+            BedwarsShopTabSelected: uf.editing
           }),
-          "aria-label": Nr(Er.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          title: Nr(Er.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          "aria-pressed": Er.editing,
-          disabled: Er.disabled,
-          onClick: Er.toggle,
-          children: (0, Sr.jsx)(dr.e, {
-            name: Er.editing ? "check" : "pen"
+          "aria-label": of(uf.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          title: of(uf.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          "aria-pressed": uf.editing,
+          disabled: uf.disabled,
+          onClick: uf.toggle,
+          children: (0, zf.jsx)(Ef.b, {
+            name: uf.editing ? "check" : "pen"
           })
-        }), Br && (0, Sr.jsx)("button", {
+        }), Xf && (0, zf.jsx)("button", {
           type: "button",
           className: "BedwarsShopTab",
-          "aria-label": Nr("lobbyManageEntry:manageLobby"),
-          title: Nr("lobbyManageEntry:manageLobby"),
-          onClick: Br,
+          "aria-label": of("lobbyManageEntry:manageLobby"),
+          title: of("lobbyManageEntry:manageLobby"),
+          onClick: Xf,
           "data-pad-destructive": !0,
-          children: (0, Sr.jsx)(dr.e, {
+          children: (0, zf.jsx)(Ef.b, {
             name: "users-gear"
           })
         })]
       })
     }
 
-    function og(rr) {
-      var Wr;
-      const or = function(rr) {
-          var Wr;
-          const or = (0, IR.g)(rr).find((rr => {
+    function bd(ff) {
+      var tf;
+      const If = function(ff) {
+          var tf;
+          const If = (0, va.l)(ff).find((ff => {
               let {
-                tab: Wr
-              } = rr;
-              return "quickBuy" === Wr
+                tab: tf
+              } = ff;
+              return "quickBuy" === tf
             })),
-            mr = or && (null === (Wr = rr[or.categoryKey].bedwars) || void 0 === Wr ? void 0 : Wr.quickBuy);
-          return or && mr ? {
-            categoryKey: or.categoryKey,
-            ...mr
+            bf = If && (null === (tf = ff[If.categoryKey].bedwars) || void 0 === tf ? void 0 : tf.quickBuy);
+          return If && bf ? {
+            categoryKey: If.categoryKey,
+            ...bf
           } : null
-        }(rr),
-        [xr, Vr] = (0, mr.useState)(null),
-        Zr = (0, mr.useRef)(xr);
-      Zr.current = xr;
-      const dr = null === or || void 0 === or ? void 0 : or.pins,
-        Rr = (0, mr.useRef)(dr);
-      Rr.current = dr;
-      const [gr, Xr] = (0, mr.useState)(null), nr = () => {
-        var rr;
-        const Wr = Zr.current;
-        if (!Wr) return null;
-        const or = null !== (rr = Rr.current) && void 0 !== rr ? rr : Wr.from;
-        return MR(Wr.pins, Wr.from) || MR(Wr.pins, or) ? null : (Qr.gameBridge.send("saveBedwarsQuickBuy", {
-          pins: Wr.pins
-        }), or)
-      }, Sr = () => {
-        const rr = nr();
-        rr && Xr(rr), Vr(null)
-      }, Er = null !== or;
-      (0, mr.useEffect)((() => {
-        !Er && Zr.current && Sr()
-      }), [Er]), (0, mr.useEffect)((() => () => {
-        nr()
+        }(ff),
+        [ef, Lf] = (0, bf.useState)(null),
+        nf = (0, bf.useRef)(ef);
+      nf.current = ef;
+      const Ef = null === If || void 0 === If ? void 0 : If.pins,
+        af = (0, bf.useRef)(Ef);
+      af.current = Ef;
+      const [df, sf] = (0, bf.useState)(null), Df = () => {
+        var ff;
+        const tf = nf.current;
+        if (!tf) return null;
+        const If = null !== (ff = af.current) && void 0 !== ff ? ff : tf.from;
+        return Ga(tf.pins, tf.from) || Ga(tf.pins, If) ? null : (kf.gameBridge.send("saveBedwarsQuickBuy", {
+          pins: tf.pins
+        }), If)
+      }, zf = () => {
+        const ff = Df();
+        ff && sf(ff), Lf(null)
+      }, uf = null !== If;
+      (0, bf.useEffect)((() => {
+        !uf && nf.current && zf()
+      }), [uf]), (0, bf.useEffect)((() => () => {
+        Df()
       }), []);
-      const Br = null !== gr && void 0 !== dr && MR(dr, gr);
-      return gr && !Br && Xr(null), {
-        editable: or,
-        saving: Br,
-        draft: null !== (Wr = null === xr || void 0 === xr ? void 0 : xr.pins) && void 0 !== Wr ? Wr : null,
-        setDraft: rr => {
-          Vr((Wr => Wr && {
-            from: Wr.from,
-            pins: rr
+      const Xf = null !== df && void 0 !== Ef && Ga(Ef, df);
+      return df && !Xf && sf(null), {
+        editable: If,
+        saving: Xf,
+        draft: null !== (tf = null === ef || void 0 === ef ? void 0 : ef.pins) && void 0 !== tf ? tf : null,
+        setDraft: ff => {
+          Lf((tf => tf && {
+            from: tf.from,
+            pins: ff
           }))
         },
         start: () => {
-          or && Vr({
-            from: or.pins,
-            pins: [...or.pins]
+          If && Lf({
+            from: If.pins,
+            pins: [...If.pins]
           })
         },
-        finish: Sr
+        finish: zf
       }
     }
 
-    function mg(rr) {
+    function ed(ff) {
       let {
-        scrollerRef: Wr
-      } = rr;
-      const or = (0, mr.useRef)(null),
-        xr = (0, mr.useRef)(null);
-      (0, mr.useEffect)((() => {
-        const rr = Wr.current,
-          mr = or.current,
-          Vr = xr.current;
-        if (!rr || !mr || !Vr) return;
-        const Zr = () => {
-          const Wr = rr.clientHeight / Math.max(1, rr.scrollHeight);
-          mr.classList.toggle("BedwarsShopScrollbarIdle", rr.scrollHeight - rr.clientHeight <= 1);
-          const or = Math.max(28, Math.round(mr.clientHeight * Math.min(1, Wr))),
-            xr = Math.max(1, rr.scrollHeight - rr.clientHeight);
-          Vr.style.height = `${or}px`, Vr.style.transform = `translateY(${Math.round((mr.clientHeight-or)*rr.scrollTop/xr)}px)`
+        scrollerRef: tf
+      } = ff;
+      const If = (0, bf.useRef)(null),
+        ef = (0, bf.useRef)(null);
+      (0, bf.useEffect)((() => {
+        const ff = tf.current,
+          bf = If.current,
+          Lf = ef.current;
+        if (!ff || !bf || !Lf) return;
+        const nf = () => {
+          const tf = ff.clientHeight / Math.max(1, ff.scrollHeight);
+          bf.classList.toggle("BedwarsShopScrollbarIdle", ff.scrollHeight - ff.clientHeight <= 1);
+          const If = Math.max(28, Math.round(bf.clientHeight * Math.min(1, tf))),
+            ef = Math.max(1, ff.scrollHeight - ff.clientHeight);
+          Lf.style.height = `${If}px`, Lf.style.transform = `translateY(${Math.round((bf.clientHeight-If)*ff.scrollTop/ef)}px)`
         };
-        Zr(), rr.addEventListener("scroll", Zr, {
+        nf(), ff.addEventListener("scroll", nf, {
           passive: !0
         });
-        const dr = new ResizeObserver(Zr);
-        return dr.observe(rr), rr.firstElementChild && dr.observe(rr.firstElementChild), () => {
-          rr.removeEventListener("scroll", Zr), dr.disconnect()
+        const Ef = new ResizeObserver(nf);
+        return Ef.observe(ff), ff.firstElementChild && Ef.observe(ff.firstElementChild), () => {
+          ff.removeEventListener("scroll", nf), Ef.disconnect()
         }
-      }), [Wr]);
-      return (0, Sr.jsx)("div", {
-        ref: or,
+      }), [tf]);
+      return (0, zf.jsx)("div", {
+        ref: If,
         className: "BedwarsShopScrollbar",
-        onPointerDown: rr => {
-          const or = Wr.current,
-            mr = xr.current;
-          if (!or || !mr || rr.target !== rr.currentTarget) return;
-          const Vr = rr.clientY < mr.getBoundingClientRect().top;
-          or.scrollBy({
-            top: (Vr ? -1 : 1) * or.clientHeight * .8,
+        onPointerDown: ff => {
+          const If = tf.current,
+            bf = ef.current;
+          if (!If || !bf || ff.target !== ff.currentTarget) return;
+          const Lf = ff.clientY < bf.getBoundingClientRect().top;
+          If.scrollBy({
+            top: (Lf ? -1 : 1) * If.clientHeight * .8,
             behavior: "smooth"
           })
         },
         "aria-hidden": !0,
-        children: (0, Sr.jsx)("div", {
-          ref: xr,
+        children: (0, zf.jsx)("div", {
+          ref: ef,
           className: "BedwarsShopScrollbarThumb",
-          onPointerDown: rr => {
-            const mr = Wr.current,
-              Vr = or.current,
-              Zr = xr.current;
-            if (!mr || !Vr || !Zr) return;
-            rr.preventDefault(), rr.stopPropagation(), Zr.setPointerCapture(rr.pointerId);
-            const dr = rr.clientY,
-              Rr = mr.scrollTop,
-              gr = (mr.scrollHeight - mr.clientHeight) / Math.max(1, Vr.clientHeight - Zr.offsetHeight),
-              Xr = rr => {
-                mr.scrollTop = Rr + (rr.clientY - dr) * gr
+          onPointerDown: ff => {
+            const bf = tf.current,
+              Lf = If.current,
+              nf = ef.current;
+            if (!bf || !Lf || !nf) return;
+            ff.preventDefault(), ff.stopPropagation(), nf.setPointerCapture(ff.pointerId);
+            const Ef = ff.clientY,
+              af = bf.scrollTop,
+              df = (bf.scrollHeight - bf.clientHeight) / Math.max(1, Lf.clientHeight - nf.offsetHeight),
+              sf = ff => {
+                bf.scrollTop = af + (ff.clientY - Ef) * df
               },
-              nr = () => {
-                Zr.removeEventListener("pointermove", Xr), Zr.removeEventListener("pointerup", nr), Zr.removeEventListener("pointercancel", nr)
+              Df = () => {
+                nf.removeEventListener("pointermove", sf), nf.removeEventListener("pointerup", Df), nf.removeEventListener("pointercancel", Df)
               };
-            Zr.addEventListener("pointermove", Xr), Zr.addEventListener("pointerup", nr), Zr.addEventListener("pointercancel", nr)
+            nf.addEventListener("pointermove", sf), nf.addEventListener("pointerup", Df), nf.addEventListener("pointercancel", Df)
           }
         })
       })
     }
-    var xg = or(37464),
-      Vg = or(37453),
-      Zg = or(37459);
+    var Ld = If(37455),
+      nd = If(37443),
+      Ed = If(37446);
 
-    function dg(rr) {
+    function dd(ff) {
       let {
-        currencyAmounts: Wr,
-        fx: or,
-        onFxEnd: mr
-      } = rr;
-      return (0, Sr.jsx)("div", {
+        currencyAmounts: tf,
+        fx: If,
+        onFxEnd: bf
+      } = ff;
+      return (0, zf.jsx)("div", {
         className: "BedwarsShopWallet",
-        children: Wr && Rg(Object.keys(Wr)).map((rr => {
-          const xr = Wr[rr];
-          return xr.hidden ? null : (0, Sr.jsx)(gg, {
-            currency: rr,
-            info: xr,
-            fx: or.filter((Wr => Wr.currency === rr)),
-            onFxEnd: mr
-          }, rr)
+        children: tf && cd(Object.keys(tf)).map((ff => {
+          const ef = tf[ff];
+          return ef.hidden ? null : (0, zf.jsx)(sd, {
+            currency: ff,
+            info: ef,
+            fx: If.filter((tf => tf.currency === ff)),
+            onFxEnd: bf
+          }, ff)
         }))
       })
     }
 
-    function Rg(rr) {
-      const Wr = rr => {
-        const Wr = Zg.c.indexOf(rr);
-        return -1 === Wr ? Zg.c.length : Wr
+    function cd(ff) {
+      const tf = ff => {
+        const tf = Ed.b.indexOf(ff);
+        return -1 === tf ? Ed.b.length : tf
       };
-      return [...rr].sort(((rr, or) => Wr(rr) - Wr(or)))
+      return [...ff].sort(((ff, If) => tf(ff) - tf(If)))
     }
 
-    function gg(rr) {
-      var Wr;
+    function sd(ff) {
+      var tf;
       let {
-        currency: or,
-        info: xr,
-        fx: Vr,
-        onFxEnd: dr
-      } = rr;
-      const Rr = (0, mr.useRef)(null),
-        gr = (0, mr.useRef)(null);
-      (0, Vg.f)(or, gr);
-      const Xr = (0, Vg.j)(or, xr.amount),
-        nr = null === (Wr = Vr.findLast((rr => null === rr.amount))) || void 0 === Wr ? void 0 : Wr.id;
-      return (0, mr.useEffect)((() => {
-        var rr;
-        void 0 !== nr && (null === (rr = Rr.current) || void 0 === rr || rr.animate([{
+        currency: If,
+        info: ef,
+        fx: Lf,
+        onFxEnd: Ef
+      } = ff;
+      const af = (0, bf.useRef)(null),
+        df = (0, bf.useRef)(null);
+      (0, nd.e)(If, df);
+      const sf = (0, nd.h)(If, ef.amount),
+        Df = null === (tf = Lf.findLast((ff => null === ff.amount))) || void 0 === tf ? void 0 : tf.id;
+      return (0, bf.useEffect)((() => {
+        var ff;
+        void 0 !== Df && (null === (ff = af.current) || void 0 === ff || ff.animate([{
           scale: "1"
         }, {
           scale: "1.12"
@@ -7568,110 +7568,110 @@ export const modules = {
         }], {
           duration: 700
         }))
-      }), [nr]), (0, Sr.jsxs)("span", {
-        ref: Rr,
-        className: Zr()("BedwarsShopChip", {
-          BedwarsShopChipEmpty: 0 === Xr
+      }), [Df]), (0, zf.jsxs)("span", {
+        ref: af,
+        className: nf()("BedwarsShopChip", {
+          BedwarsShopChipEmpty: 0 === sf
         }),
-        title: or,
-        children: [(0, Sr.jsx)(FR, {
-          currency: xr,
+        title: If,
+        children: [(0, zf.jsx)(Ka, {
+          currency: ef,
           className: "BedwarsShopChipIcon",
-          iconRef: gr
-        }), (0, Sr.jsx)("b", {
-          children: (0, xg.c)(Xr, 4)
-        }), Vr.map((rr => (0, Sr.jsx)("i", {
-          className: null === rr.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
+          iconRef: df
+        }), (0, zf.jsx)("b", {
+          children: (0, Ld.b)(sf, 4)
+        }), Lf.map((ff => (0, zf.jsx)("i", {
+          className: null === ff.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
           onAnimationEnd: () => {
-            dr(rr.id)
+            Ef(ff.id)
           },
-          children: null !== rr.amount && `-${rr.amount}`
-        }, rr.id)))]
+          children: null !== ff.amount && `-${ff.amount}`
+        }, ff.id)))]
       })
     }
-    const Xg = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDivShop", "EverythingMenuBody"];
-    let ng = !1;
+    const Dd = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDivShop", "EverythingMenuBody"];
+    let zd = !1;
 
-    function Sg() {
-      return !ng
+    function ud() {
+      return !zd
     }
-    const Eg = ["upgrades", "luckyUpgrades"],
-      Bg = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
+    const Xd = ["upgrades", "luckyUpgrades"],
+      od = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
 
-    function Ng(rr) {
-      var Wr, or, xr;
+    function Cd(ff) {
+      var tf, If, ef;
       const {
-        shopInfo: Vr,
-        selectedCategoryKey: dr,
-        selectCategory: gr,
-        canAfford: Xr,
-        currencyAmounts: Er,
-        awaitingPurchase: Br,
-        message: Nr,
-        renderCategoryRows: Ur,
-        manageLobby: zr
-      } = rr, {
-        t: Dr
-      } = (0, Rr.v)(), {
-        isTouchScreen: pr
-      } = (0, wr.s)(["isTouchScreen"]), Kr = !0 === (null === (Wr = (0, JR.g)()) || void 0 === Wr ? void 0 : Wr.goldDot), Lr = (0, mr.useContext)(tR), lr = (0, Rm.i)(nr.g) ? IR.d : IR.e, Qr = (0, IR.r)(Vr, lr), Fr = Qr > lr.maxRows, ar = (0, mr.useRef)(null), Cr = (0, mr.useRef)(0), [Ar, fr] = (0, mr.useState)(null), [Or, kr] = (0, mr.useState)([]), [hr, cr] = (0, mr.useState)([]), br = og(Vr), Gr = br.draft, tr = (0, IR.g)(Vr), er = (0, mr.useRef)(null), Ir = tr.map((rr => {
-        var Wr;
+        shopInfo: Lf,
+        selectedCategoryKey: Ef,
+        selectCategory: df,
+        canAfford: sf,
+        currencyAmounts: uf,
+        awaitingPurchase: Xf,
+        message: of,
+        renderCategoryRows: Cf,
+        manageLobby: wf
+      } = ff, {
+        t: Uf
+      } = (0, af.B)(), {
+        isTouchScreen: Jf
+      } = (0, Af.m)(["isTouchScreen"]), rf = !0 === (null === (tf = (0, Za.g)()) || void 0 === tf ? void 0 : tf.goldDot), Tf = (0, bf.useContext)(ma), Of = (0, db.k)(Df.l) ? va.e : va.i, kf = (0, va.z)(Lf, Of), Kf = kf > Of.maxRows, lf = (0, bf.useRef)(null), Bf = (0, bf.useRef)(0), [Qf, Yf] = (0, bf.useState)(null), [Sf, Vf] = (0, bf.useState)([]), [jf, Rf] = (0, bf.useState)([]), Pf = bd(Lf), yf = Pf.draft, mf = (0, va.l)(Lf), hf = (0, bf.useRef)(null), vf = mf.map((ff => {
+        var tf;
         let {
-          categoryKey: or,
-          tab: mr
-        } = rr;
-        return Dr(null === mr ? null !== (Wr = Vr[or].customTitle) && void 0 !== Wr ? Wr : or : `bedwarsShop:${mr}`)
-      })), vr = function(rr, Wr) {
-        const [or, xr] = (0, mr.useState)(""), [Vr, Zr] = (0, mr.useState)("measureIcons"), dr = (0, mr.useRef)(0);
-        return (0, mr.useLayoutEffect)((() => {
-          const Wr = rr.current,
-            or = null === Wr || void 0 === Wr ? void 0 : Wr.querySelector(".BedwarsShopWallet");
-          if (!Wr || !or) return;
-          const mr = new ResizeObserver((() => {
-            xr(`${Wr.offsetWidth}:${or.offsetWidth}`)
+          categoryKey: If,
+          tab: bf
+        } = ff;
+        return Uf(null === bf ? null !== (tf = Lf[If].customTitle) && void 0 !== tf ? tf : If : `bedwarsShop:${bf}`)
+      })), Nf = function(ff, tf) {
+        const [If, ef] = (0, bf.useState)(""), [Lf, nf] = (0, bf.useState)("measureIcons"), Ef = (0, bf.useRef)(0);
+        return (0, bf.useLayoutEffect)((() => {
+          const tf = ff.current,
+            If = null === tf || void 0 === tf ? void 0 : tf.querySelector(".BedwarsShopWallet");
+          if (!tf || !If) return;
+          const bf = new ResizeObserver((() => {
+            ef(`${tf.offsetWidth}:${If.offsetWidth}`)
           }));
-          return mr.observe(Wr), mr.observe(or), () => {
-            mr.disconnect()
+          return bf.observe(tf), bf.observe(If), () => {
+            bf.disconnect()
           }
-        }), [rr]), (0, mr.useLayoutEffect)((() => {
-          Zr("measureIcons")
-        }), [or, Wr]), (0, mr.useLayoutEffect)((() => {
-          const Wr = rr.current;
-          Wr && 0 !== Wr.offsetWidth && ("measureIcons" === Vr ? (dr.current = Wr.offsetHeight, Zr("measureNames")) : "measureNames" === Vr && Zr(Wr.offsetHeight > dr.current || Wr.scrollWidth > Wr.clientWidth + 1 ? "icons" : "names"))
-        }), [Vr, or, rr]), "names" === Vr || "measureNames" === Vr
-      }(er, [...Ir, zr && "manageLobby", br.editable && "editQuickBuy", Gr && "editing"].join()), Mr = null === (or = tr.find((rr => rr.categoryKey === dr))) || void 0 === or ? void 0 : or.tab, Jr = null === Mr, qr = Vr[dr].items, Hr = (0, IR.i)(qr), ur = rr => Xr(rr, (0, hZ.b)(rr, null)), Tr = rr => rr.currency ? null === Er || void 0 === Er ? void 0 : Er[rr.currency] : void 0, Yr = (0, mr.useRef)({
-        props: rr,
-        items: qr,
-        selectedTab: Mr
+        }), [ff]), (0, bf.useLayoutEffect)((() => {
+          nf("measureIcons")
+        }), [If, tf]), (0, bf.useLayoutEffect)((() => {
+          const tf = ff.current;
+          tf && 0 !== tf.offsetWidth && ("measureIcons" === Lf ? (Ef.current = tf.offsetHeight, nf("measureNames")) : "measureNames" === Lf && nf(tf.offsetHeight > Ef.current || tf.scrollWidth > tf.clientWidth + 1 ? "icons" : "names"))
+        }), [Lf, If, ff]), "names" === Lf || "measureNames" === Lf
+      }(hf, [...vf, wf && "manageLobby", Pf.editable && "editQuickBuy", yf && "editing"].join()), Gf = null === (If = mf.find((ff => ff.categoryKey === Ef))) || void 0 === If ? void 0 : If.tab, Zf = null === Gf, xf = Lf[Ef].items, Mf = (0, va.p)(xf), Wf = ff => sf(ff, (0, Rn.d)(ff, null)), qf = ff => ff.currency ? null === uf || void 0 === uf ? void 0 : uf[ff.currency] : void 0, gf = (0, bf.useRef)({
+        props: ff,
+        items: xf,
+        selectedTab: Gf
       });
-      Yr.current = {
-        props: rr,
-        items: qr,
-        selectedTab: Mr
-      }, (0, mr.useEffect)((() => {
-        var rr;
-        null === (rr = ar.current) || void 0 === rr || rr.scrollTo({
+      gf.current = {
+        props: ff,
+        items: xf,
+        selectedTab: Gf
+      }, (0, bf.useEffect)((() => {
+        var ff;
+        null === (ff = lf.current) || void 0 === ff || ff.scrollTo({
           top: 0
-        }), fr(null)
-      }), [dr]), (0, eR.c)((rr => !pr && Bg.includes(rr.code) && !rr.ctrlKey && !rr.altKey && !rr.metaKey && !(0, GR.isTypingInInput)()), (rr => {
-        var Wr, or;
-        (rr.stopPropagation(), rr.repeat) || (null === (Wr = ar.current) || void 0 === Wr || null === (or = Wr.querySelector(`.BedwarsTile[data-key-code="${rr.code}"]`)) || void 0 === or || or.click())
+        }), Yf(null)
+      }), [Ef]), (0, ha.d)((ff => !Jf && od.includes(ff.code) && !ff.ctrlKey && !ff.altKey && !ff.metaKey && !(0, ya.isTypingInInput)()), (ff => {
+        var tf, If;
+        (ff.stopPropagation(), ff.repeat) || (null === (tf = lf.current) || void 0 === tf || null === (If = tf.querySelector(`.BedwarsTile[data-key-code="${ff.code}"]`)) || void 0 === If || If.click())
       }));
-      const sr = rr => {
-          kr((Wr => [...Wr, rr]))
+      const pf = ff => {
+          Vf((tf => [...tf, ff]))
         },
-        yr = {
-          attempt: (rr, Wr, or) => {
+        Ff = {
+          attempt: (ff, tf, If) => {
             const {
-              props: mr,
-              items: xr,
-              selectedTab: Vr
-            } = Yr.current, Zr = xr[rr];
-            if (!Zr) return !1;
-            if (or && mr.awaitingPurchase) return !0;
-            const dr = (0, hZ.b)(Zr, null),
-              Rr = (0, IR.A)(Zr, mr.canAfford(Zr, dr));
-            if ("buy" !== Rr) return Wr.animate([{
+              props: bf,
+              items: ef,
+              selectedTab: Lf
+            } = gf.current, nf = ef[ff];
+            if (!nf) return !1;
+            if (If && bf.awaitingPurchase) return !0;
+            const Ef = (0, Rn.d)(nf, null),
+              af = (0, va.G)(nf, bf.canAfford(nf, Ef));
+            if ("buy" !== af) return tf.animate([{
               translate: "0"
             }, {
               translate: "-6px"
@@ -7685,930 +7685,930 @@ export const modules = {
               translate: "0"
             }], {
               duration: 420
-            }), "short" === Rr && Zr.currency && sr({
-              id: Cr.current++,
-              currency: Zr.currency,
+            }), "short" === af && nf.currency && pf({
+              id: Bf.current++,
+              currency: nf.currency,
               amount: null
             }), !1;
-            mr.buy(rr, Zr), Wr.animate([{
+            bf.buy(ff, nf), tf.animate([{
               filter: "brightness(1.7)"
             }, {
               filter: "brightness(1)"
             }], {
               duration: 450
-            }), Zr.currency && dr > 0 && sr({
-              id: Cr.current++,
-              currency: Zr.currency,
-              amount: dr
+            }), nf.currency && Ef > 0 && pf({
+              id: Bf.current++,
+              currency: nf.currency,
+              amount: Ef
             });
-            const gr = Wr.querySelector(".BedwarsTileArtBox");
-            if (gr && Vr && !Eg.includes(Vr)) {
-              const rr = gr.getBoundingClientRect(),
-                Wr = {
-                  id: Cr.current++,
-                  item: Zr,
-                  left: rr.left,
-                  top: rr.top,
-                  size: rr.width,
-                  drop: window.innerHeight - rr.top
+            const df = tf.querySelector(".BedwarsTileArtBox");
+            if (df && Lf && !Xd.includes(Lf)) {
+              const ff = df.getBoundingClientRect(),
+                tf = {
+                  id: Bf.current++,
+                  item: nf,
+                  left: ff.left,
+                  top: ff.top,
+                  size: ff.width,
+                  drop: window.innerHeight - ff.top
                 };
-              cr((rr => [...rr, Wr]))
+              Rf((ff => [...ff, tf]))
             }
             return !0
           },
-          showTip: (rr, Wr) => {
-            if (null === rr || null === Wr) return void fr(null);
-            const or = Wr.getBoundingClientRect();
-            fr({
-              itemKey: rr,
-              left: or.left + or.width / 2,
-              top: or.top,
-              bottom: or.bottom
+          showTip: (ff, tf) => {
+            if (null === ff || null === tf) return void Yf(null);
+            const If = tf.getBoundingClientRect();
+            Yf({
+              itemKey: ff,
+              left: If.left + If.width / 2,
+              top: If.top,
+              bottom: If.bottom
             })
           }
         },
-        ir = (rr, Wr, or) => {
-          var mr;
-          const xr = qr[Wr];
-          return (0, Sr.jsx)(YR, {
-            itemKey: Wr,
-            keyCode: null !== (mr = Bg[or]) && void 0 !== mr ? mr : null,
-            touch: pr,
-            item: xr,
-            state: (0, IR.A)(xr, ur(xr)),
-            currency: Tr(xr),
-            waiting: Br,
-            actions: yr
-          }, rr)
+        Hf = (ff, tf, If) => {
+          var bf;
+          const ef = xf[tf];
+          return (0, zf.jsx)(qa, {
+            itemKey: tf,
+            keyCode: null !== (bf = od[If]) && void 0 !== bf ? bf : null,
+            touch: Jf,
+            item: ef,
+            state: (0, va.G)(ef, Wf(ef)),
+            currency: qf(ef),
+            waiting: Xf,
+            actions: Ff
+          }, ff)
         },
-        Pr = br.editable,
-        jr = Pr && {
-          editing: null !== Gr,
-          disabled: br.saving,
+        ft = Pf.editable,
+        tt = ft && {
+          editing: null !== yf,
+          disabled: Pf.saving,
           toggle: () => {
-            null === Gr ? br.start() : br.finish(), gr(Pr.categoryKey)
+            null === yf ? Pf.start() : Pf.finish(), df(ft.categoryKey)
           }
         },
-        rW = Ar ? qr[Ar.itemKey] : void 0;
-      ! function(rr, Wr) {
-        const or = (0, mr.useRef)(rr);
-        or.current = rr, (0, mr.useEffect)((() => {
-          const rr = () => {
-            ng = or.current, Wr(null)
+        It = Qf ? xf[Qf.itemKey] : void 0;
+      ! function(ff, tf) {
+        const If = (0, bf.useRef)(ff);
+        If.current = ff, (0, bf.useEffect)((() => {
+          const ff = () => {
+            zd = If.current, tf(null)
           };
-          return window.addEventListener("pointerdown", rr, {
+          return window.addEventListener("pointerdown", ff, {
             capture: !0
           }), () => {
-            window.removeEventListener("pointerdown", rr, {
+            window.removeEventListener("pointerdown", ff, {
               capture: !0
-            }), ng = !1
+            }), zd = !1
           }
-        }), [Wr])
-      }(void 0 !== rW, fr);
-      const WW = {
-        "--bwRows": Math.min(lr.maxRows, Qr),
-        "--bwCols": lr.columns,
+        }), [tf])
+      }(void 0 !== It, Yf);
+      const bt = {
+        "--bwRows": Math.min(Of.maxRows, kf),
+        "--bwCols": Of.columns,
         "--bwRepeat": "250ms"
       };
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("BedwarsShopHost", {
-          BedwarsShopTouch: pr,
-          BedwarsShopScrolls: Fr
+      return (0, zf.jsxs)("div", {
+        className: nf()("BedwarsShopHost", {
+          BedwarsShopTouch: Jf,
+          BedwarsShopScrolls: Kf
         }),
-        style: WW,
-        children: [(0, Sr.jsxs)("div", {
-          className: Zr()("BedwarsShop", {
-            BedwarsShopEditing: Gr
+        style: bt,
+        children: [(0, zf.jsxs)("div", {
+          className: nf()("BedwarsShop", {
+            BedwarsShopEditing: yf
           }),
-          children: [(0, Sr.jsx)("div", {
-            ref: Lr,
+          children: [(0, zf.jsx)("div", {
+            ref: Tf,
             className: "BedwarsShopClose"
-          }), (0, Sr.jsxs)("header", {
-            ref: er,
+          }), (0, zf.jsxs)("header", {
+            ref: hf,
             className: "BedwarsShopHead",
-            children: [(0, Sr.jsx)(Wg, {
-              tabs: tr,
-              labels: Ir,
-              named: vr,
-              selectedCategoryKey: dr,
-              selectCategory: gr,
-              quickBuyDot: Kr,
-              disabled: rr => {
+            children: [(0, zf.jsx)(Id, {
+              tabs: mf,
+              labels: vf,
+              named: Nf,
+              selectedCategoryKey: Ef,
+              selectCategory: df,
+              quickBuyDot: rf,
+              disabled: ff => {
                 let {
-                  categoryKey: Wr,
-                  tab: or
-                } = rr;
-                return null !== Gr && ! function(rr, Wr) {
-                  return "quickBuy" === rr || Object.values(Wr).some((rr => {
-                    var Wr;
-                    return void 0 !== (null === (Wr = rr.bedwars) || void 0 === Wr ? void 0 : Wr.pin)
+                  categoryKey: tf,
+                  tab: If
+                } = ff;
+                return null !== yf && ! function(ff, tf) {
+                  return "quickBuy" === ff || Object.values(tf).some((ff => {
+                    var tf;
+                    return void 0 !== (null === (tf = ff.bedwars) || void 0 === tf ? void 0 : tf.pin)
                   }))
-                }(or, Vr[Wr].items)
+                }(If, Lf[tf].items)
               },
-              editKey: jr,
-              manageLobby: zr
-            }), Gr && Pr && jr && (0, Sr.jsx)(qR, {
-              count: Gr.length,
-              max: Pr.maxPins,
-              canReset: !MR(Gr, Pr.defaults),
+              editKey: tt,
+              manageLobby: wf
+            }), yf && ft && tt && (0, zf.jsx)(xa, {
+              count: yf.length,
+              max: ft.maxPins,
+              canReset: !Ga(yf, ft.defaults),
               onReset: () => {
-                br.setDraft([...Pr.defaults])
+                Pf.setDraft([...ft.defaults])
               },
-              onDone: jr.toggle
-            }), !Gr && (0, Sr.jsx)(dg, {
-              currencyAmounts: Er,
-              fx: Or,
-              onFxEnd: rr => {
-                kr((Wr => Wr.filter((Wr => Wr.id !== rr))))
+              onDone: tt.toggle
+            }), !yf && (0, zf.jsx)(dd, {
+              currencyAmounts: uf,
+              fx: Sf,
+              onFxEnd: ff => {
+                Vf((tf => tf.filter((tf => tf.id !== ff))))
               }
             })]
-          }), (0, Sr.jsxs)("div", {
+          }), (0, zf.jsxs)("div", {
             className: "BedwarsShopMain",
-            children: [(0, Sr.jsx)("div", {
-              ref: ar,
+            children: [(0, zf.jsx)("div", {
+              ref: lf,
               className: "BedwarsShopWell",
               "data-pad-initial-area": !0,
               onScroll: () => {
-                fr(null)
+                Yf(null)
               },
-              children: (0, Sr.jsxs)("div", {
+              children: (0, zf.jsxs)("div", {
                 className: "BedwarsShopWellInner",
-                children: [Jr && (0, Sr.jsx)("div", {
+                children: [Zf && (0, zf.jsx)("div", {
                   className: "BedwarsShopRows",
-                  children: Ur()
-                }), Hr.length > 0 && (0, Sr.jsx)("div", {
+                  children: Cf()
+                }), Mf.length > 0 && (0, zf.jsx)("div", {
                   className: "BedwarsShopBoard",
                   style: {
-                    "--bwStats": Hr.length
+                    "--bwStats": Mf.length
                   },
-                  children: Hr.map(((rr, Wr) => {
+                  children: Mf.map(((ff, tf) => {
                     let {
-                      stat: or,
-                      itemKey: mr
-                    } = rr;
-                    return ir(or, mr, Wr)
+                      stat: If,
+                      itemKey: bf
+                    } = ff;
+                    return Hf(If, bf, tf)
                   }))
-                }), Gr && Pr && !Jr && (0, Sr.jsx)(iR, {
-                  shopInfo: Vr,
-                  categoryKey: dr,
-                  editable: Pr,
-                  draft: Gr,
-                  setDraft: br.setDraft,
-                  touch: pr,
-                  tileStateOf: rr => (0, IR.A)(rr, ur(rr)),
-                  currencyOf: Tr,
-                  keyCodes: Bg
-                }, dr), !Gr && !Jr && (0, Sr.jsx)("div", {
+                }), yf && ft && !Zf && (0, zf.jsx)(Fa, {
+                  shopInfo: Lf,
+                  categoryKey: Ef,
+                  editable: ft,
+                  draft: yf,
+                  setDraft: Pf.setDraft,
+                  touch: Jf,
+                  tileStateOf: ff => (0, va.G)(ff, Wf(ff)),
+                  currencyOf: qf,
+                  keyCodes: od
+                }, Ef), !yf && !Zf && (0, zf.jsx)("div", {
                   className: "BedwarsShopGrid",
-                  children: (0, IR.x)(qr).map(((rr, Wr) => ir(rr, rr, Hr.length + Wr)))
+                  children: (0, va.E)(xf).map(((ff, tf) => Hf(ff, ff, Mf.length + tf)))
                 })]
               })
-            }), (0, Sr.jsx)(mg, {
-              scrollerRef: ar
+            }), (0, zf.jsx)(ed, {
+              scrollerRef: lf
             })]
-          }), Nr]
-        }), Ar && rW && (0, Sr.jsxs)("div", {
-          className: Zr()("BedwarsShopTip", {
-            BedwarsShopTipBelow: Ar.top < 120
+          }), of]
+        }), Qf && It && (0, zf.jsxs)("div", {
+          className: nf()("BedwarsShopTip", {
+            BedwarsShopTipBelow: Qf.top < 120
           }),
           style: {
-            "--bwTipX": `${Ar.left}px`,
-            top: Ar.top < 120 ? Ar.bottom : Ar.top
+            "--bwTipX": `${Qf.left}px`,
+            top: Qf.top < 120 ? Qf.bottom : Qf.top
           },
-          children: [(0, Sr.jsx)("b", {
-            children: (0, Sr.jsx)(vZ.d, {
-              text: null !== (xr = rW.customTitle) && void 0 !== xr ? xr : Ar.itemKey
+          children: [(0, zf.jsx)("b", {
+            children: (0, zf.jsx)(Gn.d, {
+              text: null !== (ef = It.customTitle) && void 0 !== ef ? ef : Qf.itemKey
             })
-          }), (0, Sr.jsx)(vZ.d, {
-            text: rW.description
+          }), (0, zf.jsx)(Gn.d, {
+            text: It.description
           })]
-        }), hr.map((rr => (0, Sr.jsx)("span", {
+        }), jf.map((ff => (0, zf.jsx)("span", {
           className: "BedwarsShopFlyer",
           style: {
-            left: rr.left,
-            top: rr.top,
-            width: rr.size,
-            height: rr.size,
-            "--bwDrop": `${rr.drop}px`
+            left: ff.left,
+            top: ff.top,
+            width: ff.size,
+            height: ff.size,
+            "--bwDrop": `${ff.drop}px`
           },
           onAnimationEnd: () => {
-            cr((Wr => Wr.filter((Wr => Wr.id !== rr.id))))
+            Rf((tf => tf.filter((tf => tf.id !== ff.id))))
           },
-          children: rr.item.image && (0, Sr.jsx)(eZ, {
-            item: rr.item
+          children: ff.item.image && (0, zf.jsx)(vn, {
+            item: ff.item
           })
-        }, rr.id)))]
+        }, ff.id)))]
       })
     }
 
-    function Ug(rr) {
+    function wd(ff) {
       let {
-        currency: Wr,
-        info: or,
-        smaller: xr,
-        show: Vr
-      } = rr;
-      const dr = (0, mr.useRef)(null);
-      (0, Vg.f)(Wr, dr, Vr);
-      const Rr = (0, Vg.j)(Wr, or.amount);
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("ShopCurrencyDiv", {
-          SmallText: xr
+        currency: tf,
+        info: If,
+        smaller: ef,
+        show: Lf
+      } = ff;
+      const Ef = (0, bf.useRef)(null);
+      (0, nd.e)(tf, Ef, Lf);
+      const af = (0, nd.h)(tf, If.amount);
+      return (0, zf.jsxs)("div", {
+        className: nf()("ShopCurrencyDiv", {
+          SmallText: ef
         }),
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, Sr.jsx)("div", {
-            ref: dr,
+          children: [(0, zf.jsx)("div", {
+            ref: Ef,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: or.iconColour
+              color: If.iconColour
             },
-            children: (0, Sr.jsx)(QR, {
-              iconName: or.icon
+            children: (0, zf.jsx)(ka, {
+              iconName: If.icon
             })
-          }), "\xa0", (0, xg.c)(Rr, 6)]
-        }), void 0 !== or.subtext && or.subtext.length > 0 && (0, Sr.jsx)("div", {
+          }), "\xa0", (0, Ld.b)(af, 6)]
+        }), void 0 !== If.subtext && If.subtext.length > 0 && (0, zf.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, Sr.jsx)(vZ.d, {
-            text: or.subtext
+          children: (0, zf.jsx)(Gn.d, {
+            text: If.subtext
           })
         })]
       })
     }
-    class zg {
-      constructor(rr) {
-        this.info = rr
+    class Ud {
+      constructor(ff) {
+        this.info = ff
       }
-      static fromShopInfo(rr) {
-        const Wr = {};
-        for (const or in rr) {
-          const mr = !0 === rr[or].redDot && !0 !== rr[or].forceRemoveRedDot;
-          Wr[or] = {
-            redDot: mr,
+      static fromShopInfo(ff) {
+        const tf = {};
+        for (const If in ff) {
+          const bf = !0 === ff[If].redDot && !0 !== ff[If].forceRemoveRedDot;
+          tf[If] = {
+            redDot: bf,
             items: {}
           };
-          for (const xr in rr[or].items) {
-            const mr = rr[or].items[xr],
-              Vr = !0 === mr.redDot && !0 !== mr.forceRemoveRedDot;
-            Wr[or].items[xr] = {
-              redDot: Vr
+          for (const ef in ff[If].items) {
+            const bf = ff[If].items[ef],
+              Lf = !0 === bf.redDot && !0 !== bf.forceRemoveRedDot;
+            tf[If].items[ef] = {
+              redDot: Lf
             }
           }
         }
-        return new zg(Wr)
+        return new Ud(tf)
       }
       anyCategoryHasRedDots() {
-        for (const rr in this.info)
-          if (this.categoryHasRedDot(rr)) return !0;
+        for (const ff in this.info)
+          if (this.categoryHasRedDot(ff)) return !0;
         return !1
       }
-      doesCategoryExist(rr) {
-        return !(0, xm.E)(this.info[rr])
+      doesCategoryExist(ff) {
+        return !(0, Lb.D)(this.info[ff])
       }
-      categoryHasRedDot(rr) {
-        return !0 === this.info[rr].redDot
+      categoryHasRedDot(ff) {
+        return !0 === this.info[ff].redDot
       }
-      updateCategoryRedDot(rr, Wr) {
-        this.info[rr].redDot = Wr
+      updateCategoryRedDot(ff, tf) {
+        this.info[ff].redDot = tf
       }
-      doesItemExist(rr, Wr) {
-        return this.doesCategoryExist(rr) && !(0, xm.E)(this.info[rr].items[Wr])
+      doesItemExist(ff, tf) {
+        return this.doesCategoryExist(ff) && !(0, Lb.D)(this.info[ff].items[tf])
       }
-      itemHasRedDot(rr, Wr) {
-        return !0 === this.info[rr].items[Wr].redDot
+      itemHasRedDot(ff, tf) {
+        return !0 === this.info[ff].items[tf].redDot
       }
-      updateItemRedDot(rr, Wr, or) {
-        this.info[rr].items[Wr].redDot = or
+      updateItemRedDot(ff, tf, If) {
+        this.info[ff].items[tf].redDot = If
       }
       shallowCopy() {
-        return new zg(this.info)
+        return new Ud(this.info)
       }
     }
 
-    function Dg(rr, Wr) {
-      return `${rr}\x1f${Wr}`
+    function Jd(ff, tf) {
+      return `${ff}\x1f${tf}`
     }
 
-    function pg(rr, Wr, or) {
-      const mr = zg.fromShopInfo(rr);
-      for (const dr in rr) {
-        var xr;
-        if (or.doesCategoryExist(dr)) {
-          (null === (xr = Wr[dr]) || void 0 === xr ? void 0 : xr.redDot) === rr[dr].redDot && mr.updateCategoryRedDot(dr, or.categoryHasRedDot(dr));
-          for (const xr in rr[dr].items) {
-            var Vr, Zr;
-            or.doesItemExist(dr, xr) && ((null === (Vr = Wr[dr]) || void 0 === Vr || null === (Zr = Vr.items[xr]) || void 0 === Zr ? void 0 : Zr.redDot) === rr[dr].items[xr].redDot && mr.updateItemRedDot(dr, xr, or.itemHasRedDot(dr, xr)))
+    function rd(ff, tf, If) {
+      const bf = Ud.fromShopInfo(ff);
+      for (const Ef in ff) {
+        var ef;
+        if (If.doesCategoryExist(Ef)) {
+          (null === (ef = tf[Ef]) || void 0 === ef ? void 0 : ef.redDot) === ff[Ef].redDot && bf.updateCategoryRedDot(Ef, If.categoryHasRedDot(Ef));
+          for (const ef in ff[Ef].items) {
+            var Lf, nf;
+            If.doesItemExist(Ef, ef) && ((null === (Lf = tf[Ef]) || void 0 === Lf || null === (nf = Lf.items[ef]) || void 0 === nf ? void 0 : nf.redDot) === ff[Ef].items[ef].redDot && bf.updateItemRedDot(Ef, ef, If.itemHasRedDot(Ef, ef)))
           }
         }
       }
-      return mr
+      return bf
     }
 
-    function Kg(rr, Wr, or, mr, xr) {
-      if (null !== Wr && !mr) return Wr;
-      if (null === or || !rr[or] || xr && !mr) {
-        const Wr = (0, IR.m)(rr);
-        return Wr.length > 0 ? Wr[0] : null
+    function Td(ff, tf, If, bf, ef) {
+      if (null !== tf && !bf) return tf;
+      if (null === If || !ff[If] || ef && !bf) {
+        const tf = (0, va.t)(ff);
+        return tf.length > 0 ? tf[0] : null
       }
-      return or
+      return If
     }
 
-    function Lg(rr, Wr, or) {
-      if ((0, xm.E)(rr) || 0 === Object.keys(rr).length) return {
+    function Od(ff, tf, If) {
+      if ((0, Lb.D)(ff) || 0 === Object.keys(ff).length) return {
         shopInfo: {},
-        redDotInfo: zg.fromShopInfo({}),
+        redDotInfo: Ud.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: mr,
-        autoSelectCategory: xr
-      } = function(rr) {
-        const Wr = cr.siteUsedData[cr.siteUsed].adConfig.showRewardedAds,
-          or = {};
-        let mr = null;
-        for (const xr in rr) {
-          const Vr = rr[xr],
-            Zr = {};
-          let dr = !1;
-          for (const rr in Vr.items) {
-            const or = Vr.items[rr];
-            (0, hZ.e)(or, Wr) && (Zr[rr] = or, dr = !0)
+        shopInfo: bf,
+        autoSelectCategory: ef
+      } = function(ff) {
+        const tf = Rf.siteUsedData[Rf.siteUsed].adConfig.showRewardedAds,
+          If = {};
+        let bf = null;
+        for (const ef in ff) {
+          const Lf = ff[ef],
+            nf = {};
+          let Ef = !1;
+          for (const ff in Lf.items) {
+            const If = Lf.items[ff];
+            (0, Rn.g)(If, tf) && (nf[ff] = If, Ef = !0)
           }
-          dr && (or[xr] = {
-            ...Vr,
-            items: Zr
-          }, !0 === Vr.autoSelectCategory && (mr = xr))
+          Ef && (If[ef] = {
+            ...Lf,
+            items: nf
+          }, !0 === Lf.autoSelectCategory && (bf = ef))
         }
         return {
-          shopInfo: or,
-          autoSelectCategory: mr
+          shopInfo: If,
+          autoSelectCategory: bf
         }
-      }(rr);
+      }(ff);
       return {
-        shopInfo: mr,
-        redDotInfo: pg(mr, Wr.shopInfo, Wr.redDotInfo),
-        selectedCategoryKey: Kg(mr, xr, Wr.selectedCategoryKey, or, (0, IR.q)(mr) && !(0, IR.q)(Wr.shopInfo))
+        shopInfo: bf,
+        redDotInfo: rd(bf, tf.shopInfo, tf.redDotInfo),
+        selectedCategoryKey: Td(bf, ef, tf.selectedCategoryKey, If, (0, va.w)(bf) && !(0, va.w)(tf.shopInfo))
       }
     }
 
-    function lg(rr, Wr, or, mr, xr) {
-      const Vr = {},
-        Zr = (rr, Wr, Zr, dr) => {
-          var Rr, gr;
-          const Xr = Dg(rr, Wr),
-            nr = null !== (Rr = or[Xr]) && void 0 !== Rr ? Rr : or[Wr];
-          if (null !== (gr = dr.userInput) && void 0 !== gr && gr.type) switch (dr.userInput.type) {
+    function kd(ff, tf, If, bf, ef) {
+      const Lf = {},
+        nf = (ff, tf, nf, Ef) => {
+          var af, df;
+          const sf = Jd(ff, tf),
+            Df = null !== (af = If[sf]) && void 0 !== af ? af : If[tf];
+          if (null !== (df = Ef.userInput) && void 0 !== df && df.type) switch (Ef.userInput.type) {
             case "dropdown": {
-              var Sr;
-              const rr = !nr || !dr.userInput.dropdownOptions.some((rr => (0, hZ.c)(rr) === nr)),
-                Wr = dr.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === Zr || void 0 === Zr || null === (Sr = Zr.userInput) || void 0 === Sr ? void 0 : Sr.type) || JSON.stringify(Zr.userInput.dropdownOptions) !== JSON.stringify(dr.userInput.dropdownOptions)),
-                or = dr.userInput,
-                mr = !(0, xm.E)(or.initialValue) && or.dropdownOptions.some((rr => (0, hZ.c)(rr) === or.initialValue));
-              var Er;
-              if (rr || Wr)
-                if (mr) Vr[Xr] = null !== (Er = dr.userInput.initialValue) && void 0 !== Er ? Er : null;
-                else dr.userInput.dropdownOptions.length > 0 ? Vr[Xr] = (0, hZ.c)(dr.userInput.dropdownOptions[0]) : Vr[Xr] = null;
-              else Vr[Xr] = nr;
+              var zf;
+              const ff = !Df || !Ef.userInput.dropdownOptions.some((ff => (0, Rn.e)(ff) === Df)),
+                tf = Ef.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === nf || void 0 === nf || null === (zf = nf.userInput) || void 0 === zf ? void 0 : zf.type) || JSON.stringify(nf.userInput.dropdownOptions) !== JSON.stringify(Ef.userInput.dropdownOptions)),
+                If = Ef.userInput,
+                bf = !(0, Lb.D)(If.initialValue) && If.dropdownOptions.some((ff => (0, Rn.e)(ff) === If.initialValue));
+              var uf;
+              if (ff || tf)
+                if (bf) Lf[sf] = null !== (uf = Ef.userInput.initialValue) && void 0 !== uf ? uf : null;
+                else Ef.userInput.dropdownOptions.length > 0 ? Lf[sf] = (0, Rn.e)(Ef.userInput.dropdownOptions[0]) : Lf[sf] = null;
+              else Lf[sf] = Df;
               return
             }
             case "text":
             case "number":
-              var Br, Nr, Ur;
-              if ((null === Zr || void 0 === Zr ? void 0 : Zr.userInput) !== dr.userInput) Vr[Xr] = null !== (Br = null !== (Nr = dr.userInput.initialValue) && void 0 !== Nr ? Nr : nr) && void 0 !== Br ? Br : "";
-              else Vr[Xr] = null !== (Ur = null !== nr && void 0 !== nr ? nr : dr.userInput.initialValue) && void 0 !== Ur ? Ur : "";
+              var Xf, of, Cf;
+              if ((null === nf || void 0 === nf ? void 0 : nf.userInput) !== Ef.userInput) Lf[sf] = null !== (Xf = null !== (of = Ef.userInput.initialValue) && void 0 !== of ? of : Df) && void 0 !== Xf ? Xf : "";
+              else Lf[sf] = null !== (Cf = null !== Df && void 0 !== Df ? Df : Ef.userInput.initialValue) && void 0 !== Cf ? Cf : "";
               return;
             case "color":
-              var zr, Dr, pr;
-              if ((null === Zr || void 0 === Zr ? void 0 : Zr.userInput) !== dr.userInput) Vr[Xr] = null !== (zr = null !== (Dr = dr.userInput.initialValue) && void 0 !== Dr ? Dr : nr) && void 0 !== zr ? zr : "#000000";
-              else Vr[Xr] = null !== (pr = null !== nr && void 0 !== nr ? nr : dr.userInput.initialValue) && void 0 !== pr ? pr : "#000000";
+              var wf, Uf, Jf;
+              if ((null === nf || void 0 === nf ? void 0 : nf.userInput) !== Ef.userInput) Lf[sf] = null !== (wf = null !== (Uf = Ef.userInput.initialValue) && void 0 !== Uf ? Uf : Df) && void 0 !== wf ? wf : "#000000";
+              else Lf[sf] = null !== (Jf = null !== Df && void 0 !== Df ? Df : Ef.userInput.initialValue) && void 0 !== Jf ? Jf : "#000000";
               return;
             case "player": {
-              const rr = (0, hZ.d)(mr, xr, dr.userInput);
-              return void(nr && rr.includes(nr) ? Vr[Xr] = nr : Vr[Xr] = rr.length > 0 ? rr[0] : null)
+              const ff = (0, Rn.f)(bf, ef, Ef.userInput);
+              return void(Df && ff.includes(Df) ? Lf[sf] = Df : Lf[sf] = ff.length > 0 ? ff[0] : null)
             }
           }
         };
-      for (const Rr in rr)
-        for (const or in rr[Rr].items) {
-          var dr;
-          const mr = rr[Rr].items[or];
-          Zr(Rr, or, null === (dr = Wr[Rr]) || void 0 === dr ? void 0 : dr.items[or], mr)
+      for (const af in ff)
+        for (const If in ff[af].items) {
+          var Ef;
+          const bf = ff[af].items[If];
+          nf(af, If, null === (Ef = tf[af]) || void 0 === Ef ? void 0 : Ef.items[If], bf)
         }
-      return Vr
+      return Lf
     }
-    const Qg = (0, mr.memo)((function(rr) {
+    const Kd = (0, bf.memo)((function(ff) {
       let {
-        show: Wr
-      } = rr;
-      const or = (0, Fo.h)("players", Ag),
-        xr = (0, Fo.h)("players", fg),
-        Vr = (0, uZ.e)(),
-        [dr, Rr] = (0, mr.useState)({
+        show: tf
+      } = ff;
+      const If = (0, KI.g)("players", Yd),
+        ef = (0, KI.g)("players", Ad),
+        Lf = (0, qn.c)(),
+        [Ef, af] = (0, bf.useState)({
           shopInfo: {},
           userInputsPerItem: {},
-          redDotInfo: zg.fromShopInfo({}),
+          redDotInfo: Ud.fromShopInfo({}),
           currencyAmounts: {},
           selectedCategoryKey: null,
           onBoughtInfo: null,
           awaitingPurchase: !1
         }),
-        nr = (0, mr.useRef)(""),
-        Er = (0, mr.useRef)(null),
-        Nr = (0, mr.useRef)(0),
-        Ur = (0, mr.useRef)(void 0),
-        zr = (0, mr.useRef)(null),
-        Dr = (0, mr.useRef)(dr),
-        pr = (0, mr.useRef)(null),
-        Lr = (0, mr.useRef)(!1),
-        lr = dr.redDotInfo.anyCategoryHasRedDots(),
-        [Fr, ar] = (0, mr.useState)(null),
-        Cr = (0, mr.useRef)(!1);
-      let Ar = !1,
-        fr = 0,
-        Or = 0;
-      if (dr.currencyAmounts) {
-        for (const rr in dr.currencyAmounts) {
-          var kr;
-          const Wr = dr.currencyAmounts[rr];
-          Wr.hidden || (fr++, (null === (kr = Wr.subtext) || void 0 === kr ? void 0 : kr.length) > 0 && Or++)
+        Df = (0, bf.useRef)(""),
+        uf = (0, bf.useRef)(null),
+        of = (0, bf.useRef)(0),
+        Cf = (0, bf.useRef)(void 0),
+        wf = (0, bf.useRef)(null),
+        Uf = (0, bf.useRef)(Ef),
+        Jf = (0, bf.useRef)(null),
+        Tf = (0, bf.useRef)(!1),
+        Of = Ef.redDotInfo.anyCategoryHasRedDots(),
+        [Kf, lf] = (0, bf.useState)(null),
+        Bf = (0, bf.useRef)(!1);
+      let Qf = !1,
+        Yf = 0,
+        Sf = 0;
+      if (Ef.currencyAmounts) {
+        for (const ff in Ef.currencyAmounts) {
+          var Vf;
+          const tf = Ef.currencyAmounts[ff];
+          tf.hidden || (Yf++, (null === (Vf = tf.subtext) || void 0 === Vf ? void 0 : Vf.length) > 0 && Sf++)
         }
-        Ar = fr + Or > 4
-      }(0, mr.useEffect)((() => {
-        Vm.l.Un("showShopIconRedDot", lr, !0)
-      }), [lr]), (0, mr.useEffect)((() => {
-        Qr.gameBridge.send("setShopOpen", Wr), Wr || (clearTimeout(Ur.current), Rr((rr => rr.awaitingPurchase ? {
-          ...rr,
+        Qf = Yf + Sf > 4
+      }(0, bf.useEffect)((() => {
+        nb.f.Os("showShopIconRedDot", Of, !0)
+      }), [Of]), (0, bf.useEffect)((() => {
+        kf.gameBridge.send("setShopOpen", tf), tf || (clearTimeout(Cf.current), af((ff => ff.awaitingPurchase ? {
+          ...ff,
           awaitingPurchase: !1
-        } : rr)))
-      }), [Wr]), (0, mr.useEffect)((() => () => {
-        Qr.gameBridge.send("setShopOpen", !1), clearTimeout(Ur.current)
-      }), []), (0, mr.useEffect)((() => {
-        var rr;
-        Dr.current = dr, (0, JR.d)((null !== (rr = pr.current) && void 0 !== rr ? rr : dr).shopInfo, dr.currencyAmounts)
-      }), [dr]), (0, mr.useEffect)((() => {
-        if (null === Fr) return;
-        return (0, qZ.e)("pointerdown", (rr => {
-          const Wr = rr.target;
-          null !== Wr && void 0 !== Wr && Wr.closest(".ShopItem") || ar(null)
+        } : ff)))
+      }), [tf]), (0, bf.useEffect)((() => () => {
+        kf.gameBridge.send("setShopOpen", !1), clearTimeout(Cf.current)
+      }), []), (0, bf.useEffect)((() => {
+        var ff;
+        Uf.current = Ef, (0, Za.c)((null !== (ff = Jf.current) && void 0 !== ff ? ff : Ef).shopInfo, Ef.currencyAmounts)
+      }), [Ef]), (0, bf.useEffect)((() => {
+        if (null === Kf) return;
+        return (0, Mn.e)("pointerdown", (ff => {
+          const tf = ff.target;
+          null !== tf && void 0 !== tf && tf.closest(".ShopItem") || lf(null)
         }))
-      }), [Fr]);
-      const hr = rr => {
-          Rr((Wr => ({
-            ...Wr,
-            ...rr
+      }), [Kf]);
+      const jf = ff => {
+          af((tf => ({
+            ...tf,
+            ...ff
           })))
         },
-        cr = rr => {
-          var Wr;
-          clearTimeout(null === (Wr = dr.onBoughtInfo) || void 0 === Wr ? void 0 : Wr.timeout);
-          const or = setTimeout((() => {
-            hr({
+        Rf = ff => {
+          var tf;
+          clearTimeout(null === (tf = Ef.onBoughtInfo) || void 0 === tf ? void 0 : tf.timeout);
+          const If = setTimeout((() => {
+            jf({
               onBoughtInfo: null
             })
-          }), YZ.e);
-          nr.current = rr, hr({
+          }), pn.d);
+          Df.current = ff, jf({
             onBoughtInfo: {
-              text: rr,
-              timeout: or,
-              categoryKey: Er.current
+              text: ff,
+              timeout: If,
+              categoryKey: uf.current
             }
           })
         },
-        br = rr => {
-          const Wr = Lg(rr, dr, !0);
-          return (0 === Object.keys(Wr.shopInfo).length || Lr.current && !(0, IR.q)(Wr.shopInfo)) && wr.d.set({
+        Pf = ff => {
+          const tf = Od(ff, Ef, !0);
+          return (0 === Object.keys(tf.shopInfo).length || Tf.current && !(0, va.w)(tf.shopInfo)) && Af.c.set({
             openEverythingMenuName: null
           }), {
-            ...Wr,
-            userInputsPerItem: lg(Wr.shopInfo, dr.shopInfo, dr.userInputsPerItem, or, xr)
+            ...tf,
+            userInputsPerItem: kd(tf.shopInfo, Ef.shopInfo, Ef.userInputsPerItem, If, ef)
           }
         },
-        Gr = () => {
-          var rr;
-          return null !== (rr = pr.current) && void 0 !== rr ? rr : dr
+        yf = () => {
+          var ff;
+          return null !== (ff = Jf.current) && void 0 !== ff ? ff : Ef
         },
-        tr = rr => {
-          const Wr = Gr(),
-            or = Lg(rr, Wr, !1);
-          pr.current = or, (0, JR.d)(or.shopInfo, Dr.current.currencyAmounts);
-          const mr = or.redDotInfo.anyCategoryHasRedDots();
-          mr !== Wr.redDotInfo.anyCategoryHasRedDots() && Vm.l.Un("showShopIconRedDot", mr, !0)
+        mf = ff => {
+          const tf = yf(),
+            If = Od(ff, tf, !1);
+          Jf.current = If, (0, Za.c)(If.shopInfo, Uf.current.currencyAmounts);
+          const bf = If.redDotInfo.anyCategoryHasRedDots();
+          bf !== tf.redDotInfo.anyCategoryHasRedDots() && nb.f.Os("showShopIconRedDot", bf, !0)
         },
-        er = () => {
-          const rr = pr.current;
-          null !== rr && (pr.current = null, Rr((Wr => {
-            const mr = lg(rr.shopInfo, Wr.shopInfo, Wr.userInputsPerItem, or, xr);
+        hf = () => {
+          const ff = Jf.current;
+          null !== ff && (Jf.current = null, af((tf => {
+            const bf = kd(ff.shopInfo, tf.shopInfo, tf.userInputsPerItem, If, ef);
             return {
-              ...Wr,
-              ...rr,
-              userInputsPerItem: mr
+              ...tf,
+              ...ff,
+              userInputsPerItem: bf
             }
           })))
         },
-        Ir = (rr, Wr, or) => {
-          const mr = dr.selectedCategoryKey,
-            xr = Dg(mr, rr),
-            Vr = null !== or && void 0 !== or ? or : dr.userInputsPerItem[xr],
-            Zr = {
-              categoryKey: mr,
-              itemKey: rr,
-              userInput: Vr
+        vf = (ff, tf, If) => {
+          const bf = Ef.selectedCategoryKey,
+            ef = Jd(bf, ff),
+            Lf = null !== If && void 0 !== If ? If : Ef.userInputsPerItem[ef],
+            nf = {
+              categoryKey: bf,
+              itemKey: ff,
+              userInput: Lf
             };
-          if (Er.current = mr, Wr.isRewardedAd) {
-            if (Date.now() - Nr.current < 5e3) return;
-            (0, mo.eb)((() => {
-              var or, mr, Vr;
+          if (uf.current = bf, tf.isRewardedAd) {
+            if (Date.now() - of.current < 5e3) return;
+            (0, nI.ab)((() => {
+              var If, bf, Lf;
               console.log("bought rewarded ad");
-              const dr = pr.current,
-                Rr = (null !== dr && void 0 !== dr ? dr : Dr.current).shopInfo,
-                gr = Zr.categoryKey ? null === (or = Rr[Zr.categoryKey]) || void 0 === or ? void 0 : or.items[rr] : null;
-              if (!gr || !gr.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (mr = Wr.userInput) || void 0 === mr ? void 0 : mr.type) === (null === gr || void 0 === gr || null === (Vr = gr.userInput) || void 0 === Vr ? void 0 : Vr.type))) return void console.warn("Shop item input type changed, early out");
+              const Ef = Jf.current,
+                af = (null !== Ef && void 0 !== Ef ? Ef : Uf.current).shopInfo,
+                df = nf.categoryKey ? null === (If = af[nf.categoryKey]) || void 0 === If ? void 0 : If.items[ff] : null;
+              if (!df || !df.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (bf = tf.userInput) || void 0 === bf ? void 0 : bf.type) === (null === df || void 0 === df || null === (Lf = df.userInput) || void 0 === Lf ? void 0 : Lf.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: Xr,
-                userInputsPerItem: nr
-              } = Dr.current, Sr = Jr.current;
-              Zr.userInput = (null === dr ? nr : lg(dr.shopInfo, Xr, nr, Sr.playerIds, Sr.localPlayerId))[xr], Qr.gameBridge.send("buyShopItem", Zr), Wr.onBoughtMessage && cr(Wr.onBoughtMessage)
-            })), Nr.current = Date.now()
+                shopInfo: sf,
+                userInputsPerItem: Df
+              } = Uf.current, zf = Zf.current;
+              nf.userInput = (null === Ef ? Df : kd(Ef.shopInfo, sf, Df, zf.playerIds, zf.localPlayerId))[ef], kf.gameBridge.send("buyShopItem", nf), tf.onBoughtMessage && Rf(tf.onBoughtMessage)
+            })), of.current = Date.now()
           } else {
-            Qr.gameBridge.send("buyShopItem", Zr), hr({
+            kf.gameBridge.send("buyShopItem", nf), jf({
               awaitingPurchase: !0
-            }), clearTimeout(Ur.current), Ur.current = setTimeout((() => {
-              zr.current = null, hr({
+            }), clearTimeout(Cf.current), Cf.current = setTimeout((() => {
+              wf.current = null, jf({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const rr = (0, hZ.b)(Wr, Vr);
-            if (zr.current = null, !isNaN(rr) && (0, YZ.i)(dr.currencyAmounts, Wr.currency)) {
-              0 !== rr && (zr.current = {
-                currency: Wr.currency,
-                amountBefore: dr.currencyAmounts[Wr.currency].amount
+            const ff = (0, Rn.d)(tf, Lf);
+            if (wf.current = null, !isNaN(ff) && (0, pn.i)(Ef.currencyAmounts, tf.currency)) {
+              0 !== ff && (wf.current = {
+                currency: tf.currency,
+                amountBefore: Ef.currencyAmounts[tf.currency].amount
               });
-              const or = {
-                ...dr.currencyAmounts
+              const If = {
+                ...Ef.currencyAmounts
               };
-              or[Wr.currency].amount -= rr, hr({
-                currencyAmounts: or
+              If[tf.currency].amount -= ff, jf({
+                currencyAmounts: If
               })
             }
-            Wr.onBoughtMessage && cr(Wr.onBoughtMessage)
+            tf.onBoughtMessage && Rf(tf.onBoughtMessage)
           }
         },
-        vr = (rr, Wr) => {
-          if (null === Wr || !rr.shopInfo[Wr]) return rr;
-          let or = rr.redDotInfo;
-          return or.categoryHasRedDot(Wr) && (or.updateCategoryRedDot(Wr, !1), or = or.shallowCopy()), {
-            ...rr,
-            selectedCategoryKey: Wr,
-            redDotInfo: or
+        Nf = (ff, tf) => {
+          if (null === tf || !ff.shopInfo[tf]) return ff;
+          let If = ff.redDotInfo;
+          return If.categoryHasRedDot(tf) && (If.updateCategoryRedDot(tf, !1), If = If.shallowCopy()), {
+            ...ff,
+            selectedCategoryKey: tf,
+            redDotInfo: If
           }
         },
-        Mr = rr => {
-          er(), Rr((Wr => vr(Wr, rr)))
+        Gf = ff => {
+          hf(), af((tf => Nf(tf, ff)))
         };
-      (0, ho.e)(HZ.k, (() => {
-        er(), Rr((rr => {
-          const Wr = (0, HZ.m)((0, IR.m)(rr.shopInfo), rr.selectedCategoryKey, (Wr => (0, HZ.h)(rr.shopInfo[Wr].items)));
-          return Wr === rr.selectedCategoryKey ? rr : vr(rr, Wr)
+      (0, jI.e)(Wn.o, (() => {
+        hf(), af((ff => {
+          const tf = (0, Wn.q)((0, va.t)(ff.shopInfo), ff.selectedCategoryKey, (tf => (0, Wn.k)(ff.shopInfo[tf].items)));
+          return tf === ff.selectedCategoryKey ? ff : Nf(ff, tf)
         }))
-      })), (0, ho.e)("showShopFromServer", (rr => {
+      })), (0, jI.e)("showShopFromServer", (ff => {
         let {
-          toggle: or,
-          vr: mr
-        } = rr;
-        const xr = 0 !== Object.keys(Gr().shopInfo).length;
-        mr && Mr(mr), !xr || or && Wr ? wr.d.set({
+          toggle: If,
+          hf: bf
+        } = ff;
+        const ef = 0 !== Object.keys(yf().shopInfo).length;
+        bf && Gf(bf), !ef || If && tf ? Af.c.set({
           openEverythingMenuName: null
-        }) : wr.d.set({
-          openEverythingMenuName: xo.o.SHOP
+        }) : Af.c.set({
+          openEverythingMenuName: EI.r.SHOP
         })
-      })), (0, ho.e)(YZ.m, (rr => {
-        Mr(rr), wr.d.set({
-          openEverythingMenuName: xo.o.SHOP
+      })), (0, jI.e)(pn.j, (ff => {
+        Gf(ff), Af.c.set({
+          openEverythingMenuName: EI.r.SHOP
         })
-      })), (0, ho.e)("closeShopOnDamaged", (() => {
-        Wr && wr.d.set({
+      })), (0, jI.e)("closeShopOnDamaged", (() => {
+        tf && Af.c.set({
           openEverythingMenuName: null
         })
-      })), (0, ho.e)("overShopInfo", (rr => {
-        cr(rr)
-      })), (0, Kr.k)("currencyAmounts", (rr => {
-        var Wr;
-        const or = zr.current;
-        or && (null === rr || void 0 === rr || null === (Wr = rr[or.currency]) || void 0 === Wr ? void 0 : Wr.amount) === or.amountBefore ? hr({
-          currencyAmounts: rr
-        }) : (zr.current = null, hr({
-          currencyAmounts: rr,
+      })), (0, jI.e)("overShopInfo", (ff => {
+        Rf(ff)
+      })), (0, rf.i)("currencyAmounts", (ff => {
+        var tf;
+        const If = wf.current;
+        If && (null === ff || void 0 === ff || null === (tf = ff[If.currency]) || void 0 === tf ? void 0 : tf.amount) === If.amountBefore ? jf({
+          currencyAmounts: ff
+        }) : (wf.current = null, jf({
+          currencyAmounts: ff,
           awaitingPurchase: !1
         }))
-      })), (0, Kr.k)("shopInfo", (rr => {
-        Wr ? hr({
-          ...br(rr),
+      })), (0, rf.i)("shopInfo", (ff => {
+        tf ? jf({
+          ...Pf(ff),
           awaitingPurchase: !1
-        }) : tr(rr)
-      })), (0, mr.useLayoutEffect)((() => {
-        Wr && (Lr.current = (0, IR.q)(Gr().shopInfo), er())
-      }), [Wr]);
-      const Jr = (0, mr.useRef)({
-        playerIds: or,
-        localPlayerId: xr
+        }) : mf(ff)
+      })), (0, bf.useLayoutEffect)((() => {
+        tf && (Tf.current = (0, va.w)(yf().shopInfo), hf())
+      }), [tf]);
+      const Zf = (0, bf.useRef)({
+        playerIds: If,
+        localPlayerId: ef
       });
-      (0, mr.useEffect)((() => {
-        Jr.current.playerIds === or && Jr.current.localPlayerId === xr || (Jr.current = {
-          playerIds: or,
-          localPlayerId: xr
-        }, Wr ? Rr((rr => {
-          const Wr = br(rr.shopInfo);
+      (0, bf.useEffect)((() => {
+        Zf.current.playerIds === If && Zf.current.localPlayerId === ef || (Zf.current = {
+          playerIds: If,
+          localPlayerId: ef
+        }, tf ? af((ff => {
+          const tf = Pf(ff.shopInfo);
           return {
-            ...rr,
-            ...Wr
+            ...ff,
+            ...tf
           }
-        })) : tr(Gr().shopInfo))
-      }), [or, xr]);
-      const qr = dr.selectedCategoryKey,
-        Hr = (0, Pd.d)(),
-        ur = (rr, Wr) => (0, YZ.h)(dr.currencyAmounts, rr, Wr),
-        Yr = (rr, Wr) => {
-          var or, mr, xr;
-          const Vr = Dg(qr, rr),
-            Rr = dr.shopInfo[qr].items[rr],
-            nr = Hr ? Rr : function(rr) {
-              var Wr, or, mr, xr, Vr;
-              const Zr = rr.ifHyperRankUnsold;
-              if (!Zr) return rr;
+        })) : mf(yf().shopInfo))
+      }), [If, ef]);
+      const xf = Ef.selectedCategoryKey,
+        Mf = (0, HE.e)(),
+        Wf = (ff, tf) => (0, pn.f)(Ef.currencyAmounts, ff, tf),
+        gf = (ff, tf) => {
+          var If, bf, ef;
+          const Lf = Jd(xf, ff),
+            af = Ef.shopInfo[xf].items[ff],
+            Df = Mf ? af : function(ff) {
+              var tf, If, bf, ef, Lf;
+              const nf = ff.ifHyperRankUnsold;
+              if (!nf) return ff;
               return {
-                ...rr,
-                canBuy: null !== (Wr = Zr.canBuy) && void 0 !== Wr ? Wr : rr.canBuy,
-                buyButtonText: null !== (or = Zr.buyButtonText) && void 0 !== or ? or : rr.buyButtonText,
-                customTitle: null !== (mr = Zr.customTitle) && void 0 !== mr ? mr : rr.customTitle,
-                description: null !== (xr = Zr.description) && void 0 !== xr ? xr : rr.description,
-                hidden: null !== (Vr = Zr.hidden) && void 0 !== Vr ? Vr : rr.hidden
+                ...ff,
+                canBuy: null !== (tf = nf.canBuy) && void 0 !== tf ? tf : ff.canBuy,
+                buyButtonText: null !== (If = nf.buyButtonText) && void 0 !== If ? If : ff.buyButtonText,
+                customTitle: null !== (bf = nf.customTitle) && void 0 !== bf ? bf : ff.customTitle,
+                description: null !== (ef = nf.description) && void 0 !== ef ? ef : ff.description,
+                hidden: null !== (Lf = nf.hidden) && void 0 !== Lf ? Lf : ff.hidden
               }
-            }(Rr);
-          if (nr.hidden) return null;
-          const Er = dr.userInputsPerItem[Vr],
-            Br = (0, hZ.b)(nr, Er),
-            Nr = ur(nr, Br),
-            Ur = nr.enchant,
-            zr = Ur ? (0, Tr.Bb)(null !== (or = nr.customTitle) && void 0 !== or ? or : rr, {
-              colour: Tr.tb[Ur.tier]
-            }) : null !== (mr = nr.customTitle) && void 0 !== mr ? mr : rr,
-            Dr = Wr => {
-              const or = null !== Wr && void 0 !== Wr ? Wr : Er,
-                mr = void 0 !== Wr ? (0, hZ.b)(nr, Wr) : Br;
-              ur(nr, mr) && null !== or && Ir(rr, nr, Wr);
-              let xr = dr.redDotInfo;
-              xr.itemHasRedDot(qr, rr) && (xr.updateItemRedDot(qr, rr, !1), xr = xr.shallowCopy()), hr({
-                redDotInfo: xr
+            }(af);
+          if (Df.hidden) return null;
+          const uf = Ef.userInputsPerItem[Lf],
+            Xf = (0, Rn.d)(Df, uf),
+            of = Wf(Df, Xf),
+            Cf = Df.enchant,
+            wf = Cf ? (0, qf.wb)(null !== (If = Df.customTitle) && void 0 !== If ? If : ff, {
+              colour: qf.nb[Cf.tier]
+            }) : null !== (bf = Df.customTitle) && void 0 !== bf ? bf : ff,
+            Uf = tf => {
+              const If = null !== tf && void 0 !== tf ? tf : uf,
+                bf = void 0 !== tf ? (0, Rn.d)(Df, tf) : Xf;
+              Wf(Df, bf) && null !== If && vf(ff, Df, tf);
+              let ef = Ef.redDotInfo;
+              ef.itemHasRedDot(xf, ff) && (ef.updateItemRedDot(xf, ff, !1), ef = ef.shallowCopy()), jf({
+                redDotInfo: ef
               })
             };
-          return nr.hyperRankOffer && !nr.userInput ? (0, Sr.jsx)(MZ.d, {
-            title: zr,
-            buttonText: nr.buyButtonText,
+          return Df.hyperRankOffer && !Df.userInput ? (0, zf.jsx)(Zn.e, {
+            title: wf,
+            buttonText: Df.buyButtonText,
             onClick: () => {
-              Dr()
+              Uf()
             }
-          }, Vr) : (0, Sr.jsxs)("div", {
-            className: Zr()("ShopItem", {
-              ShopItemNoInput: !nr.userInput,
-              ShopItemNoInputCanBuy: !nr.userInput && Nr,
-              ShopItemNoInputSelected: nr.isSelected,
-              ShopItemEnchant: !!Ur
+          }, Lf) : (0, zf.jsxs)("div", {
+            className: nf()("ShopItem", {
+              ShopItemNoInput: !Df.userInput,
+              ShopItemNoInputCanBuy: !Df.userInput && of,
+              ShopItemNoInputSelected: Df.isSelected,
+              ShopItemEnchant: !!Cf
             }),
-            "data-pad-focusable": !nr.userInput || void 0,
-            "data-pad-unavailable": !nr.userInput && !Nr || void 0,
-            "data-pad-repeat": null !== (xr = (0, HZ.c)(nr)) && void 0 !== xr ? xr : void 0,
-            "data-pad-repeat-wait": dr.awaitingPurchase || void 0,
+            "data-pad-focusable": !Df.userInput || void 0,
+            "data-pad-unavailable": !Df.userInput && !of || void 0,
+            "data-pad-repeat": null !== (ef = (0, Wn.e)(Df)) && void 0 !== ef ? ef : void 0,
+            "data-pad-repeat-wait": Ef.awaitingPurchase || void 0,
             onClick: () => {
-              if (Ur && Cr.current) {
-                if (Fr !== Vr) return void ar(Vr);
-                ar(null)
+              if (Cf && Bf.current) {
+                if (Kf !== Lf) return void lf(Lf);
+                lf(null)
               }
-              nr.userInput || Dr()
+              Df.userInput || Uf()
             },
-            onPointerDown: rr => {
-              Ur && (Cr.current = (0, bZ.s)(rr))
+            onPointerDown: ff => {
+              Cf && (Bf.current = (0, yn.r)(ff))
             },
-            onPointerEnter: rr => {
-              Ur && !(0, bZ.s)(rr) && ar(Vr)
+            onPointerEnter: ff => {
+              Cf && !(0, yn.r)(ff) && lf(Lf)
             },
-            onPointerLeave: rr => {
-              Ur && !(0, bZ.s)(rr) && ar((rr => rr === Vr ? null : rr))
+            onPointerLeave: ff => {
+              Cf && !(0, yn.r)(ff) && lf((ff => ff === Lf ? null : ff))
             },
             style: {
-              zIndex: Object.keys(dr.shopInfo[qr].items).length - Wr
+              zIndex: Object.keys(Ef.shopInfo[xf].items).length - tf
             },
-            children: [dr.redDotInfo.itemHasRedDot(qr, rr) && (0, Sr.jsx)(gr.b, {
+            children: [Ef.redDotInfo.itemHasRedDot(xf, ff) && (0, zf.jsx)(df.d, {
               top: "-6px",
               right: "-6px"
-            }), nr.badge && (0, Sr.jsx)("div", {
+            }), Df.badge && (0, zf.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, Sr.jsx)("div", {
-                className: Zr()("ShopBadgeMain", nr.badge.type),
-                children: (0, Sr.jsx)(vZ.d, {
-                  text: nr.badge.text
+              children: (0, zf.jsx)("div", {
+                className: nf()("ShopBadgeMain", Df.badge.type),
+                children: (0, zf.jsx)(Gn.d, {
+                  text: Df.badge.text
                 })
               })
-            }), (0, Sr.jsx)("div", {
+            }), (0, zf.jsx)("div", {
               className: "ShopItemLeft",
-              children: nr.image && (0, Sr.jsx)(eZ, {
-                item: nr,
+              children: Df.image && (0, zf.jsx)(vn, {
+                item: Df,
                 size: {
                   width: 5,
                   height: 4.8
                 }
               })
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, Sr.jsxs)("div", {
+              children: [(0, zf.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, Sr.jsx)("div", {
+                children: [(0, zf.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: zr
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: wf
                   })
-                }), (0, Sr.jsx)("div", {
+                }), (0, zf.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, Sr.jsx)(vZ.d, {
-                    text: nr.description
+                  children: (0, zf.jsx)(Gn.d, {
+                    text: Df.description
                   })
                 })]
-              }), nr.userInput && (0, Sr.jsxs)("div", {
+              }), Df.userInput && (0, zf.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: rr => {
-                  rr.stopPropagation()
+                onClick: ff => {
+                  ff.stopPropagation()
                 },
-                children: [(0, Sr.jsx)(ag, {
-                  item: nr,
-                  currInput: Er,
-                  updateInput: Wr => {
-                    ((rr, Wr, or) => {
-                      const mr = Dg(rr, Wr),
-                        xr = {
-                          ...dr.userInputsPerItem
+                children: [(0, zf.jsx)(Bd, {
+                  item: Df,
+                  currInput: uf,
+                  updateInput: tf => {
+                    ((ff, tf, If) => {
+                      const bf = Jd(ff, tf),
+                        ef = {
+                          ...Ef.userInputsPerItem
                         };
-                      xr[mr] = or, hr({
-                        userInputsPerItem: xr
+                      ef[bf] = If, jf({
+                        userInputsPerItem: ef
                       })
-                    })(qr, rr, Wr)
+                    })(xf, ff, tf)
                   },
-                  onSubmit: rr => {
-                    Dr(rr)
+                  onSubmit: ff => {
+                    Uf(ff)
                   }
-                }), ("dropdown" !== nr.userInput.type || !nr.userInput.autoSubmit) && (0, Sr.jsx)(Xr.e, {
+                }), ("dropdown" !== Df.userInput.type || !Df.userInput.autoSubmit) && (0, zf.jsx)(sf.i, {
                   className: "ItemCostButton",
-                  disabled: !Nr && null !== Er,
+                  disabled: !of && null !== uf,
                   onClick: () => {
-                    Dr()
+                    Uf()
                   },
-                  children: (0, Sr.jsx)(Fg, {
-                    item: nr,
-                    cost: Br,
-                    currencyAmounts: dr.currencyAmounts
+                  children: (0, zf.jsx)(ld, {
+                    item: Df,
+                    cost: Xf,
+                    currencyAmounts: Ef.currencyAmounts
                   })
                 })]
               })]
-            }), !nr.userInput && (0, Sr.jsx)("div", {
+            }), !Df.userInput && (0, zf.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, Sr.jsx)(Fg, {
-                item: nr,
-                cost: Br,
-                currencyAmounts: dr.currencyAmounts
+              children: (0, zf.jsx)(ld, {
+                item: Df,
+                cost: Xf,
+                currencyAmounts: Ef.currencyAmounts
               })
-            }), Ur && Fr === Vr && (0, Sr.jsxs)("div", {
+            }), Cf && Kf === Lf && (0, zf.jsxs)("div", {
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, Sr.jsx)(vZ.d, {
-                text: zr
-              }), (0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)(Gn.d, {
+                text: wf
+              }), (0, zf.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, Sr.jsx)(vZ.d, {
-                  text: (0, cZ.c)("", Ur.enchantments, Ur.enchantmentData)
+                children: (0, zf.jsx)(Gn.d, {
+                  text: (0, Pn.b)("", Cf.enchantments, Cf.enchantmentData)
                 })
               })]
             })]
-          }, Vr)
+          }, Lf)
         },
-        sr = function(rr) {
-          for (const Wr in rr)
-            if (rr[Wr].smp) return !0;
+        pf = function(ff) {
+          for (const tf in ff)
+            if (ff[tf].smp) return !0;
           return !1
-        }(dr.shopInfo),
-        yr = nd(dr.shopInfo, qr),
-        ir = function(rr, Wr) {
-          var or;
-          return !!Wr && !(null === (or = rr[Wr]) || void 0 === or || !or.loadout)
-        }(dr.shopInfo, qr),
-        Pr = () => {
-          (0, TZ.g)({
-            page: (0, TZ.e)(),
+        }(Ef.shopInfo),
+        Ff = uE(Ef.shopInfo, xf),
+        Hf = function(ff, tf) {
+          var If;
+          return !!tf && !(null === (If = ff[tf]) || void 0 === If || !If.loadout)
+        }(Ef.shopInfo, xf),
+        ft = () => {
+          (0, gn.h)({
+            page: (0, gn.d)(),
             source: "shop"
           })
         },
-        jr = (0, IR.q)(dr.shopInfo),
-        rW = jr && Wr,
-        WW = () => {
-          var rr, or;
-          return (0, Sr.jsxs)(Sr.Fragment, {
-            children: [(null === (rr = dr.shopInfo[qr]) || void 0 === rr ? void 0 : rr.description) && (0, Sr.jsx)("div", {
+        tt = (0, va.w)(Ef.shopInfo),
+        It = tt && tf,
+        bt = () => {
+          var ff, If;
+          return (0, zf.jsxs)(zf.Fragment, {
+            children: [(null === (ff = Ef.shopInfo[xf]) || void 0 === ff ? void 0 : ff.description) && (0, zf.jsx)("div", {
               className: "ShopCategoryDescription",
-              children: (0, Sr.jsx)(vZ.d, {
-                text: dr.shopInfo[qr].description
+              children: (0, zf.jsx)(Gn.d, {
+                text: Ef.shopInfo[xf].description
               })
-            }), Wr && (0, Sr.jsx)("div", {
+            }), tf && (0, zf.jsx)("div", {
               className: "ShopItems",
               "data-pad-initial-area": !0,
-              children: (0, YZ.n)(null === (or = dr.shopInfo[qr]) || void 0 === or ? void 0 : or.items).map(((rr, Wr) => Yr(rr, Wr)))
+              children: (0, pn.n)(null === (If = Ef.shopInfo[xf]) || void 0 === If ? void 0 : If.items).map(((ff, tf) => gf(ff, tf)))
             })]
           })
         },
-        oW = (0, Sr.jsx)("div", {
-          className: Zr()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== dr.onBoughtInfo
+        et = (0, zf.jsx)("div", {
+          className: nf()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== Ef.onBoughtInfo
           }),
-          children: (0, Sr.jsx)(vZ.d, {
-            text: nr.current
+          children: (0, zf.jsx)(Gn.d, {
+            text: Df.current
           })
         });
-      return (0, Sr.jsxs)(OZ.c, {
-        className: Zr()("Menu ShopBody", {
-          ShopBodyBedwars: rW
+      return (0, zf.jsxs)(Vn.e, {
+        className: nf()("Menu ShopBody", {
+          ShopBodyBedwars: It
         }),
-        show: Wr,
-        children: [rW && dr.shopInfo[qr] && (0, Sr.jsx)(Ng, {
-          shopInfo: dr.shopInfo,
-          selectedCategoryKey: qr,
-          selectCategory: Mr,
-          buy: Ir,
-          canAfford: ur,
-          currencyAmounts: dr.currencyAmounts,
-          awaitingPurchase: dr.awaitingPurchase,
-          message: oW,
-          renderCategoryRows: WW,
-          manageLobby: Vr ? Pr : null
-        }), 0 !== Object.keys(dr.shopInfo).length && !jr && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsxs)("div", {
+        show: tf,
+        children: [It && Ef.shopInfo[xf] && (0, zf.jsx)(Cd, {
+          shopInfo: Ef.shopInfo,
+          selectedCategoryKey: xf,
+          selectCategory: Gf,
+          buy: vf,
+          canAfford: Wf,
+          currencyAmounts: Ef.currencyAmounts,
+          awaitingPurchase: Ef.awaitingPurchase,
+          message: et,
+          renderCategoryRows: bt,
+          manageLobby: Lf ? ft : null
+        }), 0 !== Object.keys(Ef.shopInfo).length && !tt && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsxs)("div", {
             className: "MenuSideBar",
-            children: [(0, Sr.jsx)(Br, {
-              items: NR(dr.shopInfo).map((rr => {
-                var Wr;
-                return rr === SR ? {
-                  id: rr,
+            children: [(0, zf.jsx)(Xf, {
+              items: oa(Ef.shopInfo).map((ff => {
+                var tf;
+                return ff === za ? {
+                  id: ff,
                   title: "loadoutShop:title",
                   redDot: !1
                 } : {
-                  id: rr,
-                  title: null !== (Wr = dr.shopInfo[rr].customTitle) && void 0 !== Wr ? Wr : rr,
-                  redDot: dr.redDotInfo.categoryHasRedDot(rr)
+                  id: ff,
+                  title: null !== (tf = Ef.shopInfo[ff].customTitle) && void 0 !== tf ? tf : ff,
+                  redDot: Ef.redDotInfo.categoryHasRedDot(ff)
                 }
               })),
-              link: Vr ? {
+              link: Lf ? {
                 faIcon: "users-gear",
                 title: "lobbyManageEntry:manageLobby",
-                onClick: Pr
+                onClick: ft
               } : void 0,
-              selectedItemId: ir ? SR : qr,
-              onClick: rr => {
-                rr !== SR ? Mr(rr) : ir || Mr(ER(dr.shopInfo)[0].categoryKey)
+              selectedItemId: Hf ? za : xf,
+              onClick: ff => {
+                ff !== za ? Gf(ff) : Hf || Gf(ua(Ef.shopInfo)[0].categoryKey)
               },
-              padStartsOnTab: (0, HZ.g)(qr)
-            }), (0, Sr.jsx)("div", {
+              padStartsOnTab: (0, Wn.h)(xf)
+            }), (0, zf.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: dr.currencyAmounts && Object.keys(dr.currencyAmounts).map((rr => {
-                const or = dr.currencyAmounts[rr];
-                return or.hidden ? null : (0, Sr.jsx)(Ug, {
-                  currency: rr,
-                  info: or,
-                  smaller: Ar,
-                  show: Wr
-                }, rr)
+              children: Ef.currencyAmounts && Object.keys(Ef.currencyAmounts).map((ff => {
+                const If = Ef.currencyAmounts[ff];
+                return If.hidden ? null : (0, zf.jsx)(wd, {
+                  currency: ff,
+                  info: If,
+                  smaller: Qf,
+                  show: tf
+                }, ff)
               }))
             })]
-          }), (0, Sr.jsxs)("div", {
+          }), (0, zf.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [sr && (0, Sr.jsx)(gR, {
-              show: Wr,
-              shopInfo: dr.shopInfo,
-              selectedCategoryKey: qr,
-              buy: (rr, Wr, or) => {
-                Ir(rr, Wr, or)
+            children: [pf && (0, zf.jsx)(ca, {
+              show: tf,
+              shopInfo: Ef.shopInfo,
+              selectedCategoryKey: xf,
+              buy: (ff, tf, If) => {
+                vf(ff, tf, If)
               },
-              canAfford: ur,
-              message: dr.onBoughtInfo
-            }), ir && Wr && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [oW, (0, Sr.jsx)(wR, {
-                shopInfo: dr.shopInfo,
-                selectedCategoryKey: qr,
-                selectCategory: Mr,
-                buy: Ir,
-                canAfford: ur,
-                currencyAmounts: dr.currencyAmounts
+              canAfford: Wf,
+              message: Ef.onBoughtInfo
+            }), Hf && tf && (0, zf.jsxs)(zf.Fragment, {
+              children: [et, (0, zf.jsx)(Aa, {
+                shopInfo: Ef.shopInfo,
+                selectedCategoryKey: xf,
+                selectCategory: Gf,
+                buy: vf,
+                canAfford: Wf,
+                currencyAmounts: Ef.currencyAmounts
               })]
-            }), null === yr && !ir && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [oW, (0, Sr.jsx)("div", {
+            }), null === Ff && !Hf && (0, zf.jsxs)(zf.Fragment, {
+              children: [et, (0, zf.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, Sr.jsx)("div", {
+                children: (0, zf.jsx)("div", {
                   className: "ShopItemsInner",
-                  children: WW()
+                  children: bt()
                 })
               })]
             })]
@@ -8617,272 +8617,272 @@ export const modules = {
       })
     }));
 
-    function Fg(rr) {
+    function ld(ff) {
       let {
-        item: Wr,
-        cost: or,
-        currencyAmounts: mr
-      } = rr;
-      const xr = !isNaN(or) && 0 !== or && (0, YZ.i)(mr, Wr.currency);
-      let Vr = null;
-      return Wr.buyButtonText ? Vr = Wr.buyButtonText : xr ? (Vr = or, Wr.sell && (Vr = -1 * or), Vr = Vr.toString()) : 0 === or ? Vr = "Free" : Wr.isRewardedAd && (Vr = "Watch ad"), (0, xm.E)(Vr) || " " === Vr ? null : (0, Sr.jsxs)("div", {
+        item: tf,
+        cost: If,
+        currencyAmounts: bf
+      } = ff;
+      const ef = !isNaN(If) && 0 !== If && (0, pn.i)(bf, tf.currency);
+      let Lf = null;
+      return tf.buyButtonText ? Lf = tf.buyButtonText : ef ? (Lf = If, tf.sell && (Lf = -1 * If), Lf = Lf.toString()) : 0 === If ? Lf = "Free" : tf.isRewardedAd && (Lf = "Watch ad"), (0, Lb.D)(Lf) || " " === Lf ? null : (0, zf.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [xr && (0, Sr.jsx)("div", {
+        children: [ef && (0, zf.jsx)("div", {
           style: {
-            color: mr[Wr.currency].iconColour
+            color: bf[tf.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, Sr.jsx)(QR, {
-            iconName: mr[Wr.currency].icon
+          children: (0, zf.jsx)(ka, {
+            iconName: bf[tf.currency].icon
           })
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, Sr.jsx)(vZ.d, {
-            text: Vr
+          children: (0, zf.jsx)(Gn.d, {
+            text: Lf
           })
         })]
       })
     }
 
-    function ag(rr) {
+    function Bd(ff) {
       let {
-        item: Wr,
-        currInput: or,
-        updateInput: xr,
-        onSubmit: Vr
-      } = rr;
+        item: tf,
+        currInput: If,
+        updateInput: ef,
+        onSubmit: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, Rr.v)(), dr = (0, mr.useRef)(null);
-      if ((0, mr.useEffect)((() => {
-          const rr = dr.current;
-          rr && rr.value !== or && document.activeElement !== rr && (rr.value = null !== or && void 0 !== or ? or : "")
-        }), [or]), !Wr.userInput) return null;
-      let gr = Wr.userInput;
-      if (lr.featureFlags.sanitizeShopInput && "text" === Wr.userInput.type && (gr = {
+        t: nf
+      } = (0, af.B)(), Ef = (0, bf.useRef)(null);
+      if ((0, bf.useEffect)((() => {
+          const ff = Ef.current;
+          ff && ff.value !== If && document.activeElement !== ff && (ff.value = null !== If && void 0 !== If ? If : "")
+        }), [If]), !tf.userInput) return null;
+      let df = tf.userInput;
+      if (Of.featureFlags.sanitizeShopInput && "text" === tf.userInput.type && (df = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === gr.type || "number" === gr.type) {
-        var Xr, nr;
-        console.assert(void 0 !== or, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Wr)}`);
-        const rr = "text" === gr.type && gr.wordCharsOnly;
-        return (0, Sr.jsx)("div", {
+        }), "text" === df.type || "number" === df.type) {
+        var sf, Df;
+        console.assert(void 0 !== If, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(tf)}`);
+        const ff = "text" === df.type && df.wordCharsOnly;
+        return (0, zf.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, Sr.jsx)(Cr.e, {
+          children: (0, zf.jsx)(Bf.d, {
             className: "ShopItemUserInputText",
-            placeholderText: Zr(gr.placeholderText),
-            defaultValue: or,
-            domRef: dr,
-            onValueChange: (Wr, or) => {
-              !0 === rr && (Wr = (0, nV.S)(Wr)), dr.current.value = Wr, xr(Wr)
+            placeholderText: nf(df.placeholderText),
+            defaultValue: If,
+            domRef: Ef,
+            onValueChange: (tf, If) => {
+              !0 === ff && (tf = (0, sL.S)(tf)), Ef.current.value = tf, ef(tf)
             },
-            onEnter: Vr,
-            type: gr.type
-          }, (null !== (Xr = gr.initialValue) && void 0 !== Xr ? Xr : "") + (null !== (nr = gr.placeholderText) && void 0 !== nr ? nr : ""))
+            onEnter: Lf,
+            type: df.type
+          }, (null !== (sf = df.initialValue) && void 0 !== sf ? sf : "") + (null !== (Df = df.placeholderText) && void 0 !== Df ? Df : ""))
         })
       }
-      if ("dropdown" === gr.type) {
-        console.assert(void 0 !== or, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Wr)}`);
-        const rr = gr.autoSubmit;
-        return (0, Sr.jsx)("div", {
+      if ("dropdown" === df.type) {
+        console.assert(void 0 !== If, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(tf)}`);
+        const ff = df.autoSubmit;
+        return (0, zf.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, Sr.jsx)(Lo.e, {
+          children: (0, zf.jsx)(OI.d, {
             revealOnOpen: !0,
-            options: gr.dropdownOptions.map((rr => (0, hZ.c)(rr))),
-            value: or,
-            onChange: Wr => {
+            options: df.dropdownOptions.map((ff => (0, Rn.e)(ff))),
+            value: If,
+            onChange: tf => {
               let {
-                value: or
-              } = Wr;
-              xr(or), rr && Vr(or)
+                value: If
+              } = tf;
+              ef(If), ff && Lf(If)
             }
           })
         })
       }
-      return "player" === gr.type ? (0, Sr.jsx)(Cg, {
-        userInput: gr,
-        currInput: or,
-        updateInput: xr
-      }) : "color" === gr.type ? (0, Sr.jsx)("div", {
+      return "player" === df.type ? (0, zf.jsx)(Qd, {
+        userInput: df,
+        currInput: If,
+        updateInput: ef
+      }) : "color" === df.type ? (0, zf.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, Sr.jsx)("input", {
+        children: (0, zf.jsx)("input", {
           type: "color",
-          value: or,
-          onChange: rr => {
-            xr(rr.target.value)
+          value: If,
+          onChange: ff => {
+            ef(ff.target.value)
           }
         })
       }) : null
     }
 
-    function Cg(rr) {
+    function Qd(ff) {
       let {
-        userInput: Wr,
-        currInput: or,
-        updateInput: mr
-      } = rr;
-      const xr = (0, Fo.j)("players"),
-        Vr = (0, Fo.j)("hiddenPlayerNames"),
-        Zr = (0, hZ.d)(xr.ids, xr.localId, Wr);
-      return (0, Sr.jsx)("div", {
+        userInput: tf,
+        currInput: If,
+        updateInput: bf
+      } = ff;
+      const ef = (0, KI.i)("players"),
+        Lf = (0, KI.i)("hiddenPlayerNames"),
+        nf = (0, Rn.f)(ef.ids, ef.localId, tf);
+      return (0, zf.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, Sr.jsx)(Lo.e, {
+        children: (0, zf.jsx)(OI.d, {
           revealOnOpen: !0,
-          options: Zr.map((rr => {
+          options: nf.map((ff => {
             const {
-              name: Wr
-            } = xr.byId[rr];
+              name: tf
+            } = ef.byId[ff];
             return {
-              value: rr,
-              label: null === Wr ? "" : (0, JZ.e)(Wr, Vr)
+              value: ff,
+              label: null === tf ? "" : (0, xn.f)(tf, Lf)
             }
           })),
-          value: or,
-          onChange: rr => {
+          value: If,
+          onChange: ff => {
             let {
-              value: Wr
-            } = rr;
-            mr(Wr)
+              value: tf
+            } = ff;
+            bf(tf)
           }
         })
       })
     }
 
-    function Ag(rr) {
+    function Yd(ff) {
       let {
-        ids: Wr
-      } = rr;
-      return Wr
+        ids: tf
+      } = ff;
+      return tf
     }
 
-    function fg(rr) {
+    function Ad(ff) {
       let {
-        localId: Wr
-      } = rr;
-      return Wr
+        localId: tf
+      } = ff;
+      return tf
     }
-    var wg = or(1920);
-    const Og = (0, or(1686).g)((rr => rr.PadLobbyShortcuts)),
-      kg = (0, mr.lazy)((() => Promise.resolve().then((() => or(6467))).then((rr => rr.inGameUiLoaded().then((() => ({
-        default: rr.Lobbyleaderboard
+    var Sd = If(1975);
+    const Vd = (0, If(1720).g)((ff => ff.PadLobbyShortcuts)),
+      jd = (0, bf.lazy)((() => Promise.resolve().then((() => If(6483))).then((ff => ff.inGameUiLoaded().then((() => ({
+        default: ff.Lobbyleaderboard
       }))))))),
-      hg = (0, mr.lazy)((() => Promise.all([or.e(291), or.e(317)]).then((() => or(42463))).then((rr => ({
-        default: rr.LobbyManageView
+      Rd = (0, bf.lazy)((() => Promise.all([If.e(291), If.e(317)]).then((() => If(42432))).then((ff => ({
+        default: ff.LobbyManageView
       })))));
 
-    function cg(rr) {
+    function Pd(ff) {
       let {
-        show: Wr
-      } = rr;
-      return Wr ? (0, Sr.jsx)(bg, {}) : null
+        show: tf
+      } = ff;
+      return tf ? (0, zf.jsx)(yd, {}) : null
     }
 
-    function bg() {
-      const rr = (0, uZ.e)();
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [(0, Sr.jsx)(Og, {}), (0, Sr.jsxs)(mr.Suspense, {
-          fallback: (0, Sr.jsx)("div", {
+    function yd() {
+      const ff = (0, qn.c)();
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [(0, zf.jsx)(Vd, {}), (0, zf.jsxs)(bf.Suspense, {
+          fallback: (0, zf.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, Sr.jsx)(Ar.d, {})
+            children: (0, zf.jsx)(Qf.d, {})
           }),
-          children: [rr && (0, Sr.jsx)(hg, {
-            leaderboard: (0, Sr.jsx)(kg, {})
-          }), !rr && (0, Sr.jsx)(kg, {})]
+          children: [ff && (0, zf.jsx)(Rd, {
+            leaderboard: (0, zf.jsx)(jd, {})
+          }), !ff && (0, zf.jsx)(jd, {})]
         })]
       })
     }
-    or(4321);
-    var Gg = or(1854),
-      tg = or(3863),
-      eg = or(4355),
-      Ig = or(1737),
-      vg = or(4447),
-      Mg = or(4358),
-      Jg = or(4627),
-      qg = or(2977),
-      Hg = or(4767),
-      ug = or(2968),
-      Tg = or(6475),
-      Yg = or(881),
-      sg = or(2755);
-    const yg = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
-    var ig = or(2873),
-      Pg = or(4755),
-      jg = or(4779),
-      rX = or(4730),
-      WX = or(1862),
-      oX = or(5911),
-      mX = or(5435),
-      xX = or(5102);
+    If(4318);
+    var md = If(1894),
+      hd = If(3889),
+      vd = If(4339),
+      Nd = If(1773),
+      Gd = If(4429),
+      Zd = If(4348),
+      xd = If(4582),
+      Md = If(3039),
+      Wd = If(4728),
+      qd = If(3031),
+      gd = If(6490),
+      pd = If(912),
+      Fd = If(2838);
+    const Hd = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var fc = If(2945),
+      tc = If(4716),
+      Ic = If(4741),
+      bc = If(4694),
+      ec = If(1912),
+      Lc = If(5907),
+      nc = If(5395),
+      Ec = If(5072);
 
-    function VX(rr) {
+    function ac(ff) {
       let {
-        wearer: Wr
-      } = rr;
-      return (0, Sr.jsx)(xX.d, {
+        wearer: tf
+      } = ff;
+      return (0, zf.jsx)(Ec.e, {
         className: "HyperRankShowcase",
-        wearer: Wr,
+        wearer: tf,
         active: !0,
         glow: !1,
         turnable: !0
       })
     }
-    var ZX = or(4706),
-      dX = or(2902);
-    const RX = or.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    var dc = If(4671),
+      cc = If(2970);
+    const sc = If.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function gX() {
-      (0, dX.h)(RX, {
+    function Dc() {
+      (0, cc.e)(sc, {
         lowPriority: !1
       })
     }
 
-    function XX() {
+    function zc() {
       const {
-        t: rr
-      } = (0, Rr.v)(), [Wr, or] = (0, mr.useState)("starting"), xr = (0, mr.useRef)(null), Vr = (0, Go.d)(), Zr = (0, mr.useRef)(null), gr = (0, mr.useCallback)((() => {
-        const rr = xr.current;
-        null !== rr.error && rr.load();
-        const Wr = rr.play();
-        Zr.current = Wr, Wr.catch((rr => {
-          (0, oX.e)("Failed to play Super Rank video", rr), Vr.current && Zr.current === Wr && or("failed")
+        t: ff
+      } = (0, af.B)(), [tf, If] = (0, bf.useState)("starting"), ef = (0, bf.useRef)(null), Lf = (0, yI.b)(), nf = (0, bf.useRef)(null), df = (0, bf.useCallback)((() => {
+        const ff = ef.current;
+        null !== ff.error && ff.load();
+        const tf = ff.play();
+        nf.current = tf, tf.catch((ff => {
+          (0, Lc.c)("Failed to play Super Rank video", ff), Lf.current && nf.current === tf && If("failed")
         }))
-      }), [Vr]);
-      return (0, mr.useEffect)((() => {
-        const rr = xr.current;
-        let Wr;
+      }), [Lf]);
+      return (0, bf.useEffect)((() => {
+        const ff = ef.current;
+        let tf;
 
-        function or() {
-          clearTimeout(Wr), Wr = setTimeout(gr, 3e3)
+        function If() {
+          clearTimeout(tf), tf = setTimeout(df, 3e3)
         }
-        return gr(), rr.addEventListener("ended", or), () => {
-          clearTimeout(Wr), rr.removeEventListener("ended", or)
+        return df(), ff.addEventListener("ended", If), () => {
+          clearTimeout(tf), ff.removeEventListener("ended", If)
         }
-      }), [gr]), (0, Sr.jsxs)("div", {
+      }), [df]), (0, zf.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, Sr.jsx)("video", {
-          ref: xr,
-          src: `${oo.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: RX,
+        children: [(0, zf.jsx)("video", {
+          ref: ef,
+          src: `${LI.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: sc,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === Wr,
+          controls: "playing" === tf,
           onPlaying: () => {
-            or("playing")
+            If("playing")
           },
           onError: () => {
-            or("failed")
+            If("failed")
           }
-        }), ("failed" === Wr || "loading" === Wr) && (0, Sr.jsx)("div", {
+        }), ("failed" === tf || "loading" === tf) && (0, zf.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, Sr.jsx)(Xr.e, {
-            ariaLabel: rr("general:play"),
-            loading: "loading" === Wr,
+          children: (0, zf.jsx)(sf.i, {
+            ariaLabel: ff("general:play"),
+            loading: "loading" === tf,
             onClick: () => {
-              or("loading"), gr()
+              If("loading"), df()
             },
             touchPressOn: "pointerup",
-            children: (0, Sr.jsx)(dr.e, {
+            children: (0, zf.jsx)(Ef.b, {
               name: "play"
             })
           })
@@ -8890,271 +8890,271 @@ export const modules = {
       })
     }
 
-    function nX(rr) {
+    function uc(ff) {
       let {
-        tierId: Wr,
-        wearer: or,
-        onBack: mr,
-        cta: xr,
-        recipient: Vr,
-        afterCta: dr
-      } = rr;
+        tierId: tf,
+        wearer: If,
+        onBack: bf,
+        cta: ef,
+        recipient: Lf,
+        afterCta: Ef
+      } = ff;
       const {
-        t: gr
-      } = (0, Rr.v)(), nr = "hyper" === (0, sr.q)(Wr).look;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: nr
+        t: df
+      } = (0, af.B)(), Df = "hyper" === (0, pf.r)(tf).look;
+      return (0, zf.jsxs)("div", {
+        className: nf()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: Df
         }),
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, Sr.jsx)(Xr.b, {
+          children: [(0, zf.jsx)(sf.e, {
             className: "StoreDetailBackButton",
-            onClick: mr,
+            onClick: bf,
             padBack: !0,
             showPress: !0,
-            children: gr("general:back")
-          }), (0, Sr.jsx)("div", {
+            children: df("general:back")
+          }), (0, zf.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, Sr.jsx)(sr.i, {
-              tierId: Wr
+            children: (0, zf.jsx)(pf.g, {
+              tierId: tf
             })
-          }), Vr]
-        }), (0, Sr.jsxs)("div", {
+          }), Lf]
+        }), (0, zf.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [nr && (0, Sr.jsx)(VX, {
-            wearer: or
-          }), !nr && (0, Sr.jsx)(XX, {}), (0, Sr.jsxs)("div", {
+          children: [Df && (0, zf.jsx)(ac, {
+            wearer: If
+          }), !Df && (0, zf.jsx)(zc, {}), (0, zf.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [nr && (0, Sr.jsx)(ZX.e, {}), !nr && (0, Sr.jsx)("div", {
+            children: [Df && (0, zf.jsx)(dc.e, {}), !Df && (0, zf.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, Sr.jsx)(mX.e, {
-                tierId: Wr
+              children: (0, zf.jsx)(nc.d, {
+                tierId: tf
               })
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "StoreTileActions",
-              children: [xr, dr]
+              children: [ef, Ef]
             })]
           })]
         })]
       })
     }
-    const SX = (0, mr.createContext)(!1);
+    const Xc = (0, bf.createContext)(!1);
 
-    function EX() {
+    function oc() {
       const {
-        t: rr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("ul", {
+        t: ff
+      } = (0, af.B)();
+      return (0, zf.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, Sr.jsxs)("li", {
-          children: [(0, Sr.jsx)(dr.e, {
+        children: [(0, zf.jsxs)("li", {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "check"
-          }), (0, Sr.jsx)(rX.g, {
-            text: rr("store:colourfulNames")
+          }), (0, zf.jsx)(bc.g, {
+            text: ff("store:colourfulNames")
           })]
-        }), (0, Sr.jsxs)("li", {
-          children: [(0, Sr.jsx)(dr.e, {
+        }), (0, zf.jsxs)("li", {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "check"
-          }), rr("store:perkCapes")]
-        }), (0, Sr.jsxs)("li", {
-          children: [(0, Sr.jsx)(dr.e, {
+          }), ff("store:perkCapes")]
+        }), (0, zf.jsxs)("li", {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "check"
-          }), rr("store:perkNoAdverts")]
-        }), (0, Sr.jsxs)("li", {
-          children: [(0, Sr.jsx)(dr.e, {
+          }), ff("store:perkNoAdverts")]
+        }), (0, zf.jsxs)("li", {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "check"
-          }), rr("store:perkFriends", {
-            count: (0, Pr.b)(["super"])
+          }), ff("store:perkFriends", {
+            count: (0, ft.b)(["super"])
           })]
         })]
       })
     }
 
-    function BX(rr, Wr) {
-      return 1 === Wr ? rr("store:oneDayLeft") : rr("store:daysLeft", {
-        days: Wr
+    function Cc(ff, tf) {
+      return 1 === tf ? ff("store:oneDayLeft") : ff("store:daysLeft", {
+        days: tf
       })
     }
 
-    function NX(rr) {
+    function wc(ff) {
       let {
-        daysLeft: Wr,
-        totalDays: or,
-        urgent: mr
-      } = rr;
+        daysLeft: tf,
+        totalDays: If,
+        urgent: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = or > 0 ? Math.min(1, Math.max(.03, Wr / or)) : 1;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: mr
+        t: ef
+      } = (0, af.B)(), Lf = If > 0 ? Math.min(1, Math.max(.03, tf / If)) : 1;
+      return (0, zf.jsxs)("div", {
+        className: nf()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: bf
         }),
-        children: [(0, Sr.jsx)("span", {
+        children: [(0, zf.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: BX(xr, Wr)
-        }), (0, Sr.jsx)("div", {
+          children: Cc(ef, tf)
+        }), (0, zf.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, Sr.jsx)("i", {
+          children: (0, zf.jsx)("i", {
             style: {
-              width: 100 * Vr + "%"
+              width: 100 * Lf + "%"
             }
           })
         })]
       })
     }
 
-    function UX(rr) {
-      var Wr;
+    function Uc(ff) {
+      var tf;
       let {
-        state: or,
-        urgent: xr,
-        daysLeft: Vr,
-        totalDays: dr,
-        recipientHasSuperRank: gr,
-        busy: Xr,
-        highlight: nr,
-        onOpen: Er,
-        onAct: Br,
-        onNeedRecipient: Nr,
-        wearer: Ur,
-        live: zr,
-        portrait: Dr
-      } = rr;
+        state: If,
+        urgent: ef,
+        daysLeft: Lf,
+        totalDays: Ef,
+        recipientHasSuperRank: df,
+        busy: sf,
+        highlight: Df,
+        onOpen: uf,
+        onAct: Xf,
+        onNeedRecipient: of,
+        wearer: Cf,
+        live: wf,
+        portrait: Uf
+      } = ff;
       const {
-        t: pr
-      } = (0, Rr.v)(), Kr = Date.now(), Lr = (0, sr.w)(Kr), Qr = "hyper" === Lr.look, Fr = Qr ? void 0 : gX, ar = (0, rX.o)(or), Cr = (0, sr.y)(Kr), {
-        days: Ar
-      } = Cr.product, fr = pr("store:recipientHasSuperRank", {
-        giftDays: Ar
-      }), wr = null === (Wr = HW("subscribed" === or)) || void 0 === Wr ? void 0 : Wr.text, Or = Qr && !ar && "subscribed" !== or && "pending" !== or && (0, NW.subscriptionsSold)() && !(0, lr.isMobileApp)(), [kr, hr] = (0, mr.useState)(!0), cr = (0, mr.useContext)(SX);
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: ar,
-          StoreSuperRankTileUrgent: "recharge" === or && xr,
-          StoreSuperRankTileWithChip: gr,
-          StoreSuperRankTileGiftReady: "gift" === or,
-          StoreHyperRankTile: Qr
+        t: Jf
+      } = (0, af.B)(), rf = Date.now(), Tf = (0, pf.v)(rf), kf = "hyper" === Tf.look, Kf = kf ? void 0 : Dc, lf = (0, bc.o)(If), Bf = (0, pf.x)(rf), {
+        days: Qf
+      } = Bf.product, Yf = Jf("store:recipientHasSuperRank", {
+        giftDays: Qf
+      }), Af = null === (tf = Wt("subscribed" === If)) || void 0 === tf ? void 0 : tf.text, Sf = kf && !lf && "subscribed" !== If && "pending" !== If && (0, wt.subscriptionsSold)() && !(0, Of.isMobileApp)(), [Vf, jf] = (0, bf.useState)(!0), Rf = (0, bf.useContext)(Xc);
+      return (0, zf.jsxs)("div", {
+        className: nf()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: lf,
+          StoreSuperRankTileUrgent: "recharge" === If && ef,
+          StoreSuperRankTileWithChip: df,
+          StoreSuperRankTileGiftReady: "gift" === If,
+          StoreHyperRankTile: kf
         }),
-        ...(0, rX.n)(pr(Lr.nameKey)),
+        ...(0, bc.n)(Jf(Tf.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: Fr,
-        onFocus: Fr,
-        onClick: Er,
-        children: [Qr && (0, Sr.jsx)(xX.d, {
+        onPointerEnter: Kf,
+        onFocus: Kf,
+        onClick: uf,
+        children: [kf && (0, zf.jsx)(Ec.e, {
           className: "StoreHyperRankTileStage",
-          wearer: Ur,
-          active: zr && !cr,
+          wearer: Cf,
+          active: wf && !Rf,
           turnable: !0
-        }), !Qr && (0, Sr.jsx)("div", {
+        }), !kf && (0, zf.jsx)("div", {
           className: "StoreSuperRankArt",
           style: {
-            backgroundImage: `url(${Lr.artUrl})`
+            backgroundImage: `url(${Tf.artUrl})`
           }
-        }), ar && (0, Sr.jsx)("div", {
+        }), lf && (0, zf.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "StoreTileContent",
-          children: [gr && (0, Sr.jsx)("span", {
+          children: [df && (0, zf.jsx)("span", {
             className: "StoreChip StoreChipGift",
-            title: fr,
-            children: fr
-          }), (0, Sr.jsx)("div", {
+            title: Yf,
+            children: Yf
+          }), (0, zf.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, Sr.jsx)(sr.i, {
-              tierId: (0, yr.g)(Kr).id
+            children: (0, zf.jsx)(pf.g, {
+              tierId: (0, Ff.k)(rf).id
             })
-          }), ar && (0, Sr.jsx)("div", {
+          }), lf && (0, zf.jsx)("div", {
             className: "StoreTilePitch",
-            children: pr("store:giftPitch", {
-              days: Ar
+            children: Jf("store:giftPitch", {
+              days: Qf
             })
-          }), "recharge" === or && (0, Sr.jsx)(NX, {
-            daysLeft: Vr,
-            totalDays: dr,
-            urgent: xr
-          }), wr && (0, Sr.jsx)("div", {
+          }), "recharge" === If && (0, zf.jsx)(wc, {
+            daysLeft: Lf,
+            totalDays: Ef,
+            urgent: ef
+          }), Af && (0, zf.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, Sr.jsx)("span", {
+            children: (0, zf.jsx)("span", {
               className: "StoreSuperRankDaysLeft",
-              children: wr
+              children: Af
             })
-          }), Qr && (0, Sr.jsx)(ZX.h, {
-            portrait: Dr
-          }), !Qr && (0, Sr.jsx)(EX, {}), (0, Sr.jsxs)("div", {
+          }), kf && (0, zf.jsx)(dc.g, {
+            portrait: Uf
+          }), !kf && (0, zf.jsx)(oc, {}), (0, zf.jsxs)("div", {
             className: "StoreTileActions",
-            children: [Or && (0, Sr.jsx)(TW.b, {
-              onOfferedChange: hr
-            }), (0, WX.h)(Cr.product.tierId, Kr) && (0, Sr.jsx)(rX.j, {
-              state: or,
+            children: [Sf && (0, zf.jsx)(gt.c, {
+              onOfferedChange: jf
+            }), (0, ec.f)(Bf.product.tierId, rf) && (0, zf.jsx)(bc.j, {
+              state: If,
               item: "superRank",
-              price: Cr.price,
-              busy: Xr,
-              highlight: nr,
-              quiet: Or && kr,
-              onAct: Br,
-              onNeedRecipient: Nr
-            }), "needsRecipient" === or && (0, Sr.jsx)("span", {
+              price: Bf.price,
+              busy: sf,
+              highlight: Df,
+              quiet: Sf && Vf,
+              onAct: Xf,
+              onNeedRecipient: of
+            }), "needsRecipient" === If && (0, zf.jsx)("span", {
               className: "StoreTileNote StoreTileNoteGift",
-              children: pr("store:pickRecipientFirst")
-            }), "recharge" === or && xr && (0, Sr.jsx)("span", {
+              children: Jf("store:pickRecipientFirst")
+            }), "recharge" === If && ef && (0, zf.jsx)("span", {
               className: "StoreTileNote StoreSuperRankEnding",
-              children: 1 === Vr ? pr("store:endsInOneDay") : pr("store:endsInDays", {
-                days: Vr
+              children: 1 === Lf ? Jf("store:endsInOneDay") : Jf("store:endsInDays", {
+                days: Lf
               })
             })]
           })]
         })]
       })
     }
-    var zX = or(1850),
-      DX = or(1753),
-      pX = or(4673);
+    var Jc = If(1885),
+      rc = If(1784),
+      Tc = If(4633);
 
-    function KX() {
-      return (0, Sr.jsx)("span", {
+    function Oc() {
+      return (0, zf.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
-    var LX = or(1749),
-      lX = or(1856),
-      QX = or(37476),
-      FX = or(4475);
+    var kc = If(1782),
+      Kc = If(1903),
+      lc = If(37459),
+      Bc = If(4458);
 
-    function aX(rr) {
+    function Qc(ff) {
       let {
-        character: Wr,
-        drawn: or,
-        onDrawn: xr
-      } = rr;
-      const Vr = (0, mr.useRef)(null);
-      if ((0, mr.useContext)(SX)) return null;
-      const dr = (0, QX.b)(Wr);
-      return (0, Sr.jsx)("div", {
-        className: Zr()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: or
+        character: tf,
+        drawn: If,
+        onDrawn: ef
+      } = ff;
+      const Lf = (0, bf.useRef)(null);
+      if ((0, bf.useContext)(Xc)) return null;
+      const Ef = (0, lc.b)(tf);
+      return (0, zf.jsx)("div", {
+        className: nf()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: If
         }),
-        children: (0, Sr.jsx)(mr.Suspense, {
+        children: (0, zf.jsx)(bf.Suspense, {
           fallback: null,
-          children: (0, Sr.jsx)(FX.b, {
-            ref: Vr,
+          children: (0, zf.jsx)(Bc.e, {
+            ref: Lf,
             framing: "store",
-            turntableFromYaw: or ? dr.yaw : null,
+            turntableFromYaw: If ? Ef.yaw : null,
             onReady: () => {
-              var rr, or;
-              null === (rr = Vr.current) || void 0 === rr || rr.setOrbit(dr), null === (or = Vr.current) || void 0 === or || or.setAllCosmetics(lX.b[Wr].cosmetics)
+              var ff, If;
+              null === (ff = Lf.current) || void 0 === ff || ff.setOrbit(Ef), null === (If = Lf.current) || void 0 === If || If.setAllCosmetics(Kc.b[tf].cosmetics)
             },
-            onDrawn: xr
+            onDrawn: ef
           })
         })
       })
     }
-    var CX = or(4542),
-      AX = or(4551),
-      fX = or(4559),
-      wX = or(4692);
-    const OX = {
+    var Yc = If(4508),
+      Ac = If(4511),
+      Sc = If(4517),
+      Vc = If(4657);
+    const jc = {
         common: "StoreCharacterCardCommon",
         uncommon: "StoreCharacterCardUncommon",
         rare: "StoreCharacterCardRare",
@@ -9163,309 +9163,309 @@ export const modules = {
         mythic: "StoreCharacterCardMythic",
         ultra: "StoreCharacterCardUltra"
       },
-      kX = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
+      Rc = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
 
-    function hX(rr) {
-      var Wr;
+    function Pc(ff) {
+      var tf;
       let {
-        tile: or,
-        seasonPass: xr,
-        canGoLive: Vr,
-        live: gr,
-        busy: Xr,
-        highlight: nr,
-        onLiveStart: Er,
-        onLiveEnd: Br,
-        onOpen: Nr,
-        onAct: Ur,
-        onNeedRecipient: zr
-      } = rr;
+        tile: If,
+        seasonPass: ef,
+        canGoLive: Lf,
+        live: df,
+        busy: sf,
+        highlight: Df,
+        onLiveStart: uf,
+        onLiveEnd: Xf,
+        onOpen: of,
+        onAct: Cf,
+        onNeedRecipient: wf
+      } = ff;
       const {
-        t: Dr
-      } = (0, Rr.v)(), {
-        pack: pr,
-        state: Kr
-      } = or, Lr = Gg.d[pr], lr = (0, Gg.h)(pr), Qr = (0, ig.m)(pr), Fr = vg.i[Qr], ar = kX.has(Qr), {
-        tier: Cr
-      } = Lr, Ar = (0, fX.h)(pr), fr = "legendary" === Cr || "mythic" === Cr || "ultra" === Cr, wr = (0, mr.useRef)(null);
-      (0, LX.e)(wr, "epic" === Cr || fr || ar);
-      const [Or, kr] = (0, mr.useState)(!1);
-      return !gr && Or && kr(!1), (0, Sr.jsxs)("div", {
-        ref: wr,
-        className: Zr()("StoreCharacterCard", OX[Cr], {
-          StoreCharacterCardOwned: "owned" === Kr || "recipientOwns" === Kr,
-          StoreCharacterCardGift: (0, rX.o)(Kr),
-          StoreCharacterCardItem: void 0 === lr
+        t: Uf
+      } = (0, af.B)(), {
+        pack: Jf,
+        state: rf
+      } = If, Tf = md.c[Jf], Of = (0, md.f)(Jf), kf = (0, fc.q)(Jf), Kf = Gd.j[kf], lf = Rc.has(kf), {
+        tier: Bf
+      } = Tf, Qf = (0, Sc.e)(Jf), Yf = "legendary" === Bf || "mythic" === Bf || "ultra" === Bf, Af = (0, bf.useRef)(null);
+      (0, kc.b)(Af, "epic" === Bf || Yf || lf);
+      const [Sf, Vf] = (0, bf.useState)(!1);
+      return !df && Sf && Vf(!1), (0, zf.jsxs)("div", {
+        ref: Af,
+        className: nf()("StoreCharacterCard", jc[Bf], {
+          StoreCharacterCardOwned: "owned" === rf || "recipientOwns" === rf,
+          StoreCharacterCardGift: (0, bc.o)(rf),
+          StoreCharacterCardItem: void 0 === Of
         }),
-        onPointerMove: rr => {
-          "mouse" !== rr.pointerType || 0 === rr.movementX && 0 === rr.movementY || !Vr || gr || void 0 === lr || Er()
+        onPointerMove: ff => {
+          "mouse" !== ff.pointerType || 0 === ff.movementX && 0 === ff.movementY || !Lf || df || void 0 === Of || uf()
         },
-        onPointerLeave: Br,
-        children: [(0, Sr.jsx)("div", {
+        onPointerLeave: Xf,
+        children: [(0, zf.jsx)("div", {
           className: "StoreCharacterBackdrop",
-          children: Fr && (0, Sr.jsx)(Fr, {
+          children: Kf && (0, zf.jsx)(Kf, {
             simple: !0
           })
-        }), fr && (0, Sr.jsx)("div", {
+        }), Yf && (0, zf.jsx)("div", {
           className: "StoreCharacterRays"
-        }), (0, Sr.jsxs)(vr.LinkPreserveSearch, {
+        }), (0, zf.jsxs)(Nf.LinkPreserveSearch, {
           className: "StoreCharacterLink",
-          to: (0, zX.f)({
+          to: (0, Jc.f)({
             kind: "pack",
-            pack: pr
+            pack: Jf
           }, Date.now()),
-          "data-store-item": pr,
-          onClick: rr => {
-            (0, DX.e)(rr) && (rr.preventDefault(), Nr())
+          "data-store-item": Jf,
+          onClick: ff => {
+            (0, rc.d)(ff) && (ff.preventDefault(), of())
           },
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "StoreCharacterStage",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "StoreCharacterHalo"
-            }), (0, Sr.jsx)("div", {
-              className: Zr()("StoreCharacterFigure", {
-                StoreCharacterFigureCovered: Or
+            }), (0, zf.jsx)("div", {
+              className: nf()("StoreCharacterFigure", {
+                StoreCharacterFigureCovered: Sf
               }),
               style: {
-                backgroundImage: `url(${(0,ig.q)(pr)})`
+                backgroundImage: `url(${(0,fc.z)(Jf)})`
               }
-            }), gr && void 0 !== lr && (0, Sr.jsx)(aX, {
-              character: lr,
-              drawn: Or,
+            }), df && void 0 !== Of && (0, zf.jsx)(Qc, {
+              character: Of,
+              drawn: Sf,
               onDrawn: () => {
-                kr(!0)
+                Vf(!0)
               }
             })]
-          }), (0, Sr.jsx)("div", {
+          }), (0, zf.jsx)("div", {
             className: "StoreCharacterName",
-            children: null !== (Wr = Lr.displayName) && void 0 !== Wr ? Wr : pr
-          }), (0, Sr.jsxs)("div", {
+            children: null !== (tf = Tf.displayName) && void 0 !== tf ? tf : Jf
+          }), (0, zf.jsxs)("div", {
             className: "StoreCharacterTierLine",
-            children: [(0, Sr.jsx)(CX.e, {
-              tier: Cr
-            }), Ar && (0, Sr.jsxs)("span", {
+            children: [(0, zf.jsx)(Yc.c, {
+              tier: Bf
+            }), Qf && (0, zf.jsxs)("span", {
               className: "StoreTierLabel StoreCharacterAnimated",
-              children: [(0, Sr.jsx)(dr.e, {
+              children: [(0, zf.jsx)(Ef.b, {
                 name: "film"
-              }), Dr("packPerks:badgeAnimated")]
-            }), null !== xr && (0, pX.L)(xr, pr) && (0, Sr.jsx)("span", {
+              }), Uf("packPerks:badgeAnimated")]
+            }), null !== ef && (0, Tc.N)(ef, Jf) && (0, zf.jsx)("span", {
               className: "StoreTierLabel StoreCharacterInSeasonPass",
-              children: Dr("store:inBlockPass", {
-                emoji: xr.emoji
+              children: Uf("store:inBlockPass", {
+                emoji: ef.emoji
               })
             })]
           })]
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "StoreCharacterScrim"
-        }), ar && (0, Sr.jsx)("span", {
+        }), lf && (0, zf.jsx)("span", {
           className: "StoreCharacterNew",
-          children: (0, Sr.jsx)(KX, {})
-        }), (0, Sr.jsx)(AX.e, {
-          pack: pr,
+          children: (0, zf.jsx)(Oc, {})
+        }), (0, zf.jsx)(Ac.c, {
+          pack: Jf,
           iconOnly: !0,
-          className: Zr()({
-            PackAnimatedBadgeBelowOwned: "owned" === Kr
+          className: nf()({
+            PackAnimatedBadgeBelowOwned: "owned" === rf
           })
-        }), "owned" === Kr && (0, Sr.jsx)("span", {
+        }), "owned" === rf && (0, zf.jsx)("span", {
           className: "StoreCharacterOwned",
-          title: Dr("general:owned"),
-          "aria-label": Dr("general:owned"),
-          children: (0, Sr.jsx)(dr.e, {
+          title: Uf("general:owned"),
+          "aria-label": Uf("general:owned"),
+          children: (0, zf.jsx)(Ef.b, {
             name: "check"
           })
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "StoreCharacterPlate",
-          children: (0, Sr.jsx)(rX.j, {
-            state: Kr,
-            item: pr,
-            price: (0, tg.f)(pr),
-            busy: Xr,
-            highlight: nr,
-            onAct: Ur,
-            onNeedRecipient: zr
+          children: (0, zf.jsx)(bc.j, {
+            state: rf,
+            item: Jf,
+            price: (0, hd.d)(Jf),
+            busy: sf,
+            highlight: Df,
+            onAct: Cf,
+            onNeedRecipient: wf
           })
         })]
       })
     }
 
-    function cX(rr) {
+    function yc(ff) {
       let {
-        tiles: Wr,
-        busy: or,
-        highlightItem: xr,
-        onOpen: Vr,
-        onAct: Zr,
-        onNeedRecipient: dr,
-        livePack: Rr,
-        setLivePack: gr
-      } = rr;
-      const [Xr] = (0, mr.useState)(sg.l), nr = (0, wX.e)();
-      return (0, Sr.jsx)("div", {
+        tiles: tf,
+        busy: If,
+        highlightItem: ef,
+        onOpen: Lf,
+        onAct: nf,
+        onNeedRecipient: Ef,
+        livePack: af,
+        setLivePack: df
+      } = ff;
+      const [sf] = (0, bf.useState)(Fd.f), Df = (0, Vc.d)();
+      return (0, zf.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: Wr.map((rr => (0, Sr.jsx)(hX, {
-          tile: rr,
-          seasonPass: nr,
-          canGoLive: !Xr,
-          live: Rr === rr.pack,
-          busy: or,
-          highlight: xr === rr.pack,
+        children: tf.map((ff => (0, zf.jsx)(Pc, {
+          tile: ff,
+          seasonPass: Df,
+          canGoLive: !sf,
+          live: af === ff.pack,
+          busy: If,
+          highlight: ef === ff.pack,
           onLiveStart: () => {
-            gr(rr.pack)
+            df(ff.pack)
           },
           onLiveEnd: () => {
-            gr((Wr => Wr === rr.pack ? null : Wr))
+            df((tf => tf === ff.pack ? null : tf))
           },
           onOpen: () => {
-            Vr(rr.pack)
+            Lf(ff.pack)
           },
           onAct: () => {
-            Zr(rr.pack)
+            nf(ff.pack)
           },
-          onNeedRecipient: dr
-        }, rr.pack)))
+          onNeedRecipient: Ef
+        }, ff.pack)))
       })
     }
-    var bX = or(37489);
+    var mc = If(37479);
 
-    function GX(rr) {
+    function hc(ff) {
       let {
-        title: Wr
-      } = rr;
-      return (0, Sr.jsx)("h2", {
+        title: tf
+      } = ff;
+      return (0, zf.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, Sr.jsx)("span", {
+        children: (0, zf.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: Wr
+          children: tf
         })
       })
     }
 
-    function tX(rr) {
+    function vc(ff) {
       let {
-        mountAtOnce: Wr,
-        children: or
-      } = rr;
-      const xr = (0, mr.useRef)(null),
-        [Vr, Zr] = (0, mr.useState)(Wr),
-        dr = (0, bX.d)();
-      return (0, mr.useLayoutEffect)((() => {
-        const rr = xr.current;
-        rr && rr.getBoundingClientRect().top < rr.parentElement.getBoundingClientRect().bottom && Zr(!0)
-      }), []), Vr || dr ? (0, Sr.jsx)(Sr.Fragment, {
-        children: or
-      }) : (0, Sr.jsx)("div", {
-        ref: xr
+        mountAtOnce: tf,
+        children: If
+      } = ff;
+      const ef = (0, bf.useRef)(null),
+        [Lf, nf] = (0, bf.useState)(tf),
+        Ef = (0, mc.c)();
+      return (0, bf.useLayoutEffect)((() => {
+        const ff = ef.current;
+        ff && ff.getBoundingClientRect().top < ff.parentElement.getBoundingClientRect().bottom && nf(!0)
+      }), []), Lf || Ef ? (0, zf.jsx)(zf.Fragment, {
+        children: If
+      }) : (0, zf.jsx)("div", {
+        ref: ef
       })
     }
 
-    function eX(rr) {
-      const [Wr, or] = (0, mr.useState)(null), [xr, Vr] = (0, mr.useState)(rr.hidden);
-      return xr !== rr.hidden && (Vr(rr.hidden), rr.hidden || or(null)), (0, Sr.jsx)(SX.Provider, {
-        value: rr.hidden,
-        children: (0, Sr.jsx)(IX, {
-          ...rr,
-          livePack: Wr,
-          setLivePack: or
+    function Nc(ff) {
+      const [tf, If] = (0, bf.useState)(null), [ef, Lf] = (0, bf.useState)(ff.hidden);
+      return ef !== ff.hidden && (Lf(ff.hidden), ff.hidden || If(null)), (0, zf.jsx)(Xc.Provider, {
+        value: ff.hidden,
+        children: (0, zf.jsx)(Gc, {
+          ...ff,
+          livePack: tf,
+          setLivePack: If
         })
       })
     }
-    const IX = (0, mr.memo)(vX, ((rr, Wr) => Wr.hidden));
+    const Gc = (0, bf.memo)(Zc, ((ff, tf) => tf.hidden));
 
-    function vX(rr) {
+    function Zc(ff) {
       let {
-        layout: Wr,
-        livePack: or,
-        setLivePack: mr,
-        mountAtOnce: xr,
-        bundleGift: Vr,
-        superRankTotalDays: Zr,
-        busy: dr,
-        highlightItem: gr,
-        onOpen: Xr,
-        onAct: nr,
-        onNeedRecipient: Er,
-        dailyDropTile: Br,
-        dealBanner: Nr,
-        rankWearer: Ur,
-        portrait: zr
-      } = rr;
+        layout: tf,
+        livePack: If,
+        setLivePack: bf,
+        mountAtOnce: ef,
+        bundleGift: Lf,
+        superRankTotalDays: nf,
+        busy: Ef,
+        highlightItem: df,
+        onOpen: sf,
+        onAct: Df,
+        onNeedRecipient: uf,
+        dailyDropTile: Xf,
+        dealBanner: of,
+        rankWearer: Cf,
+        portrait: wf
+      } = ff;
       const {
-        t: Dr
-      } = (0, Rr.v)(), pr = Wr.packs.filter((rr => void 0 === (0, Gg.h)(rr.pack) && !(0, Gg.n)(rr.pack))), Kr = Wr.packs.filter((rr => void 0 !== (0, Gg.h)(rr.pack))), Lr = Wr.packs.filter((rr => (0, Gg.n)(rr.pack))), lr = null === or;
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [(0, Sr.jsx)(eW.e, {
+        t: Uf
+      } = (0, af.B)(), Jf = tf.packs.filter((ff => void 0 === (0, md.f)(ff.pack) && !(0, md.j)(ff.pack))), rf = tf.packs.filter((ff => void 0 !== (0, md.f)(ff.pack))), Tf = tf.packs.filter((ff => (0, md.j)(ff.pack))), Of = null === If;
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [(0, zf.jsx)(Nt.d, {
           className: "StoreSuperGems",
-          gift: Vr,
-          highlightSku: gr,
-          leadingTile: Br,
-          afterLeadingTile: Nr
-        }), null !== Wr.superRank && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)(GX, {
-            title: Dr("store:rank")
-          }), (0, Sr.jsx)(UX, {
-            state: Wr.superRank.state,
-            urgent: Wr.superRank.urgent,
-            daysLeft: Wr.superRankDaysLeft,
-            totalDays: Zr,
-            recipientHasSuperRank: Wr.recipientHasSuperRank,
-            wearer: Ur,
-            live: lr,
-            portrait: zr,
-            busy: dr,
-            highlight: "superRank" === gr,
+          gift: Lf,
+          highlightSku: df,
+          leadingTile: Xf,
+          afterLeadingTile: of
+        }), null !== tf.superRank && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)(hc, {
+            title: Uf("store:rank")
+          }), (0, zf.jsx)(Uc, {
+            state: tf.superRank.state,
+            urgent: tf.superRank.urgent,
+            daysLeft: tf.superRankDaysLeft,
+            totalDays: nf,
+            recipientHasSuperRank: tf.recipientHasSuperRank,
+            wearer: Cf,
+            live: Of,
+            portrait: wf,
+            busy: Ef,
+            highlight: "superRank" === df,
             onOpen: () => {
-              Xr("superRank")
+              sf("superRank")
             },
             onAct: () => {
-              nr("superRank")
+              Df("superRank")
             },
-            onNeedRecipient: Er
+            onNeedRecipient: uf
           })]
-        }), (0, Sr.jsxs)(tX, {
-          mountAtOnce: xr,
-          children: [pr.length > 0 && (0, Sr.jsxs)(Sr.Fragment, {
-            children: [(0, Sr.jsx)(GX, {
-              title: Dr("store:bundles")
-            }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsxs)(vc, {
+          mountAtOnce: ef,
+          children: [Jf.length > 0 && (0, zf.jsxs)(zf.Fragment, {
+            children: [(0, zf.jsx)(hc, {
+              title: Uf("store:bundles")
+            }), (0, zf.jsx)("div", {
               className: "StorePackGrid",
-              children: pr.map((rr => (0, Sr.jsx)(rX.e, {
-                pack: rr.pack,
-                state: rr.state,
-                busy: dr,
+              children: Jf.map((ff => (0, zf.jsx)(bc.c, {
+                pack: ff.pack,
+                state: ff.state,
+                busy: Ef,
                 onOpen: () => {
-                  Xr(rr.pack)
+                  sf(ff.pack)
                 },
                 onAct: () => {
-                  nr(rr.pack)
+                  Df(ff.pack)
                 },
-                onNeedRecipient: Er
-              }, rr.pack)))
+                onNeedRecipient: uf
+              }, ff.pack)))
             })]
-          }), (0, Sr.jsxs)(tX, {
-            mountAtOnce: xr,
-            children: [(0, Sr.jsx)(GX, {
-              title: Dr("store:characters")
-            }), (0, Sr.jsx)(cX, {
-              tiles: Kr,
-              busy: dr,
-              highlightItem: gr,
-              onOpen: Xr,
-              onAct: nr,
-              onNeedRecipient: Er,
-              livePack: or,
-              setLivePack: mr
-            }), Lr.length > 0 && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [(0, Sr.jsx)(GX, {
-                title: Dr("store:premiumItems")
-              }), (0, Sr.jsx)(cX, {
-                tiles: Lr,
-                busy: dr,
-                highlightItem: gr,
-                onOpen: Xr,
-                onAct: nr,
-                onNeedRecipient: Er,
-                livePack: or,
-                setLivePack: mr
+          }), (0, zf.jsxs)(vc, {
+            mountAtOnce: ef,
+            children: [(0, zf.jsx)(hc, {
+              title: Uf("store:characters")
+            }), (0, zf.jsx)(yc, {
+              tiles: rf,
+              busy: Ef,
+              highlightItem: df,
+              onOpen: sf,
+              onAct: Df,
+              onNeedRecipient: uf,
+              livePack: If,
+              setLivePack: bf
+            }), Tf.length > 0 && (0, zf.jsxs)(zf.Fragment, {
+              children: [(0, zf.jsx)(hc, {
+                title: Uf("store:premiumItems")
+              }), (0, zf.jsx)(yc, {
+                tiles: Tf,
+                busy: Ef,
+                highlightItem: df,
+                onOpen: sf,
+                onAct: Df,
+                onNeedRecipient: uf,
+                livePack: If,
+                setLivePack: bf
               })]
             })]
           })]
@@ -9473,444 +9473,444 @@ export const modules = {
       })
     }
 
-    function MX(rr) {
+    function xc(ff) {
       let {
-        giftName: Wr,
-        onChooseRecipient: or
-      } = rr;
+        giftName: tf,
+        onChooseRecipient: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return Wr ? (0, Sr.jsxs)("span", {
+        t: bf
+      } = (0, af.B)();
+      return tf ? (0, zf.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: mr("store:giftFor", {
-          name: Wr
+        title: bf("store:giftFor", {
+          name: tf
         }),
-        children: [qg.c, " ", mr("store:giftFor", {
-          name: Wr
+        children: [Md.b, " ", bf("store:giftFor", {
+          name: tf
         })]
-      }) : (0, Sr.jsxs)("div", {
-        ...(0, Xr.lb)(),
+      }) : (0, zf.jsxs)("div", {
+        ...(0, sf.mb)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: or,
-        children: [qg.c, " ", mr("store:chooseRecipient")]
+        onClick: If,
+        children: [Md.b, " ", bf("store:chooseRecipient")]
       })
     }
 
-    function JX(rr) {
-      return (0, yr.c)(Date.now()) ? (0, Sr.jsx)(HX, {
-        ...rr
-      }) : (0, Sr.jsx)(qX, {
-        ...rr
+    function ic(ff) {
+      return (0, Ff.e)(Date.now()) ? (0, zf.jsx)(Wc, {
+        ...ff
+      }) : (0, zf.jsx)(Mc, {
+        ...ff
       })
     }
 
-    function qX(rr) {
+    function Mc(ff) {
       let {
-        state: Wr,
-        wearer: or,
-        mode: mr,
-        giftName: xr,
-        busy: Vr,
-        highlight: Zr,
-        purchaseError: dr,
-        onBack: gr,
-        onChooseRecipient: Xr,
-        onAct: nr
-      } = rr;
+        state: tf,
+        wearer: If,
+        mode: bf,
+        giftName: ef,
+        busy: Lf,
+        highlight: nf,
+        purchaseError: Ef,
+        onBack: df,
+        onChooseRecipient: sf,
+        onAct: Df
+      } = ff;
       const {
-        t: Er
-      } = (0, Rr.v)(), Br = HW("gift" !== mr);
-      return (0, Sr.jsx)(nX, {
-        tierId: Yr.v.id,
-        wearer: or,
-        onBack: gr,
-        recipient: "gift" === mr && (0, Sr.jsx)(MX, {
-          giftName: xr,
-          onChooseRecipient: Xr
+        t: uf
+      } = (0, af.B)(), Xf = Wt("gift" !== bf);
+      return (0, zf.jsx)(uc, {
+        tierId: gf.p.id,
+        wearer: If,
+        onBack: df,
+        recipient: "gift" === bf && (0, zf.jsx)(xc, {
+          giftName: ef,
+          onChooseRecipient: sf
         }),
-        cta: (0, Sr.jsx)(rX.j, {
-          state: Wr,
+        cta: (0, zf.jsx)(bc.j, {
+          state: tf,
           item: "superRank",
-          price: (0, sr.y)(Date.now()).price,
-          busy: Vr,
-          highlight: Zr,
-          onAct: nr,
-          onNeedRecipient: Xr
+          price: (0, pf.x)(Date.now()).price,
+          busy: Lf,
+          highlight: nf,
+          onAct: Df,
+          onNeedRecipient: sf
         }),
-        afterCta: (0, Sr.jsxs)(Sr.Fragment, {
-          children: [Br && (0, Sr.jsx)("span", {
+        afterCta: (0, zf.jsxs)(zf.Fragment, {
+          children: [Xf && (0, zf.jsx)("span", {
             className: "StoreTileNote",
-            children: Br.text
-          }), (null === Br || void 0 === Br ? void 0 : Br.manageUrl) && (0, Sr.jsx)("a", {
+            children: Xf.text
+          }), (null === Xf || void 0 === Xf ? void 0 : Xf.manageUrl) && (0, zf.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: Br.manageUrl,
+            href: Xf.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            onClick: rr => {
-              (0, wW.e)(rr, Br.manageUrl)
+            onClick: ff => {
+              (0, Vt.f)(ff, Xf.manageUrl)
             },
-            children: Er("payments:manageSubscription")
-          }), dr && (0, Sr.jsx)("span", {
+            children: uf("payments:manageSubscription")
+          }), Ef && (0, zf.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: Er(dr)
+            children: uf(Ef)
           })]
         })
       })
     }
 
-    function HX(rr) {
+    function Wc(ff) {
       let {
-        state: Wr,
-        daysLeft: or,
-        wearer: xr,
-        mode: Vr,
-        giftName: Zr,
-        busy: dr,
-        highlight: gr,
-        purchaseError: Xr,
-        onBack: nr,
-        onChooseRecipient: Er,
-        onAct: Br
-      } = rr;
+        state: tf,
+        daysLeft: If,
+        wearer: ef,
+        mode: Lf,
+        giftName: nf,
+        busy: Ef,
+        highlight: df,
+        purchaseError: sf,
+        onBack: Df,
+        onChooseRecipient: uf,
+        onAct: Xf
+      } = ff;
       const {
-        t: Nr
-      } = (0, Rr.v)(), Ur = Date.now(), zr = "gift" !== Vr, Dr = zr && "subscribed" === Wr, pr = zr && !Dr && "pending" !== Wr && (0, NW.subscriptionsSold)(), [Kr, Lr] = (0, mr.useState)(!0);
-      return (0, Sr.jsx)(nX, {
-        tierId: Yr.f.id,
-        wearer: xr,
-        onBack: nr,
-        recipient: !zr && (0, Sr.jsx)(MX, {
-          giftName: Zr,
-          onChooseRecipient: Er
+        t: of
+      } = (0, af.B)(), Cf = Date.now(), wf = "gift" !== Lf, Uf = wf && "subscribed" === tf, Jf = wf && !Uf && "pending" !== tf && (0, wt.subscriptionsSold)(), [rf, Tf] = (0, bf.useState)(!0);
+      return (0, zf.jsx)(uc, {
+        tierId: gf.e.id,
+        wearer: ef,
+        onBack: Df,
+        recipient: !wf && (0, zf.jsx)(xc, {
+          giftName: nf,
+          onChooseRecipient: uf
         }),
-        cta: (0, Sr.jsxs)(Sr.Fragment, {
-          children: ["recharge" === Wr && or > 0 && (0, Sr.jsx)("span", {
+        cta: (0, zf.jsxs)(zf.Fragment, {
+          children: ["recharge" === tf && If > 0 && (0, zf.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: BX(Nr, or)
-          }), pr && (0, Sr.jsx)(TW.b, {
-            onOfferedChange: Lr
-          }), zr && (0, Sr.jsx)(vW, {
+            children: Cc(of, If)
+          }), Jf && (0, zf.jsx)(gt.c, {
+            onOfferedChange: Tf
+          }), wf && (0, zf.jsx)(Zt, {
             showing: !0
-          }), !Dr && (0, WX.h)(Yr.f.id, Ur) && (0, Sr.jsx)(rX.j, {
-            state: Wr,
+          }), !Uf && (0, ec.f)(gf.e.id, Cf) && (0, zf.jsx)(bc.j, {
+            state: tf,
             item: "superRank",
-            price: (0, sr.y)(Ur).price,
-            busy: dr,
-            highlight: gr,
-            quiet: pr && Kr,
-            onAct: Br,
-            onNeedRecipient: Er
+            price: (0, pf.x)(Cf).price,
+            busy: Ef,
+            highlight: df,
+            quiet: Jf && rf,
+            onAct: Xf,
+            onNeedRecipient: uf
           })]
         }),
-        afterCta: Xr && (0, Sr.jsx)("span", {
+        afterCta: sf && (0, zf.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: Nr(Xr)
+          children: of(sf)
         })
       })
     }
-    var uX = or(4465);
-    var TX = or(4219);
+    var qc = If(4447);
+    var gc = If(4243);
 
-    function YX(rr) {
+    function pc(ff) {
       let {
-        state: Wr,
-        view: or,
-        claiming: xr,
-        onOpen: Vr
-      } = rr;
+        state: tf,
+        view: If,
+        claiming: ef,
+        onOpen: Lf
+      } = ff;
       const {
-        t: dr
-      } = (0, Rr.v)(), nr = (0, mr.useRef)(null), Er = "ready" === or.kind;
-      return (0, LX.e)(nr, Er), (0, Sr.jsxs)("div", {
-        ref: nr,
-        className: Zr()("DailyDropTile", {
-          DailyDropTileReady: Er
+        t: Ef
+      } = (0, af.B)(), Df = (0, bf.useRef)(null), uf = "ready" === If.kind;
+      return (0, kc.b)(Df, uf), (0, zf.jsxs)("div", {
+        ref: Df,
+        className: nf()("DailyDropTile", {
+          DailyDropTileReady: uf
         }),
-        children: [Er && (0, Sr.jsx)(gr.b, {
+        children: [uf && (0, zf.jsx)(df.d, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: dr("dailyDrop:name")
-        }), (0, Sr.jsxs)("div", {
+          children: Ef("dailyDrop:name")
+        }), (0, zf.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, Sr.jsx)(TX.c, {
+          children: [(0, zf.jsx)(gc.b, {
             className: "DailyDropTileBlock"
-          }), (0, Sr.jsxs)("div", {
+          }), (0, zf.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, Sr.jsx)("span", {
-              children: dr("dailyDrop:basicItems")
-            }), " ", (0, Sr.jsx)("span", {
-              children: dr("dailyDrop:collected", {
-                count: Wr.collected.length,
-                total: Wr.total
+            children: [(0, zf.jsx)("span", {
+              children: Ef("dailyDrop:basicItems")
+            }), " ", (0, zf.jsx)("span", {
+              children: Ef("dailyDrop:collected", {
+                count: tf.collected.length,
+                total: tf.total
               })
             })]
           })]
-        }), "ready" === or.kind && (0, Sr.jsx)(Xr.n, {
+        }), "ready" === If.kind && (0, zf.jsx)(sf.q, {
           className: "DailyDropTileOpen",
-          onClick: Vr,
-          loading: xr,
-          children: dr("dailyDrop:open")
-        }), "waiting" === or.kind && (0, Sr.jsx)("div", {
+          onClick: Lf,
+          loading: ef,
+          children: Ef("dailyDrop:open")
+        }), "waiting" === If.kind && (0, zf.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: dr("dailyDrop:nextIn", {
-            count: or.hours
+          children: Ef("dailyDrop:nextIn", {
+            count: If.hours
           })
         })]
       })
     }
-    var sX = or(2950),
-      yX = or(2594);
-    const iX = Math.PI / 180;
+    var Fc = If(3019),
+      Hc = If(2695);
+    const fs = Math.PI / 180;
 
-    function PX(rr) {
-      return rr / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
+    function ts(ff) {
+      return ff / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
     }
 
-    function jX(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const mr = (rr / (2 * Math.PI / or) % or + or) % or;
-      let xr = null,
-        Vr = 1 / 0;
-      for (let Zr = 0; Zr < or; Zr++) {
-        if (!Wr[Zr]) continue;
-        const rr = Math.abs(Zr - mr),
-          dr = Math.min(rr, or - rr);
-        dr < Vr && (xr = Zr, Vr = dr)
+    function Is(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const bf = (ff / (2 * Math.PI / If) % If + If) % If;
+      let ef = null,
+        Lf = 1 / 0;
+      for (let nf = 0; nf < If; nf++) {
+        if (!tf[nf]) continue;
+        const ff = Math.abs(nf - bf),
+          Ef = Math.min(ff, If - ff);
+        Ef < Lf && (ef = nf, Lf = Ef)
       }
-      return xr
+      return ef
     }
 
-    function rn(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const mr = jX(rr, Wr, or);
-      if (null === mr) return rr;
-      const xr = PX(mr, or) - rr;
-      return rr + xr - 2 * Math.PI * Math.round(xr / (2 * Math.PI))
+    function bs(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const bf = Is(ff, tf, If);
+      if (null === bf) return ff;
+      const ef = ts(bf, If) - ff;
+      return ff + ef - 2 * Math.PI * Math.round(ef / (2 * Math.PI))
     }
-    const Wn = 32;
+    const es = 32;
 
-    function mn(rr) {
-      if (0 === rr.width || 0 === rr.height) return !0;
-      const Wr = document.createElement("canvas");
-      Wr.width = Wn, Wr.height = Wn;
-      const or = Wr.getContext("2d", {
+    function Ls(ff) {
+      if (0 === ff.width || 0 === ff.height) return !0;
+      const tf = document.createElement("canvas");
+      tf.width = es, tf.height = es;
+      const If = tf.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!or) return !0;
-      or.drawImage(rr, 0, 0, Wn, Wn);
+      if (!If) return !0;
+      If.drawImage(ff, 0, 0, es, es);
       const {
-        data: mr
-      } = or.getImageData(0, 0, Wn, Wn);
-      for (let xr = 3; xr < mr.length; xr += 4)
-        if (mr[xr] > 0) return !1;
+        data: bf
+      } = If.getImageData(0, 0, es, es);
+      for (let ef = 3; ef < bf.length; ef += 4)
+        if (bf[ef] > 0) return !1;
       return !0
     }
 
-    function xn(rr) {
-      rr.width = 0, rr.height = 0
+    function ns(ff) {
+      ff.width = 0, ff.height = 0
     }
 
-    function Vn() {
+    function Es() {
       return "hidden" === document.visibilityState
     }
-    async function Zn(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
+    async function as(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
       for (;;) {
-        await (Vn() ? new Promise((rr => {
-          const Wr = () => {
-            Vn() || (document.removeEventListener("visibilitychange", Wr), rr())
+        await (Es() ? new Promise((ff => {
+          const tf = () => {
+            Es() || (document.removeEventListener("visibilitychange", tf), ff())
           };
-          document.addEventListener("visibilitychange", Wr)
+          document.addEventListener("visibilitychange", tf)
         })) : Promise.resolve());
-        const or = Math.min(Wr(), 1e3);
-        if (or <= 0) return null;
-        const mr = await rr.captureFrame(or);
-        if (null !== mr || !Vn()) return null !== mr && mn(mr) ? (xn(mr), null) : mr
+        const If = Math.min(tf(), 1e3);
+        if (If <= 0) return null;
+        const bf = await ff.captureFrame(If);
+        if (null !== bf || !Es()) return null !== bf && Ls(bf) ? (ns(bf), null) : bf
       }
     }
-    async function dn(rr, Wr) {
-      const or = performance.now();
-      let mr = 0,
-        xr = Vn() ? or : null;
-      const Vr = () => {
-          Vn() ? xr ??= performance.now() : null !== xr && (mr += performance.now() - xr, xr = null)
+    async function ds(ff, tf) {
+      const If = performance.now();
+      let bf = 0,
+        ef = Es() ? If : null;
+      const Lf = () => {
+          Es() ? ef ??= performance.now() : null !== ef && (bf += performance.now() - ef, ef = null)
         },
-        Zr = () => {
-          const rr = performance.now();
-          return 3e3 - (rr - or - mr - (null === xr ? 0 : rr - xr))
+        nf = () => {
+          const ff = performance.now();
+          return 3e3 - (ff - If - bf - (null === ef ? 0 : ff - ef))
         };
-      document.addEventListener("visibilitychange", Vr);
+      document.addEventListener("visibilitychange", Lf);
       try {
-        let or = await Zn(rr);
-        for (; null === or && Wr() && Zr() > 0;) or = await Zn(rr, Zr);
-        return or
+        let If = await as(ff);
+        for (; null === If && tf() && nf() > 0;) If = await as(ff, nf);
+        return If
       } finally {
-        document.removeEventListener("visibilitychange", Vr)
+        document.removeEventListener("visibilitychange", Lf)
       }
     }
-    var Rn = or(3880);
+    var cs = If(3914);
 
-    function gn(rr) {
+    function ss(ff) {
       let {
-        cosmetics: Wr
-      } = rr;
-      return (0, Sr.jsx)("div", {
+        cosmetics: tf
+      } = ff;
+      return (0, zf.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, Sr.jsx)(Rn.e, {
-          cosmetics: Wr
+        children: (0, zf.jsx)(cs.b, {
+          cosmetics: tf
         })
       })
     }
 
-    function Xn(rr) {
+    function Ds(ff) {
       let {
-        worn: Wr,
-        OV: or,
-        kV: xr,
-        prompting: Vr,
-        className: gr
-      } = rr;
+        worn: tf,
+        JL: If,
+        rL: ef,
+        prompting: Lf,
+        className: df
+      } = ff;
       const {
-        t: Xr
-      } = (0, Rr.v)(), nr = (0, mr.useRef)(null), [Er, Br] = (0, mr.useState)(null), [Nr, Ur] = (0, mr.useState)(!1), zr = (0, mr.useRef)([]), Dr = (0, mr.useRef)(null), pr = (0, mr.useRef)(0), Kr = (0, mr.useRef)(null), Lr = (0, mr.useRef)(!0), lr = (0, mr.useCallback)((() => {
-        const rr = Dr.current,
-          Wr = zr.current,
-          or = jX(pr.current, Wr),
-          mr = null === or ? null : Wr[or],
-          xr = null === rr || void 0 === rr ? void 0 : rr.getContext("2d");
-        rr && mr && xr && (rr.width === mr.width && rr.height === mr.height || (rr.width = mr.width, rr.height = mr.height), xr.clearRect(0, 0, rr.width, rr.height), xr.drawImage(mr, 0, 0))
+        t: sf
+      } = (0, af.B)(), Df = (0, bf.useRef)(null), [uf, Xf] = (0, bf.useState)(null), [of, Cf] = (0, bf.useState)(!1), wf = (0, bf.useRef)([]), Uf = (0, bf.useRef)(null), Jf = (0, bf.useRef)(0), rf = (0, bf.useRef)(null), Tf = (0, bf.useRef)(!0), Of = (0, bf.useCallback)((() => {
+        const ff = Uf.current,
+          tf = wf.current,
+          If = Is(Jf.current, tf),
+          bf = null === If ? null : tf[If],
+          ef = null === ff || void 0 === ff ? void 0 : ff.getContext("2d");
+        ff && bf && ef && (ff.width === bf.width && ff.height === bf.height || (ff.width = bf.width, ff.height = bf.height), ef.clearRect(0, 0, ff.width, ff.height), ef.drawImage(bf, 0, 0))
       }), []);
-      async function Qr(rr, Wr) {
-        const or = performance.now(),
-          mr = () => nr.current === rr;
-        let xr = 0;
-        for (const Vr of function() {
-            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
-            const Wr = [],
-              or = new Set;
-            for (let mr = rr / 2; mr >= 1 && Number.isInteger(mr); mr /= 2)
-              for (let xr = 0; xr < rr; xr += mr) or.has(xr) || (or.add(xr), Wr.push(xr));
-            for (let mr = 0; mr < rr; mr++) or.has(mr) || Wr.push(mr);
-            return Wr
+      async function kf(ff, tf) {
+        const If = performance.now(),
+          bf = () => Df.current === ff;
+        let ef = 0;
+        for (const Lf of function() {
+            let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
+            const tf = [],
+              If = new Set;
+            for (let bf = ff / 2; bf >= 1 && Number.isInteger(bf); bf /= 2)
+              for (let ef = 0; ef < ff; ef += bf) If.has(ef) || (If.add(ef), tf.push(ef));
+            for (let bf = 0; bf < ff; bf++) If.has(bf) || tf.push(bf);
+            return tf
           }()) {
-          if (!mr()) break;
-          rr.turnCamera(PX(Vr));
-          const or = 0 === Vr ? await dn(Wr, mr) : await Zn(Wr);
-          if (!mr()) {
-            null !== or && xn(or);
+          if (!bf()) break;
+          ff.turnCamera(ts(Lf));
+          const If = 0 === Lf ? await ds(tf, bf) : await as(tf);
+          if (!bf()) {
+            null !== If && ns(If);
             break
           }
-          if (null !== or) zr.current[Vr] = or, xr++, 0 === Vr && Br("stills");
-          else if (0 === Vr) break
+          if (null !== If) wf.current[Lf] = If, ef++, 0 === Lf && Xf("stills");
+          else if (0 === Lf) break
         }
-        xr > 0 && console.info(`Lucky Skin Block's Before: ${xr} stills in ${Math.round(performance.now()-or)} ms`)
+        ef > 0 && console.info(`Lucky Skin Block's Before: ${ef} stills in ${Math.round(performance.now()-If)} ms`)
       }
 
-      function Fr(rr) {
-        var Wr, or;
-        (null === (Wr = Kr.current) || void 0 === Wr ? void 0 : Wr.pointerId) === rr.pointerId && (Kr.current = null, Lr.current || (pr.current = rn(pr.current, zr.current), lr(), null === (or = nr.current) || void 0 === or || or.turnCamera(pr.current)))
-      }(0, mr.useEffect)((() => {
-        "stills" === Er && lr()
-      }), [Er, lr]), (0, mr.useEffect)((() => () => {
-        for (const rr of zr.current) rr && xn(rr);
-        zr.current = []
+      function Kf(ff) {
+        var tf, If;
+        (null === (tf = rf.current) || void 0 === tf ? void 0 : tf.pointerId) === ff.pointerId && (rf.current = null, Tf.current || (Jf.current = bs(Jf.current, wf.current), Of(), null === (If = Df.current) || void 0 === If || If.turnCamera(Jf.current)))
+      }(0, bf.useEffect)((() => {
+        "stills" === uf && Of()
+      }), [uf, Of]), (0, bf.useEffect)((() => () => {
+        for (const ff of wf.current) ff && ns(ff);
+        wf.current = []
       }), []);
-      const ar = Vr,
-        Cr = ar ? {
-          onPointerDown: rr => {
-            null === Kr.current && (rr.currentTarget.setPointerCapture(rr.pointerId), Kr.current = {
-              pointerId: rr.pointerId,
-              startX: rr.clientX,
-              startTurn: pr.current
+      const lf = Lf,
+        Bf = lf ? {
+          onPointerDown: ff => {
+            null === rf.current && (ff.currentTarget.setPointerCapture(ff.pointerId), rf.current = {
+              pointerId: ff.pointerId,
+              startX: ff.clientX,
+              startTurn: Jf.current
             })
           },
-          onPointerMove: rr => {
-            const Wr = Kr.current;
-            var or;
-            null !== Wr && Wr.pointerId === rr.pointerId && (pr.current = Wr.startTurn - (rr.clientX - Wr.startX) * iX, lr(), Lr.current || null === (or = nr.current) || void 0 === or || or.turnCamera(pr.current))
+          onPointerMove: ff => {
+            const tf = rf.current;
+            var If;
+            null !== tf && tf.pointerId === ff.pointerId && (Jf.current = tf.startTurn - (ff.clientX - tf.startX) * fs, Of(), Tf.current || null === (If = Df.current) || void 0 === If || If.turnCamera(Jf.current))
           },
-          onPointerUp: Fr,
-          onPointerCancel: Fr
+          onPointerUp: Kf,
+          onPointerCancel: Kf
         } : {};
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: ar
-        }, gr),
-        children: [(0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
+        className: nf()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: lf
+        }, df),
+        children: [(0, zf.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            ...Cr,
-            children: ["stills" === Er && (0, Sr.jsx)("canvas", {
-              ref: Dr,
+            ...Bf,
+            children: ["stills" === uf && (0, zf.jsx)("canvas", {
+              ref: Uf,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === Er && (0, Sr.jsx)(gn, {
-              cosmetics: Wr
-            }), null === Er && (0, Sr.jsx)(Ar.d, {})]
-          }), (0, Sr.jsx)("span", {
+            }), "head" === uf && (0, zf.jsx)(ss, {
+              cosmetics: tf
+            }), null === uf && (0, zf.jsx)(Qf.d, {})]
+          }), (0, zf.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: Xr("dailyDrop:before")
+            children: sf("dailyDrop:before")
           })]
-        }), (0, Sr.jsx)(dr.e, {
+        }), (0, zf.jsx)(Ef.b, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            children: [(0, Sr.jsx)("div", {
-              className: Zr()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: Nr
+            children: [(0, zf.jsx)("div", {
+              className: nf()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: of
               }),
-              children: (0, Sr.jsx)(mr.Suspense, {
+              children: (0, zf.jsx)(bf.Suspense, {
                 fallback: null,
-                children: (0, Sr.jsx)(FX.b, {
-                  ref: nr,
+                children: (0, zf.jsx)(Bc.e, {
+                  ref: Df,
                   onReady: () => {
-                    var rr, or;
-                    null === (rr = nr.current) || void 0 === rr || rr.resetCamera(), null === (or = nr.current) || void 0 === or || or.setAllCosmetics(Wr)
+                    var ff, If;
+                    null === (ff = Df.current) || void 0 === ff || ff.resetCamera(), null === (If = Df.current) || void 0 === If || If.setAllCosmetics(tf)
                   },
                   onDrawn: () => {
                     requestAnimationFrame((() => {
                       !async function() {
-                        const rr = nr.current;
-                        if (!rr) return;
-                        const Wr = rr.getDevTools();
+                        const ff = Df.current;
+                        if (!ff) return;
+                        const tf = ff.getDevTools();
                         try {
-                          Wr && await Qr(rr, Wr)
-                        } catch (Vr) {
-                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", Vr)
+                          tf && await kf(ff, tf)
+                        } catch (Lf) {
+                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", Lf)
                         } finally {
-                          Lr.current = !1
+                          Tf.current = !1
                         }
-                        if (nr.current !== rr) return;
-                        zr.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, Io.s)("daily_drop.before_head", "no_front_still"), Br("head")), null === Kr.current && (pr.current = rn(pr.current, zr.current)), rr.turnCamera(pr.current), lr(), rr.updateCosmetic(or, xr);
-                        const mr = new Promise((rr => {
-                          setTimeout(rr, 1e4)
+                        if (Df.current !== ff) return;
+                        wf.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, vI.p)("daily_drop.before_head", "no_front_still"), Xf("head")), null === rf.current && (Jf.current = bs(Jf.current, wf.current)), ff.turnCamera(Jf.current), Of(), ff.updateCosmetic(If, ef);
+                        const bf = new Promise((ff => {
+                          setTimeout(ff, 1e4)
                         }));
-                        await Promise.race([rr.ensureReadyForCapture(or), mr]).catch((rr => {
-                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", rr)
-                        })), nr.current === rr && Ur(!0)
+                        await Promise.race([ff.ensureReadyForCapture(If), bf]).catch((ff => {
+                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", ff)
+                        })), Df.current === ff && Cf(!0)
                       }()
                     }))
                   }
                 })
               })
-            }), !Nr && (0, Sr.jsx)(Ar.d, {}), (0, Sr.jsx)("div", {
+            }), !of && (0, zf.jsx)(Qf.d, {}), (0, zf.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...Cr
+              ...Bf
             })]
-          }), (0, Sr.jsx)("span", {
+          }), (0, zf.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: Xr("dailyDrop:after")
+            children: sf("dailyDrop:after")
           })]
         })]
       })
     }
-    const nn = {
+    const zs = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -9918,209 +9918,209 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      Sn = {
+      us = {
         opening: 900,
         shrinking: 700
       };
 
-    function En(rr) {
+    function Xs(ff) {
       let {
-        drop: Wr,
-        onClose: or
-      } = rr;
+        drop: tf,
+        onClose: If
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), {
-        userContext: Vr
-      } = (0, Dr.d)(), {
-        state: gr,
-        view: nr
-      } = (0, Io.y)(), [Er, Br] = (0, mr.useState)("closed"), [Nr] = (0, mr.useState)((() => ({
-        ...Vr.getPlayerCosmetics()
-      }))), [Ur] = (0, mr.useState)((() => (0, Io.k)(Wr, Nr))), [zr, pr] = (0, mr.useState)(!1), [Kr, Lr] = (0, mr.useState)(!1), [lr] = (0, mr.useState)((() => null === gr ? Promise.resolve(null) : Ho(gr))), [Qr, Fr] = (0, mr.useState)(null), ar = (0, Go.d)(), {
-        gameState: Cr
-      } = (0, wr.s)(["gameState"]);
-      async function Ar() {
-        const rr = await lr;
-        ar.current && (null === rr ? (or(), async function(rr) {
-          let Wr = null;
+        t: ef
+      } = (0, af.B)(), {
+        userContext: Lf
+      } = (0, Uf.c)(), {
+        state: df,
+        view: Df
+      } = (0, vI.v)(), [uf, Xf] = (0, bf.useState)("closed"), [of] = (0, bf.useState)((() => ({
+        ...Lf.getPlayerCosmetics()
+      }))), [Cf] = (0, bf.useState)((() => (0, vI.g)(tf, of))), [wf, Jf] = (0, bf.useState)(!1), [rf, Tf] = (0, bf.useState)(!1), [Of] = (0, bf.useState)((() => null === df ? Promise.resolve(null) : iI(df))), [kf, Kf] = (0, bf.useState)(null), lf = (0, yI.b)(), {
+        gameState: Bf
+      } = (0, Af.m)(["gameState"]);
+      async function Qf() {
+        const ff = await Of;
+        lf.current && (null === ff ? (If(), async function(ff) {
+          let tf = null;
           try {
-            const or = await qo();
-            null === rr || rr.remindersOn || null !== Jo.g.getItem(or) || (Wr = or)
-          } catch (mr) {
-            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", mr)
+            const If = await xI();
+            null === ff || ff.remindersOn || null !== ZI.l.getItem(If) || (tf = If)
+          } catch (bf) {
+            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", bf)
           }
-          if (null === Wr) return void await (0, vo.l)("dailyDrop");
-          const or = Wr;
-          await (0, vo.l)("dailyDrop", {
+          if (null === tf) return void await (0, NI.j)("dailyDrop");
+          const If = tf;
+          await (0, NI.j)("dailyDrop", {
             copy: {
               title: "mobilePushNotifications:optInTitle",
               subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
             },
             onAllow: () => {
-              Jo.g.setItem(or, !0), To(null)
+              ZI.l.setItem(If, !0), WI(null)
             }
           })
-        }(gr)) : ((0, vo.g)(), Fr(rr), Br("remind")))
+        }(df)) : ((0, NI.f)(), Kf(ff), Xf("remind")))
       }
 
-      function fr(rr) {
-        null !== Qr && function(rr, Wr) {
-          Jo.g.setItem(rr.askedKey, !0), (0, bo.l)(), (0, Io.s)("daily_drop.remind", Wr ? "yes" : "no"), Wr && To(rr.requester)
-        }(Qr, rr), or()
-      }(0, mr.useEffect)((() => {
-        (0, Io.s)("daily_drop.reveal_step", Er)
-      }), [Er]), (0, mr.useEffect)((() => {
-        const rr = Sn[Er];
-        if (void 0 === rr) return;
-        const Wr = setTimeout((() => {
-          Br(nn[Er])
-        }), rr);
+      function Yf(ff) {
+        null !== kf && function(ff, tf) {
+          ZI.l.setItem(ff.askedKey, !0), (0, PI.i)(), (0, vI.p)("daily_drop.remind", tf ? "yes" : "no"), tf && WI(ff.requester)
+        }(kf, ff), If()
+      }(0, bf.useEffect)((() => {
+        (0, vI.p)("daily_drop.reveal_step", uf)
+      }), [uf]), (0, bf.useEffect)((() => {
+        const ff = us[uf];
+        if (void 0 === ff) return;
+        const tf = setTimeout((() => {
+          Xf(zs[uf])
+        }), ff);
         return () => {
-          clearTimeout(Wr)
+          clearTimeout(tf)
         }
-      }), [Er]);
-      const Or = xr(`dailyDrop:kind_${Ur.OV}`),
-        kr = gr && xr("dailyDrop:collected", {
-          count: gr.collected.length,
-          total: gr.total
+      }), [uf]);
+      const Sf = ef(`dailyDrop:kind_${Cf.JL}`),
+        Vf = df && ef("dailyDrop:collected", {
+          count: df.collected.length,
+          total: df.total
         }),
-        hr = "revealed" === Er || "shrinking" === Er,
-        cr = "equip" !== Er && "remind" !== Er;
-      return (0, Sr.jsx)(wZ.c, {
+        jf = "revealed" === uf || "shrinking" === uf,
+        Rf = "equip" !== uf && "remind" !== uf;
+      return (0, zf.jsx)(Sn.e, {
         className: "DailyDropRevealScreen",
-        close: "remind" === Er ? () => {
-          fr(!1)
-        } : or,
+        close: "remind" === uf ? () => {
+          Yf(!1)
+        } : If,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, Sr.jsxs)("div", {
-          className: Zr()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === Er,
-            DailyDropRevealShrinking: "shrinking" === Er,
-            DailyDropRevealFiguresShown: "shrinking" === Er || "equip" === Er || "remind" === Er
+        children: (0, zf.jsxs)("div", {
+          className: nf()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === uf,
+            DailyDropRevealShrinking: "shrinking" === uf,
+            DailyDropRevealFiguresShown: "shrinking" === uf || "equip" === uf || "remind" === uf
           }),
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, Sr.jsx)(Xn, {
+            children: [(0, zf.jsx)(Ds, {
               className: "DailyDropRevealStageFigures",
-              worn: Nr,
-              OV: Ur.OV,
-              kV: Ur.kV,
-              prompting: !cr
-            }), ("closed" === Er || "opening" === Er) && (0, Sr.jsx)(TX.c, {
+              worn: of,
+              JL: Cf.JL,
+              rL: Cf.rL,
+              prompting: !Rf
+            }), ("closed" === uf || "opening" === uf) && (0, zf.jsx)(gc.b, {
               className: "DailyDropRevealBlock",
-              open: "opening" === Er
-            }), hr && (0, Sr.jsx)("div", {
+              open: "opening" === uf
+            }), jf && (0, zf.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, Sr.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,sX.m)(Ur.OV,Ur.kV).previewTex}.png`,
-                alt: Or,
+              children: (0, zf.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,Fc.i)(Cf.JL,Cf.rL).previewTex}.png`,
+                alt: Sf,
                 draggable: !1
               })
             })]
-          }), cr && (0, Sr.jsxs)(Sr.Fragment, {
-            children: [(0, Sr.jsxs)("div", {
+          }), Rf && (0, zf.jsxs)(zf.Fragment, {
+            children: [(0, zf.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, Sr.jsx)("div", {
+              children: [(0, zf.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: hr ? Or : xr("dailyDrop:name")
-              }), "closed" === Er && (0, Sr.jsx)("div", {
+                children: jf ? Sf : ef("dailyDrop:name")
+              }), "closed" === uf && (0, zf.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: xr("dailyDrop:tapToOpen")
-              }), "revealed" === Er && (0, Sr.jsx)("div", {
+                children: ef("dailyDrop:tapToOpen")
+              }), "revealed" === uf && (0, zf.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: xr("dailyDrop:tapToContinue")
+                children: ef("dailyDrop:tapToContinue")
               })]
-            }), (0, Sr.jsx)("button", {
+            }), (0, zf.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": xr("closed" === Er ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": ef("closed" === uf ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                Br(nn[Er])
+                Xf(zs[uf])
               }
             })]
-          }), "equip" === Er && (0, Sr.jsxs)("div", {
+          }), "equip" === uf && (0, zf.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: Or
-            }), (0, Sr.jsx)("div", {
+              children: Sf
+            }), (0, zf.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: xr("dailyDrop:equipQuestion")
-            }), (0, Sr.jsxs)("div", {
+              children: ef("dailyDrop:equipQuestion")
+            }), (0, zf.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, Sr.jsx)(Xr.e, {
+              children: [(0, zf.jsx)(sf.i, {
                 className: "DailyDropRevealButton",
-                disabled: zr,
+                disabled: wf,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, Io.s)("daily_drop.not_now", Wr), Ar()
+                  (0, vI.p)("daily_drop.not_now", tf), Qf()
                 },
-                children: xr("dailyDrop:notNow")
-              }), (0, Sr.jsx)(Xr.e, {
+                children: ef("dailyDrop:notNow")
+              }), (0, zf.jsx)(sf.i, {
                 className: "DailyDropRevealButton",
-                loading: zr,
+                loading: wf,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, Io.s)("daily_drop.equip", Wr), pr(!0), Lr(!1);
+                    (0, vI.p)("daily_drop.equip", tf), Jf(!0), Tf(!1);
                     try {
-                      await (0, Io.h)(Vr, Ur.OV, Ur.kV)
-                    } catch (rr) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", rr), pr(!1), void Lr(!0)
+                      await (0, vI.e)(Lf, Cf.JL, Cf.rL)
+                    } catch (ff) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", ff), Jf(!1), void Tf(!0)
                     }
-                    await Ar()
+                    await Qf()
                   }()
                 },
-                children: xr("dailyDrop:equip")
+                children: ef("dailyDrop:equip")
               })]
-            }), Kr && (0, Sr.jsx)("div", {
+            }), rf && (0, zf.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: xr("dailyDrop:equipFailed")
-            }), !(0, wr.h)(Cr) && (0, Sr.jsxs)(yX.c, {
-              disabled: zr,
+              children: ef("dailyDrop:equipFailed")
+            }), !(0, Af.d)(Bf) && (0, zf.jsxs)(Hc.d, {
+              disabled: wf,
               onClick: () => {
-                var rr;
-                (0, Io.s)("daily_drop.customise", Wr), rr = Ur.OV, Vm.l.Un(FZ, rr), wr.d.set({
-                  openEverythingMenuName: xo.o.CUSTOMISATION
-                }), or()
+                var ff;
+                (0, vI.p)("daily_drop.customise", tf), ff = Cf.JL, nb.f.Os(Kn, ff), Af.c.set({
+                  openEverythingMenuName: EI.r.CUSTOMISATION
+                }), If()
               },
-              children: [xr("dailyDrop:customise"), " ", (0, Sr.jsx)(dr.e, {
+              children: [ef("dailyDrop:customise"), " ", (0, zf.jsx)(Ef.b, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), kr && (0, Sr.jsxs)("div", {
+            }), Vf && (0, zf.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [kr, "waiting" === (null === nr || void 0 === nr ? void 0 : nr.kind) && ` \xb7 ${xr("dailyDrop:nextInInline",{count:nr.hours})}`]
+              children: [Vf, "waiting" === (null === Df || void 0 === Df ? void 0 : Df.kind) && ` \xb7 ${ef("dailyDrop:nextInInline",{count:Df.hours})}`]
             })]
-          }), "remind" === Er && (0, Sr.jsxs)("div", {
+          }), "remind" === uf && (0, zf.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, Sr.jsx)("div", {
+            children: [(0, zf.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: xr("dailyDrop:remindTitle")
-            }), (0, Sr.jsx)("div", {
+              children: ef("dailyDrop:remindTitle")
+            }), (0, zf.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: xr("dailyDrop:remindSubtitle")
-            }), (0, Sr.jsxs)("div", {
+              children: ef("dailyDrop:remindSubtitle")
+            }), (0, zf.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, Sr.jsx)(Xr.e, {
+              children: [(0, zf.jsx)(sf.i, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  fr(!1)
+                  Yf(!1)
                 },
-                children: xr("dailyDrop:remindNo")
-              }), (0, Sr.jsx)(Xr.n, {
+                children: ef("dailyDrop:remindNo")
+              }), (0, zf.jsx)(sf.q, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  fr(!0)
+                  Yf(!0)
                 },
-                children: xr("dailyDrop:remindYes")
+                children: ef("dailyDrop:remindYes")
               })]
             })]
           })]
@@ -10128,749 +10128,748 @@ export const modules = {
       })
     }
 
-    function Bn() {
-      return XW(RW.B, null !== EV.appBridge.appHello && null === (0, NW.appHelloStore)())
+    function os() {
+      return zt(st.D, null !== zL.appBridge.appHello && null === (0, wt.appHelloStore)())
     }
 
-    function Nn() {
+    function Cs() {
       const {
-        t: rr
-      } = (0, Rr.v)();
-      return Bn() ? (0, Sr.jsx)("div", {
+        t: ff
+      } = (0, af.B)();
+      return os() ? (0, zf.jsx)("div", {
         className: "StoreAppUpdateLine SmallTextLight",
-        children: rr("dailyDrop:updateAppToBuy")
+        children: ff("dailyDrop:updateAppToBuy")
       }) : null
     }
 
-    function Un(rr, Wr) {
+    function ws(ff, tf) {
       const {
-        t: or
-      } = (0, Rr.v)(), xr = function(rr, Wr) {
+        t: If
+      } = (0, af.B)(), ef = function(ff, tf) {
         const {
-          state: or,
-          view: xr
-        } = (0, Io.y)(), [Vr, Zr] = (0, mr.useState)(!1), [dr, Rr] = (0, mr.useState)(!1), [gr, Xr] = (0, mr.useState)(null), nr = (0, mr.useRef)(null), Sr = (0, mr.useRef)(!1), Er = Wr && "ready" === (null === xr || void 0 === xr ? void 0 : xr.kind);
-        (0, mr.useEffect)((() => {
-          rr ? Er && !Sr.current && (Sr.current = !0, (0, Io.s)("daily_drop.shown", "tile")) : Sr.current = !1
-        }), [rr, Er]), (0, mr.useEffect)((() => {
-          rr || (zr(), Rr(!1))
-        }), [rr]);
-        const Br = rr && null === gr && !(0, Io.p)(xr);
-        (0, mr.useEffect)((() => {
-          Br && wr.d.set({
-            openEverythingMenuName: xo.o.CUSTOMISATION
+          state: If,
+          view: ef
+        } = (0, vI.v)(), [Lf, nf] = (0, bf.useState)(!1), [Ef, af] = (0, bf.useState)(!1), [df, sf] = (0, bf.useState)(null), Df = (0, bf.useRef)(null), zf = (0, bf.useRef)(!1), uf = tf && "ready" === (null === ef || void 0 === ef ? void 0 : ef.kind);
+        (0, bf.useEffect)((() => {
+          ff ? uf && !zf.current && (zf.current = !0, (0, vI.p)("daily_drop.shown", "tile")) : zf.current = !1
+        }), [ff, uf]), (0, bf.useEffect)((() => {
+          ff || (wf(), af(!1))
+        }), [ff]);
+        const Xf = ff && null === df && !(0, vI.o)(ef);
+        (0, bf.useEffect)((() => {
+          Xf && Af.c.set({
+            openEverythingMenuName: EI.r.CUSTOMISATION
           })
-        }), [Br]);
-        const Nr = (0, mr.useRef)(!1),
-          Ur = (0, mr.useRef)(rr);
+        }), [Xf]);
+        const of = (0, bf.useRef)(!1), Cf = (0, bf.useRef)(ff);
 
-        function zr() {
-          null !== nr.current && (nr.current = null, Xr(null))
+        function wf() {
+          null !== Df.current && (Df.current = null, sf(null))
         }
-        return Ur.current = rr, {
-          state: or,
-          view: xr,
-          claiming: Vr,
-          claimFailed: dr,
-          reveal: gr,
+        return Cf.current = ff, {
+          state: If,
+          view: ef,
+          claiming: Lf,
+          claimFailed: Ef,
+          reveal: df,
           open: async function() {
-            if (!Nr.current) {
-              Nr.current = !0, Zr(!0), Rr(!1);
+            if (!of.current) {
+              of.current = !0, nf(!0), af(!1);
               try {
                 const {
-                  state: rr,
-                  drop: Wr
-                } = await (0, Io.d)();
-                if (null === rr || null === Wr) return;
-                if (!Ur.current) return;
-                (0, Io.s)("daily_drop.open", Wr), nr.current = {
-                  state: rr,
-                  drop: Wr
-                }, Xr(nr.current)
-              } catch (rr) {
-                console.error("Failed to claim the Lucky Skin Block", rr), Ur.current && Rr(!0)
+                  state: ff,
+                  drop: tf
+                } = await (0, vI.b)();
+                if (null === ff || null === tf) return;
+                if (!Cf.current) return;
+                (0, vI.p)("daily_drop.open", tf), Df.current = {
+                  state: ff,
+                  drop: tf
+                }, sf(Df.current)
+              } catch (ff) {
+                console.error("Failed to claim the Lucky Skin Block", ff), Cf.current && af(!0)
               } finally {
-                Nr.current = !1, Zr(!1)
+                of.current = !1, nf(!1)
               }
             }
           },
-          closeReveal: zr
+          closeReveal: wf
         }
-      }(rr, Wr);
+      }(ff, tf);
       return {
-        shown: (0, Io.p)(xr.view) || null !== xr.reveal,
-        tile: xr.state && xr.view && (0, Sr.jsx)(YX, {
-          state: xr.state,
-          view: xr.view,
-          claiming: xr.claiming,
-          onOpen: xr.open
+        shown: (0, vI.o)(ef.view) || null !== ef.reveal,
+        tile: ef.state && ef.view && (0, zf.jsx)(pc, {
+          state: ef.state,
+          view: ef.view,
+          claiming: ef.claiming,
+          onOpen: ef.open
         }),
-        claimFailed: xr.claimFailed && (0, Sr.jsx)("div", {
+        claimFailed: ef.claimFailed && (0, zf.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: or("dailyDrop:claimFailed")
+          children: If("dailyDrop:claimFailed")
         }),
-        reveal: xr.reveal && (0, Sr.jsx)(En, {
-          drop: xr.reveal.drop,
-          onClose: xr.closeReveal
+        reveal: ef.reveal && (0, zf.jsx)(Xs, {
+          drop: ef.reveal.drop,
+          onClose: ef.closeReveal
         })
       }
     }
 
-    function zn(rr) {
+    function Us(ff) {
       let {
-        show: Wr
-      } = rr;
-      const or = Un(Wr, Wr);
-      return (0, MW.C)(Wr && or.shown, (0, MW.G)(), (rr => {
-        (0, Io.s)("daily_drop.store_only_open", rr)
-      })), Wr && or.shown ? (0, Sr.jsxs)("div", {
+        show: tf
+      } = ff;
+      const If = ws(tf, tf);
+      return (0, xt.A)(tf && If.shown, (0, xt.E)(), (ff => {
+        (0, vI.p)("daily_drop.store_only_open", ff)
+      })), tf && If.shown ? (0, zf.jsxs)("div", {
         className: "Store StoreDailyDropOnly",
-        children: [or.claimFailed, or.tile && (0, Sr.jsxs)("div", {
+        children: [If.claimFailed, If.tile && (0, zf.jsxs)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: [or.tile, (0, Sr.jsx)(Nn, {})]
-        }), or.reveal]
+          children: [If.tile, (0, zf.jsx)(Cs, {})]
+        }), If.reveal]
       }) : null
     }
-    var Dn = or(4236),
-      pn = or(4596),
-      Kn = or(37495),
-      Ln = or(37506);
+    var rs = If(4253),
+      Ts = If(4555),
+      Os = If(37483),
+      ks = If(37488);
 
-    function Qn(rr) {
+    function Ks(ff) {
       let {
-        view: Wr,
-        highlight: or,
-        scrollSignal: xr,
-        onScrolledIntoView: Vr
-      } = rr;
+        view: tf,
+        highlight: If,
+        scrollSignal: ef,
+        onScrolledIntoView: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, Rr.v)(), {
-        purchaseUnderWay: dr,
-        notice: gr,
-        needsLogin: Xr,
-        buyPack: nr
-      } = (0, Ln.e)("banner");
-      (0, Dn.N)(Wr.arm, "banner");
-      const Er = (0, mr.useRef)(null);
-      return (0, mr.useEffect)((() => {
-        var rr;
-        xr > 0 && (null === (rr = Er.current) || void 0 === rr || rr.scrollIntoView({
+        t: nf
+      } = (0, af.B)(), {
+        purchaseUnderWay: Ef,
+        notice: df,
+        needsLogin: sf,
+        buyPack: Df
+      } = (0, ks.f)("banner");
+      (0, rs.Q)(tf.arm, "banner");
+      const uf = (0, bf.useRef)(null);
+      return (0, bf.useEffect)((() => {
+        var ff;
+        ef > 0 && (null === (ff = uf.current) || void 0 === ff || ff.scrollIntoView({
           block: "nearest"
-        }), Vr())
-      }), [xr]), (0, Sr.jsxs)("div", {
-        ref: Er,
+        }), Lf())
+      }), [ef]), (0, zf.jsxs)("div", {
+        ref: uf,
         className: "NewPlayerDealBanner",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, Sr.jsx)("div", {
+          children: [(0, zf.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: Zr("newPlayerDeal:title")
-          }), (0, Sr.jsx)(Kn.e, {
-            endsAt: Wr.endsAt
+            children: nf("newPlayerDeal:title")
+          }), (0, zf.jsx)(Os.d, {
+            endsAt: tf.endsAt
           })]
-        }), (0, Sr.jsx)(Kn.f, {
-          view: Wr,
-          needsLogin: Xr,
-          busy: dr,
-          highlight: or,
-          onBuy: rr => {
-            nr(Wr, rr)
+        }), (0, zf.jsx)(Os.f, {
+          view: tf,
+          needsLogin: sf,
+          busy: Ef,
+          highlight: If,
+          onBuy: ff => {
+            Df(tf, ff)
           }
-        }), (0, Sr.jsx)(pn.g, {
-          notice: gr,
+        }), (0, zf.jsx)(Ts.f, {
+          notice: df,
           className: "SmallTextBold NewPlayerDealNotice"
         })]
       })
     }
-    or(37502);
-    var Fn = or(3894),
-      an = or(4241);
+    If(37485);
+    var ls = If(3920),
+      Bs = If(4262);
 
-    function Cn(rr) {
+    function Qs(ff) {
       let {
-        wallet: Wr,
-        close: or
-      } = rr;
+        wallet: tf,
+        close: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("div", {
+        t: bf
+      } = (0, af.B)();
+      return (0, zf.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, Sr.jsx)("span", {
-            children: mr("newPlayerDeal:giftable")
-          }), (0, Sr.jsx)(Fn.e, {
-            amount: (0, oW.getGiftableBalance)(Wr)
-          }), (0, Sr.jsx)("span", {
-            children: mr("newPlayerDeal:ungiftable")
-          }), (0, Sr.jsx)(Fn.e, {
-            amount: Wr.ungiftable
+          children: [(0, zf.jsx)("span", {
+            children: bf("newPlayerDeal:giftable")
+          }), (0, zf.jsx)(ls.b, {
+            amount: (0, et.getGiftableBalance)(tf)
+          }), (0, zf.jsx)("span", {
+            children: bf("newPlayerDeal:ungiftable")
+          }), (0, zf.jsx)(ls.b, {
+            amount: tf.ungiftable
           })]
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: mr("newPlayerDeal:ungiftableWhy")
-        }), (0, Sr.jsx)(Xr.n, {
+          children: bf("newPlayerDeal:ungiftableWhy")
+        }), (0, zf.jsx)(sf.q, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: or,
-          children: mr("general:ok")
+          onClick: If,
+          children: bf("general:ok")
         })]
       })
     }
 
-    function An(rr) {
-      WW.NotificationProvider.showCustomPopup({
-        body: Wr => (0, Sr.jsx)(Cn, {
-          wallet: rr,
-          close: Wr
+    function Ys(ff) {
+      bt.NotificationProvider.showCustomPopup({
+        body: tf => (0, zf.jsx)(Qs, {
+          wallet: ff,
+          close: tf
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    const fn = {
+    const As = {
         kind: "board"
       },
-      wn = {
+      Ss = {
         display: "none"
       };
-    let On = !1;
-    (0, MW.v)(hW.prefetchBillingOfferings);
-    const kn = (0, mr.memo)((function(rr) {
-      var Wr;
+    let Vs = !1;
+    (0, xt.q)(Pt.prefetchBillingOfferings);
+    const Rs = (0, bf.memo)((function(ff) {
+      var tf;
       let {
-        show: xr
-      } = rr;
+        show: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Rr.v)(), {
-        userContext: dr
-      } = (0, Dr.d)(), gr = (0, NW.usePurchasesAllowed)(), Xr = dr !== br.NULL_USER_CONTEXT, nr = (0, Hg.k)(dr, xr), [Er, Br] = (0, Lr.e)(), {
-        page: Nr,
-        urlMode: Ur,
-        goTo: zr
-      } = (0, ug.e)(), pr = function(rr) {
-        return "superRank" === rr.kind ? "superRank" : "pack" === rr.kind ? rr.pack : null
-      }(Nr), {
-        openEverythingMenuName: Kr,
-        gameState: lr
-      } = (0, wr.s)(["openEverythingMenuName", "gameState"]), Qr = null !== Kr, Fr = "landingPage" === lr;
-      ! function(rr, Wr) {
-        const [xr] = (0, mr.useState)(sg.l), [Vr, Zr] = (0, mr.useState)(!1);
-        xr && Wr && !Vr && Zr(!0);
-        const dr = (0, Ox.v)(),
-          Rr = xr && Vr && rr && !dr;
-        (0, mr.useEffect)((() => {
-          if (!Rr) return;
-          let rr = null,
-            Wr = null,
-            mr = null;
-          const xr = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, pW.getBillingClient)().purchaseUnderWay,
-            Vr = () => {
-              var or;
-              null === (or = mr) || void 0 === or || or(), mr = null, null !== rr && (clearTimeout(rr), rr = null), null !== Wr && (clearTimeout(Wr), Wr = null)
+        t: Lf
+      } = (0, af.B)(), {
+        userContext: Ef
+      } = (0, Uf.c)(), df = (0, wt.usePurchasesAllowed)(), sf = Ef !== Pf.NULL_USER_CONTEXT, Df = (0, Wd.l)(Ef, ef), [uf, Xf] = (0, Tf.b)(), {
+        page: of,
+        urlMode: Cf,
+        goTo: wf
+      } = (0, qd.h)(), Jf = function(ff) {
+        return "superRank" === ff.kind ? "superRank" : "pack" === ff.kind ? ff.pack : null
+      }(of), {
+        openEverythingMenuName: rf,
+        gameState: Of
+      } = (0, Af.m)(["openEverythingMenuName", "gameState"]), kf = null !== rf, Kf = "landingPage" === Of;
+      ! function(ff, tf) {
+        const [ef] = (0, bf.useState)(Fd.f), [Lf, nf] = (0, bf.useState)(!1);
+        ef && tf && !Lf && nf(!0);
+        const Ef = (0, Ae.u)(),
+          af = ef && Lf && ff && !Ef;
+        (0, bf.useEffect)((() => {
+          if (!af) return;
+          let ff = null,
+            tf = null,
+            bf = null;
+          const ef = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, Tt.getBillingClient)().purchaseUnderWay,
+            Lf = () => {
+              var If;
+              null === (If = bf) || void 0 === If || If(), bf = null, null !== ff && (clearTimeout(ff), ff = null), null !== tf && (clearTimeout(tf), tf = null)
             },
-            Zr = () => {
-              (0, Tg.m)(!1), (0, Tg.i)(!1), Vr(), rr = setTimeout((() => {
-                rr = null, mr = (0, Yg.e)((() => {
-                  mr = null, xr() ? Zr() : ((0, Tg.m)(!0), Wr = setTimeout((() => {
-                    Wr = null, mr = (0, Yg.e)((() => {
-                      mr = null, xr() ? Zr() : (0, Tg.i)(!0)
+            nf = () => {
+              (0, gd.n)(!1), (0, gd.l)(!1), Lf(), ff = setTimeout((() => {
+                ff = null, bf = (0, pd.e)((() => {
+                  bf = null, ef() ? nf() : ((0, gd.n)(!0), tf = setTimeout((() => {
+                    tf = null, bf = (0, pd.e)((() => {
+                      bf = null, ef() ? nf() : (0, gd.l)(!0)
                     }))
-                  }), 3e3), Promise.resolve().then((() => or(6467))).then((rr => {
-                    rr.startBackgroundGameSetup()
-                  }), (rr => {
-                    console.warn("Background game setup: its chunk failed to load", rr)
+                  }), 3e3), Promise.resolve().then((() => If(6483))).then((ff => {
+                    ff.startBackgroundGameSetup()
+                  }), (ff => {
+                    console.warn("Background game setup: its chunk failed to load", ff)
                   })))
                 }))
               }), 2e3)
             };
-          for (const or of yg) window.addEventListener(or, Zr, {
+          for (const If of Hd) window.addEventListener(If, nf, {
             capture: !0,
             passive: !0
           });
-          return Zr(), () => {
-            for (const rr of yg) window.removeEventListener(rr, Zr, {
+          return nf(), () => {
+            for (const ff of Hd) window.removeEventListener(ff, nf, {
               capture: !0
             });
-            Vr(), (0, Tg.m)(!1), (0, Tg.i)(!1)
+            Lf(), (0, gd.n)(!1), (0, gd.l)(!1)
           }
-        }), [Rr])
-      }(xr && Qr && Fr, "pack" === Nr.kind), (0, BW.i)(xr), (0, mr.useEffect)((() => {
-        Qr && (0, hW.prefetchBillingOfferings)()
-      }), [Qr]), (0, mr.useEffect)((() => {
-        Qr && !xr && Fr && (0, ig.t)()
-      }), [Qr, xr, Fr]);
-      const [ar, Cr] = (0, mr.useState)(0), [Ar, fr] = (0, mr.useState)(null), [Or, kr] = (0, mr.useState)(null), [hr, cr] = (0, mr.useState)(null), [Gr, tr] = (0, mr.useState)(null), [er, vr] = (0, mr.useState)(0), Mr = (0, mr.useRef)(null), Jr = (0, mr.useRef)(null), [qr, Hr] = (0, mr.useState)(!1), ur = (0, mr.useRef)(null), Tr = (0, mr.useRef)(null), Yr = (0, mr.useRef)(null), yr = (0, mr.useRef)(!1), ir = (0, MW.G)(), Pr = (0, mr.useRef)(0);
+        }), [af])
+      }(ef && kf && Kf, "pack" === of.kind), (0, Ct.k)(ef), (0, bf.useEffect)((() => {
+        kf && (0, Pt.prefetchBillingOfferings)()
+      }), [kf]), (0, bf.useEffect)((() => {
+        kf && !ef && Kf && (0, fc.D)()
+      }), [kf, ef, Kf]);
+      const [lf, Bf] = (0, bf.useState)(0), [Qf, Yf] = (0, bf.useState)(null), [Sf, Vf] = (0, bf.useState)(null), [jf, Rf] = (0, bf.useState)(null), [yf, mf] = (0, bf.useState)(null), [hf, Nf] = (0, bf.useState)(0), Gf = (0, bf.useRef)(null), Zf = (0, bf.useRef)(null), [xf, Mf] = (0, bf.useState)(!1), Wf = (0, bf.useRef)(null), qf = (0, bf.useRef)(null), gf = (0, bf.useRef)(null), Ff = (0, bf.useRef)(!1), Hf = (0, xt.E)(), ft = (0, bf.useRef)(0);
 
-      function jr() {
-        Cr((rr => rr + 1))
-      }(0, mr.useEffect)((() => {
-        if (xr) {
-          if (On = !0, (0, MW.k)(), ir && ir.seq !== Pr.current) {
-            var rr;
-            Pr.current = ir.seq, "loginResume" !== ir.source && (0, MW.A)();
-            const Wr = (0, MW.d)(ir);
-            Ur || zr(Wr), tr(null !== (rr = ir.highlight) && void 0 !== rr ? rr : null);
-            const or = "newPlayerDeal" === ir.source || "loginResume" === ir.source && void 0 !== ir.highlight && (0, Dn.g)(dr).includes(ir.highlight);
-            vr((rr => or ? rr + 1 : 0)), kr(null), "gift" === ir.mode && ir.giftRecipientName ? nr.choose(ir.giftRecipientName, "prefilled") : nr.clear(), "gift" !== ir.mode || ir.giftRecipientName || jr()
+      function tt() {
+        Bf((ff => ff + 1))
+      }(0, bf.useEffect)((() => {
+        if (ef) {
+          if (Vs = !0, (0, xt.h)(), Hf && Hf.seq !== ft.current) {
+            var ff;
+            ft.current = Hf.seq, "loginResume" !== Hf.source && (0, xt.x)();
+            const tf = (0, xt.b)(Hf);
+            Cf || wf(tf), mf(null !== (ff = Hf.highlight) && void 0 !== ff ? ff : null);
+            const If = "newPlayerDeal" === Hf.source || "loginResume" === Hf.source && void 0 !== Hf.highlight && (0, rs.h)(Ef).includes(Hf.highlight);
+            Nf((ff => If ? ff + 1 : 0)), Vf(null), "gift" === Hf.mode && Hf.giftRecipientName ? Df.choose(Hf.giftRecipientName, "prefilled") : Df.clear(), "gift" !== Hf.mode || Hf.giftRecipientName || tt()
           }
-        } else vr(0)
-      }), [xr, ir]), (0, MW.C)(xr, ir, (rr => {
-        (0, yW.reportAnalyticsClick)({
+        } else Nf(0)
+      }), [ef, Hf]), (0, xt.A)(ef, Hf, (ff => {
+        (0, Ht.reportAnalyticsClick)({
           id: "store.open",
-          value: rr
+          value: ff
         })
       }));
-      const rW = (0, Dn.M)(),
-        WW = null !== Gr && null === rW && null === (0, Dn.j)((0, Dn.e)(dr)) && (0, Dn.g)(dr).includes(Gr);
-      (0, mr.useEffect)((() => {
-        if (!Gr) return;
-        const rr = setTimeout((() => {
-          tr(null)
-        }), WW ? 15e3 : 4e3);
+      const It = (0, rs.N)(),
+        bt = null !== yf && null === It && null === (0, rs.k)((0, rs.e)(Ef)) && (0, rs.h)(Ef).includes(yf);
+      (0, bf.useEffect)((() => {
+        if (!yf) return;
+        const ff = setTimeout((() => {
+          mf(null)
+        }), bt ? 15e3 : 4e3);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [Gr, WW]), (0, mr.useLayoutEffect)((() => {
-        if (!xr) return Tr.current = null, void(Yr.current = null);
-        var rr, Wr;
-        if (pr) return Tr.current = pr, void(null === (rr = Jr.current) || void 0 === rr || null === (Wr = rr.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === Wr || Wr.focus());
-        const or = Mr.current;
-        if (or && Tr.current) {
-          const rr = Yr.current;
-          null !== rr && (or.scrollTop = rr);
-          const Wr = or.querySelector(`[data-store-item="${Tr.current}"]`);
-          if (Wr) {
-            const mr = Wr.getBoundingClientRect(),
-              xr = or.getBoundingClientRect();
-            Wr.focus({
-              preventScroll: null !== rr && mr.bottom > xr.top && mr.top < xr.bottom
+      }), [yf, bt]), (0, bf.useLayoutEffect)((() => {
+        if (!ef) return qf.current = null, void(gf.current = null);
+        var ff, tf;
+        if (Jf) return qf.current = Jf, void(null === (ff = Zf.current) || void 0 === ff || null === (tf = ff.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === tf || tf.focus());
+        const If = Gf.current;
+        if (If && qf.current) {
+          const ff = gf.current;
+          null !== ff && (If.scrollTop = ff);
+          const tf = If.querySelector(`[data-store-item="${qf.current}"]`);
+          if (tf) {
+            const bf = tf.getBoundingClientRect(),
+              ef = If.getBoundingClientRect();
+            tf.focus({
+              preventScroll: null !== ff && bf.bottom > ef.top && bf.top < ef.bottom
             })
           }
-          Tr.current = null
+          qf.current = null
         }
-      }), [pr, xr]), (0, mr.useEffect)((() => {
-        kr(null)
-      }), [nr.query, pr]), (0, mr.useEffect)((() => {
-        if (!hr) return;
-        const rr = setTimeout((() => {
-          cr(null)
+      }), [Jf, ef]), (0, bf.useEffect)((() => {
+        Vf(null)
+      }), [Df.query, Jf]), (0, bf.useEffect)((() => {
+        if (!jf) return;
+        const ff = setTimeout((() => {
+          Rf(null)
         }), 8e3);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [hr]);
-      const mW = dr.superRankInfo,
-        xW = dr.getOwnedCosmeticPacks(),
-        VW = (0, qg.l)(nr.query),
-        ZW = (0, qg.d)({
-          mode: VW,
-          playerKnown: Xr,
-          superRankInfo: mW,
-          soldTierId: (0, sr.y)(Date.now()).product.tierId,
+      }), [jf]);
+      const Lt = Ef.superRankInfo,
+        nt = Ef.getOwnedCosmeticPacks(),
+        Et = (0, Md.n)(Df.query),
+        dt = (0, Md.f)({
+          mode: Et,
+          playerKnown: sf,
+          superRankInfo: Lt,
+          soldTierId: (0, pf.x)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: xW,
-          packs: Gg.w,
-          recipient: nr.recipient
+          ownedPacks: nt,
+          packs: md.v,
+          recipient: Df.recipient
         }),
-        dW = dr.isLoggedIn();
-      (0, mr.useEffect)((() => {
-        if (!dW || !xr) return;
-        const rr = (0, Dn.g)(dr),
-          Wr = (0, MW.A)((Wr => !0 !== Wr.newPlayerDeal && !rr.includes(Wr.item))),
-          or = Wr && (0, qg.k)(Wr, Gg.w);
-        Wr && or && ((0, yW.reportAnalyticsClick)({
+        ct = Ef.isLoggedIn();
+      (0, bf.useEffect)((() => {
+        if (!ct || !ef) return;
+        const ff = (0, rs.h)(Ef),
+          tf = (0, xt.x)((tf => !0 !== tf.newPlayerDeal && !ff.includes(tf.item))),
+          If = tf && (0, Md.l)(tf, md.v);
+        tf && If && ((0, Ht.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: Wr.item
-        }), (0, MW.n)(or))
-      }), [dW, xr]);
-      const RW = xr && "gift" === VW,
-        gW = (0, mr.useRef)(RW);
-      gW.current = RW;
-      const XW = "none" !== nr.recipient.status,
-        nW = (0, mr.useRef)(!1);
-      (0, mr.useEffect)((() => {
-        RW ? XW && !nW.current && (nW.current = !0, async function(rr) {
-          var Wr;
-          if ("gift" === (null === (Wr = (0, an.j)()) || void 0 === Wr ? void 0 : Wr.show)) return void An(an.c);
-          const or = await (0, oW.getPremiumCurrencyWallet)();
-          null !== or && or.ungiftable > 0 && rr() && An(or)
-        }((() => gW.current))) : nW.current = !1
-      }), [RW, XW]);
-      const SW = (0, qg.p)({
-        superRankDaysLeft: ZW.superRankDaysLeft,
-        openedThisSession: On || xr,
-        seenNewItems: (0, MW.j)()
+          value: tf.item
+        }), (0, xt.k)(If))
+      }), [ct, ef]);
+      const st = ef && "gift" === Et,
+        Dt = (0, bf.useRef)(st);
+      Dt.current = st;
+      const zt = "none" !== Df.recipient.status,
+        ut = (0, bf.useRef)(!1);
+      (0, bf.useEffect)((() => {
+        st ? zt && !ut.current && (ut.current = !0, async function(ff) {
+          var tf;
+          if ("gift" === (null === (tf = (0, Bs.i)()) || void 0 === tf ? void 0 : tf.show)) return void Ys(Bs.b);
+          const If = await (0, et.getPremiumCurrencyWallet)();
+          null !== If && If.ungiftable > 0 && ff() && Ys(If)
+        }((() => Dt.current))) : ut.current = !1
+      }), [st, zt]);
+      const Xt = (0, Md.q)({
+        superRankDaysLeft: dt.superRankDaysLeft,
+        openedThisSession: Vs || ef,
+        seenNewItems: (0, xt.e)()
       });
-      (0, mr.useEffect)((() => {
-        (0, MW.y)(SW)
-      }), [SW]);
-      const EW = "self" === VW,
-        UW = Un(xr, xr && EW && "board" === Nr.kind);
-      if (!xr || !gr) return qr && Hr(!1), null;
-      const zW = Br > Er && Er <= 700,
-        DW = !zW && Br <= 420,
-        KW = "gift" === VW ? (0, qg.i)(nr.recipient) : null,
-        LW = null !== Ar,
-        lW = "gift" === VW ? {
-          name: KW,
-          cosmetics: nr.recipientCosmetics,
+      (0, bf.useEffect)((() => {
+        (0, xt.u)(Xt)
+      }), [Xt]);
+      const ot = "self" === Et,
+        Ut = ws(ef, ef && ot && "board" === of.kind);
+      if (!ef || !df) return xf && Mf(!1), null;
+      const Jt = Xf > uf && uf <= 700,
+        rt = !Jt && Xf <= 420,
+        Ot = "gift" === Et ? (0, Md.i)(Df.recipient) : null,
+        kt = null !== Qf,
+        Kt = "gift" === Et ? {
+          name: Ot,
+          cosmetics: Df.recipientCosmetics,
           gift: !0
         } : {
-          name: Xr && dr.getPlayerName() || null,
-          cosmetics: dr.getPlayerCosmetics(),
+          name: sf && Ef.getPlayerName() || null,
+          cosmetics: Ef.getPlayerCosmetics(),
           gift: !1
         };
 
-      function QW(rr, Wr) {
-        (0, yW.reportAnalyticsClick)({
+      function lt(ff, tf) {
+        (0, Ht.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${Wr?"gift":"self"}:${rr}`
-        }), Wr && (nr.recordGift(Wr.name, rr), FW(Wr))
+          value: `${tf?"gift":"self"}:${ff}`
+        }), tf && (Df.recordGift(tf.name, ff), Bt(tf))
       }
 
-      function FW(rr) {
-        (0, Hg.i)({
-          name: rr.name,
-          cosmetics: rr.cosmetics
-        }), zr(fn), cr((Wr => {
-          var or;
+      function Bt(ff) {
+        (0, Wd.i)({
+          name: ff.name,
+          cosmetics: ff.cosmetics
+        }), wf(As), Rf((tf => {
+          var If;
           return {
-            name: rr.name,
-            seq: (null !== (or = null === Wr || void 0 === Wr ? void 0 : Wr.seq) && void 0 !== or ? or : 0) + 1
+            name: ff.name,
+            seq: (null !== (If = null === tf || void 0 === tf ? void 0 : tf.seq) && void 0 !== If ? If : 0) + 1
           }
         }))
       }
-      async function aW(rr) {
-        var Wr, or;
-        if (yr.current) return;
-        kr(null), tr(null);
-        const mr = "gift" === VW ? {
-          name: (0, qg.i)(nr.recipient),
-          cosmetics: nr.recipientCosmetics
+      async function Qt(ff) {
+        var tf, If;
+        if (Ff.current) return;
+        Vf(null), mf(null);
+        const bf = "gift" === Et ? {
+          name: (0, Md.i)(Df.recipient),
+          cosmetics: Df.recipientCosmetics
         } : null;
-        if (mr && !mr.name) return void jr();
-        const xr = "superRank" === rr ? (0, sr.y)(Date.now()).id : (0, tg.c)(rr),
-          Vr = (0, MW.h)();
-        yr.current = !0;
-        const Zr = await (0, Mg.f)(xr, null !== (Wr = null === mr || void 0 === mr ? void 0 : mr.name) && void 0 !== Wr ? Wr : null, Ir.f, Vr);
-        if (yr.current = !1, !Zr) return;
-        fr(rr);
-        const dr = await oW.premiumCurrencyWalletStore.purchase(xr, null !== (or = null === mr || void 0 === mr ? void 0 : mr.name) && void 0 !== or ? or : null, Zr, Vr);
-        if (fr(null), dr) return dr === eg.c.rankTierNotSold && (0, BW.d)(xr), void kr(dr);
-        QW(rr, mr), mr ? (0, Jg.h)(Zr) : (0, uX.e)(xr)
+        if (bf && !bf.name) return void tt();
+        const ef = "superRank" === ff ? (0, pf.x)(Date.now()).id : (0, hd.c)(ff),
+          Lf = (0, xt.d)();
+        Ff.current = !0;
+        const nf = await (0, Zd.k)(ef, null !== (tf = null === bf || void 0 === bf ? void 0 : bf.name) && void 0 !== tf ? tf : null, vf.d, Lf);
+        if (Ff.current = !1, !nf) return;
+        Yf(ff);
+        const Ef = await et.premiumCurrencyWalletStore.purchase(ef, null !== (If = null === bf || void 0 === bf ? void 0 : bf.name) && void 0 !== If ? If : null, nf, Lf);
+        if (Yf(null), Ef) return Ef === vd.b.rankTierNotSold && (0, Ct.e)(ef), void Vf(Ef);
+        lt(ff, bf), bf ? (0, xd.f)(nf) : (0, qc.c)(ef)
       }
-      const CW = Zr()("Store", {
-        StoreGift: "gift" === VW,
-        StorePortrait: zW,
-        StoreCompact: DW
+      const Yt = nf()("Store", {
+        StoreGift: "gift" === Et,
+        StorePortrait: Jt,
+        StoreCompact: rt
       });
-      let AW = null;
-      if ("pack" === Nr.kind) {
-        const rr = Nr.pack,
-          Wr = ZW.packs.find((Wr => Wr.pack === rr)),
-          or = "error" === nr.recipient.status ? nr.recipient.error : null,
-          mr = null !== Or && void 0 !== Or ? Or : or;
-        AW = (0, Sr.jsx)("div", {
-          ref: Jr,
+      let At = null;
+      if ("pack" === of.kind) {
+        const ff = of.pack,
+          tf = dt.packs.find((tf => tf.pack === ff)),
+          If = "error" === Df.recipient.status ? Df.recipient.error : null,
+          bf = null !== Sf && void 0 !== Sf ? Sf : If;
+        At = (0, zf.jsx)("div", {
+          ref: Zf,
           className: "CosmeticShopContainer",
-          children: (0, Sr.jsx)(vg.e, {
-            pack: rr,
+          children: (0, zf.jsx)(Gd.e, {
+            pack: ff,
             onBack: () => {
-              zr(fn)
+              wf(As)
             },
             onPurchased: () => {
-              QW(rr, null)
+              lt(ff, null)
             },
-            giftCta: Wr && (0, Sr.jsx)(rX.j, {
-              state: "gift" === VW ? Wr.state : "needsRecipient",
-              item: rr,
-              price: (fW = rr, "superRank" === fW ? (0, sr.y)(Date.now()).price : (0, tg.f)(fW)),
-              busy: LW,
+            giftCta: tf && (0, zf.jsx)(bc.j, {
+              state: "gift" === Et ? tf.state : "needsRecipient",
+              item: ff,
+              price: (St = ff, "superRank" === St ? (0, pf.x)(Date.now()).price : (0, hd.d)(St)),
+              busy: kt,
               onAct: () => {
-                aW(rr)
+                Qt(ff)
               },
               onNeedRecipient: () => {
-                ur.current ? ur.current.focus() : (zr(fn), jr())
+                Wf.current ? Wf.current.focus() : (wf(As), tt())
               },
-              highlight: Gr === rr
+              highlight: yf === ff
             }),
-            giftNote: mr && Vr(mr),
-            recipientInput: (0, Sr.jsx)(jg.b, {
+            giftNote: bf && Lf(bf),
+            recipientInput: (0, zf.jsx)(Ic.d, {
               className: "CosmeticShopGiftRecipientInput",
-              placeholderText: Vr("socialBar:enterPlayerName"),
-              giftRecipient: nr,
-              inputRef: ur,
-              text: nr.query
+              placeholderText: Lf("socialBar:enterPlayerName"),
+              giftRecipient: Df,
+              inputRef: Wf,
+              text: Df.query
             }),
-            onBuyForYourself: nr.clear,
-            ownedPacks: xW,
-            startAsGift: "gift" === VW,
-            highlightCta: Gr === rr
-          }, rr)
+            onBuyForYourself: Df.clear,
+            ownedPacks: nt,
+            startAsGift: "gift" === Et,
+            highlightCta: yf === ff
+          }, ff)
         })
       }
-      var fW;
-      "superRank" === Nr.kind && null !== ZW.superRank && (AW = (0, Sr.jsx)("div", {
-        ref: Jr,
-        className: Zr()(CW, "StoreDetailView"),
-        children: (0, Sr.jsx)(JX, {
-          state: ZW.superRank.state,
-          daysLeft: ZW.superRankDaysLeft,
-          wearer: lW,
-          mode: VW,
-          giftName: KW,
-          busy: LW,
-          highlight: "superRank" === Gr,
-          purchaseError: Or,
+      var St;
+      "superRank" === of.kind && null !== dt.superRank && (At = (0, zf.jsx)("div", {
+        ref: Zf,
+        className: nf()(Yt, "StoreDetailView"),
+        children: (0, zf.jsx)(ic, {
+          state: dt.superRank.state,
+          daysLeft: dt.superRankDaysLeft,
+          wearer: Kt,
+          mode: Et,
+          giftName: Ot,
+          busy: kt,
+          highlight: "superRank" === yf,
+          purchaseError: Sf,
           onBack: () => {
-            zr(fn)
+            wf(As)
           },
           onChooseRecipient: () => {
-            zr(fn), jr()
+            wf(As), tt()
           },
           onAct: () => {
-            aW("superRank")
+            Qt("superRank")
           }
         })
       }));
-      const wW = null === AW;
-      return wW && !qr && Hr(!0), wW || qr ? (0, Sr.jsxs)(Sr.Fragment, {
-        children: [AW, (0, Sr.jsxs)("div", {
-          ref: Mr,
-          className: CW,
-          style: wW ? void 0 : wn,
-          onScroll: rr => {
-            wW && (Yr.current = rr.currentTarget.scrollTop)
+      const Vt = null === At;
+      return Vt && !xf && Mf(!0), Vt || xf ? (0, zf.jsxs)(zf.Fragment, {
+        children: [At, (0, zf.jsxs)("div", {
+          ref: Gf,
+          className: Yt,
+          style: Vt ? void 0 : Ss,
+          onScroll: ff => {
+            Vt && (gf.current = ff.currentTarget.scrollTop)
           },
-          children: [(0, Sr.jsx)("div", {
+          children: [(0, zf.jsx)("div", {
             className: "StoreTopRow",
-            children: (0, Sr.jsx)(Pg.c, {
-              selfName: Xr ? dr.getPlayerName() : "",
-              giftRecipient: nr,
-              suggestionsVersion: null !== (Wr = null === hr || void 0 === hr ? void 0 : hr.seq) && void 0 !== Wr ? Wr : 0,
-              pulseSignal: wW ? ar : 0,
-              disabled: LW || !Xr
+            children: (0, zf.jsx)(tc.b, {
+              selfName: sf ? Ef.getPlayerName() : "",
+              giftRecipient: Df,
+              suggestionsVersion: null !== (tf = null === jf || void 0 === jf ? void 0 : jf.seq) && void 0 !== tf ? tf : 0,
+              pulseSignal: Vt ? lf : 0,
+              disabled: kt || !sf
             })
-          }), hr && (0, Sr.jsxs)("div", {
+          }), jf && (0, zf.jsxs)("div", {
             className: "StoreNotice StoreNoticeGiftSent",
             onClick: () => {
-              cr(null)
+              Rf(null)
             },
-            children: [(0, Sr.jsx)(Ig.d, {
-              showSignal: hr.seq
-            }), qg.c, " ", Vr("store:giftSent", {
-              name: hr.name
+            children: [(0, zf.jsx)(Nd.e, {
+              showSignal: jf.seq
+            }), Md.b, " ", Lf("store:giftSent", {
+              name: jf.name
             })]
-          }, hr.seq), !hr && Or && (0, Sr.jsx)("div", {
+          }, jf.seq), !jf && Sf && (0, zf.jsx)("div", {
             className: "StoreNotice StoreNoticeError",
-            children: Vr(Or)
-          }), EW && UW.claimFailed, (0, Sr.jsx)(eX, {
-            layout: ZW,
-            hidden: !wW,
-            mountAtOnce: null !== Tr.current,
-            bundleGift: "gift" === VW ? {
-              recipientName: KW,
-              lookingUp: "pending" === nr.recipient.status,
-              busy: LW,
-              onNeedRecipient: jr,
-              onSent: rr => {
-                (0, yW.reportAnalyticsClick)({
+            children: Lf(Sf)
+          }), ot && Ut.claimFailed, (0, zf.jsx)(Nc, {
+            layout: dt,
+            hidden: !Vt,
+            mountAtOnce: null !== qf.current,
+            bundleGift: "gift" === Et ? {
+              recipientName: Ot,
+              lookingUp: "pending" === Df.recipient.status,
+              busy: kt,
+              onNeedRecipient: tt,
+              onSent: ff => {
+                (0, Ht.reportAnalyticsClick)({
                   id: "store.purchase_done",
                   value: "gift:superGems"
-                }), FW({
-                  name: rr,
-                  cosmetics: nr.recipientCosmetics
+                }), Bt({
+                  name: ff,
+                  cosmetics: Df.recipientCosmetics
                 })
               }
             } : null,
-            superRankTotalDays: (0, qg.r)(mW),
-            busy: LW,
-            highlightItem: Gr,
-            onOpen: function(rr) {
-              (0, yW.reportAnalyticsClick)({
+            superRankTotalDays: (0, Md.u)(Lt),
+            busy: kt,
+            highlightItem: yf,
+            onOpen: function(ff) {
+              (0, Ht.reportAnalyticsClick)({
                 id: "store.item_open",
-                value: rr
-              }), zr((0, MW.g)(rr))
+                value: ff
+              }), wf((0, xt.c)(ff))
             },
-            onAct: aW,
-            onNeedRecipient: jr,
-            dailyDropTile: EW && UW.tile,
-            rankWearer: lW,
-            portrait: zW,
-            dealBanner: "self" === VW && null !== rW && (0, Sr.jsx)(Qn, {
-              view: rW,
-              highlight: Gr,
-              scrollSignal: er,
+            onAct: Qt,
+            onNeedRecipient: tt,
+            dailyDropTile: ot && Ut.tile,
+            rankWearer: Kt,
+            portrait: Jt,
+            dealBanner: "self" === Et && null !== It && (0, zf.jsx)(Ks, {
+              view: It,
+              highlight: yf,
+              scrollSignal: hf,
               onScrolledIntoView: () => {
-                vr(0)
+                Nf(0)
               }
             })
-          }), UW.reveal]
+          }), Ut.reveal]
         })]
-      }) : AW
+      }) : At
     }));
-    var hn = or(4269),
-      cn = or(11374),
-      bn = or(11186),
-      Gn = or(5161),
-      tn = or(2743),
-      en = or(1618),
-      In = or(4887),
-      vn = or(4991),
-      Mn = or(4895),
-      Jn = or(5019),
-      qn = or(5002),
-      Hn = or(5048),
-      un = or(4914),
-      Tn = or(3875),
-      Yn = or(2684),
-      sn = or(2785),
-      yn = or(2389),
-      Pn = or(4984),
-      jn = or(4980),
-      rS = or(2844),
-      WS = or(1174);
+    var Ps = If(4286),
+      ys = If(11354),
+      ms = If(11161),
+      hs = If(5129),
+      vs = If(2821),
+      Ns = If(1651),
+      Gs = If(4846),
+      Zs = If(4977),
+      xs = If(4850),
+      is = If(5003),
+      Ms = If(4988),
+      Ws = If(5019),
+      qs = If(4871),
+      gs = If(3904),
+      ps = If(2776),
+      Fs = If(2865),
+      Hs = If(2472),
+      fD = If(4955),
+      tD = If(4947),
+      ID = If(2924),
+      bD = If(1228);
 
-    function oS(rr) {
+    function eD(ff) {
       let {
-        show: Wr
-      } = rr;
-      return Wr ? (0, Sr.jsx)(mS, {}) : null
+        show: tf
+      } = ff;
+      return tf ? (0, zf.jsx)(LD, {}) : null
     }
 
-    function mS() {
+    function LD() {
       const {
-        t: rr
-      } = (0, Rr.v)(), {
-        followsLeader: Wr,
-        partyInformation: or
-      } = (0, tn.m)(), {
-        loading: xr,
-        friends: Vr,
-        requests: gr,
-        invites: nr,
-        sameNetwork: Er
-      } = (0, AW.k)(), {
-        userContext: Br
-      } = (0, Dr.d)(), {
-        hideSocialLocationFrom: Nr
-      } = (0, wr.s)(["hideSocialLocationFrom"]), Ur = WS.h && (0, Pr.m)(Nr), [zr, pr] = (0, mr.useState)(rS.m);
-      (0, mr.useEffect)((() => {
-        (0, rS.e)()
+        t: ff
+      } = (0, af.B)(), {
+        followsLeader: tf,
+        partyInformation: If
+      } = (0, vs.k)(), {
+        loading: ef,
+        friends: Lf,
+        requests: df,
+        invites: Df,
+        sameNetwork: uf
+      } = (0, At.i)(), {
+        userContext: Xf
+      } = (0, Uf.c)(), {
+        hideSocialLocationFrom: of
+      } = (0, Af.m)(["hideSocialLocationFrom"]), Cf = bD.k && (0, ft.l)(of), [wf, Jf] = (0, bf.useState)(ID.h);
+      (0, bf.useEffect)((() => {
+        (0, ID.c)()
       }), []);
-      const Kr = gr.map((rr => rr.name)),
+      const rf = df.map((ff => ff.name)),
         {
-          state: Lr,
-          recentRequesters: lr
-        } = (0, un.m)(),
-        Qr = new Map([...("loaded" === Lr.status ? Lr.recentPlayers : []).map((rr => [rr.preview.name, rr])), ...lr.map((rr => [rr.name, rr]))]);
-      return (0, Sr.jsx)("div", {
+          state: Tf,
+          recentRequesters: Of
+        } = (0, qs.k)(),
+        kf = new Map([...("loaded" === Tf.status ? Tf.recentPlayers : []).map((ff => [ff.preview.name, ff])), ...Of.map((ff => [ff.name, ff]))]);
+      return (0, zf.jsx)("div", {
         className: "SocialMenu",
-        children: (0, Sr.jsxs)("div", {
+        children: (0, zf.jsxs)("div", {
           className: "SocialMenuInner",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, Sr.jsxs)("div", {
+            children: [(0, zf.jsxs)("div", {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, Sr.jsx)(qn.c, {
-                label: rr("socialBar:addFriend")
-              }), (0, Sr.jsx)(jn.e, {
+              children: [(0, zf.jsx)(Ms.b, {
+                label: ff("socialBar:addFriend")
+              }), (0, zf.jsx)(tD.c, {
                 analyticsValue: "social_menu"
-              }), (0, Sr.jsx)(Pn.c, {
+              }), (0, zf.jsx)(fD.b, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), nr.length > 0 && (0, Sr.jsxs)("div", {
+            }), Df.length > 0 && (0, zf.jsxs)("div", {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, Sr.jsx)(qn.c, {
-                label: rr("socialBar:invites"),
-                meta: nr.length
-              }), nr.map((Wr => (0, Sr.jsxs)("div", {
+              children: [(0, zf.jsx)(Ms.b, {
+                label: ff("socialBar:invites"),
+                meta: Df.length
+              }), Df.map((tf => (0, zf.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, Sr.jsx)("div", {
+                children: [(0, zf.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, Sr.jsx)(Tn.d, {
-                    invite: Wr
+                  children: (0, zf.jsx)(gs.b, {
+                    invite: tf
                   })
-                }), (0, Sr.jsx)("div", {
+                }), (0, zf.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, Sr.jsx)(Tn.g, {
-                    invite: Wr
+                  children: (0, zf.jsx)(gs.c, {
+                    invite: tf
                   })
-                }), (0, Sr.jsx)(Xr.n, {
+                }), (0, zf.jsx)(sf.q, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, Yn.e)(Wr)
+                    (0, ps.h)(tf)
                   },
-                  analyticsClick: (0, Yn.g)(Wr, !0, "social_menu"),
-                  children: "playRequest" === Wr.destination.kind ? rr("general:accept") : rr("general:join")
-                }), (0, Sr.jsx)(en.e, {
-                  tooltipInner: (0, Sr.jsx)(Sr.Fragment, {
-                    children: rr("general:decline")
+                  analyticsClick: (0, ps.i)(tf, !0, "social_menu"),
+                  children: "playRequest" === tf.destination.kind ? ff("general:accept") : ff("general:join")
+                }), (0, zf.jsx)(Ns.c, {
+                  tooltipInner: (0, zf.jsx)(zf.Fragment, {
+                    children: ff("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, Sr.jsx)(Xr.g, {
+                  children: (0, zf.jsx)(sf.k, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === zr || void 0 === zr ? void 0 : zr.kind) && zr.inviteId === Wr.id,
+                    padDefaultFocus: "invite" === (null === wf || void 0 === wf ? void 0 : wf.kind) && wf.inviteId === tf.id,
                     onClick: () => {
-                      AW.e.declineInvite(Wr.id)
+                      At.c.declineInvite(tf.id)
                     },
-                    analyticsClick: (0, Yn.g)(Wr, !1, "social_menu"),
-                    children: (0, Sr.jsx)(dr.e, {
+                    analyticsClick: (0, ps.i)(tf, !1, "social_menu"),
+                    children: (0, zf.jsx)(Ef.b, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, Wr.id)))]
-            }), (0, Sr.jsxs)("div", {
-              className: Zr()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !xr && 0 === gr.length
+              }, tf.id)))]
+            }), (0, zf.jsxs)("div", {
+              className: nf()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !ef && 0 === df.length
               }),
-              children: [(0, Sr.jsx)(qn.c, {
-                label: (0, Sr.jsxs)(Sr.Fragment, {
-                  children: [(0, Sr.jsx)(dr.e, {
-                    name: yn.g
-                  }), " ", rr("socialBar:requests")]
+              children: [(0, zf.jsx)(Ms.b, {
+                label: (0, zf.jsxs)(zf.Fragment, {
+                  children: [(0, zf.jsx)(Ef.b, {
+                    name: Hs.e
+                  }), " ", ff("socialBar:requests")]
                 }),
-                meta: (0, Sr.jsxs)(Sr.Fragment, {
-                  children: [gr.length, gr.length === Pr.q && (0, Sr.jsx)("span", {
+                meta: (0, zf.jsxs)(zf.Fragment, {
+                  children: [df.length, df.length === ft.o && (0, zf.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: rr("socialBar:limitReached")
+                    children: ff("socialBar:limitReached")
                   })]
                 })
-              }), xr && (0, Sr.jsx)("div", {
+              }), ef && (0, zf.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, Sr.jsx)(Ar.d, {})
-              }), !xr && 0 === gr.length && (0, Sr.jsx)("div", {
+                children: (0, zf.jsx)(Qf.d, {})
+              }), !ef && 0 === df.length && (0, zf.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: rr("socialBar:noFriendRequests")
-              }), !xr && gr.length > 0 && (0, Sr.jsx)("div", {
+                children: ff("socialBar:noFriendRequests")
+              }), !ef && df.length > 0 && (0, zf.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, Sr.jsx)(Cd.c, {
+                children: (0, zf.jsx)(QE.e, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [gr],
-                  children: gr.map(((Wr, or) => {
-                    const mr = Qr.get(Wr.name);
-                    return (0, Sr.jsxs)(Mn.h, {
-                      playerSocialPreview: Wr,
-                      zIndex: gr.length - or,
-                      padDefaultFocus: (0, rS.i)(zr, Wr.name, or),
-                      status: mr && (0, Sr.jsx)(Hn.d, {
-                        gameNameWithVariation: mr.gameNameWithVariation,
-                        isPrivateLobby: mr.isPrivateLobby
+                  observerUpdateDeps: [df],
+                  children: df.map(((tf, If) => {
+                    const bf = kf.get(tf.name);
+                    return (0, zf.jsxs)(xs.e, {
+                      playerSocialPreview: tf,
+                      zIndex: df.length - If,
+                      padDefaultFocus: (0, ID.g)(wf, tf.name, If),
+                      status: bf && (0, zf.jsx)(Ws.d, {
+                        gameNameWithVariation: bf.gameNameWithVariation,
+                        isPrivateLobby: bf.isPrivateLobby
                       }),
-                      children: [(0, Sr.jsx)(en.e, {
-                        tooltipInner: (0, Sr.jsx)(Sr.Fragment, {
-                          children: rr("general:accept")
+                      children: [(0, zf.jsx)(Ns.c, {
+                        tooltipInner: (0, zf.jsx)(zf.Fragment, {
+                          children: ff("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, Sr.jsx)(Xr.e, {
+                        children: (0, zf.jsx)(sf.i, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            pr((0, rS.g)(Kr, or)), (0, sn.f)(Wr.name, !0, {
+                            Jf((0, ID.e)(rf, If)), (0, Fs.e)(tf.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -10879,19 +10878,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, Sr.jsx)(dr.e, {
+                          children: (0, zf.jsx)(Ef.b, {
                             name: "check"
                           })
                         })
-                      }), (0, Sr.jsx)(en.e, {
-                        tooltipInner: (0, Sr.jsx)(Sr.Fragment, {
-                          children: rr("general:decline")
+                      }), (0, zf.jsx)(Ns.c, {
+                        tooltipInner: (0, zf.jsx)(zf.Fragment, {
+                          children: ff("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, Sr.jsx)(Xr.g, {
+                        children: (0, zf.jsx)(sf.k, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            pr((0, rS.g)(Kr, or)), (0, sn.f)(Wr.name, !1, {
+                            Jf((0, ID.e)(rf, If)), (0, Fs.e)(tf.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -10899,93 +10898,93 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, Sr.jsx)(dr.e, {
+                          children: (0, zf.jsx)(Ef.b, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${Wr.name}_${Wr.isError}`)
+                    }, `${tf.name}_${tf.isError}`)
                   }))
                 })
               })]
-            }), (0, Sr.jsx)(Hn.j, {})]
-          }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsx)(Ws.g, {})]
+          }), (0, zf.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, Sr.jsxs)("div", {
+            children: [(0, zf.jsxs)("div", {
               className: "SocialMenuBox SocialMenuParty",
-              children: [(0, Sr.jsx)(qn.c, {
-                label: rr("socialBar:party")
-              }), (0, Sr.jsx)(In.d, {}), (0, Sr.jsx)(vn.e, {
-                title: rr("socialBar:inviteFriendsToParty"),
-                players: (0, vn.j)(Vr, or),
+              children: [(0, zf.jsx)(Ms.b, {
+                label: ff("socialBar:party")
+              }), (0, zf.jsx)(Gs.d, {}), (0, zf.jsx)(Zs.c, {
+                title: ff("socialBar:inviteFriendsToParty"),
+                players: (0, Zs.j)(Lf, If),
                 areFriends: !0,
                 surface: "party_box",
                 shownBeforeMore: 3
               })]
-            }), WS.h && !xr && Er.length > 0 && (0, Sr.jsxs)("div", {
+            }), bD.k && !ef && uf.length > 0 && (0, zf.jsxs)("div", {
               className: "SocialMenuBox SocialMenuSameNetwork",
-              children: [(0, Sr.jsx)(qn.c, {
-                label: (0, Sr.jsxs)(Sr.Fragment, {
-                  children: [(0, Sr.jsx)(dr.e, {
+              children: [(0, zf.jsx)(Ms.b, {
+                label: (0, zf.jsxs)(zf.Fragment, {
+                  children: [(0, zf.jsx)(Ef.b, {
                     name: "wifi"
-                  }), " ", rr("socialBar:sameNetwork")]
+                  }), " ", ff("socialBar:sameNetwork")]
                 }),
-                meta: Er.length
-              }), (0, Sr.jsx)(Jn.e, {
-                players: Er,
-                friends: Vr,
-                followsLeader: Wr
+                meta: uf.length
+              }), (0, zf.jsx)(is.d, {
+                players: uf,
+                friends: Lf,
+                followsLeader: tf
               })]
-            }), (0, Sr.jsxs)("div", {
+            }), (0, zf.jsxs)("div", {
               className: "SocialMenuBox SocialMenuFriends",
-              children: [Ur && (0, Sr.jsxs)("div", {
+              children: [Cf && (0, zf.jsxs)("div", {
                 className: "SocialMenuHiddenLocationWarning",
-                children: [(0, Sr.jsx)("div", {
+                children: [(0, zf.jsx)("div", {
                   className: "SocialMenuHiddenLocationWarningIcon",
-                  children: (0, Sr.jsx)(dr.e, {
+                  children: (0, zf.jsx)(Ef.b, {
                     name: "info-circle"
                   })
-                }), (0, Sr.jsx)("div", {
+                }), (0, zf.jsx)("div", {
                   className: "SocialMenuHiddenLocationWarningText",
-                  children: rr("socialBar:locationIsHidden")
+                  children: ff("socialBar:locationIsHidden")
                 })]
-              }), (0, Sr.jsx)(qn.c, {
-                label: (0, Sr.jsxs)(Sr.Fragment, {
-                  children: [(0, Sr.jsx)(dr.e, {
-                    name: yn.c
-                  }), " ", rr("socialBar:friends")]
+              }), (0, zf.jsx)(Ms.b, {
+                label: (0, zf.jsxs)(zf.Fragment, {
+                  children: [(0, zf.jsx)(Ef.b, {
+                    name: Hs.c
+                  }), " ", ff("socialBar:friends")]
                 }),
-                meta: (0, Sr.jsxs)(Sr.Fragment, {
-                  children: [Vr.length, Vr.length >= (0, Pr.b)(Br.getPlayerRanks()) && (0, Sr.jsx)("span", {
+                meta: (0, zf.jsxs)(zf.Fragment, {
+                  children: [Lf.length, Lf.length >= (0, ft.b)(Xf.getPlayerRanks()) && (0, zf.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: rr("socialBar:limitReached")
+                    children: ff("socialBar:limitReached")
                   })]
                 })
-              }), xr && (0, Sr.jsx)("div", {
+              }), ef && (0, zf.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, Sr.jsx)(Ar.d, {})
-              }), !xr && 0 === Vr.length && (0, Sr.jsx)("div", {
+                children: (0, zf.jsx)(Qf.d, {})
+              }), !ef && 0 === Lf.length && (0, zf.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: rr("socialBar:noFriends")
-              }), !xr && Vr.length > 0 && (0, Sr.jsx)("div", {
+                children: ff("socialBar:noFriends")
+              }), !ef && Lf.length > 0 && (0, zf.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, Sr.jsx)(Cd.c, {
+                children: (0, zf.jsx)(QE.e, {
                   lazyLoadedClassName: "SocialMenuFriendsLazy",
-                  observerUpdateDeps: [Vr],
-                  children: Vr.map(((rr, or) => (0, Sr.jsx)(Mn.h, {
-                    playerSocialPreview: rr,
+                  observerUpdateDeps: [Lf],
+                  children: Lf.map(((ff, If) => (0, zf.jsx)(xs.e, {
+                    playerSocialPreview: ff,
                     isFriend: !0,
                     hideFriendBadge: !0,
-                    onFriendRemoved: rr => {
-                      AW.e.removeFriendFromState(rr)
+                    onFriendRemoved: ff => {
+                      At.c.removeFriendFromState(ff)
                     },
-                    zIndex: Vr.length - or,
-                    children: (0, Sr.jsx)(Mn.d, {
-                      friend: rr,
-                      followsLeader: Wr,
+                    zIndex: Lf.length - If,
+                    children: (0, zf.jsx)(xs.c, {
+                      friend: ff,
+                      followsLeader: tf,
                       analyticsSurface: "social_menu"
                     })
-                  }, `${rr.name}_${rr.isError}`)))
+                  }, `${ff.name}_${ff.isError}`)))
                 })
               })]
             })]
@@ -10993,322 +10992,322 @@ export const modules = {
         })
       })
     }
-    var xS = or(4878),
-      VS = or(4164),
-      ZS = or(2848),
-      dS = or(4840),
-      RS = or(1871);
-    let gS = null,
-      XS = 0;
-    var nS = or(37512),
-      SS = or(1323),
-      ES = or(4679);
+    var nD = If(4836),
+      ED = If(4194),
+      aD = If(2932),
+      dD = If(4806),
+      cD = If(1918);
+    let sD = null,
+      DD = 0;
+    var zD = If(37492),
+      uD = If(1364),
+      XD = If(4641);
 
-    function BS(rr) {
+    function oD(ff) {
       let {
-        count: Wr,
-        claiming: or
-      } = rr;
+        count: tf,
+        claiming: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return 0 === Wr ? null : (0, Sr.jsx)(Xr.n, {
+        t: bf
+      } = (0, af.B)();
+      return 0 === tf ? null : (0, zf.jsx)(sf.q, {
         className: "SeasonPassClaimAllButton",
-        loading: or,
+        loading: If,
         onClick: () => {
-          lZ.d.claimAll().catch((rr => {
-            console.error("Failed to claim all season pass rewards", rr)
+          On.c.claimAll().catch((ff => {
+            console.error("Failed to claim all season pass rewards", ff)
           }))
         },
-        children: mr("seasonPass:claimAll", {
-          count: Wr
+        children: bf("seasonPass:claimAll", {
+          count: tf
         })
       })
     }
 
-    function NS(rr) {
+    function CD(ff) {
       let {
-        view: Wr,
-        claiming: or,
-        tabs: mr
-      } = rr;
+        view: tf,
+        claiming: If,
+        tabs: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), {
-        userContext: Vr
-      } = (0, Dr.d)(), {
-        config: gr,
-        state: Xr,
-        tier: nr,
-        xpIntoTier: Er,
-        xpForNextTier: Br,
-        placeholder: Nr
-      } = Wr, Ur = Date.now(), zr = (0, dS.q)(Wr, Ur), pr = nr >= gr.tierCount, Kr = !Nr && zr && !pr && Br > 0, Lr = Br > 0 && !pr ? Math.min(100, Er / Br * 100) : 100, lr = (0, dS.i)(Wr, Ur);
-      return (0, Sr.jsxs)("header", {
-        className: Zr()("SeasonPassHeader", {
-          SeasonPassHeaderWithTabs: null !== mr
+        t: ef
+      } = (0, af.B)(), {
+        userContext: Lf
+      } = (0, Uf.c)(), {
+        config: df,
+        state: sf,
+        tier: Df,
+        xpIntoTier: uf,
+        xpForNextTier: Xf,
+        placeholder: of
+      } = tf, Cf = Date.now(), wf = (0, dD.p)(tf, Cf), Jf = Df >= df.tierCount, rf = !of && wf && !Jf && Xf > 0, Tf = Xf > 0 && !Jf ? Math.min(100, uf / Xf * 100) : 100, Of = (0, dD.i)(tf, Cf);
+      return (0, zf.jsxs)("header", {
+        className: nf()("SeasonPassHeader", {
+          SeasonPassHeaderWithTabs: null !== bf
         }),
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "SeasonPassHeaderTitleRow",
-            children: [(0, Sr.jsx)("h1", {
+            children: [(0, zf.jsx)("h1", {
               className: "SeasonPassHeaderTitle",
-              children: xr("seasonPass:titleSeason", {
-                season: (0, pX.F)(xr, Xr.seasonId)
+              children: ef("seasonPass:titleSeason", {
+                season: (0, Tc.G)(ef, sf.seasonId)
               })
-            }), (0, Sr.jsx)(en.c, {
+            }), (0, zf.jsx)(Ns.b, {
               className: "SeasonPassHeaderInfo",
               icon: "circle-question",
-              hoverInfo: (0, Sr.jsxs)("ul", {
+              hoverInfo: (0, zf.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, Sr.jsx)("li", {
-                  children: xr("seasonPass:infoEarnXp", {
-                    xp: nS.d
+                children: [(0, zf.jsx)("li", {
+                  children: ef("seasonPass:infoEarnXp", {
+                    xp: zD.e
                   })
-                }), (0, Sr.jsx)("li", {
-                  children: xr("seasonPass:infoTiers", {
-                    xp: gr.xpPerTier,
-                    tiers: gr.tierCount
+                }), (0, zf.jsx)("li", {
+                  children: ef("seasonPass:infoTiers", {
+                    xp: df.xpPerTier,
+                    tiers: df.tierCount
                   })
-                }), (0, Sr.jsx)("li", {
-                  children: xr("seasonPass:infoTracks")
-                }), (0, Sr.jsx)("li", {
-                  children: xr("seasonPass:infoHyperLater")
+                }), (0, zf.jsx)("li", {
+                  children: ef("seasonPass:infoTracks")
+                }), (0, zf.jsx)("li", {
+                  children: ef("seasonPass:infoHyperLater")
                 })]
               })
             })]
-          }), (0, Sr.jsxs)("span", {
+          }), (0, zf.jsxs)("span", {
             className: "SeasonPassHeaderTimeLeft",
-            children: [(0, Sr.jsx)(dr.e, {
+            children: [(0, zf.jsx)(Ef.b, {
               name: "hourglass"
-            }), " ", zr ? xr("seasonPass:endsIn", {
-              time: (0, ES.c)((Wr.endsAtMs - Ur) / 6e4)
-            }) : (0, pX.d)(Wr.claimEndsAtMs, xr, Ur)]
+            }), " ", wf ? ef("seasonPass:endsIn", {
+              time: (0, XD.e)((tf.endsAtMs - Cf) / 6e4)
+            }) : (0, Tc.d)(tf.claimEndsAtMs, ef, Cf)]
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: xr("seasonPass:tier"),
-              "aria-label": Nr ? void 0 : `${xr("seasonPass:tier")} ${nr}`,
-              children: !Nr && nr
-            }), (0, Sr.jsxs)("div", {
+              title: ef("seasonPass:tier"),
+              "aria-label": of ? void 0 : `${ef("seasonPass:tier")} ${Df}`,
+              children: !of && Df
+            }), (0, zf.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": Nr ? void 0 : Math.round(Lr),
-              "aria-busy": Nr,
-              children: [(0, Sr.jsx)("div", {
+              "aria-valuenow": of ? void 0 : Math.round(Tf),
+              "aria-busy": of,
+              children: [(0, zf.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${Lr}%`
+                  width: `${Tf}%`
                 }
-              }), (0, Sr.jsxs)("span", {
+              }), (0, zf.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [!Nr && pr && xr("seasonPass:passComplete"), Kr && xr("seasonPass:xpProgress", {
-                  xp: Er,
-                  xpForNextTier: Br
+                children: [!of && Jf && ef("seasonPass:passComplete"), rf && ef("seasonPass:xpProgress", {
+                  xp: uf,
+                  xpForNextTier: Xf
                 })]
               })]
-            }), Kr && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [(0, Sr.jsx)(dr.e, {
+            }), rf && (0, zf.jsxs)(zf.Fragment, {
+              children: [(0, zf.jsx)(Ef.b, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, Sr.jsx)("span", {
+              }), (0, zf.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: nr + 1
+                children: Df + 1
               })]
             })]
-          }), (0, Sr.jsxs)("div", {
+          }), (0, zf.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [zr && !pr && lr && (0, Sr.jsxs)("span", {
+            children: [wf && !Jf && Of && (0, zf.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, Sr.jsx)(dr.e, {
+              children: [(0, zf.jsx)(Ef.b, {
                 name: "angles-up"
-              }), " ", xr("seasonPass:xpBoostActive", {
-                multiplier: lr.multiplier,
-                time: (0, ES.c)(Math.ceil((lr.endsAtMs - Ur) / 6e4))
+              }), " ", ef("seasonPass:xpBoostActive", {
+                multiplier: Of.multiplier,
+                time: (0, XD.e)(Math.ceil((Of.endsAtMs - Cf) / 6e4))
               })]
-            }), zr && !pr && !lr && (0, Sr.jsx)("span", {
+            }), wf && !Jf && !Of && (0, zf.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: xr("seasonPass:playToEarn")
-            }), Vr.type === SS.c.ANONYMOUS && (0, Sr.jsx)("span", {
+              children: ef("seasonPass:playToEarn")
+            }), Lf.type === uD.e.ANONYMOUS && (0, zf.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: xr("seasonPass:logInToKeep")
+              children: ef("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, Sr.jsx)(BS, {
-          count: Wr.claimable.length,
-          claiming: or
-        }), null !== mr && (0, Sr.jsx)(IV.e, {
+        }), (0, zf.jsx)(oD, {
+          count: tf.claimable.length,
+          claiming: If
+        }), null !== bf && (0, zf.jsx)(hL.b, {
           className: "SeasonPassHeaderTabs",
-          ariaLabel: xr("seasonPass:title"),
+          ariaLabel: ef("seasonPass:title"),
           options: [{
             value: "pass",
-            label: xr("seasonPass:passTab")
+            label: ef("seasonPass:passTab")
           }, {
             value: "gifting",
-            label: `\ud83c\udf81 ${xr("seasonPass:giftingTab")}`
+            label: `\ud83c\udf81 ${ef("seasonPass:giftingTab")}`
           }],
-          value: mr.value,
-          onChange: mr.onChange,
+          value: bf.value,
+          onChange: bf.onChange,
           padTabs: "2"
         })]
       })
     }
-    var US = or(4715),
-      zS = or(4589),
-      DS = or(4702),
-      pS = or(37486),
-      KS = or(682);
-    var LS = or(4717),
-      lS = or(4489),
-      QS = or(4528),
-      FS = or(37520),
-      aS = or(4193),
-      CS = or(4202);
+    var wD = If(4678),
+      UD = If(4548),
+      JD = If(4667),
+      rD = If(37471),
+      TD = If(716);
+    var OD = If(4680),
+      kD = If(4468),
+      KD = If(4503),
+      lD = If(37501),
+      BD = If(4217),
+      QD = If(4225);
 
-    function AS(rr) {
+    function YD(ff) {
       let {
-        reward: Wr
-      } = rr;
+        reward: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), {
-        userContext: mr
-      } = (0, Dr.d)(), xr = (0, zr.d)(), Vr = mr.getOwnedCosmeticPacks(), Zr = (0, pX.t)(Wr);
-      if ("cosmetic" !== Wr.kind || null === Wr.pack || !Vr.includes(Wr.pack) || null === Zr) return null;
-      const gr = function(rr, Wr, or) {
-        if (0 === Object.keys(or.cosmetics).length) return null === or.emote ? null : (0, aS.v)(rr).includes(or.emote) ? [] : [
-          ["emote", (0, aS.p)(rr, or.emote)]
+        t: If
+      } = (0, af.B)(), {
+        userContext: bf
+      } = (0, Uf.c)(), ef = (0, wf.e)(), Lf = bf.getOwnedCosmeticPacks(), nf = (0, Tc.v)(tf);
+      if ("cosmetic" !== tf.kind || null === tf.pack || !Lf.includes(tf.pack) || null === nf) return null;
+      const df = function(ff, tf, If) {
+        if (0 === Object.keys(If.cosmetics).length) return null === If.emote ? null : (0, BD.o)(ff).includes(If.emote) ? [] : [
+          ["emote", (0, BD.f)(ff, If.emote)]
         ];
-        const mr = (0, CS.e)(rr.dailyDrop, Wr);
-        return (0, aS.r)(or.cosmetics, rr.getPlayerCosmetics(), Wr, ((rr, Wr) => (0, CS.f)(mr, rr, Wr)))
-      }(mr, Vr, Zr);
-      if (null === gr) return null;
-      const nr = 0 === gr.length;
-      return (0, Sr.jsxs)(Xr.e, {
+        const bf = (0, QD.d)(ff.dailyDrop, tf);
+        return (0, BD.i)(If.cosmetics, ff.getPlayerCosmetics(), tf, ((ff, tf) => (0, QD.h)(bf, ff, tf)))
+      }(bf, Lf, nf);
+      if (null === df) return null;
+      const Df = 0 === df.length;
+      return (0, zf.jsxs)(sf.i, {
         className: "SeasonPassRewardPreviewEquip",
-        disabled: nr,
+        disabled: Df,
         onClick: () => {
-          (0, FS.d)(mr, gr), xr()
+          (0, lD.d)(bf, df), ef()
         },
-        children: [nr && (0, Sr.jsx)(dr.e, {
+        children: [Df && (0, zf.jsx)(Ef.b, {
           name: "check"
-        }), or(nr ? "seasonPass:equipped" : "seasonPass:equip")]
+        }), If(Df ? "seasonPass:equipped" : "seasonPass:equip")]
       })
     }
-    or(4829);
+    If(4795);
 
-    function fS(rr, Wr, or, mr, xr) {
-      const Vr = (0, Sr.jsxs)(Sr.Fragment, {
-        children: [(0, Sr.jsx)("div", {
+    function AD(ff, tf, If, bf, ef) {
+      const Lf = (0, zf.jsxs)(zf.Fragment, {
+        children: [(0, zf.jsx)("div", {
           className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, Sr.jsx)(US.e, {
-            reward: or
+          children: (0, zf.jsx)(wD.d, {
+            reward: If
           })
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, Sr.jsx)("b", {
-            children: rr("seasonPass:skipCardTitle", {
-              tier: mr
+          children: [(0, zf.jsx)("b", {
+            children: ff("seasonPass:skipCardTitle", {
+              tier: bf
             })
-          }), (0, Sr.jsx)("span", {
-            children: rr("seasonPass:skipCardDetail", {
-              reward: (0, pX.n)(or, rr, Wr)
+          }), (0, zf.jsx)("span", {
+            children: ff("seasonPass:skipCardDetail", {
+              reward: (0, Tc.n)(If, ff, tf)
             })
           })]
         })]
       });
-      return (0, Mg.g)(rr("seasonPass:skipTitle"), Vr, xr, "seasonPassSkip")
+      return (0, Zd.o)(ff("seasonPass:skipTitle"), Lf, ef, "seasonPassSkip")
     }
-    async function wS(rr, Wr) {
-      const or = await lZ.d.skipToTier(rr, Wr);
-      return oW.premiumCurrencyWalletStore.refresh(), null === or && (0, yW.reportAnalyticsClick)({
+    async function SD(ff, tf) {
+      const If = await On.c.skipToTier(ff, tf);
+      return et.premiumCurrencyWalletStore.refresh(), null === If && (0, Ht.reportAnalyticsClick)({
         id: "season_pass.skip_done",
-        value: `${rr}:${Wr}`
-      }), or
+        value: `${ff}:${tf}`
+      }), If
     }
-    var OS = or(4820);
+    var VD = If(4791);
 
-    function kS(rr, Wr) {
-      (0, NW.usePurchasesAllowed)(), (0, BW.i)();
-      const or = Wr && (0, WX.h)(Yr.f.id, Date.now());
-      return (0, jd.m)() && (!rr || or)
+    function jD(ff, tf) {
+      (0, wt.usePurchasesAllowed)(), (0, Ct.k)();
+      const If = tf && (0, ec.f)(gf.e.id, Date.now());
+      return (0, fa.l)() && (!ff || If)
     }
 
-    function hS(rr) {
+    function RD(ff) {
       let {
-        waitingCount: Wr,
-        hasHyperRank: or,
-        accruing: mr
-      } = rr;
+        waitingCount: tf,
+        hasHyperRank: If,
+        accruing: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = kS(or, mr), dr = mr && (0, WX.h)(Yr.f.id, Date.now()), gr = (0, OS.h)(Vr && dr);
-      if (!Vr) return null;
-      const nr = () => {
-          (0, JW.c)({
-            productId: tg.k.id,
+        t: ef
+      } = (0, af.B)(), Lf = jD(If, bf), Ef = bf && (0, ec.f)(gf.e.id, Date.now()), df = (0, VD.e)(Lf && Ef);
+      if (!Lf) return null;
+      const Df = () => {
+          (0, it.b)({
+            productId: hd.j.id,
             start: "ask",
             source: "seasonPassGift"
           })
         },
-        Er = Zr()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: gr
+        uf = nf()("SeasonPassHyperUpsell", {
+          SeasonPassHyperUpsellWithTierGift: df
         });
-      return or ? (0, Sr.jsxs)("div", {
-        className: Er,
-        children: [(0, Sr.jsxs)(Xr.z, {
+      return If ? (0, zf.jsxs)("div", {
+        className: uf,
+        children: [(0, zf.jsxs)(sf.z, {
           className: "SeasonPassHyperUpsellButton",
-          onClick: nr,
-          children: [qg.c, " ", xr("homePage:giftHyperRank")]
-        }), gr && (0, Sr.jsx)(OS.d, {
+          onClick: Df,
+          children: [Md.b, " ", ef("homePage:giftHyperRank")]
+        }), df && (0, zf.jsx)(VD.d, {
           className: "SeasonPassHyperUpsellButtonTierGift",
           source: "seasonPassTierGift"
         })]
-      }) : (0, Sr.jsxs)("div", {
-        className: Er,
-        children: [Wr > 0 && (0, Sr.jsx)("span", {
+      }) : (0, zf.jsxs)("div", {
+        className: uf,
+        children: [tf > 0 && (0, zf.jsx)("span", {
           className: "SeasonPassHyperUpsellText",
-          children: 1 === Wr ? xr("seasonPass:hyperRewardWaiting") : xr("seasonPass:hyperRewardsWaiting", {
-            count: Wr
+          children: 1 === tf ? ef("seasonPass:hyperRewardWaiting") : ef("seasonPass:hyperRewardsWaiting", {
+            count: tf
           })
-        }), (0, Sr.jsxs)("span", {
+        }), (0, zf.jsxs)("span", {
           className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, Sr.jsxs)(Xr.z, {
+          children: [(0, zf.jsxs)(sf.z, {
             className: "SeasonPassHyperUpsellButton",
             onClick: () => {
-              cS("seasonPass")
+              PD("seasonPass")
             },
-            children: [(0, Sr.jsx)(yd.b, {}), " ", xr("homePage:getHyperRank")]
-          }), Wr > 0 && (0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)(FE.c, {}), " ", ef("homePage:getHyperRank")]
+          }), tf > 0 && (0, zf.jsx)("span", {
             className: "SeasonPassHyperUpsellCount",
-            children: Wr
+            children: tf
           })]
-        }), dr && (0, Sr.jsxs)("span", {
+        }), Ef && (0, zf.jsxs)("span", {
           className: "SeasonPassHyperUpsellGifts",
-          children: [(0, Sr.jsxs)(Xr.cb, {
+          children: [(0, zf.jsxs)(sf.db, {
             className: "SeasonPassHyperUpsellGift",
-            ariaLabel: xr("homePage:giftHyperRank"),
-            onClick: nr,
-            children: [qg.c, gr ? (0, Sr.jsxs)(Sr.Fragment, {
-              children: [(0, Sr.jsxs)("span", {
+            ariaLabel: ef("homePage:giftHyperRank"),
+            onClick: Df,
+            children: [Md.b, df ? (0, zf.jsxs)(zf.Fragment, {
+              children: [(0, zf.jsxs)("span", {
                 className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", xr("homePage:giftHyperRank")]
-              }), (0, Sr.jsxs)("span", {
+                children: [" ", ef("homePage:giftHyperRank")]
+              }), (0, zf.jsxs)("span", {
                 className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", xr("general:gift")]
+                children: [" ", ef("general:gift")]
               })]
-            }) : (0, Sr.jsxs)("span", {
+            }) : (0, zf.jsxs)("span", {
               className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", xr("general:gift")]
+              children: [" ", ef("general:gift")]
             })]
-          }), gr && (0, Sr.jsx)(OS.d, {
+          }), df && (0, zf.jsx)(VD.d, {
             className: "SeasonPassHyperUpsellTierGift",
             source: "seasonPassTierGift"
           })]
@@ -11316,1737 +11315,1737 @@ export const modules = {
       })
     }
 
-    function cS(rr) {
-      (0, WX.h)(Yr.f.id, Date.now()) ? (0, JW.c)({
-        productId: tg.k.id,
+    function PD(ff) {
+      (0, ec.f)(gf.e.id, Date.now()) ? (0, it.b)({
+        productId: hd.j.id,
         start: "me",
-        source: rr
-      }) : (0, MW.n)({
+        source: ff
+      }) : (0, xt.k)({
         mode: "self",
-        source: rr,
+        source: ff,
         openItem: "superRank"
       })
     }
 
-    function bS(rr) {
+    function yD(ff) {
       let {
-        reward: Wr,
-        rewardKey: or,
-        tileState: xr,
-        claiming: Vr,
-        hasHyperRank: Zr,
-        skipPrice: gr,
-        confirmedSkipPrice: nr,
-        onClaim: Er,
-        closePreview: Br,
-        reopenPreview: Nr
-      } = rr;
+        reward: tf,
+        rewardKey: If,
+        tileState: ef,
+        claiming: Lf,
+        hasHyperRank: nf,
+        skipPrice: df,
+        confirmedSkipPrice: Df,
+        onClaim: uf,
+        closePreview: Xf,
+        reopenPreview: of
+      } = ff;
       const {
-        t: Ur,
-        selectedLanguage: zr
-      } = (0, Rr.v)(), Dr = (0, NW.usePurchasesAllowed)(), [pr, Kr] = (0, mr.useState)(!1), [Lr, lr] = (0, mr.useState)(null), Qr = (0, mr.useRef)(!1), Fr = (0, mr.useRef)(!0), {
-        tier: ar
-      } = or;
-      (0, mr.useEffect)((() => (Fr.current = !0, () => {
-        Fr.current = !1
-      })), []), (0, mr.useEffect)((() => {
-        null === nr || Qr.current || (Qr.current = !0, Kr(!0), wS(ar, nr).then((rr => {
-          Fr.current ? (Kr(!1), lr(rr)) : null !== rr && Mo.i.showMessage({
-            translationKey: rr
+        t: Cf,
+        selectedLanguage: wf
+      } = (0, af.B)(), Uf = (0, wt.usePurchasesAllowed)(), [Jf, rf] = (0, bf.useState)(!1), [Tf, Of] = (0, bf.useState)(null), kf = (0, bf.useRef)(!1), Kf = (0, bf.useRef)(!0), {
+        tier: lf
+      } = If;
+      (0, bf.useEffect)((() => (Kf.current = !0, () => {
+        Kf.current = !1
+      })), []), (0, bf.useEffect)((() => {
+        null === Df || kf.current || (kf.current = !0, rf(!0), SD(lf, Df).then((ff => {
+          Kf.current ? (rf(!1), Of(ff)) : null !== ff && GI.j.showMessage({
+            translationKey: ff
           })
         })))
-      }), [nr, ar]);
-      return (0, Sr.jsxs)(Sr.Fragment, {
-        children: [(0, Sr.jsxs)("div", {
+      }), [Df, lf]);
+      return (0, zf.jsxs)(zf.Fragment, {
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === xr && (0, Sr.jsx)(AS, {
-            reward: Wr
-          }), "claimable" === xr && (0, Sr.jsx)(Xr.n, {
-            loading: Vr,
+          children: ["claimed" === ef && (0, zf.jsx)(YD, {
+            reward: tf
+          }), "claimable" === ef && (0, zf.jsx)(sf.q, {
+            loading: Lf,
             padDefaultFocus: !0,
-            onClick: Er,
-            children: Ur("seasonPass:claimShort")
-          }), (null !== gr || pr) && (0, Sr.jsx)(Xr.n, {
+            onClick: uf,
+            children: Cf("seasonPass:claimShort")
+          }), (null !== df || Jf) && (0, zf.jsx)(sf.q, {
             className: "SeasonPassRewardPreviewSkip",
-            loading: pr,
+            loading: Jf,
             padDefaultFocus: !0,
             onClick: () => {
-              null !== gr && (async rr => {
-                Br();
-                const or = await fS(Ur, zr.code, Wr, ar, rr);
-                Nr(or ? rr : null)
-              })(gr)
+              null !== df && (async ff => {
+                Xf();
+                const If = await AD(Cf, wf.code, tf, lf, ff);
+                of(If ? ff : null)
+              })(df)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${ar}:${gr}`
+              value: `${lf}:${df}`
             },
-            children: (0, Sr.jsxs)("span", {
+            children: (0, zf.jsxs)("span", {
               className: "SeasonPassRewardPreviewSkipLabel",
-              children: [Ur("seasonPass:skipToTier", {
-                tier: ar
-              }), (0, Sr.jsx)("span", {
+              children: [Cf("seasonPass:skipToTier", {
+                tier: lf
+              }), (0, zf.jsx)("span", {
                 children: "\xb7"
-              }), (0, Sr.jsx)(Fn.e, {
-                amount: null !== gr && void 0 !== gr ? gr : nr
+              }), (0, zf.jsx)(ls.b, {
+                amount: null !== df && void 0 !== df ? df : Df
               })]
             })
-          }), !Zr && Dr && (0, Sr.jsxs)(Xr.z, {
+          }), !nf && Uf && (0, zf.jsxs)(sf.z, {
             className: "SeasonPassRewardPreviewHyper",
             onClick: () => {
-              Br(), cS("seasonPassLocked")
+              Xf(), PD("seasonPassLocked")
             },
             analyticsClick: {
               id: "season_pass.get_hyper",
-              value: "cosmetic" === Wr.kind ? Wr.id : Wr.kind
+              value: "cosmetic" === tf.kind ? tf.id : tf.kind
             },
-            children: [(0, Sr.jsx)(yd.b, {}), " ", Ur("homePage:getHyperRank")]
+            children: [(0, zf.jsx)(FE.c, {}), " ", Cf("homePage:getHyperRank")]
           })]
-        }), null !== Lr && (0, Sr.jsxs)("div", {
+        }), null !== Tf && (0, zf.jsxs)("div", {
           className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, Sr.jsx)(dr.e, {
+          children: [(0, zf.jsx)(Ef.b, {
             name: "triangle-exclamation"
-          }), " ", Ur(Lr)]
+          }), " ", Cf(Tf)]
         })]
       })
     }
-    let GS = null;
+    let mD = null;
 
-    function tS(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      eS((0, Sr.jsx)(MS, {
-        reward: rr,
-        rewardKey: Wr,
-        confirmedSkipPrice: or
+    function hD(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      vD((0, zf.jsx)(ZD, {
+        reward: ff,
+        rewardKey: tf,
+        confirmedSkipPrice: If
       }))
     }
 
-    function eS(rr) {
-      const Wr = WW.NotificationProvider.showCustomPopup({
-        body: rr
+    function vD(ff) {
+      const tf = bt.NotificationProvider.showCustomPopup({
+        body: ff
       });
-      GS = Wr, Wr.getResult().finally((() => {
-        GS === Wr && (GS = null)
+      mD = tf, tf.getResult().finally((() => {
+        mD === tf && (mD = null)
       }))
     }
 
-    function IS() {
-      var rr;
-      null === (rr = GS) || void 0 === rr || rr.tearDownNotification()
+    function ND() {
+      var ff;
+      null === (ff = mD) || void 0 === ff || ff.tearDownNotification()
     }
-    const vS = {
+    const GD = {
       claimed: "check",
       claimable: "gift",
       needsHyper: "lock",
       locked: "lock"
     };
 
-    function MS(rr) {
-      var Wr;
+    function ZD(ff) {
+      var tf;
       let {
-        reward: or,
-        rewardKey: xr,
-        confirmedSkipPrice: Vr
-      } = rr;
+        reward: If,
+        rewardKey: ef,
+        confirmedSkipPrice: Lf
+      } = ff;
       const {
-        t: gr,
-        selectedLanguage: Xr
-      } = (0, Rr.v)(), {
-        userContext: nr
-      } = (0, Dr.d)(), Er = (0, lZ.h)("listen"), Br = "loaded" === Er.status ? Er.view : null, Nr = (0, pX.x)(or), Ur = (0, mr.useMemo)((() => null === Nr ? (0, pX.t)(or) : null), [or, Nr]), {
-        tier: zr,
-        track: pr
-      } = xr, Kr = null !== Br && zr === Br.config.tierCount, Lr = null !== (Wr = null === Br || void 0 === Br ? void 0 : Br.tileState(xr)) && void 0 !== Wr ? Wr : null, lr = (0, LS.f)((0, pX.q)(or));
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${pr}`, {
-          SeasonPassRewardPreviewFinal: Kr
+        t: df,
+        selectedLanguage: sf
+      } = (0, af.B)(), {
+        userContext: Df
+      } = (0, Uf.c)(), uf = (0, On.g)("listen"), Xf = "loaded" === uf.status ? uf.view : null, of = (0, Tc.y)(If), Cf = (0, bf.useMemo)((() => null === of ? (0, Tc.v)(If) : null), [If, of]), {
+        tier: wf,
+        track: Jf
+      } = ef, rf = null !== Xf && wf === Xf.config.tierCount, Tf = null !== (tf = null === Xf || void 0 === Xf ? void 0 : Xf.tileState(ef)) && void 0 !== tf ? tf : null, Of = (0, OD.f)((0, Tc.q)(If));
+      return (0, zf.jsxs)("div", {
+        className: nf()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${Jf}`, {
+          SeasonPassRewardPreviewFinal: rf
         }),
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, Sr.jsx)("span", {
+          children: [(0, zf.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: gr("seasonPass:previewTier", {
-              tier: zr
+            children: df("seasonPass:previewTier", {
+              tier: wf
             })
-          }), (0, Sr.jsxs)("span", {
+          }), (0, zf.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === pr ? (0, Sr.jsx)(yd.b, {}) : (0, Sr.jsx)(dr.e, {
+            children: ["hyper" === Jf ? (0, zf.jsx)(FE.c, {}) : (0, zf.jsx)(Ef.b, {
               name: "star"
-            }), gr("hyper" === pr ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), Kr && (0, Sr.jsx)("span", {
+            }), df("hyper" === Jf ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
+          }), rf && (0, zf.jsx)("span", {
             className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: gr("seasonPass:finalReward")
+            children: df("seasonPass:finalReward")
           })]
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: (0, pX.n)(or, gr, Xr.code)
-        }), (0, Sr.jsxs)("div", {
-          className: Zr()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== lr.src
+          children: (0, Tc.n)(If, df, sf.code)
+        }), (0, zf.jsxs)("div", {
+          className: nf()("SeasonPassRewardPreviewStage", {
+            SeasonPassRewardPreviewStageGameArt: null !== Of.src
           }),
-          style: null !== lr.src ? {
-            "--previewGameArt": `url("${lr.src}")`
+          style: null !== Of.src ? {
+            "--previewGameArt": `url("${Of.src}")`
           } : void 0,
-          children: [null !== Nr && (0, Sr.jsx)("div", {
+          children: [null !== of && (0, zf.jsx)("div", {
             className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, Sr.jsx)(lS.e, {
-              profileEffect: Nr,
-              name: nr.getPlayerName(),
-              cosmetics: nr.getPlayerCosmetics()
+            children: (0, zf.jsx)(kD.d, {
+              profileEffect: of,
+              name: Df.getPlayerName(),
+              cosmetics: Df.getPlayerCosmetics()
             })
-          }), null !== Ur && (0, Sr.jsx)(HS, {
-            outfit: Ur
-          }), null === Nr && null === Ur && (0, Sr.jsx)("div", {
+          }), null !== Cf && (0, zf.jsx)(MD, {
+            outfit: Cf
+          }), null === of && null === Cf && (0, zf.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, Sr.jsx)(US.e, {
-              reward: or
+            children: (0, zf.jsx)(wD.d, {
+              reward: If
             })
           })]
-        }), null !== Br && null !== Lr && "empty" !== Lr && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsxs)("div", {
-            className: Zr()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${Lr}`),
-            children: [(0, Sr.jsx)(dr.e, {
-              name: vS[Lr]
-            }), JS(gr, Br, xr, Lr, "superGemBonus" === or.kind)]
-          }), (0, Sr.jsx)(bS, {
-            reward: or,
-            rewardKey: xr,
-            tileState: Lr,
-            claiming: "loaded" === Er.status && Er.claimingKeys.has((0, dS.t)(xr)),
-            hasHyperRank: Br.state.hasHyperRank,
-            skipPrice: (0, dS.q)(Br) && ("free" === pr || Br.state.hasHyperRank) ? (0, DS.j)(Br.config, Br.state.xp, zr) : null,
-            confirmedSkipPrice: Vr,
+        }), null !== Xf && null !== Tf && "empty" !== Tf && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsxs)("div", {
+            className: nf()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${Tf}`),
+            children: [(0, zf.jsx)(Ef.b, {
+              name: GD[Tf]
+            }), xD(df, Xf, ef, Tf, "superGemBonus" === If.kind)]
+          }), (0, zf.jsx)(yD, {
+            reward: If,
+            rewardKey: ef,
+            tileState: Tf,
+            claiming: "loaded" === uf.status && uf.claimingKeys.has((0, dD.r)(ef)),
+            hasHyperRank: Xf.state.hasHyperRank,
+            skipPrice: (0, dD.p)(Xf) && ("free" === Jf || Xf.state.hasHyperRank) ? (0, JD.i)(Xf.config, Xf.state.xp, wf) : null,
+            confirmedSkipPrice: Lf,
             onClaim: () => {
-              lZ.d.claim(xr)
+              On.c.claim(ef)
             },
-            closePreview: IS,
-            reopenPreview: rr => {
-              tS(or, xr, rr)
+            closePreview: ND,
+            reopenPreview: ff => {
+              hD(If, ef, ff)
             }
           })]
         })]
       })
     }
 
-    function JS(rr, Wr, or, mr, xr) {
+    function xD(ff, tf, If, bf, ef) {
       let {
-        tier: Vr,
-        track: Zr
-      } = or;
-      const dr = "hyper" === Zr && !Wr.state.hasHyperRank;
-      switch (mr) {
+        tier: Lf,
+        track: nf
+      } = If;
+      const Ef = "hyper" === nf && !tf.state.hasHyperRank;
+      switch (bf) {
         case "claimed":
-          return rr("seasonPass:claimed");
+          return ff("seasonPass:claimed");
         case "claimable":
-          return rr(xr ? "superGemBonuses:previewClaimable" : "seasonPass:previewClaimable");
+          return ff(ef ? "superGemBonuses:previewClaimable" : "seasonPass:previewClaimable");
         case "needsHyper":
-          return rr("seasonPass:previewNeedsHyper");
+          return ff("seasonPass:previewNeedsHyper");
         default:
-          return (0, dS.q)(Wr) ? rr(dr ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: Vr
-          }) : rr("seasonPass:seasonOver")
+          return (0, dD.p)(tf) ? ff(Ef ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
+            tier: Lf
+          }) : ff("seasonPass:seasonOver")
       }
     }
 
-    function qS(rr) {
-      return void 0 !== rr && !((Wr = rr).endsWith("_none") || Wr === KS.f);
-      var Wr
+    function iD(ff) {
+      return void 0 !== ff && !((tf = ff).endsWith("_none") || tf === TD.h);
+      var tf
     }
 
-    function HS(rr) {
+    function MD(ff) {
       let {
-        outfit: Wr
-      } = rr;
+        outfit: tf
+      } = ff;
       const {
-        userContext: or
-      } = (0, Dr.d)(), xr = (0, mr.useRef)(null), {
-        previewEmote: Vr,
-        playEmote: Zr
-      } = (0, QS.b)(), dr = Wr.emote;
-      return (0, Sr.jsx)("div", {
+        userContext: If
+      } = (0, Uf.c)(), ef = (0, bf.useRef)(null), {
+        previewEmote: Lf,
+        playEmote: nf
+      } = (0, KD.e)(), Ef = tf.emote;
+      return (0, zf.jsx)("div", {
         className: "SeasonPassRewardPreviewCharacter",
-        children: (0, Sr.jsx)(mr.Suspense, {
-          fallback: (0, Sr.jsx)(Ar.d, {}),
-          children: (0, Sr.jsx)(FX.b, {
-            ref: xr,
+        children: (0, zf.jsx)(bf.Suspense, {
+          fallback: (0, zf.jsx)(Qf.d, {}),
+          children: (0, zf.jsx)(Bc.e, {
+            ref: ef,
             framing: "showcase",
-            forcedCosmetics: Wr.cosmetics,
-            turntableFromYaw: qS(Wr.cosmetics.cape) || qS(Wr.cosmetics.back) ? pS.c.showcase.yaw : null,
-            BX: Vr.id,
-            emotePlaySeq: Vr.seq,
+            forcedCosmetics: tf.cosmetics,
+            turntableFromYaw: iD(tf.cosmetics.cape) || iD(tf.cosmetics.back) ? rD.e.showcase.yaw : null,
+            uc: Lf.id,
+            emotePlaySeq: Lf.seq,
             onReady: () => {
-              var rr, Wr;
-              null === (rr = xr.current) || void 0 === rr || rr.resetCamera(), null === (Wr = xr.current) || void 0 === Wr || Wr.setAllCosmetics(or.getPlayerCosmetics())
+              var ff, tf;
+              null === (ff = ef.current) || void 0 === ff || ff.resetCamera(), null === (tf = ef.current) || void 0 === tf || tf.setAllCosmetics(If.getPlayerCosmetics())
             },
             onDrawn: () => {
-              null !== dr && Zr(dr)
+              null !== Ef && nf(Ef)
             }
           })
         })
       })
     }
 
-    function uS(rr) {
+    function WD(ff) {
       let {
-        view: Wr
-      } = rr;
+        view: tf
+      } = ff;
       const {
-        t: or,
-        selectedLanguage: xr
-      } = (0, Rr.v)(), {
-        config: Vr,
-        state: Zr
-      } = Wr, dr = Vr.tierCount, gr = (0, dS.q)(Wr) ? (0, DS.j)(Vr, Zr.xp, dr) : null, [nr, Er] = (0, mr.useState)(null), Br = (0, mr.useRef)(!0);
-      if ((0, mr.useEffect)((() => (Br.current = !0, () => {
-          Br.current = !1
-        })), []), null === gr && null === nr) return null;
-      return (0, Sr.jsx)("div", {
+        t: If,
+        selectedLanguage: ef
+      } = (0, af.B)(), {
+        config: Lf,
+        state: nf
+      } = tf, Ef = Lf.tierCount, df = (0, dD.p)(tf) ? (0, JD.i)(Lf, nf.xp, Ef) : null, [Df, uf] = (0, bf.useState)(null), Xf = (0, bf.useRef)(!0);
+      if ((0, bf.useEffect)((() => (Xf.current = !0, () => {
+          Xf.current = !1
+        })), []), null === df && null === Df) return null;
+      return (0, zf.jsx)("div", {
         className: "SeasonPassTrackUnlockAll",
-        children: (0, Sr.jsx)(en.e, {
-          tooltipInner: (0, Sr.jsx)("div", {
+        children: (0, zf.jsx)(Ns.c, {
+          tooltipInner: (0, zf.jsx)("div", {
             className: "CircleInfoTooltip",
-            children: or(Zr.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+            children: If(nf.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
           }),
           placement: "top",
-          children: (0, Sr.jsx)(Xr.n, {
-            loading: null !== nr,
+          children: (0, zf.jsx)(sf.q, {
+            loading: null !== Df,
             onClick: () => {
-              null !== gr && null === nr && (async rr => {
-                const Wr = (0, DS.g)(Vr, {
-                  tier: dr,
-                  track: Zr.hasHyperRank ? "hyper" : "free"
+              null !== df && null === Df && (async ff => {
+                const tf = (0, JD.g)(Lf, {
+                  tier: Ef,
+                  track: nf.hasHyperRank ? "hyper" : "free"
                 });
-                if (!await fS(or, xr.code, Wr, dr, rr)) return;
-                Er(rr);
-                const mr = await wS(dr, rr);
-                Br.current && Er(null), null !== mr && Mo.i.showMessage({
-                  translationKey: mr
+                if (!await AD(If, ef.code, tf, Ef, ff)) return;
+                uf(ff);
+                const bf = await SD(Ef, ff);
+                Xf.current && uf(null), null !== bf && GI.j.showMessage({
+                  translationKey: bf
                 })
-              })(gr)
+              })(df)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${dr}:${gr}`
+              value: `${Ef}:${df}`
             },
-            children: (0, Sr.jsxs)("span", {
+            children: (0, zf.jsxs)("span", {
               className: "SeasonPassTrackUnlockAllLabel",
-              children: [or("seasonPass:unlockAll"), (0, Sr.jsx)("span", {
+              children: [If("seasonPass:unlockAll"), (0, zf.jsx)("span", {
                 children: "\xb7"
-              }), (0, Sr.jsx)(Fn.e, {
-                amount: null !== gr && void 0 !== gr ? gr : nr
+              }), (0, zf.jsx)(ls.b, {
+                amount: null !== df && void 0 !== df ? df : Df
               })]
             })
           })
         })
       })
     }
-    var TS = or(37524),
-      YS = or(6399);
-    const sS = {
+    var qD = If(37508),
+      gD = If(6420);
+    const pD = {
       display: "none"
     };
 
-    function yS(rr) {
-      const [Wr, or] = (0, mr.useState)({
-        show: rr,
+    function FD(ff) {
+      const [tf, If] = (0, bf.useState)({
+        show: ff,
         key: 0,
         hiddenKeys: []
       });
-      Wr.show !== rr && or(rr ? {
-        ...Wr,
-        show: rr
+      tf.show !== ff && If(ff ? {
+        ...tf,
+        show: ff
       } : {
-        show: rr,
-        key: Wr.key + 1,
-        hiddenKeys: [...Wr.hiddenKeys, Wr.key]
+        show: ff,
+        key: tf.key + 1,
+        hiddenKeys: [...tf.hiddenKeys, tf.key]
       });
-      const xr = Wr.hiddenKeys.length > 0;
-      return (0, mr.useEffect)((() => {
-        if (xr) return (0, Yg.e)((() => {
-          or((rr => ({
-            ...rr,
+      const ef = tf.hiddenKeys.length > 0;
+      return (0, bf.useEffect)((() => {
+        if (ef) return (0, pd.e)((() => {
+          If((ff => ({
+            ...ff,
             hiddenKeys: []
           })))
         }), {
           timeoutMs: 2e3
         })
-      }), [xr]), rr ? {
-        keys: [...Wr.hiddenKeys, Wr.key],
-        shownKey: Wr.key
+      }), [ef]), ff ? {
+        keys: [...tf.hiddenKeys, tf.key],
+        shownKey: tf.key
       } : {
-        keys: Wr.hiddenKeys,
+        keys: tf.hiddenKeys,
         shownKey: null
       }
     }
 
-    function iS(rr) {
-      var Wr, or;
+    function HD(ff) {
+      var tf, If;
       let {
-        view: xr,
-        claimingKeys: Vr,
-        hyperWaitingCount: dr,
-        onClaim: gr,
-        hidden: Xr = !1
-      } = rr;
+        view: ef,
+        claimingKeys: Lf,
+        hyperWaitingCount: Ef,
+        onClaim: df,
+        hidden: sf = !1
+      } = ff;
       const {
-        t: nr
-      } = (0, Rr.v)(), Er = (0, mr.useRef)(null), Br = (0, mr.useRef)(null);
-      (0, LX.e)(Br);
+        t: Df
+      } = (0, af.B)(), uf = (0, bf.useRef)(null), Xf = (0, bf.useRef)(null);
+      (0, kc.b)(Xf);
       const {
-        config: Nr,
-        tier: Ur,
-        xpIntoTier: zr,
-        xpForNextTier: pr,
-        state: Kr
-      } = xr, Lr = (0, Dr.d)().userContext.getOwnedCosmeticPacks(), lr = (0, dS.q)(xr), Qr = kS(Kr.hasHyperRank, lr), Fr = (0, mr.useRef)(!1);
-      (0, mr.useLayoutEffect)((() => {
-        xr.placeholder || (Fr.current = !1)
-      }), [xr.placeholder]);
-      const ar = null !== (Wr = null === (or = xr.claimable[0]) || void 0 === or ? void 0 : or.tier) && void 0 !== Wr ? Wr : Math.min(Ur + 1, Nr.tierCount),
+        config: of,
+        tier: Cf,
+        xpIntoTier: wf,
+        xpForNextTier: Jf,
+        state: rf
+      } = ef, Tf = (0, Uf.c)().userContext.getOwnedCosmeticPacks(), Of = (0, dD.p)(ef), kf = jD(rf.hasHyperRank, Of), Kf = (0, bf.useRef)(!1);
+      (0, bf.useLayoutEffect)((() => {
+        ef.placeholder || (Kf.current = !1)
+      }), [ef.placeholder]);
+      const lf = null !== (tf = null === (If = ef.claimable[0]) || void 0 === If ? void 0 : If.tier) && void 0 !== tf ? tf : Math.min(Cf + 1, of.tierCount),
         {
-          drawn: Cr,
-          allDrawn: Ar,
-          show: fr,
-          showAll: wr
-        } = (0, YS.i)(Nr.tierCount, PS, Xr),
-        Or = (0, mr.useRef)(null);
-      (0, mr.useLayoutEffect)((() => {
-        const rr = Er.current;
-        if (!Fr.current) {
-          const Wr = rr.querySelector(`[data-tier="${ar}"]`).getBoundingClientRect(),
-            or = rr.getBoundingClientRect();
-          rr.scrollLeft += Wr.left - or.left - .3 * rr.clientWidth, rr.scrollTop += Wr.top - or.top - .3 * rr.clientHeight, Or.current = {
-            left: rr.scrollLeft,
-            top: rr.scrollTop
+          drawn: Bf,
+          allDrawn: Qf,
+          show: Yf,
+          showAll: Af
+        } = (0, gD.h)(of.tierCount, fz, sf),
+        Sf = (0, bf.useRef)(null);
+      (0, bf.useLayoutEffect)((() => {
+        const ff = uf.current;
+        if (!Kf.current) {
+          const tf = ff.querySelector(`[data-tier="${lf}"]`).getBoundingClientRect(),
+            If = ff.getBoundingClientRect();
+          ff.scrollLeft += tf.left - If.left - .3 * ff.clientWidth, ff.scrollTop += tf.top - If.top - .3 * ff.clientHeight, Sf.current = {
+            left: ff.scrollLeft,
+            top: ff.scrollTop
           }
         }
-        Ar || fr((0, YS.d)(rr, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
-      }), [ar, xr.placeholder]), (0, mr.useLayoutEffect)((() => {
-        if (Ar) return;
-        const rr = Er.current;
-        return (0, YS.h)(rr, (() => {
-          fr((0, YS.d)(rr, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+        Qf || Yf((0, gD.d)(ff, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+      }), [lf, ef.placeholder]), (0, bf.useLayoutEffect)((() => {
+        if (Qf) return;
+        const ff = uf.current;
+        return (0, gD.g)(ff, (() => {
+          Yf((0, gD.d)(ff, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
         }))
-      }), [Ar, fr]), (0, mr.useEffect)((() => {
-        const rr = Er.current;
+      }), [Qf, Yf]), (0, bf.useEffect)((() => {
+        const ff = uf.current;
 
-        function Wr(Wr) {
-          Fr.current = !0, Math.abs(Wr.deltaY) <= Math.abs(Wr.deltaX) || rr.scrollWidth <= rr.clientWidth || (Wr.preventDefault(), rr.scrollLeft += Wr.deltaY)
+        function tf(tf) {
+          Kf.current = !0, Math.abs(tf.deltaY) <= Math.abs(tf.deltaX) || ff.scrollWidth <= ff.clientWidth || (tf.preventDefault(), ff.scrollLeft += tf.deltaY)
         }
-        return rr.addEventListener("wheel", Wr, {
+        return ff.addEventListener("wheel", tf, {
           passive: !1
         }), () => {
-          rr.removeEventListener("wheel", Wr)
+          ff.removeEventListener("wheel", tf)
         }
       }), []);
-      const kr = pr > 0 ? zr / pr : 1;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("SeasonPassTrack", {
-          SeasonPassTrackHyperLocked: !Kr.hasHyperRank
+      const Vf = Jf > 0 ? wf / Jf : 1;
+      return (0, zf.jsxs)("div", {
+        className: nf()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !rf.hasHyperRank
         }),
-        style: Xr ? sS : void 0,
-        children: [(0, Sr.jsxs)("div", {
+        style: sf ? pD : void 0,
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, Sr.jsxs)("div", {
-            className: Zr()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
-              SeasonPassTrackLabelWithUpsell: !Kr.hasHyperRank || Qr
+          children: [(0, zf.jsxs)("div", {
+            className: nf()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !rf.hasHyperRank || kf
             }),
-            ref: Br,
-            children: [(0, Sr.jsx)(zS.d, {
+            ref: Xf,
+            children: [(0, zf.jsx)(UD.c, {
               track: "hyper",
-              name: nr("seasonPass:hyperTrack"),
-              locked: !Kr.hasHyperRank
-            }), (0, Sr.jsx)(hS, {
-              waitingCount: dr,
-              hasHyperRank: Kr.hasHyperRank,
-              accruing: lr
+              name: Df("seasonPass:hyperTrack"),
+              locked: !rf.hasHyperRank
+            }), (0, zf.jsx)(RD, {
+              waitingCount: Ef,
+              hasHyperRank: rf.hasHyperRank,
+              accruing: Of
             })]
-          }), (0, Sr.jsx)("div", {
+          }), (0, zf.jsx)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: (0, Sr.jsx)(zS.d, {
+            children: (0, zf.jsx)(UD.c, {
               track: "free",
-              name: nr("seasonPass:freeTrack")
+              name: Df("seasonPass:freeTrack")
             })
           })]
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: Er,
+          ref: uf,
           onPointerDown: () => {
-            Fr.current = !0
+            Kf.current = !0
           },
-          onScroll: rr => {
-            const Wr = Or.current,
+          onScroll: ff => {
+            const tf = Sf.current,
               {
-                scrollLeft: or,
-                scrollTop: mr
-              } = rr.currentTarget;
-            Ar || (null === Wr || void 0 === Wr ? void 0 : Wr.left) === or && Wr.top === mr || wr()
+                scrollLeft: If,
+                scrollTop: bf
+              } = ff.currentTarget;
+            Qf || (null === tf || void 0 === tf ? void 0 : tf.left) === If && tf.top === bf || Af()
           },
-          children: (0, Sr.jsxs)("div", {
+          children: (0, zf.jsxs)("div", {
             className: "SeasonPassTrackRow",
-            children: [Nr.tiers.map((rr => {
-              const Wr = rr.tier,
-                or = function(rr, Wr, or) {
-                  if (rr <= Wr) return "reached";
-                  return or && rr === Wr + 1 ? "earning" : "locked"
-                }(Wr, Ur, lr),
-                mr = "earning" === or,
-                Zr = Wr === Nr.tierCount;
-              return (0, Sr.jsx)(jS, {
-                tierRewards: rr,
-                final: Zr,
-                drawTiles: Zr || Wr >= Cr.from && Wr <= Cr.to,
-                nodeState: or,
-                progress: mr ? kr : 0,
-                freeState: xr.tileState({
-                  tier: Wr,
+            children: [of.tiers.map((ff => {
+              const tf = ff.tier,
+                If = function(ff, tf, If) {
+                  if (ff <= tf) return "reached";
+                  return If && ff === tf + 1 ? "earning" : "locked"
+                }(tf, Cf, Of),
+                bf = "earning" === If,
+                nf = tf === of.tierCount;
+              return (0, zf.jsx)(tz, {
+                tierRewards: ff,
+                final: nf,
+                drawTiles: nf || tf >= Bf.from && tf <= Bf.to,
+                nodeState: If,
+                progress: bf ? Vf : 0,
+                freeState: ef.tileState({
+                  tier: tf,
                   track: "free"
                 }),
-                hyperState: xr.tileState({
-                  tier: Wr,
+                hyperState: ef.tileState({
+                  tier: tf,
                   track: "hyper"
                 }),
-                freeClaiming: Vr.has((0, dS.t)({
-                  tier: Wr,
+                freeClaiming: Lf.has((0, dD.r)({
+                  tier: tf,
                   track: "free"
                 })),
-                hyperClaiming: Vr.has((0, dS.t)({
-                  tier: Wr,
+                hyperClaiming: Lf.has((0, dD.r)({
+                  tier: tf,
                   track: "hyper"
                 })),
-                freeOwnedSuperGems: (0, pX.h)(Nr, {
-                  tier: Wr,
+                freeOwnedSuperGems: (0, Tc.j)(of, {
+                  tier: tf,
                   track: "free"
-                }, Lr),
-                hyperOwnedSuperGems: (0, pX.h)(Nr, {
-                  tier: Wr,
+                }, Tf),
+                hyperOwnedSuperGems: (0, Tc.j)(of, {
+                  tier: tf,
                   track: "hyper"
-                }, Lr),
-                hasHyperRank: Kr.hasHyperRank,
-                onClaim: gr
-              }, Wr)
-            })), !xr.placeholder && (0, Sr.jsx)(uS, {
-              view: xr
+                }, Tf),
+                hasHyperRank: rf.hasHyperRank,
+                onClaim: df
+              }, tf)
+            })), !ef.placeholder && (0, zf.jsx)(WD, {
+              view: ef
             })]
           })
         })]
       })
     }
-    const PS = 2;
-    const jS = (0, mr.memo)((function(rr) {
+    const fz = 2;
+    const tz = (0, bf.memo)((function(ff) {
       let {
-        tierRewards: Wr,
-        final: or,
-        drawTiles: mr,
-        nodeState: xr,
-        progress: Vr,
-        freeState: dr,
-        hyperState: Rr,
-        freeClaiming: gr,
-        hyperClaiming: Xr,
-        freeOwnedSuperGems: nr,
-        hyperOwnedSuperGems: Er,
-        hasHyperRank: Br,
-        onClaim: Nr
-      } = rr;
+        tierRewards: tf,
+        final: If,
+        drawTiles: bf,
+        nodeState: ef,
+        progress: Lf,
+        freeState: Ef,
+        hyperState: af,
+        freeClaiming: df,
+        hyperClaiming: sf,
+        freeOwnedSuperGems: Df,
+        hyperOwnedSuperGems: uf,
+        hasHyperRank: Xf,
+        onClaim: of
+      } = ff;
       const {
-        tier: Ur
-      } = Wr;
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnFinal: or
+        tier: Cf
+      } = tf;
+      return (0, zf.jsxs)("div", {
+        className: nf()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: If
         }),
-        "data-tier": Ur,
-        children: [(0, Sr.jsx)(WE, {
-          tier: Ur,
+        "data-tier": Cf,
+        children: [(0, zf.jsx)(bz, {
+          tier: Cf,
           track: "hyper",
-          reward: mr ? Wr.hyper : null,
-          tileState: Rr,
-          claiming: Xr,
-          ownedSuperGems: Er,
-          hyperMark: rE(Br, Rr),
-          final: or,
-          onClaim: Nr
-        }), (0, Sr.jsxs)("div", {
+          reward: bf ? tf.hyper : null,
+          tileState: af,
+          claiming: sf,
+          ownedSuperGems: uf,
+          hyperMark: Iz(Xf, af),
+          final: If,
+          onClaim: of
+        }), (0, zf.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, Sr.jsx)("span", {
-            className: Zr()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
-              SeasonPassTrackRoadFilled: "reached" === xr
+          children: [(0, zf.jsx)("span", {
+            className: nf()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
+              SeasonPassTrackRoadFilled: "reached" === ef
             }),
-            children: "earning" === xr && (0, Sr.jsx)("span", {
+            children: "earning" === ef && (0, zf.jsx)("span", {
               className: "SeasonPassTrackRoadProgress",
               style: {
-                "--seasonPassRoadProgress": 100 * Vr + "%"
+                "--seasonPassRoadProgress": 100 * Lf + "%"
               }
             })
-          }), (0, Sr.jsx)("span", {
-            className: Zr()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
-              SeasonPassTrackRoadFilled: "reached" === xr
+          }), (0, zf.jsx)("span", {
+            className: nf()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
+              SeasonPassTrackRoadFilled: "reached" === ef
             })
-          }), (0, Sr.jsx)(TS.d, {
-            tier: Ur,
-            state: xr,
-            progress: Vr
+          }), (0, zf.jsx)(qD.e, {
+            tier: Cf,
+            state: ef,
+            progress: Lf
           })]
-        }), (0, Sr.jsx)(WE, {
-          tier: Ur,
+        }), (0, zf.jsx)(bz, {
+          tier: Cf,
           track: "free",
-          reward: mr ? Wr.free : null,
-          tileState: dr,
-          claiming: gr,
-          ownedSuperGems: nr,
+          reward: bf ? tf.free : null,
+          tileState: Ef,
+          claiming: df,
+          ownedSuperGems: Df,
           hyperMark: null,
-          final: or,
-          onClaim: Nr
+          final: If,
+          onClaim: of
         })]
       })
     }));
 
-    function rE(rr, Wr) {
-      return rr ? null : "claimed" === Wr ? "bolt" : "padlock"
+    function Iz(ff, tf) {
+      return ff ? null : "claimed" === tf ? "bolt" : "padlock"
     }
 
-    function WE(rr) {
+    function bz(ff) {
       let {
-        tier: Wr,
-        track: or,
-        reward: mr,
-        tileState: xr,
-        claiming: Vr,
-        ownedSuperGems: Zr,
-        hyperMark: dr,
-        final: gr,
-        onClaim: Xr
-      } = rr;
+        tier: tf,
+        track: If,
+        reward: bf,
+        tileState: ef,
+        claiming: Lf,
+        ownedSuperGems: nf,
+        hyperMark: Ef,
+        final: df,
+        onClaim: sf
+      } = ff;
       const {
-        t: nr
-      } = (0, Rr.v)();
-      return mr ? (0, Sr.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${or}`,
-        children: (0, Sr.jsx)(US.g, {
-          reward: mr,
-          tileState: xr,
-          track: or,
+        t: Df
+      } = (0, af.B)();
+      return bf ? (0, zf.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${If}`,
+        children: (0, zf.jsx)(wD.h, {
+          reward: bf,
+          tileState: ef,
+          track: If,
           size: "large",
           onClaim: () => {
-            Xr({
-              tier: Wr,
-              track: or
+            sf({
+              tier: tf,
+              track: If
             })
           },
-          claiming: Vr,
-          hyperMark: dr,
-          ownedSuperGems: Zr,
+          claiming: Lf,
+          hyperMark: Ef,
+          ownedSuperGems: nf,
           onPreview: () => {
-            tS(mr, {
-              tier: Wr,
-              track: or
+            hD(bf, {
+              tier: tf,
+              track: If
             })
           },
-          children: gr && (0, Sr.jsx)("span", {
+          children: df && (0, zf.jsx)("span", {
             className: "SeasonPassTrackFinalRibbon",
-            children: nr("seasonPass:finalReward")
+            children: Df("seasonPass:finalReward")
           })
         })
-      }) : (0, Sr.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${or}`
+      }) : (0, zf.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${If}`
       })
     }
-    var oE = or(6383),
-      mE = or(4561);
+    var ez = If(6406),
+      Lz = If(4520);
 
-    function xE(rr, Wr) {
-      return null === rr ? {
-        name: Wr("seasonPass:giftingUltraCharacter"),
+    function nz(ff, tf) {
+      return null === ff ? {
+        name: tf("seasonPass:giftingUltraCharacter"),
         previewUrl: null
-      } : VE(rr)
+      } : Ez(ff)
     }
 
-    function VE(rr) {
-      var Wr;
+    function Ez(ff) {
+      var tf;
       return {
-        name: null !== (Wr = Gg.d[rr].displayName) && void 0 !== Wr ? Wr : rr,
-        previewUrl: (0, mE.e)(rr)
+        name: null !== (tf = md.c[ff].displayName) && void 0 !== tf ? tf : ff,
+        previewUrl: (0, Lz.e)(ff)
       }
     }
 
-    function ZE(rr) {
+    function az(ff) {
       let {
-        className: Wr,
-        onBeforeOpen: or
-      } = rr;
+        className: tf,
+        onBeforeOpen: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return (0, NW.usePurchasesAllowed)() ? (0, Sr.jsxs)(Xr.n, {
-        className: Wr,
+        t: bf
+      } = (0, af.B)();
+      return (0, wt.usePurchasesAllowed)() ? (0, zf.jsxs)(sf.q, {
+        className: tf,
         onClick: () => {
-          null === or || void 0 === or || or(), (0, MW.n)({
+          null === If || void 0 === If || If(), (0, xt.k)({
             mode: "gift",
             source: "seasonPass"
           })
         },
-        children: [(0, Sr.jsx)(dr.e, {
+        children: [(0, zf.jsx)(Ef.b, {
           name: "gift"
-        }), " ", mr("store:sendGift")]
+        }), " ", bf("store:sendGift")]
       }) : null
     }
 
-    function dE(rr, Wr, or) {
-      let mr = null;
-      return null !== or && (mr = or.unlocked[Wr] ? 0 : rr.superGems - or.superGems), {
-        pack: rr.pack,
-        earnedBy: (0, Sr.jsx)(Fn.e, {
-          amount: rr.superGems
+    function dz(ff, tf, If) {
+      let bf = null;
+      return null !== If && (bf = If.unlocked[tf] ? 0 : ff.superGems - If.superGems), {
+        pack: ff.pack,
+        earnedBy: (0, zf.jsx)(ls.b, {
+          amount: ff.superGems
         }),
-        toGo: mr
+        toGo: bf
       }
     }
 
-    function RE(rr, Wr) {
-      eS((0, Sr.jsx)(gE, {
-        prize: rr,
-        accruing: Wr
+    function cz(ff, tf) {
+      vD((0, zf.jsx)(sz, {
+        prize: ff,
+        accruing: tf
       }))
     }
 
-    function gE(rr) {
+    function sz(ff) {
       let {
         prize: {
-          pack: Wr,
-          earnedBy: or,
-          toGo: xr,
-          topPlaces: Vr
+          pack: tf,
+          earnedBy: If,
+          toGo: ef,
+          topPlaces: Lf
         },
-        accruing: gr
-      } = rr;
+        accruing: df
+      } = ff;
       const {
-        t: Xr
-      } = (0, Rr.v)(), nr = xE(Wr, Xr), Er = (0, mr.useMemo)((() => null === Wr ? null : (0, pX.j)(Wr)), [Wr]), Br = function(rr, Wr, or) {
-        if (null === Wr) return null;
-        if (0 === Wr) return rr("seasonPass:giftingUnlocked");
-        return or ? rr("seasonPass:giftingPreviewLocked", {
-          superGems: Wr.toLocaleString()
-        }) : rr("seasonPass:seasonOver")
-      }(Xr, xr, gr);
-      return (0, Sr.jsxs)("div", {
+        t: sf
+      } = (0, af.B)(), Df = nz(tf, sf), uf = (0, bf.useMemo)((() => null === tf ? null : (0, Tc.k)(tf)), [tf]), Xf = function(ff, tf, If) {
+        if (null === tf) return null;
+        if (0 === tf) return ff("seasonPass:giftingUnlocked");
+        return If ? ff("seasonPass:giftingPreviewLocked", {
+          superGems: tf.toLocaleString()
+        }) : ff("seasonPass:seasonOver")
+      }(sf, ef, df);
+      return (0, zf.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, Sr.jsx)("span", {
+          children: [(0, zf.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: or
-          }), (0, Sr.jsxs)("span", {
+            children: If
+          }), (0, zf.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: [(0, Sr.jsx)(dr.e, {
+            children: [(0, zf.jsx)(Ef.b, {
               name: "gift"
-            }), Xr("seasonPass:giftingTab")]
+            }), sf("seasonPass:giftingTab")]
           })]
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: nr.name
-        }), (0, Sr.jsxs)("div", {
+          children: Df.name
+        }), (0, zf.jsxs)("div", {
           className: "SeasonPassRewardPreviewStage",
-          children: [null !== Er && (0, Sr.jsx)(HS, {
-            outfit: Er
-          }), null === Er && (0, Sr.jsx)("div", {
+          children: [null !== uf && (0, zf.jsx)(MD, {
+            outfit: uf
+          }), null === uf && (0, zf.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, Sr.jsxs)("span", {
+            children: (0, zf.jsxs)("span", {
               className: "SeasonPassRewardIcon",
-              children: [null !== nr.previewUrl && (0, Sr.jsx)("img", {
+              children: [null !== Df.previewUrl && (0, zf.jsx)("img", {
                 className: "SeasonPassRewardIconPreview",
-                src: nr.previewUrl,
+                src: Df.previewUrl,
                 alt: "",
                 draggable: !1
-              }), null === nr.previewUrl && (0, Sr.jsx)(dr.e, {
+              }), null === Df.previewUrl && (0, zf.jsx)(Ef.b, {
                 name: "crown"
               })]
             })
           })]
-        }), null === Wr && (0, Sr.jsx)("p", {
+        }), null === tf && (0, zf.jsx)("p", {
           className: "SeasonPassRewardPreviewDescription",
-          children: Xr("seasonPass:giftingUltraCharacterText")
-        }), null !== Wr && void 0 !== Vr && (0, Sr.jsxs)("p", {
+          children: sf("seasonPass:giftingUltraCharacterText")
+        }), null !== tf && void 0 !== Lf && (0, zf.jsxs)("p", {
           className: "SeasonPassRewardPreviewDescription SeasonGiftingPrizeTopPlaces",
-          children: [(0, Sr.jsx)(CX.e, {
-            tier: Gg.d[Wr].tier
-          }), Xr("seasonPass:giftingTopPrizeText", {
-            places: Vr
+          children: [(0, zf.jsx)(Yc.c, {
+            tier: md.c[tf].tier
+          }), sf("seasonPass:giftingTopPrizeText", {
+            places: Lf
           })]
-        }), null !== Br && (0, Sr.jsxs)("div", {
-          className: Zr()("SeasonPassRewardPreviewState SmallTextBold", {
-            "SeasonPassRewardPreviewState-claimed": 0 === xr
+        }), null !== Xf && (0, zf.jsxs)("div", {
+          className: nf()("SeasonPassRewardPreviewState SmallTextBold", {
+            "SeasonPassRewardPreviewState-claimed": 0 === ef
           }),
-          children: [(0, Sr.jsx)(dr.e, {
-            name: 0 === xr ? "check" : "lock"
-          }), Br]
-        }), 0 !== xr && gr && (0, Sr.jsx)("div", {
+          children: [(0, zf.jsx)(Ef.b, {
+            name: 0 === ef ? "check" : "lock"
+          }), Xf]
+        }), 0 !== ef && df && (0, zf.jsx)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: (0, Sr.jsx)(ZE, {
-            onBeforeOpen: IS
+          children: (0, zf.jsx)(az, {
+            onBeforeOpen: ND
           })
         })]
       })
     }
 
-    function XE(rr) {
+    function Dz(ff) {
       let {
-        config: Wr,
-        own: or,
-        accruing: mr
-      } = rr;
+        config: tf,
+        own: If,
+        accruing: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = (0, NW.usePurchasesAllowed)(), Zr = (0, OS.h)(mr && Vr);
-      return (0, Sr.jsxs)("aside", {
+        t: ef
+      } = (0, af.B)(), Lf = (0, wt.usePurchasesAllowed)(), nf = (0, VD.e)(bf && Lf);
+      return (0, zf.jsxs)("aside", {
         className: "SeasonGiftingCard SeasonGiftingExplainer",
-        children: [(0, Sr.jsxs)("div", {
-          children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "SeasonGiftingExplainerTitleRow",
-            children: [(0, Sr.jsx)("h2", {
+            children: [(0, zf.jsx)("h2", {
               className: "SeasonGiftingCardTitle",
-              children: xr("seasonPass:giftingExplainerTitle")
-            }), (0, Sr.jsx)(en.c, {
+              children: ef("seasonPass:giftingExplainerTitle")
+            }), (0, zf.jsx)(Ns.b, {
               className: "SeasonGiftingExplainerInfo",
               icon: "circle-question",
-              hoverInfo: (0, Sr.jsxs)("ul", {
+              hoverInfo: (0, zf.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, Sr.jsx)("li", {
-                  children: xr("seasonPass:giftingUltraCharacterText")
-                }), (0, Sr.jsx)("li", {
-                  children: xr("seasonPass:giftingFootnote")
+                children: [(0, zf.jsx)("li", {
+                  children: ef("seasonPass:giftingUltraCharacterText")
+                }), (0, zf.jsx)("li", {
+                  children: ef("seasonPass:giftingFootnote")
                 })]
               })
             })]
-          }), (0, Sr.jsx)("p", {
+          }), (0, zf.jsx)("p", {
             className: "SeasonGiftingExplainerText",
-            children: xr("seasonPass:giftingExplainerText")
+            children: ef("seasonPass:giftingExplainerText")
           })]
-        }), (0, Sr.jsxs)("div", {
+        }), (0, zf.jsxs)("div", {
           className: "SeasonGiftingExplainerPrizes",
-          children: [Wr.tiers.map(((rr, Wr) => (0, Sr.jsx)(nE, {
-            prize: dE(rr, Wr, or),
-            accruing: mr
-          }, rr.pack))), (0, Sr.jsx)("hr", {
+          children: [tf.tiers.map(((ff, tf) => (0, zf.jsx)(zz, {
+            prize: dz(ff, tf, If),
+            accruing: bf
+          }, ff.pack))), (0, zf.jsx)("hr", {
             className: "SeasonGiftingExplainerDivider"
-          }), Wr.topPacks.map(((rr, Wr) => {
+          }), tf.topPacks.map(((ff, tf) => {
             let {
-              pack: Vr,
-              places: Zr
-            } = rr;
-            return (0, Sr.jsx)(nE, {
+              pack: Lf,
+              places: nf
+            } = ff;
+            return (0, zf.jsx)(zz, {
               prize: {
-                pack: Vr,
-                earnedBy: xr("seasonPass:giftingTopPlaces", {
-                  places: Zr
+                pack: Lf,
+                earnedBy: ef("seasonPass:giftingTopPlaces", {
+                  places: nf
                 }),
-                toGo: null !== or && void 0 !== or && or.topPacksOwned[Wr] ? 0 : null,
-                topPlaces: Zr
+                toGo: null !== If && void 0 !== If && If.topPacksOwned[tf] ? 0 : null,
+                topPlaces: nf
               },
-              accruing: mr
-            }, Vr)
-          })), (0, Sr.jsx)(nE, {
+              accruing: bf
+            }, Lf)
+          })), (0, zf.jsx)(zz, {
             prize: {
               pack: null,
-              earnedBy: xr("seasonPass:giftingFirstPlace"),
+              earnedBy: ef("seasonPass:giftingFirstPlace"),
               toGo: null
             },
-            accruing: mr
+            accruing: bf
           })]
-        }), mr && (0, Sr.jsx)(ZE, {
+        }), bf && (0, zf.jsx)(az, {
           className: "SeasonGiftingExplainerCta"
-        }), Zr && (0, Sr.jsx)(OS.d, {
+        }), nf && (0, zf.jsx)(VD.d, {
           className: "SeasonGiftingExplainerCta SeasonGiftingExplainerTierGift",
           source: "seasonGiftingTierGift"
         })]
       })
     }
 
-    function nE(rr) {
+    function zz(ff) {
       let {
-        prize: Wr,
-        accruing: or
-      } = rr;
+        prize: tf,
+        accruing: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)(), xr = xE(Wr.pack, mr);
-      return (0, Sr.jsxs)("button", {
+        t: bf
+      } = (0, af.B)(), ef = nz(tf.pack, bf);
+      return (0, zf.jsxs)("button", {
         type: "button",
-        className: Zr()("SeasonGiftingExplainerPrize", {
-          SeasonGiftingExplainerPrizeUltra: null === Wr.pack
+        className: nf()("SeasonGiftingExplainerPrize", {
+          SeasonGiftingExplainerPrizeUltra: null === tf.pack
         }),
         onClick: () => {
-          RE(Wr, or)
+          cz(tf, If)
         },
-        children: [(0, Sr.jsxs)("span", {
+        children: [(0, zf.jsxs)("span", {
           className: "SeasonGiftingExplainerThumb",
-          children: [null !== xr.previewUrl && (0, Sr.jsx)("img", {
-            src: xr.previewUrl,
+          children: [null !== ef.previewUrl && (0, zf.jsx)("img", {
+            src: ef.previewUrl,
             alt: "",
             draggable: !1
-          }), null === xr.previewUrl && (0, Sr.jsx)(dr.e, {
+          }), null === ef.previewUrl && (0, zf.jsx)(Ef.b, {
             name: "crown"
           })]
-        }), (0, Sr.jsx)("span", {
+        }), (0, zf.jsx)("span", {
           className: "SeasonGiftingExplainerPrizeName",
-          children: xr.name
-        }), (0, Sr.jsx)("span", {
+          children: ef.name
+        }), (0, zf.jsx)("span", {
           className: "SeasonGiftingExplainerEarnedBy",
-          children: Wr.earnedBy
+          children: tf.earnedBy
         })]
       })
     }
-    var SE = or(6389),
-      EE = or(4694),
-      BE = or(4494);
+    var uz = If(6413),
+      Xz = If(4662),
+      oz = If(4472);
 
-    function NE(rr) {
+    function Cz(ff) {
       let {
-        leaderboard: Wr,
-        config: or,
-        accruing: mr
-      } = rr;
+        leaderboard: tf,
+        config: If,
+        accruing: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = (0, oE.e)(Wr), gr = (0, mE.e)((0, SE.e)(or).pack), {
-        userContext: Xr
-      } = (0, Dr.d)(), nr = (0, SE.i)(or.tiers, Wr.own.superGems, Xr.playerHasRank("developer"), !0 === Wr.totalsForAll) ? Wr.own.superGems : null, Er = or.tiers.length;
-      return (0, Sr.jsxs)("section", {
+        t: ef
+      } = (0, af.B)(), Lf = (0, ez.f)(tf), df = (0, Lz.e)((0, uz.g)(If).pack), {
+        userContext: sf
+      } = (0, Uf.c)(), Df = (0, uz.k)(If.tiers, tf.own.superGems, sf.playerHasRank("developer"), !0 === tf.totalsForAll) ? tf.own.superGems : null, uf = If.tiers.length;
+      return (0, zf.jsxs)("section", {
         className: "SeasonGiftingCard SeasonGiftingLeaderboard",
-        children: [(0, Sr.jsx)("h2", {
+        children: [(0, zf.jsx)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: xr("seasonPass:giftingLeaderboard")
-        }), 0 === Wr.entries.length && (0, Sr.jsx)("p", {
+          children: ef("seasonPass:giftingLeaderboard")
+        }), 0 === tf.entries.length && (0, zf.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: xr("seasonPass:giftingEmpty")
-        }), Wr.entries.length > 0 && (0, Sr.jsx)("ol", {
+          children: ef("seasonPass:giftingEmpty")
+        }), tf.entries.length > 0 && (0, zf.jsx)("ol", {
           className: "SeasonGiftingRows",
-          children: Wr.entries.map((rr => (0, Sr.jsxs)("li", {
-            className: Zr()("SeasonGiftingRow", {
-              SeasonGiftingRowOwn: rr.isOwn,
-              SeasonGiftingRowTop: null !== rr.topPlace
+          children: tf.entries.map((ff => (0, zf.jsxs)("li", {
+            className: nf()("SeasonGiftingRow", {
+              SeasonGiftingRowOwn: ff.isOwn,
+              SeasonGiftingRowTop: null !== ff.topPlace
             }),
-            children: [(0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: rr.rank
-            }), (0, Sr.jsx)("div", {
+              children: ff.rank
+            }), (0, zf.jsx)("div", {
               className: "SeasonGiftingPlayer",
-              children: (0, Sr.jsx)(BE.e, {
+              children: (0, zf.jsx)(oz.e, {
                 playerSocialPreview: {
-                  ...rr.player,
+                  ...ff.player,
                   location: {
                     status: "offline"
                   }
                 },
                 showLocation: !1
               })
-            }), !0 === Wr.totalsForAll && (0, Sr.jsx)(zE, {
-              topPlace: rr.topPlace,
-              config: or,
-              accruing: mr
-            }), !0 !== Wr.totalsForAll && (0, Sr.jsxs)(Sr.Fragment, {
-              children: [1 === rr.topPlace && (0, Sr.jsx)("span", {
+            }), !0 === tf.totalsForAll && (0, zf.jsx)(Uz, {
+              topPlace: ff.topPlace,
+              config: If,
+              accruing: bf
+            }), !0 !== tf.totalsForAll && (0, zf.jsxs)(zf.Fragment, {
+              children: [1 === ff.topPlace && (0, zf.jsx)("span", {
                 className: "SeasonGiftingRowCrown",
-                title: xr("seasonPass:giftingWinsCharacter"),
-                "aria-label": xr("seasonPass:giftingWinsCharacter"),
+                title: ef("seasonPass:giftingWinsCharacter"),
+                "aria-label": ef("seasonPass:giftingWinsCharacter"),
                 role: "img",
-                children: (0, Sr.jsx)(dr.e, {
+                children: (0, zf.jsx)(Ef.b, {
                   name: "crown"
                 })
-              }), null !== rr.topPlace && null !== gr && (0, Sr.jsx)("img", {
+              }), null !== ff.topPlace && null !== df && (0, zf.jsx)("img", {
                 className: "SeasonGiftingRowCape",
-                src: gr,
-                alt: xr("seasonPass:giftingWinsCape"),
-                title: xr("seasonPass:giftingWinsCape"),
+                src: df,
+                alt: ef("seasonPass:giftingWinsCape"),
+                title: ef("seasonPass:giftingWinsCape"),
                 draggable: !1
               })]
-            }), (0, Sr.jsx)(DE, {
-              superGems: rr.superGems,
-              lastTier: Er
+            }), (0, zf.jsx)(Jz, {
+              superGems: ff.superGems,
+              lastTier: uf
             })]
-          }, rr.player.name)))
-        }), null !== Vr && (0, Sr.jsxs)("div", {
-          className: Zr()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
-            SeasonGiftingOwnRowPinned: !0 === Wr.totalsForAll
+          }, ff.player.name)))
+        }), null !== Lf && (0, zf.jsxs)("div", {
+          className: nf()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
+            SeasonGiftingOwnRowPinned: !0 === tf.totalsForAll
           }),
-          children: ["number" === typeof Vr && (0, Sr.jsxs)(Sr.Fragment, {
-            children: [(0, Sr.jsx)("span", {
+          children: ["number" === typeof Lf && (0, zf.jsxs)(zf.Fragment, {
+            children: [(0, zf.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: Vr.toLocaleString()
-            }), (0, Sr.jsx)("span", {
+              children: Lf.toLocaleString()
+            }), (0, zf.jsx)("span", {
               className: "SeasonGiftingPlayer",
-              children: xr("seasonPass:giftingYou")
+              children: ef("seasonPass:giftingYou")
             })]
-          }), "unnumbered" === Vr && (0, Sr.jsx)("span", {
+          }), "unnumbered" === Lf && (0, zf.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: xr("seasonPass:giftingYou")
-          }), "unranked" === Vr && (0, Sr.jsx)("span", {
+            children: ef("seasonPass:giftingYou")
+          }), "unranked" === Lf && (0, zf.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: xr("seasonPass:giftingNotRanked", {
-              places: EE.e.toLocaleString()
+            children: ef("seasonPass:giftingNotRanked", {
+              places: Xz.g.toLocaleString()
             })
-          }), (0, Sr.jsx)(DE, {
-            superGems: nr,
-            lastTier: Er
+          }), (0, zf.jsx)(Jz, {
+            superGems: Df,
+            lastTier: uf
           })]
         })]
       })
     }
-    const UE = {
+    const wz = {
       seasonGifting1GiftBot: "robot"
     };
 
-    function zE(rr) {
+    function Uz(ff) {
       let {
-        topPlace: Wr,
-        config: or,
-        accruing: mr
-      } = rr;
+        topPlace: tf,
+        config: If,
+        accruing: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), Vr = (0, Dr.d)().userContext.getOwnedCosmeticPacks();
-      if (null === Wr) return null;
-      const gr = [];
-      1 === Wr && gr.push({
+        t: ef
+      } = (0, af.B)(), Lf = (0, Uf.c)().userContext.getOwnedCosmeticPacks();
+      if (null === tf) return null;
+      const df = [];
+      1 === tf && df.push({
         key: "ultra",
-        name: xr("seasonPass:giftingUltraCharacter"),
+        name: ef("seasonPass:giftingUltraCharacter"),
         previewUrl: null,
         icon: "crown",
         prize: {
           pack: null,
-          earnedBy: xr("seasonPass:giftingFirstPlace"),
+          earnedBy: ef("seasonPass:giftingFirstPlace"),
           toGo: null
         }
       });
-      const Xr = [...or.topPacks].sort(((rr, Wr) => rr.places - Wr.places));
+      const sf = [...If.topPacks].sort(((ff, tf) => ff.places - tf.places));
       for (const {
-          pack: Zr,
-          places: dr
+          pack: nf,
+          places: Ef
         }
-        of Xr)
-        if (Wr <= dr) {
-          var nr;
-          const rr = VE(Zr);
-          gr.push({
-            key: Zr,
-            name: rr.name,
-            previewUrl: rr.previewUrl,
-            icon: null !== (nr = UE[Zr]) && void 0 !== nr ? nr : null,
+        of sf)
+        if (tf <= Ef) {
+          var Df;
+          const ff = Ez(nf);
+          df.push({
+            key: nf,
+            name: ff.name,
+            previewUrl: ff.previewUrl,
+            icon: null !== (Df = wz[nf]) && void 0 !== Df ? Df : null,
             prize: {
-              pack: Zr,
-              earnedBy: xr("seasonPass:giftingTopPlaces", {
-                places: dr
+              pack: nf,
+              earnedBy: ef("seasonPass:giftingTopPlaces", {
+                places: Ef
               }),
-              toGo: Vr.includes(Zr) ? 0 : null,
-              topPlaces: dr
+              toGo: Lf.includes(nf) ? 0 : null,
+              topPlaces: Ef
             }
           })
-        } return (0, Sr.jsx)(Sr.Fragment, {
-        children: gr.map((rr => {
+        } return (0, zf.jsx)(zf.Fragment, {
+        children: df.map((ff => {
           let {
-            key: Wr,
-            name: or,
-            previewUrl: xr,
-            icon: Vr,
-            prize: Rr
-          } = rr;
-          return (0, Sr.jsxs)("button", {
+            key: tf,
+            name: If,
+            previewUrl: ef,
+            icon: Lf,
+            prize: af
+          } = ff;
+          return (0, zf.jsxs)("button", {
             type: "button",
-            className: Zr()("SeasonGiftingRowPrize", {
-              SeasonGiftingRowCrown: "crown" === Vr
+            className: nf()("SeasonGiftingRowPrize", {
+              SeasonGiftingRowCrown: "crown" === Lf
             }),
-            title: or,
-            "aria-label": or,
+            title: If,
+            "aria-label": If,
             onClick: () => {
-              RE(Rr, mr)
+              cz(af, bf)
             },
-            children: [null !== Vr && (0, Sr.jsx)(dr.e, {
-              name: Vr
-            }), null === Vr && null !== xr && (0, Sr.jsx)("img", {
+            children: [null !== Lf && (0, zf.jsx)(Ef.b, {
+              name: Lf
+            }), null === Lf && null !== ef && (0, zf.jsx)("img", {
               className: "SeasonGiftingRowCape",
-              src: xr,
+              src: ef,
               alt: "",
               draggable: !1
             })]
-          }, Wr)
+          }, tf)
         }))
       })
     }
 
-    function DE(rr) {
+    function Jz(ff) {
       let {
-        superGems: Wr,
-        lastTier: or
-      } = rr;
+        superGems: tf,
+        lastTier: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return null === Wr ? (0, Sr.jsx)(en.c, {
+        t: bf
+      } = (0, af.B)();
+      return null === tf ? (0, zf.jsx)(Ns.b, {
         className: "SeasonGiftingRowGemsHidden",
         icon: "circle-question",
-        hoverInfo: mr("seasonPass:giftingTotalsHidden", {
-          tier: or
+        hoverInfo: bf("seasonPass:giftingTotalsHidden", {
+          tier: If
         })
-      }) : (0, Sr.jsx)(Fn.e, {
+      }) : (0, zf.jsx)(ls.b, {
         className: "SeasonGiftingRowGems SmallTextBold",
-        amount: Wr
+        amount: tf
       })
     }
 
-    function pE(rr) {
-      var Wr, or;
+    function rz(ff) {
+      var tf, If;
       let {
-        config: xr,
-        own: Vr,
-        accruing: gr
-      } = rr;
+        config: ef,
+        own: Lf,
+        accruing: df
+      } = ff;
       const {
-        t: Xr
-      } = (0, Rr.v)(), nr = null !== (Wr = null === Vr || void 0 === Vr ? void 0 : Vr.superGems) && void 0 !== Wr ? Wr : 0, Er = null !== (or = null === Vr || void 0 === Vr ? void 0 : Vr.unlocked) && void 0 !== or ? or : [], Br = xr.tiers[xr.tiers.length - 1], Nr = null !== Vr && Er.every(Boolean), Ur = Math.min((0, SE.d)(xr.tiers, nr), xr.tiers.length - 1);
-      return (0, Sr.jsxs)("section", {
+        t: sf
+      } = (0, af.B)(), Df = null !== (tf = null === Lf || void 0 === Lf ? void 0 : Lf.superGems) && void 0 !== tf ? tf : 0, uf = null !== (If = null === Lf || void 0 === Lf ? void 0 : Lf.unlocked) && void 0 !== If ? If : [], Xf = ef.tiers[ef.tiers.length - 1], of = null !== Lf && uf.every(Boolean), Cf = Math.min((0, uz.e)(ef.tiers, Df), ef.tiers.length - 1);
+      return (0, zf.jsxs)("section", {
         className: "SeasonGiftingCard SeasonGiftingRoad",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonGiftingRoadHeader",
-          children: [(0, Sr.jsx)("h2", {
+          children: [(0, zf.jsx)("h2", {
             className: "SeasonGiftingCardTitle",
-            children: Xr("seasonPass:giftingYourGifts")
-          }), Nr && gr && (0, Sr.jsx)("span", {
+            children: sf("seasonPass:giftingYourGifts")
+          }), of && df && (0, zf.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: Xr("seasonPass:giftingAllUnlocked")
-          }), !gr && (0, Sr.jsx)("span", {
+            children: sf("seasonPass:giftingAllUnlocked")
+          }), !df && (0, zf.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: Xr("seasonPass:seasonOver")
+            children: sf("seasonPass:seasonOver")
           })]
-        }), null !== Vr && (0, Sr.jsx)("div", {
+        }), null !== Lf && (0, zf.jsx)("div", {
           className: "VisuallyHidden",
           role: "progressbar",
-          "aria-label": Xr("seasonPass:giftingYourGifts"),
+          "aria-label": sf("seasonPass:giftingYourGifts"),
           "aria-valuemin": 0,
-          "aria-valuemax": Br.superGems,
-          "aria-valuenow": Math.min(nr, Br.superGems),
-          "aria-valuetext": Xr("seasonPass:giftingTotalA11y", {
-            superGems: nr.toLocaleString()
+          "aria-valuemax": Xf.superGems,
+          "aria-valuenow": Math.min(Df, Xf.superGems),
+          "aria-valuetext": sf("seasonPass:giftingTotalA11y", {
+            superGems: Df.toLocaleString()
           })
-        }), (0, Sr.jsx)("div", {
+        }), (0, zf.jsx)("div", {
           className: "SeasonGiftingRoadStops",
-          children: xr.tiers.map(((rr, Wr) => {
-            const or = VE(rr.pack),
-              Rr = (0, oE.b)(xr.tiers, Wr, nr);
-            return (0, Sr.jsxs)(mr.Fragment, {
-              children: [(0, Sr.jsxs)("div", {
+          children: ef.tiers.map(((ff, tf) => {
+            const If = Ez(ff.pack),
+              af = (0, ez.d)(ef.tiers, tf, Df);
+            return (0, zf.jsxs)(bf.Fragment, {
+              children: [(0, zf.jsxs)("div", {
                 className: "SeasonGiftingRoadSegment",
-                children: [(0, Sr.jsx)("div", {
+                children: [(0, zf.jsx)("div", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadFill",
                   style: {
-                    width: 100 * Rr + "%"
+                    width: 100 * af + "%"
                   }
-                }), null !== Vr && Wr === Ur && (0, Sr.jsx)("span", {
+                }), null !== Lf && tf === Cf && (0, zf.jsx)("span", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadTotal SmallTextBold",
                   style: {
-                    "--gifting-fill": Rr
+                    "--gifting-fill": af
                   },
-                  children: (0, Sr.jsx)(Fn.e, {
-                    amount: nr
+                  children: (0, zf.jsx)(ls.b, {
+                    amount: Df
                   })
                 })]
-              }), (0, Sr.jsxs)("button", {
+              }), (0, zf.jsxs)("button", {
                 type: "button",
-                className: Zr()("SeasonGiftingRoadPrize", {
-                  SeasonGiftingRoadPrizeUnlocked: Er[Wr]
+                className: nf()("SeasonGiftingRoadPrize", {
+                  SeasonGiftingRoadPrizeUnlocked: uf[tf]
                 }),
                 onClick: () => {
-                  RE(dE(rr, Wr, Vr), gr)
+                  cz(dz(ff, tf, Lf), df)
                 },
-                children: [(0, Sr.jsxs)("span", {
+                children: [(0, zf.jsxs)("span", {
                   className: "SeasonGiftingRoadCard",
-                  children: [(0, Sr.jsx)("span", {
+                  children: [(0, zf.jsx)("span", {
                     className: "SeasonGiftingRoadTier SmallTextBold",
-                    children: Xr("seasonPass:previewTier", {
-                      tier: Wr + 1
+                    children: sf("seasonPass:previewTier", {
+                      tier: tf + 1
                     })
-                  }), null !== or.previewUrl && (0, Sr.jsx)("img", {
-                    src: or.previewUrl,
+                  }), null !== If.previewUrl && (0, zf.jsx)("img", {
+                    src: If.previewUrl,
                     alt: "",
                     draggable: !1
-                  }), Er[Wr] && (0, Sr.jsx)("span", {
+                  }), uf[tf] && (0, zf.jsx)("span", {
                     className: "SeasonGiftingRoadCheck",
-                    title: Xr("seasonPass:giftingUnlocked"),
-                    children: (0, Sr.jsx)(dr.e, {
+                    title: sf("seasonPass:giftingUnlocked"),
+                    children: (0, zf.jsx)(Ef.b, {
                       name: "check"
                     })
                   })]
-                }), (0, Sr.jsx)("span", {
+                }), (0, zf.jsx)("span", {
                   className: "SeasonGiftingRoadName SmallTextBold",
-                  children: or.name
-                }), (0, Sr.jsx)(Fn.e, {
+                  children: If.name
+                }), (0, zf.jsx)(ls.b, {
                   className: "SeasonGiftingRoadAmount",
-                  amount: rr.superGems
+                  amount: ff.superGems
                 })]
               })]
-            }, rr.pack)
+            }, ff.pack)
           }))
         })]
       })
     }
 
-    function KE(rr) {
+    function Tz(ff) {
       let {
-        message: Wr,
-        onRetry: or
-      } = rr;
+        message: tf,
+        onRetry: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Rr.v)();
-      return (0, Sr.jsxs)("div", {
+        t: bf
+      } = (0, af.B)();
+      return (0, zf.jsxs)("div", {
         className: "SeasonPassScreenNotice",
-        children: [(0, Sr.jsx)("p", {
+        children: [(0, zf.jsx)("p", {
           className: "SeasonPassScreenMessage",
-          children: Wr
-        }), (0, Sr.jsx)(Xr.e, {
+          children: tf
+        }), (0, zf.jsx)(sf.i, {
           className: "SeasonPassScreenRetry",
-          onClick: or,
-          children: mr("seasonPass:retry")
+          onClick: If,
+          children: bf("seasonPass:retry")
         })]
       })
     }
-    var LE = or(6396);
+    var Oz = If(6415);
 
-    function lE(rr) {
+    function kz(ff) {
       let {
-        seasonId: Wr,
-        config: or,
-        accruing: mr
-      } = rr;
+        seasonId: tf,
+        config: If,
+        accruing: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, Rr.v)(), {
-        state: Vr,
-        retry: Zr
-      } = (0, LE.d)(Wr, !0), dr = (0, Dr.d)().userContext.getOwnedCosmeticPacks(), gr = "loaded" === Vr.status ? {
-        superGems: Vr.leaderboard.own.superGems,
-        unlocked: (0, oE.g)(or.tiers, Vr.leaderboard.own.superGems, dr),
-        topPacksOwned: or.topPacks.map((rr => {
+        t: ef
+      } = (0, af.B)(), {
+        state: Lf,
+        retry: nf
+      } = (0, Oz.d)(tf, !0), Ef = (0, Uf.c)().userContext.getOwnedCosmeticPacks(), df = "loaded" === Lf.status ? {
+        superGems: Lf.leaderboard.own.superGems,
+        unlocked: (0, ez.h)(If.tiers, Lf.leaderboard.own.superGems, Ef),
+        topPacksOwned: If.topPacks.map((ff => {
           let {
-            pack: Wr
-          } = rr;
-          return dr.includes(Wr)
+            pack: tf
+          } = ff;
+          return Ef.includes(tf)
         }))
       } : null;
-      return (0, Sr.jsxs)("div", {
+      return (0, zf.jsxs)("div", {
         className: "SeasonGifting",
-        children: [(0, Sr.jsxs)("div", {
+        children: [(0, zf.jsxs)("div", {
           className: "SeasonGiftingMain",
-          children: ["loading" === Vr.status && (0, Sr.jsxs)(Sr.Fragment, {
-            children: [(0, Sr.jsx)(pE, {
-              config: or,
+          children: ["loading" === Lf.status && (0, zf.jsxs)(zf.Fragment, {
+            children: [(0, zf.jsx)(rz, {
+              config: If,
               own: null,
-              accruing: mr
-            }), (0, Sr.jsx)("div", {
+              accruing: bf
+            }), (0, zf.jsx)("div", {
               className: "SeasonGiftingStatus",
-              children: (0, Sr.jsx)(Ar.d, {})
+              children: (0, zf.jsx)(Qf.d, {})
             })]
-          }), "error" === Vr.status && (0, Sr.jsx)("div", {
+          }), "error" === Lf.status && (0, zf.jsx)("div", {
             className: "SeasonGiftingStatus",
-            children: (0, Sr.jsx)(KE, {
-              message: xr("seasonPass:errorLoadGifting"),
-              onRetry: Zr
+            children: (0, zf.jsx)(Tz, {
+              message: ef("seasonPass:errorLoadGifting"),
+              onRetry: nf
             })
-          }), "loaded" === Vr.status && null !== gr && (0, Sr.jsxs)(Sr.Fragment, {
-            children: [(0, Sr.jsx)(pE, {
-              config: or,
-              own: gr,
-              accruing: mr
-            }), (0, Sr.jsx)(NE, {
-              leaderboard: Vr.leaderboard,
-              config: or,
-              accruing: mr
+          }), "loaded" === Lf.status && null !== df && (0, zf.jsxs)(zf.Fragment, {
+            children: [(0, zf.jsx)(rz, {
+              config: If,
+              own: df,
+              accruing: bf
+            }), (0, zf.jsx)(Cz, {
+              leaderboard: Lf.leaderboard,
+              config: If,
+              accruing: bf
             })]
           })]
-        }), (0, Sr.jsx)(XE, {
-          config: or,
-          own: gr,
-          accruing: mr
+        }), (0, zf.jsx)(Dz, {
+          config: If,
+          own: df,
+          accruing: bf
         })]
       })
     }
 
-    function QE(rr) {
+    function Kz(ff) {
       let {
-        show: Wr
-      } = rr;
+        show: tf
+      } = ff;
       const {
-        keys: or,
-        shownKey: mr
-      } = yS(Wr);
-      return (0, Sr.jsx)(Sr.Fragment, {
-        children: or.map((rr => (0, Sr.jsx)(FE, {
-          show: rr === mr
-        }, rr)))
+        keys: If,
+        shownKey: bf
+      } = FD(tf);
+      return (0, zf.jsx)(zf.Fragment, {
+        children: If.map((ff => (0, zf.jsx)(lz, {
+          show: ff === bf
+        }, ff)))
       })
     }
 
-    function FE(rr) {
+    function lz(ff) {
       let {
-        show: Wr
-      } = rr;
+        show: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Rr.v)(), xr = (0, lZ.h)();
-      (0, mr.useEffect)((() => Wr ? IS : void 0), [Wr]);
-      const [Vr, Zr] = (0, ZS.g)((rr => {
-        (0, yW.reportAnalyticsClick)({
+        t: If
+      } = (0, af.B)(), ef = (0, On.g)();
+      (0, bf.useEffect)((() => tf ? ND : void 0), [tf]);
+      const [Lf, nf] = (0, aD.g)((ff => {
+        (0, Ht.reportAnalyticsClick)({
           id: "season_pass.open",
-          value: rr
+          value: ff
         })
       })), {
-        userContext: dr
-      } = (0, Dr.d)(), gr = "loaded" === xr.status ? xr.view : "noSeason" === xr.status ? null : function(rr) {
-        var Wr;
-        let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const mr = (0, wX.B)(or),
-          xr = (0, RS.j)(mr);
-        if (null === xr) return null;
-        if ((null === (Wr = gS) || void 0 === Wr ? void 0 : Wr.config) !== xr || gS.state.hasHyperRank !== rr || XS !== (0, wX.i)()) {
-          XS = (0, wX.i)();
-          const Wr = {
-            seasonId: xr.seasonId,
-            seasonNumber: xr.seasonNumber,
+        userContext: Ef
+      } = (0, Uf.c)(), df = "loaded" === ef.status ? ef.view : "noSeason" === ef.status ? null : function(ff) {
+        var tf;
+        let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const bf = (0, Vc.x)(If),
+          ef = (0, cD.k)(bf);
+        if (null === ef) return null;
+        if ((null === (tf = sD) || void 0 === tf ? void 0 : tf.config) !== ef || sD.state.hasHyperRank !== ff || DD !== (0, Vc.g)()) {
+          DD = (0, Vc.g)();
+          const tf = {
+            seasonId: ef.seasonId,
+            seasonNumber: ef.seasonNumber,
             xp: 0,
-            endsInMs: xr.endsAtMs - mr,
-            claimEndsInMs: xr.endsAtMs + xr.claimGraceMs - mr,
-            hasHyperRank: rr,
+            endsInMs: ef.endsAtMs - bf,
+            claimEndsInMs: ef.endsAtMs + ef.claimGraceMs - bf,
+            hasHyperRank: ff,
             claimedFree: [],
             claimedHyper: [],
             xpBoost: null
           };
-          gS = {
-            ...(0, dS.g)(xr, Wr, or),
+          sD = {
+            ...(0, dD.f)(ef, tf, If),
             claimable: [],
             placeholder: !0
           }
         }
-        return gS
-      }(dr.getPlayerRanks().includes("hyper"));
-      return (0, Sr.jsxs)("div", {
+        return sD
+      }(Ef.getPlayerRanks().includes("hyper"));
+      return (0, zf.jsxs)("div", {
         className: "SeasonPassScreen",
-        style: Wr ? void 0 : sS,
-        children: [null === gr && "loading" === xr.status && (0, Sr.jsx)(Ar.d, {}), null === gr && "error" === xr.status && (0, Sr.jsx)(aE, {}), "noSeason" === xr.status && (0, Sr.jsx)("div", {
+        style: tf ? void 0 : pD,
+        children: [null === df && "loading" === ef.status && (0, zf.jsx)(Qf.d, {}), null === df && "error" === ef.status && (0, zf.jsx)(Bz, {}), "noSeason" === ef.status && (0, zf.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, Sr.jsx)("p", {
+          children: (0, zf.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, pX.g)(or)
+            children: (0, Tc.f)(If)
           })
-        }), null !== gr && (0, Sr.jsx)(AE, {
-          show: Wr,
-          view: gr,
-          claimingKeys: "loaded" === xr.status ? xr.claimingKeys : CE,
-          loadFailed: "error" === xr.status,
-          tab: Vr,
-          onTabChange: Zr
+        }), null !== df && (0, zf.jsx)(Yz, {
+          show: tf,
+          view: df,
+          claimingKeys: "loaded" === ef.status ? ef.claimingKeys : Qz,
+          loadFailed: "error" === ef.status,
+          tab: Lf,
+          onTabChange: nf
         })]
       })
     }
 
-    function aE() {
+    function Bz() {
       const {
-        t: rr
-      } = (0, Rr.v)();
-      return (0, Sr.jsx)(KE, {
-        message: rr("seasonPass:errorLoad"),
+        t: ff
+      } = (0, af.B)();
+      return (0, zf.jsx)(Tz, {
+        message: ff("seasonPass:errorLoad"),
         onRetry: () => {
-          lZ.d.retry()
+          On.c.retry()
         }
       })
     }
-    const CE = new Set;
+    const Qz = new Set;
 
-    function AE(rr) {
+    function Yz(ff) {
       let {
-        show: Wr,
-        view: or,
-        claimingKeys: xr,
-        loadFailed: Vr,
-        tab: dr,
-        onTabChange: Rr
-      } = rr;
-      const gr = or.config.gifting,
-        Xr = null !== gr && "gifting" === dr,
-        nr = or.config.tiers.filter((rr => "needsHyper" === or.tileState({
-          tier: rr.tier,
+        show: tf,
+        view: If,
+        claimingKeys: ef,
+        loadFailed: Lf,
+        tab: Ef,
+        onTabChange: af
+      } = ff;
+      const df = If.config.gifting,
+        sf = null !== df && "gifting" === Ef,
+        Df = If.config.tiers.filter((ff => "needsHyper" === If.tileState({
+          tier: ff.tier,
           track: "hyper"
         }))).length,
-        Er = xr.size > 0,
+        uf = ef.size > 0,
         {
-          keys: Br,
-          shownKey: Nr
-        } = yS(!Xr && !Vr);
-      return (0, Sr.jsxs)("div", {
-        className: Zr()("SeasonPassScreenLoaded", {
-          SeasonPassScreenLoadedGifting: Xr,
-          SeasonPassScreenPlaceholder: or.placeholder
+          keys: Xf,
+          shownKey: of
+        } = FD(!sf && !Lf);
+      return (0, zf.jsxs)("div", {
+        className: nf()("SeasonPassScreenLoaded", {
+          SeasonPassScreenLoadedGifting: sf,
+          SeasonPassScreenPlaceholder: If.placeholder
         }),
-        children: [(0, Sr.jsx)(NS, {
-          view: or,
-          claiming: Er,
-          tabs: null !== gr ? {
-            value: dr,
-            onChange: Rr
+        children: [(0, zf.jsx)(CD, {
+          view: If,
+          claiming: uf,
+          tabs: null !== df ? {
+            value: Ef,
+            onChange: af
           } : null
-        }), Xr && (0, Sr.jsx)(lE, {
-          seasonId: or.state.seasonId,
-          config: gr,
-          accruing: (0, dS.q)(or)
-        }, or.state.seasonId), !Xr && Vr && (0, Sr.jsx)(aE, {}), Br.map((rr => {
-          const Vr = !Wr || rr !== Nr;
-          return (0, Sr.jsxs)(mr.Fragment, {
-            children: [(0, Sr.jsx)(iS, {
-              view: or,
-              claimingKeys: xr,
-              hyperWaitingCount: nr,
-              onClaim: fE,
-              hidden: Vr
-            }), (0, Sr.jsxs)("div", {
+        }), sf && (0, zf.jsx)(kz, {
+          seasonId: If.state.seasonId,
+          config: df,
+          accruing: (0, dD.p)(If)
+        }, If.state.seasonId), !sf && Lf && (0, zf.jsx)(Bz, {}), Xf.map((ff => {
+          const Lf = !tf || ff !== of;
+          return (0, zf.jsxs)(bf.Fragment, {
+            children: [(0, zf.jsx)(HD, {
+              view: If,
+              claimingKeys: ef,
+              hyperWaitingCount: Df,
+              onClaim: Az,
+              hidden: Lf
+            }), (0, zf.jsxs)("div", {
               className: "SeasonPassScreenActions",
-              style: Vr ? sS : void 0,
-              children: [(0, Sr.jsx)(BS, {
-                count: or.claimable.length,
-                claiming: Er
-              }), (0, Sr.jsx)(hS, {
-                waitingCount: nr,
-                hasHyperRank: or.state.hasHyperRank,
-                accruing: (0, dS.q)(or)
+              style: Lf ? pD : void 0,
+              children: [(0, zf.jsx)(oD, {
+                count: If.claimable.length,
+                claiming: uf
+              }), (0, zf.jsx)(RD, {
+                waitingCount: Df,
+                hasHyperRank: If.state.hasHyperRank,
+                accruing: (0, dD.p)(If)
               })]
             })]
-          }, rr)
+          }, ff)
         }))]
       })
     }
 
-    function fE(rr) {
-      lZ.d.claim(rr).catch((rr => {
-        console.error("Failed to claim season pass reward", rr)
+    function Az(ff) {
+      On.c.claim(ff).catch((ff => {
+        console.error("Failed to claim season pass reward", ff)
       }))
     }
-    var wE = or(3830),
-      OE = or(37530),
-      kE = or(5346),
-      hE = or(37536);
-    const cE = (0, or(4133).d)() ? {
-        Label: (0, mr.lazy)((() => Promise.all([or.e(281), or.e(313), or.e(280), or.e(293), or.e(314), or.e(312)]).then((() => or(42309))).then((rr => ({
-          default: rr.AchievementsTabLabel
+    var Sz = If(3851),
+      Vz = If(37513),
+      jz = If(5307),
+      Rz = If(37515);
+    const Pz = (0, If(4153).c)() ? {
+        Label: (0, bf.lazy)((() => Promise.all([If.e(281), If.e(313), If.e(280), If.e(293), If.e(314), If.e(312)]).then((() => If(42274))).then((ff => ({
+          default: ff.AchievementsTabLabel
         }))))),
-        Shown: (0, mr.lazy)((() => Promise.all([or.e(281), or.e(313), or.e(280), or.e(293), or.e(314), or.e(312)]).then((() => or(42309))).then((rr => ({
-          default: rr.AchievementsTabShown
+        Shown: (0, bf.lazy)((() => Promise.all([If.e(281), If.e(313), If.e(280), If.e(293), If.e(314), If.e(312)]).then((() => If(42274))).then((ff => ({
+          default: ff.AchievementsTabShown
         }))))),
-        Body: (0, mr.lazy)((() => Promise.all([or.e(281), or.e(313), or.e(280), or.e(293), or.e(314), or.e(312)]).then((() => or(42309)))))
+        Body: (0, bf.lazy)((() => Promise.all([If.e(281), If.e(313), If.e(280), If.e(293), If.e(314), If.e(312)]).then((() => If(42274)))))
       } : null,
-      bE = rr => {
+      yz = ff => {
         let {
-          action: Wr,
-          padAction: or
-        } = rr;
+          action: tf,
+          padAction: If
+        } = ff;
         const {
-          isTouchScreen: mr
-        } = (0, wr.s)(["isTouchScreen"]), xr = (0, Ox.v)();
-        return mr && !xr ? null : (0, Sr.jsx)(lx.e, {
+          isTouchScreen: bf
+        } = (0, Af.m)(["isTouchScreen"]), ef = (0, Ae.u)();
+        return bf && !ef ? null : (0, zf.jsx)(Te.b, {
           className: "EverythingMenuTabKey",
-          noaAction: Wr,
+          noaAction: tf,
           padHidesKey: !0,
-          padMenuShortcut: or
+          padMenuShortcut: If
         })
       },
-      GE = (0, mr.memo)((function() {
+      mz = (0, bf.memo)((function() {
         const {
-          t: rr
-        } = (0, Rr.v)(), {
-          gameState: Wr,
-          openEverythingMenuName: or,
-          crosshairGameView: Vr,
-          everythingMenuOverLoadingScreen: dr
-        } = (0, wr.s)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
-          userContext: gr
-        } = (0, Dr.d)(), nr = (0, lZ.k)(), Er = (0, NW.usePurchasesAllowed)(), Br = (0, MW.J)(), {
-          view: Nr
-        } = (0, Io.y)(), Ur = "dot" === Br || null === Br && "ready" === (null === Nr || void 0 === Nr ? void 0 : Nr.kind), zr = (rr, Wr) => (0, Sr.jsx)(bE, {
-          action: rr,
-          padAction: Wr
-        }), [pr, Kr] = (0, mr.useState)(null), [Lr, Qr] = (0, mr.useState)(null), Fr = (0, mr.useRef)(null), ar = (0, mr.useRef)(null);
-        (0, mr.useEffect)((() => {
-          var rr;
-          const Wr = null === (rr = ar.current) || void 0 === rr ? void 0 : rr.querySelector(".EverythingMenuTabActive");
-          null === Wr || void 0 === Wr || Wr.scrollIntoView({
+          t: ff
+        } = (0, af.B)(), {
+          gameState: tf,
+          openEverythingMenuName: If,
+          crosshairGameView: Lf,
+          everythingMenuOverLoadingScreen: Ef
+        } = (0, Af.m)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
+          userContext: df
+        } = (0, Uf.c)(), Df = (0, On.h)(), uf = (0, wt.usePurchasesAllowed)(), Xf = (0, xt.G)(), {
+          view: of
+        } = (0, vI.v)(), Cf = "dot" === Xf || null === Xf && "ready" === (null === of || void 0 === of ? void 0 : of.kind), wf = (ff, tf) => (0, zf.jsx)(yz, {
+          action: ff,
+          padAction: tf
+        }), [Jf, rf] = (0, bf.useState)(null), [Tf, kf] = (0, bf.useState)(null), Kf = (0, bf.useRef)(null), lf = (0, bf.useRef)(null);
+        (0, bf.useEffect)((() => {
+          var ff;
+          const tf = null === (ff = lf.current) || void 0 === ff ? void 0 : ff.querySelector(".EverythingMenuTabActive");
+          null === tf || void 0 === tf || tf.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [or]);
-        const Cr = {
-            ..."inGame" === Wr ? {} : (0, Xr.lb)({
+        }), [If]);
+        const Bf = {
+            ..."inGame" === tf ? {} : (0, sf.mb)({
               focusOnClick: !1
             }),
-            ...CZ.i
+            ...Qn.e
           },
-          Ar = rr => {
-            const Wr = (0, AZ.f)((Wr => {
-              (0, Xr.hb)(Wr.currentTarget), wr.d.set({
-                openEverythingMenuName: rr
+          Qf = ff => {
+            const tf = (0, Yn.d)((tf => {
+              (0, sf.ib)(tf.currentTarget), Af.c.set({
+                openEverythingMenuName: ff
               })
             }), "pointerup");
             return {
-              ...Cr,
-              onPointerDown: rr => {
-                Cr.onPointerDown(rr), Wr.onPointerDown(rr)
+              ...Bf,
+              onPointerDown: ff => {
+                Bf.onPointerDown(ff), tf.onPointerDown(ff)
               },
-              onPointerUp: rr => {
-                Cr.onPointerUp(rr), Wr.onPointerUp(rr)
+              onPointerUp: ff => {
+                Bf.onPointerUp(ff), tf.onPointerUp(ff)
               },
-              onClick: Wr.onClick
+              onClick: tf.onClick
             }
           },
-          fr = cE && (0, Sr.jsx)("div", {
-            ...Ar(xo.w),
+          Yf = Pz && (0, zf.jsx)("div", {
+            ...Qf(EI.w),
             "data-pad-tab": !0,
-            "data-pad-selected": or === xo.w ? "true" : void 0,
-            className: Zr()("EverythingMenuTab EverythingMenuTabAchievements", {
-              EverythingMenuTabActive: or === xo.w
+            "data-pad-selected": If === EI.w ? "true" : void 0,
+            className: nf()("EverythingMenuTab EverythingMenuTabAchievements", {
+              EverythingMenuTabActive: If === EI.w
             }),
-            children: (0, Sr.jsx)(mr.Suspense, {
+            children: (0, zf.jsx)(bf.Suspense, {
               fallback: null,
-              children: (0, Sr.jsx)(cE.Label, {})
+              children: (0, zf.jsx)(Pz.Label, {})
             })
           }),
-          Or = null !== or;
-        (0, mr.useEffect)((() => {
-          or === xo.o.CUSTOMISATION ? (0, yW.reportAnalyticsClick)({
+          Sf = null !== If;
+        (0, bf.useEffect)((() => {
+          If === EI.r.CUSTOMISATION ? (0, Ht.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, wE.d)()
-          }) : null === or && wr.d.get("everythingMenuOverLoadingScreen") && wr.d.set({
+            value: (0, Sz.c)()
+          }) : null === If && Af.c.get("everythingMenuOverLoadingScreen") && Af.c.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [or]);
-        const kr = or !== xo.o.COSMETIC_SHOP && !Vr,
-          hr = or === xo.o.SHOP;
-        async function br() {
+        }), [If]);
+        const Vf = If !== EI.r.COSMETIC_SHOP && !Lf,
+          jf = If === EI.r.SHOP;
+        async function Pf() {
           await async function() {
-            if (!pr) return;
-            await pr(), Kr(null)
-          }(), wr.d.set({
+            if (!Jf) return;
+            await Jf(), rf(null)
+          }(), Af.c.set({
             openEverythingMenuName: null
           })
         }
-        const Gr = (0, mr.useRef)(null),
-          tr = (0, mr.useCallback)((() => null !== Gr.current && (0, bn.f)(Gr.current)), []);
+        const yf = (0, bf.useRef)(null),
+          mf = (0, bf.useCallback)((() => null !== yf.current && (0, ms.f)(yf.current)), []);
 
-        function er() {
-          tr() || br()
-        }(0, mr.useEffect)((() => (0, wg.H)(tr)), [tr]);
-        const Ir = (0, mr.useMemo)((() => "inGame" === Wr ? {
-            text: rr("settingsMenu:exitGame"),
+        function hf() {
+          mf() || Pf()
+        }(0, bf.useEffect)((() => (0, Sd.I)(mf)), [mf]);
+        const vf = (0, bf.useMemo)((() => "inGame" === tf ? {
+            text: ff("settingsMenu:exitGame"),
             onClick: () => {
-              (0, cn.d)()
+              (0, ys.e)()
             }
-          } : (0, cr.isDiscordClient)() ? {
-            text: rr("settingsMenu:exitGame"),
+          } : (0, Rf.isDiscordClient)() ? {
+            text: ff("settingsMenu:exitGame"),
             onClick: () => {
-              mo.bloxdSdkManager.discordActivity().then((rr => {
-                rr.exit("User exited the game")
+              nI.bloxdSdkManager.discordActivity().then((ff => {
+                ff.exit("User exited the game")
               }))
             }
-          } : null), [Wr, rr]),
-          vr = Or && !Vr,
-          Mr = "inGame" !== Wr,
-          Jr = vr && Mr,
-          qr = Mr || or === xo.w;
-        (0, mr.useLayoutEffect)((() => {
-          if (Jr) return wr.d.set({
+          } : null), [tf, ff]),
+          Nf = Sf && !Lf,
+          Gf = "inGame" !== tf,
+          Zf = Nf && Gf,
+          xf = Gf || If === EI.w;
+        (0, bf.useLayoutEffect)((() => {
+          if (Zf) return Af.c.set({
             menuCoversPage: !0
           }), () => {
-            wr.d.set({
+            Af.c.set({
               menuCoversPage: !1
             })
           }
-        }), [Jr]);
-        const Hr = (0, mr.useRef)(null),
-          ur = vr && !(0, wg.k)(or) && "inGame" === Wr;
-        (0, OE.d)(Hr, ur, ".EverythingMenuBackButton", "leave"), (0, OE.d)(Hr, ur, ".EverythingMenuBody", "menu");
-        const Tr = (0, Sr.jsx)("div", {
-          className: Zr()("EverythingMenuCloseButtonClickZone", {
-            EverythingMenuCloseButtonInSlot: null !== Lr
+        }), [Zf]);
+        const Mf = (0, bf.useRef)(null),
+          Wf = Nf && !(0, Sd.i)(If) && "inGame" === tf;
+        (0, Vz.f)(Mf, Wf, ".EverythingMenuBackButton", "leave"), (0, Vz.f)(Mf, Wf, ".EverythingMenuBody", "menu");
+        const qf = (0, zf.jsx)("div", {
+          className: nf()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== Tf
           }),
-          onClick: er,
-          children: (0, Sr.jsx)(Xr.k, {
+          onClick: hf,
+          children: (0, zf.jsx)(sf.o, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, Sr.jsx)(fZ.b, {
-          showing: Or,
+        return (0, zf.jsx)(An.c, {
+          showing: Sf,
           globallyUniqueKey: "EverythingMenu",
           alwaysMountChildren: !0,
-          keepsMovement: hr,
-          doGameplayStartStopOnShow: "inGame" === Wr,
-          children: (0, Sr.jsx)(OZ.c, {
-            className: Zr()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: dr
+          keepsMovement: jf,
+          doGameplayStartStopOnShow: "inGame" === tf,
+          children: (0, zf.jsx)(Vn.e, {
+            className: nf()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: Ef
             }),
-            show: vr,
-            children: (0, Sr.jsx)(wZ.c, {
-              close: er,
+            show: Nf,
+            children: (0, zf.jsx)(Sn.e, {
+              close: hf,
               togglePointerLock: !1,
-              closeClassnameList: null !== Lr ? Xg : void 0,
-              closeOnPressBackground: Sg,
-              children: (0, Sr.jsxs)("div", {
+              closeClassnameList: null !== Tf ? Dd : void 0,
+              closeOnPressBackground: ud,
+              children: (0, zf.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: Hr,
+                ref: Mf,
                 style: {
-                  "--everythingMenuBodyBackgroundOpacity": qr ? "1" : "0.85"
+                  "--everythingMenuBodyBackgroundOpacity": xf ? "1" : "0.85"
                 },
-                children: [!(0, wg.k)(or) && (0, Sr.jsxs)("div", {
+                children: [!(0, Sd.i)(If) && (0, zf.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, Sr.jsxs)("div", {
+                  children: [(0, zf.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [Ir && (0, Sr.jsx)(Xr.b, {
+                    children: [vf && (0, zf.jsx)(sf.e, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
-                      onClick: Ir.onClick,
-                      children: Ir.text
-                    }), (0, Sr.jsx)(xS.j, {}), Or && Er && (0, Sr.jsx)("div", {
-                      ...Cr,
+                      onClick: vf.onClick,
+                      children: vf.text
+                    }), (0, zf.jsx)(nD.i, {}), Sf && uf && (0, zf.jsx)("div", {
+                      ...Bf,
                       className: "EverythingMenuWallet",
-                      title: rr("homePage:getPremiumCurrency"),
+                      title: ff("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, MW.n)({
+                        (0, xt.k)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, Sr.jsx)(hn.f, {})
+                      children: (0, zf.jsx)(Ps.h, {})
                     })]
-                  }), (0, Sr.jsxs)("div", {
+                  }), (0, zf.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: ar,
+                    ref: lf,
                     "data-pad-tabs": "1",
-                    children: [(0, Sr.jsxs)("div", {
-                      ...Ar(xo.o.SETTINGS),
+                    children: [(0, zf.jsxs)("div", {
+                      ...Qf(EI.r.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": or === xo.o.SETTINGS ? "true" : void 0,
-                      className: Zr()("EverythingMenuTab", {
-                        EverythingMenuTabActive: or === xo.o.SETTINGS
+                      "data-pad-selected": If === EI.r.SETTINGS ? "true" : void 0,
+                      className: nf()("EverythingMenuTab", {
+                        EverythingMenuTabActive: If === EI.r.SETTINGS
                       }),
-                      children: [rr("general:settings"), zr("OpenSettings", "pause")]
-                    }), (0, Sr.jsxs)("div", {
-                      ...Ar(xo.o.CUSTOMISATION),
+                      children: [ff("general:settings"), wf("OpenSettings", "pause")]
+                    }), (0, zf.jsxs)("div", {
+                      ...Qf(EI.r.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": or === xo.o.CUSTOMISATION ? "true" : void 0,
-                      className: Zr()("EverythingMenuTab", {
-                        EverythingMenuTabActive: or === xo.o.CUSTOMISATION
+                      "data-pad-selected": If === EI.r.CUSTOMISATION ? "true" : void 0,
+                      className: nf()("EverythingMenuTab", {
+                        EverythingMenuTabActive: If === EI.r.CUSTOMISATION
                       }),
-                      children: [rr("general:player"), zr("OpenCharacterCustomization")]
-                    }), lr.featureFlags.useSocialFeatures && (0, Sr.jsxs)("div", {
-                      ...Ar(xo.o.SOCIAL),
+                      children: [ff("general:player"), wf("OpenCharacterCustomization")]
+                    }), Of.featureFlags.useSocialFeatures && (0, zf.jsxs)("div", {
+                      ...Qf(EI.r.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": or === xo.o.SOCIAL ? "true" : void 0,
-                      className: Zr()("EverythingMenuTab", {
-                        EverythingMenuTabActive: or === xo.o.SOCIAL
+                      "data-pad-selected": If === EI.r.SOCIAL ? "true" : void 0,
+                      className: nf()("EverythingMenuTab", {
+                        EverythingMenuTabActive: If === EI.r.SOCIAL
                       }),
-                      ...(0, yW.getAnalyticsClickAttributes)({
+                      ...(0, Ht.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, or === xo.o.SOCIAL),
-                      children: [rr("socialBar:social"), (0, Sr.jsx)(VS.d, {})]
-                    }), nr && (0, Sr.jsx)("div", {
-                      ...Ar(xo.o.SEASON_PASS),
+                      }, If === EI.r.SOCIAL),
+                      children: [ff("socialBar:social"), (0, zf.jsx)(ED.c, {})]
+                    }), Df && (0, zf.jsx)("div", {
+                      ...Qf(EI.r.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": or === xo.o.SEASON_PASS ? "true" : void 0,
-                      className: Zr()("EverythingMenuTab", {
-                        EverythingMenuTabActive: or === xo.o.SEASON_PASS
+                      "data-pad-selected": If === EI.r.SEASON_PASS ? "true" : void 0,
+                      className: nf()("EverythingMenuTab", {
+                        EverythingMenuTabActive: If === EI.r.SEASON_PASS
                       }),
-                      children: (0, pX.F)(rr, nr.seasonId)
-                    }), fr && cE && (0, Sr.jsx)(mr.Suspense, {
-                      fallback: fr,
-                      children: (0, Sr.jsx)(cE.Shown, {
-                        children: fr
+                      children: (0, Tc.G)(ff, Df.seasonId)
+                    }), Yf && Pz && (0, zf.jsx)(bf.Suspense, {
+                      fallback: Yf,
+                      children: (0, zf.jsx)(Pz.Shown, {
+                        children: Yf
                       })
-                    }), (0, Io.p)(Nr) && (0, Sr.jsxs)("div", {
-                      ...Ar(xo.o.COSMETIC_SHOP),
+                    }), (0, vI.o)(of) && (0, zf.jsxs)("div", {
+                      ...Qf(EI.r.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": or === xo.o.COSMETIC_SHOP ? "true" : void 0,
-                      className: Zr()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: or === xo.o.COSMETIC_SHOP
+                      "data-pad-selected": If === EI.r.COSMETIC_SHOP ? "true" : void 0,
+                      className: nf()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: If === EI.r.COSMETIC_SHOP
                       }),
-                      children: [(0, Sr.jsx)("span", {
+                      children: [(0, zf.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: rr("store:title")
-                      }), "new" === Br && (0, Sr.jsx)(KX, {}), Ur && (0, Sr.jsx)("span", {
+                        children: ff("store:title")
+                      }), "new" === Xf && (0, zf.jsx)(Oc, {}), Cf && (0, zf.jsx)("span", {
                         className: "EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === Wr && (0, Sr.jsxs)("div", {
-                      ...Ar(xo.o.LOBBY_LEADERBOARD),
+                    }), "inGame" === tf && (0, zf.jsxs)("div", {
+                      ...Qf(EI.r.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": or === xo.o.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: Zr()("EverythingMenuTab", {
-                        EverythingMenuTabActive: or === xo.o.LOBBY_LEADERBOARD
+                      "data-pad-selected": If === EI.r.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: nf()("EverythingMenuTab", {
+                        EverythingMenuTabActive: If === EI.r.LOBBY_LEADERBOARD
                       }),
-                      children: [rr("general:lobby"), zr("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [ff("general:lobby"), wf("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, Sr.jsx)("div", {
+                  }), (0, zf.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: Tr
+                    children: qf
                   })]
-                }), (0, wg.k)(or) && null === Lr && Tr, (0, wg.k)(or) && null !== Lr && (0, xr.createPortal)(Tr, Lr), (0, Sr.jsxs)("div", {
-                  ref: Gr,
+                }), (0, Sd.i)(If) && null === Tf && qf, (0, Sd.i)(If) && null !== Tf && (0, ef.createPortal)(qf, Tf), (0, zf.jsxs)("div", {
+                  ref: yf,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
-                  children: [(0, Sr.jsx)(pZ, {
-                    show: or === xo.o.SETTINGS,
-                    setBeforeResumeCallback: Kr
-                  }), (0, Sr.jsx)(aZ, {
-                    show: or === xo.o.CUSTOMISATION
-                  }), (0, Sr.jsx)(tR.Provider, {
-                    value: Qr,
-                    children: (0, Sr.jsx)(mr.Suspense, {
+                  children: [(0, zf.jsx)(Jn, {
+                    show: If === EI.r.SETTINGS,
+                    setBeforeResumeCallback: rf
+                  }), (0, zf.jsx)(Bn, {
+                    show: If === EI.r.CUSTOMISATION
+                  }), (0, zf.jsx)(ma.Provider, {
+                    value: kf,
+                    children: (0, zf.jsx)(bf.Suspense, {
                       fallback: null,
-                      children: (0, Sr.jsx)(Qg, {
-                        show: or === xo.o.SHOP
+                      children: (0, zf.jsx)(Kd, {
+                        show: If === EI.r.SHOP
                       })
                     })
-                  }), (0, Sr.jsx)(cg, {
-                    show: or === xo.o.LOBBY_LEADERBOARD
-                  }), Er && (0, Sr.jsx)(kn, {
-                    show: or === xo.o.COSMETIC_SHOP
-                  }), !Er && (0, Sr.jsx)(zn, {
-                    show: or === xo.o.COSMETIC_SHOP
-                  }), (0, Sr.jsx)(oS, {
-                    show: or === xo.o.SOCIAL
-                  }), (0, Sr.jsx)(QE, {
-                    show: or === xo.o.SEASON_PASS
-                  }), cE && or === xo.w && (0, Sr.jsx)(mr.Suspense, {
+                  }), (0, zf.jsx)(Pd, {
+                    show: If === EI.r.LOBBY_LEADERBOARD
+                  }), uf && (0, zf.jsx)(Rs, {
+                    show: If === EI.r.COSMETIC_SHOP
+                  }), !uf && (0, zf.jsx)(Us, {
+                    show: If === EI.r.COSMETIC_SHOP
+                  }), (0, zf.jsx)(eD, {
+                    show: If === EI.r.SOCIAL
+                  }), (0, zf.jsx)(Kz, {
+                    show: If === EI.r.SEASON_PASS
+                  }), Pz && If === EI.w && (0, zf.jsx)(bf.Suspense, {
                     fallback: null,
-                    children: (0, Sr.jsx)(cE.Body, {})
+                    children: (0, zf.jsx)(Pz.Body, {})
                   })]
-                }), (0, Sr.jsx)(mr.Suspense, {
+                }), (0, zf.jsx)(bf.Suspense, {
                   fallback: null,
-                  children: (0, Sr.jsx)(hE.g, {})
-                }), !(0, lr.isMobileApp)() && (0, kE.k)() && (0, kZ.g)(gr.getPlayerRanks()) && (0, Sr.jsx)(OZ.c, {
-                  ref: Fr,
-                  className: Zr()("EverythingMenuBannerDiv", {
-                    EverythingMenuBannerDivShop: hr
+                  children: (0, zf.jsx)(Rz.e, {})
+                }), !(0, Of.isMobileApp)() && (0, jz.j)() && (0, jn.c)(df.getPlayerRanks()) && (0, zf.jsx)(Vn.e, {
+                  ref: Kf,
+                  className: nf()("EverythingMenuBannerDiv", {
+                    EverythingMenuBannerDivShop: jf
                   }),
-                  show: kr,
+                  show: Vf,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, Sr.jsx)(Gn.b, {
+                  children: (0, zf.jsx)(hs.c, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: Fr
+                      parentRef: Kf
                     },
-                    showing: Or && kr,
+                    showing: Sf && Vf,
                     verticalAlign: "center",
-                    horizontalAlign: hr ? "end" : "center",
+                    horizontalAlign: jf ? "end" : "center",
                     noFillShowBloxdAdProbability: 1
                   })
                 })]
@@ -13056,537 +13055,537 @@ export const modules = {
         })
       }))
   },
-  37495: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Br,
-      f: () => Ur
+  37483: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Xf,
+      f: () => Cf
     });
-    or(37502);
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1329),
-      dr = or(1733),
-      Rr = or(4262),
-      gr = or(1644),
-      Xr = or(3894),
-      nr = or(4583),
-      Sr = or(2873),
-      Er = or(1425);
+    If(37485);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1379),
+      Ef = If(1768),
+      af = If(4283),
+      df = If(1686),
+      sf = If(3920),
+      Df = If(4541),
+      zf = If(2945),
+      uf = If(1474);
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        endsAt: Wr,
-        className: or,
-        children: mr
-      } = rr;
-      return (0, Er.jsxs)("span", {
-        className: Vr()("NewPlayerDealClock", or),
-        children: [(0, Er.jsx)(gr.e, {
+        endsAt: tf,
+        className: If,
+        children: bf
+      } = ff;
+      return (0, uf.jsxs)("span", {
+        className: Lf()("NewPlayerDealClock", If),
+        children: [(0, uf.jsx)(df.b, {
           name: "hourglass"
-        }), (0, Er.jsx)(Rr.d, {
-          toTime: Wr
-        }), mr]
+        }), (0, uf.jsx)(af.d, {
+          toTime: tf
+        }), bf]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        offered: Wr,
-        needsLogin: or,
-        busy: mr,
-        highlight: xr,
-        lit: Rr,
-        onBuy: gr
-      } = rr;
+        offered: tf,
+        needsLogin: If,
+        busy: bf,
+        highlight: ef,
+        lit: af,
+        onBuy: df
+      } = ff;
       const {
-        t: Br
-      } = (0, Zr.v)(), {
-        pack: Nr
-      } = Wr, Ur = (0, nr.f)(Wr.package);
-      return (0, Er.jsxs)("div", {
-        className: Vr()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: xr
+        t: Xf
+      } = (0, nf.B)(), {
+        pack: of
+      } = tf, Cf = (0, Df.g)(tf.package);
+      return (0, uf.jsxs)("div", {
+        className: Lf()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: ef
         }),
-        children: [(0, Er.jsxs)("div", {
+        children: [(0, uf.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [Rr && (0, Er.jsxs)("span", {
+          children: [af && (0, uf.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, Er.jsx)("span", {
+            children: [(0, uf.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, Er.jsx)("i", {
+            }), (0, uf.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Er.jsx)("i", {
+            }), (0, uf.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, Er.jsx)("i", {
+            }), (0, uf.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, Er.jsx)("img", {
-            src: Sr.e[Wr.tier],
+          }), (0, uf.jsx)("img", {
+            src: zf.e[tf.tier],
             alt: "",
             draggable: !1
-          }), (0, Er.jsx)("span", {
+          }), (0, uf.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: Br("newPlayerDeal:tag")
+            children: Xf("newPlayerDeal:tag")
           })]
-        }), (0, Er.jsxs)("div", {
+        }), (0, uf.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, Er.jsx)(Xr.e, {
+          children: [(0, uf.jsx)(sf.b, {
             className: "NewPlayerDealPackAmount",
-            amount: Nr.gems
-          }), (0, Er.jsx)("span", {
+            amount: of.gems
+          }), (0, uf.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: Br("newPlayerDeal:split", {
-              usual: Nr.usualGems.toLocaleString(),
-              bonus: (Nr.gems - Nr.usualGems).toLocaleString()
+            children: Xf("newPlayerDeal:split", {
+              usual: of.usualGems.toLocaleString(),
+              bonus: (of.gems - of.usualGems).toLocaleString()
             })
           })]
-        }), (0, Er.jsx)(dr.n, {
+        }), (0, uf.jsx)(Ef.q, {
           className: "NewPlayerDealBuy",
-          loading: mr,
-          onClick: gr,
-          ariaLabel: Br("newPlayerDeal:buyLabel", {
-            amount: Nr.gems.toLocaleString(),
-            price: Ur
+          loading: bf,
+          onClick: df,
+          ariaLabel: Xf("newPlayerDeal:buyLabel", {
+            amount: of.gems.toLocaleString(),
+            price: Cf
           }),
-          children: Br(or ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Ur
+          children: Xf(If ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Cf
           })
         })]
       })
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        view: Wr,
-        needsLogin: or,
-        busy: xr,
-        highlight: dr,
-        lit: Rr = !1,
-        limitBelow: gr = !0,
-        onBuy: Xr
-      } = rr;
+        view: tf,
+        needsLogin: If,
+        busy: ef,
+        highlight: Ef,
+        lit: af = !1,
+        limitBelow: df = !0,
+        onBuy: sf
+      } = ff;
       const {
-        t: nr
-      } = (0, Zr.v)();
-      return (0, Er.jsxs)("div", {
-        className: Vr()("NewPlayerDealPacks", Wr.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [Wr.packs.map(((rr, Wr) => (0, Er.jsxs)(mr.Fragment, {
-          children: [Wr > 0 && (0, Er.jsx)("div", {
+        t: Df
+      } = (0, nf.B)();
+      return (0, uf.jsxs)("div", {
+        className: Lf()("NewPlayerDealPacks", tf.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [tf.packs.map(((ff, tf) => (0, uf.jsxs)(bf.Fragment, {
+          children: [tf > 0 && (0, uf.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, Er.jsx)("i", {})
-          }), (0, Er.jsx)(Nr, {
-            offered: rr,
-            needsLogin: or,
-            busy: xr,
-            highlight: dr === rr.pack.packageId,
-            lit: Rr,
+            children: (0, uf.jsx)("i", {})
+          }), (0, uf.jsx)(of, {
+            offered: ff,
+            needsLogin: If,
+            busy: ef,
+            highlight: Ef === ff.pack.packageId,
+            lit: af,
             onBuy: () => {
-              Xr(rr)
+              sf(ff)
             }
           })]
-        }, rr.pack.packageId))), gr && (0, Er.jsx)("div", {
+        }, ff.pack.packageId))), df && (0, uf.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, Er.jsx)("span", {
+          children: (0, uf.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: nr("newPlayerDeal:limit")
+            children: Df("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  37506: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => lr,
-      e: () => Fr
+  37488: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Of,
+      f: () => Kf
     });
-    or(37502);
-    var mr = or(4355),
-      xr = or(1776),
-      Vr = or(4341),
-      Zr = or(4398),
-      dr = or(4427),
-      Rr = or(4369),
-      gr = or(1329),
-      Xr = or(1604),
-      nr = or(1267),
-      Sr = or(1733),
-      Er = or(1644),
-      Br = or(3894),
-      Nr = or(4276),
-      Ur = or(4236),
-      zr = or(4241),
-      Dr = or(4250),
-      pr = or(1425);
-    const Kr = new dr.d(Rr.getBillingClient, Rr.addPurchaseRecordListener);
+    If(37485);
+    var bf = If(4339),
+      ef = If(1799),
+      Lf = If(4333),
+      nf = If(4381),
+      Ef = If(4406),
+      af = If(4360),
+      df = If(1379),
+      sf = If(1641),
+      Df = If(1299),
+      zf = If(1768),
+      uf = If(1686),
+      Xf = If(3920),
+      of = If(4294),
+      Cf = If(4253),
+      wf = If(4262),
+      Uf = If(4270),
+      Jf = If(1474);
+    const rf = new Ef.e(af.getBillingClient, af.addPurchaseRecordListener);
 
-    function Lr(rr, Wr) {
-      null !== rr && (0, Ur.n)(rr) || ((0, xr.reportAnalyticsClick)({
+    function Tf(ff, tf) {
+      null !== ff && (0, Cf.q)(ff) || ((0, ef.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${Wr.pack.packageId}`
-      }), null !== rr && (0, Ur.s)(rr), lr(Wr.pack.gems))
+        value: `self:${tf.pack.packageId}`
+      }), null !== ff && (0, Cf.t)(ff), Of(tf.pack.gems))
     }
 
-    function lr(rr) {
-      Xr.NotificationProvider.showCustomPopup({
-        body: Wr => (0, pr.jsx)(Qr, {
-          gems: rr,
-          close: Wr
+    function Of(ff) {
+      sf.NotificationProvider.showCustomPopup({
+        body: tf => (0, Jf.jsx)(kf, {
+          gems: ff,
+          close: tf
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function Qr(rr) {
+    function kf(ff) {
       let {
-        gems: Wr,
-        close: or
-      } = rr;
+        gems: tf,
+        close: If
+      } = ff;
       const {
-        t: mr
-      } = (0, gr.v)();
-      return (0, pr.jsxs)("div", {
+        t: bf
+      } = (0, df.B)();
+      return (0, Jf.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, pr.jsxs)("div", {
+        children: [(0, Jf.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, pr.jsx)(Er.e, {
+          children: [(0, Jf.jsx)(uf.b, {
             name: "circle-check"
-          }), (0, pr.jsx)(Br.e, {
-            amount: Wr
-          }), (0, pr.jsx)("span", {
-            children: mr("newPlayerDeal:added")
+          }), (0, Jf.jsx)(Xf.b, {
+            amount: tf
+          }), (0, Jf.jsx)("span", {
+            children: bf("newPlayerDeal:added")
           })]
-        }), (0, pr.jsx)(Sr.n, {
+        }), (0, Jf.jsx)(zf.q, {
           className: "NewPlayerDealAddedOk",
-          onClick: or,
-          children: mr("general:ok")
+          onClick: If,
+          children: bf("general:ok")
         })]
       })
     }
 
-    function Fr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function Kf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: or
-      } = (0, nr.d)(), xr = (rr, or) => {
-        Wr(), (0, Vr.e)(rr, or, {
+        userContext: If
+      } = (0, Df.c)(), ef = (ff, If) => {
+        tf(), (0, Lf.d)(ff, If, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: dr,
-        notice: gr,
-        buy: Xr
-      } = (0, Zr.e)(xr), Sr = (0, Rr.usePageBillingEligible)(or), Er = (0, zr.j)(), Br = null === Er ? !Sr : Er.guest && !or.isLoggedIn();
+        purchaseUnderWay: Ef,
+        notice: df,
+        buy: sf
+      } = (0, nf.b)(ef), zf = (0, af.usePageBillingEligible)(If), uf = (0, wf.i)(), Xf = null === uf ? !zf : uf.guest && !If.isLoggedIn();
       return {
-        purchaseUnderWay: dr,
-        notice: gr,
-        needsLogin: Br,
-        buyPack: function(Wr, Vr) {
-          (0, Ur.z)("new_player_deal.buy", (0, Dr.d)(Wr.arm, rr, Vr.pack.packageId)), null === Er ? Xr(function(rr) {
+        purchaseUnderWay: Ef,
+        notice: df,
+        needsLogin: Xf,
+        buyPack: function(tf, Lf) {
+          (0, Cf.z)("new_player_deal.buy", (0, Uf.e)(tf.arm, ff, Lf.pack.packageId)), null === uf ? sf(function(ff) {
             return {
-              sku: rr.pack.packageId,
-              tier: rr.tier,
-              amount: rr.pack.gems,
+              sku: ff.pack.packageId,
+              tier: ff.tier,
+              amount: ff.pack.gems,
               bonusPercent: 0,
-              package: rr.package
+              package: ff.package
             }
-          }(Vr), null, "newPlayerDeal", {
+          }(Lf), null, "newPlayerDeal", {
             followPending: !1
-          }).then((rr => {
-            ! function(rr, Wr, or) {
-              const xr = (0, Ur.e)(Wr);
-              switch (rr.kind) {
+          }).then((ff => {
+            ! function(ff, tf, If) {
+              const ef = (0, Cf.e)(tf);
+              switch (ff.kind) {
                 case "completed":
-                  Lr(xr, or);
+                  Tf(ef, If);
                   break;
                 case "pending":
                 case "blocked":
-                  Kr.followForPage(rr.intentId, (() => {
-                    Nr.premiumCurrencyWalletStore.refresh(), Lr(xr, or)
+                  rf.followForPage(ff.intentId, (() => {
+                    of.premiumCurrencyWalletStore.refresh(), Tf(ef, If)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, Ur.H)(Wr, null);
+                  (0, Cf.J)(tf, null);
                   break;
                 case "failed":
-                  rr.errorKey === mr.c.newPlayerDealUnavailable && (0, Ur.H)(Wr, null)
+                  ff.errorKey === bf.b.newPlayerDealUnavailable && (0, Cf.J)(tf, null)
               }
-            }(rr, or, Vr)
-          })) : Br ? xr(Vr.pack.packageId, null) : Lr((0, Ur.e)(or), Vr)
+            }(ff, If, Lf)
+          })) : Xf ? ef(Lf.pack.packageId, null) : Tf((0, Cf.e)(If), Lf)
         }
       }
     }
   },
-  7106: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr
+  7069: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => zf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1644),
-      Zr = or(1743),
-      dr = or(4717),
-      Rr = or(773),
-      gr = or(4683),
-      Xr = or(5864),
-      nr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1686),
+      nf = If(1776),
+      Ef = If(4680),
+      af = If(799),
+      df = If(4649),
+      sf = If(5861),
+      Df = If(1474);
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        game: Wr
-      } = rr;
-      const or = (0, Rr.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        mr = (0, gr.g)(Wr, or),
-        Sr = (0, dr.f)(mr),
-        Er = void 0 !== Sr.blurhash;
-      return (0, nr.jsxs)("div", {
+        game: tf
+      } = ff;
+      const If = (0, af.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        bf = (0, df.f)(tf, If),
+        zf = (0, Ef.f)(bf),
+        uf = void 0 !== zf.blurhash;
+      return (0, Df.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Sr.isLoading && !Er && (0, nr.jsx)(Zr.d, {
+        children: [zf.isLoading && !uf && (0, Df.jsx)(nf.d, {
           loaderType: "Secondary"
-        }), !Sr.failed && (null !== Sr.src || Er) && (0, nr.jsx)("div", {
-          className: xr()("SchematicImage", Xr.h, {
-            SchematicImageFadeIn: Sr.fadeIn && !Er
+        }), !zf.failed && (null !== zf.src || uf) && (0, Df.jsx)("div", {
+          className: ef()("SchematicImage", sf.g, {
+            SchematicImageFadeIn: zf.fadeIn && !uf
           }),
-          style: (0, Xr.d)(Sr),
-          children: (0, nr.jsx)(Xr.b, {
-            image: Sr
+          style: (0, sf.e)(zf),
+          children: (0, Df.jsx)(sf.b, {
+            image: zf
           })
-        }), Sr.failed && (0, nr.jsx)("div", {
+        }), zf.failed && (0, Df.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, nr.jsx)(Vr.e, {
+          children: (0, Df.jsx)(Lf.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7204: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ur
+  7175: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Cf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(7172),
-      dr = or(1743),
-      Rr = or(1329),
-      gr = or(5513),
-      Xr = or(5642),
-      nr = or(1644),
-      Sr = or(5515),
-      Er = or(7210),
-      Br = or(7218),
-      Nr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(7134),
+      Ef = If(1776),
+      af = If(1379),
+      df = If(5470),
+      sf = If(5580),
+      Df = If(1686),
+      zf = If(5474),
+      uf = If(7177),
+      Xf = If(7181),
+      of = If(1474);
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        folderName: Wr,
-        onTexturePackUpdated: xr,
-        disabled: Ur = !1,
-        maxFileSizeMb: zr,
-        packOwner: Dr
-      } = rr;
+        folderName: tf,
+        onTexturePackUpdated: ef,
+        disabled: Cf = !1,
+        maxFileSizeMb: wf,
+        packOwner: Uf
+      } = ff;
       const {
-        t: pr
-      } = (0, Rr.v)(), [Kr, Lr] = (0, mr.useState)(!1), [lr, Qr] = (0, mr.useState)(null), [Fr, ar] = (0, mr.useState)(null), Cr = (0, mr.useRef)(null);
-      async function Ar(rr) {
-        Lr(!0);
+        t: Jf
+      } = (0, af.B)(), [rf, Tf] = (0, bf.useState)(!1), [Of, kf] = (0, bf.useState)(null), [Kf, lf] = (0, bf.useState)(null), Bf = (0, bf.useRef)(null);
+      async function Qf(ff) {
+        Tf(!0);
         try {
-          const Wr = await (0, gr.p)(rr);
-          if ("customGame" === Dr && (0, Xr.j)(Wr)) return void Qr(pr(Xr.b));
-          if (void 0 !== zr) {
-            const rr = JSON.stringify(Wr).length / 1048576;
-            if (rr > zr) return void Qr(pr("customTexturePack:packTooBig", {
-              size: rr.toFixed(1),
-              max: zr
+          const tf = await (0, df.n)(ff);
+          if ("customGame" === Uf && (0, sf.g)(tf)) return void kf(Jf(sf.b));
+          if (void 0 !== wf) {
+            const ff = JSON.stringify(tf).length / 1048576;
+            if (ff > wf) return void kf(Jf("customTexturePack:packTooBig", {
+              size: ff.toFixed(1),
+              max: wf
             }))
           }
-          Qr(null), ar(null), xr(Wr), Cr.current = Wr,
-            function(rr, Wr) {
-              const mr = rr.modelOverrides;
-              mr && Promise.all([or.e(267), or.e(266)]).then((() => or(37617))).then((or => {
+          kf(null), lf(null), ef(tf), Bf.current = tf,
+            function(ff, tf) {
+              const bf = ff.modelOverrides;
+              bf && Promise.all([If.e(267), If.e(266)]).then((() => If(37601))).then((If => {
                 let {
-                  packDisplayName: xr,
-                  refusedPackModels: Vr,
-                  packModelSummary: Zr
-                } = or;
-                const dr = xr(rr.metaData);
-                Wr(Zr(dr, Vr(dr, mr, !1)))
-              })).catch((rr => {
-                console.error("Checking the texture pack's models failed:", rr)
+                  packDisplayName: ef,
+                  refusedPackModels: Lf,
+                  packModelSummary: nf
+                } = If;
+                const Ef = ef(ff.metaData);
+                tf(nf(Ef, Lf(Ef, bf, !1)))
+              })).catch((ff => {
+                console.error("Checking the texture pack's models failed:", ff)
               }))
-            }(Wr, (rr => {
-              Cr.current === Wr && ar(rr)
+            }(tf, (ff => {
+              Bf.current === tf && lf(ff)
             }))
-        } catch (Wr) {
-          if (Wr instanceof Sr.b) {
-            const rr = "customTexturePack:invalidPack" !== Wr.translationKey || (0, Br.d)() ? Wr.translationKey : "customTexturePack:invalidPackZip";
-            Qr((0, Er.i)(pr, rr, Wr.params))
-          } else console.error("Couldn't read the texture pack", Wr), Qr(pr("customTexturePack:errorTitle"))
+        } catch (tf) {
+          if (tf instanceof zf.b) {
+            const ff = "customTexturePack:invalidPack" !== tf.translationKey || (0, Xf.f)() ? tf.translationKey : "customTexturePack:invalidPackZip";
+            kf((0, uf.j)(Jf, ff, tf.params))
+          } else console.error("Couldn't read the texture pack", tf), kf(Jf("customTexturePack:errorTitle"))
         } finally {
-          Lr(!1)
+          Tf(!1)
         }
       }
       const {
-        getRootProps: fr,
-        getInputProps: wr,
-        isDragActive: Or,
-        open: kr
-      } = (0, Zr.e)({
-        onDrop: Ar,
+        getRootProps: Yf,
+        getInputProps: Af,
+        isDragActive: Sf,
+        open: Vf
+      } = (0, nf.b)({
+        onDrop: Qf,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Ur
+        disabled: Cf
       });
-      return (0, Nr.jsxs)("div", {
+      return (0, of.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Nr.jsxs)("div", {
+        children: [(0, of.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [pr("settingsMenu:customTextureWarning"), ".", (0, Nr.jsx)("br", {}), pr("settingsMenu:viewDocumentation"), ":", " ", (0, Nr.jsx)("a", {
+          children: [Jf("settingsMenu:customTextureWarning"), ".", (0, of.jsx)("br", {}), Jf("settingsMenu:viewDocumentation"), ":", " ", (0, of.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), lr && (0, Nr.jsxs)("div", {
+        }), Of && (0, of.jsxs)("div", {
           className: "CustomTextureError",
-          children: [pr("general:error"), ": ", lr]
-        }), Fr && (0, Nr.jsx)("div", {
+          children: [Jf("general:error"), ": ", Of]
+        }), Kf && (0, of.jsx)("div", {
           className: "CustomTextureError",
-          children: Fr
-        }), (0, Nr.jsxs)("div", {
-          ...fr({
-            className: Vr()("CustomTextureFolderUpload", {
-              ActiveDrag: Or,
-              Disabled: Ur
+          children: Kf
+        }), (0, of.jsxs)("div", {
+          ...Yf({
+            className: Lf()("CustomTextureFolderUpload", {
+              ActiveDrag: Sf,
+              Disabled: Cf
             })
           }),
-          children: [(0, Nr.jsx)("input", {
-            ...wr({
+          children: [(0, of.jsx)("input", {
+            ...Af({
               webkitdirectory: "true"
             })
-          }), Kr && (0, Nr.jsx)("div", {
+          }), rf && (0, of.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Nr.jsx)(dr.d, {})
-          }), !Kr && !Or && Wr && (0, Nr.jsxs)(Nr.Fragment, {
-            children: [(0, Nr.jsx)("div", {
+            children: (0, of.jsx)(Ef.d, {})
+          }), !rf && !Sf && tf && (0, of.jsxs)(of.Fragment, {
+            children: [(0, of.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Nr.jsx)(nr.e, {
+              children: (0, of.jsx)(Df.b, {
                 name: "folder-image"
               })
-            }), (0, Nr.jsx)("div", {
+            }), (0, of.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: Wr
+              children: tf
             })]
-          }), !Kr && (Or || !Wr) && (0, Nr.jsxs)(Nr.Fragment, {
-            children: [(0, Nr.jsx)("div", {
+          }), !rf && (Sf || !tf) && (0, of.jsxs)(of.Fragment, {
+            children: [(0, of.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Nr.jsx)(nr.e, {
+              children: (0, of.jsx)(Df.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Nr.jsx)("div", {
+            }), (0, of.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: pr((0, Br.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: Jf((0, Xf.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Kr && (0, Nr.jsx)(Br.c, {
-            disabled: Ur,
-            openFolderPicker: kr,
-            onFiles: rr => {
-              Ar(rr)
+          }), !rf && (0, of.jsx)(Xf.e, {
+            disabled: Cf,
+            openFolderPicker: Vf,
+            onFiles: ff => {
+              Qf(ff)
             }
           })]
         })]
       })
     }
   },
-  7218: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      d: () => gr
+  7181: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => sf,
+      f: () => df
     });
-    var mr = or(68),
-      xr = or(1733),
-      Vr = or(1329),
-      Zr = or(103),
-      dr = or(5465),
-      Rr = or(1425);
+    var bf = If(77),
+      ef = If(1768),
+      Lf = If(1379),
+      nf = If(99),
+      Ef = If(5427),
+      af = If(1474);
 
-    function gr() {
-      return !(0, Zr.isMobile)()
+    function df() {
+      return !(0, nf.isMobile)()
     }
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        disabled: Wr,
-        openFolderPicker: or,
-        onFiles: Zr
-      } = rr;
+        disabled: tf,
+        openFolderPicker: If,
+        onFiles: nf
+      } = ff;
       const {
-        t: Xr
-      } = (0, Vr.v)(), nr = (0, mr.useRef)(null);
-      return (0, Rr.jsxs)("div", {
+        t: sf
+      } = (0, Lf.B)(), Df = (0, bf.useRef)(null);
+      return (0, af.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Rr.jsx)("input", {
-          ref: nr,
+        children: [(0, af.jsx)("input", {
+          ref: Df,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(rr) {
-            const Wr = Array.from(rr.target.files);
-            rr.target.value = "", Zr(Wr)
+          onChange: function(ff) {
+            const tf = Array.from(ff.target.files);
+            ff.target.value = "", nf(tf)
           }
-        }), gr() && (0, Rr.jsx)(xr.e, {
-          disabled: Wr,
-          onClick: or,
-          children: Xr("general:chooseFolder")
-        }), (0, Rr.jsx)(xr.e, {
-          disabled: Wr,
+        }), df() && (0, af.jsx)(ef.i, {
+          disabled: tf,
+          onClick: If,
+          children: sf("general:chooseFolder")
+        }), (0, af.jsx)(ef.i, {
+          disabled: tf,
           onClick: () => {
-            (0, dr.g)(nr.current)
+            (0, Ef.e)(Df.current)
           },
-          children: Xr("general:chooseZip")
+          children: sf("general:chooseZip")
         })]
       })
     }
   },
-  7198: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Br,
-      d: () => Nr
+  7167: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Xf,
+      f: () => of
     });
-    var mr = or(5513),
-      xr = or(2670),
-      Vr = or(68),
-      Zr = or(1247),
-      dr = or.n(Zr),
-      Rr = or(1743),
-      gr = or(5505),
-      Xr = or(1604),
-      nr = or(7204),
-      Sr = or(7224),
-      Er = or(1425);
+    var bf = If(5470),
+      ef = If(2759),
+      Lf = If(77),
+      nf = If(1293),
+      Ef = If.n(nf),
+      af = If(1776),
+      df = If(5463),
+      sf = If(1641),
+      Df = If(7175),
+      zf = If(7190),
+      uf = If(1474);
 
-    function Br() {
-      var rr;
-      const [, Wr] = (0, Vr.useReducer)((rr => rr + 1), 0);
+    function Xf() {
+      var ff;
+      const [, tf] = (0, Lf.useReducer)((ff => ff + 1), 0);
 
-      function or(rr) {
-        gr.c.setFromJson(rr, "player");
-        const or = gr.c.saveTexturePack(),
-          mr = gr.c.toJson();
-        or.then((rr => {
-          rr && (0, Sr.b)(mr)
-        })), Wr()
+      function If(ff) {
+        df.d.setFromJson(ff, "player");
+        const If = df.d.saveTexturePack(),
+          bf = df.d.toJson();
+        If.then((ff => {
+          ff && (0, zf.b)(bf)
+        })), tf()
       }
-      async function Zr(rr) {
-        if (gr.c.getId() !== rr.metaData.id) {
-          if (gr.c.getId() === xr.p.CUSTOM && gr.c.getFromFolderName()) {
-            const rr = Xr.NotificationProvider.showPromptPopup({
+      async function nf(ff) {
+        if (df.d.getId() !== ff.metaData.id) {
+          if (df.d.getId() === ef.m.CUSTOM && df.d.getFromFolderName()) {
+            const ff = sf.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -13595,27 +13594,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await rr.getResult()) return
+            if (!0 !== await ff.getResult()) return
           }
-          or(rr)
+          If(ff)
         }
       }
-      const dr = mr.b,
-        Rr = [dr, ...Object.values(xr.p).filter((rr => rr !== dr))];
-      return (0, Er.jsx)(Er.Fragment, {
-        children: (0, Er.jsxs)("div", {
+      const Ef = bf.d,
+        af = [Ef, ...Object.values(ef.m).filter((ff => ff !== Ef))];
+      return (0, uf.jsx)(uf.Fragment, {
+        children: (0, uf.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Er.jsx)("div", {
+          children: [(0, uf.jsx)("div", {
             className: "TexturePackList",
-            children: Rr.map((rr => (0, Er.jsx)(Nr, {
-              id: rr,
-              isSelected: rr === gr.c.getId(),
-              setSelected: Zr
-            }, rr)))
-          }), gr.c.getId() === xr.p.CUSTOM && (0, Er.jsx)(nr.b, {
-            folderName: null !== (rr = gr.c.getFromFolderName()) && void 0 !== rr ? rr : null,
-            onTexturePackUpdated: function(rr) {
-              or(rr)
+            children: af.map((ff => (0, uf.jsx)(of, {
+              id: ff,
+              isSelected: ff === df.d.getId(),
+              setSelected: nf
+            }, ff)))
+          }), df.d.getId() === ef.m.CUSTOM && (0, uf.jsx)(Df.b, {
+            folderName: null !== (ff = df.d.getFromFolderName()) && void 0 !== ff ? ff : null,
+            onTexturePackUpdated: function(ff) {
+              If(ff)
             },
             packOwner: "player"
           })]
@@ -13623,179 +13622,179 @@ export const modules = {
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        id: Wr,
-        isSelected: or,
-        setSelected: Zr,
-        disabled: gr = !1
-      } = rr;
-      const [Xr, nr] = (0, Vr.useState)(!0), [Sr, Br] = (0, Vr.useState)(""), [Nr, Ur] = (0, Vr.useState)(""), [zr, Dr] = (0, Vr.useState)(""), pr = (0, Vr.useRef)({});
-      return (0, Vr.useEffect)((() => {
-        (0, mr.m)(Wr).then((rr => {
-          var Wr;
-          rr && (pr.current = rr, nr(!1), Br(pr.current.metaData.name), Ur(pr.current.metaData.author), Dr(null !== (Wr = pr.current.metaData.previewImage) && void 0 !== Wr ? Wr : ""))
-        })).catch((rr => {
-          console.warn(`Failed to fetch texture pack ${Wr}`, rr)
+        id: tf,
+        isSelected: If,
+        setSelected: nf,
+        disabled: df = !1
+      } = ff;
+      const [sf, Df] = (0, Lf.useState)(!0), [zf, Xf] = (0, Lf.useState)(""), [of, Cf] = (0, Lf.useState)(""), [wf, Uf] = (0, Lf.useState)(""), Jf = (0, Lf.useRef)({});
+      return (0, Lf.useEffect)((() => {
+        (0, bf.m)(tf).then((ff => {
+          var tf;
+          ff && (Jf.current = ff, Df(!1), Xf(Jf.current.metaData.name), Cf(Jf.current.metaData.author), Uf(null !== (tf = Jf.current.metaData.previewImage) && void 0 !== tf ? tf : ""))
+        })).catch((ff => {
+          console.warn(`Failed to fetch texture pack ${tf}`, ff)
         }))
-      }), [Wr]), (0, Er.jsxs)("div", {
+      }), [tf]), (0, uf.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": gr || void 0,
-        className: dr()("TexturePack", {
-          Selected: or,
-          Custom: Wr === xr.p.CUSTOM,
-          Disabled: gr
+        "aria-disabled": df || void 0,
+        className: Ef()("TexturePack", {
+          Selected: If,
+          Custom: tf === ef.m.CUSTOM,
+          Disabled: df
         }),
         onClick: () => {
-          Xr || gr || Zr(pr.current)
+          sf || df || nf(Jf.current)
         },
-        children: [(0, Er.jsx)("div", {
+        children: [(0, uf.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: zr ? `url(${zr})` : void 0
+            backgroundImage: wf ? `url(${wf})` : void 0
           }
-        }), Xr && (0, Er.jsx)("div", {
+        }), sf && (0, uf.jsx)("div", {
           className: "TexturePackName",
-          children: (0, Er.jsx)(Rr.d, {})
-        }), !Xr && Sr && (0, Er.jsx)("div", {
+          children: (0, uf.jsx)(af.d, {})
+        }), !sf && zf && (0, uf.jsx)("div", {
           className: "TexturePackName",
-          children: Sr
-        }), !Xr && Nr && (0, Er.jsx)("div", {
+          children: zf
+        }), !sf && of && (0, uf.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Nr
+          children: of
         })]
       })
     }
   },
-  7210: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      g: () => Zr,
-      i: () => Vr
+  7177: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      i: () => nf,
+      j: () => Lf
     });
-    var mr = or(5205);
-    const xr = [rr => rr.strict ? "strict" : "nonStrict", rr => rr.program];
+    var bf = If(5179);
+    const ef = [ff => ff.strict ? "strict" : "nonStrict", ff => ff.program];
 
-    function Vr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const mr = {};
-      for (const xr in or) mr[xr] = `\0${xr}\0`;
-      return rr(Wr, mr).replace(/\0(\w+)\0/g, ((rr, Wr) => or[Wr]))
+    function Lf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const bf = {};
+      for (const ef in If) bf[ef] = `\0${ef}\0`;
+      return ff(tf, bf).replace(/\0(\w+)\0/g, ((ff, tf) => If[tf]))
     }
 
-    function Zr(rr) {
-      return null === rr.file ? null : rr.line > 0 ? `${rr.file}:${rr.line}` : rr.file
+    function nf(ff) {
+      return null === ff.file ? null : ff.line > 0 ? `${ff.file}:${ff.line}` : ff.file
     }
 
-    function dr(rr) {
-      const Wr = new Map(rr.map((rr => [Rr(rr).join("."), rr])));
-      if (0 === Wr.size) return [];
-      const or = Xr([...Wr.values()]);
-      return 0 === or[0].length ? [] : or
+    function Ef(ff) {
+      const tf = new Map(ff.map((ff => [af(ff).join("."), ff])));
+      if (0 === tf.size) return [];
+      const If = sf([...tf.values()]);
+      return 0 === If[0].length ? [] : If
     }
 
-    function Rr(rr) {
-      return xr.map((Wr => Wr(rr)))
+    function af(ff) {
+      return ef.map((tf => tf(ff)))
     }
-    const gr = xr.map((rr => new Set(mr.f.map(rr)).size));
+    const df = ef.map((ff => new Set(bf.f.map(ff)).size));
 
-    function Xr(rr) {
-      const Wr = xr.map((Wr => new Set(rr.map(Wr)))),
-        or = Wr.reduce(((rr, Wr) => rr * Wr.size), 1),
-        mr = Wr.every(((rr, Wr) => 1 === rr.size || rr.size === gr[Wr]));
-      if (or === rr.length && mr) return [xr.filter(((rr, or) => 1 === Wr[or].size)).map((Wr => Wr(rr[0])))];
-      let Vr = null;
-      for (let Zr = 0; Zr < xr.length; Zr++) {
-        if (1 === Wr[Zr].size) continue;
-        const or = nr(rr, xr[Zr]).flatMap(Xr);
-        (null === Vr || or.length < Vr.length) && (Vr = or)
+    function sf(ff) {
+      const tf = ef.map((tf => new Set(ff.map(tf)))),
+        If = tf.reduce(((ff, tf) => ff * tf.size), 1),
+        bf = tf.every(((ff, tf) => 1 === ff.size || ff.size === df[tf]));
+      if (If === ff.length && bf) return [ef.filter(((ff, If) => 1 === tf[If].size)).map((tf => tf(ff[0])))];
+      let Lf = null;
+      for (let nf = 0; nf < ef.length; nf++) {
+        if (1 === tf[nf].size) continue;
+        const If = Df(ff, ef[nf]).flatMap(sf);
+        (null === Lf || If.length < Lf.length) && (Lf = If)
       }
-      return Vr
+      return Lf
     }
 
-    function nr(rr, Wr) {
-      const or = new Map;
-      for (const xr of rr) {
-        var mr;
-        const rr = Wr(xr);
-        or.set(rr, [...null !== (mr = or.get(rr)) && void 0 !== mr ? mr : [], xr])
+    function Df(ff, tf) {
+      const If = new Map;
+      for (const ef of ff) {
+        var bf;
+        const ff = tf(ef);
+        If.set(ff, [...null !== (bf = If.get(ff)) && void 0 !== bf ? bf : [], ef])
       }
-      return [...or.values()]
+      return [...If.values()]
     }
   },
-  37407: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => nr
+  37403: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1776),
-      Zr = or(1767),
-      dr = or(2463),
-      Rr = or(2286),
-      gr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1799),
+      nf = If(1794),
+      Ef = If(2554),
+      af = If(2373),
+      df = If(1474);
 
-    function Xr(rr) {
-      return Array.isArray(rr) ? rr.map((rr => "object" === typeof rr && "style" in rr && rr.style ? {
-        ...rr,
+    function sf(ff) {
+      return Array.isArray(ff) ? ff.map((ff => "object" === typeof ff && "style" in ff && ff.style ? {
+        ...ff,
         style: {
-          ...rr.style,
+          ...ff.style,
           colour: void 0,
           color: void 0
         }
-      } : rr)) : rr
+      } : ff)) : ff
     }
 
-    function nr(rr) {
-      var Wr, or;
+    function Df(ff) {
+      var tf, If;
       let {
-        title: mr,
-        buttonText: nr,
-        onClick: Sr,
-        analyticsClick: Er,
-        touchPressOn: Br,
-        compact: Nr = !1
-      } = rr;
-      return (0, gr.jsxs)("div", {
-        className: xr()("ShopHyperOffer", {
-          Compact: Nr
+        title: bf,
+        buttonText: Df,
+        onClick: zf,
+        analyticsClick: uf,
+        touchPressOn: Xf,
+        compact: of = !1
+      } = ff;
+      return (0, df.jsxs)("div", {
+        className: ef()("ShopHyperOffer", {
+          Compact: of
         }),
         "data-pad-focusable": !0,
-        ...(0, Vr.getAnalyticsClickAttributes)(Er),
-        ...Br ? (0, Zr.f)(Sr, Br) : {
-          onClick: Sr
+        ...(0, Lf.getAnalyticsClickAttributes)(uf),
+        ...Xf ? (0, nf.d)(zf, Xf) : {
+          onClick: zf
         },
-        children: [(0, gr.jsx)(dr.b, {
+        children: [(0, df.jsx)(Ef.c, {
           className: "ShopHyperOfferLogo"
-        }), (0, gr.jsx)("div", {
+        }), (0, df.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, gr.jsx)(Rr.d, {
-            text: null !== (Wr = Xr(mr)) && void 0 !== Wr ? Wr : ""
+          children: (0, df.jsx)(af.d, {
+            text: null !== (tf = sf(bf)) && void 0 !== tf ? tf : ""
           })
-        }), !Nr && void 0 !== nr && (0, gr.jsx)("div", {
+        }), !of && void 0 !== Df && (0, df.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, gr.jsx)(Rr.d, {
-            text: null !== (or = Xr(nr)) && void 0 !== or ? or : ""
+          children: (0, df.jsx)(af.d, {
+            text: null !== (If = sf(Df)) && void 0 !== If ? If : ""
           })
         })]
       })
     }
   },
-  37228: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Ur
+  37236: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(6367),
-      Zr = or(1329),
-      dr = or(1644),
-      Rr = or(1733),
-      gr = or(1793),
-      Xr = or(1604),
-      nr = or(4107),
-      Sr = or(1425);
-    const Er = {
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(6371),
+      nf = If(1379),
+      Ef = If(1686),
+      af = If(1768),
+      df = If(1827),
+      sf = If(1641),
+      Df = If(4123),
+      zf = If(1474);
+    const uf = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -13823,479 +13822,479 @@ export const modules = {
       }
     };
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        platform: Wr
-      } = rr;
-      const or = "youtube" === Wr;
-      return (0, Sr.jsxs)("span", {
-        className: xr()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: or
+        platform: tf
+      } = ff;
+      const If = "youtube" === tf;
+      return (0, zf.jsxs)("span", {
+        className: ef()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: If
         }),
-        children: [or && (0, Sr.jsx)(nr.d, {
+        children: [If && (0, zf.jsx)(Df.e, {
           variant: "white"
-        }), !or && (0, Sr.jsx)(dr.e, {
-          name: Er[Wr].icon,
+        }), !If && (0, zf.jsx)(Ef.b, {
+          name: uf[tf].icon,
           kit: "brands"
         })]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        platform: Wr,
-        link: or,
-        editable: mr,
-        userContext: xr,
-        onLinksUpdated: nr
-      } = rr;
+        platform: tf,
+        link: If,
+        editable: bf,
+        userContext: ef,
+        onLinksUpdated: Df
+      } = ff;
       const {
-        t: Nr
-      } = (0, Zr.v)(), Ur = Er[Wr];
-      if (!or && !mr) return null;
+        t: of
+      } = (0, nf.B)(), Cf = uf[tf];
+      if (!If && !bf) return null;
 
-      function zr() {
-        var rr;
-        if (!xr || !nr) return;
-        Xr.NotificationProvider.showInputPopup({
+      function wf() {
+        var ff;
+        if (!ef || !Df) return;
+        sf.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: Ur.name
+              platform: Cf.name
             }
           },
-          prefixText: Vr.t[Wr],
+          prefixText: Lf.r[tf],
           placeholderText: "playBloxd",
-          initialValue: null !== (rr = null === or || void 0 === or ? void 0 : or.handle) && void 0 !== rr ? rr : "",
+          initialValue: null !== (ff = null === If || void 0 === If ? void 0 : If.handle) && void 0 !== ff ? ff : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: or ? "general:remove" : void 0
-        }).getResult().then((async rr => {
-          if ("notificationTornDown" !== rr && null !== rr) try {
-            "submit" === rr.type ? await gr.e.setSocialLink(xr, Wr, rr.value) : await gr.e.clearSocialLink(xr, Wr), nr()
-          } catch (or) {
-            console.error("Failed to update social link", or), Xr.NotificationProvider.showAlertPopup({
-              title: or.errorMessageForUser,
+          secondaryButtonText: If ? "general:remove" : void 0
+        }).getResult().then((async ff => {
+          if ("notificationTornDown" !== ff && null !== ff) try {
+            "submit" === ff.type ? await df.d.setSocialLink(ef, tf, ff.value) : await df.d.clearSocialLink(ef, tf), Df()
+          } catch (If) {
+            console.error("Failed to update social link", If), sf.NotificationProvider.showAlertPopup({
+              title: If.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (or) {
-        const rr = `@${or.handle}`;
-        return (0, Sr.jsxs)("a", {
+      if (If) {
+        const ff = `@${If.handle}`;
+        return (0, zf.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: Ur.color
+            background: Cf.color
           },
-          href: or.profileUrl,
+          href: If.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, Sr.jsx)(Br, {
-              platform: Wr
-            }), (0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)(Xf, {
+              platform: tf
+            }), (0, zf.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, Sr.jsx)("span", {
+              children: (0, zf.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: rr
+                children: ff
               })
             })]
-          }), mr && (0, Sr.jsx)("button", {
+          }), bf && (0, zf.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, Rr.lb)({
+            ...(0, af.mb)({
               stopPropagation: !0
             }),
-            onClick: rr => {
-              rr.stopPropagation(), rr.preventDefault(), zr()
+            onClick: ff => {
+              ff.stopPropagation(), ff.preventDefault(), wf()
             },
-            children: (0, Sr.jsx)(dr.e, {
+            children: (0, zf.jsx)(Ef.b, {
               name: "pen-to-square"
             })
-          }), !mr && (0, Sr.jsx)("span", {
+          }), !bf && (0, zf.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, Sr.jsx)(dr.e, {
+            children: (0, zf.jsx)(Ef.b, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, Sr.jsxs)("button", {
+      return (0, zf.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: Ur.color
+          background: Cf.color
         },
-        ...(0, Rr.lb)(),
+        ...(0, af.mb)(),
         onClick: () => {
-          zr()
+          wf()
         },
-        children: [(0, Sr.jsx)(Br, {
-          platform: Wr
-        }), (0, Sr.jsxs)("span", {
+        children: [(0, zf.jsx)(Xf, {
+          platform: tf
+        }), (0, zf.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, Sr.jsx)("span", {
+          children: [(0, zf.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Ur.name
-          }), (0, Sr.jsx)("span", {
+            children: Cf.name
+          }), (0, zf.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Nr("homePage:profileSocialLinkAdd")
+            children: of("homePage:profileSocialLinkAdd")
           })]
-        }), (0, Sr.jsx)("span", {
+        }), (0, zf.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, Sr.jsx)(dr.e, {
+          children: (0, zf.jsx)(Ef.b, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        socialLinks: Wr,
-        editable: or = !1,
-        userContext: mr,
-        onLinksUpdated: xr
-      } = rr;
-      if (!or && 0 === Wr.length) return null;
-      const Zr = new Map(Wr.map((rr => [rr.platform, rr]))),
-        dr = or ? Vr.r : Wr.map((rr => rr.platform));
-      return (0, Sr.jsx)("div", {
+        socialLinks: tf,
+        editable: If = !1,
+        userContext: bf,
+        onLinksUpdated: ef
+      } = ff;
+      if (!If && 0 === tf.length) return null;
+      const nf = new Map(tf.map((ff => [ff.platform, ff]))),
+        Ef = If ? Lf.o : tf.map((ff => ff.platform));
+      return (0, zf.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, Sr.jsx)("div", {
+        children: (0, zf.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: dr.map((rr => (0, Sr.jsx)(Nr, {
-            platform: rr,
-            link: Zr.get(rr),
-            editable: or,
-            userContext: mr,
-            onLinksUpdated: xr
-          }, rr)))
+          children: Ef.map((ff => (0, zf.jsx)(of, {
+            platform: ff,
+            link: nf.get(ff),
+            editable: If,
+            userContext: bf,
+            onLinksUpdated: ef
+          }, ff)))
         })
       })
     }
   },
-  37444: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr
+  37438: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1474);
 
-    function Zr(rr) {
+    function nf(ff) {
       let {
-        owned: Wr,
-        total: or
-      } = rr;
-      return or <= 1 ? null : (0, Vr.jsx)("span", {
+        owned: tf,
+        total: If
+      } = ff;
+      return If <= 1 ? null : (0, Lf.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: or
-        }, ((rr, or) => (0, Vr.jsx)("span", {
-          className: xr()("TierPip", {
-            Filled: or < Wr
+          length: If
+        }, ((ff, If) => (0, Lf.jsx)("span", {
+          className: ef()("TierPip", {
+            Filled: If < tf
           })
-        }, or)))
+        }, If)))
       })
     }
   },
-  37489: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr
+  37479: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(68),
-      xr = or(5761);
+    var bf = If(77),
+      ef = If(5750);
 
-    function Vr() {
-      const [rr, Wr] = (0, mr.useState)(!1);
-      return (0, mr.useLayoutEffect)((() => {
-        let rr = !0;
-        return (0, xr.f)().then((() => {
-          rr && Wr(!0)
+    function Lf() {
+      const [ff, tf] = (0, bf.useState)(!1);
+      return (0, bf.useLayoutEffect)((() => {
+        let ff = !0;
+        return (0, ef.f)().then((() => {
+          ff && tf(!0)
         })), () => {
-          rr = !1
+          ff = !1
         }
-      }), []), rr
+      }), []), ff
     }
   },
-  37520: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr
+  37501: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => nf
     });
-    var mr = or(2321),
-      xr = or(1793);
-    const Vr = new class {
+    var bf = If(2412),
+      ef = If(1827);
+    const Lf = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(rr, Wr) {
-        rr !== this.userContext && this.sendHeld(), this.userContext = rr;
-        for (const [mr, xr] of Wr) this.pending.set(mr, xr);
+      save(ff, tf) {
+        ff !== this.userContext && this.sendHeld(), this.userContext = ff;
+        for (const [bf, ef] of tf) this.pending.set(bf, ef);
         if (null !== this.timer) return;
-        const or = this.lastSentAt + 1100 - Date.now();
-        or <= 0 ? this.send(rr) : (this.timer = setTimeout((() => {
+        const If = this.lastSentAt + 1100 - Date.now();
+        If <= 0 ? this.send(ff) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), or), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), If), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(rr) {
-        const Wr = Array.from(this.pending, (rr => {
-          let [Wr, or] = rr;
+      send(ff) {
+        const tf = Array.from(this.pending, (ff => {
+          let [tf, If] = ff;
           return {
-            OV: Wr,
-            kV: or
+            JL: tf,
+            rL: If
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), xr.e.updateCosmetics(rr, Wr).catch((rr => {
-          console.error("Failed to update cosmetics", rr)
+        this.pending.clear(), this.lastSentAt = Date.now(), ef.d.updateCosmetics(ff, tf).catch((ff => {
+          console.error("Failed to update cosmetics", ff)
         }))
       }
     };
 
-    function Zr(rr, Wr) {
-      for (const [or, mr] of Wr) rr.setPlayerCosmetics(or, mr);
-      if (null === mr.gameBridge.latest("connectedGame").websocketUrl) Vr.save(rr, Wr);
+    function nf(ff, tf) {
+      for (const [If, bf] of tf) ff.setPlayerCosmetics(If, bf);
+      if (null === bf.gameBridge.latest("connectedGame").websocketUrl) Lf.save(ff, tf);
       else
-        for (const [or, xr] of Wr) mr.gameBridge.send("updateMyCosmetic", {
-          OV: or,
-          kV: xr
+        for (const [If, ef] of tf) bf.gameBridge.send("updateMyCosmetic", {
+          JL: If,
+          rL: ef
         })
     }
   },
-  37328: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Nr,
-      e: () => Br
+  37333: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of,
+      g: () => Xf
     });
-    or(37337);
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(68),
-      Zr = or(37326);
+    If(37340);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(77),
+      nf = If(37330);
 
-    function dr(rr, Wr) {
-      return Math.max(1, Math.round(rr * Wr))
+    function Ef(ff, tf) {
+      return Math.max(1, Math.round(ff * tf))
     }
 
-    function Rr(rr, Wr) {
-      const or = Wr * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        mr = function(rr, Wr) {
-          if (rr.lines) return dr(rr.lineThickness, Wr) % 2;
-          if (rr.dot) return dr(rr.dotSize, Wr) % 2;
-          return gr(rr, Wr) % 2
-        }(rr, Wr),
-        xr = Xr(rr.lineThickness * or, mr),
-        Vr = dr(rr.lineLength, or),
-        Zr = Math.round(rr.gap * or),
-        Rr = rr.outline > 0 ? dr(rr.outline, or) : 0,
-        Sr = [];
-      if (rr.lines && (Sr.push({
-          x: xr + Zr,
+    function af(ff, tf) {
+      const If = tf * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        bf = function(ff, tf) {
+          if (ff.lines) return Ef(ff.lineThickness, tf) % 2;
+          if (ff.dot) return Ef(ff.dotSize, tf) % 2;
+          return df(ff, tf) % 2
+        }(ff, tf),
+        ef = sf(ff.lineThickness * If, bf),
+        Lf = Ef(ff.lineLength, If),
+        nf = Math.round(ff.gap * If),
+        af = ff.outline > 0 ? Ef(ff.outline, If) : 0,
+        zf = [];
+      if (ff.lines && (zf.push({
+          x: ef + nf,
           y: 0,
-          w: Vr,
-          h: xr,
+          w: Lf,
+          h: ef,
           arm: "right"
-        }), Sr.push({
-          x: -Zr - Vr,
+        }), zf.push({
+          x: -nf - Lf,
           y: 0,
-          w: Vr,
-          h: xr,
+          w: Lf,
+          h: ef,
           arm: "left"
-        }), Sr.push({
+        }), zf.push({
           x: 0,
-          y: xr + Zr,
-          w: xr,
-          h: Vr,
+          y: ef + nf,
+          w: ef,
+          h: Lf,
           arm: "down"
-        }), rr.tStyle || Sr.push({
+        }), ff.tStyle || zf.push({
           x: 0,
-          y: -Zr - Vr,
-          w: xr,
-          h: Vr,
+          y: -nf - Lf,
+          w: ef,
+          h: Lf,
           arm: "up"
-        }), 0 === Zr && Sr.push({
+        }), 0 === nf && zf.push({
           x: 0,
           y: 0,
-          w: xr,
-          h: xr
-        })), rr.dot) {
-        const Wr = Xr(rr.dotSize * or, mr),
-          Vr = rr.lines && 0 === Zr && rr.dotSize > rr.lineThickness ? Math.max(Wr, xr + 2) : Wr,
-          dr = (xr - Vr) / 2;
-        Sr.push({
-          x: dr,
-          y: dr,
-          w: Vr,
-          h: Vr
+          w: ef,
+          h: ef
+        })), ff.dot) {
+        const tf = sf(ff.dotSize * If, bf),
+          Lf = ff.lines && 0 === nf && ff.dotSize > ff.lineThickness ? Math.max(tf, ef + 2) : tf,
+          Ef = (ef - Lf) / 2;
+        zf.push({
+          x: Ef,
+          y: Ef,
+          w: Lf,
+          h: Lf
         })
       }
-      const Er = Sr.map((rr => ({
-        ...rr,
-        x: rr.x - Rr,
-        y: rr.y - Rr,
-        w: rr.w + 2 * Rr,
-        h: rr.h + 2 * Rr
+      const uf = zf.map((ff => ({
+        ...ff,
+        x: ff.x - af,
+        y: ff.y - af,
+        w: ff.w + 2 * af,
+        h: ff.h + 2 * af
       })));
-      let Br = null,
-        Nr = null;
-      if (rr.circle) {
-        const Wr = dr(rr.circleThickness, or),
-          Vr = function(rr, Wr) {
-            return rr + (rr % 2 === Wr ? 0 : 1)
-          }(gr(rr, or), mr),
-          Zr = (xr - Vr) / 2;
-        Br = nr(Zr, Vr, Wr), Rr > 0 && (Nr = nr(Zr - Rr, Vr + 2 * Rr, Wr + 2 * Rr))
+      let Xf = null,
+        of = null;
+      if (ff.circle) {
+        const tf = Ef(ff.circleThickness, If),
+          Lf = function(ff, tf) {
+            return ff + (ff % 2 === tf ? 0 : 1)
+          }(df(ff, If), bf),
+          nf = (ef - Lf) / 2;
+        Xf = Df(nf, Lf, tf), af > 0 && (of = Df(nf - af, Lf + 2 * af, tf + 2 * af))
       }
       return {
-        cell: xr,
-        fills: Sr,
-        outlines: Rr > 0 ? Er : [],
-        ring: Br,
-        ringOutline: Nr
+        cell: ef,
+        fills: zf,
+        outlines: af > 0 ? uf : [],
+        ring: Xf,
+        ringOutline: of
       }
     }
 
-    function gr(rr, Wr) {
-      return Math.round(rr.circleRadius * Wr * 2 + dr(rr.circleThickness, Wr))
+    function df(ff, tf) {
+      return Math.round(ff.circleRadius * tf * 2 + Ef(ff.circleThickness, tf))
     }
 
-    function Xr(rr, Wr) {
-      return Math.max(2 - Wr, 2 * Math.round((rr - Wr) / 2) + Wr)
+    function sf(ff, tf) {
+      return Math.max(2 - tf, 2 * Math.round((ff - tf) / 2) + tf)
     }
 
-    function nr(rr, Wr, or) {
-      const mr = 2 * or >= Wr - 1;
+    function Df(ff, tf, If) {
+      const bf = 2 * If >= tf - 1;
       return {
-        x: rr,
-        y: rr,
-        size: Wr,
-        border: Math.min(or, Math.floor(Wr / 2)),
-        filled: mr
+        x: ff,
+        y: ff,
+        size: tf,
+        border: Math.min(If, Math.floor(tf / 2)),
+        filled: bf
       }
     }
-    var Sr = or(1425);
-    const Er = 1.4;
+    var zf = If(1474);
+    const uf = 1.4;
 
-    function Br(rr, Wr) {
-      return rr && Wr ? `scale(${Er})` : "scale(1)"
+    function Xf(ff, tf) {
+      return ff && tf ? `scale(${uf})` : "scale(1)"
     }
 
-    function Nr(rr) {
-      return "classic" === rr.settings.style ? (0, Sr.jsx)(Dr, {
-        ...rr
-      }) : (0, Sr.jsx)(ar, {
-        ...rr
+    function of(ff) {
+      return "classic" === ff.settings.style ? (0, zf.jsx)(Uf, {
+        ...ff
+      }) : (0, zf.jsx)(lf, {
+        ...ff
       })
     }
-    const Ur = .125;
+    const Cf = .125;
 
-    function zr(rr, Wr) {
-      const or = {};
-      if (rr.color !== Zr.h.color && (or.color = (0, Zr.j)(rr.color)), rr.opacity !== Zr.h.opacity && (or.opacity = rr.opacity / 100), rr.outline !== Zr.h.outline || rr.outlineColor !== Zr.h.outlineColor) {
-        const Wr = rr.outline,
-          mr = (0, Zr.j)(rr.outlineColor);
-        or.textShadow = Wr > 0 ? `-${Wr}px 0 ${mr}, 0 ${Wr}px ${mr}, ${Wr}px 0 ${mr}, 0 -${Wr}px ${mr}` : "none"
+    function wf(ff, tf) {
+      const If = {};
+      if (ff.color !== nf.g.color && (If.color = (0, nf.m)(ff.color)), ff.opacity !== nf.g.opacity && (If.opacity = ff.opacity / 100), ff.outline !== nf.g.outline || ff.outlineColor !== nf.g.outlineColor) {
+        const tf = ff.outline,
+          bf = (0, nf.m)(ff.outlineColor);
+        If.textShadow = tf > 0 ? `-${tf}px 0 ${bf}, 0 ${tf}px ${bf}, ${tf}px 0 ${bf}, 0 -${tf}px ${bf}` : "none"
       }
-      if (rr.size !== Zr.h.size) {
-        const mr = rr.size / 100;
-        or.fontSize = Wr ? `calc(max(1.3rem, 18px) * ${mr})` : `calc(1.3rem * ${mr})`, or.marginTop = `-${Ur}em`, or.transformOrigin = `50% calc(50% + ${Ur}em)`
+      if (ff.size !== nf.g.size) {
+        const bf = ff.size / 100;
+        If.fontSize = tf ? `calc(max(1.3rem, 18px) * ${bf})` : `calc(1.3rem * ${bf})`, If.marginTop = `-${Cf}em`, If.transformOrigin = `50% calc(50% + ${Cf}em)`
       }
-      return or
+      return If
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        settings: Wr,
-        touch: or,
-        inPreview: mr,
-        inEditor: Vr,
-        pressed: Zr = !1,
-        pressRef: dr
-      } = rr;
-      return (0, Sr.jsx)("div", {
-        className: xr()("Crosshair", {
-          Touch: or,
-          CrosshairInPreview: mr,
-          CrosshairInEditor: Vr || mr
+        settings: tf,
+        touch: If,
+        inPreview: bf,
+        inEditor: Lf,
+        pressed: nf = !1,
+        pressRef: Ef
+      } = ff;
+      return (0, zf.jsx)("div", {
+        className: ef()("Crosshair", {
+          Touch: If,
+          CrosshairInPreview: bf,
+          CrosshairInEditor: Lf || bf
         }),
-        ref: dr,
+        ref: Ef,
         style: {
-          transform: Br(Zr, Wr.growOnClick),
-          ...zr(Wr, or)
+          transform: Xf(nf, tf.growOnClick),
+          ...wf(tf, If)
         },
         children: "+"
       })
     }
 
-    function pr(rr, Wr) {
-      return rr / Wr + "px"
+    function Jf(ff, tf) {
+      return ff / tf + "px"
     }
 
-    function Kr(rr, Wr, or, mr) {
+    function rf(ff, tf, If, bf) {
       return {
-        ...Qr(rr, Wr, or),
-        width: pr(rr.w, or),
-        height: pr(rr.h, or),
-        background: mr
+        ...kf(ff, tf, If),
+        width: Jf(ff.w, If),
+        height: Jf(ff.h, If),
+        background: bf
       }
     }
 
-    function Lr(rr, Wr, or) {
+    function Tf(ff, tf, If) {
       return {
-        left: pr(rr.x, Wr),
-        top: pr(rr.y, Wr),
-        width: pr(rr.size, Wr),
-        height: pr(rr.size, Wr),
-        borderWidth: pr(rr.border, Wr),
-        borderColor: or,
-        background: rr.filled ? or : void 0
+        left: Jf(ff.x, tf),
+        top: Jf(ff.y, tf),
+        width: Jf(ff.size, tf),
+        height: Jf(ff.size, tf),
+        borderWidth: Jf(ff.border, tf),
+        borderColor: If,
+        background: ff.filled ? If : void 0
       }
     }
-    const lr = {
+    const Of = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Qr(rr, Wr, or) {
-      const [mr, xr] = rr.arm ? lr[rr.arm] : [0, 0], Vr = Math.round(Wr * or);
+    function kf(ff, tf, If) {
+      const [bf, ef] = ff.arm ? Of[ff.arm] : [0, 0], Lf = Math.round(tf * If);
       return {
-        left: pr(rr.x + mr * Vr, or),
-        top: pr(rr.y + xr * Vr, or)
+        left: Jf(ff.x + bf * Lf, If),
+        top: Jf(ff.y + ef * Lf, If)
       }
     }
 
-    function Fr(rr) {
-      return rr.arm ? {
-        "data-arm": rr.arm,
-        "data-x": rr.x,
-        "data-y": rr.y
+    function Kf(ff) {
+      return ff.arm ? {
+        "data-arm": ff.arm,
+        "data-x": ff.x,
+        "data-y": ff.y
       } : {}
     }
 
-    function ar(rr) {
+    function lf(ff) {
       let {
-        settings: Wr,
-        inPreview: or,
-        inEditor: mr,
-        pressed: dr = !1,
-        spread: gr,
-        spreadRef: Xr
-      } = rr;
-      const nr = (0, Vr.useRef)(null),
+        settings: tf,
+        inPreview: If,
+        inEditor: bf,
+        pressed: Ef = !1,
+        spread: df,
+        spreadRef: sf
+      } = ff;
+      const Df = (0, Lf.useRef)(null),
         {
-          box: Br,
-          dpr: Nr
-        } = function(rr) {
-          const [Wr, or] = (0, Vr.useState)({
+          box: Xf,
+          dpr: of
+        } = function(ff) {
+          const [tf, If] = (0, Lf.useState)({
             box: {
               left: 0,
               top: 0,
@@ -14304,200 +14303,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Vr.useLayoutEffect)((() => {
-            const Wr = rr.current;
-            if (!Wr) return;
-            const mr = () => {
-              const rr = Wr.getBoundingClientRect(),
-                mr = window.devicePixelRatio || 1;
-              or((Wr => Wr.dpr === mr && Wr.box.left === rr.left && Wr.box.top === rr.top && Wr.box.width === rr.width && Wr.box.height === rr.height ? Wr : {
+          return (0, Lf.useLayoutEffect)((() => {
+            const tf = ff.current;
+            if (!tf) return;
+            const bf = () => {
+              const ff = tf.getBoundingClientRect(),
+                bf = window.devicePixelRatio || 1;
+              If((tf => tf.dpr === bf && tf.box.left === ff.left && tf.box.top === ff.top && tf.box.width === ff.width && tf.box.height === ff.height ? tf : {
                 box: {
-                  left: rr.left,
-                  top: rr.top,
-                  width: rr.width,
-                  height: rr.height
+                  left: ff.left,
+                  top: ff.top,
+                  width: ff.width,
+                  height: ff.height
                 },
-                dpr: mr
+                dpr: bf
               }))
             };
-            mr();
-            const xr = new ResizeObserver(mr);
-            return xr.observe(Wr), window.addEventListener("resize", mr), window.addEventListener("scroll", mr, !0), () => {
-              xr.disconnect(), window.removeEventListener("resize", mr), window.removeEventListener("scroll", mr, !0)
+            bf();
+            const ef = new ResizeObserver(bf);
+            return ef.observe(tf), window.addEventListener("resize", bf), window.addEventListener("scroll", bf, !0), () => {
+              ef.disconnect(), window.removeEventListener("resize", bf), window.removeEventListener("scroll", bf, !0)
             }
-          }), [rr]), Wr
-        }(nr),
-        Ur = (0, Vr.useRef)(Nr);
-      Ur.current = Nr;
-      const zr = Rr(Wr, Nr, dr && Wr.growOnClick ? Er : 1),
-        Dr = function(rr, Wr, or) {
-          const mr = Math.round((rr.left + rr.width / 2) * or - Wr / 2),
-            xr = Math.round((rr.top + rr.height / 2) * or - Wr / 2);
+          }), [ff]), tf
+        }(Df),
+        Cf = (0, Lf.useRef)(of);
+      Cf.current = of;
+      const wf = af(tf, of, Ef && tf.growOnClick ? uf : 1),
+        Uf = function(ff, tf, If) {
+          const bf = Math.round((ff.left + ff.width / 2) * If - tf / 2),
+            ef = Math.round((ff.top + ff.height / 2) * If - tf / 2);
           return {
-            x: mr / or - rr.left,
-            y: xr / or - rr.top
+            x: bf / If - ff.left,
+            y: ef / If - ff.top
           }
-        }(Br, zr.cell, Nr),
-        pr = (0, Zr.j)(Wr.color),
-        lr = (0, Zr.j)(Wr.outlineColor),
-        ar = (0, Vr.useRef)(0);
-      (0, Vr.useLayoutEffect)((() => {
-        if (Xr) return Xr.current = rr => {
-          var Wr;
-          ar.current = rr, null === (Wr = nr.current) || void 0 === Wr || Wr.querySelectorAll("[data-arm]").forEach((Wr => {
-            Object.assign(Wr.style, Qr(function(rr) {
+        }(Xf, wf.cell, of),
+        Jf = (0, nf.m)(tf.color),
+        Of = (0, nf.m)(tf.outlineColor),
+        lf = (0, Lf.useRef)(0);
+      (0, Lf.useLayoutEffect)((() => {
+        if (sf) return sf.current = ff => {
+          var tf;
+          lf.current = ff, null === (tf = Df.current) || void 0 === tf || tf.querySelectorAll("[data-arm]").forEach((tf => {
+            Object.assign(tf.style, kf(function(ff) {
               return {
-                x: Number(rr.dataset.x),
-                y: Number(rr.dataset.y),
-                arm: rr.dataset.arm
+                x: Number(ff.dataset.x),
+                y: Number(ff.dataset.y),
+                arm: ff.dataset.arm
               }
-            }(Wr), rr, Ur.current))
+            }(tf), ff, Cf.current))
           }))
         }, () => {
-          Xr.current = null
+          sf.current = null
         }
-      }), [Xr]);
-      const Cr = null !== gr && void 0 !== gr ? gr : ar.current;
-      return (0, Sr.jsx)("div", {
-        ref: nr,
-        className: xr()("CrosshairShapes", {
-          CrosshairInPreview: or,
-          CrosshairInEditor: mr || or,
-          CrosshairSpreads: void 0 !== Xr
+      }), [sf]);
+      const Bf = null !== df && void 0 !== df ? df : lf.current;
+      return (0, zf.jsx)("div", {
+        ref: Df,
+        className: ef()("CrosshairShapes", {
+          CrosshairInPreview: If,
+          CrosshairInEditor: bf || If,
+          CrosshairSpreads: void 0 !== sf
         }),
-        children: (0, Sr.jsx)("div", {
+        children: (0, zf.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Dr.x,
-            top: Dr.y,
-            opacity: Wr.opacity / 100
+            left: Uf.x,
+            top: Uf.y,
+            opacity: tf.opacity / 100
           },
-          children: (0, Sr.jsxs)("div", {
+          children: (0, zf.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [zr.ringOutline && (0, Sr.jsx)("div", {
+            children: [wf.ringOutline && (0, zf.jsx)("div", {
               className: "CrosshairRing",
-              style: Lr(zr.ringOutline, Nr, lr)
-            }), zr.outlines.map(((rr, Wr) => (0, Sr.jsx)("div", {
+              style: Tf(wf.ringOutline, of, Of)
+            }), wf.outlines.map(((ff, tf) => (0, zf.jsx)("div", {
               className: "CrosshairPart",
-              ...Fr(rr),
-              style: Kr(rr, Cr, Nr, lr)
-            }, `o${Wr}`))), zr.ring && (0, Sr.jsx)("div", {
+              ...Kf(ff),
+              style: rf(ff, Bf, of, Of)
+            }, `o${tf}`))), wf.ring && (0, zf.jsx)("div", {
               className: "CrosshairRing",
-              style: Lr(zr.ring, Nr, pr)
-            }), zr.fills.map(((rr, Wr) => (0, Sr.jsx)("div", {
+              style: Tf(wf.ring, of, Jf)
+            }), wf.fills.map(((ff, tf) => (0, zf.jsx)("div", {
               className: "CrosshairPart",
-              ...Fr(rr),
-              style: Kr(rr, Cr, Nr, pr)
-            }, `f${Wr}`)))]
+              ...Kf(ff),
+              style: rf(ff, Bf, of, Jf)
+            }, `f${tf}`)))]
           })
         })
       })
     }
   },
-  37342: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Xr,
-      g: () => Ur,
-      j: () => Nr
+  37343: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      f: () => Cf,
+      i: () => of
     });
-    var mr = or(37326);
-    const xr = "XH1-",
-      Vr = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Zr = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      dr = ["color", "outlineColor"],
-      Rr = 1 + 3 * dr.length + Zr.length + 1,
-      gr = Math.ceil(8 * Rr / Math.log2(62)),
-      Xr = xr.length + gr;
+    var bf = If(37330);
+    const ef = "XH1-",
+      Lf = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      nf = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Ef = ["color", "outlineColor"],
+      af = 1 + 3 * Ef.length + nf.length + 1,
+      df = Math.ceil(8 * af / Math.log2(62)),
+      sf = ef.length + df;
 
-    function nr(rr) {
-      let Wr = 90;
-      for (const or of rr) Wr = 31 * Wr + or & 255;
-      return Wr
+    function Df(ff) {
+      let tf = 90;
+      for (const If of ff) tf = 31 * tf + If & 255;
+      return tf
     }
-    const Sr = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Er = BigInt(Sr.length);
+    const zf = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      uf = BigInt(zf.length);
 
-    function Br(rr, Wr) {
-      let or = 0n;
-      for (const xr of rr) {
-        const rr = Sr.indexOf(xr);
-        if (rr < 0) return null;
-        or = or * Er + BigInt(rr)
+    function Xf(ff, tf) {
+      let If = 0n;
+      for (const ef of ff) {
+        const ff = zf.indexOf(ef);
+        if (ff < 0) return null;
+        If = If * uf + BigInt(ff)
       }
-      if (or >> BigInt(8 * Wr) !== 0n) return null;
-      const mr = [];
-      for (let xr = 0; xr < Wr; xr++) mr.unshift(Number(0xffn & or)), or >>= 8n;
-      return mr
+      if (If >> BigInt(8 * tf) !== 0n) return null;
+      const bf = [];
+      for (let ef = 0; ef < tf; ef++) bf.unshift(Number(0xffn & If)), If >>= 8n;
+      return bf
     }
 
-    function Nr(rr) {
-      let Wr = "shapes" === rr.style ? 1 : 0;
-      Vr.forEach(((or, mr) => {
-        rr[or] && (Wr |= 1 << mr + 1)
+    function of(ff) {
+      let tf = "shapes" === ff.style ? 1 : 0;
+      Lf.forEach(((If, bf) => {
+        ff[If] && (tf |= 1 << bf + 1)
       }));
-      const or = [Wr];
-      for (const xr of dr) {
-        const Wr = (0, mr.i)(xr, rr[xr]);
-        or.push(Wr >> 16 & 255, Wr >> 8 & 255, 255 & Wr)
+      const If = [tf];
+      for (const ef of Ef) {
+        const tf = (0, bf.j)(ef, ff[ef]);
+        If.push(tf >> 16 & 255, tf >> 8 & 255, 255 & tf)
       }
-      for (const xr of Zr) {
+      for (const ef of nf) {
         const {
-          min: Wr,
-          step: Vr
-        } = mr.d[xr];
-        or.push(Math.round(((0, mr.i)(xr, rr[xr]) - Wr) / Vr))
+          min: tf,
+          step: Lf
+        } = bf.e[ef];
+        If.push(Math.round(((0, bf.j)(ef, ff[ef]) - tf) / Lf))
       }
-      return or.push(nr(or)), xr + function(rr, Wr) {
-        let or = 0n;
-        for (const xr of rr) or = or << 8n | BigInt(xr);
-        let mr = "";
-        for (let xr = 0; xr < Wr; xr++) mr = Sr[Number(or % Er)] + mr, or /= Er;
-        return mr
-      }(or, gr)
+      return If.push(Df(If)), ef + function(ff, tf) {
+        let If = 0n;
+        for (const ef of ff) If = If << 8n | BigInt(ef);
+        let bf = "";
+        for (let ef = 0; ef < tf; ef++) bf = zf[Number(If % uf)] + bf, If /= uf;
+        return bf
+      }(If, df)
     }
 
-    function Ur(rr) {
-      for (const Wr of rr.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${gr}})`, "gi"))) {
-        const rr = zr(Br(Wr[1], Rr));
-        if (rr) return rr
+    function Cf(ff) {
+      for (const tf of ff.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${df}})`, "gi"))) {
+        const ff = wf(Xf(tf[1], af));
+        if (ff) return ff
       }
       return null
     }
 
-    function zr(rr) {
-      if (!rr || rr.length !== Rr || nr(rr.slice(0, -1)) !== rr[rr.length - 1]) return null;
-      const Wr = rr[0],
-        or = {
-          ...mr.h,
-          style: 1 & Wr ? "shapes" : "classic"
+    function wf(ff) {
+      if (!ff || ff.length !== af || Df(ff.slice(0, -1)) !== ff[ff.length - 1]) return null;
+      const tf = ff[0],
+        If = {
+          ...bf.g,
+          style: 1 & tf ? "shapes" : "classic"
         };
-      Vr.forEach(((rr, mr) => {
-        or[rr] = 0 !== (Wr & 1 << mr + 1)
+      Lf.forEach(((ff, bf) => {
+        If[ff] = 0 !== (tf & 1 << bf + 1)
       }));
-      let xr = 1;
-      for (const mr of dr) or[mr] = rr[xr] << 16 | rr[xr + 1] << 8 | rr[xr + 2], xr += 3;
-      for (const Vr of Zr) {
+      let ef = 1;
+      for (const bf of Ef) If[bf] = ff[ef] << 16 | ff[ef + 1] << 8 | ff[ef + 2], ef += 3;
+      for (const Lf of nf) {
         const {
-          min: Wr,
-          step: Zr
-        } = mr.d[Vr];
-        or[Vr] = (0, mr.i)(Vr, Wr + rr[xr] * Zr), xr++
+          min: tf,
+          step: nf
+        } = bf.e[Lf];
+        If[Lf] = (0, bf.j)(Lf, tf + ff[ef] * nf), ef++
       }
-      return or
+      return If
     }
   },
-  37326: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr,
-      h: () => xr,
-      i: () => Vr,
-      j: () => gr,
-      m: () => Rr,
-      o: () => Xr,
-      s: () => dr,
-      v: () => Zr
+  37330: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf,
+      g: () => ef,
+      j: () => Lf,
+      m: () => df,
+      n: () => af,
+      o: () => sf,
+      q: () => Ef,
+      s: () => nf
     });
-    const mr = {
+    const bf = {
         opacity: {
           min: 5,
           max: 100,
@@ -14554,7 +14553,7 @@ export const modules = {
           step: 1
         }
       },
-      xr = Object.freeze({
+      ef = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -14575,187 +14574,187 @@ export const modules = {
         forGuns: !1
       });
 
-    function Vr(rr, Wr) {
-      var or;
+    function Lf(ff, tf) {
+      var If;
       const {
-        min: Vr,
-        max: Zr,
-        step: dr
-      } = mr[rr];
-      if (!Number.isFinite(Wr)) return xr[rr];
-      const Rr = (null !== (or = String(dr).split(".")[1]) && void 0 !== or ? or : "").length,
-        gr = Number((Math.round(Wr / dr) * dr).toFixed(Rr));
-      return Math.min(Zr, Math.max(Vr, gr))
+        min: Lf,
+        max: nf,
+        step: Ef
+      } = bf[ff];
+      if (!Number.isFinite(tf)) return ef[ff];
+      const af = (null !== (If = String(Ef).split(".")[1]) && void 0 !== If ? If : "").length,
+        df = Number((Math.round(tf / Ef) * Ef).toFixed(af));
+      return Math.min(nf, Math.max(Lf, df))
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = "number" === typeof or ? Vr(Wr, or) : or;
+    function nf(ff, tf, If) {
+      const bf = "number" === typeof If ? Lf(tf, If) : If;
       return {
-        ...rr,
-        [Wr]: mr
+        ...ff,
+        [tf]: bf
       }
     }
 
-    function dr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(xr).every((mr => or.includes(mr) || rr[mr] === Wr[mr]))
+    function Ef(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(ef).every((bf => If.includes(bf) || ff[bf] === tf[bf]))
     }
 
-    function Rr(rr) {
-      return dr(rr, xr)
+    function af(ff) {
+      return Ef(ff, ef)
     }
 
-    function gr(rr) {
-      return `#${rr.toString(16).padStart(6,"0")}`
+    function df(ff) {
+      return `#${ff.toString(16).padStart(6,"0")}`
     }
 
-    function Xr(rr) {
-      const Wr = /^#?([0-9a-f]{6})$/i.exec(rr.trim());
-      return Wr ? parseInt(Wr[1], 16) : null
+    function sf(ff) {
+      const tf = /^#?([0-9a-f]{6})$/i.exec(ff.trim());
+      return tf ? parseInt(tf[1], 16) : null
     }
   },
-  37346: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      f: () => nr,
-      i: () => Sr,
-      m: () => Er
+  37346: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      e: () => Df,
+      i: () => zf,
+      l: () => uf
     });
-    var mr = or(68),
-      xr = or(37),
-      Vr = or(37342),
-      Zr = or(37326);
-    const dr = "crosshairCode";
-    let Rr = null;
-    const gr = new Set;
+    var bf = If(77),
+      ef = If(36),
+      Lf = If(37343),
+      nf = If(37330);
+    const Ef = "crosshairCode";
+    let af = null;
+    const df = new Set;
 
-    function Xr() {
-      if (null === Rr) {
-        var rr;
-        const Wr = xr.g.getItem(dr);
-        Rr = null !== (rr = "string" === typeof Wr ? (0, Vr.g)(Wr) : null) && void 0 !== rr ? rr : Zr.h
+    function sf() {
+      if (null === af) {
+        var ff;
+        const tf = ef.l.getItem(Ef);
+        af = null !== (ff = "string" === typeof tf ? (0, Lf.f)(tf) : null) && void 0 !== ff ? ff : nf.g
       }
-      return Rr
+      return af
     }
 
-    function nr(rr) {
-      Rr = rr, (0, Zr.m)(rr) ? xr.g.removeItem(dr) : xr.g.setItem(dr, (0, Vr.j)(rr));
-      for (const Wr of gr) Wr()
+    function Df(ff) {
+      af = ff, (0, nf.n)(ff) ? ef.l.removeItem(Ef) : ef.l.setItem(Ef, (0, Lf.i)(ff));
+      for (const tf of df) tf()
     }
 
-    function Sr(rr) {
-      return gr.add(rr), () => {
-        gr.delete(rr)
+    function zf(ff) {
+      return df.add(ff), () => {
+        df.delete(ff)
       }
     }
 
-    function Er() {
-      const [rr, Wr] = (0, mr.useState)(Xr);
-      return (0, mr.useEffect)((() => {
-        const rr = () => {
-          Wr(Xr())
+    function uf() {
+      const [ff, tf] = (0, bf.useState)(sf);
+      return (0, bf.useEffect)((() => {
+        const ff = () => {
+          tf(sf())
         };
-        return rr(), Sr(rr)
-      }), []), rr
+        return ff(), zf(ff)
+      }), []), ff
     }
   },
-  37453: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      f: () => Zr,
-      j: () => Vr
+  37443: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      e: () => nf,
+      h: () => Lf
     });
-    var mr = or(68);
-    const xr = new class {
+    var bf = If(77);
+    const ef = new class {
       constructor() {
         this.inFlight = new Map, this.landings = new Map, this.listeners = new Set
       }
-      getInFlight(rr) {
-        var Wr;
-        return null !== (Wr = this.inFlight.get(rr)) && void 0 !== Wr ? Wr : 0
+      getInFlight(ff) {
+        var tf;
+        return null !== (tf = this.inFlight.get(ff)) && void 0 !== tf ? tf : 0
       }
-      setInFlight(rr, Wr) {
-        this.getInFlight(rr) !== Wr && (this.inFlight.set(rr, Wr), this.notify())
+      setInFlight(ff, tf) {
+        this.getInFlight(ff) !== tf && (this.inFlight.set(ff, tf), this.notify())
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
-      getLanding(rr) {
-        var Wr, or;
-        return null !== (Wr = null === (or = this.landings.get(rr)) || void 0 === or ? void 0 : or.at(-1)) && void 0 !== Wr ? Wr : null
+      getLanding(ff) {
+        var tf, If;
+        return null !== (tf = null === (If = this.landings.get(ff)) || void 0 === If ? void 0 : If.at(-1)) && void 0 !== tf ? tf : null
       }
-      hasLanding(rr, Wr) {
-        var or, mr;
-        return null !== (or = null === (mr = this.landings.get(rr)) || void 0 === mr ? void 0 : mr.includes(Wr)) && void 0 !== or && or
+      hasLanding(ff, tf) {
+        var If, bf;
+        return null !== (If = null === (bf = this.landings.get(ff)) || void 0 === bf ? void 0 : bf.includes(tf)) && void 0 !== If && If
       }
-      addLanding(rr, Wr) {
-        var or;
-        const mr = null !== (or = this.landings.get(rr)) && void 0 !== or ? or : [];
-        return this.landings.set(rr, [...mr, Wr]), this.notify(), () => {
-          this.landings.set(rr, this.landings.get(rr).filter((rr => rr !== Wr))), this.notify()
+      addLanding(ff, tf) {
+        var If;
+        const bf = null !== (If = this.landings.get(ff)) && void 0 !== If ? If : [];
+        return this.landings.set(ff, [...bf, tf]), this.notify(), () => {
+          this.landings.set(ff, this.landings.get(ff).filter((ff => ff !== tf))), this.notify()
         }
       }
       notify() {
-        for (const rr of this.listeners) rr()
+        for (const ff of this.listeners) ff()
       }
     };
 
-    function Vr(rr, Wr) {
-      const [or, Vr] = (0, mr.useState)((() => xr.getInFlight(rr)));
-      return (0, mr.useLayoutEffect)((() => {
-        const Wr = () => {
-          Vr(xr.getInFlight(rr))
+    function Lf(ff, tf) {
+      const [If, Lf] = (0, bf.useState)((() => ef.getInFlight(ff)));
+      return (0, bf.useLayoutEffect)((() => {
+        const tf = () => {
+          Lf(ef.getInFlight(ff))
         };
-        return Wr(), xr.subscribe(Wr)
-      }), [rr]), Math.max(0, Wr - or)
+        return tf(), ef.subscribe(tf)
+      }), [ff]), Math.max(0, tf - If)
     }
 
-    function Zr(rr, Wr) {
-      let or = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      (0, mr.useLayoutEffect)((() => {
-        if (or) return xr.addLanding(rr, Wr.current)
-      }), [rr, Wr, or])
+    function nf(ff, tf) {
+      let If = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      (0, bf.useLayoutEffect)((() => {
+        if (If) return ef.addLanding(ff, tf.current)
+      }), [ff, tf, If])
     }
   },
-  37360: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      d: () => Zr,
-      f: () => Rr,
-      i: () => gr,
-      m: () => dr
+  37352: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf,
+      d: () => nf,
+      h: () => af,
+      l: () => df,
+      p: () => Ef
     });
-    var mr = or(103),
-      xr = or(2106);
-    const Vr = ".bloxdreplay",
-      Zr = "application/octet-stream";
+    var bf = If(99),
+      ef = If(2164);
+    const Lf = ".bloxdreplay",
+      nf = "application/octet-stream";
 
-    function dr() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${Vr}`
+    function Ef() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${Lf}`
     }
 
-    function Rr() {
-      return !(0, mr.isMobileApp)()
+    function af() {
+      return !(0, bf.isMobileApp)()
     }
 
-    function gr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dr();
-      return (0, xr.d)(new Blob([rr], {
-        type: Zr
-      }), Wr), Wr
+    function df(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ef();
+      return (0, ef.c)(new Blob([ff], {
+        type: nf
+      }), tf), tf
     }
   },
-  37560: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr,
-      d: () => Vr
+  37531: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => nf,
+      h: () => Lf
     });
-    var mr = or(11536);
-    let xr = {
+    var bf = If(11505);
+    let ef = {
       open: async () => {
-        throw new Error(mr.c.viewerLoadFailed.text)
+        throw new Error(bf.c.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -14763,25 +14762,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function Vr(rr) {
-      xr = rr
+    function Lf(ff) {
+      ef = ff
     }
 
-    function Zr() {
-      return xr
+    function nf() {
+      return ef
     }
   },
-  11536: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      e: () => gr,
-      g: () => Xr,
-      i: () => Rr
+  11505: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => nf,
+      g: () => df,
+      j: () => sf,
+      m: () => af
     });
-    var mr = or(25);
-    const xr = 1500,
-      Vr = 1e3,
-      Zr = {
+    var bf = If(28);
+    const ef = 1500,
+      Lf = 1e3,
+      nf = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -14890,97 +14889,97 @@ export const modules = {
           type: "Error"
         }
       },
-      dr = new Set(Object.values(Zr).filter((rr => "Error" === rr.type)).map((rr => rr.text)));
+      Ef = new Set(Object.values(nf).filter((ff => "Error" === ff.type)).map((ff => ff.text)));
 
-    function Rr(rr) {
-      return rr instanceof Error && dr.has(rr.message) ? rr.message : void 0
+    function af(ff) {
+      return ff instanceof Error && Ef.has(ff.message) ? ff.message : void 0
     }
 
-    function gr(rr) {
-      mr.l.Un("hideBottomMessage", rr.text)
+    function df(ff) {
+      bf.f.Os("hideBottomMessage", ff.text)
     }
 
-    function Xr(rr) {
-      var Wr;
-      const or = null !== (Wr = rr.timeoutMs) && void 0 !== Wr ? Wr : "Error" === rr.type ? xr : Vr;
-      mr.l.Un("showBottomMessage", {
-        message: rr.text,
-        timeoutLength: or,
-        type: rr.type
+    function sf(ff) {
+      var tf;
+      const If = null !== (tf = ff.timeoutMs) && void 0 !== tf ? tf : "Error" === ff.type ? ef : Lf;
+      bf.f.Os("showBottomMessage", {
+        message: ff.text,
+        timeoutLength: If,
+        type: ff.type
       })
     }
   },
-  37320: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => xr
+  37323: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Lf,
+      h: () => ef
     });
-    var mr = or(20);
+    var bf = If(22);
 
-    function xr(rr, Wr) {
-      return rr && !Wr
+    function ef(ff, tf) {
+      return ff && !tf
     }
 
-    function Vr() {
-      return xr(mr.d.get("isTouchScreen"), mr.d.get("clientEscMenuOptions").touchActionButtons)
+    function Lf() {
+      return ef(bf.c.get("isTouchScreen"), bf.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  37459: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      e: () => xr,
-      g: () => dr,
-      h: () => nr,
-      k: () => gr,
-      l: () => Zr,
-      m: () => Br,
-      n: () => Nr,
-      q: () => Dr,
-      s: () => Sr,
-      t: () => Rr,
-      u: () => Xr,
-      v: () => zr
+  37446: (ff, tf, If) => {
+    If.d(tf, {
+      A: () => wf,
+      b: () => Lf,
+      e: () => ef,
+      f: () => Ef,
+      i: () => Df,
+      m: () => df,
+      n: () => nf,
+      o: () => Xf,
+      q: () => of,
+      s: () => Uf,
+      t: () => zf,
+      u: () => af,
+      y: () => sf
     });
-    var mr = or(423);
-    const xr = "bedwarsHud:",
-      Vr = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var bf = If(452);
+    const ef = "bedwarsHud:",
+      Lf = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function Zr(rr) {
-      if ("" !== rr) return {
-        "--team": (0, mr.ab)(rr),
-        "--teamText": (0, mr.eb)(rr)
+    function nf(ff) {
+      if ("" !== ff) return {
+        "--team": (0, bf.V)(ff),
+        "--teamText": (0, bf.W)(ff)
       }
     }
 
-    function dr(rr) {
-      return `${(0,mr._)(rr)} Bed`
+    function Ef(ff) {
+      return `${(0,bf.R)(ff)} Bed`
     }
 
-    function Rr(rr) {
-      const Wr = /^_?(\w+) Bed$/.exec(rr);
-      return Wr ? (0, mr.O)(Wr[1]) : null
+    function af(ff) {
+      const tf = /^_?(\w+) Bed$/.exec(ff);
+      return tf ? (0, bf.H)(tf[1]) : null
     }
 
-    function gr(rr, Wr) {
-      return rr(`${xr}team_${Wr}`)
+    function df(ff, tf) {
+      return ff(`${ef}team_${tf}`)
     }
 
-    function Xr(rr, Wr) {
-      return [...rr.filter((rr => {
-        let [or] = rr;
-        return or === Wr
-      })), ...rr.filter((rr => {
-        let [or] = rr;
-        return or !== Wr
+    function sf(ff, tf) {
+      return [...ff.filter((ff => {
+        let [If] = ff;
+        return If === tf
+      })), ...ff.filter((ff => {
+        let [If] = ff;
+        return If !== tf
       }))]
     }
 
-    function nr(rr, Wr) {
-      return rr(`${xr}phase_${Wr}`)
+    function Df(ff, tf) {
+      return ff(`${ef}phase_${tf}`)
     }
 
-    function Sr(rr) {
-      switch (rr) {
+    function zf(ff) {
+      switch (ff) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -14993,301 +14992,301 @@ export const modules = {
           return null
       }
     }
-    const Er = new Set(["armour", "damage", "generator"]);
+    const uf = new Set(["armour", "damage", "generator"]);
 
-    function Br(rr, Wr, or) {
-      return Er.has(Wr) ? rr(`${xr}upgrade_${Wr}`, {
-        level: (0, mr.S)(or)
-      }) : rr("alarm" === Wr && or >= 2 ? `${xr}upgrade_recallAlarm` : `${xr}upgrade_${Wr}`)
+    function Xf(ff, tf, If) {
+      return uf.has(tf) ? ff(`${ef}upgrade_${tf}`, {
+        level: (0, bf.L)(If)
+      }) : ff("alarm" === tf && If >= 2 ? `${ef}upgrade_recallAlarm` : `${ef}upgrade_${tf}`)
     }
 
-    function Nr(rr) {
-      return rr.chest ? null : Vr.map((Wr => {
-        let or = 0;
-        for (const xr of rr.player) {
-          var mr;
-          if ((null === xr || void 0 === xr ? void 0 : xr.name) === Wr) or += null !== (mr = xr.amount) && void 0 !== mr ? mr : 1
+    function of(ff) {
+      return ff.chest ? null : Lf.map((tf => {
+        let If = 0;
+        for (const ef of ff.player) {
+          var bf;
+          if ((null === ef || void 0 === ef ? void 0 : ef.name) === tf) If += null !== (bf = ef.amount) && void 0 !== bf ? bf : 1
         }
-        return or
+        return If
       })).join(",")
     }
 
-    function Ur(rr) {
-      return rr.split(",").map(Number)
+    function Cf(ff) {
+      return ff.split(",").map(Number)
     }
 
-    function zr(rr, Wr) {
-      const or = null === Wr ? void 0 : Ur(Wr);
-      return Object.fromEntries(Vr.map(((Wr, mr) => {
-        var xr;
-        const Vr = rr[Wr],
-          Zr = null !== (xr = null === Vr || void 0 === Vr ? void 0 : Vr.amount) && void 0 !== xr ? xr : 0,
-          dr = null === Vr || void 0 === Vr ? void 0 : Vr.inventoryAmount;
-        return [Wr, or && void 0 !== dr ? Math.max(0, Zr + or[mr] - dr) : Zr]
+    function wf(ff, tf) {
+      const If = null === tf ? void 0 : Cf(tf);
+      return Object.fromEntries(Lf.map(((tf, bf) => {
+        var ef;
+        const Lf = ff[tf],
+          nf = null !== (ef = null === Lf || void 0 === Lf ? void 0 : Lf.amount) && void 0 !== ef ? ef : 0,
+          Ef = null === Lf || void 0 === Lf ? void 0 : Lf.inventoryAmount;
+        return [tf, If && void 0 !== Ef ? Math.max(0, nf + If[bf] - Ef) : nf]
       })))
     }
 
-    function Dr(rr, Wr) {
-      const or = Ur(Wr);
-      return Vr.every(((Wr, mr) => {
-        var xr;
-        return (null === (xr = rr[Wr]) || void 0 === xr ? void 0 : xr.inventoryAmount) === or[mr]
+    function Uf(ff, tf) {
+      const If = Cf(tf);
+      return Lf.every(((tf, bf) => {
+        var ef;
+        return (null === (ef = ff[tf]) || void 0 === ef ? void 0 : ef.inventoryAmount) === If[bf]
       }))
     }
   },
-  37282: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      return rr && !Wr
+  37271: (ff, tf, If) => {
+    function bf(ff, tf) {
+      return ff && !tf
     }
-    or.d(Wr, {
-      d: () => mr
+    If.d(tf, {
+      e: () => bf
     })
   },
-  37225: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Dr,
-      g: () => gr,
-      h: () => Nr,
-      l: () => Br
+  37229: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Uf,
+      f: () => df,
+      h: () => of,
+      j: () => Xf
     });
-    var mr = or(684),
-      xr = or(1398),
-      Vr = or(1343),
-      Zr = or(1270),
-      dr = or(2078);
-    const Rr = {
+    var bf = If(723),
+      ef = If(1447),
+      Lf = If(1387),
+      nf = If(1303),
+      Ef = If(2134);
+    const af = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function gr(rr) {
-      return Rr[rr]
+    function df(ff) {
+      return af[ff]
     }
 
-    function Xr(rr) {
-      return (0, dr.e)(rr) ? "outdated" : rr instanceof mr.e ? 429 === rr.httpCode ? "busy" : "server" : "offline"
+    function sf(ff) {
+      return (0, Ef.b)(ff) ? "outdated" : ff instanceof bf.d ? 429 === ff.httpCode ? "busy" : "server" : "offline"
     }
 
-    function nr(rr, Wr, or) {
-      return (0, Zr.postJsonWithMetricsCookiesAndJsonResponse)(`${Vr.clientSideServerUrls.indexUrl}${Wr}`, or, {
+    function Df(ff, tf, If) {
+      return (0, nf.postJsonWithMetricsCookiesAndJsonResponse)(`${Lf.clientSideServerUrls.indexUrl}${tf}`, If, {
         retries: 3
-      }, rr.getMetricsCookies()).catch((rr => (console.error("Bad response from the server when trying to change name:", Wr, rr), {
+      }, ff.getMetricsCookies()).catch((ff => (console.error("Bad response from the server when trying to change name:", tf, ff), {
         outcome: "failed",
-        failure: Xr(rr)
+        failure: sf(ff)
       })))
     }
 
-    function Sr(rr) {
-      return "outcome" in rr && "failed" === rr.outcome
+    function zf(ff) {
+      return "outcome" in ff && "failed" === ff.outcome
     }
 
-    function Er(rr) {
-      return console.error("Error when trying to get with new name from DB", rr), {
+    function uf(ff) {
+      return console.error("Error when trying to get with new name from DB", ff), {
         outcome: "refused",
-        message: rr
+        message: ff
       }
     }
-    async function Br(rr) {
-      const Wr = await nr(rr, "/index/name/random", {});
-      return Sr(Wr) ? Wr : "err" in Wr ? Er(Wr.err) : (rr.setPlayerName(Wr.name), {
+    async function Xf(ff) {
+      const tf = await Df(ff, "/index/name/random", {});
+      return zf(tf) ? tf : "err" in tf ? uf(tf.err) : (ff.setPlayerName(tf.name), {
         outcome: "changed",
-        name: Wr.name
+        name: tf.name
       })
     }
-    async function Nr(rr, Wr) {
-      const or = await nr(rr, "/index/name/update", {
-        name: Wr
+    async function of(ff, tf) {
+      const If = await Df(ff, "/index/name/update", {
+        name: tf
       });
-      return Sr(or) ? or : "err" in or ? Er(or.err) : or.nameExists ? {
+      return zf(If) ? If : "err" in If ? uf(If.err) : If.nameExists ? {
         outcome: "taken"
-      } : (rr.setPlayerName(Wr), {
+      } : (ff.setPlayerName(tf), {
         outcome: "changed",
-        name: Wr
+        name: tf
       })
     }
 
-    function Ur(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const mr = 1 === Wr ? 1 : 10 ** (Wr - 1),
-        Vr = String(mr + Math.floor(or() * (10 ** Wr - mr)));
-      return `${rr.slice(0,xr.l-Wr)}${Vr}`
+    function Cf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const bf = 1 === tf ? 1 : 10 ** (tf - 1),
+        Lf = String(bf + Math.floor(If() * (10 ** tf - bf)));
+      return `${ff.slice(0,ef.h-tf)}${Lf}`
     }
-    const zr = [1, 2, 3, 4];
-    async function Dr(rr, Wr) {
-      const or = await Nr(rr, Wr);
-      if ("taken" !== or.outcome) return or;
-      for (const mr of zr) {
-        const or = Ur(Wr, mr),
-          xr = await Nr(rr, or);
-        if ("taken" !== xr.outcome) return xr
+    const wf = [1, 2, 3, 4];
+    async function Uf(ff, tf) {
+      const If = await of(ff, tf);
+      if ("taken" !== If.outcome) return If;
+      for (const bf of wf) {
+        const If = Cf(tf, bf),
+          ef = await of(ff, If);
+        if ("taken" !== ef.outcome) return ef
       }
       return {
         outcome: "taken"
       }
     }
   },
-  37307: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr,
-      d: () => Vr,
-      e: () => Zr
+  37307: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef,
+      f: () => Lf,
+      h: () => nf
     });
-    var mr = or(37284);
-    let xr = null;
+    var bf = If(37274);
+    let ef = null;
 
-    function Vr(rr) {
-      xr = null === rr ? null : {
-        ...rr
+    function Lf(ff) {
+      ef = null === ff ? null : {
+        ...ff
       }
     }
 
-    function Zr(rr) {
-      return null === xr ? rr : {
-        horizontal: Math.min(rr.horizontal, xr.horizontal),
-        vertical: Math.min(rr.vertical, xr.vertical)
+    function nf(ff) {
+      return null === ef ? ff : {
+        horizontal: Math.min(ff.horizontal, ef.horizontal),
+        vertical: Math.min(ff.vertical, ef.vertical)
       }
     }
 
-    function dr(rr) {
-      const [Wr, or] = (0, mr.c)(rr);
-      return null === xr ? [Wr, or] : [Math.max(rr[0], Math.min(Wr, xr.horizontal)), Math.max(rr[1], Math.min(or, xr.vertical))]
+    function Ef(ff) {
+      const [tf, If] = (0, bf.c)(ff);
+      return null === ef ? [tf, If] : [Math.max(ff[0], Math.min(tf, ef.horizontal)), Math.max(ff[1], Math.min(If, ef.vertical))]
     }
   },
-  37305: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      g: () => Rr
+  37300: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Ef,
+      f: () => af
     });
-    var mr = or(20);
-    const xr = 24,
-      Vr = "farNametags",
-      Zr = 1e5;
+    var bf = If(22);
+    const ef = 24,
+      Lf = "farNametags",
+      nf = 1e5;
 
-    function dr() {
-      var rr;
-      return null === (rr = mr.d.get("showDistantNametags")) || void 0 === rr || rr
+    function Ef() {
+      var ff;
+      return null === (ff = bf.c.get("showDistantNametags")) || void 0 === ff || ff
     }
 
-    function Rr() {
-      var rr;
-      return null !== (rr = function() {
-        const rr = new URLSearchParams(window.location.search).get(Vr),
-          Wr = null === rr || "" === rr ? NaN : Number(rr);
-        return Number.isFinite(Wr) && Wr >= 0 ? Math.min(Wr, Zr) : null
-      }()) && void 0 !== rr ? rr : dr() ? 0 : xr
+    function af() {
+      var ff;
+      return null !== (ff = function() {
+        const ff = new URLSearchParams(window.location.search).get(Lf),
+          tf = null === ff || "" === ff ? NaN : Number(ff);
+        return Number.isFinite(tf) && tf >= 0 ? Math.min(tf, nf) : null
+      }()) && void 0 !== ff ? ff : Ef() ? 0 : ef
     }
   },
-  7232: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      return Zr(rr, Wr)
+  7192: (ff, tf, If) => {
+    function bf(ff, tf) {
+      return nf(ff, tf)
     }
 
-    function xr(rr, Wr) {
-      return Zr(Vr(rr), Vr(Wr))
+    function ef(ff, tf) {
+      return nf(Lf(ff), Lf(tf))
     }
 
-    function Vr(rr) {
-      var Wr, or, mr, xr, Vr;
+    function Lf(ff) {
+      var tf, If, bf, ef, Lf;
       return {
-        textureOverrides: null !== (Wr = rr.textureOverrides) && void 0 !== Wr ? Wr : {},
-        modelOverrides: null !== (or = rr.modelOverrides) && void 0 !== or ? or : {},
-        skyBoxes: null !== (mr = rr.skyBoxes) && void 0 !== mr ? mr : {},
-        customCss: null !== (xr = rr.customCss) && void 0 !== xr ? xr : {
+        textureOverrides: null !== (tf = ff.textureOverrides) && void 0 !== tf ? tf : {},
+        modelOverrides: null !== (If = ff.modelOverrides) && void 0 !== If ? If : {},
+        skyBoxes: null !== (bf = ff.skyBoxes) && void 0 !== bf ? bf : {},
+        customCss: null !== (ef = ff.customCss) && void 0 !== ef ? ef : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Vr = rr.animations) && void 0 !== Vr ? Vr : {}
+        animations: null !== (Lf = ff.animations) && void 0 !== Lf ? Lf : {}
       }
     }
 
-    function Zr(rr, Wr) {
-      if (rr === Wr) return !0;
-      if ("object" !== typeof rr || "object" !== typeof Wr || null === rr || null === Wr || Array.isArray(rr) !== Array.isArray(Wr)) return !1;
-      const or = rr,
-        mr = Wr,
-        xr = Object.keys(or);
-      return xr.length === Object.keys(mr).length && xr.every((rr => Object.prototype.hasOwnProperty.call(mr, rr) && Zr(or[rr], mr[rr])))
+    function nf(ff, tf) {
+      if (ff === tf) return !0;
+      if ("object" !== typeof ff || "object" !== typeof tf || null === ff || null === tf || Array.isArray(ff) !== Array.isArray(tf)) return !1;
+      const If = ff,
+        bf = tf,
+        ef = Object.keys(If);
+      return ef.length === Object.keys(bf).length && ef.every((ff => Object.prototype.hasOwnProperty.call(bf, ff) && nf(If[ff], bf[ff])))
     }
-    or.d(Wr, {
-      b: () => xr,
-      c: () => mr
+    If.d(tf, {
+      e: () => ef,
+      i: () => bf
     })
   },
-  7224: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr,
-      e: () => dr
+  7190: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      d: () => Ef
     });
-    var mr = or(2670),
-      xr = or(7232);
-    let Vr = null;
+    var bf = If(2759),
+      ef = If(7192);
+    let Lf = null;
 
-    function Zr(rr) {
-      Vr = {
-        pack: rr.metaData.id === mr.d ? null : rr
+    function nf(ff) {
+      Lf = {
+        pack: ff.metaData.id === bf.b ? null : ff
       }
     }
 
-    function dr(rr) {
-      return !(null === Vr || !(0, xr.c)(Vr.pack, rr)) && (Vr = null, !0)
+    function Ef(ff) {
+      return !(null === Lf || !(0, ef.i)(Lf.pack, ff)) && (Lf = null, !0)
     }
   },
-  37311: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr,
-      f: () => nr,
-      h: () => Xr
+  37314: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => df,
+      f: () => Df,
+      j: () => sf
     });
-    var mr = or(899),
-      xr = or(103),
-      Vr = or(756),
-      Zr = or(991);
-    const dr = new Set(["mali_bifrost"]);
+    var bf = If(929),
+      ef = If(99),
+      Lf = If(784),
+      nf = If(1026);
+    const Ef = new Set(["mali_bifrost"]);
 
-    function Rr() {
+    function af() {
       return !1
     }
 
-    function gr() {
-      if (Zr.d) return;
-      const rr = (0, xr.pageOperatingSystem)();
-      if ("android" !== rr && "windows" !== rr) return;
-      if ("windows" === rr) {
-        if ((0, Zr.b)("webgl_default")) return;
-        return rr => "qualcomm" === (0, xr.normaliseGpuVendor)((0, Vr.d)(rr).vendor)
+    function df() {
+      if (nf.f) return;
+      const ff = (0, ef.pageOperatingSystem)();
+      if ("android" !== ff && "windows" !== ff) return;
+      if ("windows" === ff) {
+        if ((0, nf.c)("webgl_default")) return;
+        return ff => "qualcomm" === (0, ef.normaliseGpuVendor)((0, Lf.c)(ff).vendor)
       }
-      const Wr = (0, mr.q)();
-      return null !== Wr && dr.has(Wr) ? (0, Zr.b)("bifrost_webgl2") ? void 0 : rr => (0, mr.n)((0, Vr.d)(rr).vendor, Wr) : (0, Zr.b)("webgl_default") ? void 0 : Rr
+      const tf = (0, bf.m)();
+      return null !== tf && Ef.has(tf) ? (0, nf.c)("bifrost_webgl2") ? void 0 : ff => (0, bf.j)((0, Lf.c)(ff).vendor, tf) : (0, nf.c)("webgl_default") ? void 0 : af
     }
 
-    function Xr(rr, Wr) {
-      if ("override" === rr) return () => !0;
-      const or = Wr();
-      return "setting" === rr && or === Rr ? void 0 : or
+    function sf(ff, tf) {
+      if ("override" === ff) return () => !0;
+      const If = tf();
+      return "setting" === ff && If === af ? void 0 : If
     }
-    async function nr() {
+    async function Df() {
       try {
-        const rr = gr(),
-          Wr = navigator.gpu;
-        if (void 0 === rr || rr === Rr || void 0 === Wr) return !1;
-        const or = await (0, Vr.q)(Wr, {
+        const ff = df(),
+          tf = navigator.gpu;
+        if (void 0 === ff || ff === af || void 0 === tf) return !1;
+        const If = await (0, Lf.n)(tf, {
           seed: !1,
-          compatibility: rr
+          compatibility: ff
         });
-        return "string" !== typeof or && or.compatibility && !(0, Vr.j)(or.adapter)
-      } catch (rr) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", rr), !1
+        return "string" !== typeof If && If.compatibility && !(0, Lf.i)(If.adapter)
+      } catch (ff) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", ff), !1
       }
     }
   },
-  37464: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr,
-      f: () => Zr
+  37455: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => ef,
+      f: () => nf
     });
-    const mr = [{
+    const bf = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -15469,87 +15468,87 @@ export const modules = {
       suffix: "K"
     }];
 
-    function xr(rr) {
-      let Wr, or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof rr) {
-        if (!Number.isFinite(rr)) return "0";
-        if (Math.abs(rr) < 100) {
-          const Wr = rr < 0 ? "-" : "",
-            or = Math.abs(rr);
-          return or >= 10 ? `${Wr}${or.toFixed(1).replace(/\.0$/,"")}` : `${Wr}${or.toFixed(2).replace(/\.?0+$/,"")}`
+    function ef(ff) {
+      let tf, If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ff) {
+        if (!Number.isFinite(ff)) return "0";
+        if (Math.abs(ff) < 100) {
+          const tf = ff < 0 ? "-" : "",
+            If = Math.abs(ff);
+          return If >= 10 ? `${tf}${If.toFixed(1).replace(/\.0$/,"")}` : `${tf}${If.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        Wr = BigInt(Math.floor(rr))
-      } else Wr = rr;
-      const xr = Wr < 0n ? -Wr : Wr,
-        Vr = Wr < 0n ? "-" : "",
-        Zr = xr.toString();
-      if (Zr.length <= or) return `${Vr}${Zr}`;
-      const dr = 3 * Math.floor((Zr.length - 1) / 3);
-      if (dr < 3) return `${Vr}${Zr}`;
-      if (dr > 3 * mr.length) {
-        const rr = Zr[0],
-          Wr = Zr.slice(1, 3).replace(/0+$/, "");
-        return `${Vr}${Wr?`${rr}.${Wr}`:rr}e${Zr.length-1}`
+        tf = BigInt(Math.floor(ff))
+      } else tf = ff;
+      const ef = tf < 0n ? -tf : tf,
+        Lf = tf < 0n ? "-" : "",
+        nf = ef.toString();
+      if (nf.length <= If) return `${Lf}${nf}`;
+      const Ef = 3 * Math.floor((nf.length - 1) / 3);
+      if (Ef < 3) return `${Lf}${nf}`;
+      if (Ef > 3 * bf.length) {
+        const ff = nf[0],
+          tf = nf.slice(1, 3).replace(/0+$/, "");
+        return `${Lf}${tf?`${ff}.${tf}`:ff}e${nf.length-1}`
       }
       const {
-        threshold: Rr,
-        suffix: gr
-      } = mr[mr.length - dr / 3], Xr = xr / Rr, nr = Number(1000n * (xr % Rr) / Rr), Sr = Number(Xr) + nr / 1e3;
-      let Er;
-      return Er = Sr >= 100 ? Math.floor(Sr).toString() : Sr >= 10 ? Sr.toFixed(1).replace(/\.0$/, "") : Sr.toFixed(2).replace(/\.?0+$/, ""), `${Vr}${Er}${gr}`
+        threshold: af,
+        suffix: df
+      } = bf[bf.length - Ef / 3], sf = ef / af, Df = Number(1000n * (ef % af) / af), zf = Number(sf) + Df / 1e3;
+      let uf;
+      return uf = zf >= 100 ? Math.floor(zf).toString() : zf >= 10 ? zf.toFixed(1).replace(/\.0$/, "") : zf.toFixed(2).replace(/\.?0+$/, ""), `${Lf}${uf}${df}`
     }
-    const Vr = mr.map((rr => {
+    const Lf = bf.map((ff => {
       let {
-        threshold: Wr,
-        suffix: or
-      } = rr;
+        threshold: tf,
+        suffix: If
+      } = ff;
       return {
-        threshold: Number(Wr),
-        suffix: or
+        threshold: Number(tf),
+        suffix: If
       }
-    })).filter((rr => {
+    })).filter((ff => {
       let {
-        threshold: Wr
-      } = rr;
-      return Number.isFinite(Wr)
+        threshold: tf
+      } = ff;
+      return Number.isFinite(tf)
     }));
 
-    function Zr(rr) {
-      const Wr = Math.abs(rr),
-        or = rr < 0 ? "-" : "";
+    function nf(ff) {
+      const tf = Math.abs(ff),
+        If = ff < 0 ? "-" : "";
       for (const {
-          threshold: mr,
-          suffix: xr
+          threshold: bf,
+          suffix: ef
         }
-        of Vr)
-        if (Wr >= mr) {
-          const rr = Wr / mr;
-          if (rr >= 1e3) return `${or}${Wr.toExponential(2).replace("e+","e")}`;
-          let Vr;
-          return Vr = rr >= 100 ? Math.floor(rr).toString() : rr >= 10 ? rr.toFixed(1).replace(/\.0$/, "") : rr.toFixed(2).replace(/\.?0+$/, ""), `${or}${Vr}${xr}`
-        } return `${or}${Wr}`
+        of Lf)
+        if (tf >= bf) {
+          const ff = tf / bf;
+          if (ff >= 1e3) return `${If}${tf.toExponential(2).replace("e+","e")}`;
+          let Lf;
+          return Lf = ff >= 100 ? Math.floor(ff).toString() : ff >= 10 ? ff.toFixed(1).replace(/\.0$/, "") : ff.toFixed(2).replace(/\.?0+$/, ""), `${If}${Lf}${ef}`
+        } return `${If}${tf}`
     }
   },
-  37284: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr
+  37274: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    var mr = or(860);
+    var bf = If(876);
 
-    function xr(rr) {
-      return [Math.max(mr.c.maxChunkHorizAddDistance, rr[0]), Math.max(mr.c.maxChunkVertAddDistance, rr[1])]
+    function ef(ff) {
+      return [Math.max(bf.d.maxChunkHorizAddDistance, ff[0]), Math.max(bf.d.maxChunkVertAddDistance, ff[1])]
     }
   },
-  37396: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => nr,
-      g: () => Zr,
-      i: () => gr,
-      k: () => Rr
+  37386: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Df,
+      g: () => nf,
+      i: () => df,
+      k: () => af
     });
-    var mr = or(423);
-    const xr = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      Vr = {
+    var bf = If(452);
+    const ef = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
+      Lf = {
         Damage: {
           translationKey: "enchantments:damageDescription"
         },
@@ -15624,13 +15623,13 @@ export const modules = {
         }
       };
 
-    function Zr(rr) {
-      var Wr;
-      return null !== (Wr = Vr[rr]) && void 0 !== Wr ? Wr : {
+    function nf(ff) {
+      var tf;
+      return null !== (tf = Lf[ff]) && void 0 !== tf ? tf : {
         translationKey: ""
       }
     }
-    const dr = {
+    const Ef = {
       "Wood Enchanting Table": [{
         min: 1,
         max: 2
@@ -15683,102 +15682,102 @@ export const modules = {
       }]
     };
 
-    function Rr(rr) {
-      return xr.includes(rr)
+    function af(ff) {
+      return ef.includes(ff)
     }
 
-    function gr(rr) {
-      var Wr;
-      return !0 === (null === rr || void 0 === rr || null === (Wr = rr.customAttributes) || void 0 === Wr ? void 0 : Wr.cannotEnchant)
+    function df(ff) {
+      var tf;
+      return !0 === (null === ff || void 0 === ff || null === (tf = ff.customAttributes) || void 0 === tf ? void 0 : tf.cannotEnchant)
     }
 
-    function Xr(rr) {
-      const Wr = Math.sin(rr / 80),
-        or = rr => {
-          if (rr <= 0) return 0;
-          if (rr > 1) return 1;
-          let Wr = 0;
-          const or = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let mr = 0; mr < or.length; mr++) {
-            Wr += (mr % 2 === 0 ? 1 : -1) * or[mr] * Math.pow(rr, 2 + mr) / (2 + mr)
+    function sf(ff) {
+      const tf = Math.sin(ff / 80),
+        If = ff => {
+          if (ff <= 0) return 0;
+          if (ff > 1) return 1;
+          let tf = 0;
+          const If = [1, 7, 21, 35, 35, 21, 7, 1];
+          for (let bf = 0; bf < If.length; bf++) {
+            tf += (bf % 2 === 0 ? 1 : -1) * If[bf] * Math.pow(ff, 2 + bf) / (2 + bf)
           }
-          return 72 * Wr
+          return 72 * tf
         },
-        mr = .3 - .78 * Wr,
-        xr = .5 - .78 * Wr,
-        Vr = .6 - .7 * Wr,
-        Zr = .8 - .6 * Wr;
-      let dr = or(mr),
-        Rr = or(xr) - dr,
-        gr = or(Vr) - Rr - dr,
-        Xr = or(Zr) - gr - Rr - dr;
-      mr < .041 && (Rr /= 1 - dr, gr /= 1 - dr, Xr /= 1 - dr, dr = 0), xr < .041 && (dr /= 1 - Rr, gr /= 1 - Rr, Xr /= 1 - Rr, Rr = 0), Vr < .041 && (dr /= 1 - gr, Rr /= 1 - gr, Xr /= 1 - gr, gr = 0), Zr < .041 && (dr /= 1 - Xr, Rr /= 1 - Xr, gr /= 1 - Xr, Xr = 0);
+        bf = .3 - .78 * tf,
+        ef = .5 - .78 * tf,
+        Lf = .6 - .7 * tf,
+        nf = .8 - .6 * tf;
+      let Ef = If(bf),
+        af = If(ef) - Ef,
+        df = If(Lf) - af - Ef,
+        sf = If(nf) - df - af - Ef;
+      bf < .041 && (af /= 1 - Ef, df /= 1 - Ef, sf /= 1 - Ef, Ef = 0), ef < .041 && (Ef /= 1 - af, df /= 1 - af, sf /= 1 - af, af = 0), Lf < .041 && (Ef /= 1 - df, af /= 1 - df, sf /= 1 - df, df = 0), nf < .041 && (Ef /= 1 - sf, af /= 1 - sf, df /= 1 - sf, sf = 0);
       return {
-        commonProb: dr,
-        uncommonProb: Rr,
-        rareProb: gr,
-        epicProb: Xr,
-        legendaryProb: 1 - (Xr + gr + Rr + dr)
+        commonProb: Ef,
+        uncommonProb: af,
+        rareProb: df,
+        epicProb: sf,
+        legendaryProb: 1 - (sf + df + af + Ef)
       }
     }
 
-    function nr(rr, Wr) {
+    function Df(ff, tf) {
       const {
-        min: or,
-        max: xr
-      } = dr[rr][Wr], Vr = mr.c.sampleUniformIntDistribution(or, xr, "includeMax");
+        min: If,
+        max: ef
+      } = Ef[ff][tf], Lf = bf.d.sampleUniformIntDistribution(If, ef, "includeMax");
       return {
-        ...Xr(Vr),
-        level: Vr
+        ...sf(Lf),
+        level: Lf
       }
     }
   },
-  37512: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  37492: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf
     });
-    const mr = 10
+    const bf = 10
   },
-  37373: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      h: () => xr,
-      l: () => dr,
-      o: () => Vr,
-      q: () => Zr
+  37367: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      d: () => ef,
+      f: () => Ef,
+      j: () => Lf,
+      l: () => nf
     });
-    const mr = 4194304,
-      xr = 16777216,
-      Vr = 25,
-      Zr = 4096,
-      dr = 8192
+    const bf = 4194304,
+      ef = 16777216,
+      Lf = 25,
+      nf = 4096,
+      Ef = 8192
   },
-  37367: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      d: () => Rr,
-      h: () => xr,
-      j: () => dr,
-      k: () => Zr,
-      o: () => Xr,
-      q: () => gr,
-      s: () => nr
+  37358: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf,
+      f: () => af,
+      h: () => ef,
+      j: () => Ef,
+      n: () => nf,
+      q: () => sf,
+      s: () => df,
+      t: () => Df
     });
-    var mr = or(37373);
-    const xr = "/v1/part",
-      Vr = "/v1/finish",
-      Zr = "/v1/release",
-      dr = "/v1/relay",
-      Rr = mr.e,
-      gr = 6e4,
-      Xr = 15e3;
+    var bf = If(37367);
+    const ef = "/v1/part",
+      Lf = "/v1/finish",
+      nf = "/v1/release",
+      Ef = "/v1/relay",
+      af = bf.c,
+      df = 6e4,
+      sf = 15e3;
 
-    function nr(rr) {
-      return Math.ceil(rr / 16384 * 1e3)
+    function Df(ff) {
+      return Math.ceil(ff / 16384 * 1e3)
     }
   },
-  37337: () => {},
-  37502: () => {}
+  37340: () => {},
+  37485: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

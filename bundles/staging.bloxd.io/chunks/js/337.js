@@ -1,176 +1,173 @@
 export const id = 337;
 export const ids = [337];
 export const modules = {
-  53834: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      _HDRTextureLoader: () => Xr
+  53819: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      _HDRTextureLoader: () => sf
     });
-    var mr = or(41374);
-    class xr {
-      static ConvertPanoramaToCubemap(rr, Wr, or, mr) {
-        let xr, Vr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Zr = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!rr) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (rr.length != Wr * or * 3) {
-          if (rr.length != Wr * or * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          xr = 4
-        } else xr = 3;
+    var bf = If(41332);
+    class ef {
+      static ConvertPanoramaToCubemap(ff, tf, If, bf) {
+        let ef, Lf = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          nf = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!ff) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (ff.length != tf * If * 3) {
+          if (ff.length != tf * If * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          ef = 4
+        } else ef = 3;
         return {
-          front: this.CreateCubemapTexture(mr, this.FACE_FRONT, rr, Wr, or, Vr, Zr, xr),
-          back: this.CreateCubemapTexture(mr, this.FACE_BACK, rr, Wr, or, Vr, Zr, xr),
-          left: this.CreateCubemapTexture(mr, this.FACE_LEFT, rr, Wr, or, Vr, Zr, xr),
-          right: this.CreateCubemapTexture(mr, this.FACE_RIGHT, rr, Wr, or, Vr, Zr, xr),
-          up: this.CreateCubemapTexture(mr, this.FACE_UP, rr, Wr, or, Vr, Zr, xr),
-          down: this.CreateCubemapTexture(mr, this.FACE_DOWN, rr, Wr, or, Vr, Zr, xr),
-          size: mr,
+          front: this.CreateCubemapTexture(bf, this.FACE_FRONT, ff, tf, If, Lf, nf, ef),
+          back: this.CreateCubemapTexture(bf, this.FACE_BACK, ff, tf, If, Lf, nf, ef),
+          left: this.CreateCubemapTexture(bf, this.FACE_LEFT, ff, tf, If, Lf, nf, ef),
+          right: this.CreateCubemapTexture(bf, this.FACE_RIGHT, ff, tf, If, Lf, nf, ef),
+          up: this.CreateCubemapTexture(bf, this.FACE_UP, ff, tf, If, Lf, nf, ef),
+          down: this.CreateCubemapTexture(bf, this.FACE_DOWN, ff, tf, If, Lf, nf, ef),
+          size: bf,
           type: 1,
           format: 4,
           gammaSpace: !1
         }
       }
-      static CreateCubemapTexture(rr, Wr, or, mr, xr, Vr, Zr, dr) {
-        const Rr = new ArrayBuffer(rr * rr * 4 * 3),
-          gr = new Float32Array(Rr),
-          Xr = Vr ? Math.max(1, Math.round(mr / 4 / rr)) : 1,
-          nr = 1 / Xr,
-          Sr = nr * nr,
-          Er = Wr[1].subtract(Wr[0]).scale(nr / rr),
-          Br = Wr[3].subtract(Wr[2]).scale(nr / rr),
-          Nr = 1 / rr;
-        let Ur = 0;
-        for (let zr = 0; zr < rr; zr++)
-          for (let Vr = 0; Vr < Xr; Vr++) {
-            let Vr = Wr[0],
-              Rr = Wr[2];
-            for (let Wr = 0; Wr < rr; Wr++)
-              for (let nr = 0; nr < Xr; nr++) {
-                const Xr = Rr.subtract(Vr).scale(Ur).add(Vr);
-                Xr.normalize();
-                const nr = this.CalcProjectionSpherical(Xr, or, mr, xr, dr, Zr);
-                gr[zr * rr * 3 + 3 * Wr + 0] += nr.r * Sr, gr[zr * rr * 3 + 3 * Wr + 1] += nr.g * Sr, gr[zr * rr * 3 + 3 * Wr + 2] += nr.b * Sr, Vr = Vr.add(Er), Rr = Rr.add(Br)
+      static CreateCubemapTexture(ff, tf, If, bf, ef, Lf, nf, Ef) {
+        const af = new ArrayBuffer(ff * ff * 4 * 3),
+          df = new Float32Array(af),
+          sf = Lf ? Math.max(1, Math.round(bf / 4 / ff)) : 1,
+          Df = 1 / sf,
+          zf = Df * Df,
+          uf = tf[1].subtract(tf[0]).scale(Df / ff),
+          Xf = tf[3].subtract(tf[2]).scale(Df / ff),
+          of = 1 / ff;
+        let Cf = 0;
+        for (let wf = 0; wf < ff; wf++)
+          for (let Lf = 0; Lf < sf; Lf++) {
+            let Lf = tf[0],
+              af = tf[2];
+            for (let tf = 0; tf < ff; tf++)
+              for (let Df = 0; Df < sf; Df++) {
+                const sf = af.subtract(Lf).scale(Cf).add(Lf);
+                sf.normalize();
+                const Df = this.CalcProjectionSpherical(sf, If, bf, ef, Ef, nf);
+                df[wf * ff * 3 + 3 * tf + 0] += Df.r * zf, df[wf * ff * 3 + 3 * tf + 1] += Df.g * zf, df[wf * ff * 3 + 3 * tf + 2] += Df.b * zf, Lf = Lf.add(uf), af = af.add(Xf)
               }
-            Ur += Nr * nr
+            Cf += of * Df
           }
-        return gr
+        return df
       }
-      static CalcProjectionSpherical(rr, Wr, or, mr, xr, Vr) {
-        let Zr = Math.atan2(rr.z, rr.x);
-        const dr = Math.acos(rr.y);
-        for (; Zr < -Math.PI;) Zr += 2 * Math.PI;
-        for (; Zr > Math.PI;) Zr -= 2 * Math.PI;
-        let Rr = Zr / Math.PI;
-        const gr = dr / Math.PI;
-        Rr = .5 * Rr + .5;
-        let Xr = Math.round(Rr * or);
-        Xr < 0 ? Xr = 0 : Xr >= or && (Xr = or - 1);
-        let nr = Math.round(gr * mr);
-        nr < 0 ? nr = 0 : nr >= mr && (nr = mr - 1);
-        const Sr = Vr ? mr - nr - 1 : nr;
+      static CalcProjectionSpherical(ff, tf, If, bf, ef, Lf) {
+        let nf = Math.atan2(ff.z, ff.x);
+        const Ef = Math.acos(ff.y);
+        for (; nf < -Math.PI;) nf += 2 * Math.PI;
+        for (; nf > Math.PI;) nf -= 2 * Math.PI;
+        let af = nf / Math.PI;
+        const df = Ef / Math.PI;
+        af = .5 * af + .5;
+        let sf = Math.round(af * If);
+        sf < 0 ? sf = 0 : sf >= If && (sf = If - 1);
+        let Df = Math.round(df * bf);
+        Df < 0 ? Df = 0 : Df >= bf && (Df = bf - 1);
+        const zf = Lf ? bf - Df - 1 : Df;
         return {
-          r: Wr[Sr * or * xr + Xr * xr + 0],
-          g: Wr[Sr * or * xr + Xr * xr + 1],
-          b: Wr[Sr * or * xr + Xr * xr + 2]
+          r: tf[zf * If * ef + sf * ef + 0],
+          g: tf[zf * If * ef + sf * ef + 1],
+          b: tf[zf * If * ef + sf * ef + 2]
         }
       }
     }
 
-    function Vr(rr, Wr, or, mr, xr, Vr) {
-      xr > 0 ? (xr = function(rr, Wr) {
-        return Wr > 1023 ? rr * Math.pow(2, 1023) * Math.pow(2, Wr - 1023) : Wr < -1074 ? rr * Math.pow(2, -1074) * Math.pow(2, Wr + 1074) : rr * Math.pow(2, Wr)
-      }(1, xr - 136), rr[Vr + 0] = Wr * xr, rr[Vr + 1] = or * xr, rr[Vr + 2] = mr * xr) : (rr[Vr + 0] = 0, rr[Vr + 1] = 0, rr[Vr + 2] = 0)
+    function Lf(ff, tf, If, bf, ef, Lf) {
+      ef > 0 ? (ef = function(ff, tf) {
+        return tf > 1023 ? ff * Math.pow(2, 1023) * Math.pow(2, tf - 1023) : tf < -1074 ? ff * Math.pow(2, -1074) * Math.pow(2, tf + 1074) : ff * Math.pow(2, tf)
+      }(1, ef - 136), ff[Lf + 0] = tf * ef, ff[Lf + 1] = If * ef, ff[Lf + 2] = bf * ef) : (ff[Lf + 0] = 0, ff[Lf + 1] = 0, ff[Lf + 2] = 0)
     }
 
-    function Zr(rr, Wr) {
-      let or, mr = "";
-      for (let xr = Wr; xr < rr.length - Wr && (or = String.fromCharCode(rr[xr]), "\n" != or); xr++) mr += or;
-      return mr
+    function nf(ff, tf) {
+      let If, bf = "";
+      for (let ef = tf; ef < ff.length - tf && (If = String.fromCharCode(ff[ef]), "\n" != If); ef++) bf += If;
+      return bf
     }
 
-    function dr(rr) {
-      let Wr = Zr(rr, 0);
-      if ("#" != Wr[0] || "?" != Wr[1]) throw "Bad HDR Format.";
-      let or = !1,
-        mr = !1,
-        xr = 0;
+    function Ef(ff) {
+      let tf = nf(ff, 0);
+      if ("#" != tf[0] || "?" != tf[1]) throw "Bad HDR Format.";
+      let If = !1,
+        bf = !1,
+        ef = 0;
       do {
-        xr += Wr.length + 1, Wr = Zr(rr, xr), "FORMAT=32-bit_rle_rgbe" == Wr ? mr = !0 : 0 == Wr.length && (or = !0)
-      } while (!or);
-      if (!mr) throw "HDR Bad header format, unsupported FORMAT";
-      xr += Wr.length + 1, Wr = Zr(rr, xr);
-      const Vr = /^-Y (.*) \+X (.*)$/g.exec(Wr);
-      if (!Vr || Vr.length < 3) throw "HDR Bad header format, no size";
-      const dr = parseInt(Vr[2]),
-        Rr = parseInt(Vr[1]);
-      if (dr < 8 || dr > 32767) throw "HDR Bad header format, unsupported size";
-      return xr += Wr.length + 1, {
-        height: Rr,
-        width: dr,
-        dataPosition: xr
+        ef += tf.length + 1, tf = nf(ff, ef), "FORMAT=32-bit_rle_rgbe" == tf ? bf = !0 : 0 == tf.length && (If = !0)
+      } while (!If);
+      if (!bf) throw "HDR Bad header format, unsupported FORMAT";
+      ef += tf.length + 1, tf = nf(ff, ef);
+      const Lf = /^-Y (.*) \+X (.*)$/g.exec(tf);
+      if (!Lf || Lf.length < 3) throw "HDR Bad header format, no size";
+      const Ef = parseInt(Lf[2]),
+        af = parseInt(Lf[1]);
+      if (Ef < 8 || Ef > 32767) throw "HDR Bad header format, unsupported size";
+      return ef += tf.length + 1, {
+        height: af,
+        width: Ef,
+        dataPosition: ef
       }
     }
 
-    function Rr(rr, Wr) {
-      return function(rr, Wr) {
-        let or = Wr.height;
-        const mr = Wr.width;
-        let xr, Zr, dr, Rr, Xr, nr, Sr, Er, Br = Wr.dataPosition;
-        const Nr = new ArrayBuffer(4 * mr),
-          Ur = new Uint8Array(Nr),
-          zr = new ArrayBuffer(Wr.width * Wr.height * 4 * 3),
-          Dr = new Float32Array(zr);
-        for (; or > 0;) {
-          if (xr = rr[Br++], Zr = rr[Br++], dr = rr[Br++], Rr = rr[Br++], 2 != xr || 2 != Zr || 128 & dr || Wr.width < 8 || Wr.width > 32767) return gr(rr, Wr);
-          if ((dr << 8 | Rr) != mr) throw "HDR Bad header format, wrong scan line width";
-          for (nr = 0, Er = 0; Er < 4; Er++)
-            for (Sr = (Er + 1) * mr; nr < Sr;)
-              if (xr = rr[Br++], Zr = rr[Br++], xr > 128) {
-                if (Xr = xr - 128, 0 == Xr || Xr > Sr - nr) throw "HDR Bad Format, bad scanline data (run)";
-                for (; Xr-- > 0;) Ur[nr++] = Zr
+    function af(ff, tf) {
+      return function(ff, tf) {
+        let If = tf.height;
+        const bf = tf.width;
+        let ef, nf, Ef, af, sf, Df, zf, uf, Xf = tf.dataPosition;
+        const of = new ArrayBuffer(4 * bf), Cf = new Uint8Array(of), wf = new ArrayBuffer(tf.width * tf.height * 4 * 3), Uf = new Float32Array(wf);
+        for (; If > 0;) {
+          if (ef = ff[Xf++], nf = ff[Xf++], Ef = ff[Xf++], af = ff[Xf++], 2 != ef || 2 != nf || 128 & Ef || tf.width < 8 || tf.width > 32767) return df(ff, tf);
+          if ((Ef << 8 | af) != bf) throw "HDR Bad header format, wrong scan line width";
+          for (Df = 0, uf = 0; uf < 4; uf++)
+            for (zf = (uf + 1) * bf; Df < zf;)
+              if (ef = ff[Xf++], nf = ff[Xf++], ef > 128) {
+                if (sf = ef - 128, 0 == sf || sf > zf - Df) throw "HDR Bad Format, bad scanline data (run)";
+                for (; sf-- > 0;) Cf[Df++] = nf
               } else {
-                if (Xr = xr, 0 == Xr || Xr > Sr - nr) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (Ur[nr++] = Zr, --Xr > 0)
-                  for (let Wr = 0; Wr < Xr; Wr++) Ur[nr++] = rr[Br++]
-              } for (Er = 0; Er < mr; Er++) xr = Ur[Er], Zr = Ur[Er + mr], dr = Ur[Er + 2 * mr], Rr = Ur[Er + 3 * mr], Vr(Dr, xr, Zr, dr, Rr, (Wr.height - or) * mr * 3 + 3 * Er);
-          or--
+                if (sf = ef, 0 == sf || sf > zf - Df) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (Cf[Df++] = nf, --sf > 0)
+                  for (let tf = 0; tf < sf; tf++) Cf[Df++] = ff[Xf++]
+              } for (uf = 0; uf < bf; uf++) ef = Cf[uf], nf = Cf[uf + bf], Ef = Cf[uf + 2 * bf], af = Cf[uf + 3 * bf], Lf(Uf, ef, nf, Ef, af, (tf.height - If) * bf * 3 + 3 * uf);
+          If--
         }
-        return Dr
-      }(rr, Wr)
+        return Uf
+      }(ff, tf)
     }
 
-    function gr(rr, Wr) {
-      let or = Wr.height;
-      const mr = Wr.width;
-      let xr, Zr, dr, Rr, gr, Xr = Wr.dataPosition;
-      const nr = new ArrayBuffer(Wr.width * Wr.height * 4 * 3),
-        Sr = new Float32Array(nr);
-      for (; or > 0;) {
-        for (gr = 0; gr < Wr.width; gr++) xr = rr[Xr++], Zr = rr[Xr++], dr = rr[Xr++], Rr = rr[Xr++], Vr(Sr, xr, Zr, dr, Rr, (Wr.height - or) * mr * 3 + 3 * gr);
-        or--
+    function df(ff, tf) {
+      let If = tf.height;
+      const bf = tf.width;
+      let ef, nf, Ef, af, df, sf = tf.dataPosition;
+      const Df = new ArrayBuffer(tf.width * tf.height * 4 * 3),
+        zf = new Float32Array(Df);
+      for (; If > 0;) {
+        for (df = 0; df < tf.width; df++) ef = ff[sf++], nf = ff[sf++], Ef = ff[sf++], af = ff[sf++], Lf(zf, ef, nf, Ef, af, (tf.height - If) * bf * 3 + 3 * df);
+        If--
       }
-      return Sr
+      return zf
     }
-    xr.FACE_LEFT = [new mr.j(-1, -1, -1), new mr.j(1, -1, -1), new mr.j(-1, 1, -1), new mr.j(1, 1, -1)], xr.FACE_RIGHT = [new mr.j(1, -1, 1), new mr.j(-1, -1, 1), new mr.j(1, 1, 1), new mr.j(-1, 1, 1)], xr.FACE_FRONT = [new mr.j(1, -1, -1), new mr.j(1, -1, 1), new mr.j(1, 1, -1), new mr.j(1, 1, 1)], xr.FACE_BACK = [new mr.j(-1, -1, 1), new mr.j(-1, -1, -1), new mr.j(-1, 1, 1), new mr.j(-1, 1, -1)], xr.FACE_DOWN = [new mr.j(1, 1, -1), new mr.j(1, 1, 1), new mr.j(-1, 1, -1), new mr.j(-1, 1, 1)], xr.FACE_UP = [new mr.j(-1, -1, -1), new mr.j(-1, -1, 1), new mr.j(1, -1, -1), new mr.j(1, -1, 1)];
-    class Xr {
+    ef.FACE_LEFT = [new bf.o(-1, -1, -1), new bf.o(1, -1, -1), new bf.o(-1, 1, -1), new bf.o(1, 1, -1)], ef.FACE_RIGHT = [new bf.o(1, -1, 1), new bf.o(-1, -1, 1), new bf.o(1, 1, 1), new bf.o(-1, 1, 1)], ef.FACE_FRONT = [new bf.o(1, -1, -1), new bf.o(1, -1, 1), new bf.o(1, 1, -1), new bf.o(1, 1, 1)], ef.FACE_BACK = [new bf.o(-1, -1, 1), new bf.o(-1, -1, -1), new bf.o(-1, 1, 1), new bf.o(-1, 1, -1)], ef.FACE_DOWN = [new bf.o(1, 1, -1), new bf.o(1, 1, 1), new bf.o(-1, 1, -1), new bf.o(-1, 1, 1)], ef.FACE_UP = [new bf.o(-1, -1, -1), new bf.o(-1, -1, 1), new bf.o(1, -1, -1), new bf.o(1, -1, 1)];
+    class sf {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".hdr not supported in Cube."
       }
-      loadData(rr, Wr, or) {
-        const mr = new Uint8Array(rr.buffer, rr.byteOffset, rr.byteLength),
-          xr = dr(mr),
-          Vr = Rr(mr, xr),
-          Zr = xr.width * xr.height,
-          gr = new Float32Array(4 * Zr);
-        for (let dr = 0; dr < Zr; dr += 1) gr[4 * dr] = Vr[3 * dr], gr[4 * dr + 1] = Vr[3 * dr + 1], gr[4 * dr + 2] = Vr[3 * dr + 2], gr[4 * dr + 3] = 1;
-        or(xr.width, xr.height, Wr.generateMipMaps, !1, (() => {
-          const rr = Wr.pD();
-          Wr.type = 1, Wr.format = 5, Wr._gammaSpace = !1, rr._uploadDataToTextureDirectly(Wr, gr)
+      loadData(ff, tf, If) {
+        const bf = new Uint8Array(ff.buffer, ff.byteOffset, ff.byteLength),
+          ef = Ef(bf),
+          Lf = af(bf, ef),
+          nf = ef.width * ef.height,
+          df = new Float32Array(4 * nf);
+        for (let Ef = 0; Ef < nf; Ef += 1) df[4 * Ef] = Lf[3 * Ef], df[4 * Ef + 1] = Lf[3 * Ef + 1], df[4 * Ef + 2] = Lf[3 * Ef + 2], df[4 * Ef + 3] = 1;
+        If(ef.width, ef.height, tf.generateMipMaps, !1, (() => {
+          const ff = tf.mC();
+          tf.type = 1, tf.format = 5, tf._gammaSpace = !1, ff._uploadDataToTextureDirectly(tf, df)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

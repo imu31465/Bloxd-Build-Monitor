@@ -1,26 +1,26 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  53300: (rr, Wr, or) => {
-    function mr() {
-      return mr = Object.assign ? Object.assign.bind() : function(rr) {
-        for (var Wr = 1; Wr < arguments.length; Wr++) {
-          var or = arguments[Wr];
-          for (var mr in or)({}).hasOwnProperty.call(or, mr) && (rr[mr] = or[mr])
+  53340: (ff, tf, If) => {
+    function bf() {
+      return bf = Object.assign ? Object.assign.bind() : function(ff) {
+        for (var tf = 1; tf < arguments.length; tf++) {
+          var If = arguments[tf];
+          for (var bf in If)({}).hasOwnProperty.call(If, bf) && (ff[bf] = If[bf])
         }
-        return rr
-      }, mr.apply(null, arguments)
+        return ff
+      }, bf.apply(null, arguments)
     }
-    or.d(Wr, {
-      d: () => Sr,
-      f: () => dr
+    If.d(tf, {
+      b: () => zf,
+      f: () => Ef
     });
-    var xr = !1;
+    var ef = !1;
     try {
-      xr = "undefined" !== typeof localStorage
-    } catch (Br) {}
-    var Vr = "undefined" !== typeof process,
-      Zr = xr && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || Vr && {
+      ef = "undefined" !== typeof localStorage
+    } catch (Xf) {}
+    var Lf = "undefined" !== typeof process,
+      nf = ef && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || Lf && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(rr) {
+      }.DEBUG ? console.log : function(ff) {
         return ""
       };
 
-    function dr(rr, Wr, or, xr, Vr) {
-      void 0 === xr && (xr = {});
-      var Zr = mr({}, Xr(or), xr),
-        dr = function(rr, Wr, or, xr, Vr) {
-          var Zr = [].concat(Wr),
-            dr = Er(rr, or, xr),
-            Rr = dr.compilerHost,
-            gr = dr.updateFile,
-            Xr = dr.deleteFile,
-            nr = new Map,
-            Sr = 0,
-            Br = mr({}, Rr, {
+    function Ef(ff, tf, If, ef, Lf) {
+      void 0 === ef && (ef = {});
+      var nf = bf({}, sf(If), ef),
+        Ef = function(ff, tf, If, ef, Lf) {
+          var nf = [].concat(tf),
+            Ef = uf(ff, If, ef),
+            af = Ef.compilerHost,
+            df = Ef.updateFile,
+            sf = Ef.deleteFile,
+            Df = new Map,
+            zf = 0,
+            Xf = bf({}, af, {
               getProjectVersion: function() {
-                return Sr.toString()
+                return zf.toString()
               },
               getCompilationSettings: function() {
-                return or
+                return If
               },
               getCustomTransformers: function() {
-                return Vr
+                return Lf
               },
               getScriptFileNames: function() {
-                return Zr.slice()
+                return nf.slice()
               },
-              getScriptSnapshot: function(Wr) {
-                var or = rr.readFile(Wr);
-                if (or && "string" === typeof or) return xr.ScriptSnapshot.fromString(or)
+              getScriptSnapshot: function(tf) {
+                var If = ff.readFile(tf);
+                if (If && "string" === typeof If) return ef.ScriptSnapshot.fromString(If)
               },
-              getScriptVersion: function(rr) {
-                return nr.get(rr) || "0"
+              getScriptVersion: function(ff) {
+                return Df.get(ff) || "0"
               },
-              writeFile: rr.writeFile
+              writeFile: ff.writeFile
             }),
-            Nr = {
-              languageServiceHost: Br,
-              updateFile: function(rr) {
-                Sr++, nr.set(rr.fileName, Sr.toString()), Zr.includes(rr.fileName) || Zr.push(rr.fileName), gr(rr)
+            of = {
+              languageServiceHost: Xf,
+              updateFile: function(ff) {
+                zf++, Df.set(ff.fileName, zf.toString()), nf.includes(ff.fileName) || nf.push(ff.fileName), df(ff)
               },
-              deleteFile: function(rr) {
-                Sr++, nr.set(rr.fileName, Sr.toString());
-                var Wr = Zr.indexOf(rr.fileName); - 1 !== Wr && Zr.splice(Wr, 1), Xr(rr)
+              deleteFile: function(ff) {
+                zf++, Df.set(ff.fileName, zf.toString());
+                var tf = nf.indexOf(ff.fileName); - 1 !== tf && nf.splice(tf, 1), sf(ff)
               }
             };
-          return Nr
-        }(rr, Wr, Zr, or, Vr),
-        Rr = dr.languageServiceHost,
-        gr = dr.updateFile,
-        nr = dr.deleteFile,
-        Sr = or.createLanguageService(Rr),
-        Br = Sr.getCompilerOptionsDiagnostics();
-      if (Br.length) {
-        var Nr = Er(rr, xr, or);
-        throw new Error(or.formatDiagnostics(Br, Nr.compilerHost))
+          return of
+        }(ff, tf, nf, If, Lf),
+        af = Ef.languageServiceHost,
+        df = Ef.updateFile,
+        Df = Ef.deleteFile,
+        zf = If.createLanguageService(af),
+        Xf = zf.getCompilerOptionsDiagnostics();
+      if (Xf.length) {
+        var of = uf(ff, ef, If);
+        throw new Error(If.formatDiagnostics(Xf, of.compilerHost))
       }
       return {
         name: "vfs",
-        sys: rr,
-        languageService: Sr,
-        getSourceFile: function(rr) {
-          var Wr;
-          return null == (Wr = Sr.getProgram()) ? void 0 : Wr.getSourceFile(rr)
+        sys: ff,
+        languageService: zf,
+        getSourceFile: function(ff) {
+          var tf;
+          return null == (tf = zf.getProgram()) ? void 0 : tf.getSourceFile(ff)
         },
-        createFile: function(rr, Wr) {
-          gr(or.createSourceFile(rr, Wr, Zr.target, !1))
+        createFile: function(ff, tf) {
+          df(If.createSourceFile(ff, tf, nf.target, !1))
         },
-        updateFile: function(rr, Wr, mr) {
-          var xr = Sr.getProgram().getSourceFile(rr);
-          if (!xr) throw new Error("Did not find a source file for " + rr);
-          var Vr = xr.text,
-            Zr = null != mr ? mr : or.createTextSpan(0, Vr.length),
-            dr = Vr.slice(0, Zr.start) + Wr + Vr.slice(Zr.start + Zr.length),
-            Rr = or.updateSourceFile(xr, dr, {
-              span: Zr,
-              newLength: Wr.length
+        updateFile: function(ff, tf, bf) {
+          var ef = zf.getProgram().getSourceFile(ff);
+          if (!ef) throw new Error("Did not find a source file for " + ff);
+          var Lf = ef.text,
+            nf = null != bf ? bf : If.createTextSpan(0, Lf.length),
+            Ef = Lf.slice(0, nf.start) + tf + Lf.slice(nf.start + nf.length),
+            af = If.updateSourceFile(ef, Ef, {
+              span: nf,
+              newLength: tf.length
             });
-          gr(Rr)
+          df(af)
         },
-        deleteFile: function(rr) {
-          var Wr = Sr.getProgram().getSourceFile(rr);
-          Wr && nr(Wr)
+        deleteFile: function(ff) {
+          var tf = zf.getProgram().getSourceFile(ff);
+          tf && Df(tf)
         }
       }
     }
 
-    function Rr(rr) {
-      throw new Error("Method '" + rr + "' is not implemented.")
+    function af(ff) {
+      throw new Error("Method '" + ff + "' is not implemented.")
     }
 
-    function gr(rr, Wr) {
+    function df(ff, tf) {
       return function() {
-        for (var or = arguments.length, mr = new Array(or), xr = 0; xr < or; xr++) mr[xr] = arguments[xr];
-        var Vr = Wr.apply(void 0, mr),
-          dr = "string" === typeof Vr ? Vr.slice(0, 80) + "..." : Vr;
-        return Zr.apply(void 0, ["> " + rr].concat(mr)), Zr("< " + dr), Vr
+        for (var If = arguments.length, bf = new Array(If), ef = 0; ef < If; ef++) bf[ef] = arguments[ef];
+        var Lf = tf.apply(void 0, bf),
+          Ef = "string" === typeof Lf ? Lf.slice(0, 80) + "..." : Lf;
+        return nf.apply(void 0, ["> " + ff].concat(bf)), nf("< " + Ef), Lf
       }
     }
-    var Xr = function(rr) {
-        return mr({}, rr.getDefaultCompilerOptions(), {
-          jsx: rr.JsxEmit.React,
+    var sf = function(ff) {
+        return bf({}, ff.getDefaultCompilerOptions(), {
+          jsx: ff.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: rr.ModuleKind.ESNext,
+          module: ff.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, rr.versionMajorMinor && Number(rr.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, ff.versionMajorMinor && Number(ff.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: rr.ModuleResolutionKind.NodeJs
+          moduleResolution: ff.ModuleResolutionKind.NodeJs
         })
       },
-      nr = function(rr) {
-        return rr.replace("/", "/lib.").toLowerCase()
+      Df = function(ff) {
+        return ff.replace("/", "/lib.").toLowerCase()
       };
 
-    function Sr(rr) {
+    function zf(ff) {
       return {
         args: [],
         createDirectory: function() {
-          return Rr("createDirectory")
+          return af("createDirectory")
         },
-        directoryExists: gr("directoryExists", (function(Wr) {
-          return Array.from(rr.keys()).some((function(rr) {
-            return rr.startsWith(Wr)
+        directoryExists: df("directoryExists", (function(tf) {
+          return Array.from(ff.keys()).some((function(ff) {
+            return ff.startsWith(tf)
           }))
         })),
         exit: function() {
-          return Rr("exit")
+          return af("exit")
         },
-        fileExists: gr("fileExists", (function(Wr) {
-          return rr.has(Wr) || rr.has(nr(Wr))
+        fileExists: df("fileExists", (function(tf) {
+          return ff.has(tf) || ff.has(Df(tf))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return Rr("getExecutingFilePath")
+          return af("getExecutingFilePath")
         },
-        readDirectory: gr("readDirectory", (function(Wr) {
-          return "/" === Wr ? Array.from(rr.keys()) : []
+        readDirectory: df("readDirectory", (function(tf) {
+          return "/" === tf ? Array.from(ff.keys()) : []
         })),
-        readFile: gr("readFile", (function(Wr) {
-          var or;
-          return null != (or = rr.get(Wr)) ? or : rr.get(nr(Wr))
+        readFile: df("readFile", (function(tf) {
+          var If;
+          return null != (If = ff.get(tf)) ? If : ff.get(Df(tf))
         })),
-        resolvePath: function(rr) {
-          return rr
+        resolvePath: function(ff) {
+          return ff
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return Rr("write")
+          return af("write")
         },
-        writeFile: function(Wr, or) {
-          rr.set(Wr, or)
+        writeFile: function(tf, If) {
+          ff.set(tf, If)
         },
-        deleteFile: function(Wr) {
-          rr.delete(Wr)
+        deleteFile: function(tf) {
+          ff.delete(tf)
         }
       }
     }
 
-    function Er(rr, Wr, or) {
-      var xr = new Map;
+    function uf(ff, tf, If) {
+      var ef = new Map;
       return {
-        compilerHost: mr({}, rr, {
-          getCanonicalFileName: function(rr) {
-            return rr
+        compilerHost: bf({}, ff, {
+          getCanonicalFileName: function(ff) {
+            return ff
           },
           getDefaultLibFileName: function() {
-            return "/" + or.getDefaultLibFileName(Wr)
+            return "/" + If.getDefaultLibFileName(tf)
           },
           getNewLine: function() {
-            return rr.newLine
+            return ff.newLine
           },
-          getSourceFile: function(mr, Vr) {
-            var Zr, dr;
-            return xr.get(mr) || (dr = or.createSourceFile(mr, rr.readFile(mr), null != (Zr = null != Vr ? Vr : Wr.target) ? Zr : Xr(or).target, !1), xr.set(dr.fileName, dr), dr)
+          getSourceFile: function(bf, Lf) {
+            var nf, Ef;
+            return ef.get(bf) || (Ef = If.createSourceFile(bf, ff.readFile(bf), null != (nf = null != Lf ? Lf : tf.target) ? nf : sf(If).target, !1), ef.set(Ef.fileName, Ef), Ef)
           },
           useCaseSensitiveFileNames: function() {
-            return rr.useCaseSensitiveFileNames
+            return ff.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(Wr) {
-          var or = xr.has(Wr.fileName);
-          return rr.writeFile(Wr.fileName, Wr.text), xr.set(Wr.fileName, Wr), or
+        updateFile: function(tf) {
+          var If = ef.has(tf.fileName);
+          return ff.writeFile(tf.fileName, tf.text), ef.set(tf.fileName, tf), If
         },
-        deleteFile: function(Wr) {
-          var or = xr.has(Wr.fileName);
-          return xr.delete(Wr.fileName), rr.deleteFile(Wr.fileName), or
+        deleteFile: function(tf) {
+          var If = ef.has(tf.fileName);
+          return ef.delete(tf.fileName), ff.deleteFile(tf.fileName), If
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

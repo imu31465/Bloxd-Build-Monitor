@@ -1,16 +1,16 @@
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  8932: (rr, Wr, or) => {
-    or.d(Wr, {
-      encodeBinaryMessageWithMetricsCookies: () => xr
+  8842: (ff, tf, If) => {
+    If.d(tf, {
+      encodeBinaryMessageWithMetricsCookies: () => ef
     });
-    var mr = or(3132);
+    var bf = If(3149);
 
-    function xr(rr) {
-      return mr.f.toBuffer(rr)
+    function ef(ff) {
+      return bf.f.toBuffer(ff)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

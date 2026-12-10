@@ -1,21 +1,21 @@
 export const id = 85;
 export const ids = [85];
 export const modules = {
-  40279: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      evaluateInGameUi: () => xr
+  40295: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      evaluateInGameUi: () => ef
     });
-    const mr = [() => or(40287)];
-    async function xr(rr) {
-      for (const or of mr) await rr(), or();
-      await rr();
-      const Wr = or(40291).b;
-      return await rr(), {
-        InGameUi: Wr,
-        LobbyLeaderboard: or(40797).d
+    const bf = [() => If(40302)];
+    async function ef(ff) {
+      for (const If of bf) await ff(), If();
+      await ff();
+      const tf = If(40305).c;
+      return await ff(), {
+        InGameUi: tf,
+        LobbyLeaderboard: If(40795).d
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

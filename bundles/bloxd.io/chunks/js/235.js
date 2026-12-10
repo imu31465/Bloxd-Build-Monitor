@@ -1,107 +1,107 @@
 export const id = 235;
 export const ids = [235];
 export const modules = {
-  41164: (rr, Wr, or) => {
-    var mr = or(41173);
+  41126: (ff, tf, If) => {
+    var bf = If(41129);
 
-    function xr(rr) {
-      for (var Wr, or, xr = 0, Vr = rr.length, Zr = 0; Zr < rr.length;) {
-        for (Wr = rr[Zr], or = 0; Zr < Vr && rr[Zr] === Wr;) ++Zr, ++or;
-        xr += mr.log2(or) / 7 | 0, xr += mr.log2(Wr >>> 0) / 7 | 0, xr += 2
+    function ef(ff) {
+      for (var tf, If, ef = 0, Lf = ff.length, nf = 0; nf < ff.length;) {
+        for (tf = ff[nf], If = 0; nf < Lf && ff[nf] === tf;) ++nf, ++If;
+        ef += bf.log2(If) / 7 | 0, ef += bf.log2(tf >>> 0) / 7 | 0, ef += 2
       }
-      return xr
+      return ef
     }
-    Wr.size = xr, Wr.encode = function(rr, Wr) {
-      Wr || (Wr = new Uint8Array(xr(rr)));
-      for (var or, mr, Vr = 0, Zr = Wr.length, dr = 0; dr < rr.length;) {
-        for (or = rr[dr], mr = 0; dr < rr.length && rr[dr] === or;) ++dr, ++mr;
-        for (; Vr < Zr && mr >= 128;) Wr[Vr++] = 128 + (127 & mr), mr >>>= 7;
-        if (Vr >= Zr) throw new Error("RLE buffer overflow");
-        for (Wr[Vr++] = mr, or >>>= 0; Vr < Zr && or >= 128;) Wr[Vr++] = 128 + (127 & or), or >>>= 7;
-        if (Vr >= Zr) throw new Error("RLE buffer overflow");
-        Wr[Vr++] = or
+    tf.size = ef, tf.encode = function(ff, tf) {
+      tf || (tf = new Uint8Array(ef(ff)));
+      for (var If, bf, Lf = 0, nf = tf.length, Ef = 0; Ef < ff.length;) {
+        for (If = ff[Ef], bf = 0; Ef < ff.length && ff[Ef] === If;) ++Ef, ++bf;
+        for (; Lf < nf && bf >= 128;) tf[Lf++] = 128 + (127 & bf), bf >>>= 7;
+        if (Lf >= nf) throw new Error("RLE buffer overflow");
+        for (tf[Lf++] = bf, If >>>= 0; Lf < nf && If >= 128;) tf[Lf++] = 128 + (127 & If), If >>>= 7;
+        if (Lf >= nf) throw new Error("RLE buffer overflow");
+        tf[Lf++] = If
       }
-      return Wr
-    }, Wr.decode = function(rr, Wr) {
-      for (var or, mr, xr, Vr, Zr = Wr.length, dr = rr.length, Rr = 0, gr = 0; gr < dr;) {
-        for (or = 0, mr = 0; gr < dr && rr[gr] >= 128;) or += (127 & rr[gr++]) << mr, mr += 7;
-        if (or += rr[gr++] << mr, gr >= dr) throw new Error("RLE buffer underrun");
-        if (Rr + or > Zr) throw new Error("Chunk buffer overflow");
-        for (xr = 0, mr = 0; gr < dr && rr[gr] >= 128;) xr += (127 & rr[gr++]) << mr, mr += 7;
-        if (gr >= dr) throw new Error("RLE buffer underrun");
-        for (xr += rr[gr++] << mr, Vr = 0; Vr < or; ++Vr) Wr[Rr++] = xr
+      return tf
+    }, tf.decode = function(ff, tf) {
+      for (var If, bf, ef, Lf, nf = tf.length, Ef = ff.length, af = 0, df = 0; df < Ef;) {
+        for (If = 0, bf = 0; df < Ef && ff[df] >= 128;) If += (127 & ff[df++]) << bf, bf += 7;
+        if (If += ff[df++] << bf, df >= Ef) throw new Error("RLE buffer underrun");
+        if (af + If > nf) throw new Error("Chunk buffer overflow");
+        for (ef = 0, bf = 0; df < Ef && ff[df] >= 128;) ef += (127 & ff[df++]) << bf, bf += 7;
+        if (df >= Ef) throw new Error("RLE buffer underrun");
+        for (ef += ff[df++] << bf, Lf = 0; Lf < If; ++Lf) tf[af++] = ef
       }
-      return Wr
+      return tf
     }
   },
-  41173: (rr, Wr) => {
-    function or(rr) {
-      var Wr = 32;
-      return (rr &= -rr) && Wr--, 65535 & rr && (Wr -= 16), 16711935 & rr && (Wr -= 8), 252645135 & rr && (Wr -= 4), 858993459 & rr && (Wr -= 2), 1431655765 & rr && (Wr -= 1), Wr
+  41129: (ff, tf) => {
+    function If(ff) {
+      var tf = 32;
+      return (ff &= -ff) && tf--, 65535 & ff && (tf -= 16), 16711935 & ff && (tf -= 8), 252645135 & ff && (tf -= 4), 858993459 & ff && (tf -= 2), 1431655765 & ff && (tf -= 1), tf
     }
-    Wr.INT_BITS = 32, Wr.INT_MAX = 2147483647, Wr.INT_MIN = -1 << 31, Wr.sign = function(rr) {
-      return (rr > 0) - (rr < 0)
-    }, Wr.abs = function(rr) {
-      var Wr = rr >> 31;
-      return (rr ^ Wr) - Wr
-    }, Wr.min = function(rr, Wr) {
-      return Wr ^ (rr ^ Wr) & -(rr < Wr)
-    }, Wr.max = function(rr, Wr) {
-      return rr ^ (rr ^ Wr) & -(rr < Wr)
-    }, Wr.isPow2 = function(rr) {
-      return !(rr & rr - 1) && !!rr
-    }, Wr.log2 = function(rr) {
-      var Wr, or;
-      return Wr = (rr > 65535) << 4, Wr |= or = ((rr >>>= Wr) > 255) << 3, Wr |= or = ((rr >>>= or) > 15) << 2, (Wr |= or = ((rr >>>= or) > 3) << 1) | (rr >>>= or) >> 1
-    }, Wr.log10 = function(rr) {
-      return rr >= 1e9 ? 9 : rr >= 1e8 ? 8 : rr >= 1e7 ? 7 : rr >= 1e6 ? 6 : rr >= 1e5 ? 5 : rr >= 1e4 ? 4 : rr >= 1e3 ? 3 : rr >= 100 ? 2 : rr >= 10 ? 1 : 0
-    }, Wr.popCount = function(rr) {
-      return 16843009 * ((rr = (858993459 & (rr -= rr >>> 1 & 1431655765)) + (rr >>> 2 & 858993459)) + (rr >>> 4) & 252645135) >>> 24
-    }, Wr.countTrailingZeros = or, Wr.nextPow2 = function(rr) {
-      return rr += 0 === rr, --rr, rr |= rr >>> 1, rr |= rr >>> 2, rr |= rr >>> 4, rr |= rr >>> 8, (rr |= rr >>> 16) + 1
-    }, Wr.prevPow2 = function(rr) {
-      return rr |= rr >>> 1, rr |= rr >>> 2, rr |= rr >>> 4, rr |= rr >>> 8, (rr |= rr >>> 16) - (rr >>> 1)
-    }, Wr.parity = function(rr) {
-      return rr ^= rr >>> 16, rr ^= rr >>> 8, rr ^= rr >>> 4, 27030 >>> (rr &= 15) & 1
+    tf.INT_BITS = 32, tf.INT_MAX = 2147483647, tf.INT_MIN = -1 << 31, tf.sign = function(ff) {
+      return (ff > 0) - (ff < 0)
+    }, tf.abs = function(ff) {
+      var tf = ff >> 31;
+      return (ff ^ tf) - tf
+    }, tf.min = function(ff, tf) {
+      return tf ^ (ff ^ tf) & -(ff < tf)
+    }, tf.max = function(ff, tf) {
+      return ff ^ (ff ^ tf) & -(ff < tf)
+    }, tf.isPow2 = function(ff) {
+      return !(ff & ff - 1) && !!ff
+    }, tf.log2 = function(ff) {
+      var tf, If;
+      return tf = (ff > 65535) << 4, tf |= If = ((ff >>>= tf) > 255) << 3, tf |= If = ((ff >>>= If) > 15) << 2, (tf |= If = ((ff >>>= If) > 3) << 1) | (ff >>>= If) >> 1
+    }, tf.log10 = function(ff) {
+      return ff >= 1e9 ? 9 : ff >= 1e8 ? 8 : ff >= 1e7 ? 7 : ff >= 1e6 ? 6 : ff >= 1e5 ? 5 : ff >= 1e4 ? 4 : ff >= 1e3 ? 3 : ff >= 100 ? 2 : ff >= 10 ? 1 : 0
+    }, tf.popCount = function(ff) {
+      return 16843009 * ((ff = (858993459 & (ff -= ff >>> 1 & 1431655765)) + (ff >>> 2 & 858993459)) + (ff >>> 4) & 252645135) >>> 24
+    }, tf.countTrailingZeros = If, tf.nextPow2 = function(ff) {
+      return ff += 0 === ff, --ff, ff |= ff >>> 1, ff |= ff >>> 2, ff |= ff >>> 4, ff |= ff >>> 8, (ff |= ff >>> 16) + 1
+    }, tf.prevPow2 = function(ff) {
+      return ff |= ff >>> 1, ff |= ff >>> 2, ff |= ff >>> 4, ff |= ff >>> 8, (ff |= ff >>> 16) - (ff >>> 1)
+    }, tf.parity = function(ff) {
+      return ff ^= ff >>> 16, ff ^= ff >>> 8, ff ^= ff >>> 4, 27030 >>> (ff &= 15) & 1
     };
-    var mr = new Array(256);
-    ! function(rr) {
-      for (var Wr = 0; Wr < 256; ++Wr) {
-        var or = Wr,
-          mr = Wr,
-          xr = 7;
-        for (or >>>= 1; or; or >>>= 1) mr <<= 1, mr |= 1 & or, --xr;
-        rr[Wr] = mr << xr & 255
+    var bf = new Array(256);
+    ! function(ff) {
+      for (var tf = 0; tf < 256; ++tf) {
+        var If = tf,
+          bf = tf,
+          ef = 7;
+        for (If >>>= 1; If; If >>>= 1) bf <<= 1, bf |= 1 & If, --ef;
+        ff[tf] = bf << ef & 255
       }
-    }(mr), Wr.reverse = function(rr) {
-      return mr[255 & rr] << 24 | mr[rr >>> 8 & 255] << 16 | mr[rr >>> 16 & 255] << 8 | mr[rr >>> 24 & 255]
-    }, Wr.interleave2 = function(rr, Wr) {
-      return (rr = 1431655765 & ((rr = 858993459 & ((rr = 252645135 & ((rr = 16711935 & ((rr &= 65535) | rr << 8)) | rr << 4)) | rr << 2)) | rr << 1)) | (Wr = 1431655765 & ((Wr = 858993459 & ((Wr = 252645135 & ((Wr = 16711935 & ((Wr &= 65535) | Wr << 8)) | Wr << 4)) | Wr << 2)) | Wr << 1)) << 1
-    }, Wr.deinterleave2 = function(rr, Wr) {
-      return (rr = 65535 & ((rr = 16711935 & ((rr = 252645135 & ((rr = 858993459 & ((rr = rr >>> Wr & 1431655765) | rr >>> 1)) | rr >>> 2)) | rr >>> 4)) | rr >>> 16)) << 16 >> 16
-    }, Wr.interleave3 = function(rr, Wr, or) {
-      return rr = 1227133513 & ((rr = 3272356035 & ((rr = 251719695 & ((rr = 4278190335 & ((rr &= 1023) | rr << 16)) | rr << 8)) | rr << 4)) | rr << 2), (rr |= (Wr = 1227133513 & ((Wr = 3272356035 & ((Wr = 251719695 & ((Wr = 4278190335 & ((Wr &= 1023) | Wr << 16)) | Wr << 8)) | Wr << 4)) | Wr << 2)) << 1) | (or = 1227133513 & ((or = 3272356035 & ((or = 251719695 & ((or = 4278190335 & ((or &= 1023) | or << 16)) | or << 8)) | or << 4)) | or << 2)) << 2
-    }, Wr.deinterleave3 = function(rr, Wr) {
-      return (rr = 1023 & ((rr = 4278190335 & ((rr = 251719695 & ((rr = 3272356035 & ((rr = rr >>> Wr & 1227133513) | rr >>> 2)) | rr >>> 4)) | rr >>> 8)) | rr >>> 16)) << 22 >> 22
-    }, Wr.nextCombination = function(rr) {
-      var Wr = rr | rr - 1;
-      return Wr + 1 | (~Wr & -~Wr) - 1 >>> or(rr) + 1
+    }(bf), tf.reverse = function(ff) {
+      return bf[255 & ff] << 24 | bf[ff >>> 8 & 255] << 16 | bf[ff >>> 16 & 255] << 8 | bf[ff >>> 24 & 255]
+    }, tf.interleave2 = function(ff, tf) {
+      return (ff = 1431655765 & ((ff = 858993459 & ((ff = 252645135 & ((ff = 16711935 & ((ff &= 65535) | ff << 8)) | ff << 4)) | ff << 2)) | ff << 1)) | (tf = 1431655765 & ((tf = 858993459 & ((tf = 252645135 & ((tf = 16711935 & ((tf &= 65535) | tf << 8)) | tf << 4)) | tf << 2)) | tf << 1)) << 1
+    }, tf.deinterleave2 = function(ff, tf) {
+      return (ff = 65535 & ((ff = 16711935 & ((ff = 252645135 & ((ff = 858993459 & ((ff = ff >>> tf & 1431655765) | ff >>> 1)) | ff >>> 2)) | ff >>> 4)) | ff >>> 16)) << 16 >> 16
+    }, tf.interleave3 = function(ff, tf, If) {
+      return ff = 1227133513 & ((ff = 3272356035 & ((ff = 251719695 & ((ff = 4278190335 & ((ff &= 1023) | ff << 16)) | ff << 8)) | ff << 4)) | ff << 2), (ff |= (tf = 1227133513 & ((tf = 3272356035 & ((tf = 251719695 & ((tf = 4278190335 & ((tf &= 1023) | tf << 16)) | tf << 8)) | tf << 4)) | tf << 2)) << 1) | (If = 1227133513 & ((If = 3272356035 & ((If = 251719695 & ((If = 4278190335 & ((If &= 1023) | If << 16)) | If << 8)) | If << 4)) | If << 2)) << 2
+    }, tf.deinterleave3 = function(ff, tf) {
+      return (ff = 1023 & ((ff = 4278190335 & ((ff = 251719695 & ((ff = 3272356035 & ((ff = ff >>> tf & 1227133513) | ff >>> 2)) | ff >>> 4)) | ff >>> 8)) | ff >>> 16)) << 22 >> 22
+    }, tf.nextCombination = function(ff) {
+      var tf = ff | ff - 1;
+      return tf + 1 | (~tf & -~tf) - 1 >>> If(ff) + 1
     }
   },
-  41157: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      emptyColumnHeight: () => pr,
-      loadHeatmapSchematic: () => Kr,
-      readSchematicBlocks: () => Lr
+  41121: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      emptyColumnHeight: () => Jf,
+      loadHeatmapSchematic: () => rf,
+      readSchematicBlocks: () => Tf
     });
-    var mr = or(3135),
-      xr = or.n(mr),
-      Vr = or(3085),
-      Zr = or(41164),
-      dr = or(860),
-      Rr = or(11845),
-      gr = or(41175);
-    const Xr = [{
+    var bf = If(3158),
+      ef = If.n(bf),
+      Lf = If(3121),
+      nf = If(41126),
+      Ef = If(876),
+      af = If(11847),
+      df = If(41134);
+    const sf = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      nr = [{
+      Df = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: Xr
+          fields: sf
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: Xr
+          fields: sf
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...Xr, {
+            fields: [...sf, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      Sr = xr().Type.forSchema({
+      zf = ef().Type.forSchema({
         type: "record",
-        fields: nr
+        fields: Df
       }),
-      Er = xr().Type.forSchema({
+      uf = ef().Type.forSchema({
         type: "record",
-        fields: [...nr, {
+        fields: [...Df, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...Xr, {
+              fields: [...sf, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,222 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: Xr
+            fields: sf
           }
         }]
       }),
-      Br = 2,
-      Nr = 6,
-      Ur = 16,
-      zr = 4096,
-      Dr = dr.c.Gn,
-      pr = -2147483648;
-    async function Kr(rr) {
-      const Wr = await (0, gr.b)(),
-        or = await Lr(new Uint8Array(await rr.arrayBuffer()), (rr => Wr.get(rr)));
+      Xf = 2,
+      of = 6,
+      Cf = 16,
+      wf = 4096,
+      Uf = Ef.d.Gs,
+      Jf = -2147483648;
+    async function rf(ff) {
+      const tf = await (0, df.d)(),
+        If = await Tf(new Uint8Array(await ff.arrayBuffer()), (ff => tf.get(ff)));
       return {
-        surface: or.surface,
-        topDown: Qr(or.columnTops)
+        surface: If.surface,
+        topDown: kf(If.columnTops)
       }
     }
-    async function Lr(rr, Wr) {
-      var or;
-      if (rr.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const mr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength).getUint32(0, !0);
-      if (mr > Nr) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const xr = (mr >= Br ? Er : Sr).decode(Vr.zn.from(rr.subarray(4)), 0).value;
-      if (!xr) throw new Error("The file isn't a schematic.");
-      if (0 === xr.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const dr = null !== (or = xr.pasteOffset) && void 0 !== or ? or : {
+    async function Tf(ff, tf) {
+      var If;
+      if (ff.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const bf = new DataView(ff.buffer, ff.byteOffset, ff.byteLength).getUint32(0, !0);
+      if (bf > of) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const ef = (bf >= Xf ? uf : zf).decode(Lf.ks.from(ff.subarray(4)), 0).value;
+      if (!ef) throw new Error("The file isn't a schematic.");
+      if (0 === ef.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const Ef = null !== (If = ef.pasteOffset) && void 0 !== If ? If : {
           x: 0,
           y: 0,
           z: 0
         },
-        Rr = [dr.x, dr.y, dr.z].map((rr => Math.floor(rr / Dr))),
-        gr = xr.chunkData.map((rr => ({
-          x: rr.x + Rr[0],
-          y: rr.y + Rr[1],
-          z: rr.z + Rr[2],
-          rle: rr.rle
+        af = [Ef.x, Ef.y, Ef.z].map((ff => Math.floor(ff / Uf))),
+        df = ef.chunkData.map((ff => ({
+          x: ff.x + af[0],
+          y: ff.y + af[1],
+          z: ff.z + af[2],
+          rle: ff.rle
         }))),
-        Xr = new Map;
-      for (const [Vr, Sr] of gr.entries()) {
-        const rr = new Uint16Array(Dr ** 3);
-        Zr.decode(Sr.rle, rr), Xr.set(`${Sr.x},${Sr.y},${Sr.z}`, rr), Vr % Ur === Ur - 1 && await Fr()
+        sf = new Map;
+      for (const [Lf, zf] of df.entries()) {
+        const ff = new Uint16Array(Uf ** 3);
+        nf.decode(zf.rle, ff), sf.set(`${zf.x},${zf.y},${zf.z}`, ff), Lf % Cf === Cf - 1 && await Kf()
       }
-      const nr = (rr, Wr, or) => rr * Dr * Dr + Wr * Dr + or,
-        zr = (rr, Wr, or) => {
-          var mr, xr;
-          const Vr = Math.floor(rr / Dr),
-            Zr = Math.floor(Wr / Dr),
-            dr = Math.floor(or / Dr);
-          return null !== (mr = null === (xr = Xr.get(`${Vr},${Zr},${dr}`)) || void 0 === xr ? void 0 : xr[nr(rr - Vr * Dr, Wr - Zr * Dr, or - dr * Dr)]) && void 0 !== mr ? mr : 0
+      const Df = (ff, tf, If) => ff * Uf * Uf + tf * Uf + If,
+        wf = (ff, tf, If) => {
+          var bf, ef;
+          const Lf = Math.floor(ff / Uf),
+            nf = Math.floor(tf / Uf),
+            Ef = Math.floor(If / Uf);
+          return null !== (bf = null === (ef = sf.get(`${Lf},${nf},${Ef}`)) || void 0 === ef ? void 0 : ef[Df(ff - Lf * Uf, tf - nf * Uf, If - Ef * Uf)]) && void 0 !== bf ? bf : 0
         },
-        Kr = new Map,
-        Lr = [],
-        Qr = [];
-      for (const [Vr, Zr] of gr.entries()) {
-        const rr = Xr.get(`${Zr.x},${Zr.y},${Zr.z}`),
-          or = [Zr.x * Dr, Zr.y * Dr, Zr.z * Dr],
-          mr = (Wr, mr, xr) => Wr < 0 || mr < 0 || xr < 0 || Wr >= Dr || mr >= Dr || xr >= Dr ? zr(or[0] + Wr, or[1] + mr, or[2] + xr) : rr[nr(Wr, mr, xr)],
-          xr = `${Zr.x},${Zr.z}`;
-        let dr = Kr.get(xr);
-        void 0 === dr && (dr = {
-          chunkX: Zr.x,
-          chunkZ: Zr.z,
-          heights: new Int32Array(Dr * Dr).fill(pr),
-          colours: new Uint8Array(Dr * Dr * 3)
-        }, Kr.set(xr, dr));
-        for (let Vr = 0; Vr < Dr; Vr++)
-          for (let xr = 0; xr < Dr; xr++)
-            for (let Zr = 0; Zr < Dr; Zr++) {
-              const Rr = rr[nr(Vr, xr, Zr)];
-              if (0 === Rr) continue;
-              const gr = or[0] + Vr,
-                Xr = or[1] + xr,
-                Sr = or[2] + Zr,
-                Er = Wr(Rr);
-              if (null === Er) continue;
-              const Br = Zr * Dr + Vr;
-              Xr > dr.heights[Br] && (dr.heights[Br] = Xr, dr.colours.set(Er, 3 * Br));
-              !lr(Rr) && (lr(mr(Vr + 1, xr, Zr)) || lr(mr(Vr - 1, xr, Zr)) || lr(mr(Vr, xr + 1, Zr)) || lr(mr(Vr, xr - 1, Zr)) || lr(mr(Vr, xr, Zr + 1)) || lr(mr(Vr, xr, Zr - 1))) && (Lr.push(gr, Xr, Sr), Qr.push(Er[0], Er[1], Er[2]))
+        rf = new Map,
+        Tf = [],
+        kf = [];
+      for (const [Lf, nf] of df.entries()) {
+        const ff = sf.get(`${nf.x},${nf.y},${nf.z}`),
+          If = [nf.x * Uf, nf.y * Uf, nf.z * Uf],
+          bf = (tf, bf, ef) => tf < 0 || bf < 0 || ef < 0 || tf >= Uf || bf >= Uf || ef >= Uf ? wf(If[0] + tf, If[1] + bf, If[2] + ef) : ff[Df(tf, bf, ef)],
+          ef = `${nf.x},${nf.z}`;
+        let Ef = rf.get(ef);
+        void 0 === Ef && (Ef = {
+          chunkX: nf.x,
+          chunkZ: nf.z,
+          heights: new Int32Array(Uf * Uf).fill(Jf),
+          colours: new Uint8Array(Uf * Uf * 3)
+        }, rf.set(ef, Ef));
+        for (let Lf = 0; Lf < Uf; Lf++)
+          for (let ef = 0; ef < Uf; ef++)
+            for (let nf = 0; nf < Uf; nf++) {
+              const af = ff[Df(Lf, ef, nf)];
+              if (0 === af) continue;
+              const df = If[0] + Lf,
+                sf = If[1] + ef,
+                zf = If[2] + nf,
+                uf = tf(af);
+              if (null === uf) continue;
+              const Xf = nf * Uf + Lf;
+              sf > Ef.heights[Xf] && (Ef.heights[Xf] = sf, Ef.colours.set(uf, 3 * Xf));
+              !Of(af) && (Of(bf(Lf + 1, ef, nf)) || Of(bf(Lf - 1, ef, nf)) || Of(bf(Lf, ef + 1, nf)) || Of(bf(Lf, ef - 1, nf)) || Of(bf(Lf, ef, nf + 1)) || Of(bf(Lf, ef, nf - 1))) && (Tf.push(df, sf, zf), kf.push(uf[0], uf[1], uf[2]))
             }
-        Vr % Ur === Ur - 1 && await Fr()
+        Lf % Cf === Cf - 1 && await Kf()
       }
-      if (0 === Lr.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === Tf.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: xr.name,
+        name: ef.name,
         surface: {
-          positions: Int32Array.from(Lr),
-          colours: Uint8Array.from(Qr),
-          count: Lr.length / 3
+          positions: Int32Array.from(Tf),
+          colours: Uint8Array.from(kf),
+          count: Tf.length / 3
         },
-        columnTops: [...Kr.values()]
+        columnTops: [...rf.values()]
       }
     }
 
-    function lr(rr) {
-      if (0 === rr) return !0;
-      const Wr = Rr.g[rr];
-      return void 0 === Wr || Wr.ES || Wr.transTex || !1 === Wr.solid
+    function Of(ff) {
+      if (0 === ff) return !0;
+      const tf = af.i[ff];
+      return void 0 === tf || tf.sD || tf.transTex || !1 === tf.solid
     }
 
-    function Qr(rr) {
-      let Wr = 1 / 0,
-        or = -1 / 0,
-        mr = 1 / 0,
-        xr = -1 / 0;
+    function kf(ff) {
+      let tf = 1 / 0,
+        If = -1 / 0,
+        bf = 1 / 0,
+        ef = -1 / 0;
       for (const {
-          chunkX: Br,
-          chunkZ: Nr,
-          heights: Ur
+          chunkX: Xf,
+          chunkZ: of,
+          heights: Cf
         }
-        of rr) Ur.forEach(((rr, Vr) => {
-        if (rr === pr) return;
-        const Zr = Br * Dr + Vr % Dr,
-          dr = Nr * Dr + Math.floor(Vr / Dr);
-        Wr = Math.min(Wr, Zr), or = Math.max(or, Zr), mr = Math.min(mr, dr), xr = Math.max(xr, dr)
+        of ff) Cf.forEach(((ff, Lf) => {
+        if (ff === Jf) return;
+        const nf = Xf * Uf + Lf % Uf,
+          Ef = of * Uf + Math.floor(Lf / Uf);
+        tf = Math.min(tf, nf), If = Math.max(If, nf), bf = Math.min(bf, Ef), ef = Math.max(ef, Ef)
       }));
-      const Vr = or - Wr + 1,
-        Zr = xr - mr + 1,
-        dr = Math.max(1, Math.ceil(Vr / zr), Math.ceil(Zr / zr)),
-        Rr = Math.ceil(Vr / dr),
-        gr = Math.ceil(Zr / dr),
-        Xr = document.createElement("canvas");
-      Xr.width = Rr, Xr.height = gr;
-      const nr = Xr.getContext("2d");
-      if (!nr) throw new Error("Couldn't draw the schematic from above.");
-      const Sr = nr.createImageData(Rr, gr),
-        Er = new Int32Array(Rr * gr).fill(pr);
+      const Lf = If - tf + 1,
+        nf = ef - bf + 1,
+        Ef = Math.max(1, Math.ceil(Lf / wf), Math.ceil(nf / wf)),
+        af = Math.ceil(Lf / Ef),
+        df = Math.ceil(nf / Ef),
+        sf = document.createElement("canvas");
+      sf.width = af, sf.height = df;
+      const Df = sf.getContext("2d");
+      if (!Df) throw new Error("Couldn't draw the schematic from above.");
+      const zf = Df.createImageData(af, df),
+        uf = new Int32Array(af * df).fill(Jf);
       for (const {
-          chunkX: Br,
-          chunkZ: Nr,
-          heights: Ur,
-          colours: zr
+          chunkX: Xf,
+          chunkZ: of,
+          heights: Cf,
+          colours: wf
         }
-        of rr) Ur.forEach(((rr, Wr) => {
-        const xr = Br * Dr + Wr % Dr,
-          Vr = Nr * Dr + Math.floor(Wr / Dr),
-          Zr = Math.floor((Vr - mr) / dr) * Rr + Math.floor((or - xr) / dr);
-        rr === pr || rr <= Er[Zr] || (Er[Zr] = rr, Sr.data.set(zr.subarray(3 * Wr, 3 * Wr + 3), 4 * Zr), Sr.data[4 * Zr + 3] = 255)
+        of ff) Cf.forEach(((ff, tf) => {
+        const ef = Xf * Uf + tf % Uf,
+          Lf = of * Uf + Math.floor(tf / Uf),
+          nf = Math.floor((Lf - bf) / Ef) * af + Math.floor((If - ef) / Ef);
+        ff === Jf || ff <= uf[nf] || (uf[nf] = ff, zf.data.set(wf.subarray(3 * tf, 3 * tf + 3), 4 * nf), zf.data[4 * nf + 3] = 255)
       }));
-      return nr.putImageData(Sr, 0, 0), {
-        maxX: or,
-        minZ: mr,
-        width: Rr * dr,
-        depth: gr * dr,
-        canvas: Xr
+      return Df.putImageData(zf, 0, 0), {
+        maxX: If,
+        minZ: bf,
+        width: af * Ef,
+        depth: df * Ef,
+        canvas: sf
       }
     }
 
-    function Fr() {
-      return new Promise((rr => {
-        setTimeout(rr, 0)
+    function Kf() {
+      return new Promise((ff => {
+        setTimeout(ff, 0)
       }))
     }
   },
-  41175: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr
+  41134: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef
     });
-    var mr = or(41183);
-    async function xr() {
+    var bf = If(41141);
+    async function ef() {
       const {
-        averageColors: rr
-      } = await or.e(10).then((() => or(37635)));
-      return new mr.c(rr)
+        averageColors: ff
+      } = await If.e(10).then((() => If(37617)));
+      return new bf.d(ff)
     }
   },
-  41183: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => dr,
-      f: () => Zr
+  41141: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef,
+      f: () => nf
     });
-    var mr = or(11845);
-    const xr = {
+    var bf = If(11847);
+    const ef = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      Vr = [150, 150, 150],
-      Zr = -2147483648;
-    class dr {
-      constructor(rr) {
-        this.averages = rr, this.byId = new Map
+      Lf = [150, 150, 150],
+      nf = -2147483648;
+    class Ef {
+      constructor(ff) {
+        this.averages = ff, this.byId = new Map
       }
-      get(rr) {
-        var Wr, or, Zr, dr, Rr;
-        const gr = this.byId.get(rr);
-        if (void 0 !== gr) return gr;
-        const Xr = null !== (Wr = null === (or = mr.g[rr]) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : "",
-          nr = Xr.split("|")[0],
-          Sr = null !== (Zr = this.averages[Xr]) && void 0 !== Zr ? Zr : this.averages[nr],
-          Er = null !== (dr = null !== (Rr = null === Sr || void 0 === Sr ? void 0 : Sr[0]) && void 0 !== Rr ? Rr : xr[nr]) && void 0 !== dr ? dr : 0 === (null === Sr || void 0 === Sr ? void 0 : Sr.length) ? null : Vr;
-        return this.byId.set(rr, Er), Er
+      get(ff) {
+        var tf, If, nf, Ef, af;
+        const df = this.byId.get(ff);
+        if (void 0 !== df) return df;
+        const sf = null !== (tf = null === (If = bf.i[ff]) || void 0 === If ? void 0 : If.name) && void 0 !== tf ? tf : "",
+          Df = sf.split("|")[0],
+          zf = null !== (nf = this.averages[sf]) && void 0 !== nf ? nf : this.averages[Df],
+          uf = null !== (Ef = null !== (af = null === zf || void 0 === zf ? void 0 : zf[0]) && void 0 !== af ? af : ef[Df]) && void 0 !== Ef ? Ef : 0 === (null === zf || void 0 === zf ? void 0 : zf.length) ? null : Lf;
+        return this.byId.set(ff, uf), uf
       }
       getDrawnIds() {
-        const rr = new Uint8Array(65536);
-        for (let Wr = 1; Wr < 65536; Wr++) void 0 !== mr.g[Wr] && null !== this.get(Wr) && (rr[Wr] = 1);
-        return rr
+        const ff = new Uint8Array(65536);
+        for (let tf = 1; tf < 65536; tf++) void 0 !== bf.i[tf] && null !== this.get(tf) && (ff[tf] = 1);
+        return ff
       }
-      drawPixel(rr, Wr, or, mr, xr, Vr) {
-        const dr = function(rr, Wr, or) {
-            const mr = rr - Wr + (rr - or);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * mr))
-          }(mr, xr === Zr ? mr : xr, Vr === Zr ? mr : Vr),
-          Rr = this.get(or);
-        rr[Wr] = Rr[0] * dr, rr[Wr + 1] = Rr[1] * dr, rr[Wr + 2] = Rr[2] * dr, rr[Wr + 3] = 255
+      drawPixel(ff, tf, If, bf, ef, Lf) {
+        const Ef = function(ff, tf, If) {
+            const bf = ff - tf + (ff - If);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * bf))
+          }(bf, ef === nf ? bf : ef, Lf === nf ? bf : Lf),
+          af = this.get(If);
+        ff[tf] = af[0] * Ef, ff[tf + 1] = af[1] * Ef, ff[tf + 2] = af[2] * Ef, ff[tf + 3] = 255
       }
     }
   },
-  11969: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => xr,
-      g: () => Vr
+  11963: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => ef,
+      e: () => Lf
     });
-    var mr = or(11896);
-    const xr = "Air",
-      Vr = Object.freeze(new mr.f(xr, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var bf = If(11880);
+    const ef = "Air",
+      Lf = Object.freeze(new bf.d(ef, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

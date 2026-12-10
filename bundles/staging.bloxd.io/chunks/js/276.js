@@ -1,78 +1,78 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  39599: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      rasterNametag: () => Zr
+  39619: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      rasterNametag: () => nf
     });
-    var mr = or(39603),
-      xr = or(39607),
-      Vr = or(39682);
-    async function Zr(rr) {
-      var Wr;
-      await Vr.m.load();
-      const or = {
-          name: rr.name,
+    var bf = If(39622),
+      ef = If(39625),
+      Lf = If(39697);
+    async function nf(ff) {
+      var tf;
+      await Lf.j.load();
+      const If = {
+          name: ff.name,
           info: null,
-          colour: null !== (Wr = rr.nameColour) && void 0 !== Wr ? Wr : "default",
-          ranks: rr.ranks,
+          colour: null !== (tf = ff.nameColour) && void 0 !== tf ? tf : "default",
+          ranks: ff.ranks,
           effects: [],
           health: null,
-          Cg: null,
+          Od: null,
           hideNameSeed: null,
-          player: !rr.isYou && void 0 === rr.relation
+          player: !ff.isYou && void 0 === ff.relation
         },
-        Zr = document.createElement("canvas");
-      Zr.getContext("2d", {
+        nf = document.createElement("canvas");
+      nf.getContext("2d", {
         willReadFrequently: !0
       });
-      const [dr, Rr] = (0, xr.b)((0, xr.d)(mr.e.Nametag, or), Zr, !0);
-      return 0 === dr || 0 === Rr ? null : {
-        src: Zr.toDataURL("image/png"),
-        width: dr,
-        height: Rr
+      const [Ef, af] = (0, ef.c)((0, ef.d)(bf.e.Nametag, If), nf, !0);
+      return 0 === Ef || 0 === af ? null : {
+        src: nf.toDataURL("image/png"),
+        width: Ef,
+        height: af
       }
     }
   },
-  39610: (rr, Wr, or) => {
-    function mr(rr, Wr, or) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(rr, Wr).getContext("2d", or);
-      const mr = document.createElement("canvas");
-      return mr.width = rr, mr.height = Wr, mr.getContext("2d", or)
+  39628: (ff, tf, If) => {
+    function bf(ff, tf, If) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ff, tf).getContext("2d", If);
+      const bf = document.createElement("canvas");
+      return bf.width = ff, bf.height = tf, bf.getContext("2d", If)
     }
 
-    function xr(rr, Wr) {
-      return rr.getContext("2d", Wr)
+    function ef(ff, tf) {
+      return ff.getContext("2d", tf)
     }
-    or.d(Wr, {
-      d: () => xr,
-      e: () => mr
+    If.d(tf, {
+      d: () => ef,
+      f: () => bf
     })
   },
-  39689: (rr, Wr, or) => {
-    function mr() {
-      return or(39691)
+  39705: (ff, tf, If) => {
+    function bf() {
+      return If(39714)
     }
 
-    function xr() {
-      return or(39699)
+    function ef() {
+      return If(39723)
     }
 
-    function Vr(rr) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(rr)
+    function Lf(ff) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(ff)
     }
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => mr,
-      g: () => xr
+    If.d(tf, {
+      d: () => Lf,
+      h: () => bf,
+      l: () => ef
     })
   },
-  39691: (rr, Wr, or) => {
-    rr.exports = or.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  39714: (ff, tf, If) => {
+    ff.exports = If.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  39699: (rr, Wr, or) => {
-    rr.exports = or.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  39723: (ff, tf, If) => {
+    ff.exports = If.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

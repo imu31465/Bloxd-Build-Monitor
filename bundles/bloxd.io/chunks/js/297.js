@@ -1,78 +1,74 @@
 export const id = 297;
 export const ids = [297];
 export const modules = {
-  41148: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      playDocsSound: () => Rr
+  41112: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      playDocsSound: () => af
     });
-    var mr = or(7071),
-      xr = or(40094),
-      Vr = or(1343),
-      Zr = or(40100);
-    const dr = new Map;
+    var bf = If(7033),
+      ef = If(40113),
+      Lf = If(1387),
+      nf = If(40118);
+    const Ef = new Map;
 
-    function Rr(rr, Wr, or, Rr, gr) {
-      let Xr, nr = 0;
-      if (Wr) Xr = new mr.Howl({
-        src: [`${Vr.clientSideServerUrls.staticUrl}/sounds/music/${rr}.mp3`],
+    function af(ff, tf, If, af, df) {
+      let sf, Df = 0;
+      if (tf) sf = new bf.Howl({
+        src: [`${Lf.clientSideServerUrls.staticUrl}/sounds/music/${ff}.mp3`],
         html5: !0,
-        volume: or
+        volume: If
       });
       else {
-        const Wr = (0, xr.u)(rr);
-        nr = Wr.ms / 1e3, Xr = dr.get(rr), Xr || (Xr = new mr.Howl({
-          src: [...Wr.src],
+        const tf = (0, ef.z)(ff);
+        Df = tf.ms / 1e3, sf = Ef.get(ff), sf || (sf = new bf.Howl({
+          src: [...tf.src],
           volume: 1
-        }), dr.set(rr, Xr))
+        }), Ef.set(ff, sf))
       }
-      const Sr = Wr ? Xr.play() : Xr.play(Zr.e);
-      Xr.volume(or, Sr), Rr > 0 && Xr.seek(Rr, Sr);
-      const Er = () => {
-        const rr = Xr.duration();
-        return Wr || rr > 0 ? rr : nr
+      const zf = tf ? sf.play() : sf.play(nf.d);
+      sf.volume(If, zf), af > 0 && sf.seek(af, zf);
+      const uf = () => {
+        const ff = sf.duration();
+        return tf || ff > 0 ? ff : Df
       };
-      let Br = !1;
-      const Nr = rr => {
-          Br || (Br = !0, Xr.off("play", Ur, Sr), Xr.off("end", zr, Sr), Xr.off("loaderror", pr), Xr.off("playerror", Dr, Sr), Wr && Xr.unload(), gr.onEnd(rr))
-        },
-        Ur = () => {
-          gr.onPlay(Er())
-        },
-        zr = () => {
-          Nr(!1)
-        },
-        Dr = (Wr, or) => {
-          console.error(`Could not play docs sound ${rr}`, or), Nr(!0)
-        },
-        pr = (or, mr) => {
-          Wr || dr.get(rr) !== Xr || (dr.delete(rr), Xr.unload()), Dr(or, mr)
-        };
-      return Xr.on("play", Ur, Sr), Xr.once("end", zr, Sr), Xr.once("loaderror", pr), Xr.once("playerror", Dr, Sr), {
+      let Xf = !1;
+      const of = ff => {
+        Xf || (Xf = !0, sf.off("play", Cf, zf), sf.off("end", wf, zf), sf.off("loaderror", Jf), sf.off("playerror", Uf, zf), tf && sf.unload(), df.onEnd(ff))
+      }, Cf = () => {
+        df.onPlay(uf())
+      }, wf = () => {
+        of(!1)
+      }, Uf = (tf, If) => {
+        console.error(`Could not play docs sound ${ff}`, If), of(!0)
+      }, Jf = (If, bf) => {
+        tf || Ef.get(ff) !== sf || (Ef.delete(ff), sf.unload()), Uf(If, bf)
+      };
+      return sf.on("play", Cf, zf), sf.once("end", wf, zf), sf.once("loaderror", Jf), sf.once("playerror", Uf, zf), {
         pause: () => {
-          Xr.pause(Sr)
+          sf.pause(zf)
         },
         resume: () => {
-          Xr.play(Sr)
+          sf.play(zf)
         },
-        seek: rr => {
-          const Wr = Er(),
-            or = Math.max(rr, 0);
-          Xr.seek(Wr > 0 ? Math.min(or, Wr) : or, Sr)
+        seek: ff => {
+          const tf = uf(),
+            If = Math.max(ff, 0);
+          sf.seek(tf > 0 ? Math.min(If, tf) : If, zf)
         },
-        GK: () => {
-          const rr = Xr.seek(Sr);
-          return "number" === typeof rr ? Math.max(0, rr) : 0
+        PU: () => {
+          const ff = sf.seek(zf);
+          return "number" === typeof ff ? Math.max(0, ff) : 0
         },
-        getDuration: Er,
-        setVolume: rr => {
-          Xr.volume(rr, Sr)
+        getDuration: uf,
+        setVolume: ff => {
+          sf.volume(ff, zf)
         },
         stop: () => {
-          Br || (Xr.stop(Sr), Nr(!1))
+          Xf || (sf.stop(zf), of(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

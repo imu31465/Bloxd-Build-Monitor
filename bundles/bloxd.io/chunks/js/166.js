@@ -1,116 +1,116 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  37144: (rr, Wr, or) => {
-    or.d(Wr, {
-      startHarnessShaderPack: () => nr
+  37142: (ff, tf, If) => {
+    If.d(tf, {
+      startHarnessShaderPack: () => Df
     });
-    var mr = or(8783),
-      xr = or(5211),
-      Vr = or(8851),
-      Zr = or(8823),
-      dr = or(5205),
-      Rr = or(5189),
-      gr = or(5236),
-      Xr = or(8858);
-    async function nr(rr, Wr) {
+    var bf = If(8693),
+      ef = If(5184),
+      Lf = If(8776),
+      nf = If(8747),
+      Ef = If(5179),
+      af = If(5163),
+      df = If(5205),
+      sf = If(8783);
+    async function Df(ff, tf) {
       const {
-        stored: or,
-        info: nr
-      } = await async function(rr, Wr) {
-        const or = await async function(rr) {
-          const Wr = await fetch(rr);
-          if (!Wr.ok) throw new Error(`Couldn't fetch the shader pack at ${rr}: HTTP ${Wr.status}`);
-          const or = await Wr.json();
-          if (!(0, mr.j)(or)) throw new Error(`The shader pack at ${rr} isn't a shader pack listing source`);
-          return or
-        }(rr);
-        if (!(0, dr.j)(or.apiVersion)) throw new Error(`The pack is for shader pack API version ${or.apiVersion}; this build runs version ${dr.c}`);
-        const Rr = {
+        stored: If,
+        info: Df
+      } = await async function(ff, tf) {
+        const If = await async function(ff) {
+          const tf = await fetch(ff);
+          if (!tf.ok) throw new Error(`Couldn't fetch the shader pack at ${ff}: HTTP ${tf.status}`);
+          const If = await tf.json();
+          if (!(0, bf.m)(If)) throw new Error(`The shader pack at ${ff} isn't a shader pack listing source`);
+          return If
+        }(ff);
+        if (!(0, Ef.g)(If.apiVersion)) throw new Error(`The pack is for shader pack API version ${If.apiVersion}; this build runs version ${Ef.c}`);
+        const af = {
             manifest: {
-              apiVersion: or.apiVersion,
-              name: or.name,
-              author: or.author,
+              apiVersion: If.apiVersion,
+              name: If.name,
+              author: If.author,
               description: null,
-              keepCircleShadows: !0 === or.keepCircleShadows
+              keepCircleShadows: !0 === If.keepCircleShadows
             },
-            files: or.files,
+            files: If.files,
             validation: null
           },
-          nr = {
-            url: rr,
-            name: or.name,
+          Df = {
+            url: ff,
+            name: If.name,
             features: [],
             errors: [],
             runsInMode: !1,
             programsInMode: []
           },
-          Sr = (0, xr.p)(or.files);
-        if ("string" === typeof Sr) return nr.errors = [{
+          zf = (0, ef.v)(If.files);
+        if ("string" === typeof zf) return Df.errors = [{
           file: null,
           line: 0,
-          message: Sr
+          message: zf
         }], {
-          stored: Rr,
-          info: nr
+          stored: af,
+          info: Df
         };
-        const Er = await (0, Zr.loadPageShaderPackCompiler)();
-        if (!Er) throw new Error("The shader pack compiler couldn't load");
-        const Br = await (0, Xr.g)(Er, Sr, !1);
-        if (!Br) throw new Error("No WebGPU device could validate the shader pack");
-        if (nr.errors = [...Br.errors], Br.ok) {
-          const rr = Er.PJ(Sr, (0, gr.shaderPackTextures)());
-          nr.features = (0, xr.o)(rr), nr.runsInMode = (0, Vr.r)(rr.variants, Wr), nr.programsInMode = Vr.c.filter((or => (0, Vr.r)(rr.variants.filter((rr => rr.key.program === or)), Wr)))
+        const uf = await (0, nf.loadPageShaderPackCompiler)();
+        if (!uf) throw new Error("The shader pack compiler couldn't load");
+        const Xf = await (0, sf.i)(uf, zf, !1);
+        if (!Xf) throw new Error("No WebGPU device could validate the shader pack");
+        if (Df.errors = [...Xf.errors], Xf.ok) {
+          const ff = uf.rR(zf, (0, df.shaderPackTextures)());
+          Df.features = (0, ef.r)(ff), Df.runsInMode = (0, Lf.p)(ff.variants, tf), Df.programsInMode = Lf.c.filter((If => (0, Lf.p)(ff.variants.filter((ff => ff.key.program === If)), tf)))
         }
         return {
           stored: {
-            ...Rr,
-            validation: Br
+            ...af,
+            validation: Xf
           },
-          info: nr
+          info: Df
         }
-      }(rr, Wr), [Sr] = nr.errors;
-      if (Sr) {
-        const rr = null === Sr.file ? "" : `${Sr.file}:${Sr.line}: `,
-          Wr = nr.errors.length > 1 ? ` (${nr.errors.length-1} more)` : "";
+      }(ff, tf), [zf] = Df.errors;
+      if (zf) {
+        const ff = null === zf.file ? "" : `${zf.file}:${zf.line}: `,
+          tf = Df.errors.length > 1 ? ` (${Df.errors.length-1} more)` : "";
         return {
-          info: nr,
-          problem: `The shader pack doesn't compile: ${rr}${Sr.message}${Wr}`
+          info: Df,
+          problem: `The shader pack doesn't compile: ${ff}${zf.message}${tf}`
         }
       }
-      return nr.runsInMode ? ((0, Rr.setHarnessUrlShaderPack)(or, Wr), {
-        info: nr,
+      return Df.runsInMode ? ((0, af.setHarnessUrlShaderPack)(If, tf), {
+        info: Df,
         problem: null
       }) : {
-        info: nr,
-        problem: `The shader pack runs nothing in ${Wr} mode`
+        info: Df,
+        problem: `The shader pack runs nothing in ${tf} mode`
       }
     }
   },
-  8783: (rr, Wr, or) => {
-    or.d(Wr, {
-      C: () => Vr,
-      E: () => dr,
-      G: () => Zr,
-      H: () => mr,
-      K: () => Sr,
-      M: () => Xr,
-      N: () => Lr,
-      Q: () => nr,
-      T: () => gr,
-      c: () => Nr,
-      g: () => zr,
-      h: () => Ur,
-      j: () => Er,
-      l: () => Kr,
-      p: () => Br,
-      q: () => Qr,
-      u: () => Rr,
-      v: () => xr,
-      z: () => lr
+  8693: (ff, tf, If) => {
+    If.d(tf, {
+      C: () => ef,
+      F: () => Of,
+      G: () => Lf,
+      H: () => Ef,
+      J: () => nf,
+      L: () => bf,
+      N: () => zf,
+      Q: () => sf,
+      S: () => Tf,
+      V: () => Df,
+      Z: () => df,
+      c: () => of,
+      g: () => wf,
+      j: () => Cf,
+      m: () => uf,
+      q: () => rf,
+      u: () => Xf,
+      w: () => kf,
+      y: () => af
     });
-    const mr = ["forest", "desert", "water", "night", "cave"];
-    const xr = {
+    const bf = ["forest", "desert", "water", "night", "cave"];
+    const ef = {
         full: {
           width: 3840,
           height: 2160
@@ -124,59 +124,58 @@ export const modules = {
           height: 360
         }
       },
-      Vr = ["popular", "updated", "newest"],
-      Zr = 3,
-      dr = 32,
-      Rr = 300;
+      Lf = ["popular", "updated", "newest"],
+      nf = 3,
+      Ef = 32,
+      af = 300;
 
-    function gr(rr, Wr) {
-      return rr.slice(0, Wr).replace(/[\uD800-\uDBFF]$/, "")
+    function df(ff, tf) {
+      return ff.slice(0, tf).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Xr = 64,
-      nr = 512,
-      Sr = 18e5;
+    const sf = 64,
+      Df = 512,
+      zf = 18e5;
 
-    function Er(rr) {
-      const Wr = rr,
-        or = null === Wr || void 0 === Wr ? void 0 : Wr.files;
-      return "number" === typeof(null === Wr || void 0 === Wr ? void 0 : Wr.apiVersion) && "string" === typeof Wr.name && (null === Wr.author || "string" === typeof Wr.author) && (void 0 === Wr.keepCircleShadows || "boolean" === typeof Wr.keepCircleShadows) && "object" === typeof or && null !== or && Object.values(or).every((rr => "string" === typeof rr))
+    function uf(ff) {
+      const tf = ff,
+        If = null === tf || void 0 === tf ? void 0 : tf.files;
+      return "number" === typeof(null === tf || void 0 === tf ? void 0 : tf.apiVersion) && "string" === typeof tf.name && (null === tf.author || "string" === typeof tf.author) && (void 0 === tf.keepCircleShadows || "boolean" === typeof tf.keepCircleShadows) && "object" === typeof If && null !== If && Object.values(If).every((ff => "string" === typeof ff))
     }
 
-    function Br(rr, Wr) {
+    function Xf(ff, tf) {
       return {
-        apiVersion: Wr.apiVersion,
-        name: rr.name,
-        author: rr.ownerName,
-        description: rr.description || null,
-        keepCircleShadows: !0 === Wr.keepCircleShadows
+        apiVersion: tf.apiVersion,
+        name: ff.name,
+        author: ff.ownerName,
+        description: ff.description || null,
+        keepCircleShadows: !0 === tf.keepCircleShadows
       }
     }
-    const Nr = "Bloxdhub",
-      Ur = "https://bloxdhub.com/shaders";
+    const of = "Bloxdhub", Cf = "https://bloxdhub.com/shaders";
 
-    function zr(rr) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(rr)}`
+    function wf(ff) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ff)}`
     }
-    const Dr = "Screenshot generation failed.",
-      pr = "Its screenshots couldn't be generated:";
+    const Uf = "Screenshot generation failed.",
+      Jf = "Its screenshots couldn't be generated:";
 
-    function Kr(rr) {
-      var Wr;
-      return rr === Dr || null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.startsWith(pr)) && void 0 !== Wr && Wr
-    }
-
-    function Lr(rr, Wr) {
-      return `shaderPacks/${rr}/${Wr}.json`
+    function rf(ff) {
+      var tf;
+      return ff === Uf || null !== (tf = null === ff || void 0 === ff ? void 0 : ff.startsWith(Jf)) && void 0 !== tf && tf
     }
 
-    function lr(rr, Wr, or, mr) {
-      return null === Wr.renderId ? Qr(rr, Wr.baselineVersion, or, mr) : `${rr}/${function(rr,Wr,or,mr){return`shaderPacks/${rr}/${Wr}/${or}-${mr}.webp`}(Wr.packId,Wr.renderId,or,mr)}`
+    function Tf(ff, tf) {
+      return `shaderPacks/${ff}/${tf}.json`
     }
 
-    function Qr(rr, Wr, or, mr) {
-      return `${rr}/${function(rr,Wr,or){return`shaderPacks/baseline/${rr}/${Wr}-${or}.webp`}(Wr,or,mr)}`
+    function Of(ff, tf, If, bf) {
+      return null === tf.renderId ? kf(ff, tf.baselineVersion, If, bf) : `${ff}/${function(ff,tf,If,bf){return`shaderPacks/${ff}/${tf}/${If}-${bf}.webp`}(tf.packId,tf.renderId,If,bf)}`
+    }
+
+    function kf(ff, tf, If, bf) {
+      return `${ff}/${function(ff,tf,If){return`shaderPacks/baseline/${ff}/${tf}-${If}.webp`}(tf,If,bf)}`
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

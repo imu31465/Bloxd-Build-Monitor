@@ -1,176 +1,176 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  8845: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ar,
-      c: () => fr,
-      f: () => Fr,
-      j: () => Qr
+  8767: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Qf,
+      d: () => Yf,
+      g: () => Kf,
+      k: () => kf
     });
-    var mr = or(8851);
-    const xr = 8,
-      Vr = 3,
-      Zr = 1,
-      dr = 2,
-      Rr = 4,
-      gr = 8,
-      Xr = 16,
-      nr = 32,
-      Sr = 64,
-      Er = 128,
-      Br = 256,
-      Nr = 512,
-      Ur = 1024,
-      zr = 2048,
-      Dr = 16384,
-      pr = 32768,
-      Kr = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", mr.l, mr.k];
+    var bf = If(8776);
+    const ef = 8,
+      Lf = 3,
+      nf = 1,
+      Ef = 2,
+      af = 4,
+      df = 8,
+      sf = 16,
+      Df = 32,
+      zf = 64,
+      uf = 128,
+      Xf = 256,
+      of = 512,
+      Cf = 1024,
+      wf = 2048,
+      Uf = 16384,
+      Jf = 32768,
+      rf = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", bf.k, bf.i];
 
-    function Lr(rr) {
-      if (!rr) return 0;
-      const Wr = Kr.indexOf(rr);
-      if (Wr <= 0) throw new Error(`"${rr}" is not a shader pack hook function`);
-      return Wr
+    function Tf(ff) {
+      if (!ff) return 0;
+      const tf = rf.indexOf(ff);
+      if (tf <= 0) throw new Error(`"${ff}" is not a shader pack hook function`);
+      return tf
     }
 
-    function lr(rr) {
-      if (0 === rr) return null;
-      const Wr = Kr[rr];
-      if (void 0 === Wr) throw new Error(`${rr} is not a shader pack hook function id`);
-      return Wr
+    function Of(ff) {
+      if (0 === ff) return null;
+      const tf = rf[ff];
+      if (void 0 === tf) throw new Error(`${ff} is not a shader pack hook function id`);
+      return tf
     }
 
-    function Qr(rr) {
-      const Wr = mr.c.length;
+    function kf(ff) {
+      const tf = bf.c.length;
       return {
-        strict: rr >= Wr,
-        program: mr.c[rr % Wr]
+        strict: ff >= tf,
+        program: bf.c[ff % tf]
       }
     }
 
-    function Fr(rr) {
-      return Number(rr.strict) * mr.c.length + mr.c.indexOf(rr.program)
+    function Kf(ff) {
+      return Number(ff.strict) * bf.c.length + bf.c.indexOf(ff.program)
     }
 
-    function ar(rr) {
-      return "" === rr ? [] : rr.split(" ")
+    function lf(ff) {
+      return "" === ff ? [] : ff.split(" ")
     }
 
-    function Cr(rr) {
-      if (null === rr) return 0;
-      if (rr === mr.l) return Br;
-      if (rr === mr.k) return Nr;
-      throw new Error(`"${rr}" is not what bloxdSky calls`)
+    function Bf(ff) {
+      if (null === ff) return 0;
+      if (ff === bf.k) return Xf;
+      if (ff === bf.i) return of;
+      throw new Error(`"${ff}" is not what bloxdSky calls`)
     }
 
-    function Ar(rr) {
-      const Wr = {
-        variantFlags: new Uint16Array(xr),
-        hooks: new Uint8Array(xr * Vr),
-        moduleCodes: Array(xr).fill(""),
-        reads: Array(2 * xr).fill("")
+    function Qf(ff) {
+      const tf = {
+        variantFlags: new Uint16Array(ef),
+        hooks: new Uint8Array(ef * Lf),
+        moduleCodes: Array(ef).fill(""),
+        reads: Array(2 * ef).fill("")
       };
-      for (const or of rr) {
-        const rr = Fr(or.key),
-          mr = (rr, Wr) => null === or.hooks.surface || or.reads.fragment.includes(rr) ? 0 : Wr;
-        Wr.variantFlags[rr] = (or.sceneDepth ? Zr : 0) | (or.movesVertices ? dr : 0) | (or.sunShadow ? Rr : 0) | (or.airShadow ? gr : 0) | (or.discards ? Xr : 0) | mr("localPosition", nr) | mr("enchantSpeed", Sr) | mr("enchantTier", Er) | Cr(or.sky) | (or.noise ? Ur : 0) | (or.stars ? zr : 0) | (or.texel ? Dr : 0) | (or.skyCells ? pr : 0), Wr.hooks[rr * Vr] = Lr(or.hooks.vertex), Wr.hooks[rr * Vr + 1] = Lr(or.hooks.surface), Wr.hooks[rr * Vr + 2] = Lr(or.hooks.light), Wr.moduleCodes[rr] = or.moduleCode, Wr.reads[2 * rr] = or.reads.vertex.join(" "), Wr.reads[2 * rr + 1] = or.reads.fragment.join(" ")
+      for (const If of ff) {
+        const ff = Kf(If.key),
+          bf = (ff, tf) => null === If.hooks.surface || If.reads.fragment.includes(ff) ? 0 : tf;
+        tf.variantFlags[ff] = (If.sceneDepth ? nf : 0) | (If.movesVertices ? Ef : 0) | (If.sunShadow ? af : 0) | (If.airShadow ? df : 0) | (If.discards ? sf : 0) | bf("localPosition", Df) | bf("enchantSpeed", zf) | bf("enchantTier", uf) | Bf(If.sky) | (If.noise ? Cf : 0) | (If.stars ? wf : 0) | (If.texel ? Uf : 0) | (If.skyCells ? Jf : 0), tf.hooks[ff * Lf] = Tf(If.hooks.vertex), tf.hooks[ff * Lf + 1] = Tf(If.hooks.surface), tf.hooks[ff * Lf + 2] = Tf(If.hooks.light), tf.moduleCodes[ff] = If.moduleCode, tf.reads[2 * ff] = If.reads.vertex.join(" "), tf.reads[2 * ff + 1] = If.reads.fragment.join(" ")
       }
-      if (rr.some((rr => void 0 !== rr.retryModuleCode))) {
-        const or = Array(xr).fill("");
-        for (const Wr of rr) or[Fr(Wr.key)] = Wr.retryModuleCode ?? "";
-        Wr.moduleCodes.push(...or)
+      if (ff.some((ff => void 0 !== ff.retryModuleCode))) {
+        const If = Array(ef).fill("");
+        for (const tf of ff) If[Kf(tf.key)] = tf.retryModuleCode ?? "";
+        tf.moduleCodes.push(...If)
       }
-      return Wr
+      return tf
     }
 
-    function fr(rr) {
+    function Yf(ff) {
       const {
-        hooks: Wr,
-        moduleCodes: or,
-        reads: nr
-      } = rr;
-      return Array.from(rr.variantFlags, ((rr, Sr) => {
-        const Er = Sr * Vr,
-          Kr = or[xr + Sr];
+        hooks: tf,
+        moduleCodes: If,
+        reads: Df
+      } = ff;
+      return Array.from(ff.variantFlags, ((ff, zf) => {
+        const uf = zf * Lf,
+          rf = If[ef + zf];
         return {
-          key: Qr(Sr),
+          key: kf(zf),
           hooks: {
-            vertex: lr(Wr[Er]),
-            surface: lr(Wr[Er + 1]),
-            light: lr(Wr[Er + 2])
+            vertex: Of(tf[uf]),
+            surface: Of(tf[uf + 1]),
+            light: Of(tf[uf + 2])
           },
-          moduleCode: or[Sr],
-          sceneDepth: 0 !== (rr & Zr),
-          sunShadow: 0 !== (rr & Rr),
-          airShadow: 0 !== (rr & gr),
-          movesVertices: 0 !== (rr & dr),
-          discards: 0 !== (rr & Xr),
-          sky: 0 !== (rr & Br) ? mr.l : 0 !== (rr & Nr) ? mr.k : null,
-          noise: 0 !== (rr & Ur),
-          stars: 0 !== (rr & zr),
-          texel: 0 !== (rr & Dr),
-          skyCells: 0 !== (rr & pr),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(or[Sr]),
+          moduleCode: If[zf],
+          sceneDepth: 0 !== (ff & nf),
+          sunShadow: 0 !== (ff & af),
+          airShadow: 0 !== (ff & df),
+          movesVertices: 0 !== (ff & Ef),
+          discards: 0 !== (ff & sf),
+          sky: 0 !== (ff & Xf) ? bf.k : 0 !== (ff & of) ? bf.i : null,
+          noise: 0 !== (ff & Cf),
+          stars: 0 !== (ff & wf),
+          texel: 0 !== (ff & Uf),
+          skyCells: 0 !== (ff & Jf),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(If[zf]),
           reads: {
-            vertex: ar(nr[2 * Sr]),
-            fragment: ar(nr[2 * Sr + 1])
+            vertex: lf(Df[2 * zf]),
+            fragment: lf(Df[2 * zf + 1])
           },
-          ...Kr ? {
-            retryModuleCode: Kr
+          ...rf ? {
+            retryModuleCode: rf
           } : {}
         }
       }))
     }
   },
-  39920: (rr, Wr, or) => {
-    or.d(Wr, {
-      A: () => Rr,
-      B: () => Zr,
-      D: () => pr,
-      E: () => Ur,
-      H: () => zr,
-      I: () => Dr,
-      c: () => xr,
-      d: () => mr,
-      g: () => Nr,
-      h: () => Er,
-      k: () => Kr,
-      o: () => Xr,
-      s: () => nr,
-      t: () => Vr,
-      v: () => gr,
-      y: () => dr
+  39922: (ff, tf, If) => {
+    If.d(tf, {
+      B: () => Ef,
+      E: () => af,
+      H: () => nf,
+      K: () => Jf,
+      N: () => Cf,
+      O: () => wf,
+      R: () => Uf,
+      d: () => ef,
+      e: () => bf,
+      g: () => of,
+      k: () => uf,
+      o: () => rf,
+      p: () => sf,
+      q: () => Df,
+      t: () => Lf,
+      x: () => df
     });
-    const mr = 3,
-      xr = 0,
-      Vr = 1,
-      Zr = 2,
-      dr = {
+    const bf = 3,
+      ef = 0,
+      Lf = 1,
+      nf = 2,
+      Ef = {
         uniform: 3,
-        HS: 4,
+        hD: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      Rr = 10,
-      gr = {
+      af = 10,
+      df = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      Xr = {
+      sf = {
         texture: 14,
         sampler: 15
       },
-      nr = 256,
-      Sr = "BloxdPackInputs",
-      Er = "bloxdPackInputs",
-      Br = [{
+      Df = 256,
+      zf = "BloxdPackInputs",
+      uf = "bloxdPackInputs",
+      Xf = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -195,123 +195,123 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Nr = 80;
+      of = 80;
 
-    function Ur() {
-      const rr = Br.map((rr => {
+    function Cf() {
+      const ff = Xf.map((ff => {
           let {
-            name: Wr,
-            type: or
-          } = rr;
-          return `    ${Wr}: ${or},\n`
+            name: tf,
+            type: If
+          } = ff;
+          return `    ${tf}: ${If},\n`
         })).join(""),
-        Wr = `@group(${mr})`,
-        or = Xr;
-      return `struct ${Sr} {\n${rr}}\n${Wr} @binding(${xr}) var<uniform> ${Er}: ${Sr};\n${Wr} @binding(${or.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Wr} @binding(${or.sampler}) var bloxdNoiseSampler: sampler;\n`
+        tf = `@group(${bf})`,
+        If = sf;
+      return `struct ${zf} {\n${ff}}\n${tf} @binding(${ef}) var<uniform> ${uf}: ${zf};\n${tf} @binding(${If.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${tf} @binding(${If.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function zr() {
-      const rr = new Uint8Array(nr * nr * 4);
-      for (let Wr = 0; Wr < rr.length; Wr++) {
-        let or = Wr ^ Wr >>> 16;
-        or = Math.imul(or, 2146121005), or ^= or >>> 15, or = Math.imul(or, 2221713035), rr[Wr] = (or ^ or >>> 16) >>> 24
+    function wf() {
+      const ff = new Uint8Array(Df * Df * 4);
+      for (let tf = 0; tf < ff.length; tf++) {
+        let If = tf ^ tf >>> 16;
+        If = Math.imul(If, 2146121005), If ^= If >>> 15, If = Math.imul(If, 2221713035), ff[tf] = (If ^ If >>> 16) >>> 24
       }
-      return rr
+      return ff
     }
 
-    function Dr(rr, Wr) {
-      const or = new DataView(rr, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Nr),
-        [mr, xr, Vr, Zr, dr, Rr] = Br;
-      or.setFloat32(mr.offset, Wr.seconds, !0), or.setUint32(xr.offset, Wr.lit ? 1 : 0, !0);
-      for (let gr = 0; gr < 3; gr++) or.setInt32(Vr.offset + 4 * gr, Wr.renderOffset[gr], !0), or.setFloat32(Zr.offset + 4 * gr, Wr.sunDirection[gr], !0), or.setFloat32(dr.offset + 4 * gr, Wr.eyePosition[gr], !0), or.setFloat32(Rr.offset + 4 * gr, Wr.shadowDirection[gr], !0)
+    function Uf(ff, tf) {
+      const If = new DataView(ff, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, of),
+        [bf, ef, Lf, nf, Ef, af] = Xf;
+      If.setFloat32(bf.offset, tf.seconds, !0), If.setUint32(ef.offset, tf.lit ? 1 : 0, !0);
+      for (let df = 0; df < 3; df++) If.setInt32(Lf.offset + 4 * df, tf.renderOffset[df], !0), If.setFloat32(nf.offset + 4 * df, tf.sunDirection[df], !0), If.setFloat32(Ef.offset + 4 * df, tf.eyePosition[df], !0), If.setFloat32(af.offset + 4 * df, tf.shadowDirection[df], !0)
     }
 
-    function pr(rr) {
-      const Wr = new Uint32Array(Math.max(1, rr.length));
-      return rr.forEach(((rr, or) => {
+    function Jf(ff) {
+      const tf = new Uint32Array(Math.max(1, ff.length));
+      return ff.forEach(((ff, If) => {
         let {
-          id: mr,
-          rotation: xr
-        } = rr;
-        Wr[or] = 65535 & mr | (3 & xr) << 16
-      })), Wr
+          id: bf,
+          rotation: ef
+        } = ff;
+        tf[If] = 65535 & bf | (3 & ef) << 16
+      })), tf
     }
-    const Kr = {
+    const rf = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  8851: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      g: () => Vr,
-      k: () => Zr,
-      l: () => xr,
-      o: () => gr,
-      r: () => Xr,
-      s: () => dr,
-      v: () => Rr
+  8776: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      e: () => Lf,
+      i: () => nf,
+      k: () => ef,
+      n: () => df,
+      p: () => sf,
+      t: () => Ef,
+      w: () => af
     });
-    const mr = ["terrain", "liquid", "model", "sky"],
-      xr = "bloxdSkyLight",
-      Vr = "bloxdSky",
-      Zr = "bloxdDefaultSkyLight";
+    const bf = ["terrain", "liquid", "model", "sky"],
+      ef = "bloxdSkyLight",
+      Lf = "bloxdSky",
+      nf = "bloxdDefaultSkyLight";
 
-    function dr() {
-      const rr = [];
-      for (const Wr of [!1, !0])
-        for (const or of mr) rr.push({
-          strict: Wr,
-          program: or
+    function Ef() {
+      const ff = [];
+      for (const tf of [!1, !0])
+        for (const If of bf) ff.push({
+          strict: tf,
+          program: If
         });
-      return rr
+      return ff
     }
 
-    function Rr(rr) {
-      return `${rr.strict?"strict":"allow"}.${rr.program}`
+    function af(ff) {
+      return `${ff.strict?"strict":"allow"}.${ff.program}`
     }
 
-    function gr(rr) {
-      return !rr.hooks.vertex && !rr.hooks.surface && !rr.hooks.light
+    function df(ff) {
+      return !ff.hooks.vertex && !ff.hooks.surface && !ff.hooks.light
     }
 
-    function Xr(rr, Wr) {
-      return "off" !== Wr && (null === rr || rr.some((rr => rr.key.strict === ("strict" === Wr) && !gr(rr))))
+    function sf(ff, tf) {
+      return "off" !== tf && (null === ff || ff.some((ff => ff.key.strict === ("strict" === tf) && !df(ff))))
     }
   },
-  53184: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      SHADER_PACK_INPUTS_BINDING: () => Vr.c,
-      SHADER_PACK_INPUTS_GROUP: () => Vr.d,
-      SHADER_PACK_INPUTS_SIZE: () => Vr.g,
-      SHADER_PACK_INPUTS_VAR: () => Vr.h,
-      SHADER_PACK_MODES: () => Vr.k,
-      SHADER_PACK_NOISE_BINDINGS: () => Vr.o,
-      SHADER_PACK_NOISE_SIZE: () => Vr.s,
-      SHADER_PACK_PROGRAMS: () => mr.c,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => Vr.t,
-      SHADER_PACK_SKY_BINDINGS: () => Vr.v,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Vr.y,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Vr.A,
-      SHADER_PACK_TEXTURES_BINDING: () => Vr.B,
-      SKY_ACCESSOR: () => mr.g,
-      SKY_DEFAULT_ACCESSOR: () => mr.k,
-      SKY_HOOK: () => mr.l,
-      encodeTextureLayers: () => Vr.D,
-      flattenVariants: () => xr.b,
-      isVariantOff: () => mr.o,
-      packRunsIn: () => mr.r,
-      shaderPackInputsWgsl: () => Vr.E,
-      shaderPackNoiseTexels: () => Vr.H,
-      shaderPackVariantKeys: () => mr.s,
-      variantKeyId: () => mr.v,
-      writeShaderPackInputs: () => Vr.I
+  53202: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      SHADER_PACK_INPUTS_BINDING: () => Lf.d,
+      SHADER_PACK_INPUTS_GROUP: () => Lf.e,
+      SHADER_PACK_INPUTS_SIZE: () => Lf.g,
+      SHADER_PACK_INPUTS_VAR: () => Lf.k,
+      SHADER_PACK_MODES: () => Lf.o,
+      SHADER_PACK_NOISE_BINDINGS: () => Lf.p,
+      SHADER_PACK_NOISE_SIZE: () => Lf.q,
+      SHADER_PACK_PROGRAMS: () => bf.c,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Lf.t,
+      SHADER_PACK_SKY_BINDINGS: () => Lf.x,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Lf.B,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Lf.E,
+      SHADER_PACK_TEXTURES_BINDING: () => Lf.H,
+      SKY_ACCESSOR: () => bf.e,
+      SKY_DEFAULT_ACCESSOR: () => bf.i,
+      SKY_HOOK: () => bf.k,
+      encodeTextureLayers: () => Lf.K,
+      flattenVariants: () => ef.b,
+      isVariantOff: () => bf.n,
+      packRunsIn: () => bf.p,
+      shaderPackInputsWgsl: () => Lf.N,
+      shaderPackNoiseTexels: () => Lf.O,
+      shaderPackVariantKeys: () => bf.t,
+      variantKeyId: () => bf.w,
+      writeShaderPackInputs: () => Lf.R
     });
-    var mr = or(8851),
-      xr = or(8845),
-      Vr = or(39920)
+    var bf = If(8776),
+      ef = If(8767),
+      Lf = If(39922)
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,582 +1,582 @@
 export const id = 340;
 export const ids = [340];
 export const modules = {
-  53847: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      ReadExrDataAsync: () => nW,
-      _ExrTextureLoader: () => XW
+  53838: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      ReadExrDataAsync: () => ut,
+      _ExrTextureLoader: () => zt
     });
-    var mr = or(41230),
-      xr = or(41396),
-      Vr = or(41488);
-    const Zr = 4,
-      dr = 4,
-      Rr = 1,
-      gr = 2,
-      Xr = 8,
-      nr = 65536,
-      Sr = nr >> 3,
-      Er = 14,
-      Br = 65537,
-      Nr = 1 << Er,
-      Ur = Nr - 1,
-      zr = 59,
-      Dr = 63,
-      pr = 2 + Dr - zr;
-    var Kr, Lr;
+    var bf = If(41192),
+      ef = If(41350),
+      Lf = If(41423);
+    const nf = 4,
+      Ef = 4,
+      af = 1,
+      df = 2,
+      sf = 8,
+      Df = 65536,
+      zf = Df >> 3,
+      uf = 14,
+      Xf = 65537,
+      of = 1 << uf,
+      Cf = of - 1,
+      wf = 59,
+      Uf = 63,
+      Jf = 2 + Uf - wf;
+    var rf, Tf;
 
-    function lr(rr, Wr) {
-      const or = new Uint8Array(rr);
-      let mr = 0;
-      for (; 0 != or[Wr.value + mr];) mr += 1;
-      const xr = (new TextDecoder).decode(or.slice(Wr.value, Wr.value + mr));
-      return Wr.value = Wr.value + mr + 1, xr
+    function Of(ff, tf) {
+      const If = new Uint8Array(ff);
+      let bf = 0;
+      for (; 0 != If[tf.value + bf];) bf += 1;
+      const ef = (new TextDecoder).decode(If.slice(tf.value, tf.value + bf));
+      return tf.value = tf.value + bf + 1, ef
     }
 
-    function Qr(rr, Wr) {
-      const or = rr.getInt32(Wr.value, !0);
-      return Wr.value += Zr, or
+    function kf(ff, tf) {
+      const If = ff.getInt32(tf.value, !0);
+      return tf.value += nf, If
     }
 
-    function Fr(rr, Wr) {
-      const or = rr.getUint32(Wr.value, !0);
-      return Wr.value += Zr, or
+    function Kf(ff, tf) {
+      const If = ff.getUint32(tf.value, !0);
+      return tf.value += nf, If
     }
 
-    function ar(rr, Wr) {
-      const or = rr.getUint8(Wr.value);
-      return Wr.value += Rr, or
+    function lf(ff, tf) {
+      const If = ff.getUint8(tf.value);
+      return tf.value += af, If
     }
 
-    function Cr(rr, Wr) {
-      const or = rr.getUint16(Wr.value, !0);
-      return Wr.value += gr, or
+    function Bf(ff, tf) {
+      const If = ff.getUint16(tf.value, !0);
+      return tf.value += df, If
     }
 
-    function Ar(rr, Wr) {
-      const or = rr[Wr.value];
-      return Wr.value += Rr, or
+    function Qf(ff, tf) {
+      const If = ff[tf.value];
+      return tf.value += af, If
     }
 
-    function fr(rr, Wr) {
-      let or;
-      return or = "getBigInt64" in DataView.prototype ? Number(rr.getBigInt64(Wr.value, !0)) : rr.getUint32(Wr.value + 4, !0) + Number(rr.getUint32(Wr.value, !0) << 32), Wr.value += Xr, or
+    function Yf(ff, tf) {
+      let If;
+      return If = "getBigInt64" in DataView.prototype ? Number(ff.getBigInt64(tf.value, !0)) : ff.getUint32(tf.value + 4, !0) + Number(ff.getUint32(tf.value, !0) << 32), tf.value += sf, If
     }
 
-    function wr(rr, Wr) {
-      const or = rr.getFloat32(Wr.value, !0);
-      return Wr.value += dr, or
+    function Af(ff, tf) {
+      const If = ff.getFloat32(tf.value, !0);
+      return tf.value += Ef, If
     }
 
-    function Or(rr, Wr) {
-      return (0, Vr.b)(Cr(rr, Wr))
+    function Sf(ff, tf) {
+      return (0, Lf.d)(Bf(ff, tf))
     }
 
-    function kr(rr, Wr) {
-      return (0, Vr.d)((0, xr.d)(wr(rr, Wr), -Vr.c, Vr.c))
+    function Vf(ff, tf) {
+      return (0, Lf.h)((0, ef.b)(Af(ff, tf), -Lf.f, Lf.f))
     }
 
-    function hr(rr, Wr, or, mr) {
-      switch (or) {
+    function jf(ff, tf, If, bf) {
+      switch (If) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(rr, Wr, or) {
-            const mr = (new TextDecoder).decode(new Uint8Array(rr).slice(Wr.value, Wr.value + or));
-            return Wr.value = Wr.value + or, mr
-          }(rr.buffer, Wr, mr);
+          return function(ff, tf, If) {
+            const bf = (new TextDecoder).decode(new Uint8Array(ff).slice(tf.value, tf.value + If));
+            return tf.value = tf.value + If, bf
+          }(ff.buffer, tf, bf);
         case "chlist":
-          return function(rr, Wr, or) {
-            const mr = Wr.value,
-              xr = [];
-            for (; Wr.value < mr + or - 1;) {
-              const or = lr(rr.buffer, Wr),
-                mr = Qr(rr, Wr),
-                Vr = ar(rr, Wr);
-              Wr.value += 3;
-              const Zr = Qr(rr, Wr),
-                dr = Qr(rr, Wr);
-              xr.push({
-                name: or,
-                pixelType: mr,
-                pLinear: Vr,
-                xSampling: Zr,
-                ySampling: dr
+          return function(ff, tf, If) {
+            const bf = tf.value,
+              ef = [];
+            for (; tf.value < bf + If - 1;) {
+              const If = Of(ff.buffer, tf),
+                bf = kf(ff, tf),
+                Lf = lf(ff, tf);
+              tf.value += 3;
+              const nf = kf(ff, tf),
+                Ef = kf(ff, tf);
+              ef.push({
+                name: If,
+                pixelType: bf,
+                pLinear: Lf,
+                xSampling: nf,
+                ySampling: Ef
               })
             }
-            return Wr.value += 1, xr
-          }(rr, Wr, mr);
+            return tf.value += 1, ef
+          }(ff, tf, bf);
         case "chromaticities":
-          return function(rr, Wr) {
+          return function(ff, tf) {
             return {
-              redX: wr(rr, Wr),
-              redY: wr(rr, Wr),
-              greenX: wr(rr, Wr),
-              greenY: wr(rr, Wr),
-              blueX: wr(rr, Wr),
-              blueY: wr(rr, Wr),
-              whiteX: wr(rr, Wr),
-              whiteY: wr(rr, Wr)
+              redX: Af(ff, tf),
+              redY: Af(ff, tf),
+              greenX: Af(ff, tf),
+              greenY: Af(ff, tf),
+              blueX: Af(ff, tf),
+              blueY: Af(ff, tf),
+              whiteX: Af(ff, tf),
+              whiteY: Af(ff, tf)
             }
-          }(rr, Wr);
+          }(ff, tf);
         case "compression":
-          return function(rr, Wr) {
-            return ar(rr, Wr)
-          }(rr, Wr);
+          return function(ff, tf) {
+            return lf(ff, tf)
+          }(ff, tf);
         case "box2i":
-          return function(rr, Wr) {
+          return function(ff, tf) {
             return {
-              xMin: Qr(rr, Wr),
-              yMin: Qr(rr, Wr),
-              xMax: Qr(rr, Wr),
-              yMax: Qr(rr, Wr)
+              xMin: kf(ff, tf),
+              yMin: kf(ff, tf),
+              xMax: kf(ff, tf),
+              yMax: kf(ff, tf)
             }
-          }(rr, Wr);
+          }(ff, tf);
         case "lineOrder":
-          return function(rr, Wr) {
-            const or = ar(rr, Wr);
-            return Lr[or]
-          }(rr, Wr);
+          return function(ff, tf) {
+            const If = lf(ff, tf);
+            return Tf[If]
+          }(ff, tf);
         case "float":
-          return wr(rr, Wr);
+          return Af(ff, tf);
         case "v2f":
-          return function(rr, Wr) {
-            return [wr(rr, Wr), wr(rr, Wr)]
-          }(rr, Wr);
+          return function(ff, tf) {
+            return [Af(ff, tf), Af(ff, tf)]
+          }(ff, tf);
         case "v3f":
-          return function(rr, Wr) {
-            return [wr(rr, Wr), wr(rr, Wr), wr(rr, Wr)]
-          }(rr, Wr);
+          return function(ff, tf) {
+            return [Af(ff, tf), Af(ff, tf), Af(ff, tf)]
+          }(ff, tf);
         case "int":
-          return Qr(rr, Wr);
+          return kf(ff, tf);
         case "rational":
-          return function(rr, Wr) {
-            return [Qr(rr, Wr), Fr(rr, Wr)]
-          }(rr, Wr);
+          return function(ff, tf) {
+            return [kf(ff, tf), Kf(ff, tf)]
+          }(ff, tf);
         case "timecode":
-          return function(rr, Wr) {
-            return [Fr(rr, Wr), Fr(rr, Wr)]
-          }(rr, Wr);
+          return function(ff, tf) {
+            return [Kf(ff, tf), Kf(ff, tf)]
+          }(ff, tf);
         case "preview":
-          return Wr.value += mr, "skipped";
+          return tf.value += bf, "skipped";
         default:
-          return void(Wr.value += mr)
+          return void(tf.value += bf)
       }
     }
 
-    function cr(rr) {
-      for (let Wr = 1; Wr < rr.length; Wr++) {
-        const or = rr[Wr - 1] + rr[Wr] - 128;
-        rr[Wr] = or
+    function Rf(ff) {
+      for (let tf = 1; tf < ff.length; tf++) {
+        const If = ff[tf - 1] + ff[tf] - 128;
+        ff[tf] = If
       }
     }
 
-    function br(rr, Wr) {
-      let or = 0,
-        mr = Math.floor((rr.length + 1) / 2),
-        xr = 0;
-      const Vr = rr.length - 1;
-      for (; !(xr > Vr) && (Wr[xr++] = rr[or++], !(xr > Vr));) Wr[xr++] = rr[mr++]
-    }! function(rr) {
-      rr[rr.NO_COMPRESSION = 0] = "NO_COMPRESSION", rr[rr.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", rr[rr.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", rr[rr.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", rr[rr.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", rr[rr.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(Kr || (Kr = {})),
-    function(rr) {
-      rr[rr.INCREASING_Y = 0] = "INCREASING_Y", rr[rr.DECREASING_Y = 1] = "DECREASING_Y"
-    }(Lr || (Lr = {}));
-    const Gr = 20000630;
+    function Pf(ff, tf) {
+      let If = 0,
+        bf = Math.floor((ff.length + 1) / 2),
+        ef = 0;
+      const Lf = ff.length - 1;
+      for (; !(ef > Lf) && (tf[ef++] = ff[If++], !(ef > Lf));) tf[ef++] = ff[bf++]
+    }! function(ff) {
+      ff[ff.NO_COMPRESSION = 0] = "NO_COMPRESSION", ff[ff.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ff[ff.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ff[ff.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ff[ff.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ff[ff.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(rf || (rf = {})),
+    function(ff) {
+      ff[ff.INCREASING_Y = 0] = "INCREASING_Y", ff[ff.DECREASING_Y = 1] = "DECREASING_Y"
+    }(Tf || (Tf = {}));
+    const yf = 20000630;
 
-    function tr(rr, Wr) {
-      if (rr.getUint32(0, !0) != Gr) throw new Error("Incorrect OpenEXR format");
-      const or = rr.getUint8(4),
-        xr = rr.getUint8(5),
-        Vr = {
-          singleTile: !!(2 & xr),
-          longName: !!(4 & xr),
-          deepFormat: !!(8 & xr),
-          multiPart: !!(16 & xr)
+    function mf(ff, tf) {
+      if (ff.getUint32(0, !0) != yf) throw new Error("Incorrect OpenEXR format");
+      const If = ff.getUint8(4),
+        ef = ff.getUint8(5),
+        Lf = {
+          singleTile: !!(2 & ef),
+          longName: !!(4 & ef),
+          deepFormat: !!(8 & ef),
+          multiPart: !!(16 & ef)
         };
-      Wr.value = 8;
-      const Zr = {};
-      let dr = !0;
-      for (; dr;) {
-        const or = lr(rr.buffer, Wr);
-        if (or) {
-          const xr = lr(rr.buffer, Wr),
-            Vr = hr(rr, Wr, xr, Fr(rr, Wr));
-          void 0 === Vr ? mr.c.Warn(`Unknown header attribute type ${xr}'.`) : Zr[or] = Vr
-        } else dr = !1
+      tf.value = 8;
+      const nf = {};
+      let Ef = !0;
+      for (; Ef;) {
+        const If = Of(ff.buffer, tf);
+        if (If) {
+          const ef = Of(ff.buffer, tf),
+            Lf = jf(ff, tf, ef, Kf(ff, tf));
+          void 0 === Lf ? bf.c.Warn(`Unknown header attribute type ${ef}'.`) : nf[If] = Lf
+        } else Ef = !1
       }
-      if (0 != (-5 & xr)) throw new Error("Unsupported file format");
+      if (0 != (-5 & ef)) throw new Error("Unsupported file format");
       return {
-        version: or,
-        spec: Vr,
-        ...Zr
-      }
-    }
-    const er = 32768,
-      Ir = 65535;
-
-    function vr(rr, Wr, or, mr, xr) {
-      for (; or < rr;) Wr = Wr << 8 | Ar(mr, xr), or += 8;
-      return {
-        l: Wr >> (or -= rr) & (1 << rr) - 1,
-        c: Wr,
-        lc: or
+        version: If,
+        spec: Lf,
+        ...nf
       }
     }
+    const hf = 32768,
+      vf = 65535;
 
-    function Mr(rr, Wr, or, mr) {
+    function Nf(ff, tf, If, bf, ef) {
+      for (; If < ff;) tf = tf << 8 | Qf(bf, ef), If += 8;
       return {
-        c: rr = rr << 8 | Ar(or, mr),
-        lc: Wr += 8
+        l: tf >> (If -= ff) & (1 << ff) - 1,
+        c: tf,
+        lc: If
       }
     }
 
-    function Jr(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr) {
-      if (rr == Wr) {
-        if (mr < 8) {
-          const rr = Mr(or, mr, xr, Vr);
-          or = rr.c, mr = rr.lc
+    function Gf(ff, tf, If, bf) {
+      return {
+        c: ff = ff << 8 | Qf(If, bf),
+        lc: tf += 8
+      }
+    }
+
+    function Zf(ff, tf, If, bf, ef, Lf, nf, Ef, af) {
+      if (ff == tf) {
+        if (bf < 8) {
+          const ff = Gf(If, bf, ef, Lf);
+          If = ff.c, bf = ff.lc
         }
-        let rr = or >> (mr -= 8);
-        if (rr = new Uint8Array([rr])[0], dr.value + rr > Rr) return null;
-        const Wr = Zr[dr.value - 1];
-        for (; rr-- > 0;) Zr[dr.value++] = Wr
+        let ff = If >> (bf -= 8);
+        if (ff = new Uint8Array([ff])[0], Ef.value + ff > af) return null;
+        const tf = nf[Ef.value - 1];
+        for (; ff-- > 0;) nf[Ef.value++] = tf
       } else {
-        if (!(dr.value < Rr)) return null;
-        Zr[dr.value++] = rr
+        if (!(Ef.value < af)) return null;
+        nf[Ef.value++] = ff
       }
       return {
-        c: or,
-        lc: mr
+        c: If,
+        lc: bf
       }
     }
-    const qr = new Array(59);
+    const xf = new Array(59);
 
-    function Hr(rr, Wr, or, mr, xr, Vr) {
-      const Zr = Wr;
-      let dr = 0,
-        Rr = 0;
-      for (; mr <= xr; mr++) {
-        if (Zr.value - Wr.value > or) return;
-        let gr = vr(6, dr, Rr, rr, Zr);
-        const Xr = gr.l;
-        if (dr = gr.c, Rr = gr.lc, Vr[mr] = Xr, Xr == Dr) {
-          if (Zr.value - Wr.value > or) throw new Error("Error in HufUnpackEncTable");
-          gr = vr(8, dr, Rr, rr, Zr);
-          let Xr = gr.l + pr;
-          if (dr = gr.c, Rr = gr.lc, mr + Xr > xr + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Xr--;) Vr[mr++] = 0;
-          mr--
-        } else if (Xr >= zr) {
-          let rr = Xr - zr + 2;
-          if (mr + rr > xr + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; rr--;) Vr[mr++] = 0;
-          mr--
+    function Mf(ff, tf, If, bf, ef, Lf) {
+      const nf = tf;
+      let Ef = 0,
+        af = 0;
+      for (; bf <= ef; bf++) {
+        if (nf.value - tf.value > If) return;
+        let df = Nf(6, Ef, af, ff, nf);
+        const sf = df.l;
+        if (Ef = df.c, af = df.lc, Lf[bf] = sf, sf == Uf) {
+          if (nf.value - tf.value > If) throw new Error("Error in HufUnpackEncTable");
+          df = Nf(8, Ef, af, ff, nf);
+          let sf = df.l + Jf;
+          if (Ef = df.c, af = df.lc, bf + sf > ef + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; sf--;) Lf[bf++] = 0;
+          bf--
+        } else if (sf >= wf) {
+          let ff = sf - wf + 2;
+          if (bf + ff > ef + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; ff--;) Lf[bf++] = 0;
+          bf--
         }
-      }! function(rr) {
-        for (let or = 0; or <= 58; ++or) qr[or] = 0;
-        for (let or = 0; or < Br; ++or) qr[rr[or]] += 1;
-        let Wr = 0;
-        for (let or = 58; or > 0; --or) {
-          const rr = Wr + qr[or] >> 1;
-          qr[or] = Wr, Wr = rr
+      }! function(ff) {
+        for (let If = 0; If <= 58; ++If) xf[If] = 0;
+        for (let If = 0; If < Xf; ++If) xf[ff[If]] += 1;
+        let tf = 0;
+        for (let If = 58; If > 0; --If) {
+          const ff = tf + xf[If] >> 1;
+          xf[If] = tf, tf = ff
         }
-        for (let or = 0; or < Br; ++or) {
-          const Wr = rr[or];
-          Wr > 0 && (rr[or] = Wr | qr[Wr]++ << 6)
+        for (let If = 0; If < Xf; ++If) {
+          const tf = ff[If];
+          tf > 0 && (ff[If] = tf | xf[tf]++ << 6)
         }
-      }(Vr)
+      }(Lf)
     }
 
-    function ur(rr) {
-      return 63 & rr
+    function Wf(ff) {
+      return 63 & ff
     }
 
-    function Tr(rr) {
-      return rr >> 6
+    function qf(ff) {
+      return ff >> 6
     }
 
-    function Yr(rr, Wr, or, mr, xr, Vr) {
-      const Zr = or.value,
-        dr = Fr(Wr, or),
-        Rr = Fr(Wr, or);
-      or.value += 4;
-      const gr = Fr(Wr, or);
-      if (or.value += 4, dr < 0 || dr >= Br || Rr < 0 || Rr >= Br) throw new Error("Wrong HUF_ENCSIZE");
-      const Xr = new Array(Br),
-        nr = new Array(Nr);
-      ! function(rr) {
-        for (let Wr = 0; Wr < Nr; Wr++) rr[Wr] = {}, rr[Wr].len = 0, rr[Wr].lit = 0, rr[Wr].p = null
-      }(nr);
-      if (Hr(rr, or, mr - (or.value - Zr), dr, Rr, Xr), gr > 8 * (mr - (or.value - Zr))) throw new Error("Wrong hufUncompress");
-      ! function(rr, Wr, or, mr) {
-        for (; Wr <= or; Wr++) {
-          const or = Tr(rr[Wr]),
-            xr = ur(rr[Wr]);
-          if (or >> xr) throw new Error("Invalid table entry");
-          if (xr > Er) {
-            const rr = mr[or >> xr - Er];
-            if (rr.len) throw new Error("Invalid table entry");
-            if (rr.lit++, rr.p) {
-              const Wr = rr.p;
-              rr.p = new Array(rr.lit);
-              for (let or = 0; or < rr.lit - 1; ++or) rr.p[or] = Wr[or]
-            } else rr.p = new Array(1);
-            rr.p[rr.lit - 1] = Wr
-          } else if (xr) {
-            let rr = 0;
-            for (let Vr = 1 << Er - xr; Vr > 0; Vr--) {
-              const Vr = mr[(or << Er - xr) + rr];
-              if (Vr.len || Vr.p) throw new Error("Invalid table entry");
-              Vr.len = xr, Vr.lit = Wr, rr++
+    function gf(ff, tf, If, bf, ef, Lf) {
+      const nf = If.value,
+        Ef = Kf(tf, If),
+        af = Kf(tf, If);
+      If.value += 4;
+      const df = Kf(tf, If);
+      if (If.value += 4, Ef < 0 || Ef >= Xf || af < 0 || af >= Xf) throw new Error("Wrong HUF_ENCSIZE");
+      const sf = new Array(Xf),
+        Df = new Array(of);
+      ! function(ff) {
+        for (let tf = 0; tf < of; tf++) ff[tf] = {}, ff[tf].len = 0, ff[tf].lit = 0, ff[tf].p = null
+      }(Df);
+      if (Mf(ff, If, bf - (If.value - nf), Ef, af, sf), df > 8 * (bf - (If.value - nf))) throw new Error("Wrong hufUncompress");
+      ! function(ff, tf, If, bf) {
+        for (; tf <= If; tf++) {
+          const If = qf(ff[tf]),
+            ef = Wf(ff[tf]);
+          if (If >> ef) throw new Error("Invalid table entry");
+          if (ef > uf) {
+            const ff = bf[If >> ef - uf];
+            if (ff.len) throw new Error("Invalid table entry");
+            if (ff.lit++, ff.p) {
+              const tf = ff.p;
+              ff.p = new Array(ff.lit);
+              for (let If = 0; If < ff.lit - 1; ++If) ff.p[If] = tf[If]
+            } else ff.p = new Array(1);
+            ff.p[ff.lit - 1] = tf
+          } else if (ef) {
+            let ff = 0;
+            for (let Lf = 1 << uf - ef; Lf > 0; Lf--) {
+              const Lf = bf[(If << uf - ef) + ff];
+              if (Lf.len || Lf.p) throw new Error("Invalid table entry");
+              Lf.len = ef, Lf.lit = tf, ff++
             }
           }
         }
-      }(Xr, dr, Rr, nr),
-      function(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr) {
-        let gr = 0,
-          Xr = 0;
-        const nr = Zr,
-          Sr = Math.trunc(mr.value + (xr + 7) / 8);
-        for (; mr.value < Sr;) {
-          let xr = Mr(gr, Xr, or, mr);
-          for (gr = xr.c, Xr = xr.lc; Xr >= Er;) {
-            const Zr = Wr[gr >> Xr - Er & Ur];
-            if (Zr.len) {
-              Xr -= Zr.len;
-              const rr = Jr(Zr.lit, Vr, gr, Xr, or, mr, dr, Rr, nr);
-              rr && (gr = rr.c, Xr = rr.lc)
+      }(sf, Ef, af, Df),
+      function(ff, tf, If, bf, ef, Lf, nf, Ef, af) {
+        let df = 0,
+          sf = 0;
+        const Df = nf,
+          zf = Math.trunc(bf.value + (ef + 7) / 8);
+        for (; bf.value < zf;) {
+          let ef = Gf(df, sf, If, bf);
+          for (df = ef.c, sf = ef.lc; sf >= uf;) {
+            const nf = tf[df >> sf - uf & Cf];
+            if (nf.len) {
+              sf -= nf.len;
+              const ff = Zf(nf.lit, Lf, df, sf, If, bf, Ef, af, Df);
+              ff && (df = ff.c, sf = ff.lc)
             } else {
-              if (!Zr.p) throw new Error("hufDecode issues");
-              let Wr;
-              for (Wr = 0; Wr < Zr.lit; Wr++) {
-                const Er = ur(rr[Zr.p[Wr]]);
-                for (; Xr < Er && mr.value < Sr;) xr = Mr(gr, Xr, or, mr), gr = xr.c, Xr = xr.lc;
-                if (Xr >= Er && Tr(rr[Zr.p[Wr]]) == (gr >> Xr - Er & (1 << Er) - 1)) {
-                  Xr -= Er;
-                  const rr = Jr(Zr.p[Wr], Vr, gr, Xr, or, mr, dr, Rr, nr);
-                  rr && (gr = rr.c, Xr = rr.lc);
+              if (!nf.p) throw new Error("hufDecode issues");
+              let tf;
+              for (tf = 0; tf < nf.lit; tf++) {
+                const uf = Wf(ff[nf.p[tf]]);
+                for (; sf < uf && bf.value < zf;) ef = Gf(df, sf, If, bf), df = ef.c, sf = ef.lc;
+                if (sf >= uf && qf(ff[nf.p[tf]]) == (df >> sf - uf & (1 << uf) - 1)) {
+                  sf -= uf;
+                  const ff = Zf(nf.p[tf], Lf, df, sf, If, bf, Ef, af, Df);
+                  ff && (df = ff.c, sf = ff.lc);
                   break
                 }
               }
-              if (Wr == Zr.lit) throw new Error("HufDecode issues")
+              if (tf == nf.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const Br = 8 - xr & 7;
-        for (gr >>= Br, Xr -= Br; Xr > 0;) {
-          const rr = Wr[gr << Er - Xr & Ur];
-          if (!rr.len) throw new Error("HufDecode issues");
+        const Xf = 8 - ef & 7;
+        for (df >>= Xf, sf -= Xf; sf > 0;) {
+          const ff = tf[df << uf - sf & Cf];
+          if (!ff.len) throw new Error("HufDecode issues");
           {
-            Xr -= rr.len;
-            const Wr = Jr(rr.lit, Vr, gr, Xr, or, mr, dr, Rr, nr);
-            Wr && (gr = Wr.c, Xr = Wr.lc)
+            sf -= ff.len;
+            const tf = Zf(ff.lit, Lf, df, sf, If, bf, Ef, af, Df);
+            tf && (df = tf.c, sf = tf.lc)
           }
         }
-      }(Xr, nr, rr, or, gr, Rr, Vr, xr, {
+      }(sf, Df, ff, If, df, af, Lf, ef, {
         value: 0
       })
     }
 
-    function sr(rr) {
-      return 65535 & rr
+    function pf(ff) {
+      return 65535 & ff
     }
 
-    function yr(rr) {
-      const Wr = sr(rr);
-      return Wr > 32767 ? Wr - 65536 : Wr
+    function Ff(ff) {
+      const tf = pf(ff);
+      return tf > 32767 ? tf - 65536 : tf
     }
 
-    function ir(rr, Wr) {
-      const or = yr(rr),
-        mr = yr(Wr),
-        xr = or + (1 & mr) + (mr >> 1);
+    function Hf(ff, tf) {
+      const If = Ff(ff),
+        bf = Ff(tf),
+        ef = If + (1 & bf) + (bf >> 1);
       return {
-        a: xr,
-        b: xr - mr
+        a: ef,
+        b: ef - bf
       }
     }
 
-    function Pr(rr, Wr) {
-      const or = sr(rr),
-        mr = sr(Wr),
-        xr = or - (mr >> 1) & Ir;
+    function ft(ff, tf) {
+      const If = pf(ff),
+        bf = pf(tf),
+        ef = If - (bf >> 1) & vf;
       return {
-        a: mr + xr - er & Ir,
-        b: xr
+        a: bf + ef - hf & vf,
+        b: ef
       }
     }
 
-    function jr(rr, Wr, or, mr, xr, Vr, Zr) {
-      const dr = Zr < 16384,
-        Rr = or > xr ? xr : or;
-      let gr, Xr, nr = 1;
-      for (; nr <= Rr;) nr <<= 1;
-      for (nr >>= 1, gr = nr, nr >>= 1; nr >= 1;) {
-        Xr = 0;
-        const Zr = Xr + Vr * (xr - gr),
-          Rr = Vr * nr,
-          Sr = Vr * gr,
-          Er = mr * nr,
-          Br = mr * gr;
-        let Nr, Ur, zr, Dr;
-        for (; Xr <= Zr; Xr += Sr) {
-          let xr = Xr;
-          const Vr = Xr + mr * (or - gr);
-          for (; xr <= Vr; xr += Br) {
-            const or = xr + Er,
-              mr = xr + Rr,
-              Vr = mr + Er;
-            if (dr) {
-              let Zr = ir(rr[xr + Wr], rr[mr + Wr]);
-              Nr = Zr.a, zr = Zr.b, Zr = ir(rr[or + Wr], rr[Vr + Wr]), Ur = Zr.a, Dr = Zr.b, Zr = ir(Nr, Ur), rr[xr + Wr] = Zr.a, rr[or + Wr] = Zr.b, Zr = ir(zr, Dr), rr[mr + Wr] = Zr.a, rr[Vr + Wr] = Zr.b
+    function tt(ff, tf, If, bf, ef, Lf, nf) {
+      const Ef = nf < 16384,
+        af = If > ef ? ef : If;
+      let df, sf, Df = 1;
+      for (; Df <= af;) Df <<= 1;
+      for (Df >>= 1, df = Df, Df >>= 1; Df >= 1;) {
+        sf = 0;
+        const nf = sf + Lf * (ef - df),
+          af = Lf * Df,
+          zf = Lf * df,
+          uf = bf * Df,
+          Xf = bf * df;
+        let of, Cf, wf, Uf;
+        for (; sf <= nf; sf += zf) {
+          let ef = sf;
+          const Lf = sf + bf * (If - df);
+          for (; ef <= Lf; ef += Xf) {
+            const If = ef + uf,
+              bf = ef + af,
+              Lf = bf + uf;
+            if (Ef) {
+              let nf = Hf(ff[ef + tf], ff[bf + tf]);
+              of = nf.a, wf = nf.b, nf = Hf(ff[If + tf], ff[Lf + tf]), Cf = nf.a, Uf = nf.b, nf = Hf(of, Cf), ff[ef + tf] = nf.a, ff[If + tf] = nf.b, nf = Hf(wf, Uf), ff[bf + tf] = nf.a, ff[Lf + tf] = nf.b
             } else {
-              let Zr = Pr(rr[xr + Wr], rr[mr + Wr]);
-              Nr = Zr.a, zr = Zr.b, Zr = Pr(rr[or + Wr], rr[Vr + Wr]), Ur = Zr.a, Dr = Zr.b, Zr = Pr(Nr, Ur), rr[xr + Wr] = Zr.a, rr[or + Wr] = Zr.b, Zr = Pr(zr, Dr), rr[mr + Wr] = Zr.a, rr[Vr + Wr] = Zr.b
+              let nf = ft(ff[ef + tf], ff[bf + tf]);
+              of = nf.a, wf = nf.b, nf = ft(ff[If + tf], ff[Lf + tf]), Cf = nf.a, Uf = nf.b, nf = ft(of, Cf), ff[ef + tf] = nf.a, ff[If + tf] = nf.b, nf = ft(wf, Uf), ff[bf + tf] = nf.a, ff[Lf + tf] = nf.b
             }
           }
-          if (or & nr) {
-            const or = xr + Rr;
-            let mr;
-            mr = dr ? ir(rr[xr + Wr], rr[or + Wr]) : Pr(rr[xr + Wr], rr[or + Wr]), Nr = mr.a, rr[or + Wr] = mr.b, rr[xr + Wr] = Nr
+          if (If & Df) {
+            const If = ef + af;
+            let bf;
+            bf = Ef ? Hf(ff[ef + tf], ff[If + tf]) : ft(ff[ef + tf], ff[If + tf]), of = bf.a, ff[If + tf] = bf.b, ff[ef + tf] = of
           }
         }
-        if (xr & nr) {
-          let xr = Xr;
-          const Vr = Xr + mr * (or - gr);
-          for (; xr <= Vr; xr += Br) {
-            const or = xr + Er;
-            let mr;
-            mr = dr ? ir(rr[xr + Wr], rr[or + Wr]) : Pr(rr[xr + Wr], rr[or + Wr]), Nr = mr.a, rr[or + Wr] = mr.b, rr[xr + Wr] = Nr
+        if (ef & Df) {
+          let ef = sf;
+          const Lf = sf + bf * (If - df);
+          for (; ef <= Lf; ef += Xf) {
+            const If = ef + uf;
+            let bf;
+            bf = Ef ? Hf(ff[ef + tf], ff[If + tf]) : ft(ff[ef + tf], ff[If + tf]), of = bf.a, ff[If + tf] = bf.b, ff[ef + tf] = of
           }
         }
-        gr = nr, nr >>= 1
+        df = Df, Df >>= 1
       }
-      return Xr
+      return sf
     }
 
-    function rW(rr) {
-      return new DataView(rr.array.buffer, rr.offset.value, rr.size)
+    function It(ff) {
+      return new DataView(ff.array.buffer, ff.offset.value, ff.size)
     }
 
-    function WW(rr) {
-      const Wr = rr.viewer.buffer.slice(rr.offset.value, rr.offset.value + rr.size),
-        or = new Uint8Array(function(rr) {
-          let Wr = rr.byteLength;
-          const or = [];
-          let mr = 0;
-          const xr = new DataView(rr);
-          for (; Wr > 0;) {
-            const rr = xr.getInt8(mr++);
-            if (rr < 0) {
-              const Vr = -rr;
-              Wr -= Vr + 1;
-              for (let rr = 0; rr < Vr; rr++) or.push(xr.getUint8(mr++))
+    function bt(ff) {
+      const tf = ff.viewer.buffer.slice(ff.offset.value, ff.offset.value + ff.size),
+        If = new Uint8Array(function(ff) {
+          let tf = ff.byteLength;
+          const If = [];
+          let bf = 0;
+          const ef = new DataView(ff);
+          for (; tf > 0;) {
+            const ff = ef.getInt8(bf++);
+            if (ff < 0) {
+              const Lf = -ff;
+              tf -= Lf + 1;
+              for (let ff = 0; ff < Lf; ff++) If.push(ef.getUint8(bf++))
             } else {
-              const Vr = rr;
-              Wr -= 2;
-              const Zr = xr.getUint8(mr++);
-              for (let rr = 0; rr < Vr + 1; rr++) or.push(Zr)
+              const Lf = ff;
+              tf -= 2;
+              const nf = ef.getUint8(bf++);
+              for (let ff = 0; ff < Lf + 1; ff++) If.push(nf)
             }
           }
-          return or
-        }(Wr)),
-        mr = new Uint8Array(or.length);
-      return cr(or), br(or, mr), new DataView(mr.buffer)
+          return If
+        }(tf)),
+        bf = new Uint8Array(If.length);
+      return Rf(If), Pf(If, bf), new DataView(bf.buffer)
     }
 
-    function oW(rr) {
-      const Wr = rr.array.slice(rr.offset.value, rr.offset.value + rr.size),
-        or = fflate.unzlibSync(Wr),
-        mr = new Uint8Array(or.length);
-      return cr(or), br(or, mr), new DataView(mr.buffer)
+    function et(ff) {
+      const tf = ff.array.slice(ff.offset.value, ff.offset.value + ff.size),
+        If = fflate.unzlibSync(tf),
+        bf = new Uint8Array(If.length);
+      return Rf(If), Pf(If, bf), new DataView(bf.buffer)
     }
 
-    function mW(rr) {
-      const Wr = rr.array.slice(rr.offset.value, rr.offset.value + rr.size),
-        or = fflate.unzlibSync(Wr),
-        mr = rr.lines * rr.channels * rr.width,
-        xr = 1 == rr.type ? new Uint16Array(mr) : new Uint32Array(mr);
-      let Vr = 0,
-        Zr = 0;
-      const dr = new Array(4);
-      for (let Rr = 0; Rr < rr.lines; Rr++)
-        for (let Wr = 0; Wr < rr.channels; Wr++) {
-          let Wr = 0;
-          switch (rr.type) {
+    function Lt(ff) {
+      const tf = ff.array.slice(ff.offset.value, ff.offset.value + ff.size),
+        If = fflate.unzlibSync(tf),
+        bf = ff.lines * ff.channels * ff.width,
+        ef = 1 == ff.type ? new Uint16Array(bf) : new Uint32Array(bf);
+      let Lf = 0,
+        nf = 0;
+      const Ef = new Array(4);
+      for (let af = 0; af < ff.lines; af++)
+        for (let tf = 0; tf < ff.channels; tf++) {
+          let tf = 0;
+          switch (ff.type) {
             case 1:
-              dr[0] = Vr, dr[1] = dr[0] + rr.width, Vr = dr[1] + rr.width;
-              for (let mr = 0; mr < rr.width; ++mr) {
-                Wr += or[dr[0]++] << 8 | or[dr[1]++], xr[Zr] = Wr, Zr++
+              Ef[0] = Lf, Ef[1] = Ef[0] + ff.width, Lf = Ef[1] + ff.width;
+              for (let bf = 0; bf < ff.width; ++bf) {
+                tf += If[Ef[0]++] << 8 | If[Ef[1]++], ef[nf] = tf, nf++
               }
               break;
             case 2:
-              dr[0] = Vr, dr[1] = dr[0] + rr.width, dr[2] = dr[1] + rr.width, Vr = dr[2] + rr.width;
-              for (let mr = 0; mr < rr.width; ++mr) {
-                Wr += or[dr[0]++] << 24 | or[dr[1]++] << 16 | or[dr[2]++] << 8, xr[Zr] = Wr, Zr++
+              Ef[0] = Lf, Ef[1] = Ef[0] + ff.width, Ef[2] = Ef[1] + ff.width, Lf = Ef[2] + ff.width;
+              for (let bf = 0; bf < ff.width; ++bf) {
+                tf += If[Ef[0]++] << 24 | If[Ef[1]++] << 16 | If[Ef[2]++] << 8, ef[nf] = tf, nf++
               }
           }
         }
-      return new DataView(xr.buffer)
+      return new DataView(ef.buffer)
     }
 
-    function xW(rr) {
-      const Wr = rr.viewer,
-        or = {
-          value: rr.offset.value
+    function nt(ff) {
+      const tf = ff.viewer,
+        If = {
+          value: ff.offset.value
         },
-        mr = new Uint16Array(rr.width * rr.scanlineBlockSize * (rr.channels * rr.type)),
-        xr = new Uint8Array(Sr);
-      let Vr = 0;
-      const Zr = new Array(rr.channels);
-      for (let gr = 0; gr < rr.channels; gr++) Zr[gr] = {}, Zr[gr].start = Vr, Zr[gr].end = Zr[gr].start, Zr[gr].nx = rr.width, Zr[gr].ny = rr.lines, Zr[gr].size = rr.type, Vr += Zr[gr].nx * Zr[gr].ny * Zr[gr].size;
-      const dr = Cr(Wr, or),
-        Rr = Cr(Wr, or);
-      if (Rr >= Sr) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (dr <= Rr)
-        for (let gr = 0; gr < Rr - dr + 1; gr++) xr[gr + dr] = ar(Wr, or);
-      const Xr = new Uint16Array(nr),
-        Er = function(rr, Wr) {
-          let or = 0;
-          for (let xr = 0; xr < nr; ++xr)(0 == xr || rr[xr >> 3] & 1 << (7 & xr)) && (Wr[or++] = xr);
-          const mr = or - 1;
-          for (; or < nr;) Wr[or++] = 0;
-          return mr
-        }(xr, Xr),
-        Br = Fr(Wr, or);
-      Yr(rr.array, Wr, or, Br, mr, Vr);
-      for (let gr = 0; gr < rr.channels; ++gr) {
-        const rr = Zr[gr];
-        for (let Wr = 0; Wr < Zr[gr].size; ++Wr) jr(mr, rr.start + Wr, rr.nx, rr.size, rr.ny, rr.nx * rr.size, Er)
-      }! function(rr, Wr, or) {
-        for (let mr = 0; mr < or; ++mr) Wr[mr] = rr[Wr[mr]]
-      }(Xr, mr, Vr);
-      let Nr = 0;
-      const Ur = new Uint8Array(mr.buffer.byteLength);
-      for (let nr = 0; nr < rr.lines; nr++)
-        for (let Wr = 0; Wr < rr.channels; Wr++) {
-          const rr = Zr[Wr],
-            or = rr.nx * rr.size,
-            xr = new Uint8Array(mr.buffer, rr.end * gr, or * gr);
-          Ur.set(xr, Nr), Nr += or * gr, rr.end += or
+        bf = new Uint16Array(ff.width * ff.scanlineBlockSize * (ff.channels * ff.type)),
+        ef = new Uint8Array(zf);
+      let Lf = 0;
+      const nf = new Array(ff.channels);
+      for (let df = 0; df < ff.channels; df++) nf[df] = {}, nf[df].start = Lf, nf[df].end = nf[df].start, nf[df].nx = ff.width, nf[df].ny = ff.lines, nf[df].size = ff.type, Lf += nf[df].nx * nf[df].ny * nf[df].size;
+      const Ef = Bf(tf, If),
+        af = Bf(tf, If);
+      if (af >= zf) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (Ef <= af)
+        for (let df = 0; df < af - Ef + 1; df++) ef[df + Ef] = lf(tf, If);
+      const sf = new Uint16Array(Df),
+        uf = function(ff, tf) {
+          let If = 0;
+          for (let ef = 0; ef < Df; ++ef)(0 == ef || ff[ef >> 3] & 1 << (7 & ef)) && (tf[If++] = ef);
+          const bf = If - 1;
+          for (; If < Df;) tf[If++] = 0;
+          return bf
+        }(ef, sf),
+        Xf = Kf(tf, If);
+      gf(ff.array, tf, If, Xf, bf, Lf);
+      for (let df = 0; df < ff.channels; ++df) {
+        const ff = nf[df];
+        for (let tf = 0; tf < nf[df].size; ++tf) tt(bf, ff.start + tf, ff.nx, ff.size, ff.ny, ff.nx * ff.size, uf)
+      }! function(ff, tf, If) {
+        for (let bf = 0; bf < If; ++bf) tf[bf] = ff[tf[bf]]
+      }(sf, bf, Lf);
+      let of = 0;
+      const Cf = new Uint8Array(bf.buffer.byteLength);
+      for (let Df = 0; Df < ff.lines; Df++)
+        for (let tf = 0; tf < ff.channels; tf++) {
+          const ff = nf[tf],
+            If = ff.nx * ff.size,
+            ef = new Uint8Array(bf.buffer, ff.end * df, If * df);
+          Cf.set(ef, of), of += If * df, ff.end += If
         }
-      return new DataView(Ur.buffer)
+      return new DataView(Cf.buffer)
     }
-    var VW, ZW = or(41513);
-    ! function(rr) {
-      rr[rr.Float = 0] = "Float", rr[rr.HalfFloat = 1] = "HalfFloat"
-    }(VW || (VW = {}));
-    class dW {}
-    async function RW(rr, Wr, or, mr) {
-      const xr = {
+    var Et, dt = If(41438);
+    ! function(ff) {
+      ff[ff.Float = 0] = "Float", ff[ff.HalfFloat = 1] = "HalfFloat"
+    }(Et || (Et = {}));
+    class ct {}
+    async function st(ff, tf, If, bf) {
+      const ef = {
         size: 0,
-        viewer: Wr,
-        array: new Uint8Array(Wr.buffer),
-        offset: or,
-        width: rr.dataWindow.xMax - rr.dataWindow.xMin + 1,
-        height: rr.dataWindow.yMax - rr.dataWindow.yMin + 1,
-        channels: rr.channels.length,
+        viewer: tf,
+        array: new Uint8Array(tf.buffer),
+        offset: If,
+        width: ff.dataWindow.xMax - ff.dataWindow.xMin + 1,
+        height: ff.dataWindow.yMax - ff.dataWindow.yMin + 1,
+        channels: ff.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (rr.compression) {
-        case Kr.NO_COMPRESSION:
-          xr.lines = 1, xr.uncompress = rW;
+      switch (ff.compression) {
+        case rf.NO_COMPRESSION:
+          ef.lines = 1, ef.uncompress = It;
           break;
-        case Kr.RLE_COMPRESSION:
-          xr.lines = 1, xr.uncompress = WW;
+        case rf.RLE_COMPRESSION:
+          ef.lines = 1, ef.uncompress = bt;
           break;
-        case Kr.ZIPS_COMPRESSION:
-          xr.lines = 1, xr.uncompress = oW, await ZW.g.LoadScriptAsync(dW.FFLATEUrl);
+        case rf.ZIPS_COMPRESSION:
+          ef.lines = 1, ef.uncompress = et, await dt.d.LoadScriptAsync(ct.FFLATEUrl);
           break;
-        case Kr.ZIP_COMPRESSION:
-          xr.lines = 16, xr.uncompress = oW, await ZW.g.LoadScriptAsync(dW.FFLATEUrl);
+        case rf.ZIP_COMPRESSION:
+          ef.lines = 16, ef.uncompress = et, await dt.d.LoadScriptAsync(ct.FFLATEUrl);
           break;
-        case Kr.PIZ_COMPRESSION:
-          xr.lines = 32, xr.uncompress = xW;
+        case rf.PIZ_COMPRESSION:
+          ef.lines = 32, ef.uncompress = nt;
           break;
-        case Kr.PXR24_COMPRESSION:
-          xr.lines = 16, xr.uncompress = mW, await ZW.g.LoadScriptAsync(dW.FFLATEUrl);
+        case rf.PXR24_COMPRESSION:
+          ef.lines = 16, ef.uncompress = Lt, await dt.d.LoadScriptAsync(ct.FFLATEUrl);
           break;
         default:
-          throw new Error(Kr[rr.compression] + " is unsupported")
+          throw new Error(rf[ff.compression] + " is unsupported")
       }
-      xr.scanlineBlockSize = xr.lines;
-      const Vr = {};
-      for (const dr of rr.channels) switch (dr.name) {
+      ef.scanlineBlockSize = ef.lines;
+      const Lf = {};
+      for (const Ef of ff.channels) switch (Ef.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          Vr[dr.name] = !0, xr.type = dr.pixelType
+          Lf[Ef.name] = !0, ef.type = Ef.pixelType
       }
-      let Zr = !1;
-      if (Vr.R && Vr.G && Vr.B && Vr.A) xr.outputChannels = 4, xr.decodeChannels = {
+      let nf = !1;
+      if (Lf.R && Lf.G && Lf.B && Lf.A) ef.outputChannels = 4, ef.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (Vr.R && Vr.G && Vr.B) Zr = !0, xr.outputChannels = 4, xr.decodeChannels = {
+      else if (Lf.R && Lf.G && Lf.B) nf = !0, ef.outputChannels = 4, ef.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (Vr.R && Vr.G) xr.outputChannels = 2, xr.decodeChannels = {
+      else if (Lf.R && Lf.G) ef.outputChannels = 2, ef.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (Vr.R) xr.outputChannels = 1, xr.decodeChannels = {
+      else if (Lf.R) ef.outputChannels = 1, ef.decodeChannels = {
         R: 0
       };
       else {
-        if (!Vr.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        xr.outputChannels = 1, xr.decodeChannels = {
+        if (!Lf.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        ef.outputChannels = 1, ef.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === xr.type) switch (mr) {
-        case VW.Float:
-          xr.getter = Or, xr.inputSize = gr;
+      if (1 === ef.type) switch (bf) {
+        case Et.Float:
+          ef.getter = Sf, ef.inputSize = df;
           break;
-        case VW.HalfFloat:
-          xr.getter = Cr, xr.inputSize = gr
+        case Et.HalfFloat:
+          ef.getter = Bf, ef.inputSize = df
       } else {
-        if (2 !== xr.type) throw new Error("Unsupported pixelType " + xr.type + " for " + rr.compression);
-        switch (mr) {
-          case VW.Float:
-            xr.getter = wr, xr.inputSize = dr;
+        if (2 !== ef.type) throw new Error("Unsupported pixelType " + ef.type + " for " + ff.compression);
+        switch (bf) {
+          case Et.Float:
+            ef.getter = Af, ef.inputSize = Ef;
             break;
-          case VW.HalfFloat:
-            xr.getter = kr, xr.inputSize = dr
+          case Et.HalfFloat:
+            ef.getter = Vf, ef.inputSize = Ef
         }
       }
-      xr.blockCount = xr.height / xr.scanlineBlockSize;
-      for (let dr = 0; dr < xr.blockCount; dr++) fr(Wr, or);
-      const Rr = xr.width * xr.height * xr.outputChannels;
-      switch (mr) {
-        case VW.Float:
-          xr.byteArray = new Float32Array(Rr), xr.textureType = 1, Zr && xr.byteArray.fill(1, 0, Rr);
+      ef.blockCount = ef.height / ef.scanlineBlockSize;
+      for (let Ef = 0; Ef < ef.blockCount; Ef++) Yf(tf, If);
+      const af = ef.width * ef.height * ef.outputChannels;
+      switch (bf) {
+        case Et.Float:
+          ef.byteArray = new Float32Array(af), ef.textureType = 1, nf && ef.byteArray.fill(1, 0, af);
           break;
-        case VW.HalfFloat:
-          xr.byteArray = new Uint16Array(Rr), xr.textureType = 2, Zr && xr.byteArray.fill(15360, 0, Rr);
+        case Et.HalfFloat:
+          ef.byteArray = new Uint16Array(af), ef.textureType = 2, nf && ef.byteArray.fill(15360, 0, af);
           break;
         default:
-          throw new Error("Unsupported type: " + mr)
+          throw new Error("Unsupported type: " + bf)
       }
-      let Xr = 0;
-      for (const dr of rr.channels) void 0 !== xr.decodeChannels[dr.name] && (xr.channelLineOffsets[dr.name] = Xr * xr.width), Xr += 2 * dr.pixelType;
-      return xr.bytesPerLine = xr.width * Xr, xr.outLineWidth = xr.width * xr.outputChannels, "INCREASING_Y" === rr.lineOrder ? xr.scanOrder = rr => rr : xr.scanOrder = rr => xr.height - 1 - rr, 4 == xr.outputChannels ? (xr.format = 5, xr.linearSpace = !0) : (xr.format = 6, xr.linearSpace = !1), xr
+      let sf = 0;
+      for (const Ef of ff.channels) void 0 !== ef.decodeChannels[Ef.name] && (ef.channelLineOffsets[Ef.name] = sf * ef.width), sf += 2 * Ef.pixelType;
+      return ef.bytesPerLine = ef.width * sf, ef.outLineWidth = ef.width * ef.outputChannels, "INCREASING_Y" === ff.lineOrder ? ef.scanOrder = ff => ff : ef.scanOrder = ff => ef.height - 1 - ff, 4 == ef.outputChannels ? (ef.format = 5, ef.linearSpace = !0) : (ef.format = 6, ef.linearSpace = !1), ef
     }
 
-    function gW(rr, Wr, or, mr) {
-      const xr = {
+    function Dt(ff, tf, If, bf) {
+      const ef = {
         value: 0
       };
-      for (let Vr = 0; Vr < rr.height / rr.scanlineBlockSize; Vr++) {
-        const Zr = Qr(or, mr) - Wr.dataWindow.yMin;
-        rr.size = Fr(or, mr), rr.lines = Zr + rr.scanlineBlockSize > rr.height ? rr.height - Zr : rr.scanlineBlockSize;
-        const dr = rr.size < rr.lines * rr.bytesPerLine && rr.uncompress ? rr.uncompress(rr) : rW(rr);
-        mr.value += rr.size;
-        for (let or = 0; or < rr.scanlineBlockSize; or++) {
-          const mr = Vr * rr.scanlineBlockSize,
-            Zr = or + rr.scanOrder(mr);
-          if (Zr >= rr.height) continue;
-          const Rr = or * rr.bytesPerLine,
-            gr = (rr.height - 1 - Zr) * rr.outLineWidth;
-          for (let or = 0; or < rr.channels; or++) {
-            const mr = Wr.channels[or].name,
-              Vr = rr.channelLineOffsets[mr],
-              Zr = rr.decodeChannels[mr];
-            if (void 0 !== Zr) {
-              xr.value = Rr + Vr;
-              for (let Wr = 0; Wr < rr.width; Wr++) {
-                const or = gr + Wr * rr.outputChannels + Zr;
-                rr.byteArray && (rr.byteArray[or] = rr.getter(dr, xr))
+      for (let Lf = 0; Lf < ff.height / ff.scanlineBlockSize; Lf++) {
+        const nf = kf(If, bf) - tf.dataWindow.yMin;
+        ff.size = Kf(If, bf), ff.lines = nf + ff.scanlineBlockSize > ff.height ? ff.height - nf : ff.scanlineBlockSize;
+        const Ef = ff.size < ff.lines * ff.bytesPerLine && ff.uncompress ? ff.uncompress(ff) : It(ff);
+        bf.value += ff.size;
+        for (let If = 0; If < ff.scanlineBlockSize; If++) {
+          const bf = Lf * ff.scanlineBlockSize,
+            nf = If + ff.scanOrder(bf);
+          if (nf >= ff.height) continue;
+          const af = If * ff.bytesPerLine,
+            df = (ff.height - 1 - nf) * ff.outLineWidth;
+          for (let If = 0; If < ff.channels; If++) {
+            const bf = tf.channels[If].name,
+              Lf = ff.channelLineOffsets[bf],
+              nf = ff.decodeChannels[bf];
+            if (void 0 !== nf) {
+              ef.value = af + Lf;
+              for (let tf = 0; tf < ff.width; tf++) {
+                const If = df + tf * ff.outputChannels + nf;
+                ff.byteArray && (ff.byteArray[If] = ff.getter(Ef, ef))
               }
             }
           }
         }
       }
     }
-    dW.DefaultOutputType = VW.HalfFloat, dW.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class XW {
+    ct.DefaultOutputType = Et.HalfFloat, ct.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class zt {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(rr, Wr, or, mr, xr) {
+      loadCubeData(ff, tf, If, bf, ef) {
         throw ".exr not supported in Cube."
       }
-      loadData(rr, Wr, or) {
-        const xr = new DataView(rr.buffer),
-          Vr = {
+      loadData(ff, tf, If) {
+        const ef = new DataView(ff.buffer),
+          Lf = {
             value: 0
           },
-          Zr = tr(xr, Vr);
-        RW(Zr, xr, Vr, dW.DefaultOutputType).then((rr => {
-          gW(rr, Zr, xr, Vr);
-          const mr = Zr.dataWindow.xMax - Zr.dataWindow.xMin + 1,
-            dr = Zr.dataWindow.yMax - Zr.dataWindow.yMin + 1;
-          or(mr, dr, Wr.generateMipMaps, !1, (() => {
-            const or = Wr.pD();
-            Wr.format = Zr.format, Wr.type = rr.textureType, Wr.invertY = !1, Wr._gammaSpace = !Zr.linearSpace, rr.byteArray && or._uploadDataToTextureDirectly(Wr, rr.byteArray, 0, 0, void 0, !0)
+          nf = mf(ef, Lf);
+        st(nf, ef, Lf, ct.DefaultOutputType).then((ff => {
+          Dt(ff, nf, ef, Lf);
+          const bf = nf.dataWindow.xMax - nf.dataWindow.xMin + 1,
+            Ef = nf.dataWindow.yMax - nf.dataWindow.yMin + 1;
+          If(bf, Ef, tf.generateMipMaps, !1, (() => {
+            const If = tf.mC();
+            tf.format = nf.format, tf.type = ff.textureType, tf.invertY = !1, tf._gammaSpace = !nf.linearSpace, ff.byteArray && If._uploadDataToTextureDirectly(tf, ff.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((rr => {
-          mr.c.Error("Failed to load EXR texture: ", rr)
+        })).catch((ff => {
+          bf.c.Error("Failed to load EXR texture: ", ff)
         }))
       }
     }
-    async function nW(rr) {
-      const Wr = new DataView(rr),
-        or = {
+    async function ut(ff) {
+      const tf = new DataView(ff),
+        If = {
           value: 0
         },
-        xr = tr(Wr, or);
+        ef = mf(tf, If);
       try {
-        const rr = await RW(xr, Wr, or, VW.Float);
-        return gW(rr, xr, Wr, or), rr.byteArray ? {
-          width: xr.dataWindow.xMax - xr.dataWindow.xMin + 1,
-          height: xr.dataWindow.yMax - xr.dataWindow.yMin + 1,
-          data: new Float32Array(rr.byteArray)
-        } : (mr.c.Error("Failed to decode EXR data: No byte array available."), {
+        const ff = await st(ef, tf, If, Et.Float);
+        return Dt(ff, ef, tf, If), ff.byteArray ? {
+          width: ef.dataWindow.xMax - ef.dataWindow.xMin + 1,
+          height: ef.dataWindow.yMax - ef.dataWindow.yMin + 1,
+          data: new Float32Array(ff.byteArray)
+        } : (bf.c.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (Vr) {
-        mr.c.Error("Failed to load EXR data: ", Vr)
+      } catch (Lf) {
+        bf.c.Error("Failed to load EXR data: ", Lf)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,76 +1,44 @@
 export const id = 197;
 export const ids = [197];
 export const modules = {
-  43462: (rr, Wr, or) => {
-    var mr = {
-      "./cape_cow_cream.png": 30550,
-      "./cape_cow_normal.png": 30557,
-      "./cape_creator_level1.png": 30560,
-      "./cape_creator_level2.png": 30564,
-      "./cape_creator_level3.png": 30569,
-      "./cape_gift.png": 30576,
-      "./cape_none.png": 30580,
-      "./cape_pig.png": 30585,
-      "./cape_sheep.png": 30587,
-      "./cape_super.png": 30594,
-      "./cape_super_inverted.png": 30596,
-      "./cape_youtuber.png": 30604
-    };
-
-    function xr(rr) {
-      var Wr = Vr(rr);
-      return or(Wr)
+  43475: (ff, tf, If) => {
+    function bf(ff) {
+      return void 0 === ff ? void 0 : [ff[0], ff[1], ff[2]]
     }
 
-    function Vr(rr) {
-      if (!or.o(mr, rr)) {
-        var Wr = new Error("Cannot find module '" + rr + "'");
-        throw Wr.code = "MODULE_NOT_FOUND", Wr
-      }
-      return mr[rr]
-    }
-    xr.keys = function() {
-      return Object.keys(mr)
-    }, xr.resolve = Vr, rr.exports = xr, xr.id = 43462
-  },
-  43450: (rr, Wr, or) => {
-    function mr(rr) {
-      return void 0 === rr ? void 0 : [rr[0], rr[1], rr[2]]
-    }
-
-    function xr(rr) {
-      const Wr = rr.particles;
+    function ef(ff) {
+      const tf = ff.particles;
       return {
         opts: {
-          texture: Wr.texture,
-          capacity: Wr.capacity,
-          minLifeTime: Wr.minLifeTime,
-          maxLifeTime: Wr.maxLifeTime,
-          minSize: Wr.minSize,
-          maxSize: Wr.maxSize,
-          minEmitPower: Wr.minEmitPower,
-          maxEmitPower: Wr.maxEmitPower,
-          emitRate: Wr.emitRate,
-          gravity: mr(Wr.gravity),
-          dir1: mr(Wr.dir1),
-          dir2: mr(Wr.dir2),
-          colorGradients: Wr.colorGradients,
-          blendMode: Wr.blendMode
+          texture: tf.texture,
+          capacity: tf.capacity,
+          minLifeTime: tf.minLifeTime,
+          maxLifeTime: tf.maxLifeTime,
+          minSize: tf.minSize,
+          maxSize: tf.maxSize,
+          minEmitPower: tf.minEmitPower,
+          maxEmitPower: tf.maxEmitPower,
+          emitRate: tf.emitRate,
+          gravity: bf(tf.gravity),
+          dir1: bf(tf.dir1),
+          dir2: bf(tf.dir2),
+          colorGradients: tf.colorGradients,
+          blendMode: tf.blendMode
         },
-        half: [Wr.width / 2, Wr.height / 2, Wr.depth / 2]
+        half: [tf.width / 2, tf.height / 2, tf.depth / 2]
       }
     }
-    or.d(Wr, {
-      c: () => xr
+    If.d(tf, {
+      e: () => ef
     })
   },
-  43442: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr,
-      e: () => mr
+  43472: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => ef,
+      h: () => bf
     });
-    const mr = 130,
-      xr = {
+    const bf = 130,
+      ef = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -225,17 +193,17 @@ export const modules = {
         }
       }
   },
-  43437: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      h: () => Xr,
-      k: () => gr,
-      l: () => Sr
+  43465: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => af,
+      e: () => sf,
+      g: () => df,
+      h: () => zf
     });
-    var mr = or(128),
-      xr = or(2950),
-      Vr = or(43442);
-    const Zr = {
+    var bf = If(125),
+      ef = If(3019),
+      Lf = If(43472);
+    const nf = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -359,714 +327,794 @@ export const modules = {
           head_21_4: 131
         }
       },
-      dr = ["hat", "head"];
-    class Rr {
+      Ef = ["hat", "head"];
+    class af {
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = rr, this.pose = {
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ff, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.nU = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.uo = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(rr) {
-        var Wr;
+      step(ff) {
+        var tf;
         const {
-          feet: or,
-          heading: mr,
-          tuning: xr
-        } = rr, Vr = Math.min(Math.max(rr.dt, 0), .1), {
-          pose: Zr,
-          nU: dr,
-          target: Rr
+          feet: If,
+          heading: bf,
+          tuning: ef
+        } = ff, Lf = Math.min(Math.max(ff.dt, 0), .1), {
+          pose: nf,
+          uo: Ef,
+          target: af
         } = this;
-        if (this.started && Vr > 0) {
-          const rr = Math.hypot(or[0] - this.lastFeet[0], or[1] - this.lastFeet[1], or[2] - this.lastFeet[2]);
-          this.speed += (rr / Vr - this.speed) * Math.min(Vr / .15, 1)
+        if (this.started && Lf > 0) {
+          const ff = Math.hypot(If[0] - this.lastFeet[0], If[1] - this.lastFeet[1], If[2] - this.lastFeet[2]);
+          this.speed += (ff / Lf - this.speed) * Math.min(Lf / .15, 1)
         }
-        this.lastFeet[0] = or[0], this.lastFeet[1] = or[1], this.lastFeet[2] = or[2];
-        const Xr = this.speed > .3;
-        this.stillS = Xr ? 0 : this.stillS + Vr;
-        const nr = this.stillS >= .6 && !this.tricking(xr) ? "perched" : "flying";
-        "flying" === nr && "perched" === Zr.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Vr, this.stepTrick(xr, "flying" === nr && Xr && this.sinceTakeOffS >= .4, Vr), Zr.mode = nr, Zr.moving = Xr;
-        const Er = Math.sin(mr),
-          Br = Math.cos(mr);
-        "perched" === nr ? (Sr(Rr, or, xr.perchOffset, Er, Br), Rr[1] += rr.headTopY - or[1]) : (Sr(Rr, or, xr.followOffset, Er, Br), Rr[1] += gr(xr, rr.timeS));
+        this.lastFeet[0] = If[0], this.lastFeet[1] = If[1], this.lastFeet[2] = If[2];
+        const sf = this.speed > .3;
+        this.stillS = sf ? 0 : this.stillS + Lf;
+        const Df = this.stillS >= .6 && !this.tricking(ef) ? "perched" : "flying";
+        "flying" === Df && "perched" === nf.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Lf, this.stepTrick(ef, "flying" === Df && sf && this.sinceTakeOffS >= .4, Lf), nf.mode = Df, nf.moving = sf;
+        const uf = Math.sin(bf),
+          Xf = Math.cos(bf);
+        "perched" === Df ? (zf(af, If, ef.perchOffset, uf, Xf), af[1] += ff.headTopY - If[1]) : (zf(af, If, ef.followOffset, uf, Xf), af[1] += df(ef, ff.timeS));
         const {
-          pos: Nr
-        } = Zr, Ur = Math.hypot(Rr[0] - Nr[0], Rr[1] - Nr[1], Rr[2] - Nr[2]);
-        if (!this.started || Ur > 8 || "perched" === nr && (this.perchLocked || Ur < .05)) this.perchLocked = this.started && "perched" === nr, Nr[0] = Rr[0], Nr[1] = Rr[1], Nr[2] = Rr[2], dr[0] = dr[1] = dr[2] = 0;
+          pos: of
+        } = nf, Cf = Math.hypot(af[0] - of [0], af[1] - of [1], af[2] - of [2]);
+        if (!this.started || Cf > 8 || "perched" === Df && (this.perchLocked || Cf < .05)) this.perchLocked = this.started && "perched" === Df, of [0] = af[0], of [1] = af[1], of [2] = af[2], Ef[0] = Ef[1] = Ef[2] = 0;
         else {
-          const rr = xr.followStiffness;
-          for (let Wr = 0; Wr < 3; Wr++) dr[Wr] += (rr * rr * (Rr[Wr] - Nr[Wr]) - 2 * rr * dr[Wr]) * Vr, Nr[Wr] += dr[Wr] * Vr
+          const ff = ef.followStiffness;
+          for (let tf = 0; tf < 3; tf++) Ef[tf] += (ff * ff * (af[tf] - of [tf]) - 2 * ff * Ef[tf]) * Lf, of [tf] += Ef[tf] * Lf
         }
-        const zr = mr + xr.yawOffset;
-        var Dr;
-        return this.started ? Zr.yaw += ((Dr = zr - Zr.yaw) - 2 * Math.PI * Math.round(Dr / (2 * Math.PI))) * Math.min(8 * Vr, 1) : Zr.yaw = zr, this.started = !0, Zr.seated = "perched" === nr && this.perchLocked, Zr.clip = null === (Wr = xr.clips) || void 0 === Wr ? void 0 : Wr[this.VZ(nr, xr)], Zr
+        const wf = bf + ef.yawOffset;
+        var Uf;
+        return this.started ? nf.yaw += ((Uf = wf - nf.yaw) - 2 * Math.PI * Math.round(Uf / (2 * Math.PI))) * Math.min(8 * Lf, 1) : nf.yaw = wf, this.started = !0, nf.seated = "perched" === Df && this.perchLocked, nf.clip = null === (tf = ef.clips) || void 0 === tf ? void 0 : tf[this.gL(Df, ef)], nf
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(rr) {
-        return void 0 !== rr.trick && this.trickS < rr.trick.lengthS
+      tricking(ff) {
+        return void 0 !== ff.trick && this.trickS < ff.trick.lengthS
       }
-      stepTrick(rr, Wr, or) {
-        var mr;
-        this.trickS += or;
+      stepTrick(ff, tf, If) {
+        var bf;
+        this.trickS += If;
         const {
-          trick: xr
-        } = rr;
-        xr && void 0 !== (null === (mr = rr.clips) || void 0 === mr ? void 0 : mr.trick) && Wr && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(xr)), this.untilTrickS -= or, this.untilTrickS <= 0 && !this.tricking(rr) && (this.trickS = 0, this.untilTrickS = this.trickGap(xr)))
+          trick: ef
+        } = ff;
+        ef && void 0 !== (null === (bf = ff.clips) || void 0 === bf ? void 0 : bf.trick) && tf && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(ef)), this.untilTrickS -= If, this.untilTrickS <= 0 && !this.tricking(ff) && (this.trickS = 0, this.untilTrickS = this.trickGap(ef)))
       }
-      trickGap(rr) {
+      trickGap(ff) {
         let {
-          minGapS: Wr,
-          maxGapS: or
-        } = rr;
-        return Wr + (or - Wr) * this.random()
+          minGapS: tf,
+          maxGapS: If
+        } = ff;
+        return tf + (If - tf) * this.random()
       }
-      VZ(rr, Wr) {
-        return "perched" === rr ? this.perchLocked ? "perch" : "land" : this.tricking(Wr) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      gL(ff, tf) {
+        return "perched" === ff ? this.perchLocked ? "perch" : "land" : this.tricking(tf) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function gr(rr, Wr) {
-      return rr.bobAmplitude * Math.sin(2 * Math.PI * rr.bobHz * Wr)
+    function df(ff, tf) {
+      return ff.bobAmplitude * Math.sin(2 * Math.PI * ff.bobHz * tf)
     }
 
-    function Xr(rr, Wr) {
-      let or = Vr.e;
-      for (const Vr of dr) {
-        const dr = rr[Vr];
-        if (void 0 === dr) continue;
-        const Rr = (0, mr.d)(Zr[Vr], dr);
-        void 0 !== Rr && Rr > or && !nr((0, mr.d)(xr.g[Vr], dr), Wr) && (or = Rr)
+    function sf(ff, tf) {
+      let If = Lf.h;
+      for (const Lf of Ef) {
+        const Ef = ff[Lf];
+        if (void 0 === Ef) continue;
+        const af = (0, bf.c)(nf[Lf], Ef);
+        void 0 !== af && af > If && !Df((0, bf.c)(ef.e[Lf], Ef), tf) && (If = af)
       }
-      return (or - Vr.e) / 64
+      return (If - Lf.h) / 64
     }
 
-    function nr(rr, Wr) {
-      var or;
-      const mr = null !== (or = null === rr || void 0 === rr ? void 0 : rr.attachments) && void 0 !== or ? or : [];
-      return mr.length > 0 && mr.every((rr => {
-        var or, mr;
-        return null !== (or = null === (mr = rr.hideOnArmourPartsEquip) || void 0 === mr ? void 0 : mr.some(Wr)) && void 0 !== or && or
+    function Df(ff, tf) {
+      var If;
+      const bf = null !== (If = null === ff || void 0 === ff ? void 0 : ff.attachments) && void 0 !== If ? If : [];
+      return bf.length > 0 && bf.every((ff => {
+        var If, bf;
+        return null !== (If = null === (bf = ff.hideOnArmourPartsEquip) || void 0 === bf ? void 0 : bf.some(tf)) && void 0 !== If && If
       }))
     }
 
-    function Sr(rr, Wr, or, mr, xr) {
-      const [Vr, Zr, dr] = or;
-      rr[0] = Wr[0] + Vr * xr + dr * mr, rr[1] = Wr[1] + Zr, rr[2] = Wr[2] - Vr * mr + dr * xr
+    function zf(ff, tf, If, bf, ef) {
+      const [Lf, nf, Ef] = If;
+      ff[0] = tf[0] + Lf * ef + Ef * bf, ff[1] = tf[1] + nf, ff[2] = tf[2] - Lf * bf + Ef * ef
     }
   },
-  42281: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr,
-      e: () => Zr
+  42257: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => ef,
+      c: () => nf
     });
-    var mr = or(7047);
-    const xr = "particle-",
-      Vr = new Set(mr.e);
+    var bf = If(6993);
+    const ef = "particle-",
+      Lf = new Set(bf.b);
 
-    function Zr(rr) {
-      return Vr.has(rr)
+    function nf(ff) {
+      return Lf.has(ff)
     }
   },
-  11360: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Zr,
-      g: () => Rr,
-      i: () => dr
+  11342: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => nf,
+      f: () => af,
+      j: () => Ef
     });
-    or(25);
-    var mr = or(2319),
-      xr = or(1686),
-      Vr = or(1667);
-    const Zr = rr => {
-        var Wr, or;
-        return (0, Vr.k)() && null !== (Wr = null === (or = (0, xr.f)()) || void 0 === or ? void 0 : or.getGlyphForNoaAction(rr)) && void 0 !== Wr ? Wr : null
+    If(28);
+    var bf = If(2408),
+      ef = If(1720),
+      Lf = If(1708);
+    const nf = ff => {
+        var tf, If;
+        return (0, Lf.i)() && null !== (tf = null === (If = (0, ef.d)()) || void 0 === If ? void 0 : If.getGlyphForNoaAction(ff)) && void 0 !== tf ? tf : null
       },
-      dr = "controllerGlyph:",
-      Rr = rr => rr.startsWith(dr);
-    Vr.d, mr.e, mr.d
+      Ef = "controllerGlyph:",
+      af = ff => ff.startsWith(Ef);
+    Lf.c, bf.i, bf.e
   },
-  43432: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      openCharacterPreview: () => OW
+  43457: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      openCharacterPreview: () => jt
     });
-    var mr = or(42513),
-      xr = or(3030),
-      Vr = or(682),
-      Zr = or(40200),
-      dr = or(2957),
-      Rr = or(40212),
-      gr = or(41195),
-      Xr = or(41502),
-      nr = or(42477),
-      Sr = or(41790),
-      Er = or(41660),
-      Br = or(41782),
-      Nr = or(41667),
-      Ur = or(43386),
-      zr = or(42486),
-      Dr = or(43357),
-      pr = or(42484),
-      Kr = or(42596);
-    or(5182), or(5187);
+    var bf = If(42509),
+      ef = If(3082),
+      Lf = If(716),
+      nf = If(40228),
+      Ef = If(3025),
+      af = If(40236),
+      df = If(41153),
+      sf = If(41432),
+      Df = If(42449),
+      zf = If(41730),
+      uf = If(41605),
+      Xf = If(41721),
+      of = If(41610),
+      Cf = If(43402),
+      wf = If(42467),
+      Uf = If(43367),
+      Jf = If(42459),
+      rf = If(42588);
+    If(5152), If(5154);
     new Set;
-    or(20), or(6223), or(5294);
-    or(113), or(103), or(37), or(949), or(751);
+    If(22), If(37291), If(5262);
+    If(109), If(99), If(36), If(987), If(775);
 
-    function Lr() {
-      return Promise.all([or.e(300), or.e(362), or.e(0)]).then((() => or(63793)))
+    function Tf() {
+      return Promise.all([If.e(300), If.e(362), If.e(0)]).then((() => If(63992)))
     }
-    var lr = or(42612),
-      Qr = or(43437),
-      Fr = or(43450),
-      ar = or(42919);
-    var Cr = or(5505),
-      Ar = or(42804);
-    const fr = [0, 1, 0];
-    class wr {
-      constructor(rr) {
-        this.node = rr, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const Wr of rr.getChildTransformNodes()) this.nodesByName.set(Wr.name, Wr), this.rests.set(Wr.name, (0, Ar.e)(Wr))
+    var Of = If(42592),
+      kf = If(43465),
+      Kf = If(43475),
+      lf = If(42914);
+    var Bf = If(5463),
+      Qf = If(42791);
+    const Yf = [0, 1, 0];
+    class Af {
+      constructor(ff) {
+        this.node = ff, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const tf of ff.getChildTransformNodes()) this.nodesByName.set(tf.name, tf), this.rests.set(tf.name, (0, Qf.g)(tf))
       }
-      play(rr, Wr) {
-        const or = this.clip(rr);
-        or && (or.pose.pose(Wr), (0, Ar.o)(or.pose, or.nodes))
+      play(ff, tf) {
+        const If = this.clip(ff);
+        If && (If.pose.pose(tf), (0, Qf.o)(If.pose, If.nodes))
       }
-      clip(rr) {
-        let Wr = this.clips.get(rr);
-        if (void 0 === Wr) {
-          const or = (0, Ar.h)(rr, (rr => {
-            var Wr;
-            return null !== (Wr = this.rests.get(rr)) && void 0 !== Wr ? Wr : null
+      clip(ff) {
+        let tf = this.clips.get(ff);
+        if (void 0 === tf) {
+          const If = (0, Qf.j)(ff, (ff => {
+            var tf;
+            return null !== (tf = this.rests.get(ff)) && void 0 !== tf ? tf : null
           }));
-          Wr = or && {
-            pose: or,
-            nodes: or.boneNames.map((rr => this.nodesByName.get(rr)))
-          }, this.clips.set(rr, Wr)
+          tf = If && {
+            pose: If,
+            nodes: If.boneNames.map((ff => this.nodesByName.get(ff)))
+          }, this.clips.set(ff, tf)
         }
-        return Wr
+        return tf
       }
     }
 
-    function Or(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new Sr.l(rr[0] * Wr, rr[1] * Wr, rr[2] * Wr)
+    function Sf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new zf.n(ff[0] * tf, ff[1] * tf, ff[2] * tf)
     }
-    class kr {
-      constructor(rr, Wr) {
-        this.xx = rr, this.scale = Wr, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class Vf {
+      constructor(ff, tf) {
+        this.ED = ff, this.scale = tf, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(rr) {
-        var Wr;
-        this.petName = rr, null === (Wr = this.shownPet) || void 0 === Wr || Wr.node.YF(!1), this.shownPet = null;
-        const or = (0, lr.g)(rr);
-        if (!or) return;
-        let mr;
+      async setPet(ff) {
+        var tf;
+        this.petName = ff, null === (tf = this.shownPet) || void 0 === tf || tf.node.XT(!1), this.shownPet = null;
+        const If = (0, Of.f)(ff);
+        if (!If) return;
+        let bf;
         try {
-          mr = await this.petNode(or.model)
+          bf = await this.petNode(If.model)
         } catch {
           return
         }
-        this.petName === rr && (mr.node.YF(!0), this.shownPet = mr)
+        this.petName === ff && (bf.node.XT(!0), this.shownPet = bf)
       }
-      setAura(rr) {
-        const Wr = (0, lr.d)(rr);
-        return rr === this.auraName && Wr === this.auraTuning || (this.auraName = rr, this.auraTuning = Wr, this.auraDrawn = this.showAura(rr, Wr)), this.auraDrawn
+      setAura(ff) {
+        const tf = (0, Of.e)(ff);
+        return ff === this.auraName && tf === this.auraTuning || (this.auraName = ff, this.auraTuning = tf, this.auraDrawn = this.showAura(ff, tf)), this.auraDrawn
       }
-      async showAura(rr, Wr) {
-        var or, mr, xr;
-        const Vr = ++this.auraSeq;
-        if (null === (or = this.aura) || void 0 === or || or.dispose(!1), this.aura = null, !Wr) return;
-        const Zr = await async function() {
-          return (await Lr()).createSceneParticleSystem
-        }().catch((Wr => (console.error(`Couldn't load the preview's particles for ${rr}:`, Wr), null)));
-        if (!Zr || Vr !== this.auraSeq) return;
+      async showAura(ff, tf) {
+        var If, bf, ef;
+        const Lf = ++this.auraSeq;
+        if (null === (If = this.aura) || void 0 === If || If.dispose(!1), this.aura = null, !tf) return;
+        const nf = await async function() {
+          return (await Tf()).createSceneParticleSystem
+        }().catch((tf => (console.error(`Couldn't load the preview's particles for ${ff}:`, tf), null)));
+        if (!nf || Lf !== this.auraSeq) return;
         const {
-          scale: dr
+          scale: Ef
         } = this, {
-          opts: Rr,
-          half: gr
-        } = (0, Fr.c)(Wr), Xr = Zr(this.xx, `aura|${rr}`, Rr.capacity), nr = this.particleTexture(Wr.particles.texture);
-        Xr.texture = nr,
-          function(rr, Wr) {
-            var or;
-            rr.blendMode = Wr.blendMode, rr.minLifeTime = Wr.minLifeTime, rr.maxLifeTime = Wr.maxLifeTime, rr.minSize = Wr.minSize, rr.maxSize = Wr.maxSize, rr.minEmitPower = Wr.minEmitPower, rr.maxEmitPower = Wr.maxEmitPower;
-            const mr = null !== (or = Wr.gravity) && void 0 !== or ? or : [0, 0, 0];
-            rr.gravity = new Sr.l(mr[0], mr[1], mr[2]);
-            for (const xr of Wr.colorGradients) rr.addColorGradient(xr.timeFraction, (0, ar.h)(xr.minColor), xr.maxColor ? (0, ar.h)(xr.maxColor) : void 0)
-          }(Xr, {
-            ...Rr,
-            minSize: Rr.minSize * dr,
-            maxSize: Rr.maxSize * dr,
-            minEmitPower: Rr.minEmitPower * dr,
-            maxEmitPower: Rr.maxEmitPower * dr,
-            gravity: Rr.gravity && [Rr.gravity[0] * dr, Rr.gravity[1] * dr, Rr.gravity[2] * dr]
-          }), Xr.emitRate = Rr.emitRate, Xr.createBoxEmitter(Or(null !== (mr = Rr.dir1) && void 0 !== mr ? mr : fr), Or(null !== (xr = Rr.dir2) && void 0 !== xr ? xr : fr), Or(gr, -dr), Or(gr, dr));
-        const [Er, Br, Nr] = Wr.offset;
-        Xr.emitter = new Sr.l(Er * dr, (Br - 1) * dr, Nr * dr), Xr.start(), this.aura = Xr;
-        const Ur = nr.mirror;
-        Ur.isReady() || Ur.loadingError || await new Promise((Wr => {
-          Ur.onLoadObservable.addOnce((() => {
-            Wr()
-          })), Ur.getInternalTexture().onErrorObservable.addOnce((or => {
+          opts: af,
+          half: df
+        } = (0, Kf.e)(tf), sf = nf(this.ED, `aura|${ff}`, af.capacity), Df = this.particleTexture(tf.particles.texture);
+        sf.texture = Df,
+          function(ff, tf) {
+            var If;
+            ff.blendMode = tf.blendMode, ff.minLifeTime = tf.minLifeTime, ff.maxLifeTime = tf.maxLifeTime, ff.minSize = tf.minSize, ff.maxSize = tf.maxSize, ff.minEmitPower = tf.minEmitPower, ff.maxEmitPower = tf.maxEmitPower;
+            const bf = null !== (If = tf.gravity) && void 0 !== If ? If : [0, 0, 0];
+            ff.gravity = new zf.n(bf[0], bf[1], bf[2]);
+            for (const ef of tf.colorGradients) ff.addColorGradient(ef.timeFraction, (0, lf.i)(ef.minColor), ef.maxColor ? (0, lf.i)(ef.maxColor) : void 0)
+          }(sf, {
+            ...af,
+            minSize: af.minSize * Ef,
+            maxSize: af.maxSize * Ef,
+            minEmitPower: af.minEmitPower * Ef,
+            maxEmitPower: af.maxEmitPower * Ef,
+            gravity: af.gravity && [af.gravity[0] * Ef, af.gravity[1] * Ef, af.gravity[2] * Ef]
+          }), sf.emitRate = af.emitRate, sf.createBoxEmitter(Sf(null !== (bf = af.dir1) && void 0 !== bf ? bf : Yf), Sf(null !== (ef = af.dir2) && void 0 !== ef ? ef : Yf), Sf(df, -Ef), Sf(df, Ef));
+        const [uf, Xf, of] = tf.offset;
+        sf.emitter = new zf.n(uf * Ef, (Xf - 1) * Ef, of * Ef), sf.start(), this.aura = sf;
+        const Cf = Df.mirror;
+        Cf.isReady() || Cf.loadingError || await new Promise((tf => {
+          Cf.onLoadObservable.addOnce((() => {
+            tf()
+          })), Cf.getInternalTexture().onErrorObservable.addOnce((If => {
             let {
-              message: mr
-            } = or;
-            console.error(`Preview aura ${rr}'s texture failed to load: ${mr}`), Wr()
+              message: bf
+            } = If;
+            console.error(`Preview aura ${ff}'s texture failed to load: ${bf}`), tf()
           }))
         }))
       }
-      writePose(rr) {
-        var Wr;
+      writePose(ff) {
+        var tf;
         if (!this.shownPet) return;
-        const or = (0, lr.g)(this.petName),
+        const If = (0, Of.f)(this.petName),
           {
-            scale: mr
+            scale: bf
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, or);
-        const [xr, Vr, Zr] = or.followOffset, {
-          node: dr
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, If);
+        const [ef, Lf, nf] = If.followOffset, {
+          node: Ef
         } = this.shownPet;
-        dr.position.set(xr * mr, (Vr + (0, Qr.k)(or, rr) - 1) * mr, Zr * mr), dr.rotation.y = or.yawOffset, dr.un.H0(or.scale * mr), null !== (Wr = or.clips) && void 0 !== Wr && Wr.fly && this.shownPet.play(or.clips.fly, rr)
+        Ef.position.set(ef * bf, (Lf + (0, kf.g)(If, ff) - 1) * bf, nf * bf), Ef.rotation.y = If.yawOffset, Ef.ps.YM(If.scale * bf), null !== (tf = If.clips) && void 0 !== tf && tf.fly && this.shownPet.play(If.clips.fly, ff)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(rr, Wr) {
-        var or, mr, xr;
+      writeIsolatedPose(ff, tf) {
+        var If, bf, ef;
         const {
-          node: Vr
-        } = rr;
-        Vr.position.H0(0), Vr.rotation.y = Wr.yawOffset, Vr.un.H0(1);
-        const Zr = null !== (or = null === (mr = Wr.clips) || void 0 === mr ? void 0 : mr.perch) && void 0 !== or ? or : null === (xr = Wr.clips) || void 0 === xr ? void 0 : xr.fly;
-        Zr && rr.play(Zr, 0);
+          node: Lf
+        } = ff;
+        Lf.position.YM(0), Lf.rotation.y = tf.yawOffset, Lf.ps.YM(1);
+        const nf = null !== (If = null === (bf = tf.clips) || void 0 === bf ? void 0 : bf.perch) && void 0 !== If ? If : null === (ef = tf.clips) || void 0 === ef ? void 0 : ef.fly;
+        nf && ff.play(nf, 0);
         const {
-          min: dr,
-          max: Rr
-        } = Vr.getHierarchyBoundingVectors(!0), gr = 2 * this.scale / (Rr.y - dr.y);
-        Vr.un.H0(gr), Vr.position.set(-(dr.x + Rr.x) / 2 * gr, -(dr.y + Rr.y) / 2 * gr, -(dr.z + Rr.z) / 2 * gr)
+          min: Ef,
+          max: af
+        } = Lf.getHierarchyBoundingVectors(!0), df = 2 * this.scale / (af.y - Ef.y);
+        Lf.ps.YM(df), Lf.position.set(-(Ef.x + af.x) / 2 * df, -(Ef.y + af.y) / 2 * df, -(Ef.z + af.z) / 2 * df)
       }
-      petNode(rr) {
-        let Wr = this.petNodes.get(rr);
-        return Wr || (Wr = (0, Dr.g)(this.xx, rr, void 0, {
+      petNode(ff) {
+        let tf = this.petNodes.get(ff);
+        return tf || (tf = (0, Uf.c)(this.ED, ff, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((Wr => {
-          const or = new pr.b(`pet|${rr}`, this.xx);
-          or.YF(!1);
-          for (const rr of Wr.rootNodes) rr.parent = or, (0, Dr.i)(rr, !0);
-          return new wr(or)
-        }), (Wr => {
-          throw this.petNodes.delete(rr), console.error(`Failed to load preview pet ${rr}:`, Wr), Wr
-        })), this.petNodes.set(rr, Wr)), Wr
+        }).then((tf => {
+          const If = new Jf.e(`pet|${ff}`, this.ED);
+          If.XT(!1);
+          for (const ff of tf.rootNodes) ff.parent = If, (0, Uf.f)(ff, !0);
+          return new Af(If)
+        }), (tf => {
+          throw this.petNodes.delete(ff), console.error(`Failed to load preview pet ${ff}:`, tf), tf
+        })), this.petNodes.set(ff, tf)), tf
       }
-      particleTexture(rr) {
-        let Wr = this.particleTextures.get(rr);
-        return Wr || (Wr = (0, Kr.i)(this.xx, (0, Cr.g)(rr)), this.particleTextures.set(rr, Wr)), Wr
+      particleTexture(ff) {
+        let tf = this.particleTextures.get(ff);
+        return tf || (tf = (0, rf.i)(this.ED, (0, Bf.f)(ff)), this.particleTextures.set(ff, tf)), tf
       }
     }
-    var hr = or(41794),
-      cr = or(41805),
-      br = or(41816);
+    var jf = If(41739),
+      Rf = If(41748),
+      Pf = If(41766);
 
-    function Gr(rr) {
-      const Wr = [],
-        or = [],
-        mr = [],
-        xr = [],
-        Vr = void 0 !== rr.width ? rr.width : void 0 !== rr.size ? rr.size : 1,
-        Zr = void 0 !== rr.height ? rr.height : void 0 !== rr.size ? rr.size : 1,
-        dr = 0 === rr.sideOrientation ? 0 : rr.sideOrientation || cr.c.DEFAULTSIDE,
-        Rr = Vr / 2,
-        gr = Zr / 2;
-      or.push(-Rr, -gr, 0), mr.push(0, 0, -1), xr.push(0, br.c ? 1 : 0), or.push(Rr, -gr, 0), mr.push(0, 0, -1), xr.push(1, br.c ? 1 : 0), or.push(Rr, gr, 0), mr.push(0, 0, -1), xr.push(1, br.c ? 0 : 1), or.push(-Rr, gr, 0), mr.push(0, 0, -1), xr.push(0, br.c ? 0 : 1), Wr.push(0), Wr.push(1), Wr.push(2), Wr.push(0), Wr.push(2), Wr.push(3), cr.c._ComputeSides(dr, or, Wr, mr, xr, rr.frontUVs, rr.backUVs);
-      const Xr = new cr.c;
-      return Xr.indices = Wr, Xr.positions = or, Xr.normals = mr, Xr.uvs = xr, Xr
+    function yf(ff) {
+      const tf = [],
+        If = [],
+        bf = [],
+        ef = [],
+        Lf = void 0 !== ff.width ? ff.width : void 0 !== ff.size ? ff.size : 1,
+        nf = void 0 !== ff.height ? ff.height : void 0 !== ff.size ? ff.size : 1,
+        Ef = 0 === ff.sideOrientation ? 0 : ff.sideOrientation || Rf.e.DEFAULTSIDE,
+        af = Lf / 2,
+        df = nf / 2;
+      If.push(-af, -df, 0), bf.push(0, 0, -1), ef.push(0, Pf.e ? 1 : 0), If.push(af, -df, 0), bf.push(0, 0, -1), ef.push(1, Pf.e ? 1 : 0), If.push(af, df, 0), bf.push(0, 0, -1), ef.push(1, Pf.e ? 0 : 1), If.push(-af, df, 0), bf.push(0, 0, -1), ef.push(0, Pf.e ? 0 : 1), tf.push(0), tf.push(1), tf.push(2), tf.push(0), tf.push(2), tf.push(3), Rf.e._ComputeSides(Ef, If, tf, bf, ef, ff.frontUVs, ff.backUVs);
+      const sf = new Rf.e;
+      return sf.indices = tf, sf.positions = If, sf.normals = bf, sf.uvs = ef, sf
     }
 
-    function tr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const mr = new hr.e(rr, or);
-      Wr.sideOrientation = hr.e._GetDefaultSideOrientation(Wr.sideOrientation), mr._originalBuilderSideOrientation = Wr.sideOrientation;
-      return Gr(Wr).applyToMesh(mr, Wr.updatable), Wr.sourcePlane && (mr.translate(Wr.sourcePlane.normal, -Wr.sourcePlane.d), mr.setDirection(Wr.sourcePlane.normal.scale(-1))), mr
+    function mf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const bf = new jf.d(ff, If);
+      tf.sideOrientation = jf.d._GetDefaultSideOrientation(tf.sideOrientation), bf._originalBuilderSideOrientation = tf.sideOrientation;
+      return yf(tf).applyToMesh(bf, tf.updatable), tf.sourcePlane && (bf.translate(tf.sourcePlane.normal, -tf.sourcePlane.d), bf.setDirection(tf.sourcePlane.normal.scale(-1))), bf
     }
-    let er = !1;
-    er || (er = !0, cr.c.CreatePlane = Gr, hr.e.CreatePlane = (rr, Wr, or, mr, xr) => tr(rr, {
-      size: Wr,
-      width: Wr,
-      height: Wr,
-      sideOrientation: xr,
-      updatable: mr
-    }, or));
-    var Ir = or(43422),
-      vr = or(43411),
-      Mr = or(39610),
-      Jr = or(39619),
-      qr = or(39682);
-    or(1329), or(1383), or(2466), or(1657), or(440);
+    let hf = !1;
+    hf || (hf = !0, Rf.e.CreatePlane = yf, jf.d.CreatePlane = (ff, tf, If, bf, ef) => mf(ff, {
+      size: tf,
+      width: tf,
+      height: tf,
+      sideOrientation: ef,
+      updatable: bf
+    }, If));
+    var vf = If(43440),
+      Nf = If(43428),
+      Gf = If(39628),
+      Zf = If(39646),
+      xf = If(39697);
+    If(1379), If(1431), If(2560), If(1701), If(459);
     new WeakMap;
-    or(43061), or(43428);
-    or(42585), or(1392), or(2330), or(5513), or(2298), or(11360);
-    or(42281);
-    or(39614), or(39624);
+    If(43059), If(43449);
+    If(42569), If(1440), If(2421), If(5470), If(2387), If(11342);
+    If(42257);
+    If(39640), If(39649);
     Object.create(null), Object.create(null);
-    const Hr = .2 / 64;
-    class ur {
-      constructor(rr, Wr) {
-        this.scale = Wr, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Ir.b("previewNametag", this.canvas, rr, !1, Ur.c.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const or = new Nr.c("previewNametag", rr);
-        or.diffuseTexture = this.texture, or.useAlphaFromDiffuseTexture = !0, or.emissiveColor = Br.d.White(), or.disableLighting = !0, this.plane = tr("previewNametag", {
+    const Mf = .2 / 64;
+    class Wf {
+      constructor(ff, tf) {
+        this.scale = tf, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new vf.b("previewNametag", this.canvas, ff, !1, Cf.c.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const If = new of.b("previewNametag", ff);
+        If.diffuseTexture = this.texture, If.useAlphaFromDiffuseTexture = !0, If.emissiveColor = Xf.e.White(), If.disableLighting = !0, this.plane = mf("previewNametag", {
           size: 1
-        }, rr), this.plane.material = or, this.plane.billboardMode = vr.b.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.nH = !1, this.plane.YF(!1)
+        }, ff), this.plane.material = If, this.plane.billboardMode = Nf.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.Uy = !1, this.plane.XT(!1)
       }
-      set(rr) {
-        var Wr;
-        if (rr !== this.shown) {
-          if (this.shown = rr, null === (Wr = this.stopRedrawing) || void 0 === Wr || Wr.call(this), this.stopRedrawing = null, null === rr || void 0 === rr || !rr.name) return this.heightPx = 0, void this.plane.YF(!1);
-          qr.m.untilLoadedFor(rr.name).then((() => {
-            this.shown === rr && (this.draw(rr), this.stopRedrawing = (0, qr.j)((() => {
-              this.draw(rr)
+      set(ff) {
+        var tf;
+        if (ff !== this.shown) {
+          if (this.shown = ff, null === (tf = this.stopRedrawing) || void 0 === tf || tf.call(this), this.stopRedrawing = null, null === ff || void 0 === ff || !ff.name) return this.heightPx = 0, void this.plane.XT(!1);
+          xf.j.untilLoadedFor(ff.name).then((() => {
+            this.shown === ff && (this.draw(ff), this.stopRedrawing = (0, xf.f)((() => {
+              this.draw(ff)
             })))
           }))
         }
       }
-      update(rr, Wr) {
+      update(ff, tf) {
         if (0 === this.heightPx) return;
-        const or = -this.scale,
-          mr = 2.2 + Wr,
-          xr = mr * this.scale + or,
-          Vr = rr.position,
-          Zr = Math.hypot(Vr.x, Vr.y - xr, Vr.z) / this.scale,
-          dr = 2 * Zr * Math.tan(rr.fov / 2) * rr.pD().getAspectRatio(rr),
-          Rr = Math.min(function(rr) {
-            let Wr = 0;
-            return rr > 5 && (Wr = .12 * Math.min(rr - 5, 15), rr > 20 && (Wr += .01 * (rr - 20))), 1.4 + Wr
-          }(Zr), .9 * dr / (Hr * this.widthPx)),
-          gr = Rr * Hr * this.heightPx;
-        this.plane.position.set(0, or + (mr + .5 * gr - .05) * this.scale, 0);
-        const Xr = Rr * Hr * this.scale;
-        this.plane.un.set(Xr * this.widthPx, Xr * this.heightPx, 1)
+        const If = -this.scale,
+          bf = 2.2 + tf,
+          ef = bf * this.scale + If,
+          Lf = ff.position,
+          nf = Math.hypot(Lf.x, Lf.y - ef, Lf.z) / this.scale,
+          Ef = 2 * nf * Math.tan(ff.fov / 2) * ff.mC().getAspectRatio(ff),
+          af = Math.min(function(ff) {
+            let tf = 0;
+            return ff > 5 && (tf = .12 * Math.min(ff - 5, 15), ff > 20 && (tf += .01 * (ff - 20))), 1.4 + tf
+          }(nf), .9 * Ef / (Mf * this.widthPx)),
+          df = af * Mf * this.heightPx;
+        this.plane.position.set(0, If + (bf + .5 * df - .05) * this.scale, 0);
+        const sf = af * Mf * this.scale;
+        this.plane.ps.set(sf * this.widthPx, sf * this.heightPx, 1)
       }
-      draw(rr) {
-        const Wr = (0, Mr.d)(this.canvas),
-          or = (0, Jr.e)({
-            name: rr.name,
-            ranks: rr.ranks,
-            colour: rr.nameColour,
+      draw(ff) {
+        const tf = (0, Gf.d)(this.canvas),
+          If = (0, Zf.d)({
+            name: ff.name,
+            ranks: ff.ranks,
+            colour: ff.nameColour,
             mesh: !0
-          }, Wr, qr.v);
-        if (null === or) return this.heightPx = 0, void this.plane.YF(!1);
-        this.texture.scaleTo(Math.ceil(2 * or.width), Math.ceil(2 * or.height)), Wr.scale(2, 2), or.draw(Wr), this.texture.update(), this.widthPx = or.width, this.heightPx = or.height, this.plane.YF(!0)
+          }, tf, xf.p);
+        if (null === If) return this.heightPx = 0, void this.plane.XT(!1);
+        this.texture.scaleTo(Math.ceil(2 * If.width), Math.ceil(2 * If.height)), tf.scale(2, 2), If.draw(tf), this.texture.update(), this.widthPx = If.width, this.heightPx = If.height, this.plane.XT(!0)
       }
     }
-    var Tr = or(128),
-      Yr = or(43442);
-    const sr = 2.2 - .05;
-    class yr {
-      constructor(rr, Wr, or) {
-        this.camera = rr, this.scale = Wr, this.pitch = or, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+    var qf = If(125),
+      gf = If(43472);
+    const pf = 2.2 - .05;
+    class Ff {
+      constructor(ff, tf, If) {
+        this.camera = ff, this.scale = tf, this.pitch = If, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(rr, Wr) {
-        this.worn.set(rr, Wr), this.raise()
+      wear(ff, tf) {
+        this.worn.set(ff, tf), this.raise()
       }
-      setFits(rr) {
-        this.fits = rr, this.raise()
+      setFits(ff) {
+        this.fits = ff, this.raise()
       }
-      orbit(rr) {
-        this.raiseTo(0), rr(), this.raise()
+      orbit(ff) {
+        this.raiseTo(0), ff(), this.raise()
       }
       raise() {
-        let rr = 0;
-        for (const [or, mr] of this.worn) {
-          var Wr;
-          rr = Math.max(rr, null !== (Wr = (0, Tr.d)(Yr.c[or], mr)) && void 0 !== Wr ? Wr : 0)
+        let ff = 0;
+        for (const [If, bf] of this.worn) {
+          var tf;
+          ff = Math.max(ff, null !== (tf = (0, qf.c)(gf.e[If], bf)) && void 0 !== tf ? tf : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, rr / 64 + .1 - sr) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, ff / 64 + .1 - pf) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(rr) {
+      raiseTo(ff) {
         const {
-          fov: Wr
-        } = this.camera, or = this.pitch, mr = rr => Math.cos(or) + Math.sin(or) * Math.tan(or - Math.PI / 2 + rr), xr = (rr - this.applied) / (mr(Wr / 2) - mr(-Wr / 2));
-        this.camera.radius += xr, this.camera.target.y -= xr * mr(-Wr / 2), this.applied = rr
+          fov: tf
+        } = this.camera, If = this.pitch, bf = ff => Math.cos(If) + Math.sin(If) * Math.tan(If - Math.PI / 2 + ff), ef = (ff - this.applied) / (bf(tf / 2) - bf(-tf / 2));
+        this.camera.radius += ef, this.camera.target.y -= ef * bf(-tf / 2), this.applied = ff
       }
     }
-    var ir = or(43334);
-    const Pr = (jr = 4, rW = ir.n, jr / (8 * rW));
-    var jr, rW;
-    class WW {
-      constructor(rr, Wr) {
-        this.animator = rr, this.attachments = Wr, this.walk = null, this.cycle = 0, this.shown = !1
+    var Hf = If(43348);
+    const ft = (tt = 4, It = Hf.m, tt / (8 * It));
+    var tt, It;
+    class bt {
+      constructor(ff, tf) {
+        this.animator = ff, this.attachments = tf, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(rr) {
-        rr !== this.walk && (this.release(), this.walk = rr, this.cycle = 0)
+      set(ff) {
+        ff !== this.walk && (this.release(), this.walk = ff, this.cycle = 0)
       }
-      write(rr) {
+      write(ff) {
         const {
-          walk: Wr,
-          animator: or
+          walk: tf,
+          animator: If
         } = this;
-        null !== Wr && (or.isAnimationPlaying(Rr.g.Emote) ? this.release() : (this.cycle = (this.cycle + rr * Pr) % 1, Wr.bodyPose(or).apply(or, Wr.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(Wr, this.cycle, 1), this.shown = !0))
+        null !== tf && (If.isAnimationPlaying(af.g.Emote) ? this.release() : (this.cycle = (this.cycle + ff * ft) % 1, tf.bodyPose(If).apply(If, tf.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(tf, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var oW = or(42941),
-      mW = or(43349),
-      xW = (or(43359), or(41844), or(43366), or(37486)),
-      VW = or(39574),
-      ZW = or(43456);
-    let dW, RW, gW, XW, nW, SW, EW, BW, NW, UW, zW, DW, pW, KW;
-    const LW = 8.33,
-      lW = document.createElement("canvas");
-    async function QW() {
-      await new Promise((rr => {
+    var et = If(42935),
+      Lt = If(43364),
+      nt = (If(43376), If(41785), If(43381), If(37471)),
+      Et = If(39589),
+      dt = If(43483);
+    let ct, st, Dt, zt, ut, Xt, ot, Ct, wt, Ut, Jt, rt, Tt, Ot;
+    const kt = 8.33,
+      Kt = document.createElement("canvas");
+    async function lt() {
+      await new Promise((ff => {
         setTimeout((() => {
-          rr()
+          ff()
         }), 100)
       }))
     }
-    lW.classList.add("CharCustomisationPreviewCanvas");
-    const FW = {};
+    Kt.classList.add("CharCustomisationPreviewCanvas");
+    const Bt = {};
 
-    function aW(rr, Wr) {
-      if (!XW) return;
-      const Zr = (0, xr.f)();
-      if (Zr.gM(!1), mr.c.Player.meshApi.updatePlayerCosmetic(Zr.ZH, EW, rr, Wr, !0), DW.wear(rr, Wr), "cape" === rr)
-        if (Wr === Vr.f) nW.YF(!1);
+    function Qt(ff, tf) {
+      if (!zt) return;
+      const nf = (0, ef.i)();
+      if (nf.rV(!1), bf.c.Player.meshApi.updatePlayerCosmetic(nf.Iy, ot, ff, tf, !0), rt.wear(ff, tf), "cape" === ff)
+        if (tf === Lf.h) ut.XT(!1);
         else {
-          nW.YF(!0);
-          nW.material.diffuseTexture = new Ur.c(or(43462)(`./cape_${Wr}.png`), nW.U_(), {
+          ut.XT(!0);
+          ut.material.diffuseTexture = new Cf.c(If(43489)(`./cape_${tf}.png`), ut.pW(), {
             invertY: !1,
-            samplingMode: Ur.c.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: Cf.c.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== rr ? "pet" === rr ? FW.pet = UW.setPet(Wr) : "aura" === rr ? FW.aura = UW.setAura(Wr) : FW[rr] = NW.update(rr, Wr) : KW.set((0, oW.e)(Wr))
+      "walk" !== ff ? "pet" === ff ? Bt.pet = Ut.setPet(tf) : "aura" === ff ? Bt.aura = Ut.setAura(tf) : Bt[ff] = wt.update(ff, tf) : Ot.set((0, et.b)(tf))
     }
 
-    function CW(rr, Wr) {
-      const [or, mr] = (0, VW.h)(rr, Wr, window.devicePixelRatio);
-      dW.setSize(Math.max(or, Math.floor(rr)), Math.max(mr, Math.floor(Wr)))
+    function Yt(ff, tf) {
+      const [If, bf] = (0, Et.f)(ff, tf, window.devicePixelRatio);
+      ct.setSize(Math.max(If, Math.floor(ff)), Math.max(bf, Math.floor(tf)))
     }
-    let AW = 0;
-    class fW {
-      constructor(rr, Wr) {
-        var or;
-        this.framing = Wr, this.ready = pW, this.dev = {
-          canvas: () => lW,
-          captureFrame: rr => (0, ZW.b)((() => this.closed ? null : lW), (rr => {
-            const Wr = gW.onAfterRenderObservable.addOnce(rr);
+    let At = 0;
+    class St {
+      constructor(ff, tf) {
+        var If;
+        this.framing = tf, this.ready = Tt, this.dev = {
+          canvas: () => Kt,
+          captureFrame: ff => (0, dt.e)((() => this.closed ? null : Kt), (ff => {
+            const tf = Dt.onAfterRenderObservable.addOnce(ff);
             return () => {
-              gW.onAfterRenderObservable.remove(Wr)
+              Dt.onAfterRenderObservable.remove(tf)
             }
-          }), rr),
-          isolateHead(rr) {
-            const Wr = SW.getNodeNames(EW);
-            for (let or = 0; or < Wr.length; or++) "HeadMesh" !== Wr[or] && "__root__" !== Wr[or] && "TorsoNode" !== Wr[or] && SW.setNodeEnabled(EW, or, !1);
-            if (rr) {
-              const rr = SW.getNamedNode(EW, "HeadMesh");
-              SW.setNodeDisableColorWrite(EW, rr, !0, (rr => {
-                const Wr = new Nr.c(`${rr.name}_depthOnly`, rr.U_());
-                return Wr.disableColorWrite = !0, Wr
+          }), ff),
+          isolateHead(ff) {
+            const tf = Xt.getNodeNames(ot);
+            for (let If = 0; If < tf.length; If++) "HeadMesh" !== tf[If] && "__root__" !== tf[If] && "TorsoNode" !== tf[If] && Xt.setNodeEnabled(ot, If, !1);
+            if (ff) {
+              const ff = Xt.getNamedNode(ot, "HeadMesh");
+              Xt.setNodeDisableColorWrite(ot, ff, !0, (ff => {
+                const tf = new of.b(`${ff.name}_depthOnly`, ff.pW());
+                return tf.disableColorWrite = !0, tf
               }))
             }
-            SW.setPosition(EW, 0, -12, 0), zW.set(null), aW("pet", "pet_none"), aW("aura", "aura_none"), aW("walk", "walk_none")
+            Xt.setPosition(ot, 0, -12, 0), Jt.set(null), Qt("pet", "pet_none"), Qt("aura", "aura_none"), Qt("walk", "walk_none")
           },
-          fitOutfit: rr => {
-            DW.setFits(rr && "player" === this.framing)
+          fitOutfit: ff => {
+            rt.setFits(ff && "player" === this.framing)
           },
           isolatePet() {
-            const rr = SW.getNodeNames(EW).length;
-            for (let Wr = 0; Wr < rr; Wr++) SW.setNodeEnabled(EW, Wr, !1);
-            nW.YF(!1), aW("aura", "aura_none"), zW.set(null), UW.isolatePet()
+            const ff = Xt.getNodeNames(ot).length;
+            for (let tf = 0; tf < ff; tf++) Xt.setNodeEnabled(ot, tf, !1);
+            ut.XT(!1), Qt("aura", "aura_none"), Jt.set(null), Ut.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (or = zW) || void 0 === or || or.set(null);
-        const mr = rr.getBoundingClientRect();
-        CW(mr.width, mr.height), AW++, dW.stopRenderLoop(), dW.runRenderLoop((() => {
-          var rr, Wr, or, mr, xr;
-          const Vr = dW.getDeltaTime();
-          null === (rr = KW) || void 0 === rr || rr.write(Vr), null === (Wr = BW) || void 0 === Wr || Wr.render(Vr);
-          const Zr = performance.now() / 1e3;
-          null === (or = NW) || void 0 === or || or.writePoses(Zr), null === (mr = UW) || void 0 === mr || mr.writePose(Zr), null === (xr = zW) || void 0 === xr || xr.update(RW, DW.rise), gW.render()
+        }, this.closed = !1, this.resetCamera(), null === (If = Jt) || void 0 === If || If.set(null);
+        const bf = ff.getBoundingClientRect();
+        Yt(bf.width, bf.height), At++, ct.stopRenderLoop(), ct.runRenderLoop((() => {
+          var ff, tf, If, bf, ef;
+          const Lf = ct.getDeltaTime();
+          null === (ff = Ot) || void 0 === ff || ff.write(Lf), null === (tf = Ct) || void 0 === tf || tf.render(Lf);
+          const nf = performance.now() / 1e3;
+          null === (If = wt) || void 0 === If || If.writePoses(nf), null === (bf = Ut) || void 0 === bf || bf.writePose(nf), null === (ef = Jt) || void 0 === ef || ef.update(st, rt.rise), Dt.render()
         }))
       }
       isReady() {
-        return !!XW
+        return !!zt
       }
-      setCosmetic(rr, Wr) {
-        aW(rr, Wr)
+      setCosmetic(ff, tf) {
+        Qt(ff, tf)
       }
-      setArmour(rr) {}
-      setParked(rr) {}
-      setStill(rr) {}
-      setNametag(rr) {
-        var Wr;
-        null === (Wr = zW) || void 0 === Wr || Wr.set(rr)
+      setArmour(ff) {}
+      setParked(ff) {}
+      setStill(ff) {}
+      setNametag(ff) {
+        var tf;
+        null === (tf = Jt) || void 0 === tf || tf.set(ff)
       }
-      playEmote(rr) {
-        if (!BW) return;
-        if (!rr) return void BW.stopAnimation(Rr.g.Emote);
-        const Wr = (0, Zr.e)((0, dr.g)(rr).animation);
-        BW.startAnimation(Wr, Rr.g.Emote, 0, dr.b)
+      playEmote(ff) {
+        if (!Ct) return;
+        if (!ff) return void Ct.stopAnimation(af.g.Emote);
+        const tf = (0, nf.e)((0, Ef.g)(ff).animation);
+        Ct.startAnimation(tf, af.g.Emote, 0, Ef.d)
       }
-      async untilDrawn(rr) {
-        if (await QW(), "cape" === rr && nW) {
-          const rr = nW.material,
-            Wr = null === rr || void 0 === rr ? void 0 : rr.diffuseTexture;
-          Wr && !Wr.isReady() && (await new Promise((rr => {
-            Wr.onLoadObservable.addOnce((() => {
-              rr()
+      async untilDrawn(ff) {
+        if (await lt(), "cape" === ff && ut) {
+          const ff = ut.material,
+            tf = null === ff || void 0 === ff ? void 0 : ff.diffuseTexture;
+          tf && !tf.isReady() && (await new Promise((ff => {
+            tf.onLoadObservable.addOnce((() => {
+              ff()
             }))
-          })), await QW())
+          })), await lt())
         }
-        FW[rr] && (await FW[rr], await QW()), await gW.whenReadyAsync(), await new Promise((rr => {
-          gW.onAfterRenderObservable.addOnce((() => {
-            rr()
+        Bt[ff] && (await Bt[ff], await lt()), await Dt.whenReadyAsync(), await new Promise((ff => {
+          Dt.onAfterRenderObservable.addOnce((() => {
+            ff()
           }))
         }))
       }
-      setOrbit(rr) {
-        wW(rr)
+      setOrbit(ff) {
+        Vt(ff)
       }
       resetCamera() {
-        RW.inertialAlphaOffset = 0, RW.inertialBetaOffset = 0, RW.inertialRadiusOffset = 0, DW.setFits("player" === this.framing), wW(xW.c[this.framing])
+        st.inertialAlphaOffset = 0, st.inertialBetaOffset = 0, st.inertialRadiusOffset = 0, rt.setFits("player" === this.framing), Vt(nt.e[this.framing])
       }
-      resize(rr, Wr) {
-        CW(rr, Wr)
+      resize(ff, tf) {
+        Yt(ff, tf)
       }
       close() {
-        var rr;
-        this.closed || (this.closed = !0, AW--, 0 === AW && (dW.stopRenderLoop(), null === (rr = zW) || void 0 === rr || rr.set(null)))
+        var ff;
+        this.closed || (this.closed = !0, At--, 0 === At && (ct.stopRenderLoop(), null === (ff = Jt) || void 0 === ff || ff.set(null)))
       }
     }
 
-    function wW(rr) {
+    function Vt(ff) {
       let {
-        yaw: Wr,
-        pitch: or,
-        radius: mr,
-        target: xr
-      } = rr;
-      DW.orbit((() => {
-        RW.alpha = Wr, RW.beta = or, mr && (RW.radius = mr), xr && RW.target.set(xr[0], xr[1], xr[2])
+        yaw: tf,
+        pitch: If,
+        radius: bf,
+        target: ef
+      } = ff;
+      rt.orbit((() => {
+        st.alpha = tf, st.beta = If, bf && (st.radius = bf), ef && st.target.set(ef[0], ef[1], ef[2])
       }))
     }
 
-    function OW(rr, Wr) {
-      return rr.appendChild(lW), dW || function() {
-        dW = new gr.e(lW, !0, {
+    function jt(ff, tf) {
+      return ff.appendChild(Kt), ct || function() {
+        ct = new df.d(Kt, !0, {
           preserveDrawingBuffer: !0
         });
-        const rr = (0, xr.f)();
-        dW.K4 = rr.Yn.engine.K4, gW = new Xr.e(dW), gW.clearColor = new Br.f(0, 0, 0, 0), gW.ambientColor = new Br.d(1, 1, 1), RW = new nr.b("XE", 0, 0, 1, Sr.l.Zero(), gW), RW.attachControl(lW, !0), RW.panningSensibility = 0, DW = new yr(RW, LW, xW.c.player.pitch), pW = (0, mr.l)("Player", gW, !0).then((Wr => {
-          XW = Wr.meshApi, nW = Wr.capeMesh, SW = rr.Yn.o4, EW = (0, mr.e)("Player", LW, !0, !0), SW.setPosition(EW, 0, -LW, 0);
-          const or = SW.getNamedNode(EW, "BodyMesh");
-          SW.attachTransformNode(nW, EW, or), SW.set(EW, "aOpacity", 1), SW.h_(EW, "aOpacity", 1), NW = new Dr.d(gW, SW, EW), UW = new kr(gW, LW), zW = new ur(gW, LW), BW = new zr.b, BW.oE = rr, BW.thinInstMgr = SW, BW.u6 = EW, BW.O4 = SW.RH(EW, 0), BW.modelLifeformType = "Player", BW.nodeNameAliases = (0, mW.c)("Player").nodeNameAliases, KW = new WW(BW, NW);
-          const xr = nW.p_().boundingBox;
-          nW.position.y = ((24 - xr.maximum.y + xr.minimum.y) / 2 - 1 / 32) / LW, nW.position.z = -1 / LW, nW.rotationQuaternion = null;
-          const Vr = Math.PI / 18,
-            Zr = xr.maximum.y / LW;
-          nW.rotation.x = Vr;
-          const dr = Math.cos(Vr),
-            Rr = Math.sin(Vr);
-          nW.position.y += Zr * (1 - dr) + 0 * Rr, nW.position.z -= Zr * Rr + 0 * (1 - dr);
-          const gr = new Nr.c("capeMaterial", nW.U_());
-          nW.material = gr;
-          const Xr = new Br.d(1, 1, 1);
-          gr.diffuseColor = new Br.d, gr.specularColor = new Br.d, gr.emissiveColor = new Br.d, gr.ambientColor = new Br.d, Xr.scaleToRef(.43, gr.diffuseColor), Xr.scaleToRef(1.75, gr.ambientColor), gr.freeze();
-          const nr = new Er.c("light", new Sr.l(-.1, 1, -.3), gW);
-          nr.diffuse = new Br.d(1, 1, 1), nr.specular = new Br.d(1, 1, 1), nr.groundColor = new Br.d(.5, .5, .5)
+        const ff = (0, ef.i)();
+        ct.Kx = ff.Hs.engine.Kx, Dt = new sf.d(ct), Dt.clearColor = new Xf.g(0, 0, 0, 0), Dt.ambientColor = new Xf.e(1, 1, 1), st = new Df.b("Lz", 0, 0, 1, zf.n.Zero(), Dt), st.attachControl(Kt, !0), st.panningSensibility = 0, rt = new Ff(st, kt, nt.e.player.pitch), Tt = (0, bf.m)("Player", Dt, !0).then((tf => {
+          zt = tf.meshApi, ut = tf.capeMesh, Xt = ff.Hs.Cx, ot = (0, bf.g)("Player", kt, !0, !0), Xt.setPosition(ot, 0, -kt, 0);
+          const If = Xt.getNamedNode(ot, "BodyMesh");
+          Xt.attachTransformNode(ut, ot, If), Xt.set(ot, "aOpacity", 1), Xt.Fq(ot, "aOpacity", 1), wt = new Uf.b(Dt, Xt, ot), Ut = new Vf(Dt, kt), Jt = new Wf(Dt, kt), Ct = new wf.b, Ct.FD = ff, Ct.thinInstMgr = Xt, Ct.Ix = ot, Ct.vx = Xt.Ey(ot, 0), Ct.modelLifeformType = "Player", Ct.nodeNameAliases = (0, Lt.d)("Player").nodeNameAliases, Ot = new bt(Ct, wt);
+          const ef = ut.FW().boundingBox;
+          ut.position.y = ((24 - ef.maximum.y + ef.minimum.y) / 2 - 1 / 32) / kt, ut.position.z = -1 / kt, ut.rotationQuaternion = null;
+          const Lf = Math.PI / 18,
+            nf = ef.maximum.y / kt;
+          ut.rotation.x = Lf;
+          const Ef = Math.cos(Lf),
+            af = Math.sin(Lf);
+          ut.position.y += nf * (1 - Ef) + 0 * af, ut.position.z -= nf * af + 0 * (1 - Ef);
+          const df = new of.b("capeMaterial", ut.pW());
+          ut.material = df;
+          const sf = new Xf.e(1, 1, 1);
+          df.diffuseColor = new Xf.e, df.specularColor = new Xf.e, df.emissiveColor = new Xf.e, df.ambientColor = new Xf.e, sf.scaleToRef(.43, df.diffuseColor), sf.scaleToRef(1.75, df.ambientColor), df.freeze();
+          const Df = new uf.c("light", new zf.n(-.1, 1, -.3), Dt);
+          Df.diffuse = new Xf.e(1, 1, 1), Df.specular = new Xf.e(1, 1, 1), Df.groundColor = new Xf.e(.5, .5, .5)
         }))
-      }(), new fW(rr, Wr)
+      }(), new St(ff, tf)
     }
   },
-  39610: (rr, Wr, or) => {
-    function mr(rr, Wr, or) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(rr, Wr).getContext("2d", or);
-      const mr = document.createElement("canvas");
-      return mr.width = rr, mr.height = Wr, mr.getContext("2d", or)
+  37291: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Lf
+    });
+    var bf = If(1494);
+
+    function ef() {
+      var ff, tf;
+      return null !== (ff = null === (tf = screen.orientation) || void 0 === tf ? void 0 : tf.type) && void 0 !== ff ? ff : innerWidth > innerHeight ? "landscape" : "portrait"
+    }
+    const Lf = new class {
+      constructor() {
+        this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
+          document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
+        }
+      }
+      isHeld() {
+        return this.holding && ef() !== this.heldOrientation && (this.holding = !1), this.holding
+      }
+      hold() {
+        this.heldOrientation = ef(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, bf.mw)(new Error("Game view size held for 60 s"))
+        }), 6e4)
+      }
+      release() {
+        clearTimeout(this.longHoldTimer), this.releaseTimer = setTimeout((() => {
+          if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
+          else {
+            this.holding = !1;
+            for (const ff of this.resizers) ff()
+          }
+        }), 1e3)
+      }
+      heldSizer(ff) {
+        let tf = !1;
+        return () => {
+          if (tf && this.isHeld()) return null;
+          const If = ff();
+          return tf ||= null !== If, If
+        }
+      }
+      onRelease(ff) {
+        return this.resizers.add(ff), () => {
+          this.resizers.delete(ff)
+        }
+      }
+    }
+  },
+  39628: (ff, tf, If) => {
+    function bf(ff, tf, If) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ff, tf).getContext("2d", If);
+      const bf = document.createElement("canvas");
+      return bf.width = ff, bf.height = tf, bf.getContext("2d", If)
     }
 
-    function xr(rr, Wr) {
-      return rr.getContext("2d", Wr)
+    function ef(ff, tf) {
+      return ff.getContext("2d", tf)
     }
-    or.d(Wr, {
-      d: () => xr,
-      e: () => mr
+    If.d(tf, {
+      d: () => ef,
+      f: () => bf
     })
   },
-  43456: (rr, Wr, or) => {
-    function mr(rr, Wr, or) {
-      return new Promise((mr => {
-        const xr = setTimeout((() => {
-            Vr(), mr(null)
-          }), or),
-          Vr = Wr((() => {
-            clearTimeout(xr);
-            const Wr = rr();
-            mr(null === Wr ? null : function(rr) {
-              if (0 === rr.width || 0 === rr.height) return null;
-              const Wr = document.createElement("canvas");
-              Wr.width = rr.width, Wr.height = rr.height;
-              const or = Wr.getContext("2d");
-              return or ? (or.drawImage(rr, 0, 0), Wr) : null
-            }(Wr))
+  43483: (ff, tf, If) => {
+    function bf(ff, tf, If) {
+      return new Promise((bf => {
+        const ef = setTimeout((() => {
+            Lf(), bf(null)
+          }), If),
+          Lf = tf((() => {
+            clearTimeout(ef);
+            const tf = ff();
+            bf(null === tf ? null : function(ff) {
+              if (0 === ff.width || 0 === ff.height) return null;
+              const tf = document.createElement("canvas");
+              tf.width = ff.width, tf.height = ff.height;
+              const If = tf.getContext("2d");
+              return If ? (If.drawImage(ff, 0, 0), tf) : null
+            }(tf))
           }))
       }))
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      e: () => bf
     })
   },
-  39574: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => mr,
-      h: () => Vr
+  39589: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      f: () => Lf
     });
-    const mr = 4e5,
-      xr = 2;
+    const bf = 4e5,
+      ef = 2;
 
-    function Vr(rr, Wr, or) {
-      let [Vr, Zr] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [rr, Wr], dr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : mr, Rr = Math.min(Number.isFinite(or) && or > 0 ? or : 1, xr);
-      const gr = Math.max(0, Vr, rr) * Math.max(0, Zr, Wr) * Rr * Rr;
-      return gr > dr && (Rr *= Math.sqrt(dr / gr)), [Math.max(1, Math.floor(Math.max(0, rr) * Rr)), Math.max(1, Math.floor(Math.max(0, Wr) * Rr))]
+    function Lf(ff, tf, If) {
+      let [Lf, nf] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ff, tf], Ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : bf, af = Math.min(Number.isFinite(If) && If > 0 ? If : 1, ef);
+      const df = Math.max(0, Lf, ff) * Math.max(0, nf, tf) * af * af;
+      return df > Ef && (af *= Math.sqrt(Ef / df)), [Math.max(1, Math.floor(Math.max(0, ff) * af)), Math.max(1, Math.floor(Math.max(0, tf) * af))]
     }
   },
-  39689: (rr, Wr, or) => {
-    function mr() {
-      return or(39691)
+  39705: (ff, tf, If) => {
+    function bf() {
+      return If(39714)
     }
 
-    function xr() {
-      return or(39699)
+    function ef() {
+      return If(39723)
     }
 
-    function Vr(rr) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(rr)
+    function Lf(ff) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(ff)
     }
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => mr,
-      g: () => xr
+    If.d(tf, {
+      d: () => Lf,
+      h: () => bf,
+      l: () => ef
     })
   },
-  39691: (rr, Wr, or) => {
-    rr.exports = or.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  43489: (ff, tf, If) => {
+    var bf = {
+      "./cape_cow_cream.png": 30669,
+      "./cape_cow_normal.png": 30678,
+      "./cape_creator_level1.png": 30683,
+      "./cape_creator_level2.png": 30687,
+      "./cape_creator_level3.png": 30692,
+      "./cape_gift.png": 30700,
+      "./cape_none.png": 30708,
+      "./cape_pig.png": 30716,
+      "./cape_sheep.png": 30720,
+      "./cape_super.png": 30729,
+      "./cape_super_inverted.png": 30734,
+      "./cape_youtuber.png": 30742
+    };
+
+    function ef(ff) {
+      var tf = Lf(ff);
+      return If(tf)
+    }
+
+    function Lf(ff) {
+      if (!If.o(bf, ff)) {
+        var tf = new Error("Cannot find module '" + ff + "'");
+        throw tf.code = "MODULE_NOT_FOUND", tf
+      }
+      return bf[ff]
+    }
+    ef.keys = function() {
+      return Object.keys(bf)
+    }, ef.resolve = Lf, ff.exports = ef, ef.id = 43489
   },
-  39699: (rr, Wr, or) => {
-    rr.exports = or.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  39714: (ff, tf, If) => {
+    ff.exports = If.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  },
+  39723: (ff, tf, If) => {
+    ff.exports = If.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

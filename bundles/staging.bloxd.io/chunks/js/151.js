@@ -1,44 +1,44 @@
-/*! For license information please see u5xdw.151.b16602af.chunk.js.LICENSE.txt */
+/*! For license information please see b4ruis.151.a2ed671c.chunk.js.LICENSE.txt */
 export const id = 151;
 export const ids = [151];
 export const modules = {
-  8640: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      Graph: () => vr,
-      debug: () => ko,
-      default: () => co,
-      graphlib: () => Vr,
-      layout: () => Bo,
-      util: () => ho,
-      version: () => VW
+  8548: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      Graph: () => Nf,
+      debug: () => VI,
+      default: () => RI,
+      graphlib: () => Lf,
+      layout: () => oI,
+      util: () => jI,
+      version: () => Et
     });
-    var mr = Object.defineProperty,
-      xr = (rr, Wr, or) => ((rr, Wr, or) => Wr in rr ? mr(rr, Wr, {
+    var bf = Object.defineProperty,
+      ef = (ff, tf, If) => ((ff, tf, If) => tf in ff ? bf(ff, tf, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: or
-      }) : rr[Wr] = or)(rr, "symbol" != typeof Wr ? Wr + "" : Wr, or),
-      Vr = {};
-    ((rr, Wr) => {
-      for (var or in Wr) mr(rr, or, {
-        get: Wr[or],
+        value: If
+      }) : ff[tf] = If)(ff, "symbol" != typeof tf ? tf + "" : tf, If),
+      Lf = {};
+    ((ff, tf) => {
+      for (var If in tf) bf(ff, If, {
+        get: tf[If],
         enumerable: !0
       })
-    })(Vr, {
-      Graph: () => vr,
-      alg: () => zr
+    })(Lf, {
+      Graph: () => Nf,
+      alg: () => wf
     });
-    var Zr = Object.defineProperty,
-      dr = (rr, Wr) => {
-        for (var or in Wr) Zr(rr, or, {
-          get: Wr[or],
+    var nf = Object.defineProperty,
+      Ef = (ff, tf) => {
+        for (var If in tf) nf(ff, If, {
+          get: tf[If],
           enumerable: !0
         })
       },
-      Rr = class {
-        constructor(rr) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, rr && (this._isDirected = !("directed" in rr) || rr.directed, this._isMultigraph = "multigraph" in rr && rr.multigraph, this._isCompound = "compound" in rr && rr.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      af = class {
+        constructor(ff) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, ff && (this._isDirected = !("directed" in ff) || ff.directed, this._isMultigraph = "multigraph" in ff && ff.multigraph, this._isCompound = "compound" in ff && ff.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(rr) {
-          return this._label = rr, this
+        setGraph(ff) {
+          return this._label = ff, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(rr) {
-          return this._defaultNodeLabelFn = "function" != typeof rr ? () => rr : rr, this
+        setDefaultNodeLabel(ff) {
+          return this._defaultNodeLabelFn = "function" != typeof ff ? () => ff : ff, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((rr => 0 === Object.keys(this._in[rr]).length))
+          return this.nodes().filter((ff => 0 === Object.keys(this._in[ff]).length))
         }
         sinks() {
-          return this.nodes().filter((rr => 0 === Object.keys(this._out[rr]).length))
+          return this.nodes().filter((ff => 0 === Object.keys(this._out[ff]).length))
         }
-        setNodes(rr, Wr) {
-          return rr.forEach((rr => {
-            void 0 !== Wr ? this.setNode(rr, Wr) : this.setNode(rr)
+        setNodes(ff, tf) {
+          return ff.forEach((ff => {
+            void 0 !== tf ? this.setNode(ff, tf) : this.setNode(ff)
           })), this
         }
-        setNode(rr, Wr) {
-          return rr in this._nodes ? (arguments.length > 1 && (this._nodes[rr] = Wr), this) : (this._nodes[rr] = arguments.length > 1 ? Wr : this._defaultNodeLabelFn(rr), this._isCompound && (this._parent[rr] = "\0", this._children[rr] = {}, this._children["\0"][rr] = !0), this._in[rr] = {}, this._preds[rr] = {}, this._out[rr] = {}, this._sucs[rr] = {}, ++this._nodeCount, this)
+        setNode(ff, tf) {
+          return ff in this._nodes ? (arguments.length > 1 && (this._nodes[ff] = tf), this) : (this._nodes[ff] = arguments.length > 1 ? tf : this._defaultNodeLabelFn(ff), this._isCompound && (this._parent[ff] = "\0", this._children[ff] = {}, this._children["\0"][ff] = !0), this._in[ff] = {}, this._preds[ff] = {}, this._out[ff] = {}, this._sucs[ff] = {}, ++this._nodeCount, this)
         }
-        node(rr) {
-          return this._nodes[rr]
+        node(ff) {
+          return this._nodes[ff]
         }
-        hasNode(rr) {
-          return rr in this._nodes
+        hasNode(ff) {
+          return ff in this._nodes
         }
-        removeNode(rr) {
-          if (rr in this._nodes) {
-            let Wr = rr => this.removeEdge(this._edgeObjs[rr]);
-            delete this._nodes[rr], this._isCompound && (this._removeFromParentsChildList(rr), delete this._parent[rr], this.children(rr).forEach((rr => {
-              this.setParent(rr)
-            })), delete this._children[rr]), Object.keys(this._in[rr]).forEach(Wr), delete this._in[rr], delete this._preds[rr], Object.keys(this._out[rr]).forEach(Wr), delete this._out[rr], delete this._sucs[rr], --this._nodeCount
+        removeNode(ff) {
+          if (ff in this._nodes) {
+            let tf = ff => this.removeEdge(this._edgeObjs[ff]);
+            delete this._nodes[ff], this._isCompound && (this._removeFromParentsChildList(ff), delete this._parent[ff], this.children(ff).forEach((ff => {
+              this.setParent(ff)
+            })), delete this._children[ff]), Object.keys(this._in[ff]).forEach(tf), delete this._in[ff], delete this._preds[ff], Object.keys(this._out[ff]).forEach(tf), delete this._out[ff], delete this._sucs[ff], --this._nodeCount
           }
           return this
         }
-        setParent(rr, Wr) {
+        setParent(ff, tf) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === Wr) Wr = "\0";
+          if (void 0 === tf) tf = "\0";
           else {
-            for (let or = Wr += ""; void 0 !== or; or = this.parent(or))
-              if (or === rr) throw new Error("Setting " + Wr + " as parent of " + rr + " would create a cycle");
-            this.setNode(Wr)
+            for (let If = tf += ""; void 0 !== If; If = this.parent(If))
+              if (If === ff) throw new Error("Setting " + tf + " as parent of " + ff + " would create a cycle");
+            this.setNode(tf)
           }
-          return this.setNode(rr), this._removeFromParentsChildList(rr), this._parent[rr] = Wr, this._children[Wr][rr] = !0, this
+          return this.setNode(ff), this._removeFromParentsChildList(ff), this._parent[ff] = tf, this._children[tf][ff] = !0, this
         }
-        parent(rr) {
+        parent(ff) {
           if (this._isCompound) {
-            let Wr = this._parent[rr];
-            if ("\0" !== Wr) return Wr
+            let tf = this._parent[ff];
+            if ("\0" !== tf) return tf
           }
         }
         children() {
-          let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let Wr = this._children[rr];
-            if (Wr) return Object.keys(Wr)
+            let tf = this._children[ff];
+            if (tf) return Object.keys(tf)
           } else {
-            if ("\0" === rr) return this.nodes();
-            if (this.hasNode(rr)) return []
+            if ("\0" === ff) return this.nodes();
+            if (this.hasNode(ff)) return []
           }
           return []
         }
-        predecessors(rr) {
-          let Wr = this._preds[rr];
-          if (Wr) return Object.keys(Wr)
+        predecessors(ff) {
+          let tf = this._preds[ff];
+          if (tf) return Object.keys(tf)
         }
-        successors(rr) {
-          let Wr = this._sucs[rr];
-          if (Wr) return Object.keys(Wr)
+        successors(ff) {
+          let tf = this._sucs[ff];
+          if (tf) return Object.keys(tf)
         }
-        neighbors(rr) {
-          let Wr = this.predecessors(rr);
-          if (Wr) {
-            let or = new Set(Wr),
-              mr = this.successors(rr);
-            if (mr)
-              for (let rr of mr) or.add(rr);
-            return Array.from(or.values())
+        neighbors(ff) {
+          let tf = this.predecessors(ff);
+          if (tf) {
+            let If = new Set(tf),
+              bf = this.successors(ff);
+            if (bf)
+              for (let ff of bf) If.add(ff);
+            return Array.from(If.values())
           }
         }
-        isLeaf(rr) {
-          var Wr;
-          let or;
-          return or = this.isDirected() ? this.successors(rr) : this.neighbors(rr), 0 === (null != (Wr = null == or ? void 0 : or.length) ? Wr : 0)
+        isLeaf(ff) {
+          var tf;
+          let If;
+          return If = this.isDirected() ? this.successors(ff) : this.neighbors(ff), 0 === (null != (tf = null == If ? void 0 : If.length) ? tf : 0)
         }
-        filterNodes(rr) {
-          let Wr = new this.constructor({
+        filterNodes(ff) {
+          let tf = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          Wr.setGraph(this.graph()), Object.entries(this._nodes).forEach((or => {
-            let [mr, xr] = or;
-            rr(mr) && Wr.setNode(mr, xr)
-          })), Object.values(this._edgeObjs).forEach((rr => {
-            Wr.hasNode(rr.v) && Wr.hasNode(rr.w) && Wr.setEdge(rr, this.edge(rr))
+          tf.setGraph(this.graph()), Object.entries(this._nodes).forEach((If => {
+            let [bf, ef] = If;
+            ff(bf) && tf.setNode(bf, ef)
+          })), Object.values(this._edgeObjs).forEach((ff => {
+            tf.hasNode(ff.v) && tf.hasNode(ff.w) && tf.setEdge(ff, this.edge(ff))
           }));
-          let or = {},
-            mr = rr => {
-              let xr = this.parent(rr);
-              return !xr || Wr.hasNode(xr) ? (or[rr] = xr, xr) : xr in or ? or[xr] : mr(xr)
+          let If = {},
+            bf = ff => {
+              let ef = this.parent(ff);
+              return !ef || tf.hasNode(ef) ? (If[ff] = ef, ef) : ef in If ? If[ef] : bf(ef)
             };
-          return this._isCompound && Wr.nodes().forEach((rr => Wr.setParent(rr, mr(rr)))), Wr
+          return this._isCompound && tf.nodes().forEach((ff => tf.setParent(ff, bf(ff)))), tf
         }
-        setDefaultEdgeLabel(rr) {
-          return this._defaultEdgeLabelFn = "function" != typeof rr ? () => rr : rr, this
+        setDefaultEdgeLabel(ff) {
+          return this._defaultEdgeLabelFn = "function" != typeof ff ? () => ff : ff, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(rr, Wr) {
-          return rr.reduce(((rr, or) => (void 0 !== Wr ? this.setEdge(rr, or, Wr) : this.setEdge(rr, or), or))), this
+        setPath(ff, tf) {
+          return ff.reduce(((ff, If) => (void 0 !== tf ? this.setEdge(ff, If, tf) : this.setEdge(ff, If), If))), this
         }
-        setEdge(rr, Wr, or, mr) {
-          let xr, Vr, Zr, dr, Rr = !1;
-          "object" == typeof rr && null !== rr && "v" in rr ? (xr = rr.v, Vr = rr.w, Zr = rr.name, 2 === arguments.length && (dr = Wr, Rr = !0)) : (xr = rr, Vr = Wr, Zr = mr, arguments.length > 2 && (dr = or, Rr = !0)), xr = "" + xr, Vr = "" + Vr, void 0 !== Zr && (Zr = "" + Zr);
-          let Xr = nr(this._isDirected, xr, Vr, Zr);
-          if (Xr in this._edgeLabels) return Rr && (this._edgeLabels[Xr] = dr), this;
-          if (void 0 !== Zr && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(xr), this.setNode(Vr), this._edgeLabels[Xr] = Rr ? dr : this._defaultEdgeLabelFn(xr, Vr, Zr);
-          let Sr = function(rr, Wr, or, mr) {
-            let xr = "" + Wr,
-              Vr = "" + or;
-            if (!rr && xr > Vr) {
-              let rr = xr;
-              xr = Vr, Vr = rr
+        setEdge(ff, tf, If, bf) {
+          let ef, Lf, nf, Ef, af = !1;
+          "object" == typeof ff && null !== ff && "v" in ff ? (ef = ff.v, Lf = ff.w, nf = ff.name, 2 === arguments.length && (Ef = tf, af = !0)) : (ef = ff, Lf = tf, nf = bf, arguments.length > 2 && (Ef = If, af = !0)), ef = "" + ef, Lf = "" + Lf, void 0 !== nf && (nf = "" + nf);
+          let sf = Df(this._isDirected, ef, Lf, nf);
+          if (sf in this._edgeLabels) return af && (this._edgeLabels[sf] = Ef), this;
+          if (void 0 !== nf && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(ef), this.setNode(Lf), this._edgeLabels[sf] = af ? Ef : this._defaultEdgeLabelFn(ef, Lf, nf);
+          let zf = function(ff, tf, If, bf) {
+            let ef = "" + tf,
+              Lf = "" + If;
+            if (!ff && ef > Lf) {
+              let ff = ef;
+              ef = Lf, Lf = ff
             }
-            let Zr = {
-              v: xr,
-              w: Vr
+            let nf = {
+              v: ef,
+              w: Lf
             };
-            return mr && (Zr.name = mr), Zr
-          }(this._isDirected, xr, Vr, Zr);
-          return xr = Sr.v, Vr = Sr.w, Object.freeze(Sr), this._edgeObjs[Xr] = Sr, gr(this._preds[Vr], xr), gr(this._sucs[xr], Vr), this._in[Vr][Xr] = Sr, this._out[xr][Xr] = Sr, this._edgeCount++, this
+            return bf && (nf.name = bf), nf
+          }(this._isDirected, ef, Lf, nf);
+          return ef = zf.v, Lf = zf.w, Object.freeze(zf), this._edgeObjs[sf] = zf, df(this._preds[Lf], ef), df(this._sucs[ef], Lf), this._in[Lf][sf] = zf, this._out[ef][sf] = zf, this._edgeCount++, this
         }
-        edge(rr, Wr, or) {
-          let mr = 1 === arguments.length ? Sr(this._isDirected, rr) : nr(this._isDirected, rr, Wr, or);
-          return this._edgeLabels[mr]
+        edge(ff, tf, If) {
+          let bf = 1 === arguments.length ? zf(this._isDirected, ff) : Df(this._isDirected, ff, tf, If);
+          return this._edgeLabels[bf]
         }
-        edgeAsObj(rr, Wr, or) {
-          let mr = 1 === arguments.length ? this.edge(rr) : this.edge(rr, Wr, or);
-          return "object" != typeof mr || null === mr ? {
-            label: mr
-          } : mr
+        edgeAsObj(ff, tf, If) {
+          let bf = 1 === arguments.length ? this.edge(ff) : this.edge(ff, tf, If);
+          return "object" != typeof bf || null === bf ? {
+            label: bf
+          } : bf
         }
-        hasEdge(rr, Wr, or) {
-          return (1 === arguments.length ? Sr(this._isDirected, rr) : nr(this._isDirected, rr, Wr, or)) in this._edgeLabels
+        hasEdge(ff, tf, If) {
+          return (1 === arguments.length ? zf(this._isDirected, ff) : Df(this._isDirected, ff, tf, If)) in this._edgeLabels
         }
-        removeEdge(rr, Wr, or) {
-          let mr = 1 === arguments.length ? Sr(this._isDirected, rr) : nr(this._isDirected, rr, Wr, or),
-            xr = this._edgeObjs[mr];
-          if (xr) {
-            let rr = xr.v,
-              Wr = xr.w;
-            delete this._edgeLabels[mr], delete this._edgeObjs[mr], Xr(this._preds[Wr], rr), Xr(this._sucs[rr], Wr), delete this._in[Wr][mr], delete this._out[rr][mr], this._edgeCount--
+        removeEdge(ff, tf, If) {
+          let bf = 1 === arguments.length ? zf(this._isDirected, ff) : Df(this._isDirected, ff, tf, If),
+            ef = this._edgeObjs[bf];
+          if (ef) {
+            let ff = ef.v,
+              tf = ef.w;
+            delete this._edgeLabels[bf], delete this._edgeObjs[bf], sf(this._preds[tf], ff), sf(this._sucs[ff], tf), delete this._in[tf][bf], delete this._out[ff][bf], this._edgeCount--
           }
           return this
         }
-        inEdges(rr, Wr) {
-          return this.isDirected() ? this.filterEdges(this._in[rr], rr, Wr) : this.nodeEdges(rr, Wr)
+        inEdges(ff, tf) {
+          return this.isDirected() ? this.filterEdges(this._in[ff], ff, tf) : this.nodeEdges(ff, tf)
         }
-        outEdges(rr, Wr) {
-          return this.isDirected() ? this.filterEdges(this._out[rr], rr, Wr) : this.nodeEdges(rr, Wr)
+        outEdges(ff, tf) {
+          return this.isDirected() ? this.filterEdges(this._out[ff], ff, tf) : this.nodeEdges(ff, tf)
         }
-        nodeEdges(rr, Wr) {
-          if (rr in this._nodes) return this.filterEdges({
-            ...this._in[rr],
-            ...this._out[rr]
-          }, rr, Wr)
+        nodeEdges(ff, tf) {
+          if (ff in this._nodes) return this.filterEdges({
+            ...this._in[ff],
+            ...this._out[ff]
+          }, ff, tf)
         }
-        _removeFromParentsChildList(rr) {
-          delete this._children[this._parent[rr]][rr]
+        _removeFromParentsChildList(ff) {
+          delete this._children[this._parent[ff]][ff]
         }
-        filterEdges(rr, Wr, or) {
-          if (!rr) return;
-          let mr = Object.values(rr);
-          return or ? mr.filter((rr => rr.v === Wr && rr.w === or || rr.v === or && rr.w === Wr)) : mr
+        filterEdges(ff, tf, If) {
+          if (!ff) return;
+          let bf = Object.values(ff);
+          return If ? bf.filter((ff => ff.v === tf && ff.w === If || ff.v === If && ff.w === tf)) : bf
         }
       };
 
-    function gr(rr, Wr) {
-      rr[Wr] ? rr[Wr]++ : rr[Wr] = 1
+    function df(ff, tf) {
+      ff[tf] ? ff[tf]++ : ff[tf] = 1
     }
 
-    function Xr(rr, Wr) {
-      void 0 !== rr[Wr] && !--rr[Wr] && delete rr[Wr]
+    function sf(ff, tf) {
+      void 0 !== ff[tf] && !--ff[tf] && delete ff[tf]
     }
 
-    function nr(rr, Wr, or, mr) {
-      let xr = "" + Wr,
-        Vr = "" + or;
-      if (!rr && xr > Vr) {
-        let rr = xr;
-        xr = Vr, Vr = rr
+    function Df(ff, tf, If, bf) {
+      let ef = "" + tf,
+        Lf = "" + If;
+      if (!ff && ef > Lf) {
+        let ff = ef;
+        ef = Lf, Lf = ff
       }
-      return xr + "\x01" + Vr + "\x01" + (void 0 === mr ? "\0" : mr)
+      return ef + "\x01" + Lf + "\x01" + (void 0 === bf ? "\0" : bf)
     }
 
-    function Sr(rr, Wr) {
-      return nr(rr, Wr.v, Wr.w, Wr.name)
+    function zf(ff, tf) {
+      return Df(ff, tf.v, tf.w, tf.name)
     }
 
-    function Er(rr) {
-      let Wr = {
+    function uf(ff) {
+      let tf = {
           options: {
-            directed: rr.isDirected(),
-            multigraph: rr.isMultigraph(),
-            compound: rr.isCompound()
+            directed: ff.isDirected(),
+            multigraph: ff.isMultigraph(),
+            compound: ff.isCompound()
           },
-          nodes: Br(rr),
-          edges: Nr(rr)
+          nodes: Xf(ff),
+          edges: of(ff)
         },
-        or = rr.graph();
-      return void 0 !== or && (Wr.value = structuredClone(or)), Wr
+        If = ff.graph();
+      return void 0 !== If && (tf.value = structuredClone(If)), tf
     }
 
-    function Br(rr) {
-      return rr.nodes().map((Wr => {
-        let or = rr.node(Wr),
-          mr = rr.parent(Wr),
-          xr = {
-            v: Wr
+    function Xf(ff) {
+      return ff.nodes().map((tf => {
+        let If = ff.node(tf),
+          bf = ff.parent(tf),
+          ef = {
+            v: tf
           };
-        return void 0 !== or && (xr.value = or), void 0 !== mr && (xr.parent = mr), xr
+        return void 0 !== If && (ef.value = If), void 0 !== bf && (ef.parent = bf), ef
       }))
     }
 
-    function Nr(rr) {
-      return rr.edges().map((Wr => {
-        let or = rr.edge(Wr),
-          mr = {
-            v: Wr.v,
-            w: Wr.w
+    function of(ff) {
+      return ff.edges().map((tf => {
+        let If = ff.edge(tf),
+          bf = {
+            v: tf.v,
+            w: tf.w
           };
-        return void 0 !== Wr.name && (mr.name = Wr.name), void 0 !== or && (mr.value = or), mr
+        return void 0 !== tf.name && (bf.name = tf.name), void 0 !== If && (bf.value = If), bf
       }))
     }
 
-    function Ur(rr) {
-      let Wr = new Rr(rr.options);
-      return void 0 !== rr.value && Wr.setGraph(rr.value), rr.nodes.forEach((rr => {
-        Wr.setNode(rr.v, rr.value), rr.parent && Wr.setParent(rr.v, rr.parent)
-      })), rr.edges.forEach((rr => {
-        Wr.setEdge({
-          v: rr.v,
-          w: rr.w,
-          name: rr.name
-        }, rr.value)
-      })), Wr
+    function Cf(ff) {
+      let tf = new af(ff.options);
+      return void 0 !== ff.value && tf.setGraph(ff.value), ff.nodes.forEach((ff => {
+        tf.setNode(ff.v, ff.value), ff.parent && tf.setParent(ff.v, ff.parent)
+      })), ff.edges.forEach((ff => {
+        tf.setEdge({
+          v: ff.v,
+          w: ff.w,
+          name: ff.name
+        }, ff.value)
+      })), tf
     }
-    dr({}, {
-      read: () => Ur,
-      write: () => Er
+    Ef({}, {
+      read: () => Cf,
+      write: () => uf
     });
-    var zr = {};
-    dr(zr, {
-      CycleException: () => wr,
-      bellmanFord: () => pr,
-      components: () => Kr,
-      dijkstra: () => Qr,
-      dijkstraAll: () => Fr,
-      findCycles: () => Cr,
-      floydWarshall: () => fr,
-      isAcyclic: () => kr,
-      postorder: () => Gr,
-      preorder: () => tr,
-      prim: () => er,
-      shortestPaths: () => Ir,
-      tarjan: () => ar,
-      topsort: () => Or
+    var wf = {};
+    Ef(wf, {
+      CycleException: () => Af,
+      bellmanFord: () => Jf,
+      components: () => rf,
+      dijkstra: () => kf,
+      dijkstraAll: () => Kf,
+      findCycles: () => Bf,
+      floydWarshall: () => Yf,
+      isAcyclic: () => Vf,
+      postorder: () => yf,
+      preorder: () => mf,
+      prim: () => hf,
+      shortestPaths: () => vf,
+      tarjan: () => lf,
+      topsort: () => Sf
     });
-    var Dr = () => 1;
+    var Uf = () => 1;
 
-    function pr(rr, Wr, or, mr) {
-      return function(rr, Wr, or, mr) {
-        let xr, Vr = {},
-          Zr = 0,
-          dr = rr.nodes(),
-          Rr = function(rr) {
-            let Wr = Vr[rr.v],
-              mr = Vr[rr.w];
-            if (!Wr || !mr) return;
-            let Zr = or(rr);
-            Wr.QS + Zr < mr.QS && (Vr[rr.w] = {
-              QS: Wr.QS + Zr,
-              predecessor: rr.v
-            }, xr = !0)
+    function Jf(ff, tf, If, bf) {
+      return function(ff, tf, If, bf) {
+        let ef, Lf = {},
+          nf = 0,
+          Ef = ff.nodes(),
+          af = function(ff) {
+            let tf = Lf[ff.v],
+              bf = Lf[ff.w];
+            if (!tf || !bf) return;
+            let nf = If(ff);
+            tf.UD + nf < bf.UD && (Lf[ff.w] = {
+              UD: tf.UD + nf,
+              predecessor: ff.v
+            }, ef = !0)
           },
-          gr = function() {
-            dr.forEach((function(rr) {
-              mr(rr).forEach((function(Wr) {
-                let or = Wr.v === rr ? Wr.v : Wr.w,
-                  mr = or === Wr.v ? Wr.w : Wr.v;
-                Rr({
-                  v: or,
-                  w: mr
+          df = function() {
+            Ef.forEach((function(ff) {
+              bf(ff).forEach((function(tf) {
+                let If = tf.v === ff ? tf.v : tf.w,
+                  bf = If === tf.v ? tf.w : tf.v;
+                af({
+                  v: If,
+                  w: bf
                 })
               }))
             }))
           };
-        dr.forEach((function(rr) {
-          let or = rr === Wr ? 0 : Number.POSITIVE_INFINITY;
-          Vr[rr] = {
-            QS: or,
+        Ef.forEach((function(ff) {
+          let If = ff === tf ? 0 : Number.POSITIVE_INFINITY;
+          Lf[ff] = {
+            UD: If,
             predecessor: ""
           }
         }));
-        let Xr = dr.length;
-        for (let nr = 1; nr < Xr && (xr = !1, Zr++, gr(), xr); nr++);
-        if (Zr === Xr - 1 && (xr = !1, gr(), xr)) throw new Error("The graph contains a negative weight cycle");
-        return Vr
-      }(rr, String(Wr), or || Dr, mr || function(Wr) {
-        var or;
-        return null != (or = rr.outEdges(Wr)) ? or : []
+        let sf = Ef.length;
+        for (let Df = 1; Df < sf && (ef = !1, nf++, df(), ef); Df++);
+        if (nf === sf - 1 && (ef = !1, df(), ef)) throw new Error("The graph contains a negative weight cycle");
+        return Lf
+      }(ff, String(tf), If || Uf, bf || function(tf) {
+        var If;
+        return null != (If = ff.outEdges(tf)) ? If : []
       })
     }
 
-    function Kr(rr) {
-      let Wr, or = {},
-        mr = [];
+    function rf(ff) {
+      let tf, If = {},
+        bf = [];
 
-      function xr(mr) {
-        var Vr, Zr;
-        mr in or || (or[mr] = !0, Wr.push(mr), null == (Vr = rr.successors(mr)) || Vr.forEach(xr), null == (Zr = rr.predecessors(mr)) || Zr.forEach(xr))
+      function ef(bf) {
+        var Lf, nf;
+        bf in If || (If[bf] = !0, tf.push(bf), null == (Lf = ff.successors(bf)) || Lf.forEach(ef), null == (nf = ff.predecessors(bf)) || nf.forEach(ef))
       }
-      return rr.nodes().forEach((function(rr) {
-        Wr = [], xr(rr), Wr.length && mr.push(Wr)
-      })), mr
+      return ff.nodes().forEach((function(ff) {
+        tf = [], ef(ff), tf.length && bf.push(tf)
+      })), bf
     }
-    var Lr = class {
+    var Tf = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1914 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((rr => rr.key))
+          return this._arr.map((ff => ff.key))
         }
-        has(rr) {
-          return rr in this._keyIndices
+        has(ff) {
+          return ff in this._keyIndices
         }
-        priority(rr) {
-          let Wr = this._keyIndices[rr];
-          if (void 0 !== Wr) return this._arr[Wr].priority
+        priority(ff) {
+          let tf = this._keyIndices[ff];
+          if (void 0 !== tf) return this._arr[tf].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(rr, Wr) {
-          let or = this._keyIndices,
-            mr = String(rr);
-          if (!(mr in or)) {
-            let rr = this._arr,
-              xr = rr.length;
-            return or[mr] = xr, rr.push({
-              key: mr,
-              priority: Wr
-            }), this._decrease(xr), !0
+        add(ff, tf) {
+          let If = this._keyIndices,
+            bf = String(ff);
+          if (!(bf in If)) {
+            let ff = this._arr,
+              ef = ff.length;
+            return If[bf] = ef, ff.push({
+              key: bf,
+              priority: tf
+            }), this._decrease(ef), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let rr = this._arr.pop();
-          return delete this._keyIndices[rr.key], this._heapify(0), rr.key
+          let ff = this._arr.pop();
+          return delete this._keyIndices[ff.key], this._heapify(0), ff.key
         }
-        decrease(rr, Wr) {
-          let or = this._keyIndices[rr];
-          if (void 0 === or) throw new Error(`Key not found: ${rr}`);
-          let mr = this._arr[or].priority;
-          if (Wr > mr) throw new Error(`New priority is greater than current priority. Key: ${rr} Old: ${mr} New: ${Wr}`);
-          this._arr[or].priority = Wr, this._decrease(or)
+        decrease(ff, tf) {
+          let If = this._keyIndices[ff];
+          if (void 0 === If) throw new Error(`Key not found: ${ff}`);
+          let bf = this._arr[If].priority;
+          if (tf > bf) throw new Error(`New priority is greater than current priority. Key: ${ff} Old: ${bf} New: ${tf}`);
+          this._arr[If].priority = tf, this._decrease(If)
         }
-        _heapify(rr) {
-          let Wr = this._arr,
-            or = 2 * rr,
-            mr = or + 1,
-            xr = rr;
-          or < Wr.length && (xr = Wr[or].priority < Wr[xr].priority ? or : xr, mr < Wr.length && (xr = Wr[mr].priority < Wr[xr].priority ? mr : xr), xr !== rr && (this._swap(rr, xr), this._heapify(xr)))
+        _heapify(ff) {
+          let tf = this._arr,
+            If = 2 * ff,
+            bf = If + 1,
+            ef = ff;
+          If < tf.length && (ef = tf[If].priority < tf[ef].priority ? If : ef, bf < tf.length && (ef = tf[bf].priority < tf[ef].priority ? bf : ef), ef !== ff && (this._swap(ff, ef), this._heapify(ef)))
         }
-        _decrease(rr) {
-          let Wr, or = this._arr,
-            mr = or[rr].priority;
-          for (; 0 !== rr && (Wr = rr >> 1, !(or[Wr].priority < mr));) this._swap(rr, Wr), rr = Wr
+        _decrease(ff) {
+          let tf, If = this._arr,
+            bf = If[ff].priority;
+          for (; 0 !== ff && (tf = ff >> 1, !(If[tf].priority < bf));) this._swap(ff, tf), ff = tf
         }
-        _swap(rr, Wr) {
-          let or = this._arr,
-            mr = this._keyIndices,
-            xr = or[rr],
-            Vr = or[Wr];
-          or[rr] = Vr, or[Wr] = xr, mr[Vr.key] = rr, mr[xr.key] = Wr
+        _swap(ff, tf) {
+          let If = this._arr,
+            bf = this._keyIndices,
+            ef = If[ff],
+            Lf = If[tf];
+          If[ff] = Lf, If[tf] = ef, bf[Lf.key] = ff, bf[ef.key] = tf
         }
       },
-      lr = () => 1;
+      Of = () => 1;
 
-    function Qr(rr, Wr, or, mr) {
-      return function(rr, Wr, or, mr) {
-        let xr, Vr, Zr = {},
-          dr = new Lr,
-          Rr = function(rr) {
-            let Wr = rr.v !== xr ? rr.v : rr.w,
-              mr = Zr[Wr];
-            if (!mr) return;
-            let Rr = or(rr),
-              gr = Vr.QS + Rr;
-            if (Rr < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + rr + " Weight: " + Rr);
-            gr < mr.QS && (mr.QS = gr, mr.predecessor = xr, dr.decrease(Wr, gr))
+    function kf(ff, tf, If, bf) {
+      return function(ff, tf, If, bf) {
+        let ef, Lf, nf = {},
+          Ef = new Tf,
+          af = function(ff) {
+            let tf = ff.v !== ef ? ff.v : ff.w,
+              bf = nf[tf];
+            if (!bf) return;
+            let af = If(ff),
+              df = Lf.UD + af;
+            if (af < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + ff + " Weight: " + af);
+            df < bf.UD && (bf.UD = df, bf.predecessor = ef, Ef.decrease(tf, df))
           };
-        for (rr.nodes().forEach((function(rr) {
-            let or = rr === Wr ? 0 : Number.POSITIVE_INFINITY;
-            Zr[rr] = {
-              QS: or,
+        for (ff.nodes().forEach((function(ff) {
+            let If = ff === tf ? 0 : Number.POSITIVE_INFINITY;
+            nf[ff] = {
+              UD: If,
               predecessor: ""
-            }, dr.add(rr, or)
-          })); dr.size() > 0;) {
-          xr = dr.removeMin();
-          let rr = Zr[xr];
-          if (!rr || rr.QS === Number.POSITIVE_INFINITY) break;
-          Vr = rr, mr(xr).forEach(Rr)
+            }, Ef.add(ff, If)
+          })); Ef.size() > 0;) {
+          ef = Ef.removeMin();
+          let ff = nf[ef];
+          if (!ff || ff.UD === Number.POSITIVE_INFINITY) break;
+          Lf = ff, bf(ef).forEach(af)
         }
-        return Zr
-      }(rr, String(Wr), or || lr, mr || function(Wr) {
-        var or;
-        return null != (or = rr.outEdges(Wr)) ? or : []
+        return nf
+      }(ff, String(tf), If || Of, bf || function(tf) {
+        var If;
+        return null != (If = ff.outEdges(tf)) ? If : []
       })
     }
 
-    function Fr(rr, Wr, or) {
-      return rr.nodes().reduce((function(mr, xr) {
-        return mr[xr] = Qr(rr, xr, Wr, or), mr
+    function Kf(ff, tf, If) {
+      return ff.nodes().reduce((function(bf, ef) {
+        return bf[ef] = kf(ff, ef, tf, If), bf
       }), {})
     }
 
-    function ar(rr) {
-      let Wr = 0,
-        or = [],
-        mr = {},
-        xr = [];
+    function lf(ff) {
+      let tf = 0,
+        If = [],
+        bf = {},
+        ef = [];
 
-      function Vr(Zr) {
-        var dr;
-        let Rr = mr[Zr] = {
+      function Lf(nf) {
+        var Ef;
+        let af = bf[nf] = {
           onStack: !0,
-          lowlink: Wr,
-          index: Wr++
+          lowlink: tf,
+          index: tf++
         };
-        if (or.push(Zr), null == (dr = rr.successors(Zr)) || dr.forEach((function(rr) {
-            if (rr in mr) {
-              let Wr = mr[rr];
-              null != Wr && Wr.onStack && (Rr.lowlink = Math.min(Rr.lowlink, Wr.index))
+        if (If.push(nf), null == (Ef = ff.successors(nf)) || Ef.forEach((function(ff) {
+            if (ff in bf) {
+              let tf = bf[ff];
+              null != tf && tf.onStack && (af.lowlink = Math.min(af.lowlink, tf.index))
             } else {
-              Vr(rr);
-              let Wr = mr[rr];
-              Wr && (Rr.lowlink = Math.min(Rr.lowlink, Wr.lowlink))
+              Lf(ff);
+              let tf = bf[ff];
+              tf && (af.lowlink = Math.min(af.lowlink, tf.lowlink))
             }
-          })), Rr.lowlink === Rr.index) {
-          let rr, Wr = [];
+          })), af.lowlink === af.index) {
+          let ff, tf = [];
           do {
-            rr = or.pop();
-            let xr = mr[rr];
-            xr && (xr.onStack = !1), Wr.push(rr)
-          } while (Zr !== rr);
-          xr.push(Wr)
+            ff = If.pop();
+            let ef = bf[ff];
+            ef && (ef.onStack = !1), tf.push(ff)
+          } while (nf !== ff);
+          ef.push(tf)
         }
       }
-      return rr.nodes().forEach((function(rr) {
-        rr in mr || Vr(rr)
-      })), xr
+      return ff.nodes().forEach((function(ff) {
+        ff in bf || Lf(ff)
+      })), ef
     }
 
-    function Cr(rr) {
-      return ar(rr).filter((function(Wr) {
-        var or;
-        let mr = Wr[0];
-        return !!mr && (Wr.length > 1 || 1 === Wr.length && (null != (or = rr.outEdges(mr, mr)) ? or : []).length > 0)
+    function Bf(ff) {
+      return lf(ff).filter((function(tf) {
+        var If;
+        let bf = tf[0];
+        return !!bf && (tf.length > 1 || 1 === tf.length && (null != (If = ff.outEdges(bf, bf)) ? If : []).length > 0)
       }))
     }
-    var Ar = () => 1;
+    var Qf = () => 1;
 
-    function fr(rr, Wr, or) {
-      return function(rr, Wr, or) {
-        let mr = {},
-          xr = rr.nodes();
-        return xr.forEach((function(rr) {
-          let Vr = {};
-          mr[rr] = Vr, Vr[rr] = {
-            QS: 0,
+    function Yf(ff, tf, If) {
+      return function(ff, tf, If) {
+        let bf = {},
+          ef = ff.nodes();
+        return ef.forEach((function(ff) {
+          let Lf = {};
+          bf[ff] = Lf, Lf[ff] = {
+            UD: 0,
             predecessor: ""
-          }, xr.forEach((function(Wr) {
-            rr !== Wr && (Vr[Wr] = {
-              QS: Number.POSITIVE_INFINITY,
+          }, ef.forEach((function(tf) {
+            ff !== tf && (Lf[tf] = {
+              UD: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), or(rr).forEach((function(or) {
-            let mr = or.v === rr ? or.w : or.v,
-              xr = Wr(or);
-            Vr[mr] = {
-              QS: xr,
-              predecessor: rr
+          })), If(ff).forEach((function(If) {
+            let bf = If.v === ff ? If.w : If.v,
+              ef = tf(If);
+            Lf[bf] = {
+              UD: ef,
+              predecessor: ff
             }
           }))
-        })), xr.forEach((function(rr) {
-          let Wr = mr[rr];
-          Wr && xr.forEach((function(or) {
-            let Vr = mr[or];
-            Vr && xr.forEach((function(or) {
-              let mr = Vr[rr],
-                xr = Wr[or],
-                Zr = Vr[or];
-              if (mr && xr && Zr) {
-                let rr = mr.QS + xr.QS;
-                rr < Zr.QS && (Zr.QS = rr, Zr.predecessor = xr.predecessor)
+        })), ef.forEach((function(ff) {
+          let tf = bf[ff];
+          tf && ef.forEach((function(If) {
+            let Lf = bf[If];
+            Lf && ef.forEach((function(If) {
+              let bf = Lf[ff],
+                ef = tf[If],
+                nf = Lf[If];
+              if (bf && ef && nf) {
+                let ff = bf.UD + ef.UD;
+                ff < nf.UD && (nf.UD = ff, nf.predecessor = ef.predecessor)
               }
             }))
           }))
-        })), mr
-      }(rr, Wr || Ar, or || function(Wr) {
-        var or;
-        return null != (or = rr.outEdges(Wr)) ? or : []
+        })), bf
+      }(ff, tf || Qf, If || function(tf) {
+        var If;
+        return null != (If = ff.outEdges(tf)) ? If : []
       })
     }
-    var wr = class extends Error {
-      constructor(rr) {
-        super(rr), this.name = "CycleException"
+    var Af = class extends Error {
+      constructor(ff) {
+        super(ff), this.name = "CycleException"
       }
     };
 
-    function Or(rr) {
-      let Wr = {},
-        or = {},
-        mr = [];
-      if (rr.sinks().forEach((function xr(Vr) {
-          var Zr;
-          if (Vr in or) throw new wr;
-          Vr in Wr || (or[Vr] = !0, Wr[Vr] = !0, null == (Zr = rr.predecessors(Vr)) || Zr.forEach(xr), delete or[Vr], mr.push(Vr))
-        })), Object.keys(Wr).length !== rr.nodeCount()) throw new wr;
-      return mr
+    function Sf(ff) {
+      let tf = {},
+        If = {},
+        bf = [];
+      if (ff.sinks().forEach((function ef(Lf) {
+          var nf;
+          if (Lf in If) throw new Af;
+          Lf in tf || (If[Lf] = !0, tf[Lf] = !0, null == (nf = ff.predecessors(Lf)) || nf.forEach(ef), delete If[Lf], bf.push(Lf))
+        })), Object.keys(tf).length !== ff.nodeCount()) throw new Af;
+      return bf
     }
 
-    function kr(rr) {
+    function Vf(ff) {
       try {
-        Or(rr)
-      } catch (Wr) {
-        if (Wr instanceof wr) return !1;
-        throw Wr
+        Sf(ff)
+      } catch (tf) {
+        if (tf instanceof Af) return !1;
+        throw tf
       }
       return !0
     }
 
-    function hr(rr, Wr, or, mr, xr) {
-      Array.isArray(Wr) || (Wr = [Wr]);
-      let Vr = Wr => {
-          var or;
-          return null != (or = rr.isDirected() ? rr.successors(Wr) : rr.neighbors(Wr)) ? or : []
+    function jf(ff, tf, If, bf, ef) {
+      Array.isArray(tf) || (tf = [tf]);
+      let Lf = tf => {
+          var If;
+          return null != (If = ff.isDirected() ? ff.successors(tf) : ff.neighbors(tf)) ? If : []
         },
-        Zr = {};
-      return Wr.forEach((function(Wr) {
-        if (!rr.hasNode(Wr)) throw new Error("Graph does not have node: " + Wr);
-        xr = cr(rr, Wr, "post" === or, Zr, Vr, mr, xr)
-      })), xr
+        nf = {};
+      return tf.forEach((function(tf) {
+        if (!ff.hasNode(tf)) throw new Error("Graph does not have node: " + tf);
+        ef = Rf(ff, tf, "post" === If, nf, Lf, bf, ef)
+      })), ef
     }
 
-    function cr(rr, Wr, or, mr, xr, Vr, Zr) {
-      return Wr in mr || (mr[Wr] = !0, or || (Zr = Vr(Zr, Wr)), xr(Wr).forEach((function(Wr) {
-        Zr = cr(rr, Wr, or, mr, xr, Vr, Zr)
-      })), or && (Zr = Vr(Zr, Wr))), Zr
+    function Rf(ff, tf, If, bf, ef, Lf, nf) {
+      return tf in bf || (bf[tf] = !0, If || (nf = Lf(nf, tf)), ef(tf).forEach((function(tf) {
+        nf = Rf(ff, tf, If, bf, ef, Lf, nf)
+      })), If && (nf = Lf(nf, tf))), nf
     }
 
-    function br(rr, Wr, or) {
-      return hr(rr, Wr, or, (function(rr, Wr) {
-        return rr.push(Wr), rr
+    function Pf(ff, tf, If) {
+      return jf(ff, tf, If, (function(ff, tf) {
+        return ff.push(tf), ff
       }), [])
     }
 
-    function Gr(rr, Wr) {
-      return br(rr, Wr, "post")
+    function yf(ff, tf) {
+      return Pf(ff, tf, "post")
     }
 
-    function tr(rr, Wr) {
-      return br(rr, Wr, "pre")
+    function mf(ff, tf) {
+      return Pf(ff, tf, "pre")
     }
 
-    function er(rr, Wr) {
-      var or;
-      let mr, xr = new Rr,
-        Vr = {},
-        Zr = new Lr;
+    function hf(ff, tf) {
+      var If;
+      let bf, ef = new af,
+        Lf = {},
+        nf = new Tf;
 
-      function dr(rr) {
-        let or = rr.v === mr ? rr.w : rr.v,
-          xr = Zr.priority(or);
-        if (void 0 !== xr) {
-          let dr = Wr(rr);
-          dr < xr && (Vr[or] = mr, Zr.decrease(or, dr))
+      function Ef(ff) {
+        let If = ff.v === bf ? ff.w : ff.v,
+          ef = nf.priority(If);
+        if (void 0 !== ef) {
+          let Ef = tf(ff);
+          Ef < ef && (Lf[If] = bf, nf.decrease(If, Ef))
         }
       }
-      if (0 === rr.nodeCount()) return xr;
-      rr.nodes().forEach((function(rr) {
-        Zr.add(rr, Number.POSITIVE_INFINITY), xr.setNode(rr)
+      if (0 === ff.nodeCount()) return ef;
+      ff.nodes().forEach((function(ff) {
+        nf.add(ff, Number.POSITIVE_INFINITY), ef.setNode(ff)
       }));
-      let gr = rr.nodes()[0];
-      void 0 !== gr && Zr.decrease(gr, 0);
-      let Xr = !1;
-      for (; Zr.size() > 0;) {
-        if (mr = Zr.removeMin(), mr in Vr) xr.setEdge(mr, Vr[mr]);
+      let df = ff.nodes()[0];
+      void 0 !== df && nf.decrease(df, 0);
+      let sf = !1;
+      for (; nf.size() > 0;) {
+        if (bf = nf.removeMin(), bf in Lf) ef.setEdge(bf, Lf[bf]);
         else {
-          if (Xr) throw new Error("Input graph is not connected: " + rr);
-          Xr = !0
+          if (sf) throw new Error("Input graph is not connected: " + ff);
+          sf = !0
         }
-        null == (or = rr.nodeEdges(mr)) || or.forEach(dr)
+        null == (If = ff.nodeEdges(bf)) || If.forEach(Ef)
       }
-      return xr
+      return ef
     }
 
-    function Ir(rr, Wr, or, mr) {
-      return function(rr, Wr, or, mr) {
-        if (void 0 === or) return Qr(rr, Wr, or, mr);
-        let xr = !1,
-          Vr = rr.nodes();
-        for (let Zr = 0; Zr < Vr.length; Zr++) {
-          let dr = Vr[Zr];
-          if (void 0 === dr) continue;
-          let Rr = mr(dr);
-          for (let rr = 0; rr < Rr.length; rr++) {
-            let Wr = Rr[rr];
-            if (!Wr) continue;
-            let mr = Wr.v === dr ? Wr.v : Wr.w;
-            or({
-              v: mr,
-              w: mr === Wr.v ? Wr.w : Wr.v
-            }) < 0 && (xr = !0)
+    function vf(ff, tf, If, bf) {
+      return function(ff, tf, If, bf) {
+        if (void 0 === If) return kf(ff, tf, If, bf);
+        let ef = !1,
+          Lf = ff.nodes();
+        for (let nf = 0; nf < Lf.length; nf++) {
+          let Ef = Lf[nf];
+          if (void 0 === Ef) continue;
+          let af = bf(Ef);
+          for (let ff = 0; ff < af.length; ff++) {
+            let tf = af[ff];
+            if (!tf) continue;
+            let bf = tf.v === Ef ? tf.v : tf.w;
+            If({
+              v: bf,
+              w: bf === tf.v ? tf.w : tf.v
+            }) < 0 && (ef = !0)
           }
-          if (xr) return pr(rr, Wr, or, mr)
+          if (ef) return Jf(ff, tf, If, bf)
         }
-        return Qr(rr, Wr, or, mr)
-      }(rr, Wr, or, null != mr ? mr : Wr => {
-        var or;
-        return null != (or = rr.outEdges(Wr)) ? or : []
+        return kf(ff, tf, If, bf)
+      }(ff, tf, If, null != bf ? bf : tf => {
+        var If;
+        return null != (If = ff.outEdges(tf)) ? If : []
       })
     }
-    var vr = Rr;
+    var Nf = af;
 
-    function Mr(rr, Wr, or, mr) {
-      let xr = mr;
-      for (; rr.hasNode(xr);) xr = jr(mr);
-      return or.dummy = Wr, rr.setNode(xr, or), xr
+    function Gf(ff, tf, If, bf) {
+      let ef = bf;
+      for (; ff.hasNode(ef);) ef = tt(bf);
+      return If.dummy = tf, ff.setNode(ef, If), ef
     }
 
-    function Jr(rr) {
-      let Wr = new vr({
-        multigraph: rr.isMultigraph()
-      }).setGraph(rr.graph());
-      return rr.nodes().forEach((or => {
-        rr.children(or).length || Wr.setNode(or, rr.node(or))
-      })), rr.edges().forEach((or => {
-        Wr.setEdge(or, rr.edge(or))
-      })), Wr
+    function Zf(ff) {
+      let tf = new Nf({
+        multigraph: ff.isMultigraph()
+      }).setGraph(ff.graph());
+      return ff.nodes().forEach((If => {
+        ff.children(If).length || tf.setNode(If, ff.node(If))
+      })), ff.edges().forEach((If => {
+        tf.setEdge(If, ff.edge(If))
+      })), tf
     }
 
-    function qr(rr, Wr) {
-      let or, mr, xr = rr.x,
-        Vr = rr.y,
-        Zr = Wr.x - xr,
-        dr = Wr.y - Vr,
-        Rr = rr.width / 2,
-        gr = rr.height / 2;
-      if (!Zr && !dr) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(dr) * Rr > Math.abs(Zr) * gr ? (dr < 0 && (gr = -gr), or = gr * Zr / dr, mr = gr) : (Zr < 0 && (Rr = -Rr), or = Rr, mr = Rr * dr / Zr), {
-        x: xr + or,
-        y: Vr + mr
+    function xf(ff, tf) {
+      let If, bf, ef = ff.x,
+        Lf = ff.y,
+        nf = tf.x - ef,
+        Ef = tf.y - Lf,
+        af = ff.width / 2,
+        df = ff.height / 2;
+      if (!nf && !Ef) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(Ef) * af > Math.abs(nf) * df ? (Ef < 0 && (df = -df), If = df * nf / Ef, bf = df) : (nf < 0 && (af = -af), If = af, bf = af * Ef / nf), {
+        x: ef + If,
+        y: Lf + bf
       }
     }
 
-    function Hr(rr) {
-      let Wr = rW(sr(rr) + 1).map((() => []));
-      return rr.nodes().forEach((or => {
-        let mr = rr.node(or),
-          xr = mr.rank;
-        void 0 !== xr && (Wr[xr] || (Wr[xr] = []), Wr[xr][mr.order] = or)
-      })), Wr
+    function Mf(ff) {
+      let tf = It(pf(ff) + 1).map((() => []));
+      return ff.nodes().forEach((If => {
+        let bf = ff.node(If),
+          ef = bf.rank;
+        void 0 !== ef && (tf[ef] || (tf[ef] = []), tf[ef][bf.order] = If)
+      })), tf
     }
 
-    function ur(rr, Wr, or, mr) {
-      let xr = {
+    function Wf(ff, tf, If, bf) {
+      let ef = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (xr.rank = or, xr.order = mr), Mr(rr, "border", xr, Wr)
+      return arguments.length >= 4 && (ef.rank = If, ef.order = bf), Gf(ff, "border", ef, tf)
     }
-    var Tr = 65535;
+    var qf = 65535;
 
-    function Yr(rr, Wr) {
-      if (Wr.length > Tr) {
-        let or = function(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tr,
-            or = [];
-          for (let mr = 0; mr < rr.length; mr += Wr) {
-            let xr = rr.slice(mr, mr + Wr);
-            or.push(xr)
+    function gf(ff, tf) {
+      if (tf.length > qf) {
+        let If = function(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qf,
+            If = [];
+          for (let bf = 0; bf < ff.length; bf += tf) {
+            let ef = ff.slice(bf, bf + tf);
+            If.push(ef)
           }
-          return or
-        }(Wr);
-        return rr(...or.map((Wr => rr(...Wr))))
+          return If
+        }(tf);
+        return ff(...If.map((tf => ff(...tf))))
       }
-      return rr(...Wr)
+      return ff(...tf)
     }
 
-    function sr(rr) {
-      let Wr = rr.nodes().map((Wr => {
-        let or = rr.node(Wr).rank;
-        return void 0 === or ? Number.MIN_VALUE : or
+    function pf(ff) {
+      let tf = ff.nodes().map((tf => {
+        let If = ff.node(tf).rank;
+        return void 0 === If ? Number.MIN_VALUE : If
       }));
-      return Yr(Math.max, Wr)
+      return gf(Math.max, tf)
     }
 
-    function yr(rr, Wr) {
-      let or = Date.now();
+    function Ff(ff, tf) {
+      let If = Date.now();
       try {
-        return Wr()
+        return tf()
       } finally {
-        console.log(rr + " time: " + (Date.now() - or) + "ms")
+        console.log(ff + " time: " + (Date.now() - If) + "ms")
       }
     }
 
-    function ir(rr, Wr) {
-      return Wr()
+    function Hf(ff, tf) {
+      return tf()
     }
-    var Pr = 0;
+    var ft = 0;
 
-    function jr(rr) {
-      return rr + "" + ++Pr
-    }
-
-    function rW(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == Wr && (Wr = rr, rr = 0);
-      let mr = rr => rr < Wr;
-      or < 0 && (mr = rr => Wr < rr);
-      let xr = [];
-      for (let Vr = rr; mr(Vr); Vr += or) xr.push(Vr);
-      return xr
+    function tt(ff) {
+      return ff + "" + ++ft
     }
 
-    function WW(rr, Wr) {
-      let or = {};
-      for (let mr of Wr) void 0 !== rr[mr] && (or[mr] = rr[mr]);
-      return or
+    function It(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == tf && (tf = ff, ff = 0);
+      let bf = ff => ff < tf;
+      If < 0 && (bf = ff => tf < ff);
+      let ef = [];
+      for (let Lf = ff; bf(Lf); Lf += If) ef.push(Lf);
+      return ef
     }
 
-    function oW(rr, Wr) {
-      let or;
-      return or = "string" == typeof Wr ? rr => rr[Wr] : Wr, Object.entries(rr).reduce(((rr, Wr) => {
-        let [mr, xr] = Wr;
-        return rr[mr] = or(xr, mr), rr
+    function bt(ff, tf) {
+      let If = {};
+      for (let bf of tf) void 0 !== ff[bf] && (If[bf] = ff[bf]);
+      return If
+    }
+
+    function et(ff, tf) {
+      let If;
+      return If = "string" == typeof tf ? ff => ff[tf] : tf, Object.entries(ff).reduce(((ff, tf) => {
+        let [bf, ef] = tf;
+        return ff[bf] = If(ef, bf), ff
       }), {})
     }
-    var mW = "\0";
+    var Lt = "\0";
 
-    function xW(rr, Wr, or) {
-      var mr, xr, Vr, Zr, dr, Rr;
-      if (!(rr && Wr && or && "edge" === Wr.dummy && "edge" === or.dummy && Wr.edgeObj && or.edgeObj && rr[Wr.edgeObj.v] && rr[or.edgeObj.v] && rr[Wr.edgeObj.w] && rr[or.edgeObj.w])) return 0;
-      let gr = !0;
-      Wr.edgeObj.w === or.edgeObj.w && (gr = !1);
-      let Xr = gr ? null != (xr = null == (mr = rr[Wr.edgeObj.v]) ? void 0 : mr.rank) ? xr : NaN : null != (Zr = null == (Vr = rr[Wr.edgeObj.w]) ? void 0 : Vr.rank) ? Zr : NaN,
-        nr = Object.entries(rr).find((rr => {
-          var or, mr;
-          return (null == (or = rr[1].edgeObj) ? void 0 : or.v) === Wr.edgeObj.v && (null == (mr = rr[1].edgeObj) ? void 0 : mr.w) === Wr.edgeObj.w && rr[1].rank === Xr
+    function nt(ff, tf, If) {
+      var bf, ef, Lf, nf, Ef, af;
+      if (!(ff && tf && If && "edge" === tf.dummy && "edge" === If.dummy && tf.edgeObj && If.edgeObj && ff[tf.edgeObj.v] && ff[If.edgeObj.v] && ff[tf.edgeObj.w] && ff[If.edgeObj.w])) return 0;
+      let df = !0;
+      tf.edgeObj.w === If.edgeObj.w && (df = !1);
+      let sf = df ? null != (ef = null == (bf = ff[tf.edgeObj.v]) ? void 0 : bf.rank) ? ef : NaN : null != (nf = null == (Lf = ff[tf.edgeObj.w]) ? void 0 : Lf.rank) ? nf : NaN,
+        Df = Object.entries(ff).find((ff => {
+          var If, bf;
+          return (null == (If = ff[1].edgeObj) ? void 0 : If.v) === tf.edgeObj.v && (null == (bf = ff[1].edgeObj) ? void 0 : bf.w) === tf.edgeObj.w && ff[1].rank === sf
         })),
-        Sr = Object.entries(rr).find((rr => {
-          var Wr, mr;
-          return (null == (Wr = rr[1].edgeObj) ? void 0 : Wr.v) === or.edgeObj.v && (null == (mr = rr[1].edgeObj) ? void 0 : mr.w) === or.edgeObj.w && rr[1].rank === Xr
+        zf = Object.entries(ff).find((ff => {
+          var tf, bf;
+          return (null == (tf = ff[1].edgeObj) ? void 0 : tf.v) === If.edgeObj.v && (null == (bf = ff[1].edgeObj) ? void 0 : bf.w) === If.edgeObj.w && ff[1].rank === sf
         }));
-      if (!nr || !Sr) return 0;
-      let Er = null != (dr = nr[1].order) ? dr : NaN,
-        Br = null != (Rr = Sr[1].order) ? Rr : NaN;
-      return isNaN(Er - Br) ? 0 : Er - Br
+      if (!Df || !zf) return 0;
+      let uf = null != (Ef = Df[1].order) ? Ef : NaN,
+        Xf = null != (af = zf[1].order) ? af : NaN;
+      return isNaN(uf - Xf) ? 0 : uf - Xf
     }
-    var VW = "3.1.1";
+    var Et = "3.1.1";
 
-    function ZW(rr) {
-      rr._prev._next = rr._next, rr._next._prev = rr._prev, delete rr._next, delete rr._prev
+    function dt(ff) {
+      ff._prev._next = ff._next, ff._next._prev = ff._prev, delete ff._next, delete ff._prev
     }
 
-    function dW(rr, Wr) {
-      if ("_next" !== rr && "_prev" !== rr) return Wr
+    function ct(ff, tf) {
+      if ("_next" !== ff && "_prev" !== ff) return tf
     }
-    var RW = class {
+    var st = class {
         constructor() {
-          xr(this, "_sentinel");
-          let rr = {};
-          rr._next = rr._prev = rr, this._sentinel = rr
+          ef(this, "_sentinel");
+          let ff = {};
+          ff._next = ff._prev = ff, this._sentinel = ff
         }
         dequeue() {
-          let rr = this._sentinel,
-            Wr = rr._prev;
-          if (Wr !== rr) return ZW(Wr), Wr
+          let ff = this._sentinel,
+            tf = ff._prev;
+          if (tf !== ff) return dt(tf), tf
         }
-        enqueue(rr) {
-          let Wr = this._sentinel;
-          rr._prev && rr._next && ZW(rr), rr._next = Wr._next, Wr._next._prev = rr, Wr._next = rr, rr._prev = Wr
+        enqueue(ff) {
+          let tf = this._sentinel;
+          ff._prev && ff._next && dt(ff), ff._next = tf._next, tf._next._prev = ff, tf._next = ff, ff._prev = tf
         }
         toString() {
-          let rr = [],
-            Wr = this._sentinel,
-            or = Wr._prev;
-          for (; or !== Wr;) rr.push(JSON.stringify(or, dW)), or = or._prev;
-          return "[" + rr.join(", ") + "]"
+          let ff = [],
+            tf = this._sentinel,
+            If = tf._prev;
+          for (; If !== tf;) ff.push(JSON.stringify(If, ct)), If = If._prev;
+          return "[" + ff.join(", ") + "]"
         }
       },
-      gW = () => 1;
+      Dt = () => 1;
 
-    function XW(rr, Wr) {
-      if (rr.nodeCount() <= 1) return [];
-      let or = function(rr, Wr) {
-        let or = new vr,
-          mr = 0,
-          xr = 0;
-        rr.nodes().forEach((rr => {
-          or.setNode(rr, {
-            v: rr,
+    function zt(ff, tf) {
+      if (ff.nodeCount() <= 1) return [];
+      let If = function(ff, tf) {
+        let If = new Nf,
+          bf = 0,
+          ef = 0;
+        ff.nodes().forEach((ff => {
+          If.setNode(ff, {
+            v: ff,
             in: 0,
             out: 0
           })
-        })), rr.edges().forEach((rr => {
-          let Vr = or.edge(rr.v, rr.w) || 0,
-            Zr = Wr(rr),
-            dr = Vr + Zr;
-          or.setEdge(rr.v, rr.w, dr);
-          let Rr = or.node(rr.v),
-            gr = or.node(rr.w);
-          xr = Math.max(xr, Rr.out += Zr), mr = Math.max(mr, gr.in += Zr)
+        })), ff.edges().forEach((ff => {
+          let Lf = If.edge(ff.v, ff.w) || 0,
+            nf = tf(ff),
+            Ef = Lf + nf;
+          If.setEdge(ff.v, ff.w, Ef);
+          let af = If.node(ff.v),
+            df = If.node(ff.w);
+          ef = Math.max(ef, af.out += nf), bf = Math.max(bf, df.in += nf)
         }));
-        let Vr = function(rr) {
-            let Wr = [];
-            for (let or = 0; or < rr; or++) Wr.push(or);
-            return Wr
-          }(xr + mr + 3).map((() => new RW)),
-          Zr = mr + 1;
-        return or.nodes().forEach((rr => {
-          SW(Vr, Zr, or.node(rr))
+        let Lf = function(ff) {
+            let tf = [];
+            for (let If = 0; If < ff; If++) tf.push(If);
+            return tf
+          }(ef + bf + 3).map((() => new st)),
+          nf = bf + 1;
+        return If.nodes().forEach((ff => {
+          Xt(Lf, nf, If.node(ff))
         })), {
-          graph: or,
-          buckets: Vr,
-          zeroIdx: Zr
+          graph: If,
+          buckets: Lf,
+          zeroIdx: nf
         }
-      }(rr, Wr || gW);
-      return function(rr, Wr, or) {
-        var mr;
-        let xr, Vr = [],
-          Zr = Wr[Wr.length - 1],
-          dr = Wr[0];
-        for (; rr.nodeCount();) {
-          for (; xr = dr.dequeue();) nW(rr, Wr, or, xr);
-          for (; xr = Zr.dequeue();) nW(rr, Wr, or, xr);
-          if (rr.nodeCount())
-            for (let Zr = Wr.length - 2; Zr > 0; --Zr)
-              if (xr = null == (mr = Wr[Zr]) ? void 0 : mr.dequeue(), xr) {
-                Vr = Vr.concat(nW(rr, Wr, or, xr, !0) || []);
+      }(ff, tf || Dt);
+      return function(ff, tf, If) {
+        var bf;
+        let ef, Lf = [],
+          nf = tf[tf.length - 1],
+          Ef = tf[0];
+        for (; ff.nodeCount();) {
+          for (; ef = Ef.dequeue();) ut(ff, tf, If, ef);
+          for (; ef = nf.dequeue();) ut(ff, tf, If, ef);
+          if (ff.nodeCount())
+            for (let nf = tf.length - 2; nf > 0; --nf)
+              if (ef = null == (bf = tf[nf]) ? void 0 : bf.dequeue(), ef) {
+                Lf = Lf.concat(ut(ff, tf, If, ef, !0) || []);
                 break
               }
         }
-        return Vr
-      }(or.graph, or.buckets, or.zeroIdx).flatMap((Wr => rr.outEdges(Wr.v, Wr.w) || []))
+        return Lf
+      }(If.graph, If.buckets, If.zeroIdx).flatMap((tf => ff.outEdges(tf.v, tf.w) || []))
     }
 
-    function nW(rr, Wr, or, mr, xr) {
-      let Vr = [],
-        Zr = xr ? Vr : void 0;
-      return (rr.inEdges(mr.v) || []).forEach((mr => {
-        let Zr = rr.edge(mr),
-          dr = rr.node(mr.v);
-        xr && Vr.push({
-          v: mr.v,
-          w: mr.w
-        }), dr.out -= Zr, SW(Wr, or, dr)
-      })), (rr.outEdges(mr.v) || []).forEach((mr => {
-        let xr = rr.edge(mr),
-          Vr = mr.w,
-          Zr = rr.node(Vr);
-        Zr.in -= xr, SW(Wr, or, Zr)
-      })), rr.removeNode(mr.v), Zr
+    function ut(ff, tf, If, bf, ef) {
+      let Lf = [],
+        nf = ef ? Lf : void 0;
+      return (ff.inEdges(bf.v) || []).forEach((bf => {
+        let nf = ff.edge(bf),
+          Ef = ff.node(bf.v);
+        ef && Lf.push({
+          v: bf.v,
+          w: bf.w
+        }), Ef.out -= nf, Xt(tf, If, Ef)
+      })), (ff.outEdges(bf.v) || []).forEach((bf => {
+        let ef = ff.edge(bf),
+          Lf = bf.w,
+          nf = ff.node(Lf);
+        nf.in -= ef, Xt(tf, If, nf)
+      })), ff.removeNode(bf.v), nf
     }
 
-    function SW(rr, Wr, or) {
-      var mr, xr, Vr;
-      or.out ? or.in ? null == (Vr = rr[or.out - or.in + Wr]) || Vr.enqueue(or) : null == (xr = rr[rr.length - 1]) || xr.enqueue(or) : null == (mr = rr[0]) || mr.enqueue(or)
+    function Xt(ff, tf, If) {
+      var bf, ef, Lf;
+      If.out ? If.in ? null == (Lf = ff[If.out - If.in + tf]) || Lf.enqueue(If) : null == (ef = ff[ff.length - 1]) || ef.enqueue(If) : null == (bf = ff[0]) || bf.enqueue(If)
     }
 
-    function EW(rr, Wr) {
-      var or;
-      ("greedy" === rr.graph().acyclicer ? XW(rr, (or = rr, rr => or.edge(rr).weight)) : function(rr, Wr) {
-        let or = [],
-          mr = {},
-          xr = {};
+    function ot(ff, tf) {
+      var If;
+      ("greedy" === ff.graph().acyclicer ? zt(ff, (If = ff, ff => If.edge(ff).weight)) : function(ff, tf) {
+        let If = [],
+          bf = {},
+          ef = {};
 
-        function Vr(Wr) {
-          Object.hasOwn(xr, Wr) || (xr[Wr] = !0, mr[Wr] = !0, rr.outEdges(Wr).forEach((rr => {
-            Object.hasOwn(mr, rr.w) ? or.push(rr) : Vr(rr.w)
-          })), delete mr[Wr])
+        function Lf(tf) {
+          Object.hasOwn(ef, tf) || (ef[tf] = !0, bf[tf] = !0, ff.outEdges(tf).forEach((ff => {
+            Object.hasOwn(bf, ff.w) ? If.push(ff) : Lf(ff.w)
+          })), delete bf[tf])
         }
 
-        function Zr(Vr) {
-          var dr;
-          Object.hasOwn(xr, Vr) || (xr[Vr] = !0, mr[Vr] = !0, null == (dr = rr.outEdges(Vr)) || dr.forEach((xr => {
-            var dr, Rr;
-            Object.hasOwn(mr, xr.w) || (null == (dr = Wr.node(Vr)) ? void 0 : dr.rank) > (null == (Rr = Wr.node(xr.w)) ? void 0 : Rr.rank) && function(rr, Wr, or) {
-              let mr = new Set;
+        function nf(Lf) {
+          var Ef;
+          Object.hasOwn(ef, Lf) || (ef[Lf] = !0, bf[Lf] = !0, null == (Ef = ff.outEdges(Lf)) || Ef.forEach((ef => {
+            var Ef, af;
+            Object.hasOwn(bf, ef.w) || (null == (Ef = tf.node(Lf)) ? void 0 : Ef.rank) > (null == (af = tf.node(ef.w)) ? void 0 : af.rank) && function(ff, tf, If) {
+              let bf = new Set;
 
-              function xr(Wr) {
-                var Vr;
-                if (rr.sources().includes(Wr)) return !0;
-                mr.add(Wr);
-                for (let Zr of null != (Vr = rr.inEdges(Wr)) ? Vr : [])
-                  if ((Zr.v !== or.v || Zr.w !== or.w) && !mr.has(Zr.v) && xr(Zr.v)) return !0;
+              function ef(tf) {
+                var Lf;
+                if (ff.sources().includes(tf)) return !0;
+                bf.add(tf);
+                for (let nf of null != (Lf = ff.inEdges(tf)) ? Lf : [])
+                  if ((nf.v !== If.v || nf.w !== If.w) && !bf.has(nf.v) && ef(nf.v)) return !0;
                 return !1
               }
-              return xr(Wr)
-            }(rr, xr.w, xr) ? or.push(xr) : Zr(xr.w)
-          })), delete mr[Vr])
+              return ef(tf)
+            }(ff, ef.w, ef) ? If.push(ef) : nf(ef.w)
+          })), delete bf[Lf])
         }
-        let dr = Vr;
-        return Wr && "function" == typeof Wr.node && (dr = Zr), rr.sources().forEach(dr), rr.nodes().forEach(dr), or
-      }(rr, null != Wr ? Wr : null)).forEach((Wr => {
-        let or = rr.edge(Wr);
-        rr.removeEdge(Wr), or.forwardName = Wr.name, or.reversed = !0, rr.setEdge(Wr.w, Wr.v, or, jr("rev"))
+        let Ef = Lf;
+        return tf && "function" == typeof tf.node && (Ef = nf), ff.sources().forEach(Ef), ff.nodes().forEach(Ef), If
+      }(ff, null != tf ? tf : null)).forEach((tf => {
+        let If = ff.edge(tf);
+        ff.removeEdge(tf), If.forwardName = tf.name, If.reversed = !0, ff.setEdge(tf.w, tf.v, If, tt("rev"))
       }))
     }
 
-    function BW(rr) {
-      rr.graph().dummyChains = [], rr.edges().forEach((Wr => function(rr, Wr) {
-        let or, mr, xr, Vr = Wr.v,
-          Zr = rr.node(Vr).rank,
-          dr = Wr.w,
-          Rr = rr.node(dr).rank,
-          gr = Wr.name,
-          Xr = rr.edge(Wr),
-          nr = Xr.labelRank;
-        if (Rr === Zr + 1) return;
-        for (rr.removeEdge(Wr), xr = 0, ++Zr; Zr < Rr; ++xr, ++Zr) Xr.points = [], mr = {
+    function Ct(ff) {
+      ff.graph().dummyChains = [], ff.edges().forEach((tf => function(ff, tf) {
+        let If, bf, ef, Lf = tf.v,
+          nf = ff.node(Lf).rank,
+          Ef = tf.w,
+          af = ff.node(Ef).rank,
+          df = tf.name,
+          sf = ff.edge(tf),
+          Df = sf.labelRank;
+        if (af === nf + 1) return;
+        for (ff.removeEdge(tf), ef = 0, ++nf; nf < af; ++ef, ++nf) sf.points = [], bf = {
           width: 0,
           height: 0,
-          edgeLabel: Xr,
-          edgeObj: Wr,
-          rank: Zr
-        }, or = Mr(rr, "edge", mr, "_d"), Zr === nr && (mr.width = Xr.width, mr.height = Xr.height, mr.dummy = "edge-label", mr.labelpos = Xr.labelpos), rr.setEdge(Vr, or, {
-          weight: Xr.weight
-        }, gr), 0 === xr && rr.graph().dummyChains.push(or), Vr = or;
-        rr.setEdge(Vr, dr, {
-          weight: Xr.weight
-        }, gr)
-      }(rr, Wr)))
+          edgeLabel: sf,
+          edgeObj: tf,
+          rank: nf
+        }, If = Gf(ff, "edge", bf, "_d"), nf === Df && (bf.width = sf.width, bf.height = sf.height, bf.dummy = "edge-label", bf.labelpos = sf.labelpos), ff.setEdge(Lf, If, {
+          weight: sf.weight
+        }, df), 0 === ef && ff.graph().dummyChains.push(If), Lf = If;
+        ff.setEdge(Lf, Ef, {
+          weight: sf.weight
+        }, df)
+      }(ff, tf)))
     }
 
-    function NW(rr) {
-      let Wr = {};
-      rr.sources().forEach((function or(mr) {
-        let xr = rr.node(mr);
-        if (Object.hasOwn(Wr, mr)) return xr.rank;
-        Wr[mr] = !0;
-        let Vr = rr.outEdges(mr),
-          Zr = Vr ? Vr.map((Wr => null == Wr ? Number.POSITIVE_INFINITY : or(Wr.w) - rr.edge(Wr).minlen)) : [],
-          dr = Yr(Math.min, Zr);
-        return dr === Number.POSITIVE_INFINITY && (dr = 0), xr.rank = dr
+    function wt(ff) {
+      let tf = {};
+      ff.sources().forEach((function If(bf) {
+        let ef = ff.node(bf);
+        if (Object.hasOwn(tf, bf)) return ef.rank;
+        tf[bf] = !0;
+        let Lf = ff.outEdges(bf),
+          nf = Lf ? Lf.map((tf => null == tf ? Number.POSITIVE_INFINITY : If(tf.w) - ff.edge(tf).minlen)) : [],
+          Ef = gf(Math.min, nf);
+        return Ef === Number.POSITIVE_INFINITY && (Ef = 0), ef.rank = Ef
       }))
     }
 
-    function UW(rr, Wr) {
-      return rr.node(Wr.w).rank - rr.node(Wr.v).rank - rr.edge(Wr).minlen
+    function Ut(ff, tf) {
+      return ff.node(tf.w).rank - ff.node(tf.v).rank - ff.edge(tf).minlen
     }
-    var zW = function(rr) {
-      let Wr = new vr({
+    var Jt = function(ff) {
+      let tf = new Nf({
           directed: !1
         }),
-        or = rr.nodes();
-      if (0 === or.length) throw new Error("Graph must have at least one node");
-      let mr, xr, Vr = or[0],
-        Zr = rr.nodeCount();
-      for (Wr.setNode(Vr, {}); DW(Wr, rr) < Zr && (mr = pW(Wr, rr), mr);) xr = Wr.hasNode(mr.v) ? UW(rr, mr) : -UW(rr, mr), KW(Wr, rr, xr);
-      return Wr
+        If = ff.nodes();
+      if (0 === If.length) throw new Error("Graph must have at least one node");
+      let bf, ef, Lf = If[0],
+        nf = ff.nodeCount();
+      for (tf.setNode(Lf, {}); rt(tf, ff) < nf && (bf = Tt(tf, ff), bf);) ef = tf.hasNode(bf.v) ? Ut(ff, bf) : -Ut(ff, bf), Ot(tf, ff, ef);
+      return tf
     };
 
-    function DW(rr, Wr) {
-      return rr.nodes().forEach((function or(mr) {
-        let xr = Wr.nodeEdges(mr);
-        xr && xr.forEach((xr => {
-          let Vr = xr.v,
-            Zr = mr === Vr ? xr.w : Vr;
-          !rr.hasNode(Zr) && !UW(Wr, xr) && (rr.setNode(Zr, {}), rr.setEdge(mr, Zr, {}), or(Zr))
+    function rt(ff, tf) {
+      return ff.nodes().forEach((function If(bf) {
+        let ef = tf.nodeEdges(bf);
+        ef && ef.forEach((ef => {
+          let Lf = ef.v,
+            nf = bf === Lf ? ef.w : Lf;
+          !ff.hasNode(nf) && !Ut(tf, ef) && (ff.setNode(nf, {}), ff.setEdge(bf, nf, {}), If(nf))
         }))
-      })), rr.nodeCount()
+      })), ff.nodeCount()
     }
 
-    function pW(rr, Wr) {
-      return Wr.edges().reduce(((or, mr) => {
-        let xr = Number.POSITIVE_INFINITY;
-        return rr.hasNode(mr.v) !== rr.hasNode(mr.w) && (xr = UW(Wr, mr)), xr < or[0] ? [xr, mr] : or
+    function Tt(ff, tf) {
+      return tf.edges().reduce(((If, bf) => {
+        let ef = Number.POSITIVE_INFINITY;
+        return ff.hasNode(bf.v) !== ff.hasNode(bf.w) && (ef = Ut(tf, bf)), ef < If[0] ? [ef, bf] : If
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function KW(rr, Wr, or) {
-      rr.nodes().forEach((rr => Wr.node(rr).rank += or))
+    function Ot(ff, tf, If) {
+      ff.nodes().forEach((ff => tf.node(ff).rank += If))
     }
     var {
-      preorder: LW,
-      postorder: lW
-    } = zr, QW = FW;
+      preorder: kt,
+      postorder: Kt
+    } = wf, lt = Bt;
 
-    function FW(rr) {
-      rr = function(rr) {
-        let Wr = (new vr).setGraph(rr.graph());
-        return rr.nodes().forEach((or => Wr.setNode(or, rr.node(or)))), rr.edges().forEach((or => {
-          let mr = Wr.edge(or.v, or.w) || {
+    function Bt(ff) {
+      ff = function(ff) {
+        let tf = (new Nf).setGraph(ff.graph());
+        return ff.nodes().forEach((If => tf.setNode(If, ff.node(If)))), ff.edges().forEach((If => {
+          let bf = tf.edge(If.v, If.w) || {
               weight: 0,
               minlen: 1
             },
-            xr = rr.edge(or);
-          Wr.setEdge(or.v, or.w, {
-            weight: mr.weight + xr.weight,
-            minlen: Math.max(mr.minlen, xr.minlen)
+            ef = ff.edge(If);
+          tf.setEdge(If.v, If.w, {
+            weight: bf.weight + ef.weight,
+            minlen: Math.max(bf.minlen, ef.minlen)
           })
-        })), Wr
-      }(rr), NW(rr);
-      let Wr, or, mr = zW(rr);
-      for (AW(mr), aW(mr, rr); Wr = wW(mr);) or = OW(mr, rr, Wr), kW(mr, rr, Wr, or)
+        })), tf
+      }(ff), wt(ff);
+      let tf, If, bf = Jt(ff);
+      for (At(bf), Qt(bf, ff); tf = Vt(bf);) If = jt(bf, ff, tf), Rt(bf, ff, tf, If)
     }
 
-    function aW(rr, Wr) {
-      let or = lW(rr, rr.nodes());
-      or = or.slice(0, or.length - 1), or.forEach((or => function(rr, Wr, or) {
-        let mr = rr.node(or).parent,
-          xr = rr.edge(or, mr);
-        xr.cutvalue = CW(rr, Wr, or)
-      }(rr, Wr, or)))
+    function Qt(ff, tf) {
+      let If = Kt(ff, ff.nodes());
+      If = If.slice(0, If.length - 1), If.forEach((If => function(ff, tf, If) {
+        let bf = ff.node(If).parent,
+          ef = ff.edge(If, bf);
+        ef.cutvalue = Yt(ff, tf, If)
+      }(ff, tf, If)))
     }
 
-    function CW(rr, Wr, or) {
-      let mr = rr.node(or).parent,
-        xr = !0,
-        Vr = Wr.edge(or, mr),
-        Zr = 0;
-      Vr || (xr = !1, Vr = Wr.edge(mr, or)), Zr = Vr.weight;
-      let dr = Wr.nodeEdges(or);
-      return dr && dr.forEach((Vr => {
-        let dr = Vr.v === or,
-          Rr = dr ? Vr.w : Vr.v;
-        if (Rr !== mr) {
-          let mr = dr === xr,
-            gr = Wr.edge(Vr).weight;
-          if (Zr += mr ? gr : -gr, function(rr, Wr, or) {
-              return rr.hasEdge(Wr, or)
-            }(rr, or, Rr)) {
-            let Wr = rr.edge(or, Rr).cutvalue;
-            Zr += mr ? -Wr : Wr
+    function Yt(ff, tf, If) {
+      let bf = ff.node(If).parent,
+        ef = !0,
+        Lf = tf.edge(If, bf),
+        nf = 0;
+      Lf || (ef = !1, Lf = tf.edge(bf, If)), nf = Lf.weight;
+      let Ef = tf.nodeEdges(If);
+      return Ef && Ef.forEach((Lf => {
+        let Ef = Lf.v === If,
+          af = Ef ? Lf.w : Lf.v;
+        if (af !== bf) {
+          let bf = Ef === ef,
+            df = tf.edge(Lf).weight;
+          if (nf += bf ? df : -df, function(ff, tf, If) {
+              return ff.hasEdge(tf, If)
+            }(ff, If, af)) {
+            let tf = ff.edge(If, af).cutvalue;
+            nf += bf ? -tf : tf
           }
         }
-      })), Zr
+      })), nf
     }
 
-    function AW(rr, Wr) {
-      arguments.length < 2 && (Wr = rr.nodes()[0]), fW(rr, {}, 1, Wr)
+    function At(ff, tf) {
+      arguments.length < 2 && (tf = ff.nodes()[0]), St(ff, {}, 1, tf)
     }
 
-    function fW(rr, Wr, or, mr, xr) {
-      let Vr = or,
-        Zr = rr.node(mr);
-      Wr[mr] = !0;
-      let dr = rr.neighbors(mr);
-      return dr && dr.forEach((xr => {
-        Object.hasOwn(Wr, xr) || (or = fW(rr, Wr, or, xr, mr))
-      })), Zr.low = Vr, Zr.lim = or++, xr ? Zr.parent = xr : delete Zr.parent, or
+    function St(ff, tf, If, bf, ef) {
+      let Lf = If,
+        nf = ff.node(bf);
+      tf[bf] = !0;
+      let Ef = ff.neighbors(bf);
+      return Ef && Ef.forEach((ef => {
+        Object.hasOwn(tf, ef) || (If = St(ff, tf, If, ef, bf))
+      })), nf.low = Lf, nf.lim = If++, ef ? nf.parent = ef : delete nf.parent, If
     }
 
-    function wW(rr) {
-      return rr.edges().find((Wr => rr.edge(Wr).cutvalue < 0))
+    function Vt(ff) {
+      return ff.edges().find((tf => ff.edge(tf).cutvalue < 0))
     }
 
-    function OW(rr, Wr, or) {
-      let mr = or.v,
-        xr = or.w;
-      Wr.hasEdge(mr, xr) || (mr = or.w, xr = or.v);
-      let Vr = rr.node(mr),
-        Zr = rr.node(xr),
-        dr = Vr,
-        Rr = !1;
-      return Vr.lim > Zr.lim && (dr = Zr, Rr = !0), Wr.edges().filter((Wr => Rr === hW(rr, rr.node(Wr.v), dr) && Rr !== hW(rr, rr.node(Wr.w), dr))).reduce(((rr, or) => UW(Wr, or) < UW(Wr, rr) ? or : rr))
+    function jt(ff, tf, If) {
+      let bf = If.v,
+        ef = If.w;
+      tf.hasEdge(bf, ef) || (bf = If.w, ef = If.v);
+      let Lf = ff.node(bf),
+        nf = ff.node(ef),
+        Ef = Lf,
+        af = !1;
+      return Lf.lim > nf.lim && (Ef = nf, af = !0), tf.edges().filter((tf => af === Pt(ff, ff.node(tf.v), Ef) && af !== Pt(ff, ff.node(tf.w), Ef))).reduce(((ff, If) => Ut(tf, If) < Ut(tf, ff) ? If : ff))
     }
 
-    function kW(rr, Wr, or, mr) {
-      let xr = or.v,
-        Vr = or.w;
-      rr.removeEdge(xr, Vr), rr.setEdge(mr.v, mr.w, {}), AW(rr), aW(rr, Wr),
-        function(rr, Wr) {
-          let or = rr.nodes().find((Wr => !rr.node(Wr).parent));
-          if (!or) return;
-          let mr = LW(rr, [or]);
-          mr = mr.slice(1), mr.forEach((or => {
-            let mr = rr.node(or).parent,
-              xr = Wr.edge(or, mr),
-              Vr = !1;
-            xr || (xr = Wr.edge(mr, or), Vr = !0), Wr.node(or).rank = Wr.node(mr).rank + (Vr ? xr.minlen : -xr.minlen)
+    function Rt(ff, tf, If, bf) {
+      let ef = If.v,
+        Lf = If.w;
+      ff.removeEdge(ef, Lf), ff.setEdge(bf.v, bf.w, {}), At(ff), Qt(ff, tf),
+        function(ff, tf) {
+          let If = ff.nodes().find((tf => !ff.node(tf).parent));
+          if (!If) return;
+          let bf = kt(ff, [If]);
+          bf = bf.slice(1), bf.forEach((If => {
+            let bf = ff.node(If).parent,
+              ef = tf.edge(If, bf),
+              Lf = !1;
+            ef || (ef = tf.edge(bf, If), Lf = !0), tf.node(If).rank = tf.node(bf).rank + (Lf ? ef.minlen : -ef.minlen)
           }))
-        }(rr, Wr)
+        }(ff, tf)
     }
 
-    function hW(rr, Wr, or) {
-      return or.low <= Wr.lim && Wr.lim <= or.lim
+    function Pt(ff, tf, If) {
+      return If.low <= tf.lim && tf.lim <= If.lim
     }
-    FW.initLowLimValues = AW, FW.initCutValues = aW, FW.calcCutValue = CW, FW.leaveEdge = wW, FW.enterEdge = OW, FW.exchangeEdges = kW;
-    var cW = function(rr) {
-      let Wr = rr.graph().ranker;
-      if ("function" == typeof Wr) return Wr(rr);
-      switch (Wr) {
+    Bt.initLowLimValues = At, Bt.initCutValues = Qt, Bt.calcCutValue = Yt, Bt.leaveEdge = Vt, Bt.enterEdge = jt, Bt.exchangeEdges = Rt;
+    var yt = function(ff) {
+      let tf = ff.graph().ranker;
+      if ("function" == typeof tf) return tf(ff);
+      switch (tf) {
         case "network-simplex":
         default:
-          GW(rr);
+          ht(ff);
           break;
         case "tight-tree":
-          ! function(rr) {
-            NW(rr), zW(rr)
-          }(rr);
+          ! function(ff) {
+            wt(ff), Jt(ff)
+          }(ff);
           break;
         case "longest-path":
-          bW(rr);
+          mt(ff);
         case "none":
       }
     };
-    var bW = NW;
+    var mt = wt;
 
-    function GW(rr) {
-      QW(rr)
+    function ht(ff) {
+      lt(ff)
     }
-    var tW = function(rr) {
-      let Wr = function(rr) {
-          let Wr = {},
-            or = 0;
+    var vt = function(ff) {
+      let tf = function(ff) {
+          let tf = {},
+            If = 0;
 
-          function mr(xr) {
-            let Vr = or;
-            rr.children(xr).forEach(mr), Wr[xr] = {
-              low: Vr,
-              lim: or++
+          function bf(ef) {
+            let Lf = If;
+            ff.children(ef).forEach(bf), tf[ef] = {
+              low: Lf,
+              lim: If++
             }
           }
-          return rr.children(mW).forEach(mr), Wr
-        }(rr),
-        or = rr.graph();
-      if (!Array.isArray(or.dummyChains)) return;
-      or.dummyChains.forEach((or => {
-        let mr = rr.node(or),
-          xr = mr.edgeObj,
-          Vr = function(rr, Wr, or, mr) {
-            let xr, Vr = [],
-              Zr = [],
-              dr = Math.min(Wr[or].low, Wr[mr].low),
-              Rr = Math.max(Wr[or].lim, Wr[mr].lim);
-            xr = or;
+          return ff.children(Lt).forEach(bf), tf
+        }(ff),
+        If = ff.graph();
+      if (!Array.isArray(If.dummyChains)) return;
+      If.dummyChains.forEach((If => {
+        let bf = ff.node(If),
+          ef = bf.edgeObj,
+          Lf = function(ff, tf, If, bf) {
+            let ef, Lf = [],
+              nf = [],
+              Ef = Math.min(tf[If].low, tf[bf].low),
+              af = Math.max(tf[If].lim, tf[bf].lim);
+            ef = If;
             do {
-              xr = rr.parent(xr), Vr.push(xr)
-            } while (xr && (Wr[xr].low > dr || Rr > Wr[xr].lim));
-            let gr = xr,
-              Xr = mr;
+              ef = ff.parent(ef), Lf.push(ef)
+            } while (ef && (tf[ef].low > Ef || af > tf[ef].lim));
+            let df = ef,
+              sf = bf;
             for (;
-              (Xr = rr.parent(Xr)) !== gr;) Zr.push(Xr);
+              (sf = ff.parent(sf)) !== df;) nf.push(sf);
             return {
-              path: Vr.concat(Zr.reverse()),
-              lca: gr
+              path: Lf.concat(nf.reverse()),
+              lca: df
             }
-          }(rr, Wr, xr.v, xr.w),
-          Zr = Vr.path,
-          dr = Vr.lca,
-          Rr = 0,
-          gr = Zr[Rr],
-          Xr = !0;
-        for (; or !== xr.w;) {
-          if (mr = rr.node(or), Xr) {
+          }(ff, tf, ef.v, ef.w),
+          nf = Lf.path,
+          Ef = Lf.lca,
+          af = 0,
+          df = nf[af],
+          sf = !0;
+        for (; If !== ef.w;) {
+          if (bf = ff.node(If), sf) {
             for (;
-              (gr = Zr[Rr]) !== dr && rr.node(gr).maxRank < mr.rank;) Rr++;
-            gr === dr && (Xr = !1)
+              (df = nf[af]) !== Ef && ff.node(df).maxRank < bf.rank;) af++;
+            df === Ef && (sf = !1)
           }
-          if (!Xr) {
-            for (; Rr < Zr.length - 1 && rr.node(Zr[Rr + 1]).minRank <= mr.rank;) Rr++;
-            gr = Zr[Rr]
+          if (!sf) {
+            for (; af < nf.length - 1 && ff.node(nf[af + 1]).minRank <= bf.rank;) af++;
+            df = nf[af]
           }
-          void 0 !== gr && rr.setParent(or, gr), or = rr.successors(or)[0]
+          void 0 !== df && ff.setParent(If, df), If = ff.successors(If)[0]
         }
       }))
     };
 
-    function eW(rr) {
-      let Wr = Mr(rr, "root", {}, "_root"),
-        or = function(rr) {
-          let Wr = {};
+    function Nt(ff) {
+      let tf = Gf(ff, "root", {}, "_root"),
+        If = function(ff) {
+          let tf = {};
 
-          function or(mr, xr) {
-            let Vr = rr.children(mr);
-            Vr && Vr.length && Vr.forEach((rr => or(rr, xr + 1))), Wr[mr] = xr
+          function If(bf, ef) {
+            let Lf = ff.children(bf);
+            Lf && Lf.length && Lf.forEach((ff => If(ff, ef + 1))), tf[bf] = ef
           }
-          return rr.children(mW).forEach((rr => or(rr, 1))), Wr
-        }(rr),
-        mr = Object.values(or),
-        xr = Yr(Math.max, mr) - 1,
-        Vr = 2 * xr + 1;
-      rr.graph().nestingRoot = Wr, rr.edges().forEach((Wr => rr.edge(Wr).minlen *= Vr));
-      let Zr = function(rr) {
-        return rr.edges().reduce(((Wr, or) => Wr + rr.edge(or).weight), 0)
-      }(rr) + 1;
-      rr.children(mW).forEach((mr => {
-        IW(rr, Wr, Vr, Zr, xr, or, mr)
-      })), rr.graph().nodeRankFactor = Vr
+          return ff.children(Lt).forEach((ff => If(ff, 1))), tf
+        }(ff),
+        bf = Object.values(If),
+        ef = gf(Math.max, bf) - 1,
+        Lf = 2 * ef + 1;
+      ff.graph().nestingRoot = tf, ff.edges().forEach((tf => ff.edge(tf).minlen *= Lf));
+      let nf = function(ff) {
+        return ff.edges().reduce(((tf, If) => tf + ff.edge(If).weight), 0)
+      }(ff) + 1;
+      ff.children(Lt).forEach((bf => {
+        Gt(ff, tf, Lf, nf, ef, If, bf)
+      })), ff.graph().nodeRankFactor = Lf
     }
 
-    function IW(rr, Wr, or, mr, xr, Vr, Zr) {
-      var dr;
-      let Rr = rr.children(Zr);
-      if (!Rr.length) return void(Zr !== Wr && rr.setEdge(Wr, Zr, {
+    function Gt(ff, tf, If, bf, ef, Lf, nf) {
+      var Ef;
+      let af = ff.children(nf);
+      if (!af.length) return void(nf !== tf && ff.setEdge(tf, nf, {
         weight: 0,
-        minlen: or
+        minlen: If
       }));
-      let gr = ur(rr, "_bt"),
-        Xr = ur(rr, "_bb"),
-        nr = rr.node(Zr);
-      rr.setParent(gr, Zr), nr.borderTop = gr, rr.setParent(Xr, Zr), nr.borderBottom = Xr, Rr.forEach((dr => {
-        var Rr;
-        IW(rr, Wr, or, mr, xr, Vr, dr);
-        let nr = rr.node(dr),
-          Sr = nr.borderTop ? nr.borderTop : dr,
-          Er = nr.borderBottom ? nr.borderBottom : dr,
-          Br = nr.borderTop ? mr : 2 * mr,
-          Nr = Sr !== Er ? 1 : xr - (null != (Rr = Vr[Zr]) ? Rr : 0) + 1;
-        rr.setEdge(gr, Sr, {
-          weight: Br,
-          minlen: Nr,
+      let df = Wf(ff, "_bt"),
+        sf = Wf(ff, "_bb"),
+        Df = ff.node(nf);
+      ff.setParent(df, nf), Df.borderTop = df, ff.setParent(sf, nf), Df.borderBottom = sf, af.forEach((Ef => {
+        var af;
+        Gt(ff, tf, If, bf, ef, Lf, Ef);
+        let Df = ff.node(Ef),
+          zf = Df.borderTop ? Df.borderTop : Ef,
+          uf = Df.borderBottom ? Df.borderBottom : Ef,
+          Xf = Df.borderTop ? bf : 2 * bf,
+          of = zf !== uf ? 1 : ef - (null != (af = Lf[nf]) ? af : 0) + 1;
+        ff.setEdge(df, zf, {
+          weight: Xf,
+          minlen: of,
           nestingEdge: !0
-        }), rr.setEdge(Er, Xr, {
-          weight: Br,
-          minlen: Nr,
+        }), ff.setEdge(uf, sf, {
+          weight: Xf,
+          minlen: of,
           nestingEdge: !0
         })
-      })), rr.parent(Zr) || rr.setEdge(Wr, gr, {
+      })), ff.parent(nf) || ff.setEdge(tf, df, {
         weight: 0,
-        minlen: xr + (null != (dr = Vr[Zr]) ? dr : 0)
+        minlen: ef + (null != (Ef = Lf[nf]) ? Ef : 0)
       })
     }
-    var vW = function(rr) {
-      rr.children(mW).forEach((function Wr(or) {
-        let mr = rr.children(or),
-          xr = rr.node(or);
-        if (mr.length && mr.forEach(Wr), xr && Object.hasOwn(xr, "minRank")) {
-          xr.borderLeft = [], xr.borderRight = [];
-          for (let Wr = xr.minRank, mr = xr.maxRank + 1; Wr < mr; ++Wr) MW(rr, "borderLeft", "_bl", or, xr, Wr), MW(rr, "borderRight", "_br", or, xr, Wr)
+    var Zt = function(ff) {
+      ff.children(Lt).forEach((function tf(If) {
+        let bf = ff.children(If),
+          ef = ff.node(If);
+        if (bf.length && bf.forEach(tf), ef && Object.hasOwn(ef, "minRank")) {
+          ef.borderLeft = [], ef.borderRight = [];
+          for (let tf = ef.minRank, bf = ef.maxRank + 1; tf < bf; ++tf) xt(ff, "borderLeft", "_bl", If, ef, tf), xt(ff, "borderRight", "_br", If, ef, tf)
         }
       }))
     };
 
-    function MW(rr, Wr, or, mr, xr, Vr) {
-      let Zr = {
+    function xt(ff, tf, If, bf, ef, Lf) {
+      let nf = {
           width: 0,
           height: 0,
-          rank: Vr,
-          borderType: Wr
+          rank: Lf,
+          borderType: tf
         },
-        dr = xr[Wr][Vr - 1],
-        Rr = Mr(rr, "border", Zr, or);
-      xr[Wr][Vr] = Rr, rr.setParent(Rr, mr), dr && rr.setEdge(dr, Rr, {
+        Ef = ef[tf][Lf - 1],
+        af = Gf(ff, "border", nf, If);
+      ef[tf][Lf] = af, ff.setParent(af, bf), Ef && ff.setEdge(Ef, af, {
         weight: 1
       })
     }
 
-    function JW(rr) {
-      var Wr;
-      let or = null == (Wr = rr.graph().rankdir) ? void 0 : Wr.toLowerCase();
-      ("bt" === or || "rl" === or) && function(rr) {
-        rr.nodes().forEach((Wr => uW(rr.node(Wr)))), rr.edges().forEach((Wr => {
-          var or;
-          let mr = rr.edge(Wr);
-          null == (or = mr.points) || or.forEach(uW), Object.hasOwn(mr, "y") && uW(mr)
+    function it(ff) {
+      var tf;
+      let If = null == (tf = ff.graph().rankdir) ? void 0 : tf.toLowerCase();
+      ("bt" === If || "rl" === If) && function(ff) {
+        ff.nodes().forEach((tf => qt(ff.node(tf)))), ff.edges().forEach((tf => {
+          var If;
+          let bf = ff.edge(tf);
+          null == (If = bf.points) || If.forEach(qt), Object.hasOwn(bf, "y") && qt(bf)
         }))
-      }(rr), ("lr" === or || "rl" === or) && (function(rr) {
-        rr.nodes().forEach((Wr => TW(rr.node(Wr)))), rr.edges().forEach((Wr => {
-          var or;
-          let mr = rr.edge(Wr);
-          null == (or = mr.points) || or.forEach(TW), Object.hasOwn(mr, "x") && TW(mr)
+      }(ff), ("lr" === If || "rl" === If) && (function(ff) {
+        ff.nodes().forEach((tf => gt(ff.node(tf)))), ff.edges().forEach((tf => {
+          var If;
+          let bf = ff.edge(tf);
+          null == (If = bf.points) || If.forEach(gt), Object.hasOwn(bf, "x") && gt(bf)
         }))
-      }(rr), qW(rr))
+      }(ff), Mt(ff))
     }
 
-    function qW(rr) {
-      rr.nodes().forEach((Wr => HW(rr.node(Wr)))), rr.edges().forEach((Wr => HW(rr.edge(Wr))))
+    function Mt(ff) {
+      ff.nodes().forEach((tf => Wt(ff.node(tf)))), ff.edges().forEach((tf => Wt(ff.edge(tf))))
     }
 
-    function HW(rr) {
-      let Wr = rr.width;
-      rr.width = rr.height, rr.height = Wr
+    function Wt(ff) {
+      let tf = ff.width;
+      ff.width = ff.height, ff.height = tf
     }
 
-    function uW(rr) {
-      rr.y = -rr.y
+    function qt(ff) {
+      ff.y = -ff.y
     }
 
-    function TW(rr) {
-      let Wr = rr.x;
-      rr.x = rr.y, rr.y = Wr
+    function gt(ff) {
+      let tf = ff.x;
+      ff.x = ff.y, ff.y = tf
     }
 
-    function YW(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        or = {},
-        mr = rr.nodes().filter((Wr => !rr.children(Wr).length)),
-        xr = mr.map((Wr => rr.node(Wr).rank)),
-        Vr = rW(Yr(Math.max, xr) + 1).map((() => []));
-      return mr.sort(((Wr, or) => rr.node(Wr).rank - rr.node(or).rank)).forEach((function mr(xr) {
-        if (or[xr]) return;
-        or[xr] = !0;
-        let Zr = rr.node(xr);
-        Vr[Zr.rank].push(xr);
-        let dr = rr.successors(xr);
-        dr && [...dr].sort(((or, mr) => function(or, mr) {
-          let xr = rr.node(or),
-            Vr = rr.node(mr);
-          return xW(Wr, xr, Vr)
-        }(or, mr))).forEach(mr)
-      })), Vr
+    function pt(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        If = {},
+        bf = ff.nodes().filter((tf => !ff.children(tf).length)),
+        ef = bf.map((tf => ff.node(tf).rank)),
+        Lf = It(gf(Math.max, ef) + 1).map((() => []));
+      return bf.sort(((tf, If) => ff.node(tf).rank - ff.node(If).rank)).forEach((function bf(ef) {
+        if (If[ef]) return;
+        If[ef] = !0;
+        let nf = ff.node(ef);
+        Lf[nf.rank].push(ef);
+        let Ef = ff.successors(ef);
+        Ef && [...Ef].sort(((If, bf) => function(If, bf) {
+          let ef = ff.node(If),
+            Lf = ff.node(bf);
+          return nt(tf, ef, Lf)
+        }(If, bf))).forEach(bf)
+      })), Lf
     }
 
-    function sW(rr, Wr) {
-      let or = 0;
-      for (let mr = 1; mr < Wr.length; ++mr) or += yW(rr, Wr[mr - 1], Wr[mr]);
-      return or
+    function Ft(ff, tf) {
+      let If = 0;
+      for (let bf = 1; bf < tf.length; ++bf) If += Ht(ff, tf[bf - 1], tf[bf]);
+      return If
     }
 
-    function yW(rr, Wr, or) {
-      let mr = function(rr, Wr) {
-          return rr.reduce(((rr, or, mr) => (rr[or] = Wr[mr], rr)), {})
-        }(or, or.map(((rr, Wr) => Wr))),
-        xr = Wr.flatMap((Wr => {
-          let or = rr.outEdges(Wr);
-          return or ? or.map((Wr => ({
-            pos: mr[Wr.w],
-            weight: rr.edge(Wr).weight
-          }))).sort(((rr, Wr) => rr.pos - Wr.pos)) : []
+    function Ht(ff, tf, If) {
+      let bf = function(ff, tf) {
+          return ff.reduce(((ff, If, bf) => (ff[If] = tf[bf], ff)), {})
+        }(If, If.map(((ff, tf) => tf))),
+        ef = tf.flatMap((tf => {
+          let If = ff.outEdges(tf);
+          return If ? If.map((tf => ({
+            pos: bf[tf.w],
+            weight: ff.edge(tf).weight
+          }))).sort(((ff, tf) => ff.pos - tf.pos)) : []
         })),
-        Vr = 1;
-      for (; Vr < or.length;) Vr <<= 1;
-      let Zr = 2 * Vr - 1;
-      Vr -= 1;
-      let dr = new Array(Zr).fill(0),
-        Rr = 0;
-      return xr.forEach((rr => {
-        let Wr = rr.pos + Vr;
-        dr[Wr] += rr.weight;
-        let or = 0;
-        for (; Wr > 0;) Wr % 2 && (or += dr[Wr + 1]), Wr = Wr - 1 >> 1, dr[Wr] += rr.weight;
-        Rr += rr.weight * or
-      })), Rr
+        Lf = 1;
+      for (; Lf < If.length;) Lf <<= 1;
+      let nf = 2 * Lf - 1;
+      Lf -= 1;
+      let Ef = new Array(nf).fill(0),
+        af = 0;
+      return ef.forEach((ff => {
+        let tf = ff.pos + Lf;
+        Ef[tf] += ff.weight;
+        let If = 0;
+        for (; tf > 0;) tf % 2 && (If += Ef[tf + 1]), tf = tf - 1 >> 1, Ef[tf] += ff.weight;
+        af += ff.weight * If
+      })), af
     }
 
-    function iW(rr, Wr) {
-      let or = {};
-      return rr.forEach(((rr, Wr) => {
-          let mr = {
+    function fI(ff, tf) {
+      let If = {};
+      return ff.forEach(((ff, tf) => {
+          let bf = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [rr.v],
-            i: Wr
+            vs: [ff.v],
+            i: tf
           };
-          void 0 !== rr.barycenter && (mr.barycenter = rr.barycenter, mr.weight = rr.weight), or[rr.v] = mr
-        })), Wr.edges().forEach((rr => {
-          let Wr = or[rr.v],
-            mr = or[rr.w];
-          void 0 !== Wr && void 0 !== mr && (mr.indegree++, Wr.out.push(mr))
+          void 0 !== ff.barycenter && (bf.barycenter = ff.barycenter, bf.weight = ff.weight), If[ff.v] = bf
+        })), tf.edges().forEach((ff => {
+          let tf = If[ff.v],
+            bf = If[ff.w];
+          void 0 !== tf && void 0 !== bf && (bf.indegree++, tf.out.push(bf))
         })),
-        function(rr) {
-          let Wr = [];
+        function(ff) {
+          let tf = [];
 
-          function or(rr) {
-            return Wr => {
-              Wr.merged || (void 0 === Wr.barycenter || void 0 === rr.barycenter || Wr.barycenter >= rr.barycenter) && function(rr, Wr) {
-                let or = 0,
-                  mr = 0;
-                rr.weight && (or += rr.barycenter * rr.weight, mr += rr.weight), Wr.weight && (or += Wr.barycenter * Wr.weight, mr += Wr.weight), rr.vs = Wr.vs.concat(rr.vs), rr.barycenter = or / mr, rr.weight = mr, rr.i = Math.min(Wr.i, rr.i), Wr.merged = !0
-              }(rr, Wr)
+          function If(ff) {
+            return tf => {
+              tf.merged || (void 0 === tf.barycenter || void 0 === ff.barycenter || tf.barycenter >= ff.barycenter) && function(ff, tf) {
+                let If = 0,
+                  bf = 0;
+                ff.weight && (If += ff.barycenter * ff.weight, bf += ff.weight), tf.weight && (If += tf.barycenter * tf.weight, bf += tf.weight), ff.vs = tf.vs.concat(ff.vs), ff.barycenter = If / bf, ff.weight = bf, ff.i = Math.min(tf.i, ff.i), tf.merged = !0
+              }(ff, tf)
             }
           }
 
-          function mr(Wr) {
-            return or => {
-              or.in.push(Wr), 0 === --or.indegree && rr.push(or)
+          function bf(tf) {
+            return If => {
+              If.in.push(tf), 0 === --If.indegree && ff.push(If)
             }
           }
-          for (; rr.length;) {
-            let xr = rr.pop();
-            Wr.push(xr), xr.in.reverse().forEach(or(xr)), xr.out.forEach(mr(xr))
+          for (; ff.length;) {
+            let ef = ff.pop();
+            tf.push(ef), ef.in.reverse().forEach(If(ef)), ef.out.forEach(bf(ef))
           }
-          return Wr.filter((rr => !rr.merged)).map((rr => WW(rr, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(or).filter((rr => !rr.indegree)))
+          return tf.filter((ff => !ff.merged)).map((ff => bt(ff, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(If).filter((ff => !ff.indegree)))
     }
 
-    function PW(rr, Wr, or, mr, xr) {
-      let Vr = {},
-        Zr = null,
-        dr = null,
-        Rr = xr;
-      "boolean" == typeof Wr ? (Rr = Wr, Vr = {}) : Wr && (Vr = Wr, Zr = null != or ? or : null, dr = null != mr ? mr : null);
-      let gr = function(rr, Wr) {
-          let or = {
+    function tI(ff, tf, If, bf, ef) {
+      let Lf = {},
+        nf = null,
+        Ef = null,
+        af = ef;
+      "boolean" == typeof tf ? (af = tf, Lf = {}) : tf && (Lf = tf, nf = null != If ? If : null, Ef = null != bf ? bf : null);
+      let df = function(ff, tf) {
+          let If = {
             lhs: [],
             rhs: []
           };
-          return rr.forEach((rr => {
-            Wr(rr) ? or.lhs.push(rr) : or.rhs.push(rr)
-          })), or
-        }(rr, (rr => Object.hasOwn(rr, "barycenter"))),
-        Xr = gr.lhs,
-        nr = gr.rhs.sort(((rr, Wr) => Wr.i - rr.i)),
-        Sr = [],
-        Er = 0,
-        Br = 0,
-        Nr = 0;
-      Xr.sort(function(rr, Wr, or) {
-        return (mr, xr) => {
-          if (mr.barycenter < xr.barycenter) return -1;
-          if (mr.barycenter > xr.barycenter) return 1;
-          if (rr && ("string" == typeof mr.vs[0] || "string" == typeof xr.vs[0])) {
-            let or = rr.node(mr.vs[0]),
-              Vr = rr.node(xr.vs[0]),
-              Zr = xW(Wr, or, Vr);
-            if (0 !== Zr) return Zr
+          return ff.forEach((ff => {
+            tf(ff) ? If.lhs.push(ff) : If.rhs.push(ff)
+          })), If
+        }(ff, (ff => Object.hasOwn(ff, "barycenter"))),
+        sf = df.lhs,
+        Df = df.rhs.sort(((ff, tf) => tf.i - ff.i)),
+        zf = [],
+        uf = 0,
+        Xf = 0,
+        of = 0;
+      sf.sort(function(ff, tf, If) {
+        return (bf, ef) => {
+          if (bf.barycenter < ef.barycenter) return -1;
+          if (bf.barycenter > ef.barycenter) return 1;
+          if (ff && ("string" == typeof bf.vs[0] || "string" == typeof ef.vs[0])) {
+            let If = ff.node(bf.vs[0]),
+              Lf = ff.node(ef.vs[0]),
+              nf = nt(tf, If, Lf);
+            if (0 !== nf) return nf
           }
-          return or ? xr.i - mr.i : mr.i - xr.i
+          return If ? ef.i - bf.i : bf.i - ef.i
         }
-      }(dr, Zr, !!Rr));
-      for (let [zr, Dr] of Object.entries(Vr)) {
-        let rr = Xr.findIndex((rr => rr.vs[0] === zr));
-        Xr.splice(rr + 1, 0, Dr)
+      }(Ef, nf, !!af));
+      for (let [wf, Uf] of Object.entries(Lf)) {
+        let ff = sf.findIndex((ff => ff.vs[0] === wf));
+        sf.splice(ff + 1, 0, Uf)
       }
-      Nr = jW(Sr, nr, Nr), Xr.forEach((rr => {
-        Nr += rr.vs.length, Sr.push(rr.vs), Er += rr.barycenter * rr.weight, Br += rr.weight, Nr = jW(Sr, nr, Nr)
+      of = II(zf, Df, of), sf.forEach((ff => {
+        of += ff.vs.length, zf.push(ff.vs), uf += ff.barycenter * ff.weight, Xf += ff.weight, of = II(zf, Df, of)
       }));
-      let Ur = {
-        vs: Sr.flat(1)
+      let Cf = {
+        vs: zf.flat(1)
       };
-      return Br && (Ur.barycenter = Er / Br, Ur.weight = Br), Ur
+      return Xf && (Cf.barycenter = uf / Xf, Cf.weight = Xf), Cf
     }
 
-    function jW(rr, Wr, or) {
-      let mr;
-      for (; Wr.length && (mr = Wr[Wr.length - 1]).i <= or;) Wr.pop(), rr.push(mr.vs), or++;
-      return or
+    function II(ff, tf, If) {
+      let bf;
+      for (; tf.length && (bf = tf[tf.length - 1]).i <= If;) tf.pop(), ff.push(bf.vs), If++;
+      return If
     }
 
-    function ro(rr, Wr, or, mr, xr) {
-      var Vr, Zr, dr, Rr, gr, Xr, nr, Sr, Er, Br, Nr;
-      let Ur = null,
-        zr = xr;
-      "boolean" == typeof mr ? (zr = mr, Ur = null) : void 0 !== mr && (Ur = mr);
-      let Dr = rr.children(Wr),
-        pr = rr.node(Wr),
-        Kr = pr ? pr.borderLeft : void 0,
-        Lr = pr ? pr.borderRight : void 0,
-        lr = {};
-      Kr && (Dr = Dr.filter((rr => rr !== Kr && rr !== Lr)));
-      let Qr = function(rr) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((Wr => {
-          let or = rr.inEdges(Wr);
-          if (!or || !or.length) return {
-            v: Wr
+    function bI(ff, tf, If, bf, ef) {
+      var Lf, nf, Ef, af, df, sf, Df, zf, uf, Xf, of;
+      let Cf = null,
+        wf = ef;
+      "boolean" == typeof bf ? (wf = bf, Cf = null) : void 0 !== bf && (Cf = bf);
+      let Uf = ff.children(tf),
+        Jf = ff.node(tf),
+        rf = Jf ? Jf.borderLeft : void 0,
+        Tf = Jf ? Jf.borderRight : void 0,
+        Of = {};
+      rf && (Uf = Uf.filter((ff => ff !== rf && ff !== Tf)));
+      let kf = function(ff) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((tf => {
+          let If = ff.inEdges(tf);
+          if (!If || !If.length) return {
+            v: tf
           };
           {
-            let mr = or.reduce(((Wr, or) => {
-              let mr = rr.edge(or),
-                xr = rr.node(or.v);
+            let bf = If.reduce(((tf, If) => {
+              let bf = ff.edge(If),
+                ef = ff.node(If.v);
               return {
-                sum: Wr.sum + mr.weight * xr.order,
-                weight: Wr.weight + mr.weight
+                sum: tf.sum + bf.weight * ef.order,
+                weight: tf.weight + bf.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: Wr,
-              barycenter: mr.sum / mr.weight,
-              weight: mr.weight
+              v: tf,
+              barycenter: bf.sum / bf.weight,
+              weight: bf.weight
             }
           }
         }))
-      }(rr, Dr);
-      Qr.forEach((Wr => {
-        if (rr.children(Wr.v).length) {
+      }(ff, Uf);
+      kf.forEach((tf => {
+        if (ff.children(tf.v).length) {
           let {
-            result: mr
-          } = ro(rr, Wr.v, or, Ur, zr);
-          lr[Wr.v] = mr, Object.hasOwn(mr, "barycenter") && function(rr, Wr) {
-            void 0 !== rr.barycenter ? (rr.barycenter = (rr.barycenter * rr.weight + Wr.barycenter * Wr.weight) / (rr.weight + Wr.weight), rr.weight += Wr.weight) : (rr.barycenter = Wr.barycenter, rr.weight = Wr.weight)
-          }(Wr, mr)
+            result: bf
+          } = bI(ff, tf.v, If, Cf, wf);
+          Of[tf.v] = bf, Object.hasOwn(bf, "barycenter") && function(ff, tf) {
+            void 0 !== ff.barycenter ? (ff.barycenter = (ff.barycenter * ff.weight + tf.barycenter * tf.weight) / (ff.weight + tf.weight), ff.weight += tf.weight) : (ff.barycenter = tf.barycenter, ff.weight = tf.weight)
+          }(tf, bf)
         }
       }));
-      let Fr = iW(Qr, or);
-      ! function(rr, Wr) {
-        rr.forEach((rr => {
-          rr.vs = rr.vs.flatMap((rr => Wr[rr] ? Wr[rr].vs : rr))
+      let Kf = fI(kf, If);
+      ! function(ff, tf) {
+        ff.forEach((ff => {
+          ff.vs = ff.vs.flatMap((ff => tf[ff] ? tf[ff].vs : ff))
         }))
-      }(Fr, lr);
-      let ar = {},
-        Cr = !1;
-      for (let fr = 0; fr < Fr.length; fr++)
-        for (let Wr = fr + 1; Wr < Fr.length; Wr++)
-          if (Fr[fr] && Fr[Wr] && null != (Vr = Fr[fr]) && Vr.barycenter && null != (Zr = Fr[Wr]) && Zr.barycenter && (null == (dr = Fr[fr]) ? void 0 : dr.barycenter) === Fr[Wr].barycenter) {
-            let or = null != (gr = null == (Rr = Fr[fr]) ? void 0 : Rr.vs[0]) ? gr : "",
-              mr = null != (nr = null == (Xr = Fr[Wr]) ? void 0 : Xr.vs[0]) ? nr : "",
-              xr = rr.node(or),
-              Vr = rr.node(mr);
-            if ("edge" === xr.dummy && "edge" === Vr.dummy && (null == (Sr = xr.edgeObj) ? void 0 : Sr.v) === (null == (Er = Vr.edgeObj) ? void 0 : Er.v) && (null == (Br = xr.edgeObj) ? void 0 : Br.w) === (null == (Nr = Vr.edgeObj) ? void 0 : Nr.w)) {
-              if (xr.edgeLabel.reversed) {
-                ar[mr] = Fr[fr], Fr.splice(fr, 1), fr--;
+      }(Kf, Of);
+      let lf = {},
+        Bf = !1;
+      for (let Yf = 0; Yf < Kf.length; Yf++)
+        for (let tf = Yf + 1; tf < Kf.length; tf++)
+          if (Kf[Yf] && Kf[tf] && null != (Lf = Kf[Yf]) && Lf.barycenter && null != (nf = Kf[tf]) && nf.barycenter && (null == (Ef = Kf[Yf]) ? void 0 : Ef.barycenter) === Kf[tf].barycenter) {
+            let If = null != (df = null == (af = Kf[Yf]) ? void 0 : af.vs[0]) ? df : "",
+              bf = null != (Df = null == (sf = Kf[tf]) ? void 0 : sf.vs[0]) ? Df : "",
+              ef = ff.node(If),
+              Lf = ff.node(bf);
+            if ("edge" === ef.dummy && "edge" === Lf.dummy && (null == (zf = ef.edgeObj) ? void 0 : zf.v) === (null == (uf = Lf.edgeObj) ? void 0 : uf.v) && (null == (Xf = ef.edgeObj) ? void 0 : Xf.w) === (null == (of = Lf.edgeObj) ? void 0 : of.w)) {
+              if (ef.edgeLabel.reversed) {
+                lf[bf] = Kf[Yf], Kf.splice(Yf, 1), Yf--;
                 break
               }
-              ar[or] = Fr[Wr], Fr.splice(Wr, 1), Wr--
-            } else Cr = !0
-          } let Ar = PW(Fr, ar, Ur, rr, zr);
-      if (Kr && Lr) {
-        Ar.vs = [Kr, Ar.vs, Lr].flat(1);
-        let Wr = rr.predecessors(Kr);
-        if (Wr && Wr.length) {
-          let or = rr.node(Wr[0]),
-            mr = rr.predecessors(Lr),
-            xr = rr.node(mr[0]);
-          Object.hasOwn(Ar, "barycenter") || (Ar.barycenter = 0, Ar.weight = 0), Ar.barycenter = (Ar.barycenter * Ar.weight + or.order + xr.order) / (Ar.weight + 2), Ar.weight += 2
+              lf[If] = Kf[tf], Kf.splice(tf, 1), tf--
+            } else Bf = !0
+          } let Qf = tI(Kf, lf, Cf, ff, wf);
+      if (rf && Tf) {
+        Qf.vs = [rf, Qf.vs, Tf].flat(1);
+        let tf = ff.predecessors(rf);
+        if (tf && tf.length) {
+          let If = ff.node(tf[0]),
+            bf = ff.predecessors(Tf),
+            ef = ff.node(bf[0]);
+          Object.hasOwn(Qf, "barycenter") || (Qf.barycenter = 0, Qf.weight = 0), Qf.barycenter = (Qf.barycenter * Qf.weight + If.order + ef.order) / (Qf.weight + 2), Qf.weight += 2
         }
       }
-      return Object.defineProperty(Ar, "result", {
-        value: Ar,
+      return Object.defineProperty(Qf, "result", {
+        value: Qf,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(Ar, "usedBias", {
-        value: Cr,
+      }), Object.defineProperty(Qf, "usedBias", {
+        value: Bf,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Ar
+      }), Qf
     }
 
-    function Wo(rr, Wr, or, mr) {
-      mr || (mr = rr.nodes());
-      let xr = function(rr) {
-          let Wr;
-          for (; rr.hasNode(Wr = jr("_root")););
-          return Wr
-        }(rr),
-        Vr = new vr({
+    function eI(ff, tf, If, bf) {
+      bf || (bf = ff.nodes());
+      let ef = function(ff) {
+          let tf;
+          for (; ff.hasNode(tf = tt("_root")););
+          return tf
+        }(ff),
+        Lf = new Nf({
           compound: !0
         }).setGraph({
-          root: xr
-        }).setDefaultNodeLabel((Wr => rr.node(Wr)));
-      return mr.forEach((mr => {
-        let Zr = rr.node(mr),
-          dr = rr.parent(mr);
-        if (Zr.rank === Wr || Zr.minRank <= Wr && Wr <= Zr.maxRank) {
-          Vr.setNode(mr), Vr.setParent(mr, dr || xr);
-          let Rr = rr[or](mr);
-          Rr && Rr.forEach((Wr => {
-            let or = Wr.v === mr ? Wr.w : Wr.v,
-              xr = Vr.edge(or, mr),
-              Zr = void 0 !== xr ? xr.weight : 0;
-            Vr.setEdge(or, mr, {
-              weight: rr.edge(Wr).weight + Zr
+          root: ef
+        }).setDefaultNodeLabel((tf => ff.node(tf)));
+      return bf.forEach((bf => {
+        let nf = ff.node(bf),
+          Ef = ff.parent(bf);
+        if (nf.rank === tf || nf.minRank <= tf && tf <= nf.maxRank) {
+          Lf.setNode(bf), Lf.setParent(bf, Ef || ef);
+          let af = ff[If](bf);
+          af && af.forEach((tf => {
+            let If = tf.v === bf ? tf.w : tf.v,
+              ef = Lf.edge(If, bf),
+              nf = void 0 !== ef ? ef.weight : 0;
+            Lf.setEdge(If, bf, {
+              weight: ff.edge(tf).weight + nf
             })
-          })), Object.hasOwn(Zr, "minRank") && Vr.setNode(mr, {
-            borderLeft: Zr.borderLeft[Wr],
-            borderRight: Zr.borderRight[Wr]
+          })), Object.hasOwn(nf, "minRank") && Lf.setNode(bf, {
+            borderLeft: nf.borderLeft[tf],
+            borderRight: nf.borderRight[tf]
           })
         }
-      })), Vr
+      })), Lf
     }
 
-    function oo(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof Wr.customOrder) return void Wr.customOrder(rr, oo);
-      let mr = sr(rr),
-        xr = mo(rr, rW(1, mr + 1), "inEdges"),
-        Vr = mo(rr, rW(mr - 1, -1, -1), "outEdges"),
-        Zr = YW(rr, or);
-      if (Vo(rr, Zr), Wr.disableOptimalOrderHeuristic) return;
-      let dr, Rr = Number.POSITIVE_INFINITY,
-        gr = Wr.constraints || [];
-      for (let Xr = 0, nr = 0; nr < 4; ++Xr, ++nr) {
-        xo(Xr % 2 ? xr : Vr, Xr % 4 >= 2, gr, or), Zr = Hr(rr);
-        let Wr = sW(rr, Zr);
-        Wr < Rr ? (nr = 0, dr = Object.assign({}, Zr), Rr = Wr) : Wr === Rr && (dr = structuredClone(Zr))
+    function LI(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof tf.customOrder) return void tf.customOrder(ff, LI);
+      let bf = pf(ff),
+        ef = nI(ff, It(1, bf + 1), "inEdges"),
+        Lf = nI(ff, It(bf - 1, -1, -1), "outEdges"),
+        nf = pt(ff, If);
+      if (aI(ff, nf), tf.disableOptimalOrderHeuristic) return;
+      let Ef, af = Number.POSITIVE_INFINITY,
+        df = tf.constraints || [];
+      for (let sf = 0, Df = 0; Df < 4; ++sf, ++Df) {
+        EI(sf % 2 ? ef : Lf, sf % 4 >= 2, df, If), nf = Mf(ff);
+        let tf = Ft(ff, nf);
+        tf < af ? (Df = 0, Ef = Object.assign({}, nf), af = tf) : tf === af && (Ef = structuredClone(nf))
       }
-      Vo(rr, dr)
+      aI(ff, Ef)
     }
 
-    function mo(rr, Wr, or) {
-      let mr = new Map,
-        xr = (rr, Wr) => {
-          mr.has(rr) || mr.set(rr, []), mr.get(rr).push(Wr)
+    function nI(ff, tf, If) {
+      let bf = new Map,
+        ef = (ff, tf) => {
+          bf.has(ff) || bf.set(ff, []), bf.get(ff).push(tf)
         };
-      for (let Vr of rr.nodes()) {
-        let Wr = rr.node(Vr);
-        if ("number" == typeof Wr.rank && xr(Wr.rank, Vr), "number" == typeof Wr.minRank && "number" == typeof Wr.maxRank)
-          for (let rr = Wr.minRank; rr <= Wr.maxRank; rr++) rr !== Wr.rank && xr(rr, Vr)
+      for (let Lf of ff.nodes()) {
+        let tf = ff.node(Lf);
+        if ("number" == typeof tf.rank && ef(tf.rank, Lf), "number" == typeof tf.minRank && "number" == typeof tf.maxRank)
+          for (let ff = tf.minRank; ff <= tf.maxRank; ff++) ff !== tf.rank && ef(ff, Lf)
       }
-      return Wr.map((function(Wr) {
-        return Wo(rr, Wr, or, mr.get(Wr) || [])
+      return tf.map((function(tf) {
+        return eI(ff, tf, If, bf.get(tf) || [])
       }))
     }
 
-    function xo(rr, Wr, or, mr) {
-      let xr = !0,
-        Vr = new vr;
-      rr.forEach((function(rr) {
-        or.forEach((rr => Vr.setEdge(rr.left, rr.right)));
-        let Zr = rr.graph().root,
+    function EI(ff, tf, If, bf) {
+      let ef = !0,
+        Lf = new Nf;
+      ff.forEach((function(ff) {
+        If.forEach((ff => Lf.setEdge(ff.left, ff.right)));
+        let nf = ff.graph().root,
           {
-            result: dr,
-            usedBias: Rr
-          } = ro(rr, Zr, Vr, mr, xr);
-        Wr && Rr && (xr = !xr), dr.vs.forEach(((Wr, or) => rr.node(Wr).order = or)),
-          function(rr, Wr, or) {
-            let mr, xr = {};
-            or.forEach((or => {
-              let Vr, Zr, dr = rr.parent(or);
-              for (; dr;) {
-                if (Vr = rr.parent(dr), Vr ? (Zr = xr[Vr], xr[Vr] = dr) : (Zr = mr, mr = dr), Zr && Zr !== dr) return void Wr.setEdge(Zr, dr);
-                dr = Vr
+            result: Ef,
+            usedBias: af
+          } = bI(ff, nf, Lf, bf, ef);
+        tf && af && (ef = !ef), Ef.vs.forEach(((tf, If) => ff.node(tf).order = If)),
+          function(ff, tf, If) {
+            let bf, ef = {};
+            If.forEach((If => {
+              let Lf, nf, Ef = ff.parent(If);
+              for (; Ef;) {
+                if (Lf = ff.parent(Ef), Lf ? (nf = ef[Lf], ef[Lf] = Ef) : (nf = bf, bf = Ef), nf && nf !== Ef) return void tf.setEdge(nf, Ef);
+                Ef = Lf
               }
             }))
-          }(rr, Vr, dr.vs)
+          }(ff, Lf, Ef.vs)
       }))
     }
 
-    function Vo(rr, Wr) {
-      Object.values(Wr).forEach((Wr => Wr.forEach(((Wr, or) => rr.node(Wr).order = or))))
+    function aI(ff, tf) {
+      Object.values(tf).forEach((tf => tf.forEach(((tf, If) => ff.node(tf).order = If))))
     }
 
-    function Zo(rr, Wr, or) {
-      if (Wr > or) {
-        let rr = Wr;
-        Wr = or, or = rr
+    function dI(ff, tf, If) {
+      if (tf > If) {
+        let ff = tf;
+        tf = If, If = ff
       }
-      let mr = rr[Wr];
-      mr || (rr[Wr] = mr = {}), mr[or] = !0
+      let bf = ff[tf];
+      bf || (ff[tf] = bf = {}), bf[If] = !0
     }
 
-    function Ro(rr, Wr, or) {
-      if (Wr > or) {
-        let rr = Wr;
-        Wr = or, or = rr
+    function cI(ff, tf, If) {
+      if (tf > If) {
+        let ff = tf;
+        tf = If, If = ff
       }
-      let mr = rr[Wr];
-      return void 0 !== mr && Object.hasOwn(mr, or)
+      let bf = ff[tf];
+      return void 0 !== bf && Object.hasOwn(bf, If)
     }
 
-    function go(rr, Wr, or, mr) {
-      let xr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        Vr = {},
-        Zr = function(rr, Wr, or, mr) {
-          let xr = new vr,
-            Vr = rr.graph(),
-            Zr = function(rr, Wr, or) {
-              return (mr, xr, Vr) => {
-                let Zr, dr = mr.node(xr),
-                  Rr = mr.node(Vr),
-                  gr = 0;
-                if (gr += dr.width / 2, Object.hasOwn(dr, "labelpos")) switch (dr.labelpos.toLowerCase()) {
+    function sI(ff, tf, If, bf) {
+      let ef = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        Lf = {},
+        nf = function(ff, tf, If, bf) {
+          let ef = new Nf,
+            Lf = ff.graph(),
+            nf = function(ff, tf, If) {
+              return (bf, ef, Lf) => {
+                let nf, Ef = bf.node(ef),
+                  af = bf.node(Lf),
+                  df = 0;
+                if (df += Ef.width / 2, Object.hasOwn(Ef, "labelpos")) switch (Ef.labelpos.toLowerCase()) {
                   case "l":
-                    Zr = -dr.width / 2;
+                    nf = -Ef.width / 2;
                     break;
                   case "r":
-                    Zr = dr.width / 2
+                    nf = Ef.width / 2
                 }
-                if (Zr && (gr += or ? Zr : -Zr), Zr = void 0, gr += (dr.dummy ? Wr : rr) / 2, gr += (Rr.dummy ? Wr : rr) / 2, gr += Rr.width / 2, Object.hasOwn(Rr, "labelpos")) switch (Rr.labelpos.toLowerCase()) {
+                if (nf && (df += If ? nf : -nf), nf = void 0, df += (Ef.dummy ? tf : ff) / 2, df += (af.dummy ? tf : ff) / 2, df += af.width / 2, Object.hasOwn(af, "labelpos")) switch (af.labelpos.toLowerCase()) {
                   case "l":
-                    Zr = Rr.width / 2;
+                    nf = af.width / 2;
                     break;
                   case "r":
-                    Zr = -Rr.width / 2
+                    nf = -af.width / 2
                 }
-                return Zr && (gr += or ? Zr : -Zr), gr
+                return nf && (df += If ? nf : -nf), df
               }
-            }(Vr.nodesep, Vr.edgesep, mr);
-          return Wr.forEach((Wr => {
-            let mr;
-            Wr.forEach((Wr => {
-              let Vr = or[Wr];
-              if (void 0 !== Vr) {
-                if (xr.setNode(Vr), void 0 !== mr) {
-                  let dr = or[mr];
-                  if (void 0 !== dr) {
-                    let or = xr.edge(dr, Vr);
-                    xr.setEdge(dr, Vr, Math.max(Zr(rr, Wr, mr), or || 0))
+            }(Lf.nodesep, Lf.edgesep, bf);
+          return tf.forEach((tf => {
+            let bf;
+            tf.forEach((tf => {
+              let Lf = If[tf];
+              if (void 0 !== Lf) {
+                if (ef.setNode(Lf), void 0 !== bf) {
+                  let Ef = If[bf];
+                  if (void 0 !== Ef) {
+                    let If = ef.edge(Ef, Lf);
+                    ef.setEdge(Ef, Lf, Math.max(nf(ff, tf, bf), If || 0))
                   }
                 }
-                mr = Wr
+                bf = tf
               }
             }))
-          })), xr
-        }(rr, Wr, or, xr),
-        dr = xr ? "borderLeft" : "borderRight";
+          })), ef
+        }(ff, tf, If, ef),
+        Ef = ef ? "borderLeft" : "borderRight";
 
-      function Rr(rr, Wr) {
-        let or = Zr.nodes().slice(),
-          mr = {},
-          xr = or.pop();
-        for (; xr;) {
-          if (mr[xr]) rr(xr);
+      function af(ff, tf) {
+        let If = nf.nodes().slice(),
+          bf = {},
+          ef = If.pop();
+        for (; ef;) {
+          if (bf[ef]) ff(ef);
           else {
-            mr[xr] = !0, or.push(xr);
-            for (let rr of Wr(xr)) or.push(rr)
+            bf[ef] = !0, If.push(ef);
+            for (let ff of tf(ef)) If.push(ff)
           }
-          xr = or.pop()
+          ef = If.pop()
         }
       }
-      return Rr((function(rr) {
-        let Wr = Zr.inEdges(rr);
-        Vr[rr] = Wr ? Wr.reduce(((rr, Wr) => {
-          var or;
-          let mr = null != (or = Vr[Wr.v]) ? or : 0,
-            xr = Zr.edge(Wr);
-          return Math.max(rr, mr + (void 0 !== xr ? xr : 0))
+      return af((function(ff) {
+        let tf = nf.inEdges(ff);
+        Lf[ff] = tf ? tf.reduce(((ff, tf) => {
+          var If;
+          let bf = null != (If = Lf[tf.v]) ? If : 0,
+            ef = nf.edge(tf);
+          return Math.max(ff, bf + (void 0 !== ef ? ef : 0))
         }), 0) : 0
-      }), (function(rr) {
-        return Zr.predecessors(rr) || []
-      })), Rr((function(Wr) {
-        let or = Zr.outEdges(Wr),
-          mr = Number.POSITIVE_INFINITY;
-        or && (mr = or.reduce(((rr, Wr) => {
-          let or = Vr[Wr.w],
-            mr = Zr.edge(Wr);
-          return Math.min(rr, (void 0 !== or ? or : 0) - (void 0 !== mr ? mr : 0))
+      }), (function(ff) {
+        return nf.predecessors(ff) || []
+      })), af((function(tf) {
+        let If = nf.outEdges(tf),
+          bf = Number.POSITIVE_INFINITY;
+        If && (bf = If.reduce(((ff, tf) => {
+          let If = Lf[tf.w],
+            bf = nf.edge(tf);
+          return Math.min(ff, (void 0 !== If ? If : 0) - (void 0 !== bf ? bf : 0))
         }), Number.POSITIVE_INFINITY));
-        let xr = rr.node(Wr);
-        mr !== Number.POSITIVE_INFINITY && xr.borderType !== dr && (Vr[Wr] = Math.max(void 0 !== Vr[Wr] ? Vr[Wr] : 0, mr))
-      }), (function(rr) {
-        return Zr.successors(rr) || []
-      })), Object.keys(mr).forEach((rr => {
-        var Wr;
-        let mr = or[rr];
-        void 0 !== mr && (Vr[rr] = null != (Wr = Vr[mr]) ? Wr : 0)
-      })), Vr
+        let ef = ff.node(tf);
+        bf !== Number.POSITIVE_INFINITY && ef.borderType !== Ef && (Lf[tf] = Math.max(void 0 !== Lf[tf] ? Lf[tf] : 0, bf))
+      }), (function(ff) {
+        return nf.successors(ff) || []
+      })), Object.keys(bf).forEach((ff => {
+        var tf;
+        let bf = If[ff];
+        void 0 !== bf && (Lf[ff] = null != (tf = Lf[bf]) ? tf : 0)
+      })), Lf
     }
 
-    function Xo(rr, Wr) {
-      let or, mr = Hr(rr),
-        xr = Object.assign(function(rr, Wr) {
-          let or = {};
-          return Wr.length && Wr.reduce((function(Wr, mr) {
-            let xr = 0,
-              Vr = 0,
-              Zr = Wr.length,
-              dr = mr[mr.length - 1];
-            return mr.forEach(((Wr, Rr) => {
-              let gr = function(rr, Wr) {
-                  if (rr.node(Wr).dummy) {
-                    let or = rr.predecessors(Wr);
-                    if (or) return or.find((Wr => rr.node(Wr).dummy))
+    function DI(ff, tf) {
+      let If, bf = Mf(ff),
+        ef = Object.assign(function(ff, tf) {
+          let If = {};
+          return tf.length && tf.reduce((function(tf, bf) {
+            let ef = 0,
+              Lf = 0,
+              nf = tf.length,
+              Ef = bf[bf.length - 1];
+            return bf.forEach(((tf, af) => {
+              let df = function(ff, tf) {
+                  if (ff.node(tf).dummy) {
+                    let If = ff.predecessors(tf);
+                    if (If) return If.find((tf => ff.node(tf).dummy))
                   }
-                }(rr, Wr),
-                Xr = gr ? rr.node(gr).order : Zr;
-              (gr || Wr === dr) && (mr.slice(Vr, Rr + 1).forEach((Wr => {
-                let mr = rr.predecessors(Wr);
-                mr && mr.forEach((mr => {
-                  let Vr = rr.node(mr),
-                    Zr = Vr.order;
-                  (Zr < xr || Xr < Zr) && (!Vr.dummy || !rr.node(Wr).dummy) && Zo(or, mr, Wr)
+                }(ff, tf),
+                sf = df ? ff.node(df).order : nf;
+              (df || tf === Ef) && (bf.slice(Lf, af + 1).forEach((tf => {
+                let bf = ff.predecessors(tf);
+                bf && bf.forEach((bf => {
+                  let Lf = ff.node(bf),
+                    nf = Lf.order;
+                  (nf < ef || sf < nf) && (!Lf.dummy || !ff.node(tf).dummy) && dI(If, bf, tf)
                 }))
-              })), Vr = Rr + 1, xr = Xr)
-            })), mr
-          })), or
-        }(rr, mr), function(rr, Wr) {
-          let or = {};
+              })), Lf = af + 1, ef = sf)
+            })), bf
+          })), If
+        }(ff, bf), function(ff, tf) {
+          let If = {};
 
-          function mr(Wr, mr, xr, Vr, Zr) {
-            rW(mr, xr).forEach((mr => {
-              let xr = Wr[mr];
-              if (void 0 !== xr && rr.node(xr).dummy) {
-                let Wr = rr.predecessors(xr);
-                Wr && Wr.forEach((Wr => {
-                  if (void 0 === Wr) return;
-                  let mr = rr.node(Wr);
-                  mr.dummy && (mr.order < Vr || mr.order > Zr) && Zo(or, Wr, xr)
+          function bf(tf, bf, ef, Lf, nf) {
+            It(bf, ef).forEach((bf => {
+              let ef = tf[bf];
+              if (void 0 !== ef && ff.node(ef).dummy) {
+                let tf = ff.predecessors(ef);
+                tf && tf.forEach((tf => {
+                  if (void 0 === tf) return;
+                  let bf = ff.node(tf);
+                  bf.dummy && (bf.order < Lf || bf.order > nf) && dI(If, tf, ef)
                 }))
               }
             }))
           }
-          return Wr.length && Wr.reduce((function(Wr, or) {
-            let xr = -1,
-              Vr = -1,
-              Zr = 0;
-            return or.forEach(((dr, Rr) => {
-              if ("border" === rr.node(dr).dummy) {
-                let Wr = rr.predecessors(dr);
-                if (Wr && Wr.length) {
-                  let dr = Wr[0];
-                  if (void 0 === dr) return;
-                  Vr = rr.node(dr).order, mr(or, Zr, Rr, xr, Vr), Zr = Rr, xr = Vr
+          return tf.length && tf.reduce((function(tf, If) {
+            let ef = -1,
+              Lf = -1,
+              nf = 0;
+            return If.forEach(((Ef, af) => {
+              if ("border" === ff.node(Ef).dummy) {
+                let tf = ff.predecessors(Ef);
+                if (tf && tf.length) {
+                  let Ef = tf[0];
+                  if (void 0 === Ef) return;
+                  Lf = ff.node(Ef).order, bf(If, nf, af, ef, Lf), nf = af, ef = Lf
                 }
               }
-              mr(or, Zr, or.length, Vr, Wr.length)
-            })), or
-          })), or
-        }(rr, mr)),
-        Vr = {};
-      ["u", "d"].forEach((Zr => {
-        or = "u" === Zr ? mr : Object.values(mr).reverse(), ["l", "r"].forEach((mr => {
-          "r" === mr && (or = or.map((rr => Object.values(rr).reverse())));
-          let dr = function(rr, Wr, or, mr, xr) {
-              let Vr = {},
-                Zr = {},
-                dr = {};
-              return Wr.forEach((rr => {
-                rr.forEach(((rr, Wr) => {
-                  Vr[rr] = rr, Zr[rr] = rr, dr[rr] = Wr
+              bf(If, nf, If.length, Lf, tf.length)
+            })), If
+          })), If
+        }(ff, bf)),
+        Lf = {};
+      ["u", "d"].forEach((nf => {
+        If = "u" === nf ? bf : Object.values(bf).reverse(), ["l", "r"].forEach((bf => {
+          "r" === bf && (If = If.map((ff => Object.values(ff).reverse())));
+          let Ef = function(ff, tf, If, bf, ef) {
+              let Lf = {},
+                nf = {},
+                Ef = {};
+              return tf.forEach((ff => {
+                ff.forEach(((ff, tf) => {
+                  Lf[ff] = ff, nf[ff] = ff, Ef[ff] = tf
                 }))
-              })), Wr.forEach((Wr => {
-                let Rr = -1,
-                  gr = -1,
-                  Xr = !1,
-                  nr = Wr,
-                  Sr = Wr.findIndex((Wr => (null == xr ? void 0 : xr.includes(Wr)) || no(Wr, rr, xr)));
-                Sr > 0 && (nr = [Wr[Sr], ...Wr.slice(0, Sr), ...Wr.slice(Sr + 1)], Xr = !0), nr.forEach((Wr => {
-                  var nr;
-                  let Sr = mr(Wr);
-                  if (Sr && Sr.length) {
-                    null != xr && xr.includes(Wr) && (Sr = Sr.filter((Wr => no(Wr, rr, xr))));
-                    let mr = Sr.sort(((rr, Wr) => {
-                        let or = dr[rr],
-                          mr = dr[Wr];
-                        return (void 0 !== or ? or : 0) - (void 0 !== mr ? mr : 0)
+              })), tf.forEach((tf => {
+                let af = -1,
+                  df = -1,
+                  sf = !1,
+                  Df = tf,
+                  zf = tf.findIndex((tf => (null == ef ? void 0 : ef.includes(tf)) || zI(tf, ff, ef)));
+                zf > 0 && (Df = [tf[zf], ...tf.slice(0, zf), ...tf.slice(zf + 1)], sf = !0), Df.forEach((tf => {
+                  var Df;
+                  let zf = bf(tf);
+                  if (zf && zf.length) {
+                    null != ef && ef.includes(tf) && (zf = zf.filter((tf => zI(tf, ff, ef))));
+                    let bf = zf.sort(((ff, tf) => {
+                        let If = Ef[ff],
+                          bf = Ef[tf];
+                        return (void 0 !== If ? If : 0) - (void 0 !== bf ? bf : 0)
                       })),
-                      Er = (mr.length - 1) / 2;
-                    for (let rr = Math.floor(Er), xr = Math.ceil(Er); rr <= xr; ++rr) {
-                      let xr = mr[rr];
-                      if (void 0 === xr) continue;
-                      let Sr = dr[xr];
-                      if (void 0 !== Sr && Zr[Wr] === Wr && Rr < Sr && dr[xr] !== gr && !Ro(or, Wr, xr)) {
-                        let rr = Vr[xr];
-                        void 0 !== rr && (Zr[xr] = Wr, Zr[Wr] = Vr[Wr] = rr, Rr = Sr, Xr && (Rr = -1, gr = null != (nr = dr[xr]) ? nr : -1, Xr = !1))
+                      uf = (bf.length - 1) / 2;
+                    for (let ff = Math.floor(uf), ef = Math.ceil(uf); ff <= ef; ++ff) {
+                      let ef = bf[ff];
+                      if (void 0 === ef) continue;
+                      let zf = Ef[ef];
+                      if (void 0 !== zf && nf[tf] === tf && af < zf && Ef[ef] !== df && !cI(If, tf, ef)) {
+                        let ff = Lf[ef];
+                        void 0 !== ff && (nf[ef] = tf, nf[tf] = Lf[tf] = ff, af = zf, sf && (af = -1, df = null != (Df = Ef[ef]) ? Df : -1, sf = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: Vr,
-                align: Zr
+                root: Lf,
+                align: nf
               }
-            }(rr, or, xr, (Wr => ("u" === Zr ? rr.predecessors(Wr) : rr.successors(Wr)) || []), Wr),
-            Rr = go(rr, or, dr.root, dr.align, "r" === mr);
-          "r" === mr && (Rr = oW(Rr, (rr => -rr))), Vr[Zr + mr] = Rr
+            }(ff, If, ef, (tf => ("u" === nf ? ff.predecessors(tf) : ff.successors(tf)) || []), tf),
+            af = sI(ff, If, Ef.root, Ef.align, "r" === bf);
+          "r" === bf && (af = et(af, (ff => -ff))), Lf[nf + bf] = af
         }))
       }));
-      let Zr = function(rr, Wr) {
-        return Object.values(Wr).reduce(((Wr, or) => {
-          let mr = Number.NEGATIVE_INFINITY,
-            xr = Number.POSITIVE_INFINITY;
-          Object.entries(or).forEach((Wr => {
-            let [or, Vr] = Wr, Zr = function(rr, Wr) {
-              return rr.node(Wr).width
-            }(rr, or) / 2;
-            mr = Math.max(Vr + Zr, mr), xr = Math.min(Vr - Zr, xr)
+      let nf = function(ff, tf) {
+        return Object.values(tf).reduce(((tf, If) => {
+          let bf = Number.NEGATIVE_INFINITY,
+            ef = Number.POSITIVE_INFINITY;
+          Object.entries(If).forEach((tf => {
+            let [If, Lf] = tf, nf = function(ff, tf) {
+              return ff.node(tf).width
+            }(ff, If) / 2;
+            bf = Math.max(Lf + nf, bf), ef = Math.min(Lf - nf, ef)
           }));
-          let Vr = mr - xr;
-          return Vr < Wr[0] && (Wr = [Vr, or]), Wr
+          let Lf = bf - ef;
+          return Lf < tf[0] && (tf = [Lf, If]), tf
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(rr, Vr);
-      return function(rr, Wr) {
-          let or = Object.values(Wr),
-            mr = Yr(Math.min, or),
-            xr = Yr(Math.max, or);
-          ["u", "d"].forEach((or => {
-            ["l", "r"].forEach((Vr => {
-              let Zr = or + Vr,
-                dr = rr[Zr];
-              if (!dr || dr === Wr) return;
-              let Rr = Object.values(dr),
-                gr = mr - Yr(Math.min, Rr);
-              "l" !== Vr && (gr = xr - Yr(Math.max, Rr)), gr && (rr[Zr] = oW(dr, (rr => rr + gr)))
+      }(ff, Lf);
+      return function(ff, tf) {
+          let If = Object.values(tf),
+            bf = gf(Math.min, If),
+            ef = gf(Math.max, If);
+          ["u", "d"].forEach((If => {
+            ["l", "r"].forEach((Lf => {
+              let nf = If + Lf,
+                Ef = ff[nf];
+              if (!Ef || Ef === tf) return;
+              let af = Object.values(Ef),
+                df = bf - gf(Math.min, af);
+              "l" !== Lf && (df = ef - gf(Math.max, af)), df && (ff[nf] = et(Ef, (ff => ff + df)))
             }))
           }))
-        }(Vr, Zr),
-        function(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            or = rr.ul;
-          return or ? oW(or, ((or, mr) => {
-            var xr, Vr;
-            if (Wr) {
-              let or = Wr.toLowerCase(),
-                xr = rr[or];
-              if (xr && void 0 !== xr[mr]) return xr[mr]
+        }(Lf, nf),
+        function(ff) {
+          let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            If = ff.ul;
+          return If ? et(If, ((If, bf) => {
+            var ef, Lf;
+            if (tf) {
+              let If = tf.toLowerCase(),
+                ef = ff[If];
+              if (ef && void 0 !== ef[bf]) return ef[bf]
             }
-            let Zr = Object.values(rr).map((rr => {
-              let Wr = rr[mr];
-              return void 0 !== Wr ? Wr : 0
-            })).sort(((rr, Wr) => rr - Wr));
-            return ((null != (xr = Zr[1]) ? xr : 0) + (null != (Vr = Zr[2]) ? Vr : 0)) / 2
+            let nf = Object.values(ff).map((ff => {
+              let tf = ff[bf];
+              return void 0 !== tf ? tf : 0
+            })).sort(((ff, tf) => ff - tf));
+            return ((null != (ef = nf[1]) ? ef : 0) + (null != (Lf = nf[2]) ? Lf : 0)) / 2
           })) : {}
-        }(Vr, rr.graph().align)
+        }(Lf, ff.graph().align)
     }
 
-    function no(rr, Wr, or) {
-      var mr;
-      if (!or) return !1;
-      let xr = null == (mr = Wr.node(rr)) ? void 0 : mr.edgeObj;
-      if (!xr || Wr.node(rr).edgeLabel.reversed) return !1;
-      let Vr = or.indexOf(null == xr ? void 0 : xr.v),
-        Zr = or.indexOf(null == xr ? void 0 : xr.w);
-      return -1 !== Vr && -1 !== Zr && Vr === (Zr + 1) % or.length || Vr === (Zr - 1) % or.length
+    function zI(ff, tf, If) {
+      var bf;
+      if (!If) return !1;
+      let ef = null == (bf = tf.node(ff)) ? void 0 : bf.edgeObj;
+      if (!ef || tf.node(ff).edgeLabel.reversed) return !1;
+      let Lf = If.indexOf(null == ef ? void 0 : ef.v),
+        nf = If.indexOf(null == ef ? void 0 : ef.w);
+      return -1 !== Lf && -1 !== nf && Lf === (nf + 1) % If.length || Lf === (nf - 1) % If.length
     }
 
-    function So(rr, Wr) {
-      (function(rr) {
-        let Wr = Hr(rr),
-          or = rr.graph(),
-          mr = or.ranksep,
-          xr = or.rankalign,
-          Vr = 0;
-        Wr.forEach((Wr => {
-          let or = Wr.reduce(((Wr, or) => {
-            var mr;
-            let xr = null != (mr = rr.node(or).height) ? mr : 0;
-            return Wr > xr ? Wr : xr
+    function uI(ff, tf) {
+      (function(ff) {
+        let tf = Mf(ff),
+          If = ff.graph(),
+          bf = If.ranksep,
+          ef = If.rankalign,
+          Lf = 0;
+        tf.forEach((tf => {
+          let If = tf.reduce(((tf, If) => {
+            var bf;
+            let ef = null != (bf = ff.node(If).height) ? bf : 0;
+            return tf > ef ? tf : ef
           }), 0);
-          Wr.forEach((Wr => {
-            let mr = rr.node(Wr);
-            mr.y = "top" === xr ? Vr + mr.height / 2 : "bottom" === xr ? Vr + or - mr.height / 2 : Vr + or / 2
-          })), Vr += or + mr
+          tf.forEach((tf => {
+            let bf = ff.node(tf);
+            bf.y = "top" === ef ? Lf + bf.height / 2 : "bottom" === ef ? Lf + If - bf.height / 2 : Lf + If / 2
+          })), Lf += If + bf
         }))
-      })(rr = Jr(rr)), Object.entries(Xo(rr, Wr)).forEach((Wr => {
-        let [or, mr] = Wr;
-        return rr.node(or).x = mr
+      })(ff = Zf(ff)), Object.entries(DI(ff, tf)).forEach((tf => {
+        let [If, bf] = tf;
+        return ff.node(If).x = bf
       }))
     }
-    var Eo = new WeakMap;
+    var XI = new WeakMap;
 
-    function Bo(rr) {
-      return Uo(rr, ir, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), rr
+    function oI(ff) {
+      return wI(ff, Hf, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), ff
     }
 
-    function No(rr, Wr, or) {
-      let mr = Wr;
-      for (; void 0 !== mr;) {
-        let Wr = rr.parent(mr);
-        if (Wr === or) return mr;
-        mr = Wr
+    function CI(ff, tf, If) {
+      let bf = tf;
+      for (; void 0 !== bf;) {
+        let tf = ff.parent(bf);
+        if (tf === If) return bf;
+        bf = tf
       }
     }
 
-    function Uo(rr, Wr, or) {
-      var mr;
-      let xr = rr.nodes().filter((Wr => rr.children(Wr).length)),
-        Vr = {};
-      xr.forEach((mr => {
-        let xr = rr.node(mr);
-        if (xr && xr.rankdir) {
-          let Zr = new vr({
+    function wI(ff, tf, If) {
+      var bf;
+      let ef = ff.nodes().filter((tf => ff.children(tf).length)),
+        Lf = {};
+      ef.forEach((bf => {
+        let ef = ff.node(bf);
+        if (ef && ef.rankdir) {
+          let nf = new Nf({
             multigraph: !0,
             compound: !0
           });
-          Zr.setGraph({
-            rankdir: xr.rankdir
+          nf.setGraph({
+            rankdir: ef.rankdir
           });
-          let dr = rr.children(mr);
-          dr.forEach((Wr => {
-            let or = {
-              ...rr.node(Wr)
+          let Ef = ff.children(bf);
+          Ef.forEach((tf => {
+            let If = {
+              ...ff.node(tf)
             };
-            Zr.setNode(Wr, or);
-            let xr = rr.parent(Wr);
-            xr && xr !== mr && dr.includes(xr) && Zr.setParent(Wr, xr)
+            nf.setNode(tf, If);
+            let ef = ff.parent(tf);
+            ef && ef !== bf && Ef.includes(ef) && nf.setParent(tf, ef)
           }));
-          let Rr = new Set;
-          rr.edges().forEach((Wr => {
-            let or = No(rr, Wr.v, mr),
-              xr = No(rr, Wr.w, mr);
-            if (or && xr && or !== xr) {
-              let mr = `${or}\0${xr}`;
-              Rr.has(mr) || (Rr.add(mr), Zr.setEdge(or, xr, {
-                ...rr.edge(Wr)
+          let af = new Set;
+          ff.edges().forEach((tf => {
+            let If = CI(ff, tf.v, bf),
+              ef = CI(ff, tf.w, bf);
+            if (If && ef && If !== ef) {
+              let bf = `${If}\0${ef}`;
+              af.has(bf) || (af.add(bf), nf.setEdge(If, ef, {
+                ...ff.edge(tf)
               }))
             }
-          })), Uo(Zr, Wr, or);
-          let gr = fo(Zr);
-          zo(gr, Wr, or, null), Do(Zr, gr);
-          let Xr = 1 / 0,
-            nr = 1 / 0,
-            Sr = -1 / 0,
-            Er = -1 / 0;
-          Zr.nodes().forEach((rr => {
-            if (rr === mr) return;
-            let Wr = Zr.node(rr);
-            Wr && "number" == typeof Wr.x && "number" == typeof Wr.y && "number" == typeof Wr.width && "number" == typeof Wr.height && (Xr = Math.min(Xr, Wr.x - Wr.width / 2), Sr = Math.max(Sr, Wr.x + Wr.width / 2), nr = Math.min(nr, Wr.y - Wr.height / 2), Er = Math.max(Er, Wr.y + Wr.height / 2))
-          })), (!isFinite(Xr) || !isFinite(nr) || !isFinite(Sr) || !isFinite(Er)) && (Xr = nr = 0, Sr = Er = 0);
-          let Br = Sr - Xr,
-            Nr = Er - nr;
-          Vr[mr] = {
-            minX: Xr,
-            xm: nr,
-            maxX: Sr,
-            Vm: Er,
-            width: Br,
-            height: Nr,
-            offsetX: Xr,
-            offsetY: nr
-          }, xr._dagreClusterSubgraph = Zr
+          })), wI(nf, tf, If);
+          let df = YI(nf);
+          UI(df, tf, If, null), JI(nf, df);
+          let sf = 1 / 0,
+            Df = 1 / 0,
+            zf = -1 / 0,
+            uf = -1 / 0;
+          nf.nodes().forEach((ff => {
+            if (ff === bf) return;
+            let tf = nf.node(ff);
+            tf && "number" == typeof tf.x && "number" == typeof tf.y && "number" == typeof tf.width && "number" == typeof tf.height && (sf = Math.min(sf, tf.x - tf.width / 2), zf = Math.max(zf, tf.x + tf.width / 2), Df = Math.min(Df, tf.y - tf.height / 2), uf = Math.max(uf, tf.y + tf.height / 2))
+          })), (!isFinite(sf) || !isFinite(Df) || !isFinite(zf) || !isFinite(uf)) && (sf = Df = 0, zf = uf = 0);
+          let Xf = zf - sf,
+            of = uf - Df;
+          Lf[bf] = {
+            minX: sf,
+            HI: Df,
+            maxX: zf,
+            fb: uf,
+            width: Xf,
+            height: of,
+            offsetX: sf,
+            offsetY: Df
+          }, ef._dagreClusterSubgraph = nf
         }
       }));
-      let Zr = [],
-        dr = new Map;
-      xr.forEach((Wr => {
-        let or = rr.node(Wr);
-        or && or.rankdir && Vr[Wr] && dr.set(Wr, (rr.children(Wr) || []).filter((rr => rr !== Wr)))
+      let nf = [],
+        Ef = new Map;
+      ef.forEach((tf => {
+        let If = ff.node(tf);
+        If && If.rankdir && Lf[tf] && Ef.set(tf, (ff.children(tf) || []).filter((ff => ff !== tf)))
       }));
-      let Rr = new Set([...dr.values()].flat()),
-        gr = new Map;
-      dr.forEach(((Wr, or) => {
-        Rr.has(or) || gr.set(or, (Wr => {
-          let or = [],
-            mr = (rr.children(Wr) || []).filter((rr => rr !== Wr));
-          for (; mr.length > 0;) {
-            let Wr = mr.shift();
-            or.push(Wr), (rr.children(Wr) || []).filter((rr => rr !== Wr)).forEach((rr => mr.push(rr)))
+      let af = new Set([...Ef.values()].flat()),
+        df = new Map;
+      Ef.forEach(((tf, If) => {
+        af.has(If) || df.set(If, (tf => {
+          let If = [],
+            bf = (ff.children(tf) || []).filter((ff => ff !== tf));
+          for (; bf.length > 0;) {
+            let tf = bf.shift();
+            If.push(tf), (ff.children(tf) || []).filter((ff => ff !== tf)).forEach((ff => bf.push(ff)))
           }
-          return or
-        })(or))
+          return If
+        })(If))
       }));
-      let Xr = new Set([...gr.values()].flat()),
-        nr = rr => {
-          for (let [Wr, or] of gr)
-            if (or.includes(rr)) return Wr;
-          return rr
+      let sf = new Set([...df.values()].flat()),
+        Df = ff => {
+          for (let [tf, If] of df)
+            if (If.includes(ff)) return tf;
+          return ff
         },
-        Sr = [];
-      rr.edges().forEach((Wr => {
-        (Xr.has(Wr.v) || Xr.has(Wr.w)) && Sr.push({
-          edge: Wr,
-          label: rr.edge(Wr)
+        zf = [];
+      ff.edges().forEach((tf => {
+        (sf.has(tf.v) || sf.has(tf.w)) && zf.push({
+          edge: tf,
+          label: ff.edge(tf)
         })
       }));
-      let Er = new Map;
-      Xr.forEach((Wr => {
-        let or = rr.parent(Wr);
-        Er.set(Wr, "string" == typeof or ? or : void 0)
-      })), gr.forEach(((Wr, or) => {
-        let mr = rr.node(or),
-          xr = [];
-        Wr.forEach((Wr => {
-          let or = rr.node(Wr);
-          or && (xr.push({
-            id: Wr,
-            node: or,
-            parent: Er.get(Wr)
-          }), rr.removeNode(Wr))
+      let uf = new Map;
+      sf.forEach((tf => {
+        let If = ff.parent(tf);
+        uf.set(tf, "string" == typeof If ? If : void 0)
+      })), df.forEach(((tf, If) => {
+        let bf = ff.node(If),
+          ef = [];
+        tf.forEach((tf => {
+          let If = ff.node(tf);
+          If && (ef.push({
+            id: tf,
+            node: If,
+            parent: uf.get(tf)
+          }), ff.removeNode(tf))
         }));
-        let dr = Sr.filter((rr => {
+        let Ef = zf.filter((ff => {
             let {
-              edge: or
-            } = rr;
-            return Wr.includes(or.v) || Wr.includes(or.w)
+              edge: If
+            } = ff;
+            return tf.includes(If.v) || tf.includes(If.w)
           })),
-          Rr = Vr[or];
-        mr && (Zr.push({
-          clusterId: or,
-          subgraph: mr._dagreClusterSubgraph,
-          bounds: Rr,
-          children: Wr,
-          removedNodes: xr,
-          removedEdges: dr
-        }), mr.width = Rr.width, mr.height = Rr.height)
+          af = Lf[If];
+        bf && (nf.push({
+          clusterId: If,
+          subgraph: bf._dagreClusterSubgraph,
+          bounds: af,
+          children: tf,
+          removedNodes: ef,
+          removedEdges: Ef
+        }), bf.width = af.width, bf.height = af.height)
       }));
-      let Br = new Set;
-      Sr.forEach((Wr => {
+      let Xf = new Set;
+      zf.forEach((tf => {
         let {
-          edge: or,
-          label: mr
-        } = Wr, xr = nr(or.v), Vr = nr(or.w);
-        if (xr !== Vr && rr.hasNode(xr) && rr.hasNode(Vr)) {
-          let Wr = `${xr}\0${Vr}`;
-          Br.has(Wr) || (Br.add(Wr), rr.setEdge(xr, Vr, {
-            ...mr,
+          edge: If,
+          label: bf
+        } = tf, ef = Df(If.v), Lf = Df(If.w);
+        if (ef !== Lf && ff.hasNode(ef) && ff.hasNode(Lf)) {
+          let tf = `${ef}\0${Lf}`;
+          Xf.has(tf) || (Xf.add(tf), ff.setEdge(ef, Lf, {
+            ...bf,
             width: 0,
             height: 0
           }))
         }
       }));
-      let Nr = fo(rr),
-        Ur = zo(Nr, Wr, or, null != (mr = Eo.get(rr)) ? mr : null);
-      Eo.set(rr, Ur), Do(rr, Nr), Br.forEach((Wr => {
-        let or = Wr.indexOf("\0"),
-          mr = Wr.slice(0, or),
-          xr = Wr.slice(or + 1);
-        rr.hasEdge(mr, xr) && rr.removeEdge(mr, xr)
-      })), Zr.forEach((Wr => {
+      let of = YI(ff), Cf = UI(of, tf, If, null != (bf = XI.get(ff)) ? bf : null);
+      XI.set(ff, Cf), JI(ff, of), Xf.forEach((tf => {
+        let If = tf.indexOf("\0"),
+          bf = tf.slice(0, If),
+          ef = tf.slice(If + 1);
+        ff.hasEdge(bf, ef) && ff.removeEdge(bf, ef)
+      })), nf.forEach((tf => {
         let {
-          clusterId: or,
-          subgraph: mr,
-          bounds: xr,
-          removedNodes: Vr,
-          removedEdges: Zr
-        } = Wr;
-        var dr, Rr;
-        let gr = rr.node(or),
-          Xr = null != (dr = null == gr ? void 0 : gr.x) ? dr : 0,
-          nr = null != (Rr = null == gr ? void 0 : gr.y) ? Rr : 0,
-          Sr = (xr.minX + xr.maxX) / 2,
-          Er = (xr.xm + xr.Vm) / 2;
-        Vr.forEach((Wr => {
+          clusterId: If,
+          subgraph: bf,
+          bounds: ef,
+          removedNodes: Lf,
+          removedEdges: nf
+        } = tf;
+        var Ef, af;
+        let df = ff.node(If),
+          sf = null != (Ef = null == df ? void 0 : df.x) ? Ef : 0,
+          Df = null != (af = null == df ? void 0 : df.y) ? af : 0,
+          zf = (ef.minX + ef.maxX) / 2,
+          uf = (ef.HI + ef.fb) / 2;
+        Lf.forEach((tf => {
           let {
-            id: or,
-            node: mr,
-            parent: xr
-          } = Wr;
-          rr.setNode(or, mr), void 0 !== xr && rr.setParent(or, xr)
-        })), Zr.forEach((Wr => {
+            id: If,
+            node: bf,
+            parent: ef
+          } = tf;
+          ff.setNode(If, bf), void 0 !== ef && ff.setParent(If, ef)
+        })), nf.forEach((tf => {
           let {
-            edge: or,
-            label: mr
-          } = Wr;
-          rr.setEdge(or, mr)
-        })), mr.nodes().forEach((Wr => {
-          if (Wr === or) return;
-          let xr = mr.node(Wr),
-            Vr = rr.node(Wr);
-          Vr && xr && "number" == typeof xr.x && "number" == typeof xr.y && (Vr.x = Xr + (xr.x - Sr), Vr.y = nr + (xr.y - Er))
-        })), delete gr._dagreClusterSubgraph
-      })), xr.forEach((Wr => {
-        var or, mr;
-        let xr = rr.node(Wr),
-          Zr = Vr[Wr];
-        if (xr && xr.rankdir && xr._dagreClusterSubgraph && Zr) {
-          let Vr = xr._dagreClusterSubgraph,
-            dr = null != (or = xr.x) ? or : 0,
-            Rr = null != (mr = xr.y) ? mr : 0,
-            gr = (Zr.minX + Zr.maxX) / 2,
-            Xr = (Zr.xm + Zr.Vm) / 2;
-          Vr.nodes().forEach((or => {
-            if (or === Wr) return;
-            let mr = Vr.node(or),
-              xr = rr.node(or);
-            if (xr && mr && "number" == typeof mr.x && "number" == typeof mr.y) {
-              let rr = mr.x - gr,
-                Wr = mr.y - Xr;
-              xr.x = dr + rr, xr.y = Rr + Wr
+            edge: If,
+            label: bf
+          } = tf;
+          ff.setEdge(If, bf)
+        })), bf.nodes().forEach((tf => {
+          if (tf === If) return;
+          let ef = bf.node(tf),
+            Lf = ff.node(tf);
+          Lf && ef && "number" == typeof ef.x && "number" == typeof ef.y && (Lf.x = sf + (ef.x - zf), Lf.y = Df + (ef.y - uf))
+        })), delete df._dagreClusterSubgraph
+      })), ef.forEach((tf => {
+        var If, bf;
+        let ef = ff.node(tf),
+          nf = Lf[tf];
+        if (ef && ef.rankdir && ef._dagreClusterSubgraph && nf) {
+          let Lf = ef._dagreClusterSubgraph,
+            Ef = null != (If = ef.x) ? If : 0,
+            af = null != (bf = ef.y) ? bf : 0,
+            df = (nf.minX + nf.maxX) / 2,
+            sf = (nf.HI + nf.fb) / 2;
+          Lf.nodes().forEach((If => {
+            if (If === tf) return;
+            let bf = Lf.node(If),
+              ef = ff.node(If);
+            if (ef && bf && "number" == typeof bf.x && "number" == typeof bf.y) {
+              let ff = bf.x - df,
+                tf = bf.y - sf;
+              ef.x = Ef + ff, ef.y = af + tf
             }
-          })), delete xr._dagreClusterSubgraph
+          })), delete ef._dagreClusterSubgraph
         }
       }))
     }
 
-    function zo(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var xr, Vr;
-      let Zr = !1 !== (null == or ? void 0 : or.useDynamic),
-        dr = Zr && null != (xr = null == mr ? void 0 : mr.graph) ? xr : null,
-        Rr = Zr && null != (Vr = null == mr ? void 0 : mr.rawNodes) ? Vr : null;
-      Wr("    makeSpaceForEdgeLabels", (() => function(rr) {
-        let Wr = rr.graph();
-        Wr.ranksep /= 2, rr.edges().forEach((or => {
-          var mr;
-          let xr = rr.edge(or);
-          xr.minlen *= 2, "c" !== (null != (mr = xr.labelpos) ? mr : "r").toLowerCase() && ("TB" === Wr.rankdir || "BT" === Wr.rankdir ? xr.width += xr.labeloffset : xr.height += xr.labeloffset)
+    function UI(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var ef, Lf;
+      let nf = !1 !== (null == If ? void 0 : If.useDynamic),
+        Ef = nf && null != (ef = null == bf ? void 0 : bf.graph) ? ef : null,
+        af = nf && null != (Lf = null == bf ? void 0 : bf.rawNodes) ? Lf : null;
+      tf("    makeSpaceForEdgeLabels", (() => function(ff) {
+        let tf = ff.graph();
+        tf.ranksep /= 2, ff.edges().forEach((If => {
+          var bf;
+          let ef = ff.edge(If);
+          ef.minlen *= 2, "c" !== (null != (bf = ef.labelpos) ? bf : "r").toLowerCase() && ("TB" === tf.rankdir || "BT" === tf.rankdir ? ef.width += ef.labeloffset : ef.height += ef.labeloffset)
         }))
-      }(rr))), Wr("    removeSelfEdges", (() => function(rr) {
-        rr.edges().forEach((Wr => {
-          if (Wr.v === Wr.w) {
-            let or = rr.node(Wr.v);
-            or.selfEdges || (or.selfEdges = []), or.selfEdges.push({
-              e: Wr,
-              label: rr.edge(Wr)
-            }), rr.removeEdge(Wr)
+      }(ff))), tf("    removeSelfEdges", (() => function(ff) {
+        ff.edges().forEach((tf => {
+          if (tf.v === tf.w) {
+            let If = ff.node(tf.v);
+            If.selfEdges || (If.selfEdges = []), If.selfEdges.push({
+              e: tf,
+              label: ff.edge(tf)
+            }), ff.removeEdge(tf)
           }
         }))
-      }(rr))), Wr("    acyclic", (() => EW(rr, dr))), Wr("    nestingGraph.run", (() => eW(rr))), Wr("    rank", (() => cW(Jr(rr)))), Wr("    injectEdgeLabelProxies", (() => function(rr) {
-        rr.edges().forEach((Wr => {
-          let or = rr.edge(Wr);
-          if (or.width && or.height) {
-            let or = rr.node(Wr.v),
-              mr = {
-                rank: (rr.node(Wr.w).rank - or.rank) / 2 + or.rank,
-                e: Wr
+      }(ff))), tf("    acyclic", (() => ot(ff, Ef))), tf("    nestingGraph.run", (() => Nt(ff))), tf("    rank", (() => yt(Zf(ff)))), tf("    injectEdgeLabelProxies", (() => function(ff) {
+        ff.edges().forEach((tf => {
+          let If = ff.edge(tf);
+          if (If.width && If.height) {
+            let If = ff.node(tf.v),
+              bf = {
+                rank: (ff.node(tf.w).rank - If.rank) / 2 + If.rank,
+                e: tf
               };
-            Mr(rr, "edge-proxy", mr, "_ep")
+            Gf(ff, "edge-proxy", bf, "_ep")
           }
         }))
-      }(rr))), Wr("    removeEmptyRanks", (() => function(rr) {
-        let Wr = rr.nodes().map((Wr => rr.node(Wr).rank)).filter((rr => void 0 !== rr)),
-          or = Yr(Math.min, Wr),
-          mr = [];
-        rr.nodes().forEach((Wr => {
-          let xr = rr.node(Wr).rank - or;
-          mr[xr] || (mr[xr] = []), mr[xr].push(Wr)
+      }(ff))), tf("    removeEmptyRanks", (() => function(ff) {
+        let tf = ff.nodes().map((tf => ff.node(tf).rank)).filter((ff => void 0 !== ff)),
+          If = gf(Math.min, tf),
+          bf = [];
+        ff.nodes().forEach((tf => {
+          let ef = ff.node(tf).rank - If;
+          bf[ef] || (bf[ef] = []), bf[ef].push(tf)
         }));
-        let xr = 0,
-          Vr = rr.graph().nodeRankFactor;
-        Array.from(mr).forEach(((Wr, or) => {
-          void 0 === Wr && or % Vr !== 0 ? --xr : void 0 !== Wr && xr && Wr.forEach((Wr => rr.node(Wr).rank += xr))
+        let ef = 0,
+          Lf = ff.graph().nodeRankFactor;
+        Array.from(bf).forEach(((tf, If) => {
+          void 0 === tf && If % Lf !== 0 ? --ef : void 0 !== tf && ef && tf.forEach((tf => ff.node(tf).rank += ef))
         }))
-      }(rr))), Wr("    nestingGraph.cleanup", (() => function(rr) {
-        let Wr = rr.graph();
-        rr.removeNode(Wr.nestingRoot), delete Wr.nestingRoot, rr.edges().forEach((Wr => {
-          rr.edge(Wr).nestingEdge && rr.removeEdge(Wr)
+      }(ff))), tf("    nestingGraph.cleanup", (() => function(ff) {
+        let tf = ff.graph();
+        ff.removeNode(tf.nestingRoot), delete tf.nestingRoot, ff.edges().forEach((tf => {
+          ff.edge(tf).nestingEdge && ff.removeEdge(tf)
         }))
-      }(rr))), Wr("    normalizeRanks", (() => function(rr) {
-        let Wr = rr.nodes().map((Wr => {
-            let or = rr.node(Wr).rank;
-            return void 0 === or ? Number.MAX_VALUE : or
+      }(ff))), tf("    normalizeRanks", (() => function(ff) {
+        let tf = ff.nodes().map((tf => {
+            let If = ff.node(tf).rank;
+            return void 0 === If ? Number.MAX_VALUE : If
           })),
-          or = Yr(Math.min, Wr);
-        rr.nodes().forEach((Wr => {
-          let mr = rr.node(Wr);
-          Object.hasOwn(mr, "rank") && (mr.rank -= or)
+          If = gf(Math.min, tf);
+        ff.nodes().forEach((tf => {
+          let bf = ff.node(tf);
+          Object.hasOwn(bf, "rank") && (bf.rank -= If)
         }))
-      }(rr))), Wr("    assignRankMinMax", (() => function(rr) {
-        let Wr = 0;
-        rr.nodes().forEach((or => {
-          let mr = rr.node(or);
-          mr.borderTop && (mr.minRank = rr.node(mr.borderTop).rank, mr.maxRank = rr.node(mr.borderBottom).rank, Wr = Math.max(Wr, mr.maxRank))
-        })), rr.graph().maxRank = Wr
-      }(rr))), Wr("    removeEdgeLabelProxies", (() => function(rr) {
-        rr.nodes().forEach((Wr => {
-          let or = rr.node(Wr);
-          if ("edge-proxy" === or.dummy) {
-            let mr = or;
-            rr.edge(mr.e).labelRank = or.rank, rr.removeNode(Wr)
+      }(ff))), tf("    assignRankMinMax", (() => function(ff) {
+        let tf = 0;
+        ff.nodes().forEach((If => {
+          let bf = ff.node(If);
+          bf.borderTop && (bf.minRank = ff.node(bf.borderTop).rank, bf.maxRank = ff.node(bf.borderBottom).rank, tf = Math.max(tf, bf.maxRank))
+        })), ff.graph().maxRank = tf
+      }(ff))), tf("    removeEdgeLabelProxies", (() => function(ff) {
+        ff.nodes().forEach((tf => {
+          let If = ff.node(tf);
+          if ("edge-proxy" === If.dummy) {
+            let bf = If;
+            ff.edge(bf.e).labelRank = If.rank, ff.removeNode(tf)
           }
         }))
-      }(rr))), Wr("    normalize.run", (() => BW(rr))), Wr("    parentDummyChains", (() => tW(rr))), Wr("    addBorderSegments", (() => vW(rr))), Wr("    order", (() => oo(rr, or, Rr))), Wr("    insertSelfEdges", (() => function(rr) {
-        Hr(rr).forEach((Wr => {
-          let or = 0;
-          Wr.forEach(((Wr, mr) => {
-            let xr = rr.node(Wr);
-            "number" != typeof xr.rank && (xr.rank = 0), xr.order = mr + or, (xr.selfEdges || []).forEach((Wr => {
-              Mr(rr, "selfedge", {
-                width: Wr.label.width,
-                height: Wr.label.height,
-                rank: xr.rank,
-                order: mr + ++or,
-                e: Wr.e,
-                edgeLabel: Wr.label
-              }, "_se"), (!Array.isArray(Wr.label.points) || 7 !== Wr.label.points.length) && (Wr.label.points = [{
+      }(ff))), tf("    normalize.run", (() => Ct(ff))), tf("    parentDummyChains", (() => vt(ff))), tf("    addBorderSegments", (() => Zt(ff))), tf("    order", (() => LI(ff, If, af))), tf("    insertSelfEdges", (() => function(ff) {
+        Mf(ff).forEach((tf => {
+          let If = 0;
+          tf.forEach(((tf, bf) => {
+            let ef = ff.node(tf);
+            "number" != typeof ef.rank && (ef.rank = 0), ef.order = bf + If, (ef.selfEdges || []).forEach((tf => {
+              Gf(ff, "selfedge", {
+                width: tf.label.width,
+                height: tf.label.height,
+                rank: ef.rank,
+                order: bf + ++If,
+                e: tf.e,
+                edgeLabel: tf.label
+              }, "_se"), (!Array.isArray(tf.label.points) || 7 !== tf.label.points.length) && (tf.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2327,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete xr.selfEdges
+            })), delete ef.selfEdges
           }))
         }))
-      }(rr))), Wr("    adjustCoordinateSystem", (() => function(rr) {
-        var Wr;
-        let or = null == (Wr = rr.graph().rankdir) ? void 0 : Wr.toLowerCase();
-        ("lr" === or || "rl" === or) && qW(rr)
-      }(rr))), Wr("    position", (() => So(rr, or.corePath))), Wr("    positionSelfEdges", (() => function(rr) {
-        rr.nodes().forEach((Wr => {
-          let or = rr.node(Wr),
-            mr = rr => "number" == typeof rr && isFinite(rr);
-          if ("selfedge" === or.dummy) {
-            let xr = or,
-              Vr = rr.node(xr.e.v),
-              Zr = mr(null == Vr ? void 0 : Vr.x) ? Vr.x : 0,
-              dr = mr(null == Vr ? void 0 : Vr.y) ? Vr.y : 0,
-              Rr = mr(null == Vr ? void 0 : Vr.width) ? Vr.width : 0,
-              gr = mr(null == Vr ? void 0 : Vr.height) ? Vr.height : 0,
-              Xr = mr(or.x) ? or.x : Zr,
-              nr = mr(or.y) ? or.y : dr,
-              Sr = Rr / 2,
-              Er = gr / 2;
-            xr.edgeLabel.points = [{
-              x: Xr + Sr,
-              y: nr - Er
+      }(ff))), tf("    adjustCoordinateSystem", (() => function(ff) {
+        var tf;
+        let If = null == (tf = ff.graph().rankdir) ? void 0 : tf.toLowerCase();
+        ("lr" === If || "rl" === If) && Mt(ff)
+      }(ff))), tf("    position", (() => uI(ff, If.corePath))), tf("    positionSelfEdges", (() => function(ff) {
+        ff.nodes().forEach((tf => {
+          let If = ff.node(tf),
+            bf = ff => "number" == typeof ff && isFinite(ff);
+          if ("selfedge" === If.dummy) {
+            let ef = If,
+              Lf = ff.node(ef.e.v),
+              nf = bf(null == Lf ? void 0 : Lf.x) ? Lf.x : 0,
+              Ef = bf(null == Lf ? void 0 : Lf.y) ? Lf.y : 0,
+              af = bf(null == Lf ? void 0 : Lf.width) ? Lf.width : 0,
+              df = bf(null == Lf ? void 0 : Lf.height) ? Lf.height : 0,
+              sf = bf(If.x) ? If.x : nf,
+              Df = bf(If.y) ? If.y : Ef,
+              zf = af / 2,
+              uf = df / 2;
+            ef.edgeLabel.points = [{
+              x: sf + zf,
+              y: Df - uf
             }, {
-              x: Xr + Sr,
-              y: nr - Er
+              x: sf + zf,
+              y: Df - uf
             }, {
-              x: Xr,
-              y: nr
+              x: sf,
+              y: Df
             }, {
-              x: Xr - Sr,
-              y: nr + Er
+              x: sf - zf,
+              y: Df + uf
             }, {
-              x: Xr - Sr,
-              y: nr + Er
+              x: sf - zf,
+              y: Df + uf
             }, {
-              x: Xr,
-              y: nr
+              x: sf,
+              y: Df
             }, {
-              x: Xr,
-              y: nr
-            }], xr.edgeLabel.x = Xr, xr.edgeLabel.y = nr, rr.setEdge(xr.e, xr.edgeLabel), rr.removeNode(Wr)
-          } else or && Array.isArray(or.selfEdges) && or.selfEdges.forEach((rr => {
-            if (!Array.isArray(rr.label.points) || 7 !== rr.label.points.length) {
-              let Wr = mr(or.x) ? or.x : 0,
-                xr = mr(or.y) ? or.y : 0,
-                Vr = (mr(or.width) ? or.width : 0) / 2,
-                Zr = (mr(or.height) ? or.height : 0) / 2;
-              rr.label.points = [{
-                x: Wr + Vr,
-                y: xr - Zr
+              x: sf,
+              y: Df
+            }], ef.edgeLabel.x = sf, ef.edgeLabel.y = Df, ff.setEdge(ef.e, ef.edgeLabel), ff.removeNode(tf)
+          } else If && Array.isArray(If.selfEdges) && If.selfEdges.forEach((ff => {
+            if (!Array.isArray(ff.label.points) || 7 !== ff.label.points.length) {
+              let tf = bf(If.x) ? If.x : 0,
+                ef = bf(If.y) ? If.y : 0,
+                Lf = (bf(If.width) ? If.width : 0) / 2,
+                nf = (bf(If.height) ? If.height : 0) / 2;
+              ff.label.points = [{
+                x: tf + Lf,
+                y: ef - nf
               }, {
-                x: Wr + Vr,
-                y: xr - Zr
+                x: tf + Lf,
+                y: ef - nf
               }, {
-                x: Wr,
-                y: xr
+                x: tf,
+                y: ef
               }, {
-                x: Wr - Vr,
-                y: xr + Zr
+                x: tf - Lf,
+                y: ef + nf
               }, {
-                x: Wr - Vr,
-                y: xr + Zr
+                x: tf - Lf,
+                y: ef + nf
               }, {
-                x: Wr,
-                y: xr
+                x: tf,
+                y: ef
               }, {
-                x: Wr,
-                y: xr
+                x: tf,
+                y: ef
               }]
             }
           }))
         }))
-      }(rr)));
-      let gr = JSON.parse(JSON.stringify(rr._nodes));
-      return Wr("    removeBorderNodes", (() => function(rr) {
-        rr.nodes().forEach((Wr => {
-          if (rr.children(Wr).length) {
-            let or = rr.node(Wr),
-              mr = rr.node(or.borderTop),
-              xr = rr.node(or.borderBottom),
-              Vr = rr.node(or.borderLeft[or.borderLeft.length - 1]),
-              Zr = rr.node(or.borderRight[or.borderRight.length - 1]);
-            or.width = Math.abs(Zr.x - Vr.x), or.height = Math.abs(xr.y - mr.y), or.x = Vr.x + or.width / 2, or.y = mr.y + or.height / 2
+      }(ff)));
+      let df = JSON.parse(JSON.stringify(ff._nodes));
+      return tf("    removeBorderNodes", (() => function(ff) {
+        ff.nodes().forEach((tf => {
+          if (ff.children(tf).length) {
+            let If = ff.node(tf),
+              bf = ff.node(If.borderTop),
+              ef = ff.node(If.borderBottom),
+              Lf = ff.node(If.borderLeft[If.borderLeft.length - 1]),
+              nf = ff.node(If.borderRight[If.borderRight.length - 1]);
+            If.width = Math.abs(nf.x - Lf.x), If.height = Math.abs(ef.y - bf.y), If.x = Lf.x + If.width / 2, If.y = bf.y + If.height / 2
           }
-        })), rr.nodes().forEach((Wr => {
-          "border" === rr.node(Wr).dummy && rr.removeNode(Wr)
+        })), ff.nodes().forEach((tf => {
+          "border" === ff.node(tf).dummy && ff.removeNode(tf)
         }))
-      }(rr))), Wr("    normalize.undo", (() => function(rr) {
-        rr.graph().dummyChains.forEach((Wr => {
-          let or, mr = rr.node(Wr),
-            xr = mr.edgeLabel;
-          for (rr.setEdge(mr.edgeObj, xr); mr.dummy;) or = rr.successors(Wr)[0], rr.removeNode(Wr), xr.points.push({
-            x: mr.x,
-            y: mr.y
-          }), "edge-label" === mr.dummy && (xr.x = mr.x, xr.y = mr.y, xr.width = mr.width, xr.height = mr.height), Wr = or, mr = rr.node(Wr)
+      }(ff))), tf("    normalize.undo", (() => function(ff) {
+        ff.graph().dummyChains.forEach((tf => {
+          let If, bf = ff.node(tf),
+            ef = bf.edgeLabel;
+          for (ff.setEdge(bf.edgeObj, ef); bf.dummy;) If = ff.successors(tf)[0], ff.removeNode(tf), ef.points.push({
+            x: bf.x,
+            y: bf.y
+          }), "edge-label" === bf.dummy && (ef.x = bf.x, ef.y = bf.y, ef.width = bf.width, ef.height = bf.height), tf = If, bf = ff.node(tf)
         }))
-      }(rr))), Wr("    fixupEdgeLabelCoords", (() => function(rr) {
-        rr.edges().forEach((Wr => {
-          let or = rr.edge(Wr);
-          if (Object.hasOwn(or, "x")) switch (("l" === or.labelpos || "r" === or.labelpos) && (or.width -= or.labeloffset), or.labelpos) {
+      }(ff))), tf("    fixupEdgeLabelCoords", (() => function(ff) {
+        ff.edges().forEach((tf => {
+          let If = ff.edge(tf);
+          if (Object.hasOwn(If, "x")) switch (("l" === If.labelpos || "r" === If.labelpos) && (If.width -= If.labeloffset), If.labelpos) {
             case "l":
-              or.x -= or.width / 2 + or.labeloffset;
+              If.x -= If.width / 2 + If.labeloffset;
               break;
             case "r":
-              or.x += or.width / 2 + or.labeloffset
+              If.x += If.width / 2 + If.labeloffset
           }
         }))
-      }(rr))), Wr("    undoCoordinateSystem", (() => JW(rr))), Wr("    translateGraph", (() => function(rr) {
-        let Wr = Number.POSITIVE_INFINITY,
-          or = 0,
-          mr = Number.POSITIVE_INFINITY,
-          xr = 0,
-          Vr = rr.graph(),
-          Zr = Vr.marginx || 0,
-          dr = Vr.marginy || 0;
+      }(ff))), tf("    undoCoordinateSystem", (() => it(ff))), tf("    translateGraph", (() => function(ff) {
+        let tf = Number.POSITIVE_INFINITY,
+          If = 0,
+          bf = Number.POSITIVE_INFINITY,
+          ef = 0,
+          Lf = ff.graph(),
+          nf = Lf.marginx || 0,
+          Ef = Lf.marginy || 0;
 
-        function Rr(rr) {
-          let Vr = rr.x,
-            Zr = rr.y,
-            dr = rr.width,
-            Rr = rr.height;
-          Wr = Math.min(Wr, Vr - dr / 2), or = Math.max(or, Vr + dr / 2), mr = Math.min(mr, Zr - Rr / 2), xr = Math.max(xr, Zr + Rr / 2)
+        function af(ff) {
+          let Lf = ff.x,
+            nf = ff.y,
+            Ef = ff.width,
+            af = ff.height;
+          tf = Math.min(tf, Lf - Ef / 2), If = Math.max(If, Lf + Ef / 2), bf = Math.min(bf, nf - af / 2), ef = Math.max(ef, nf + af / 2)
         }
-        rr.nodes().forEach((Wr => Rr(rr.node(Wr)))), rr.edges().forEach((Wr => {
-          let or = rr.edge(Wr);
-          Object.hasOwn(or, "x") && Rr(or)
-        })), Wr -= Zr, mr -= dr, rr.nodes().forEach((or => {
-          let xr = rr.node(or);
-          xr.x -= Wr, xr.y -= mr
-        })), rr.edges().forEach((or => {
-          let xr = rr.edge(or);
-          xr.points.forEach((rr => {
-            rr.x -= Wr, rr.y -= mr
-          })), Object.hasOwn(xr, "x") && (xr.x -= Wr), Object.hasOwn(xr, "y") && (xr.y -= mr)
-        })), Vr.width = or - Wr + Zr, Vr.height = xr - mr + dr
-      }(rr))), Wr("    assignNodeIntersects", (() => function(rr) {
-        rr.edges().forEach((Wr => {
-          if (Wr.v === Wr.w) return;
-          let or, mr, xr = rr.edge(Wr),
-            Vr = rr.node(Wr.v),
-            Zr = rr.node(Wr.w);
-          xr.points ? (or = xr.points[0], mr = xr.points[xr.points.length - 1]) : (xr.points = [], or = Zr, mr = Vr), xr.points.unshift(qr(Vr, or)), xr.points.push(qr(Zr, mr))
+        ff.nodes().forEach((tf => af(ff.node(tf)))), ff.edges().forEach((tf => {
+          let If = ff.edge(tf);
+          Object.hasOwn(If, "x") && af(If)
+        })), tf -= nf, bf -= Ef, ff.nodes().forEach((If => {
+          let ef = ff.node(If);
+          ef.x -= tf, ef.y -= bf
+        })), ff.edges().forEach((If => {
+          let ef = ff.edge(If);
+          ef.points.forEach((ff => {
+            ff.x -= tf, ff.y -= bf
+          })), Object.hasOwn(ef, "x") && (ef.x -= tf), Object.hasOwn(ef, "y") && (ef.y -= bf)
+        })), Lf.width = If - tf + nf, Lf.height = ef - bf + Ef
+      }(ff))), tf("    assignNodeIntersects", (() => function(ff) {
+        ff.edges().forEach((tf => {
+          if (tf.v === tf.w) return;
+          let If, bf, ef = ff.edge(tf),
+            Lf = ff.node(tf.v),
+            nf = ff.node(tf.w);
+          ef.points ? (If = ef.points[0], bf = ef.points[ef.points.length - 1]) : (ef.points = [], If = nf, bf = Lf), ef.points.unshift(xf(Lf, If)), ef.points.push(xf(nf, bf))
         }))
-      }(rr))), Wr("    reversePoints", (() => function(rr) {
-        rr.edges().forEach((Wr => {
-          let or = rr.edge(Wr);
-          or.reversed && or.points.reverse()
+      }(ff))), tf("    reversePoints", (() => function(ff) {
+        ff.edges().forEach((tf => {
+          let If = ff.edge(tf);
+          If.reversed && If.points.reverse()
         }))
-      }(rr))), Wr("    acyclic.undo", (() => function(rr) {
-        rr.edges().forEach((Wr => {
-          let or = rr.edge(Wr);
-          if (or.reversed) {
-            rr.removeEdge(Wr);
-            let mr = or.forwardName;
-            delete or.reversed, delete or.forwardName, rr.setEdge(Wr.w, Wr.v, or, mr)
+      }(ff))), tf("    acyclic.undo", (() => function(ff) {
+        ff.edges().forEach((tf => {
+          let If = ff.edge(tf);
+          if (If.reversed) {
+            ff.removeEdge(tf);
+            let bf = If.forwardName;
+            delete If.reversed, delete If.forwardName, ff.setEdge(tf.w, tf.v, If, bf)
           }
         }))
-      }(rr))), {
-        graph: rr,
-        rawNodes: gr
+      }(ff))), {
+        graph: ff,
+        rawNodes: df
       }
     }
 
-    function Do(rr, Wr) {
-      rr.nodes().forEach((or => {
-        let mr = rr.node(or),
-          xr = Wr.node(or);
-        mr && (mr.x = xr.x, mr.y = xr.y, mr.order = xr.order, mr.rank = xr.rank, Wr.children(or).length && (mr.width = xr.width, mr.height = xr.height))
-      })), rr.edges().forEach((or => {
-        let mr = rr.edge(or),
-          xr = Wr.edge(or);
-        mr.points = xr.points, Object.hasOwn(xr, "x") && (mr.x = xr.x, mr.y = xr.y)
-      })), rr.graph().width = Wr.graph().width, rr.graph().height = Wr.graph().height
+    function JI(ff, tf) {
+      ff.nodes().forEach((If => {
+        let bf = ff.node(If),
+          ef = tf.node(If);
+        bf && (bf.x = ef.x, bf.y = ef.y, bf.order = ef.order, bf.rank = ef.rank, tf.children(If).length && (bf.width = ef.width, bf.height = ef.height))
+      })), ff.edges().forEach((If => {
+        let bf = ff.edge(If),
+          ef = tf.edge(If);
+        bf.points = ef.points, Object.hasOwn(ef, "x") && (bf.x = ef.x, bf.y = ef.y)
+      })), ff.graph().width = tf.graph().width, ff.graph().height = tf.graph().height
     }
-    var po = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      Ko = {
+    var rI = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      TI = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      Lo = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      Qo = ["width", "height", "rank"],
-      Fo = {
+      OI = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      kI = ["width", "height", "rank"],
+      KI = {
         width: 0,
         height: 0
       },
-      ao = ["minlen", "weight", "width", "height", "labeloffset"],
-      Co = {
+      lI = ["minlen", "weight", "width", "height", "labeloffset"],
+      BI = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2527,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      Ao = ["labelpos"];
+      QI = ["labelpos"];
 
-    function fo(rr) {
-      let Wr = new vr({
+    function YI(ff) {
+      let tf = new Nf({
           multigraph: !0,
           compound: !0
         }),
-        or = Oo(rr.graph());
-      return Wr.setGraph(Object.assign({}, Ko, wo(or, po), WW(or, Lo))), rr.nodes().forEach((or => {
-        let mr = wo(Oo(rr.node(or)), Qo);
-        Object.keys(Fo).forEach((rr => {
-          void 0 === mr[rr] && (mr[rr] = Fo[rr])
-        })), Wr.setNode(or, mr);
-        let xr = rr.parent(or);
-        void 0 !== xr && Wr.setParent(or, xr)
-      })), rr.edges().forEach((or => {
-        let mr = Oo(rr.edge(or));
-        Wr.setEdge(or, Object.assign({}, Co, wo(mr, ao), WW(mr, Ao)))
-      })), Wr
+        If = SI(ff.graph());
+      return tf.setGraph(Object.assign({}, TI, AI(If, rI), bt(If, OI))), ff.nodes().forEach((If => {
+        let bf = AI(SI(ff.node(If)), kI);
+        Object.keys(KI).forEach((ff => {
+          void 0 === bf[ff] && (bf[ff] = KI[ff])
+        })), tf.setNode(If, bf);
+        let ef = ff.parent(If);
+        void 0 !== ef && tf.setParent(If, ef)
+      })), ff.edges().forEach((If => {
+        let bf = SI(ff.edge(If));
+        tf.setEdge(If, Object.assign({}, BI, AI(bf, lI), bt(bf, QI)))
+      })), tf
     }
 
-    function wo(rr, Wr) {
-      return oW(WW(rr, Wr), Number)
+    function AI(ff, tf) {
+      return et(bt(ff, tf), Number)
     }
 
-    function Oo(rr) {
-      let Wr = {};
-      return rr && Object.entries(rr).forEach((rr => {
-        let [or, mr] = rr;
-        "string" == typeof or && (or = or.toLowerCase()), Wr[or] = mr
-      })), Wr
+    function SI(ff) {
+      let tf = {};
+      return ff && Object.entries(ff).forEach((ff => {
+        let [If, bf] = ff;
+        "string" == typeof If && (If = If.toLowerCase()), tf[If] = bf
+      })), tf
     }
 
-    function ko(rr) {
-      let Wr = Hr(rr),
-        or = new vr({
+    function VI(ff) {
+      let tf = Mf(ff),
+        If = new Nf({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return rr.nodes().forEach((Wr => {
-        or.setNode(Wr, {
-          label: Wr
-        }), or.setParent(Wr, "layer" + rr.node(Wr).rank)
-      })), rr.edges().forEach((rr => or.setEdge(rr.v, rr.w, {}, rr.name))), Wr.forEach(((rr, Wr) => {
-        let mr = "layer" + Wr;
-        or.setNode(mr, {
+      return ff.nodes().forEach((tf => {
+        If.setNode(tf, {
+          label: tf
+        }), If.setParent(tf, "layer" + ff.node(tf).rank)
+      })), ff.edges().forEach((ff => If.setEdge(ff.v, ff.w, {}, ff.name))), tf.forEach(((ff, tf) => {
+        let bf = "layer" + tf;
+        If.setNode(bf, {
           rank: "same"
-        }), rr.reduce(((rr, Wr) => (or.setEdge(rr, Wr, {
+        }), ff.reduce(((ff, tf) => (If.setEdge(ff, tf, {
           style: "invis"
-        }), Wr)))
-      })), or
+        }), tf)))
+      })), If
     }
-    var ho = {
-        time: yr,
-        notime: ir
+    var jI = {
+        time: Ff,
+        notime: Hf
       },
-      co = {
-        graphlib: Vr,
-        version: VW,
-        layout: Bo,
-        debug: ko,
+      RI = {
+        graphlib: Lf,
+        version: Et,
+        layout: oI,
+        debug: VI,
         util: {
-          time: yr,
-          notime: ir
+          time: Ff,
+          notime: Hf
         }
       }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

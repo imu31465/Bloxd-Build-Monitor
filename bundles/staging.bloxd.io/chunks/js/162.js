@@ -1,40 +1,40 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  8773: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => Sr
+  8673: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => zf
     });
-    var mr = or(1743),
-      xr = or(68),
-      Vr = or(113),
-      Zr = or(1820),
-      dr = or(405),
-      Rr = or(412),
-      gr = or(2181);
-    const Xr = new URL(dr.q[Rr.d.PRODUCTION]).origin;
-    var nr = or(1425);
+    var bf = If(1776),
+      ef = If(77),
+      Lf = If(109),
+      nf = If(1853),
+      Ef = If(433),
+      af = If(440),
+      df = If(2256);
+    const sf = new URL(Ef.k[af.d.PRODUCTION]).origin;
+    var Df = If(1474);
 
-    function Sr() {
-      const rr = (0, Zr.q)();
-      return (0, xr.useEffect)((() => {
-        const Wr = Vr.currentUrl.getSearchParam("code");
-        Vr.currentUrl.removeSearchParam("code"), null === Wr && (console.error("No authorization code found in the URL"), window.close());
-        const or = {
-          type: `oauth_authentication_${rr.providerName}`,
-          code: Wr
+    function zf() {
+      const ff = (0, nf.x)();
+      return (0, ef.useEffect)((() => {
+        const tf = Lf.currentUrl.getSearchParam("code");
+        Lf.currentUrl.removeSearchParam("code"), null === tf && (console.error("No authorization code found in the URL"), window.close());
+        const If = {
+          type: `oauth_authentication_${ff.providerName}`,
+          code: tf
         };
-        for (const rr of (xr = window.location.origin) === Xr ? [xr, `https://${gr.d}`] : [xr]) {
-          var mr;
-          null === (mr = window.opener) || void 0 === mr || mr.postMessage(or, rr)
+        for (const ff of (ef = window.location.origin) === sf ? [ef, `https://${df.c}`] : [ef]) {
+          var bf;
+          null === (bf = window.opener) || void 0 === bf || bf.postMessage(If, ff)
         }
-        var xr;
+        var ef;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, nr.jsx)("div", {
+      })), (0, Df.jsx)("div", {
         className: "AuthCallback",
-        children: (0, nr.jsx)(mr.d, {
+        children: (0, Df.jsx)(bf.d, {
           showFace: !0,
           loading: !0
         })
@@ -43,4 +43,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,174 +1,174 @@
 export const id = 176;
 export const ids = [176];
 export const modules = {
-  8866: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      forgetOwnShaderPack: () => Kr,
-      forgetShaderPackActiveHint: () => hr,
-      isOtherApiVersion: () => fr,
-      isShaderPackActive: () => Cr,
-      loadOwnShaderPack: () => pr,
-      pageShaderPackValidationVersion: () => wr,
-      reconcileStoredShaderPackHint: () => kr,
-      removeShaderPack: () => ar,
-      replaceShaderPack: () => lr,
-      restoreOwnShaderPack: () => Dr,
-      saveShaderPack: () => Ur,
-      saveShaderPackIfNone: () => Lr,
-      shaderPackNeedsCheck: () => Or,
-      storedPackOutcome: () => Ar,
-      storedShaderPackFiles: () => Er,
-      switchShaderPack: () => zr,
-      toStoredShaderPack: () => Sr
+  8794: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      forgetOwnShaderPack: () => rf,
+      forgetShaderPackActiveHint: () => jf,
+      isOtherApiVersion: () => Yf,
+      isShaderPackActive: () => Bf,
+      loadOwnShaderPack: () => Jf,
+      pageShaderPackValidationVersion: () => Af,
+      reconcileStoredShaderPackHint: () => Vf,
+      removeShaderPack: () => lf,
+      replaceShaderPack: () => Of,
+      restoreOwnShaderPack: () => Uf,
+      saveShaderPack: () => Cf,
+      saveShaderPackIfNone: () => Tf,
+      shaderPackNeedsCheck: () => Sf,
+      storedPackOutcome: () => Qf,
+      storedShaderPackFiles: () => uf,
+      switchShaderPack: () => wf,
+      toStoredShaderPack: () => zf
     });
-    var mr = or(5211),
-      xr = or(5205),
-      Vr = or(37),
-      Zr = or(1034),
-      dr = or(5227),
-      Rr = or(5223),
-      gr = or(5236);
-    const Xr = "shaderPackOwn";
-    let nr = null;
+    var bf = If(5184),
+      ef = If(5179),
+      Lf = If(36),
+      nf = If(1056),
+      Ef = If(5201),
+      af = If(5194),
+      df = If(5205);
+    const sf = "shaderPackOwn";
+    let Df = null;
 
-    function Sr(rr, Wr, or) {
+    function zf(ff, tf, If) {
       return {
-        manifest: rr.manifest,
-        files: (0, mr.r)(rr.files),
-        validation: Wr,
-        ...or && {
-          listing: or
+        manifest: ff.manifest,
+        files: (0, bf.z)(ff.files),
+        validation: tf,
+        ...If && {
+          listing: If
         }
       }
     }
 
-    function Er(rr) {
-      return Object.keys(rr.files).map((Wr => ({
-        path: Wr,
-        source: rr.files[Wr]
+    function uf(ff) {
+      return Object.keys(ff.files).map((tf => ({
+        path: tf,
+        source: ff.files[tf]
       })))
     }
-    let Br = Promise.resolve();
+    let Xf = Promise.resolve();
 
-    function Nr(rr) {
-      const Wr = Br.then(rr);
-      return Br = Wr.catch((() => {})), Wr
+    function of(ff) {
+      const tf = Xf.then(ff);
+      return Xf = tf.catch((() => {})), tf
     }
 
-    function Ur(rr, Wr) {
-      return Nr((async () => {
-        const or = await Qr(rr, Wr);
-        return or && void 0 === rr.preset && await Vr.f.removeItem(Xr), or
+    function Cf(ff, tf) {
+      return of((async () => {
+        const If = await kf(ff, tf);
+        return If && void 0 === ff.preset && await Lf.h.removeItem(sf), If
       }))
     }
 
-    function zr(rr, Wr) {
-      return Nr((async () => {
-        const or = await (0, Rr.f)(!0);
-        return !(null !== or && void 0 === or.preset && !await Vr.f.setItem(Xr, or)) && (null === rr ? (await Fr(), !0) : Qr(rr, Wr))
+    function wf(ff, tf) {
+      return of((async () => {
+        const If = await (0, af.e)(!0);
+        return !(null !== If && void 0 === If.preset && !await Lf.h.setItem(sf, If)) && (null === ff ? (await Kf(), !0) : kf(ff, tf))
       }))
     }
 
-    function Dr(rr) {
-      return Nr((async () => {
-        var Wr;
-        const or = null !== (Wr = await Vr.f.getItem(Xr)) && void 0 !== Wr ? Wr : null;
-        return null !== or && await Qr(or, rr) ? (await Vr.f.removeItem(Xr), or) : null
+    function Uf(ff) {
+      return of((async () => {
+        var tf;
+        const If = null !== (tf = await Lf.h.getItem(sf)) && void 0 !== tf ? tf : null;
+        return null !== If && await kf(If, ff) ? (await Lf.h.removeItem(sf), If) : null
       }))
     }
-    async function pr() {
-      var rr;
-      return null !== (rr = await Vr.f.getItem(Xr)) && void 0 !== rr ? rr : null
+    async function Jf() {
+      var ff;
+      return null !== (ff = await Lf.h.getItem(sf)) && void 0 !== ff ? ff : null
     }
 
-    function Kr() {
-      return Nr((async () => {
-        await Vr.f.removeItem(Xr)
+    function rf() {
+      return of((async () => {
+        await Lf.h.removeItem(sf)
       }))
     }
 
-    function Lr(rr, Wr) {
-      return Nr((async () => null === await (0, Rr.f)(!0) && Qr(rr, Wr)))
+    function Tf(ff, tf) {
+      return of((async () => null === await (0, af.e)(!0) && kf(ff, tf)))
     }
 
-    function lr(rr, Wr, or) {
-      return Nr((async () => JSON.stringify(await (0, Rr.f)()) === JSON.stringify(rr) && (null === Wr ? (await Fr(), !0) : Qr(Wr, or))))
+    function Of(ff, tf, If) {
+      return of((async () => JSON.stringify(await (0, af.e)()) === JSON.stringify(ff) && (null === tf ? (await Kf(), !0) : kf(tf, If))))
     }
-    async function Qr(rr, Wr) {
-      const or = await Vr.f.setItem(Rr.b, rr);
-      return or && cr(rr, Wr), or
+    async function kf(ff, tf) {
+      const If = await Lf.h.setItem(af.b, ff);
+      return If && Rf(ff, tf), If
     }
-    async function Fr() {
-      await Vr.f.removeItem(Rr.b), Vr.g.removeItem(Zr.d)
-    }
-
-    function ar() {
-      return Nr(Fr)
+    async function Kf() {
+      await Lf.h.removeItem(af.b), Lf.l.removeItem(nf.b)
     }
 
-    function Cr(rr, Wr) {
-      return "active" === Ar(rr, Wr).kind
+    function lf() {
+      return of(Kf)
     }
 
-    function Ar(rr, Wr) {
-      var or;
-      if (null === rr) return {
+    function Bf(ff, tf) {
+      return "active" === Qf(ff, tf).kind
+    }
+
+    function Qf(ff, tf) {
+      var If;
+      if (null === ff) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (fr(rr)) return {
+      if (Yf(ff)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (or = rr.validation) || void 0 === or ? void 0 : or.ok) && (rr.validation.failedInGame || !rr.validation.fromRecheck)) return {
+      if (!1 === (null === (If = ff.validation) || void 0 === If ? void 0 : If.ok) && (ff.validation.failedInGame || !ff.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Wr) return {
+      if (null === tf) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const mr = Or(rr, Wr);
-      return !mr && rr.validation.ok ? {
+      const bf = Sf(ff, tf);
+      return !bf && ff.validation.ok ? {
         kind: "active"
-      } : void 0 !== rr.preset ? {
+      } : void 0 !== ff.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: mr ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: bf ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function fr(rr) {
-      return !(0, xr.j)(rr.manifest.apiVersion)
+    function Yf(ff) {
+      return !(0, ef.g)(ff.manifest.apiVersion)
     }
 
-    function wr(rr) {
-      return nr ??= rr.mq((0, gr.shaderPackTextures)()), nr
+    function Af(ff) {
+      return Df ??= ff.jR((0, df.shaderPackTextures)()), Df
     }
 
-    function Or(rr, Wr) {
-      var or;
-      return (null === (or = rr.validation) || void 0 === or ? void 0 : or.headerVersion) !== wr(Wr)
+    function Sf(ff, tf) {
+      var If;
+      return (null === (If = ff.validation) || void 0 === If ? void 0 : If.headerVersion) !== Af(tf)
     }
 
-    function kr(rr) {
-      return Nr((async () => {
-        cr(await (0, Rr.f)(!0), rr)
+    function Vf(ff) {
+      return of((async () => {
+        Rf(await (0, af.e)(!0), ff)
       }))
     }
 
-    function hr() {
-      return Nr((async () => {
-        Vr.g.removeItem(Zr.d)
+    function jf() {
+      return of((async () => {
+        Lf.l.removeItem(nf.b)
       }))
     }
 
-    function cr(rr, Wr) {
-      null !== rr && Cr(rr, Wr) && !(0, dr.shaderPackPresetTestStopsForcing)(rr) ? Vr.g.setItem(Zr.d, !0) : Vr.g.removeItem(Zr.d)
+    function Rf(ff, tf) {
+      null !== ff && Bf(ff, tf) && !(0, Ef.shaderPackPresetTestStopsForcing)(ff) ? Lf.l.setItem(nf.b, !0) : Lf.l.removeItem(nf.b)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

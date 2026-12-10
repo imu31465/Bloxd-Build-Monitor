@@ -1,430 +1,430 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42317: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr,
-      g: () => Zr,
-      h: () => xr
+  42282: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      h: () => nf,
+      k: () => ef
     });
-    var mr = or(40043);
+    var bf = If(40063);
 
-    function xr(rr) {
-      const Wr = new Map;
-      for (const mr of rr) {
-        var or;
-        if (mr) Wr.set(mr.currency, (null !== (or = Wr.get(mr.currency)) && void 0 !== or ? or : 0) + mr.amount)
+    function ef(ff) {
+      const tf = new Map;
+      for (const bf of ff) {
+        var If;
+        if (bf) tf.set(bf.currency, (null !== (If = tf.get(bf.currency)) && void 0 !== If ? If : 0) + bf.amount)
       }
-      return [...Wr].map((rr => {
-        let [Wr, or] = rr;
+      return [...tf].map((ff => {
+        let [tf, If] = ff;
         return {
-          currency: Wr,
-          amount: or
+          currency: tf,
+          amount: If
         }
       }))
     }
 
-    function Vr(rr) {
-      let Wr = 0;
-      for (const or of rr.achClaims) Wr += or.achXp;
+    function Lf(ff) {
+      let tf = 0;
+      for (const If of ff.achClaims) tf += If.achXp;
       return {
-        keys: rr.achClaims.map((rr => {
+        keys: ff.achClaims.map((ff => {
           let {
-            achKey: Wr
-          } = rr;
-          return Wr
+            achKey: tf
+          } = ff;
+          return tf
         })),
-        xp: Wr,
-        rewards: xr(rr.achClaims.map((rr => {
+        xp: tf,
+        rewards: ef(ff.achClaims.map((ff => {
           let {
-            achReward: Wr
-          } = rr;
-          return Wr && {
-            currency: Wr.achCurrency,
-            amount: Wr.achAmount
+            achReward: tf
+          } = ff;
+          return tf && {
+            currency: tf.achCurrency,
+            amount: tf.achAmount
           }
         }))),
-        newLevel: mr.d ? rr.achNewLevel : null
+        newLevel: bf.d ? ff.achNewLevel : null
       }
     }
 
-    function Zr(rr, Wr) {
-      const or = [rr.newLevel, Wr.newLevel].filter((rr => null !== rr));
+    function nf(ff, tf) {
+      const If = [ff.newLevel, tf.newLevel].filter((ff => null !== ff));
       return {
-        keys: [...rr.keys, ...Wr.keys],
-        xp: rr.xp + Wr.xp,
-        rewards: xr([...rr.rewards, ...Wr.rewards]),
-        newLevel: 0 === or.length ? null : Math.max(...or)
+        keys: [...ff.keys, ...tf.keys],
+        xp: ff.xp + tf.xp,
+        rewards: ef([...ff.rewards, ...tf.rewards]),
+        newLevel: 0 === If.length ? null : Math.max(...If)
       }
     }
   },
-  42320: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Br
+  42284: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Xf
     });
-    var mr = or(4122),
-      xr = or(4129),
-      Vr = or(40019),
-      Zr = or(40032),
-      dr = or(42324),
-      Rr = or(37512),
-      gr = or(40043),
-      Xr = or(42338),
-      nr = or(4119);
-    class Sr {
-      constructor(rr, Wr) {
-        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dr.c)(Wr, "all");
-        this.record = rr, this.wn = Wr, this.isScopeUnlockable = or, this.releaseNow = mr
+    var bf = If(4145),
+      ef = If(4147),
+      Lf = If(40019),
+      nf = If(40044),
+      Ef = If(42293),
+      af = If(37492),
+      df = If(40063),
+      sf = If(42305),
+      Df = If(4136);
+    class zf {
+      constructor(ff, tf) {
+        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ef.d)(tf, "all");
+        this.record = ff, this.Ps = tf, this.isScopeUnlockable = If, this.releaseNow = bf
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(rr) {
-        return Object.hasOwn(this.record.unlocks, rr)
+      isUnlocked(ff) {
+        return Object.hasOwn(this.record.unlocks, ff)
       }
-      isClaimed(rr) {
-        return Object.hasOwn(this.record.claims, rr)
+      isClaimed(ff) {
+        return Object.hasOwn(this.record.claims, ff)
       }
-      isClaimable(rr) {
-        return this.isUnlocked(rr) && !this.isClaimed(rr) && null !== this.wn.getDefinition(rr) && this.release.isKeyShown(rr)
+      isClaimable(ff) {
+        return this.isUnlocked(ff) && !this.isClaimed(ff) && null !== this.Ps.getDefinition(ff) && this.release.isKeyShown(ff)
       }
       getClaimableKeys() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((Wr => {
-          var or;
-          return this.isClaimable(Wr) && (null === rr || (null === (or = (0, mr.k)(Wr)) || void 0 === or ? void 0 : or.scope) === rr)
-        })).sort(((rr, Wr) => this.record.unlocks[rr] - this.record.unlocks[Wr]))
+        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((tf => {
+          var If;
+          return this.isClaimable(tf) && (null === ff || (null === (If = (0, bf.o)(tf)) || void 0 === If ? void 0 : If.scope) === ff)
+        })).sort(((ff, tf) => this.record.unlocks[ff] - this.record.unlocks[tf]))
       }
-      getCounter(rr, Wr) {
-        var or;
-        return rr === xr.lb && xr.B.includes(Wr) ? this.getDerivedCounters()[Wr] : null !== (or = this.record.counters[(0, mr.f)(rr, Wr)]) && void 0 !== or ? or : 0
+      getCounter(ff, tf) {
+        var If;
+        return ff === ef.bb && ef.C.includes(tf) ? this.getDerivedCounters()[tf] : null !== (If = this.record.counters[(0, bf.i)(ff, tf)]) && void 0 !== If ? If : 0
       }
       getDerivedCounters() {
         const {
-          shown: rr
+          shown: ff
         } = this.release;
-        let Wr = 0;
-        for (const mr in this.record.unlocks) !mr.startsWith(`${xr.lb}/`) && rr.getDefinition(mr) && Wr++;
-        const or = rr.sets.filter((Wr => Wr !== rr.globalSet && this.isSetMastered(Wr))).length;
+        let tf = 0;
+        for (const bf in this.record.unlocks) !bf.startsWith(`${ef.bb}/`) && ff.getDefinition(bf) && tf++;
+        const If = ff.sets.filter((tf => tf !== ff.globalSet && this.isSetMastered(tf))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: Wr,
+          achievements_unlocked: tf,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: or
+          games_mastered: If
         }
       }
       getShownDerivedCounters() {
-        const rr = this.getDerivedCounters(),
-          Wr = {};
-        for (const or of xr.B) {
-          const Vr = (0, mr.f)(xr.lb, or);
-          this.release.isCounterShown(Vr) && (Wr[Vr] = rr[or])
+        const ff = this.getDerivedCounters(),
+          tf = {};
+        for (const If of ef.C) {
+          const Lf = (0, bf.i)(ef.bb, If);
+          this.release.isCounterShown(Lf) && (tf[Lf] = ff[If])
         }
-        return Wr
+        return tf
       }
       getAchievementXp() {
-        let rr = 0;
-        for (const Wr in this.record.claims) {
-          const or = this.wn.getDefinition(Wr);
-          or && this.isUnlocked(Wr) && (rr += (0, xr.ib)(or))
+        let ff = 0;
+        for (const tf in this.record.claims) {
+          const If = this.Ps.getDefinition(tf);
+          If && this.isUnlocked(tf) && (ff += (0, ef.$)(If))
         }
-        return rr
+        return ff
       }
       getPlayXp() {
-        var rr;
-        return Math.floor(null !== (rr = this.record.counters[mr.c]) && void 0 !== rr ? rr : 0) * Rr.d
+        var ff;
+        return Math.floor(null !== (ff = this.record.counters[bf.e]) && void 0 !== ff ? ff : 0) * af.e
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, gr.g)(this.getXp())
+        return (0, df.f)(this.getXp())
       }
-      isSetMastered(rr) {
-        const Wr = (0, xr.jb)(rr);
-        return (0, xr.jb)(rr, Number.POSITIVE_INFINITY).length > 0 && Wr.length > 0 && Wr.every((Wr => this.isUnlocked((0, mr.f)(rr.scope, Wr))))
+      isSetMastered(ff) {
+        const tf = (0, ef.ab)(ff);
+        return (0, ef.ab)(ff, Number.POSITIVE_INFINITY).length > 0 && tf.length > 0 && tf.every((tf => this.isUnlocked((0, bf.i)(ff.scope, tf))))
       }
-      applyIncrement(rr, Wr, or, mr) {
-        const xr = this.addToSum(rr, Wr, or);
-        return xr ? this.unlockReachedTargets(xr, Wr, mr) : []
+      applyIncrement(ff, tf, If, bf) {
+        const ef = this.addToSum(ff, tf, If);
+        return ef ? this.unlockReachedTargets(ef, tf, bf) : []
       }
-      unlockCounterTargets(rr, Wr, or) {
-        const mr = this.getStoredCounterSet(rr, Wr, "sum");
-        return mr ? this.unlockReachedTargets(mr, Wr, or) : []
+      unlockCounterTargets(ff, tf, If) {
+        const bf = this.getStoredCounterSet(ff, tf, "sum");
+        return bf ? this.unlockReachedTargets(bf, tf, If) : []
       }
-      applyMax(rr, Wr, or, mr) {
-        return this.raiseCounter(this.getStoredCounterSet(rr, Wr, "max"), rr, Wr, or, mr)
+      applyMax(ff, tf, If, bf) {
+        return this.raiseCounter(this.getStoredCounterSet(ff, tf, "max"), ff, tf, If, bf)
       }
-      seedCounter(rr, Wr, or, mr) {
-        var xr;
-        return this.raiseCounter(null !== (xr = this.getStoredCounterSet(rr, Wr, "sum")) && void 0 !== xr ? xr : this.getStoredCounterSet(rr, Wr, "max"), rr, Wr, or, mr)
+      seedCounter(ff, tf, If, bf) {
+        var ef;
+        return this.raiseCounter(null !== (ef = this.getStoredCounterSet(ff, tf, "sum")) && void 0 !== ef ? ef : this.getStoredCounterSet(ff, tf, "max"), ff, tf, If, bf)
       }
-      raiseCounter(rr, Wr, or, xr, Vr) {
-        var Zr;
-        if (!rr || !(Number.isSafeInteger(xr) && xr >= 0)) return console.warn(`Ignored achievement counter ${Wr}/${or} raised to ${xr}`), [];
-        const dr = (0, mr.f)(Wr, or);
-        return xr <= (null !== (Zr = this.record.counters[dr]) && void 0 !== Zr ? Zr : 0) ? [] : (this.record.counters[dr] = xr, this.unlockReachedTargets(rr, or, Vr))
+      raiseCounter(ff, tf, If, ef, Lf) {
+        var nf;
+        if (!ff || !(Number.isSafeInteger(ef) && ef >= 0)) return console.warn(`Ignored achievement counter ${tf}/${If} raised to ${ef}`), [];
+        const Ef = (0, bf.i)(tf, If);
+        return ef <= (null !== (nf = this.record.counters[Ef]) && void 0 !== nf ? nf : 0) ? [] : (this.record.counters[Ef] = ef, this.unlockReachedTargets(ff, If, Lf))
       }
-      unlock(rr, Wr, or) {
-        return this.unlockWithoutMeta(rr, Wr, or) ? [(0, mr.f)(rr, Wr), ...this.evaluateDerivedUnlocks(or)] : []
+      unlock(ff, tf, If) {
+        return this.unlockWithoutMeta(ff, tf, If) ? [(0, bf.i)(ff, tf), ...this.evaluateDerivedUnlocks(If)] : []
       }
-      unlockWithoutMeta(rr, Wr, or) {
-        const Vr = (0, mr.f)(rr, Wr),
-          Zr = this.wn.getDefinition(Vr);
-        return !Zr || Zr.progress || (0, xr.ob)(Zr, 1e3 * or) ? (console.warn(`Ignored direct unlock of achievement ${Vr}`), !1) : !(this.isUnlocked(Vr) || !this.isScopeUnlockable(rr)) && (this.record.unlocks[Vr] = or, !0)
+      unlockWithoutMeta(ff, tf, If) {
+        const Lf = (0, bf.i)(ff, tf),
+          nf = this.Ps.getDefinition(Lf);
+        return !nf || nf.progress || (0, ef.fb)(nf, 1e3 * If) ? (console.warn(`Ignored direct unlock of achievement ${Lf}`), !1) : !(this.isUnlocked(Lf) || !this.isScopeUnlockable(ff)) && (this.record.unlocks[Lf] = If, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: rr
-        } = this.record, Wr = nr.i.filter((Wr => this.isUnlocked(Wr) && !rr.includes(Wr)));
-        return this.record.announcedOutOfGame = (0, Zr.o)([...rr, ...Wr]), Wr
+          announcedOutOfGame: ff
+        } = this.record, tf = Df.e.filter((tf => this.isUnlocked(tf) && !ff.includes(tf)));
+        return this.record.announcedOutOfGame = (0, nf.p)([...ff, ...tf]), tf
       }
-      markModePlayed(rr, Wr) {
-        const or = this.wn.getModeKey(rr);
-        return !this.record.modesPlayed.includes(or) && this.record.modesPlayed.length < Zr.b && this.record.modesPlayed.push(or), this.evaluateDerivedUnlocks(Wr)
+      markModePlayed(ff, tf) {
+        const If = this.Ps.getModeKey(ff);
+        return !this.record.modesPlayed.includes(If) && this.record.modesPlayed.length < nf.b && this.record.modesPlayed.push(If), this.evaluateDerivedUnlocks(tf)
       }
-      evaluateDerivedUnlocks(rr) {
-        const Wr = this.release.shown.globalSet,
-          or = [];
-        let mr;
+      evaluateDerivedUnlocks(ff) {
+        const tf = this.release.shown.globalSet,
+          If = [];
+        let bf;
         do {
-          mr = or.length;
-          const Vr = this.getDerivedCounters();
-          for (const mr of xr.B) Object.hasOwn(Wr.counters, mr) && or.push(...this.unlockTargetsAt(Wr, mr, Vr[mr], rr))
-        } while (or.length > mr);
-        return or
+          bf = If.length;
+          const Lf = this.getDerivedCounters();
+          for (const bf of ef.C) Object.hasOwn(tf.counters, bf) && If.push(...this.unlockTargetsAt(tf, bf, Lf[bf], ff))
+        } while (If.length > bf);
+        return If
       }
-      getUnlockSteps(rr) {
-        return rr.map((rr => {
-          const Wr = this.wn.getDefinition(rr);
+      getUnlockSteps(ff) {
+        return ff.map((ff => {
+          const tf = this.Ps.getDefinition(ff);
           return {
-            key: rr,
-            unlockedAt: this.record.unlocks[rr],
-            xp: Wr ? (0, xr.ib)(Wr) : 0
+            key: ff,
+            unlockedAt: this.record.unlocks[ff],
+            xp: tf ? (0, ef.$)(tf) : 0
           }
         }))
       }
-      claimWithoutMeta(rr, Wr) {
-        const or = (0, mr.k)(rr);
-        return !!(or && this.isClaimable(rr) && this.isScopeUnlockable(or.scope)) && (this.record.claims[rr] = Wr, !0)
+      claimWithoutMeta(ff, tf) {
+        const If = (0, bf.o)(ff);
+        return !!(If && this.isClaimable(ff) && this.isScopeUnlockable(If.scope)) && (this.record.claims[ff] = tf, !0)
       }
-      getClaimSteps(rr) {
-        const Wr = rr.map((rr => {
-          const Wr = this.wn.getDefinition(rr);
-          return Wr ? (0, xr.ib)(Wr) : 0
+      getClaimSteps(ff) {
+        const tf = ff.map((ff => {
+          const tf = this.Ps.getDefinition(ff);
+          return tf ? (0, ef.$)(tf) : 0
         }));
-        let or = this.getXp();
-        for (const xr of Wr) or -= xr;
-        let mr = (0, gr.g)(or).level;
-        return rr.map(((rr, xr) => {
-          or += Wr[xr];
-          const Vr = (0, gr.g)(or).level,
-            Zr = {
-              key: rr,
-              xp: Wr[xr],
-              newLevel: Vr > mr ? Vr : null
+        let If = this.getXp();
+        for (const ef of tf) If -= ef;
+        let bf = (0, df.f)(If).level;
+        return ff.map(((ff, ef) => {
+          If += tf[ef];
+          const Lf = (0, df.f)(If).level,
+            nf = {
+              key: ff,
+              xp: tf[ef],
+              newLevel: Lf > bf ? Lf : null
             };
-          return mr = Vr, Zr
+          return bf = Lf, nf
         }))
       }
-      setShowcase(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const or = rr.length <= Zr.f && new Set(rr).size === rr.length && rr.every((rr => this.isUnlocked(rr) && null !== this.wn.getDefinition(rr) && this.release.isKeyShown(rr)));
-        return or && (this.record.showcase = [...rr], this.record.showcaseChosenAt = Math.max(Wr, this.record.showcaseChosenAt + 1)), or
+      setShowcase(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const If = ff.length <= nf.e && new Set(ff).size === ff.length && ff.every((ff => this.isUnlocked(ff) && null !== this.Ps.getDefinition(ff) && this.release.isKeyShown(ff)));
+        return If && (this.record.showcase = [...ff], this.record.showcaseChosenAt = Math.max(tf, this.record.showcaseChosenAt + 1)), If
       }
-      unlockStoredTargets(rr, Wr) {
-        const or = this.wn.getAchievementSet(rr);
-        return or ? Object.keys(or.counters).flatMap((rr => "derived" === (0, xr.H)(or, rr) ? [] : this.unlockReachedTargets(or, rr, Wr))) : []
+      unlockStoredTargets(ff, tf) {
+        const If = this.Ps.getAchievementSet(ff);
+        return If ? Object.keys(If.counters).flatMap((ff => "derived" === (0, ef.G)(If, ff) ? [] : this.unlockReachedTargets(If, ff, tf))) : []
       }
-      getStoredCounterSet(rr, Wr, or) {
-        const mr = this.wn.getAchievementSet(rr);
-        return mr && Object.hasOwn(mr.counters, Wr) && (0, xr.H)(mr, Wr) === or ? mr : null
+      getStoredCounterSet(ff, tf, If) {
+        const bf = this.Ps.getAchievementSet(ff);
+        return bf && Object.hasOwn(bf.counters, tf) && (0, ef.G)(bf, tf) === If ? bf : null
       }
-      addToSum(rr, Wr, or) {
-        var xr;
-        const Vr = this.getStoredCounterSet(rr, Wr, "sum");
-        if (!Vr || !(Number.isSafeInteger(or) && or > 0)) return console.warn(`Ignored achievement increment of ${rr}/${Wr} by ${or}`), null;
-        const Zr = (0, mr.f)(rr, Wr);
-        return this.record.counters[Zr] = (null !== (xr = this.record.counters[Zr]) && void 0 !== xr ? xr : 0) + or, Vr
+      addToSum(ff, tf, If) {
+        var ef;
+        const Lf = this.getStoredCounterSet(ff, tf, "sum");
+        if (!Lf || !(Number.isSafeInteger(If) && If > 0)) return console.warn(`Ignored achievement increment of ${ff}/${tf} by ${If}`), null;
+        const nf = (0, bf.i)(ff, tf);
+        return this.record.counters[nf] = (null !== (ef = this.record.counters[nf]) && void 0 !== ef ? ef : 0) + If, Lf
       }
-      unlockReachedTargets(rr, Wr, or) {
-        const xr = this.unlockTargetsAt(rr, Wr, this.record.counters[(0, mr.f)(rr.scope, Wr)], or);
-        return xr.length > 0 ? [...xr, ...this.evaluateDerivedUnlocks(or)] : []
+      unlockReachedTargets(ff, tf, If) {
+        const ef = this.unlockTargetsAt(ff, tf, this.record.counters[(0, bf.i)(ff.scope, tf)], If);
+        return ef.length > 0 ? [...ef, ...this.evaluateDerivedUnlocks(If)] : []
       }
-      unlockTargetsAt(rr, Wr, or, Vr) {
-        const Zr = [];
-        if (!this.isScopeUnlockable(rr.scope)) return Zr;
-        for (const dr of (0, xr.T)(rr, Wr)) {
-          const Wr = (0, mr.f)(rr.scope, dr),
-            Rr = rr.achievements[dr];
-          !(0, xr.ob)(Rr, 1e3 * Vr) && !this.isUnlocked(Wr) && or >= Rr.progress.target && (this.record.unlocks[Wr] = Vr, this.record.showcase = (0, Xr.e)(this.wn, Wr, this.record.showcase), Zr.push(Wr))
+      unlockTargetsAt(ff, tf, If, Lf) {
+        const nf = [];
+        if (!this.isScopeUnlockable(ff.scope)) return nf;
+        for (const Ef of (0, ef.Q)(ff, tf)) {
+          const tf = (0, bf.i)(ff.scope, Ef),
+            af = ff.achievements[Ef];
+          !(0, ef.fb)(af, 1e3 * Lf) && !this.isUnlocked(tf) && If >= af.progress.target && (this.record.unlocks[tf] = Lf, this.record.showcase = (0, sf.e)(this.Ps, tf, this.record.showcase), nf.push(tf))
         }
-        return Zr
+        return nf
       }
     }
-    const Er = (0, mr.f)(xr.lb, "modes_played");
+    const uf = (0, bf.i)(ef.bb, "modes_played");
 
-    function Br(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vr.h;
-      const or = {
-          ...(0, Zr.i)(),
+    function Xf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lf.g;
+      const If = {
+          ...(0, nf.i)(),
           unlocks: {
-            ...rr.unlocks
+            ...ff.unlocks
           },
           claims: {
-            ...rr.claims
+            ...ff.claims
           },
           counters: {
-            ...rr.counters
+            ...ff.counters
           }
         },
-        mr = (0, dr.c)(Wr, rr.releasedScopes),
-        xr = new Sr(or, Wr, void 0, mr),
-        Rr = {
-          ...rr.counters
+        bf = (0, Ef.d)(tf, ff.releasedScopes),
+        ef = new zf(If, tf, void 0, bf),
+        af = {
+          ...ff.counters
         };
-      for (const [Vr, Zr] of Object.entries(xr.getShownDerivedCounters())) Vr !== Er && (Rr[Vr] = Zr);
-      const gr = xr.getClaimableKeys();
+      for (const [Lf, nf] of Object.entries(ef.getShownDerivedCounters())) Lf !== uf && (af[Lf] = nf);
+      const df = ef.getClaimableKeys();
       return {
-        hasRecord: rr.hasRecord,
-        releasedScopes: rr.releasedScopes,
-        shown: mr.shown,
-        scopes: [...rr.scopes],
-        rewardScopes: [...rr.rewardScopes],
-        unlocks: rr.unlocks,
-        claims: rr.claims,
-        counters: Rr,
-        xp: xr.getXp(),
-        level: xr.getLevel(),
-        unclaimed: gr,
-        claimable: gr.filter((or => Wr.isClaimableIn(or, rr.rewardScopes))),
-        showcase: mr.shown.getKnownKeys(rr.showcase),
-        creatorGames: rr.creatorGames,
-        creatorSet: rr.creatorSet,
-        companions: rr.companions,
-        ...!0 === rr.hidden && {
+        hasRecord: ff.hasRecord,
+        releasedScopes: ff.releasedScopes,
+        shown: bf.shown,
+        scopes: [...ff.scopes],
+        rewardScopes: [...ff.rewardScopes],
+        unlocks: ff.unlocks,
+        claims: ff.claims,
+        counters: af,
+        xp: ef.getXp(),
+        level: ef.getLevel(),
+        unclaimed: df,
+        claimable: df.filter((If => tf.isClaimableIn(If, ff.rewardScopes))),
+        showcase: bf.shown.getKnownKeys(ff.showcase),
+        creatorGames: ff.creatorGames,
+        creatorSet: ff.creatorSet,
+        companions: ff.companions,
+        ...!0 === ff.hidden && {
           hidden: !0
         }
       }
     }
   },
-  42313: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      AchievementClientState: () => zr,
-      achievementClientState: () => Kr
+  42280: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      AchievementClientState: () => wf,
+      achievementClientState: () => rf
     });
-    var mr = or(128),
-      xr = or(25),
-      Vr = or(40019),
-      Zr = or(40646),
-      dr = or(40032),
-      Rr = or(4122),
-      gr = or(42338),
-      Xr = or(42329),
-      nr = or(42317),
-      Sr = or(42320),
-      Er = or(2321),
-      Br = or(1587),
-      Nr = or(1597);
-    class Ur {
+    var bf = If(125),
+      ef = If(28),
+      Lf = If(40019),
+      nf = If(40655),
+      Ef = If(40044),
+      af = If(4145),
+      df = If(42305),
+      sf = If(42297),
+      Df = If(42282),
+      zf = If(42284),
+      uf = If(2412),
+      Xf = If(1628),
+      of = If(1637);
+    class Cf {
       constructor() {
         this.listeners = new Set, this.held = []
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), this.held.length > 0 && queueMicrotask((() => {
-          const rr = this.held;
+      subscribe(ff) {
+        return this.listeners.add(ff), this.held.length > 0 && queueMicrotask((() => {
+          const ff = this.held;
           this.held = [];
-          for (const Wr of rr) this.tell(Wr)
+          for (const tf of ff) this.tell(tf)
         })), () => {
-          this.listeners.delete(rr)
+          this.listeners.delete(ff)
         }
       }
-      emit(rr) {
-        0 === this.listeners.size ? this.held.push(rr) : this.tell(rr)
+      emit(ff) {
+        0 === this.listeners.size ? this.held.push(ff) : this.tell(ff)
       }
       dropHeld() {
         this.held = []
       }
-      tell(rr) {
-        for (const Wr of this.listeners) Wr(rr)
+      tell(ff) {
+        for (const tf of this.listeners) tf(ff)
       }
     }
-    class zr {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vr.h;
-        this.sender = rr, this.wn = Wr, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new Ur, this.backfills = new Ur, this.claimed = new Ur, this.announced = new Set, this.snapshot = this.buildSnapshot(Dr())
+    class wf {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lf.g;
+        this.sender = ff, this.Ps = tf, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new Cf, this.backfills = new Cf, this.claimed = new Cf, this.announced = new Set, this.snapshot = this.buildSnapshot(Uf())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
-      onUnlock(rr) {
-        return this.unlocks.subscribe(rr)
+      onUnlock(ff) {
+        return this.unlocks.subscribe(ff)
       }
-      onBackfill(rr) {
-        return this.backfills.subscribe(rr)
+      onBackfill(ff) {
+        return this.backfills.subscribe(ff)
       }
-      onClaimed(rr) {
-        return this.claimed.subscribe(rr)
+      onClaimed(ff) {
+        return this.claimed.subscribe(ff)
       }
-      setRequestSender(rr) {
-        const Wr = this.sender;
-        return this.sender = rr, Wr
+      setRequestSender(ff) {
+        const tf = this.sender;
+        return this.sender = ff, tf
       }
-      applyServerMessage(rr) {
-        const Wr = (0, Zr.k)(rr);
-        Wr && this.apply(Wr)
+      applyServerMessage(ff) {
+        const tf = (0, nf.g)(ff);
+        tf && this.apply(tf)
       }
-      setShowcase(rr) {
-        return rr.length <= dr.f && new Set(rr).size === rr.length && rr.every((rr => Object.hasOwn(this.snapshot.unlocks, rr) && null !== this.snapshot.shown.getDefinition(rr))) && this.sendShown({
+      setShowcase(ff) {
+        return ff.length <= Ef.e && new Set(ff).size === ff.length && ff.every((ff => Object.hasOwn(this.snapshot.unlocks, ff) && null !== this.snapshot.shown.getDefinition(ff))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...rr]
+          achKeys: [...ff]
         }, {
           ...this.snapshot,
-          showcase: [...rr]
+          showcase: [...ff]
         })
       }
-      claim(rr) {
-        const Wr = [...new Set(rr)].filter((rr => this.snapshot.claimable.includes(rr)));
-        let or = !1;
-        for (let mr = 0; mr < Wr.length; mr += Zr.e) {
-          const rr = Wr.slice(mr, mr + Zr.e);
+      claim(ff) {
+        const tf = [...new Set(ff)].filter((ff => this.snapshot.claimable.includes(ff)));
+        let If = !1;
+        for (let bf = 0; bf < tf.length; bf += nf.b) {
+          const ff = tf.slice(bf, bf + nf.b);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: rr
-            }, this.withClaimed(rr))) break;
-          or = !0
+              achKeys: ff
+            }, this.withClaimed(ff))) break;
+          If = !0
         }
-        return or
+        return If
       }
-      claimAll(rr) {
-        const Wr = this.snapshot.claimable.filter((Wr => {
-          var or;
-          return null === rr || (null === (or = (0, Rr.k)(Wr)) || void 0 === or ? void 0 : or.scope) === rr
+      claimAll(ff) {
+        const tf = this.snapshot.claimable.filter((tf => {
+          var If;
+          return null === ff || (null === (If = (0, af.o)(tf)) || void 0 === If ? void 0 : If.scope) === ff
         }));
-        return Wr.length > 0 && this.sendShown({
+        return tf.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: rr
-        }, this.withClaimed(Wr))
+          achScope: ff
+        }, this.withClaimed(tf))
       }
-      sendShown(rr, Wr) {
-        const or = this.snapshot;
-        return this.snapshot = Wr, this.notify(), !!this.sender.send(rr) || (this.snapshot === Wr && (this.snapshot = or, this.notify()), !1)
+      sendShown(ff, tf) {
+        const If = this.snapshot;
+        return this.snapshot = tf, this.notify(), !!this.sender.send(ff) || (this.snapshot === tf && (this.snapshot = If, this.notify()), !1)
       }
-      apply(rr) {
-        switch (rr.achKind) {
+      apply(ff) {
+        switch (ff.achKind) {
           case "snapshot":
-            return void this.applySnapshot(rr);
+            return void this.applySnapshot(ff);
           case "unlock":
-            return void this.applyUnlock(rr);
+            return void this.applyUnlock(ff);
           case "claimed": {
-            const Wr = (0, nr.d)(rr);
-            return this.markClaimed(Wr.keys), this.claimed.emit(Wr), void xr.l.Un("achievementsClaimed")
+            const tf = (0, Df.d)(ff);
+            return this.markClaimed(tf.keys), this.claimed.emit(tf), void ef.f.Os("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -432,185 +432,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...rr.achCounters
+                ...ff.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const Wr of rr.achKeys) this.announced.add(Wr);
+            for (const tf of ff.achKeys) this.announced.add(tf);
             return void this.backfills.emit({
-              scope: rr.achScope,
-              keys: rr.achKeys
+              scope: ff.achScope,
+              keys: ff.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(rr.achShown)
+            return void this.applyShown(ff.achShown)
         }
       }
-      applyShown(rr) {
-        const Wr = !rr;
-        if (Wr !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), Wr)
-            for (const rr of [this.unlocks, this.backfills, this.claimed]) rr.dropHeld();
+      applyShown(ff) {
+        const tf = !ff;
+        if (tf !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), tf)
+            for (const ff of [this.unlocks, this.backfills, this.claimed]) ff.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...Dr(),
-            ...Wr ? {
+            ...Uf(),
+            ...tf ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(rr) {
-        var Wr;
-        const or = rr.achCreatorSet;
-        for (const mr of this.announced) Object.hasOwn(rr.achUnlocks, mr) || this.announced.delete(mr);
+      applySnapshot(ff) {
+        var tf;
+        const If = ff.achCreatorSet;
+        for (const bf of this.announced) Object.hasOwn(ff.achUnlocks, bf) || this.announced.delete(bf);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (Wr = rr.achReleasedScopes) && void 0 !== Wr ? Wr : [],
-          scopes: rr.achScopes,
-          rewardScopes: rr.achRewardScopes,
-          unlocks: pr(rr.achUnlocks),
-          claims: pr(rr.achClaims),
-          counters: pr(rr.achCounters),
-          companions: pr(rr.achCompanions),
-          showcase: rr.achShowcase,
-          creatorGames: rr.achCreatorGames.map((rr => {
+          releasedScopes: null !== (tf = ff.achReleasedScopes) && void 0 !== tf ? tf : [],
+          scopes: ff.achScopes,
+          rewardScopes: ff.achRewardScopes,
+          unlocks: Jf(ff.achUnlocks),
+          claims: Jf(ff.achClaims),
+          counters: Jf(ff.achCounters),
+          companions: Jf(ff.achCompanions),
+          showcase: ff.achShowcase,
+          creatorGames: ff.achCreatorGames.map((ff => {
             let {
-              achScope: Wr,
-              achGameName: or,
-              achPlayedAt: mr
-            } = rr;
+              achScope: tf,
+              achGameName: If,
+              achPlayedAt: bf
+            } = ff;
             return {
-              scope: Wr,
-              name: or,
-              playedAt: mr
+              scope: tf,
+              name: If,
+              playedAt: bf
             }
           })),
-          creatorSet: or && {
+          creatorSet: If && {
             game: {
-              scope: or.achScope,
-              name: or.achGameName
+              scope: If.achScope,
+              name: If.achGameName
             },
-            achievements: or.achAchievements.map((rr => {
+            achievements: If.achAchievements.map((ff => {
               let {
-                achId: Wr,
-                achTitle: or,
-                achDescription: mr,
-                achTarget: xr
-              } = rr;
+                achId: tf,
+                achTitle: If,
+                achDescription: bf,
+                achTarget: ef
+              } = ff;
               return {
-                id: Wr,
-                title: or,
-                description: mr,
-                ...null === xr ? {} : {
-                  target: xr
+                id: tf,
+                title: If,
+                description: bf,
+                ...null === ef ? {} : {
+                  target: ef
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(rr) {
+      applyUnlock(ff) {
         const {
-          achKey: Wr
-        } = rr;
-        if (this.announced.has(Wr)) return;
-        this.announced.add(Wr);
-        const or = {
+          achKey: tf
+        } = ff;
+        if (this.announced.has(tf)) return;
+        this.announced.add(tf);
+        const If = {
             ...this.snapshot.unlocks,
-            [Wr]: rr.achUnlockedAt
+            [tf]: ff.achUnlockedAt
           },
-          mr = (0, gr.e)(this.wn, Wr, this.snapshot.showcase),
-          xr = this.withCreatorGameFirst(Wr, rr.achUnlockedAt),
-          Vr = rr.achWith,
-          Zr = null === Vr ? this.snapshot.companions : {
+          bf = (0, df.e)(this.Ps, tf, this.snapshot.showcase),
+          ef = this.withCreatorGameFirst(tf, ff.achUnlockedAt),
+          Lf = ff.achWith,
+          nf = null === Lf ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [Wr]: Vr
+            [tf]: Lf
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: or,
-          showcase: mr,
-          creatorGames: xr,
-          companions: Zr
+          unlocks: If,
+          showcase: bf,
+          creatorGames: ef,
+          companions: nf
         }), this.notify(), this.unlocks.emit({
-          key: Wr,
-          unlockedAt: rr.achUnlockedAt,
-          companion: Vr
+          key: tf,
+          unlockedAt: ff.achUnlockedAt,
+          companion: Lf
         })
       }
-      markClaimed(rr) {
-        const Wr = this.withClaimed(rr);
-        Wr !== this.snapshot && (this.snapshot = Wr, this.notify())
+      markClaimed(ff) {
+        const tf = this.withClaimed(ff);
+        tf !== this.snapshot && (this.snapshot = tf, this.notify())
       }
-      withClaimed(rr) {
-        const Wr = rr.filter((rr => !Object.hasOwn(this.snapshot.claims, rr)));
-        if (0 === Wr.length) return this.snapshot;
-        const or = Math.floor(Date.now() / 1e3),
-          mr = pr(this.snapshot.claims);
-        for (const xr of Wr) mr[xr] = or;
+      withClaimed(ff) {
+        const tf = ff.filter((ff => !Object.hasOwn(this.snapshot.claims, ff)));
+        if (0 === tf.length) return this.snapshot;
+        const If = Math.floor(Date.now() / 1e3),
+          bf = Jf(this.snapshot.claims);
+        for (const ef of tf) bf[ef] = If;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: mr
+          claims: bf
         })
       }
-      withCreatorGameFirst(rr, Wr) {
-        var or;
+      withCreatorGameFirst(ff, tf) {
+        var If;
         const {
-          creatorGames: mr,
-          creatorSet: xr
-        } = this.snapshot, Vr = null === (or = (0, Rr.k)(rr)) || void 0 === or ? void 0 : or.scope;
-        if (!xr || Vr !== xr.game.scope) return mr;
-        const Zr = mr.filter((rr => rr.scope !== Vr));
+          creatorGames: bf,
+          creatorSet: ef
+        } = this.snapshot, Lf = null === (If = (0, af.o)(ff)) || void 0 === If ? void 0 : If.scope;
+        if (!ef || Lf !== ef.game.scope) return bf;
+        const nf = bf.filter((ff => ff.scope !== Lf));
         return [{
-          scope: Vr,
-          name: xr.game.name,
-          playedAt: Wr
-        }, ...Zr].slice(0, dr.l)
+          scope: Lf,
+          name: ef.game.name,
+          playedAt: tf
+        }, ...nf].slice(0, Ef.m)
       }
-      buildSnapshot(rr) {
-        return (0, Sr.e)(rr, this.wn)
+      buildSnapshot(ff) {
+        return (0, zf.e)(ff, this.Ps)
       }
       notify() {
-        for (const rr of this.listeners) rr()
+        for (const ff of this.listeners) ff()
       }
     }
 
-    function Dr() {
+    function Uf() {
       return {
         hasRecord: !1,
-        releasedScopes: Xr.c.releasedSets,
+        releasedScopes: sf.c.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, mr.j)(),
-        claims: (0, mr.j)(),
-        counters: (0, mr.j)(),
+        unlocks: (0, bf.j)(),
+        claims: (0, bf.j)(),
+        counters: (0, bf.j)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, mr.j)()
+        companions: (0, bf.j)()
       }
     }
 
-    function pr(rr) {
-      const Wr = (0, mr.j)();
-      for (const or in rr) Wr[or] = rr[or];
-      return Wr
+    function Jf(ff) {
+      const tf = (0, bf.j)();
+      for (const If in ff) tf[If] = ff[If];
+      return tf
     }
-    const Kr = new zr(new class {
+    const rf = new wf(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, Nr.e.subscribe("connectedGameChanged", (() => {
-          (0, Br.c)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, of.e.subscribe("connectedGameChanged", (() => {
+          (0, Xf.c)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(rr) {
-        if (null === (0, Br.c)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, Br.c)().websocketUrl), this.queued.push(rr);
+      send(ff) {
+        if (null === (0, Xf.c)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, Xf.c)().websocketUrl), this.queued.push(ff);
         try {
           this.flush()
-        } catch (Wr) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Wr), !1
+        } catch (tf) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", tf), !1
         }
         return !0
       }
@@ -618,177 +618,177 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const rr = Date.now();
-        for (; this.sentAtMs.length > 0 && rr - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const ff = Date.now();
+        for (; this.sentAtMs.length > 0 && ff - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const Wr = this.queued.shift();
-          Er.gameBridge.send("achievementRequest", Wr), this.sentAtMs.push(rr)
+          const tf = this.queued.shift();
+          uf.gameBridge.send("achievementRequest", tf), this.sentAtMs.push(ff)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (rr) {
-            this.dropQueued(), console.warn("Dropped achievement requests", rr)
+          } catch (ff) {
+            this.dropQueued(), console.warn("Dropped achievement requests", ff)
           }
-        }), this.sentAtMs[0] + 1e4 - rr))
+        }), this.sentAtMs[0] + 1e4 - ff))
       }
     })
   },
-  42329: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      d: () => Rr,
-      f: () => gr
+  42297: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => sf,
+      f: () => af,
+      h: () => df
     });
-    var mr = or(40021),
-      xr = or(4133),
-      Vr = or(4122),
-      Zr = or(4129);
+    var bf = If(40028),
+      ef = If(4153),
+      Lf = If(4145),
+      nf = If(4147);
 
-    function dr(rr) {
-      return (0, xr.g)() || mr.f.includes(rr)
+    function Ef(ff) {
+      return (0, ef.g)() || bf.e.includes(ff)
     }
 
-    function Rr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, xr.g)() || (0, mr.c)(rr, Wr, or)
+    function af(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, ef.g)() || (0, bf.c)(ff, tf, If)
     }
 
-    function gr(rr, Wr) {
-      return Wr === Zr.lb || (0, Vr.j)(Wr) || ("all" === rr || rr.includes(Wr)) && dr(Wr)
+    function df(ff, tf) {
+      return tf === nf.bb || (0, Lf.m)(tf) || ("all" === ff || ff.includes(tf)) && Ef(tf)
     }
-    const Xr = {
+    const sf = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, xr.g)() ? "all" : [],
+      releasedSets: (0, ef.g)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(Xr)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(sf)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  42324: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Nr
+  42293: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => of
     });
-    var mr = or(128),
-      xr = or(42329),
-      Vr = or(4122),
-      Zr = or(40019),
-      dr = or(4129);
+    var bf = If(125),
+      ef = If(42297),
+      Lf = If(4145),
+      nf = If(40019),
+      Ef = If(4147);
 
-    function Rr(rr) {
-      return (0, dr.jb)(rr, Number.POSITIVE_INFINITY)
+    function af(ff) {
+      return (0, Ef.ab)(ff, Number.POSITIVE_INFINITY)
     }
 
-    function gr(rr) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rr(rr)).reduce(((Wr, or) => Wr + (0, dr.ib)(rr.achievements[or])), 0)
+    function df(ff) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : af(ff)).reduce(((tf, If) => tf + (0, Ef.$)(ff.achievements[If])), 0)
     }
 
-    function Xr(rr, Wr, or) {
-      return Rr(rr).filter((mr => {
-        const xr = rr.achievements[mr].progress;
-        return (null === xr || void 0 === xr ? void 0 : xr.counter) === Wr && xr.target > or
+    function sf(ff, tf, If) {
+      return af(ff).filter((bf => {
+        const ef = ff.achievements[bf].progress;
+        return (null === ef || void 0 === ef ? void 0 : ef.counter) === tf && ef.target > If
       }))
     }
 
-    function nr(rr) {
-      const Wr = Wr => (0, xr.d)(rr.scope, Wr),
-        or = Wr => (0, xr.d)(rr.scope, Wr, "counter");
-      return Object.keys(rr.achievements).every(Wr) && Object.keys(rr.counters).every(or) ? rr : {
-        ...rr,
-        achievements: (0, mr.k)(rr.achievements, Wr),
-        counters: (0, mr.k)(rr.counters, or)
+    function Df(ff) {
+      const tf = tf => (0, ef.f)(ff.scope, tf),
+        If = tf => (0, ef.f)(ff.scope, tf, "counter");
+      return Object.keys(ff.achievements).every(tf) && Object.keys(ff.counters).every(If) ? ff : {
+        ...ff,
+        achievements: (0, bf.n)(ff.achievements, tf),
+        counters: (0, bf.n)(ff.counters, If)
       }
     }
-    class Sr {
-      constructor(rr, Wr) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = rr => (0, Vr.j)(rr) || null !== this.shown.getAchievementSet(rr), this.isKeyShown = rr => {
-          var Wr;
-          const or = null === (Wr = (0, Vr.k)(rr)) || void 0 === Wr ? void 0 : Wr.scope;
-          return void 0 !== or && ((0, Vr.j)(or) || null !== this.shown.getDefinition(rr))
-        }, this.isCounterShown = rr => {
-          const Wr = (0, Vr.k)(rr);
-          if (!Wr) return !1;
-          if ((0, Vr.j)(Wr.scope)) return !0;
-          const or = this.shown.getAchievementSet(Wr.scope);
-          return null !== or && Object.hasOwn(or.counters, Wr.name)
+    class zf {
+      constructor(ff, tf) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = ff => (0, Lf.m)(ff) || null !== this.shown.getAchievementSet(ff), this.isKeyShown = ff => {
+          var tf;
+          const If = null === (tf = (0, Lf.o)(ff)) || void 0 === tf ? void 0 : tf.scope;
+          return void 0 !== If && ((0, Lf.m)(If) || null !== this.shown.getDefinition(ff))
+        }, this.isCounterShown = ff => {
+          const tf = (0, Lf.o)(ff);
+          if (!tf) return !1;
+          if ((0, Lf.m)(tf.scope)) return !0;
+          const If = this.shown.getAchievementSet(tf.scope);
+          return null !== If && Object.hasOwn(If.counters, tf.name)
         };
-        const or = rr.sets.filter((or => or !== rr.globalSet && (0, xr.f)(Wr, or.scope))).map(nr),
-          mr = function(rr, Wr) {
-            const or = Wr.reduce(((rr, Wr) => rr + Rr(Wr).length), 0),
-              mr = Wr.filter((rr => Rr(rr).length > 0)).length,
-              xr = [...Xr(rr, "achievements_unlocked", or), ...Xr(rr, "games_mastered", mr)],
-              Vr = Rr(rr).flatMap((Wr => {
-                const or = rr.achievements[Wr].progress;
-                return "achievement_xp" === (null === or || void 0 === or ? void 0 : or.counter) ? [{
-                  id: Wr,
-                  target: or.target
+        const If = ff.sets.filter((If => If !== ff.globalSet && (0, ef.h)(tf, If.scope))).map(Df),
+          bf = function(ff, tf) {
+            const If = tf.reduce(((ff, tf) => ff + af(tf).length), 0),
+              bf = tf.filter((ff => af(ff).length > 0)).length,
+              ef = [...sf(ff, "achievements_unlocked", If), ...sf(ff, "games_mastered", bf)],
+              Lf = af(ff).flatMap((tf => {
+                const If = ff.achievements[tf].progress;
+                return "achievement_xp" === (null === If || void 0 === If ? void 0 : If.counter) ? [{
+                  id: tf,
+                  target: If.target
                 }] : []
-              })).sort(((rr, Wr) => rr.target - Wr.target)),
-              Zr = Rr(rr).filter((rr => !xr.includes(rr) && !Vr.some((Wr => Wr.id === rr))));
-            let nr = gr(rr, Zr) + Wr.reduce(((rr, Wr) => rr + gr(Wr)), 0),
-              Sr = 0;
-            for (; Sr < Vr.length && Vr[Sr].target <= nr;) nr += (0, dr.ib)(rr.achievements[Vr[Sr].id]), Sr++;
-            if (xr.push(...Vr.slice(Sr).map((rr => rr.id))), 0 === xr.length) return rr;
-            const Er = {
-              ...rr.achievements
+              })).sort(((ff, tf) => ff.target - tf.target)),
+              nf = af(ff).filter((ff => !ef.includes(ff) && !Lf.some((tf => tf.id === ff))));
+            let Df = df(ff, nf) + tf.reduce(((ff, tf) => ff + df(tf)), 0),
+              zf = 0;
+            for (; zf < Lf.length && Lf[zf].target <= Df;) Df += (0, Ef.$)(ff.achievements[Lf[zf].id]), zf++;
+            if (ef.push(...Lf.slice(zf).map((ff => ff.id))), 0 === ef.length) return ff;
+            const uf = {
+              ...ff.achievements
             };
-            for (const dr of xr) delete Er[dr];
+            for (const Ef of ef) delete uf[Ef];
             return {
-              ...rr,
-              achievements: Er
+              ...ff,
+              achievements: uf
             }
-          }(nr(rr.globalSet), or),
-          Sr = [mr, ...or],
-          Er = Sr.length === rr.sets.length && Sr.every((Wr => rr.sets.includes(Wr)));
-        this.shown = Er ? rr : new Zr.d(Sr), this.scopes = Sr.map((rr => {
+          }(Df(ff.globalSet), If),
+          zf = [bf, ...If],
+          uf = zf.length === ff.sets.length && zf.every((tf => ff.sets.includes(tf)));
+        this.shown = uf ? ff : new nf.e(zf), this.scopes = zf.map((ff => {
           let {
-            scope: Wr
-          } = rr;
-          return Wr
+            scope: tf
+          } = ff;
+          return tf
         }))
       }
     }
-    const Er = new WeakMap,
-      Br = 16;
+    const uf = new WeakMap,
+      Xf = 16;
 
-    function Nr(rr, Wr) {
-      const or = "all" === Wr ? "*" : [...Wr].sort().join(",");
-      let mr = Er.get(rr);
-      mr || (mr = new Map, Er.set(rr, mr));
-      let xr = mr.get(or);
-      return xr || (mr.size >= Br && mr.clear(), xr = new Sr(rr, Wr), mr.set(or, xr)), xr
+    function of(ff, tf) {
+      const If = "all" === tf ? "*" : [...tf].sort().join(",");
+      let bf = uf.get(ff);
+      bf || (bf = new Map, uf.set(ff, bf));
+      let ef = bf.get(If);
+      return ef || (bf.size >= Xf && bf.clear(), ef = new zf(ff, tf), bf.set(If, ef)), ef
     }
   },
-  42338: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr
+  42305: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef
     });
-    var mr = or(4122),
-      xr = or(4129);
+    var bf = If(4145),
+      ef = If(4147);
 
-    function Vr(rr, Wr) {
-      var or, Vr;
-      const Zr = (0, mr.k)(Wr),
-        dr = Zr && rr.getAchievementSet(Zr.scope),
-        Rr = null === (or = rr.getDefinition(Wr)) || void 0 === or || null === (Vr = or.progress) || void 0 === Vr ? void 0 : Vr.counter;
-      return dr && void 0 !== Rr ? (0, xr.bb)(dr, Rr).map((rr => (0, mr.f)(dr.scope, rr))) : []
+    function Lf(ff, tf) {
+      var If, Lf;
+      const nf = (0, bf.o)(tf),
+        Ef = nf && ff.getAchievementSet(nf.scope),
+        af = null === (If = ff.getDefinition(tf)) || void 0 === If || null === (Lf = If.progress) || void 0 === Lf ? void 0 : Lf.counter;
+      return Ef && void 0 !== af ? (0, ef.Y)(Ef, af).map((ff => (0, bf.i)(Ef.scope, ff))) : []
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = rr.indexOf(Wr);
-      return mr >= 0 && mr < rr.indexOf(or) ? or : Wr
+    function nf(ff, tf, If) {
+      const bf = ff.indexOf(tf);
+      return bf >= 0 && bf < ff.indexOf(If) ? If : tf
     }
 
-    function dr(rr, Wr, or) {
-      const mr = Vr(rr, Wr),
-        xr = or.map((rr => Zr(mr, rr, Wr)));
-      return [...new Set(xr)]
+    function Ef(ff, tf, If) {
+      const bf = Lf(ff, tf),
+        ef = If.map((ff => nf(bf, ff, tf)));
+      return [...new Set(ef)]
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

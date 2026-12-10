@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var rr = __webpack_require__.u,
-        Wr = __webpack_require__.e,
-        or = {},
-        mr = {};
-      __webpack_require__.u = function(Wr) {
-        return rr(Wr) + (or.hasOwnProperty(Wr) ? "?" + or[Wr] : "")
-      }, __webpack_require__.e = function(xr) {
-        return Wr(xr).catch((function(Wr) {
-          var Vr = mr.hasOwnProperty(xr) ? mr[xr] : 4;
-          if (Vr < 1) {
-            var Zr = rr(xr);
-            if (Wr.message = "Loading chunk " + xr + " failed after 4 retries.\n(" + Zr + ")", Wr.request = Zr, or[xr] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete mr[xr]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Wr.code) {
-              var dr = __webpack_require__.miniCssF(xr);
-              Wr.message = Wr.message.replace("Loading chunk", "Loading CSS chunk").replace(Zr, dr), Wr.request = dr, "function" === typeof reportError ? reportError(Wr) : console.error(Wr);
-              var Rr = [];
-              return __webpack_require__.f.j(xr, Rr), Promise.all(Rr)
+      var ff = __webpack_require__.u,
+        tf = __webpack_require__.e,
+        If = {},
+        bf = {};
+      __webpack_require__.u = function(tf) {
+        return ff(tf) + (If.hasOwnProperty(tf) ? "?" + If[tf] : "")
+      }, __webpack_require__.e = function(ef) {
+        return tf(ef).catch((function(tf) {
+          var Lf = bf.hasOwnProperty(ef) ? bf[ef] : 4;
+          if (Lf < 1) {
+            var nf = ff(ef);
+            if (tf.message = "Loading chunk " + ef + " failed after 4 retries.\n(" + nf + ")", tf.request = nf, If[ef] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete bf[ef]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === tf.code) {
+              var Ef = __webpack_require__.miniCssF(ef);
+              tf.message = tf.message.replace("Loading chunk", "Loading CSS chunk").replace(nf, Ef), tf.request = Ef, "function" === typeof reportError ? reportError(tf) : console.error(tf);
+              var af = [];
+              return __webpack_require__.f.j(ef, af), Promise.all(af)
             }
-            throw Wr
+            throw tf
           }
-          return new Promise((function(rr) {
-            var Wr = 4 - Vr + 1;
+          return new Promise((function(ff) {
+            var tf = 4 - Lf + 1;
             setTimeout((function() {
-              var Wr = "cache-bust=" + Date.now();
-              or[xr] = Wr, mr[xr] = Vr - 1, rr(__webpack_require__.e(xr))
-            }), function(rr) {
-              return 500 * Math.pow(2, rr)
-            }(Wr))
+              var tf = "cache-bust=" + Date.now();
+              If[ef] = tf, bf[ef] = Lf - 1, ff(__webpack_require__.e(ef))
+            }), function(ff) {
+              return 500 * Math.pow(2, ff)
+            }(tf))
           }))
         }))
       }
     }
   })();
 
-  function rr(rr) {
-    return rr instanceof Error ? rr.message : String(rr)
+  function ff(ff) {
+    return ff instanceof Error ? ff.message : String(ff)
   }
-  const Wr = ArrayBuffer,
-    or = Uint8Array,
-    mr = Uint16Array,
-    xr = Int16Array,
-    Vr = Int32Array,
-    Zr = (rr, Wr, mr) => {
-      if (or.prototype.slice) return or.prototype.slice.call(rr, Wr, mr);
-      (null == Wr || Wr < 0) && (Wr = 0), (null == mr || mr > rr.length) && (mr = rr.length);
-      const xr = new or(mr - Wr);
-      return xr.set(rr.subarray(Wr, mr)), xr
+  const tf = ArrayBuffer,
+    If = Uint8Array,
+    bf = Uint16Array,
+    ef = Int16Array,
+    Lf = Int32Array,
+    nf = (ff, tf, bf) => {
+      if (If.prototype.slice) return If.prototype.slice.call(ff, tf, bf);
+      (null == tf || tf < 0) && (tf = 0), (null == bf || bf > ff.length) && (bf = ff.length);
+      const ef = new If(bf - tf);
+      return ef.set(ff.subarray(tf, bf)), ef
     },
-    dr = (rr, Wr, mr, xr) => {
-      if (or.prototype.fill) return or.prototype.fill.call(rr, Wr, mr, xr);
-      for ((null == mr || mr < 0) && (mr = 0), (null == xr || xr > rr.length) && (xr = rr.length); mr < xr; ++mr) rr[mr] = Wr;
-      return rr
+    Ef = (ff, tf, bf, ef) => {
+      if (If.prototype.fill) return If.prototype.fill.call(ff, tf, bf, ef);
+      for ((null == bf || bf < 0) && (bf = 0), (null == ef || ef > ff.length) && (ef = ff.length); bf < ef; ++bf) ff[bf] = tf;
+      return ff
     },
-    Rr = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    gr = (rr, Wr, or) => {
-      const mr = new Error(Wr || Rr[rr]);
-      if (mr.code = rr, Error.captureStackTrace && Error.captureStackTrace(mr, gr), !or) throw mr;
-      return mr
+    af = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    df = (ff, tf, If) => {
+      const bf = new Error(tf || af[ff]);
+      if (bf.code = ff, Error.captureStackTrace && Error.captureStackTrace(bf, df), !If) throw bf;
+      return bf
     },
-    Xr = (rr, Wr, or) => {
-      let mr = 0,
-        xr = 0;
-      for (; mr < or; ++mr) xr |= rr[Wr++] << (mr << 3);
-      return xr
+    sf = (ff, tf, If) => {
+      let bf = 0,
+        ef = 0;
+      for (; bf < If; ++bf) ef |= ff[tf++] << (bf << 3);
+      return ef
     },
-    nr = (rr, Wr) => {
-      const mr = rr[0] | rr[1] << 8 | rr[2] << 16;
-      if (3126568 == mr && 253 == rr[3]) {
-        const mr = rr[4],
-          xr = mr >> 5 & 1,
-          Zr = mr >> 2 & 1,
-          dr = 3 & mr,
-          Rr = mr >> 6;
-        8 & mr && gr(0);
-        let nr = 6 - xr;
-        const Sr = 3 == dr ? 4 : dr,
-          Er = Xr(rr, nr, Sr);
-        nr += Sr;
-        const Br = Rr ? 1 << Rr : xr,
-          Nr = Xr(rr, nr, Br) + (1 == Rr && 256);
-        let Ur = Nr;
-        if (!xr) {
-          const Wr = 1 << 10 + (rr[5] >> 3);
-          Ur = Wr + (Wr >> 3) * (7 & rr[5])
+    Df = (ff, tf) => {
+      const bf = ff[0] | ff[1] << 8 | ff[2] << 16;
+      if (3126568 == bf && 253 == ff[3]) {
+        const bf = ff[4],
+          ef = bf >> 5 & 1,
+          nf = bf >> 2 & 1,
+          Ef = 3 & bf,
+          af = bf >> 6;
+        8 & bf && df(0);
+        let Df = 6 - ef;
+        const zf = 3 == Ef ? 4 : Ef,
+          uf = sf(ff, Df, zf);
+        Df += zf;
+        const Xf = af ? 1 << af : ef,
+          of = sf(ff, Df, Xf) + (1 == af && 256);
+        let Cf = of;
+        if (!ef) {
+          const tf = 1 << 10 + (ff[5] >> 3);
+          Cf = tf + (tf >> 3) * (7 & ff[5])
         }
-        Ur > 2145386496 && gr(1);
-        const zr = new or((1 == Wr ? Nr || Ur : Wr ? 0 : Ur) + 12);
-        return zr[0] = 1, zr[4] = 4, zr[8] = 8, {
-          b: nr + Br,
+        Cf > 2145386496 && df(1);
+        const wf = new If((1 == tf ? of || Cf : tf ? 0 : Cf) + 12);
+        return wf[0] = 1, wf[4] = 4, wf[8] = 8, {
+          b: Df + Xf,
           y: 0,
           l: 0,
-          d: Er,
-          w: Wr && 1 != Wr ? Wr : zr.subarray(12),
-          e: Ur,
-          o: new Vr(zr.buffer, 0, 3),
-          u: Nr,
-          c: Zr,
-          m: Math.min(131072, Ur)
+          d: uf,
+          w: tf && 1 != tf ? tf : wf.subarray(12),
+          e: Cf,
+          o: new Lf(wf.buffer, 0, 3),
+          u: of,
+          c: nf,
+          m: Math.min(131072, Cf)
         }
       }
-      if (25481893 == (mr >> 4 | rr[3] << 20)) return 8 + (((xr = rr)[Zr = 4] | xr[Zr + 1] << 8 | xr[Zr + 2] << 16 | xr[Zr + 3] << 24) >>> 0);
-      var xr, Zr;
-      gr(0)
+      if (25481893 == (bf >> 4 | ff[3] << 20)) return 8 + (((ef = ff)[nf = 4] | ef[nf + 1] << 8 | ef[nf + 2] << 16 | ef[nf + 3] << 24) >>> 0);
+      var ef, nf;
+      df(0)
     },
-    Sr = rr => {
-      let Wr = 0;
-      for (; 1 << Wr <= rr; ++Wr);
-      return Wr - 1
+    zf = ff => {
+      let tf = 0;
+      for (; 1 << tf <= ff; ++tf);
+      return tf - 1
     },
-    Er = (rr, Vr, Zr) => {
-      let dr = 4 + (Vr << 3);
-      const Rr = 5 + (15 & rr[Vr]);
-      Rr > Zr && gr(3);
-      const Xr = 1 << Rr;
-      let nr = Xr,
-        Er = -1,
-        Br = -1,
-        Nr = -1,
-        Ur = Xr;
-      const zr = new Wr(512 + (Xr << 2)),
-        Dr = new xr(zr, 0, 256),
-        pr = new mr(zr, 0, 256),
-        Kr = new mr(zr, 512, Xr),
-        Lr = 512 + (Xr << 1),
-        lr = new or(zr, Lr, Xr),
-        Qr = new or(zr, Lr + Xr);
-      for (; Er < 255 && nr > 0;) {
-        const Wr = Sr(nr + 1),
-          or = dr >> 3,
-          mr = (1 << Wr + 1) - 1;
-        let xr = (rr[or] | rr[or + 1] << 8 | rr[or + 2] << 16) >> (7 & dr) & mr;
-        const Vr = (1 << Wr) - 1,
-          Zr = mr - nr - 1,
-          Rr = xr & Vr;
-        if (Rr < Zr ? (dr += Wr, xr = Rr) : (dr += Wr + 1, xr > Vr && (xr -= Zr)), Dr[++Er] = --xr, -1 == xr ? (nr += xr, lr[--Ur] = Er) : nr -= xr, !xr)
+    uf = (ff, Lf, nf) => {
+      let Ef = 4 + (Lf << 3);
+      const af = 5 + (15 & ff[Lf]);
+      af > nf && df(3);
+      const sf = 1 << af;
+      let Df = sf,
+        uf = -1,
+        Xf = -1,
+        of = -1,
+        Cf = sf;
+      const wf = new tf(512 + (sf << 2)),
+        Uf = new ef(wf, 0, 256),
+        Jf = new bf(wf, 0, 256),
+        rf = new bf(wf, 512, sf),
+        Tf = 512 + (sf << 1),
+        Of = new If(wf, Tf, sf),
+        kf = new If(wf, Tf + sf);
+      for (; uf < 255 && Df > 0;) {
+        const tf = zf(Df + 1),
+          If = Ef >> 3,
+          bf = (1 << tf + 1) - 1;
+        let ef = (ff[If] | ff[If + 1] << 8 | ff[If + 2] << 16) >> (7 & Ef) & bf;
+        const Lf = (1 << tf) - 1,
+          nf = bf - Df - 1,
+          af = ef & Lf;
+        if (af < nf ? (Ef += tf, ef = af) : (Ef += tf + 1, ef > Lf && (ef -= nf)), Uf[++uf] = --ef, -1 == ef ? (Df += ef, Of[--Cf] = uf) : Df -= ef, !ef)
           do {
-            const Wr = dr >> 3;
-            Br = (rr[Wr] | rr[Wr + 1] << 8) >> (7 & dr) & 3, dr += 2, Er += Br
-          } while (3 == Br)
-      }(Er > 255 || nr) && gr(0);
-      let Fr = 0;
-      const ar = (Xr >> 1) + (Xr >> 3) + 3,
-        Cr = Xr - 1;
-      for (let Wr = 0; Wr <= Er; ++Wr) {
-        const rr = Dr[Wr];
-        if (rr < 1) pr[Wr] = -rr;
+            const tf = Ef >> 3;
+            Xf = (ff[tf] | ff[tf + 1] << 8) >> (7 & Ef) & 3, Ef += 2, uf += Xf
+          } while (3 == Xf)
+      }(uf > 255 || Df) && df(0);
+      let Kf = 0;
+      const lf = (sf >> 1) + (sf >> 3) + 3,
+        Bf = sf - 1;
+      for (let tf = 0; tf <= uf; ++tf) {
+        const ff = Uf[tf];
+        if (ff < 1) Jf[tf] = -ff;
         else
-          for (Nr = 0; Nr < rr; ++Nr) {
-            lr[Fr] = Wr;
+          for (of = 0; of < ff; ++of) {
+            Of[Kf] = tf;
             do {
-              Fr = Fr + ar & Cr
-            } while (Fr >= Ur)
+              Kf = Kf + lf & Bf
+            } while (Kf >= Cf)
           }
       }
-      for (Fr && gr(0), Nr = 0; Nr < Xr; ++Nr) {
-        const rr = pr[lr[Nr]]++,
-          Wr = Qr[Nr] = Rr - Sr(rr);
-        Kr[Nr] = (rr << Wr) - Xr
+      for (Kf && df(0), of = 0; of < sf; ++of) {
+        const ff = Jf[Of[of]]++,
+          tf = kf[of] = af - zf(ff);
+        rf[of] = (ff << tf) - sf
       }
-      return [dr + 7 >> 3, {
-        b: Rr,
-        s: lr,
-        n: Qr,
-        t: Kr
+      return [Ef + 7 >> 3, {
+        b: af,
+        s: Of,
+        n: kf,
+        t: rf
       }]
     },
-    Br = Er(new or([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Nr = Er(new or([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Ur = Er(new or([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    zr = (rr, Wr) => {
-      const or = rr.length,
-        mr = new Vr(or);
-      for (let xr = 0; xr < or; ++xr) mr[xr] = Wr, Wr += 1 << rr[xr];
-      return mr
+    Xf = uf(new If([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    of = uf(new If([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Cf = uf(new If([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    wf = (ff, tf) => {
+      const If = ff.length,
+        bf = new Lf(If);
+      for (let ef = 0; ef < If; ++ef) bf[ef] = tf, tf += 1 << ff[ef];
+      return bf
     },
-    Dr = new or(new Vr([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    pr = zr(Dr, 0),
-    Kr = new or(new Vr([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Lr = zr(Kr, 3),
-    lr = (rr, Wr, or) => {
-      const mr = rr.length,
-        xr = Wr.length,
-        Vr = rr[mr - 1],
-        Zr = (1 << or.b) - 1,
-        dr = -or.b;
-      Vr || gr(0);
-      let Rr = 0,
-        Xr = or.b,
-        nr = (mr << 3) - 8 + Sr(Vr) - Xr,
-        Er = -1;
-      for (; nr > dr && Er < xr;) {
-        const mr = nr >> 3;
-        Rr = (Rr << Xr | (rr[mr] | rr[mr + 1] << 8 | rr[mr + 2] << 16) >> (7 & nr)) & Zr, Wr[++Er] = or.s[Rr], nr -= Xr = or.n[Rr]
+    Uf = new If(new Lf([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    Jf = wf(Uf, 0),
+    rf = new If(new Lf([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    Tf = wf(rf, 3),
+    Of = (ff, tf, If) => {
+      const bf = ff.length,
+        ef = tf.length,
+        Lf = ff[bf - 1],
+        nf = (1 << If.b) - 1,
+        Ef = -If.b;
+      Lf || df(0);
+      let af = 0,
+        sf = If.b,
+        Df = (bf << 3) - 8 + zf(Lf) - sf,
+        uf = -1;
+      for (; Df > Ef && uf < ef;) {
+        const bf = Df >> 3;
+        af = (af << sf | (ff[bf] | ff[bf + 1] << 8 | ff[bf + 2] << 16) >> (7 & Df)) & nf, tf[++uf] = If.s[af], Df -= sf = If.n[af]
       }
-      nr == dr && Er + 1 == xr || gr(0)
+      Df == Ef && uf + 1 == ef || df(0)
     },
-    Qr = (rr, Wr, or) => {
-      let mr = 6;
-      const xr = Wr.length + 3 >> 2,
-        Vr = xr << 1,
-        Zr = xr + Vr;
-      lr(rr.subarray(mr, mr += rr[0] | rr[1] << 8), Wr.subarray(0, xr), or), lr(rr.subarray(mr, mr += rr[2] | rr[3] << 8), Wr.subarray(xr, Vr), or), lr(rr.subarray(mr, mr += rr[4] | rr[5] << 8), Wr.subarray(Vr, Zr), or), lr(rr.subarray(mr), Wr.subarray(Zr), or)
+    kf = (ff, tf, If) => {
+      let bf = 6;
+      const ef = tf.length + 3 >> 2,
+        Lf = ef << 1,
+        nf = ef + Lf;
+      Of(ff.subarray(bf, bf += ff[0] | ff[1] << 8), tf.subarray(0, ef), If), Of(ff.subarray(bf, bf += ff[2] | ff[3] << 8), tf.subarray(ef, Lf), If), Of(ff.subarray(bf, bf += ff[4] | ff[5] << 8), tf.subarray(Lf, nf), If), Of(ff.subarray(bf), tf.subarray(nf), If)
     },
-    Fr = (rr, Wr, xr) => {
-      let Vr = Wr.b;
-      const Rr = rr[Vr],
-        Xr = Rr >> 1 & 3;
-      Wr.l = 1 & Rr;
-      const nr = Rr >> 3 | rr[Vr + 1] << 5 | rr[Vr + 2] << 13,
-        zr = (Vr += 3) + nr;
-      if (1 == Xr) {
-        if (Vr >= rr.length) return;
-        return Wr.b = Vr + 1, xr ? (dr(xr, rr[Vr], Wr.y, Wr.y += nr), xr) : dr(new or(nr), rr[Vr])
+    Kf = (ff, tf, ef) => {
+      let Lf = tf.b;
+      const af = ff[Lf],
+        sf = af >> 1 & 3;
+      tf.l = 1 & af;
+      const Df = af >> 3 | ff[Lf + 1] << 5 | ff[Lf + 2] << 13,
+        wf = (Lf += 3) + Df;
+      if (1 == sf) {
+        if (Lf >= ff.length) return;
+        return tf.b = Lf + 1, ef ? (Ef(ef, ff[Lf], tf.y, tf.y += Df), ef) : Ef(new If(Df), ff[Lf])
       }
-      if (!(zr > rr.length)) {
-        if (0 == Xr) return Wr.b = zr, xr ? (xr.set(rr.subarray(Vr, zr), Wr.y), Wr.y += nr, xr) : Zr(rr, Vr, zr);
-        if (2 == Xr) {
-          const Rr = rr[Vr],
-            Xr = 3 & Rr,
-            nr = Rr >> 2 & 3;
-          let Fr = Rr >> 4,
-            ar = 0,
-            Cr = 0;
-          Xr < 2 ? 1 & nr ? Fr |= rr[++Vr] << 4 | (2 & nr && rr[++Vr] << 12) : Fr = Rr >> 3 : (Cr = nr, nr < 2 ? (Fr |= (63 & rr[++Vr]) << 4, ar = rr[Vr] >> 6 | rr[++Vr] << 2) : 2 == nr ? (Fr |= rr[++Vr] << 4 | (3 & rr[++Vr]) << 12, ar = rr[Vr] >> 2 | rr[++Vr] << 6) : (Fr |= rr[++Vr] << 4 | (63 & rr[++Vr]) << 12, ar = rr[Vr] >> 6 | rr[++Vr] << 2 | rr[++Vr] << 10)), ++Vr;
-          let Ar = xr ? xr.subarray(Wr.y, Wr.y + Wr.m) : new or(Wr.m),
-            fr = Ar.length - Fr;
-          if (fr < 0 && gr(0), 0 == Xr) Ar.set(rr.subarray(Vr, Vr += Fr), fr);
-          else if (1 == Xr) dr(Ar, rr[Vr++], fr);
+      if (!(wf > ff.length)) {
+        if (0 == sf) return tf.b = wf, ef ? (ef.set(ff.subarray(Lf, wf), tf.y), tf.y += Df, ef) : nf(ff, Lf, wf);
+        if (2 == sf) {
+          const af = ff[Lf],
+            sf = 3 & af,
+            Df = af >> 2 & 3;
+          let Kf = af >> 4,
+            lf = 0,
+            Bf = 0;
+          sf < 2 ? 1 & Df ? Kf |= ff[++Lf] << 4 | (2 & Df && ff[++Lf] << 12) : Kf = af >> 3 : (Bf = Df, Df < 2 ? (Kf |= (63 & ff[++Lf]) << 4, lf = ff[Lf] >> 6 | ff[++Lf] << 2) : 2 == Df ? (Kf |= ff[++Lf] << 4 | (3 & ff[++Lf]) << 12, lf = ff[Lf] >> 2 | ff[++Lf] << 6) : (Kf |= ff[++Lf] << 4 | (63 & ff[++Lf]) << 12, lf = ff[Lf] >> 6 | ff[++Lf] << 2 | ff[++Lf] << 10)), ++Lf;
+          let Qf = ef ? ef.subarray(tf.y, tf.y + tf.m) : new If(tf.m),
+            Yf = Qf.length - Kf;
+          if (Yf < 0 && df(0), 0 == sf) Qf.set(ff.subarray(Lf, Lf += Kf), Yf);
+          else if (1 == sf) Ef(Qf, ff[Lf++], Yf);
           else {
-            let xr = Wr.h;
-            if (2 == Xr) {
-              const Zr = ((rr, Wr) => {
-                let xr = 0,
-                  Vr = -1;
-                const Zr = new or(292),
-                  Rr = rr[Wr],
-                  Xr = Zr.subarray(0, 256),
-                  nr = Zr.subarray(256, 268),
-                  Br = new mr(Zr.buffer, 268);
-                if (Rr < 128) {
-                  const [or, mr] = Er(rr, Wr + 1, 6), xr = or << 3, Zr = rr[Wr += Rr];
-                  Zr || gr(0);
-                  let dr = 0,
-                    nr = 0,
-                    Br = mr.b,
-                    Nr = Br,
-                    Ur = (++Wr << 3) - 8 + Sr(Zr);
-                  for (; Vr > 254 && gr(0), Ur -= Br, !(Ur < xr);) {
-                    let Wr = Ur >> 3;
-                    if (dr += (rr[Wr] | rr[Wr + 1] << 8) >> (7 & Ur) & (1 << Br) - 1, Xr[++Vr] = mr.s[dr], Ur -= Nr, Ur < xr) break;
-                    Wr = Ur >> 3, nr += (rr[Wr] | rr[Wr + 1] << 8) >> (7 & Ur) & (1 << Nr) - 1, Xr[++Vr] = mr.s[nr], Br = mr.n[dr], dr = mr.t[dr], Nr = mr.n[nr], nr = mr.t[nr]
-                  }++Vr > 255 && gr(0)
+            let ef = tf.h;
+            if (2 == sf) {
+              const nf = ((ff, tf) => {
+                let ef = 0,
+                  Lf = -1;
+                const nf = new If(292),
+                  af = ff[tf],
+                  sf = nf.subarray(0, 256),
+                  Df = nf.subarray(256, 268),
+                  Xf = new bf(nf.buffer, 268);
+                if (af < 128) {
+                  const [If, bf] = uf(ff, tf + 1, 6), ef = If << 3, nf = ff[tf += af];
+                  nf || df(0);
+                  let Ef = 0,
+                    Df = 0,
+                    Xf = bf.b,
+                    of = Xf,
+                    Cf = (++tf << 3) - 8 + zf(nf);
+                  for (; Lf > 254 && df(0), Cf -= Xf, !(Cf < ef);) {
+                    let tf = Cf >> 3;
+                    if (Ef += (ff[tf] | ff[tf + 1] << 8) >> (7 & Cf) & (1 << Xf) - 1, sf[++Lf] = bf.s[Ef], Cf -= of, Cf < ef) break;
+                    tf = Cf >> 3, Df += (ff[tf] | ff[tf + 1] << 8) >> (7 & Cf) & (1 << of) - 1, sf[++Lf] = bf.s[Df], Xf = bf.n[Ef], Ef = bf.t[Ef], of = bf.n[Df], Df = bf.t[Df]
+                  }++Lf > 255 && df(0)
                 } else {
-                  for (Vr = Rr - 127; xr < Vr; xr += 2) {
-                    const or = rr[++Wr];
-                    Xr[xr] = or >> 4, Xr[xr + 1] = 15 & or
-                  }++Wr
+                  for (Lf = af - 127; ef < Lf; ef += 2) {
+                    const If = ff[++tf];
+                    sf[ef] = If >> 4, sf[ef + 1] = 15 & If
+                  }++tf
                 }
-                let Nr = 0;
-                for (xr = 0; xr < Vr; ++xr) {
-                  const rr = Xr[xr];
-                  rr > 11 && gr(0), Nr += rr && 1 << rr - 1
+                let of = 0;
+                for (ef = 0; ef < Lf; ++ef) {
+                  const ff = sf[ef];
+                  ff > 11 && df(0), of += ff && 1 << ff - 1
                 }
-                const Ur = Sr(Nr) + 1,
-                  zr = 1 << Ur,
-                  Dr = zr - Nr;
-                for (Dr & Dr - 1 && gr(0), Xr[Vr++] = Sr(Dr) + 1, xr = 0; xr < Vr; ++xr) {
-                  const rr = Xr[xr];
-                  ++nr[Xr[xr] = rr && Ur + 1 - rr]
+                const Cf = zf(of) + 1,
+                  wf = 1 << Cf,
+                  Uf = wf - of;
+                for (Uf & Uf - 1 && df(0), sf[Lf++] = zf(Uf) + 1, ef = 0; ef < Lf; ++ef) {
+                  const ff = sf[ef];
+                  ++Df[sf[ef] = ff && Cf + 1 - ff]
                 }
-                const pr = new or(zr << 1),
-                  Kr = pr.subarray(0, zr),
-                  Lr = pr.subarray(zr);
-                for (Br[Ur] = 0, xr = Ur; xr > 0; --xr) {
-                  const rr = Br[xr];
-                  dr(Lr, xr, rr, Br[xr - 1] = rr + nr[xr] * (1 << Ur - xr))
+                const Jf = new If(wf << 1),
+                  rf = Jf.subarray(0, wf),
+                  Tf = Jf.subarray(wf);
+                for (Xf[Cf] = 0, ef = Cf; ef > 0; --ef) {
+                  const ff = Xf[ef];
+                  Ef(Tf, ef, ff, Xf[ef - 1] = ff + Df[ef] * (1 << Cf - ef))
                 }
-                for (Br[0] != zr && gr(0), xr = 0; xr < Vr; ++xr) {
-                  const rr = Xr[xr];
-                  if (rr) {
-                    const Wr = Br[rr];
-                    dr(Kr, xr, Wr, Br[rr] = Wr + (1 << Ur - rr))
+                for (Xf[0] != wf && df(0), ef = 0; ef < Lf; ++ef) {
+                  const ff = sf[ef];
+                  if (ff) {
+                    const tf = Xf[ff];
+                    Ef(rf, ef, tf, Xf[ff] = tf + (1 << Cf - ff))
                   }
                 }
-                return [Wr, {
-                  n: Lr,
-                  b: Ur,
-                  s: Kr
+                return [tf, {
+                  n: Tf,
+                  b: Cf,
+                  s: rf
                 }]
-              })(rr, Vr);
-              ar += Vr - (Vr = Zr[0]), Wr.h = xr = Zr[1]
-            } else xr || gr(0);
-            (Cr ? Qr : lr)(rr.subarray(Vr, Vr += ar), Ar.subarray(fr), xr)
+              })(ff, Lf);
+              lf += Lf - (Lf = nf[0]), tf.h = ef = nf[1]
+            } else ef || df(0);
+            (Bf ? kf : Of)(ff.subarray(Lf, Lf += lf), Qf.subarray(Yf), ef)
           }
-          let wr = rr[Vr++];
-          if (wr) {
-            255 == wr ? wr = 32512 + (rr[Vr++] | rr[Vr++] << 8) : wr > 127 && (wr = wr - 128 << 8 | rr[Vr++]);
-            const dr = rr[Vr++];
-            3 & dr && gr(0);
-            const Rr = [Nr, Ur, Br];
-            for (let xr = 2; xr > -1; --xr) {
-              const Zr = dr >> 2 + (xr << 1) & 3;
-              if (1 == Zr) {
-                const Wr = new or([0, 0, rr[Vr++]]);
-                Rr[xr] = {
-                  s: Wr.subarray(2, 3),
-                  n: Wr.subarray(0, 1),
-                  t: new mr(Wr.buffer, 0, 1),
+          let Af = ff[Lf++];
+          if (Af) {
+            255 == Af ? Af = 32512 + (ff[Lf++] | ff[Lf++] << 8) : Af > 127 && (Af = Af - 128 << 8 | ff[Lf++]);
+            const Ef = ff[Lf++];
+            3 & Ef && df(0);
+            const af = [of, Cf, Xf];
+            for (let ef = 2; ef > -1; --ef) {
+              const nf = Ef >> 2 + (ef << 1) & 3;
+              if (1 == nf) {
+                const tf = new If([0, 0, ff[Lf++]]);
+                af[ef] = {
+                  s: tf.subarray(2, 3),
+                  n: tf.subarray(0, 1),
+                  t: new bf(tf.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Zr ? [Vr, Rr[xr]] = Er(rr, Vr, 9 - (1 & xr)) : 3 == Zr && (Wr.t || gr(0), Rr[xr] = Wr.t[xr])
+              } else 2 == nf ? [Lf, af[ef]] = uf(ff, Lf, 9 - (1 & ef)) : 3 == nf && (tf.t || df(0), af[ef] = tf.t[ef])
             }
-            const [Xr, nr, lr] = Wr.t = Rr, Qr = rr[zr - 1];
-            Qr || gr(0);
-            let Fr = (zr << 3) - 8 + Sr(Qr) - lr.b,
-              ar = Fr >> 3,
-              Cr = 0,
-              Or = (rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << lr.b) - 1;
-            ar = (Fr -= nr.b) >> 3;
-            let kr = (rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << nr.b) - 1;
-            ar = (Fr -= Xr.b) >> 3;
-            let hr = (rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << Xr.b) - 1;
-            for (++wr; --wr;) {
-              const or = lr.s[Or],
-                mr = lr.n[Or],
-                xr = Xr.s[hr],
-                Vr = Xr.n[hr],
-                Zr = nr.s[kr],
-                dr = nr.n[kr];
-              ar = (Fr -= Zr) >> 3;
-              const Rr = 1 << Zr;
-              let Sr = Rr + ((rr[ar] | rr[ar + 1] << 8 | rr[ar + 2] << 16 | rr[ar + 3] << 24) >>> (7 & Fr) & Rr - 1);
-              ar = (Fr -= Kr[xr]) >> 3;
-              let Er = Lr[xr] + ((rr[ar] | rr[ar + 1] << 8 | rr[ar + 2] << 16) >> (7 & Fr) & (1 << Kr[xr]) - 1);
-              ar = (Fr -= Dr[or]) >> 3;
-              const Br = pr[or] + ((rr[ar] | rr[ar + 1] << 8 | rr[ar + 2] << 16) >> (7 & Fr) & (1 << Dr[or]) - 1);
-              if ((Fr < 0 || fr + Br > Ar.length || Cr + Br + Er > Ar.length) && gr(0), ar = (Fr -= mr) >> 3, Or = lr.t[Or] + ((rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << mr) - 1), ar = (Fr -= Vr) >> 3, hr = Xr.t[hr] + ((rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << Vr) - 1), ar = (Fr -= dr) >> 3, kr = nr.t[kr] + ((rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << dr) - 1), Sr > 3) Wr.o[2] = Wr.o[1], Wr.o[1] = Wr.o[0], Wr.o[0] = Sr -= 3;
+            const [sf, Df, Of] = tf.t = af, kf = ff[wf - 1];
+            kf || df(0);
+            let Kf = (wf << 3) - 8 + zf(kf) - Of.b,
+              lf = Kf >> 3,
+              Bf = 0,
+              Sf = (ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Of.b) - 1;
+            lf = (Kf -= Df.b) >> 3;
+            let Vf = (ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Df.b) - 1;
+            lf = (Kf -= sf.b) >> 3;
+            let jf = (ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << sf.b) - 1;
+            for (++Af; --Af;) {
+              const If = Of.s[Sf],
+                bf = Of.n[Sf],
+                ef = sf.s[jf],
+                Lf = sf.n[jf],
+                nf = Df.s[Vf],
+                Ef = Df.n[Vf];
+              lf = (Kf -= nf) >> 3;
+              const af = 1 << nf;
+              let zf = af + ((ff[lf] | ff[lf + 1] << 8 | ff[lf + 2] << 16 | ff[lf + 3] << 24) >>> (7 & Kf) & af - 1);
+              lf = (Kf -= rf[ef]) >> 3;
+              let uf = Tf[ef] + ((ff[lf] | ff[lf + 1] << 8 | ff[lf + 2] << 16) >> (7 & Kf) & (1 << rf[ef]) - 1);
+              lf = (Kf -= Uf[If]) >> 3;
+              const Xf = Jf[If] + ((ff[lf] | ff[lf + 1] << 8 | ff[lf + 2] << 16) >> (7 & Kf) & (1 << Uf[If]) - 1);
+              if ((Kf < 0 || Yf + Xf > Qf.length || Bf + Xf + uf > Qf.length) && df(0), lf = (Kf -= bf) >> 3, Sf = Of.t[Sf] + ((ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << bf) - 1), lf = (Kf -= Lf) >> 3, jf = sf.t[jf] + ((ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Lf) - 1), lf = (Kf -= Ef) >> 3, Vf = Df.t[Vf] + ((ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Ef) - 1), zf > 3) tf.o[2] = tf.o[1], tf.o[1] = tf.o[0], tf.o[0] = zf -= 3;
               else {
-                const rr = Sr - (0 != Br);
-                rr ? (Sr = 3 == rr ? Wr.o[0] - 1 : Wr.o[rr], rr > 1 && (Wr.o[2] = Wr.o[1]), Wr.o[1] = Wr.o[0], Wr.o[0] = Sr) : Sr = Wr.o[0]
+                const ff = zf - (0 != Xf);
+                ff ? (zf = 3 == ff ? tf.o[0] - 1 : tf.o[ff], ff > 1 && (tf.o[2] = tf.o[1]), tf.o[1] = tf.o[0], tf.o[0] = zf) : zf = tf.o[0]
               }
-              for (let rr = 0; rr < Br; ++rr) Ar[Cr + rr] = Ar[fr + rr];
-              Cr += Br, fr += Br;
-              let Nr = Cr - Sr;
-              if (Nr < 0) {
-                let rr = -Nr;
-                const or = Wr.e + Nr;
-                or < 0 && gr(4), rr > Er && (rr = Er);
-                for (let mr = 0; mr < rr; ++mr) Ar[Cr + mr] = Wr.w[or + mr];
-                Cr += rr, Er -= rr, Nr = 0
+              for (let ff = 0; ff < Xf; ++ff) Qf[Bf + ff] = Qf[Yf + ff];
+              Bf += Xf, Yf += Xf;
+              let of = Bf - zf;
+              if (of < 0) {
+                let ff = -of;
+                const If = tf.e + of;
+                If < 0 && df(4), ff > uf && (ff = uf);
+                for (let bf = 0; bf < ff; ++bf) Qf[Bf + bf] = tf.w[If + bf];
+                Bf += ff, uf -= ff, of = 0
               }
-              for (let rr = 0; rr < Er; ++rr) Ar[Cr + rr] = Ar[Nr + rr];
-              Cr += Er
+              for (let ff = 0; ff < uf; ++ff) Qf[Bf + ff] = Qf[of + ff];
+              Bf += uf
             }
-            if (Cr != fr)
-              for (; fr < Ar.length;) Ar[Cr++] = Ar[fr++];
-            else Cr = Ar.length;
-            xr ? Wr.y += Cr : Ar = Zr(Ar, 0, Cr)
-          } else if (xr) {
-            if (Wr.y += Fr, fr)
-              for (let rr = 0; rr < Fr; ++rr) Ar[rr] = Ar[fr + rr]
-          } else fr && (Ar = Zr(Ar, fr));
-          return Wr.b = zr, Ar
+            if (Bf != Yf)
+              for (; Yf < Qf.length;) Qf[Bf++] = Qf[Yf++];
+            else Bf = Qf.length;
+            ef ? tf.y += Bf : Qf = nf(Qf, 0, Bf)
+          } else if (ef) {
+            if (tf.y += Kf, Yf)
+              for (let ff = 0; ff < Kf; ++ff) Qf[ff] = Qf[Yf + ff]
+          } else Yf && (Qf = nf(Qf, Yf));
+          return tf.b = wf, Qf
         }
-        gr(2)
+        df(2)
       }
     };
-  class ar {
+  class lf {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(rr) {
-      this.size = rr
+    constructor(ff) {
+      this.size = ff
     }
-    push(rr) {
+    push(ff) {
       if (this.done) return;
-      if (this.parts.push(rr), this.held += rr.length, this.held < this.needed) return;
-      const Wr = ((rr, Wr) => {
-        if (1 == rr.length) return rr[0];
-        const mr = new or(Wr);
-        for (let or = 0, xr = 0; or < rr.length; ++or) {
-          const Wr = rr[or];
-          mr.set(Wr, xr), xr += Wr.length
+      if (this.parts.push(ff), this.held += ff.length, this.held < this.needed) return;
+      const tf = ((ff, tf) => {
+        if (1 == ff.length) return ff[0];
+        const bf = new If(tf);
+        for (let If = 0, ef = 0; If < ff.length; ++If) {
+          const tf = ff[If];
+          bf.set(tf, ef), ef += tf.length
         }
-        return mr
+        return bf
       })(this.parts, this.held);
-      let mr = this.st;
-      if (!mr) {
-        const rr = nr(Wr, new or(0));
-        "number" != typeof rr && rr.u === this.size || gr(0, `not a zstd frame of ${this.size} bytes`), mr = this.st = nr(Wr, 1), mr.e = 0, this.output = mr.w
+      let bf = this.st;
+      if (!bf) {
+        const ff = Df(tf, new If(0));
+        "number" != typeof ff && ff.u === this.size || df(0, `not a zstd frame of ${this.size} bytes`), bf = this.st = Df(tf, 1), bf.e = 0, this.output = bf.w
       }
       for (;;) {
-        const rr = Wr.length - mr.b;
-        if (rr < 3) {
+        const ff = tf.length - bf.b;
+        if (ff < 3) {
           this.needed = 3;
           break
         }
-        const or = Wr[mr.b],
-          xr = or >> 1 & 3;
-        3 == xr && gr(2);
-        const Vr = or >> 3 | Wr[mr.b + 1] << 5 | Wr[mr.b + 2] << 13;
-        Vr > mr.m && gr(0), 0 == xr && mr.y + Vr > mr.u && gr(0);
-        const Zr = 1 == xr ? 4 : 3 + Vr;
-        if (rr < Zr) {
-          this.needed = Zr;
+        const If = tf[bf.b],
+          ef = If >> 1 & 3;
+        3 == ef && df(2);
+        const Lf = If >> 3 | tf[bf.b + 1] << 5 | tf[bf.b + 2] << 13;
+        Lf > bf.m && df(0), 0 == ef && bf.y + Lf > bf.u && df(0);
+        const nf = 1 == ef ? 4 : 3 + Lf;
+        if (ff < nf) {
+          this.needed = nf;
           break
         }
-        if (Fr(Wr, mr, mr.w) || gr(5), mr.e = mr.y, (mr.y > mr.u || mr.l && mr.y != mr.u) && gr(0), mr.l) {
+        if (Kf(tf, bf, bf.w) || df(5), bf.e = bf.y, (bf.y > bf.u || bf.l && bf.y != bf.u) && df(0), bf.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = mr.y;
-      const xr = Wr.subarray(mr.b);
-      this.parts = xr.length ? [xr] : [], this.held = xr.length, mr.b = 0
+      this.decoded = bf.y;
+      const ef = tf.subarray(bf.b);
+      this.parts = ef.length ? [ef] : [], this.held = ef.length, bf.b = 0
     }
   }
-  class Cr {
+  class Bf {
     post;
     href = "";
-    fn = null;
+    Rs = null;
     given = 0;
     stopped = !1;
-    constructor(rr) {
-      this.post = rr
+    constructor(ff) {
+      this.post = ff
     }
-    take(Wr) {
+    take(tf) {
       if (!this.stopped) try {
-        this.answer(Wr)
-      } catch (or) {
-        this.stop(or instanceof RangeError ? `out of memory decoding ${this.href}: ${rr(or)}` : `${this.href} did not decode: ${rr(or)}`)
+        this.answer(tf)
+      } catch (If) {
+        this.stop(If instanceof RangeError ? `out of memory decoding ${this.href}: ${ff(If)}` : `${this.href} did not decode: ${ff(If)}`)
       }
     }
-    answer(rr) {
-      if (null === this.fn) {
-        const [Wr, or] = rr;
-        return this.href = Wr, void(this.fn = new ar(or))
+    answer(ff) {
+      if (null === this.Rs) {
+        const [tf, If] = ff;
+        return this.href = tf, void(this.Rs = new lf(If))
       }
-      if (null === rr) return void this.stop(`${this.href} ended before its module did`);
-      const Wr = this.fn;
-      Wr.push(rr);
+      if (null === ff) return void this.stop(`${this.href} ended before its module did`);
+      const tf = this.Rs;
+      tf.push(ff);
       const {
-        output: or,
-        decoded: mr
-      } = Wr;
-      if (null !== or && mr > this.given) {
-        const rr = or.slice(this.given, mr).buffer;
-        this.given = mr, this.post(rr, [rr])
+        output: If,
+        decoded: bf
+      } = tf;
+      if (null !== If && bf > this.given) {
+        const ff = If.slice(this.given, bf).buffer;
+        this.given = bf, this.post(ff, [ff])
       }
-      Wr.done && this.stop(!0)
+      tf.done && this.stop(!0)
     }
-    stop(rr) {
-      this.stopped = !0, this.post(rr)
+    stop(ff) {
+      this.stopped = !0, this.post(ff)
     }
   }
-  const Ar = globalThis.WorkerGlobalScope;
-  if (void 0 !== Ar && globalThis instanceof Ar) {
-    const rr = globalThis,
-      Wr = new Cr((function(Wr) {
-        let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        rr.postMessage(Wr, or)
+  const Qf = globalThis.WorkerGlobalScope;
+  if (void 0 !== Qf && globalThis instanceof Qf) {
+    const ff = globalThis,
+      tf = new Bf((function(tf) {
+        let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        ff.postMessage(tf, If)
       }));
-    rr.addEventListener("message", (rr => {
+    ff.addEventListener("message", (ff => {
       let {
-        data: or
-      } = rr;
-      Wr.take(or)
+        data: If
+      } = ff;
+      tf.take(If)
     }))
   }
 })();

@@ -1,259 +1,258 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  41191: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => gW
+  41145: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => Dt
     });
-    or(8652);
-    var mr = or(68),
-      xr = or(41195),
-      Vr = or(41502),
-      Zr = or(41614),
-      dr = or(41660),
-      Rr = or(41667),
-      gr = or(41782),
-      Xr = or(41790),
-      nr = or(41374),
-      Sr = or(41457),
-      Er = or(41794),
-      Br = or(41805),
-      Nr = or(41816);
+    If(8567);
+    var bf = If(77),
+      ef = If(41153),
+      Lf = If(41432),
+      nf = If(41552),
+      Ef = If(41605),
+      af = If(41610),
+      df = If(41721),
+      sf = If(41730),
+      Df = If(41332),
+      zf = If(41393),
+      uf = If(41739),
+      Xf = If(41748),
+      of = If(41766);
 
-    function Ur(rr) {
-      let Wr = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const or = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        mr = [],
-        xr = rr.width || rr.size || 1,
-        Vr = rr.height || rr.size || 1,
-        Zr = rr.depth || rr.size || 1,
-        dr = rr.wrap || !1;
-      let Rr = void 0 === rr.topBaseAt ? 1 : rr.topBaseAt,
-        gr = void 0 === rr.bottomBaseAt ? 0 : rr.bottomBaseAt;
-      Rr = (Rr + 4) % 4, gr = (gr + 4) % 4;
-      let Xr = [2, 0, 3, 1][Rr],
-        Er = [2, 0, 1, 3][gr],
-        Ur = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (dr) {
-        Wr = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Ur = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let rr = [
+    function Cf(ff) {
+      let tf = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const If = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        bf = [],
+        ef = ff.width || ff.size || 1,
+        Lf = ff.height || ff.size || 1,
+        nf = ff.depth || ff.size || 1,
+        Ef = ff.wrap || !1;
+      let af = void 0 === ff.topBaseAt ? 1 : ff.topBaseAt,
+        df = void 0 === ff.bottomBaseAt ? 0 : ff.bottomBaseAt;
+      af = (af + 4) % 4, df = (df + 4) % 4;
+      let sf = [2, 0, 3, 1][af],
+        uf = [2, 0, 1, 3][df],
+        Cf = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (Ef) {
+        tf = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Cf = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let ff = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          or = [
+          If = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const mr = [17, 18, 19, 16],
-          xr = [22, 23, 20, 21];
-        for (; Xr > 0;) rr.unshift(rr.pop()), mr.unshift(mr.pop()), Xr--;
-        for (; Er > 0;) or.unshift(or.pop()), xr.unshift(xr.pop()), Er--;
-        rr = rr.flat(), or = or.flat(), Ur = Ur.concat(rr).concat(or), Wr.push(mr[0], mr[2], mr[3], mr[0], mr[1], mr[2]), Wr.push(xr[0], xr[2], xr[3], xr[0], xr[1], xr[2])
+        const bf = [17, 18, 19, 16],
+          ef = [22, 23, 20, 21];
+        for (; sf > 0;) ff.unshift(ff.pop()), bf.unshift(bf.pop()), sf--;
+        for (; uf > 0;) If.unshift(If.pop()), ef.unshift(ef.pop()), uf--;
+        ff = ff.flat(), If = If.flat(), Cf = Cf.concat(ff).concat(If), tf.push(bf[0], bf[2], bf[3], bf[0], bf[1], bf[2]), tf.push(ef[0], ef[2], ef[3], ef[0], ef[1], ef[2])
       }
-      const zr = [xr / 2, Vr / 2, Zr / 2],
-        Dr = Ur.reduce(((rr, Wr, or) => rr.concat(Wr * zr[or % 3])), []),
-        pr = 0 === rr.sideOrientation ? 0 : rr.sideOrientation || Br.c.DEFAULTSIDE,
-        Kr = rr.faceUV || new Array(6),
-        Lr = rr.faceColors,
-        lr = [];
-      for (let Br = 0; Br < 6; Br++) void 0 === Kr[Br] && (Kr[Br] = new nr.l(0, 0, 1, 1)), Lr && void 0 === Lr[Br] && (Lr[Br] = new Sr.e(1, 1, 1, 1));
-      for (let nr = 0; nr < 6; nr++)
-        if (mr.push(Kr[nr].z, Nr.c ? 1 - Kr[nr].w : Kr[nr].w), mr.push(Kr[nr].x, Nr.c ? 1 - Kr[nr].w : Kr[nr].w), mr.push(Kr[nr].x, Nr.c ? 1 - Kr[nr].y : Kr[nr].y), mr.push(Kr[nr].z, Nr.c ? 1 - Kr[nr].y : Kr[nr].y), Lr)
-          for (let rr = 0; rr < 4; rr++) lr.push(Lr[nr].r, Lr[nr].g, Lr[nr].b, Lr[nr].a);
-      Br.c._ComputeSides(pr, Dr, Wr, or, mr, rr.frontUVs, rr.backUVs);
-      const Qr = new Br.c;
-      if (Qr.indices = Wr, Qr.positions = Dr, Qr.normals = or, Qr.uvs = mr, Lr) {
-        const rr = pr === Br.c.DOUBLESIDE ? lr.concat(lr) : lr;
-        Qr.colors = rr
+      const wf = [ef / 2, Lf / 2, nf / 2],
+        Uf = Cf.reduce(((ff, tf, If) => ff.concat(tf * wf[If % 3])), []),
+        Jf = 0 === ff.sideOrientation ? 0 : ff.sideOrientation || Xf.e.DEFAULTSIDE,
+        rf = ff.faceUV || new Array(6),
+        Tf = ff.faceColors,
+        Of = [];
+      for (let Xf = 0; Xf < 6; Xf++) void 0 === rf[Xf] && (rf[Xf] = new Df.p(0, 0, 1, 1)), Tf && void 0 === Tf[Xf] && (Tf[Xf] = new zf.f(1, 1, 1, 1));
+      for (let Df = 0; Df < 6; Df++)
+        if (bf.push(rf[Df].z, of.e ? 1 - rf[Df].w : rf[Df].w), bf.push(rf[Df].x, of.e ? 1 - rf[Df].w : rf[Df].w), bf.push(rf[Df].x, of.e ? 1 - rf[Df].y : rf[Df].y), bf.push(rf[Df].z, of.e ? 1 - rf[Df].y : rf[Df].y), Tf)
+          for (let ff = 0; ff < 4; ff++) Of.push(Tf[Df].r, Tf[Df].g, Tf[Df].b, Tf[Df].a);
+      Xf.e._ComputeSides(Jf, Uf, tf, If, bf, ff.frontUVs, ff.backUVs);
+      const kf = new Xf.e;
+      if (kf.indices = tf, kf.positions = Uf, kf.normals = If, kf.uvs = bf, Tf) {
+        const ff = Jf === Xf.e.DOUBLESIDE ? Of.concat(Of) : Of;
+        kf.colors = ff
       }
-      return Qr
+      return kf
     }
 
-    function zr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const mr = new Er.e(rr, or);
-      Wr.sideOrientation = Er.e._GetDefaultSideOrientation(Wr.sideOrientation), mr._originalBuilderSideOrientation = Wr.sideOrientation;
-      return Ur(Wr).applyToMesh(mr, Wr.updatable), mr
+    function wf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const bf = new uf.d(ff, If);
+      tf.sideOrientation = uf.d._GetDefaultSideOrientation(tf.sideOrientation), bf._originalBuilderSideOrientation = tf.sideOrientation;
+      return Cf(tf).applyToMesh(bf, tf.updatable), bf
     }
-    let Dr = !1;
-    Dr || (Dr = !0, Br.c.CreateBox = Ur, Er.e.CreateBox = function(rr, Wr) {
-      return zr(rr, {
-        size: Wr,
+    let Uf = !1;
+    Uf || (Uf = !0, Xf.e.CreateBox = Cf, uf.d.CreateBox = function(ff, tf) {
+      return wf(ff, {
+        size: tf,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     });
-    var pr = or(41835),
-      Kr = or(41544),
-      Lr = or(41230);
+    var Jf = If(41777),
+      rf = If(41479),
+      Tf = If(41192);
 
-    function lr(rr) {
-      const Wr = [],
-        or = [],
-        mr = rr.lines,
-        xr = rr.colors,
-        Vr = [];
-      let Zr = 0;
-      for (let Rr = 0; Rr < mr.length; Rr++) {
-        const rr = mr[Rr];
-        for (let mr = 0; mr < rr.length; mr++) {
+    function Of(ff) {
+      const tf = [],
+        If = [],
+        bf = ff.lines,
+        ef = ff.colors,
+        Lf = [];
+      let nf = 0;
+      for (let af = 0; af < bf.length; af++) {
+        const ff = bf[af];
+        for (let bf = 0; bf < ff.length; bf++) {
           const {
-            x: dr,
-            y: gr,
-            z: Xr
-          } = rr[mr];
-          if (or.push(dr, gr, Xr), xr) {
-            const rr = xr[Rr],
+            x: Ef,
+            y: df,
+            z: sf
+          } = ff[bf];
+          if (If.push(Ef, df, sf), ef) {
+            const ff = ef[af],
               {
-                r: Wr,
-                g: or,
-                b: Zr,
-                a: dr
-              } = rr[mr];
-            Vr.push(Wr, or, Zr, dr)
+                r: tf,
+                g: If,
+                b: nf,
+                a: Ef
+              } = ff[bf];
+            Lf.push(tf, If, nf, Ef)
           }
-          mr > 0 && (Wr.push(Zr - 1), Wr.push(Zr)), Zr++
+          bf > 0 && (tf.push(nf - 1), tf.push(nf)), nf++
         }
       }
-      const dr = new Br.c;
-      return dr.indices = Wr, dr.positions = or, xr && (dr.colors = Vr), dr
+      const Ef = new Xf.e;
+      return Ef.indices = tf, Ef.positions = If, ef && (Ef.colors = Lf), Ef
     }
 
-    function Qr(rr) {
-      const Wr = rr.dashSize || 3,
-        or = rr.gapSize || 1,
-        mr = rr.dashNb || 200,
-        xr = rr.points,
-        Vr = [],
-        Zr = [],
-        dr = nr.j.Zero();
-      let Rr, gr, Xr, Sr = 0,
-        Er = 0;
-      for (Xr = 0; Xr < xr.length - 1; Xr++) xr[Xr + 1].subtractToRef(xr[Xr], dr), Sr += dr.length();
-      const Nr = Sr / mr,
-        Ur = Wr * Nr / (Wr + or);
-      for (Xr = 0; Xr < xr.length - 1; Xr++) {
-        xr[Xr + 1].subtractToRef(xr[Xr], dr), Rr = Math.floor(dr.length() / Nr), dr.normalize();
-        for (let rr = 0; rr < Rr; rr++) gr = Nr * rr, Vr.push(xr[Xr].x + gr * dr.x, xr[Xr].y + gr * dr.y, xr[Xr].z + gr * dr.z), Vr.push(xr[Xr].x + (gr + Ur) * dr.x, xr[Xr].y + (gr + Ur) * dr.y, xr[Xr].z + (gr + Ur) * dr.z), Zr.push(Er, Er + 1), Er += 2
+    function kf(ff) {
+      const tf = ff.dashSize || 3,
+        If = ff.gapSize || 1,
+        bf = ff.dashNb || 200,
+        ef = ff.points,
+        Lf = [],
+        nf = [],
+        Ef = Df.o.Zero();
+      let af, df, sf, zf = 0,
+        uf = 0;
+      for (sf = 0; sf < ef.length - 1; sf++) ef[sf + 1].subtractToRef(ef[sf], Ef), zf += Ef.length();
+      const of = zf / bf, Cf = tf * of / (tf + If);
+      for (sf = 0; sf < ef.length - 1; sf++) {
+        ef[sf + 1].subtractToRef(ef[sf], Ef), af = Math.floor(Ef.length() / of), Ef.normalize();
+        for (let ff = 0; ff < af; ff++) df = of * ff, Lf.push(ef[sf].x + df * Ef.x, ef[sf].y + df * Ef.y, ef[sf].z + df * Ef.z), Lf.push(ef[sf].x + (df + Cf) * Ef.x, ef[sf].y + (df + Cf) * Ef.y, ef[sf].z + (df + Cf) * Ef.z), nf.push(uf, uf + 1), uf += 2
       }
-      const zr = new Br.c;
-      return zr.positions = Vr, zr.indices = Zr, zr
+      const wf = new Xf.e;
+      return wf.positions = Lf, wf.indices = nf, wf
     }
 
-    function Fr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const mr = Wr.instance,
-        xr = Wr.lines,
-        Vr = Wr.colors;
-      if (mr) {
-        const rr = mr.getVerticesData(Kr.p.PositionKind);
-        let Wr, or;
-        Vr && (Wr = mr.getVerticesData(Kr.p.ColorKind));
-        let Zr = 0,
-          dr = 0;
-        for (let mr = 0; mr < xr.length; mr++) {
-          const Rr = xr[mr];
-          for (let xr = 0; xr < Rr.length; xr++) rr[Zr] = Rr[xr].x, rr[Zr + 1] = Rr[xr].y, rr[Zr + 2] = Rr[xr].z, Vr && Wr && (or = Vr[mr], Wr[dr] = or[xr].r, Wr[dr + 1] = or[xr].g, Wr[dr + 2] = or[xr].b, Wr[dr + 3] = or[xr].a, dr += 4), Zr += 3
+    function Kf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const bf = tf.instance,
+        ef = tf.lines,
+        Lf = tf.colors;
+      if (bf) {
+        const ff = bf.getVerticesData(rf.l.PositionKind);
+        let tf, If;
+        Lf && (tf = bf.getVerticesData(rf.l.ColorKind));
+        let nf = 0,
+          Ef = 0;
+        for (let bf = 0; bf < ef.length; bf++) {
+          const af = ef[bf];
+          for (let ef = 0; ef < af.length; ef++) ff[nf] = af[ef].x, ff[nf + 1] = af[ef].y, ff[nf + 2] = af[ef].z, Lf && tf && (If = Lf[bf], tf[Ef] = If[ef].r, tf[Ef + 1] = If[ef].g, tf[Ef + 2] = If[ef].b, tf[Ef + 3] = If[ef].a, Ef += 4), nf += 3
         }
-        return mr.updateVerticesData(Kr.p.PositionKind, rr, !1, !1), Vr && Wr && mr.updateVerticesData(Kr.p.ColorKind, Wr, !1, !1), mr.refreshBoundingInfo(), mr
+        return bf.updateVerticesData(rf.l.PositionKind, ff, !1, !1), Lf && tf && bf.updateVerticesData(rf.l.ColorKind, tf, !1, !1), bf.refreshBoundingInfo(), bf
       }
-      const Zr = !!Vr,
-        dr = new pr.e(rr, or, null, void 0, void 0, Zr, Wr.useVertexAlpha, Wr.material);
-      return lr(Wr).applyToMesh(dr, Wr.updatable), dr
+      const nf = !!Lf,
+        Ef = new Jf.e(ff, If, null, void 0, void 0, nf, tf.useVertexAlpha, tf.material);
+      return Of(tf).applyToMesh(Ef, tf.updatable), Ef
     }
 
-    function ar(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const mr = Wr.colors ? [Wr.colors] : null;
-      return Fr(rr, {
-        lines: [Wr.points],
-        updatable: Wr.updatable,
-        instance: Wr.instance,
-        colors: mr,
-        useVertexAlpha: Wr.useVertexAlpha,
-        material: Wr.material
-      }, or)
+    function lf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const bf = tf.colors ? [tf.colors] : null;
+      return Kf(ff, {
+        lines: [tf.points],
+        updatable: tf.updatable,
+        instance: tf.instance,
+        colors: bf,
+        useVertexAlpha: tf.useVertexAlpha,
+        material: tf.material
+      }, If)
     }
 
-    function Cr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const mr = Wr.points,
-        xr = Wr.instance,
-        Vr = Wr.gapSize || 1,
-        Zr = Wr.dashSize || 3;
-      if (xr) {
-        const rr = rr => {
-          const Wr = nr.j.Zero(),
-            or = rr.length / 6;
-          let Vr, Zr, dr, Rr, gr = 0,
-            Xr = 0;
-          for (dr = 0; dr < mr.length - 1; dr++) mr[dr + 1].subtractToRef(mr[dr], Wr), gr += Wr.length();
-          const Sr = gr / or,
-            Er = xr._creationDataStorage.dashSize,
-            Br = Er * Sr / (Er + xr._creationDataStorage.gapSize);
-          for (dr = 0; dr < mr.length - 1; dr++)
-            for (mr[dr + 1].subtractToRef(mr[dr], Wr), Vr = Math.floor(Wr.length() / Sr), Wr.normalize(), Rr = 0; Rr < Vr && Xr < rr.length;) Zr = Sr * Rr, rr[Xr] = mr[dr].x + Zr * Wr.x, rr[Xr + 1] = mr[dr].y + Zr * Wr.y, rr[Xr + 2] = mr[dr].z + Zr * Wr.z, rr[Xr + 3] = mr[dr].x + (Zr + Br) * Wr.x, rr[Xr + 4] = mr[dr].y + (Zr + Br) * Wr.y, rr[Xr + 5] = mr[dr].z + (Zr + Br) * Wr.z, Xr += 6, Rr++;
-          for (; Xr < rr.length;) rr[Xr] = mr[dr].x, rr[Xr + 1] = mr[dr].y, rr[Xr + 2] = mr[dr].z, Xr += 3
+    function Bf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const bf = tf.points,
+        ef = tf.instance,
+        Lf = tf.gapSize || 1,
+        nf = tf.dashSize || 3;
+      if (ef) {
+        const ff = ff => {
+          const tf = Df.o.Zero(),
+            If = ff.length / 6;
+          let Lf, nf, Ef, af, df = 0,
+            sf = 0;
+          for (Ef = 0; Ef < bf.length - 1; Ef++) bf[Ef + 1].subtractToRef(bf[Ef], tf), df += tf.length();
+          const zf = df / If,
+            uf = ef._creationDataStorage.dashSize,
+            Xf = uf * zf / (uf + ef._creationDataStorage.gapSize);
+          for (Ef = 0; Ef < bf.length - 1; Ef++)
+            for (bf[Ef + 1].subtractToRef(bf[Ef], tf), Lf = Math.floor(tf.length() / zf), tf.normalize(), af = 0; af < Lf && sf < ff.length;) nf = zf * af, ff[sf] = bf[Ef].x + nf * tf.x, ff[sf + 1] = bf[Ef].y + nf * tf.y, ff[sf + 2] = bf[Ef].z + nf * tf.z, ff[sf + 3] = bf[Ef].x + (nf + Xf) * tf.x, ff[sf + 4] = bf[Ef].y + (nf + Xf) * tf.y, ff[sf + 5] = bf[Ef].z + (nf + Xf) * tf.z, sf += 6, af++;
+          for (; sf < ff.length;) ff[sf] = bf[Ef].x, ff[sf + 1] = bf[Ef].y, ff[sf + 2] = bf[Ef].z, sf += 3
         };
-        return (Wr.dashNb || Wr.dashSize || Wr.gapSize || Wr.useVertexAlpha || Wr.material) && Lr.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), xr.updateMeshPositions(rr, !1), xr
+        return (tf.dashNb || tf.dashSize || tf.gapSize || tf.useVertexAlpha || tf.material) && Tf.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), ef.updateMeshPositions(ff, !1), ef
       }
-      const dr = new pr.e(rr, or, null, void 0, void 0, void 0, Wr.useVertexAlpha, Wr.material);
-      return Qr(Wr).applyToMesh(dr, Wr.updatable), dr._creationDataStorage = new Er.h, dr._creationDataStorage.dashSize = Zr, dr._creationDataStorage.gapSize = Vr, dr
+      const Ef = new Jf.e(ff, If, null, void 0, void 0, void 0, tf.useVertexAlpha, tf.material);
+      return kf(tf).applyToMesh(Ef, tf.updatable), Ef._creationDataStorage = new uf.k, Ef._creationDataStorage.dashSize = nf, Ef._creationDataStorage.gapSize = Lf, Ef
     }
-    let Ar = !1;
-    Ar || (Ar = !0, Br.c.CreateLineSystem = lr, Br.c.CreateDashedLines = Qr, Er.e.CreateLines = function(rr, Wr) {
-      return ar(rr, {
-        points: Wr,
+    let Qf = !1;
+    Qf || (Qf = !0, Xf.e.CreateLineSystem = Of, Xf.e.CreateDashedLines = kf, uf.d.CreateLines = function(ff, tf) {
+      return lf(ff, {
+        points: tf,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, Er.e.CreateDashedLines = function(rr, Wr, or, mr, xr) {
-      return Cr(rr, {
-        points: Wr,
-        dashSize: or,
-        gapSize: mr,
-        dashNb: xr,
+    }, uf.d.CreateDashedLines = function(ff, tf, If, bf, ef) {
+      return Bf(ff, {
+        points: tf,
+        dashSize: If,
+        gapSize: bf,
+        dashNb: ef,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     });
-    or(41844);
-    var fr = or(400),
-      wr = or(860),
-      Or = or(1329),
-      kr = or(20),
-      hr = or(5164),
-      cr = or(1733),
-      br = or(1644),
-      Gr = or(8650),
-      tr = or(8657),
-      er = or(41851),
-      Ir = or(40532),
-      vr = or(1425);
-    const Mr = 1.2,
-      Jr = .2,
-      qr = new Set(["Escape", "KeyG"]),
-      Hr = {
+    If(41785);
+    var Yf = If(429),
+      Af = If(876),
+      Sf = If(1379),
+      Vf = If(22),
+      jf = If(5132),
+      Rf = If(1768),
+      Pf = If(1686),
+      yf = If(8564),
+      mf = If(8569),
+      hf = If(41792),
+      vf = If(40541),
+      Nf = If(1474);
+    const Gf = 1.2,
+      Zf = .2,
+      xf = new Set(["Escape", "KeyG"]),
+      Mf = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      ur = "ArrowUp",
-      Tr = new Set([...Object.keys(Hr), ur, "ArrowDown"]),
-      Yr = 32,
-      sr = 1,
-      yr = 10,
-      ir = "F4",
-      Pr = "Period",
-      jr = Math.PI / 2 - .001,
-      rW = Math.PI / 6,
-      WW = Math.PI / 6,
-      oW = 1.08,
-      mW = [{
+      Wf = "ArrowUp",
+      qf = new Set([...Object.keys(Mf), Wf, "ArrowDown"]),
+      gf = 32,
+      pf = 1,
+      Ff = 10,
+      Hf = "F4",
+      ft = "Period",
+      tt = Math.PI / 2 - .001,
+      It = Math.PI / 6,
+      bt = Math.PI / 6,
+      et = 1.08,
+      Lt = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -266,387 +265,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      xW = 24,
-      VW = 7,
-      ZW = 4,
-      dW = .01,
-      RW = 4;
+      nt = 24,
+      Et = 7,
+      dt = 4,
+      ct = .01,
+      st = 4;
 
-    function gW(rr) {
+    function Dt(ff) {
       let {
-        heatmap: Wr,
-        scale: or,
-        fullyOpaqueFrom: nr,
-        bounds: Sr,
-        fitBounds: Er,
-        schematic: Br,
-        controls: Nr,
-        onStepTime: Ur,
-        onShowAllTime: Dr,
-        onTogglePlaying: pr,
-        getReadout: Kr = null
-      } = rr;
+        heatmap: tf,
+        scale: If,
+        fullyOpaqueFrom: Df,
+        bounds: zf,
+        fitBounds: uf,
+        schematic: Xf,
+        controls: of,
+        onStepTime: Cf,
+        onShowAllTime: Uf,
+        onTogglePlaying: Jf,
+        getReadout: rf = null
+      } = ff;
       const {
-        t: Lr
-      } = (0, Or.v)(), {
-        clientEscMenuOptions: lr
-      } = (0, kr.s)(["clientEscMenuOptions"]), Qr = (0, mr.useRef)(null), ar = (0, mr.useRef)(null), Cr = (0, mr.useRef)(null), Ar = (0, hr.d)(Qr), [sr, rW] = (0, mr.useState)(!1), [WW, oW] = (0, mr.useState)(!1), [mW, xW] = (0, mr.useState)(!0), VW = (0, mr.useRef)(!1), [ZW, RW] = (0, mr.useState)(!1), gW = WW || !mW && ZW, [KW, QW] = (0, mr.useState)(!1), [FW, aW] = (0, mr.useState)(!0), [CW, AW] = (0, mr.useState)(null), fW = Sr.min, [wW, OW] = (0, mr.useState)(fW);
-      wW[0] === fW[0] && wW[1] === fW[1] && wW[2] === fW[2] || (OW(fW), null !== CW && AW({
-        ...CW,
-        position: LW(CW.position, LW(wW, lW(fW, -1)))
+        t: Tf
+      } = (0, Sf.B)(), {
+        clientEscMenuOptions: Of
+      } = (0, Vf.m)(["clientEscMenuOptions"]), kf = (0, bf.useRef)(null), lf = (0, bf.useRef)(null), Bf = (0, bf.useRef)(null), Qf = (0, jf.b)(kf), [pf, It] = (0, bf.useState)(!1), [bt, et] = (0, bf.useState)(!1), [Lt, nt] = (0, bf.useState)(!0), Et = (0, bf.useRef)(!1), [dt, st] = (0, bf.useState)(!1), Dt = bt || !Lt && dt, [Ot, lt] = (0, bf.useState)(!1), [Bt, Qt] = (0, bf.useState)(!0), [Yt, At] = (0, bf.useState)(null), St = zf.min, [Vt, jt] = (0, bf.useState)(St);
+      Vt[0] === St[0] && Vt[1] === St[1] && Vt[2] === St[2] || (jt(St), null !== Yt && At({
+        ...Yt,
+        position: kt(Yt.position, kt(Vt, Kt(St, -1)))
       }));
-      const kW = (0, mr.useMemo)((() => function(rr) {
-          return [rr.max[0] - rr.min[0] + 1, rr.max[1] - rr.min[1] + 1, rr.max[2] - rr.min[2] + 1]
-        }(Sr)), [Sr]),
-        hW = (0, mr.useMemo)((() => function(rr, Wr) {
-          const or = [],
-            mr = [];
-          for (const [xr, Vr] of Object.entries(rr.frequencies)) {
-            const rr = Number(xr);
-            for (const [xr, Zr] of Object.entries(Vr)) {
-              const Vr = Number(xr);
-              for (const [xr, dr] of Object.entries(Zr)) dr <= 0 || (or.push(rr - Wr[0], Vr - Wr[1], Number(xr) - Wr[2]), mr.push(dr))
+      const Rt = (0, bf.useMemo)((() => function(ff) {
+          return [ff.max[0] - ff.min[0] + 1, ff.max[1] - ff.min[1] + 1, ff.max[2] - ff.min[2] + 1]
+        }(zf)), [zf]),
+        Pt = (0, bf.useMemo)((() => function(ff, tf) {
+          const If = [],
+            bf = [];
+          for (const [ef, Lf] of Object.entries(ff.frequencies)) {
+            const ff = Number(ef);
+            for (const [ef, nf] of Object.entries(Lf)) {
+              const Lf = Number(ef);
+              for (const [ef, Ef] of Object.entries(nf)) Ef <= 0 || (If.push(ff - tf[0], Lf - tf[1], Number(ef) - tf[2]), bf.push(Ef))
             }
           }
           return {
-            positions: Int32Array.from(or),
-            values: Float64Array.from(mr),
-            count: mr.length
+            positions: Int32Array.from(If),
+            values: Float64Array.from(bf),
+            count: bf.length
           }
-        }(Wr, fW)), [Wr, fW]),
-        cW = Mr * lr.cameraFOV / 100,
-        bW = Ar.height > 0 ? Ar.width / Ar.height : 1,
-        GW = (0, mr.useMemo)((() => function(rr, Wr) {
+        }(tf, St)), [tf, St]),
+        yt = Gf * Of.cameraFOV / 100,
+        mt = Qf.height > 0 ? Qf.width / Qf.height : 1,
+        ht = (0, bf.useMemo)((() => function(ff, tf) {
           return {
-            min: [rr.min[0] - Wr[0], rr.min[1] - Wr[1], rr.min[2] - Wr[2]],
-            max: [rr.max[0] - Wr[0] + 1, rr.max[1] - Wr[1] + 1, rr.max[2] - Wr[2] + 1]
+            min: [ff.min[0] - tf[0], ff.min[1] - tf[1], ff.min[2] - tf[2]],
+            max: [ff.max[0] - tf[0] + 1, ff.max[1] - tf[1] + 1, ff.max[2] - tf[2] + 1]
           }
-        }(Er, fW)), [Er, fW]),
-        tW = zW(GW, bW, cW),
-        eW = null !== CW && void 0 !== CW ? CW : tW,
-        IW = (0, mr.useRef)({
-          fittedView: tW,
-          fieldOfView: cW,
-          mouseSensitivity: lr.mouseSensitivity,
-          canLock: mW
+        }(uf, St)), [uf, St]),
+        vt = Jt(ht, mt, yt),
+        Nt = null !== Yt && void 0 !== Yt ? Yt : vt,
+        Gt = (0, bf.useRef)({
+          fittedView: vt,
+          fieldOfView: yt,
+          mouseSensitivity: Of.mouseSensitivity,
+          canLock: Lt
         });
-      IW.current = {
-        fittedView: tW,
-        fieldOfView: cW,
-        mouseSensitivity: lr.mouseSensitivity,
-        canLock: mW
+      Gt.current = {
+        fittedView: vt,
+        fieldOfView: yt,
+        mouseSensitivity: Of.mouseSensitivity,
+        canLock: Lt
       };
-      const vW = (0, mr.useMemo)((() => {
-          if (!gW) return null;
-          const rr = (rr, or, mr) => {
-              var xr, Vr, Zr;
-              return null !== (xr = null === (Vr = Wr.frequencies[rr + fW[0]]) || void 0 === Vr || null === (Zr = Vr[or + fW[1]]) || void 0 === Zr ? void 0 : Zr[mr + fW[2]]) && void 0 !== xr ? xr : 0
+      const Zt = (0, bf.useMemo)((() => {
+          if (!Dt) return null;
+          const ff = (ff, If, bf) => {
+              var ef, Lf, nf;
+              return null !== (ef = null === (Lf = tf.frequencies[ff + St[0]]) || void 0 === Lf || null === (nf = Lf[If + St[1]]) || void 0 === nf ? void 0 : nf[bf + St[2]]) && void 0 !== ef ? ef : 0
             },
-            mr = function(rr, Wr, or, mr) {
-              let xr = 0,
-                Vr = 1 / 0;
-              for (const nr of [0, 1, 2]) {
-                if (0 === Wr[nr]) {
-                  if (rr[nr] < 0 || rr[nr] > or[nr]) return null;
+            bf = function(ff, tf, If, bf) {
+              let ef = 0,
+                Lf = 1 / 0;
+              for (const Df of [0, 1, 2]) {
+                if (0 === tf[Df]) {
+                  if (ff[Df] < 0 || ff[Df] > If[Df]) return null;
                   continue
                 }
-                const mr = (0 - rr[nr]) / Wr[nr],
-                  Zr = (or[nr] - rr[nr]) / Wr[nr];
-                xr = Math.max(xr, Math.min(mr, Zr)), Vr = Math.min(Vr, Math.max(mr, Zr))
+                const bf = (0 - ff[Df]) / tf[Df],
+                  nf = (If[Df] - ff[Df]) / tf[Df];
+                ef = Math.max(ef, Math.min(bf, nf)), Lf = Math.min(Lf, Math.max(bf, nf))
               }
-              if (xr > Vr) return null;
-              const Zr = [0, 1, 2].map((mr => Math.min(or[mr] - 1, Math.max(0, Math.floor(rr[mr] + Wr[mr] * xr))))),
-                dr = [0, 1, 2].map((rr => Math.sign(Wr[rr]))),
-                Rr = [0, 1, 2].map((or => {
-                  if (0 === dr[or]) return 1 / 0;
-                  return ((dr[or] > 0 ? Zr[or] + 1 : Zr[or]) - rr[or]) / Wr[or]
+              if (ef > Lf) return null;
+              const nf = [0, 1, 2].map((bf => Math.min(If[bf] - 1, Math.max(0, Math.floor(ff[bf] + tf[bf] * ef))))),
+                Ef = [0, 1, 2].map((ff => Math.sign(tf[ff]))),
+                af = [0, 1, 2].map((If => {
+                  if (0 === Ef[If]) return 1 / 0;
+                  return ((Ef[If] > 0 ? nf[If] + 1 : nf[If]) - ff[If]) / tf[If]
                 })),
-                gr = [0, 1, 2].map((rr => 0 === dr[rr] ? 1 / 0 : Math.abs(1 / Wr[rr])));
-              let Xr = null;
+                df = [0, 1, 2].map((ff => 0 === Ef[ff] ? 1 / 0 : Math.abs(1 / tf[ff])));
+              let sf = null;
               for (;;) {
-                const rr = mr(Zr[0], Zr[1], Zr[2]);
-                if (rr >= 1) return Zr;
-                rr > 0 && (Xr = [Zr[0], Zr[1], Zr[2]]);
-                const Wr = Rr[0] < Rr[1] ? Rr[0] < Rr[2] ? 0 : 2 : Rr[1] < Rr[2] ? 1 : 2;
-                if (Rr[Wr] > Vr) return Xr;
-                if (Zr[Wr] += dr[Wr], Rr[Wr] += gr[Wr], Zr[Wr] < 0 || Zr[Wr] >= or[Wr]) return Xr
+                const ff = bf(nf[0], nf[1], nf[2]);
+                if (ff >= 1) return nf;
+                ff > 0 && (sf = [nf[0], nf[1], nf[2]]);
+                const tf = af[0] < af[1] ? af[0] < af[2] ? 0 : 2 : af[1] < af[2] ? 1 : 2;
+                if (af[tf] > Lf) return sf;
+                if (nf[tf] += Ef[tf], af[tf] += df[tf], nf[tf] < 0 || nf[tf] >= If[tf]) return sf
               }
-            }(eW.position, NW(eW), kW, ((Wr, mr, xr) => (0, Gr.w)(rr(Wr, mr, xr), or, nr)));
-          return null === mr ? null : {
-            x: mr[0] + fW[0],
-            y: mr[1] + fW[1],
-            z: mr[2] + fW[2],
-            value: rr(mr[0], mr[1], mr[2])
+            }(Nt.position, wt(Nt), Rt, ((tf, bf, ef) => (0, yf.A)(ff(tf, bf, ef), If, Df)));
+          return null === bf ? null : {
+            x: bf[0] + St[0],
+            y: bf[1] + St[1],
+            z: bf[2] + St[2],
+            value: ff(bf[0], bf[1], bf[2])
           }
-        }), [gW, Wr, fW, eW, kW, or, nr]),
+        }), [Dt, tf, St, Nt, Rt, If, Df]),
         {
-          keyHandlers: MW
-        } = (0, tr.g)({
-          isEnabled: gW,
-          claimedKeyCodes: Tr,
-          hB: rr => {
-            AW((Wr => function(rr, Wr) {
-              const or = [Math.sin(rr.heading), 0, Math.cos(rr.heading)],
-                mr = LW(LW(lW(or, Wr.forward), lW(UW(rr.heading), Wr.right)), [0, Wr.up, 0]);
+          keyHandlers: xt
+        } = (0, mf.h)({
+          isEnabled: Dt,
+          claimedKeyCodes: qf,
+          Yu: ff => {
+            At((tf => function(ff, tf) {
+              const If = [Math.sin(ff.heading), 0, Math.cos(ff.heading)],
+                bf = kt(kt(Kt(If, tf.forward), Kt(Ut(ff.heading), tf.right)), [0, tf.up, 0]);
               return {
-                ...rr,
-                position: LW(rr.position, mr)
+                ...ff,
+                position: kt(ff.position, bf)
               }
-            }(null !== Wr && void 0 !== Wr ? Wr : IW.current.fittedView, rr)))
+            }(null !== tf && void 0 !== tf ? tf : Gt.current.fittedView, ff)))
           },
-          onZoomChange: QW
+          onZoomChange: lt
         });
-      (0, mr.useEffect)((() => {
-        const rr = ar.current;
-        if (!rr) return;
-        let Wr;
+      (0, bf.useEffect)((() => {
+        const ff = lf.current;
+        if (!ff) return;
+        let tf;
         try {
-          Wr = function(rr, Wr) {
-            const or = new xr.e(rr, !0, {
+          tf = function(ff, tf) {
+            const If = new ef.d(ff, !0, {
                 stencil: !1
               }, !0),
-              mr = new Vr.e(or),
-              [nr, Sr, Er] = Gr.Q;
-            mr.clearColor = new gr.f(nr / 255, Sr / 255, Er / 255, 1);
-            const Br = new Zr.c("Heatmap3DCamera", Xr.l.Zero(), mr);
-            Br.fov = Wr, Br.minZ = .05;
-            const Nr = new dr.c("Heatmap3DLight", new Xr.l(.4, 1, -.6), mr);
-            Nr.diffuse = gr.d.White(), Nr.groundColor = gr.d.Black(), Nr.specular = gr.d.Black();
-            const Ur = new Rr.c("Heatmap3DCellMaterial", mr);
-            Ur.diffuseColor = new gr.d(.4, .4, .4), Ur.emissiveColor = new gr.d(.62, .62, .62), Ur.specularColor = gr.d.Black();
-            const Dr = zr("Heatmap3DCells", {
+              bf = new Lf.d(If),
+              [Df, zf, uf] = yf.S;
+            bf.clearColor = new df.g(Df / 255, zf / 255, uf / 255, 1);
+            const Xf = new nf.b("Heatmap3DCamera", sf.n.Zero(), bf);
+            Xf.fov = tf, Xf.minZ = .05;
+            const of = new Ef.c("Heatmap3DLight", new sf.n(.4, 1, -.6), bf);
+            of.diffuse = df.e.White(), of.groundColor = df.e.Black(), of.specular = df.e.Black();
+            const Cf = new af.b("Heatmap3DCellMaterial", bf);
+            Cf.diffuseColor = new df.e(.4, .4, .4), Cf.emissiveColor = new df.e(.62, .62, .62), Cf.specularColor = df.e.Black();
+            const Uf = wf("Heatmap3DCells", {
               size: 1
-            }, mr);
-            Dr.material = Ur, Dr.nH = !1, Dr.UH = !0, Dr.isVisible = !1;
-            const pr = zr("Heatmap3DTranslucentCells", {
+            }, bf);
+            Uf.material = Cf, Uf.Uy = !1, Uf.Qy = !0, Uf.isVisible = !1;
+            const Jf = wf("Heatmap3DTranslucentCells", {
               size: 1
-            }, mr);
-            pr.material = Ur, pr.hasVertexAlpha = !0, pr.nH = !1, pr.UH = !0, pr.isVisible = !1;
-            const Kr = new Rr.c("Heatmap3DSchematicMaterial", mr);
-            Kr.diffuseColor = new gr.d(.6, .6, .6), Kr.emissiveColor = new gr.d(.4, .4, .4), Kr.specularColor = gr.d.Black();
-            const Lr = zr("Heatmap3DSchematicBlocks", {
+            }, bf);
+            Jf.material = Cf, Jf.hasVertexAlpha = !0, Jf.Uy = !1, Jf.Qy = !0, Jf.isVisible = !1;
+            const rf = new af.b("Heatmap3DSchematicMaterial", bf);
+            rf.diffuseColor = new df.e(.6, .6, .6), rf.emissiveColor = new df.e(.4, .4, .4), rf.specularColor = df.e.Black();
+            const Tf = wf("Heatmap3DSchematicBlocks", {
               size: 1
-            }, mr);
-            Lr.material = Kr, Lr.nH = !1, Lr.UH = !0, Lr.isVisible = !1;
-            const lr = Fr("Heatmap3DTarget", {
-              lines: BW([-.52, -.52, -.52], [.52, .52, .52])
-            }, mr);
-            return lr.color = new gr.d(.06, .14, .23), lr.renderingGroupId = 1, lr.nH = !1, lr.isVisible = !1, {
-              engine: or,
-              xx: mr,
-              camera: Br,
-              cells: Dr,
-              translucentCells: pr,
+            }, bf);
+            Tf.material = rf, Tf.Uy = !1, Tf.Qy = !0, Tf.isVisible = !1;
+            const Of = Kf("Heatmap3DTarget", {
+              lines: Ct([-.52, -.52, -.52], [.52, .52, .52])
+            }, bf);
+            return Of.color = new df.e(.06, .14, .23), Of.renderingGroupId = 1, Of.Uy = !1, Of.isVisible = !1, {
+              engine: If,
+              ED: bf,
+              camera: Xf,
+              cells: Uf,
+              translucentCells: Jf,
               translucent: {
-                KE: new Float32Array(0),
+                Tz: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: Lr,
-              targetOutline: lr,
+              schematicBlocks: Tf,
+              targetOutline: Of,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: Wr,
+              targetFieldOfView: tf,
               needsRender: !0
             }
-          }(rr, IW.current.fieldOfView)
-        } catch (or) {
-          return console.error("Failed to start the 3D heatmap", or), void rW(!0)
+          }(ff, Gt.current.fieldOfView)
+        } catch (If) {
+          return console.error("Failed to start the 3D heatmap", If), void It(!0)
         }
-        return Cr.current = Wr, Wr.engine.runRenderLoop((() => {
-          const rr = Wr.camera;
-          rr.fov !== Wr.targetFieldOfView && (rr.fov += (Wr.targetFieldOfView - rr.fov) * (rr.fov > Wr.targetFieldOfView ? .3 : .2), Math.abs(Wr.targetFieldOfView - rr.fov) < 5e-4 && (rr.fov = Wr.targetFieldOfView), Wr.needsRender = !0), Wr.needsRender && (Wr.xx.render(), Wr.needsRender = !Wr.xx.isReady() || !Wr.engine.areAllEffectsReady())
+        return Bf.current = tf, tf.engine.runRenderLoop((() => {
+          const ff = tf.camera;
+          ff.fov !== tf.targetFieldOfView && (ff.fov += (tf.targetFieldOfView - ff.fov) * (ff.fov > tf.targetFieldOfView ? .3 : .2), Math.abs(tf.targetFieldOfView - ff.fov) < 5e-4 && (ff.fov = tf.targetFieldOfView), tf.needsRender = !0), tf.needsRender && (tf.ED.render(), tf.needsRender = !tf.ED.isReady() || !tf.engine.areAllEffectsReady())
         })), () => {
-          Cr.current = null, Wr.engine.dispose()
+          Bf.current = null, tf.engine.dispose()
         }
-      }), []), (0, mr.useEffect)((() => {
-        const rr = ar.current;
-        if (!rr) return;
-        const Wr = () => {
-            VW.current = !1, oW(document.pointerLockElement === rr)
+      }), []), (0, bf.useEffect)((() => {
+        const ff = lf.current;
+        if (!ff) return;
+        const tf = () => {
+            Et.current = !1, et(document.pointerLockElement === ff)
           },
-          or = () => {
-            VW.current && (VW.current = !1, xW(!1))
+          If = () => {
+            Et.current && (Et.current = !1, nt(!1))
           },
-          mr = Wr => {
-            const or = !IW.current.canLock && document.activeElement === rr && 0 !== (1 & Wr.buttons);
-            if (document.pointerLockElement !== rr && !or) return;
-            const mr = IW.current.mouseSensitivity * Ir.h;
-            AW((rr => function(rr, Wr, or) {
-              const mr = 2 * Math.PI;
+          bf = tf => {
+            const If = !Gt.current.canLock && document.activeElement === ff && 0 !== (1 & tf.buttons);
+            if (document.pointerLockElement !== ff && !If) return;
+            const bf = Gt.current.mouseSensitivity * vf.f;
+            At((ff => function(ff, tf, If) {
+              const bf = 2 * Math.PI;
               return {
-                ...rr,
-                heading: ((rr.heading + Wr) % mr + mr) % mr,
-                pitch: Math.max(-jr, Math.min(jr, rr.pitch + or))
+                ...ff,
+                heading: ((ff.heading + tf) % bf + bf) % bf,
+                pitch: Math.max(-tt, Math.min(tt, ff.pitch + If))
               }
-            }(null !== rr && void 0 !== rr ? rr : IW.current.fittedView, Wr.movementX * mr, Wr.movementY * mr)))
+            }(null !== ff && void 0 !== ff ? ff : Gt.current.fittedView, tf.movementX * bf, tf.movementY * bf)))
           };
-        return document.addEventListener("pointerlockchange", Wr), document.addEventListener("pointerlockerror", or), document.addEventListener("pointermove", mr), () => {
-          document.removeEventListener("pointerlockchange", Wr), document.removeEventListener("pointerlockerror", or), document.removeEventListener("pointermove", mr), document.pointerLockElement === rr && (0, er.c)()
+        return document.addEventListener("pointerlockchange", tf), document.addEventListener("pointerlockerror", If), document.addEventListener("pointermove", bf), () => {
+          document.removeEventListener("pointerlockchange", tf), document.removeEventListener("pointerlockerror", If), document.removeEventListener("pointermove", bf), document.pointerLockElement === ff && (0, hf.c)()
         }
-      }), []), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && 0 !== Ar.width && 0 !== Ar.height && (rr.engine.resize(), rr.needsRender = !0)
-      }), [Ar.width, Ar.height]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && (rr.targetFieldOfView = cW * (KW ? Jr : 1))
-      }), [cW, KW]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && function(rr, Wr, or, mr) {
-          const xr = [],
-            Vr = [],
-            Zr = [],
-            dr = [];
-          for (let Rr = 0; Rr < Wr.count; Rr++) {
-            const rr = Wr.values[Rr],
-              gr = (0, Gr.w)(rr, or, mr);
-            if (gr <= 0) continue;
-            const [Xr, nr, Sr] = (0, Gr.q)((0, Gr.K)(rr, or)), Er = gr >= 1;
-            (Er ? xr : Zr).push(Wr.positions[3 * Rr] + .5, Wr.positions[3 * Rr + 1] + .5, Wr.positions[3 * Rr + 2] + .5), (Er ? Vr : dr).push(Xr / 255, nr / 255, Sr / 255, gr)
+      }), []), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && 0 !== Qf.width && 0 !== Qf.height && (ff.engine.resize(), ff.needsRender = !0)
+      }), [Qf.width, Qf.height]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && (ff.targetFieldOfView = yt * (Ot ? Zf : 1))
+      }), [yt, Ot]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && function(ff, tf, If, bf) {
+          const ef = [],
+            Lf = [],
+            nf = [],
+            Ef = [];
+          for (let af = 0; af < tf.count; af++) {
+            const ff = tf.values[af],
+              df = (0, yf.A)(ff, If, bf);
+            if (df <= 0) continue;
+            const [sf, Df, zf] = (0, yf.s)((0, yf.O)(ff, If)), uf = df >= 1;
+            (uf ? ef : nf).push(tf.positions[3 * af] + .5, tf.positions[3 * af + 1] + .5, tf.positions[3 * af + 2] + .5), (uf ? Lf : Ef).push(sf / 255, Df / 255, zf / 255, df)
           }
-          SW(rr.cells, Float32Array.from(xr), Float32Array.from(Vr), Vr.length / 4), rr.translucent = {
-            KE: Float32Array.from(Zr),
-            colours: Float32Array.from(dr),
-            count: dr.length / 4
-          }, rr.translucentSortedFrom = null, EW(rr), rr.needsRender = !0
-        }(rr, hW, or, nr)
-      }), [hW, or, nr]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && function(rr, Wr) {
-          rr.chunkGridOrigin = Wr, rr.chunkGridCentre = null, nW(rr)
-        }(rr, Sr.min)
-      }), [Sr]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && function(rr, Wr, or) {
-          const mr = [],
-            xr = [];
-          if (null !== Wr) {
+          Xt(ff.cells, Float32Array.from(ef), Float32Array.from(Lf), Lf.length / 4), ff.translucent = {
+            Tz: Float32Array.from(nf),
+            colours: Float32Array.from(Ef),
+            count: Ef.length / 4
+          }, ff.translucentSortedFrom = null, ot(ff), ff.needsRender = !0
+        }(ff, Pt, If, Df)
+      }), [Pt, If, Df]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && function(ff, tf) {
+          ff.chunkGridOrigin = tf, ff.chunkGridCentre = null, ut(ff)
+        }(ff, zf.min)
+      }), [zf]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && function(ff, tf, If) {
+          const bf = [],
+            ef = [];
+          if (null !== tf) {
             const {
-              positions: rr,
-              colours: Vr,
-              count: Zr
-            } = Wr.surface;
-            for (let Wr = 0; Wr < Zr; Wr++) {
-              const Zr = [rr[3 * Wr], rr[3 * Wr + 1], rr[3 * Wr + 2]];
-              [0, 1, 2].every((rr => Zr[rr] >= or.min[rr] - Yr && Zr[rr] <= or.max[rr] + Yr)) && (mr.push(Zr[0] - or.min[0] + .5, Zr[1] - or.min[1] + .5, Zr[2] - or.min[2] + .5), xr.push(Vr[3 * Wr] / 255, Vr[3 * Wr + 1] / 255, Vr[3 * Wr + 2] / 255, 1))
+              positions: ff,
+              colours: Lf,
+              count: nf
+            } = tf.surface;
+            for (let tf = 0; tf < nf; tf++) {
+              const nf = [ff[3 * tf], ff[3 * tf + 1], ff[3 * tf + 2]];
+              [0, 1, 2].every((ff => nf[ff] >= If.min[ff] - gf && nf[ff] <= If.max[ff] + gf)) && (bf.push(nf[0] - If.min[0] + .5, nf[1] - If.min[1] + .5, nf[2] - If.min[2] + .5), ef.push(Lf[3 * tf] / 255, Lf[3 * tf + 1] / 255, Lf[3 * tf + 2] / 255, 1))
             }
           }
-          SW(rr.schematicBlocks, Float32Array.from(mr), Float32Array.from(xr), xr.length / 4), rr.needsRender = !0
-        }(rr, Br, Sr)
-      }), [Br, Sr]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && null !== rr.chunkGrid && (rr.chunkGrid.isVisible = FW, rr.needsRender = !0)
-      }), [FW, Sr]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && function(rr, Wr, or) {
+          Xt(ff.schematicBlocks, Float32Array.from(bf), Float32Array.from(ef), ef.length / 4), ff.needsRender = !0
+        }(ff, Xf, zf)
+      }), [Xf, zf]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && null !== ff.chunkGrid && (ff.chunkGrid.isVisible = Bt, ff.needsRender = !0)
+      }), [Bt, zf]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && function(ff, tf, If) {
           const {
-            camera: mr
-          } = rr;
-          mr.position.set(Wr.position[0], Wr.position[1], Wr.position[2]), mr.rotation.set(Wr.pitch, Wr.heading, 0);
-          const xr = (yr + 1) * wr.c.Gn * Math.sqrt(3);
-          mr.maxZ = Math.max(xr, Math.hypot(...LW(Wr.position, lW(pW({
+            camera: bf
+          } = ff;
+          bf.position.set(tf.position[0], tf.position[1], tf.position[2]), bf.rotation.set(tf.pitch, tf.heading, 0);
+          const ef = (Ff + 1) * Af.d.Gs * Math.sqrt(3);
+          bf.maxZ = Math.max(ef, Math.hypot(...kt(tf.position, Kt(Tt({
             min: [0, 0, 0],
-            max: or
-          }), -1))) + 2 * Math.hypot(...or)), nW(rr), EW(rr), rr.needsRender = !0
-        }(rr, eW, kW)
-      }), [eW, kW]), (0, mr.useEffect)((() => {
-        const rr = Cr.current;
-        null !== rr && (rr.targetOutline.isVisible = null !== vW, null !== vW && rr.targetOutline.position.set(vW.x - fW[0] + .5, vW.y - fW[1] + .5, vW.z - fW[2] + .5), rr.needsRender = !0)
-      }), [vW, fW]);
-      return (0, vr.jsxs)("div", {
+            max: If
+          }), -1))) + 2 * Math.hypot(...If)), ut(ff), ot(ff), ff.needsRender = !0
+        }(ff, Nt, Rt)
+      }), [Nt, Rt]), (0, bf.useEffect)((() => {
+        const ff = Bf.current;
+        null !== ff && (ff.targetOutline.isVisible = null !== Zt, null !== Zt && ff.targetOutline.position.set(Zt.x - St[0] + .5, Zt.y - St[1] + .5, Zt.z - St[2] + .5), ff.needsRender = !0)
+      }), [Zt, St]);
+      return (0, Nf.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: Qr,
-        children: [(0, vr.jsx)("canvas", {
+        ref: kf,
+        children: [(0, Nf.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: ar,
+          ref: lf,
           style: {
-            width: `${Ar.width}px`,
-            height: `${Ar.height}px`
+            width: `${Qf.width}px`,
+            height: `${Qf.height}px`
           },
           tabIndex: 0,
-          "aria-label": Lr("3D heatmap"),
+          "aria-label": Tf("3D heatmap"),
           onClick: () => {
-            const rr = ar.current;
-            if (null === rr) return;
-            if (rr.focus({
+            const ff = lf.current;
+            if (null === ff) return;
+            if (ff.focus({
                 preventScroll: !0
-              }), WW || !mW) return;
-            const Wr = rr.requestPointerLock();
-            Wr instanceof Promise ? Wr.catch((rr => {
-              rr instanceof DOMException && ("WrongDocumentError" === rr.name || "NotSupportedError" === rr.name) && xW(!1)
-            })) : VW.current = !0
+              }), bt || !Lt) return;
+            const tf = ff.requestPointerLock();
+            tf instanceof Promise ? tf.catch((ff => {
+              ff instanceof DOMException && ("WrongDocumentError" === ff.name || "NotSupportedError" === ff.name) && nt(!1)
+            })) : Et.current = !0
           },
-          ...MW,
-          onKeyDown: rr => {
-            if (gW && qr.has(rr.code)) return rr.preventDefault(), void(() => {
-              const rr = ar.current;
-              null !== rr && document.pointerLockElement === rr ? (0, er.c)() : null === rr || void 0 === rr || rr.blur()
+          ...xt,
+          onKeyDown: ff => {
+            if (Dt && xf.has(ff.code)) return ff.preventDefault(), void(() => {
+              const ff = lf.current;
+              null !== ff && document.pointerLockElement === ff ? (0, hf.c)() : null === ff || void 0 === ff || ff.blur()
             })();
-            const Wr = Hr[rr.code];
-            return gW && void 0 !== Wr ? (rr.preventDefault(), void Ur(Wr)) : gW && (0, tr.c)("replayPlayPause", rr.code) && !(0, tr.c)("Zoom", rr.code) ? (rr.preventDefault(), void(rr.repeat || pr())) : gW && rr.code === ur ? (rr.preventDefault(), void Dr()) : gW && rr.code === Pr ? (rr.preventDefault(), void AW(null)) : gW && rr.code === ir ? (rr.preventDefault(), void aW((rr => !rr))) : void MW.onKeyDown(rr)
+            const tf = Mf[ff.code];
+            return Dt && void 0 !== tf ? (ff.preventDefault(), void Cf(tf)) : Dt && (0, mf.e)("replayPlayPause", ff.code) && !(0, mf.e)("Zoom", ff.code) ? (ff.preventDefault(), void(ff.repeat || Jf())) : Dt && ff.code === Wf ? (ff.preventDefault(), void Uf()) : Dt && ff.code === ft ? (ff.preventDefault(), void At(null)) : Dt && ff.code === Hf ? (ff.preventDefault(), void Qt((ff => !ff))) : void xt.onKeyDown(ff)
           },
           onFocus: () => {
-            RW(!0)
+            st(!0)
           },
           onBlur: () => {
-            RW(!1), MW.onBlur()
+            st(!1), xt.onBlur()
           }
-        }), sr && (0, vr.jsx)("div", {
+        }), pf && (0, Nf.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: Lr("3D view isn't available in this browser.")
-        }), gW && (0, vr.jsx)("div", {
+          children: Tf("3D view isn't available in this browser.")
+        }), Dt && (0, Nf.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, vr.jsx)("div", {
+        }), (0, Nf.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: eW.position.map(((rr, Wr) => (rr + fW[Wr]).toFixed(2))).join(" ")
-        }), FW && (0, vr.jsx)(XW, {
-          heading: eW.heading,
-          pitch: eW.pitch,
-          onViewFrom: rr => {
-            const Wr = lW(rr, -1),
-              or = 0 === Wr[1] ? {
-                heading: Math.atan2(Wr[0], Wr[2]),
+          children: Nt.position.map(((ff, tf) => (ff + St[tf]).toFixed(2))).join(" ")
+        }), Bt && (0, Nf.jsx)(zt, {
+          heading: Nt.heading,
+          pitch: Nt.pitch,
+          onViewFrom: ff => {
+            const tf = Kt(ff, -1),
+              If = 0 === tf[1] ? {
+                heading: Math.atan2(tf[0], tf[2]),
                 pitch: 0
               } : {
-                heading: eW.heading,
-                pitch: Wr[1] < 0 ? jr : -jr
+                heading: Nt.heading,
+                pitch: tf[1] < 0 ? tt : -tt
               };
-            AW(zW(GW, bW, cW, or))
+            At(Jt(ht, mt, yt, If))
           },
-          onTurn: (rr, Wr) => {
-            AW((or => function(rr, Wr, or, mr) {
-              return DW(rr, Wr, {
-                heading: rr.heading + or * dW,
-                pitch: Math.max(-jr, Math.min(jr, rr.pitch + mr * dW))
+          onTurn: (ff, tf) => {
+            At((If => function(ff, tf, If, bf) {
+              return rt(ff, tf, {
+                heading: ff.heading + If * ct,
+                pitch: Math.max(-tt, Math.min(tt, ff.pitch + bf * ct))
               })
-            }(null !== or && void 0 !== or ? or : IW.current.fittedView, pW(GW), rr, Wr)))
+            }(null !== If && void 0 !== If ? If : Gt.current.fittedView, Tt(ht), ff, tf)))
           },
           onFlip: () => {
-            AW((rr => function(rr, Wr) {
-              return DW(rr, Wr, {
-                heading: rr.heading + Math.PI,
-                pitch: -rr.pitch
+            At((ff => function(ff, tf) {
+              return rt(ff, tf, {
+                heading: ff.heading + Math.PI,
+                pitch: -ff.pitch
               })
-            }(null !== rr && void 0 !== rr ? rr : IW.current.fittedView, pW(GW))))
+            }(null !== ff && void 0 !== ff ? ff : Gt.current.fittedView, Tt(ht))))
           }
-        }), null !== vW && (0, vr.jsx)("div", {
+        }), null !== Zt && (0, Nf.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === Kr ? Lr("studio:heatmapBlockReadout", {
-            x: vW.x,
-            y: vW.y,
-            z: vW.z,
-            count: (0, fr.D)(vW.value)
-          }) : Kr(vW.x, vW.y, vW.z, vW.value)
-        }), (0, vr.jsxs)("div", {
+          children: null === rf ? Tf("studio:heatmapBlockReadout", {
+            x: Zt.x,
+            y: Zt.y,
+            z: Zt.z,
+            count: (0, Yf.D)(Zt.value)
+          }) : rf(Zt.x, Zt.y, Zt.z, Zt.value)
+        }), (0, Nf.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [Nr, (0, vr.jsx)(cr.cb, {
-            active: null === CW,
+          children: [of, (0, Nf.jsx)(Rf.db, {
+            active: null === Yt,
             onClick: () => {
-              AW(null)
+              At(null)
             },
-            children: (0, vr.jsx)(br.e, {
+            children: (0, Nf.jsx)(Pf.b, {
               name: "eye"
             })
           })]
@@ -654,330 +653,330 @@ export const modules = {
       })
     }
 
-    function XW(rr) {
+    function zt(ff) {
       let {
-        heading: Wr,
-        pitch: or,
-        onViewFrom: xr,
-        onTurn: Vr,
-        onFlip: Zr
-      } = rr;
+        heading: tf,
+        pitch: If,
+        onViewFrom: ef,
+        onTurn: Lf,
+        onFlip: nf
+      } = ff;
       const {
-        t: dr
-      } = (0, Or.v)(), Rr = (0, mr.useRef)(null), gr = NW({
-        heading: Wr,
-        pitch: or
-      }), Xr = UW(Wr), nr = FW(gr, Xr), Sr = xW + VW + 2, Er = mW.flatMap((rr => [1, -1].map((Wr => {
-        const or = lW(rr.direction, Wr);
+        t: Ef
+      } = (0, Sf.B)(), af = (0, bf.useRef)(null), df = wt({
+        heading: tf,
+        pitch: If
+      }), sf = Ut(tf), Df = Bt(df, sf), zf = nt + Et + 2, uf = Lt.flatMap((ff => [1, -1].map((tf => {
+        const If = Kt(ff.direction, tf);
         return {
-          ...rr,
-          sign: Wr,
-          direction: or,
-          endX: Sr + QW(or, Xr) * xW,
-          endY: Sr - QW(or, nr) * xW,
-          depth: QW(or, gr)
+          ...ff,
+          sign: tf,
+          direction: If,
+          endX: zf + lt(If, sf) * nt,
+          endY: zf - lt(If, Df) * nt,
+          depth: lt(If, df)
         }
-      })))).sort(((rr, Wr) => Wr.depth - rr.depth));
-      return (0, vr.jsxs)("svg", {
+      })))).sort(((ff, tf) => tf.depth - ff.depth));
+      return (0, Nf.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * Sr,
-        height: 2 * Sr,
+        width: 2 * zf,
+        height: 2 * zf,
         "aria-hidden": !0,
-        onPointerDown: rr => {
-          var Wr, or;
-          rr.currentTarget.setPointerCapture(rr.pointerId);
-          const mr = rr.target,
-            xr = mr.getAttribute("data-end");
-          Rr.current = {
-            pointerId: rr.pointerId,
-            x: rr.clientX,
-            y: rr.clientY,
+        onPointerDown: ff => {
+          var tf, If;
+          ff.currentTarget.setPointerCapture(ff.pointerId);
+          const bf = ff.target,
+            ef = bf.getAttribute("data-end");
+          af.current = {
+            pointerId: ff.pointerId,
+            x: ff.clientX,
+            y: ff.clientY,
             travel: 0,
-            side: null === xr ? null : null !== (Wr = null === (or = Er[Number(xr)]) || void 0 === or ? void 0 : or.direction) && void 0 !== Wr ? Wr : null,
-            isOnMiddle: mr.hasAttribute("data-middle")
+            side: null === ef ? null : null !== (tf = null === (If = uf[Number(ef)]) || void 0 === If ? void 0 : If.direction) && void 0 !== tf ? tf : null,
+            isOnMiddle: bf.hasAttribute("data-middle")
           }
         },
-        onPointerMove: rr => {
-          const Wr = Rr.current;
-          if (null === Wr || Wr.pointerId !== rr.pointerId) return;
-          const or = rr.clientX - Wr.x,
-            mr = rr.clientY - Wr.y;
-          Wr.x = rr.clientX, Wr.y = rr.clientY, Wr.travel += Math.abs(or) + Math.abs(mr), Wr.travel >= RW && Vr(or, mr)
+        onPointerMove: ff => {
+          const tf = af.current;
+          if (null === tf || tf.pointerId !== ff.pointerId) return;
+          const If = ff.clientX - tf.x,
+            bf = ff.clientY - tf.y;
+          tf.x = ff.clientX, tf.y = ff.clientY, tf.travel += Math.abs(If) + Math.abs(bf), tf.travel >= st && Lf(If, bf)
         },
-        onPointerUp: rr => {
-          const Wr = Rr.current;
-          Rr.current = null, null === Wr || Wr.pointerId !== rr.pointerId || Wr.travel >= RW || (null !== Wr.side ? xr(Wr.side) : Wr.isOnMiddle && Zr())
+        onPointerUp: ff => {
+          const tf = af.current;
+          af.current = null, null === tf || tf.pointerId !== ff.pointerId || tf.travel >= st || (null !== tf.side ? ef(tf.side) : tf.isOnMiddle && nf())
         },
         onPointerCancel: () => {
-          Rr.current = null
+          af.current = null
         },
-        children: [Er.map(((rr, Wr) => {
-          const or = rr.sign > 0;
-          return (0, vr.jsxs)("g", {
-            children: [(0, vr.jsx)("line", {
-              x1: Sr,
-              y1: Sr,
-              x2: rr.endX,
-              y2: rr.endY,
-              stroke: rr.colour,
-              strokeOpacity: or ? 1 : .5,
+        children: [uf.map(((ff, tf) => {
+          const If = ff.sign > 0;
+          return (0, Nf.jsxs)("g", {
+            children: [(0, Nf.jsx)("line", {
+              x1: zf,
+              y1: zf,
+              x2: ff.endX,
+              y2: ff.endY,
+              stroke: ff.colour,
+              strokeOpacity: If ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, vr.jsx)("circle", {
+            }), (0, Nf.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": Wr,
-              cx: rr.endX,
-              cy: rr.endY,
-              r: or ? VW : VW - 1,
-              fill: rr.colour,
-              fillOpacity: or ? 1 : .3,
-              stroke: rr.colour,
-              strokeWidth: or ? 0 : 1.5,
-              children: (0, vr.jsx)("title", {
-                children: `${dr("View from")} ${or?"+":"\u2212"}${rr.name}`
+              "data-end": tf,
+              cx: ff.endX,
+              cy: ff.endY,
+              r: If ? Et : Et - 1,
+              fill: ff.colour,
+              fillOpacity: If ? 1 : .3,
+              stroke: ff.colour,
+              strokeWidth: If ? 0 : 1.5,
+              children: (0, Nf.jsx)("title", {
+                children: `${Ef("View from")} ${If?"+":"\u2212"}${ff.name}`
               })
-            }), or && (0, vr.jsx)("text", {
+            }), If && (0, Nf.jsx)("text", {
               pointerEvents: "none",
-              x: rr.endX,
-              y: rr.endY,
+              x: ff.endX,
+              y: ff.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: rr.name
+              children: ff.name
             })]
-          }, `${or?"+":"-"}${rr.name}`)
-        })), (0, vr.jsx)("circle", {
+          }, `${If?"+":"-"}${ff.name}`)
+        })), (0, Nf.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: Sr,
-          cy: Sr,
-          r: ZW,
+          cx: zf,
+          cy: zf,
+          r: dt,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, vr.jsx)("title", {
-            children: dr("View from the opposite side")
+          children: (0, Nf.jsx)("title", {
+            children: Ef("View from the opposite side")
           })
         })]
       })
     }
 
-    function nW(rr) {
-      var Wr, or, mr;
+    function ut(ff) {
+      var tf, If, bf;
       const {
-        chunkGridOrigin: xr,
-        camera: Vr
-      } = rr;
-      if (null === xr) return;
-      const Zr = [Vr.position.x, Vr.position.y, Vr.position.z],
-        dr = [0, 2].map((rr => Math.floor((Zr[rr] + xr[rr]) / wr.c.Gn))),
-        Rr = rr.chunkGridCentre;
-      if (null !== Rr && Rr.every(((rr, Wr) => rr === dr[Wr]))) return;
-      const nr = null === (Wr = null === (or = rr.chunkGrid) || void 0 === or ? void 0 : or.isVisible) || void 0 === Wr || Wr;
-      null === (mr = rr.chunkGrid) || void 0 === mr || mr.dispose();
-      const [Sr, Er] = [0, 2].map(((rr, Wr) => {
-        const or = [];
-        for (let mr = dr[Wr] - yr; mr <= dr[Wr] + yr + 1; mr++) or.push(mr * wr.c.Gn - xr[rr]);
-        return or
-      })), Br = -xr[1], Nr = [];
-      for (const gr of Er) Nr.push([new Xr.l(Sr[0], Br, gr), new Xr.l(Sr[Sr.length - 1], Br, gr)]);
-      for (const gr of Sr) Nr.push([new Xr.l(gr, Br, Er[0]), new Xr.l(gr, Br, Er[Er.length - 1])]);
-      const Ur = Fr("Heatmap3DChunkGrid", {
-        lines: Nr
-      }, rr.xx);
-      Ur.color = new gr.d(.45, .6, .78), Ur.nH = !1, Ur.isVisible = nr, rr.chunkGrid = Ur, rr.chunkGridCentre = dr, rr.needsRender = !0
+        chunkGridOrigin: ef,
+        camera: Lf
+      } = ff;
+      if (null === ef) return;
+      const nf = [Lf.position.x, Lf.position.y, Lf.position.z],
+        Ef = [0, 2].map((ff => Math.floor((nf[ff] + ef[ff]) / Af.d.Gs))),
+        af = ff.chunkGridCentre;
+      if (null !== af && af.every(((ff, tf) => ff === Ef[tf]))) return;
+      const Df = null === (tf = null === (If = ff.chunkGrid) || void 0 === If ? void 0 : If.isVisible) || void 0 === tf || tf;
+      null === (bf = ff.chunkGrid) || void 0 === bf || bf.dispose();
+      const [zf, uf] = [0, 2].map(((ff, tf) => {
+        const If = [];
+        for (let bf = Ef[tf] - Ff; bf <= Ef[tf] + Ff + 1; bf++) If.push(bf * Af.d.Gs - ef[ff]);
+        return If
+      })), Xf = -ef[1], of = [];
+      for (const df of uf) of.push([new sf.n(zf[0], Xf, df), new sf.n(zf[zf.length - 1], Xf, df)]);
+      for (const df of zf) of.push([new sf.n(df, Xf, uf[0]), new sf.n(df, Xf, uf[uf.length - 1])]);
+      const Cf = Kf("Heatmap3DChunkGrid", {
+        lines: of
+      }, ff.ED);
+      Cf.color = new df.e(.45, .6, .78), Cf.Uy = !1, Cf.isVisible = Df, ff.chunkGrid = Cf, ff.chunkGridCentre = Ef, ff.needsRender = !0
     }
 
-    function SW(rr, Wr, or, mr) {
-      rr.DH("matrix", function(rr, Wr) {
-        const or = new Float32Array(16 * Wr);
-        for (let mr = 0; mr < Wr; mr++) {
-          const Wr = 16 * mr;
-          or[Wr] = 1, or[Wr + 5] = 1, or[Wr + 10] = 1, or[Wr + 12] = rr[3 * mr], or[Wr + 13] = rr[3 * mr + 1], or[Wr + 14] = rr[3 * mr + 2], or[Wr + 15] = 1
+    function Xt(ff, tf, If, bf) {
+      ff.Sy("matrix", function(ff, tf) {
+        const If = new Float32Array(16 * tf);
+        for (let bf = 0; bf < tf; bf++) {
+          const tf = 16 * bf;
+          If[tf] = 1, If[tf + 5] = 1, If[tf + 10] = 1, If[tf + 12] = ff[3 * bf], If[tf + 13] = ff[3 * bf + 1], If[tf + 14] = ff[3 * bf + 2], If[tf + 15] = 1
         }
-        return or
-      }(Wr, mr), 16, !0), rr.DH("color", or, 4, !0), rr.isVisible = mr > 0
+        return If
+      }(tf, bf), 16, !0), ff.Sy("color", If, 4, !0), ff.isVisible = bf > 0
     }
 
-    function EW(rr) {
+    function ot(ff) {
       const {
-        camera: Wr,
-        translucent: or
-      } = rr, mr = [Wr.position.x, Wr.position.y, Wr.position.z], xr = rr.translucentSortedFrom;
-      if (null !== xr && Math.hypot(mr[0] - xr[0], mr[1] - xr[1], mr[2] - xr[2]) < sr) return;
-      rr.translucentSortedFrom = mr;
-      const Vr = new Float64Array(or.count),
-        Zr = new Uint32Array(or.count);
-      for (let gr = 0; gr < or.count; gr++) {
-        const rr = or.KE[3 * gr] - mr[0],
-          Wr = or.KE[3 * gr + 1] - mr[1],
-          xr = or.KE[3 * gr + 2] - mr[2];
-        Vr[gr] = rr * rr + Wr * Wr + xr * xr, Zr[gr] = gr
+        camera: tf,
+        translucent: If
+      } = ff, bf = [tf.position.x, tf.position.y, tf.position.z], ef = ff.translucentSortedFrom;
+      if (null !== ef && Math.hypot(bf[0] - ef[0], bf[1] - ef[1], bf[2] - ef[2]) < pf) return;
+      ff.translucentSortedFrom = bf;
+      const Lf = new Float64Array(If.count),
+        nf = new Uint32Array(If.count);
+      for (let df = 0; df < If.count; df++) {
+        const ff = If.Tz[3 * df] - bf[0],
+          tf = If.Tz[3 * df + 1] - bf[1],
+          ef = If.Tz[3 * df + 2] - bf[2];
+        Lf[df] = ff * ff + tf * tf + ef * ef, nf[df] = df
       }
-      Zr.sort(((rr, Wr) => Vr[Wr] - Vr[rr]));
-      const dr = new Float32Array(3 * or.count),
-        Rr = new Float32Array(4 * or.count);
-      Zr.forEach(((rr, Wr) => {
-        dr.set(or.KE.subarray(3 * rr, 3 * rr + 3), 3 * Wr), Rr.set(or.colours.subarray(4 * rr, 4 * rr + 4), 4 * Wr)
-      })), SW(rr.translucentCells, dr, Rr, or.count), rr.needsRender = !0
+      nf.sort(((ff, tf) => Lf[tf] - Lf[ff]));
+      const Ef = new Float32Array(3 * If.count),
+        af = new Float32Array(4 * If.count);
+      nf.forEach(((ff, tf) => {
+        Ef.set(If.Tz.subarray(3 * ff, 3 * ff + 3), 3 * tf), af.set(If.colours.subarray(4 * ff, 4 * ff + 4), 4 * tf)
+      })), Xt(ff.translucentCells, Ef, af, If.count), ff.needsRender = !0
     }
 
-    function BW(rr, Wr) {
-      const or = (or, mr, xr) => new Xr.l(0 === or ? rr[0] : Wr[0], 0 === mr ? rr[1] : Wr[1], 0 === xr ? rr[2] : Wr[2]),
-        mr = [];
-      for (const xr of [0, 1])
-        for (const rr of [0, 1]) mr.push([or(0, xr, rr), or(1, xr, rr)], [or(xr, 0, rr), or(xr, 1, rr)], [or(xr, rr, 0), or(xr, rr, 1)]);
-      return mr
+    function Ct(ff, tf) {
+      const If = (If, bf, ef) => new sf.n(0 === If ? ff[0] : tf[0], 0 === bf ? ff[1] : tf[1], 0 === ef ? ff[2] : tf[2]),
+        bf = [];
+      for (const ef of [0, 1])
+        for (const ff of [0, 1]) bf.push([If(0, ef, ff), If(1, ef, ff)], [If(ef, 0, ff), If(ef, 1, ff)], [If(ef, ff, 0), If(ef, ff, 1)]);
+      return bf
     }
 
-    function NW(rr) {
-      return [Math.sin(rr.heading) * Math.cos(rr.pitch), -Math.sin(rr.pitch), Math.cos(rr.heading) * Math.cos(rr.pitch)]
+    function wt(ff) {
+      return [Math.sin(ff.heading) * Math.cos(ff.pitch), -Math.sin(ff.pitch), Math.cos(ff.heading) * Math.cos(ff.pitch)]
     }
 
-    function UW(rr) {
-      return [Math.cos(rr), 0, -Math.sin(rr)]
+    function Ut(ff) {
+      return [Math.cos(ff), 0, -Math.sin(ff)]
     }
 
-    function zW(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: rW,
-        pitch: WW
+    function Jt(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: It,
+        pitch: bt
       };
-      const xr = [rr.max[0] - rr.min[0], rr.max[1] - rr.min[1], rr.max[2] - rr.min[2]],
-        Vr = NW(mr),
-        Zr = UW(mr.heading),
-        dr = FW(Vr, Zr),
-        Rr = Math.tan(or / 2),
-        gr = Rr * Wr;
-      let Xr = 1;
-      for (const nr of [-xr[0] / 2, xr[0] / 2])
-        for (const rr of [-xr[1] / 2, xr[1] / 2])
-          for (const Wr of [-xr[2] / 2, xr[2] / 2]) {
-            const or = [nr, rr, Wr],
-              mr = QW(or, Vr);
-            Xr = Math.max(Xr, Math.abs(QW(or, Zr)) / gr - mr, Math.abs(QW(or, dr)) / Rr - mr)
+      const ef = [ff.max[0] - ff.min[0], ff.max[1] - ff.min[1], ff.max[2] - ff.min[2]],
+        Lf = wt(bf),
+        nf = Ut(bf.heading),
+        Ef = Bt(Lf, nf),
+        af = Math.tan(If / 2),
+        df = af * tf;
+      let sf = 1;
+      for (const Df of [-ef[0] / 2, ef[0] / 2])
+        for (const ff of [-ef[1] / 2, ef[1] / 2])
+          for (const tf of [-ef[2] / 2, ef[2] / 2]) {
+            const If = [Df, ff, tf],
+              bf = lt(If, Lf);
+            sf = Math.max(sf, Math.abs(lt(If, nf)) / df - bf, Math.abs(lt(If, Ef)) / af - bf)
           }
       return {
-        position: LW([rr.min[0] + xr[0] / 2, rr.min[1] + xr[1] / 2, rr.min[2] + xr[2] / 2], lW(Vr, -Xr * oW)),
-        heading: mr.heading,
-        pitch: mr.pitch
+        position: kt([ff.min[0] + ef[0] / 2, ff.min[1] + ef[1] / 2, ff.min[2] + ef[2] / 2], Kt(Lf, -sf * et)),
+        heading: bf.heading,
+        pitch: bf.pitch
       }
     }
 
-    function DW(rr, Wr, or) {
-      const mr = KW(rr),
-        xr = KW(or),
-        Vr = LW(rr.position, lW(Wr, -1)),
-        Zr = [0, 1, 2].reduce(((rr, Wr) => LW(rr, lW(xr[Wr], QW(Vr, mr[Wr])))), [0, 0, 0]);
+    function rt(ff, tf, If) {
+      const bf = Ot(ff),
+        ef = Ot(If),
+        Lf = kt(ff.position, Kt(tf, -1)),
+        nf = [0, 1, 2].reduce(((ff, tf) => kt(ff, Kt(ef[tf], lt(Lf, bf[tf])))), [0, 0, 0]);
       return {
-        position: LW(Wr, Zr),
-        heading: or.heading,
-        pitch: or.pitch
+        position: kt(tf, nf),
+        heading: If.heading,
+        pitch: If.pitch
       }
     }
 
-    function pW(rr) {
-      return lW(LW(rr.min, rr.max), .5)
+    function Tt(ff) {
+      return Kt(kt(ff.min, ff.max), .5)
     }
 
-    function KW(rr) {
-      const Wr = NW(rr),
-        or = UW(rr.heading);
-      return [Wr, or, FW(Wr, or)]
+    function Ot(ff) {
+      const tf = wt(ff),
+        If = Ut(ff.heading);
+      return [tf, If, Bt(tf, If)]
     }
 
-    function LW(rr, Wr) {
-      return [rr[0] + Wr[0], rr[1] + Wr[1], rr[2] + Wr[2]]
+    function kt(ff, tf) {
+      return [ff[0] + tf[0], ff[1] + tf[1], ff[2] + tf[2]]
     }
 
-    function lW(rr, Wr) {
-      return [rr[0] * Wr, rr[1] * Wr, rr[2] * Wr]
+    function Kt(ff, tf) {
+      return [ff[0] * tf, ff[1] * tf, ff[2] * tf]
     }
 
-    function QW(rr, Wr) {
-      return rr[0] * Wr[0] + rr[1] * Wr[1] + rr[2] * Wr[2]
+    function lt(ff, tf) {
+      return ff[0] * tf[0] + ff[1] * tf[1] + ff[2] * tf[2]
     }
 
-    function FW(rr, Wr) {
-      return [rr[1] * Wr[2] - rr[2] * Wr[1], rr[2] * Wr[0] - rr[0] * Wr[2], rr[0] * Wr[1] - rr[1] * Wr[0]]
-    }
-  },
-  40532: (rr, Wr, or) => {
-    or.d(Wr, {
-      B: () => Xr,
-      e: () => mr,
-      h: () => xr,
-      i: () => Sr,
-      k: () => nr,
-      l: () => dr,
-      p: () => Br,
-      t: () => Nr,
-      u: () => gr,
-      y: () => Rr
-    });
-    const mr = Math.PI / 2 - .001,
-      xr = .0066 * Math.PI / 180,
-      Vr = 2 * Math.PI,
-      Zr = 1e-9;
-
-    function dr(rr, Wr) {
-      Wr.heading = rr.heading, Wr.pitch = rr.pitch
-    }
-
-    function Rr(rr, Wr) {
-      const or = Wr - rr;
-      return or - Vr * Math.floor((or + Math.PI) / Vr)
-    }
-
-    function gr(rr) {
-      if (!Number.isFinite(rr)) return rr;
-      const Wr = rr - Vr * Math.floor(rr / Vr);
-      return Wr < Vr ? Wr : 0
-    }
-
-    function Xr(rr, Wr) {
-      return rr + Rr(rr, Wr)
-    }
-
-    function nr(rr) {
-      return Math.max(-mr, Math.min(mr, rr))
-    }
-
-    function Sr(rr, Wr, or) {
-      const mr = Math.cos(Wr);
-      return or[0] = mr * Math.sin(rr), or[1] = -Math.sin(Wr), or[2] = mr * Math.cos(rr), or
-    }
-
-    function Er(rr, Wr, or, mr) {
-      const xr = Math.sqrt(rr * rr + or * or);
-      return xr < Zr && Math.abs(Wr) < Zr || (xr >= Zr && (mr.heading = Math.atan2(rr, or)), mr.pitch = nr(Math.atan2(-Wr, xr) + 0)), mr
-    }
-
-    function Br(rr, Wr) {
-      return Er(rr[0], rr[1], rr[2], Wr)
-    }
-
-    function Nr(rr, Wr, or) {
-      return Er(Wr[0] - rr[0], Wr[1] - rr[1], Wr[2] - rr[2], or)
+    function Bt(ff, tf) {
+      return [ff[1] * tf[2] - ff[2] * tf[1], ff[2] * tf[0] - ff[0] * tf[2], ff[0] * tf[1] - ff[1] * tf[0]]
     }
   },
-  41851: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr
+  40541: (ff, tf, If) => {
+    If.d(tf, {
+      B: () => sf,
+      c: () => bf,
+      f: () => ef,
+      g: () => zf,
+      k: () => Df,
+      m: () => Ef,
+      p: () => Xf,
+      s: () => of,
+      u: () => df,
+      y: () => af
     });
-    var mr = or(3903),
-      xr = or(3911);
+    const bf = Math.PI / 2 - .001,
+      ef = .0066 * Math.PI / 180,
+      Lf = 2 * Math.PI,
+      nf = 1e-9;
 
-    function Vr() {
+    function Ef(ff, tf) {
+      tf.heading = ff.heading, tf.pitch = ff.pitch
+    }
+
+    function af(ff, tf) {
+      const If = tf - ff;
+      return If - Lf * Math.floor((If + Math.PI) / Lf)
+    }
+
+    function df(ff) {
+      if (!Number.isFinite(ff)) return ff;
+      const tf = ff - Lf * Math.floor(ff / Lf);
+      return tf < Lf ? tf : 0
+    }
+
+    function sf(ff, tf) {
+      return ff + af(ff, tf)
+    }
+
+    function Df(ff) {
+      return Math.max(-bf, Math.min(bf, ff))
+    }
+
+    function zf(ff, tf, If) {
+      const bf = Math.cos(tf);
+      return If[0] = bf * Math.sin(ff), If[1] = -Math.sin(tf), If[2] = bf * Math.cos(ff), If
+    }
+
+    function uf(ff, tf, If, bf) {
+      const ef = Math.sqrt(ff * ff + If * If);
+      return ef < nf && Math.abs(tf) < nf || (ef >= nf && (bf.heading = Math.atan2(ff, If)), bf.pitch = Df(Math.atan2(-tf, ef) + 0)), bf
+    }
+
+    function Xf(ff, tf) {
+      return uf(ff[0], ff[1], ff[2], tf)
+    }
+
+    function of(ff, tf, If) {
+      return uf(tf[0] - ff[0], tf[1] - ff[1], tf[2] - ff[2], If)
+    }
+  },
+  41792: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => nf
+    });
+    var bf = If(3924),
+      ef = If(3927);
+
+    function Lf() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function Zr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Vr;
-      (0, xr.v)(mr.h.PointerLock, mr.l.Releasing, 0, 0, 0), rr()
+    function nf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Lf;
+      (0, ef.t)(bf.l.PointerLock, bf.m.Releasing, 0, 0, 0), ff()
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,147 +1,147 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  40486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Ur,
-      d: () => Dr,
-      h: () => Er,
-      j: () => Kr,
-      k: () => Sr,
-      n: () => pr,
-      r: () => zr
+  40495: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf,
+      i: () => Uf,
+      j: () => uf,
+      k: () => rf,
+      o: () => zf,
+      q: () => Jf,
+      s: () => wf
     });
-    var mr = or(37380),
-      xr = or(3976),
-      Vr = or(3978),
-      Zr = or(11231),
-      dr = or(1725),
-      Rr = or(40055),
-      gr = or(68),
-      Xr = or(79),
-      nr = or(1425);
+    var bf = If(37375),
+      ef = If(3982),
+      Lf = If(3984),
+      nf = If(11211),
+      Ef = If(1761),
+      af = If(40070),
+      df = If(77),
+      sf = If(88),
+      Df = If(1474);
 
-    function Sr() {
-      var rr;
-      return (0, dr.i)(xr.h, (0, xr.y)()), (0, nr.jsx)(nr.Fragment, {
-        children: null === (rr = (0, xr.y)()) || void 0 === rr ? void 0 : rr.content
+    function zf() {
+      var ff;
+      return (0, Ef.f)(ef.h, (0, ef.D)()), (0, Df.jsx)(Df.Fragment, {
+        children: null === (ff = (0, ef.D)()) || void 0 === ff ? void 0 : ff.content
       })
     }
 
-    function Er(rr) {
-      var Wr;
+    function uf(ff) {
+      var tf;
       let {
-        show: or
-      } = rr;
-      (0, dr.i)(xr.h, (0, xr.y)());
-      const Rr = null === (Wr = (0, xr.y)()) || void 0 === Wr ? void 0 : Wr.menu;
-      return (0, gr.useEffect)((() => {
-        var rr;
-        or || (null === Rr || void 0 === Rr || null === (rr = Rr.onClose) || void 0 === rr || rr.call(Rr), (0, Vr.n)())
-      }), [or, Rr]), (0, gr.useEffect)((() => or ? (0, Zr.f)(Vr.w, Vr.e) : void 0), [or]), (0, nr.jsx)(mr.b, {
-        showing: or,
+        show: If
+      } = ff;
+      (0, Ef.f)(ef.h, (0, ef.D)());
+      const af = null === (tf = (0, ef.D)()) || void 0 === tf ? void 0 : tf.menu;
+      return (0, df.useEffect)((() => {
+        var ff;
+        If || (null === af || void 0 === af || null === (ff = af.onClose) || void 0 === ff || ff.call(af), (0, Lf.o)())
+      }), [If, af]), (0, df.useEffect)((() => If ? (0, nf.e)(Lf.w, Lf.h) : void 0), [If]), (0, Df.jsx)(bf.c, {
+        showing: If,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Rr || void 0 === Rr ? void 0 : Rr.content
+        children: null === af || void 0 === af ? void 0 : af.content
       })
     }
-    const Br = new Map;
+    const Xf = new Map;
 
-    function Nr(rr) {
-      let Wr = Br.get(rr);
-      return Wr || (Wr = new Rr.d, Br.set(rr, Wr)), Wr
+    function of(ff) {
+      let tf = Xf.get(ff);
+      return tf || (tf = new af.d, Xf.set(ff, tf)), tf
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        placement: Wr = "bottom"
-      } = rr;
-      const or = (0, gr.useRef)(null);
-      return (0, gr.useLayoutEffect)((() => Nr(Wr).claim(or.current)), [Wr]), (0, nr.jsx)("div", {
-        ref: or,
-        id: `clientGameHud-${Wr}`,
+        placement: tf = "bottom"
+      } = ff;
+      const If = (0, df.useRef)(null);
+      return (0, df.useLayoutEffect)((() => of(tf).claim(If.current)), [tf]), (0, Df.jsx)("div", {
+        ref: If,
+        id: `clientGameHud-${tf}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zr(rr) {
-      return (0, Rr.h)(Nr(rr))
+    function wf(ff) {
+      return (0, af.g)(of(ff))
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        children: Wr,
-        placement: or = "bottom"
-      } = rr;
-      const mr = zr(or);
-      return mr ? (0, Xr.createPortal)(Wr, mr) : null
+        children: tf,
+        placement: If = "bottom"
+      } = ff;
+      const bf = wf(If);
+      return bf ? (0, sf.createPortal)(tf, bf) : null
     }
-    const pr = new Rr.d;
+    const Jf = new af.d;
 
-    function Kr() {
-      const rr = (0, Rr.h)(pr);
-      return (0, nr.jsx)("div", {
+    function rf() {
+      const ff = (0, af.g)(Jf);
+      return (0, Df.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === rr ? void 0 : {
-          "--top-hud-floor": `${rr}px`
+        style: null === ff ? void 0 : {
+          "--top-hud-floor": `${ff}px`
         },
-        children: (0, nr.jsx)(Ur, {
+        children: (0, Df.jsx)(Cf, {
           placement: "topCentre"
         })
       })
     }
   },
-  40518: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      g: () => xr,
-      i: () => Vr
+  40519: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      e: () => ef,
+      f: () => Lf
     });
-    var mr = or(68);
+    var bf = If(77);
 
-    function xr(rr) {
-      return dr(rr, Rr)
+    function ef(ff) {
+      return Ef(ff, af)
     }
 
-    function Vr(rr) {
-      return dr(rr, gr)
+    function Lf(ff) {
+      return Ef(ff, df)
     }
 
-    function Zr(rr) {
-      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
+    function nf(ff) {
+      return `${Math.floor(ff/60)}:${String(ff%60).padStart(2,"0")}`
     }
 
-    function dr(rr, Wr) {
-      const [, or] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        if (0 === rr) return;
-        const mr = window.setInterval((() => {
-          const mr = Wr(rr);
-          or((Wr => (null === Wr || void 0 === Wr ? void 0 : Wr.endsAt) === rr && Wr.value === mr ? Wr : {
-            endsAt: rr,
-            value: mr
+    function Ef(ff, tf) {
+      const [, If] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        if (0 === ff) return;
+        const bf = window.setInterval((() => {
+          const bf = tf(ff);
+          If((tf => (null === tf || void 0 === tf ? void 0 : tf.endsAt) === ff && tf.value === bf ? tf : {
+            endsAt: ff,
+            value: bf
           }))
         }), 250);
         return () => {
-          window.clearInterval(mr)
+          window.clearInterval(bf)
         }
-      }), [rr, Wr]), Wr(rr)
+      }), [ff, tf]), tf(ff)
     }
 
-    function Rr(rr) {
-      return (rr - performance.now()) / 1e3
+    function af(ff) {
+      return (ff - performance.now()) / 1e3
     }
 
-    function gr(rr) {
-      return Math.max(0, Math.ceil(Rr(rr)))
+    function df(ff) {
+      return Math.max(0, Math.ceil(af(ff)))
     }
   },
-  40535: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr
+  40546: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef
     });
-    const mr = [{
+    const bf = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -158,152 +158,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function xr(rr, Wr, or) {
-      const xr = Math.abs(rr - Wr),
-        Vr = Date.now() - or;
-      for (const Zr of mr)
-        if (rr < Zr.maxDist) return xr >= Zr.hardUpdateDist || Vr > Zr.timeBetweenSoftChecks && xr >= Zr.softUpdateDist;
+    function ef(ff, tf, If) {
+      const ef = Math.abs(ff - tf),
+        Lf = Date.now() - If;
+      for (const nf of bf)
+        if (ff < nf.maxDist) return ef >= nf.hardUpdateDist || Lf > nf.timeBetweenSoftChecks && ef >= nf.softUpdateDist;
       return !1
     }
   },
-  11231: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      f: () => xr
+  11211: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      e: () => ef
     });
-    let mr = null;
-    const xr = function(rr) {
-        const Wr = {
-          cycle: rr,
+    let bf = null;
+    const ef = function(ff) {
+        const tf = {
+          cycle: ff,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mr = Wr, () => {
-          mr === Wr && (mr = null)
+        return bf = tf, () => {
+          bf === tf && (bf = null)
         }
       },
-      Vr = () => {
-        var rr;
-        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
+      Lf = () => {
+        var ff;
+        return null !== (ff = bf) && void 0 !== ff && ff.canCycle() ? bf.cycle : null
       }
   },
-  64303: (rr, Wr, or) => {
-    function mr(rr, Wr, or) {
-      var mr;
+  64530: (ff, tf, If) => {
+    function bf(ff, tf, If) {
+      var bf;
       const {
-        width: xr,
-        height: Vr
-      } = or, Zr = null !== (mr = rr.text) && void 0 !== mr ? mr : rr, dr = (Zr.x / 100 - .5) * xr, Rr = (Zr.y / 100 - .5) * Vr, gr = xr / 2 - Wr.x;
-      if (null !== rr.text && Math.abs(dr) <= gr && Rr >= Wr.top - Vr / 2 && Rr <= Vr / 2 - Wr.bottom) return {
-        x: Zr.x,
-        y: Zr.y
+        width: ef,
+        height: Lf
+      } = If, nf = null !== (bf = ff.text) && void 0 !== bf ? bf : ff, Ef = (nf.x / 100 - .5) * ef, af = (nf.y / 100 - .5) * Lf, df = ef / 2 - tf.x;
+      if (null !== ff.text && Math.abs(Ef) <= df && af >= tf.top - Lf / 2 && af <= Lf / 2 - tf.bottom) return {
+        x: nf.x,
+        y: nf.y
       };
-      const Xr = Math.min(0 === dr ? 1 / 0 : gr / Math.abs(dr), Rr > 0 ? (Vr / 2 - Wr.bottom) / Rr : Rr < 0 ? (Wr.top - Vr / 2) / Rr : 1 / 0);
-      return !Number.isFinite(Xr) || Xr < 0 ? {
+      const sf = Math.min(0 === Ef ? 1 / 0 : df / Math.abs(Ef), af > 0 ? (Lf / 2 - tf.bottom) / af : af < 0 ? (tf.top - Lf / 2) / af : 1 / 0);
+      return !Number.isFinite(sf) || sf < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + dr * Xr / xr * 100,
-        y: 50 + Rr * Xr / Vr * 100
+        x: 50 + Ef * sf / ef * 100,
+        y: 50 + af * sf / Lf * 100
       }
     }
-    or.d(Wr, {
-      b: () => mr
+    If.d(tf, {
+      c: () => bf
     })
   },
-  63976: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr
+  64191: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    const mr = 1e3;
+    const bf = 1e3;
 
-    function xr(rr, Wr) {
-      const or = performance.now() + rr;
-      return 0 !== Wr && Math.abs(or - Wr) < mr ? Wr : or
+    function ef(ff, tf) {
+      const If = performance.now() + ff;
+      return 0 !== tf && Math.abs(If - tf) < bf ? tf : If
     }
   },
-  64295: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr
+  64527: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => af
     });
-    var mr = or(40535),
-      xr = or(1329),
-      Vr = or(1383),
-      Zr = or(64064),
-      dr = or(64303);
-    class Rr {
-      constructor(rr, Wr) {
-        var or;
-        this.classes = rr, this.distanceKey = Wr, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var bf = If(40546),
+      ef = If(1379),
+      Lf = If(1431),
+      nf = If(64294),
+      Ef = If(64530);
+    class af {
+      constructor(ff, tf) {
+        var If;
+        this.classes = ff, this.distanceKey = tf, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.wE = !1, this.Dp = () => {
+        }, this.render = null, this.Cz = !1, this.Iw = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.Dp), null === (or = window.visualViewport) || void 0 === or || or.addEventListener("resize", this.Dp)
+        }, window.addEventListener("resize", this.Iw), null === (If = window.visualViewport) || void 0 === If || If.addEventListener("resize", this.Iw)
       }
-      bindMarker(rr) {
-        const Wr = this.refs.get(rr);
-        if (Wr) return Wr;
-        const or = Wr => {
-          var mr;
-          null === (mr = this.markers.get(rr)) || void 0 === mr || mr.stopObserving(), this.markers.delete(rr), Wr && !this.wE ? (this.markers.set(rr, this.mount(Wr)), this.refs.set(rr, or)) : this.refs.delete(rr)
+      bindMarker(ff) {
+        const tf = this.refs.get(ff);
+        if (tf) return tf;
+        const If = tf => {
+          var bf;
+          null === (bf = this.markers.get(ff)) || void 0 === bf || bf.stopObserving(), this.markers.delete(ff), tf && !this.Cz ? (this.markers.set(ff, this.mount(tf)), this.refs.set(ff, If)) : this.refs.delete(ff)
         };
-        return this.refs.set(rr, or), or
+        return this.refs.set(ff, If), If
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(rr) {
-        this.render = rr
+      setRender(ff) {
+        this.render = ff
       }
-      update(rr, Wr, or, mr, xr) {
-        const Vr = this.markers.get(rr);
-        Vr && (Vr.target ??= [0, 0, 0], Vr.target[0] = Wr, Vr.target[1] = or, Vr.target[2] = mr, this.place(Vr), this.uo(Vr, xr && Math.hypot(Wr - xr[0], or - xr[1], mr - xr[2])))
+      update(ff, tf, If, bf, ef) {
+        const Lf = this.markers.get(ff);
+        Lf && (Lf.target ??= [0, 0, 0], Lf.target[0] = tf, Lf.target[1] = If, Lf.target[2] = bf, this.place(Lf), this.xI(Lf, ef && Math.hypot(tf - ef[0], If - ef[1], bf - ef[2])))
       }
-      toggleClass(rr, Wr, or) {
-        var mr;
-        null === (mr = this.markers.get(rr)) || void 0 === mr || mr.root.classList.toggle(Wr, or)
+      toggleClass(ff, tf, If) {
+        var bf;
+        null === (bf = this.markers.get(ff)) || void 0 === bf || bf.root.classList.toggle(tf, If)
       }
       dispose() {
-        var rr;
-        this.wE = !0, window.removeEventListener("resize", this.Dp), null === (rr = window.visualViewport) || void 0 === rr || rr.removeEventListener("resize", this.Dp);
-        for (const Wr of this.markers.values()) Wr.stopObserving();
+        var ff;
+        this.Cz = !0, window.removeEventListener("resize", this.Iw), null === (ff = window.visualViewport) || void 0 === ff || ff.removeEventListener("resize", this.Iw);
+        for (const tf of this.markers.values()) tf.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(rr) {
+      place(ff) {
         const {
-          render: Wr,
-          viewport: or
+          render: tf,
+          viewport: If
         } = this;
-        if (!Wr || !rr.target) return;
-        const mr = (50 - Wr.screenBandPct.y) / 100 * or.height,
-          xr = {
-            x: rr.halfSize.width + 8,
-            top: rr.halfSize.height + 8,
-            bottom: rr.halfSize.height + rr.labelsBelow + mr
+        if (!tf || !ff.target) return;
+        const bf = (50 - tf.screenBandPct.y) / 100 * If.height,
+          ef = {
+            x: ff.halfSize.width + 8,
+            top: ff.halfSize.height + 8,
+            bottom: ff.halfSize.height + ff.labelsBelow + bf
           },
-          Vr = Wr.projectWorldPosToViewport(rr.target),
-          Rr = null !== Vr && void 0 !== Vr ? Vr : Wr.projectWorldPosToScreenPos(rr.target),
-          gr = (0, dr.b)({
-            x: Rr.x,
-            y: Rr.y,
-            text: Vr
-          }, xr, or);
-        (0, Zr.d)(rr.root, Math.round(100 * gr.x) / 100, Math.round(100 * gr.y) / 100)
+          Lf = tf.projectWorldPosToViewport(ff.target),
+          af = null !== Lf && void 0 !== Lf ? Lf : tf.projectWorldPosToScreenPos(ff.target),
+          df = (0, Ef.c)({
+            x: af.x,
+            y: af.y,
+            text: Lf
+          }, ef, If);
+        (0, nf.b)(ff.root, Math.round(100 * df.x) / 100, Math.round(100 * df.y) / 100)
       }
-      uo(rr, Wr) {
-        if (null === Wr) return void(null !== rr.metres && (rr.metres = null, rr.QS.textContent = ""));
-        const or = Date.now();
-        (null === rr.metres || (0, mr.d)(Wr, rr.metres, rr.metresShownAt)) && (rr.metres = Math.round(Wr), rr.metresShownAt = or, rr.QS.textContent = (0, xr.s)(Vr.h.get().getCurrentLanguageCode(), this.distanceKey, {
-          QS: String(rr.metres)
+      xI(ff, tf) {
+        if (null === tf) return void(null !== ff.metres && (ff.metres = null, ff.UD.textContent = ""));
+        const If = Date.now();
+        (null === ff.metres || (0, bf.d)(tf, ff.metres, ff.metresShownAt)) && (ff.metres = Math.round(tf), ff.metresShownAt = If, ff.UD.textContent = (0, ef.w)(Lf.f.get().getCurrentLanguageCode(), this.distanceKey, {
+          UD: String(ff.metres)
         }))
       }
-      mount(rr) {
-        const Wr = {
-            root: rr,
-            QS: rr.querySelector(`.${this.classes.QS}`),
+      mount(ff) {
+        const tf = {
+            root: ff,
+            UD: ff.querySelector(`.${this.classes.UD}`),
             halfSize: {
               width: 0,
               height: 0
@@ -314,36 +314,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          or = rr.querySelector(`.${this.classes.labels}`),
-          mr = new ResizeObserver((() => {
-            Wr.halfSize = {
-              width: Math.max(rr.offsetWidth, or.offsetWidth) / 2,
-              height: rr.offsetHeight / 2
-            }, Wr.labelsBelow = or.offsetTop + or.offsetHeight - rr.offsetHeight, this.place(Wr)
+          If = ff.querySelector(`.${this.classes.labels}`),
+          bf = new ResizeObserver((() => {
+            tf.halfSize = {
+              width: Math.max(ff.offsetWidth, If.offsetWidth) / 2,
+              height: ff.offsetHeight / 2
+            }, tf.labelsBelow = If.offsetTop + If.offsetHeight - ff.offsetHeight, this.place(tf)
           }));
-        return mr.observe(rr, {
+        return bf.observe(ff, {
           box: "border-box"
-        }), mr.observe(or, {
+        }), bf.observe(If, {
           box: "border-box"
-        }), Wr.stopObserving = () => {
-          mr.disconnect()
-        }, Wr
+        }), tf.stopObserving = () => {
+          bf.disconnect()
+        }, tf
       }
     }
   },
-  64283: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => gW
+  64506: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => Dt
     });
-    const mr = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var xr = or(68),
-      Vr = or(3976),
-      Zr = or(64287),
-      dr = or(41100),
-      Rr = or(40527),
-      gr = or(2083),
-      Xr = or(25);
-    const nr = {
+    const bf = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var ef = If(77),
+      Lf = If(3982),
+      nf = If(64515),
+      Ef = If(41059),
+      af = If(40532),
+      df = If(2142),
+      sf = If(28);
+    const Df = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -369,187 +369,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const Sr = 32;
+    const zf = 32;
 
-    function Er(rr, Wr, or, mr) {
+    function uf(ff, tf, If, bf) {
       return {
         tag: "line",
         attrs: {
-          x1: rr,
-          y1: Wr,
-          x2: or,
-          y2: mr,
+          x1: ff,
+          y1: tf,
+          x2: If,
+          y2: bf,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       return {
         tag: "circle",
         attrs: {
-          cx: Sr,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sr,
-          r: rr,
+          cx: zf,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zf,
+          r: ff,
           class: "Fill"
         }
       }
     }
 
-    function Nr(rr, Wr) {
+    function of(ff, tf) {
       return {
         tag: "path",
         attrs: {
-          d: rr,
-          "stroke-width": Wr
+          d: ff,
+          "stroke-width": tf
         }
       }
     }
 
-    function Ur(rr, Wr, or) {
+    function Cf(ff, tf, If) {
       return {
         tag: "circle",
         attrs: {
-          cx: Sr,
-          cy: Sr,
-          r: rr,
-          "stroke-width": Wr,
-          class: or
+          cx: zf,
+          cy: zf,
+          r: ff,
+          "stroke-width": tf,
+          class: If
         }
       }
     }
 
-    function zr(rr, Wr, or) {
+    function wf(ff, tf, If) {
       return {
         tag: "text",
         attrs: {
-          x: rr,
-          y: Wr,
+          x: ff,
+          y: tf,
           class: "Fill Label"
         },
-        text: or
+        text: If
       }
     }
-    const Dr = {
-      pistol: rr => [Er(Sr, Sr - rr - 5, Sr, Sr - rr), Er(Sr - rr - 5, Sr, Sr - rr, Sr), Er(Sr + rr, Sr, Sr + rr + 5, Sr), Br(1.4)],
-      rifle: rr => [Er(Sr, Sr - rr - 8, Sr, Sr - rr), Er(Sr, Sr + rr, Sr, Sr + rr + 8), Er(Sr - rr - 8, Sr, Sr - rr, Sr), Er(Sr + rr, Sr, Sr + rr + 8, Sr), Br(1)],
-      smg: rr => {
-        const Wr = Math.PI / 2,
-          or = [];
-        for (let Zr = 0; Zr < 4; Zr++) or.push((xr = Zr * Wr + .35, Vr = (Zr + 1) * Wr - .35, Nr(`M${Sr+(mr=6+rr)*Math.cos(xr)} ${Sr+mr*Math.sin(xr)} A${mr} ${mr} 0 0 1 ${Sr+mr*Math.cos(Vr)} ${Sr+mr*Math.sin(Vr)}`, 2)));
-        var mr, xr, Vr;
-        return [...or, Br(1.4)]
+    const Uf = {
+      pistol: ff => [uf(zf, zf - ff - 5, zf, zf - ff), uf(zf - ff - 5, zf, zf - ff, zf), uf(zf + ff, zf, zf + ff + 5, zf), Xf(1.4)],
+      rifle: ff => [uf(zf, zf - ff - 8, zf, zf - ff), uf(zf, zf + ff, zf, zf + ff + 8), uf(zf - ff - 8, zf, zf - ff, zf), uf(zf + ff, zf, zf + ff + 8, zf), Xf(1)],
+      smg: ff => {
+        const tf = Math.PI / 2,
+          If = [];
+        for (let nf = 0; nf < 4; nf++) If.push((ef = nf * tf + .35, Lf = (nf + 1) * tf - .35, of(`M${zf+(bf=6+ff)*Math.cos(ef)} ${zf+bf*Math.sin(ef)} A${bf} ${bf} 0 0 1 ${zf+bf*Math.cos(Lf)} ${zf+bf*Math.sin(Lf)}`, 2)));
+        var bf, ef, Lf;
+        return [...If, Xf(1.4)]
       },
-      shotgun: rr => [Ur(rr, 3, "Ring Outline"), Ur(rr, 1.5, "Ring")],
-      marksman: rr => [Nr(`M${26-rr/2} ${39+rr/2} L32 33 L${38+rr/2} ${39+rr/2}`, 2), Er(14 - rr, Sr, 24 - rr, Sr, 1.5), Er(40 + rr, Sr, 50 + rr, Sr, 1.5), Er(14 - rr, 30, 14 - rr, 34, 1.5), Er(50 + rr, 30, 50 + rr, 34, 1.5)],
-      machineGun: rr => {
-        const Wr = 10 + rr,
-          or = [];
-        for (const [mr, xr] of [
+      shotgun: ff => [Cf(ff, 3, "Ring Outline"), Cf(ff, 1.5, "Ring")],
+      marksman: ff => [of(`M${26-ff/2} ${39+ff/2} L32 33 L${38+ff/2} ${39+ff/2}`, 2), uf(14 - ff, zf, 24 - ff, zf, 1.5), uf(40 + ff, zf, 50 + ff, zf, 1.5), uf(14 - ff, 30, 14 - ff, 34, 1.5), uf(50 + ff, 30, 50 + ff, 34, 1.5)],
+      machineGun: ff => {
+        const tf = 10 + ff,
+          If = [];
+        for (const [bf, ef] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) or.push(Nr(`M${Sr+mr*Wr} ${Sr+xr*(Wr-5)} L${Sr+mr*Wr} ${Sr+xr*Wr} L${Sr+mr*(Wr-5)} ${Sr+xr*Wr}`, 2));
-        return [...or, Er(Sr, 28, Sr, 36, 1.5), Er(28, Sr, 36, Sr, 1.5)]
+          ]) If.push(of(`M${zf+bf*tf} ${zf+ef*(tf-5)} L${zf+bf*tf} ${zf+ef*tf} L${zf+bf*(tf-5)} ${zf+ef*tf}`, 2));
+        return [...If, uf(zf, 28, zf, 36, 1.5), uf(28, zf, 36, zf, 1.5)]
       },
-      launcher: () => [Er(14, 30, 50, 30, 1.5), Er(Sr, 24, Sr, 52, 1.5), Er(28, 38, 36, 38, 1.5), Er(29, 44, 35, 44, 1.5), Er(30, 50, 34, 50, 1.5), zr(38, 40, "100"), zr(37, 46, "200"), Br(1.4, 30)],
-      melee: () => [Nr("M32 26 L38 32 L32 38 L26 32 Z", 1.5), Br(1.2)],
-      throwable: () => [Br(1.6)]
+      launcher: () => [uf(14, 30, 50, 30, 1.5), uf(zf, 24, zf, 52, 1.5), uf(28, 38, 36, 38, 1.5), uf(29, 44, 35, 44, 1.5), uf(30, 50, 34, 50, 1.5), wf(38, 40, "100"), wf(37, 46, "200"), Xf(1.4, 30)],
+      melee: () => [of("M32 26 L38 32 L32 38 L26 32 Z", 1.5), Xf(1.2)],
+      throwable: () => [Xf(1.6)]
     };
 
-    function pr(rr) {
+    function Jf(ff) {
       let {
-        tag: Wr,
-        attrs: or,
-        text: mr
-      } = rr, xr = `<${Wr}`;
-      for (const [Vr, Zr] of Object.entries(or)) xr += ` ${Vr}="${Zr}"`;
-      return void 0 === mr ? `${xr}/>` : `${xr}>${mr}</${Wr}>`
+        tag: tf,
+        attrs: If,
+        text: bf
+      } = ff, ef = `<${tf}`;
+      for (const [Lf, nf] of Object.entries(If)) ef += ` ${Lf}="${nf}"`;
+      return void 0 === bf ? `${ef}/>` : `${ef}>${bf}</${tf}>`
     }
-    class Kr {
-      constructor(rr, Wr) {
-        this.api = rr, this.localPlayerId = Wr, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = rr => {
-          this.element = rr, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, rr && !this.enabled && (rr.style.display = "none")
+    class rf {
+      constructor(ff, tf) {
+        this.api = ff, this.localPlayerId = tf, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = ff => {
+          this.element = ff, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, ff && !this.enabled && (ff.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, gr.getRemInPx)()))
-        }, this.tokens = [Xr.l.subscribe("aimingOverlay", (rr => {
-          this.sniperOverlay = "sniper" === rr
-        })), Xr.l.subscribe("mouseState", (rr => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, df.getRemInPx)()))
+        }, this.tokens = [sf.f.subscribe("aimingOverlay", (ff => {
+          this.sniperOverlay = "sniper" === ff
+        })), sf.f.subscribe("mouseState", (ff => {
           let {
-            isDown: Wr
-          } = rr;
-          this.mouseDown = Wr
+            isDown: tf
+          } = ff;
+          this.mouseDown = tf
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      YF(rr) {
-        rr !== this.enabled && (this.enabled = rr, this.drawnVisible = null, rr || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      XT(ff) {
+        ff !== this.enabled && (this.enabled = ff, this.drawnVisible = null, ff || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(rr, Wr) {
-        var or, mr;
+      frame(ff, tf) {
+        var If, bf;
         if (!this.enabled) return;
         const {
-          api: xr
-        } = this, Vr = xr.isAlive(this.localPlayerId) && null !== (or = null === (mr = xr.iH(this.localPlayerId)) || void 0 === mr ? void 0 : mr.name) && void 0 !== or ? or : null, Zr = (dr = Vr) && nr[dr] || null;
-        var dr;
-        if (this.setOwnsCrosshair(null !== Zr), !this.element) return;
-        const Rr = xr.getHeldGunInaccuracy(),
-          gr = null !== Rr,
-          Xr = null !== Zr && !this.sniperOverlay && xr.isCrosshairShown();
-        if (Xr !== this.drawnVisible && (this.drawnVisible = Xr, this.element.style.display = Xr ? "block" : "none"), !Xr) return;
-        const Sr = gr ? function(rr) {
-            return "launcher" === rr || "melee" === rr || "throwable" === rr ? "none" : "shotgun" === rr ? "cone" : "offset"
-          }(Zr) : "none",
-          Er = null !== Rr && void 0 !== Rr ? Rr : 0;
-        "cone" === Sr ? this.drawCone(Zr, this.coneRadiusVh(Er, Wr) * this.gapPerVh, rr) : (this.coneDrawn = !1, this.draw(Zr, "none" === Sr ? 2 : this.offsetGap(Er)));
-        const Br = !gr && this.mouseDown;
-        Br !== this.drawnPressed && (this.drawnPressed = Br, this.element.classList.toggle("Pressed", Br))
+          api: ef
+        } = this, Lf = ef.isAlive(this.localPlayerId) && null !== (If = null === (bf = ef.Tm(this.localPlayerId)) || void 0 === bf ? void 0 : bf.name) && void 0 !== If ? If : null, nf = (Ef = Lf) && Df[Ef] || null;
+        var Ef;
+        if (this.setOwnsCrosshair(null !== nf), !this.element) return;
+        const af = ef.getHeldGunInaccuracy(),
+          df = null !== af,
+          sf = null !== nf && !this.sniperOverlay && ef.isCrosshairShown();
+        if (sf !== this.drawnVisible && (this.drawnVisible = sf, this.element.style.display = sf ? "block" : "none"), !sf) return;
+        const zf = df ? function(ff) {
+            return "launcher" === ff || "melee" === ff || "throwable" === ff ? "none" : "shotgun" === ff ? "cone" : "offset"
+          }(nf) : "none",
+          uf = null !== af && void 0 !== af ? af : 0;
+        "cone" === zf ? this.drawCone(nf, this.coneRadiusVh(uf, tf) * this.gapPerVh, ff) : (this.coneDrawn = !1, this.draw(nf, "none" === zf ? 2 : this.offsetGap(uf)));
+        const Xf = !df && this.mouseDown;
+        Xf !== this.drawnPressed && (this.drawnPressed = Xf, this.element.classList.toggle("Pressed", Xf))
       }
       dispose() {
-        for (const rr of this.tokens) Xr.l.unsubscribe(rr);
+        for (const ff of this.tokens) sf.f.unsubscribe(ff);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(rr, Wr) {
-        var or, mr;
-        rr !== this.drawnFamily ? (this.drawnFamily = rr, this.drawnGap = Wr, this.element.innerHTML = function(rr, Wr) {
-          return `<svg viewBox="0 0 64 64">${Dr[rr](Wr).map(pr).join("")}</svg>`
-        }(rr, Wr), this.shapes = Array.from(null !== (or = null === (mr = this.element.firstElementChild) || void 0 === mr ? void 0 : mr.children) && void 0 !== or ? or : [])) : Wr !== this.drawnGap && (this.drawnGap = Wr, function(rr, Wr, or) {
-          const mr = Dr[Wr](or);
-          for (let xr = 0; xr < mr.length; xr++)
-            for (const [Wr, or] of Object.entries(mr[xr].attrs)) {
-              const mr = String(or);
-              rr[xr].getAttribute(Wr) !== mr && rr[xr].setAttribute(Wr, mr)
+      draw(ff, tf) {
+        var If, bf;
+        ff !== this.drawnFamily ? (this.drawnFamily = ff, this.drawnGap = tf, this.element.innerHTML = function(ff, tf) {
+          return `<svg viewBox="0 0 64 64">${Uf[ff](tf).map(Jf).join("")}</svg>`
+        }(ff, tf), this.shapes = Array.from(null !== (If = null === (bf = this.element.firstElementChild) || void 0 === bf ? void 0 : bf.children) && void 0 !== If ? If : [])) : tf !== this.drawnGap && (this.drawnGap = tf, function(ff, tf, If) {
+          const bf = Uf[tf](If);
+          for (let ef = 0; ef < bf.length; ef++)
+            for (const [tf, If] of Object.entries(bf[ef].attrs)) {
+              const bf = String(If);
+              ff[ef].getAttribute(tf) !== bf && ff[ef].setAttribute(tf, bf)
             }
-        }(this.shapes, rr, Wr))
+        }(this.shapes, ff, tf))
       }
-      drawCone(rr, Wr, or) {
-        rr === this.drawnFamily && this.coneDrawn ? this.shownRadius += (Wr - this.shownRadius) * (1 - Math.exp(-or / 80)) : this.shownRadius = Wr, this.coneDrawn = !0, this.draw(rr, Math.round(4 * this.shownRadius) / 4)
+      drawCone(ff, tf, If) {
+        ff === this.drawnFamily && this.coneDrawn ? this.shownRadius += (tf - this.shownRadius) * (1 - Math.exp(-If / 80)) : this.shownRadius = tf, this.coneDrawn = !0, this.draw(ff, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(rr, Wr) {
-        if (!(Wr > 0)) return 1;
-        const or = rr * dr.h / 2;
-        return Math.max(50 * Math.tan(or) / Wr, 1)
+      coneRadiusVh(ff, tf) {
+        if (!(tf > 0)) return 1;
+        const If = ff * Ef.g / 2;
+        return Math.max(50 * Math.tan(If) / tf, 1)
       }
-      offsetGap(rr) {
-        const Wr = 2 + ((0, Rr.d)(rr) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * Wr) / 2)
+      offsetGap(ff) {
+        const tf = 2 + ((0, af.f)(ff) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * tf) / 2)
       }
-      setOwnsCrosshair(rr) {
-        rr !== this.ownsCrosshair && (this.ownsCrosshair = rr, document.body.classList.toggle("FrontlineCustomCrosshair", rr))
+      setOwnsCrosshair(ff) {
+        ff !== this.ownsCrosshair && (this.ownsCrosshair = ff, document.body.classList.toggle("FrontlineCustomCrosshair", ff))
       }
     }
-    var Lr = or(1247),
-      lr = or.n(Lr),
-      Qr = or(40486),
-      Fr = or(37595),
-      ar = or(1329),
-      Cr = or(1725),
-      Ar = or(40518),
-      fr = or(64293),
-      wr = or(63976);
-    const Or = "frontlineHudChanged",
-      kr = "frontlineScoreboardChanged";
-    class hr {
+    var Tf = If(1293),
+      Of = If.n(Tf),
+      kf = If(40495),
+      Kf = If(37571),
+      lf = If(1379),
+      Bf = If(1761),
+      Qf = If(40519),
+      Yf = If(64523),
+      Af = If(64191);
+    const Sf = "frontlineHudChanged",
+      Vf = "frontlineScoreboardChanged";
+    class jf {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -562,85 +562,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      Tn(rr) {
-        this.wire = rr, Xr.l.Un(Or, rr, !0)
+      Fs(ff) {
+        this.wire = ff, sf.f.Os(Sf, ff, !0)
       }
-      receiveScoreboard(rr) {
-        const Wr = "scoreboard" === rr[0] ? (0, wr.d)(rr[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(ff) {
+        const tf = "scoreboard" === ff[0] ? (0, Af.c)(ff[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: rr,
-          endsAt: Wr
-        }, Xr.l.Un(kr, this.scoreboard, !0)
+          wire: ff,
+          endsAt: tf
+        }, sf.f.Os(Vf, this.scoreboard, !0)
       }
     }
-    var cr = or(1425);
-    const br = {
+    var Rf = If(1474);
+    const Pf = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function Gr(rr) {
+    function yf(ff) {
       let {
-        className: Wr,
-        point: or
-      } = rr;
-      const [mr, xr, Vr, Zr, dr, Rr] = or;
-      return (0, cr.jsxs)("div", {
-        className: lr()(Wr, `Owner-${xr||"None"}`, `Leader-${Zr||"None"}`, {
-          Contested: dr,
-          Here: Rr
+        className: tf,
+        point: If
+      } = ff;
+      const [bf, ef, Lf, nf, Ef, af] = If;
+      return (0, Rf.jsxs)("div", {
+        className: Of()(tf, `Owner-${ef||"None"}`, `Leader-${nf||"None"}`, {
+          Contested: Ef,
+          Here: af
         }),
-        children: [(0, cr.jsx)("span", {
+        children: [(0, Rf.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: mr
-        }), (0, cr.jsx)("i", {
+          children: bf
+        }), (0, Rf.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${Vr}%`
+            width: `${Lf}%`
           }
         })]
       })
     }
-    const tr = (0, xr.memo)((function(rr) {
+    const mf = (0, ef.memo)((function(ff) {
         let {
-          points: Wr,
-          markers: or
-        } = rr;
+          points: tf,
+          markers: If
+        } = ff;
         const {
-          t: mr
-        } = (0, ar.v)();
-        return Wr ? (0, cr.jsx)("div", {
+          t: bf
+        } = (0, lf.B)();
+        return tf ? (0, Rf.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: Wr.map((rr => {
-            const [Wr, , , , , , , xr] = rr;
-            return (0, cr.jsxs)("div", {
-              ref: or.points.bindMarker(Wr),
+          children: tf.map((ff => {
+            const [tf, , , , , , , ef] = ff;
+            return (0, Rf.jsxs)("div", {
+              ref: If.points.bindMarker(tf),
               className: "FrontlinePointMarker",
-              children: [(0, cr.jsx)(Gr, {
+              children: [(0, Rf.jsx)(yf, {
                 className: "FrontlinePointMarkerTile",
-                point: rr
-              }), (0, cr.jsxs)("div", {
+                point: ff
+              }), (0, Rf.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [xr && (0, cr.jsx)("span", {
-                  className: lr()("FrontlinePointMarkerHomeTurf", `Team-${xr}`),
-                  children: mr("frontlineHud:homeTurf", {
-                    team: mr(br[xr])
+                children: [ef && (0, Rf.jsx)("span", {
+                  className: Of()("FrontlinePointMarkerHomeTurf", `Team-${ef}`),
+                  children: bf("frontlineHud:homeTurf", {
+                    team: bf(Pf[ef])
                   })
-                }), (0, cr.jsx)("span", {
+                }), (0, Rf.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, Wr)
+            }, tf)
           }))
         }) : null
       })),
-      er = {
+      hf = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      Ir = {
+      vf = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -648,252 +648,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function vr(rr) {
+    function Nf(ff) {
       let {
-        hud: Wr,
-        crosshair: or,
-        damage: mr,
-        markers: xr
-      } = rr;
-      const Vr = (0, Cr.i)(Or, Wr.getWire()),
-        Zr = (0, Cr.i)(kr, Wr.getScoreboard());
-      return (0, cr.jsxs)(cr.Fragment, {
-        children: [(0, cr.jsx)(fr.e, {
-          controller: mr
-        }), (0, cr.jsx)(tr, {
-          points: "scoreboard" === Zr.wire[0] ? Zr.wire[6] : null,
-          markers: xr
-        }), (0, cr.jsx)(Jr, {
-          view: Zr
-        }), (0, cr.jsx)("div", {
+        hud: tf,
+        crosshair: If,
+        damage: bf,
+        markers: ef
+      } = ff;
+      const Lf = (0, Bf.f)(Sf, tf.getWire()),
+        nf = (0, Bf.f)(Vf, tf.getScoreboard());
+      return (0, Rf.jsxs)(Rf.Fragment, {
+        children: [(0, Rf.jsx)(Yf.e, {
+          controller: bf
+        }), (0, Rf.jsx)(mf, {
+          points: "scoreboard" === nf.wire[0] ? nf.wire[6] : null,
+          markers: ef
+        }), (0, Rf.jsx)(Zf, {
+          view: nf
+        }), (0, Rf.jsx)("div", {
           className: "FrontlineReticle",
-          ref: or.bindElement
-        }), (0, cr.jsx)(Qr.d, {
-          children: (0, cr.jsx)(Mr, {
-            wire: Vr
+          ref: If.bindElement
+        }), (0, Rf.jsx)(kf.i, {
+          children: (0, Rf.jsx)(Gf, {
+            wire: Lf
           })
         })]
       })
     }
-    const Mr = (0, xr.memo)((function(rr) {
+    const Gf = (0, ef.memo)((function(ff) {
         let {
-          wire: Wr
-        } = rr;
+          wire: tf
+        } = ff;
         const {
-          t: or
-        } = (0, ar.v)();
-        if ("capture" === Wr[0]) {
-          const [, rr, mr, xr, Vr, Zr, dr] = Wr, Rr = Math.round(xr / 100 * 24);
-          return (0, cr.jsxs)("div", {
-            className: lr()("FrontlinePlate", `Status-${mr}`, `Leader-${Vr||"None"}`),
-            children: [(0, cr.jsx)(Tr, {}), (0, cr.jsxs)("div", {
+          t: If
+        } = (0, lf.B)();
+        if ("capture" === tf[0]) {
+          const [, ff, bf, ef, Lf, nf, Ef] = tf, af = Math.round(ef / 100 * 24);
+          return (0, Rf.jsxs)("div", {
+            className: Of()("FrontlinePlate", `Status-${bf}`, `Leader-${Lf||"None"}`),
+            children: [(0, Rf.jsx)(qf, {}), (0, Rf.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, cr.jsx)("span", {
+              children: [(0, Rf.jsx)("span", {
                 className: "FrontlineObjective",
-                children: rr
-              }), (0, cr.jsxs)("div", {
+                children: ff
+              }), (0, Rf.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, cr.jsx)("div", {
+                children: [(0, Rf.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: or("frontlineHud:objective", {
-                    point: rr,
-                    friendly: Zr,
-                    enemy: dr
+                  children: If("frontlineHud:objective", {
+                    point: ff,
+                    friendly: nf,
+                    enemy: Ef
                   })
-                }), (0, cr.jsx)("div", {
+                }), (0, Rf.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: or(er[mr])
+                  children: If(hf[bf])
                 })]
-              }), (0, cr.jsxs)("span", {
+              }), (0, Rf.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(xr).padStart(3, "0"), (0, cr.jsx)("small", {
+                children: [String(ef).padStart(3, "0"), (0, Rf.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, cr.jsx)(Hr, {
+            }), (0, Rf.jsx)(Mf, {
               segments: 24,
-              lit: Rr
+              lit: af
             })]
           })
         }
-        if ("alert" === Wr[0]) {
-          const [, rr, mr, xr] = Wr;
-          return (0, cr.jsxs)("div", {
-            className: lr()("FrontlinePlate", "FrontlineAlert", `Tone-${xr}`),
-            children: [(0, cr.jsx)(Tr, {}), (0, cr.jsx)("div", {
+        if ("alert" === tf[0]) {
+          const [, ff, bf, ef] = tf;
+          return (0, Rf.jsxs)("div", {
+            className: Of()("FrontlinePlate", "FrontlineAlert", `Tone-${ef}`),
+            children: [(0, Rf.jsx)(qf, {}), (0, Rf.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: or(Ir[rr])
-            }), (0, cr.jsx)("div", {
+              children: If(vf[ff])
+            }), (0, Rf.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: mr
+              children: bf
             })]
           })
         }
         return null
       })),
-      Jr = (0, xr.memo)((function(rr) {
+      Zf = (0, ef.memo)((function(ff) {
         let {
-          view: Wr
-        } = rr;
+          view: tf
+        } = ff;
         const {
-          t: or
-        } = (0, ar.v)(), mr = (0, xr.useRef)(null), Vr = function(rr, Wr) {
-          const [or, mr] = (0, xr.useState)(!1);
-          return (0, xr.useLayoutEffect)((() => {
-            const Wr = rr.current;
-            if (!Wr) return;
-            const or = document.querySelector(`.${Fr.q}`),
-              xr = document.querySelector(`.${Fr.r}`),
-              Vr = () => {
-                var rr;
-                const Vr = Wr.querySelector(".FrontlineTeamTrack"),
-                  Zr = (0, gr.getRemInPx)(),
-                  dr = Wr.getBoundingClientRect().width - 2 * (null !== (rr = null === Vr || void 0 === Vr ? void 0 : Vr.getBoundingClientRect().width) && void 0 !== rr ? rr : 0),
-                  Rr = window.innerWidth / 2,
-                  Xr = or ? or.getBoundingClientRect().right : 0,
-                  nr = xr ? xr.getBoundingClientRect().left : window.innerWidth,
-                  Sr = Math.min(Rr - Xr, nr - Rr) - Fr.p - dr / 2,
-                  Er = Sr < 6 * Zr,
-                  Br = Er ? (window.innerWidth - dr) / 2 - Fr.p : Sr;
-                Wr.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(Br,14*Zr)))}px`), mr(Er)
+          t: If
+        } = (0, lf.B)(), bf = (0, ef.useRef)(null), Lf = function(ff, tf) {
+          const [If, bf] = (0, ef.useState)(!1);
+          return (0, ef.useLayoutEffect)((() => {
+            const tf = ff.current;
+            if (!tf) return;
+            const If = document.querySelector(`.${Kf.n}`),
+              ef = document.querySelector(`.${Kf.q}`),
+              Lf = () => {
+                var ff;
+                const Lf = tf.querySelector(".FrontlineTeamTrack"),
+                  nf = (0, df.getRemInPx)(),
+                  Ef = tf.getBoundingClientRect().width - 2 * (null !== (ff = null === Lf || void 0 === Lf ? void 0 : Lf.getBoundingClientRect().width) && void 0 !== ff ? ff : 0),
+                  af = window.innerWidth / 2,
+                  sf = If ? If.getBoundingClientRect().right : 0,
+                  Df = ef ? ef.getBoundingClientRect().left : window.innerWidth,
+                  zf = Math.min(af - sf, Df - af) - Kf.m - Ef / 2,
+                  uf = zf < 6 * nf,
+                  Xf = uf ? (window.innerWidth - Ef) / 2 - Kf.m : zf;
+                tf.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(Xf,14*nf)))}px`), bf(uf)
               };
-            Vr();
-            const Zr = new ResizeObserver(Vr);
-            for (const rr of [Wr, or, xr]) rr && Zr.observe(rr);
-            return window.addEventListener("resize", Vr), () => {
-              Zr.disconnect(), window.removeEventListener("resize", Vr)
+            Lf();
+            const nf = new ResizeObserver(Lf);
+            for (const ff of [tf, If, ef]) ff && nf.observe(ff);
+            return window.addEventListener("resize", Lf), () => {
+              nf.disconnect(), window.removeEventListener("resize", Lf)
             }
-          }), [rr, Wr]), or
-        }(mr, "scoreboard" === Wr.wire[0]);
-        if ("scoreboard" !== Wr.wire[0]) return null;
-        const [, Zr, dr, Rr, Xr, , nr] = Wr.wire, Sr = "Red" === Zr ? "Blue" : "Red";
-        return (0, cr.jsxs)("div", {
-          className: lr()("FrontlineScoreboardContainer", {
-            Below: Vr
+          }), [ff, tf]), If
+        }(bf, "scoreboard" === tf.wire[0]);
+        if ("scoreboard" !== tf.wire[0]) return null;
+        const [, nf, Ef, af, sf, , Df] = tf.wire, zf = "Red" === nf ? "Blue" : "Red";
+        return (0, Rf.jsxs)("div", {
+          className: Of()("FrontlineScoreboardContainer", {
+            Below: Lf
           }),
-          children: [(0, cr.jsxs)("div", {
-            ref: mr,
+          children: [(0, Rf.jsxs)("div", {
+            ref: bf,
             className: "FrontlineScoreboard",
-            children: [(0, cr.jsx)(Tr, {}), (0, cr.jsx)(qr, {
-              team: Zr,
-              tickets: dr,
-              goal: Xr,
+            children: [(0, Rf.jsx)(qf, {}), (0, Rf.jsx)(xf, {
+              team: nf,
+              tickets: Ef,
+              goal: sf,
               side: "Friendly"
-            }), (0, cr.jsx)("div", {
+            }), (0, Rf.jsx)("div", {
               className: "FrontlinePoints",
-              children: nr.map((rr => (0, cr.jsx)(Gr, {
+              children: Df.map((ff => (0, Rf.jsx)(yf, {
                 className: "FrontlinePoint",
-                point: rr
-              }, rr[0])))
-            }), (0, cr.jsx)(qr, {
-              team: Sr,
-              tickets: Rr,
-              goal: Xr,
+                point: ff
+              }, ff[0])))
+            }), (0, Rf.jsx)(xf, {
+              team: zf,
+              tickets: af,
+              goal: sf,
               side: "Enemy"
             })]
-          }), (0, cr.jsxs)("div", {
+          }), (0, Rf.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, cr.jsx)(ur, {
-              endsAt: Wr.endsAt
-            }), (0, cr.jsx)("div", {
+            children: [(0, Rf.jsx)(Wf, {
+              endsAt: tf.endsAt
+            }), (0, Rf.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: or("frontlineHud:ticketGoal", {
-                goal: Xr
+              children: If("frontlineHud:ticketGoal", {
+                goal: sf
               })
             })]
           })]
         })
       }));
 
-    function qr(rr) {
+    function xf(ff) {
       let {
-        team: Wr,
-        tickets: or,
-        goal: mr,
-        side: xr
-      } = rr;
+        team: tf,
+        tickets: If,
+        goal: bf,
+        side: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, ar.v)(), Zr = String(or).padStart(3, "0"), dr = Zr.search(/[1-9]/), Rr = -1 === dr ? Zr : Zr.slice(0, dr), gr = Math.min(20, Math.floor(or / mr * 20));
-      return (0, cr.jsxs)("div", {
-        className: lr()("FrontlineTeamScore", xr, `Team-${Wr}`),
-        children: [(0, cr.jsxs)("div", {
+        t: Lf
+      } = (0, lf.B)(), nf = String(If).padStart(3, "0"), Ef = nf.search(/[1-9]/), af = -1 === Ef ? nf : nf.slice(0, Ef), df = Math.min(20, Math.floor(If / bf * 20));
+      return (0, Rf.jsxs)("div", {
+        className: Of()("FrontlineTeamScore", ef, `Team-${tf}`),
+        children: [(0, Rf.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, cr.jsx)("span", {
+          children: [(0, Rf.jsx)("span", {
             className: "Lead",
-            children: Rr
-          }), -1 !== dr && Zr.slice(dr)]
-        }), (0, cr.jsxs)("div", {
+            children: af
+          }), -1 !== Ef && nf.slice(Ef)]
+        }), (0, Rf.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, cr.jsx)("div", {
+          children: [(0, Rf.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: Vr(br[Wr])
-          }), (0, cr.jsx)(Hr, {
+            children: Lf(Pf[tf])
+          }), (0, Rf.jsx)(Mf, {
             segments: 20,
-            lit: gr
+            lit: df
           })]
         })]
       })
     }
 
-    function Hr(rr) {
+    function Mf(ff) {
       let {
-        segments: Wr,
-        lit: or
-      } = rr;
-      return (0, cr.jsx)("div", {
+        segments: tf,
+        lit: If
+      } = ff;
+      return (0, Rf.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: Wr
-        }, ((rr, Wr) => (0, cr.jsx)("i", {
-          className: lr()({
-            Lit: Wr < or
+          length: tf
+        }, ((ff, tf) => (0, Rf.jsx)("i", {
+          className: Of()({
+            Lit: tf < If
           })
-        }, Wr)))
+        }, tf)))
       })
     }
 
-    function ur(rr) {
+    function Wf(ff) {
       let {
-        endsAt: Wr
-      } = rr;
-      const or = (0, Ar.i)(Wr);
-      return (0, cr.jsx)("div", {
-        className: lr()("FrontlineClock", {
-          Urgent: or <= 60
+        endsAt: tf
+      } = ff;
+      const If = (0, Qf.f)(tf);
+      return (0, Rf.jsx)("div", {
+        className: Of()("FrontlineClock", {
+          Urgent: If <= 60
         }),
-        children: (0, Ar.d)(or)
+        children: (0, Qf.b)(If)
       })
     }
 
-    function Tr() {
-      return (0, cr.jsxs)(cr.Fragment, {
-        children: [(0, cr.jsx)("i", {
+    function qf() {
+      return (0, Rf.jsxs)(Rf.Fragment, {
+        children: [(0, Rf.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, cr.jsx)("i", {
+        }), (0, Rf.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var Yr = or(64295);
-    class sr {
-      constructor(rr) {
-        this.hud = rr, this.points = new Yr.b({
+    var gf = If(64527);
+    class pf {
+      constructor(ff) {
+        this.hud = ff, this.points = new gf.e({
           labels: "FrontlinePointMarkerLabels",
-          QS: "FrontlinePointMarkerDistance"
+          UD: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(rr, Wr) {
-        this.points.setRender(rr);
-        const or = this.hud.getScoreboard().wire;
-        if ("scoreboard" === or[0] && this.points.hasMarkers())
-          for (const [mr, , , , , , xr] of or[6]) xr && this.points.update(mr, xr[0], xr[1] + 2.5, xr[2], Wr)
+      frame(ff, tf) {
+        this.points.setRender(ff);
+        const If = this.hud.getScoreboard().wire;
+        if ("scoreboard" === If[0] && this.points.hasMarkers())
+          for (const [bf, , , , , , ef] of If[6]) ef && this.points.update(bf, ef[0], ef[1] + 2.5, ef[2], tf)
       }
     }
-    var yr = or(8644),
-      ir = or(4485);
-    const Pr = "frontlineRoundEndChanged";
-    class jr {
+    var Ff = If(8556),
+      Hf = If(4465);
+    const ft = "frontlineRoundEndChanged";
+    class tt {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -904,286 +904,286 @@ export const modules = {
       getView() {
         return this.view
       }
-      Tn(rr) {
-        const Wr = "roundEnd" === rr[0] ? performance.now() + rr[5] : 0;
+      Fs(ff) {
+        const tf = "roundEnd" === ff[0] ? performance.now() + ff[5] : 0;
         this.view = {
-          wire: rr,
+          wire: ff,
           key: this.view.key + 1,
-          endsAt: Wr
-        }, Xr.l.Un(Pr, this.view, !0)
+          endsAt: tf
+        }, sf.f.Os(ft, this.view, !0)
       }
     }
-    var rW = or(3732);
-    const WW = (0, xr.lazy)((() => (0, ir.b)(Promise.all([or.e(287), or.e(255)]).then((() => or(66476))), (rr => rr.FrontlineMvpLineup)))),
-      oW = [4800, 4e3, 3200],
-      mW = [1, 0, 2],
-      xW = {
+    var It = If(3716);
+    const bt = (0, ef.lazy)((() => (0, Hf.b)(Promise.all([If.e(287), If.e(255)]).then((() => If(66660))), (ff => ff.FrontlineMvpLineup)))),
+      et = [4800, 4e3, 3200],
+      Lt = [1, 0, 2],
+      nt = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      VW = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      Et = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function ZW(rr) {
+    function dt(ff) {
       let {
-        controller: Wr
-      } = rr;
-      const or = (0, Cr.i)(Pr, Wr.getView()),
-        mr = (0, Ar.g)(or.endsAt);
-      return "roundEnd" !== or.wire[0] || 1e3 * mr < -2e3 ? null : (0, cr.jsx)(dW, {
-        wire: or.wire,
-        secondsLeft: Math.max(0, Math.ceil(mr))
-      }, or.key)
+        controller: tf
+      } = ff;
+      const If = (0, Bf.f)(ft, tf.getView()),
+        bf = (0, Qf.e)(If.endsAt);
+      return "roundEnd" !== If.wire[0] || 1e3 * bf < -2e3 ? null : (0, Rf.jsx)(ct, {
+        wire: If.wire,
+        secondsLeft: Math.max(0, Math.ceil(bf))
+      }, If.key)
     }
-    const dW = (0, xr.memo)((function(rr) {
+    const ct = (0, ef.memo)((function(ff) {
       let {
-        wire: Wr,
-        secondsLeft: or
-      } = rr;
+        wire: tf,
+        secondsLeft: If
+      } = ff;
       const {
-        t: Vr
-      } = (0, ar.v)();
-      (0, xr.useEffect)((() => (0, rW.f)()), []);
-      const [, Zr, dr, Rr, gr, , Xr, nr] = Wr, Sr = (0, xr.useMemo)((() => mW.filter((rr => rr < nr.length))), [nr]), Er = (0, xr.useMemo)((() => Sr.map((rr => {
-        const [, , , , , Wr, or] = nr[rr];
+        t: Lf
+      } = (0, lf.B)();
+      (0, ef.useEffect)((() => (0, It.e)()), []);
+      const [, nf, Ef, af, df, , sf, Df] = tf, zf = (0, ef.useMemo)((() => Lt.filter((ff => ff < Df.length))), [Df]), uf = (0, ef.useMemo)((() => zf.map((ff => {
+        const [, , , , , tf, If] = Df[ff];
         return {
-          cosmetics: mr.map(((rr, or) => [rr, Wr[or]])),
-          size: 0 === rr ? 1.15 : .85,
+          cosmetics: bf.map(((ff, If) => [ff, tf[If]])),
+          size: 0 === ff ? 1.15 : .85,
           heldGun: {
-            name: or,
-            aimed: 0 === rr
+            name: If,
+            aimed: 0 === ff
           },
-          showAfterMs: oW[rr]
+          showAfterMs: et[ff]
         }
-      }))), [nr, Sr]);
-      return (0, cr.jsxs)("div", {
-        className: lr()("FrontlineRoundEnd", `Result-${Zr}`),
+      }))), [Df, zf]);
+      return (0, Rf.jsxs)("div", {
+        className: Of()("FrontlineRoundEnd", `Result-${nf}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, cr.jsx)("div", {
+        children: [(0, Rf.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, cr.jsxs)("div", {
+        }), (0, Rf.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, cr.jsxs)("div", {
+          children: [(0, Rf.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, cr.jsx)("i", {
+            children: [(0, Rf.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, cr.jsx)("i", {
+            }), (0, Rf.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (Br = Vr(xW[Zr]), /\p{Script=Arabic}/u.test(Br) ? [Br] : (0, yr.e)(Br)).map(((rr, Wr) => (0, cr.jsx)("span", {
+            }), (Xf = Lf(nt[nf]), /\p{Script=Arabic}/u.test(Xf) ? [Xf] : (0, Ff.b)(Xf)).map(((ff, tf) => (0, Rf.jsx)("span", {
               style: {
-                "--letter": Wr
+                "--letter": tf
               },
-              children: rr
-            }, Wr)))]
-          }), (0, cr.jsxs)("div", {
+              children: ff
+            }, tf)))]
+          }), (0, Rf.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [dr && "victory" === Zr && (0, cr.jsx)("span", {
+            children: [Ef && "victory" === nf && (0, Rf.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: Vr("frontlineRoundEnd:comeback")
-            }), (0, cr.jsxs)("span", {
+              children: Lf("frontlineRoundEnd:comeback")
+            }), (0, Rf.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, cr.jsx)("b", {
+              children: [(0, Rf.jsx)("b", {
                 className: "Friendly",
-                children: Rr
-              }), " \u2013 ", (0, cr.jsx)("b", {
+                children: af
+              }), " \u2013 ", (0, Rf.jsx)("b", {
                 className: "Enemy",
-                children: gr
+                children: df
               })]
             })]
           })]
-        }), Sr.length > 0 && (0, cr.jsxs)("div", {
+        }), zf.length > 0 && (0, Rf.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": Sr.length
+            "--columns": zf.length
           },
-          children: [(0, cr.jsx)(xr.Suspense, {
+          children: [(0, Rf.jsx)(ef.Suspense, {
             fallback: null,
-            children: (0, cr.jsx)(WW, {
+            children: (0, Rf.jsx)(bt, {
               className: "FrontlineRoundEndLineup",
-              players: Er
+              players: uf
             })
-          }), Sr.map((rr => (0, cr.jsx)(RW, {
-            mvp: nr[rr],
-            place: rr
-          }, rr)))]
-        }), (0, cr.jsx)("div", {
+          }), zf.map((ff => (0, Rf.jsx)(st, {
+            mvp: Df[ff],
+            place: ff
+          }, ff)))]
+        }), (0, Rf.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: Vr("frontlineRoundEnd:nextFront", {
-            map: Xr,
-            seconds: String(or)
+          children: Lf("frontlineRoundEnd:nextFront", {
+            map: sf,
+            seconds: String(If)
           })
         })]
       });
-      var Br
+      var Xf
     }));
 
-    function RW(rr) {
+    function st(ff) {
       let {
-        mvp: Wr,
-        place: or
-      } = rr;
+        mvp: tf,
+        place: If
+      } = ff;
       const {
-        t: mr
-      } = (0, ar.v)(), [xr, Vr, Zr, dr, Rr] = Wr, [gr, Xr] = mr(function(rr, Wr) {
-        return 1 === Wr && "damage" !== rr ? `frontlineRoundEnd:${rr}One` : `frontlineRoundEnd:${rr}`
-      }(Zr, dr), {
+        t: bf
+      } = (0, lf.B)(), [ef, Lf, nf, Ef, af] = tf, [df, sf] = bf(function(ff, tf) {
+        return 1 === tf && "damage" !== ff ? `frontlineRoundEnd:${ff}One` : `frontlineRoundEnd:${ff}`
+      }(nf, Ef), {
         name: "\0",
-        count: dr.toLocaleString()
+        count: Ef.toLocaleString()
       }).split("\0");
-      return (0, cr.jsxs)("div", {
-        className: lr()("FrontlineMvpCard", `Place-${or+1}`, `Team-${Vr}`),
+      return (0, Rf.jsxs)("div", {
+        className: Of()("FrontlineMvpCard", `Place-${If+1}`, `Team-${Lf}`),
         style: {
-          "--revealMs": `${oW[or]}ms`
+          "--revealMs": `${et[If]}ms`
         },
-        children: [(0, cr.jsx)("i", {
+        children: [(0, Rf.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, cr.jsx)("i", {
+        }), (0, Rf.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, cr.jsx)("div", {
+        }), (0, Rf.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: mr(VW[or])
-        }), (0, cr.jsxs)("div", {
+          children: bf(Et[If])
+        }), (0, Rf.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [gr, (0, cr.jsx)("span", {
+          children: [df, (0, Rf.jsx)("span", {
             className: "FrontlineMvpName",
-            children: xr
-          }), Xr]
-        }), (0, cr.jsx)("div", {
+            children: ef
+          }), sf]
+        }), (0, Rf.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: Rr
+          children: af
         })]
       })
     }
-    const gW = function(rr, Wr, or, mr) {
+    const Dt = function(ff, tf, If, bf) {
       let {
-        localPlayerId: dr
-      } = mr;
-      const Rr = new hr,
-        gr = new jr;
-      let Xr = null,
-        nr = null,
-        Sr = null,
-        Er = null,
-        Br = null,
-        Nr = [!1, !1];
-      const Ur = () => {
-        var rr, Wr;
-        const [or, mr] = Nr;
-        null === (rr = nr) || void 0 === rr || rr.YF(!or), null === (Wr = Sr) || void 0 === Wr || Wr.YF(!mr)
+        localPlayerId: Ef
+      } = bf;
+      const af = new jf,
+        df = new tt;
+      let sf = null,
+        Df = null,
+        zf = null,
+        uf = null,
+        Xf = null,
+        of = [!1, !1];
+      const Cf = () => {
+        var ff, tf;
+        const [If, bf] = of;
+        null === (ff = Df) || void 0 === ff || ff.XT(!If), null === (tf = zf) || void 0 === tf || tf.XT(!bf)
       };
       return {
-        onCreate: rr => {
-          Xr = rr, nr = new Kr(rr, dr), Sr = new Zr.d(rr, dr), Er = new sr(Rr), Ur(), Br = (0, Vr.P)((0, xr.createElement)(xr.Fragment, null, (0, xr.createElement)(vr, {
-            hud: Rr,
-            crosshair: nr,
-            damage: Sr,
-            markers: Er
-          }), (0, xr.createElement)(ZW, {
-            controller: gr
+        onCreate: ff => {
+          sf = ff, Df = new rf(ff, Ef), zf = new nf.d(ff, Ef), uf = new pf(af), Cf(), Xf = (0, Lf.R)((0, ef.createElement)(ef.Fragment, null, (0, ef.createElement)(Nf, {
+            hud: af,
+            crosshair: Df,
+            damage: zf,
+            markers: uf
+          }), (0, ef.createElement)(dt, {
+            controller: df
           })))
         },
         onClose: () => {
-          var rr, Wr, or, mr;
-          null === (rr = Br) || void 0 === rr || rr(), null === (Wr = nr) || void 0 === Wr || Wr.dispose(), nr = null, null === (or = Sr) || void 0 === or || or.dispose(), Sr = null, null === (mr = Er) || void 0 === mr || mr.points.dispose(), Er = null, Xr = null
+          var ff, tf, If, bf;
+          null === (ff = Xf) || void 0 === ff || ff(), null === (tf = Df) || void 0 === tf || tf.dispose(), Df = null, null === (If = zf) || void 0 === If || If.dispose(), zf = null, null === (bf = uf) || void 0 === bf || bf.points.dispose(), uf = null, sf = null
         },
-        onAfterRender: (rr, Wr) => {
-          var or, mr, xr, Vr, Zr;
-          null === (or = nr) || void 0 === or || or.frame(rr, Wr.tanHalfFovY), null === (mr = Sr) || void 0 === mr || mr.frame(Wr.cameraHeading), null === (xr = Er) || void 0 === xr || xr.frame(Wr, null !== (Vr = null === (Zr = Xr) || void 0 === Zr ? void 0 : Zr.getPositionView(dr)) && void 0 !== Vr ? Vr : null)
+        onAfterRender: (ff, tf) => {
+          var If, bf, ef, Lf, nf;
+          null === (If = Df) || void 0 === If || If.frame(ff, tf.tanHalfFovY), null === (bf = zf) || void 0 === bf || bf.frame(tf.cameraHeading), null === (ef = uf) || void 0 === ef || ef.frame(tf, null !== (Lf = null === (nf = sf) || void 0 === nf ? void 0 : nf.getPositionView(Ef)) && void 0 !== Lf ? Lf : null)
         },
-        onReceivedMessageFromServer: (rr, Wr) => {
-          "frontlineHud" === rr ? Rr.Tn(Wr) : "frontlineScoreboard" === rr ? Rr.receiveScoreboard(Wr) : "frontlineRoundEnd" === rr ? gr.Tn(Wr) : "frontlinePrefs" === rr && (Nr = Wr, Ur())
+        onReceivedMessageFromServer: (ff, tf) => {
+          "frontlineHud" === ff ? af.Fs(tf) : "frontlineScoreboard" === ff ? af.receiveScoreboard(tf) : "frontlineRoundEnd" === ff ? df.Fs(tf) : "frontlinePrefs" === ff && (of = tf, Cf())
         }
       }
     }
   },
-  40055: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      h: () => Vr
+  40070: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      g: () => Lf
     });
-    var mr = or(68);
-    class xr {
+    var bf = If(77);
+    class ef {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(rr) {
-        if (rr !== this.value) {
-          this.value = rr;
-          for (const rr of this.listeners) rr()
+      set(ff) {
+        if (ff !== this.value) {
+          this.value = ff;
+          for (const ff of this.listeners) ff()
         }
       }
-      claim(rr) {
-        return this.set(rr), () => {
-          this.value === rr && this.set(null)
+      claim(ff) {
+        return this.set(ff), () => {
+          this.value === ff && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
     }
 
-    function Vr(rr) {
-      const [Wr, or] = (0, mr.useState)((() => rr.get()));
-      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
-        or(rr.get())
-      })))), [rr]), Wr
+    function Lf(ff) {
+      const [tf, If] = (0, bf.useState)((() => ff.get()));
+      return (0, bf.useEffect)((() => (If(ff.get()), ff.subscribe((() => {
+        If(ff.get())
+      })))), [ff]), tf
     }
   },
-  8644: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => xr
+  8556: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => ef
     });
-    const mr = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const bf = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function xr(rr) {
-      return null === mr ? Array.from(rr) : Array.from(mr.segment(rr), (rr => {
+    function ef(ff) {
+      return null === bf ? Array.from(ff) : Array.from(bf.segment(ff), (ff => {
         let {
-          segment: Wr
-        } = rr;
-        return Wr
+          segment: tf
+        } = ff;
+        return tf
       }))
     }
   },
-  64064: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      h: () => Vr
+  64294: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      d: () => Lf
     });
-    const mr = new WeakMap;
+    const bf = new WeakMap;
 
-    function xr(rr) {
-      let Wr = mr.get(rr);
-      return Wr || (Wr = {
-        hidden: rr.hidden,
+    function ef(ff) {
+      let tf = bf.get(ff);
+      return tf || (tf = {
+        hidden: ff.hidden,
         x: NaN,
         y: NaN
-      }, mr.set(rr, Wr)), Wr
+      }, bf.set(ff, tf)), tf
     }
 
-    function Vr(rr, Wr) {
-      const or = xr(rr);
-      or.hidden !== Wr && (or.hidden = Wr, rr.hidden = Wr)
+    function Lf(ff, tf) {
+      const If = ef(ff);
+      If.hidden !== tf && (If.hidden = tf, ff.hidden = tf)
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = xr(rr);
-      mr.x === Wr && mr.y === or || (mr.x = Wr, mr.y = or, rr.style.translate = `${Wr}vw ${or}vh`)
+    function nf(ff, tf, If) {
+      const bf = ef(ff);
+      bf.x === tf && bf.y === If || (bf.x = tf, bf.y = If, ff.style.translate = `${tf}vw ${If}vh`)
     }
   },
-  41124: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr
+  41094: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf
     });
-    const mr = {
+    const bf = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1345,4 +1345,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

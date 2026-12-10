@@ -1,97 +1,97 @@
 export const id = 153;
 export const ids = [153];
 export const modules = {
-  40521: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Ur,
-      i: () => Fr
+  40528: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Cf,
+      c: () => Kf
     });
-    or(37337);
-    var mr = or(68),
-      xr = or(1725),
-      Vr = or(2321),
-      Zr = or(2376),
-      dr = or(20),
-      Rr = or(3951),
-      gr = or(40527),
-      Xr = or(40530),
-      nr = or(37320),
-      Sr = or(37328),
-      Er = or(37346),
-      Br = or(37342);
-    var Nr = or(1425);
-    const Ur = (0, mr.memo)((function() {
-      var rr;
+    If(37340);
+    var bf = If(77),
+      ef = If(1761),
+      Lf = If(2412),
+      nf = If(2455),
+      Ef = If(22),
+      af = If(3952),
+      df = If(40532),
+      sf = If(40535),
+      Df = If(37323),
+      zf = If(37333),
+      uf = If(37346),
+      Xf = If(37343);
+    var of = If(1474);
+    const Cf = (0, bf.memo)((function() {
+      var ff;
       const {
-        isTouchScreen: Wr,
-        clientEscMenuOptions: or,
-        scriptedCameraFacing: Vr,
-        crosshairShownOverride: Ur,
-        crosshairGameView: Dr
-      } = (0, dr.s)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), pr = (0, Rr.n)("gunshotOrigin"), Kr = (0, mr.useRef)(null), Lr = (0, mr.useRef)(!1), [lr, Qr] = (0, mr.useState)(zr);
-      (0, xr.e)("cameraZoomSet", Qr), (0, mr.useEffect)((() => {
-        Qr(zr())
+        isTouchScreen: tf,
+        clientEscMenuOptions: If,
+        scriptedCameraFacing: Lf,
+        crosshairShownOverride: Cf,
+        crosshairGameView: Uf
+      } = (0, Ef.m)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), Jf = (0, af.j)("gunshotOrigin"), rf = (0, bf.useRef)(null), Tf = (0, bf.useRef)(!1), [Of, kf] = (0, bf.useState)(wf);
+      (0, ef.e)("cameraZoomSet", kf), (0, bf.useEffect)((() => {
+        kf(wf())
       }), []);
-      const ar = (0, Zr.j)("heldItemAim"),
-        Cr = (0, Er.m)(),
-        Ar = (0, Rr.n)("_spectatorHud"),
-        wr = null !== (rr = null === Ar || void 0 === Ar ? void 0 : Ar.watchingId) && void 0 !== rr ? rr : null,
-        Or = !0 === (null === Ar || void 0 === Ar ? void 0 : Ar.close),
-        kr = null === Ar || void 0 === Ar ? void 0 : Ar.viewedCrosshair,
-        hr = null === Ar || void 0 === Ar ? void 0 : Ar.holdsGun,
-        cr = (0, mr.useMemo)((() => function(rr, Wr) {
-          if (null === rr || void 0 === rr || null === rr.watchingId || !rr.close) return null;
-          const or = void 0 === rr.viewedCrosshair ? null : (0, Br.g)(rr.viewedCrosshair);
+      const lf = (0, nf.i)("heldItemAim"),
+        Bf = (0, uf.l)(),
+        Qf = (0, af.j)("_spectatorHud"),
+        Af = null !== (ff = null === Qf || void 0 === Qf ? void 0 : Qf.watchingId) && void 0 !== ff ? ff : null,
+        Sf = !0 === (null === Qf || void 0 === Qf ? void 0 : Qf.close),
+        Vf = null === Qf || void 0 === Qf ? void 0 : Qf.viewedCrosshair,
+        jf = null === Qf || void 0 === Qf ? void 0 : Qf.holdsGun,
+        Rf = (0, bf.useMemo)((() => function(ff, tf) {
+          if (null === ff || void 0 === ff || null === ff.watchingId || !ff.close) return null;
+          const If = void 0 === ff.viewedCrosshair ? null : (0, Xf.f)(ff.viewedCrosshair);
           return {
-            settings: null !== or && void 0 !== or ? or : Wr,
-            gun: !0 === rr.holdsGun
+            settings: null !== If && void 0 !== If ? If : tf,
+            gun: !0 === ff.holdsGun
           }
         }({
-          watchingId: wr,
-          close: Or,
-          viewedCrosshair: kr,
-          holdsGun: hr
-        }, Cr)), [wr, Or, kr, hr, Cr]),
-        br = null === cr ? ar.gun : cr.gun,
-        Gr = null === cr ? Cr : cr.settings,
-        tr = (0, mr.useRef)(Gr);
-      tr.current = Gr;
-      const er = (0, mr.useRef)(!0);
-      er.current = null === cr;
-      const [Ir, vr] = (0, mr.useState)(!1);
-      (0, mr.useEffect)((() => (0, Xr.f)("crosshairAccuracy", Fr)), []), (0, xr.e)("mouseState", (rr => {
+          watchingId: Af,
+          close: Sf,
+          viewedCrosshair: Vf,
+          holdsGun: jf
+        }, Bf)), [Af, Sf, Vf, jf, Bf]),
+        Pf = null === Rf ? lf.gun : Rf.gun,
+        yf = null === Rf ? Bf : Rf.settings,
+        mf = (0, bf.useRef)(yf);
+      mf.current = yf;
+      const hf = (0, bf.useRef)(!0);
+      hf.current = null === Rf;
+      const [vf, Nf] = (0, bf.useState)(!1);
+      (0, bf.useEffect)((() => (0, sf.i)("crosshairAccuracy", Kf)), []), (0, ef.e)("mouseState", (ff => {
         let {
-          isDown: Wr
-        } = rr;
-        const or = Wr && er.current;
-        Lr.current = or, Kr.current && (Kr.current.style.transform = (0, Sr.e)(or, tr.current.growOnClick)), "shapes" === tr.current.style && vr(or)
+          isDown: tf
+        } = ff;
+        const If = tf && hf.current;
+        Tf.current = If, rf.current && (rf.current.style.transform = (0, zf.g)(If, mf.current.growOnClick)), "shapes" === mf.current.style && Nf(If)
       }));
-      const Mr = (0, nr.d)(Wr, or.touchActionButtons),
-        Jr = (0, gr.c)(Dr, Ur);
-      if (null !== cr) {
-        if (!1 === Jr) return null
+      const Gf = (0, Df.h)(tf, If.touchActionButtons),
+        Zf = (0, df.c)(Uf, Cf);
+      if (null !== Rf) {
+        if (!1 === Zf) return null
       } else {
-        if (!(null !== Jr && void 0 !== Jr ? Jr : (0, gr.g)(ar, lr > 1, Mr, pr))) return null;
-        if ("movement" === Vr || "cursor" === Vr) return null
+        if (!(null !== Zf && void 0 !== Zf ? Zf : (0, df.i)(lf, Of > 1, Gf, Jf))) return null;
+        if ("movement" === Lf || "cursor" === Lf) return null
       }
-      return (0, Nr.jsxs)(Nr.Fragment, {
-        children: [br && (0, Nr.jsx)(fr, {
-          custom: Gr.forGuns && "shapes" === Gr.style ? Gr : null,
-          touch: Wr,
-          watched: null !== cr
-        }), !br && (0, Nr.jsx)(Sr.c, {
-          settings: Gr,
-          touch: Wr,
-          pressRef: Kr,
-          pressed: "shapes" === Gr.style ? Ir : Lr.current
+      return (0, of.jsxs)(of.Fragment, {
+        children: [Pf && (0, of.jsx)(Yf, {
+          custom: yf.forGuns && "shapes" === yf.style ? yf : null,
+          touch: tf,
+          watched: null !== Rf
+        }), !Pf && (0, of.jsx)(zf.e, {
+          settings: yf,
+          touch: tf,
+          pressRef: rf,
+          pressed: "shapes" === yf.style ? vf : Tf.current
         })]
       })
     }));
 
-    function zr() {
-      return Vr.gameBridge.lookup("cameraZoom", null)
+    function wf() {
+      return Lf.gameBridge.lookup("cameraZoom", null)
     }
-    const Dr = [{
+    const Uf = [{
         current: null
       }, {
         current: null
@@ -100,349 +100,349 @@ export const modules = {
       }, {
         current: null
       }],
-      pr = {
+      Jf = {
         current: null
       },
-      Kr = {
+      rf = {
         current: null
       };
-    let Lr = 0,
-      lr = 0,
-      Qr = !1;
+    let Tf = 0,
+      Of = 0,
+      kf = !1;
 
-    function Fr(rr) {
-      lr = rr, Dr[0].current || pr.current || Kr.current ? Ar(ar()) : Lr = rr
+    function Kf(ff) {
+      Of = ff, Uf[0].current || Jf.current || rf.current ? Qf(lf()) : Tf = ff
     }
 
-    function ar() {
-      return Qr ? 0 : lr
+    function lf() {
+      return kf ? 0 : Of
     }
 
-    function Cr(rr) {
-      return ((0, gr.d)(rr) - (0, gr.d)(0)) * window.innerHeight / 100
+    function Bf(ff) {
+      return ((0, df.f)(ff) - (0, df.f)(0)) * window.innerHeight / 100
     }
 
-    function Ar(rr) {
-      var Wr;
-      if (null === (Wr = Kr.current) || void 0 === Wr || Wr.call(Kr, Cr(rr)), Dr[0].current) {
-        const Wr = `${(0,gr.d)(rr)}vh`;
-        Dr[0].current.style.transform = `translateX(calc(0px - ${Wr}))`, Dr[1].current.style.transform = `translateX(calc(0px + ${Wr}))`, Dr[2].current.style.transform = `translateY(calc(0px - ${Wr}))`, Dr[3].current.style.transform = `translateY(calc(0px + ${Wr}))`
+    function Qf(ff) {
+      var tf;
+      if (null === (tf = rf.current) || void 0 === tf || tf.call(rf, Bf(ff)), Uf[0].current) {
+        const tf = `${(0,df.f)(ff)}vh`;
+        Uf[0].current.style.transform = `translateX(calc(0px - ${tf}))`, Uf[1].current.style.transform = `translateX(calc(0px + ${tf}))`, Uf[2].current.style.transform = `translateY(calc(0px - ${tf}))`, Uf[3].current.style.transform = `translateY(calc(0px + ${tf}))`
       }
-      pr.current && (pr.current.style.filter = `blur(${Math.round(rr/10)}px)`)
+      Jf.current && (Jf.current.style.filter = `blur(${Math.round(ff/10)}px)`)
     }
 
-    function fr(rr) {
+    function Yf(ff) {
       let {
-        custom: Wr,
-        touch: or,
-        watched: Vr
-      } = rr;
-      const Zr = (0, xr.i)("aimingOverlay", "none"),
-        dr = "1.2vh",
-        Rr = "0.3vh";
-      (0, mr.useEffect)((() => {
-        Lr && !Qr && Ar(Lr)
+        custom: tf,
+        touch: If,
+        watched: Lf
+      } = ff;
+      const nf = (0, ef.f)("aimingOverlay", "none"),
+        Ef = "1.2vh",
+        af = "0.3vh";
+      (0, bf.useEffect)((() => {
+        Tf && !kf && Qf(Tf)
       }), []);
-      const gr = (0, mr.useRef)(null !== Wr),
-        Xr = (0, mr.useRef)(!1);
-      return (0, mr.useLayoutEffect)((() => {
-        var rr;
-        (Qr = Vr, Wr) ? null === (rr = Kr.current) || void 0 === rr || rr.call(Kr, Cr(ar())): (gr.current || Vr || Xr.current) && Ar(ar());
-        gr.current = null !== Wr, Xr.current = Vr
-      }), [Wr, Vr]), (0, mr.useLayoutEffect)((() => () => {
-        Qr = !1
-      }), []), (0, Nr.jsxs)(Nr.Fragment, {
-        children: ["sniper" === Zr && (0, Nr.jsxs)("div", {
-          ref: pr,
+      const df = (0, bf.useRef)(null !== tf),
+        sf = (0, bf.useRef)(!1);
+      return (0, bf.useLayoutEffect)((() => {
+        var ff;
+        (kf = Lf, tf) ? null === (ff = rf.current) || void 0 === ff || ff.call(rf, Bf(lf())): (df.current || Lf || sf.current) && Qf(lf());
+        df.current = null !== tf, sf.current = Lf
+      }), [tf, Lf]), (0, bf.useLayoutEffect)((() => () => {
+        kf = !1
+      }), []), (0, of.jsxs)(of.Fragment, {
+        children: ["sniper" === nf && (0, of.jsxs)("div", {
+          ref: Jf,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, Nr.jsx)("div", {
+          children: [(0, of.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, Nr.jsx)("div", {
+          }), (0, of.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, Nr.jsx)("div", {
+          }), (0, of.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, Nr.jsx)("div", {
+          }), (0, of.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, Nr.jsxs)("div", {
+        }), (0, of.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === Zr ? 0 : 1
+            opacity: "sniper" === nf ? 0 : 1
           },
-          children: [Wr && (0, Nr.jsx)(Sr.c, {
-            settings: Wr,
-            touch: or,
-            spreadRef: Kr
-          }), !Wr && (0, Nr.jsxs)(Nr.Fragment, {
-            children: [(0, Nr.jsx)("div", {
+          children: [tf && (0, of.jsx)(zf.e, {
+            settings: tf,
+            touch: If,
+            spreadRef: rf
+          }), !tf && (0, of.jsxs)(of.Fragment, {
+            children: [(0, of.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: dr,
-                height: Rr,
+                width: Ef,
+                height: af,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Dr[0]
-            }), (0, Nr.jsx)("div", {
+              ref: Uf[0]
+            }), (0, of.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: dr,
-                height: Rr,
+                width: Ef,
+                height: af,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Dr[1]
-            }), (0, Nr.jsx)("div", {
+              ref: Uf[1]
+            }), (0, of.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Rr,
-                height: dr,
+                width: af,
+                height: Ef,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Dr[2]
-            }), (0, Nr.jsx)("div", {
+              ref: Uf[2]
+            }), (0, of.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Rr,
-                height: dr,
+                width: af,
+                height: Ef,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Dr[3]
+              ref: Uf[3]
             })]
           })]
         })]
       })
     }
   },
-  37328: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Nr,
-      e: () => Br
+  37333: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of,
+      g: () => Xf
     });
-    or(37337);
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(68),
-      Zr = or(37326);
+    If(37340);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(77),
+      nf = If(37330);
 
-    function dr(rr, Wr) {
-      return Math.max(1, Math.round(rr * Wr))
+    function Ef(ff, tf) {
+      return Math.max(1, Math.round(ff * tf))
     }
 
-    function Rr(rr, Wr) {
-      const or = Wr * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        mr = function(rr, Wr) {
-          if (rr.lines) return dr(rr.lineThickness, Wr) % 2;
-          if (rr.dot) return dr(rr.dotSize, Wr) % 2;
-          return gr(rr, Wr) % 2
-        }(rr, Wr),
-        xr = Xr(rr.lineThickness * or, mr),
-        Vr = dr(rr.lineLength, or),
-        Zr = Math.round(rr.gap * or),
-        Rr = rr.outline > 0 ? dr(rr.outline, or) : 0,
-        Sr = [];
-      if (rr.lines && (Sr.push({
-          x: xr + Zr,
+    function af(ff, tf) {
+      const If = tf * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        bf = function(ff, tf) {
+          if (ff.lines) return Ef(ff.lineThickness, tf) % 2;
+          if (ff.dot) return Ef(ff.dotSize, tf) % 2;
+          return df(ff, tf) % 2
+        }(ff, tf),
+        ef = sf(ff.lineThickness * If, bf),
+        Lf = Ef(ff.lineLength, If),
+        nf = Math.round(ff.gap * If),
+        af = ff.outline > 0 ? Ef(ff.outline, If) : 0,
+        zf = [];
+      if (ff.lines && (zf.push({
+          x: ef + nf,
           y: 0,
-          w: Vr,
-          h: xr,
+          w: Lf,
+          h: ef,
           arm: "right"
-        }), Sr.push({
-          x: -Zr - Vr,
+        }), zf.push({
+          x: -nf - Lf,
           y: 0,
-          w: Vr,
-          h: xr,
+          w: Lf,
+          h: ef,
           arm: "left"
-        }), Sr.push({
+        }), zf.push({
           x: 0,
-          y: xr + Zr,
-          w: xr,
-          h: Vr,
+          y: ef + nf,
+          w: ef,
+          h: Lf,
           arm: "down"
-        }), rr.tStyle || Sr.push({
+        }), ff.tStyle || zf.push({
           x: 0,
-          y: -Zr - Vr,
-          w: xr,
-          h: Vr,
+          y: -nf - Lf,
+          w: ef,
+          h: Lf,
           arm: "up"
-        }), 0 === Zr && Sr.push({
+        }), 0 === nf && zf.push({
           x: 0,
           y: 0,
-          w: xr,
-          h: xr
-        })), rr.dot) {
-        const Wr = Xr(rr.dotSize * or, mr),
-          Vr = rr.lines && 0 === Zr && rr.dotSize > rr.lineThickness ? Math.max(Wr, xr + 2) : Wr,
-          dr = (xr - Vr) / 2;
-        Sr.push({
-          x: dr,
-          y: dr,
-          w: Vr,
-          h: Vr
+          w: ef,
+          h: ef
+        })), ff.dot) {
+        const tf = sf(ff.dotSize * If, bf),
+          Lf = ff.lines && 0 === nf && ff.dotSize > ff.lineThickness ? Math.max(tf, ef + 2) : tf,
+          Ef = (ef - Lf) / 2;
+        zf.push({
+          x: Ef,
+          y: Ef,
+          w: Lf,
+          h: Lf
         })
       }
-      const Er = Sr.map((rr => ({
-        ...rr,
-        x: rr.x - Rr,
-        y: rr.y - Rr,
-        w: rr.w + 2 * Rr,
-        h: rr.h + 2 * Rr
+      const uf = zf.map((ff => ({
+        ...ff,
+        x: ff.x - af,
+        y: ff.y - af,
+        w: ff.w + 2 * af,
+        h: ff.h + 2 * af
       })));
-      let Br = null,
-        Nr = null;
-      if (rr.circle) {
-        const Wr = dr(rr.circleThickness, or),
-          Vr = function(rr, Wr) {
-            return rr + (rr % 2 === Wr ? 0 : 1)
-          }(gr(rr, or), mr),
-          Zr = (xr - Vr) / 2;
-        Br = nr(Zr, Vr, Wr), Rr > 0 && (Nr = nr(Zr - Rr, Vr + 2 * Rr, Wr + 2 * Rr))
+      let Xf = null,
+        of = null;
+      if (ff.circle) {
+        const tf = Ef(ff.circleThickness, If),
+          Lf = function(ff, tf) {
+            return ff + (ff % 2 === tf ? 0 : 1)
+          }(df(ff, If), bf),
+          nf = (ef - Lf) / 2;
+        Xf = Df(nf, Lf, tf), af > 0 && (of = Df(nf - af, Lf + 2 * af, tf + 2 * af))
       }
       return {
-        cell: xr,
-        fills: Sr,
-        outlines: Rr > 0 ? Er : [],
-        ring: Br,
-        ringOutline: Nr
+        cell: ef,
+        fills: zf,
+        outlines: af > 0 ? uf : [],
+        ring: Xf,
+        ringOutline: of
       }
     }
 
-    function gr(rr, Wr) {
-      return Math.round(rr.circleRadius * Wr * 2 + dr(rr.circleThickness, Wr))
+    function df(ff, tf) {
+      return Math.round(ff.circleRadius * tf * 2 + Ef(ff.circleThickness, tf))
     }
 
-    function Xr(rr, Wr) {
-      return Math.max(2 - Wr, 2 * Math.round((rr - Wr) / 2) + Wr)
+    function sf(ff, tf) {
+      return Math.max(2 - tf, 2 * Math.round((ff - tf) / 2) + tf)
     }
 
-    function nr(rr, Wr, or) {
-      const mr = 2 * or >= Wr - 1;
+    function Df(ff, tf, If) {
+      const bf = 2 * If >= tf - 1;
       return {
-        x: rr,
-        y: rr,
-        size: Wr,
-        border: Math.min(or, Math.floor(Wr / 2)),
-        filled: mr
+        x: ff,
+        y: ff,
+        size: tf,
+        border: Math.min(If, Math.floor(tf / 2)),
+        filled: bf
       }
     }
-    var Sr = or(1425);
-    const Er = 1.4;
+    var zf = If(1474);
+    const uf = 1.4;
 
-    function Br(rr, Wr) {
-      return rr && Wr ? `scale(${Er})` : "scale(1)"
+    function Xf(ff, tf) {
+      return ff && tf ? `scale(${uf})` : "scale(1)"
     }
 
-    function Nr(rr) {
-      return "classic" === rr.settings.style ? (0, Sr.jsx)(Dr, {
-        ...rr
-      }) : (0, Sr.jsx)(ar, {
-        ...rr
+    function of(ff) {
+      return "classic" === ff.settings.style ? (0, zf.jsx)(Uf, {
+        ...ff
+      }) : (0, zf.jsx)(lf, {
+        ...ff
       })
     }
-    const Ur = .125;
+    const Cf = .125;
 
-    function zr(rr, Wr) {
-      const or = {};
-      if (rr.color !== Zr.h.color && (or.color = (0, Zr.j)(rr.color)), rr.opacity !== Zr.h.opacity && (or.opacity = rr.opacity / 100), rr.outline !== Zr.h.outline || rr.outlineColor !== Zr.h.outlineColor) {
-        const Wr = rr.outline,
-          mr = (0, Zr.j)(rr.outlineColor);
-        or.textShadow = Wr > 0 ? `-${Wr}px 0 ${mr}, 0 ${Wr}px ${mr}, ${Wr}px 0 ${mr}, 0 -${Wr}px ${mr}` : "none"
+    function wf(ff, tf) {
+      const If = {};
+      if (ff.color !== nf.g.color && (If.color = (0, nf.m)(ff.color)), ff.opacity !== nf.g.opacity && (If.opacity = ff.opacity / 100), ff.outline !== nf.g.outline || ff.outlineColor !== nf.g.outlineColor) {
+        const tf = ff.outline,
+          bf = (0, nf.m)(ff.outlineColor);
+        If.textShadow = tf > 0 ? `-${tf}px 0 ${bf}, 0 ${tf}px ${bf}, ${tf}px 0 ${bf}, 0 -${tf}px ${bf}` : "none"
       }
-      if (rr.size !== Zr.h.size) {
-        const mr = rr.size / 100;
-        or.fontSize = Wr ? `calc(max(1.3rem, 18px) * ${mr})` : `calc(1.3rem * ${mr})`, or.marginTop = `-${Ur}em`, or.transformOrigin = `50% calc(50% + ${Ur}em)`
+      if (ff.size !== nf.g.size) {
+        const bf = ff.size / 100;
+        If.fontSize = tf ? `calc(max(1.3rem, 18px) * ${bf})` : `calc(1.3rem * ${bf})`, If.marginTop = `-${Cf}em`, If.transformOrigin = `50% calc(50% + ${Cf}em)`
       }
-      return or
+      return If
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        settings: Wr,
-        touch: or,
-        inPreview: mr,
-        inEditor: Vr,
-        pressed: Zr = !1,
-        pressRef: dr
-      } = rr;
-      return (0, Sr.jsx)("div", {
-        className: xr()("Crosshair", {
-          Touch: or,
-          CrosshairInPreview: mr,
-          CrosshairInEditor: Vr || mr
+        settings: tf,
+        touch: If,
+        inPreview: bf,
+        inEditor: Lf,
+        pressed: nf = !1,
+        pressRef: Ef
+      } = ff;
+      return (0, zf.jsx)("div", {
+        className: ef()("Crosshair", {
+          Touch: If,
+          CrosshairInPreview: bf,
+          CrosshairInEditor: Lf || bf
         }),
-        ref: dr,
+        ref: Ef,
         style: {
-          transform: Br(Zr, Wr.growOnClick),
-          ...zr(Wr, or)
+          transform: Xf(nf, tf.growOnClick),
+          ...wf(tf, If)
         },
         children: "+"
       })
     }
 
-    function pr(rr, Wr) {
-      return rr / Wr + "px"
+    function Jf(ff, tf) {
+      return ff / tf + "px"
     }
 
-    function Kr(rr, Wr, or, mr) {
+    function rf(ff, tf, If, bf) {
       return {
-        ...Qr(rr, Wr, or),
-        width: pr(rr.w, or),
-        height: pr(rr.h, or),
-        background: mr
+        ...kf(ff, tf, If),
+        width: Jf(ff.w, If),
+        height: Jf(ff.h, If),
+        background: bf
       }
     }
 
-    function Lr(rr, Wr, or) {
+    function Tf(ff, tf, If) {
       return {
-        left: pr(rr.x, Wr),
-        top: pr(rr.y, Wr),
-        width: pr(rr.size, Wr),
-        height: pr(rr.size, Wr),
-        borderWidth: pr(rr.border, Wr),
-        borderColor: or,
-        background: rr.filled ? or : void 0
+        left: Jf(ff.x, tf),
+        top: Jf(ff.y, tf),
+        width: Jf(ff.size, tf),
+        height: Jf(ff.size, tf),
+        borderWidth: Jf(ff.border, tf),
+        borderColor: If,
+        background: ff.filled ? If : void 0
       }
     }
-    const lr = {
+    const Of = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Qr(rr, Wr, or) {
-      const [mr, xr] = rr.arm ? lr[rr.arm] : [0, 0], Vr = Math.round(Wr * or);
+    function kf(ff, tf, If) {
+      const [bf, ef] = ff.arm ? Of[ff.arm] : [0, 0], Lf = Math.round(tf * If);
       return {
-        left: pr(rr.x + mr * Vr, or),
-        top: pr(rr.y + xr * Vr, or)
+        left: Jf(ff.x + bf * Lf, If),
+        top: Jf(ff.y + ef * Lf, If)
       }
     }
 
-    function Fr(rr) {
-      return rr.arm ? {
-        "data-arm": rr.arm,
-        "data-x": rr.x,
-        "data-y": rr.y
+    function Kf(ff) {
+      return ff.arm ? {
+        "data-arm": ff.arm,
+        "data-x": ff.x,
+        "data-y": ff.y
       } : {}
     }
 
-    function ar(rr) {
+    function lf(ff) {
       let {
-        settings: Wr,
-        inPreview: or,
-        inEditor: mr,
-        pressed: dr = !1,
-        spread: gr,
-        spreadRef: Xr
-      } = rr;
-      const nr = (0, Vr.useRef)(null),
+        settings: tf,
+        inPreview: If,
+        inEditor: bf,
+        pressed: Ef = !1,
+        spread: df,
+        spreadRef: sf
+      } = ff;
+      const Df = (0, Lf.useRef)(null),
         {
-          box: Br,
-          dpr: Nr
-        } = function(rr) {
-          const [Wr, or] = (0, Vr.useState)({
+          box: Xf,
+          dpr: of
+        } = function(ff) {
+          const [tf, If] = (0, Lf.useState)({
             box: {
               left: 0,
               top: 0,
@@ -451,200 +451,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Vr.useLayoutEffect)((() => {
-            const Wr = rr.current;
-            if (!Wr) return;
-            const mr = () => {
-              const rr = Wr.getBoundingClientRect(),
-                mr = window.devicePixelRatio || 1;
-              or((Wr => Wr.dpr === mr && Wr.box.left === rr.left && Wr.box.top === rr.top && Wr.box.width === rr.width && Wr.box.height === rr.height ? Wr : {
+          return (0, Lf.useLayoutEffect)((() => {
+            const tf = ff.current;
+            if (!tf) return;
+            const bf = () => {
+              const ff = tf.getBoundingClientRect(),
+                bf = window.devicePixelRatio || 1;
+              If((tf => tf.dpr === bf && tf.box.left === ff.left && tf.box.top === ff.top && tf.box.width === ff.width && tf.box.height === ff.height ? tf : {
                 box: {
-                  left: rr.left,
-                  top: rr.top,
-                  width: rr.width,
-                  height: rr.height
+                  left: ff.left,
+                  top: ff.top,
+                  width: ff.width,
+                  height: ff.height
                 },
-                dpr: mr
+                dpr: bf
               }))
             };
-            mr();
-            const xr = new ResizeObserver(mr);
-            return xr.observe(Wr), window.addEventListener("resize", mr), window.addEventListener("scroll", mr, !0), () => {
-              xr.disconnect(), window.removeEventListener("resize", mr), window.removeEventListener("scroll", mr, !0)
+            bf();
+            const ef = new ResizeObserver(bf);
+            return ef.observe(tf), window.addEventListener("resize", bf), window.addEventListener("scroll", bf, !0), () => {
+              ef.disconnect(), window.removeEventListener("resize", bf), window.removeEventListener("scroll", bf, !0)
             }
-          }), [rr]), Wr
-        }(nr),
-        Ur = (0, Vr.useRef)(Nr);
-      Ur.current = Nr;
-      const zr = Rr(Wr, Nr, dr && Wr.growOnClick ? Er : 1),
-        Dr = function(rr, Wr, or) {
-          const mr = Math.round((rr.left + rr.width / 2) * or - Wr / 2),
-            xr = Math.round((rr.top + rr.height / 2) * or - Wr / 2);
+          }), [ff]), tf
+        }(Df),
+        Cf = (0, Lf.useRef)(of);
+      Cf.current = of;
+      const wf = af(tf, of, Ef && tf.growOnClick ? uf : 1),
+        Uf = function(ff, tf, If) {
+          const bf = Math.round((ff.left + ff.width / 2) * If - tf / 2),
+            ef = Math.round((ff.top + ff.height / 2) * If - tf / 2);
           return {
-            x: mr / or - rr.left,
-            y: xr / or - rr.top
+            x: bf / If - ff.left,
+            y: ef / If - ff.top
           }
-        }(Br, zr.cell, Nr),
-        pr = (0, Zr.j)(Wr.color),
-        lr = (0, Zr.j)(Wr.outlineColor),
-        ar = (0, Vr.useRef)(0);
-      (0, Vr.useLayoutEffect)((() => {
-        if (Xr) return Xr.current = rr => {
-          var Wr;
-          ar.current = rr, null === (Wr = nr.current) || void 0 === Wr || Wr.querySelectorAll("[data-arm]").forEach((Wr => {
-            Object.assign(Wr.style, Qr(function(rr) {
+        }(Xf, wf.cell, of),
+        Jf = (0, nf.m)(tf.color),
+        Of = (0, nf.m)(tf.outlineColor),
+        lf = (0, Lf.useRef)(0);
+      (0, Lf.useLayoutEffect)((() => {
+        if (sf) return sf.current = ff => {
+          var tf;
+          lf.current = ff, null === (tf = Df.current) || void 0 === tf || tf.querySelectorAll("[data-arm]").forEach((tf => {
+            Object.assign(tf.style, kf(function(ff) {
               return {
-                x: Number(rr.dataset.x),
-                y: Number(rr.dataset.y),
-                arm: rr.dataset.arm
+                x: Number(ff.dataset.x),
+                y: Number(ff.dataset.y),
+                arm: ff.dataset.arm
               }
-            }(Wr), rr, Ur.current))
+            }(tf), ff, Cf.current))
           }))
         }, () => {
-          Xr.current = null
+          sf.current = null
         }
-      }), [Xr]);
-      const Cr = null !== gr && void 0 !== gr ? gr : ar.current;
-      return (0, Sr.jsx)("div", {
-        ref: nr,
-        className: xr()("CrosshairShapes", {
-          CrosshairInPreview: or,
-          CrosshairInEditor: mr || or,
-          CrosshairSpreads: void 0 !== Xr
+      }), [sf]);
+      const Bf = null !== df && void 0 !== df ? df : lf.current;
+      return (0, zf.jsx)("div", {
+        ref: Df,
+        className: ef()("CrosshairShapes", {
+          CrosshairInPreview: If,
+          CrosshairInEditor: bf || If,
+          CrosshairSpreads: void 0 !== sf
         }),
-        children: (0, Sr.jsx)("div", {
+        children: (0, zf.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Dr.x,
-            top: Dr.y,
-            opacity: Wr.opacity / 100
+            left: Uf.x,
+            top: Uf.y,
+            opacity: tf.opacity / 100
           },
-          children: (0, Sr.jsxs)("div", {
+          children: (0, zf.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [zr.ringOutline && (0, Sr.jsx)("div", {
+            children: [wf.ringOutline && (0, zf.jsx)("div", {
               className: "CrosshairRing",
-              style: Lr(zr.ringOutline, Nr, lr)
-            }), zr.outlines.map(((rr, Wr) => (0, Sr.jsx)("div", {
+              style: Tf(wf.ringOutline, of, Of)
+            }), wf.outlines.map(((ff, tf) => (0, zf.jsx)("div", {
               className: "CrosshairPart",
-              ...Fr(rr),
-              style: Kr(rr, Cr, Nr, lr)
-            }, `o${Wr}`))), zr.ring && (0, Sr.jsx)("div", {
+              ...Kf(ff),
+              style: rf(ff, Bf, of, Of)
+            }, `o${tf}`))), wf.ring && (0, zf.jsx)("div", {
               className: "CrosshairRing",
-              style: Lr(zr.ring, Nr, pr)
-            }), zr.fills.map(((rr, Wr) => (0, Sr.jsx)("div", {
+              style: Tf(wf.ring, of, Jf)
+            }), wf.fills.map(((ff, tf) => (0, zf.jsx)("div", {
               className: "CrosshairPart",
-              ...Fr(rr),
-              style: Kr(rr, Cr, Nr, pr)
-            }, `f${Wr}`)))]
+              ...Kf(ff),
+              style: rf(ff, Bf, of, Jf)
+            }, `f${tf}`)))]
           })
         })
       })
     }
   },
-  37342: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Xr,
-      g: () => Ur,
-      j: () => Nr
+  37343: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      f: () => Cf,
+      i: () => of
     });
-    var mr = or(37326);
-    const xr = "XH1-",
-      Vr = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Zr = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      dr = ["color", "outlineColor"],
-      Rr = 1 + 3 * dr.length + Zr.length + 1,
-      gr = Math.ceil(8 * Rr / Math.log2(62)),
-      Xr = xr.length + gr;
+    var bf = If(37330);
+    const ef = "XH1-",
+      Lf = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      nf = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Ef = ["color", "outlineColor"],
+      af = 1 + 3 * Ef.length + nf.length + 1,
+      df = Math.ceil(8 * af / Math.log2(62)),
+      sf = ef.length + df;
 
-    function nr(rr) {
-      let Wr = 90;
-      for (const or of rr) Wr = 31 * Wr + or & 255;
-      return Wr
+    function Df(ff) {
+      let tf = 90;
+      for (const If of ff) tf = 31 * tf + If & 255;
+      return tf
     }
-    const Sr = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Er = BigInt(Sr.length);
+    const zf = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      uf = BigInt(zf.length);
 
-    function Br(rr, Wr) {
-      let or = 0n;
-      for (const xr of rr) {
-        const rr = Sr.indexOf(xr);
-        if (rr < 0) return null;
-        or = or * Er + BigInt(rr)
+    function Xf(ff, tf) {
+      let If = 0n;
+      for (const ef of ff) {
+        const ff = zf.indexOf(ef);
+        if (ff < 0) return null;
+        If = If * uf + BigInt(ff)
       }
-      if (or >> BigInt(8 * Wr) !== 0n) return null;
-      const mr = [];
-      for (let xr = 0; xr < Wr; xr++) mr.unshift(Number(0xffn & or)), or >>= 8n;
-      return mr
+      if (If >> BigInt(8 * tf) !== 0n) return null;
+      const bf = [];
+      for (let ef = 0; ef < tf; ef++) bf.unshift(Number(0xffn & If)), If >>= 8n;
+      return bf
     }
 
-    function Nr(rr) {
-      let Wr = "shapes" === rr.style ? 1 : 0;
-      Vr.forEach(((or, mr) => {
-        rr[or] && (Wr |= 1 << mr + 1)
+    function of(ff) {
+      let tf = "shapes" === ff.style ? 1 : 0;
+      Lf.forEach(((If, bf) => {
+        ff[If] && (tf |= 1 << bf + 1)
       }));
-      const or = [Wr];
-      for (const xr of dr) {
-        const Wr = (0, mr.i)(xr, rr[xr]);
-        or.push(Wr >> 16 & 255, Wr >> 8 & 255, 255 & Wr)
+      const If = [tf];
+      for (const ef of Ef) {
+        const tf = (0, bf.j)(ef, ff[ef]);
+        If.push(tf >> 16 & 255, tf >> 8 & 255, 255 & tf)
       }
-      for (const xr of Zr) {
+      for (const ef of nf) {
         const {
-          min: Wr,
-          step: Vr
-        } = mr.d[xr];
-        or.push(Math.round(((0, mr.i)(xr, rr[xr]) - Wr) / Vr))
+          min: tf,
+          step: Lf
+        } = bf.e[ef];
+        If.push(Math.round(((0, bf.j)(ef, ff[ef]) - tf) / Lf))
       }
-      return or.push(nr(or)), xr + function(rr, Wr) {
-        let or = 0n;
-        for (const xr of rr) or = or << 8n | BigInt(xr);
-        let mr = "";
-        for (let xr = 0; xr < Wr; xr++) mr = Sr[Number(or % Er)] + mr, or /= Er;
-        return mr
-      }(or, gr)
+      return If.push(Df(If)), ef + function(ff, tf) {
+        let If = 0n;
+        for (const ef of ff) If = If << 8n | BigInt(ef);
+        let bf = "";
+        for (let ef = 0; ef < tf; ef++) bf = zf[Number(If % uf)] + bf, If /= uf;
+        return bf
+      }(If, df)
     }
 
-    function Ur(rr) {
-      for (const Wr of rr.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${gr}})`, "gi"))) {
-        const rr = zr(Br(Wr[1], Rr));
-        if (rr) return rr
+    function Cf(ff) {
+      for (const tf of ff.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${df}})`, "gi"))) {
+        const ff = wf(Xf(tf[1], af));
+        if (ff) return ff
       }
       return null
     }
 
-    function zr(rr) {
-      if (!rr || rr.length !== Rr || nr(rr.slice(0, -1)) !== rr[rr.length - 1]) return null;
-      const Wr = rr[0],
-        or = {
-          ...mr.h,
-          style: 1 & Wr ? "shapes" : "classic"
+    function wf(ff) {
+      if (!ff || ff.length !== af || Df(ff.slice(0, -1)) !== ff[ff.length - 1]) return null;
+      const tf = ff[0],
+        If = {
+          ...bf.g,
+          style: 1 & tf ? "shapes" : "classic"
         };
-      Vr.forEach(((rr, mr) => {
-        or[rr] = 0 !== (Wr & 1 << mr + 1)
+      Lf.forEach(((ff, bf) => {
+        If[ff] = 0 !== (tf & 1 << bf + 1)
       }));
-      let xr = 1;
-      for (const mr of dr) or[mr] = rr[xr] << 16 | rr[xr + 1] << 8 | rr[xr + 2], xr += 3;
-      for (const Vr of Zr) {
+      let ef = 1;
+      for (const bf of Ef) If[bf] = ff[ef] << 16 | ff[ef + 1] << 8 | ff[ef + 2], ef += 3;
+      for (const Lf of nf) {
         const {
-          min: Wr,
-          step: Zr
-        } = mr.d[Vr];
-        or[Vr] = (0, mr.i)(Vr, Wr + rr[xr] * Zr), xr++
+          min: tf,
+          step: nf
+        } = bf.e[Lf];
+        If[Lf] = (0, bf.j)(Lf, tf + ff[ef] * nf), ef++
       }
-      return or
+      return If
     }
   },
-  37326: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr,
-      h: () => xr,
-      i: () => Vr,
-      j: () => gr,
-      m: () => Rr,
-      o: () => Xr,
-      s: () => dr,
-      v: () => Zr
+  37330: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => bf,
+      g: () => ef,
+      j: () => Lf,
+      m: () => df,
+      n: () => af,
+      o: () => sf,
+      q: () => Ef,
+      s: () => nf
     });
-    const mr = {
+    const bf = {
         opacity: {
           min: 5,
           max: 100,
@@ -701,7 +701,7 @@ export const modules = {
           step: 1
         }
       },
-      xr = Object.freeze({
+      ef = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -722,303 +722,303 @@ export const modules = {
         forGuns: !1
       });
 
-    function Vr(rr, Wr) {
-      var or;
+    function Lf(ff, tf) {
+      var If;
       const {
-        min: Vr,
-        max: Zr,
-        step: dr
-      } = mr[rr];
-      if (!Number.isFinite(Wr)) return xr[rr];
-      const Rr = (null !== (or = String(dr).split(".")[1]) && void 0 !== or ? or : "").length,
-        gr = Number((Math.round(Wr / dr) * dr).toFixed(Rr));
-      return Math.min(Zr, Math.max(Vr, gr))
+        min: Lf,
+        max: nf,
+        step: Ef
+      } = bf[ff];
+      if (!Number.isFinite(tf)) return ef[ff];
+      const af = (null !== (If = String(Ef).split(".")[1]) && void 0 !== If ? If : "").length,
+        df = Number((Math.round(tf / Ef) * Ef).toFixed(af));
+      return Math.min(nf, Math.max(Lf, df))
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = "number" === typeof or ? Vr(Wr, or) : or;
+    function nf(ff, tf, If) {
+      const bf = "number" === typeof If ? Lf(tf, If) : If;
       return {
-        ...rr,
-        [Wr]: mr
+        ...ff,
+        [tf]: bf
       }
     }
 
-    function dr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(xr).every((mr => or.includes(mr) || rr[mr] === Wr[mr]))
+    function Ef(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(ef).every((bf => If.includes(bf) || ff[bf] === tf[bf]))
     }
 
-    function Rr(rr) {
-      return dr(rr, xr)
+    function af(ff) {
+      return Ef(ff, ef)
     }
 
-    function gr(rr) {
-      return `#${rr.toString(16).padStart(6,"0")}`
+    function df(ff) {
+      return `#${ff.toString(16).padStart(6,"0")}`
     }
 
-    function Xr(rr) {
-      const Wr = /^#?([0-9a-f]{6})$/i.exec(rr.trim());
-      return Wr ? parseInt(Wr[1], 16) : null
+    function sf(ff) {
+      const tf = /^#?([0-9a-f]{6})$/i.exec(ff.trim());
+      return tf ? parseInt(tf[1], 16) : null
     }
   },
-  37346: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      f: () => nr,
-      i: () => Sr,
-      m: () => Er
+  37346: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      e: () => Df,
+      i: () => zf,
+      l: () => uf
     });
-    var mr = or(68),
-      xr = or(37),
-      Vr = or(37342),
-      Zr = or(37326);
-    const dr = "crosshairCode";
-    let Rr = null;
-    const gr = new Set;
+    var bf = If(77),
+      ef = If(36),
+      Lf = If(37343),
+      nf = If(37330);
+    const Ef = "crosshairCode";
+    let af = null;
+    const df = new Set;
 
-    function Xr() {
-      if (null === Rr) {
-        var rr;
-        const Wr = xr.g.getItem(dr);
-        Rr = null !== (rr = "string" === typeof Wr ? (0, Vr.g)(Wr) : null) && void 0 !== rr ? rr : Zr.h
+    function sf() {
+      if (null === af) {
+        var ff;
+        const tf = ef.l.getItem(Ef);
+        af = null !== (ff = "string" === typeof tf ? (0, Lf.f)(tf) : null) && void 0 !== ff ? ff : nf.g
       }
-      return Rr
+      return af
     }
 
-    function nr(rr) {
-      Rr = rr, (0, Zr.m)(rr) ? xr.g.removeItem(dr) : xr.g.setItem(dr, (0, Vr.j)(rr));
-      for (const Wr of gr) Wr()
+    function Df(ff) {
+      af = ff, (0, nf.n)(ff) ? ef.l.removeItem(Ef) : ef.l.setItem(Ef, (0, Lf.i)(ff));
+      for (const tf of df) tf()
     }
 
-    function Sr(rr) {
-      return gr.add(rr), () => {
-        gr.delete(rr)
+    function zf(ff) {
+      return df.add(ff), () => {
+        df.delete(ff)
       }
     }
 
-    function Er() {
-      const [rr, Wr] = (0, mr.useState)(Xr);
-      return (0, mr.useEffect)((() => {
-        const rr = () => {
-          Wr(Xr())
+    function uf() {
+      const [ff, tf] = (0, bf.useState)(sf);
+      return (0, bf.useEffect)((() => {
+        const ff = () => {
+          tf(sf())
         };
-        return rr(), Sr(rr)
-      }), []), rr
+        return ff(), zf(ff)
+      }), []), ff
     }
   },
-  40527: (rr, Wr, or) => {
-    function mr(rr, Wr, or, mr) {
-      return !(or && !rr.aimable) && (!Wr || rr.gun && "head" !== mr)
+  40532: (ff, tf, If) => {
+    function bf(ff, tf, If, bf) {
+      return !(If && !ff.aimable) && (!tf || ff.gun && "head" !== bf)
     }
 
-    function xr(rr) {
-      return Math.max(.1 * rr, 1)
+    function ef(ff) {
+      return Math.max(.1 * ff, 1)
     }
 
-    function Vr(rr, Wr) {
-      return !rr && Wr
+    function Lf(ff, tf) {
+      return !ff && tf
     }
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => xr,
-      g: () => mr
+    If.d(tf, {
+      c: () => Lf,
+      f: () => ef,
+      i: () => bf
     })
   },
-  40530: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      f: () => Zr
+  40535: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      i: () => nf
     });
-    let mr = null;
-    const xr = {
+    let bf = null;
+    const ef = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Vr = {
-        crosshairAccuracy: rr => {
-          const Wr = xr.crosshairAccuracy.at(-1);
-          Wr ? Wr.hook(rr) : mr = rr
+      Lf = {
+        crosshairAccuracy: ff => {
+          const tf = ef.crosshairAccuracy.at(-1);
+          tf ? tf.hook(ff) : bf = ff
         },
-        turnDamageIndicators: rr => {
-          var Wr;
-          null === (Wr = xr.turnDamageIndicators.at(-1)) || void 0 === Wr || Wr.hook(rr)
+        turnDamageIndicators: ff => {
+          var tf;
+          null === (tf = ef.turnDamageIndicators.at(-1)) || void 0 === tf || tf.hook(ff)
         },
-        turnSoundCues: rr => {
-          var Wr;
-          null === (Wr = xr.turnSoundCues.at(-1)) || void 0 === Wr || Wr.hook(rr)
+        turnSoundCues: ff => {
+          var tf;
+          null === (tf = ef.turnSoundCues.at(-1)) || void 0 === tf || tf.hook(ff)
         }
       };
 
-    function Zr(rr, Wr) {
-      const or = {
-          hook: Wr
+    function nf(ff, tf) {
+      const If = {
+          hook: tf
         },
-        Zr = xr[rr];
-      if (Zr.push(or), "crosshairAccuracy" === rr && null !== mr) {
-        const rr = mr;
-        mr = null, Vr.crosshairAccuracy(rr)
+        nf = ef[ff];
+      if (nf.push(If), "crosshairAccuracy" === ff && null !== bf) {
+        const ff = bf;
+        bf = null, Lf.crosshairAccuracy(ff)
       }
       return () => {
-        const rr = Zr.indexOf(or); - 1 !== rr && Zr.splice(rr, 1)
+        const ff = nf.indexOf(If); - 1 !== ff && nf.splice(ff, 1)
       }
     }
 
-    function dr() {
-      return Vr
+    function Ef() {
+      return Lf
     }
   },
-  37320: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => xr
+  37323: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Lf,
+      h: () => ef
     });
-    var mr = or(20);
+    var bf = If(22);
 
-    function xr(rr, Wr) {
-      return rr && !Wr
+    function ef(ff, tf) {
+      return ff && !tf
     }
 
-    function Vr() {
-      return xr(mr.d.get("isTouchScreen"), mr.d.get("clientEscMenuOptions").touchActionButtons)
+    function Lf() {
+      return ef(bf.c.get("isTouchScreen"), bf.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  11352: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      return 0 === rr.length ? 0 : rr[Math.min(rr.length - 1, Math.floor(Wr * rr.length))]
+  11335: (ff, tf, If) => {
+    function bf(ff, tf) {
+      return 0 === ff.length ? 0 : ff[Math.min(ff.length - 1, Math.floor(tf * ff.length))]
     }
 
-    function xr(rr) {
-      return rr.toFixed(1)
+    function ef(ff) {
+      return ff.toFixed(1)
     }
-    or.d(Wr, {
-      d: () => xr,
-      f: () => mr
+    If.d(tf, {
+      b: () => ef,
+      c: () => bf
     })
   },
-  40112: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr
+  40130: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef
     });
-    var mr = or(3030);
+    var bf = If(3082);
 
-    function xr(rr) {
-      return rr === (0, mr.f)().WH ? (0, mr.f)().ZH : rr
+    function ef(ff) {
+      return ff === (0, bf.i)().qP ? (0, bf.i)().Iy : ff
     }
   },
-  40089: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Cr
+  40107: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Bf
     });
-    var mr = or(40094),
-      xr = or(860),
-      Vr = or(7071),
-      Zr = or(40100),
-      dr = or(40105),
-      Rr = or(40157),
-      gr = or(40112),
-      Xr = or(440),
-      nr = or.n(Xr),
-      Sr = or(3030),
-      Er = or(40151),
-      Br = or(25),
-      Nr = or(20),
-      Ur = or(40118),
-      zr = or(40123),
-      Dr = or(40129),
-      pr = or(40132),
-      Kr = or(40139),
-      Lr = or(40141),
-      lr = or(40149);
-    const Qr = new Set(["note"]);
-    const Fr = {
-      stop: () => Fr,
-      fade: () => Fr,
-      rate: () => Fr,
+    var bf = If(40113),
+      ef = If(876),
+      Lf = If(7033),
+      nf = If(40118),
+      Ef = If(40122),
+      af = If(40183),
+      df = If(40130),
+      sf = If(459),
+      Df = If.n(sf),
+      zf = If(3082),
+      uf = If(40181),
+      Xf = If(28),
+      of = If(22),
+      Cf = If(40138),
+      wf = If(40142),
+      Uf = If(40146),
+      Jf = If(40153),
+      rf = If(40164),
+      Tf = If(40167),
+      Of = If(40173);
+    const kf = new Set(["note"]);
+    const Kf = {
+      stop: () => Kf,
+      fade: () => Kf,
+      rate: () => Kf,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Fr,
-      setPannerAttr: () => Fr,
-      setPosition: () => Fr,
-      setMuffle: () => Fr
+      setRelativeVolume: () => Kf,
+      setPannerAttr: () => Kf,
+      setPosition: () => Kf,
+      setMuffle: () => Kf
     };
-    class ar {
-      constructor(rr) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new Rr.f, this._howl = (0, dr.countDecodesAs)(new Vr.Howl({
-          src: [...(0, mr.u)(rr).src],
+    class lf {
+      constructor(ff) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new af.g, this._howl = (0, Ef.countDecodesAs)(new Lf.Howl({
+          src: [...(0, bf.z)(ff).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Wr = this._howl.play(Zr.e);
-        rr && this._howl.loop(!0, Wr);
-        let or = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Wr);
-        const mr = {
+        let ff = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const tf = this._howl.play(nf.d);
+        ff && this._howl.loop(!0, tf);
+        let If = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), tf);
+        const bf = {
           stop: () => {
-            var rr;
-            return null === (rr = this.liveHowl()) || void 0 === rr || rr.stop(Wr), mr
+            var ff;
+            return null === (ff = this.liveHowl()) || void 0 === ff || ff.stop(tf), bf
           },
-          fade: (rr, or, xr) => {
-            var Vr;
-            return null === (Vr = this.liveHowl()) || void 0 === Vr || Vr.fade(rr, or, xr, Wr), mr
+          fade: (ff, If, ef) => {
+            var Lf;
+            return null === (Lf = this.liveHowl()) || void 0 === Lf || Lf.fade(ff, If, ef, tf), bf
           },
-          rate: rr => {
-            var or;
-            return null === (or = this.liveHowl()) || void 0 === or || or.rate(rr, Wr), mr
+          rate: ff => {
+            var If;
+            return null === (If = this.liveHowl()) || void 0 === If || If.rate(ff, tf), bf
           },
-          stopsAtOnce: () => this._howl.playing(Wr) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(tf) && !this._howl._playLock,
           isAlive: () => {
-            const rr = this._howl._soundById(Wr);
-            return !this._loadFailed && !!rr && !rr._ended
+            const ff = this._howl._soundById(tf);
+            return !this._loadFailed && !!ff && !ff._ended
           },
-          getDurationMs: () => this._howl._soundById(Wr) ? 1e3 * this._howl.duration(Wr) / this._howl.rate(Wr) : 0,
-          getVolume: () => or * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => or,
-          setRelativeVolume: rr => {
-            var xr;
-            if (rr > 1) throw new Error("Volume should be <= 1");
-            return or = Nr.d.get("soundOnFromAd") ? rr : 0, null === (xr = this.liveHowl()) || void 0 === xr || xr.volume(Math.min(1, or * this._volumeMultiplier.getTotalMultipliedVal()), Wr), mr
+          getDurationMs: () => this._howl._soundById(tf) ? 1e3 * this._howl.duration(tf) / this._howl.rate(tf) : 0,
+          getVolume: () => If * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => If,
+          setRelativeVolume: ff => {
+            var ef;
+            if (ff > 1) throw new Error("Volume should be <= 1");
+            return If = of.c.get("soundOnFromAd") ? ff : 0, null === (ef = this.liveHowl()) || void 0 === ef || ef.volume(Math.min(1, If * this._volumeMultiplier.getTotalMultipliedVal()), tf), bf
           },
-          setPannerAttr: rr => {
+          setPannerAttr: ff => {
             let {
-              coneInnerAngle: or,
-              coneOuterAngle: xr = 360,
-              coneOuterGain: Vr,
-              distanceModel: Zr,
-              maxDistance: dr,
-              panningModel: Rr,
-              refDistance: gr,
-              rolloffFactor: Xr
-            } = rr;
+              coneInnerAngle: If,
+              coneOuterAngle: ef = 360,
+              coneOuterGain: Lf,
+              distanceModel: nf,
+              maxDistance: Ef,
+              panningModel: af,
+              refDistance: df,
+              rolloffFactor: sf
+            } = ff;
             return this._setPannerAttr({
-              id: Wr,
-              coneInnerAngle: or,
-              coneOuterAngle: xr,
-              coneOuterGain: Vr,
-              distanceModel: Zr,
-              maxDistance: dr,
-              panningModel: Rr,
-              refDistance: gr,
-              rolloffFactor: Xr
-            }), mr
+              id: tf,
+              coneInnerAngle: If,
+              coneOuterAngle: ef,
+              coneOuterGain: Lf,
+              distanceModel: nf,
+              maxDistance: Ef,
+              panningModel: af,
+              refDistance: df,
+              rolloffFactor: sf
+            }), bf
           },
-          setPosition: rr => {
-            var or;
-            return null === (or = this.liveHowl()) || void 0 === or || or.pos(rr[2], rr[1], rr[0], Wr), mr
+          setPosition: ff => {
+            var If;
+            return null === (If = this.liveHowl()) || void 0 === If || If.pos(ff[2], ff[1], ff[0], tf), bf
           },
-          setMuffle: rr => {
-            const or = this.liveHowl();
-            return or && (0, lr.c)(or, Wr, rr), mr
+          setMuffle: ff => {
+            const If = this.liveHowl();
+            return If && (0, Of.c)(If, tf, ff), bf
           }
         };
-        return mr
+        return bf
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1027,240 +1027,239 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Zr.g)(this._howl, (() => {
+        (0, nf.f)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(rr) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", rr), this._howl.volume(rr)
+      setGlobalVolume(ff) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ff), this._howl.volume(ff)
       }
-      _setPannerAttr(rr) {
+      _setPannerAttr(ff) {
         let {
-          id: Wr,
-          coneInnerAngle: or = 360,
-          coneOuterAngle: mr = 360,
-          coneOuterGain: xr = 0,
-          distanceModel: Vr = "inverse",
-          maxDistance: Zr = 1e3,
-          panningModel: dr = "HRTF",
-          refDistance: Rr = Er.i,
-          rolloffFactor: gr = 1
-        } = rr;
-        const Xr = this.liveHowl();
-        if (null === Xr) return;
-        Xr.pannerAttr({
-          coneOuterAngle: mr
-        }, Wr);
-        const nr = {
-          coneInnerAngle: or,
-          coneOuterAngle: mr,
-          coneOuterGain: xr,
-          distanceModel: Vr,
-          maxDistance: Zr,
-          panningModel: dr,
-          refDistance: Rr,
-          rolloffFactor: gr
+          id: tf,
+          coneInnerAngle: If = 360,
+          coneOuterAngle: bf = 360,
+          coneOuterGain: ef = 0,
+          distanceModel: Lf = "inverse",
+          maxDistance: nf = 1e3,
+          panningModel: Ef = "HRTF",
+          refDistance: af = uf.g,
+          rolloffFactor: df = 1
+        } = ff;
+        const sf = this.liveHowl();
+        if (null === sf) return;
+        sf.pannerAttr({
+          coneOuterAngle: bf
+        }, tf);
+        const Df = {
+          coneInnerAngle: If,
+          coneOuterAngle: bf,
+          coneOuterGain: ef,
+          distanceModel: Lf,
+          maxDistance: nf,
+          panningModel: Ef,
+          refDistance: af,
+          rolloffFactor: df
         };
-        Xr.pannerAttr(nr, Wr)
+        sf.pannerAttr(Df, tf)
       }
     }
-    const Cr = new class {
+    const Bf = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Ur.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Br.l.subscribe("appManagerUpdated|soundVolume", (rr => {
-          const Wr = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const or of Wr) or.setGlobalVolume(rr)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Cf.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Xf.f.subscribe("appManagerUpdated|soundVolume", (ff => {
+          const tf = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const If of tf) If.setGlobalVolume(ff)
         }))
       }
-      play(rr, Wr) {
-        var or;
-        let Vr, Zr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (or = (0, Sr.f)()) || void 0 === or ? void 0 : or.ZH,
-          dr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Er.e,
-          Rr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Er.i,
-          Xr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Br;
-        (0, Sr.f)() ? Vr = !!Array.isArray(Zr) || (0, gr.d)(Zr) !== (null === (Br = (0, Sr.f)()) || void 0 === Br ? void 0 : Br.ZH): Vr = !1;
-        const Nr = (0, mr.l)(rr),
-          zr = this.loadSound(Vr ? this.spatialSounds : this.stereoSounds, rr);
-        if (!Vr) {
-          const rr = zr.play(Xr);
-          return rr.setRelativeVolume(Wr), rr
+      play(ff, tf) {
+        var If;
+        let Lf, nf = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (If = (0, zf.i)()) || void 0 === If ? void 0 : If.Iy,
+          Ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : uf.d,
+          af = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : uf.g,
+          sf = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var Xf;
+        (0, zf.i)() ? Lf = !!Array.isArray(nf) || (0, df.d)(nf) !== (null === (Xf = (0, zf.i)()) || void 0 === Xf ? void 0 : Xf.Iy): Lf = !1;
+        const of = (0, bf.o)(ff), wf = this.loadSound(Lf ? this.spatialSounds : this.stereoSounds, ff);
+        if (!Lf) {
+          const ff = wf.play(sf);
+          return ff.setRelativeVolume(tf), ff
         }
-        const Dr = (0, Sr.f)(),
-          pr = Array.isArray(Zr) ? Zr : Dr.Vk.GK(Zr),
-          Kr = Dr.Vk.GK(Dr.ZH);
-        if (!pr || nr().sqrDist(pr, Kr) > dr * dr) return Fr;
-        let lr;
-        if (!Xr) {
+        const Uf = (0, zf.i)(),
+          Jf = Array.isArray(nf) ? nf : Uf.jK.PU(nf),
+          rf = Uf.jK.PU(Uf.Iy);
+        if (!Jf || Df().sqrDist(Jf, rf) > Ef * Ef) return Kf;
+        let Of;
+        if (!sf) {
           if (!this.spatialVoices.admit({
-              group: Qr.has(Nr) ? null : (0, Ur.h)(rr),
-              loudness: (0, Ur.g)(Wr, nr().Cg(pr, Kr), Rr),
+              group: kf.has(of) ? null : (0, Cf.l)(ff),
+              loudness: (0, Cf.h)(tf, Df().Od(Jf, rf), af),
               startMs: performance.now(),
               getDurationMs: () => {
-                var rr, Wr;
-                return null !== (rr = null === (Wr = lr) || void 0 === Wr ? void 0 : Wr.getDurationMs()) && void 0 !== rr ? rr : 0
+                var ff, tf;
+                return null !== (ff = null === (tf = Of) || void 0 === tf ? void 0 : tf.getDurationMs()) && void 0 !== ff ? ff : 0
               },
               isAlive: () => {
-                var rr, Wr;
-                return null !== (rr = null === (Wr = lr) || void 0 === Wr ? void 0 : Wr.isAlive()) && void 0 !== rr && rr
+                var ff, tf;
+                return null !== (ff = null === (tf = Of) || void 0 === tf ? void 0 : tf.isAlive()) && void 0 !== ff && ff
               },
               canStop: () => {
-                var rr, Wr;
-                return null !== (rr = null === (Wr = lr) || void 0 === Wr ? void 0 : Wr.stopsAtOnce()) && void 0 !== rr && rr
+                var ff, tf;
+                return null !== (ff = null === (tf = Of) || void 0 === tf ? void 0 : tf.stopsAtOnce()) && void 0 !== ff && ff
               },
               stop: () => {
-                var rr;
-                null === (rr = lr) || void 0 === rr || rr.stop()
+                var ff;
+                null === (ff = Of) || void 0 === ff || ff.stop()
               }
-            })) return Fr
+            })) return Kf
         }
-        return lr = zr.play(Xr), lr.setRelativeVolume(Wr), lr.setPannerAttr({
-          refDistance: Rr
-        }), lr.setPosition([pr[0], pr[1] + xr.c.QE * xr.c.playerEyeToHeightRatio, pr[2]]), !Xr && (0, Lr.k)() && (0, Lr.i)(Nr, rr, pr[0] - Kr[0], pr[2] - Kr[2]), lr
+        return Of = wf.play(sf), Of.setRelativeVolume(tf), Of.setPannerAttr({
+          refDistance: af
+        }), Of.setPosition([Jf[0], Jf[1] + ef.d.Dz * ef.d.playerEyeToHeightRatio, Jf[2]]), !sf && (0, Tf.g)() && (0, Tf.f)(of, ff, Jf[0] - rf[0], Jf[2] - rf[2]), Of
       }
-      preload(rr) {
-        const Wr = (0, mr.q)(rr) ? [rr] : (0, mr.v)(rr);
-        if (0 === Wr.length) throw new Error(`Invalid sound name ${rr} (no sound has it or starts with it)`);
-        for (const or of Wr) this.loadSound(this.stereoSounds, or)
+      preload(ff) {
+        const tf = (0, bf.u)(ff) ? [ff] : (0, bf.D)(ff);
+        if (0 === tf.length) throw new Error(`Invalid sound name ${ff} (no sound has it or starts with it)`);
+        for (const If of tf) this.loadSound(this.stereoSounds, If)
       }
-      preloadAtIdle(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pr.b;
-        const or = rr.filter((rr => !this.idlePreloads.has(rr)));
-        for (const xr of or) this.idlePreloads.add(xr);
-        const mr = this.idlePreloadGeneration;
-        (0, Dr.c)(or, {
-          ...Wr,
-          uW: () => mr !== this.idlePreloadGeneration,
-          fetchFile: rr => {
-            this.idlePreloads.delete(rr);
+      preloadAtIdle(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jf.e;
+        const If = ff.filter((ff => !this.idlePreloads.has(ff)));
+        for (const ef of If) this.idlePreloads.add(ef);
+        const bf = this.idlePreloadGeneration;
+        (0, Uf.c)(If, {
+          ...tf,
+          Ht: () => bf !== this.idlePreloadGeneration,
+          fetchFile: ff => {
+            this.idlePreloads.delete(ff);
             try {
-              return this.preload(rr), Promise.resolve()
-            } catch (Wr) {
-              return Promise.reject(Wr)
+              return this.preload(ff), Promise.resolve()
+            } catch (tf) {
+              return Promise.reject(tf)
             }
           }
         })
       }
-      loadSound(rr, Wr) {
-        const or = rr[Wr];
-        if (or) return or;
-        const xr = this.makeSound(rr, Wr);
-        for (const Zr of null !== (Vr = (0, mr.t)(Wr)) && void 0 !== Vr ? Vr : []) {
-          var Vr;
-          rr[Zr] || this.makeSound(rr, Zr)
+      loadSound(ff, tf) {
+        const If = ff[tf];
+        if (If) return If;
+        const ef = this.makeSound(ff, tf);
+        for (const nf of null !== (Lf = (0, bf.w)(tf)) && void 0 !== Lf ? Lf : []) {
+          var Lf;
+          ff[nf] || this.makeSound(ff, nf)
         }
-        return xr
+        return ef
       }
-      makeSound(rr, Wr) {
-        (0, pr.e)(Wr);
-        const or = new ar(Wr);
-        return or.setGlobalVolume(Nr.d.get("soundVolume")), rr[Wr] = or, or
+      makeSound(ff, tf) {
+        (0, Jf.i)(tf);
+        const If = new lf(tf);
+        return If.setGlobalVolume(of.c.get("soundVolume")), ff[tf] = If, If
       }
       freeSoundsAfterGame() {
-        (0, Kr.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, rf.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const rr of [this.stereoSounds, this.spatialSounds])
-          for (const [Wr, or] of Object.entries(rr)) !zr.c.has((0, mr.l)(Wr)) && or.loaded() && (or.unloadOnceIdle(), delete rr[Wr])
+        for (const ff of [this.stereoSounds, this.spatialSounds])
+          for (const [tf, If] of Object.entries(ff)) !wf.c.has((0, bf.o)(tf)) && If.loaded() && (If.unloadOnceIdle(), delete ff[tf])
       }
     }
   },
-  40637: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr
+  40642: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(128);
-    const xr = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var bf = If(125);
+    const ef = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
 
-    function Vr(rr) {
-      return (0, mr.d)(xr, rr)
+    function Lf(ff) {
+      return (0, bf.c)(ef, ff)
     }
   },
-  40632: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      var or, mr, xr, Vr, Zr, dr, Rr, gr;
-      return rr.name === Wr.name && ((null === (or = rr.attributes) || void 0 === or || null === (mr = or.customAttributes) || void 0 === mr ? void 0 : mr.stackKey) === (null === (xr = Wr.attributes) || void 0 === xr || null === (Vr = xr.customAttributes) || void 0 === Vr ? void 0 : Vr.stackKey) && (!0 !== (null === (Zr = rr.attributes) || void 0 === Zr || null === (dr = Zr.customAttributes) || void 0 === dr ? void 0 : dr.unstackable) && !0 !== (null === (Rr = Wr.attributes) || void 0 === Rr || null === (gr = Rr.customAttributes) || void 0 === gr ? void 0 : gr.unstackable)))
+  40635: (ff, tf, If) => {
+    function bf(ff, tf) {
+      var If, bf, ef, Lf, nf, Ef, af, df;
+      return ff.name === tf.name && ((null === (If = ff.attributes) || void 0 === If || null === (bf = If.customAttributes) || void 0 === bf ? void 0 : bf.stackKey) === (null === (ef = tf.attributes) || void 0 === ef || null === (Lf = ef.customAttributes) || void 0 === Lf ? void 0 : Lf.stackKey) && (!0 !== (null === (nf = ff.attributes) || void 0 === nf || null === (Ef = nf.customAttributes) || void 0 === Ef ? void 0 : Ef.unstackable) && !0 !== (null === (af = tf.attributes) || void 0 === af || null === (df = af.customAttributes) || void 0 === df ? void 0 : df.unstackable)))
     }
-    or.d(Wr, {
-      d: () => mr
+    If.d(tf, {
+      d: () => bf
     })
   },
-  40756: (rr, Wr, or) => {
-    function mr(rr) {
-      return rr.includes("Leaf Bed")
+  40763: (ff, tf, If) => {
+    function bf(ff) {
+      return ff.includes("Leaf Bed")
     }
 
-    function xr(rr) {
-      return / Bed(?: Head)?(?:\||$)/.test(rr) && !mr(rr)
+    function ef(ff) {
+      return / Bed(?: Head)?(?:\||$)/.test(ff) && !bf(ff)
     }
 
-    function Vr(rr) {
-      return rr.includes(" Strongbed")
+    function Lf(ff) {
+      return ff.includes(" Strongbed")
     }
 
-    function Zr(rr) {
-      return mr(rr) || xr(rr) || Vr(rr)
+    function nf(ff) {
+      return bf(ff) || ef(ff) || Lf(ff)
     }
-    or.d(Wr, {
-      e: () => Zr,
-      h: () => mr,
-      l: () => Vr,
-      n: () => xr
+    If.d(tf, {
+      c: () => nf,
+      e: () => bf,
+      i: () => Lf,
+      j: () => ef
     })
   },
-  40753: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr
+  40761: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => df
     });
-    var mr = or(40756),
-      xr = or(11845);
-    const Vr = [],
-      Zr = [],
-      dr = [],
-      Rr = [];
-    for (const Xr of Object.keys(xr.k))(0, mr.h)(Xr) ? Vr.push(Xr) : (0, mr.n)(Xr) && Zr.push(Xr), (0, mr.l)(Xr) && dr.push(Xr), (Xr.includes(" Bed Head") || Xr.includes(" Strongbed Head")) && Rr.push(Xr);
-    const gr = {
-      leafBeds: Vr,
-      woolBeds: Zr,
-      strongBeds: dr,
-      beds: [...Vr, ...Zr, ...dr],
-      bedHeads: Rr,
+    var bf = If(40763),
+      ef = If(11847);
+    const Lf = [],
+      nf = [],
+      Ef = [],
+      af = [];
+    for (const sf of Object.keys(ef.m))(0, bf.e)(sf) ? Lf.push(sf) : (0, bf.j)(sf) && nf.push(sf), (0, bf.i)(sf) && Ef.push(sf), (sf.includes(" Bed Head") || sf.includes(" Strongbed Head")) && af.push(sf);
+    const df = {
+      leafBeds: Lf,
+      woolBeds: nf,
+      strongBeds: Ef,
+      beds: [...Lf, ...nf, ...Ef],
+      bedHeads: af,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8664: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      e: () => xr,
-      i: () => Rr,
-      j: () => Vr,
-      m: () => gr,
-      q: () => mr,
-      r: () => dr
+  8579: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      e: () => ef,
+      i: () => af,
+      m: () => Lf,
+      o: () => df,
+      p: () => bf,
+      q: () => Ef
     });
-    let mr = function(rr) {
-        return rr[rr.DEFAULT = 0] = "DEFAULT", rr[rr.BOAT = 1] = "BOAT", rr[rr.GLIDER = 2] = "GLIDER", rr[rr.BALLOON = 3] = "BALLOON", rr[rr.SLEEPING = 4] = "SLEEPING", rr[rr.RIDING_MOB = 5] = "RIDING_MOB", rr[rr.CAR = 6] = "CAR", rr[rr.HOVERCRAFT = 7] = "HOVERCRAFT", rr
+    let bf = function(ff) {
+        return ff[ff.DEFAULT = 0] = "DEFAULT", ff[ff.BOAT = 1] = "BOAT", ff[ff.GLIDER = 2] = "GLIDER", ff[ff.BALLOON = 3] = "BALLOON", ff[ff.SLEEPING = 4] = "SLEEPING", ff[ff.RIDING_MOB = 5] = "RIDING_MOB", ff[ff.CAR = 6] = "CAR", ff[ff.HOVERCRAFT = 7] = "HOVERCRAFT", ff
       }({}),
-      xr = function(rr) {
-        return rr[rr.WOOD = 0] = "WOOD", rr[rr.OBSIDIAN = 1] = "OBSIDIAN", rr[rr.SPEED = 2] = "SPEED", rr
+      ef = function(ff) {
+        return ff[ff.WOOD = 0] = "WOOD", ff[ff.OBSIDIAN = 1] = "OBSIDIAN", ff[ff.SPEED = 2] = "SPEED", ff
       }({}),
-      Vr = function(rr) {
-        return rr[rr.WOOD = 0] = "WOOD", rr[rr.IRON = 1] = "IRON", rr[rr.GOLD = 2] = "GOLD", rr[rr.DIAMOND = 3] = "DIAMOND", rr
+      Lf = function(ff) {
+        return ff[ff.WOOD = 0] = "WOOD", ff[ff.IRON = 1] = "IRON", ff[ff.GOLD = 2] = "GOLD", ff[ff.DIAMOND = 3] = "DIAMOND", ff
       }({}),
-      Zr = function(rr) {
-        return rr[rr.YELLOW = 0] = "YELLOW", rr[rr.WHITE = 1] = "WHITE", rr[rr.RED = 2] = "RED", rr[rr.PURPLE = 3] = "PURPLE", rr[rr.PINK = 4] = "PINK", rr[rr.ORANGE = 5] = "ORANGE", rr[rr.MAGENTA = 6] = "MAGENTA", rr[rr.LIME = 7] = "LIME", rr[rr.LIGHT_GRAY = 8] = "LIGHT_GRAY", rr[rr.LIGHT_BLUE = 9] = "LIGHT_BLUE", rr[rr.GREEN = 10] = "GREEN", rr[rr.GRAY = 11] = "GRAY", rr[rr.CYAN = 12] = "CYAN", rr[rr.BROWN = 13] = "BROWN", rr[rr.BLUE = 14] = "BLUE", rr[rr.BLACK = 15] = "BLACK", rr
+      nf = function(ff) {
+        return ff[ff.YELLOW = 0] = "YELLOW", ff[ff.WHITE = 1] = "WHITE", ff[ff.RED = 2] = "RED", ff[ff.PURPLE = 3] = "PURPLE", ff[ff.PINK = 4] = "PINK", ff[ff.ORANGE = 5] = "ORANGE", ff[ff.MAGENTA = 6] = "MAGENTA", ff[ff.LIME = 7] = "LIME", ff[ff.LIGHT_GRAY = 8] = "LIGHT_GRAY", ff[ff.LIGHT_BLUE = 9] = "LIGHT_BLUE", ff[ff.GREEN = 10] = "GREEN", ff[ff.GRAY = 11] = "GRAY", ff[ff.CYAN = 12] = "CYAN", ff[ff.BROWN = 13] = "BROWN", ff[ff.BLUE = 14] = "BLUE", ff[ff.BLACK = 15] = "BLACK", ff
       }({}),
-      dr = function(rr) {
-        return rr[rr.ROTATION_1 = 0] = "ROTATION_1", rr[rr.ROTATION_2 = 1] = "ROTATION_2", rr[rr.ROTATION_3 = 2] = "ROTATION_3", rr[rr.ROTATION_4 = 3] = "ROTATION_4", rr
+      Ef = function(ff) {
+        return ff[ff.ROTATION_1 = 0] = "ROTATION_1", ff[ff.ROTATION_2 = 1] = "ROTATION_2", ff[ff.ROTATION_3 = 2] = "ROTATION_3", ff[ff.ROTATION_4 = 3] = "ROTATION_4", ff
       }({}),
-      Rr = function(rr) {
-        return rr[rr.KART = 0] = "KART", rr[rr.OFF_ROADER = 1] = "OFF_ROADER", rr[rr.CAR = 2] = "CAR", rr[rr.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", rr[rr.ARMORED_CAR = 4] = "ARMORED_CAR", rr[rr.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", rr[rr.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", rr[rr.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", rr
+      af = function(ff) {
+        return ff[ff.KART = 0] = "KART", ff[ff.OFF_ROADER = 1] = "OFF_ROADER", ff[ff.CAR = 2] = "CAR", ff[ff.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ff[ff.ARMORED_CAR = 4] = "ARMORED_CAR", ff[ff.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ff[ff.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ff[ff.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ff
       }({});
-    mr.DEFAULT, mr.BOAT, xr.SPEED, mr.GLIDER, Vr.DIAMOND, mr.BALLOON, Zr.BLACK, mr.SLEEPING, dr.ROTATION_4, mr.RIDING_MOB, mr.CAR, Rr.MOONSTONE_MINING_DRILL, mr.HOVERCRAFT;
-    let gr = function(rr) {
-      return rr[rr.NORMAL = 0] = "NORMAL", rr[rr.GLIDING = 1] = "GLIDING", rr[rr.FLOATING = 2] = "FLOATING", rr
+    bf.DEFAULT, bf.BOAT, ef.SPEED, bf.GLIDER, Lf.DIAMOND, bf.BALLOON, nf.BLACK, bf.SLEEPING, Ef.ROTATION_4, bf.RIDING_MOB, bf.CAR, af.MOONSTONE_MINING_DRILL, bf.HOVERCRAFT;
+    let df = function(ff) {
+      return ff[ff.NORMAL = 0] = "NORMAL", ff[ff.GLIDING = 1] = "GLIDING", ff[ff.FLOATING = 2] = "FLOATING", ff
     }({})
   },
-  37337: () => {}
+  37340: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

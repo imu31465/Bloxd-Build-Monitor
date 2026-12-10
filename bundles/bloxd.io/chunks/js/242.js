@@ -1,291 +1,291 @@
 export const id = 242;
 export const ids = [242];
 export const modules = {
-  37119: function(rr) {
-    var Wr;
-    "undefined" !== typeof self && self, Wr = function() {
-      return function(rr) {
-        var Wr = {};
+  37115: function(ff) {
+    var tf;
+    "undefined" !== typeof self && self, tf = function() {
+      return function(ff) {
+        var tf = {};
 
-        function or(mr) {
-          if (Wr[mr]) return Wr[mr].exports;
-          var xr = Wr[mr] = {
-            i: mr,
+        function If(bf) {
+          if (tf[bf]) return tf[bf].exports;
+          var ef = tf[bf] = {
+            i: bf,
             l: !1,
             exports: {}
           };
-          return rr[mr].call(xr.exports, xr, xr.exports, or), xr.l = !0, xr.exports
+          return ff[bf].call(ef.exports, ef, ef.exports, If), ef.l = !0, ef.exports
         }
-        return or.m = rr, or.c = Wr, or.d = function(rr, Wr, mr) {
-          or.o(rr, Wr) || Object.defineProperty(rr, Wr, {
+        return If.m = ff, If.c = tf, If.d = function(ff, tf, bf) {
+          If.o(ff, tf) || Object.defineProperty(ff, tf, {
             configurable: !1,
             enumerable: !0,
-            get: mr
+            get: bf
           })
-        }, or.n = function(rr) {
-          var Wr = rr && rr.__esModule ? function() {
-            return rr.default
+        }, If.n = function(ff) {
+          var tf = ff && ff.__esModule ? function() {
+            return ff.default
           } : function() {
-            return rr
+            return ff
           };
-          return or.d(Wr, "a", Wr), Wr
-        }, or.o = function(rr, Wr) {
-          return Object.prototype.hasOwnProperty.call(rr, Wr)
-        }, or.p = "", or(or.s = 3)
-      }([function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+          return If.d(tf, "a", tf), tf
+        }, If.o = function(ff, tf) {
+          return Object.prototype.hasOwnProperty.call(ff, tf)
+        }, If.p = "", If(If.s = 3)
+      }([function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = function() {
-          function rr(rr, Wr) {
-            this.width = Wr, this.height = rr.length / Wr, this.data = rr
+        var bf = function() {
+          function ff(ff, tf) {
+            this.width = tf, this.height = ff.length / tf, this.data = ff
           }
-          return rr.createEmpty = function(Wr, or) {
-            return new rr(new Uint8ClampedArray(Wr * or), Wr)
-          }, rr.prototype.get = function(rr, Wr) {
-            return !(rr < 0 || rr >= this.width || Wr < 0 || Wr >= this.height) && !!this.data[Wr * this.width + rr]
-          }, rr.prototype.set = function(rr, Wr, or) {
-            this.data[Wr * this.width + rr] = or ? 1 : 0
-          }, rr.prototype.setRegion = function(rr, Wr, or, mr, xr) {
-            for (var Vr = Wr; Vr < Wr + mr; Vr++)
-              for (var Zr = rr; Zr < rr + or; Zr++) this.set(Zr, Vr, !!xr)
-          }, rr
+          return ff.createEmpty = function(tf, If) {
+            return new ff(new Uint8ClampedArray(tf * If), tf)
+          }, ff.prototype.get = function(ff, tf) {
+            return !(ff < 0 || ff >= this.width || tf < 0 || tf >= this.height) && !!this.data[tf * this.width + ff]
+          }, ff.prototype.set = function(ff, tf, If) {
+            this.data[tf * this.width + ff] = If ? 1 : 0
+          }, ff.prototype.setRegion = function(ff, tf, If, bf, ef) {
+            for (var Lf = tf; Lf < tf + bf; Lf++)
+              for (var nf = ff; nf < ff + If; nf++) this.set(nf, Lf, !!ef)
+          }, ff
         }();
-        Wr.BitMatrix = mr
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+        tf.BitMatrix = bf
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(2);
-        Wr.addOrSubtractGF = function(rr, Wr) {
-          return rr ^ Wr
+        var bf = If(2);
+        tf.addOrSubtractGF = function(ff, tf) {
+          return ff ^ tf
         };
-        var xr = function() {
-          function rr(rr, Wr, or) {
-            this.primitive = rr, this.size = Wr, this.generatorBase = or, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var xr = 1, Vr = 0; Vr < this.size; Vr++) this.expTable[Vr] = xr, (xr *= 2) >= this.size && (xr = (xr ^ this.primitive) & this.size - 1);
-            for (Vr = 0; Vr < this.size - 1; Vr++) this.logTable[this.expTable[Vr]] = Vr;
-            this.zero = new mr.default(this, Uint8ClampedArray.from([0])), this.one = new mr.default(this, Uint8ClampedArray.from([1]))
+        var ef = function() {
+          function ff(ff, tf, If) {
+            this.primitive = ff, this.size = tf, this.generatorBase = If, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var ef = 1, Lf = 0; Lf < this.size; Lf++) this.expTable[Lf] = ef, (ef *= 2) >= this.size && (ef = (ef ^ this.primitive) & this.size - 1);
+            for (Lf = 0; Lf < this.size - 1; Lf++) this.logTable[this.expTable[Lf]] = Lf;
+            this.zero = new bf.default(this, Uint8ClampedArray.from([0])), this.one = new bf.default(this, Uint8ClampedArray.from([1]))
           }
-          return rr.prototype.multiply = function(rr, Wr) {
-            return 0 === rr || 0 === Wr ? 0 : this.expTable[(this.logTable[rr] + this.logTable[Wr]) % (this.size - 1)]
-          }, rr.prototype.inverse = function(rr) {
-            if (0 === rr) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[rr] - 1]
-          }, rr.prototype.buildMonomial = function(rr, Wr) {
-            if (rr < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === Wr) return this.zero;
-            var or = new Uint8ClampedArray(rr + 1);
-            return or[0] = Wr, new mr.default(this, or)
-          }, rr.prototype.log = function(rr) {
-            if (0 === rr) throw new Error("Can't take log(0)");
-            return this.logTable[rr]
-          }, rr.prototype.exp = function(rr) {
-            return this.expTable[rr]
-          }, rr
+          return ff.prototype.multiply = function(ff, tf) {
+            return 0 === ff || 0 === tf ? 0 : this.expTable[(this.logTable[ff] + this.logTable[tf]) % (this.size - 1)]
+          }, ff.prototype.inverse = function(ff) {
+            if (0 === ff) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[ff] - 1]
+          }, ff.prototype.buildMonomial = function(ff, tf) {
+            if (ff < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === tf) return this.zero;
+            var If = new Uint8ClampedArray(ff + 1);
+            return If[0] = tf, new bf.default(this, If)
+          }, ff.prototype.log = function(ff) {
+            if (0 === ff) throw new Error("Can't take log(0)");
+            return this.logTable[ff]
+          }, ff.prototype.exp = function(ff) {
+            return this.expTable[ff]
+          }, ff
         }();
-        Wr.default = xr
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+        tf.default = ef
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(1),
-          xr = function() {
-            function rr(rr, Wr) {
-              if (0 === Wr.length) throw new Error("No coefficients.");
-              this.field = rr;
-              var or = Wr.length;
-              if (or > 1 && 0 === Wr[0]) {
-                for (var mr = 1; mr < or && 0 === Wr[mr];) mr++;
-                if (mr === or) this.coefficients = rr.zero.coefficients;
+        var bf = If(1),
+          ef = function() {
+            function ff(ff, tf) {
+              if (0 === tf.length) throw new Error("No coefficients.");
+              this.field = ff;
+              var If = tf.length;
+              if (If > 1 && 0 === tf[0]) {
+                for (var bf = 1; bf < If && 0 === tf[bf];) bf++;
+                if (bf === If) this.coefficients = ff.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(or - mr);
-                  for (var xr = 0; xr < this.coefficients.length; xr++) this.coefficients[xr] = Wr[mr + xr]
+                  this.coefficients = new Uint8ClampedArray(If - bf);
+                  for (var ef = 0; ef < this.coefficients.length; ef++) this.coefficients[ef] = tf[bf + ef]
                 }
-              } else this.coefficients = Wr
+              } else this.coefficients = tf
             }
-            return rr.prototype.degree = function() {
+            return ff.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, rr.prototype.isZero = function() {
+            }, ff.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, rr.prototype.getCoefficient = function(rr) {
-              return this.coefficients[this.coefficients.length - 1 - rr]
-            }, rr.prototype.addOrSubtract = function(Wr) {
-              var or;
-              if (this.isZero()) return Wr;
-              if (Wr.isZero()) return this;
-              var xr = this.coefficients,
-                Vr = Wr.coefficients;
-              xr.length > Vr.length && (xr = (or = [Vr, xr])[0], Vr = or[1]);
-              for (var Zr = new Uint8ClampedArray(Vr.length), dr = Vr.length - xr.length, Rr = 0; Rr < dr; Rr++) Zr[Rr] = Vr[Rr];
-              for (Rr = dr; Rr < Vr.length; Rr++) Zr[Rr] = mr.addOrSubtractGF(xr[Rr - dr], Vr[Rr]);
-              return new rr(this.field, Zr)
-            }, rr.prototype.multiply = function(Wr) {
-              if (0 === Wr) return this.field.zero;
-              if (1 === Wr) return this;
-              for (var or = this.coefficients.length, mr = new Uint8ClampedArray(or), xr = 0; xr < or; xr++) mr[xr] = this.field.multiply(this.coefficients[xr], Wr);
-              return new rr(this.field, mr)
-            }, rr.prototype.multiplyPoly = function(Wr) {
-              if (this.isZero() || Wr.isZero()) return this.field.zero;
-              for (var or = this.coefficients, xr = or.length, Vr = Wr.coefficients, Zr = Vr.length, dr = new Uint8ClampedArray(xr + Zr - 1), Rr = 0; Rr < xr; Rr++)
-                for (var gr = or[Rr], Xr = 0; Xr < Zr; Xr++) dr[Rr + Xr] = mr.addOrSubtractGF(dr[Rr + Xr], this.field.multiply(gr, Vr[Xr]));
-              return new rr(this.field, dr)
-            }, rr.prototype.multiplyByMonomial = function(Wr, or) {
-              if (Wr < 0) throw new Error("Invalid degree less than 0");
-              if (0 === or) return this.field.zero;
-              for (var mr = this.coefficients.length, xr = new Uint8ClampedArray(mr + Wr), Vr = 0; Vr < mr; Vr++) xr[Vr] = this.field.multiply(this.coefficients[Vr], or);
-              return new rr(this.field, xr)
-            }, rr.prototype.evaluateAt = function(rr) {
-              var Wr = 0;
-              if (0 === rr) return this.getCoefficient(0);
-              var or = this.coefficients.length;
-              if (1 === rr) return this.coefficients.forEach((function(rr) {
-                Wr = mr.addOrSubtractGF(Wr, rr)
-              })), Wr;
-              Wr = this.coefficients[0];
-              for (var xr = 1; xr < or; xr++) Wr = mr.addOrSubtractGF(this.field.multiply(rr, Wr), this.coefficients[xr]);
-              return Wr
-            }, rr
+            }, ff.prototype.getCoefficient = function(ff) {
+              return this.coefficients[this.coefficients.length - 1 - ff]
+            }, ff.prototype.addOrSubtract = function(tf) {
+              var If;
+              if (this.isZero()) return tf;
+              if (tf.isZero()) return this;
+              var ef = this.coefficients,
+                Lf = tf.coefficients;
+              ef.length > Lf.length && (ef = (If = [Lf, ef])[0], Lf = If[1]);
+              for (var nf = new Uint8ClampedArray(Lf.length), Ef = Lf.length - ef.length, af = 0; af < Ef; af++) nf[af] = Lf[af];
+              for (af = Ef; af < Lf.length; af++) nf[af] = bf.addOrSubtractGF(ef[af - Ef], Lf[af]);
+              return new ff(this.field, nf)
+            }, ff.prototype.multiply = function(tf) {
+              if (0 === tf) return this.field.zero;
+              if (1 === tf) return this;
+              for (var If = this.coefficients.length, bf = new Uint8ClampedArray(If), ef = 0; ef < If; ef++) bf[ef] = this.field.multiply(this.coefficients[ef], tf);
+              return new ff(this.field, bf)
+            }, ff.prototype.multiplyPoly = function(tf) {
+              if (this.isZero() || tf.isZero()) return this.field.zero;
+              for (var If = this.coefficients, ef = If.length, Lf = tf.coefficients, nf = Lf.length, Ef = new Uint8ClampedArray(ef + nf - 1), af = 0; af < ef; af++)
+                for (var df = If[af], sf = 0; sf < nf; sf++) Ef[af + sf] = bf.addOrSubtractGF(Ef[af + sf], this.field.multiply(df, Lf[sf]));
+              return new ff(this.field, Ef)
+            }, ff.prototype.multiplyByMonomial = function(tf, If) {
+              if (tf < 0) throw new Error("Invalid degree less than 0");
+              if (0 === If) return this.field.zero;
+              for (var bf = this.coefficients.length, ef = new Uint8ClampedArray(bf + tf), Lf = 0; Lf < bf; Lf++) ef[Lf] = this.field.multiply(this.coefficients[Lf], If);
+              return new ff(this.field, ef)
+            }, ff.prototype.evaluateAt = function(ff) {
+              var tf = 0;
+              if (0 === ff) return this.getCoefficient(0);
+              var If = this.coefficients.length;
+              if (1 === ff) return this.coefficients.forEach((function(ff) {
+                tf = bf.addOrSubtractGF(tf, ff)
+              })), tf;
+              tf = this.coefficients[0];
+              for (var ef = 1; ef < If; ef++) tf = bf.addOrSubtractGF(this.field.multiply(ff, tf), this.coefficients[ef]);
+              return tf
+            }, ff
           }();
-        Wr.default = xr
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+        tf.default = ef
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(4),
-          xr = or(5),
-          Vr = or(11),
-          Zr = or(12);
+        var bf = If(4),
+          ef = If(5),
+          Lf = If(11),
+          nf = If(12);
 
-        function dr(rr) {
-          var Wr = Zr.locate(rr);
-          if (!Wr) return null;
-          for (var or = 0, mr = Wr; or < mr.length; or++) {
-            var dr = mr[or],
-              Rr = Vr.extract(rr, dr),
-              gr = xr.decode(Rr.matrix);
-            if (gr) return {
-              binaryData: gr.bytes,
-              data: gr.text,
-              chunks: gr.chunks,
-              version: gr.version,
+        function Ef(ff) {
+          var tf = nf.locate(ff);
+          if (!tf) return null;
+          for (var If = 0, bf = tf; If < bf.length; If++) {
+            var Ef = bf[If],
+              af = Lf.extract(ff, Ef),
+              df = ef.decode(af.matrix);
+            if (df) return {
+              binaryData: df.bytes,
+              data: df.text,
+              chunks: df.chunks,
+              version: df.version,
               location: {
-                topRightCorner: Rr.mappingFunction(dr.dimension, 0),
-                topLeftCorner: Rr.mappingFunction(0, 0),
-                bottomRightCorner: Rr.mappingFunction(dr.dimension, dr.dimension),
-                bottomLeftCorner: Rr.mappingFunction(0, dr.dimension),
-                topRightFinderPattern: dr.topRight,
-                topLeftFinderPattern: dr.topLeft,
-                bottomLeftFinderPattern: dr.bottomLeft,
-                bottomRightAlignmentPattern: dr.alignmentPattern
+                topRightCorner: af.mappingFunction(Ef.dimension, 0),
+                topLeftCorner: af.mappingFunction(0, 0),
+                bottomRightCorner: af.mappingFunction(Ef.dimension, Ef.dimension),
+                bottomLeftCorner: af.mappingFunction(0, Ef.dimension),
+                topRightFinderPattern: Ef.topRight,
+                topLeftFinderPattern: Ef.topLeft,
+                bottomLeftFinderPattern: Ef.bottomLeft,
+                bottomRightAlignmentPattern: Ef.alignmentPattern
               }
             }
           }
           return null
         }
-        var Rr = {
+        var af = {
           inversionAttempts: "attemptBoth"
         };
 
-        function gr(rr, Wr, or, xr) {
-          void 0 === xr && (xr = {});
-          var Vr = Rr;
-          Object.keys(Vr || {}).forEach((function(rr) {
-            Vr[rr] = xr[rr] || Vr[rr]
+        function df(ff, tf, If, ef) {
+          void 0 === ef && (ef = {});
+          var Lf = af;
+          Object.keys(Lf || {}).forEach((function(ff) {
+            Lf[ff] = ef[ff] || Lf[ff]
           }));
-          var Zr = "attemptBoth" === Vr.inversionAttempts || "invertFirst" === Vr.inversionAttempts,
-            gr = "onlyInvert" === Vr.inversionAttempts || "invertFirst" === Vr.inversionAttempts,
-            Xr = mr.binarize(rr, Wr, or, Zr),
-            nr = Xr.binarized,
-            Sr = Xr.inverted,
-            Er = dr(gr ? Sr : nr);
-          return Er || "attemptBoth" !== Vr.inversionAttempts && "invertFirst" !== Vr.inversionAttempts || (Er = dr(gr ? nr : Sr)), Er
+          var nf = "attemptBoth" === Lf.inversionAttempts || "invertFirst" === Lf.inversionAttempts,
+            df = "onlyInvert" === Lf.inversionAttempts || "invertFirst" === Lf.inversionAttempts,
+            sf = bf.binarize(ff, tf, If, nf),
+            Df = sf.binarized,
+            zf = sf.inverted,
+            uf = Ef(df ? zf : Df);
+          return uf || "attemptBoth" !== Lf.inversionAttempts && "invertFirst" !== Lf.inversionAttempts || (uf = Ef(df ? Df : zf)), uf
         }
-        gr.default = gr, Wr.default = gr
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+        df.default = df, tf.default = df
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(0);
+        var bf = If(0);
 
-        function xr(rr, Wr, or) {
-          return rr < Wr ? Wr : rr > or ? or : rr
+        function ef(ff, tf, If) {
+          return ff < tf ? tf : ff > If ? If : ff
         }
-        var Vr = function() {
-          function rr(rr, Wr) {
-            this.width = rr, this.data = new Uint8ClampedArray(rr * Wr)
+        var Lf = function() {
+          function ff(ff, tf) {
+            this.width = ff, this.data = new Uint8ClampedArray(ff * tf)
           }
-          return rr.prototype.get = function(rr, Wr) {
-            return this.data[Wr * this.width + rr]
-          }, rr.prototype.set = function(rr, Wr, or) {
-            this.data[Wr * this.width + rr] = or
-          }, rr
+          return ff.prototype.get = function(ff, tf) {
+            return this.data[tf * this.width + ff]
+          }, ff.prototype.set = function(ff, tf, If) {
+            this.data[tf * this.width + ff] = If
+          }, ff
         }();
-        Wr.binarize = function(rr, Wr, or, Zr) {
-          if (rr.length !== Wr * or * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var dr = new Vr(Wr, or), Rr = 0; Rr < Wr; Rr++)
-            for (var gr = 0; gr < or; gr++) {
-              var Xr = rr[4 * (gr * Wr + Rr) + 0],
-                nr = rr[4 * (gr * Wr + Rr) + 1],
-                Sr = rr[4 * (gr * Wr + Rr) + 2];
-              dr.set(Rr, gr, .2126 * Xr + .7152 * nr + .0722 * Sr)
+        tf.binarize = function(ff, tf, If, nf) {
+          if (ff.length !== tf * If * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var Ef = new Lf(tf, If), af = 0; af < tf; af++)
+            for (var df = 0; df < If; df++) {
+              var sf = ff[4 * (df * tf + af) + 0],
+                Df = ff[4 * (df * tf + af) + 1],
+                zf = ff[4 * (df * tf + af) + 2];
+              Ef.set(af, df, .2126 * sf + .7152 * Df + .0722 * zf)
             }
-          for (var Er = Math.ceil(Wr / 8), Br = Math.ceil(or / 8), Nr = new Vr(Er, Br), Ur = 0; Ur < Br; Ur++)
-            for (var zr = 0; zr < Er; zr++) {
-              var Dr = 0,
-                pr = 1 / 0,
-                Kr = 0;
-              for (gr = 0; gr < 8; gr++)
-                for (Rr = 0; Rr < 8; Rr++) {
-                  var Lr = dr.get(8 * zr + Rr, 8 * Ur + gr);
-                  Dr += Lr, pr = Math.min(pr, Lr), Kr = Math.max(Kr, Lr)
+          for (var uf = Math.ceil(tf / 8), Xf = Math.ceil(If / 8), of = new Lf(uf, Xf), Cf = 0; Cf < Xf; Cf++)
+            for (var wf = 0; wf < uf; wf++) {
+              var Uf = 0,
+                Jf = 1 / 0,
+                rf = 0;
+              for (df = 0; df < 8; df++)
+                for (af = 0; af < 8; af++) {
+                  var Tf = Ef.get(8 * wf + af, 8 * Cf + df);
+                  Uf += Tf, Jf = Math.min(Jf, Tf), rf = Math.max(rf, Tf)
                 }
-              var lr = Dr / Math.pow(8, 2);
-              if (Kr - pr <= 24 && (lr = pr / 2, Ur > 0 && zr > 0)) {
-                var Qr = (Nr.get(zr, Ur - 1) + 2 * Nr.get(zr - 1, Ur) + Nr.get(zr - 1, Ur - 1)) / 4;
-                pr < Qr && (lr = Qr)
+              var Of = Uf / Math.pow(8, 2);
+              if (rf - Jf <= 24 && (Of = Jf / 2, Cf > 0 && wf > 0)) {
+                var kf = (of.get(wf, Cf - 1) + 2 * of.get(wf - 1, Cf) + of.get(wf - 1, Cf - 1)) / 4;
+                Jf < kf && (Of = kf)
               }
-              Nr.set(zr, Ur, lr)
+              of.set(wf, Cf, Of)
             }
-          var Fr = mr.BitMatrix.createEmpty(Wr, or),
-            ar = null;
-          for (Zr && (ar = mr.BitMatrix.createEmpty(Wr, or)), Ur = 0; Ur < Br; Ur++)
-            for (zr = 0; zr < Er; zr++) {
-              for (var Cr = xr(zr, 2, Er - 3), Ar = xr(Ur, 2, Br - 3), fr = (Dr = 0, -2); fr <= 2; fr++)
-                for (var wr = -2; wr <= 2; wr++) Dr += Nr.get(Cr + fr, Ar + wr);
-              var Or = Dr / 25;
-              for (fr = 0; fr < 8; fr++)
-                for (wr = 0; wr < 8; wr++) {
-                  Rr = 8 * zr + fr, gr = 8 * Ur + wr;
-                  var kr = dr.get(Rr, gr);
-                  Fr.set(Rr, gr, kr <= Or), Zr && ar.set(Rr, gr, !(kr <= Or))
+          var Kf = bf.BitMatrix.createEmpty(tf, If),
+            lf = null;
+          for (nf && (lf = bf.BitMatrix.createEmpty(tf, If)), Cf = 0; Cf < Xf; Cf++)
+            for (wf = 0; wf < uf; wf++) {
+              for (var Bf = ef(wf, 2, uf - 3), Qf = ef(Cf, 2, Xf - 3), Yf = (Uf = 0, -2); Yf <= 2; Yf++)
+                for (var Af = -2; Af <= 2; Af++) Uf += of.get(Bf + Yf, Qf + Af);
+              var Sf = Uf / 25;
+              for (Yf = 0; Yf < 8; Yf++)
+                for (Af = 0; Af < 8; Af++) {
+                  af = 8 * wf + Yf, df = 8 * Cf + Af;
+                  var Vf = Ef.get(af, df);
+                  Kf.set(af, df, Vf <= Sf), nf && lf.set(af, df, !(Vf <= Sf))
                 }
             }
-          return Zr ? {
-            binarized: Fr,
-            inverted: ar
+          return nf ? {
+            binarized: Kf,
+            inverted: lf
           } : {
-            binarized: Fr
+            binarized: Kf
           }
         }
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(0),
-          xr = or(6),
-          Vr = or(9),
-          Zr = or(10);
+        var bf = If(0),
+          ef = If(6),
+          Lf = If(9),
+          nf = If(10);
 
-        function dr(rr, Wr) {
-          for (var or = rr ^ Wr, mr = 0; or;) mr++, or &= or - 1;
-          return mr
+        function Ef(ff, tf) {
+          for (var If = ff ^ tf, bf = 0; If;) bf++, If &= If - 1;
+          return bf
         }
 
-        function Rr(rr, Wr) {
-          return Wr << 1 | rr
+        function af(ff, tf) {
+          return tf << 1 | ff
         }
-        var gr = [{
+        var df = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          Xr = [function(rr) {
-            return (rr.y + rr.x) % 2 === 0
-          }, function(rr) {
-            return rr.y % 2 === 0
-          }, function(rr) {
-            return rr.x % 3 === 0
-          }, function(rr) {
-            return (rr.y + rr.x) % 3 === 0
-          }, function(rr) {
-            return (Math.floor(rr.y / 2) + Math.floor(rr.x / 3)) % 2 === 0
-          }, function(rr) {
-            return rr.x * rr.y % 2 + rr.x * rr.y % 3 === 0
-          }, function(rr) {
-            return (rr.y * rr.x % 2 + rr.y * rr.x % 3) % 2 === 0
-          }, function(rr) {
-            return ((rr.y + rr.x) % 2 + rr.y * rr.x % 3) % 2 === 0
+          sf = [function(ff) {
+            return (ff.y + ff.x) % 2 === 0
+          }, function(ff) {
+            return ff.y % 2 === 0
+          }, function(ff) {
+            return ff.x % 3 === 0
+          }, function(ff) {
+            return (ff.y + ff.x) % 3 === 0
+          }, function(ff) {
+            return (Math.floor(ff.y / 2) + Math.floor(ff.x / 3)) % 2 === 0
+          }, function(ff) {
+            return ff.x * ff.y % 2 + ff.x * ff.y % 3 === 0
+          }, function(ff) {
+            return (ff.y * ff.x % 2 + ff.y * ff.x % 3) % 2 === 0
+          }, function(ff) {
+            return ((ff.y + ff.x) % 2 + ff.y * ff.x % 3) % 2 === 0
           }];
 
-        function nr(rr, Wr, or) {
-          for (var xr = Xr[or.dataMask], Vr = rr.height, Zr = function(rr) {
-              var Wr = 17 + 4 * rr.versionNumber,
-                or = mr.BitMatrix.createEmpty(Wr, Wr);
-              or.setRegion(0, 0, 9, 9, !0), or.setRegion(Wr - 8, 0, 8, 9, !0), or.setRegion(0, Wr - 8, 9, 8, !0);
-              for (var xr = 0, Vr = rr.alignmentPatternCenters; xr < Vr.length; xr++)
-                for (var Zr = Vr[xr], dr = 0, Rr = rr.alignmentPatternCenters; dr < Rr.length; dr++) {
-                  var gr = Rr[dr];
-                  6 === Zr && 6 === gr || 6 === Zr && gr === Wr - 7 || Zr === Wr - 7 && 6 === gr || or.setRegion(Zr - 2, gr - 2, 5, 5, !0)
+        function Df(ff, tf, If) {
+          for (var ef = sf[If.dataMask], Lf = ff.height, nf = function(ff) {
+              var tf = 17 + 4 * ff.versionNumber,
+                If = bf.BitMatrix.createEmpty(tf, tf);
+              If.setRegion(0, 0, 9, 9, !0), If.setRegion(tf - 8, 0, 8, 9, !0), If.setRegion(0, tf - 8, 9, 8, !0);
+              for (var ef = 0, Lf = ff.alignmentPatternCenters; ef < Lf.length; ef++)
+                for (var nf = Lf[ef], Ef = 0, af = ff.alignmentPatternCenters; Ef < af.length; Ef++) {
+                  var df = af[Ef];
+                  6 === nf && 6 === df || 6 === nf && df === tf - 7 || nf === tf - 7 && 6 === df || If.setRegion(nf - 2, df - 2, 5, 5, !0)
                 }
-              return or.setRegion(6, 9, 1, Wr - 17, !0), or.setRegion(9, 6, Wr - 17, 1, !0), rr.versionNumber > 6 && (or.setRegion(Wr - 11, 0, 3, 6, !0), or.setRegion(0, Wr - 11, 6, 3, !0)), or
-            }(Wr), dr = [], gr = 0, nr = 0, Sr = !0, Er = Vr - 1; Er > 0; Er -= 2) {
-            6 === Er && Er--;
-            for (var Br = 0; Br < Vr; Br++)
-              for (var Nr = Sr ? Vr - 1 - Br : Br, Ur = 0; Ur < 2; Ur++) {
-                var zr = Er - Ur;
-                if (!Zr.get(zr, Nr)) {
-                  nr++;
-                  var Dr = rr.get(zr, Nr);
-                  xr({
-                    y: Nr,
-                    x: zr
-                  }) && (Dr = !Dr), gr = Rr(Dr, gr), 8 === nr && (dr.push(gr), nr = 0, gr = 0)
+              return If.setRegion(6, 9, 1, tf - 17, !0), If.setRegion(9, 6, tf - 17, 1, !0), ff.versionNumber > 6 && (If.setRegion(tf - 11, 0, 3, 6, !0), If.setRegion(0, tf - 11, 6, 3, !0)), If
+            }(tf), Ef = [], df = 0, Df = 0, zf = !0, uf = Lf - 1; uf > 0; uf -= 2) {
+            6 === uf && uf--;
+            for (var Xf = 0; Xf < Lf; Xf++)
+              for (var of = zf ? Lf - 1 - Xf : Xf, Cf = 0; Cf < 2; Cf++) {
+                var wf = uf - Cf;
+                if (!nf.get(wf, of)) {
+                  Df++;
+                  var Uf = ff.get(wf, of);
+                  ef({
+                    y: of,
+                    x: wf
+                  }) && (Uf = !Uf), df = af(Uf, df), 8 === Df && (Ef.push(df), Df = 0, df = 0)
                 }
               }
-            Sr = !Sr
+            zf = !zf
           }
-          return dr
+          return Ef
         }
 
-        function Sr(rr) {
-          var Wr = function(rr) {
-            var Wr = rr.height,
-              or = Math.floor((Wr - 17) / 4);
-            if (or <= 6) return Zr.VERSIONS[or - 1];
-            for (var mr = 0, xr = 5; xr >= 0; xr--)
-              for (var Vr = Wr - 9; Vr >= Wr - 11; Vr--) mr = Rr(rr.get(Vr, xr), mr);
-            var gr = 0;
-            for (Vr = 5; Vr >= 0; Vr--)
-              for (xr = Wr - 9; xr >= Wr - 11; xr--) gr = Rr(rr.get(Vr, xr), gr);
-            for (var Xr, nr = 1 / 0, Sr = 0, Er = Zr.VERSIONS; Sr < Er.length; Sr++) {
-              var Br = Er[Sr];
-              if (Br.infoBits === mr || Br.infoBits === gr) return Br;
-              var Nr = dr(mr, Br.infoBits);
-              Nr < nr && (Xr = Br, nr = Nr), (Nr = dr(gr, Br.infoBits)) < nr && (Xr = Br, nr = Nr)
+        function zf(ff) {
+          var tf = function(ff) {
+            var tf = ff.height,
+              If = Math.floor((tf - 17) / 4);
+            if (If <= 6) return nf.VERSIONS[If - 1];
+            for (var bf = 0, ef = 5; ef >= 0; ef--)
+              for (var Lf = tf - 9; Lf >= tf - 11; Lf--) bf = af(ff.get(Lf, ef), bf);
+            var df = 0;
+            for (Lf = 5; Lf >= 0; Lf--)
+              for (ef = tf - 9; ef >= tf - 11; ef--) df = af(ff.get(Lf, ef), df);
+            for (var sf, Df = 1 / 0, zf = 0, uf = nf.VERSIONS; zf < uf.length; zf++) {
+              var Xf = uf[zf];
+              if (Xf.infoBits === bf || Xf.infoBits === df) return Xf;
+              var of = Ef(bf, Xf.infoBits);
+              of < Df && (sf = Xf, Df = of), (of = Ef(df, Xf.infoBits)) < Df && (sf = Xf, Df = of)
             }
-            return nr <= 3 ? Xr : void 0
-          }(rr);
-          if (!Wr) return null;
-          var or = function(rr) {
-            for (var Wr = 0, or = 0; or <= 8; or++) 6 !== or && (Wr = Rr(rr.get(or, 8), Wr));
-            for (var mr = 7; mr >= 0; mr--) 6 !== mr && (Wr = Rr(rr.get(8, mr), Wr));
-            var xr = rr.height,
-              Vr = 0;
-            for (mr = xr - 1; mr >= xr - 7; mr--) Vr = Rr(rr.get(8, mr), Vr);
-            for (or = xr - 8; or < xr; or++) Vr = Rr(rr.get(or, 8), Vr);
-            for (var Zr = 1 / 0, Xr = null, nr = 0, Sr = gr; nr < Sr.length; nr++) {
-              var Er = Sr[nr],
-                Br = Er.bits,
-                Nr = Er.formatInfo;
-              if (Br === Wr || Br === Vr) return Nr;
-              var Ur = dr(Wr, Br);
-              Ur < Zr && (Xr = Nr, Zr = Ur), Wr !== Vr && (Ur = dr(Vr, Br)) < Zr && (Xr = Nr, Zr = Ur)
+            return Df <= 3 ? sf : void 0
+          }(ff);
+          if (!tf) return null;
+          var If = function(ff) {
+            for (var tf = 0, If = 0; If <= 8; If++) 6 !== If && (tf = af(ff.get(If, 8), tf));
+            for (var bf = 7; bf >= 0; bf--) 6 !== bf && (tf = af(ff.get(8, bf), tf));
+            var ef = ff.height,
+              Lf = 0;
+            for (bf = ef - 1; bf >= ef - 7; bf--) Lf = af(ff.get(8, bf), Lf);
+            for (If = ef - 8; If < ef; If++) Lf = af(ff.get(If, 8), Lf);
+            for (var nf = 1 / 0, sf = null, Df = 0, zf = df; Df < zf.length; Df++) {
+              var uf = zf[Df],
+                Xf = uf.bits,
+                of = uf.formatInfo;
+              if (Xf === tf || Xf === Lf) return of;
+              var Cf = Ef(tf, Xf);
+              Cf < nf && (sf = of, nf = Cf), tf !== Lf && (Cf = Ef(Lf, Xf)) < nf && (sf = of, nf = Cf)
             }
-            return Zr <= 3 ? Xr : null
-          }(rr);
-          if (!or) return null;
-          var mr = function(rr, Wr, or) {
-            var mr = Wr.errorCorrectionLevels[or],
-              xr = [],
-              Vr = 0;
-            if (mr.ecBlocks.forEach((function(rr) {
-                for (var Wr = 0; Wr < rr.numBlocks; Wr++) xr.push({
-                  numDataCodewords: rr.dataCodewordsPerBlock,
+            return nf <= 3 ? sf : null
+          }(ff);
+          if (!If) return null;
+          var bf = function(ff, tf, If) {
+            var bf = tf.errorCorrectionLevels[If],
+              ef = [],
+              Lf = 0;
+            if (bf.ecBlocks.forEach((function(ff) {
+                for (var tf = 0; tf < ff.numBlocks; tf++) ef.push({
+                  numDataCodewords: ff.dataCodewordsPerBlock,
                   codewords: []
-                }), Vr += rr.dataCodewordsPerBlock + mr.ecCodewordsPerBlock
-              })), rr.length < Vr) return null;
-            rr = rr.slice(0, Vr);
-            for (var Zr = mr.ecBlocks[0].dataCodewordsPerBlock, dr = 0; dr < Zr; dr++)
-              for (var Rr = 0, gr = xr; Rr < gr.length; Rr++) gr[Rr].codewords.push(rr.shift());
-            if (mr.ecBlocks.length > 1) {
-              var Xr = mr.ecBlocks[0].numBlocks,
-                nr = mr.ecBlocks[1].numBlocks;
-              for (dr = 0; dr < nr; dr++) xr[Xr + dr].codewords.push(rr.shift())
+                }), Lf += ff.dataCodewordsPerBlock + bf.ecCodewordsPerBlock
+              })), ff.length < Lf) return null;
+            ff = ff.slice(0, Lf);
+            for (var nf = bf.ecBlocks[0].dataCodewordsPerBlock, Ef = 0; Ef < nf; Ef++)
+              for (var af = 0, df = ef; af < df.length; af++) df[af].codewords.push(ff.shift());
+            if (bf.ecBlocks.length > 1) {
+              var sf = bf.ecBlocks[0].numBlocks,
+                Df = bf.ecBlocks[1].numBlocks;
+              for (Ef = 0; Ef < Df; Ef++) ef[sf + Ef].codewords.push(ff.shift())
             }
-            for (; rr.length > 0;)
-              for (var Sr = 0, Er = xr; Sr < Er.length; Sr++) Er[Sr].codewords.push(rr.shift());
-            return xr
-          }(nr(rr, Wr, or), Wr, or.errorCorrectionLevel);
-          if (!mr) return null;
-          for (var Xr = mr.reduce((function(rr, Wr) {
-              return rr + Wr.numDataCodewords
-            }), 0), Sr = new Uint8ClampedArray(Xr), Er = 0, Br = 0, Nr = mr; Br < Nr.length; Br++) {
-            var Ur = Nr[Br],
-              zr = Vr.decode(Ur.codewords, Ur.codewords.length - Ur.numDataCodewords);
-            if (!zr) return null;
-            for (var Dr = 0; Dr < Ur.numDataCodewords; Dr++) Sr[Er++] = zr[Dr]
+            for (; ff.length > 0;)
+              for (var zf = 0, uf = ef; zf < uf.length; zf++) uf[zf].codewords.push(ff.shift());
+            return ef
+          }(Df(ff, tf, If), tf, If.errorCorrectionLevel);
+          if (!bf) return null;
+          for (var sf = bf.reduce((function(ff, tf) {
+              return ff + tf.numDataCodewords
+            }), 0), zf = new Uint8ClampedArray(sf), uf = 0, Xf = 0, of = bf; Xf < of.length; Xf++) {
+            var Cf = of [Xf],
+              wf = Lf.decode(Cf.codewords, Cf.codewords.length - Cf.numDataCodewords);
+            if (!wf) return null;
+            for (var Uf = 0; Uf < Cf.numDataCodewords; Uf++) zf[uf++] = wf[Uf]
           }
           try {
-            return xr.decode(Sr, Wr.versionNumber)
-          } catch (pr) {
+            return ef.decode(zf, tf.versionNumber)
+          } catch (Jf) {
             return null
           }
         }
-        Wr.decode = function(rr) {
-          if (null == rr) return null;
-          var Wr = Sr(rr);
-          if (Wr) return Wr;
-          for (var or = 0; or < rr.width; or++)
-            for (var mr = or + 1; mr < rr.height; mr++) rr.get(or, mr) !== rr.get(mr, or) && (rr.set(or, mr, !rr.get(or, mr)), rr.set(mr, or, !rr.get(mr, or)));
-          return Sr(rr)
+        tf.decode = function(ff) {
+          if (null == ff) return null;
+          var tf = zf(ff);
+          if (tf) return tf;
+          for (var If = 0; If < ff.width; If++)
+            for (var bf = If + 1; bf < ff.height; bf++) ff.get(If, bf) !== ff.get(bf, If) && (ff.set(If, bf, !ff.get(If, bf)), ff.set(bf, If, !ff.get(bf, If)));
+          return zf(ff)
         }
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr, xr, Vr = or(7),
-          Zr = or(8);
+        var bf, ef, Lf = If(7),
+          nf = If(8);
 
-        function dr(rr, Wr) {
-          for (var or = [], mr = "", xr = [10, 12, 14][Wr], Vr = rr.readBits(xr); Vr >= 3;) {
-            if ((gr = rr.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var Zr = Math.floor(gr / 100),
-              dr = Math.floor(gr / 10) % 10,
-              Rr = gr % 10;
-            or.push(48 + Zr, 48 + dr, 48 + Rr), mr += Zr.toString() + dr.toString() + Rr.toString(), Vr -= 3
+        function Ef(ff, tf) {
+          for (var If = [], bf = "", ef = [10, 12, 14][tf], Lf = ff.readBits(ef); Lf >= 3;) {
+            if ((df = ff.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var nf = Math.floor(df / 100),
+              Ef = Math.floor(df / 10) % 10,
+              af = df % 10;
+            If.push(48 + nf, 48 + Ef, 48 + af), bf += nf.toString() + Ef.toString() + af.toString(), Lf -= 3
           }
-          if (2 === Vr) {
-            if ((gr = rr.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            Zr = Math.floor(gr / 10), dr = gr % 10, or.push(48 + Zr, 48 + dr), mr += Zr.toString() + dr.toString()
-          } else if (1 === Vr) {
-            var gr;
-            if ((gr = rr.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            or.push(48 + gr), mr += gr.toString()
+          if (2 === Lf) {
+            if ((df = ff.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            nf = Math.floor(df / 10), Ef = df % 10, If.push(48 + nf, 48 + Ef), bf += nf.toString() + Ef.toString()
+          } else if (1 === Lf) {
+            var df;
+            if ((df = ff.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            If.push(48 + df), bf += df.toString()
           }
           return {
-            bytes: or,
-            text: mr
+            bytes: If,
+            text: bf
           }
-        }! function(rr) {
-          rr.Numeric = "numeric", rr.Alphanumeric = "alphanumeric", rr.Byte = "byte", rr.Kanji = "kanji", rr.ECI = "eci"
-        }(mr = Wr.Mode || (Wr.Mode = {})),
-        function(rr) {
-          rr[rr.Terminator = 0] = "Terminator", rr[rr.Numeric = 1] = "Numeric", rr[rr.Alphanumeric = 2] = "Alphanumeric", rr[rr.Byte = 4] = "Byte", rr[rr.Kanji = 8] = "Kanji", rr[rr.ECI = 7] = "ECI"
-        }(xr || (xr = {}));
-        var Rr = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(ff) {
+          ff.Numeric = "numeric", ff.Alphanumeric = "alphanumeric", ff.Byte = "byte", ff.Kanji = "kanji", ff.ECI = "eci"
+        }(bf = tf.Mode || (tf.Mode = {})),
+        function(ff) {
+          ff[ff.Terminator = 0] = "Terminator", ff[ff.Numeric = 1] = "Numeric", ff[ff.Alphanumeric = 2] = "Alphanumeric", ff[ff.Byte = 4] = "Byte", ff[ff.Kanji = 8] = "Kanji", ff[ff.ECI = 7] = "ECI"
+        }(ef || (ef = {}));
+        var af = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function gr(rr, Wr) {
-          for (var or = [], mr = "", xr = [9, 11, 13][Wr], Vr = rr.readBits(xr); Vr >= 2;) {
-            var Zr = rr.readBits(11),
-              dr = Math.floor(Zr / 45),
-              gr = Zr % 45;
-            or.push(Rr[dr].charCodeAt(0), Rr[gr].charCodeAt(0)), mr += Rr[dr] + Rr[gr], Vr -= 2
+        function df(ff, tf) {
+          for (var If = [], bf = "", ef = [9, 11, 13][tf], Lf = ff.readBits(ef); Lf >= 2;) {
+            var nf = ff.readBits(11),
+              Ef = Math.floor(nf / 45),
+              df = nf % 45;
+            If.push(af[Ef].charCodeAt(0), af[df].charCodeAt(0)), bf += af[Ef] + af[df], Lf -= 2
           }
-          return 1 === Vr && (dr = rr.readBits(6), or.push(Rr[dr].charCodeAt(0)), mr += Rr[dr]), {
-            bytes: or,
-            text: mr
+          return 1 === Lf && (Ef = ff.readBits(6), If.push(af[Ef].charCodeAt(0)), bf += af[Ef]), {
+            bytes: If,
+            text: bf
           }
         }
 
-        function Xr(rr, Wr) {
-          for (var or = [], mr = "", xr = [8, 16, 16][Wr], Vr = rr.readBits(xr), Zr = 0; Zr < Vr; Zr++) {
-            var dr = rr.readBits(8);
-            or.push(dr)
+        function sf(ff, tf) {
+          for (var If = [], bf = "", ef = [8, 16, 16][tf], Lf = ff.readBits(ef), nf = 0; nf < Lf; nf++) {
+            var Ef = ff.readBits(8);
+            If.push(Ef)
           }
           try {
-            mr += decodeURIComponent(or.map((function(rr) {
-              return "%" + ("0" + rr.toString(16)).substr(-2)
+            bf += decodeURIComponent(If.map((function(ff) {
+              return "%" + ("0" + ff.toString(16)).substr(-2)
             })).join(""))
-          } catch (Rr) {}
+          } catch (af) {}
           return {
-            bytes: or,
-            text: mr
+            bytes: If,
+            text: bf
           }
         }
 
-        function nr(rr, Wr) {
-          for (var or = [], mr = "", xr = [8, 10, 12][Wr], Vr = rr.readBits(xr), dr = 0; dr < Vr; dr++) {
-            var Rr = rr.readBits(13),
-              gr = Math.floor(Rr / 192) << 8 | Rr % 192;
-            gr += gr < 7936 ? 33088 : 49472, or.push(gr >> 8, 255 & gr), mr += String.fromCharCode(Zr.shiftJISTable[gr])
+        function Df(ff, tf) {
+          for (var If = [], bf = "", ef = [8, 10, 12][tf], Lf = ff.readBits(ef), Ef = 0; Ef < Lf; Ef++) {
+            var af = ff.readBits(13),
+              df = Math.floor(af / 192) << 8 | af % 192;
+            df += df < 7936 ? 33088 : 49472, If.push(df >> 8, 255 & df), bf += String.fromCharCode(nf.shiftJISTable[df])
           }
           return {
-            bytes: or,
-            text: mr
+            bytes: If,
+            text: bf
           }
         }
-        Wr.decode = function(rr, Wr) {
-          for (var or, Zr, Rr, Sr, Er = new Vr.BitStream(rr), Br = Wr <= 9 ? 0 : Wr <= 26 ? 1 : 2, Nr = {
+        tf.decode = function(ff, tf) {
+          for (var If, nf, af, zf, uf = new Lf.BitStream(ff), Xf = tf <= 9 ? 0 : tf <= 26 ? 1 : 2, of = {
               text: "",
               bytes: [],
               chunks: [],
-              version: Wr
-            }; Er.available() >= 4;) {
-            var Ur = Er.readBits(4);
-            if (Ur === xr.Terminator) return Nr;
-            if (Ur === xr.ECI) 0 === Er.readBits(1) ? Nr.chunks.push({
-              type: mr.ECI,
-              assignmentNumber: Er.readBits(7)
-            }) : 0 === Er.readBits(1) ? Nr.chunks.push({
-              type: mr.ECI,
-              assignmentNumber: Er.readBits(14)
-            }) : 0 === Er.readBits(1) ? Nr.chunks.push({
-              type: mr.ECI,
-              assignmentNumber: Er.readBits(21)
-            }) : Nr.chunks.push({
-              type: mr.ECI,
+              version: tf
+            }; uf.available() >= 4;) {
+            var Cf = uf.readBits(4);
+            if (Cf === ef.Terminator) return of;
+            if (Cf === ef.ECI) 0 === uf.readBits(1) ? of.chunks.push({
+              type: bf.ECI,
+              assignmentNumber: uf.readBits(7)
+            }) : 0 === uf.readBits(1) ? of.chunks.push({
+              type: bf.ECI,
+              assignmentNumber: uf.readBits(14)
+            }) : 0 === uf.readBits(1) ? of.chunks.push({
+              type: bf.ECI,
+              assignmentNumber: uf.readBits(21)
+            }) : of.chunks.push({
+              type: bf.ECI,
               assignmentNumber: -1
             });
-            else if (Ur === xr.Numeric) {
-              var zr = dr(Er, Br);
-              Nr.text += zr.text, (or = Nr.bytes).push.apply(or, zr.bytes), Nr.chunks.push({
-                type: mr.Numeric,
-                text: zr.text
+            else if (Cf === ef.Numeric) {
+              var wf = Ef(uf, Xf);
+              of.text += wf.text, (If = of.bytes).push.apply(If, wf.bytes), of.chunks.push({
+                type: bf.Numeric,
+                text: wf.text
               })
-            } else if (Ur === xr.Alphanumeric) {
-              var Dr = gr(Er, Br);
-              Nr.text += Dr.text, (Zr = Nr.bytes).push.apply(Zr, Dr.bytes), Nr.chunks.push({
-                type: mr.Alphanumeric,
-                text: Dr.text
+            } else if (Cf === ef.Alphanumeric) {
+              var Uf = df(uf, Xf);
+              of.text += Uf.text, (nf = of.bytes).push.apply(nf, Uf.bytes), of.chunks.push({
+                type: bf.Alphanumeric,
+                text: Uf.text
               })
-            } else if (Ur === xr.Byte) {
-              var pr = Xr(Er, Br);
-              Nr.text += pr.text, (Rr = Nr.bytes).push.apply(Rr, pr.bytes), Nr.chunks.push({
-                type: mr.Byte,
-                bytes: pr.bytes,
-                text: pr.text
+            } else if (Cf === ef.Byte) {
+              var Jf = sf(uf, Xf);
+              of.text += Jf.text, (af = of.bytes).push.apply(af, Jf.bytes), of.chunks.push({
+                type: bf.Byte,
+                bytes: Jf.bytes,
+                text: Jf.text
               })
-            } else if (Ur === xr.Kanji) {
-              var Kr = nr(Er, Br);
-              Nr.text += Kr.text, (Sr = Nr.bytes).push.apply(Sr, Kr.bytes), Nr.chunks.push({
-                type: mr.Kanji,
-                bytes: Kr.bytes,
-                text: Kr.text
+            } else if (Cf === ef.Kanji) {
+              var rf = Df(uf, Xf);
+              of.text += rf.text, (zf = of.bytes).push.apply(zf, rf.bytes), of.chunks.push({
+                type: bf.Kanji,
+                bytes: rf.bytes,
+                text: rf.text
               })
             }
           }
-          if (0 === Er.available() || 0 === Er.readBits(Er.available())) return Nr
+          if (0 === uf.available() || 0 === uf.readBits(uf.available())) return of
         }
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = function() {
-          function rr(rr) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = rr
+        var bf = function() {
+          function ff(ff) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = ff
           }
-          return rr.prototype.readBits = function(rr) {
-            if (rr < 1 || rr > 32 || rr > this.available()) throw new Error("Cannot read " + rr.toString() + " bits");
-            var Wr = 0;
+          return ff.prototype.readBits = function(ff) {
+            if (ff < 1 || ff > 32 || ff > this.available()) throw new Error("Cannot read " + ff.toString() + " bits");
+            var tf = 0;
             if (this.bitOffset > 0) {
-              var or = 8 - this.bitOffset,
-                mr = rr < or ? rr : or,
-                xr = 255 >> 8 - mr << (Vr = or - mr);
-              Wr = (this.bytes[this.byteOffset] & xr) >> Vr, rr -= mr, this.bitOffset += mr, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var If = 8 - this.bitOffset,
+                bf = ff < If ? ff : If,
+                ef = 255 >> 8 - bf << (Lf = If - bf);
+              tf = (this.bytes[this.byteOffset] & ef) >> Lf, ff -= bf, this.bitOffset += bf, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (rr > 0) {
-              for (; rr >= 8;) Wr = Wr << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, rr -= 8;
-              var Vr;
-              if (rr > 0) xr = 255 >> (Vr = 8 - rr) << Vr, Wr = Wr << rr | (this.bytes[this.byteOffset] & xr) >> Vr, this.bitOffset += rr
+            if (ff > 0) {
+              for (; ff >= 8;) tf = tf << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, ff -= 8;
+              var Lf;
+              if (ff > 0) ef = 255 >> (Lf = 8 - ff) << Lf, tf = tf << ff | (this.bytes[this.byteOffset] & ef) >> Lf, this.bitOffset += ff
             }
-            return Wr
-          }, rr.prototype.available = function() {
+            return tf
+          }, ff.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, rr
+          }, ff
         }();
-        Wr.BitStream = mr
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+        tf.BitStream = bf
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
-        }), Wr.shiftJISTable = {
+        }), tf.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(1),
-          xr = or(2);
-        Wr.decode = function(rr, Wr) {
-          var or = new Uint8ClampedArray(rr.length);
-          or.set(rr);
-          for (var Vr = new mr.default(285, 256, 0), Zr = new xr.default(Vr, or), dr = new Uint8ClampedArray(Wr), Rr = !1, gr = 0; gr < Wr; gr++) {
-            var Xr = Zr.evaluateAt(Vr.exp(gr + Vr.generatorBase));
-            dr[dr.length - 1 - gr] = Xr, 0 !== Xr && (Rr = !0)
+        var bf = If(1),
+          ef = If(2);
+        tf.decode = function(ff, tf) {
+          var If = new Uint8ClampedArray(ff.length);
+          If.set(ff);
+          for (var Lf = new bf.default(285, 256, 0), nf = new ef.default(Lf, If), Ef = new Uint8ClampedArray(tf), af = !1, df = 0; df < tf; df++) {
+            var sf = nf.evaluateAt(Lf.exp(df + Lf.generatorBase));
+            Ef[Ef.length - 1 - df] = sf, 0 !== sf && (af = !0)
           }
-          if (!Rr) return or;
-          var nr = new xr.default(Vr, dr),
-            Sr = function(rr, Wr, or, mr) {
-              var xr;
-              Wr.degree() < or.degree() && (Wr = (xr = [or, Wr])[0], or = xr[1]);
-              for (var Vr = Wr, Zr = or, dr = rr.zero, Rr = rr.one; Zr.degree() >= mr / 2;) {
-                var gr = Vr,
-                  Xr = dr;
-                if (dr = Rr, (Vr = Zr).isZero()) return null;
-                Zr = gr;
-                for (var nr = rr.zero, Sr = Vr.getCoefficient(Vr.degree()), Er = rr.inverse(Sr); Zr.degree() >= Vr.degree() && !Zr.isZero();) {
-                  var Br = Zr.degree() - Vr.degree(),
-                    Nr = rr.multiply(Zr.getCoefficient(Zr.degree()), Er);
-                  nr = nr.addOrSubtract(rr.buildMonomial(Br, Nr)), Zr = Zr.addOrSubtract(Vr.multiplyByMonomial(Br, Nr))
+          if (!af) return If;
+          var Df = new ef.default(Lf, Ef),
+            zf = function(ff, tf, If, bf) {
+              var ef;
+              tf.degree() < If.degree() && (tf = (ef = [If, tf])[0], If = ef[1]);
+              for (var Lf = tf, nf = If, Ef = ff.zero, af = ff.one; nf.degree() >= bf / 2;) {
+                var df = Lf,
+                  sf = Ef;
+                if (Ef = af, (Lf = nf).isZero()) return null;
+                nf = df;
+                for (var Df = ff.zero, zf = Lf.getCoefficient(Lf.degree()), uf = ff.inverse(zf); nf.degree() >= Lf.degree() && !nf.isZero();) {
+                  var Xf = nf.degree() - Lf.degree(),
+                    of = ff.multiply(nf.getCoefficient(nf.degree()), uf);
+                  Df = Df.addOrSubtract(ff.buildMonomial(Xf, of)), nf = nf.addOrSubtract(Lf.multiplyByMonomial(Xf, of))
                 }
-                if (Rr = nr.multiplyPoly(dr).addOrSubtract(Xr), Zr.degree() >= Vr.degree()) return null
+                if (af = Df.multiplyPoly(Ef).addOrSubtract(sf), nf.degree() >= Lf.degree()) return null
               }
-              var Ur = Rr.getCoefficient(0);
-              if (0 === Ur) return null;
-              var zr = rr.inverse(Ur);
-              return [Rr.multiply(zr), Zr.multiply(zr)]
-            }(Vr, Vr.buildMonomial(Wr, 1), nr, Wr);
-          if (null === Sr) return null;
-          var Er = function(rr, Wr) {
-            var or = Wr.degree();
-            if (1 === or) return [Wr.getCoefficient(1)];
-            for (var mr = new Array(or), xr = 0, Vr = 1; Vr < rr.size && xr < or; Vr++) 0 === Wr.evaluateAt(Vr) && (mr[xr] = rr.inverse(Vr), xr++);
-            return xr !== or ? null : mr
-          }(Vr, Sr[0]);
-          if (null == Er) return null;
-          for (var Br = function(rr, Wr, or) {
-              for (var xr = or.length, Vr = new Array(xr), Zr = 0; Zr < xr; Zr++) {
-                for (var dr = rr.inverse(or[Zr]), Rr = 1, gr = 0; gr < xr; gr++) Zr !== gr && (Rr = rr.multiply(Rr, mr.addOrSubtractGF(1, rr.multiply(or[gr], dr))));
-                Vr[Zr] = rr.multiply(Wr.evaluateAt(dr), rr.inverse(Rr)), 0 !== rr.generatorBase && (Vr[Zr] = rr.multiply(Vr[Zr], dr))
+              var Cf = af.getCoefficient(0);
+              if (0 === Cf) return null;
+              var wf = ff.inverse(Cf);
+              return [af.multiply(wf), nf.multiply(wf)]
+            }(Lf, Lf.buildMonomial(tf, 1), Df, tf);
+          if (null === zf) return null;
+          var uf = function(ff, tf) {
+            var If = tf.degree();
+            if (1 === If) return [tf.getCoefficient(1)];
+            for (var bf = new Array(If), ef = 0, Lf = 1; Lf < ff.size && ef < If; Lf++) 0 === tf.evaluateAt(Lf) && (bf[ef] = ff.inverse(Lf), ef++);
+            return ef !== If ? null : bf
+          }(Lf, zf[0]);
+          if (null == uf) return null;
+          for (var Xf = function(ff, tf, If) {
+              for (var ef = If.length, Lf = new Array(ef), nf = 0; nf < ef; nf++) {
+                for (var Ef = ff.inverse(If[nf]), af = 1, df = 0; df < ef; df++) nf !== df && (af = ff.multiply(af, bf.addOrSubtractGF(1, ff.multiply(If[df], Ef))));
+                Lf[nf] = ff.multiply(tf.evaluateAt(Ef), ff.inverse(af)), 0 !== ff.generatorBase && (Lf[nf] = ff.multiply(Lf[nf], Ef))
               }
-              return Vr
-            }(Vr, Sr[1], Er), Nr = 0; Nr < Er.length; Nr++) {
-            var Ur = or.length - 1 - Vr.log(Er[Nr]);
-            if (Ur < 0) return null;
-            or[Ur] = mr.addOrSubtractGF(or[Ur], Br[Nr])
+              return Lf
+            }(Lf, zf[1], uf), of = 0; of < uf.length; of ++) {
+            var Cf = If.length - 1 - Lf.log(uf[of]);
+            if (Cf < 0) return null;
+            If[Cf] = bf.addOrSubtractGF(If[Cf], Xf[of])
           }
-          return or
+          return If
         }
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
-        }), Wr.VERSIONS = [{
+        }), tf.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = or(0);
+        var bf = If(0);
 
-        function xr(rr, Wr, or, mr) {
-          var xr = rr.x - Wr.x + or.x - mr.x,
-            Vr = rr.y - Wr.y + or.y - mr.y;
-          if (0 === xr && 0 === Vr) return {
-            a11: Wr.x - rr.x,
-            a12: Wr.y - rr.y,
+        function ef(ff, tf, If, bf) {
+          var ef = ff.x - tf.x + If.x - bf.x,
+            Lf = ff.y - tf.y + If.y - bf.y;
+          if (0 === ef && 0 === Lf) return {
+            a11: tf.x - ff.x,
+            a12: tf.y - ff.y,
             a13: 0,
-            a21: or.x - Wr.x,
-            a22: or.y - Wr.y,
+            a21: If.x - tf.x,
+            a22: If.y - tf.y,
             a23: 0,
-            a31: rr.x,
-            a32: rr.y,
+            a31: ff.x,
+            a32: ff.y,
             a33: 1
           };
-          var Zr = Wr.x - or.x,
-            dr = mr.x - or.x,
-            Rr = Wr.y - or.y,
-            gr = mr.y - or.y,
-            Xr = Zr * gr - dr * Rr,
-            nr = (xr * gr - dr * Vr) / Xr,
-            Sr = (Zr * Vr - xr * Rr) / Xr;
+          var nf = tf.x - If.x,
+            Ef = bf.x - If.x,
+            af = tf.y - If.y,
+            df = bf.y - If.y,
+            sf = nf * df - Ef * af,
+            Df = (ef * df - Ef * Lf) / sf,
+            zf = (nf * Lf - ef * af) / sf;
           return {
-            a11: Wr.x - rr.x + nr * Wr.x,
-            a12: Wr.y - rr.y + nr * Wr.y,
-            a13: nr,
-            a21: mr.x - rr.x + Sr * mr.x,
-            a22: mr.y - rr.y + Sr * mr.y,
-            a23: Sr,
-            a31: rr.x,
-            a32: rr.y,
+            a11: tf.x - ff.x + Df * tf.x,
+            a12: tf.y - ff.y + Df * tf.y,
+            a13: Df,
+            a21: bf.x - ff.x + zf * bf.x,
+            a22: bf.y - ff.y + zf * bf.y,
+            a23: zf,
+            a31: ff.x,
+            a32: ff.y,
             a33: 1
           }
         }
-        Wr.extract = function(rr, Wr) {
-          for (var or, Vr, Zr = function(rr, Wr, or, mr) {
-              var Vr = xr(rr, Wr, or, mr);
+        tf.extract = function(ff, tf) {
+          for (var If, Lf, nf = function(ff, tf, If, bf) {
+              var Lf = ef(ff, tf, If, bf);
               return {
-                a11: Vr.a22 * Vr.a33 - Vr.a23 * Vr.a32,
-                a12: Vr.a13 * Vr.a32 - Vr.a12 * Vr.a33,
-                a13: Vr.a12 * Vr.a23 - Vr.a13 * Vr.a22,
-                a21: Vr.a23 * Vr.a31 - Vr.a21 * Vr.a33,
-                a22: Vr.a11 * Vr.a33 - Vr.a13 * Vr.a31,
-                a23: Vr.a13 * Vr.a21 - Vr.a11 * Vr.a23,
-                a31: Vr.a21 * Vr.a32 - Vr.a22 * Vr.a31,
-                a32: Vr.a12 * Vr.a31 - Vr.a11 * Vr.a32,
-                a33: Vr.a11 * Vr.a22 - Vr.a12 * Vr.a21
+                a11: Lf.a22 * Lf.a33 - Lf.a23 * Lf.a32,
+                a12: Lf.a13 * Lf.a32 - Lf.a12 * Lf.a33,
+                a13: Lf.a12 * Lf.a23 - Lf.a13 * Lf.a22,
+                a21: Lf.a23 * Lf.a31 - Lf.a21 * Lf.a33,
+                a22: Lf.a11 * Lf.a33 - Lf.a13 * Lf.a31,
+                a23: Lf.a13 * Lf.a21 - Lf.a11 * Lf.a23,
+                a31: Lf.a21 * Lf.a32 - Lf.a22 * Lf.a31,
+                a32: Lf.a12 * Lf.a31 - Lf.a11 * Lf.a32,
+                a33: Lf.a11 * Lf.a22 - Lf.a12 * Lf.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: Wr.dimension - 3.5,
+              x: tf.dimension - 3.5,
               y: 3.5
             }, {
-              x: Wr.dimension - 6.5,
-              y: Wr.dimension - 6.5
+              x: tf.dimension - 6.5,
+              y: tf.dimension - 6.5
             }, {
               x: 3.5,
-              y: Wr.dimension - 3.5
-            }), dr = xr(Wr.topLeft, Wr.topRight, Wr.alignmentPattern, Wr.bottomLeft), Rr = (Vr = Zr, {
-              a11: (or = dr).a11 * Vr.a11 + or.a21 * Vr.a12 + or.a31 * Vr.a13,
-              a12: or.a12 * Vr.a11 + or.a22 * Vr.a12 + or.a32 * Vr.a13,
-              a13: or.a13 * Vr.a11 + or.a23 * Vr.a12 + or.a33 * Vr.a13,
-              a21: or.a11 * Vr.a21 + or.a21 * Vr.a22 + or.a31 * Vr.a23,
-              a22: or.a12 * Vr.a21 + or.a22 * Vr.a22 + or.a32 * Vr.a23,
-              a23: or.a13 * Vr.a21 + or.a23 * Vr.a22 + or.a33 * Vr.a23,
-              a31: or.a11 * Vr.a31 + or.a21 * Vr.a32 + or.a31 * Vr.a33,
-              a32: or.a12 * Vr.a31 + or.a22 * Vr.a32 + or.a32 * Vr.a33,
-              a33: or.a13 * Vr.a31 + or.a23 * Vr.a32 + or.a33 * Vr.a33
-            }), gr = mr.BitMatrix.createEmpty(Wr.dimension, Wr.dimension), Xr = function(rr, Wr) {
-              var or = Rr.a13 * rr + Rr.a23 * Wr + Rr.a33;
+              y: tf.dimension - 3.5
+            }), Ef = ef(tf.topLeft, tf.topRight, tf.alignmentPattern, tf.bottomLeft), af = (Lf = nf, {
+              a11: (If = Ef).a11 * Lf.a11 + If.a21 * Lf.a12 + If.a31 * Lf.a13,
+              a12: If.a12 * Lf.a11 + If.a22 * Lf.a12 + If.a32 * Lf.a13,
+              a13: If.a13 * Lf.a11 + If.a23 * Lf.a12 + If.a33 * Lf.a13,
+              a21: If.a11 * Lf.a21 + If.a21 * Lf.a22 + If.a31 * Lf.a23,
+              a22: If.a12 * Lf.a21 + If.a22 * Lf.a22 + If.a32 * Lf.a23,
+              a23: If.a13 * Lf.a21 + If.a23 * Lf.a22 + If.a33 * Lf.a23,
+              a31: If.a11 * Lf.a31 + If.a21 * Lf.a32 + If.a31 * Lf.a33,
+              a32: If.a12 * Lf.a31 + If.a22 * Lf.a32 + If.a32 * Lf.a33,
+              a33: If.a13 * Lf.a31 + If.a23 * Lf.a32 + If.a33 * Lf.a33
+            }), df = bf.BitMatrix.createEmpty(tf.dimension, tf.dimension), sf = function(ff, tf) {
+              var If = af.a13 * ff + af.a23 * tf + af.a33;
               return {
-                x: (Rr.a11 * rr + Rr.a21 * Wr + Rr.a31) / or,
-                y: (Rr.a12 * rr + Rr.a22 * Wr + Rr.a32) / or
+                x: (af.a11 * ff + af.a21 * tf + af.a31) / If,
+                y: (af.a12 * ff + af.a22 * tf + af.a32) / If
               }
-            }, nr = 0; nr < Wr.dimension; nr++)
-            for (var Sr = 0; Sr < Wr.dimension; Sr++) {
-              var Er = Xr(Sr + .5, nr + .5);
-              gr.set(Sr, nr, rr.get(Math.floor(Er.x), Math.floor(Er.y)))
+            }, Df = 0; Df < tf.dimension; Df++)
+            for (var zf = 0; zf < tf.dimension; zf++) {
+              var uf = sf(zf + .5, Df + .5);
+              df.set(zf, Df, ff.get(Math.floor(uf.x), Math.floor(uf.y)))
             }
           return {
-            matrix: gr,
-            mappingFunction: Xr
+            matrix: df,
+            mappingFunction: sf
           }
         }
-      }, function(rr, Wr, or) {
-        Object.defineProperty(Wr, "__esModule", {
+      }, function(ff, tf, If) {
+        Object.defineProperty(tf, "__esModule", {
           value: !0
         });
-        var mr = function(rr, Wr) {
-          return Math.sqrt(Math.pow(Wr.x - rr.x, 2) + Math.pow(Wr.y - rr.y, 2))
+        var bf = function(ff, tf) {
+          return Math.sqrt(Math.pow(tf.x - ff.x, 2) + Math.pow(tf.y - ff.y, 2))
         };
 
-        function xr(rr) {
-          return rr.reduce((function(rr, Wr) {
-            return rr + Wr
+        function ef(ff) {
+          return ff.reduce((function(ff, tf) {
+            return ff + tf
           }))
         }
 
-        function Vr(rr, Wr, or, xr) {
-          var Vr, Zr, dr, Rr, gr = [{
-              x: Math.floor(rr.x),
-              y: Math.floor(rr.y)
+        function Lf(ff, tf, If, ef) {
+          var Lf, nf, Ef, af, df = [{
+              x: Math.floor(ff.x),
+              y: Math.floor(ff.y)
             }],
-            Xr = Math.abs(Wr.y - rr.y) > Math.abs(Wr.x - rr.x);
-          Xr ? (Vr = Math.floor(rr.y), Zr = Math.floor(rr.x), dr = Math.floor(Wr.y), Rr = Math.floor(Wr.x)) : (Vr = Math.floor(rr.x), Zr = Math.floor(rr.y), dr = Math.floor(Wr.x), Rr = Math.floor(Wr.y));
-          for (var nr = Math.abs(dr - Vr), Sr = Math.abs(Rr - Zr), Er = Math.floor(-nr / 2), Br = Vr < dr ? 1 : -1, Nr = Zr < Rr ? 1 : -1, Ur = !0, zr = Vr, Dr = Zr; zr !== dr + Br; zr += Br) {
-            var pr = Xr ? Dr : zr,
-              Kr = Xr ? zr : Dr;
-            if (or.get(pr, Kr) !== Ur && (Ur = !Ur, gr.push({
-                x: pr,
-                y: Kr
-              }), gr.length === xr + 1)) break;
-            if ((Er += Sr) > 0) {
-              if (Dr === Rr) break;
-              Dr += Nr, Er -= nr
+            sf = Math.abs(tf.y - ff.y) > Math.abs(tf.x - ff.x);
+          sf ? (Lf = Math.floor(ff.y), nf = Math.floor(ff.x), Ef = Math.floor(tf.y), af = Math.floor(tf.x)) : (Lf = Math.floor(ff.x), nf = Math.floor(ff.y), Ef = Math.floor(tf.x), af = Math.floor(tf.y));
+          for (var Df = Math.abs(Ef - Lf), zf = Math.abs(af - nf), uf = Math.floor(-Df / 2), Xf = Lf < Ef ? 1 : -1, of = nf < af ? 1 : -1, Cf = !0, wf = Lf, Uf = nf; wf !== Ef + Xf; wf += Xf) {
+            var Jf = sf ? Uf : wf,
+              rf = sf ? wf : Uf;
+            if (If.get(Jf, rf) !== Cf && (Cf = !Cf, df.push({
+                x: Jf,
+                y: rf
+              }), df.length === ef + 1)) break;
+            if ((uf += zf) > 0) {
+              if (Uf === af) break;
+              Uf += of, uf -= Df
             }
           }
-          for (var Lr = [], lr = 0; lr < xr; lr++) gr[lr] && gr[lr + 1] ? Lr.push(mr(gr[lr], gr[lr + 1])) : Lr.push(0);
-          return Lr
+          for (var Tf = [], Of = 0; Of < ef; Of++) df[Of] && df[Of + 1] ? Tf.push(bf(df[Of], df[Of + 1])) : Tf.push(0);
+          return Tf
         }
 
-        function Zr(rr, Wr, or, mr) {
-          var xr, Zr = Wr.y - rr.y,
-            dr = Wr.x - rr.x,
-            Rr = Vr(rr, Wr, or, Math.ceil(mr / 2)),
-            gr = Vr(rr, {
-              x: rr.x - dr,
-              y: rr.y - Zr
-            }, or, Math.ceil(mr / 2)),
-            Xr = Rr.shift() + gr.shift() - 1;
-          return (xr = gr.concat(Xr)).concat.apply(xr, Rr)
+        function nf(ff, tf, If, bf) {
+          var ef, nf = tf.y - ff.y,
+            Ef = tf.x - ff.x,
+            af = Lf(ff, tf, If, Math.ceil(bf / 2)),
+            df = Lf(ff, {
+              x: ff.x - Ef,
+              y: ff.y - nf
+            }, If, Math.ceil(bf / 2)),
+            sf = af.shift() + df.shift() - 1;
+          return (ef = df.concat(sf)).concat.apply(ef, af)
         }
 
-        function dr(rr, Wr) {
-          var or = xr(rr) / xr(Wr),
-            mr = 0;
-          return Wr.forEach((function(Wr, xr) {
-            mr += Math.pow(rr[xr] - Wr * or, 2)
+        function Ef(ff, tf) {
+          var If = ef(ff) / ef(tf),
+            bf = 0;
+          return tf.forEach((function(tf, ef) {
+            bf += Math.pow(ff[ef] - tf * If, 2)
           })), {
-            averageSize: or,
-            error: mr
+            averageSize: If,
+            error: bf
           }
         }
 
-        function Rr(rr, Wr, or) {
+        function af(ff, tf, If) {
           try {
-            var mr = Zr(rr, {
+            var bf = nf(ff, {
                 x: -1,
-                y: rr.y
-              }, or, Wr.length),
-              xr = Zr(rr, {
-                x: rr.x,
+                y: ff.y
+              }, If, tf.length),
+              ef = nf(ff, {
+                x: ff.x,
                 y: -1
-              }, or, Wr.length),
-              Vr = Zr(rr, {
-                x: Math.max(0, rr.x - rr.y) - 1,
-                y: Math.max(0, rr.y - rr.x) - 1
-              }, or, Wr.length),
-              Rr = Zr(rr, {
-                x: Math.min(or.width, rr.x + rr.y) + 1,
-                y: Math.min(or.height, rr.y + rr.x) + 1
-              }, or, Wr.length),
-              gr = dr(mr, Wr),
-              Xr = dr(xr, Wr),
-              nr = dr(Vr, Wr),
-              Sr = dr(Rr, Wr),
-              Er = Math.sqrt(gr.error * gr.error + Xr.error * Xr.error + nr.error * nr.error + Sr.error * Sr.error),
-              Br = (gr.averageSize + Xr.averageSize + nr.averageSize + Sr.averageSize) / 4;
-            return Er + (Math.pow(gr.averageSize - Br, 2) + Math.pow(Xr.averageSize - Br, 2) + Math.pow(nr.averageSize - Br, 2) + Math.pow(Sr.averageSize - Br, 2)) / Br
-          } catch (Nr) {
+              }, If, tf.length),
+              Lf = nf(ff, {
+                x: Math.max(0, ff.x - ff.y) - 1,
+                y: Math.max(0, ff.y - ff.x) - 1
+              }, If, tf.length),
+              af = nf(ff, {
+                x: Math.min(If.width, ff.x + ff.y) + 1,
+                y: Math.min(If.height, ff.y + ff.x) + 1
+              }, If, tf.length),
+              df = Ef(bf, tf),
+              sf = Ef(ef, tf),
+              Df = Ef(Lf, tf),
+              zf = Ef(af, tf),
+              uf = Math.sqrt(df.error * df.error + sf.error * sf.error + Df.error * Df.error + zf.error * zf.error),
+              Xf = (df.averageSize + sf.averageSize + Df.averageSize + zf.averageSize) / 4;
+            return uf + (Math.pow(df.averageSize - Xf, 2) + Math.pow(sf.averageSize - Xf, 2) + Math.pow(Df.averageSize - Xf, 2) + Math.pow(zf.averageSize - Xf, 2)) / Xf
+          } catch (of) {
             return 1 / 0
           }
         }
 
-        function gr(rr, Wr) {
-          for (var or = Math.round(Wr.x); rr.get(or, Math.round(Wr.y));) or--;
-          for (var mr = Math.round(Wr.x); rr.get(mr, Math.round(Wr.y));) mr++;
-          for (var xr = (or + mr) / 2, Vr = Math.round(Wr.y); rr.get(Math.round(xr), Vr);) Vr--;
-          for (var Zr = Math.round(Wr.y); rr.get(Math.round(xr), Zr);) Zr++;
+        function df(ff, tf) {
+          for (var If = Math.round(tf.x); ff.get(If, Math.round(tf.y));) If--;
+          for (var bf = Math.round(tf.x); ff.get(bf, Math.round(tf.y));) bf++;
+          for (var ef = (If + bf) / 2, Lf = Math.round(tf.y); ff.get(Math.round(ef), Lf);) Lf--;
+          for (var nf = Math.round(tf.y); ff.get(Math.round(ef), nf);) nf++;
           return {
-            x: xr,
-            y: (Vr + Zr) / 2
+            x: ef,
+            y: (Lf + nf) / 2
           }
         }
 
-        function Xr(rr, Wr, or, Vr, dr) {
-          var gr, Xr, nr;
+        function sf(ff, tf, If, Lf, Ef) {
+          var df, sf, Df;
           try {
-            gr = function(rr, Wr, or, Vr) {
-              var dr = (xr(Zr(rr, or, Vr, 5)) / 7 + xr(Zr(rr, Wr, Vr, 5)) / 7 + xr(Zr(or, rr, Vr, 5)) / 7 + xr(Zr(Wr, rr, Vr, 5)) / 7) / 4;
-              if (dr < 1) throw new Error("Invalid module size");
-              var Rr = Math.round(mr(rr, Wr) / dr),
-                gr = Math.round(mr(rr, or) / dr),
-                Xr = Math.floor((Rr + gr) / 2) + 7;
-              switch (Xr % 4) {
+            df = function(ff, tf, If, Lf) {
+              var Ef = (ef(nf(ff, If, Lf, 5)) / 7 + ef(nf(ff, tf, Lf, 5)) / 7 + ef(nf(If, ff, Lf, 5)) / 7 + ef(nf(tf, ff, Lf, 5)) / 7) / 4;
+              if (Ef < 1) throw new Error("Invalid module size");
+              var af = Math.round(bf(ff, tf) / Ef),
+                df = Math.round(bf(ff, If) / Ef),
+                sf = Math.floor((af + df) / 2) + 7;
+              switch (sf % 4) {
                 case 0:
-                  Xr++;
+                  sf++;
                   break;
                 case 2:
-                  Xr--
+                  sf--
               }
               return {
-                dimension: Xr,
-                moduleSize: dr
+                dimension: sf,
+                moduleSize: Ef
               }
-            }(Vr, or, dr, rr), Xr = gr.dimension, nr = gr.moduleSize
-          } catch (Dr) {
+            }(Lf, If, Ef, ff), sf = df.dimension, Df = df.moduleSize
+          } catch (Uf) {
             return null
           }
-          var Sr = or.x - Vr.x + dr.x,
-            Er = or.y - Vr.y + dr.y,
-            Br = (mr(Vr, dr) + mr(Vr, or)) / 2 / nr,
-            Nr = 1 - 3 / Br,
-            Ur = {
-              x: Vr.x + Nr * (Sr - Vr.x),
-              y: Vr.y + Nr * (Er - Vr.y)
+          var zf = If.x - Lf.x + Ef.x,
+            uf = If.y - Lf.y + Ef.y,
+            Xf = (bf(Lf, Ef) + bf(Lf, If)) / 2 / Df,
+            of = 1 - 3 / Xf,
+            Cf = {
+              x: Lf.x + of * (zf - Lf.x),
+              y: Lf.y + of * (uf - Lf.y)
             },
-            zr = Wr.map((function(Wr) {
-              var or = (Wr.top.startX + Wr.top.endX + Wr.bottom.startX + Wr.bottom.endX) / 4,
-                Vr = (Wr.top.y + Wr.bottom.y + 1) / 2;
-              if (rr.get(Math.floor(or), Math.floor(Vr))) {
-                var Zr = [Wr.top.endX - Wr.top.startX, Wr.bottom.endX - Wr.bottom.startX, Wr.bottom.y - Wr.top.y + 1];
-                return xr(Zr), {
-                  x: or,
-                  y: Vr,
-                  score: Rr({
-                    x: Math.floor(or),
-                    y: Math.floor(Vr)
-                  }, [1, 1, 1], rr) + mr({
-                    x: or,
-                    y: Vr
-                  }, Ur)
+            wf = tf.map((function(tf) {
+              var If = (tf.top.startX + tf.top.endX + tf.bottom.startX + tf.bottom.endX) / 4,
+                Lf = (tf.top.y + tf.bottom.y + 1) / 2;
+              if (ff.get(Math.floor(If), Math.floor(Lf))) {
+                var nf = [tf.top.endX - tf.top.startX, tf.bottom.endX - tf.bottom.startX, tf.bottom.y - tf.top.y + 1];
+                return ef(nf), {
+                  x: If,
+                  y: Lf,
+                  score: af({
+                    x: Math.floor(If),
+                    y: Math.floor(Lf)
+                  }, [1, 1, 1], ff) + bf({
+                    x: If,
+                    y: Lf
+                  }, Cf)
                 }
               }
-            })).filter((function(rr) {
-              return !!rr
-            })).sort((function(rr, Wr) {
-              return rr.score - Wr.score
+            })).filter((function(ff) {
+              return !!ff
+            })).sort((function(ff, tf) {
+              return ff.score - tf.score
             }));
           return {
-            alignmentPattern: Br >= 15 && zr.length ? zr[0] : Ur,
-            dimension: Xr
+            alignmentPattern: Xf >= 15 && wf.length ? wf[0] : Cf,
+            dimension: sf
           }
         }
-        Wr.locate = function(rr) {
-          for (var Wr = [], or = [], Vr = [], Zr = [], dr = function(mr) {
-              for (var dr = 0, Rr = !1, gr = [0, 0, 0, 0, 0], Xr = function(Wr) {
-                  var Vr = rr.get(Wr, mr);
-                  if (Vr === Rr) dr++;
+        tf.locate = function(ff) {
+          for (var tf = [], If = [], Lf = [], nf = [], Ef = function(bf) {
+              for (var Ef = 0, af = !1, df = [0, 0, 0, 0, 0], sf = function(tf) {
+                  var Lf = ff.get(tf, bf);
+                  if (Lf === af) Ef++;
                   else {
-                    gr = [gr[1], gr[2], gr[3], gr[4], dr], dr = 1, Rr = Vr;
-                    var Xr = xr(gr) / 7,
-                      nr = Math.abs(gr[0] - Xr) < Xr && Math.abs(gr[1] - Xr) < Xr && Math.abs(gr[2] - 3 * Xr) < 3 * Xr && Math.abs(gr[3] - Xr) < Xr && Math.abs(gr[4] - Xr) < Xr && !Vr,
-                      Sr = xr(gr.slice(-3)) / 3,
-                      Er = Math.abs(gr[2] - Sr) < Sr && Math.abs(gr[3] - Sr) < Sr && Math.abs(gr[4] - Sr) < Sr && Vr;
-                    if (nr) {
-                      var Br = Wr - gr[3] - gr[4],
-                        Nr = Br - gr[2],
-                        Ur = {
-                          startX: Nr,
-                          endX: Br,
-                          y: mr
+                    df = [df[1], df[2], df[3], df[4], Ef], Ef = 1, af = Lf;
+                    var sf = ef(df) / 7,
+                      Df = Math.abs(df[0] - sf) < sf && Math.abs(df[1] - sf) < sf && Math.abs(df[2] - 3 * sf) < 3 * sf && Math.abs(df[3] - sf) < sf && Math.abs(df[4] - sf) < sf && !Lf,
+                      zf = ef(df.slice(-3)) / 3,
+                      uf = Math.abs(df[2] - zf) < zf && Math.abs(df[3] - zf) < zf && Math.abs(df[4] - zf) < zf && Lf;
+                    if (Df) {
+                      var Xf = tf - df[3] - df[4],
+                        of = Xf - df[2],
+                        Cf = {
+                          startX: of,
+                          endX: Xf,
+                          y: bf
                         };
-                      (zr = or.filter((function(rr) {
-                        return Nr >= rr.bottom.startX && Nr <= rr.bottom.endX || Br >= rr.bottom.startX && Nr <= rr.bottom.endX || Nr <= rr.bottom.startX && Br >= rr.bottom.endX && gr[2] / (rr.bottom.endX - rr.bottom.startX) < 1.5 && gr[2] / (rr.bottom.endX - rr.bottom.startX) > .5
-                      }))).length > 0 ? zr[0].bottom = Ur : or.push({
-                        top: Ur,
-                        bottom: Ur
+                      (wf = If.filter((function(ff) {
+                        return of >= ff.bottom.startX && of <= ff.bottom.endX || Xf >= ff.bottom.startX && of <= ff.bottom.endX || of <= ff.bottom.startX && Xf >= ff.bottom.endX && df[2] / (ff.bottom.endX - ff.bottom.startX) < 1.5 && df[2] / (ff.bottom.endX - ff.bottom.startX) > .5
+                      }))).length > 0 ? wf[0].bottom = Cf : If.push({
+                        top: Cf,
+                        bottom: Cf
                       })
                     }
-                    if (Er) {
-                      var zr, Dr = Wr - gr[4],
-                        pr = Dr - gr[3];
-                      Ur = {
-                        startX: pr,
-                        y: mr,
-                        endX: Dr
-                      }, (zr = Zr.filter((function(rr) {
-                        return pr >= rr.bottom.startX && pr <= rr.bottom.endX || Dr >= rr.bottom.startX && pr <= rr.bottom.endX || pr <= rr.bottom.startX && Dr >= rr.bottom.endX && gr[2] / (rr.bottom.endX - rr.bottom.startX) < 1.5 && gr[2] / (rr.bottom.endX - rr.bottom.startX) > .5
-                      }))).length > 0 ? zr[0].bottom = Ur : Zr.push({
-                        top: Ur,
-                        bottom: Ur
+                    if (uf) {
+                      var wf, Uf = tf - df[4],
+                        Jf = Uf - df[3];
+                      Cf = {
+                        startX: Jf,
+                        y: bf,
+                        endX: Uf
+                      }, (wf = nf.filter((function(ff) {
+                        return Jf >= ff.bottom.startX && Jf <= ff.bottom.endX || Uf >= ff.bottom.startX && Jf <= ff.bottom.endX || Jf <= ff.bottom.startX && Uf >= ff.bottom.endX && df[2] / (ff.bottom.endX - ff.bottom.startX) < 1.5 && df[2] / (ff.bottom.endX - ff.bottom.startX) > .5
+                      }))).length > 0 ? wf[0].bottom = Cf : nf.push({
+                        top: Cf,
+                        bottom: Cf
                       })
                     }
                   }
-                }, nr = -1; nr <= rr.width; nr++) Xr(nr);
-              Wr.push.apply(Wr, or.filter((function(rr) {
-                return rr.bottom.y !== mr && rr.bottom.y - rr.top.y >= 2
-              }))), or = or.filter((function(rr) {
-                return rr.bottom.y === mr
-              })), Vr.push.apply(Vr, Zr.filter((function(rr) {
-                return rr.bottom.y !== mr
-              }))), Zr = Zr.filter((function(rr) {
-                return rr.bottom.y === mr
+                }, Df = -1; Df <= ff.width; Df++) sf(Df);
+              tf.push.apply(tf, If.filter((function(ff) {
+                return ff.bottom.y !== bf && ff.bottom.y - ff.top.y >= 2
+              }))), If = If.filter((function(ff) {
+                return ff.bottom.y === bf
+              })), Lf.push.apply(Lf, nf.filter((function(ff) {
+                return ff.bottom.y !== bf
+              }))), nf = nf.filter((function(ff) {
+                return ff.bottom.y === bf
               }))
-            }, nr = 0; nr <= rr.height; nr++) dr(nr);
-          Wr.push.apply(Wr, or.filter((function(rr) {
-            return rr.bottom.y - rr.top.y >= 2
-          }))), Vr.push.apply(Vr, Zr);
-          var Sr = Wr.filter((function(rr) {
-            return rr.bottom.y - rr.top.y >= 2
-          })).map((function(Wr) {
-            var or = (Wr.top.startX + Wr.top.endX + Wr.bottom.startX + Wr.bottom.endX) / 4,
-              mr = (Wr.top.y + Wr.bottom.y + 1) / 2;
-            if (rr.get(Math.round(or), Math.round(mr))) {
-              var Vr = [Wr.top.endX - Wr.top.startX, Wr.bottom.endX - Wr.bottom.startX, Wr.bottom.y - Wr.top.y + 1],
-                Zr = xr(Vr) / Vr.length;
+            }, Df = 0; Df <= ff.height; Df++) Ef(Df);
+          tf.push.apply(tf, If.filter((function(ff) {
+            return ff.bottom.y - ff.top.y >= 2
+          }))), Lf.push.apply(Lf, nf);
+          var zf = tf.filter((function(ff) {
+            return ff.bottom.y - ff.top.y >= 2
+          })).map((function(tf) {
+            var If = (tf.top.startX + tf.top.endX + tf.bottom.startX + tf.bottom.endX) / 4,
+              bf = (tf.top.y + tf.bottom.y + 1) / 2;
+            if (ff.get(Math.round(If), Math.round(bf))) {
+              var Lf = [tf.top.endX - tf.top.startX, tf.bottom.endX - tf.bottom.startX, tf.bottom.y - tf.top.y + 1],
+                nf = ef(Lf) / Lf.length;
               return {
-                score: Rr({
-                  x: Math.round(or),
-                  y: Math.round(mr)
-                }, [1, 1, 3, 1, 1], rr),
-                x: or,
-                y: mr,
-                size: Zr
+                score: af({
+                  x: Math.round(If),
+                  y: Math.round(bf)
+                }, [1, 1, 3, 1, 1], ff),
+                x: If,
+                y: bf,
+                size: nf
               }
             }
-          })).filter((function(rr) {
-            return !!rr
-          })).sort((function(rr, Wr) {
-            return rr.score - Wr.score
-          })).map((function(rr, Wr, or) {
-            if (Wr > 4) return null;
-            var mr = or.filter((function(rr, or) {
-              return Wr !== or
-            })).map((function(Wr) {
+          })).filter((function(ff) {
+            return !!ff
+          })).sort((function(ff, tf) {
+            return ff.score - tf.score
+          })).map((function(ff, tf, If) {
+            if (tf > 4) return null;
+            var bf = If.filter((function(ff, If) {
+              return tf !== If
+            })).map((function(tf) {
               return {
-                x: Wr.x,
-                y: Wr.y,
-                score: Wr.score + Math.pow(Wr.size - rr.size, 2) / rr.size,
-                size: Wr.size
+                x: tf.x,
+                y: tf.y,
+                score: tf.score + Math.pow(tf.size - ff.size, 2) / ff.size,
+                size: tf.size
               }
-            })).sort((function(rr, Wr) {
-              return rr.score - Wr.score
+            })).sort((function(ff, tf) {
+              return ff.score - tf.score
             }));
-            if (mr.length < 2) return null;
-            var xr = rr.score + mr[0].score + mr[1].score;
+            if (bf.length < 2) return null;
+            var ef = ff.score + bf[0].score + bf[1].score;
             return {
-              points: [rr].concat(mr.slice(0, 2)),
-              score: xr
+              points: [ff].concat(bf.slice(0, 2)),
+              score: ef
             }
-          })).filter((function(rr) {
-            return !!rr
-          })).sort((function(rr, Wr) {
-            return rr.score - Wr.score
+          })).filter((function(ff) {
+            return !!ff
+          })).sort((function(ff, tf) {
+            return ff.score - tf.score
           }));
-          if (0 === Sr.length) return null;
-          var Er = function(rr, Wr, or) {
-              var xr, Vr, Zr, dr, Rr, gr, Xr, nr = mr(rr, Wr),
-                Sr = mr(Wr, or),
-                Er = mr(rr, or);
-              return Sr >= nr && Sr >= Er ? (Rr = (xr = [Wr, rr, or])[0], gr = xr[1], Xr = xr[2]) : Er >= Sr && Er >= nr ? (Rr = (Vr = [rr, Wr, or])[0], gr = Vr[1], Xr = Vr[2]) : (Rr = (Zr = [rr, or, Wr])[0], gr = Zr[1], Xr = Zr[2]), (Xr.x - gr.x) * (Rr.y - gr.y) - (Xr.y - gr.y) * (Rr.x - gr.x) < 0 && (Rr = (dr = [Xr, Rr])[0], Xr = dr[1]), {
-                bottomLeft: Rr,
-                topLeft: gr,
-                topRight: Xr
+          if (0 === zf.length) return null;
+          var uf = function(ff, tf, If) {
+              var ef, Lf, nf, Ef, af, df, sf, Df = bf(ff, tf),
+                zf = bf(tf, If),
+                uf = bf(ff, If);
+              return zf >= Df && zf >= uf ? (af = (ef = [tf, ff, If])[0], df = ef[1], sf = ef[2]) : uf >= zf && uf >= Df ? (af = (Lf = [ff, tf, If])[0], df = Lf[1], sf = Lf[2]) : (af = (nf = [ff, If, tf])[0], df = nf[1], sf = nf[2]), (sf.x - df.x) * (af.y - df.y) - (sf.y - df.y) * (af.x - df.x) < 0 && (af = (Ef = [sf, af])[0], sf = Ef[1]), {
+                bottomLeft: af,
+                topLeft: df,
+                topRight: sf
               }
-            }(Sr[0].points[0], Sr[0].points[1], Sr[0].points[2]),
-            Br = Er.topRight,
-            Nr = Er.topLeft,
-            Ur = Er.bottomLeft,
-            zr = Xr(rr, Vr, Br, Nr, Ur),
-            Dr = [];
-          zr && Dr.push({
+            }(zf[0].points[0], zf[0].points[1], zf[0].points[2]),
+            Xf = uf.topRight,
+            of = uf.topLeft,
+            Cf = uf.bottomLeft,
+            wf = sf(ff, Lf, Xf, of, Cf),
+            Uf = [];
+          wf && Uf.push({
             alignmentPattern: {
-              x: zr.alignmentPattern.x,
-              y: zr.alignmentPattern.y
+              x: wf.alignmentPattern.x,
+              y: wf.alignmentPattern.y
             },
             bottomLeft: {
-              x: Ur.x,
-              y: Ur.y
+              x: Cf.x,
+              y: Cf.y
             },
-            dimension: zr.dimension,
+            dimension: wf.dimension,
             topLeft: {
-              x: Nr.x,
-              y: Nr.y
+              x: of.x,
+              y: of.y
             },
             topRight: {
-              x: Br.x,
-              y: Br.y
+              x: Xf.x,
+              y: Xf.y
             }
           });
-          var pr = gr(rr, Br),
-            Kr = gr(rr, Nr),
-            Lr = gr(rr, Ur),
-            lr = Xr(rr, Vr, pr, Kr, Lr);
-          return lr && Dr.push({
+          var Jf = df(ff, Xf),
+            rf = df(ff, of),
+            Tf = df(ff, Cf),
+            Of = sf(ff, Lf, Jf, rf, Tf);
+          return Of && Uf.push({
             alignmentPattern: {
-              x: lr.alignmentPattern.x,
-              y: lr.alignmentPattern.y
+              x: Of.alignmentPattern.x,
+              y: Of.alignmentPattern.y
             },
             bottomLeft: {
-              x: Lr.x,
-              y: Lr.y
+              x: Tf.x,
+              y: Tf.y
             },
             topLeft: {
-              x: Kr.x,
-              y: Kr.y
+              x: rf.x,
+              y: rf.y
             },
             topRight: {
-              x: pr.x,
-              y: pr.y
+              x: Jf.x,
+              y: Jf.y
             },
-            dimension: lr.dimension
-          }), 0 === Dr.length ? null : Dr
+            dimension: Of.dimension
+          }), 0 === Uf.length ? null : Uf
         }
       }]).default
-    }, rr.exports = Wr()
+    }, ff.exports = tf()
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

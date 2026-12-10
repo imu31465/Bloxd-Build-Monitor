@@ -1,39 +1,39 @@
 export const id = 247;
 export const ids = [247];
 export const modules = {
-  37161: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      CAPPED_COUNTS_VISIT_CAP: () => Vr,
-      reportCappedWasmFailure: () => Rr,
-      reportUncappedWasmFailure: () => dr,
-      reportWasmCrash: () => xr,
-      reportWasmFailure: () => Zr
+  37167: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      CAPPED_COUNTS_VISIT_CAP: () => Lf,
+      reportCappedWasmFailure: () => af,
+      reportUncappedWasmFailure: () => Ef,
+      reportWasmCrash: () => ef,
+      reportWasmFailure: () => nf
     });
-    var mr = or(2136);
+    var bf = If(2200);
 
-    function xr(rr) {
-      (0, mr.reportClientError)("wasm_load", rr.message, rr.code)
+    function ef(ff) {
+      (0, bf.reportClientError)("wasm_load", ff.message, ff.code)
     }
-    const Vr = mr.MAX_ERRORS_PER_VISIT - 4;
+    const Lf = bf.MAX_ERRORS_PER_VISIT - 4;
 
-    function Zr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, mr.MAX_ERRORS_PER_VISIT, {
-        context: xr
+    function nf(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, bf.MAX_ERRORS_PER_VISIT, {
+        context: ef
       })
     }
 
-    function dr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, 1 / 0, {
-        context: xr
+    function Ef(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, 1 / 0, {
+        context: ef
       })
     }
 
-    function Rr(rr, Wr, or, xr) {
-      (0, mr.reportClientError)(rr, Wr, or, !1, Vr, {
-        context: xr
+    function af(ff, tf, If, ef) {
+      (0, bf.reportClientError)(ff, tf, If, !1, Lf, {
+        context: ef
       })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

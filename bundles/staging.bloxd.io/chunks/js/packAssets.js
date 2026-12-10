@@ -1,115 +1,115 @@
 export const id = 59;
 export const ids = [59, 266];
 export const modules = {
-  37626: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Nr,
-      d: () => Br,
-      h: () => zr,
-      l: () => Zr,
-      m: () => dr,
-      n: () => Vr,
-      q: () => Ur,
-      t: () => Sr,
-      w: () => Er,
-      A: () => Rr,
-      C: () => nr
+  37614: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of,
+      i: () => Xf,
+      l: () => wf,
+      p: () => nf,
+      t: () => Ef,
+      x: () => Lf,
+      y: () => Cf,
+      A: () => zf,
+      D: () => uf,
+      H: () => af,
+      L: () => Df
     });
-    const mr = 1179937895,
-      xr = 1313821514;
-    class Vr extends Error {
-      constructor(rr) {
-        super(`GLB refused: it ${rr}`), this.reason = rr, this.name = "GlbRefused"
+    const bf = 1179937895,
+      ef = 1313821514;
+    class Lf extends Error {
+      constructor(ff) {
+        super(`GLB refused: it ${ff}`), this.reason = ff, this.name = "GlbRefused"
       }
     }
-    class Zr extends Error {
-      constructor(rr) {
-        super(rr), this.name = "GlbError"
+    class nf extends Error {
+      constructor(ff) {
+        super(ff), this.name = "GlbError"
       }
     }
-    class dr extends Zr {
-      constructor(rr, Wr, or) {
-        super(`fetching ${rr} failed: ${0===Wr?or:`${Wr} ${or}`}`), this.status = Wr
+    class Ef extends nf {
+      constructor(ff, tf, If) {
+        super(`fetching ${ff} failed: ${0===tf?If:`${tf} ${If}`}`), this.status = tf
       }
     }
 
-    function Rr(rr) {
-      return Reflect.get(rr, "scene")
+    function af(ff) {
+      return Reflect.get(ff, "scene")
     }
-    const gr = 5130562,
-      Xr = "is not a binary glTF 2.0 file";
+    const df = 5130562,
+      sf = "is not a binary glTF 2.0 file";
 
-    function nr(rr) {
-      var Wr;
-      const or = rr instanceof Uint8Array ? rr : new Uint8Array(rr),
-        Zr = function(rr) {
-          const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
-          if (rr.byteLength < 20 || Wr.getUint32(0, !0) !== mr || 2 !== Wr.getUint32(4, !0)) return null;
-          const or = Math.min(Wr.getUint32(8, !0), rr.byteLength),
-            Vr = Wr.getUint32(12, !0);
-          if (Wr.getUint32(16, !0) !== xr || 20 + Vr > or) return null;
-          let Zr;
+    function Df(ff) {
+      var tf;
+      const If = ff instanceof Uint8Array ? ff : new Uint8Array(ff),
+        nf = function(ff) {
+          const tf = new DataView(ff.buffer, ff.byteOffset, ff.byteLength);
+          if (ff.byteLength < 20 || tf.getUint32(0, !0) !== bf || 2 !== tf.getUint32(4, !0)) return null;
+          const If = Math.min(tf.getUint32(8, !0), ff.byteLength),
+            Lf = tf.getUint32(12, !0);
+          if (tf.getUint32(16, !0) !== ef || 20 + Lf > If) return null;
+          let nf;
           try {
-            Zr = JSON.parse((new TextDecoder).decode(rr.subarray(20, 20 + Vr)))
+            nf = JSON.parse((new TextDecoder).decode(ff.subarray(20, 20 + Lf)))
           } catch {
             return null
           }
-          return "object" === typeof Zr && null !== Zr ? {
-            json: Zr,
-            jsonEnd: 20 + Vr,
-            length: or
+          return "object" === typeof nf && null !== nf ? {
+            json: nf,
+            jsonEnd: 20 + Lf,
+            length: If
           } : null
-        }(or);
-      if (null === Zr) throw new Vr(Xr);
-      const dr = Zr.json,
+        }(If);
+      if (null === nf) throw new Lf(sf);
+      const Ef = nf.json,
         {
-          jsonEnd: Rr,
-          length: nr
-        } = Zr,
-        Sr = new DataView(or.buffer, or.byteOffset, or.byteLength);
-      let Er = -1,
-        Br = 0;
-      for (let mr = Rr; mr < nr;) {
-        if (mr + 8 > nr) throw new Vr(Xr);
-        const rr = Sr.getUint32(mr, !0),
-          Wr = Sr.getUint32(mr + 4, !0);
-        if (mr + 8 + rr > nr || Wr === xr || Wr === gr && -1 !== Er) throw new Vr(Xr);
-        Wr === gr && (Er = mr + 8, Br = rr), mr += 8 + rr
+          jsonEnd: af,
+          length: Df
+        } = nf,
+        zf = new DataView(If.buffer, If.byteOffset, If.byteLength);
+      let uf = -1,
+        Xf = 0;
+      for (let bf = af; bf < Df;) {
+        if (bf + 8 > Df) throw new Lf(sf);
+        const ff = zf.getUint32(bf, !0),
+          tf = zf.getUint32(bf + 4, !0);
+        if (bf + 8 + ff > Df || tf === ef || tf === df && -1 !== uf) throw new Lf(sf);
+        tf === df && (uf = bf + 8, Xf = ff), bf += 8 + ff
       }
-      let Nr = null;
-      const Ur = null === (Wr = dr.buffers) || void 0 === Wr ? void 0 : Wr[0];
-      if (-1 !== Er && Ur && void 0 === Ur.uri) {
-        if (!(Ur.byteLength >= 0) || Ur.byteLength > Br) throw new Vr(Xr);
-        Nr = new Uint8Array(or.buffer, or.byteOffset + Er, Ur.byteLength)
+      let of = null;
+      const Cf = null === (tf = Ef.buffers) || void 0 === tf ? void 0 : tf[0];
+      if (-1 !== uf && Cf && void 0 === Cf.uri) {
+        if (!(Cf.byteLength >= 0) || Cf.byteLength > Xf) throw new Lf(sf);
+        of = new Uint8Array(If.buffer, If.byteOffset + uf, Cf.byteLength)
       }
       return {
-        json: dr,
-        bin: Nr,
-        fileBytes: or.byteLength
+        json: Ef,
+        bin: of,
+        fileBytes: If.byteLength
       }
     }
 
-    function Sr(rr) {
-      const Wr = rr.slice(rr.indexOf(",") + 1),
-        or = Uint8Array.fromBase64;
-      if (or) return or(Wr).buffer;
-      const mr = atob(Wr),
-        xr = new Uint8Array(mr.length);
-      for (let Vr = 0; Vr < mr.length; Vr++) xr[Vr] = mr.charCodeAt(Vr);
-      return xr.buffer
+    function zf(ff) {
+      const tf = ff.slice(ff.indexOf(",") + 1),
+        If = Uint8Array.fromBase64;
+      if (If) return If(tf).buffer;
+      const bf = atob(tf),
+        ef = new Uint8Array(bf.length);
+      for (let Lf = 0; Lf < bf.length; Lf++) ef[Lf] = bf.charCodeAt(Lf);
+      return ef.buffer
     }
-    async function Er(rr) {
-      if (rr.startsWith("data:")) return Sr(rr);
-      const Wr = await fetch(rr);
-      if (!Wr.ok) throw new dr(rr, Wr.status, Wr.statusText);
+    async function uf(ff) {
+      if (ff.startsWith("data:")) return zf(ff);
+      const tf = await fetch(ff);
+      if (!tf.ok) throw new Ef(ff, tf.status, tf.statusText);
       try {
-        return await Wr.arrayBuffer()
-      } catch (or) {
-        if (or instanceof TypeError) throw new dr(rr, 0, `its download was cut off: ${or.message}`);
-        throw or
+        return await tf.arrayBuffer()
+      } catch (If) {
+        if (If instanceof TypeError) throw new Ef(ff, 0, `its download was cut off: ${If.message}`);
+        throw If
       }
     }
-    const Br = {
+    const Xf = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      Nr = {
+      of = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      Ur = {
+      Cf = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      zr = [
+      wf = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,286 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37617: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      packDisplayName: () => Nr,
-      packModelMessage: () => Ur,
-      packModelSummary: () => Dr,
-      refusedPackModels: () => zr
+  37601: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      packDisplayName: () => of,
+      packModelMessage: () => Cf,
+      packModelSummary: () => Uf,
+      refusedPackModels: () => wf
     });
-    var mr = or(37619),
-      xr = or(37626);
-    const Vr = "DRACO",
-      Zr = 0,
-      dr = 1,
-      Rr = 0,
-      gr = 1,
-      Xr = 32768;
+    var bf = If(37608),
+      ef = If(37614);
+    const Lf = "DRACO",
+      nf = 0,
+      Ef = 1,
+      af = 0,
+      df = 1,
+      sf = 32768;
 
-    function nr(rr) {
-      const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
-      let or = 0;
-      const mr = () => {
-          if (or >= rr.byteLength) throw new RangeError("past the stream");
-          return rr[or++]
+    function Df(ff) {
+      const tf = new DataView(ff.buffer, ff.byteOffset, ff.byteLength);
+      let If = 0;
+      const bf = () => {
+          if (If >= ff.byteLength) throw new RangeError("past the stream");
+          return ff[If++]
         },
-        xr = () => {
-          if (or + 4 > rr.byteLength) throw new RangeError("past the stream");
-          const mr = Wr.getUint32(or, !0);
-          return or += 4, mr
+        ef = () => {
+          if (If + 4 > ff.byteLength) throw new RangeError("past the stream");
+          const bf = tf.getUint32(If, !0);
+          return If += 4, bf
         },
-        nr = () => {
-          let rr = 0;
-          for (let Wr = 0; Wr < 35; Wr += 7) {
-            const or = mr();
-            if (rr += (127 & or) * 2 ** Wr, 0 === (128 & or)) return rr
+        Df = () => {
+          let ff = 0;
+          for (let tf = 0; tf < 35; tf += 7) {
+            const If = bf();
+            if (ff += (127 & If) * 2 ** tf, 0 === (128 & If)) return ff
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let rr = 0; rr < Vr.length; rr++)
-          if (mr() !== Vr.charCodeAt(rr)) return null;
-        const Wr = mr(),
-          Sr = mr(),
-          Er = mr(),
-          Br = mr(),
-          Nr = mr() | mr() << 8;
-        if (2 !== Wr) return null;
-        0 !== (Nr & Xr) && function(rr, Wr, or) {
-          const mr = () => {
-              Wr(or())
+        for (let ff = 0; ff < Lf.length; ff++)
+          if (bf() !== Lf.charCodeAt(ff)) return null;
+        const tf = bf(),
+          zf = bf(),
+          uf = bf(),
+          Xf = bf(),
+          of = bf() | bf() << 8;
+        if (2 !== tf) return null;
+        0 !== (of & sf) && function(ff, tf, If) {
+          const bf = () => {
+              tf(If())
             },
-            xr = () => {
-              let or = 1,
-                xr = !0;
-              for (; or > 0;) {
-                or--, xr || mr(), xr = !1;
-                const Vr = rr();
-                for (let or = 0; or < Vr; or++) mr(), Wr(rr());
-                or += rr()
+            ef = () => {
+              let If = 1,
+                ef = !0;
+              for (; If > 0;) {
+                If--, ef || bf(), ef = !1;
+                const Lf = ff();
+                for (let If = 0; If < Lf; If++) bf(), tf(ff());
+                If += ff()
               }
             },
-            Vr = rr();
-          for (let Zr = 0; Zr < Vr; Zr++) rr(), xr();
-          xr()
-        }(nr, (Wr => {
-          if (or + Wr > rr.byteLength) throw new RangeError("past the stream");
-          or += Wr
-        }), mr);
-        const Ur = Sr < 2 ? xr : nr;
-        if (Er === Zr) return {
+            Lf = ff();
+          for (let nf = 0; nf < Lf; nf++) ff(), ef();
+          ef()
+        }(Df, (tf => {
+          if (If + tf > ff.byteLength) throw new RangeError("past the stream");
+          If += tf
+        }), bf);
+        const Cf = zf < 2 ? ef : Df;
+        if (uf === nf) return {
           faces: 0,
-          vertices: xr(),
-          minor: Sr
+          vertices: ef(),
+          minor: zf
         };
-        if (Er !== dr) return null;
-        if (Br === Rr) {
+        if (uf !== Ef) return null;
+        if (Xf === af) {
           return {
-            faces: Ur(),
-            vertices: Ur(),
-            minor: Sr
+            faces: Cf(),
+            vertices: Cf(),
+            minor: zf
           }
         }
-        if (Br !== gr) return null;
-        mr(), Sr < 2 && nr();
-        const zr = nr();
+        if (Xf !== df) return null;
+        bf(), zf < 2 && Df();
+        const wf = Df();
         return {
-          faces: nr(),
-          vertices: zr,
-          minor: Sr
+          faces: Df(),
+          vertices: wf,
+          minor: zf
         }
       } catch {
         return null
       }
     }
 
-    function Sr(rr, Wr, or) {
-      var mr, xr;
-      if (null === (mr = null === (xr = rr.extensionsUsed) || void 0 === xr ? void 0 : xr.includes("KHR_draco_mesh_compression")) || void 0 === mr || !mr) return null;
-      for (const Nr of null !== (Vr = rr.meshes) && void 0 !== Vr ? Vr : []) {
-        var Vr;
-        for (const mr of Nr.primitives) {
-          var Zr, dr, Rr, gr, Xr, Sr;
-          const xr = null === (Zr = mr.extensions) || void 0 === Zr ? void 0 : Zr.KHR_draco_mesh_compression;
-          if ("object" !== typeof xr || null === xr) continue;
-          const Vr = null === (dr = rr.bufferViews) || void 0 === dr ? void 0 : dr[xr.bufferView];
-          if (null === Wr || void 0 === Vr) return Er;
-          const Nr = null !== (Rr = Vr.byteOffset) && void 0 !== Rr ? Rr : 0,
-            Ur = nr(Wr.subarray(Nr, Nr + Vr.byteLength));
-          if (null === Ur && !or) continue;
-          const zr = null !== (gr = rr.accessors) && void 0 !== gr ? gr : [],
-            Dr = null === (Xr = zr[mr.attributes.POSITION]) || void 0 === Xr ? void 0 : Xr.count,
-            pr = void 0 === mr.indices ? 0 : null === (Sr = zr[mr.indices]) || void 0 === Sr ? void 0 : Sr.count;
-          if (null === Ur || void 0 === Dr || void 0 === pr || 3 * Ur.faces !== pr || Ur.vertices > Dr) return Er;
-          if (or && Ur.minor < 2) return Br
+    function zf(ff, tf, If) {
+      var bf, ef;
+      if (null === (bf = null === (ef = ff.extensionsUsed) || void 0 === ef ? void 0 : ef.includes("KHR_draco_mesh_compression")) || void 0 === bf || !bf) return null;
+      for (const of of null !== (Lf = ff.meshes) && void 0 !== Lf ? Lf : []) {
+        var Lf;
+        for (const bf of of.primitives) {
+          var nf, Ef, af, df, sf, zf;
+          const ef = null === (nf = bf.extensions) || void 0 === nf ? void 0 : nf.KHR_draco_mesh_compression;
+          if ("object" !== typeof ef || null === ef) continue;
+          const Lf = null === (Ef = ff.bufferViews) || void 0 === Ef ? void 0 : Ef[ef.bufferView];
+          if (null === tf || void 0 === Lf) return uf;
+          const of = null !== (af = Lf.byteOffset) && void 0 !== af ? af : 0, Cf = Df(tf.subarray(of, of + Lf.byteLength));
+          if (null === Cf && !If) continue;
+          const wf = null !== (df = ff.accessors) && void 0 !== df ? df : [],
+            Uf = null === (sf = wf[bf.attributes.POSITION]) || void 0 === sf ? void 0 : sf.count,
+            Jf = void 0 === bf.indices ? 0 : null === (zf = wf[bf.indices]) || void 0 === zf ? void 0 : zf.count;
+          if (null === Cf || void 0 === Uf || void 0 === Jf || 3 * Cf.faces !== Jf || Cf.vertices > Uf) return uf;
+          if (If && Cf.minor < 2) return Xf
         }
       }
       return null
     }
-    const Er = "has a Draco stream whose counts don't match its accessors",
-      Br = "has a Draco stream too old to decode: export it again";
+    const uf = "has a Draco stream whose counts don't match its accessors",
+      Xf = "has a Draco stream too old to decode: export it again";
 
-    function Nr(rr) {
-      var Wr;
-      return null !== (Wr = rr.name) && void 0 !== Wr ? Wr : rr.fromFolderName || rr.id
+    function of(ff) {
+      var tf;
+      return null !== (tf = ff.name) && void 0 !== tf ? tf : ff.fromFolderName || ff.id
     }
 
-    function Ur(rr, Wr, or) {
-      return `Texture pack "${rr}": model "${Wr}" was not loaded because it ${or}. The default model is used instead.`
+    function Cf(ff, tf, If) {
+      return `Texture pack "${ff}": model "${tf}" was not loaded because it ${If}. The default model is used instead.`
     }
 
-    function zr(rr, Wr, or) {
+    function wf(ff, tf, If) {
       let {
-        strictDraco: Vr = !1
+        strictDraco: Lf = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Zr = {};
-      for (const [dr, Rr] of Object.entries(Wr)) {
-        let Wr;
-        if (Rr.startsWith("data:")) try {
-          const rr = new Uint8Array((0, xr.t)(Rr));
-          if (Wr = (0, mr.e)(rr), null === Wr) {
+      const nf = {};
+      for (const [Ef, af] of Object.entries(tf)) {
+        let tf;
+        if (af.startsWith("data:")) try {
+          const ff = new Uint8Array((0, ef.A)(af));
+          if (tf = (0, bf.d)(ff), null === tf) {
             const {
-              json: or,
-              bin: mr
-            } = (0, xr.C)(rr);
-            Wr = Sr(or, mr, Vr)
+              json: If,
+              bin: bf
+            } = (0, ef.L)(ff);
+            tf = zf(If, bf, Lf)
           }
         } catch {
-          Wr = "is not a binary glTF 2.0 file"
-        } else Wr = "loads data from outside the file";
-        Wr && (Zr[dr] = Wr, or && console.warn(Ur(rr, dr, Wr)))
+          tf = "is not a binary glTF 2.0 file"
+        } else tf = "loads data from outside the file";
+        tf && (nf[Ef] = tf, If && console.warn(Cf(ff, Ef, tf)))
       }
-      return Zr
+      return nf
     }
 
-    function Dr(rr, Wr) {
-      const or = Object.keys(Wr);
-      if (0 === or.length) return null;
-      if (1 === or.length) return Ur(rr, or[0], Wr[or[0]]);
-      const mr = or.map((rr => `"${rr}" ${Wr[rr]}`)).join("; ");
-      return `Texture pack "${rr}": ${or.length} models were not loaded (${mr}). The default models are used instead.`
+    function Uf(ff, tf) {
+      const If = Object.keys(tf);
+      if (0 === If.length) return null;
+      if (1 === If.length) return Cf(ff, If[0], tf[If[0]]);
+      const bf = If.map((ff => `"${ff}" ${tf[ff]}`)).join("; ");
+      return `Texture pack "${ff}": ${If.length} models were not loaded (${bf}). The default models are used instead.`
     }
   },
-  64773: (rr, Wr, or) => {
-    or.d(Wr, {
-      packAssets: () => zr
+  64963: (ff, tf, If) => {
+    If.d(tf, {
+      packAssets: () => wf
     });
-    var mr = or(2670),
-      xr = or(2654),
-      Vr = or(37617),
-      Zr = or(5564),
-      dr = or(5593);
+    var bf = If(2759),
+      ef = If(2746),
+      Lf = If(37601),
+      nf = If(5511),
+      Ef = If(5534);
 
-    function Rr(rr, Wr, or, mr) {
-      const xr = `${(0,Zr.c)(rr,Wr)}|sheets${or}`;
-      return mr === dr.c ? xr : `${xr}|layers${mr}`
+    function af(ff, tf, If, bf) {
+      const ef = `${(0,nf.c)(ff,tf)}|sheets${If}`;
+      return bf === Ef.b ? ef : `${ef}|layers${bf}`
     }
-    var gr = or(5601),
-      Xr = or(5530),
-      nr = or(5520),
-      Sr = or(5568);
-    var Er = or(54249);
-    const Br = 256;
-    let Nr = null,
-      Ur = null;
+    var df = If(5539),
+      sf = If(5490),
+      Df = If(5479),
+      zf = If(5517);
+    var uf = If(54256);
+    const Xf = 256;
+    let of = null, Cf = null;
 
-    function zr(rr) {
-      var Wr;
-      let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dr.c;
-      if ((null === (Wr = Nr) || void 0 === Wr ? void 0 : Wr.pack) === rr.pack && Nr.maxLayerWidth === or) return Nr.assets;
-      const zr = (0, Er.h)(rr.pack, (0, Er.l)(rr));
-      if (null === zr || !(0, xr.e)(zr)) return Promise.resolve(null);
-      const pr = async function(rr, Wr, or) {
-        var Er;
-        const Nr = null !== (Er = rr.textureOverrides) && void 0 !== Er ? Er : {},
-          {
-            id: zr,
-            version: pr
-          } = rr.metaData,
-          Kr = Wr && zr !== mr.p.CUSTOM,
-          Lr = {};
-        Kr && (Ur = Lr);
-        let lr, Qr, Fr = Kr ? await async function(rr, Wr, or, mr) {
-          const xr = Rr(rr, Wr, or, dr.c),
-            Vr = Rr(rr, Wr, or, mr),
-            gr = await (0, Zr.f)((rr => rr === xr || rr === Vr));
-          return null !== gr && (mr === dr.c || gr.blockAtlasWidth <= mr) ? gr : null
-        }(zr, pr, Br, or): null;
-        if (null === Fr) {
+    function wf(ff) {
+      var tf;
+      let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ef.b;
+      if ((null === (tf = of) || void 0 === tf ? void 0 : tf.pack) === ff.pack && of.maxLayerWidth === If) return of.assets;
+      const wf = (0, uf.e)(ff.pack, (0, uf.k)(ff));
+      if (null === wf || !(0, ef.e)(wf)) return Promise.resolve(null);
+      const Jf = async function(ff, tf, If) {
+        var uf;
+        const of = null !== (uf = ff.textureOverrides) && void 0 !== uf ? uf : {}, {
+          id: wf,
+          version: Jf
+        } = ff.metaData, rf = tf && wf !== bf.m.CUSTOM, Tf = {};
+        rf && (Cf = Tf);
+        let Of, kf, Kf = rf ? await async function(ff, tf, If, bf) {
+          const ef = af(ff, tf, If, Ef.b),
+            Lf = af(ff, tf, If, bf),
+            df = await (0, nf.g)((ff => ff === ef || ff === Lf));
+          return null !== df && (bf === Ef.b || df.blockAtlasWidth <= bf) ? df : null
+        }(wf, Jf, Xf, If): null;
+        if (null === Kf) {
           const {
-            blockMetadata: rr,
-            getDefaultTexture: Wr,
-            textureNameToIndex: Vr
-          } = await (0, xr.g)(), dr = (0, Xr.c)(rr, ((rr, or) => ({
-            url: Dr(Nr, Wr, rr, "block" === or ? nr.f.BLOCK : nr.f.ITEM)
-          }))), gr = await
-          function(rr, Wr, or, mr, xr, Vr) {
-            return (0, Sr.c)((Zr => Zr.WasmTextureWorker.generateRequired(rr, Wr, or, mr, xr, Vr)))
-          }(rr, Vr, dr, zr === mr.d, or, Br), Er = gr.assets;
-          Fr = {
-            ...Er,
+            blockMetadata: ff,
+            getDefaultTexture: tf,
+            textureNameToIndex: Lf
+          } = await (0, ef.m)(), Ef = (0, sf.d)(ff, ((ff, If) => ({
+            url: Uf(of, tf, ff, "block" === If ? Df.f.BLOCK : Df.f.ITEM)
+          }))), df = await
+          function(ff, tf, If, bf, ef, Lf) {
+            return (0, zf.e)((nf => nf.WasmTextureWorker.generateRequired(ff, tf, If, bf, ef, Lf)))
+          }(ff, Lf, Ef, wf === bf.b, If, Xf), uf = df.assets;
+          Kf = {
+            ...uf,
             averageColors: {}
-          }, lr = gr.averageColors(), Kr && (Qr = lr.then((async rr => {
-            null !== rr && Ur === Lr && await
-            function(rr, Wr, or, mr, xr) {
-              return (0, Zr.k)(Rr(rr, Wr, mr, xr), or)
-            }(zr, pr, {
-              ...Er,
-              averageColors: rr
-            }, Br, gr.layerCap)
+          }, Of = df.averageColors(), rf && (kf = Of.then((async ff => {
+            null !== ff && Cf === Tf && await
+            function(ff, tf, If, bf, ef) {
+              return (0, nf.l)(af(ff, tf, bf, ef), If)
+            }(wf, Jf, {
+              ...uf,
+              averageColors: ff
+            }, Xf, df.layerCap)
           })))
         }
-        return function(rr, Wr) {
-          var or, mr;
-          let xr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((dr = rr.averageColors, 0 === Object.keys(null !== dr && void 0 !== dr ? dr : {}).length ? null : rr.averageColors)),
-            Zr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var dr;
-          const Rr = null !== (or = Wr.textureOverrides) && void 0 !== or ? or : {},
-            Xr = null !== (mr = Wr.modelOverrides) && void 0 !== mr ? mr : {},
-            nr = 0 === Object.keys(Xr).length ? {} : (0, Vr.refusedPackModels)((0, Vr.packDisplayName)(Wr.metaData), Xr, !0, {
+        return function(ff, tf) {
+          var If, bf;
+          let ef = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ef = ff.averageColors, 0 === Object.keys(null !== Ef && void 0 !== Ef ? Ef : {}).length ? null : ff.averageColors)),
+            nf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Ef;
+          const af = null !== (If = tf.textureOverrides) && void 0 !== If ? If : {},
+            sf = null !== (bf = tf.modelOverrides) && void 0 !== bf ? bf : {},
+            Df = 0 === Object.keys(sf).length ? {} : (0, Lf.refusedPackModels)((0, Lf.packDisplayName)(tf.metaData), sf, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Sr,
-              rotatedBlockTextures: Er
-            } = rr,
-            Br = rr => {
-              var Wr, or;
-              return null !== (Wr = null !== (or = Sr[rr]) && void 0 !== or ? or : Er[rr]) && void 0 !== Wr ? Wr : null
+              animatedBlockTextures: zf,
+              rotatedBlockTextures: uf
+            } = ff,
+            Xf = ff => {
+              var tf, If;
+              return null !== (tf = null !== (If = zf[ff]) && void 0 !== If ? If : uf[ff]) && void 0 !== tf ? tf : null
             };
           return {
             terrain: {
-              atlasSheets: rr.blockAtlasArr,
-              texture: Br
+              atlasSheets: ff.blockAtlasArr,
+              texture: Xf
             },
-            sheetPixels: [...rr.blockAtlasPixels],
-            heldUntil: Zr,
-            sheetLayout: rr.imagesPerAtlas,
-            sheetWidth: rr.blockAtlasWidth,
-            armourAtlasUrl: rr.armourAtlas,
-            texture: rr => {
-              var Wr, or;
-              return null !== (Wr = null !== (or = Br(rr)) && void 0 !== or ? or : (0, gr.d)(Rr, rr)) && void 0 !== Wr ? Wr : null
+            sheetPixels: [...ff.blockAtlasPixels],
+            heldUntil: nf,
+            sheetLayout: ff.imagesPerAtlas,
+            sheetWidth: ff.blockAtlasWidth,
+            armourAtlasUrl: ff.armourAtlas,
+            texture: ff => {
+              var tf, If;
+              return null !== (tf = null !== (If = Xf(ff)) && void 0 !== If ? If : (0, df.c)(af, ff)) && void 0 !== tf ? tf : null
             },
-            model: rr => void 0 === nr[rr] && Xr[rr] || null,
-            averageColours: xr
+            model: ff => void 0 === Df[ff] && sf[ff] || null,
+            averageColours: ef
           }
-        }(Fr, rr, lr, Qr)
-      }(zr, null === rr.gameSource, or), Kr = {
-        pack: rr.pack,
-        maxLayerWidth: or,
-        assets: pr
+        }(Kf, ff, Of, kf)
+      }(wf, null === ff.gameSource, If), rf = {
+        pack: ff.pack,
+        maxLayerWidth: If,
+        assets: Jf
       };
-      return Nr = Kr, pr.catch((() => {
-        Nr === Kr && (Nr = null)
-      })), pr
+      return of = rf, Jf.catch((() => {
+        of === rf && (of = null)
+      })), Jf
     }
 
-    function Dr(rr, Wr, mr, xr) {
-      const Vr = (0, gr.d)(rr, mr);
-      if (Vr) return Vr;
+    function Uf(ff, tf, bf, ef) {
+      const Lf = (0, df.c)(ff, bf);
+      if (Lf) return Lf;
       try {
-        return Wr(mr, xr).url
+        return tf(bf, ef).url
       } catch {
-        return or(5649)
+        return If(5593)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

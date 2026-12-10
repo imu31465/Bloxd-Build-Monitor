@@ -1,82 +1,82 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  41098: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      getBlockFaces: () => Sr,
-      getIngameIconUrl: () => Nr,
-      getItemIconUrl: () => Br,
-      getItemTextureUrl: () => Er,
-      getParticleTextureUrl: () => Ur
+  41057: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      getBlockFaces: () => zf,
+      getIngameIconUrl: () => of,
+      getItemIconUrl: () => Xf,
+      getItemTextureUrl: () => uf,
+      getParticleTextureUrl: () => Cf
     });
-    var mr = or(11931),
-      xr = or(41100),
-      Vr = or(11841),
-      Zr = or(5513);
-    const dr = new Set,
-      Rr = new Set;
-    let gr = null;
+    var bf = If(11921),
+      ef = If(41059),
+      Lf = If(11842),
+      nf = If(5470);
+    const Ef = new Set,
+      af = new Set;
+    let df = null;
 
-    function Xr(rr) {
-      dr.has(rr) || (dr.add(rr), Rr.add(rr), gr ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${Rr.size} names`, [...Rr]), Rr.clear(), gr = null
+    function sf(ff) {
+      Ef.has(ff) || (Ef.add(ff), af.add(ff), df ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${af.size} names`, [...af]), af.clear(), df = null
       }), 1e3))
     }
 
-    function nr(rr, Wr) {
+    function Df(ff, tf) {
       try {
-        return (0, Vr.getDefaultTexture)(rr, Wr).url
+        return (0, Lf.getDefaultTexture)(ff, tf).url
       } catch {
-        return Xr(rr), null
+        return sf(ff), null
       }
     }
 
-    function Sr(rr) {
-      var Wr, or;
-      const Vr = xr.n[rr];
-      if (!Vr || Vr.itemTexture || !Vr.textureInfo) return null;
+    function zf(ff) {
+      var tf, If;
+      const Lf = ef.l[ff];
+      if (!Lf || Lf.itemTexture || !Lf.textureInfo) return null;
       const {
-        textureInfo: dr,
-        texturePerSide: Rr
-      } = Vr, gr = rr => {
-        return "string" === typeof(Wr = Rr && Array.isArray(dr) ? dr[Rr[rr]] : dr) ? nr(Wr, Zr.h.BLOCK) : Wr && "object" === typeof Wr && "animTextures" in Wr ? nr((0, mr.l)(Wr), Zr.h.BLOCK) : null;
-        var Wr
-      }, Xr = gr(2);
-      return Xr ? {
-        top: Xr,
-        left: null !== (Wr = gr(4)) && void 0 !== Wr ? Wr : Xr,
-        right: null !== (or = gr(0)) && void 0 !== or ? or : Xr
+        textureInfo: Ef,
+        texturePerSide: af
+      } = Lf, df = ff => {
+        return "string" === typeof(tf = af && Array.isArray(Ef) ? Ef[af[ff]] : Ef) ? Df(tf, nf.j.BLOCK) : tf && "object" === typeof tf && "animTextures" in tf ? Df((0, bf.l)(tf), nf.j.BLOCK) : null;
+        var tf
+      }, sf = df(2);
+      return sf ? {
+        top: sf,
+        left: null !== (tf = df(4)) && void 0 !== tf ? tf : sf,
+        right: null !== (If = df(0)) && void 0 !== If ? If : sf
       } : null
     }
 
-    function Er(rr) {
-      var Wr;
-      const or = xr.n[rr];
-      return nr(null !== (Wr = null === or || void 0 === or ? void 0 : or.itemTexture) && void 0 !== Wr ? Wr : "string" === typeof(null === or || void 0 === or ? void 0 : or.textureInfo) ? or.textureInfo : rr, Zr.h.ITEM)
+    function uf(ff) {
+      var tf;
+      const If = ef.l[ff];
+      return Df(null !== (tf = null === If || void 0 === If ? void 0 : If.itemTexture) && void 0 !== tf ? tf : "string" === typeof(null === If || void 0 === If ? void 0 : If.textureInfo) ? If.textureInfo : ff, nf.j.ITEM)
     }
 
-    function Br(rr) {
-      var Wr, or;
-      return xr.n[rr] ? null !== (Wr = null === (or = Sr(rr)) || void 0 === or ? void 0 : or.top) && void 0 !== Wr ? Wr : Er(rr) : null
+    function Xf(ff) {
+      var tf, If;
+      return ef.l[ff] ? null !== (tf = null === (If = zf(ff)) || void 0 === If ? void 0 : If.top) && void 0 !== tf ? tf : uf(ff) : null
     }
 
-    function Nr(rr) {
-      return nr(rr, Zr.h.ICON)
+    function of(ff) {
+      return Df(ff, nf.j.ICON)
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       try {
-        return or(5654)(`./${rr}.png`)
+        return If(5602)(`./${ff}.png`)
       } catch {
-        return Xr(rr), null
+        return sf(ff), null
       }
     }
   },
-  41124: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr
+  41094: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf
     });
-    const mr = {
+    const bf = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

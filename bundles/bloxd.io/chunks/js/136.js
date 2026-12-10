@@ -1,186 +1,186 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  7131: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => nr,
-      h: () => Xr,
-      k: () => Sr
+  7092: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Df,
+      e: () => sf,
+      h: () => zf
     });
-    or(7133);
-    var mr = or(1329),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1618),
-      dr = (or(68), or(6137)),
-      Rr = or(1644),
-      gr = or(1425);
+    If(7095);
+    var bf = If(1379),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1651),
+      Ef = (If(77), If(6115)),
+      af = If(1686),
+      df = If(1474);
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        children: Wr,
-        label: or,
-        className: xr,
-        circleInfoText: dr,
-        disabled: Xr,
-        onLabelClick: nr
-      } = rr;
+        children: tf,
+        label: If,
+        className: ef,
+        circleInfoText: Ef,
+        disabled: sf,
+        onLabelClick: Df
+      } = ff;
       const {
-        t: Sr
-      } = (0, mr.v)(), Er = (0, gr.jsxs)("div", {
-        className: Vr()("Label", {
-          ClickableLabel: void 0 !== nr
+        t: zf
+      } = (0, bf.B)(), uf = (0, df.jsxs)("div", {
+        className: Lf()("Label", {
+          ClickableLabel: void 0 !== Df
         }),
-        onClick: nr,
-        children: [Sr(or), dr && (0, gr.jsx)(Rr.e, {
+        onClick: Df,
+        children: [zf(If), Ef && (0, df.jsx)(af.b, {
           name: "circle-info"
         })]
       });
-      return (0, gr.jsxs)("div", {
-        className: Vr()("LabeledInput", {
-          [xr]: xr,
-          DisabledLabelInput: Xr
+      return (0, df.jsxs)("div", {
+        className: Lf()("LabeledInput", {
+          [ef]: ef,
+          DisabledLabelInput: sf
         }),
-        children: [dr && (0, gr.jsx)(Zr.e, {
-          tooltipInner: (0, gr.jsx)("div", {
+        children: [Ef && (0, df.jsx)(nf.c, {
+          tooltipInner: (0, df.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: Sr(dr)
+            children: zf(Ef)
           }),
-          children: Er
-        }), !dr && Er, Wr]
+          children: uf
+        }), !Ef && uf, tf]
       })
     }
 
-    function nr(rr) {
+    function Df(ff) {
       let {
-        checked: Wr,
-        setChecked: or,
-        disabled: mr = !1
-      } = rr;
-      return (0, gr.jsx)("div", {
+        checked: tf,
+        setChecked: If,
+        disabled: bf = !1
+      } = ff;
+      return (0, df.jsx)("div", {
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": mr || void 0,
-        onClick: rr => {
-          mr || or(!Wr)
+        "aria-disabled": bf || void 0,
+        onClick: ff => {
+          bf || If(!tf)
         },
-        children: (0, gr.jsx)(dr.e, {
-          checked: Wr,
-          onChange: rr => {
-            or(rr.target.checked)
+        children: (0, df.jsx)(Ef.c, {
+          checked: tf,
+          onChange: ff => {
+            If(ff.target.checked)
           },
-          disabled: mr
+          disabled: bf
         })
       })
     }
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        checked: Wr,
-        setChecked: or,
-        disabled: mr
-      } = rr;
-      return (0, gr.jsx)("div", {
-        className: Vr()("SwitchContainer", {
-          SwitchContainerDisabled: mr
+        checked: tf,
+        setChecked: If,
+        disabled: bf
+      } = ff;
+      return (0, df.jsx)("div", {
+        className: Lf()("SwitchContainer", {
+          SwitchContainerDisabled: bf
         }),
         onClick: () => {
-          mr || or(!Wr)
+          bf || If(!tf)
         },
-        children: (0, gr.jsx)(dr.e, {
+        children: (0, df.jsx)(Ef.c, {
           className: "SwitchCheckbox",
-          checked: Wr,
-          onChange: rr => {
-            or(rr.target.checked)
+          checked: tf,
+          onChange: ff => {
+            If(ff.target.checked)
           },
-          disabled: !!mr
+          disabled: !!bf
         })
       })
     }
   },
-  7139: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => gr
+  7100: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(6364),
-      Zr = or(1329),
-      dr = or(1425);
-    const Rr = [...Vr.m, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(6368),
+      nf = If(1379),
+      Ef = If(1474);
+    const af = [...Lf.h, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function gr(rr) {
+    function df(ff) {
       const {
-        disabled: Wr,
-        hideWrapper: or
-      } = rr, {
-        t: mr
-      } = (0, Zr.v)(), gr = rr.advancedMode ? Rr.map((Wr => [Wr, rr.callbacks[Wr]])) : Vr.m.map((Wr => [Wr, rr.callbacks[Wr]])), nr = (0, dr.jsx)("div", {
-        className: xr()("PluginsGrid", {
-          SectionBody: !or
+        disabled: tf,
+        hideWrapper: If
+      } = ff, {
+        t: bf
+      } = (0, nf.B)(), df = ff.advancedMode ? af.map((tf => [tf, ff.callbacks[tf]])) : Lf.h.map((tf => [tf, ff.callbacks[tf]])), Df = (0, Ef.jsx)("div", {
+        className: ef()("PluginsGrid", {
+          SectionBody: !If
         }),
-        children: gr.map((rr => {
-          let [or, mr] = rr;
-          return (0, dr.jsx)(Xr, {
-            plugin: or,
-            callbacks: mr,
-            disabled: Wr
-          }, or)
+        children: df.map((ff => {
+          let [If, bf] = ff;
+          return (0, Ef.jsx)(sf, {
+            plugin: If,
+            callbacks: bf,
+            disabled: tf
+          }, If)
         }))
       });
-      return or ? nr : (0, dr.jsxs)("div", {
+      return If ? Df : (0, Ef.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, dr.jsx)("div", {
+        children: [(0, Ef.jsx)("div", {
           className: "SectionTitle",
-          children: mr("worldBuilder:pluginsSection")
-        }), nr]
+          children: bf("worldBuilder:pluginsSection")
+        }), Df]
       })
     }
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        plugin: Wr,
+        plugin: tf,
         callbacks: {
-          isEnabled: or,
-          YF: mr
+          isEnabled: If,
+          XT: bf
         },
-        disabled: Vr
-      } = rr;
+        disabled: Lf
+      } = ff;
       const {
-        t: Rr
-      } = (0, Zr.v)(), gr = or();
-      return (0, dr.jsxs)("div", {
-        className: xr()("PluginCard", {
-          PluginCardEnabled: gr,
-          PluginCardDisabledForm: Vr
+        t: af
+      } = (0, nf.B)(), df = If();
+      return (0, Ef.jsxs)("div", {
+        className: ef()("PluginCard", {
+          PluginCardEnabled: df,
+          PluginCardDisabledForm: Lf
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": Vr || void 0,
+        "aria-disabled": Lf || void 0,
         onClick: () => {
-          Vr || mr(!gr)
+          Lf || bf(!df)
         },
-        children: [(0, dr.jsx)("div", {
+        children: [(0, Ef.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, dr.jsx)("img", {
-            src: `/textures/games/classic/customGames/${Wr}.png`,
-            alt: Wr
+          children: (0, Ef.jsx)("img", {
+            src: `/textures/games/classic/customGames/${tf}.png`,
+            alt: tf
           })
-        }), (0, dr.jsxs)("div", {
+        }), (0, Ef.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, dr.jsx)("div", {
+          children: [(0, Ef.jsx)("div", {
             className: "PluginCardTitle",
-            children: Rr(nr[Wr])
-          }), (0, dr.jsx)("div", {
+            children: af(Df[tf])
+          }), (0, Ef.jsx)("div", {
             className: "PluginCardDescription",
-            children: Rr(Sr[Wr])
+            children: af(zf[tf])
           })]
-        }), (0, dr.jsx)("span", {
+        }), (0, Ef.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Rr(gr ? "general:on" : "general:off")
+          children: af(df ? "general:on" : "general:off")
         })]
       })
     }
-    const nr = {
+    const Df = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -189,7 +189,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Sr = {
+      zf = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -199,813 +199,813 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  7164: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => gr
+  7116: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1329),
-      Zr = or(1644),
-      dr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1379),
+      nf = If(1686),
+      Ef = If(1474);
 
-    function Rr(rr) {
+    function af(ff) {
       let {
-        textKey: Wr,
-        allowed: or
-      } = rr;
+        textKey: tf,
+        allowed: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Vr.v)();
-      return (0, dr.jsxs)("li", {
-        className: xr()("PolicyListItem", or ? "Allowed" : "NotAllowed"),
-        children: [(0, dr.jsx)(Zr.e, {
-          name: or ? "check" : "x"
-        }), (0, dr.jsx)("span", {
-          children: mr(Wr)
+        t: bf
+      } = (0, Lf.B)();
+      return (0, Ef.jsxs)("li", {
+        className: ef()("PolicyListItem", If ? "Allowed" : "NotAllowed"),
+        children: [(0, Ef.jsx)(nf.b, {
+          name: If ? "check" : "x"
+        }), (0, Ef.jsx)("span", {
+          children: bf(tf)
         })]
       })
     }
 
-    function gr(rr) {
+    function df(ff) {
       let {
-        allowed: Wr,
-        notAllowed: or
-      } = rr;
-      return (0, dr.jsxs)("ul", {
+        allowed: tf,
+        notAllowed: If
+      } = ff;
+      return (0, Ef.jsxs)("ul", {
         className: "PolicyList",
-        children: [Wr.map((rr => (0, dr.jsx)(Rr, {
-          textKey: rr,
+        children: [tf.map((ff => (0, Ef.jsx)(af, {
+          textKey: ff,
           allowed: !0
-        }, rr))), or.map((rr => (0, dr.jsx)(Rr, {
-          textKey: rr,
+        }, ff))), If.map((ff => (0, Ef.jsx)(af, {
+          textKey: ff,
           allowed: !1
-        }, rr)))]
+        }, ff)))]
       })
     }
   },
-  7155: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Kr,
-      d: () => Lr
+  7111: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => rf,
+      e: () => Tf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(79),
-      dr = or(3684),
-      Rr = or(1329),
-      gr = or(7131),
-      Xr = or(1644),
-      nr = or(1613),
-      Sr = or(1733),
-      Er = or(6318),
-      Br = or(7164),
-      Nr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(88),
+      Ef = If(3673),
+      af = If(1379),
+      df = If(7092),
+      sf = If(1686),
+      Df = If(1645),
+      zf = If(1768),
+      uf = If(6326),
+      Xf = If(7116),
+      of = If(1474);
 
-    function Ur(rr) {
-      return (0, Zr.createPortal)((0, Nr.jsx)(nr.c, {
-        ...rr
+    function Cf(ff) {
+      return (0, nf.createPortal)((0, of.jsx)(Df.d, {
+        ...ff
       }), document.body)
     }
-    const zr = dr.D.map((rr => `worldBuilder:publishingPolicy_${rr}`)),
-      Dr = Object.keys(dr.E).map((rr => `worldBuilder:publishingPolicy_${rr}`));
+    const wf = Ef.G.map((ff => `worldBuilder:publishingPolicy_${ff}`)),
+      Uf = Object.keys(Ef.H).map((ff => `worldBuilder:publishingPolicy_${ff}`));
 
-    function pr(rr) {
+    function Jf(ff) {
       let {
-        onScrolledToEnd: Wr
-      } = rr;
-      const or = (0, mr.useRef)(null),
+        onScrolledToEnd: tf
+      } = ff;
+      const If = (0, bf.useRef)(null),
         {
-          after: xr
-        } = (0, Er.g)(or, "y");
-      return (0, mr.useEffect)((() => {
-        xr || null === Wr || void 0 === Wr || Wr()
-      }), [xr, Wr]), (0, Nr.jsx)("div", {
-        ref: or,
-        className: Vr()("PublishingPolicyRows", {
-          PublishingPolicyRowsMoreBelow: xr
+          after: ef
+        } = (0, uf.i)(If, "y");
+      return (0, bf.useEffect)((() => {
+        ef || null === tf || void 0 === tf || tf()
+      }), [ef, tf]), (0, of.jsx)("div", {
+        ref: If,
+        className: Lf()("PublishingPolicyRows", {
+          PublishingPolicyRowsMoreBelow: ef
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        children: (0, Nr.jsx)(Br.b, {
-          allowed: zr,
-          notAllowed: Dr
+        children: (0, of.jsx)(Xf.e, {
+          allowed: wf,
+          notAllowed: Uf
         })
       })
     }
 
-    function Kr(rr) {
+    function rf(ff) {
       let {
-        onAnswer: Wr
-      } = rr;
-      const [or, xr] = (0, mr.useState)(!1), [Vr, Zr] = (0, mr.useState)(!1), dr = (0, mr.useCallback)((() => {
-        Zr(!0)
+        onAnswer: tf
+      } = ff;
+      const [If, ef] = (0, bf.useState)(!1), [Lf, nf] = (0, bf.useState)(!1), Ef = (0, bf.useCallback)((() => {
+        nf(!0)
       }), []);
-      return (0, Nr.jsx)(Ur, {
+      return (0, of.jsx)(Cf, {
         close: () => {
-          Wr(!1)
+          tf(!1)
         },
         disableExitButton: !0,
-        body: (0, Nr.jsxs)(nr.j, {
+        body: (0, of.jsxs)(Df.j, {
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
           padStartsOn: "content",
           confirm: {
             text: "worldBuilder:publishAsGame",
-            disabled: !or,
+            disabled: !If,
             onClick: () => {
-              Wr(!0)
+              tf(!0)
             }
           },
           cancel: {
             text: "general:cancel",
             onClick: () => {
-              Wr(!1)
+              tf(!1)
             }
           },
-          children: [(0, Nr.jsx)(pr, {
-            onScrolledToEnd: dr
-          }), (0, Nr.jsx)(gr.h, {
+          children: [(0, of.jsx)(Jf, {
+            onScrolledToEnd: Ef
+          }), (0, of.jsx)(df.e, {
             className: "PublishingPolicyAgree",
-            label: Vr ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-            disabled: !Vr,
+            label: Lf ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+            disabled: !Lf,
             onLabelClick: () => {
-              xr(!or)
+              ef(!If)
             },
-            children: (0, Nr.jsx)(gr.e, {
-              checked: or,
-              setChecked: xr,
-              disabled: !Vr
+            children: (0, of.jsx)(df.c, {
+              checked: If,
+              setChecked: ef,
+              disabled: !Lf
             })
           })]
         })
       })
     }
 
-    function Lr() {
+    function Tf() {
       const {
-        t: rr
-      } = (0, Rr.v)(), [Wr, or] = (0, mr.useState)(!1);
-      return (0, Nr.jsxs)(Nr.Fragment, {
-        children: [(0, Nr.jsxs)(Sr.cb, {
+        t: ff
+      } = (0, af.B)(), [tf, If] = (0, bf.useState)(!1);
+      return (0, of.jsxs)(of.Fragment, {
+        children: [(0, of.jsxs)(zf.db, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            or(!0)
+            If(!0)
           },
-          children: [(0, Nr.jsx)(Xr.e, {
+          children: [(0, of.jsx)(sf.b, {
             name: "shield-halved"
-          }), " ", rr("worldBuilder:publishingPolicy")]
-        }), Wr && (0, Nr.jsx)(Ur, {
+          }), " ", ff("worldBuilder:publishingPolicy")]
+        }), tf && (0, of.jsx)(Cf, {
           close: () => {
-            or(!1)
+            If(!1)
           },
-          body: (0, Nr.jsx)(nr.j, {
+          body: (0, of.jsx)(Df.j, {
             className: "PublishingPolicyPopup",
             title: "worldBuilder:publishingPolicy",
-            children: (0, Nr.jsx)(pr, {})
+            children: (0, of.jsx)(Jf, {})
           })
         })]
       })
     }
   },
-  7127: (rr, Wr, or) => {
-    or.d(Wr, {
-      h: () => nW,
-      c: () => XW,
-      f: () => gW,
-      j: () => SW
+  7090: (ff, tf, If) => {
+    If.d(tf, {
+      j: () => ut,
+      d: () => zt,
+      f: () => Dt,
+      n: () => Xt
     });
-    var mr = or(68),
-      xr = or(1604),
-      Vr = or(1733),
-      Zr = or(2016),
-      dr = or(1329),
-      Rr = or(1743),
-      gr = or(1618),
-      Xr = or(1644),
-      nr = or(400),
-      Sr = or(1247),
-      Er = or.n(Sr),
-      Br = or(412),
-      Nr = or(6364),
-      Ur = or(727),
-      zr = or(7131),
-      Dr = or(5452),
-      pr = or(7139),
-      Kr = or(1425);
+    var bf = If(77),
+      ef = If(1641),
+      Lf = If(1768),
+      nf = If(2061),
+      Ef = If(1379),
+      af = If(1776),
+      df = If(1651),
+      sf = If(1686),
+      Df = If(429),
+      zf = If(1293),
+      uf = If.n(zf),
+      Xf = If(440),
+      of = If(6368),
+      Cf = If(755),
+      wf = If(7092),
+      Uf = If(5414),
+      Jf = If(7100),
+      rf = If(1474);
 
-    function Lr(rr) {
+    function Tf(ff) {
       let {
-        icon: Wr,
-        title: or,
-        disabled: mr,
-        children: xr
-      } = rr;
-      return (0, Kr.jsxs)("div", {
-        className: Er()("ManageCard", {
-          ManageCardDisabled: mr
+        icon: tf,
+        title: If,
+        disabled: bf,
+        children: ef
+      } = ff;
+      return (0, rf.jsxs)("div", {
+        className: uf()("ManageCard", {
+          ManageCardDisabled: bf
         }),
-        children: [(0, Kr.jsxs)("div", {
+        children: [(0, rf.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, Kr.jsx)("div", {
+          children: [(0, rf.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, Kr.jsx)(Xr.e, {
-              name: Wr
+            children: (0, rf.jsx)(sf.b, {
+              name: tf
             })
-          }), (0, Kr.jsx)("div", {
-            children: (0, Kr.jsx)("h2", {
+          }), (0, rf.jsx)("div", {
+            children: (0, rf.jsx)("h2", {
               className: "ManageCardTitle",
-              children: or
+              children: If
             })
           })]
-        }), (0, Kr.jsxs)("div", {
+        }), (0, rf.jsxs)("div", {
           className: "ManageCardBody",
-          children: [xr, mr && (0, Kr.jsx)("div", {
+          children: [ef, bf && (0, rf.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function lr(rr) {
+    function Of(ff) {
       let {
-        label: Wr,
-        caption: or,
-        children: mr
-      } = rr;
-      return (0, Kr.jsxs)("div", {
+        label: tf,
+        caption: If,
+        children: bf
+      } = ff;
+      return (0, rf.jsxs)("div", {
         className: "ManageStackedField",
-        children: [(0, Kr.jsx)("div", {
+        children: [(0, rf.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: Wr
-        }), mr, or && (0, Kr.jsx)("div", {
+          children: tf
+        }), bf, If && (0, rf.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: or
+          children: If
         })]
       })
     }
 
-    function Qr(rr) {
+    function kf(ff) {
       let {
-        label: Wr,
-        caption: or,
-        disabled: mr,
-        children: xr
-      } = rr;
-      return (0, Kr.jsxs)("div", {
-        className: Er()("ManageField", {
-          ManageFieldDisabled: mr
+        label: tf,
+        caption: If,
+        disabled: bf,
+        children: ef
+      } = ff;
+      return (0, rf.jsxs)("div", {
+        className: uf()("ManageField", {
+          ManageFieldDisabled: bf
         }),
-        children: [(0, Kr.jsxs)("div", {
+        children: [(0, rf.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, Kr.jsx)("div", {
+          children: [(0, rf.jsx)("div", {
             className: "ManageFieldLabel",
-            children: Wr
-          }), (0, Kr.jsx)("div", {
+            children: tf
+          }), (0, rf.jsx)("div", {
             className: "ManageFieldCaption",
-            children: or
+            children: If
           })]
-        }), (0, Kr.jsx)("div", {
+        }), (0, rf.jsx)("div", {
           className: "ManageFieldControl",
-          children: xr
+          children: ef
         })]
       })
     }
 
-    function Fr(rr) {
-      var Wr, or;
+    function Kf(ff) {
+      var tf, If;
       let {
-        schematicData: mr,
-        updateSchematicData: xr,
-        publishFormEnabled: Vr,
-        formEnabled: Zr
-      } = rr;
+        schematicData: bf,
+        updateSchematicData: ef,
+        publishFormEnabled: Lf,
+        formEnabled: nf
+      } = ff;
       const {
-        t: Rr
-      } = (0, dr.v)(), gr = !Vr, Xr = {
+        t: af
+      } = (0, Ef.B)(), df = !Lf, sf = {
         tpRequests: {
-          isEnabled: () => !mr.disableTpRequests,
-          YF: rr => xr("disableTpRequests", !rr)
+          isEnabled: () => !bf.disableTpRequests,
+          XT: ff => ef("disableTpRequests", !ff)
         },
         spawnProtection: {
-          isEnabled: () => !mr.disableSpawnProtection,
-          YF: rr => xr("disableSpawnProtection", !rr)
+          isEnabled: () => !bf.disableSpawnProtection,
+          XT: ff => ef("disableSpawnProtection", !ff)
         },
         spawnReset: {
-          isEnabled: () => !!mr.enableSpawnReset,
-          YF: rr => xr("enableSpawnReset", rr)
+          isEnabled: () => !!bf.enableSpawnReset,
+          XT: ff => ef("enableSpawnReset", ff)
         },
         smpMarketplace: {
-          isEnabled: () => !!mr.enableSmpMarketplace,
-          YF: rr => xr("enableSmpMarketplace", rr)
+          isEnabled: () => !!bf.enableSmpMarketplace,
+          XT: ff => ef("enableSmpMarketplace", ff)
         },
         survivalGuns: {
-          isEnabled: () => !!mr.enableSurvivalGuns,
-          YF: rr => xr("enableSurvivalGuns", rr)
+          isEnabled: () => !!bf.enableSurvivalGuns,
+          XT: ff => ef("enableSurvivalGuns", ff)
         },
         fallDamage: {
-          isEnabled: () => !mr.disableFallDamage,
-          YF: rr => xr("disableFallDamage", !rr)
+          isEnabled: () => !bf.disableFallDamage,
+          XT: ff => ef("disableFallDamage", !ff)
         },
         dayNight: {
-          isEnabled: () => !!mr.enableDayNight,
-          YF: rr => xr("enableDayNight", rr)
+          isEnabled: () => !!bf.enableDayNight,
+          XT: ff => ef("enableDayNight", ff)
         }
       };
-      return (0, Kr.jsxs)(Kr.Fragment, {
-        children: [!1 === mr.schematicContainsSpawnBlock && (0, Kr.jsx)("div", {
+      return (0, rf.jsxs)(rf.Fragment, {
+        children: [!1 === bf.schematicContainsSpawnBlock && (0, rf.jsx)("div", {
           className: "ManageWarningBanner",
-          children: Rr("worldBuilder:mustContainSpawnBlock")
-        }), (0, Kr.jsxs)("div", {
+          children: af("worldBuilder:mustContainSpawnBlock")
+        }), (0, rf.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, Kr.jsxs)(Lr, {
+          children: [(0, rf.jsxs)(Tf, {
             icon: "globe",
-            title: Rr("worldBuilder:worldRulesSection"),
-            disabled: !Zr,
-            children: [(0, Kr.jsx)(Qr, {
-              label: Rr("classic:defaultGamemode"),
-              caption: Rr("classic:defaultGamemodeDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(Dr.e, {
+            title: af("worldBuilder:worldRulesSection"),
+            disabled: !nf,
+            children: [(0, rf.jsx)(kf, {
+              label: af("classic:defaultGamemode"),
+              caption: af("classic:defaultGamemodeDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(Uf.d, {
                 controlClassName: "ManageDropdown",
-                options: Nr.E.map((rr => ({
-                  value: rr,
-                  label: Br.s[rr]
+                options: of.B.map((ff => ({
+                  value: ff,
+                  label: Xf.t[ff]
                 }))),
-                value: mr.defaultGamemode,
-                onChange: rr => xr("defaultGamemode", rr.value)
+                value: bf.defaultGamemode,
+                onChange: ff => ef("defaultGamemode", ff.value)
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:voidDeathHeight"),
-              caption: Rr("classic:voidDeathHeightDescription"),
-              disabled: gr,
-              children: (0, Kr.jsxs)("div", {
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:voidDeathHeight"),
+              caption: af("classic:voidDeathHeightDescription"),
+              disabled: df,
+              children: (0, rf.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, Kr.jsx)("input", {
+                children: [(0, rf.jsx)("input", {
                   type: "number",
-                  max: Ur.B,
-                  value: null !== (Wr = mr.voidDeathHeight) && void 0 !== Wr ? Wr : "",
-                  onChange: rr => {
-                    const Wr = parseInt(rr.target.value);
-                    xr("voidDeathHeight", Wr)
+                  max: Cf.C,
+                  value: null !== (tf = bf.voidDeathHeight) && void 0 !== tf ? tf : "",
+                  onChange: ff => {
+                    const tf = parseInt(ff.target.value);
+                    ef("voidDeathHeight", tf)
                   }
-                }), (0, Kr.jsx)("span", {
+                }), (0, rf.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Rr("worldBuilder:blocksUnit")
+                  children: af("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:worldBorder"),
-              caption: Rr("classic:worldBorderDescription"),
-              disabled: gr,
-              children: (0, Kr.jsxs)("div", {
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:worldBorder"),
+              caption: af("classic:worldBorderDescription"),
+              disabled: df,
+              children: (0, rf.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, Kr.jsx)("input", {
+                children: [(0, rf.jsx)("input", {
                   type: "number",
-                  min: Ur.K,
-                  max: Ur.D,
-                  placeholder: Rr("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (or = mr.worldBorder) && void 0 !== or ? or : "",
-                  onChange: rr => {
-                    const Wr = parseInt(rr.target.value);
-                    xr("worldBorder", isNaN(Wr) ? null : Wr)
+                  min: Cf.L,
+                  max: Cf.G,
+                  placeholder: af("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (If = bf.worldBorder) && void 0 !== If ? If : "",
+                  onChange: ff => {
+                    const tf = parseInt(ff.target.value);
+                    ef("worldBorder", isNaN(tf) ? null : tf)
                   }
-                }), (0, Kr.jsx)("span", {
+                }), (0, rf.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Rr("worldBuilder:blocksUnit")
+                  children: af("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:disableMobs"),
-              caption: Rr("classic:disableMobsDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(zr.k, {
-                checked: mr.disableMobs,
-                setChecked: rr => xr("disableMobs", rr),
-                disabled: gr
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:disableMobs"),
+              caption: af("classic:disableMobsDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(wf.h, {
+                checked: bf.disableMobs,
+                setChecked: ff => ef("disableMobs", ff),
+                disabled: df
               })
             })]
-          }), (0, Kr.jsxs)(Lr, {
+          }), (0, rf.jsxs)(Tf, {
             icon: "user-group",
-            title: Rr("worldBuilder:playerAndLobbySection"),
-            disabled: !Zr,
-            children: [(0, Kr.jsx)(Qr, {
-              label: Rr("classic:disableKeepInventory"),
-              caption: Rr("classic:disableKeepInventoryDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(zr.k, {
-                checked: mr.disableKeepInventory,
-                setChecked: rr => xr("disableKeepInventory", rr),
-                disabled: gr
+            title: af("worldBuilder:playerAndLobbySection"),
+            disabled: !nf,
+            children: [(0, rf.jsx)(kf, {
+              label: af("classic:disableKeepInventory"),
+              caption: af("classic:disableKeepInventoryDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(wf.h, {
+                checked: bf.disableKeepInventory,
+                setChecked: ff => ef("disableKeepInventory", ff),
+                disabled: df
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:persistInventory"),
-              caption: Rr("classic:persistInventoryDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(Dr.e, {
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:persistInventory"),
+              caption: af("classic:persistInventoryDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(Uf.d, {
                 controlClassName: "ManageDropdown",
-                options: Nr.n.map((rr => ({
-                  value: rr,
-                  label: Br.h[rr]
+                options: of.l.map((ff => ({
+                  value: ff,
+                  label: Xf.j[ff]
                 }))),
-                value: mr.persistInventory,
-                onChange: rr => xr("persistInventory", rr.value)
+                value: bf.persistInventory,
+                onChange: ff => ef("persistInventory", ff.value)
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:persistWorld"),
-              caption: Rr("classic:persistWorldDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(zr.k, {
-                checked: mr.persistWorld,
-                setChecked: rr => xr("persistWorld", rr),
-                disabled: gr
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:persistWorld"),
+              caption: af("classic:persistWorldDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(wf.h, {
+                checked: bf.persistWorld,
+                setChecked: ff => ef("persistWorld", ff),
+                disabled: df
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:disableLobbySpawn"),
-              caption: Rr("classic:disableLobbySpawnDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(zr.k, {
-                checked: mr.disableLobbySpawn,
-                setChecked: rr => xr("disableLobbySpawn", rr),
-                disabled: gr
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:disableLobbySpawn"),
+              caption: af("classic:disableLobbySpawnDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(wf.h, {
+                checked: bf.disableLobbySpawn,
+                setChecked: ff => ef("disableLobbySpawn", ff),
+                disabled: df
               })
-            }), (0, Kr.jsx)(Qr, {
-              label: Rr("classic:hideLobbyCode"),
-              caption: Rr("classic:hideLobbyCodeDescription"),
-              disabled: gr,
-              children: (0, Kr.jsx)(zr.k, {
-                checked: mr.hideLobbyCode,
-                setChecked: rr => xr("hideLobbyCode", rr),
-                disabled: gr
+            }), (0, rf.jsx)(kf, {
+              label: af("classic:hideLobbyCode"),
+              caption: af("classic:hideLobbyCodeDescription"),
+              disabled: df,
+              children: (0, rf.jsx)(wf.h, {
+                checked: bf.hideLobbyCode,
+                setChecked: ff => ef("hideLobbyCode", ff),
+                disabled: df
               })
             })]
           })]
-        }), (0, Kr.jsx)(Lr, {
+        }), (0, rf.jsx)(Tf, {
           icon: "layer-group",
-          title: Rr("worldBuilder:pluginsSection"),
-          disabled: !Zr,
-          children: (0, Kr.jsx)(pr.c, {
-            callbacks: Xr,
-            disabled: gr,
+          title: af("worldBuilder:pluginsSection"),
+          disabled: !nf,
+          children: (0, rf.jsx)(Jf.c, {
+            callbacks: sf,
+            disabled: df,
             advancedMode: !0,
             hideWrapper: !0
           })
         })]
       })
     }
-    var ar = or(7147),
-      Cr = or(1878),
-      Ar = or(1793),
-      fr = or(2635),
-      wr = or(1267),
-      Or = or(7106),
-      kr = or(7172),
-      hr = or(1737),
-      cr = or(7167),
-      br = or(7164);
-    const Gr = 50,
-      tr = .3;
-    async function er(rr) {
-      const Wr = await
-      function(rr) {
-        return new Promise(((Wr, or) => {
-          const mr = new FileReader;
-          mr.onload = () => Wr(mr.result), mr.onerror = or, mr.readAsDataURL(rr)
+    var lf = If(7106),
+      Bf = If(1928),
+      Qf = If(1827),
+      Yf = If(2728),
+      Af = If(1299),
+      Sf = If(7069),
+      Vf = If(7134),
+      jf = If(1773),
+      Rf = If(7125),
+      Pf = If(7116);
+    const yf = 50,
+      mf = .3;
+    async function hf(ff) {
+      const tf = await
+      function(ff) {
+        return new Promise(((tf, If) => {
+          const bf = new FileReader;
+          bf.onload = () => tf(bf.result), bf.onerror = If, bf.readAsDataURL(ff)
         }))
-      }(rr), or = await
-      function(rr) {
-        return new Promise(((Wr, or) => {
-          const mr = new Image;
-          mr.onload = () => Wr(mr), mr.onerror = () => or(new Error("Failed to load image")), mr.src = rr
+      }(ff), If = await
+      function(ff) {
+        return new Promise(((tf, If) => {
+          const bf = new Image;
+          bf.onload = () => tf(bf), bf.onerror = () => If(new Error("Failed to load image")), bf.src = ff
         }))
-      }(Wr);
-      if (or.naturalHeight > or.naturalWidth) throw new Ir;
-      const mr = 1024 * Gr,
+      }(tf);
+      if (If.naturalHeight > If.naturalWidth) throw new vf;
+      const bf = 1024 * yf,
         {
-          dataUrl: xr,
-          finalQuality: Vr
-        } = function(rr, Wr) {
-          const or = document.createElement("canvas");
-          or.width = rr.naturalWidth, or.height = rr.naturalHeight, or.getContext("2d").drawImage(rr, 0, 0);
-          let mr = .92,
-            xr = or.toDataURL("image/jpeg", mr);
-          for (; .75 * xr.length > Wr && mr > .05;) mr -= .05, xr = or.toDataURL("image/jpeg", mr);
+          dataUrl: ef,
+          finalQuality: Lf
+        } = function(ff, tf) {
+          const If = document.createElement("canvas");
+          If.width = ff.naturalWidth, If.height = ff.naturalHeight, If.getContext("2d").drawImage(ff, 0, 0);
+          let bf = .92,
+            ef = If.toDataURL("image/jpeg", bf);
+          for (; .75 * ef.length > tf && bf > .05;) bf -= .05, ef = If.toDataURL("image/jpeg", bf);
           return {
-            dataUrl: xr,
-            finalQuality: mr
+            dataUrl: ef,
+            finalQuality: bf
           }
-        }(or, mr);
-      if (Math.ceil(.75 * xr.length) > mr) throw new vr;
+        }(If, bf);
+      if (Math.ceil(.75 * ef.length) > bf) throw new Nf;
       return {
-        base64Jpg: xr,
-        heavilyCompressed: Vr < tr
+        base64Jpg: ef,
+        heavilyCompressed: Lf < mf
       }
     }
-    class Ir extends Error {}
-    class vr extends Error {}
+    class vf extends Error {}
+    class Nf extends Error {}
 
-    function Mr(rr) {
-      var Wr;
+    function Gf(ff) {
+      var tf;
       let {
-        schematicId: or,
-        hasReadUploadPolicy: xr,
-        onPolicyValidationError: Rr,
-        onThumbnailReady: gr
-      } = rr;
+        schematicId: If,
+        hasReadUploadPolicy: ef,
+        onPolicyValidationError: af,
+        onThumbnailReady: df
+      } = ff;
       const {
-        t: Sr
-      } = (0, dr.v)(), [Br, Nr] = (0, mr.useState)(null), [Ur, zr] = (0, mr.useState)(""), [Dr, pr] = (0, mr.useState)(""), [Lr, lr] = (0, mr.useState)(!0), [Qr, Fr] = (0, mr.useState)(!1), ar = (0, mr.useRef)(!1), [Cr, Ar] = (0, mr.useState)(null), [fr, wr] = (0, mr.useState)(!1), [Or, hr] = (0, mr.useState)(!1), cr = (0, mr.useRef)(0), {
-        getRootProps: br,
-        getInputProps: Gr,
-        isDragActive: tr
-      } = (0, kr.e)({
+        t: zf
+      } = (0, Ef.B)(), [Xf, of] = (0, bf.useState)(null), [Cf, wf] = (0, bf.useState)(""), [Uf, Jf] = (0, bf.useState)(""), [Tf, Of] = (0, bf.useState)(!0), [kf, Kf] = (0, bf.useState)(!1), lf = (0, bf.useRef)(!1), [Bf, Qf] = (0, bf.useState)(null), [Yf, Af] = (0, bf.useState)(!1), [Sf, jf] = (0, bf.useState)(!1), Rf = (0, bf.useRef)(0), {
+        getRootProps: Pf,
+        getInputProps: yf,
+        isDragActive: mf
+      } = (0, Vf.b)({
         accept: {
           "image/*": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"]
         },
         multiple: !1,
-        onDrop: async rr => {
-          if (0 === rr.length) return;
-          const Wr = rr[0],
-            or = ++cr.current;
-          Ar(null), wr(!1), Nr(null), zr(Wr.name);
+        onDrop: async ff => {
+          if (0 === ff.length) return;
+          const tf = ff[0],
+            If = ++Rf.current;
+          Qf(null), Af(!1), of(null), wf(tf.name);
           try {
-            const rr = await er(Wr);
-            if (or !== cr.current) return;
-            Nr(rr), wr(rr.heavilyCompressed)
-          } catch (mr) {
-            if (or !== cr.current) return;
-            Ar(Sr(mr instanceof Ir ? "thumbnail:portraitImagesNotAllowed" : mr instanceof vr ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
+            const ff = await hf(tf);
+            if (If !== Rf.current) return;
+            of(ff), Af(ff.heavilyCompressed)
+          } catch (bf) {
+            if (If !== Rf.current) return;
+            Qf(zf(bf instanceof vf ? "thumbnail:portraitImagesNotAllowed" : bf instanceof Nf ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
           }
         },
         useFsAccessApi: !1
-      }), Mr = Ur.length <= 30 ? Ur : `${Ur.slice(0,27)}...`, Jr = null !== (Wr = null === Br || void 0 === Br ? void 0 : Br.base64Jpg) && void 0 !== Wr ? Wr : null, qr = Dr.trim(), Hr = qr.length >= nr.i && qr.length <= nr.e, ur = Or && !Br && !Cr, Tr = Or && !Hr;
-      return (0, Kr.jsxs)("div", {
+      }), Gf = Cf.length <= 30 ? Cf : `${Cf.slice(0,27)}...`, Zf = null !== (tf = null === Xf || void 0 === Xf ? void 0 : Xf.base64Jpg) && void 0 !== tf ? tf : null, xf = Uf.trim(), Mf = xf.length >= Df.i && xf.length <= Df.e, Wf = Sf && !Xf && !Bf, qf = Sf && !Mf;
+      return (0, rf.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, Kr.jsxs)("div", {
-          ...br({
-            className: Er()("ThumbnailUploadDropzone", {
-              ActiveDrag: tr,
-              ValidationError: ur
+        children: [(0, rf.jsxs)("div", {
+          ...Pf({
+            className: uf()("ThumbnailUploadDropzone", {
+              ActiveDrag: mf,
+              ValidationError: Wf
             })
           }),
-          children: [(0, Kr.jsx)("input", {
-            ...Gr()
-          }), !tr && Jr ? (0, Kr.jsxs)(Kr.Fragment, {
-            children: [(0, Kr.jsxs)("div", {
+          children: [(0, rf.jsx)("input", {
+            ...yf()
+          }), !mf && Zf ? (0, rf.jsxs)(rf.Fragment, {
+            children: [(0, rf.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, Kr.jsxs)("div", {
+              children: [(0, rf.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, Kr.jsx)("div", {
+                children: [(0, rf.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, Kr.jsx)("div", {
+                }), (0, rf.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, Kr.jsx)("img", {
-                    src: Jr,
+                  children: (0, rf.jsx)("img", {
+                    src: Zf,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, Kr.jsxs)("div", {
+              }), (0, rf.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, Kr.jsx)("div", {
+                children: [(0, rf.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, Kr.jsx)("div", {
+                }), (0, rf.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, Kr.jsx)("img", {
-                    src: Jr,
+                  children: (0, rf.jsx)("img", {
+                    src: Zf,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, Kr.jsxs)("div", {
-              children: [(0, Kr.jsx)("div", {
+            }), (0, rf.jsxs)("div", {
+              children: [(0, rf.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: Mr
-              }), (0, Kr.jsx)("div", {
+                children: Gf
+              }), (0, rf.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: Sr("thumbnail:preview")
+                children: zf("thumbnail:preview")
               })]
             })]
-          }) : (0, Kr.jsxs)(Kr.Fragment, {
-            children: [(0, Kr.jsx)("div", {
+          }) : (0, rf.jsxs)(rf.Fragment, {
+            children: [(0, rf.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, Kr.jsx)(Xr.e, {
+              children: (0, rf.jsx)(sf.b, {
                 name: "image"
               })
-            }), (0, Kr.jsx)("div", {
+            }), (0, rf.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: Sr("thumbnail:dragImageHere")
+              children: zf("thumbnail:dragImageHere")
             })]
           })]
-        }), ur && (0, Kr.jsx)("div", {
+        }), Wf && (0, rf.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Sr("thumbnail:imageRequired")
-        }), (0, Kr.jsx)(Zr.e, {
-          className: Er()("ThumbnailUploadNameInput", {
-            ValidationError: Tr
+          children: zf("thumbnail:imageRequired")
+        }), (0, rf.jsx)(nf.d, {
+          className: uf()("ThumbnailUploadNameInput", {
+            ValidationError: qf
           }),
-          placeholderText: Sr("thumbnail:thumbnailName"),
-          defaultValue: Dr,
-          onValueChange: rr => {
-            pr(rr)
+          placeholderText: zf("thumbnail:thumbnailName"),
+          defaultValue: Uf,
+          onValueChange: ff => {
+            Jf(ff)
           },
-          maxLength: nr.e
-        }), Tr && (0, Kr.jsx)("div", {
+          maxLength: Df.e
+        }), qf && (0, rf.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Sr("thumbnail:nameRequired", {
-            min: nr.i,
-            max: nr.e
+          children: zf("thumbnail:nameRequired", {
+            min: Df.i,
+            max: Df.e
           })
-        }), (0, Kr.jsxs)("label", {
+        }), (0, rf.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, Kr.jsx)("input", {
+          children: [(0, rf.jsx)("input", {
             type: "checkbox",
-            checked: Lr,
-            onChange: rr => {
-              lr(rr.target.checked)
+            checked: Tf,
+            onChange: ff => {
+              Of(ff.target.checked)
             }
-          }), Sr("thumbnail:setAsThumbnailOnceApproved")]
-        }), fr && (0, Kr.jsx)("div", {
+          }), zf("thumbnail:setAsThumbnailOnceApproved")]
+        }), Yf && (0, rf.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: Sr("thumbnail:heavyCompressionWarning")
-        }), Cr && (0, Kr.jsx)("div", {
+          children: zf("thumbnail:heavyCompressionWarning")
+        }), Bf && (0, rf.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Cr
-        }), (0, Kr.jsx)(Vr.n, {
-          disabled: Qr,
+          children: Bf
+        }), (0, rf.jsx)(Lf.q, {
+          disabled: kf,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (hr(!0), !ar.current && Br && Hr && xr) {
-              ar.current = !0, Fr(!0), Ar(null);
+            if (jf(!0), !lf.current && Xf && Mf && ef) {
+              lf.current = !0, Kf(!0), Qf(null);
               try {
-                await gr(Br.base64Jpg, qr, Lr ? or : null)
-              } catch (rr) {
-                Ar(rr.errorMessageForUser ? Sr(rr.errorMessageForUser, rr.errorMessageTranslationParams) : Sr("thumbnail:failedToUploadImage"))
+                await df(Xf.base64Jpg, xf, Tf ? If : null)
+              } catch (ff) {
+                Qf(ff.errorMessageForUser ? zf(ff.errorMessageForUser, ff.errorMessageTranslationParams) : zf("thumbnail:failedToUploadImage"))
               } finally {
-                ar.current = !1, Fr(!1)
+                lf.current = !1, Kf(!1)
               }
-            } else xr || Rr()
+            } else ef || af()
           },
-          children: Sr(Qr ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: zf(kf ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const Jr = 2e3;
+    const Zf = 2e3;
 
-    function qr(rr) {
+    function xf(ff) {
       let {
-        schematicId: Wr,
-        ownedThumbnailCount: or,
-        onClose: xr,
-        onThumbnailReady: Vr
-      } = rr;
+        schematicId: tf,
+        ownedThumbnailCount: If,
+        onClose: ef,
+        onThumbnailReady: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, dr.v)(), {
-        userContext: gr
-      } = (0, wr.d)(), [Sr, Br] = (0, mr.useState)(!1), [Nr, Ur] = (0, mr.useState)(!1), [zr, Dr] = (0, mr.useState)(!1), pr = (0, mr.useRef)(), {
-        loading: Lr,
-        eligibility: lr
-      } = (0, cr.d)(), Qr = (0, cr.h)();
-      (0, mr.useEffect)((() => () => {
-        clearTimeout(pr.current)
+        t: nf
+      } = (0, Ef.B)(), {
+        userContext: df
+      } = (0, Af.c)(), [zf, Xf] = (0, bf.useState)(!1), [of, Cf] = (0, bf.useState)(!1), [wf, Uf] = (0, bf.useState)(!1), Jf = (0, bf.useRef)(), {
+        loading: Tf,
+        eligibility: Of
+      } = (0, Rf.b)(), kf = (0, Rf.c)();
+      (0, bf.useEffect)((() => () => {
+        clearTimeout(Jf.current)
       }), []);
-      const Fr = [];
-      gr.isLoggedIn() || Fr.push(Zr("thumbnail:mustBeLoggedInToUpload")), or >= nr.I && Fr.push(Zr("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: nr.I
+      const Kf = [];
+      df.isLoggedIn() || Kf.push(nf("thumbnail:mustBeLoggedInToUpload")), If >= Df.I && Kf.push(nf("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: Df.I
       }));
-      const ar = null === lr || void 0 === lr ? void 0 : lr.thumbnailUploadWait;
-      if (ar && Fr.push(Qr("accountAge" === ar.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", ar.until)), !Sr && Fr.length > 0) return (0, Kr.jsxs)("div", {
+      const lf = null === Of || void 0 === Of ? void 0 : Of.thumbnailUploadWait;
+      if (lf && Kf.push(kf("accountAge" === lf.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", lf.until)), !zf && Kf.length > 0) return (0, rf.jsxs)("div", {
         className: "ThumbnailUploaderInner",
-        children: [(0, Kr.jsx)("h1", {
+        children: [(0, rf.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Zr("thumbnail:cannotUploadThumbnail")
-        }), Fr.map((rr => (0, Kr.jsxs)("div", {
+          children: nf("thumbnail:cannotUploadThumbnail")
+        }), Kf.map((ff => (0, rf.jsxs)("div", {
           className: "CannotUploadThumbnailItem",
-          children: [(0, Kr.jsx)(Xr.e, {
+          children: [(0, rf.jsx)(sf.b, {
             name: "triangle-exclamation"
-          }), (0, Kr.jsx)("span", {
-            children: rr
+          }), (0, rf.jsx)("span", {
+            children: ff
           })]
-        }, rr)))]
+        }, ff)))]
       });
-      if (Lr) return (0, Kr.jsx)("div", {
+      if (Tf) return (0, rf.jsx)("div", {
         className: "ThumbnailUploaderInner",
-        children: (0, Kr.jsx)(Rr.d, {})
+        children: (0, rf.jsx)(af.d, {})
       });
-      return (0, Kr.jsxs)("div", {
-        className: Er()("ThumbnailUploaderInner", {
-          ThumbnailUploaderSuccess: Sr
+      return (0, rf.jsxs)("div", {
+        className: uf()("ThumbnailUploaderInner", {
+          ThumbnailUploaderSuccess: zf
         }),
-        children: [Sr && (0, Kr.jsxs)("div", {
+        children: [zf && (0, rf.jsxs)("div", {
           className: "ThumbnailUploadSuccessOverlay",
-          children: [(0, Kr.jsxs)("div", {
+          children: [(0, rf.jsxs)("div", {
             className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-            children: [(0, Kr.jsx)(Xr.e, {
+            children: [(0, rf.jsx)(sf.b, {
               name: "check"
-            }), (0, Kr.jsx)(hr.d, {})]
-          }), (0, Kr.jsx)("div", {
+            }), (0, rf.jsx)(jf.e, {})]
+          }), (0, rf.jsx)("div", {
             className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-            children: Zr("thumbnail:thumbnailUploaded")
+            children: nf("thumbnail:thumbnailUploaded")
           })]
-        }), (0, Kr.jsx)("h1", {
+        }), (0, rf.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Zr("thumbnail:uploadThumbnail")
-        }), (0, Kr.jsxs)("div", {
+          children: nf("thumbnail:uploadThumbnail")
+        }), (0, rf.jsxs)("div", {
           className: "ThumbnailUploaderBody",
-          children: [(0, Kr.jsxs)("div", {
+          children: [(0, rf.jsxs)("div", {
             className: "ThumbnailUploaderLeft",
-            children: [(0, Kr.jsx)("h3", {
+            children: [(0, rf.jsx)("h3", {
               className: "SchematicPopupSubtitle",
-              children: Zr("thumbnail:chooseImage", {
-                maxSizeKb: Gr
+              children: nf("thumbnail:chooseImage", {
+                maxSizeKb: yf
               })
-            }), (0, Kr.jsx)(Mr, {
-              schematicId: Wr,
-              hasReadUploadPolicy: Nr,
+            }), (0, rf.jsx)(Gf, {
+              schematicId: tf,
+              hasReadUploadPolicy: of,
               onPolicyValidationError: () => {
-                Dr(!0)
+                Uf(!0)
               },
-              onThumbnailReady: async (rr, Wr, or) => {
-                await Vr(rr, Wr, or), Br(!0), pr.current = setTimeout(xr, Jr)
+              onThumbnailReady: async (ff, tf, If) => {
+                await Lf(ff, tf, If), Xf(!0), Jf.current = setTimeout(ef, Zf)
               }
             })]
-          }), (0, Kr.jsxs)("div", {
+          }), (0, rf.jsxs)("div", {
             className: "ThumbnailUploadPolicy",
-            children: [(0, Kr.jsx)("h3", {
+            children: [(0, rf.jsx)("h3", {
               className: "ThumbnailUploadPolicyTitle",
-              children: Zr("thumbnail:uploadPolicy")
-            }), (0, Kr.jsx)(br.b, {
+              children: nf("thumbnail:uploadPolicy")
+            }), (0, rf.jsx)(Pf.e, {
               allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
               notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-            }), (0, Kr.jsxs)("label", {
-              className: Er()("ThumbnailUploadCheckbox Policy", {
-                ValidationError: zr && !Nr
+            }), (0, rf.jsxs)("label", {
+              className: uf()("ThumbnailUploadCheckbox Policy", {
+                ValidationError: wf && !of
               }),
-              children: [(0, Kr.jsx)("input", {
+              children: [(0, rf.jsx)("input", {
                 type: "checkbox",
-                checked: Nr,
-                onChange: rr => {
-                  Ur(rr.target.checked)
+                checked: of,
+                onChange: ff => {
+                  Cf(ff.target.checked)
                 }
-              }), Zr("thumbnail:agreeToUploadPolicy")]
-            }), zr && !Nr && (0, Kr.jsx)("div", {
+              }), nf("thumbnail:agreeToUploadPolicy")]
+            }), wf && !of && (0, rf.jsx)("div", {
               className: "ThumbnailPolicyError",
-              children: Zr("thumbnail:policyRequired")
+              children: nf("thumbnail:policyRequired")
             })]
           })]
         })]
       })
     }
 
-    function Hr(rr) {
+    function Mf(ff) {
       let {
-        imageUrl: Wr,
-        thumbnailName: or,
-        onClose: mr
-      } = rr;
+        imageUrl: tf,
+        thumbnailName: If,
+        onClose: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, dr.v)();
-      return (0, Kr.jsxs)("div", {
+        t: ef
+      } = (0, Ef.B)();
+      return (0, rf.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, Kr.jsx)("div", {
+        children: [(0, rf.jsx)("div", {
           className: "ThumbnailDeleteConfirmTitle",
-          children: xr("thumbnail:deleteThumbnail")
-        }), (0, Kr.jsxs)("div", {
+          children: ef("thumbnail:deleteThumbnail")
+        }), (0, rf.jsxs)("div", {
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== Wr && (0, Kr.jsx)("img", {
+          children: [null !== tf && (0, rf.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: Wr,
-            alt: or
-          }), (0, Kr.jsx)("div", {
+            src: tf,
+            alt: If
+          }), (0, rf.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: or
+            children: If
           })]
-        }), (0, Kr.jsx)("div", {
+        }), (0, rf.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: xr("thumbnail:deleteThumbnailConfirmation")
-        }), (0, Kr.jsxs)("div", {
+          children: ef("thumbnail:deleteThumbnailConfirmation")
+        }), (0, rf.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, Kr.jsxs)(Vr.T, {
+          children: [(0, rf.jsxs)(Lf.V, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => mr(!0),
-            children: [(0, Kr.jsx)(Xr.e, {
+            onClick: () => bf(!0),
+            children: [(0, rf.jsx)(sf.b, {
               name: "trash-can"
-            }), " ", xr("general:delete")]
-          }), (0, Kr.jsx)(Vr.g, {
+            }), " ", ef("general:delete")]
+          }), (0, rf.jsx)(Lf.k, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => mr(!1),
-            children: xr("general:cancel")
+            onClick: () => bf(!1),
+            children: ef("general:cancel")
           })]
         })]
       })
     }
-    var ur = or(128);
-    const Tr = ["thumbnail:policyFollowGuidelines"],
-      Yr = {
+    var Wf = If(125);
+    const qf = ["thumbnail:policyFollowGuidelines"],
+      gf = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1027,854 +1027,854 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: Tr,
+          policyRows: qf,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: Tr,
+          policyRows: qf,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: Tr,
+          policyRows: qf,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function sr(rr) {
+    function pf(ff) {
       let {
-        rejectedThumbnails: Wr,
-        isAcknowledging: or,
-        onAcknowledge: mr
-      } = rr;
+        rejectedThumbnails: tf,
+        isAcknowledging: If,
+        onAcknowledge: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, dr.v)();
-      return (0, Kr.jsxs)("div", {
+        t: ef
+      } = (0, Ef.B)();
+      return (0, rf.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, Kr.jsx)("div", {
+        children: [(0, rf.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: xr("thumbnail:rejectedByModerators")
-        }), Wr.map((rr => (0, Kr.jsx)(yr, {
-          rejected: rr
-        }, rr.thumbnail.id))), (0, Kr.jsx)(Vr.n, {
+          children: ef("thumbnail:rejectedByModerators")
+        }), tf.map((ff => (0, rf.jsx)(Ff, {
+          rejected: ff
+        }, ff.thumbnail.id))), (0, rf.jsx)(Lf.q, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: mr,
-          disabled: or,
-          children: or ? (0, Kr.jsx)(Rr.d, {}) : xr("thumbnail:gotIt")
+          onClick: bf,
+          disabled: If,
+          children: If ? (0, rf.jsx)(af.d, {}) : ef("thumbnail:gotIt")
         })]
       })
     }
 
-    function yr(rr) {
-      var Wr;
+    function Ff(ff) {
+      var tf;
       let {
         rejected: {
-          thumbnail: or,
-          rejection: mr
+          thumbnail: If,
+          rejection: bf
         }
-      } = rr;
+      } = ff;
       const {
-        t: xr
-      } = (0, dr.v)(), Vr = null !== (Wr = (0, ur.d)(Yr, mr.policyId)) && void 0 !== Wr ? Wr : Yr["custom-game-bad-thumbnail"], Zr = new Date(mr.at).toLocaleDateString();
-      return (0, Kr.jsxs)("div", {
+        t: ef
+      } = (0, Ef.B)(), Lf = null !== (tf = (0, Wf.c)(gf, bf.policyId)) && void 0 !== tf ? tf : gf["custom-game-bad-thumbnail"], nf = new Date(bf.at).toLocaleDateString();
+      return (0, rf.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, Kr.jsxs)("div", {
+        children: [(0, rf.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== or.preview && (0, Kr.jsx)("img", {
-            src: or.preview,
-            alt: or.name
-          }), null === or.preview && (0, Kr.jsx)(Xr.e, {
+          children: [null !== If.preview && (0, rf.jsx)("img", {
+            src: If.preview,
+            alt: If.name
+          }), null === If.preview && (0, rf.jsx)(sf.b, {
             name: "image-slash"
           })]
-        }), (0, Kr.jsxs)("div", {
+        }), (0, rf.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, Kr.jsx)("div", {
+          children: [(0, rf.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: or.name
-          }), (0, Kr.jsx)("div", {
-            children: null !== mr.gameName ? xr("thumbnail:rejectedGameAndDate", {
-              game: mr.gameName,
-              date: Zr
-            }) : Zr
-          }), null !== mr.reason && (0, Kr.jsx)("div", {
-            children: xr("creatorModeration:moderatorNote", {
-              reason: mr.reason
+            children: If.name
+          }), (0, rf.jsx)("div", {
+            children: null !== bf.gameName ? ef("thumbnail:rejectedGameAndDate", {
+              game: bf.gameName,
+              date: nf
+            }) : nf
+          }), null !== bf.reason && (0, rf.jsx)("div", {
+            children: ef("creatorModeration:moderatorNote", {
+              reason: bf.reason
             })
-          }), Vr.policyRows.length > 0 && (0, Kr.jsx)("ul", {
+          }), Lf.policyRows.length > 0 && (0, rf.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: Vr.policyRows.map((rr => (0, Kr.jsxs)("li", {
-              children: [(0, Kr.jsx)(Xr.e, {
+            children: Lf.policyRows.map((ff => (0, rf.jsxs)("li", {
+              children: [(0, rf.jsx)(sf.b, {
                 name: "x"
-              }), (0, Kr.jsx)("span", {
-                children: xr(rr)
+              }), (0, rf.jsx)("span", {
+                children: ef(ff)
               })]
-            }, rr)))
-          }), (0, Kr.jsxs)("div", {
-            children: [null !== Vr.example && null === mr.reason && `${xr(Vr.example)} `, xr(Vr.fix)]
+            }, ff)))
+          }), (0, rf.jsxs)("div", {
+            children: [null !== Lf.example && null === bf.reason && `${ef(Lf.example)} `, ef(Lf.fix)]
           })]
         })]
       })
     }
-    var ir = or(1343);
+    var Hf = If(1387);
 
-    function Pr(rr) {
-      return null !== rr.preview ? rr.preview : rr.approved ? `${ir.clientSideServerUrls.s3Url}/${(0,Cr.g)(rr.id)}` : null
+    function ft(ff) {
+      return null !== ff.preview ? ff.preview : ff.approved ? `${Hf.clientSideServerUrls.s3Url}/${(0,Bf.g)(ff.id)}` : null
     }
 
-    function jr(rr) {
-      return null !== rr.pendingKey ? {
-        pendingKey: rr.pendingKey
+    function tt(ff) {
+      return null !== ff.pendingKey ? {
+        pendingKey: ff.pendingKey
       } : {
-        thumbnailId: rr.id
+        thumbnailId: ff.id
       }
     }
 
-    function rW(rr) {
-      var Wr, or;
+    function It(ff) {
+      var tf, If;
       let {
-        schematicData: Zr,
-        updateSchematicData: gr,
-        publishFormEnabled: nr,
-        onClose: Sr
-      } = rr;
+        schematicData: nf,
+        updateSchematicData: df,
+        publishFormEnabled: Df,
+        onClose: zf
+      } = ff;
       const {
-        t: Br
-      } = (0, dr.v)(), {
-        userContext: Nr,
-        isUserContextUpdating: Ur
-      } = (0, wr.d)(), zr = (0, fr.d)(), [Dr, pr] = (0, mr.useState)([]), [Lr, lr] = (0, mr.useState)([]), [Qr, Fr] = (0, mr.useState)(!0), [ar, Cr] = (0, mr.useState)(!1), [kr, hr] = (0, mr.useState)(null !== (Wr = Zr.customThumbnailId) && void 0 !== Wr ? Wr : null), [cr, br] = (0, mr.useState)(null), Gr = (0, mr.useRef)(null !== (or = Zr.customThumbnailId) && void 0 !== or ? or : null), tr = (0, mr.useRef)(0), er = (0, mr.useRef)(null), Ir = (0, mr.useRef)(null), vr = (0, mr.useRef)(null), Mr = (0, mr.useRef)(!1);
+        t: Xf
+      } = (0, Ef.B)(), {
+        userContext: of,
+        isUserContextUpdating: Cf
+      } = (0, Af.c)(), wf = (0, Yf.b)(), [Uf, Jf] = (0, bf.useState)([]), [Tf, Of] = (0, bf.useState)([]), [kf, Kf] = (0, bf.useState)(!0), [lf, Bf] = (0, bf.useState)(!1), [Vf, jf] = (0, bf.useState)(null !== (tf = nf.customThumbnailId) && void 0 !== tf ? tf : null), [Rf, Pf] = (0, bf.useState)(null), yf = (0, bf.useRef)(null !== (If = nf.customThumbnailId) && void 0 !== If ? If : null), mf = (0, bf.useRef)(0), hf = (0, bf.useRef)(null), vf = (0, bf.useRef)(null), Nf = (0, bf.useRef)(null), Gf = (0, bf.useRef)(!1);
 
-      function Jr(rr, Wr) {
-        vr.current && (clearTimeout(vr.current), vr.current = null), br(rr), null !== rr && Wr && (vr.current = setTimeout((() => {
-          br(null), vr.current = null
+      function Zf(ff, tf) {
+        Nf.current && (clearTimeout(Nf.current), Nf.current = null), Pf(ff), null !== ff && tf && (Nf.current = setTimeout((() => {
+          Pf(null), Nf.current = null
         }), 5e3))
-      }(0, mr.useEffect)((() => () => {
-        clearTimeout(Ir.current), clearTimeout(vr.current)
+      }(0, bf.useEffect)((() => () => {
+        clearTimeout(vf.current), clearTimeout(Nf.current)
       }), []);
-      const ur = (0, mr.useCallback)((() => {
-        Fr(!0), Ar.e.getOwnedThumbnails(Nr).then((rr => {
-          const Wr = [],
-            or = [];
-          for (const mr of rr.thumbnails) mr.rejection ? Wr.push({
-            thumbnail: mr,
-            rejection: mr.rejection
-          }) : or.push(mr);
-          Wr.sort(((rr, Wr) => Wr.rejection.at - rr.rejection.at)), or.sort(((rr, Wr) => {
-            const or = rr.approved ? 1 : 0,
-              mr = (Wr.approved ? 1 : 0) - or;
-            return 0 !== mr ? mr : Wr.lastUpdatedAt - rr.lastUpdatedAt
-          })), lr(Wr), pr(or)
-        })).catch((rr => {
-          console.error("Failed to fetch thumbnails:", rr)
+      const Wf = (0, bf.useCallback)((() => {
+        Kf(!0), Qf.d.getOwnedThumbnails(of).then((ff => {
+          const tf = [],
+            If = [];
+          for (const bf of ff.thumbnails) bf.rejection ? tf.push({
+            thumbnail: bf,
+            rejection: bf.rejection
+          }) : If.push(bf);
+          tf.sort(((ff, tf) => tf.rejection.at - ff.rejection.at)), If.sort(((ff, tf) => {
+            const If = ff.approved ? 1 : 0,
+              bf = (tf.approved ? 1 : 0) - If;
+            return 0 !== bf ? bf : tf.lastUpdatedAt - ff.lastUpdatedAt
+          })), Of(tf), Jf(If)
+        })).catch((ff => {
+          console.error("Failed to fetch thumbnails:", ff)
         })).finally((() => {
-          Fr(!1)
+          Kf(!1)
         }))
-      }), [Nr]);
-      async function Tr(rr, Wr, or) {
-        return Ar.e.uploadSchematicThumbnail(Nr, rr, Wr, or).then((() => {
-          Jr({
-            text: Br("thumbnail:uploadedAwaitingModeration"),
+      }), [of]);
+      async function qf(ff, tf, If) {
+        return Qf.d.uploadSchematicThumbnail(of, ff, tf, If).then((() => {
+          Zf({
+            text: Xf("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), ur()
+          }, !0), Wf()
         }))
       }
 
-      function Yr() {
-        tr.current = Date.now(), Ir.current = null;
-        const rr = er.current;
-        er.current = null, Jr({
-          text: Br("thumbnail:settingThumbnail"),
+      function gf() {
+        mf.current = Date.now(), vf.current = null;
+        const ff = hf.current;
+        hf.current = null, Zf({
+          text: Xf("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Ar.e.setSchematicThumbnail(Nr, Zr.schematicId, rr).then((() => {
-          zr.current && (Jr({
-            text: Br("thumbnail:thumbnailUpdated"),
+        }, !1), Qf.d.setSchematicThumbnail(of, nf.schematicId, ff).then((() => {
+          wf.current && (Zf({
+            text: Xf("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), Gr.current = rr, gr("customThumbnailId", rr), gr("customThumbnailBlurhash", void 0), gr("customThumbnailVariants", void 0))
-        })).catch((rr => {
-          zr.current && (Jr({
-            text: rr.errorMessageForUser ? Br(rr.errorMessageForUser, rr.errorMessageTranslationParams) : Br("thumbnail:failedToSetThumbnail"),
+          }, !0), yf.current = ff, df("customThumbnailId", ff), df("customThumbnailBlurhash", void 0), df("customThumbnailVariants", void 0))
+        })).catch((ff => {
+          wf.current && (Zf({
+            text: ff.errorMessageForUser ? Xf(ff.errorMessageForUser, ff.errorMessageTranslationParams) : Xf("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), hr(Gr.current))
+          }, !0), jf(yf.current))
         }))
       }
 
-      function yr(rr) {
-        hr(rr), er.current = rr;
-        const Wr = Date.now() - tr.current;
-        Wr >= 1e3 ? Yr() : (Jr({
-          text: Br("thumbnail:settingThumbnail"),
+      function Ff(ff) {
+        jf(ff), hf.current = ff;
+        const tf = Date.now() - mf.current;
+        tf >= 1e3 ? gf() : (Zf({
+          text: Xf("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Ir.current || (Ir.current = setTimeout((() => {
-          Yr()
-        }), 1e3 - Wr)))
+        }, !1), vf.current || (vf.current = setTimeout((() => {
+          gf()
+        }), 1e3 - tf)))
       }
-      return (0, mr.useEffect)((() => {
-        !1 === Ur && ur()
-      }), [Ur, ur]), (0, Kr.jsxs)("div", {
+      return (0, bf.useEffect)((() => {
+        !1 === Cf && Wf()
+      }), [Cf, Wf]), (0, rf.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, Kr.jsxs)("div", {
+        children: [(0, rf.jsxs)("div", {
           className: "SectionTitle",
-          children: [Br("thumbnail:gameThumbnail"), cr && (0, Kr.jsx)("span", {
-            className: Er()("ThumbnailActionMsg", `ThumbnailActionMsg--${cr.type}`),
-            children: cr.text
+          children: [Xf("thumbnail:gameThumbnail"), Rf && (0, rf.jsx)("span", {
+            className: uf()("ThumbnailActionMsg", `ThumbnailActionMsg--${Rf.type}`),
+            children: Rf.text
           })]
-        }), (0, Kr.jsxs)("div", {
+        }), (0, rf.jsxs)("div", {
           className: "SectionBody",
-          children: [Lr.length > 0 && (0, Kr.jsx)(sr, {
-            rejectedThumbnails: Lr,
-            isAcknowledging: ar,
+          children: [Tf.length > 0 && (0, rf.jsx)(pf, {
+            rejectedThumbnails: Tf,
+            isAcknowledging: lf,
             onAcknowledge: async function() {
-              Cr(!0);
-              const rr = await Promise.allSettled(Lr.map((rr => {
+              Bf(!0);
+              const ff = await Promise.allSettled(Tf.map((ff => {
                 let {
-                  thumbnail: Wr
-                } = rr;
-                return Ar.e.deleteSchematicThumbnail(Nr, jr(Wr))
+                  thumbnail: tf
+                } = ff;
+                return Qf.d.deleteSchematicThumbnail(of, tt(tf))
               })));
-              if (!zr.current) return;
-              Cr(!1);
-              const Wr = rr.filter((rr => "rejected" === rr.status));
-              Wr.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", Wr), Jr({
-                text: Br("thumbnail:failedToHideRejections"),
+              if (!wf.current) return;
+              Bf(!1);
+              const tf = ff.filter((ff => "rejected" === ff.status));
+              tf.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", tf), Zf({
+                text: Xf("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), ur()
+              }, !0)), Wf()
             }
-          }), (0, Kr.jsxs)("div", {
+          }), (0, rf.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, Kr.jsxs)("div", {
-              className: Er()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === kr
+            children: [(0, rf.jsxs)("div", {
+              className: uf()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === Vf
               }),
-              onClick: () => yr(null),
-              children: [(0, Kr.jsx)(Or.e, {
+              onClick: () => Ff(null),
+              children: [(0, rf.jsx)(Sf.e, {
                 game: {
-                  schematicId: Zr.schematicId,
-                  imageBlurhash: Zr.imageBlurhash
+                  schematicId: nf.schematicId,
+                  imageBlurhash: nf.imageBlurhash
                 }
-              }), (0, Kr.jsx)("div", {
+              }), (0, rf.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: Br("general:default")
+                children: Xf("general:default")
               })]
-            }), Qr && (0, Kr.jsx)(Rr.d, {}), Dr.map((rr => {
-              var Wr;
-              const or = Pr(rr);
-              return (0, Kr.jsxs)("div", {
-                className: Er()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: rr.approved && kr === rr.id,
-                  ThumbnailGridItemPending: !rr.approved
+            }), kf && (0, rf.jsx)(af.d, {}), Uf.map((ff => {
+              var tf;
+              const If = ft(ff);
+              return (0, rf.jsxs)("div", {
+                className: uf()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: ff.approved && Vf === ff.id,
+                  ThumbnailGridItemPending: !ff.approved
                 }),
                 onClick: () => {
-                  rr.approved && yr(rr.id)
+                  ff.approved && Ff(ff.id)
                 },
-                children: [null !== or && (0, Kr.jsx)("img", {
-                  src: or,
-                  alt: rr.name
-                }), (0, Kr.jsx)(Vr.T, {
+                children: [null !== If && (0, rf.jsx)("img", {
+                  src: If,
+                  alt: ff.name
+                }), (0, rf.jsx)(Lf.V, {
                   className: "ThumbnailDeleteButton",
-                  onClick: Wr => async function(rr, Wr) {
-                    rr.stopPropagation();
-                    const or = await xr.NotificationProvider.showCustomPopup({
-                        body: rr => (0, Kr.jsx)(Hr, {
-                          imageUrl: Pr(Wr),
-                          thumbnailName: Wr.name,
-                          onClose: Wr => {
-                            Wr && (Mr.current = !0), rr()
+                  onClick: tf => async function(ff, tf) {
+                    ff.stopPropagation();
+                    const If = await ef.NotificationProvider.showCustomPopup({
+                        body: ff => (0, rf.jsx)(Mf, {
+                          imageUrl: ft(tf),
+                          thumbnailName: tf.name,
+                          onClose: tf => {
+                            tf && (Gf.current = !0), ff()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: Sr
+                        onClose: zf
                       }).getResult(),
-                      mr = Mr.current;
-                    Mr.current = !1, mr && !0 === or && (zr.current && Jr({
-                      text: Br("thumbnail:deletingThumbnail"),
+                      bf = Gf.current;
+                    Gf.current = !1, bf && !0 === If && (wf.current && Zf({
+                      text: Xf("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), Ar.e.deleteSchematicThumbnail(Nr, jr(Wr)).then((() => {
-                      zr.current && (Jr({
-                        text: Br("thumbnail:thumbnailDeleted"),
+                    }, !1), Qf.d.deleteSchematicThumbnail(of, tt(tf)).then((() => {
+                      wf.current && (Zf({
+                        text: Xf("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== Wr.id && Gr.current === Wr.id && yr(null), ur())
-                    })).catch((rr => {
-                      zr.current && Jr({
-                        text: rr.errorMessageForUser ? Br(rr.errorMessageForUser, rr.errorMessageTranslationParams) : Br("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== tf.id && yf.current === tf.id && Ff(null), Wf())
+                    })).catch((ff => {
+                      wf.current && Zf({
+                        text: ff.errorMessageForUser ? Xf(ff.errorMessageForUser, ff.errorMessageTranslationParams) : Xf("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(Wr, rr),
-                  children: (0, Kr.jsx)(Xr.e, {
+                  }(tf, ff),
+                  children: (0, rf.jsx)(sf.b, {
                     name: "trash-can"
                   })
-                }), rr.approved && (0, Kr.jsx)("div", {
+                }), ff.approved && (0, rf.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: rr.name
-                }), !rr.approved && (0, Kr.jsx)("div", {
+                  children: ff.name
+                }), !ff.approved && (0, rf.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, Kr.jsx)(Xr.e, {
+                  children: (0, rf.jsx)(sf.b, {
                     name: "hourglass-clock"
                   })
-                }), !rr.approved && (0, Kr.jsxs)("div", {
+                }), !ff.approved && (0, rf.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [rr.name, (0, Kr.jsx)("br", {}), Br("thumbnail:pendingApproval")]
+                  children: [ff.name, (0, rf.jsx)("br", {}), Xf("thumbnail:pendingApproval")]
                 })]
-              }, null !== (Wr = rr.id) && void 0 !== Wr ? Wr : rr.pendingKey)
-            })), (0, Kr.jsxs)("div", {
-              className: Er()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !nr
+              }, null !== (tf = ff.id) && void 0 !== tf ? tf : ff.pendingKey)
+            })), (0, rf.jsxs)("div", {
+              className: uf()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !Df
               }),
               onClick: () => {
-                nr && function(rr) {
+                Df && function(ff) {
                   let {
-                    schematicId: Wr,
-                    ownedThumbnailCount: or,
-                    onThumbnailReady: mr,
-                    onClose: Vr
-                  } = rr;
-                  xr.NotificationProvider.showCustomPopup({
-                    body: rr => (0, Kr.jsx)(qr, {
-                      schematicId: Wr,
-                      ownedThumbnailCount: or,
-                      onClose: rr,
-                      onThumbnailReady: mr
+                    schematicId: tf,
+                    ownedThumbnailCount: If,
+                    onThumbnailReady: bf,
+                    onClose: Lf
+                  } = ff;
+                  ef.NotificationProvider.showCustomPopup({
+                    body: ff => (0, rf.jsx)(xf, {
+                      schematicId: tf,
+                      ownedThumbnailCount: If,
+                      onClose: ff,
+                      onThumbnailReady: bf
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: Vr,
+                    onClose: Lf,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: Zr.schematicId,
-                  ownedThumbnailCount: Dr.length,
-                  onThumbnailReady: Tr,
-                  onClose: Sr
+                  schematicId: nf.schematicId,
+                  ownedThumbnailCount: Uf.length,
+                  onThumbnailReady: qf,
+                  onClose: zf
                 })
               },
-              children: [(0, Kr.jsx)(Xr.e, {
+              children: [(0, rf.jsx)(sf.b, {
                 name: "plus"
-              }), (0, Kr.jsx)("div", {
+              }), (0, rf.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: Br("thumbnail:uploadThumbnail")
+                children: Xf("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var WW = or(2670),
-      oW = or(7195),
-      mW = or(7198),
-      xW = or(7204);
+    var bt = If(2759),
+      et = If(7162),
+      Lt = If(7167),
+      nt = If(7175);
 
-    function VW(rr) {
+    function Et(ff) {
       let {
-        schematicData: Wr,
-        setTexturePack: or,
-        initializeTexturePack: xr,
-        publishFormEnabled: Vr
-      } = rr;
+        schematicData: tf,
+        setTexturePack: If,
+        initializeTexturePack: ef,
+        publishFormEnabled: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, dr.v)(), [Rr, gr] = (0, mr.useState)(null), [Xr, nr] = (0, mr.useState)(null), [Sr, Br] = (0, mr.useState)(!1), Nr = (0, fr.d)(), Ur = Vr && !Sr, zr = Wr.customTexturePackKey;
+        t: nf
+      } = (0, Ef.B)(), [af, df] = (0, bf.useState)(null), [sf, Df] = (0, bf.useState)(null), [zf, Xf] = (0, bf.useState)(!1), of = (0, Yf.b)(), Cf = Lf && !zf, wf = tf.customTexturePackKey;
 
-      function Dr(rr) {
-        var Wr;
-        gr(rr.metaData.id), nr(null !== (Wr = rr.metaData.fromFolderName) && void 0 !== Wr ? Wr : null), (rr.metaData.id !== WW.p.CUSTOM || rr.metaData.fromFolderName) && or(rr)
+      function Uf(ff) {
+        var tf;
+        df(ff.metaData.id), Df(null !== (tf = ff.metaData.fromFolderName) && void 0 !== tf ? tf : null), (ff.metaData.id !== bt.m.CUSTOM || ff.metaData.fromFolderName) && If(ff)
       }
-      return (0, mr.useEffect)((() => {
-        zr && (Br(!0), (0, oW.c)(zr).then((rr => {
-          var Wr;
-          Nr.current && (rr ? (gr(rr.metaData.id), nr(null !== (Wr = rr.metaData.fromFolderName) && void 0 !== Wr ? Wr : null), xr(rr)) : console.error(`No texture pack at ${zr}`))
-        })).catch((rr => {
-          console.error("Error fetching texture pack: ", rr)
+      return (0, bf.useEffect)((() => {
+        wf && (Xf(!0), (0, et.d)(wf).then((ff => {
+          var tf;
+          of.current && (ff ? (df(ff.metaData.id), Df(null !== (tf = ff.metaData.fromFolderName) && void 0 !== tf ? tf : null), ef(ff)) : console.error(`No texture pack at ${wf}`))
+        })).catch((ff => {
+          console.error("Error fetching texture pack: ", ff)
         })).finally((() => {
-          Br(!1)
+          Xf(!1)
         })))
-      }), [zr, xr, Nr]), (0, Kr.jsxs)("div", {
+      }), [wf, ef, of]), (0, rf.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, Kr.jsx)("div", {
+        children: [(0, rf.jsx)("div", {
           className: "SectionTitle",
-          children: Zr("customTexturePack:customTexturePack")
-        }), (0, Kr.jsxs)("div", {
+          children: nf("customTexturePack:customTexturePack")
+        }), (0, rf.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, Kr.jsx)("div", {
-            className: Er()("TexturePack", {
-              Selected: null === Rr && !Sr,
-              Disabled: !Ur
+          children: [(0, rf.jsx)("div", {
+            className: uf()("TexturePack", {
+              Selected: null === af && !zf,
+              Disabled: !Cf
             }),
             onClick: () => {
-              Ur && (gr(null), or(null), nr(null))
+              Cf && (df(null), If(null), Df(null))
             },
-            children: (0, Kr.jsx)("div", {
+            children: (0, rf.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(WW.p).map((rr => (0, Kr.jsx)(mW.d, {
-            id: rr,
-            isSelected: rr === Rr,
-            setSelected: Dr,
-            disabled: !Ur
-          }, rr)))]
-        }), Rr === WW.p.CUSTOM && (0, Kr.jsx)(xW.b, {
-          folderName: Xr,
-          onTexturePackUpdated: Dr,
-          disabled: !Ur,
+          }), Object.values(bt.m).map((ff => (0, rf.jsx)(Lt.f, {
+            id: ff,
+            isSelected: ff === af,
+            setSelected: Uf,
+            disabled: !Cf
+          }, ff)))]
+        }), af === bt.m.CUSTOM && (0, rf.jsx)(nt.b, {
+          folderName: sf,
+          onTexturePackUpdated: Uf,
+          disabled: !Cf,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var ZW = or(7237);
+    var dt = If(7197);
 
-    function dW(rr) {
-      var Wr;
+    function ct(ff) {
+      var tf;
       let {
-        gameCategory: or,
-        setGameCategory: mr,
-        disabled: xr
-      } = rr;
-      const Zr = null !== (Wr = (0, Br.$)(or)) && void 0 !== Wr ? Wr : "other";
-      return (0, Kr.jsxs)("div", {
+        gameCategory: If,
+        setGameCategory: bf,
+        disabled: ef
+      } = ff;
+      const nf = null !== (tf = (0, Xf.rb)(If)) && void 0 !== tf ? tf : "other";
+      return (0, rf.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, Kr.jsx)(zr.h, {
+        children: [(0, rf.jsx)(wf.e, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: xr,
-          children: (0, Kr.jsx)(Dr.e, {
-            options: Br.T.map((rr => ({
-              value: rr,
-              label: Br.S[rr]
+          disabled: ef,
+          children: (0, rf.jsx)(Uf.d, {
+            options: Xf.jb.map((ff => ({
+              value: ff,
+              label: Xf.gb[ff]
             }))),
-            value: Zr,
-            onChange: rr => {
-              rr.value !== Zr && mr(Br.N[rr.value][0])
+            value: nf,
+            onChange: ff => {
+              ff.value !== nf && bf(Xf.cb[ff.value][0])
             }
           })
-        }), (0, Kr.jsx)(zr.h, {
+        }), (0, rf.jsx)(wf.e, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: xr,
-          children: (0, Kr.jsx)("div", {
+          disabled: ef,
+          children: (0, rf.jsx)("div", {
             className: "GameCategoryOptions",
-            children: Br.N[Zr].map((rr => (0, Kr.jsx)(Vr.cb, {
-              active: rr === or,
+            children: Xf.cb[nf].map((ff => (0, rf.jsx)(Lf.db, {
+              active: ff === If,
               onClick: () => {
-                mr(rr)
+                bf(ff)
               },
-              children: (0, Br.Z)(rr)
-            }, rr)))
+              children: (0, Xf.pb)(ff)
+            }, ff)))
           })
         })]
       })
     }
-    var RW = or(7155);
+    var st = If(7111);
 
-    function gW(rr) {
+    function Dt(ff) {
       let {
-        editor: Wr,
-        onClose: or
-      } = rr;
+        editor: tf,
+        onClose: If
+      } = ff;
       const {
-        t: mr
-      } = (0, dr.v)(), {
-        schematicData: xr,
-        updateSchematicData: Vr,
-        publishFormEnabled: Rr,
-        formEnabled: gr
-      } = Wr;
-      return (0, Kr.jsxs)(Kr.Fragment, {
-        children: [(0, Kr.jsxs)(Lr, {
+        t: bf
+      } = (0, Ef.B)(), {
+        schematicData: ef,
+        updateSchematicData: Lf,
+        publishFormEnabled: af,
+        formEnabled: df
+      } = tf;
+      return (0, rf.jsxs)(rf.Fragment, {
+        children: [(0, rf.jsxs)(Tf, {
           icon: "pen-to-square",
-          title: mr("worldBuilder:basicsSection"),
-          disabled: !gr,
-          children: [(0, Kr.jsx)(lr, {
-            label: mr("general:name"),
-            caption: mr("worldBuilder:schematicNameTagsHint"),
-            children: (0, Kr.jsx)(Zr.e, {
+          title: bf("worldBuilder:basicsSection"),
+          disabled: !df,
+          children: [(0, rf.jsx)(Of, {
+            label: bf("general:name"),
+            caption: bf("worldBuilder:schematicNameTagsHint"),
+            children: (0, rf.jsx)(nf.d, {
               className: "SchematicPageName",
-              defaultValue: xr.name,
-              onValueChange: rr => Vr("name", rr),
-              placeholderText: mr("worldBuilder:schematicNamePlaceholder"),
-              maxLength: nr.ab
+              defaultValue: ef.name,
+              onValueChange: ff => Lf("name", ff),
+              placeholderText: bf("worldBuilder:schematicNamePlaceholder"),
+              maxLength: Df.$
             })
-          }), (0, Kr.jsx)(lr, {
-            label: mr("general:description"),
-            children: (0, Kr.jsx)(Zr.e, {
+          }), (0, rf.jsx)(Of, {
+            label: bf("general:description"),
+            children: (0, rf.jsx)(nf.d, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: xr.description,
-              onValueChange: rr => Vr("description", rr),
-              placeholderText: mr("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: nr.Z
+              defaultValue: ef.description,
+              onValueChange: ff => Lf("description", ff),
+              placeholderText: bf("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: Df.Z
             })
-          }), (0, Kr.jsx)(dW, {
-            gameCategory: xr.gameCategory,
-            setGameCategory: rr => Vr("gameCategory", rr),
-            disabled: !Rr
-          }), !0 === xr.gamePublished && (0, Kr.jsx)(rW, {
-            schematicData: xr,
-            updateSchematicData: Vr,
-            publishFormEnabled: Rr,
+          }), (0, rf.jsx)(ct, {
+            gameCategory: ef.gameCategory,
+            setGameCategory: ff => Lf("gameCategory", ff),
+            disabled: !af
+          }), !0 === ef.gamePublished && (0, rf.jsx)(It, {
+            schematicData: ef,
+            updateSchematicData: Lf,
+            publishFormEnabled: af,
             onClose: function() {
-              null === or || void 0 === or || or()
+              null === If || void 0 === If || If()
             }
-          }), (0, Kr.jsx)(RW.d, {})]
-        }), (0, Kr.jsx)(Fr, {
-          schematicData: xr,
-          updateSchematicData: Vr,
-          publishFormEnabled: Rr,
-          formEnabled: gr
-        }), !0 === xr.gamePublished && (0, Kr.jsx)(Lr, {
+          }), (0, rf.jsx)(st.e, {})]
+        }), (0, rf.jsx)(Kf, {
+          schematicData: ef,
+          updateSchematicData: Lf,
+          publishFormEnabled: af,
+          formEnabled: df
+        }), !0 === ef.gamePublished && (0, rf.jsx)(Tf, {
           icon: "palette",
-          title: mr("worldBuilder:texturePackSection"),
-          disabled: !gr,
-          children: (0, Kr.jsx)(VW, {
-            schematicData: xr,
-            setTexturePack: Wr.setTexturePack,
-            initializeTexturePack: Wr.initializeTexturePack,
-            publishFormEnabled: Rr
+          title: bf("worldBuilder:texturePackSection"),
+          disabled: !df,
+          children: (0, rf.jsx)(Et, {
+            schematicData: ef,
+            setTexturePack: tf.setTexturePack,
+            initializeTexturePack: tf.initializeTexturePack,
+            publishFormEnabled: af
           })
         })]
       })
     }
 
-    function XW(rr) {
+    function zt(ff) {
       let {
-        editor: Wr
-      } = rr;
+        editor: tf
+      } = ff;
       const {
-        t: or
-      } = (0, dr.v)(), {
-        schematicData: mr,
-        formEnabled: xr,
-        hasUnsavedChanges: Zr,
-        publishSuspendedUntil: nr
-      } = Wr, Sr = (0, cr.l)(), Er = !0 === mr.gamePublished ? nr : null, Br = xr && Zr && null === Er;
-      return (0, Kr.jsxs)("footer", {
+        t: If
+      } = (0, Ef.B)(), {
+        schematicData: bf,
+        formEnabled: ef,
+        hasUnsavedChanges: nf,
+        publishSuspendedUntil: Df
+      } = tf, zf = (0, Rf.d)(), uf = !0 === bf.gamePublished ? Df : null, Xf = ef && nf && null === uf;
+      return (0, rf.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== Er && (0, Kr.jsx)("div", {
+        children: [null !== uf && (0, rf.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: Sr(Er)
-        }), xr && Zr && null === Er && (0, Kr.jsxs)("div", {
+          children: zf(uf)
+        }), ef && nf && null === uf && (0, rf.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, Kr.jsx)("span", {
+          children: [(0, rf.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), or("worldBuilder:unsavedChanges")]
-        }), (0, Kr.jsx)(gr.e, {
-          tooltipInner: (0, Kr.jsx)("div", {
+          }), If("worldBuilder:unsavedChanges")]
+        }), (0, rf.jsx)(df.c, {
+          tooltipInner: (0, rf.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: or(xr && !Zr ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: If(ef && !nf ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, Kr.jsxs)(Vr.e, {
+          children: (0, rf.jsxs)(Lf.i, {
             className: "SaveChangesButton",
-            onClick: () => Wr.saveSchematic(mr.gamePublished),
-            disabled: !Br,
-            children: [(0, Kr.jsxs)("span", {
-              className: xr ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, Kr.jsx)(Xr.e, {
+            onClick: () => tf.saveSchematic(bf.gamePublished),
+            disabled: !Xf,
+            children: [(0, rf.jsxs)("span", {
+              className: ef ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, rf.jsx)(sf.b, {
                 name: "wrench"
-              }), " ", or("worldBuilder:saveChanges")]
-            }), !xr && (0, Kr.jsx)(Rr.d, {})]
+              }), " ", If("worldBuilder:saveChanges")]
+            }), !ef && (0, rf.jsx)(af.d, {})]
           })
         })]
       })
     }
 
-    function nW(rr) {
+    function ut(ff) {
       let {
-        schematic: Wr,
-        onSchematicUpdate: or,
-        onClose: xr,
-        inSourceWorld: Zr,
-        presetGameCategory: Rr
-      } = rr;
+        schematic: tf,
+        onSchematicUpdate: If,
+        onClose: ef,
+        inSourceWorld: nf,
+        presetGameCategory: af
+      } = ff;
       const {
-        t: gr
-      } = (0, dr.v)();
+        t: df
+      } = (0, Ef.B)();
 
-      function Xr() {
-        null === xr || void 0 === xr || xr()
+      function sf() {
+        null === ef || void 0 === ef || ef()
       }
-      const nr = (0, ZW.b)(Wr, {
-        onNavigateAway: Xr,
-        inSourceWorld: Zr,
-        presetGameCategory: Rr
+      const Df = (0, dt.c)(tf, {
+        onNavigateAway: sf,
+        inSourceWorld: nf,
+        presetGameCategory: af
       });
-      return (0, mr.useEffect)((() => {
-        null === or || void 0 === or || or(nr.schematicData)
-      }), [nr.schematicData, or]), (0, Kr.jsxs)("div", {
+      return (0, bf.useEffect)((() => {
+        null === If || void 0 === If || If(Df.schematicData)
+      }), [Df.schematicData, If]), (0, rf.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, Kr.jsxs)("div", {
+        children: [(0, rf.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, Kr.jsx)(Vr.b, {
-            onClick: Xr,
-            children: gr("worldBuilder:back")
-          }), (0, Kr.jsx)(Lr, {
+          children: [(0, rf.jsx)(Lf.e, {
+            onClick: sf,
+            children: df("worldBuilder:back")
+          }), (0, rf.jsx)(Tf, {
             icon: "rocket-launch",
-            title: gr("worldBuilder:actionsSection"),
-            disabled: !nr.formEnabled,
-            children: (0, Kr.jsx)(ar.c, {
-              editor: nr
+            title: df("worldBuilder:actionsSection"),
+            disabled: !Df.formEnabled,
+            children: (0, rf.jsx)(lf.c, {
+              editor: Df
             })
-          }), (0, Kr.jsx)(gW, {
-            editor: nr,
-            onClose: Xr
+          }), (0, rf.jsx)(Dt, {
+            editor: Df,
+            onClose: sf
           })]
-        }), (0, Kr.jsx)(XW, {
-          editor: nr
+        }), (0, rf.jsx)(zt, {
+          editor: Df
         })]
       })
     }
 
-    function SW(rr) {
+    function Xt(ff) {
       let {
-        schematic: Wr,
-        onSchematicUpdate: or,
-        onClose: mr,
-        inSourceWorld: Vr,
-        presetGameCategory: Zr
-      } = rr;
-      xr.NotificationProvider.showCustomPopup({
-        body: rr => (0, Kr.jsx)(nW, {
-          schematic: Wr,
-          onSchematicUpdate: or,
-          onClose: rr,
-          inSourceWorld: Vr,
-          presetGameCategory: Zr
+        schematic: tf,
+        onSchematicUpdate: If,
+        onClose: bf,
+        inSourceWorld: Lf,
+        presetGameCategory: nf
+      } = ff;
+      ef.NotificationProvider.showCustomPopup({
+        body: ff => (0, rf.jsx)(ut, {
+          schematic: tf,
+          onSchematicUpdate: If,
+          onClose: ff,
+          inSourceWorld: Lf,
+          presetGameCategory: nf
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: mr,
+        onClose: bf,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  7147: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Er
+  7106: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => uf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1329),
-      Zr = or(1644),
-      dr = or(1733),
-      Rr = or(1618),
-      gr = or(1743),
-      Xr = or(7155),
-      nr = or(7167),
-      Sr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1379),
+      nf = If(1686),
+      Ef = If(1768),
+      af = If(1651),
+      df = If(1776),
+      sf = If(7111),
+      Df = If(7125),
+      zf = If(1474);
 
-    function Er(rr) {
+    function uf(ff) {
       let {
-        editor: Wr,
-        className: or,
-        publishRefusal: mr = null
-      } = rr;
+        editor: tf,
+        className: If,
+        publishRefusal: bf = null
+      } = ff;
       const {
-        t: Er
-      } = (0, Vr.v)(), {
-        schematicData: Br,
-        formEnabled: Nr,
-        publishFormEnabled: Ur,
-        publishSuspendedUntil: zr
-      } = Wr, Dr = !Nr || !Ur, pr = (0, nr.l)();
-      return (0, Sr.jsxs)("div", {
-        className: xr()("PublishButtonContainer", or),
-        children: [Wr.canEditSourceWorld && (0, Sr.jsxs)(dr.e, {
-          onClick: Wr.editSourceWorld,
-          disabled: !Nr,
-          children: [(0, Sr.jsx)(Zr.e, {
+        t: uf
+      } = (0, Lf.B)(), {
+        schematicData: Xf,
+        formEnabled: of,
+        publishFormEnabled: Cf,
+        publishSuspendedUntil: wf
+      } = tf, Uf = !of || !Cf, Jf = (0, Df.d)();
+      return (0, zf.jsxs)("div", {
+        className: ef()("PublishButtonContainer", If),
+        children: [tf.canEditSourceWorld && (0, zf.jsxs)(Ef.i, {
+          onClick: tf.editSourceWorld,
+          disabled: !of,
+          children: [(0, zf.jsx)(nf.b, {
             name: "edit"
-          }), " ", Er("worldBuilder:editSourceWorld")]
-        }), !Br.gamePublished && (0, Sr.jsx)(Rr.e, {
-          tooltipInner: (0, Sr.jsx)("div", {
+          }), " ", uf("worldBuilder:editSourceWorld")]
+        }), !Xf.gamePublished && (0, zf.jsx)(af.c, {
+          tooltipInner: (0, zf.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== mr && void 0 !== mr ? mr : Er("worldBuilder:publishAsGameDescription")
+            children: null !== bf && void 0 !== bf ? bf : uf("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, Sr.jsxs)(dr.n, {
-            onClick: () => Wr.saveSchematic(!0),
-            disabled: Dr || null !== mr || null !== zr,
-            children: [(0, Sr.jsx)(Zr.e, {
+          children: (0, zf.jsxs)(Ef.q, {
+            onClick: () => tf.saveSchematic(!0),
+            disabled: Uf || null !== bf || null !== wf,
+            children: [(0, zf.jsx)(nf.b, {
               name: "rocket-launch"
-            }), " ", Er("worldBuilder:publishAsGame"), " ", (0, Sr.jsx)(Zr.e, {
+            }), " ", uf("worldBuilder:publishAsGame"), " ", (0, zf.jsx)(nf.b, {
               name: "info-circle"
             })]
           })
-        }), !0 === Br.gamePublished && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)(Rr.e, {
-            tooltipInner: (0, Sr.jsx)("div", {
+        }), !0 === Xf.gamePublished && (0, zf.jsxs)(zf.Fragment, {
+          children: [(0, zf.jsx)(af.c, {
+            tooltipInner: (0, zf.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: Er("worldBuilder:unpublishAsGameDescription")
+              children: uf("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, Sr.jsxs)(dr.T, {
-              onClick: Wr.unpublishSchematic,
-              disabled: Dr,
-              children: [(0, Sr.jsx)(Zr.e, {
+            children: (0, zf.jsxs)(Ef.V, {
+              onClick: tf.unpublishSchematic,
+              disabled: Uf,
+              children: [(0, zf.jsx)(nf.b, {
                 name: "rocket-launch"
-              }), " ", Er("worldBuilder:unpublishAsGame"), " ", (0, Sr.jsx)(Zr.e, {
+              }), " ", uf("worldBuilder:unpublishAsGame"), " ", (0, zf.jsx)(nf.b, {
                 name: "info-circle"
               })]
             })
-          }), (0, Sr.jsxs)(dr.e, {
-            onClick: Wr.playGame,
-            disabled: Dr,
-            children: [(0, Sr.jsx)(Zr.e, {
+          }), (0, zf.jsxs)(Ef.i, {
+            onClick: tf.playGame,
+            disabled: Uf,
+            children: [(0, zf.jsx)(nf.b, {
               name: "joystick"
-            }), " ", Er("general:playGame")]
+            }), " ", uf("general:playGame")]
           })]
-        }), !Nr && (0, Sr.jsx)(gr.d, {
+        }), !of && (0, zf.jsx)(df.d, {
           loaderType: "Secondary"
-        }), !Br.gamePublished && null !== zr && (0, Sr.jsx)("div", {
+        }), !Xf.gamePublished && null !== wf && (0, zf.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: pr(zr)
-        }), Wr.askingPublishingPolicy && (0, Sr.jsx)(Xr.c, {
-          onAnswer: Wr.answerPublishingPolicy
+          children: Jf(wf)
+        }), tf.askingPublishingPolicy && (0, zf.jsx)(sf.b, {
+          onAnswer: tf.answerPublishingPolicy
         })]
       })
     }
   },
-  7106: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr
+  7069: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => zf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1644),
-      Zr = or(1743),
-      dr = or(4717),
-      Rr = or(773),
-      gr = or(4683),
-      Xr = or(5864),
-      nr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1686),
+      nf = If(1776),
+      Ef = If(4680),
+      af = If(799),
+      df = If(4649),
+      sf = If(5861),
+      Df = If(1474);
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        game: Wr
-      } = rr;
-      const or = (0, Rr.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        mr = (0, gr.g)(Wr, or),
-        Sr = (0, dr.f)(mr),
-        Er = void 0 !== Sr.blurhash;
-      return (0, nr.jsxs)("div", {
+        game: tf
+      } = ff;
+      const If = (0, af.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        bf = (0, df.f)(tf, If),
+        zf = (0, Ef.f)(bf),
+        uf = void 0 !== zf.blurhash;
+      return (0, Df.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Sr.isLoading && !Er && (0, nr.jsx)(Zr.d, {
+        children: [zf.isLoading && !uf && (0, Df.jsx)(nf.d, {
           loaderType: "Secondary"
-        }), !Sr.failed && (null !== Sr.src || Er) && (0, nr.jsx)("div", {
-          className: xr()("SchematicImage", Xr.h, {
-            SchematicImageFadeIn: Sr.fadeIn && !Er
+        }), !zf.failed && (null !== zf.src || uf) && (0, Df.jsx)("div", {
+          className: ef()("SchematicImage", sf.g, {
+            SchematicImageFadeIn: zf.fadeIn && !uf
           }),
-          style: (0, Xr.d)(Sr),
-          children: (0, nr.jsx)(Xr.b, {
-            image: Sr
+          style: (0, sf.e)(zf),
+          children: (0, Df.jsx)(sf.b, {
+            image: zf
           })
-        }), Sr.failed && (0, nr.jsx)("div", {
+        }), zf.failed && (0, Df.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, nr.jsx)(Vr.e, {
+          children: (0, Df.jsx)(Lf.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7195: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      d: () => Vr
+  7162: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => nf,
+      g: () => Lf
     });
-    var mr = or(1343),
-      xr = or(1793);
-    async function Vr(rr, Wr) {
+    var bf = If(1387),
+      ef = If(1827);
+    async function Lf(ff, tf) {
       try {
-        return await xr.e.getGame(rr, Wr, !0)
-      } catch (or) {
-        if ((0, xr.g)(or)) throw or;
-        return console.error("Failed to get game, asking again", or), await xr.e.getGame(rr, Wr, !0)
+        return await ef.d.getGame(ff, tf, !0)
+      } catch (If) {
+        if ((0, ef.f)(If)) throw If;
+        return console.error("Failed to get game, asking again", If), await ef.d.getGame(ff, tf, !0)
       }
     }
-    async function Zr(rr) {
-      const Wr = await fetch(`${mr.clientSideServerUrls.s3Url}/${rr}`, {
+    async function nf(ff) {
+      const tf = await fetch(`${bf.clientSideServerUrls.s3Url}/${ff}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === Wr.status || 403 === Wr.status) return null;
-      if (!Wr.ok) throw new Error(`Failed to download the texture pack (${Wr.status})`);
-      return await Wr.json()
+      if (404 === tf.status || 403 === tf.status) return null;
+      if (!tf.ok) throw new Error(`Failed to download the texture pack (${tf.status})`);
+      return await tf.json()
     }
   },
-  7167: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      h: () => Rr,
-      l: () => gr
+  7125: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Ef,
+      c: () => af,
+      d: () => df
     });
-    var mr = or(68),
-      xr = or(1793),
-      Vr = or(1329),
-      Zr = or(1267);
+    var bf = If(77),
+      ef = If(1827),
+      Lf = If(1379),
+      nf = If(1299);
 
-    function dr() {
-      let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function Ef() {
+      let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: Wr
-      } = (0, Zr.d)(), [or, Vr] = (0, mr.useState)((() => ({
-        loading: rr && Wr.isLoggedIn(),
+        userContext: tf
+      } = (0, nf.c)(), [If, Lf] = (0, bf.useState)((() => ({
+        loading: ff && tf.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, mr.useEffect)((() => {
-          if (!rr || !Wr.isLoggedIn()) return void Vr({
+      if ((0, bf.useEffect)((() => {
+          if (!ff || !tf.isLoggedIn()) return void Lf({
             loading: !1,
             eligibility: null
           });
-          let or = !1;
-          return xr.e.getCreatorEligibility(Wr).then((rr => {
-            or || Vr({
+          let If = !1;
+          return ef.d.getCreatorEligibility(tf).then((ff => {
+            If || Lf({
               loading: !1,
-              eligibility: rr
+              eligibility: ff
             })
-          })).catch((rr => {
-            console.warn("Failed to load creator eligibility", rr), or || Vr({
+          })).catch((ff => {
+            console.warn("Failed to load creator eligibility", ff), If || Lf({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            or = !0
+            If = !0
           }
-        }), [Wr, rr]), null === or.eligibility) return or;
-      const dr = Date.now(),
+        }), [tf, ff]), null === If.eligibility) return If;
+      const Ef = Date.now(),
         {
-          thumbnailUploadWait: Rr,
-          publishSuspendedUntil: gr
-        } = or.eligibility;
+          thumbnailUploadWait: af,
+          publishSuspendedUntil: df
+        } = If.eligibility;
       return {
-        loading: or.loading,
+        loading: If.loading,
         eligibility: {
-          thumbnailUploadWait: null !== Rr && Rr.until > dr ? Rr : null,
-          publishSuspendedUntil: null !== gr && gr > dr ? gr : null
+          thumbnailUploadWait: null !== af && af.until > Ef ? af : null,
+          publishSuspendedUntil: null !== df && df > Ef ? df : null
         }
       }
     }
 
-    function Rr() {
+    function af() {
       const {
-        t: rr,
-        selectedLanguage: Wr
-      } = (0, Vr.v)();
-      return (or, mr) => rr(or, {
-        date: (0, Vr.d)(Wr.code, or, mr, {
+        t: ff,
+        selectedLanguage: tf
+      } = (0, Lf.B)();
+      return (If, bf) => ff(If, {
+        date: (0, Lf.e)(tf.code, If, bf, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function gr() {
+    function df() {
       const {
-        t: rr,
-        selectedLanguage: Wr
-      } = (0, Vr.v)();
-      return or => {
-        const mr = "worldBuilder:publishSuspended";
-        return rr(mr, {
-          date: (0, Vr.d)(Wr.code, mr, or, {
+        t: ff,
+        selectedLanguage: tf
+      } = (0, Lf.B)();
+      return If => {
+        const bf = "worldBuilder:publishSuspended";
+        return ff(bf, {
+          date: (0, Lf.e)(tf.code, bf, If, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1883,122 +1883,122 @@ export const modules = {
       }
     }
   },
-  7237: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => pr
+  7197: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Jf
     });
-    var mr = or(68),
-      xr = or(119),
-      Vr = or(707),
-      Zr = or(684),
-      dr = or(3684),
-      Rr = or(1842),
-      gr = or(20),
-      Xr = or(2321),
-      nr = or(1793),
-      Sr = or(2713),
-      Er = or(1604),
-      Br = or(1933),
-      Nr = or(1267),
-      Ur = or(1806),
-      zr = or(7167);
+    var bf = If(77),
+      ef = If(111),
+      Lf = If(743),
+      nf = If(723),
+      Ef = If(3673),
+      af = If(1879),
+      df = If(22),
+      sf = If(2412),
+      Df = If(1827),
+      zf = If(2802),
+      uf = If(1641),
+      Xf = If(1990),
+      of = If(1299),
+      Cf = If(1845),
+      wf = If(7125);
 
-    function Dr(rr, Wr) {
+    function Uf(ff, tf) {
       return {
-        schematicId: rr.schematicId,
-        name: rr.name,
-        description: rr.description,
-        gamePublished: Wr,
-        gameCategory: rr.gameCategory,
-        defaultGamemode: rr.defaultGamemode,
-        voidDeathHeight: rr.voidDeathHeight,
-        disableKeepInventory: rr.disableKeepInventory,
-        disableTpRequests: rr.disableTpRequests,
-        disableLobbySpawn: rr.disableLobbySpawn,
-        disableMobs: rr.disableMobs,
-        disableSpawnProtection: rr.disableSpawnProtection,
-        disableFallDamage: rr.disableFallDamage,
-        worldBorder: rr.worldBorder,
-        hideLobbyCode: rr.hideLobbyCode,
-        enableSmpMarketplace: rr.enableSmpMarketplace,
-        enableSurvivalGuns: rr.enableSurvivalGuns,
-        enableSpawnReset: rr.enableSpawnReset,
-        enableDayNight: rr.enableDayNight,
-        persistWorld: rr.persistWorld,
-        persistInventory: rr.persistInventory
+        schematicId: ff.schematicId,
+        name: ff.name,
+        description: ff.description,
+        gamePublished: tf,
+        gameCategory: ff.gameCategory,
+        defaultGamemode: ff.defaultGamemode,
+        voidDeathHeight: ff.voidDeathHeight,
+        disableKeepInventory: ff.disableKeepInventory,
+        disableTpRequests: ff.disableTpRequests,
+        disableLobbySpawn: ff.disableLobbySpawn,
+        disableMobs: ff.disableMobs,
+        disableSpawnProtection: ff.disableSpawnProtection,
+        disableFallDamage: ff.disableFallDamage,
+        worldBorder: ff.worldBorder,
+        hideLobbyCode: ff.hideLobbyCode,
+        enableSmpMarketplace: ff.enableSmpMarketplace,
+        enableSurvivalGuns: ff.enableSurvivalGuns,
+        enableSpawnReset: ff.enableSpawnReset,
+        enableDayNight: ff.enableDayNight,
+        persistWorld: ff.persistWorld,
+        persistInventory: ff.persistInventory
       }
     }
 
-    function pr(rr) {
-      var Wr, or;
+    function Jf(ff) {
+      var tf, If;
       let {
-        onNavigateAway: pr,
-        inSourceWorld: Kr = !1,
-        canManage: Lr = !0,
-        presetGameCategory: lr = null
+        onNavigateAway: Jf,
+        inSourceWorld: rf = !1,
+        canManage: Tf = !0,
+        presetGameCategory: Of = null
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: Qr
-      } = (0, Nr.d)(), Fr = (0, Ur.useNavigatePreserveSearch)(), [ar, Cr] = (0, mr.useState)({
-        ...rr,
-        gameCategory: null !== lr && void 0 !== lr ? lr : rr.gameCategory
-      }), [Ar, fr] = (0, mr.useState)("Enter"), [wr, Or] = (0, mr.useState)(void 0), [kr, hr] = (0, mr.useState)(!1), cr = (0, mr.useRef)(Dr(rr, rr.gamePublished)), br = (0, mr.useRef)(void 0), Gr = "Enter" === Ar, tr = null !== (Wr = null === (or = (0, zr.d)(Lr).eligibility) || void 0 === or ? void 0 : or.publishSuspendedUntil) && void 0 !== Wr ? Wr : null, er = Qr.playerHasRank("developer") || Qr.playerHasRank("admin") || "Enter" === Ar && !1 !== ar.schematicContainsSpawnBlock, Ir = void 0 !== wr && wr !== br.current || JSON.stringify(Dr(ar, ar.gamePublished)) !== JSON.stringify(cr.current);
+        userContext: kf
+      } = (0, of.c)(), Kf = (0, Cf.useNavigatePreserveSearch)(), [lf, Bf] = (0, bf.useState)({
+        ...ff,
+        gameCategory: null !== Of && void 0 !== Of ? Of : ff.gameCategory
+      }), [Qf, Yf] = (0, bf.useState)("Enter"), [Af, Sf] = (0, bf.useState)(void 0), [Vf, jf] = (0, bf.useState)(!1), Rf = (0, bf.useRef)(Uf(ff, ff.gamePublished)), Pf = (0, bf.useRef)(void 0), yf = "Enter" === Qf, mf = null !== (tf = null === (If = (0, wf.b)(Tf).eligibility) || void 0 === If ? void 0 : If.publishSuspendedUntil) && void 0 !== tf ? tf : null, hf = kf.playerHasRank("developer") || kf.playerHasRank("admin") || "Enter" === Qf && !1 !== lf.schematicContainsSpawnBlock, vf = void 0 !== Af && Af !== Pf.current || JSON.stringify(Uf(lf, lf.gamePublished)) !== JSON.stringify(Rf.current);
 
-      function vr(rr, Wr) {
-        Cr((or => ({
-          ...or,
-          [rr]: Wr
+      function Nf(ff, tf) {
+        Bf((If => ({
+          ...If,
+          [ff]: tf
         })))
       }
-      const Mr = (0, mr.useCallback)((rr => {
-        br.current = rr, Or(rr)
+      const Gf = (0, bf.useCallback)((ff => {
+        Pf.current = ff, Sf(ff)
       }), []);
 
-      function Jr() {
-        return (0, Rr.u)((0, Vr.s)(ar.schematicId), ar)
+      function Zf() {
+        return (0, af.B)((0, Lf.z)(lf.schematicId), lf)
       }
 
-      function qr(rr, Wr) {
-        fr("Loading");
-        const or = Dr(ar, rr),
-          mr = wr !== br.current ? wr : void 0;
-        nr.e.updateSchematic(Qr, or, mr, Wr).then((Wr => {
+      function xf(ff, tf) {
+        Yf("Loading");
+        const If = Uf(lf, ff),
+          bf = Af !== Pf.current ? Af : void 0;
+        Df.d.updateSchematic(kf, If, bf, tf).then((tf => {
           let {
-            customTexturePackKey: mr
-          } = Wr;
-          fr("Success"), vr("customTexturePackKey", mr), cr.current = or, br.current = void 0, Or(void 0), !rr || ar.gamePublished || pr || Br.i.showGamePublished(ar.name, Jr()), setTimeout((() => {
-            vr("gamePublished", rr), fr("Enter")
+            customTexturePackKey: bf
+          } = tf;
+          Yf("Success"), Nf("customTexturePackKey", bf), Rf.current = If, Pf.current = void 0, Sf(void 0), !ff || lf.gamePublished || Jf || Xf.j.showGamePublished(lf.name, Zf()), setTimeout((() => {
+            Nf("gamePublished", ff), Yf("Enter")
           }), 1e3)
-        })).catch((rr => {
-          if (rr instanceof Zr.e && rr.errorMessageForUser === dr.G && void 0 === Wr) return fr("Enter"), void hr(!0);
-          var or;
-          (console.error("Failed to save schematic:", rr), fr("Error"), rr instanceof Zr.e && rr.errorMessageForUser) && Er.NotificationProvider.showAlertPopup({
+        })).catch((ff => {
+          if (ff instanceof nf.d && ff.errorMessageForUser === Ef.L && void 0 === tf) return Yf("Enter"), void jf(!0);
+          var If;
+          (console.error("Failed to save schematic:", ff), Yf("Error"), ff instanceof nf.d && ff.errorMessageForUser) && uf.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: rr.errorMessageForUser,
+            subtitle: ff.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (or = rr.errorMessageTranslationParams) && void 0 !== or ? or : void 0
+              subtitle: null !== (If = ff.errorMessageTranslationParams) && void 0 !== If ? If : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            fr("Enter")
+            Yf("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: ar,
-        updateSchematicData: vr,
-        setTexturePack: Or,
-        initializeTexturePack: Mr,
-        updateState: Ar,
-        formEnabled: Gr,
-        publishFormEnabled: er,
-        hasUnsavedChanges: Ir,
-        publishSuspendedUntil: tr,
-        canEditSourceWorld: !Kr,
-        saveSchematic: qr,
+        schematicData: lf,
+        updateSchematicData: Nf,
+        setTexturePack: Sf,
+        initializeTexturePack: Gf,
+        updateState: Qf,
+        formEnabled: yf,
+        publishFormEnabled: hf,
+        hasUnsavedChanges: vf,
+        publishSuspendedUntil: mf,
+        canEditSourceWorld: !rf,
+        saveSchematic: xf,
         unpublishSchematic: function() {
-          Er.NotificationProvider.showPromptPopup({
+          uf.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -2006,257 +2006,257 @@ export const modules = {
             cancelText: "general:cancel",
             destructive: !0,
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((rr => {
-            !0 === rr && qr(!1)
+          }).getResult().then((ff => {
+            !0 === ff && xf(!1)
           }))
         },
-        askingPublishingPolicy: kr,
-        answerPublishingPolicy: function(rr) {
-          hr(!1), rr && qr(!0, dr.I)
+        askingPublishingPolicy: Vf,
+        answerPublishingPolicy: function(ff) {
+          jf(!1), ff && xf(!0, Ef.N)
         },
         editSourceWorld: function() {
-          fr("Loading"), Sr.d.getSourceWorld(ar.schematicId).then((rr => {
-            Xr.gameBridge.send("leaveGame", {
+          Yf("Loading"), zf.e.getSourceWorld(lf.schematicId).then((ff => {
+            sf.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, gr.o)("other"), Fr((0, xr.b)("classic", rr)), null === pr || void 0 === pr || pr()
-          })).catch((rr => {
-            console.error("Failed to get source world:", rr), fr("Error"), setTimeout((() => {
-              fr("Enter")
+            }), (0, df.j)("other"), Kf((0, ef.b)("classic", ff)), null === Jf || void 0 === Jf || Jf()
+          })).catch((ff => {
+            console.error("Failed to get source world:", ff), Yf("Error"), setTimeout((() => {
+              Yf("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          Xr.gameBridge.send("leaveGame", {
+          sf.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), Fr(Jr()), null === pr || void 0 === pr || pr()
+          }), Kf(Zf()), null === Jf || void 0 === Jf || Jf()
         }
       }
     }
   },
-  7204: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Ur
+  7175: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Cf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(7172),
-      dr = or(1743),
-      Rr = or(1329),
-      gr = or(5513),
-      Xr = or(5642),
-      nr = or(1644),
-      Sr = or(5515),
-      Er = or(7210),
-      Br = or(7218),
-      Nr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(7134),
+      Ef = If(1776),
+      af = If(1379),
+      df = If(5470),
+      sf = If(5580),
+      Df = If(1686),
+      zf = If(5474),
+      uf = If(7177),
+      Xf = If(7181),
+      of = If(1474);
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        folderName: Wr,
-        onTexturePackUpdated: xr,
-        disabled: Ur = !1,
-        maxFileSizeMb: zr,
-        packOwner: Dr
-      } = rr;
+        folderName: tf,
+        onTexturePackUpdated: ef,
+        disabled: Cf = !1,
+        maxFileSizeMb: wf,
+        packOwner: Uf
+      } = ff;
       const {
-        t: pr
-      } = (0, Rr.v)(), [Kr, Lr] = (0, mr.useState)(!1), [lr, Qr] = (0, mr.useState)(null), [Fr, ar] = (0, mr.useState)(null), Cr = (0, mr.useRef)(null);
-      async function Ar(rr) {
-        Lr(!0);
+        t: Jf
+      } = (0, af.B)(), [rf, Tf] = (0, bf.useState)(!1), [Of, kf] = (0, bf.useState)(null), [Kf, lf] = (0, bf.useState)(null), Bf = (0, bf.useRef)(null);
+      async function Qf(ff) {
+        Tf(!0);
         try {
-          const Wr = await (0, gr.p)(rr);
-          if ("customGame" === Dr && (0, Xr.j)(Wr)) return void Qr(pr(Xr.b));
-          if (void 0 !== zr) {
-            const rr = JSON.stringify(Wr).length / 1048576;
-            if (rr > zr) return void Qr(pr("customTexturePack:packTooBig", {
-              size: rr.toFixed(1),
-              max: zr
+          const tf = await (0, df.n)(ff);
+          if ("customGame" === Uf && (0, sf.g)(tf)) return void kf(Jf(sf.b));
+          if (void 0 !== wf) {
+            const ff = JSON.stringify(tf).length / 1048576;
+            if (ff > wf) return void kf(Jf("customTexturePack:packTooBig", {
+              size: ff.toFixed(1),
+              max: wf
             }))
           }
-          Qr(null), ar(null), xr(Wr), Cr.current = Wr,
-            function(rr, Wr) {
-              const mr = rr.modelOverrides;
-              mr && Promise.all([or.e(267), or.e(266)]).then((() => or(37617))).then((or => {
+          kf(null), lf(null), ef(tf), Bf.current = tf,
+            function(ff, tf) {
+              const bf = ff.modelOverrides;
+              bf && Promise.all([If.e(267), If.e(266)]).then((() => If(37601))).then((If => {
                 let {
-                  packDisplayName: xr,
-                  refusedPackModels: Vr,
-                  packModelSummary: Zr
-                } = or;
-                const dr = xr(rr.metaData);
-                Wr(Zr(dr, Vr(dr, mr, !1)))
-              })).catch((rr => {
-                console.error("Checking the texture pack's models failed:", rr)
+                  packDisplayName: ef,
+                  refusedPackModels: Lf,
+                  packModelSummary: nf
+                } = If;
+                const Ef = ef(ff.metaData);
+                tf(nf(Ef, Lf(Ef, bf, !1)))
+              })).catch((ff => {
+                console.error("Checking the texture pack's models failed:", ff)
               }))
-            }(Wr, (rr => {
-              Cr.current === Wr && ar(rr)
+            }(tf, (ff => {
+              Bf.current === tf && lf(ff)
             }))
-        } catch (Wr) {
-          if (Wr instanceof Sr.b) {
-            const rr = "customTexturePack:invalidPack" !== Wr.translationKey || (0, Br.d)() ? Wr.translationKey : "customTexturePack:invalidPackZip";
-            Qr((0, Er.i)(pr, rr, Wr.params))
-          } else console.error("Couldn't read the texture pack", Wr), Qr(pr("customTexturePack:errorTitle"))
+        } catch (tf) {
+          if (tf instanceof zf.b) {
+            const ff = "customTexturePack:invalidPack" !== tf.translationKey || (0, Xf.f)() ? tf.translationKey : "customTexturePack:invalidPackZip";
+            kf((0, uf.j)(Jf, ff, tf.params))
+          } else console.error("Couldn't read the texture pack", tf), kf(Jf("customTexturePack:errorTitle"))
         } finally {
-          Lr(!1)
+          Tf(!1)
         }
       }
       const {
-        getRootProps: fr,
-        getInputProps: wr,
-        isDragActive: Or,
-        open: kr
-      } = (0, Zr.e)({
-        onDrop: Ar,
+        getRootProps: Yf,
+        getInputProps: Af,
+        isDragActive: Sf,
+        open: Vf
+      } = (0, nf.b)({
+        onDrop: Qf,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Ur
+        disabled: Cf
       });
-      return (0, Nr.jsxs)("div", {
+      return (0, of.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Nr.jsxs)("div", {
+        children: [(0, of.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [pr("settingsMenu:customTextureWarning"), ".", (0, Nr.jsx)("br", {}), pr("settingsMenu:viewDocumentation"), ":", " ", (0, Nr.jsx)("a", {
+          children: [Jf("settingsMenu:customTextureWarning"), ".", (0, of.jsx)("br", {}), Jf("settingsMenu:viewDocumentation"), ":", " ", (0, of.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), lr && (0, Nr.jsxs)("div", {
+        }), Of && (0, of.jsxs)("div", {
           className: "CustomTextureError",
-          children: [pr("general:error"), ": ", lr]
-        }), Fr && (0, Nr.jsx)("div", {
+          children: [Jf("general:error"), ": ", Of]
+        }), Kf && (0, of.jsx)("div", {
           className: "CustomTextureError",
-          children: Fr
-        }), (0, Nr.jsxs)("div", {
-          ...fr({
-            className: Vr()("CustomTextureFolderUpload", {
-              ActiveDrag: Or,
-              Disabled: Ur
+          children: Kf
+        }), (0, of.jsxs)("div", {
+          ...Yf({
+            className: Lf()("CustomTextureFolderUpload", {
+              ActiveDrag: Sf,
+              Disabled: Cf
             })
           }),
-          children: [(0, Nr.jsx)("input", {
-            ...wr({
+          children: [(0, of.jsx)("input", {
+            ...Af({
               webkitdirectory: "true"
             })
-          }), Kr && (0, Nr.jsx)("div", {
+          }), rf && (0, of.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Nr.jsx)(dr.d, {})
-          }), !Kr && !Or && Wr && (0, Nr.jsxs)(Nr.Fragment, {
-            children: [(0, Nr.jsx)("div", {
+            children: (0, of.jsx)(Ef.d, {})
+          }), !rf && !Sf && tf && (0, of.jsxs)(of.Fragment, {
+            children: [(0, of.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Nr.jsx)(nr.e, {
+              children: (0, of.jsx)(Df.b, {
                 name: "folder-image"
               })
-            }), (0, Nr.jsx)("div", {
+            }), (0, of.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: Wr
+              children: tf
             })]
-          }), !Kr && (Or || !Wr) && (0, Nr.jsxs)(Nr.Fragment, {
-            children: [(0, Nr.jsx)("div", {
+          }), !rf && (Sf || !tf) && (0, of.jsxs)(of.Fragment, {
+            children: [(0, of.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Nr.jsx)(nr.e, {
+              children: (0, of.jsx)(Df.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Nr.jsx)("div", {
+            }), (0, of.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: pr((0, Br.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: Jf((0, Xf.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Kr && (0, Nr.jsx)(Br.c, {
-            disabled: Ur,
-            openFolderPicker: kr,
-            onFiles: rr => {
-              Ar(rr)
+          }), !rf && (0, of.jsx)(Xf.e, {
+            disabled: Cf,
+            openFolderPicker: Vf,
+            onFiles: ff => {
+              Qf(ff)
             }
           })]
         })]
       })
     }
   },
-  7218: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      d: () => gr
+  7181: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => sf,
+      f: () => df
     });
-    var mr = or(68),
-      xr = or(1733),
-      Vr = or(1329),
-      Zr = or(103),
-      dr = or(5465),
-      Rr = or(1425);
+    var bf = If(77),
+      ef = If(1768),
+      Lf = If(1379),
+      nf = If(99),
+      Ef = If(5427),
+      af = If(1474);
 
-    function gr() {
-      return !(0, Zr.isMobile)()
+    function df() {
+      return !(0, nf.isMobile)()
     }
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        disabled: Wr,
-        openFolderPicker: or,
-        onFiles: Zr
-      } = rr;
+        disabled: tf,
+        openFolderPicker: If,
+        onFiles: nf
+      } = ff;
       const {
-        t: Xr
-      } = (0, Vr.v)(), nr = (0, mr.useRef)(null);
-      return (0, Rr.jsxs)("div", {
+        t: sf
+      } = (0, Lf.B)(), Df = (0, bf.useRef)(null);
+      return (0, af.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Rr.jsx)("input", {
-          ref: nr,
+        children: [(0, af.jsx)("input", {
+          ref: Df,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(rr) {
-            const Wr = Array.from(rr.target.files);
-            rr.target.value = "", Zr(Wr)
+          onChange: function(ff) {
+            const tf = Array.from(ff.target.files);
+            ff.target.value = "", nf(tf)
           }
-        }), gr() && (0, Rr.jsx)(xr.e, {
-          disabled: Wr,
-          onClick: or,
-          children: Xr("general:chooseFolder")
-        }), (0, Rr.jsx)(xr.e, {
-          disabled: Wr,
+        }), df() && (0, af.jsx)(ef.i, {
+          disabled: tf,
+          onClick: If,
+          children: sf("general:chooseFolder")
+        }), (0, af.jsx)(ef.i, {
+          disabled: tf,
           onClick: () => {
-            (0, dr.g)(nr.current)
+            (0, Ef.e)(Df.current)
           },
-          children: Xr("general:chooseZip")
+          children: sf("general:chooseZip")
         })]
       })
     }
   },
-  7198: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Br,
-      d: () => Nr
+  7167: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Xf,
+      f: () => of
     });
-    var mr = or(5513),
-      xr = or(2670),
-      Vr = or(68),
-      Zr = or(1247),
-      dr = or.n(Zr),
-      Rr = or(1743),
-      gr = or(5505),
-      Xr = or(1604),
-      nr = or(7204),
-      Sr = or(7224),
-      Er = or(1425);
+    var bf = If(5470),
+      ef = If(2759),
+      Lf = If(77),
+      nf = If(1293),
+      Ef = If.n(nf),
+      af = If(1776),
+      df = If(5463),
+      sf = If(1641),
+      Df = If(7175),
+      zf = If(7190),
+      uf = If(1474);
 
-    function Br() {
-      var rr;
-      const [, Wr] = (0, Vr.useReducer)((rr => rr + 1), 0);
+    function Xf() {
+      var ff;
+      const [, tf] = (0, Lf.useReducer)((ff => ff + 1), 0);
 
-      function or(rr) {
-        gr.c.setFromJson(rr, "player");
-        const or = gr.c.saveTexturePack(),
-          mr = gr.c.toJson();
-        or.then((rr => {
-          rr && (0, Sr.b)(mr)
-        })), Wr()
+      function If(ff) {
+        df.d.setFromJson(ff, "player");
+        const If = df.d.saveTexturePack(),
+          bf = df.d.toJson();
+        If.then((ff => {
+          ff && (0, zf.b)(bf)
+        })), tf()
       }
-      async function Zr(rr) {
-        if (gr.c.getId() !== rr.metaData.id) {
-          if (gr.c.getId() === xr.p.CUSTOM && gr.c.getFromFolderName()) {
-            const rr = Xr.NotificationProvider.showPromptPopup({
+      async function nf(ff) {
+        if (df.d.getId() !== ff.metaData.id) {
+          if (df.d.getId() === ef.m.CUSTOM && df.d.getFromFolderName()) {
+            const ff = sf.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -2265,27 +2265,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await rr.getResult()) return
+            if (!0 !== await ff.getResult()) return
           }
-          or(rr)
+          If(ff)
         }
       }
-      const dr = mr.b,
-        Rr = [dr, ...Object.values(xr.p).filter((rr => rr !== dr))];
-      return (0, Er.jsx)(Er.Fragment, {
-        children: (0, Er.jsxs)("div", {
+      const Ef = bf.d,
+        af = [Ef, ...Object.values(ef.m).filter((ff => ff !== Ef))];
+      return (0, uf.jsx)(uf.Fragment, {
+        children: (0, uf.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Er.jsx)("div", {
+          children: [(0, uf.jsx)("div", {
             className: "TexturePackList",
-            children: Rr.map((rr => (0, Er.jsx)(Nr, {
-              id: rr,
-              isSelected: rr === gr.c.getId(),
-              setSelected: Zr
-            }, rr)))
-          }), gr.c.getId() === xr.p.CUSTOM && (0, Er.jsx)(nr.b, {
-            folderName: null !== (rr = gr.c.getFromFolderName()) && void 0 !== rr ? rr : null,
-            onTexturePackUpdated: function(rr) {
-              or(rr)
+            children: af.map((ff => (0, uf.jsx)(of, {
+              id: ff,
+              isSelected: ff === df.d.getId(),
+              setSelected: nf
+            }, ff)))
+          }), df.d.getId() === ef.m.CUSTOM && (0, uf.jsx)(Df.b, {
+            folderName: null !== (ff = df.d.getFromFolderName()) && void 0 !== ff ? ff : null,
+            onTexturePackUpdated: function(ff) {
+              If(ff)
             },
             packOwner: "player"
           })]
@@ -2293,162 +2293,162 @@ export const modules = {
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        id: Wr,
-        isSelected: or,
-        setSelected: Zr,
-        disabled: gr = !1
-      } = rr;
-      const [Xr, nr] = (0, Vr.useState)(!0), [Sr, Br] = (0, Vr.useState)(""), [Nr, Ur] = (0, Vr.useState)(""), [zr, Dr] = (0, Vr.useState)(""), pr = (0, Vr.useRef)({});
-      return (0, Vr.useEffect)((() => {
-        (0, mr.m)(Wr).then((rr => {
-          var Wr;
-          rr && (pr.current = rr, nr(!1), Br(pr.current.metaData.name), Ur(pr.current.metaData.author), Dr(null !== (Wr = pr.current.metaData.previewImage) && void 0 !== Wr ? Wr : ""))
-        })).catch((rr => {
-          console.warn(`Failed to fetch texture pack ${Wr}`, rr)
+        id: tf,
+        isSelected: If,
+        setSelected: nf,
+        disabled: df = !1
+      } = ff;
+      const [sf, Df] = (0, Lf.useState)(!0), [zf, Xf] = (0, Lf.useState)(""), [of, Cf] = (0, Lf.useState)(""), [wf, Uf] = (0, Lf.useState)(""), Jf = (0, Lf.useRef)({});
+      return (0, Lf.useEffect)((() => {
+        (0, bf.m)(tf).then((ff => {
+          var tf;
+          ff && (Jf.current = ff, Df(!1), Xf(Jf.current.metaData.name), Cf(Jf.current.metaData.author), Uf(null !== (tf = Jf.current.metaData.previewImage) && void 0 !== tf ? tf : ""))
+        })).catch((ff => {
+          console.warn(`Failed to fetch texture pack ${tf}`, ff)
         }))
-      }), [Wr]), (0, Er.jsxs)("div", {
+      }), [tf]), (0, uf.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": gr || void 0,
-        className: dr()("TexturePack", {
-          Selected: or,
-          Custom: Wr === xr.p.CUSTOM,
-          Disabled: gr
+        "aria-disabled": df || void 0,
+        className: Ef()("TexturePack", {
+          Selected: If,
+          Custom: tf === ef.m.CUSTOM,
+          Disabled: df
         }),
         onClick: () => {
-          Xr || gr || Zr(pr.current)
+          sf || df || nf(Jf.current)
         },
-        children: [(0, Er.jsx)("div", {
+        children: [(0, uf.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: zr ? `url(${zr})` : void 0
+            backgroundImage: wf ? `url(${wf})` : void 0
           }
-        }), Xr && (0, Er.jsx)("div", {
+        }), sf && (0, uf.jsx)("div", {
           className: "TexturePackName",
-          children: (0, Er.jsx)(Rr.d, {})
-        }), !Xr && Sr && (0, Er.jsx)("div", {
+          children: (0, uf.jsx)(af.d, {})
+        }), !sf && zf && (0, uf.jsx)("div", {
           className: "TexturePackName",
-          children: Sr
-        }), !Xr && Nr && (0, Er.jsx)("div", {
+          children: zf
+        }), !sf && of && (0, uf.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Nr
+          children: of
         })]
       })
     }
   },
-  7210: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      g: () => Zr,
-      i: () => Vr
+  7177: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      i: () => nf,
+      j: () => Lf
     });
-    var mr = or(5205);
-    const xr = [rr => rr.strict ? "strict" : "nonStrict", rr => rr.program];
+    var bf = If(5179);
+    const ef = [ff => ff.strict ? "strict" : "nonStrict", ff => ff.program];
 
-    function Vr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const mr = {};
-      for (const xr in or) mr[xr] = `\0${xr}\0`;
-      return rr(Wr, mr).replace(/\0(\w+)\0/g, ((rr, Wr) => or[Wr]))
+    function Lf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const bf = {};
+      for (const ef in If) bf[ef] = `\0${ef}\0`;
+      return ff(tf, bf).replace(/\0(\w+)\0/g, ((ff, tf) => If[tf]))
     }
 
-    function Zr(rr) {
-      return null === rr.file ? null : rr.line > 0 ? `${rr.file}:${rr.line}` : rr.file
+    function nf(ff) {
+      return null === ff.file ? null : ff.line > 0 ? `${ff.file}:${ff.line}` : ff.file
     }
 
-    function dr(rr) {
-      const Wr = new Map(rr.map((rr => [Rr(rr).join("."), rr])));
-      if (0 === Wr.size) return [];
-      const or = Xr([...Wr.values()]);
-      return 0 === or[0].length ? [] : or
+    function Ef(ff) {
+      const tf = new Map(ff.map((ff => [af(ff).join("."), ff])));
+      if (0 === tf.size) return [];
+      const If = sf([...tf.values()]);
+      return 0 === If[0].length ? [] : If
     }
 
-    function Rr(rr) {
-      return xr.map((Wr => Wr(rr)))
+    function af(ff) {
+      return ef.map((tf => tf(ff)))
     }
-    const gr = xr.map((rr => new Set(mr.f.map(rr)).size));
+    const df = ef.map((ff => new Set(bf.f.map(ff)).size));
 
-    function Xr(rr) {
-      const Wr = xr.map((Wr => new Set(rr.map(Wr)))),
-        or = Wr.reduce(((rr, Wr) => rr * Wr.size), 1),
-        mr = Wr.every(((rr, Wr) => 1 === rr.size || rr.size === gr[Wr]));
-      if (or === rr.length && mr) return [xr.filter(((rr, or) => 1 === Wr[or].size)).map((Wr => Wr(rr[0])))];
-      let Vr = null;
-      for (let Zr = 0; Zr < xr.length; Zr++) {
-        if (1 === Wr[Zr].size) continue;
-        const or = nr(rr, xr[Zr]).flatMap(Xr);
-        (null === Vr || or.length < Vr.length) && (Vr = or)
+    function sf(ff) {
+      const tf = ef.map((tf => new Set(ff.map(tf)))),
+        If = tf.reduce(((ff, tf) => ff * tf.size), 1),
+        bf = tf.every(((ff, tf) => 1 === ff.size || ff.size === df[tf]));
+      if (If === ff.length && bf) return [ef.filter(((ff, If) => 1 === tf[If].size)).map((tf => tf(ff[0])))];
+      let Lf = null;
+      for (let nf = 0; nf < ef.length; nf++) {
+        if (1 === tf[nf].size) continue;
+        const If = Df(ff, ef[nf]).flatMap(sf);
+        (null === Lf || If.length < Lf.length) && (Lf = If)
       }
-      return Vr
+      return Lf
     }
 
-    function nr(rr, Wr) {
-      const or = new Map;
-      for (const xr of rr) {
-        var mr;
-        const rr = Wr(xr);
-        or.set(rr, [...null !== (mr = or.get(rr)) && void 0 !== mr ? mr : [], xr])
+    function Df(ff, tf) {
+      const If = new Map;
+      for (const ef of ff) {
+        var bf;
+        const ff = tf(ef);
+        If.set(ff, [...null !== (bf = If.get(ff)) && void 0 !== bf ? bf : [], ef])
       }
-      return [...or.values()]
+      return [...If.values()]
     }
   },
-  7232: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      return Zr(rr, Wr)
+  7192: (ff, tf, If) => {
+    function bf(ff, tf) {
+      return nf(ff, tf)
     }
 
-    function xr(rr, Wr) {
-      return Zr(Vr(rr), Vr(Wr))
+    function ef(ff, tf) {
+      return nf(Lf(ff), Lf(tf))
     }
 
-    function Vr(rr) {
-      var Wr, or, mr, xr, Vr;
+    function Lf(ff) {
+      var tf, If, bf, ef, Lf;
       return {
-        textureOverrides: null !== (Wr = rr.textureOverrides) && void 0 !== Wr ? Wr : {},
-        modelOverrides: null !== (or = rr.modelOverrides) && void 0 !== or ? or : {},
-        skyBoxes: null !== (mr = rr.skyBoxes) && void 0 !== mr ? mr : {},
-        customCss: null !== (xr = rr.customCss) && void 0 !== xr ? xr : {
+        textureOverrides: null !== (tf = ff.textureOverrides) && void 0 !== tf ? tf : {},
+        modelOverrides: null !== (If = ff.modelOverrides) && void 0 !== If ? If : {},
+        skyBoxes: null !== (bf = ff.skyBoxes) && void 0 !== bf ? bf : {},
+        customCss: null !== (ef = ff.customCss) && void 0 !== ef ? ef : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Vr = rr.animations) && void 0 !== Vr ? Vr : {}
+        animations: null !== (Lf = ff.animations) && void 0 !== Lf ? Lf : {}
       }
     }
 
-    function Zr(rr, Wr) {
-      if (rr === Wr) return !0;
-      if ("object" !== typeof rr || "object" !== typeof Wr || null === rr || null === Wr || Array.isArray(rr) !== Array.isArray(Wr)) return !1;
-      const or = rr,
-        mr = Wr,
-        xr = Object.keys(or);
-      return xr.length === Object.keys(mr).length && xr.every((rr => Object.prototype.hasOwnProperty.call(mr, rr) && Zr(or[rr], mr[rr])))
+    function nf(ff, tf) {
+      if (ff === tf) return !0;
+      if ("object" !== typeof ff || "object" !== typeof tf || null === ff || null === tf || Array.isArray(ff) !== Array.isArray(tf)) return !1;
+      const If = ff,
+        bf = tf,
+        ef = Object.keys(If);
+      return ef.length === Object.keys(bf).length && ef.every((ff => Object.prototype.hasOwnProperty.call(bf, ff) && nf(If[ff], bf[ff])))
     }
-    or.d(Wr, {
-      b: () => xr,
-      c: () => mr
+    If.d(tf, {
+      e: () => ef,
+      i: () => bf
     })
   },
-  7224: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr,
-      e: () => dr
+  7190: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      d: () => Ef
     });
-    var mr = or(2670),
-      xr = or(7232);
-    let Vr = null;
+    var bf = If(2759),
+      ef = If(7192);
+    let Lf = null;
 
-    function Zr(rr) {
-      Vr = {
-        pack: rr.metaData.id === mr.d ? null : rr
+    function nf(ff) {
+      Lf = {
+        pack: ff.metaData.id === bf.b ? null : ff
       }
     }
 
-    function dr(rr) {
-      return !(null === Vr || !(0, xr.c)(Vr.pack, rr)) && (Vr = null, !0)
+    function Ef(ff) {
+      return !(null === Lf || !(0, ef.i)(Lf.pack, ff)) && (Lf = null, !0)
     }
   },
-  7133: () => {}
+  7095: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,290 +1,290 @@
 export const id = 195;
 export const ids = [195];
 export const modules = {
-  40486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Ur,
-      d: () => Dr,
-      h: () => Er,
-      j: () => Kr,
-      k: () => Sr,
-      n: () => pr,
-      r: () => zr
+  40495: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf,
+      i: () => Uf,
+      j: () => uf,
+      k: () => rf,
+      o: () => zf,
+      q: () => Jf,
+      s: () => wf
     });
-    var mr = or(37380),
-      xr = or(3976),
-      Vr = or(3978),
-      Zr = or(11231),
-      dr = or(1725),
-      Rr = or(40055),
-      gr = or(68),
-      Xr = or(79),
-      nr = or(1425);
+    var bf = If(37375),
+      ef = If(3982),
+      Lf = If(3984),
+      nf = If(11211),
+      Ef = If(1761),
+      af = If(40070),
+      df = If(77),
+      sf = If(88),
+      Df = If(1474);
 
-    function Sr() {
-      var rr;
-      return (0, dr.i)(xr.h, (0, xr.y)()), (0, nr.jsx)(nr.Fragment, {
-        children: null === (rr = (0, xr.y)()) || void 0 === rr ? void 0 : rr.content
+    function zf() {
+      var ff;
+      return (0, Ef.f)(ef.h, (0, ef.D)()), (0, Df.jsx)(Df.Fragment, {
+        children: null === (ff = (0, ef.D)()) || void 0 === ff ? void 0 : ff.content
       })
     }
 
-    function Er(rr) {
-      var Wr;
+    function uf(ff) {
+      var tf;
       let {
-        show: or
-      } = rr;
-      (0, dr.i)(xr.h, (0, xr.y)());
-      const Rr = null === (Wr = (0, xr.y)()) || void 0 === Wr ? void 0 : Wr.menu;
-      return (0, gr.useEffect)((() => {
-        var rr;
-        or || (null === Rr || void 0 === Rr || null === (rr = Rr.onClose) || void 0 === rr || rr.call(Rr), (0, Vr.n)())
-      }), [or, Rr]), (0, gr.useEffect)((() => or ? (0, Zr.f)(Vr.w, Vr.e) : void 0), [or]), (0, nr.jsx)(mr.b, {
-        showing: or,
+        show: If
+      } = ff;
+      (0, Ef.f)(ef.h, (0, ef.D)());
+      const af = null === (tf = (0, ef.D)()) || void 0 === tf ? void 0 : tf.menu;
+      return (0, df.useEffect)((() => {
+        var ff;
+        If || (null === af || void 0 === af || null === (ff = af.onClose) || void 0 === ff || ff.call(af), (0, Lf.o)())
+      }), [If, af]), (0, df.useEffect)((() => If ? (0, nf.e)(Lf.w, Lf.h) : void 0), [If]), (0, Df.jsx)(bf.c, {
+        showing: If,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Rr || void 0 === Rr ? void 0 : Rr.content
+        children: null === af || void 0 === af ? void 0 : af.content
       })
     }
-    const Br = new Map;
+    const Xf = new Map;
 
-    function Nr(rr) {
-      let Wr = Br.get(rr);
-      return Wr || (Wr = new Rr.d, Br.set(rr, Wr)), Wr
+    function of(ff) {
+      let tf = Xf.get(ff);
+      return tf || (tf = new af.d, Xf.set(ff, tf)), tf
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        placement: Wr = "bottom"
-      } = rr;
-      const or = (0, gr.useRef)(null);
-      return (0, gr.useLayoutEffect)((() => Nr(Wr).claim(or.current)), [Wr]), (0, nr.jsx)("div", {
-        ref: or,
-        id: `clientGameHud-${Wr}`,
+        placement: tf = "bottom"
+      } = ff;
+      const If = (0, df.useRef)(null);
+      return (0, df.useLayoutEffect)((() => of(tf).claim(If.current)), [tf]), (0, Df.jsx)("div", {
+        ref: If,
+        id: `clientGameHud-${tf}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zr(rr) {
-      return (0, Rr.h)(Nr(rr))
+    function wf(ff) {
+      return (0, af.g)(of(ff))
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        children: Wr,
-        placement: or = "bottom"
-      } = rr;
-      const mr = zr(or);
-      return mr ? (0, Xr.createPortal)(Wr, mr) : null
+        children: tf,
+        placement: If = "bottom"
+      } = ff;
+      const bf = wf(If);
+      return bf ? (0, sf.createPortal)(tf, bf) : null
     }
-    const pr = new Rr.d;
+    const Jf = new af.d;
 
-    function Kr() {
-      const rr = (0, Rr.h)(pr);
-      return (0, nr.jsx)("div", {
+    function rf() {
+      const ff = (0, af.g)(Jf);
+      return (0, Df.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === rr ? void 0 : {
-          "--top-hud-floor": `${rr}px`
+        style: null === ff ? void 0 : {
+          "--top-hud-floor": `${ff}px`
         },
-        children: (0, nr.jsx)(Ur, {
+        children: (0, Df.jsx)(Cf, {
           placement: "topCentre"
         })
       })
     }
   },
-  37380: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr
+  37375: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(6273),
-      xr = or(6278);
+    var bf = If(6279),
+      ef = If(6282);
 
-    function Vr(rr) {
+    function Lf(ff) {
       let {
-        children: Wr,
-        showing: or,
-        globallyUniqueKey: Vr,
-        alwaysMountChildren: Zr = !1,
-        doGameplayStartStopOnShow: dr = !0,
-        keepsMovement: Rr = !1
-      } = rr;
-      return (0, xr.b)(!0, or, Vr, Rr), (0, mr.d)(dr, or), or || Zr ? Wr : null
+        children: tf,
+        showing: If,
+        globallyUniqueKey: Lf,
+        alwaysMountChildren: nf = !1,
+        doGameplayStartStopOnShow: Ef = !0,
+        keepsMovement: af = !1
+      } = ff;
+      return (0, ef.d)(!0, If, Lf, af), (0, bf.b)(Ef, If), If || nf ? tf : null
     }
   },
-  11231: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      f: () => xr
+  11211: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      e: () => ef
     });
-    let mr = null;
-    const xr = function(rr) {
-        const Wr = {
-          cycle: rr,
+    let bf = null;
+    const ef = function(ff) {
+        const tf = {
+          cycle: ff,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mr = Wr, () => {
-          mr === Wr && (mr = null)
+        return bf = tf, () => {
+          bf === tf && (bf = null)
         }
       },
-      Vr = () => {
-        var rr;
-        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
+      Lf = () => {
+        var ff;
+        return null !== (ff = bf) && void 0 !== ff && ff.canCycle() ? bf.cycle : null
       }
   },
-  66473: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      Smp2OnboardingUi: () => Nr
+  66658: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      Smp2OnboardingUi: () => of
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(64103),
-      dr = or(25),
-      Rr = or(40486),
-      gr = or(3732),
-      Xr = or(2439),
-      nr = or(4869),
-      Sr = or(20),
-      Er = or(64100),
-      Br = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(64332),
+      Ef = If(28),
+      af = If(40495),
+      df = If(3716),
+      sf = If(2535),
+      Df = If(4828),
+      zf = If(22),
+      uf = If(64323),
+      Xf = If(1474);
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        store: Wr
-      } = rr;
-      const or = function(rr) {
-          const [Wr, or] = (0, mr.useState)((() => rr.get()));
-          return (0, mr.useEffect)((() => {
-            const Wr = dr.l.subscribe(Er.d, (rr => {
-              or(rr)
+        store: tf
+      } = ff;
+      const If = function(ff) {
+          const [tf, If] = (0, bf.useState)((() => ff.get()));
+          return (0, bf.useEffect)((() => {
+            const tf = Ef.f.subscribe(uf.e, (ff => {
+              If(ff)
             }));
-            return or(rr.get()), () => {
-              dr.l.unsubscribe(Wr)
+            return If(ff.get()), () => {
+              Ef.f.unsubscribe(tf)
             }
-          }), [rr]), Wr
-        }(Wr),
-        xr = (0, nr.d)(),
+          }), [ff]), tf
+        }(tf),
+        ef = (0, Df.e)(),
         {
-          openInGameMenuName: Vr,
-          openEverythingMenuName: Zr
-        } = (0, Sr.s)(["openInGameMenuName", "openEverythingMenuName"]),
-        Nr = !xr && null === Vr && null === Zr;
-      (0, mr.useEffect)((() => {
-        Wr.setShowing(Nr)
-      }), [Wr, Nr]);
-      const zr = Boolean(or.path);
-      return (0, mr.useEffect)((() => {
-        if (zr) return (0, gr.f)()
-      }), [zr]), Nr ? (0, Br.jsxs)(Br.Fragment, {
-        children: [or.path && (0, Br.jsx)(Rr.d, {
+          openInGameMenuName: Lf,
+          openEverythingMenuName: nf
+        } = (0, zf.m)(["openInGameMenuName", "openEverythingMenuName"]),
+        of = !ef && null === Lf && null === nf;
+      (0, bf.useEffect)((() => {
+        tf.setShowing(of)
+      }), [tf, of]);
+      const wf = Boolean(If.path);
+      return (0, bf.useEffect)((() => {
+        if (wf) return (0, df.e)()
+      }), [wf]), of ? (0, Xf.jsxs)(Xf.Fragment, {
+        children: [If.path && (0, Xf.jsx)(af.i, {
           placement: "topRight",
-          children: (0, Br.jsx)(Ur, {
-            path: or.path
+          children: (0, Xf.jsx)(Cf, {
+            path: If.path
           })
-        }), or.reward && (0, Br.jsxs)("div", {
+        }), If.reward && (0, Xf.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${Er.f}ms`
+            "--smp2-reward-show-ms": `${uf.g}ms`
           },
-          children: [(0, Br.jsx)("span", {
+          children: [(0, Xf.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Br.jsx)("div", {
+          }), (0, Xf.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Br.jsx)(Xr.b, {
-              itemName: or.reward.icon,
+            children: (0, Xf.jsx)(sf.c, {
+              itemName: If.reward.icon,
               amount: 1
             })
-          }), (0, Br.jsxs)("div", {
+          }), (0, Xf.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Br.jsx)("strong", {
-              children: or.reward.title
-            }), (0, Br.jsx)("span", {
-              children: or.reward.text
+            children: [(0, Xf.jsx)("strong", {
+              children: If.reward.title
+            }), (0, Xf.jsx)("span", {
+              children: If.reward.text
             })]
           })]
-        }, or.reward.id)]
+        }, If.reward.id)]
       }) : null
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        path: Wr
-      } = rr;
-      const or = Wr.steps[Wr.step],
-        mr = (0, Zr.h)(or);
-      return (0, Br.jsxs)("div", {
+        path: tf
+      } = ff;
+      const If = tf.steps[tf.step],
+        bf = (0, nf.m)(If);
+      return (0, Xf.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, Br.jsx)("span", {
+        children: [(0, Xf.jsx)("span", {
           className: "Smp2PathTitle",
-          children: Wr.title
-        }), (0, Br.jsx)("div", {
+          children: tf.title
+        }), (0, Xf.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: Wr.steps.map(((rr, or) => (0, Br.jsx)("span", {
-            className: Vr()("Smp2PathSegment", {
-              Filled: or < Wr.step,
-              Current: or === Wr.step
+          children: tf.steps.map(((ff, If) => (0, Xf.jsx)("span", {
+            className: Lf()("Smp2PathSegment", {
+              Filled: If < tf.step,
+              Current: If === tf.step
             })
-          }, rr.key)))
-        }), (0, Br.jsxs)("div", {
+          }, ff.key)))
+        }), (0, Xf.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Br.jsx)("div", {
+          children: [(0, Xf.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, Br.jsx)(Xr.b, {
-              itemName: or.icon,
+            children: (0, Xf.jsx)(sf.c, {
+              itemName: If.icon,
               amount: 1
             })
-          }), (0, Br.jsx)("span", {
+          }), (0, Xf.jsx)("span", {
             className: "Smp2PathStepText",
-            children: or.text
-          }), mr > 1 && (0, Br.jsxs)("span", {
+            children: If.text
+          }), bf > 1 && (0, Xf.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [Wr.progress, "/", mr]
+            children: [tf.progress, "/", bf]
           })]
-        }, `${Wr.step}`)]
+        }, `${tf.step}`)]
       })
     }
   },
-  40055: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      h: () => Vr
+  40070: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      g: () => Lf
     });
-    var mr = or(68);
-    class xr {
+    var bf = If(77);
+    class ef {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(rr) {
-        if (rr !== this.value) {
-          this.value = rr;
-          for (const rr of this.listeners) rr()
+      set(ff) {
+        if (ff !== this.value) {
+          this.value = ff;
+          for (const ff of this.listeners) ff()
         }
       }
-      claim(rr) {
-        return this.set(rr), () => {
-          this.value === rr && this.set(null)
+      claim(ff) {
+        return this.set(ff), () => {
+          this.value === ff && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
     }
 
-    function Vr(rr) {
-      const [Wr, or] = (0, mr.useState)((() => rr.get()));
-      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
-        or(rr.get())
-      })))), [rr]), Wr
+    function Lf(ff) {
+      const [tf, If] = (0, bf.useState)((() => ff.get()));
+      return (0, bf.useEffect)((() => (If(ff.get()), ff.subscribe((() => {
+        If(ff.get())
+      })))), [ff]), tf
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

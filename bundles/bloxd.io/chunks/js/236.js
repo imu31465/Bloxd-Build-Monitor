@@ -1,848 +1,847 @@
 export const id = 236;
 export const ids = [236];
 export const modules = {
-  40052: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => SW
+  40068: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => Xt
     });
-    var mr = or(68),
-      xr = or(1820),
-      Vr = or(423),
-      Zr = or(721),
-      dr = or(1904),
-      Rr = or(1398),
-      gr = or(1842),
-      Xr = or(1793),
-      nr = or(4988);
-    const Sr = {
+    var bf = If(77),
+      ef = If(1853),
+      Lf = If(452),
+      nf = If(753),
+      Ef = If(1954),
+      af = If(1447),
+      df = If(1879),
+      sf = If(1827),
+      Df = If(4969);
+    const zf = {
       retries: 2,
       minTimeout: 2e3
     };
-    var Er = or(1259),
-      Br = or(1902),
-      Nr = or(1267),
-      Ur = or(2286),
-      zr = or(1329),
-      Dr = or(400),
-      pr = or(4133),
-      Kr = or(5832),
-      Lr = or(1743),
-      lr = or(1733),
-      Qr = or(1806),
-      Fr = or(4475),
-      ar = or(4512),
-      Cr = or(16553),
-      Ar = or(3749),
-      fr = or(1247),
-      wr = or.n(fr),
-      Or = or(1644),
-      kr = or(1425);
+    var uf = If(1297),
+      Xf = If(1952),
+      of = If(1299),
+      Cf = If(2373),
+      wf = If(1379),
+      Uf = If(429),
+      Jf = If(4153),
+      rf = If(5823),
+      Tf = If(1776),
+      Of = If(1768),
+      kf = If(1845),
+      Kf = If(4458),
+      lf = If(4486),
+      Bf = If(16601),
+      Qf = If(3746),
+      Yf = If(1293),
+      Af = If.n(Yf),
+      Sf = If(1686),
+      Vf = If(1474);
 
-    function hr(rr) {
+    function jf(ff) {
       let {
-        icon: Wr,
-        label: or,
-        value: mr,
-        tone: xr
-      } = rr;
-      return (0, kr.jsxs)("div", {
-        className: `PlayerProfileStat PlayerProfileStat--${xr}`,
-        children: [(0, kr.jsx)(Or.e, {
-          name: Wr,
+        icon: tf,
+        label: If,
+        value: bf,
+        tone: ef
+      } = ff;
+      return (0, Vf.jsxs)("div", {
+        className: `PlayerProfileStat PlayerProfileStat--${ef}`,
+        children: [(0, Vf.jsx)(Sf.b, {
+          name: tf,
           className: "PlayerProfileStatIcon"
-        }), (0, kr.jsxs)("div", {
+        }), (0, Vf.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: or
-          }), (0, kr.jsx)("div", {
+            children: If
+          }), (0, Vf.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: mr
+            children: bf
           })]
         })]
       })
     }
-    var cr = or(37228),
-      br = or(6234);
-    var Gr = or(5452),
-      tr = or(1618),
-      er = or(6291),
-      Ir = or(6297),
-      vr = or(6289);
+    var Rf = If(37236),
+      Pf = If(6224);
+    var yf = If(5414),
+      mf = If(1651),
+      hf = If(6300),
+      vf = If(6304),
+      Nf = If(6296);
 
-    function Mr(rr, Wr, or) {
-      const mr = [];
-      for (let xr = or - (0, br.v)(or); xr + br.e > Wr; xr -= br.e) {
-        const Vr = [];
-        for (let mr = xr; mr < xr + br.e; mr++) Vr.push(mr < Wr || mr > or ? null : {
-          day: mr,
-          played: rr.has(mr)
+    function Gf(ff, tf, If) {
+      const bf = [];
+      for (let ef = If - (0, Pf.u)(If); ef + Pf.d > tf; ef -= Pf.d) {
+        const Lf = [];
+        for (let bf = ef; bf < ef + Pf.d; bf++) Lf.push(bf < tf || bf > If ? null : {
+          day: bf,
+          played: ff.has(bf)
         });
-        mr.push({
-          start: xr,
-          days: Vr
+        bf.push({
+          start: ef,
+          days: Lf
         })
       }
-      return mr
+      return bf
     }
-    const Jr = {
+    const Zf = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function qr(rr) {
-      return rr instanceof HTMLElement && void 0 !== rr.dataset.day ? {
-        element: rr,
-        day: Number(rr.dataset.day)
+    function xf(ff) {
+      return ff instanceof HTMLElement && void 0 !== ff.dataset.day ? {
+        element: ff,
+        day: Number(ff.dataset.day)
       } : null
     }
-    const Hr = (0, mr.memo)((function(rr) {
-        var Wr, or, xr, Zr;
+    const Mf = (0, bf.memo)((function(ff) {
+        var tf, If, ef, nf;
         let {
-          playDays: dr,
-          hidden: Rr,
-          extraPlayedDay: gr,
-          visibility: Xr,
-          onVisibilityChange: nr,
-          userContext: Sr,
-          ownStreak: Er,
-          streakSaveWaitMs: Br,
-          lastInGameDays: Nr,
-          onStreakSaved: Ur
-        } = rr;
+          playDays: Ef,
+          hidden: af,
+          extraPlayedDay: df,
+          visibility: sf,
+          onVisibilityChange: Df,
+          userContext: zf,
+          ownStreak: uf,
+          streakSaveWaitMs: Xf,
+          lastInGameDays: of,
+          onStreakSaved: Cf
+        } = ff;
         const {
-          t: Dr,
-          selectedLanguage: pr
-        } = (0, zr.v)(), [Kr, Lr] = (0, mr.useState)("last12Months"), [lr, Qr] = (0, mr.useState)(null), [Fr, ar] = (0, mr.useState)(null), {
-          played: Cr,
-          lastDay: Ar
-        } = (0, mr.useMemo)((() => {
-          const rr = new Set((0, br.u)(dr));
-          return null !== gr && rr.add(gr), {
-            played: rr,
-            lastDay: Math.max((0, br.s)(), ...rr)
+          t: Uf,
+          selectedLanguage: Jf
+        } = (0, wf.B)(), [rf, Tf] = (0, bf.useState)("last12Months"), [Of, kf] = (0, bf.useState)(null), [Kf, lf] = (0, bf.useState)(null), {
+          played: Bf,
+          lastDay: Qf
+        } = (0, bf.useMemo)((() => {
+          const ff = new Set((0, Pf.r)(Ef));
+          return null !== df && ff.add(df), {
+            played: ff,
+            lastDay: Math.max((0, Pf.o)(), ...ff)
           }
-        }), [dr, gr]), fr = (0, mr.useMemo)((() => new Set(null === Er || void 0 === Er ? void 0 : Er.savedPlayDays)), [null === Er || void 0 === Er ? void 0 : Er.savedPlayDays]), Or = (0, mr.useMemo)((() => new Set(null === Er || void 0 === Er ? void 0 : Er.frozenPlayDays)), [null === Er || void 0 === Er ? void 0 : Er.frozenPlayDays]), hr = null !== (Wr = null === Er || void 0 === Er ? void 0 : Er.streakSavePrice) && void 0 !== Wr ? Wr : null, cr = null !== (or = null === Er || void 0 === Er ? void 0 : Er.streakFreezePrice) && void 0 !== or ? or : null, Hr = null !== hr, ur = (0, mr.useMemo)((() => {
-          if (!Hr) return null;
-          const rr = function(rr, Wr) {
-            let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let mr = Wr - 1; mr >= Wr - or; mr--)
-              if (!rr.has(mr)) return rr.has(mr - 1) ? mr : null;
+        }), [Ef, df]), Yf = (0, bf.useMemo)((() => new Set(null === uf || void 0 === uf ? void 0 : uf.savedPlayDays)), [null === uf || void 0 === uf ? void 0 : uf.savedPlayDays]), Sf = (0, bf.useMemo)((() => new Set(null === uf || void 0 === uf ? void 0 : uf.frozenPlayDays)), [null === uf || void 0 === uf ? void 0 : uf.frozenPlayDays]), jf = null !== (tf = null === uf || void 0 === uf ? void 0 : uf.streakSavePrice) && void 0 !== tf ? tf : null, Rf = null !== (If = null === uf || void 0 === uf ? void 0 : uf.streakFreezePrice) && void 0 !== If ? If : null, Mf = null !== jf, Wf = (0, bf.useMemo)((() => {
+          if (!Mf) return null;
+          const ff = function(ff, tf) {
+            let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            for (let bf = tf - 1; bf >= tf - If; bf--)
+              if (!ff.has(bf)) return ff.has(bf - 1) ? bf : null;
             return null
-          }(new Set((0, br.u)(dr)), Ar);
-          return null !== rr && null !== Nr && rr >= Nr.first && rr <= Nr.last ? null : rr
-        }), [Hr, dr, Ar, Nr]), Tr = null !== ur || null !== cr, [Yr, sr] = (0, mr.useState)(0), yr = (0, mr.useMemo)((() => {
-          var rr;
-          const Wr = null === Nr ? null : null !== (rr = Nr.endedAt) && void 0 !== rr ? rr : Date.now(),
-            or = Math.max(Date.now() + Br, null === Wr ? 0 : Wr + 3e5);
-          return or > Date.now() ? or : null
-        }), [Br, Nr, dr, Yr]);
-        (0, mr.useEffect)((() => {
-          if (null === yr || !Tr) return;
-          const rr = setTimeout((() => {
-            Ur().finally((() => {
-              sr((rr => rr + 1))
+          }(new Set((0, Pf.r)(Ef)), Qf);
+          return null !== ff && null !== of && ff >= of.first && ff <= of.last ? null : ff
+        }), [Mf, Ef, Qf, of]), qf = null !== Wf || null !== Rf, [gf, pf] = (0, bf.useState)(0), Ff = (0, bf.useMemo)((() => {
+          var ff;
+          const tf = null === of ? null : null !== (ff = of.endedAt) && void 0 !== ff ? ff : Date.now(),
+            If = Math.max(Date.now() + Xf, null === tf ? 0 : tf + 3e5);
+          return If > Date.now() ? If : null
+        }), [Xf, of, Ef, gf]);
+        (0, bf.useEffect)((() => {
+          if (null === Ff || !qf) return;
+          const ff = setTimeout((() => {
+            Cf().finally((() => {
+              pf((ff => ff + 1))
             }))
-          }), yr - Date.now());
+          }), Ff - Date.now());
           return () => {
-            clearTimeout(rr)
+            clearTimeout(ff)
           }
-        }), [yr, Tr, Ur]);
-        const ir = (0, mr.useCallback)(((rr, Wr) => {
-            ar(null === rr ? null : {
-              refusal: rr,
-              day: Wr
+        }), [Ff, qf, Cf]);
+        const Hf = (0, bf.useCallback)(((ff, tf) => {
+            lf(null === ff ? null : {
+              refusal: ff,
+              day: tf
             })
           }), []),
-          [Pr, jr] = (0, mr.useState)(null),
-          rW = null === Fr || null === ur || Fr.day !== ur && "dayChanged" !== Fr.refusal || "inGame" === Fr.refusal && null === yr ? null : Fr.refusal,
-          WW = (0, br.z)(Ar),
+          [ft, tt] = (0, bf.useState)(null),
+          It = null === Kf || null === Wf || Kf.day !== Wf && "dayChanged" !== Kf.refusal || "inGame" === Kf.refusal && null === Ff ? null : Kf.refusal,
+          bt = (0, Pf.x)(Qf),
           {
-            weeks: oW,
-            daysPlayed: mW,
-            streak: xW
-          } = (0, mr.useMemo)((() => {
+            weeks: et,
+            daysPlayed: Lt,
+            streak: nt
+          } = (0, bf.useMemo)((() => {
             const {
-              first: rr,
-              last: Wr
-            } = (0, br.p)(Kr, Ar);
-            let or = 0;
-            for (const mr of Cr) mr >= rr && mr <= Wr && !Or.has(mr) && or++;
+              first: ff,
+              last: tf
+            } = (0, Pf.k)(rf, Qf);
+            let If = 0;
+            for (const bf of Bf) bf >= ff && bf <= tf && !Sf.has(bf) && If++;
             return {
-              weeks: Mr(Cr, rr, Wr),
-              daysPlayed: or,
-              streak: (0, br.m)(Cr, Ar)
+              weeks: Gf(Bf, ff, tf),
+              daysPlayed: If,
+              streak: (0, Pf.h)(Bf, Qf)
             }
-          }), [Cr, Ar, Kr, Or]),
-          VW = (0, mr.useMemo)((() => {
-            const rr = [{
+          }), [Bf, Qf, rf, Sf]),
+          Et = (0, bf.useMemo)((() => {
+            const ff = [{
               value: "last12Months",
-              label: Dr("homePage:profileDaysPlayedLast12Months")
+              label: Uf("homePage:profileDaysPlayedLast12Months")
             }];
-            for (let Wr = WW; Wr >= br.i; Wr--) rr.push({
-              value: String(Wr),
-              label: String(Wr)
+            for (let tf = bt; tf >= Pf.g; tf--) ff.push({
+              value: String(tf),
+              label: String(tf)
             });
-            return rr
-          }), [WW, Dr]),
-          ZW = (0, mr.useMemo)((() => new Intl.DateTimeFormat(pr.code, {
+            return ff
+          }), [bt, Uf]),
+          dt = (0, bf.useMemo)((() => new Intl.DateTimeFormat(Jf.code, {
             month: "short",
             timeZone: "UTC"
-          })), [pr.code]),
-          dW = (0, mr.useMemo)((() => br.D.map((rr => ({
-            value: rr,
-            label: Dr(Jr[rr])
-          })))), [Dr]),
-          RW = (0, mr.useCallback)((rr => {
-            if ("mouse" !== rr.pointerType) return;
-            const Wr = qr(rr.target),
-              or = rr.target === rr.currentTarget || rr.target instanceof HTMLElement && rr.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === Wr && or || Qr(Wr)
+          })), [Jf.code]),
+          ct = (0, bf.useMemo)((() => Pf.B.map((ff => ({
+            value: ff,
+            label: Uf(Zf[ff])
+          })))), [Uf]),
+          st = (0, bf.useCallback)((ff => {
+            if ("mouse" !== ff.pointerType) return;
+            const tf = xf(ff.target),
+              If = ff.target === ff.currentTarget || ff.target instanceof HTMLElement && ff.target.classList.contains("PlayerProfilePlayGraphWeek");
+            null === tf && If || kf(tf)
           }), []),
-          gW = (0, mr.useCallback)((rr => {
-            "mouse" === rr.pointerType && Qr(null)
+          Dt = (0, bf.useCallback)((ff => {
+            "mouse" === ff.pointerType && kf(null)
           }), []),
-          XW = (0, mr.useCallback)((rr => {
-            Qr(qr(rr.target))
+          zt = (0, bf.useCallback)((ff => {
+            kf(xf(ff.target))
           }), []),
-          nW = (0, mr.useCallback)((() => {
-            Qr(null)
+          ut = (0, bf.useCallback)((() => {
+            kf(null)
           }), []);
-        return (0, kr.jsxs)("div", {
+        return (0, Vf.jsxs)("div", {
           className: "PlayerProfilePlayGraph",
-          children: [Rr && (0, kr.jsxs)(kr.Fragment, {
-            children: [(0, kr.jsx)("div", {
+          children: [af && (0, Vf.jsxs)(Vf.Fragment, {
+            children: [(0, Vf.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: Dr("homePage:profileDaysPlayed")
-            }), (0, kr.jsx)("div", {
+              children: Uf("homePage:profileDaysPlayed")
+            }), (0, Vf.jsx)("div", {
               className: "PlayerProfilePlayGraphHidden",
-              children: Dr("homePage:profileDaysPlayedHidden")
+              children: Uf("homePage:profileDaysPlayedHidden")
             })]
-          }), !Rr && (0, kr.jsxs)(kr.Fragment, {
-            children: [(0, kr.jsxs)("div", {
+          }), !af && (0, Vf.jsxs)(Vf.Fragment, {
+            children: [(0, Vf.jsxs)("div", {
               className: "PlayerProfilePlayGraphHeader",
-              children: [(0, kr.jsx)("div", {
+              children: [(0, Vf.jsx)("div", {
                 className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === mW ? Dr("homePage:profileDaysPlayedCountOne") : Dr("homePage:profileDaysPlayedCount", {
-                  count: mW.toLocaleString(pr.code)
+                children: 1 === Lt ? Uf("homePage:profileDaysPlayedCountOne") : Uf("homePage:profileDaysPlayedCount", {
+                  count: Lt.toLocaleString(Jf.code)
                 })
-              }), xW > 0 && (0, kr.jsx)("div", {
+              }), nt > 0 && (0, Vf.jsx)("div", {
                 className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: Dr("homePage:profileDaysPlayedStreak", {
-                  count: xW.toLocaleString(pr.code)
+                children: Uf("homePage:profileDaysPlayedStreak", {
+                  count: nt.toLocaleString(Jf.code)
                 })
-              }), (null !== hr || null !== cr) && (0, kr.jsxs)("div", {
+              }), (null !== jf || null !== Rf) && (0, Vf.jsxs)("div", {
                 className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== ur && null !== hr && (0, kr.jsx)(Ir.d, {
-                  day: ur,
-                  today: Ar,
-                  played: Cr,
-                  price: hr,
-                  disabled: null !== yr,
-                  userContext: Sr,
-                  onSaved: Ur,
-                  onError: ir
-                }), null !== cr && (0, kr.jsx)(vr.d, {
-                  held: null !== (xr = null === Er || void 0 === Er ? void 0 : Er.streakFreezes) && void 0 !== xr ? xr : 0,
-                  price: cr,
-                  disabled: null !== yr,
-                  userContext: Sr,
-                  onBought: Ur,
-                  onError: jr
+                children: [null !== Wf && null !== jf && (0, Vf.jsx)(vf.d, {
+                  day: Wf,
+                  today: Qf,
+                  played: Bf,
+                  price: jf,
+                  disabled: null !== Ff,
+                  userContext: zf,
+                  onSaved: Cf,
+                  onError: Hf
+                }), null !== Rf && (0, Vf.jsx)(Nf.d, {
+                  held: null !== (ef = null === uf || void 0 === uf ? void 0 : uf.streakFreezes) && void 0 !== ef ? ef : 0,
+                  price: Rf,
+                  disabled: null !== Ff,
+                  userContext: zf,
+                  onBought: Cf,
+                  onError: tt
                 })]
-              }), (0, kr.jsxs)("div", {
+              }), (0, Vf.jsxs)("div", {
                 className: "PlayerProfilePlayGraphControls",
-                children: [(0, kr.jsx)(Gr.e, {
-                  options: VW,
-                  value: null !== (Zr = VW.find((rr => rr.value === String(Kr)))) && void 0 !== Zr ? Zr : VW[0],
-                  onChange: rr => {
-                    Qr(null), Lr("last12Months" === rr.value ? "last12Months" : Number(rr.value))
+                children: [(0, Vf.jsx)(yf.d, {
+                  options: Et,
+                  value: null !== (nf = Et.find((ff => ff.value === String(rf)))) && void 0 !== nf ? nf : Et[0],
+                  onChange: ff => {
+                    kf(null), Tf("last12Months" === ff.value ? "last12Months" : Number(ff.value))
                   },
                   compact: !0,
                   keyboard: !0
-                }), null !== Xr && (0, kr.jsx)(Gr.e, {
-                  options: dW,
-                  value: Xr,
-                  label: Dr("homePage:profileVisibility"),
-                  onChange: rr => {
-                    rr.value !== Xr && nr(rr.value)
+                }), null !== sf && (0, Vf.jsx)(yf.d, {
+                  options: ct,
+                  value: sf,
+                  label: Uf("homePage:profileVisibility"),
+                  onChange: ff => {
+                    ff.value !== sf && Df(ff.value)
                   },
                   compact: !0,
                   keyboard: !0
                 })]
               })]
-            }), (0, kr.jsx)("div", {
+            }), (0, Vf.jsx)("div", {
               className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: RW,
-              onPointerLeave: gW,
-              onClick: XW,
-              children: oW.map((rr => {
+              onPointerOver: st,
+              onPointerLeave: Dt,
+              onClick: zt,
+              children: et.map((ff => {
                 let {
-                  start: Wr,
-                  days: or
-                } = rr;
-                const mr = function(rr) {
-                  for (const Wr of rr)
-                    if (null !== Wr && 1 === new Date(Wr.day * Vr.i).getUTCDate()) return Wr.day;
+                  start: tf,
+                  days: If
+                } = ff;
+                const bf = function(ff) {
+                  for (const tf of ff)
+                    if (null !== tf && 1 === new Date(tf.day * Lf.j).getUTCDate()) return tf.day;
                   return null
-                }(or);
-                return (0, kr.jsxs)("div", {
+                }(If);
+                return (0, Vf.jsxs)("div", {
                   className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, kr.jsx)("div", {
+                  children: [(0, Vf.jsx)("div", {
                     className: "PlayerProfilePlayGraphMonth",
-                    children: null === mr ? null : ZW.format(mr * Vr.i)
-                  }), or.map(((rr, Wr) => (0, kr.jsx)("div", {
-                    className: wr()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === rr || void 0 === rr ? void 0 : rr.played,
-                      PlayerProfilePlayGraphSaved: null !== rr && fr.has(rr.day),
-                      PlayerProfilePlayGraphFrozen: null !== rr && Or.has(rr.day),
-                      PlayerProfilePlayGraphOutside: null === rr,
-                      PlayerProfilePlayGraphShown: null !== rr && rr.day === (null === lr || void 0 === lr ? void 0 : lr.day)
+                    children: null === bf ? null : dt.format(bf * Lf.j)
+                  }), If.map(((ff, tf) => (0, Vf.jsx)("div", {
+                    className: Af()("PlayerProfilePlayGraphDay", {
+                      PlayerProfilePlayGraphPlayed: null === ff || void 0 === ff ? void 0 : ff.played,
+                      PlayerProfilePlayGraphSaved: null !== ff && Yf.has(ff.day),
+                      PlayerProfilePlayGraphFrozen: null !== ff && Sf.has(ff.day),
+                      PlayerProfilePlayGraphOutside: null === ff,
+                      PlayerProfilePlayGraphShown: null !== ff && ff.day === (null === Of || void 0 === Of ? void 0 : Of.day)
                     }),
-                    "data-day": null === rr ? void 0 : rr.day
-                  }, Wr)))]
-                }, Wr)
+                    "data-day": null === ff ? void 0 : ff.day
+                  }, tf)))]
+                }, tf)
               }))
-            }), null !== lr && (0, kr.jsx)(tr.i, {
-              reference: lr.element,
+            }), null !== Of && (0, Vf.jsx)(mf.d, {
+              reference: Of.element,
               placement: "top",
               className: "",
-              onPressOutside: nW,
-              children: Or.has(lr.day) ? Dr("streakSave:frozenDay", {
-                day: (0, er.d)(pr.code, lr.day)
-              }) : fr.has(lr.day) ? Dr("streakSave:savedDay", {
-                day: (0, er.d)(pr.code, lr.day)
-              }) : (0, er.d)(pr.code, lr.day)
-            }), null !== rW && (0, kr.jsx)(Ir.e, {
-              refusal: rW
-            }), null === rW && null !== Pr && (0, kr.jsx)(Ir.e, {
-              refusal: Pr
-            }), null === rW && null === Pr && Tr && null !== yr && (0, kr.jsx)(Ir.i, {})]
+              onPressOutside: ut,
+              children: Sf.has(Of.day) ? Uf("streakSave:frozenDay", {
+                day: (0, hf.d)(Jf.code, Of.day)
+              }) : Yf.has(Of.day) ? Uf("streakSave:savedDay", {
+                day: (0, hf.d)(Jf.code, Of.day)
+              }) : (0, hf.d)(Jf.code, Of.day)
+            }), null !== It && (0, Vf.jsx)(vf.e, {
+              refusal: It
+            }), null === It && null !== ft && (0, Vf.jsx)(vf.e, {
+              refusal: ft
+            }), null === It && null === ft && qf && null !== Ff && (0, Vf.jsx)(vf.i, {})]
           })]
         })
       })),
-      ur = ["playDays", "timePlayed", "matchesPlayed"],
-      Tr = br.D;
-    var Yr = or(1604),
-      sr = or(40055),
-      yr = or(4618);
-    const ir = {
+      Wf = ["playDays", "timePlayed", "matchesPlayed"],
+      qf = Pf.B;
+    var gf = If(1641),
+      pf = If(40070),
+      Ff = If(4573);
+    const Hf = {
       playDays: "homePage:profileDaysPlayed",
       timePlayed: "homePage:profileTimePlayed",
       matchesPlayed: "homePage:profileMatchesPlayed"
     };
 
-    function Pr(rr) {
+    function ft(ff) {
       let {
-        privacy: Wr,
-        setVisibility: or
-      } = rr;
+        privacy: tf,
+        setVisibility: If
+      } = ff;
       const {
-        t: xr
-      } = (0, zr.v)(), Vr = (0, sr.h)(Wr), Zr = (0, mr.useMemo)((() => Tr.map((rr => ({
-        value: rr,
-        label: xr(Jr[rr])
-      })))), [xr]);
-      return (0, kr.jsxs)("div", {
+        t: ef
+      } = (0, wf.B)(), Lf = (0, pf.g)(tf), nf = (0, bf.useMemo)((() => qf.map((ff => ({
+        value: ff,
+        label: ef(Zf[ff])
+      })))), [ef]);
+      return (0, Vf.jsxs)("div", {
         className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, kr.jsx)("div", {
+        children: [(0, Vf.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: xr("homePage:profilePrivacy")
-        }), (0, kr.jsx)("div", {
+          children: ef("homePage:profilePrivacy")
+        }), (0, Vf.jsx)("div", {
           className: "PlayerProfilePrivacySections",
-          children: ur.map((rr => {
-            var Wr;
-            return (0, kr.jsxs)("div", {
+          children: Wf.map((ff => {
+            var tf;
+            return (0, Vf.jsxs)("div", {
               className: "PlayerProfilePrivacySection",
-              children: [(0, kr.jsx)("div", {
+              children: [(0, Vf.jsx)("div", {
                 className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-                children: xr(ir[rr])
-              }), (0, kr.jsx)(yr.e, {
-                options: Zr,
-                value: null !== (Wr = null === Vr || void 0 === Vr ? void 0 : Vr[rr]) && void 0 !== Wr ? Wr : null,
-                onChange: Wr => {
-                  or(rr, Wr)
+                children: ef(Hf[ff])
+              }), (0, Vf.jsx)(Ff.b, {
+                options: nf,
+                value: null !== (tf = null === Lf || void 0 === Lf ? void 0 : Lf[ff]) && void 0 !== tf ? tf : null,
+                onChange: tf => {
+                  If(ff, tf)
                 },
-                ariaLabel: xr(ir[rr])
+                ariaLabel: ef(Hf[ff])
               })]
-            }, rr)
+            }, ff)
           }))
         })]
       })
     }
 
-    function jr(rr) {
+    function tt(ff) {
       let {
-        privacy: Wr,
-        setVisibility: or
-      } = rr;
+        privacy: tf,
+        setVisibility: If
+      } = ff;
       const {
-        t: xr
-      } = (0, zr.v)(), Vr = (0, mr.useMemo)((() => new sr.d), []);
-      (0, mr.useEffect)((() => {
-        Vr.set(Wr)
-      }), [Vr, Wr]);
-      const Zr = (0, mr.useRef)(or);
-      Zr.current = or;
-      const dr = (0, mr.useRef)(null);
-      return (0, mr.useEffect)((() => () => {
-        var rr;
-        null === (rr = dr.current) || void 0 === rr || rr.tearDownNotification()
-      }), []), (0, kr.jsxs)("button", {
+        t: ef
+      } = (0, wf.B)(), Lf = (0, bf.useMemo)((() => new pf.d), []);
+      (0, bf.useEffect)((() => {
+        Lf.set(tf)
+      }), [Lf, tf]);
+      const nf = (0, bf.useRef)(If);
+      nf.current = If;
+      const Ef = (0, bf.useRef)(null);
+      return (0, bf.useEffect)((() => () => {
+        var ff;
+        null === (ff = Ef.current) || void 0 === ff || ff.tearDownNotification()
+      }), []), (0, Vf.jsxs)("button", {
         type: "button",
         className: "PlayerProfilePrivacyRow",
         onClick: () => {
-          var rr;
-          null === (rr = dr.current) || void 0 === rr || rr.tearDownNotification(), dr.current = Yr.NotificationProvider.showCustomPopup({
-            body: (0, kr.jsx)(Pr, {
-              privacy: Vr,
-              setVisibility: (rr, Wr) => {
-                Zr.current(rr, Wr)
+          var ff;
+          null === (ff = Ef.current) || void 0 === ff || ff.tearDownNotification(), Ef.current = gf.NotificationProvider.showCustomPopup({
+            body: (0, Vf.jsx)(ft, {
+              privacy: Lf,
+              setVisibility: (ff, tf) => {
+                nf.current(ff, tf)
               }
             })
           })
         },
-        children: [(0, kr.jsx)("span", {
+        children: [(0, Vf.jsx)("span", {
           className: "PlayerProfilePrivacyRowIcon",
-          children: (0, kr.jsx)(Or.e, {
+          children: (0, Vf.jsx)(Sf.b, {
             name: "lock"
           })
-        }), (0, kr.jsxs)("span", {
+        }), (0, Vf.jsxs)("span", {
           className: "PlayerProfilePrivacyRowText",
-          children: [(0, kr.jsx)("span", {
+          children: [(0, Vf.jsx)("span", {
             className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: xr("homePage:profilePrivacy")
-          }), (0, kr.jsx)("span", {
+            children: ef("homePage:profilePrivacy")
+          }), (0, Vf.jsx)("span", {
             className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: xr("homePage:profilePrivacyRowSubtitle")
+            children: ef("homePage:profilePrivacyRowSubtitle")
           })]
-        }), (0, kr.jsx)(Or.e, {
+        }), (0, Vf.jsx)(Sf.b, {
           name: "caret-right",
           className: "PlayerProfilePrivacyRowArrow"
         })]
       })
     }
 
-    function rW(rr, Wr, or, xr) {
-      const [Vr, Zr] = (0, mr.useState)(null), [dr, Rr] = (0, mr.useState)(Wr);
-      dr !== Wr && (Rr(Wr), Zr(null));
-      const gr = (0, mr.useRef)({}),
-        nr = (0, mr.useRef)(0),
-        Sr = (0, mr.useRef)(null),
-        Er = (0, mr.useRef)({}),
-        Br = (0, mr.useRef)(!0);
-      (0, mr.useEffect)((() => (Br.current = !0, () => {
-        Br.current = !1
+    function It(ff, tf, If, ef) {
+      const [Lf, nf] = (0, bf.useState)(null), [Ef, af] = (0, bf.useState)(tf);
+      Ef !== tf && (af(tf), nf(null));
+      const df = (0, bf.useRef)({}),
+        Df = (0, bf.useRef)(0),
+        zf = (0, bf.useRef)(null),
+        uf = (0, bf.useRef)({}),
+        Xf = (0, bf.useRef)(!0);
+      (0, bf.useEffect)((() => (Xf.current = !0, () => {
+        Xf.current = !1
       })), []);
-      const Nr = (0, mr.useCallback)(((rr, Wr, or) => {
-          Zr((mr => {
-            const xr = (null === mr || void 0 === mr ? void 0 : mr.userContext) === rr ? mr.bySection : {};
-            return {
-              userContext: rr,
-              bySection: {
-                ...xr,
-                [Wr]: or
-              }
+      const of = (0, bf.useCallback)(((ff, tf, If) => {
+        nf((bf => {
+          const ef = (null === bf || void 0 === bf ? void 0 : bf.userContext) === ff ? bf.bySection : {};
+          return {
+            userContext: ff,
+            bySection: {
+              ...ef,
+              [tf]: If
             }
-          }))
-        }), []),
-        Ur = (0, mr.useCallback)(((Wr, or) => {
-          var mr;
-          const Vr = ++nr.current;
-          gr.current[Wr] = Vr, Nr(rr, Wr, or);
-          const Zr = () => gr.current[Wr] === Vr;
-          Er.current[Wr] = (null !== (mr = Er.current[Wr]) && void 0 !== mr ? mr : Promise.resolve()).then((() => Xr.e.setProfileVisibility(rr, Wr, or))).then((() => {
-            var mr;
-            const Vr = (null === (mr = Sr.current) || void 0 === mr ? void 0 : mr.userContext) === rr ? Sr.current.bySection : {};
-            Sr.current = {
-              userContext: rr,
-              bySection: {
-                ...Vr,
-                [Wr]: or
-              }
-            }, Zr() && xr()
-          }), (or => {
-            if (console.error("Failed to set profile visibility", Wr, or), Zr()) {
-              var mr;
-              if (Br.current) Nr(rr, Wr, (() => {
-                var or;
-                return (null === (or = Sr.current) || void 0 === or ? void 0 : or.userContext) === rr ? Sr.current.bySection[Wr] : void 0
-              })()), Yr.NotificationProvider.showAlertPopup({
-                title: null !== (mr = null === or || void 0 === or ? void 0 : or.errorMessageForUser) && void 0 !== mr ? mr : "general:error",
-                confirmText: "general:ok"
-              });
-              xr().then((or => {
-                or && Br.current && Zr() && Nr(rr, Wr, void 0)
-              }))
+          }
+        }))
+      }), []), Cf = (0, bf.useCallback)(((tf, If) => {
+        var bf;
+        const Lf = ++Df.current;
+        df.current[tf] = Lf, of(ff, tf, If);
+        const nf = () => df.current[tf] === Lf;
+        uf.current[tf] = (null !== (bf = uf.current[tf]) && void 0 !== bf ? bf : Promise.resolve()).then((() => sf.d.setProfileVisibility(ff, tf, If))).then((() => {
+          var bf;
+          const Lf = (null === (bf = zf.current) || void 0 === bf ? void 0 : bf.userContext) === ff ? zf.current.bySection : {};
+          zf.current = {
+            userContext: ff,
+            bySection: {
+              ...Lf,
+              [tf]: If
             }
-          }))
-        }), [rr, xr, Nr]);
+          }, nf() && ef()
+        }), (If => {
+          if (console.error("Failed to set profile visibility", tf, If), nf()) {
+            var bf;
+            if (Xf.current) of(ff, tf, (() => {
+              var If;
+              return (null === (If = zf.current) || void 0 === If ? void 0 : If.userContext) === ff ? zf.current.bySection[tf] : void 0
+            })()), gf.NotificationProvider.showAlertPopup({
+              title: null !== (bf = null === If || void 0 === If ? void 0 : If.errorMessageForUser) && void 0 !== bf ? bf : "general:error",
+              confirmText: "general:ok"
+            });
+            ef().then((If => {
+              If && Xf.current && nf() && of(ff, tf, void 0)
+            }))
+          }
+        }))
+      }), [ff, ef, of]);
       return {
-        privacy: (0, mr.useMemo)((() => {
-          if (null === or) return null;
-          const Wr = {
-              ...or
+        privacy: (0, bf.useMemo)((() => {
+          if (null === If) return null;
+          const tf = {
+              ...If
             },
-            mr = (null === Vr || void 0 === Vr ? void 0 : Vr.userContext) === rr ? Vr.bySection : {};
-          for (const [rr, or] of Object.entries(mr)) void 0 !== or && (Wr[rr] = or);
-          return Wr
-        }), [or, Vr, rr]),
-        setVisibility: Ur
+            bf = (null === Lf || void 0 === Lf ? void 0 : Lf.userContext) === ff ? Lf.bySection : {};
+          for (const [ff, If] of Object.entries(bf)) void 0 !== If && (tf[ff] = If);
+          return tf
+        }), [If, Lf, ff]),
+        setVisibility: Cf
       }
     }
-    var WW = or(6228),
-      oW = or(20),
-      mW = or(2321),
-      xW = or(4679),
-      VW = or(2373),
-      ZW = or(5919),
-      dW = or(103),
-      RW = or(6299);
-    const gW = [Cr],
-      XW = (0, pr.d)() ? (0, mr.lazy)((() => Promise.all([or.e(281), or.e(313), or.e(280), or.e(293), or.e(314), or.e(199)]).then((() => or(53181))))) : null;
+    var bt = If(6220),
+      et = If(22),
+      Lt = If(2412),
+      nt = If(4641),
+      Et = If(2450),
+      dt = If(5909),
+      ct = If(99),
+      st = If(6308);
+    const Dt = [Bf],
+      zt = (0, Jf.c)() ? (0, bf.lazy)((() => Promise.all([If.e(281), If.e(313), If.e(280), If.e(293), If.e(314), If.e(199)]).then((() => If(53199))))) : null;
 
-    function nW(rr) {
-      var Wr;
+    function ut(ff) {
+      var tf;
       let {
-        profile: or
-      } = rr;
+        profile: If
+      } = ff;
       const {
-        t: mr,
-        selectedLanguage: xr
-      } = (0, zr.v)();
-      let Zr = mr("homePage:profileUnknown");
-      if (or.lastOnline) {
-        const rr = (0, zr.l)(xr.code, "homePage:profileTimeAgo");
-        Zr = mr("homePage:profileTimeAgo", {
-          time: (0, Vr.hb)(rr, or.lastOnline, Date.now())
+        t: bf,
+        selectedLanguage: ef
+      } = (0, wf.B)();
+      let nf = bf("homePage:profileUnknown");
+      if (If.lastOnline) {
+        const ff = (0, wf.q)(ef.code, "homePage:profileTimeAgo");
+        nf = bf("homePage:profileTimeAgo", {
+          time: (0, Lf.cb)(ff, If.lastOnline, Date.now())
         })
       }
-      let dr = mr("homePage:profileUnknown");
-      or.accountCreatedAt && (dr = new Date(or.accountCreatedAt).toLocaleDateString(void 0, {
+      let Ef = bf("homePage:profileUnknown");
+      If.accountCreatedAt && (Ef = new Date(If.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const Rr = null !== (Wr = or.matchesPlayed) && void 0 !== Wr ? Wr : 0;
-      return (0, kr.jsxs)("div", {
+      const af = null !== (tf = If.matchesPlayed) && void 0 !== tf ? tf : 0;
+      return (0, Vf.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [!0 !== or.timePlayedHidden && (0, kr.jsx)(hr, {
+        children: [!0 !== If.timePlayedHidden && (0, Vf.jsx)(jf, {
           tone: "indigo",
           icon: "hourglass",
-          label: mr("homePage:profileTimePlayed"),
-          value: (0, xW.c)(or.totalPlayMinutes)
-        }), (0, kr.jsx)(hr, {
+          label: bf("homePage:profileTimePlayed"),
+          value: (0, nt.e)(If.totalPlayMinutes)
+        }), (0, Vf.jsx)(jf, {
           tone: "teal",
           icon: "wifi",
-          label: mr("homePage:profileLastOnline"),
-          value: Zr
-        }), (0, kr.jsx)(hr, {
+          label: bf("homePage:profileLastOnline"),
+          value: nf
+        }), (0, Vf.jsx)(jf, {
           tone: "pink",
           icon: "calendar",
-          label: mr("homePage:profileJoined"),
-          value: dr
-        }), Rr > 0 && (0, kr.jsx)(hr, {
+          label: bf("homePage:profileJoined"),
+          value: Ef
+        }), af > 0 && (0, Vf.jsx)(jf, {
           tone: "orange",
           icon: "swords",
-          label: mr("homePage:profileMatchesPlayed"),
-          value: Rr.toLocaleString()
+          label: bf("homePage:profileMatchesPlayed"),
+          value: af.toLocaleString()
         })]
       })
     }
 
-    function SW() {
-      var rr, Wr, or;
+    function Xt() {
+      var ff, tf, If;
       const {
-        t: pr
-      } = (0, zr.v)(), Cr = (0, Qr.useNavigatePreserveSearch)(), fr = (0, Er.h)(), {
-        playerName: hr,
-        playerUrlName: br
-      } = (0, xr.q)(), Gr = (0, xr.n)(), tr = (0, Zr.e)(Gr.pathname), er = tr && ("urlId" in tr ? `urlId:${tr.urlId}` : `name:${tr.lowerCaseName}`), Ir = (0, mr.useRef)(er);
-      Ir.current = er;
+        t: Jf
+      } = (0, wf.B)(), Bf = (0, kf.useNavigatePreserveSearch)(), Yf = (0, uf.p)(), {
+        playerName: jf,
+        playerUrlName: Pf
+      } = (0, ef.x)(), yf = (0, ef.p)(), mf = (0, nf.f)(yf.pathname), hf = mf && ("urlId" in mf ? `urlId:${mf.urlId}` : `name:${mf.lowerCaseName}`), vf = (0, bf.useRef)(hf);
+      vf.current = hf;
       const {
-        userContext: Mr,
-        isUserContextUpdating: Jr
-      } = (0, Nr.d)(), qr = (0, mr.useRef)(null), ur = (0, mr.useRef)(null), Tr = (0, mr.useRef)(null), Yr = (0, mr.useRef)(!1), sr = (0, mr.useRef)(null), yr = (0, mr.useRef)((0, Vr.mc)(gW)), [ir, Pr] = (0, mr.useState)((() => {
-        const rr = tr && ar.e.peek(Mr, tr);
-        return rr ? {
+        userContext: Gf,
+        isUserContextUpdating: Zf
+      } = (0, of.c)(), xf = (0, bf.useRef)(null), Wf = (0, bf.useRef)(null), qf = (0, bf.useRef)(null), gf = (0, bf.useRef)(!1), pf = (0, bf.useRef)(null), Ff = (0, bf.useRef)((0, Lf.gc)(Dt)), [Hf, ft] = (0, bf.useState)((() => {
+        const ff = mf && lf.d.peek(Gf, mf);
+        return ff ? {
           status: "loaded",
-          profile: rr,
-          playerKey: er
+          profile: ff,
+          playerKey: hf
         } : {
           status: "loading"
         }
-      })), [xW, SW] = (0, mr.useState)(0);
-      (0, mr.useEffect)(Fr.h, []), (0, mr.useEffect)((() => {
-        mW.gameBridge.send("leaveGame", {
+      })), [nt, Xt] = (0, bf.useState)(0);
+      (0, bf.useEffect)(Kf.k, []), (0, bf.useEffect)((() => {
+        Lt.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), oW.d.set({
+        }), et.c.set({
           gameState: "landingPage",
           openEverythingMenuName: null,
           openInGameMenuName: null
         })
-      }), [Gr.key]);
-      const EW = () => {
-        const rr = (0, Qr.getPreviousLocation)();
-        null === rr || rr.startsWith("/play") ? (0, Qr.navigateToHomePage)() : Cr(-1)
+      }), [yf.key]);
+      const ot = () => {
+        const ff = (0, kf.getPreviousLocation)();
+        null === ff || ff.startsWith("/play") ? (0, kf.navigateToHomePage)() : Bf(-1)
       };
-      (0, RW.c)(EW), (0, mr.useEffect)((() => {
-        var rr;
-        if (Jr) return;
-        if (!tr) return void Pr({
+      (0, st.e)(ot), (0, bf.useEffect)((() => {
+        var ff;
+        if (Zf) return;
+        if (!mf) return void ft({
           status: "notFound",
-          playerKey: er
+          playerKey: hf
         });
-        const Wr = "urlId" in tr && (null === (rr = ur.current) || void 0 === rr ? void 0 : rr.urlId) === tr.urlId && Tr.current === Mr;
-        if (Wr && Yr.current) return;
-        const or = Wr ? null : ar.e.peek(Mr, tr);
-        let mr = !1;
-        const xr = rr => "loaded" === rr.status && (rr.playerKey === er || "urlId" in tr && rr.profile.urlId === tr.urlId);
-        return or ? (Tr.current = Mr, Yr.current = !1, Pr({
+        const tf = "urlId" in mf && (null === (ff = Wf.current) || void 0 === ff ? void 0 : ff.urlId) === mf.urlId && qf.current === Gf;
+        if (tf && gf.current) return;
+        const If = tf ? null : lf.d.peek(Gf, mf);
+        let bf = !1;
+        const ef = ff => "loaded" === ff.status && (ff.playerKey === hf || "urlId" in mf && ff.profile.urlId === mf.urlId);
+        return If ? (qf.current = Gf, gf.current = !1, ft({
           status: "loaded",
-          profile: or,
-          playerKey: er
-        }), ar.e.invalidate(tr)) : Pr((rr => xr(rr) ? rr : {
+          profile: If,
+          playerKey: hf
+        }), lf.d.invalidate(mf)) : ft((ff => ef(ff) ? ff : {
           status: "loading"
-        })), async function(rr, Wr) {
-          if ("lowerCaseName" in Wr && Wr.lowerCaseName.length > Rr.l) return {
+        })), async function(ff, tf) {
+          if ("lowerCaseName" in tf && tf.lowerCaseName.length > af.h) return {
             status: "notFound"
           };
           try {
             return {
               status: "loaded",
-              profile: await Xr.e.getPlayerProfile(rr, Wr, Sr)
+              profile: await sf.d.getPlayerProfile(ff, tf, zf)
             }
-          } catch (or) {
-            return (0, nr.d)(or) ? {
+          } catch (If) {
+            return (0, Df.e)(If) ? {
               status: "notFound"
-            } : (console.error("Failed to load user profile", or), {
+            } : (console.error("Failed to load user profile", If), {
               status: "failed"
             })
           }
-        }(Mr, tr).then((rr => {
-          mr || ("loaded" === rr.status && (Tr.current = Mr, Yr.current = !0), Pr((Wr => "failed" === rr.status && xr(Wr) ? Wr : {
-            ...rr,
-            playerKey: er
+        }(Gf, mf).then((ff => {
+          bf || ("loaded" === ff.status && (qf.current = Gf, gf.current = !0), ft((tf => "failed" === ff.status && ef(tf) ? tf : {
+            ...ff,
+            playerKey: hf
           })))
         })), () => {
-          mr = !0
+          bf = !0
         }
-      }), [Jr, er, Mr, xW]);
-      const BW = "loading" === ir.status || ir.playerKey === er || "loaded" === ir.status && !!tr && "urlId" in tr && ir.profile.urlId === tr.urlId ? ir : {
+      }), [Zf, hf, Gf, nt]);
+      const Ct = "loading" === Hf.status || Hf.playerKey === hf || "loaded" === Hf.status && !!mf && "urlId" in mf && Hf.profile.urlId === mf.urlId ? Hf : {
           status: "loading"
         },
-        NW = "loaded" === BW.status ? BW.profile : null,
-        UW = "loading" === BW.status ? null : function(rr) {
-          if ("loaded" === rr.status) {
+        wt = "loaded" === Ct.status ? Ct.profile : null,
+        Ut = "loading" === Ct.status ? null : function(ff) {
+          if ("loaded" === ff.status) {
             const {
-              profile: Wr
-            } = rr;
-            return (0, gr.Q)({
-              urlId: Wr.urlId,
-              name: Wr.player.name,
-              ranks: Wr.player.ranks,
-              socialLinks: Wr.socialLinks
+              profile: tf
+            } = ff;
+            return (0, df.X)({
+              urlId: tf.urlId,
+              name: tf.player.name,
+              ranks: tf.player.ranks,
+              socialLinks: tf.socialLinks
             })
           }
-          return "notFound" === rr.status ? (0, gr.$)() : null
-        }(BW),
-        zW = null !== NW && void 0 !== NW && NW.urlId ? (0, Zr.f)({
-          urlId: NW.urlId,
-          name: NW.player.name
+          return "notFound" === ff.status ? (0, df.fb)() : null
+        }(Ct),
+        Jt = null !== wt && void 0 !== wt && wt.urlId ? (0, nf.h)({
+          urlId: wt.urlId,
+          name: wt.player.name
         }) : null;
-      (0, Br.d)(zW);
-      const DW = null !== NW && void 0 !== NW && NW.player.cosmetics.profileEffect ? Ar.h[NW.player.cosmetics.profileEffect] : void 0,
-        pW = null !== NW && !Jr && Mr.getPlayerName().toLowerCase() === NW.player.name.toLowerCase(),
-        KW = (0, VW.d)(null === NW || void 0 === NW ? void 0 : NW.player.name),
-        LW = pW && Mr.playerHasRank("youtuber");
-      ur.current = NW;
-      const lW = (0, mr.useCallback)((() => {
-          if (!tr) return Promise.resolve(!1);
-          ar.e.invalidate(tr);
-          const rr = ar.e.get(Mr, tr).then((Wr => {
-            const or = sr.current;
-            return or && or !== rr ? or : Ir.current === er && (Yr.current = !0, Pr({
+      (0, Xf.f)(Jt);
+      const rt = null !== wt && void 0 !== wt && wt.player.cosmetics.profileEffect ? Qf.e[wt.player.cosmetics.profileEffect] : void 0,
+        Tt = null !== wt && !Zf && Gf.getPlayerName().toLowerCase() === wt.player.name.toLowerCase(),
+        Ot = (0, Et.d)(null === wt || void 0 === wt ? void 0 : wt.player.name),
+        kt = Tt && Gf.playerHasRank("youtuber");
+      Wf.current = wt;
+      const Kt = (0, bf.useCallback)((() => {
+          if (!mf) return Promise.resolve(!1);
+          lf.d.invalidate(mf);
+          const ff = lf.d.get(Gf, mf).then((tf => {
+            const If = pf.current;
+            return If && If !== ff ? If : vf.current === hf && (gf.current = !0, ft({
               status: "loaded",
-              profile: Wr,
-              playerKey: er
+              profile: tf,
+              playerKey: hf
             }), !0)
-          })).catch((Wr => {
-            console.error("Failed to refresh user profile", Wr);
-            const or = sr.current;
-            return !(!or || or === rr) && or
+          })).catch((tf => {
+            console.error("Failed to refresh user profile", tf);
+            const If = pf.current;
+            return !(!If || If === ff) && If
           }));
-          return sr.current = rr, rr
-        }), [er, Mr]),
-        QW = (0, mr.useMemo)((() => function(rr) {
-          return null !== rr && void 0 !== rr && rr.privacy ? rr.privacy : void 0 === (null === rr || void 0 === rr ? void 0 : rr.playDaysVisibility) ? null : {
-            playDays: rr.playDaysVisibility
+          return pf.current = ff, ff
+        }), [hf, Gf]),
+        lt = (0, bf.useMemo)((() => function(ff) {
+          return null !== ff && void 0 !== ff && ff.privacy ? ff.privacy : void 0 === (null === ff || void 0 === ff ? void 0 : ff.playDaysVisibility) ? null : {
+            playDays: ff.playDaysVisibility
           }
-        }(NW)), [NW]),
+        }(wt)), [wt]),
         {
-          privacy: FW,
-          setVisibility: aW
-        } = rW(Mr, null !== (rr = null === NW || void 0 === NW ? void 0 : NW.player.name) && void 0 !== rr ? rr : null, QW, lW),
-        CW = (0, mr.useCallback)((rr => {
-          aW("playDays", rr)
-        }), [aW]);
-      (0, vr.i)(pW ? NW : null, Mr, lW);
-      const AW = (0, mr.useCallback)((() => {
-        var rr;
-        const Wr = ur.current;
-        return !(!Wr || null === (rr = qr.current) || void 0 === rr || !rr.isReady()) && (qr.current.setAllCosmetics(Wr.player.cosmetics), !0)
+          privacy: Bt,
+          setVisibility: Qt
+        } = It(Gf, null !== (ff = null === wt || void 0 === wt ? void 0 : wt.player.name) && void 0 !== ff ? ff : null, lt, Kt),
+        Yt = (0, bf.useCallback)((ff => {
+          Qt("playDays", ff)
+        }), [Qt]);
+      (0, Nf.h)(Tt ? wt : null, Gf, Kt);
+      const At = (0, bf.useCallback)((() => {
+        var ff;
+        const tf = Wf.current;
+        return !(!tf || null === (ff = xf.current) || void 0 === ff || !ff.isReady()) && (xf.current.setAllCosmetics(tf.player.cosmetics), !0)
       }), []);
-      return (0, mr.useEffect)((() => {
-        if (!NW) return;
-        let rr, Wr = !1;
-        const or = () => {
-          Wr || AW() || (rr = setTimeout(or, 100))
+      return (0, bf.useEffect)((() => {
+        if (!wt) return;
+        let ff, tf = !1;
+        const If = () => {
+          tf || At() || (ff = setTimeout(If, 100))
         };
-        return or(), () => {
-          Wr = !0, clearTimeout(rr)
+        return If(), () => {
+          tf = !0, clearTimeout(ff)
         }
-      }), [NW, AW]), (0, kr.jsxs)("div", {
-        className: wr()("PlayerProfile", {
-          PlayerProfilePortrait: fr
+      }), [wt, At]), (0, Vf.jsxs)("div", {
+        className: Af()("PlayerProfile", {
+          PlayerProfilePortrait: Yf
         }),
-        children: [UW && (0, kr.jsx)(dr.d, {
-          meta: UW
-        }), (0, kr.jsxs)("div", {
+        children: [Ut && (0, Vf.jsx)(Ef.b, {
+          meta: Ut
+        }), (0, Vf.jsxs)("div", {
           className: "PlayerProfileBackgroundContainer",
-          children: [DW && (0, kr.jsx)(DW, {}), !DW && (0, kr.jsx)("div", {
+          children: [rt && (0, Vf.jsx)(rt, {}), !rt && (0, Vf.jsx)("div", {
             className: "PlayerProfileBackground",
             style: {
-              backgroundImage: `url(${yr.current})`
+              backgroundImage: `url(${Ff.current})`
             }
           })]
-        }), (0, kr.jsxs)("div", {
+        }), (0, Vf.jsxs)("div", {
           className: "PlayerProfileHeader",
-          children: [(0, kr.jsx)(lr.b, {
-            onClick: EW,
-            children: pr("general:back")
-          }), NW && !Jr && !pW && dW.featureFlags.useSocialFeatures && (0, kr.jsx)("div", {
+          children: [(0, Vf.jsx)(Of.e, {
+            onClick: ot,
+            children: Jf("general:back")
+          }), wt && !Zf && !Tt && ct.featureFlags.useSocialFeatures && (0, Vf.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, kr.jsx)(ZW.e, {
-              playerName: NW.player.name,
+            children: (0, Vf.jsx)(dt.e, {
+              playerName: wt.player.name,
               className: "SmallTextLight"
             })
           })]
-        }), "loading" === BW.status && (0, kr.jsx)("div", {
+        }), "loading" === Ct.status && (0, Vf.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, kr.jsx)(Lr.d, {})
-        }), ("notFound" === BW.status || "failed" === BW.status) && (0, kr.jsxs)("div", {
+          children: (0, Vf.jsx)(Tf.d, {})
+        }), ("notFound" === Ct.status || "failed" === Ct.status) && (0, Vf.jsxs)("div", {
           className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, kr.jsx)(Or.e, {
+          children: [(0, Vf.jsx)(Sf.b, {
             name: "face-dizzy"
-          }), (0, kr.jsx)("div", {
+          }), (0, Vf.jsx)("div", {
             className: "PlayerProfileErrorText",
-            children: "notFound" === BW.status ? pr("socialBar:playerNotFound", {
-              playerName: null !== br && void 0 !== br ? br : hr
-            }) : pr("playerProfile:loadFailed")
-          }), "failed" === BW.status && (0, kr.jsx)(lr.e, {
+            children: "notFound" === Ct.status ? Jf("socialBar:playerNotFound", {
+              playerName: null !== Pf && void 0 !== Pf ? Pf : jf
+            }) : Jf("playerProfile:loadFailed")
+          }), "failed" === Ct.status && (0, Vf.jsx)(Of.i, {
             onClick: () => {
-              SW((rr => rr + 1))
+              Xt((ff => ff + 1))
             },
-            children: pr("general:tryAgain")
+            children: Jf("general:tryAgain")
           })]
-        }), NW && (0, kr.jsxs)("div", {
-          className: wr()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== XW
+        }), wt && (0, Vf.jsxs)("div", {
+          className: Af()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== zt
           }),
-          children: [(0, kr.jsxs)("div", {
+          children: [(0, Vf.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [(0, kr.jsx)("div", {
+            children: [(0, Vf.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, kr.jsx)(Ur.d, {
-                text: (0, Dr.o)(NW.player.ranks, NW.player.name, NW.player.nameColour),
-                friendBadgeFor: KW ? NW.player.name : void 0
+              children: (0, Vf.jsx)(Cf.d, {
+                text: (0, Uf.m)(wt.player.ranks, wt.player.name, wt.player.nameColour),
+                friendBadgeFor: Ot ? wt.player.name : void 0
               })
-            }), (0, kr.jsx)("div", {
+            }), (0, Vf.jsx)("div", {
               className: "PlayerProfileModel",
-              children: (0, kr.jsx)(mr.Suspense, {
-                fallback: (0, kr.jsx)("div", {
+              children: (0, Vf.jsx)(bf.Suspense, {
+                fallback: (0, Vf.jsx)("div", {
                   className: "PlayerProfileModelLoading",
-                  children: (0, kr.jsx)(Lr.d, {})
+                  children: (0, Vf.jsx)(Tf.d, {})
                 }),
-                children: (0, kr.jsx)(Fr.b, {
-                  ref: qr,
+                children: (0, Vf.jsx)(Kf.e, {
+                  ref: xf,
                   onReady: () => {
-                    AW()
+                    At()
                   }
                 })
               })
             })]
-          }), (0, kr.jsxs)("div", {
+          }), (0, Vf.jsxs)("div", {
             className: "PlayerProfileRight",
-            children: [(0, kr.jsx)(nW, {
-              profile: NW
-            }), void 0 !== NW.playDays && (0, kr.jsx)(Hr, {
-              playDays: NW.playDays,
-              hidden: !0 === NW.playDaysHidden,
-              extraPlayedDay: pW && void 0 !== NW.playDaysVisibility ? (0, WW.f)(NW.player.name) : null,
-              visibility: null !== (Wr = null === FW || void 0 === FW ? void 0 : FW.playDays) && void 0 !== Wr ? Wr : null,
-              onVisibilityChange: CW,
-              userContext: Mr,
-              ownStreak: pW ? NW : null,
-              streakSaveWaitMs: pW && null !== (or = NW.streakSaveWaitMs) && void 0 !== or ? or : 0,
-              lastInGameDays: pW ? (0, WW.d)(NW.player.name) : null,
-              onStreakSaved: lW
-            }, NW.player.name), XW && (0, kr.jsx)(mr.Suspense, {
+            children: [(0, Vf.jsx)(ut, {
+              profile: wt
+            }), void 0 !== wt.playDays && (0, Vf.jsx)(Mf, {
+              playDays: wt.playDays,
+              hidden: !0 === wt.playDaysHidden,
+              extraPlayedDay: Tt && void 0 !== wt.playDaysVisibility ? (0, bt.g)(wt.player.name) : null,
+              visibility: null !== (tf = null === Bt || void 0 === Bt ? void 0 : Bt.playDays) && void 0 !== tf ? tf : null,
+              onVisibilityChange: Yt,
+              userContext: Gf,
+              ownStreak: Tt ? wt : null,
+              streakSaveWaitMs: Tt && null !== (If = wt.streakSaveWaitMs) && void 0 !== If ? If : 0,
+              lastInGameDays: Tt ? (0, bt.e)(wt.player.name) : null,
+              onStreakSaved: Kt
+            }, wt.player.name), zt && (0, Vf.jsx)(bf.Suspense, {
               fallback: null,
-              children: (0, kr.jsx)(XW, {
-                player: NW.player,
-                isOwnProfile: pW
+              children: (0, Vf.jsx)(zt, {
+                player: wt.player,
+                isOwnProfile: Tt
               })
-            }), (NW.socialLinks.length > 0 || LW) && (0, kr.jsx)(cr.d, {
-              socialLinks: NW.socialLinks,
-              editable: LW,
-              userContext: Mr,
-              onLinksUpdated: lW
-            }), (0, kr.jsxs)("div", {
+            }), (wt.socialLinks.length > 0 || kt) && (0, Vf.jsx)(Rf.e, {
+              socialLinks: wt.socialLinks,
+              editable: kt,
+              userContext: Gf,
+              onLinksUpdated: Kt
+            }), (0, Vf.jsxs)("div", {
               className: "PlayerProfileGames",
-              children: [(0, kr.jsx)("div", {
+              children: [(0, Vf.jsx)("div", {
                 className: "PlayerProfileGamesTitle SmallTextBold",
-                children: pr("homePage:profileReleasedGames")
-              }), 0 === NW.releasedGames.length && (0, kr.jsx)("div", {
+                children: Jf("homePage:profileReleasedGames")
+              }), 0 === wt.releasedGames.length && (0, Vf.jsx)("div", {
                 className: "PlayerProfileNoGames",
-                children: pr("homePage:profileNoReleasedGames")
-              }), NW.releasedGames.length > 0 && (0, kr.jsx)("div", {
+                children: Jf("homePage:profileNoReleasedGames")
+              }), wt.releasedGames.length > 0 && (0, Vf.jsx)("div", {
                 className: "PlayerProfileGamesGrid",
-                children: NW.releasedGames.map((rr => (0, kr.jsx)(Kr.e, {
+                children: wt.releasedGames.map((ff => (0, Vf.jsx)(rf.e, {
                   source: {
                     type: "preview",
-                    preview: rr
+                    preview: ff
                   },
                   gameWidth: "100%",
                   useLongRatio: !0,
                   hideFavourites: !0,
                   entrySource: "other"
-                }, rr.schematicId)))
+                }, ff.schematicId)))
               })]
-            }), pW && void 0 !== NW.privacy && null !== FW && (0, kr.jsx)(jr, {
-              privacy: FW,
-              setVisibility: aW
+            }), Tt && void 0 !== wt.privacy && null !== Bt && (0, Vf.jsx)(tt, {
+              privacy: Bt,
+              setVisibility: Qt
             })]
           })]
         })]
       })
     }
   },
-  37228: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Ur
+  37236: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(6367),
-      Zr = or(1329),
-      dr = or(1644),
-      Rr = or(1733),
-      gr = or(1793),
-      Xr = or(1604),
-      nr = or(4107),
-      Sr = or(1425);
-    const Er = {
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(6371),
+      nf = If(1379),
+      Ef = If(1686),
+      af = If(1768),
+      df = If(1827),
+      sf = If(1641),
+      Df = If(4123),
+      zf = If(1474);
+    const uf = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -870,201 +869,201 @@ export const modules = {
       }
     };
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        platform: Wr
-      } = rr;
-      const or = "youtube" === Wr;
-      return (0, Sr.jsxs)("span", {
-        className: xr()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: or
+        platform: tf
+      } = ff;
+      const If = "youtube" === tf;
+      return (0, zf.jsxs)("span", {
+        className: ef()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: If
         }),
-        children: [or && (0, Sr.jsx)(nr.d, {
+        children: [If && (0, zf.jsx)(Df.e, {
           variant: "white"
-        }), !or && (0, Sr.jsx)(dr.e, {
-          name: Er[Wr].icon,
+        }), !If && (0, zf.jsx)(Ef.b, {
+          name: uf[tf].icon,
           kit: "brands"
         })]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        platform: Wr,
-        link: or,
-        editable: mr,
-        userContext: xr,
-        onLinksUpdated: nr
-      } = rr;
+        platform: tf,
+        link: If,
+        editable: bf,
+        userContext: ef,
+        onLinksUpdated: Df
+      } = ff;
       const {
-        t: Nr
-      } = (0, Zr.v)(), Ur = Er[Wr];
-      if (!or && !mr) return null;
+        t: of
+      } = (0, nf.B)(), Cf = uf[tf];
+      if (!If && !bf) return null;
 
-      function zr() {
-        var rr;
-        if (!xr || !nr) return;
-        Xr.NotificationProvider.showInputPopup({
+      function wf() {
+        var ff;
+        if (!ef || !Df) return;
+        sf.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: Ur.name
+              platform: Cf.name
             }
           },
-          prefixText: Vr.t[Wr],
+          prefixText: Lf.r[tf],
           placeholderText: "playBloxd",
-          initialValue: null !== (rr = null === or || void 0 === or ? void 0 : or.handle) && void 0 !== rr ? rr : "",
+          initialValue: null !== (ff = null === If || void 0 === If ? void 0 : If.handle) && void 0 !== ff ? ff : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: or ? "general:remove" : void 0
-        }).getResult().then((async rr => {
-          if ("notificationTornDown" !== rr && null !== rr) try {
-            "submit" === rr.type ? await gr.e.setSocialLink(xr, Wr, rr.value) : await gr.e.clearSocialLink(xr, Wr), nr()
-          } catch (or) {
-            console.error("Failed to update social link", or), Xr.NotificationProvider.showAlertPopup({
-              title: or.errorMessageForUser,
+          secondaryButtonText: If ? "general:remove" : void 0
+        }).getResult().then((async ff => {
+          if ("notificationTornDown" !== ff && null !== ff) try {
+            "submit" === ff.type ? await df.d.setSocialLink(ef, tf, ff.value) : await df.d.clearSocialLink(ef, tf), Df()
+          } catch (If) {
+            console.error("Failed to update social link", If), sf.NotificationProvider.showAlertPopup({
+              title: If.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (or) {
-        const rr = `@${or.handle}`;
-        return (0, Sr.jsxs)("a", {
+      if (If) {
+        const ff = `@${If.handle}`;
+        return (0, zf.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: Ur.color
+            background: Cf.color
           },
-          href: or.profileUrl,
+          href: If.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, Sr.jsxs)("div", {
+          children: [(0, zf.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, Sr.jsx)(Br, {
-              platform: Wr
-            }), (0, Sr.jsx)("span", {
+            children: [(0, zf.jsx)(Xf, {
+              platform: tf
+            }), (0, zf.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, Sr.jsx)("span", {
+              children: (0, zf.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: rr
+                children: ff
               })
             })]
-          }), mr && (0, Sr.jsx)("button", {
+          }), bf && (0, zf.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, Rr.lb)({
+            ...(0, af.mb)({
               stopPropagation: !0
             }),
-            onClick: rr => {
-              rr.stopPropagation(), rr.preventDefault(), zr()
+            onClick: ff => {
+              ff.stopPropagation(), ff.preventDefault(), wf()
             },
-            children: (0, Sr.jsx)(dr.e, {
+            children: (0, zf.jsx)(Ef.b, {
               name: "pen-to-square"
             })
-          }), !mr && (0, Sr.jsx)("span", {
+          }), !bf && (0, zf.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, Sr.jsx)(dr.e, {
+            children: (0, zf.jsx)(Ef.b, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, Sr.jsxs)("button", {
+      return (0, zf.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: Ur.color
+          background: Cf.color
         },
-        ...(0, Rr.lb)(),
+        ...(0, af.mb)(),
         onClick: () => {
-          zr()
+          wf()
         },
-        children: [(0, Sr.jsx)(Br, {
-          platform: Wr
-        }), (0, Sr.jsxs)("span", {
+        children: [(0, zf.jsx)(Xf, {
+          platform: tf
+        }), (0, zf.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, Sr.jsx)("span", {
+          children: [(0, zf.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Ur.name
-          }), (0, Sr.jsx)("span", {
+            children: Cf.name
+          }), (0, zf.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Nr("homePage:profileSocialLinkAdd")
+            children: of("homePage:profileSocialLinkAdd")
           })]
-        }), (0, Sr.jsx)("span", {
+        }), (0, zf.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, Sr.jsx)(dr.e, {
+          children: (0, zf.jsx)(Ef.b, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        socialLinks: Wr,
-        editable: or = !1,
-        userContext: mr,
-        onLinksUpdated: xr
-      } = rr;
-      if (!or && 0 === Wr.length) return null;
-      const Zr = new Map(Wr.map((rr => [rr.platform, rr]))),
-        dr = or ? Vr.r : Wr.map((rr => rr.platform));
-      return (0, Sr.jsx)("div", {
+        socialLinks: tf,
+        editable: If = !1,
+        userContext: bf,
+        onLinksUpdated: ef
+      } = ff;
+      if (!If && 0 === tf.length) return null;
+      const nf = new Map(tf.map((ff => [ff.platform, ff]))),
+        Ef = If ? Lf.o : tf.map((ff => ff.platform));
+      return (0, zf.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, Sr.jsx)("div", {
+        children: (0, zf.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: dr.map((rr => (0, Sr.jsx)(Nr, {
-            platform: rr,
-            link: Zr.get(rr),
-            editable: or,
-            userContext: mr,
-            onLinksUpdated: xr
-          }, rr)))
+          children: Ef.map((ff => (0, zf.jsx)(of, {
+            platform: ff,
+            link: nf.get(ff),
+            editable: If,
+            userContext: bf,
+            onLinksUpdated: ef
+          }, ff)))
         })
       })
     }
   },
-  40055: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      h: () => Vr
+  40070: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      g: () => Lf
     });
-    var mr = or(68);
-    class xr {
+    var bf = If(77);
+    class ef {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(rr) {
-        if (rr !== this.value) {
-          this.value = rr;
-          for (const rr of this.listeners) rr()
+      set(ff) {
+        if (ff !== this.value) {
+          this.value = ff;
+          for (const ff of this.listeners) ff()
         }
       }
-      claim(rr) {
-        return this.set(rr), () => {
-          this.value === rr && this.set(null)
+      claim(ff) {
+        return this.set(ff), () => {
+          this.value === ff && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
     }
 
-    function Vr(rr) {
-      const [Wr, or] = (0, mr.useState)((() => rr.get()));
-      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
-        or(rr.get())
-      })))), [rr]), Wr
+    function Lf(ff) {
+      const [tf, If] = (0, bf.useState)((() => ff.get()));
+      return (0, bf.useEffect)((() => (If(ff.get()), ff.subscribe((() => {
+        If(ff.get())
+      })))), [ff]), tf
     }
   },
-  16553: rr => {
-    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  16601: ff => {
+    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

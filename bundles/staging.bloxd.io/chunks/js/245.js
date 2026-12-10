@@ -1,31 +1,31 @@
 export const id = 245;
 export const ids = [245];
 export const modules = {
-  37138: (rr, Wr, or) => {
-    or.d(Wr, {
-      parseShaderPack: () => mr
+  37133: (ff, tf, If) => {
+    If.d(tf, {
+      parseShaderPack: () => bf
     });
 
-    function mr(rr) {
-      var Wr, or;
-      const mr = rr.get("shaderPackUrl"),
-        xr = null !== (Wr = rr.get("shaderPackMode")) && void 0 !== Wr ? Wr : "strict";
-      if (null === mr) {
-        if (rr.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function bf(ff) {
+      var tf, If;
+      const bf = ff.get("shaderPackUrl"),
+        ef = null !== (tf = ff.get("shaderPackMode")) && void 0 !== tf ? tf : "strict";
+      if (null === bf) {
+        if (ff.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== rr.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(rr) {
-          return "strict" === rr || "allow" === rr
-        }(xr)) throw new Error(`Unknown shaderPackMode "${xr}" - use strict or allow`);
-      const Vr = (null !== (or = rr.get("variants")) && void 0 !== or ? or : "").split(",").find((rr => rr.trim().startsWith("liteShaderPack")));
-      if (void 0 !== Vr) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Vr.trim()}`);
+      if ("lite" !== ff.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(ff) {
+          return "strict" === ff || "allow" === ff
+        }(ef)) throw new Error(`Unknown shaderPackMode "${ef}" - use strict or allow`);
+      const Lf = (null !== (If = ff.get("variants")) && void 0 !== If ? If : "").split(",").find((ff => ff.trim().startsWith("liteShaderPack")));
+      if (void 0 !== Lf) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Lf.trim()}`);
       return {
-        url: mr,
-        mode: xr
+        url: bf,
+        mode: ef
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

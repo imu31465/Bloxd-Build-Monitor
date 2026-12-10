@@ -1,492 +1,492 @@
 export const id = 169;
 export const ids = [169, 170, 176];
 export const modules = {
-  8864: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      SHADER_PACK_PRESETS: () => dr,
-      isShaderPackPreset: () => Rr,
-      loadShaderPackPreset: () => gr,
-      toStoredPreset: () => Xr,
-      turnOffFailedPreset: () => Sr,
-      withCurrentPreset: () => nr
+  8792: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      SHADER_PACK_PRESETS: () => Ef,
+      isShaderPackPreset: () => af,
+      loadShaderPackPreset: () => df,
+      toStoredPreset: () => sf,
+      turnOffFailedPreset: () => zf,
+      withCurrentPreset: () => Df
     });
-    var mr = or(8821),
-      xr = or(8866),
-      Vr = or(5223),
-      Zr = or(1144);
-    const dr = ["low", "high", "ultra"];
+    var bf = If(8742),
+      ef = If(8794),
+      Lf = If(5194),
+      nf = If(1204);
+    const Ef = ["low", "high", "ultra"];
 
-    function Rr(rr) {
-      return dr.includes(rr)
+    function af(ff) {
+      return Ef.includes(ff)
     }
-    async function gr(rr) {
+    async function df(ff) {
       const {
-        PRESET_SOURCES: Wr
-      } = await or.e(244).then((() => or(37130)));
-      return (0, mr.i)(Wr[rr])
+        PRESET_SOURCES: tf
+      } = await If.e(244).then((() => If(37129)));
+      return (0, bf.e)(tf[ff])
     }
 
-    function Xr(rr, Wr, or) {
+    function sf(ff, tf, If) {
       return {
-        ...(0, xr.toStoredShaderPack)(rr, Wr),
-        preset: or
+        ...(0, ef.toStoredShaderPack)(ff, tf),
+        preset: If
       }
     }
-    async function nr(rr, Wr) {
-      var or;
-      if (!Rr(rr.preset)) return rr;
-      let mr;
+    async function Df(ff, tf) {
+      var If;
+      if (!af(ff.preset)) return ff;
+      let bf;
       try {
-        mr = Xr(await gr(rr.preset), null, rr.preset)
-      } catch (nr) {
-        return console.error(`Failed to load shader pack preset ${rr.preset}`, nr), rr
+        bf = sf(await df(ff.preset), null, ff.preset)
+      } catch (Df) {
+        return console.error(`Failed to load shader pack preset ${ff.preset}`, Df), ff
       }
-      const Vr = null === (or = rr.validation) || void 0 === or ? void 0 : or.failedInGame,
-        dr = void 0 !== Vr && (!0 === Vr || Vr.clientBuild !== (0, Zr.g)());
-      return Er(rr, mr) && !dr ? rr : await (0, xr.replaceShaderPack)(rr, mr, Wr) ? mr : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), rr)
+      const Lf = null === (If = ff.validation) || void 0 === If ? void 0 : If.failedInGame,
+        Ef = void 0 !== Lf && (!0 === Lf || Lf.clientBuild !== (0, nf.f)());
+      return uf(ff, bf) && !Ef ? ff : await (0, ef.replaceShaderPack)(ff, bf, tf) ? bf : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ff)
     }
-    async function Sr(rr) {
-      var Wr;
-      const or = await (0, Vr.f)(!0);
-      Rr(rr.preset) && (null === or || void 0 === or ? void 0 : or.preset) === rr.preset && !0 === (null === (Wr = or.validation) || void 0 === Wr ? void 0 : Wr.ok) && Er(or, rr) && await (0, xr.replaceShaderPack)(or, {
-        ...or,
+    async function zf(ff) {
+      var tf;
+      const If = await (0, Lf.e)(!0);
+      af(ff.preset) && (null === If || void 0 === If ? void 0 : If.preset) === ff.preset && !0 === (null === (tf = If.validation) || void 0 === tf ? void 0 : tf.ok) && uf(If, ff) && await (0, ef.replaceShaderPack)(If, {
+        ...If,
         validation: {
-          ...or.validation,
+          ...If.validation,
           ok: !1,
           failedInGame: {
-            clientBuild: (0, Zr.g)()
+            clientBuild: (0, nf.f)()
           }
         }
       }, null)
     }
 
-    function Er(rr, Wr) {
-      const or = Object.keys(rr.files);
-      return JSON.stringify(rr.manifest) === JSON.stringify(Wr.manifest) && or.length === Object.keys(Wr.files).length && or.every((or => Object.hasOwn(Wr.files, or) && rr.files[or] === Wr.files[or]))
+    function uf(ff, tf) {
+      const If = Object.keys(ff.files);
+      return JSON.stringify(ff.manifest) === JSON.stringify(tf.manifest) && If.length === Object.keys(tf.files).length && If.every((If => Object.hasOwn(tf.files, If) && ff.files[If] === tf.files[If]))
     }
   },
-  8821: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr,
-      i: () => Xr
+  8742: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => df,
+      e: () => sf
     });
-    var mr = or(5211),
-      xr = or(5205),
-      Vr = or(5515);
-    const Zr = 33554432,
-      dr = 1024,
-      Rr = 65536;
-    async function gr(rr) {
-      const Wr = (0, Vr.p)(rr);
-      if (Wr) {
-        if (Wr.size > Zr) throw new Vr.b("shaderPack:loadZipTooBig", {
-          megabytes: String(Zr / 1048576)
+    var bf = If(5184),
+      ef = If(5179),
+      Lf = If(5474);
+    const nf = 33554432,
+      Ef = 1024,
+      af = 65536;
+    async function df(ff) {
+      const tf = (0, Lf.r)(ff);
+      if (tf) {
+        if (tf.size > nf) throw new Lf.b("shaderPack:loadZipTooBig", {
+          megabytes: String(nf / 1048576)
         });
-        return async function(rr) {
-          return nr((0, Vr.e)(rr, dr).map((Wr => ({
-            path: Wr.path,
-            read: or => (0, Vr.m)(rr, Wr, or)
+        return async function(ff) {
+          return Df((0, Lf.h)(ff, Ef).map((tf => ({
+            path: tf.path,
+            read: If => (0, Lf.o)(ff, tf, If)
           }))))
-        }(new Uint8Array(await Wr.arrayBuffer()))
+        }(new Uint8Array(await tf.arrayBuffer()))
       }
-      return nr(rr.map((rr => ({
-        path: (0, Vr.i)(rr),
-        read: Wr => async function(rr, Wr) {
-          return rr.size > Wr ? null : new Uint8Array(await rr.arrayBuffer())
-        }(rr, Wr)
+      return Df(ff.map((ff => ({
+        path: (0, Lf.k)(ff),
+        read: tf => async function(ff, tf) {
+          return ff.size > tf ? null : new Uint8Array(await ff.arrayBuffer())
+        }(ff, tf)
       }))))
     }
-    async function Xr(rr) {
-      return nr(Object.keys(rr).map((Wr => {
-        const or = (new TextEncoder).encode(rr[Wr]);
+    async function sf(ff) {
+      return Df(Object.keys(ff).map((tf => {
+        const If = (new TextEncoder).encode(ff[tf]);
         return {
-          path: Wr,
-          read: async rr => or.byteLength > rr ? null : or
+          path: tf,
+          read: async ff => If.byteLength > ff ? null : If
         }
       })))
     }
-    async function nr(rr) {
-      const Wr = function(rr) {
-          const Wr = rr.length > 0 ? rr[0].path.indexOf("/") : -1;
-          if (-1 === Wr) return rr;
-          const or = rr[0].path.slice(0, Wr + 1);
-          if (!rr.every((rr => rr.path.startsWith(or)))) return rr;
-          return rr.map((rr => ({
-            ...rr,
-            path: rr.path.slice(or.length)
+    async function Df(ff) {
+      const tf = function(ff) {
+          const tf = ff.length > 0 ? ff[0].path.indexOf("/") : -1;
+          if (-1 === tf) return ff;
+          const If = ff[0].path.slice(0, tf + 1);
+          if (!ff.every((ff => ff.path.startsWith(If)))) return ff;
+          return ff.map((ff => ({
+            ...ff,
+            path: ff.path.slice(If.length)
           })))
-        }(rr.filter((rr => !(0, Vr.c)(rr.path)))),
-        or = Wr.filter((rr => "pack.json" === rr.path.toLowerCase()));
-      if (0 === or.length) throw new Vr.b("shaderPack:loadNoManifest");
-      if (or.length > 1) throw new Vr.b("shaderPack:loadDuplicateManifest");
-      const Zr = or[0],
-        dr = await Zr.read(Rr);
-      if (null === dr) throw new Vr.b("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Rr / 1024)
+        }(ff.filter((ff => !(0, Lf.f)(ff.path)))),
+        If = tf.filter((ff => "pack.json" === ff.path.toLowerCase()));
+      if (0 === If.length) throw new Lf.b("shaderPack:loadNoManifest");
+      if (If.length > 1) throw new Lf.b("shaderPack:loadDuplicateManifest");
+      const nf = If[0],
+        Ef = await nf.read(af);
+      if (null === Ef) throw new Lf.b("shaderPack:loadManifestTooBig", {
+        kilobytes: String(af / 1024)
       });
-      const gr = function(rr) {
-          let Wr;
+      const df = function(ff) {
+          let tf;
           try {
-            Wr = JSON.parse(rr)
-          } catch (gr) {
-            throw new Vr.b("shaderPack:loadManifestNotJson", {
-              error: gr.message
+            tf = JSON.parse(ff)
+          } catch (df) {
+            throw new Lf.b("shaderPack:loadManifestNotJson", {
+              error: df.message
             }, {
-              cause: gr
+              cause: df
             })
           }
-          if ("object" !== typeof Wr || null === Wr || Array.isArray(Wr)) throw new Vr.b("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof tf || null === tf || Array.isArray(tf)) throw new Lf.b("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: or,
-            name: mr,
-            author: Zr,
-            description: dr,
-            keepCircleShadows: Rr
-          } = Wr;
-          if (void 0 === or) throw new Vr.b("shaderPack:loadNoApiVersion", {
-            version: String(xr.c)
+            apiVersion: If,
+            name: bf,
+            author: nf,
+            description: Ef,
+            keepCircleShadows: af
+          } = tf;
+          if (void 0 === If) throw new Lf.b("shaderPack:loadNoApiVersion", {
+            version: String(ef.c)
           });
-          if (!(0, xr.j)(or)) throw new Vr.b("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(or),
-            version: String(xr.c)
+          if (!(0, ef.g)(If)) throw new Lf.b("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(If),
+            version: String(ef.c)
           });
-          if ("string" !== typeof mr || "" === mr.trim()) throw new Vr.b("shaderPack:loadNoName");
-          if (void 0 !== Zr && null !== Zr && "string" !== typeof Zr) throw new Vr.b("shaderPack:loadAuthorNotString");
-          if (void 0 !== dr && null !== dr && "string" !== typeof dr) throw new Vr.b("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Rr && "boolean" !== typeof Rr) throw new Vr.b("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof bf || "" === bf.trim()) throw new Lf.b("shaderPack:loadNoName");
+          if (void 0 !== nf && null !== nf && "string" !== typeof nf) throw new Lf.b("shaderPack:loadAuthorNotString");
+          if (void 0 !== Ef && null !== Ef && "string" !== typeof Ef) throw new Lf.b("shaderPack:loadDescriptionNotString");
+          if (void 0 !== af && "boolean" !== typeof af) throw new Lf.b("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: or,
-            name: mr,
-            author: "string" === typeof Zr ? Zr : null,
-            description: "string" === typeof dr && "" !== dr.trim() ? dr : null,
-            keepCircleShadows: !0 === Rr
+            apiVersion: If,
+            name: bf,
+            author: "string" === typeof nf ? nf : null,
+            description: "string" === typeof Ef && "" !== Ef.trim() ? Ef : null,
+            keepCircleShadows: !0 === af
           }
-        }(Sr(dr, Zr.path)),
-        Xr = Wr.filter((rr => rr.path.toLowerCase().endsWith(".wgsl"))).sort(((rr, Wr) => (0, mr.i)(rr.path, Wr.path)));
-      if (0 === Xr.length) throw new Vr.b("shaderPack:loadNoWgsl");
-      if (Xr.length > mr.b) throw new Vr.b("shaderPack:loadTooManyWgsl", {
-        count: String(mr.b)
+        }(zf(Ef, nf.path)),
+        sf = tf.filter((ff => ff.path.toLowerCase().endsWith(".wgsl"))).sort(((ff, tf) => (0, bf.p)(ff.path, tf.path)));
+      if (0 === sf.length) throw new Lf.b("shaderPack:loadNoWgsl");
+      if (sf.length > bf.d) throw new Lf.b("shaderPack:loadTooManyWgsl", {
+        count: String(bf.d)
       });
-      const nr = Xr.find(((rr, Wr) => Wr > 0 && rr.path === Xr[Wr - 1].path));
-      if (nr) throw new Vr.b("shaderPack:loadDuplicatePath", {
-        path: nr.path
+      const Df = sf.find(((ff, tf) => tf > 0 && ff.path === sf[tf - 1].path));
+      if (Df) throw new Lf.b("shaderPack:loadDuplicatePath", {
+        path: Df.path
       });
-      const Er = [];
-      let Br = mr.c;
-      for (const xr of Xr) {
-        const rr = await xr.read(Br);
-        if (null === rr) throw new Vr.b("shaderPack:loadSourceTooBig", {
-          kilobytes: String(mr.c / 1024)
+      const uf = [];
+      let Xf = bf.h;
+      for (const ef of sf) {
+        const ff = await ef.read(Xf);
+        if (null === ff) throw new Lf.b("shaderPack:loadSourceTooBig", {
+          kilobytes: String(bf.h / 1024)
         });
-        Br -= rr.byteLength, Er.push({
-          path: xr.path,
-          source: Sr(rr, xr.path)
+        Xf -= ff.byteLength, uf.push({
+          path: ef.path,
+          source: zf(ff, ef.path)
         })
       }
       return {
-        manifest: gr,
-        files: Er
+        manifest: df,
+        files: uf
       }
     }
 
-    function Sr(rr, Wr) {
+    function zf(ff, tf) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(rr)
-      } catch (or) {
-        throw new Vr.b("shaderPack:loadNotUtf8", {
-          path: Wr
+        }).decode(ff)
+      } catch (If) {
+        throw new Lf.b("shaderPack:loadNotUtf8", {
+          path: tf
         }, {
-          cause: or
+          cause: If
         })
       }
     }
   },
-  8866: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      forgetOwnShaderPack: () => Kr,
-      forgetShaderPackActiveHint: () => hr,
-      isOtherApiVersion: () => fr,
-      isShaderPackActive: () => Cr,
-      loadOwnShaderPack: () => pr,
-      pageShaderPackValidationVersion: () => wr,
-      reconcileStoredShaderPackHint: () => kr,
-      removeShaderPack: () => ar,
-      replaceShaderPack: () => lr,
-      restoreOwnShaderPack: () => Dr,
-      saveShaderPack: () => Ur,
-      saveShaderPackIfNone: () => Lr,
-      shaderPackNeedsCheck: () => Or,
-      storedPackOutcome: () => Ar,
-      storedShaderPackFiles: () => Er,
-      switchShaderPack: () => zr,
-      toStoredShaderPack: () => Sr
+  8794: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      forgetOwnShaderPack: () => rf,
+      forgetShaderPackActiveHint: () => jf,
+      isOtherApiVersion: () => Yf,
+      isShaderPackActive: () => Bf,
+      loadOwnShaderPack: () => Jf,
+      pageShaderPackValidationVersion: () => Af,
+      reconcileStoredShaderPackHint: () => Vf,
+      removeShaderPack: () => lf,
+      replaceShaderPack: () => Of,
+      restoreOwnShaderPack: () => Uf,
+      saveShaderPack: () => Cf,
+      saveShaderPackIfNone: () => Tf,
+      shaderPackNeedsCheck: () => Sf,
+      storedPackOutcome: () => Qf,
+      storedShaderPackFiles: () => uf,
+      switchShaderPack: () => wf,
+      toStoredShaderPack: () => zf
     });
-    var mr = or(5211),
-      xr = or(5205),
-      Vr = or(37),
-      Zr = or(1034),
-      dr = or(5227),
-      Rr = or(5223),
-      gr = or(5236);
-    const Xr = "shaderPackOwn";
-    let nr = null;
+    var bf = If(5184),
+      ef = If(5179),
+      Lf = If(36),
+      nf = If(1056),
+      Ef = If(5201),
+      af = If(5194),
+      df = If(5205);
+    const sf = "shaderPackOwn";
+    let Df = null;
 
-    function Sr(rr, Wr, or) {
+    function zf(ff, tf, If) {
       return {
-        manifest: rr.manifest,
-        files: (0, mr.r)(rr.files),
-        validation: Wr,
-        ...or && {
-          listing: or
+        manifest: ff.manifest,
+        files: (0, bf.z)(ff.files),
+        validation: tf,
+        ...If && {
+          listing: If
         }
       }
     }
 
-    function Er(rr) {
-      return Object.keys(rr.files).map((Wr => ({
-        path: Wr,
-        source: rr.files[Wr]
+    function uf(ff) {
+      return Object.keys(ff.files).map((tf => ({
+        path: tf,
+        source: ff.files[tf]
       })))
     }
-    let Br = Promise.resolve();
+    let Xf = Promise.resolve();
 
-    function Nr(rr) {
-      const Wr = Br.then(rr);
-      return Br = Wr.catch((() => {})), Wr
+    function of(ff) {
+      const tf = Xf.then(ff);
+      return Xf = tf.catch((() => {})), tf
     }
 
-    function Ur(rr, Wr) {
-      return Nr((async () => {
-        const or = await Qr(rr, Wr);
-        return or && void 0 === rr.preset && await Vr.f.removeItem(Xr), or
+    function Cf(ff, tf) {
+      return of((async () => {
+        const If = await kf(ff, tf);
+        return If && void 0 === ff.preset && await Lf.h.removeItem(sf), If
       }))
     }
 
-    function zr(rr, Wr) {
-      return Nr((async () => {
-        const or = await (0, Rr.f)(!0);
-        return !(null !== or && void 0 === or.preset && !await Vr.f.setItem(Xr, or)) && (null === rr ? (await Fr(), !0) : Qr(rr, Wr))
+    function wf(ff, tf) {
+      return of((async () => {
+        const If = await (0, af.e)(!0);
+        return !(null !== If && void 0 === If.preset && !await Lf.h.setItem(sf, If)) && (null === ff ? (await Kf(), !0) : kf(ff, tf))
       }))
     }
 
-    function Dr(rr) {
-      return Nr((async () => {
-        var Wr;
-        const or = null !== (Wr = await Vr.f.getItem(Xr)) && void 0 !== Wr ? Wr : null;
-        return null !== or && await Qr(or, rr) ? (await Vr.f.removeItem(Xr), or) : null
+    function Uf(ff) {
+      return of((async () => {
+        var tf;
+        const If = null !== (tf = await Lf.h.getItem(sf)) && void 0 !== tf ? tf : null;
+        return null !== If && await kf(If, ff) ? (await Lf.h.removeItem(sf), If) : null
       }))
     }
-    async function pr() {
-      var rr;
-      return null !== (rr = await Vr.f.getItem(Xr)) && void 0 !== rr ? rr : null
+    async function Jf() {
+      var ff;
+      return null !== (ff = await Lf.h.getItem(sf)) && void 0 !== ff ? ff : null
     }
 
-    function Kr() {
-      return Nr((async () => {
-        await Vr.f.removeItem(Xr)
+    function rf() {
+      return of((async () => {
+        await Lf.h.removeItem(sf)
       }))
     }
 
-    function Lr(rr, Wr) {
-      return Nr((async () => null === await (0, Rr.f)(!0) && Qr(rr, Wr)))
+    function Tf(ff, tf) {
+      return of((async () => null === await (0, af.e)(!0) && kf(ff, tf)))
     }
 
-    function lr(rr, Wr, or) {
-      return Nr((async () => JSON.stringify(await (0, Rr.f)()) === JSON.stringify(rr) && (null === Wr ? (await Fr(), !0) : Qr(Wr, or))))
+    function Of(ff, tf, If) {
+      return of((async () => JSON.stringify(await (0, af.e)()) === JSON.stringify(ff) && (null === tf ? (await Kf(), !0) : kf(tf, If))))
     }
-    async function Qr(rr, Wr) {
-      const or = await Vr.f.setItem(Rr.b, rr);
-      return or && cr(rr, Wr), or
+    async function kf(ff, tf) {
+      const If = await Lf.h.setItem(af.b, ff);
+      return If && Rf(ff, tf), If
     }
-    async function Fr() {
-      await Vr.f.removeItem(Rr.b), Vr.g.removeItem(Zr.d)
-    }
-
-    function ar() {
-      return Nr(Fr)
+    async function Kf() {
+      await Lf.h.removeItem(af.b), Lf.l.removeItem(nf.b)
     }
 
-    function Cr(rr, Wr) {
-      return "active" === Ar(rr, Wr).kind
+    function lf() {
+      return of(Kf)
     }
 
-    function Ar(rr, Wr) {
-      var or;
-      if (null === rr) return {
+    function Bf(ff, tf) {
+      return "active" === Qf(ff, tf).kind
+    }
+
+    function Qf(ff, tf) {
+      var If;
+      if (null === ff) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (fr(rr)) return {
+      if (Yf(ff)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (or = rr.validation) || void 0 === or ? void 0 : or.ok) && (rr.validation.failedInGame || !rr.validation.fromRecheck)) return {
+      if (!1 === (null === (If = ff.validation) || void 0 === If ? void 0 : If.ok) && (ff.validation.failedInGame || !ff.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Wr) return {
+      if (null === tf) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const mr = Or(rr, Wr);
-      return !mr && rr.validation.ok ? {
+      const bf = Sf(ff, tf);
+      return !bf && ff.validation.ok ? {
         kind: "active"
-      } : void 0 !== rr.preset ? {
+      } : void 0 !== ff.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: mr ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: bf ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function fr(rr) {
-      return !(0, xr.j)(rr.manifest.apiVersion)
+    function Yf(ff) {
+      return !(0, ef.g)(ff.manifest.apiVersion)
     }
 
-    function wr(rr) {
-      return nr ??= rr.mq((0, gr.shaderPackTextures)()), nr
+    function Af(ff) {
+      return Df ??= ff.jR((0, df.shaderPackTextures)()), Df
     }
 
-    function Or(rr, Wr) {
-      var or;
-      return (null === (or = rr.validation) || void 0 === or ? void 0 : or.headerVersion) !== wr(Wr)
+    function Sf(ff, tf) {
+      var If;
+      return (null === (If = ff.validation) || void 0 === If ? void 0 : If.headerVersion) !== Af(tf)
     }
 
-    function kr(rr) {
-      return Nr((async () => {
-        cr(await (0, Rr.f)(!0), rr)
+    function Vf(ff) {
+      return of((async () => {
+        Rf(await (0, af.e)(!0), ff)
       }))
     }
 
-    function hr() {
-      return Nr((async () => {
-        Vr.g.removeItem(Zr.d)
+    function jf() {
+      return of((async () => {
+        Lf.l.removeItem(nf.b)
       }))
     }
 
-    function cr(rr, Wr) {
-      null !== rr && Cr(rr, Wr) && !(0, dr.shaderPackPresetTestStopsForcing)(rr) ? Vr.g.setItem(Zr.d, !0) : Vr.g.removeItem(Zr.d)
+    function Rf(ff, tf) {
+      null !== ff && Bf(ff, tf) && !(0, Ef.shaderPackPresetTestStopsForcing)(ff) ? Lf.l.setItem(nf.b, !0) : Lf.l.removeItem(nf.b)
     }
   },
-  8858: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Xr,
-      f: () => Er,
-      g: () => nr
+  8783: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => sf,
+      f: () => uf,
+      i: () => Df
     });
-    var mr = or(8864),
-      xr = or(8866),
-      Vr = or(5236),
-      Zr = or(5418),
-      dr = or(751);
-    const Rr = 100,
-      gr = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var bf = If(8792),
+      ef = If(8794),
+      Lf = If(5205),
+      nf = If(5380),
+      Ef = If(775);
+    const af = 100,
+      df = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Xr(rr) {
-      var Wr;
-      const or = null !== (Wr = rr.warnings) && void 0 !== Wr ? Wr : [],
-        mr = rr.errors.length > 0 && 0 === rr.moreErrors && rr.errors.every((rr => null !== rr.file && gr.some((Wr => rr.message.includes(Wr))) && or.some((Wr => Wr.file === rr.file && Wr.line === rr.line))));
-      return mr ? {
-        forWarnings: mr,
-        errors: or,
+    function sf(ff) {
+      var tf;
+      const If = null !== (tf = ff.warnings) && void 0 !== tf ? tf : [],
+        bf = ff.errors.length > 0 && 0 === ff.moreErrors && ff.errors.every((ff => null !== ff.file && df.some((tf => ff.message.includes(tf))) && If.some((tf => tf.file === ff.file && tf.line === ff.line))));
+      return bf ? {
+        forWarnings: bf,
+        errors: If,
         warnings: []
       } : {
-        forWarnings: mr,
-        errors: rr.errors,
-        warnings: or
+        forWarnings: bf,
+        errors: ff.errors,
+        warnings: If
       }
     }
 
-    function nr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Br();
-      return Sr(rr, rr.PJ(Wr, (0, Vr.shaderPackTextures)()), or, mr)
+    function Df(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Xf();
+      return zf(ff, ff.rR(tf, (0, Lf.shaderPackTextures)()), If, bf)
     }
-    async function Sr(rr, Wr, or, mr) {
-      if (Wr.errors.length > 0) return Nr(rr, Wr.errors, Wr);
-      const xr = await async function(rr) {
+    async function zf(ff, tf, If, bf) {
+      if (tf.errors.length > 0) return of(ff, tf.errors, tf);
+      const ef = await async function(ff) {
         try {
-          return rr ? await (0, dr.z)(rr) : null
-        } catch (Wr) {
-          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", Wr), null
+          return ff ? await (0, Ef.q)(ff) : null
+        } catch (tf) {
+          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", tf), null
         }
-      }(mr);
-      if (!xr) return null;
-      if (or && "blink" === (0, Zr.c)()) return Nr(rr, [], Wr);
-      const Vr = await async function(rr) {
+      }(bf);
+      if (!ef) return null;
+      if (If && "blink" === (0, nf.d)()) return of(ff, [], tf);
+      const Lf = await async function(ff) {
         try {
-          return await rr.requestDevice()
-        } catch (Wr) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Wr), null
+          return await ff.requestDevice()
+        } catch (tf) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", tf), null
         }
-      }(xr);
-      if (!Vr) return null;
-      let Rr = !1;
-      Vr.lost.then((() => {
-        Rr = !0
+      }(ef);
+      if (!Lf) return null;
+      let af = !1;
+      Lf.lost.then((() => {
+        af = !0
       }));
       try {
-        const or = await Promise.all(Wr.validationModules.map((Wr => async function(rr, Wr, or) {
-          Wr.pushErrorScope("validation");
-          const mr = Wr.createShaderModule({
-              code: or.code
+        const If = await Promise.all(tf.validationModules.map((tf => async function(ff, tf, If) {
+          tf.pushErrorScope("validation");
+          const bf = tf.createShaderModule({
+              code: If.code
             }),
-            xr = Wr.popErrorScope(),
+            ef = tf.popErrorScope(),
             {
-              messages: Vr
-            } = await mr.getCompilationInfo(),
-            Zr = Vr.filter((rr => "error" === rr.type)).map((Wr => rr.mapValidationMessage(or, Wr))),
-            dr = await xr;
-          dr && 0 === Zr.length && Zr.push({
+              messages: Lf
+            } = await bf.getCompilationInfo(),
+            nf = Lf.filter((ff => "error" === ff.type)).map((tf => ff.mapValidationMessage(If, tf))),
+            Ef = await ef;
+          Ef && 0 === nf.length && nf.push({
             file: null,
             line: 0,
-            message: dr.message,
-            variants: [or.key]
+            message: Ef.message,
+            variants: [If.key]
           });
-          return Zr
-        }(rr, Vr, Wr))));
-        return Rr ? null : Nr(rr, rr.qP(or.flat()), Wr)
-      } catch (gr) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", gr), null
+          return nf
+        }(ff, Lf, tf))));
+        return af ? null : of(ff, ff.vG(If.flat()), tf)
+      } catch (df) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", df), null
       } finally {
-        Vr.destroy()
+        Lf.destroy()
       }
     }
-    async function Er(rr, Wr) {
-      var or, Zr;
-      let dr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Wr.PJ((0, xr.storedShaderPackFiles)(rr), (0, Vr.shaderPackTextures)());
-      if (!(0, xr.shaderPackNeedsCheck)(rr, Wr) || (0, xr.isOtherApiVersion)(rr) || null !== (or = rr.validation) && void 0 !== or && or.failedInGame) return rr;
-      const Rr = await Sr(Wr, dr(), (0, mr.isShaderPackPreset)(rr.preset), Br());
-      if (!Rr) return rr;
-      const gr = !1 === (null === (Zr = rr.validation) || void 0 === Zr ? void 0 : Zr.ok) && !rr.validation.fromRecheck,
-        Xr = {
-          ...rr,
-          validation: gr ? Rr : {
-            ...Rr,
+    async function uf(ff, tf) {
+      var If, nf;
+      let Ef = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => tf.rR((0, ef.storedShaderPackFiles)(ff), (0, Lf.shaderPackTextures)());
+      if (!(0, ef.shaderPackNeedsCheck)(ff, tf) || (0, ef.isOtherApiVersion)(ff) || null !== (If = ff.validation) && void 0 !== If && If.failedInGame) return ff;
+      const af = await zf(tf, Ef(), (0, bf.isShaderPackPreset)(ff.preset), Xf());
+      if (!af) return ff;
+      const df = !1 === (null === (nf = ff.validation) || void 0 === nf ? void 0 : nf.ok) && !ff.validation.fromRecheck,
+        sf = {
+          ...ff,
+          validation: df ? af : {
+            ...af,
             fromRecheck: !0
           }
         };
-      return await (0, xr.replaceShaderPack)(rr, Xr, Wr) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Xr
+      return await (0, ef.replaceShaderPack)(ff, sf, tf) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), sf
     }
 
-    function Br() {
-      var rr;
-      return null !== (rr = navigator.gpu) && void 0 !== rr ? rr : null
+    function Xf() {
+      var ff;
+      return null !== (ff = navigator.gpu) && void 0 !== ff ? ff : null
     }
 
-    function Nr(rr, Wr, or) {
+    function of(ff, tf, If) {
       return {
-        headerVersion: (0, xr.pageShaderPackValidationVersion)(rr),
-        ok: 0 === Wr.length,
-        errors: Wr.slice(0, Rr),
-        moreErrors: Math.max(0, Wr.length - Rr),
-        offInStrict: or.offInStrict,
-        warnings: or.warnings
+        headerVersion: (0, ef.pageShaderPackValidationVersion)(ff),
+        ok: 0 === tf.length,
+        errors: tf.slice(0, af),
+        moreErrors: Math.max(0, tf.length - af),
+        offInStrict: If.offInStrict,
+        warnings: If.warnings
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

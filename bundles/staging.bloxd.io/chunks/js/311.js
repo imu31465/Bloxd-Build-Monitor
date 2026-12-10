@@ -1,196 +1,196 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  42243: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Sr,
-      h: () => Rr,
-      i: () => Xr
+  42214: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => zf,
+      e: () => af,
+      g: () => sf
     });
-    var mr = or(2330),
-      xr = or(1435),
-      Vr = or(41947),
-      Zr = or(41956),
-      dr = or(41967);
-    const Rr = new class {
+    var bf = If(2421),
+      ef = If(1487),
+      Lf = If(41904),
+      nf = If(41908),
+      Ef = If(41923);
+    const af = new class {
       constructor() {
         this.members = new Map
       }
-      apply(rr) {
-        const Wr = {
+      apply(ff) {
+        const tf = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const mr of rr.sV) {
-          let rr = this.members.get(mr.yV);
-          if (rr || (rr = {
+        for (const bf of ff.hL) {
+          let ff = this.members.get(bf.vL);
+          if (ff || (ff = {
               name: null,
               settings: {}
-            }, this.members.set(mr.yV, rr), Wr.added.push(mr.yV)), null !== mr.iV && (rr.name = mr.iV), null !== mr.PV || mr.jV.length > 0) {
-            const or = null === mr.PV ? {} : JSON.parse(mr.PV);
-            Object.assign(rr.settings, or);
-            for (const Wr of mr.jV) delete rr.settings[Wr], or[Wr] = void 0;
-            Wr.settingChanges.push({
-              playerId: mr.yV,
-              settings: or
+            }, this.members.set(bf.vL, ff), tf.added.push(bf.vL)), null !== bf.NL && (ff.name = bf.NL), null !== bf.GL || bf.ZL.length > 0) {
+            const If = null === bf.GL ? {} : JSON.parse(bf.GL);
+            Object.assign(ff.settings, If);
+            for (const tf of bf.ZL) delete ff.settings[tf], If[tf] = void 0;
+            tf.settingChanges.push({
+              playerId: bf.vL,
+              settings: If
             })
           }
         }
-        for (const mr of rr.rZ) {
-          const rr = this.members.get(mr);
-          var or;
-          if (rr) this.members.delete(mr), Wr.removed.push({
-            playerId: mr,
-            name: null !== (or = rr.name) && void 0 !== or ? or : void 0
+        for (const bf of ff.xL) {
+          const ff = this.members.get(bf);
+          var If;
+          if (ff) this.members.delete(bf), tf.removed.push({
+            playerId: bf,
+            name: null !== (If = ff.name) && void 0 !== If ? If : void 0
           })
         }
-        return Wr
+        return tf
       }
-      has(rr) {
-        return this.members.has(rr)
+      has(ff) {
+        return this.members.has(ff)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(rr) {
-        var Wr, or;
-        return null !== (Wr = null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : void 0
+      getName(ff) {
+        var tf, If;
+        return null !== (tf = null === (If = this.members.get(ff)) || void 0 === If ? void 0 : If.name) && void 0 !== tf ? tf : void 0
       }
-      getSettings(rr) {
-        var Wr;
-        return null === (Wr = this.members.get(rr)) || void 0 === Wr ? void 0 : Wr.settings
+      getSettings(ff) {
+        var tf;
+        return null === (tf = this.members.get(ff)) || void 0 === tf ? void 0 : tf.settings
       }
-      getSetting(rr, Wr) {
-        var or;
-        return null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.settings[Wr]
+      getSetting(ff, tf) {
+        var If;
+        return null === (If = this.members.get(ff)) || void 0 === If ? void 0 : If.settings[tf]
       }
       clear() {
         this.members.clear()
       }
     };
-    let gr = {};
+    let df = {};
 
-    function Xr(rr) {
-      return gr[rr]
+    function sf(ff) {
+      return df[ff]
     }
-    const nr = new xr.e;
+    const Df = new ef.c;
 
-    function Sr(rr) {
-      return nr.add(rr)
+    function zf(ff) {
+      return Df.add(ff)
     }
 
-    function Er(rr) {
-      nr.callEach(rr, "a roster listener")
-    }(0, dr.m)(Vr.gb, (rr => {
-      const Wr = (0, Zr.d)(Vr.gb, rr);
-      if (void 0 === Wr) return;
-      const or = Wr.sV.some((rr => {
+    function uf(ff) {
+      Df.callEach(ff, "a roster listener")
+    }(0, Ef.g)(Lf.Z, (ff => {
+      const tf = (0, nf.f)(Lf.Z, ff);
+      if (void 0 === tf) return;
+      const If = tf.hL.some((ff => {
           let {
-            yV: Wr,
-            iV: or
-          } = rr;
-          return null !== or && Rr.has(Wr) && Rr.getName(Wr) !== or
+            vL: tf,
+            NL: If
+          } = ff;
+          return null !== If && af.has(tf) && af.getName(tf) !== If
         })),
         {
-          added: xr,
-          removed: dr,
-          settingChanges: gr
-        } = Rr.apply(Wr),
-        Xr = new Set;
-      for (const mr of gr)
-        for (const rr in mr.settings) Xr.add(rr);
-      const nr = or || xr.length > 0 || dr.length > 0;
-      (nr || Xr.has("hideNameSeed")) && function() {
-        const rr = new Map;
-        for (const Wr of Rr.ids()) {
-          const or = Rr.getName(Wr),
-            mr = Rr.getSetting(Wr, "hideNameSeed");
-          void 0 !== or && void 0 !== mr && null !== mr && rr.set(or, mr)
+          added: ef,
+          removed: Ef,
+          settingChanges: df
+        } = af.apply(tf),
+        sf = new Set;
+      for (const bf of df)
+        for (const ff in bf.settings) sf.add(ff);
+      const Df = If || ef.length > 0 || Ef.length > 0;
+      (Df || sf.has("hideNameSeed")) && function() {
+        const ff = new Map;
+        for (const tf of af.ids()) {
+          const If = af.getName(tf),
+            bf = af.getSetting(tf, "hideNameSeed");
+          void 0 !== If && void 0 !== bf && null !== bf && ff.set(If, bf)
         }
-        mr.c.replaceAll(rr)
-      }(), Er({
+        bf.c.replaceAll(ff)
+      }(), uf({
         kind: "roster",
-        members: nr,
-        settings: Xr
+        members: Df,
+        settings: sf
       })
-    })), (0, dr.m)(Vr.S, (rr => {
-      const Wr = (0, Zr.d)(Vr.S, rr);
-      if (void 0 !== Wr) {
+    })), (0, Ef.g)(Lf.P, (ff => {
+      const tf = (0, nf.f)(Lf.P, ff);
+      if (void 0 !== tf) {
         for (const {
-            wV: rr,
-            OV: or,
-            kV: mr
+            UL: ff,
+            JL: If,
+            rL: bf
           }
-          of Wr) gr[rr] = {
-          ...gr[rr],
-          [or]: mr
+          of tf) df[ff] = {
+          ...df[ff],
+          [If]: bf
         };
-        Er({
+        uf({
           kind: "cosmetics",
-          updates: Wr
+          updates: tf
         })
       }
-    })), (0, dr.f)((() => {
-      Rr.clear(), gr = {}, mr.c.clear(), Er({
+    })), (0, Ef.d)((() => {
+      af.clear(), df = {}, bf.c.clear(), uf({
         kind: "reset",
         resume: !1
       })
-    })), (0, dr.i)((() => {
-      Rr.clear(), Er({
+    })), (0, Ef.f)((() => {
+      af.clear(), uf({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  54243: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      packetTapSource: () => Sr
+  54244: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      packetTapSource: () => zf
     });
-    var mr = or(2347),
-      xr = or(41910),
-      Vr = or(6985),
-      Zr = or(42243),
-      dr = or(39879),
-      Rr = or(20),
-      gr = (or(1587), or(40463), or(6995));
+    var bf = If(2439),
+      ef = If(41866),
+      Lf = If(6953),
+      nf = If(42214),
+      Ef = If(39900),
+      af = If(22),
+      df = (If(1628), If(40475), If(6959));
 
-    function Xr(rr) {
-      const Wr = rr.host(),
-        or = [],
-        mr = [NaN, NaN, NaN];
-      let Vr = Number.MAX_SAFE_INTEGER,
-        Zr = !1;
-      if (null !== Wr && void 0 !== Wr && Wr.isCoreRunning)
-        if (Wr.api.readPosition(Wr.api.localId, mr)) {
-          Zr = Wr.chunks.isLoaded(mr[0], mr[1], mr[2]);
-          const rr = Wr.api.apiView;
-          Vr = Math.max(Math.abs(xr.q.localVel(rr, 0, 0)), Math.abs(xr.q.localVel(rr, 0, 1)), Math.abs(xr.q.localVel(rr, 0, 2))), Zr || or.push("the player's chunk isn't stored")
-        } else or.push("the local player hasn't spawned");
-      else or.push("no game session");
-      const dr = rr.header();
-      let Xr = !0;
-      if (rr.rendererBound()) {
-        var nr, Sr;
-        const rr = null !== (nr = null === dr || void 0 === dr ? void 0 : dr.firstView) && void 0 !== nr ? nr : gr.gb.NotYet,
-          Wr = null !== (Sr = null === dr || void 0 === dr ? void 0 : dr.renderPending) && void 0 !== Sr ? Sr : 0;
-        rr === gr.gb.NotYet && (Xr = !1, or.push("the first view hasn't drawn")), 0 !== Wr && (Xr = !1, or.push(`${Wr} renderer jobs pending`))
+    function sf(ff) {
+      const tf = ff.host(),
+        If = [],
+        bf = [NaN, NaN, NaN];
+      let Lf = Number.MAX_SAFE_INTEGER,
+        nf = !1;
+      if (null !== tf && void 0 !== tf && tf.isCoreRunning)
+        if (tf.api.readPosition(tf.api.localId, bf)) {
+          nf = tf.chunks.isLoaded(bf[0], bf[1], bf[2]);
+          const ff = tf.api.apiView;
+          Lf = Math.max(Math.abs(ef.y.localVel(ff, 0, 0)), Math.abs(ef.y.localVel(ff, 0, 1)), Math.abs(ef.y.localVel(ff, 0, 2))), nf || If.push("the player's chunk isn't stored")
+        } else If.push("the local player hasn't spawned");
+      else If.push("no game session");
+      const Ef = ff.header();
+      let sf = !0;
+      if (ff.rendererBound()) {
+        var Df, zf;
+        const ff = null !== (Df = null === Ef || void 0 === Ef ? void 0 : Ef.firstView) && void 0 !== Df ? Df : df.eb.NotYet,
+          tf = null !== (zf = null === Ef || void 0 === Ef ? void 0 : Ef.renderPending) && void 0 !== zf ? zf : 0;
+        ff === df.eb.NotYet && (sf = !1, If.push("the first view hasn't drawn")), 0 !== tf && (sf = !1, If.push(`${tf} renderer jobs pending`))
       }
-      const Er = Zr ? 0 : 1;
+      const uf = nf ? 0 : 1;
       return {
-        gameState: Rr.d.get("gameState"),
-        playerChunkReady: Zr,
-        pendingChunks: Er,
+        gameState: af.c.get("gameState"),
+        playerChunkReady: nf,
+        pendingChunks: uf,
         pendingByQueue: {
-          playerChunk: Er
+          playerChunk: uf
         },
-        sceneReady: Xr,
-        notReady: or,
-        playerPosition: mr,
-        playerSpeed: Vr
+        sceneReady: sf,
+        notReady: If,
+        playerPosition: bf,
+        playerSpeed: Lf
       }
     }
-    const nr = [
+    const Df = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function Sr(rr) {
-      const Wr = () => {
-          const rr = (0, dr.i)();
-          return null !== rr && void 0 !== rr && rr.isCoreRunning ? rr : null
+    function zf(ff) {
+      const tf = () => {
+          const ff = (0, Ef.i)();
+          return null !== ff && void 0 !== ff && ff.isCoreRunning ? ff : null
         },
-        or = [0, 0, 0];
+        If = [0, 0, 0];
       return {
         loadState: () => {
-          const or = Xr({
-              host: dr.i,
-              ...rr
+          const If = sf({
+              host: Ef.i,
+              ...ff
             }),
-            mr = Wr(),
-            [Vr, Zr, Rr] = or.playerPosition;
-          let gr = 0;
-          if (mr && Number.isFinite(Vr) && Number.isFinite(Zr) && Number.isFinite(Rr))
-            for (const [rr, Wr, dr] of nr) mr.chunks.isLoaded(Vr + rr * xr.B, Zr + Wr * xr.B, Rr + dr * xr.B) || gr++;
-          else gr = 1;
+            bf = tf(),
+            [Lf, nf, af] = If.playerPosition;
+          let df = 0;
+          if (bf && Number.isFinite(Lf) && Number.isFinite(nf) && Number.isFinite(af))
+            for (const [ff, tf, Ef] of Df) bf.chunks.isLoaded(Lf + ff * ef.I, nf + tf * ef.I, af + Ef * ef.I) || df++;
+          else df = 1;
           return {
-            ...or,
-            pendingChunks: gr,
+            ...If,
+            pendingChunks: df,
             pendingByQueue: {
-              ...or.pendingByQueue,
-              toRequest: gr,
+              ...If.pendingByQueue,
+              toRequest: df,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var Wr, or;
-          return null !== (Wr = null === (or = rr.header()) || void 0 === or ? void 0 : or.tickIndex) && void 0 !== Wr ? Wr : null
+          var tf, If;
+          return null !== (tf = null === (If = ff.header()) || void 0 === If ? void 0 : If.tickIndex) && void 0 !== tf ? tf : null
         },
         pose: () => {
-          const rr = Wr();
-          if (null === rr || void 0 === rr || !rr.api.readPosition(rr.api.localId, or)) return null;
-          const mr = rr.api.apiView;
+          const ff = tf();
+          if (null === ff || void 0 === ff || !ff.api.readPosition(ff.api.localId, If)) return null;
+          const bf = ff.api.apiView;
           return {
-            p: [or[0], or[1], or[2]],
-            h: xr.q.heading(mr, 0),
-            pi: xr.q.pitch(mr, 0)
+            p: [If[0], If[1], If[2]],
+            h: ef.y.heading(bf, 0),
+            pi: ef.y.pitch(bf, 0)
           }
         },
         eye: () => {
-          const rr = Wr();
-          if (!rr) return null;
-          const or = rr.api.apiView;
-          return [xr.q.Zor(or, 0, 0), xr.q.Zor(or, 0, 1), xr.q.Zor(or, 0, 2)]
+          const ff = tf();
+          if (!ff) return null;
+          const If = ff.api.apiView;
+          return [ef.y.Mff(If, 0, 0), ef.y.Mff(If, 0, 1), ef.y.Mff(If, 0, 2)]
         },
-        look: rr => {
-          const or = Wr();
-          return !!or && (or.clientApi.turnCamera([rr[0], rr[1], rr[2]], 0), !0)
+        look: ff => {
+          const If = tf();
+          return !!If && (If.clientApi.turnCamera([ff[0], ff[1], ff[2]], 0), !0)
         },
-        move: rr => {
-          var or;
-          const mr = Wr();
-          return null !== (or = null === mr || void 0 === mr ? void 0 : mr.padMove(rr.x, rr.y, rr.speed, rr.headingOffset, rr.padBits, 0)) && void 0 !== or && or
+        move: ff => {
+          var If;
+          const bf = tf();
+          return null !== (If = null === bf || void 0 === bf ? void 0 : bf.padMove(ff.x, ff.y, ff.speed, ff.headingOffset, ff.padBits, 0)) && void 0 !== If && If
         },
-        blockAt: (rr, or, mr) => {
-          const xr = Wr();
-          return xr ? xr.chunks.bX(rr, or, mr) : null
+        blockAt: (ff, If, bf) => {
+          const ef = tf();
+          return ef ? ef.chunks.Rc(ff, If, bf) : null
         },
-        roomPlayers: () => Zr.h.ids().length,
+        roomPlayers: () => nf.e.ids().length,
         otherPlayerNames: () => {
-          var rr;
-          const or = null === (rr = Wr()) || void 0 === rr ? void 0 : rr.api.localId;
-          return Zr.h.ids().filter((rr => +rr !== or)).map((rr => Zr.h.getName(rr))).filter((rr => !!rr))
+          var ff;
+          const If = null === (ff = tf()) || void 0 === ff ? void 0 : ff.api.localId;
+          return nf.e.ids().filter((ff => +ff !== If)).map((ff => nf.e.getName(ff))).filter((ff => !!ff))
         },
-        clientOption: rr => mr.c.values[rr],
-        onTicks: rr => (0, Vr.G)((Wr => {
-          Wr > 0 && rr()
+        clientOption: ff => bf.d.values[ff],
+        onTicks: ff => (0, Lf.v)((tf => {
+          tf > 0 && ff()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

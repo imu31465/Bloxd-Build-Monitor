@@ -1,106 +1,106 @@
 export const id = 289;
 export const ids = [289];
 export const modules = {
-  42062: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      reportShaderPackCouldntRun: () => nr,
-      reportShaderPackFailedInGame: () => Sr,
-      reportShaderPackSession: () => Er
+  42028: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      reportShaderPackCouldntRun: () => Df,
+      reportShaderPackFailedInGame: () => zf,
+      reportShaderPackSession: () => uf
     });
-    var mr = or(684),
-      xr = or(852),
-      Vr = or(1780),
-      Zr = or(2136),
-      dr = or(1793),
-      Rr = or(40251),
-      gr = or(1135),
-      Xr = or(5189);
+    var bf = If(723),
+      ef = If(861),
+      Lf = If(1811),
+      nf = If(2200),
+      Ef = If(1827),
+      af = If(40265),
+      df = If(1198),
+      sf = If(5163);
 
-    function nr(rr) {
-      (0, Zr.reportClientError)("matchmake_failed", rr, mr.m[mr.m.SHADER_PACK])
+    function Df(ff) {
+      (0, nf.reportClientError)("matchmake_failed", ff, bf.o[bf.o.SHADER_PACK])
     }
 
-    function Sr() {
-      nr("shaderPack:failedToCompile"), Xr.shaderPackPage.loadActive().then((async rr => {
-        if (null !== rr && void 0 !== rr && rr.presetCopy) {
+    function zf() {
+      Df("shaderPack:failedToCompile"), sf.shaderPackPage.loadActive().then((async ff => {
+        if (null !== ff && void 0 !== ff && ff.presetCopy) {
           const {
-            turnOffFailedPreset: Wr
-          } = await or.e(170).then((() => or(8864)));
-          await Wr(rr.presetCopy)
+            turnOffFailedPreset: tf
+          } = await If.e(170).then((() => If(8792)));
+          await tf(ff.presetCopy)
         }
-      })).catch((rr => {
-        console.error("Failed to turn off the shader pack preset", rr)
+      })).catch((ff => {
+        console.error("Failed to turn off the shader pack preset", ff)
       }))
     }
-    async function Er(rr, Wr) {
-      var or;
-      const mr = null === (or = await Xr.shaderPackPage.preload()) || void 0 === or ? void 0 : or.listing,
-        Zr = (0, Rr.e)();
-      mr && null !== Zr && await dr.e.reportShaderPackSession(rr, {
-        packId: mr.packId,
-        sourceHash: mr.sourceHash,
-        game: (0, Vr.c)(Wr, xr.v, "other"),
-        playSessionId: Zr,
-        visitSessionId: (0, gr.getVisitSessionId)()
+    async function uf(ff, tf) {
+      var If;
+      const bf = null === (If = await sf.shaderPackPage.preload()) || void 0 === If ? void 0 : If.listing,
+        nf = (0, af.b)();
+      bf && null !== nf && await Ef.d.reportShaderPackSession(ff, {
+        packId: bf.packId,
+        sourceHash: bf.sourceHash,
+        game: (0, Lf.f)(tf, ef.C, "other"),
+        playSessionId: nf,
+        visitSessionId: (0, df.getVisitSessionId)()
       })
     }
   },
-  40251: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      h: () => Xr,
-      j: () => Er,
-      l: () => nr
+  40265: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => zf,
+      c: () => sf,
+      d: () => uf,
+      h: () => Df
     });
-    var mr = or(423),
-      xr = or(1076),
-      Vr = or(1139),
-      Zr = or(37);
-    const dr = {
+    var bf = If(452),
+      ef = If(1119),
+      Lf = If(1200),
+      nf = If(36);
+    const Ef = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Rr = "playSessionGameNameWithVariation",
-      gr = "wasMatchmakePlayer";
+      af = "playSessionGameNameWithVariation",
+      df = "wasMatchmakePlayer";
 
-    function Xr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
-      (0, Vr.h)(rr, dr)
+    function sf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m;
+      (0, Lf.g)(ff, Ef)
     }
 
-    function nr() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).setItem(gr, !0)
+    function Df() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).setItem(df, !0)
     }
 
-    function Sr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
-      return (0, Vr.b)(rr, dr)
+    function zf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m;
+      return (0, Lf.e)(ff, Ef)
     }
 
-    function Er(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr.j;
-      const or = (0, Vr.b)(Wr, dr),
-        Xr = function(rr) {
-          const Wr = rr.getItem(Rr);
-          return "string" !== typeof Wr ? null : Wr
-        }(Wr),
-        nr = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).getItem(gr)
-        }(Wr);
-      let Sr;
-      return Sr = null !== or && null !== Xr && (0, Vr.e)(Wr, dr) && function(rr, Wr, or) {
-          const xr = (0, mr.Zb)(rr),
-            Vr = (0, mr.Zb)(Wr),
-            Zr = (0, mr.Ub)(rr),
-            dr = (0, mr.Ub)(Wr);
-          return !(xr !== Vr || !or) || xr === Vr && Zr === dr
-        }(Xr, rr, nr) ? or : (0, xr.h)(), (0, Vr.l)(Wr, dr, Sr), Wr.setItem(Rr, rr),
+    function uf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nf.m;
+      const If = (0, Lf.e)(tf, Ef),
+        sf = function(ff) {
+          const tf = ff.getItem(af);
+          return "string" !== typeof tf ? null : tf
+        }(tf),
+        Df = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).getItem(df)
+        }(tf);
+      let zf;
+      return zf = null !== If && null !== sf && (0, Lf.f)(tf, Ef) && function(ff, tf, If) {
+          const ef = (0, bf.Tb)(ff),
+            Lf = (0, bf.Tb)(tf),
+            nf = (0, bf.Pb)(ff),
+            Ef = (0, bf.Pb)(tf);
+          return !(ef !== Lf || !If) || ef === Lf && nf === Ef
+        }(sf, ff, Df) ? If : (0, ef.h)(), (0, Lf.k)(tf, Ef, zf), tf.setItem(af, ff),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).removeItem(gr)
-        }(Wr), Sr
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).removeItem(df)
+        }(tf), zf
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,311 +1,303 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  63758: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      drawBlockIcon: () => pr,
-      drawBlockIconUrl: () => Kr,
-      getDrawnBlockIcon: () => Dr,
-      resetBlockIconDrawingForTests: () => Nr
+  63953: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      drawBlockIcon: () => Jf,
+      drawBlockIconUrl: () => rf,
+      getDrawnBlockIcon: () => Uf,
+      resetBlockIconDrawingForTests: () => of
     });
-    var mr = or(53628);
-    const xr = {
+    var bf = If(53633);
+    const ef = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      Vr = {
+      Lf = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      Zr = {
+      nf = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const dr = 1e-6;
+    const Ef = 1e-6;
 
-    function Rr(rr, Wr, or, mr) {
+    function af(ff, tf, If, bf) {
       let {
-        origin: xr,
-        across: Vr,
-        down: Zr,
-        texture: Rr,
-        rect: [gr, Xr, nr, Sr],
-        shade: Er
-      } = mr;
-      const Br = Vr.x * Zr.y - Vr.y * Zr.x;
-      if (Math.abs(Br) < 1e-9) return;
-      const Nr = [xr.x, xr.x + Vr.x, xr.x + Zr.x, xr.x + Vr.x + Zr.x],
-        Ur = [xr.y, xr.y + Vr.y, xr.y + Zr.y, xr.y + Vr.y + Zr.y],
-        zr = Math.max(0, Math.floor(Math.min(...Nr))),
-        Dr = Math.min(or - 1, Math.ceil(Math.max(...Nr))),
-        pr = Math.max(0, Math.floor(Math.min(...Ur))),
-        Kr = Math.min(or - 1, Math.ceil(Math.max(...Ur)));
-      for (let Lr = pr; Lr <= Kr; Lr++)
-        for (let mr = zr; mr <= Dr; mr++) {
-          const Nr = mr + .5 - xr.x,
-            Ur = Lr + .5 - xr.y,
-            zr = (Nr * Zr.y - Ur * Zr.x) / Br,
-            Dr = (Vr.x * Ur - Vr.y * Nr) / Br;
-          if (zr < -dr || zr > 1 + dr || Dr < -dr || Dr > 1 + dr) continue;
-          const pr = Lr * or + mr;
-          Wr[pr] = 1;
-          const Kr = gr + Math.min(Math.max(zr, 0), 1) * (nr - gr),
-            lr = Xr + Math.min(Math.max(Dr, 0), 1) * (Sr - Xr),
-            Qr = Math.min(Rr.width - 1, Math.floor(Kr * Rr.width)),
-            Fr = 4 * (Math.min(Rr.height - 1, Math.floor(lr * Rr.height)) * Rr.width + Qr),
-            ar = Rr.pixels[Fr + 3] / 255;
-          if (0 === ar) continue;
-          const Cr = 4 * pr,
-            Ar = rr[Cr + 3] / 255 * (1 - ar),
-            fr = ar + Ar;
-          for (let Wr = 0; Wr < 3; Wr++) rr[Cr + Wr] = (Rr.pixels[Fr + Wr] * Er * ar + rr[Cr + Wr] * Ar) / fr;
-          rr[Cr + 3] = 255 * fr
+        origin: ef,
+        across: Lf,
+        down: nf,
+        texture: af,
+        rect: [df, sf, Df, zf],
+        shade: uf
+      } = bf;
+      const Xf = Lf.x * nf.y - Lf.y * nf.x;
+      if (Math.abs(Xf) < 1e-9) return;
+      const of = [ef.x, ef.x + Lf.x, ef.x + nf.x, ef.x + Lf.x + nf.x], Cf = [ef.y, ef.y + Lf.y, ef.y + nf.y, ef.y + Lf.y + nf.y], wf = Math.max(0, Math.floor(Math.min(...of))), Uf = Math.min(If - 1, Math.ceil(Math.max(...of))), Jf = Math.max(0, Math.floor(Math.min(...Cf))), rf = Math.min(If - 1, Math.ceil(Math.max(...Cf)));
+      for (let Tf = Jf; Tf <= rf; Tf++)
+        for (let bf = wf; bf <= Uf; bf++) {
+          const of = bf + .5 - ef.x, Cf = Tf + .5 - ef.y, wf = (of * nf.y - Cf * nf.x) / Xf, Uf = (Lf.x * Cf - Lf.y * of) / Xf;
+          if (wf < -Ef || wf > 1 + Ef || Uf < -Ef || Uf > 1 + Ef) continue;
+          const Jf = Tf * If + bf;
+          tf[Jf] = 1;
+          const rf = df + Math.min(Math.max(wf, 0), 1) * (Df - df),
+            Of = sf + Math.min(Math.max(Uf, 0), 1) * (zf - sf),
+            kf = Math.min(af.width - 1, Math.floor(rf * af.width)),
+            Kf = 4 * (Math.min(af.height - 1, Math.floor(Of * af.height)) * af.width + kf),
+            lf = af.pixels[Kf + 3] / 255;
+          if (0 === lf) continue;
+          const Bf = 4 * Jf,
+            Qf = ff[Bf + 3] / 255 * (1 - lf),
+            Yf = lf + Qf;
+          for (let tf = 0; tf < 3; tf++) ff[Bf + tf] = (af.pixels[Kf + tf] * uf * lf + ff[Bf + tf] * Qf) / Yf;
+          ff[Bf + 3] = 255 * Yf
         }
     }
-    var gr = or(42266),
-      Xr = or(37190);
-    const nr = new Map,
-      Sr = new Map,
-      Er = new Map,
-      Br = new Map;
+    var df = If(42249),
+      sf = If(37194);
+    const Df = new Map,
+      zf = new Map,
+      uf = new Map,
+      Xf = new Map;
 
-    function Nr() {
-      nr.clear(), Sr.clear(), Er.clear(), Br.clear()
+    function of() {
+      Df.clear(), zf.clear(), uf.clear(), Xf.clear()
     }
 
-    function Ur(rr, Wr, or) {
-      return `${Wr}|${or}|${rr}`
+    function Cf(ff, tf, If) {
+      return `${tf}|${If}|${ff}`
     }
 
-    function zr(rr, Wr, or) {
-      let mr = rr.get(Wr);
-      return void 0 === mr && (mr = or().catch((or => {
-        throw rr.delete(Wr), or
-      })), rr.set(Wr, mr)), mr
+    function wf(ff, tf, If) {
+      let bf = ff.get(tf);
+      return void 0 === bf && (bf = If().catch((If => {
+        throw ff.delete(tf), If
+      })), ff.set(tf, bf)), bf
     }
 
-    function Dr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Sr.get(Ur(rr, Wr, or))
+    function Uf(ff, tf) {
+      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return zf.get(Cf(ff, tf, If))
     }
 
-    function pr(rr, Wr, or, mr) {
-      const xr = Ur(rr, Wr, or);
-      return zr(nr, xr, (async () => {
-        const Vr = await Lr(mr(rr), Wr, or);
-        return Sr.set(xr, Vr), Vr
+    function Jf(ff, tf, If, bf) {
+      const ef = Cf(ff, tf, If);
+      return wf(Df, ef, (async () => {
+        const Lf = await Tf(bf(ff), tf, If);
+        return zf.set(ef, Lf), Lf
       }))
     }
 
-    function Kr(rr, Wr, or, mr) {
-      return zr(Er, Ur(rr, Wr, or), (async () => {
-        const xr = mr(rr),
-          Vr = await (0, gr.d)(xr, Wr, or);
-        if (null !== Vr) return Vr;
-        const Zr = await Lr(xr, Wr, or);
-        return (0, Xr.x)("encodeMs", (() => Zr.toDataURL()))
+    function rf(ff, tf, If, bf) {
+      return wf(uf, Cf(ff, tf, If), (async () => {
+        const ef = bf(ff),
+          Lf = await (0, df.b)(ef, tf, If);
+        if (null !== Lf) return Lf;
+        const nf = await Tf(ef, tf, If);
+        return (0, sf.x)("encodeMs", (() => nf.toDataURL()))
       }))
     }
-    async function Lr(rr, Wr, or) {
+    async function Tf(ff, tf, If) {
       let {
-        top: dr,
-        left: gr,
-        right: nr,
-        itemType: Sr
-      } = rr;
-      const [Er, Br, Nr] = await Promise.all([lr(dr), lr(gr), lr(nr)]);
-      return (0, Xr.q)(!1), (0, Xr.x)("rasterMs", (() => {
-        const rr = function(rr, Wr, or, xr) {
-            const Vr = (0, mr.i)(or, xr),
-              Zr = Vr * mr.c.across,
-              dr = Vr * mr.c.down,
-              gr = Vr * mr.c.up,
-              Xr = Math.max(...Wr.boxes.map((rr => rr[4]))),
-              nr = or / 2,
-              Sr = dr + (or - dr - dr - Xr * gr) / 2,
-              Er = (rr, Wr, or) => ({
-                x: nr + (rr - or) * Zr,
-                y: Sr - dr + (rr + or) * dr + (Xr - Wr) * gr
+        top: Ef,
+        left: df,
+        right: Df,
+        itemType: zf
+      } = ff;
+      const [uf, Xf, of] = await Promise.all([Of(Ef), Of(df), Of(Df)]);
+      return (0, sf.q)(!1), (0, sf.x)("rasterMs", (() => {
+        const ff = function(ff, tf, If, ef) {
+            const Lf = (0, bf.e)(If, ef),
+              nf = Lf * bf.c.across,
+              Ef = Lf * bf.c.down,
+              df = Lf * bf.c.up,
+              sf = Math.max(...tf.boxes.map((ff => ff[4]))),
+              Df = If / 2,
+              zf = Ef + (If - Ef - Ef - sf * df) / 2,
+              uf = (ff, tf, If) => ({
+                x: Df + (ff - If) * nf,
+                y: zf - Ef + (ff + If) * Ef + (sf - tf) * df
               }),
-              Br = (rr, or, mr, xr, Vr, Zr) => ({
-                origin: rr,
+              Xf = (ff, If, bf, ef, Lf, nf) => ({
+                origin: ff,
                 across: {
-                  x: or.x - rr.x,
-                  y: or.y - rr.y
+                  x: If.x - ff.x,
+                  y: If.y - ff.y
                 },
                 down: {
-                  x: mr.x - rr.x,
-                  y: mr.y - rr.y
+                  x: bf.x - ff.x,
+                  y: bf.y - ff.y
                 },
-                texture: xr,
-                rect: Wr.cropFaces ? Vr : [0, 0, 1, 1],
-                shade: Zr
+                texture: ef,
+                rect: tf.cropFaces ? Lf : [0, 0, 1, 1],
+                shade: nf
               }),
-              Nr = new Uint8ClampedArray(or * or * 4),
-              Ur = new Uint8Array(or * or),
-              zr = mr.e;
-            for (const [mr, Dr, pr, Kr, Lr, lr] of Wr.boxes) {
-              const Wr = Br(Er(Kr, Lr, lr), Er(Kr, Lr, pr), Er(Kr, Dr, lr), rr.right, [1 - lr, 1 - Lr, 1 - pr, 1 - Dr], zr.right),
-                xr = Br(Er(mr, Lr, lr), Er(Kr, Lr, lr), Er(mr, Dr, lr), rr.left, [mr, 1 - Lr, Kr, 1 - Dr], zr.left),
-                Vr = Br(Er(mr, Lr, pr), Er(Kr, Lr, pr), Er(mr, Lr, lr), rr.top, [mr, pr, Kr, lr], zr.top);
-              for (const rr of [Wr, xr, Vr]) Rr(Nr, Ur, or, rr)
+              of = new Uint8ClampedArray(If * If * 4),
+              Cf = new Uint8Array(If * If),
+              wf = bf.d;
+            for (const [bf, Uf, Jf, rf, Tf, Of] of tf.boxes) {
+              const tf = Xf(uf(rf, Tf, Of), uf(rf, Tf, Jf), uf(rf, Uf, Of), ff.right, [1 - Of, 1 - Tf, 1 - Jf, 1 - Uf], wf.right),
+                ef = Xf(uf(bf, Tf, Of), uf(rf, Tf, Of), uf(bf, Uf, Of), ff.left, [bf, 1 - Tf, rf, 1 - Uf], wf.left),
+                Lf = Xf(uf(bf, Tf, Jf), uf(rf, Tf, Jf), uf(bf, Tf, Of), ff.top, [bf, Jf, rf, Of], wf.top);
+              for (const ff of [tf, ef, Lf]) af(of, Cf, If, ff)
             }
-            return (0, mr.k)(Nr, or, xr, (rr => 1 === Ur[rr])), Nr
+            return (0, bf.i)(of, If, ef, (ff => 1 === Cf[ff])), of
           }({
-            top: Er,
-            left: Br,
-            right: Nr
-          }, function(rr) {
-            return "SlabBlock" === rr ? Vr : "StairsBlock" === rr ? Zr : xr
-          }(Sr), Wr, or),
-          dr = document.createElement("canvas");
-        dr.width = Wr, dr.height = Wr;
-        const gr = dr.getContext("2d", {
+            top: uf,
+            left: Xf,
+            right: of
+          }, function(ff) {
+            return "SlabBlock" === ff ? Lf : "StairsBlock" === ff ? nf : ef
+          }(zf), tf, If),
+          Ef = document.createElement("canvas");
+        Ef.width = tf, Ef.height = tf;
+        const df = Ef.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!gr) throw new Error("Failed to get 2D context");
-        return gr.putImageData(new ImageData(rr, Wr, Wr), 0, 0), dr
+        if (!df) throw new Error("Failed to get 2D context");
+        return df.putImageData(new ImageData(ff, tf, tf), 0, 0), Ef
       }))
     }
 
-    function lr(rr) {
-      return zr(Br, rr, (async () => {
-        const Wr = await (0, gr.n)(rr);
-        return (0, Xr.x)("textureMs", (() => {
-          const rr = document.createElement("canvas");
-          rr.width = Wr.width, rr.height = Wr.height;
-          const or = rr.getContext("2d", {
+    function Of(ff) {
+      return wf(Xf, ff, (async () => {
+        const tf = await (0, df.e)(ff);
+        return (0, sf.x)("textureMs", (() => {
+          const ff = document.createElement("canvas");
+          ff.width = tf.width, ff.height = tf.height;
+          const If = ff.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!or) throw new Error("Failed to get 2D context");
-          return or.drawImage(Wr, 0, 0), {
-            width: Wr.width,
-            height: Wr.height,
-            pixels: or.getImageData(0, 0, Wr.width, Wr.height).data
+          if (!If) throw new Error("Failed to get 2D context");
+          return If.drawImage(tf, 0, 0), {
+            width: tf.width,
+            height: tf.height,
+            pixels: If.getImageData(0, 0, tf.width, tf.height).data
           }
         }))
       }))
     }
   },
-  53628: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr,
-      e: () => Rr,
-      i: () => Zr,
-      k: () => Sr,
-      n: () => gr
+  53633: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => bf,
+      d: () => af,
+      e: () => nf,
+      i: () => zf,
+      m: () => df
     });
-    const mr = {
+    const bf = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      xr = .6,
-      Vr = {
-        width: 2 * mr.across,
-        height: 2 * mr.down + mr.up
+      ef = .6,
+      Lf = {
+        width: 2 * bf.across,
+        height: 2 * bf.down + bf.up
       };
 
-    function Zr(rr, Wr) {
-      const or = Wr > 0 ? Wr + 1 : 0,
-        Zr = rr * xr - Wr / mr.across;
-      return Math.max(0, Math.min(Zr, (rr - 2 * or) / Vr.height))
+    function nf(ff, tf) {
+      const If = tf > 0 ? tf + 1 : 0,
+        nf = ff * ef - tf / bf.across;
+      return Math.max(0, Math.min(nf, (ff - 2 * If) / Lf.height))
     }
-    const dr = [15, 15, 15],
-      Rr = {
+    const Ef = [15, 15, 15],
+      af = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function gr(rr, Wr, or, mr) {
+    function df(ff, tf, If, bf) {
       const {
-        vertices: xr,
-        uvs: dr,
-        indices: Rr,
-        shades: gr
-      } = rr, Xr = function(rr, Wr) {
-        const or = Zr(rr, Wr),
-          mr = Vr.width * or,
-          xr = Vr.height * or;
+        vertices: ef,
+        uvs: Ef,
+        indices: af,
+        shades: df
+      } = ff, sf = function(ff, tf) {
+        const If = nf(ff, tf),
+          bf = Lf.width * If,
+          ef = Lf.height * If;
         return {
-          left: (rr - mr) / 2,
-          top: (rr - xr) / 2,
-          width: mr,
-          height: xr
+          left: (ff - bf) / 2,
+          top: (ff - ef) / 2,
+          width: bf,
+          height: ef
         }
-      }(or, mr), nr = new Float32Array(xr.length);
-      for (let Vr = 0; Vr < xr.length; Vr += 3) nr[Vr] = Xr.left + xr[Vr] * Xr.width, nr[Vr + 1] = Xr.top + xr[Vr + 1] * Xr.height, nr[Vr + 2] = xr[Vr + 2];
-      const Er = new Float32Array(or * or).fill(-1 / 0),
-        Br = new Uint8ClampedArray(or * or * 4),
-        Nr = 255 * rr.alphaCutoff;
-      for (let Vr = 0; Vr < Rr.length; Vr += 3) {
-        const [rr, mr, xr] = [Rr[Vr], Rr[Vr + 1], Rr[Vr + 2]], [Zr, Xr, Sr] = [3 * rr, 3 * mr, 3 * xr], [Ur, zr, Dr, pr, Kr, Lr] = [nr[Zr], nr[Zr + 1], nr[Xr], nr[Xr + 1], nr[Sr], nr[Sr + 1]], lr = (Dr - Ur) * (Lr - zr) - (Kr - Ur) * (pr - zr);
-        if (Math.abs(lr) < 1e-9) continue;
-        const Qr = gr[Vr / 3],
-          [Fr, ar, Cr, Ar, fr, wr] = [dr[2 * rr], dr[2 * rr + 1], dr[2 * mr], dr[2 * mr + 1], dr[2 * xr], dr[2 * xr + 1]],
-          Or = Math.max(0, Math.floor(Math.min(Ur, Dr, Kr))),
-          kr = Math.min(or - 1, Math.ceil(Math.max(Ur, Dr, Kr))),
-          hr = Math.max(0, Math.floor(Math.min(zr, pr, Lr))),
-          cr = Math.min(or - 1, Math.ceil(Math.max(zr, pr, Lr)));
-        for (let Vr = hr; Vr <= cr; Vr++)
-          for (let rr = Or; rr <= kr; rr++) {
-            const [mr, xr] = [rr + .5, Vr + .5], dr = ((mr - Ur) * (Lr - zr) - (Kr - Ur) * (xr - zr)) / lr, Rr = ((Dr - Ur) * (xr - zr) - (mr - Ur) * (pr - zr)) / lr, gr = 1 - dr - Rr;
-            if (gr < 0 || dr < 0 || Rr < 0) continue;
-            const Or = gr * nr[Zr + 2] + dr * nr[Xr + 2] + Rr * nr[Sr + 2],
-              kr = Vr * or + rr;
-            if (Or <= Er[kr]) continue;
-            const hr = Math.max(0, Math.min(Wr.width - 1, Math.floor((gr * Fr + dr * Cr + Rr * fr) * Wr.width))),
-              cr = 4 * (Math.max(0, Math.min(Wr.height - 1, Math.floor((gr * ar + dr * Ar + Rr * wr) * Wr.height))) * Wr.width + hr);
-            Wr.pixels[cr + 3] < Nr || (Er[kr] = Or, Br[4 * kr] = Wr.pixels[cr] * Qr, Br[4 * kr + 1] = Wr.pixels[cr + 1] * Qr, Br[4 * kr + 2] = Wr.pixels[cr + 2] * Qr, Br[4 * kr + 3] = 255)
+      }(If, bf), Df = new Float32Array(ef.length);
+      for (let Lf = 0; Lf < ef.length; Lf += 3) Df[Lf] = sf.left + ef[Lf] * sf.width, Df[Lf + 1] = sf.top + ef[Lf + 1] * sf.height, Df[Lf + 2] = ef[Lf + 2];
+      const uf = new Float32Array(If * If).fill(-1 / 0),
+        Xf = new Uint8ClampedArray(If * If * 4),
+        of = 255 * ff.alphaCutoff;
+      for (let Lf = 0; Lf < af.length; Lf += 3) {
+        const [ff, bf, ef] = [af[Lf], af[Lf + 1], af[Lf + 2]], [nf, sf, zf] = [3 * ff, 3 * bf, 3 * ef], [Cf, wf, Uf, Jf, rf, Tf] = [Df[nf], Df[nf + 1], Df[sf], Df[sf + 1], Df[zf], Df[zf + 1]], Of = (Uf - Cf) * (Tf - wf) - (rf - Cf) * (Jf - wf);
+        if (Math.abs(Of) < 1e-9) continue;
+        const kf = df[Lf / 3],
+          [Kf, lf, Bf, Qf, Yf, Af] = [Ef[2 * ff], Ef[2 * ff + 1], Ef[2 * bf], Ef[2 * bf + 1], Ef[2 * ef], Ef[2 * ef + 1]],
+          Sf = Math.max(0, Math.floor(Math.min(Cf, Uf, rf))),
+          Vf = Math.min(If - 1, Math.ceil(Math.max(Cf, Uf, rf))),
+          jf = Math.max(0, Math.floor(Math.min(wf, Jf, Tf))),
+          Rf = Math.min(If - 1, Math.ceil(Math.max(wf, Jf, Tf)));
+        for (let Lf = jf; Lf <= Rf; Lf++)
+          for (let ff = Sf; ff <= Vf; ff++) {
+            const [bf, ef] = [ff + .5, Lf + .5], Ef = ((bf - Cf) * (Tf - wf) - (rf - Cf) * (ef - wf)) / Of, af = ((Uf - Cf) * (ef - wf) - (bf - Cf) * (Jf - wf)) / Of, df = 1 - Ef - af;
+            if (df < 0 || Ef < 0 || af < 0) continue;
+            const Sf = df * Df[nf + 2] + Ef * Df[sf + 2] + af * Df[zf + 2],
+              Vf = Lf * If + ff;
+            if (Sf <= uf[Vf]) continue;
+            const jf = Math.max(0, Math.min(tf.width - 1, Math.floor((df * Kf + Ef * Bf + af * Yf) * tf.width))),
+              Rf = 4 * (Math.max(0, Math.min(tf.height - 1, Math.floor((df * lf + Ef * Qf + af * Af) * tf.height))) * tf.width + jf);
+            tf.pixels[Rf + 3] < of || (uf[Vf] = Sf, Xf[4 * Vf] = tf.pixels[Rf] * kf, Xf[4 * Vf + 1] = tf.pixels[Rf + 1] * kf, Xf[4 * Vf + 2] = tf.pixels[Rf + 2] * kf, Xf[4 * Vf + 3] = 255)
           }
       }
-      return Sr(Br, or, mr), Br
+      return zf(Xf, If, bf), Xf
     }
-    let Xr = NaN,
-      nr = new Int32Array(0);
+    let sf = NaN,
+      Df = new Int32Array(0);
 
-    function Sr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Wr => 0 !== rr[4 * Wr + 3];
-      const xr = new Uint8Array(Wr * Wr);
-      for (let dr = 0; dr < Wr * Wr; dr++) xr[dr] = mr(dr) ? 1 : 0;
-      const Vr = (rr, or) => rr >= 0 && or >= 0 && rr < Wr && or < Wr && 0 === xr[or * Wr + rr],
-        Zr = new Float32Array(Wr * Wr).fill(1 / 0),
-        Rr = function(rr) {
-          if (rr !== Xr) {
-            const Wr = Math.ceil(rr + 1),
-              or = [];
-            for (let mr = -Wr; mr <= Wr; mr++)
-              for (let xr = -Wr; xr <= Wr; xr++) {
-                const Wr = xr * xr + mr * mr;
-                Wr > 0 && Wr < (rr + 1) ** 2 && or.push(xr, mr, Wr)
+    function zf(ff, tf, If) {
+      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tf => 0 !== ff[4 * tf + 3];
+      const ef = new Uint8Array(tf * tf);
+      for (let Ef = 0; Ef < tf * tf; Ef++) ef[Ef] = bf(Ef) ? 1 : 0;
+      const Lf = (ff, If) => ff >= 0 && If >= 0 && ff < tf && If < tf && 0 === ef[If * tf + ff],
+        nf = new Float32Array(tf * tf).fill(1 / 0),
+        af = function(ff) {
+          if (ff !== sf) {
+            const tf = Math.ceil(ff + 1),
+              If = [];
+            for (let bf = -tf; bf <= tf; bf++)
+              for (let ef = -tf; ef <= tf; ef++) {
+                const tf = ef * ef + bf * bf;
+                tf > 0 && tf < (ff + 1) ** 2 && If.push(ef, bf, tf)
               }
-            Xr = rr, nr = Int32Array.from(or)
+            sf = ff, Df = Int32Array.from(If)
           }
-          return nr
-        }(or);
-      for (let dr = 0; dr < Wr; dr++)
-        for (let rr = 0; rr < Wr; rr++) {
-          if (1 === xr[dr * Wr + rr] && (Vr(rr - 1, dr) || Vr(rr + 1, dr) || Vr(rr, dr - 1) || Vr(rr, dr + 1)))
-            for (let or = 0; or < Rr.length; or += 3) {
-              const mr = rr + Rr[or],
-                xr = dr + Rr[or + 1];
-              if (mr >= 0 && xr >= 0 && mr < Wr && xr < Wr) {
-                const rr = xr * Wr + mr;
-                Zr[rr] = Math.min(Zr[rr], Rr[or + 2])
+          return Df
+        }(If);
+      for (let Ef = 0; Ef < tf; Ef++)
+        for (let ff = 0; ff < tf; ff++) {
+          if (1 === ef[Ef * tf + ff] && (Lf(ff - 1, Ef) || Lf(ff + 1, Ef) || Lf(ff, Ef - 1) || Lf(ff, Ef + 1)))
+            for (let If = 0; If < af.length; If += 3) {
+              const bf = ff + af[If],
+                ef = Ef + af[If + 1];
+              if (bf >= 0 && ef >= 0 && bf < tf && ef < tf) {
+                const ff = ef * tf + bf;
+                nf[ff] = Math.min(nf[ff], af[If + 2])
               }
             }
         }
-      for (let gr = 0; gr < Wr * Wr; gr++) 1 !== xr[gr] && Zr[gr] !== 1 / 0 && (rr.set(dr, 4 * gr), rr[4 * gr + 3] = Math.round(255 * Math.min(1, or + 1 - Math.sqrt(Zr[gr]))))
+      for (let df = 0; df < tf * tf; df++) 1 !== ef[df] && nf[df] !== 1 / 0 && (ff.set(Ef, 4 * df), ff[4 * df + 3] = Math.round(255 * Math.min(1, If + 1 - Math.sqrt(nf[df]))))
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

@@ -1,210 +1,210 @@
 export const id = 167;
 export const ids = [167, 303];
 export const modules = {
-  41864: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      installListedShaderPack: () => nr
+  41808: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => zf,
+      installListedShaderPack: () => Df
     });
-    var mr = or(8783),
-      xr = or(5211),
-      Vr = or(1343),
-      Zr = or(8823),
-      dr = or(5205),
-      Rr = or(5199),
-      gr = or(8866),
-      Xr = or(8858);
-    async function nr(rr) {
-      const Wr = await (0, Zr.loadPageShaderPackCompiler)();
-      if (null === Wr) return {
+    var bf = If(8693),
+      ef = If(5184),
+      Lf = If(1387),
+      nf = If(8747),
+      Ef = If(5179),
+      af = If(5175),
+      df = If(8794),
+      sf = If(8783);
+    async function Df(ff) {
+      const tf = await (0, nf.loadPageShaderPackCompiler)();
+      if (null === tf) return {
         kind: "failed",
         reason: "compiler"
       };
-      const or = await Sr(rr, Wr);
-      return "failed" === or.kind ? or : await (0, gr.saveShaderPack)(or.stored, Wr) ? ((0, Rr.e)(), or) : {
+      const If = await zf(ff, tf);
+      return "failed" === If.kind ? If : await (0, df.saveShaderPack)(If.stored, tf) ? ((0, af.e)(), If) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function Sr(rr, Wr) {
-      const or = await async function(rr) {
+    async function zf(ff, tf) {
+      const If = await async function(ff) {
         let {
-          packId: Wr,
-          sourceHash: or
-        } = rr;
+          packId: tf,
+          sourceHash: If
+        } = ff;
         try {
-          const rr = await fetch(`${Vr.clientSideServerUrls.s3Url}/${(0,mr.N)(Wr,or)}`, {
+          const ff = await fetch(`${Lf.clientSideServerUrls.s3Url}/${(0,bf.S)(tf,If)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!rr.ok) return console.error(`Failed to download shader pack ${Wr} (${rr.status})`), null;
-          const xr = await rr.json();
-          return "object" !== typeof xr || null === xr ? (console.error(`Shader pack ${Wr}'s source isn't an object`), null) : xr
-        } catch (xr) {
-          return console.error(`Failed to download shader pack ${Wr}`, xr), null
+          if (!ff.ok) return console.error(`Failed to download shader pack ${tf} (${ff.status})`), null;
+          const ef = await ff.json();
+          return "object" !== typeof ef || null === ef ? (console.error(`Shader pack ${tf}'s source isn't an object`), null) : ef
+        } catch (ef) {
+          return console.error(`Failed to download shader pack ${tf}`, ef), null
         }
-      }(rr);
-      if (null === or) return {
+      }(ff);
+      if (null === If) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: Zr,
-        keepCircleShadows: Rr
-      } = or;
-      if (!(0, dr.j)(Zr)) return {
+        apiVersion: nf,
+        keepCircleShadows: af
+      } = If;
+      if (!(0, Ef.g)(nf)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const nr = (0, xr.p)(or.files);
-      if ("string" === typeof nr) return console.error(`A listed shader pack breaks the pack rules: ${nr}`), {
+      const Df = (0, ef.v)(If.files);
+      if ("string" === typeof Df) return console.error(`A listed shader pack breaks the pack rules: ${Df}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const Sr = await (0, Xr.g)(Wr, nr, !1);
-      if (!1 === (null === Sr || void 0 === Sr ? void 0 : Sr.ok)) return {
+      const zf = await (0, sf.i)(tf, Df, !1);
+      if (!1 === (null === zf || void 0 === zf ? void 0 : zf.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const Er = {
-        manifest: (0, mr.p)(rr, {
-          apiVersion: Zr,
-          keepCircleShadows: Rr
+      const uf = {
+        manifest: (0, bf.u)(ff, {
+          apiVersion: nf,
+          keepCircleShadows: af
         }),
-        files: nr
+        files: Df
       };
       return {
         kind: "loaded",
-        stored: (0, gr.toStoredShaderPack)(Er, Sr, {
-          packId: rr.packId,
-          sourceHash: rr.sourceHash
+        stored: (0, df.toStoredShaderPack)(uf, zf, {
+          packId: ff.packId,
+          sourceHash: ff.sourceHash
         })
       }
     }
   },
-  53197: (rr, Wr, or) => {
-    or.d(Wr, {
-      followListingUpdates: () => Br
+  53214: (ff, tf, If) => {
+    If.d(tf, {
+      followListingUpdates: () => Xf
     });
-    var mr = or(128),
-      xr = or(20),
-      Vr = or(1793),
-      Zr = or(1270),
-      dr = or(8823),
-      Rr = or(5205),
-      gr = or(5199),
-      Xr = or(41864),
-      nr = or(8866),
-      Sr = or(5223);
-    const Er = ["apiVersion", "invalid", "errors"];
-    async function Br(rr, Wr) {
-      const or = await Zr.userContextManager.getCurrentUserContext(),
-        Br = await Vr.e.getShaderPackVersions(or, [Wr.packId]),
-        Nr = function(rr, Wr, or) {
-          var mr;
-          if (void 0 === or || "unlisted" === or.status) return {
+    var bf = If(125),
+      ef = If(22),
+      Lf = If(1827),
+      nf = If(1303),
+      Ef = If(8747),
+      af = If(5179),
+      df = If(5175),
+      sf = If(41808),
+      Df = If(8794),
+      zf = If(5194);
+    const uf = ["apiVersion", "invalid", "errors"];
+    async function Xf(ff, tf) {
+      const If = await nf.userContextManager.getCurrentUserContext(),
+        Xf = await Lf.d.getShaderPackVersions(If, [tf.packId]),
+        of = function(ff, tf, If) {
+          var bf;
+          if (void 0 === If || "unlisted" === If.status) return {
             kind: "none"
           };
-          if ("banned" === or.status) return {
+          if ("banned" === If.status) return {
             kind: "remove"
           };
-          if (!(0, Rr.j)(or.apiVersion)) return {
+          if (!(0, af.g)(If.apiVersion)) return {
             kind: "none"
           };
           const {
-            sourceHash: xr,
-            name: Vr,
-            ownerName: Zr,
-            description: dr
-          } = or;
-          return xr !== Wr.sourceHash && xr !== Wr.rejectedSourceHash ? {
+            sourceHash: ef,
+            name: Lf,
+            ownerName: nf,
+            description: Ef
+          } = If;
+          return ef !== tf.sourceHash && ef !== tf.rejectedSourceHash ? {
             kind: "update",
-            sourceHash: xr,
-            name: Vr,
-            ownerName: Zr,
-            description: dr
-          } : Vr !== rr.manifest.name || Zr !== rr.manifest.author || (dr || null) !== (null !== (mr = rr.manifest.description) && void 0 !== mr ? mr : null) ? {
+            sourceHash: ef,
+            name: Lf,
+            ownerName: nf,
+            description: Ef
+          } : Lf !== ff.manifest.name || nf !== ff.manifest.author || (Ef || null) !== (null !== (bf = ff.manifest.description) && void 0 !== bf ? bf : null) ? {
             kind: "rename",
-            name: Vr,
-            ownerName: Zr,
-            description: dr
+            name: Lf,
+            ownerName: nf,
+            description: Ef
           } : {
             kind: "none"
           }
-        }(rr, Wr, (0, mr.d)(Br, Wr.packId));
-      if ("update" === Nr.kind && "landingPage" !== xr.d.get("gameState")) return !1;
-      const Ur = "update" === Nr.kind || "rename" === Nr.kind,
-        zr = Ur ? await (0, dr.loadPageShaderPackCompiler)() : null;
-      if (Ur && null === zr) return console.warn(`Didn't follow shader pack ${Wr.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const Dr = await async function(rr, Wr, or, mr) {
-        switch (or.kind) {
+        }(ff, tf, (0, bf.c)(Xf, tf.packId));
+      if ("update" === of.kind && "landingPage" !== ef.c.get("gameState")) return !1;
+      const Cf = "update" === of.kind || "rename" === of.kind,
+        wf = Cf ? await (0, Ef.loadPageShaderPackCompiler)() : null;
+      if (Cf && null === wf) return console.warn(`Didn't follow shader pack ${tf.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const Uf = await async function(ff, tf, If, bf) {
+        switch (If.kind) {
           case "none":
             return;
           case "remove":
             return null;
           case "rename":
             return {
-              ...rr, manifest: {
-                ...rr.manifest,
-                name: or.name,
-                author: or.ownerName,
-                description: or.description || null
+              ...ff, manifest: {
+                ...ff.manifest,
+                name: If.name,
+                author: If.ownerName,
+                description: If.description || null
               }
             };
           case "update": {
-            if (null === mr) return;
+            if (null === bf) return;
             const {
-              sourceHash: xr,
-              name: Vr,
-              ownerName: Zr,
-              description: dr
-            } = or, Rr = await (0, Xr.e)({
-              packId: Wr.packId,
-              sourceHash: xr,
-              name: Vr,
-              ownerName: Zr,
-              description: dr
-            }, mr);
-            if ("loaded" === Rr.kind && null !== Rr.stored.validation) return Rr.stored;
-            const gr = "failed" === Rr.kind ? Rr.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${Wr.packId}: ${gr}`), "failed" === Rr.kind && Er.includes(Rr.reason) ? {
-              ...rr,
+              sourceHash: ef,
+              name: Lf,
+              ownerName: nf,
+              description: Ef
+            } = If, af = await (0, sf.d)({
+              packId: tf.packId,
+              sourceHash: ef,
+              name: Lf,
+              ownerName: nf,
+              description: Ef
+            }, bf);
+            if ("loaded" === af.kind && null !== af.stored.validation) return af.stored;
+            const df = "failed" === af.kind ? af.reason : "no WebGPU device could check it";
+            return console.warn(`Didn't update shader pack ${tf.packId}: ${df}`), "failed" === af.kind && uf.includes(af.reason) ? {
+              ...ff,
               listing: {
-                ...Wr,
-                rejectedSourceHash: xr
+                ...tf,
+                rejectedSourceHash: ef
               }
             } : void 0
           }
         }
-      }(rr, Wr, Nr, zr);
-      return void 0 === Dr || (await (0, nr.replaceShaderPack)(rr, Dr, zr) ? (null !== Dr && Dr.files === rr.files || (0, gr.e)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, Sr.f)()) === JSON.stringify(rr)))
+      }(ff, tf, of, wf);
+      return void 0 === Uf || (await (0, Df.replaceShaderPack)(ff, Uf, wf) ? (null !== Uf && Uf.files === ff.files || (0, df.e)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, zf.e)()) === JSON.stringify(ff)))
     }
   },
-  8783: (rr, Wr, or) => {
-    or.d(Wr, {
-      C: () => Vr,
-      E: () => dr,
-      G: () => Zr,
-      H: () => mr,
-      K: () => Sr,
-      M: () => Xr,
-      N: () => Lr,
-      Q: () => nr,
-      T: () => gr,
-      c: () => Nr,
-      g: () => zr,
-      h: () => Ur,
-      j: () => Er,
-      l: () => Kr,
-      p: () => Br,
-      q: () => Qr,
-      u: () => Rr,
-      v: () => xr,
-      z: () => lr
+  8693: (ff, tf, If) => {
+    If.d(tf, {
+      C: () => ef,
+      F: () => Of,
+      G: () => Lf,
+      H: () => Ef,
+      J: () => nf,
+      L: () => bf,
+      N: () => zf,
+      Q: () => sf,
+      S: () => Tf,
+      V: () => Df,
+      Z: () => df,
+      c: () => of,
+      g: () => wf,
+      j: () => Cf,
+      m: () => uf,
+      q: () => rf,
+      u: () => Xf,
+      w: () => kf,
+      y: () => af
     });
-    const mr = ["forest", "desert", "water", "night", "cave"];
-    const xr = {
+    const bf = ["forest", "desert", "water", "night", "cave"];
+    const ef = {
         full: {
           width: 3840,
           height: 2160
@@ -218,59 +218,58 @@ export const modules = {
           height: 360
         }
       },
-      Vr = ["popular", "updated", "newest"],
-      Zr = 3,
-      dr = 32,
-      Rr = 300;
+      Lf = ["popular", "updated", "newest"],
+      nf = 3,
+      Ef = 32,
+      af = 300;
 
-    function gr(rr, Wr) {
-      return rr.slice(0, Wr).replace(/[\uD800-\uDBFF]$/, "")
+    function df(ff, tf) {
+      return ff.slice(0, tf).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Xr = 64,
-      nr = 512,
-      Sr = 18e5;
+    const sf = 64,
+      Df = 512,
+      zf = 18e5;
 
-    function Er(rr) {
-      const Wr = rr,
-        or = null === Wr || void 0 === Wr ? void 0 : Wr.files;
-      return "number" === typeof(null === Wr || void 0 === Wr ? void 0 : Wr.apiVersion) && "string" === typeof Wr.name && (null === Wr.author || "string" === typeof Wr.author) && (void 0 === Wr.keepCircleShadows || "boolean" === typeof Wr.keepCircleShadows) && "object" === typeof or && null !== or && Object.values(or).every((rr => "string" === typeof rr))
+    function uf(ff) {
+      const tf = ff,
+        If = null === tf || void 0 === tf ? void 0 : tf.files;
+      return "number" === typeof(null === tf || void 0 === tf ? void 0 : tf.apiVersion) && "string" === typeof tf.name && (null === tf.author || "string" === typeof tf.author) && (void 0 === tf.keepCircleShadows || "boolean" === typeof tf.keepCircleShadows) && "object" === typeof If && null !== If && Object.values(If).every((ff => "string" === typeof ff))
     }
 
-    function Br(rr, Wr) {
+    function Xf(ff, tf) {
       return {
-        apiVersion: Wr.apiVersion,
-        name: rr.name,
-        author: rr.ownerName,
-        description: rr.description || null,
-        keepCircleShadows: !0 === Wr.keepCircleShadows
+        apiVersion: tf.apiVersion,
+        name: ff.name,
+        author: ff.ownerName,
+        description: ff.description || null,
+        keepCircleShadows: !0 === tf.keepCircleShadows
       }
     }
-    const Nr = "Bloxdhub",
-      Ur = "https://bloxdhub.com/shaders";
+    const of = "Bloxdhub", Cf = "https://bloxdhub.com/shaders";
 
-    function zr(rr) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(rr)}`
+    function wf(ff) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ff)}`
     }
-    const Dr = "Screenshot generation failed.",
-      pr = "Its screenshots couldn't be generated:";
+    const Uf = "Screenshot generation failed.",
+      Jf = "Its screenshots couldn't be generated:";
 
-    function Kr(rr) {
-      var Wr;
-      return rr === Dr || null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.startsWith(pr)) && void 0 !== Wr && Wr
-    }
-
-    function Lr(rr, Wr) {
-      return `shaderPacks/${rr}/${Wr}.json`
+    function rf(ff) {
+      var tf;
+      return ff === Uf || null !== (tf = null === ff || void 0 === ff ? void 0 : ff.startsWith(Jf)) && void 0 !== tf && tf
     }
 
-    function lr(rr, Wr, or, mr) {
-      return null === Wr.renderId ? Qr(rr, Wr.baselineVersion, or, mr) : `${rr}/${function(rr,Wr,or,mr){return`shaderPacks/${rr}/${Wr}/${or}-${mr}.webp`}(Wr.packId,Wr.renderId,or,mr)}`
+    function Tf(ff, tf) {
+      return `shaderPacks/${ff}/${tf}.json`
     }
 
-    function Qr(rr, Wr, or, mr) {
-      return `${rr}/${function(rr,Wr,or){return`shaderPacks/baseline/${rr}/${Wr}-${or}.webp`}(Wr,or,mr)}`
+    function Of(ff, tf, If, bf) {
+      return null === tf.renderId ? kf(ff, tf.baselineVersion, If, bf) : `${ff}/${function(ff,tf,If,bf){return`shaderPacks/${ff}/${tf}/${If}-${bf}.webp`}(tf.packId,tf.renderId,If,bf)}`
+    }
+
+    function kf(ff, tf, If, bf) {
+      return `${ff}/${function(ff,tf,If){return`shaderPacks/baseline/${ff}/${tf}-${If}.webp`}(tf,If,bf)}`
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

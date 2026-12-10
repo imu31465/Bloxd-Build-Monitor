@@ -2387,18 +2387,6 @@ html {
   }
 }
 
-@media(orientation:landscape)and (min-height:441px) {
-  html.InGameScale {
-    --in-game-scale-width-units: 74;
-    --in-game-scale-height: calc(var(--hud-viewport-height)*var(--in-game-zoom, 1));
-    font-size: max(7px, min(var(--in-game-scale-height)/48, 100vw/var(--in-game-scale-width-units), 7px + var(--in-game-scale-height)/72))
-  }
-
-  html.InGameScale.InGameScaleTouch {
-    --in-game-scale-width-units: 80
-  }
-}
-
 @media(orientation:portrait) {
   html {
     font-size: 16px

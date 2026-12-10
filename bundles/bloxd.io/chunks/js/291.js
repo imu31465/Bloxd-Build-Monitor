@@ -1,162 +1,162 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  40329: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Xr,
-      c: () => Rr
+  40347: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => sf,
+      e: () => af
     });
-    var mr = or(1776),
-      xr = or(2347),
-      Vr = or(2321);
-    const Zr = 1e4;
-    let dr = 0;
+    var bf = If(1799),
+      ef = If(2439),
+      Lf = If(2412);
+    const nf = 1e4;
+    let Ef = 0;
 
-    function Rr(rr) {
-      const Wr = ++dr;
-      return new Promise((or => {
-        const dr = Wr => {
-            Rr(), clearTimeout(gr), !1 === (null === Wr || void 0 === Wr ? void 0 : Wr.ok) && (0, mr.reportAnalyticsClick)({
+    function af(ff) {
+      const tf = ++Ef;
+      return new Promise((If => {
+        const Ef = tf => {
+            af(), clearTimeout(df), !1 === (null === tf || void 0 === tf ? void 0 : tf.ok) && (0, bf.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: rr.type
-            }), or(Wr)
+              value: ff.type
+            }), If(tf)
           },
-          Rr = xr.c.subscribe("lobbyManage", (rr => {
-            const or = function(rr, Wr) {
-              var or;
-              return null !== (or = null === rr || void 0 === rr ? void 0 : rr.results.find((rr => rr.requestId === Wr))) && void 0 !== or ? or : null
-            }(rr, Wr);
-            null !== or && dr(or)
+          af = ef.d.subscribe("lobbyManage", (ff => {
+            const If = function(ff, tf) {
+              var If;
+              return null !== (If = null === ff || void 0 === ff ? void 0 : ff.results.find((ff => ff.requestId === tf))) && void 0 !== If ? If : null
+            }(ff, tf);
+            null !== If && Ef(If)
           })),
-          gr = setTimeout((() => {
-            dr(null)
-          }), Zr);
-        Vr.gameBridge.send("lobbyManage", {
-          ...rr,
-          requestId: Wr
+          df = setTimeout((() => {
+            Ef(null)
+          }), nf);
+        Lf.gameBridge.send("lobbyManage", {
+          ...ff,
+          requestId: tf
         })
       }))
     }
-    const gr = [{
+    const df = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class Xr {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rr;
-        this.onChange = rr, this.sendAction = Wr, this.pending = new Map, this.statuses = new Map
+    class sf {
+      constructor(ff) {
+        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : af;
+        this.onChange = ff, this.sendAction = tf, this.pending = new Map, this.statuses = new Map
       }
-      send(rr, Wr, or) {
-        var mr;
-        return this.statuses.delete(Wr), this.pending.set(Wr, (null !== (mr = this.pending.get(Wr)) && void 0 !== mr ? mr : 0) + 1), this.sendAction(rr).then((rr => {
-          var mr;
-          const xr = null !== rr && void 0 !== rr ? rr : {
+      send(ff, tf, If) {
+        var bf;
+        return this.statuses.delete(tf), this.pending.set(tf, (null !== (bf = this.pending.get(tf)) && void 0 !== bf ? bf : 0) + 1), this.sendAction(ff).then((ff => {
+          var bf;
+          const ef = null !== ff && void 0 !== ff ? ff : {
               requestId: -1,
               ok: !1,
-              message: gr
+              message: df
             },
-            Vr = (null !== (mr = this.pending.get(Wr)) && void 0 !== mr ? mr : 1) - 1;
-          Vr > 0 ? this.pending.set(Wr, Vr) : this.pending.delete(Wr);
-          const Zr = !xr.ok || xr.message.length > 0 ? xr.message : null === or ? null : [or];
-          return null !== Zr && this.statuses.set(Wr, {
-            ok: xr.ok,
-            text: Zr,
+            Lf = (null !== (bf = this.pending.get(tf)) && void 0 !== bf ? bf : 1) - 1;
+          Lf > 0 ? this.pending.set(tf, Lf) : this.pending.delete(tf);
+          const nf = !ef.ok || ef.message.length > 0 ? ef.message : null === If ? null : [If];
+          return null !== nf && this.statuses.set(tf, {
+            ok: ef.ok,
+            text: nf,
             until: Date.now() + 4e3
-          }), this.onChange(), xr
+          }), this.onChange(), ef
         }))
       }
-      show(rr, Wr) {
-        this.statuses.set(rr, {
-          ...Wr,
+      show(ff, tf) {
+        this.statuses.set(ff, {
+          ...tf,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(rr) {
-        for (const [Wr, or] of this.statuses) or.until <= rr && this.statuses.delete(Wr)
+      expire(ff) {
+        for (const [tf, If] of this.statuses) If.until <= ff && this.statuses.delete(tf)
       }
       nextDeadline() {
-        let rr = null;
-        for (const or of this.statuses.values()) {
-          var Wr;
-          rr = Math.min(null !== (Wr = rr) && void 0 !== Wr ? Wr : 1 / 0, or.until)
+        let ff = null;
+        for (const If of this.statuses.values()) {
+          var tf;
+          ff = Math.min(null !== (tf = ff) && void 0 !== tf ? tf : 1 / 0, If.until)
         }
-        return rr
+        return ff
       }
-      statusOf(rr, Wr) {
-        const or = this.statuses.get(rr);
-        return !or || or.until <= Wr ? null : {
-          ok: or.ok,
-          text: or.text
+      statusOf(ff, tf) {
+        const If = this.statuses.get(ff);
+        return !If || If.until <= tf ? null : {
+          ok: If.ok,
+          text: If.text
         }
       }
-      isPending(rr) {
-        return this.pending.has(rr)
+      isPending(ff) {
+        return this.pending.has(ff)
       }
     }
   },
-  40336: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      h: () => nr,
-      j: () => Xr,
-      m: () => gr,
-      n: () => Zr,
-      q: () => mr,
-      u: () => Vr
+  40355: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef,
+      e: () => Df,
+      g: () => sf,
+      i: () => df,
+      l: () => nf,
+      p: () => bf,
+      s: () => Lf
     });
-    const mr = 2;
+    const bf = 2;
 
-    function xr(rr, Wr, or) {
-      const mr = rr.filter((rr => rr.name !== Wr)),
-        xr = mr.filter((rr => "none" === rr.role)).sort(((rr, Wr) => Wr.at - rr.at)),
-        Vr = mr.filter((rr => "none" !== rr.role)).sort(((rr, Wr) => or.indexOf(rr.role) - or.indexOf(Wr.role) || Wr.at - rr.at));
-      return [...rr.some((rr => rr.name === Wr)) && null !== Wr ? [Wr] : [], ...[...xr, ...Vr].map((rr => rr.name))]
+    function ef(ff, tf, If) {
+      const bf = ff.filter((ff => ff.name !== tf)),
+        ef = bf.filter((ff => "none" === ff.role)).sort(((ff, tf) => tf.at - ff.at)),
+        Lf = bf.filter((ff => "none" !== ff.role)).sort(((ff, tf) => If.indexOf(ff.role) - If.indexOf(tf.role) || tf.at - ff.at));
+      return [...ff.some((ff => ff.name === tf)) && null !== tf ? [tf] : [], ...[...ef, ...Lf].map((ff => ff.name))]
     }
 
-    function Vr(rr, Wr) {
-      const or = rr.banned.map((rr => rr.name)),
-        mr = new Set(or);
+    function Lf(ff, tf) {
+      const If = ff.banned.map((ff => ff.name)),
+        bf = new Set(If);
       return {
-        here: xr(rr.here, Wr, rr.roles.map((rr => rr.role))),
-        away: rr.away.filter((rr => !mr.has(rr.name))).map((rr => rr.name)),
-        banned: or
+        here: ef(ff.here, tf, ff.roles.map((ff => ff.role))),
+        away: ff.away.filter((ff => !bf.has(ff.name))).map((ff => ff.name)),
+        banned: If
       }
     }
 
-    function Zr(rr, Wr, or) {
-      const mr = new Set([...rr.here, ...rr.away, ...rr.banned]),
-        xr = Vr(Wr, or),
-        Zr = Wr => {
-          const or = xr[Wr].filter((rr => !mr.has(rr)));
-          for (const rr of or) mr.add(rr);
-          return [...rr[Wr], ...or]
+    function nf(ff, tf, If) {
+      const bf = new Set([...ff.here, ...ff.away, ...ff.banned]),
+        ef = Lf(tf, If),
+        nf = tf => {
+          const If = ef[tf].filter((ff => !bf.has(ff)));
+          for (const ff of If) bf.add(ff);
+          return [...ff[tf], ...If]
         };
       return {
-        here: Zr("here"),
-        away: Zr("away"),
-        banned: Zr("banned")
+        here: nf("here"),
+        away: nf("away"),
+        banned: nf("banned")
       }
     }
 
-    function dr(rr, Wr) {
-      const or = rr.here.find((rr => rr.name === Wr));
-      if (or) return {
+    function Ef(ff, tf) {
+      const If = ff.here.find((ff => ff.name === tf));
+      if (If) return {
         section: "here",
-        player: or
+        player: If
       };
-      const mr = rr.banned.find((rr => rr.name === Wr));
-      if (mr) return {
+      const bf = ff.banned.find((ff => ff.name === tf));
+      if (bf) return {
         section: "banned",
-        bannedAt: mr.at
+        bannedAt: bf.at
       };
-      const xr = rr.away.find((rr => rr.name === Wr));
-      return xr ? {
+      const ef = ff.away.find((ff => ff.name === tf));
+      return ef ? {
         section: "away",
-        player: xr
+        player: ef
       } : {
         section: "gone"
       }
     }
-    const Rr = {
+    const af = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -165,221 +165,221 @@ export const modules = {
       unban: !1
     };
 
-    function gr(rr) {
-      const Wr = rr.can.roles.filter((Wr => "none" !== Wr || "none" !== rr.role));
-      return Wr.some((Wr => Wr !== rr.role)) ? Wr : []
+    function df(ff) {
+      const tf = ff.can.roles.filter((tf => "none" !== tf || "none" !== ff.role));
+      return tf.some((tf => tf !== ff.role)) ? tf : []
     }
 
-    function Xr(rr, Wr) {
-      if ("banned" === rr.section) return {
-        ...Rr,
+    function sf(ff, tf) {
+      if ("banned" === ff.section) return {
+        ...af,
         unban: !0
       };
-      if ("gone" === rr.section) return Rr;
+      if ("gone" === ff.section) return af;
       const {
-        player: or
-      } = rr, mr = "here" === rr.section, xr = gr(or), Vr = mr && Wr && null !== or.gamemode && or.can.gamemode;
+        player: If
+      } = ff, bf = "here" === ff.section, ef = df(If), Lf = bf && tf && null !== If.gamemode && If.can.gamemode;
       return {
-        gamemode: Vr,
-        roles: xr,
-        fixedRole: 0 !== xr.length || "none" === or.role && !Vr ? null : or.role,
-        kick: mr && or.can.kick,
-        ban: or.can.ban,
+        gamemode: Lf,
+        roles: ef,
+        fixedRole: 0 !== ef.length || "none" === If.role && !Lf ? null : If.role,
+        kick: bf && If.can.kick,
+        ban: If.can.ban,
         unban: !1
       }
     }
 
-    function nr(rr, Wr) {
-      return rr.here.filter((rr => rr.name !== Wr && "none" === rr.role && rr.can.kick)).length
+    function Df(ff, tf) {
+      return ff.here.filter((ff => ff.name !== tf && "none" === ff.role && ff.can.kick)).length
     }
   },
-  40593: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => nr
+  40601: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Df
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(2016),
-      dr = or(1733),
-      Rr = or(1743),
-      gr = or(1644),
-      Xr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(2061),
+      Ef = If(1768),
+      af = If(1776),
+      df = If(1686),
+      sf = If(1474);
 
-    function nr(rr) {
+    function Df(ff) {
       let {
-        label: Wr,
-        icon: or,
-        placeholder: xr,
-        onSubmit: nr
-      } = rr;
-      const Sr = (0, mr.useRef)(null),
-        [Er, Br] = (0, mr.useState)(""),
-        [Nr, Ur] = (0, mr.useState)("Enter"),
-        [zr, Dr] = (0, mr.useState)(null);
-      (0, mr.useEffect)((() => {
-        if ("Success" !== Nr && "Error" !== Nr) return;
-        const rr = setTimeout((() => {
-          "Success" === Nr && Sr.current && (Sr.current.value = "", Br("")), Ur("Enter")
-        }), "Success" === Nr ? 1e3 : 4e3);
+        label: tf,
+        icon: If,
+        placeholder: ef,
+        onSubmit: Df
+      } = ff;
+      const zf = (0, bf.useRef)(null),
+        [uf, Xf] = (0, bf.useState)(""),
+        [of, Cf] = (0, bf.useState)("Enter"),
+        [wf, Uf] = (0, bf.useState)(null);
+      (0, bf.useEffect)((() => {
+        if ("Success" !== of && "Error" !== of) return;
+        const ff = setTimeout((() => {
+          "Success" === of && zf.current && (zf.current.value = "", Xf("")), Cf("Enter")
+        }), "Success" === of ? 1e3 : 4e3);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [Nr]);
-      const pr = () => {
-        const rr = Er.trim();
-        "" !== rr && "Enter" === Nr && (Ur("Loading"), nr(rr).then((rr => {
-          Sr.current && ("error" in rr ? null === rr.error ? Ur("Enter") : (Dr(rr.error), Ur("Error")) : Ur("Success"))
+      }), [of]);
+      const Jf = () => {
+        const ff = uf.trim();
+        "" !== ff && "Enter" === of && (Cf("Loading"), Df(ff).then((ff => {
+          zf.current && ("error" in ff ? null === ff.error ? Cf("Enter") : (Uf(ff.error), Cf("Error")) : Cf("Success"))
         })))
       };
-      return (0, Xr.jsxs)("div", {
+      return (0, sf.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: rr => {
-          rr.target === Sr.current && "Escape" !== rr.key && rr.stopPropagation()
+        onKeyDown: ff => {
+          ff.target === zf.current && "Escape" !== ff.key && ff.stopPropagation()
         },
-        children: [(0, Xr.jsxs)("div", {
-          className: Vr()("AddFriendBodyOverlay", `AddFriendBodyOverlay${Nr}`),
-          children: ["Loading" === Nr && (0, Xr.jsx)(Rr.d, {}), "Success" === Nr && (0, Xr.jsx)(gr.e, {
+        children: [(0, sf.jsxs)("div", {
+          className: Lf()("AddFriendBodyOverlay", `AddFriendBodyOverlay${of}`),
+          children: ["Loading" === of && (0, sf.jsx)(af.d, {}), "Success" === of && (0, sf.jsx)(df.b, {
             name: "check"
-          }), "Error" === Nr && zr]
-        }), (0, Xr.jsxs)("div", {
+          }), "Error" === of && wf]
+        }), (0, sf.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, Xr.jsx)(Zr.e, {
+          children: [(0, sf.jsx)(nf.d, {
             className: "PlayerSearchInput",
-            domRef: Sr,
+            domRef: zf,
             maxLength: 32,
-            placeholderText: xr,
-            ariaLabel: xr,
+            placeholderText: ef,
+            ariaLabel: ef,
             stopPropagation: !1,
-            onValueChange: rr => {
-              Br(rr)
+            onValueChange: ff => {
+              Xf(ff)
             },
-            onEnter: pr
-          }), (0, Xr.jsxs)(dr.e, {
+            onEnter: Jf
+          }), (0, sf.jsxs)(Ef.i, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== Nr || "" === Er.trim(),
-            onClick: pr,
-            children: [(0, Xr.jsx)(gr.e, {
-              name: or
-            }), " ", Wr]
+            disabled: "Enter" !== of || "" === uf.trim(),
+            onClick: Jf,
+            children: [(0, sf.jsx)(df.b, {
+              name: If
+            }), " ", tf]
           })]
         })]
       })
     }
   },
-  40574: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => nr
+  40583: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Df
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1329),
-      dr = or(1644),
-      Rr = or(1425);
-    const gr = {
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1379),
+      Ef = If(1686),
+      af = If(1474);
+    const df = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      Xr = ["unlisted", "public", "whitelist", "private"];
+      sf = ["unlisted", "public", "whitelist", "private"];
 
-    function nr(rr) {
+    function Df(ff) {
       let {
-        visibility: Wr,
-        onPick: or
-      } = rr;
+        visibility: tf,
+        onPick: If
+      } = ff;
       const {
-        t: xr
-      } = (0, Zr.v)(), nr = (0, mr.useRef)([]);
-      return (0, Rr.jsx)("div", {
+        t: ef
+      } = (0, nf.B)(), Df = (0, bf.useRef)([]);
+      return (0, af.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": xr("worldSocial:whoCanJoin"),
-        children: Xr.map(((rr, mr) => {
-          const Zr = rr === Wr;
-          return (0, Rr.jsxs)("button", {
-            ref: rr => {
-              nr.current[mr] = rr
+        "aria-label": ef("worldSocial:whoCanJoin"),
+        children: sf.map(((ff, bf) => {
+          const nf = ff === tf;
+          return (0, af.jsxs)("button", {
+            ref: ff => {
+              Df.current[bf] = ff
             },
             type: "button",
-            className: Vr()("WorldSocialTile", {
-              WorldSocialTileSelected: Zr
+            className: Lf()("WorldSocialTile", {
+              WorldSocialTileSelected: nf
             }),
-            "aria-pressed": Zr,
-            tabIndex: Zr ? 0 : -1,
-            onKeyDown: rr => {
-              ((rr, Wr) => {
-                const or = "ArrowRight" === rr.key || "ArrowDown" === rr.key ? 1 : "ArrowLeft" === rr.key || "ArrowUp" === rr.key ? -1 : 0;
-                var mr;
-                0 !== or && (rr.preventDefault(), null === (mr = nr.current[(Wr + or + Xr.length) % Xr.length]) || void 0 === mr || mr.focus())
-              })(rr, mr)
+            "aria-pressed": nf,
+            tabIndex: nf ? 0 : -1,
+            onKeyDown: ff => {
+              ((ff, tf) => {
+                const If = "ArrowRight" === ff.key || "ArrowDown" === ff.key ? 1 : "ArrowLeft" === ff.key || "ArrowUp" === ff.key ? -1 : 0;
+                var bf;
+                0 !== If && (ff.preventDefault(), null === (bf = Df.current[(tf + If + sf.length) % sf.length]) || void 0 === bf || bf.focus())
+              })(ff, bf)
             },
             onClick: () => {
-              or(rr)
+              If(ff)
             },
-            children: [(0, Rr.jsx)("span", {
+            children: [(0, af.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, Rr.jsx)(dr.e, {
-                name: gr[rr]
+              children: (0, af.jsx)(Ef.b, {
+                name: df[ff]
               })
-            }), (0, Rr.jsxs)("span", {
+            }), (0, af.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, Rr.jsx)("span", {
+              children: [(0, af.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: xr(`worldSocial:${rr}`)
-              }), (0, Rr.jsx)("span", {
+                children: ef(`worldSocial:${ff}`)
+              }), (0, af.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: xr(`worldSocial:${rr}Description`)
+                children: ef(`worldSocial:${ff}Description`)
               })]
             })]
-          }, rr)
+          }, ff)
         }))
       })
     }
   },
-  40589: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr
+  40597: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef
     });
-    var mr = or(1329),
-      xr = or(4895),
-      Vr = or(6137),
-      Zr = or(1425);
+    var bf = If(1379),
+      ef = If(4850),
+      Lf = If(6115),
+      nf = If(1474);
 
-    function dr(rr) {
+    function Ef(ff) {
       let {
-        yn: Wr,
-        children: or,
-        ...dr
-      } = rr;
+        tD: tf,
+        children: If,
+        ...Ef
+      } = ff;
       const {
-        t: Rr
-      } = (0, mr.v)();
-      return (0, Zr.jsx)("div", {
+        t: af
+      } = (0, bf.B)();
+      return (0, nf.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          Wr.onChange(!Wr.on)
+          tf.onChange(!tf.on)
         },
-        children: (0, Zr.jsx)(xr.h, {
-          ...dr,
+        children: (0, nf.jsx)(ef.e, {
+          ...Ef,
           opensProfileCard: !1,
-          children: (0, Zr.jsxs)("div", {
+          children: (0, nf.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: rr => {
-              rr.stopPropagation()
+            onClick: ff => {
+              ff.stopPropagation()
             },
-            children: [or, (0, Zr.jsx)("label", {
+            children: [If, (0, nf.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, Zr.jsx)(Vr.e, {
-                checked: Wr.on,
+              children: (0, nf.jsx)(Lf.c, {
+                checked: tf.on,
                 disabled: !1,
-                ariaLabel: Rr("worldSocial:letJoin", {
-                  playerName: dr.playerSocialPreview.name
+                ariaLabel: af("worldSocial:letJoin", {
+                  playerName: Ef.playerSocialPreview.name
                 }),
-                onChange: rr => {
-                  Wr.onChange(rr.target.checked)
+                onChange: ff => {
+                  tf.onChange(ff.target.checked)
                 }
               })
             })]
@@ -388,381 +388,381 @@ export const modules = {
       })
     }
   },
-  40566: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Nr
+  40575: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of
     });
-    var mr = or(68),
-      xr = or(1329),
-      Vr = or(1933),
-      Zr = or(103),
-      dr = or(20),
-      Rr = or(1776),
-      gr = or(4936),
-      Xr = or(6032),
-      nr = or(37237),
-      Sr = or(1733),
-      Er = or(1644),
-      Br = or(1425);
+    var bf = If(77),
+      ef = If(1379),
+      Lf = If(1990),
+      nf = If(99),
+      Ef = If(22),
+      af = If(1799),
+      df = If(4901),
+      sf = If(6026),
+      Df = If(37238),
+      zf = If(1768),
+      uf = If(1686),
+      Xf = If(1474);
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        worldCode: Wr,
-        message: or,
-        discordInvite: Nr
-      } = rr;
+        worldCode: tf,
+        message: If,
+        discordInvite: of
+      } = ff;
       const {
-        t: Ur
-      } = (0, xr.v)(), {
-        isTouchScreen: zr
-      } = (0, dr.s)(["isTouchScreen"]), Dr = Zr.featureFlags.canUseInviteLinks, pr = (0, nr.f)(Dr && null === or), [Kr, Lr] = (0, gr.j)(), lr = (0, mr.useRef)(null);
-      if (null !== or) return (0, Br.jsxs)("div", {
+        t: Cf
+      } = (0, ef.B)(), {
+        isTouchScreen: wf
+      } = (0, Ef.m)(["isTouchScreen"]), Uf = nf.featureFlags.canUseInviteLinks, Jf = (0, Df.i)(Uf && null === If), [rf, Tf] = (0, df.g)(), Of = (0, bf.useRef)(null);
+      if (null !== If) return (0, Xf.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, Br.jsx)(Er.e, {
+        children: [(0, Xf.jsx)(uf.b, {
           name: "lock"
-        }), (0, Br.jsx)("span", {
-          children: or
+        }), (0, Xf.jsx)("span", {
+          children: If
         })]
       });
-      const Qr = Dr ? pr : Wr,
-        Fr = zr && Dr && (0, gr.c)();
-      return (0, Br.jsxs)("div", {
+      const kf = Uf ? Jf : tf,
+        Kf = wf && Uf && (0, df.c)();
+      return (0, Xf.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!Dr && (0, Br.jsx)("span", {
+        children: [!Uf && (0, Xf.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: Ur("worldSocial:worldCode")
-        }), (0, Br.jsx)("input", {
-          ref: lr,
+          children: Cf("worldSocial:worldCode")
+        }), (0, Xf.jsx)("input", {
+          ref: Of,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== Qr && void 0 !== Qr ? Qr : "",
-          "aria-label": Ur(Dr ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: rr => {
-            rr.currentTarget.select()
+          value: null !== kf && void 0 !== kf ? kf : "",
+          "aria-label": Cf(Uf ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: ff => {
+            ff.currentTarget.select()
           }
-        }), (0, Br.jsxs)(Sr.e, {
+        }), (0, Xf.jsxs)(zf.i, {
           className: "WorldSocialCopy",
-          disabled: null === Qr,
+          disabled: null === kf,
           onClick: () => {
-            null !== Qr && (0, gr.f)(Qr, {
-              useShareSheet: Fr,
-              onOutcome: rr => {
-                if ((0, Rr.reportAnalyticsClick)({
+            null !== kf && (0, df.e)(kf, {
+              useShareSheet: Kf,
+              onOutcome: ff => {
+                if ((0, af.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== rr || Dr ? rr : "code"
-                  }), "copied" === rr) Lr();
-                else if ("failed" === rr) {
-                  var Wr;
-                  null === (Wr = lr.current) || void 0 === Wr || Wr.focus(), Vr.i.showMessage({
+                    value: "copied" !== ff || Uf ? ff : "code"
+                  }), "copied" === ff) Tf();
+                else if ("failed" === ff) {
+                  var tf;
+                  null === (tf = Of.current) || void 0 === tf || tf.focus(), Lf.j.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, Br.jsx)(Er.e, {
-            name: Kr ? "check" : Fr ? "up-from-bracket" : "copy"
-          }), " ", Ur(Kr ? "general:copied" : Fr ? "worldSocial:share" : "general:copy")]
-        }), Nr && (0, Br.jsxs)(Sr.e, {
+          children: [(0, Xf.jsx)(uf.b, {
+            name: rf ? "check" : Kf ? "up-from-bracket" : "copy"
+          }), " ", Cf(rf ? "general:copied" : Kf ? "worldSocial:share" : "general:copy")]
+        }), of && (0, Xf.jsxs)(zf.i, {
           className: "WorldSocialCopy",
-          onClick: Xr.openDiscordInvite,
-          children: [(0, Br.jsx)(Er.e, {
+          onClick: sf.openDiscordInvite,
+          children: [(0, Xf.jsx)(uf.b, {
             name: "user-plus"
-          }), " ", Ur("general:invite")]
+          }), " ", Cf("general:invite")]
         })]
       })
     }
   },
-  40582: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Er,
-      d: () => Sr,
-      e: () => nr
+  40589: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => uf,
+      c: () => zf,
+      f: () => Df
     });
-    var mr = or(682),
-      xr = or(1329),
-      Vr = or(1928),
-      Zr = or(4895),
-      dr = or(4494),
-      Rr = or(1733),
-      gr = or(40589),
-      Xr = or(1425);
+    var bf = If(716),
+      ef = If(1379),
+      Lf = If(1987),
+      nf = If(4850),
+      Ef = If(4472),
+      af = If(1768),
+      df = If(40597),
+      sf = If(1474);
 
-    function nr(rr, Wr) {
-      var or;
+    function Df(ff, tf) {
+      var If;
       return {
         isError: !1,
-        name: rr,
+        name: ff,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== Wr && void 0 !== Wr ? Wr : {},
-        nameColour: null !== (or = null === Wr || void 0 === Wr ? void 0 : Wr.nameColour) && void 0 !== or ? or : mr.e,
+        cosmetics: null !== tf && void 0 !== tf ? tf : {},
+        nameColour: null !== (If = null === tf || void 0 === tf ? void 0 : tf.nameColour) && void 0 !== If ? If : bf.d,
         location: {
           status: "offline"
         }
       }
     }
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        player: Wr,
-        isFriend: or = !1,
-        status: mr,
-        showLocation: Rr = void 0 === mr,
-        yn: nr,
-        onSendFriendRequest: Sr,
-        actions: Er,
-        zIndex: Br
-      } = rr;
+        player: tf,
+        isFriend: If = !1,
+        status: bf,
+        showLocation: af = void 0 === bf,
+        tD: Df,
+        onSendFriendRequest: zf,
+        actions: uf,
+        zIndex: Xf
+      } = ff;
       const {
-        t: Nr
-      } = (0, xr.v)();
-      let Ur = mr;
-      null !== nr && void 0 !== nr && nr.on && (Ur = (0, Xr.jsxs)(Xr.Fragment, {
-        children: [null !== mr && void 0 !== mr ? mr : (0, Xr.jsx)(dr.c, {
-          socialPreview: Wr
-        }), (0, Xr.jsxs)("span", {
+        t: of
+      } = (0, ef.B)();
+      let Cf = bf;
+      null !== Df && void 0 !== Df && Df.on && (Cf = (0, sf.jsxs)(sf.Fragment, {
+        children: [null !== bf && void 0 !== bf ? bf : (0, sf.jsx)(Ef.b, {
+          socialPreview: tf
+        }), (0, sf.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", Nr("worldSocial:canJoin")]
+          children: [" \xb7 ", of("worldSocial:canJoin")]
         })]
       }));
-      const zr = {
-        playerSocialPreview: Wr,
-        isFriend: or,
+      const wf = {
+        playerSocialPreview: tf,
+        isFriend: If,
         hideFriendBadge: !0,
-        onFriendRemoved: or ? rr => {
-          Vr.e.removeFriendFromState(rr)
+        onFriendRemoved: If ? ff => {
+          Lf.c.removeFriendFromState(ff)
         } : void 0,
-        status: Ur,
-        showLocation: Rr,
-        onSendFriendRequest: Sr,
-        zIndex: Br
+        status: Cf,
+        showLocation: af,
+        onSendFriendRequest: zf,
+        zIndex: Xf
       };
-      return nr ? (0, Xr.jsx)(gr.b, {
-        ...zr,
-        yn: nr,
-        children: Er
-      }) : (0, Xr.jsx)(Zr.h, {
-        ...zr,
+      return Df ? (0, sf.jsx)(df.d, {
+        ...wf,
+        tD: Df,
+        children: uf
+      }) : (0, sf.jsx)(nf.e, {
+        ...wf,
         opensProfileCard: !1,
-        children: Er || void 0
+        children: uf || void 0
       })
     }
 
-    function Er(rr) {
+    function uf(ff) {
       let {
-        row: Wr,
-        yn: or,
-        canInvite: mr,
-        invited: Vr,
-        onInvite: Zr,
-        zIndex: dr
-      } = rr;
+        row: tf,
+        tD: If,
+        canInvite: bf,
+        invited: Lf,
+        onInvite: nf,
+        zIndex: Ef
+      } = ff;
       const {
-        t: gr
-      } = (0, xr.v)(), nr = "online" === Wr.place ? Rr.e : Rr.g;
-      return (0, Xr.jsx)(Sr, {
-        player: Wr.friend,
+        t: df
+      } = (0, ef.B)(), Df = "online" === tf.place ? af.i : af.k;
+      return (0, sf.jsx)(zf, {
+        player: tf.friend,
         isFriend: !0,
-        status: "here" === Wr.place ? gr("worldSocial:inThisWorld") : void 0,
+        status: "here" === tf.place ? df("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        yn: or,
-        zIndex: dr,
-        actions: mr && (0, Xr.jsx)(nr, {
+        tD: If,
+        zIndex: Ef,
+        actions: bf && (0, sf.jsx)(Df, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: Vr,
-          onClick: Zr,
-          ariaLabel: `${gr("worldSocial:invite")} ${Wr.friend.name}`,
-          children: gr(Vr ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: Lf,
+          onClick: nf,
+          ariaLabel: `${df("worldSocial:invite")} ${tf.friend.name}`,
+          children: df(Lf ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  40553: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr,
-      d: () => Zr,
-      f: () => gr
+  40565: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => af,
+      d: () => nf,
+      g: () => df
     });
-    var mr = or(68),
-      xr = or(2713),
-      Vr = or(1933);
+    var bf = If(77),
+      ef = If(2802),
+      Lf = If(1990);
 
-    function Zr(rr) {
-      const Wr = {
-        lobbyName: rr,
+    function nf(ff) {
+      const tf = {
+        lobbyName: ff,
         answer: null,
-        response: xr.d.getSocialSettings(rr)
+        response: ef.e.getSocialSettings(ff)
       };
-      return Wr.response.then((rr => {
-        Wr.answer = rr
-      })), Wr
+      return tf.response.then((ff => {
+        tf.answer = ff
+      })), tf
     }
-    const dr = new Map;
+    const Ef = new Map;
 
-    function Rr(rr) {
-      dr.set(rr.lobbyName, rr)
+    function af(ff) {
+      Ef.set(ff.lobbyName, ff)
     }
 
-    function gr(rr) {
-      const [Wr] = (0, mr.useState)((() => function(rr) {
-        var Wr;
-        const or = null !== (Wr = dr.get(rr)) && void 0 !== Wr ? Wr : null;
-        return null !== or && void 0 !== or && or.answer && "error" in or.answer ? null : or
-      }(rr))), [or, Zr] = (0, mr.useState)((() => null !== Wr && void 0 !== Wr && Wr.answer && "settings" in Wr.answer ? Wr.answer.settings : null)), [Rr, gr] = (0, mr.useState)(!0), [Xr, nr] = (0, mr.useState)(null !== or), Sr = (0, mr.useRef)(or);
-      Sr.current = or;
-      const Er = (0, mr.useRef)(0),
-        Br = (0, mr.useRef)(0),
-        Nr = (0, mr.useRef)(!1),
-        Ur = (0, mr.useRef)(!0),
-        zr = (0, mr.useCallback)((async Wr => {
-          const or = ++Er.current,
-            mr = await (null !== Wr && void 0 !== Wr ? Wr : xr.d.getSocialSettings(rr));
-          Ur.current && or === Er.current && (nr(!0), gr(!1), "error" in mr || Zr(mr.settings))
-        }), [rr]),
-        Dr = (0, mr.useCallback)((() => {
-          gr(!0), zr()
-        }), [zr]),
-        pr = (0, mr.useCallback)((() => {
-          Br.current > 0 ? Nr.current = !0 : zr()
-        }), [zr]);
-      (0, mr.useEffect)((() => (Ur.current = !0, dr.delete(rr), gr(!0), zr(null === Wr || void 0 === Wr ? void 0 : Wr.response), () => {
-        Ur.current = !1
-      })), [zr, rr, Wr]);
-      const Kr = rr => {
-        Er.current++, gr(!1), Sr.current = rr, Zr(rr)
+    function df(ff) {
+      const [tf] = (0, bf.useState)((() => function(ff) {
+        var tf;
+        const If = null !== (tf = Ef.get(ff)) && void 0 !== tf ? tf : null;
+        return null !== If && void 0 !== If && If.answer && "error" in If.answer ? null : If
+      }(ff))), [If, nf] = (0, bf.useState)((() => null !== tf && void 0 !== tf && tf.answer && "settings" in tf.answer ? tf.answer.settings : null)), [af, df] = (0, bf.useState)(!0), [sf, Df] = (0, bf.useState)(null !== If), zf = (0, bf.useRef)(If);
+      zf.current = If;
+      const uf = (0, bf.useRef)(0),
+        Xf = (0, bf.useRef)(0),
+        of = (0, bf.useRef)(!1),
+        Cf = (0, bf.useRef)(!0),
+        wf = (0, bf.useCallback)((async tf => {
+          const If = ++uf.current,
+            bf = await (null !== tf && void 0 !== tf ? tf : ef.e.getSocialSettings(ff));
+          Cf.current && If === uf.current && (Df(!0), df(!1), "error" in bf || nf(bf.settings))
+        }), [ff]),
+        Uf = (0, bf.useCallback)((() => {
+          df(!0), wf()
+        }), [wf]),
+        Jf = (0, bf.useCallback)((() => {
+          Xf.current > 0 ? of.current = !0 : wf()
+        }), [wf]);
+      (0, bf.useEffect)((() => (Cf.current = !0, Ef.delete(ff), df(!0), wf(null === tf || void 0 === tf ? void 0 : tf.response), () => {
+        Cf.current = !1
+      })), [wf, ff, tf]);
+      const rf = ff => {
+        uf.current++, df(!1), zf.current = ff, nf(ff)
       };
       return {
-        settings: or,
-        loading: Rr,
-        answered: Xr,
-        retry: Dr,
-        refresh: pr,
-        change: async function(Wr, or) {
+        settings: If,
+        loading: af,
+        answered: sf,
+        retry: Uf,
+        refresh: Jf,
+        change: async function(tf, If) {
           let {
-            quiet: mr = !1,
-            onAnswer: Zr
+            quiet: bf = !1,
+            onAnswer: nf
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const dr = Sr.current;
-          if (null === dr) return !1;
-          Kr(or(dr)), Br.current > 0 && (Nr.current = !0), Br.current++;
-          const Rr = await xr.d.setSocialSettings(rr, Wr);
-          Br.current--;
-          const gr = !("error" in Rr);
-          if (!Ur.current) return gr;
-          if (null === Zr || void 0 === Zr || Zr(Rr), mr);
-          else if ("error" in Rr) Vr.i.showMessage({
-            translationKey: Rr.error
+          const Ef = zf.current;
+          if (null === Ef) return !1;
+          rf(If(Ef)), Xf.current > 0 && (of.current = !0), Xf.current++;
+          const af = await ef.e.setSocialSettings(ff, tf);
+          Xf.current--;
+          const df = !("error" in af);
+          if (!Cf.current) return df;
+          if (null === nf || void 0 === nf || nf(af), bf);
+          else if ("error" in af) Lf.j.showMessage({
+            translationKey: af.error
           });
           else
-            for (const rr of Rr.notFound) Vr.i.showMessage({
+            for (const ff of af.notFound) Lf.j.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: rr
+                playerName: ff
               }
             });
-          if (Br.current > 0) return gr;
-          const Xr = Nr.current;
-          return Nr.current = !1, !Xr && "settings" in Rr ? Kr(Rr.settings) : (Xr || Kr(dr), zr()), gr
+          if (Xf.current > 0) return df;
+          const sf = of.current;
+          return of.current = !1, !sf && "settings" in af ? rf(af.settings) : (sf || rf(Ef), wf()), df
         }
       }
     }
   },
-  40559: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      const or = Wr.toLowerCase();
-      for (const mr of rr)
-        if (mr.toLowerCase() === or) return !0;
+  40573: (ff, tf, If) => {
+    function bf(ff, tf) {
+      const If = tf.toLowerCase();
+      for (const bf of ff)
+        if (bf.toLowerCase() === If) return !0;
       return !1
     }
 
-    function xr(rr, Wr, or) {
-      const xr = [],
-        Vr = [],
-        Zr = [];
-      for (const dr of rr) !dr.isError && dr.name && ("inGame" === dr.location.status && dr.location.inLobbyName === Wr || mr(or, dr.name) ? Vr.push({
-        friend: dr,
+    function ef(ff, tf, If) {
+      const ef = [],
+        Lf = [],
+        nf = [];
+      for (const Ef of ff) !Ef.isError && Ef.name && ("inGame" === Ef.location.status && Ef.location.inLobbyName === tf || bf(If, Ef.name) ? Lf.push({
+        friend: Ef,
         place: "here"
-      }) : "offline" === dr.location.status ? Zr.push({
-        friend: dr,
+      }) : "offline" === Ef.location.status ? nf.push({
+        friend: Ef,
         place: "offline"
-      }) : xr.push({
-        friend: dr,
+      }) : ef.push({
+        friend: Ef,
         place: "online"
       }));
-      return [...xr, ...Vr, ...Zr]
+      return [...ef, ...Lf, ...nf]
     }
 
-    function Vr(rr, Wr, or) {
-      const xr = [],
-        Vr = rr.flatMap((rr => "here" === rr.place ? [rr.friend.name] : []));
-      for (const Zr of [...Vr, ...Wr]) mr(xr, Zr) || mr(or, Zr) || xr.push(Zr);
-      return xr
+    function Lf(ff, tf, If) {
+      const ef = [],
+        Lf = ff.flatMap((ff => "here" === ff.place ? [ff.friend.name] : []));
+      for (const nf of [...Lf, ...tf]) bf(ef, nf) || bf(If, nf) || ef.push(nf);
+      return ef
     }
 
-    function Zr(rr, Wr) {
-      return null === rr || void 0 === rr || !rr.canManage || mr(rr.whitelist, Wr) ? "none" : "whitelist" === rr.visibility ? "required" : "quiet"
+    function nf(ff, tf) {
+      return null === ff || void 0 === ff || !ff.canManage || bf(ff.whitelist, tf) ? "none" : "whitelist" === ff.visibility ? "required" : "quiet"
     }
 
-    function dr(rr) {
-      if (null === rr) return !0;
+    function Ef(ff) {
+      if (null === ff) return !0;
       const {
-        visibility: Wr
-      } = rr;
-      return "public" === Wr || "unlisted" === Wr || "whitelist" === Wr && rr.canManage
+        visibility: tf
+      } = ff;
+      return "public" === tf || "unlisted" === tf || "whitelist" === tf && ff.canManage
     }
 
-    function Rr(rr, Wr, or) {
-      if (or) {
-        const or = Wr.filter((Wr => !mr(rr.whitelist, Wr)));
+    function af(ff, tf, If) {
+      if (If) {
+        const If = tf.filter((tf => !bf(ff.whitelist, tf)));
         return {
-          ...rr,
-          whitelist: [...rr.whitelist, ...or]
+          ...ff,
+          whitelist: [...ff.whitelist, ...If]
         }
       }
       return {
-        ...rr,
-        whitelist: rr.whitelist.filter((rr => !mr(Wr, rr)))
+        ...ff,
+        whitelist: ff.whitelist.filter((ff => !bf(tf, ff)))
       }
     }
 
-    function gr(rr, Wr) {
-      const or = [];
-      for (let mr = 0; mr < rr.length; mr += Wr) or.push(rr.slice(mr, mr + Wr));
-      return or
+    function df(ff, tf) {
+      const If = [];
+      for (let bf = 0; bf < ff.length; bf += tf) If.push(ff.slice(bf, bf + tf));
+      return If
     }
-    or.d(Wr, {
-      c: () => dr,
-      f: () => Vr,
-      h: () => xr,
-      k: () => mr,
-      l: () => gr,
-      o: () => Zr,
-      s: () => Rr
+    If.d(tf, {
+      d: () => Ef,
+      h: () => Lf,
+      j: () => ef,
+      n: () => bf,
+      q: () => df,
+      u: () => nf,
+      v: () => af
     })
   },
-  40804: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr
+  40800: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Lf
     });
-    var mr = or(68),
-      xr = or(3951);
+    var bf = If(77),
+      ef = If(3952);
 
-    function Vr() {
-      const rr = (0, xr.n)("lobbyLeaderboardInfo");
-      return (0, mr.useMemo)((() => function(rr) {
-        if (null === rr) return null;
-        const Wr = Object.entries(rr),
-          or = Wr.filter((rr => {
-            let [, Wr] = rr;
-            return void 0 !== Wr
+    function Lf() {
+      const ff = (0, ef.j)("lobbyLeaderboardInfo");
+      return (0, bf.useMemo)((() => function(ff) {
+        if (null === ff) return null;
+        const tf = Object.entries(ff),
+          If = tf.filter((ff => {
+            let [, tf] = ff;
+            return void 0 !== tf
           }));
-        if (or.length === Wr.length) return rr;
-        const mr = Object.fromEntries(or),
-          xr = Object.keys(rr).filter((rr => !Object.hasOwn(mr, rr)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${xr.join(", ")}`), mr
-      }(rr)), [rr])
+        if (If.length === tf.length) return ff;
+        const bf = Object.fromEntries(If),
+          ef = Object.keys(ff).filter((ff => !Object.hasOwn(bf, ff)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${ef.join(", ")}`), bf
+      }(ff)), [ff])
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

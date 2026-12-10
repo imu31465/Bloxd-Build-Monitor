@@ -1,51 +1,51 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  40071: (rr, Wr, or) => {
-    or.d(Wr, {
-      showInterestPopup: () => Rr
+  40092: (ff, tf, If) => {
+    If.d(tf, {
+      showInterestPopup: () => af
     });
-    or(6369);
-    var mr = or(68),
-      xr = or(1604),
-      Vr = or(6371),
-      Zr = or(6048),
-      dr = or(1425);
+    If(6378);
+    var bf = If(77),
+      ef = If(1641),
+      Lf = If(6386),
+      nf = If(6041),
+      Ef = If(1474);
 
-    function Rr() {
-      const rr = {
+    function af() {
+      const ff = {
         saved: !1
       };
-      return xr.NotificationProvider.showCustomPopup({
-        body: Wr => (0, dr.jsx)(gr, {
-          onSave: or => {
-            rr.saved = !0, (0, Zr.p)(or), Wr()
+      return ef.NotificationProvider.showCustomPopup({
+        body: tf => (0, Ef.jsx)(df, {
+          onSave: If => {
+            ff.saved = !0, (0, nf.j)(If), tf()
           },
-          onSkip: Wr
+          onSkip: tf
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          rr.saved || (0, Zr.r)("popup")
+          ff.saved || (0, nf.n)("popup")
         }
       })
     }
 
-    function gr(rr) {
+    function df(ff) {
       let {
-        onSave: Wr,
-        onSkip: or
-      } = rr;
-      return (0, mr.useEffect)((() => {
-        (0, Zr.m)()
-      }), []), (0, dr.jsx)(Vr.d, {
-        onSave: Wr,
-        onSkip: or,
+        onSave: tf,
+        onSkip: If
+      } = ff;
+      return (0, bf.useEffect)((() => {
+        (0, nf.i)()
+      }), []), (0, Ef.jsx)(Lf.d, {
+        onSave: tf,
+        onSkip: If,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

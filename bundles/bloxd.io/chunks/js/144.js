@@ -1,173 +1,173 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  8911: (rr, Wr, or) => {
-    function mr(rr) {
-      return mr = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(rr) {
-        return typeof rr
-      } : function(rr) {
-        return rr && "function" == typeof Symbol && rr.constructor === Symbol && rr !== Symbol.prototype ? "symbol" : typeof rr
-      }, mr(rr)
+  8824: (ff, tf, If) => {
+    function bf(ff) {
+      return bf = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ff) {
+        return typeof ff
+      } : function(ff) {
+        return ff && "function" == typeof Symbol && ff.constructor === Symbol && ff !== Symbol.prototype ? "symbol" : typeof ff
+      }, bf(ff)
     }
-    Object.defineProperty(Wr, "__esModule", {
+    Object.defineProperty(tf, "__esModule", {
       value: !0
-    }), Wr.default = void 0;
-    var xr = nr(or(1247)),
-      Vr = function(rr, Wr) {
-        if (!Wr && rr && rr.__esModule) return rr;
-        if (null === rr || "object" !== mr(rr) && "function" !== typeof rr) return {
-          default: rr
+    }), tf.default = void 0;
+    var ef = Df(If(1293)),
+      Lf = function(ff, tf) {
+        if (!tf && ff && ff.__esModule) return ff;
+        if (null === ff || "object" !== bf(ff) && "function" !== typeof ff) return {
+          default: ff
         };
-        var or = Xr(Wr);
-        if (or && or.has(rr)) return or.get(rr);
-        var xr = {},
-          Vr = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var Zr in rr)
-          if ("default" !== Zr && Object.prototype.hasOwnProperty.call(rr, Zr)) {
-            var dr = Vr ? Object.getOwnPropertyDescriptor(rr, Zr) : null;
-            dr && (dr.get || dr.set) ? Object.defineProperty(xr, Zr, dr) : xr[Zr] = rr[Zr]
-          } xr.default = rr, or && or.set(rr, xr);
-        return xr
-      }(or(68)),
-      Zr = nr(or(7174)),
-      dr = nr(or(8920)),
-      Rr = or(8924),
-      gr = or(1425);
+        var If = sf(tf);
+        if (If && If.has(ff)) return If.get(ff);
+        var ef = {},
+          Lf = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var nf in ff)
+          if ("default" !== nf && Object.prototype.hasOwnProperty.call(ff, nf)) {
+            var Ef = Lf ? Object.getOwnPropertyDescriptor(ff, nf) : null;
+            Ef && (Ef.get || Ef.set) ? Object.defineProperty(ef, nf, Ef) : ef[nf] = ff[nf]
+          } ef.default = ff, If && If.set(ff, ef);
+        return ef
+      }(If(77)),
+      nf = Df(If(7143)),
+      Ef = Df(If(8833)),
+      af = If(8835),
+      df = If(1474);
 
-    function Xr(rr) {
+    function sf(ff) {
       if ("function" !== typeof WeakMap) return null;
-      var Wr = new WeakMap,
-        or = new WeakMap;
-      return (Xr = function(rr) {
-        return rr ? or : Wr
-      })(rr)
+      var tf = new WeakMap,
+        If = new WeakMap;
+      return (sf = function(ff) {
+        return ff ? If : tf
+      })(ff)
     }
 
-    function nr(rr) {
-      return rr && rr.__esModule ? rr : {
-        default: rr
+    function Df(ff) {
+      return ff && ff.__esModule ? ff : {
+        default: ff
       }
     }
 
-    function Sr(rr, Wr) {
-      var or = "undefined" !== typeof Symbol && rr[Symbol.iterator] || rr["@@iterator"];
-      if (!or) {
-        if (Array.isArray(rr) || (or = function(rr, Wr) {
-            if (!rr) return;
-            if ("string" === typeof rr) return Er(rr, Wr);
-            var or = Object.prototype.toString.call(rr).slice(8, -1);
-            "Object" === or && rr.constructor && (or = rr.constructor.name);
-            if ("Map" === or || "Set" === or) return Array.from(rr);
-            if ("Arguments" === or || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(or)) return Er(rr, Wr)
-          }(rr)) || Wr && rr && "number" === typeof rr.length) {
-          or && (rr = or);
-          var mr = 0,
-            xr = function() {};
+    function zf(ff, tf) {
+      var If = "undefined" !== typeof Symbol && ff[Symbol.iterator] || ff["@@iterator"];
+      if (!If) {
+        if (Array.isArray(ff) || (If = function(ff, tf) {
+            if (!ff) return;
+            if ("string" === typeof ff) return uf(ff, tf);
+            var If = Object.prototype.toString.call(ff).slice(8, -1);
+            "Object" === If && ff.constructor && (If = ff.constructor.name);
+            if ("Map" === If || "Set" === If) return Array.from(ff);
+            if ("Arguments" === If || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(If)) return uf(ff, tf)
+          }(ff)) || tf && ff && "number" === typeof ff.length) {
+          If && (ff = If);
+          var bf = 0,
+            ef = function() {};
           return {
-            s: xr,
+            s: ef,
             n: function() {
-              return mr >= rr.length ? {
+              return bf >= ff.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: rr[mr++]
+                value: ff[bf++]
               }
             },
-            e: function(rr) {
-              throw rr
+            e: function(ff) {
+              throw ff
             },
-            f: xr
+            f: ef
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var Vr, Zr = !0,
-        dr = !1;
+      var Lf, nf = !0,
+        Ef = !1;
       return {
         s: function() {
-          or = or.call(rr)
+          If = If.call(ff)
         },
         n: function() {
-          var rr = or.next();
-          return Zr = rr.done, rr
+          var ff = If.next();
+          return nf = ff.done, ff
         },
-        e: function(rr) {
-          dr = !0, Vr = rr
+        e: function(ff) {
+          Ef = !0, Lf = ff
         },
         f: function() {
           try {
-            Zr || null == or.return || or.return()
+            nf || null == If.return || If.return()
           } finally {
-            if (dr) throw Vr
+            if (Ef) throw Lf
           }
         }
       }
     }
 
-    function Er(rr, Wr) {
-      (null == Wr || Wr > rr.length) && (Wr = rr.length);
-      for (var or = 0, mr = new Array(Wr); or < Wr; or++) mr[or] = rr[or];
-      return mr
+    function uf(ff, tf) {
+      (null == tf || tf > ff.length) && (tf = ff.length);
+      for (var If = 0, bf = new Array(tf); If < tf; If++) bf[If] = ff[If];
+      return bf
     }
 
-    function Br(rr, Wr) {
-      for (var or = 0; or < Wr.length; or++) {
-        var mr = Wr[or];
-        mr.enumerable = mr.enumerable || !1, mr.configurable = !0, "value" in mr && (mr.writable = !0), Object.defineProperty(rr, mr.key, mr)
+    function Xf(ff, tf) {
+      for (var If = 0; If < tf.length; If++) {
+        var bf = tf[If];
+        bf.enumerable = bf.enumerable || !1, bf.configurable = !0, "value" in bf && (bf.writable = !0), Object.defineProperty(ff, bf.key, bf)
       }
     }
 
-    function Nr(rr, Wr) {
-      return Nr = Object.setPrototypeOf || function(rr, Wr) {
-        return rr.__proto__ = Wr, rr
-      }, Nr(rr, Wr)
+    function of(ff, tf) {
+      return of = Object.setPrototypeOf || function(ff, tf) {
+        return ff.__proto__ = tf, ff
+      }, of(ff, tf)
     }
 
-    function Ur(rr) {
-      var Wr = function() {
+    function Cf(ff) {
+      var tf = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (rr) {
+        } catch (ff) {
           return !1
         }
       }();
       return function() {
-        var or, xr = Dr(rr);
-        if (Wr) {
-          var Vr = Dr(this).constructor;
-          or = Reflect.construct(xr, arguments, Vr)
-        } else or = xr.apply(this, arguments);
-        return function(rr, Wr) {
-          if (Wr && ("object" === mr(Wr) || "function" === typeof Wr)) return Wr;
-          if (void 0 !== Wr) throw new TypeError("Derived constructors may only return object or undefined");
-          return zr(rr)
-        }(this, or)
+        var If, ef = Uf(ff);
+        if (tf) {
+          var Lf = Uf(this).constructor;
+          If = Reflect.construct(ef, arguments, Lf)
+        } else If = ef.apply(this, arguments);
+        return function(ff, tf) {
+          if (tf && ("object" === bf(tf) || "function" === typeof tf)) return tf;
+          if (void 0 !== tf) throw new TypeError("Derived constructors may only return object or undefined");
+          return wf(ff)
+        }(this, If)
       }
     }
 
-    function zr(rr) {
-      if (void 0 === rr) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return rr
+    function wf(ff) {
+      if (void 0 === ff) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return ff
     }
 
-    function Dr(rr) {
-      return Dr = Object.setPrototypeOf ? Object.getPrototypeOf : function(rr) {
-        return rr.__proto__ || Object.getPrototypeOf(rr)
-      }, Dr(rr)
+    function Uf(ff) {
+      return Uf = Object.setPrototypeOf ? Object.getPrototypeOf : function(ff) {
+        return ff.__proto__ || Object.getPrototypeOf(ff)
+      }, Uf(ff)
     }
 
-    function pr(rr, Wr, or) {
-      return Wr in rr ? Object.defineProperty(rr, Wr, {
-        value: or,
+    function Jf(ff, tf, If) {
+      return tf in ff ? Object.defineProperty(ff, tf, {
+        value: If,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : rr[Wr] = or, rr
+      }) : ff[tf] = If, ff
     }
-    var Kr = {
+    var rf = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      Lr = function(rr) {
-        ! function(rr, Wr) {
-          if ("function" !== typeof Wr && null !== Wr) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(rr, "prototype", {
-            value: Object.create(Wr && Wr.prototype, {
+      Tf = function(ff) {
+        ! function(ff, tf) {
+          if ("function" !== typeof tf && null !== tf) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(ff, "prototype", {
+            value: Object.create(tf && tf.prototype, {
               constructor: {
-                value: rr,
+                value: ff,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), Wr && Nr(rr, Wr)
-        }(Zr, rr);
-        var Wr, or, mr, Vr = Ur(Zr);
+          }), tf && of(ff, tf)
+        }(nf, ff);
+        var tf, If, bf, Lf = Cf(nf);
 
-        function Zr(rr, Wr) {
-          var or;
-          return function(rr, Wr) {
-            if (!(rr instanceof Wr)) throw new TypeError("Cannot call a class as a function")
-          }(this, Zr), pr(zr(or = Vr.call(this, rr, Wr)), "handleFormat", (function(rr) {
-            var Wr = or.props.format;
-            return Wr ? Wr(rr) : rr
-          })), pr(zr(or), "handleUpdate", (function() {
-            if (or.slider) {
-              var rr = or.props.orientation,
-                Wr = (0, Rr.capitalize)(Kr.orientation[rr].dimension),
-                mr = or.slider["offset".concat(Wr)],
-                xr = or.handle["offset".concat(Wr)];
-              or.setState({
-                limit: mr - xr,
-                grab: xr / 2
+        function nf(ff, tf) {
+          var If;
+          return function(ff, tf) {
+            if (!(ff instanceof tf)) throw new TypeError("Cannot call a class as a function")
+          }(this, nf), Jf(wf(If = Lf.call(this, ff, tf)), "handleFormat", (function(ff) {
+            var tf = If.props.format;
+            return tf ? tf(ff) : ff
+          })), Jf(wf(If), "handleUpdate", (function() {
+            if (If.slider) {
+              var ff = If.props.orientation,
+                tf = (0, af.capitalize)(rf.orientation[ff].dimension),
+                bf = If.slider["offset".concat(tf)],
+                ef = If.handle["offset".concat(tf)];
+              If.setState({
+                limit: bf - ef,
+                grab: ef / 2
               })
             }
-          })), pr(zr(or), "handleStart", (function(rr) {
-            var Wr = or.props.onChangeStart;
-            document.addEventListener("mousemove", or.handleDrag), document.addEventListener("mouseup", or.handleEnd), or.setState({
+          })), Jf(wf(If), "handleStart", (function(ff) {
+            var tf = If.props.onChangeStart;
+            document.addEventListener("mousemove", If.handleDrag), document.addEventListener("mouseup", If.handleEnd), If.setState({
               active: !0
             }, (function() {
-              Wr && Wr(rr)
+              tf && tf(ff)
             }))
-          })), pr(zr(or), "handleDrag", (function(rr) {
-            rr.stopPropagation();
-            var Wr = or.props.onChange,
-              mr = rr.target,
-              xr = mr.className,
-              Vr = mr.classList,
-              Zr = mr.dataset;
-            if (Wr && "rangeslider__labels" !== xr) {
-              var dr = or.position(rr);
-              Vr && Vr.contains("rangeslider__label-item") && Zr.value && (dr = parseFloat(Zr.value)), Wr && Wr(dr, rr)
+          })), Jf(wf(If), "handleDrag", (function(ff) {
+            ff.stopPropagation();
+            var tf = If.props.onChange,
+              bf = ff.target,
+              ef = bf.className,
+              Lf = bf.classList,
+              nf = bf.dataset;
+            if (tf && "rangeslider__labels" !== ef) {
+              var Ef = If.position(ff);
+              Lf && Lf.contains("rangeslider__label-item") && nf.value && (Ef = parseFloat(nf.value)), tf && tf(Ef, ff)
             }
-          })), pr(zr(or), "handleEnd", (function(rr) {
-            var Wr = or.props.onChangeComplete;
-            or.setState({
+          })), Jf(wf(If), "handleEnd", (function(ff) {
+            var tf = If.props.onChangeComplete;
+            If.setState({
               active: !1
             }, (function() {
-              Wr && Wr(rr)
-            })), document.removeEventListener("mousemove", or.handleDrag), document.removeEventListener("mouseup", or.handleEnd)
-          })), pr(zr(or), "handleKeyDown", (function(rr) {
-            rr.preventDefault();
-            var Wr, mr = rr.keyCode,
-              xr = or.props,
-              Vr = xr.value,
-              Zr = xr.min,
-              dr = xr.max,
-              Rr = xr.step,
-              gr = xr.onChange;
-            switch (mr) {
+              tf && tf(ff)
+            })), document.removeEventListener("mousemove", If.handleDrag), document.removeEventListener("mouseup", If.handleEnd)
+          })), Jf(wf(If), "handleKeyDown", (function(ff) {
+            ff.preventDefault();
+            var tf, bf = ff.keyCode,
+              ef = If.props,
+              Lf = ef.value,
+              nf = ef.min,
+              Ef = ef.max,
+              af = ef.step,
+              df = ef.onChange;
+            switch (bf) {
               case 38:
               case 39:
-                Wr = Vr + Rr > dr ? dr : Vr + Rr, gr && gr(Wr, rr);
+                tf = Lf + af > Ef ? Ef : Lf + af, df && df(tf, ff);
                 break;
               case 37:
               case 40:
-                Wr = Vr - Rr < Zr ? Zr : Vr - Rr, gr && gr(Wr, rr)
+                tf = Lf - af < nf ? nf : Lf - af, df && df(tf, ff)
             }
-          })), pr(zr(or), "getPositionFromValue", (function(rr) {
-            var Wr = or.state.limit,
-              mr = or.props,
-              xr = mr.min,
-              Vr = (rr - xr) / (mr.max - xr);
-            return Math.round(Vr * Wr)
-          })), pr(zr(or), "getValueFromPosition", (function(rr) {
-            var Wr = or.state.limit,
-              mr = or.props,
-              xr = mr.orientation,
-              Vr = mr.min,
-              Zr = mr.max,
-              dr = mr.step,
-              gr = (0, Rr.clamp)(rr, 0, Wr) / (Wr || 1),
-              Xr = dr * Math.round(gr * (Zr - Vr) / dr),
-              nr = "horizontal" === xr ? Xr + Vr : Zr - Xr;
-            return (0, Rr.clamp)(nr, Vr, Zr)
-          })), pr(zr(or), "position", (function(rr) {
-            var Wr = or.state.grab,
-              mr = or.props,
-              xr = mr.orientation,
-              Vr = mr.reverse,
-              Zr = or.slider,
-              dr = Kr.orientation[xr].coordinate,
-              gr = Vr ? Kr.orientation[xr].reverseDirection : Kr.orientation[xr].direction,
-              Xr = "client".concat((0, Rr.capitalize)(dr)),
-              nr = rr.touches ? rr.touches[0][Xr] : rr[Xr],
-              Sr = Zr.getBoundingClientRect()[gr],
-              Er = Vr ? Sr - nr - Wr : nr - Sr - Wr;
-            return or.getValueFromPosition(Er)
-          })), pr(zr(or), "coordinates", (function(rr) {
-            var Wr = or.state,
-              mr = Wr.limit,
-              xr = Wr.grab,
-              Vr = or.props.orientation,
-              Zr = or.getValueFromPosition(rr),
-              dr = or.getPositionFromValue(Zr),
-              Rr = "horizontal" === Vr ? dr + xr : dr;
+          })), Jf(wf(If), "getPositionFromValue", (function(ff) {
+            var tf = If.state.limit,
+              bf = If.props,
+              ef = bf.min,
+              Lf = (ff - ef) / (bf.max - ef);
+            return Math.round(Lf * tf)
+          })), Jf(wf(If), "getValueFromPosition", (function(ff) {
+            var tf = If.state.limit,
+              bf = If.props,
+              ef = bf.orientation,
+              Lf = bf.min,
+              nf = bf.max,
+              Ef = bf.step,
+              df = (0, af.clamp)(ff, 0, tf) / (tf || 1),
+              sf = Ef * Math.round(df * (nf - Lf) / Ef),
+              Df = "horizontal" === ef ? sf + Lf : nf - sf;
+            return (0, af.clamp)(Df, Lf, nf)
+          })), Jf(wf(If), "position", (function(ff) {
+            var tf = If.state.grab,
+              bf = If.props,
+              ef = bf.orientation,
+              Lf = bf.reverse,
+              nf = If.slider,
+              Ef = rf.orientation[ef].coordinate,
+              df = Lf ? rf.orientation[ef].reverseDirection : rf.orientation[ef].direction,
+              sf = "client".concat((0, af.capitalize)(Ef)),
+              Df = ff.touches ? ff.touches[0][sf] : ff[sf],
+              zf = nf.getBoundingClientRect()[df],
+              uf = Lf ? zf - Df - tf : Df - zf - tf;
+            return If.getValueFromPosition(uf)
+          })), Jf(wf(If), "coordinates", (function(ff) {
+            var tf = If.state,
+              bf = tf.limit,
+              ef = tf.grab,
+              Lf = If.props.orientation,
+              nf = If.getValueFromPosition(ff),
+              Ef = If.getPositionFromValue(nf),
+              af = "horizontal" === Lf ? Ef + ef : Ef;
             return {
-              fill: "horizontal" === Vr ? Rr : mr - Rr,
-              handle: Rr,
-              label: Rr
+              fill: "horizontal" === Lf ? af : bf - af,
+              handle: af,
+              label: af
             }
-          })), pr(zr(or), "renderLabels", (function(rr) {
-            return (0, gr.jsx)("ul", {
-              ref: function(rr) {
-                or.labels = rr
+          })), Jf(wf(If), "renderLabels", (function(ff) {
+            return (0, df.jsx)("ul", {
+              ref: function(ff) {
+                If.labels = ff
               },
-              className: (0, xr.default)("rangeslider__labels"),
-              children: rr
+              className: (0, ef.default)("rangeslider__labels"),
+              children: ff
             })
-          })), or.state = {
+          })), If.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, or
+          }, If
         }
-        return Wr = Zr, (or = [{
+        return tf = nf, (If = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new dr.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new Ef.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var rr = this,
-              Wr = this.props,
-              or = Wr.value,
-              mr = Wr.orientation,
-              Vr = Wr.className,
-              Zr = Wr.tooltip,
-              dr = Wr.reverse,
-              Rr = Wr.labels,
-              Xr = Wr.min,
-              nr = Wr.max,
-              Er = Wr.handleLabel,
-              Br = this.state.active,
-              Nr = Kr.orientation[mr].dimension,
-              Ur = dr ? Kr.orientation[mr].reverseDirection : Kr.orientation[mr].direction,
-              zr = this.getPositionFromValue(or),
-              Dr = this.coordinates(zr),
-              Lr = pr({}, Nr, "".concat(Dr.fill, "px")),
-              lr = pr({}, Ur, "".concat(Dr.handle, "px")),
-              Qr = Zr && Br,
-              Fr = [],
-              ar = Object.keys(Rr);
-            if (ar.length > 0) {
-              var Cr, Ar = Sr(ar = ar.sort((function(rr, Wr) {
-                return dr ? rr - Wr : Wr - rr
+            var ff = this,
+              tf = this.props,
+              If = tf.value,
+              bf = tf.orientation,
+              Lf = tf.className,
+              nf = tf.tooltip,
+              Ef = tf.reverse,
+              af = tf.labels,
+              sf = tf.min,
+              Df = tf.max,
+              uf = tf.handleLabel,
+              Xf = this.state.active,
+              of = rf.orientation[bf].dimension,
+              Cf = Ef ? rf.orientation[bf].reverseDirection : rf.orientation[bf].direction,
+              wf = this.getPositionFromValue(If),
+              Uf = this.coordinates(wf),
+              Tf = Jf({}, of, "".concat(Uf.fill, "px")),
+              Of = Jf({}, Cf, "".concat(Uf.handle, "px")),
+              kf = nf && Xf,
+              Kf = [],
+              lf = Object.keys(af);
+            if (lf.length > 0) {
+              var Bf, Qf = zf(lf = lf.sort((function(ff, tf) {
+                return Ef ? ff - tf : tf - ff
               })));
               try {
-                for (Ar.s(); !(Cr = Ar.n()).done;) {
-                  var fr = Cr.value,
-                    wr = this.getPositionFromValue(fr),
-                    Or = this.coordinates(wr),
-                    kr = pr({}, Ur, "".concat(Or.label, "px"));
-                  Fr.push((0, gr.jsx)("li", {
-                    className: (0, xr.default)("rangeslider__label-item"),
-                    "data-value": fr,
+                for (Qf.s(); !(Bf = Qf.n()).done;) {
+                  var Yf = Bf.value,
+                    Af = this.getPositionFromValue(Yf),
+                    Sf = this.coordinates(Af),
+                    Vf = Jf({}, Cf, "".concat(Sf.label, "px"));
+                  Kf.push((0, df.jsx)("li", {
+                    className: (0, ef.default)("rangeslider__label-item"),
+                    "data-value": Yf,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: kr,
-                    children: this.props.labels[fr]
-                  }, fr))
+                    style: Vf,
+                    children: this.props.labels[Yf]
+                  }, Yf))
                 }
-              } catch (hr) {
-                Ar.e(hr)
+              } catch (jf) {
+                Qf.e(jf)
               } finally {
-                Ar.f()
+                Qf.f()
               }
             }
-            return (0, gr.jsxs)("div", {
-              ref: function(Wr) {
-                rr.slider = Wr
+            return (0, df.jsxs)("div", {
+              ref: function(tf) {
+                ff.slider = tf
               },
-              className: (0, xr.default)("rangeslider", "rangeslider-".concat(mr), {
-                "rangeslider-reverse": dr
-              }, Vr),
+              className: (0, ef.default)("rangeslider", "rangeslider-".concat(bf), {
+                "rangeslider-reverse": Ef
+              }, Lf),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": Xr,
-              "aria-valuemax": nr,
-              "aria-valuenow": or,
-              "aria-orientation": mr,
-              children: [(0, gr.jsx)("div", {
+              "aria-valuemin": sf,
+              "aria-valuemax": Df,
+              "aria-valuenow": If,
+              "aria-orientation": bf,
+              children: [(0, df.jsx)("div", {
                 className: "rangeslider__fill",
-                style: Lr
-              }), (0, gr.jsxs)("div", {
-                ref: function(Wr) {
-                  rr.handle = Wr
+                style: Tf
+              }), (0, df.jsxs)("div", {
+                ref: function(tf) {
+                  ff.handle = tf
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: lr,
+                style: Of,
                 tabIndex: 0,
-                children: [Qr && (0, gr.jsx)("div", {
-                  ref: function(Wr) {
-                    rr.tooltip = Wr
+                children: [kf && (0, df.jsx)("div", {
+                  ref: function(tf) {
+                    ff.tooltip = tf
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, gr.jsx)("span", {
-                    children: this.handleFormat(or)
+                  children: (0, df.jsx)("span", {
+                    children: this.handleFormat(If)
                   })
-                }), (0, gr.jsx)("div", {
+                }), (0, df.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: Er
+                  children: uf
                 })]
-              }), Rr && this.renderLabels(Fr)]
+              }), af && this.renderLabels(Kf)]
             })
           }
-        }]) && Br(Wr.prototype, or), mr && Br(Wr, mr), Object.defineProperty(Wr, "prototype", {
+        }]) && Xf(tf.prototype, If), bf && Xf(tf, bf), Object.defineProperty(tf, "prototype", {
           writable: !1
-        }), Zr
-      }(Vr.Component);
-    pr(Lr, "propTypes", {
-      min: Zr.default.number,
-      max: Zr.default.number,
-      step: Zr.default.number,
-      value: Zr.default.number,
-      orientation: Zr.default.string,
-      tooltip: Zr.default.bool,
-      reverse: Zr.default.bool,
-      labels: Zr.default.object,
-      handleLabel: Zr.default.string,
-      format: Zr.default.func,
-      onChangeStart: Zr.default.func,
-      onChange: Zr.default.func,
-      onChangeComplete: Zr.default.func
-    }), pr(Lr, "defaultProps", {
+        }), nf
+      }(Lf.Component);
+    Jf(Tf, "propTypes", {
+      min: nf.default.number,
+      max: nf.default.number,
+      step: nf.default.number,
+      value: nf.default.number,
+      orientation: nf.default.string,
+      tooltip: nf.default.bool,
+      reverse: nf.default.bool,
+      labels: nf.default.object,
+      handleLabel: nf.default.string,
+      format: nf.default.func,
+      onChangeStart: nf.default.func,
+      onChange: nf.default.func,
+      onChangeComplete: nf.default.func
+    }), Jf(Tf, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var lr = Lr;
-    Wr.default = lr
+    var Of = Tf;
+    tf.default = Of
   },
-  8902: (rr, Wr, or) => {
-    var mr;
-    Wr.c = void 0;
-    var xr = ((mr = or(8911)) && mr.__esModule ? mr : {
-      default: mr
+  8821: (ff, tf, If) => {
+    var bf;
+    tf.d = void 0;
+    var ef = ((bf = If(8824)) && bf.__esModule ? bf : {
+      default: bf
     }).default;
-    Wr.c = xr
+    tf.d = ef
   },
-  8924: (rr, Wr) => {
-    Object.defineProperty(Wr, "__esModule", {
+  8835: (ff, tf) => {
+    Object.defineProperty(tf, "__esModule", {
       value: !0
-    }), Wr.capitalize = function(rr) {
-      return rr.charAt(0).toUpperCase() + rr.substr(1)
-    }, Wr.clamp = function(rr, Wr, or) {
-      return Math.min(Math.max(rr, Wr), or)
+    }), tf.capitalize = function(ff) {
+      return ff.charAt(0).toUpperCase() + ff.substr(1)
+    }, tf.clamp = function(ff, tf, If) {
+      return Math.min(Math.max(ff, tf), If)
     }
   },
-  7176: (rr, Wr, or) => {
-    var mr = or(7179);
+  7148: (ff, tf, If) => {
+    var bf = If(7154);
 
-    function xr() {}
+    function ef() {}
 
-    function Vr() {}
-    Vr.resetWarningCache = xr, rr.exports = function() {
-      function rr(rr, Wr, or, xr, Vr, Zr) {
-        if (Zr !== mr) {
-          var dr = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw dr.name = "Invariant Violation", dr
+    function Lf() {}
+    Lf.resetWarningCache = ef, ff.exports = function() {
+      function ff(ff, tf, If, ef, Lf, nf) {
+        if (nf !== bf) {
+          var Ef = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Ef.name = "Invariant Violation", Ef
         }
       }
 
-      function Wr() {
-        return rr
+      function tf() {
+        return ff
       }
-      rr.isRequired = rr;
-      var or = {
-        array: rr,
-        bigint: rr,
-        bool: rr,
-        func: rr,
-        number: rr,
-        object: rr,
-        string: rr,
-        symbol: rr,
-        any: rr,
-        arrayOf: Wr,
-        element: rr,
-        elementType: rr,
-        instanceOf: Wr,
-        node: rr,
-        objectOf: Wr,
-        oneOf: Wr,
-        oneOfType: Wr,
-        shape: Wr,
-        exact: Wr,
-        checkPropTypes: Vr,
-        resetWarningCache: xr
+      ff.isRequired = ff;
+      var If = {
+        array: ff,
+        bigint: ff,
+        bool: ff,
+        func: ff,
+        number: ff,
+        object: ff,
+        string: ff,
+        symbol: ff,
+        any: ff,
+        arrayOf: tf,
+        element: ff,
+        elementType: ff,
+        instanceOf: tf,
+        node: ff,
+        objectOf: tf,
+        oneOf: tf,
+        oneOfType: tf,
+        shape: tf,
+        exact: tf,
+        checkPropTypes: Lf,
+        resetWarningCache: ef
       };
-      return or.PropTypes = or, or
+      return If.PropTypes = If, If
     }
   },
-  7174: (rr, Wr, or) => {
-    rr.exports = or(7176)()
+  7143: (ff, tf, If) => {
+    ff.exports = If(7148)()
   },
-  7179: rr => {
-    rr.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7154: ff => {
+    ff.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  8920: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => Fr
+  8833: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      default: () => Kf
     });
-    var mr = function() {
+    var bf = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function rr(rr, Wr) {
-          var or = -1;
-          return rr.some((function(rr, mr) {
-            return rr[0] === Wr && (or = mr, !0)
-          })), or
+        function ff(ff, tf) {
+          var If = -1;
+          return ff.some((function(ff, bf) {
+            return ff[0] === tf && (If = bf, !0)
+          })), If
         }
         return function() {
-          function Wr() {
+          function tf() {
             this.__entries__ = []
           }
-          return Object.defineProperty(Wr.prototype, "size", {
+          return Object.defineProperty(tf.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), Wr.prototype.get = function(Wr) {
-            var or = rr(this.__entries__, Wr),
-              mr = this.__entries__[or];
-            return mr && mr[1]
-          }, Wr.prototype.set = function(Wr, or) {
-            var mr = rr(this.__entries__, Wr);
-            ~mr ? this.__entries__[mr][1] = or : this.__entries__.push([Wr, or])
-          }, Wr.prototype.delete = function(Wr) {
-            var or = this.__entries__,
-              mr = rr(or, Wr);
-            ~mr && or.splice(mr, 1)
-          }, Wr.prototype.has = function(Wr) {
-            return !!~rr(this.__entries__, Wr)
-          }, Wr.prototype.clear = function() {
+          }), tf.prototype.get = function(tf) {
+            var If = ff(this.__entries__, tf),
+              bf = this.__entries__[If];
+            return bf && bf[1]
+          }, tf.prototype.set = function(tf, If) {
+            var bf = ff(this.__entries__, tf);
+            ~bf ? this.__entries__[bf][1] = If : this.__entries__.push([tf, If])
+          }, tf.prototype.delete = function(tf) {
+            var If = this.__entries__,
+              bf = ff(If, tf);
+            ~bf && If.splice(bf, 1)
+          }, tf.prototype.has = function(tf) {
+            return !!~ff(this.__entries__, tf)
+          }, tf.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, Wr.prototype.forEach = function(rr, Wr) {
-            void 0 === Wr && (Wr = null);
-            for (var or = 0, mr = this.__entries__; or < mr.length; or++) {
-              var xr = mr[or];
-              rr.call(Wr, xr[1], xr[0])
+          }, tf.prototype.forEach = function(ff, tf) {
+            void 0 === tf && (tf = null);
+            for (var If = 0, bf = this.__entries__; If < bf.length; If++) {
+              var ef = bf[If];
+              ff.call(tf, ef[1], ef[0])
             }
-          }, Wr
+          }, tf
         }()
       }(),
-      xr = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      Vr = "undefined" !== typeof or.g && or.g.Math === Math ? or.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      Zr = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Vr) : function(rr) {
+      ef = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      Lf = "undefined" !== typeof If.g && If.g.Math === Math ? If.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      nf = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Lf) : function(ff) {
         return setTimeout((function() {
-          return rr(Date.now())
+          return ff(Date.now())
         }), 1e3 / 60)
       };
-    var dr = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      Rr = "undefined" !== typeof MutationObserver,
-      gr = function() {
-        function rr() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(rr, Wr) {
-            var or = !1,
-              mr = !1,
-              xr = 0;
+    var Ef = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      af = "undefined" !== typeof MutationObserver,
+      df = function() {
+        function ff() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(ff, tf) {
+            var If = !1,
+              bf = !1,
+              ef = 0;
 
-            function Vr() {
-              or && (or = !1, rr()), mr && Rr()
+            function Lf() {
+              If && (If = !1, ff()), bf && af()
             }
 
-            function dr() {
-              Zr(Vr)
+            function Ef() {
+              nf(Lf)
             }
 
-            function Rr() {
-              var rr = Date.now();
-              if (or) {
-                if (rr - xr < 2) return;
-                mr = !0
-              } else or = !0, mr = !1, setTimeout(dr, Wr);
-              xr = rr
+            function af() {
+              var ff = Date.now();
+              if (If) {
+                if (ff - ef < 2) return;
+                bf = !0
+              } else If = !0, bf = !1, setTimeout(Ef, tf);
+              ef = ff
             }
-            return Rr
+            return af
           }(this.refresh.bind(this), 20)
         }
-        return rr.prototype.addObserver = function(rr) {
-          ~this.observers_.indexOf(rr) || this.observers_.push(rr), this.connected_ || this.connect_()
-        }, rr.prototype.removeObserver = function(rr) {
-          var Wr = this.observers_,
-            or = Wr.indexOf(rr);
-          ~or && Wr.splice(or, 1), !Wr.length && this.connected_ && this.disconnect_()
-        }, rr.prototype.refresh = function() {
+        return ff.prototype.addObserver = function(ff) {
+          ~this.observers_.indexOf(ff) || this.observers_.push(ff), this.connected_ || this.connect_()
+        }, ff.prototype.removeObserver = function(ff) {
+          var tf = this.observers_,
+            If = tf.indexOf(ff);
+          ~If && tf.splice(If, 1), !tf.length && this.connected_ && this.disconnect_()
+        }, ff.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, rr.prototype.updateObservers_ = function() {
-          var rr = this.observers_.filter((function(rr) {
-            return rr.gatherActive(), rr.hasActive()
+        }, ff.prototype.updateObservers_ = function() {
+          var ff = this.observers_.filter((function(ff) {
+            return ff.gatherActive(), ff.hasActive()
           }));
-          return rr.forEach((function(rr) {
-            return rr.broadcastActive()
-          })), rr.length > 0
-        }, rr.prototype.connect_ = function() {
-          xr && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), Rr ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return ff.forEach((function(ff) {
+            return ff.broadcastActive()
+          })), ff.length > 0
+        }, ff.prototype.connect_ = function() {
+          ef && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), af ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, rr.prototype.disconnect_ = function() {
-          xr && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, rr.prototype.onTransitionEnd_ = function(rr) {
-          var Wr = rr.propertyName,
-            or = void 0 === Wr ? "" : Wr;
-          dr.some((function(rr) {
-            return !!~or.indexOf(rr)
+        }, ff.prototype.disconnect_ = function() {
+          ef && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, ff.prototype.onTransitionEnd_ = function(ff) {
+          var tf = ff.propertyName,
+            If = void 0 === tf ? "" : tf;
+          Ef.some((function(ff) {
+            return !!~If.indexOf(ff)
           })) && this.refresh()
-        }, rr.getInstance = function() {
-          return this.instance_ || (this.instance_ = new rr), this.instance_
-        }, rr.instance_ = null, rr
+        }, ff.getInstance = function() {
+          return this.instance_ || (this.instance_ = new ff), this.instance_
+        }, ff.instance_ = null, ff
       }(),
-      Xr = function(rr, Wr) {
-        for (var or = 0, mr = Object.keys(Wr); or < mr.length; or++) {
-          var xr = mr[or];
-          Object.defineProperty(rr, xr, {
-            value: Wr[xr],
+      sf = function(ff, tf) {
+        for (var If = 0, bf = Object.keys(tf); If < bf.length; If++) {
+          var ef = bf[If];
+          Object.defineProperty(ff, ef, {
+            value: tf[ef],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return rr
+        return ff
       },
-      nr = function(rr) {
-        return rr && rr.ownerDocument && rr.ownerDocument.defaultView || Vr
+      Df = function(ff) {
+        return ff && ff.ownerDocument && ff.ownerDocument.defaultView || Lf
       },
-      Sr = Dr(0, 0, 0, 0);
+      zf = Uf(0, 0, 0, 0);
 
-    function Er(rr) {
-      return parseFloat(rr) || 0
+    function uf(ff) {
+      return parseFloat(ff) || 0
     }
 
-    function Br(rr) {
-      for (var Wr = [], or = 1; or < arguments.length; or++) Wr[or - 1] = arguments[or];
-      return Wr.reduce((function(Wr, or) {
-        return Wr + Er(rr["border-" + or + "-width"])
+    function Xf(ff) {
+      for (var tf = [], If = 1; If < arguments.length; If++) tf[If - 1] = arguments[If];
+      return tf.reduce((function(tf, If) {
+        return tf + uf(ff["border-" + If + "-width"])
       }), 0)
     }
 
-    function Nr(rr) {
-      var Wr = rr.clientWidth,
-        or = rr.clientHeight;
-      if (!Wr && !or) return Sr;
-      var mr = nr(rr).getComputedStyle(rr),
-        xr = function(rr) {
-          for (var Wr = {}, or = 0, mr = ["top", "right", "bottom", "left"]; or < mr.length; or++) {
-            var xr = mr[or],
-              Vr = rr["padding-" + xr];
-            Wr[xr] = Er(Vr)
+    function of(ff) {
+      var tf = ff.clientWidth,
+        If = ff.clientHeight;
+      if (!tf && !If) return zf;
+      var bf = Df(ff).getComputedStyle(ff),
+        ef = function(ff) {
+          for (var tf = {}, If = 0, bf = ["top", "right", "bottom", "left"]; If < bf.length; If++) {
+            var ef = bf[If],
+              Lf = ff["padding-" + ef];
+            tf[ef] = uf(Lf)
           }
-          return Wr
-        }(mr),
-        Vr = xr.left + xr.right,
-        Zr = xr.top + xr.bottom,
-        dr = Er(mr.width),
-        Rr = Er(mr.height);
-      if ("border-box" === mr.boxSizing && (Math.round(dr + Vr) !== Wr && (dr -= Br(mr, "left", "right") + Vr), Math.round(Rr + Zr) !== or && (Rr -= Br(mr, "top", "bottom") + Zr)), ! function(rr) {
-          return rr === nr(rr).document.documentElement
-        }(rr)) {
-        var gr = Math.round(dr + Vr) - Wr,
-          Xr = Math.round(Rr + Zr) - or;
-        1 !== Math.abs(gr) && (dr -= gr), 1 !== Math.abs(Xr) && (Rr -= Xr)
+          return tf
+        }(bf),
+        Lf = ef.left + ef.right,
+        nf = ef.top + ef.bottom,
+        Ef = uf(bf.width),
+        af = uf(bf.height);
+      if ("border-box" === bf.boxSizing && (Math.round(Ef + Lf) !== tf && (Ef -= Xf(bf, "left", "right") + Lf), Math.round(af + nf) !== If && (af -= Xf(bf, "top", "bottom") + nf)), ! function(ff) {
+          return ff === Df(ff).document.documentElement
+        }(ff)) {
+        var df = Math.round(Ef + Lf) - tf,
+          sf = Math.round(af + nf) - If;
+        1 !== Math.abs(df) && (Ef -= df), 1 !== Math.abs(sf) && (af -= sf)
       }
-      return Dr(xr.left, xr.top, dr, Rr)
+      return Uf(ef.left, ef.top, Ef, af)
     }
-    var Ur = "undefined" !== typeof SVGGraphicsElement ? function(rr) {
-      return rr instanceof nr(rr).SVGGraphicsElement
-    } : function(rr) {
-      return rr instanceof nr(rr).SVGElement && "function" === typeof rr.getBBox
+    var Cf = "undefined" !== typeof SVGGraphicsElement ? function(ff) {
+      return ff instanceof Df(ff).SVGGraphicsElement
+    } : function(ff) {
+      return ff instanceof Df(ff).SVGElement && "function" === typeof ff.getBBox
     };
 
-    function zr(rr) {
-      return xr ? Ur(rr) ? function(rr) {
-        var Wr = rr.getBBox();
-        return Dr(0, 0, Wr.width, Wr.height)
-      }(rr) : Nr(rr) : Sr
+    function wf(ff) {
+      return ef ? Cf(ff) ? function(ff) {
+        var tf = ff.getBBox();
+        return Uf(0, 0, tf.width, tf.height)
+      }(ff) : of(ff) : zf
     }
 
-    function Dr(rr, Wr, or, mr) {
+    function Uf(ff, tf, If, bf) {
       return {
-        x: rr,
-        y: Wr,
-        width: or,
-        height: mr
+        x: ff,
+        y: tf,
+        width: If,
+        height: bf
       }
     }
-    var pr = function() {
-        function rr(rr) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = Dr(0, 0, 0, 0), this.target = rr
+    var Jf = function() {
+        function ff(ff) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = Uf(0, 0, 0, 0), this.target = ff
         }
-        return rr.prototype.isActive = function() {
-          var rr = zr(this.target);
-          return this.contentRect_ = rr, rr.width !== this.broadcastWidth || rr.height !== this.broadcastHeight
-        }, rr.prototype.broadcastRect = function() {
-          var rr = this.contentRect_;
-          return this.broadcastWidth = rr.width, this.broadcastHeight = rr.height, rr
-        }, rr
+        return ff.prototype.isActive = function() {
+          var ff = wf(this.target);
+          return this.contentRect_ = ff, ff.width !== this.broadcastWidth || ff.height !== this.broadcastHeight
+        }, ff.prototype.broadcastRect = function() {
+          var ff = this.contentRect_;
+          return this.broadcastWidth = ff.width, this.broadcastHeight = ff.height, ff
+        }, ff
       }(),
-      Kr = function(rr, Wr) {
-        var or = function(rr) {
-          var Wr = rr.x,
-            or = rr.y,
-            mr = rr.width,
-            xr = rr.height,
-            Vr = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            Zr = Object.create(Vr.prototype);
-          return Xr(Zr, {
-            x: Wr,
-            y: or,
-            width: mr,
-            height: xr,
-            top: or,
-            right: Wr + mr,
-            bottom: xr + or,
-            left: Wr
-          }), Zr
-        }(Wr);
-        Xr(this, {
-          target: rr,
-          contentRect: or
+      rf = function(ff, tf) {
+        var If = function(ff) {
+          var tf = ff.x,
+            If = ff.y,
+            bf = ff.width,
+            ef = ff.height,
+            Lf = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            nf = Object.create(Lf.prototype);
+          return sf(nf, {
+            x: tf,
+            y: If,
+            width: bf,
+            height: ef,
+            top: If,
+            right: tf + bf,
+            bottom: ef + If,
+            left: tf
+          }), nf
+        }(tf);
+        sf(this, {
+          target: ff,
+          contentRect: If
         })
       },
-      Lr = function() {
-        function rr(rr, Wr, or) {
-          if (this.activeObservations_ = [], this.observations_ = new mr, "function" !== typeof rr) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = rr, this.controller_ = Wr, this.callbackCtx_ = or
+      Tf = function() {
+        function ff(ff, tf, If) {
+          if (this.activeObservations_ = [], this.observations_ = new bf, "function" !== typeof ff) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = ff, this.controller_ = tf, this.callbackCtx_ = If
         }
-        return rr.prototype.observe = function(rr) {
+        return ff.prototype.observe = function(ff) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(rr instanceof nr(rr).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var Wr = this.observations_;
-            Wr.has(rr) || (Wr.set(rr, new pr(rr)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(ff instanceof Df(ff).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var tf = this.observations_;
+            tf.has(ff) || (tf.set(ff, new Jf(ff)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, rr.prototype.unobserve = function(rr) {
+        }, ff.prototype.unobserve = function(ff) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(rr instanceof nr(rr).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var Wr = this.observations_;
-            Wr.has(rr) && (Wr.delete(rr), Wr.size || this.controller_.removeObserver(this))
+            if (!(ff instanceof Df(ff).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var tf = this.observations_;
+            tf.has(ff) && (tf.delete(ff), tf.size || this.controller_.removeObserver(this))
           }
-        }, rr.prototype.disconnect = function() {
+        }, ff.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, rr.prototype.gatherActive = function() {
-          var rr = this;
-          this.clearActive(), this.observations_.forEach((function(Wr) {
-            Wr.isActive() && rr.activeObservations_.push(Wr)
+        }, ff.prototype.gatherActive = function() {
+          var ff = this;
+          this.clearActive(), this.observations_.forEach((function(tf) {
+            tf.isActive() && ff.activeObservations_.push(tf)
           }))
-        }, rr.prototype.broadcastActive = function() {
+        }, ff.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var rr = this.callbackCtx_,
-              Wr = this.activeObservations_.map((function(rr) {
-                return new Kr(rr.target, rr.broadcastRect())
+            var ff = this.callbackCtx_,
+              tf = this.activeObservations_.map((function(ff) {
+                return new rf(ff.target, ff.broadcastRect())
               }));
-            this.callback_.call(rr, Wr, rr), this.clearActive()
+            this.callback_.call(ff, tf, ff), this.clearActive()
           }
-        }, rr.prototype.clearActive = function() {
+        }, ff.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, rr.prototype.hasActive = function() {
+        }, ff.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, rr
+        }, ff
       }(),
-      lr = "undefined" !== typeof WeakMap ? new WeakMap : new mr,
-      Qr = function rr(Wr) {
-        if (!(this instanceof rr)) throw new TypeError("Cannot call a class as a function.");
+      Of = "undefined" !== typeof WeakMap ? new WeakMap : new bf,
+      kf = function ff(tf) {
+        if (!(this instanceof ff)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var or = gr.getInstance(),
-          mr = new Lr(Wr, or, this);
-        lr.set(this, mr)
+        var If = df.getInstance(),
+          bf = new Tf(tf, If, this);
+        Of.set(this, bf)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(rr) {
-      Qr.prototype[rr] = function() {
-        var Wr;
-        return (Wr = lr.get(this))[rr].apply(Wr, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(ff) {
+      kf.prototype[ff] = function() {
+        var tf;
+        return (tf = Of.get(this))[ff].apply(tf, arguments)
       }
     }));
-    const Fr = "undefined" !== typeof Vr.ResizeObserver ? Vr.ResizeObserver : Qr
+    const Kf = "undefined" !== typeof Lf.ResizeObserver ? Lf.ResizeObserver : kf
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

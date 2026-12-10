@@ -1,30 +1,30 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  6801: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Xr
+  6804: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => sf
     });
-    var mr = or(20),
-      xr = or(25),
-      Vr = or(1432),
-      Zr = or(2763);
-    const dr = 3e4,
-      Rr = 1e3;
+    var bf = If(22),
+      ef = If(28),
+      Lf = If(1480),
+      nf = If(2847);
+    const Ef = 3e4,
+      af = 1e3;
 
-    function gr() {
-      return "visible" === document.visibilityState && "inGame" === mr.d.get("gameState") && (0, Vr.x)()
+    function df() {
+      return "visible" === document.visibilityState && "inGame" === bf.c.get("gameState") && (0, Lf.s)()
     }
 
-    function Xr(rr, Wr) {
-      (0, Zr.s)() || function(rr, Wr, or) {
-        let mr = 0;
-        const xr = setInterval((() => {
-          Wr() && (mr += Rr, mr >= rr && (clearInterval(xr), or()))
-        }), Rr)
-      }(dr, gr, (() => {
-        Wr().then((() => {
-          rr(`saved for the player after ${dr/1e3} s of play`), (0, Zr.E)(), xr.l.Un("chat", {
+    function sf(ff, tf) {
+      (0, nf.r)() || function(ff, tf, If) {
+        let bf = 0;
+        const ef = setInterval((() => {
+          tf() && (bf += af, bf >= ff && (clearInterval(ef), If()))
+        }), af)
+      }(Ef, df, (() => {
+        tf().then((() => {
+          ff(`saved for the player after ${Ef/1e3} s of play`), (0, nf.D)(), ef.f.Os("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,391 +36,391 @@ export const modules = {
       }))
     }
   },
-  42217: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Nr,
-      e: () => Ur,
-      g: () => Fr,
-      j: () => Qr
+  42185: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => of,
+      e: () => Cf,
+      g: () => Kf,
+      j: () => kf
     });
-    var mr = or(6801),
-      xr = or(11352),
-      Vr = or(2763),
-      Zr = or(7003);
-    const dr = {
+    var bf = If(6804),
+      ef = If(11335),
+      Lf = If(2847),
+      nf = If(6964);
+    const Ef = {
       Empty: "all air",
       OldGeneration: "an older store's mesh",
       Waiting: "a newer mesh waiting",
       KeptLast: "its last job failed"
     };
 
-    function Rr(rr) {
-      return Math.round(rr / 100) / 10
+    function af(ff) {
+      return Math.round(ff / 100) / 10
     }
 
-    function gr(rr) {
-      return rr === Zr.Lb.Waiting ? 3e4 : 5e3
+    function df(ff) {
+      return ff === nf._b.Waiting ? 3e4 : 5e3
     }
-    class Xr {
-      constructor(rr, Wr) {
-        this.line = rr, this.maxLines = Wr, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
+    class sf {
+      constructor(ff, tf) {
+        this.line = ff, this.maxLines = tf, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
       }
       recordsLost() {
         this.lost = !0
       }
-      staleLine(rr) {
-        this.lines < this.maxLines && (this.lines++, this.line(rr))
+      staleLine(ff) {
+        this.lines < this.maxLines && (this.lines++, this.line(ff))
       }
-      jobSent(rr, Wr, or) {
-        if (this.lastJobs.delete(rr), this.lastJobs.set(rr, {
-            jobId: Wr,
-            sentAt: or,
+      jobSent(ff, tf, If) {
+        if (this.lastJobs.delete(ff), this.lastJobs.set(ff, {
+            jobId: tf,
+            sentAt: If,
             receivedAt: 0,
             endedAt: 0,
             end: null
           }), this.lastJobs.size > 4096)
-          for (const mr of this.lastJobs.keys())
-            if (!this.staleChunks.has(mr)) {
-              this.lastJobs.delete(mr);
+          for (const bf of this.lastJobs.keys())
+            if (!this.staleChunks.has(bf)) {
+              this.lastJobs.delete(bf);
               break
             }
       }
-      emptied(rr, Wr) {
-        const or = this.staleChunks.get(rr);
-        void 0 !== or && (or.emptiedAt = Wr)
+      emptied(ff, tf) {
+        const If = this.staleChunks.get(ff);
+        void 0 !== If && (If.emptiedAt = tf)
       }
-      jobBack(rr, Wr, or) {
-        const mr = this.lastJobs.get(rr);
-        (null === mr || void 0 === mr ? void 0 : mr.jobId) === Wr && (mr.receivedAt = or)
+      jobBack(ff, tf, If) {
+        const bf = this.lastJobs.get(ff);
+        (null === bf || void 0 === bf ? void 0 : bf.jobId) === tf && (bf.receivedAt = If)
       }
-      jobEnded(rr, Wr, or, mr) {
-        const xr = this.lastJobs.get(rr);
-        (null === xr || void 0 === xr ? void 0 : xr.jobId) === Wr && (xr.end = or, xr.endedAt = mr)
+      jobEnded(ff, tf, If, bf) {
+        const ef = this.lastJobs.get(ff);
+        (null === ef || void 0 === ef ? void 0 : ef.jobId) === tf && (ef.end = If, ef.endedAt = bf)
       }
-      stale(rr, Wr, or, mr, xr) {
+      stale(ff, tf, If, bf, ef) {
         this.staleSeen++;
-        const Vr = this.staleChunks.get(rr);
-        if (void 0 !== Vr && Vr.version === Wr) return Vr.shown = or, Vr.flags = mr, Vr.audit = this.audits, void(Vr.leftAt = 0);
-        void 0 === Vr && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(rr, {
-          version: Wr,
-          shown: or,
-          flags: mr,
-          since: xr,
+        const Lf = this.staleChunks.get(ff);
+        if (void 0 !== Lf && Lf.version === tf) return Lf.shown = If, Lf.flags = bf, Lf.audit = this.audits, void(Lf.leftAt = 0);
+        void 0 === Lf && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(ff, {
+          version: tf,
+          shown: If,
+          flags: bf,
+          since: ef,
           audit: this.audits,
           reported: !1,
           leftAt: 0,
           emptiedAt: 0
         })
       }
-      audited(rr, Wr, or, mr) {
+      audited(ff, tf, If, bf) {
         this.lastAudit = {
-          checked: rr,
-          stale: Wr,
-          due: or
+          checked: ff,
+          stale: tf,
+          due: If
         }, this.lastLeftOut = this.leftOut, this.leftOut = 0;
-        const xr = this.staleSeen === Wr && !this.lost;
+        const ef = this.staleSeen === tf && !this.lost;
         this.staleSeen = 0, this.lost = !1;
-        let Vr = 0;
-        for (const [Zr, dr] of this.staleChunks) dr.audit === this.audits ? dr.reported || mr - dr.since < gr(dr.flags) || Vr >= 5 || (Vr++, dr.reported = !0, this.staleLine(this.foundLine(Zr, dr, mr))) : xr && this.left(Zr, dr, mr);
+        let Lf = 0;
+        for (const [nf, Ef] of this.staleChunks) Ef.audit === this.audits ? Ef.reported || bf - Ef.since < df(Ef.flags) || Lf >= 5 || (Lf++, Ef.reported = !0, this.staleLine(this.foundLine(nf, Ef, bf))) : ef && this.left(nf, Ef, bf);
         this.audits++
       }
-      left(rr, Wr, or) {
-        if (!Wr.reported) return void this.staleChunks.delete(rr);
-        const mr = this.lastJobs.get(rr);
-        return "shown" === (null === mr || void 0 === mr ? void 0 : mr.end) && mr.endedAt >= Wr.since ? (this.staleChunks.delete(rr), void this.staleLine(`stale mesh (${rr}) fixed after ${Rr(or-Wr.since)} s: job ${mr.jobId} shown`)) : Wr.emptiedAt > 0 ? (this.staleChunks.delete(rr), void this.staleLine(`stale mesh (${rr}) fixed after ${Rr(or-Wr.since)} s: its old mesh went (all air)`)) : (0 === Wr.leftAt && (Wr.leftAt = or), void(or - Wr.leftAt >= 1e4 && (this.staleChunks.delete(rr), this.staleLine(`stale mesh (${rr}) no longer audited for ${Rr(or-Wr.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${Rr(or-Wr.since)} s ago`))))
+      left(ff, tf, If) {
+        if (!tf.reported) return void this.staleChunks.delete(ff);
+        const bf = this.lastJobs.get(ff);
+        return "shown" === (null === bf || void 0 === bf ? void 0 : bf.end) && bf.endedAt >= tf.since ? (this.staleChunks.delete(ff), void this.staleLine(`stale mesh (${ff}) fixed after ${af(If-tf.since)} s: job ${bf.jobId} shown`)) : tf.emptiedAt > 0 ? (this.staleChunks.delete(ff), void this.staleLine(`stale mesh (${ff}) fixed after ${af(If-tf.since)} s: its old mesh went (all air)`)) : (0 === tf.leftAt && (tf.leftAt = If), void(If - tf.leftAt >= 1e4 && (this.staleChunks.delete(ff), this.staleLine(`stale mesh (${ff}) no longer audited for ${af(If-tf.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${af(If-tf.since)} s ago`))))
       }
       makeRoom() {
-        let rr = null,
-          Wr = 1 / 0;
-        for (const [or, mr] of this.staleChunks) {
-          if (mr.audit === this.audits) continue;
-          const xr = mr.audit + (mr.reported ? 30 : 0);
-          xr < Wr && (rr = or, Wr = xr)
+        let ff = null,
+          tf = 1 / 0;
+        for (const [If, bf] of this.staleChunks) {
+          if (bf.audit === this.audits) continue;
+          const ef = bf.audit + (bf.reported ? 30 : 0);
+          ef < tf && (ff = If, tf = ef)
         }
-        return null !== rr && (this.staleChunks.delete(rr), !0)
+        return null !== ff && (this.staleChunks.delete(ff), !0)
       }
       anyStale() {
         return null !== this.lastAudit && this.lastAudit.stale > 0
       }
-      summary(rr) {
-        const Wr = this.lastAudit;
-        if (null === Wr) return "";
-        let or = 0;
-        for (const xr of this.staleChunks.values()) !xr.reported && rr - xr.since >= gr(xr.flags) && or++;
-        const mr = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
-        return ` | audit: ${Wr.stale} stale, ${Wr.due} due of ${Wr.checked} chunks${or>0?`, ${or} stale unlisted`:""}${mr}`
+      summary(ff) {
+        const tf = this.lastAudit;
+        if (null === tf) return "";
+        let If = 0;
+        for (const ef of this.staleChunks.values()) !ef.reported && ff - ef.since >= df(ef.flags) && If++;
+        const bf = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
+        return ` | audit: ${tf.stale} stale, ${tf.due} due of ${tf.checked} chunks${If>0?`, ${If} stale unlisted`:""}${bf}`
       }
-      foundLine(rr, Wr, or) {
-        const mr = Object.keys(dr).filter((rr => 0 !== (Wr.flags & Zr.Lb[rr]))).map((rr => `, ${dr[rr]}`)),
-          xr = Wr.shown < 0 ? "no mesh on screen" : `mesh on screen v${Wr.shown}`,
-          Vr = this.lastJobs.get(rr),
-          gr = rr => `${Rr(or-rr)} s ago`,
-          Xr = void 0 === Vr ? "no job seen" : `last job ${Vr.jobId} sent ${gr(Vr.sentAt)}` + (Vr.receivedAt > 0 ? `, back ${gr(Vr.receivedAt)}` : ", not back") + (null !== Vr.end ? `, ${Vr.end} ${gr(Vr.endedAt)}` : "");
-        return `stale mesh (${rr}) for ${Rr(or-Wr.since)} s: voxels v${Wr.version}, ${xr}${mr.join("")} | ${Xr}`
+      foundLine(ff, tf, If) {
+        const bf = Object.keys(Ef).filter((ff => 0 !== (tf.flags & nf._b[ff]))).map((ff => `, ${Ef[ff]}`)),
+          ef = tf.shown < 0 ? "no mesh on screen" : `mesh on screen v${tf.shown}`,
+          Lf = this.lastJobs.get(ff),
+          df = ff => `${af(If-ff)} s ago`,
+          sf = void 0 === Lf ? "no job seen" : `last job ${Lf.jobId} sent ${df(Lf.sentAt)}` + (Lf.receivedAt > 0 ? `, back ${df(Lf.receivedAt)}` : ", not back") + (null !== Lf.end ? `, ${Lf.end} ${df(Lf.endedAt)}` : "");
+        return `stale mesh (${ff}) for ${af(If-tf.since)} s: voxels v${tf.version}, ${ef}${bf.join("")} | ${sf}`
       }
     }
-    const nr = 20,
-      Sr = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
-    let Er = 0;
+    const Df = 20,
+      zf = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
+    let uf = 0;
 
-    function Br(rr) {
-      return [...rr].sort(((rr, Wr) => rr - Wr))
+    function Xf(ff) {
+      return [...ff].sort(((ff, tf) => ff - tf))
     }
-    const Nr = [];
+    const of = [];
 
-    function Ur(rr, Wr, or) {
-      return `${rr},${Wr},${or}`
+    function Cf(ff, tf, If) {
+      return `${ff},${tf},${If}`
     }
-    class zr {
+    class wf {
       constructor() {
-        this.remote = (0, Vr.s)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new Xr((rr => {
-          this.line(rr)
+        this.remote = (0, Lf.r)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new sf((ff => {
+          this.line(ff)
         }), this.remote ? 120 : Number.POSITIVE_INFINITY), this.pending = new Map, this.jobs = new Map, this.edits = [], this.nextEdit = 0, this.reported = 0, this.windowStart = performance.now(), this.frames = 0, this.lastFrameAt = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
-      edit(rr, Wr) {
-        var or;
-        const mr = null !== (or = this.pending.get(rr)) && void 0 !== or ? or : [];
-        mr.push({
-          editAt: Wr,
+      edit(ff, tf) {
+        var If;
+        const bf = null !== (If = this.pending.get(ff)) && void 0 !== If ? If : [];
+        bf.push({
+          editAt: tf,
           meshJobId: 0
-        }), this.pending.set(rr, mr)
+        }), this.pending.set(ff, bf)
       }
-      frame(rr) {
-        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, rr - this.lastFrameAt)), this.lastFrameAt = rr, this.frames++, rr - this.windowStart >= this.summaryMs && this.summarise(rr)
+      frame(ff) {
+        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, ff - this.lastFrameAt)), this.lastFrameAt = ff, this.frames++, ff - this.windowStart >= this.summaryMs && this.summarise(ff)
       }
-      sent(rr, Wr, or, mr, xr, Vr, Zr) {
-        this.jobs.set(Wr, {
-          key: rr,
-          sentAt: Zr,
+      sent(ff, tf, If, bf, ef, Lf, nf) {
+        this.jobs.set(tf, {
+          key: ff,
+          sentAt: nf,
           receivedAt: 0,
-          ahead: or,
-          inFlight: mr,
-          capacity: xr,
+          ahead: If,
+          inFlight: bf,
+          capacity: ef,
           jobMs: 0
-        }), this.staleMeshes.jobSent(rr, Wr, Zr), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, or), this.maxCapacity = Math.max(this.maxCapacity, xr);
-        for (const Rr of null !== (dr = this.pending.get(rr)) && void 0 !== dr ? dr : []) {
-          var dr;
-          Vr.includes(Rr.meshJobId) || (Rr.meshJobId = Wr)
+        }), this.staleMeshes.jobSent(ff, tf, nf), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, If), this.maxCapacity = Math.max(this.maxCapacity, ef);
+        for (const af of null !== (Ef = this.pending.get(ff)) && void 0 !== Ef ? Ef : []) {
+          var Ef;
+          Lf.includes(af.meshJobId) || (af.meshJobId = tf)
         }
       }
-      received(rr, Wr, or) {
-        const mr = this.jobs.get(rr);
-        void 0 !== mr && (this.roundTrips.push(or - mr.sentAt), mr.receivedAt = or, mr.jobMs = Wr, this.staleMeshes.jobBack(mr.key, rr, or))
+      received(ff, tf, If) {
+        const bf = this.jobs.get(ff);
+        void 0 !== bf && (this.roundTrips.push(If - bf.sentAt), bf.receivedAt = If, bf.jobMs = tf, this.staleMeshes.jobBack(bf.key, ff, If))
       }
-      failed(rr, Wr) {
-        const or = this.jobs.get(rr);
-        void 0 !== or && this.staleMeshes.jobEnded(or.key, rr, "failed", Wr), this.jobs.delete(rr)
+      failed(ff, tf) {
+        const If = this.jobs.get(ff);
+        void 0 !== If && this.staleMeshes.jobEnded(If.key, ff, "failed", tf), this.jobs.delete(ff)
       }
-      reassign(rr, Wr, or, mr) {
-        this.staleMeshes.jobEnded(rr, Wr, "replaced", mr), this.jobs.delete(Wr);
-        for (const Vr of null !== (xr = this.pending.get(rr)) && void 0 !== xr ? xr : []) {
-          var xr;
-          Vr.meshJobId === Wr && (Vr.meshJobId = or)
+      reassign(ff, tf, If, bf) {
+        this.staleMeshes.jobEnded(ff, tf, "replaced", bf), this.jobs.delete(tf);
+        for (const Lf of null !== (ef = this.pending.get(ff)) && void 0 !== ef ? ef : []) {
+          var ef;
+          Lf.meshJobId === tf && (Lf.meshJobId = If)
         }
       }
-      applied(rr, Wr, or) {
-        this.staleMeshes.jobEnded(rr, Wr, "shown", or);
-        const mr = this.jobs.get(Wr);
-        this.jobs.delete(Wr), void 0 !== mr && this.show(rr, mr, or, (rr => rr.meshJobId === Wr))
+      applied(ff, tf, If) {
+        this.staleMeshes.jobEnded(ff, tf, "shown", If);
+        const bf = this.jobs.get(tf);
+        this.jobs.delete(tf), void 0 !== bf && this.show(ff, bf, If, (ff => ff.meshJobId === tf))
       }
-      emptied(rr, Wr, or) {
-        if (this.staleMeshes.emptied(rr, or), !Wr) return;
-        const mr = {
-          key: rr,
-          sentAt: or,
-          receivedAt: or,
+      emptied(ff, tf, If) {
+        if (this.staleMeshes.emptied(ff, If), !tf) return;
+        const bf = {
+          key: ff,
+          sentAt: If,
+          receivedAt: If,
           ahead: 0,
           inFlight: 0,
           capacity: 0,
           jobMs: 0
         };
-        this.show(rr, mr, or, (() => !0))
+        this.show(ff, bf, If, (() => !0))
       }
-      stale(rr, Wr, or, mr, xr) {
-        this.staleMeshes.stale(rr, Wr, or, mr, xr)
+      stale(ff, tf, If, bf, ef) {
+        this.staleMeshes.stale(ff, tf, If, bf, ef)
       }
-      audited(rr, Wr, or, mr) {
-        this.staleMeshes.audited(rr, Wr, or, mr)
+      audited(ff, tf, If, bf) {
+        this.staleMeshes.audited(ff, tf, If, bf)
       }
-      recordsLost(rr) {
-        this.staleMeshes.recordsLost(), this.line(`${rr} core records lost to a full log`)
+      recordsLost(ff) {
+        this.staleMeshes.recordsLost(), this.line(`${ff} core records lost to a full log`)
       }
-      line(rr) {
+      line(ff) {
         if (this.remote) {
-          if (200 === Er && (Er++, (0, Vr.k)("remesh", "line cap (200) reached: no more remesh lines this page")), Er > 200) return;
-          Er++
-        }(0, Vr.k)("remesh", rr)
+          if (200 === uf && (uf++, (0, Lf.i)("remesh", "line cap (200) reached: no more remesh lines this page")), uf > 200) return;
+          uf++
+        }(0, Lf.i)("remesh", ff)
       }
-      show(rr, Wr, or, mr) {
-        const xr = this.pending.get(rr);
-        if (!xr) return;
-        const Vr = xr.filter((xr => !mr(xr) || (this.record(rr, xr.editAt, Wr, or), !1)));
-        Vr.length > 0 ? this.pending.set(rr, Vr) : this.pending.delete(rr)
+      show(ff, tf, If, bf) {
+        const ef = this.pending.get(ff);
+        if (!ef) return;
+        const Lf = ef.filter((ef => !bf(ef) || (this.record(ff, ef.editAt, tf, If), !1)));
+        Lf.length > 0 ? this.pending.set(ff, Lf) : this.pending.delete(ff)
       }
-      Cn(rr) {
-        this.reported += rr, this === Dr && this.reported >= nr && null !== pr && (pr(), pr = null)
+      Vs(ff) {
+        this.reported += ff, this === Uf && this.reported >= Df && null !== Jf && (Jf(), Jf = null)
       }
-      record(rr, Wr, or, mr) {
-        const xr = {
-          totalMs: mr - Wr,
-          slotMs: or.sentAt - Wr,
-          workerMs: or.receivedAt - or.sentAt,
-          applyMs: mr - or.receivedAt,
-          ahead: or.ahead,
-          inFlight: or.inFlight,
-          capacity: or.capacity,
-          jobMs: or.jobMs
+      record(ff, tf, If, bf) {
+        const ef = {
+          totalMs: bf - tf,
+          slotMs: If.sentAt - tf,
+          workerMs: If.receivedAt - If.sentAt,
+          applyMs: bf - If.receivedAt,
+          ahead: If.ahead,
+          inFlight: If.inFlight,
+          capacity: If.capacity,
+          jobMs: If.jobMs
         };
-        if (this.edits[this.nextEdit] = xr, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(xr.totalMs), this.Cn(1), xr.totalMs < this.outlierMs || ++this.outliers > 5) return;
-        const Vr = rr => Math.round(rr);
-        this.line(`slow edit (${rr}) shown in ${Vr(xr.totalMs)} ms: slot ${Vr(xr.slotMs)}, worker ${Vr(xr.workerMs)} (${xr.ahead} ahead, ${xr.inFlight}/${xr.capacity} in flight; job ${Vr(xr.jobMs)}), apply ${Vr(xr.applyMs)}`)
+        if (this.edits[this.nextEdit] = ef, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(ef.totalMs), this.Vs(1), ef.totalMs < this.outlierMs || ++this.outliers > 5) return;
+        const Lf = ff => Math.round(ff);
+        this.line(`slow edit (${ff}) shown in ${Lf(ef.totalMs)} ms: slot ${Lf(ef.slotMs)}, worker ${Lf(ef.workerMs)} (${ef.ahead} ahead, ${ef.inFlight}/${ef.capacity} in flight; job ${Lf(ef.jobMs)}), apply ${Lf(ef.applyMs)}`)
       }
-      summarise(rr) {
-        const Wr = (rr - this.windowStart) / 1e3;
-        for (const [or, mr] of this.pending) {
-          const Wr = mr.filter((Wr => rr - Wr.editAt <= 1e4));
-          this.gaveUp += mr.length - Wr.length, this.Cn(mr.length - Wr.length), Wr.length > 0 ? this.pending.set(or, Wr) : this.pending.delete(or)
+      summarise(ff) {
+        const tf = (ff - this.windowStart) / 1e3;
+        for (const [If, bf] of this.pending) {
+          const tf = bf.filter((tf => ff - tf.editAt <= 1e4));
+          this.gaveUp += bf.length - tf.length, this.Vs(bf.length - tf.length), tf.length > 0 ? this.pending.set(If, tf) : this.pending.delete(If)
         }
-        for (const [or, mr] of this.jobs) rr - mr.sentAt > (mr.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(or);
+        for (const [If, bf] of this.jobs) ff - bf.sentAt > (bf.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(If);
         if (this.jobsSent > 0 || this.roundTrips.length > 0 || this.windowEdits.length > 0 || this.gaveUp > 0 || this.staleMeshes.anyStale()) {
-          const or = Br(this.roundTrips),
-            mr = Br(this.windowEdits),
-            Vr = Math.max(0, this.outliers - 5);
-          this.line(`${Math.round(this.frames/Wr)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,xr.f)(or,.5))} max ${Math.round((0,xr.f)(or,1))} ms | ${mr.length} edits shown, p50 ${Math.round((0,xr.f)(mr,.5))} max ${Math.round((0,xr.f)(mr,1))} ms${Vr>0?`, ${Vr} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(rr)}`)
+          const If = Xf(this.roundTrips),
+            bf = Xf(this.windowEdits),
+            Lf = Math.max(0, this.outliers - 5);
+          this.line(`${Math.round(this.frames/tf)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,ef.c)(If,.5))} max ${Math.round((0,ef.c)(If,1))} ms | ${bf.length} edits shown, p50 ${Math.round((0,ef.c)(bf,.5))} max ${Math.round((0,ef.c)(bf,1))} ms${Lf>0?`, ${Lf} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(ff)}`)
         }
-        this.windowStart = rr, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
+        this.windowStart = ff, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
       stats() {
-        const rr = Sr.map((rr => {
-          const Wr = Br(this.edits.map((Wr => Wr[rr])));
-          return `${rr}: p50 ${Math.round((0,xr.f)(Wr,.5))} p90 ${Math.round((0,xr.f)(Wr,.9))} max ${Math.round((0,xr.f)(Wr,1))}`
+        const ff = zf.map((ff => {
+          const tf = Xf(this.edits.map((tf => tf[ff])));
+          return `${ff}: p50 ${Math.round((0,ef.c)(tf,.5))} p90 ${Math.round((0,ef.c)(tf,.9))} max ${Math.round((0,ef.c)(tf,1))}`
         }));
-        return [`${this.edits.length} edits`, ...rr].join("\n")
+        return [`${this.edits.length} edits`, ...ff].join("\n")
       }
       dump() {
-        const rr = this.edits.map((rr => Sr.map((Wr => Math.round(10 * rr[Wr]) / 10)).join(",")));
-        return [this.stats(), Sr.join(","), ...rr].join("\n")
+        const ff = this.edits.map((ff => zf.map((tf => Math.round(10 * ff[tf]) / 10)).join(",")));
+        return [this.stats(), zf.join(","), ...ff].join("\n")
       }
     }
-    let Dr = null,
-      pr = null,
-      Kr = !1,
-      Lr = null;
+    let Uf = null,
+      Jf = null,
+      rf = !1,
+      Tf = null;
 
-    function lr() {
-      return new Promise((rr => {
-        null !== Dr && Dr.reported >= nr ? rr() : pr = rr
+    function Of() {
+      return new Promise((ff => {
+        null !== Uf && Uf.reported >= Df ? ff() : Jf = ff
       }))
     }
 
-    function Qr() {
-      const rr = new zr;
-      return Dr = rr, (0, Vr.s)() || ((0, Vr.i)("remesh", (() => rr.dump())), (0, Vr.e)("remeshStats", (() => {
-        console.log(rr.stats())
-      })), Kr || (Kr = !0, (0, mr.d)((Wr => {
-        rr.line(Wr)
-      }), lr))), rr
+    function kf() {
+      const ff = new wf;
+      return Uf = ff, (0, Lf.r)() || ((0, Lf.f)("remesh", (() => ff.dump())), (0, Lf.c)("remeshStats", (() => {
+        console.log(ff.stats())
+      })), rf || (rf = !0, (0, bf.e)((tf => {
+        ff.line(tf)
+      }), Of))), ff
     }
 
-    function Fr(rr, Wr, or) {
-      var mr;
-      null === (mr = Lr) || void 0 === mr || mr.edit(rr, Wr, or)
+    function Kf(ff, tf, If) {
+      var bf;
+      null === (bf = Tf) || void 0 === bf || bf.edit(ff, tf, If)
     }
   },
-  42225: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => hr,
-      e: () => cr,
-      g: () => Ar,
-      k: () => br,
-      l: () => er,
-      n: () => Ir,
-      r: () => Cr
+  42202: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => jf,
+      g: () => Rf,
+      j: () => Qf,
+      k: () => Pf,
+      l: () => hf,
+      n: () => vf,
+      o: () => Bf
     });
-    var mr = or(42230),
-      xr = or(55),
-      Vr = or(8);
+    var bf = If(42205),
+      ef = If(59),
+      Lf = If(6);
 
-    function Zr(rr, Wr) {
-      for (let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; or + Wr.length <= rr.length; or++) {
-        let mr = 0;
-        for (; mr < Wr.length && rr[or + mr] === Wr[mr];) mr++;
-        if (mr === Wr.length) return or
+    function nf(ff, tf) {
+      for (let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; If + tf.length <= ff.length; If++) {
+        let bf = 0;
+        for (; bf < tf.length && ff[If + bf] === tf[bf];) bf++;
+        if (bf === tf.length) return If
       }
       return -1
     }
-    const dr = ["chrome-extension", "extension"],
-      Rr = ["http", "https", "ws", "wss", "ftp"],
-      gr = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
-      Xr = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
+    const Ef = ["chrome-extension", "extension"],
+      af = ["http", "https", "ws", "wss", "ftp"],
+      df = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
+      sf = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
 
-    function nr(rr) {
-      const Wr = Zr("ABCDEFGHIJKLMNOPQRSTUVWXYZ", rr);
-      return -1 === Wr ? rr : "abcdefghijklmnopqrstuvwxyz" [Wr]
+    function Df(ff) {
+      const tf = nf("ABCDEFGHIJKLMNOPQRSTUVWXYZ", ff);
+      return -1 === tf ? ff : "abcdefghijklmnopqrstuvwxyz" [tf]
     }
 
-    function Sr(rr, Wr, or, mr) {
-      for (let xr = 0; xr < mr.length; xr++)
-        if (or - Wr === mr[xr].length && Zr(rr, mr[xr], Wr) === Wr) return !0;
+    function zf(ff, tf, If, bf) {
+      for (let ef = 0; ef < bf.length; ef++)
+        if (If - tf === bf[ef].length && nf(ff, bf[ef], tf) === tf) return !0;
       return !1
     }
 
-    function Er(rr, Wr) {
-      const or = Zr(rr, "://");
-      if (-1 === or) return rr;
-      let mr = "";
-      for (let Zr = 0; Zr < or; Zr++) mr += nr(rr[Zr]);
-      const xr = mr + "://";
-      let Vr = "";
-      for (let Zr = or + 3; Zr < rr.length && (":" !== rr[Zr] || "[" === Vr[0]); Zr++) Vr += nr(rr[Zr]);
-      if ("" === Vr) return xr;
-      if (function(rr, Wr) {
-          for (let or = Zr(rr, Wr); - 1 !== or; or = Zr(rr, Wr, or + 1))
-            for (let mr = or + Wr.length; mr < rr.length; mr++) {
-              const Wr = rr[mr];
-              if ("@" === Wr) return !0;
-              if ("/" === Wr || "\n" === Wr || " " === Wr || "?" === Wr || "#" === Wr) break
+    function uf(ff, tf) {
+      const If = nf(ff, "://");
+      if (-1 === If) return ff;
+      let bf = "";
+      for (let nf = 0; nf < If; nf++) bf += Df(ff[nf]);
+      const ef = bf + "://";
+      let Lf = "";
+      for (let nf = If + 3; nf < ff.length && (":" !== ff[nf] || "[" === Lf[0]); nf++) Lf += Df(ff[nf]);
+      if ("" === Lf) return ef;
+      if (function(ff, tf) {
+          for (let If = nf(ff, tf); - 1 !== If; If = nf(ff, tf, If + 1))
+            for (let bf = If + tf.length; bf < ff.length; bf++) {
+              const tf = ff[bf];
+              if ("@" === tf) return !0;
+              if ("/" === tf || "\n" === tf || " " === tf || "?" === tf || "#" === tf) break
             }
           return !1
-        }(Wr, rr)) return xr + "-";
-      const Er = Sr(mr, 0, mr.length, Rr);
-      if (Er && "[" === Vr[0]) return xr + "ip";
-      for (let Zr = 0; Zr < Vr.length; Zr++)
-        if (!((Br = Vr[Zr]) >= "a" && Br <= "z" || Br >= "0" && Br <= "9" || "." === Br || "-" === Br || "_" === Br)) return xr + "-";
-      var Br;
-      return Sr(mr, 0, mr.length, dr) ? xr + Vr : xr + (Er ? function(rr) {
-        let Wr = rr.length;
-        Wr > 0 && "." === rr[Wr - 1] && Wr--;
-        let or = 0,
-          mr = -1,
-          xr = -1;
-        for (let dr = 0; dr < Wr; dr++) "." === rr[dr] && (xr = mr, mr = or, or = dr + 1);
-        let Vr = or < Wr;
-        for (let dr = or; dr < Wr; dr++) Vr = Vr && rr[dr] >= "0" && rr[dr] <= "9";
-        if (Vr || Wr - or > 2 && "0" === rr[or] && "x" === rr[or + 1]) return "ip";
-        if (-1 === mr || Sr(rr, or, Wr, gr)) return "local";
-        let Zr = "";
-        for (let dr = Wr - or === 2 && Sr(rr, mr, or - 1, Xr) && -1 !== xr ? xr : mr; dr < Wr; dr++) Zr += rr[dr];
-        return Zr
-      }(Vr) : "-")
+        }(tf, ff)) return ef + "-";
+      const uf = zf(bf, 0, bf.length, af);
+      if (uf && "[" === Lf[0]) return ef + "ip";
+      for (let nf = 0; nf < Lf.length; nf++)
+        if (!((Xf = Lf[nf]) >= "a" && Xf <= "z" || Xf >= "0" && Xf <= "9" || "." === Xf || "-" === Xf || "_" === Xf)) return ef + "-";
+      var Xf;
+      return zf(bf, 0, bf.length, Ef) ? ef + Lf : ef + (uf ? function(ff) {
+        let tf = ff.length;
+        tf > 0 && "." === ff[tf - 1] && tf--;
+        let If = 0,
+          bf = -1,
+          ef = -1;
+        for (let Ef = 0; Ef < tf; Ef++) "." === ff[Ef] && (ef = bf, bf = If, If = Ef + 1);
+        let Lf = If < tf;
+        for (let Ef = If; Ef < tf; Ef++) Lf = Lf && ff[Ef] >= "0" && ff[Ef] <= "9";
+        if (Lf || tf - If > 2 && "0" === ff[If] && "x" === ff[If + 1]) return "ip";
+        if (-1 === bf || zf(ff, If, tf, df)) return "local";
+        let nf = "";
+        for (let Ef = tf - If === 2 && zf(ff, bf, If - 1, sf) && -1 !== ef ? ef : bf; Ef < tf; Ef++) nf += ff[Ef];
+        return nf
+      }(Lf) : "-")
     }
-    const Br = /[(@\s]([^\s(@]+)$/,
-      Nr = /:\d/;
+    const Xf = /[(@\s]([^\s(@]+)$/,
+      of = /:\d/;
 
-    function Ur(rr) {
-      return "(" === rr || ")" === rr || "@" === rr || "," === rr || " " === rr || "\t" === rr
+    function Cf(ff) {
+      return "(" === ff || ")" === ff || "@" === ff || "," === ff || " " === ff || "\t" === ff
     }
 
-    function zr(rr, Wr) {
-      let or = Wr;
-      for (; or > 0 && !Ur(rr[or - 1]);) or--;
-      let mr = Wr;
-      for (; mr < rr.length && !Ur(rr[mr]);) mr++;
-      let xr = "";
-      for (let Vr = or; Vr < mr; Vr++) xr += rr[Vr];
-      return xr
+    function wf(ff, tf) {
+      let If = tf;
+      for (; If > 0 && !Cf(ff[If - 1]);) If--;
+      let bf = tf;
+      for (; bf < ff.length && !Cf(ff[bf]);) bf++;
+      let ef = "";
+      for (let Lf = If; Lf < bf; Lf++) ef += ff[Lf];
+      return ef
     }
-    const Dr = [{
+    const Uf = [{
         origin: "chrome-extension://dhdgffkkebhmkfjojejmpbldmpobfkfo",
         tag: "TM"
       }, {
@@ -430,367 +430,367 @@ export const modules = {
         origin: "chrome-extension://gcalenpjmijncebpfijmoaglllgpjagf",
         tag: "TM-Beta"
       }],
-      pr = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
-      Kr = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
-      Lr = ".user.js";
-    const lr = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
+      Jf = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
+      rf = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
+      Tf = ".user.js";
+    const Of = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
 
-    function Qr(rr, Wr) {
-      let or = "";
-      for (let mr = Wr.index + Wr[0].length; mr < rr.length; mr++) or += rr[mr];
-      return or
+    function kf(ff, tf) {
+      let If = "";
+      for (let bf = tf.index + tf[0].length; bf < ff.length; bf++) If += ff[bf];
+      return If
     }
 
-    function Fr(rr, Wr) {
-      return 0 === Zr(Wr[0], xr.e) ? function(rr, Wr) {
-        if (function(rr, Wr) {
-            const or = "blob:",
-              mr = Wr.index - 5;
-            let xr = 0;
-            for (; mr >= 0 && xr < 5 && rr[mr + xr] === or[xr];) xr++;
-            return 5 === xr
-          }(rr, Wr)) return "blob:" + xr.e;
-        const or = (0, Vr.m)(Vr.U, lr, [Qr(rr, Wr)]);
-        return xr.e + (null === or ? "" : or[1])
-      }(rr, Wr) : Er(Wr[0], rr)
+    function Kf(ff, tf) {
+      return 0 === nf(tf[0], ef.b) ? function(ff, tf) {
+        if (function(ff, tf) {
+            const If = "blob:",
+              bf = tf.index - 5;
+            let ef = 0;
+            for (; bf >= 0 && ef < 5 && ff[bf + ef] === If[ef];) ef++;
+            return 5 === ef
+          }(ff, tf)) return "blob:" + ef.b;
+        const If = (0, Lf.j)(Lf.Z, Of, [kf(ff, tf)]);
+        return ef.b + (null === If ? "" : If[1])
+      }(ff, tf) : uf(tf[0], ff)
     }
 
-    function ar(rr, Wr) {
-      let or = 0;
-      for (; or < Dr.length && Dr[or].origin !== Wr[0];) or++;
-      if (or === Dr.length) return Fr(rr, Wr);
-      const mr = (0, Vr.m)(Vr.U, pr, [Qr(rr, Wr)]),
-        xr = null === mr ? "" : function(rr) {
-          let Wr = rr.length,
-            or = 0;
-          for (; or < Lr.length && Wr > Lr.length && rr[Wr - Lr.length + or] === Lr[or];) or++;
-          or === Lr.length && (Wr -= Lr.length);
-          let mr = "",
-            xr = !1;
-          for (let Vr = 0; Vr < Wr; Vr++) {
-            let Wr = rr[Vr];
-            "+" === Wr ? Wr = " " : "%" === Wr && (Wr = "2" === rr[Vr + 1] && "0" === rr[Vr + 2] ? " " : "_", Vr += 2), -1 !== Zr(Kr, Wr) ? (mr += Wr, xr = !1) : xr || (mr += "_", xr = !0)
+    function lf(ff, tf) {
+      let If = 0;
+      for (; If < Uf.length && Uf[If].origin !== tf[0];) If++;
+      if (If === Uf.length) return Kf(ff, tf);
+      const bf = (0, Lf.j)(Lf.Z, Jf, [kf(ff, tf)]),
+        ef = null === bf ? "" : function(ff) {
+          let tf = ff.length,
+            If = 0;
+          for (; If < Tf.length && tf > Tf.length && ff[tf - Tf.length + If] === Tf[If];) If++;
+          If === Tf.length && (tf -= Tf.length);
+          let bf = "",
+            ef = !1;
+          for (let Lf = 0; Lf < tf; Lf++) {
+            let tf = ff[Lf];
+            "+" === tf ? tf = " " : "%" === tf && (tf = "2" === ff[Lf + 1] && "0" === ff[Lf + 2] ? " " : "_", Lf += 2), -1 !== nf(rf, tf) ? (bf += tf, ef = !1) : ef || (bf += "_", ef = !0)
           }
-          return mr
-        }(mr[1]);
-      return "" === xr ? Wr[0] : Dr[or].tag + " " + xr
+          return bf
+        }(bf[1]);
+      return "" === ef ? tf[0] : Uf[If].tag + " " + ef
     }
 
-    function Cr(rr, Wr) {
-      return (0, mr.z)(fr(rr, Wr))
+    function Bf(ff, tf) {
+      return (0, bf.D)(Yf(ff, tf))
     }
 
-    function Ar(rr, Wr, or) {
-      const Vr = (0, xr.i)(rr);
-      let dr = 0;
-      for (; dr < or && -1 === Zr(Vr, Wr[dr]);) dr++;
-      return (0, mr.k)(fr(Vr, dr < or ? Wr[dr] : null))
+    function Qf(ff, tf, If) {
+      const Lf = (0, ef.c)(ff);
+      let Ef = 0;
+      for (; Ef < If && -1 === nf(Lf, tf[Ef]);) Ef++;
+      return (0, bf.g)(Yf(Lf, Ef < If ? tf[Ef] : null))
     }
 
-    function fr(rr, Wr) {
-      var or;
-      const mr = /[^\n]+/g,
-        xr = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
-        dr = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
-      let Rr = null,
-        gr = null,
-        Xr = (0, Vr.m)(Vr.U, mr, [rr]);
-      for (; null !== Xr;) {
-        const or = (0, Vr.m)(Vr.U, xr, [Xr[0]]),
-          nr = null === Wr ? -1 : Zr(Xr[0], Wr);
-        if (-1 !== nr) {
-          if (null !== or) return ar(Xr[0], or);
-          const rr = zr(Xr[0], nr),
-            Wr = (0, Vr.m)(Vr.U, Br, [Xr[0]]),
-            mr = null !== (0, Vr.m)(Vr.U, Nr, [rr]) ? rr : null === Wr ? null : Wr[1],
-            xr = null === mr ? null : (0, Vr.m)(Vr.U, dr, [mr]);
-          if (null !== xr && "" !== xr[1]) return xr[1]
+    function Yf(ff, tf) {
+      var If;
+      const bf = /[^\n]+/g,
+        ef = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
+        Ef = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
+      let af = null,
+        df = null,
+        sf = (0, Lf.j)(Lf.Z, bf, [ff]);
+      for (; null !== sf;) {
+        const If = (0, Lf.j)(Lf.Z, ef, [sf[0]]),
+          Df = null === tf ? -1 : nf(sf[0], tf);
+        if (-1 !== Df) {
+          if (null !== If) return lf(sf[0], If);
+          const ff = wf(sf[0], Df),
+            tf = (0, Lf.j)(Lf.Z, Xf, [sf[0]]),
+            bf = null !== (0, Lf.j)(Lf.Z, of, [ff]) ? ff : null === tf ? null : tf[1],
+            ef = null === bf ? null : (0, Lf.j)(Lf.Z, Ef, [bf]);
+          if (null !== ef && "" !== ef[1]) return ef[1]
         }
-        null !== or && (null === Rr ? Rr = or[0] : null === gr && or[0] !== Rr && (gr = Fr(Xr[0], or))), Xr = (0, Vr.m)(Vr.U, mr, [rr])
+        null !== If && (null === af ? af = If[0] : null === df && If[0] !== af && (df = Kf(sf[0], If))), sf = (0, Lf.j)(Lf.Z, bf, [ff])
       }
-      return null !== (or = gr) && void 0 !== or ? or : null === Rr ? "none" : "own"
+      return null !== (If = df) && void 0 !== If ? If : null === af ? "none" : "own"
     }
-    const wr = /:(\d+):(\d+)\)?$/;
+    const Af = /:(\d+):(\d+)\)?$/;
 
-    function Or(rr, Wr) {
-      const or = (0, Vr.m)(Vr.U, wr, [Wr]);
-      return null === or ? rr : rr + ":" + or[1] + ":" + or[2]
+    function Sf(ff, tf) {
+      const If = (0, Lf.j)(Lf.Z, Af, [tf]);
+      return null === If ? ff : ff + ":" + If[1] + ":" + If[2]
     }
 
-    function kr(rr) {
-      const Wr = /[^\n]+/g,
-        or = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
-      let mr = null,
-        xr = "",
-        dr = !1,
-        Rr = (0, Vr.m)(Vr.U, Wr, [rr]);
-      for (; null !== Rr;) {
-        const gr = (0, Vr.m)(Vr.U, or, [Rr[0]]),
-          Xr = null === gr ? (0, Vr.m)(Vr.U, Br, [Rr[0]]) : null,
-          nr = null !== Xr && null !== (0, Vr.m)(Vr.U, Nr, [Xr[1]]) && 0 !== Zr(Xr[1], "wasm:") ? Xr[1] : null;
-        if (null === mr) null !== gr ? (mr = gr[2], xr = gr[4]) : null !== nr && (mr = "");
-        else if (null !== gr) {
-          if (dr = !0, "" !== gr[1]) return {
+    function Vf(ff) {
+      const tf = /[^\n]+/g,
+        If = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
+      let bf = null,
+        ef = "",
+        Ef = !1,
+        af = (0, Lf.j)(Lf.Z, tf, [ff]);
+      for (; null !== af;) {
+        const df = (0, Lf.j)(Lf.Z, If, [af[0]]),
+          sf = null === df ? (0, Lf.j)(Lf.Z, Xf, [af[0]]) : null,
+          Df = null !== sf && null !== (0, Lf.j)(Lf.Z, of, [sf[1]]) && 0 !== nf(sf[1], "wasm:") ? sf[1] : null;
+        if (null === bf) null !== df ? (bf = df[2], ef = df[4]) : null !== Df && (bf = "");
+        else if (null !== df) {
+          if (Ef = !0, "" !== df[1]) return {
             reader: "inline",
-            frame: Or("blob", Rr[0])
+            frame: Sf("blob", af[0])
           };
-          if (gr[2] !== mr) {
-            const rr = "moz-extension" === gr[3] || "safari-web-extension" === gr[3];
-            let Wr = "";
-            for (let or = 0; or < gr[5].length && or < 20; or++) Wr += gr[5][or];
+          if (df[2] !== bf) {
+            const ff = "moz-extension" === df[3] || "safari-web-extension" === df[3];
+            let tf = "";
+            for (let If = 0; If < df[5].length && If < 20; If++) tf += df[5][If];
             return {
-              reader: rr ? gr[3] : gr[2],
-              frame: Or("" === Wr ? "-" : Wr, Rr[0])
+              reader: ff ? df[3] : df[2],
+              frame: Sf("" === tf ? "-" : tf, af[0])
             }
           }
-          if (gr[4] !== xr) return {
+          if (df[4] !== ef) return {
             reader: "inline",
-            frame: Or("inline", Rr[0])
+            frame: Sf("inline", af[0])
           }
-        } else if (null !== nr) {
-          const rr = -1 !== Zr(Rr[0], "userscript") || -1 !== Zr(Rr[0], ".user.js");
+        } else if (null !== Df) {
+          const ff = -1 !== nf(af[0], "userscript") || -1 !== nf(af[0], ".user.js");
           return {
-            reader: rr ? "userscript" : "inline",
-            frame: Or(rr ? "userscript" : "eval", Rr[0])
+            reader: ff ? "userscript" : "inline",
+            frame: Sf(ff ? "userscript" : "eval", af[0])
           }
         }
-        Rr = (0, Vr.m)(Vr.U, Wr, [rr])
+        af = (0, Lf.j)(Lf.Z, tf, [ff])
       }
-      const gr = dr ? "own" : "unknown";
+      const df = Ef ? "own" : "unknown";
       return {
-        reader: gr,
-        frame: gr
+        reader: df,
+        frame: df
       }
     }
 
-    function hr(rr) {
-      return (0, mr.j)(Er(kr(rr).reader, rr))
+    function jf(ff) {
+      return (0, bf.e)(uf(Vf(ff).reader, ff))
     }
 
-    function cr(rr, Wr) {
-      return (0, mr.g)(vr(Wr), kr(rr).frame)
+    function Rf(ff, tf) {
+      return (0, bf.d)(Nf(tf), Vf(ff).frame)
     }
 
-    function br(rr, Wr) {
-      if (null === rr) return null;
-      let or = "";
-      for (let mr = Zr(rr, "://") + 3; mr < rr.length && "/" !== rr[mr]; mr++) or += rr[mr];
-      return (0, mr.l)(or, Wr)
+    function Pf(ff, tf) {
+      if (null === ff) return null;
+      let If = "";
+      for (let bf = nf(ff, "://") + 3; bf < ff.length && "/" !== ff[bf]; bf++) If += ff[bf];
+      return (0, bf.k)(If, tf)
     }
-    const Gr = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
+    const yf = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
 
-    function tr(rr) {
-      let Wr = "",
-        or = 0,
-        mr = 0;
-      for (let xr = 0; xr <= rr.length; xr++)
-        if (xr === rr.length || "\n" === rr[xr]) {
-          let dr = "";
-          for (let Wr = mr; Wr < xr; Wr++) dr += rr[Wr];
-          if (1 === or && null !== (0, Vr.m)(Vr.U, Gr, [dr])) {
-            mr = xr + 1;
+    function mf(ff) {
+      let tf = "",
+        If = 0,
+        bf = 0;
+      for (let ef = 0; ef <= ff.length; ef++)
+        if (ef === ff.length || "\n" === ff[ef]) {
+          let Ef = "";
+          for (let tf = bf; tf < ef; tf++) Ef += ff[tf];
+          if (1 === If && null !== (0, Lf.j)(Lf.Z, yf, [Ef])) {
+            bf = ef + 1;
             continue
           }
-          1 === or ? or = 2 : 0 === or && -1 !== Zr(dr, "://") && (or = 1), Wr += dr + "\n", mr = xr + 1
-        } return Wr
+          1 === If ? If = 2 : 0 === If && -1 !== nf(Ef, "://") && (If = 1), tf += Ef + "\n", bf = ef + 1
+        } return tf
     }
 
-    function er(rr) {
-      const Wr = tr(rr);
-      return (0, mr.v)(Er(kr(Wr).reader, Wr))
+    function hf(ff) {
+      const tf = mf(ff);
+      return (0, bf.x)(uf(Vf(tf).reader, tf))
     }
 
-    function Ir(rr, Wr) {
-      return (0, mr.t)(vr(Wr), kr(tr(rr)).frame)
+    function vf(ff, tf) {
+      return (0, bf.v)(Nf(tf), Vf(mf(ff)).frame)
     }
 
-    function vr(rr) {
-      if ("string" !== typeof rr || 0 === rr.length) return "-";
-      let Wr = 2166136261;
-      const or = rr.length < 4096 ? rr.length : 4096;
-      for (let xr = 0; xr <= or; xr++) Wr ^= xr === or ? rr.length : (0, Vr.m)(Vr.cb, rr, [xr]), Wr = Wr + (Wr << 1) + (Wr << 4) + (Wr << 7) + (Wr << 8) + (Wr << 24) >>> 0;
-      let mr = "";
-      for (let xr = 28; xr >= 0; xr -= 4) mr += "0123456789abcdef" [Wr >>> xr & 15];
-      return mr
+    function Nf(ff) {
+      if ("string" !== typeof ff || 0 === ff.length) return "-";
+      let tf = 2166136261;
+      const If = ff.length < 4096 ? ff.length : 4096;
+      for (let ef = 0; ef <= If; ef++) tf ^= ef === If ? ff.length : (0, Lf.j)(Lf.jb, ff, [ef]), tf = tf + (tf << 1) + (tf << 4) + (tf << 7) + (tf << 8) + (tf << 24) >>> 0;
+      let bf = "";
+      for (let ef = 28; ef >= 0; ef -= 4) bf += "0123456789abcdef" [tf >>> ef & 15];
+      return bf
     }
   },
-  42230: (rr, Wr, or) => {
-    function mr(rr) {
-      return "string" !== typeof rr || 2 !== rr.length && ":" !== rr[2] ? null : rr[0] + rr[1]
+  42205: (ff, tf, If) => {
+    function bf(ff) {
+      return "string" !== typeof ff || 2 !== ff.length && ":" !== ff[2] ? null : ff[0] + ff[1]
     }
-    or.d(Wr, {
-      B: () => zr,
-      e: () => Dr,
-      g: () => fr,
-      j: () => Cr,
-      k: () => Or,
-      l: () => hr,
-      m: () => dr,
-      n: () => Zr,
-      r: () => Vr,
-      t: () => wr,
-      v: () => Ar,
-      w: () => Rr,
-      z: () => pr
+    If.d(tf, {
+      D: () => Jf,
+      G: () => wf,
+      c: () => Uf,
+      d: () => Yf,
+      e: () => Bf,
+      g: () => Sf,
+      k: () => jf,
+      n: () => Ef,
+      o: () => nf,
+      s: () => Lf,
+      v: () => Af,
+      x: () => Qf,
+      z: () => af
     });
-    const xr = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
+    const ef = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
 
-    function Vr(rr) {
-      if (function(rr) {
-          for (let Wr = 0; Wr < xr.length; Wr++)
-            if (rr === xr[Wr]) return !0;
+    function Lf(ff) {
+      if (function(ff) {
+          for (let tf = 0; tf < ef.length; tf++)
+            if (ff === ef[tf]) return !0;
           return !1
-        }(rr)) return !1;
-      const Wr = mr(rr);
-      return "op" === Wr || "ep" === Wr || "wi" === Wr || "pp" === Wr || "fp:call" === rr || "fp:t" === rr
+        }(ff)) return !1;
+      const tf = bf(ff);
+      return "op" === tf || "ep" === tf || "wi" === tf || "pp" === tf || "fp:call" === ff || "fp:t" === ff
     }
 
-    function Zr(rr) {
-      return "fp" === mr(rr) && !Vr(rr)
+    function nf(ff) {
+      return "fp" === bf(ff) && !Lf(ff)
     }
 
-    function dr(rr) {
-      if ("string" !== typeof rr) return !1;
-      return "o" === rr[0] && "p" === rr[1] && (2 === rr.length || ":" === rr[2]) || "fp:call" === rr || "2" === rr || "t" === rr || "a" === rr
+    function Ef(ff) {
+      if ("string" !== typeof ff) return !1;
+      return "o" === ff[0] && "p" === ff[1] && (2 === ff.length || ":" === ff[2]) || "fp:call" === ff || "2" === ff || "t" === ff || "a" === ff
     }
 
-    function Rr(rr, Wr) {
-      return `~${function(rr){return rr.length<2?rr:":"===rr[1]?rr[0]:rr[0]+rr[1]}(Wr)}~${rr}`
+    function af(ff, tf) {
+      return `~${function(ff){return ff.length<2?ff:":"===ff[1]?ff[0]:ff[0]+ff[1]}(tf)}~${ff}`
     }
-    const gr = 200;
+    const df = 200;
 
-    function Xr(rr) {
-      let Wr = rr.length - 1;
-      for (let or = 0; or < 2; or++) {
-        const or = Wr;
-        for (; Wr >= 0 && rr[Wr] >= "0" && rr[Wr] <= "9";) Wr--;
-        if (Wr < 0 || Wr === or || ":" !== rr[Wr]) return -1;
-        Wr--
+    function sf(ff) {
+      let tf = ff.length - 1;
+      for (let If = 0; If < 2; If++) {
+        const If = tf;
+        for (; tf >= 0 && ff[tf] >= "0" && ff[tf] <= "9";) tf--;
+        if (tf < 0 || tf === If || ":" !== ff[tf]) return -1;
+        tf--
       }
-      return Wr + 1
+      return tf + 1
     }
 
-    function nr(rr) {
-      return "unknown" === rr || Xr(rr) >= 0
+    function Df(ff) {
+      return "unknown" === ff || sf(ff) >= 0
     }
 
-    function Sr(rr, Wr) {
-      return rr[Wr] >= "\ud800" && rr[Wr] <= "\udbff" && Wr + 1 < rr.length && rr[Wr + 1] >= "\udc00" && rr[Wr + 1] <= "\udfff" ? 2 : 1
+    function zf(ff, tf) {
+      return ff[tf] >= "\ud800" && ff[tf] <= "\udbff" && tf + 1 < ff.length && ff[tf + 1] >= "\udc00" && ff[tf + 1] <= "\udfff" ? 2 : 1
     }
 
-    function Er(rr, Wr, or) {
-      return 2 === or ? 4 : rr[Wr] <= "\x7f" ? 1 : rr[Wr] <= "\u07ff" ? 2 : 3
+    function uf(ff, tf, If) {
+      return 2 === If ? 4 : ff[tf] <= "\x7f" ? 1 : ff[tf] <= "\u07ff" ? 2 : 3
     }
 
-    function Br(rr, Wr, or) {
-      let mr = 0;
-      for (; mr < Wr;) {
-        const Wr = Sr(rr, mr),
-          xr = Er(rr, mr, Wr);
-        if (xr > or) break;
-        or -= xr, mr += Wr
+    function Xf(ff, tf, If) {
+      let bf = 0;
+      for (; bf < tf;) {
+        const tf = zf(ff, bf),
+          ef = uf(ff, bf, tf);
+        if (ef > If) break;
+        If -= ef, bf += tf
       }
-      return mr
+      return bf
     }
 
-    function Nr(rr, Wr) {
-      let or = Wr + 8;
-      if (Wr < rr.length && "-" === rr[Wr]) or = Wr + 1;
+    function of(ff, tf) {
+      let If = tf + 8;
+      if (tf < ff.length && "-" === ff[tf]) If = tf + 1;
       else
-        for (let mr = Wr; mr < or; mr++)
-          if (mr >= rr.length || !(rr[mr] >= "0" && rr[mr] <= "9" || rr[mr] >= "a" && rr[mr] <= "f")) return -1;
-      return or < rr.length && " " === rr[or] ? or + 1 : -1
+        for (let bf = tf; bf < If; bf++)
+          if (bf >= ff.length || !(ff[bf] >= "0" && ff[bf] <= "9" || ff[bf] >= "a" && ff[bf] <= "f")) return -1;
+      return If < ff.length && " " === ff[If] ? If + 1 : -1
     }
 
-    function Ur(rr, Wr) {
-      const or = Nr(rr, Wr),
-        mr = or < 0 ? -1 : Nr(rr, or);
-      return mr < 0 ? null : {
-        script: or,
-        where: mr
+    function Cf(ff, tf) {
+      const If = of(ff, tf),
+        bf = If < 0 ? -1 : of(ff, If);
+      return bf < 0 ? null : {
+        script: If,
+        where: bf
       }
     }
 
-    function zr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
-      if ("string" !== typeof rr) return "t";
-      const or = Ur(rr, 0);
-      if (null === or || rr.length - or.where > gr) return "t";
-      let mr = "";
-      for (let gr = or.where; gr < rr.length; gr++) mr += rr[gr];
-      if (!nr(mr)) return "t";
-      let xr = 2;
-      for (let gr = 0; gr < rr.length;) {
-        const Wr = Sr(rr, gr);
-        xr += Er(rr, gr, Wr), gr += Wr
+    function wf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
+      if ("string" !== typeof ff) return "t";
+      const If = Cf(ff, 0);
+      if (null === If || ff.length - If.where > df) return "t";
+      let bf = "";
+      for (let df = If.where; df < ff.length; df++) bf += ff[df];
+      if (!Df(bf)) return "t";
+      let ef = 2;
+      for (let df = 0; df < ff.length;) {
+        const tf = zf(ff, df);
+        ef += uf(ff, df, tf), df += tf
       }
-      if (xr <= Wr) return `t ${rr}`;
-      const Vr = Xr(rr),
-        Zr = Wr - 2 - (rr.length - Vr);
-      if (Zr < or.where) return "t";
-      const dr = Br(rr, Vr, Zr);
-      let Rr = "t ";
-      for (let gr = 0; gr < dr; gr++) Rr += rr[gr];
-      for (let gr = Vr; gr < rr.length; gr++) Rr += rr[gr];
-      return Rr
+      if (ef <= tf) return `t ${ff}`;
+      const Lf = sf(ff),
+        nf = tf - 2 - (ff.length - Lf);
+      if (nf < If.where) return "t";
+      const Ef = Xf(ff, Lf, nf);
+      let af = "t ";
+      for (let df = 0; df < Ef; df++) af += ff[df];
+      for (let df = Lf; df < ff.length; df++) af += ff[df];
+      return af
     }
-    const Dr = 62;
+    const Uf = 62;
 
-    function pr(rr) {
-      let Wr = "so:";
-      const or = Br(rr, rr.length, Dr - Wr.length);
-      for (let mr = 0; mr < or; mr++) Wr += rr[mr];
-      return Wr
+    function Jf(ff) {
+      let tf = "so:";
+      const If = Xf(ff, ff.length, Uf - tf.length);
+      for (let bf = 0; bf < If; bf++) tf += ff[bf];
+      return tf
     }
-    const Kr = "BABYLON ",
-      Lr = "DECODE ",
-      lr = "BABYLON@ ",
-      Qr = "BABYLON~ ",
-      Fr = "BABYLON~@ ",
-      ar = "BABYLON+ ";
+    const rf = "BABYLON ",
+      Tf = "DECODE ",
+      Of = "BABYLON@ ",
+      kf = "BABYLON~ ",
+      Kf = "BABYLON~@ ",
+      lf = "BABYLON+ ";
 
-    function Cr(rr) {
-      return pr(Kr + rr)
-    }
-
-    function Ar(rr) {
-      return pr(Qr + rr)
+    function Bf(ff) {
+      return Jf(rf + ff)
     }
 
-    function fr(rr, Wr) {
-      return pr(lr + rr + " " + Wr)
+    function Qf(ff) {
+      return Jf(kf + ff)
     }
 
-    function wr(rr, Wr) {
-      return pr(Fr + rr + " " + Wr)
+    function Yf(ff, tf) {
+      return Jf(Of + ff + " " + tf)
     }
 
-    function Or(rr) {
-      return pr(Lr + rr)
+    function Af(ff, tf) {
+      return Jf(Kf + ff + " " + tf)
     }
-    const kr = ["1", "2+", "10+", "100+", "1000+"];
 
-    function hr(rr, Wr) {
-      return pr(ar + rr + " " + function(rr) {
-        return kr[rr >= 1e3 ? 4 : rr >= 100 ? 3 : rr >= 10 ? 2 : rr >= 2 ? 1 : 0]
-      }(Wr))
+    function Sf(ff) {
+      return Jf(Tf + ff)
+    }
+    const Vf = ["1", "2+", "10+", "100+", "1000+"];
+
+    function jf(ff, tf) {
+      return Jf(lf + ff + " " + function(ff) {
+        return Vf[ff >= 1e3 ? 4 : ff >= 100 ? 3 : ff >= 10 ? 2 : ff >= 2 ? 1 : 0]
+      }(tf))
     }
   },
-  42184: rr => {
-    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  42161: ff => {
+    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  42164: rr => {
-    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  42138: ff => {
+    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  42169: rr => {
-    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  42147: ff => {
+    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  42162: rr => {
-    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  42131: ff => {
+    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  42175: rr => {
-    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  42154: ff => {
+    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

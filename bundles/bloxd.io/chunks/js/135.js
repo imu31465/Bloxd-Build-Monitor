@@ -1,625 +1,625 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  40486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Ur,
-      d: () => Dr,
-      h: () => Er,
-      j: () => Kr,
-      k: () => Sr,
-      n: () => pr,
-      r: () => zr
+  40495: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Cf,
+      i: () => Uf,
+      j: () => uf,
+      k: () => rf,
+      o: () => zf,
+      q: () => Jf,
+      s: () => wf
     });
-    var mr = or(37380),
-      xr = or(3976),
-      Vr = or(3978),
-      Zr = or(11231),
-      dr = or(1725),
-      Rr = or(40055),
-      gr = or(68),
-      Xr = or(79),
-      nr = or(1425);
+    var bf = If(37375),
+      ef = If(3982),
+      Lf = If(3984),
+      nf = If(11211),
+      Ef = If(1761),
+      af = If(40070),
+      df = If(77),
+      sf = If(88),
+      Df = If(1474);
 
-    function Sr() {
-      var rr;
-      return (0, dr.i)(xr.h, (0, xr.y)()), (0, nr.jsx)(nr.Fragment, {
-        children: null === (rr = (0, xr.y)()) || void 0 === rr ? void 0 : rr.content
+    function zf() {
+      var ff;
+      return (0, Ef.f)(ef.h, (0, ef.D)()), (0, Df.jsx)(Df.Fragment, {
+        children: null === (ff = (0, ef.D)()) || void 0 === ff ? void 0 : ff.content
       })
     }
 
-    function Er(rr) {
-      var Wr;
+    function uf(ff) {
+      var tf;
       let {
-        show: or
-      } = rr;
-      (0, dr.i)(xr.h, (0, xr.y)());
-      const Rr = null === (Wr = (0, xr.y)()) || void 0 === Wr ? void 0 : Wr.menu;
-      return (0, gr.useEffect)((() => {
-        var rr;
-        or || (null === Rr || void 0 === Rr || null === (rr = Rr.onClose) || void 0 === rr || rr.call(Rr), (0, Vr.n)())
-      }), [or, Rr]), (0, gr.useEffect)((() => or ? (0, Zr.f)(Vr.w, Vr.e) : void 0), [or]), (0, nr.jsx)(mr.b, {
-        showing: or,
+        show: If
+      } = ff;
+      (0, Ef.f)(ef.h, (0, ef.D)());
+      const af = null === (tf = (0, ef.D)()) || void 0 === tf ? void 0 : tf.menu;
+      return (0, df.useEffect)((() => {
+        var ff;
+        If || (null === af || void 0 === af || null === (ff = af.onClose) || void 0 === ff || ff.call(af), (0, Lf.o)())
+      }), [If, af]), (0, df.useEffect)((() => If ? (0, nf.e)(Lf.w, Lf.h) : void 0), [If]), (0, Df.jsx)(bf.c, {
+        showing: If,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Rr || void 0 === Rr ? void 0 : Rr.content
+        children: null === af || void 0 === af ? void 0 : af.content
       })
     }
-    const Br = new Map;
+    const Xf = new Map;
 
-    function Nr(rr) {
-      let Wr = Br.get(rr);
-      return Wr || (Wr = new Rr.d, Br.set(rr, Wr)), Wr
+    function of(ff) {
+      let tf = Xf.get(ff);
+      return tf || (tf = new af.d, Xf.set(ff, tf)), tf
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        placement: Wr = "bottom"
-      } = rr;
-      const or = (0, gr.useRef)(null);
-      return (0, gr.useLayoutEffect)((() => Nr(Wr).claim(or.current)), [Wr]), (0, nr.jsx)("div", {
-        ref: or,
-        id: `clientGameHud-${Wr}`,
+        placement: tf = "bottom"
+      } = ff;
+      const If = (0, df.useRef)(null);
+      return (0, df.useLayoutEffect)((() => of(tf).claim(If.current)), [tf]), (0, Df.jsx)("div", {
+        ref: If,
+        id: `clientGameHud-${tf}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function zr(rr) {
-      return (0, Rr.h)(Nr(rr))
+    function wf(ff) {
+      return (0, af.g)(of(ff))
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        children: Wr,
-        placement: or = "bottom"
-      } = rr;
-      const mr = zr(or);
-      return mr ? (0, Xr.createPortal)(Wr, mr) : null
+        children: tf,
+        placement: If = "bottom"
+      } = ff;
+      const bf = wf(If);
+      return bf ? (0, sf.createPortal)(tf, bf) : null
     }
-    const pr = new Rr.d;
+    const Jf = new af.d;
 
-    function Kr() {
-      const rr = (0, Rr.h)(pr);
-      return (0, nr.jsx)("div", {
+    function rf() {
+      const ff = (0, af.g)(Jf);
+      return (0, Df.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === rr ? void 0 : {
-          "--top-hud-floor": `${rr}px`
+        style: null === ff ? void 0 : {
+          "--top-hud-floor": `${ff}px`
         },
-        children: (0, nr.jsx)(Ur, {
+        children: (0, Df.jsx)(Cf, {
           placement: "topCentre"
         })
       })
     }
   },
-  7106: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr
+  7069: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => zf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1644),
-      Zr = or(1743),
-      dr = or(4717),
-      Rr = or(773),
-      gr = or(4683),
-      Xr = or(5864),
-      nr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1686),
+      nf = If(1776),
+      Ef = If(4680),
+      af = If(799),
+      df = If(4649),
+      sf = If(5861),
+      Df = If(1474);
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        game: Wr
-      } = rr;
-      const or = (0, Rr.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        mr = (0, gr.g)(Wr, or),
-        Sr = (0, dr.f)(mr),
-        Er = void 0 !== Sr.blurhash;
-      return (0, nr.jsxs)("div", {
+        game: tf
+      } = ff;
+      const If = (0, af.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        bf = (0, df.f)(tf, If),
+        zf = (0, Ef.f)(bf),
+        uf = void 0 !== zf.blurhash;
+      return (0, Df.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Sr.isLoading && !Er && (0, nr.jsx)(Zr.d, {
+        children: [zf.isLoading && !uf && (0, Df.jsx)(nf.d, {
           loaderType: "Secondary"
-        }), !Sr.failed && (null !== Sr.src || Er) && (0, nr.jsx)("div", {
-          className: xr()("SchematicImage", Xr.h, {
-            SchematicImageFadeIn: Sr.fadeIn && !Er
+        }), !zf.failed && (null !== zf.src || uf) && (0, Df.jsx)("div", {
+          className: ef()("SchematicImage", sf.g, {
+            SchematicImageFadeIn: zf.fadeIn && !uf
           }),
-          style: (0, Xr.d)(Sr),
-          children: (0, nr.jsx)(Xr.b, {
-            image: Sr
+          style: (0, sf.e)(zf),
+          children: (0, Df.jsx)(sf.b, {
+            image: zf
           })
-        }), Sr.failed && (0, nr.jsx)("div", {
+        }), zf.failed && (0, Df.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, nr.jsx)(Vr.e, {
+          children: (0, Df.jsx)(Lf.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  37407: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => nr
+  37403: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1776),
-      Zr = or(1767),
-      dr = or(2463),
-      Rr = or(2286),
-      gr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1799),
+      nf = If(1794),
+      Ef = If(2554),
+      af = If(2373),
+      df = If(1474);
 
-    function Xr(rr) {
-      return Array.isArray(rr) ? rr.map((rr => "object" === typeof rr && "style" in rr && rr.style ? {
-        ...rr,
+    function sf(ff) {
+      return Array.isArray(ff) ? ff.map((ff => "object" === typeof ff && "style" in ff && ff.style ? {
+        ...ff,
         style: {
-          ...rr.style,
+          ...ff.style,
           colour: void 0,
           color: void 0
         }
-      } : rr)) : rr
+      } : ff)) : ff
     }
 
-    function nr(rr) {
-      var Wr, or;
+    function Df(ff) {
+      var tf, If;
       let {
-        title: mr,
-        buttonText: nr,
-        onClick: Sr,
-        analyticsClick: Er,
-        touchPressOn: Br,
-        compact: Nr = !1
-      } = rr;
-      return (0, gr.jsxs)("div", {
-        className: xr()("ShopHyperOffer", {
-          Compact: Nr
+        title: bf,
+        buttonText: Df,
+        onClick: zf,
+        analyticsClick: uf,
+        touchPressOn: Xf,
+        compact: of = !1
+      } = ff;
+      return (0, df.jsxs)("div", {
+        className: ef()("ShopHyperOffer", {
+          Compact: of
         }),
         "data-pad-focusable": !0,
-        ...(0, Vr.getAnalyticsClickAttributes)(Er),
-        ...Br ? (0, Zr.f)(Sr, Br) : {
-          onClick: Sr
+        ...(0, Lf.getAnalyticsClickAttributes)(uf),
+        ...Xf ? (0, nf.d)(zf, Xf) : {
+          onClick: zf
         },
-        children: [(0, gr.jsx)(dr.b, {
+        children: [(0, df.jsx)(Ef.c, {
           className: "ShopHyperOfferLogo"
-        }), (0, gr.jsx)("div", {
+        }), (0, df.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, gr.jsx)(Rr.d, {
-            text: null !== (Wr = Xr(mr)) && void 0 !== Wr ? Wr : ""
+          children: (0, df.jsx)(af.d, {
+            text: null !== (tf = sf(bf)) && void 0 !== tf ? tf : ""
           })
-        }), !Nr && void 0 !== nr && (0, gr.jsx)("div", {
+        }), !of && void 0 !== Df && (0, df.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, gr.jsx)(Rr.d, {
-            text: null !== (or = Xr(nr)) && void 0 !== or ? or : ""
+          children: (0, df.jsx)(af.d, {
+            text: null !== (If = sf(Df)) && void 0 !== If ? If : ""
           })
         })]
       })
     }
   },
-  7112: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr
+  7078: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1474);
 
-    function dr(rr) {
+    function Ef(ff) {
       let {
-        columns: Wr,
-        rows: or,
-        getRowKey: xr,
-        renderRow: dr,
-        className: Rr
-      } = rr;
-      return (0, Zr.jsxs)("table", {
-        className: Vr()("Table", Rr),
-        children: [(0, Zr.jsx)("thead", {
-          children: (0, Zr.jsx)("tr", {
-            children: Wr.map((rr => (0, Zr.jsx)("th", {
-              children: rr.header
-            }, rr.key)))
+        columns: tf,
+        rows: If,
+        getRowKey: ef,
+        renderRow: Ef,
+        className: af
+      } = ff;
+      return (0, nf.jsxs)("table", {
+        className: Lf()("Table", af),
+        children: [(0, nf.jsx)("thead", {
+          children: (0, nf.jsx)("tr", {
+            children: tf.map((ff => (0, nf.jsx)("th", {
+              children: ff.header
+            }, ff.key)))
           })
-        }), (0, Zr.jsx)("tbody", {
-          children: or.map(((rr, Wr) => (0, Zr.jsx)(mr.Fragment, {
-            children: dr(rr, Wr)
-          }, xr(rr))))
+        }), (0, nf.jsx)("tbody", {
+          children: If.map(((ff, tf) => (0, nf.jsx)(bf.Fragment, {
+            children: Ef(ff, tf)
+          }, ef(ff))))
         })]
       })
     }
   },
-  40518: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      g: () => xr,
-      i: () => Vr
+  40519: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      e: () => ef,
+      f: () => Lf
     });
-    var mr = or(68);
+    var bf = If(77);
 
-    function xr(rr) {
-      return dr(rr, Rr)
+    function ef(ff) {
+      return Ef(ff, af)
     }
 
-    function Vr(rr) {
-      return dr(rr, gr)
+    function Lf(ff) {
+      return Ef(ff, df)
     }
 
-    function Zr(rr) {
-      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
+    function nf(ff) {
+      return `${Math.floor(ff/60)}:${String(ff%60).padStart(2,"0")}`
     }
 
-    function dr(rr, Wr) {
-      const [, or] = (0, mr.useState)(null);
-      return (0, mr.useEffect)((() => {
-        if (0 === rr) return;
-        const mr = window.setInterval((() => {
-          const mr = Wr(rr);
-          or((Wr => (null === Wr || void 0 === Wr ? void 0 : Wr.endsAt) === rr && Wr.value === mr ? Wr : {
-            endsAt: rr,
-            value: mr
+    function Ef(ff, tf) {
+      const [, If] = (0, bf.useState)(null);
+      return (0, bf.useEffect)((() => {
+        if (0 === ff) return;
+        const bf = window.setInterval((() => {
+          const bf = tf(ff);
+          If((tf => (null === tf || void 0 === tf ? void 0 : tf.endsAt) === ff && tf.value === bf ? tf : {
+            endsAt: ff,
+            value: bf
           }))
         }), 250);
         return () => {
-          window.clearInterval(mr)
+          window.clearInterval(bf)
         }
-      }), [rr, Wr]), Wr(rr)
+      }), [ff, tf]), tf(ff)
     }
 
-    function Rr(rr) {
-      return (rr - performance.now()) / 1e3
+    function af(ff) {
+      return (ff - performance.now()) / 1e3
     }
 
-    function gr(rr) {
-      return Math.max(0, Math.ceil(Rr(rr)))
+    function df(ff) {
+      return Math.max(0, Math.ceil(af(ff)))
     }
   },
-  11231: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      f: () => xr
+  11211: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      e: () => ef
     });
-    let mr = null;
-    const xr = function(rr) {
-        const Wr = {
-          cycle: rr,
+    let bf = null;
+    const ef = function(ff) {
+        const tf = {
+          cycle: ff,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mr = Wr, () => {
-          mr === Wr && (mr = null)
+        return bf = tf, () => {
+          bf === tf && (bf = null)
         }
       },
-      Vr = () => {
-        var rr;
-        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
+      Lf = () => {
+        var ff;
+        return null !== (ff = bf) && void 0 !== ff && ff.canCycle() ? bf.cycle : null
       }
   },
-  63976: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr
+  64191: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => ef
     });
-    const mr = 1e3;
+    const bf = 1e3;
 
-    function xr(rr, Wr) {
-      const or = performance.now() + rr;
-      return 0 !== Wr && Math.abs(or - Wr) < mr ? Wr : or
+    function ef(ff, tf) {
+      const If = performance.now() + ff;
+      return 0 !== tf && Math.abs(If - tf) < bf ? tf : If
     }
   },
-  40308: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Xr,
-      h: () => Vr,
-      k: () => Sr,
-      n: () => dr,
-      p: () => Rr,
-      s: () => Er,
-      w: () => gr
+  40323: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      e: () => Lf,
+      i: () => zf,
+      m: () => Ef,
+      p: () => af,
+      r: () => uf,
+      t: () => df
     });
-    var mr = or(25),
-      xr = or(1587);
-    const Vr = "clientGameKillfeedChanged";
-    let Zr = null;
+    var bf = If(28),
+      ef = If(1628);
+    const Lf = "clientGameKillfeedChanged";
+    let nf = null;
 
-    function dr() {
-      return (0, xr.f)() ? null : Zr
+    function Ef() {
+      return (0, ef.g)() ? null : nf
     }
 
-    function Rr() {
-      mr.l.Un(Vr)
+    function af() {
+      bf.f.Os(Lf)
     }
 
-    function gr(rr) {
-      return Zr = rr, Rr(), () => {
-        Zr === rr && (Zr = null, Rr())
+    function df(ff) {
+      return nf = ff, af(), () => {
+        nf === ff && (nf = null, af())
       }
     }
-    const Xr = "clientGameHeldItemLabelChanged";
-    let nr = null;
+    const sf = "clientGameHeldItemLabelChanged";
+    let Df = null;
 
-    function Sr() {
-      return (0, xr.f)() ? null : nr
+    function zf() {
+      return (0, ef.g)() ? null : Df
     }
 
-    function Er(rr) {
-      return nr = rr, mr.l.Un(Xr), () => {
-        nr === rr && (nr = null, mr.l.Un(Xr))
+    function uf(ff) {
+      return Df = ff, bf.f.Os(sf), () => {
+        Df === ff && (Df = null, bf.f.Os(sf))
       }
     }
   },
-  63969: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Vr,
-      h: () => Zr
+  64185: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => Lf,
+      f: () => nf
     });
-    var mr = or(25),
-      xr = or(1672);
-    class Vr {
-      constructor(rr, Wr) {
-        this.sliceEvent = rr, this.slices = Wr, this.seq = 0
+    var bf = If(28),
+      ef = If(1712);
+    class Lf {
+      constructor(ff, tf) {
+        this.sliceEvent = ff, this.slices = tf, this.seq = 0
       }
-      get(rr) {
-        return this.slices[rr]
+      get(ff) {
+        return this.slices[ff]
       }
-      set(rr, Wr) {
-        this.slices[rr] = Wr, mr.l.Un(this.sliceEvent(rr), Wr, !0)
+      set(ff, tf) {
+        this.slices[ff] = tf, bf.f.Os(this.sliceEvent(ff), tf, !0)
       }
-      entry(rr) {
+      entry(ff) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: rr
+          wire: ff
         }
       }
     }
 
-    function Zr(rr, Wr) {
-      return (0, xr.d)(rr.sliceEvent(Wr), (() => rr.get(Wr)))
+    function nf(ff, tf) {
+      return (0, ef.e)(ff.sliceEvent(tf), (() => ff.get(tf)))
     }
   },
-  64015: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr
+  64228: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(40486),
-      Zr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(40495),
+      nf = If(1474);
 
-    function dr(rr) {
+    function Ef(ff) {
       let {
-        place: Wr,
-        hidden: or = !1,
-        children: mr
-      } = rr;
-      return "OverHotbar" !== Wr ? (0, Zr.jsx)("div", {
-        className: xr()("ClientGameCentreSlot", Wr, {
-          Hidden: or
+        place: tf,
+        hidden: If = !1,
+        children: bf
+      } = ff;
+      return "OverHotbar" !== tf ? (0, nf.jsx)("div", {
+        className: ef()("ClientGameCentreSlot", tf, {
+          Hidden: If
         }),
-        children: mr
-      }) : (0, Zr.jsx)(Vr.d, {
-        children: (0, Zr.jsx)("div", {
+        children: bf
+      }) : (0, nf.jsx)(Lf.i, {
+        children: (0, nf.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, Zr.jsx)("div", {
+          children: (0, nf.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: mr
+            children: bf
           })
         })
       })
     }
   },
-  63983: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr
+  64197: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf
     });
-    var mr = or(2376),
-      xr = or(63960),
-      Vr = or(1425);
+    var bf = If(2455),
+      ef = If(64183),
+      Lf = If(1474);
 
-    function Zr(rr) {
+    function nf(ff) {
       let {
-        status: Wr,
-        cards: or
-      } = rr;
-      const Zr = (0, mr.j)("localPlayerAlive");
-      return (0, xr.o)() ? null : (0, Vr.jsxs)(Vr.Fragment, {
-        children: [Wr, Zr && or]
+        status: tf,
+        cards: If
+      } = ff;
+      const nf = (0, bf.i)("localPlayerAlive");
+      return (0, ef.p)() ? null : (0, Lf.jsxs)(Lf.Fragment, {
+        children: [tf, nf && If]
       })
     }
   },
-  63986: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Nr,
-      f: () => zr,
-      g: () => Er,
-      j: () => Ur
+  64206: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => of,
+      i: () => wf,
+      l: () => uf,
+      p: () => Cf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1644),
-      dr = or(37595),
-      Rr = or(40518),
-      gr = or(20),
-      Xr = or(1329),
-      nr = or(1425);
-    const Sr = 10;
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(1686),
+      Ef = If(37571),
+      af = If(40519),
+      df = If(22),
+      sf = If(1379),
+      Df = If(1474);
+    const zf = 10;
 
-    function Er(rr) {
+    function uf(ff) {
       let {
-        waiting: Wr,
-        waitingFor: or,
-        startsAt: xr,
-        lead: Vr,
-        children: Zr
-      } = rr;
-      const [Rr, gr] = (0, mr.useState)(null), [Xr, Sr] = (0, mr.useState)(null), {
-        top: Er
-      } = (0, dr.G)(Rr, Xr);
-      return (0, nr.jsx)("div", {
-        ref: Sr,
+        waiting: tf,
+        waitingFor: If,
+        startsAt: ef,
+        lead: Lf,
+        children: nf
+      } = ff;
+      const [af, df] = (0, bf.useState)(null), [sf, zf] = (0, bf.useState)(null), {
+        top: uf
+      } = (0, Ef.G)(af, sf);
+      return (0, Df.jsx)("div", {
+        ref: zf,
         className: "LobbyStatusContainer",
-        style: null === Er ? void 0 : {
-          top: Er
+        style: null === uf ? void 0 : {
+          top: uf
         },
-        children: (0, nr.jsxs)("div", {
-          ref: gr,
+        children: (0, Df.jsxs)("div", {
+          ref: df,
           className: "LobbyStatus",
-          children: [(0, nr.jsx)(Br, {
-            waiting: Wr,
-            waitingFor: or,
-            startsAt: xr,
-            lead: Vr
-          }), void 0 !== Zr && (0, nr.jsx)("div", {
+          children: [(0, Df.jsx)(Xf, {
+            waiting: tf,
+            waitingFor: If,
+            startsAt: ef,
+            lead: Lf
+          }), void 0 !== nf && (0, Df.jsx)("div", {
             className: "LobbyStatusRow",
-            children: Zr
+            children: nf
           })]
         })
       })
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        waiting: Wr,
-        waitingFor: or,
-        startsAt: mr,
-        lead: xr
-      } = rr;
+        waiting: tf,
+        waitingFor: If,
+        startsAt: bf,
+        lead: ef
+      } = ff;
       const {
-        t: Zr
-      } = (0, Xr.v)(), dr = (0, Rr.i)(Wr ? 0 : mr);
-      return (0, nr.jsxs)("div", {
+        t: nf
+      } = (0, sf.B)(), Ef = (0, af.f)(tf ? 0 : bf);
+      return (0, Df.jsxs)("div", {
         className: "LobbyCountdown",
-        children: [void 0 !== xr && (0, nr.jsx)("span", {
+        children: [void 0 !== ef && (0, Df.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: xr
-        }), Wr && (0, nr.jsx)("span", {
+          children: ef
+        }), tf && (0, Df.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === or ? Zr("clientGameLobby:waiting") : Zr(1 === or ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: or
+          children: void 0 === If ? nf("clientGameLobby:waiting") : nf(1 === If ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: If
           })
-        }), !Wr && (0, nr.jsxs)(nr.Fragment, {
-          children: [(0, nr.jsx)("span", {
+        }), !tf && (0, Df.jsxs)(Df.Fragment, {
+          children: [(0, Df.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: Zr("clientGameLobby:startingIn")
-          }), (0, nr.jsx)("span", {
-            className: Vr()("LobbyCountdownTime", {
-              Soon: dr < Sr
+            children: nf("clientGameLobby:startingIn")
+          }), (0, Df.jsx)("span", {
+            className: Lf()("LobbyCountdownTime", {
+              Soon: Ef < zf
             }),
-            children: (0, Rr.d)(dr)
+            children: (0, af.b)(Ef)
           })]
         })]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        count: Wr,
-        cap: or,
-        mine: mr,
-        style: xr,
-        label: Zr,
-        className: dr,
-        title: Rr
-      } = rr;
+        count: tf,
+        cap: If,
+        mine: bf,
+        style: ef,
+        label: nf,
+        className: Ef,
+        title: af
+      } = ff;
       const {
-        t: gr
-      } = (0, Xr.v)();
-      return (0, nr.jsxs)("span", {
-        className: Vr()("LobbyPad", dr, {
-          Mine: mr,
-          Full: Wr >= or
+        t: df
+      } = (0, sf.B)();
+      return (0, Df.jsxs)("span", {
+        className: Lf()("LobbyPad", Ef, {
+          Mine: bf,
+          Full: tf >= If
         }),
-        style: xr,
-        title: Rr,
-        children: [Zr, (0, nr.jsx)("span", {
+        style: ef,
+        title: af,
+        children: [nf, (0, Df.jsx)("span", {
           className: "LobbyPadCount",
-          children: gr("clientGameLobby:teamCount", {
-            count: Wr,
-            cap: or
+          children: df("clientGameLobby:teamCount", {
+            count: tf,
+            cap: If
           })
         })]
       })
     }
 
-    function Ur(rr) {
+    function Cf(ff) {
       let {
-        onPad: Wr
-      } = rr;
+        onPad: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Xr.v)(), {
-        isTouchScreen: mr
-      } = (0, gr.s)(["isTouchScreen"]);
-      return (0, nr.jsx)("span", {
+        t: If
+      } = (0, sf.B)(), {
+        isTouchScreen: bf
+      } = (0, df.m)(["isTouchScreen"]);
+      return (0, Df.jsx)("span", {
         className: "LobbyTeamHint",
-        children: or(mr ? "clientGameLobby:teamHintTouch" : Wr ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: If(bf ? "clientGameLobby:teamHintTouch" : tf ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function zr(rr) {
+    function wf(ff) {
       let {
-        count: Wr,
-        max: or
-      } = rr;
+        count: tf,
+        max: If
+      } = ff;
       const {
-        t: mr
-      } = (0, Xr.v)();
-      return (0, nr.jsxs)("span", {
+        t: bf
+      } = (0, sf.B)();
+      return (0, Df.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, nr.jsx)(Zr.e, {
+        children: [(0, Df.jsx)(nf.b, {
           name: "user-group"
-        }), mr("clientGameLobby:players", {
-          count: Wr,
-          max: or
+        }), bf("clientGameLobby:players", {
+          count: tf,
+          max: If
         })]
       })
     }
   },
-  63940: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      e: () => Rr
+  64164: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => nf,
+      c: () => af
     });
-    var mr = or(63943),
-      xr = or(44183),
-      Vr = or(25);
-    const Zr = "clientGame:mapVote";
-    class dr {
-      constructor(rr, Wr) {
-        this.Un = rr, this.api = Wr, this.view = {
+    var bf = If(64173),
+      ef = If(44205),
+      Lf = If(28);
+    const nf = "clientGame:mapVote";
+    class Ef {
+      constructor(ff, tf) {
+        this.Os = ff, this.api = tf, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = rr => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ff => {
           this.unsent = !0, this.set({
             hidden: !0,
-            pending: rr
+            pending: ff
           }), this.flush()
-        }, this.addMap = (rr, Wr) => {
-          this.api.sendMessageToServer(mr.g, {
-            lobbyMapKey: rr,
-            shownPrice: Wr
+        }, this.addMap = (ff, tf) => {
+          this.api.sendMessageToServer(bf.f, {
+            lobbyMapKey: ff,
+            shownPrice: tf
           })
-        }, this.showAddMap = rr => {
-          this.api.sendMessageToServer(mr.k, {
-            shown: rr
+        }, this.showAddMap = ff => {
+          this.api.sendMessageToServer(bf.h, {
+            shown: ff
           })
-        }, this.setHidden = rr => {
+        }, this.setHidden = ff => {
           this.set({
             ...this.view,
-            hidden: rr
+            hidden: ff
           })
         }
       }
       getView() {
         return this.view
       }
-      onCards(rr) {
-        const Wr = rr.map((rr => rr[0])).join("\n");
-        if (Wr !== this.cardsKey) return this.cardsKey = Wr, this.unsent = !1, void this.set({
+      onCards(ff) {
+        const tf = ff.map((ff => ff[0])).join("\n");
+        if (tf !== this.cardsKey) return this.cardsKey = tf, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const or = this.view.pending;
-        if (null === or) return;
-        const mr = rr.find((rr => rr[0] === or));
-        (!mr || mr[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const If = this.view.pending;
+        if (null === If) return;
+        const bf = ff.find((ff => ff[0] === If));
+        (!bf || bf[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
@@ -628,478 +628,478 @@ export const modules = {
         this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
       }
       flush() {
-        const rr = this.view.pending;
-        this.unsent && null !== rr && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(mr.o, {
-          lobbyMapKey: rr
+        const ff = this.view.pending;
+        this.unsent && null !== ff && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(bf.i, {
+          lobbyMapKey: ff
         }), this.spacingTimer = setTimeout((() => {
           this.spacingTimer = null, this.flush()
         }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== rr || this.set({
+          this.pendingTimer = null, this.unsent || this.view.pending !== ff || this.set({
             ...this.view,
             pending: null
           })
-        }), xr.b))
+        }), ef.e))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(rr) {
-        this.view = rr, this.Un(rr)
+      set(ff) {
+        this.view = ff, this.Os(ff)
       }
     }
 
-    function Rr(rr) {
-      return new dr((rr => {
-        Vr.l.Un(Zr, rr, !0)
-      }), rr)
+    function af(ff) {
+      return new Ef((ff => {
+        Lf.f.Os(nf, ff, !0)
+      }), ff)
     }
   },
-  63993: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => SW
+  64208: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Xt
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(63943),
-      dr = or(40486),
-      Rr = or(1644),
-      gr = or(37407),
-      Xr = or(2402),
-      nr = or(2391),
-      Sr = or(7106),
-      Er = or(3880),
-      Br = or(2289),
-      Nr = or(6278),
-      Ur = or(4869),
-      zr = or(1725),
-      Dr = or(1432),
-      pr = or(1443),
-      Kr = or(20),
-      Lr = or(2376),
-      lr = or(1329),
-      Qr = or(1767),
-      Fr = or(63940),
-      ar = or(936),
-      Cr = or(128);
-    const Ar = {
-      [Zr.d]: {
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(64173),
+      Ef = If(40495),
+      af = If(1686),
+      df = If(37403),
+      sf = If(2482),
+      Df = If(2475),
+      zf = If(7069),
+      uf = If(3914),
+      Xf = If(2375),
+      of = If(6282),
+      Cf = If(4828),
+      wf = If(1761),
+      Uf = If(1480),
+      Jf = If(1490),
+      rf = If(22),
+      Tf = If(2455),
+      Of = If(1379),
+      kf = If(1794),
+      Kf = If(64164),
+      lf = If(977),
+      Bf = If(125);
+    const Qf = {
+      [nf.e]: {
         price: 150,
         games: ["bedwars", "shooting"],
-        liveFlag: ar.r
+        liveFlag: lf.t
       }
     };
     new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function fr(rr) {
-      var Wr;
-      let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ar;
-      return null !== (Wr = (0, Cr.d)(or, rr)) && void 0 !== Wr ? Wr : null
+    function Yf(ff) {
+      var tf;
+      let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qf;
+      return null !== (tf = (0, Bf.c)(If, ff)) && void 0 !== tf ? tf : null
     }
-    var wr = or(44183),
-      Or = or(1992),
-      kr = or(4358);
-    var hr = or(3894),
-      cr = or(2321),
-      br = or(1533),
-      Gr = or(1392),
-      tr = or(4276),
-      er = or(1425);
-    const Ir = 1e4,
-      vr = 6e4;
-    let Mr = null;
+    var Af = If(44205),
+      Sf = If(2040),
+      Vf = If(4348);
+    var jf = If(3920),
+      Rf = If(2412),
+      Pf = If(1578),
+      yf = If(1440),
+      mf = If(4294),
+      hf = If(1474);
+    const vf = 1e4,
+      Nf = 6e4;
+    let Gf = null;
 
-    function Jr() {
-      var rr, Wr;
-      return null !== (rr = null === (Wr = fr(Zr.d)) || void 0 === Wr ? void 0 : Wr.price) && void 0 !== rr ? rr : null
+    function Zf() {
+      var ff, tf;
+      return null !== (ff = null === (tf = Yf(nf.e)) || void 0 === tf ? void 0 : tf.price) && void 0 !== ff ? ff : null
     }
 
-    function qr(rr, Wr, or, xr) {
+    function xf(ff, tf, If, ef) {
       const {
-        t: Vr
-      } = (0, lr.v)(), [dr, Rr] = (0, mr.useState)(!1), [gr, Xr] = (0, mr.useState)(!1), nr = xr && "open" === (null === rr || void 0 === rr ? void 0 : rr[0]) ? rr[1] : null, Sr = xr && "pending" === (null === rr || void 0 === rr ? void 0 : rr[0]);
-      (0, mr.useEffect)((() => {
-        if (!xr) return;
-        Wr.showAddMap(!0);
-        const rr = setInterval((() => {
-          Wr.showAddMap(!0)
-        }), Ir);
+        t: Lf
+      } = (0, Of.B)(), [Ef, af] = (0, bf.useState)(!1), [df, sf] = (0, bf.useState)(!1), Df = ef && "open" === (null === ff || void 0 === ff ? void 0 : ff[0]) ? ff[1] : null, zf = ef && "pending" === (null === ff || void 0 === ff ? void 0 : ff[0]);
+      (0, bf.useEffect)((() => {
+        if (!ef) return;
+        tf.showAddMap(!0);
+        const ff = setInterval((() => {
+          tf.showAddMap(!0)
+        }), vf);
         return () => {
-          clearInterval(rr), Wr.showAddMap(!1)
+          clearInterval(ff), tf.showAddMap(!1)
         }
-      }), [xr, Wr]), (0, mr.useEffect)((() => {
-        if (!gr) return;
-        const rr = setTimeout((() => {
-          Xr(!1)
-        }), wr.b);
+      }), [ef, tf]), (0, bf.useEffect)((() => {
+        if (!df) return;
+        const ff = setTimeout((() => {
+          sf(!1)
+        }), Af.e);
         return () => {
-          clearTimeout(rr)
+          clearTimeout(ff)
         }
-      }), [gr, rr]);
-      const Er = Sr || void 0 !== rr && null !== rr && "open" !== rr[0];
-      (0, mr.useEffect)((() => {
-        Er && gr && Xr(!1)
-      }), [Er, gr]), (0, mr.useEffect)((() => {
-        null === nr && Rr(!1)
-      }), [nr]);
+      }), [df, ff]);
+      const uf = zf || void 0 !== ff && null !== ff && "open" !== ff[0];
+      (0, bf.useEffect)((() => {
+        uf && df && sf(!1)
+      }), [uf, df]), (0, bf.useEffect)((() => {
+        null === Df && af(!1)
+      }), [Df]);
       return {
-        maps: nr,
-        adding: Sr || gr,
-        pickerOpen: dr && null !== nr,
+        maps: Df,
+        adding: zf || df,
+        pickerOpen: Ef && null !== Df,
         pressAdd: () => {
-          (0, Or.g)({
+          (0, Sf.f)({
             id: "map_vote.add_map"
-          }), Rr(!0)
+          }), af(!0)
         },
         pressBack: () => {
-          (0, Or.g)({
+          (0, Sf.f)({
             id: "map_vote.add_map_back"
-          }), Rr(!1)
+          }), af(!1)
         },
-        buy: rr => {
-          const [mr, xr, dr] = rr;
-          (0, Or.g)({
+        buy: ff => {
+          const [bf, ef, Ef] = ff;
+          (0, Sf.f)({
             id: "map_vote.add_map_pick",
-            value: mr
+            value: bf
           });
-          const gr = function() {
-            var rr, Wr;
-            const or = null !== (rr = null === (Wr = tr.premiumCurrencyWalletStore.getState().data) || void 0 === Wr ? void 0 : Wr.balance) && void 0 !== rr ? rr : null,
-              mr = Jr();
-            if (null === or || null === mr) return null;
-            return or < mr ? "short" : "decline"
+          const df = function() {
+            var ff, tf;
+            const If = null !== (ff = null === (tf = mf.premiumCurrencyWalletStore.getState().data) || void 0 === tf ? void 0 : tf.balance) && void 0 !== ff ? ff : null,
+              bf = Zf();
+            if (null === If || null === bf) return null;
+            return If < bf ? "short" : "decline"
           }();
-          (async function(rr, Wr, or) {
-            const mr = fr(rr);
-            return null === mr ? null : await (0, kr.g)(Wr, or, mr.price, `inGameItem:${rr}`) ? mr.price : null
-          })(Zr.d, Vr("mapPick:confirmTitle", {
-            map: xr
-          }), (0, er.jsx)(Hr, {
-            name: xr,
-            src: `/textures/games/${or}/${dr}`
-          })).then((rr => {
-            (0, Or.g)({
+          (async function(ff, tf, If) {
+            const bf = Yf(ff);
+            return null === bf ? null : await (0, Vf.o)(tf, If, bf.price, `inGameItem:${ff}`) ? bf.price : null
+          })(nf.e, Lf("mapPick:confirmTitle", {
+            map: ef
+          }), (0, hf.jsx)(Mf, {
+            name: ef,
+            src: `/textures/games/${If}/${Ef}`
+          })).then((ff => {
+            (0, Sf.f)({
               id: "map_vote.add_map_confirm",
-              value: null !== rr ? "buy" : null !== gr && void 0 !== gr ? gr : "unknown"
-            }), null !== rr && (Rr(!1), Xr(!0), Wr.addMap(mr, rr))
+              value: null !== ff ? "buy" : null !== df && void 0 !== df ? df : "unknown"
+            }), null !== ff && (af(!1), sf(!0), tf.addMap(bf, ff))
           }))
         }
       }
     }
 
-    function Hr(rr) {
+    function Mf(ff) {
       let {
-        name: Wr,
-        src: or
-      } = rr;
+        name: tf,
+        src: If
+      } = ff;
       const {
-        t: mr
-      } = (0, lr.v)();
-      return (0, er.jsxs)("div", {
+        t: bf
+      } = (0, Of.B)();
+      return (0, hf.jsxs)("div", {
         className: "MapAddConfirmCard",
-        children: [(0, er.jsx)("img", {
+        children: [(0, hf.jsx)("img", {
           alt: "",
-          src: or
-        }), (0, er.jsx)("div", {
+          src: If
+        }), (0, hf.jsx)("div", {
           className: "MapAddConfirmName",
-          children: Wr
-        }), (0, er.jsx)("div", {
+          children: tf
+        }), (0, hf.jsx)("div", {
           className: "MapAddConfirmText",
-          children: mr("mapPick:confirmText")
+          children: bf("mapPick:confirmText")
         })]
       })
     }
 
-    function ur(rr) {
+    function Wf(ff) {
       let {
-        price: Wr
-      } = rr;
-      return (0, er.jsxs)("span", {
+        price: tf
+      } = ff;
+      return (0, hf.jsxs)("span", {
         className: "MapAddPrice",
-        children: [(0, er.jsx)(hr.f, {}), Wr]
+        children: [(0, hf.jsx)(jf.c, {}), tf]
       })
     }
 
-    function Tr(rr) {
+    function qf(ff) {
       let {
-        adding: Wr,
-        price: or,
-        onOpen: mr
-      } = rr;
+        adding: tf,
+        price: If,
+        onOpen: bf
+      } = ff;
       const {
-        t: xr
-      } = (0, lr.v)();
-      return (0, er.jsxs)("button", {
+        t: ef
+      } = (0, Of.B)();
+      return (0, hf.jsxs)("button", {
         type: "button",
         className: "MapAddHeaderButton",
-        disabled: Wr,
-        ...(0, Qr.f)(mr, "pointerup"),
-        children: [(0, er.jsx)(Rr.e, {
+        disabled: tf,
+        ...(0, kf.d)(bf, "pointerup"),
+        children: [(0, hf.jsx)(af.b, {
           name: "plus"
-        }), xr(Wr ? "mapPick:adding" : "mapPick:addMapShort"), !Wr && (0, er.jsx)(ur, {
-          price: or
+        }), ef(tf ? "mapPick:adding" : "mapPick:addMapShort"), !tf && (0, hf.jsx)(Wf, {
+          price: If
         })]
       })
     }
 
-    function Yr(rr) {
+    function gf(ff) {
       let {
-        maps: Wr,
-        imageDir: or,
-        onPick: mr,
-        onBack: xr
-      } = rr;
+        maps: tf,
+        imageDir: If,
+        onPick: bf,
+        onBack: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, lr.v)();
-      return (0, er.jsxs)("div", {
+        t: Lf
+      } = (0, Of.B)();
+      return (0, hf.jsxs)("div", {
         className: "MapAddPicker",
-        children: [(0, er.jsxs)("div", {
+        children: [(0, hf.jsxs)("div", {
           className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, er.jsx)("span", {
+          children: [(0, hf.jsx)("span", {
             className: "MapVoteTitle",
-            children: Vr("mapPick:pickTitle")
-          }), (0, er.jsxs)("button", {
+            children: Lf("mapPick:pickTitle")
+          }), (0, hf.jsxs)("button", {
             type: "button",
             className: "MapVoteHide",
-            ...(0, Qr.f)(xr, "pointerup"),
-            children: [(0, er.jsx)(Rr.e, {
+            ...(0, kf.d)(ef, "pointerup"),
+            children: [(0, hf.jsx)(af.b, {
               name: "arrow-left"
-            }), Vr("mapPick:back")]
+            }), Lf("mapPick:back")]
           })]
-        }), (0, er.jsx)("div", {
+        }), (0, hf.jsx)("div", {
           className: "MapAddPickerMaps",
-          children: Wr.map((rr => {
-            const [Wr, xr, Vr] = rr;
-            return (0, er.jsx)(sr, {
-              name: xr,
-              src: `/textures/games/${or}/${Vr}`,
+          children: tf.map((ff => {
+            const [tf, ef, Lf] = ff;
+            return (0, hf.jsx)(pf, {
+              name: ef,
+              src: `/textures/games/${If}/${Lf}`,
               onPick: () => {
-                mr(rr)
+                bf(ff)
               }
-            }, Wr)
+            }, tf)
           }))
         })]
       })
     }
 
-    function sr(rr) {
+    function pf(ff) {
       let {
-        name: Wr,
-        src: or,
-        onPick: xr
-      } = rr;
-      const [Vr, Zr] = (0, mr.useState)(!1);
-      return (0, er.jsxs)("button", {
+        name: tf,
+        src: If,
+        onPick: ef
+      } = ff;
+      const [Lf, nf] = (0, bf.useState)(!1);
+      return (0, hf.jsxs)("button", {
         type: "button",
         className: "MapAddPickerMap",
-        ...(0, Qr.f)(xr, "pointerup"),
-        children: [(0, er.jsx)("span", {
+        ...(0, kf.d)(ef, "pointerup"),
+        children: [(0, hf.jsx)("span", {
           className: "MapAddPickerMapImage",
-          children: !Vr && (0, er.jsx)("img", {
+          children: !Lf && (0, hf.jsx)("img", {
             alt: "",
-            src: or,
+            src: If,
             onError: () => {
-              Zr(!0)
+              nf(!0)
             }
           })
-        }), (0, er.jsx)("span", {
+        }), (0, hf.jsx)("span", {
           className: "MapAddPickerMapName",
-          children: Wr
+          children: tf
         })]
       })
     }
 
-    function yr(rr) {
-      var Wr;
+    function Ff(ff) {
+      var tf;
       let {
-        addedBy: or
-      } = rr;
+        addedBy: If
+      } = ff;
       const {
-        t: mr
-      } = (0, lr.v)(), xr = null === (Wr = (0, Lr.j)("players").byId[or]) || void 0 === Wr ? void 0 : Wr.name, Vr = xr ? mr("mapPick:addedBy", {
-        player: (0, Gr.e)(xr, cr.gameBridge.latest("hiddenPlayerNames"))
-      }) : mr("mapPick:addedTag");
-      return (0, er.jsxs)("span", {
+        t: bf
+      } = (0, Of.B)(), ef = null === (tf = (0, Tf.i)("players").byId[If]) || void 0 === tf ? void 0 : tf.name, Lf = ef ? bf("mapPick:addedBy", {
+        player: (0, yf.f)(ef, Rf.gameBridge.latest("hiddenPlayerNames"))
+      }) : bf("mapPick:addedTag");
+      return (0, hf.jsxs)("span", {
         className: "MapVoteCardAdded",
-        children: [(0, er.jsx)(Rr.e, {
+        children: [(0, hf.jsx)(af.b, {
           name: "plus"
-        }), (0, er.jsx)("span", {
+        }), (0, hf.jsx)("span", {
           className: "MapVoteCardAddedText",
-          children: Vr
+          children: Lf
         })]
       })
     }
-    var ir = or(4074),
-      Pr = or(2460),
-      jr = or(5728),
-      rW = or(1259),
-      WW = or(25);
-    const oW = 4,
-      mW = 1e3,
-      xW = [".LobbyStatus"],
-      VW = [...xW, ".ChatIconWrapper", ".ChatInputWrapper"],
-      ZW = [...VW, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      dW = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      RW = [...dW, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const gW = "mapVoteStrip",
-      XW = 8;
+    var Hf = If(4089),
+      ft = If(2550),
+      tt = If(5711),
+      It = If(1297),
+      bt = If(28);
+    const et = 4,
+      Lt = 1e3,
+      nt = [".LobbyStatus"],
+      Et = [...nt, ".ChatIconWrapper", ".ChatInputWrapper"],
+      dt = [...Et, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      ct = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      st = [...ct, ".HotBarContainer.Touch .TouchInventoryKey"];
+    const Dt = "mapVoteStrip",
+      zt = 8;
 
-    function nW() {
-      const rr = (0, Dr.p)();
-      return 1 === rr.length && rr[0] === gW && ((0, Dr.t)(gW), !0)
+    function ut() {
+      const ff = (0, Uf.n)();
+      return 1 === ff.length && ff[0] === Dt && ((0, Uf.o)(Dt), !0)
     }
 
-    function SW(rr) {
-      var Wr, or, xr, Sr, Er;
+    function Xt(ff) {
+      var tf, If, ef, zf, uf;
       let {
-        maps: Dr,
-        myVoteWeight: Lr,
-        votes: Cr,
-        imageDir: Ar,
-        mutationLabel: fr,
-        className: wr,
-        mapAdd: kr
-      } = rr;
+        maps: Uf,
+        myVoteWeight: Tf,
+        votes: Bf,
+        imageDir: Qf,
+        mutationLabel: Yf,
+        className: Af,
+        mapAdd: Vf
+      } = ff;
       const {
-        t: hr
-      } = (0, lr.v)(), cr = Lr > 1, Gr = (0, Xr.d)(), tr = !cr && Gr, [Ir, Hr] = (0, mr.useState)(null), ur = (0, zr.i)(Fr.d, Cr.getView()), {
-        isTouchScreen: sr,
-        openInGameMenuName: yr,
-        openEverythingMenuName: XW,
-        loadingOverlayVisible: SW
-      } = (0, Kr.s)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), BW = function(rr, Wr) {
-        const [or, xr] = (0, mr.useState)(null);
-        return (0, mr.useLayoutEffect)((() => {
-          if (!rr) return;
-          const or = () => {
-            const or = rr.getBoundingClientRect(),
-              mr = rr => [...document.querySelectorAll(rr.join(","))].flatMap((rr => {
-                const Wr = rr.getBoundingClientRect(),
-                  mr = (Wr.left + Wr.right) / 2,
-                  xr = (0, Pr.e)(rr) && !rr.closest(".HudPreviewStage");
-                return Wr.width > 0 && Wr.height > 0 && mr > or.left && mr < or.right && xr ? [Wr] : []
+        t: jf
+      } = (0, Of.B)(), Rf = Tf > 1, yf = (0, sf.e)(), mf = !Rf && yf, [vf, Mf] = (0, bf.useState)(null), Wf = (0, wf.f)(Kf.b, Bf.getView()), {
+        isTouchScreen: pf,
+        openInGameMenuName: Ff,
+        openEverythingMenuName: zt,
+        loadingOverlayVisible: Xt
+      } = (0, rf.m)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), Ct = function(ff, tf) {
+        const [If, ef] = (0, bf.useState)(null);
+        return (0, bf.useLayoutEffect)((() => {
+          if (!ff) return;
+          const If = () => {
+            const If = ff.getBoundingClientRect(),
+              bf = ff => [...document.querySelectorAll(ff.join(","))].flatMap((ff => {
+                const tf = ff.getBoundingClientRect(),
+                  bf = (tf.left + tf.right) / 2,
+                  ef = (0, ft.e)(ff) && !ff.closest(".HudPreviewStage");
+                return tf.width > 0 && tf.height > 0 && bf > If.left && bf < If.right && ef ? [tf] : []
               })),
-              Vr = Wr && matchMedia("(orientation: portrait)").matches,
-              Zr = Wr && ((0, rW.g)(window.innerWidth, window.innerHeight) || matchMedia(rW.d).matches);
-            let dr = Vr ? VW : xW;
-            Zr && (dr = ZW);
-            let Rr = 0;
-            for (const rr of mr(dr)) Rr = Math.max(Rr, rr.bottom);
-            let gr = Vr && !Zr ? window.innerHeight / 2 : window.innerHeight;
-            for (const rr of mr(Zr ? dW : RW)) gr = Math.min(gr, rr.top);
-            const Xr = {
-              top: Rr + oW,
-              bottom: Math.max(Rr + oW, gr - oW)
+              Lf = tf && matchMedia("(orientation: portrait)").matches,
+              nf = tf && ((0, It.l)(window.innerWidth, window.innerHeight) || matchMedia(It.h).matches);
+            let Ef = Lf ? Et : nt;
+            nf && (Ef = dt);
+            let af = 0;
+            for (const ff of bf(Ef)) af = Math.max(af, ff.bottom);
+            let df = Lf && !nf ? window.innerHeight / 2 : window.innerHeight;
+            for (const ff of bf(nf ? ct : st)) df = Math.min(df, ff.top);
+            const sf = {
+              top: af + et,
+              bottom: Math.max(af + et, df - et)
             };
-            xr((rr => (null === rr || void 0 === rr ? void 0 : rr.top) === Xr.top && rr.bottom === Xr.bottom ? rr : Xr))
+            ef((ff => (null === ff || void 0 === ff ? void 0 : ff.top) === sf.top && ff.bottom === sf.bottom ? ff : sf))
           };
-          let mr = 0;
-          const Vr = () => {
-            cancelAnimationFrame(mr), mr = requestAnimationFrame(or)
+          let bf = 0;
+          const Lf = () => {
+            cancelAnimationFrame(bf), bf = requestAnimationFrame(If)
           };
-          or();
-          const Zr = setInterval(or, mW);
-          window.addEventListener("resize", Vr);
-          const dr = [(0, WW.m)(ir.c, Vr), (0, WW.m)(jr.d, Vr)];
+          If();
+          const nf = setInterval(If, Lt);
+          window.addEventListener("resize", Lf);
+          const Ef = [(0, bt.g)(Hf.i, Lf), (0, bt.g)(tt.e, Lf)];
           return () => {
-            clearInterval(Zr), cancelAnimationFrame(mr), window.removeEventListener("resize", Vr);
-            for (const rr of dr) rr()
+            clearInterval(nf), cancelAnimationFrame(bf), window.removeEventListener("resize", Lf);
+            for (const ff of Ef) ff()
           }
-        }), [rr, Wr]), or
-      }(Ir, sr), NW = function() {
-        const rr = !1,
-          [Wr, or] = (0, mr.useState)(!0 === Mr);
-        return (0, mr.useEffect)((() => {
-          let rr = !0;
-          return (0, br.i)(ar.r, {
-            maxAgeMs: vr
-          }).catch((() => null)).then((Wr => {
-            Mr = null !== Wr && void 0 !== Wr ? Wr : Mr, rr && or(!0 === Mr)
+        }), [ff, tf]), If
+      }(vf, pf), wt = function() {
+        const ff = !1,
+          [tf, If] = (0, bf.useState)(!0 === Gf);
+        return (0, bf.useEffect)((() => {
+          let ff = !0;
+          return (0, Pf.j)(lf.t, {
+            maxAgeMs: Nf
+          }).catch((() => null)).then((tf => {
+            Gf = null !== tf && void 0 !== tf ? tf : Gf, ff && If(!0 === Gf)
           })), () => {
-            rr = !1
+            ff = !1
           }
-        }), [rr]), Wr
-      }(), UW = qr(kr, Cr, Ar, NW), zW = Jr(), DW = NW && null !== zW && (null !== UW.maps || UW.adding), pW = null !== yr || null !== XW;
-      ! function(rr) {
-        const Wr = (0, mr.useRef)(!1);
-        (0, mr.useEffect)((() => {
-          rr && !Wr.current && (Wr.current = !0, (0, Or.g)({
+        }), [ff]), tf
+      }(), Ut = xf(Vf, Bf, Qf, wt), Jt = Zf(), rt = wt && null !== Jt && (null !== Ut.maps || Ut.adding), Tt = null !== Ff || null !== zt;
+      ! function(ff) {
+        const tf = (0, bf.useRef)(!1);
+        (0, bf.useEffect)((() => {
+          ff && !tf.current && (tf.current = !0, (0, Sf.f)({
             id: "map_vote.add_map_shown"
           }))
-        }), [rr])
-      }(DW && !UW.adding && !ur.hidden && !SW && !pW);
-      const KW = (0, Ur.d)(),
-        LW = !sr && !ur.hidden && !pW && !KW;
-      (0, Nr.b)(!0, LW, gW, !0);
-      const lW = LW && !SW;
-      (0, mr.useEffect)((() => {
-        if (!lW) return;
-        const rr = rr => {
-          var Wr;
-          rr.isTrusted && "mouse" === rr.pointerType && rr.target === (null === (Wr = (0, pr.Y)().gameRender()) || void 0 === Wr ? void 0 : Wr.canvas) && nW() && Cr.setHidden(!0)
+        }), [ff])
+      }(rt && !Ut.adding && !Wf.hidden && !Xt && !Tt);
+      const Ot = (0, Cf.e)(),
+        kt = !pf && !Wf.hidden && !Tt && !Ot;
+      (0, of.d)(!0, kt, Dt, !0);
+      const Kt = kt && !Xt;
+      (0, bf.useEffect)((() => {
+        if (!Kt) return;
+        const ff = ff => {
+          var tf;
+          ff.isTrusted && "mouse" === ff.pointerType && ff.target === (null === (tf = (0, Jf.R)().gameRender()) || void 0 === tf ? void 0 : tf.canvas) && ut() && Bf.setHidden(!0)
         };
-        return window.addEventListener("pointerdown", rr, {
+        return window.addEventListener("pointerdown", ff, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", rr, {
+          window.removeEventListener("pointerdown", ff, {
             capture: !0
           })
         }
-      }), [lW, Cr]);
-      const QW = tr && !SW;
-      (0, mr.useEffect)((() => {
-        QW && (0, nr.e)()
-      }), [QW]);
-      const FW = null !== (Wr = null !== (or = ur.pending) && void 0 !== or ? or : null === (xr = Dr.find((rr => rr[6]))) || void 0 === xr ? void 0 : xr[0]) && void 0 !== Wr ? Wr : null,
-        aW = null !== (Sr = null === (Er = Dr.find((rr => rr[0] === FW))) || void 0 === Er ? void 0 : Er[1]) && void 0 !== Sr ? Sr : null;
-      return SW ? null : ur.hidden ? (0, er.jsx)(dr.d, {
-        children: (0, er.jsxs)("button", {
+      }), [Kt, Bf]);
+      const lt = mf && !Xt;
+      (0, bf.useEffect)((() => {
+        lt && (0, Df.f)()
+      }), [lt]);
+      const Bt = null !== (tf = null !== (If = Wf.pending) && void 0 !== If ? If : null === (ef = Uf.find((ff => ff[6]))) || void 0 === ef ? void 0 : ef[0]) && void 0 !== tf ? tf : null,
+        Qt = null !== (zf = null === (uf = Uf.find((ff => ff[0] === Bt))) || void 0 === uf ? void 0 : uf[1]) && void 0 !== zf ? zf : null;
+      return Xt ? null : Wf.hidden ? (0, hf.jsx)(Ef.i, {
+        children: (0, hf.jsxs)("button", {
           type: "button",
           className: "MapVoteChip",
           "data-over-keys": "",
-          ...(0, Qr.f)((() => {
-            Cr.setHidden(!1)
+          ...(0, kf.d)((() => {
+            Bf.setHidden(!1)
           }), "pointerup"),
-          children: [(0, er.jsx)("span", {
+          children: [(0, hf.jsx)("span", {
             className: "MapVoteChipLabel",
-            children: hr("clientGameLobby:mapVote")
-          }), (0, er.jsx)("span", {
+            children: jf("clientGameLobby:mapVote")
+          }), (0, hf.jsx)("span", {
             className: "MapVoteChipVote",
-            children: null !== aW && void 0 !== aW ? aW : hr("clientGameLobby:notVoted")
-          }), !sr && (0, er.jsxs)("span", {
+            children: null !== Qt && void 0 !== Qt ? Qt : jf("clientGameLobby:notVoted")
+          }), !pf && (0, hf.jsxs)("span", {
             className: "MapVoteChipShop",
-            children: [hr("clientGameLobby:voteInShop"), (0, er.jsx)(Br.e, {
+            children: [jf("clientGameLobby:voteInShop"), (0, hf.jsx)(Xf.b, {
               noaAction: "OpenShop",
               padHidesKey: !0
             })]
-          }), (0, er.jsx)(Rr.e, {
+          }), (0, hf.jsx)(af.b, {
             name: "angle-up"
           })]
         })
-      }) : (0, er.jsx)("div", {
-        className: Vr()("MapVoteOverlay", {
-          Touch: sr
+      }) : (0, hf.jsx)("div", {
+        className: Lf()("MapVoteOverlay", {
+          Touch: pf
         }),
-        style: null === BW ? void 0 : {
-          top: BW.top,
-          height: BW.bottom - BW.top
+        style: null === Ct ? void 0 : {
+          top: Ct.top,
+          height: Ct.bottom - Ct.top
         },
-        children: (0, er.jsxs)("div", {
-          ref: Hr,
-          className: Vr()("MapVoteStrip", wr, {
-            Touch: sr
+        children: (0, hf.jsxs)("div", {
+          ref: Mf,
+          className: Lf()("MapVoteStrip", Af, {
+            Touch: pf
           }),
-          children: [(0, er.jsxs)("div", {
+          children: [(0, hf.jsxs)("div", {
             className: "MapVoteHeader",
-            children: [(0, er.jsx)("span", {
+            children: [(0, hf.jsx)("span", {
               className: "MapVoteTitle",
-              children: hr("clientGameLobby:voteTitle")
-            }), (0, er.jsx)("span", {
+              children: jf("clientGameLobby:voteTitle")
+            }), (0, hf.jsx)("span", {
               className: "MapVoteHint",
-              children: hr("clientGameLobby:voteHint")
-            }), tr && (0, er.jsx)(gr.d, {
-              title: hr("hyperMapVote:popupTitle"),
+              children: jf("clientGameLobby:voteHint")
+            }), mf && (0, hf.jsx)(df.e, {
+              title: jf("hyperMapVote:popupTitle"),
               compact: !0,
               analyticsClick: {
                 id: "map_vote.get_hyper",
@@ -1107,624 +1107,624 @@ export const modules = {
               },
               touchPressOn: "pointerup",
               onClick: () => {
-                (0, nr.c)()
+                (0, Df.c)()
               }
-            }), DW && (0, er.jsx)(Tr, {
-              adding: UW.adding,
-              price: zW,
+            }), rt && (0, hf.jsx)(qf, {
+              adding: Ut.adding,
+              price: Jt,
               onOpen: () => {
-                UW.adding || UW.pressAdd()
+                Ut.adding || Ut.pressAdd()
               }
-            }), (0, er.jsxs)("button", {
+            }), (0, hf.jsxs)("button", {
               type: "button",
               className: "MapVoteHide",
-              ...(0, Qr.f)((() => {
-                Cr.setHidden(!0)
+              ...(0, kf.d)((() => {
+                Bf.setHidden(!0)
               }), "pointerup"),
-              children: [hr("clientGameLobby:hide"), (0, er.jsx)(Rr.e, {
+              children: [jf("clientGameLobby:hide"), (0, hf.jsx)(af.b, {
                 name: "angle-down"
               })]
             })]
-          }), cr && (0, er.jsx)("div", {
+          }), Rf && (0, hf.jsx)("div", {
             className: "MapVoteHyperLine",
-            children: hr("hyperMapVote:yourVoteCounts")
-          }), UW.pickerOpen && null !== UW.maps && (0, er.jsx)(Yr, {
-            maps: UW.maps,
-            imageDir: Ar,
-            onPick: UW.buy,
-            onBack: UW.pressBack
-          }), (0, er.jsx)("div", {
+            children: jf("hyperMapVote:yourVoteCounts")
+          }), Ut.pickerOpen && null !== Ut.maps && (0, hf.jsx)(gf, {
+            maps: Ut.maps,
+            imageDir: Qf,
+            onPick: Ut.buy,
+            onBack: Ut.pressBack
+          }), (0, hf.jsx)("div", {
             className: "MapVoteCards",
-            hidden: UW.pickerOpen,
+            hidden: Ut.pickerOpen,
             style: {
-              "--map-cards": Dr.length
+              "--map-cards": Uf.length
             },
-            children: Dr.map(((rr, Wr) => (0, er.jsx)(EW, {
-              map: rr,
-              chance: (0, Zr.q)(Dr, Wr),
-              mine: FW === rr[0],
-              onVote: rr => {
-                Cr.vote(rr), nW()
+            children: Uf.map(((ff, tf) => (0, hf.jsx)(ot, {
+              map: ff,
+              chance: (0, nf.l)(Uf, tf),
+              mine: Bt === ff[0],
+              onVote: ff => {
+                Bf.vote(ff), ut()
               },
-              showHeads: !sr,
-              imageDir: Ar,
-              mutationLabel: fr(rr[3]),
-              addShown: NW
-            }, rr[0])))
+              showHeads: !pf,
+              imageDir: Qf,
+              mutationLabel: Yf(ff[3]),
+              addShown: wt
+            }, ff[0])))
           })]
         })
       })
     }
 
-    function EW(rr) {
+    function ot(ff) {
       let {
-        map: Wr,
-        chance: or,
-        mine: xr,
-        onVote: Zr,
-        showHeads: dr,
-        imageDir: gr,
-        mutationLabel: Xr,
-        addShown: nr
-      } = rr;
+        map: tf,
+        chance: If,
+        mine: ef,
+        onVote: nf,
+        showHeads: Ef,
+        imageDir: df,
+        mutationLabel: sf,
+        addShown: Df
+      } = ff;
       const {
-        t: Er
-      } = (0, lr.v)(), [Br, Nr, Ur, , zr, , , Dr, pr, Kr] = Wr, [Lr, Fr] = (0, mr.useState)(!1);
-      return (0, er.jsxs)("button", {
+        t: uf
+      } = (0, Of.B)(), [Xf, of, Cf, , wf, , , Uf, Jf, rf] = tf, [Tf, Kf] = (0, bf.useState)(!1);
+      return (0, hf.jsxs)("button", {
         type: "button",
-        className: Vr()("MapVoteCard", {
-          Mine: xr
+        className: Lf()("MapVoteCard", {
+          Mine: ef
         }),
-        "aria-pressed": xr,
-        ...(0, Qr.f)((() => {
-          xr || Zr(Br)
+        "aria-pressed": ef,
+        ...(0, kf.d)((() => {
+          ef || nf(Xf)
         }), "pointerup"),
-        children: [(0, er.jsxs)("div", {
+        children: [(0, hf.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== pr && (0, er.jsx)(Sr.e, {
+          children: [null !== Jf && (0, hf.jsx)(zf.e, {
             game: {
-              schematicId: pr
+              schematicId: Jf
             }
-          }), null === pr && !Lr && (0, er.jsx)("img", {
+          }), null === Jf && !Tf && (0, hf.jsx)("img", {
             alt: "",
-            src: `/textures/games/${gr}/${Ur}`,
+            src: `/textures/games/${df}/${Cf}`,
             onError: () => {
-              Fr(!0)
+              Kf(!0)
             }
-          }), zr && (0, er.jsx)("span", {
+          }), wf && (0, hf.jsx)("span", {
             className: "MapVoteCardNew",
-            children: Er("clientGameLobby:new")
-          }), Kr && nr && (0, er.jsx)(yr, {
-            addedBy: Kr
-          }), null !== Xr && (0, er.jsx)("span", {
+            children: uf("clientGameLobby:new")
+          }), rf && Df && (0, hf.jsx)(Ff, {
+            addedBy: rf
+          }), null !== sf && (0, hf.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: Xr
-          }), !xr && (0, er.jsx)("span", {
+            children: sf
+          }), !ef && (0, hf.jsx)("span", {
             className: "MapVoteCardVoteLabel",
-            children: Er("clientGameLobby:vote")
-          }), xr && (0, er.jsx)("span", {
+            children: uf("clientGameLobby:vote")
+          }), ef && (0, hf.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, er.jsx)(Rr.e, {
+            children: (0, hf.jsx)(af.b, {
               name: "check"
             })
           })]
-        }), (0, er.jsxs)("div", {
+        }), (0, hf.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, er.jsx)("span", {
+          children: [(0, hf.jsx)("span", {
             className: "MapVoteCardName",
-            children: Nr
-          }), (0, er.jsxs)("span", {
+            children: of
+          }), (0, hf.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [Dr.length, (0, er.jsx)(Rr.e, {
+            children: [Uf.length, (0, hf.jsx)(af.b, {
               name: "user"
             })]
           })]
-        }), (0, er.jsx)("div", {
+        }), (0, hf.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, er.jsx)("i", {
+          children: (0, hf.jsx)("i", {
             style: {
-              width: `${or}%`
+              width: `${If}%`
             }
           })
-        }), (0, er.jsxs)("div", {
+        }), (0, hf.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [dr && (0, er.jsx)(BW, {
-            voters: Dr
-          }), (0, er.jsx)("span", {
+          children: [Ef && (0, hf.jsx)(Ct, {
+            voters: Uf
+          }), (0, hf.jsx)("span", {
             className: "MapVoteCardChance",
-            children: Er("clientGameLobby:chance", {
-              percent: or
+            children: uf("clientGameLobby:chance", {
+              percent: If
             })
           })]
         })]
       })
     }
 
-    function BW(rr) {
+    function Ct(ff) {
       let {
-        voters: Wr
-      } = rr;
-      const or = (0, Lr.j)("players");
-      return (0, er.jsx)("span", {
+        voters: tf
+      } = ff;
+      const If = (0, Tf.i)("players");
+      return (0, hf.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: Wr.slice(0, XW).map((rr => {
-          var Wr;
-          const mr = null === (Wr = or.byId[rr]) || void 0 === Wr ? void 0 : Wr.cosmetics;
-          return mr && (0, er.jsx)(Er.e, {
-            cosmetics: mr
-          }, rr)
+        children: tf.slice(0, zt).map((ff => {
+          var tf;
+          const bf = null === (tf = If.byId[ff]) || void 0 === tf ? void 0 : tf.cosmetics;
+          return bf && (0, hf.jsx)(uf.b, {
+            cosmetics: bf
+          }, ff)
         }))
       })
     }
   },
-  63952: (rr, Wr, or) => {
-    or.d(Wr, {
-      f: () => Sr,
-      d: () => Br,
-      e: () => Er
+  64178: (ff, tf, If) => {
+    If.d(tf, {
+      i: () => zf,
+      d: () => Xf,
+      g: () => uf
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1644),
-      Zr = or(1733),
-      dr = or(6268),
-      Rr = or(7112),
-      gr = or(3976),
-      Xr = or(63960),
-      nr = or(1425);
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1686),
+      nf = If(1768),
+      Ef = If(6271),
+      af = If(7078),
+      df = If(3982),
+      sf = If(64183),
+      Df = If(1474);
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        titleId: Wr,
-        title: or,
-        meta: mr,
-        leading: Rr,
-        className: Xr,
-        children: Sr,
-        footer: Er
-      } = rr;
-      return (0, nr.jsx)(dr.c, {
-        close: gr.o,
+        titleId: tf,
+        title: If,
+        meta: bf,
+        leading: af,
+        className: sf,
+        children: zf,
+        footer: uf
+      } = ff;
+      return (0, Df.jsx)(Ef.e, {
+        close: df.r,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, nr.jsxs)("section", {
-          className: xr()("MatchBoard", Xr),
+        children: (0, Df.jsxs)("section", {
+          className: ef()("MatchBoard", sf),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": Wr,
-          children: [(0, nr.jsxs)("header", {
+          "aria-labelledby": tf,
+          children: [(0, Df.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [Rr, (0, nr.jsxs)("h2", {
-              id: Wr,
+            children: [af, (0, Df.jsxs)("h2", {
+              id: tf,
               className: "SmallTextBold",
-              children: [(0, nr.jsx)(Vr.e, {
+              children: [(0, Df.jsx)(Lf.b, {
                 name: "list"
-              }), or]
-            }), (0, nr.jsx)("div", {
+              }), If]
+            }), (0, Df.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: mr
-            }), (0, nr.jsx)(Zr.k, {
+              children: bf
+            }), (0, Df.jsx)(nf.o, {
               className: "MatchBoardClose",
-              onClick: gr.o
+              onClick: df.r
             })]
-          }), (0, nr.jsx)("div", {
+          }), (0, Df.jsx)("div", {
             className: "MatchBoardColumns",
-            children: Sr
-          }), Er && (0, nr.jsx)("footer", {
+            children: zf
+          }), uf && (0, Df.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: Er
+            children: uf
           })]
         })
       })
     }
 
-    function Er(rr) {
+    function uf(ff) {
       let {
-        columns: Wr,
-        teamStyle: or,
-        rows: mr,
-        getRowKey: Vr,
-        renderRow: Zr,
-        className: dr
-      } = rr;
-      return (0, nr.jsx)("div", {
-        className: xr()("MatchBoardColumn", dr),
-        style: or,
-        children: (0, nr.jsx)(Rr.e, {
-          className: xr()("MatchBoardTable", {
-            Team: void 0 !== or
+        columns: tf,
+        teamStyle: If,
+        rows: bf,
+        getRowKey: Lf,
+        renderRow: nf,
+        className: Ef
+      } = ff;
+      return (0, Df.jsx)("div", {
+        className: ef()("MatchBoardColumn", Ef),
+        style: If,
+        children: (0, Df.jsx)(af.d, {
+          className: ef()("MatchBoardTable", {
+            Team: void 0 !== If
           }),
-          columns: Wr,
-          rows: mr,
-          getRowKey: Vr,
-          renderRow: Zr
+          columns: tf,
+          rows: bf,
+          getRowKey: Lf,
+          renderRow: nf
         })
       })
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        playerId: Wr,
-        name: or,
-        mine: mr,
-        dead: Vr,
-        values: Zr,
-        lead: dr,
-        note: Rr,
-        style: gr
-      } = rr;
-      return (0, nr.jsxs)("tr", {
-        className: xr()({
-          Mine: mr,
-          Dead: Vr
+        playerId: tf,
+        name: If,
+        mine: bf,
+        dead: Lf,
+        values: nf,
+        lead: Ef,
+        note: af,
+        style: df
+      } = ff;
+      return (0, Df.jsxs)("tr", {
+        className: ef()({
+          Mine: bf,
+          Dead: Lf
         }),
-        style: gr,
-        children: [(0, nr.jsx)("td", {
-          children: (0, nr.jsxs)("span", {
+        style: df,
+        children: [(0, Df.jsx)("td", {
+          children: (0, Df.jsxs)("span", {
             className: "MatchBoardName",
-            children: [dr, (0, nr.jsx)(Xr.e, {
-              playerId: Wr
-            }), (0, nr.jsx)("span", {
+            children: [Ef, (0, Df.jsx)(sf.e, {
+              playerId: tf
+            }), (0, Df.jsx)("span", {
               className: "MatchBoardNameText",
-              children: or
-            }), Rr && (0, nr.jsx)("small", {
+              children: If
+            }), af && (0, Df.jsx)("small", {
               className: "MatchBoardNote",
-              children: Rr
+              children: af
             })]
           })
-        }), Zr.map(((rr, Wr) => (0, nr.jsx)("td", {
-          children: rr
-        }, Wr)))]
+        }), nf.map(((ff, tf) => (0, Df.jsx)("td", {
+          children: ff
+        }, tf)))]
       })
     }
   },
-  64042: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr
+  64259: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => df
     });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(1644),
-      Zr = or(1425);
-    const dr = 19,
-      Rr = 2 * Math.PI * dr;
+    var bf = If(1293),
+      ef = If.n(bf),
+      Lf = If(1686),
+      nf = If(1474);
+    const Ef = 19,
+      af = 2 * Math.PI * Ef;
 
-    function gr(rr) {
+    function df(ff) {
       let {
-        secondsLeft: Wr,
-        totalSeconds: or,
-        done: mr,
-        className: gr
-      } = rr;
-      const Xr = or > 0 ? Math.min(1, Wr / or) : 0;
-      return (0, Zr.jsxs)("div", {
-        className: xr()("MatchCountdownRing", gr),
-        children: [(0, Zr.jsxs)("svg", {
+        secondsLeft: tf,
+        totalSeconds: If,
+        done: bf,
+        className: df
+      } = ff;
+      const sf = If > 0 ? Math.min(1, tf / If) : 0;
+      return (0, nf.jsxs)("div", {
+        className: ef()("MatchCountdownRing", df),
+        children: [(0, nf.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, Zr.jsx)("circle", {
+          children: [(0, nf.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: dr
-          }), (0, Zr.jsx)("circle", {
+            r: Ef
+          }), (0, nf.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: dr,
-            strokeDasharray: Rr,
-            strokeDashoffset: Rr * (1 - (mr ? 0 : Xr))
+            r: Ef,
+            strokeDasharray: af,
+            strokeDashoffset: af * (1 - (bf ? 0 : sf))
           })]
-        }), (0, Zr.jsxs)("b", {
+        }), (0, nf.jsxs)("b", {
           className: "FullyFancyText",
-          children: [mr && (0, Zr.jsx)(Vr.e, {
+          children: [bf && (0, nf.jsx)(Lf.b, {
             name: "check"
-          }), !mr && Wr]
+          }), !bf && tf]
         })]
       })
     }
   },
-  64040: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => dr
+  64254: (ff, tf, If) => {
+    If.d(tf, {
+      c: () => Ef
     });
-    var mr = or(1644),
-      xr = or(64042),
-      Vr = or(63960),
-      Zr = or(1425);
+    var bf = If(1686),
+      ef = If(64259),
+      Lf = If(64183),
+      nf = If(1474);
 
-    function dr(rr) {
+    function Ef(ff) {
       let {
-        killerId: Wr,
-        eyebrow: or,
-        title: dr,
-        detail: Rr,
-        state: gr
-      } = rr;
-      return (0, Zr.jsxs)("div", {
+        killerId: tf,
+        eyebrow: If,
+        title: Ef,
+        detail: af,
+        state: df
+      } = ff;
+      return (0, nf.jsxs)("div", {
         className: "MatchDeathKiller",
-        children: [null !== Wr && (0, Zr.jsx)("div", {
+        children: [null !== tf && (0, nf.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, Zr.jsx)(Vr.e, {
-            playerId: Wr
+          children: (0, nf.jsx)(Lf.e, {
+            playerId: tf
           })
-        }), null === Wr && (0, Zr.jsx)("div", {
+        }), null === tf && (0, nf.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, Zr.jsx)(mr.e, {
+          children: (0, nf.jsx)(bf.b, {
             name: "skull"
           })
-        }), (0, Zr.jsxs)("div", {
+        }), (0, nf.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [or && (0, Zr.jsx)("div", {
+          children: [If && (0, nf.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: or
-          }), (0, Zr.jsx)("div", {
+            children: If
+          }), (0, nf.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: dr
-          }), Rr && (0, Zr.jsx)("div", {
+            children: Ef
+          }), af && (0, nf.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: Rr
+            children: af
           })]
-        }), (0, Zr.jsx)(xr.e, {
-          secondsLeft: gr.secondsLeft,
-          totalSeconds: gr.totalSeconds,
-          done: gr.alive || gr.secondsLeft <= 0
+        }), (0, nf.jsx)(ef.d, {
+          secondsLeft: df.secondsLeft,
+          totalSeconds: df.totalSeconds,
+          done: df.alive || df.secondsLeft <= 0
         })]
       })
     }
   },
-  63960: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => nr,
-      h: () => Nr,
-      j: () => Br,
-      k: () => Sr,
-      o: () => Er,
-      p: () => Xr
+  64183: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Df,
+      h: () => of,
+      k: () => Xf,
+      m: () => zf,
+      p: () => uf,
+      t: () => sf
     });
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(2376),
-      dr = or(3880),
-      Rr = or(1392),
-      gr = or(1425);
+    var bf = If(77),
+      ef = If(1293),
+      Lf = If.n(ef),
+      nf = If(2455),
+      Ef = If(3914),
+      af = If(1440),
+      df = If(1474);
 
-    function Xr() {
-      const rr = (0, Zr.j)("hiddenPlayerNames");
-      return (0, mr.useCallback)((Wr => "" === Wr ? "" : (0, Rr.e)(Wr, rr)), [rr])
+    function sf() {
+      const ff = (0, nf.i)("hiddenPlayerNames");
+      return (0, bf.useCallback)((tf => "" === tf ? "" : (0, af.f)(tf, ff)), [ff])
     }
 
-    function nr(rr) {
-      var Wr;
+    function Df(ff) {
+      var tf;
       let {
-        playerId: or
-      } = rr;
-      const mr = null === (Wr = (0, Zr.j)("players").byId[or]) || void 0 === Wr ? void 0 : Wr.cosmetics;
-      return (0, gr.jsx)(dr.e, {
-        cosmetics: null !== mr && void 0 !== mr ? mr : {}
+        playerId: If
+      } = ff;
+      const bf = null === (tf = (0, nf.i)("players").byId[If]) || void 0 === tf ? void 0 : tf.cosmetics;
+      return (0, df.jsx)(Ef.b, {
+        cosmetics: null !== bf && void 0 !== bf ? bf : {}
       })
     }
 
-    function Sr() {
-      return (0, Zr.h)("players", (rr => rr.localId))
+    function zf() {
+      return (0, nf.g)("players", (ff => ff.localId))
     }
 
-    function Er() {
-      return (0, Zr.h)("connectedGame", (rr => rr.replay))
+    function uf() {
+      return (0, nf.g)("connectedGame", (ff => ff.replay))
     }
 
-    function Br(rr) {
+    function Xf(ff) {
       let {
-        icon: Wr,
-        value: or,
-        label: mr,
-        gold: xr = !1
-      } = rr;
-      return (0, gr.jsxs)("div", {
+        icon: tf,
+        value: If,
+        label: bf,
+        gold: ef = !1
+      } = ff;
+      return (0, df.jsxs)("div", {
         className: "MatchStat",
-        children: [(0, gr.jsxs)("b", {
-          className: Vr()("FullyFancyText", {
-            Gold: xr
+        children: [(0, df.jsxs)("b", {
+          className: Lf()("FullyFancyText", {
+            Gold: ef
           }),
-          children: [Wr, or]
-        }), (0, gr.jsx)("span", {
+          children: [tf, If]
+        }), (0, df.jsx)("span", {
           className: "SmallTextBold",
-          children: mr
+          children: bf
         })]
       })
     }
 
-    function Nr(rr) {
+    function of(ff) {
       let {
-        children: Wr
-      } = rr;
-      return (0, gr.jsx)("div", {
+        children: tf
+      } = ff;
+      return (0, df.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: Wr
+        children: tf
       })
     }
   },
-  64033: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr
+  64248: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf
     });
-    var mr = or(68),
-      xr = or(3976);
+    var bf = If(77),
+      ef = If(3982);
 
-    function Vr(rr) {
-      (0, mr.useEffect)((() => {
-        if (!rr) return;
-        const Wr = (0, xr.I)(xr.C);
+    function Lf(ff) {
+      (0, bf.useEffect)((() => {
+        if (!ff) return;
+        const tf = (0, ef.L)(ef.F);
         return () => {
-          Wr(), (0, xr.l)()
+          tf(), (0, ef.o)()
         }
-      }), [rr])
+      }), [ff])
     }
   },
-  64027: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr,
-      g: () => Zr
+  64239: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      g: () => nf
     });
-    var mr = or(68);
-    const xr = 3e3;
+    var bf = If(77);
+    const ef = 3e3;
 
-    function Vr(rr, Wr) {
-      return rr >= Wr - xr
+    function Lf(ff, tf) {
+      return ff >= tf - ef
     }
 
-    function Zr(rr, Wr) {
-      var or;
-      const xr = (0, mr.useRef)(performance.now()),
-        Zr = (0, mr.useRef)(Wr);
-      !Wr && Zr.current && (xr.current = performance.now()), Zr.current = Wr;
-      const dr = (0, mr.useRef)(null);
-      return rr && Vr(rr.at, xr.current) && (dr.current = {
-        diedAt: xr.current,
-        wire: rr.wire
-      }), (null === (or = dr.current) || void 0 === or ? void 0 : or.diedAt) === xr.current ? dr.current.wire : null
+    function nf(ff, tf) {
+      var If;
+      const ef = (0, bf.useRef)(performance.now()),
+        nf = (0, bf.useRef)(tf);
+      !tf && nf.current && (ef.current = performance.now()), nf.current = tf;
+      const Ef = (0, bf.useRef)(null);
+      return ff && Lf(ff.at, ef.current) && (Ef.current = {
+        diedAt: ef.current,
+        wire: ff.wire
+      }), (null === (If = Ef.current) || void 0 === If ? void 0 : If.diedAt) === ef.current ? Ef.current.wire : null
     }
   },
-  64002: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr
+  64214: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf
     });
-    var mr = or(64007);
-    const xr = {
+    var bf = If(64222);
+    const ef = {
       offsetVar: "--clientGameKillfeedOffset",
       gapRem: .3,
       find: () => document.querySelector(".InGameUi .Killfeed")
     };
 
-    function Vr(rr, Wr) {
-      (0, mr.b)(null === Wr ? null : rr, Wr, xr)
+    function Lf(ff, tf) {
+      (0, bf.d)(null === tf ? null : ff, tf, ef)
     }
   },
-  64007: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr
+  64222: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Ef
     });
-    var mr = or(68),
-      xr = or(37595),
-      Vr = or(25),
-      Zr = or(2083);
+    var bf = If(77),
+      ef = If(37571),
+      Lf = If(28),
+      nf = If(2142);
 
-    function dr(rr, Wr, or, dr) {
-      const Rr = (0, mr.useRef)(dr);
-      Rr.current = dr, (0, mr.useLayoutEffect)((() => {
-        if (!rr) return;
+    function Ef(ff, tf, If, Ef) {
+      const af = (0, bf.useRef)(Ef);
+      af.current = Ef, (0, bf.useLayoutEffect)((() => {
+        if (!ff) return;
         const {
-          offsetVar: Wr,
-          gapRem: mr,
-          find: dr,
-          watch: gr
-        } = or, Xr = rr => {
-          const or = null === rr ? "" : `${rr}px`;
-          document.body.style.getPropertyValue(Wr) !== or && (document.body.style.setProperty(Wr, or), Vr.l.Un(xr.h))
-        }, nr = new ResizeObserver((() => {
-          Er()
+          offsetVar: tf,
+          gapRem: bf,
+          find: Ef,
+          watch: df
+        } = If, sf = ff => {
+          const If = null === ff ? "" : `${ff}px`;
+          document.body.style.getPropertyValue(tf) !== If && (document.body.style.setProperty(tf, If), Lf.f.Os(ef.g))
+        }, Df = new ResizeObserver((() => {
+          uf()
         }));
-        nr.observe(rr);
-        let Sr = [];
-        const Er = () => {
-          var Wr;
+        Df.observe(ff);
+        let zf = [];
+        const uf = () => {
+          var tf;
           (() => {
-            const rr = [xr.k, ...void 0 === gr ? [] : [gr]].map((rr => document.querySelector(rr))).filter((rr => null !== rr));
-            Sr = (0, xr.x)(nr, Sr, rr)
+            const ff = [ef.k, ...void 0 === df ? [] : [df]].map((ff => document.querySelector(ff))).filter((ff => null !== ff));
+            zf = (0, ef.s)(Df, zf, ff)
           })();
-          const or = rr.getBoundingClientRect(),
-            Vr = dr(or);
-          if (null === (Wr = Rr.current) || void 0 === Wr || Wr.call(Rr, Vr ? {
-              part: Vr,
-              rect: or
-            } : null), !Vr) return void Xr(null);
-          const Er = mr * (0, Zr.getRemInPx)(),
-            Br = Vr.getBoundingClientRect().top - parseFloat(getComputedStyle(Vr).marginTop);
-          Xr(Math.max(Math.ceil(Er), Math.ceil(or.bottom + xr.p - Br)))
+          const If = ff.getBoundingClientRect(),
+            Lf = Ef(If);
+          if (null === (tf = af.current) || void 0 === tf || tf.call(af, Lf ? {
+              part: Lf,
+              rect: If
+            } : null), !Lf) return void sf(null);
+          const uf = bf * (0, nf.getRemInPx)(),
+            Xf = Lf.getBoundingClientRect().top - parseFloat(getComputedStyle(Lf).marginTop);
+          sf(Math.max(Math.ceil(uf), Math.ceil(If.bottom + ef.m - Xf)))
         };
-        Er(), window.addEventListener("resize", Er);
-        const Br = setInterval(Er, xr.e);
+        uf(), window.addEventListener("resize", uf);
+        const Xf = setInterval(uf, ef.e);
         return () => {
-          var rr;
-          clearInterval(Br), nr.disconnect(), window.removeEventListener("resize", Er), Xr(null), null === (rr = Rr.current) || void 0 === rr || rr.call(Rr, null)
+          var ff;
+          clearInterval(Xf), Df.disconnect(), window.removeEventListener("resize", uf), sf(null), null === (ff = af.current) || void 0 === ff || ff.call(af, null)
         }
-      }), [rr, Wr, or])
+      }), [ff, tf, If])
     }
   },
-  64018: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => xr
+  64232: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => ef
     });
-    var mr = or(68);
+    var bf = If(77);
 
-    function xr(rr) {
-      const [Wr, or] = (0, mr.useReducer)((rr => rr + 1), 0);
-      (0, mr.useEffect)((() => {
-        const Wr = rr - performance.now();
-        if (0 === rr || Wr <= 0) return;
-        const mr = window.setTimeout(or, Math.ceil(Wr));
+    function ef(ff) {
+      const [tf, If] = (0, bf.useReducer)((ff => ff + 1), 0);
+      (0, bf.useEffect)((() => {
+        const tf = ff - performance.now();
+        if (0 === ff || tf <= 0) return;
+        const bf = window.setTimeout(If, Math.ceil(tf));
         return () => {
-          window.clearTimeout(mr)
+          window.clearTimeout(bf)
         }
-      }), [rr, Wr])
+      }), [ff, tf])
     }
   },
-  40055: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => xr,
-      h: () => Vr
+  40070: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      g: () => Lf
     });
-    var mr = or(68);
-    class xr {
+    var bf = If(77);
+    class ef {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(rr) {
-        if (rr !== this.value) {
-          this.value = rr;
-          for (const rr of this.listeners) rr()
+      set(ff) {
+        if (ff !== this.value) {
+          this.value = ff;
+          for (const ff of this.listeners) ff()
         }
       }
-      claim(rr) {
-        return this.set(rr), () => {
-          this.value === rr && this.set(null)
+      claim(ff) {
+        return this.set(ff), () => {
+          this.value === ff && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(rr) {
-        return this.listeners.add(rr), () => {
-          this.listeners.delete(rr)
+      subscribe(ff) {
+        return this.listeners.add(ff), () => {
+          this.listeners.delete(ff)
         }
       }
     }
 
-    function Vr(rr) {
-      const [Wr, or] = (0, mr.useState)((() => rr.get()));
-      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
-        or(rr.get())
-      })))), [rr]), Wr
+    function Lf(ff) {
+      const [tf, If] = (0, bf.useState)((() => ff.get()));
+      return (0, bf.useEffect)((() => (If(ff.get()), ff.subscribe((() => {
+        If(ff.get())
+      })))), [ff]), tf
     }
   },
-  63943: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      g: () => Vr,
-      k: () => Zr,
-      o: () => mr,
-      q: () => xr
+  64173: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      f: () => Lf,
+      h: () => nf,
+      i: () => bf,
+      l: () => ef
     });
-    const mr = "lobbyMapVote";
+    const bf = "lobbyMapVote";
 
-    function xr(rr, Wr) {
-      const or = rr.reduce(((rr, Wr) => rr + Wr[5]), 0);
-      return 0 === or ? 0 === rr.length ? 0 : Math.round(100 / rr.length) : Math.round(rr[Wr][5] / or * 100)
+    function ef(ff, tf) {
+      const If = ff.reduce(((ff, tf) => ff + tf[5]), 0);
+      return 0 === If ? 0 === ff.length ? 0 : Math.round(100 / ff.length) : Math.round(ff[tf][5] / If * 100)
     }
-    const Vr = "lobbyMapAdd",
-      Zr = "lobbyMapAddShown",
-      dr = "addMapToVote"
+    const Lf = "lobbyMapAdd",
+      nf = "lobbyMapAddShown",
+      Ef = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

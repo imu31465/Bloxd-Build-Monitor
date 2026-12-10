@@ -1,276 +1,276 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  42058: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      g: () => Zr
+  42026: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      h: () => nf
     });
-    var mr = or(25);
-    let xr = !1;
+    var bf = If(28);
+    let ef = !1;
 
-    function Vr() {
-      return xr
+    function Lf() {
+      return ef
     }
 
-    function Zr(rr) {
-      xr !== rr && (xr = rr, mr.l.Un("replayViewer|videoExportChanged"))
+    function nf(ff) {
+      ef !== ff && (ef = ff, bf.f.Os("replayViewer|videoExportChanged"))
     }
   },
-  37577: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      f: () => Vr,
-      i: () => xr
+  37548: (ff, tf, If) => {
+    If.d(tf, {
+      e: () => Ef,
+      i: () => Lf,
+      m: () => ef
     });
-    let mr = "/";
+    let bf = "/";
 
-    function xr(rr) {
-      mr = rr
+    function ef(ff) {
+      bf = ff
     }
 
-    function Vr() {
-      return mr
+    function Lf() {
+      return bf
     }
-    let Zr = !1;
-    async function dr(rr, Wr) {
-      if (!Zr) {
-        Zr = !0;
+    let nf = !1;
+    async function Ef(ff, tf) {
+      if (!nf) {
+        nf = !0;
         try {
           const [{
-            reloadBloxd: mr
+            reloadBloxd: bf
           }, {
-            NotificationProvider: xr
-          }] = await Promise.all([Promise.resolve().then((() => or(2083))), Promise.resolve().then((() => or(1604)))]);
-          if (!rr || !0 === await xr.showPromptPopup({
+            NotificationProvider: ef
+          }] = await Promise.all([Promise.resolve().then((() => If(2142))), Promise.resolve().then((() => If(1641)))]);
+          if (!ff || !0 === await ef.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void mr(Wr)
-        } catch (mr) {
-          console.error("Leaving the replay failed", mr)
+            }).getResult()) return void bf(tf)
+        } catch (bf) {
+          console.error("Leaving the replay failed", bf)
         }
-        Zr = !1
+        nf = !1
       }
     }
   },
-  40251: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      h: () => Xr,
-      j: () => Er,
-      l: () => nr
+  40265: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => zf,
+      c: () => sf,
+      d: () => uf,
+      h: () => Df
     });
-    var mr = or(423),
-      xr = or(1076),
-      Vr = or(1139),
-      Zr = or(37);
-    const dr = {
+    var bf = If(452),
+      ef = If(1119),
+      Lf = If(1200),
+      nf = If(36);
+    const Ef = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Rr = "playSessionGameNameWithVariation",
-      gr = "wasMatchmakePlayer";
+      af = "playSessionGameNameWithVariation",
+      df = "wasMatchmakePlayer";
 
-    function Xr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
-      (0, Vr.h)(rr, dr)
+    function sf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m;
+      (0, Lf.g)(ff, Ef)
     }
 
-    function nr() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).setItem(gr, !0)
+    function Df() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).setItem(df, !0)
     }
 
-    function Sr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
-      return (0, Vr.b)(rr, dr)
+    function zf() {
+      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m;
+      return (0, Lf.e)(ff, Ef)
     }
 
-    function Er(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr.j;
-      const or = (0, Vr.b)(Wr, dr),
-        Xr = function(rr) {
-          const Wr = rr.getItem(Rr);
-          return "string" !== typeof Wr ? null : Wr
-        }(Wr),
-        nr = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).getItem(gr)
-        }(Wr);
-      let Sr;
-      return Sr = null !== or && null !== Xr && (0, Vr.e)(Wr, dr) && function(rr, Wr, or) {
-          const xr = (0, mr.Zb)(rr),
-            Vr = (0, mr.Zb)(Wr),
-            Zr = (0, mr.Ub)(rr),
-            dr = (0, mr.Ub)(Wr);
-          return !(xr !== Vr || !or) || xr === Vr && Zr === dr
-        }(Xr, rr, nr) ? or : (0, xr.h)(), (0, Vr.l)(Wr, dr, Sr), Wr.setItem(Rr, rr),
+    function uf(ff) {
+      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nf.m;
+      const If = (0, Lf.e)(tf, Ef),
+        sf = function(ff) {
+          const tf = ff.getItem(af);
+          return "string" !== typeof tf ? null : tf
+        }(tf),
+        Df = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).getItem(df)
+        }(tf);
+      let zf;
+      return zf = null !== If && null !== sf && (0, Lf.f)(tf, Ef) && function(ff, tf, If) {
+          const ef = (0, bf.Tb)(ff),
+            Lf = (0, bf.Tb)(tf),
+            nf = (0, bf.Pb)(ff),
+            Ef = (0, bf.Pb)(tf);
+          return !(ef !== Lf || !If) || ef === Lf && nf === Ef
+        }(sf, ff, Df) ? If : (0, ef.h)(), (0, Lf.k)(tf, Ef, zf), tf.setItem(af, ff),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).removeItem(gr)
-        }(Wr), Sr
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).removeItem(df)
+        }(tf), zf
     }
   },
-  42118: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Xr,
-      c: () => Zr,
-      f: () => Rr,
-      i: () => Vr,
-      j: () => dr,
-      m: () => gr
+  42091: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => sf,
+      h: () => nf,
+      l: () => af,
+      n: () => Lf,
+      r: () => Ef,
+      v: () => df
     });
-    let mr = null,
-      xr = null;
+    let bf = null,
+      ef = null;
 
-    function Vr(rr, Wr) {
-      return mr = rr, xr = null, dr(Wr), () => {
-        mr === rr && (mr = null, xr = null)
+    function Lf(ff, tf) {
+      return bf = ff, ef = null, Ef(tf), () => {
+        bf === ff && (bf = null, ef = null)
       }
     }
 
-    function Zr() {
-      return null === xr ? null : {
-        ...xr
+    function nf() {
+      return null === ef ? null : {
+        ...ef
       }
     }
 
-    function dr(rr) {
-      var Wr;
-      null !== (Wr = mr) && void 0 !== Wr && Wr(rr) && (xr = {
-        ...rr
+    function Ef(ff) {
+      var tf;
+      null !== (tf = bf) && void 0 !== tf && tf(ff) && (ef = {
+        ...ff
       })
     }
 
-    function Rr() {
-      return "undefined" === typeof location ? null : function(rr) {
-        const Wr = new URLSearchParams(rr).get("renderDistanceMax");
-        if (null === Wr || !/^\d{1,2}$/.test(Wr)) return null;
-        const or = Number(Wr);
-        return or >= 1 && or <= 64 ? or : null
+    function af() {
+      return "undefined" === typeof location ? null : function(ff) {
+        const tf = new URLSearchParams(ff).get("renderDistanceMax");
+        if (null === tf || !/^\d{1,2}$/.test(tf)) return null;
+        const If = Number(tf);
+        return If >= 1 && If <= 64 ? If : null
       }(location.search)
     }
 
-    function gr(rr, Wr) {
-      return null === Wr ? rr : {
-        horizontal: Math.min(rr.horizontal, Wr),
-        vertical: rr.vertical
+    function df(ff, tf) {
+      return null === tf ? ff : {
+        horizontal: Math.min(ff.horizontal, tf),
+        vertical: ff.vertical
       }
     }
 
-    function Xr(rr, Wr) {
-      return null === Wr ? rr : gr(null !== rr && void 0 !== rr ? rr : {
+    function sf(ff, tf) {
+      return null === tf ? ff : df(null !== ff && void 0 !== ff ? ff : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Wr)
+      }, tf)
     }
   },
-  7008: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      f: () => Vr,
-      j: () => dr
+  6968: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => af,
+      c: () => Lf,
+      e: () => Ef
     });
-    var mr = or(3903),
-      xr = or(7016);
+    var bf = If(3924),
+      ef = If(6972);
 
-    function Vr(rr) {
+    function Lf(ff) {
       let {
-        action: Wr,
-        flags: or
-      } = rr;
-      return "mid-fire" === Wr && 0 !== (or & mr.b.AltLeftClick)
+        action: tf,
+        flags: If
+      } = ff;
+      return "mid-fire" === tf && 0 !== (If & bf.d.AltLeftClick)
     }
-    const Zr = new Set;
+    const nf = new Set;
 
-    function dr(rr) {
-      return Zr.add(rr), () => {
-        Zr.delete(rr)
+    function Ef(ff) {
+      return nf.add(ff), () => {
+        nf.delete(ff)
       }
     }
 
-    function Rr(rr) {
-      const Wr = xr.d[255 & rr];
-      if (void 0 === Wr) return;
-      const or = rr >>> 8 & 255,
-        Vr = {
-          action: Wr,
-          down: 0 !== (or & mr.b.Down),
-          flags: or,
-          press: rr >>> 16
+    function af(ff) {
+      const tf = ef.b[255 & ff];
+      if (void 0 === tf) return;
+      const If = ff >>> 8 & 255,
+        Lf = {
+          action: tf,
+          down: 0 !== (If & bf.d.Down),
+          flags: If,
+          press: ff >>> 16
         };
-      for (const mr of Zr) mr(Vr)
+      for (const bf of nf) bf(Lf)
     }
   },
-  42134: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr,
-      e: () => Vr
+  42106: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => ef,
+      h: () => Lf
     });
-    let mr = null;
+    let bf = null;
 
-    function xr(rr, Wr) {
-      mr = {
-        conn: rr,
-        reason: Wr
+    function ef(ff, tf) {
+      bf = {
+        conn: ff,
+        reason: tf
       }
     }
 
-    function Vr(rr) {
-      var Wr;
-      const or = (null === (Wr = mr) || void 0 === Wr ? void 0 : Wr.conn) === rr ? mr.reason : null;
-      return mr = null, or
+    function Lf(ff) {
+      var tf;
+      const If = (null === (tf = bf) || void 0 === tf ? void 0 : tf.conn) === ff ? bf.reason : null;
+      return bf = null, If
     }
   },
-  39686: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Xr,
-      e: () => Rr,
-      f: () => dr,
-      j: () => gr
+  39699: (ff, tf, If) => {
+    If.d(tf, {
+      b: () => sf,
+      e: () => af,
+      g: () => Ef,
+      h: () => df
     });
-    var mr = or(2336);
-    let xr = null,
-      Vr = 0;
-    const Zr = new Set;
+    var bf = If(2426);
+    let ef = null,
+      Lf = 0;
+    const nf = new Set;
 
-    function dr() {
-      return xr
+    function Ef() {
+      return ef
     }
 
-    function Rr() {
-      return Vr
+    function af() {
+      return Lf
     }
 
-    function gr(rr) {
-      xr = rr, Vr++, (0, mr.d)();
-      for (const Wr of Zr) Wr()
+    function df(ff) {
+      ef = ff, Lf++, (0, bf.c)();
+      for (const tf of nf) tf()
     }
 
-    function Xr(rr) {
-      Zr.add(rr)
+    function sf(ff) {
+      nf.add(ff)
     }
   },
-  42204: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      e: () => xr
+  42175: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => Lf,
+      h: () => ef
     });
-    let mr = {
+    let bf = {
       fire: () => {},
       close: () => {}
     };
 
-    function xr(rr) {
-      mr = rr
+    function ef(ff) {
+      bf = ff
     }
 
-    function Vr() {
-      return mr
+    function Lf() {
+      return bf
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);

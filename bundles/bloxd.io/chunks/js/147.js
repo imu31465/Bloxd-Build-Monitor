@@ -1,598 +1,598 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  7176: (rr, Wr, or) => {
-    var mr = or(7179);
+  7148: (ff, tf, If) => {
+    var bf = If(7154);
 
-    function xr() {}
+    function ef() {}
 
-    function Vr() {}
-    Vr.resetWarningCache = xr, rr.exports = function() {
-      function rr(rr, Wr, or, xr, Vr, Zr) {
-        if (Zr !== mr) {
-          var dr = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw dr.name = "Invariant Violation", dr
+    function Lf() {}
+    Lf.resetWarningCache = ef, ff.exports = function() {
+      function ff(ff, tf, If, ef, Lf, nf) {
+        if (nf !== bf) {
+          var Ef = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Ef.name = "Invariant Violation", Ef
         }
       }
 
-      function Wr() {
-        return rr
+      function tf() {
+        return ff
       }
-      rr.isRequired = rr;
-      var or = {
-        array: rr,
-        bigint: rr,
-        bool: rr,
-        func: rr,
-        number: rr,
-        object: rr,
-        string: rr,
-        symbol: rr,
-        any: rr,
-        arrayOf: Wr,
-        element: rr,
-        elementType: rr,
-        instanceOf: Wr,
-        node: rr,
-        objectOf: Wr,
-        oneOf: Wr,
-        oneOfType: Wr,
-        shape: Wr,
-        exact: Wr,
-        checkPropTypes: Vr,
-        resetWarningCache: xr
+      ff.isRequired = ff;
+      var If = {
+        array: ff,
+        bigint: ff,
+        bool: ff,
+        func: ff,
+        number: ff,
+        object: ff,
+        string: ff,
+        symbol: ff,
+        any: ff,
+        arrayOf: tf,
+        element: ff,
+        elementType: ff,
+        instanceOf: tf,
+        node: ff,
+        objectOf: tf,
+        oneOf: tf,
+        oneOfType: tf,
+        shape: tf,
+        exact: tf,
+        checkPropTypes: Lf,
+        resetWarningCache: ef
       };
-      return or.PropTypes = or, or
+      return If.PropTypes = If, If
     }
   },
-  7174: (rr, Wr, or) => {
-    rr.exports = or(7176)()
+  7143: (ff, tf, If) => {
+    ff.exports = If(7148)()
   },
-  7179: rr => {
-    rr.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7154: ff => {
+    ff.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  37077: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      g: () => Sr
+  37066: (ff, tf, If) => {
+    If.d(tf, {
+      d: () => sf,
+      e: () => zf
     });
-    var mr = or(68),
-      xr = or(1604),
-      Vr = or(1329),
-      Zr = or(1743),
-      dr = or(5832),
-      Rr = or(7127),
-      gr = or(1425);
+    var bf = If(77),
+      ef = If(1641),
+      Lf = If(1379),
+      nf = If(1776),
+      Ef = If(5823),
+      af = If(7090),
+      df = If(1474);
 
-    function Xr(rr) {
+    function sf(ff) {
       let {
-        loading: Wr,
-        schematics: or,
-        onSchematicPicked: mr,
-        selectedSchematicIdList: xr = [],
-        disableAutoExport: Rr
-      } = rr;
+        loading: tf,
+        schematics: If,
+        onSchematicPicked: bf,
+        selectedSchematicIdList: ef = [],
+        disableAutoExport: af
+      } = ff;
       const {
-        t: Xr
-      } = (0, Vr.v)();
-      return (0, gr.jsxs)("div", {
+        t: sf
+      } = (0, Lf.B)();
+      return (0, df.jsxs)("div", {
         className: "SchematicList",
-        children: [Wr && (0, gr.jsx)(Zr.d, {}), !Wr && 0 === or.length && (0, gr.jsx)("div", {
+        children: [tf && (0, df.jsx)(nf.d, {}), !tf && 0 === If.length && (0, df.jsx)("div", {
           className: "NoSchematicsText",
-          children: Xr("worldBuilder:noSavedSchematic")
-        }), !Wr && or.map((rr => (0, gr.jsx)(dr.e, {
+          children: sf("worldBuilder:noSavedSchematic")
+        }), !tf && If.map((ff => (0, df.jsx)(Ef.e, {
           source: {
             type: "schematic",
-            schematic: rr
+            schematic: ff
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            mr(rr)
+            bf(ff)
           },
-          isSelected: xr.includes(rr.schematicId),
+          isSelected: ef.includes(ff.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: rr.isAutoExported && Rr,
+          disabled: ff.isAutoExported && af,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, rr.schematicId)))]
+        }, ff.schematicId)))]
       })
     }
 
-    function nr(rr) {
+    function Df(ff) {
       let {
-        ownedSchematics: Wr,
-        currentWorldSchematicId: or,
-        onClose: xr
-      } = rr;
+        ownedSchematics: tf,
+        currentWorldSchematicId: If,
+        onClose: ef
+      } = ff;
       const {
-        t: Zr
-      } = (0, Vr.v)(), [dr, nr] = (0, mr.useState)(null);
-      return (0, gr.jsxs)("div", {
+        t: nf
+      } = (0, Lf.B)(), [Ef, Df] = (0, bf.useState)(null);
+      return (0, df.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === dr && (0, gr.jsxs)(gr.Fragment, {
-          children: [(0, gr.jsx)("h1", {
+        children: [null === Ef && (0, df.jsxs)(df.Fragment, {
+          children: [(0, df.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: Zr("worldBuilder:schematicList")
-          }), (0, gr.jsx)("h2", {
+            children: nf("worldBuilder:schematicList")
+          }), (0, df.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: Zr("worldBuilder:clickSchematicForOptions")
-          }), (0, gr.jsx)("div", {
+            children: nf("worldBuilder:clickSchematicForOptions")
+          }), (0, df.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, gr.jsx)(Xr, {
+            children: (0, df.jsx)(sf, {
               loading: !1,
-              schematics: Wr,
-              onSchematicPicked: rr => {
-                nr(rr)
+              schematics: tf,
+              onSchematicPicked: ff => {
+                Df(ff)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== dr && (0, gr.jsx)(Rr.h, {
-          schematic: dr,
-          inSourceWorld: dr.schematicId === or,
-          onSchematicUpdate: rr => {
-            nr(rr)
+        }), null !== Ef && (0, df.jsx)(af.j, {
+          schematic: Ef,
+          inSourceWorld: Ef.schematicId === If,
+          onSchematicUpdate: ff => {
+            Df(ff)
           },
           onClose: () => {
-            nr(null), xr()
+            Df(null), ef()
           }
         })]
       })
     }
 
-    function Sr(rr) {
+    function zf(ff) {
       let {
-        ownedSchematics: Wr,
-        currentWorldSchematicId: or,
-        onClose: mr
-      } = rr;
-      xr.NotificationProvider.showCustomPopup({
-        body: rr => (0, gr.jsx)(nr, {
-          ownedSchematics: Wr,
-          currentWorldSchematicId: or,
-          onClose: rr
+        ownedSchematics: tf,
+        currentWorldSchematicId: If,
+        onClose: bf
+      } = ff;
+      ef.NotificationProvider.showCustomPopup({
+        body: ff => (0, df.jsx)(Df, {
+          ownedSchematics: tf,
+          currentWorldSchematicId: If,
+          onClose: ff
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: mr,
+        onClose: bf,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  53606: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      runClientGameMessage: () => wr
+  53615: (ff, tf, If) => {
+    If.r(tf), If.d(tf, {
+      runClientGameMessage: () => Af
     });
-    var mr = or(3085),
-      xr = or(3132),
-      Vr = or(1587),
-      Zr = or(37077),
-      dr = or(7172),
-      Rr = or(1247),
-      gr = or.n(Rr),
-      Xr = or(68),
-      nr = or(1604),
-      Sr = or(1733),
-      Er = or(423),
-      Br = or(1329),
-      Nr = or(1644),
-      Ur = or(1425);
+    var bf = If(3121),
+      ef = If(3149),
+      Lf = If(1628),
+      nf = If(37066),
+      Ef = If(7134),
+      af = If(1293),
+      df = If.n(af),
+      sf = If(77),
+      Df = If(1641),
+      zf = If(1768),
+      uf = If(452),
+      Xf = If(1379),
+      of = If(1686),
+      Cf = If(1474);
 
-    function zr(rr) {
+    function wf(ff) {
       let {
-        onFilePicked: Wr
-      } = rr;
+        onFilePicked: tf
+      } = ff;
       const {
-        t: or
-      } = (0, Br.v)(), [mr, xr] = (0, Xr.useState)(null), {
-        getRootProps: Vr,
-        getInputProps: Zr,
-        isDragActive: Rr
-      } = (0, dr.e)({
-        onDrop: rr => {
-          rr.length > 0 && xr(rr[0])
+        t: If
+      } = (0, Xf.B)(), [bf, ef] = (0, sf.useState)(null), {
+        getRootProps: Lf,
+        getInputProps: nf,
+        isDragActive: af
+      } = (0, Ef.b)({
+        onDrop: ff => {
+          ff.length > 0 && ef(ff[0])
         },
         useFsAccessApi: !1
-      }), nr = mr && mr.size > 1024 * Er.Yc;
-      return (0, Ur.jsxs)("div", {
+      }), Df = bf && bf.size > 1024 * uf.Yc;
+      return (0, Cf.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, Ur.jsxs)("div", {
-          ...Vr({
-            className: gr()("SchematicUpload", {
-              ActiveDrag: Rr
+        children: [(0, Cf.jsxs)("div", {
+          ...Lf({
+            className: df()("SchematicUpload", {
+              ActiveDrag: af
             })
           }),
-          children: [(0, Ur.jsx)("input", {
-            ...Zr({
+          children: [(0, Cf.jsx)("input", {
+            ...nf({
               accept: ".bloxdschem"
             })
-          }), !Rr && mr ? (0, Ur.jsxs)(Ur.Fragment, {
-            children: [(0, Ur.jsx)("div", {
-              className: gr()("SchematicUploadIcon", "Active", {
-                TooBig: nr
+          }), !af && bf ? (0, Cf.jsxs)(Cf.Fragment, {
+            children: [(0, Cf.jsx)("div", {
+              className: df()("SchematicUploadIcon", "Active", {
+                TooBig: Df
               }),
-              children: (0, Ur.jsx)(Nr.e, {
+              children: (0, Cf.jsx)(of.b, {
                 name: "file-lines"
               })
-            }), (0, Ur.jsx)("div", {
+            }), (0, Cf.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: mr.name
+              children: bf.name
             })]
-          }) : (0, Ur.jsxs)(Ur.Fragment, {
-            children: [(0, Ur.jsx)("div", {
+          }) : (0, Cf.jsxs)(Cf.Fragment, {
+            children: [(0, Cf.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, Ur.jsx)(Nr.e, {
+              children: (0, Cf.jsx)(of.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Ur.jsx)("div", {
+            }), (0, Cf.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: or("worldBuilder:dragAFileHere")
+              children: If("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, Ur.jsx)(Sr.n, {
-          disabled: nr || !mr,
+        }), (0, Cf.jsx)(zf.q, {
+          disabled: Df || !bf,
           className: "SchematicUploadButton",
           onClick: () => {
-            !nr && mr && Wr(mr)
+            !Df && bf && tf(bf)
           },
-          children: nr ? or("worldBuilder:fileTooBig", {
-            maxSizeKb: Er.Yc
-          }) : or("worldBuilder:upload")
+          children: Df ? If("worldBuilder:fileTooBig", {
+            maxSizeKb: uf.Yc
+          }) : If("worldBuilder:upload")
         })]
       })
     }
 
-    function Dr(rr) {
+    function Uf(ff) {
       let {
-        ownedSchematics: Wr,
-        onClose: or,
-        onChosenPreset: mr,
-        onChosenFile: xr
-      } = rr;
+        ownedSchematics: tf,
+        onClose: If,
+        onChosenPreset: bf,
+        onChosenFile: ef
+      } = ff;
       const {
-        t: Vr
-      } = (0, Br.v)();
-      return (0, Ur.jsxs)(Ur.Fragment, {
-        children: [(0, Ur.jsx)("h1", {
+        t: Lf
+      } = (0, Xf.B)();
+      return (0, Cf.jsxs)(Cf.Fragment, {
+        children: [(0, Cf.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Vr("worldBuilder:loadSchematic")
-        }), (0, Ur.jsx)("h2", {
+          children: Lf("worldBuilder:loadSchematic")
+        }), (0, Cf.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: Vr("worldBuilder:chooseOneOfYourSchematics")
-        }), (0, Ur.jsx)("div", {
+          children: Lf("worldBuilder:chooseOneOfYourSchematics")
+        }), (0, Cf.jsx)("div", {
           className: "SchematicPopupSchematicListContainer",
-          children: (0, Ur.jsx)(Zr.c, {
-            schematics: Wr,
-            onSchematicPicked: rr => {
-              mr(rr.schematicId), or()
+          children: (0, Cf.jsx)(nf.d, {
+            schematics: tf,
+            onSchematicPicked: ff => {
+              bf(ff.schematicId), If()
             },
             loading: !1,
             disableAutoExport: !0
           })
-        }), (0, Ur.jsx)("h2", {
+        }), (0, Cf.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: Vr("worldBuilder:uploadNewSchematic")
-        }), (0, Ur.jsx)(zr, {
-          onFilePicked: async rr => {
+          children: Lf("worldBuilder:uploadNewSchematic")
+        }), (0, Cf.jsx)(wf, {
+          onFilePicked: async ff => {
             try {
-              await xr(rr)
-            } catch (Wr) {
-              console.warn("Schematic upload failed", Wr)
+              await ef(ff)
+            } catch (tf) {
+              console.warn("Schematic upload failed", tf)
             } finally {
-              or()
+              If()
             }
           }
         })]
       })
     }
-    var pr = or(7127),
-      Kr = or(2016),
-      Lr = or(6137),
-      lr = or(400);
+    var Jf = If(7090),
+      rf = If(2061),
+      Tf = If(6115),
+      Of = If(429);
 
-    function Qr(rr) {
-      var Wr;
+    function kf(ff) {
+      var tf;
       let {
-        ownedSchematics: or,
-        onClose: mr,
-        onChosenEdit: xr,
-        onChosenNew: Vr,
-        onChosenDownload: dr
-      } = rr;
+        ownedSchematics: If,
+        onClose: bf,
+        onChosenEdit: ef,
+        onChosenNew: Lf,
+        onChosenDownload: Ef
+      } = ff;
       const {
-        t: Rr
-      } = (0, Br.v)(), [gr, nr] = (0, Xr.useState)("choose"), [Er, Nr] = (0, Xr.useState)(null), [zr, Dr] = (0, Xr.useState)(null);
-      return (0, Ur.jsxs)(Ur.Fragment, {
-        children: [(0, Ur.jsx)("h1", {
+        t: af
+      } = (0, Xf.B)(), [df, Df] = (0, sf.useState)("choose"), [uf, of] = (0, sf.useState)(null), [wf, Uf] = (0, sf.useState)(null);
+      return (0, Cf.jsxs)(Cf.Fragment, {
+        children: [(0, Cf.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Rr("worldBuilder:saveSchematic")
-        }), "choose" === gr && (0, Ur.jsxs)(Ur.Fragment, {
-          children: [(0, Ur.jsx)("h2", {
+          children: af("worldBuilder:saveSchematic")
+        }), "choose" === df && (0, Cf.jsxs)(Cf.Fragment, {
+          children: [(0, Cf.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: Rr("worldBuilder:overwriteOneOfYourSchematics")
-          }), (0, Ur.jsx)("div", {
+            children: af("worldBuilder:overwriteOneOfYourSchematics")
+          }), (0, Cf.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, Ur.jsx)(Zr.c, {
-              schematics: or,
-              onSchematicPicked: rr => {
-                Nr(rr.schematicId), Dr("existing"), nr("save")
+            children: (0, Cf.jsx)(nf.d, {
+              schematics: If,
+              onSchematicPicked: ff => {
+                of(ff.schematicId), Uf("existing"), Df("save")
               },
               loading: !1,
               disableAutoExport: !1
             })
-          }), (0, Ur.jsx)("h2", {
+          }), (0, Cf.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: Rr("general:otherOptions")
-          }), (0, Ur.jsxs)("div", {
+            children: af("general:otherOptions")
+          }), (0, Cf.jsxs)("div", {
             className: "OtherOptions",
-            children: [(0, Ur.jsx)(Sr.n, {
+            children: [(0, Cf.jsx)(zf.q, {
               className: "ChooseUploadSchematicButton",
               onClick: () => {
-                Dr("new"), nr("save")
+                Uf("new"), Df("save")
               },
-              children: Rr("worldBuilder:saveAsNewSchematic")
-            }), (0, Ur.jsx)(Sr.e, {
+              children: af("worldBuilder:saveAsNewSchematic")
+            }), (0, Cf.jsx)(zf.i, {
               className: "ChooseUploadSchematicButton",
               onClick: () => {
-                Dr("file"), nr("save")
+                Uf("file"), Df("save")
               },
-              children: Rr("worldBuilder:downloadSchematic")
+              children: af("worldBuilder:downloadSchematic")
             })]
           })]
-        }), "choose" !== gr && (0, Ur.jsx)(Fr, {
-          type: zr,
-          ownedSchematics: or,
-          onSubmit: (rr, Wr, or) => {
-            "file" === zr ? dr(Wr, rr) : "new" === zr ? Vr(Wr, or, rr) : xr(Er, Wr, or, rr), mr()
+        }), "choose" !== df && (0, Cf.jsx)(Kf, {
+          type: wf,
+          ownedSchematics: If,
+          onSubmit: (ff, tf, If) => {
+            "file" === wf ? Ef(tf, ff) : "new" === wf ? Lf(tf, If, ff) : ef(uf, tf, If, ff), bf()
           },
           onBack: () => {
-            nr("choose")
+            Df("choose")
           },
-          prepopName: "existing" === zr ? null === (Wr = or.find((rr => rr.schematicId === Er))) || void 0 === Wr ? void 0 : Wr.name : null
+          prepopName: "existing" === wf ? null === (tf = If.find((ff => ff.schematicId === uf))) || void 0 === tf ? void 0 : tf.name : null
         })]
       })
     }
 
-    function Fr(rr) {
+    function Kf(ff) {
       let {
-        type: Wr,
-        prepopName: or,
-        ownedSchematics: mr,
-        onSubmit: xr,
-        onBack: Vr
-      } = rr;
+        type: tf,
+        prepopName: If,
+        ownedSchematics: bf,
+        onSubmit: ef,
+        onBack: Lf
+      } = ff;
       const {
-        t: Zr
-      } = (0, Br.v)(), [dr, Rr] = (0, Xr.useState)(""), [nr, Er] = (0, Xr.useState)(""), [Nr, zr] = (0, Xr.useState)(null), [Dr, pr] = (0, Xr.useState)(!0), Qr = rr => {
-        var xr;
-        rr = null !== (xr = rr) && void 0 !== xr ? xr : dr;
-        const Vr = (0, lr.hb)(rr, "new" === Wr || "existing" === Wr && rr !== or);
-        return Vr ? (zr(Zr(Vr.translationKey, Vr.params)), !1) : "new" === Wr && mr.find((Wr => Wr.name === rr)) ? (zr(Zr("worldBuilder:schematicAlreadyExists")), !1) : (zr(null), !0)
+        t: nf
+      } = (0, Xf.B)(), [Ef, af] = (0, sf.useState)(""), [Df, uf] = (0, sf.useState)(""), [of, wf] = (0, sf.useState)(null), [Uf, Jf] = (0, sf.useState)(!0), kf = ff => {
+        var ef;
+        ff = null !== (ef = ff) && void 0 !== ef ? ef : Ef;
+        const Lf = (0, Of.fb)(ff, "new" === tf || "existing" === tf && ff !== If);
+        return Lf ? (wf(nf(Lf.translationKey, Lf.params)), !1) : "new" === tf && bf.find((tf => tf.name === ff)) ? (wf(nf("worldBuilder:schematicAlreadyExists")), !1) : (wf(null), !0)
       };
-      return (0, Ur.jsxs)("div", {
+      return (0, Cf.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, Ur.jsx)("h2", {
+        children: [(0, Cf.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: Zr("general:name")
-        }), (0, Ur.jsx)(Kr.e, {
-          className: gr()("SaveSchematicName", {
-            Error: Nr
+          children: nf("general:name")
+        }), (0, Cf.jsx)(rf.d, {
+          className: df()("SaveSchematicName", {
+            Error: of
           }),
-          forcedText: or,
-          onValueChange: rr => {
-            Rr(rr), Qr(rr)
+          forcedText: If,
+          onValueChange: ff => {
+            af(ff), kf(ff)
           },
-          placeholderText: Zr("worldBuilder:schematicNamePlaceholder"),
-          maxLength: lr.ab
-        }), (0, Ur.jsx)("h2", {
-          className: gr()("SaveSchematicError", {
-            Hidden: !Nr
+          placeholderText: nf("worldBuilder:schematicNamePlaceholder"),
+          maxLength: Of.$
+        }), (0, Cf.jsx)("h2", {
+          className: df()("SaveSchematicError", {
+            Hidden: !of
           }),
-          children: Nr
-        }), (0, Ur.jsx)("h2", {
-          className: gr()("SchematicPopupSubtitle", {
-            Hidden: "file" === Wr
+          children: of
+        }), (0, Cf.jsx)("h2", {
+          className: df()("SchematicPopupSubtitle", {
+            Hidden: "file" === tf
           }),
-          children: Zr("general:description")
-        }), (0, Ur.jsx)(Kr.e, {
-          className: gr()("SaveSchematicDescription", {
-            Hidden: "file" === Wr
+          children: nf("general:description")
+        }), (0, Cf.jsx)(rf.d, {
+          className: df()("SaveSchematicDescription", {
+            Hidden: "file" === tf
           }),
-          onValueChange: Er,
-          placeholderText: Zr("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: lr.Z,
+          onValueChange: uf,
+          placeholderText: nf("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: Of.Z,
           useTextarea: !0
-        }), (0, Ur.jsxs)("div", {
-          className: gr()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === Wr
+        }), (0, Cf.jsxs)("div", {
+          className: df()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === tf
           }),
-          children: [(0, Ur.jsx)(Lr.e, {
-            checked: Dr,
-            onChange: rr => {
-              pr(rr.target.checked)
+          children: [(0, Cf.jsx)(Tf.c, {
+            checked: Uf,
+            onChange: ff => {
+              Jf(ff.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, Ur.jsx)("h1", {
+          }), (0, Cf.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: Zr("existing" === Wr ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: nf("existing" === tf ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === Wr && (0, Ur.jsx)("div", {
+        }), "existing" === tf && (0, Cf.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: Zr("worldBuilder:lobbyCodeWarning")
-        }), (0, Ur.jsxs)("div", {
+          children: nf("worldBuilder:lobbyCodeWarning")
+        }), (0, Cf.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, Ur.jsx)(Sr.n, {
+          children: [(0, Cf.jsx)(zf.q, {
             className: "SaveSchematicButton",
             onClick: () => {
-              Qr() && xr(Dr, dr, nr)
+              kf() && ef(Uf, Ef, Df)
             },
-            children: Zr("file" === Wr ? "general:download" : "general:save")
-          }), (0, Ur.jsx)(Sr.T, {
+            children: nf("file" === tf ? "general:download" : "general:save")
+          }), (0, Cf.jsx)(zf.V, {
             className: "SaveSchematicButton",
-            onClick: Vr,
-            children: Zr("general:cancel")
+            onClick: Lf,
+            children: nf("general:cancel")
           })]
         })]
       })
     }
-    var ar = or(1343),
-      Cr = or(2083),
-      Ar = or(40639),
-      fr = or(1270);
+    var lf = If(1387),
+      Bf = If(2142),
+      Qf = If(40647),
+      Yf = If(1303);
 
-    function wr(rr, Wr) {
-      if ("devDownloadJson" !== rr) ! function(rr, Wr) {
-        const or = ar.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Vr.c)().websocketUrl);
-        let dr = !1;
-        const Rr = async (rr, Wr) => {
-          if (dr) return;
-          dr = !0;
+    function Af(ff, tf) {
+      if ("devDownloadJson" !== ff) ! function(ff, tf) {
+        const If = lf.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Lf.c)().websocketUrl);
+        let Ef = !1;
+        const af = async (ff, tf) => {
+          if (Ef) return;
+          Ef = !0;
           const {
-            gameNameWithVariation: mr,
-            lobbyName: Zr
-          } = (0, Vr.c)(), Rr = {
-            gameNameWithVariation: mr,
-            lobbyName: Zr
+            gameNameWithVariation: bf,
+            lobbyName: nf
+          } = (0, Lf.c)(), af = {
+            gameNameWithVariation: bf,
+            lobbyName: nf
           };
-          return await (0, fr.postJsonWithMetricsCookiesAndJsonResponse)(`${or}/schematic/${rr}`, xr.n[rr].toBuffer({
-            ...Rr,
-            ...Wr
+          return await (0, Yf.postJsonWithMetricsCookiesAndJsonResponse)(`${If}/schematic/${ff}`, ef.m[ff].toBuffer({
+            ...af,
+            ...tf
           }), {
             retries: 1
           })
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === rr) ! function(rr) {
+        if ("Plugin|WorldBuilder|SaveSchematic" === ff) ! function(ff) {
           let {
-            ownedSchematics: Wr,
-            onChosenDownload: or,
-            onChosenEdit: mr,
-            onChosenNew: xr,
-            onClose: Vr
-          } = rr;
-          nr.NotificationProvider.showCustomPopup({
-            body: rr => (0, Ur.jsx)(Qr, {
-              ownedSchematics: Wr,
-              onChosenDownload: or,
-              onChosenEdit: mr,
-              onChosenNew: xr,
-              onClose: rr
+            ownedSchematics: tf,
+            onChosenDownload: If,
+            onChosenEdit: bf,
+            onChosenNew: ef,
+            onClose: Lf
+          } = ff;
+          Df.NotificationProvider.showCustomPopup({
+            body: ff => (0, Cf.jsx)(kf, {
+              ownedSchematics: tf,
+              onChosenDownload: If,
+              onChosenEdit: bf,
+              onChosenNew: ef,
+              onClose: ff
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: Vr,
+            onClose: Lf,
             unlockPointerKey: "schematicSaverPopup"
           })
         }({
-          ownedSchematics: Wr,
-          onChosenDownload: (rr, Wr) => {
-            Rr("download-schematic", {
-              name: rr,
-              includeLobbyCode: Wr
-            }).then((Wr => {
+          ownedSchematics: tf,
+          onChosenDownload: (ff, tf) => {
+            af("download-schematic", {
+              name: ff,
+              includeLobbyCode: tf
+            }).then((tf => {
               let {
                 buffer: {
-                  data: or
+                  data: If
                 }
-              } = Wr;
-              const xr = mr.zn.from(or);
-              (0, Cr.downloadBlob)(new Blob([xr], {
+              } = tf;
+              const ef = bf.ks.from(If);
+              (0, Bf.downloadBlob)(new Blob([ef], {
                 type: "application/octet-stream"
-              }), `${rr}.bloxdschem`)
+              }), `${ff}.bloxdschem`)
             }))
           },
           onClose: () => {
-            Rr("cancel", {})
+            af("cancel", {})
           },
-          onChosenEdit: (rr, Wr, or, mr) => {
-            Rr("save-to-profile", {
-              schematicId: rr,
-              name: Wr,
-              description: or,
-              includeLobbyCode: mr
+          onChosenEdit: (ff, tf, If, bf) => {
+            af("save-to-profile", {
+              schematicId: ff,
+              name: tf,
+              description: If,
+              includeLobbyCode: bf
             })
           },
-          onChosenNew: (rr, Wr, or) => {
-            Rr("save-to-profile", {
+          onChosenNew: (ff, tf, If) => {
+            af("save-to-profile", {
               schematicId: null,
-              name: rr,
-              description: Wr,
-              includeLobbyCode: or
+              name: ff,
+              description: tf,
+              includeLobbyCode: If
             })
           }
         });
-        else if ("Plugin|WorldBuilder|LoadSchematic" === rr) ! function(rr) {
+        else if ("Plugin|WorldBuilder|LoadSchematic" === ff) ! function(ff) {
           let {
-            ownedSchematics: Wr,
-            onChosenFile: or,
-            onChosenPreset: mr,
-            onClose: xr
-          } = rr;
-          nr.NotificationProvider.showCustomPopup({
-            body: rr => (0, Ur.jsx)(Dr, {
-              ownedSchematics: Wr,
-              onChosenFile: or,
-              onChosenPreset: mr,
-              onClose: rr
+            ownedSchematics: tf,
+            onChosenFile: If,
+            onChosenPreset: bf,
+            onClose: ef
+          } = ff;
+          Df.NotificationProvider.showCustomPopup({
+            body: ff => (0, Cf.jsx)(Uf, {
+              ownedSchematics: tf,
+              onChosenFile: If,
+              onChosenPreset: bf,
+              onClose: ff
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: xr,
+            onClose: ef,
             unlockPointerKey: "schematicLoaderPopup"
           })
         }({
-          ownedSchematics: Wr,
-          onChosenFile: async rr => {
-            const Wr = mr.zn.from(await rr.arrayBuffer()),
+          ownedSchematics: tf,
+          onChosenFile: async ff => {
+            const tf = bf.ks.from(await ff.arrayBuffer()),
               {
-                gameNameWithVariation: Zr,
-                lobbyName: dr
-              } = (0, Vr.c)();
-            await (0, fr.postBinaryWithMetricsCookiesAndCustomResponse)(`${or}/schematic/upload-schematic`, xr.n["upload-schematic"].toBuffer({
-              gameNameWithVariation: Zr,
-              lobbyName: dr,
-              schematic: Wr
+                gameNameWithVariation: nf,
+                lobbyName: Ef
+              } = (0, Lf.c)();
+            await (0, Yf.postBinaryWithMetricsCookiesAndCustomResponse)(`${If}/schematic/upload-schematic`, ef.m["upload-schematic"].toBuffer({
+              gameNameWithVariation: nf,
+              lobbyName: Ef,
+              schematic: tf
             }), {
               retries: 1
-            }, fr.HttpPayloadType.json)
+            }, Yf.HttpPayloadType.json)
           },
-          onChosenPreset: rr => {
-            Rr("load-from-profile", {
-              schematicId: rr
+          onChosenPreset: ff => {
+            af("load-from-profile", {
+              schematicId: ff
             })
           },
           onClose: () => {
-            Rr("cancel", {})
+            af("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ListSchematics" === rr)(0, Zr.g)({
-          ownedSchematics: Array.isArray(Wr) ? Wr : Wr.schematics,
-          currentWorldSchematicId: Array.isArray(Wr) ? null : Wr.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ListSchematics" === ff)(0, nf.e)({
+          ownedSchematics: Array.isArray(tf) ? tf : tf.schematics,
+          currentWorldSchematicId: Array.isArray(tf) ? null : tf.currentWorldSchematicId,
           onClose: () => {
-            Rr("cancel", {})
+            af("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ExportWorld" === rr) {
-          var gr;
-          const rr = null !== (gr = Wr.schematic) && void 0 !== gr ? gr : Wr;
-          (0, pr.j)({
-            schematic: rr,
-            inSourceWorld: rr.schematicId === Wr.currentWorldSchematicId,
-            presetGameCategory: (0, Ar.n)(),
+        else if ("Plugin|WorldBuilder|ExportWorld" === ff) {
+          var df;
+          const ff = null !== (df = tf.schematic) && void 0 !== df ? df : tf;
+          (0, Jf.n)({
+            schematic: ff,
+            inSourceWorld: ff.schematicId === tf.currentWorldSchematicId,
+            presetGameCategory: (0, Qf.j)(),
             onClose: () => {
-              Rr("cancel", {})
+              af("cancel", {})
             }
           })
-        } else console.error(`Unknown plugin message type ${rr}`)
-      }(rr, Wr);
+        } else console.error(`Unknown plugin message type ${ff}`)
+      }(ff, tf);
       else {
-        const rr = JSON.stringify(Wr.data, null, 2);
-        (0, Cr.downloadBlob)(new Blob([rr], {
+        const ff = JSON.stringify(tf.data, null, 2);
+        (0, Bf.downloadBlob)(new Blob([ff], {
           type: "application/json"
-        }), Wr.filename)
+        }), tf.filename)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const ff in modules) Object.freeze(modules[ff]);
